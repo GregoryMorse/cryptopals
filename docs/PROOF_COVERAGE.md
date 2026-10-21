@@ -1,8 +1,8 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-21
-found **29,319 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 14,283 of those names; 15,036 names
+found **29,324 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 14,288 of those names; 15,036 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
 15,036 additional names into 114 batches and asks Lean for each theorem's

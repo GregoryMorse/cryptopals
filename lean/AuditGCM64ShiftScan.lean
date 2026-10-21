@@ -1,0 +1,7 @@
+import GCM64ShiftScan
+
+#print axioms Cryptopals.GCM64ShiftScan.remainingAfter_eq_shift
+#print axioms Cryptopals.GCM64ShiftScan.remainingAfter_bit
+#print axioms Cryptopals.GCM64ShiftScan.remainingAfter_width_zero
+#print axioms Cryptopals.GCM64ShiftScan.shiftScan_eq_selectedXor
+#print axioms Cryptopals.GCM64ShiftScan.shiftScan_effect_eq_packed

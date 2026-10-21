@@ -2546,7 +2546,13 @@ It also proves the exact lowbit-loop recurrence and a terminating bit-vector
 model of Python's repeated lowest-bit selection. That complete model equals
 the finite XOR fold and the packed GCM effect for any 2,176-bit selector.
 All six endpoints pass the focused `-M2048` audit. Exact refinement of the
-Python integer index operation and the C# linear bit scan remains open.
+Python integer index operation remains open.
+[`GCM64ShiftScan.lean`](../lean/GCM64ShiftScan.lean) proves the C# loop's
+shifted selector state, its per-index low-bit observation, exhaustion by
+index 2,176, and the full shifted-effect fold's equality to the packed GCM
+map. Its five endpoints pass the focused `-M2048` audit. The literal C#
+`BigInteger` loop and array-index semantics remain to be refined to this
+bounded model.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
 The Challenge 65 packed matrix now has a Lean proof that every affine target
