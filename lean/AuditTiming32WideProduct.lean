@@ -1,0 +1,9 @@
+import Timing32WideProduct
+
+#print axioms Cryptopals.NoisyTimingBudget.wide_uniform_accepted_residue
+#print axioms Cryptopals.NoisyTimingBudget.wide_uniform_joint_cell
+#print axioms Cryptopals.NoisyTimingBudget.wide_fixed_schedule_joint_law
+#print axioms Cryptopals.NoisyTimingBudget.wide_accepted_table_atom_law
+#print axioms Cryptopals.NoisyTimingBudget.wide_accepted_table_finite_event_law
+#print axioms Cryptopals.NoisyTimingBudget.wide_uniform_table_event
+#print axioms Cryptopals.NoisyTimingBudget.wide_accepted_table_event_le_uniform

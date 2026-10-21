@@ -294,9 +294,16 @@ every used bound at most 8,001, rejection is at most `2^-179`. Python/C#
 exercise both standard and handwritten big-endian parsing at the accepted
 endpoint and rejected interval. [`Timing32WideBytes.lean`](../lean/Timing32WideBytes.lean)
 proves the handwritten byte fold's 192-bit range and its exact equivalence to
-the C# three-limb representation. The dynamic call
-sequence and adaptive per-score Bernoulli product law still need the 03c.2
-source bridge.
+the C# three-limb representation.
+[`Timing32FullSchedule.lean`](../lean/Timing32FullSchedule.lean) maps the
+complete one-pass loop to flat noise and shuffle draw indices, including the
+final verifier. [`Timing32WideProduct.lean`](../lean/Timing32WideProduct.lean)
+proves that under independent uniform 192-bit word laws, every finite event
+of accepted bounded outputs has at most its ideal uniform-table probability.
+This uses exact per-residue and finite-event product laws, with rejection
+accounted for separately. The remaining source bridge must prove that the
+live loops consume a prefix of that schedule and transfer the finite paired
+noise event to each candidate-score product law.
 [`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
 proves by a finite table bijection that relabeling independent uniform slot
 noise by any fixed sequence of 1,025 candidate permutations preserves every
