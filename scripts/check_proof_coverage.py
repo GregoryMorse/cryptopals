@@ -193,54 +193,60 @@ def build_module(module: str, environment: dict[str, str]) -> None:
     build_batch_modules([module], module.replace(".", "_"), environment)
 
 
-def stale_build_order(modules: list[str]) -> list[str]:
-    """Put stale local imports before importers so Lake cannot spawn them together."""
-    ordered: list[str] = []
-    visited: set[str] = set()
-
-    def visit(module: str) -> None:
-        if module in visited or not module_needs_build(module):
-            return
-        visited.add(module)
-        source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
-        for dependency in IMPORT.findall(source.read_text(encoding="utf-8")):
-            visit(dependency)
-        ordered.append(module)
-
-    for module in modules:
-        visit(module)
-    return ordered
-
-
 def build_batch_modules(
     modules: list[str], label: str, environment: dict[str, str]
 ) -> None:
-    """Build stale local dependencies first, one Lake root at a time."""
-    ordered = stale_build_order(modules)
-    for start, module in enumerate(ordered):
-        if not module_needs_build(module):
-            continue
-        print(
-            f"Building stale Lean module {start + 1}/{len(ordered)} "
-            f"for audit {label}: {module}",
-            flush=True,
-        )
-        log = ROOT / "outputs/proof-coverage" / f"build-audit-{label}-{start:04d}.log"
-        log.parent.mkdir(parents=True, exist_ok=True)
-        with log.open("w", encoding="utf-8") as stream:
-            result = subprocess.run(
-                ["lake", "build", module],
+    """Ask Lake for minimal stale leaves, then build those leaves sequentially."""
+    if not modules:
+        return
+    directory = ROOT / "outputs/proof-coverage"
+    directory.mkdir(parents=True, exist_ok=True)
+    for round_index in range(1000):
+        check_log = directory / f"check-audit-{label}-{round_index:04d}.log"
+        with check_log.open("w", encoding="utf-8") as stream:
+            checked = subprocess.run(
+                ["lake", "--no-build", "build", *modules],
                 cwd=ROOT / "lean",
                 env=environment,
                 stdout=stream,
                 stderr=subprocess.STDOUT,
             )
-        if result.returncode:
+        if checked.returncode == 0:
+            module_needs_build.cache_clear()
+            return
+        report = check_log.read_text(encoding="utf-8", errors="replace")
+        stale = list(dict.fromkeys(re.findall(r"^- ([\w.]+)$", report, re.MULTILINE)))
+        if not stale or any(
+            not (ROOT / "lean" / f"{module.replace('.', '/')}.lean").is_file()
+            for module in stale
+        ):
             raise RuntimeError(
-                f"Lake failed to build {module} for audit {label}; see {log}:\n"
-                f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
+                f"Lake could not identify local stale modules for audit {label}; "
+                f"see {check_log}:\n{report[-2500:]}"
             )
-        module_needs_build.cache_clear()
+        print(
+            f"Building {len(stale)} stale Lean dependencies for audit {label} "
+            f"(round {round_index + 1})",
+            flush=True,
+        )
+        for index, module in enumerate(stale):
+            print(f"  {index + 1}/{len(stale)}: {module}", flush=True)
+            log = directory / f"build-audit-{label}-{round_index:04d}-{index:04d}.log"
+            with log.open("w", encoding="utf-8") as stream:
+                result = subprocess.run(
+                    ["lake", "build", module],
+                    cwd=ROOT / "lean",
+                    env=environment,
+                    stdout=stream,
+                    stderr=subprocess.STDOUT,
+                )
+            if result.returncode:
+                raise RuntimeError(
+                    f"Lake failed to build {module} for audit {label}; see {log}:\n"
+                    f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
+                )
+            module_needs_build.cache_clear()
+    raise RuntimeError(f"Audit {label} exceeded 1000 Lake freshness rounds")
 
 
 def audit_batch(

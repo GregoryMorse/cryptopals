@@ -16,14 +16,10 @@ previous run has visibly passed batches below `N`; generated files alone
 are not success receipts. The full corrected gate is still running and
 must not be reported as green until it exits successfully.
 
-Before checking a batch, the gate rebuilds a missing or stale local module
-through Lake. Freshness includes local imported modules, so a change in a
-dependency cannot silently leave an older compiled proof in the audit.
-Conservative timestamp checks can cause redundant Lake validations; Lake's
-build trace decides which objects actually need recompilation. The runner
-builds stale local imports in dependency order and submits one root module
-per Lake invocation to avoid simultaneous large Lean proof builds. Every
-non-audit root Lean source has a registered Lake target. The gate uses a
+Before checking a batch, the gate asks Lake to identify the smallest stale
+dependencies, then builds each one in a separate invocation. This follows
+Lake's content-aware build trace and avoids simultaneous large Lean jobs.
+Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
