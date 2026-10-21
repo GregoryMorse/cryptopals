@@ -1,14 +1,13 @@
 # End-to-end proof status
 
-**Repository-wide audit coverage (2026-10-21).** The focused and integrated
-Set 8 axiom audits check their listed endpoints under Lean 4.35.0-rc3, but
-`scripts/check_proofs.py` is **not yet green**: its `AuditSet*.lean` coverage
-pass stops at duplicate theorem listings. Even after deduplicating that list,
-many theorem declarations are absent from those aggregate audit files, while
-some live in separate focused `Audit*.lean` files. Therefore a passing
-`AuditSet8.lean` check must not be described as proof that every theorem in
-the repository has been included in a global axiom audit. Reconcile the
-audit inventory and its coverage rule before making that claim.
+**Repository-wide audit coverage (2026-10-21).** The corrected
+[`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
+listings, inventories all 29,311 public theorem declarations in root Lean
+modules, and generates axiom checks for the 15,036 not listed in the static
+audits. It also checks for unproved markers and missing Lake targets. The
+generated audit is still running; neither its full pass nor the complete
+`check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
+for the exact scope and current limitations.
 
 **PARIS256 signed windows and source comparison (2026-10-21).**
 [`P256Booth`](../lean/P256Booth.lean) proves that the 52 five-bit
