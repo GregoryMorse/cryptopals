@@ -100,3 +100,4 @@ import Solution4_32
 #print axioms Cryptopals.NoisyTiming.two_attempt_complete_from_second
 #print axioms Cryptopals.NoisyTiming.challenge32_query_cap
 #print axioms Cryptopals.NoisyTiming.two_attempt_total_under_second_gap
+#print axioms Cryptopals.NoisyTiming.timing_lab_tag

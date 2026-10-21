@@ -409,6 +409,15 @@ def test_timing_comparison_has_exact_prefix_delay_and_strict_lengths():
         recover_signature(lambda _: TimingMeasurement(False, 0))
 
 
+def test_timing_lab_fixed_hmac_certificate():
+    from Python.Set4.Solution4_31 import KEY
+    from Python.Set4.Solution4_32 import solve, solve_manual
+
+    expected = bytes.fromhex("c3ee4d7eac8da094501071497c739e1be0ea192e")
+    assert hmac_sha1(KEY, b"foo") == hmac_sha1_manual(KEY, b"foo") == expected
+    assert solve() == solve_manual() == expected
+
+
 @pytest.mark.parametrize("seed", [b"Timing noise", b"Second noise", b"Third noise"])
 def test_paired_medians_recover_with_jitter_outliers_and_drift(seed):
     service = HmacTimingService(key=b"another unknown fixture", delay_us=5000)

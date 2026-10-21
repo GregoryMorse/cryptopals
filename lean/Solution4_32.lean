@@ -277,5 +277,15 @@ theorem two_attempt_total_under_second_gap
         correctLower wrongUpper),
     challenge32_query_cap⟩
 
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+/-- The fixed video's virtual service target, computed by the handwritten
+SHA-1/HMAC model rather than imported as an opaque expected digest. -/
+theorem timing_lab_tag :
+    stateBytes (hmac (ascii "Timing lab secret") (ascii "foo")) =
+      [0xc3, 0xee, 0x4d, 0x7e, 0xac, 0x8d, 0xa0, 0x94, 0x50, 0x10,
+       0x71, 0x49, 0x7c, 0x73, 0x9e, 0x1b, 0xe0, 0xea, 0x19, 0x2e] := by
+  decide +kernel
+
 def run : IO Unit := IO.println "Noisy timing: paired medians recover when their score gap exceeds aggregate error."
 end Cryptopals.NoisyTiming

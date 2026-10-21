@@ -185,7 +185,8 @@ internal static class Set4Checks
             noise: new FixtureNoise("Timing noise"u8.ToArray()).Next);
         byte[] recovered = TimingAttack.RecoverSignature(transport.Measure,
             samples: 65, paired: true, attempts: 2);
-        Check(service.SecureVerify("foo", recovered) && transport.Queries <= 2_662_402,
+        Check(recovered.SequenceEqual(Convert.FromHexString("c3ee4d7eac8da094501071497c739e1be0ea192e"))
+            && service.SecureVerify("foo", recovered) && transport.Queries <= 2_662_402,
             "Noisy fixture recovery within two-attempt query cap");
         Check(TimingAttack.MedianManual([9, 9, 1, 5, 8]) == 8,
             "Manual median order statistic");
