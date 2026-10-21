@@ -1,0 +1,16 @@
+import ConcreteSEAExercise1009
+
+#print axioms Cryptopals.ConcreteSEAExercise1009.elliptic
+#print axioms Cryptopals.ConcreteSEAExercise1009.witness_period
+#print axioms Cryptopals.ConcreteSEAExercise1009.witness_nonzero_half
+#print axioms Cryptopals.ConcreteSEAExercise1009.witness_nonzero_third
+#print axioms Cryptopals.ConcreteSEAExercise1009.witness_nonzero_eighty_ninth
+#print axioms Cryptopals.ConcreteSEAExercise1009.witness_exact_order
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_elliptic
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_period
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_nonzero_half
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_nonzero_seventh
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_nonzero_seventeenth
+#print axioms Cryptopals.ConcreteSEAExercise1009.twist_exact_order
+#print axioms Cryptopals.ConcreteSEAExercise1009.eleven_nonsquare
+#print axioms Cryptopals.ConcreteSEAExercise1009.exercise_curve_orders

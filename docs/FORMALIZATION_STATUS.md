@@ -5947,6 +5947,18 @@ C# observation reports agree, including Elkies/Atkin classifications and
 refinements. Their curve-order entry points are `count_curve_order_sea` and
 `CountCurveOrderSea`. This strengthens executable coverage; the arbitrary-
 prime eta/isogeny theorem remains open.
+[`ConcreteSEAExercise1009`](../lean/ConcreteSEAExercise1009.lean) now gives
+the exercised curve an independent Mathlib point-group certificate. The
+points `(10, 425)` on `y² = x³ + 2x + 3` and `(27, 254)` on its nonsquare-11
+twist have exact orders 1,068 and 952. The proved paired-curve count is
+`2·1009+2 = 2020`; Lagrange therefore forces both full cardinalities, in
+particular the SEA exercise's 1,068. The scalar and nonsquare checks compile
+with Lean 4.35.0-rc3 under `-M2048`. This certifies the expected result
+independently of the Python/C# counters; literal host-loop refinement and
+general eta fast-path completeness remain open.
+Its 14 public theorem endpoints passed the focused axiom audit with only
+Lean's standard foundational axioms; the Python/C# 1009-curve report-parity
+test also passed.
 
 **Challenge 64 progress-window fallback (2026-10-20):** Python and C# now
 retry a failed adaptive window with 16 forced tag bits. Synthetic fallback
