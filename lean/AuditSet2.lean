@@ -69,9 +69,22 @@ import Solution2_16
 -- Solution2_14
 #print axioms Cryptopals.PrefixAttack.alignment_bounded
 #print axioms Cryptopals.PrefixAttack.alignment_exact
+#print axioms Cryptopals.PrefixAttack.alignment_unique
+#print axioms Cryptopals.PrefixAttack.alignment_scan_returns_exact_padding
 #print axioms Cryptopals.PrefixAttack.prefix_length_from_probe
 #print axioms Cryptopals.PrefixAttack.normalized_oracle
 #print axioms Cryptopals.PrefixAttack.different_markers
+#print axioms Cryptopals.PrefixAttack.marker_byte_difference_iff
+#print axioms Cryptopals.PrefixAttack.marker_block_difference_iff
+#print axioms Cryptopals.PrefixAttack.marker_cipher_block_difference_iff
+#print axioms Cryptopals.PrefixAttack.marker_interval_intersects_block
+#print axioms Cryptopals.PrefixAttack.marker_cipher_block_difference_range
+#print axioms Cryptopals.PrefixAttack.marker_cipher_difference_indices
+#print axioms Cryptopals.PrefixAttack.marker_cipher_first_difference
+#print axioms Cryptopals.PrefixAttack.marker_cipher_fourth_equal_iff_aligned
+#print axioms Cryptopals.PrefixAttack.fourth_probe_block_exists
+#print axioms Cryptopals.PrefixAttack.observed_alignment_scan_exact
+#print axioms Cryptopals.PrefixAttack.discovered_prefix_exact
 #print axioms Cryptopals.PrefixAttack.aligned_marker_blocks
 #print axioms Cryptopals.PrefixAttack.aligned_marker_ciphertexts_differ
 #print axioms Cryptopals.PrefixAttack.markers_agree_before_run

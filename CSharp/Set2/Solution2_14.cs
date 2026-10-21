@@ -38,15 +38,19 @@ public static class Solution2_14
             byte[] prefix = Enumerable.Repeat((byte)'A', padding).ToArray();
             byte[] left = encrypt([.. prefix, .. Enumerable.Repeat((byte)0x42, size * 3)]);
             byte[] right = encrypt([.. prefix, .. Enumerable.Repeat((byte)0x43, size * 3)]);
-            for (int start = 0; start + 3 * size <= Math.Min(left.Length, right.Length); start += size)
+            int commonLength = Math.Min(left.Length, right.Length);
+            for (int start = 0; start + size <= commonLength; start += size)
             {
-                ReadOnlySpan<byte> a = left.AsSpan(start, size), b = right.AsSpan(start, size);
-                if (a.SequenceEqual(left.AsSpan(start + size, size))
-                    && a.SequenceEqual(left.AsSpan(start + 2 * size, size))
-                    && b.SequenceEqual(right.AsSpan(start + size, size))
-                    && b.SequenceEqual(right.AsSpan(start + 2 * size, size))
-                    && !a.SequenceEqual(b) && start >= padding)
-                    return new((start - padding), padding, start / size);
+                if (left.AsSpan(start, size).SequenceEqual(right.AsSpan(start, size)))
+                    continue;
+
+                // Only an aligned three-block marker leaves the fourth block unchanged.
+                if (start + 4 * size <= commonLength
+                    && left.AsSpan(start + 3 * size, size)
+                        .SequenceEqual(right.AsSpan(start + 3 * size, size))
+                    && start >= padding)
+                    return new(start - padding, padding, start / size);
+                break;
             }
         }
         throw new ArgumentException("No stable ECB prefix alignment found.");

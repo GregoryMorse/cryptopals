@@ -22,7 +22,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
 | Round | Gap and exact exit gate |
 |---|---|
-| 01 · 14 | Prove the complete outer padding-candidate scan and early-exit invariant against the manual Python/C# prefix oracle, including the last-byte ambiguity branch. The [ordered audit](ORDERED_AUDIT.md) currently calls this scan runtime-tested. Close with the official ciphertext and boundary probes through both hosts and the focused Lean audit. |
+| 01 · 14 | **Closed 2026-10-21.** Prove the complete outer padding-candidate scan and early-exit invariant against the manual Python/C# prefix oracle, including availability of the fourth ciphertext block at the PKCS#7 full-block boundary. The two-marker source routes agree with the Lean scan and exact returned length/padding/block count. The official ciphertext, all 81 tested prefix lengths, and repeated-prefix/suffix probes pass in both hosts; the focused Lean axiom audit passes under `-M 2048`. |
 | 02 · 31 | State and prove a finite-query timing decision bound for the *implemented* ideal/noise model, including the chance of an incorrect accepted tag or no accepted tag. If the official fixture uses deterministic noise, certify that fixture instead; never infer a universal guarantee for unconstrained HTTP latency. |
 | 03 · 32 | Derive the estimator's sample/score-gap and full-tag retry budget from explicit noise assumptions, including exhaustion of the configured attempt cap. Match the Python/C# stopping rule and Lean decision theorem on the official fixture. The present conditional score-gap theorem does not cover that cap. |
 | 04 · 39 | Close the bounded RSA prime-search exhaustion tail using the actual candidate sampler, key sizes, and cap; combine it with the already proved Miller–Rabin false-prime union bound. Keep the deterministic fixed-key challenge result separate from fresh-key generation. |
@@ -63,7 +63,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 39 · repository | Finish the 114 generated theorem batches and the corrected `check_proofs.py` gate. Resolve every nonfoundational axiom, missing target and `sorry`/`admit` hit; update the inventory from an actual passing command. Do not call a partial batch a full pass. |
 | 40 · release | Run all Python tests, all C# challenge checks, the complete Lean build/audit and cross-language official/parity fixtures. Reconcile [research papers](RESEARCH_PAPERS.md), [reliability](RELIABILITY.md), [Cryptopals errata](CRYPTOPALS_ERRATA.md), Wang/Naito errata and each set guide; add and run an actual GitHub gate before claiming remote validation. |
 
-After each round, remove its row only when its exact gate has evidence; if a
+After each round, mark its row closed only when its exact gate has evidence; if a
 paper premise cannot be proved, record it as a named hypothesis with a
 conditional conclusion, or keep the round open. The `2^-128` target includes
 wrong answers **and** no answer within the advertised budget. The optional

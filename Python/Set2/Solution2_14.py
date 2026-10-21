@@ -24,7 +24,8 @@ def discover_prefix(encrypt: Encrypt, size: int) -> PrefixAlignment:
     if size < 1:
         raise ValueError("Block size must be positive")
     for padding in range(size):
-        # Two differently-valued probes reject repeats in the fixed prefix/suffix.
+        # The probes differ only in their three marker blocks. AES preserves
+        # block equality across probes, even if the prefix itself repeats.
         outputs = [
             encrypt(b"A" * padding + bytes([marker]) * (size * 3))
             for marker in (0x42, 0x43)
@@ -32,15 +33,18 @@ def discover_prefix(encrypt: Encrypt, size: int) -> PrefixAlignment:
         blocks = [
             [data[i : i + size] for i in range(0, len(data), size)] for data in outputs
         ]
-        for index in range(min(map(len, blocks)) - 2):
-            triples = [row[index : index + 3] for row in blocks]
-            if (
-                all(triple[0] == triple[1] == triple[2] for triple in triples)
-                and triples[0][0] != triples[1][0]
-            ):
-                prefix_length = index * size - padding
-                if prefix_length >= 0:
-                    return PrefixAlignment(prefix_length, padding, index)
+        common_blocks = min(map(len, blocks))
+        for index in range(common_blocks):
+            if blocks[0][index] != blocks[1][index]:
+                # A boundary-aligned marker changes exactly three blocks;
+                # an unaligned marker also changes the fourth.
+                if index + 3 >= common_blocks:
+                    break
+                if blocks[0][index + 3] == blocks[1][index + 3]:
+                    prefix_length = index * size - padding
+                    if prefix_length >= 0:
+                        return PrefixAlignment(prefix_length, padding, index)
+                break
     raise ValueError("No stable ECB prefix alignment found")
 
 
