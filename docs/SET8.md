@@ -231,9 +231,10 @@ Schoof residues; early two-list/singleton returns and literal source
 control flow still need a refinement proof. Both modules pass `-M2048`.
 
 **Independent SEA observation check (2026-10-20):** The Python and C#
-controllers now offer an optional slower route that checks each Atkin or
+controllers use a certified default route that checks each Atkin or
 Elkies candidate set with manual Schoof, repairs disagreements, and uses
-exact CRT completion without point matching. The fast default is preserved.
+exact CRT completion without point matching. The unchecked fast route is
+available only when explicitly selected.
 [`SEAControllerCertifiedObservations`](../lean/SEAControllerCertifiedObservations.lean)
 proves soundness of this candidate check and recovery on the selected prime
 prefix, conditional on exact Schoof and the observed-prefix correspondence.
@@ -249,6 +250,11 @@ general-prime SEA geometry.
 proves the exact raw candidate-membership guard used by the hosts after
 canonicalization and full refinement. The certified host traversal now
 follows selected-prime order. The theorem and focused audit pass `-M2048`.
+[`SEACertifiedHostResult`](../lean/SEACertifiedHostResult.lean) composes the
+selected-prime trace recovery, Hasse guard, and raw candidate-membership
+guard with the host-shaped `finish` step. Its mathematical source model
+returns the actual curve cardinality for arbitrary proposed SEA candidate
+lists. Literal Python/C# execution refinement remains open.
 In certified mode, an arithmetic/argument failure inside an SEA branch is
 recorded on its observation and completed with manual Schoof. The default
 fast mode still raises the error for investigation.

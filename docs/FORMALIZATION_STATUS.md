@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,341 public theorem declarations in root Lean
+listings, inventories all 29,344 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -729,6 +729,11 @@ trace residue, discharging the modeled host `finish` membership guard for
 arbitrary candidate lists. Certified Python/C# loops refine in the same
 prime order. The new theorem and axiom audit pass at `-M2048`; literal
 runtime refinement remains open.
+[`SEACertifiedHostResult.lean`](../lean/SEACertifiedHostResult.lean)
+composes recovered-trace correctness with the source-shaped numeric and
+candidate-list `finish` guards. Under the selected-prime source model, the
+returned order equals the actual curve point count for arbitrary proposed
+SEA candidate lists. Literal host-language execution refinement remains open.
 
 **Accepted level-three host Atkin branch (2026-10-20):**
 [`SEAThreeHostRelation.lean`](../lean/SEAThreeHostRelation.lean)

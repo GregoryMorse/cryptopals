@@ -3287,8 +3287,9 @@ This is stronger than modular-set retention. The certified Python/C# loops
 also refine in selected-prime order. These links still do not constitute a
 formal interpretation of the literal host language execution.
 If the Elkies or Atkin construction raises an arithmetic or argument error,
-the optional certified hosts record the exception in the observation and
-use the manual Schoof singleton for that prime. The default fast route
-continues to surface the exception. Such a diagnostic is evidence to audit
-the implementation or literature claim, not an automatic paper erratum.
+the default certified hosts record the exception in the observation and
+use the manual Schoof singleton for that prime. The explicitly selected
+unchecked fast route surfaces the exception. Such a diagnostic is evidence
+to audit the implementation or literature claim, not an automatic paper
+erratum.
 

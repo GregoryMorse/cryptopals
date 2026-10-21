@@ -2,10 +2,10 @@ import SEAControllerExactCompletion
 
 set_option autoImplicit false
 
-/-! An optional independent Schoof cross-check for every SEA
+/-! The default independent Schoof cross-check for every SEA
 observation. A candidate set is retained only if it contains the exact
 Schoof residue; otherwise the observation is replaced by that singleton.
-The fast SEA route remains available, while this route needs no eta
+The unchecked fast SEA route remains available, while this route needs no eta
 soundness premise for observation retention. -/
 namespace Cryptopals.SEAControllerCertifiedObservations
 
