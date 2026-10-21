@@ -29,7 +29,7 @@ UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
 EXCEPTION_MEMORY_MIB = 4096
-BUILD_GROUP_SIZE = 8
+BUILD_GROUP_SIZE = 1
 
 
 @dataclass(frozen=True)
@@ -213,7 +213,7 @@ def build_module(module: str, environment: dict[str, str]) -> None:
 def build_batch_modules(
     modules: list[str], label: str, environment: dict[str, str]
 ) -> None:
-    """Amortize Lake's dependency scan over small, memory-bounded groups."""
+    """Build one target at a time to avoid concurrent multi-GiB Lean jobs."""
     for start in range(0, len(modules), BUILD_GROUP_SIZE):
         group = [
             module

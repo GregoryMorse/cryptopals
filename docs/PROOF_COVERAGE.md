@@ -20,7 +20,9 @@ Before checking a batch, the gate rebuilds a missing or stale local module
 through Lake. Freshness includes local imported modules, so a change in a
 dependency cannot silently leave an older compiled proof in the audit.
 Conservative timestamp checks can cause redundant Lake validations; Lake's
-build trace decides which objects actually need recompilation. Every
+build trace decides which objects actually need recompilation. The runner
+submits one root module per Lake invocation to limit simultaneous large Lean
+proof builds. Every
 non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
