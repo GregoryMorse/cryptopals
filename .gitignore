@@ -253,6 +253,9 @@ ModelManifest.xml
 lean/.lake/
 outputs/
 media/
+/tmp/
+/CSharp/tmp/
+/%SystemDrive%/
 
 config.local.json
 
