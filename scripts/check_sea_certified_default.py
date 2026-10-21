@@ -46,7 +46,7 @@ def main() -> None:
     assembly, environment = build_csharp_harness("sea-certified-default", CSHARP)
     subprocess.run(["dotnet", str(assembly)], cwd=ROOT, env=environment, check=True)
     project = ROOT / "CSharp/Cryptopals.Education.csproj"
-    subprocess.run(
+    for command in (
         [
             "dotnet",
             "restore",
@@ -54,20 +54,16 @@ def main() -> None:
             "--configfile",
             str(ROOT / "CSharp/NuGet.Config"),
         ],
-        cwd=ROOT,
-        env=environment,
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    subprocess.run(
         ["dotnet", "build", "--no-restore", str(project)],
-        cwd=ROOT,
-        env=environment,
-        check=True,
-        capture_output=True,
-        text=True,
-    )
+    ):
+        result = subprocess.run(
+            command, cwd=ROOT, env=environment, capture_output=True, text=True
+        )
+        if result.returncode:
+            raise RuntimeError(
+                f"{' '.join(command)} failed with exit {result.returncode}:\n"
+                f"{(result.stdout + result.stderr)[-3000:]}"
+            )
     runner = ROOT / "CSharp/bin/Debug/net10.0/Cryptopals.Education.dll"
     for options in ((), ("--fast",), ("--integer",), ("--fast", "--integer")):
         commands = (
