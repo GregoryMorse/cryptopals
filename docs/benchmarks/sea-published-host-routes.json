@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-20T05:41:05.284939+00:00",
+  "recordedAtUtc": "2026-10-21T08:53:20.303445+00:00",
   "passed": true,
   "scope": "Full SEA host executions, not completed mathematical/source formalization",
   "sourceSha256": {
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "scripts/check_sea_count_routes.py": "4ffdf9027aac4a508bf090a936b047b13ef7929eb834680f3e047eae655864af",
-    "Python/Set8/sea.py": "b2d6ec5cdf824b6163b37f49fa601025772b2c01f2f6b9e3ea1ca25c10109a57",
+    "scripts/check_sea_count_routes.py": "3c67d153a86b559e3f176b8a8148d6788c6e510987a29f75c92769bca6e89c35",
+    "Python/Set8/sea.py": "31a595c02ac3dae26fa89892c8f92751526436357d12c06e47b234159502815e",
     "Python/Set8/sea_atkin.py": "38de5f5d074a65aabcb588b977984db8236732668d3b5c625e6f8a8beee1354e",
     "Python/Set8/sea_elkies.py": "01970497f1c06fc852e4e31d395bc3fd80c156f2af0bdefddb0f3d1f54abfac9",
     "Python/Set8/eta_modular.py": "428d06f457b53059170c25aa21d77f70628fc94a29c49a891887a3b016c9a4a4",
@@ -14,11 +14,11 @@
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
     "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
-    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "Python/Set8/number_theory.py": "9cd7e39bfdd5e1d32bc8fe431cb998cf15c1edc53c8f3992c4f9cc5219594327",
     "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
-    "Python/Set8/Solution8_59.py": "081dd5645d235620a26a5357d8413558414ab44f130429e8c13e18ed261f2dab",
+    "Python/Set8/Solution8_59.py": "e486e3c6281f2b0cb0f368c356c980f8e7429483f5b768ab6447795a23de9f2b",
     "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
-    "CSharp/Runner.cs": "7dc723194519d00b59540a7f533292d3bfa43eab81db6da5199e3f8d451f21f7",
+    "CSharp/Runner.cs": "55165c25ee6ebcda678c69afd9a34a3cd10a4825ed9b2cb094f87dc1f12dc304",
     "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483",
     "CSharp/Set1/Checks.cs": "609de31de42db947577accc1d56d58c540ff1cabfe2d23c89ef4298670ffa122",
     "CSharp/Set1/Runner.cs": "5cd36d493a75d02f6fc3909d94c5b16f57dfbbb178c0b08ad6b87809a362b5d1",
@@ -110,41 +110,43 @@
     "CSharp/Set7/Solution7_55.cs": "cc6974f2662d48b0e4a04af07df40c44e4ff2a0cace56b90f3947d3839d62798",
     "CSharp/Set7/Solution7_56.cs": "b863534cf851f9779170397c1ffac46fed1a4bad5bfef0ac3893a39c447346cb",
     "CSharp/Set7/ToyHash.cs": "0860ea8a2057cdaa4d76fb05f5025f3a0f861f9798184a19b025e7ad638a76eb",
-    "CSharp/Set8/BinaryMatrix.cs": "d0fc03bd76c9ad5e2f85ada14ef13f1dc0c6f308d1591c714a483068a055a2c6",
-    "CSharp/Set8/Checks.cs": "270ae102e9ae2f8f1abb32aa6bb1cee73109d190c91a6ec93d03a1759556c85e",
+    "CSharp/Set8/BinaryMatrix.cs": "7bb0f423617ad96ee9df0f4babf8838ee9d0158f5c64727412ee24d7d2b66f14",
+    "CSharp/Set8/Checks.cs": "cdd958bf03f4c955c2d8e9969c9ec08907fc78e82fe4914ad981c670a4e8c1be",
+    "CSharp/Set8/EcBoundedLog.cs": "4c1591af4b768896ee94d6f246e366f6f414ed3bd00a0fedda1be97187041828",
     "CSharp/Set8/EllipticCurve.cs": "9c8492b68e190c14838289914e9c133b2b857fe0bfa50448fa77bdb00af336f0",
     "CSharp/Set8/EtaModular.cs": "bd0e51cf71fafa75ecbfae5d8135cf133197615b84c1260a688d6067c2c77287",
-    "CSharp/Set8/Gcm.cs": "7f161b95b01ef1fd44ad551f057fdeee0093e769b435bf12590cd059a769372f",
-    "CSharp/Set8/Gf128.cs": "58392b8d6e52c8d4b6879cd3dc5f7567318e92b1304d3e0b183c7eeb2eac7bdd",
-    "CSharp/Set8/Lattice.cs": "1bdf2f3d1e11d96f0cd37b2a18ba4755b9c95267678699f1ebe2b025f268d862",
-    "CSharp/Set8/NumberTheory.cs": "66c3d0d0d94dd970e37dafa745ce3ecfd8b3ceed0c88c288303676e0a593db62",
+    "CSharp/Set8/Gcm.cs": "233e3760c3ef6edb14408d23a6cedb4b293c1ea70ea81619fc0917c2f1d8ec64",
+    "CSharp/Set8/Gf128.cs": "055a030b890d4193ae463c05a5f731e818229ec8b920d1264ac890bd6f79a1bb",
+    "CSharp/Set8/Lattice.cs": "599ab1c048bdfef3f64ae3b6895585b367c913f19c0a5dd27df0c8d120cadbee",
+    "CSharp/Set8/NumberTheory.cs": "a3df17d35b85af45eca3e7c70d63df28eccfadf350f3be86dc86a14dddd49faf",
     "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
-    "CSharp/Set8/P256CarryFault.cs": "24be8dd2a3c283afd7b3ccba1f8b4a542c721ec01d6611c9a968bd839dfa7294",
+    "CSharp/Set8/P256Booth.cs": "64fea326bcb01d43ae6bd1c47f3c8fb6a0559b8da173442d8fcb3a7413b123ae",
+    "CSharp/Set8/P256CarryFault.cs": "ac376940df8a741dc2999a824a698ef425a70bdf2455b307bc3960b70c98de6c",
     "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
-    "CSharp/Set8/Protocol.cs": "dca69a70e56f38a0384a2941308e4bb283e542bf50e8f227fb46582fbc945ec2",
-    "CSharp/Set8/Runner.cs": "1375638ca0b76138e3c66ee40faccf7f0b8fd41fae548b3ab3b7fd0a9878a6b5",
+    "CSharp/Set8/Protocol.cs": "3da8f050c32f82845472d02183d17a7b724a66f7a5a6a0d04e8f3e41a72aabcc",
+    "CSharp/Set8/Runner.cs": "4745290fdbd5c6ffe63858b3a109ab8c0a46d5548198e66f08ccfc820070b64d",
     "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
     "CSharp/Set8/SeaAtkin.cs": "f9630a17e28a00237d95b60b8c4adbec896d42c1f118114d7133083c78d886fe",
     "CSharp/Set8/SeaElkies.cs": "567092397ed47673788070f902f409ba2ca7b7ad0fa3a5816adef7fcb2725920",
-    "CSharp/Set8/SeaPointCount.cs": "ed0d221f3dbef993e804f123eadcc25086be82f3d91a786e78f2850e8cee897a",
+    "CSharp/Set8/SeaPointCount.cs": "2207b810afa6430ba9fa194af98475dc9fac590bfeed907679923bf182785618",
     "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
     "CSharp/Set8/Solution8_57.cs": "7bb2c60f3713052ebd89cd384f3e5bb2d6d21eaa7705250e56d93aca5103a293",
     "CSharp/Set8/Solution8_58.cs": "fd212c43327f9721fbfd7b8b6fe0cb93f58a12da111a26558514cb100168fa0c",
-    "CSharp/Set8/Solution8_59.cs": "ceffde30ca7ff096be21059a5ee9dd40c488f9a37974adb51d3cd77831c5709a",
-    "CSharp/Set8/Solution8_60.cs": "c47c25b76b9ad50c35c0d2a0c9680e5f009e7541770cef965270375cce9941c4",
-    "CSharp/Set8/Solution8_61.cs": "15095f38f689c5a0a70f2ce6d05bbfb24db1df689cb48ed95c080b152f534a22",
-    "CSharp/Set8/Solution8_62.cs": "6e78281239388d70519866b0dd8a43678d93142248e9a5d095909a5e7b2d28c4",
-    "CSharp/Set8/Solution8_63.cs": "316f5d9b0cb4648743de23d5e58ada49b866ca04de591c13192e9cbe5f35537f",
-    "CSharp/Set8/Solution8_64.cs": "ad0feff47b228768f412d94549f19d6ccbe4d4f2a9c1e81456831a1ebd8fe88f",
-    "CSharp/Set8/Solution8_65.cs": "c601afae3ffa4ac87752b2063f9eb3fd68b8b5a169114b0d8d2d8aab8aa77663",
-    "CSharp/Set8/Solution8_66.cs": "59a694865fef8d6bb7486ba8a366ebf35193095632b6a7bafd7c13ab1606a66d",
+    "CSharp/Set8/Solution8_59.cs": "035c976eef7c6b821245053801e1e16d78e61c87d7a5a444115e84cd9c33afbd",
+    "CSharp/Set8/Solution8_60.cs": "fd28397ff0633d90b36b74fc0e43e815ada7846da03fac3bf6840f5b648ea60a",
+    "CSharp/Set8/Solution8_61.cs": "c5e2f2640ea960ea62f9fe0f057b2ca9f49a93898112f7204a88e83d3c609252",
+    "CSharp/Set8/Solution8_62.cs": "7fcc2fede607b9ae8caad85650b8e406b671cf94a524948a3c12b1f2c6a015b4",
+    "CSharp/Set8/Solution8_63.cs": "d75105b8b630f0c804a7135b357faf03f7dad6e6a18e53464ddd2d166b2726eb",
+    "CSharp/Set8/Solution8_64.cs": "ab739a8ed8ca4a5298a31a76b0ac48d7a847e0d32640adda27bfac644a388c21",
+    "CSharp/Set8/Solution8_65.cs": "451f1f5b6c974552510807bd3aad735ba2fc8336d246627ffccf33a93a51d5cc",
+    "CSharp/Set8/Solution8_66.cs": "aede3ee5a7838d7e82d345e2f702f91d2c46f9706bdf482a25dd15ba9fc1274f",
     "CSharp/Shared/Data.cs": "75da6e7ac36ade37d2f549f58f0106cae415e8aecaa88a1dec2ac83ff8da0fe2",
     "CSharp/Shared/Entropy.cs": "77e6a28ac3d42a1a8df6ed0223cfac4daff9ee0d9ceba541cff4a4fd344153fe",
     "CSharp/Shared/Reliability.cs": "703dfbb2281ab6f7a458b84173d86b9f45d13aa2c2937a2c30aefebc48c69a9d"
   },
-  "preservedChallengeRunnerSha256": "fd88b268d7fac8f9fb578dba3003b3116b8e4269b83830fc9347d6ebb240264d",
-  "wallSeconds": 535.53,
+  "preservedChallengeRunnerSha256": "f102555692d1922101adc022089baf9c3e04b160c52b3d8421954880724ed876",
+  "wallSeconds": 1250.48,
   "cases": [
     {
       "case": {
@@ -370,7 +372,7 @@
         "matching_work": 2449,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 39.86
+      "pythonWallSeconds": 72.47
     },
     {
       "case": {
@@ -596,7 +598,7 @@
         "matching_work": 2449,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 74.91
+      "pythonWallSeconds": 77.92
     },
     {
       "case": {
@@ -826,7 +828,7 @@
         "matching_work": 889,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 34.55
+      "pythonWallSeconds": 73.99
     },
     {
       "case": {
@@ -1056,7 +1058,7 @@
         "matching_work": 889,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 32.11
+      "pythonWallSeconds": 80.94
     },
     {
       "case": {
@@ -1283,7 +1285,7 @@
         "matching_work": 2497,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 38.9
+      "pythonWallSeconds": 106.57
     },
     {
       "case": {
@@ -1510,7 +1512,7 @@
         "matching_work": 2497,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 46.87
+      "pythonWallSeconds": 116.0
     },
     {
       "case": {
@@ -1685,7 +1687,7 @@
         "matching_work": 9,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 35.95
+      "pythonWallSeconds": 94.9
     },
     {
       "case": {
@@ -1860,7 +1862,7 @@
         "matching_work": 9,
         "point_attempts": 128
       },
-      "pythonWallSeconds": 43.22
+      "pythonWallSeconds": 108.44
     }
   ]
 }
