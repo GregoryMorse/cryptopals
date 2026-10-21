@@ -49,6 +49,13 @@ finite scan's prefix with exact full-table suffix recovery. This is a
 group-level model of the Python/C# loop; literal dictionary, curve-operation,
 point-lift, and control-flow refinement remain open.
 
+`Fault66HostWalk` also proves the source-shaped running-point loops at the
+group level: baby insertion, stride derivation, giant-step updates, and
+first successful lookup produce the same bounded log as the full-table
+model. Its scan-prefix theorem recovers the remaining canonical scalar.
+This reduces the loop-model gap; concrete host representation and arithmetic
+are not certified by that abstract-group theorem.
+
 `Fault66FullBudget` additionally bounds a full-width 125-bit scalar's
 123 nonfinal unknown bits. Conditional on the adaptive `1/512` per-coordinate
 success premise, 60,416 uniform trials per bit give an exhaustion union bound

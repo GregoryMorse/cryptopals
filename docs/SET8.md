@@ -2277,6 +2277,14 @@ theorems compose with the finite scan's known prefix for the actual challenge
 curve. Literal dictionary, point-lift, affine-arithmetic, and scanner-loop
 refinement remain open.
 
+`Fault66HostWalk.lean` follows the executable loops more closely: it starts
+the baby walk at the identity, inserts each point before advancing, uses the
+final baby point to derive the giant stride, and scans giant points by repeated
+group updates. Lean identifies that loop with the full-table model and
+composes it with the sound finite scan for exact suffix recovery. Concrete
+dictionary storage, affine formulas, point lifting, and SHA-256 remain outside
+this group-level refinement.
+
 `SchoofElementaryBound.lean` provides an unconditional alternative to the
 Hasse interval for the final CRT step. An odd-characteristic short curve has
 at least the identity and at most two points above each field element, hence

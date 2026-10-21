@@ -33165,6 +33165,12 @@ name = 'Fault66HostTable'
 name = 'AuditFault66HostTable'
 
 [[lean_lib]]
+name = 'Fault66HostWalk'
+
+[[lean_lib]]
+name = 'AuditFault66HostWalk'
+
+[[lean_lib]]
 name = 'GCM64GrayScan'
 
 [[lean_lib]]

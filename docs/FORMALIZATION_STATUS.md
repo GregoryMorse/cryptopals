@@ -2,12 +2,21 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,358 public theorem declarations in root Lean
+listings, inventories all 29,366 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Challenge 66 source-shaped group walks (2026-10-21).**
+[`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) proves the hosts'
+incremental baby-point and giant-point updates equal the indexed group powers
+used in the complete first-insert table model. The combined source-shaped
+baby/giant search equals that model and recovers the exact suffix after a sound
+finite scan on the certified curve. Its eight public endpoints compile at
+`-M2048` and pass the focused axiom audit. Concrete Python/C# dictionary,
+curve-formula, square-root lift, and SHA-256 refinements remain open.
 
 **Challenge 66 full-table offline bridge (2026-10-21).**
 [`Fault66HostTable.lean`](../lean/Fault66HostTable.lean) rules out any baby-step

@@ -1,5 +1,18 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-21: Challenge 66 source-shaped group loops
+
+`Fault66HostWalk.lean` models the Python/C# baby loop with a running point
+and first-insert map, then the giant loop with the stride taken from the final
+baby point. Lean proves the baby state is the corresponding power and table,
+and that every incremental giant point equals the indexed group quotient.
+The combined source-shaped bounded log equals the complete-table model and
+recovers the exact suffix from any sound finite scan's known prefix on the
+certified challenge curve. The proof is at the abstract group/map level;
+its eight-endpoint axiom audit passes at `-M2048`. The
+literal Python/C# dictionary storage, affine formulas, square-root lift,
+SHA-256 predicate, and scanner-loop refinement remain open.
+
 ## 2026-10-21: Challenge 66 full-table offline proof bridge
 
 `Fault66HostTable.lean` proves a baby-step repeat is impossible whenever the

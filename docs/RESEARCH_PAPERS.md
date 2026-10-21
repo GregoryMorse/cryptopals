@@ -2650,6 +2650,14 @@ recovery on the challenge curve, and composes a sound finite scan's prefix
 with the full-table suffix result. Literal Python/C# data-structure and curve
 refinement remain outside that theorem.
 
+[`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) then proves the
+source-shaped running-point updates: first-insert baby steps, giant stride
+from the final baby point, incremental giant traversal, and earliest accepted
+lookup all match the full-table mathematical search. The scan-prefix theorem
+therefore returns the exact remaining scalar on the challenge curve. Concrete
+host hash tables, affine formulas, point lifts, and fault predicate still
+need literal refinement.
+
 [`P256CarryLimb.lean`](../lean/P256CarryLimb.lean) now proves the arithmetic
 of the paper's four 64-bit subtraction/correction registers and faulty
 selector for all canonical inputs. Its final output is exactly the existing
