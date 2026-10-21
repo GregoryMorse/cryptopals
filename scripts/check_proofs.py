@@ -8,6 +8,7 @@ from _common import ROOT, entrypoint, tool_environment
 from check_proof_coverage import (
     audit_batch,
     batches,
+    build_batch_modules,
     build_module,
     inventory,
     lean_path,
@@ -21,8 +22,8 @@ DEPENDENCIES = re.compile(
 )
 
 
-def build_sequentially(*, env):
-    """Check cached targets at once; build stale targets without parallel RAM spikes."""
+def build_targets(*, env):
+    """Build only stale targets in small groups, then ask Lake for completeness."""
     config = tomllib.loads((ROOT / "lean" / "lakefile.toml").read_text("utf-8"))
     targets = config.get("defaultTargets", [])
     if not targets or len(targets) != len(set(targets)):
@@ -37,19 +38,20 @@ def build_sequentially(*, env):
     if cached.returncode == 0:
         print(f"Lean: {len(targets)} build targets checked (all current)")
         return
-    for index, target in enumerate(targets, start=1):
-        if index == 1 or index % 10 == 0 or index == len(targets):
-            print(
-                f"Lean: building target {index}/{len(targets)} ({target})", flush=True
-            )
-        subprocess.run(
-            ["lake", "build", target],
-            cwd=ROOT / "lean",
-            env=env,
-            check=True,
-            stdout=subprocess.DEVNULL,
+    build_batch_modules(targets, "default-targets", env)
+    checked = subprocess.run(
+        ["lake", "--no-build", "build"],
+        cwd=ROOT / "lean",
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    if checked.returncode:
+        raise RuntimeError(
+            "Lake still reports stale default targets after grouped builds:\n"
+            f"{(checked.stdout + checked.stderr)[-3000:]}"
         )
-    print(f"Lean: {len(targets)} build targets checked sequentially")
+    print(f"Lean: {len(targets)} build targets checked after grouped stale builds")
 
 
 def audit(path, *, env):
@@ -88,7 +90,7 @@ def audit(path, *, env):
 def main():
     declarations, static_names, duplicates = inventory()
     env = tool_environment()
-    build_sequentially(env=env)
+    build_targets(env=env)
     audits = sorted((ROOT / "lean").glob("Audit*.lean"))
     if not audits:
         raise RuntimeError("No Lean proof audits found")
