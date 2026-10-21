@@ -55,6 +55,9 @@ def crt(residues: Iterable[int], moduli: Iterable[int]) -> tuple[int, int]:
         if difference % common:
             raise ValueError("inconsistent congruences")
         reduced = modulus // common
+        if reduced == 1:
+            # This congruence is already implied by the accumulated period.
+            continue
         step = (difference // common) * inverse(period // common, reduced)
         x += period * (step % reduced)
         period *= reduced

@@ -222,8 +222,12 @@ def test_published_curve_order_certificates_match_csharp(csharp_cli):
 
 def test_generalized_crt_accepts_shared_factors_and_rejects_conflicts():
     assert crt((3, 5), (4, 6)) == (11, 12)
+    assert crt((3, 3), (4, 4)) == (3, 4)
+    assert crt((11, 2), (12, 3)) == (11, 12)
     with pytest.raises(ValueError):
         crt((0, 1), (2, 4))
+    with pytest.raises(ValueError):
+        crt((3, 2), (4, 4))
 
 
 @pytest.mark.parametrize("secret", [1, subgroup.Q - 1])

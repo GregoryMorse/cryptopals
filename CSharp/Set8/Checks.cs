@@ -9,6 +9,7 @@ internal static class Set8Checks
 {
     public static void Run()
     {
+        CheckGeneralizedCrt();
         CheckDivisionPolynomials();
         CheckSchoofOddPrefix();
         CheckEtaModularRoutes();
@@ -102,6 +103,17 @@ internal static class Set8Checks
         Check(Convert.ToHexStringLower(vector.Ciphertext) == "0388dace60b6a392f328c2b971b2fe78" &&
             Convert.ToHexStringLower(vector.Tag) == "ab6e47d42cec13bdf53a67b21257bddf", "NIST GCM vector");
         Console.WriteLine("Set 8: subgroups, elliptic curves, lattices, GCM algebra and fault attacks passed.");
+    }
+
+    private static void CheckGeneralizedCrt()
+    {
+        Check(NumberTheory.Crt([3, 3], [4, 4]) == (3, 4) &&
+            NumberTheory.Crt([11, 2], [12, 3]) == (11, 12),
+            "generalized CRT accepts redundant compatible congruences");
+        bool rejected = false;
+        try { _ = NumberTheory.Crt([3, 2], [4, 4]); }
+        catch (ArgumentException) { rejected = true; }
+        Check(rejected, "generalized CRT rejects conflicting redundant congruences");
     }
 
     internal static void CheckEtaModularRoutes()

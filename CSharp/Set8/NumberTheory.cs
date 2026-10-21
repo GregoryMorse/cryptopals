@@ -52,6 +52,8 @@ internal static class NumberTheory
             BigInteger difference = residues[index] - value;
             if (difference % common != 0) throw new ArgumentException("Inconsistent congruences.");
             BigInteger reduced = modulus / common;
+            // A compatible divisor of the current period adds no restriction.
+            if (reduced.IsOne) continue;
             BigInteger step = difference / common * Inverse(period / common, reduced);
             value += period * Mod(step, reduced);
             period *= reduced;
