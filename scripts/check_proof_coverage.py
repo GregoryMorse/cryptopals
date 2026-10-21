@@ -12,6 +12,7 @@ import os
 import re
 import subprocess
 from dataclasses import dataclass
+from functools import cache
 
 from _common import ROOT, entrypoint, tool_environment
 
@@ -22,6 +23,7 @@ DEPENDENCIES = re.compile(
 PRINT = re.compile(r"^#print axioms (\S+)$", re.MULTILINE)
 THEOREM = re.compile(r"^theorem ([\w.']+)", re.MULTILINE)
 NAMESPACE = re.compile(r"^namespace (\S+)", re.MULTILINE)
+IMPORT = re.compile(r"^import ([\w.]+)", re.MULTILINE)
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
 EXCEPTION_MEMORY_MIB = 4096
@@ -136,14 +138,33 @@ def lean_path() -> str:
     return os.pathsep.join(str(path.resolve()) for path in paths)
 
 
+@cache
 def module_needs_build(module: str) -> bool:
     source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
     object_file = (
         ROOT / "lean/.lake/build/lib/lean" / f"{module.replace('.', '/')}.olean"
     )
-    return not object_file.is_file() or (
-        source.is_file() and source.stat().st_mtime_ns > object_file.stat().st_mtime_ns
-    )
+    if not source.is_file():
+        return False
+    if not object_file.is_file():
+        return True
+    compiled_at = object_file.stat().st_mtime_ns
+    if source.stat().st_mtime_ns > compiled_at:
+        return True
+    for dependency in IMPORT.findall(source.read_text(encoding="utf-8")):
+        dependency_source = ROOT / "lean" / f"{dependency.replace('.', '/')}.lean"
+        if not dependency_source.is_file():
+            continue
+        dependency_object = (
+            ROOT / "lean/.lake/build/lib/lean"
+            / f"{dependency.replace('.', '/')}.olean"
+        )
+        if (
+            module_needs_build(dependency)
+            or dependency_object.stat().st_mtime_ns > compiled_at
+        ):
+            return True
+    return False
 
 
 def build_module(module: str, environment: dict[str, str]) -> None:
@@ -163,6 +184,7 @@ def build_module(module: str, environment: dict[str, str]) -> None:
             f"Lake failed to build {module}; see {log}:\n"
             f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
         )
+    module_needs_build.cache_clear()
 
 
 def audit_batch(

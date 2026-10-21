@@ -27,6 +27,7 @@ def test_prime_suffixed_names_remain_distinct() -> None:
 
 def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr(coverage, "ROOT", tmp_path)
+    coverage.module_needs_build.cache_clear()
     source = tmp_path / "lean/Example.lean"
     object_file = tmp_path / "lean/.lake/build/lib/lean/Example.olean"
     source.parent.mkdir(parents=True)
@@ -37,7 +38,43 @@ def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> No
     object_file.write_bytes(b"compiled")
     os.utime(source, ns=(1_000_000_000, 1_000_000_000))
     os.utime(object_file, ns=(2_000_000_000, 2_000_000_000))
+    coverage.module_needs_build.cache_clear()
     assert not coverage.module_needs_build("Example")
 
     os.utime(source, ns=(3_000_000_000, 3_000_000_000))
+    coverage.module_needs_build.cache_clear()
     assert coverage.module_needs_build("Example")
+
+
+def test_changed_dependency_invalidates_importer(tmp_path, monkeypatch) -> None:
+    monkeypatch.setattr(coverage, "ROOT", tmp_path)
+    coverage.module_needs_build.cache_clear()
+    root = tmp_path / "lean"
+    objects = root / ".lake/build/lib/lean"
+    objects.mkdir(parents=True)
+    source = root / "Example.lean"
+    dependency = root / "Dependency.lean"
+    source.write_text("import Dependency\n", encoding="utf-8")
+    dependency.write_text("theorem value : True := trivial\n", encoding="utf-8")
+    compiled = objects / "Example.olean"
+    dependency_compiled = objects / "Dependency.olean"
+    compiled.write_bytes(b"example")
+    dependency_compiled.write_bytes(b"dependency")
+    for path in (source, dependency):
+        os.utime(path, ns=(1_000_000_000, 1_000_000_000))
+    os.utime(dependency_compiled, ns=(2_000_000_000, 2_000_000_000))
+    os.utime(compiled, ns=(3_000_000_000, 3_000_000_000))
+    coverage.module_needs_build.cache_clear()
+    assert not coverage.module_needs_build("Example")
+
+    os.utime(dependency, ns=(4_000_000_000, 4_000_000_000))
+    coverage.module_needs_build.cache_clear()
+    assert coverage.module_needs_build("Example")
+
+    os.utime(dependency_compiled, ns=(5_000_000_000, 5_000_000_000))
+    coverage.module_needs_build.cache_clear()
+    assert coverage.module_needs_build("Example")
+
+    os.utime(compiled, ns=(6_000_000_000, 6_000_000_000))
+    coverage.module_needs_build.cache_clear()
+    assert not coverage.module_needs_build("Example")
