@@ -16,6 +16,10 @@ previous run has visibly passed batches below `N`; generated files alone
 are not success receipts. The full corrected gate remains incomplete and
 must not be reported as green until it exits successfully.
 
+At the 2026-10-21 checkpoint, the resumed generated run had passed batches
+33–40, and batch 32 had passed separately. Batch 41 was still rebuilding its
+Schoof dependencies. These are partial results, not a repository-wide pass.
+
 Before checking a batch, the gate asks Lake to identify the smallest stale
 dependencies, then builds each one in a separate invocation. This follows
 Lake's content-aware build trace and avoids simultaneous large Lean jobs.
