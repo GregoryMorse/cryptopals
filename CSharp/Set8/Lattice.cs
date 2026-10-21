@@ -51,6 +51,9 @@ internal static class Lattice
     private static (Rational[][] Mu, Rational[] Norms) GramSchmidt(BigInteger[][] basis)
     {
         int size = basis.Length;
+        if (size == 0 || basis[0].Length == 0 ||
+            basis.Any(row => row.Length != basis[0].Length))
+            throw new ArgumentException("Basis must be a nonempty rectangular matrix.", nameof(basis));
         Rational[][] orthogonal = new Rational[size][], mu = new Rational[size][];
         Rational[] norms = new Rational[size];
         for (int row = 0; row < size; row++)

@@ -10,6 +10,7 @@ internal static class Set8Checks
     public static void Run()
     {
         CheckGeneralizedCrt();
+        CheckLatticeInputShape();
         CheckDivisionPolynomials();
         CheckSchoofOddPrefix();
         CheckEtaModularRoutes();
@@ -114,6 +115,18 @@ internal static class Set8Checks
         try { _ = NumberTheory.Crt([3, 2], [4, 4]); }
         catch (ArgumentException) { rejected = true; }
         Check(rejected, "generalized CRT rejects conflicting redundant congruences");
+    }
+
+    private static void CheckLatticeInputShape()
+    {
+        static bool Rejects(BigInteger[][] basis)
+        {
+            try { _ = Lattice.Reduce(basis); return false; }
+            catch (ArgumentException) { return true; }
+        }
+        Check(Rejects([]) && Rejects([[1, 0], [1]]) &&
+            Rejects([[0, 0]]) && Rejects([[1, 0], [2, 0]]),
+            "LLL rejects empty, jagged and rank-deficient bases");
     }
 
     internal static void CheckEtaModularRoutes()
