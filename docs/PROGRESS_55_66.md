@@ -1,5 +1,15 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-21: Challenge 66 nonfixture scalar checks
+
+Both hosts now exercise a second 40-bit scalar (`0xD3A5B79D13`) in their
+regular checks; Python recovered it with 110 oracle queries and 5,574
+screened points, without the offline fallback. A separate Python run recovered
+the full-length 125-bit scalar `BASE_ORDER - 12345` with 1,493 queries and
+139,676 screened points, also without fallback. These are operational cases,
+not a proof of the deterministic SHA-256 fault predicate's all-secret hazard
+or the `2^-128` exhaustion target.
+
 ## 2026-10-21: Pinned historical PARIS256 call-870 trace
 
 The unmodified Go 1.8.1 and 1.8.2 binaries reach the proved high-half

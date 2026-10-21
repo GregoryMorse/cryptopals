@@ -1425,6 +1425,18 @@ def test_fault_attack_uses_official_traces_and_recovers_scalar():
     assert completed.used_offline_fallback
     assert completed.oracle_queries == 0
 
+    alternate = 0xD3A5B79D13
+    alternate_public = faults.WEIERSTRASS.scale(faults.BASE_POINT, alternate)
+    alternate_result = faults.recover(
+        faults.FaultOracle(alternate, alternate.bit_length()), alternate_public
+    )
+    assert alternate_result.recovered == alternate
+    assert (alternate_result.oracle_queries, alternate_result.candidate_points) == (
+        110,
+        5574,
+    )
+    assert not alternate_result.used_offline_fallback
+
 
 def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
     from math import isqrt

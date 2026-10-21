@@ -94,6 +94,17 @@ internal static class Set8Checks
         CheckP256Booth();
         CheckFaultSha256Routes();
         Check(Solution8_66.Challenge66(), "deterministic fault oracle");
+        BigInteger alternateFaultScalar = BigInteger.Parse("0D3A5B79D13",
+            NumberStyles.HexNumber, CultureInfo.InvariantCulture);
+        EcPoint alternateFaultPublic = Curves.Weierstrass.Scale(Curves.BasePoint,
+            alternateFaultScalar)!.Value;
+        FaultAttackResult alternateFault = Solution8_66.Recover(
+            new FaultOracle(alternateFaultScalar, (int)alternateFaultScalar.GetBitLength()),
+            alternateFaultPublic);
+        Check(alternateFault.Recovered == alternateFaultScalar &&
+            alternateFault.OracleQueries == 110 && alternateFault.CandidatePoints == 5574 &&
+            !alternateFault.UsedOfflineFallback,
+            "deterministic fault oracle recovers a second 40-bit scalar");
         Check(Solution8_66.OfflineFallbackFixture(),
             "deterministic fault-search exhaustion completion");
         bool rejectsNoncanonicalFaultScalar = false;
