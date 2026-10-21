@@ -13,6 +13,7 @@ import sys
 from _common import ROOT, build_csharp_harness
 
 sys.path.insert(0, str(ROOT))
+from Python.entropy import FixtureEntropy  # noqa: E402
 from Python.Set4.Solution4_31 import KEY  # noqa: E402
 from Python.Set4.timing import (  # noqa: E402
     FixtureNoise,
@@ -21,6 +22,7 @@ from Python.Set4.timing import (  # noqa: E402
     recover_signature,
     recover_signature_noisy_manual,
 )
+from Python.Set5.sha256_manual import digest as sha256_manual  # noqa: E402
 
 CERTIFICATE = ROOT / "docs/certificates/timing32_seeded.json"
 LEAN_CERTIFICATE = ROOT / "lean/Timing32SeededMedians.lean"
@@ -32,14 +34,23 @@ using System;
 using System.Buffers.Binary;
 using System.Collections.Generic;
 using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
+using Cryptopals;
 using Cryptopals.Set4;
+using Cryptopals.Set5;
 
 object Run(bool manual)
 {
     var service = new HmacTimingService(Solution4_31.Key, 5000);
+    Func<byte[], byte[]>? digest = manual
+        ? new Func<byte[], byte[]>(Sha256Manual.Digest) : null;
+    var noiseEntropy = new FixtureEntropy("Timing noise"u8.ToArray(), digest: digest);
+    var attackerEntropy = new FixtureEntropy(
+        "Timing attacker"u8.ToArray(), digest: digest);
     var transport = new VirtualTimingTransport(service,
-        noise: new FixtureNoise("Timing noise"u8.ToArray()).Next, manual: manual);
+        noise: new FixtureNoise("Timing noise"u8.ToArray(), entropy: noiseEntropy).Next,
+        manual: manual);
     using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
     var rows = new List<object>();
     int acceptedAttempt = -1, acceptedPosition = -1;
@@ -67,9 +78,9 @@ object Run(bool manual)
 
     byte[] tag = manual
         ? TimingAttack.RecoverSignatureNoisyManual(Measure,
-            onScores: OnScores, onAccept: OnAccept)
+            entropy: attackerEntropy, onScores: OnScores, onAccept: OnAccept)
         : TimingAttack.RecoverSignature(Measure,
-            samples: 65, paired: true, attempts: 2,
+            samples: 65, paired: true, attempts: 2, entropy: attackerEntropy,
             onScores: OnScores, onAccept: OnAccept);
     return new {
         rows,
@@ -83,16 +94,42 @@ object Run(bool manual)
     };
 }
 
+object FixtureBlocks()
+{
+    var blocks = new List<object>();
+    foreach (string seed in new[] { "Timing noise", "Timing attacker" })
+        foreach (int counter in new[] { 0, 1, 255, 1023, 200000 })
+        {
+            byte[] encodedCounter = new byte[8];
+            BinaryPrimitives.WriteUInt64BigEndian(encodedCounter, (ulong)counter);
+            byte[] input = [.. "Cryptopals fixture\0"u8.ToArray(),
+                .. Encoding.ASCII.GetBytes(seed), .. encodedCounter];
+            byte[] manual = Sha256Manual.Digest(input);
+            if (!manual.SequenceEqual(SHA256.HashData(input)))
+                throw new InvalidOperationException("Manual SHA-256 fixture mismatch");
+            blocks.Add(new {
+                seed, counter,
+                blockHex = Convert.ToHexString(manual).ToLowerInvariant()
+            });
+        }
+    return blocks;
+}
+
 Console.WriteLine(JsonSerializer.Serialize(new {
-    reference = Run(false), manual = Run(true)
+    reference = Run(false), manual = Run(true), fixtureBlocks = FixtureBlocks()
 }));
 """
 
 
 def python_route(*, manual: bool) -> dict:
     service = HmacTimingService(key=KEY, delay_us=5000)
+    digest_function = sha256_manual if manual else None
+    noise_entropy = FixtureEntropy(b"Timing noise", digest=digest_function)
+    attacker_entropy = FixtureEntropy(b"Timing attacker", digest=digest_function)
     transport = VirtualTimingTransport(
-        service, noise=FixtureNoise(b"Timing noise"), manual=manual
+        service,
+        noise=FixtureNoise(b"Timing noise", entropy=noise_entropy),
+        manual=manual,
     )
     digest = hashlib.sha256()
     rows: list[dict] = []
@@ -119,7 +156,10 @@ def python_route(*, manual: bool) -> dict:
 
     if manual:
         tag = recover_signature_noisy_manual(
-            measure, on_scores=on_scores, on_accept=on_accept
+            measure,
+            entropy=attacker_entropy,
+            on_scores=on_scores,
+            on_accept=on_accept,
         )
     else:
         tag = recover_signature(
@@ -127,6 +167,7 @@ def python_route(*, manual: bool) -> dict:
             samples=65,
             paired=True,
             attempts=2,
+            entropy=attacker_entropy,
             on_scores=on_scores,
             on_accept=on_accept,
         )
@@ -152,10 +193,27 @@ def csharp_routes() -> dict:
     return json.loads(result.stdout)
 
 
+def python_fixture_blocks() -> list[dict]:
+    blocks = []
+    for seed in ("Timing noise", "Timing attacker"):
+        for counter in (0, 1, 255, 1023, 200_000):
+            source = (
+                b"Cryptopals fixture\0"
+                + seed.encode("ascii")
+                + counter.to_bytes(8, "big")
+            )
+            manual = sha256_manual(source)
+            if manual != hashlib.sha256(source).digest():
+                raise AssertionError("Manual SHA-256 fixture mismatch")
+            blocks.append({"seed": seed, "counter": counter, "blockHex": manual.hex()})
+    return blocks
+
+
 def checked_trace() -> dict:
     python = {
         "reference": python_route(manual=False),
         "manual": python_route(manual=True),
+        "fixtureBlocks": python_fixture_blocks(),
     }
     csharp = csharp_routes()
     if python != csharp:
@@ -187,6 +245,7 @@ def checked_trace() -> dict:
         "samples": 65,
         "attempts": 2,
         "expectedTag": EXPECTED_TAG,
+        "fixtureBlocks": python["fixtureBlocks"],
         **trace,
     }
 

@@ -36,10 +36,17 @@ def _below_32(bound: int, draw: Callable[[int], bytes]) -> int:
 class FixtureEntropy:
     """SHA-256 counter stream for fixtures. Never use this to generate real keys."""
 
-    def __init__(self, seed: bytes = b"Set 2", *, mode: int | None = None):
+    def __init__(
+        self,
+        seed: bytes = b"Set 2",
+        *,
+        mode: int | None = None,
+        digest: Callable[[bytes], bytes] | None = None,
+    ):
         if mode not in (None, 0, 1):
             raise ValueError("Fixture mode must be 0 (ECB) or 1 (CBC)")
         self._seed, self._mode = seed, mode
+        self._digest = digest or (lambda data: hashlib.sha256(data).digest())
         self._counter = 0
         self._buffer = b""
 
@@ -47,9 +54,12 @@ class FixtureEntropy:
         if count < 0:
             raise ValueError("Count must be nonnegative")
         while len(self._buffer) < count:
-            self._buffer += hashlib.sha256(
+            block = self._digest(
                 b"Cryptopals fixture\0" + self._seed + self._counter.to_bytes(8, "big")
-            ).digest()
+            )
+            if len(block) != 32:
+                raise ValueError("Fixture SHA-256 digest must contain 32 bytes")
+            self._buffer += block
             self._counter += 1
         answer, self._buffer = self._buffer[:count], self._buffer[count:]
         return answer

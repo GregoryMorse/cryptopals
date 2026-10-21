@@ -1,3 +1,5 @@
+using Cryptopals.Set5;
+
 namespace Cryptopals.Set4;
 
 public static class Solution4_32
@@ -10,10 +12,14 @@ public static class Solution4_32
     }
     public static byte[] SolveManual()
     {
-        var noise = new FixtureNoise("Timing noise"u8.ToArray());
+        var noise = new FixtureNoise("Timing noise"u8.ToArray(),
+            entropy: new FixtureEntropy("Timing noise"u8.ToArray(),
+                digest: Sha256Manual.Digest));
         var transport = new VirtualTimingTransport(
             new HmacTimingService(Solution4_31.Key, 5000), noise: noise.Next, manual: true);
-        return TimingAttack.RecoverSignatureNoisyManual(transport.Measure);
+        return TimingAttack.RecoverSignatureNoisyManual(transport.Measure,
+            entropy: new FixtureEntropy("Timing attacker"u8.ToArray(),
+                digest: Sha256Manual.Digest));
     }
     public static bool Challenge32()
     {

@@ -7,6 +7,58 @@
   "delayUs": 5000,
   "expectedTag": "c3ee4d7eac8da094501071497c739e1be0ea192e",
   "file": "foo",
+  "fixtureBlocks": [
+    {
+      "blockHex": "0df1c2f8df18deb6b924f600b98e106cf978834abbb5cf43cb68239dc5c9930e",
+      "counter": 0,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "59fd160217aa35ffb6abffbb33ba95a41e7a8e2ccc69c7441a0bb976c2ff0516",
+      "counter": 1,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "f82a46f745d73b33ce5a8bbaab52e084a3007407e12738e1a7e8446cd4c67c71",
+      "counter": 255,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "ff28a22e3373f96689259ff696eb4c84705ebd4d0053476bcc9dc324c0d14e1f",
+      "counter": 1023,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "481850673d2af25abf03ecf9fd3069870d786d757869c46ca79a81169c853aa2",
+      "counter": 200000,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "d3e656aaf4bca9f0a3d814bc973c5b8494fc035efd4a5cf61b969a5d03e4abea",
+      "counter": 0,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "2ce11d5a27d7fb13d6b35bf256176adc79969a83571d923378b43c7eae498fd1",
+      "counter": 1,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "acfc8714a3f9d9cf987ffbfdc6fff5100635baac9c207b5831bf71f67407dbb0",
+      "counter": 255,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "a29ae24cb2b6a33f8f790aab15972dcf4a898fe0d6e20fb789334d8504d48f04",
+      "counter": 1023,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "99bf538aa40cedafba62bc68b7ffc0a5a527337c47202b5c73cfce22d5ae349a",
+      "counter": 200000,
+      "seed": "Timing attacker"
+    }
+  ],
   "key": "Timing lab secret",
   "noiseSeed": "Timing noise",
   "queries": 632372,

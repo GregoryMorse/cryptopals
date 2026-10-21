@@ -104,10 +104,17 @@ class TimingMeasurement:
 class FixtureNoise:
     """Bounded ordinary jitter, occasional positive outliers and slow drift."""
 
-    def __init__(self, seed: bytes, *, jitter_us: int = 4000, outlier_us: int = 40_000):
+    def __init__(
+        self,
+        seed: bytes,
+        *,
+        jitter_us: int = 4000,
+        outlier_us: int = 40_000,
+        entropy: Entropy | None = None,
+    ):
         if not 0 <= jitter_us <= (2**31 - 2) // 2 or outlier_us < 0:
             raise ValueError("Noise magnitudes must be bounded and nonnegative")
-        self._entropy = FixtureEntropy(seed)
+        self._entropy = entropy or FixtureEntropy(seed)
         self._jitter, self._outlier, self._calls = jitter_us, outlier_us, 0
 
     def __call__(self) -> int:

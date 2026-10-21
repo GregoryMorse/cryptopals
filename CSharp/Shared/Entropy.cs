@@ -38,16 +38,19 @@ public sealed class FixtureEntropy : IEntropy
 {
     private readonly byte[] _seed;
     private readonly int? _mode;
+    private readonly Func<byte[], byte[]> _digest;
     private ulong _counter;
     private byte[] _buffer = [];
     private int _offset;
 
-    public FixtureEntropy(byte[]? seed = null, int? mode = null)
+    public FixtureEntropy(byte[]? seed = null, int? mode = null,
+        Func<byte[], byte[]>? digest = null)
     {
         if (mode is not (null or 0 or 1))
             throw new ArgumentException("Fixture mode must be 0 (ECB) or 1 (CBC).");
         _seed = seed is null ? "Set 2"u8.ToArray() : (byte[])seed.Clone();
         _mode = mode;
+        _digest = digest ?? (data => SHA256.HashData(data));
     }
 
     public byte[] Bytes(int count)
@@ -61,8 +64,10 @@ public sealed class FixtureEntropy : IEntropy
             {
                 byte[] counter = new byte[8];
                 BinaryPrimitives.WriteUInt64BigEndian(counter, _counter++);
-                _buffer = SHA256.HashData([
+                _buffer = _digest([
                     .. Encoding.ASCII.GetBytes("Cryptopals fixture\0"), .. _seed, .. counter]);
+                if (_buffer.Length != 32)
+                    throw new ArgumentException("Fixture SHA-256 digest must contain 32 bytes.");
                 _offset = 0;
             }
             int length = Math.Min(count - written, _buffer.Length - _offset);

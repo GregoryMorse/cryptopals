@@ -1,0 +1,73 @@
+import SHA256
+
+/-! The deterministic timing fixture's SHA-256 counter stream. The PRNG is
+test infrastructure; these exact bytes provide a source-shaped bridge from
+its two published seeds to the recorded Challenge 32 transcript. -/
+namespace Cryptopals.NoisyTiming
+open Cryptopals.FixedXor Cryptopals.SingleByteXor
+
+def fixtureCounterBytes (counter : Nat) : List Byte :=
+  (List.range 8).map fun index =>
+    BitVec.ofNat 8 (counter / 256 ^ (7 - index) % 256)
+
+theorem fixture_counter_bytes_length (counter : Nat) :
+    (fixtureCounterBytes counter).length = 8 := by
+  simp [fixtureCounterBytes]
+
+theorem fixture_counter_zero : fixtureCounterBytes 0 = List.replicate 8 0 := by
+  decide
+
+theorem fixture_counter_one : fixtureCounterBytes 1 = List.replicate 7 0 ++ [1] := by
+  decide
+
+def fixtureHashInput (seed : List Byte) (counter : Nat) : List Byte :=
+  ascii "Cryptopals fixture" ++ [0] ++ seed ++ fixtureCounterBytes counter
+
+def fixtureHashBlock (seed : List Byte) (counter : Nat) : List Byte :=
+  Cryptopals.SHA256.hashBytes (fixtureHashInput seed counter)
+
+theorem fixture_hash_block_length (seed : List Byte) (counter : Nat) :
+    (fixtureHashBlock seed counter).length = 32 :=
+  Cryptopals.SHA256.hash_length _
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_noise_counter_zero :
+    fixtureHashBlock (ascii "Timing noise") 0 =
+      [0x0d, 0xf1, 0xc2, 0xf8, 0xdf, 0x18, 0xde, 0xb6,
+       0xb9, 0x24, 0xf6, 0x00, 0xb9, 0x8e, 0x10, 0x6c,
+       0xf9, 0x78, 0x83, 0x4a, 0xbb, 0xb5, 0xcf, 0x43,
+       0xcb, 0x68, 0x23, 0x9d, 0xc5, 0xc9, 0x93, 0x0e] := by
+  decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_attacker_counter_zero :
+    fixtureHashBlock (ascii "Timing attacker") 0 =
+      [0xd3, 0xe6, 0x56, 0xaa, 0xf4, 0xbc, 0xa9, 0xf0,
+       0xa3, 0xd8, 0x14, 0xbc, 0x97, 0x3c, 0x5b, 0x84,
+       0x94, 0xfc, 0x03, 0x5e, 0xfd, 0x4a, 0x5c, 0xf6,
+       0x1b, 0x96, 0x9a, 0x5d, 0x03, 0xe4, 0xab, 0xea] := by
+  decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_noise_counter_one :
+    fixtureHashBlock (ascii "Timing noise") 1 =
+      [0x59, 0xfd, 0x16, 0x02, 0x17, 0xaa, 0x35, 0xff,
+       0xb6, 0xab, 0xff, 0xbb, 0x33, 0xba, 0x95, 0xa4,
+       0x1e, 0x7a, 0x8e, 0x2c, 0xcc, 0x69, 0xc7, 0x44,
+       0x1a, 0x0b, 0xb9, 0x76, 0xc2, 0xff, 0x05, 0x16] := by
+  decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_attacker_counter_one :
+    fixtureHashBlock (ascii "Timing attacker") 1 =
+      [0x2c, 0xe1, 0x1d, 0x5a, 0x27, 0xd7, 0xfb, 0x13,
+       0xd6, 0xb3, 0x5b, 0xf2, 0x56, 0x17, 0x6a, 0xdc,
+       0x79, 0x96, 0x9a, 0x83, 0x57, 0x1d, 0x92, 0x33,
+       0x78, 0xb4, 0x3c, 0x7e, 0xae, 0x49, 0x8f, 0xd1] := by
+  decide +kernel
+
+end Cryptopals.NoisyTiming

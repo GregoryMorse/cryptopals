@@ -2,6 +2,7 @@
 
 import sys
 
+from Python.entropy import FixtureEntropy
 from Python.Set4.Solution4_31 import KEY
 from Python.Set4.timing import (
     FixtureNoise,
@@ -11,6 +12,7 @@ from Python.Set4.timing import (
     recover_signature_noisy_manual,
 )
 from Python.Set4.timing_http import run_cli
+from Python.Set5.sha256_manual import digest as sha256_digest_manual
 
 
 def solve() -> bytes:
@@ -22,9 +24,17 @@ def solve() -> bytes:
 def solve_manual() -> bytes:
     service = HmacTimingService(key=KEY, delay_us=5000)
     transport = VirtualTimingTransport(
-        service, noise=FixtureNoise(b"Timing noise"), manual=True
+        service,
+        noise=FixtureNoise(
+            b"Timing noise",
+            entropy=FixtureEntropy(b"Timing noise", digest=sha256_digest_manual),
+        ),
+        manual=True,
     )
-    return recover_signature_noisy_manual(transport)
+    return recover_signature_noisy_manual(
+        transport,
+        entropy=FixtureEntropy(b"Timing attacker", digest=sha256_digest_manual),
+    )
 
 
 def challenge32() -> bool:

@@ -212,8 +212,10 @@ tag. Noise may cause the bounded estimator to fail, but final verification
 prevents an incorrect tag from being returned. For the deterministic Challenge
 32 fixture, the two-attempt cap is 2,662,402 queries; Python and C# both
 accept the Lean-certified HMAC tag at query 632,372 with identical query hashes
-and 19 median rows. Lean proves those recorded rows select the correct prefix.
-The seed-to-transcript calculation and a probabilistic tail for genuinely
+and 19 median rows. The manual routes generate the entire fixture stream with
+handwritten SHA-256, and Lean checks the first two counter blocks for both
+seeds. Lean also proves those recorded rows select the correct prefix.
+The complete seed-to-transcript calculation and a probabilistic tail for genuinely
 random or network noise remain open as [Rounds 03b–03c](REMAINING_GAPS.md).
 
 For Challenge 56, the current full-cookie route is the exact score-moment

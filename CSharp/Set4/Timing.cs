@@ -90,14 +90,16 @@ public readonly record struct TimingMeasurement(bool Accepted, long ElapsedUs);
 
 public sealed class FixtureNoise
 {
-    private readonly FixtureEntropy _entropy;
+    private readonly IEntropy _entropy;
     private readonly int _jitter, _outlier;
     private long _calls;
-    public FixtureNoise(byte[] seed, int jitterUs = 4000, int outlierUs = 40_000)
+    public FixtureNoise(byte[] seed, int jitterUs = 4000, int outlierUs = 40_000,
+        IEntropy? entropy = null)
     {
         if (jitterUs < 0 || jitterUs > (int.MaxValue - 1) / 2 || outlierUs < 0)
             throw new ArgumentException("Noise magnitudes must be bounded and nonnegative.");
-        _entropy = new(seed); _jitter = jitterUs; _outlier = outlierUs;
+        _entropy = entropy ?? new FixtureEntropy(seed);
+        _jitter = jitterUs; _outlier = outlierUs;
     }
     public long Next()
     {
