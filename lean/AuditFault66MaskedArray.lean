@@ -1,0 +1,23 @@
+import Fault66MaskedArray
+
+#print axioms Cryptopals.Fault66MaskedArray.masked_probe_val
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_scan_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_insert_search_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_insert_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_scan_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_insert_search_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_insert_eq
+#print axioms Cryptopals.Fault66MaskedArray.insert_search_hash_congr
+#print axioms Cryptopals.Fault66MaskedArray.scan_hash_congr
+#print axioms Cryptopals.Fault66MaskedArray.array_insert_hash_congr
+#print axioms Cryptopals.Fault66MaskedArray.split_insert_hash_congr
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_insert_refines
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_insert_refines
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_lookup_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_lookup_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_baby_table_refines
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_baby_table_refines
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_bounded_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_bounded_eq
+#print axioms Cryptopals.Fault66MaskedArray.masked_array_bounded_recovers
+#print axioms Cryptopals.Fault66MaskedArray.masked_split_bounded_recovers

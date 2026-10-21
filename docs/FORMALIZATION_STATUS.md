@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,449 public theorem declarations in root Lean
+listings, inventories all 29,470 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -34,16 +34,26 @@ have the configured capacity, preserve the functional slot model after every
 bounded insertion, and give the same lookup and bounded-log result. Every
 in-range exponent is recovered under the existing exact-order premise and
 capacity bound. Its 18 public endpoints compile under `-M2048` and pass a
-focused foundational-axiom audit. Literal language execution correspondence,
-the point-coordinate hash, and affine-arithmetic refinement remain open.
+focused foundational-axiom audit.
+[`Fault66MaskedArray.lean`](../lean/Fault66MaskedArray.lean) then models the
+hosts' `& (capacity - 1)` slot increments, bounded scans, first-empty
+insertion search, and the full masked-array baby-step/giant-step loops for both
+array layouts. These agree with the cyclic slot model for every hash function;
+under the established capacity and exact-order premises, both recover every
+in-range exponent. Its 21 public endpoints compile under `-M2048` and have a
+focused axiom audit. Literal language execution correspondence, point
+serialization and affine-arithmetic refinement remain open; the exact hash
+formula is immaterial to the proved search result because the theorem holds
+for any hash into the masked table.
 
 **Challenge 66 manual table capacity (2026-10-21).**
 [`Fault66ProbeCapacity.lean`](../lean/Fault66ProbeCapacity.lean) proves that
 successive cyclic probes reach each slot exactly once per table cycle and that
 a table sized at least twice the planned insertion count still has an empty
 slot. It also proves the hosts' repeated `& (2^k - 1)` increments equal the
-modular probe walk and reach every slot. The mathematical array representation
-is refined above; literal Python/C# source correspondence remains open.
+modular probe walk and reach every slot. The source-shaped array scan and
+insertion models are refined above; literal Python/C# execution correspondence
+remains open.
 
 **Challenge 66 collision-safe first insertion (2026-10-21).**
 [`Fault66ProbeMap.lean`](../lean/Fault66ProbeMap.lean) models bounded lookup
