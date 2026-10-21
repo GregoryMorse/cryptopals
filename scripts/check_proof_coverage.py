@@ -29,6 +29,7 @@ UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
 EXCEPTION_MEMORY_MIB = 4096
+BUILD_GROUP_SIZE = 8
 
 
 @dataclass(frozen=True)
@@ -209,6 +210,41 @@ def build_module(module: str, environment: dict[str, str]) -> None:
     module_needs_build.cache_clear()
 
 
+def build_batch_modules(
+    modules: list[str], label: str, environment: dict[str, str]
+) -> None:
+    """Amortize Lake's dependency scan over small, memory-bounded groups."""
+    for start in range(0, len(modules), BUILD_GROUP_SIZE):
+        group = [
+            module
+            for module in modules[start : start + BUILD_GROUP_SIZE]
+            if module_needs_build(module)
+        ]
+        if not group:
+            continue
+        print(
+            f"Building {len(group)} missing or stale Lean modules "
+            f"for generated audit {label}: {group[0]} to {group[-1]}",
+            flush=True,
+        )
+        log = ROOT / "outputs/proof-coverage" / f"build-audit-{label}-{start:04d}.log"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        with log.open("w", encoding="utf-8") as stream:
+            result = subprocess.run(
+                ["lake", "build", *group],
+                cwd=ROOT / "lean",
+                env=environment,
+                stdout=stream,
+                stderr=subprocess.STDOUT,
+            )
+        if result.returncode:
+            raise RuntimeError(
+                f"Lake failed to build generated audit {label}; see {log}:\n"
+                f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
+            )
+        module_needs_build.cache_clear()
+
+
 def audit_batch(
     index: int | str,
     declarations: list[Declaration],
@@ -220,9 +256,7 @@ def audit_batch(
     target.parent.mkdir(parents=True, exist_ok=True)
     modules = dict.fromkeys(item.module for item in declarations)
     environment = tool_environment()
-    for module in modules:
-        if module_needs_build(module):
-            build_module(module, environment)
+    build_batch_modules(list(modules), label, environment)
     target.write_text(
         "\n".join(
             [
