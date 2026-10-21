@@ -7,3 +7,5 @@ import GCM64HostGrayAccumulator
 #print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_eq_selected
 #print axioms Cryptopals.GCM64HostGrayAccumulator.host_accumulator_reaches_progress
 #print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_accumulator_reaches_progress
+#print axioms Cryptopals.GCM64HostGrayAccumulator.certified_window_host_nat_progress
+#print axioms Cryptopals.GCM64HostGrayAccumulator.certified_window_host_source_progress

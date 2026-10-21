@@ -183,4 +183,103 @@ theorem host_nat_accumulator_reaches_progress {candidateCount : Nat}
   · simpa only [selected] using accepted
   · simpa only [selected] using progress
 
+/-- Every bounded host-selected window whose public signature is injective
+on Gray choices reaches an accepted, rank-advancing tweak in one scan. This
+is the direct interface for the host's window certificate: it does not
+replace the selected window with an unrelated existential witness. -/
+theorem certified_window_host_nat_progress {candidateCount : Nat}
+    (candidates : Fin candidateCount → Cryptopals.GF128Bit.Word)
+    (actual : Cryptopals.GF128Bit.Word)
+    (tweaks : Fin 17 → Nat)
+    (bounded : ∀ choice, tweaks choice < 2 ^ 2176)
+    (slots : Fin 17 → Fin candidateCount × Fin 32)
+    (forced : ∀ choice : Fin 17, ∀ row : Fin 16,
+      ((Cryptopals.GCMLengthExtension.manualPackedDot 2176
+        (forcedRows actual row) (tweaks choice) : Nat) : ZMod 2) = 0)
+    (signatureInjective : Function.Injective
+      (fun choice : BitVec 17 =>
+        packedRows (publicRows candidates slots)
+          (selectedTweak (packedBasis tweaks) choice))) :
+    ∃ index : Nat, 0 < index ∧ index ≤ 131071 ∧
+      0 < hostNatTweak tweaks index ∧
+      hostNatTweak tweaks index < 2 ^ 2176 ∧
+      let selected := BitVec.ofNat 2176 (hostNatTweak tweaks index)
+      packedRows (fullRows actual) selected = 0 ∧
+      packedRows (publicRows candidates slots) selected ≠ 0 := by
+  obtain ⟨index, positive, cap, high, progress⟩ :=
+    injective_signature_gray_scan_finds_progress
+      (packedBasis tweaks)
+      (packedRows (residualRows actual))
+      (packedRows_xor _)
+      (packedRows (publicRows candidates slots))
+      (packedRows_zero _) signatureInjective
+  have within : index < 2 ^ 17 := by omega
+  have selected : BitVec.ofNat 2176 (hostNatTweak tweaks index) =
+      selectedTweak (packedBasis tweaks)
+        (encode (BitVec.ofNat 17 index)) :=
+    host_nat_eq_selected tweaks index within
+  have lowBasis : ∀ choice : Fin 17,
+      packedRows (forcedRows actual) (packedBasis tweaks choice) = 0 := by
+    intro choice
+    exact packed_basis_zero (forcedRows actual) tweaks bounded forced choice
+  have low := zero_on_selectedTweak (packedBasis tweaks)
+    (packedRows (forcedRows actual)) (packedRows_xor _)
+    (packedRows_zero _) lowBasis (encode (BitVec.ofNat 17 index))
+  have nonzero : hostNatTweak tweaks index ≠ 0 := by
+    intro zero
+    have atZero :
+        packedRows (publicRows candidates slots)
+          (BitVec.ofNat 2176 (hostNatTweak tweaks index)) = 0 := by
+      simpa [zero] using packedRows_zero (publicRows candidates slots)
+    rw [selected] at atZero
+    exact progress atZero
+  refine ⟨index, positive, cap, Nat.pos_of_ne_zero nonzero,
+    host_nat_bounded tweaks bounded index, ?_, ?_⟩
+  · rw [selected]
+    exact full_tag_zero_of_halves actual _ low high
+  · simpa only [selected] using progress
+
+/-- The emitted integer decodes to ciphertext edits whose source-word GHASH
+effect is zero for the actual key and nonzero on a public candidate row. -/
+theorem certified_window_host_source_progress {candidateCount : Nat}
+    (candidates : Fin candidateCount → Cryptopals.GF128Bit.Word)
+    (actual : Cryptopals.GF128Bit.Word)
+    (tweaks : Fin 17 → Nat)
+    (bounded : ∀ choice, tweaks choice < 2 ^ 2176)
+    (slots : Fin 17 → Fin candidateCount × Fin 32)
+    (forced : ∀ choice : Fin 17, ∀ row : Fin 16,
+      ((Cryptopals.GCMLengthExtension.manualPackedDot 2176
+        (forcedRows actual row) (tweaks choice) : Nat) : ZMod 2) = 0)
+    (signatureInjective : Function.Injective
+      (fun choice : BitVec 17 =>
+        packedRows (publicRows candidates slots)
+          (selectedTweak (packedBasis tweaks) choice))) :
+    ∃ index : Nat, 0 < index ∧ index ≤ 131071 ∧
+      0 < hostNatTweak tweaks index ∧
+      hostNatTweak tweaks index < 2 ^ 2176 ∧
+      let selected := hostNatTweak tweaks index
+      (∀ output : Fin 32,
+        Cryptopals.GCM64UniversalWordWindow.wordEffect
+          (Cryptopals.GCM64CandidateEffect.editsOfList
+            (Cryptopals.GCM64CandidateEffect.selectedBitsFromTweak selected))
+          actual output = 0) ∧
+      (∃ slot : Fin 17,
+        Cryptopals.GCM64UniversalWordWindow.wordEffect
+          (Cryptopals.GCM64CandidateEffect.editsOfList
+            (Cryptopals.GCM64CandidateEffect.selectedBitsFromTweak selected))
+          (candidates (slots slot).1) (slots slot).2 = 1) := by
+  obtain ⟨index, positive, cap, nonzero, selectedBound, accepted, progress⟩ :=
+    certified_window_host_nat_progress candidates actual tweaks bounded
+      slots forced signatureInjective
+  let vector := BitVec.ofNat 2176 (hostNatTweak tweaks index)
+  have decoded : vector.toNat = hostNatTweak tweaks index := by
+    dsimp [vector]
+    rw [BitVec.toNat_ofNat, Nat.mod_eq_of_lt selectedBound]
+  obtain ⟨tagZero, rankEffect⟩ :=
+    packed_full_tag_progress_has_source_effect
+      candidates actual slots vector accepted progress
+  rw [decoded] at tagZero rankEffect
+  exact ⟨index, positive, cap, nonzero, selectedBound,
+    tagZero, rankEffect⟩
+
 end Cryptopals.GCM64HostGrayAccumulator

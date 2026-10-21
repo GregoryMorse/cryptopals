@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,484 public theorem declarations in root Lean
+listings, inventories all 29,486 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -5958,8 +5958,11 @@ loops is the trailing-zero index, and that their running XOR accumulator
 equals the selected Gray combination at every index below `2^17`. The
 bounded natural-number version reaches a full-tag accepted, nonzero-rank
 tweak within 131,071 queries under the certified-window premises. All seven
-new public theorems pass their focused axiom audit. The actual host selector
-still needs a proof that it always supplies those premises; the global
+public theorems pass their focused axiom audit. Moreover, any dynamically
+selected bounded window with the certified independent public signature
+passes the same 131,071-query bound, and the emitted integer has the required
+source-word GHASH effect for the actual key. The actual host selector still
+needs a proof that it always supplies those premises; the global
 Challenge 64 query cap therefore remains open.
 
 **Challenge 64/65 packed scan and rank (2026-10-21):**
