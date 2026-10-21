@@ -4,6 +4,8 @@ import os
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -17,12 +19,18 @@ def test_lean_comment_does_not_create_a_fake_theorem() -> None:
 
 
 def test_prime_suffixed_names_remain_distinct() -> None:
-    source = (ROOT / "lean/SEAVeluSourceArrayHead.lean").read_text(
-        encoding="utf-8"
-    )
+    source = (ROOT / "lean/SEAVeluSourceArrayHead.lean").read_text(encoding="utf-8")
     names = THEOREM.findall(without_comments(source))
     assert "source_array_target_eq_polynomial_target" in names
     assert "source_array_target_eq_polynomial_target'" in names
+
+
+def test_private_proof_placeholders_are_rejected() -> None:
+    commented = "/- private theorem scratch : True := by sorry -/\n"
+    coverage.reject_unproved_markers("Comment.lean", without_comments(commented))
+    with pytest.raises(RuntimeError, match="Unproved Lean marker sorry"):
+        source = without_comments("private theorem scratch : True := by sorry\n")
+        coverage.reject_unproved_markers("Scratch.lean", source)
 
 
 def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> None:

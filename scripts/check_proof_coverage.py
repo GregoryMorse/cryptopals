@@ -24,6 +24,7 @@ PRINT = re.compile(r"^#print axioms (\S+)$", re.MULTILINE)
 THEOREM = re.compile(r"^theorem ([\w.']+)", re.MULTILINE)
 NAMESPACE = re.compile(r"^namespace (\S+)", re.MULTILINE)
 IMPORT = re.compile(r"^import ([\w.]+)", re.MULTILINE)
+UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
 EXCEPTION_MEMORY_MIB = 4096
@@ -85,11 +86,18 @@ def without_comments(source: str) -> str:
     return "".join(output)
 
 
+def reject_unproved_markers(path: os.PathLike[str], code: str) -> None:
+    if match := UNPROVED.search(code):
+        line = code.count("\n", 0, match.start()) + 1
+        raise RuntimeError(f"Unproved Lean marker {match.group()}: {path}:{line}")
+
+
 def inventory() -> tuple[list[Declaration], set[str], int]:
     lean_dir = ROOT / "lean"
     declarations: list[Declaration] = []
     for path in sorted(lean_dir.glob("*.lean")):
         source = without_comments(path.read_text(encoding="utf-8"))
+        reject_unproved_markers(path, source)
         names = THEOREM.findall(source)
         if not names:
             continue
@@ -99,6 +107,9 @@ def inventory() -> tuple[list[Declaration], set[str], int]:
         declarations.extend(
             Declaration(path.stem, f"{namespaces[0]}.{name}") for name in names
         )
+    for path in sorted((lean_dir / "TauCeti").rglob("*.lean")):
+        source = without_comments(path.read_text(encoding="utf-8"))
+        reject_unproved_markers(path, source)
     qualified = [item.qualified_name for item in declarations]
     if len(qualified) != len(set(qualified)):
         raise RuntimeError("A public theorem is declared in more than one file")
@@ -116,9 +127,7 @@ def batches(
 ) -> list[list[Declaration]]:
     if batch_size < 1:
         raise ValueError("The batch size must be positive")
-    missing = [
-        item for item in declarations if item.qualified_name not in static_names
-    ]
+    missing = [item for item in declarations if item.qualified_name not in static_names]
     result: list[list[Declaration]] = []
     current: list[Declaration] = []
     for item in missing:
@@ -156,8 +165,7 @@ def module_needs_build(module: str) -> bool:
         if not dependency_source.is_file():
             continue
         dependency_object = (
-            ROOT / "lean/.lake/build/lib/lean"
-            / f"{dependency.replace('.', '/')}.olean"
+            ROOT / "lean/.lake/build/lib/lean" / f"{dependency.replace('.', '/')}.olean"
         )
         if (
             module_needs_build(dependency)
