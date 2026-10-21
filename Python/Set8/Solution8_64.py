@@ -367,13 +367,28 @@ class TruncatedTagOracle:
         self.__key = bytes(key)
         h = authentication_key(key)
         self.__effects = tuple(apply_rows(item, h) for item in variable_maps())
+        self.__previous_tweak = 0
+        self.__previous_effect = 0
+        self.__delta_effects: dict[int, int] = {}
         self.queries = 0
 
     def accepts_tweak(self, tweak: int) -> bool:
         if not 0 < tweak < 1 << VARIABLES:
             raise ValueError("tweak must be a nonzero editable-bit vector")
         self.queries += 1
-        return _xor_selected(self.__effects, tweak) & ((1 << TAG_BITS) - 1) == 0
+        # The secret effect is linear: E(t) = E(previous) ^ E(t ^ previous).
+        # Gray-code queries repeat few deltas, so cache only those effects.
+        delta = tweak ^ self.__previous_tweak
+        delta_effect = self.__delta_effects.get(delta)
+        if delta_effect is None:
+            delta_effect = _xor_selected(self.__effects, delta)
+            if len(self.__delta_effects) >= 256:
+                self.__delta_effects.clear()
+            self.__delta_effects[delta] = delta_effect
+        effect = self.__previous_effect ^ delta_effect
+        self.__previous_tweak = tweak
+        self.__previous_effect = effect
+        return effect & ((1 << TAG_BITS) - 1) == 0
 
     def authenticate(self, packet: GcmPacket) -> bool:
         return authenticate(self.__key, packet)

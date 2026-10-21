@@ -10,6 +10,9 @@ internal sealed class TruncatedTagOracle
 {
     private readonly byte[] key;
     private readonly UInt128[] effects;
+    private readonly Dictionary<BigInteger, UInt128> deltaEffects = new();
+    private BigInteger previousTweak;
+    private UInt128 previousDifference;
     public long Queries { get; private set; }
 
     internal TruncatedTagOracle(byte[] key, GcmPacket baseline)
@@ -26,12 +29,22 @@ internal sealed class TruncatedTagOracle
         if (tweak <= 0 || tweak >= BigInteger.One << Solution8_64.Variables)
             throw new ArgumentException("Tweak must be a nonzero editable-bit vector.");
         Queries++;
-        UInt128 difference = 0;
-        for (int index = 0; tweak > 0; index++, tweak >>= 1)
+        // The secret effect is linear: E(t) = E(previous) ^ E(t ^ previous).
+        // Gray-code queries reuse a small set of deltas.
+        BigInteger delta = tweak ^ previousTweak;
+        if (!deltaEffects.TryGetValue(delta, out UInt128 deltaEffect))
         {
-            if (!tweak.IsEven)
-                difference ^= effects[index];
+            BigInteger remaining = delta;
+            for (int index = 0; remaining > 0; index++, remaining >>= 1)
+                if (!remaining.IsEven)
+                    deltaEffect ^= effects[index];
+            if (deltaEffects.Count >= 256)
+                deltaEffects.Clear();
+            deltaEffects.Add(delta, deltaEffect);
         }
+        UInt128 difference = previousDifference ^ deltaEffect;
+        previousTweak = tweak;
+        previousDifference = difference;
         return (uint)difference == 0;
     }
 

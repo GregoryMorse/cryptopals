@@ -71,6 +71,7 @@ internal static class Set8Checks
         Check(zeroKey == 0 && nonzeroKey == 1 && zeroQueries == 1 &&
             nonzeroQueries == 1 && probeCalls == 1,
             "rank-127 probe distinguishes zero from the remaining key direction");
+        CheckTruncatedOracleDeltaCache();
         Check(Solution8_57.Challenge57(), "small-subgroup confinement");
         Check(Solution8_58.Challenge58(), "Pollard kangaroo");
         Check(Solution8_59.Challenge59(), "invalid elliptic curves");
@@ -364,6 +365,41 @@ internal static class Set8Checks
     private static void Check(bool condition, string label)
     {
         if (!condition) throw new InvalidOperationException("Set 8 failed: " + label);
+    }
+
+    internal static void CheckTruncatedOracleDeltaCache()
+    {
+        byte[] key = Solution8_63.Key, nonce = Solution8_63.Nonce;
+        GcmPacket baseline = ManualGcm.Encrypt(key, nonce, new byte[16], tagBits: 32);
+        TruncatedTagOracle oracle = new(key, baseline);
+        UInt128 h = ManualGcm.AuthenticationKey(key);
+        UInt128[] effects = Solution8_64.VariableMaps()
+            .Select(mapping => BinaryMatrix.Apply(mapping, h)).ToArray();
+        BigInteger[] basis = Enumerable.Range(0, 5)
+            .Select(index => (BigInteger.One << index) | (BigInteger.One << (512 + 128 * index)))
+            .ToArray();
+        BigInteger tweak = 0;
+        for (int selection = 1; selection < 1 << basis.Length; selection++)
+        {
+            int bit = BitOperations.TrailingZeroCount((uint)selection);
+            tweak ^= basis[bit];
+            UInt128 expected = 0;
+            BigInteger remaining = tweak;
+            for (int index = 0; remaining > 0; index++, remaining >>= 1)
+                if (!remaining.IsEven)
+                    expected ^= effects[index];
+            Check(oracle.Accepts(tweak) == ((uint)expected == 0),
+                "cached truncated-tag oracle matches stateless field effect");
+        }
+        bool invalid = false;
+        try { oracle.Accepts(BigInteger.Zero); }
+        catch (ArgumentException) { invalid = true; }
+        Check(invalid && oracle.Queries == 31,
+            "invalid tweak leaves truncated-tag oracle state unchanged");
+        BigInteger jump = (BigInteger.One << 2175) | (BigInteger.One << 128) | 17;
+        UInt128 jumpEffect = effects[0] ^ effects[4] ^ effects[128] ^ effects[2175];
+        Check(oracle.Accepts(jump) == ((uint)jumpEffect == 0) && oracle.Queries == 32,
+            "non-Gray tweak recomputes its cached effect correctly");
     }
 
     internal static void CheckP256CarryFault()

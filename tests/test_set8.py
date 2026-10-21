@@ -1128,6 +1128,46 @@ def test_gcm65_affine_rejection_receipt_matches_hosts_and_lean():
     verify_lean_literals(stored)
 
 
+def test_truncated_oracle_reuses_gray_deltas(monkeypatch):
+    baseline = encrypt(
+        truncated_gcm.KEY,
+        truncated_gcm.NONCE,
+        bytes(16),
+        tag_bits=truncated_gcm.TAG_BITS,
+    )
+    oracle = truncated_gcm.TruncatedTagOracle(truncated_gcm.KEY, baseline)
+    h = truncated_gcm.authentication_key(truncated_gcm.KEY)
+    effects = tuple(
+        apply_rows(mapping, h) for mapping in truncated_gcm.variable_maps()
+    )
+    stateless = truncated_gcm._xor_selected
+    evaluations = 0
+
+    def counted(values, selector):
+        nonlocal evaluations
+        evaluations += 1
+        return stateless(values, selector)
+
+    monkeypatch.setattr(truncated_gcm, "_xor_selected", counted)
+    basis = tuple((1 << index) | (1 << (512 + 128 * index)) for index in range(5))
+    tweak = 0
+    for selection in range(1, 1 << len(basis)):
+        bit = (selection & -selection).bit_length() - 1
+        tweak ^= basis[bit]
+        expected = stateless(effects, tweak) & ((1 << truncated_gcm.TAG_BITS) - 1) == 0
+        assert oracle.accepts_tweak(tweak) == expected
+    assert oracle.queries == 31
+    assert evaluations == len(basis)
+
+    with pytest.raises(ValueError):
+        oracle.accepts_tweak(0)
+    assert oracle.queries == 31
+    arbitrary = (1 << 2175) | (1 << 128) | 17
+    expected = stateless(effects, arbitrary) & ((1 << truncated_gcm.TAG_BITS) - 1) == 0
+    assert oracle.accepts_tweak(arbitrary) == expected
+    assert oracle.queries == 32
+
+
 def test_full_scale_truncated_gcm_and_affine_extension():
     recovered = truncated_gcm.solve()
     assert recovered.final_rank == 127
