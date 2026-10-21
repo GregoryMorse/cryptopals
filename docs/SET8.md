@@ -2004,8 +2004,10 @@ wraparound. Python and C# now also compare the twist ladder with independent
 affine twist arithmetic at its order boundary and at the maximum accepted
 128-bit scalar. The full C# Set 8 check passed with these comparisons.
 The twist-side oracle-tag interpretation and a source-level proof that the Python and C# loops implement the Lean host-shaped model remain open.
-Challenge 64 performs the complete oracle attack and is cached within a process
-so Challenge 65 can reuse its result.
+Challenge 64 performs the complete oracle attack and caches its result within a
+process for repeated Challenge 64 checks. Challenge 65 runs the recovery again
+against its own victim's full-length packet; it cannot reuse a result from a
+different oracle or key.
 
 The independent [Python](../Python/Set8/schoof.py) and
 [C#](../CSharp/Set8/Schoof.cs) Schoof counters compute a curve order from the

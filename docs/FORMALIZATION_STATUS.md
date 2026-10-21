@@ -5860,8 +5860,10 @@ both languages and the official C# run pass.
 published deterministic fault predicate independently; Python and C# no
 longer read the victim oracle's predicate or implementation mode. The
 79-query fixed fixture, complete premise-free Lean certificate, finite
-probe receipt, and manual SHA-256 route pass. The all-secret search-exhaustion
-guarantee remains open.
+probe receipt, and manual SHA-256 route pass. The abstract bounded-log fallback
+proves zero exhaustion for every canonical 32-bit scalar on the published base
+point. Literal Python/C# search-loop and curve-arithmetic refinement remain
+open.
 
 **Challenge 59 certified SEA exercise (2026-10-20):** Both challenge checks
 now count a smooth curve over `F_1009` through the standalone certified SEA
