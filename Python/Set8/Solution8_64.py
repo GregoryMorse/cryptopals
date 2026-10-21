@@ -361,6 +361,11 @@ class TruncatedTagOracle:
     """
 
     def __init__(self, key: bytes, packet: GcmPacket):
+        if (
+            len(packet.ciphertext) != 16 * MESSAGE_BLOCKS
+            or len(packet.tag) * 8 != TAG_BITS
+        ):
+            raise ValueError("baseline needs 2^17 full blocks and a 32-bit tag")
         if not authenticate(key, packet):
             raise ValueError("baseline packet must authenticate")
         self.packet = packet

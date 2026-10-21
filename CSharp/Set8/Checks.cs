@@ -370,7 +370,14 @@ internal static class Set8Checks
     internal static void CheckTruncatedOracleDeltaCache()
     {
         byte[] key = Solution8_63.Key, nonce = Solution8_63.Nonce;
-        GcmPacket baseline = ManualGcm.Encrypt(key, nonce, new byte[16], tagBits: 32);
+        GcmPacket baseline = ManualGcm.Encrypt(key, nonce,
+            new byte[16 * Solution8_64.MessageBlocks], [1, 2, 3], tagBits: 32);
+        GcmPacket shortBaseline = ManualGcm.Encrypt(key, nonce,
+            new byte[16], [1, 2, 3], tagBits: 32);
+        bool rejectedShort = false;
+        try { _ = new TruncatedTagOracle(key, shortBaseline); }
+        catch (ArgumentException) { rejectedShort = true; }
+        Check(rejectedShort, "truncated oracle rejects a baseline shorter than 2^17 blocks");
         TruncatedTagOracle oracle = new(key, baseline);
         UInt128 h = ManualGcm.AuthenticationKey(key);
         UInt128[] effects = Solution8_64.VariableMaps()
@@ -400,6 +407,11 @@ internal static class Set8Checks
         UInt128 jumpEffect = effects[0] ^ effects[4] ^ effects[128] ^ effects[2175];
         Check(oracle.Accepts(jump) == ((uint)jumpEffect == 0) && oracle.Queries == 32,
             "non-Gray tweak recomputes its cached effect correctly");
+        GcmPacket candidate = new(baseline.Nonce,
+            Solution8_64.ApplyTweak(baseline.Ciphertext, jump),
+            baseline.Aad, baseline.Tag);
+        Check(oracle.Authenticate(candidate) == ((uint)jumpEffect == 0),
+            "cached effect agrees with full GCM authentication and associated data");
     }
 
     internal static void CheckP256CarryFault()

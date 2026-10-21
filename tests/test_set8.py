@@ -1132,9 +1132,19 @@ def test_truncated_oracle_reuses_gray_deltas(monkeypatch):
     baseline = encrypt(
         truncated_gcm.KEY,
         truncated_gcm.NONCE,
-        bytes(16),
+        bytes(16 * truncated_gcm.MESSAGE_BLOCKS),
+        aad=b"frame",
         tag_bits=truncated_gcm.TAG_BITS,
     )
+    short_baseline = encrypt(
+        truncated_gcm.KEY,
+        truncated_gcm.NONCE,
+        bytes(16),
+        aad=b"frame",
+        tag_bits=truncated_gcm.TAG_BITS,
+    )
+    with pytest.raises(ValueError, match="2\\^17 full blocks"):
+        truncated_gcm.TruncatedTagOracle(truncated_gcm.KEY, short_baseline)
     oracle = truncated_gcm.TruncatedTagOracle(truncated_gcm.KEY, baseline)
     h = truncated_gcm.authentication_key(truncated_gcm.KEY)
     effects = tuple(
@@ -1166,6 +1176,13 @@ def test_truncated_oracle_reuses_gray_deltas(monkeypatch):
     expected = stateless(effects, arbitrary) & ((1 << truncated_gcm.TAG_BITS) - 1) == 0
     assert oracle.accepts_tweak(arbitrary) == expected
     assert oracle.queries == 32
+    candidate = truncated_gcm.GcmPacket(
+        baseline.nonce,
+        truncated_gcm._apply_tweak(baseline.ciphertext, arbitrary),
+        baseline.aad,
+        baseline.tag,
+    )
+    assert expected == oracle.authenticate(candidate)
 
 
 def test_full_scale_truncated_gcm_and_affine_extension():
@@ -1522,7 +1539,11 @@ def test_results_match_independent_csharp_implementations(csharp_cli):
             "affine_accepted": c65.affine_attempt.accepted,
             "fallback": c65.used_fallback,
         },
-        "challenge66": {"recovered": str(c66.recovered), "queries": c66.oracle_queries},
+        "challenge66": {
+            "recovered": str(c66.recovered),
+            "queries": c66.oracle_queries,
+            "offline_fallback": c66.used_offline_fallback,
+        },
     }
     actual = subprocess.run(
         [*csharp_cli, "--set", "8", "--json"],

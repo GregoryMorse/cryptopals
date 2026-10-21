@@ -17,6 +17,9 @@ internal sealed class TruncatedTagOracle
 
     internal TruncatedTagOracle(byte[] key, GcmPacket baseline)
     {
+        if (baseline.Ciphertext.Length != 16 * Solution8_64.MessageBlocks ||
+            baseline.Tag.Length * 8 != Solution8_64.TagBits)
+            throw new ArgumentException("Baseline needs 2^17 full blocks and a 32-bit tag.");
         if (!ManualGcm.Authenticate(key, baseline))
             throw new ArgumentException("Baseline packet must authenticate.");
         this.key = key.ToArray();
