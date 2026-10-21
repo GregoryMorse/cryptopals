@@ -33817,3 +33817,19 @@ needs = ['Timing32FixtureEntropy', 'Timing32UniformWord']
 [[lean_lib]]
 name = 'AuditTiming32SamplerExhaustion'
 needs = ['Timing32SamplerExhaustion']
+
+[[lean_lib]]
+name = 'Timing32ShuffleNoiseLaw'
+needs = []
+
+[[lean_lib]]
+name = 'AuditTiming32ShuffleNoiseLaw'
+needs = ['Timing32ShuffleNoiseLaw']
+
+[[lean_lib]]
+name = 'Timing32SourceShuffleNoise'
+needs = ['Timing32ShuffleInvariant', 'Timing32ShuffleNoiseLaw']
+
+[[lean_lib]]
+name = 'AuditTiming32SourceShuffleNoise'
+needs = ['Timing32SourceShuffleNoise']

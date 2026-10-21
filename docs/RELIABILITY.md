@@ -287,6 +287,15 @@ bound, and proves each accepted residue has exactly the same frequency.
 identifies the source-shaped 256-attempt exhaustion event and bounds it by
 `2^-256` under independent uniform word laws. The dynamic call sequence and
 adaptive per-score Bernoulli product law still need the 03c.2 source bridge.
+[`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
+proves by a finite table bijection that relabeling independent uniform slot
+noise by any fixed sequence of 1,025 candidate permutations preserves every
+event count; even an uneven independent distribution over shuffle orders
+cannot bias those counts. [`Timing32SourceShuffleNoise.lean`](../lean/Timing32SourceShuffleNoise.lean)
+constructs the required slot-to-byte equivalence from the source-shaped
+Fisher–Yates invariant. The remaining link is the actual dynamic entropy
+stream's conditional independence across bounded sampler calls and adaptive
+prefixes.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the
