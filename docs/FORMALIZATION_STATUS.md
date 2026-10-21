@@ -5951,6 +5951,17 @@ axioms; the actual-cell module currently requires `-M2560`. These exact
 x/y prefixes are sufficient input for the pending quotient-equation
 comparison at exponents `-5,-4,-3`.
 
+**Challenge 64 host Gray accumulator (2026-10-21):**
+[`GCM64HostGrayAccumulator`](../lean/GCM64HostGrayAccumulator.lean)
+proves that the 17-bit lowest-set-bit index used by the Python and C# Gray
+loops is the trailing-zero index, and that their running XOR accumulator
+equals the selected Gray combination at every index below `2^17`. The
+bounded natural-number version reaches a full-tag accepted, nonzero-rank
+tweak within 131,071 queries under the certified-window premises. All seven
+new public theorems pass their focused axiom audit. The actual host selector
+still needs a proof that it always supplies those premises; the global
+Challenge 64 query cap therefore remains open.
+
 **Challenge 64/65 packed scan and rank (2026-10-21):**
 `GCM64PackedGrayWindow.universal_packed_gray_full_tag_progress` now proves
 the complete mathematical one-round result for arbitrary independent
