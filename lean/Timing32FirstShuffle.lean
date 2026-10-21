@@ -643,6 +643,26 @@ theorem first_shuffle_all_draws_accepted :
   rw [first_shuffle_words]
   decide +kernel
 
+theorem first_shuffle_sampler_draw (draw : Nat) (hd : draw < 255) :
+    fixtureBelow firstShuffleStream
+      (0 + 4 * draw) (256 - draw) 256 =
+      some (firstShuffleWords[draw]! % (256 - draw),
+        0 + 4 * (draw + 1)) := by
+  apply timing_shuffle_below_at firstShuffleStream
+    0 draw 255 firstShuffleWords hd
+    first_shuffle_all_draws_accepted
+  rw [first_shuffle_source_words]
+  simp [hd]
+
+theorem first_shuffle_offset_run :
+    timingShuffleOffsetRun firstShuffleStream
+      0 0 255 = some (0 + 1020) := by
+  apply timing_shuffle_full_run firstShuffleStream
+    0 firstShuffleWords first_shuffle_all_draws_accepted
+  intro draw hd
+  rw [first_shuffle_source_words]
+  simp [hd]
+
 theorem first_shuffle_order :
     (timingShuffleOrder firstShuffleWords).toList =
       [25, 149, 46, 4, 200, 107, 240, 174, 53, 9,
@@ -681,5 +701,23 @@ theorem first_shuffle_selected :
       25 := by
   rw [first_shuffle_words]
   decide +kernel
+
+theorem first_shuffle_full_stream_run :
+    timingShuffleOffsetRun (fixtureStream (ascii "Timing attacker") 34)
+      0 0 255 = some 1020 := by
+  simpa [first_shuffle_stream_source] using first_shuffle_offset_run
+
+theorem first_shuffle_long_stream_run :
+    timingShuffleOffsetRun (fixtureStream (ascii "Timing attacker") 66)
+      0 0 255 = some 1020 := by
+  have hw : ∀ draw < 255, firstShuffleWords[draw]! =
+      timingShuffleWord (fixtureStream (ascii "Timing attacker") 66)
+        0 draw := by
+    intro draw hd
+    rw [first_shuffle_source_words, first_shuffle_stream_source]
+    simpa [hd] using (timing_shuffle_word_stream_extension
+      (ascii "Timing attacker") 34 32 0 draw (by omega)).symm
+  exact timing_shuffle_full_run _ _ firstShuffleWords
+    first_shuffle_all_draws_accepted hw
 
 end Cryptopals.NoisyTiming

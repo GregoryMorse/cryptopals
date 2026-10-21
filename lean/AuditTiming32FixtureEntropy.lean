@@ -23,6 +23,12 @@ import Timing32FixtureEntropy
 #print axioms Cryptopals.NoisyTiming.fixture_below_first
 #print axioms Cryptopals.NoisyTiming.fixture_below_second
 #print axioms Cryptopals.NoisyTiming.fixture_below_result_lt
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_below_at
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_word_segment
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_word_stream_extension
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_offset_run_correct
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_full_run
+#print axioms Cryptopals.NoisyTiming.timing_shuffle_full_run_segment
 #print axioms Cryptopals.NoisyTiming.timing_shuffle_advance_append
 #print axioms Cryptopals.NoisyTiming.timing_shuffle_advance_flatten
 #print axioms Cryptopals.NoisyTiming.timing_noise_counter_zero

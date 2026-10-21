@@ -220,12 +220,109 @@ counter stream without rebuilding its preceding prefix. -/
 def timingShuffleWord (stream : List Byte) (base draw : Nat) : Nat :=
   fixtureWord32 (fixtureRead stream (base + 4 * draw) 4)
 
+theorem timing_shuffle_word_segment (seed : List Byte)
+    (start blocks base draw : Nat)
+    (h : base + 4 * draw + 4 ≤ 32 * blocks) :
+    timingShuffleWord (fixtureStream seed (start + blocks))
+      (32 * start + base) draw =
+      timingShuffleWord (fixtureSegment seed start blocks) base draw := by
+  unfold timingShuffleWord
+  rw [← fixture_read_segment seed start blocks]
+  rw [fixture_read_nested _ _ _ _ _ h]
+  congr 1
+  congr 1
+  omega
+
+theorem timing_shuffle_word_stream_extension (seed : List Byte)
+    (short extra base draw : Nat)
+    (h : base + 4 * draw + 4 ≤ 32 * short) :
+    timingShuffleWord (fixtureStream seed (short + extra)) base draw =
+      timingShuffleWord (fixtureStream seed short) base draw := by
+  unfold timingShuffleWord
+  rw [fixture_stream_add]
+  rw [fixture_read_append_prefix (h := by
+    rw [fixture_stream_length]
+    omega)]
+
 def timingShuffleChunk (stream : List Byte) (base start count : Nat) : List Nat :=
   (List.range count).map fun step => timingShuffleWord stream base (start + step)
 
 def timingShuffleAccepts (draws : List Nat) : Bool :=
   (List.range 255).all fun draw =>
     draws[draw]! < 2 ^ 32 - 2 ^ 32 % (256 - draw)
+
+/-- A certified accepted shuffle word follows the host rejection sampler's
+first-accept branch and consumes exactly four bytes. -/
+theorem timing_shuffle_below_at (stream : List Byte) (base draw tries : Nat)
+    (draws : List Nat) (hd : draw < 255)
+    (ha : timingShuffleAccepts draws = true)
+    (hw : draws[draw]! = timingShuffleWord stream base draw) :
+    fixtureBelow stream (base + 4 * draw) (256 - draw) (tries + 1) =
+      some (draws[draw]! % (256 - draw), base + 4 * (draw + 1)) := by
+  have h := (List.all_eq_true.mp ha) draw (List.mem_range.mpr hd)
+  have haccept : timingShuffleWord stream base draw <
+      2 ^ 32 - 2 ^ 32 % (256 - draw) := by
+    have hp : draws[draw]! < 2 ^ 32 - 2 ^ 32 % (256 - draw) := by
+      simpa [timingShuffleAccepts] using h
+    simpa [hw] using hp
+  have hfirst := fixture_below_first stream (base + 4 * draw)
+    (256 - draw) tries haccept
+  rw [hw]
+  simpa [timingShuffleWord, Nat.mul_add, Nat.add_assoc] using hfirst
+
+/-- The finite sampler schedule stops at the first failed `below` call;
+its output is the byte offset after all requested shuffle draws. -/
+def timingShuffleOffsetRun (stream : List Byte) (offset draw remaining : Nat) :
+    Option Nat :=
+  match remaining with
+  | 0 => some offset
+  | remaining + 1 =>
+      match fixtureBelow stream offset (256 - draw) 256 with
+      | none => none
+      | some (_, next) =>
+          timingShuffleOffsetRun stream next (draw + 1) remaining
+
+theorem timing_shuffle_offset_run_correct (stream : List Byte) (base : Nat)
+    (draws : List Nat) (ha : timingShuffleAccepts draws = true)
+    (hw : ∀ draw < 255, draws[draw]! = timingShuffleWord stream base draw)
+    (start remaining : Nat) (hsum : start + remaining = 255) :
+    timingShuffleOffsetRun stream (base + 4 * start) start remaining =
+      some (base + 4 * 255) := by
+  induction remaining generalizing start with
+  | zero =>
+      have hstart : start = 255 := by omega
+      subst start
+      rfl
+  | succ rest ih =>
+      have hd : start < 255 := by omega
+      have hnext : start + 1 + rest = 255 := by omega
+      have hfirst := timing_shuffle_below_at stream base start 255 draws hd
+        ha (hw start hd)
+      have htail := ih (start + 1) hnext
+      simp only [timingShuffleOffsetRun]
+      rw [hfirst]
+      simpa [Nat.mul_add, Nat.add_assoc] using htail
+
+theorem timing_shuffle_full_run (stream : List Byte) (base : Nat)
+    (draws : List Nat) (ha : timingShuffleAccepts draws = true)
+    (hw : ∀ draw < 255, draws[draw]! = timingShuffleWord stream base draw) :
+    timingShuffleOffsetRun stream base 0 255 = some (base + 1020) := by
+  simpa using timing_shuffle_offset_run_correct stream base draws ha hw 0 255
+    (by decide)
+
+theorem timing_shuffle_full_run_segment (seed : List Byte)
+    (start blocks base : Nat) (draws : List Nat)
+    (hfit : base + 1020 ≤ 32 * blocks)
+    (ha : timingShuffleAccepts draws = true)
+    (hw : ∀ draw < 255,
+      draws[draw]! = timingShuffleWord (fixtureSegment seed start blocks) base draw) :
+    timingShuffleOffsetRun (fixtureStream seed (start + blocks))
+      (32 * start + base) 0 255 =
+      some (32 * start + base + 1020) := by
+  apply timing_shuffle_full_run _ _ draws ha
+  intro draw hd
+  rw [hw draw hd]
+  exact (timing_shuffle_word_segment seed start blocks base draw (by omega)).symm
 
 def timingShuffleStep (state : Array Nat × Nat) (word : Nat) : Array Nat × Nat :=
   let (order, draw) := state

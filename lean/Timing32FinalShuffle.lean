@@ -625,6 +625,26 @@ theorem final_shuffle_all_draws_accepted :
   rw [final_shuffle_words]
   decide +kernel
 
+theorem final_shuffle_sampler_draw (draw : Nat) (hd : draw < 255) :
+    fixtureBelow (fixtureSegment (ascii "Timing attacker") 39365 33)
+      (20 + 4 * draw) (256 - draw) 256 =
+      some (finalShuffleWords[draw]! % (256 - draw),
+        20 + 4 * (draw + 1)) := by
+  apply timing_shuffle_below_at (fixtureSegment (ascii "Timing attacker") 39365 33)
+    20 draw 255 finalShuffleWords hd
+    final_shuffle_all_draws_accepted
+  rw [final_shuffle_source_words]
+  simp [hd]
+
+theorem final_shuffle_offset_run :
+    timingShuffleOffsetRun (fixtureSegment (ascii "Timing attacker") 39365 33)
+      20 0 255 = some (20 + 1020) := by
+  apply timing_shuffle_full_run (fixtureSegment (ascii "Timing attacker") 39365 33)
+    20 finalShuffleWords final_shuffle_all_draws_accepted
+  intro draw hd
+  rw [final_shuffle_source_words]
+  simp [hd]
+
 theorem final_shuffle_order :
     (timingShuffleOrder finalShuffleWords).toList =
       [40, 129, 93, 56, 62, 219, 82, 73, 153, 187,
@@ -663,6 +683,21 @@ theorem final_shuffle_selected :
       174 := by
   rw [final_shuffle_words]
   decide +kernel
+
+theorem final_shuffle_full_stream_run :
+    timingShuffleOffsetRun (fixtureStream (ascii "Timing attacker")
+      39398) 1259700 0 255 =
+      some (1259700 + 1020) := by
+  have hw : ∀ draw < 255, finalShuffleWords[draw]! =
+      timingShuffleWord (fixtureSegment (ascii "Timing attacker")
+        39365 33) 20 draw := by
+    intro draw hd
+    rw [final_shuffle_source_words]
+    simp [hd]
+  simpa using timing_shuffle_full_run_segment
+    (ascii "Timing attacker") 39365
+    33 20 finalShuffleWords
+    (by decide) final_shuffle_all_draws_accepted hw
 
 theorem final_shuffle_control_at_26 :
     (timingShuffleOrder finalShuffleWords)[25]! ^^^ 128 = 46 := by

@@ -645,6 +645,26 @@ theorem second_shuffle_all_draws_accepted :
   rw [second_shuffle_words]
   decide +kernel
 
+theorem second_shuffle_sampler_draw (draw : Nat) (hd : draw < 255) :
+    fixtureBelow secondShuffleStream
+      (28 + 4 * draw) (256 - draw) 256 =
+      some (secondShuffleWords[draw]! % (256 - draw),
+        28 + 4 * (draw + 1)) := by
+  apply timing_shuffle_below_at secondShuffleStream
+    28 draw 255 secondShuffleWords hd
+    second_shuffle_all_draws_accepted
+  rw [second_shuffle_source_words]
+  simp [hd]
+
+theorem second_shuffle_offset_run :
+    timingShuffleOffsetRun secondShuffleStream
+      28 0 255 = some (28 + 1020) := by
+  apply timing_shuffle_full_run secondShuffleStream
+    28 secondShuffleWords second_shuffle_all_draws_accepted
+  intro draw hd
+  rw [second_shuffle_source_words]
+  simp [hd]
+
 theorem second_shuffle_order :
     (timingShuffleOrder secondShuffleWords).toList =
       [70, 85, 8, 72, 61, 102, 197, 142, 15, 84,
@@ -683,5 +703,20 @@ theorem second_shuffle_selected :
       70 := by
   rw [second_shuffle_words]
   decide +kernel
+
+theorem second_shuffle_full_stream_run :
+    timingShuffleOffsetRun (fixtureStream (ascii "Timing attacker")
+      66) 1020 0 255 =
+      some (1020 + 1020) := by
+  have hw : ∀ draw < 255, secondShuffleWords[draw]! =
+      timingShuffleWord (fixtureSegment (ascii "Timing attacker")
+        31 35) 28 draw := by
+    intro draw hd
+    rw [second_shuffle_source_words, second_shuffle_stream_source]
+    simp [hd]
+  simpa using timing_shuffle_full_run_segment
+    (ascii "Timing attacker") 31
+    35 28 secondShuffleWords
+    (by decide) second_shuffle_all_draws_accepted hw
 
 end Cryptopals.NoisyTiming

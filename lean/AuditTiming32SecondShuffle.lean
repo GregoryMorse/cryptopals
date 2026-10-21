@@ -20,5 +20,8 @@ import Timing32SecondShuffle
 #print axioms Cryptopals.NoisyTiming.second_shuffle_source_words
 #print axioms Cryptopals.NoisyTiming.second_shuffle_words
 #print axioms Cryptopals.NoisyTiming.second_shuffle_all_draws_accepted
+#print axioms Cryptopals.NoisyTiming.second_shuffle_sampler_draw
+#print axioms Cryptopals.NoisyTiming.second_shuffle_offset_run
 #print axioms Cryptopals.NoisyTiming.second_shuffle_order
 #print axioms Cryptopals.NoisyTiming.second_shuffle_selected
+#print axioms Cryptopals.NoisyTiming.second_shuffle_full_stream_run

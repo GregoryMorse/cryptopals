@@ -1,0 +1,3 @@
+import Timing32FirstTwoShuffles
+
+#print axioms Cryptopals.NoisyTiming.first_two_shuffle_offset_run

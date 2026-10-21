@@ -248,6 +248,26 @@ def render(window: Window) -> tuple[str, str]:
             f"  rw [{name}_shuffle_words]",
             "  decide +kernel",
             "",
+            f"theorem {name}_shuffle_sampler_draw (draw : Nat) (hd : draw < 255) :",
+            f"    fixtureBelow {window.stream}",
+            f"      ({window.base} + 4 * draw) (256 - draw) 256 =",
+            f"      some ({word_def}[draw]! % (256 - draw),",
+            f"        {window.base} + 4 * (draw + 1)) := by",
+            f"  apply timing_shuffle_below_at {window.stream}",
+            f"    {window.base} draw 255 {word_def} hd",
+            f"    {name}_shuffle_all_draws_accepted",
+            f"  rw [{name}_shuffle_source_words]",
+            "  simp [hd]",
+            "",
+            f"theorem {name}_shuffle_offset_run :",
+            f"    timingShuffleOffsetRun {window.stream}",
+            f"      {window.base} 0 255 = some ({window.base} + 1020) := by",
+            f"  apply timing_shuffle_full_run {window.stream}",
+            f"    {window.base} {word_def} {name}_shuffle_all_draws_accepted",
+            "  intro draw hd",
+            f"  rw [{name}_shuffle_source_words]",
+            "  simp [hd]",
+            "",
             f"theorem {name}_shuffle_order :",
             f"    (timingShuffleOrder {word_def}).toList =",
             "      " + lean_list(order, 10) + " := by",
@@ -270,10 +290,66 @@ def render(window: Window) -> tuple[str, str]:
         f"{name}_shuffle_source_words",
         f"{name}_shuffle_words",
         f"{name}_shuffle_all_draws_accepted",
+        f"{name}_shuffle_sampler_draw",
+        f"{name}_shuffle_offset_run",
         f"{name}_shuffle_order",
         f"{name}_shuffle_selected",
     ):
         audit.append(f"#print axioms Cryptopals.NoisyTiming.{label}")
+    global_base = 32 * window.start_block + window.base
+    full_blocks = window.start_block + window.block_count
+    if name == "first":
+        source.extend(
+            [
+                "theorem first_shuffle_full_stream_run :",
+                "    timingShuffleOffsetRun (fixtureStream "
+                '(ascii "Timing attacker") 34)',
+                "      0 0 255 = some 1020 := by",
+                "  simpa [first_shuffle_stream_source] using first_shuffle_offset_run",
+                "",
+                "theorem first_shuffle_long_stream_run :",
+                "    timingShuffleOffsetRun (fixtureStream "
+                '(ascii "Timing attacker") 66)',
+                "      0 0 255 = some 1020 := by",
+                "  have hw : ∀ draw < 255, firstShuffleWords[draw]! =",
+                '      timingShuffleWord (fixtureStream (ascii "Timing attacker") 66)',
+                "        0 draw := by",
+                "    intro draw hd",
+                "    rw [first_shuffle_source_words, first_shuffle_stream_source]",
+                "    simpa [hd] using (timing_shuffle_word_stream_extension",
+                '      (ascii "Timing attacker") 34 32 0 draw (by omega)).symm',
+                "  exact timing_shuffle_full_run _ _ firstShuffleWords",
+                "    first_shuffle_all_draws_accepted hw",
+                "",
+            ]
+        )
+    else:
+        source.extend(
+            [
+                f"theorem {name}_shuffle_full_stream_run :",
+                '    timingShuffleOffsetRun (fixtureStream (ascii "Timing attacker")',
+                f"      {full_blocks}) {global_base} 0 255 =",
+                f"      some ({global_base} + 1020) := by",
+                f"  have hw : ∀ draw < 255, {word_def}[draw]! =",
+                '      timingShuffleWord (fixtureSegment (ascii "Timing attacker")',
+                f"        {window.start_block} {window.block_count}) "
+                f"{window.base} draw := by",
+                "    intro draw hd",
+                f"    rw [{name}_shuffle_source_words"
+                + (", second_shuffle_stream_source]" if name == "second" else "]"),
+                "    simp [hd]",
+                "  simpa using timing_shuffle_full_run_segment",
+                f'    (ascii "Timing attacker") {window.start_block}',
+                f"    {window.block_count} {window.base} {word_def}",
+                f"    (by decide) {name}_shuffle_all_draws_accepted hw",
+                "",
+            ]
+        )
+    audit.append(f"#print axioms Cryptopals.NoisyTiming.{name}_shuffle_full_stream_run")
+    if name == "first":
+        audit.append(
+            "#print axioms Cryptopals.NoisyTiming.first_shuffle_long_stream_run"
+        )
     if name == "final":
         source.extend(
             [
