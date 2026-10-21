@@ -24,6 +24,61 @@ private theorem onehot_bit {width : Nat} (selected index : Fin width) :
     simp [same]
     omega
 
+/-- At any nonzero host selector, `selector & -selector` is exactly the
+    one-bit mask at its trailing-zero index, for arbitrary bit width. -/
+theorem lowbit_is_ctz_bit {width : Nat} (selection : BitVec width)
+    (nonzero : selection ≠ 0) :
+    selection &&& -selection =
+      (1 : BitVec width) <<< selection.ctz.toNat := by
+  have ctzBound : selection.ctz.toNat < width := by
+    simpa [BitVec.lt_def] using
+      (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero
+  let ctzIndex : Fin width := ⟨selection.ctz.toNat, ctzBound⟩
+  apply BitVec.eq_of_getLsbD_eq_iff.mpr
+  intro position inside
+  let index : Fin width := ⟨position, inside⟩
+  change (selection &&& -selection).getLsbD index.val =
+    (((1 : BitVec width) <<< ctzIndex.val).getLsbD index.val)
+  rw [onehot_bit ctzIndex index, BitVec.getLsbD_and,
+    BitVec.getLsbD_neg]
+  simp only [index.isLt, decide_true, Bool.true_and]
+  by_cases below : index.val < ctzIndex.val
+  · have bitZero := BitVec.getLsbD_false_of_lt_ctz
+      (x := selection) below
+    have positionBelow : position < selection.ctz.toNat := by
+      simpa [index, ctzIndex] using below
+    have different : position ≠ selection.ctz.toNat :=
+      Nat.ne_of_lt positionBelow
+    simp [bitZero, index, ctzIndex, different]
+  · by_cases same : index = ctzIndex
+    · subst index
+      have bitOne := BitVec.getLsbD_true_ctz_of_ne_zero nonzero
+      have noEarlier :
+          ¬∃ earlier < ctzIndex.val,
+            selection.getLsbD earlier = true := by
+        rintro ⟨earlier, before, yes⟩
+        have no := BitVec.getLsbD_false_of_lt_ctz
+          (x := selection) before
+        simp [no] at yes
+      have positionEq : position = selection.ctz.toNat :=
+        congrArg Fin.val same
+      have atPosition : selection.getLsbD position = true := by
+        simpa [positionEq] using bitOne
+      have noneBefore :
+          ¬∃ earlier < position, selection.getLsbD earlier = true := by
+        simpa [positionEq, ctzIndex] using noEarlier
+      simp [atPosition, noneBefore, same]
+    · have above : ctzIndex.val < index.val := by
+        have distinct : index.val ≠ ctzIndex.val :=
+          fun equal => same (Fin.ext equal)
+        omega
+      have bitOne := BitVec.getLsbD_true_ctz_of_ne_zero nonzero
+      have earlier :
+          ∃ bit < index.val, selection.getLsbD bit = true :=
+        ⟨ctzIndex.val, above, bitOne⟩
+      cases observed : selection.getLsbD index.val <;>
+        simp [earlier, same]
+
 def selectedXor {width output : Nat} (basis : Fin width → BitVec output)
     (selection : BitVec width) :
     List (Fin width) → BitVec output
