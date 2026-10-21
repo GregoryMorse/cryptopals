@@ -58,6 +58,8 @@ class FirstBabyTable:
     """First-insert point table with explicit linear probing and no dict hash."""
 
     def __init__(self, width: int) -> None:
+        if width < 1:
+            raise ValueError("baby table width must be positive")
         capacity = 1
         while capacity < 2 * width:
             capacity <<= 1
@@ -72,15 +74,22 @@ class FirstBabyTable:
 
     def insert_first(self, point: Point, index: int) -> None:
         slot = self._slot(point)
-        while self._slots[slot] is not None:
-            if self._slots[slot][0] == point:
+        for _ in range(len(self._slots)):
+            entry = self._slots[slot]
+            if entry is None:
+                self._slots[slot] = point, index
+                return
+            if entry[0] == point:
                 return
             slot = (slot + 1) & self._mask
-        self._slots[slot] = point, index
+        raise OverflowError("baby table is full")
 
     def lookup(self, point: Point) -> int | None:
         slot = self._slot(point)
-        while (entry := self._slots[slot]) is not None:
+        for _ in range(len(self._slots)):
+            entry = self._slots[slot]
+            if entry is None:
+                return None
             if entry[0] == point:
                 return entry[1]
             slot = (slot + 1) & self._mask

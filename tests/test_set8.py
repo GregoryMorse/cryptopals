@@ -1473,6 +1473,12 @@ def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
     assert [table.lookup(key) for key in (None, (0, 0), (8, 0), (16, 0))] == [
         0, 1, 2, None,
     ]
+    full_table = FirstBabyTable(1)
+    full_table.insert_first(None, 0)
+    full_table.insert_first((0, 0), 1)
+    assert full_table.lookup((8, 0)) is None
+    with pytest.raises(OverflowError, match="full"):
+        full_table.insert_first((8, 0), 2)
     with pytest.raises(ValueError, match="stated interval"):
         bounded_log(faults.BASE_POINT, target, 20)
     for secret in (1 << 31, (1 << 32) - 1):

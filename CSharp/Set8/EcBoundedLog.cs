@@ -16,6 +16,7 @@ internal static class EcBoundedLog
 
         internal FirstBabyTable(int width)
         {
+            if (width < 1) throw new ArgumentOutOfRangeException(nameof(width));
             int capacity = 1;
             while (capacity < checked(2 * width)) capacity = checked(capacity * 2);
             _keys = new EcLogKey?[capacity];
@@ -33,20 +34,26 @@ internal static class EcBoundedLog
         internal void InsertFirst(EcLogKey key, int index)
         {
             int slot = Slot(key);
-            while (_keys[slot] is EcLogKey existing)
+            for (int probes = 0; probes < _keys.Length; probes++)
             {
+                if (_keys[slot] is not EcLogKey existing)
+                {
+                    _keys[slot] = key;
+                    _indices[slot] = index;
+                    return;
+                }
                 if (existing == key) return;
                 slot = (slot + 1) & _mask;
             }
-            _keys[slot] = key;
-            _indices[slot] = index;
+            throw new InvalidOperationException("Baby table is full.");
         }
 
         internal bool TryGetValue(EcLogKey key, out int index)
         {
             int slot = Slot(key);
-            while (_keys[slot] is EcLogKey existing)
+            for (int probes = 0; probes < _keys.Length; probes++)
             {
+                if (_keys[slot] is not EcLogKey existing) break;
                 if (existing == key)
                 {
                     index = _indices[slot];
@@ -110,9 +117,16 @@ internal static class EcBoundedLog
         table.InsertFirst(first, 1);
         table.InsertFirst(second, 2);
         table.InsertFirst(first, 9);
+        FirstBabyTable full = new(1);
+        full.InsertFirst(infinity, 0);
+        full.InsertFirst(first, 1);
+        bool rejectsOverflow = false;
+        try { full.InsertFirst(second, 2); }
+        catch (InvalidOperationException) { rejectsOverflow = true; }
         return table.TryGetValue(infinity, out int zero) && zero == 0 &&
             table.TryGetValue(first, out int one) && one == 1 &&
             table.TryGetValue(second, out int two) && two == 2 &&
-            !table.TryGetValue(new(false, 16, 0), out _);
+            !table.TryGetValue(new(false, 16, 0), out _) &&
+            !full.TryGetValue(second, out _) && rejectsOverflow;
     }
 }
