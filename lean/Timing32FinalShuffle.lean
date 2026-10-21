@@ -152,6 +152,11 @@ theorem final_shuffle_chunk_224 :
     attacker_segment_39365_32, timing_attacker_final_block]
   decide +kernel
 
+theorem final_shuffle_source_words : finalShuffleWords =
+    (List.range 255).map (finalShuffleWord
+      (fixtureSegment (ascii "Timing attacker") 39365 33)) := by
+  rfl
+
 theorem final_shuffle_words : finalShuffleWords =
     [4106867393, 500242205, 360625070, 629876031, 888150770,
      2428687456, 2326603652, 1277625803, 552761143, 3251070556,

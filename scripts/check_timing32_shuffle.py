@@ -118,6 +118,11 @@ def certificate() -> tuple[str, str]:
         audit.append(f"#print axioms Cryptopals.NoisyTiming.{label}")
     source.extend(
         [
+            "theorem final_shuffle_source_words : finalShuffleWords =",
+            "    (List.range 255).map (finalShuffleWord",
+            '      (fixtureSegment (ascii "Timing attacker") 39365 33)) := by',
+            "  rfl",
+            "",
             "theorem final_shuffle_words : finalShuffleWords =",
             "    ["
             + ",\n     ".join(
@@ -144,6 +149,7 @@ def certificate() -> tuple[str, str]:
         ]
     )
     for label in (
+        "final_shuffle_source_words",
         "final_shuffle_words",
         "final_shuffle_all_draws_accepted",
         "final_shuffle_control_at_26",
