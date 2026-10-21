@@ -10,6 +10,7 @@ from functools import reduce
 from itertools import product
 from operator import xor
 from pathlib import Path
+from unittest.mock import patch
 
 import pytest
 
@@ -1459,6 +1460,11 @@ def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
         scale_manual((0, 0), 1)
     assert bounded_log(faults.BASE_POINT, target, 127) == 73
     assert bounded_log(faults.BASE_POINT, target, 127, manual=True) == 73
+    with patch(
+        "Python.Set8.ec_bounded_log.isqrt",
+        side_effect=AssertionError("manual route called the library square root"),
+    ):
+        assert bounded_log(faults.BASE_POINT, target, 127, manual=True) == 73
     table = FirstBabyTable(4)
     table.insert_first(None, 0)
     table.insert_first((0, 0), 1)

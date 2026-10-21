@@ -107,9 +107,7 @@ def bounded_log(base: Point, target: Point, upper: int, *, manual: bool = False)
     add = add_manual if manual else lambda left, right: WEIERSTRASS.add(
         left, right, validate=False
     )
-    width = integer_sqrt_manual(upper) + 1
-    if width != isqrt(upper) + 1:
-        raise ArithmeticError("manual and platform square roots disagreed")
+    width = (integer_sqrt_manual(upper) if manual else isqrt(upper)) + 1
     if manual:
         table = FirstBabyTable(width)
         insert, lookup = table.insert_first, table.lookup
