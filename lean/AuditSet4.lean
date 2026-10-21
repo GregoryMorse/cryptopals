@@ -78,6 +78,11 @@ import Solution4_32
 #print axioms Cryptopals.HMACTiming.best_recovers_unique
 #print axioms Cryptopals.HMACTiming.correct_next_byte_slower
 #print axioms Cryptopals.HMACTiming.recover_next_byte
+#print axioms Cryptopals.HMACTiming.recover_ideal_all_bytes
+#print axioms Cryptopals.HMACTiming.ideal_recovery_verified
+#print axioms Cryptopals.HMACTiming.ideal_full_scan_queries
+#print axioms Cryptopals.HMACTiming.sha1_tag_ideal_query_cap
+#print axioms Cryptopals.HMACTiming.ideal_hmac_decision
 
 -- Solution4_32
 #print axioms Cryptopals.NoisyTiming.paired_baseline_cancels

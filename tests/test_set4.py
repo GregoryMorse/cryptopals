@@ -398,9 +398,12 @@ def test_timing_comparison_has_exact_prefix_delay_and_strict_lengths():
     waits = []
     assert not insecure_compare(tag, b"x", 5000, waits.append)
     assert not waits
+    before = transport.queries
     assert recover_signature(transport) == tag
+    assert transport.queries - before <= 20 * 256 + 1
     manual_transport = VirtualTimingTransport(service, manual=True)
     assert recover_signature_manual(manual_transport) == tag
+    assert manual_transport.queries <= 20 * 256 + 1
     assert service.secure_verify_manual("foo", tag)
     with pytest.raises(ValueError):
         recover_signature(lambda _: TimingMeasurement(False, 0))

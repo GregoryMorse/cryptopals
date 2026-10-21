@@ -155,5 +155,87 @@ theorem recover_next_byte (prefixBytes expectedTail candidateTail : List Byte)
   intro candidate different
   exact Int.ofNat_lt.mpr (correct_next_byte_slower _ _ _ _ _ different _ _ positive)
 
+/-- The manual host route starts with twenty zero bytes and, at each
+position, ranks all 256 replacements while later bytes remain zero. -/
+def recoverIdeal (expected : List Byte) (baseline delay : Nat) :
+    (known remaining : List Byte) → List Byte
+  | known, [] => known
+  | known, _ :: rest =>
+      let selected := best (fun candidate =>
+        (elapsed expected
+          (known ++ candidate :: List.replicate rest.length 0)
+          baseline delay : Int)) 0 keys
+      recoverIdeal expected baseline delay (known ++ [selected]) rest
+
+theorem recover_ideal_all_bytes (known remaining : List Byte)
+    (baseline delay : Nat) (positive : 0 < delay) :
+    recoverIdeal (known ++ remaining) baseline delay known remaining =
+      known ++ remaining := by
+  induction remaining generalizing known with
+  | nil => simp [recoverIdeal]
+  | cons correct rest ih =>
+      have selected :
+          best (fun candidate =>
+            (elapsed (known ++ correct :: rest)
+              (known ++ candidate :: List.replicate rest.length 0)
+              baseline delay : Int)) 0 keys = correct :=
+        recover_next_byte known rest (List.replicate rest.length 0)
+          correct baseline delay positive
+      simp only [recoverIdeal, selected]
+      simpa [List.append_assoc] using ih (known ++ [correct])
+
+/-- Every accepted full-length tag is exact, and the finite ideal scan
+always produces one. Thus wrong-answer and no-answer events are empty. -/
+theorem ideal_recovery_verified (expected : List Byte)
+    (baseline delay : Nat) (positive : 0 < delay) :
+    let candidate := recoverIdeal expected baseline delay [] expected
+    candidate = expected ∧
+      prefixLength expected candidate = expected.length := by
+  dsimp
+  have exact := recover_ideal_all_bytes [] expected baseline delay positive
+  have recovered : recoverIdeal expected baseline delay [] expected = expected := by
+    simpa using exact
+  exact ⟨recovered, by rw [recovered]; exact matching_prefix_length expected⟩
+
+/-- The actual source's early verifier checks can only reduce this count:
+one complete 256-candidate scan per tag byte and one final verifier query. -/
+def idealFullScanQueries : List Byte → Nat
+  | [] => 1
+  | _ :: rest => 256 + idealFullScanQueries rest
+
+theorem ideal_full_scan_queries (expected : List Byte) :
+    idealFullScanQueries expected = 256 * expected.length + 1 := by
+  induction expected with
+  | nil => rfl
+  | cons _ rest ih =>
+      simp only [idealFullScanQueries, List.length_cons, ih]
+      omega
+
+theorem sha1_tag_ideal_query_cap (expected : List Byte)
+    (length : expected.length = 20) :
+    idealFullScanQueries expected = 5121 := by
+  rw [ideal_full_scan_queries, length]
+
+/-- For every HMAC key and message, ideal timing recovers the complete tag;
+the final verifier accepts it, and any early acceptance is the same tag. -/
+theorem ideal_hmac_decision (key message : List Byte)
+    (baseline delay : Nat) (positive : 0 < delay) :
+    let expected := stateBytes (hmac key message)
+    recoverIdeal expected baseline delay [] expected = expected ∧
+      idealFullScanQueries expected = 5121 ∧
+      (∀ candidate : List Byte,
+        candidate.length = 20 →
+        prefixLength expected candidate = 20 → candidate = expected) := by
+  dsimp
+  have length : (stateBytes (hmac key message)).length = 20 :=
+    state_bytes_length _
+  refine ⟨(ideal_recovery_verified _ baseline delay positive).1,
+    sha1_tag_ideal_query_cap _ length, ?_⟩
+  intro candidate candidateLength accepted
+  have sameLength : (stateBytes (hmac key message)).length = candidate.length :=
+    length.trans candidateLength.symm
+  exact ((full_prefix_iff_equal _ candidate sameLength).mp
+    (by simpa only [length] using accepted)).symm
+
 def run : IO Unit := IO.println "HMAC: a correct next byte uniquely maximizes ideal prefix timing."
 end Cryptopals.HMACTiming

@@ -172,6 +172,10 @@ internal static class Set4Checks
         }
         Check(!transport.Measure([]).Accepted, "Malformed tag length");
         Reject(() => TimingAttack.RecoverSignature(_ => new(false, 0)));
+        var ideal = new VirtualTimingTransport(service, manual: true);
+        byte[] recovered = TimingAttack.RecoverSignatureManual(ideal.Measure);
+        Check(recovered.SequenceEqual(correct) && ideal.Queries <= 20 * 256 + 1,
+            "Ideal full-tag recovery within finite query cap");
     }
     private static void Check4_32()
     {
