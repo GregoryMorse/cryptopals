@@ -2568,8 +2568,10 @@ It proves the outer loop's repeated squaring equals the field-word power
 used in the mathematical model, that OR-packed rows fit exactly in 128 bits,
 and that every cell in the first 32 rows is the corresponding cell of the
 certified dependency matrix. The full source basis is then assembled by both
-verified row-loop models for any bounded tweak. Its ten endpoints pass the
-`-M2048` axiom audit. The literal host collection/indexing and solver
+verified row-loop models for any bounded tweak. For each visible output row,
+Lean further proves **128-bit word equality** between the assembled host map
+and the packed dependency matrix acting on the tweak. All 12 public endpoints
+pass the `-M2048` axiom audit. The literal host collection/indexing and solver
 controller remain to be refined.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.

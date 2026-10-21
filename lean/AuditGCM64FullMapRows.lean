@@ -10,3 +10,5 @@ import GCM64FullMapRows
 #print axioms Cryptopals.GCM64FullMapRows.assembledMap_selected
 #print axioms Cryptopals.GCM64FullMapRows.assembledMap_lowbit
 #print axioms Cryptopals.GCM64FullMapRows.assembledMap_shifted
+#print axioms Cryptopals.GCM64FullMapRows.assembledMap_visible_parity
+#print axioms Cryptopals.GCM64FullMapRows.assembledMap_visible_row
