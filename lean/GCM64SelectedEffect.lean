@@ -79,6 +79,26 @@ theorem lowbit_is_ctz_bit {width : Nat} (selection : BitVec width)
       cases observed : selection.getLsbD index.val <;>
         simp [earlier, same]
 
+/-- Clearing the lowest set selector bit changes exactly its trailing-zero
+    position; every other selector bit is preserved. -/
+theorem clear_lowbit_bit {width : Nat} (selection : BitVec width)
+    (nonzero : selection ≠ 0) (index : Fin width) :
+    (selection ^^^ (selection &&& -selection)).getLsbD index.val =
+      if index.val = selection.ctz.toNat then false
+      else selection.getLsbD index.val := by
+  have ctzBound : selection.ctz.toNat < width := by
+    simpa [BitVec.lt_def] using
+      (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero
+  let chosen : Fin width := ⟨selection.ctz.toNat, ctzBound⟩
+  rw [lowbit_is_ctz_bit selection nonzero,
+    BitVec.getLsbD_xor, onehot_bit chosen index]
+  by_cases same : index = chosen
+  · have bitOne := BitVec.getLsbD_true_ctz_of_ne_zero nonzero
+    simp [same, chosen, bitOne]
+  · have valueNe : index.val ≠ selection.ctz.toNat :=
+      fun equal => same (Fin.ext equal)
+    simp [same, valueNe]
+
 def selectedXor {width output : Nat} (basis : Fin width → BitVec output)
     (selection : BitVec width) :
     List (Fin width) → BitVec output

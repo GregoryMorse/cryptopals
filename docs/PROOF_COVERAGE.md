@@ -1,8 +1,8 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-21
-found **29,315 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 14,279 of those names; 15,036 names
+found **29,316 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 14,280 of those names; 15,036 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
 15,036 additional names into 114 batches and asks Lean for each theorem's
@@ -22,8 +22,7 @@ dependency cannot silently leave an older compiled proof in the audit.
 Conservative timestamp checks can cause redundant Lake validations; Lake's
 build trace decides which objects actually need recompilation. The runner
 submits one root module per Lake invocation to limit simultaneous large Lean
-proof builds. Every
-non-audit root Lean source has a registered Lake target. The gate uses a
+proof builds. Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
