@@ -213,10 +213,28 @@ prevents an incorrect tag from being returned. For the deterministic Challenge
 32 fixture, the two-attempt cap is 2,662,402 queries; Python and C# both
 accept the Lean-certified HMAC tag at query 632,372 with identical query hashes
 and 19 median rows. The manual routes generate the entire fixture stream with
-handwritten SHA-256, and Lean checks the first two counter blocks for both
-seeds. Lean also proves those recorded rows select the correct prefix.
+handwritten SHA-256. Lean checks the first two and last counter blocks for
+both seeds, their exact final consumed prefixes, and 32 further blocks per
+seed; it also proves those recorded median rows select the correct prefix.
 The complete seed-to-transcript calculation and a probabilistic tail for genuinely
 random or network noise remain open as [Rounds 03b–03c](REMAINING_GAPS.md).
+
+A possible certified random-noise configuration uses 1,025 paired samples per
+candidate. **This is an analysis target, not yet an implemented or Lean-proved
+guarantee.** Assume independent uniform jitter in `[-4000, 4000]` for each
+measurement and independent positive `40000`-microsecond outliers with
+probability `1/19`. For a paired sample, the probability that the noise
+difference is at most `-2500` is exactly
+`289075933/1100465541 < 27/100`; the upper tail is symmetric. A median
+can leave the plus/minus-2499 interval only if at least half of its 1,025
+samples fall in one tail. Hoeffding would then bound the union of two tails
+across all `20 x 256` candidate scores by
+`10240 x exp(-2 x 1025 x (23/100)^2) < 2^-128`. The 5,000-microsecond
+signal exceeds twice the 2,499-microsecond median error. A complete proof
+must still cover adaptive sampling, exact verifier/early acceptance, the
+uniform sampler's 256-attempt exhaustion event, and the source's chosen
+configuration. Measured network timing does not automatically satisfy the
+stated independence or distribution assumptions.
 
 For Challenge 56, the current full-cookie route is the exact score-moment
 selector in Python and C#. Lean proves that calibration rejection, wrong
