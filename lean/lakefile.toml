@@ -33801,3 +33801,19 @@ needs = ['Timing32BinomialLaw']
 [[lean_lib]]
 name = 'AuditTiming32EventBudget'
 needs = ['Timing32EventBudget']
+
+[[lean_lib]]
+name = 'Timing32UniformWord'
+needs = ['Timing32NoiseBudget']
+
+[[lean_lib]]
+name = 'AuditTiming32UniformWord'
+needs = ['Timing32UniformWord']
+
+[[lean_lib]]
+name = 'Timing32SamplerExhaustion'
+needs = ['Timing32FixtureEntropy', 'Timing32UniformWord']
+
+[[lean_lib]]
+name = 'AuditTiming32SamplerExhaustion'
+needs = ['Timing32SamplerExhaustion']

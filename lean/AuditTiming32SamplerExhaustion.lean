@@ -1,0 +1,6 @@
+import Timing32SamplerExhaustion
+
+#print axioms Cryptopals.NoisyTiming.fixture_below_none_iff_all_rejected
+#print axioms Cryptopals.NoisyTiming.bounded_sampler_exhaustion_of_independent_words
+#print axioms Cryptopals.NoisyTiming.bounded_sampler_exhaustion_of_uniform_words
+#print axioms Cryptopals.NoisyTiming.fixture_below_exhaustion_of_uniform_stream

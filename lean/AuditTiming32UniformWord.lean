@@ -1,0 +1,7 @@
+import Timing32UniformWord
+
+#print axioms Cryptopals.NoisyTimingBudget.rejected_word_count
+#print axioms Cryptopals.NoisyTimingBudget.uniform_word_rejection_probability
+#print axioms Cryptopals.NoisyTimingBudget.uniform_word_rejection_half
+#print axioms Cryptopals.NoisyTimingBudget.accepted_word_residue_count
+#print axioms Cryptopals.NoisyTimingBudget.accepted_word_residue_fraction

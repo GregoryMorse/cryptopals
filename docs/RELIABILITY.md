@@ -279,6 +279,14 @@ recovery within the configured query cap. [`Timing32EventBudget.lean`](../lean/T
 proves the finite union bound for all 5,120 scores and sampler exhaustion,
 conditional on explicit per-event laws and inclusion of every operational
 failure in that union.
+The bounded 32-bit rejection sampler has a separate finite proof:
+[`Timing32UniformWord.lean`](../lean/Timing32UniformWord.lean) counts its
+rejected words, proves that rejection is at most one half for every configured
+bound, and proves each accepted residue has exactly the same frequency.
+[`Timing32SamplerExhaustion.lean`](../lean/Timing32SamplerExhaustion.lean)
+identifies the source-shaped 256-attempt exhaustion event and bounds it by
+`2^-256` under independent uniform word laws. The dynamic call sequence and
+adaptive per-score Bernoulli product law still need the 03c.2 source bridge.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the
