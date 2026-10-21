@@ -12,7 +12,7 @@ from Python.Set8.protocol import encode_point
 SECRET_BITS = 32
 SECRET = 0xD3A5B79D
 FAULT_DENOMINATOR = 64
-MAX_CANDIDATE_X = 1 << 21
+MAX_CANDIDATE_X = 1 << 23
 
 
 def coefficient_trace(scalar: int, bits: int) -> tuple[tuple[int, int], ...]:

@@ -1,0 +1,7 @@
+import Fault66FullBudget
+
+#print axioms Cryptopals.Fault66FullBudget.challenge_base_order_has_125_bits
+#print axioms Cryptopals.Fault66FullBudget.canonical_scalar_below_125_bits
+#print axioms Cryptopals.Fault66FullBudget.full_length_conditional_search_budget
+#print axioms Cryptopals.Fault66FullBudget.full_length_coordinate_allocation
+#print axioms Cryptopals.Fault66FullBudget.full_length_adaptive_tree_budget

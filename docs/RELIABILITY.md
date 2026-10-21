@@ -19,7 +19,7 @@ Those inequalities remain unproved. The alternative direct `2^-129` recovery
 proof needs 510 unproved keyspace-average inequalities. Neither successful
 diagnostics nor repeated qualification establish them.
 
-For Challenge 66's official deterministic fixture, Lean now checks all
+For Challenge 66's chosen deterministic fixture, Lean now checks all
 thirty complete 50-operation no-fault oracle runs, all thirty canonical
 point lifts, branch classifications, and accepted scan steps. The finite
 monotone scan theorem connects those witnesses to all nonfinal bits, and the
@@ -36,10 +36,20 @@ used by the offline completion theorem. A separate partial-scan model retains
 all inferred bits when the point cursor exhausts and proves that the remaining
 suffix still fits the 32-bit offline limit for every sound 32-bit execution.
 The independent host verifier
-still confirms 79 source queries and 3,557 screened points for the official
+still confirms 79 source queries and 3,557 screened points for the chosen
 fault-only route. Literal Python/C# Tonelli-Shanks, dictionary/walk and
 search-loop refinement remain open. The configured 32-unknown-bit fallback
 does not supply the same guarantee for larger unknown suffixes.
+
+`Fault66FullBudget` additionally bounds a full-width 125-bit scalar's
+123 nonfinal unknown bits. Conditional on the adaptive `1/512` per-coordinate
+success premise, 60,416 uniform trials per bit give an exhaustion union bound
+below `2^-128`; 7,431,168 total coordinates fit beneath the hosts' inclusive
+`2^23` cap. The Lean theorem counts adaptive uniform paths. The current hosts
+scan sequential x coordinates under a fixed SHA-256 fault law, for which that
+hazard premise remains unproved. The 125-bit host run recorded in the
+[execution ledger](PROGRESS_55_66.md) is an operational example, not a
+distributional proof.
 
 For a single run of all 66 challenges to meet the same joint target, Lean
 proves `66 * 2^-135 ≤ 2^-128`: a uniform `2^-135` per-challenge allowance

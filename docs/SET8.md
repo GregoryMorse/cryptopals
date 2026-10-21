@@ -2261,6 +2261,14 @@ fault scan alone remains open; the abstract 32-bit offline bounded-log fallback
 eliminates it. Literal Python/C# Tonelli-Shanks, search-loop, and offline-log
 refinement, along with the historical PARIS256 carry-fault attack, remain open.
 
+`Fault66FullBudget.lean` separately proves that the challenge base order has
+125 bits and gives a conditional full-width scan allocation: at most 123
+nonfinal unknown bits, 60,416 uniform-coordinate trials per stage, and
+7,431,168 total trials within the hosts' `2^23` cap. Its adaptive-tree union
+bound is below `2^-128` if every history has conditional success probability
+at least `1/512`. The deterministic SHA-256 predicate and sequential host x
+scan have not been shown to satisfy that premise.
+
 `SchoofElementaryBound.lean` provides an unconditional alternative to the
 Hasse interval for the final CRT step. An odd-characteristic short curve has
 at least the identity and at most two points above each field element, hence

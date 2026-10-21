@@ -94,6 +94,23 @@ internal static class Set8Checks
         CheckP256Booth();
         CheckFaultSha256Routes();
         Check(Solution8_66.Challenge66(), "deterministic fault oracle");
+        CheckFault66Alternate();
+        Check(Solution8_66.OfflineFallbackFixture(),
+            "deterministic fault-search exhaustion completion");
+        bool rejectsNoncanonicalFaultScalar = false;
+        try { _ = new FaultOracle(Curves.BaseOrder, (int)Curves.BaseOrder.GetBitLength()); }
+        catch (ArgumentException) { rejectsNoncanonicalFaultScalar = true; }
+        Check(rejectsNoncanonicalFaultScalar, "fault oracle rejects ambiguous base scalars");
+        GcmPacket vector = ManualGcm.Encrypt(new byte[16], new byte[12], new byte[16]);
+        Check(Convert.ToHexStringLower(vector.Ciphertext) == "0388dace60b6a392f328c2b971b2fe78" &&
+            Convert.ToHexStringLower(vector.Tag) == "ab6e47d42cec13bdf53a67b21257bddf", "NIST GCM vector");
+        Console.WriteLine("Set 8: subgroups, elliptic curves, lattices, GCM algebra and fault attacks passed.");
+    }
+
+    internal static void CheckFault66Alternate()
+    {
+        Check(Solution8_66.MaxCandidateX - 1 >= 123 * (1024 * 59),
+            "full-width conditional fault budget fits the host x scan");
         BigInteger alternateFaultScalar = BigInteger.Parse("0D3A5B79D13",
             NumberStyles.HexNumber, CultureInfo.InvariantCulture);
         EcPoint alternateFaultPublic = Curves.Weierstrass.Scale(Curves.BasePoint,
@@ -105,16 +122,6 @@ internal static class Set8Checks
             alternateFault.OracleQueries == 110 && alternateFault.CandidatePoints == 5574 &&
             !alternateFault.UsedOfflineFallback,
             "deterministic fault oracle recovers a second 40-bit scalar");
-        Check(Solution8_66.OfflineFallbackFixture(),
-            "deterministic fault-search exhaustion completion");
-        bool rejectsNoncanonicalFaultScalar = false;
-        try { _ = new FaultOracle(Curves.BaseOrder, (int)Curves.BaseOrder.GetBitLength()); }
-        catch (ArgumentException) { rejectsNoncanonicalFaultScalar = true; }
-        Check(rejectsNoncanonicalFaultScalar, "fault oracle rejects ambiguous base scalars");
-        GcmPacket vector = ManualGcm.Encrypt(new byte[16], new byte[12], new byte[16]);
-        Check(Convert.ToHexStringLower(vector.Ciphertext) == "0388dace60b6a392f328c2b971b2fe78" &&
-            Convert.ToHexStringLower(vector.Tag) == "ab6e47d42cec13bdf53a67b21257bddf", "NIST GCM vector");
-        Console.WriteLine("Set 8: subgroups, elliptic curves, lattices, GCM algebra and fault attacks passed.");
     }
 
     private static void CheckGeneralizedCrt()

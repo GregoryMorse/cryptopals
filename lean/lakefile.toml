@@ -33153,6 +33153,12 @@ name = 'Fault66HazardTree'
 name = 'AuditFault66HazardTree'
 
 [[lean_lib]]
+name = 'Fault66FullBudget'
+
+[[lean_lib]]
+name = 'AuditFault66FullBudget'
+
+[[lean_lib]]
 name = 'GCM64GrayScan'
 
 [[lean_lib]]

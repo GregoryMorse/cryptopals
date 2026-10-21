@@ -1,5 +1,18 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-21: Challenge 66 full-width conditional scan allocation
+
+`Fault66FullBudget.lean` proves the published base order has 125 bits. A
+canonical full-width scalar has at most 123 nonfinal unknown bits. Under the
+explicit per-history premise that each fresh uniform coordinate succeeds with
+probability at least `1/512`, it proves a `2^-128` union bound for 60,416
+trials per stage. All 123 allocations total 7,431,168 coordinates and fit
+under the hosts' new inclusive `2^23` x cap. The adaptive hazard-tree theorem
+allows the failing choices to vary with previous observations. This does not
+prove that sequential x coordinates under the deterministic SHA-256 predicate
+satisfy the premise; the fixture certificate and the 32-bit offline fallback
+remain the unconditional results.
+
 ## 2026-10-21: Challenge 66 nonfixture scalar checks
 
 Both hosts now exercise a second 40-bit scalar (`0xD3A5B79D13`) in their
@@ -354,8 +367,8 @@ probability at least `1/512`, have total search-exhaustion probability below
 `2^-128`. `Fault66HazardTree` proves the adaptive step for arbitrary
 history-dependent choices: at most `511^n` of `512^n` uniform paths fail
 after `n` trials when each history has at least one winning branch. The
-2,042,880 allocated trials fit inside `2^21 - 1`; both hosts
-now allow x through `2^21`. This is an explicit probabilistic hypothesis,
+2,042,880 allocated trials fit inside `2^21 - 1`; the current hosts
+allow x through `2^23`. This is an explicit probabilistic hypothesis,
 not a theorem about the deterministic SHA-256 fault law. The existing
 premise-free Lean certificate still proves the chosen fixture succeeds
 within the stricter `2^20` limit. Generic host-loop refinement and a proved

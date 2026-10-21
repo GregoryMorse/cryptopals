@@ -1426,6 +1426,7 @@ def test_fault_attack_uses_official_traces_and_recovers_scalar():
     assert completed.oracle_queries == 0
 
     alternate = 0xD3A5B79D13
+    assert faults.MAX_CANDIDATE_X - 1 >= 123 * (1024 * 59)
     alternate_public = faults.WEIERSTRASS.scale(faults.BASE_POINT, alternate)
     alternate_result = faults.recover(
         faults.FaultOracle(alternate, alternate.bit_length()), alternate_public

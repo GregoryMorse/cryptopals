@@ -43,7 +43,8 @@ internal sealed record FaultAttackResult(BigInteger Recovered, int OracleQueries
 
 internal static class Solution8_66
 {
-    private const int SecretBits = 32, FaultDenominator = 64, MaxCandidateX = 1 << 21;
+    private const int SecretBits = 32, FaultDenominator = 64;
+    internal const int MaxCandidateX = 1 << 23;
     internal static readonly BigInteger Secret = 0xD3A5B79D;
     public static (BigInteger Left, BigInteger Right)[] Trace(BigInteger scalar, int bits)
     {

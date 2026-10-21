@@ -98,6 +98,14 @@ internal static class ReviewedRunner
             Console.WriteLine("Fault 66 deterministic offline completion passed.");
             return 0;
         }
+        if (args is ["--fault66-scalar-check"])
+        {
+            if (!Solution8_66.Challenge66())
+                throw new InvalidOperationException("Fault 66 fixed scalar recovery failed.");
+            Set8Checks.CheckFault66Alternate();
+            Console.WriteLine("Fault 66 fixed and alternate scalar recoveries passed.");
+            return 0;
+        }
         if (args is ["--p256-carry-check"])
         {
             Set8Checks.CheckP256CarryFault();
