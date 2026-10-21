@@ -33439,3 +33439,9 @@ name = 'GCM64FullMapRows'
 
 [[lean_lib]]
 name = 'AuditGCM64FullMapRows'
+
+[[lean_lib]]
+name = 'Fault66ProbeCapacity'
+
+[[lean_lib]]
+name = 'AuditFault66ProbeCapacity'

@@ -1,0 +1,6 @@
+import Fault66ProbeCapacity
+
+#print axioms Cryptopals.Fault66ProbeCapacity.probe_covers
+#print axioms Cryptopals.Fault66ProbeCapacity.probe_distinct
+#print axioms Cryptopals.Fault66ProbeCapacity.probe_finds_empty
+#print axioms Cryptopals.Fault66ProbeCapacity.half_full_finds_empty

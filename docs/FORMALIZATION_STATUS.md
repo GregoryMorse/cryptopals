@@ -2,12 +2,20 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,366 public theorem declarations in root Lean
+listings, inventories all 29,370 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Challenge 66 manual table capacity (2026-10-21).**
+[`Fault66ProbeCapacity.lean`](../lean/Fault66ProbeCapacity.lean) proves that
+successive cyclic probes reach each slot exactly once per table cycle and that
+a table sized at least twice the planned insertion count still has an empty
+slot. This proves the abstract finite probe bound for the Python/C# manual
+tables. The conversion of their power-of-two bit masks and mutable slot
+arrays to this cyclic model remains open.
 
 **Challenge 66 source-shaped group walks (2026-10-21).**
 [`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) proves the hosts'
