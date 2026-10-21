@@ -2562,6 +2562,15 @@ bit scan assemble identical row arrays for every bounded selector and every
 cached basis map. Its four endpoints pass the focused `-M2048` axiom audit.
 The host integer bounds, array lengths, and cached basis-map construction
 still need direct source refinement.
+[`GCM64FullMapRows.lean`](../lean/GCM64FullMapRows.lean) now represents the
+entire 128-by-128 cached map for each of the 2,176 editable ciphertext bits.
+It proves the outer loop's repeated squaring equals the field-word power
+used in the mathematical model, that OR-packed rows fit exactly in 128 bits,
+and that every cell in the first 32 rows is the corresponding cell of the
+certified dependency matrix. The full source basis is then assembled by both
+verified row-loop models for any bounded tweak. Its ten endpoints pass the
+`-M2048` axiom audit. The literal host collection/indexing and solver
+controller remain to be refined.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
 The Challenge 65 packed matrix now has a Lean proof that every affine target

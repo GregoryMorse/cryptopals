@@ -1,0 +1,12 @@
+import GCM64FullMapRows
+
+#print axioms Cryptopals.GCM64FullMapRows.hostFrobenius_eq_squareIter
+#print axioms Cryptopals.GCM64FullMapRows.sourceColumn_eq_wordColumn
+#print axioms Cryptopals.GCM64FullMapRows.sourceMapRow_bit
+#print axioms Cryptopals.GCM64FullMapRows.sourceMapRow_toNat
+#print axioms Cryptopals.GCM64FullMapRows.sourceMapRow_first32
+#print axioms Cryptopals.GCM64FullMapRows.sourceBasis_index
+#print axioms Cryptopals.GCM64FullMapRows.sourceBasis_visible_cell
+#print axioms Cryptopals.GCM64FullMapRows.assembledMap_selected
+#print axioms Cryptopals.GCM64FullMapRows.assembledMap_lowbit
+#print axioms Cryptopals.GCM64FullMapRows.assembledMap_shifted
