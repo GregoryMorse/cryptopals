@@ -19,3 +19,8 @@ import Fault66ProbeMap
 #print axioms Cryptopals.Fault66ProbeMap.insert_step_exists
 #print axioms Cryptopals.Fault66ProbeMap.baby_table_slots_exist
 #print axioms Cryptopals.Fault66ProbeMap.full_baby_lookup_slots_exist
+#print axioms Cryptopals.Fault66ProbeMap.insert_search_of_lookup
+#print axioms Cryptopals.Fault66ProbeMap.insert_search_of_first_empty
+#print axioms Cryptopals.Fault66ProbeMap.source_insert_refines
+#print axioms Cryptopals.Fault66ProbeMap.source_baby_table_refines
+#print axioms Cryptopals.Fault66ProbeMap.source_full_baby_lookup

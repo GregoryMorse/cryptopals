@@ -1,0 +1,6 @@
+import Fault66ProbeWalk
+
+#print axioms Cryptopals.Fault66ProbeWalk.probe_bounded_eq_source
+#print axioms Cryptopals.Fault66ProbeWalk.probe_bounded_recovers_exponent
+#print axioms Cryptopals.Fault66ProbeWalk.probe_bounded_additive_recovers_exponent
+#print axioms Cryptopals.Fault66ProbeWalk.challenge_base_probe_recovers

@@ -5,8 +5,8 @@ import Mathlib.Tactic
 set_option autoImplicit false
 
 /-! A functional-slot model of the Python/C# manual baby tables. The key hash
-is arbitrary: collisions are allowed. The source-level mutable-array
-representation and the search for the first empty slot are separate bridges. -/
+is arbitrary: collisions are allowed. The bounded insertion scan is modeled
+below; literal source-level mutable-array representation remains separate. -/
 namespace Cryptopals.Fault66ProbeMap
 
 variable {K : Type*} [DecidableEq K] (capacity : ℕ) [NeZero capacity]
@@ -31,6 +31,27 @@ def scan (slots : Slots K capacity) (hash : K → ZMod capacity)
 def lookup (slots : Slots K capacity) (hash : K → ZMod capacity)
     (key : K) : Option ℕ :=
   scan capacity slots hash key capacity 0
+
+/-- The hosts' bounded insertion probe returns the stored index on a duplicate
+or the first vacant probe offset for a new key. -/
+def insertSearch (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (key : K) :
+    ℕ → ℕ → Option (ℕ ⊕ ℕ)
+  | 0, _ => none
+  | fuel + 1, offset =>
+      match slots (hash key + offset) with
+      | none => some (.inr offset)
+      | some (stored, index) =>
+          if stored = key then some (.inl index)
+          else insertSearch slots hash key fuel (offset + 1)
+
+def sourceInsert (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (key : K) (index : ℕ) :
+    Slots K capacity :=
+  match insertSearch capacity slots hash key capacity 0 with
+  | some (.inr offset) =>
+      place capacity slots (hash key + offset) key index
+  | _ => slots
 
 omit [NeZero capacity] in
 theorem scan_sound (slots : Slots K capacity)
@@ -67,6 +88,75 @@ theorem lookup_sound (slots : Slots K capacity)
     ∃ step < capacity,
       slots (hash key + step) = some (key, result) := by
   simpa [lookup] using scan_sound capacity slots hash key capacity 0 result found
+
+omit [NeZero capacity] in
+theorem insert_search_of_lookup (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (key : K)
+    (fuel offset index : ℕ)
+    (found : scan capacity slots hash key fuel offset = some index) :
+    insertSearch capacity slots hash key fuel offset = some (.inl index) := by
+  induction fuel generalizing offset with
+  | zero => simp [scan] at found
+  | succ remaining ih =>
+      cases current : slots (hash key + offset) with
+      | none => simp [scan, current] at found
+      | some entry =>
+          obtain ⟨stored, previous⟩ := entry
+          by_cases same : stored = key
+          · have equal : previous = index := by
+              simpa [scan, current, same] using found
+            subst previous
+            simp [insertSearch, current, same]
+          · have later : scan capacity slots hash key remaining
+                (offset + 1) = some index := by
+              simpa [scan, current, same] using found
+            simpa [insertSearch, current, same] using ih (offset + 1) later
+
+omit [NeZero capacity] in
+theorem insert_search_of_first_empty (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (key : K)
+    (fuel offset step : ℕ) (within : step < fuel)
+    (empty : slots (hash key + (offset + step)) = none)
+    (earlier : ∀ j < step, ∃ stored index,
+      slots (hash key + (offset + j)) = some (stored, index) ∧
+        stored ≠ key) :
+    insertSearch capacity slots hash key fuel offset =
+      some (.inr (offset + step)) := by
+  induction step generalizing fuel offset with
+  | zero =>
+      cases fuel with
+      | zero => omega
+      | succ remaining =>
+          have emptyStart : slots (hash key + offset) = none := by
+            simpa using empty
+          simp [insertSearch, emptyStart]
+  | succ step ih =>
+      cases fuel with
+      | zero => omega
+      | succ remaining =>
+          obtain ⟨stored, previous, current, different⟩ :=
+            earlier 0 (by omega)
+          have currentStart : slots (hash key + offset) =
+              some (stored, previous) := by simpa using current
+          have laterEmpty :
+              slots (hash key + ((offset + 1) + step)) = none := by
+            simpa [Nat.cast_add, add_assoc, add_comm, add_left_comm]
+              using empty
+          have laterEarlier : ∀ j < step, ∃ other value,
+              slots (hash key + ((offset + 1) + j)) =
+                some (other, value) ∧ other ≠ key := by
+            intro j jWithin
+            obtain ⟨other, value, atOther, distinct⟩ :=
+              earlier (j + 1) (by omega)
+            exact ⟨other, value,
+              by simpa [Nat.cast_add, add_assoc, add_comm, add_left_comm]
+                using atOther, distinct⟩
+          have later := ih remaining (offset + 1) (by omega)
+            (by simpa only [Nat.cast_add, Nat.cast_one] using laterEmpty)
+            (by simpa only [Nat.cast_add, Nat.cast_one] using laterEarlier)
+          simpa [insertSearch, currentStart, different, Nat.add_assoc,
+            Nat.add_comm, Nat.add_left_comm]
+            using later
 
 omit [NeZero capacity] in
 theorem scan_complete (slots : Slots K capacity)
@@ -431,6 +521,128 @@ theorem insert_step_exists (slots : Slots K capacity)
           key step index within empty earlier valid represents present
       exact ⟨next, nextValid, nextRepresents,
         occupied_place_card_le capacity slots (hash key + step) key index⟩
+
+theorem source_insert_refines (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (entries : K → Option ℕ)
+    (key : K) (index : ℕ)
+    (valid : WellFormed capacity slots hash)
+    (represents : ∀ query,
+      lookup capacity slots hash query = entries query)
+    (room : (occupied capacity slots).card < capacity) :
+    WellFormed capacity (sourceInsert capacity slots hash key index) hash ∧
+    (∀ query, lookup capacity (sourceInsert capacity slots hash key index)
+      hash query =
+        Cryptopals.IncrementalBabyTable.insertFirst entries key index query) ∧
+    (occupied capacity (sourceInsert capacity slots hash key index)).card ≤
+      (occupied capacity slots).card + 1 := by
+  cases present : entries key with
+  | some oldIndex =>
+      have found : lookup capacity slots hash key = some oldIndex := by
+        rw [represents key, present]
+      have search := insert_search_of_lookup capacity slots hash key
+        capacity 0 oldIndex found
+      simpa [sourceInsert, search] using
+        (show WellFormed capacity slots hash ∧
+          (∀ query, lookup capacity slots hash query =
+            Cryptopals.IncrementalBabyTable.insertFirst
+              entries key index query) ∧
+          (occupied capacity slots).card ≤
+            (occupied capacity slots).card + 1 from
+          ⟨valid,
+            duplicate_refines_incremental_table capacity slots hash entries
+              key index oldIndex represents present,
+            by omega⟩)
+  | none =>
+      have absent : lookup capacity slots hash key = none := by
+        rw [represents key, present]
+      obtain ⟨step, within, empty, earlier⟩ :=
+        first_empty_witness capacity slots hash key valid absent room
+      have search : insertSearch capacity slots hash key capacity 0 =
+          some (.inr step) := by
+        have result := insert_search_of_first_empty capacity slots hash key
+          capacity 0 step within
+          (by simpa using empty)
+          (by intro j jWithin; simpa using earlier j jWithin)
+        simpa using result
+      obtain ⟨nextValid, nextRepresents⟩ :=
+        placed_refines_incremental_table capacity slots hash entries
+          key step index within empty earlier valid represents present
+      simpa [sourceInsert, search] using
+        (show WellFormed capacity
+            (place capacity slots (hash key + step) key index) hash ∧
+          (∀ query, lookup capacity
+            (place capacity slots (hash key + step) key index)
+            hash query =
+              Cryptopals.IncrementalBabyTable.insertFirst
+                entries key index query) ∧
+          (occupied capacity
+            (place capacity slots (hash key + step) key index)).card ≤
+              (occupied capacity slots).card + 1 from
+          ⟨nextValid, nextRepresents,
+            occupied_place_card_le capacity slots (hash key + step)
+              key index⟩)
+
+/-- The source-shaped incremental baby table, including duplicate checks and
+bounded collision probes. -/
+def sourceBabyTable {G : Type*} [Monoid G] [DecidableEq G]
+    (hash : G → ZMod capacity) (base : G) : ℕ → Slots G capacity
+  | 0 => fun _ => none
+  | n + 1 => sourceInsert capacity (sourceBabyTable hash base n)
+      hash (base ^ n) n
+
+theorem source_baby_table_refines {G : Type*}
+    [Monoid G] [DecidableEq G]
+    (hash : G → ZMod capacity) (base : G)
+    (width n : ℕ) (capacityBound : 2 * width ≤ capacity)
+    (within : n ≤ width) :
+    WellFormed capacity (sourceBabyTable capacity hash base n) hash ∧
+    (∀ query, lookup capacity (sourceBabyTable capacity hash base n)
+      hash query =
+        Cryptopals.IncrementalBabyTable.babyTable base n query) ∧
+    (occupied capacity (sourceBabyTable capacity hash base n)).card ≤ n := by
+  induction n with
+  | zero =>
+      constructor
+      · exact empty_well_formed capacity hash
+      constructor
+      · intro query
+        simp [sourceBabyTable, empty_lookup,
+          Cryptopals.IncrementalBabyTable.babyTable]
+      · simp [sourceBabyTable, occupied]
+  | succ n ih =>
+      obtain ⟨valid, represents, inserted⟩ := ih (by omega)
+      have room :
+          (occupied capacity (sourceBabyTable capacity hash base n)).card <
+            capacity := by omega
+      obtain ⟨nextValid, nextRepresents, nextCount⟩ :=
+        source_insert_refines capacity
+          (sourceBabyTable capacity hash base n) hash
+          (Cryptopals.IncrementalBabyTable.babyTable base n)
+          (base ^ n) n valid represents room
+      constructor
+      · simpa only [sourceBabyTable] using nextValid
+      constructor
+      · intro query
+        simpa only [sourceBabyTable,
+          Cryptopals.IncrementalBabyTable.babyTable]
+          using nextRepresents query
+      · simpa only [sourceBabyTable] using
+          (show (occupied capacity
+              (sourceInsert capacity
+                (sourceBabyTable capacity hash base n)
+                hash (base ^ n) n)).card ≤ n + 1 by omega)
+
+theorem source_full_baby_lookup {G : Type*}
+    [CommGroup G] [DecidableEq G]
+    (hash : G → ZMod capacity) (base : G)
+    (width : ℕ) (capacityBound : 2 * width ≤ capacity)
+    (query : G) :
+    lookup capacity (sourceBabyTable capacity hash base width)
+      hash query =
+      Cryptopals.ExecutableBoundedLog.babyLookup base width query := by
+  have source := (source_baby_table_refines capacity hash base
+    width width capacityBound le_rfl).2.1 query
+  rw [source, Cryptopals.IncrementalBabyTable.baby_table_eq_lookup]
 
 theorem baby_table_slots_exist {G : Type*} [Monoid G] [DecidableEq G]
     (hash : G → ZMod capacity) (base : G)

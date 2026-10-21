@@ -33451,3 +33451,9 @@ name = 'Fault66ProbeMap'
 
 [[lean_lib]]
 name = 'AuditFault66ProbeMap'
+
+[[lean_lib]]
+name = 'Fault66ProbeWalk'
+
+[[lean_lib]]
+name = 'AuditFault66ProbeWalk'
