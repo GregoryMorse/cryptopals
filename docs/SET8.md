@@ -2533,6 +2533,10 @@ rank-growth and one-round scan premises.
 The packed mathematical model now proves the full 32-bit accepted-progress
 round for every independent candidate space containing the actual key;
 literal host solver and controller refinement is still open.
+[`GCM64OracleDeltaCache.lean`](../lean/GCM64OracleDeltaCache.lean) proves that
+the victim's incremental XOR-delta effect equals a fresh packed evaluation,
+and therefore preserves the same truncated-tag decision. Its two endpoints
+pass the focused `-M2048` axiom audit with only standard foundational axioms.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
 The Challenge 65 packed matrix now has a Lean proof that every affine target
