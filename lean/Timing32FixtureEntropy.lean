@@ -56,6 +56,23 @@ theorem fixture_read_chunking (stream : List Byte) (offset first second : Nat) :
         fixtureRead stream (offset + first) second := by
   simp [fixtureRead, List.take_add, List.drop_drop]
 
+/-- Every complete counter block is readable at its exact stream offset;
+this is the boundary used by the chunked numeric certificates. -/
+theorem fixture_read_last_block (seed : List Byte) (counter : Nat) :
+    fixtureRead (fixtureStream seed (counter + 1)) (32 * counter) 32 =
+      fixtureHashBlock seed counter := by
+  rw [fixture_stream_succ]
+  simp [fixtureRead, fixture_stream_length]
+  exact List.take_of_length_le (by simp [fixture_hash_block_length])
+
+theorem fixture_read_last_prefix (seed : List Byte) (counter count : Nat)
+    (hcount : count ≤ 32) :
+    fixtureRead (fixtureStream seed (counter + 1)) (32 * counter) count =
+      (fixtureHashBlock seed counter).take count := by
+  have h := congrArg (fun bytes => bytes.take count)
+    (fixture_read_last_block seed counter)
+  simpa [fixtureRead, List.take_take, Nat.min_eq_left hcount] using h
+
 /-- The host sampler reads four bytes in network order, then rejects the
 incomplete final interval before reducing modulo the requested bound. -/
 def fixtureWord32 (bytes : List Byte) : Nat :=
@@ -140,5 +157,38 @@ theorem timing_attacker_counter_one :
        0x79, 0x96, 0x9a, 0x83, 0x57, 0x1d, 0x92, 0x33,
        0x78, 0xb4, 0x3c, 0x7e, 0xae, 0x49, 0x8f, 0xd1] := by
   decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_noise_final_block :
+    fixtureHashBlock (ascii "Timing noise") 158093 =
+      [0x9c, 0x2d, 0x55, 0x48, 0x8a, 0xe5, 0x23, 0x3f,
+       0x4a, 0x70, 0x9c, 0x8a, 0x49, 0x20, 0x8a, 0x96,
+       0x31, 0x98, 0xb0, 0x4c, 0x89, 0xeb, 0xf6, 0xb9,
+       0x66, 0x88, 0xe3, 0x73, 0xe9, 0x38, 0xc4, 0x0a] := by
+  decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem timing_attacker_final_block :
+    fixtureHashBlock (ascii "Timing attacker") 39397 =
+      [0xb2, 0x3c, 0x19, 0x2a, 0x0f, 0xca, 0x79, 0xd1,
+       0x88, 0x2c, 0x51, 0x9a, 0x0e, 0x77, 0x99, 0x68,
+       0x94, 0xd6, 0x01, 0x68, 0x36, 0x2e, 0x4d, 0x28,
+       0x56, 0xc0, 0x11, 0x0b, 0xb7, 0x3b, 0xc3, 0xd7] := by
+  decide +kernel
+
+theorem timing_noise_final_read :
+    fixtureRead (fixtureStream (ascii "Timing noise") 158094) (32 * 158093) 8 =
+      [0x9c, 0x2d, 0x55, 0x48, 0x8a, 0xe5, 0x23, 0x3f] := by
+  rw [fixture_read_last_prefix _ _ _ (by decide), timing_noise_final_block]
+  decide
+
+theorem timing_attacker_final_read :
+    fixtureRead (fixtureStream (ascii "Timing attacker") 39398) (32 * 39397) 16 =
+      [0xb2, 0x3c, 0x19, 0x2a, 0x0f, 0xca, 0x79, 0xd1,
+       0x88, 0x2c, 0x51, 0x9a, 0x0e, 0x77, 0x99, 0x68] := by
+  rw [fixture_read_last_prefix _ _ _ (by decide), timing_attacker_final_block]
+  decide
 
 end Cryptopals.NoisyTiming
