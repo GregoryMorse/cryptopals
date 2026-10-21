@@ -33304,7 +33304,7 @@ needs = ['GCM64PackedSignatureEffect']
 
 [[lean_lib]]
 name = 'GCM64PackedCertifiedSelector'
-needs = ['GCM64PackedSignatureEffect', 'GCM64UniversalCertifiedSelector']
+needs = ['GCM64PackedSignatureEffect', 'GCM64HostXorSelected', 'GCM64UniversalCertifiedSelector']
 
 [[lean_lib]]
 name = 'AuditGCM64PackedCertifiedSelector'
@@ -33460,6 +33460,8 @@ name = 'AuditFault66ProbeWalk'
 
 [[lean_lib]]
 name = 'GCM64HostXorSelected'
+needs = ['GCM64PackedRowProvenance', 'GCM64PackedSignatureEffect', 'GCM64SelectedEffect']
 
 [[lean_lib]]
 name = 'AuditGCM64HostXorSelected'
+needs = ['GCM64HostXorSelected']

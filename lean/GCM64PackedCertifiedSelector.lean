@@ -4,9 +4,10 @@ import GCM64UniversalCertifiedSelector
 
 set_option autoImplicit false
 
-/-! Source-shaped fallback completeness on bounded integer signatures. The
-remaining literal host step is to identify `_xor_selected` and the C#
-BigInteger bit scan with `packedSignature` for each certified basis tweak. -/
+/-! Source-shaped fallback completeness on bounded integer signatures.
+The finite Nat XOR over one-hot row signatures is now identified with
+`packedSignature`; refinement of the literal Python/C# bit-scanning loops
+and their row-generation code remains a separate source-level obligation. -/
 namespace Cryptopals.GCM64PackedCertifiedSelector
 
 open Cryptopals.GCM64HostSignatureRows
@@ -107,16 +108,16 @@ theorem host_xor_fallback_finds_seventeen {candidateCount freeCount : Nat}
     17 ≤ (packedGreedy ∅ {0}
       (List.ofFn (fun index : Fin freeCount =>
         Cryptopals.GCM64PackedRowProvenance.xorSelected
-          (fun variable : Fin 2176 =>
+          (fun column : Fin 2176 =>
             sourceRowSignature candidates
-              (((1 : BitVec 2176) <<< variable.val).toNat))
+              (((1 : BitVec 2176) <<< column.val).toNat))
           (vectors index)))).card := by
   have signaturesEqual :
       (fun index : Fin freeCount =>
         Cryptopals.GCM64PackedRowProvenance.xorSelected
-          (fun variable : Fin 2176 =>
+          (fun column : Fin 2176 =>
             sourceRowSignature candidates
-              (((1 : BitVec 2176) <<< variable.val).toNat))
+              (((1 : BitVec 2176) <<< column.val).toNat))
           (vectors index)) =
       (fun index : Fin freeCount =>
         packedSignature candidates (vectors index)) := by

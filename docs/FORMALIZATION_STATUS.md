@@ -233,6 +233,15 @@ axioms. [`GCM64PairedSelector`](../lean/GCM64PairedSelector.lean) and
 [`GCM64SourceWindow`](../lean/GCM64SourceWindow.lean) prove that the
 signature scan retains at least seventeen paired source tweaks. Literal
 Python/C# loop refinement remains to be formalized.
+[`GCM64HostXorSelected`](../lean/GCM64HostXorSelected.lean) additionally
+proves that bounded Nat XOR of the 2,176 one-hot source-row signatures is
+exactly the packed signature, by identifying the finite selected-bit fold
+with the low-bit BitVec scan. Its composition in
+[`GCM64PackedCertifiedSelector`](../lean/GCM64PackedCertifiedSelector.lean)
+shows that these host-shaped XOR signatures also yield seventeen choices
+under the complete nullspace-certificate premises. The literal Python
+`selector & -selector` and C# `BigInteger` scans, plus generation of their
+source maps, still need source-level refinement.
 
 **Challenge 65 same-victim query budget (2026-10-21).**
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) composes Challenge 64's
