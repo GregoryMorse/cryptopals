@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,374 public theorem declarations in root Lean
+listings, inventories all 29,387 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -16,6 +16,18 @@ a table sized at least twice the planned insertion count still has an empty
 slot. It also proves the hosts' repeated `& (2^k - 1)` increments equal the
 modular probe walk and reach every slot. The mutable slot-array lookup and
 insertion representation still needs refinement to the first-insert map.
+
+**Challenge 66 collision-safe first insertion (2026-10-21).**
+[`Fault66ProbeMap.lean`](../lean/Fault66ProbeMap.lean) models bounded lookup
+over functional slots with an arbitrary key hash, so hash collisions are
+included. It proves lookup soundness, that a successful old lookup survives
+insertion at an empty slot, and that a new key placed at the first empty probe
+slot becomes discoverable. Under the stated well-formedness and first-empty
+witness, insertion preserves well-formedness and exactly refines the existing
+`IncrementalBabyTable.insertFirst` map; the duplicate branch keeps the
+earliest index. The literal host array mutation, extraction of the first-empty
+witness from the bounded loop, and affine-point equality refinement remain
+open.
 
 **Challenge 66 source-shaped group walks (2026-10-21).**
 [`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) proves the hosts'

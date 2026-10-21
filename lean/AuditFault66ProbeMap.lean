@@ -1,0 +1,15 @@
+import Fault66ProbeMap
+
+#print axioms Cryptopals.Fault66ProbeMap.scan_sound
+#print axioms Cryptopals.Fault66ProbeMap.lookup_sound
+#print axioms Cryptopals.Fault66ProbeMap.scan_complete
+#print axioms Cryptopals.Fault66ProbeMap.scan_some_preserved
+#print axioms Cryptopals.Fault66ProbeMap.lookup_some_preserved
+#print axioms Cryptopals.Fault66ProbeMap.earlier_probe_ne
+#print axioms Cryptopals.Fault66ProbeMap.placed_lookup_new
+#print axioms Cryptopals.Fault66ProbeMap.placed_well_formed
+#print axioms Cryptopals.Fault66ProbeMap.placed_lookup_eq_first_insert
+#print axioms Cryptopals.Fault66ProbeMap.empty_well_formed
+#print axioms Cryptopals.Fault66ProbeMap.empty_lookup
+#print axioms Cryptopals.Fault66ProbeMap.placed_refines_incremental_table
+#print axioms Cryptopals.Fault66ProbeMap.duplicate_refines_incremental_table
