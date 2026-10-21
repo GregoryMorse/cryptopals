@@ -41,6 +41,10 @@ def add_manual(left: Point, right: Point) -> Point:
 
 
 def scale_manual(point: Point, scalar: int) -> Point:
+    if not WEIERSTRASS.contains(point):
+        raise ValueError("scalar multiplication requires a point on the curve")
+    if scalar < 0:
+        return scale_manual(WEIERSTRASS.negate(point), -scalar)
     result: Point = None
     while scalar:
         if scalar & 1:

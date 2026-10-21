@@ -179,7 +179,7 @@ explicitly permits finishing a known-prefix suffix offline with a discrete
 logarithm. Both Python and C# now use a manual elliptic-curve
 baby-step/giant-step interval search if the bounded fault-point scan
 exhausts, followed by an independent public-point check. The optimized
-fault attack still runs first and retains its 79-query official transcript.
+fault attack still runs first and retains its 79-query fixture transcript.
 Lean's `Fault66OfflineCompletion` proves a sound known prefix is completed
 exactly and specializes this to **every canonical 32-bit scalar** on the
 published base point. The 31-bit unknown suffix needs 46,341 baby entries;
@@ -256,7 +256,7 @@ accepted discriminating probe. Thus a proposed randomized implementation
 that samples only its stage's fixed 512-coordinate block would fail on the
 published fixture; the `Fault66HazardTree` per-history premise cannot be
 inferred from that partition. The current deterministic scan and its
-premise-free official-fixture Lean certificate remain valid. The general
+premise-free fixed-fixture Lean certificate remain valid. The general
 arbitrary-secret `2^-128` search-exhaustion claim remains explicitly open;
 neither the conditional tree count nor the cached fixture proves the actual
 SHA-256 predicate supplies the needed success density.
@@ -347,7 +347,7 @@ after `n` trials when each history has at least one winning branch. The
 2,042,880 allocated trials fit inside `2^21 - 1`; both hosts
 now allow x through `2^21`. This is an explicit probabilistic hypothesis,
 not a theorem about the deterministic SHA-256 fault law. The existing
-premise-free Lean certificate still proves the official fixture succeeds
+premise-free Lean certificate still proves the chosen fixture succeeds
 within the stricter `2^20` limit. Generic host-loop refinement and a proved
 hash hazard law remain open.
 
@@ -811,18 +811,18 @@ The key-dependent GHASH comparison remains an independent self-check after
 the oracle answer, and each official challenge check requires exactly one
 victim query for the length-extension attempt.
 
-## 2026-10-20: complete official fixed-fixture Challenge 66 certificate
+## 2026-10-20: complete chosen fixed-fixture Challenge 66 certificate
 
-The generated complete-run certificates now cover **all thirty** official
+The generated complete-run certificates now cover **all thirty** chosen
 accepted probes and all 50 operations per no-fault oracle run. Lean checks each
 curve operand, wire encoding, SHA-256 digest and fault result, with 4,590
 focused axiom endpoints under `-M2048`. The thirty canonical point-lift,
 classifier, and accepted-probe certificates have their own focused audits.
 `ConcreteFault66FullRunBridge.lean` checks every run's bit list against the
-official scalar, and `ConcreteFault66AcceptedBridge.lean` supplies every
+chosen scalar, and `ConcreteFault66AcceptedBridge.lean` supplies every
 accepted witness to the monotone finite scan theorem.
 
-The final premise-free theorem recovers the official 30 nonfinal bits, selects
+The final premise-free theorem recovers the chosen 30 nonfinal bits, selects
 the final bit from the checked public point, and proves scalar `0xD3A5B79D`.
 The integrated Set 8 audit passes 2,389 listed endpoints at `-M2048`, with
 only standard foundational axioms. The host receipt verifier confirms 79
@@ -4866,7 +4866,7 @@ cap.
 
 ## 2026-10-20: challenge 66 finite-search certificate
 
-The official deterministic fault fixture now has a 30-stage increasing-x
+The chosen deterministic fault fixture now has a 30-stage increasing-x
 probe receipt. Its independent verifier uses scalar multiplication and the
 manual SHA-256 route to check each targeted fault, the actual no-fault
 operation trace, the final public-key bit, and the source search's 79 queries
@@ -4875,7 +4875,7 @@ and completeness under explicit witnessed probes, instantiating the existing
 group oracle bit-recovery theorem. It compiles under `-M2048`, and the Set 8
 axiom audit imports it. The Python focused tests and C# Set 8 checks pass.
 The initial receipt supplied fixed-instance host evidence. The later
-premise-free, complete official-fixture certificate described above checks
+premise-free, complete fixed-fixture certificate described above checks
 its SHA/curve observations in Lean. The arbitrary-secret search guarantee
 remains open.
 The attacker now supplies an independent public fault model to its

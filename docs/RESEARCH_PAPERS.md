@@ -2624,7 +2624,7 @@ Sean Devlin and Filippo Valsorda, *The PARIS256 Attack, or Squeezing a
 Key Through a Carry Bit*, Black Hat USA 2018 white paper.
 [Primary full paper](https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf).
 
-**Core, 66:** the official artificial point-operation fault oracle,
+**Core, 66:** the challenge-permitted artificial point-operation fault oracle,
 coefficient-trace reasoning, negative observations, prefix recovery and
 final public-key disambiguation. **Extension: the complete relevant
 historical attack**, including Go's vulnerable limb/flag arithmetic,
@@ -2633,7 +2633,7 @@ observable behavior, and the adaptive five-bit recovery strategy.
 The artificial oracle is a separate permitted exercise, not a
 reproduction of the Go implementation.
 
-The official deterministic 32-bit fixture now has a premise-free Lean
+The repository's chosen deterministic 32-bit fixture now has a premise-free Lean
 certificate in
 [`ConcreteFault66AcceptedBridge.lean`](../lean/ConcreteFault66AcceptedBridge.lean):
 thirty complete
@@ -2698,7 +2698,7 @@ choices have at most `511^n` failing paths. The exact
 per bit for thirty bits within the hosts' `2^21` coordinate cap and a union
 bound below `2^-128`. Neither the PARIS256 paper nor the current code proves
 this per-coordinate hazard for the deterministic SHA-256 predicate. The
-official fixed fixture retains its stronger premise-free `2^20` certificate.
+chosen fixed fixture retains its stronger premise-free `2^20` certificate.
 The host scan is deterministic, whereas `Fault66HazardTree` counts uniform
 random choices; it is therefore a conditional probability model, not an
 end-to-end theorem for the current host. A direct published-fixture audit
@@ -2830,7 +2830,7 @@ endianness and coordinate conventions explicitly.
 | 63 | Manual GCM and full factorization/candidate routes; detailed field proofs and deterministic chosen-pair uniqueness. Both hosts now check canonical monic irreducible factors, positive multiplicities, and full reconstruction; Lean proves that such a certified list contains the true key in a two-word linear factor. | Complete factor/search resource budget and literal host validator/packing/control-flow refinement |
 | 64 | Full-size host matrix/oracle attack and recovered instance. Both hosts make one final public-effect query to distinguish zero from the rank-127 nonzero direction; Lean proves the decision and the resulting 16,646,018 conditional query cap. `GCM64ProbeExistence` proves that every nonzero candidate has a detectable single-bit edit among the first 128 host word columns, already in the first tag row. Both published runs use 74 rounds and 49,108 queries. | Adaptive rank-progress/exhaustion proof and literal packed-row/source-loop refinement. Both hosts now restrict the final probe to the first 128 columns covered by Lean; literal packed-integer row/test refinement remains open. |
 | 65 | Length-extension affine host route and 64 fallback. Both hosts now isolate the victim's key and decide the affine attempt from one Boolean authentication query; the key-dependent GHASH computation is a separate postcondition check. Lean proves the GHASH length-block difference in both abstract-field and executable 128-bit word models. Source-shaped byte chunking and Python/C# reverse-byte loops give identical GHASH input blocks for the eight-zero extension; Lean checks both official 16-byte length encodings and their polynomial delta `blockToField(0x1ffffc0)`. Both hosts reuse their GHASH length encoder; executable GHASH cases check the combined equation. The Python and C# full published attempts agree on the exact 2,176-variable affine tweak and rank. A recomputed receipt pins the 15 unforced tag rows, and Lean proves their actual-key residual is `0x13a00000`, rejecting this fixture's tweak. Lean proves the Moore root-count obstruction, sparse coefficient uniqueness, and full abstract 2,176-column rank using 17 output coordinates, 128 input power-basis vectors, rank-nullity, and the degree-`2^16` root bound. A finite-field squaring bijection covers the hosts' `2^1` through `2^17` powers. Lean proves the source-shaped word columns and XOR accumulation equal the abstract field map, identifies the 128 tested single-bit words with that field basis and low output bits with field coordinates, and concludes the entire 2,176-by-2,176 Boolean word matrix has trivial kernel. The verified Challenge 64 fallback recovers the key. | The manual fixed-width shift-and-mask parity loop and packed-row inner product are proved in Lean. Literal Python/C# row assembly, host-to-receipt derivation, affine solver control flow, and the fallback budget remain. The affine attempt alone has no general success guarantee. |
-| 66 official | Artificial operation-fault attack, trace mathematics, Lean bounded-scan soundness/completeness, and a 30-stage manual-SHA-256 host receipt for the fixed challenge secret. The kernel now verifies every targeted fault and no-fault operation, canonical point lift, classifier and accepted probe, and proves the exact official scalar without a premise. | The fault-only finite scan still lacks all-secret exhaustion without a SHA hazard law. Both hosts now use deterministic bounded EC logarithm after exhaustion; Lean proves that the sound partial scan retains its MSB-first prefix on exhaustion and that deterministic offline completion recovers every 32-bit scalar on the published base with 46,341 baby entries, without a SHA hazard premise. Literal Python/C# dictionary, curve, Tonelli–Shanks and oracle-loop refinement, plus an operational completion policy for larger unknown suffixes, remain. |
+| 66 chosen fixture | Artificial operation-fault attack, trace mathematics, Lean bounded-scan soundness/completeness, and a 30-stage manual-SHA-256 host receipt for this repository's fixed secret. The kernel now verifies every targeted fault and no-fault operation, canonical point lift, classifier and accepted probe, and proves the exact chosen scalar without a premise. | The fault-only finite scan still lacks all-secret exhaustion without a SHA hazard law. Both hosts now use deterministic bounded EC logarithm after exhaustion; Lean proves that the sound partial scan retains its MSB-first prefix on exhaustion and that deterministic offline completion recovers every 32-bit scalar on the published base with 46,341 baby entries, without a SHA hazard premise. Literal Python/C# dictionary, curve, Tonelli–Shanks and oracle-loop refinement, plus an operational completion policy for larger unknown suffixes, remain. |
 | 66 historical | Noncanonical subtraction interval models in all three languages | Limb/flag-to-point-to-observation chain, real adaptive five-bit strategy and total failure bound |
 
 The [official Challenge 65](https://cryptopals.com/sets/8/challenges/65)

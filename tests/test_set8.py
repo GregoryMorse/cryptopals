@@ -1429,13 +1429,20 @@ def test_fault_attack_uses_official_traces_and_recovers_scalar():
 def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
     from math import isqrt
 
-    from Python.Set8.ec_bounded_log import bounded_log, integer_sqrt_manual
+    from Python.Set8.ec_bounded_log import (
+        bounded_log,
+        integer_sqrt_manual,
+        scale_manual,
+    )
 
     for value in (0, 1, 2, 3, 4, 15, 16, 17, 2**31 - 1, 2**32):
         assert integer_sqrt_manual(value) == isqrt(value)
 
     assert bounded_log(faults.BASE_POINT, None, 127) == 0
     target = faults.WEIERSTRASS.scale(faults.BASE_POINT, 73)
+    assert scale_manual(faults.BASE_POINT, -73) == faults.WEIERSTRASS.negate(target)
+    with pytest.raises(ValueError, match="point on the curve"):
+        scale_manual((0, 0), 1)
     assert bounded_log(faults.BASE_POINT, target, 127) == 73
     assert bounded_log(faults.BASE_POINT, target, 127, manual=True) == 73
     with pytest.raises(ValueError, match="stated interval"):

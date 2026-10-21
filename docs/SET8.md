@@ -2239,7 +2239,11 @@ both vulnerable off-curve outputs and the patched on-curve outputs from
 Wycheproof's CVE-2017-8932 vectors; the generic
 no-fault theorem does not establish the real implementation attack.
 
-For the official 32-bit Challenge 66 fixture, `ConcreteFault66HashProbe.lean`
+The [Challenge 66 specification](https://cryptopals.com/sets/8/challenges/66)
+lets the solver choose a fixed-length secret and deterministic fault predicate;
+`0xD3A5B79D` and the SHA-256 predicate are this repository's reproducible
+32-bit fixture, not a challenge-supplied test vector. For this fixture,
+`ConcreteFault66HashProbe.lean`
 checks all 120 decisive SHA-256 results. Thirty complete full-run certificates
 add all 1,500 no-fault oracle operations, including actual curve operands,
 variable-width wire bytes, SHA-256 digests, and group-oracle results. Their
