@@ -1,0 +1,8 @@
+import GCM64HostXorSelected
+
+#print axioms Cryptopals.GCM64HostXorSelected.host_xor_selected_eq_lowbit
+#print axioms Cryptopals.GCM64HostXorSelected.host_xor_selected_bounded
+#print axioms Cryptopals.GCM64HostXorSelected.host_xor_selected_toNat_eq_lowbit
+#print axioms Cryptopals.GCM64HostXorSelected.host_selected_signature_eq_packed
+#print axioms Cryptopals.GCM64HostXorSelected.onehot_signature_eq_source_row
+#print axioms Cryptopals.GCM64HostXorSelected.host_source_row_xor_eq_packed

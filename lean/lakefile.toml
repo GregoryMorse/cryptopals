@@ -33457,3 +33457,9 @@ name = 'Fault66ProbeWalk'
 
 [[lean_lib]]
 name = 'AuditFault66ProbeWalk'
+
+[[lean_lib]]
+name = 'GCM64HostXorSelected'
+
+[[lean_lib]]
+name = 'AuditGCM64HostXorSelected'
