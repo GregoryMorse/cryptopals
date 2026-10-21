@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,489 public theorem declarations in root Lean
+listings, inventories all 29,492 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -5968,8 +5968,10 @@ Challenge 64 query cap therefore remains open.
 `GCM64PairedSelector` also proves every retained signature lies outside the
 prior subset-XOR span, hence no signature is repeated. `GCM64SourceWindow`
 transports this property to the first 17 source tweaks returned by the
-fallback selector. Their full linear-independence certificate is the next
-host-selector obligation.
+fallback selector. It also proves that the entire retained public signature
+set and every prefix are linearly independent over `ZMod 2`, including the
+first 17 source tweaks. Transporting that full packed signature to the
+scan theorem's injectivity interface remains the next host-selector step.
 
 **Challenge 64/65 packed scan and rank (2026-10-21):**
 `GCM64PackedGrayWindow.universal_packed_gray_full_tag_progress` now proves

@@ -37,6 +37,23 @@ theorem returned_window_signatures_nodup {candidateCount freeCount : Nat}
       Prod.snd)
   simpa only [List.map_take] using (List.Pairwise.take (i := 17) all)
 
+theorem returned_window_signatures_independent
+    {candidateCount freeCount : Nat}
+    (candidates : Fin candidateCount → GF128Bit.Word)
+    (vectors : Fin freeCount → Nat) :
+    LinearIndepOn (ZMod 2) id
+      (((((pairedGreedy {0} (sourcePairs candidates vectors)).take 17).map
+        Prod.snd).toFinset).image
+          (Cryptopals.GCM64PackedSignatureSpan.unpackBits
+            (16 * candidateCount)) :
+        Set (Fin (16 * candidateCount) → ZMod 2)) := by
+  apply pairedGreedy_prefix_independent
+  intro pair member
+  rw [sourcePairs] at member
+  obtain ⟨index, rfl⟩ := List.mem_ofFn.mp member
+  rw [sourceRowSignature_eq_packedSignature]
+  exact packedSignature_bounded candidates (vectors index)
+
 theorem source_pairs_select_seventeen {candidateCount freeCount : Nat}
     (atLeastTwo : 2 ≤ candidateCount)
     (candidates : Fin candidateCount → GF128Bit.Word)

@@ -3,4 +3,6 @@ import GCM64PairedSelector
 #print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_signature_set
 #print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_signature_outside
 #print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_signatures_nodup
+#print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_signatures_independent
+#print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_prefix_independent
 #print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_at_least_seventeen
