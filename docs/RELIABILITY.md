@@ -213,10 +213,12 @@ prevents an incorrect tag from being returned. For the deterministic Challenge
 32 fixture, the two-attempt cap is 2,662,402 queries; Python and C# both
 accept the Lean-certified HMAC tag at query 632,372 with identical query hashes
 and 19 median rows. The manual routes generate the entire fixture stream with
-handwritten SHA-256. Lean checks the first two and last counter blocks for
-both seeds, their exact final consumed prefixes, 34 further noise blocks and
-32 further attacker blocks; it also proves both observed rejection branches
-and that the recorded median rows select the correct prefix.
+handwritten SHA-256. Lean checks 37 of 158,094 noise blocks and 67 of 39,398
+attacker blocks, including their final consumed prefixes. It proves both
+observed rejection branches, the recorded median-row winners, and every draw
+in the final attacker shuffle window: no word rejects, and the 26th control
+byte is the true final tag byte `0x2e`. The final-window starting offset is
+still a host-replay premise until the earlier draw schedule is certified.
 The complete seed-to-transcript calculation and a probabilistic tail for genuinely
 random or network noise remain open as [Rounds 03b–03c](REMAINING_GAPS.md).
 

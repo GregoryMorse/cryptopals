@@ -6,6 +6,10 @@ import Timing32FixtureEntropy
 #print axioms Cryptopals.NoisyTiming.fixture_hash_block_length
 #print axioms Cryptopals.NoisyTiming.fixture_stream_succ
 #print axioms Cryptopals.NoisyTiming.fixture_stream_length
+#print axioms Cryptopals.NoisyTiming.fixture_stream_add
+#print axioms Cryptopals.NoisyTiming.fixture_segment_succ
+#print axioms Cryptopals.NoisyTiming.fixture_segment_length
+#print axioms Cryptopals.NoisyTiming.fixture_read_segment
 #print axioms Cryptopals.NoisyTiming.fixture_read_chunking
 #print axioms Cryptopals.NoisyTiming.fixture_read_append_prefix
 #print axioms Cryptopals.NoisyTiming.fixture_read_nested

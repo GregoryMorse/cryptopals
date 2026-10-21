@@ -37,6 +37,7 @@ def main():
     run([python(), "scripts/check_rc4_qualified_routes.py"], env=env)
     run([python(), "scripts/check_timing32_trace.py"], env=env)
     run([python(), "scripts/check_timing32_blocks.py"], env=env)
+    run([python(), "scripts/check_timing32_shuffle.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

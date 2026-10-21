@@ -45,8 +45,34 @@ theorem fixture_stream_length (seed : List Byte) (blocks : Nat) :
   simp [fixtureStream, List.length_flatMap, fixture_hash_block_length,
     List.map_const', Nat.mul_comm]
 
+def fixtureSegment (seed : List Byte) (start blocks : Nat) : List Byte :=
+  (List.range blocks).flatMap fun index => fixtureHashBlock seed (start + index)
+
+theorem fixture_segment_succ (seed : List Byte) (start blocks : Nat) :
+    fixtureSegment seed start (blocks + 1) =
+      fixtureSegment seed start blocks ++ fixtureHashBlock seed (start + blocks) := by
+  simp [fixtureSegment, List.range_succ]
+
+theorem fixture_stream_add (seed : List Byte) (start blocks : Nat) :
+    fixtureStream seed (start + blocks) =
+      fixtureStream seed start ++ fixtureSegment seed start blocks := by
+  simp [fixtureStream, fixtureSegment, List.range_add, List.flatMap_append,
+    List.flatMap_map]
+
+theorem fixture_segment_length (seed : List Byte) (start blocks : Nat) :
+    (fixtureSegment seed start blocks).length = 32 * blocks := by
+  simp [fixtureSegment, List.length_flatMap, fixture_hash_block_length,
+    List.map_const', Nat.mul_comm]
+
 def fixtureRead (stream : List Byte) (offset count : Nat) : List Byte :=
   (stream.drop offset).take count
+
+theorem fixture_read_segment (seed : List Byte) (start blocks : Nat) :
+    fixtureRead (fixtureStream seed (start + blocks)) (32 * start)
+      (32 * blocks) = fixtureSegment seed start blocks := by
+  rw [fixture_stream_add]
+  simp [fixtureRead, fixture_stream_length]
+  exact List.take_of_length_le (by simp [fixture_segment_length])
 
 /-- Reading the buffered byte stream in two calls gives the same bytes as
 one larger call, even when a call crosses a SHA-256 block boundary. -/

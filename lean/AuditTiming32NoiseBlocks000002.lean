@@ -32,3 +32,4 @@ import Timing32NoiseBlocks000002
 #print axioms Cryptopals.NoisyTiming.noise_block_31
 #print axioms Cryptopals.NoisyTiming.noise_block_32
 #print axioms Cryptopals.NoisyTiming.noise_block_33
+#print axioms Cryptopals.NoisyTiming.noise_segment_2_32

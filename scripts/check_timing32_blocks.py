@@ -52,9 +52,11 @@ def render(seed_name: str, start: int, count: int) -> tuple[str, str]:
         "",
     ]
     audit = [f"import {module}", ""]
+    block_values = []
     for counter in range(start, start + count):
         label = f"{seed_name}_block_{counter}"
         digest = digest_block(seed, counter)
+        block_values.extend(digest)
         source.extend(
             [
                 f"theorem {label} :",
@@ -70,6 +72,28 @@ def render(seed_name: str, start: int, count: int) -> tuple[str, str]:
             ]
         )
         audit.append(f"#print axioms Cryptopals.NoisyTiming.{label}")
+    segment_label = f"{seed_name}_segment_{start}_{count}"
+    source.extend(
+        [
+            f"theorem {segment_label} :",
+            f'    fixtureSegment (ascii "{seed.decode("ascii")}") {start} {count} =',
+            "      ["
+            + ",\n       ".join(
+                ", ".join(f"0x{byte:02x}" for byte in block_values[index : index + 8])
+                for index in range(0, len(block_values), 8)
+            )
+            + "] := by",
+            f"  have indices : List.range {count} = ["
+            + ", ".join(str(index) for index in range(count))
+            + "] := by decide",
+            "  simp [fixtureSegment, "
+            + "indices, "
+            + ", ".join(f"{seed_name}_block_{i}" for i in range(start, start + count))
+            + "]",
+            "",
+        ]
+    )
+    audit.append(f"#print axioms Cryptopals.NoisyTiming.{segment_label}")
     source.extend(["end Cryptopals.NoisyTiming", ""])
     return "\n".join(source), "\n".join(audit) + "\n"
 
@@ -104,7 +128,10 @@ def main() -> None:
             for left, right in zip(ordered, ordered[1:], strict=False)
         ):
             raise AssertionError(f"Overlapping {seed_name} block certificates")
-    print(f"Timing 32: {certified}/197492 fixture blocks have pinned Lean certificates")
+    print(
+        f"Timing 32: {certified}/197492 fixture blocks have manifest certificates"
+        " (six additional endpoint blocks are pinned in FixtureEntropy)"
+    )
 
 
 if __name__ == "__main__":
