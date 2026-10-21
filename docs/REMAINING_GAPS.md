@@ -11,6 +11,24 @@ open row is **03b.2 · 32**. The original seeded-fixture gap is split into
 five sequential rounds so a stream model, source control flow, and the
 final numeric certificate cannot be mistaken for the same proof.
 
+The ordered audit treats Challenges 1–54 as complete under its stated
+mathematical proof scope **except** the open refinements below. Challenges
+55–66 all still have at least one open round. This is the concise map; the
+table below gives the exact exit test for each round.
+
+| Challenge or gate | Open rounds | Outstanding work |
+|---|---:|---|
+| 32 | 5 | Full seeded-stream derivation (four rounds), then a separate random-noise reliability theorem. |
+| 39 | 1 | Fresh RSA prime-search exhaustion tail. |
+| 47–48 | 2 | Two complete padding-oracle transcript refinements. |
+| 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
+| 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
+| 59 Schoof/SEA | 7 | Three Schoof source/certificate rounds and four separate SEA rounds. |
+| 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
+| 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
+| Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
+| **Total** | **45** | **Next: 03b.2, Challenge 32 counter-block certificate.** |
+
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
 about arbitrary English plaintexts, arbitrary compressors, noisy Internet
@@ -31,7 +49,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 03a · 32 | **Closed 2026-10-21.** Lean now proves that any returned tag from the two-attempt decision is exact, that a strict median score gap throughout either attempt yields a tag rather than exhaustion, and that the configured 65/195 paired-sample scans have a 2,662,402-query cap. The source's early verifier checks can only lower that count. Official and three seeded jitter fixtures pass Python/C# checks with the cap; the Set 4 Lean axiom audit passes under `-M 2048`. This theorem is conditional on the median score bounds. |
 | 03b.1 · 32 | **Closed 2026-10-21: counter-stream and sampler model.** [`Timing32FixtureEntropy.lean`](../lean/Timing32FixtureEntropy.lean) defines the source-form SHA-256 counter input, proves the first two digest blocks for both seeds, the generic 32-byte block length, stream append/length and buffered-read composition, and the four-byte big-endian rejection sampler's first-accept and result-range laws. Python/C# reference and handwritten-SHA-256 routes agree on sampled counter blocks and the full query transcript. The focused `-M 2048` Lake build and axiom audit pass. These are structural proofs plus four concrete digest blocks, not a proof of the later digest values or the whole fixture run. |
 | 03b.2 · 32 | **Open: complete counter-block certificate.** The four host routes agree that 632,372 queries consume 158,094 noise blocks (last counter 158,093; 24 bytes remain) and 39,398 attacker blocks (last counter 39,397; 16 bytes remain). Formally derive all 197,492 required SHA-256 blocks from the source counter input in bounded-memory chunks, with a kernel-checked link from every block to the later sampling trace. A host-generated hash alone cannot discharge this gate. |
-| 03b.3 · 32 | **Open: source sampler and schedule refinement.** Prove each 32-bit draw, rejection, byte offset and Fisher–Yates swap from those certified streams matches the Python/C# `FixtureEntropy.below` and attacker candidate order, including the 256-attempt exhaustion path. Give a finite read/query bound. |
+| 03b.3 · 32 | **Open: source sampler and schedule refinement.** An independent host replay checks every `below` result and records exactly two rejected noise words (calls 371,665 and 1,044,117, both bound 8,001) and no attacker rejection in 315,180 shuffle draws. Prove each 32-bit draw, rejection, byte offset and Fisher–Yates swap from the formally certified streams matches the Python/C# candidate order, including the 256-attempt exhaustion path. Give a finite read/query bound. |
 | 03b.4 · 32 | **Open: observations to score rows.** Derive all jitter, outlier and drift values, both paired virtual-clock observations, and the 65 samples per candidate from the certified noise stream and source verifier. Prove the resulting score arrays produce the 19 pinned median rows; the fixed HMAC target is already kernel-certified as `c3ee4d7eac8da094501071497c739e1be0ea192e`. |
 | 03b.5 · 32 | **Open: deterministic completion.** Compose the derived rows with [`Timing32SeededMedians.lean`](../lean/Timing32SeededMedians.lean)'s 19 unique winners, prove the twentieth-byte verifier's exact early acceptance at query 632,372, and account for every reject/exhaustion branch. [`timing32_seeded.json`](certificates/timing32_seeded.json) and [`check_timing32_trace.py`](../scripts/check_timing32_trace.py) currently certify host parity and a transcript hash, not this Lean derivation. Only then claim zero failure for the deterministic fixture. |
 | 03c · 32 | For any genuinely random or network timing service claimed to meet the `2^-128` target, state a quantitative noise distribution and independence premise, derive the sample/median score-gap failure bound across all 20×256 candidates and two capped attempts, and include no-answer/exhaustion in the union bound. Do not infer that law from the seeded fixture or from unconstrained HTTP latency. |

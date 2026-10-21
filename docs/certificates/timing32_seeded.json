@@ -31,6 +31,26 @@
       "seed": "Timing noise"
     },
     {
+      "blockHex": "ffda8819a1767ac906282a8ccd0ed5110db024c396a6c7914d22331f0a2d66ad",
+      "counter": 39397,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "ffffedb4a868089d9b6992be176b9c7412069d9b34d8b9f52d39569a6d44ca92",
+      "counter": 46458,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "a3d7447bf008aa64ea5834df2bb410da1d82e20effffec45d4bed516826e329d",
+      "counter": 130514,
+      "seed": "Timing noise"
+    },
+    {
+      "blockHex": "9c2d55488ae5233f4a709c8a49208a963198b04c89ebf6b96688e373e938c40a",
+      "counter": 158093,
+      "seed": "Timing noise"
+    },
+    {
       "blockHex": "481850673d2af25abf03ecf9fd3069870d786d757869c46ca79a81169c853aa2",
       "counter": 200000,
       "seed": "Timing noise"
@@ -53,6 +73,26 @@
     {
       "blockHex": "a29ae24cb2b6a33f8f790aab15972dcf4a898fe0d6e20fb789334d8504d48f04",
       "counter": 1023,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "b23c192a0fca79d1882c519a0e77996894d60168362e4d2856c0110bb73bc3d7",
+      "counter": 39397,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "60b1f07aa2f8c7984d1a14ccdfb3751ba4b0419470951d1a76e8a3a84610ef09",
+      "counter": 46458,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "0fc68f673bc55d08defe6bf965073f35f91661528f687c2792606834c802981e",
+      "counter": 130514,
+      "seed": "Timing attacker"
+    },
+    {
+      "blockHex": "129ebe8de1181ffd68b5aa2b08ac2e0909acc5876398b2879c84c843442ab773",
+      "counter": 158093,
       "seed": "Timing attacker"
     },
     {
@@ -5047,6 +5087,33 @@
       "position": 18
     }
   ],
+  "sampler": {
+    "attacker": {
+      "blocks": 39398,
+      "buffered": 16,
+      "calls": 315180,
+      "rejected": []
+    },
+    "noise": {
+      "blocks": 158094,
+      "buffered": 24,
+      "calls": 1264744,
+      "rejected": [
+        {
+          "bound": 8001,
+          "call": 371665,
+          "offset": 1486656,
+          "word": 4294962612
+        },
+        {
+          "bound": 8001,
+          "call": 1044117,
+          "offset": 4176468,
+          "word": 4294962245
+        }
+      ]
+    }
+  },
   "samples": 65,
   "transcriptSha256": "3ca73569112f14c30e44b7e07e887c342fcda2933f7d040e160d285a2e712023"
 }

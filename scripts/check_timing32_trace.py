@@ -102,7 +102,8 @@ object FixtureBlocks()
 {
     var blocks = new List<object>();
     foreach (string seed in new[] { "Timing noise", "Timing attacker" })
-        foreach (int counter in new[] { 0, 1, 255, 1023, 200000 })
+        foreach (int counter in new[] {
+            0, 1, 255, 1023, 39397, 46458, 130514, 158093, 200000 })
         {
             byte[] encodedCounter = new byte[8];
             BinaryPrimitives.WriteUInt64BigEndian(encodedCounter, (ulong)counter);
@@ -204,7 +205,7 @@ def csharp_routes() -> dict:
 def python_fixture_blocks() -> list[dict]:
     blocks = []
     for seed in ("Timing noise", "Timing attacker"):
-        for counter in (0, 1, 255, 1023, 200_000):
+        for counter in (0, 1, 255, 1023, 39_397, 46_458, 130_514, 158_093, 200_000):
             source = (
                 b"Cryptopals fixture\0"
                 + seed.encode("ascii")
@@ -215,6 +216,42 @@ def python_fixture_blocks() -> list[dict]:
                 raise AssertionError("Manual SHA-256 fixture mismatch")
             blocks.append({"seed": seed, "counter": counter, "blockHex": manual.hex()})
     return blocks
+
+
+def sampler_receipt(seed: bytes, schedule) -> dict:
+    """Independently replay every four-byte rejection decision in a fixture."""
+    actual = FixtureEntropy(seed)
+    raw = FixtureEntropy(seed)
+    rejected = []
+    calls = 0
+    for calls, bound in enumerate(schedule, start=1):
+        limit = 2**32 - 2**32 % bound
+        for _ in range(256):
+            offset = 32 * raw.generated_blocks - raw.buffered_bytes
+            word = int.from_bytes(raw.bytes(4), "big")
+            if word < limit:
+                expected = word % bound
+                break
+            rejected.append(
+                {"call": calls, "bound": bound, "offset": offset, "word": word}
+            )
+        else:
+            raise AssertionError("Fixture sampler exhausted its 256-attempt budget")
+        if actual.below(bound) != expected:
+            raise AssertionError("Fixture sampler differs from direct rejection replay")
+    if (actual.generated_blocks, actual.buffered_bytes) != (
+        raw.generated_blocks,
+        raw.buffered_bytes,
+    ):
+        raise AssertionError(
+            "Fixture sampler and direct replay consumed different bytes"
+        )
+    return {
+        "calls": calls,
+        "rejected": rejected,
+        "blocks": actual.generated_blocks,
+        "buffered": actual.buffered_bytes,
+    }
 
 
 def checked_trace() -> dict:
@@ -239,6 +276,23 @@ def checked_trace() -> dict:
             raise AssertionError("Invalid fixture counter-stream endpoint")
     if len(trace["rows"]) != trace["acceptedPosition"]:
         raise AssertionError("Median rows do not end at the accepted position")
+    shuffles = len(trace["rows"]) * 65 + 1
+    sampler = {
+        "noise": sampler_receipt(
+            b"Timing noise",
+            (bound for _ in range(trace["queries"]) for bound in (8001, 19)),
+        ),
+        "attacker": sampler_receipt(
+            b"Timing attacker",
+            (bound for _ in range(shuffles) for bound in range(256, 1, -1)),
+        ),
+    }
+    for name in ("noise", "attacker"):
+        if (sampler[name]["blocks"], sampler[name]["buffered"]) != (
+            trace[f"{name}Blocks"],
+            trace[f"{name}Buffered"],
+        ):
+            raise AssertionError("Sampler replay differs from recorded stream endpoint")
     for position, row in enumerate(trace["rows"]):
         scores = row["medians"]
         if row["attempt"] != 0 or row["position"] != position or len(scores) != 256:
@@ -257,6 +311,7 @@ def checked_trace() -> dict:
         "attempts": 2,
         "expectedTag": EXPECTED_TAG,
         "fixtureBlocks": python["fixtureBlocks"],
+        "sampler": sampler,
         **trace,
     }
 
