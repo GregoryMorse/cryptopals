@@ -4,3 +4,6 @@ import Fault66ProbeWalk
 #print axioms Cryptopals.Fault66ProbeWalk.probe_bounded_recovers_exponent
 #print axioms Cryptopals.Fault66ProbeWalk.probe_bounded_additive_recovers_exponent
 #print axioms Cryptopals.Fault66ProbeWalk.challenge_base_probe_recovers
+#print axioms Cryptopals.Fault66ProbeWalk.configured_challenge_base_probe_recovers
+#print axioms Cryptopals.Fault66ProbeWalk.full_32_bit_suffix_capacity
+#print axioms Cryptopals.Fault66ProbeWalk.at_most_32_bit_suffix_capacity

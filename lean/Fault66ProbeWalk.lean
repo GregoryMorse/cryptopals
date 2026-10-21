@@ -103,4 +103,52 @@ theorem challenge_base_probe_recovers
     (by simpa [Cryptopals.ConcreteCurve.challenge60_base_exact_order]
       using orderBound)
 
+theorem configured_challenge_base_probe_recovers
+    (capacity : ℕ) [NeZero capacity]
+    (hash : Multiplicative
+      ((Cryptopals.ConcreteCurve.curve 11279326).Point) →
+        ZMod capacity)
+    (target : (Cryptopals.ConcreteCurve.curve 11279326).Point)
+    (exponent upper : ℕ)
+    (configured : capacity =
+      (2 * (Nat.sqrt upper + 1)).nextPowerOfTwo)
+    (within : exponent ≤ upper)
+    (targetValue : target =
+      exponent • Cryptopals.ConcreteCurve.challenge60BasePoint)
+    (orderBound : upper < Cryptopals.ConcreteCurve.challenge60Order) :
+    probeBoundedAdditiveLog capacity hash
+      Cryptopals.ConcreteCurve.challenge60BasePoint target upper =
+        some exponent := by
+  apply challenge_base_probe_recovers capacity hash target exponent upper
+  · rw [configured]
+    exact Nat.le_nextPowerOfTwo _
+  · exact within
+  · exact targetValue
+  · exact orderBound
+
+theorem full_32_bit_suffix_capacity :
+    (2 * (Nat.sqrt (2 ^ 32 - 1) + 1)).nextPowerOfTwo =
+      131072 := by
+  have root : Nat.sqrt (2 ^ 32 - 1) = 65535 := by
+    apply Eq.symm
+    apply (Nat.eq_sqrt).2
+    norm_num
+  rw [root]
+  have power : 2 * (65535 + 1) = 2 ^ 17 := by norm_num
+  rw [power, Nat.nextPowerOfTwo_eq_self
+    (show (2 ^ 17).isPowerOfTwo from ⟨17, rfl⟩)]
+  norm_num
+
+theorem at_most_32_bit_suffix_capacity (upper : ℕ)
+    (within : upper ≤ 2 ^ 32 - 1) :
+    (2 * (Nat.sqrt upper + 1)).nextPowerOfTwo ≤ 131072 := by
+  have upperSquare : upper < 65536 ^ 2 := by
+    norm_num at within ⊢
+    omega
+  have rootBound : Nat.sqrt upper < 65536 :=
+    (Nat.sqrt_lt').2 upperSquare
+  apply Nat.nextPowerOfTwo_le
+  · omega
+  · exact ⟨17, by norm_num⟩
+
 end Cryptopals.Fault66ProbeWalk

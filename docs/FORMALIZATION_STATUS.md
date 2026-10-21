@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,402 public theorem declarations in root Lean
+listings, inventories all 29,405 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -33,8 +33,11 @@ slot-table loop now refine that lookup, including the duplicate and first-empty
 branches. [`Fault66ProbeWalk.lean`](../lean/Fault66ProbeWalk.lean) composes the
 table with the proved giant walk and recovers the exact bounded logarithm on
 the challenge's certified curve base whenever capacity is at least twice the
-baby width. Literal host array mutation, capacity doubling, host affine-point
-equality, and source-level control-flow refinement remain open.
+baby width. The host's doubling-to-next-power-of-two capacity model satisfies
+that bound automatically; for every suffix interval at most 32 bits, capacity
+is at most 131,072 slots, with equality at the full 32-bit interval. Literal
+host array mutation, the host integer-square-root/capacity-loop refinement,
+affine-point equality, and source-level control-flow refinement remain open.
 
 **Challenge 66 source-shaped group walks (2026-10-21).**
 [`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) proves the hosts'
