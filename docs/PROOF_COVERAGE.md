@@ -13,7 +13,7 @@ Run `python scripts/check_proof_coverage.py --report` for the inventory,
 and `python scripts/check_proofs.py` for the complete build, static-audit,
 and generated-audit gate. `--start N` resumes generated batches after a
 previous run has visibly passed batches below `N`; generated files alone
-are not success receipts. The full corrected gate is still running and
+are not success receipts. The full corrected gate remains incomplete and
 must not be reported as green until it exits successfully.
 
 Before checking a batch, the gate asks Lake to identify the smallest stale
