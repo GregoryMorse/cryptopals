@@ -1,0 +1,4 @@
+import GCM64OracleDeltaCache
+
+#print axioms Cryptopals.GCM64OracleDeltaCache.cached_effect_step
+#print axioms Cryptopals.GCM64OracleDeltaCache.cached_tag_acceptance
