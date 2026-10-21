@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,431 public theorem declarations in root Lean
+listings, inventories all 29,449 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -26,13 +26,24 @@ standard foundational axioms. Python tests cover acceptance, tampering,
 and repair of an incorrect Elkies observation. Literal Python/C# execution
 refinement and general eta fast-path completeness remain open.
 
+**Challenge 66 manual array table (2026-10-21).**
+[`Fault66ArrayTable.lean`](../lean/Fault66ArrayTable.lean) connects both
+manual array layouts to the proved first-insert collision-probing table.
+The Python-shaped optional-pair array and C#-shaped parallel key/index arrays
+have the configured capacity, preserve the functional slot model after every
+bounded insertion, and give the same lookup and bounded-log result. Every
+in-range exponent is recovered under the existing exact-order premise and
+capacity bound. Its 18 public endpoints compile under `-M2048` and pass a
+focused foundational-axiom audit. Literal language execution correspondence,
+the point-coordinate hash, and affine-arithmetic refinement remain open.
+
 **Challenge 66 manual table capacity (2026-10-21).**
 [`Fault66ProbeCapacity.lean`](../lean/Fault66ProbeCapacity.lean) proves that
 successive cyclic probes reach each slot exactly once per table cycle and that
 a table sized at least twice the planned insertion count still has an empty
 slot. It also proves the hosts' repeated `& (2^k - 1)` increments equal the
-modular probe walk and reach every slot. The mutable slot-array lookup and
-insertion representation still needs refinement to the first-insert map.
+modular probe walk and reach every slot. The mathematical array representation
+is refined above; literal Python/C# source correspondence remains open.
 
 **Challenge 66 collision-safe first insertion (2026-10-21).**
 [`Fault66ProbeMap.lean`](../lean/Fault66ProbeMap.lean) models bounded lookup

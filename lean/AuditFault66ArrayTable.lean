@@ -1,0 +1,20 @@
+import Fault66ArrayTable
+
+#print axioms Cryptopals.Fault66ArrayTable.slots_of_array_replicate
+#print axioms Cryptopals.Fault66ArrayTable.slots_of_array_set
+#print axioms Cryptopals.Fault66ArrayTable.array_insert_size
+#print axioms Cryptopals.Fault66ArrayTable.array_insert_refines
+#print axioms Cryptopals.Fault66ArrayTable.array_baby_table_size
+#print axioms Cryptopals.Fault66ArrayTable.array_baby_table_refines
+#print axioms Cryptopals.Fault66ArrayTable.array_baby_lookup
+#print axioms Cryptopals.Fault66ArrayTable.slots_of_split_empty
+#print axioms Cryptopals.Fault66ArrayTable.slots_of_split_set
+#print axioms Cryptopals.Fault66ArrayTable.split_insert_sizes
+#print axioms Cryptopals.Fault66ArrayTable.split_insert_refines
+#print axioms Cryptopals.Fault66ArrayTable.split_baby_table_sizes
+#print axioms Cryptopals.Fault66ArrayTable.split_baby_table_refines
+#print axioms Cryptopals.Fault66ArrayTable.split_baby_lookup
+#print axioms Cryptopals.Fault66ArrayTable.array_bounded_eq_probe
+#print axioms Cryptopals.Fault66ArrayTable.split_bounded_eq_probe
+#print axioms Cryptopals.Fault66ArrayTable.array_bounded_recovers
+#print axioms Cryptopals.Fault66ArrayTable.split_bounded_recovers
