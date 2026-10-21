@@ -25,6 +25,18 @@ def returnedWindow {candidateCount freeCount : Nat}
     (vectors : Fin freeCount → Nat) : List Nat :=
   ((pairedGreedy {0} (sourcePairs candidates vectors)).take 17).map Prod.fst
 
+theorem returned_window_signatures_nodup {candidateCount freeCount : Nat}
+    (candidates : Fin candidateCount → GF128Bit.Word)
+    (vectors : Fin freeCount → Nat) :
+    (((pairedGreedy {0} (sourcePairs candidates vectors)).take 17).map
+      Prod.snd).Nodup := by
+  have all := pairedGreedy_signatures_nodup {0}
+    (sourcePairs candidates vectors) (by simp)
+  change List.Pairwise (fun left right => left ≠ right)
+    (((pairedGreedy {0} (sourcePairs candidates vectors)).take 17).map
+      Prod.snd)
+  simpa only [List.map_take] using (List.Pairwise.take (i := 17) all)
+
 theorem source_pairs_select_seventeen {candidateCount freeCount : Nat}
     (atLeastTwo : 2 ≤ candidateCount)
     (candidates : Fin candidateCount → GF128Bit.Word)

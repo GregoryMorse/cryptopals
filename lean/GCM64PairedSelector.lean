@@ -15,6 +15,55 @@ def pairedGreedy (sums : Finset Nat) : List (Nat × Nat) → List (Nat × Nat)
       if pair.2 ∈ sums then pairedGreedy sums rest
       else pair :: pairedGreedy (packedStep sums pair.2) rest
 
+/-- A pair retained by the explicit-span scan has a signature outside the
+span that preceded the scan. -/
+theorem pairedGreedy_signature_outside (sums : Finset Nat)
+    (pairs : List (Nat × Nat)) (signature : Nat)
+    (chosen : signature ∈ (pairedGreedy sums pairs).map Prod.snd) :
+    signature ∉ sums := by
+  induction pairs generalizing sums with
+  | nil => simp [pairedGreedy] at chosen
+  | cons pair rest ih =>
+      by_cases member : pair.2 ∈ sums
+      · have tail : signature ∈
+            (pairedGreedy sums rest).map Prod.snd := by
+          simpa only [pairedGreedy, member, ite_true] using chosen
+        exact ih sums tail
+      · simp only [pairedGreedy, member, ite_false, List.map_cons,
+          List.mem_cons] at chosen
+        rcases chosen with same | tail
+        · exact same ▸ member
+        · intro initial
+          exact ih (packedStep sums pair.2) tail
+            (Finset.mem_union_left _ initial)
+
+/-- The host's paired fallback never repeats a selected public signature.
+The initial subset-XOR span contains zero and preserves it at each step. -/
+theorem pairedGreedy_signatures_nodup (sums : Finset Nat)
+    (pairs : List (Nat × Nat)) (zero : 0 ∈ sums) :
+    ((pairedGreedy sums pairs).map Prod.snd).Nodup := by
+  induction pairs generalizing sums with
+  | nil => simp [pairedGreedy]
+  | cons pair rest ih =>
+      by_cases member : pair.2 ∈ sums
+      · simpa only [pairedGreedy, member, ite_true] using ih sums zero
+      · have nextZero : 0 ∈ packedStep sums pair.2 :=
+          Finset.mem_union_left _ zero
+        have headInNext : pair.2 ∈ packedStep sums pair.2 := by
+          apply Finset.mem_union_right
+          exact Finset.mem_image.mpr ⟨0, zero, by simp⟩
+        have absent : pair.2 ∉
+            (pairedGreedy (packedStep sums pair.2) rest).map Prod.snd := by
+          intro chosen
+          exact (pairedGreedy_signature_outside _ rest pair.2 chosen)
+            headInNext
+        simpa only [pairedGreedy, member, ite_false, List.map_cons,
+          List.nodup_cons] using
+          (show pair.2 ∉
+              (pairedGreedy (packedStep sums pair.2) rest).map Prod.snd ∧
+              ((pairedGreedy (packedStep sums pair.2) rest).map Prod.snd).Nodup
+            from ⟨absent, ih (packedStep sums pair.2) nextZero⟩)
+
 theorem pairedGreedy_signature_set (selected sums : Finset Nat)
     (pairs : List (Nat × Nat)) :
     packedGreedy selected sums (pairs.map Prod.snd) =
