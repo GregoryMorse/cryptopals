@@ -7,6 +7,8 @@ independent cases, and verify the manual mathematics in Lean 4.35.0-rc3.
 Library internals and interpreter/runtime correctness are outside this proof
 route. Do not advance to the next challenge until the current challenge's
 implementation, proof, and checks have been reviewed.
+The [global Lean proof-coverage gate](PROOF_COVERAGE.md) audits declarations
+that the per-challenge static audit files do not list.
 
 | Challenge | Manual routes and proof | Checks | Status |
 |---|---|---|---|
