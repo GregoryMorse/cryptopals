@@ -2232,9 +2232,10 @@ recovery theorem and proves the bounded scan, public-key final-bit check, and
 exact scalar `0xD3A5B79D` without an extra hypothesis for this fixed fixture.
 Its focused audit and the integrated 2,389-endpoint Set 8 audit pass at
 `-M2048`. The independent host verifier also checks skipped candidates,
-79 queries, and 3,557 screened points. Literal Python/C# Tonelli-Shanks and
-search-loop refinement, arbitrary-secret exhaustion, and the separate
-historical PARIS256 carry-fault attack remain open.
+79 queries, and 3,557 screened points. Arbitrary-secret exhaustion of the
+fault scan alone remains open; the abstract 32-bit offline bounded-log fallback
+eliminates it. Literal Python/C# Tonelli-Shanks, search-loop, and offline-log
+refinement, along with the historical PARIS256 carry-fault attack, remain open.
 
 `SchoofElementaryBound.lean` provides an unconditional alternative to the
 Hasse interval for the final CRT step. An odd-characteristic short curve has

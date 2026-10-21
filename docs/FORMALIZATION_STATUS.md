@@ -567,10 +567,10 @@ with standard foundational axioms at `-M2048`. This is a premise-free Lean
 certificate for the **official fixed fixture** in the mathematical scan model.
 
 The independent host receipt checker confirms 79 oracle queries and 3,557
-screened points. Literal Python/C# Tonelli-Shanks and search-loop refinement,
-an arbitrary-secret exhaustion guarantee, and the separate historical PARIS256
-carry-fault attack remain open. The fixture theorem does not establish those
-broader claims.
+screened points. Arbitrary-secret exhaustion of the fault scan alone remains
+open, but the abstract 32-bit offline bounded-log fallback handles any sound
+partial scan. Literal Python/C# Tonelli-Shanks, search-loop, and offline-log
+refinement, as well as the historical PARIS256 carry-fault attack, remain open.
 
 **Challenge 65 packed-dot refinement (2026-10-20):**
 [`GCM65DotParity.lean`](../lean/GCM65DotParity.lean) proves the source-shaped
