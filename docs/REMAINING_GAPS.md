@@ -6,6 +6,8 @@ named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
+There are **41 rows: 3 closed and 38 open** at this checkpoint. The next
+open row is **03b · 32**.
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -16,7 +18,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 29,492 public theorems, 14,456 statically listed and 15,036
+inventory is 29,517 public theorems, 14,481 statically listed and 15,036
 requiring 114 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -24,7 +26,8 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 |---|---|
 | 01 · 14 | **Closed 2026-10-21.** Prove the complete outer padding-candidate scan and early-exit invariant against the manual Python/C# prefix oracle, including availability of the fourth ciphertext block at the PKCS#7 full-block boundary. The two-marker source routes agree with the Lean scan and exact returned length/padding/block count. The official ciphertext, all 81 tested prefix lengths, and repeated-prefix/suffix probes pass in both hosts; the focused Lean axiom audit passes under `-M 2048`. |
 | 02 · 31 | **Closed 2026-10-21.** For the implemented deterministic virtual clock with positive byte delay, Lean proves all 20 selected bytes, verifier soundness for any early accepted full-length tag, and the 5,121-query cap. Thus both wrong-answer and no-answer events are empty for every modeled HMAC key/message, which exceeds the `2^-128` target. Python/C# focused recovery and query-cap checks and the Set 4 Lean axiom audit pass. This does not assign a noise law to measured HTTP latency. |
-| 03 · 32 | Derive the estimator's sample/score-gap and full-tag retry budget from explicit noise assumptions, including exhaustion of the configured attempt cap. Match the Python/C# stopping rule and Lean decision theorem on the official fixture. The present conditional score-gap theorem does not cover that cap. |
+| 03a · 32 | **Closed 2026-10-21.** Lean now proves that any returned tag from the two-attempt decision is exact, that a strict median score gap throughout either attempt yields a tag rather than exhaustion, and that the configured 65/195 paired-sample scans have a 2,662,402-query cap. The source's early verifier checks can only lower that count. Official and three seeded jitter fixtures pass Python/C# checks with the cap; the Set 4 Lean axiom audit passes under `-M 2048`. This theorem is conditional on the median score bounds. |
+| 03b · 32 | Formally certify the actual `FixtureEntropy` candidate permutations, jitter/outlier/drift sequence, source median arrays and first accepted tag for the published seed. Prove the fixed fixture meets the strict score-gap or early-accept condition, with an exact query transcript and Python/C# parity. Only then claim zero failure for that deterministic fixture. For genuine random/network noise, state a quantitative distribution/independence premise and derive a separate `≤2^-128` exhaustion tail; do not infer that premise from the seeded run. |
 | 04 · 39 | Close the bounded RSA prime-search exhaustion tail using the actual candidate sampler, key sizes, and cap; combine it with the already proved Miller–Rabin false-prime union bound. Keep the deterministic fixed-key challenge result separate from fresh-key generation. |
 | 05 · 47 | Refine the 223-round fixed RSA padding-oracle search/merge transcript to Lean's interval algorithm and check each oracle decision and stopping condition. The general mathematical interval proof already exists; the concrete execution is presently runtime evidence. |
 | 06 · 48 | Certify the full 768-bit fixed search transcript and termination/answer in Lean, including the optimized oracle-query path. State a general query bound only under premises the implemented oracle actually satisfies. |

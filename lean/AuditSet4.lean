@@ -93,3 +93,10 @@ import Solution4_32
 #print axioms Cryptopals.NoisyTiming.median_certificate_recovers
 #print axioms Cryptopals.NoisyTiming.majority_samples_recover
 #print axioms Cryptopals.NoisyTiming.zero_signal_cannot_separate
+#print axioms Cryptopals.NoisyTiming.score_gaps_recover
+#print axioms Cryptopals.NoisyTiming.bounded_medians_recover
+#print axioms Cryptopals.NoisyTiming.two_attempt_sound
+#print axioms Cryptopals.NoisyTiming.two_attempt_complete_from_first
+#print axioms Cryptopals.NoisyTiming.two_attempt_complete_from_second
+#print axioms Cryptopals.NoisyTiming.challenge32_query_cap
+#print axioms Cryptopals.NoisyTiming.two_attempt_total_under_second_gap

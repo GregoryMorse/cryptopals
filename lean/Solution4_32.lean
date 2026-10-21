@@ -169,5 +169,113 @@ theorem majority_samples_recover (samples : Byte → List Int) (ideal : Byte →
 theorem zero_signal_cannot_separate (error signal : Int) (nonnegative : 0 ≤ error)
     (noSignal : signal = 0) : ¬ (2 * error < signal) := by omega
 
+/-- The host's position loop uses the median table indexed by the bytes
+already selected. `remaining` is ghost state for the correctness proof. -/
+def recoverByScores (score : List Byte → Byte → Int) :
+    (known remaining : List Byte) → List Byte
+  | known, [] => known
+  | known, _ :: rest =>
+      let selected := best (score known) 0 keys
+      recoverByScores score (known ++ [selected]) rest
+
+theorem score_gaps_recover (score : List Byte → Byte → Int)
+    (expected known remaining : List Byte)
+    (sameExpected : expected = known ++ remaining)
+    (strict : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      ∀ candidate, candidate ≠ correct →
+        score knownPrefix candidate < score knownPrefix correct) :
+    recoverByScores score known remaining = known ++ remaining := by
+  induction remaining generalizing known with
+  | nil => simp [recoverByScores]
+  | cons correct rest ih =>
+      have selected : best (score known) 0 keys = correct :=
+        best_recovers_unique _ _ _ _ (all_keys correct)
+          (strict known correct rest (by simpa using sameExpected))
+      simp only [recoverByScores, selected]
+      simpa [List.append_assoc] using
+        ih (known ++ [correct]) (by simpa [List.append_assoc] using sameExpected)
+
+/-- One candidate's paired median can deviate by at most `error`; a signal
+larger than twice that error gives a unique winner at every position. -/
+theorem bounded_medians_recover (score : List Byte → Byte → Int)
+    (expected : List Byte) (baseline signal error : Int)
+    (gap : 2 * error < signal)
+    (correctLower : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      baseline + signal - error ≤ score knownPrefix correct)
+    (wrongUpper : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      ∀ candidate, candidate ≠ correct →
+        score knownPrefix candidate ≤ baseline + error) :
+    recoverByScores score [] expected = expected := by
+  simpa using score_gaps_recover score expected [] expected rfl (by
+    intro knownPrefix correct suffix equation candidate different
+    have lower := correctLower knownPrefix correct suffix equation
+    have upper := wrongUpper knownPrefix correct suffix equation
+      candidate different
+    omega)
+
+/-- Exact final verification in the implemented virtual service. The
+two attempts may use different score tables because sampling continues. -/
+def twoAttemptDecision (expected : List Byte)
+    (first second : List Byte → Byte → Int) : Option (List Byte) :=
+  if recoverByScores first [] expected = expected then some expected
+  else if recoverByScores second [] expected = expected then some expected
+  else none
+
+theorem two_attempt_sound (expected : List Byte)
+    (first second : List Byte → Byte → Int) (answer : List Byte)
+    (accepted : twoAttemptDecision expected first second = some answer) :
+    answer = expected := by
+  by_cases firstCorrect : recoverByScores first [] expected = expected
+  · simp [twoAttemptDecision, firstCorrect] at accepted
+    exact accepted.symm
+  · by_cases secondCorrect : recoverByScores second [] expected = expected
+    · simp [twoAttemptDecision, firstCorrect, secondCorrect] at accepted
+      exact accepted.symm
+    · simp [twoAttemptDecision, firstCorrect, secondCorrect] at accepted
+
+theorem two_attempt_complete_from_first (expected : List Byte)
+    (first second : List Byte → Byte → Int)
+    (recovered : recoverByScores first [] expected = expected) :
+    twoAttemptDecision expected first second = some expected := by
+  simp [twoAttemptDecision, recovered]
+
+theorem two_attempt_complete_from_second (expected : List Byte)
+    (first second : List Byte → Byte → Int)
+    (recovered : recoverByScores second [] expected = expected) :
+    twoAttemptDecision expected first second = some expected := by
+  by_cases firstCorrect : recoverByScores first [] expected = expected
+  · simp [twoAttemptDecision, firstCorrect]
+  · simp [twoAttemptDecision, firstCorrect, recovered]
+
+/-- Both Python and C# use 65 paired samples, then 195 on retry. Each
+candidate/sample pair makes two measurements; each pass may make one final
+verification query. Early accepted tags reduce the count. -/
+def cappedQueries (samples attempts tagBytes : Nat) : Nat :=
+  (List.range attempts).foldl
+    (fun total attempt =>
+      total + tagBytes * 256 * samples * (2 * attempt + 1) * 2 + 1) 0
+
+theorem challenge32_query_cap : cappedQueries 65 2 20 = 2662402 := by decide
+
+theorem two_attempt_total_under_second_gap
+    (expected : List Byte) (first second : List Byte → Byte → Int)
+    (baseline signal error : Int) (gap : 2 * error < signal)
+    (correctLower : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      baseline + signal - error ≤ second knownPrefix correct)
+    (wrongUpper : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      ∀ candidate, candidate ≠ correct →
+        second knownPrefix candidate ≤ baseline + error) :
+    twoAttemptDecision expected first second = some expected ∧
+      cappedQueries 65 2 20 = 2662402 := by
+  exact ⟨two_attempt_complete_from_second expected first second
+      (bounded_medians_recover second expected baseline signal error gap
+        correctLower wrongUpper),
+    challenge32_query_cap⟩
+
 def run : IO Unit := IO.println "Noisy timing: paired medians recover when their score gap exceeds aggregate error."
 end Cryptopals.NoisyTiming

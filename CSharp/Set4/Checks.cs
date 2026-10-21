@@ -180,6 +180,13 @@ internal static class Set4Checks
     private static void Check4_32()
     {
         Check(Solution4_32.Challenge32(), "5 ms model with jitter and outliers");
+        var service = new HmacTimingService(Solution4_31.Key, 5000);
+        var transport = new VirtualTimingTransport(service,
+            noise: new FixtureNoise("Timing noise"u8.ToArray()).Next);
+        byte[] recovered = TimingAttack.RecoverSignature(transport.Measure,
+            samples: 65, paired: true, attempts: 2);
+        Check(service.SecureVerify("foo", recovered) && transport.Queries <= 2_662_402,
+            "Noisy fixture recovery within two-attempt query cap");
         Check(TimingAttack.MedianManual([9, 9, 1, 5, 8]) == 8,
             "Manual median order statistic");
         Reject(() => TimingAttack.RecoverSignature(_ => new(false, 0), samples: 2));

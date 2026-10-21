@@ -415,11 +415,12 @@ def test_paired_medians_recover_with_jitter_outliers_and_drift(seed):
     transport = VirtualTimingTransport(service, noise=FixtureNoise(seed))
     result = recover_signature(transport, samples=65, paired=True, attempts=2)
     assert service.secure_verify("foo", result)
-    assert 20 < transport.queries < 2_000_000
+    assert 20 < transport.queries <= 2_662_402
     manual_transport = VirtualTimingTransport(
         service, noise=FixtureNoise(seed), manual=True
     )
     assert recover_signature_noisy_manual(manual_transport) == result
+    assert manual_transport.queries <= 2_662_402
     assert 20 < manual_transport.queries < 2_000_000
 
 
