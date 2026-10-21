@@ -2545,8 +2545,10 @@ that XORing this mask clears exactly that bit while preserving all others.
 It also proves the exact lowbit-loop recurrence and a terminating bit-vector
 model of Python's repeated lowest-bit selection. That complete model equals
 the finite XOR fold and the packed GCM effect for any 2,176-bit selector.
-All six endpoints pass the focused `-M2048` audit. Exact refinement of the
-Python integer index operation remains open.
+Lean also proves that the Python `bit_length() - 1` index of the isolated
+lowbit equals the trailing-zero index. All seven endpoints pass the focused
+`-M2048` audit. Literal Python integer and list semantics remain outside
+the mathematical model.
 [`GCM64ShiftScan.lean`](../lean/GCM64ShiftScan.lean) proves the C# loop's
 shifted selector state, its per-index low-bit observation, exhaustion by
 index 2,176, and the full shifted-effect fold's equality to the packed GCM

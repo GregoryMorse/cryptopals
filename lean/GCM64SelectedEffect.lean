@@ -1,4 +1,5 @@
 import GCM64PackedGrayWindow
+import Mathlib.Data.Nat.Size
 
 set_option autoImplicit false
 set_option maxRecDepth 10000
@@ -78,6 +79,21 @@ theorem lowbit_is_ctz_bit {width : Nat} (selection : BitVec width)
         ⟨ctzIndex.val, above, bitOne⟩
       cases observed : selection.getLsbD index.val <;>
         simp [earlier, same]
+
+/-- For a nonzero selector, the host's `low.bit_length() - 1` index agrees
+    with the trailing-zero position selected by the mathematical model.
+    `Nat.size` is the positive integer's binary bit length. -/
+theorem lowbit_size_sub_one {width : Nat}
+    (selection : BitVec width) (nonzero : selection ≠ 0) :
+    ((selection &&& -selection).toNat).size - 1 =
+      selection.ctz.toNat := by
+  rw [lowbit_is_ctz_bit selection nonzero]
+  have inside : selection.ctz.toNat < width := by
+    simpa [BitVec.lt_def] using
+      (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero
+  change ((BitVec.twoPow width selection.ctz.toNat).toNat).size - 1 = _
+  rw [BitVec.toNat_twoPow_of_lt inside, Nat.size_pow]
+  omega
 
 /-- Clearing the lowest set selector bit changes exactly its trailing-zero
     position; every other selector bit is preserved. -/
