@@ -1,0 +1,35 @@
+import Timing32AttackerBlocks000066
+
+#print axioms Cryptopals.NoisyTiming.attacker_block_66
+#print axioms Cryptopals.NoisyTiming.attacker_block_67
+#print axioms Cryptopals.NoisyTiming.attacker_block_68
+#print axioms Cryptopals.NoisyTiming.attacker_block_69
+#print axioms Cryptopals.NoisyTiming.attacker_block_70
+#print axioms Cryptopals.NoisyTiming.attacker_block_71
+#print axioms Cryptopals.NoisyTiming.attacker_block_72
+#print axioms Cryptopals.NoisyTiming.attacker_block_73
+#print axioms Cryptopals.NoisyTiming.attacker_block_74
+#print axioms Cryptopals.NoisyTiming.attacker_block_75
+#print axioms Cryptopals.NoisyTiming.attacker_block_76
+#print axioms Cryptopals.NoisyTiming.attacker_block_77
+#print axioms Cryptopals.NoisyTiming.attacker_block_78
+#print axioms Cryptopals.NoisyTiming.attacker_block_79
+#print axioms Cryptopals.NoisyTiming.attacker_block_80
+#print axioms Cryptopals.NoisyTiming.attacker_block_81
+#print axioms Cryptopals.NoisyTiming.attacker_block_82
+#print axioms Cryptopals.NoisyTiming.attacker_block_83
+#print axioms Cryptopals.NoisyTiming.attacker_block_84
+#print axioms Cryptopals.NoisyTiming.attacker_block_85
+#print axioms Cryptopals.NoisyTiming.attacker_block_86
+#print axioms Cryptopals.NoisyTiming.attacker_block_87
+#print axioms Cryptopals.NoisyTiming.attacker_block_88
+#print axioms Cryptopals.NoisyTiming.attacker_block_89
+#print axioms Cryptopals.NoisyTiming.attacker_block_90
+#print axioms Cryptopals.NoisyTiming.attacker_block_91
+#print axioms Cryptopals.NoisyTiming.attacker_block_92
+#print axioms Cryptopals.NoisyTiming.attacker_block_93
+#print axioms Cryptopals.NoisyTiming.attacker_block_94
+#print axioms Cryptopals.NoisyTiming.attacker_block_95
+#print axioms Cryptopals.NoisyTiming.attacker_block_96
+#print axioms Cryptopals.NoisyTiming.attacker_block_97
+#print axioms Cryptopals.NoisyTiming.attacker_segment_66_32
