@@ -1,5 +1,10 @@
 # Ordered challenge audit
 
+**Current execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
+the historical `Next: Challenge 55` pointer and the old sampler-probability
+claim in row 55. It lists the actual pre-55 exceptions, the deterministic
+Challenge 55 fallback, and the still-open 55–66 work in numerical order.
+
 Audit challenges in numerical order. For each challenge, retain useful library
 implementations as reference routes, provide a manual Python and C# route for
 the challenge mathematics, check both routes on the official result and

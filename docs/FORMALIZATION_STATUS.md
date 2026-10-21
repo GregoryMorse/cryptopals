@@ -5957,7 +5957,7 @@ proves that the 17-bit lowest-set-bit index used by the Python and C# Gray
 loops is the trailing-zero index, and that their running XOR accumulator
 equals the selected Gray combination at every index below `2^17`. The
 bounded natural-number version reaches a full-tag accepted, nonzero-rank
-tweak within 131,071 queries under the certified-window premises. All seven
+tweak within 131,071 queries under the certified-window premises. All nine
 public theorems pass their focused axiom audit. Moreover, any dynamically
 selected bounded window with the certified independent public signature
 passes the same 131,071-query bound, and the emitted integer has the required
