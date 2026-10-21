@@ -1,5 +1,8 @@
-import RC4BernoulliTailBudget
 import Timing32FiniteTail
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
 
 /-! Arithmetic for a possible 1,025-pair Challenge 32 noise model.
 The fixture adds 3 microseconds of drift between each pair of observations;
@@ -7,6 +10,17 @@ the two tails therefore use different integer jitter thresholds. Independence,
 the outlier law, the median tail theorem, and source configuration remain
 separate obligations. -/
 namespace Cryptopals.NoisyTimingBudget
+
+private theorem exp_neg_one_le_three_eighths :
+    Real.exp (-1) ≤ (3 / 8 : ℝ) := by
+  have lower : (8 / 3 : ℝ) < Real.exp 1 :=
+    lt_trans (by norm_num) Real.exp_one_gt_d9
+  have positive := Real.exp_pos 1
+  rw [Real.exp_neg]
+  rw [inv_eq_one_div]
+  apply (div_le_iff₀ positive).mpr
+  norm_num
+  nlinarith
 
 noncomputable def oneSidedTail : ℝ :=
   (neutralOutlierPairs.card / outlierPairSpace.card : ℝ) *
@@ -71,7 +85,7 @@ theorem candidate_union_envelope_129 :
     _ = 10240 * Real.exp (-1) ^ (105 : Nat) := by rw [power]
     _ ≤ 10240 * (3 / 8 : ℝ) ^ (105 : Nat) := by
       gcongr
-      exact Cryptopals.RC4BernoulliTailBudget.exp_neg_one_le_three_eighths
+      exact exp_neg_one_le_three_eighths
     _ ≤ (1 / 2 : ℝ) ^ 129 := by norm_num
 
 theorem candidate_union_envelope_128 :

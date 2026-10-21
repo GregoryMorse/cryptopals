@@ -261,6 +261,15 @@ across all `20 x 256` candidate scores by
 10,496,001-query route makes at most 26,219,502 bounded uniform-sampler
 calls; assigning each a `2^-256` exhaustion bound contributes less than
 `2^-129`. Lean proves these numerical envelopes sum to at most `2^-128`.
+An independent finite-binomial argument in
+[`Timing32BinomialTail.lean`](../lean/Timing32BinomialTail.lean) proves
+each 1,025-sample majority tail is below `2^-143` at the **exact** one-pair
+probabilities. Its 5,120-score, two-tail union plus sampler allocation is
+below `2^-128`. [`Timing32BinomialBridge.lean`](../lean/Timing32BinomialBridge.lean)
+connects those parameters to the finite jitter/outlier event counts. The
+remaining theorem must show that the source's independent bounded draws
+induce the stated binomial count laws, including adaptive candidate choice
+and rejection-sampler exhaustion. The full guarantee is therefore still open.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the

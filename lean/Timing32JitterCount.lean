@@ -1,7 +1,8 @@
-import RC4BernoulliTailBudget
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Data.Finset.Sigma
 import Mathlib.Order.Interval.Finset.Nat
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
 
 /-! Exact triangular count for the difference of two uniform integer jitters. -/
 namespace Cryptopals.NoisyTimingBudget
