@@ -239,12 +239,52 @@ internal static class Set4Checks
                 && lastCandidate is not null && lastCandidate.SequenceEqual(new byte[20]),
                 "Failed paired pass has exact query cap and first-byte ties");
         }
+        foreach (int choice in new[] { 0, 1, 2 })
+        foreach (bool manual in new[] { false, true })
+        {
+            var calls = new List<byte[]>();
+            TimingMeasurement MeasureRound(byte[] candidate)
+            {
+                if (calls.Count == 512) throw new EndTimingRoundException();
+                calls.Add((byte[])candidate.Clone());
+                return new(false, 0);
+            }
+            var entropy = new PatternOrderEntropy(choice);
+            bool stopped = false;
+            try
+            {
+                if (manual)
+                    TimingAttack.RecoverSignatureNoisyManual(MeasureRound,
+                        samples: 1, entropy: entropy, attempts: 1);
+                else
+                    TimingAttack.RecoverSignature(MeasureRound,
+                        samples: 1, paired: true, entropy: entropy, attempts: 1);
+            }
+            catch (EndTimingRoundException) { stopped = true; }
+            byte[] order = Enumerable.Range(0, 256).Select(i => calls[2 * i][0]).ToArray();
+            Check(stopped && calls.Count == 512
+                && order.Order().SequenceEqual(Enumerable.Range(0, 256).Select(i => (byte)i))
+                && Enumerable.Range(0, 256).All(i => calls[2 * i + 1][0] == (byte)(order[i] ^ 128))
+                && calls.All(candidate => candidate.Length == 20 && candidate.Skip(1).All(value => value == 0)),
+                "Paired Fisher-Yates round visits every byte and its control exactly once");
+        }
     }
     private sealed class IdentityOrderEntropy : IEntropy
     {
         public byte[] Bytes(int count) => new byte[count];
         public int Below(int bound) => bound - 1;
     }
+    private sealed class PatternOrderEntropy(int choice) : IEntropy
+    {
+        public byte[] Bytes(int count) => throw new InvalidOperationException("Bounded draw expected.");
+        public int Below(int bound) => choice switch
+        {
+            0 => 0,
+            1 => bound - 1,
+            _ => (bound - 1) / 2,
+        };
+    }
+    private sealed class EndTimingRoundException : Exception;
     private static async Task CheckHttp()
     {
         byte[] key = "HTTP fixture"u8.ToArray();

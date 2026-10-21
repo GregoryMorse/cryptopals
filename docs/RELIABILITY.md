@@ -224,9 +224,20 @@ window's 26th control byte is the true tag byte `0x2e`, but
 its starting offset is still a host-replay premise until the intervening
 draw schedule is certified.
 The complete seed-to-transcript calculation is retained as a Python/C#
-regression, not a Lean proof gate. An algorithm-level host refinement and a
-probabilistic tail for modeled random noise remain open as
-[Rounds 03b.2a and 03c](REMAINING_GAPS.md).
+regression, not a Lean proof gate. The modeled random-noise probability
+bound remains open in [Round 03c](REMAINING_GAPS.md).
+
+The algorithm-level refinement is now closed. The Python and C# loops use
+Fisher–Yates swaps with each bounded draw in `0..index`; Lean proves the
+source-shaped array swap preserves a permutation, that the resulting byte
+order contains every candidate once, and that each rejected paired round
+appends one observation per candidate. Consequently 1,025 rounds fill each
+score list with exactly 1,025 observations. Lean also proves the two sorting
+routes choose the same median, ties retain the first incumbent, accepted
+full-length tags are exact, and the one-pass query cap. Both host routes pass
+synthetic early-acceptance, rejection, exact-prefix, and three distinct
+shuffle-pattern checks. The remaining Challenge 32 obligation is the
+distributional failure bound in [Round 03c](REMAINING_GAPS.md).
 
 An implemented statistical variant uses 1,025 paired samples per candidate
 and one attempt, with at most 10,496,001 timing queries. **The full

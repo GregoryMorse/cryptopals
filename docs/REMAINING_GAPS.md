@@ -1,18 +1,17 @@
 # Remaining work, in challenge order
 
-Checkpoint: 2026-10-21. This is the execution queue for the full Python/C#,
+Checkpoint: 2026-10-22. This is the execution queue for the full Python/C#,
 Lean 4.35.0-rc3, research, and `2^-128` objective. A **round** addresses one
 named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **50 rows: 4 closed, 4 superseded, and 42 open** at this checkpoint.
-The next open row is **03b.2a · 32**. The full-stream SHA-256 fixture replay
+There are **50 rows: 5 closed, 4 superseded, and 41 open** at this checkpoint.
+The next open row is **03c · 32**. The full-stream SHA-256 fixture replay
 is no longer a Lean exit gate: it would spend days checking deterministic
-test data. Challenge 32 instead needs an
-algorithm-level Python/C# refinement and a Lean probability theorem for a
-separately implemented random-noise configuration. The fixed transcript stays
-as cross-language regression evidence.
+test data. Challenge 32 now needs a Lean probability theorem for the
+implemented random-noise configuration. The algorithm-level host refinement
+is closed; the fixed transcript stays as cross-language regression evidence.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
 mathematical proof scope **except** the open refinements below. Challenges
@@ -21,7 +20,7 @@ table below gives the exact exit test for each round.
 
 | Challenge or gate | Open rounds | Outstanding work |
 |---|---:|---|
-| 32 | 2 | Algorithmic Python/C# refinement to the Lean recovery model, then a random-noise probability and implementation theorem. |
+| 32 | 1 | Random-noise probability and implementation theorem. |
 | 39 | 1 | Fresh RSA prime-search exhaustion tail. |
 | 47–48 | 2 | Two complete padding-oracle transcript refinements. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
@@ -30,7 +29,7 @@ table below gives the exact exit test for each round.
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **42** | **Next: 03b.2a, Challenge 32 algorithmic refinement.** |
+| **Total** | **41** | **Next: 03c, Challenge 32 probability theorem.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -41,7 +40,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 30,261 public theorems, 15,225 statically listed and 15,036
+inventory is 30,306 public theorems, 15,270 statically listed and 15,036
 requiring 114 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -51,11 +50,11 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 02 · 31 | **Closed 2026-10-21.** For the implemented deterministic virtual clock with positive byte delay, Lean proves all 20 selected bytes, verifier soundness for any early accepted full-length tag, and the 5,121-query cap. Thus both wrong-answer and no-answer events are empty for every modeled HMAC key/message, which exceeds the `2^-128` target. Python/C# focused recovery and query-cap checks and the Set 4 Lean axiom audit pass. This does not assign a noise law to measured HTTP latency. |
 | 03a · 32 | **Closed 2026-10-21.** Lean now proves that any returned tag from the two-attempt decision is exact, that a strict median score gap throughout either attempt yields a tag rather than exhaustion, and that the configured 65/195 paired-sample scans have a 2,662,402-query cap. The source's early verifier checks can only lower that count. Official and three seeded jitter fixtures pass Python/C# checks with the cap; the Set 4 Lean axiom audit passes under `-M 2048`. This theorem is conditional on the median score bounds. |
 | 03b.1 · 32 | **Closed 2026-10-21: counter-stream and sampler model.** [`Timing32FixtureEntropy.lean`](../lean/Timing32FixtureEntropy.lean) defines the source-form SHA-256 counter input, proves the first two digest blocks for both seeds, the generic 32-byte block length, stream append/length and buffered-read composition, and the four-byte big-endian rejection sampler's first-accept and result-range laws. Python/C# reference and handwritten-SHA-256 routes agree on sampled counter blocks and the full query transcript. The focused `-M 2048` Lake build and axiom audit pass. These are structural proofs plus four concrete digest blocks, not a proof of the later digest values or the whole fixture run. |
-| 03b.2a · 32 | **Open: algorithmic host refinement.** Relate the Python and C# reference and manual loops to [`Solution4_32.lean`](../lean/Solution4_32.lean) for an arbitrary 20-byte tag: prove each Fisher–Yates shuffle is a permutation, the paired-sampling loop gathers the configured odd number of observations for every candidate, early acceptance returns the exact tag, and exhaustion raises rather than returning a guess. Lean already proves a permuted candidate order contains every byte exactly once, insertion sort and merge sort select the same median, the strict-improvement scan retains the first tied incumbent, and the 1,025-pair route has a 10,496,001-query cap. Synthetic score/acceptance traces and the fixed seeded transcript pass in both hosts. This is an algorithm-level refinement, not a literal AST/compiler proof; the seeded SHA-256 stream need not be replayed in Lean. The 515 already checked attacker blocks remain focused regression certificates. |
+| 03b.2a · 32 | **Closed 2026-10-22: algorithmic host refinement.** [`Timing32ShuffleInvariant.lean`](../lean/Timing32ShuffleInvariant.lean) proves the source-shaped Fisher–Yates swap preserves a permutation, converts its `0..255` order into all 256 byte candidates, and proves that 1,025 rejected paired rounds append exactly 1,025 scores for every candidate. [`Solution4_32.lean`](../lean/Solution4_32.lean) proves sorting-route median equality, first-incumbent tie retention, exact-tag soundness under final verification, conditional recovery, and the 10,496,001-query cap. The Python and C# reference/manual loops visibly implement these steps; their synthetic exact-prefix, early-acceptance, all-rejection, and three-pattern candidate/control tests pass, alongside the full seeded transcript. The focused `-M 2048` Lean axiom audit passes. This is algorithmic refinement, not an AST/compiler proof; the 515 certified attacker blocks remain regression evidence. |
 | 03b.2b · 32 | **Superseded 2026-10-21.** Exhaustively kernel-checking all 158,094 seeded noise blocks is no longer a proof gate. The 37 existing block certificates and full Python/C# parity transcript remain regression evidence. The random-noise law and failure bound are in 03c. |
 | 03b.3 · 32 | **Superseded 2026-10-21.** The fixed 315,180 Fisher-Yates draws and their exact counter offsets need cross-language transcript parity, not a literal Lean replay. Generic shuffle/sampler and exhaustion laws remain useful to the algorithmic refinement in 03b.2a. |
 | 03b.4 · 32 | **Superseded 2026-10-21.** The fixed 632,372-query jitter and score transcript remains a cross-language regression, not a Lean certificate for every observation. The distributional proof obligation is 03c. |
-| 03b.5 · 32 | **Superseded 2026-10-21.** The deterministic fixture result is covered by Python/C# parity and final tag verification. Lean already proves that strict median gaps imply recovery; 03b.2a and 03c must establish the algorithmic and probability bridge for the guaranteed route. |
+| 03b.5 · 32 | **Superseded 2026-10-21.** The deterministic fixture result is covered by Python/C# parity and final tag verification. The algorithmic bridge is closed in 03b.2a; 03c still needs the probability bridge for the guaranteed route. |
 | 03c · 32 | **Open: full random-noise guarantee.** Specify independent uniform integer jitter on `[-4000,4000]`, independent Bernoulli `1/19` positive outliers, and the `-3` microsecond paired drift. Both one-sample tail counts are Lean-proved as explicit finite events; prove a median-concentration theorem for 1,025 samples, and the union bound across all 20 x 256 candidate scores. Implement this parameter and a uniform entropy source in Python and C#; include uniform-rejection exhaustion, early acceptance, wrong answer, no answer, and the finite query budget in the `<=2^-128` allocation. State the random-source and timing-law assumptions explicitly; do not transfer this claim to arbitrary HTTP latency. |
 | 04 · 39 | Close the bounded RSA prime-search exhaustion tail using the actual candidate sampler, key sizes, and cap; combine it with the already proved Miller–Rabin false-prime union bound. Keep the deterministic fixed-key challenge result separate from fresh-key generation. |
 | 05 · 47 | Refine the 223-round fixed RSA padding-oracle search/merge transcript to Lean's interval algorithm and check each oracle decision and stopping condition. The general mathematical interval proof already exists; the concrete execution is presently runtime evidence. |

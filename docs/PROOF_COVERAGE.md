@@ -1,8 +1,8 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-21
-found **30,292 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 15,256 of those names; 15,036 names
+found **30,306 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 15,270 of those names; 15,036 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
 15,036 additional names into 114 batches and asks Lean for each theorem's
@@ -17,8 +17,9 @@ are not success receipts. The full corrected gate remains incomplete and
 must not be reported as green until it exits successfully.
 
 At the 2026-10-21 checkpoint, the resumed generated run had passed batches
-33–42, and batch 32 had passed separately. Batch 43 is rebuilding its
-Schoof dependencies. These are partial results, not a repository-wide pass.
+33–42, and batch 32 had passed separately. Batch 43 has only a partial
+dependency rebuild recorded (81 of 384 identified leaves); it has no passing
+batch receipt. These are partial results, not a repository-wide pass.
 
 Before checking a batch, the gate asks Lake to identify the smallest stale
 dependencies, then builds each one in a separate invocation. This follows

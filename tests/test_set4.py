@@ -493,6 +493,43 @@ def test_paired_source_loops_match_exact_prefix_model():
         assert last_candidate == bytes(20)
 
 
+@pytest.mark.parametrize("choice", ["first", "last", "middle"])
+@pytest.mark.parametrize("manual", [False, True])
+def test_paired_round_visits_every_candidate_once(choice, manual):
+    class PatternEntropy:
+        def bytes(self, count: int) -> bytes:
+            raise AssertionError("The shuffle must use bounded draws")
+
+        def below(self, bound: int) -> int:
+            return {"first": 0, "last": bound - 1, "middle": (bound - 1) // 2}[
+                choice
+            ]
+
+    class EndRound(Exception):
+        pass
+
+    calls: list[bytes] = []
+
+    def measure(candidate: bytes) -> TimingMeasurement:
+        if len(calls) == 512:
+            raise EndRound
+        calls.append(candidate)
+        return TimingMeasurement(False, 0)
+
+    recover = recover_signature_noisy_manual if manual else recover_signature
+    kwargs = {"samples": 1, "entropy": PatternEntropy(), "attempts": 1}
+    if not manual:
+        kwargs["paired"] = True
+    with pytest.raises(EndRound):
+        recover(measure, **kwargs)
+    first = [calls[2 * index][0] for index in range(256)]
+    assert sorted(first) == list(range(256))
+    assert all(calls[2 * index + 1][0] == first[index] ^ 128 for index in range(256))
+    assert all(
+        len(candidate) == 20 and candidate[1:] == bytes(19) for candidate in calls
+    )
+
+
 def test_single_sample_fails_in_the_noisy_5ms_fixture():
     service = HmacTimingService(key=b"another unknown fixture", delay_us=5000)
     transport = VirtualTimingTransport(service, noise=FixtureNoise(b"Timing noise"))
