@@ -284,6 +284,19 @@ internal static class Set8Checks
                 certified.Observations.All(item => item.Candidates.Contains(
                     (int)NumberTheory.Mod(certified.Trace, item.Ell))),
                 "certified SEA route reconstructs by independent Schoof and CRT");
+            SeaPrimeObservation[] missingResidue = certified.Observations.ToArray();
+            missingResidue[0] = missingResidue[0] with { Candidates = [] };
+            Check(SeaPointCount.VerifyCertifiedCount(certified) &&
+                !SeaPointCount.VerifyCertifiedCount(certified with
+                {
+                    Trace = certified.Trace + 1,
+                    Order = certified.Order - 1,
+                }) &&
+                !SeaPointCount.VerifyCertifiedCount(certified with
+                {
+                    Observations = missingResidue,
+                }),
+                "independent SEA verifier rejects a false trace or omitted residue");
         }
     }
 
