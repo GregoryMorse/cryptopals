@@ -56,6 +56,22 @@ theorem fixture_read_chunking (stream : List Byte) (offset first second : Nat) :
         fixtureRead stream (offset + first) second := by
   simp [fixtureRead, List.take_add, List.drop_drop]
 
+theorem fixture_read_append_prefix (head tail : List Byte)
+    (offset count : Nat) (h : offset + count ≤ head.length) :
+    fixtureRead (head ++ tail) offset count =
+      fixtureRead head offset count := by
+  have hoffset : offset ≤ head.length := by omega
+  unfold fixtureRead
+  rw [List.drop_append_of_le_length hoffset]
+  exact List.take_append_of_le_length (by simp; omega)
+
+theorem fixture_read_nested (stream : List Byte) (offset inner total count : Nat)
+    (h : inner + count ≤ total) :
+    fixtureRead (fixtureRead stream offset total) inner count =
+      fixtureRead stream (offset + inner) count := by
+  simp [fixtureRead, List.drop_take, List.drop_drop, List.take_take]
+  omega
+
 /-- Every complete counter block is readable at its exact stream offset;
 this is the boundary used by the chunked numeric certificates. -/
 theorem fixture_read_last_block (seed : List Byte) (counter : Nat) :
@@ -72,6 +88,31 @@ theorem fixture_read_last_prefix (seed : List Byte) (counter count : Nat)
   have h := congrArg (fun bytes => bytes.take count)
     (fixture_read_last_block seed counter)
   simpa [fixtureRead, List.take_take, Nat.min_eq_left hcount] using h
+
+theorem fixture_read_block (seed : List Byte) (counter blocks : Nat)
+    (h : counter < blocks) :
+    fixtureRead (fixtureStream seed blocks) (32 * counter) 32 =
+      fixtureHashBlock seed counter := by
+  induction blocks with
+  | zero => omega
+  | succ previous ih =>
+      by_cases hprior : counter < previous
+      · rw [fixture_stream_succ]
+        rw [fixture_read_append_prefix (h := by
+          rw [fixture_stream_length]
+          omega)]
+        exact ih hprior
+      · have heq : counter = previous := by omega
+        subst counter
+        exact fixture_read_last_block seed previous
+
+theorem fixture_read_word (seed : List Byte) (counter blocks word : Nat)
+    (hcounter : counter < blocks) (hword : word < 8) :
+    fixtureRead (fixtureStream seed blocks) (32 * counter + 4 * word) 4 =
+      fixtureRead (fixtureHashBlock seed counter) (4 * word) 4 := by
+  rw [← fixture_read_nested (fixtureStream seed blocks) (32 * counter)
+    (4 * word) 32 4 (by omega)]
+  rw [fixture_read_block seed counter blocks hcounter]
 
 /-- The host sampler reads four bytes in network order, then rejects the
 incomplete final interval before reducing modulo the requested bound. -/
