@@ -33777,3 +33777,27 @@ needs = ['Timing32BinomialTail', 'Timing32FiniteTail']
 [[lean_lib]]
 name = 'AuditTiming32BinomialBridge'
 needs = ['Timing32BinomialBridge']
+
+[[lean_lib]]
+name = 'Timing32BinomialLaw'
+needs = ['Timing32BinomialBridge']
+
+[[lean_lib]]
+name = 'AuditTiming32BinomialLaw'
+needs = ['Timing32BinomialLaw']
+
+[[lean_lib]]
+name = 'Timing32MedianBridge'
+needs = ['Solution4_32']
+
+[[lean_lib]]
+name = 'AuditTiming32MedianBridge'
+needs = ['Timing32MedianBridge']
+
+[[lean_lib]]
+name = 'Timing32EventBudget'
+needs = ['Timing32BinomialLaw']
+
+[[lean_lib]]
+name = 'AuditTiming32EventBudget'
+needs = ['Timing32EventBudget']

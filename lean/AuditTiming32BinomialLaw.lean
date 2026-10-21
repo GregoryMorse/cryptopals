@@ -1,0 +1,13 @@
+import Timing32BinomialLaw
+
+#print axioms Cryptopals.NoisyTimingBudget.mem_majority_count_set
+#print axioms Cryptopals.NoisyTimingBudget.binomial_model_majority_law
+#print axioms Cryptopals.NoisyTimingBudget.lower_model_majority_law
+#print axioms Cryptopals.NoisyTimingBudget.upper_model_majority_law
+#print axioms Cryptopals.NoisyTimingBudget.lower_model_majority_lt_2pow_143
+#print axioms Cryptopals.NoisyTimingBudget.upper_model_majority_lt_2pow_143
+#print axioms Cryptopals.NoisyTimingBudget.count_law_of_bad_set_law
+#print axioms Cryptopals.NoisyTimingBudget.lower_count_tail_of_binomial_law
+#print axioms Cryptopals.NoisyTimingBudget.upper_count_tail_of_binomial_law
+#print axioms Cryptopals.NoisyTimingBudget.lower_tail_of_bernoulli_product_law
+#print axioms Cryptopals.NoisyTimingBudget.upper_tail_of_bernoulli_product_law

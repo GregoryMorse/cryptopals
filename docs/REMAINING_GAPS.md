@@ -6,12 +6,13 @@ named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **50 rows: 5 closed, 4 superseded, and 41 open** at this checkpoint.
-The next open row is **03c · 32**. The full-stream SHA-256 fixture replay
+There are **52 rows: 6 closed, 4 superseded, and 42 open** at this checkpoint.
+The next open row is **03c.2 · 32**. The full-stream SHA-256 fixture replay
 is no longer a Lean exit gate: it would spend days checking deterministic
 test data. Challenge 32 now needs a Lean probability theorem for the
 implemented random-noise configuration. The algorithm-level host refinement
-is closed; the fixed transcript stays as cross-language regression evidence.
+and finite probability accounting are closed; the fixed transcript stays as
+cross-language regression evidence.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
 mathematical proof scope **except** the open refinements below. Challenges
@@ -20,7 +21,7 @@ table below gives the exact exit test for each round.
 
 | Challenge or gate | Open rounds | Outstanding work |
 |---|---:|---|
-| 32 | 1 | Random-noise probability and implementation theorem. |
+| 32 | 2 | Adaptive bounded-sampler noise law and operational failure-event refinement. |
 | 39 | 1 | Fresh RSA prime-search exhaustion tail. |
 | 47–48 | 2 | Two complete padding-oracle transcript refinements. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
@@ -29,7 +30,7 @@ table below gives the exact exit test for each round.
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **41** | **Next: 03c, Challenge 32 probability theorem.** |
+| **Total** | **42** | **Next: 03c.2, Challenge 32 source-noise law.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -40,7 +41,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 30,316 public theorems, 15,280 statically listed and 15,036
+inventory is 30,331 public theorems, 15,295 statically listed and 15,036
 requiring 114 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -55,7 +56,9 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 03b.3 · 32 | **Superseded 2026-10-21.** The fixed 315,180 Fisher-Yates draws and their exact counter offsets need cross-language transcript parity, not a literal Lean replay. Generic shuffle/sampler and exhaustion laws remain useful to the algorithmic refinement in 03b.2a. |
 | 03b.4 · 32 | **Superseded 2026-10-21.** The fixed 632,372-query jitter and score transcript remains a cross-language regression, not a Lean certificate for every observation. The distributional proof obligation is 03c. |
 | 03b.5 · 32 | **Superseded 2026-10-21.** The deterministic fixture result is covered by Python/C# parity and final tag verification. The algorithmic bridge is closed in 03b.2a; 03c still needs the probability bridge for the guaranteed route. |
-| 03c · 32 | **Open: full random-noise guarantee.** The Python/C# configuration supplies independent uniform integer jitter on `[-4000,4000]`, Bernoulli `1/19` positive outliers, and the `-3` microsecond paired drift under an explicit uniform-entropy assumption. Lean proves both exact finite one-pair tail counts and now proves that each corresponding 1,025-trial *binomial* majority tail is below `2^-143`; its 5,120-score, two-tail union plus bounded-sampler allocation is below `2^-128`. Prove that the adaptive source's independent draws actually induce these binomial count laws and that the tail events force median/score separation. Compose early acceptance, wrong answer, no answer, sampler exhaustion, and the finite query budget. Do not transfer this claim to arbitrary HTTP latency. |
+| 03c.1 · 32 | **Closed 2026-10-22: finite noise, median and union mathematics.** The Python/C# statistical configuration uses independent uniform integer jitter on `[-4000,4000]`, Bernoulli `1/19` positive outliers, and `-3` microsecond paired drift under a uniform-entropy premise. Lean proves the exact one-pair lower/upper event counts, each 1,025-trial binomial majority tail below `2^-143`, transfer from an explicit Bernoulli product law, and deterministic median/tag separation when every tail count is at most 512. A generic probability theorem bounds all 5,120 score events plus sampler exhaustion below `2^-128`, with per-event laws and failure-event inclusion explicit premises. Focused `-M 2048` axiom audits pass. This row certifies the mathematical implications, not that the adaptive host sampling supplies their premises. |
+| 03c.2 · 32 | **Open: source noise law.** Prove the Python/C# bounded 32-bit rejection samplers produce independent uniform outputs conditioned on success, and transfer the resulting one-pair finite laws to the 1,025 observations of each candidate despite Fisher–Yates shuffle order and adaptive prefix choices. Account for the finite 256-attempt exhaustion probability on every draw. The OS entropy's independent-uniform 32-bit output is an explicit premise, not a theorem about the operating system. |
+| 03c.3 · 32 | **Open: operational failure refinement.** Prove that every wrong-answer or no-answer execution is contained in the union of the 5,120 lower/upper majority events and sampler exhaustion. Compose the source-law bounds with the already proved exact-verifier soundness, median/tag recovery, 10,496,001-query cap and generic `2^-128` union theorem. State the guarantee only for the virtual timing-law configuration, not arbitrary HTTP latency. |
 | 04 · 39 | Close the bounded RSA prime-search exhaustion tail using the actual candidate sampler, key sizes, and cap; combine it with the already proved Miller–Rabin false-prime union bound. Keep the deterministic fixed-key challenge result separate from fresh-key generation. |
 | 05 · 47 | Refine the 223-round fixed RSA padding-oracle search/merge transcript to Lean's interval algorithm and check each oracle decision and stopping condition. The general mathematical interval proof already exists; the concrete execution is presently runtime evidence. |
 | 06 · 48 | Certify the full 768-bit fixed search transcript and termination/answer in Lean, including the optimized oracle-query path. State a general query bound only under premises the implemented oracle actually satisfies. |

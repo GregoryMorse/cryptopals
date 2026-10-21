@@ -267,9 +267,18 @@ each 1,025-sample majority tail is below `2^-143` at the **exact** one-pair
 probabilities. Its 5,120-score, two-tail union plus sampler allocation is
 below `2^-128`. [`Timing32BinomialBridge.lean`](../lean/Timing32BinomialBridge.lean)
 connects those parameters to the finite jitter/outlier event counts. The
-remaining theorem must show that the source's independent bounded draws
-induce the stated binomial count laws, including adaptive candidate choice
+[`Timing32BinomialLaw.lean`](../lean/Timing32BinomialLaw.lean) now identifies
+the majority event with the corresponding binomial probability and transfers
+its bound through an explicit Bernoulli product law for the 1,025 bad-sample
+indicators. The remaining theorem must show that the source's independent
+bounded draws induce that product law, including adaptive candidate choice
 and rejection-sampler exhaustion. The full guarantee is therefore still open.
+[`Timing32MedianBridge.lean`](../lean/Timing32MedianBridge.lean) proves that
+at most 512 observations in either tail give the score gap needed for full-tag
+recovery within the configured query cap. [`Timing32EventBudget.lean`](../lean/Timing32EventBudget.lean)
+proves the finite union bound for all 5,120 scores and sampler exhaustion,
+conditional on explicit per-event laws and inclusion of every operational
+failure in that union.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the
