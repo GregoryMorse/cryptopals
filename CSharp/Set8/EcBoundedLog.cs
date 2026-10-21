@@ -8,25 +8,84 @@ internal readonly record struct EcLogKey(bool Infinity, BigInteger X, BigInteger
 // The optimized projective route in Solution8_60 remains available separately.
 internal static class EcBoundedLog
 {
-    internal static BigInteger Find(EcPoint @base, EcPoint? target, BigInteger upper)
+    private sealed class FirstBabyTable
+    {
+        private readonly EcLogKey?[] _keys;
+        private readonly int[] _indices;
+        private readonly int _mask;
+
+        internal FirstBabyTable(int width)
+        {
+            int capacity = 1;
+            while (capacity < checked(2 * width)) capacity = checked(capacity * 2);
+            _keys = new EcLogKey?[capacity];
+            _indices = new int[capacity];
+            _mask = capacity - 1;
+        }
+
+        private int Slot(EcLogKey key)
+        {
+            if (key.Infinity) return 0;
+            BigInteger hash = key.X ^ (key.X >> 61) ^ key.Y ^ (key.Y >> 59);
+            return (int)(hash & _mask);
+        }
+
+        internal void InsertFirst(EcLogKey key, int index)
+        {
+            int slot = Slot(key);
+            while (_keys[slot] is EcLogKey existing)
+            {
+                if (existing == key) return;
+                slot = (slot + 1) & _mask;
+            }
+            _keys[slot] = key;
+            _indices[slot] = index;
+        }
+
+        internal bool TryGetValue(EcLogKey key, out int index)
+        {
+            int slot = Slot(key);
+            while (_keys[slot] is EcLogKey existing)
+            {
+                if (existing == key)
+                {
+                    index = _indices[slot];
+                    return true;
+                }
+                slot = (slot + 1) & _mask;
+            }
+            index = 0;
+            return false;
+        }
+    }
+
+    internal static BigInteger Find(EcPoint @base, EcPoint? target, BigInteger upper,
+        bool manualTable = false)
     {
         if (upper < 0 || !Curves.Weierstrass.Contains(@base) ||
             !Curves.Weierstrass.Contains(target))
             throw new ArgumentException("Bounded log needs valid curve points and a nonnegative bound.");
         if (target is null) return BigInteger.Zero;
         int width = checked((int)(OrderCertificates.IntegerSqrt(upper) + 1));
-        Dictionary<EcLogKey, int> babies = new(width);
+        Dictionary<EcLogKey, int>? babies = manualTable ? null : new(width);
+        FirstBabyTable? manualBabies = manualTable ? new(width) : null;
         EcPoint? point = null;
         for (int baby = 0; baby < width; baby++)
         {
-            babies.TryAdd(LogKey(point), baby);
+            if (manualTable) manualBabies!.InsertFirst(LogKey(point), baby);
+            else babies!.TryAdd(LogKey(point), baby);
             point = Curves.Weierstrass.Add(point, @base, false);
         }
         EcPoint? stride = Curves.Weierstrass.Negate(point);
         point = target;
         for (int giant = 0; giant < width; giant++)
         {
-            if (babies.TryGetValue(LogKey(point), out int baby))
+            EcLogKey key = LogKey(point);
+            int baby;
+            bool found = manualTable
+                ? manualBabies!.TryGetValue(key, out baby)
+                : babies!.TryGetValue(key, out baby);
+            if (found)
             {
                 BigInteger candidate = (BigInteger)giant * width + baby;
                 if (candidate <= upper &&
@@ -41,4 +100,19 @@ internal static class EcBoundedLog
     private static EcLogKey LogKey(EcPoint? point) => point is null
         ? new(true, 0, 0)
         : new(false, point.Value.X, point.Value.Y);
+
+    internal static bool ManualTableCollisionFixture()
+    {
+        FirstBabyTable table = new(4);
+        EcLogKey infinity = new(true, 0, 0);
+        EcLogKey first = new(false, 0, 0), second = new(false, 8, 0);
+        table.InsertFirst(infinity, 0);
+        table.InsertFirst(first, 1);
+        table.InsertFirst(second, 2);
+        table.InsertFirst(first, 9);
+        return table.TryGetValue(infinity, out int zero) && zero == 0 &&
+            table.TryGetValue(first, out int one) && one == 1 &&
+            table.TryGetValue(second, out int two) && two == 2 &&
+            !table.TryGetValue(new(false, 16, 0), out _);
+    }
 }

@@ -1443,6 +1443,7 @@ def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
     from math import isqrt
 
     from Python.Set8.ec_bounded_log import (
+        FirstBabyTable,
         bounded_log,
         integer_sqrt_manual,
         scale_manual,
@@ -1458,6 +1459,14 @@ def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
         scale_manual((0, 0), 1)
     assert bounded_log(faults.BASE_POINT, target, 127) == 73
     assert bounded_log(faults.BASE_POINT, target, 127, manual=True) == 73
+    table = FirstBabyTable(4)
+    table.insert_first(None, 0)
+    table.insert_first((0, 0), 1)
+    table.insert_first((8, 0), 2)
+    table.insert_first((0, 0), 9)
+    assert [table.lookup(key) for key in (None, (0, 0), (8, 0), (16, 0))] == [
+        0, 1, 2, None,
+    ]
     with pytest.raises(ValueError, match="stated interval"):
         bounded_log(faults.BASE_POINT, target, 20)
     for secret in (1 << 31, (1 << 32) - 1):
@@ -1468,6 +1477,14 @@ def test_fault_66_bounded_log_zero_and_nonzero_suffixes():
     assert (
         faults._complete_suffix((1,), 12, short_public, 32, manual=True) == short_secret
     )
+    forced_manual = faults.recover(
+        faults.FaultOracle(faults.SECRET, faults.SECRET_BITS),
+        faults.WEIERSTRASS.scale(faults.BASE_POINT, faults.SECRET),
+        max_candidate_x=2,
+        offline_manual=True,
+    )
+    assert forced_manual.recovered == faults.SECRET
+    assert forced_manual.used_offline_fallback and forced_manual.oracle_queries == 0
 
 
 def test_fault_66_finite_probe_receipt_and_manual_sha256():

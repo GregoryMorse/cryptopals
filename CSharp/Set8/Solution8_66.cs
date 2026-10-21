@@ -115,7 +115,7 @@ internal static class Solution8_66
             if (!offlineFallback)
                 throw new InvalidOperationException($"No discriminating point by x = {maxCandidateX}.");
             BigInteger completed = CompleteSuffix(prefix, oracle.Bits, publicPoint,
-                maxOfflineUnknownBits);
+                maxOfflineUnknownBits, manual);
             return new(completed, oracle.Queries, candidates, publicPoint, true);
         }
         BigInteger prefixValue = prefix.Aggregate(BigInteger.Zero, (value, bit) => (value << 1) | bit);
@@ -127,7 +127,7 @@ internal static class Solution8_66
     }
 
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,
-        EcPoint publicPoint, int maxUnknownBits)
+        EcPoint publicPoint, int maxUnknownBits, bool manual = false)
     {
         int remaining = bits - prefix.Count;
         if (remaining > maxUnknownBits)
@@ -141,7 +141,8 @@ internal static class Solution8_66
             Curves.BaseOrder - 1 - fixedPart);
         EcPoint? target = Curves.Weierstrass.Add(publicPoint,
             Curves.Weierstrass.Negate(Curves.Weierstrass.Scale(Curves.BasePoint, fixedPart)));
-        BigInteger recovered = fixedPart + EcBoundedLog.Find(Curves.BasePoint, target, upper);
+        BigInteger recovered = fixedPart + EcBoundedLog.Find(Curves.BasePoint, target,
+            upper, manualTable: manual);
         if (Curves.Weierstrass.Scale(Curves.BasePoint, recovered) != publicPoint)
             throw new InvalidOperationException("Offline completion failed its public-point check.");
         return recovered;
@@ -169,14 +170,21 @@ internal static class Solution8_66
         EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, Secret)!.Value;
         FaultAttackResult completed = Recover(new FaultOracle(Secret, SecretBits),
             publicPoint, 2);
+        FaultAttackResult manualCompleted = Recover(
+            new FaultOracle(Secret, SecretBits, manual: true), publicPoint, 2,
+            manual: true);
         EcPoint? target = Curves.Weierstrass.Scale(Curves.BasePoint, 73);
         bool rejectsShortInterval = false;
         try { EcBoundedLog.Find(Curves.BasePoint, target, 20); }
         catch (InvalidOperationException) { rejectsShortInterval = true; }
         return completed.Recovered == Secret && completed.UsedOfflineFallback &&
             completed.OracleQueries == 0 &&
+            manualCompleted.Recovered == Secret && manualCompleted.UsedOfflineFallback &&
+            manualCompleted.OracleQueries == 0 &&
+            EcBoundedLog.ManualTableCollisionFixture() &&
             EcBoundedLog.Find(Curves.BasePoint, null, 127) == 0 &&
             EcBoundedLog.Find(Curves.BasePoint, target, 127) == 73 &&
+            EcBoundedLog.Find(Curves.BasePoint, target, 127, manualTable: true) == 73 &&
             CompleteSuffix([1], 32,
                 Curves.Weierstrass.Scale(Curves.BasePoint, BigInteger.One << 31)!.Value,
                 32) == (BigInteger.One << 31) &&

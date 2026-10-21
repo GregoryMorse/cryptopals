@@ -54,11 +54,45 @@ def scale_manual(point: Point, scalar: int) -> Point:
     return result
 
 
+class FirstBabyTable:
+    """First-insert point table with explicit linear probing and no dict hash."""
+
+    def __init__(self, width: int) -> None:
+        capacity = 1
+        while capacity < 2 * width:
+            capacity <<= 1
+        self._slots: list[tuple[Point, int] | None] = [None] * capacity
+        self._mask = capacity - 1
+
+    def _slot(self, point: Point) -> int:
+        if point is None:
+            return 0
+        x, y = point
+        return (x ^ (x >> 61) ^ y ^ (y >> 59)) & self._mask
+
+    def insert_first(self, point: Point, index: int) -> None:
+        slot = self._slot(point)
+        while self._slots[slot] is not None:
+            if self._slots[slot][0] == point:
+                return
+            slot = (slot + 1) & self._mask
+        self._slots[slot] = point, index
+
+    def lookup(self, point: Point) -> int | None:
+        slot = self._slot(point)
+        while (entry := self._slots[slot]) is not None:
+            if entry[0] == point:
+                return entry[1]
+            slot = (slot + 1) & self._mask
+        return None
+
+
 def bounded_log(base: Point, target: Point, upper: int, *, manual: bool = False) -> int:
     """Find ``n <= upper`` with ``n * base == target``, or reject the interval.
 
-    The table and walk use explicit curve addition. The final scalar
-    multiplication checks the answer independently of the hash-table lookup.
+    The manual route uses explicit curve arithmetic and a first-insert table
+    with linear probing. The final scalar multiplication checks the answer
+    independently of the table lookup.
     """
     if (
         base is None
@@ -76,15 +110,20 @@ def bounded_log(base: Point, target: Point, upper: int, *, manual: bool = False)
     width = integer_sqrt_manual(upper) + 1
     if width != isqrt(upper) + 1:
         raise ArithmeticError("manual and platform square roots disagreed")
-    babies: dict[Point, int] = {}
+    if manual:
+        table = FirstBabyTable(width)
+        insert, lookup = table.insert_first, table.lookup
+    else:
+        babies: dict[Point, int] = {}
+        insert, lookup = babies.setdefault, babies.get
     point: Point = None
     for baby in range(width):
-        babies.setdefault(point, baby)
+        insert(point, baby)
         point = add(point, base)
     stride = WEIERSTRASS.negate(point)
     point = target
     for giant in range(width):
-        baby = babies.get(point)
+        baby = lookup(point)
         if baby is not None:
             candidate = giant * width + baby
             if (

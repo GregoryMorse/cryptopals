@@ -15,7 +15,10 @@ incremental baby-point and giant-point updates equal the indexed group powers
 used in the complete first-insert table model. The combined source-shaped
 baby/giant search equals that model and recovers the exact suffix after a sound
 finite scan on the certified curve. Its eight public endpoints compile at
-`-M2048` and pass the focused axiom audit. Concrete Python/C# dictionary,
+`-M2048` and pass the focused axiom audit. Python and C# now offer both their
+optimized dictionary table and an explicit linear-probing first-insert table
+for manual offline completion. Forced 32-bit fallback and collision/duplicate
+checks exercise the manual table. The exact open-addressing representation,
 curve-formula, square-root lift, and SHA-256 refinements remain open.
 
 **Challenge 66 full-table offline bridge (2026-10-21).**
@@ -25,7 +28,7 @@ scan with the previous early-repeat model below that order, and proves
 soundness and exact suffix recovery for the certified curve base. A final
 theorem composes a sound finite scan's known prefix directly with this
 full-table model. Its focused axiom audit passes at `-M2048`; literal
-Python/C# dictionary and elliptic-arithmetic refinement remains open.
+Python/C# concrete table and elliptic-arithmetic refinement remains open.
 
 **Challenge 66 full-width conditional allocation (2026-10-21).**
 [`Fault66FullBudget.lean`](../lean/Fault66FullBudget.lean) proves the challenge
