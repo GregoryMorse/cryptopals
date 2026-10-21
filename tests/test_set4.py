@@ -14,7 +14,7 @@ from urllib.request import urlopen
 import pytest
 
 from Python.data import DATA
-from Python.entropy import FixtureEntropy
+from Python.entropy import FixtureEntropy, WideEntropy192
 from Python.Set1.Solution1_7 import EXPECTED_RAW_SHA256
 from Python.Set2.Solution2_15 import pkcs7_unpad
 from Python.Set2.Solution2_16 import ADMIN, PREFIX
@@ -416,6 +416,38 @@ def test_timing_lab_fixed_hmac_certificate():
     expected = bytes.fromhex("c3ee4d7eac8da094501071497c739e1be0ea192e")
     assert hmac_sha1(KEY, b"foo") == hmac_sha1_manual(KEY, b"foo") == expected
     assert solve() == solve_manual() == expected
+
+
+def test_wide_entropy_192_acceptance_and_rejection_boundaries():
+    class Blocks:
+        def __init__(self, words: list[int]):
+            self.words = iter(words)
+            self.calls = 0
+
+        def bytes(self, count: int) -> bytes:
+            assert count == 24
+            self.calls += 1
+            return next(self.words).to_bytes(count, "big")
+
+        def below(self, bound: int) -> int:
+            raise AssertionError("The wide sampler must consume bytes")
+
+    for manual in (False, True):
+        for bound in (1, 2, 19, 8001, 2**31 - 1):
+            limit = 2**192 - 2**192 % bound
+            accepted = (0, 1, 2**64 + 17, 2**128 + 2**64 + 99, limit - 1)
+            source = Blocks(list(accepted) + ([limit] if limit < 2**192 else []))
+            sampler = WideEntropy192(source, manual=manual)
+            for word in accepted:
+                assert sampler.below(bound) == word % bound
+            if limit < 2**192:
+                with pytest.raises(RuntimeError):
+                    sampler.below(bound)
+                assert source.calls == len(accepted) + 1
+            else:
+                assert source.calls == len(accepted)
+            with pytest.raises(ValueError):
+                sampler.below(0)
 
 
 @pytest.mark.parametrize("seed", [b"Timing noise", b"Second noise", b"Third noise"])

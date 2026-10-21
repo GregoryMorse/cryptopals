@@ -101,6 +101,13 @@ theorem candidate_union_envelope_128 :
 theorem statistical_sampler_call_cap :
     2 * 10496001 + 20 * 1025 * 255 = 26219502 := by decide
 
+/-- The certified route consumes one 192-bit word per bounded choice.
+Even accounting for every possible call, its rejection allocation fits
+inside half the `2^-128` budget. -/
+theorem wide_sampler_envelope_129 :
+    (26219502 : ℝ) * (1 / 2 : ℝ) ^ 179 < (1 / 2 : ℝ) ^ 129 := by
+  norm_num
+
 /-- Every bound used by the modeled noise and shuffle samplers is at most
 8,001. A uniform 32-bit draw rejects strictly less than half its values. -/
 theorem statistical_sampler_rejection_half (bound : Nat)
@@ -119,9 +126,9 @@ theorem statistical_sampler_envelope_129 :
 theorem statistical_combined_envelope_128 :
     (10240 : ℝ) * Real.exp
       (-(2 * 1025 * (1 / 2 - 27 / 100 : ℝ) ^ 2)) +
-      26219502 * (1 / 2 : ℝ) ^ 256 ≤ (1 / 2 : ℝ) ^ 128 := by
+      26219502 * (1 / 2 : ℝ) ^ 179 ≤ (1 / 2 : ℝ) ^ 128 := by
   have hscore := candidate_union_envelope_129
-  have hsampler := statistical_sampler_envelope_129
+  have hsampler := le_of_lt wide_sampler_envelope_129
   nlinarith [hscore, hsampler]
 
 end Cryptopals.NoisyTimingBudget

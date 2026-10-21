@@ -1,0 +1,15 @@
+import Timing32WideWord
+
+#print axioms Cryptopals.NoisyTimingBudget.wide_below_accepts_iff
+#print axioms Cryptopals.NoisyTimingBudget.wide_below_some_iff
+#print axioms Cryptopals.NoisyTimingBudget.wide_below_result_lt
+#print axioms Cryptopals.NoisyTimingBudget.wide_rejected_word_count
+#print axioms Cryptopals.NoisyTimingBudget.wide_uniform_rejection_probability
+#print axioms Cryptopals.NoisyTimingBudget.wide_rejection_numerator_bound
+#print axioms Cryptopals.NoisyTimingBudget.wide_uniform_rejection_bound
+#print axioms Cryptopals.NoisyTimingBudget.wide_all_calls_rejection_bound
+#print axioms Cryptopals.NoisyTimingBudget.wide_accepted_residue_count
+#print axioms Cryptopals.NoisyTimingBudget.wide_accepted_residue_fraction
+#print axioms Cryptopals.NoisyTimingBudget.wide_horner_remainder
+#print axioms Cryptopals.NoisyTimingBudget.wide_radix_remainder
+#print axioms Cryptopals.NoisyTimingBudget.wide_limb_guard_iff

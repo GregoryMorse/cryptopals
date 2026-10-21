@@ -16,6 +16,54 @@ public sealed class SecureEntropy : IEntropy
     public int Below(int bound) => EntropySampling.Below32(bound, Bytes);
 }
 
+/// <summary>One fixed 192-bit draw per bounded choice, with explicit rejection.</summary>
+public sealed class WideEntropy192 : IEntropy
+{
+    private readonly IEntropy _source;
+    private readonly bool _manual;
+
+    public WideEntropy192(IEntropy? source = null, bool manual = false)
+    {
+        _source = source ?? new SecureEntropy();
+        _manual = manual;
+    }
+
+    private static ulong ReadLimb(ReadOnlySpan<byte> bytes, bool manual)
+    {
+        if (!manual) return BinaryPrimitives.ReadUInt64BigEndian(bytes);
+        ulong result = 0;
+        foreach (byte value in bytes) result = (result << 8) | value;
+        return result;
+    }
+
+    public byte[] Bytes(int count) => _source.Bytes(count);
+
+    public int Below(int bound)
+    {
+        if (bound < 1) throw new ArgumentException("Bound must be positive.");
+        byte[] block = _source.Bytes(24);
+        if (block.Length != 24)
+            throw new ArgumentException("Entropy source must return exactly 24 bytes.");
+
+        ulong high = ReadLimb(block.AsSpan(0, 8), _manual);
+        ulong middle = ReadLimb(block.AsSpan(8, 8), _manual);
+        ulong low = ReadLimb(block.AsSpan(16, 8), _manual);
+        UInt128 divisor = (uint)bound;
+        UInt128 two64 = (UInt128)1 << 64;
+        UInt128 radix = two64 % divisor;
+        UInt128 rejected = radix * radix % divisor * radix % divisor;
+        if (high == ulong.MaxValue && middle == ulong.MaxValue &&
+            (UInt128)low >= two64 - rejected)
+            throw new InvalidOperationException(
+                "Wide uniform sampling exhausted its reliability budget.");
+
+        UInt128 residue = (UInt128)high % divisor;
+        residue = ((residue << 64) | middle) % divisor;
+        residue = ((residue << 64) | low) % divisor;
+        return (int)residue;
+    }
+}
+
 internal static class EntropySampling
 {
     /// <summary>Uniform integer sampling with an explicit 2^-256 exhaustion bound.</summary>

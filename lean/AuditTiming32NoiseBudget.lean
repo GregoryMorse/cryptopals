@@ -10,6 +10,7 @@ import Timing32NoiseBudget
 #print axioms Cryptopals.NoisyTimingBudget.candidate_union_envelope_129
 #print axioms Cryptopals.NoisyTimingBudget.candidate_union_envelope_128
 #print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_call_cap
+#print axioms Cryptopals.NoisyTimingBudget.wide_sampler_envelope_129
 #print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_rejection_half
 #print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_envelope_129
 #print axioms Cryptopals.NoisyTimingBudget.statistical_combined_envelope_128

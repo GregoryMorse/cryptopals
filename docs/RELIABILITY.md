@@ -259,7 +259,8 @@ samples fall in one tail. Hoeffding would then bound the union of two tails
 across all `20 x 256` candidate scores by
 `10240 x exp(-2 x 1025 x (23/100)^2) < 2^-129`. The configured
 10,496,001-query route makes at most 26,219,502 bounded uniform-sampler
-calls; assigning each a `2^-256` exhaustion bound contributes less than
+calls. Its certified route uses one 192-bit word per call; assigning each a
+`2^-179` rejection bound contributes less than
 `2^-129`. Lean proves these numerical envelopes sum to at most `2^-128`.
 An independent finite-binomial argument in
 [`Timing32BinomialTail.lean`](../lean/Timing32BinomialTail.lean) proves
@@ -279,14 +280,23 @@ recovery within the configured query cap. [`Timing32EventBudget.lean`](../lean/T
 proves the finite union bound for all 5,120 scores and sampler exhaustion,
 conditional on explicit per-event laws and inclusion of every operational
 failure in that union.
-The bounded 32-bit rejection sampler has a separate finite proof:
+The reference bounded 32-bit rejection sampler has a separate finite proof:
 [`Timing32UniformWord.lean`](../lean/Timing32UniformWord.lean) counts its
 rejected words, proves that rejection is at most one half for every configured
 bound, and proves each accepted residue has exactly the same frequency.
 [`Timing32SamplerExhaustion.lean`](../lean/Timing32SamplerExhaustion.lean)
 identifies the source-shaped 256-attempt exhaustion event and bounds it by
-`2^-256` under independent uniform word laws. The dynamic call sequence and
-adaptive per-score Bernoulli product law still need the 03c.2 source bridge.
+`2^-256` under independent uniform word laws. The certified route uses
+[`Timing32WideWord.lean`](../lean/Timing32WideWord.lean): the 192-bit rejection
+interval has exactly `2^192 mod bound` words, each accepted residue occurs
+equally often, and C#'s three-limb reduction equals whole-word modulo. For
+every used bound at most 8,001, rejection is at most `2^-179`. Python/C#
+exercise both standard and handwritten big-endian parsing at the accepted
+endpoint and rejected interval. [`Timing32WideBytes.lean`](../lean/Timing32WideBytes.lean)
+proves the handwritten byte fold's 192-bit range and its exact equivalence to
+the C# three-limb representation. The dynamic call
+sequence and adaptive per-score Bernoulli product law still need the 03c.2
+source bridge.
 [`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
 proves by a finite table bijection that relabeling independent uniform slot
 noise by any fixed sequence of 1,025 candidate permutations preserves every
@@ -299,7 +309,7 @@ prefixes.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the
-uniform sampler's 256-attempt exhaustion event, and the source's chosen
+certified sampler's single-draw rejection event, and the source's chosen
 configuration. Measured network timing does not automatically satisfy the
 stated independence or distribution assumptions.
 

@@ -1,0 +1,7 @@
+import Timing32WideBytes
+
+#print axioms Cryptopals.NoisyTimingBudget.byte_fold_start
+#print axioms Cryptopals.NoisyTimingBudget.wide_byte_word_append
+#print axioms Cryptopals.NoisyTimingBudget.wide_byte_word_lt
+#print axioms Cryptopals.NoisyTimingBudget.wide_byte_word_24_lt
+#print axioms Cryptopals.NoisyTimingBudget.wide_byte_word_three_limbs

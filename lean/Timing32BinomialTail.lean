@@ -241,9 +241,9 @@ theorem exact_binomial_and_sampler_budget_lt_2pow_128 :
     (5120 : ℚ) *
       (binomialMajorityTailAt exactLowerOnePairTail +
         binomialMajorityTailAt exactUpperOnePairTail) +
-      26219502 * (1 / 2 : ℚ) ^ 256 <
+      26219502 * (1 / 2 : ℚ) ^ 179 <
       (1 / 2 : ℚ) ^ 128 := by
-  have sampler : (26219502 : ℚ) * (1 / 2 : ℚ) ^ 256 <
+  have sampler : (26219502 : ℚ) * (1 / 2 : ℚ) ^ 179 <
       (1 / 2 : ℚ) ^ 129 := by norm_num
   have combined := add_lt_add exact_candidate_union_lt_2pow_129 sampler
   calc

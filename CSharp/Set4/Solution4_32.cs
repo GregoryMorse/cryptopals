@@ -25,11 +25,12 @@ public static class Solution4_32
     {
         // The bound assumes independent uniform OS entropy and the virtual
         // timing-noise law; it does not describe arbitrary network latency.
-        var noise = new FixtureNoise("Timing noise"u8.ToArray(), entropy: new SecureEntropy());
+        var noise = new FixtureNoise("Timing noise"u8.ToArray(),
+            entropy: new WideEntropy192(new SecureEntropy(), manual));
         var transport = new VirtualTimingTransport(
             new HmacTimingService(Solution4_31.Key, 5000), noise: noise.Next,
             manual: manual);
-        IEntropy source = new SecureEntropy();
+        IEntropy source = new WideEntropy192(new SecureEntropy(), manual);
         return manual
             ? TimingAttack.RecoverSignatureNoisyManual(transport.Measure,
                 samples: 1025, entropy: source, attempts: 1)

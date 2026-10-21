@@ -15,7 +15,7 @@ theorem score_and_sampler_failure_lt_2pow_128
     (lower upper : Fin 5120 → Set Ω) (sampler failure : Set Ω)
     (hLower : ∀ index, P.real (lower index) ≤ (1 / 2 : ℝ) ^ 143)
     (hUpper : ∀ index, P.real (upper index) ≤ (1 / 2 : ℝ) ^ 143)
-    (hSampler : P.real sampler ≤ 26219502 * (1 / 2 : ℝ) ^ 256)
+    (hSampler : P.real sampler ≤ 26219502 * (1 / 2 : ℝ) ^ 179)
     (hFailure : failure ⊆ (⋃ index, lower index ∪ upper index) ∪ sampler) :
     P.real failure < (1 / 2 : ℝ) ^ 128 := by
   have hscore : P.real (⋃ index, lower index ∪ upper index) ≤
@@ -34,7 +34,7 @@ theorem score_and_sampler_failure_lt_2pow_128
       _ = (5120 : ℝ) * (2 * (1 / 2 : ℝ) ^ 143) := by simp
   have htotal : P.real failure ≤
       (5120 : ℝ) * (2 * (1 / 2 : ℝ) ^ 143) +
-        26219502 * (1 / 2 : ℝ) ^ 256 := by
+        26219502 * (1 / 2 : ℝ) ^ 179 := by
     calc
       P.real failure ≤
           P.real ((⋃ index, lower index ∪ upper index) ∪ sampler) :=
@@ -42,9 +42,9 @@ theorem score_and_sampler_failure_lt_2pow_128
       _ ≤ P.real (⋃ index, lower index ∪ upper index) +
           P.real sampler := measureReal_union_le _ _
       _ ≤ (5120 : ℝ) * (2 * (1 / 2 : ℝ) ^ 143) +
-          26219502 * (1 / 2 : ℝ) ^ 256 := add_le_add hscore hSampler
+          26219502 * (1 / 2 : ℝ) ^ 179 := add_le_add hscore hSampler
   have numeric : (5120 : ℝ) * (2 * (1 / 2 : ℝ) ^ 143) +
-      26219502 * (1 / 2 : ℝ) ^ 256 < (1 / 2 : ℝ) ^ 128 := by norm_num
+      26219502 * (1 / 2 : ℝ) ^ 179 < (1 / 2 : ℝ) ^ 128 := by norm_num
   exact lt_of_le_of_lt htotal numeric
 
 end Cryptopals.NoisyTimingBudget

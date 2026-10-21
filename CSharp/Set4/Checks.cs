@@ -179,6 +179,32 @@ internal static class Set4Checks
     }
     private static void Check4_32()
     {
+        foreach (bool manual in new[] { false, true })
+        foreach (int bound in new[] { 1, 2, 19, 8001, int.MaxValue })
+        {
+            System.Numerics.BigInteger size = System.Numerics.BigInteger.One << 192;
+            System.Numerics.BigInteger limit = size - size % bound;
+            System.Numerics.BigInteger[] accepted =
+                [0, 1, (System.Numerics.BigInteger.One << 64) + 17,
+                    (System.Numerics.BigInteger.One << 128) +
+                        (System.Numerics.BigInteger.One << 64) + 99, limit - 1];
+            var source = new WideBlockEntropy(
+                limit < size ? [.. accepted, limit] : accepted);
+            var sampler = new WideEntropy192(source, manual);
+            foreach (System.Numerics.BigInteger word in accepted)
+                Check(sampler.Below(bound) == (int)(word % bound),
+                    "Wide sampler accepted residues");
+            if (limit < size)
+            {
+                bool exhausted = false;
+                try { sampler.Below(bound); }
+                catch (InvalidOperationException) { exhausted = true; }
+                Check(exhausted, "Wide sampler rejects the top interval");
+            }
+            Check(source.Calls == accepted.Length + (limit < size ? 1 : 0),
+                "Wide sampler fixed draw count");
+            Reject(() => sampler.Below(0));
+        }
         Check(Solution4_32.Challenge32(), "5 ms model with jitter and outliers");
         var service = new HmacTimingService(Solution4_31.Key, 5000);
         var transport = new VirtualTimingTransport(service,
@@ -273,6 +299,20 @@ internal static class Set4Checks
     {
         public byte[] Bytes(int count) => new byte[count];
         public int Below(int bound) => bound - 1;
+    }
+    private sealed class WideBlockEntropy(params System.Numerics.BigInteger[] words) : IEntropy
+    {
+        private int _index;
+        public int Calls => _index;
+        public byte[] Bytes(int count)
+        {
+            if (count != 24) throw new ArgumentException("Expected a 192-bit draw.");
+            byte[] block = words[_index++].ToByteArray(isUnsigned: true, isBigEndian: true);
+            byte[] result = new byte[count];
+            block.CopyTo(result.AsSpan(count - block.Length));
+            return result;
+        }
+        public int Below(int bound) => throw new InvalidOperationException("Raw bytes expected.");
     }
     private sealed class PatternOrderEntropy(int choice) : IEntropy
     {

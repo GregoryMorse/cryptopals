@@ -2,7 +2,7 @@
 
 import sys
 
-from Python.entropy import FixtureEntropy, SecureEntropy
+from Python.entropy import FixtureEntropy, SecureEntropy, WideEntropy192
 from Python.Set4.Solution4_31 import KEY
 from Python.Set4.timing import (
     FixtureNoise,
@@ -44,9 +44,11 @@ def solve_statistical(*, manual: bool = False) -> bytes:
     entropy provider and the specified virtual timing-noise law.
     """
     service = HmacTimingService(key=KEY, delay_us=5000)
-    noise = FixtureNoise(b"Timing noise", entropy=SecureEntropy())
+    noise = FixtureNoise(
+        b"Timing noise", entropy=WideEntropy192(SecureEntropy(), manual=manual)
+    )
     transport = VirtualTimingTransport(service, noise=noise, manual=manual)
-    source = SecureEntropy()
+    source = WideEntropy192(SecureEntropy(), manual=manual)
     if manual:
         return recover_signature_noisy_manual(
             transport, samples=1025, entropy=source, attempts=1

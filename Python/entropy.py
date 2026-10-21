@@ -21,6 +21,38 @@ class SecureEntropy:
         return _below_32(bound, self.bytes)
 
 
+class WideEntropy192:
+    """One fixed 192-bit draw per bounded choice for auditable IID calls.
+
+    Rejection is explicit. Conditional on acceptance, reduction modulo the
+    bound is exactly uniform; every call consumes precisely 24 fresh bytes.
+    """
+
+    def __init__(self, source: Entropy | None = None, *, manual: bool = False):
+        self._source = source or SecureEntropy()
+        self._manual = manual
+
+    def bytes(self, count: int) -> bytes:
+        return self._source.bytes(count)
+
+    def below(self, bound: int) -> int:
+        if not 1 <= bound <= 2**31 - 1:
+            raise ValueError("Bound must be in 1..2^31-1")
+        block = self._source.bytes(24)
+        if len(block) != 24:
+            raise ValueError("Entropy source must return exactly 24 bytes")
+        if self._manual:
+            word = 0
+            for byte in block:
+                word = (word << 8) | byte
+        else:
+            word = int.from_bytes(block, "big")
+        limit = 2**192 - 2**192 % bound
+        if word >= limit:
+            raise RuntimeError("Wide uniform sampling exhausted its reliability budget")
+        return word % bound
+
+
 def _below_32(bound: int, draw: Callable[[int], bytes]) -> int:
     """Uniform integer sampling with an explicit 2^-256 exhaustion bound."""
     if not 1 <= bound <= 2**31 - 1:
