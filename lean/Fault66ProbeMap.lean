@@ -336,4 +336,143 @@ theorem duplicate_refines_incremental_table (slots : Slots K capacity)
     simp [Cryptopals.IncrementalBabyTable.insertFirst, already]
   · simp [Cryptopals.IncrementalBabyTable.insertFirst, same]
 
+def occupied (slots : Slots K capacity) : Finset (ZMod capacity) :=
+  Finset.univ.filter (fun position => (slots position).isSome)
+
+theorem first_empty_witness (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (key : K)
+    (valid : WellFormed capacity slots hash)
+    (absent : lookup capacity slots hash key = none)
+    (room : (occupied capacity slots).card < capacity) :
+    ∃ step < capacity,
+      slots (hash key + step) = none ∧
+      ∀ j < step, ∃ stored value,
+        slots (hash key + j) = some (stored, value) ∧ stored ≠ key := by
+  obtain ⟨offset, notOccupied⟩ :=
+    Fault66ProbeCapacity.probe_finds_empty capacity (hash key)
+      (occupied capacity slots) room
+  have emptyAt : slots (hash key + offset.val) = none := by
+    cases atSlot : slots (hash key + offset.val) with
+    | none => rfl
+    | some entry =>
+        have member :
+            hash key + offset.val ∈ occupied capacity slots := by
+          simp [occupied, atSlot]
+        exact False.elim (notOccupied (by simpa [Fault66ProbeCapacity.probe]
+          using member))
+  have existsEmpty : ∃ step : ℕ, step < capacity ∧
+      slots (hash key + step) = none :=
+    ⟨offset.val, offset.isLt, emptyAt⟩
+  let step := Nat.find existsEmpty
+  obtain ⟨within, atEmpty⟩ := Nat.find_spec existsEmpty
+  refine ⟨step, within, atEmpty, ?_⟩
+  intro j before
+  have occupiedBefore : slots (hash key + j) ≠ none := by
+    intro emptyBefore
+    exact Nat.find_min existsEmpty before ⟨by omega, emptyBefore⟩
+  cases atSlot : slots (hash key + j) with
+  | none => exact False.elim (occupiedBefore atSlot)
+  | some entry =>
+      obtain ⟨stored, value⟩ := entry
+      refine ⟨stored, value, rfl, ?_⟩
+      intro same
+      subst stored
+      have found := valid (hash key + j) key value atSlot
+      rw [absent] at found
+      contradiction
+
+omit [DecidableEq K] in
+theorem occupied_place (slots : Slots K capacity)
+    (position : ZMod capacity) (key : K) (index : ℕ) :
+    occupied capacity (place capacity slots position key index) =
+      insert position (occupied capacity slots) := by
+  ext slot
+  simp only [occupied, Finset.mem_insert, Finset.mem_filter,
+    Finset.mem_univ, true_and]
+  by_cases same : slot = position
+  · subst slot
+    simp [place]
+  · simp [place, same]
+
+omit [DecidableEq K] in
+theorem occupied_place_card_le (slots : Slots K capacity)
+    (position : ZMod capacity) (key : K) (index : ℕ) :
+    (occupied capacity (place capacity slots position key index)).card ≤
+      (occupied capacity slots).card + 1 := by
+  rw [occupied_place]
+  exact Finset.card_insert_le _ _
+
+theorem insert_step_exists (slots : Slots K capacity)
+    (hash : K → ZMod capacity) (entries : K → Option ℕ)
+    (key : K) (index : ℕ)
+    (valid : WellFormed capacity slots hash)
+    (represents : ∀ query,
+      lookup capacity slots hash query = entries query)
+    (room : (occupied capacity slots).card < capacity) :
+    ∃ next : Slots K capacity,
+      WellFormed capacity next hash ∧
+      (∀ query, lookup capacity next hash query =
+        Cryptopals.IncrementalBabyTable.insertFirst entries key index query) ∧
+      (occupied capacity next).card ≤
+        (occupied capacity slots).card + 1 := by
+  cases present : entries key with
+  | some oldIndex =>
+      refine ⟨slots, valid, ?_, by omega⟩
+      exact duplicate_refines_incremental_table capacity slots hash entries
+        key index oldIndex represents present
+  | none =>
+      have absent : lookup capacity slots hash key = none := by
+        rw [represents key, present]
+      obtain ⟨step, within, empty, earlier⟩ :=
+        first_empty_witness capacity slots hash key valid absent room
+      let next := place capacity slots (hash key + step) key index
+      obtain ⟨nextValid, nextRepresents⟩ :=
+        placed_refines_incremental_table capacity slots hash entries
+          key step index within empty earlier valid represents present
+      exact ⟨next, nextValid, nextRepresents,
+        occupied_place_card_le capacity slots (hash key + step) key index⟩
+
+theorem baby_table_slots_exist {G : Type*} [Monoid G] [DecidableEq G]
+    (hash : G → ZMod capacity) (base : G)
+    (width n : ℕ) (capacityBound : 2 * width ≤ capacity)
+    (within : n ≤ width) :
+    ∃ slots : Slots G capacity,
+      WellFormed capacity slots hash ∧
+      (∀ query, lookup capacity slots hash query =
+        Cryptopals.IncrementalBabyTable.babyTable base n query) ∧
+      (occupied capacity slots).card ≤ n := by
+  induction n with
+  | zero =>
+      refine ⟨fun _ => none, empty_well_formed capacity hash, ?_, ?_⟩
+      · intro query
+        simp [empty_lookup, Cryptopals.IncrementalBabyTable.babyTable]
+      · simp [occupied]
+  | succ n ih =>
+      obtain ⟨slots, valid, represents, inserted⟩ := ih (by omega)
+      have room : (occupied capacity slots).card < capacity := by omega
+      obtain ⟨next, nextValid, nextRepresents, nextCount⟩ :=
+        insert_step_exists capacity slots hash
+          (Cryptopals.IncrementalBabyTable.babyTable base n)
+          (base ^ n) n valid represents room
+      refine ⟨next, nextValid, ?_, by omega⟩
+      intro query
+      simpa [Cryptopals.IncrementalBabyTable.babyTable]
+        using nextRepresents query
+
+theorem full_baby_lookup_slots_exist {G : Type*}
+    [CommGroup G] [DecidableEq G]
+    (hash : G → ZMod capacity) (base : G)
+    (width : ℕ) (capacityBound : 2 * width ≤ capacity) :
+    ∃ slots : Slots G capacity,
+      WellFormed capacity slots hash ∧
+      (∀ query, lookup capacity slots hash query =
+        Cryptopals.ExecutableBoundedLog.babyLookup base width query) ∧
+      (occupied capacity slots).card ≤ width := by
+  obtain ⟨slots, valid, represents, inserted⟩ :=
+    baby_table_slots_exist capacity hash base width width capacityBound le_rfl
+  refine ⟨slots, valid, ?_, inserted⟩
+  intro query
+  rw [represents query,
+    Cryptopals.IncrementalBabyTable.baby_table_eq_lookup]
+
 end Cryptopals.Fault66ProbeMap

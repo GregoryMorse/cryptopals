@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,387 public theorem declarations in root Lean
+listings, inventories all 29,393 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -25,9 +25,11 @@ insertion at an empty slot, and that a new key placed at the first empty probe
 slot becomes discoverable. Under the stated well-formedness and first-empty
 witness, insertion preserves well-formedness and exactly refines the existing
 `IncrementalBabyTable.insertFirst` map; the duplicate branch keeps the
-earliest index. The literal host array mutation, extraction of the first-empty
-witness from the bounded loop, and affine-point equality refinement remain
-open.
+earliest index. The first-empty witness is now derived from nonfull occupancy,
+and induction constructs a bounded slot-table representation of the entire
+baby walk for any hash function, with lookup equal to the previously proved
+first-match baby lookup. The literal host array mutation/loop, capacity
+doubling, and affine-point equality refinement remain open.
 
 **Challenge 66 source-shaped group walks (2026-10-21).**
 [`Fault66HostWalk.lean`](../lean/Fault66HostWalk.lean) proves the hosts'

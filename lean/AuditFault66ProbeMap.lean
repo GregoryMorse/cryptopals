@@ -13,3 +13,9 @@ import Fault66ProbeMap
 #print axioms Cryptopals.Fault66ProbeMap.empty_lookup
 #print axioms Cryptopals.Fault66ProbeMap.placed_refines_incremental_table
 #print axioms Cryptopals.Fault66ProbeMap.duplicate_refines_incremental_table
+#print axioms Cryptopals.Fault66ProbeMap.first_empty_witness
+#print axioms Cryptopals.Fault66ProbeMap.occupied_place
+#print axioms Cryptopals.Fault66ProbeMap.occupied_place_card_le
+#print axioms Cryptopals.Fault66ProbeMap.insert_step_exists
+#print axioms Cryptopals.Fault66ProbeMap.baby_table_slots_exist
+#print axioms Cryptopals.Fault66ProbeMap.full_baby_lookup_slots_exist
