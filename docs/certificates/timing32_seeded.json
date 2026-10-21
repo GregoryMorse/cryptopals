@@ -2,6 +2,8 @@
   "acceptedAttempt": 0,
   "acceptedPosition": 19,
   "acceptedQuery": 632372,
+  "attackerBlocks": 39398,
+  "attackerBuffered": 16,
   "attackerSeed": "Timing attacker",
   "attempts": 2,
   "delayUs": 5000,
@@ -60,6 +62,8 @@
     }
   ],
   "key": "Timing lab secret",
+  "noiseBlocks": 158094,
+  "noiseBuffered": 24,
   "noiseSeed": "Timing noise",
   "queries": 632372,
   "resultTag": "c3ee4d7eac8da094501071497c739e1be0ea192e",

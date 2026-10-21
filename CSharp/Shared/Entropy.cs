@@ -43,6 +43,9 @@ public sealed class FixtureEntropy : IEntropy
     private byte[] _buffer = [];
     private int _offset;
 
+    public ulong GeneratedBlocks => _counter;
+    public int BufferedBytes => _buffer.Length - _offset;
+
     public FixtureEntropy(byte[]? seed = null, int? mode = null,
         Func<byte[], byte[]>? digest = null)
     {

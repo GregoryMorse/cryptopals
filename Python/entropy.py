@@ -50,6 +50,16 @@ class FixtureEntropy:
         self._counter = 0
         self._buffer = b""
 
+    @property
+    def generated_blocks(self) -> int:
+        """Number of SHA-256 counter blocks produced for this fixture."""
+        return self._counter
+
+    @property
+    def buffered_bytes(self) -> int:
+        """Unconsumed bytes in the current counter block."""
+        return len(self._buffer)
+
     def bytes(self, count: int) -> bytes:
         if count < 0:
             raise ValueError("Count must be nonnegative")

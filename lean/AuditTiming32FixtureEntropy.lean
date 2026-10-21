@@ -4,6 +4,12 @@ import Timing32FixtureEntropy
 #print axioms Cryptopals.NoisyTiming.fixture_counter_zero
 #print axioms Cryptopals.NoisyTiming.fixture_counter_one
 #print axioms Cryptopals.NoisyTiming.fixture_hash_block_length
+#print axioms Cryptopals.NoisyTiming.fixture_stream_succ
+#print axioms Cryptopals.NoisyTiming.fixture_stream_length
+#print axioms Cryptopals.NoisyTiming.fixture_read_chunking
+#print axioms Cryptopals.NoisyTiming.fixture_word32_four_lt
+#print axioms Cryptopals.NoisyTiming.fixture_below_first
+#print axioms Cryptopals.NoisyTiming.fixture_below_result_lt
 #print axioms Cryptopals.NoisyTiming.timing_noise_counter_zero
 #print axioms Cryptopals.NoisyTiming.timing_attacker_counter_zero
 #print axioms Cryptopals.NoisyTiming.timing_noise_counter_one

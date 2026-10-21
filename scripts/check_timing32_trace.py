@@ -88,6 +88,10 @@ object Run(bool manual)
         acceptedPosition,
         acceptedQuery,
         queries = transport.Queries,
+        noiseBlocks = noiseEntropy.GeneratedBlocks,
+        noiseBuffered = noiseEntropy.BufferedBytes,
+        attackerBlocks = attackerEntropy.GeneratedBlocks,
+        attackerBuffered = attackerEntropy.BufferedBytes,
         resultTag = Convert.ToHexString(tag).ToLowerInvariant(),
         transcriptSha256 = Convert.ToHexString(
             hash.GetHashAndReset()).ToLowerInvariant()
@@ -175,6 +179,10 @@ def python_route(*, manual: bool) -> dict:
         "rows": rows,
         **accepted,
         "queries": transport.queries,
+        "noiseBlocks": noise_entropy.generated_blocks,
+        "noiseBuffered": noise_entropy.buffered_bytes,
+        "attackerBlocks": attacker_entropy.generated_blocks,
+        "attackerBuffered": attacker_entropy.buffered_bytes,
         "resultTag": tag.hex(),
         "transcriptSha256": digest.hexdigest(),
     }
@@ -226,6 +234,9 @@ def checked_trace() -> dict:
         raise AssertionError("Wrong recovered tag or exhausted query budget")
     if trace["acceptedQuery"] != trace["queries"]:
         raise AssertionError("Acceptance was not the final recorded query")
+    for prefix in ("noise", "attacker"):
+        if trace[f"{prefix}Blocks"] < 1 or not 0 <= trace[f"{prefix}Buffered"] < 32:
+            raise AssertionError("Invalid fixture counter-stream endpoint")
     if len(trace["rows"]) != trace["acceptedPosition"]:
         raise AssertionError("Median rows do not end at the accepted position")
     for position, row in enumerate(trace["rows"]):

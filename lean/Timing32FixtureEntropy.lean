@@ -30,6 +30,77 @@ theorem fixture_hash_block_length (seed : List Byte) (counter : Nat) :
     (fixtureHashBlock seed counter).length = 32 :=
   Cryptopals.SHA256.hash_length _
 
+/-- The buffer seen by both host implementations is a prefix of this
+concatenation of consecutive, 32-byte SHA-256 counter blocks. -/
+def fixtureStream (seed : List Byte) (blocks : Nat) : List Byte :=
+  (List.range blocks).flatMap (fixtureHashBlock seed)
+
+theorem fixture_stream_succ (seed : List Byte) (blocks : Nat) :
+    fixtureStream seed (blocks + 1) =
+      fixtureStream seed blocks ++ fixtureHashBlock seed blocks := by
+  simp [fixtureStream, List.range_succ]
+
+theorem fixture_stream_length (seed : List Byte) (blocks : Nat) :
+    (fixtureStream seed blocks).length = 32 * blocks := by
+  simp [fixtureStream, List.length_flatMap, fixture_hash_block_length,
+    List.map_const', Nat.mul_comm]
+
+def fixtureRead (stream : List Byte) (offset count : Nat) : List Byte :=
+  (stream.drop offset).take count
+
+/-- Reading the buffered byte stream in two calls gives the same bytes as
+one larger call, even when a call crosses a SHA-256 block boundary. -/
+theorem fixture_read_chunking (stream : List Byte) (offset first second : Nat) :
+    fixtureRead stream offset (first + second) =
+      fixtureRead stream offset first ++
+        fixtureRead stream (offset + first) second := by
+  simp [fixtureRead, List.take_add, List.drop_drop]
+
+/-- The host sampler reads four bytes in network order, then rejects the
+incomplete final interval before reducing modulo the requested bound. -/
+def fixtureWord32 (bytes : List Byte) : Nat :=
+  bytes.foldl (fun word byte => 256 * word + byte.toNat) 0
+
+theorem fixture_word32_four_lt (a b c d : Byte) :
+    fixtureWord32 [a, b, c, d] < 2 ^ 32 := by
+  have ha : a.toNat < 256 := a.isLt
+  have hb : b.toNat < 256 := b.isLt
+  have hc : c.toNat < 256 := c.isLt
+  have hd : d.toNat < 256 := d.isLt
+  simp only [fixtureWord32, List.foldl_cons, List.foldl_nil]
+  omega
+
+def fixtureBelow (stream : List Byte) (offset bound tries : Nat) :
+    Option (Nat × Nat) :=
+  match tries with
+  | 0 => none
+  | tries + 1 =>
+      let word := fixtureWord32 (fixtureRead stream offset 4)
+      if word < 2 ^ 32 - 2 ^ 32 % bound then
+        some (word % bound, offset + 4)
+      else
+        fixtureBelow stream (offset + 4) bound tries
+
+theorem fixture_below_first (stream : List Byte) (offset bound tries : Nat)
+    (h : fixtureWord32 (fixtureRead stream offset 4) <
+      2 ^ 32 - 2 ^ 32 % bound) :
+    fixtureBelow stream offset bound (tries + 1) =
+      some (fixtureWord32 (fixtureRead stream offset 4) % bound, offset + 4) := by
+  simp [fixtureBelow, h]
+
+theorem fixture_below_result_lt (stream : List Byte) (offset bound tries value next : Nat)
+    (hbound : 0 < bound)
+    (h : fixtureBelow stream offset bound tries = some (value, next)) :
+    value < bound := by
+  induction tries generalizing offset with
+  | zero => simp [fixtureBelow] at h
+  | succ remaining ih =>
+      simp only [fixtureBelow] at h
+      split at h
+      · cases h
+        exact Nat.mod_lt _ hbound
+      · exact ih (offset + 4) h
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem timing_noise_counter_zero :
