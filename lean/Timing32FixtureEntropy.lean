@@ -53,6 +53,12 @@ theorem fixture_segment_succ (seed : List Byte) (start blocks : Nat) :
       fixtureSegment seed start blocks ++ fixtureHashBlock seed (start + blocks) := by
   simp [fixtureSegment, List.range_succ]
 
+theorem fixture_segment_add (seed : List Byte) (start left right : Nat) :
+    fixtureSegment seed start (left + right) =
+      fixtureSegment seed start left ++ fixtureSegment seed (start + left) right := by
+  simp [fixtureSegment, List.range_add, List.flatMap_append, List.flatMap_map,
+    Nat.add_assoc]
+
 theorem fixture_stream_add (seed : List Byte) (start blocks : Nat) :
     fixtureStream seed (start + blocks) =
       fixtureStream seed start ++ fixtureSegment seed start blocks := by
@@ -207,6 +213,50 @@ theorem fixture_below_result_lt (stream : List Byte) (offset bound tries value n
       · cases h
         exact Nat.mod_lt _ hbound
       · exact ih (offset + 4) h
+
+/-- A source-shaped Fisher–Yates shuffle reads one 32-bit word for each
+descending index. A fixed `base` lets a certificate cover any shuffle in the
+counter stream without rebuilding its preceding prefix. -/
+def timingShuffleWord (stream : List Byte) (base draw : Nat) : Nat :=
+  fixtureWord32 (fixtureRead stream (base + 4 * draw) 4)
+
+def timingShuffleChunk (stream : List Byte) (base start count : Nat) : List Nat :=
+  (List.range count).map fun step => timingShuffleWord stream base (start + step)
+
+def timingShuffleAccepts (draws : List Nat) : Bool :=
+  (List.range 255).all fun draw =>
+    draws[draw]! < 2 ^ 32 - 2 ^ 32 % (256 - draw)
+
+def timingShuffleStep (state : Array Nat × Nat) (word : Nat) : Array Nat × Nat :=
+  let (order, draw) := state
+  let index := 255 - draw
+  let other := word % (index + 1)
+  let left := order[index]!
+  let right := order[other]!
+  ((order.set! index right).set! other left, draw + 1)
+
+def timingShuffleAdvance (state : Array Nat × Nat) (draws : List Nat) :
+    Array Nat × Nat :=
+  draws.foldl timingShuffleStep state
+
+theorem timing_shuffle_advance_append (state : Array Nat × Nat)
+    (left right : List Nat) :
+    timingShuffleAdvance state (left ++ right) =
+      timingShuffleAdvance (timingShuffleAdvance state left) right := by
+  simp [timingShuffleAdvance, List.foldl_append]
+
+theorem timing_shuffle_advance_flatten (state : Array Nat × Nat)
+    (chunks : List (List Nat)) :
+    timingShuffleAdvance state chunks.flatten =
+      chunks.foldl timingShuffleAdvance state := by
+  induction chunks generalizing state with
+  | nil => simp [timingShuffleAdvance]
+  | cons head tail ih =>
+      simp only [List.flatten_cons, List.foldl_cons]
+      rw [timing_shuffle_advance_append, ih]
+
+def timingShuffleOrder (draws : List Nat) : Array Nat :=
+  (timingShuffleAdvance ((List.range 256).toArray, 0) draws).1
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in

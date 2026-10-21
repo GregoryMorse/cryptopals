@@ -1,0 +1,24 @@
+import Timing32FirstShuffle
+
+#print axioms Cryptopals.NoisyTiming.first_shuffle_stream_source
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_0
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_32
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_64
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_96
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_128
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_160
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_192
+#print axioms Cryptopals.NoisyTiming.first_shuffle_chunk_224
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_0
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_32
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_64
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_96
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_128
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_160
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_192
+#print axioms Cryptopals.NoisyTiming.first_shuffle_state_224
+#print axioms Cryptopals.NoisyTiming.first_shuffle_source_words
+#print axioms Cryptopals.NoisyTiming.first_shuffle_words
+#print axioms Cryptopals.NoisyTiming.first_shuffle_all_draws_accepted
+#print axioms Cryptopals.NoisyTiming.first_shuffle_order
+#print axioms Cryptopals.NoisyTiming.first_shuffle_selected

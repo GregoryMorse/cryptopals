@@ -2,6 +2,7 @@
   "chunks": [
     {"seed": "noise", "start": 2, "count": 32},
     {"seed": "attacker", "start": 2, "count": 32},
+    {"seed": "attacker", "start": 34, "count": 32},
     {"seed": "noise", "start": 46458, "count": 1},
     {"seed": "noise", "start": 130514, "count": 1},
     {"seed": "attacker", "start": 39365, "count": 32}
