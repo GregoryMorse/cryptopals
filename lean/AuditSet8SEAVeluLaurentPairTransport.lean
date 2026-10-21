@@ -1,0 +1,5 @@
+import SEAVeluLaurentPairTransport
+
+#print axioms Cryptopals.SEAVeluLaurentPairTransport.rational_pair_eq_local_series
+#print axioms Cryptopals.SEAVeluLaurentPairTransport.rational_velu_x_eq_local_series
+#print axioms Cryptopals.SEAVeluLaurentPairTransport.rational_velu_x_finset_sum

@@ -1,0 +1,20 @@
+import SchoofPsi19TraceSelection
+
+/-! Trust boundary of the classical nineteenth-torsion trace certificate.
+The conditional matrix theorem is audited alongside the full scan that
+discharges its premise. -/
+
+#print axioms Cryptopals.SchoofPsi19FastProof.mulMod_at_root
+#print axioms Cryptopals.SchoofPsi19RootBridge.fast_root_of_classical
+#print axioms Cryptopals.SchoofPsi19PowerBridge.x_frobenius_at_classical_root
+#print axioms Cryptopals.SchoofPsi19SecondPowerBridge.second_y_multiplier_at_classical_root
+#print axioms Cryptopals.SchoofPsi19HostPath.total_is_host_add
+#print axioms Cryptopals.SchoofPsi19ScanMeaning.scan_same_point_at_root
+#print axioms Cryptopals.SchoofPsi19GeometricScan.geometric_scan_on_classical_root
+#print axioms Cryptopals.SchoofPsi19FullScan.published_nineteen_torsion_scan
+#print axioms Cryptopals.SchoofPsi19MatrixIdentity.scan_matrix_trace
+#print axioms Cryptopals.SchoofPsi19FrobeniusConditional.trace_from_full_torsion_scan
+#print axioms Cryptopals.SchoofPsi19FrobeniusTrace.published_nineteen_torsion_matrix_trace
+#print axioms Cryptopals.SchoofPsi19TraceSelection.published_geometric_trace_scan_singleton
+#print axioms Cryptopals.SchoofPsi19TraceSelection.published_incremental_trace_scan_singleton
+#print axioms Cryptopals.SchoofPsi19TraceSelection.published_projective_trace_scan_singleton

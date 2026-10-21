@@ -1,0 +1,6 @@
+import SEAElkiesProjectedPairs
+
+#print axioms Cryptopals.SEAElkiesProjectedPairs.projected_qdoubleHost
+#print axioms Cryptopals.SEAElkiesProjectedPairs.projected_qaddHost
+#print axioms Cryptopals.SEAElkiesProjectedPairs.projected_qincrement
+#print axioms Cryptopals.SEAElkiesProjectedPairs.reached_add_operands_projected

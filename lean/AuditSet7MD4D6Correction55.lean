@@ -1,0 +1,14 @@
+import MD4D6Correction55
+
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_restores_first_round
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_keeps_other_word
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_preserves_through_a6
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_uses_changed_word
+#print axioms Cryptopals.MD4D6Correction55.force_d6_exact
+#print axioms Cryptopals.MD4D6Correction55.a3_same_of_masked_d2
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_a3_stable_of_b2_mask
+#print axioms Cryptopals.MD4D6Correction55.signed_repair_d2_difference
+#print axioms Cryptopals.MD4D6Correction55.naito_signed_d6_preserves_a6
+#print axioms Cryptopals.MD4D6Correction55.naito_signed_d6_output
+#print axioms Cryptopals.MD4D6Correction55.repair_m5_preserves_through_c5
+#print axioms Cryptopals.MD4D6Correction55.naito_signed_d6_preserves_c5

@@ -1,0 +1,3 @@
+import SEAAtkinCachedOrbit
+
+#print axioms Cryptopals.SEAAtkinCachedOrbit.checked_cached_root_has_exact_frobenius_orbit

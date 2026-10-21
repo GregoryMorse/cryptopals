@@ -1,0 +1,5 @@
+import SEAElkiesKernelSeriesCorrectness
+
+#print axioms Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_log_first
+#print axioms Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_recovered_of_log_derivative
+#print axioms Cryptopals.SEAElkiesKernelSeriesCorrectness.actual_cyclic_kernel_recovered_of_formal_identity

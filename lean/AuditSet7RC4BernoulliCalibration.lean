@@ -1,0 +1,10 @@
+import RC4BernoulliCalibration
+
+#print axioms Cryptopals.RC4BernoulliCalibration.bin_count_total
+
+#print axioms Cryptopals.RC4BernoulliCalibration.indicator_sum_eq_bin_count
+#print axioms Cryptopals.RC4BernoulliCalibration.tilt_nonnegative
+#print axioms Cryptopals.RC4BernoulliCalibration.tilt_small
+#print axioms Cryptopals.RC4BernoulliCalibration.tilt_exponent
+#print axioms Cryptopals.RC4BernoulliCalibration.one_bin_tail
+#print axioms Cryptopals.RC4BernoulliCalibration.fresh_reference_accuracy_measure_130

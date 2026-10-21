@@ -1,0 +1,10 @@
+import SEAThreeFrobeniusPoint
+
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.shortModel_map_eq
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.pointMap_add
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.pointMap_xRep
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.pointMap_injective
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.pointMap_surjective
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.pointAddEquiv
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.lineEquiv
+#print axioms Cryptopals.SEAThreeFrobeniusPoint.eta_line_field_automorphism

@@ -1,0 +1,7 @@
+import SEAEtaCosetProjective
+
+#print axioms Cryptopals.SEAEtaCosetProjective.identity_coordinate
+#print axioms Cryptopals.SEAEtaCosetProjective.ordinary_rep_coordinate
+#print axioms Cryptopals.SEAEtaCosetProjective.proposed_rep_coordinate
+#print axioms Cryptopals.SEAEtaCosetProjective.coordinate_right_gamma0
+#print axioms Cryptopals.SEAEtaCosetProjective.coset_coordinate_eq_first_column

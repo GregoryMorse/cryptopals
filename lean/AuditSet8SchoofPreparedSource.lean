@@ -1,0 +1,67 @@
+import SchoofSourceRetry
+import SchoofReducerDispatch
+
+#print axioms Cryptopals.SchoofSourceBinaryPower.loop_meaning
+#print axioms Cryptopals.SchoofSourceBinaryPower.loop_valid
+
+#print axioms Cryptopals.SchoofFrobeniusPreparation.constant_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.timesY_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.polynomialMul_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.polynomialPower_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.project_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.storedY_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.curveA_meaning
+#print axioms Cryptopals.SchoofFrobeniusPreparation.prepare_meaning
+
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.nil_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.one_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.constant_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.polynomialPower_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.project_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.storedY_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.curveA_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.prepare_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.curveA_constant
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.prepare_linear
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.python_prepare_valid
+#print axioms Cryptopals.SchoofFrobeniusInputValidity.csharp_prepare_valid
+
+#print axioms Cryptopals.SchoofPreparedTraceSuccess.prepared_certified_coordinates
+#print axioms Cryptopals.SchoofPreparedTraceSuccess.prepared_trace_success
+
+#print axioms Cryptopals.SchoofPreparedTraceFailure.prepared_trace_failure
+
+#print axioms Cryptopals.SchoofPreparedHost.reducer_valid
+#print axioms Cryptopals.SchoofPreparedHost.reducer_meaning
+#print axioms Cryptopals.SchoofPreparedHost.host_laws
+#print axioms Cryptopals.SchoofPreparedHost.reducer_curve_difference
+#print axioms Cryptopals.SchoofPreparedHost.reducer_polynomial
+#print axioms Cryptopals.SchoofPreparedHost.trace_success
+#print axioms Cryptopals.SchoofPreparedHost.trace_failure_global
+
+#print axioms Cryptopals.SchoofSourceArrayEncoding.coefficients_meaning
+#print axioms Cryptopals.SchoofSourceArrayEncoding.coefficients_reduced
+#print axioms Cryptopals.SchoofSourceArrayEncoding.trim_append_one
+#print axioms Cryptopals.SchoofSourceArrayEncoding.monic_parent_meaning
+#print axioms Cryptopals.SchoofSourceArrayEncoding.monic_parent_canonical
+#print axioms Cryptopals.SchoofSourceArrayEncoding.initial_length
+
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_modulus
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_root
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_rank
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_weight
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_compatible
+#print axioms Cryptopals.SchoofSourceComponentEncoding.encoded_valid
+#print axioms Cryptopals.SchoofSourceComponentEncoding.restoreSplit_preserved
+
+#print axioms Cryptopals.SchoofSourceRetry.retry_correct_with_budget
+#print axioms Cryptopals.SchoofSourceRetry.initial_retry_correct_with_budget
+
+#print axioms Cryptopals.SchoofReducerDispatch.input_polynomial
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_canonical
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_polynomial
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_eq_manual
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_function_eq
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_preparation_eq
+#print axioms Cryptopals.SchoofReducerDispatch.dispatch_arithmetic_eq
+#print axioms Cryptopals.SchoofReducerDispatch.initial_cache_correct

@@ -1,0 +1,20 @@
+{
+  "normalization": "ASCII, CRLF converted to LF; final newline retained",
+  "verified_on": "2026-10-06",
+  "files": [
+    {
+      "challenge": 19,
+      "url": "https://cryptopals.com/sets/3/challenges/19",
+      "sha256": "7456ba31d8c7b3154f5a0521f44c2f0bccc058973bcf6e956350ef804bac2291",
+      "bytes": 1592,
+      "lines": 40
+    },
+    {
+      "challenge": 20,
+      "url": "https://cryptopals.com/static/challenge-data/20.txt",
+      "sha256": "b742803c4fa1ee6b4e400e03a081ba46f559dad7b69012fd1582cbc5f1c8b2cd",
+      "bytes": 6940,
+      "lines": 60
+    }
+  ]
+}

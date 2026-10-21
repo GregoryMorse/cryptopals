@@ -1,0 +1,6 @@
+import SEAComplexExceptionalCurveScale
+
+#print axioms Cryptopals.SEAComplexExceptionalCurveScale.exceptionalScalingChange
+#print axioms Cryptopals.SEAComplexExceptionalCurveScale.exceptional_g₂_scale
+#print axioms Cryptopals.SEAComplexExceptionalCurveScale.exceptional_g₃_scale
+#print axioms Cryptopals.SEAComplexExceptionalCurveScale.exceptional_curve_explicit_scale

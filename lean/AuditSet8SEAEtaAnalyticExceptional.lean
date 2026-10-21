@@ -1,0 +1,19 @@
+import SEAEtaAnalyticExceptional
+
+/-! Axiom audit for the manual exceptional eta-conjugate bridge. -/
+
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.euler_inverse_formal
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.quotient_swapped_product
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.manual_reciprocal_eq_swapped_power
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.inverse_euler_abs_summable_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.inverse_euler_value_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.swapped_quotient_coefficient
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.swapped_quotient_abs_summable_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.swapped_quotient_value_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.manual_reciprocal_as_power_stream
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.manual_reciprocal_abs_summable_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.manual_reciprocal_value_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.manual_reciprocal_power_value_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.exceptional_source_power_matches_eta_local
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.exceptional_laurent_coefficient
+#print axioms Cryptopals.SEAEtaAnalyticExceptional.formal_exceptional_laurent_value_local

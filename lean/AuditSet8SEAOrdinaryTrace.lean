@@ -1,0 +1,5 @@
+import SEAOrdinaryTrace
+
+#print axioms Cryptopals.SEAOrdinaryTrace.hasse_abs_lt_characteristic
+#print axioms Cryptopals.SEAOrdinaryTrace.nonzero_residue_prime_to_characteristic
+#print axioms Cryptopals.SEAOrdinaryTrace.actual_trace_prime_to_characteristic

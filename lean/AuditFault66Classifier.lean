@@ -1,0 +1,10 @@
+import Fault66Classifier
+
+#print axioms Cryptopals.FaultOracle.classify_zero
+#print axioms Cryptopals.FaultOracle.classify_one
+#print axioms Cryptopals.FaultOracle.oracle_prefix_clear
+#print axioms Cryptopals.FaultOracle.classify_zero_from_point_receipt
+#print axioms Cryptopals.FaultOracle.classify_one_from_point_receipt
+#print axioms Cryptopals.FaultOracle.classify_target_fault
+#print axioms Cryptopals.FaultOracle.classify_no_fault_recovers_bit
+#print axioms Cryptopals.FaultOracle.classified_scan_recovers

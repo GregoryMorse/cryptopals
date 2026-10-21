@@ -1,0 +1,4 @@
+import SEAElkiesActualVeluPowerSums
+
+#print axioms Cryptopals.SEAElkiesActualVeluPowerSums.actual_quotient_second_power_sum
+#print axioms Cryptopals.SEAElkiesActualVeluPowerSums.actual_quotient_third_power_sum

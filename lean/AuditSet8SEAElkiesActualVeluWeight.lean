@@ -1,0 +1,3 @@
+import SEAElkiesActualVeluWeight
+
+#print axioms Cryptopals.SEAElkiesActualVeluWeight.actual_pair_weight_regular

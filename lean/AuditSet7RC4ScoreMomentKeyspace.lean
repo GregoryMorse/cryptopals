@@ -1,0 +1,6 @@
+import RC4ScoreMomentKeyspace
+
+#print axioms Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_mean
+#print axioms Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_second_mean
+#print axioms Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_interior
+#print axioms Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_total_128

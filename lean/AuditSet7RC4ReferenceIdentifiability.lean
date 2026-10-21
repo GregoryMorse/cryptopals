@@ -1,0 +1,7 @@
+import RC4ReferenceIdentifiability
+
+#print axioms Cryptopals.RC4ReferenceIdentifiability.flat_law_normalized
+#print axioms Cryptopals.RC4ReferenceIdentifiability.flat_law_nonnegative
+#print axioms Cryptopals.RC4ReferenceIdentifiability.flat_law_affinity_one
+#print axioms Cryptopals.RC4ReferenceIdentifiability.flat_ciphertext_law_independent_of_plaintext
+#print axioms Cryptopals.RC4ReferenceIdentifiability.flat_law_two_plaintexts_not_both_reliable

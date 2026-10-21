@@ -1,0 +1,9 @@
+import GCM64PackedSignatureSpan
+
+#print axioms Cryptopals.GCM64PackedSignatureSpan.unpackBits_xor
+#print axioms Cryptopals.GCM64PackedSignatureSpan.unpackBits_injective_bounded
+#print axioms Cryptopals.GCM64PackedSignatureSpan.unpackBits_image_packedSpan
+#print axioms Cryptopals.GCM64PackedSignatureSpan.packedSpan_bounded
+#print axioms Cryptopals.GCM64PackedSignatureSpan.packedSpan_mem_iff_linear_span
+#print axioms Cryptopals.GCM64PackedSignatureSpan.packedGreedy_image_eq_explicitGreedy
+#print axioms Cryptopals.GCM64PackedSignatureSpan.packedGreedy_finds_seventeen

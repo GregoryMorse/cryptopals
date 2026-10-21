@@ -1,0 +1,3 @@
+import SEAThreePointComposition
+
+#print axioms Cryptopals.SEAThreePointComposition.point_change_mul

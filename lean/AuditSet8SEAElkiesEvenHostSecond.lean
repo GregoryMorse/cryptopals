@@ -1,0 +1,3 @@
+import SEAElkiesEvenHostSecond
+
+#print axioms Cryptopals.SEAElkiesEvenHostSecond.even_host_second_logarithmic_derivative

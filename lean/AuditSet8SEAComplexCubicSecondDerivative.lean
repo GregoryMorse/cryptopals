@@ -1,0 +1,3 @@
+import SEAComplexCubicSecondDerivative
+
+#print axioms Cryptopals.SEAComplexCubicSecondDerivative.eventually_second_derivative_of_cubic

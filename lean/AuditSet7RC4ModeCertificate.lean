@@ -1,0 +1,17 @@
+import RC4ModeCertificate
+
+#print axioms Cryptopals.RC4ModeCertificate.rival_le_runner_up
+#print axioms Cryptopals.RC4ModeCertificate.runner_up_le_winner
+#print axioms Cryptopals.RC4ModeCertificate.all_rivals_margin_iff_runner_up
+#print axioms Cryptopals.RC4ModeCertificate.certificate_iff_runner_up
+#print axioms Cryptopals.RC4ModeCertificate.host_comparison_exponent
+#print axioms Cryptopals.RC4ModeCertificate.planned_le_observed_iff
+#print axioms Cryptopals.RC4ModeCertificate.host_certificate_iff_fixed_margin
+#print axioms Cryptopals.RC4ModeCertificate.modeled_counts_total
+#print axioms Cryptopals.RC4ModeCertificate.modeled_host_certificate_iff_fixed_margin
+#print axioms Cryptopals.RC4ModeCertificate.host_certificate_bool_true_iff
+#print axioms Cryptopals.RC4ModeCertificate.modeled_host_bool_eq_fixed_bool
+#print axioms Cryptopals.RC4ModeCertificate.target_calibration_slot
+#print axioms Cryptopals.RC4ModeCertificate.calibrated_recovery_of_all_target_modes
+#print axioms Cryptopals.RC4ModeCertificate.host_output_correct_of_all_target_modes
+#print axioms Cryptopals.RC4ModeCertificate.host_guard_cookie_total_failure_128

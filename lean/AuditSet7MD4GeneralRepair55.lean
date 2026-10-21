@@ -1,0 +1,13 @@
+import MD4GeneralRepair55
+
+#print axioms Cryptopals.MD4GeneralRepair55.repair_succ
+#print axioms Cryptopals.MD4GeneralRepair55.repair_preserves_changed_step
+#print axioms Cryptopals.MD4GeneralRepair55.repair_forces_targets
+#print axioms Cryptopals.MD4GeneralRepair55.repair_keeps_later_words
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_restores_next_four
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_rejoins
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_keeps_later_words
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_preserves_later_first_round
+#print axioms Cryptopals.MD4GeneralRepair55.repair_keeps_prior_word
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_keeps_changed_word
+#print axioms Cryptopals.MD4GeneralRepair55.modify_and_repair_keeps_earlier_word

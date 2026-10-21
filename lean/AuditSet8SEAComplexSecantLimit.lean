@@ -1,0 +1,4 @@
+import SEAComplexSecantLimit
+
+#print axioms Cryptopals.SEAComplexSecantLimit.normalized_secant_rational_limit
+#print axioms Cryptopals.SEAComplexSecantLimit.normalized_secant_x_first_order

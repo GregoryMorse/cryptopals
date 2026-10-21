@@ -1,0 +1,9 @@
+import SEAElkiesSourceFactorAcceptance
+
+#print axioms Cryptopals.SEAElkiesSourceFactorAcceptance.source_checked_factor_divides
+
+#print axioms Cryptopals.SEAElkiesSourceFactorAcceptance.source_monic_kernel_degree
+
+#print axioms Cryptopals.SEAElkiesSourceFactorAcceptance.accepted_source_checked_factor_identifies_cyclic_kernel
+
+#print axioms Cryptopals.SEAElkiesSourceFactorAcceptance.accepted_source_kernel_array_identifies_cyclic_kernel

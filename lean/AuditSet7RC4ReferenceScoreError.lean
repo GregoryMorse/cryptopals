@@ -1,0 +1,5 @@
+import RC4ReferenceScoreError
+
+#print axioms Cryptopals.RC4ReferenceScoreError.score_error
+#print axioms Cryptopals.RC4ReferenceScoreError.winner_of_checked_margin
+#print axioms Cryptopals.RC4ReferenceScoreError.small_margin_implies_ideal_near

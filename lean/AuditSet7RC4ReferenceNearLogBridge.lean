@@ -1,0 +1,3 @@
+import RC4ReferenceNearLogBridge
+
+#print axioms Cryptopals.RC4ReferenceNearLogBridge.log_near_implies_ratio

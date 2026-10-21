@@ -1,0 +1,7 @@
+import SEAPrimeAllKernelEtaTrace
+
+#print axioms Cryptopals.SEAPrimeCyclicKernelExhaustive.order_ell_subgroup_is_indexed
+#print axioms Cryptopals.SEAPrimeCyclicKernelExhaustive.projectiveKernelEquiv
+#print axioms Cryptopals.SEAPrimeCyclicKernelExhaustive.norm_reindex
+#print axioms Cryptopals.SEAPrimeAllKernelEtaNorm.kernelNorm_eq_indexed
+#print axioms Cryptopals.SEAPrimeAllKernelEtaTrace.all_kernel_eta_retains_curve_trace

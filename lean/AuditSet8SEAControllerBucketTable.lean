@@ -1,0 +1,8 @@
+import SEAControllerBucketTable
+
+#print axioms Cryptopals.SEAControllerBucketTable.foldl_lookup
+#print axioms Cryptopals.SEAControllerBucketTable.build_lookup
+#print axioms Cryptopals.SEAControllerBucketTable.pointBuckets_lookup
+#print axioms Cryptopals.SEAControllerBucketTable.pointBuckets_scan_eq_full
+#print axioms Cryptopals.SEAControllerBucketTable.tableBudgetedScan_eq_seaBudgetedScan
+#print axioms Cryptopals.SEAControllerBucketTable.table_budgeted_some_eq_full

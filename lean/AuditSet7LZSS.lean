@@ -1,0 +1,11 @@
+import LZSSLength
+
+#print axioms Cryptopals.CompressionOracle.encoded_token_length
+#print axioms Cryptopals.CompressionOracle.valid_backref_fields
+#print axioms Cryptopals.CompressionOracle.encoded_length
+#print axioms Cryptopals.CompressionOracle.match_saves_bytes
+#print axioms Cryptopals.CompressionOracle.otp_preserves_length
+#print axioms Cryptopals.CompressionOracle.aes_cbc_preserves_block_count
+#print axioms Cryptopals.CompressionOracle.cbc_padding_exact_length
+#print axioms Cryptopals.CompressionOracle.sweep_contains_boundary
+#print axioms Cryptopals.CompressionOracle.two_byte_gain_visible

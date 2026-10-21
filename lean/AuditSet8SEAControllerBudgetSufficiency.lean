@@ -1,0 +1,7 @@
+import SEAControllerBudgetSufficiency
+
+#print axioms Cryptopals.SEAControllerBudgetSufficiency.scanBucket_sufficient
+#print axioms Cryptopals.SEAControllerBudgetSufficiency.scanRights_sufficient
+#print axioms Cryptopals.SEAControllerBudgetSufficiency.totalWork_le_cartesian
+#print axioms Cryptopals.SEAControllerBudgetSufficiency.tableBudgetedScan_sufficient
+#print axioms Cryptopals.SEAControllerBudgetSufficiency.source_worst_case_budget_completes

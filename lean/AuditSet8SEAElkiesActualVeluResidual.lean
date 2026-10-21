@@ -1,0 +1,6 @@
+import SEAElkiesActualVeluResidual
+
+#print axioms Cryptopals.SEAElkiesActualVeluResidual.actual_source_x_ne_constant
+#print axioms Cryptopals.SEAElkiesActualVeluResidual.pair_error_from_x_residual
+#print axioms Cryptopals.SEAElkiesActualVeluResidual.actual_pair_error_from_x_residual
+#print axioms Cryptopals.SEAElkiesActualVeluResidual.actual_kernel_rational_derivative_residual

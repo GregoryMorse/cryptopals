@@ -1,0 +1,4 @@
+import SEAElkiesRawFormalEquation
+
+#print axioms Cryptopals.SEAElkiesRawFormalEquation.short_formal_w_equation
+#print axioms Cryptopals.SEAElkiesRawFormalEquation.short_formal_u_equation

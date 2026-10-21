@@ -1,0 +1,6 @@
+import SEAVeluPairLocalExpansion
+
+#print axioms Cryptopals.SEAVeluPairLocalExpansion.pair_normalized_second
+#print axioms Cryptopals.SEAVeluPairLocalExpansion.pair_normalized_third
+#print axioms Cryptopals.SEAVeluPairLocalExpansion.normalized_velu_second_power_sum
+#print axioms Cryptopals.SEAVeluPairLocalExpansion.normalized_velu_third_power_sum

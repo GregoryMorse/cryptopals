@@ -1,0 +1,4 @@
+import SEAThreeEtaCandidateKernel
+
+#print axioms Cryptopals.SEAThreeEtaCandidateKernel.eta_root_explicit_target_exact_kernel
+#print axioms Cryptopals.SEAThreeEtaCandidateKernel.eta_root_explicit_target_generated_kernel

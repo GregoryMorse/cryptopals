@@ -1,0 +1,5 @@
+import SEAVeluAcceptedKernelDescent
+
+#print axioms Cryptopals.SEAVeluKernelDescent.base_polynomial_root_stable
+#print axioms Cryptopals.SEAVeluKernelDescent.cyclic_quotient_descends
+#print axioms Cryptopals.SEAVeluAcceptedKernelDescent.accepted_source_quotient_descends

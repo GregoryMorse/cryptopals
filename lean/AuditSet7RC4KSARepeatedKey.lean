@@ -1,0 +1,14 @@
+import RC4KSARepeatedKey
+
+/-! Axiom audit for the 16-byte KSA key-repetition counterexample. -/
+
+#print axioms Cryptopals.RC4KSARepeatedKey.first_round_key
+#print axioms Cryptopals.RC4KSARepeatedKey.seventeenth_round_reuses_first
+#print axioms Cryptopals.RC4KSARepeatedKey.first_ksa_index_reveals_first_key
+#print axioms Cryptopals.RC4KSARepeatedKey.seventeenth_key_determined_by_first_ksa_index
+#print axioms Cryptopals.RC4KSARepeatedKey.each_first_key_value_occurs
+#print axioms Cryptopals.RC4KSARepeatedKey.forbidden_first_seventeenth_pair
+#print axioms Cryptopals.RC4KSARepeatedKey.forbidden_pair_count_zero
+#print axioms Cryptopals.RC4KSARepeatedKey.first_value_count_positive
+#print axioms Cryptopals.RC4KSARepeatedKey.conditional_repeat_probability_one
+#print axioms Cryptopals.RC4KSARepeatedKey.conditional_unequal_probability_zero

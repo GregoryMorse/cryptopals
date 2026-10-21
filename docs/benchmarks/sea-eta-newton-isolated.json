@@ -1,0 +1,91 @@
+{
+  "recordedAtUtc": "2026-10-16T02:36:57.842953+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAEtaNewton": 2048
+  },
+  "compilerMeasurements": {
+    "SEAEtaNewton": {
+      "module": "SEAEtaNewton",
+      "sourceSha256": "e3d91816c190386ebeedf001389dc7a0765fee66e71b78d60e33bc78c413b2b9",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.37,
+      "peakObservedWorkingSetMiB": 1773.31,
+      "peakObservedPrivateCommitMiB": 3995.98
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAEtaNewton"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAEtaNewton.lean": "e3d91816c190386ebeedf001389dc7a0765fee66e71b78d60e33bc78c413b2b9"
+  },
+  "dependencies": {
+    "Cryptopals.SEAEtaNewton.evaluated_power_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.norm_coefficient_of_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.newton_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.recover_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.recovered_product_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.assembled_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.prime_field_denominators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.assembled_prime_field_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.prefix_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.prefix_matches_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.prefix_recovers_norm_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaNewton.prefix_multiplication_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

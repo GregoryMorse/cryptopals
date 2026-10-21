@@ -1,0 +1,13 @@
+{
+  "normalization": "ASCII, CRLF converted to LF; final newline retained",
+  "verified_on": "2026-10-06",
+  "files": [
+    {
+      "challenge": 10,
+      "url": "https://cryptopals.com/static/challenge-data/10.txt",
+      "sha256": "81fbeb6c3194bac8191cfcc8dbb63b705f1d499d3d43ab7795627501dbe34925",
+      "bytes": 3904,
+      "lines": 64
+    }
+  ]
+}

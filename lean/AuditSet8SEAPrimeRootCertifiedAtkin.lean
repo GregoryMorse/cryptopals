@@ -1,0 +1,7 @@
+import SEAPrimeRootCertifiedAtkin
+
+#print axioms Cryptopals.SEAPrimeKernelRootSaturation.monic_eq_product_of_distinct_roots
+#print axioms Cryptopals.SEAPrimeKernelRootSaturation.separable_of_distinct_roots
+#print axioms Cryptopals.SEAPrimeKernelRootSaturation.kernel_norm_of_distinct_roots
+#print axioms Cryptopals.SEAPrimeKernelRootSaturation.kernel_fiber_separable_of_distinct_roots
+#print axioms Cryptopals.SEAPrimeRootCertifiedAtkin.root_certified_atkin_retains_curve_trace

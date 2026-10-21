@@ -1,0 +1,3 @@
+import SEAElkiesAcceptedStartPoint
+
+#print axioms Cryptopals.SEAElkiesAcceptedStartPoint.accepted_generator_supplies_start_point

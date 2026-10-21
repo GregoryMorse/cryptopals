@@ -1,0 +1,4 @@
+import SchoofPsi13FrobeniusConditional
+
+#print axioms Cryptopals.SchoofPsi13MatrixIdentity.scan_matrix_trace
+#print axioms Cryptopals.SchoofPsi13FrobeniusConditional.trace_from_full_torsion_scan

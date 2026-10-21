@@ -1,0 +1,8 @@
+import SEAComplexLatticeCoordinates
+
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.latticeMap
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.lattice_map_injective
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.lattice_map_surjective
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.latticeEquiv
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.integerLattice
+#print axioms Cryptopals.SEAComplexLatticeCoordinates.lattice_integer_iff

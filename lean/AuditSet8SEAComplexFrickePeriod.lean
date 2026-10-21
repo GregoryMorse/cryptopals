@@ -1,0 +1,5 @@
+import SEAComplexFrickePeriod
+
+#print axioms Cryptopals.SEAComplexFrickePeriod.frickeParameter
+#print axioms Cryptopals.SEAComplexFrickePeriod.fricke_parameter_coe
+#print axioms Cryptopals.SEAComplexFrickePeriod.exceptional_fricke_lattice_iff

@@ -1,0 +1,571 @@
+# Reliability target: at most 2^-128 total failure
+
+The target is that **each challenge returns the correct answer with failure
+probability at most `2^-128`**, counting both an incorrect answer and failure
+to find an answer within its resource budget. This target is **not yet proved
+for every challenge**. A bounded search that raises on exhaustion avoids a
+wrong answer but still counts as failure. Challenge 56 has completed a
+statistically certified full-cookie recovery and a fresh validation run; its
+total-failure theorem is conditional on the explicit, empirically supported
+`H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
+are not claimed as proved.
+
+The [direct RC4 score-moment checkpoint](RC4_SCORE_MOMENTS.md) proves
+`Pr[fresh qualification accepts AND wrong or missing margin] < 2^-128`
+without assuming historical table accuracy. A second profile bounds
+qualification rejection at `2^-130` and total failure below `2^-128`, provided
+the actual RC4 mean and second moments satisfy stated interior inequalities.
+Those inequalities remain unproved. The alternative direct `2^-129` recovery
+proof needs 510 unproved keyspace-average inequalities. Neither successful
+diagnostics nor repeated qualification establish them.
+
+For Challenge 66's official deterministic fixture, Lean now checks all
+thirty complete 50-operation no-fault oracle runs, all thirty canonical
+point lifts, branch classifications, and accepted scan steps. The finite
+monotone scan theorem connects those witnesses to all nonfinal bits, and the
+verified public point supplies the final bit. The resulting premise-free Lean
+theorem proves exact recovery of scalar `0xD3A5B79D` within the mathematical
+scan bound. Both hosts now complete an exhausted scan through deterministic
+elliptic-curve baby-step/giant-step on the known-prefix suffix, with an
+independent public-point check. `Fault66OfflineCompletion` proves this
+mathematical fallback recovers **every canonical 32-bit scalar** on the
+published base point, using 46,341 baby entries, so its exhaustion
+probability is zero without a SHA hazard law. Lean also proves that a sound
+multi-stage scan's MSB-first output lies in the exact numeric prefix interval
+used by the offline completion theorem. A separate partial-scan model retains
+all inferred bits when the point cursor exhausts and proves that the remaining
+suffix still fits the 32-bit offline limit for every sound 32-bit execution.
+The independent host verifier
+still confirms 79 source queries and 3,557 screened points for the official
+fault-only route. Literal Python/C# Tonelli-Shanks, dictionary/walk and
+search-loop refinement remain open. The configured 32-unknown-bit fallback
+does not supply the same guarantee for larger unknown suffixes.
+
+For a single run of all 66 challenges to meet the same joint target, Lean
+proves `66 * 2^-135 ≤ 2^-128`: a uniform `2^-135` per-challenge allowance
+would suffice. Allocating `2^-136` to each of the two failure modes in each
+challenge also suffices. These allocations are not evidence that the current
+solvers meet them.
+
+Challenge 22 receives one 32-bit MT output and a timestamp window. The solver
+returns **all** matching seeds, so the true in-window seed is never omitted by
+the deterministic search. If two seeds in that window yield the same output,
+no decoder using only that output can always select the right one; Lean proves
+this ambiguity. A uniform `2^-128` guarantee for unique seed identification
+is therefore unavailable from the challenge transcript without additional
+observations.
+
+The distinction matters for educational attacks. Many use random keys, IVs or
+hidden prefixes only to create a realistic transcript. That randomness changes
+the instance, but it does not make a result probabilistic when the result is
+checked against a public relation such as re-encryption, signature verification,
+hash equality or oracle acceptance.
+
+Lean also checks that allocating `2^-129` to wrong answers and `2^-129` to
+exhaustion suffices for a `2^-128` total bound. Each randomized challenge still
+needs both bounds established for its actual algorithm and input distribution.
+For Challenge 63, the executable Lean three-transcript model cannot return a
+wrong key on authentic abstract GHASH packets with a nonzero difference
+polynomial. A proved deterministic subclass uses two chosen one-block packets
+with the same AAD and length and distinct ciphertexts: the difference
+polynomial is nonzero, and every consistent candidate is the true key, so the
+factor-and-select model returns it for any authentic third packet. Python and
+C# now factor a multi-block transcript and use that deterministic chosen pair
+to select the correct root; their third packet is a consistency check. Lean
+also proves the hybrid factor-and-select model returns the key from authentic
+packets under a nonzero multi-block polynomial and a correct inverse. An
+execution-budget argument and byte-level/control-flow refinement to Lean
+remain open.
+
+## Exact integer contracts
+
+[reliability.py](../Python/reliability.py),
+[Reliability.cs](../CSharp/Shared/Reliability.cs) and
+[Reliability.lean](../lean/Reliability.lean) use integer inequalities rather
+than rounded floating-point probabilities.
+
+For independent trials with failure probability `f/t`, the retry budget is the
+smallest positive `n` satisfying
+
+```text
+f^n * 2^128 <= t^n.
+```
+
+Lean proves both sides of each minimality boundary used by Challenge 55:
+
+| Model | First acceptable attempts | Previous attempt |
+|---|---:|---:|
+| Wang reevaluation, success `21/1024` | 4,282 | 4,281 fails |
+| Assumed corrected-source success `1/4` | 309 | 308 fails |
+
+These are conditional IID calculations about the papers, not the operational
+completion argument. The runtime independently hashes both messages before
+returning a collision. Both hosts now follow any capped random search with the
+same Wang/Naito modifier on an all-zero input block. The Lean executable model
+proves that this input reaches a verified collision at inner-search index 1.
+Consequently, the modeled complete search has **zero exhaustion probability**
+for every finite sequence of earlier random inputs. The hosts do not embed a
+collision pair; they compute and verify this fallback with the regular code.
+
+For Challenge 55, the Lean source-to-collision theorem now proves that every
+candidate selected by the modeled corrected source is a distinct collision;
+the final verifier cannot reject it. The executable Lean source program makes this
+claim about the *same checked c5/b5/a6/d6/c6 pipeline* on every modeled
+input, certifies the concrete index-7 host fixture, and certifies zero-block
+index-1 completion. `MD4WangTotalSearch55.lean` proves the complete modeled
+loop always returns a collision. The source-to-host
+refinement proof for arbitrary inputs remains open, although the
+read-only three-way parity harness matches 644 structured and seeded
+inputs byte-for-byte across Lean, Python, and C#.
+`scripts/profile_md4_sampler.py` probes the exhaustion event:
+with seed `0x55a55a`, all 100,000 reproducible candidate blocks passed the
+implemented path and manual digest checks, and no fallback search went beyond
+index 40. The four prepared-block b9/a10 sign outcomes `00/01/10/11` appeared
+`25,373/24,927/25,046/24,654` times. Every post-c6 prepared block also
+passed the 124 path conditions preceding those sign tests. These are empirical
+observations, not a distributional or worst-case proof. The fresh-block
+sampler's exact success distribution remains unknown. Its earlier 309-attempt
+`2^-128` claim is unproved and unnecessary for completion because the
+deterministic fallback runs after those attempts.
+
+## Prime generation
+
+Random RSA generation uses 80 independently sampled Miller–Rabin witnesses.
+For an odd composite, the standard worst-case false-prime bound is `4^-80 =
+2^-160` per candidate. One capped RSA operation performs fewer than `2^26`
+witness batches across both prime searches, all 256 key-pair attempts and the
+final parameter checks. Its union bound is therefore at most `2^-134`, below
+the baseline. Lean proves that whole-operation inequality with exact integers.
+
+Candidate generation and rejection sampling are separately bounded. Failure to
+find a prime raises an exception. The repository's challenge runners use fixed,
+independently generated RSA fixtures, so routine verification does not depend
+on fresh prime-search luck.
+
+For Challenge 59's published curve orders, Lean independently proves the
+128-bit field modulus and every selected order component prime using recursive
+Lucas certificates. This removes primality uncertainty from those fixed
+mathematical premises. The general Python and C# order-certificate search still
+uses Miller–Rabin for arbitrary input factors.
+
+## Rejection sampling and PKCS#1 padding
+
+Uniform integer sampling permits at most 256 rejected draws. A correct OS
+entropy source has rejection probability below one half per draw, making an
+all-rejected run at most `2^-256`. The production and fixture entropy APIs use
+the same visible bounded sampler in both Python and C#; exhaustion raises rather
+than falling back to a biased value.
+
+PKCS#1 v1.5 encryption padding needs nonzero random bytes. Each byte slot uses
+17 draws before failing. For at most 255 requested slots, the union bound is
+
+```text
+255 / 256^17 < 2^-128.
+```
+
+Lean proves this exact inequality. Padding code never substitutes zero or
+returns a short block when the draw budget is exhausted.
+
+## Statistical attacks
+
+Challenge 11's oracle chooses a new mode for each call, as specified by the
+[official challenge](https://cryptopals.com/sets/2/challenges/11). Repeated
+queries therefore cannot amplify a decision about one call. A single probe
+contains 64 `A` bytes followed by 64 `B` bytes. For every allowed 5–10-byte
+prefix, ciphertext block 4 encrypts a mixture of `A` and `B`, while blocks
+5–7 contain only `B`. ECB makes blocks 5–7 equal and block 4 different. In
+CBC, if blocks 5 and 6 are equal, AES injectivity forces the preceding block
+4 to equal them. Lean proves both implications, the exact prefix alignment,
+and AES injectivity from its round model. The classifier's wrong-answer
+probability is therefore **zero in the modeled oracle**, for every key, IV,
+prefix content and suffix. This avoids a block-cipher pseudorandomness
+assumption for this challenge; compiler/runtime refinement remains outside
+the Lean proof scope.
+
+The noisy timing attacks return a tag only after the service accepts the whole
+tag. Noise may cause the bounded estimator to fail, but final verification
+prevents an incorrect tag from being returned.
+
+For Challenge 56, the current full-cookie route is the exact score-moment
+selector in Python and C#. Lean proves that calibration rejection, wrong
+recovery, or no certificate has probability at most `3·2^-130 < 2^-128`
+under the explicitly assumed `H_RC4` uniform-key output-law interior. A
+separate predeclared `2^39`-key test has a `2^-130` false-certification bound
+and is queued after the fresh attack. Its possible rejection is not inside
+the unconditional pass-and-failure theorem. The older estimators below are
+documented comparisons; [RC4_REMEDIATION.md](RC4_REMEDIATION.md) states the
+adopted event and its empirical boundary.
+
+Challenge 56 exposes a real RC4 sampler and a conditional Hoeffding calculator.
+The [RC4 bias paper](https://www.isg.rhul.ac.uk/tls/RC4biases.pdf) reports
+several biased values at both `z16` and `z32`, so the old assumption that every
+competitor has probability at most `1/256` is unsupported. The old
+**102,050,272,694 samples per alignment** omitted the independent calibration
+histograms and relied on floating-point logarithms; it is not a whole-cookie
+budget. For an *assumed* exact gap of `7/160000`, the corrected conditional
+**mode-only candidate** budget is 147,330,612,245 samples per alignment. It counts 30 cookie and
+two calibration histograms, each with 255 competitors, then uses the exact
+integer inequality `n·7² ≥ 2(128+13)·160000²` because
+`32·255 = 8160 ≤ 2¹³`. Lean checks the budget and that one fewer sample fails
+this inequality. The larger figure deliberately uses the conservative
+`e^-x ≤ 2^-x` step and exact rational arithmetic in place of a rounded
+natural logarithm. It bounds the chance of choosing a wrong mode without
+requiring the empirical certificate to pass. For the solver that returns a
+recovery only after certification, the new conservative **total-failure**
+planning budget is **626,938,866,939 samples per alignment** under the same
+assumed gap. The exact formula uses `M = histograms × 256 × 255`,
+`e = 128 + 1 + ceil(log₂ M)`, and
+`n = ceil((8e·denominator² + 4·numerator·denominator)/numerator²)`.
+With `margin = floor(n·numerator/(2·denominator))`, the two 129-bit tails
+fit into one `2^-128` allowance. When a gap is supplied, Python and C# require
+this planned margin in addition to the empirical confidence test. Lean proves
+the exact ceiling formula and both integer and real margin inequalities for
+every positive rational gap, then checks the 30-byte instance. Neither the
+paper nor this project establishes that RC4 has
+the assumed gap, so this is still not an unconditional completion guarantee.
+Both implementations recover a 17-byte test secret and the full 30-byte
+cookie with a fixed-key,
+point-mass fixture whose probability gap is exactly one. This verifies the
+alignment and certification path, without establishing a gap for random keys.
+Both implementations retain the exact budget even when it exceeds a signed
+64-bit integer; a run's sample-count parameter remains bounded by the runtime.
+
+The alternate all-bin likelihood estimator is now implemented in Python and
+C# as an explicitly **uncertified candidate** route. It scores all 256
+XOR-shifted histogram bins, as in the primary paper, with one calibration
+pseudocount per bin. Lean proves the ideal score-shift identities, winner
+selection under strict separation, and the indistinguishability caused by an
+XOR-shift-invariant keystream distribution. Both hosts also contain a manual
+exact integer-product reference, and Lean proves its score identities and
+ideal real-log equivalence. `RC4Affinity.lean` now proves the idealized
+independent-sample wrong-likelihood probability is at most the XOR-shift
+affinity raised to the sample count, with zero-probability bins and ties
+included; it proves strict affinity separation exactly when a byte
+probability differs under that shift. It sums all 7,650 byte/rival masses
+and proves that `7650 × a^n ≤ 2^-128` suffices when every actual affinity is
+at most `a`. `RC4AffinityJoint.lean` proves a wrong ideal maximum-likelihood
+cookie is contained in that union and preserves the bound for joint
+experiments whose byte positions may be correlated. Calibration uncertainty, host
+floating-point effects, and an actual RC4 separation bound are not yet
+included in a total-failure theorem; see [RC4_BIAS_AUDIT.md](RC4_BIAS_AUDIT.md).
+
+The supplemental exact integer cross-correlation route avoids floating-point
+ranking. `RC4BinConcentration.lean` proves a two-sided `2 exp(-2nε²)` bin
+tail; `RC4CorrelationMeasure.lean` combines all 8,192 bins without assuming
+independence between cookie positions. `RC4SampledRecovery.lean` connects
+the 17-run histogram arrays and exact uniform-key RC4 byte law to a
+conditional whole-cookie `2^-128` wrong-output theorem. Its premises are
+independent uniform 16-byte key draws within each run, a quantitative gap
+for the actual z16/z32 distributions, and the numerical sample-budget
+inequality. The latter two and finite-run exhaustion remain open, so the
+host route does not yet meet the total-failure contract.
+
+For a *supplied exact* minimum correlation gap `a/d`, Lean proves the
+conservative count `floor(4544 d²/a²) + 1` per run suffices for the
+`2^-128` wrong-output allowance; both hosts calculate the same value with
+integer arithmetic. No such actual RC4 gap has been established, and this
+bound does not account for running out of time, memory, or sample-counter
+range during all 17 runs.
+
+An exact observed-margin check now offers a gap-free **false-certificate**
+bound for the correlation route. For radius `a/d`, the hosts require
+`n a² ≥ 71 d²` and every winner's integer score to exceed every rival by
+strictly more than `4 a n²/d`. Lean proves the normalized-score bridge and
+that a certified wrong 30-byte output has probability at most `2^-128`
+under the 8,192-bin fresh-sample model. The quantitative actual-key gap is
+still needed to bound **no certificate by the query cap**, so this is not yet
+a total-failure guarantee without a proved actual-key gap. The exact 17-run
+instantiation and integer-score correspondence are described next; remaining
+Python/C# loop-refinement details still need audit.
+
+The 17-run instantiation and exact integer-score bridge are now proved in
+`RC4HostCertificate.lean`. If the actual minimum RC4 correlation gap is at
+least `a/d`, the radius `a/(16d)` and
+`floor(18176 d²/a²)+1` samples per run make **wrong output or no certificate**
+jointly at most `2^-128`. This uses one bad-bin event for both failure modes.
+Python and C# implement the same integer budget; C# rejects a run whose
+oracle query counter would overflow. The actual z16/z32 uniform-key gap is
+still unproved. A separate fixed-reference full-cookie run completed all
+16,271,766,400 planned queries and recovered the fixture; this does not
+establish the actual-law gap or the published table's sampling provenance.
+
+The authors' published `2^45`-key count table provides a separate empirical
+check, reproducible with `scripts/inspect_rc4_reference.py`. Its 512 selected
+z16/z32 counts show a mode margin at least `2608348203/2^45` after a
+conservative 512-bin, `2^-130` confidence radius, **if** the published keys
+were independent and uniform. Applying the existing 129-bit conditional mode
+budget to that value would cost 3,711,921,215,311 sampling calls plus one
+length-probe call. Lean checks
+the observed count totals/margins, composes their concrete accuracy-to-gap
+implications, and proves a `2^-130` 512-bin union bound for a predeclared
+fresh sample of independent uniform 128-bit keys. Both output bytes may
+come from each key. The event that such a sample matches the published
+table while the claimed population separation is false has that same
+bound. The external table's provenance as an actual predeclared random
+sample remains a trust premise. This empirical evidence does not substitute for a proved actual-key
+gap in the total-failure theorem.
+
+The all-bin Challenge 56 route now has a sharper conditional ledger entry.
+`RC4ReferenceSelectiveCalibration.lean` bounds false acceptance of a
+fresh observed count cap without assuming historical-table accuracy;
+`RC4ReferenceSelectiveJoint.lean` allocates `2^-130 + 2^-129` to an
+accepted wrong cookie or missing margin certificate. The computable
+integer count/mode/XOR guard and first-maximum selection are reflected
+in `RC4ReferenceObservableGuard.lean` and in Python/C# checks.
+`RC4ReferencePopulationInterior.lean` names exact true-law bounds on
+all bins, mode gaps, and XOR distances; **if** the uniform-key RC4 law
+satisfies them, fresh guard rejection is at most `2^-130`.
+`RC4ReferenceTotalInterior.lean` combines the disjoint events into a
+total `2^-128` bound for the modeled 30-byte attack. The exact RC4-law
+interior premise has not been proved, and the live host experiment uses
+the published fixed table rather than this fresh-calibration model.
+
+`RC4ModeHost.lean` now closes the *modeled* 17-run route under that explicit
+population-gap premise. It maps the 30 ciphertext and two calibration
+histograms to the shared fresh-key runs, proves finite histogram counts equal
+the range counts in the concentration theorem, derives every slot's exact
+uniform-key byte law, and shows that its `Option` output is the correct
+30-byte cookie except with probability at most `2^-128`, counting both an
+incorrect output and no certificate. This does not establish the actual
+RC4 gap or prove that Python/C# certificate control flow refines that model.
+
+`RC4ModeCertificate.lean` narrows that source-to-model boundary: its
+first-maximum/runner-up scan, 150-exponent squared-margin test, planned
+margin, and XOR with the *measured* calibration modes match the host
+algorithm mathematically. At the chosen sample count its Boolean
+acceptance guard is proved equivalent to the fixed-margin guard, and its
+calibrated cookie output inherits the conditional `2^-128` total bound.
+Python/.NET execution semantics and the operating-system entropy law are
+still external to Lean.
+
+The mode-based solver calibrates both keystream positions using independent fresh
+keys, collects ciphertext histograms from the oracle, and can certify the
+empirical top mode of every histogram without assuming a gap. For a fixed
+sample count `n`, it compares the winner with all 255 competitors and requires
+`margin² ≥ 2n(129 + ceil(log₂ M))`, where `M` counts all 256×255 ordered pairs
+across all cookie and calibration histograms. Hoeffding gives each false
+ordering probability at most `exp(-margin²/(2n)) ≤ 2^-(129+ceil(log₂ M))`;
+the union bound makes an incorrect *certified* recovery at most `2^-129`.
+Lean now proves the byte-indicator expectation identity, the exact integer
+histogram difference, Mathlib's Hoeffding bound for independent fresh-byte
+samples, coverage of each wrong certified winner by an ordered comparison,
+and the 2,088,960-event union. It proves that the same integer margin
+inequality used by the executables implies certified-error probability at
+most `2^-129` under that sample model, without a strict bias-gap premise.
+Separately, Lean proves a conditional margin-shortfall bound for all
+`32 × 255 = 8,160` true-mode/rival comparisons when each true mode has a
+specified positive probability gap. This supplies the statistical ingredient
+for bounding the chance of returning no answer. A combined Lean theorem
+allocates `2^-129` to each tail and proves total failure at most `2^-128`,
+conditional on a strict gap, independent samples, and the stated connection
+between the concrete certificate and true histogram margins. The Lean proof
+derives that connection for a maximal winner and a fixed-margin certificate;
+the exact budget formula is then substituted into this theorem. A further
+Lean module implements the finite byte scan, proves that its winner is
+maximal, and shows its executable Boolean certificate has the same meaning.
+Lean also proves that the finite 256-bin increment loop equals the exact
+sample count, that both calibration modes cancel from all 30 cookie bytes,
+and that a wrong recovered byte implies a wrong measured mode. Its
+conditional `2^-128` theorem therefore bounds the actual cookie value in
+the Lean counting-loop model. Python/C# source refinement and the sampler
+distribution remain open. The actual RC4 gap also
+remains unproved.
+The Lean RC4 KSA/PRGA model maintains a permutation by construction; its
+32-byte 128-bit-key stream passes the [RFC 6229](https://www.rfc-editor.org/info/rfc6229/)
+vector as an executable check. Lean proves stream/position correspondence,
+exact XOR translation of ciphertext probabilities, and that deterministic
+RC4 output preserves independence when source keys are independent. The
+RFC-vector check is executable evidence, not a kernel proof of that concrete
+output. The actual OS key generator and Python/C# estimator have not been
+refined to the Lean model, so this is not yet an end-to-end theorem about
+those runs.
+Both executables expose an uncertified guess only as `candidate`; `recovered`
+is populated only when every histogram passes the fixed-sample certificate.
+Without a proved RC4 gap, it does not bound the chance that the margin test
+fails and no answer is returned. The default solver has zero samples and
+reports no recovered plaintext. No full empirical certificate has yet been
+collected.
+The paper's recovery analysis uses fuller byte-distribution information;
+the current mode-only estimator is not that maximum-likelihood attack. The
+paper also reports several early-byte biases empirically without an analytic
+lower bound for the strict mode gap required to prove eventual certification.
+
+## Deterministic and verified searches
+
+The following patterns have zero modeled wrong-answer probability:
+
+- exhaustive finite key/seed searches retain all matching candidates or demand
+  uniqueness before selecting one;
+- padding, parity and replay-oracle recoveries re-encrypt or strictly unpad the
+  final representative;
+- DSA nonce recovery reproduces the public key and signature relation;
+- timing attacks require final tag acceptance;
+- toy-hash, CBC-MAC and MD4 constructions recompute both sides of the claimed
+  equality;
+- subgroup and invalid-curve attacks verify each tested residue through the
+  original MAC oracle; the final completed-scalar checks differ by challenge;
+- Pollard-kangaroo fixtures are accepted only when they satisfy both the
+  interval congruence and the original group equation. Challenge 58's
+  multiplicative and Challenge 60's elliptic wrappers complete an escaped
+  bounded walk by deterministic baby-step/giant-step search. Lean proves an
+  executable first-match table and giant scan sound and complete in
+  multiplicative and additive groups, including early repeats and walk
+  updates. For Challenge 58 it also certifies the generator's exact 128-bit
+  prime order, both literal vectors' unique bounded logs, and complete
+  post-confinement quotient recovery given the correct residue. The seven
+  host-selected confinement elements have certified exact prime orders;
+  a finite tag scan is proved to return each correct residue if tested subgroup
+  points have distinct tags. At most 174,191 wrong comparisons give a
+  conditional `2^-128` union budget for uniform 256-bit tags. The seven
+  actual scans and CRT now compose with the checked kangaroo or
+  deterministic fallback to recover every in-range scalar in Lean; a wrong
+  result or exhaustion entails a bad tag. The hosts cap the wild walk at
+  5,835,552 steps for the `2^40` and quotient runs, then allocate no more than
+  1,048,577 baby entries for fallback. The actual HMAC distribution,
+  source-level refinement, and byte-level memory-allocation guarantees remain
+  open;
+- Challenge 57's twelve host-selected subgroup elements have kernel-checked
+  exact prime orders, and its finite MAC scans plus CRT recover every scalar in
+  the official range when tested subgroup powers have distinct tags. There is
+  no scan-exhaustion event under that premise. The scans compare at most
+  268,057 wrong tags; `268057 / 2^256 < 2^-128` under an independent uniform
+  256-bit-tag model. This is a conditional ideal-tag bound. Actual HMAC-SHA256
+  pseudorandomness, source-to-Lean representation, and runtime behavior remain
+  trust boundaries;
+- the x-only Challenge 60 attack uses a twist MAC transcript to select one
+  scalar from the two base-coordinate sign candidates; if its bounded elliptic
+  kangaroo escapes, a deterministic baby-step/giant-step search covers the
+  interval. Both hosts now cap the optimized wild walk at 1,458,888 steps;
+  Lean checks this exact budget. The cap routes a long walk into complete BSGS
+  rather than affecting the success claim. Lean proves the square-root search
+  width covers every exponent,
+  the published base and twist orders unconditionally, and the full x-only
+  twist scalar loop against the actual elliptic group. Explicit bounded-memory
+  certificates give a valid exact-order probe for each prime factor at input
+  `u = 6` and an exact attack-modulus-order probe at input `u = 1000`.
+  Both hosts now enumerate at most `p` coordinate residues and explicitly
+  report exhaustion; the Lean finite-scan theorem proves that an accepted
+  seed at offset four or zero prevents exhaustion in the corresponding
+  published search. The literal acceptance Boolean still needs refinement
+  to those certified probe predicates.
+  Every corresponding host-shaped ladder acceptance
+  check is proved. The half-order tag scan recovers the unsigned residue under
+  a point-separating tag premise, and 1,418,036 wrong comparisons fit a
+  conditional `2^-128` union budget for uniform 256-bit tags. A Lean signed-CRT
+  theorem covers the victim scalar modulo the attack modulus for every secret
+  and proves the corresponding seven-bit, bit-indexed CRT candidate in the
+  128-mask search is correct. The composed bounded-log theorem returns the
+  exact quotient and reconstructs every in-range scalar from that candidate.
+  A two-lift theorem proves that either square-root choice of the x-only
+  public key leads to a tested branch with the correct bounded log.
+  Python and C# now handle the all-zero unsigned-residue singleton that occurs
+  when a valid scalar is a multiple of the attack modulus. The actual HMAC
+  distribution, Python/C# source refinement, host CRT and dictionary control flow,
+  and memory exhaustion remain open;
+- lattice recovery reproduces the public key and every selected signature.
+  The Challenge 62 fixed fixture has a deterministic 15,417-operation Lean
+  row replay and a proved first-match extractor: every canonical candidate
+  accepted by the published prime-order public-key check is the true key.
+  The host LLL branch schedule is compared with the receipt by Python/C#
+  execution; its literal source refinement and arbitrary-input success are
+  separate open obligations;
+- GCM root candidates are checked against an independent transcript, while the
+  recovered `H` and every claimed forgery are checked by the manual GCM
+  authenticator. The generic polynomial factorizer now has deterministic
+  square-free, distinct-degree and equal-degree phases; its final trace-basis
+  split is finite and complete under the stated field/CRT mathematics. Lean
+  proves the executable field trace and the modular polynomial trace
+  separate any two distinct roots with one of the exact 128 basis seeds,
+  and that one gcd has strictly intermediate degree, exactly matching the
+  splitters' finite-search success condition. The source-shaped word
+  factorization model is proved, and the hosts check reconstruction, monic
+  irreducible factors and positive multiplicities. Lean proves any such
+  certified factor list retains the true key as a two-word linear factor.
+  Literal host validator/byte representation refinement and finite resource
+  accounting remain open;
+- the truncated-GCM solver selects `r+1` tweak directions with independent
+  public rank effects when `r` tag bits remain, then enumerates their
+  Gray-code combinations. Every nonzero combination advances key-equation
+  rank, and rank-nullity guarantees an accepted combination in that one
+  window within 131,071 queries. Lean proves the abstract rank criterion,
+  the independent-window progress theorem and a conditional bound of
+  `127 × 131,071 + 1 = 16,646,018` total queries, including the final
+  zero-versus-nonzero probe. Python and C# reached rank 127 in 74 rounds
+  and 49,108 queries on the published instance and verify `H = AES_K(0)`.
+  C# retains a 64-bit query counter. Both retry an unsuccessful adaptive
+  choice with 16 forced bits. Lean now proves a 17-effect window exists for
+  every independent candidate basis of dimension at least two in the
+  source-word GCM model, and separately proves the final one-dimensional
+  probe within the first 128 editable columns. Both hosts now restrict that
+  probe to those columns; Python checks its query count against the victim.
+  The packed-row model covers all 32 visible tag bits, but literal
+  Python/C# row assembly and control-flow refinement are still needed to
+  turn the conditional cap into a host-level no-exhaustion theorem;
+- the affine length-extension attempt verifies its exact solution and either
+  obtains oracle acceptance or takes the challenge's verified fallback;
+- the fault attack uses only conclusive negative responses for bit decisions
+  and checks the final scalar against the public point;
+- challenge fixtures use deterministic entropy so Python, C# and Lean examples
+  are reproducible.
+
+Some deterministic weak-hash constructions search for an intersection between
+two compression-function images. Finite state size alone does not guarantee
+that two different images intersect. Those searches have explicit finite caps
+and fail loudly if no bridge exists. The checked fixtures verify the resulting
+bridge and final digest.
+
+## What the proof does and does not assume
+
+The Lean model proves retry arithmetic, monotonicity of repeated-failure bounds,
+the Miller–Rabin candidate union inequality, the nonzero-byte union inequality,
+the two-mode and 66-challenge allocation inequalities, and the rule that a
+sound verifier cannot accept a wrong result. It does not
+axiomatize an operating system RNG as IID or prove a machine implementation of
+AES, SHA, zlib, networking or the Python/.NET runtime. Distribution claims are
+stated as hypotheses; deterministic postcondition checks are enforced in the
+executable code.
+
+The remaining proof obligations are tracked in
+[FORMALIZATION_STATUS.md](FORMALIZATION_STATUS.md).
+
+## Lean resource budget
+
+The proof audit checks all cached libraries for freshness in one Lake call,
+then builds stale libraries one at a time. An unrestricted
+clean `lake build` scheduled many unrelated targets concurrently and measured
+about 7.0 GiB aggregate working set on the reference Windows machine; the
+serialized audit prevents that avoidable overlap.
+The latest sequential `python scripts/check_proofs.py` run passed all 450
+registered build targets and checked 4,461 public theorems across 228 audit
+sets, with dependencies only on Lean's standard foundational axioms.
+The project now passes Lean's `-M 2048` compiler limit, including direct
+recompilation of all four concrete curve-check modules and the eight axiom
+audits. This limit governs Lean's own allocation accounting, not aggregate
+Windows process memory.
+The Set 8 axiom-audit process was observed with about 3,166 MiB of private
+allocation and 1,153 MiB resident working set at one instant. Private
+allocation is not a measurement of resident RAM, and this observation is not
+a peak measurement; the audit cannot currently be claimed to fit a strict
+2 GiB private-allocation cap.
+With the concentration module, one Set 7 audit snapshot showed 3,984 MiB
+private allocation and 1,626 MiB resident working set. The larger private
+allocation is an additional reason to keep these audits sequential.
+
+The pre-Mathlib Set 8 targets peaked below 424 MiB working set. Sequential
+sampling of the new Mathlib, Pratt, and curve-construction targets measured at
+most 1,811 MiB aggregate working set. Direct kernel-checked Mathlib scalar
+relations for four 128-bit curve points peak at 2,138–2,167 MiB in isolated
+modules; one base-period check alone measured 2,135 MiB. These are measured
+Windows private-allocation exceptions to the suggested budget even though
+the modules pass `lean -M 2048`. They discharge the actual elliptic
+group-law premises without an unproved Jacobian refinement. The MT19937
+reference proof
+was refactored from a repeatedly rebuilt 624-word list to the mathematically
+equivalent indexed seed recurrence, reducing its measured peak from about
+4.40 GiB to 1.83 GiB.  Two earlier closed-fixture kernel reductions remain
+documented exceptions to the suggested 2 GB target: Challenge 1.3 peaks at
+about 2.30 GiB while exhaustively scoring all 256 byte keys, and Challenge 1.8
+peaks at about 2.19 GiB while decoding and checking every block collision in
+the published ciphertext.  They deliberately use kernel-checked decisions
+rather than `native_decide`, whose generated-code trust axiom is rejected by
+the repository's theorem audit.

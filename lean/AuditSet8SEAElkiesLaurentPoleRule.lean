@@ -1,0 +1,6 @@
+import SEAElkiesLaurentPoleRule
+
+#print axioms Cryptopals.SEAElkiesLaurentPoleRule.single_one_pow
+#print axioms Cryptopals.SEAElkiesLaurentPoleRule.log_derivative_coe_power_series
+#print axioms Cryptopals.SEAElkiesLaurentPoleRule.pole_cleared_laurent_first
+#print axioms Cryptopals.SEAElkiesLaurentPoleRule.pole_cleared_laurent_second

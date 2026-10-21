@@ -1,0 +1,6 @@
+import SEAElkiesReachedRootNormalization
+
+#print axioms Cryptopals.SEAElkiesReachedRootNormalization.signedSplit_children_normalized
+#print axioms Cryptopals.SEAElkiesReachedRootNormalization.normalizeComponent_compatibleOver_iff
+#print axioms Cryptopals.SEAElkiesReachedRootNormalization.normalizeSplit
+#print axioms Cryptopals.SEAElkiesReachedRootNormalization.normalizedSplit_children_roots

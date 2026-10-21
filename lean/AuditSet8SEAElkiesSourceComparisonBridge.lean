@@ -1,0 +1,3 @@
+import SEAElkiesSourceComparisonBridge
+
+#print axioms Cryptopals.SEAElkiesSourceComparisonVisits.attempt_comparison_return

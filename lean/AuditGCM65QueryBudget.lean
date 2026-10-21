@@ -1,0 +1,3 @@
+import GCM65QueryBudget
+
+#print axioms Cryptopals.GCM65QueryBudget.same_victim_fallback_query_cap

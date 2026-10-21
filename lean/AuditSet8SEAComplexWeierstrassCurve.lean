@@ -1,0 +1,12 @@
+import SEAComplexWeierstrassCurve
+
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurve
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurve_discriminant
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurve_affine_equation
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurve_isElliptic_of_discriminant_ne_zero
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurvePoint
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurvePoint_zero
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurvePoint_ne_zero
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurvePoint_eq_zero_iff
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientP_neg
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientPDerivative_neg

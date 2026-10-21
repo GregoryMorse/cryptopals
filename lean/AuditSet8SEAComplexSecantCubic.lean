@@ -1,0 +1,3 @@
+import SEAComplexSecantCubic
+
+#print axioms Cryptopals.SEAComplexSecantCubic.normalized_secant_x_derivative_sq

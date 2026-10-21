@@ -1,0 +1,7 @@
+import RC4ScoreMomentTotalTail
+
+#print axioms Cryptopals.RC4ScoreMomentTotalTail.upper_mean_tail
+#print axioms Cryptopals.RC4ScoreMomentTotalTail.squared_upper_tail
+#print axioms Cryptopals.RC4ScoreMomentTotalTail.rejection_le_tails
+#print axioms Cryptopals.RC4ScoreMomentTotalTail.row_rejection_100
+#print axioms Cryptopals.RC4ScoreMomentTotalTail.row_false_guard_100

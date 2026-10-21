@@ -1,0 +1,4 @@
+import SEAComplexWeierstrassNegation
+
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurve_negY
+#print axioms Cryptopals.SEAComplexWeierstrassCurve.quotientCurvePoint_neg

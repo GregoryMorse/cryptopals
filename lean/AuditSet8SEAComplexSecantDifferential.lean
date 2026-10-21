@@ -1,0 +1,4 @@
+import SEAComplexSecantDifferential
+
+#print axioms Cryptopals.SEAComplexSecantDifferential.normalized_secant_slope_derivative
+#print axioms Cryptopals.SEAComplexSecantDifferential.normalized_secant_x_derivative

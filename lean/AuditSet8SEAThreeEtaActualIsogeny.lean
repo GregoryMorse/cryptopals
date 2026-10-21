@@ -1,0 +1,4 @@
+import SEAThreeEtaActualIsogeny
+
+#print axioms Cryptopals.SEAThreeEtaActualIsogeny.eta_root_tate_change_with_cube
+#print axioms Cryptopals.SEAThreeEtaActualIsogeny.eta_root_has_actual_three_isogeny

@@ -1,0 +1,13 @@
+import MD4WangFirstDifference55
+
+#print axioms Cryptopals.MD4WangFirstDifference55.high_bit_add_eq_xor
+#print axioms Cryptopals.MD4WangFirstDifference55.rotate_high_bit_toggle
+#print axioms Cryptopals.MD4WangFirstDifference55.bit_six_clear_turns_toggle_into_add
+#print axioms Cryptopals.MD4WangFirstDifference55.wang_word_one_difference
+#print axioms Cryptopals.MD4WangFirstDifference55.wang_word_zero_unchanged
+#print axioms Cryptopals.MD4WangFirstDifference55.equal_after_first_step
+#print axioms Cryptopals.MD4WangFirstDifference55.second_step_toggles_bit_six
+#print axioms Cryptopals.MD4WangFirstDifference55.second_step_word_difference
+#print axioms Cryptopals.MD4WangFirstDifference55.second_step_positive_difference
+#print axioms Cryptopals.MD4WangFirstDifference55.full_path_sets_d1_bit_six_zero
+#print axioms Cryptopals.MD4WangFirstDifference55.full_path_first_positive_difference

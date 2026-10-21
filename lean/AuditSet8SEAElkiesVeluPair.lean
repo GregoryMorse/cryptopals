@@ -1,0 +1,37 @@
+import SEAElkiesVeluPair
+
+#print axioms Cryptopals.SEAElkiesVeluPair.cyclic_pair_indexed_sum
+#print axioms Cryptopals.SEAElkiesVeluPair.cyclic_subgroup_pair_sum
+#print axioms Cryptopals.SEAElkiesVeluPair.normalized_cyclic_pair_sum
+#print axioms Cryptopals.SEAElkiesVeluPair.velu_x_as_kernel_pairs
+#print axioms Cryptopals.SEAElkiesVeluPair.paired_short_weierstrass_rational
+#print axioms Cryptopals.SEAElkiesVeluPair.short_translation_x_slope
+#print axioms Cryptopals.SEAElkiesVeluPair.short_generic_equation
+#print axioms Cryptopals.SEAElkiesVeluPair.short_basepoint_equation
+#print axioms Cryptopals.SEAElkiesVeluPair.short_translation_pair_rational
+#print axioms Cryptopals.SEAElkiesVeluPair.short_translation_pair_rational_point
+#print axioms Cryptopals.SEAElkiesVeluPair.short_velu_x_rational_kernel_sum
+#print axioms Cryptopals.SEAElkiesVeluPair.paired_rational_log_derivative_algebra
+#print axioms Cryptopals.SEAElkiesVeluPair.rational_kernel_sum_log_form
+#print axioms Cryptopals.SEAElkiesVeluPair.short_velu_x_log_form
+#print axioms Cryptopals.SEAElkiesVeluPair.second_log_derivative_quotient
+#print axioms Cryptopals.SEAElkiesVeluPair.paired_rational_eq_second_log_derivative
+#print axioms Cryptopals.SEAElkiesVeluPair.short_velu_x_second_derivative_form
+
+#print axioms Cryptopals.SEAElkiesVeluPair.shortInvariantDerivation_X
+
+#print axioms Cryptopals.SEAElkiesVeluPair.shortInvariantDerivation_X_sq
+
+#print axioms Cryptopals.SEAElkiesVeluPair.short_genericY_double_ne_zero
+
+#print axioms Cryptopals.SEAElkiesVeluPair.shortInvariantDerivation_Y
+
+#print axioms Cryptopals.SEAElkiesVeluPair.shortInvariantDerivation_second_X
+
+#print axioms Cryptopals.SEAElkiesVeluPair.short_velu_x_canonical_second_derivative_form
+
+#print axioms Cryptopals.SEAElkiesVeluPair.finite_kernel_log_derivative
+
+#print axioms Cryptopals.SEAElkiesVeluPair.cyclic_kernel_log_derivative
+
+#print axioms Cryptopals.SEAElkiesVeluPair.short_velu_x_kernel_polynomial_form

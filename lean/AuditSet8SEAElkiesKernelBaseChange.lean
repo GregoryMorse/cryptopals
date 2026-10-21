@@ -1,0 +1,5 @@
+import SEAElkiesKernelBaseChange
+
+#print axioms Cryptopals.SEAElkiesKernelBaseChange.evaluate_quotientMul
+#print axioms Cryptopals.SEAElkiesKernelBaseChange.quotient_kernel_at_evaluate
+#print axioms Cryptopals.SEAElkiesKernelBaseChange.quotient_kernel_zero_implies_low_first_root

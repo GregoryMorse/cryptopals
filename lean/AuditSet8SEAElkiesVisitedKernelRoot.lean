@@ -1,0 +1,5 @@
+import SEAElkiesVisitedKernelRoot
+
+#print axioms Cryptopals.SEAElkiesVisitedKernelRoot.visited_scalar_kernel_root
+#print axioms Cryptopals.SEAElkiesVisitedKernelRoot.visited_scalar_nonzero_z
+#print axioms Cryptopals.SEAElkiesVisitedKernelRoot.visited_scalar_kernel_root_of_nonzero

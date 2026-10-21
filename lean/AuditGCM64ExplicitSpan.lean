@@ -1,0 +1,8 @@
+import GCM64ExplicitSpan
+
+#print axioms Cryptopals.GCM64ExplicitSpan.step_mem_iff
+#print axioms Cryptopals.GCM64ExplicitSpan.fold_mem_iff_span
+#print axioms Cryptopals.GCM64ExplicitSpan.explicitSpan_mem_iff_span
+#print axioms Cryptopals.GCM64ExplicitSpan.explicitGreedy_eq_greedy
+#print axioms Cryptopals.GCM64ExplicitSpan.explicitGreedy_finds_seventeen
+#print axioms Cryptopals.GCM64ExplicitSpan.explicitGreedy_independent

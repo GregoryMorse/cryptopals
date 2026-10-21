@@ -1,0 +1,6 @@
+import SEAComplexIndexedIsogeny
+
+#print axioms Cryptopals.SEAComplexIndexedIsogeny.indexedEllipticPointHom
+#print axioms Cryptopals.SEAComplexIndexedIsogeny.indexedEllipticPointHom_ker
+#print axioms Cryptopals.SEAComplexIndexedIsogeny.indexedEllipticPointHom_surjective
+#print axioms Cryptopals.SEAComplexIndexedIsogeny.indexedEllipticPointHom_kernel_card

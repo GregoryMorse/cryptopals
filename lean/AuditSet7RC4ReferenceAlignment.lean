@@ -1,0 +1,6 @@
+import RC4ReferenceAlignment
+
+#print axioms Cryptopals.RC4ReferenceAlignment.ciphertext_counts_shift
+#print axioms Cryptopals.RC4ReferenceAlignment.ciphertext_counts_eq_shifted
+#print axioms Cryptopals.RC4ReferenceAlignment.keystream_counts_sum
+#print axioms Cryptopals.RC4ReferenceAlignment.ciphertext_counts_sum

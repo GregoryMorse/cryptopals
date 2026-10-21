@@ -1,0 +1,6 @@
+import SEAElkiesProductFactorCertificate
+
+#print axioms Cryptopals.SEAElkiesProductFactorCertificate.exact_product_certifies_factor
+#print axioms Cryptopals.SEAElkiesProductFactorCertificate.source_factor_reconstructs_of_dvd
+#print axioms Cryptopals.SEAElkiesProductFactorCertificate.exact_product_guard_iff_factor
+#print axioms Cryptopals.SEAElkiesProductFactorCertificate.odd_product_certifies_division_factor

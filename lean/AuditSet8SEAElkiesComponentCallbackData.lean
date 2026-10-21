@@ -1,0 +1,4 @@
+import SEAElkiesComponentCallbackData
+
+#print axioms Cryptopals.SEAElkiesComponentCallbackData.inherited_cubic_certificate
+#print axioms Cryptopals.SEAElkiesComponentCallbackData.source_arrays_cubic_certificate

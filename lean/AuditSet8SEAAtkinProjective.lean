@@ -1,0 +1,8 @@
+import SEAAtkinProjective
+
+#print axioms Cryptopals.SEAAtkinProjective.eigenvector_forces_square
+#print axioms Cryptopals.SEAAtkinProjective.every_vector_cyclic
+#print axioms Cryptopals.SEAAtkinProjective.commuting_line_fix_is_scalar
+#print axioms Cryptopals.SEAAtkinProjective.power_fixes_line_iff_scalar
+#print axioms Cryptopals.SEAAtkinProjective.every_line_has_exact_projective_order
+#print axioms Cryptopals.SEAAtkinProjective.one_line_period_iff_projective_order

@@ -1,0 +1,5 @@
+import SEAElkiesTargetPrefix
+
+#print axioms Cryptopals.SEAElkiesTargetPrefix.logarithm_eq_of_target_prefix
+#print axioms Cryptopals.SEAElkiesTargetPrefix.exp_stream_eq_of_log_prefix
+#print axioms Cryptopals.SEAElkiesTargetPrefix.kernel_coefficient_eq_of_target_prefix

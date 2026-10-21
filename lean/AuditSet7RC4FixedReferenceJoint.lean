@@ -1,0 +1,7 @@
+import RC4FixedReferenceJoint
+
+#print axioms Cryptopals.RC4FixedReferenceJoint.wrong_reference_winner_covered
+#print axioms Cryptopals.RC4FixedReferenceJoint.single_event_mass_eq_referenceBadMass
+#print axioms Cryptopals.RC4FixedReferenceJoint.whole_reference_event_mass_le_aggregate
+#print axioms Cryptopals.RC4FixedReferenceJoint.uniform_reference_event_mass_129
+#print axioms Cryptopals.RC4FixedReferenceJoint.uniform_fixed_reference_selector_wrong_129

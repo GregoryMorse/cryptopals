@@ -1,0 +1,8 @@
+{
+  "algorithm": "sha256",
+  "encoding": "variable-major, then first 17 output rows; each 128-bit row is 16 little-endian bytes",
+  "variables": 2176,
+  "forced_rows": 17,
+  "encoded_rows": 36992,
+  "sha256": "d6759c9ad3fefa89cff211947ece629f5a30838820c653741c064850524171e1"
+}

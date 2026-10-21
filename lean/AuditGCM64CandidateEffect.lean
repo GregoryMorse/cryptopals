@@ -1,0 +1,16 @@
+import GCM64CandidateEffect
+
+#print axioms Cryptopals.GCM64CandidateEffect.columnLinear_word
+#print axioms Cryptopals.GCM64CandidateEffect.coordinateLinear_basis_sum
+#print axioms Cryptopals.GCM64CandidateEffect.coordinateLinear_nat_parity
+#print axioms Cryptopals.GCM64CandidateEffect.candidateEquation_wordColumn
+#print axioms Cryptopals.GCM64CandidateEffect.sourceWordMap_singleWordEdit
+#print axioms Cryptopals.GCM64CandidateEffect.candidateEquation_wordEffect_single
+#print axioms Cryptopals.GCM64CandidateEffect.wordEffect_editsOfList
+#print axioms Cryptopals.GCM64CandidateEffect.selected_dependency_effect
+#print axioms Cryptopals.GCM64CandidateEffect.selectedBitsFromTweak_mem
+#print axioms Cryptopals.GCM64CandidateEffect.packed_tweak_selected_effect
+#print axioms Cryptopals.GCM64CandidateEffect.selectedPositions_sum
+#print axioms Cryptopals.GCM64CandidateEffect.selectedBits_sum
+#print axioms Cryptopals.GCM64CandidateEffect.packed_tweak_manual_dot_effect
+#print axioms Cryptopals.GCM64CandidateEffect.nonzero_candidate_has_packed_probe

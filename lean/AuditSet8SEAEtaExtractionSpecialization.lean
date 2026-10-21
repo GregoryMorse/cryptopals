@@ -1,0 +1,9 @@
+import SEAEtaExtractionSpecialization
+
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.convolution_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.power_stream_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.finite_prefix_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.finite_power_stream_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.inverse_unit_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.normalized_cell_cast
+#print axioms Cryptopals.SEAEtaExtractionSpecialization.extracted_prefix_cast

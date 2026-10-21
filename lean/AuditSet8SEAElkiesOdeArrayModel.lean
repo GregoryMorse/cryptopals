@@ -1,0 +1,8 @@
+import SEAElkiesOdeArrayModel
+
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.hostNext
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.hostRows
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.manual_series_one
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.host_rows_refine_manual_series
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.accepted_host_rows_match_actual
+#print axioms Cryptopals.SEAElkiesOdeArrayModel.accepted_host_rows_match_wp_unit

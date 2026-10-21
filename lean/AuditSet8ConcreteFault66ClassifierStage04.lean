@@ -1,0 +1,3 @@
+import ConcreteFault66ClassifierStage04
+
+#print axioms Cryptopals.ConcreteFault66ClassifierStage04.stage04_classified

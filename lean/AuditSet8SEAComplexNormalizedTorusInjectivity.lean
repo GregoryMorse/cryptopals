@@ -1,0 +1,4 @@
+import SEAComplexNormalizedTorusInjectivity
+
+#print axioms Cryptopals.SEAComplexNormalizedTorusInjectivity.normalizedTorusPoint_mk_eq_zero_iff
+#print axioms Cryptopals.SEAComplexNormalizedTorusInjectivity.normalizedTorusPoint_injective

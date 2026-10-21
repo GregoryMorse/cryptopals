@@ -1,0 +1,5 @@
+import SEAElkiesActualKernelSecondError
+
+#print axioms Cryptopals.SEAElkiesActualKernelSecondError.actual_kernel_second_chain_error_high_order
+#print axioms Cryptopals.SEAElkiesActualKernelSecondError.actual_kernel_second_chain_even_prefix_zero
+#print axioms Cryptopals.SEAElkiesActualKernelSecondError.actual_kernel_second_log_even_prefix_eq

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "memoryCapMiB": 2048,
+  "theorems": [
+    "Cryptopals.SchoofGeneralTorsion.division_polynomial_squarefree",
+    "Cryptopals.SchoofGeneralTorsion.torsion_cardinality"
+  ],
+  "sourceSha256": "46a0e2f44a21ee324f494cb556e6c4cb8ad1371347e293eb0fe3e412b048a3fa",
+  "scope": "Isolated bridge to the Cryptopals curve and natural-scalar torsion types; not yet a project Lake target"
+}

@@ -1,0 +1,24 @@
+namespace Cryptopals.Set4;
+
+public static class Solution4_32
+{
+    public static byte[] Solve()
+    {
+        var noise = new FixtureNoise("Timing noise"u8.ToArray());
+        var transport = new VirtualTimingTransport(new HmacTimingService(Solution4_31.Key, 5000), noise: noise.Next);
+        return TimingAttack.RecoverSignature(transport.Measure, samples: 65, paired: true, attempts: 2);
+    }
+    public static byte[] SolveManual()
+    {
+        var noise = new FixtureNoise("Timing noise"u8.ToArray());
+        var transport = new VirtualTimingTransport(
+            new HmacTimingService(Solution4_31.Key, 5000), noise: noise.Next, manual: true);
+        return TimingAttack.RecoverSignatureNoisyManual(transport.Measure);
+    }
+    public static bool Challenge32()
+    {
+        byte[] reference = Solve(), manual = SolveManual();
+        return reference.SequenceEqual(manual)
+            && new HmacTimingService(Solution4_31.Key).SecureVerifyManual("foo", manual);
+    }
+}

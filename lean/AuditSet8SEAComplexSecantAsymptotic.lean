@@ -1,0 +1,3 @@
+import SEAComplexSecantAsymptotic
+
+#print axioms Cryptopals.SEAComplexSecantAsymptotic.secant_x_sub_fixed_value

@@ -1,0 +1,3 @@
+import SEAThreeTateKernel
+
+#print axioms Cryptopals.SEAThreeTateKernel.tate_actual_kernel

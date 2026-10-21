@@ -1,0 +1,4 @@
+import SEAElkiesActualKernelPole
+
+#print axioms Cryptopals.SEAElkiesActualKernelPole.actual_source_kernel_first_log_derivative
+#print axioms Cryptopals.SEAElkiesActualKernelPole.actual_source_kernel_second_log_derivative

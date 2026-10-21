@@ -1,0 +1,7 @@
+import SchoofPsi11SourceFirstDouble
+import SchoofPsi11SourceDouble
+
+#print axioms Cryptopals.SchoofPsi11SourceDouble.origin_double_x
+#print axioms Cryptopals.SchoofPsi11SourceDouble.origin_double_y
+#print axioms Cryptopals.SchoofPsi11SourceDouble.origin_double_z
+#print axioms Cryptopals.SchoofPsi11SourceFirstDouble.first_double_matches_data

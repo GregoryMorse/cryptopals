@@ -1,0 +1,4 @@
+import SEAElkiesPoleLogDerivative
+
+#print axioms Cryptopals.SEAElkiesPoleLogDerivative.pole_cleared_first_log_derivative
+#print axioms Cryptopals.SEAElkiesPoleLogDerivative.pole_cleared_second_log_derivative

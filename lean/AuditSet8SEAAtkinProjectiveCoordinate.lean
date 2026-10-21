@@ -1,0 +1,7 @@
+import SEAAtkinProjectiveCoordinate
+
+#print axioms Cryptopals.SEAAtkinProjectiveCoordinate.power_image_nonzero
+#print axioms Cryptopals.SEAAtkinProjectiveCoordinate.power_image_fixed_iff_scalar
+#print axioms Cryptopals.SEAAtkinProjectiveCoordinate.power_image_zero
+#print axioms Cryptopals.SEAAtkinProjectiveCoordinate.power_image_succ
+#print axioms Cryptopals.SEAAtkinProjectiveCoordinate.power_image_eq_iterate

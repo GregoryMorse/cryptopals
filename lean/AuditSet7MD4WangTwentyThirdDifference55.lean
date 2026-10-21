@@ -1,0 +1,8 @@
+import MD4WangTwentyThirdDifference55
+
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.majority_cycle
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.full_path_twenty_third_state_differences
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.full_path_c6_majority_unchanged
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.full_path_c6_input_equal
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.c6_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangTwentyThirdDifference55.full_path_twenty_third_output_equal

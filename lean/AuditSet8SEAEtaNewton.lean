@@ -1,0 +1,14 @@
+import SEAEtaNewton
+
+#print axioms Cryptopals.SEAEtaNewton.evaluated_power_sum
+#print axioms Cryptopals.SEAEtaNewton.norm_coefficient_of_product
+#print axioms Cryptopals.SEAEtaNewton.newton_recurrence
+#print axioms Cryptopals.SEAEtaNewton.recover_correct
+#print axioms Cryptopals.SEAEtaNewton.recovered_product_coefficient
+#print axioms Cryptopals.SEAEtaNewton.assembled_norm
+#print axioms Cryptopals.SEAEtaNewton.prime_field_denominators
+#print axioms Cryptopals.SEAEtaNewton.assembled_prime_field_norm
+#print axioms Cryptopals.SEAEtaNewton.prefix_length
+#print axioms Cryptopals.SEAEtaNewton.prefix_matches_recovery
+#print axioms Cryptopals.SEAEtaNewton.prefix_recovers_norm_coefficients
+#print axioms Cryptopals.SEAEtaNewton.prefix_multiplication_count

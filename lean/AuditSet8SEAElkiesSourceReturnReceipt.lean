@@ -1,0 +1,4 @@
+import SEAElkiesSourceReturnReceipt
+
+#print axioms Cryptopals.SEAElkiesSourceReturnReceipt.scan_success_matches
+#print axioms Cryptopals.SEAElkiesSourceReturnReceipt.run_success_count

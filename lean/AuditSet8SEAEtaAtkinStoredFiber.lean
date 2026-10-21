@@ -1,0 +1,3 @@
+import SEAEtaAtkinStoredFiber
+
+#print axioms Cryptopals.SEAEtaAtkinStoredFiber.accepted_stored_fiber_root_orbit

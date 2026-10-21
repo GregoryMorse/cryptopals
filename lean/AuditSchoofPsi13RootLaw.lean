@@ -1,0 +1,4 @@
+import SchoofPsi13PublishedRootLaw
+
+#print axioms Cryptopals.SchoofPsi13ScalarGroup.fast_root_implies_thirteen_torsion
+#print axioms Cryptopals.SchoofPsi13PublishedRootLaw.published_psi13_roots_lift_to_torsion

@@ -1,0 +1,8 @@
+import SEAElkiesSourceControlFlow
+
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.attempt_result_iff
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.attempt_split_iff
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.scan_pure
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.run_pure
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.attempt_pure_eq_host_attempt
+#print axioms Cryptopals.SEAElkiesSourceControlFlow.accepted_leaf

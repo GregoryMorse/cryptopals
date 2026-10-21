@@ -1,0 +1,6 @@
+import RC4ReferenceSampleScore
+
+#print axioms Cryptopals.RC4ReferenceSampleScore.histogram_weight_sum
+#print axioms Cryptopals.RC4ReferenceSampleScore.reference_log_score_eq_histogram
+#print axioms Cryptopals.RC4ReferenceSampleScore.likelihood_score_shift
+#print axioms Cryptopals.RC4ReferenceSampleScore.likelihood_score_eq_log_reference_score

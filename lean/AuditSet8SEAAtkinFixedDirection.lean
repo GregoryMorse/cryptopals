@@ -1,0 +1,3 @@
+import SEAAtkinFixedDirection
+
+#print axioms Cryptopals.SEAAtkinFixedDirection.square_gives_fixed_direction

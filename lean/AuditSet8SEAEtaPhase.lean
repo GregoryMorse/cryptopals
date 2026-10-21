@@ -1,0 +1,34 @@
+import SEAEtaPhase
+
+#print axioms Cryptopals.SEAEtaPhase.character_sum
+#print axioms Cryptopals.SEAEtaPhase.coefficient_filter
+#print axioms Cryptopals.SEAEtaPhase.shifted_laurent_filter
+#print axioms Cryptopals.SEAEtaPhase.extracted_laurent_coefficient
+#print axioms Cryptopals.SEAEtaPhase.newton_weight_carry
+#print axioms Cryptopals.SEAEtaPhase.newton_shift_at_most_one
+#print axioms Cryptopals.SEAEtaPhase.newton_shift_eq_signed
+
+#print axioms Cryptopals.SEAEtaPhase.source_index_eq_signed
+#print axioms Cryptopals.SEAEtaPhase.source_index_within_expanded
+#print axioms Cryptopals.SEAEtaPhase.signed_source_index_safe
+#print axioms Cryptopals.SEAEtaPhase.source_index_phase_exponent
+#print axioms Cryptopals.SEAEtaPhase.ordinary_power_sum_cell
+#print axioms Cryptopals.SEAEtaPhase.exceptional_reciprocal_index_safe
+#print axioms Cryptopals.SEAEtaPhase.small_residue_unique
+#print axioms Cryptopals.SEAEtaPhase.phase_selector_unique
+#print axioms Cryptopals.SEAEtaPhase.block_cell_filter
+#print axioms Cryptopals.SEAEtaPhase.complete_block_filter
+#print axioms Cryptopals.SEAEtaPhase.convolution_finite_prefix
+#print axioms Cryptopals.SEAEtaPhase.newton_shifted_prefix_exact
+#print axioms Cryptopals.SEAEtaPhase.laurent_product_stored_index
+#print axioms Cryptopals.SEAEtaPhase.newton_laurent_product_finite_exact
+#print axioms Cryptopals.SEAEtaPhase.host_newton_total_eq_laurent
+#print axioms Cryptopals.SEAEtaPhase.convolution_coefficient_comm
+#print axioms Cryptopals.SEAEtaPhase.inverse_unit_coefficient_succ
+#print axioms Cryptopals.SEAEtaPhase.inverse_unit_source_succ
+#print axioms Cryptopals.SEAEtaPhase.inverse_unit_finite_prefix
+#print axioms Cryptopals.SEAEtaPhase.inverse_unit_convolution
+#print axioms Cryptopals.SEAEtaPhase.inverse_unit_convolution_right
+#print axioms Cryptopals.SEAEtaPhase.inverse_array_length
+#print axioms Cryptopals.SEAEtaPhase.inverse_array_matches_coefficients
+#print axioms Cryptopals.SEAEtaPhase.inverse_array_finite_input

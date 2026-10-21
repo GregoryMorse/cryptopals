@@ -1,0 +1,5 @@
+import SchoofPsi13SixthFinal
+
+#print axioms Cryptopals.SchoofPsi13TriplePoint.psi13_root_triple_affine
+#print axioms Cryptopals.SchoofPsi13Sixth.psi13_root_sixth_affine
+#print axioms Cryptopals.SchoofPsi13SixthFinal.psi13_root_sixth_x_eq_actual_division_formula

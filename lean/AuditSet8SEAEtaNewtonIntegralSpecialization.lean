@@ -1,0 +1,4 @@
+import SEAEtaNewtonIntegralSpecialization
+
+#print axioms Cryptopals.SEAEtaNewtonIntegralSpecialization.prime_field_recover_of_integer_recurrence
+#print axioms Cryptopals.SEAEtaNewtonIntegralSpecialization.integer_assemble_reduces_to_prime_field

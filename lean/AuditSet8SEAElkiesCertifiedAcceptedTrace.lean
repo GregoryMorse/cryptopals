@@ -1,0 +1,3 @@
+import SEAElkiesCertifiedAcceptedTrace
+
+#print axioms Cryptopals.SEAElkiesCertifiedAcceptedTrace.certified_product_acceptance_returns_trace

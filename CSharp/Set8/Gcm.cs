@@ -1,0 +1,86 @@
+using System.Buffers.Binary;
+using System.Security.Cryptography;
+using Cryptopals.Set1;
+
+namespace Cryptopals.Set8;
+
+internal sealed record GcmPacket(byte[] Nonce, byte[] Ciphertext, byte[] Aad, byte[] Tag);
+
+internal static class ManualGcm
+{
+    private static byte[] AesBlocks(byte[] key, byte[] blocks, bool manual = false)
+    {
+        if (manual) return Aes128Manual.EncryptEcb(blocks, key);
+        using Aes aes = Aes.Create(); aes.Key = key; aes.Mode = CipherMode.ECB; aes.Padding = PaddingMode.None;
+        using ICryptoTransform encryptor = aes.CreateEncryptor();
+        return encryptor.TransformFinalBlock(blocks, 0, blocks.Length);
+    }
+    private static byte[] AesBlock(byte[] key, byte[] block, bool manual = false) =>
+        AesBlocks(key, block, manual);
+    private static byte[] CounterBlock(byte[] nonce) => nonce.Length == 12
+        ? [.. nonce, 0, 0, 0, 1] : throw new ArgumentException("Nonce must be 96 bits.");
+    private static void Increment32(byte[] value)
+    {
+        for (int index = 15; index >= 12; index--) if (++value[index] != 0) break;
+    }
+    public static byte[] Ctr(byte[] key, byte[] nonce, byte[] data, bool manual = false)
+    {
+        byte[] counter = CounterBlock(nonce), counters = new byte[((data.Length + 15) / 16) * 16];
+        for (int offset = 0; offset < counters.Length; offset += 16)
+        { Increment32(counter); counter.CopyTo(counters, offset); }
+        byte[] stream = AesBlocks(key, counters, manual), output = new byte[data.Length];
+        for (int index = 0; index < data.Length; index++) output[index] = (byte)(data[index] ^ stream[index]);
+        return output;
+    }
+    private static IEnumerable<byte[]> Blocks(byte[] data)
+    {
+        for (int offset = 0; offset < data.Length; offset += 16)
+        {
+            byte[] block = new byte[16]; Array.Copy(data, offset, block, 0, Math.Min(16, data.Length - offset)); yield return block;
+        }
+    }
+    internal static byte[] LengthBlock(long aadBytes, long ciphertextBytes)
+    {
+        byte[] length = new byte[16];
+        BinaryPrimitives.WriteUInt64BigEndian(length.AsSpan(0, 8), checked((ulong)aadBytes * 8));
+        BinaryPrimitives.WriteUInt64BigEndian(length.AsSpan(8, 8), checked((ulong)ciphertextBytes * 8));
+        return length;
+    }
+    public static UInt128 GHash(UInt128 h, byte[] aad, byte[] ciphertext)
+    {
+        UInt128 state = 0;
+        byte[] length = LengthBlock(aad.LongLength, ciphertext.LongLength);
+        foreach (byte[] block in Blocks(aad).Concat(Blocks(ciphertext)).Append(length))
+            state = Gf128.Multiply(state ^ Gf128.FromBlock(block), h);
+        return state;
+    }
+    public static UInt128 AuthenticationKey(byte[] key, bool manual = false) =>
+        Gf128.FromBlock(AesBlock(key, new byte[16], manual));
+    public static GcmPacket Encrypt(byte[] key, byte[] nonce, byte[] plaintext,
+        byte[]? aad = null, int tagBits = 128, bool manual = false)
+    {
+        aad ??= [];
+        if (tagBits is not (32 or 64 or 96 or 104 or 112 or 120 or 128)) throw new ArgumentException("Invalid GCM tag size.");
+        byte[] ciphertext = Ctr(key, nonce, plaintext, manual);
+        UInt128 tag = Gf128.FromBlock(AesBlock(key, CounterBlock(nonce), manual)) ^
+            GHash(AuthenticationKey(key, manual), aad, ciphertext);
+        return new(nonce, ciphertext, aad, Gf128.ToBlock(tag)[..(tagBits / 8)]);
+    }
+    private static bool EqualTagManual(byte[] left, byte[] right)
+    {
+        if (left.Length != right.Length) return false;
+        int difference = 0;
+        for (int index = 0; index < left.Length; index++)
+            difference |= left[index] ^ right[index];
+        return difference == 0;
+    }
+    public static bool Authenticate(byte[] key, GcmPacket packet, bool manual = false)
+    {
+        GcmPacket expected = Encrypt(key, packet.Nonce,
+            Ctr(key, packet.Nonce, packet.Ciphertext, manual),
+            packet.Aad, packet.Tag.Length * 8, manual);
+        return expected.Ciphertext.SequenceEqual(packet.Ciphertext) &&
+            (manual ? EqualTagManual(expected.Tag, packet.Tag) :
+                CryptographicOperations.FixedTimeEquals(expected.Tag, packet.Tag));
+    }
+}

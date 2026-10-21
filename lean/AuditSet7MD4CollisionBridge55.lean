@@ -1,0 +1,6 @@
+import MD4CollisionBridge55
+
+#print axioms Cryptopals.MD4CollisionBridge55.blocks_of_single_block
+#print axioms Cryptopals.MD4CollisionBridge55.equal_trace_implies_equal_compression
+#print axioms Cryptopals.MD4CollisionBridge55.aligned_equal_state_implies_equal_digest
+#print axioms Cryptopals.MD4CollisionBridge55.equal_trace_implies_equal_digest

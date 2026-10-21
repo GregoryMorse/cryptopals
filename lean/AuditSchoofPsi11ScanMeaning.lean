@@ -1,0 +1,10 @@
+import SchoofPsi11ScanMeaning
+
+#print axioms Cryptopals.SchoofPsi11ScanUnitCertificate.target_checked
+#print axioms Cryptopals.SchoofPsi11ScanUnitCertificate.candidate_checked
+#print axioms Cryptopals.SchoofPsi11ScanUnitCertificate.cubic_checked
+#print axioms Cryptopals.SchoofPsi11ScanUnitCertificate.candidate_h_checked
+#print axioms Cryptopals.SchoofPsi11ScanUnitMeaning.y_nonzero_at_root
+#print axioms Cryptopals.SchoofPsi11ScanUnitMeaning.candidate_h_nonzero_at_root
+#print axioms Cryptopals.SchoofPsi11ScanMeaning.scan_cross_at_root
+#print axioms Cryptopals.SchoofPsi11ScanMeaning.scan_same_point_at_root

@@ -1,0 +1,5 @@
+import SEAElkiesSourceZeroCall
+
+#print axioms Cryptopals.SEAElkiesSourceZeroCertificate.cached_zero_result_decision
+#print axioms Cryptopals.SEAElkiesSourceZeroCall.sourceZeroCall_ok
+#print axioms Cryptopals.SEAElkiesSourceZeroCall.sourceZeroCall_error

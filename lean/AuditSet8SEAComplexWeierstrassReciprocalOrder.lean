@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassReciprocalOrder
+
+#print axioms Cryptopals.SEAComplexWeierstrassReciprocalOrder.normalized_reciprocal_order_at_lattice

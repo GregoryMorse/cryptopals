@@ -1,0 +1,4 @@
+import SEAElkiesLaurentTranscendence
+
+#print axioms Cryptopals.SEAElkiesLaurentTranscendence.normalized_polynomial_constant
+#print axioms Cryptopals.SEAElkiesLaurentTranscendence.normalized_laurent_coordinate_transcendental

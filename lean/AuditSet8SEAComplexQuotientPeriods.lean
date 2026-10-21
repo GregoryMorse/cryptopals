@@ -1,0 +1,5 @@
+import SEAComplexQuotientPeriods
+
+#print axioms Cryptopals.SEAComplexQuotientPeriods.ordinaryParameter
+#print axioms Cryptopals.SEAComplexQuotientPeriods.ordinary_parameter_coe
+#print axioms Cryptopals.SEAComplexQuotientPeriods.ordinary_period_lattice_le

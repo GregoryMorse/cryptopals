@@ -1,0 +1,3 @@
+import ConcreteFault66AcceptedStage04
+
+#print axioms Cryptopals.ConcreteFault66AcceptedStage04.accepted

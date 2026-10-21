@@ -1,0 +1,4 @@
+import SEAComplexCriticalPoints
+
+#print axioms Cryptopals.SEAComplexCriticalPoints.normalized_critical_is_half_period
+#print axioms Cryptopals.SEAComplexCriticalPoints.badCritical_countable

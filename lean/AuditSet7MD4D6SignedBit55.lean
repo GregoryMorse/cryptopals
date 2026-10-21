@@ -1,0 +1,5 @@
+import MD4D6SignedBit55
+
+#print axioms Cryptopals.MD4D6SignedBit55.rotate5_bit28
+#print axioms Cryptopals.MD4D6SignedBit55.forward_d6_signed_flips
+#print axioms Cryptopals.MD4D6SignedBit55.signed_candidate_flips_d6_bit

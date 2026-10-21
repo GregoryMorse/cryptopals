@@ -1,0 +1,14 @@
+import SEAOrdinaryGeometry
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Exhaustive
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Descent
+
+#print axioms WeierstrassCurve.isOrdinary_iff_not_dvd_frobeniusTrace
+#print axioms WeierstrassCurve.isSupersingular_iff_frobeniusTrace_eq_zero
+#print axioms WeierstrassCurve.mul_comm_of_isOrdinary
+#print axioms WeierstrassCurve.Affine.degree_veluIsogeny
+#print axioms WeierstrassCurve.Affine.ker_veluIsogeny
+#print axioms WeierstrassCurve.Affine.isSeparable_veluIsogeny
+#print axioms WeierstrassCurve.Affine.isElliptic_veluCurve
+#print axioms WeierstrassCurve.Affine.existsUnique_comp_veluIsogeny_eq_iff_le_ker
+#print axioms WeierstrassCurve.exists_baseChange_eq_veluCurve
+#print axioms WeierstrassCurve.Affine.existsUnique_variableChangeIsogeny_comp_veluIsogeny_eq_of_isSeparable

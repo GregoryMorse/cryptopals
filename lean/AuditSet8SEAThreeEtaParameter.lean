@@ -1,0 +1,12 @@
+import SEAThreeEtaParameter
+
+#print axioms Cryptopals.SEAThreeEtaParameter.source_satisfies_eta_relation
+#print axioms Cryptopals.SEAThreeEtaParameter.relation_fiber_eval
+#print axioms Cryptopals.SEAThreeEtaParameter.eta_fiber_root_nonzero
+#print axioms Cryptopals.SEAThreeEtaParameter.source_of_eta_relation
+#print axioms Cryptopals.SEAThreeEtaParameter.sourceJ_natural
+#print axioms Cryptopals.SEAThreeEtaParameter.quotientJ_natural
+#print axioms Cryptopals.SEAThreeEtaParameter.eta_relation_natural
+#print axioms Cryptopals.SEAThreeEtaParameter.fricke_swaps_j
+#print axioms Cryptopals.SEAThreeEtaParameter.classical_phi3_vanishes
+#print axioms Cryptopals.SEAThreeEtaParameter.classical_phi3_of_eta_fiber_root

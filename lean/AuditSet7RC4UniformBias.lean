@@ -1,0 +1,17 @@
+import RC4UniformBias
+
+#print axioms Cryptopals.RC4UniformBias.keyspace_size
+
+#print axioms Cryptopals.RC4UniformBias.ciphertext_count_shift
+
+#print axioms Cryptopals.RC4UniformBias.key_count_sum
+
+#print axioms Cryptopals.RC4UniformBias.byte_probability_nonnegative
+
+#print axioms Cryptopals.RC4UniformBias.byte_probability_normalized
+
+#print axioms Cryptopals.RC4UniformBias.byte_probability_different_iff_count_different
+
+#print axioms Cryptopals.RC4UniformBias.population_gap_positive_of_count_asymmetry
+
+#print axioms Cryptopals.RC4UniformBias.population_gap_at_least_of_count_asymmetry

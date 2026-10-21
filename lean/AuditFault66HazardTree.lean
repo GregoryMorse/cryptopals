@@ -1,0 +1,5 @@
+import Fault66HazardTree
+
+#print axioms Cryptopals.Fault66HazardTree.failure_count_le
+#print axioms Cryptopals.Fault66HazardTree.uniform_path_count
+#print axioms Cryptopals.Fault66HazardTree.thirty_stages_uniform_tree_budget

@@ -1,0 +1,4 @@
+import SEAComplexNormalizedPointNegation
+
+#print axioms Cryptopals.SEAComplexNormalizedPointNegation.normalizedTorusPoint_zero
+#print axioms Cryptopals.SEAComplexNormalizedPointNegation.normalizedTorusPoint_neg

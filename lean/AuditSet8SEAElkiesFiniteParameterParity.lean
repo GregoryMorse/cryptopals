@@ -1,0 +1,4 @@
+import SEAElkiesFiniteParameterParity
+
+#print axioms Cryptopals.SEAElkiesFiniteParameterParity.inverse_parameter_odd
+#print axioms Cryptopals.SEAElkiesFiniteParameterParity.reparameterized_raw_unit_even

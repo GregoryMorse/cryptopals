@@ -1,0 +1,19 @@
+import MD4NaitoFallback55
+
+#print axioms Cryptopals.MD4NaitoFallback55.prepared_free_mask_conditions
+#print axioms Cryptopals.MD4NaitoFallback55.prepared_submask_preserves_b5
+#print axioms Cryptopals.MD4NaitoFallback55.prepared_submask_preserves_through_c6
+#print axioms Cryptopals.MD4NaitoFallback55.prepared_trial_preserves_through_c6
+#print axioms Cryptopals.MD4NaitoFallback55.prepared_fails_tail
+#print axioms Cryptopals.MD4NaitoFallback55.first_six_fail
+#print axioms Cryptopals.MD4NaitoFallback55.seventh_is_first_passing
+#print axioms Cryptopals.MD4NaitoFallback55.search_starts_with_first_seven
+#print axioms Cryptopals.MD4NaitoFallback55.trial_seven_is_expected
+#print axioms Cryptopals.MD4NaitoFallback55.full_search_selects_seventh
+#print axioms Cryptopals.MD4NaitoFallback55.expected_block_words
+#print axioms Cryptopals.MD4NaitoFallback55.expected_partner_words
+#print axioms Cryptopals.MD4NaitoFallback55.expected_messages_distinct
+#print axioms Cryptopals.MD4NaitoFallback55.expected_digest_collision
+#print axioms Cryptopals.MD4NaitoFallback55.expected_satisfies_path
+#print axioms Cryptopals.MD4NaitoFallback55.expected_is_accepted_pair
+#print axioms Cryptopals.MD4NaitoFallback55.fallback_checked_selection

@@ -1,0 +1,4 @@
+import SEAAtkinCachedTrace
+
+#print axioms Cryptopals.SEAAtkinCachedTrace.eta_retains_from_exact_orbits
+#print axioms Cryptopals.SEAAtkinCachedTrace.checked_cached_eta_retains_actual_trace

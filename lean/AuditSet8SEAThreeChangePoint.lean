@@ -1,0 +1,3 @@
+import SEAThreeChangePoint
+
+#print axioms Cryptopals.SEAThreeChangePoint.tate_origin_changes_to_short_marked

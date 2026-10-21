@@ -1,0 +1,8 @@
+import SchoofPsi17FirstFiveAddFinal
+
+namespace Cryptopals.SchoofPsi17ScalarFirstFive
+
+theorem checked : Cryptopals.SchoofPsi17JacobianSource.sourceAddDistinct Cryptopals.SchoofPsi17JacobianSource.first Cryptopals.SchoofPsi17ScalarData.firstFour = Cryptopals.SchoofPsi17ScalarData.firstFive :=
+  Cryptopals.SchoofPsi17FirstFiveAddFinal.checked
+
+end Cryptopals.SchoofPsi17ScalarFirstFive

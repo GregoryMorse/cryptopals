@@ -1,0 +1,5 @@
+import SEAVeluTargetLocalAlgebra
+
+#print axioms Cryptopals.SEAVeluTargetLocalAlgebra.local_residual_second
+#print axioms Cryptopals.SEAVeluTargetLocalAlgebra.local_residual_third
+#print axioms Cryptopals.SEAVeluTargetLocalAlgebra.target_coefficients_of_local_equation

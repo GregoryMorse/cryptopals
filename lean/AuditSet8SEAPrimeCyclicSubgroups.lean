@@ -1,0 +1,15 @@
+import SEAPrimeCyclicSubgroups
+
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineSet_add_closed
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineSet_neg_closed
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineSet_zero
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineSet_eq_iff_sameLine
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineSubgroup_eq_iff_sameLine
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.canonical_line_injective
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.lineOfCoordinate_bijective
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.coordinateLineEquiv
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.prime_projective_line_card
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.scalar_pair_injective
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.line_card
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.prime_line_card
+#print axioms Cryptopals.SEAPrimeCyclicSubgroups.prime_line_subgroup_card

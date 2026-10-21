@@ -1,0 +1,7 @@
+import SEAElkiesCheckedAdvanceVisits
+
+#print axioms Cryptopals.SEAElkiesCheckedAdvanceVisits.scan_success_advance
+#print axioms Cryptopals.SEAElkiesCheckedAdvanceVisits.nonfinal_mem_finRange_dropLast
+#print axioms Cryptopals.SEAElkiesCheckedAdvanceVisits.attempt_result_advance
+#print axioms Cryptopals.SEAElkiesCheckedAdvanceVisits.accepted_leaf_advance_calls
+#print axioms Cryptopals.SEAElkiesCheckedAdvanceVisits.accepted_leaf_kernel_and_advance

@@ -1,0 +1,4 @@
+import GCM64QueryTrace
+
+#print axioms Cryptopals.GCM64QueryTrace.rank_trace_bounds_rounds
+#print axioms Cryptopals.GCM64QueryTrace.variable_scan_total_query_bound

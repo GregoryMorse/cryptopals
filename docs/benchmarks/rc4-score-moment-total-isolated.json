@@ -1,0 +1,129 @@
+{
+  "recordedAtUtc": "2026-10-16T16:12:04.555055+00:00",
+  "passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Conditional total RC4 calibration rejection and exact-keyspace implication. The actual keyspace inequalities are unproved.",
+  "modules": [
+    "RC4ScoreMomentTotalTail",
+    "RC4ScoreMomentTotal",
+    "RC4ScoreMomentKeyspace"
+  ],
+  "publicTheorems": 16,
+  "sourceSha256": {
+    "lean/RC4ScoreMomentTotalTail.lean": "7731a20379d6ed8c13947c923aec7ce191b69172fe8e84ec539bc37d12cd506a",
+    "lean/RC4ScoreMomentTotal.lean": "0fdd1c56a5e9a4d77e46c6b95252f4ef6742d9d4d4183ed9911c06e4012a0b0f",
+    "lean/RC4ScoreMomentKeyspace.lean": "3188b86d22ab5e8b983d4616779fad2b0665e78a95b49f561763d20217542721"
+  },
+  "compilerMeasurements": {
+    "RC4ScoreMomentTotalTail": {
+      "module": "RC4ScoreMomentTotalTail",
+      "sourceSha256": "7731a20379d6ed8c13947c923aec7ce191b69172fe8e84ec539bc37d12cd506a",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 26.99,
+      "peakObservedWorkingSetMiB": 2037.57,
+      "peakObservedPrivateCommitMiB": 4702.71
+    },
+    "RC4ScoreMomentTotal": {
+      "module": "RC4ScoreMomentTotal",
+      "sourceSha256": "0fdd1c56a5e9a4d77e46c6b95252f4ef6742d9d4d4183ed9911c06e4012a0b0f",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 11.21,
+      "peakObservedWorkingSetMiB": 2026.98,
+      "peakObservedPrivateCommitMiB": 4675.41
+    },
+    "RC4ScoreMomentKeyspace": {
+      "module": "RC4ScoreMomentKeyspace",
+      "sourceSha256": "3188b86d22ab5e8b983d4616779fad2b0665e78a95b49f561763d20217542721",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 10.35,
+      "peakObservedWorkingSetMiB": 2005.29,
+      "peakObservedPrivateCommitMiB": 4659.88
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.RC4ScoreMomentTotalTail.upper_mean_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotalTail.squared_upper_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotalTail.rejection_le_tails": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotalTail.row_rejection_100": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotalTail.row_false_guard_100": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.all_rejection_130": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.all_mean_false_qualification_130": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.integer_histogram_guard_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.all_integer_guards_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentKeyspace.exact_key_weight_second_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentKeyspace.keyspace_bounds_imply_total_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "unconditionalFailureBoundCertified": false
+}

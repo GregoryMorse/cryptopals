@@ -1,0 +1,4 @@
+import GCM64PairedSelector
+
+#print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_signature_set
+#print axioms Cryptopals.GCM64PairedSelector.pairedGreedy_at_least_seventeen

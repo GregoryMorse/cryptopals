@@ -1,0 +1,3 @@
+import SEAThreeTateCandidateIsogeny
+
+#print axioms Cryptopals.SEAThreeTateCandidateIsogeny.tate_has_actual_candidate_isogeny

@@ -1,0 +1,5 @@
+import MD4D6A6Shield55
+
+#print axioms Cryptopals.MD4D6A6Shield55.signed_a6_preserves_b2
+#print axioms Cryptopals.MD4D6A6Shield55.checked_a6_preserves_b2
+#print axioms Cryptopals.MD4D6A6Shield55.run_a6_preserves_b2

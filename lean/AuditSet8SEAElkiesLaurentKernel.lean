@@ -1,0 +1,3 @@
+import SEAElkiesLaurentKernel
+
+#print axioms Cryptopals.SEAElkiesLaurentKernel.actual_cyclic_kernel_laurent_substitution

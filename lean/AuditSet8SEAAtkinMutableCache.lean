@@ -1,0 +1,15 @@
+import SEAAtkinMutableCache
+
+#print axioms Cryptopals.SEAAtkinMutableCache.tower_prefix_succ
+#print axioms Cryptopals.SEAAtkinMutableCache.tower_prefix_length
+#print axioms Cryptopals.SEAAtkinMutableCache.tower_prefix_last
+#print axioms Cryptopals.SEAAtkinMutableCache.tower_prefix_index
+#print axioms Cryptopals.SEAAtkinMutableCache.tower_prefix_index_of_lt
+#print axioms Cryptopals.SEAAtkinMutableCache.grow_tower_prefix
+#print axioms Cryptopals.SEAAtkinMutableCache.cache_step_prefix
+#print axioms Cryptopals.SEAAtkinMutableCache.cache_step_from_prefix
+#print axioms Cryptopals.SEAAtkinMutableCache.host_scan_matches_source
+#print axioms Cryptopals.SEAAtkinMutableCache.host_scan_from_prefix
+#print axioms Cryptopals.SEAAtkinMutableCache.host_scan_reused_cache
+#print axioms Cryptopals.SEAAtkinMutableCache.host_calls_reuse_prefix
+#print axioms Cryptopals.SEAAtkinMutableCache.host_power_eq_source_power

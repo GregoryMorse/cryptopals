@@ -1,0 +1,5 @@
+import SchoofPsi11SecondPointMeaning
+
+#print axioms Cryptopals.SchoofPsi11SecondPointMeaning.second_x_at_classical_root
+#print axioms Cryptopals.SchoofPsi11SecondPointMeaning.second_y_at_classical_root
+#print axioms Cryptopals.SchoofPsi11SecondPointMeaning.second_z_is_one

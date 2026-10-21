@@ -1,0 +1,17 @@
+import RC4SampledRecovery
+
+#print axioms Cryptopals.RC4SampledRecovery.sampled_byte_independent_of_run_keys
+
+#print axioms Cryptopals.RC4SampledRecovery.sampled_byte_law_of_uniform_run_keys
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_wrong_measure_128
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_false_certificate_128
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_false_certificate_rational_128
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_bad_bin_rational_128
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_gap_budget_128
+
+#print axioms Cryptopals.RC4SampledRecovery.uniform_17_run_rational_gap_128

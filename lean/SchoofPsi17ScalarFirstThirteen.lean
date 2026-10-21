@@ -1,0 +1,8 @@
+import SchoofPsi17FirstThirteenAddFinal
+
+namespace Cryptopals.SchoofPsi17ScalarFirstThirteen
+
+theorem checked : Cryptopals.SchoofPsi17JacobianSource.sourceAddDistinct Cryptopals.SchoofPsi17ScalarData.firstFive Cryptopals.SchoofPsi17ScalarData.firstEight = Cryptopals.SchoofPsi17ScalarData.firstThirteen :=
+  Cryptopals.SchoofPsi17FirstThirteenAddFinal.checked
+
+end Cryptopals.SchoofPsi17ScalarFirstThirteen

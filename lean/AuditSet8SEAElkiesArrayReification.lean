@@ -1,0 +1,9 @@
+import SEAElkiesArrayReification
+
+#print axioms Cryptopals.SEAElkiesArrayReification.canonicalCoefficients_correct
+#print axioms Cryptopals.SEAElkiesArrayReification.canonicalCoefficients_canonical
+#print axioms Cryptopals.SEAElkiesArrayReification.canonicalCoefficients_length_le
+#print axioms Cryptopals.SEAElkiesArrayReification.canonicalPair_correct
+#print axioms Cryptopals.SEAElkiesArrayReification.canonicalPair_empty_iff_zero
+#print axioms Cryptopals.SEAElkiesArrayReification.monicInitial_correct
+#print axioms Cryptopals.SEAElkiesArrayReification.monicInitial_canonical

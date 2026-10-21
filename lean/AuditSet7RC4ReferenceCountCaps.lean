@@ -1,0 +1,8 @@
+import RC4ReferenceCountCaps
+
+#print axioms Cryptopals.RC4ReferenceCountCaps.z16_min_count
+#print axioms Cryptopals.RC4ReferenceCountCaps.z32_min_count
+#print axioms Cryptopals.RC4ReferenceCountCaps.z16_max_count
+#print axioms Cryptopals.RC4ReferenceCountCaps.z32_max_count
+#print axioms Cryptopals.RC4ReferenceCountCaps.z16_mode_count
+#print axioms Cryptopals.RC4ReferenceCountCaps.z32_mode_count

@@ -1,0 +1,4 @@
+import RC4ReferenceNearTail
+
+#print axioms Cryptopals.RC4ReferenceNearTail.uniform_z16_fixed_reference_near_tail
+#print axioms Cryptopals.RC4ReferenceNearTail.uniform_z32_fixed_reference_near_tail

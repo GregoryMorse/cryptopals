@@ -1,0 +1,4 @@
+import SchoofPsi13ConverseGate
+
+#print axioms Cryptopals.SchoofPsi13ConverseSixth.thirteen_torsion_sixth_x
+#print axioms Cryptopals.SchoofPsi13ConverseGate.thirteen_torsion_implies_psi13_root_of_seventh_formula

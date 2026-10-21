@@ -1,0 +1,10 @@
+import SEAComplexFrickePointEquiv
+
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.fricke_equation_iff
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.fricke_inverse_equation_iff
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.frickeForward
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.frickeBackward
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.frickePointEquiv
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.frickeForward_neg
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.indexedPointEquiv
+#print axioms Cryptopals.SEAComplexFrickePointEquiv.indexedPointEquiv_neg

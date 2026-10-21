@@ -1,0 +1,10 @@
+import RC4ReferenceHostMargin
+
+#print axioms Cryptopals.RC4ReferenceHostMargin.first_rival_ne
+#print axioms Cryptopals.RC4ReferenceHostMargin.rival_le_runner_up
+#print axioms Cryptopals.RC4ReferenceHostMargin.certificate_iff_runner_up
+#print axioms Cryptopals.RC4ReferenceHostMargin.margin_certificate_bool_iff
+#print axioms Cryptopals.RC4ReferenceHostMargin.margin_certificate_bool_false_iff
+#print axioms Cryptopals.RC4ReferenceHostMargin.whole_cookie_failure_bool_iff
+#print axioms Cryptopals.RC4ReferenceHostMargin.whole_cookie_margin_bool_iff
+#print axioms Cryptopals.RC4ReferenceHostMargin.bool_failure_event_mass_eq_certificate_failure

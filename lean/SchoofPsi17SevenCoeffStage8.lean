@@ -1,0 +1,33 @@
+import SchoofPsi17SevenData
+
+/-! Generated coefficient checks 24 through 26 for the published
+    Ψ17 Bézout identity. Each field sum is independently reduced by Lean. -/
+namespace Cryptopals.SchoofPsi17SevenCoeffStage8
+
+set_option maxRecDepth 8192
+
+open Cryptopals.SchoofPsi17SevenData
+open Cryptopals.SchoofIntBridge
+open Cryptopals.SchoofIntegerCertificate
+open Cryptopals.SchoofTorsionRing
+open Polynomial
+
+theorem coeff_24 : bezoutSum.coeff 24 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+theorem coeff_25 : bezoutSum.coeff 25 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+theorem coeff_26 : bezoutSum.coeff 26 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+end Cryptopals.SchoofPsi17SevenCoeffStage8

@@ -1,0 +1,11 @@
+import SEAAtkinFastCacheAgreement
+
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_grow_eq_source
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_step_eq_source
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_scan_eq_source
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_calls_eq_source
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_calls_reuse_prefix
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_power_eq_source_power
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_calls_from_power_seed
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_calls_initial_cache
+#print axioms Cryptopals.SEAAtkinFastCacheAgreement.fast_power_initial_cache_eq_source

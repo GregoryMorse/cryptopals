@@ -1,0 +1,5 @@
+import SEAElkiesSplitAncestry
+
+#print axioms Cryptopals.SEAElkiesSplitAncestry.integer_factor_children_divide
+#print axioms Cryptopals.SEAElkiesSplitAncestry.descendant_divides_ancestor
+#print axioms Cryptopals.SEAElkiesSplitAncestry.descendant_root_is_ancestor_root

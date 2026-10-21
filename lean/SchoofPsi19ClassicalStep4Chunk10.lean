@@ -1,0 +1,71 @@
+import SchoofPsi19ClassicalStep4Chunk9
+
+/-! Kernel-checked Ψ19 coefficient cells 80–87. -/
+namespace Cryptopals.SchoofPsi19ClassicalStep4Chunk10
+
+open Cryptopals.SchoofPsi19ClassicalData
+open Cryptopals.SchoofPsi7PublishedBase (denote)
+open Cryptopals.SchoofTorsionRing
+open Cryptopals.SchoofIntBridge
+open Polynomial
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+theorem coeff_80 : (denote right).coeff 80 =
+    (denote rightCore * denote psi2Square).coeff 80 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_81 : (denote right).coeff 81 =
+    (denote rightCore * denote psi2Square).coeff 81 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_82 : (denote right).coeff 82 =
+    (denote rightCore * denote psi2Square).coeff 82 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_83 : (denote right).coeff 83 =
+    (denote rightCore * denote psi2Square).coeff 83 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_84 : (denote right).coeff 84 =
+    (denote rightCore * denote psi2Square).coeff 84 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_85 : (denote right).coeff 85 =
+    (denote rightCore * denote psi2Square).coeff 85 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_86 : (denote right).coeff 86 =
+    (denote rightCore * denote psi2Square).coeff 86 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+theorem coeff_87 : (denote right).coeff 87 =
+    (denote rightCore * denote psi2Square).coeff 87 := by
+  simp [denote, Polynomial.coeff_mul,
+    Cryptopals.SchoofIntBridge.castCoefficients,
+    Cryptopals.SchoofTorsionRing.fromCoefficients_coeff_in_range,
+    right, rightCore, psi2Square] <;> decide
+
+end Cryptopals.SchoofPsi19ClassicalStep4Chunk10

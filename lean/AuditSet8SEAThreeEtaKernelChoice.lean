@@ -1,0 +1,7 @@
+import SEAThreeEtaKernelChoice
+
+#print axioms Cryptopals.SEAThreeEtaKernelChoice.sourceOrigin_order_three
+#print axioms Cryptopals.SEAThreeEtaKernelChoice.sourceOrigin_xRep
+#print axioms Cryptopals.SEAThreeEtaKernelChoice.same_model_inverse_translation
+#print axioms Cryptopals.SEAThreeEtaKernelChoice.same_eta_inverse_translation
+#print axioms Cryptopals.SEAThreeEtaKernelChoice.same_eta_source_line

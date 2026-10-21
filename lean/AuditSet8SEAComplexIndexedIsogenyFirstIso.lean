@@ -1,0 +1,4 @@
+import SEAComplexIndexedIsogenyFirstIso
+
+#print axioms Cryptopals.SEAComplexIndexedIsogenyFirstIso.sourceModuloAnalyticKernelCurveEquiv
+#print axioms Cryptopals.SEAComplexIndexedIsogenyFirstIso.sourceModuloAnalyticKernelCurveEquiv_mk

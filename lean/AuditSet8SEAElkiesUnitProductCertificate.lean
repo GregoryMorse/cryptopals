@@ -1,0 +1,3 @@
+import SEAElkiesUnitProductCertificate
+
+#print axioms Cryptopals.SEAElkiesUnitProductCertificate.unit_product_certifies_gcd_one

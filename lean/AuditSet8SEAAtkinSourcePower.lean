@@ -1,0 +1,3 @@
+import SEAAtkinSourcePower
+
+#print axioms Cryptopals.SEAAtkinSourcePower.initial_frobenius_at_root

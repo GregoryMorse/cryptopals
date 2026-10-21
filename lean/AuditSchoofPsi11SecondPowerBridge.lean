@@ -1,0 +1,4 @@
+import SchoofPsi11SecondPowerBridge
+
+#print axioms Cryptopals.SchoofPsi11SecondPowerBridge.second_x_at_classical_root
+#print axioms Cryptopals.SchoofPsi11SecondPowerBridge.second_y_multiplier_at_classical_root

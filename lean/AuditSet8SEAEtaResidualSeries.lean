@@ -1,0 +1,6 @@
+import SEAEtaResidualSeries
+
+#print axioms Cryptopals.SEAEtaResidualSeries.series_value_shift_of_prefix_zero
+#print axioms Cryptopals.SEAEtaResidualSeries.norm_summable_of_smaller_radius
+#print axioms Cryptopals.SEAEtaResidualSeries.norm_summable_shift
+#print axioms Cryptopals.SEAEtaResidualSeries.pole_normalized_residual_tendsto_zero

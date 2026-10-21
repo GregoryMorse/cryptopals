@@ -1,0 +1,5 @@
+import SEAAtkinGcdCheck
+
+#print axioms Cryptopals.SEAAtkinGcdCheck.source_gcd_length_one_iff_unit
+#print axioms Cryptopals.SEAAtkinGcdCheck.source_gcd_length_one_iff_coprime
+#print axioms Cryptopals.SEAAtkinGcdCheck.separable_of_unit_gcd

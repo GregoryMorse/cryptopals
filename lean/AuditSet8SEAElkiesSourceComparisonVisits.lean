@@ -1,0 +1,5 @@
+import SEAElkiesSourceComparisonVisits
+
+#print axioms Cryptopals.SEAElkiesSourceComparisonVisits.scan_success_head
+#print axioms Cryptopals.SEAElkiesSourceComparisonVisits.scan_success_tail
+#print axioms Cryptopals.SEAElkiesSourceComparisonVisits.scan_success_visits

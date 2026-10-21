@@ -1,0 +1,167 @@
+namespace Cryptopals.Set8;
+
+internal sealed class NonceReuseVictim(byte[] key, byte[] nonce)
+{
+    private readonly byte[] _key = key.ToArray();
+    private readonly byte[] _nonce = nonce.ToArray();
+
+    public GcmPacket Capture(byte[] plaintext, byte[] aad) =>
+        ManualGcm.Encrypt(_key, _nonce.ToArray(), plaintext, aad.ToArray(), manual: true);
+
+    public bool Accepts(GcmPacket packet) => ManualGcm.Authenticate(_key, packet, manual: true);
+}
+
+internal sealed record NonceReuseAttackResult(
+    UInt128 RecoveredKey,
+    UInt128[] Candidates,
+    GcmPacket Source,
+    GcmPacket Forged);
+
+internal sealed record NonceReuseResult(
+    UInt128 RecoveredKey,
+    UInt128 ActualKey,
+    UInt128[] Candidates,
+    GcmPacket Source,
+    GcmPacket Forged);
+
+internal static class Solution8_63
+{
+    internal static readonly byte[] Key = Convert.FromHexString("000102030405060708090a0b0c0d0e0f");
+    internal static readonly byte[] Nonce = Convert.FromHexString("51753c6580c2726f20718414");
+
+    private static IEnumerable<byte[]> Blocks(byte[] data)
+    {
+        for (int offset = 0; offset < data.Length; offset += 16)
+        {
+            byte[] block = new byte[16];
+            Array.Copy(data, offset, block, 0, Math.Min(16, data.Length - offset));
+            yield return block;
+        }
+    }
+
+    private static byte[][] Input(GcmPacket packet) =>
+    [
+        .. Blocks(packet.Aad),
+        .. Blocks(packet.Ciphertext),
+        ManualGcm.LengthBlock(packet.Aad.LongLength, packet.Ciphertext.LongLength)
+    ];
+
+    private static UInt128[] Equation(GcmPacket left, GcmPacket right)
+    {
+        if (!left.Nonce.SequenceEqual(right.Nonce) || left.Tag.Length != 16 || right.Tag.Length != 16)
+            throw new ArgumentException("Need two full-tag packets under the same nonce.");
+        byte[][] leftBlocks = Input(left);
+        byte[][] rightBlocks = Input(right);
+        if (leftBlocks.Length != rightBlocks.Length)
+            throw new ArgumentException("This direct polynomial aligns equal block counts.");
+        UInt128[] coefficients = new UInt128[leftBlocks.Length + 1];
+        coefficients[0] = Gf128.FromBlock(left.Tag) ^ Gf128.FromBlock(right.Tag);
+        for (int index = 0; index < leftBlocks.Length; index++)
+            coefficients[leftBlocks.Length - index] ^=
+                Gf128.FromBlock(leftBlocks[index]) ^ Gf128.FromBlock(rightBlocks[index]);
+        return Gf128.Polynomial(coefficients);
+    }
+
+    public static UInt128 RecoverOneBlockKey(GcmPacket left, GcmPacket right)
+    {
+        if (!left.Nonce.SequenceEqual(right.Nonce) || !left.Aad.SequenceEqual(right.Aad) ||
+            left.Ciphertext.Length != 16 || right.Ciphertext.Length != 16 ||
+            left.Tag.Length != 16 || right.Tag.Length != 16)
+            throw new ArgumentException("Need equal-AAD, one-block, full-tag packets under one nonce.");
+        UInt128 difference = Gf128.FromBlock(left.Ciphertext) ^ Gf128.FromBlock(right.Ciphertext);
+        if (difference == 0)
+            throw new ArgumentException("Ciphertext blocks must differ.");
+        UInt128 tagDifference = Gf128.FromBlock(left.Tag) ^ Gf128.FromBlock(right.Tag);
+        return Gf128.SquareRoot(Gf128.Multiply(tagDifference, Gf128.Inverse(difference)));
+    }
+
+    private static (GcmPacket First, GcmPacket Second) ChosenOneBlockPackets(
+        NonceReuseVictim victim)
+    {
+        byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
+        byte[] changed = new byte[16];
+        changed[0] = 0x80;
+        return (
+            victim.Capture(new byte[16], aad),
+            victim.Capture(changed, aad));
+    }
+
+    public static NonceReuseAttackResult Attack(NonceReuseVictim victim)
+    {
+        byte[][] messages =
+        [
+            System.Text.Encoding.ASCII.GetBytes("The first chosen plaintext spans exactly forty-eight bytes!!")[..48],
+            System.Text.Encoding.ASCII.GetBytes("A different chosen plaintext also spans forty-eight bytes!")[..48],
+            System.Text.Encoding.ASCII.GetBytes("Third transcript independently checks every candidate root.")[..48]
+        ];
+        byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
+        GcmPacket[] packets = messages
+            .Select(message => victim.Capture(message, aad))
+            .ToArray();
+        UInt128[] candidates = Gf128.LinearRoots(Equation(packets[0], packets[1]));
+        UInt128[] matching = candidates
+            .Where(candidate => packets
+                .Select(packet => Gf128.FromBlock(packet.Tag) ^
+                    ManualGcm.GHash(candidate, packet.Aad, packet.Ciphertext))
+                .Distinct().Count() == 1)
+            .Distinct()
+            .ToArray();
+        (GcmPacket first, GcmPacket second) = ChosenOneBlockPackets(victim);
+        UInt128 recovered = RecoverOneBlockKey(first, second);
+        if (!matching.Contains(recovered))
+            throw new InvalidOperationException("The chosen one-block key is not transcript-consistent.");
+        UInt128 mask = Gf128.FromBlock(packets[0].Tag) ^
+            ManualGcm.GHash(recovered, packets[0].Aad, packets[0].Ciphertext);
+        byte[] ciphertext = packets[0].Ciphertext.ToArray();
+        ciphertext[0] ^= 0x80;
+        byte[] tag = Gf128.ToBlock(mask ^ ManualGcm.GHash(recovered, packets[0].Aad, ciphertext));
+        return new(recovered, candidates, packets[0],
+            new(packets[0].Nonce, ciphertext, packets[0].Aad, tag));
+    }
+
+    public static NonceReuseResult Solve()
+    {
+        NonceReuseAttackResult attempt = Attack(new NonceReuseVictim(Key, Nonce));
+        return new(attempt.RecoveredKey, ManualGcm.AuthenticationKey(Key, manual: true),
+            attempt.Candidates, attempt.Source, attempt.Forged);
+    }
+
+    private static bool GcmRoutesAgree()
+    {
+        byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
+        foreach (int length in new[] { 0, 1, 15, 16, 17, 48 })
+        foreach (int tagBits in new[] { 32, 128 })
+        {
+            byte[] plaintext = Enumerable.Range(0, length).Select(value => (byte)value).ToArray();
+            GcmPacket reference = ManualGcm.Encrypt(Key, Nonce, plaintext, aad, tagBits);
+            GcmPacket handwritten = ManualGcm.Encrypt(Key, Nonce, plaintext, aad,
+                tagBits, manual: true);
+            if (!reference.Ciphertext.SequenceEqual(handwritten.Ciphertext) ||
+                !reference.Tag.SequenceEqual(handwritten.Tag) ||
+                !ManualGcm.Authenticate(Key, handwritten) ||
+                !ManualGcm.Authenticate(Key, handwritten, manual: true))
+                return false;
+            byte[] alteredTag = handwritten.Tag.ToArray();
+            alteredTag[0] ^= 1;
+            if (ManualGcm.Authenticate(Key, handwritten with { Tag = alteredTag }, manual: true))
+                return false;
+        }
+        return true;
+    }
+
+    public static bool Challenge63()
+    {
+        NonceReuseResult result = Solve();
+        NonceReuseVictim victim = new(Key, Nonce);
+        (GcmPacket first, GcmPacket second) = ChosenOneBlockPackets(victim);
+        byte[] aad = System.Text.Encoding.ASCII.GetBytes("lesson=63");
+        return result.RecoveredKey == result.ActualKey && result.Candidates.Contains(result.RecoveredKey) &&
+            !result.Source.Ciphertext.SequenceEqual(result.Forged.Ciphertext) &&
+            victim.Accepts(result.Source) &&
+            victim.Accepts(result.Forged) &&
+            ManualGcm.AuthenticationKey(Key) == result.ActualKey &&
+            GcmRoutesAgree() &&
+            first.Ciphertext.SequenceEqual(ManualGcm.Encrypt(Key, Nonce, new byte[16], aad).Ciphertext) &&
+            RecoverOneBlockKey(first, second) == result.ActualKey;
+    }
+}

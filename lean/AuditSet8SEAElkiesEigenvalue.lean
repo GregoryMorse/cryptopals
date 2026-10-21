@@ -1,0 +1,5 @@
+import SEAElkiesEigenvalue
+
+#print axioms Cryptopals.SEAElkiesEigenvalue.eigenvalue_polynomial
+#print axioms Cryptopals.SEAElkiesEigenvalue.trace_from_signed_eigenvalue
+#print axioms Cryptopals.SEAElkiesEigenvalue.short_curve_trace_from_signed_eigenvalue

@@ -1,0 +1,6 @@
+import RC4ReferenceFreshJoint
+
+#print axioms Cryptopals.RC4ReferenceFreshJoint.selected_law_eq_slot
+#print axioms Cryptopals.RC4ReferenceFreshJoint.published_table_eq_slot
+#print axioms Cryptopals.RC4ReferenceFreshJoint.reference_count_total
+#print axioms Cryptopals.RC4ReferenceFreshJoint.independent_fresh_wrong_or_no_certificate_128

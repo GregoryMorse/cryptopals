@@ -1,0 +1,10 @@
+import P256InlineDouble
+
+#print axioms Cryptopals.P256InlineDouble.inlineDouble_canonical
+#print axioms Cryptopals.P256InlineDouble.sourceInlineDouble_eq_inlineDouble
+#print axioms Cryptopals.P256InlineDouble.inlineDouble_noncanonical_low
+#print axioms Cryptopals.P256InlineDouble.inlineDouble_noncanonical_high
+#print axioms Cryptopals.P256InlineDouble.inlineDouble_noncanonical_wrong
+#print axioms Cryptopals.P256InlineDouble.triggered_inlineDouble_wrong
+#print axioms Cryptopals.P256InlineDouble.assembly_sub_then_inlineDouble_wrong
+#print axioms Cryptopals.P256InlineDouble.assembly_sub_then_sourceInlineDouble_wrong

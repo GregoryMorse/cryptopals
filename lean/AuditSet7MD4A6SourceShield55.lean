@@ -1,0 +1,9 @@
+import MD4A6SourceShield55
+
+#print axioms Cryptopals.MD4A6SourceShield55.b1_target_sets_a6_shield
+#print axioms Cryptopals.MD4A6SourceShield55.prepared_prefix_a6_shield
+#print axioms Cryptopals.MD4A6SourceShield55.first_eight_keeps_a6_shields
+#print axioms Cryptopals.MD4A6SourceShield55.first_ten_keeps_a6_shields
+#print axioms Cryptopals.MD4A6SourceShield55.first_thirteen_keeps_a6_shields
+#print axioms Cryptopals.MD4A6SourceShield55.prepared_m14_keeps_a6_shields
+#print axioms Cryptopals.MD4A6SourceShield55.first_round_source_a6_shields

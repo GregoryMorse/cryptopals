@@ -1,0 +1,8 @@
+import SEAThreeEtaGenericRoots
+
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.relation_fiber_natDegree
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.generic_fiber_separable
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.generic_fiber_four_distinct_roots
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.zero_fiber_root_iff
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.zero_fiber_two_distinct_roots
+#print axioms Cryptopals.SEAThreeEtaGenericRoots.branch_fiber_two_distinct_roots

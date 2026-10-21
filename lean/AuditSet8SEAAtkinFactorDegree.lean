@@ -1,0 +1,7 @@
+import SEAAtkinFactorDegree
+
+#print axioms Cryptopals.SEAAtkinFactorDegree.divisor_eq_of_prime_quotient_exclusion
+#print axioms Cryptopals.SEAAtkinFactorDegree.every_irreducible_factor_has_degree
+#print axioms Cryptopals.SEAAtkinFactorDegree.checked_remainder_supplies_period
+#print axioms Cryptopals.SEAAtkinFactorDegree.checked_frobenius_equal_degree
+#print axioms Cryptopals.SEAAtkinFactorDegree.failed_proper_check_excludes_later_equal_degree

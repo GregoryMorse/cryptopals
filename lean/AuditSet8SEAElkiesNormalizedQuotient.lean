@@ -1,0 +1,7 @@
+import SEAElkiesNormalizedQuotient
+
+#print axioms Cryptopals.SEAElkiesNormalizedQuotient.checked_kernel_base_change
+#print axioms Cryptopals.SEAElkiesNormalizedQuotient.checked_quotient_exists
+#print axioms Cryptopals.SEAElkiesNormalizedQuotient.accepted_kernel_quotient
+#print axioms Cryptopals.SEAElkiesNormalizedQuotient.checked_velu_constant
+#print axioms Cryptopals.SEAElkiesNormalizedQuotient.checked_velu_pullback

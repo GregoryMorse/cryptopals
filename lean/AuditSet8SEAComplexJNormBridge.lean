@@ -1,0 +1,3 @@
+import SEAComplexJNormBridge
+
+#print axioms Cryptopals.SEAComplexJNormBridge.assembled_generator_eq_source_curve_j_quotient_period_norm

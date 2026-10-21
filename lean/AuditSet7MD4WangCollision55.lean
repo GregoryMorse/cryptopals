@@ -1,0 +1,5 @@
+import MD4WangCollision55
+
+#print axioms Cryptopals.MD4WangCollision55.high_bit_add_ne_self
+#print axioms Cryptopals.MD4WangCollision55.wang_messages_distinct
+#print axioms Cryptopals.MD4WangCollision55.full_path_implies_digest_collision

@@ -1,0 +1,4 @@
+import SEAComplexSecantAlgebra
+
+#print axioms Cryptopals.SEAComplexSecantAlgebra.secant_numerator_identity
+#print axioms Cryptopals.SEAComplexSecantAlgebra.secant_slope_derivative_identity

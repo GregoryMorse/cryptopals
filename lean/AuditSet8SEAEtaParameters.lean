@@ -1,0 +1,7 @@
+import SEAEtaParameters
+
+#print axioms Cryptopals.SEAEtaParameters.source_s_positive
+#print axioms Cryptopals.SEAEtaParameters.source_s_divisible
+#print axioms Cryptopals.SEAEtaParameters.source_s_le_twelve
+#print axioms Cryptopals.SEAEtaParameters.source_s_minimal
+#print axioms Cryptopals.SEAEtaParameters.source_v_pole_identity

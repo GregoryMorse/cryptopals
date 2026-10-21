@@ -1,0 +1,14 @@
+import MD4Path55
+
+#print axioms Cryptopals.MD4Path55.generated_block_matches_words
+#print axioms Cryptopals.MD4Path55.generated_first_chunk0
+#print axioms Cryptopals.MD4Path55.generated_first_chunk1
+#print axioms Cryptopals.MD4Path55.generated_first_chunk2
+#print axioms Cryptopals.MD4Path55.generated_first_chunk3
+#print axioms Cryptopals.MD4Path55.generated_first_chunk4
+#print axioms Cryptopals.MD4Path55.generated_first_chunk5
+#print axioms Cryptopals.MD4Path55.generated_first_chunk6
+#print axioms Cryptopals.MD4Path55.generated_later_chunk0
+#print axioms Cryptopals.MD4Path55.generated_later_chunk1
+#print axioms Cryptopals.MD4Path55.implemented_path_has_126_conditions
+#print axioms Cryptopals.MD4Path55.generated_collision_satisfies_implemented_path

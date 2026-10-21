@@ -1,0 +1,3 @@
+import SEAComplexIndexedTorusInjectivity
+
+#print axioms Cryptopals.SEAComplexIndexedTorusInjectivity.quotientTorusPoint_injective

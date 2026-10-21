@@ -1,0 +1,6 @@
+import SchoofOddTorsionUpper
+
+#print axioms Cryptopals.SchoofOddTorsionUpper.odd_torsion_card_le_twice_polynomial_degree
+#print axioms Cryptopals.SchoofOddTorsionUpper.classical_odd_torsion_card_le
+#print axioms Cryptopals.SchoofOddTorsionUpper.torsion_subgroup_card_le_of_nonzero_bound
+#print axioms Cryptopals.SchoofOddTorsionUpper.classical_odd_torsion_subgroup_card_le

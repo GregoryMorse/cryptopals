@@ -1,0 +1,4 @@
+import SEAThreeTateActualIsogeny
+
+#print axioms Cryptopals.SEAThreeTateActualIsogeny.tate_to_short_degree_one
+#print axioms Cryptopals.SEAThreeTateActualIsogeny.tate_has_actual_three_isogeny

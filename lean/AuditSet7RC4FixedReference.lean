@@ -1,0 +1,5 @@
+import RC4FixedReference
+
+#print axioms Cryptopals.RC4FixedReference.root_ratio_lipschitz
+#print axioms Cryptopals.RC4FixedReference.sqrt_ratio_lipschitz
+#print axioms Cryptopals.RC4FixedReference.fixed_reference_moment_bound

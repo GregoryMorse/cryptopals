@@ -1,0 +1,5 @@
+import RC4ReferenceGenericHost
+
+#print axioms Cryptopals.RC4ReferenceGenericHost.bounded_host_margin_implies_near_ratio
+
+#print axioms Cryptopals.RC4ReferenceGenericHost.whole_cookie_host_margin_of_table_certificate

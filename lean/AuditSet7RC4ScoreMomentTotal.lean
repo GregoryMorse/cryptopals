@@ -1,0 +1,10 @@
+import RC4ScoreMomentTotal
+
+#print axioms Cryptopals.RC4ScoreMomentTotal.all_rejection_130
+#print axioms Cryptopals.RC4ScoreMomentTotal.all_mean_false_qualification_130
+#print axioms Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130
+#print axioms Cryptopals.RC4ScoreMomentTotal.integer_histogram_guard_iff
+#print axioms Cryptopals.RC4ScoreMomentTotal.all_integer_guards_iff
+#print axioms Cryptopals.RC4ScoreMomentTotal.interior_implies_actual_moments
+#print axioms Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled
+#print axioms Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_128

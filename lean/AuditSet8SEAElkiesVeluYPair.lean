@@ -1,0 +1,5 @@
+import SEAElkiesVeluYPair
+
+#print axioms Cryptopals.SEAElkiesVeluYPair.short_translation_y_slope
+#print axioms Cryptopals.SEAElkiesVeluYPair.short_translation_y_pair_rational
+#print axioms Cryptopals.SEAElkiesVeluYPair.short_velu_y_rational_kernel_sum

@@ -1,0 +1,25 @@
+import SchoofQueryBudget
+import SchoofRetryQueryBudget
+
+#print axioms Cryptopals.SchoofQueryBudget.depth_done
+#print axioms Cryptopals.SchoofQueryBudget.depth_ask
+#print axioms Cryptopals.SchoofQueryBudget.depth_bind_le
+#print axioms Cryptopals.SchoofQueryBudget.depth_bind_bounded
+#print axioms Cryptopals.SchoofQueryBudget.depth_ask_bind_bounded
+#print axioms Cryptopals.SchoofQueryBudget.visits_le_depth
+#print axioms Cryptopals.SchoofQueryBudget.double_depth
+#print axioms Cryptopals.SchoofQueryBudget.add_depth
+#print axioms Cryptopals.SchoofQueryBudget.scaleLoop_depth
+#print axioms Cryptopals.SchoofQueryBudget.scalePoint_depth
+#print axioms Cryptopals.SchoofQueryBudget.same_depth
+#print axioms Cryptopals.SchoofQueryBudget.matches_depth
+#print axioms Cryptopals.SchoofQueryBudget.trace_depth
+#print axioms Cryptopals.SchoofQueryBudget.trace_visits
+
+#print axioms Cryptopals.SchoofRetryQueryBudget.attemptQueries_le
+#print axioms Cryptopals.SchoofRetryQueryBudget.treeQueries_le_attempts
+#print axioms Cryptopals.SchoofRetryQueryBudget.normalized_initial_valid
+#print axioms Cryptopals.SchoofRetryQueryBudget.initial_source_retry_with_query_budget
+#print axioms Cryptopals.SchoofRetryQueryBudget.normalized_source_retry_with_query_budget
+#print axioms Cryptopals.SchoofRetryQueryBudget.normalized_odd_retry_with_query_budget
+

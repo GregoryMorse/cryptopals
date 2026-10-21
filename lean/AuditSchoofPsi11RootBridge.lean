@@ -1,0 +1,4 @@
+import SchoofPsi11RootBridge
+
+#print axioms Cryptopals.SchoofPsi11RootBridge.source_represents_classical
+#print axioms Cryptopals.SchoofPsi11RootBridge.fast_root_of_classical

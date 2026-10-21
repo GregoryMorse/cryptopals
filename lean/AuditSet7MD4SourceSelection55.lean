@@ -1,0 +1,4 @@
+import MD4SourceSelection55
+
+#print axioms Cryptopals.MD4SourceSelection55.source_to_checked_selection
+#print axioms Cryptopals.MD4SourceSelection55.source_to_checked_selection_with_first_124

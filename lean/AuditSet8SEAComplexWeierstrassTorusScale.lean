@@ -1,0 +1,7 @@
+import SEAComplexWeierstrassTorusScale
+
+#print axioms Cryptopals.SEAComplexWeierstrassTorusScale.torusScaleMap_mk
+#print axioms Cryptopals.SEAComplexWeierstrassTorusScale.inverse_correspondence
+#print axioms Cryptopals.SEAComplexWeierstrassTorusScale.torusScaleAddEquiv
+#print axioms Cryptopals.SEAComplexWeierstrassTorusScale.indexedTorusScaleAddEquiv
+#print axioms Cryptopals.SEAComplexWeierstrassTorusScale.indexedTorusScaleAddEquiv_mk

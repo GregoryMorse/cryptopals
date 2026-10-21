@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassSurjectivity
+
+#print axioms Cryptopals.SEAComplexWeierstrassSurjectivity.normalized_weierstrassP_surjective_on_regular

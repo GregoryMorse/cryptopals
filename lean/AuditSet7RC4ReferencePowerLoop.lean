@@ -1,0 +1,9 @@
+import RC4ReferencePowerLoop
+
+#print axioms Cryptopals.RC4ReferencePowerLoop.power_loop_correct
+#print axioms Cryptopals.RC4ReferencePowerLoop.power_manual_correct
+#print axioms Cryptopals.RC4ReferencePowerLoop.polynomial_loop_correct
+#print axioms Cryptopals.RC4ReferencePowerLoop.eight_term_numerator_eq_model
+#print axioms Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_host
+#print axioms Cryptopals.RC4ReferencePowerLoop.loop_weight_eq_certified_model
+#print axioms Cryptopals.RC4ReferencePowerLoop.score_loop_eq_host

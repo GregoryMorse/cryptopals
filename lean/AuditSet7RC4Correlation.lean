@@ -1,0 +1,17 @@
+import RC4Correlation
+
+#print axioms Cryptopals.RC4Correlation.correct_candidate_score
+
+#print axioms Cryptopals.RC4Correlation.displaced_candidate_score
+
+#print axioms Cryptopals.RC4Correlation.winner_shifted_of_zero_peak
+
+#print axioms Cryptopals.RC4Correlation.winner_max
+
+#print axioms Cryptopals.RC4Correlation.winner_correct_of_strict_separation
+
+#print axioms Cryptopals.RC4Correlation.population_correct_score
+
+#print axioms Cryptopals.RC4Correlation.population_gap_eq_half_squared_distance
+
+#print axioms Cryptopals.RC4Correlation.population_correct_strictly_better_of_asymmetry

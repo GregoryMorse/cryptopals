@@ -1,0 +1,4 @@
+import SEAElkiesActualZCurve
+
+#print axioms Cryptopals.SEAElkiesActualZCurve.normalized_z_coordinates_on_curve
+#print axioms Cryptopals.SEAElkiesActualZCurve.actual_z_coordinates_on_curve

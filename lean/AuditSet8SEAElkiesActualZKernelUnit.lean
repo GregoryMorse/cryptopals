@@ -1,0 +1,4 @@
+import SEAElkiesActualZKernelUnit
+
+#print axioms Cryptopals.SEAElkiesActualZKernelUnit.actual_z_kernel_unit_constant
+#print axioms Cryptopals.SEAElkiesActualZKernelUnit.actual_z_kernel_nonzero

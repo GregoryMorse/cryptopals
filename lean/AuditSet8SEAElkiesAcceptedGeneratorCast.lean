@@ -1,0 +1,3 @@
+import SEAElkiesAcceptedGeneratorCast
+
+#print axioms Cryptopals.SEAElkiesAcceptedGeneratorCast.accepted_generator_cast

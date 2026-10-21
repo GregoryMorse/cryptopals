@@ -1,0 +1,4 @@
+import SEAVeluNewtonThree
+
+#print axioms Cryptopals.SEAVeluNewtonThree.from_roots_newton_sums
+#print axioms Cryptopals.SEAVeluNewtonThree.target_from_roots

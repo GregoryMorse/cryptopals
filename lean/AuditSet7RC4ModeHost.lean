@@ -1,0 +1,19 @@
+import RC4ModeHost
+
+#print axioms Cryptopals.RC4ModeHost.histogram_index_cookie
+#print axioms Cryptopals.RC4ModeHost.histogram_index_calibration_zero
+#print axioms Cryptopals.RC4ModeHost.histogram_index_calibration_one
+#print axioms Cryptopals.RC4ModeHost.all_host_histograms_have_gap
+#print axioms Cryptopals.RC4ModeHost.sampled_byte_cookie
+#print axioms Cryptopals.RC4ModeHost.sampled_byte_calibration
+#print axioms Cryptopals.RC4ModeHost.sampled_byte_independent
+#print axioms Cryptopals.RC4ModeHost.sampled_byte_measurable
+#print axioms Cryptopals.RC4ModeHost.sampled_byte_law
+#print axioms Cryptopals.RC4ModeHost.sampled_probability_gap
+#print axioms Cryptopals.RC4ModeHost.xor_count_range
+#print axioms Cryptopals.RC4ModeHost.modeled_counts_eq_range
+#print axioms Cryptopals.RC4ModeHost.conditional_17_run_mode_failure_128
+#print axioms Cryptopals.RC4ModeHost.modeled_17_run_mode_failure_128
+#print axioms Cryptopals.RC4ModeHost.recovered_cookie_of_all_target_modes
+#print axioms Cryptopals.RC4ModeHost.modeled_output_correct_of_all_target_modes
+#print axioms Cryptopals.RC4ModeHost.modeled_cookie_total_failure_128

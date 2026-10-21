@@ -1,0 +1,513 @@
+{
+  "recordedAtUtc": "2026-10-15T22:53:00.658707+00:00",
+  "scope": "Independent runtime executions; expected orders are used only to check returned results. Compiler verification and probability proofs are separate gates.",
+  "published": false,
+  "sourceSha256": {
+    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
+    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
+    "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
+    "Python/Set8/Solution8_59.py": "081dd5645d235620a26a5357d8413558414ab44f130429e8c13e18ed261f2dab",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/NumberTheory.cs": "66c3d0d0d94dd970e37dafa745ce3ecfd8b3ceed0c88c288303676e0a593db62",
+    "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
+    "CSharp/Set5/Arithmetic.cs": "1e28b42a778e42b95c636f5b720ae1bb0bd0d068688d41658e7c6f71d3b894a1",
+    "CSharp/Runner.cs": "a36f02c246372bf22cf5258ee3280660facabfbfd15164c0e2108ea3669c6502"
+  },
+  "testedAssemblySha256": "98852bd9500e414b6795db82dcdf91bfaafd4d70574348d745d09667b3a9f3a3",
+  "passed": true,
+  "cases": [
+    {
+      "field": "5",
+      "a": "0",
+      "b": "1",
+      "expectedOrder": "6",
+      "python": {
+        "default": {
+          "order": "6",
+          "trace": "0",
+          "modulus": "42",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 0
+            }
+          ],
+          "seconds": 0.006
+        },
+        "odd": {
+          "order": "6",
+          "trace": "0",
+          "modulus": "21",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 0
+            }
+          ],
+          "seconds": 0.005
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "5",
+          "a": "0",
+          "b": "1",
+          "order": "6",
+          "trace": "0",
+          "modulus": "42",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 0
+            }
+          ],
+          "seconds": 0.116
+        },
+        "odd": {
+          "field": "5",
+          "a": "0",
+          "b": "1",
+          "order": "6",
+          "trace": "0",
+          "modulus": "21",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 0
+            }
+          ],
+          "seconds": 0.131
+        }
+      }
+    },
+    {
+      "field": "7",
+      "a": "1",
+      "b": "1",
+      "expectedOrder": "5",
+      "python": {
+        "default": {
+          "order": "5",
+          "trace": "3",
+          "modulus": "30",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 1
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.005
+        },
+        "odd": {
+          "order": "5",
+          "trace": "3",
+          "modulus": "15",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.005
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "7",
+          "a": "1",
+          "b": "1",
+          "order": "5",
+          "trace": "3",
+          "modulus": "30",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 1
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.111
+        },
+        "odd": {
+          "field": "7",
+          "a": "1",
+          "b": "1",
+          "order": "5",
+          "trace": "3",
+          "modulus": "15",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.109
+        }
+      }
+    },
+    {
+      "field": "11",
+      "a": "1",
+      "b": "1",
+      "expectedOrder": "14",
+      "python": {
+        "default": {
+          "order": "14",
+          "trace": "-2",
+          "modulus": "30",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.006
+        },
+        "odd": {
+          "order": "14",
+          "trace": "-2",
+          "modulus": "105",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 3
+            },
+            {
+              "ell": 7,
+              "value": 5
+            }
+          ],
+          "seconds": 0.023
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "11",
+          "a": "1",
+          "b": "1",
+          "order": "14",
+          "trace": "-2",
+          "modulus": "30",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 3
+            }
+          ],
+          "seconds": 0.141
+        },
+        "odd": {
+          "field": "11",
+          "a": "1",
+          "b": "1",
+          "order": "14",
+          "trace": "-2",
+          "modulus": "105",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 3
+            },
+            {
+              "ell": 7,
+              "value": 5
+            }
+          ],
+          "seconds": 0.132
+        }
+      }
+    },
+    {
+      "field": "101",
+      "a": "2",
+      "b": "3",
+      "expectedOrder": "96",
+      "python": {
+        "default": {
+          "order": "96",
+          "trace": "6",
+          "modulus": "210",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 6
+            }
+          ],
+          "seconds": 0.026
+        },
+        "odd": {
+          "order": "96",
+          "trace": "6",
+          "modulus": "105",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 6
+            }
+          ],
+          "seconds": 0.026
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "101",
+          "a": "2",
+          "b": "3",
+          "order": "96",
+          "trace": "6",
+          "modulus": "210",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 6
+            }
+          ],
+          "seconds": 0.18
+        },
+        "odd": {
+          "field": "101",
+          "a": "2",
+          "b": "3",
+          "order": "96",
+          "trace": "6",
+          "modulus": "105",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 6
+            }
+          ],
+          "seconds": 0.134
+        }
+      }
+    },
+    {
+      "field": "1009",
+      "a": "2",
+      "b": "3",
+      "expectedOrder": "1068",
+      "python": {
+        "default": {
+          "order": "1068",
+          "trace": "-58",
+          "modulus": "210",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 5
+            }
+          ],
+          "seconds": 0.038
+        },
+        "odd": {
+          "order": "1068",
+          "trace": "-58",
+          "modulus": "1155",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 5
+            },
+            {
+              "ell": 11,
+              "value": 8
+            }
+          ],
+          "seconds": 0.253
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "1009",
+          "a": "2",
+          "b": "3",
+          "order": "1068",
+          "trace": "-58",
+          "modulus": "210",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 5
+            }
+          ],
+          "seconds": 0.29
+        },
+        "odd": {
+          "field": "1009",
+          "a": "2",
+          "b": "3",
+          "order": "1068",
+          "trace": "-58",
+          "modulus": "1155",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 5
+            },
+            {
+              "ell": 11,
+              "value": 8
+            }
+          ],
+          "seconds": 0.265
+        }
+      }
+    }
+  ]
+}

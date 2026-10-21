@@ -1,0 +1,3 @@
+import RC4UniformKeyMeasure
+
+#print axioms Cryptopals.RC4UniformKeyMeasure.key_byte_law_of_uniform_key

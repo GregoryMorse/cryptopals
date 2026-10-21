@@ -1,0 +1,27 @@
+import ConcreteDuplicateRSA61
+import DuplicateRSA61FactorTables
+
+#print axioms Cryptopals.Pratt61.eve_p_prime
+#print axioms Cryptopals.Pratt61.eve_q_prime
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.p_prime
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.q_prime
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.p_q_coprime
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.message_below_modulus
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.exponent_matches_p
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.exponent_matches_q
+#print axioms Cryptopals.ConcreteDuplicateRSA61Inputs.private_inverse_mod_lcm
+#print axioms Cryptopals.ConcreteDuplicateRSA61P.signature_period
+#print axioms Cryptopals.ConcreteDuplicateRSA61P.signature_local_log
+#print axioms Cryptopals.ConcreteDuplicateRSA61P.message_period
+#print axioms Cryptopals.ConcreteDuplicateRSA61Q.signature_period
+#print axioms Cryptopals.ConcreteDuplicateRSA61Q.signature_local_log
+#print axioms Cryptopals.ConcreteDuplicateRSA61Q.message_period
+#print axioms Cryptopals.ConcreteDuplicateRSA61.replacement_modulus_matches_host
+#print axioms Cryptopals.ConcreteDuplicateRSA61.replacement_exponent_coprime_period
+#print axioms Cryptopals.ConcreteDuplicateRSA61.copied_signature_verifies
+#print axioms Cryptopals.ConcreteDuplicateRSA61.replacement_private_key_roundtrip
+#print axioms Cryptopals.ConcreteDuplicateRSA61.public_key_is_different
+#print axioms Cryptopals.DuplicateRSA61FactorTables.p_factor_table_complete
+#print axioms Cryptopals.DuplicateRSA61FactorTables.q_factor_table_complete
+#print axioms Cryptopals.DuplicateRSA61FactorTables.p_factor_table_primes
+#print axioms Cryptopals.DuplicateRSA61FactorTables.q_factor_table_primes

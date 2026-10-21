@@ -1,0 +1,4 @@
+import SEAElkiesSourceSamePointCall
+
+#print axioms Cryptopals.SEAElkiesSourceSamePointCall.source_same_call_to_return
+#print axioms Cryptopals.SEAElkiesSourceSamePointCall.source_same_call_refines

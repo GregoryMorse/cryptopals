@@ -1,0 +1,11 @@
+import RC4ReferenceJointBudget
+
+#print axioms Cryptopals.RC4ReferenceJointBudget.event_mass_le_one
+
+#print axioms Cryptopals.RC4ReferenceJointBudget.product_event_mass
+
+#print axioms Cryptopals.RC4ReferenceJointBudget.joint_failure_le_sum
+
+#print axioms Cryptopals.RC4ReferenceJointBudget.accepted_failure_le_sum
+
+#print axioms Cryptopals.RC4ReferenceJointBudget.rejected_or_failure_partition

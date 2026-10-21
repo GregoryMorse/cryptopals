@@ -1,0 +1,34 @@
+{
+  "normalization": "ASCII, CRLF converted to LF; final newline retained",
+  "verified_on": "2026-10-06",
+  "files": [
+    {
+      "challenge": 4,
+      "url": "https://cryptopals.com/static/challenge-data/4.txt",
+      "sha256": "c87c921c561bf2a69cf4847dd6649f6d05430fcabae80fe5e78b56d78978a436",
+      "bytes": 19944,
+      "lines": 327
+    },
+    {
+      "challenge": 6,
+      "url": "https://cryptopals.com/static/challenge-data/6.txt",
+      "sha256": "9cce7ff2a0ade90b54c0e20ee8283c0cd8caa7663f995eff2d7b9ace3bd53d8d",
+      "bytes": 3900,
+      "lines": 64
+    },
+    {
+      "challenge": 7,
+      "url": "https://cryptopals.com/static/challenge-data/7.txt",
+      "sha256": "c50fd4291beb52b9fbac8c4bddc5454c7757d0988359e5625e430bc7cdd709c3",
+      "bytes": 3904,
+      "lines": 64
+    },
+    {
+      "challenge": 8,
+      "url": "https://cryptopals.com/static/challenge-data/8.txt",
+      "sha256": "d61d668f428e48b70c4148ba6a3201afb6d6bd8f630686f23162400683a066b7",
+      "bytes": 65484,
+      "lines": 204
+    }
+  ]
+}

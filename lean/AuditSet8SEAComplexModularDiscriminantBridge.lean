@@ -1,0 +1,4 @@
+import SEAComplexModularDiscriminantBridge
+
+#print axioms Cryptopals.SEAComplexModularDiscriminantBridge.periodPair_discriminant_ne_zero_of_normalization
+#print axioms Cryptopals.SEAComplexModularDiscriminantBridge.quotientCurve_isElliptic_of_modular_normalization

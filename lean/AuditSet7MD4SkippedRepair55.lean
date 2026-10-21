@@ -1,0 +1,11 @@
+import MD4SkippedRepair55
+
+#print axioms Cryptopals.MD4SkippedRepair55.restores_first
+#print axioms Cryptopals.MD4SkippedRepair55.preserves_prior
+#print axioms Cryptopals.MD4SkippedRepair55.restores_second
+#print axioms Cryptopals.MD4SkippedRepair55.keeps_skipped_output
+#print axioms Cryptopals.MD4SkippedRepair55.restores_fourth
+#print axioms Cryptopals.MD4SkippedRepair55.rejoins
+#print axioms Cryptopals.MD4SkippedRepair55.keeps_other_word
+#print axioms Cryptopals.MD4SkippedRepair55.preserves_first_round
+#print axioms Cryptopals.MD4SkippedRepair55.uses_changed_word

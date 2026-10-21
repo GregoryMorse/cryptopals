@@ -1,0 +1,6 @@
+import DuplicateRSA61FactorTables
+
+#print axioms Cryptopals.DuplicateRSA61FactorTables.p_factor_table_complete
+#print axioms Cryptopals.DuplicateRSA61FactorTables.q_factor_table_complete
+#print axioms Cryptopals.DuplicateRSA61FactorTables.p_factor_table_primes
+#print axioms Cryptopals.DuplicateRSA61FactorTables.q_factor_table_primes

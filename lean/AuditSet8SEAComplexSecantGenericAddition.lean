@@ -1,0 +1,5 @@
+import SEAComplexSecantGenericAddition
+
+#print axioms Cryptopals.SEAComplexSecantGenericAddition.secantDomain_isOpen
+#print axioms Cryptopals.SEAComplexSecantGenericAddition.normalized_secant_y_eq_translate_on_domain
+#print axioms Cryptopals.SEAComplexSecantGenericAddition.normalized_point_add_on_secant_domain

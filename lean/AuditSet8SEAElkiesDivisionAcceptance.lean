@@ -1,0 +1,4 @@
+import SEAElkiesDivisionAcceptance
+
+#print axioms Cryptopals.SEAElkiesDivisionAcceptance.annihilation_of_division_factor
+#print axioms Cryptopals.SEAElkiesDivisionAcceptance.checked_factor_from_division_and_closure

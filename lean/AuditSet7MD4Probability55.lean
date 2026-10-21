@@ -1,0 +1,10 @@
+import MD4Probability55
+
+#print axioms Cryptopals.MD4Probability55.majority_independent_iff
+#print axioms Cryptopals.MD4Probability55.toggled_equal_bit_breaks_condition
+#print axioms Cryptopals.MD4Probability55.c5_repair_seven_of_eight
+#print axioms Cryptopals.MD4Probability55.c6_repair_three_of_four
+#print axioms Cryptopals.MD4Probability55.wang_model_21_of_1024
+#print axioms Cryptopals.MD4Probability55.naito_two_remaining_bits_one_of_four
+#print axioms Cryptopals.MD4Probability55.conditional_failure_product_le
+#print axioms Cryptopals.MD4Probability55.conditional_309_attempts_meet_128

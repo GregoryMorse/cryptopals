@@ -1,0 +1,7 @@
+import GCM64UniversalWordWindow
+
+#print axioms Cryptopals.GCM64ProjectedMapSurjective.sourceProjectedLinear_surjective
+#print axioms Cryptopals.GCM64LargeCandidateRank.independent_candidates_projected_interpolation
+#print axioms Cryptopals.GCM64LargeCandidateRank.source_words_large_candidates_full_tag_window
+#print axioms Cryptopals.GCM64UniversalWordWindow.universal_seventeen_effect_window
+#print axioms Cryptopals.GCM64UniversalWordWindow.wordEffect_xor_edits

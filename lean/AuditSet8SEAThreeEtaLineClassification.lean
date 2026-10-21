@@ -1,0 +1,5 @@
+import SEAThreeEtaLineClassification
+
+#print axioms Cryptopals.SEAThreeEtaLineClassification.represents_has_order_three_generator
+#print axioms Cryptopals.SEAThreeEtaLineClassification.eta_root_has_unique_line
+#print axioms Cryptopals.SEAThreeEtaLineClassification.represents_injective

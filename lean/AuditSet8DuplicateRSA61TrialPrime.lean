@@ -1,0 +1,6 @@
+import DuplicateRSA61TrialPrime
+
+#print axioms Cryptopals.DuplicateRSA61TrialPrime.trial_guard_iff
+#print axioms Cryptopals.DuplicateRSA61TrialPrime.trial_prime_iff
+#print axioms Cryptopals.DuplicateRSA61TrialPrime.p_factor_table_passes_trial
+#print axioms Cryptopals.DuplicateRSA61TrialPrime.q_factor_table_passes_trial

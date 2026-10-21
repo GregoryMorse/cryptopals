@@ -1,0 +1,46 @@
+{
+  "recordedAtUtc": "2026-10-15T23:51:41.518876+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAElkiesEigenvalue": 2048
+  },
+  "compilerMeasurements": {
+    "SEAElkiesEigenvalue": {
+      "module": "SEAElkiesEigenvalue",
+      "sourceSha256": "2bb5d163b08a386c17d3c364c4e2041f37315d100b60a7d283dc7b4ea121056e",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 13.35,
+      "peakObservedWorkingSetMiB": 2038.66,
+      "peakObservedPrivateCommitMiB": 4844.89
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAElkiesEigenvalue"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAElkiesEigenvalue.lean": "2bb5d163b08a386c17d3c364c4e2041f37315d100b60a7d283dc7b4ea121056e"
+  },
+  "dependencies": {
+    "Cryptopals.SEAElkiesEigenvalue.eigenvalue_polynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesEigenvalue.trace_from_signed_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesEigenvalue.short_curve_trace_from_signed_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

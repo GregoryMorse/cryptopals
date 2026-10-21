@@ -1,0 +1,5 @@
+import SEAPrimeActualAtkin
+
+#print axioms Cryptopals.SEAPrimeActualAtkin.checked_eta_retains_curve_trace
+#print axioms Cryptopals.SEAPrimeActualAtkin.checked_eta_retains_curve_trace_of_basis
+#print axioms Cryptopals.SEAPrimeActualAtkin.checked_injective_eta_retains_curve_trace_of_basis

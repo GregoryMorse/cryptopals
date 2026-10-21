@@ -1,0 +1,32 @@
+import MD4NaitoSearch55
+
+#print axioms Cryptopals.MD4NaitoSearch55.zero_selects_no_bits
+#print axioms Cryptopals.MD4NaitoSearch55.full_index_selects_all_bits
+#print axioms Cryptopals.MD4NaitoSearch55.one_hot_index_selects_one_bit
+#print axioms Cryptopals.MD4NaitoSearch55.trial_matches_direct_mask
+#print axioms Cryptopals.MD4NaitoSearch55.selected_index_mask_is_free
+#print axioms Cryptopals.MD4NaitoSearch55.trial_preserves_through_c6_of_free_shields
+#print axioms Cryptopals.MD4NaitoSearch55.path_splits_at_naito_tail
+#print axioms Cryptopals.MD4NaitoSearch55.full_path_iff_prefix_and_tail
+#print axioms Cryptopals.MD4NaitoSearch55.search_index_count
+#print axioms Cryptopals.MD4NaitoSearch55.index_in_search_iff
+#print axioms Cryptopals.MD4NaitoSearch55.first_passing_sound
+#print axioms Cryptopals.MD4NaitoSearch55.first_passing_complete
+#print axioms Cryptopals.MD4NaitoSearch55.first_passing_append_of_some
+#print axioms Cryptopals.MD4NaitoSearch55.search_sound
+#print axioms Cryptopals.MD4NaitoSearch55.search_complete_if_passing_trial_exists
+#print axioms Cryptopals.MD4NaitoSearch55.checked_search_sound
+#print axioms Cryptopals.MD4NaitoSearch55.checked_search_complete_if_first_is_valid
+#print axioms Cryptopals.MD4NaitoSearch55.verified_pair_sound
+#print axioms Cryptopals.MD4NaitoSearch55.checked_trial_sound
+#print axioms Cryptopals.MD4NaitoSearch55.checked_trial_complete_if_first_is_valid
+#print axioms Cryptopals.MD4NaitoSearch55.checked_trial_returns_collision
+#print axioms Cryptopals.MD4NaitoSearch55.select_candidate_sound
+#print axioms Cryptopals.MD4NaitoSearch55.checked_selection_sound
+#print axioms Cryptopals.MD4NaitoSearch55.checked_selection_eq_filter
+#print axioms Cryptopals.MD4NaitoSearch55.checked_selection_of_selected
+#print axioms Cryptopals.MD4NaitoSearch55.checked_selection_iff_selected_and_verified
+#print axioms Cryptopals.MD4NaitoSearch55.checked_selection_returns_collision
+#print axioms Cryptopals.MD4NaitoSearch55.generated_block_accepted_pair
+#print axioms Cryptopals.MD4NaitoSearch55.generated_block_passes_tail
+#print axioms Cryptopals.MD4NaitoSearch55.generated_block_checked_selection

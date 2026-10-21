@@ -1,0 +1,205 @@
+"""Check focused Schoof/SEA source gates and their foundational axioms.
+
+Includes the four published counter-result theorems. It does not replace
+the full repository coverage audit or separate numerical per-prime replay.
+It requires current Lake artifacts, and never launches
+a parallel stale-dependency rebuild.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import tempfile
+from datetime import UTC, datetime
+from hashlib import sha256
+from pathlib import Path
+
+from _common import ROOT, entrypoint
+from build_lean_serial import invoke, lake_path
+from check_proofs import ALLOWED_AXIOMS, DEPENDENCIES
+
+# The combined geometry/published-instance import load exceeds 2048 MiB.
+# Individual source libraries retain their smaller per-library limits.
+DEFAULT_MEMORY_MIB = 2304
+
+AUDITS = (
+    "AuditSet8SchoofIntegerProjective",
+    "AuditSet8SchoofSplitExtension",
+    "AuditSet8SchoofSourceSelection",
+    "AuditSet8SchoofPreparedSource",
+    "AuditSet8SchoofStatefulSource",
+    "AuditSet8SchoofOddSource",
+    "AuditSet8SchoofQueryBudget",
+    "AuditSet8SchoofSourceGeometry",
+    "AuditSet8SchoofDivisionSource",
+    "AuditSet8SchoofSourceCRT",
+    "AuditSet8SchoofDivisionRoots",
+    "AuditSet8SchoofRawAttempt",
+    "AuditSet8SchoofTraceReduction",
+    "AuditSet8SchoofFrobeniusTransport",
+    "AuditSet8SchoofGeneralMath",
+    "AuditSet8SchoofGeneralSource",
+    "AuditSet8SchoofAutomaticSource",
+    "AuditSet8SchoofPublishedSource",
+    "AuditSet8SEAElkiesEigenvalue",
+    "AuditSet8SEAElkiesKernel",
+    "AuditSet8SEAAtkinCompanion",
+    "AuditSet8SEAAtkinMatching",
+    "AuditSet8SEAOrdinaryTrace",
+    "AuditSet8SchoofPublishedPrefix",
+    "AuditSet8SEAAtkinProjective",
+    "AuditSet8SEAAtkinOrder",
+    "AuditSet8SEAAtkinFactorDegree",
+    "AuditTauCetiSEAGeometry",
+    "AuditSet8SEAOrdinaryGeometry",
+    "AuditSet8SEAElkiesQuotient",
+    "AuditSet8SEAEtaNewton",
+    "AuditSet8SEAEtaPhase",
+    "AuditSet8SEAElkiesCyclicKernel",
+    "AuditSet8SEAElkiesKernelIdentification",
+    "AuditSet8SEAElkiesNormalizedQuotient",
+    "AuditSet8SEAElkiesSignedKernel",
+)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--memory-mib",
+        type=int,
+        default=DEFAULT_MEMORY_MIB,
+        help="per-compiler limit; defaults to the measured combined-audit requirement",
+    )
+    memory = parser.parse_args().memory_mib
+    if memory <= 0:
+        parser.error("--memory-mib must be positive")
+    lean = ROOT / "lean"
+    lake = lake_path(None)
+    current = invoke(lake, list(AUDITS), check_only=True)
+    if current.returncode:
+        raise RuntimeError(
+            "Focused artifacts are stale. First run: "
+            "python scripts/build_lean_serial.py "
+            + " ".join(AUDITS)
+            + "\n"
+            + (current.stdout + current.stderr)[-2000:]
+        )
+
+    expected, imports, arts = [], [], {}
+    for name in AUDITS:
+        source = (lean / f"{name}.lean").read_text(encoding="utf-8")
+        expected.extend(re.findall(r"^#print axioms (\S+)$", source, re.MULTILINE))
+        imports.extend(re.findall(r"^import (\S+)$", source, re.MULTILINE))
+        setup = json.loads(
+            (lean / ".lake/build/ir" / f"{name}.setup.json").read_text(encoding="utf-8")
+        )
+        arts.update(setup["importArts"])
+    expected.extend(
+        re.findall(
+            r"^#print axioms (Cryptopals\.SchoofSplitTermination\.\S+)$",
+            (lean / "AuditSet8.lean").read_text(encoding="utf-8"),
+            re.MULTILINE,
+        )
+    )
+    if not expected or len(expected) != len(set(expected)):
+        raise RuntimeError("The focused audit must list each declaration exactly once")
+
+    output = ROOT / "outputs/benchmarks"
+    output.mkdir(parents=True, exist_ok=True)
+    environment = os.environ.copy()
+    environment["LEAN_PATH"] = os.pathsep.join(
+        str(path)
+        for path in (
+            lean / ".lake/build/lib/lean",
+            *(lean / ".lake/packages").glob("*/.lake/build/lib/lean"),
+        )
+    )
+    compiler = Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")
+    with tempfile.TemporaryDirectory(
+        prefix="schoof-source-audit-", dir=output
+    ) as temporary:
+        folder = Path(temporary)
+        module = "FocusedSchoofSourceAudit"
+        source_path = folder / f"{module}.lean"
+        source_path.write_text(
+            "".join(f"import {name}\n" for name in dict.fromkeys(imports))
+            + "\n"
+            + "".join(f"#print axioms {name}\n" for name in expected),
+            encoding="utf-8",
+        )
+        setup.update(name=module, importArts=arts)
+        setup_path = folder / f"{module}.setup.json"
+        setup_path.write_text(json.dumps(setup), encoding="utf-8")
+        result = subprocess.run(
+            [
+                str(compiler),
+                "-M",
+                str(memory),
+                str(source_path),
+                "--setup",
+                str(setup_path),
+            ],
+            cwd=lean,
+            env=environment,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        if result.returncode:
+            raise RuntimeError((result.stdout + result.stderr)[-8000:])
+        found = DEPENDENCIES.findall(result.stdout)
+        if [name for name, _ in found] != expected:
+            raise RuntimeError("Missing or unexpected focused axiom audit output")
+        for name, dependencies in found:
+            used = {value.strip() for value in dependencies.split(",") if value.strip()}
+            if unexpected := used - ALLOWED_AXIOMS:
+                raise RuntimeError(
+                    f"{name} uses unapproved axioms: {sorted(unexpected)}"
+                )
+
+    report = {
+        "recordedAtUtc": datetime.now(UTC).isoformat(),
+        "toolchain": (lean / "lean-toolchain").read_text(encoding="utf-8").strip(),
+        "theorems": len(found),
+        "memoryCapMiB": memory,
+        "allowedAxioms": sorted(ALLOWED_AXIOMS),
+        "passed": True,
+        "auditFiles": [f"{name}.lean" for name in AUDITS],
+        "additionalNamespace": "Cryptopals.SchoofSplitTermination",
+        "auditSourceSha256": {
+            f"lean/{name}.lean": sha256(
+                (lean / f"{name}.lean").read_bytes()
+            ).hexdigest()
+            for name in AUDITS
+        },
+        "directImportSourceSha256": {
+            f"lean/{name}.lean": sha256(
+                (lean / f"{name}.lean").read_bytes()
+            ).hexdigest()
+            for name in dict.fromkeys(imports)
+            if (lean / f"{name}.lean").is_file()
+        },
+        "scope": (
+            "Focused Schoof/SEA theory and source models, including four "
+            "published counter-result theorems; not a full repository audit, "
+            "literal mutable-host/bit-cost proof, "
+            "or separate numerical per-prime replay"
+        ),
+    }
+    for folder in (output, ROOT / "docs" / "benchmarks"):
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "schoof-source-audit.json").write_text(
+            json.dumps(report, indent=2) + "\n", encoding="utf-8"
+        )
+    print(
+        f"PASS: {len(found)} focused theorem dependencies; "
+        f"standard foundational axioms only; -M{memory}"
+    )
+
+
+if __name__ == "__main__":
+    entrypoint(main)

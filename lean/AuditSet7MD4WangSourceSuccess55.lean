@@ -1,0 +1,4 @@
+import MD4WangSourceSuccess55
+
+#print axioms Cryptopals.MD4WangSourceSuccess55.source_selected_candidate_is_collision
+#print axioms Cryptopals.MD4WangSourceSuccess55.source_checked_selection_eq_selector

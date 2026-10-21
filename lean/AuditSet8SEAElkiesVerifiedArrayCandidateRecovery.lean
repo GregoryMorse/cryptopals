@@ -1,0 +1,6 @@
+import SEAElkiesVerifiedArrayCandidateRecovery
+
+#print axioms Cryptopals.SEAVeluSourceArrayHead.listPolynomial_monic_degree
+#print axioms Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_newton
+#print axioms Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target'
+#print axioms Cryptopals.SEAElkiesVerifiedArrayCandidateRecovery.matching_array_candidate_recovers_checked_kernel

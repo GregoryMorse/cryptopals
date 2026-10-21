@@ -1,0 +1,8 @@
+import SchoofPsi13ScalarSevenAddFinal
+
+namespace Cryptopals.SchoofPsi13ScalarSeven
+
+theorem checked : Cryptopals.SchoofPsi13JacobianSource.sourceAddDistinct Cryptopals.SchoofPsi13ScalarData.three Cryptopals.SchoofPsi13ScalarData.four = Cryptopals.SchoofPsi13ScalarData.seven :=
+  Cryptopals.SchoofPsi13ScalarSevenAddFinal.checked
+
+end Cryptopals.SchoofPsi13ScalarSeven

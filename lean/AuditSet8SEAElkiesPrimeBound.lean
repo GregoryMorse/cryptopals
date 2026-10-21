@@ -1,0 +1,4 @@
+import SEAElkiesPrimeBound
+
+#print axioms Cryptopals.SEAElkiesPrimeBound.accepted_divisions_bound_characteristic
+#print axioms Cryptopals.SEAElkiesPrimeBound.accepted_distinct_auxiliary_below_characteristic

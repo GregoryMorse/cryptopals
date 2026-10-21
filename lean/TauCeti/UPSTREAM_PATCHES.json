@@ -1,0 +1,66 @@
+{
+  "TauCeti/FieldTheory/Galois/FixedField.lean": {
+    "originalGitBlob": "2ec9b3e4f18d2237d7d60c6a57f2ab60a2514249",
+    "isolatedCandidateSha256": "9df47311062047628de3b42d44e8055699b01eab526108602ee2a6d69dd11d14",
+    "reason": "The local Mathlib lacks a newer simp lemma. The coercion equality is definitional, so use the hypothesis directly. The mathematical statement is unchanged.",
+    "diff": "--- upstream/TauCeti/FieldTheory/Galois/FixedField.lean\n+++ local/TauCeti/FieldTheory/Galois/FixedField.lean\n@@ -1,3 +1,7 @@\n+/- Local compatibility adaptation, 2026-10-15.\n+The local Mathlib lacks a newer simp lemma. The coercion equality is definitional, so use the hypothesis directly. The mathematical statement is unchanged.\n+See UPSTREAM_PATCHES.json for the exact upstream/local diff. -/\n+\n /-\n Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n@@ -133,8 +137,7 @@\n   \u00b7 intro x hx\n     rw [mem_fixedField_iff] at hx\n     have hfixed (\u03c3 : M \u2243\u2090[E] M) : \u03c3 x = x := by\n-      simpa only [coe_fixingSubgroupEquiv_symm_apply] using\n-        hx _ (E.fixingSubgroupEquiv.symm \u03c3).2\n+      exact hx _ (E.fixingSubgroupEquiv.symm \u03c3).2\n     obtain \u27e8y, rfl\u27e9 := (InfiniteGalois.mem_range_algebraMap_iff_fixed (k := E) x).mpr hfixed\n     exact y.2\n   \u00b7 exact (le_iff_le _ _).mpr le_rfl\n",
+    "localSha256": "bb97a6406033dc2b3655693e4eb6ba06f6fca419e5d7fc6f24244e6ec2da8b4d",
+    "diffFormat": "Unified diff after CRLF/LF normalization; exact byte hashes and line-ending counts are retained separately",
+    "upstreamLineEndings": {
+      "crlf": 0,
+      "lfOnly": 615
+    },
+    "localLineEndings": {
+      "crlf": 614,
+      "lfOnly": 4
+    }
+  },
+  "TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean": {
+    "originalGitBlob": "2bd18d273476130fb828b78df30a60f7b14feab4",
+    "isolatedCandidateSha256": "37ba0cea75c12b68dabd37b37a0dd7347fc107d663dc786ac0aa6351ed837b1d",
+    "reason": "The local Mathlib lacks X_mem_nonZeroDivisors. The needed conclusion is only X != 0, obtained by its unit coefficient. The statement and coefficient ring are unchanged.",
+    "diff": "--- upstream/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean\n+++ local/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean\n@@ -1,3 +1,7 @@\n+/- Local compatibility adaptation, 2026-10-15.\n+The local Mathlib lacks X_mem_nonZeroDivisors. The needed conclusion is only X != 0, obtained by its unit coefficient. The statement and coefficient ring are unchanged.\n+See UPSTREAM_PATCHES.json for the exact upstream/local diff. -/\n+\n /-\n Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n@@ -587,11 +591,17 @@\n   have hc\u2083 : constantCoeff (X (Sum.inr (Sum.inr ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) = 0 :=\n     constantCoeff_X _\n   have h10 : (X (Sum.inl ()) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inl ()) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h20 : (X (Sum.inr (Sum.inl ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inr (Sum.inl ())) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h30 : (X (Sum.inr (Sum.inr ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inr (Sum.inr ())) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h\u03c71 := subst_coordSpecialize_X_self (O := R) (Sum.inl () : Unit \u2295 Unit \u2295 Unit)\n   have h\u03c72 := subst_coordSpecialize_X_of_ne (O := R)\n     (i := (Sum.inl () : Unit \u2295 Unit \u2295 Unit)) (j := Sum.inr (Sum.inl ())) (by simp)\n",
+    "localSha256": "ad6c3b35aba6c04f04abced99d9e479fe0646c3f6933bb90f877aa11de47ae12",
+    "diffFormat": "Unified diff after CRLF/LF normalization; exact byte hashes and line-ending counts are retained separately",
+    "upstreamLineEndings": {
+      "crlf": 0,
+      "lfOnly": 683
+    },
+    "localLineEndings": {
+      "crlf": 689,
+      "lfOnly": 4
+    }
+  },
+  "TauCeti/RingTheory/DedekindDomain/Different/Basic.lean": {
+    "originalGitBlob": "f0a2b64c4c27da0512341631b75f801a4869e051",
+    "isolatedCandidateSha256": "a62c4256ed54d5640bec268b051960d9ed3938766a295efdbb20dabb50a79ac5",
+    "reason": "Use the local Mathlib spelling of the same existing trace criterion. Its statement and arguments agree.",
+    "diff": "--- upstream/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean\n+++ local/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean\n@@ -1,3 +1,7 @@\n+/- Local compatibility adaptation, 2026-10-15.\n+Use the local Mathlib spelling of the same existing trace criterion. Its statement and arguments agree.\n+See UPSTREAM_PATCHES.json for the exact upstream/local diff. -/\n+\n /-\n Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n@@ -179,7 +183,7 @@\n nonzero ideal `p` of `A`, then `I` divides `differentIdeal A B` exactly when the integral trace\n carries the complement `Q` into `p`.\n \n-This upgrades Mathlib's one-way `not_dvd_differentIdeal_of_intTrace_notMem` to an equivalence.\n+This upgrades Mathlib's one-way `not_dvd_differentIdeal_of_intTrace_not_mem` to an equivalence.\n The converse direction adapts the argument that Mathlib runs inline in\n `pow_sub_one_dvd_differentIdeal_aux` and `dvd_differentIdeal_of_not_isSeparable`\n (`Mathlib/RingTheory/DedekindDomain/Different.lean`, Andrew Yang). -/\n@@ -189,7 +193,7 @@\n     I \u2223 differentIdeal A B \u2194 \u2200 x \u2208 Q, Algebra.intTrace A B x \u2208 p := by\n   refine \u27e8fun hdvd x hx \u21a6 ?_, fun htr \u21a6 ?_\u27e9\n   \u00b7 by_contra hx'\n-    exact not_dvd_differentIdeal_of_intTrace_notMem A I Q hIQ x hx hx' hdvd\n+    exact not_dvd_differentIdeal_of_intTrace_not_mem A I Q hIQ x hx hx' hdvd\n   let K := FractionRing A\n   let L := FractionRing B\n   have hp' : Ideal.map (algebraMap A B) p \u2260 \u22a5 :=\n",
+    "localSha256": "f4f91b85d11c894c3aa1de97bfd186dd29de9e2bab22d729dd46c694ff66fea0",
+    "diffFormat": "Unified diff after CRLF/LF normalization; exact byte hashes and line-ending counts are retained separately",
+    "upstreamLineEndings": {
+      "crlf": 0,
+      "lfOnly": 288
+    },
+    "localLineEndings": {
+      "crlf": 288,
+      "lfOnly": 4
+    }
+  },
+  "TauCeti/FieldTheory/IsSepClosed.lean": {
+    "originalGitBlob": "e925ac39620dbf971d560f5426ecd5f095690bc8",
+    "isolatedCandidateSha256": "a48756cc3297925888987158301d52d431b0b8a8b794f947484e5903bf78be63",
+    "reason": "The local Mathlib names the same square-root existence theorem exists_eq_mul_self. Its existential statement is definitionally IsSquare; the NeZero two hypothesis is already supplied. No mathematical statement is changed.",
+    "diff": "--- upstream/TauCeti/FieldTheory/IsSepClosed.lean\n+++ local/TauCeti/FieldTheory/IsSepClosed.lean\n@@ -1,3 +1,7 @@\n+/- Local compatibility adaptation, 2026-10-15.\n+The local Mathlib names the same square-root existence theorem exists_eq_mul_self. Its existential statement is definitionally IsSquare; the NeZero two hypothesis is already supplied. No mathematical statement is changed.\n+See UPSTREAM_PATCHES.json for the exact upstream/local diff. -/\n+\n /-\n Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.\n Released under Apache 2.0 license as described in the file LICENSE.\n@@ -87,7 +91,7 @@\n       (by exact_mod_cast h2) le_rfl (h.resolve_left (not_not_intro h2))\n     exact \u27e8x, by linear_combination hx\u27e9\n   \u00b7 have : NeZero (2 : K) := \u27e8h2\u27e9\n-    exact exists_quadratic_eq_zero ha (IsSepClosed.isSquare (discrim a b c))\n+    exact exists_quadratic_eq_zero ha (IsSepClosed.exists_eq_mul_self (discrim a b c))\n \n /-- **A separable closure of `K` is a separable closure of every intermediate extension `L`**:\n separable closedness is a property of the field alone, and separability over `K` implies\n",
+    "localSha256": "7fb7d7338d6ab265a7698cedd8431c9e7df4393e4b1d1e9dc01ee0f2698c7c7b",
+    "diffFormat": "Unified diff after CRLF/LF normalization; exact byte hashes and line-ending counts are retained separately",
+    "upstreamLineEndings": {
+      "crlf": 0,
+      "lfOnly": 101
+    },
+    "localLineEndings": {
+      "crlf": 0,
+      "lfOnly": 105
+    }
+  }
+}

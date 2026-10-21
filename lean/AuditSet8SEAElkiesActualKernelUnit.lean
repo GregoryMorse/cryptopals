@@ -1,0 +1,4 @@
+import SEAElkiesActualKernelUnit
+
+#print axioms Cryptopals.SEAElkiesActualKernelUnit.actual_wp_series_is_host_layout
+#print axioms Cryptopals.SEAElkiesActualKernelUnit.actual_cyclic_kernel_laurent_source

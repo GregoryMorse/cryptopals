@@ -1,0 +1,3 @@
+import SEAElkiesAcceptedZeroCallReturn
+
+#print axioms Cryptopals.SEAElkiesAcceptedZeroCallReturn.accepted_zero_call_returns_trace

@@ -1,0 +1,6 @@
+import SEAAtkinCompanion
+
+#print axioms Cryptopals.SEAAtkinCompanion.companion_intertwines
+#print axioms Cryptopals.SEAAtkinCompanion.cyclic_basis_unit
+#print axioms Cryptopals.SEAAtkinCompanion.scalar_power_transport
+#print axioms Cryptopals.SEAAtkinCompanion.companion_projective_order

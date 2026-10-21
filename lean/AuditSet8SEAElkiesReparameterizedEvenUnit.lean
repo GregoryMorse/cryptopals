@@ -1,0 +1,4 @@
+import SEAElkiesReparameterizedEvenUnit
+
+#print axioms Cryptopals.SEAElkiesReparameterizedEvenUnit.even_compression_reconstruction
+#print axioms Cryptopals.SEAElkiesReparameterizedEvenUnit.actual_reparameterized_unit_is_even_substitution

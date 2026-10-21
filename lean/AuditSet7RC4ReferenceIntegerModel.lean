@@ -1,0 +1,10 @@
+import RC4ReferenceIntegerModel
+
+#print axioms Cryptopals.RC4ReferenceIntegerModel.common_denominator_identity
+#print axioms Cryptopals.RC4ReferenceIntegerModel.rational_polynomial_eq
+#print axioms Cryptopals.RC4ReferenceIntegerModel.denominator_positive
+#print axioms Cryptopals.RC4ReferenceIntegerModel.host_weight_eq_model
+#print axioms Cryptopals.RC4ReferenceIntegerModel.host_score_eq_model
+#print axioms Cryptopals.RC4ReferenceIntegerModel.host_score_shift
+#print axioms Cryptopals.RC4ReferenceIntegerModel.host_score_scaled
+#print axioms Cryptopals.RC4ReferenceIntegerModel.ideal_winner_of_integer_margin

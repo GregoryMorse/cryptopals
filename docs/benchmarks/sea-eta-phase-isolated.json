@@ -1,0 +1,61 @@
+{
+  "recordedAtUtc": "2026-10-16T02:40:45.814687+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAEtaPhase": 2048
+  },
+  "compilerMeasurements": {
+    "SEAEtaPhase": {
+      "module": "SEAEtaPhase",
+      "sourceSha256": "75243b0ceaf85a422b6659c39e3cadae3aba1459160430dd763fc1e9b06dcd94",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.0,
+      "peakObservedWorkingSetMiB": 1745.7,
+      "peakObservedPrivateCommitMiB": 3983.3
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAEtaPhase"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAEtaPhase.lean": "75243b0ceaf85a422b6659c39e3cadae3aba1459160430dd763fc1e9b06dcd94"
+  },
+  "dependencies": {
+    "Cryptopals.SEAEtaPhase.character_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaPhase.coefficient_filter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaPhase.shifted_laurent_filter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaPhase.extracted_laurent_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaPhase.newton_weight_carry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAEtaPhase.newton_shift_at_most_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

@@ -1,0 +1,5 @@
+import SEAElkiesActualZDifferentialPrefix
+
+#print axioms Cryptopals.SEAElkiesActualZDifferentialPrefix.normalized_residual
+#print axioms Cryptopals.SEAElkiesActualZDifferentialPrefix.actual_source_differential_prefix
+#print axioms Cryptopals.SEAElkiesActualZDifferentialPrefix.actual_source_residual_divisible

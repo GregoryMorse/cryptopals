@@ -1,0 +1,12 @@
+import RC4ScoreMomentReference
+
+#print axioms Cryptopals.RC4ScoreMomentReference.counts_interval
+#print axioms Cryptopals.RC4ScoreMomentReference.bounded_rounded_weight
+#print axioms Cryptopals.RC4ScoreMomentReference.weights_bounded
+#print axioms Cryptopals.RC4ScoreMomentReference.normalized_weights_bounded
+#print axioms Cryptopals.RC4ScoreMomentReference.reference_law_ratio
+#print axioms Cryptopals.RC4ScoreMomentReference.normalized_weights_dominate
+#print axioms Cryptopals.RC4ScoreMomentReference.all_integer_guards_iff
+#print axioms Cryptopals.RC4ScoreMomentReference.keyspace_sums_imply_actual_moments
+#print axioms Cryptopals.RC4ScoreMomentReference.actual_integer_guard_accepted_failure_128
+#print axioms Cryptopals.RC4ScoreMomentReference.exact_keyspace_bounds_imply_recovery_129

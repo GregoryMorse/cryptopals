@@ -1,0 +1,18 @@
+import SchoofIntegerZeroCache
+import SchoofPairProjectiveIncremental
+
+/-! Set 8 audit of the integer-array zero/unit cache and incremental trace scan.
+The scan's visited-branch hypotheses still require host instantiation. -/
+#print axioms Cryptopals.SchoofIntegerZeroTest.zeroTestWith_sound
+#print axioms Cryptopals.SchoofIntegerZeroTest.pythonNorm_at_root
+#print axioms Cryptopals.SchoofIntegerZeroTest.csharpNorm_at_root
+#print axioms Cryptopals.SchoofIntegerZeroTest.pythonZeroTest_sound
+#print axioms Cryptopals.SchoofIntegerZeroTest.csharpZeroTest_sound
+#print axioms Cryptopals.SchoofIntegerZeroCache.gcd_one_of_inverse_guard
+#print axioms Cryptopals.SchoofIntegerZeroCache.inverse_guard_exists_iff_gcd_one
+#print axioms Cryptopals.SchoofIntegerZeroCache.cachedZeroTest_eq_uncached
+#print axioms Cryptopals.SchoofIntegerZeroCache.cachedZeroTest_sound
+#print axioms Cryptopals.SchoofIntegerZeroCache.pythonCachedZeroTest_sound
+#print axioms Cryptopals.SchoofIntegerZeroCache.csharpCachedZeroTest_sound
+#print axioms Cryptopals.SchoofPairProjectiveIncremental.matchesFrom_refines_group
+#print axioms Cryptopals.SchoofPairProjectiveIncremental.traceScan_singleton_of_visited

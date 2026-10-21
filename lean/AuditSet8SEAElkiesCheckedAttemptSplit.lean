@@ -1,0 +1,3 @@
+import SEAElkiesCheckedAttemptSplit
+
+#print axioms Cryptopals.SEAElkiesCheckedAttemptSplit.attempt_split_preserved

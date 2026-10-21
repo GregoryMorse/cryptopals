@@ -1,0 +1,4 @@
+import SEAElkiesLaurentPolynomialChain
+
+#print axioms Cryptopals.SEAElkiesLaurentPolynomialChain.derivative_constant
+#print axioms Cryptopals.SEAElkiesLaurentPolynomialChain.derivative_aeval

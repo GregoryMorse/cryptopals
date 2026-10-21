@@ -1,0 +1,13 @@
+import SEAElkiesKernelIdentification
+
+#print axioms Cryptopals.SEAElkiesKernelIdentification.abscissa_agrees
+#print axioms Cryptopals.SEAElkiesKernelIdentification.abscissa_fibers
+#print axioms Cryptopals.SEAElkiesKernelIdentification.checked_kernel_eq
+#print axioms Cryptopals.SEAElkiesKernelIdentification.checked_kernel_roots
+#print axioms Cryptopals.SEAElkiesKernelIdentification.checked_kernel_subleading_sum
+#print axioms Cryptopals.SEAElkiesKernelIdentification.checked_kernel_full_sum
+#print axioms Cryptopals.SEAElkiesKernelIdentification.root_supplies_exact_point
+#print axioms Cryptopals.SEAElkiesKernelIdentification.checked_factor_supplies_cyclic_kernel
+#print axioms Cryptopals.SEAElkiesKernelIdentification.cyclic_kernel_divides_psi
+#print axioms Cryptopals.SEAElkiesKernelIdentification.accepted_kernel_divides_psi
+#print axioms Cryptopals.SEAElkiesKernelIdentification.accepted_signed_trace

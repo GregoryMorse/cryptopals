@@ -1,0 +1,4 @@
+import RC4ReferenceScoreCertified
+
+#print axioms Cryptopals.RC4ReferenceScoreCertified.z16_ideal_winner_of_checked_margin
+#print axioms Cryptopals.RC4ReferenceScoreCertified.z32_ideal_winner_of_checked_margin

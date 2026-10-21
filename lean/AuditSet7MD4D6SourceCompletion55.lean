@@ -1,0 +1,3 @@
+import MD4D6SourceCompletion55
+
+#print axioms Cryptopals.MD4D6SourceCompletion55.source_through_d6_checked

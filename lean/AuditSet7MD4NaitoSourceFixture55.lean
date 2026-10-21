@@ -1,0 +1,17 @@
+import MD4NaitoSourceFixture55
+
+#print axioms Cryptopals.MD4NaitoSourceFixture55.source_first_round_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.source_after_a5_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.source_before_c5_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c5_stage25
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c5_stage26
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c5_stage28
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c5_signed_tail
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c5_stage31
+#print axioms Cryptopals.MD4NaitoSourceFixture55.source_c5_stages_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_b5_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_a6_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_d6_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c6_low_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.fixture_c6_high_exact
+#print axioms Cryptopals.MD4NaitoSourceFixture55.source_reaches_checked_fallback

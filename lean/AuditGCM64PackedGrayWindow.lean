@@ -1,0 +1,14 @@
+import GCM64PackedGrayWindow
+
+#print axioms Cryptopals.GCM64PackedGrayWindow.manualPackedDot_eq_dotZ
+#print axioms Cryptopals.GCM64PackedGrayWindow.dotZ_xor
+#print axioms Cryptopals.GCM64PackedGrayWindow.packedRows_xor
+#print axioms Cryptopals.GCM64PackedGrayWindow.packed_identity_minor
+#print axioms Cryptopals.GCM64PackedGrayWindow.packedRows_nonzero_has_row
+#print axioms Cryptopals.GCM64PackedGrayWindow.packedRows_zero_has_zero_row
+#print axioms Cryptopals.GCM64PackedGrayWindow.public_signature_nonzero_has_word_effect
+#print axioms Cryptopals.GCM64PackedGrayWindow.packed_full_tag_progress_has_source_effect
+#print axioms Cryptopals.GCM64PackedGrayWindow.packed_window_gray_scan_progress
+#print axioms Cryptopals.GCM64PackedGrayWindow.universal_packed_gray_progress
+#print axioms Cryptopals.GCM64PackedGrayWindow.universal_packed_gray_full_tag_progress
+#print axioms Cryptopals.GCM64PackedGrayWindow.universal_packed_gray_source_progress

@@ -1,0 +1,7 @@
+import RC4ScoreMomentAttack
+
+#print axioms Cryptopals.RC4ScoreMomentAttack.direct_moment_attack_budget_129
+#print axioms Cryptopals.RC4ScoreMomentAttack.near_event_mass_129
+#print axioms Cryptopals.RC4ScoreMomentAttack.direct_integer_wrong_or_no_certificate_129
+#print axioms Cryptopals.RC4ScoreMomentAttack.actual_uniform_key_attack_129
+#print axioms Cryptopals.RC4ScoreMomentAttack.accepted_actual_joint_wrong_or_no_certificate_128

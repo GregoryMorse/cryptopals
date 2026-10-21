@@ -1,0 +1,51 @@
+{
+  "recordedAtUtc": "2026-10-16T01:50:01.171124+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAAtkinOrder": 2048
+  },
+  "compilerMeasurements": {
+    "SEAAtkinOrder": {
+      "module": "SEAAtkinOrder",
+      "sourceSha256": "87add2b2b660308ff8ff87605925559a6fbc260cd41207cec2b3414f6325c431",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 11.34,
+      "peakObservedWorkingSetMiB": 1745.93,
+      "peakObservedPrivateCommitMiB": 3981.18
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAAtkinOrder"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAAtkinOrder.lean": "87add2b2b660308ff8ff87605925559a6fbc260cd41207cec2b3414f6325c431"
+  },
+  "dependencies": {
+    "Cryptopals.SEAAtkinOrder.projective_power_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinOrder.projective_order_eq_orderOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinOrder.prime_divisor_test_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinOrder.companion_test_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

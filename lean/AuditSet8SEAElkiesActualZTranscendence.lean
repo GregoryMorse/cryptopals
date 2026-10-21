@@ -1,0 +1,4 @@
+import SEAElkiesActualZTranscendence
+
+#print axioms Cryptopals.SEAElkiesActualZTranscendence.actual_source_z_x_transcendental
+#print axioms Cryptopals.SEAElkiesActualZTranscendence.actual_source_z_x_eq_even_laurent

@@ -1,0 +1,4 @@
+import MD4B5Boundary55
+
+#print axioms Cryptopals.MD4B5Boundary55.final_first_round_contains_a4
+#print axioms Cryptopals.MD4B5Boundary55.m12_must_remain_if_prefix_and_final_match

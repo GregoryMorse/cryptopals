@@ -1,0 +1,6 @@
+import SEAEtaAcceptedHostShape
+
+#print axioms Cryptopals.SEAEtaHostShape.integer_top_cell
+#print axioms Cryptopals.SEAEtaHostShape.specialized_length
+#print axioms Cryptopals.SEAEtaHostShape.specialized_last
+#print axioms Cryptopals.SEAEtaAcceptedHostShape.checked_host_shape

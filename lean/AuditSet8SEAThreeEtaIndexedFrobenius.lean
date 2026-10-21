@@ -1,0 +1,6 @@
+import SEAThreeEtaIndexedFrobenius
+
+#print axioms Cryptopals.SEAThreeEtaIndexedFrobenius.etaIndex
+#print axioms Cryptopals.SEAThreeEtaIndexedFrobenius.indexFrobenius
+#print axioms Cryptopals.SEAThreeEtaIndexedFrobenius.etaIndex_frobenius
+#print axioms Cryptopals.SEAThreeEtaIndexedFrobenius.etaIndex_norm

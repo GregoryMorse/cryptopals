@@ -1,0 +1,3 @@
+import SEAElkiesVeluLogKernel
+
+#print axioms Cryptopals.SEAElkiesVeluLogKernel.actual_velu_x_second_log_kernel

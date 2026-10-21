@@ -1,0 +1,6 @@
+import SEAElkiesVeluInvariantDifferentialActual
+
+#print axioms Cryptopals.SEAElkiesVeluInvariantDifferential.rational_pair_differential_core
+#print axioms Cryptopals.SEAElkiesVeluInvariantDifferential.rational_pair_differential
+#print axioms Cryptopals.SEAElkiesVeluInvariantDifferential.paired_coefficients_constant
+#print axioms Cryptopals.SEAElkiesVeluInvariantDifferentialActual.short_velu_invariant_differential

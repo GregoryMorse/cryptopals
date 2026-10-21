@@ -1,0 +1,6 @@
+import RC4ReferenceFixedWeight
+
+#print axioms Cryptopals.RC4ReferenceFixedWeight.floor_scaled_error
+#print axioms Cryptopals.RC4ReferenceFixedWeight.bounded_weight_error
+#print axioms Cryptopals.RC4ReferenceFixedWeight.z16_weight_error
+#print axioms Cryptopals.RC4ReferenceFixedWeight.z32_weight_error

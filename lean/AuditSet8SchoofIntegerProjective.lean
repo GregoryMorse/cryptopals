@@ -1,0 +1,65 @@
+import SchoofIntegerLinearComponent
+
+-- The manual source path, including exception payloads and reached-array bounds.
+
+#print axioms Cryptopals.SchoofIntegerProjective.sub_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.infinity_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.doubleFormula_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.crossX_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.crossY_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.addDistinctFormula_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.doubleHost_meaning
+#print axioms Cryptopals.SchoofIntegerProjective.addHost_meaning
+
+#print axioms Cryptopals.SchoofIntegerOperations.integerOps_laws
+#print axioms Cryptopals.SchoofIntegerOperations.pythonOps_laws
+#print axioms Cryptopals.SchoofIntegerOperations.csharpOps_laws
+
+#print axioms Cryptopals.SchoofIntegerScalar.scaleLoop_meaning
+#print axioms Cryptopals.SchoofIntegerScalar.scalePoint_meaning
+
+#print axioms Cryptopals.SchoofIntegerTraceScan.samePoint_meaning
+#print axioms Cryptopals.SchoofIntegerTraceScan.matchesFrom_meaning
+
+#print axioms Cryptopals.SchoofIntegerTraceRecovery.successful_traceScan_singleton
+
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_returned
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_bind
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_check
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_doubleHost
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_addHost
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_scaleLoop
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_scalePoint
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_samePoint
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_matchesFrom
+#print axioms Cryptopals.SchoofIntegerExceptions.erase_traceScan
+
+#print axioms Cryptopals.SchoofIntegerValidity.infinity_valid
+#print axioms Cryptopals.SchoofIntegerValidity.doubleFormula_valid
+#print axioms Cryptopals.SchoofIntegerValidity.crossX_valid
+#print axioms Cryptopals.SchoofIntegerValidity.crossY_valid
+#print axioms Cryptopals.SchoofIntegerValidity.addDistinctFormula_valid
+#print axioms Cryptopals.SchoofIntegerValidity.doubleHost_safe
+#print axioms Cryptopals.SchoofIntegerValidity.addHost_safe
+#print axioms Cryptopals.SchoofIntegerValidity.scaleLoop_safe
+#print axioms Cryptopals.SchoofIntegerValidity.samePoint_safe
+#print axioms Cryptopals.SchoofIntegerValidity.matchesFrom_safe
+#print axioms Cryptopals.SchoofIntegerValidity.traceScan_safe
+
+#print axioms Cryptopals.SchoofIntegerSplitRequest.integerOps_closed
+#print axioms Cryptopals.SchoofIntegerSplitRequest.pythonOps_closed
+#print axioms Cryptopals.SchoofIntegerSplitRequest.csharpOps_closed
+#print axioms Cryptopals.SchoofIntegerSplitRequest.python_failed_test_has_split
+#print axioms Cryptopals.SchoofIntegerSplitRequest.csharp_failed_test_has_split
+#print axioms Cryptopals.SchoofIntegerSplitRequest.traceScan_exception_valid
+#print axioms Cryptopals.SchoofIntegerSplitRequest.python_traceScan_exception_has_split
+#print axioms Cryptopals.SchoofIntegerSplitRequest.csharp_traceScan_exception_has_split
+
+#print axioms Cryptopals.SchoofIntegerLinearComponent.integerOps_constant_closed
+#print axioms Cryptopals.SchoofIntegerLinearComponent.python_reduce_zero
+#print axioms Cryptopals.SchoofIntegerLinearComponent.csharp_reduce_zero
+#print axioms Cryptopals.SchoofIntegerLinearComponent.python_constant_closed
+#print axioms Cryptopals.SchoofIntegerLinearComponent.csharp_constant_closed
+#print axioms Cryptopals.SchoofIntegerLinearComponent.linearPair_decision
+#print axioms Cryptopals.SchoofIntegerLinearComponent.python_failed_linear_test_has_split
+#print axioms Cryptopals.SchoofIntegerLinearComponent.csharp_failed_linear_test_has_split

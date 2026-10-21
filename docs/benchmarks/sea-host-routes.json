@@ -1,0 +1,1226 @@
+{
+  "recordedAtUtc": "2026-10-20T19:09:44.492064+00:00",
+  "passed": true,
+  "scope": "Full SEA host executions, not completed mathematical/source formalization",
+  "sourceSha256": {
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
+    "scripts/check_sea_count_routes.py": "3c67d153a86b559e3f176b8a8148d6788c6e510987a29f75c92769bca6e89c35",
+    "Python/Set8/sea.py": "1040a5f77e5973643399e01006512b857506fb412ec84ffac5d9ce7dc7c08550",
+    "Python/Set8/sea_atkin.py": "38de5f5d074a65aabcb588b977984db8236732668d3b5c625e6f8a8beee1354e",
+    "Python/Set8/sea_elkies.py": "01970497f1c06fc852e4e31d395bc3fd80c156f2af0bdefddb0f3d1f54abfac9",
+    "Python/Set8/eta_modular.py": "428d06f457b53059170c25aa21d77f70628fc94a29c49a891887a3b016c9a4a4",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
+    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
+    "Python/Set8/Solution8_59.py": "081dd5645d235620a26a5357d8413558414ab44f130429e8c13e18ed261f2dab",
+    "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
+    "CSharp/Runner.cs": "7dc723194519d00b59540a7f533292d3bfa43eab81db6da5199e3f8d451f21f7",
+    "CSharp/Set1/Aes128Manual.cs": "81cf8b15193731ee986bd3d3d6c36dace575a488670e2bdce8739386e15a6483",
+    "CSharp/Set1/Checks.cs": "609de31de42db947577accc1d56d58c540ff1cabfe2d23c89ef4298670ffa122",
+    "CSharp/Set1/Runner.cs": "5cd36d493a75d02f6fc3909d94c5b16f57dfbbb178c0b08ad6b87809a362b5d1",
+    "CSharp/Set1/Solution1_1.cs": "1a507fcb8a41f3b109656fe3bafe55f58ca10b2dff7f4bcd13991f05966792a1",
+    "CSharp/Set1/Solution1_2.cs": "fc1f48c066dabe283864dfd605585ebfc942af3dc7ee6ce7d75e2ee41247379d",
+    "CSharp/Set1/Solution1_3.cs": "befcc01a850080d57c6010356195ba339717647a0ddfb8fe4c65738719ad2700",
+    "CSharp/Set1/Solution1_4.cs": "782a695cd3f1e2f7da6c941b033a0e446ef6f2c03a828492b7196c0f597e655c",
+    "CSharp/Set1/Solution1_5.cs": "b7e5c355e152b5ecdb85b3657af08b6fec1ffaf1b698c5fb0a6423620caa5f24",
+    "CSharp/Set1/Solution1_6.cs": "627f4a6df943e588df4497a761d5f282c5f2be4629d815c287c67559ea827c15",
+    "CSharp/Set1/Solution1_7.cs": "3c8915db988545312c58612fdec310855e8a0278dfd158b6cc0e135267a75c6a",
+    "CSharp/Set1/Solution1_8.cs": "f944e02365f6902cd9312fd9e9abf438cc66e0cb84145d14ac5f70187528a801",
+    "CSharp/Set2/Checks.cs": "f53ffded07eea44a15058fb1946027fc8c74289c88f3c4a369ebf513bc4e8c2d",
+    "CSharp/Set2/Runner.cs": "f45f8f38f88da177c7ea9195ba1b14e65680a0a1dfbacd2dc3e495e40799664a",
+    "CSharp/Set2/Solution2_10.cs": "7fe7e411f2d58980ecae195f3f8574109913eb6ec4804a08c405e67ae419a525",
+    "CSharp/Set2/Solution2_11.cs": "7d8083ee4056c6924a9418d0e9fd3f6eba049addb153a4b2ea1645dd88914d65",
+    "CSharp/Set2/Solution2_12.cs": "959c9c129e756dba851fe127b37f8f6a4db609011da2b9c89e6c6e030360322c",
+    "CSharp/Set2/Solution2_13.cs": "9728d44669d44622d5ab1a6c788a10bec67b2fea8eebbe3a725a2692b94d1799",
+    "CSharp/Set2/Solution2_14.cs": "2d01326bb89cca335c86d8cf9d531def34329b84773ccc6a8a06c5edc79c58f6",
+    "CSharp/Set2/Solution2_15.cs": "70d290304a43f5bc645a0aad3a615f88dc6da52c6fb4d895f3f34306876acf1e",
+    "CSharp/Set2/Solution2_16.cs": "19dd01d3dcbf1131c51586cf094fd785c5b7205f65557573812620c66b098b94",
+    "CSharp/Set2/Solution2_9.cs": "4f8d3644f48c127fd3a1f4021c4a2dc64b9d8a30fa7ba75c5b0394f43f620ce7",
+    "CSharp/Set3/Checks.cs": "bb8647814d2688c46576761977d1864811135bb925bd6b1a8b51c58329917aec",
+    "CSharp/Set3/Runner.cs": "574fe4cebefab44b00f3a1bd0a3ed2080741d6fdb874bcc33807d6fd817e41c7",
+    "CSharp/Set3/Solution3_17.cs": "2430a480b01d2d70b1de0264994b423b44e7a7bd029b045bf25c99b07e8aaed8",
+    "CSharp/Set3/Solution3_18.cs": "61d2f54a42d55986cd731797221e94827765949b262294e34ff066155f478f36",
+    "CSharp/Set3/Solution3_19.cs": "070a1334dc21c538340a16d91be19a98ea19a85bcf63828fcab2122d8cec6d9d",
+    "CSharp/Set3/Solution3_20.cs": "f986e3a72ddbb6d8623d84a0e0006d58a6fb109dcbcc58e2cc923de19de0fe11",
+    "CSharp/Set3/Solution3_21.cs": "a24fc42c55934082d95de589267a59f7cbe2663037da1b439c7d04833e2e4ea0",
+    "CSharp/Set3/Solution3_22.cs": "a9db577ac630d8767432e4c80b1a7d1bbcb63759842f0d58777d62de2cc66df9",
+    "CSharp/Set3/Solution3_23.cs": "f2e130ccf80bb555d9c106ab6de6482c8c218c77fc7e6bbfc4c4ae385aad6722",
+    "CSharp/Set3/Solution3_24.cs": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5",
+    "CSharp/Set4/Checks.cs": "98da8956faaa8faa95aa5098d4fc24dea54ef5a8b66e4ca38876b32f38215dec",
+    "CSharp/Set4/Extension.cs": "3da371a88fe7b5c28de13c6eb5d5a84b2c744426605ef519ed4f33475607ed15",
+    "CSharp/Set4/Hashes.cs": "6a92836c36d968237eb2bfdf657b8137bb81c7dfac2fa71dc53ec0f95bb90526",
+    "CSharp/Set4/Runner.cs": "193b504a13195ec79d4f615c9050933a7e08ab06770fef8d31d93fd5b00282b5",
+    "CSharp/Set4/Solution4_25.cs": "628d0719be9e6a498b240be157a31c5a8ff71ec4f8add6de44c1fbf5308f2f50",
+    "CSharp/Set4/Solution4_26.cs": "b415e90de8006a8c4b96add99f15ccb10030eb66d9cfb8feefe913beeba2e51a",
+    "CSharp/Set4/Solution4_27.cs": "529f77258e1bca0bbbae526109bea480a98b39e9729c7c071367cbefe6531a49",
+    "CSharp/Set4/Solution4_28.cs": "d532c923410037f33a04c63902489384de486bbabd343690fe1fada6210a18be",
+    "CSharp/Set4/Solution4_29.cs": "4f964764f1d2453f305cf73e18eed450278d7e30d81b0cf23d8b046cd17a6e3b",
+    "CSharp/Set4/Solution4_30.cs": "2c93177e54e202aff04a45cc41d23d95b65fe494951cc09e1d2a62e16ed9255b",
+    "CSharp/Set4/Solution4_31.cs": "3985083fdf465a3307870ac1ce6d4c719262b8731d68579117cb856920085792",
+    "CSharp/Set4/Solution4_32.cs": "f6ae76bb9715af66b1e40c88310bd6184d58a6a3286885b907cd75b90798c3f6",
+    "CSharp/Set4/Timing.cs": "01a403a9ec995ed688bc279fafb62e43daf283feb5e405973313376fc318461e",
+    "CSharp/Set4/TimingHttp.cs": "02c5a99816e83c2bf2d1982fec1ee688e217289e30e31196b091c6a5912df38d",
+    "CSharp/Set5/Arithmetic.cs": "1e28b42a778e42b95c636f5b720ae1bb0bd0d068688d41658e7c6f71d3b894a1",
+    "CSharp/Set5/Checks.cs": "d380bfae65c8edb3c710f651548fa1babd2f3db95677e748880b703139f63505",
+    "CSharp/Set5/Runner.cs": "2c4dddb57124e68a89dad0ed350511b19e431f4956f00109fc3db9eec43f1935",
+    "CSharp/Set5/Sha256Manual.cs": "b631d42677b43a578744aa4b9030de0f5ad4bfb6810fe67849a3c712d3ef28c3",
+    "CSharp/Set5/Solution5_33.cs": "836e2128658fa0735cf603aa52404e6928d7becb4415b1470a6b575eabf70f1d",
+    "CSharp/Set5/Solution5_34.cs": "4cf5d7fd7573864b33bf7d4947c290cfce8d7e733354e7de756e876e0213fc03",
+    "CSharp/Set5/Solution5_35.cs": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061",
+    "CSharp/Set5/Solution5_36.cs": "e0fe3b8dfe877d3a9d9aa792c0395512e805a2e7d45f4c18471a9e2abf505c1c",
+    "CSharp/Set5/Solution5_37.cs": "c65059fb69dfada11f3018f0b14bf8ec0c0777bb284230e485f8166ae4cd89b6",
+    "CSharp/Set5/Solution5_38.cs": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee",
+    "CSharp/Set5/Solution5_39.cs": "01d2d1617a61b6c4abc0be4954d7721c3732aa6a1566d3dd471f50bfd9db7565",
+    "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
+    "CSharp/Set6/Bleichenbacher.cs": "9ff3a1e88c87094a4a58d287a17b10b92c1219cb66841a2e7c510a758c265c9a",
+    "CSharp/Set6/Checks.cs": "e2f74b3b74b783ff156b8c9b5e055ecaefac9d7206d6689b1a0e8b5bc21b0b17",
+    "CSharp/Set6/Dsa.cs": "290625d54176e462bef552cdbe6b7f7e73fb62d82c8a74fc8bd685faed408e27",
+    "CSharp/Set6/Rsa.cs": "2e71a4142926d30d7b4b2ef736a7eeb9fdab8826770172b03e70d24a5d0737c6",
+    "CSharp/Set6/Runner.cs": "6426625c53096224282a7d08dd3899c6e4e0dfd902eaaff979e09c6248e04831",
+    "CSharp/Set6/Solution6_41.cs": "80efe8b53780bbb4cad459a6c4b1e298e2dd788e310714348b2cac6f3f2171d0",
+    "CSharp/Set6/Solution6_42.cs": "91666a270f2dfc7d73da40fb4faa6d0d4ef0d7ea8b5a208485893dc725ead36e",
+    "CSharp/Set6/Solution6_43.cs": "2b017098e9b4f7d29d7a15e0c0c456685b4f73eae39e8f24b0d53d92d405e370",
+    "CSharp/Set6/Solution6_44.cs": "074a89da5b68542ab89270a1c172e7effbf48ffea7c64926cf9955d71e10107e",
+    "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f",
+    "CSharp/Set6/Solution6_46.cs": "ba4654a64d5875ce30d47cdd9e217c9d366eb1ddb17f0a8fade66c342dad18c4",
+    "CSharp/Set6/Solution6_47.cs": "6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404",
+    "CSharp/Set6/Solution6_48.cs": "730795f720596aff2ff3fa4bdeedd661ac66186150c87fec05465902883a2579",
+    "CSharp/Set7/Benchmark56.cs": "37c8156920aa4522b465bc55e6678cbc55450f82088bf90acddf73587f596e9e",
+    "CSharp/Set7/CbcMac.cs": "9c920bd454474aa3d5f142174f09c0d520f73169a19c95b0c2caa85123dd94d4",
+    "CSharp/Set7/Checks.cs": "5d33a90f61d6c28d2415dcc896c85f7739fff1141878803a27f20bec476819d5",
+    "CSharp/Set7/LzssManual.cs": "a899bf6e0cd764df7847384ff6b967a102719539e0a23371b14e3753fb994066",
+    "CSharp/Set7/Md4CollisionEngine.cs": "71afaab3671f559dcd9d6d3756740f7bea8883b4df791e01a9a6911defc7b163",
+    "CSharp/Set7/Md4FirstRoundRepair.cs": "929dc7639c2e50aa9e030eac05262ee9ba6a7337a975f71cc83582803a234016",
+    "CSharp/Set7/Md4SourceInterop.cs": "a4a5fbe92b1f3b3b601fdae0ff46a79851abbeb12c8408b6fbb83c18de76d32d",
+    "CSharp/Set7/MomentCalibration56.cs": "1e496884519f022e50d76fb2dc5e8a76a6f275620b37db722d7b5840abbc8f27",
+    "CSharp/Set7/Rc4Qualification56.cs": "94150ba532a935a211651d075efcbdbdd04b5ff97b826b12cae02bb10c89d393",
+    "CSharp/Set7/Rc4ScoreMoments.cs": "c33ce0856c4a1b090da6669c735a21f1240104f1cd3373aa87d63f13bddc2370",
+    "CSharp/Set7/ReferenceRun56.cs": "5480e955ec4950e2d554d737a1a6b589bc2ef427ffd82e6b8ffd919a2f94a563",
+    "CSharp/Set7/Runner.cs": "8207b0802854e706b00758d94351cf2cf6d7ca5a074312fc4f317d9b4e6c0384",
+    "CSharp/Set7/Solution7_49.cs": "983d78d2070958f7b18001ae3edc2d0c5e1b7e12707fc1111fdbc82752c3d25b",
+    "CSharp/Set7/Solution7_50.cs": "1edae33ca976e4328f927702fb34a89a111c25ba6286b10cb3fd75bb1c7fa34e",
+    "CSharp/Set7/Solution7_51.cs": "87858c2b39ca17b1b37abbc88affaa71d587b0aa3a5889a41762c7fc10b700aa",
+    "CSharp/Set7/Solution7_52.cs": "10b8910942d6dcd25bc74efe7800cc97b82dd74a7865973b402bde8535431aca",
+    "CSharp/Set7/Solution7_53.cs": "a4d1c74aa8f772a33ec90f99000726807cd45a5b76f6bd4d5da6ed82943c09e9",
+    "CSharp/Set7/Solution7_54.cs": "e6c31a85a6ffd24c3ba75ae8a4d904a330cac2338956579253a3a7358a405c55",
+    "CSharp/Set7/Solution7_55.cs": "cc6974f2662d48b0e4a04af07df40c44e4ff2a0cace56b90f3947d3839d62798",
+    "CSharp/Set7/Solution7_56.cs": "b863534cf851f9779170397c1ffac46fed1a4bad5bfef0ac3893a39c447346cb",
+    "CSharp/Set7/ToyHash.cs": "0860ea8a2057cdaa4d76fb05f5025f3a0f861f9798184a19b025e7ad638a76eb",
+    "CSharp/Set8/BinaryMatrix.cs": "974a846d2778d53d4de0c976244f30625e7877cb7587afa3e1b64f61e2d84893",
+    "CSharp/Set8/Checks.cs": "89c70a74e9e20032ddc104ff49ee0dd92ab9d842a2da3a26dcdc3605bc39d771",
+    "CSharp/Set8/EllipticCurve.cs": "9c8492b68e190c14838289914e9c133b2b857fe0bfa50448fa77bdb00af336f0",
+    "CSharp/Set8/EtaModular.cs": "bd0e51cf71fafa75ecbfae5d8135cf133197615b84c1260a688d6067c2c77287",
+    "CSharp/Set8/Gcm.cs": "7f161b95b01ef1fd44ad551f057fdeee0093e769b435bf12590cd059a769372f",
+    "CSharp/Set8/Gf128.cs": "58392b8d6e52c8d4b6879cd3dc5f7567318e92b1304d3e0b183c7eeb2eac7bdd",
+    "CSharp/Set8/Lattice.cs": "1bdf2f3d1e11d96f0cd37b2a18ba4755b9c95267678699f1ebe2b025f268d862",
+    "CSharp/Set8/NumberTheory.cs": "66c3d0d0d94dd970e37dafa745ce3ecfd8b3ceed0c88c288303676e0a593db62",
+    "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
+    "CSharp/Set8/P256CarryFault.cs": "24be8dd2a3c283afd7b3ccba1f8b4a542c721ec01d6611c9a968bd839dfa7294",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/Protocol.cs": "dca69a70e56f38a0384a2941308e4bb283e542bf50e8f227fb46582fbc945ec2",
+    "CSharp/Set8/Runner.cs": "872832c78f2b620593008150a3f8fb39255e12f05e1bbac1bbfd8b5fea1d61bf",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/SeaAtkin.cs": "f9630a17e28a00237d95b60b8c4adbec896d42c1f118114d7133083c78d886fe",
+    "CSharp/Set8/SeaElkies.cs": "567092397ed47673788070f902f409ba2ca7b7ad0fa3a5816adef7fcb2725920",
+    "CSharp/Set8/SeaPointCount.cs": "00376936bdc61053946b5b4e8957cd4a3393b8d6fa56cf37dcf6a725516f44b9",
+    "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
+    "CSharp/Set8/Solution8_57.cs": "7bb2c60f3713052ebd89cd384f3e5bb2d6d21eaa7705250e56d93aca5103a293",
+    "CSharp/Set8/Solution8_58.cs": "fd212c43327f9721fbfd7b8b6fe0cb93f58a12da111a26558514cb100168fa0c",
+    "CSharp/Set8/Solution8_59.cs": "ceffde30ca7ff096be21059a5ee9dd40c488f9a37974adb51d3cd77831c5709a",
+    "CSharp/Set8/Solution8_60.cs": "c47c25b76b9ad50c35c0d2a0c9680e5f009e7541770cef965270375cce9941c4",
+    "CSharp/Set8/Solution8_61.cs": "15095f38f689c5a0a70f2ce6d05bbfb24db1df689cb48ed95c080b152f534a22",
+    "CSharp/Set8/Solution8_62.cs": "6e78281239388d70519866b0dd8a43678d93142248e9a5d095909a5e7b2d28c4",
+    "CSharp/Set8/Solution8_63.cs": "316f5d9b0cb4648743de23d5e58ada49b866ca04de591c13192e9cbe5f35537f",
+    "CSharp/Set8/Solution8_64.cs": "b4b6e6a113825591f4d91d64597132c589273f802ff5d12b01e56766be9ae273",
+    "CSharp/Set8/Solution8_65.cs": "358d15327404b75ca53ed94a723c9ffb04712c6b10b96ba7281b60dce64fda20",
+    "CSharp/Set8/Solution8_66.cs": "59a694865fef8d6bb7486ba8a366ebf35193095632b6a7bafd7c13ab1606a66d",
+    "CSharp/Shared/Data.cs": "75da6e7ac36ade37d2f549f58f0106cae415e8aecaa88a1dec2ac83ff8da0fe2",
+    "CSharp/Shared/Entropy.cs": "77e6a28ac3d42a1a8df6ed0223cfac4daff9ee0d9ceba541cff4a4fd344153fe",
+    "CSharp/Shared/Reliability.cs": "703dfbb2281ab6f7a458b84173d86b9f45d13aa2c2937a2c30aefebc48c69a9d"
+  },
+  "preservedChallengeRunnerSha256": "eba70ac7cbd5c3eec8a13a210b0b6460aee4c5cc6026769d1e512942ffd6fbd1",
+  "wallSeconds": 4.4,
+  "cases": [
+    {
+      "case": {
+        "p": "5",
+        "a": "0",
+        "b": "1",
+        "integer": false
+      },
+      "result": {
+        "field": 5,
+        "a": 0,
+        "b": 1,
+        "order": 6,
+        "trace": 0,
+        "modulus": 21,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": null,
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 3
+      },
+      "pythonWallSeconds": 0.01
+    },
+    {
+      "case": {
+        "p": "5",
+        "a": "0",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 5,
+        "a": 0,
+        "b": 1,
+        "order": 6,
+        "trace": 0,
+        "modulus": 21,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": null,
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 3
+      },
+      "pythonWallSeconds": 0.01
+    },
+    {
+      "case": {
+        "p": "7",
+        "a": "1",
+        "b": "1",
+        "integer": false
+      },
+      "result": {
+        "field": 7,
+        "a": 1,
+        "b": 1,
+        "order": 5,
+        "trace": 3,
+        "modulus": 15,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          3
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 3
+      },
+      "pythonWallSeconds": 0.0
+    },
+    {
+      "case": {
+        "p": "7",
+        "a": "1",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 7,
+        "a": 1,
+        "b": 1,
+        "order": 5,
+        "trace": 3,
+        "modulus": 15,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          3
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 3
+      },
+      "pythonWallSeconds": 0.0
+    },
+    {
+      "case": {
+        "p": "11",
+        "a": "1",
+        "b": "1",
+        "integer": false
+      },
+      "result": {
+        "field": 11,
+        "a": 1,
+        "b": 1,
+        "order": 14,
+        "trace": -2,
+        "modulus": 105,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 4
+      },
+      "pythonWallSeconds": 0.0
+    },
+    {
+      "case": {
+        "p": "11",
+        "a": "1",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 11,
+        "a": 1,
+        "b": 1,
+        "order": 14,
+        "trace": -2,
+        "modulus": 105,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 4
+      },
+      "pythonWallSeconds": 0.0
+    },
+    {
+      "case": {
+        "p": "101",
+        "a": "2",
+        "b": "3",
+        "integer": false
+      },
+      "result": {
+        "field": 101,
+        "a": 2,
+        "b": 3,
+        "order": 96,
+        "trace": 6,
+        "modulus": 105,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "projective_order": 8,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 7,
+        "point_attempts": 7
+      },
+      "pythonWallSeconds": 0.01
+    },
+    {
+      "case": {
+        "p": "101",
+        "a": "2",
+        "b": "3",
+        "integer": true
+      },
+      "result": {
+        "field": 101,
+        "a": 2,
+        "b": 3,
+        "order": 96,
+        "trace": 6,
+        "modulus": 105,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "projective_order": 8,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 7,
+        "point_attempts": 7
+      },
+      "pythonWallSeconds": 0.01
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "1",
+        "b": "1",
+        "integer": false
+      },
+      "result": {
+        "field": 1009,
+        "a": 1,
+        "b": 1,
+        "order": 1034,
+        "trace": -24,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              3,
+              4
+            ],
+            "projective_order": 4,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "elkies",
+            "candidates": [
+              9
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.02
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "1",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 1009,
+        "a": 1,
+        "b": 1,
+        "order": 1034,
+        "trace": -24,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              1
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              3,
+              4
+            ],
+            "projective_order": 4,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "elkies",
+            "candidates": [
+              9
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          1
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.02
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "2",
+        "b": "3",
+        "integer": false
+      },
+      "result": {
+        "field": 1009,
+        "a": 2,
+        "b": 3,
+        "order": 1068,
+        "trace": -58,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "atkin",
+            "candidates": [
+              2,
+              3
+            ],
+            "projective_order": 3,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "atkin",
+            "candidates": [
+              1,
+              3,
+              8,
+              10
+            ],
+            "projective_order": 12,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 9,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.02
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "2",
+        "b": "3",
+        "integer": true
+      },
+      "result": {
+        "field": 1009,
+        "a": 2,
+        "b": 3,
+        "order": 1068,
+        "trace": -58,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "atkin",
+            "candidates": [
+              2,
+              3
+            ],
+            "projective_order": 3,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "atkin",
+            "candidates": [
+              1,
+              3,
+              8,
+              10
+            ],
+            "projective_order": 12,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 9,
+        "point_attempts": 10
+      },
+      "pythonWallSeconds": 0.02
+    },
+    {
+      "case": {
+        "p": "8089",
+        "a": "1",
+        "b": "1",
+        "integer": false
+      },
+      "result": {
+        "field": 8089,
+        "a": 1,
+        "b": 1,
+        "order": 8076,
+        "trace": 14,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              4
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              0
+            ],
+            "projective_order": 2,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "schoof",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 1
+      },
+      "pythonWallSeconds": 0.21
+    },
+    {
+      "case": {
+        "p": "8089",
+        "a": "1",
+        "b": "1",
+        "integer": true
+      },
+      "result": {
+        "field": 8089,
+        "a": 1,
+        "b": 1,
+        "order": 8076,
+        "trace": 14,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "elkies",
+            "candidates": [
+              4
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "atkin",
+            "candidates": [
+              0
+            ],
+            "projective_order": 2,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "schoof",
+            "candidates": [
+              3
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 1
+      },
+      "pythonWallSeconds": 0.21
+    },
+    {
+      "case": {
+        "p": "2147483647",
+        "a": "2",
+        "b": "3",
+        "integer": false
+      },
+      "result": {
+        "field": 2147483647,
+        "a": 2,
+        "b": 3,
+        "order": 2147477024,
+        "trace": 6624,
+        "modulus": 255255,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              4
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 13,
+            "method": "elkies",
+            "candidates": [
+              7
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 17,
+            "method": "elkies",
+            "candidates": [
+              11
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          4
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 31
+      },
+      "pythonWallSeconds": 0.15
+    },
+    {
+      "case": {
+        "p": "2147483647",
+        "a": "2",
+        "b": "3",
+        "integer": true
+      },
+      "result": {
+        "field": 2147483647,
+        "a": 2,
+        "b": 3,
+        "order": 2147477024,
+        "trace": 6624,
+        "modulus": 255255,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "schoof",
+            "candidates": [
+              0
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "schoof",
+            "candidates": [
+              4
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 13,
+            "method": "elkies",
+            "candidates": [
+              7
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 17,
+            "method": "elkies",
+            "candidates": [
+              11
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          5,
+          4
+        ],
+        "schoof_refinements": 0,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 31
+      },
+      "pythonWallSeconds": 0.09
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "2",
+        "b": "3",
+        "integer": false,
+        "budget": 0
+      },
+      "result": {
+        "field": 1009,
+        "a": 2,
+        "b": 3,
+        "order": 1068,
+        "trace": -58,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "atkin",
+            "candidates": [
+              2,
+              3
+            ],
+            "projective_order": 3,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "atkin+schoof",
+            "candidates": [
+              8
+            ],
+            "projective_order": 12,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 1,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 0
+      },
+      "pythonWallSeconds": 0.23
+    },
+    {
+      "case": {
+        "p": "1009",
+        "a": "2",
+        "b": "3",
+        "integer": true,
+        "budget": 0
+      },
+      "result": {
+        "field": 1009,
+        "a": 2,
+        "b": 3,
+        "order": 1068,
+        "trace": -58,
+        "modulus": 1155,
+        "observations": [
+          {
+            "ell": 3,
+            "method": "elkies",
+            "candidates": [
+              2
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 5,
+            "method": "atkin",
+            "candidates": [
+              2,
+              3
+            ],
+            "projective_order": 3,
+            "diagnostic": null
+          },
+          {
+            "ell": 7,
+            "method": "elkies",
+            "candidates": [
+              5
+            ],
+            "projective_order": null,
+            "diagnostic": null
+          },
+          {
+            "ell": 11,
+            "method": "atkin+schoof",
+            "candidates": [
+              8
+            ],
+            "projective_order": 12,
+            "diagnostic": null
+          }
+        ],
+        "ordinary_witness": [
+          3,
+          2
+        ],
+        "schoof_refinements": 1,
+        "schoof_cross_checks": 0,
+        "matching_work": 0,
+        "point_attempts": 0
+      },
+      "pythonWallSeconds": 0.24
+    }
+  ]
+}

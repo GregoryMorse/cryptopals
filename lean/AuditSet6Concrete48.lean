@@ -1,0 +1,18 @@
+import PaddingOracleConcrete48
+
+-- PaddingOracleConcrete48
+#print axioms Cryptopals.CompletePaddingOracle.concrete_modulus
+#print axioms Cryptopals.CompletePaddingOracle.concrete_inverse_exponent
+#print axioms Cryptopals.CompletePaddingOracle.concrete_encryption
+#print axioms Cryptopals.CompletePaddingOracle.concrete_decryption
+#print axioms Cryptopals.CompletePaddingOracle.concrete_blinding
+#print axioms Cryptopals.CompletePaddingOracle.concrete_initial_rejected
+#print axioms Cryptopals.CompletePaddingOracle.concrete_first_candidate_rejected
+#print axioms Cryptopals.CompletePaddingOracle.concrete_factor_three_accepted
+#print axioms Cryptopals.CompletePaddingOracle.concrete_bytes_decode
+#print axioms Cryptopals.CompletePaddingOracle.concrete_padding_structure
+#print axioms Cryptopals.CompletePaddingOracle.split_quotient_bounds
+#print axioms Cryptopals.CompletePaddingOracle.split_refinement
+#print axioms Cryptopals.CompletePaddingOracle.split_disjoint
+#print axioms Cryptopals.CompletePaddingOracle.conforming_in_right
+#print axioms Cryptopals.CompletePaddingOracle.concrete_split_exact

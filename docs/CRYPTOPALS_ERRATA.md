@@ -1,0 +1,157 @@
+# Cryptopals challenge-text errata and clarifications
+
+This ledger is separate from [`MD4_ERRATA.md`](MD4_ERRATA.md), which records
+errors in the Wang and Naito papers.  An entry here concerns the Cryptopals
+challenge text itself.  Substantive errors are separated from harmless prose
+typos so a viewer can tell whether an implementation must change.
+
+## Substantive corrections
+
+### Challenge 17: a valid first padding guess is ambiguous
+
+The hint says one can assume a valid tampered CBC block reveals the padding
+byte. A positive first-byte query may instead expose a longer valid suffix such
+as `02 02`; rarity does not provide a correctness guarantee. Flip the
+penultimate byte and query again: genuine `01` remains valid, while any valid
+suffix of length at least two is destroyed. The Python/C# attack requires the
+confirmed unique candidate, and the Lean model proves this distinction.
+
+Official text: <https://cryptopals.com/sets/3/challenges/17>
+
+### Challenge 28: a secret-prefix SHA-1 MAC can be forged
+
+The instruction to verify that one cannot produce a new MAC without the secret
+key is false as a general security claim. With an observed valid
+`SHA1(key || message)` tag, an attacker can extend the public chaining state,
+guess the key length, and create a valid tag for
+`message || glue_padding || suffix`. The very next challenge constructs this
+forgery. Challenge 28's ordinary tamper check establishes only that the
+**original tag** does not verify a changed message; it does not establish
+unforgeability. The manual and reference checks keep this narrower claim.
+
+Official texts: [28](https://cryptopals.com/sets/4/challenges/28) and
+[29](https://cryptopals.com/sets/4/challenges/29).
+
+### Challenge 40: reduce the CRT sum before taking its integer cube root
+
+The final instruction says to omit the reduction. The unreduced CRT sum
+in the displayed construction need not equal the ordinary integer cube.
+For `m=2` and coprime moduli `5,7,11`, the ciphertext residues are `3,1,8`.
+The printed unreduced sum is `2703 = 8 + 7*385`; its integer cube root
+does not recover 2. Reduce modulo `385` to obtain 8 first. These tiny
+moduli illustrate the CRT error, not valid RSA keys. Both implementations
+and Lean check the example; see [Set 5](SET5.md).
+
+Official text: <https://cryptopals.com/sets/5/challenges/40>
+
+### Challenge 41: the blinding multiplier must be invertible
+
+The instruction says to choose a random `S > 1` modulo `N` and adds “Doesn’t
+matter what.” The final step multiplies by `S⁻¹ mod N`, which exists only if
+`gcd(S, N) = 1`. A nonunit such as either prime factor of the RSA modulus
+cannot be unblinded by that formula. The Python/C# attacks check this condition
+before querying the oracle; the Lean theorem explicitly assumes it.
+
+Official text: <https://cryptopals.com/sets/6/challenges/41>
+
+### Challenge 45: the `g=0` acceptance has a zero-exponent exception
+
+The text invites verification for “any other string,” and the cited Vaudenay
+parameter-validation example describes `r=0` as universally accepted. With
+`g=0`, the verifier computes `0^u1` where `u1 = H(message)·s⁻¹ mod q`. If
+`u1=0`, the conventional modular exponentiation result is `0^0=1`, so the
+verifier output is generally not `r=0`. Our concrete Lean proof accepts both
+requested messages and proves the zero-exponent counterexample in the
+mathematical verifier model. A strict DSA verifier rejects `r=0` before this
+calculation. The `g=p+1` magic-signature result requires an invertible `z`
+and a nonzero, invertible `s`; those hold for the published fixture.
+
+Official text: <https://cryptopals.com/sets/6/challenges/45>  
+Research source: [Vaudenay, §3.3](https://iacr.org/archive/pkc2003/25670309/25670309.pdf).
+
+### Challenge 46: an RSA modulus is not prime
+
+The explanation says that doubling did not wrap because “the modulus is a
+prime number.”  The generated RSA modulus is `n = p*q`, so it is composite.
+The parity-oracle argument needs `n` to be odd, which follows because the two
+RSA primes are odd.  Primality of `n` is neither true nor needed.
+
+Official text: <https://cryptopals.com/sets/6/challenges/46>
+
+### Challenge 59: the doubling denominator needs parentheses
+
+The displayed formula is:
+
+```text
+m := (3*x1^2 + a) / 2*y1
+```
+
+Under ordinary left-to-right precedence this means `((3*x1^2+a)/2)*y1`.
+Elliptic-curve doubling requires:
+
+```text
+m := (3*x1^2 + a) / (2*y1)
+```
+
+The Set 8 implementations use the corrected denominator and verify that every
+result remains on the curve.
+
+Official text: <https://cryptopals.com/sets/8/challenges/59.txt>
+
+### Challenge 60: sign ambiguity is specific to one group
+
+This corrects an earlier note in this ledger, rather than the challenge text.
+Within the base subgroup of order `n`, an x-only public key identifies
+`{d, n-d}`. An off-curve input belongs to the twist, whose order differs from
+`n`; its x-only MAC transcript tests the scalar modulo a twist factor. Thus
+`d` and `n-d` generally produce different twist transcripts. In the challenge
+instance, one combined-order twist query selects exactly one member of the
+base-coordinate sign pair. The solution now returns the unique scalar.
+
+Official text: <https://cryptopals.com/sets/8/challenges/60.txt>
+
+### Challenge 61: the Pohlig–Hellman residues are modulo `p-1` and `q-1`
+
+Step 3 describes `ep = e' mod p` and `eq = e' mod q`, but Step 4 immediately
+combines them with moduli `p-1` and `q-1`.  A discrete logarithm in
+`GF(p)^*` is defined modulo the order `p-1`, and similarly for `q`.  The
+correct congruences are:
+
+```text
+ep = e' mod (p-1)
+eq = e' mod (q-1)
+```
+
+Because both group orders are even, the final operation is generalized CRT
+with consistency modulo their gcd, rather than the pairwise-coprime shortcut.
+
+Official text: <https://cryptopals.com/sets/8/challenges/61.txt>
+
+## Prose and notation issues
+
+- [Challenge 23](https://cryptopals.com/sets/3/challenges/23) rounds the
+  MT19937 period to `2^19937`. The exact period is `2^19937 - 1`, as stated
+  by [Matsumoto and Nishimura](https://doi.org/10.1145/272991.272995).
+- [Challenge 16](https://cryptopals.com/sets/2/challenges/16) says a flipped
+  ciphertext bit “completely scrambles” the plaintext block it belongs to.
+  That is qualitative avalanche language, not a guarantee that every bit or
+  byte changes. The following plaintext block changes by exactly the XOR
+  delta applied to the preceding ciphertext block; this is the property the
+  forgery and Lean proof use.
+- Challenge 57, Step 1 says “Take one of the small factors `j`. Call it `r`.”
+  It means a small factor **of** `j`.
+- Challenge 61 spells “implementation” as “imlpementation.”
+- Challenge 66 says that the coefficients are printed “in each call to `k`.”
+  The surrounding algorithm and examples show that this should read “in each
+  call to `add`.”
+
+Official texts: [57](https://cryptopals.com/sets/8/challenges/57.txt),
+[61](https://cryptopals.com/sets/8/challenges/61.txt), and
+[66](https://cryptopals.com/sets/8/challenges/66.txt).
+
+## Historical numbering
+
+Challenges 65 and 66 were distributed privately after the original public Set
+8.  They are now officially published as the last two entries of Set 8, so this
+repository consistently names them `8.65` and `8.66`; “Set 9” survives only in
+the untouched legacy archive.

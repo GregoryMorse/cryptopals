@@ -1,0 +1,9 @@
+import SEAElkiesEvenOde
+
+#print axioms Cryptopals.SEAElkiesEvenOde.coeff_X_derivative
+#print axioms Cryptopals.SEAElkiesEvenOde.derivative_even_substitution
+#print axioms Cryptopals.SEAElkiesEvenOde.even_substitution_mul
+#print axioms Cryptopals.SEAElkiesEvenOde.even_substitution_pow
+#print axioms Cryptopals.SEAElkiesEvenOde.even_substitution_ode_rhs
+#print axioms Cryptopals.SEAElkiesEvenOde.actual_even_ode_prefix
+#print axioms Cryptopals.SEAElkiesEvenOde.actual_even_zmod_ode_prefix

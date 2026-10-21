@@ -1,0 +1,3 @@
+import SEAElkiesVisitedKernelBaseChange
+
+#print axioms Cryptopals.SEAElkiesVisitedKernelBaseChange.visited_base_kernel_root

@@ -1,0 +1,12 @@
+import RC4ReferenceRobustMoment
+
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q16_normalized
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q32_normalized
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q16_min
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q32_min
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q32_affinity_gap
+#print axioms Cryptopals.RC4ReferenceRobustMoment.q16_affinity_gap
+#print axioms Cryptopals.RC4ReferenceRobustMoment.z32_robust_gap_positive
+#print axioms Cryptopals.RC4ReferenceRobustMoment.uniform_z32_fixed_reference_moment
+#print axioms Cryptopals.RC4ReferenceRobustMoment.z16_robust_gap_positive
+#print axioms Cryptopals.RC4ReferenceRobustMoment.uniform_z16_fixed_reference_moment

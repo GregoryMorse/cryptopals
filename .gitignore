@@ -243,3 +243,25 @@ ModelManifest.xml
 /Tex
 /__pycache__
 /videos/manim
+
+# Reviewed solutions and video tooling
+.venv/
+.tools/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+lean/.lake/
+outputs/
+media/
+
+config.local.json
+
+*.egg-info/
+
+# Windows-account-encrypted provider credentials
+.manimext-secrets/
+
+# Local provider credentials
+.env
+.env.*
+!.env.example

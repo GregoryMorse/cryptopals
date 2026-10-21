@@ -1,0 +1,9 @@
+import SchoofGeneralTorsion
+import SchoofGeneralFrobenius
+
+#print axioms Cryptopals.SchoofGeneralTorsion.division_polynomial_squarefree
+#print axioms Cryptopals.SchoofGeneralTorsion.torsion_cardinality
+#print axioms Cryptopals.SchoofGeneralFrobenius.coordinate_characteristic
+#print axioms Cryptopals.SchoofGeneralFrobenius.short_curve_characteristic
+#print axioms Cryptopals.SchoofGeneralFrobenius.actual_trace_hasse
+#print axioms Cryptopals.SchoofGeneralFrobenius.actual_group_scan

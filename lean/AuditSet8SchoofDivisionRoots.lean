@@ -1,0 +1,5 @@
+import SchoofDivisionRoots
+
+#print axioms Cryptopals.SchoofDivisionRoots.odd_root_iff_torsion
+#print axioms Cryptopals.SchoofDivisionRoots.integer_odd_root_iff_torsion
+#print axioms Cryptopals.SchoofDivisionRoots.geometry_from_group_scan

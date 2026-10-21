@@ -1,0 +1,5 @@
+import SEAElkiesInstantiatedCallbacks
+
+#print axioms Cryptopals.SEAElkiesInstantiatedCallbacks.localCompare_split_invariant
+#print axioms Cryptopals.SEAElkiesInstantiatedCallbacks.localCompare_ok_trace
+#print axioms Cryptopals.SEAElkiesInstantiatedCallbacks.localAdvance_split_invariant

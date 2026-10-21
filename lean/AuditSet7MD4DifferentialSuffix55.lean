@@ -1,0 +1,9 @@
+import MD4DifferentialSuffix55
+
+#print axioms Cryptopals.MD4DifferentialSuffix55.wang_unchanged_word
+#print axioms Cryptopals.MD4DifferentialSuffix55.suffix_word_index_untouched
+#print axioms Cryptopals.MD4DifferentialSuffix55.suffix_word_matches
+#print axioms Cryptopals.MD4DifferentialSuffix55.round_step_matches_of_word
+#print axioms Cryptopals.MD4DifferentialSuffix55.equal_state_survives_suffix_step
+#print axioms Cryptopals.MD4DifferentialSuffix55.equal_after_step_40_implies_equal_final
+#print axioms Cryptopals.MD4DifferentialSuffix55.equal_after_step_40_implies_digest

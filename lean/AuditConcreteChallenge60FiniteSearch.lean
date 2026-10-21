@@ -1,0 +1,4 @@
+import ConcreteChallenge60FiniteSearch
+
+#print axioms Cryptopals.ConcreteChallenge60FiniteSearch.each_published_prime_search_succeeds
+#print axioms Cryptopals.ConcreteChallenge60FiniteSearch.combined_published_search_succeeds

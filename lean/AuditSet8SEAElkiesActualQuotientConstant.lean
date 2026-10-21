@@ -1,0 +1,3 @@
+import SEAElkiesActualQuotientConstant
+
+#print axioms Cryptopals.SEAElkiesActualQuotientConstant.actual_quotient_constant_zero

@@ -1,0 +1,6 @@
+import SEAElkiesCheckedKernelVisits
+
+#print axioms Cryptopals.SEAElkiesCheckedKernelVisits.scan_success_kernel
+#print axioms Cryptopals.SEAElkiesCheckedKernelVisits.attempt_result_kernel
+#print axioms Cryptopals.SEAElkiesCheckedKernelVisits.accepted_leaf_kernel_zero
+#print axioms Cryptopals.SEAElkiesCheckedKernelVisits.accepted_leaf_monic_kernel_zero

@@ -1,0 +1,4 @@
+import GCM64FullBasisFallback
+
+#print axioms Cryptopals.GCM64FullBasisFallback.full_basis_forced_sixteen_suffix_surjective
+#print axioms Cryptopals.GCM64FullBasisFallback.full_basis_has_seventeen_independent_suffix_effects

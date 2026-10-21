@@ -1,0 +1,1273 @@
+{
+  "recordedAtUtc": "2026-10-15T22:53:11.680052+00:00",
+  "scope": "Independent runtime executions; expected orders are used only to check returned results. Compiler verification and probability proofs are separate gates.",
+  "published": true,
+  "sourceSha256": {
+    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
+    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
+    "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
+    "Python/Set8/Solution8_59.py": "081dd5645d235620a26a5357d8413558414ab44f130429e8c13e18ed261f2dab",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/NumberTheory.cs": "66c3d0d0d94dd970e37dafa745ce3ecfd8b3ceed0c88c288303676e0a593db62",
+    "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
+    "CSharp/Set5/Arithmetic.cs": "1e28b42a778e42b95c636f5b720ae1bb0bd0d068688d41658e7c6f71d3b894a1",
+    "CSharp/Runner.cs": "a36f02c246372bf22cf5258ee3280660facabfbfd15164c0e2108ea3669c6502"
+  },
+  "testedAssemblySha256": "98852bd9500e414b6795db82dcdf91bfaafd4d70574348d745d09667b3a9f3a3",
+  "passed": true,
+  "cases": [
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": "-95051",
+      "b": "11279326",
+      "expectedOrder": "233970423115425145498902418297807005944",
+      "python": {
+        "default": {
+          "order": "233970423115425145498902418297807005944",
+          "trace": "25417616532355011990",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 4
+            },
+            {
+              "ell": 11,
+              "value": 3
+            },
+            {
+              "ell": 13,
+              "value": 12
+            },
+            {
+              "ell": 17,
+              "value": 13
+            },
+            {
+              "ell": 19,
+              "value": 8
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 9
+            },
+            {
+              "ell": 31,
+              "value": 20
+            },
+            {
+              "ell": 37,
+              "value": 23
+            },
+            {
+              "ell": 41,
+              "value": 20
+            },
+            {
+              "ell": 43,
+              "value": 16
+            },
+            {
+              "ell": 47,
+              "value": 31
+            },
+            {
+              "ell": 53,
+              "value": 3
+            },
+            {
+              "ell": 59,
+              "value": 2
+            }
+          ],
+          "seconds": 2514.143
+        },
+        "odd": {
+          "order": "233970423115425145498902418297807005944",
+          "trace": "25417616532355011990",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 4
+            },
+            {
+              "ell": 11,
+              "value": 3
+            },
+            {
+              "ell": 13,
+              "value": 12
+            },
+            {
+              "ell": 17,
+              "value": 13
+            },
+            {
+              "ell": 19,
+              "value": 8
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 9
+            },
+            {
+              "ell": 31,
+              "value": 20
+            },
+            {
+              "ell": 37,
+              "value": 23
+            },
+            {
+              "ell": 41,
+              "value": 20
+            },
+            {
+              "ell": 43,
+              "value": 16
+            },
+            {
+              "ell": 47,
+              "value": 31
+            },
+            {
+              "ell": 53,
+              "value": 3
+            },
+            {
+              "ell": 59,
+              "value": 2
+            }
+          ],
+          "seconds": 2619.162
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "11279326",
+          "order": "233970423115425145498902418297807005944",
+          "trace": "25417616532355011990",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 4
+            },
+            {
+              "ell": 11,
+              "value": 3
+            },
+            {
+              "ell": 13,
+              "value": 12
+            },
+            {
+              "ell": 17,
+              "value": 13
+            },
+            {
+              "ell": 19,
+              "value": 8
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 9
+            },
+            {
+              "ell": 31,
+              "value": 20
+            },
+            {
+              "ell": 37,
+              "value": 23
+            },
+            {
+              "ell": 41,
+              "value": 20
+            },
+            {
+              "ell": 43,
+              "value": 16
+            },
+            {
+              "ell": 47,
+              "value": 31
+            },
+            {
+              "ell": 53,
+              "value": 3
+            },
+            {
+              "ell": 59,
+              "value": 2
+            }
+          ],
+          "seconds": 1845.248
+        },
+        "odd": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "11279326",
+          "order": "233970423115425145498902418297807005944",
+          "trace": "25417616532355011990",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 0
+            },
+            {
+              "ell": 5,
+              "value": 0
+            },
+            {
+              "ell": 7,
+              "value": 4
+            },
+            {
+              "ell": 11,
+              "value": 3
+            },
+            {
+              "ell": 13,
+              "value": 12
+            },
+            {
+              "ell": 17,
+              "value": 13
+            },
+            {
+              "ell": 19,
+              "value": 8
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 9
+            },
+            {
+              "ell": 31,
+              "value": 20
+            },
+            {
+              "ell": 37,
+              "value": 23
+            },
+            {
+              "ell": 41,
+              "value": 20
+            },
+            {
+              "ell": 43,
+              "value": 16
+            },
+            {
+              "ell": 47,
+              "value": 31
+            },
+            {
+              "ell": 53,
+              "value": 3
+            },
+            {
+              "ell": 59,
+              "value": 2
+            }
+          ],
+          "seconds": 1943.733
+        }
+      }
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": "-95051",
+      "b": "210",
+      "expectedOrder": "233970423115425145550826547352470124412",
+      "python": {
+        "default": {
+          "order": "233970423115425145550826547352470124412",
+          "trace": "-26506512522308106478",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 6
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 5
+            },
+            {
+              "ell": 17,
+              "value": 16
+            },
+            {
+              "ell": 19,
+              "value": 0
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 17
+            },
+            {
+              "ell": 31,
+              "value": 26
+            },
+            {
+              "ell": 37,
+              "value": 21
+            },
+            {
+              "ell": 41,
+              "value": 21
+            },
+            {
+              "ell": 43,
+              "value": 26
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 30
+            },
+            {
+              "ell": 59,
+              "value": 3
+            }
+          ],
+          "seconds": 3117.858
+        },
+        "odd": {
+          "order": "233970423115425145550826547352470124412",
+          "trace": "-26506512522308106478",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 6
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 5
+            },
+            {
+              "ell": 17,
+              "value": 16
+            },
+            {
+              "ell": 19,
+              "value": 0
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 17
+            },
+            {
+              "ell": 31,
+              "value": 26
+            },
+            {
+              "ell": 37,
+              "value": 21
+            },
+            {
+              "ell": 41,
+              "value": 21
+            },
+            {
+              "ell": 43,
+              "value": 26
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 30
+            },
+            {
+              "ell": 59,
+              "value": 3
+            }
+          ],
+          "seconds": 2691.677
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "210",
+          "order": "233970423115425145550826547352470124412",
+          "trace": "-26506512522308106478",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 6
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 5
+            },
+            {
+              "ell": 17,
+              "value": 16
+            },
+            {
+              "ell": 19,
+              "value": 0
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 17
+            },
+            {
+              "ell": 31,
+              "value": 26
+            },
+            {
+              "ell": 37,
+              "value": 21
+            },
+            {
+              "ell": 41,
+              "value": 21
+            },
+            {
+              "ell": 43,
+              "value": 26
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 30
+            },
+            {
+              "ell": 59,
+              "value": 3
+            }
+          ],
+          "seconds": 1959.79
+        },
+        "odd": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "210",
+          "order": "233970423115425145550826547352470124412",
+          "trace": "-26506512522308106478",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 2
+            },
+            {
+              "ell": 5,
+              "value": 2
+            },
+            {
+              "ell": 7,
+              "value": 6
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 5
+            },
+            {
+              "ell": 17,
+              "value": 16
+            },
+            {
+              "ell": 19,
+              "value": 0
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 17
+            },
+            {
+              "ell": 31,
+              "value": 26
+            },
+            {
+              "ell": 37,
+              "value": 21
+            },
+            {
+              "ell": 41,
+              "value": 21
+            },
+            {
+              "ell": 43,
+              "value": 26
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 30
+            },
+            {
+              "ell": 59,
+              "value": 3
+            }
+          ],
+          "seconds": 2415.237
+        }
+      }
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": "-95051",
+      "b": "504",
+      "expectedOrder": "233970423115425145544350131142039591210",
+      "python": {
+        "default": {
+          "order": "233970423115425145544350131142039591210",
+          "trace": "-20030096311877573276",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 4
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 9
+            },
+            {
+              "ell": 17,
+              "value": 5
+            },
+            {
+              "ell": 19,
+              "value": 3
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 6
+            },
+            {
+              "ell": 31,
+              "value": 19
+            },
+            {
+              "ell": 37,
+              "value": 0
+            },
+            {
+              "ell": 41,
+              "value": 17
+            },
+            {
+              "ell": 43,
+              "value": 31
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 49
+            },
+            {
+              "ell": 59,
+              "value": 38
+            }
+          ],
+          "seconds": 2463.124
+        },
+        "odd": {
+          "order": "233970423115425145544350131142039591210",
+          "trace": "-20030096311877573276",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 4
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 9
+            },
+            {
+              "ell": 17,
+              "value": 5
+            },
+            {
+              "ell": 19,
+              "value": 3
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 6
+            },
+            {
+              "ell": 31,
+              "value": 19
+            },
+            {
+              "ell": 37,
+              "value": 0
+            },
+            {
+              "ell": 41,
+              "value": 17
+            },
+            {
+              "ell": 43,
+              "value": 31
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 49
+            },
+            {
+              "ell": 59,
+              "value": 38
+            }
+          ],
+          "seconds": 2506.515
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "504",
+          "order": "233970423115425145544350131142039591210",
+          "trace": "-20030096311877573276",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 4
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 9
+            },
+            {
+              "ell": 17,
+              "value": 5
+            },
+            {
+              "ell": 19,
+              "value": 3
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 6
+            },
+            {
+              "ell": 31,
+              "value": 19
+            },
+            {
+              "ell": 37,
+              "value": 0
+            },
+            {
+              "ell": 41,
+              "value": 17
+            },
+            {
+              "ell": 43,
+              "value": 31
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 49
+            },
+            {
+              "ell": 59,
+              "value": 38
+            }
+          ],
+          "seconds": 1804.088
+        },
+        "odd": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "504",
+          "order": "233970423115425145544350131142039591210",
+          "trace": "-20030096311877573276",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 4
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 8
+            },
+            {
+              "ell": 13,
+              "value": 9
+            },
+            {
+              "ell": 17,
+              "value": 5
+            },
+            {
+              "ell": 19,
+              "value": 3
+            },
+            {
+              "ell": 23,
+              "value": 3
+            },
+            {
+              "ell": 29,
+              "value": 6
+            },
+            {
+              "ell": 31,
+              "value": 19
+            },
+            {
+              "ell": 37,
+              "value": 0
+            },
+            {
+              "ell": 41,
+              "value": 17
+            },
+            {
+              "ell": 43,
+              "value": 31
+            },
+            {
+              "ell": 47,
+              "value": 19
+            },
+            {
+              "ell": 53,
+              "value": 49
+            },
+            {
+              "ell": 59,
+              "value": 38
+            }
+          ],
+          "seconds": 1826.554
+        }
+      }
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": "-95051",
+      "b": "727",
+      "expectedOrder": "233970423115425145545378039958152057148",
+      "python": {
+        "default": {
+          "order": "233970423115425145545378039958152057148",
+          "trace": "-21058005127990039214",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 6
+            },
+            {
+              "ell": 13,
+              "value": 8
+            },
+            {
+              "ell": 17,
+              "value": 10
+            },
+            {
+              "ell": 19,
+              "value": 5
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 25
+            },
+            {
+              "ell": 31,
+              "value": 21
+            },
+            {
+              "ell": 37,
+              "value": 26
+            },
+            {
+              "ell": 41,
+              "value": 28
+            },
+            {
+              "ell": 43,
+              "value": 7
+            },
+            {
+              "ell": 47,
+              "value": 9
+            },
+            {
+              "ell": 53,
+              "value": 8
+            },
+            {
+              "ell": 59,
+              "value": 0
+            }
+          ],
+          "seconds": 5549.936
+        },
+        "odd": {
+          "order": "233970423115425145545378039958152057148",
+          "trace": "-21058005127990039214",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 6
+            },
+            {
+              "ell": 13,
+              "value": 8
+            },
+            {
+              "ell": 17,
+              "value": 10
+            },
+            {
+              "ell": 19,
+              "value": 5
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 25
+            },
+            {
+              "ell": 31,
+              "value": 21
+            },
+            {
+              "ell": 37,
+              "value": 26
+            },
+            {
+              "ell": 41,
+              "value": 28
+            },
+            {
+              "ell": 43,
+              "value": 7
+            },
+            {
+              "ell": 47,
+              "value": 9
+            },
+            {
+              "ell": 53,
+              "value": 8
+            },
+            {
+              "ell": 59,
+              "value": 0
+            }
+          ],
+          "seconds": 6020.913
+        }
+      },
+      "csharp": {
+        "default": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "727",
+          "order": "233970423115425145545378039958152057148",
+          "trace": "-21058005127990039214",
+          "modulus": "1922760350154212639070",
+          "residues": [
+            {
+              "ell": 2,
+              "value": 0
+            },
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 6
+            },
+            {
+              "ell": 13,
+              "value": 8
+            },
+            {
+              "ell": 17,
+              "value": 10
+            },
+            {
+              "ell": 19,
+              "value": 5
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 25
+            },
+            {
+              "ell": 31,
+              "value": 21
+            },
+            {
+              "ell": 37,
+              "value": 26
+            },
+            {
+              "ell": 41,
+              "value": 28
+            },
+            {
+              "ell": 43,
+              "value": 7
+            },
+            {
+              "ell": 47,
+              "value": 9
+            },
+            {
+              "ell": 53,
+              "value": 8
+            },
+            {
+              "ell": 59,
+              "value": 0
+            }
+          ],
+          "seconds": 3847.536
+        },
+        "odd": {
+          "field": "233970423115425145524320034830162017933",
+          "a": "-95051",
+          "b": "727",
+          "order": "233970423115425145545378039958152057148",
+          "trace": "-21058005127990039214",
+          "modulus": "961380175077106319535",
+          "residues": [
+            {
+              "ell": 3,
+              "value": 1
+            },
+            {
+              "ell": 5,
+              "value": 1
+            },
+            {
+              "ell": 7,
+              "value": 2
+            },
+            {
+              "ell": 11,
+              "value": 6
+            },
+            {
+              "ell": 13,
+              "value": 8
+            },
+            {
+              "ell": 17,
+              "value": 10
+            },
+            {
+              "ell": 19,
+              "value": 5
+            },
+            {
+              "ell": 23,
+              "value": 16
+            },
+            {
+              "ell": 29,
+              "value": 25
+            },
+            {
+              "ell": 31,
+              "value": 21
+            },
+            {
+              "ell": 37,
+              "value": 26
+            },
+            {
+              "ell": 41,
+              "value": 28
+            },
+            {
+              "ell": 43,
+              "value": 7
+            },
+            {
+              "ell": 47,
+              "value": 9
+            },
+            {
+              "ell": 53,
+              "value": 8
+            },
+            {
+              "ell": 59,
+              "value": 0
+            }
+          ],
+          "seconds": 4247.61
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import SEAComplexSecantAnalyticOrigin
+
+#print axioms Cryptopals.SEAComplexSecantAnalyticOrigin.normalized_secant_x_origin_meromorphicAt
+#print axioms Cryptopals.SEAComplexSecantAnalyticOrigin.normalized_secant_x_origin_analyticAt

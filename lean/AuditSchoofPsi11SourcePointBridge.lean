@@ -1,0 +1,6 @@
+import SchoofPsi11SourcePointBridge
+
+#print axioms Cryptopals.SchoofPsi11SourcePointBridge.origin_at_root
+#print axioms Cryptopals.SchoofPsi11SourcePointBridge.first_at_classical_root
+#print axioms Cryptopals.SchoofPsi11SourcePointBridge.first_double_at_classical_root
+#print axioms Cryptopals.SchoofPsi11SourcePointBridge.second_at_classical_root

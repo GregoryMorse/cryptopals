@@ -1,0 +1,4 @@
+import SEAElkiesVeluWeightOrder
+
+#print axioms Cryptopals.SEAElkiesVeluWeightOrder.normalized_weight_identity
+#print axioms Cryptopals.SEAElkiesVeluWeightOrder.normalized_weight_regular

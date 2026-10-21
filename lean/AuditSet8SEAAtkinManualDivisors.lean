@@ -1,0 +1,5 @@
+import SEAAtkinManualDivisors
+
+#print axioms Cryptopals.SEAAtkinManualDivisors.trial_prime_iff
+#print axioms Cryptopals.SEAAtkinManualDivisors.mem_prime_divisors_iff
+#print axioms Cryptopals.SEAAtkinManualDivisors.all_prime_divisors_iff

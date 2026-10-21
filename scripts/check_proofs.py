@@ -1,0 +1,95 @@
+"""Build Lean models and reject proof dependencies beyond Lean's standard axioms."""
+
+import re
+import subprocess
+import tomllib
+
+from _common import ROOT, entrypoint, tool_environment
+from check_proof_coverage import audit_batch, batches, inventory, lean_path
+
+ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
+LEAN_MEMORY_MIB = 2048
+DEPENDENCIES = re.compile(
+    r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
+)
+
+
+def build_sequentially(*, env):
+    """Check cached targets at once; build stale targets without parallel RAM spikes."""
+    config = tomllib.loads((ROOT / "lean" / "lakefile.toml").read_text("utf-8"))
+    targets = config.get("defaultTargets", [])
+    if not targets or len(targets) != len(set(targets)):
+        raise RuntimeError("Lean defaultTargets must be nonempty and unique")
+    cached = subprocess.run(
+        ["lake", "--no-build", "build"],
+        cwd=ROOT / "lean",
+        env=env,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    if cached.returncode == 0:
+        print(f"Lean: {len(targets)} build targets checked (all current)")
+        return
+    for index, target in enumerate(targets, start=1):
+        if index == 1 or index % 10 == 0 or index == len(targets):
+            print(
+                f"Lean: building target {index}/{len(targets)} ({target})", flush=True
+            )
+        subprocess.run(
+            ["lake", "build", target],
+            cwd=ROOT / "lean",
+            env=env,
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
+    print(f"Lean: {len(targets)} build targets checked sequentially")
+
+
+def audit(path, *, env):
+    expected = re.findall(
+        r"^#print axioms (\S+)$", path.read_text(encoding="utf-8"), re.MULTILINE
+    )
+    lean_env = env.copy()
+    lean_env["LEAN_PATH"] = lean_path()
+    result = subprocess.run(
+        ["lean", "-M", str(LEAN_MEMORY_MIB), str(path)],
+        cwd=ROOT / "lean",
+        env=lean_env,
+        check=True,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    found = DEPENDENCIES.findall(result.stdout)
+    if not expected or [name for name, _ in found] != expected:
+        raise RuntimeError(f"Missing or unexpected axiom audit output: {path.name}")
+    for name, dependencies in found:
+        axioms = {value.strip() for value in dependencies.split(",") if value.strip()}
+        if unexpected := axioms - ALLOWED_AXIOMS:
+            raise RuntimeError(
+                f"{name} depends on unapproved axioms: {sorted(unexpected)}"
+            )
+    print(f"{path.name}: {len(found)} theorem dependencies checked")
+    return len(found)
+
+
+def main():
+    env = tool_environment()
+    build_sequentially(env=env)
+    audits = sorted((ROOT / "lean").glob("Audit*.lean"))
+    if not audits:
+        raise RuntimeError("No Lean proof audits found")
+    count = sum(audit(path, env=env) for path in audits)
+    declarations, static_names, duplicates = inventory()
+    generated = batches(declarations, static_names, 128)
+    for index, batch in enumerate(generated):
+        audit_batch(index, batch)
+    print(
+        f"Lean: {len(audits)} static audits ({count} checks, "
+        f"{duplicates} redundant listings), {len(generated)} generated audits "
+        f"({sum(map(len, generated))} checks); only standard foundational axioms."
+    )
+
+
+if __name__ == "__main__":
+    entrypoint(main)

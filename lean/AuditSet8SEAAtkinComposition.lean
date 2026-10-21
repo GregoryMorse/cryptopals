@@ -1,0 +1,6 @@
+import SEAAtkinComposition
+
+#print axioms Cryptopals.SEAAtkinComposition.compose_reduced_at_root
+#print axioms Cryptopals.SEAAtkinComposition.compose_reduced_agrees_with_polynomial_comp_at_root
+#print axioms Cryptopals.SEAAtkinComposition.compose_mod_at_root
+#print axioms Cryptopals.SEAAtkinComposition.compose_reduced_agrees_with_compose_mod_at_root

@@ -1,0 +1,286 @@
+{
+  "recordedAtUtc": "2026-10-16T08:47:58.597170+00:00",
+  "passed": true,
+  "scope": "Direct rational/rounded score moments, distribution-free false qualification, uniform-key RC4 sampling, manual integer histogram guards and accepted-and-wrong-or-no-margin bound; calibration rejection is NOT bounded",
+  "modules": [
+    "RC4ScoreMoment",
+    "RC4ScoreMomentJoint",
+    "RC4ScoreMomentAttack",
+    "RC4ScoreMomentReference"
+  ],
+  "publicTheorems": 41,
+  "sourceSha256": {
+    "outputs/research/rc4-moment/RC4ScoreMoment.lean": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+    "outputs/research/rc4-moment/RC4ScoreMomentJoint.lean": "fe13cfd5f8461f38734c5038564d4e70b29197d6f153e7086047626463ca91bf",
+    "outputs/research/rc4-moment/RC4ScoreMomentAttack.lean": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+    "outputs/research/rc4-moment/RC4ScoreMomentReference.lean": "7060cf2535fa4afa3d5105778309d7b979c8ee2a59828fbff192b17763c701ab"
+  },
+  "compilerMeasurements": {
+    "RC4ScoreMoment": {
+      "module": "RC4ScoreMoment",
+      "sourceSha256": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+      "memoryCapMiB": 2304,
+      "returncode": 0,
+      "wallSeconds": 12.15,
+      "peakObservedWorkingSetMiB": 2065.46,
+      "peakObservedPrivateCommitMiB": 4715.88
+    },
+    "RC4ScoreMomentJoint": {
+      "module": "RC4ScoreMomentJoint",
+      "sourceSha256": "fe13cfd5f8461f38734c5038564d4e70b29197d6f153e7086047626463ca91bf",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 11.4,
+      "peakObservedWorkingSetMiB": 2023.73,
+      "peakObservedPrivateCommitMiB": 4684.87
+    },
+    "RC4ScoreMomentAttack": {
+      "module": "RC4ScoreMomentAttack",
+      "sourceSha256": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 10.0,
+      "peakObservedWorkingSetMiB": 2007.11,
+      "peakObservedPrivateCommitMiB": 4663.71
+    },
+    "RC4ScoreMomentReference": {
+      "module": "RC4ScoreMomentReference",
+      "sourceSha256": "7060cf2535fa4afa3d5105778309d7b979c8ee2a59828fbff192b17763c701ab",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 11.21,
+      "peakObservedWorkingSetMiB": 2020.33,
+      "peakObservedPrivateCommitMiB": 4675.82
+    }
+  },
+  "failed2048Core": {
+    "module": "RC4ScoreMoment",
+    "sourceSha256": "446fa109b24db879f447de84c63f551c25cc88c71ba89344e03b62fe8b0c79a0",
+    "memoryCapMiB": 2048,
+    "returncode": 3221226505,
+    "wallSeconds": 12.27,
+    "peakObservedWorkingSetMiB": 2048.42,
+    "peakObservedPrivateCommitMiB": 4691.02
+  },
+  "dependencies": {
+    "Cryptopals.RC4ScoreMoment.root_upper_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.root_upper_square_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.sqrt_le_root_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.signed_ceiling_division_dominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.rounded_weight_dominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.mean_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.centered_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.centered_exponential_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.finite_exponential_markov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.lower_mean_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.second_moment_exponential": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.lower_second_moment_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.false_guard_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.upper_weights_bound_score_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.row_false_guard_100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMoment.calibration_union_budget_130": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.sample_event_pushforward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.all_mean_false_qualification_130": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.all_score_moment_false_qualification_130": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.exact_key_weight_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.integer_key_sum_implies_moment_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.integer_weight_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.histogram_integer_linear_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.histogram_integer_square_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentJoint.integer_histogram_guard_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentAttack.direct_moment_attack_budget_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentAttack.near_event_mass_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentAttack.direct_integer_wrong_or_no_certificate_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentAttack.actual_uniform_key_attack_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentAttack.accepted_actual_joint_wrong_or_no_certificate_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.counts_interval": [
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.bounded_rounded_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.weights_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.normalized_weights_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.reference_law_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.normalized_weights_dominate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.all_integer_guards_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.keyspace_sums_imply_actual_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.actual_integer_guard_accepted_failure_128": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.RC4ScoreMomentReference.exact_keyspace_bounds_imply_recovery_129": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "normalIntegration": {
+    "passed": true,
+    "recordedAtUtc": "2026-10-16T08:52:32.569220+00:00",
+    "target": "AuditSet7RC4ScoreMomentReference",
+    "lakeBuildJobs": 3898,
+    "axiomAuditTheorems": 41,
+    "focusedReport": "docs/benchmarks/rc4-score-moment-proofs.json",
+    "focusedReportSha256": "a52a0be915207572be97d74c5ed9939dcb9e9a6e12d2585455a2b1995f01599a",
+    "directImportSourceSha256": {
+      "lean/RC4ScoreMoment.lean": "9b655ee982e79e41b529ba2734fc69a8913ffe486f9b944fc18a4182d2280229",
+      "lean/RC4ScoreMomentJoint.lean": "fe13cfd5f8461f38734c5038564d4e70b29197d6f153e7086047626463ca91bf",
+      "lean/RC4ScoreMomentAttack.lean": "ecd86e94edcf8a3506ec02e714647ecf77d29e02f1c0214fbd89842168b0d15e",
+      "lean/RC4ScoreMomentReference.lean": "7060cf2535fa4afa3d5105778309d7b979c8ee2a59828fbff192b17763c701ab"
+    }
+  },
+  "unconditionalFailureBoundCertified": false
+}

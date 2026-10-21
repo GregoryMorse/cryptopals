@@ -1,0 +1,11 @@
+import P256HistoricalCall870
+
+#print axioms Cryptopals.P256HistoricalCall870.left_canonical
+#print axioms Cryptopals.P256HistoricalCall870.right_canonical
+#print axioms Cryptopals.P256HistoricalCall870.call870_triggers
+#print axioms Cryptopals.P256HistoricalCall870.call870_upper_half
+#print axioms Cryptopals.P256HistoricalCall870.call870_vulnerable_y
+#print axioms Cryptopals.P256HistoricalCall870.call870_patched_y
+#print axioms Cryptopals.P256HistoricalCall870.call870_vulnerable_inline
+#print axioms Cryptopals.P256HistoricalCall870.call870_patched_inline
+#print axioms Cryptopals.P256HistoricalCall870.call870_changes_field_residue

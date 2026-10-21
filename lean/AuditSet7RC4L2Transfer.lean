@@ -1,0 +1,15 @@
+import RC4L2Transfer
+
+#print axioms Cryptopals.RC4L2Transfer.mean_transfer_square
+#print axioms Cryptopals.RC4L2Transfer.reference_law_min
+#print axioms Cryptopals.RC4L2Transfer.sum_square_le_reference_second
+#print axioms Cryptopals.RC4L2Transfer.sum_fourth_le_reference_second
+#print axioms Cryptopals.RC4L2Transfer.reference_first_slack
+#print axioms Cryptopals.RC4L2Transfer.reference_second_slack
+#print axioms Cryptopals.RC4L2Transfer.reference_second_uniform_cap
+#print axioms Cryptopals.RC4L2Transfer.close_law_implies_interior
+#print axioms Cryptopals.RC4L2Transfer.actual_close_law_implies_interior
+#print axioms Cryptopals.RC4L2Transfer.reference_law_as_count
+#print axioms Cryptopals.RC4L2Transfer.actual_minus_reference
+#print axioms Cryptopals.RC4L2Transfer.keyspace_distance_implies_close_law
+#print axioms Cryptopals.RC4L2Transfer.keyspace_distance_implies_total_128

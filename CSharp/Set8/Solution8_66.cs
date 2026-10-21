@@ -1,0 +1,197 @@
+using System.Buffers.Binary;
+using System.Numerics;
+using System.Security.Cryptography;
+using Cryptopals.Set5;
+
+namespace Cryptopals.Set8;
+
+internal sealed class FaultOracle
+{
+    private readonly BigInteger _secret;
+    private readonly bool _manual;
+    public int Queries { get; private set; }
+    public int Bits { get; }
+
+    public FaultOracle(BigInteger secret, int bits, bool manual = false)
+    {
+        if (bits < 2 || secret.GetBitLength() != bits ||
+            secret >> (bits - 1) != BigInteger.One || secret >= Curves.BaseOrder)
+            throw new ArgumentException("Secret must be a canonical fixed length base scalar.");
+        _secret = secret;
+        Bits = bits;
+        _manual = manual;
+    }
+    public bool Multiply(EcPoint point)
+    {
+        if (!Curves.Weierstrass.Contains(point)) throw new ArgumentException("Point is off curve.");
+        Queries++;
+        EcPoint? accumulator = point;
+        for (int index = Bits - 2; index >= 0; index--)
+        {
+            if (Solution8_66.Fault(accumulator, accumulator, _manual)) return false;
+            accumulator = Curves.Weierstrass.Add(accumulator, accumulator);
+            if (((_secret >> index) & 1) == 0) continue;
+            if (Solution8_66.Fault(accumulator, point, _manual)) return false;
+            accumulator = Curves.Weierstrass.Add(accumulator, point);
+        }
+        return true;
+    }
+}
+
+internal sealed record FaultAttackResult(BigInteger Recovered, int OracleQueries,
+    int CandidatePoints, EcPoint Public, bool UsedOfflineFallback = false);
+
+internal static class Solution8_66
+{
+    private const int SecretBits = 32, FaultDenominator = 64, MaxCandidateX = 1 << 21;
+    internal static readonly BigInteger Secret = 0xD3A5B79D;
+    public static (BigInteger Left, BigInteger Right)[] Trace(BigInteger scalar, int bits)
+    {
+        if (scalar.GetBitLength() != bits || scalar >> (bits - 1) != 1) throw new ArgumentException();
+        BigInteger coefficient = 1;
+        List<(BigInteger, BigInteger)> trace = [];
+        for (int index = bits - 2; index >= 0; index--)
+        {
+            trace.Add((coefficient, coefficient)); coefficient *= 2;
+            if (((scalar >> index) & 1) != 0) { trace.Add((coefficient, 1)); coefficient++; }
+        }
+        return [.. trace];
+    }
+    internal static bool Fault(EcPoint? left, EcPoint? right, bool manual = false)
+    {
+        byte[] encoded = [.. Protocol.Encode(left), 0, .. Protocol.Encode(right)];
+        byte[] hash = manual ? Sha256Manual.Digest(encoded) : SHA256.HashData(encoded);
+        ulong sample = BinaryPrimitives.ReadUInt64BigEndian(hash);
+        return sample % FaultDenominator == 0;
+    }
+    private static EcPoint? Advance(EcPoint point, IReadOnlyList<int> prefix, bool manual)
+    {
+        EcPoint? accumulator = point;
+        for (int position = 1; position < prefix.Count; position++)
+        {
+            if (Fault(accumulator, accumulator, manual)) throw new InvalidOperationException();
+            accumulator = Curves.Weierstrass.Add(accumulator, accumulator);
+            if (prefix[position] == 0) continue;
+            if (Fault(accumulator, point, manual)) throw new InvalidOperationException();
+            accumulator = Curves.Weierstrass.Add(accumulator, point);
+        }
+        return accumulator;
+    }
+    private static int? Discriminating(EcPoint point, IReadOnlyList<int> prefix, bool manual)
+    {
+        EcPoint? accumulator;
+        try { accumulator = Advance(point, prefix, manual); }
+        catch (InvalidOperationException) { return null; }
+        if (Fault(accumulator, accumulator, manual)) return null;
+        EcPoint? doubled = Curves.Weierstrass.Add(accumulator, accumulator);
+        if (Fault(doubled, point, manual)) return null;
+        EcPoint? one = Curves.Weierstrass.Add(doubled, point);
+        bool zeroFault = Fault(doubled, doubled, manual), oneFault = Fault(one, one, manual);
+        return zeroFault == oneFault ? null : zeroFault ? 0 : 1;
+    }
+    public static FaultAttackResult Recover(FaultOracle oracle, EcPoint publicPoint,
+        int maxCandidateX = MaxCandidateX, bool manual = false,
+        bool offlineFallback = true, int maxOfflineUnknownBits = 32)
+    {
+        if (maxCandidateX < 2)
+            throw new ArgumentOutOfRangeException(nameof(maxCandidateX), "Candidate limit must include x = 2.");
+        if (!Curves.Weierstrass.Contains(publicPoint))
+            throw new ArgumentException("Public point must be on the curve.");
+        if (maxOfflineUnknownBits < 0)
+            throw new ArgumentOutOfRangeException(nameof(maxOfflineUnknownBits));
+        List<int> prefix = [1]; int candidates = 0;
+        for (BigInteger x = 2; prefix.Count < oracle.Bits - 1 && x <= maxCandidateX; x++)
+        {
+            EcPoint? point = Curves.Weierstrass.PointFromX(x % Curves.Field);
+            if (point is null) continue;
+            candidates++;
+            int? targeted = Discriminating(point.Value, prefix, manual);
+            if (targeted is null || !oracle.Multiply(point.Value)) continue;
+            prefix.Add(1 - targeted.Value);
+        }
+        if (prefix.Count != oracle.Bits - 1)
+        {
+            if (!offlineFallback)
+                throw new InvalidOperationException($"No discriminating point by x = {maxCandidateX}.");
+            BigInteger completed = CompleteSuffix(prefix, oracle.Bits, publicPoint,
+                maxOfflineUnknownBits);
+            return new(completed, oracle.Queries, candidates, publicPoint, true);
+        }
+        BigInteger prefixValue = prefix.Aggregate(BigInteger.Zero, (value, bit) => (value << 1) | bit);
+        BigInteger zero = prefixValue << 1, one = zero | 1;
+        BigInteger recovered = Curves.Weierstrass.Scale(Curves.BasePoint, zero) == publicPoint ? zero :
+            Curves.Weierstrass.Scale(Curves.BasePoint, one) == publicPoint ? one :
+            throw new InvalidOperationException("Public key did not resolve last bit.");
+        return new(recovered, oracle.Queries, candidates, publicPoint);
+    }
+
+    private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,
+        EcPoint publicPoint, int maxUnknownBits)
+    {
+        int remaining = bits - prefix.Count;
+        if (remaining > maxUnknownBits)
+            throw new InvalidOperationException("Offline suffix exceeds the configured BSGS width.");
+        BigInteger prefixValue = BigInteger.Zero;
+        foreach (int bit in prefix) prefixValue = (prefixValue << 1) | bit;
+        BigInteger fixedPart = prefixValue << remaining;
+        if (fixedPart >= Curves.BaseOrder)
+            throw new InvalidOperationException("Known prefix exceeds the canonical scalar range.");
+        BigInteger upper = BigInteger.Min((BigInteger.One << remaining) - 1,
+            Curves.BaseOrder - 1 - fixedPart);
+        EcPoint? target = Curves.Weierstrass.Add(publicPoint,
+            Curves.Weierstrass.Negate(Curves.Weierstrass.Scale(Curves.BasePoint, fixedPart)));
+        BigInteger recovered = fixedPart + EcBoundedLog.Find(Curves.BasePoint, target, upper);
+        if (Curves.Weierstrass.Scale(Curves.BasePoint, recovered) != publicPoint)
+            throw new InvalidOperationException("Offline completion failed its public-point check.");
+        return recovered;
+    }
+    public static FaultAttackResult Solve(bool manual = false)
+    {
+        EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, Secret)!.Value;
+        return Recover(new FaultOracle(Secret, SecretBits, manual), publicPoint, manual: manual);
+    }
+    private static bool BoundedSearchExhausts(EcPoint publicPoint)
+    {
+        try
+        {
+            Recover(new FaultOracle(Secret, SecretBits), publicPoint, 2,
+                offlineFallback: false);
+            return false;
+        }
+        catch (InvalidOperationException error) when (error.Message.StartsWith("No discriminating point"))
+        {
+            return true;
+        }
+    }
+    internal static bool OfflineFallbackFixture()
+    {
+        EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, Secret)!.Value;
+        FaultAttackResult completed = Recover(new FaultOracle(Secret, SecretBits),
+            publicPoint, 2);
+        EcPoint? target = Curves.Weierstrass.Scale(Curves.BasePoint, 73);
+        bool rejectsShortInterval = false;
+        try { EcBoundedLog.Find(Curves.BasePoint, target, 20); }
+        catch (InvalidOperationException) { rejectsShortInterval = true; }
+        return completed.Recovered == Secret && completed.UsedOfflineFallback &&
+            completed.OracleQueries == 0 &&
+            EcBoundedLog.Find(Curves.BasePoint, null, 127) == 0 &&
+            EcBoundedLog.Find(Curves.BasePoint, target, 127) == 73 &&
+            CompleteSuffix([1], 32,
+                Curves.Weierstrass.Scale(Curves.BasePoint, BigInteger.One << 31)!.Value,
+                32) == (BigInteger.One << 31) &&
+            CompleteSuffix([1], 32,
+                Curves.Weierstrass.Scale(Curves.BasePoint,
+                    (BigInteger.One << 32) - 1)!.Value,
+                32) == (BigInteger.One << 32) - 1 &&
+            rejectsShortInterval;
+    }
+    public static bool Challenge66()
+    {
+        FaultAttackResult result = Solve();
+        return result.Recovered == Secret && BoundedSearchExhausts(result.Public) &&
+            Trace(58, 6).SequenceEqual(new (BigInteger, BigInteger)[]
+        { (1,1),(2,1),(3,3),(6,1),(7,7),(14,14),(28,1),(29,29) }) &&
+            Trace(62, 6).SequenceEqual(new (BigInteger, BigInteger)[]
+        { (1,1),(2,1),(3,3),(6,1),(7,7),(14,1),(15,15),(30,1),(31,31) });
+    }
+}

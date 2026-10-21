@@ -1,0 +1,31 @@
+import MD4SecondRound55
+
+#print axioms Cryptopals.MD4SecondRound55.round_step_same_word
+#print axioms Cryptopals.MD4SecondRound55.second_prefix_eq_of_same_first_and_words
+#print axioms Cryptopals.MD4SecondRound55.force_a5_preserves_first_round
+#print axioms Cryptopals.MD4SecondRound55.force_a5_uses_target_word
+#print axioms Cryptopals.MD4SecondRound55.force_a5_exact
+#print axioms Cryptopals.MD4SecondRound55.force_d5_preserves_first_round
+#print axioms Cryptopals.MD4SecondRound55.force_d5_keeps_m0
+#print axioms Cryptopals.MD4SecondRound55.force_d5_preserves_a5
+#print axioms Cryptopals.MD4SecondRound55.force_d5_uses_target_word
+#print axioms Cryptopals.MD4SecondRound55.force_d5_exact
+#print axioms Cryptopals.MD4SecondRound55.force_c5_preserves_first_round
+#print axioms Cryptopals.MD4SecondRound55.force_c5_keeps_m0
+#print axioms Cryptopals.MD4SecondRound55.force_c5_keeps_m4
+#print axioms Cryptopals.MD4SecondRound55.force_c5_preserves_a5
+#print axioms Cryptopals.MD4SecondRound55.force_c5_preserves_d5
+#print axioms Cryptopals.MD4SecondRound55.force_c5_uses_target_word
+#print axioms Cryptopals.MD4SecondRound55.force_c5_exact
+#print axioms Cryptopals.MD4SecondRound55.force_first_three_second_round_outputs
+#print axioms Cryptopals.MD4SecondRound55.force_first_three_preserves_first_round
+#print axioms Cryptopals.MD4SecondRound55.change_m11_preserves_first_round
+#print axioms Cryptopals.MD4SecondRound55.change_m11_keeps_m0
+#print axioms Cryptopals.MD4SecondRound55.change_m11_keeps_m4
+#print axioms Cryptopals.MD4SecondRound55.change_m11_keeps_m8
+#print axioms Cryptopals.MD4SecondRound55.change_m11_preserves_a5
+#print axioms Cryptopals.MD4SecondRound55.change_m11_preserves_d5
+#print axioms Cryptopals.MD4SecondRound55.change_m11_preserves_c5
+#print axioms Cryptopals.MD4SecondRound55.change_m11_b5_exact_word
+#print axioms Cryptopals.MD4SecondRound55.change_m11_b5_unchanged_if_m12_unchanged
+#print axioms Cryptopals.MD4SecondRound55.change_m11_b5_same_iff_m12_same

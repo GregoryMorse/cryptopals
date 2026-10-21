@@ -1,0 +1,15 @@
+import RC4KeyScheduleSupport
+
+/-! Axiom audit for the key-schedule support obstruction. -/
+
+#print axioms Cryptopals.RC4KeyScheduleSupport.every_key_reachable
+#print axioms Cryptopals.RC4KeyScheduleSupport.all_keys_reachable_count
+#print axioms Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_probability_one
+#print axioms Cryptopals.RC4KeyScheduleSupport.reachable_card_le_keyspace
+#print axioms Cryptopals.RC4KeyScheduleSupport.permutation_space_card
+#print axioms Cryptopals.RC4KeyScheduleSupport.reachable_support_tiny
+#print axioms Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap
+#print axioms Cryptopals.RC4KeyScheduleSupport.every_key_reachable_after
+#print axioms Cryptopals.RC4KeyScheduleSupport.uniform_key_reachable_after_probability_one
+#print axioms Cryptopals.RC4KeyScheduleSupport.reachable_after_support_tiny
+#print axioms Cryptopals.RC4KeyScheduleSupport.uniform_permutation_event_gap_after

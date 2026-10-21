@@ -1,0 +1,7 @@
+import SEAThreeGenericAutomorphism
+
+#print axioms Cryptopals.SEAThreeGenericAutomorphism.short_fixed_parameters
+#print axioms Cryptopals.SEAThreeGenericAutomorphism.short_generic_coefficients
+#print axioms Cryptopals.SEAThreeGenericAutomorphism.short_fixed_point_eq_or_neg
+#print axioms Cryptopals.SEAThreeGenericAutomorphism.short_fixed_cyclic_line
+#print axioms Cryptopals.SEAThreeGenericAutomorphism.short_generic_cyclic_line

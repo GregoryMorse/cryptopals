@@ -1,0 +1,15 @@
+import SEAEtaAnalyticConjugates
+
+/-! Axiom audit for the analytic translated-q identities. -/
+
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.local_q_power
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.root_primitive
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.q_translated
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.q_scaled_translated
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.q_translated_power
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.translated_upper
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.analytic_ordinary_conjugate
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.analytic_ordinary_conjugate_tsum
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.analytic_exceptional_conjugate
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.analytic_ordinary_power
+#print axioms Cryptopals.SEAEtaAnalyticConjugates.analytic_exceptional_power

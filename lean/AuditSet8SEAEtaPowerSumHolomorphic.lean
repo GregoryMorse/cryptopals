@@ -1,0 +1,10 @@
+import SEAEtaPowerSumHolomorphic
+
+/-! Axiom audit of regularity of all eta Newton conjugates. -/
+
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.ordinary_term_differentiableAt
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.ordinary_sum_differentiableAt
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.exceptional_quotient_nonzero
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.exceptional_differentiableOn
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.complete_power_sum_differentiableOn
+#print axioms Cryptopals.SEAEtaPowerSumHolomorphic.complete_power_sum_holomorphic

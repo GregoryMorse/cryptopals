@@ -1,0 +1,678 @@
+{
+  "recordedAtUtc": "2026-10-16T18:02:36.321233+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "passed": true,
+  "theorems": 115,
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.RC4L2Z16Chunk00.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk01.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk02.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk03.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk04.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk05.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk06.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk07.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk08.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk09.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0A.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0B.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0C.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0D.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0E.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk0F.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk10.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk11.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk12.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk13.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk14.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk15.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk16.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk17.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk18.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk19.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1A.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1B.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1C.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1D.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1E.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16Chunk1F.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z16.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk00.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk01.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk02.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk03.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk04.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk05.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk06.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk07.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk08.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk09.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0A.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0B.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0C.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0D.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0E.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk0F.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk10.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk11.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk12.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk13.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk14.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk15.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk16.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk17.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk18.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk19.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1A.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1B.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1C.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1D.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1E.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32Chunk1F.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Z32.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.excess_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.ceiling_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_weight_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_weight_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.square_of_rounded_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_weight_square_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.sum_excess_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.sum_excess_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_sum_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_sum_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.shape_factor_le_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.abs_excess_le_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.weighted_excess_square_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.abs_excess_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Math.rounded_weighted_square_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Bridge.nat_absolute_difference_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Bridge.xor_l2_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Bridge.reference_mean_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2VarianceBridge.reference_second_le_l2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z16_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z32_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z16_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z32_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z16_first_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z32_first_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z16_second_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Numeric.z32_second_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z16_reference_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z32_reference_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z16_reference_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z32_reference_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.empirical_reference_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z16_reference_first_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z32_reference_first_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z16_reference_second_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Concrete.z32_reference_second_l2_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.mean_transfer_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.reference_law_min": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.sum_square_le_reference_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.sum_fourth_le_reference_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.reference_first_slack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.reference_second_slack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.reference_second_uniform_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.close_law_implies_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.actual_close_law_implies_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.reference_law_as_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.actual_minus_reference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.keyspace_distance_implies_close_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4L2Transfer.keyspace_distance_implies_total_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "auditSourceSha256": {
+    "lean/AuditSet7RC4L2Z16.lean": "e837cbec90e259ee124dbe259709701dd62cca2d1bf6de06aa97d784bf45adc6",
+    "lean/AuditSet7RC4L2Z32.lean": "cb54442b10b397656579a600c09b183e79aeeed7cea1af4e6a14fae2862218d9",
+    "lean/AuditSet7RC4L2Math.lean": "482ef21889fa968fba7e5bb76411b9d5daac807f0979e828ec412b54e64a5bec",
+    "lean/AuditSet7RC4L2Numeric.lean": "a0e25259e97d3c1982bd0ade6e6fcee2e3632ed0dbcdd9073c8dc57533bcc06a",
+    "lean/AuditSet7RC4L2Concrete.lean": "3438c00931a9e765d99b85808696059e29f75adec221169e9196fc9d15258082",
+    "lean/AuditSet7RC4L2Transfer.lean": "d44be2566d0cd95c6a3dd87c431ebcd6c746e6cdf0d2650e247945882ffa945a"
+  },
+  "proofSourceSha256": {
+    "lean/RC4L2Core.lean": "0bfe2e086f17ad8457bef2900537f623d1841956a04a43bc5ca6a54dd1518e85",
+    "lean/RC4L2Z16Chunk00.lean": "b0c4dda928230978df5e150df0e40881f2f879822059e422374e7ebf4e677988",
+    "lean/RC4L2Z16Chunk01.lean": "662917cbb1c4c19e9b44d7d9ccb132c998385c120a2636c48559a2266e8479d3",
+    "lean/RC4L2Z16Chunk02.lean": "99b1b96798139503a6cef63e5d9b5556e4bb00ce25684e5fc73c500065a838a9",
+    "lean/RC4L2Z16Chunk03.lean": "adef6f366e7800e85691b7a90c7f26c02b8b376f565f12561721256e03523592",
+    "lean/RC4L2Z16Chunk04.lean": "8b37ace8f00eea3662f4fc76fe4c06f22945f340ed4b1dcf143d4fd187fb4e20",
+    "lean/RC4L2Z16Chunk05.lean": "3e8c9df93a49482adb79c5f376f57b4e0a2aa1a14a187aeceed7a4167cdabb50",
+    "lean/RC4L2Z16Chunk06.lean": "97a9028c18fde6728dbfd3d745d01b98c685f17eab06b8703773915edf5162f8",
+    "lean/RC4L2Z16Chunk07.lean": "39ca6a22a35ccb576fae237cd4a66dcbc992079bf34a17e093dd85864569275f",
+    "lean/RC4L2Z16Chunk08.lean": "aae7710730bfdd78c3902a9e0a00300acf83eb450abf459571f550af963dd888",
+    "lean/RC4L2Z16Chunk09.lean": "8561f281509022360c280bdb2e14369013e728cdbe0f54c7e0d365bc70ee3ca5",
+    "lean/RC4L2Z16Chunk0A.lean": "3d36a43448dec2ee828930ecb7d6aeffb93a8b735df0403489aee2b09e728491",
+    "lean/RC4L2Z16Chunk0B.lean": "bd344958aa85c49aa774fe1395e11caa1c90d7880ce5ba9a155b6adeeea80afa",
+    "lean/RC4L2Z16Chunk0C.lean": "2f506c1e546fcafb23a5019062b9132835aa22d31ceada759971a83c35f5957f",
+    "lean/RC4L2Z16Chunk0D.lean": "86e800feee18c5fb3ec2a6d643df35dbc6e9d2359c6d01d60108dcdb95e7ee3f",
+    "lean/RC4L2Z16Chunk0E.lean": "adf5f5c882ebdd307f9541f4277cd3dfe30c42b954cad96f11ec7bc6e7963c49",
+    "lean/RC4L2Z16Chunk0F.lean": "501876167038f946983267ecaeeeb932554af600e3a978009fd55978ab6568f9",
+    "lean/RC4L2Z16Chunk10.lean": "61b2d70fc45b9e675d1288e225da2e025a685503d50e7f00feab5892a1325094",
+    "lean/RC4L2Z16Chunk11.lean": "764af457513fa8719222b932d11b59741199537ef882088a41e472d28cbf20e6",
+    "lean/RC4L2Z16Chunk12.lean": "52672a95c656d259705b06b9a93e435e36aa82b36c5c50820077d1961ff9774f",
+    "lean/RC4L2Z16Chunk13.lean": "906ecf051bcc23d8491e2fbd1e733076b73260dc59336a94c26cf28f21329ac6",
+    "lean/RC4L2Z16Chunk14.lean": "e826e397555482aadec8e9b62265daf19eef0d8fe53eafc1b6aa63db0108a748",
+    "lean/RC4L2Z16Chunk15.lean": "4b67e3c766f049787fb420957c17a4a4fe9b36f89d39be13d8374eb39561810a",
+    "lean/RC4L2Z16Chunk16.lean": "f503a87860b5563d4b7ddc9454f2d92ca364161ff443069232707cdae354945f",
+    "lean/RC4L2Z16Chunk17.lean": "20e0bf58edf88184e74a76d84c461de491fd3c565ff143713313e29203fbe866",
+    "lean/RC4L2Z16Chunk18.lean": "17813be16c0a2c5cf12df4fc08f357c5b2ba490fb4b6b61d23b1b62d86994a97",
+    "lean/RC4L2Z16Chunk19.lean": "c61512da915686df55aef7e5db1bbf5c0d87f5959c393896bdd68a3d6ba3edc3",
+    "lean/RC4L2Z16Chunk1A.lean": "bc0a91117016b6155fbdbc09031700c37c795584c66ee642df4cb75674b49607",
+    "lean/RC4L2Z16Chunk1B.lean": "15baad9afd491cb504738a56f1eb11d17f553ff2d44757f1cd7adf049344ae65",
+    "lean/RC4L2Z16Chunk1C.lean": "b30d34ed68222529499967d08c0b8b088860c880e9760d4c193132f60a35e45d",
+    "lean/RC4L2Z16Chunk1D.lean": "9dd5f6fe7460faa3f101ae845738a223bd5b4cb4539dcb6c1f6899ceaad62970",
+    "lean/RC4L2Z16Chunk1E.lean": "45ea5190ddb302d7fa208315fd20a321e3798bb6d27cba000f66d0ab7d05812b",
+    "lean/RC4L2Z16Chunk1F.lean": "47ccaadae8e5c1aa5cb9e4d79a3f3868d90dc6771b034784a1cf31f2cd3fddf5",
+    "lean/RC4L2Z16.lean": "d1b9eccb01bfba7f8118391024098e7736f7dd35eccbe1abf155234950901e99",
+    "lean/RC4L2Z32Chunk00.lean": "4d8b0bebf904bf922d8f1336fc49594bd982e0e6c5c17b1aa22ec20defb38842",
+    "lean/RC4L2Z32Chunk01.lean": "469d0749c0b62e527b8013f272a8d13efbcc75be0b5ba0ada9752f01d631d45c",
+    "lean/RC4L2Z32Chunk02.lean": "3f99b7fa9fda4ce988b563e9b3fa0463d4e258fc30465b042e113d381da8652e",
+    "lean/RC4L2Z32Chunk03.lean": "98b7f19dc3f5a4726eb6f8e89579aee4790792edbc5a6bc7185c345ab8f9dcc8",
+    "lean/RC4L2Z32Chunk04.lean": "b094f0c6f2a8424d1f83d962ca0403cc20a496827ae0bb8da19994e649b88d03",
+    "lean/RC4L2Z32Chunk05.lean": "660030cdf4d8af0316edee6092818060cc1af306e72a5cf3820e0c6fb620d108",
+    "lean/RC4L2Z32Chunk06.lean": "43b703cb6d1e36807e083238395937ce34fcd713c10396b7276833c98f12b730",
+    "lean/RC4L2Z32Chunk07.lean": "3d90e73f22cb42d4457b4ea9899b8d35ee8d3822a09658a7796d3214fcb361f3",
+    "lean/RC4L2Z32Chunk08.lean": "bc5b7b3cf341a4aacdb9b1f15eeef9d22091a23fb9b4b76a0763e7c884b5be16",
+    "lean/RC4L2Z32Chunk09.lean": "980505bd837acc9b7fbecf5d8122b31f1b80a763b0d28bece53662a40c3d2c79",
+    "lean/RC4L2Z32Chunk0A.lean": "2033ba67c3e95cc93126d0f0aa96cf534aea3c7ec88155f916e6035943b98ba5",
+    "lean/RC4L2Z32Chunk0B.lean": "c410a24381b39186bc6c7163b737710d4877c4713c26344cbd076c4a878d7b75",
+    "lean/RC4L2Z32Chunk0C.lean": "d1f150bd71255c9882f95b43488946ff969f84392bb664ad4329c4b00c3fd48f",
+    "lean/RC4L2Z32Chunk0D.lean": "ffa1d1ce7635adf16d8a5708eca1370b3eb51072adab00954f92a7b1b531fa92",
+    "lean/RC4L2Z32Chunk0E.lean": "2c6bfa2df93d419d1ced896673263301aa89bb9e493353fee1cfde9dc248a0ee",
+    "lean/RC4L2Z32Chunk0F.lean": "9caa4a99898da220e15815b35636fc303b2566ac4aa610287642f35307baf313",
+    "lean/RC4L2Z32Chunk10.lean": "99d6bf7b56dce1ec8ebf903b543971441e779a11447d73bb4fe6b72e0dd041e4",
+    "lean/RC4L2Z32Chunk11.lean": "16b1fd8184ecae347d2f2c4aa3414b0efca0c056a69a83892da45ddc07a0c147",
+    "lean/RC4L2Z32Chunk12.lean": "f666ddd4f7511e32e01b1b07c0c4bd69ac8a32cbd89cbcffd954c2785d1722c3",
+    "lean/RC4L2Z32Chunk13.lean": "4fa0af92c13ecc60dce6029d3f37d6b7534ceb3eb85d0a86414cf037f051980e",
+    "lean/RC4L2Z32Chunk14.lean": "795ee369c3f654bd77b786c7b0286cf00b9927d5087cde9870d9ca88b1e2cac2",
+    "lean/RC4L2Z32Chunk15.lean": "cda72b00e8f51a79911aa25d6cdeed9fa4aa2d1f48864342ea6a91a1833194a2",
+    "lean/RC4L2Z32Chunk16.lean": "e4a8fe5c1bfc73416293ed929e593fa8e9ec3c76da31d3b947ee06bc1c7e53d5",
+    "lean/RC4L2Z32Chunk17.lean": "b34eb32e41e84bb9cb1b2cb3a7d22580aaf4eacf1f81add5a477796e1d2f6ee0",
+    "lean/RC4L2Z32Chunk18.lean": "c06c880e8fc6abfdb7efd600147a822ac98695eb73b67542e05a40c4d99a9931",
+    "lean/RC4L2Z32Chunk19.lean": "ceb1cbb64918bd5d8ad2910ba363ea84321add48f7fafea31a1b6a215bd38ba0",
+    "lean/RC4L2Z32Chunk1A.lean": "618a5950a30c5dc07f6e62fccfff0a34b4fc42c0549d5404c0f62e640196c938",
+    "lean/RC4L2Z32Chunk1B.lean": "5dc3ecc6f5a092b7d96cc9a9f668a8d74558f4822dd2228b9878c1a03f8298cd",
+    "lean/RC4L2Z32Chunk1C.lean": "840eb1cbbd4a12f64d5c5250df258efab3315303722d8a0dc7a38532ee6e09c4",
+    "lean/RC4L2Z32Chunk1D.lean": "0db903c356e2a7810f34c4affe33bdafcd001d6f7fb86d50b8ecb07763e18cc6",
+    "lean/RC4L2Z32Chunk1E.lean": "a5d5dde099d4b7eefb5d1bd37ab5bcbbe0ad1cf4e0c2d2fbe6f2443555be3daa",
+    "lean/RC4L2Z32Chunk1F.lean": "9123b8ef39e486c5348f17d0dc6731cb5c41ee66f06befee026529e3540d4fb3",
+    "lean/RC4L2Z32.lean": "7f9f9c9a623d8597a6cad676a50b11170eb3cd491b0050c2b2171b915370f93c",
+    "lean/RC4L2Math.lean": "a715ca0426e42cf963a3628a4a93a6e60f8b950e2e5bf603f524302432e7520d",
+    "lean/RC4L2Bridge.lean": "b707792e0329f4eb6bfed9ac812ac5f467850e4262d58dc0b8edfd7302b0a6b3",
+    "lean/RC4L2Variance.lean": "1a9f0d1bec010a9029cbd677fd393f6300c5735155af28e53069b0d04662378e",
+    "lean/RC4L2VarianceBridge.lean": "331a7e12eb44c7a8e503ab417676f992d6c32fa9a05881a8466f512125255eba",
+    "lean/RC4L2Numeric.lean": "eee761171637319c2c557ded93127d67d9dc2d5576605a1bde30aaa04c44c0ea",
+    "lean/RC4L2Concrete.lean": "deee5f75a1b22485858bbb23049721ee91d31a895bfd9344acdf28d3794f85ba",
+    "lean/RC4L2Transfer.lean": "99d713633dc5a611cadd2b19e3e07824092650c7eacff4132b050eedd715b247"
+  },
+  "referenceSourceSha256": "387e59d4926f8cc71110281121ab8f012ce8d3704a5948e36b58fe27559d5cfa",
+  "referenceDataSha256": "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9",
+  "referenceDataParityVerified": true,
+  "scope": "Empirical reference-table L2 distances, 510 rounded-score interior margins, and conditional squared-distance transfer; not the actual RC4 population distance.",
+  "actualPopulationInteriorProved": false,
+  "unconditionalFailureBoundCertified": false
+}

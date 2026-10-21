@@ -1,0 +1,4 @@
+import SEAThreeEtaGenericLine
+
+#print axioms Cryptopals.SEAThreeEtaGenericLine.eta_root_tate_parameter_nonzero
+#print axioms Cryptopals.SEAThreeEtaGenericLine.eta_root_unique_source_line

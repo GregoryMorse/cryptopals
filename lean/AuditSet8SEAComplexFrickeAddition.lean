@@ -1,0 +1,14 @@
+import SEAComplexFrickeAddition
+
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_x_eq_iff
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_vertical_iff
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_slope_secant
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_slope_tangent
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_slope_of_nonvertical
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_addX_scale
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_addY_scale
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_addX_nonvertical
+#print axioms Cryptopals.SEAComplexFrickeAddition.fricke_addY_nonvertical
+#print axioms Cryptopals.SEAComplexFrickeAddition.frickeForward_add
+#print axioms Cryptopals.SEAComplexFrickeAddition.frickePointAddEquiv
+#print axioms Cryptopals.SEAComplexFrickeAddition.indexedPointAddEquiv

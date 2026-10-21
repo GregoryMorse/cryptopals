@@ -1,0 +1,4 @@
+import Fault66CanonicalRoot
+
+#print axioms Cryptopals.FaultOracle.canonical_square_root_sound
+#print axioms Cryptopals.FaultOracle.canonical_square_root_of_solution

@@ -1,0 +1,8 @@
+import SEAElkiesOdeManualSeries
+
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manualSeries
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manual_series_constant
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manual_series_future_zero
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manual_series_host_step
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manual_series_ode_prefix
+#print axioms Cryptopals.SEAElkiesOdeManualSeries.manual_zmod_matches_actual

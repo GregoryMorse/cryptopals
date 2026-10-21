@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manim · YouTube package</title><link rel="stylesheet" href="publish.css"></head>
+<body>
+<header><a href="." id="publish-brand">MANIM / STUDIO</a><span>YOUTUBE PACKAGE · LOCAL PREPARATION</span></header>
+<main>
+<section class="editor">
+<div class="heading"><div><p class="eyebrow">YOUR THUMBNAIL</p><h1>Put yourself in the picture.</h1></div><span class="badge">4K · 16:9</span></div>
+<div id="thumbnail-stage" class="thumbnail-stage">
+  <img id="thumbnail-base" alt="Video thumbnail artwork">
+  <div id="camera-layer" class="camera-layer" tabindex="0" aria-label="Camera layer. Drag to move. Corner handles resize. Arrow keys move; plus and minus resize." hidden>
+    <canvas id="pose-overlay"></canvas><img id="pose-photo" alt="Your captured pose" hidden>
+    <button class="handle nw" data-corner="nw" aria-label="Resize top left"></button><button class="handle ne" data-corner="ne" aria-label="Resize top right"></button>
+    <button class="handle sw" data-corner="sw" aria-label="Resize bottom left"></button><button class="handle se" data-corner="se" aria-label="Resize bottom right"></button>
+  </div>
+  <span id="countdown" aria-live="assertive" hidden></span>
+  <p id="waiting">Preparing the thumbnail artwork…</p>
+</div>
+<video id="pose-camera" muted playsinline hidden></video>
+<div class="pose-controls">
+  <button id="open-camera">Start camera</button><button id="instant" class="primary" disabled>Capture now</button>
+  <button id="timer" class="primary" disabled>Pose in 3 seconds</button><button id="close-camera" disabled>Stop camera</button>
+  <button id="left">Bottom left</button><button id="right">Bottom right</button>
+  <label><input id="mirror" type="checkbox" checked> Mirror</label>
+</div>
+<p id="pose-status" role="status" aria-live="polite">Use both hands. Drag the camera body to move it; drag any corner to resize.</p>
+<p class="muted">Instant and countdown capture use the camera’s native resolution. Green or blue replacement is removed before saving.
+The lower corner presets leave the title and byte cards readable. Changes save automatically.</p>
+<a id="download-thumbnail" class="download disabled" aria-disabled="true">Download thumbnail PNG</a>
+<details id="film-preview" hidden><summary>Review the finished film</summary><video id="finished-video" controls preload="none" playsinline></video></details>
+<details id="listening-review" class="listening-review" hidden>
+<summary id="review-summary">Listening review</summary>
+<p id="review-note" class="muted"></p><audio id="review-audio" controls preload="none"></audio>
+<label class="remember"><input id="show-matching" type="checkbox"> Show matching chapters too</label>
+<div id="review-chapters"></div>
+</details>
+</section>
+<aside>
+<section class="export-card">
+<p class="eyebrow">4K VIDEO EXPORT</p><h2 id="export-title">Preparing your package</h2>
+<progress id="export-progress" value="0" max="100" aria-label="MP4 export progress"></progress>
+<div class="progress-label"><span id="export-percent">0%</span><span>3840 × 2160</span></div>
+<p id="export-status" role="status" aria-live="polite">Connecting to the studio…</p>
+<div class="actions"><button id="cancel">Stop export</button><button id="retry" hidden>Retry export</button></div>
+<div class="downloads"><a id="download-video" class="download disabled" aria-disabled="true">Download 4K MP4</a>
+<a id="download-captions" class="download disabled" aria-disabled="true">Download English SRT</a>
+<a id="offline-page" class="download disabled" aria-disabled="true" target="_blank">Open copy-ready upload sheet</a></div>
+<p class="muted">Audio is normalized to −16 LUFS with a −1.5 dB true peak target.
+Captions follow your teleprompter script with estimated timings; listen and review before publishing.</p>
+</section>
+<section class="transcription-card">
+<p class="eyebrow">HOSTED SPEECH RECOGNITION</p><h2>Check your narration</h2>
+<p class="muted">Whisper Large V3 Turbo · OpenRouter<br>Uploads audio only. No local speech model or GPU.</p>
+<details id="key-settings"><summary id="key-summary">Connect your OpenRouter key</summary>
+<form id="api-key-form">
+<label for="openrouter-key">API key</label><input id="openrouter-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste key locally" maxlength="512" required>
+<label class="remember"><input id="remember-key" type="checkbox"> Remember with Windows account encryption</label>
+<div class="actions"><button id="connect-key" type="submit">Connect key</button><button id="forget-key" type="button" disabled>Forget key</button></div>
+<p id="key-status" class="muted" role="status"></p>
+</form></details>
+<p id="asr-estimate" class="cost-estimate">Fetching current pricing…</p>
+<progress id="asr-progress" value="0" max="100" aria-label="Transcription progress"></progress>
+<div class="progress-label"><span id="asr-percent">0%</span><span id="asr-cost">Reported total: $0.000000</span></div>
+<p id="asr-status" role="status" aria-live="polite">Ready for independent recognition</p>
+<div class="actions"><button id="asr-start" class="primary" disabled>Transcribe &amp; check narration</button><button id="asr-cancel" hidden>Stop</button></div>
+<div id="asr-downloads" class="downloads" hidden><a id="download-transcript" class="download">Download actual transcript</a><a id="download-recognized" class="download">Download recognized English SRT</a><a id="download-review" class="download">Download review JSON</a></div>
+<p class="muted">Recognition runs separately from the video export. Completed chunks are cached for resume. Differences need listening review; they are not a pronunciation score. Recognized subtitles are a separate download.</p>
+<a href="https://openrouter.ai/openai/whisper-large-v3-turbo" target="_blank" rel="noopener noreferrer" class="muted">Current provider pricing</a>
+</section>
+<section class="copy-card"><p class="eyebrow">COPY TO YOUTUBE STUDIO</p>
+<div class="field-heading"><label for="copy-field">Field</label><button id="copy">Copy</button></div>
+<select id="field-choice"><option value="title">Title</option><option value="description">Description and chapters</option><option value="tags">Tags</option><option value="pinned_comment">Pinned comment</option></select>
+<textarea id="copy-field" readonly rows="10"></textarea><span id="copy-status" role="status"></span>
+<details><summary>Upload settings and links</summary><dl id="settings"></dl></details>
+<p class="muted">Upload privately for a final review. Publish the linked source files before making the video public.</p>
+</section>
+</aside>
+</main><script type="module" src="publish.js"></script>
+</body></html>

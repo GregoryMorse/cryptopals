@@ -1,0 +1,12 @@
+import MD4C6HighOrdered55
+
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_preserves_first_round
+
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_preserves_through_c5
+
+#print axioms Cryptopals.MD4C6HighOrdered55.correction_meets_high_target
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_accepts_ready
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_meets_high_target
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_preserves_through_d6
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_preserves_lower_target
+#print axioms Cryptopals.MD4C6HighOrdered55.ready_run_c6_high

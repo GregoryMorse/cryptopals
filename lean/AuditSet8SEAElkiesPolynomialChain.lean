@@ -1,0 +1,3 @@
+import SEAElkiesPolynomialChain
+
+#print axioms Cryptopals.SEAElkiesPolynomialChain.mapped_polynomial_chain

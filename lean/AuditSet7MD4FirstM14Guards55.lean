@@ -1,0 +1,34 @@
+import MD4FirstM14Guards55
+
+#print axioms Cryptopals.MD4FirstM14Guards55.d4_forced_ones_exact
+#print axioms Cryptopals.MD4FirstM14Guards55.d4_target_forces_naito_shield
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_keeps_first_thirteen
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_d4_shield
+
+#print axioms Cryptopals.MD4FirstM14Guards55.d4_target_selector
+
+#print axioms Cryptopals.MD4FirstM14Guards55.c4_target_selector
+
+#print axioms Cryptopals.MD4FirstM14Guards55.b4_target_selector
+
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_source_shields
+
+#print axioms Cryptopals.MD4FirstM14Guards55.selector_core_iff_source_shields
+
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_selector_core
+
+#print axioms Cryptopals.MD4FirstM14Guards55.a5_repair_preserves_selector_core
+
+#print axioms Cryptopals.MD4FirstM14Guards55.a5_edits_preserve_selector_core
+
+#print axioms Cryptopals.MD4FirstM14Guards55.d5_loop_preserves_selector_core
+
+#print axioms Cryptopals.MD4FirstM14Guards55.m14_guards_of_selector_core
+
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_preserves_low_guard
+
+#print axioms Cryptopals.MD4FirstM14Guards55.prepared_m14_preserves_d5_prepared
+
+#print axioms Cryptopals.MD4FirstM14Guards55.first_round_source_guards
+
+#print axioms Cryptopals.MD4FirstM14Guards55.first_round_then_a5_d5_c5_of_a5_match

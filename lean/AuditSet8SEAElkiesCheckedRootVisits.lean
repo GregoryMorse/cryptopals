@@ -1,0 +1,3 @@
+import SEAElkiesCheckedRootVisits
+
+#print axioms Cryptopals.SEAElkiesCheckedRootVisits.accepted_root_visits

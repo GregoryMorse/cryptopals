@@ -1,0 +1,6 @@
+import SEAThreeFiniteFrobenius
+
+#print axioms Cryptopals.SEAThreeFiniteFrobenius.eta_line_q_frobenius
+#print axioms Cryptopals.SEAThreeFiniteFrobenius.eta_root_q_frobenius
+#print axioms Cryptopals.SEAThreeFiniteFrobenius.etaRootFrobenius
+#print axioms Cryptopals.SEAThreeFiniteFrobenius.etaRootFrobenius_apply

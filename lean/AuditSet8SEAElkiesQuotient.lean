@@ -1,0 +1,9 @@
+import SEAElkiesQuotient
+
+#print axioms Cryptopals.SEAElkiesQuotient.eigenline_stable
+#print axioms Cryptopals.SEAElkiesQuotient.cyclic_finite
+#print axioms Cryptopals.SEAElkiesQuotient.cyclic_quotient
+#print axioms Cryptopals.SEAElkiesQuotient.factor_supplies_quotient
+#print axioms Cryptopals.SEAElkiesQuotient.galois_stable_of_frobenius
+#print axioms Cryptopals.SEAElkiesQuotient.frobenius_stable_quotient_descends
+#print axioms Cryptopals.SEAElkiesQuotient.cyclic_eigenkernel_quotient_descends

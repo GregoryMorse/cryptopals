@@ -1,0 +1,3 @@
+import SEAEtaSubstitution
+
+#print axioms Cryptopals.SEAEtaSubstitution.source_substitute_correct

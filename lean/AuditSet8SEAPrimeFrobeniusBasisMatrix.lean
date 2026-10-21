@@ -1,0 +1,6 @@
+import SEAPrimeFrobeniusBasisMatrix
+
+#print axioms Cryptopals.SEAPrimeFrobeniusBasisMatrix.prime_field_card_nonzero
+#print axioms Cryptopals.SEAPrimeFrobeniusBasisMatrix.actualMatrix_represents
+#print axioms Cryptopals.SEAPrimeFrobeniusBasisMatrix.matrix_eq_entries
+#print axioms Cryptopals.SEAPrimeFrobeniusBasisMatrix.actualMatrix_trace_det

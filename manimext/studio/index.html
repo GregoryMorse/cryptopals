@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manim · Narration studio</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header><span id="studio-brand" class="brand">MANIM / STUDIO</span><div id="plan-picker" class="plan-picker" hidden></div><span class="badge">SPACE TO PAUSE / RESUME · LOCAL RECORDING</span></header>
+  <main>
+    <section class="prompter" aria-labelledby="cue-title">
+      <div class="prompter-heading"><span class="eyebrow">TELEPROMPTER</span><h2 id="cue-title">The opening</h2><label class="follow"><input id="follow" type="checkbox" checked> Follow script</label></div>
+      <p id="narration"></p>
+      <div class="prompter-footer">
+      <div class="pace-label"><span id="pace-label">SPOKEN SCRIPT PROGRESS</span><span id="pace-clock">0.0s / 18s | 0%</span></div>
+      <div id="pace" class="pace" role="progressbar" aria-label="Estimated reading progress in this chapter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="pace-fill"></div></div>
+
+      </div>
+    </section>
+    <section class="stage" aria-label="Video and webcam preview">
+      <div class="stage-heading"><span id="episode-label" class="eyebrow">VIDEO</span><h1 id="film-title">Narration studio</h1><a id="reference-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Official reference</a></div>
+      <div class="preview-fit">
+        <div class="video-frame">
+          <video id="video" src="video" preload="auto" playsinline></video>
+          <div id="camera-frame" class="camera-frame bottom-right" hidden><video id="webcam" muted playsinline hidden></video><video id="recorded-webcam" muted playsinline preload="metadata" hidden></video><canvas id="camera-overlay" hidden aria-label="Webcam with transparent background"></canvas></div>
+        </div>
+      </div>
+    </section>
+    <aside aria-label="Recording controls and chapters">
+      <section class="recording-controls" aria-label="Take controls">
+        <div class="controls-heading"><span id="mode" class="mode">ANIMATION PREVIEW</span><span id="clock">00:00 / --:--</span></div>
+      <div class="transport">
+        <select id="narration-mode" aria-label="Narration timing"><option value="browser">Natural pace / browser speech</option><option value="deepgram">Natural pace / Deepgram</option><option value="timed">Timed guide</option></select>
+        <button id="next-sentence" disabled>Next sentence</button><button id="play">Play preview</button><button id="record" title="Starts fresh and removes superseded recordings for this video; finished YouTube packages are kept." class="primary">Record new take</button>
+        <button id="continue" disabled>Continue recording</button>
+        <button id="preview-start" disabled>Preview from start</button><button id="load-button">Load saved take</button>
+        <button id="replace" disabled title="Replace the current chapter and immediately start recording">Rerecord chapter</button>
+        <button id="save" disabled>Save WAV + session</button>
+      <input id="load" type="file" accept=".wav,.json" multiple hidden></div>
+      <div class="speech-health"><span id="speech-state" role="status">Speech tracking ready</span><button id="restart-speech" disabled>Restart speech tracking</button></div>
+       <input id="seek" type="range" min="0" max="1" step=".01" value="0" aria-label="Video timeline">
+      <div class="meter-row"><div class="meter"><div id="level"></div></div><span id="coverage">No take recorded</span></div>
+      <p id="status" role="status" aria-live="polite">Preview freely. Record new take requests microphone and, when enabled, webcam access.</p>
+      <div id="delivery-next"><button id="prepare-delivery" class="primary" disabled>Prepare YouTube package</button>
+        <span id="delivery-hint" class="muted">Save or load a take to export and pose for the thumbnail.</span></div>
+
+      </section>
+      <section class="chapter-panel" aria-labelledby="chapters-title">
+        <div class="chapter-heading"><h2 id="chapters-title" class="eyebrow">CHAPTERS</h2><span class="muted">Click to seek</span></div>
+        <nav id="chapters" aria-label="Film chapters"></nav>
+      </section>
+      <details class="studio-settings"><summary>Camera &amp; studio settings</summary>
+        <div class="settings-content"><label class="muted"><input id="whisper-align" type="checkbox" checked> Refine natural-take timing with Whisper after saving (uploads audio)</label>
+      <div class="camera-options">
+        <label><input id="camera-enabled" type="checkbox" checked> Webcam</label>
+        <select id="camera-corner" aria-label="Webcam corner"><option value="bottom-right">Bottom right</option><option value="bottom-left">Bottom left</option></select>
+        <select id="camera-device" aria-label="Camera source"><option value="">Automatic: NVIDIA Broadcast</option></select>
+        <button id="camera-refresh">Refresh cameras</button><button id="camera-test">Test camera</button>
+        <select id="camera-background" aria-label="Camera background"><option value="green">Transparent / green replacement</option><option value="blue">Transparent / blue replacement</option><option value="opaque">Opaque webcam</option></select>
+        <span id="camera-state">On - starts with recording</span><span id="preview-quality"></span>
+      </div>
+      <details class="camera-help"><summary>Transparent camera setup and edge adjustments</summary>
+        <p>In NVIDIA Broadcast choose <strong>Replace</strong> and load the matching solid
+        <a href="background-green.png" download="Broadcast-green-4K.png">green PNG</a> or
+        <a href="background-blue.png" download="Broadcast-blue-4K.png">blue PNG</a>.
+        Enable Auto Frame and select the highest real camera resolution in Broadcast.
+        Choose the same color here, then Test camera before recording.
+        Remove may arrive as black because transparency does not reliably survive the virtual camera/browser path.</p>
+        <div class="matte-controls">
+          <label>Color tolerance <input id="matte-similarity" type="range" min=".01" max=".5" step=".01" value=".12"><output id="similarity-value"></output></label>
+          <label>Edge softness <input id="matte-blend" type="range" min="0" max=".5" step=".01" value=".08"><output id="blend-value"></output></label>
+          <label>Color spill reduction <input id="matte-spill" type="range" min="0" max="1" step=".05" value=".5"><output id="spill-value"></output></label>
+        </div>
+        <p>Adjustments apply to every keyed segment in this take and are saved with the session.
+        Retakes can use either color. Opaque segments from older takes remain opaque.
+        A green item of clothing also gets keyed; use blue instead. Preview is mirrored; export is natural.</p>
+      </details>
+
+      <audio id="take-audio" preload="auto" hidden></audio><div class="take"><span class="muted">Audio only:</span><audio id="listen" controls hidden></audio><a id="download" hidden>Download this take</a></div>
+
+          <details><summary>Visual direction &amp; pronunciation</summary><p id="direction" class="muted"></p><dl id="pronunciation"></dl></details>
+      <details><summary>How recording works</summary>
+        <p>Natural pace follows your recognized words. Speak at your own speed; the animation plays its next authored reveal and holds while you explain. Next sentence advances manually if speech tracking loses its place. Restart speech tracking reconnects only recognition and keeps the current take recording. Temporary disconnects and silent recognition stalls retry automatically. Recognition lag affects the live guide; final Whisper alignment refines the saved visual timing.</p>
+        <p>Space pauses or resumes microphone and webcam capture. Chapter changes, animation holds, buffering and the template ending never stop natural recording. Stop recording keeps one extra second of audio before saving. Paused time is excluded.</p>
+        <p>Continue records immediately from the take preview's audio playhead, overwriting later material. After stopping, choose a chapter and Rerecord from chapter to preserve preceding chapters and replace everything following. Preview from start plays animation, voice and recorded webcam together.</p>
+        <p>Teal text and the horizontal bar show matched spoken progress. The active line stays in the middle with the next line below. Timed guide retains the original fixed animation clock; Follow script can be turned off for free scrolling.</p>
+        <p>Webcam defaults on, requests the maximum native resolution, and shows the actual mode obtained. It is included in the final export. Turning it off exports audio only.
+        The studio plays a 720p preview; the final animation is rendered at 4K. Capture resolution is independent of preview resolution. Keep the camera WebM files beside the saved WAV and JSON; they are referenced by the session.
+        The lower corners are reserved in the film layout. The preview camera is mirrored; the exported camera is natural.</p>
+        <p>Use headphones. If a cue is too short, adjust its duration in the video plan and render again.
+        Browser recognition uses the browser speech service; Deepgram streams audio when selected. Saved audio and webcam footage stay local. Whisper provides a separate final transcript and timing pass.</p>
+      </details>
+
+        </div>
+      </details>
+    </aside>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

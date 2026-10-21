@@ -1,0 +1,7 @@
+import SEAThreeActualTrace
+
+#print axioms Cryptopals.SEAThreeTraceBridge.qCoordinateFrobenius_eq_conjugated
+#print axioms Cryptopals.SEAThreeTraceBridge.qCoordinateFrobenius_characteristic
+#print axioms Cryptopals.SEAThreeActualTrace.checked_orbit_matrix_trace_eq_cardinality
+#print axioms Cryptopals.SEAThreeActualTrace.checked_orbit_matrix_determinant_eq_cardinality
+#print axioms Cryptopals.SEAThreeActualTrace.checked_orbit_retains_cardinality_trace

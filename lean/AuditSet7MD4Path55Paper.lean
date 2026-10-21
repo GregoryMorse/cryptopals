@@ -1,0 +1,3 @@
+import MD4Path55Paper
+
+#print axioms Cryptopals.MD4Path55Paper.naito_paper_follows_implemented_path

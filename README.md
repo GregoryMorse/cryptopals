@@ -1,12 +1,54 @@
-﻿# Cryptopals Crypto Challenges — Complete C# Solutions (Sets 1–8, plus unreleased Set 9)
+# Cryptopals: solutions, proofs, and narrated Manim films
 
-> Full solutions to all **64 challenges** across **Sets 1–8** of the [Cryptopals Crypto Challenges](https://cryptopals.com/), plus the **2 privately distributed Set 9 challenges**, implemented in **C# (.NET Framework 4.7.2)**. Companion Python solutions and [Manim](https://www.manim.community/) visualisation animations are also included.
+All **66 challenges in Sets 1–8** now have reviewed Python and C#
+solutions and checked Lean **4.35.0-rc3** models. See the implementations and
+proof scope for [Set 1](docs/SET1.md), [Set 2](docs/SET2.md), [Set 3](docs/SET3.md),
+[Set 4](docs/SET4.md), [Set 5](docs/SET5.md), [Set 6](docs/SET6.md) and
+[Set 7](docs/SET7.md), and [Set 8](docs/SET8.md). Challenge-text corrections
+are tracked separately in the [Cryptopals errata ledger](docs/CRYPTOPALS_ERRATA.md).
+The [research paper register](docs/RESEARCH_PAPERS.md) maps all 66 challenges
+to their required paper sections, extensions, proof gaps and probability obligations.
+Challenges 1.1 and 1.2 also have 8:24 and 15:52 animation templates and a local
+speech-driven narration studio. The original C# solutions for all 66 challenges
+and the Python work in progress are preserved in Legacy folders.
 
-**Author:** Gregory Morse  
-**GitHub:** [GregoryMorse](https://github.com/GregoryMorse)  
-**Email:** [gregory.morse@live.com](mailto:gregory.morse@live.com)
+**Start here:** [Video production workflow](docs/VIDEO_WORKFLOW.md) |
+[Python](Python/Set1/Solution1_1.py) | [C#](CSharp/Set1/Solution1_1.cs) |
+[Lean](lean/Solution1_1.lean) | [Script and metadata](VideoPlan/Video1_1.py)
+
+```sh
+python scripts/film.py start
+```
+
+On Windows you can also run `.\scripts\film.cmd start`. The launcher
+uses the repository's `.venv` automatically and needs no shell activation.
+Choose a video in the studio's plan dropdown; switching keeps the same server.
+Use `python scripts/film.py stop` (or `.\scripts\film.cmd stop`) to stop it.
+`start` replaces an existing instance on port 8765; `studio` remains an alias.
+Python entry points also work on Linux/macOS with the platform prerequisites installed.
+Use `python scripts/setup.py` for a fresh environment.
+
+The studio records naturally at your pace. Browser speech recognition or Deepgram
+tracks the script, updates the teleprompter, and triggers animation reveals.
+Whisper through OpenRouter refines final visual timing and provides a listening
+review. Credentials can live in the gitignored `.env`; see
+[studio documentation](manimext/README.md). Stop adds one second of grace.
+After saving or loading a take, click **Prepare YouTube package**. A new window on the same port 8765 shows 4K MP4 export progress while you pose for the thumbnail. Capture instantly or after three seconds; drag the camera layer and its corners to move and resize it. The package includes script-derived SRT captions and copy-ready YouTube fields. The portable CLI remains available as `python scripts/film.py deliver 1.1`.
+
+**Author:** Gregory Morse | [GitHub](https://github.com/GregoryMorse)
 
 ---
+
+Challenge 2 has a complete **15:52** animation template: animated byte columns, all 18 vector
+bytes, large Python/C#/Lean source pages, verified terminal results, and the
+bitwise foundations from the original animation. See
+[the plan](VideoPlan/Video1_2.py) and [teaching notes / errata](docs/CHALLENGE1_2.md).
+Start with `python scripts/film.py start`, then choose 1.2 in the plan dropdown. The preview is 720p;
+the animation master is 4K/60. Natural narration determines the final duration.
+
+Challenge-specific scenes live in `VideoPlan`; `manimext` accepts any plan file
+and derives publishing filenames, programs and branding from that plan.
+The first published episode is [Hex to Base64](https://www.youtube.com/watch?v=T0Yp43G-2Ug).
 
 ## Table of Contents
 
@@ -22,7 +64,6 @@
 - [Set 6 — RSA and DSA](#set-6--rsa-and-dsa)
 - [Set 7 — Hashes](#set-7--hashes)
 - [Set 8 — Abstract Algebra](#set-8--abstract-algebra)
-- [Set 9 — Unreleased Challenges](#set-9--unreleased-challenges)
 
 ---
 
@@ -30,60 +71,132 @@
 
 The [Cryptopals Crypto Challenges](https://cryptopals.com/) are a set of practical cryptography exercises created by the security team at Cryptography Services (NCC Group / Matasano). They build from basic encoding through to cutting-edge attacks on real-world cryptographic systems. Each solution here is a self-contained, verified C# implementation backed by automated pass/fail assertions against the provided test vectors.
 
-Additional companion files:
-
-- **Python** (`sets.py`, `utility.py`, `1.py`–`9.py`) — independent Python solutions for selected challenges.
-- **Manim** (`manim.py`) — mathematical visualisation animations (rendered to `videos/`) illustrating cryptographic concepts.
-- **n-gram frequency data** (`english_monograms.txt`, `english_bigrams.txt`, `english_trigrams.txt`, `english_quadgrams.txt`, `english_quintgrams.txt`) — used for statistical frequency analysis attacks in Sets 1 and 3.
-- **Challenge data files** (`4.txt`, `6.txt`, `7.txt`, `8.txt`, `10.txt`, `20.txt`, `25.txt`, `44.txt`) — ciphertext inputs from the challenge website.
+The reviewed runners cover challenges 1–66. Python AES uses the pinned
+cryptography package; C# uses .NET's AES API. CBC is implemented by hand over
+the shared ECB primitive. Sets 8 and 9 remain in Legacy. Ciphertexts,
+frequency tables and verified dataset manifests are in data/.
 
 ---
 
 ## Project Structure
 
-```
+```text
 cryptopals/
-├── Cryptopals.cs          # All challenge implementations (Challenge1–Challenge66)
-├── sets.cs                # Challenge runner, set definitions, and Main entry point
-├── Utility.cs             # Shared utility functions (hex encode/decode, XOR, padding, etc.)
-├── Cryptopals.csproj      # .NET Framework 4.7.2 project file
-├── Cryptopals.sln         # Visual Studio solution file
-├── manim.py               # Manim animation scripts for visualisations
-├── sets.py / utility.py   # Python companion implementations
-├── 1.py – 9.py            # Python per-set solutions
-├── english_*.txt          # n-gram frequency tables for statistical attacks
-├── 4.txt, 6.txt, …        # Challenge input data files
-└── videos/                # Rendered Manim animation output
+|-- CSharp/Set1/Solution1_1.cs ... Solution1_8.cs
+|-- CSharp/Set1/Runner.cs, Checks.cs # Uniform set catalog, checks and reports
+|-- CSharp/Set2/Solution2_9.cs ... Solution2_16.cs
+|-- CSharp/Set2/Runner.cs, Checks.cs
+|-- CSharp/Set3/Solution3_17.cs ... Solution3_24.cs
+|-- CSharp/Set3/Runner.cs, Checks.cs
+|-- CSharp/Set4/Solution4_25.cs ... Solution4_32.cs
+|-- CSharp/Set4/Runner.cs, Checks.cs, Hashes.cs, Timing.cs
+|-- CSharp/Set5/Solution5_33.cs ... Solution5_40.cs
+|-- CSharp/Set5/Runner.cs, Checks.cs, Arithmetic.cs
+|-- CSharp/Set6/Solution6_41.cs ... Solution6_48.cs
+|-- CSharp/Set6/Runner.cs, Checks.cs, Rsa.cs, Dsa.cs, Bleichenbacher.cs
+|-- CSharp/Set7/Solution7_49.cs ... Solution7_56.cs
+|-- CSharp/Set8/Solution8_57.cs ... Solution8_66.cs
+|-- CSharp/Set7/Runner.cs, Checks.cs, ToyHash.cs, Md4CollisionEngine.cs
+|-- CSharp/Runner.cs               # Reviewed-set dispatch
+|-- CSharp/Shared/Data.cs, Shared/Entropy.cs # Dataset access and entropy
+|-- CSharp/Program.cs               # Thin executable entry point
+|-- CSharp/Legacy/                  # Original solutions for all challenges
+|-- Python/Set1/Solution1_1.py ... Solution1_8.py
+|-- Python/Set2/Solution2_9.py ... Solution2_16.py
+|-- Python/Set3/Solution3_17.py ... Solution3_24.py
+|-- Python/Set4/Solution4_25.py ... Solution4_32.py
+|-- Python/Set4/hashes.py, extension.py, timing.py, timing_http.py
+|-- Python/Set5/Solution5_33.py ... Solution5_40.py, arithmetic.py
+|-- Python/Set6/Solution6_41.py ... Solution6_48.py, rsa.py, dsa.py, bleichenbacher.py
+|-- Python/Set7/Solution7_49.py ... Solution7_56.py, toy_hash.py, md4_collision.py
+|-- Python/Set8/Solution8_57.py ... Solution8_66.py, elliptic_curve.py, gf128.py
+|-- Python/runner.py, data.py, entropy.py # Shared dispatch, data and entropy
+|-- Python/Legacy/                  # Existing sets, split as we review them
+|-- lean/Hex.lean                   # Shared strict decoder
+|-- lean/Solution1_1.lean ... Solution1_8.lean
+|-- lean/Solution2_9.lean ... Solution2_16.lean
+|-- lean/Solution3_17.lean ... Solution3_24.lean
+|-- lean/Solution4_25.lean ... Solution4_32.lean
+|-- lean/Solution5_33.lean ... Solution5_40.lean
+|-- lean/Solution6_41.lean ... Solution6_48.lean
+|-- lean/Solution7_49.lean ... Solution7_56.lean, Reliability.lean
+|-- lean/Solution8_57.lean ... Solution8_66.lean
+|-- lean/DSAAlgebra.lean, PaddingIntervals.lean
+|-- lean/ModularArithmetic.lean, IntegerRoots.lean
+|-- lean/MerkleDamgard.lean
+|-- lean/FiniteSearch.lean          # Bounded exhaustive search
+|-- lean/Search.lean, AESLinear.lean, AES.lean
+|-- lean/Runner.lean               # Uniform model examples for all reviewed sets
+|-- lean/AuditSet1.lean ... AuditSet7.lean # Complete theorem audits
+|-- VideoPlan/Video1_1.py, Video1_2.py
+|-- VideoPlan/Scenes1_1.py, Scenes1_2.py
+|-- VideoPlan/Examples1_2.py, Speech1_2.py, legacy/manim_2019.py
+|-- manimext/                       # Reusable code/LaTeX, timing, studio, export
+|-- vendor/manim/                   # Official pinned upstream submodule
+|-- data/                          # Challenge ciphertexts and frequency tables
+|-- scripts/                       # Portable setup, checks, and film commands
+|-- tests/
+|-- docs/VIDEO_WORKFLOW.md, CHALLENGE1_2.md, SET1.md ... SET8.md
+|-- docs/RELIABILITY.md, MD4_ERRATA.md, CRYPTOPALS_ERRATA.md
+|-- Cryptopals.sln
+|-- outputs/                       # Ignored renders, private takes, delivery files
 ```
 
----
+Existing Tex/ and videos/ caches are preserved. They are historical assets; new
+renders and recordings go under outputs/.
 
 ## Building and Running
 
-### Prerequisites
+For any reviewed challenge in Sets 1–8:
 
-- **Visual Studio 2019+** (or MSBuild with .NET Framework 4.7.2 targeting pack)
-- **NuGet** package restore (handled automatically by Visual Studio)
-
-### Build
-
-Open `Cryptopals.sln` in Visual Studio and build (`Ctrl+Shift+B`), or from a Developer Command Prompt:
-
-```bash
-msbuild Cryptopals.sln /p:Configuration=Release
+```sh
+python -m Python 1.1
+python -m Python 2.13
+python -m Python 3.23
+python -m Python 4.29
+python -m Python --all
+python -m Python.Set2 --all
+python -m Python.Set3 --all
+python -m Python.Set4 --all
+python -m Python.Set5 --all
+python -m Python.Set6 --all
+python -m Python.Set7 --all
+python -m Python.Set8 --all
+dotnet run --project CSharp -- 2.13
+dotnet run --project CSharp -- --all
+dotnet run --project CSharp -- --set 2 --test
+dotnet run --project CSharp -- --set 3 --test
+dotnet run --project CSharp -- --set 4 --test
+dotnet run --project CSharp -- --set 6 --test
+dotnet run --project CSharp -- --set 7 --test
+dotnet run --project CSharp -- --set 8 --test
+python scripts/check.py
+python scripts/film.py render 1.1 --quality low
+python scripts/film.py studio
 ```
 
-### Run
+See [the workflow](docs/VIDEO_WORKFLOW.md) for setup, proof checking, manual
+pronunciation review, transcripts and final export. The rendering dependency is
+Manim Community 0.21.0, installed from vendor/manim. Local extensions do not alter
+upstream source. Python development dependencies are in pyproject.toml; the
+verified Windows environment is captured in requirements-video.lock.txt.
 
-```bash
-bin\Release\Cryptopals.exe
+For the legacy C# code, open Cryptopals.sln in Visual Studio or build:
+
+```powershell
+msbuild CSharp\Legacy\Cryptopals.csproj /p:Configuration=Release
+CSharp\Legacy\bin\Release\Cryptopals.exe
 ```
 
-Edit the `Main` method in `sets.cs` to select which challenge sets to run (e.g. `RunSet(1, Set1)`).
+This requires the .NET Framework 4.7.2 targeting pack and the original NuGet
+packages. Legacy data files are copied beside the executable. Edit its Main
+method to select challenge sets. The new .NET 10 runner is independent.
 
 ---
 
 ## Dependencies
+
+The following dependencies belong to the legacy .NET Framework project.
 
 | Package | Version | Purpose |
 |---------|---------|---------|
@@ -114,11 +227,11 @@ a–z: .082, .015, .028, .043, .127, .022, .020, .061, .070, .002, .008, .040, .
      .067, .075, .019, .001, .060, .063, .091, .028, .010, .023, .001, .020, .001
 ```
 
-`RSTLNE` are famously the most common letters. Space (≈0.13) and common punctuation are also scored. The key byte that produces the highest frequency score is the correct key. This is a histogram/statistical frequency problem.
+`RSTLNE` are famously the most common letters. The reviewed implementation uses reproducible integer log scores for letters, space and other byte classes. It searches all 256 keys and selects the maximal score, with the lowest key breaking ties. Recovering the original key depends on the language heuristic.
 
 ### 1.4 — Detect Single-Character XOR
 
-Apply the single-byte XOR scoring from Challenge 1.3 to every line of a multi-line file. Track the best score and corresponding key per line, then take the globally highest-scoring line. Only that line's plaintext is recovered using the best key.
+Apply the single-byte XOR scoring from Challenge 1.3 to every line of a multi-line file. Track the best score and corresponding key per line, then compare exact mean scores per byte. Earlier lines break ties. Only that line's plaintext is recovered using the best key.
 
 ### 1.5 — Implement Repeating-Key XOR
 
@@ -126,7 +239,7 @@ A repeating-key XOR simply tiles the key over and over against an arbitrary-leng
 
 ### 1.6 — Break Repeating-Key XOR
 
-Use the **Hamming distance** (number of differing bits) between pairs of consecutive key-sized blocks of ciphertext to determine the key length. The key size with the smallest normalised Hamming distance is the most likely candidate. Then treat every Nth byte (for N = key length) as a single-byte XOR problem, solving each independently to recover the full key.
+Use the **Hamming distance** (number of differing bits) between all unordered pairs of up to eight complete key-sized blocks to rank likely key lengths. The key size with the smallest normalised Hamming distance is the most likely candidate. Try the best eight key sizes. Treat every Nth byte (for N = key length) as a single-byte XOR problem, solve each column, and rank the resulting complete plaintexts.
 
 ### 1.7 — AES in ECB Mode
 
@@ -134,13 +247,16 @@ AES (Advanced Encryption Standard) in ECB (Electronic Codebook) mode decrypts by
 
 ### 1.8 — Detect AES in ECB Mode
 
-ECB mode produces identical output blocks for identical input blocks. Detection works by scanning ciphertext for any repeated 16-byte blocks — their presence is a strong indicator of ECB mode. The Hamming distance approach used for repeating-key XOR can also reveal that ECB-encrypted 16-byte blocks are closer to each other than blocks from other ciphers.
+ECB mode produces identical output blocks for identical input blocks. Detection works by scanning ciphertext for any repeated 16-byte blocks — their presence is a strong indicator of ECB mode. The reviewed detector counts exact equal-block pairs, including nonadjacent repeats. It establishes repetition; ECB can also encrypt distinct plaintext blocks without producing repeats.
 
 ---
 
 ## Set 2 — Block Crypto
 
 > Challenges 9–16. Padding, CBC mode, and oracle attacks on block ciphers.
+
+All eight are migrated and have Lean models; see
+[Set 2 implementations, contracts and proof scope](docs/SET2.md).
 
 ### 2.9 — Implement PKCS#7 Padding
 
@@ -152,7 +268,10 @@ AES-CBC (Cipher Block Chaining) encrypts by XORing each plaintext block with the
 
 ### 2.11 — An ECB/CBC Detection Oracle
 
-Even when a random prefix and suffix are prepended/appended to user-controlled input, ECB mode can be distinguished from CBC by submitting at least two blocks of identical input bytes. ECB will produce repeated ciphertext blocks; CBC will not.
+Submitting 64 identical bytes guarantees three complete identical probe blocks
+behind the oracle's 5–10 byte prefix. ECB preserves those repeats. Their presence
+is strong evidence for ECB in this randomized experiment; CBC repetition is
+possible, as the Lean counterexample demonstrates.
 
 ### 2.12 — Byte-at-a-Time ECB Decryption (Simple)
 
@@ -160,8 +279,11 @@ Given an AES-ECB oracle that appends an unknown secret suffix to attacker-contro
 
 1. Determine the block size by incrementally lengthening the input until the output length jumps — the jump size is the block length.
 2. Build a dictionary of all 256 possible last bytes of a controlled 15-byte prefix block.
-3. Query the oracle with 15 bytes; the 16th output byte matches a dictionary entry, revealing the first secret byte.
-4. Slide the window forward one byte at a time, using previously recovered bytes to populate the dictionary, until all secret bytes are recovered.
+3. Query the oracle with 15 bytes; the first ciphertext block matches the encryption of exactly one candidate block, revealing the first secret byte.
+4. Slide the window forward one byte at a time, using previously recovered bytes to populate the dictionary, until the exact inferred suffix length is recovered.
+
+The reviewed attack batches all 256 candidate blocks into one encryption query,
+then uses one target query per byte. It recovers arbitrary binary suffixes.
 
 ### 2.13 — ECB Cut-and-Paste
 
@@ -169,7 +291,11 @@ ECB's deterministic, block-independent nature allows forging a ciphertext by spl
 
 ### 2.14 — Byte-at-a-Time ECB Decryption (Harder)
 
-Extends Challenge 2.12 to handle an unknown random prefix prepended by the oracle. Sending three identical blocks of attacker data always produces at least two consecutive identical ciphertext blocks wherever the attacker data aligns. Count the padding bytes needed to achieve alignment, determine which block index the attacker data starts in, and then proceed byte-by-byte as before adjusting all offsets by the prefix length.
+Extends Challenge 2.12 to an unknown fixed prefix. Try each alignment offset
+with three repeated marker blocks, then repeat the query with a different
+marker. Three equal blocks at the same index whose value changes between
+queries identify the controlled region without confusing repeated secret data
+for the probe. Align and remove the prefix blocks, then reuse the suffix attacker.
 
 ### 2.15 — PKCS#7 Padding Validation
 
@@ -183,83 +309,63 @@ CBC decryption XORs each decrypted block with the previous ciphertext block. An 
 
 ## Set 3 — Block & Stream Crypto
 
-> Challenges 17–24. Padding oracles, CTR mode, and the Mersenne Twister PRNG.
+> Challenges 17–24. Padding oracles, CTR nonce reuse and MT19937 attacks.
+
+All eight are migrated and have Lean models. See
+[Set 3 implementations, proof scope and migration corrections](docs/SET3.md).
 
 ### 3.17 — The CBC Padding Oracle
 
-Given a padding oracle (a black-box that reveals only whether a decrypted ciphertext has valid PKCS#7 padding), recover plaintext one byte at a time from the last block backwards. For each target byte, iterate 0x00–0xFF XORed into the corresponding position of the preceding ciphertext block until the oracle reports valid padding. XORing the found value with the expected padding value recovers the plaintext byte. Repeat, extending the valid-padding suffix by one byte each round.
+A chosen preceding ciphertext block or IV lets a one-bit padding-validity leak
+reveal the target block's AES intermediate bytes. Recover right to left, then
+XOR with the original preceding block. Confirm `01` by flipping the penultimate
+byte so accidental longer padding is rejected.
 
-**Edge case:** The very last byte may have two valid values (the original padding byte and `0x01`). Searching from `0xFF` down to `0x00` ensures the larger, correct value is found first.
+### 3.18 — Implement CTR
 
-### 3.18 — Implement CTR Mode
-
-AES-CTR (Counter) mode generates a keystream by AES-ECB-encrypting successive 64-bit counter values concatenated with a fixed 64-bit nonce. The keystream blocks are XORed with plaintext/ciphertext. No padding is required and encryption and decryption are identical operations. The AES-ECB primitive is reused directly.
+Encrypt the 8-byte little-endian nonce followed by an 8-byte little-endian
+counter, then XOR the resulting stream with the data. No padding is needed.
+Encryption and decryption are identical; absolute byte offsets preserve chunk
+alignment, and the implementation rejects counter wrap.
 
 ### 3.19 — Break Fixed-Nonce CTR Using Substitutions
 
-Fixed-nonce CTR produces the same keystream for every message, making it equivalent to a repeating-key XOR (Vigenère cipher) across all messages aligned at the same byte position. Standard single-byte frequency analysis applies for positions where enough ciphertexts overlap. For shorter strings where only a few overlap, trigraph (three-letter combination) frequency statistics bridge the gap.
+Reusing a nonce reuses the stream. Rank every ciphertext column, inspect sparse
+tails, and propagate explicit plaintext cribs to all records. The reviewed
+example recovers all 40 records with one disclosed four-byte tail crib.
 
 ### 3.20 — Break Fixed-Nonce CTR Statistically
 
-Same attack as Challenge 3.19 but solved entirely programmatically. The ciphertexts are truncated to the length of the shortest one to form a uniform keystream, then statistical frequency analysis (monographs, bigraphs, trigraphs, word-boundary frequencies, etc.) is applied across all columns simultaneously. Large n-gram databases derived from public-domain literature provide the statistical baseline.
+Truncate all 60 records to their 53-byte common width and transpose into
+single-byte XOR columns. Their concatenation is repeating-key XOR with a known
+key length. The reviewed statistical solution recovers every common byte
+without cribs.
 
-### 3.21 — Implement the MT19937 Mersenne Twister RNG
+### 3.21 — MT19937
 
-The Mersenne Twister (MT19937) is the most widely used general-purpose PRNG, designed in 1997 by Matsumoto and Nishimura. Its period is the Mersenne prime 2¹⁹⁹³⁷−1. It operates on a 624-element 32-bit state array using a twisted generalised feedback shift register (TGFSR) with tempering.
-
-```
-// State initialisation
-function seed_mt(seed):
-    index = n;  MT[0] = seed
-    for i = 1 to n-1:
-        MT[i] = lowest_w_bits(f * (MT[i-1] XOR (MT[i-1] >> (w-2))) + i)
-
-// Number generation
-function extract_number():
-    if index >= n: twist()
-    y = MT[index]
-    y = y XOR ((y >> u) AND d);  y = y XOR ((y << s) AND b)
-    y = y XOR ((y << t) AND c);  y = y XOR (y >> l)
-    index += 1;  return lowest_w_bits(y)
-
-// State transition
-function twist():
-    for i = 0 to n-1:
-        x = (MT[i] AND upper_mask) + (MT[(i+1) mod n] AND lower_mask)
-        xA = x >> 1
-        if x is odd: xA = xA XOR a
-        MT[i] = MT[(i+m) mod n] XOR xA
-    index = 0
-```
+Implement the standard 2002 initialization, all 624 recurrence positions and
+32-bit tempering. Both languages match four independent 10,000-word reference
+vectors, including checkpoints across twist boundaries.
 
 ### 3.22 — Crack an MT19937 Seed
 
-When MT19937 is seeded with the current Unix timestamp, the seed space is small enough to brute-force. Given one output value and an approximate upper bound on when it was generated, decrement a candidate timestamp and re-seed MT19937 until the first output matches. The original seed (and thus the timestamp) is recovered by searching backwards over a small time window.
+Simulate both delays, then search a clipped inclusive recent timestamp window
+for every seed producing the observed first word. A match establishes a
+candidate; collisions are retained rather than assuming uniqueness.
 
-### 3.23 — Clone an MT19937 RNG from Its Output
+### 3.23 — Clone an MT19937 RNG
 
-The MT19937 tempering transform is invertible. By collecting 624 consecutive outputs and untempering each one, the full internal state array can be reconstructed. Splicing this state into a fresh MT instance produces an exact clone. The untempering reversal:
-
-```csharp
-public uint Unextract(uint value) // untemper
-{
-    value = value ^ value >> 18;
-    value = value ^ ((value & 0x1DF8Cu) << 15);
-    uint t = value;
-    t     = ((t & 0x0000002D) << 7) ^ value;  // 7 bits
-    t     = ((t & 0x000018AD) << 7) ^ value;  // 14 bits
-    t     = ((t & 0x001A58AD) << 7) ^ value;  // 21 bits
-    value = ((t & 0x013A58AD) << 7) ^ value;  // 32-7 bits
-    uint top = value & 0xFFE00000;
-    uint mid = value & 0x001FFC00;
-    uint low = value & 0x000003FF;
-    return top | ((top >> 11) ^ mid) | ((((top >> 11) ^ mid) >> 11) ^ low);
-}
-```
+Untemper 624 consecutive complete outputs. The clone predicts the source's
+continuation without restarting it; tests cover capture positions inside and
+across twist batches. Lean proves untemper reverses temper for every 32-bit word
+using shift linearity and nilpotence.
 
 ### 3.24 — Create the MT19937 Stream Cipher and Break It
 
-Using MT19937 as a keystream cipher (extracting 32-bit words, converting to bytes, XORing with plaintext) seeded with a 16-bit value is trivially broken by exhaustive search (0–65535). For the password-reset token variant the attack mirrors Challenge 3.22: brute-force candidate Unix timestamps backwards from the current time until the MT output matches the token.
+Emit little-endian MT words as a byte stream, then exhaustively search all
+16-bit seeds using the known final 14 bytes. Seed 65535 is included. A separate
+reset-token issuer uses Unix seconds; its detector compares the entire
+multiword token against a bounded recent window.
 
 ---
 
@@ -267,17 +373,20 @@ Using MT19937 as a keystream cipher (extracting 32-bit words, converting to byte
 
 > Challenges 25–32. CTR edits, CBC IV=Key, SHA-1/MD4 keyed MACs, and timing attacks.
 
+All eight challenges have individual Python, C# and Lean files. See
+[Set 4 implementations, proof scope and localhost timing commands](docs/SET4.md).
+
 ### 4.25 — Break "Random Access Read/Write" AES CTR
 
 A CTR edit oracle allows replacing a range of plaintext bytes and returning the new ciphertext. XOR the original ciphertext with the result of editing the same range with all-zero bytes to cancel the keystream and recover the plaintext: `plaintext = original_ciphertext XOR edit(0, len, zeroes)`.
 
 ### 4.26 — CTR Bitflipping
 
-Analogous to the CBC bitflipping attack (Challenge 2.16), but simpler: in CTR mode the keystream is XORed directly with plaintext at the same position, so flipping bits in the ciphertext flips the same bits in the plaintext with no block-chaining offset. The precise modification to inject `;admin=true;` is: `<2 encrypted blocks> + <userdata_block_1 XOR ciphertext_block_3 XOR ";admin=true;    "> + <remaining ciphertext>`.
+CTR XORs a stream with plaintext at the same byte positions. Encrypt twelve known `A` bytes, then modify their ciphertext positions with `ciphertext XOR known XOR desired` to inject `;admin=true;`. The service quotes direct input, but the attacker bypasses quoting through one encryption query and twelve precise byte changes.
 
 ### 4.27 — Recover the Key from CBC with IV=Key
 
-When IV = Key in AES-CBC, submit the forged ciphertext `C_1 || 0x00…0x00 || C_1`. If the server decrypts and returns the invalid plaintext, it reveals `P'_1 XOR P'_3`. Since `P'_3 = AES_decrypt(C_1) XOR 0 = AES_decrypt(C_1)` and `P'_1 = AES_decrypt(C_1) XOR IV = AES_decrypt(C_1) XOR Key`, the key is recovered as `P'_1 XOR P'_3`.
+The receiver deliberately exposes decrypted plaintext through its non-ASCII error. Submit `C1 || delta || C1 || original final two blocks`. Then `P1 = AES_K^-1(C1) XOR K`, `P3 = AES_K^-1(C1) XOR delta`, so `K = P1 XOR P3 XOR delta`. Retaining the final pair preserves valid padding. If a zero delta causes no error, retry with sixteen `0x80` bytes; the third block's high bits invert, guaranteeing a leak within two validation queries.
 
 ### 4.28 — Implement a SHA-1 Keyed MAC
 
@@ -298,15 +407,16 @@ temp = (a <<< 5) + f + e + k + w[i]
 e=d; d=c; c=(b<<<30); b=a; a=temp
 ```
 
-A SHA-1 keyed MAC is `SHA1(key || message)`. Altering the message invalidates the MAC, assuming the key is secret.
+The challenge prefix MAC is `SHA1(key || message)`. Ordinary tampering fails its check, but the construction remains vulnerable to the length extension demonstrated next.
 
 ### 4.29 — Break a SHA-1 Keyed MAC Using Length Extension
 
 SHA-1 processes data in 64-byte blocks and its output *is* the intermediate compression state. A length extension attack initialises a new SHA-1 context with the hash output as the starting state and a faked message length of `len(key) + len(original_message) + len(glue_padding)`. Hashing additional data from this state produces a valid forged MAC without knowing the key:
 
 ```
-SHA1(key || msg || glue || extension) =
-    SHA1_from_state(SHA1(key || msg || glue), block_count, extension)
+observedTag = SHA1(key || msg)
+forgedMessage = msg || glue_padding(guessed_key_length + len(msg)) || extension
+forgedTag = SHA1_resume(observedTag, guessed_padded_byte_count, extension)
 ```
 
 ### 4.30 — Break an MD4 Keyed MAC Using Length Extension
@@ -325,126 +435,111 @@ Round 1 uses F; Round 2 uses G + `0x5A827999`; Round 3 uses H + `0x6ED9EBA1`.
 
 ### 4.31 — Implement and Break HMAC-SHA1 with an Artificial Timing Leak
 
-An HMAC-SHA1 comparison that returns early on the first mismatched byte leaks timing information. By trying all 256 values for each byte position and measuring which takes longest (with a 50 ms artificial sleep per compared byte), the correct MAC byte is identified. Fixing each discovered byte and moving to the next recovers all 20 bytes of the HMAC.
+An HMAC-SHA1 comparison that returns early on the first mismatched byte leaks timing information. By trying all 256 values for each byte position and measuring which takes longest (with a 50 ms artificial sleep per matching byte), the correct MAC byte is identified. Fixing each discovered byte and moving to the next recovers all 20 bytes of the HMAC.
 
 ### 4.32 — Break HMAC-SHA1 with a Slightly Less Artificial Timing Leak
 
-With only a 5 ms per-byte sleep the signal is subtler. Amplify it by repeating each candidate measurement multiple times (e.g. 5 rounds) and averaging — this reduces noise from OS scheduling jitter enough to identify the correct byte. A high-resolution stopwatch (CPU ticks) is used in place of wall-clock time.
+With a 5 ms matching-byte delay, use randomized candidate order and repeated paired measurements. A control toggles the candidate byte’s high bit; the median of elapsed-time differences suppresses outliers and baseline drift. The reviewed virtual-clock fixture includes jitter and large occasional outliers, and every recovered tag must pass final verification. Real localhost HTTP endpoints and clients are also provided; their recovery depends on measured noise and can take much longer.
 
 ---
 
 ## Set 5 — Diffie-Hellman and Friends
 
-> Challenges 33–40. Key exchange, MITM parameter injection, SRP, and RSA fundamentals.
+> Challenges 33–40. Key exchange, parameter injection, SRP and textbook RSA.
+
+All eight have reviewed Python/C# implementations and Lean models. See
+[Set 5 implementations, arithmetic, erratum and proof scope](docs/SET5.md).
 
 ### 5.33 — Implement Diffie-Hellman
 
-Alice picks secret `a`, computes `A = g^a mod p` and sends it to Bob. Bob picks secret `b`, computes `B = g^b mod p` and sends it to Alice. Both derive the shared secret `s = g^(ab) mod p = B^a mod p = A^b mod p`.
-
-Implementation notes for C# `BigInteger`:
-- Byte arrays are treated as little-endian; cryptographic data is big-endian — byte reversal is required.
-- Prepend a `0x00` byte to prevent sign-bit misinterpretation for values with the high bit set.
-- Modular exponentiation via repeated squaring (if `BigInteger.ModPow` is unavailable):
-
-```csharp
-BigInteger modPow(BigInteger b, BigInteger e, BigInteger m) {
-    BigInteger result = 1;
-    while (e != 0) {
-        if (!e.IsEven) result = (result * b) % m;
-        e /= 2;
-        b = (b * b) % m;
-    }
-    return result;
-}
-```
-
-OOP design uses a `Participant` class for Alice and Bob and a `ManInTheMiddle` class for the MITM relay.
+Alice sends `A=g^a mod p` and Bob sends `B=g^b mod p`. Their shared secrets agree
+because `B^a = A^b = g^(ab) mod p`. The examples use both `p=37,g=5` and the
+published 1536-bit prime. Square-and-multiply is implemented explicitly.
+Participants retain private exponents and derived keys. Both languages use
+unsigned big-endian integer encodings, including a single `00` byte for zero;
+C# selects this format explicitly through `BigInteger`'s encoding parameters.
 
 ### 5.34 — MITM Key-Fixing Attack on Diffie-Hellman with Parameter Injection
 
-The MITM replaces Alice's public key `A` with `p` when forwarding to Bob, and Bob's `B` with `p` when forwarding to Alice. Since `p^x mod p = 0` for any `x`, both parties compute shared secret 0. The MITM derives the AES key as `SHA1(0)[0:16]` and silently decrypts and re-encrypts all AES-CBC traffic in both directions.
+A relay substitutes `p` for both public values. With positive private exponents,
+each endpoint obtains zero. The relay derives `SHA1(encode_integer(0))[:16]` and
+decrypts both directions of the CBC echo exchange using the transmitted IVs.
+The optional validation mode rejects the injected public values.
 
 ### 5.35 — DH with Negotiated Groups — Break with Malicious "g" Parameters
 
-The MITM poisons the negotiated generator `g` before the DH protocol runs:
-
-- **g = 1:** `B = 1^b mod p = 1`. Forge `A = 1`. Shared secret is always 1.
-- **g = p:** `B = p^b mod p = 0`. Forge `A = p`. Shared secret is always 0.
-- **g = p−1:** `B` is 1 or p−1. Forge `A = 1`. Alice's shared secret is 1 (75%) or p−1 (25%). The MITM first tries key derived from secret 1; on PKCS#7 padding failure falls back to key derived from p−1 and re-encrypts before forwarding.
+Alice keeps her original group while Bob receives `g=1,p,p−1`. The relay also
+forwards a chosen Alice public value to Bob, then translates ciphertext between
+their potentially different keys. For `g=p−1`, Alice derives `p−1` only in the
+odd/odd exponent case; Bob derives one from the chosen public value.
+Strict padding and a public protocol frame disambiguate candidate keys.
+All twelve generator/parity cases echo and intercept arbitrary binary messages.
 
 ### 5.36 — Implement Secure Remote Password (SRP)
 
-SRP authenticates a client to a server using DH without transmitting the password:
+The server stores salt and verifier `v=g^x mod N`, with
+`x=SHA256(salt || UTF8(password))`. It sends `B=(3v+g^b) mod N`. Both sides derive
+u from unambiguously encoded public values and agree on
 
+```text
+S_client = (B - 3*g^x)^(a+u*x) mod N
+S_server = (A*v^u)^b mod N.
 ```
-Client → Server:  email, A = g^a % N
-Server → Client:  salt, B = k*v + g^b % N   (k=3, v = g^x % N, x = SHA256(salt||password))
-Client → Server:  HMAC-SHA256(K, salt)       (u = SHA256(A||B), S = (B - k*g^x)^(a+u*x) % N, K = SHA256(S))
-Server verifies:  S = (A * v^u)^b % N,  K = SHA256(S)
-```
+
+They compare an HMAC-SHA256 proof over the salt. Client, registration, server and
+one-use session state are separate. This implements the Cryptopals variant,
+with its encodings explicitly documented, rather than RFC 5054's TLS wire format.
 
 ### 5.37 — Break SRP with a Zero Key
 
-Send `A = 0`, `A = N`, or `A = N^k` (any multiple of N). The server computes `S = (A * v^u)^b % N = 0`. The attacker independently computes `K = SHA256(0)` and forges a valid `HMAC-SHA256(K, salt)` — authenticating without knowing the password.
+Submitting any `A=t*N` forces the vulnerable server's secret to zero for `b>0`.
+The attacker authenticates with a proof derived from zero and the public salt,
+without reading the server's verifier or password. Tests cover `0,N,2N,5N` and
+the actual integer `N^2`. Canonical range validation rejects every multiple.
 
 ### 5.38 — Offline Dictionary Attack on Simplified SRP
 
-In the simplified protocol `B = g^b % n` and `u` is a random 128-bit nonce. A MITM posing as the server chooses its own `b, B, salt, u` and receives the client HMAC. It then mounts an offline dictionary attack: for each candidate password compute `x, v, S = (A * v^u)^b % n, K = SHA256(S)` and compare against the observed HMAC. Setting `b = u = 1` (so `S = A*v % n`) eliminates expensive modular exponentiation and drastically speeds up the search.
+An impersonated server chooses b, salt and u, captures the client's public A and
+proof, and checks words offline through `S_guess=(A*(g^x_guess)^u)^b mod N`.
+The example uses `b=u=1`; tests also use nontrivial parameters and UTF-8 passwords.
+Search returns every matching candidate and handles missing passwords and duplicates.
 
 ### 5.39 — Implement RSA
 
-**Key generation:** choose random primes `p, q`; compute `n = p*q`, Euler totient `φ = (p−1)*(q−1)`, public exponent `e = 3`, private exponent `d = e⁻¹ mod φ`.  
-**Encryption:** `c = m^e mod n`. **Decryption:** `m = c^d mod n`.
-
-Extended-Euclidean modular inverse:
-
-```csharp
-static BigInteger modInverse(BigInteger a, BigInteger n) {
-    BigInteger i = n, v = 0, d = 1;
-    while (a > 0) {
-        BigInteger t = i / a, x = a;
-        a = i % x; i = x; x = d;
-        d = v - t * x; v = x;
-    }
-    v %= n;
-    if (v < 0) v = (v + n) % n;
-    return v;
-}
-```
+Choose distinct probable primes with `gcd(3,(p−1)*(q−1))=1`, then compute
+`n=p*q` and `d=invmod(3,(p−1)*(q−1))`. Encryption/decryption use modular powers.
+Signed extended Euclid and inverse generation are explicit. Byte records preserve
+original length and leading zeros. Key generation defaults to 2048 bits; examples
+use independently generated public 512-bit teaching fixtures. Tests cover all
+10,807 residues of a small key, including zero and nonunits.
 
 ### 5.40 — Implement an E=3 RSA Broadcast Attack
 
-Encrypting the same plaintext `m` under three independent RSA public keys with `e=3` leaks `m`:
+Given three independent public ciphertexts of the same unpadded integer message,
+pairwise coprime moduli allow reconstructing `m^3` through CRT:
 
-1. Collect ciphertexts `c₀, c₁, c₂` and moduli `n₀, n₁, n₂`.
-2. Apply the **Chinese Remainder Theorem**:
-   ```
-   result = ( c₀·ms₀·invmod(ms₀, n₀)
-            + c₁·ms₁·invmod(ms₁, n₁)
-            + c₂·ms₂·invmod(ms₂, n₂) ) mod (n₀·n₁·n₂)
-   where msᵢ = product of all nⱼ with j ≠ i
-   ```
-3. Take the integer cube root of `result` to recover `m`.
-
-Integer cube root (from *Hacker's Delight*, adapted for `BigInteger`):
-
-```csharp
-public static BigInteger icbrt2(BigInteger x) {
-    BigInteger b, y2 = 0, y = 0;
-    for (int s = (GetBitSize(x) / 3) * 3; s >= 0; s -= 3) {
-        y2 = 4 * y2; y = 2 * y;
-        b = (3 * (y2 + y) + 1) * BigInteger.Pow(2, s);
-        if (x >= b) { x -= b; y2 += 2 * y + 1; y++; }
-    }
-    return y;
-}
+```text
+N = n0*n1*n2
+M_i = N/n_i
+cube = SUM(c_i*M_i*invmod(M_i,n_i)) mod N
+message = exact_integer_cube_root(cube).
 ```
+
+Since `m<n_i`, its cube lies below N. The final modulo reduction is essential:
+the official challenge's instruction to omit it is incorrect for the raw sum.
+For residues `3,1,8` under `5,7,11`, the sum is `2703` with floor cube root `13`;
+reduction yields `8` and the correct root `2`. Runtime tests and Lean certify this
+counterexample. The main example requires CRT because the message's cube exceeds
+each individual RSA modulus.
 
 ---
 
 ## Set 6 — RSA and DSA
 
 > Challenges 41–48. Signature forgery, DSA nonce attacks, RSA parity oracle, and Bleichenbacher padding attacks.
+
+All eight challenges have reviewed Python/C# implementations and Lean models.
+See [Set 6 implementation notes, derivations and proof scope](docs/SET6.md).
 
 ### 6.41 — Recover the Plaintext from "Unpadded" RSA Message Recovery Oracle
 
@@ -478,20 +573,31 @@ Once `k` is known, the private key follows from the Challenge 6.43 formula.
 
 Malicious group parameters break DSA security:
 
-- **g = 0:** All signatures have `r = 0`. Signature verification collapses in ways that allow `(r=1, s=1)` to pass trivially depending on implementation.
-- **g = p+1 ≡ 1 mod p:** `r = (g^k mod p) mod q = 1` for all `k`. A magic signature `(r=1, s=H(m)/r mod q)` verifies for *any* message without the private key.
+- **g = 0:** Signing yields `r=0`; a verifier that permits this range violation collapses to `v=0` when the reduced hash exponent is positive. Strict signature validation rejects it.
+- **g = p+1 ≡ 1 mod p:** Choose z and set `r=(y^z mod p) mod q`, `s=r*z⁻¹ mod q`. For nonzero r and s, the same magic signature verifies different messages because the hash contribution disappears. Strict generator validation rejects the parameter.
 
 ### 6.46 — RSA Parity Oracle
 
-An oracle that reveals only whether a decrypted RSA value is odd or even enables full plaintext recovery via binary search. Multiplying the ciphertext by `2^e mod n` doubles the plaintext mod `n`; the parity of the result narrows the plaintext to one half of the remaining range each iteration. After `log₂(n)` steps (~1024 for a 1024-bit key), the plaintext is uniquely determined.
+An oracle revealing only plaintext parity enables binary interval recovery.
+Multiplying by `2^e mod n` doubles the plaintext modulo n. RSA n is odd and
+composite; the official challenge's claim that it is prime is unnecessary.
+The implementation uses exact scaled-integer bounds and public re-encryption
+to select the recovered representative after `bit_length(n)+1` queries.
 
 ### 6.47 — Bleichenbacher's PKCS 1.5 Padding Oracle (Simple Case)
 
-Given an oracle that reports whether a decrypted RSA ciphertext has valid PKCS#1 v1.5 padding (`0x00 0x02 ...`), Bleichenbacher's 1998 attack recovers the plaintext through adaptive chosen-ciphertext queries. The simplified version (assuming the plaintext is already PKCS-conforming) narrows the plaintext to a single interval through iterative multiplications and range halving.
+The challenge oracle checks only the initial bytes `00 02`, equivalent to
+`2B≤m<3B`; complete padding validation is a separate final step. The shared
+Bleichenbacher engine refines inclusive intervals using exact floor/ceiling
+bounds. A 256-bit example recovers `kick it, CC` in 81,474 queries.
 
 ### 6.48 — Bleichenbacher's PKCS 1.5 Padding Oracle (Complete Case)
 
-The full Bleichenbacher attack without simplifying assumptions. The algorithm maintains a set of intervals `M` containing the plaintext and iteratively tightens them by searching for valid blinding factors `s`. Each oracle call returning "valid padding" shrinks the interval set. The attack terminates when `|M| = 1` and the interval collapses to the plaintext value.
+The 768-bit example exercises initial blinding, linear searches while several
+intervals remain, and bounded searches once one interval survives. It reaches
+two intervals and recovers in 63,740 queries. Lean proves refinement,
+quotient/search bounds, safe interval merging, singleton recovery and
+unblinding; termination and query complexity are tested for the fixtures.
 
 ---
 
@@ -499,16 +605,33 @@ The full Bleichenbacher attack without simplifying assumptions. The algorithm ma
 
 > Challenges 49–56. CBC-MAC forgery, hash multicollisions, and RC4 biases.
 
+All eight challenges have cross-language code and Lean models. Challenge 56's
+full statistical cookie recovery remains pending its enormous real-oracle
+sample budget.
+See [Set 7 implementations and proof scope](docs/SET7.md), the
+[Wang/Naito errata ledger](docs/MD4_ERRATA.md), and the repository-wide
+[2^-128 reliability target and open obligations](docs/RELIABILITY.md).
+The [formalization status](docs/FORMALIZATION_STATUS.md) distinguishes proved
+invariants from end-to-end verified challenges.
+
 ### 7.49 — CBC-MAC Message Forgery
 
-CBC-MAC authenticates a message by taking the final AES-CBC block with a fixed IV. Two weaknesses allow forgery:
+CBC-MAC authenticates a message with the final CBC chaining value. Two protocol
+designs fail differently:
 
-- **Fixed IV:** If the IV is known or zero, an attacker can XOR a desired prefix adjustment into the first block of a known valid (message, MAC) pair to forge a new valid pair.
-- **Length extension:** Given `MAC(m)`, a new message `m || m'` has `MAC = CBC-MAC(m', IV=MAC(m))`, enabling forgery of extended messages without the key.
+- **Attacker-controlled IV:** Replacing first block `P` by `P'` and sending
+  `IV' = IV xor P xor P'` preserves the first AES input and therefore the tag.
+- **Fixed zero IV with variable-length batches:** A bridge block based on a
+  victim tag joins an authenticated victim prefix to an attacker-controlled
+  suffix, which reuses the attacker's valid final tag.
 
 ### 7.50 — Hashing with CBC-MAC
 
-CBC-MAC used as a public hash (with a known IV) is not collision-resistant. A collision is found by constructing a two-block message `m₁ || m₂` where `m₂ = AES_decrypt(target_hash) XOR CBC-MAC(m₁)`, making the CBC-MAC of the two-block message equal to any desired target.
+CBC-MAC used as a public hash with a known key and IV is not collision-resistant.
+The forged JavaScript begins with the required visible payload and an open line
+comment. Its complete-block prefix tag is XORed into a bridge to rejoin the
+official program's original CBC chain, preserving the published
+`296b8d7cb78a243dda4d0a61d33bbdd1` tag while keeping the bytes executable.
 
 ### 7.51 — Compression Ratio Side-Channel Attacks
 
@@ -516,33 +639,61 @@ When a secret is compressed together with attacker-controlled data (analogous to
 
 ### 7.52 — Iterated Hash Function Multicollisions
 
-For a hash function with `b`-bit state, finding a single collision takes ~2^(b/2) work (birthday bound). An iterated Merkle–Damgård construction allows generating an exponential number of **multicollisions** with only linear work — one collision per tree level. This demonstrates that concatenating a weak hash with a strong one (`H(m) = weak(m) || strong(m)`) provides no additional collision resistance beyond the weak component alone.
+For a hash function with `b`-bit state, finding a single collision takes about
+`2^(b/2)` work. An iterated Merkle–Damgård construction generates `2^k`
+equal-state messages from only `k` collision searches. Searching that large set
+for a collision in a second hash shows why concatenating two iterated hashes
+offers far less collision strength than the sum of their digest widths.
 
 ### 7.53 — Kelsey and Schneier's Expandable Messages
 
-An expandable message is a pair `(short, long)` with the same intermediate hash output, where their lengths differ by a power of 2. By constructing a chain of `k` such pairs (one per level), an attacker can produce a message of any length from `k` to `k + 2^k − 1` blocks that collides at a target hash state — a prerequisite for the Nostradamus attack.
+An expandable-message stage has short and long alternatives with the same final
+state and a power-of-two length difference. Chaining `k` stages represents every
+length from `k` through `k + 2^k - 1`. A bridge from the expandable state into a
+long target's internal chain then yields a distinct second preimage with exactly
+the target's total length.
 
 ### 7.54 — Kelsey and Kohno's Nostradamus Attack
 
-Using expandable messages, an attacker can commit to a hash before the content is known:
+Herding uses a collision diamond to commit to a hash before the prefix is known:
 
 1. Build a binary tree of hash collisions down to a single final hash (the "commitment").
 2. Publish the commitment hash.
-3. After the content is revealed, construct a prefix linking the target content to the precomputed collision tree, producing a document matching the committed hash.
+3. After the prefix is revealed, find a bridge into one diamond leaf and append
+   that leaf's stored path to the root, producing the committed hash at the
+   promised total length.
 
 ### 7.55 — MD4 Collisions
 
-Wang et al.'s 2004 differential cryptanalysis attack on MD4 finds collisions by exploiting differential paths through the three-round structure. Specific bit conditions on intermediate state variables are enforced through message modification, enabling near-instant collision generation and demonstrating that MD4 is completely broken.
+The implementation applies Wang et al.'s MD4 word differential with Naito et
+al.'s corrected message modification. It verifies both papers' one-block
+compression states, their ordinary padded MD4 collisions, and a freshly
+generated collision through an independent MD4 implementation. The Lean model
+checks the paper probability arithmetic, exact `2^-128` retry budgets, and two
+independently identified typographic errors; the full ledger is in
+[MD4_ERRATA.md](docs/MD4_ERRATA.md).
 
 ### 7.56 — RC4 Single-Byte Biases
 
-The RC4 stream cipher has well-known statistical biases: byte positions 0, 1, 15, 31, and others in the keystream are strongly biased toward specific values. By repeatedly encrypting `unknown_prefix || secret_byte` and collecting many samples at the biased position, a maximum-likelihood estimate identifies each secret byte. Repeating across all byte positions recovers the full secret.
+Fresh RC4 keys still leave small, repeatable keystream biases. By changing the
+request length, each cookie byte is aligned with the strong positions 16 and 32
+(one-based); the observed ciphertext mode XOR the biased keystream value predicts
+the plaintext byte. The solver reports no recovered cookie until real oracle
+samples are collected. An illustrative Hoeffding calculation gives 102,050,272,694
+samples per alignment for an assumed gap of `7/160000`; the paper's multiple
+competitor biases mean that gap has not been established for the real oracle.
+The sampler can instead certify the observed keystream and ciphertext modes
+directly with a fixed-sample `2^-128` Hoeffding bound; a full run remains pending.
 
 ---
 
 ## Set 8 — Abstract Algebra
 
-> Challenges 57–64. Subgroup confinement, Pollard's kangaroo, elliptic curves, and GCM attacks.
+> Challenges 57–66. Subgroup confinement, elliptic curves, lattices, GCM, and fault attacks.
+
+All ten current public challenges are migrated with cross-language checks and
+Lean models. See [Set 8 implementation and proof scope](docs/SET8.md) and the
+[Cryptopals challenge-text errata](docs/CRYPTOPALS_ERRATA.md).
 
 ### 8.57 — Diffie-Hellman Revisited: Small Subgroup Confinement
 
@@ -554,11 +705,21 @@ Pollard's kangaroo algorithm solves the discrete logarithm problem in a known in
 
 ### 8.59 — Elliptic Curve Diffie-Hellman and Invalid-Curve Attacks
 
-ECDH over a Weierstrass curve `y² = x³ + ax + b mod p` is subject to invalid-curve attacks when the server accepts arbitrary points without group membership validation. By sending points from twist curves (related curves with different group orders), the attacker confines the server's scalar multiplication to small subgroups of the twist and uses CRT and Pohlig–Hellman to recover the private key — directly analogous to Challenge 8.57 but on elliptic curves.
+ECDH over a Weierstrass curve `y² = x³ + ax + b mod p` is subject to invalid-curve attacks when the server accepts arbitrary points without group membership validation. The addition formulas omit `b`, so the attacker can send points from other curves with the same `a` and different group orders. Small-subgroup residues then combine by CRT to recover the private key — directly analogous to Challenge 8.57 but on elliptic curves.
+
+The Python and C# Schoof counters compute point counts from curve coefficients via
+division polynomials, Frobenius residues, CRT and the Hasse bound. Small fields
+are checked by enumeration; a 31-bit result has an independent large-point
+certificate. The same method verifies all four published 128-bit orders, while
+neither standalone Schoof counter has completed a 128-bit run.
 
 ### 8.60 — Single-Coordinate Ladders and Insecure Twists
 
 Montgomery curves enable efficient single-coordinate (x-only) scalar multiplication via the Montgomery ladder. If an implementation uses x-only arithmetic without verifying that the received point lies on the correct curve, the same invalid-curve/twist attack from Challenge 8.59 applies. Points on the quadratic twist have a different group order and can be used for the same subgroup confinement attack.
+
+The Python attack performs the full twist subgroup search and elliptic
+kangaroo. A final twist transcript distinguishes the two candidates left by
+the base public coordinate and recovers the unique scalar.
 
 ### 8.61 — Duplicate-Signature Key Selection in ECDSA (and RSA)
 
@@ -574,17 +735,26 @@ AES-GCM authentication uses a polynomial MAC over GF(2¹²⁸). If the nonce is 
 
 ### 8.64 — Key-Recovery Attacks on GCM with a Truncated MAC
 
-When the GCM authentication tag is truncated (e.g. to 32 bits), birthday-bound tag collisions become feasible. An attacker can find two messages that collide under the truncated MAC, use the collision to narrow down possible values of the authentication polynomial, and iteratively recover the GCM hash key `H` — eventually enabling full forgery with far fewer queries than against a full 128-bit tag.
+For a 32-bit GCM tag, chosen ciphertext differences can do much better than
+blind `2^-32` guessing. The implementation uses the challenge's full
+`2^17`-block ciphertext and edits the 17 coefficients of
+`H^(2^0), ..., H^(2^16)`. Multiplication and squaring in `GF(2^128)` are
+represented as binary matrices. At each round, a packed Gaussian-elimination
+solver finds differences that force part of the tag error to zero. Every
+accepted forgery adds exact linear equations on `H`; after the constraint
+matrix reaches rank 127, its one-dimensional null space reveals the unique
+nonzero authentication key. The recovered key is checked against `AES_K(0)`
+and used for a fresh, independently authenticated forgery.
 
 ---
 
-## Set 9 — Unreleased Challenges
+### 8.65 — Truncated-MAC GCM Revisited via Ciphertext Length Extension
 
-> Challenges 65–66. Distributed privately by the Cryptopals authors and never published on the public website. Set 9 pushes both GCM cryptanalysis and elliptic curve fault attacks to their practical limit.
-
-### 9.65 — Key-Recovery Attack on GCM with a Truncated MAC (Matrix Method)
-
-This challenge extends Challenge 8.64 to a much more powerful setting: a 32-bit truncated MAC on messages of 2¹⁷ × 128-bit blocks, using the matrix-based key recovery technique described by Niels Ferguson in his [2005 critique of GCM](https://csrc.nist.gov/csrc/media/projects/block-cipher-techniques/documents/bcm/comments/cwc-gcm/ferguson2.pdf).
+Challenge 65 improves the preceding attack when a valid ciphertext ends in an
+incomplete block. Extending that final block changes GCM's length coefficient,
+which contributes the fixed nonzero target `t`. The editable ciphertext bits
+must therefore solve the affine system `T*d = t`, rather than the homogeneous
+system `T*d = 0` from Challenge 64.
 
 The GCM authentication tag is a polynomial in the key `H` over GF(2¹²⁸):
 ```
@@ -592,29 +762,35 @@ tag = c₁·H^n + c₂·H^(n-1) + … + cₙ·H + E(nonce)
 ```
 The ciphertext coefficients assemble into a 128×128 matrix `Ad` such that `Ad · H = tag_vector`. The attack:
 
-1. **Build dependency matrix T** — For each bit that can be flipped in the ciphertext, compute how the flip changes `Ad` as a linear map over GF(2). Each column of `T` represents one bit-flip; each row represents a cell of `Ad`. Squaring matrices `Ms = M_H^(2^i)` are precomputed using the Frobenius endomorphism to accelerate the coefficient expansion.
-2. **Find null-space vectors** — Gaussian elimination over GF(2) on the transpose of `T` yields a basis for `N(T)`: bit-flip combinations that leave the upper rows of `Ad` unchanged, i.e. that preserve the truncated tag.
-3. **Query the oracle** — Combine null-space basis vectors (exhaustively for small bases, randomly for larger ones), flip the corresponding ciphertext bits, and query the truncated-MAC oracle. A tag match means the modification is invisible.
-4. **Accumulate constraints on H** — Each successful collision gives new linearly independent rows of a constraint matrix `K` such that `K · H = 0` over GF(2). Gaussian elimination on `K` progressively shrinks the right null space `Xm`, which contains `H`.
-5. **Terminate** — When `Xm` has dimension 1, its unique nonzero vector is the recovered authentication key `H`.
+1. Construct `T` from the exact effect of every editable bit on the selected
+   rows of `Ad`.
+2. Solve `T*d = t` by packed Gaussian elimination, retaining a particular
+   solution and the complete null-space basis.
+3. Extend and alter the ciphertext according to `d`, then ask the real manual
+   GCM verifier whether the original truncated tag still authenticates it.
+4. If this message instance has no successful affine tweak, use the fallback
+   explicitly allowed by the challenge and continue with Challenge 64.
 
-Two operating phases are used: a *length-mode* phase that targets the GCM length field for cheap early constraints, followed by a general-coefficient phase. Fast GCM tag computation via a native library keeps the inner loop practical at 2¹⁷-block message sizes.
+The checked fixture forces seventeen full rows and produces a unique nonzero
+tweak. It also demonstrates the caveat in the official text: that particular
+tweak does not authenticate, so the implementation falls back and still
+verifies a final forgery. All CTR and GHASH work is local; only AES-ECB is used
+as the block-cipher primitive.
 
-### 9.66 — Differential Fault Attack on Elliptic Curve Scalar Multiplication
+### 8.66 — Exploiting Implementation Errors in Diffie-Hellman
 
-This challenge implements the differential fault attack on ECDH introduced by Biehl, Meyer, and Müller (2000), recovering a full ECC private scalar one bit at a time by observing whether a hardware fault is triggered during scalar multiplication.
+The target runs ordinary left-to-right double-and-add on the Challenge 59
+curve, but every point addition first evaluates a deterministic SHA-256 fault
+predicate. The implementation prints and checks the official coefficient
+traces for scalars 58 and 62, then treats the victim as a fault/no-fault oracle.
 
-The target uses the same Weierstrass curve as Challenge 8.59 (`y² = x³ + ax + b mod p`, `p = 233970423115425145524320034830162017933`). The faulty oracle `scaleECfault(h, d)` simulates a fault-injection device: during the double-and-add loop, a specific intermediate doubling step may be silently skipped depending on the bit pattern of `d` and the input point `h`.
-
-Recovery proceeds from the most significant bit downward:
-
-1. **Maintain a partial key** `k` with all recovered bits set and unknown bits zero. The two candidates for the next bit are `k` and `k | (1 << i)`.
-2. **Find a discriminating point** — Search for a random curve point `h` such that `scaleECcheckfault(h, k, i-1)` and `scaleECcheckfault(h, k|(1<<i), i-1)` produce *different* fault outcomes. Such a point distinguishes the two bit hypotheses without querying the secret.
-3. **Query the oracle** — Call `scaleECfault(h, d)` to observe the real fault behaviour under the true private key `d`. The result selects which candidate matches.
-4. **Resolve ambiguity** — If the oracle returns "no fault" for both candidates (inconclusive), a second discriminating point is found and queried to confirm the bit before advancing.
-5. **Recover the last bit** — The LSB cannot be determined by a fault (no doubling occurs at the final step). It is instead inferred by testing whether `k · A_pub` equals the known shared secret, and toggling the bit if not.
-
-The attack requires O(n) oracle queries for an n-bit private key — approximately one discriminating point search plus one oracle call per bit — making it highly practical given physical or simulated fault-injection capability.
+For each next secret bit, the attacker searches offline for a point that makes
+exactly one candidate branch fault. A **no-fault** response rules out that
+branch with certainty; a fault response may have arisen later in the walk and
+is therefore discarded. Repeating this one-sided inference recovers every bit
+except the last. The public point resolves the final bit and verifies the
+complete scalar. The checked 32-bit instance uses 79 oracle queries and never
+turns a probabilistic positive result into a key decision.
 
 ---
 

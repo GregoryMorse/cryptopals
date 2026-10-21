@@ -1,0 +1,3 @@
+import SEAThreeKernelIsogeny
+
+#print axioms Cryptopals.SEAThreeKernelIsogeny.eta_root_gives_three_isogeny

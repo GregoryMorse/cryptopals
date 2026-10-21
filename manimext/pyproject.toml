@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manimext-studio"
+version = "0.1.0"
+description = "Scripted programming films with source cards, LaTeX, and a local recording studio"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Gregory Morse"}]
+dependencies = ["manim==0.21.0", "imageio-ffmpeg==0.6.0"]
+
+[project.scripts]
+manimext = "manimext.cli:main"
+
+[tool.setuptools]
+packages = ["manimext"]
+package-dir = {manimext = "."}
+
+[tool.setuptools.package-data]
+manimext = ["upload.html", "studio/*.html", "studio/*.js", "studio/*.css", "studio/*.mjs", "studio/*.png"]

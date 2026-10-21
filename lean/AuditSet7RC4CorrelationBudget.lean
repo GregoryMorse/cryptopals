@@ -1,0 +1,19 @@
+import RC4CorrelationBudget
+
+#print axioms Cryptopals.RC4CorrelationBudget.dyadic_tail_128
+
+#print axioms Cryptopals.RC4CorrelationBudget.sufficient_sample_budget
+
+#print axioms Cryptopals.RC4CorrelationBudget.sufficient_radius_budget
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_radius_guard
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_radius_budget_128
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_certified_budget_guard
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_gap_exceeds_eight_radii
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_sample_budget_sufficient
+
+#print axioms Cryptopals.RC4CorrelationBudget.rational_budget_128

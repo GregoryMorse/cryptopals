@@ -1,0 +1,11 @@
+import SEAElkiesSamePointBaseChange
+
+#print axioms Cryptopals.SEAElkiesSamePointBaseChange.evaluate_qsameCrossX
+
+#print axioms Cryptopals.SEAElkiesSamePointBaseChange.evaluate_qsameCrossY
+
+#print axioms Cryptopals.SEAElkiesSamePointBaseChange.qsamePointSource_iff_fieldSpecializeHom
+
+#print axioms Cryptopals.SEAElkiesSamePointBaseChange.SameTrace.fieldSpecializeHom_iff
+
+#print axioms Cryptopals.SEAElkiesSamePointBaseChange.SameTrace.decodedHom_iff

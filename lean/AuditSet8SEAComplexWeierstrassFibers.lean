@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassFibers
+
+#print axioms Cryptopals.SEAComplexWeierstrassFibers.normalized_weierstrassP_same_value_period_or_negative_period

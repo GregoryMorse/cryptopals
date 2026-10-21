@@ -1,0 +1,9 @@
+import SEAElkiesEvenLaurent
+
+#print axioms Cryptopals.SEAElkiesEvenLaurent.doubleExponent_injective
+#print axioms Cryptopals.SEAElkiesEvenLaurent.doubleExponent_order
+#print axioms Cryptopals.SEAElkiesEvenLaurent.evenLaurent_injective
+#print axioms Cryptopals.SEAElkiesEvenLaurent.evenLaurent_transcendental
+#print axioms Cryptopals.SEAElkiesEvenLaurent.evenLaurent_single
+#print axioms Cryptopals.SEAElkiesEvenLaurent.evenLaurent_coeff_double
+#print axioms Cryptopals.SEAElkiesEvenLaurent.evenLaurent_coeff_odd

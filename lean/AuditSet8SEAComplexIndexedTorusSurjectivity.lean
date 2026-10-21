@@ -1,0 +1,3 @@
+import SEAComplexIndexedTorusSurjectivity
+
+#print axioms Cryptopals.SEAComplexIndexedTorusSurjectivity.quotientTorusPoint_bijective

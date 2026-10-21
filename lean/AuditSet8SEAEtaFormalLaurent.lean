@@ -1,0 +1,6 @@
+import SEAEtaFormalLaurent
+
+#print axioms Cryptopals.SEAEtaFormalLaurent.power_product_coefficient
+#print axioms Cryptopals.SEAEtaFormalLaurent.formal_laurent_product
+#print axioms Cryptopals.SEAEtaFormalLaurent.formal_laurent_product_coefficient
+#print axioms Cryptopals.SEAEtaFormalLaurent.host_newton_total_eq_formal_laurent

@@ -1,0 +1,5 @@
+import SEAComplexExceptionalScale
+
+#print axioms Cryptopals.SEAComplexExceptionalScale.scaledExceptionalParameter
+#print axioms Cryptopals.SEAComplexExceptionalScale.scaled_exceptional_parameter_coe
+#print axioms Cryptopals.SEAComplexExceptionalScale.scaled_exceptional_lattice_iff

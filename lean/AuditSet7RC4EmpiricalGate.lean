@@ -1,0 +1,4 @@
+import RC4EmpiricalGate
+
+#print axioms Cryptopals.RC4EmpiricalGate.pass_and_fail_128
+#print axioms Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128

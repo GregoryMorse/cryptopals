@@ -1,0 +1,45 @@
+import SEAEtaAnalyticEvaluation
+
+/-! Axiom audit for complex evaluation of the source convolution. -/
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.series_value_convolution
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.weighted_convolution
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.convolution_abs_summable
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.power_stream_abs_summable
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.series_value_power_stream
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.inverse_unit_coefficient_norm_le
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.inverse_unit_abs_summable_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.inverse_unit_value
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.inverse_power_value
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.euler_coeff_norm_le_one
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_coeff_norm_le_one
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_inverse_abs_summable_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_abs_summable_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_value_euler
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_inverse_value_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.substituted_inverse_power_value_local
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.euler_coeff_abs_summable
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.euler_formal_power_value
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.formal_quotient_coefficient_convolution
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.formal_quotient_value_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.formal_quotient_power_value_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.formal_quotient_euler_ratio_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.formal_quotient_power_euler_ratio_local
+
+#print axioms Cryptopals.SEAEtaAnalyticEvaluation.source_unit_matches_analytic_eta_local

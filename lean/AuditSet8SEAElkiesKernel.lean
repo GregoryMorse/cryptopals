@@ -1,0 +1,5 @@
+import SEAElkiesKernel
+
+#print axioms Cryptopals.SEAElkiesKernel.factor_root_exact_order
+#print axioms Cryptopals.SEAElkiesKernel.factor_supplies_point
+#print axioms Cryptopals.SEAElkiesKernel.trace_of_verified_factor

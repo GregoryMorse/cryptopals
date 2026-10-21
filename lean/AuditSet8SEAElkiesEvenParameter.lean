@@ -1,0 +1,6 @@
+import SEAElkiesEvenParameter
+
+#print axioms Cryptopals.SEAElkiesEvenParameter.even_substitution_coefficient
+#print axioms Cryptopals.SEAElkiesEvenParameter.even_substitution_eq_subst
+#print axioms Cryptopals.SEAElkiesEvenParameter.odd_log_derivative_coefficient
+#print axioms Cryptopals.SEAElkiesEvenParameter.derivative_odd_log_derivative

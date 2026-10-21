@@ -1,0 +1,8 @@
+import GCM64HostSignatureRows
+
+#print axioms Cryptopals.GCM64HostSignatureRows.forcedRows_nested_index
+#print axioms Cryptopals.GCM64HostSignatureRows.residualRows_nested_index
+#print axioms Cryptopals.GCM64HostSignatureRows.residualRows_slot
+#print axioms Cryptopals.GCM64HostSignatureRows.selected_slot_high
+#print axioms Cryptopals.GCM64HostSignatureRows.packed_universal_forced_zero
+#print axioms Cryptopals.GCM64HostSignatureRows.packed_universal_residual_independent

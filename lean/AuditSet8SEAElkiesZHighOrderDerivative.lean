@@ -1,0 +1,3 @@
+import SEAElkiesZHighOrderDerivative
+
+#print axioms Cryptopals.SEAElkiesZHighOrderDerivative.derivative_monomial_power_series

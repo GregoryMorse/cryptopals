@@ -1,0 +1,9 @@
+import RC4CorrelationJoint
+
+#print axioms Cryptopals.RC4CorrelationJoint.wrong_output_implies_bad_bin
+
+#print axioms Cryptopals.RC4CorrelationJoint.certified_wrong_implies_bad_bin
+
+#print axioms Cryptopals.RC4CorrelationJoint.whole_cookie_wrong_mass_bound
+
+#print axioms Cryptopals.RC4CorrelationJoint.whole_cookie_wrong_mass_128

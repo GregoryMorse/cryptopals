@@ -1,0 +1,36 @@
+import SchoofPsi13FastProof
+
+/-! Kernel-checked X ladder products 6–6. Generated from the manual quotient route. -/
+namespace Cryptopals.SchoofPsi13XStage5
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+private def mulMod (left right : List Int) : List Int :=
+  Cryptopals.SchoofPsi13FastProof.mulMod left right
+def value0 : List Int := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+
+def value1 : List Int := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+theorem step6 : mulMod value0 value0 = value1 := by
+  decide +kernel
+
+theorem ladder
+    {E : Type*} [CommMonoid E] (denote : List Int → E) (base : E)
+    (mulMeaning : ∀ left right,
+      denote (Cryptopals.SchoofPsi13FastProof.mulMod left right) =
+        denote left * denote right)
+    (_baseMeaning : denote [0, 1] = base)
+    (start : denote value0 = base ^ 11) :
+    denote value1 = base ^ 22 := by
+  have h0 := start
+  have h1 : denote value1 = base ^ 22 := by
+    calc
+      denote value1 = denote (Cryptopals.SchoofPsi13FastProof.mulMod value0 value0) :=
+        (congrArg denote step6).symm
+      _ = denote value0 * denote value0 := mulMeaning value0 value0
+      _ = base ^ 11 * base ^ 11 := by rw [h0]
+      _ = base ^ 22 := by
+        calc
+          _ = base ^ (11 + 11) := (pow_add base 11 11).symm
+          _ = base ^ 22 := by rfl
+  exact h1
+
+end Cryptopals.SchoofPsi13XStage5

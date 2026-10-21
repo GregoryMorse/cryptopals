@@ -1,0 +1,6 @@
+import RC4ReferenceHostSelector
+
+#print axioms Cryptopals.RC4ReferenceHostSelector.choose_current_le
+#print axioms Cryptopals.RC4ReferenceHostSelector.choose_next_le
+#print axioms Cryptopals.RC4ReferenceHostSelector.choose_tie_keeps_first
+#print axioms Cryptopals.RC4ReferenceHostSelector.winner_max

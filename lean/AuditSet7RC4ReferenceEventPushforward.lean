@@ -1,0 +1,5 @@
+import RC4ReferenceEventPushforward
+
+#print axioms Cryptopals.RC4ReferenceEventPushforward.single_event_mass_eq_sample_sum
+#print axioms Cryptopals.RC4ReferenceEventPushforward.whole_event_mass_le_sample_sums
+#print axioms Cryptopals.RC4ReferenceEventPushforward.whole_near_reference_event_mass_le_aggregate

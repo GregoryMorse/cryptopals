@@ -1,0 +1,13 @@
+import RC4ReferenceGenericMoment
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.moment_bound_of_table_certificate
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.moment_strict_of_table_certificate
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.wrong_rival_tail_of_table_certificate
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.whole_cookie_rival_mass_of_table_certificate
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.near_rival_tail_of_table_certificate
+
+#print axioms Cryptopals.RC4ReferenceGenericMoment.whole_cookie_near_mass_of_table_certificate

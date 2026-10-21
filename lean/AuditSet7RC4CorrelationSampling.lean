@@ -1,0 +1,31 @@
+import RC4CorrelationSampling
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_score_counts
+
+#print axioms Cryptopals.RC4CorrelationSampling.frequency_normalized
+
+#print axioms Cryptopals.RC4CorrelationSampling.winner_correct_of_normalized_gap
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_score_deviation
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_correct_of_gap
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_certificate_margin_of_gap
+
+#print axioms Cryptopals.RC4CorrelationSampling.wrong_displacement_margin_le_four_epsilon
+
+#print axioms Cryptopals.RC4CorrelationSampling.certified_byte_correct_of_bin_accuracy
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_score_ciphertext_shift
+
+#print axioms Cryptopals.RC4CorrelationSampling.certified_shifted_byte_correct_of_bin_accuracy
+
+#print axioms Cryptopals.RC4CorrelationSampling.integer_margin_implies_observed_margin
+
+#print axioms Cryptopals.RC4CorrelationSampling.observed_margin_implies_integer_margin
+
+#print axioms Cryptopals.RC4CorrelationSampling.integer_certificate_correct_of_bin_accuracy
+
+#print axioms Cryptopals.RC4CorrelationSampling.shifted_winner_correct_of_bin_accuracy
+
+#print axioms Cryptopals.RC4CorrelationSampling.integer_winner_certified_of_bin_accuracy

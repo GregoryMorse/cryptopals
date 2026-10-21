@@ -1,0 +1,40 @@
+{
+  "recordedAtUtc": "2026-10-16T01:23:25.088153+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SchoofPublishedPrefix": 2048
+  },
+  "compilerMeasurements": {
+    "SchoofPublishedPrefix": {
+      "module": "SchoofPublishedPrefix",
+      "sourceSha256": "79f726ebccedc6ecb61dcc2f13a08358724139e7a12ffee9f778675c3cc4664a",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.97,
+      "peakObservedWorkingSetMiB": 1778.42,
+      "peakObservedPrivateCommitMiB": 4082.79
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SchoofPublishedPrefix"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SchoofPublishedPrefix.lean": "79f726ebccedc6ecb61dcc2f13a08358724139e7a12ffee9f778675c3cc4664a"
+  },
+  "dependencies": {
+    "Cryptopals.SchoofPublishedPrefix.computed_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPublishedPrefix.computed_prefix_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

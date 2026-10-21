@@ -1,0 +1,46 @@
+{
+  "recordedAtUtc": "2026-10-16T00:18:36.579569+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAElkiesKernel": 2048
+  },
+  "compilerMeasurements": {
+    "SEAElkiesKernel": {
+      "module": "SEAElkiesKernel",
+      "sourceSha256": "acf252b541b09e628ada4c6d421faf027efb38af589de030b0f799d9e21346ac",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 10.87,
+      "peakObservedWorkingSetMiB": 2040.9,
+      "peakObservedPrivateCommitMiB": 4855.85
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAElkiesKernel"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAElkiesKernel.lean": "acf252b541b09e628ada4c6d421faf027efb38af589de030b0f799d9e21346ac"
+  },
+  "dependencies": {
+    "Cryptopals.SEAElkiesKernel.factor_root_exact_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernel.factor_supplies_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernel.trace_of_verified_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

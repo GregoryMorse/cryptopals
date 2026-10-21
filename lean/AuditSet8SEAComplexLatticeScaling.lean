@@ -1,0 +1,3 @@
+import SEAComplexLatticeScaling
+
+#print axioms Cryptopals.SEAComplexLatticeScaling.G_scale_of_coordinate_map

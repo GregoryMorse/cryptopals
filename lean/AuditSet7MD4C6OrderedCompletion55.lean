@@ -1,0 +1,8 @@
+import MD4C6OrderedCompletion55
+
+#print axioms Cryptopals.MD4C6Ordered55.run_c6_low_preserves_first_round
+
+#print axioms Cryptopals.MD4C6Ordered55.run_c6_low_preserves_through_c5
+
+#print axioms Cryptopals.MD4C6Ordered55.ready_run_c6_low
+#print axioms Cryptopals.MD4C6Ordered55.ready_run_c6_low_stages

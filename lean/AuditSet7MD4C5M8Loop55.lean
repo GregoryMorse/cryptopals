@@ -1,0 +1,21 @@
+import MD4C5M8Loop55
+
+#print axioms Cryptopals.MD4C5M8Loop55.correct29_meets_target
+#print axioms Cryptopals.MD4C5M8Loop55.correct30_sets_bit
+#print axioms Cryptopals.MD4C5M8Loop55.correct29_preserves_through_d5
+#print axioms Cryptopals.MD4C5M8Loop55.correct30_preserves_through_d5
+#print axioms Cryptopals.MD4C5M8Loop55.correct29_rejoins_first_round
+#print axioms Cryptopals.MD4C5M8Loop55.correct30_rejoins_first_round
+#print axioms Cryptopals.MD4C5M8Loop55.corrected_signed_preserves_lower
+#print axioms Cryptopals.MD4C5M8Loop55.corrected30_preserves_c5_bit29
+#print axioms Cryptopals.MD4C5M8Loop55.correct30_preserves_bit29_target
+#print axioms Cryptopals.MD4C5M8Loop55.correct29_preserves_lower_bit
+#print axioms Cryptopals.MD4C5M8Loop55.correct30_preserves_lower_bit
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_meets_both
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_preserves_through_d5
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_rejoins_first_round
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_preserves_lower_bit
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_preserves_lower_target
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_preserves_d5_bit18_target
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_preserves_d5_high_target
+#print axioms Cryptopals.MD4C5M8Loop55.signed_tail_after_complete_d5

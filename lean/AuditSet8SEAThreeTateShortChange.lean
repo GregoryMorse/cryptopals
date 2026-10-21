@@ -1,0 +1,7 @@
+import SEAThreeTateShortChange
+
+#print axioms Cryptopals.SEAThreeTateShortChange.tate_to_short
+#print axioms Cryptopals.SEAThreeTateShortChange.tate_target_to_short
+#print axioms Cryptopals.SEAThreeTateShortChange.tate_affine_to_short
+#print axioms Cryptopals.SEAThreeTateShortChange.tate_target_affine_to_short
+#print axioms Cryptopals.SEAThreeTateShortChange.changed_marked_maps_to_origin

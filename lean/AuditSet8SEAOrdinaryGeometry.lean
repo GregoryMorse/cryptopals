@@ -1,0 +1,7 @@
+import SEAOrdinaryGeometry
+
+#print axioms Cryptopals.SEAOrdinaryGeometry.actual_trace_eq_frobeniusTrace
+#print axioms Cryptopals.SEAOrdinaryGeometry.ordinary_iff_trace_nonzero_mod
+#print axioms Cryptopals.SEAOrdinaryGeometry.ordinary_from_nonzero_auxiliary_residue
+#print axioms Cryptopals.SEAOrdinaryGeometry.supersingular_iff_zero_actual_trace
+#print axioms Cryptopals.SEAOrdinaryGeometry.endomorphisms_commute_from_nonzero_residue

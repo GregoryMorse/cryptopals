@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassLocalInjectivity
+
+#print axioms Cryptopals.SEAComplexWeierstrassLocalInjectivity.normalized_coordinates_locally_injective

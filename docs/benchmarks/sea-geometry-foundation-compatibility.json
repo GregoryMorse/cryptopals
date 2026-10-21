@@ -1,0 +1,559 @@
+{
+  "recordedAtUtc": "2026-10-16T02:55:09.363294+00:00",
+  "passed": true,
+  "scope": "Forty-two additional isolated geometry source compilations and ordinary integration; not a completed SEA source or global modular proof",
+  "commit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "newModules": 42,
+  "totalAttributedModules": 423,
+  "newSourcesUnmodified": true,
+  "normalIntegrationPassed": true,
+  "normalTarget": "AuditSet8SEAEtaPhase",
+  "sourceSha256": {
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/VariableChange.lean": "5c7a4a5ac27c6df04a0ac9e754f3ae1f6e03a19b791ef5637bb100cc8b004d6b",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Point/VariableChange.lean": "ccc94dab562895ebbfcfff498a5b7d3d5cb5ea7ecb55476453502aa48ea13bd7",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Supersingular.lean": "8c19d3609c9d745c63cad53e62d71876de5f22aed452aad4d923184db5507ae0",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Verschiebung.lean": "129cf601b00158d7314237f0eea699c85a7047b22c2d6bdd6865fb812a241259",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Naturality.lean": "d3b4a6547e784123e12ca732639c2b5a62eb1470552c710452e2c844386a58f3",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/RelativeFrobenius/Supersingular.lean": "ff91467e7aadb77a64cd4c9b119f6206515a6692e0aea16703b25a319808423c",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Frobenius/Supersingular.lean": "6eca30779cba62357a679e192cb78a84b95d0ef27e46dd710b4e2db012ecbd26",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Hom/Ordinary.lean": "73f38d80e1151fff10a7e3ecd0e712cb5989f8643e425a32a77a671384fd7b51",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/Lift.lean": "56541ac4a295a441b5a145f1133af2f7c4ad12b5ac6af9c49e55c9438f3b15df",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/Coordinates.lean": "e6db3a0239f1d0d7da6ce7c8a85e5f726b8ecdaa15a79167e6c5f5ad99616ee8",
+    "lean/TauCeti/RingTheory/GradedAlgebra/Quotient.lean": "b579e762c51da1d3ab22e86079efc9c2c8ac2915019ebd8178b034e6987f2b67",
+    "lean/TauCeti/RingTheory/GradedAlgebra/Homogeneous/Quotient.lean": "4ef818920134b457bb6473408717522380bff0f3be165851045ee69fae4626c1",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Projective/CoordinateRing.lean": "410ea8ee44ee2584c4b7e15315f5255b44697fde0494e039b7fdc54f004561d7",
+    "lean/TauCeti/Algebra/MvPolynomial/PDeriv.lean": "82aea3164242199a493a023e68c99abd4532dc4cf233a7c01e8c4c09d44127e8",
+    "lean/TauCeti/RingTheory/MvPolynomial/LinearSubst.lean": "e4b212fc1f9c24f5dc3e7f2cf9da64f8808e8acdb5606f2f92430f2a473f13aa",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Projective/VariableChange.lean": "29d300f5ecc71f488486e5c6a057a10dd9808426fea30affbd2cb2fec2e9c583",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/CoordinateRing/VariableChange.lean": "aca47567b51e81b68d9cde6022b47690ac3a82b85be6a86258edf327b9d4a042",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Aut.lean": "ff2aa3ca84551ca577317f813b51945f088d524c4f91497d8a6ce71d3c23d329",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/InfinityPlace/PoleOrder.lean": "ed09d865dd81b117f5b6aaba8179915f96f2fab6a12125b13af3828713f68bb8",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Units.lean": "cefd0471a65ecbf6ed394c59a2f6b52445fe1b0e9f51a6ed7497f1d9414a355d",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/VariableChange.lean": "5951b67169d67d936061cc1a32fe77384a4748ee8ac95d945c35eaaad105eb8b",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/Translation/VariableChange.lean": "504e15003695e19b7ff104a3edd24f48a4d32623f05cbc1352be2e585ca1bae9",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/FunctionField/Translation/Automorphism.lean": "0a2b56c470257742021ea3e40e9dba7f2958749020612c40e58d28abd2346882",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/FixedField.lean": "fe0e0b7a37f9b9ca1dd46d7e94ddbc58968a458a6c305a927530966eac8ee8cf",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/Equation.lean": "3e6f689cdb594223dabd9e087d1c391d8a53c78240f2a25dc2d66fc1e456652c",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Affine/Singular.lean": "3102b6afc25a744a4ec0d046fe9ccf029d3001009b936232e7e577734b22f69e",
+    "lean/TauCeti/RingTheory/Valuation/Discrete/Frobenius.lean": "4f87ac269d8d95d5e4034fdb6f2de03235c8018b439da058718b2c6ead7d0ccd",
+    "lean/TauCeti/FieldTheory/FunctionField/Frobenius.lean": "5c32fc8b040f728912aa9a857bb9588fde7d9c01601b83485d4a7e1eba60f4ec",
+    "lean/TauCeti/FieldTheory/FunctionField/Place/Equiv.lean": "a423affce3e817c637251a2d5e32845c994a35b7fa6bfce489dd63a843cae8c9",
+    "lean/TauCeti/FieldTheory/FunctionField/RiemannRoch/Equiv.lean": "db6b868611df06fcadc673303860996f934523a695a8c08bffd09fad5e387a52",
+    "lean/TauCeti/FieldTheory/FunctionField/Consequences/GenusZero.lean": "95bae5c75be286cd7bf0eed274609c07d86ea2520ed9c29e164c8f023af631ae",
+    "lean/TauCeti/FieldTheory/FunctionField/Elliptic/Weierstrass/Equation.lean": "a8df0d850e89228966350e74f47779bc4173cf036d3c8458a4ebc815b2af6bfd",
+    "lean/TauCeti/FieldTheory/FunctionField/Elliptic/VariableChange.lean": "9b8107d30a85ef5b2be31980c6dca32a2a3c940d2f3b7030f66938d17e8baa31",
+    "lean/TauCeti/FieldTheory/FunctionField/Elliptic/NormalForm.lean": "28d707918cbcaa99e508f6631cfaec915a2cb4ebb3b9a266e387b3c7e5913ef7",
+    "lean/TauCeti/FieldTheory/FunctionField/Elliptic/Nonsingular.lean": "3d0a7778496e655952276d3396b6de5e89ec865de3c3d71da490036351fb0cfc",
+    "lean/TauCeti/FieldTheory/FunctionField/Elliptic/Weierstrass/Model.lean": "876e3c001e227713a8e02b0e8ec740236390abd7c13a91de4b96c0a454d460b8",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/IsElliptic.lean": "38ac5437200bc53139e5af2b733b3709bc1a74aafc03ffa9a9e74017ddb13935",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/Isogeny.lean": "b27a039cc4668eb96b9af51b9416916f94058b9339d8e0648d1814239f8adffa",
+    "lean/TauCeti/FieldTheory/Galois/Basic.lean": "c60ef28bdc270c450476551b4504f28c51aa75f9d2ad7e552b6e5e8603b92a37",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/GaloisDescent.lean": "e7136234d3f7d97a070cf39d09fa1ff555c3bd82b9abf053baac082ef4336a1b",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/Descent.lean": "87f871af971a080e893f868133e2b1f06dc630492dcec6626f5268bb49845e67",
+    "lean/TauCeti/AlgebraicGeometry/EllipticCurve/Isogeny/Velu/Exhaustive.lean": "4a192b8e4801760d8b88788b762b2e3e70839412b7b1264db2636e8a2b4ece88"
+  },
+  "modules": {
+    "TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "5c7a4a5ac27c6df04a0ac9e754f3ae1f6e03a19b791ef5637bb100cc8b004d6b",
+      "seconds": 8.05,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange": "a76e6f3e0d18cb5e5eae6d26078e18d77f7d393fa46eda911f489c233bbe5dad",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass": "47f943cd43928f5ca3748f41babd010afd777ae8b6a91a473d2849ed079ca45e"
+      },
+      "artifacts": "0365f3328ab485af2aa979c24121ceeb1a17797f6cba712a9c59d35503df80bc"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "ccc94dab562895ebbfcfff498a5b7d3d5cb5ea7ecb55476453502aa48ea13bd7",
+      "seconds": 7.21,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point": "0ab581cfe855af23817688f7bf58e447429e6c52b4e542f9d07315109895dd6b",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange": "165dad5e84dc3f89abdd41c705e79cee34322909ae67ffa9e6bded2e87d8648a",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange": "0365f3328ab485af2aa979c24121ceeb1a17797f6cba712a9c59d35503df80bc",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic": "de9a3198c04218d2bb933fe31ec33d86f1c02539e921a53f51db74828851504d"
+      },
+      "artifacts": "c5e65a7ab8b93f3b3b928d3a614dd5caa179ab1a5f26f8161a1ade9f08e6026c"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular": {
+      "returncode": 0,
+      "sourceSha256": "8c19d3609c9d745c63cad53e62d71876de5f22aed452aad4d923184db5507ae0",
+      "seconds": 6.72,
+      "imports": {
+        "Mathlib.Algebra.Module.Torsion.Basic": "5b4e6ecc15d17654ff2f5c8f54cb455339fc2eed9875c61d827d517d31de7050",
+        "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure": "13aa93d9b6ccfc795d79ce6903e807bd6d3e666e29d02f2ba153addb0c457c5c",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange": "c5e65a7ab8b93f3b3b928d3a614dd5caa179ab1a5f26f8161a1ade9f08e6026c",
+        "TauCeti.Algebra.Module.Torsion.Basic": "5db48c947ea5513d504b542aa7b162f1e0c8a35528720394e0a395535cd29637",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.AlgClosed": "badba98294a96980d321d8f5818b5bf8f1a0a7db15fc6ff55385be6ccb92edb1",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Roots": "29b0891965be48be96a0665c6d40a72eb17caf3a13bea90e692b4aa774656990"
+      },
+      "artifacts": "51546bbbf416a10de9b84ae0918703255c19737c6f39026b2ca2f7e74c0b662f"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Verschiebung": {
+      "returncode": 0,
+      "sourceSha256": "129cf601b00158d7314237f0eea699c85a7047b22c2d6bdd6865fb812a241259",
+      "seconds": 8.53,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic": "3407a83094c9a738202d2bfff8ff97e9dfbc4dd11d0c28e10b7246f57054c59c",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap": "e0e484ffc02fc471871ddf5bb0444a1f1fcebd4a364f8d530562bf59e73801e5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity": "f50b85ea101d0536fb4bb04e40bcf9dfbf947764ce3d2e41174f5cf054b8b4ed",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation": "f0f9470e025c106af0b7050dc977f90544528a493e4a04e3668b33f9591fe2b9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Commute": "9501dcf934c95d8899e4f022dbaaba0281e6919e9bfb4f8eb38b7e7f1c1825f9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom": "23bda60071d949029abec9fecdd09145b147b79045ea699bcbfb23bba6881e85",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree": "81bd71bef6a267c39662e12cd6f47fa22cb620d640747b884d55fc2507299c93",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability": "6ad87054b090c1b14edd63ce974c70477cd0021401d54e6305c114bab5818cb1"
+      },
+      "artifacts": "905392df88faa7be0c9ae8688a56c4faf141267c4b4d24331729f9760bfe2c01"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Naturality": {
+      "returncode": 0,
+      "sourceSha256": "d3b4a6547e784123e12ca732639c2b5a62eb1470552c710452e2c844386a58f3",
+      "seconds": 7.29,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Basic": "5c0bf647e0000d1b90806ddb774381ef2dee9597e2f60ea6dd2518c68369f721",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic": "1e6751ab88e72a019619166344c3b44eeed1833b52b8fcf980287621a1728a01"
+      },
+      "artifacts": "44c5c2f8eef129ac5e8c718e079478bcc5b954546472218633923195113b4d58"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular": {
+      "returncode": 0,
+      "sourceSha256": "ff91467e7aadb77a64cd4c9b119f6206515a6692e0aea16703b25a319808423c",
+      "seconds": 9.44,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular": "51546bbbf416a10de9b84ae0918703255c19737c6f39026b2ca2f7e74c0b662f",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Verschiebung": "905392df88faa7be0c9ae8688a56c4faf141267c4b4d24331729f9760bfe2c01",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability": "0f5147f918ba51f4fb638dca7037256903bd1cb958dba506a92c48894cbf952a",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree": "81bd71bef6a267c39662e12cd6f47fa22cb620d640747b884d55fc2507299c93",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability": "6ad87054b090c1b14edd63ce974c70477cd0021401d54e6305c114bab5818cb1",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.BaseChange": "ee4f593acb236e21abb918f6d7b0eed61ef4728a0780690081d83ee76dd3e2f8",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Naturality": "44c5c2f8eef129ac5e8c718e079478bcc5b954546472218633923195113b4d58",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard": "9cc07ab21905c0de9b64e83336dcdfbb2fdd6c9cbac08c0dd373106c32c63f07"
+      },
+      "artifacts": "2fc9766a3a26d4ed91893748b03c9179d5e1bac50c37d5b37a5eb9bda59aef31"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Supersingular": {
+      "returncode": 0,
+      "sourceSha256": "6eca30779cba62357a679e192cb78a84b95d0ef27e46dd710b4e2db012ecbd26",
+      "seconds": 8.3,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential": "292cf2de4a06540428d7396bcdc10fad16693aaa0e5adde80e198bbf8a86b5e5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Dual": "c76b459a42b3f1dff24348273fe2157ba5a28788d831743f3c10a18ecbace4e2",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.PointCount": "7e90d3ddabce779e0bf6397859d6978be8d46466610f0c373443d600b56bf3f1",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular": "51546bbbf416a10de9b84ae0918703255c19737c6f39026b2ca2f7e74c0b662f",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.HasseBound": "bcd24966f14791063562e800424572b2c43a3403b3805800af6d96d3de9581fb",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Charpoly": "43ac080d747508579b9859576689cd9edc0e21a2bfc1156c077aa1ae62042406",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Differential": "b47098732b21c3b28f3e266cc7848a93a96fd295f93fa126fb64eb9d2f3d8a97",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential": "d4fed8879cb5d545652484a5d306612fab4a7080ca11b361c562f07b81216823",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp": "5d3fd7b975390c5851c81efd2a6e9e4a0bd1cdda9ff593545396b0ae39c69e46",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular": "2fc9766a3a26d4ed91893748b03c9179d5e1bac50c37d5b37a5eb9bda59aef31"
+      },
+      "artifacts": "b45c7476caa86f6a50293ffa9ae3ae0cfe3484cbae82fd7fd8685db1e888146c"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ordinary": {
+      "returncode": 0,
+      "sourceSha256": "73f38d80e1151fff10a7e3ecd0e712cb5989f8643e425a32a77a671384fd7b51",
+      "seconds": 7.86,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring": "9e5eb07d7d26c7c2597ec864602ce65b0dab690a781bdeadad3187835655a468",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular": "51546bbbf416a10de9b84ae0918703255c19737c6f39026b2ca2f7e74c0b662f",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular": "2fc9766a3a26d4ed91893748b03c9179d5e1bac50c37d5b37a5eb9bda59aef31",
+        "TauCeti.Algebra.Module.Torsion.Basic": "5db48c947ea5513d504b542aa7b162f1e0c8a35528720394e0a395535cd29637"
+      },
+      "artifacts": "c2b602197d88a0bb3ba2155a1b5fda7ca5cfb085b4347d05dcb7fbb2cd2714ad"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift": {
+      "returncode": 0,
+      "sourceSha256": "56541ac4a295a441b5a145f1133af2f7c4ad12b5ac6af9c49e55c9438f3b15df",
+      "seconds": 7.15,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval": "776371cfee6a6185b0161c6c7b0aa931ddfc0c6be10107a36b4b7e822f5af80e",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY": "d47a8048ae5712a29063f9672599b2e5e79f61d3caef9990aa5902cd881d2b93"
+      },
+      "artifacts": "257f141deddbf24c4720a951fb6e019345545423b1ac0b23b6c28eb66729c3f4"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Coordinates": {
+      "returncode": 0,
+      "sourceSha256": "e6db3a0239f1d0d7da6ce7c8a85e5f726b8ecdaa15a79167e6c5f5ad99616ee8",
+      "seconds": 9.0,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.FixedField": "9e31fae107920d3c29e0e558bc447751d67b4662d53dc673f093f52c9cb4b40e",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place": "79e5a3a3aa4520c9dadbfe63a4c5c25eabcd0d31985f9a32ff5d49a3e4f549d7"
+      },
+      "artifacts": "c4013130299c9d3a83582fa648286073e885939a69e31fc0dbaafa4f41b235f7"
+    },
+    "TauCeti.RingTheory.GradedAlgebra.Quotient": {
+      "returncode": 0,
+      "sourceSha256": "b579e762c51da1d3ab22e86079efc9c2c8ac2915019ebd8178b034e6987f2b67",
+      "seconds": 5.78,
+      "imports": {
+        "Mathlib.Algebra.GradedMonoid": "65b389baa4b383320bfeb48df7d4f0b950ff374c3c4667284738ffb893c578f1",
+        "Mathlib.RingTheory.Ideal.Quotient.Operations": "1456bf43f6455f9ade4843f2b3df3028e6d7c362ae28bf2da6d8497e0cdfbae5"
+      },
+      "artifacts": "1177804d0219150b7c2e30ae62155f0f0022b62e5ef18985f8167261b7de1046"
+    },
+    "TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient": {
+      "returncode": 0,
+      "sourceSha256": "4ef818920134b457bb6473408717522380bff0f3be165851045ee69fae4626c1",
+      "seconds": 6.08,
+      "imports": {
+        "Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal": "30bf6509dbae159cffdb3f8acd28ecfd96c5e6141c276528444ee5e8af144c93",
+        "TauCeti.RingTheory.GradedAlgebra.Quotient": "1177804d0219150b7c2e30ae62155f0f0022b62e5ef18985f8167261b7de1046"
+      },
+      "artifacts": "90c5b7ac066feb68bc6f2589ac8e9ea90a8470075d8690db471e31f1622b0b7c"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing": {
+      "returncode": 0,
+      "sourceSha256": "410ea8ee44ee2584c4b7e15315f5255b44697fde0494e039b7fdc54f004561d7",
+      "seconds": 7.24,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Basic": "b80408f8a82cbce54e8ec9fcb022a04f291b483d1fe441fa5a7a0216316f271c",
+        "Mathlib.RingTheory.FiniteType": "55e3d36c5a5272baf89000568ce56cda41c5cbb514ff43f491540c31e149ddab",
+        "Mathlib.RingTheory.MvPolynomial.Ideal": "9bd804c9e5227672283b0f5710c7604f773f4bc74807a029f101a87d16d3bdbc",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous": "ae6b16829711ba786120e562b20b7afa71aa6cce68b5e4fd98253ca17bf84d90",
+        "TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient": "90c5b7ac066feb68bc6f2589ac8e9ea90a8470075d8690db471e31f1622b0b7c"
+      },
+      "artifacts": "5d31e234c39b36bd7f76c0e93ccab66ecc057bf460bb665e865d1436bf68247d"
+    },
+    "TauCeti.Algebra.MvPolynomial.PDeriv": {
+      "returncode": 0,
+      "sourceSha256": "82aea3164242199a493a023e68c99abd4532dc4cf233a7c01e8c4c09d44127e8",
+      "seconds": 5.96,
+      "imports": {
+        "Mathlib.Algebra.MvPolynomial.PDeriv": "188a8d0e2355461fdc45e74f574bb8fc17aa2d08886b0f96f2d87d11415b912b"
+      },
+      "artifacts": "bf23b3a8d68138c261727ab26cbe272ab42013e00e1cee6160e5714018672aad"
+    },
+    "TauCeti.RingTheory.MvPolynomial.LinearSubst": {
+      "returncode": 0,
+      "sourceSha256": "e4b212fc1f9c24f5dc3e7f2cf9da64f8808e8acdb5606f2f92430f2a473f13aa",
+      "seconds": 7.17,
+      "imports": {
+        "Mathlib.LinearAlgebra.Matrix.Nondegenerate": "dfbeefd902ae65abd84376a87cd3bbe7775628f506dbe1117c9fed0097689ba5",
+        "Mathlib.RepresentationTheory.Basic": "f76f5359dd84608bf64246e66de120fd24b9c523ef68dd0c16e7e15909542d98",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous": "ae6b16829711ba786120e562b20b7afa71aa6cce68b5e4fd98253ca17bf84d90",
+        "TauCeti.Algebra.MvPolynomial.PDeriv": "bf23b3a8d68138c261727ab26cbe272ab42013e00e1cee6160e5714018672aad"
+      },
+      "artifacts": "94b48174eaa44e6208246ed3066d2d8daa6334a23534ba382664971369e3689b"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "29d300f5ecc71f488486e5c6a057a10dd9808426fea30affbd2cb2fec2e9c583",
+      "seconds": 7.62,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange": "a76e6f3e0d18cb5e5eae6d26078e18d77f7d393fa46eda911f489c233bbe5dad",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing": "5d31e234c39b36bd7f76c0e93ccab66ecc057bf460bb665e865d1436bf68247d",
+        "TauCeti.RingTheory.MvPolynomial.LinearSubst": "94b48174eaa44e6208246ed3066d2d8daa6334a23534ba382664971369e3689b",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange": "165dad5e84dc3f89abdd41c705e79cee34322909ae67ffa9e6bded2e87d8648a"
+      },
+      "artifacts": "9aa1188a076f17ebe4215a321a7da7d7246d77eb6f467db74d3bc3dc7391c2be"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "aca47567b51e81b68d9cde6022b47690ac3a82b85be6a86258edf327b9d4a042",
+      "seconds": 7.41,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point": "0ab581cfe855af23817688f7bf58e447429e6c52b4e542f9d07315109895dd6b",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.Basis": "bd8dc835173667c3c36389dfa717f9fe9c5523f6222389d44075c46ce7d9dee7",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval": "776371cfee6a6185b0161c6c7b0aa931ddfc0c6be10107a36b4b7e822f5af80e",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange": "165dad5e84dc3f89abdd41c705e79cee34322909ae67ffa9e6bded2e87d8648a",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange": "9aa1188a076f17ebe4215a321a7da7d7246d77eb6f467db74d3bc3dc7391c2be"
+      },
+      "artifacts": "0aa3aca85fbb5f3558d2c278630f68944146f07cb949fd4aa9bf18aecaa6571f"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Aut": {
+      "returncode": 0,
+      "sourceSha256": "ff2aa3ca84551ca577317f813b51945f088d524c4f91497d8a6ce71d3c23d329",
+      "seconds": 7.15,
+      "imports": {
+        "Mathlib.GroupTheory.SpecificGroups.Cyclic": "192fbc624cafd566ab37fa3896500aab65befd0839ad5c1687857ba208a16222",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange": "0365f3328ab485af2aa979c24121ceeb1a17797f6cba712a9c59d35503df80bc",
+        "Mathlib.Algebra.Polynomial.Roots": "d52458613758788d192cf21488b1186eb22564e143b24816230bdc8a1494ee42"
+      },
+      "artifacts": "75b303e14d35537cdaf8eeb57b90ed7ecda918e42cc5d192bd6791d772e8fd98"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.PoleOrder": {
+      "returncode": 0,
+      "sourceSha256": "ed09d865dd81b117f5b6aaba8179915f96f2fab6a12125b13af3828713f68bb8",
+      "seconds": 7.82,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique": "00b59c3743fc094441701e9c400522ef32c67ba7ed0f006f68b9f8629c4fc364"
+      },
+      "artifacts": "67c165549a5c6467a55a52991e9cc88b2a9293152b4d7f715ae2913bd1e7f4dd"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Units": {
+      "returncode": 0,
+      "sourceSha256": "cefd0471a65ecbf6ed394c59a2f6b52445fe1b0e9f51a6ed7497f1d9414a355d",
+      "seconds": 7.18,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation": "5c5093bda480c70ef3542f2097a6352cd9002b2562c442ef67480ab5170830a5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic": "abf2fd7dbdee668ed26b0bea0d1bcafea60d9f264c27f88a19f3dca2d4eeaa56"
+      },
+      "artifacts": "e2596687e7af78577750ff45b6bed3cc2208edd452889ae3f739e85c54451f37"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "5951b67169d67d936061cc1a32fe77384a4748ee8ac95d945c35eaaad105eb8b",
+      "seconds": 10.25,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange": "0aa3aca85fbb5f3558d2c278630f68944146f07cb949fd4aa9bf18aecaa6571f",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange": "c5e65a7ab8b93f3b3b928d3a614dd5caa179ab1a5f26f8161a1ade9f08e6026c",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Aut": "75b303e14d35537cdaf8eeb57b90ed7ecda918e42cc5d192bd6791d772e8fd98",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential": "292cf2de4a06540428d7396bcdc10fad16693aaa0e5adde80e198bbf8a86b5e5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic": "abf2fd7dbdee668ed26b0bea0d1bcafea60d9f264c27f88a19f3dca2d4eeaa56",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel": "f80f6c5cef53b4b3c0f16f677a5e0db820ec9df719027f53705c596939efbd77",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg": "49184cf2e84c0cc3bd30e1f9834d450c531e15168f9ddcb3ce105aceaa7d1370",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint": "83bbf0e7fc2d95d65292b64d3f95728142d5c7edf97f2e16d3748d4ca8965944",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation": "5c5093bda480c70ef3542f2097a6352cd9002b2562c442ef67480ab5170830a5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing": "fa84fa5d2db0de12d73b68782a0eac0ec77b3282d4ec6374f298492843f17021",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.PoleOrder": "67c165549a5c6467a55a52991e9cc88b2a9293152b4d7f715ae2913bd1e7f4dd",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval": "776371cfee6a6185b0161c6c7b0aa931ddfc0c6be10107a36b4b7e822f5af80e",
+        "TauCeti.RingTheory.Valuation.IsTrivialOn": "d3eeda6ddf35b6017d0fe10264472a4604685f6563f8b4b2fff8274365d136d2",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Units": "e2596687e7af78577750ff45b6bed3cc2208edd452889ae3f739e85c54451f37"
+      },
+      "artifacts": "9e4de81503bdc49e0c9fdcc1e474fa6a058d090e11c9d5e9084a8d4d62b6eca9"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "504e15003695e19b7ff104a3edd24f48a4d32623f05cbc1352be2e585ca1bae9",
+      "seconds": 8.31,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Basic": "0f4085ff4974356ff510ecd53a3015753f59ecc0ccd383f21a4818b64001a46a",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange": "9e4de81503bdc49e0c9fdcc1e474fa6a058d090e11c9d5e9084a8d4d62b6eca9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint": "a746e7c04ff2df3b98accf249a4f717401b59c07bcd37f4e7ce31a0071a06fa9"
+      },
+      "artifacts": "0c7aedc24ea8c9faeffd7ff4534b3befedd66e9d67ee87cee72c584f2a2c46ca"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Automorphism": {
+      "returncode": 0,
+      "sourceSha256": "0a2b56c470257742021ea3e40e9dba7f2958749020612c40e58d28abd2346882",
+      "seconds": 8.64,
+      "imports": {
+        "Mathlib.GroupTheory.Complement": "e8e5919b61a0e1517b14651757ee95c356452cb016bdff4d023801537e45d4cd",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place": "79e5a3a3aa4520c9dadbfe63a4c5c25eabcd0d31985f9a32ff5d49a3e4f549d7",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange": "0c7aedc24ea8c9faeffd7ff4534b3befedd66e9d67ee87cee72c584f2a2c46ca",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint": "a746e7c04ff2df3b98accf249a4f717401b59c07bcd37f4e7ce31a0071a06fa9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace": "4aa510e8b991214e6bf32dd1464b9405e8a0a4fdc41303912108a9d4ef09d638"
+      },
+      "artifacts": "4af5a90a22da70cfcf1b546e93fd4be2fa93e84f9b1c6c4c8020360eacf6aac3"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.FixedField": {
+      "returncode": 0,
+      "sourceSha256": "fe0e0b7a37f9b9ca1dd46d7e94ddbc58968a458a6c305a927530966eac8ee8cf",
+      "seconds": 9.72,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Coordinates": "c4013130299c9d3a83582fa648286073e885939a69e31fc0dbaafa4f41b235f7",
+        "TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula": "a9af14570f2bcd41aa9c25b48c6b3fc8508e539f55cceae185c5496b123598a3",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Automorphism": "4af5a90a22da70cfcf1b546e93fd4be2fa93e84f9b1c6c4c8020360eacf6aac3"
+      },
+      "artifacts": "811fe73991fdb6880049c35fe05dffcf90979302b5864ad80f46f9421504d55b"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation": {
+      "returncode": 0,
+      "sourceSha256": "3e6f689cdb594223dabd9e087d1c391d8a53c78240f2a25dc2d66fc1e456652c",
+      "seconds": 11.98,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift": "257f141deddbf24c4720a951fb6e019345545423b1ac0b23b6c28eb66729c3f4",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.FixedField": "811fe73991fdb6880049c35fe05dffcf90979302b5864ad80f46f9421504d55b",
+        "Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed": "104e4b215d0ec48e6a22ecb80809e0d22d03ced04cab7044e2857424bddda63c",
+        "Mathlib.RingTheory.Adjoin.Polynomial.Transcendental": "2564995a4ef8109d20603b191cd89dff9d63c09388861c2e17f138228ead5081",
+        "Mathlib.RingTheory.Valuation.IsTrivialOn": "e3254ea388e290115332c1ec6810c98c146d4a379d5490e3a50eced440c6b6cd",
+        "TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure": "159856cb47d6641719285d1ab6beb0361824fd5aece747b69da17a404a9d84b1"
+      },
+      "artifacts": "8ff4e85eb841215e79211a4f2a372bc082854445256d18d9096da4cb51f874ec"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular": {
+      "returncode": 0,
+      "sourceSha256": "3102b6afc25a744a4ec0d046fe9ccf029d3001009b936232e7e577734b22f69e",
+      "seconds": 7.67,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic": "e1dd1d0252083406bfdb6ae88b8f2735df27a7173aeb7e292807eb8ab9102dff",
+        "Mathlib.FieldTheory.Perfect": "f841646af92e4b18a7fc5266e7725319f6987fdf7d9fa6dad0e908b6ea0ef1a4",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Defs": "c396e6a95ab6e48062fad5fd9d63b0b0f58e95fad00eb863a59c9a7a85987c08",
+        "Mathlib.Algebra.CharP.Two": "65845a884ffd4cfa459071b30f60cf6a93f5228cd7c7e0b6badba4b6a4c8b68d",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Basic": "85e7cf42453af5a43f42c474e30a505ee12a0c0c165b1cdd7498a97a051be820",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange": "165dad5e84dc3f89abdd41c705e79cee34322909ae67ffa9e6bded2e87d8648a",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange": "0365f3328ab485af2aa979c24121ceeb1a17797f6cba712a9c59d35503df80bc"
+      },
+      "artifacts": "c9a29ebf8762f01990eaaad95173778a1fc39aca7adb26ca4a1e05bf597a7cd1"
+    },
+    "TauCeti.RingTheory.Valuation.Discrete.Frobenius": {
+      "returncode": 0,
+      "sourceSha256": "4f87ac269d8d95d5e4034fdb6f2de03235c8018b439da058718b2c6ead7d0ccd",
+      "seconds": 6.45,
+      "imports": {
+        "Mathlib.Algebra.CharP.Lemmas": "c5ac7ed53c880e43669500a7ff2daad901256570e4084096e77cd3be0536c82b",
+        "TauCeti.RingTheory.Valuation.Discrete.Order": "7699dee43cd11a05fb629a4a17c6cc83301b2cc90cbc4ff3b55695f523423159"
+      },
+      "artifacts": "4152f8c89b3c67933e1becb76c8ca745216932abc1370d9b34c35677571c5993"
+    },
+    "TauCeti.FieldTheory.FunctionField.Frobenius": {
+      "returncode": 0,
+      "sourceSha256": "5c32fc8b040f728912aa9a857bb9588fde7d9c01601b83485d4a7e1eba60f4ec",
+      "seconds": 7.49,
+      "imports": {
+        "TauCeti.FieldTheory.FunctionField.Differential.Kaehler": "f08ad57e30600288a82540f63b5635a6a3bb6bb60b90676c7f4027d69c0df06f",
+        "TauCeti.FieldTheory.FunctionField.Place.Basic": "93165f9d82935d6f756a3a70e2964bd3d285daaa0421cc7d0dbd1770584e3d5a",
+        "TauCeti.FieldTheory.RatFunc.PowerTower": "533508914193f684e60632de88c530a38ccbacbdb87536e51a3aa87b02cd2e7a",
+        "TauCeti.RingTheory.Valuation.Discrete.Frobenius": "4152f8c89b3c67933e1becb76c8ca745216932abc1370d9b34c35677571c5993"
+      },
+      "artifacts": "9528799213c3b6c462e58440424f8028f6157826dff4a2021754ef78cc5da953"
+    },
+    "TauCeti.FieldTheory.FunctionField.Place.Equiv": {
+      "returncode": 0,
+      "sourceSha256": "a423affce3e817c637251a2d5e32845c994a35b7fa6bfce489dd63a843cae8c9",
+      "seconds": 7.06,
+      "imports": {
+        "TauCeti.FieldTheory.FunctionField.Place.Basic": "93165f9d82935d6f756a3a70e2964bd3d285daaa0421cc7d0dbd1770584e3d5a"
+      },
+      "artifacts": "d0766ba9b2d0b4874e5b125ec98305b0fe472fbb412ec085d49fdc6848073b11"
+    },
+    "TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv": {
+      "returncode": 0,
+      "sourceSha256": "db6b868611df06fcadc673303860996f934523a695a8c08bffd09fad5e387a52",
+      "seconds": 7.73,
+      "imports": {
+        "TauCeti.FieldTheory.FunctionField.Place.Equiv": "d0766ba9b2d0b4874e5b125ec98305b0fe472fbb412ec085d49fdc6848073b11",
+        "TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus": "fe1f18f1fda6c3e76a0a5fcd2fca3e327a984d815460add9a666d6113a3844aa"
+      },
+      "artifacts": "a7533c32875e7d661726decb29e458d6accf6f51749e051dd44c74fbde17bef2"
+    },
+    "TauCeti.FieldTheory.FunctionField.Consequences.GenusZero": {
+      "returncode": 0,
+      "sourceSha256": "95bae5c75be286cd7bf0eed274609c07d86ea2520ed9c29e164c8f023af631ae",
+      "seconds": 8.14,
+      "imports": {
+        "TauCeti.FieldTheory.FunctionField.Consequences.HighDegree": "08856c826dccb7e934e34724e8e26d1d4d168a1c7a46bd685936b6beb556737d",
+        "TauCeti.FieldTheory.FunctionField.Frobenius": "9528799213c3b6c462e58440424f8028f6157826dff4a2021754ef78cc5da953",
+        "TauCeti.FieldTheory.IntermediateField.Adjoin.Basic": "cea20cf9bd5e26b9944c05bcfeff49946b0f7fde1e9167d388e665d637cb93c2",
+        "Mathlib.FieldTheory.RatFunc.Luroth": "d9d9537392cdf61c0bd2ddeab427e88dc0b634864b5209b1a5b2536fbc165862",
+        "TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv": "a7533c32875e7d661726decb29e458d6accf6f51749e051dd44c74fbde17bef2",
+        "TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc": "5db7e86318c56efd731a551924d867ff1102a53b6e57be13a0f9003571e72d99"
+      },
+      "artifacts": "ec21e52794d81e23d8b711a7eb4f5a376d4d6cc6ce3ccde5666b9e4a81954bf6"
+    },
+    "TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation": {
+      "returncode": 0,
+      "sourceSha256": "a8df0d850e89228966350e74f47779bc4173cf036d3c8458a4ebc815b2af6bfd",
+      "seconds": 9.06,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic": "e1dd1d0252083406bfdb6ae88b8f2735df27a7173aeb7e292807eb8ab9102dff",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.Basic": "ab2f94eaa771c61d98264e63ca28c2a7b15202e301e472d18d9fb3494fcd049f",
+        "TauCeti.FieldTheory.FunctionField.Place.Map": "a64ae5240dd9ee02f9380ae307bcf56e45e96e9bb9bf543ee40fdd886851d334"
+      },
+      "artifacts": "5eecc4bedf1dc36f8f9f1040c9215ce3aaa973e05a80bda273e7e85a0f915877"
+    },
+    "TauCeti.FieldTheory.FunctionField.Elliptic.VariableChange": {
+      "returncode": 0,
+      "sourceSha256": "9b8107d30a85ef5b2be31980c6dca32a2a3c940d2f3b7030f66938d17e8baa31",
+      "seconds": 7.87,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange": "165dad5e84dc3f89abdd41c705e79cee34322909ae67ffa9e6bded2e87d8648a",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation": "5eecc4bedf1dc36f8f9f1040c9215ce3aaa973e05a80bda273e7e85a0f915877"
+      },
+      "artifacts": "35edd0adb58311b69c0c6514d337880bba3d4394da13d5990afd2521aaf65abb"
+    },
+    "TauCeti.FieldTheory.FunctionField.Elliptic.NormalForm": {
+      "returncode": 0,
+      "sourceSha256": "28d707918cbcaa99e508f6631cfaec915a2cb4ebb3b9a266e387b3c7e5913ef7",
+      "seconds": 7.67,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.NormalForms": "d351484c188ed832283aad21305f7fac2e46b8dc907ce97da612ed7743667c73",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.VariableChange": "35edd0adb58311b69c0c6514d337880bba3d4394da13d5990afd2521aaf65abb"
+      },
+      "artifacts": "d344f91537d8c5a79caf63cc629c56321ce362c4e3c63b0a375fb369b426b962"
+    },
+    "TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular": {
+      "returncode": 0,
+      "sourceSha256": "3d0a7778496e655952276d3396b6de5e89ec865de3c3d71da490036351fb0cfc",
+      "seconds": 8.29,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular": "c9a29ebf8762f01990eaaad95173778a1fc39aca7adb26ca4a1e05bf597a7cd1",
+        "TauCeti.FieldTheory.FunctionField.Consequences.GenusZero": "ec21e52794d81e23d8b711a7eb4f5a376d4d6cc6ce3ccde5666b9e4a81954bf6",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.NormalForm": "d344f91537d8c5a79caf63cc629c56321ce362c4e3c63b0a375fb369b426b962"
+      },
+      "artifacts": "65473fd9c89f8d02bf8b581f4699304de4f2404118fd86c0f925535ea9c8f474"
+    },
+    "TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model": {
+      "returncode": 0,
+      "sourceSha256": "876e3c001e227713a8e02b0e8ec740236390abd7c13a91de4b96c0a454d460b8",
+      "seconds": 7.53,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus": "1ad8cea2acc7bf86941adae485d2d8fd29acc400bd58d28870876dfe7509ec54",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift": "257f141deddbf24c4720a951fb6e019345545423b1ac0b23b6c28eb66729c3f4",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular": "65473fd9c89f8d02bf8b581f4699304de4f2404118fd86c0f925535ea9c8f474",
+        "TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv": "a7533c32875e7d661726decb29e458d6accf6f51749e051dd44c74fbde17bef2"
+      },
+      "artifacts": "8beb93c89b7b5921e2870815e44ee2a518d08ad2e66fb0c196fb04d3d2b1cf90"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic": {
+      "returncode": 0,
+      "sourceSha256": "38ac5437200bc53139e5af2b733b3709bc1a74aafc03ffa9a9e74017ddb13935",
+      "seconds": 7.82,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic": "1e6751ab88e72a019619166344c3b44eeed1833b52b8fcf980287621a1728a01",
+        "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure": "13aa93d9b6ccfc795d79ce6903e807bd6d3e666e29d02f2ba153addb0c457c5c",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus": "1ad8cea2acc7bf86941adae485d2d8fd29acc400bd58d28870876dfe7509ec54",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular": "65473fd9c89f8d02bf8b581f4699304de4f2404118fd86c0f925535ea9c8f474",
+        "TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model": "8beb93c89b7b5921e2870815e44ee2a518d08ad2e66fb0c196fb04d3d2b1cf90"
+      },
+      "artifacts": "51b4881b6bafde7937a538bbfab75b74cee9b13e6d7576a04e8e05c16296b0ac"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny": {
+      "returncode": 0,
+      "sourceSha256": "b27a039cc4668eb96b9af51b9416916f94058b9339d8e0648d1814239f8adffa",
+      "seconds": 8.71,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation": "5c5093bda480c70ef3542f2097a6352cd9002b2562c442ef67480ab5170830a5",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel": "f0ad38866581ce415e5ae1a17d74a1e38762f3453c7cd86c9abb6d5c8b160c59",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation": "8ff4e85eb841215e79211a4f2a372bc082854445256d18d9096da4cb51f874ec",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic": "51b4881b6bafde7937a538bbfab75b74cee9b13e6d7576a04e8e05c16296b0ac"
+      },
+      "artifacts": "5d0aa962862f1d293fd683d636f000ddd19d263c533b8ff70e28d6da4c56a146"
+    },
+    "TauCeti.FieldTheory.Galois.Basic": {
+      "returncode": 0,
+      "sourceSha256": "c60ef28bdc270c450476551b4504f28c51aa75f9d2ad7e552b6e5e8603b92a37",
+      "seconds": 6.6,
+      "imports": {
+        "Mathlib.FieldTheory.Galois.Basic": "ffa2f7e51b054dfccf90130debc45e892e1c6794462cebddd5c457fc146f8d56"
+      },
+      "artifacts": "9140ad5a788b8be8c90584616b46ee7246e8b8f8e82fa6862abba89e039616a8"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent": {
+      "returncode": 0,
+      "sourceSha256": "e7136234d3f7d97a070cf39d09fa1ff555c3bd82b9abf053baac082ef4336a1b",
+      "seconds": 6.63,
+      "imports": {
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point": "0ab581cfe855af23817688f7bf58e447429e6c52b4e542f9d07315109895dd6b",
+        "Mathlib.FieldTheory.Galois.Infinite": "9d53f94eefb778867ef8c7a84f9cff9a4bc4f62f82540266b508cb1307020668",
+        "TauCeti.FieldTheory.Galois.Basic": "9140ad5a788b8be8c90584616b46ee7246e8b8f8e82fa6862abba89e039616a8"
+      },
+      "artifacts": "78a8aedc67e5f049816645b08a399be838e946a0eae01ad27f45d9d0f3b20e91"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Descent": {
+      "returncode": 0,
+      "sourceSha256": "87f871af971a080e893f868133e2b1f06dc630492dcec6626f5268bb49845e67",
+      "seconds": 19.62,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Galois.Basic": "f4976f863db40c6bbeec4ab068f6bff996917b22b8dfd81f12959cce0920c036",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent": "78a8aedc67e5f049816645b08a399be838e946a0eae01ad27f45d9d0f3b20e91",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation": "8ff4e85eb841215e79211a4f2a372bc082854445256d18d9096da4cb51f874ec"
+      },
+      "artifacts": "96e3dc730fb2519d6082780e0dfd4aeebcc4b0461d8004dba586ef287d94120d"
+    },
+    "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Exhaustive": {
+      "returncode": 0,
+      "sourceSha256": "4a192b8e4801760d8b88788b762b2e3e70839412b7b1264db2636e8a2b4ece88",
+      "seconds": 7.68,
+      "imports": {
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel": "95ab2fa97faef5ff6cc33c8b642d5b4cc720d1ccee42fa34999b9b03b089a96f",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation": "f0f9470e025c106af0b7050dc977f90544528a493e4a04e3668b33f9591fe2b9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange": "9e4de81503bdc49e0c9fdcc1e474fa6a058d090e11c9d5e9084a8d4d62b6eca9",
+        "TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny": "5d0aa962862f1d293fd683d636f000ddd19d263c533b8ff70e28d6da4c56a146"
+      },
+      "artifacts": "33678d8185fea24e248775a78565ca2d9bf72b531bb300ca693afcf3309390c9"
+    }
+  }
+}

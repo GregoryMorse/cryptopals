@@ -1,0 +1,12 @@
+import RC4L2Concrete
+
+#print axioms Cryptopals.RC4L2Concrete.z16_reference_first
+#print axioms Cryptopals.RC4L2Concrete.z32_reference_first
+#print axioms Cryptopals.RC4L2Concrete.z16_reference_second
+#print axioms Cryptopals.RC4L2Concrete.z32_reference_second
+#print axioms Cryptopals.RC4L2Concrete.empirical_reference_interior
+
+#print axioms Cryptopals.RC4L2Concrete.z16_reference_first_l2_transfer
+#print axioms Cryptopals.RC4L2Concrete.z32_reference_first_l2_transfer
+#print axioms Cryptopals.RC4L2Concrete.z16_reference_second_l2_transfer
+#print axioms Cryptopals.RC4L2Concrete.z32_reference_second_l2_transfer

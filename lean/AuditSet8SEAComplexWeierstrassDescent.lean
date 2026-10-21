@@ -1,0 +1,7 @@
+import SEAComplexWeierstrassDescent
+
+#print axioms Cryptopals.SEAComplexWeierstrassDescent.quotientP
+#print axioms Cryptopals.SEAComplexWeierstrassDescent.quotientPDerivative
+#print axioms Cryptopals.SEAComplexWeierstrassDescent.quotientP_mk
+#print axioms Cryptopals.SEAComplexWeierstrassDescent.quotientPDerivative_mk
+#print axioms Cryptopals.SEAComplexWeierstrassDescent.quotient_curve_equation_of_ne_zero

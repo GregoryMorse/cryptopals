@@ -1,0 +1,10 @@
+import SEAThreeEtaLineEquation
+
+#print axioms Cryptopals.SEAThreeEtaLineEquation.tate_change_r
+#print axioms Cryptopals.SEAThreeEtaLineEquation.tate_source_x_scale
+#print axioms Cryptopals.SEAThreeEtaLineEquation.tate_source_A_scale
+#print axioms Cryptopals.SEAThreeEtaLineEquation.tate_eta_identity
+#print axioms Cryptopals.SEAThreeEtaLineEquation.source_eta_equation
+#print axioms Cryptopals.SEAThreeEtaLineEquation.source_eta_denominator_nonzero
+#print axioms Cryptopals.SEAThreeEtaLineEquation.same_source_line_implies_same_eta
+#print axioms Cryptopals.SEAThreeEtaLineEquation.distinct_eta_roots_distinct_lines

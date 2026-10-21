@@ -1,0 +1,3 @@
+import SEAThreeEtaFrobeniusCoordinate
+
+#print axioms Cryptopals.SEAThreeEtaFrobeniusCoordinate.eta_coordinate_naturality

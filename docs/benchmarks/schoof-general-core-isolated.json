@@ -1,0 +1,80 @@
+{
+  "recordedAtUtc": "2026-10-15T22:14:25.947193+00:00",
+  "scope": "General separability, kernel cardinality, coordinate Frobenius, characteristic polynomial and Hasse; isolated candidate, ordinary project integration pending",
+  "memoryCapMiB": 2048,
+  "passed": true,
+  "modulesCompiled": 381,
+  "commit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "compatibilityPatches": {
+    "TauCeti/FieldTheory/Galois/FixedField.lean": {
+      "originalGitBlob": "2ec9b3e4f18d2237d7d60c6a57f2ab60a2514249",
+      "patchedSha256": "9df47311062047628de3b42d44e8055699b01eab526108602ee2a6d69dd11d14",
+      "reason": "The local Mathlib lacks a newer simp lemma. The coercion equality is definitional, so use the hypothesis directly. The mathematical statement is unchanged.",
+      "before": "      simpa only [coe_fixingSubgroupEquiv_symm_apply] using\n        hx _ (E.fixingSubgroupEquiv.symm \u03c3).2",
+      "after": "      exact hx _ (E.fixingSubgroupEquiv.symm \u03c3).2",
+      "diff": "--- upstream/TauCeti/FieldTheory/Galois/FixedField.lean\n+++ local/TauCeti/FieldTheory/Galois/FixedField.lean\n@@ -133,8 +133,7 @@\n   \u00b7 intro x hx\n     rw [mem_fixedField_iff] at hx\n     have hfixed (\u03c3 : M \u2243\u2090[E] M) : \u03c3 x = x := by\n-      simpa only [coe_fixingSubgroupEquiv_symm_apply] using\n-        hx _ (E.fixingSubgroupEquiv.symm \u03c3).2\n+      exact hx _ (E.fixingSubgroupEquiv.symm \u03c3).2\n     obtain \u27e8y, rfl\u27e9 := (InfiniteGalois.mem_range_algebraMap_iff_fixed (k := E) x).mpr hfixed\n     exact y.2\n   \u00b7 exact (le_iff_le _ _).mpr le_rfl\n"
+    },
+    "TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean": {
+      "originalGitBlob": "2bd18d273476130fb828b78df30a60f7b14feab4",
+      "patchedSha256": "37ba0cea75c12b68dabd37b37a0dd7347fc107d663dc786ac0aa6351ed837b1d",
+      "reason": "The local Mathlib lacks X_mem_nonZeroDivisors. The needed conclusion is only X != 0, obtained by its unit coefficient. The statement and coefficient ring are unchanged.",
+      "before": "    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors",
+      "after": "Three explicit coefficient-at-variable contradictions, using the same variable as each nonzero goal.",
+      "diff": "--- upstream/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean\n+++ local/TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean\n@@ -587,11 +587,17 @@\n   have hc\u2083 : constantCoeff (X (Sum.inr (Sum.inr ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) = 0 :=\n     constantCoeff_X _\n   have h10 : (X (Sum.inl ()) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inl ()) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h20 : (X (Sum.inr (Sum.inl ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inr (Sum.inl ())) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h30 : (X (Sum.inr (Sum.inr ())) : MvPowerSeries (Unit \u2295 Unit \u2295 Unit) R) \u2260 0 :=\n-    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors\n+    fun zero => by\n+      have coefficient := congrArg (coeff (Finsupp.single (Sum.inr (Sum.inr ())) 1)) zero\n+      simpa only [coeff_index_single_self_X, map_zero, one_ne_zero] using coefficient\n   have h\u03c71 := subst_coordSpecialize_X_self (O := R) (Sum.inl () : Unit \u2295 Unit \u2295 Unit)\n   have h\u03c72 := subst_coordSpecialize_X_of_ne (O := R)\n     (i := (Sum.inl () : Unit \u2295 Unit \u2295 Unit)) (j := Sum.inr (Sum.inl ())) (by simp)\n"
+    },
+    "TauCeti/RingTheory/DedekindDomain/Different/Basic.lean": {
+      "originalGitBlob": "f0a2b64c4c27da0512341631b75f801a4869e051",
+      "patchedSha256": "a62c4256ed54d5640bec268b051960d9ed3938766a295efdbb20dabb50a79ac5",
+      "reason": "Use the local Mathlib spelling of the same existing trace criterion. Its statement and arguments agree.",
+      "before": "not_dvd_differentIdeal_of_intTrace_notMem",
+      "after": "not_dvd_differentIdeal_of_intTrace_not_mem",
+      "diff": "--- upstream/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean\n+++ local/TauCeti/RingTheory/DedekindDomain/Different/Basic.lean\n@@ -179,7 +179,7 @@\n nonzero ideal `p` of `A`, then `I` divides `differentIdeal A B` exactly when the integral trace\n carries the complement `Q` into `p`.\n \n-This upgrades Mathlib's one-way `not_dvd_differentIdeal_of_intTrace_notMem` to an equivalence.\n+This upgrades Mathlib's one-way `not_dvd_differentIdeal_of_intTrace_not_mem` to an equivalence.\n The converse direction adapts the argument that Mathlib runs inline in\n `pow_sub_one_dvd_differentIdeal_aux` and `dvd_differentIdeal_of_not_isSeparable`\n (`Mathlib/RingTheory/DedekindDomain/Different.lean`, Andrew Yang). -/\n@@ -189,7 +189,7 @@\n     I \u2223 differentIdeal A B \u2194 \u2200 x \u2208 Q, Algebra.intTrace A B x \u2208 p := by\n   refine \u27e8fun hdvd x hx \u21a6 ?_, fun htr \u21a6 ?_\u27e9\n   \u00b7 by_contra hx'\n-    exact not_dvd_differentIdeal_of_intTrace_notMem A I Q hIQ x hx hx' hdvd\n+    exact not_dvd_differentIdeal_of_intTrace_not_mem A I Q hIQ x hx hx' hdvd\n   let K := FractionRing A\n   let L := FractionRing B\n   have hp' : Ideal.map (algebraMap A B) p \u2260 \u22a5 :=\n"
+    },
+    "TauCeti/FieldTheory/IsSepClosed.lean": {
+      "originalGitBlob": "e925ac39620dbf971d560f5426ecd5f095690bc8",
+      "patchedSha256": "a48756cc3297925888987158301d52d431b0b8a8b794f947484e5903bf78be63",
+      "reason": "The local Mathlib names the same square-root existence theorem exists_eq_mul_self. Its existential statement is definitionally IsSquare; the NeZero two hypothesis is already supplied. No mathematical statement is changed.",
+      "before": "IsSepClosed.isSquare (discrim a b c)",
+      "after": "IsSepClosed.exists_eq_mul_self (discrim a b c)",
+      "diff": "--- upstream/TauCeti/FieldTheory/IsSepClosed.lean\n+++ local/TauCeti/FieldTheory/IsSepClosed.lean\n@@ -87,7 +87,7 @@\n       (by exact_mod_cast h2) le_rfl (h.resolve_left (not_not_intro h2))\n     exact \u27e8x, by linear_combination hx\u27e9\n   \u00b7 have : NeZero (2 : K) := \u27e8h2\u27e9\n-    exact exists_quadratic_eq_zero ha (IsSepClosed.isSquare (discrim a b c))\n+    exact exists_quadratic_eq_zero ha (IsSepClosed.exists_eq_mul_self (discrim a b c))\n \n /-- **A separable closure of `K` is a separable closure of every intermediate extension `L`**:\n separable closedness is a property of the field alone, and separability over `K` implies\n"
+    }
+  },
+  "auditSourceSha256": "122b6f51e78dab97c07db6f1a50446956642986ea85587fb9a8ef94a3734408b",
+  "dependencies": {
+    "WeierstrassCurve.separable_pre\u03a8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TauCeti.Isogeny.card_ker_mulByIntIsogeny_of_isAlgClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TauCeti.Isogeny.ofIsogeny_frobeniusIsogeny_comp_ofIsogeny_frobeniusIsogeny": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TauCeti.Isogeny.Hom.pointMap_ofIsogeny_baseChangeFrobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.frobeniusTrace_eq_card_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.frobeniusTrace_sq_le_four_mul_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.hasse_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

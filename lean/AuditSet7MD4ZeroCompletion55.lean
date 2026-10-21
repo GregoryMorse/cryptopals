@@ -1,0 +1,10 @@
+import MD4ZeroCompletion55
+
+#print axioms Cryptopals.MD4ZeroCompletion55.zero_source_prepared
+#print axioms Cryptopals.MD4ZeroCompletion55.first_trial_is_candidate
+#print axioms Cryptopals.MD4ZeroCompletion55.prepared_fails_early_tail
+#print axioms Cryptopals.MD4ZeroCompletion55.candidate_passes_tail
+#print axioms Cryptopals.MD4ZeroCompletion55.first_index_passes
+#print axioms Cryptopals.MD4ZeroCompletion55.search_selects_first
+#print axioms Cryptopals.MD4ZeroCompletion55.zero_source_selects_collision
+#print axioms Cryptopals.MD4ZeroCompletion55.zero_source_checked_collision

@@ -1,0 +1,9 @@
+import GCM64MooreInterpolation
+
+#print axioms Cryptopals.GCM64MooreInterpolation.additive_zero_on_binary_spanN
+#print axioms Cryptopals.GCM64MooreInterpolation.binarySubsetSumN_square_injective
+#print axioms Cryptopals.GCM64MooreInterpolation.binarySubsetSumN_injective_of_linearIndependent
+#print axioms Cryptopals.GCM64MooreInterpolation.moorePolynomialN_coefficients_zero
+#print axioms Cryptopals.GCM64MooreInterpolation.mooreEvaluation_surjective
+#print axioms Cryptopals.GCM64MooreInterpolation.shiftedMooreEvaluation_surjective
+#print axioms Cryptopals.GCM64MooreInterpolation.shiftedMooreObservable_surjective

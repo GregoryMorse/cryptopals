@@ -1,0 +1,3 @@
+import SEAElkiesCanonicalConstant
+
+#print axioms Cryptopals.SEAElkiesCanonicalConstant.cyclic_log_derivative_constant

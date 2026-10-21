@@ -1,0 +1,13 @@
+import SEAEtaPrimeCosets
+
+#print axioms Cryptopals.SEAEtaPrimeCosets.ST_lower_left
+#print axioms Cryptopals.SEAEtaPrimeCosets.prime_coset_cover
+#print axioms Cryptopals.SEAEtaPrimeCosets.ordinary_reps_distinct
+#print axioms Cryptopals.SEAEtaPrimeCosets.ordinary_rep_not_gamma0
+#print axioms Cryptopals.SEAEtaPrimeCosets.prime_coset_cover_quotient
+#print axioms Cryptopals.SEAEtaPrimeCosets.quotient_ordinary_reps_distinct
+#print axioms Cryptopals.SEAEtaPrimeCosets.quotient_identity_ne_ordinary
+#print axioms Cryptopals.SEAEtaPrimeCosets.proposed_coset_surjective
+#print axioms Cryptopals.SEAEtaPrimeCosets.proposed_coset_injective
+#print axioms Cryptopals.SEAEtaPrimeCosets.primeCosetEquiv
+#print axioms Cryptopals.SEAEtaPrimeCosets.prime_coset_card

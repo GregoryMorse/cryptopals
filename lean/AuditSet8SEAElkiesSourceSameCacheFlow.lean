@@ -1,0 +1,8 @@
+import SEAElkiesSourceSameCacheFlow
+
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.cachedSame_erased
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.sourceSame_eq_sourceCall
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.cachedSame_sourceCall
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.cachedSame_sourceReturn
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.first_split_iff
+#print axioms Cryptopals.SEAElkiesSourceSameCacheFlow.first_split_is_source_operand

@@ -1,0 +1,4 @@
+import SEAElkiesFiniteParameterTransport
+
+#print axioms Cryptopals.SEAElkiesFiniteParameterTransport.inverse_density_prefix
+#print axioms Cryptopals.SEAElkiesFiniteParameterTransport.inverse_zmod_density_prefix

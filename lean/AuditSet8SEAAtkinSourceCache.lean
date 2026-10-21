@@ -1,0 +1,7 @@
+import SEAAtkinSourceCache
+
+#print axioms Cryptopals.SEAAtkinSourceCache.source_tower_at_root
+#print axioms Cryptopals.SEAAtkinSourceCache.source_compose_acts_as
+#print axioms Cryptopals.SEAAtkinSourceCache.source_scan_bits_acts_as
+#print axioms Cryptopals.SEAAtkinSourceCache.source_power_at_root
+#print axioms Cryptopals.SEAAtkinSourceCache.checked_source_root_has_exact_frobenius_orbit

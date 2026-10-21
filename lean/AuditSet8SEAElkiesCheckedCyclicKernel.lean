@@ -1,0 +1,3 @@
+import SEAElkiesCheckedCyclicKernel
+
+#print axioms Cryptopals.SEAElkiesCheckedCyclicKernel.accepted_identifies_cyclic_kernel

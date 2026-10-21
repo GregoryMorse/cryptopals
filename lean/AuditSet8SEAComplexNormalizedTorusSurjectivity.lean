@@ -1,0 +1,4 @@
+import SEAComplexNormalizedTorusSurjectivity
+
+#print axioms Cryptopals.SEAComplexNormalizedTorusSurjectivity.normalizedTorusPoint_surjective
+#print axioms Cryptopals.SEAComplexNormalizedTorusSurjectivity.normalizedTorusPoint_bijective

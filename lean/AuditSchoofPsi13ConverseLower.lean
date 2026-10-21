@@ -1,0 +1,9 @@
+import SchoofPsi13ConverseTriple
+
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_small_multiples_nonzero
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_nonvertical
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_psi3_nonzero
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_psi4_nonzero
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_psi5_nonzero
+#print axioms Cryptopals.SchoofPsi13ConverseLower.thirteen_torsion_psi7_nonzero
+#print axioms Cryptopals.SchoofPsi13ConverseTriple.thirteen_torsion_psi6_nonzero

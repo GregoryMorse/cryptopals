@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "memoryCapMiB": 2048,
+  "theorems": [
+    "WeierstrassCurve.zsmul_point_eq_smulEval",
+    "WeierstrassCurve.zsmul_eq_zero_of_evalEval_\u03c8_eq_zero",
+    "WeierstrassCurve.evalEval_\u03c8_eq_zero_of_zsmul_eq_zero",
+    "Cryptopals.SchoofDivisionRoots.odd_root_iff_torsion",
+    "Cryptopals.SchoofDivisionRoots.integer_odd_root_iff_torsion",
+    "Cryptopals.SchoofDivisionRoots.geometry_from_group_scan"
+  ],
+  "scope": "Isolated candidate; not yet a current Lake target",
+  "upstreamCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "localMathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compilerProbe": {
+    "scope": "Isolated compatibility probe against the project's existing Mathlib",
+    "memoryCapMiB": 2048,
+    "passed": true,
+    "modules": [
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass",
+        "returncode": 0,
+        "seconds": 15.96
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp",
+        "returncode": 0,
+        "seconds": 12.14
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.Basic",
+        "returncode": 0,
+        "seconds": 10.7
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant",
+        "returncode": 0,
+        "seconds": 12.98
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Recurrence",
+        "returncode": 0,
+        "seconds": 9.21
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Transfer",
+        "returncode": 0,
+        "seconds": 8.46
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.SignEquivariance",
+        "returncode": 0,
+        "seconds": 8.98
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Descent",
+        "returncode": 0,
+        "seconds": 14.07
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Universal",
+        "returncode": 0,
+        "seconds": 10.71
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Elementary",
+        "returncode": 0,
+        "seconds": 9.99
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Ext",
+        "returncode": 0,
+        "seconds": 11.13
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.NormEDS",
+        "returncode": 0,
+        "seconds": 11.41
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS",
+        "returncode": 0,
+        "seconds": 11.64
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.Universal",
+        "returncode": 0,
+        "seconds": 15.23
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.ComplAux",
+        "returncode": 0,
+        "seconds": 9.21
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Complement",
+        "returncode": 0,
+        "seconds": 12.18
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.NormEDS",
+        "returncode": 0,
+        "seconds": 11.08
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.Six",
+        "returncode": 0,
+        "seconds": 9.3
+      },
+      {
+        "name": "TauCeti.NumberTheory.EllipticDivisibilitySequence.ReducedInvariant",
+        "returncode": 0,
+        "seconds": 12.29
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega",
+        "returncode": 0,
+        "seconds": 13.62
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal",
+        "returncode": 0,
+        "seconds": 12.78
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval",
+        "returncode": 0,
+        "seconds": 15.05
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Eval",
+        "returncode": 0,
+        "seconds": 12.19
+      },
+      {
+        "name": "TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul",
+        "returncode": 0,
+        "seconds": 16.83
+      }
+    ]
+  }
+}

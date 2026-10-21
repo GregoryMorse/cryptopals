@@ -1,0 +1,3 @@
+import SEAComplexEtaMarkedInvariant
+
+#print axioms Cryptopals.SEAComplexEtaMarkedInvariant.quotient_eta_gamma0_invariant

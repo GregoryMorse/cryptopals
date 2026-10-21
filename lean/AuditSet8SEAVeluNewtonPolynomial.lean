@@ -1,0 +1,5 @@
+import SEAVeluNewtonPolynomial
+
+#print axioms Cryptopals.SEAVeluNewtonPolynomial.reverse_kernel_coeff
+#print axioms Cryptopals.SEAVeluNewtonPolynomial.reversed_kernel_newton_sums
+#print axioms Cryptopals.SEAVeluNewtonPolynomial.polynomial_head_target

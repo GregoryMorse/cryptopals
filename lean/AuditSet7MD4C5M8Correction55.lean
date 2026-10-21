@@ -1,0 +1,21 @@
+import MD4C5M8Correction55
+
+#print axioms Cryptopals.MD4C5M8Correction55.signed_first_three_toggles_one_bit
+
+#print axioms Cryptopals.MD4C5M8Correction55.signed_m8_toggles_one_a3_bit
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_rejoins_first_round
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_a3_exact_bit
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_preserves_early_prefix
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_replays_other_first_round_output
+#print axioms Cryptopals.MD4C5M8Correction55.forward_c5_signed_bit_flips
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_preserves_through_d5
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_c5_output
+#print axioms Cryptopals.MD4C5M8Correction55.original_c5_output
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_c5_bit_flips
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_c5_bit29_flips
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_c5_bit30_flips
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_meets_c5_bit29
+#print axioms Cryptopals.MD4C5M8Correction55.corrected_meets_c5_bit30
+#print axioms Cryptopals.MD4C5M8Correction55.prepared_bit29_exact_fixture
+#print axioms Cryptopals.MD4C5M8Correction55.prepared_bit29_round_trip
+#print axioms Cryptopals.MD4C5M8Correction55.generated_bit30_exact_fixture

@@ -1,0 +1,5 @@
+import RC4ReferenceGenericRecovery
+
+#print axioms Cryptopals.RC4ReferenceGenericRecovery.wrong_or_no_certificate_le_missing_margin
+
+#print axioms Cryptopals.RC4ReferenceGenericRecovery.guarded_wrong_or_no_certificate_129

@@ -1,0 +1,181 @@
+{
+  "recordedAtUtc": "2026-10-15T23:01:02.757730+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SchoofGeneralTorsion": 2048,
+    "SchoofGeneralFrobenius": 2048,
+    "SchoofPrimeResidue": 2048,
+    "SchoofGeneralSource": 2048,
+    "SchoofPrimeSearch": 2048,
+    "SchoofAuxiliaryPrefix": 2304,
+    "SchoofAutomaticSource": 2048
+  },
+  "compilerMeasurements": {
+    "SchoofPrimeSearch": {
+      "module": "SchoofPrimeSearch",
+      "sourceSha256": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.2,
+      "peakObservedWorkingSetMiB": 1135.56,
+      "peakObservedPrivateCommitMiB": 3860.79
+    },
+    "SchoofAuxiliaryPrefix": {
+      "module": "SchoofAuxiliaryPrefix",
+      "sourceSha256": "759dc224c364bdcae9d6bd0c017ea8dadf562160d4a8bc1da266328515ab24df",
+      "memoryCapMiB": 2304,
+      "returncode": 0,
+      "wallSeconds": 10.32,
+      "peakObservedWorkingSetMiB": 2059.9,
+      "peakObservedPrivateCommitMiB": 4884.72
+    },
+    "SchoofAutomaticSource": {
+      "module": "SchoofAutomaticSource",
+      "sourceSha256": "9a86042fa036d2ca3b3c298d0c5f8a7b0c2ee9a0948ad15553d6cc25e21c2863",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 10.43,
+      "peakObservedWorkingSetMiB": 2037.68,
+      "peakObservedPrivateCommitMiB": 4858.76
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SchoofGeneralTorsion",
+    "SchoofGeneralFrobenius",
+    "SchoofPrimeResidue",
+    "SchoofGeneralSource",
+    "SchoofPrimeSearch",
+    "SchoofAuxiliaryPrefix",
+    "SchoofAutomaticSource"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SchoofGeneralTorsion.lean": "46a0e2f44a21ee324f494cb556e6c4cb8ad1371347e293eb0fe3e412b048a3fa",
+    "outputs\\research\\tauceti\\SchoofGeneralFrobenius.lean": "e87e7e02fb92c59e0fd860a41191dac5334f680b55e21fc2264cf2638275bb71",
+    "outputs\\research\\tauceti\\SchoofPrimeResidue.lean": "f330919e7ed6581b7c4db01877842f3873230043214e2a0182d7392e519cb8ef",
+    "outputs\\research\\tauceti\\SchoofGeneralSource.lean": "9b0d1071b0803d090f64b9f76472fd0dbd7f6c85eadf69d791388d89db4a421e",
+    "outputs\\research\\tauceti\\SchoofPrimeSearch.lean": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32",
+    "outputs\\research\\tauceti\\SchoofAuxiliaryPrefix.lean": "759dc224c364bdcae9d6bd0c017ea8dadf562160d4a8bc1da266328515ab24df",
+    "outputs\\research\\tauceti\\SchoofAutomaticSource.lean": "9a86042fa036d2ca3b3c298d0c5f8a7b0c2ee9a0948ad15553d6cc25e21c2863"
+  },
+  "dependencies": {
+    "Cryptopals.SchoofGeneralTorsion.division_polynomial_squarefree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralTorsion.torsion_cardinality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralFrobenius.coordinate_characteristic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralFrobenius.short_curve_characteristic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralFrobenius.actual_trace_hasse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralFrobenius.actual_group_scan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeResidue.short_curve_isElliptic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeResidue.two_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeResidue.residue_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralSource.collect_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofGeneralSource.recover_order_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.trial_prime_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.next_prime_properties": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.next_prime_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.next_auxiliary_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.next_coprime_and_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.select_prefix_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofPrimeSearch.default_prefix_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofAuxiliaryPrefix.to_auxiliary_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofAuxiliaryPrefix.convert_prefix_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofAuxiliaryPrefix.prefix_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofAutomaticSource.count_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SchoofAutomaticSource.language_models_agree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

@@ -1,0 +1,4 @@
+import SEAElkiesActualZHostSecond
+
+#print axioms Cryptopals.SEAElkiesActualZHostSecond.actual_source_z_kernel_host_second
+#print axioms Cryptopals.SEAElkiesActualZHostSecond.actual_source_z_kernel_host_even_cell

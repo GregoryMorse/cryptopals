@@ -1,0 +1,12 @@
+import SEAElkiesSamePointHost
+
+#print axioms Cryptopals.SEAElkiesSamePointHost.source_same_total
+#print axioms Cryptopals.SEAElkiesSamePointHost.mathematical_zero_certified
+#print axioms Cryptopals.SEAElkiesSamePointHost.mathematical_zero_of_exact
+#print axioms Cryptopals.SEAElkiesSamePointHost.mathematical_zero_of_inverse
+#print axioms Cryptopals.SEAElkiesSamePointHost.mathematical_zero_of_array_inverse
+#print axioms Cryptopals.SEAElkiesSamePointHost.same_trace_of_return
+#print axioms Cryptopals.SEAElkiesSamePointHost.same_trace_of_total_certified
+#print axioms Cryptopals.SEAElkiesSamePointHost.same_return_decides_equality
+#print axioms Cryptopals.SEAElkiesSamePointHost.same_return_decoded_iff
+#print axioms Cryptopals.SEAElkiesSamePointHost.same_trace_of_mathematical_return

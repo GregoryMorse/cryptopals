@@ -1,0 +1,8 @@
+import MD4WangReliabilityModel55
+
+#print axioms Cryptopals.MD4WangReliabilityModel55.early_bits_11_give_checked_collision
+#print axioms Cryptopals.MD4WangReliabilityModel55.outcome_counts_partition
+#print axioms Cryptopals.MD4WangReliabilityModel55.uniform_early_bits_give_quarter
+#print axioms Cryptopals.MD4WangReliabilityModel55.prepared_population_length
+#print axioms Cryptopals.MD4WangReliabilityModel55.source_early_success_count
+#print axioms Cryptopals.MD4WangReliabilityModel55.uniform_source_gives_quarter

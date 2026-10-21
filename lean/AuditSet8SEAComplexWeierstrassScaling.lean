@@ -1,0 +1,10 @@
+import SEAComplexWeierstrassScaling
+
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.weierstrassP_scale
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.derivWeierstrassP_scale
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.quotientScale_ne_zero
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.indexed_lattice_homothety
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.indexed_weierstrassP_scale
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.indexed_derivWeierstrassP_scale
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.fricke_weierstrassP_coordinate
+#print axioms Cryptopals.SEAComplexWeierstrassScaling.fricke_derivWeierstrassP_coordinate

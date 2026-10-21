@@ -1,0 +1,4 @@
+import RC4ReferenceL1Real
+
+#print axioms Cryptopals.RC4ReferenceL1Real.normalized_xor_l1
+#print axioms Cryptopals.RC4ReferenceL1Real.normalized_xor_l1_le

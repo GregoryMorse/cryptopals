@@ -1,0 +1,4 @@
+import RC4ReferenceNearMarginBridge
+
+#print axioms Cryptopals.RC4ReferenceNearMarginBridge.small_true_margin_implies_near_ratio
+#print axioms Cryptopals.RC4ReferenceNearMarginBridge.missing_true_margin_implies_near_event

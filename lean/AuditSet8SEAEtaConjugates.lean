@@ -1,0 +1,11 @@
+import SEAEtaConjugates
+
+#print axioms Cryptopals.SEAEtaConjugates.formal_laurent_coefficient
+#print axioms Cryptopals.SEAEtaConjugates.twisted_conjugate_coefficient
+#print axioms Cryptopals.SEAEtaConjugates.ordinary_conjugate_sum_coefficient
+#print axioms Cryptopals.SEAEtaConjugates.ordinary_conjugate_sum_all_exponents
+#print axioms Cryptopals.SEAEtaConjugates.ordinary_conjugate_sum_host_cell
+#print axioms Cryptopals.SEAEtaConjugates.ordinary_conjugate_sum_finite_array
+#print axioms Cryptopals.SEAEtaConjugates.exceptional_conjugate_coefficient
+#print axioms Cryptopals.SEAEtaConjugates.exceptional_conjugate_finite_array
+#print axioms Cryptopals.SEAEtaConjugates.full_power_sum_host_cell

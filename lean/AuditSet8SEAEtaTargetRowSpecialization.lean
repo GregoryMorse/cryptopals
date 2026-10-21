@@ -1,0 +1,6 @@
+import SEAEtaTargetRowSpecialization
+
+#print axioms Cryptopals.SEAEtaTargetRowSpecialization.target_cell_cast
+#print axioms Cryptopals.SEAEtaTargetRowSpecialization.host_row_eq_target_cell
+#print axioms Cryptopals.SEAEtaTargetRowSpecialization.prime_field_host_row_eq_integer_cast
+#print axioms Cryptopals.SEAEtaTargetRowSpecialization.extracted_target_row_cast

@@ -1,0 +1,5 @@
+import SEAThreeEtaAlgebraicNorm
+
+#print axioms Cryptopals.SEAThreeEtaAlgebraicNorm.relation_fiber_eq_prod_roots
+#print axioms Cryptopals.SEAThreeEtaAlgebraicNorm.generic_eta_norm
+#print axioms Cryptopals.SEAThreeEtaAlgebraicNorm.base_field_generic_eta_norm

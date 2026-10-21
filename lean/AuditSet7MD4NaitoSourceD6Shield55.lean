@@ -1,0 +1,5 @@
+import MD4NaitoSourceD6Shield55
+
+#print axioms Cryptopals.MD4NaitoSourceShield55.d6_signed_preserves_free_shields
+#print axioms Cryptopals.MD4NaitoSourceShield55.d6_checked_preserves_free_shields
+#print axioms Cryptopals.MD4NaitoSourceShield55.source_through_d6_has_free_shields

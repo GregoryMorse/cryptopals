@@ -1,0 +1,4 @@
+import SEAAtkinFiberInput
+
+#print axioms Cryptopals.SEAAtkinFiberInput.appended_unit_fiber
+#print axioms Cryptopals.SEAAtkinFiberInput.accepted_fiber_cells

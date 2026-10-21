@@ -1,0 +1,4 @@
+import SEAComplexCurveMapCompatibility
+
+#print axioms Cryptopals.SEAComplexCurveMapCompatibility.superToPeriod_mk
+#print axioms Cryptopals.SEAComplexCurveMapCompatibility.quotient_curve_point_compatibility

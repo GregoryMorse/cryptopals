@@ -1,0 +1,3 @@
+import SEAComplexSecantOrigin
+
+#print axioms Cryptopals.SEAComplexSecantOrigin.normalized_secant_x_origin_derivative

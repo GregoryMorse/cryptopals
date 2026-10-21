@@ -1,0 +1,3 @@
+import SEAElkiesActualVeluLocalNormalized
+
+#print axioms Cryptopals.SEAElkiesActualVeluLocalNormalized.actual_velu_x_normalized_local_series

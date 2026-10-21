@@ -1,0 +1,6 @@
+import SEAThreeTateScale
+
+#print axioms Cryptopals.SEAThreeTateScale.tate_equal_cube_unit
+#print axioms Cryptopals.SEAThreeTateScale.tate_equal_cube_change
+#print axioms Cryptopals.SEAThreeTateScale.tate_scale_origin
+#print axioms Cryptopals.SEAThreeTateScale.tate_equal_cube_origin

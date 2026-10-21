@@ -1,0 +1,8 @@
+import SEAThreeEtaIndexedNorm
+
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.toTorsionLine_surjective
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.curveLineTorsionEquiv
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.chosenTorsionBasis
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.optionLineEquiv
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.indexed_generic_eta_norm
+#print axioms Cryptopals.SEAThreeEtaIndexedNorm.base_field_indexed_eta_norm

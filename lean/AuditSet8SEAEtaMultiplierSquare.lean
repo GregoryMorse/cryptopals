@@ -1,0 +1,17 @@
+import SEAEtaMultiplierSquare
+
+/-! Axiom audit for the integer-weight Dedekind-eta multiplier. -/
+
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_nonzero
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_holomorphic
+#print axioms Cryptopals.SEAEtaMultiplierSquare.factor_continuous
+#print axioms Cryptopals.SEAEtaMultiplierSquare.factor_pow_twelve
+#print axioms Cryptopals.SEAEtaMultiplierSquare.factor_constant
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_transform
+#print axioms Cryptopals.SEAEtaMultiplierSquare.denom_cocycle_sl
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_factor_mul
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_factor_one
+#print axioms Cryptopals.SEAEtaMultiplierSquare.etaSquareCharacter
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_character_pow_twelve
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_character_T
+#print axioms Cryptopals.SEAEtaMultiplierSquare.eta_square_character_S

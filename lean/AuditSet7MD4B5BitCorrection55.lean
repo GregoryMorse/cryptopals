@@ -1,0 +1,35 @@
+import MD4B5BitCorrection55
+
+#print axioms Cryptopals.MD4B5BitCorrection55.choose_xor_effect
+#print axioms Cryptopals.MD4B5BitCorrection55.xor_clears_selected_ones
+#print axioms Cryptopals.MD4B5BitCorrection55.xor_selected_ones_eq_sub
+#print axioms Cryptopals.MD4B5BitCorrection55.choose_mask_add
+#print axioms Cryptopals.MD4B5BitCorrection55.choose_mask_sub
+#print axioms Cryptopals.MD4B5BitCorrection55.repaired_m12_adjustment
+#print axioms Cryptopals.MD4B5BitCorrection55.repaired_m12_of_choice_add
+#print axioms Cryptopals.MD4B5BitCorrection55.repaired_m12_of_choice_sub
+#print axioms Cryptopals.MD4B5BitCorrection55.add_isolated_bit_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.sub_isolated_bit_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.rotate13_bit29
+#print axioms Cryptopals.MD4B5BitCorrection55.rotate13_bit31
+#print axioms Cryptopals.MD4B5BitCorrection55.forward_b5_bit29_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.forward_b5_bit31_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_flips_b5_bit29
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_flips_b5_bit31
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit29_m12_delta
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit31_m12_delta
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit29_b5_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit31_b5_flips
+#print axioms Cryptopals.MD4B5BitCorrection55.repair_keeps_first_compensation
+#print axioms Cryptopals.MD4B5BitCorrection55.force_step_word_exact
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_m12_exact
+#print axioms Cryptopals.MD4B5BitCorrection55.next_prefix_other_coords
+#print axioms Cryptopals.MD4B5BitCorrection55.changed_m11_prefix12_only_b3
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_m12_choice_formula
+#print axioms Cryptopals.MD4B5BitCorrection55.choose_mask_effect_sub
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_b5_bit29_from_selector_guards
+#print axioms Cryptopals.MD4B5BitCorrection55.change_m11_b5_bit31_from_selector_guards
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit29_selector_guards
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit31_selector_guards
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit29_from_guards
+#print axioms Cryptopals.MD4B5BitCorrection55.generated_bit31_from_guards

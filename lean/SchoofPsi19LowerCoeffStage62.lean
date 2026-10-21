@@ -1,0 +1,33 @@
+import SchoofPsi19LowerCoeffStage61
+
+/-! Generated coefficient checks 186 through 188 for the published
+    Ψ19 Bézout identity. Each field sum is independently reduced by Lean. -/
+namespace Cryptopals.SchoofPsi19LowerCoeffStage62
+
+set_option maxRecDepth 8192
+
+open Cryptopals.SchoofPsi19LowerData
+open Cryptopals.SchoofIntBridge
+open Cryptopals.SchoofIntegerCertificate
+open Cryptopals.SchoofTorsionRing
+open Polynomial
+
+theorem coeff_186 : bezoutSum.coeff 186 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+theorem coeff_187 : bezoutSum.coeff 187 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+theorem coeff_188 : bezoutSum.coeff 188 = 0 := by
+  simp [bezoutSum, Polynomial.coeff_add, Polynomial.coeff_mul,
+    coefficients, bezoutLeft, bezoutRight,
+    castCoefficients, field]
+  decide
+
+end Cryptopals.SchoofPsi19LowerCoeffStage62

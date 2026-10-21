@@ -1,0 +1,5 @@
+import ConcreteFault66AcceptedBridge
+
+#print axioms Cryptopals.ConcreteFault66AcceptedBridge.accepted_through
+#print axioms Cryptopals.ConcreteFault66AcceptedBridge.official_recovery
+#print axioms Cryptopals.ConcreteFault66AcceptedBridge.official_recovery_finite_budget

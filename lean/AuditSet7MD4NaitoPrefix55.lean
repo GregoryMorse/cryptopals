@@ -1,0 +1,30 @@
+import MD4NaitoPrefix55
+
+#print axioms Cryptopals.MD4NaitoPrefix55.a1_target_guard
+#print axioms Cryptopals.MD4NaitoPrefix55.b1_target_matches_source
+#print axioms Cryptopals.MD4NaitoPrefix55.d1_target_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.c1_target_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.b1_target_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.after_a1_guard
+#print axioms Cryptopals.MD4NaitoPrefix55.after_d1_a1_guard
+#print axioms Cryptopals.MD4NaitoPrefix55.after_d1_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.after_c1_a1_guard
+#print axioms Cryptopals.MD4NaitoPrefix55.after_c1_d1_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.after_c1_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_guards
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_d1_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.later_first_round_word_preserves_guards
+#print axioms Cryptopals.MD4NaitoPrefix55.later_first_round_word_preserves_d1_zero
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_correction_rejoins
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_correction_meets_d5_bit18
+#print axioms Cryptopals.MD4NaitoPrefix55.a1_target_bit6
+#print axioms Cryptopals.MD4NaitoPrefix55.d1_target_early_bits
+#print axioms Cryptopals.MD4NaitoPrefix55.c1_target_early_bits
+#print axioms Cryptopals.MD4NaitoPrefix55.b1_target_early_bits
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_a1_output
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_keeps_a1
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_keeps_d1
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_keeps_c1
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_d1_output
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_c1_output
+#print axioms Cryptopals.MD4NaitoPrefix55.prepared_prefix_b1_output

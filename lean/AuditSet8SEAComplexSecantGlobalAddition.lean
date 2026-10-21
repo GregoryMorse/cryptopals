@@ -1,0 +1,5 @@
+import SEAComplexSecantGlobalAddition
+
+#print axioms Cryptopals.SEAComplexSecantGlobalAddition.secantDomain_preconnected
+#print axioms Cryptopals.SEAComplexSecantGlobalAddition.secantDomain_regular
+#print axioms Cryptopals.SEAComplexSecantGlobalAddition.normalized_secant_x_eq_translate_on_domain

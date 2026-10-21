@@ -1,0 +1,4 @@
+import SEAElkiesSchoolbookHostBridge
+
+#print axioms Cryptopals.SEAElkiesSchoolbookHostBridge.skipped_and_full_schoolbook_agree
+#print axioms Cryptopals.SEAElkiesSchoolbookHostBridge.skipped_product_guard_iff_factor

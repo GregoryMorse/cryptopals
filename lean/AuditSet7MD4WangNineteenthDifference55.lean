@@ -1,0 +1,8 @@
+import MD4WangNineteenthDifference55
+
+#print axioms Cryptopals.MD4WangNineteenthDifference55.majority_c5_shielded
+#print axioms Cryptopals.MD4WangNineteenthDifference55.full_path_nineteenth_state_differences
+#print axioms Cryptopals.MD4WangNineteenthDifference55.full_path_c5_majority_unchanged
+#print axioms Cryptopals.MD4WangNineteenthDifference55.full_path_c5_input_equal
+#print axioms Cryptopals.MD4WangNineteenthDifference55.c5_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangNineteenthDifference55.full_path_nineteenth_output_equal

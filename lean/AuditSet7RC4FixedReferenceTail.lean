@@ -1,0 +1,11 @@
+import RC4FixedReferenceTail
+
+#print axioms Cryptopals.RC4FixedReferenceTail.reference_bad_mass_le_moment_pow
+#print axioms Cryptopals.RC4FixedReferenceTail.reference_near_bad_mass_le_moment_pow
+#print axioms Cryptopals.RC4FixedReferenceTail.reference_ratio_sq
+#print axioms Cryptopals.RC4FixedReferenceTail.reference_score_beats_true_implies_ratio
+#print axioms Cryptopals.RC4FixedReferenceTail.reference_score_near_true_implies_ratio
+#print axioms Cryptopals.RC4FixedReferenceTail.aggregate_budget_of_exponent
+#print axioms Cryptopals.RC4FixedReferenceTail.aggregate_near_budget_of_exponent
+#print axioms Cryptopals.RC4FixedReferenceTail.aggregate_reference_bad_mass_bound
+#print axioms Cryptopals.RC4FixedReferenceTail.aggregate_near_reference_bad_mass_bound

@@ -1,0 +1,9 @@
+import SEAElkiesTotalCallbacks
+
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.compare_on_valid
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.compare_split_invariant
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.compare_ok_trace
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.compare_ok_iff_source
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.advance_split_invariant
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.accepted_with_checked_callbacks
+#print axioms Cryptopals.SEAElkiesTotalCallbacks.accepted_with_all_checked_callbacks

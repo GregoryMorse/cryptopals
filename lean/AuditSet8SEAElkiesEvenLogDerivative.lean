@@ -1,0 +1,4 @@
+import SEAElkiesEvenLogDerivative
+
+#print axioms Cryptopals.SEAElkiesEvenLogDerivative.even_log_derivative_identity
+#print axioms Cryptopals.SEAElkiesEvenLogDerivative.even_log_derivative_of_first_order

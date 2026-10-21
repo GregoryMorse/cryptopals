@@ -1,0 +1,167 @@
+"""Audit RC4 score-moment proofs, including conditional calibration rejection.
+
+The total bound assumes a population interior that is still unproved for
+actual RC4. Sampled guard acceptance cannot discharge that assumption.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import tempfile
+from datetime import UTC, datetime
+from hashlib import sha256
+from pathlib import Path
+
+from _common import ROOT, entrypoint
+from build_lean_serial import invoke, lake_path
+from check_proofs import ALLOWED_AXIOMS, DEPENDENCIES
+
+AUDITS = (
+    "AuditSet7RC4ScoreMoment",
+    "AuditSet7RC4ScoreMomentJoint",
+    "AuditSet7RC4ScoreMomentAttack",
+    "AuditSet7RC4ScoreMomentReference",
+    "AuditSet7RC4ScoreMomentTotalTail",
+    "AuditSet7RC4ScoreMomentTotal",
+    "AuditSet7RC4ScoreMomentKeyspace",
+)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--memory-mib", type=int, default=2304)
+    memory = parser.parse_args().memory_mib
+    if memory <= 0:
+        parser.error("--memory-mib must be positive")
+    lean = ROOT / "lean"
+    lake = lake_path(None)
+    current = invoke(lake, list(AUDITS), check_only=True)
+    if current.returncode:
+        raise RuntimeError(
+            "RC4 moment artifacts are stale. First run: "
+            "python scripts/build_lean_serial.py "
+            + AUDITS[-1]
+            + "\n"
+            + (current.stdout + current.stderr)[-2000:]
+        )
+
+    expected, imports, arts = [], [], {}
+    for name in AUDITS:
+        source = (lean / f"{name}.lean").read_text(encoding="utf-8")
+        expected.extend(re.findall(r"^#print axioms (\S+)$", source, re.MULTILINE))
+        imports.extend(re.findall(r"^import (\S+)$", source, re.MULTILINE))
+        setup = json.loads(
+            (lean / ".lake/build/ir" / f"{name}.setup.json").read_text(encoding="utf-8")
+        )
+        arts.update(setup["importArts"])
+    if not expected or len(expected) != len(set(expected)):
+        raise RuntimeError("Each public theorem must occur exactly once in the audit")
+    declared = []
+    for name in dict.fromkeys(imports):
+        source = (lean / f"{name}.lean").read_text(encoding="utf-8")
+        declared.extend(
+            f"Cryptopals.{name}.{theorem}"
+            for theorem in re.findall(r"^theorem (\w+)", source, re.MULTILINE)
+        )
+    if expected != declared:
+        raise RuntimeError("Public theorem/audit coverage differs")
+
+    output = ROOT / "outputs/benchmarks"
+    output.mkdir(parents=True, exist_ok=True)
+    environment = os.environ.copy()
+    environment["LEAN_PATH"] = os.pathsep.join(
+        str(path)
+        for path in (
+            lean / ".lake/build/lib/lean",
+            *(lean / ".lake/packages").glob("*/.lake/build/lib/lean"),
+        )
+    )
+    compiler = Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")
+    with tempfile.TemporaryDirectory(
+        prefix="rc4-moment-audit-", dir=output
+    ) as temporary:
+        folder = Path(temporary)
+        module = "FocusedRC4MomentAudit"
+        source_path = folder / f"{module}.lean"
+        source_path.write_text(
+            "".join(f"import {name}\n" for name in dict.fromkeys(imports))
+            + "\n"
+            + "".join(f"#print axioms {name}\n" for name in expected),
+            encoding="utf-8",
+        )
+        setup.update(name=module, importArts=arts)
+        setup_path = folder / f"{module}.setup.json"
+        setup_path.write_text(json.dumps(setup), encoding="utf-8")
+        result = subprocess.run(
+            [
+                str(compiler),
+                "-M",
+                str(memory),
+                str(source_path),
+                "--setup",
+                str(setup_path),
+            ],
+            cwd=lean,
+            env=environment,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        if result.returncode:
+            raise RuntimeError((result.stdout + result.stderr)[-8000:])
+        found = DEPENDENCIES.findall(result.stdout)
+        if [name for name, _ in found] != expected:
+            raise RuntimeError("Missing or unexpected axiom audit output")
+        dependency_map = {}
+        for name, dependencies in found:
+            used = {value.strip() for value in dependencies.split(",") if value.strip()}
+            if unexpected := used - ALLOWED_AXIOMS:
+                raise RuntimeError(
+                    f"{name} uses unapproved axioms: {sorted(unexpected)}"
+                )
+            dependency_map[name] = sorted(used)
+
+    report = {
+        "recordedAtUtc": datetime.now(UTC).isoformat(),
+        "toolchain": (lean / "lean-toolchain").read_text(encoding="utf-8").strip(),
+        "passed": True,
+        "theorems": len(found),
+        "theoremNames": expected,
+        "memoryCapMiB": memory,
+        "allowedAxioms": sorted(ALLOWED_AXIOMS),
+        "axiomDependencies": dependency_map,
+        "auditSourceSha256": {
+            f"lean/{name}.lean": sha256(
+                (lean / f"{name}.lean").read_bytes()
+            ).hexdigest()
+            for name in AUDITS
+        },
+        "directImportSourceSha256": {
+            f"lean/{name}.lean": sha256(
+                (lean / f"{name}.lean").read_bytes()
+            ).hexdigest()
+            for name in dict.fromkeys(imports)
+        },
+        "scope": "Exact rounded weights and histogram guards, actual uniform-key RC4 "
+        "sampling, false qualification <= 2^-130, and under explicit unproved "
+        "population interior: calibration rejection <= 2^-130 and total wrong, "
+        "no-margin or rejection < 2^-128. The 1,020 exact keyspace inequalities "
+        "are proved sufficient for that interior, not proved for RC4. "
+        "The actual population interior, "
+        "host-runtime refinement, and OS entropy are not certified.",
+        "unconditionalFailureBoundCertified": False,
+    }
+    for folder in (output, ROOT / "docs/benchmarks"):
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "rc4-score-moment-proofs.json").write_text(
+            json.dumps(report, indent=2) + "\n", encoding="utf-8"
+        )
+    print(f"PASS: {len(found)} RC4 moment theorems; standard axioms only; -M{memory}")
+
+
+if __name__ == "__main__":
+    entrypoint(main)

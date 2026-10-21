@@ -1,0 +1,8 @@
+import SEAThreeOrderThreeLines
+
+#print axioms Cryptopals.SEAThreeOrderThreeLines.zmod_order_three_line_card
+#print axioms Cryptopals.SEAThreeOrderThreeLines.order_three_line_le_torsion
+#print axioms Cryptopals.SEAThreeOrderThreeLines.toTorsionLine_injective
+#print axioms Cryptopals.SEAThreeOrderThreeLines.curve_order_three_line_card_le_four
+#print axioms Cryptopals.SEAThreeOrderThreeLines.curve_torsion_three_line_card_four
+#print axioms Cryptopals.SEAThreeOrderThreeLines.curve_order_three_lines_finite

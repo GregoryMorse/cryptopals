@@ -1,0 +1,4 @@
+import SEAThreeAtkinCandidate
+
+#print axioms Cryptopals.SEAThreeAtkinCandidate.generic_three_atkin_candidate
+#print axioms Cryptopals.SEAThreeAtkinCandidate.generic_three_atkin_candidate_of_nontrivial_orbit

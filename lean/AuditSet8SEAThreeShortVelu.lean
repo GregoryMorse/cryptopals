@@ -1,0 +1,5 @@
+import SEAThreeShortVelu
+
+#print axioms Cryptopals.SEAThreeShortVelu.marked_point_order_three
+#print axioms Cryptopals.SEAThreeShortVelu.short_source_j_eq_sourceJ
+#print axioms Cryptopals.SEAThreeShortVelu.short_target_j_eq_quotientJ

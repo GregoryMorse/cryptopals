@@ -1,0 +1,3294 @@
+# Cryptopals research papers: scope, proof obligations, and reliability
+
+**SEA route boundary (2026-10-20).** The default Python/C# counter checks
+every Elkies/Atkin observation with an independent manual Schoof residue and
+finishes through exact CRT. A separate verifier recomputes the whole returned
+transcript. The corresponding Lean certified-source theorem does not need the
+remaining fast-path eta/isogeny theorem. That theorem and literal host
+refinement remain research obligations for the explicitly selected fast SEA
+route; no paper claim about them is silently imported into the certified
+result.
+
+**Finite-field SEA eta root saturation (2026-10-20).**
+[`SEAEtaAssembledMonic.lean`](../lean/SEAEtaAssembledMonic.lean)
+proves the host-compatible finite eta fiber is monic and has degree
+exactly `ell+1`, including after base change and through a correct
+serialized-array denotation. The composed
+[`SEAEtaSourceRootCertifiedAtkin.lean`](../lean/SEAEtaSourceRootCertifiedAtkin.lean)
+therefore needs no assumed monicity or degree.
+[`SEAEtaAcceptedHostShape.lean`](../lean/SEAEtaAcceptedHostShape.lean)
+proves the accepted host array has length `ell+2`, final integer cell
+`1`, and degree `ell+1`, satisfying the literal Atkin shape guard.
+[`SEAPrimeKernelRootSaturation.lean`](../lean/SEAPrimeKernelRootSaturation.lean)
+replaces the assumed whole-kernel norm by a sufficient set of per-kernel
+conditions: the specialized fiber is monic of degree at most `ell+1`,
+and the eta values of all actual order-`ell` kernels are distinct roots.
+It also proves that these conditions make the fiber separable.
+[`SEAPrimeRootCertifiedAtkin.lean`](../lean/SEAPrimeRootCertifiedAtkin.lean)
+then feeds that norm and the resulting injective kernel eta map into the
+general-prime Atkin trace theorem, with no separate squarefree-gcd premise
+on this route. The host still checks the gcd for its executable acceptance.
+[`SEAEtaSourceRootCertifiedAtkin.lean`](../lean/SEAEtaSourceRootCertifiedAtkin.lean)
+also proves the literal derivative-gcd length check accepts the host's
+low-first array after successful integer Newton rows, provided those
+distinct actual-kernel root laws hold. The
+`-M2048` audit uses only standard foundational axioms. The per-kernel
+root and Frobenius laws, as well as distinctness for accepted fibers,
+still require finite-field eta/isogeny geometry. The Frobenius premise
+is restricted to actual order-`ell` kernels; the complex analytic
+norm alone does not establish them after reduction.
+
+**SEA controller candidate-count guard (2026-10-20).**
+[`SEAControllerCombinationLengths.lean`](../lean/SEAControllerCombinationLengths.lean)
+proves the nested CRT candidate products equal the actual list lengths;
+[`SEAControllerGroupPrecheck.lean`](../lean/SEAControllerGroupPrecheck.lean)
+proves the balancing loop's stored counts and signed-right doubling
+match the bounded scan's precheck.
+[`SEAControllerBucketTable.lean`](../lean/SEAControllerBucketTable.lean)
+proves that append-only full-point bucket lookup, including duplicate
+keys and identity points, equals the complete collision filter. The composed
+[`SEAControllerSourceBudget.lean`](../lean/SEAControllerSourceBudget.lean)
+returns no partial result on a rejected budget and proves a singleton
+return is the actual trace under the named per-prime, inverse, and
+curve-order premises.
+[`SEAControllerBudgetSufficiency.lean`](../lean/SEAControllerBudgetSufficiency.lean)
+proves that `L + R(L + 1)` work units always suffice even when every
+full-point bucket collides. Four focused `-M2048` axiom audits pass. The
+literal Python/C# hash-map implementation and the general-prime eta geometry
+remain outside these controller theorems.
+
+**Exact general-prime SEA norm indexing (2026-10-20).**
+[`SEAPrimeCyclicKernelExhaustive.lean`](../lean/SEAPrimeCyclicKernelExhaustive.lean)
+proves every cyclic order-`ell` subgroup of geometric `ell`-torsion is
+one of the projective indexed kernels, with no omissions or repeats.
+[`SEAPrimeAllKernelEtaNorm.lean`](../lean/SEAPrimeAllKernelEtaNorm.lean)
+reindexes the finite-field norm over all actual kernels, and
+[`SEAPrimeAllKernelEtaTrace.lean`](../lean/SEAPrimeAllKernelEtaTrace.lean)
+composes this with actual Frobenius to retain the curve trace under
+the named norm and equivariance premises. The focused audit passes at
+`-M2048`. The existing complex-curve all-kernel norm is not itself a
+finite-field specialization theorem: constructing the finite-field eta
+values and proving their specialized modular relation and Frobenius
+law remain the central geometric research obligation.
+
+**SEA actual prime-kernel geometry (2026-10-20).**
+[`SEAPrimeChosenTorsionBasis.lean`](../lean/SEAPrimeChosenTorsionBasis.lean)
+chooses a basis of actual geometric `ell`-torsion. The projective
+directions in [`SEAPrimeTorsionLineAction.lean`](../lean/SEAPrimeTorsionLineAction.lean)
+index `ell+1` distinct cyclic order-`ell` kernels, and actual
+Frobenius maps each whole kernel onto the next projective line.
+[`SEAPrimeKernelEta.lean`](../lean/SEAPrimeKernelEta.lean) and
+[`SEAPrimeChosenKernelEta.lean`](../lean/SEAPrimeChosenKernelEta.lean)
+reduce the Atkin trace handoff to two geometric paper obligations:
+the specialized modular fiber is the squarefree product of eta values
+over these kernels, and eta commutes with Frobenius on the kernels.
+Both remain hypotheses beyond the completed level-three case. Their
+focused axiom audit passes at `-M2048`.
+
+**Arbitrary-prime SEA matrix bridge (2026-10-20).**
+[`SEAPrimeProjectiveMatrixAction.lean`](../lean/SEAPrimeProjectiveMatrixAction.lean)
+proves the projective action of an actual additive automorphism after
+choosing a prime-torsion basis. The actual geometric Frobenius matrix
+has determinant `q mod ell` by
+[`SEAPrimeActualDeterminant.lean`](../lean/SEAPrimeActualDeterminant.lean)
+and trace equal to the integer cardinality trace modulo `ell` by
+[`SEAPrimeActualTrace.lean`](../lean/SEAPrimeActualTrace.lean).
+The focused axiom audit passes at `-M2048`. This covers the matrix
+invariant step for all auxiliary primes; the eta-root/isogeny fiber
+correspondence and its identification with that chosen torsion basis
+remain to be proved beyond the completed level-three case.
+[`SEAPrimeActualAtkin.lean`](../lean/SEAPrimeActualAtkin.lean)
+composes these invariants with the checked fiber orbit and candidate
+scanner to retain the actual curve trace. It needs the general-prime
+squarefree eta norm and one-step Frobenius law as explicit hypotheses;
+neither follows merely from the matrix invariant theorem. Its audit
+passes at `-M2048` with only foundational axioms.
+[`SEAPrimeFrobeniusBasisMatrix.lean`](../lean/SEAPrimeFrobeniusBasisMatrix.lean)
+constructs the Frobenius matrix in the selected prime-torsion basis,
+and `checked_eta_retains_curve_trace_of_basis` discharges the matrix
+representation premise automatically. The remaining general-prime
+paper obligation is the geometric eta norm/Frobenius correspondence
+for the specialized modular fiber, plus literal host refinement.
+
+**Accepted host level-three Atkin branch (2026-10-20).**
+[`SEAThreeHostRelation.lean`](../lean/SEAThreeHostRelation.lean)
+proves the checked low-first integer eta rows denote the actual
+geometric level-three fiber. The source and fast cached degree-model
+acceptance theorems in
+[`SEAThreeAcceptedHostTrace.lean`](../lean/SEAThreeAcceptedHostTrace.lean)
+then retain the curve's actual cardinality trace modulo three with
+determinant `q mod 3`. This closes the accepted-path mathematical
+handoff for the nonexceptional level-three branch of the Atkin method;
+it does not establish that all host attempts accept, general-prime
+eta geometry, or literal Python/C# runtime refinement. The focused
+audit uses only foundational axioms. Dense host composition is a
+documented `-M3072` exception to the preferred 2 GiB Lean cap.
+
+**Generic nonexceptional level-three Atkin trace (2026-10-20).**
+[`SEAThreeTraceBridge.lean`](../lean/SEAThreeTraceBridge.lean) identifies
+the actual eta point action with the coordinate Frobenius used by the
+finite-field cardinality theorem. The point, torsion, and matrix
+characteristic modules prove that the same chosen-basis matrix has the
+curve's *actual* integer cardinality trace modulo three.
+[`SEAThreeActualTrace.lean`](../lean/SEAThreeActualTrace.lean) combines
+that equation with the checked nontrivial eta orbit, proves the matrix
+determinant is `q mod 3`, and proves the Atkin candidate set retains
+the actual cardinality-trace residue. This closes this specific part
+of the Schoof–Elkies–Atkin argument without a trace or determinant
+supplied by the host. Every new endpoint and focused audit compiles at
+`-M2048` with only foundational axioms. Exceptional `j` fibers,
+general-prime eta geometry, and literal host refinement remain open.
+
+**Generic level-three Atkin candidate (2026-10-20).**
+[`SEAThreeAtkinCandidate.lean`](../lean/SEAThreeAtkinCandidate.lean)
+specializes the actual eta norm and Frobenius matrix to the Atkin
+candidate argument. A checked nontrivial root orbit excludes fixed
+projective lines, forces a nonsquare matrix discriminant, and retains
+the actual torsion-matrix trace among the candidates. Its focused
+`-M2048` audit uses only foundational axioms. Relating that torsion
+trace to the integer curve trace is proved in the newer entry above;
+exceptional fibers and general-prime eta geometry remain open.
+
+**Actual level-three eta matrix action (2026-10-20).**
+[`SEAThreeProjectiveMatrixAction.lean`](../lean/SEAThreeProjectiveMatrixAction.lean)
+identifies actual geometric three-torsion Frobenius, in the same
+chosen basis as the eta norm, with the two-by-two projective action
+used by Atkin. It proves `indexFrobenius = powerImage(matrix, 1)` and
+the corresponding `q`-power eta law. The focused audit passes at
+`-M2048` with only foundational axioms. This closes the generic
+level-three norm and matrix action; the newer theorem above also
+closes the nontrivial-orbit candidate step. The integer-trace handoff is
+closed above for this nonexceptional level-three branch;
+exceptional ramification, general-prime correspondence, and literal
+host refinement remain obligations.
+
+**Indexed level-three algebraic norm and Frobenius (2026-10-20).**
+[`SEAThreeEtaIndexedNorm.lean`](../lean/SEAThreeEtaIndexedNorm.lean)
+expresses the exact geometric eta norm over the four projective
+`Option (ZMod 3)` directions supplied by a chosen basis of the actual
+three-torsion. [`SEAThreeEtaIndexedFrobenius.lean`](../lean/SEAThreeEtaIndexedFrobenius.lean)
+proves that the conjugated actual Frobenius permutation raises each eta
+value to the base-field cardinality. Both modules pass focused Lean
+4.35.0-rc3 audits at `-M2048` with only foundational axioms. Matching
+that permutation to the matrix's `powerImage` is proved in the newer
+entry above. Exceptional fibers and the general-prime norm remain.
+
+**Generic level-three algebraic eta norm (2026-10-20).**
+[`SEAThreeEtaAlgebraicNorm.lean`](../lean/SEAThreeEtaAlgebraicNorm.lean)
+proves the exact degree-four eta relation equals the product of
+`X - eta(K)` over every actual geometric cyclic order-three kernel of
+the specified source curve, including the version obtained by
+coefficient extension from a base field. This closes the generic
+level-three algebraic kernel norm. The chosen-basis index norm is now
+proved above, together with its matrix-action bridge. Exceptional
+ramification and the general-prime norm remain.
+The focused Lean audit passes at `-M2304` with only foundational axioms.
+
+**Actual generic level-three Frobenius law (2026-10-20).**
+[`SEAThreeFrobeniusPoint.lean`](../lean/SEAThreeFrobeniusPoint.lean)
+constructs the additive action of a coefficient-fixing field
+automorphism on actual source-curve points and cyclic order-three
+subgroups. [`SEAThreeFiniteFrobenius.lean`](../lean/SEAThreeFiniteFrobenius.lean)
+specializes it to the `q`-power Frobenius over the algebraic closure
+of a finite base field and proves the induced generic eta-root
+permutation has value `h^q`. Focused Lean 4.35.0-rc3 audits use only
+standard foundational axioms at `-M2304`. Exceptional ramification
+and the general-prime algebraic marked-curve correspondence remain.
+
+**Generic level-three root-to-line classification (2026-10-19).**
+[`SEAThreeOrderThreeLines.lean`](../lean/SEAThreeOrderThreeLines.lean)
+formalizes the four projective lines in `(ZMod 3)²`, transports that
+count through the actual elliptic-curve 3-torsion structure, and proves
+every order-three source subgroup lies in that torsion.
+[`SEAThreeEtaLineBijection.lean`](../lean/SEAThreeEtaLineBijection.lean)
+proves the four distinct generic eta roots biject with those actual
+cyclic order-three subgroups; each subgroup has exactly one represented
+eta value. The inverse rational expression in either nonzero kernel
+abscissa, `h=-9(3A+x²)/(A+3x²)`, has a proved nonzero denominator.
+[`SEAThreeEtaFrobeniusCoordinate.lean`](../lean/SEAThreeEtaFrobeniusCoordinate.lean)
+proves this coordinate is natural under a field automorphism that
+transports the chosen nonzero point and its line; the actual
+finite-field Frobenius point action is proved in the newer entry above.
+Lean 4.35.0-rc3 focused audits use only standard foundational
+axioms. This closes the generic geometric level-three classification.
+The exceptional ramified fibers and general-prime algebraic
+correspondence remain separate research obligations.
+
+**Earlier generic level-three root-to-line injection (2026-10-19).**
+[`SEAThreeEtaLineClassification.lean`](../lean/SEAThreeEtaLineClassification.lean)
+proves that every root of the level-three eta fiber on a generic short
+elliptic curve selects one actual cyclic order-three subgroup,
+independently of the Tate cube root and source coordinate change.
+[`SEAThreeEtaLineEquation.lean`](../lean/SEAThreeEtaLineEquation.lean)
+recovers the eta value from the source coefficient and marked line
+abscissa by `h(A+3x²)+9(3A+x²)=0`, with nonzero coefficient of `h`.
+Consequently distinct generic roots select distinct subgroups. The
+point-change composition theorem is in
+[`SEAThreePointComposition.lean`](../lean/SEAThreePointComposition.lean).
+Focused Lean 4.35.0-rc3 audits pass at `-M2048` with only foundational
+axioms. Surjectivity onto all four geometric order-three lines is now
+proved above. Generic Frobenius equivariance is proved in the newer
+entry above; the ramified
+`j=0,1728` fibers require multiplicities rather than distinct-root
+bijections. General-prime eta norm and finite-field host refinement
+remain open.
+
+**Generic level-three coordinate choice (2026-10-19).**
+[`SEAThreeGenericAutomorphism.lean`](../lean/SEAThreeGenericAutomorphism.lean)
+proves that any admissible change of variables fixing a short model
+with both coefficients nonzero has scale `±1` and no translation. It
+preserves every cyclic point subgroup. It derives nonzero coefficients
+from `j≠0,1728` for an elliptic short model. The five-endpoint Lean audit
+passes at `-M2048` with foundational axioms only. The generic
+choice-independent root-to-line theorem is now proved above; exceptional
+multiplicities remain open. The generic Frobenius law is also proved above.
+[`SEAThreeTateScale.lean`](../lean/SEAThreeTateScale.lean) additionally
+proves that two nonzero Tate parameters with equal cubes have a
+cube-root coordinate rescaling that carries the marked order-three
+origin exactly to the other. Its four audited endpoints pass at
+`-M2048`. The generic root-to-line theorem above combines the two
+coordinate-choice arguments.
+
+**Level-three eta fiber count (2026-10-19).**
+[`SEAThreeEtaGenericRoots.lean`](../lean/SEAThreeEtaGenericRoots.lean)
+proves a degree-four separable fiber with four distinct roots away from
+`j=0,1728`, and exactly two distinct root values at each exceptional
+fiber. The known factorizations give multiplicities `3+1` and `2+2`.
+This corrects the proof target: exceptional fibers require a
+multiplicity-aware kernel correspondence, not a bijection of distinct
+root values with all four kernel lines. Its focused audit passes at
+`-M2048` with only foundational axioms; the exceptional geometric
+correspondence remains open, while the generic Frobenius law is above.
+
+**Level-three eta kernel bridge (2026-10-19).**
+[`SEAThreeTateKernel.lean`](../lean/SEAThreeTateKernel.lean) proves that
+the actual Tate-to-Vélu degree-three map has precisely the cyclic kernel
+generated by Tate's marked point. The proof uses the verified Vélu
+kernel equation, the point-coordinate change, separability, and the
+degree/kernel cardinality theorem.
+[`SEAThreeTateCandidateKernel.lean`](../lean/SEAThreeTateCandidateKernel.lean)
+retains that exact kernel when the quotient is expressed as the integral
+Tate target used by the host implementations.
+[`SEAThreeEtaCandidateKernel.lean`](../lean/SEAThreeEtaCandidateKernel.lean)
+constructs an exact order-three point on an arbitrary source with a
+noncuspidal eta root and proves the explicit-target isogeny has exactly
+the cyclic subgroup generated by that point as its kernel. The
+Generic root-to-line classification and Frobenius action are proved
+above; the exceptional multiplicity-aware classification remains open.
+The cached RC4 `2^39`-draw receipt remains empirical evidence for the
+explicit `H_RC4` premise; it is not an exhaustive keyspace proof.
+
+**Explicit Tate target (2026-10-19):**
+[`SEAThreeTateCandidateIsogeny.lean`](../lean/SEAThreeTateCandidateIsogeny.lean)
+proves that the normalized short-model quotient yields a genuine
+separable degree-three isogeny to the integral Tate target, rather than
+only a target with the right `j`.
+[`SEAThreeEtaCandidateIsogeny.lean`](../lean/SEAThreeEtaCandidateIsogeny.lean)
+transports its source to every elliptic curve carrying a noncuspidal
+level-three eta root (under `1,…,7 ≠ 0`). The target has exactly
+`j = quotientJ(h)`. Both focused axiom audits pass at `-M2304` with
+only foundational axioms. The companion kernel theorem above now
+supplies exact transported membership; choice-independent root/kernel
+bijection including ramification and the general-prime eta norm are
+still open. Generic Frobenius equivariance is proved above.
+
+**Actual level-three eta-target isogeny (2026-10-19):**
+[`SEAThreeTateActualIsogeny.lean`](../lean/SEAThreeTateActualIsogeny.lean)
+composes a degree-one Tate-to-short coordinate isogeny with the
+normalized degree-three Vélu quotient.
+[`SEAThreeEtaActualIsogeny.lean`](../lean/SEAThreeEtaActualIsogeny.lean)
+transports the composite to every algebraically closed elliptic source
+with a noncuspidal eta root (assuming `1,…,7` are nonzero). Its actual
+degree-three isogeny has inseparable degree one, and its actual target
+has `j = quotientJ(h)`. Focused audits pass with only foundational
+axioms under `-M2304`. The companion theorem above proves a
+generated-kernel version with the explicit target. Still required:
+classify every root and kernel including ramified fibers, and formalize
+the general-level finite-characteristic eta norm. The generic one-step
+Frobenius action is proved above.
+
+**Level-three actual quotient update (2026-10-19):**
+[`SEAThreeShortVelu.lean`](../lean/SEAThreeShortVelu.lean) proves the
+order-three marked point and the source and quotient invariant formulas
+in short-Weierstrass coordinates. Using the previously proved general
+normalized Vélu coefficient theorem,
+[`SEAThreeActualQuotient.lean`](../lean/SEAThreeActualQuotient.lean)
+identifies the **actual** quotient of this marked subgroup with the
+explicit eta target for fields where `1,…,7` are nonzero. This covers
+finite characteristic above seven, including the SEA host's regime.
+[`SEAThreeActualQuotientJ.lean`](../lean/SEAThreeActualQuotientJ.lean)
+states the actual quotient `j = quotientJ(h)` identity directly.
+The focused axiom audit has only foundational axioms, using `-M2304`
+for this composition. The arbitrary-source target invariant and exact
+generated kernel are proved above; canonical quotient normalization,
+classification of roots and kernels at ramified fibers and the
+general-level eta norm remain. Generic Frobenius action is above.
+[`SEAThreeTateShortChange.lean`](../lean/SEAThreeTateShortChange.lean)
+proves the exact admissible Tate-to-short change of variables and sends
+the marked short point to Tate's origin; its audit passes at `-M2048`.
+
+**Level-three cyclic-kernel update (2026-10-19):**
+[`SEAThreeKernelTransport.lean`](../lean/SEAThreeKernelTransport.lean)
+proves each noncuspidal eta root gives a point of exact order three on
+the specified algebraically closed source curve; its cyclic subgroup is
+exactly `{O,P,-P}`.
+[`SEAThreeKernelIsogeny.lean`](../lean/SEAThreeKernelIsogeny.lean)
+applies Tau Ceti's verified Vélu isogeny theorem to obtain a genuine
+separable degree-three isogeny with that kernel. Both focused Lean
+axiom audits use only foundational axioms under `-M2048`. The paper's
+remaining level-three obligation is to transport the short-model
+quotient identity above to this arbitrary source and establish the
+root/kernel correspondence and Frobenius law, counting exceptional multiplicities. The general-level
+finite-characteristic eta norm remains open.
+
+**Level-three geometric eta update (2026-10-19):**
+[`SEAThreeTateCurve.lean`](../lean/SEAThreeTateCurve.lean) turns every
+noncuspidal root of Elkies's explicit level-three eta fiber over an
+algebraically closed field into a genuine nonsingular Tate-form source
+curve. Lean proves its marked point has exact order three and the source
+curve is isomorphic to any elliptic curve with the root's `j`-invariant.
+It also proves the integral Vélu target candidate has Elkies's quotient
+`j` and verifies the explicit rational coordinate map satisfies the target
+curve equation away from the marked kernel. Both coordinates equal the
+Vélu sums of Mathlib's secant-and-tangent formulas for the marked kernel
+pair. Its axiom audit has only
+foundational axioms under `-M2048`. The later isogeny theorem above
+reaches this explicit Tate target from an arbitrary source; matching
+its kernel to the separately transported marked point and equality
+with this specific rational map, Frobenius action on the marked
+parameter, and the general-prime eta norm remain research-paper
+obligations; the polynomial identity alone does not close those claims.
+
+**Complete level-three eta generator update (2026-10-19):**
+[`SEAThreeEtaGenerated.lean`](../lean/SEAThreeEtaGenerated.lean)
+derives the complete low-first table
+`[(729), (756,-1), (270), (36), (1)]` from the finite source series,
+checked Newton recurrence, and triangular `j` elimination. The resulting
+integer polynomial and generated finite-field fiber equal Elkies's
+explicit level-three eta relation for prime characteristic above seven,
+under the successful checked-integer-Newton premise. The audit also
+corrected a reversed `j`-coefficient index in the Lean bridge to the
+Python/C# low-first row representation. The constant term excludes a
+zero root for `p>7`; every generated root consequently satisfies the
+classical `Phi_3` equation;
+the focused `-M2048` axiom audit uses only foundational axioms. The
+finite-characteristic eta-root-to-kernel **correspondence with multiplicity** and Frobenius
+compatibility still require geometric proofs; the separate result above
+proves an exact generated kernel and explicit target for each root,
+without classifying different roots or their multiplicities.
+[`SEAThreeEtaAtkinBridge.lean`](../lean/SEAThreeEtaAtkinBridge.lean)
+further shows that an accepted Atkin degree controls the Frobenius orbit
+length of every root of the explicit level-three eta polynomial over any
+extension field. Each root is nonzero and gives a target `j`-invariant
+on the classical `Phi_3` curve. The remaining step is to show these
+roots are the eta values of actual cyclic kernels with the expected
+Frobenius action.
+[`SEAThreeEtaBranch.lean`](../lean/SEAThreeEtaBranch.lean) proves that
+multiple eta roots occur only above `j=0` or `j=1728` outside
+characteristic three and gives both exceptional factorizations. This
+isolates the ramified cases for the remaining kernel-classification
+proof.
+
+**SEA stored-fiber update (2026-10-19):**
+[`SEAEtaHostFiberBridge.lean`](../lean/SEAEtaHostFiberBridge.lean)
+connects the checked integer Newton relation to the independently derived
+finite-field eta fiber through the hosts' low-first X/Y storage, trailing
+zero Y-row trimming, and modular Horner substitution. Its focused
+Lean 4.35.0-rc3 `-M2048` audit uses only foundational axioms. The
+[`SEAEtaAtkinStoredFiber.lean`](../lean/SEAEtaAtkinStoredFiber.lean)
+composition proves that an accepted Atkin order equals the Frobenius orbit
+length of every root of this independently derived finite-field fiber,
+under the explicit successful Newton and Atkin checks. Its audit also has
+only foundational axioms. The paper's
+finite-characteristic eta-to-actual-kernel norm identity and one-step
+Frobenius behavior are still unproved; this source-representation bridge
+does not establish those geometric claims or literal Python/C# execution.
+
+**Atkin manual divisor update (2026-10-19):**
+[`SEAAtkinManualDivisors.lean`](../lean/SEAAtkinManualDivisors.lean)
+proves that a finite integer trial over all smaller divisors selects
+exactly the prime divisors of every positive order. The Atkin controller
+now uses that manual list and proves equivalence with the abstract prime
+factor list. The Python/C# efficient trial scans agree with separate
+direct enumerators on 0–2048 and four larger inputs. The Lean audits pass
+at `-M2048` with only foundational axioms; literal efficient-loop
+refinement for arbitrary orders is still open.
+
+**Atkin controller update (2026-10-19):**
+[`SEAAtkinDegreeController.lean`](../lean/SEAAtkinDegreeController.lean)
+models both hosts' complete accepted-return path: shape and derivative
+guards, the literal initial Frobenius seed, candidate-order scan, and every
+proper-suborder gcd. Lean proves that every fiber root has exactly the
+returned Frobenius orbit length. It proves equality of the manual and
+initialized fast routes and retains the actual trace under the separately stated
+finite-field eta norm and Frobenius premises. The focused `-M2048` audit
+has only foundational axioms. Independent 1,354-polynomial small-field
+tests check each Python and C# controller against factor orbits. This
+functional model does not yet prove literal host runtime semantics, manual
+efficient trial-loop execution, or finite-field eta specialization.
+
+**Atkin source-guard update (2026-10-19):** Lean now derives the accepted
+fiber's monicity, exact degree, and low-coefficient `eraseLead` identity
+from the Python/C# length and unit-leading-cell guards. The guarded trace
+theorem composes these with the source integer Frobenius cache and normalized
+gcd length checks. It retains the true trace assuming the finite-field eta
+fiber norm and one-step Frobenius law; establishing those geometric facts
+and literal mutable host control-flow correspondence remains open. The
+focused Lean 4.35.0-rc3 audits use only standard foundational axioms.
+The source-shaped C# long-division and Python cached Newton composition
+routes now have a separate exact-array agreement theorem, including the
+single- versus double-reduction Horner variants, under the proved reciprocal
+cache invariant. This narrows the remaining host refinement to actual method
+and mutable-cache execution; it does not establish the finite-field eta
+identity.
+The checked integer Newton/extraction rows now assemble into a full
+specialized eta polynomial whose reduction matches the independently
+constructed finite-field polynomial. A source-shaped modular Horner proof
+shows how both hosts turn low-first bivariate rows into the fiber sent to
+Atkin. These algebraic specialization results do not imply that the
+specialized fiber is the norm over actual finite-field isogeny kernels.
+
+**SEA extension-field quotient update (2026-10-19):** The accepted
+source polynomial defines a Galois-stable complete cyclic kernel, and the
+actual Velu quotient descends to the base field. A field-generic Laurent
+function-field lift now proves that quotient is exactly the short curve
+whose coefficients are the complete kernel root sums. The accepted
+integer Newton target, including each `% p` reduction, is proved to map
+to those actual coefficients under the source-factor and retry checks
+for `0 < d` and `max(7, 2d+1) < p`. The prime level and numeric guard now
+derive every degree and characteristic premise. A checked eta proposal is
+proved to equal the actual quotient target, without assuming its analytic
+origin. All nine focused audit endpoints use only
+standard foundational axioms. The remaining SEA paper identity is the
+eta-selected candidate's unconditional relation to that actual quotient; literal host
+control flow and the characteristic-5/7 small-degree cases remain to be closed.
+The executable Python/C# general Elkies paths defer `p <= max(7, ell)` to
+exact Schoof, so no accepted fast-path target uses the excluded local
+denominators. This guard does not prove the eta-to-quotient identity.
+For prime levels, `SEAEtaFiniteNewtonLoop` proves that the same guard implies
+`ell+1 < p`, so its finite Newton row has exactly the characteristic
+precondition enforced by the hosts.
+
+**SEA actual-quotient update (2026-10-19):** Lean now normalizes both
+actual Vélu coordinates at the invariant parameter and derives
+`a₁=a₂=a₃=0` for the actual quotient from its own equation. The low-cell
+comparison is proved for generic power and Laurent series and then
+instantiated at the genuine cyclic kernel, with a standard-axiom audit.
+The actual quotient also satisfies the short-curve invariant ODE in the
+source function field. An explicit finite ordinate correction and the
+source differential cells now identify its actual `a₄,a₆` with the
+complete cyclic-kernel root sums, proving equality with the classical
+Vélu short target curve when `2 < d` and `2d+1 < p`. The remaining
+SEA paper obligation is to match the eta-selected target to that proved
+quotient; the RC4 population-law hypothesis remains separate.
+For rational cyclic kernels, the checked polynomial's coefficient-derived
+target is now proved to equal the actual quotient coefficients. The
+first two host target cells follow from that curve, and the actual
+quotient's normalized invariant-differential residual is now proved zero
+through the retained Laurent prefix. These are genuine finite-precision
+statements; they do not assume an exact differential for the truncated
+source parameter. The residual and quotient equation now yield the even
+ODE, and uniqueness identifies **all** retained host target cells with
+the actual quotient. The host's mathematical kernel extraction therefore
+recovers the genuine rational cyclic kernel without a target-prefix
+assumption. The coefficient-derived target of a checked rational kernel
+now composes with that extraction and recovers the checked polynomial
+coefficient by coefficient. The general extension-field eta-selection bridge and literal
+Python/C# execution refinement remain open.
+The production branch independently compares every eta proposal with
+Vélu coefficients recomputed from its recovered kernel before accepting
+the eigenvalue. `SEAElkiesVerifiedCandidateRecovery` proves this matching
+proposal suffices for mathematical host recovery in the rational checked
+case without assuming an eta identity; a forged-proposal Python regression
+confirms rejection. The analytic eta result still matters for faithful
+coverage of the SEA paper and completeness of that fast search path.
+The field-reduced low-first coefficient array has a matching Lean
+Newton-target theorem; its length and top-one guard imply monicity and
+degree. Composed with rational checked-kernel recovery, a target matching
+that source-shaped array check recovers the same kernel. This narrows
+the implementation bridge; the later source and extension lemmas
+cover integer arithmetic and accepted cyclic-kernel root sums.
+The same theorem is instantiated on the hosts' integer
+`initial ++ [1]` array in `SEAElkiesVerifiedSourceCandidateRecovery`;
+the field-reduced polynomial is definitionally the already-verified
+Schoof source-array polynomial. This is a source-denotation bridge, not
+a claim that all Python/C# operations have been refined in Lean.
+`SEAVeluIntegerTargetBridge` additionally proves every intermediate
+integer `% p` step in the first-three Newton target computation casts
+to the field-array formula. The algebraic arithmetic bridge is now
+proved; literal source-language control flow remains separate. The
+extension-field quotient interpretation is established above.
+`SEAVeluTargetMap` and `SEAVeluExtensionTarget` prove that this
+base-field target transports to the complete cyclic-kernel root sums
+in an extension field. `SEAVeluExtensionSourceTarget` starts at the
+hosts' integer kernel array and intermediate modulo steps.
+`SEAVeluAcceptedSourceTarget` uses the already-proved source factor and
+checked-retry receipts to identify the accepted kernel as cyclic in an
+algebraic closure, so root closure is a theorem rather than a premise
+at that boundary. The extension-field `veluCurve` coefficient identity
+is established above. The eta-selected target identity and literal
+Python/C# execution refinement remain.
+This update supersedes older notes below that treat the quotient's
+`a₄,a₆` identification as open.
+
+**SEA signed-scan update (2026-10-18):** the finite source-shaped
+Frobenius, signed candidate, comparison, and sole-result routes now
+compose with full cyclic-kernel equality to recover the actual trace
+residue in Lean. A nonzero root of the accepted cyclic kernel is now
+proved to be a generator, and the checked source factor array and retry
+receipt compose with the signed return. The modeled split controller now
+carries child-divides-parent certificates, so the selected leaf inherits
+the kernel root. Literal host-to-model split and receipt extraction, and
+the eta-selected normalized quotient, remain open.
+
+**SEA function-field update (2026-10-18):** the source curve's original
+Laurent coordinates now give a proved function-field embedding. The
+exponent-doubling map identifies the host's even stream with the geometric
+`z` parameter, and the embedding carries actual polynomial evaluations.
+The remaining paper identity requires transporting the invariant
+derivation and normalized Vélu target coordinate through that embedding,
+then matching the eta-selected target. Earlier notes below that list the
+source function-field lift as open are superseded.
+
+**SEA finite-field bridge update (2026-10-18):** the actual source stream,
+cyclic-kernel Laurent substitution, nonzero kernel evaluation, pole-cleared
+first and second logarithmic derivative, and identification of the host
+`H'/H` quotient are now Lean-audited. This proves the source side of the
+Schoof–Elkies–Atkin coefficient identity. The geometric normalization of
+Vélu's target in the same Laurent completion and the identification of the
+eta-selected target coefficients remain research-paper coverage gates.
+The normalized source abscissa is also proved transcendental in the host's
+even Laurent parameter by a degree-independent leading-coefficient
+argument. The original `z`-parameter function-field lift and bounded
+differential compatibility are now established as described above;
+normalized target transport remains the open paper identity.
+
+Research review: **2026-10-15**, with the RC4 audit expanded **2026-10-16**;
+implementation/proof evidence updated **2026-10-18**. Coverage: **challenges 1–66**, including
+the independent curve-order bonus, full SEA, Naito's MD4 improvement, and
+the historical PARIS256 extension. This is a scope and evidence register
+for the Cryptopals project and its future Palomar handoff. It is **not a
+certificate that every listed obligation is finished**.
+
+**SEA checkpoint (2026-10-18):** the normalized and all indexed analytic
+torus-to-curve maps are now proved additive and bijective; the existing
+source-to-target point map is a surjective additive homomorphism with its
+classified order-`ell` kernel. The register includes chronological
+dependency rows; earlier "prove analytic addition" notes are superseded
+by the analytic addition and source-isogeny rows below. The intrinsic marked
+eta theorem and finite-field/host refinement are still open.
+
+The spelling is **Yusuke Naito**, not Nieto. His coauthors are Yu Sasaki,
+Noboru Kunihiro, and Kazuo Ohta. Their MD4 paper extends and corrects Wang
+et al.; it is not a separate Cryptopals challenge.
+
+## How to use this register
+
+The scope below is this project's required coverage, derived from the
+official exercises and the user's requested extensions. It does not
+silently add every algorithm mentioned in a paper's introduction or
+bibliography. Conversely, a published example, a checked collision, or a
+small-prime special case cannot replace the general algorithm that is in
+scope. Entries distinguish:
+
+- **Core:** mathematics and algorithms needed by an official exercise.
+- **Extension:** additional work explicitly requested here, especially
+  Naito, independent Schoof and SEA, and historical PARIS256.
+- **Context:** useful attribution or comparison; not an implementation of
+  every result in the source.
+- **Evidence:** existing code/proof locations, with limitations. A file's
+  existence alone does not establish a completed proof or passing build.
+
+The primary challenge sources are the official indexes for
+[Set 1](https://cryptopals.com/sets/1),
+[Set 2](https://cryptopals.com/sets/2),
+[Set 3](https://cryptopals.com/sets/3),
+[Set 4](https://cryptopals.com/sets/4),
+[Set 5](https://cryptopals.com/sets/5),
+[Set 6](https://cryptopals.com/sets/6),
+[Set 7](https://cryptopals.com/sets/7), and
+[Set 8](https://cryptopals.com/sets/8).
+The last now includes 65 and 66. Set 8 source links below use its published
+`.txt` files; the corresponding extensionless pages are not reliable links.
+
+Related ledgers:
+[formalization status](FORMALIZATION_STATUS.md),
+[execution plan](PLAN_55_66.md),
+[reliability](RELIABILITY.md),
+[MD4 errata](MD4_ERRATA.md),
+[RC4 audit](RC4_BIAS_AUDIT.md),
+[challenge errata](CRYPTOPALS_ERRATA.md), and
+[PARIS256 scope](PARIS256.md).
+Those files contain detailed proofs and historical progress; this register
+provides the cross-paper contract and current evidence boundaries.
+
+## What the 2^-128 engineering target means
+
+For a supported input and the stated source of randomness, let `T` be the
+work performed, `B` the declared finite budget, and `R` the result. The
+required event is
+
+```text
+Pr[wrong result OR no correct result before budget B] <= 2^-128.
+```
+
+The theorem must identify its quantifiers: every valid input, an explicitly
+specified distribution of inputs, or only a certified concrete instance.
+These are different claims. Recovery of a unique secret also differs from
+returning all secrets consistent with a transcript, or producing any valid
+forgery/collision. A verifier can certify a forgery without identifying the
+original secret.
+
+This target requires **correctness, termination/resource accounting, and
+probability**, not merely expected complexity. In particular:
+
+| Available claim | What it permits | What is still needed |
+|---|---|---|
+| Deterministic complete algorithm | Failure probability zero in its mathematical model | A finite resource bound and connection to the actual algorithm |
+| Fresh-trial success at least `s` conditional on every preceding failure | Exhaustion at most `(1-s)^N` after `N` trials | A proof of that bound for the implemented sampler, including all rejected guards |
+| Expected nonnegative work at most `W` | Markov gives `Pr[T > B] <= W/B` | A uniform expectation bound and a feasible budget; `B = 2^128 W` is generally useless engineering |
+| IID bounded scores with a proved population gap | Concentration can give an explicit sample budget | True distribution, independence, selection/calibration error, rounding, and simultaneous comparisons |
+| Approximate cryptanalytic probability | A model or research hypothesis | A rigorous inequality for the exact experiment, with an error bound on the approximation |
+| Measured success rate or a successful fixture | Reproducible implementation evidence | A theorem for unobserved runs; observing no failures is not a `2^-128` proof |
+| A candidate passes a public check | The candidate satisfies that relation | Uniqueness where required, and a bound on failure to find any candidate |
+
+Independence is not always necessary: conditional success lower bounds
+can suffice. It must not be inferred from changing an RNG seed, traversing
+different bit masks, or sampling related messages. Statistical dependence
+between different positions is allowed when the actual proof uses a union
+bound and needs product marginals only within each position.
+
+A useful allocation is `2^-129` each for wrong answers and exhaustion.
+Other failures—calibration, ambiguous tags, false primality, rank stalls,
+bad setup, or an additional fallback—must fit inside the same total, not
+receive another full allowance. For the *joint run of all 66* to meet
+`2^-128`, `2^-135` per challenge suffices. This is stronger than the
+per-challenge requirement. Exact integer inequalities and minimal retry
+counts belong in Lean, not floating-point comments.
+
+An ideal random tag or PRF assumption is a named cryptographic assumption,
+not a theorem about actual HMAC-SHA256. OS entropy and machine execution
+are implementation boundaries. Deterministic completion is preferable
+when it gives a feasible guarantee without a new distributional premise.
+
+There are information limits too. Challenge 22's single 32-bit MT output
+need not identify a unique timestamp seed. No amount of retry arithmetic
+can recover information absent from that transcript. Returning every
+matching in-window seed is a different, provable specification. See
+[RELIABILITY.md](RELIABILITY.md).
+
+## Challenge-to-source map
+
+IDs refer to the standards and paper entries below. Grouped rows enumerate
+every challenge, including exercises with no uniquely mandated paper.
+An algorithm explained directly by Cryptopals remains a required solution
+even when its row has only a standard or a contextual paper.
+
+| Challenges | Required construction | Research / specification scope |
+|---|---|---|
+| 1 | Hex to Base64 | S1; manual bit packing, canonical padding, reference parity |
+| 2 | Fixed XOR | Byte algebra; S1 for input/output encoding |
+| 3, 4 | Single-byte XOR and detection | Finite key scan and explicitly defined language score; no paper establishes universal English identification |
+| 5, 6 | Repeating-key XOR and recovery | XOR, Hamming distance, key-length ranking and transposition; heuristic ranking is not a distribution-free recovery theorem |
+| 7, 8 | AES-ECB and repeated-block detection | S2, S3; repetition is evidence under stated block assumptions, not universal proof of ECB |
+| 9, 10 | PKCS#7 and AES-CBC | S3, S4 |
+| 11 | ECB/CBC oracle detection | S2, S3; collisions and finite probe/setup behavior need explicit treatment |
+| 12, 13, 14 | ECB suffix recovery, cut-and-paste, unknown prefix | S2, S3, S4; alignment, full-byte dictionaries and framing are core |
+| 15, 16 | Strict padding and CBC bit flipping | S3, S4; exact block algebra and parser acceptance |
+| 17 | CBC padding oracle | P1, S3, S4; false padding confirmation is mandatory |
+| 18 | CTR | S3, with the challenge's exact nonce/counter byte order |
+| 19, 20 | Fixed-nonce CTR | S3, P2 context; full many-time-pad recovery and honest ambiguity reporting |
+| 21, 22, 23, 24 | MT19937, seeds, cloning and stream use | P3; 32-bit version, initialization, twist, untemper, exact search domains |
+| 25, 26, 27 | CTR edit, CTR bit flips, CBC IV=key | S3; chosen-input algebra and complete oracle flow |
+| 28, 29, 30 | Prefix MAC, SHA-1/MD4 length extension | S5, S6, P4; actual padded continuation and key-length search |
+| 31, 32 | HMAC timing recovery | S6, P5 context; prefix comparator, measurement/noise model and finite recovery |
+| 33, 34, 35 | DH and malicious parameters | P6, P7; honest agreement and every requested injected-generator case |
+| 36, 37, 38 | SRP and weakened variants | P8, S7; challenge equations, zero-key and offline dictionary paths |
+| 39, 40 | RSA and broadcast | P9, P10, S8; CRT and exact roots, including nonunit RSA messages |
+| 41, 42 | Unpadded RSA recovery, e=3 signature forgery | P9, P11, S8; blinding unit and exact lax/strict parsers |
+| 43, 44, 45 | DSA nonce and parameter attacks | S9, P12; finite nonce scan, all captured records, both bad generators |
+| 46 | RSA parity | P9, S8; exact interval recurrence, no floating-point narrowing |
+| 47, 48 | PKCS#1 v1.5 oracle | P13, S8; simple and complete interval algorithm, blinding and multi-interval cases |
+| 49, 50 | CBC-MAC forgeries and chosen hash collision | P14, S2, S3; both IV cases, bridge, parser/JavaScript extra credit |
+| 51 | Compression length side channel | P15; stream and CBC cases; manual compressor and reference route |
+| 52 | Iterated-hash multicollisions and cascade | P16; both attacks and actual work counting |
+| 53 | Expandable messages | P17; all selectable lengths and equal-length second preimage |
+| 54 | Herding | P18; commit before prefix, diamond and exact-length suffix |
+| 55 | MD4 collision generation | P19, P20; corrected full MD4 path, source modifier and completion |
+| 56 | Fresh-128-bit-key RC4 cookie | P21–P24; actual z16/z32 laws, all-bin estimator, total error and exhaustion |
+| 57 | Subgroup confinement | P7; exact-order elements, tag scan, CRT and bounded secret recovery |
+| 58 | Kangaroo and remaining-secret recovery | P25, P26; both published intervals, confinement composition, deterministic completion |
+| 59 | ECDH, invalid curves, independent curve order | P27–P30a; includes both Schoof and SEA extensions and eta-quotient modularity |
+| 60 | Montgomery ladder and twist recovery | P25, P26, P31; EFD, both groups, sign resolution and remaining log |
+| 61 | ECDSA and RSA duplicate-signature key selection | P26, P32, S8, S9; both variants and generalized CRT |
+| 62 | Biased-nonce ECDSA and handwritten LLL | P33–P36, S9; actual lattice, exact arithmetic, key recovery and success conditions |
+| 63 | Manual GCM and nonce-reuse recovery | S10, P37–P38, P40; full field/polynomial/factorization route plus deterministic selection |
+| 64 | Truncated-tag GCM key recovery | S10, P39; full editable matrix, oracle feedback, rank, and the final zero-versus-nonzero key probe |
+| 65 | Length-extension improvement | S10, P39 plus official extension; affine system, length encoding, no-success case and fallback |
+| 66 | Operation-fault DH recovery and real carry-fault extension | P41; separate official artificial oracle and historical PARIS256 routes |
+
+## Standards and primitive specifications
+
+These are normative algorithm sources rather than attack papers. Their
+required subset is the primitive actually used by the challenge. Keeping
+an efficient library route is encouraged; the proof route uses the manual
+algorithm. No proof of a third-party crypto library is required.
+
+| ID | Primary source | Required subset and boundary |
+|---|---|---|
+| S1 | Simon Josefsson, [RFC 4648: Base16, Base32, and Base64 Data Encodings](https://www.rfc-editor.org/info/rfc4648/) (2006) | §§3, 4, 8 and applicable §10 vectors: bytes, Base64 alphabet, residual bits, padding and Base16. Base32 and URL-safe Base64 are outside challenge 1's required conversion. Link this official source on its alphabet-table video scene. |
+| S2 | NIST, [FIPS 197: AES](https://csrc.nist.gov/pubs/fips/197/final) (2001, editorial update 2023) | Complete AES-128 encryption, inverse, key schedule and field arithmetic where used; published vectors and manual/reference parity. AES-192/256 are additional scope only if a route uses them. This is correctness, not a proof of AES security. |
+| S3 | Dworkin, [SP 800-38A](https://csrc.nist.gov/pubs/sp/800/38/a/final) (2001) | ECB, CBC and CTR definitions and vectors; mode inversion/XOR equations. Cryptopals CTR serialization must be specified separately rather than assumed identical to one NIST example. CFB/OFB are not required here. |
+| S4 | Housley, [RFC 5652, §6.3](https://www.rfc-editor.org/rfc/rfc5652.html#section-6.3) (2009) | The PKCS#7/CMS padding rule, including a complete extra block and strict validation. No ASN.1 CMS implementation is implied. |
+| S5 | Rivest, [RFC 1320: MD4](https://www.rfc-editor.org/info/rfc1320/) (1992); NIST, [FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) (2015) | Complete used MD4, SHA-1 and SHA-256 rounds, padding, byte order and digest serialization; continuation state for extension. SHA-2 variants not used are outside scope. RFC 1320's security claims are historical. |
+| S6 | Krawczyk, Bellare, Canetti, [RFC 2104: HMAC](https://www.rfc-editor.org/info/rfc2104/); [RFC 4231 vectors](https://www.rfc-editor.org/info/rfc4231/) | Key normalization, inner/outer pads, concrete used hashes and relevant vectors. A functional proof does not establish PRF security or collision-free subgroup tags. |
+| S7 | Taylor et al., [RFC 5054](https://www.rfc-editor.org/info/rfc5054/) (2007); Wu, [RFC 2945](https://www.rfc-editor.org/info/rfc2945/) (2000) | SRP background and public-value validation. State differences in `k`, hash inputs, integer padding and proof messages. The challenge is not a claim of TLS-SRP wire compatibility. |
+| S8 | Moriarty et al., [RFC 8017](https://www.rfc-editor.org/info/rfc8017/) (2016) | Integer/octet conversion, RSA primitives, RSAES-PKCS1-v1_5 and EMSA-PKCS1-v1_5 relevant to 39–48 and 61. OAEP/PSS provide context, not an obligation to implement unrelated schemes. |
+| S9 | NIST, [historical FIPS 186-4](https://csrc.nist.gov/pubs/fips/186-4/final) (2013) | DSA/ECDSA equations, integer reduction, nonce and domain validation as used. This is a historical algorithm reference; do not present it as the current standard or equate a deliberately lax challenge verifier with compliant verification. |
+| S10 | Dworkin, [SP 800-38D](https://csrc.nist.gov/pubs/sp/800/38/d/final) (2007) | Used GCM/GHASH algorithms, bit reflection, AAD/ciphertext padding, length block, counters and tags; Appendices B/C for truncation. Pin this edition when discussing the challenge's short-tag guidance. The NIST landing page records a planned revision; future policy changes do not change historical attack scope. |
+| S11 | Strombergson and Josefsson, [RFC 6229: RC4 test vectors](https://www.rfc-editor.org/info/rfc6229/) (2011) | Correct KSA/PRGA and indexing via vectors. Vectors prove neither RC4 population biases nor cookie recovery probability. |
+
+## Papers for the foundational sets
+
+### P1 — Vaudenay: CBC padding oracle
+
+Serge Vaudenay, *Security Flaws Induced by CBC Padding—Applications to
+SSL, IPSEC, WTLS…*, EUROCRYPT 2002.
+[Publisher DOI](https://doi.org/10.1007/3-540-46035-7_35).
+
+**Core, 17:** bytewise CBC recovery from the challenge's Boolean padding
+oracle, chosen preceding-block changes, padding ambiguity and an explicit
+query bound. Retain strict PKCS#7 handling. The paper's treatment of
+other protocol/error oracles is context; implementing SSL/IPsec/WTLS is
+not required. A correct finite-byte search with a disambiguating query
+can be deterministic. Do not replace that argument with the claim that
+accidental longer padding is unlikely. Existing entry point:
+[Set 3](SET3.md), [challenge erratum](CRYPTOPALS_ERRATA.md).
+
+### P2 — Shannon: reuse of a secret pad
+
+Claude E. Shannon, *Communication Theory of Secrecy Systems*, Bell
+System Technical Journal 28 (1949), 656–715.
+[Primary article DOI](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x).
+
+**Context, 5–6, 19–20:** XOR cancellation when a keystream is reused and
+the distinction between perfect secrecy and plaintext redundancy. The
+whole information-theoretic theory and its other cipher analyses are
+not required implementations. Natural-language scoring cannot guarantee
+recovery for every arbitrary plaintext; the challenge fixtures and an
+explicit candidate specification must remain separate from that claim.
+
+### P3 — Matsumoto–Nishimura: MT19937
+
+Makoto Matsumoto and Takuji Nishimura, *Mersenne Twister: A
+623-Dimensionally Equidistributed Uniform Pseudo-Random Number Generator*,
+ACM TOMACS 8 (1998), 3–30.
+[Authors' paper](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/ARTICLES/mt.pdf),
+[authors' updated initialization sources](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/VERSIONS/C-LANG/c-lang.html).
+
+**Core, 21–24:** the 32-bit recurrence, masks, tempering, exact inverse
+tempering, cloning and seed/token scans. Record which initialization
+revision the hosts use. The period/equidistribution and primitivity
+arguments require their own proof if advertised as formally established;
+they are not prerequisites for the clone attack's recurrence proof.
+Other generator families and automatic parameter search are outside scope.
+All search ambiguity must be retained; the true seed's inclusion is not
+unique identification. Evidence: [Set 3](SET3.md), [reliability](RELIABILITY.md).
+
+### P4 — Merkle and Damgård: iterated hashing
+
+Ralph C. Merkle, *One Way Hash Functions and DES*;
+Ivan B. Damgård, *A Design Principle for Hash Functions*, CRYPTO 1989.
+[Merkle DOI](https://doi.org/10.1007/0-387-34805-0_40),
+[Damgård DOI](https://doi.org/10.1007/0-387-34805-0_39).
+
+**Core dependencies, 28–30, 52–55:** iteration, public chaining state,
+length strengthening and continuation of the actual MD4/SHA-1 encodings.
+Require the equal-length suffix/continuation lemmas used by later attacks.
+The complete DES-based designs and all generic collision-resistance
+reductions are not required. A prefix-MAC tamper check cannot establish
+unforgeability; challenge 29 demonstrates why. Evidence: [Set 4](SET4.md),
+[Set 7](SET7.md).
+
+### P5 — Kocher: timing leakage
+
+Paul C. Kocher, *Timing Attacks on Implementations of Diffie-Hellman,
+RSA, DSS, and Other Systems*, CRYPTO 1996.
+[Author's paper](https://paulkocher.com/doc/TimingAttacks.pdf).
+
+**Context, 31–32:** timing as an observation channel and the distinction
+between noise and secret-dependent work. The implemented attack is the
+challenge's early-exit HMAC comparison, not Kocher's private-exponent
+attack. Prove the comparator model and estimator assumptions actually
+used. The original paper does not supply a tail bound for arbitrary
+HTTP scheduling noise. RSA timing, cache attacks and a general remote
+timing exploit are outside this implementation scope. Evidence:
+[Set 4](SET4.md).
+
+### P6 — Diffie–Hellman
+
+Whitfield Diffie and Martin E. Hellman, *New Directions in Cryptography*,
+IEEE TIT 22 (1976), 644–654.
+[Paper](https://cr.yp.to/bib/1976/diffie.pdf).
+
+**Core, 33–35; dependency, 57–60:** modular group exponentiation and
+agreement, followed by the exact malicious-public-value and generator
+cases. The paper's other public-key proposals and historical complexity
+discussion are context. Agreement is an algebraic theorem, not a proof
+that discrete logarithms are hard. Reference: [Set 5](SET5.md).
+
+### P7 — Lim–Lee: subgroup confinement
+
+Chae Hoon Lim and Pil Joong Lee, *A Key Recovery Attack on Discrete
+Log-Based Schemes Using a Prime Order Subgroup*, CRYPTO 1997, 249–263.
+[Publisher DOI](https://doi.org/10.1007/BFb0052240).
+
+**Core, 57; dependency, 34–35, 58–60:** exact-order malicious elements,
+observable shared-secret tests, residue recovery and CRT; identify the
+public validation that prevents confinement. Other named protocol
+instantiations in the paper are context. A MAC response is not magically
+an injective encoding: prove separation or declare and budget the tag
+assumption. Current 57–58 proofs give deterministic modeled recovery
+under separated tags and a conditional ideal-tag bound; they do not prove
+actual HMAC pseudorandomness. See [Set 8](SET8.md),
+[reliability](RELIABILITY.md), [round results](PLAN_55_66.md).
+
+### P8 — Wu: SRP
+
+Thomas Wu, *The Secure Remote Password Protocol*, NDSS 1998.
+[Primary paper and event record](https://www.ndss-symposium.org/ndss1998/secure-remote-password-protocol/).
+
+**Core, 36–38, with S7:** registration, honest shared-secret algebra,
+zero-key validation failure and the deliberately simplified dictionary
+variant. Specify exact challenge encodings rather than calling them
+SRP-6a verbatim. Full PAKE security, TLS negotiation and every SRP
+revision are outside scope. Dictionary completeness means the correct
+password is included when present, not that a finite dictionary always
+contains it or that transcript matches are unique. Evidence: [Set 5](SET5.md).
+
+### P9 — Rivest–Shamir–Adleman: RSA
+
+Ronald L. Rivest, Adi Shamir and Leonard Adleman, *A Method for Obtaining
+Digital Signatures and Public-Key Cryptosystems*, CACM 21 (1978), 120–126.
+[Authors' paper](https://people.csail.mit.edu/rivest/Rsapaper.pdf).
+
+**Core, 39; dependency, 40–48, 61:** two-prime RSA correctness, including
+nonunit messages, exponent inversion, canonical integers/bytes and the
+multiplicative identity used by the attacks. Security conjectures and
+unrelated application protocols are context. Probable-prime tests need
+their own reliability accounting, below. Do not conflate a proved RSA
+identity with an adequate padding-oracle search budget. Evidence:
+[Set 5](SET5.md), [Set 6](SET6.md).
+
+### P10 — Håstad: low-exponent broadcast
+
+Johan Håstad, *On Using RSA with Low Exponent in a Public Key Network*,
+CRYPTO 1985, 403–408.
+[Publisher DOI](https://doi.org/10.1007/3-540-39799-X_29).
+
+**Core, 40:** same-message, exponent-3 broadcast, pairwise CRT and exact
+integer cube recovery. The paper's broader related-message/generalized
+constructions are context unless explicitly added. Coppersmith small-root
+machinery is not needed for this special case and must not be credited as
+implemented. CRT reduction is essential before taking the integer root;
+the challenge's contrary instruction has a checked counterexample in
+[Set 5](SET5.md). Subject to the stated conditions, this route is
+deterministic.
+
+### P11 — Bleichenbacher's 2006 signature forgery
+
+Daniel Bleichenbacher, CRYPTO 2006 rump-session attack, described in
+Hal Finney's August 2006
+[firsthand account](https://mailarchive.ietf.org/arch/msg/openpgp/5rnE9ZRN1AokBVj3VqblGlP63QE/).
+
+**Core, 42:** exponent-3 cube construction and a verifier that accepts
+trailing material after DigestInfo. Prove the actual block bytes, message
+digest, cube interval and strict rejection. This source is a firsthand
+report, not a full peer-reviewed paper. It is distinct from the 1998
+RSA decryption oracle. Other ASN.1 parser variants are outside scope.
+Existing concrete evidence: [SignatureForgeryConcrete.lean](../lean/SignatureForgeryConcrete.lean).
+
+### P12 — Vaudenay: DSA/ECDSA parameter validation
+
+Serge Vaudenay, *The Security of DSA and ECDSA*, PKC 2003, 309–323.
+[Primary paper](https://iacr.org/archive/pkc2003/25670309/25670309.pdf).
+
+**Core, 45:** the bad-generator examples in §3.3 and the validation
+preconditions they violate. S9 supplies nonce-recovery algebra for 43–44.
+Do not undertake the whole paper's unrelated security analyses as part
+of challenge 45. Include the `0^0` exception for `g=0` and all inverse/range
+requirements for the magic signature. Evidence: [DSAConcrete45.lean](../lean/DSAConcrete45.lean),
+[challenge errata](CRYPTOPALS_ERRATA.md).
+
+### P13 — Bleichenbacher 1998: complete PKCS#1 oracle
+
+Daniel Bleichenbacher, *Chosen Ciphertext Attacks Against Protocols Based
+on the RSA Encryption Standard PKCS #1*, CRYPTO 1998, 1–12.
+[Paper copy](https://yurichev.org/Bleich1/bleichenbacher98.pdf),
+[official exercise](https://cryptopals.com/sets/6/challenges/47).
+
+**Core, 47–48:** the full relevant attack: initial blinding, Steps
+2a/2b/2c, Step 3 interval intersection/merge and final unblinding.
+Challenge 47 emphasizes the singleton-interval case; 48 requires the
+general case. Preserve exact inclusive endpoints and ceilings. The
+challenge's `00 02` prefix oracle is weaker validation than full PKCS#1
+format checking and has a different acceptance rate. Report the chosen
+oracle explicitly. Protocol deployments and optimized later attacks are
+context. Paper query estimates are not a proof of completion under every
+host search cap. Evidence: [Set 6](SET6.md), `PaddingOracle*.lean`.
+
+### P14 — Bellare–Kilian–Rogaway: CBC-MAC
+
+Mihir Bellare, Joe Kilian and Phillip Rogaway, *The Security of the Cipher
+Block Chaining Message Authentication Code*, JCSS 61 (2000), 362–399;
+conference predecessor, CRYPTO 1994.
+[Authors' full paper](https://cseweb.ucsd.edu/~mihir/papers/cbc.pdf).
+
+**Core mathematics, 49–50:** CBC-MAC chaining and its input-domain/IV
+restrictions, variable-IV compensation, variable-length splice, and
+chosen-state bridge. The full fixed-length PRF reduction is context,
+not required to prove a concrete forgery. The challenge's intentionally
+insecure service must not be described as a counterexample to that
+fixed-length theorem. Actual parser acceptance and challenge 50's browser
+extra credit are part of our solution. Evidence: [CBCMACFull.lean](../lean/CBCMACFull.lean).
+
+### P15 — Kelsey and CRIME: compression leakage
+
+John Kelsey, *Compression and Information Leakage of Plaintext*,
+FSE 2002, 263–276.
+[Primary paper](https://www.iacr.org/cryptodb/archive/2002/FSE/3091/3091.pdf).
+Juliano Rizzo and Thai Duong's CRIME presentation (2012) is deployment
+context; [challenge 51](https://cryptopals.com/sets/7/challenges/51)
+defines the actual local oracle.
+
+**Core, 51:** chosen-input redundancy, compressed-length discrimination,
+byte/block boundary effects, ambiguous guesses and both stream/CBC
+observations. Require the manual LZSS route alongside the zlib reference;
+these are distinct compressors, so prove the model actually used.
+Full DEFLATE, TLS/SPDY deployment and every stateful/stateless attack in
+Kelsey's paper are not implied. No universal success/noise bound follows
+from compression alone. Evidence: [LZSSLength.lean](../lean/LZSSLength.lean),
+[Set 7](SET7.md).
+
+## Iterated hashes, MD4 and RC4
+
+### P16 — Joux: multicollisions and cascading
+
+Antoine Joux, *Multicollisions in Iterated Hash Functions. Application
+to Cascaded Constructions*, CRYPTO 2004, 306–316.
+[Publisher DOI](https://doi.org/10.1007/978-3-540-28628-8_19).
+
+**Core, 52:** both the binary collision chain giving `2^k` equal-length
+messages and its application to a concatenated pair of hashes. Show
+distinctness and equal final padded hashes, then count compression
+queries. The paper's analyses of other named hash designs are context.
+Birthday/random-function work estimates do not become a tail bound for
+a fixed truncated-AES compression function merely by citing this paper.
+Use the actual complete search or a stated sampling model. Evidence:
+[JouxFull.lean](../lean/JouxFull.lean),
+[JouxConcrete52.lean](../lean/JouxConcrete52.lean).
+
+### P17 — Kelsey–Schneier: expandable messages
+
+John Kelsey and Bruce Schneier, *Second Preimages on n-Bit Hash Functions
+for Much Less than 2^n Work*, EUROCRYPT 2005, 474–490.
+[Author-hosted full paper](https://www.schneier.com/wp-content/uploads/2016/02/paper-preimages.pdf).
+
+**Core, 53:** expandable-message construction, all lengths from `k` through
+`k+2^k-1`, intermediate-state bridge and suffix indexing that preserves
+the target's total length and padding. Audit its work/space analysis
+for this construction. Other structural variants and fixed-point
+techniques are context unless the code uses them. Random-compression
+estimates do not prove completion of the concrete toy hash's bounded
+search. Evidence: [ExpandableFull.lean](../lean/ExpandableFull.lean).
+
+### P18 — Kelsey–Kohno: herding
+
+John Kelsey and Tadayoshi Kohno, *Herding Hash Functions and the
+Nostradamus Attack*, ePrint 2005/281, revised 2006; EUROCRYPT 2006,
+183–200.
+[Primary version record](https://eprint.iacr.org/2005/281).
+
+**Core, 54:** commit-first diamond, later arbitrary prefix, leaf bridge,
+path reconstruction and exact final length. Cover the precomputation /
+online work tradeoff for the implemented diamond. The remaining
+application scenarios and every theoretical herding variant are context.
+State which collision/bridge searches are deterministic and which need
+tail bounds. A concrete successful diamond proves a fixture, not a
+uniform success rate. Evidence: [HerdingFull.lean](../lean/HerdingFull.lean).
+
+### P19 — Wang et al.: MD4, with unrelated parts separated
+
+Xiaoyun Wang, Xuejia Lai, Dengguo Feng, Hui Chen and Xiuyuan Yu,
+*Cryptanalysis of the Hash Functions MD4 and RIPEMD*, EUROCRYPT 2005,
+1–18.
+[Primary full paper](https://www.iacr.org/archive/eurocrypt2005/34940001/34940001.pdf).
+
+**Core, 55:** §2.1 MD4, §3 Boolean/differential notation, §4 MD4
+collision attack, and the MD4 tables/appendix needed to reproduce its
+path, single-step and multistep modification. Prove the resulting
+distinct blocks collide in the **ordinary padded digest**, not only
+in the unpadded compression state. Quantify primitive work separately
+from step-equivalent hash work.
+
+§2.2/§5 RIPEMD and §6 weak-message second-preimage analysis are separate
+algorithms, not part of challenge 55's MD4 collision obligation. Do not
+say the whole paper is implemented or formally proved. Its advertised
+success range and work estimates are not a fresh-block conditional
+success theorem for our corrected guarded source. The implemented MD4
+mathematics, source completion and deterministic fallback are additional
+evidence, below. Corrections must follow [MD4_ERRATA.md](MD4_ERRATA.md).
+
+### P20 — Naito et al.: corrected and improved MD4
+
+Yusuke Naito, Yu Sasaki, Noboru Kunihiro and Kazuo Ohta, *Improved
+Collision Attack on MD4*, 2005.
+[English ePrint 2005/151](https://eprint.iacr.org/2005/151),
+[five-page English PDF](https://eprint.iacr.org/2005/151.pdf),
+[eight-page Japanese technical report](https://ipsj.ixsq.nii.ac.jp/records/44758).
+
+**Extension, 55: all attack-relevant content of both versions.** Include
+the missing Wang conditions, failed/interfering modifications, improved
+round-two changes, reduced-backtracking round-three construction and
+worked examples. The short English summary does not replace the long
+report's detailed Table 7. The corrected condition in that table is
+`d4[i+19]=1`; its printed zero does not shield the changed bit.
+
+The probability audit must distinguish the finite fair-bit model
+`21/1024`, the suggested per-trial `1/4`, and the related `2^19`
+inner candidates. The long report's amplification expression does not
+establish independence of those candidates or the required conditional
+bound for all guarded host inputs. The reported average step-equivalent
+cost is not a worst-case machine-time guarantee.
+
+Current evidence: [MD4WangTotalSearch55.lean](../lean/MD4WangTotalSearch55.lean)
+proves the modeled solver completes after every finite random prefix:
+the same modifier on the zero block supplies a checked collision.
+Thus modeled exhaustion is zero without claiming a random-source
+probability theorem. The arbitrary-input Python/C# source refinement
+remains a boundary, despite substantial three-way parity checks.
+Keep modifier/path correctness and the actual fresh-block distribution
+as separate theorem obligations. See [reliability](RELIABILITY.md).
+
+### P21 — AlFardan et al.: single-byte RC4 recovery
+
+Nadhem J. AlFardan, Daniel J. Bernstein, Kenneth G. Paterson, Bertram
+Poettering and Jacob C. N. Schuldt, *On the Security of RC4 in TLS and
+WPA*, USENIX Security 2013; full version dated 2013-07-08.
+[Primary full paper](https://www.isg.rhul.ac.uk/tls/RC4biases.pdf),
+[authors' distribution data](https://www.isg.rhul.ac.uk/tls/RC4_keystream_dist_2_45.txt).
+
+**Core, 56:** KSA/PRGA, §3.1 single-byte distributions, §4.1
+full-distribution estimator/Algorithm 4, and relevant §5.1 experiments.
+Analyze both one-indexed z16/z32 under exactly fresh uniform 16-byte
+keys. Retain manual and efficient scoring routes with exact numerical
+error checks. Double-byte attacks, WPA-specific key scheduling and live
+TLS machinery are outside this exercise's required implementation.
+
+The measured distributions and per-byte simulation successes are not
+exact lower bounds for uniform-key population separation. The original
+paper's reported experiment size and the separately published `2^45`
+table must retain their distinct provenance. A table hash proves data
+identity, not IID key generation or population accuracy. We use the
+quantitative output-law claim as the explicit, empirically supported
+`H_RC4` hypothesis (`RC4ScoreMomentTotal.Interior` at the exact uniform-key
+population and fixed reference weights) for the conditional release theorem;
+its exact score-moment constants are our operational formulation, not a
+verbatim paper theorem. This is the adopted project contract: Lean proves the
+selector's `3·2^-130` total failure bound *if* `H_RC4` holds, and the
+independent empirical test can support that hypothesis with the stated
+false-certification guarantee. Sampling never proves the population
+inequalities as a deterministic fact. The unconditional exact-law research
+question remains open even though a full local cookie run succeeded.
+The additional [`RC4EmpiricalGate.lean`](../lean/RC4EmpiricalGate.lean)
+formalization proves the precise unconditional empirical claim supported by
+the paper-table-derived score: for a separate predeclared IID `2^39`-key
+validation sample, the joint event "validation passes and the following
+calibration/attack fails" is at most `2^-128`. The proof does **not** bound
+validation rejection. It uses `H_RC4` by cases inside the proof but does not
+take it as a theorem premise: false certification costs `2^-130`, while under
+`H_RC4` total recovery failure costs `3·2^-130`. The separate validation
+sample completed on 2026-10-18 with all predeclared guards passing. Its
+[cached receipt](../data/rc4_empirical_2p39/README.md) is verified in ordinary
+checks and supplies empirical qualification, not a deductive exact-law proof.
+The
+53,687,091,200-key calibration finished with all observed guards passing;
+its receipt explicitly leaves the population hypothesis unproved.
+We now kernel-check all 510 reference-row first- and second-moment margins
+through squared XOR-distance certificates; see
+[RC4 score moments](RC4_SCORE_MOMENTS.md). This certifies the published
+table's arithmetic, not the same inequalities for the uniform 128-bit
+keyspace. Neither this paper nor its table supplies a quantified
+`2^-128` bound on calibration rejection.
+  A further Lean Cauchy–Schwarz bridge reduces the required exact-law
+  comparison to two squared-distance keyspace inequalities, one each at
+  z16 and z32: the sum of squared differences between exact key counts and
+  `2^83` times the published counts must be at most `2^214` per row. This
+  would imply the full wrong-or-rejected bound, but the two inequalities
+  remain unproved for actual RC4. This is a precise alternative research
+  target, not a statistical inference from the published sample.
+
+### P22 — Sen Gupta et al.: key-length bias
+
+Sourav Sen Gupta, Subhamoy Maitra, Goutam Paul and Santanu Sarkar,
+*Proof of Empirical RC4 Biases and New Key Correlations*, SAC 2011.
+[Author-hosted paper](https://souravsengupta.com/publications/2011_sac.pdf).
+
+**Core supporting audit, 56:** the key-length-dependent result in
+Theorem 9 and the internal correlations it actually uses. Its displayed
+probability is approximate and the proof sketch assumes a uniform
+complementary event. Theorem 5 is not an exact z16/z32 population-gap
+theorem. Unrelated key-recovery/correlation results need not be
+implemented. This source helps explain the bias but does not close
+the exact-law engineering bound.
+
+The expanded derivation in Sen Gupta's
+[doctoral thesis, §3.1.3](https://souravsengupta.com/publications/2013_phd_thesis.pdf)
+states the `Z_l = -l` formula with `≈` (Theorem 3.9) and assigns the
+complementary event probability `1/N` by "random association." It supplies
+no quantified error term for that step. This confirms why the reported
+key-length mode is valuable evidence but cannot discharge our one-sided
+uniform-key moment inequalities or the calibration-rejection bound.
+Even an exact bound for that one output value would leave the other 255
+byte probabilities unconstrained, so it would not by itself prove every
+shift's score mean and second moment for the all-bin recovery algorithm.
+
+### P23 — Sarkar et al.: extended key-length biases
+
+Santanu Sarkar, Sourav Sen Gupta, Goutam Paul and Subhamoy Maitra,
+*Proving TLS-Attack Related Open Biases of RC4*, ePrint 2013/502.
+[Primary paper](https://eprint.iacr.org/2013/502.pdf).
+
+**Core supporting audit, 56:** §4, especially Theorems 10/11 and their
+premises, for key-length multiples including z32. The formulas use
+approximation and random-association assumptions. Other isolated-byte
+and state-anomaly results are context unless used. Do not translate
+an approximate equality into a proved one-sided bound without a
+quantified remainder. This is a scope limitation, not a claim that
+the observed biases are false.
+
+The random-permutation-state premise used by some related RC4 analyses
+cannot be justified by a small **whole-state** distance from the uniform
+16-byte-key KSA law. [This Lean support theorem](../lean/RC4KeyScheduleSupport.lean)
+shows that every actual key reaches a set containing at most `2^128` byte
+permutations, whereas a uniform byte permutation lands in that set with
+probability at most `2^-1500`. The event gap is at least `1-2^-1500`,
+and the same bound holds after any fixed number of PRGA steps.
+This does **not** refute a specific output-byte bias: a projection of two
+very different state laws can still have similar byte marginals. It does
+rule out transferring [random-permutation-state analyses](https://link.springer.com/article/10.1007/s10623-017-0355-3)
+to exact-key z16/z32 bounds using a generic small total-variation error.
+A targeted marginal calculation remains necessary.
+
+### P24 — Maitra–Paul–Sen Gupta: broadcast RC4
+
+Subhamoy Maitra, Goutam Paul and Sourav Sen Gupta, *Attack on Broadcast
+RC4 Revisited*, FSE 2011, 199–217.
+[Author-hosted full paper](https://souravsengupta.com/publications/2011_fse.pdf).
+
+**Core supporting audit, 56:** the zero-byte probability derivation,
+Lemma 1, Equation 8 and Corollary 1, where relevant to positions 16/32.
+The apparent numerical bounds inherit an ideal-randomness
+approximation; the paper discusses differences from 16-byte-key data.
+Even an exact zero-bin bound alone would not establish every all-bin
+or XOR-shift inequality required by our estimator. Other broadcast
+strategies are comparison routes, not silently implemented alternatives.
+
+Additional primary-source check (2026-10-16): Goutam Paul and Souvik Ray,
+[*Analysis of Burn-in period for RC4 State Transition*](https://eprint.iacr.org/2017/175.pdf),
+explicitly defines KSA*/PRGA* with a freshly uniform index `j` in §2 and
+restricts its analysis to that model. Its exact state-transition results
+therefore do not establish the required z16/z32 output bounds for actual
+16-byte-key KSA/PRGA. This is an explicit model scope, not a paper error.
+
+An additional lead, *Results on significant anomalies of state values after
+KSA in RC4*, IET Information Security 11(5), 267–272,
+[DOI 10.1049/iet-ifs.2016.0451](https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-ifs.2016.0451),
+has not had a full-text audit: the publisher/author full text could not be
+retrieved in this session. It is an unreviewed lead, not evidence that the
+exact-law gap is solved or impossible.
+
+Further context checked: Sabyasachi Dey and Santanu Sarkar,
+[*Settling the mystery of Zr = r in RC4*](https://eprint.iacr.org/2017/1072.pdf),
+ePrint 2017/1072 (journal version 2019). The accessible preprint's §2 studies
+a random-swap transition matrix. Crucially, the proof of Theorem 2 on printed
+page 16 explicitly multiplies event probabilities under assumed independence
+and assigns the complementary path probability `1/N`. Its next page reports
+experiments with 256-bit keys. These assumptions and the key-length difference
+prevent substituting its formula for the exact 128-bit-key moment inequalities
+needed here. Required scope is this supporting proof-scope audit; the matrix
+method is not an implemented alternate attack. Agreement of plotted curves
+does not supply a quantified remainder for the actual RC4 law.
+The preprint also says in its PRGA transition derivation (section 2.2) that
+`j_3` is *almost* uniform and therefore replaces the index law from the third
+round onward by `1/N`. That explicit approximation precedes Theorem 2 and
+would need a rigorous error bound before any transition-matrix expression
+could certify the actual z16/z32 distribution. This is a scope limitation of
+the paper's approximation, not evidence that its measured bias is false.
+There is a second model mismatch in the preprint's KSA transition derivation
+(section 2.2, printed page 8): it obtains a fresh uniform swap index by
+treating the current key byte as random independently of the current KSA
+history. Under the challenge's 16-byte key, the seventeenth KSA round uses
+the **same** key byte as the first round; its value is already determined by
+the first round's swap index. `RC4KSARepeatedKey.lean` proves this identity,
+that every first-byte value is possible, and that a first/seventeenth pair
+of unequal values has exactly zero keys. The conditional probability of
+repetition given the first swap index is exactly one. Thus the paper's fresh-byte
+transition argument does not directly describe the actual 128-bit-key KSA.
+This is a scope correction, not a claim that the observed output bias is
+absent or that no more refined dependent-key analysis could recover it.
+`RC4KSAPivotCoordinates.lean` gives the exact replacement: it proves a
+bijection between 16-byte keys and the first 16 KSA swap indices. Under a
+uniform key, every 16-index history has probability exactly `2^-128`;
+the remaining 240 KSA rounds and z16/z32 outputs are deterministic functions
+of that history. It rewrites exact output counts and weighted keyspace sums
+in these coordinates. This validates a fresh-pivot model for precisely the
+first 16 rounds while retaining the repeated-key dependence thereafter.
+It does not yet evaluate or bound the resulting `2^128`-term sums.
+
+### RC4: the exact missing theorem and acceptance rule
+
+The [detailed audit](RC4_BIAS_AUDIT.md) is authoritative. For the true
+byte law `p_r` and a nonzero plaintext XOR displacement `d`, the proved
+known-distribution likelihood route uses
+
+```text
+A_r(d) = sum_k sqrt(p_r(k) * p_r(k XOR d))
+Pr[any wrong byte wins] <= 30 * 255 * a^n
+    if every relevant A_r(d) <= a < 1.
+```
+
+The concentration/likelihood mathematics is formalized; the required
+quantitative inequalities for the **actual uniform-128-bit-key RC4
+laws** remain unproved. The fixed-table host route additionally handles
+calibration/guards, integer scoring and too-small margins. Its total
+failure theorem is conditional on explicit population inequalities;
+checking empirical plug-in values does not discharge them.
+
+The completed local experiment used 16,271,766,400 saved ciphertext
+samples and recovered all 30 fixture bytes. This is execution evidence,
+not an unconditional `2^-128` result. As of 2026-10-17 the project accepts
+a named RC4 output-law hypothesis for a **conditional** total guarantee.
+Calibration rejection remains in the failure event; an accepted-only or
+selective bound is insufficient.
+
+The [direct moment route](RC4_SCORE_MOMENTS.md) uses 510 scalar first moments
+and 510 second moments rather than all-bin table closeness. Exact rational
+root upper bounds, signed upward rounding and integer histogram guards agree
+in both hosts. The selective profile uses `13,421,772,800` fresh keys and
+proves false qualification at most `2^-130`; its accepted-and-failed event
+does not count rejection. The total profile uses `53,687,091,200` fresh keys
+and adds a Lean rejection bound at most `2^-130`, provided the **actual**
+uniform-key RC4 first and second moments satisfy explicit interior bounds.
+With that premise, the total wrong, missing-margin or rejection event is
+below `2^-128`. The premise is explicitly assumed and empirically supported,
+not proved for every uniform 16-byte key. The saved-run diagnostic
+passes both profiles' observed guards, but was used to choose them and falls
+short of the total sample budget.
+
+Full deductive closure without calibration would follow from 510 exact
+integer keyspace-average bounds `sum_key F_r,d(RC4_r(key)) <= -2^170`.
+Their implication for whole-cookie recovery is formalized; the inequalities
+themselves remain unproved. The total-calibration alternative requires both
+first- and second-moment interior bounds, equivalently 1,020 explicit
+keyspace-sum inequalities. Lean proves the integer-sum implication and
+rejection under those bounds; neither
+the papers nor a post-hoc pass establishes them. This is an evidence gap,
+not an erratum asserting the published approximations are false.
+
+## Discrete logarithms, elliptic curves and lattices
+
+### P25 — Pollard: kangaroos
+
+John M. Pollard, *Monte Carlo Methods for Index Computation (mod p)*,
+Mathematics of Computation 32 (1978), 918–924.
+[Primary paper](https://www.ams.org/mcom/1978-32-143/S0025-5718-1978-0491431-9/S0025-5718-1978-0491431-9.pdf).
+
+**Core, 58; dependency, 60:** the interval/kangaroo portion, group/distance
+invariants, collision reconstruction, stopping and validation. The rho
+method and factorization applications are outside this required route.
+The paper explicitly uses a crude independent-landing approximation;
+its approximate `1-exp(-theta)` is not a proved tail for the hosts'
+fixed jump function. Preserve a capped fast walk followed by deterministic
+BSGS completion. Complexity and RAM of the fallback must be reported.
+Evidence: [round 6 result](PLAN_55_66.md), [Set 8](SET8.md).
+
+### P26 — Shanks and Pohlig–Hellman
+
+Daniel Shanks, *Class Number, a Theory of Factorization, and Genera*,
+Proc. Symposia in Pure Mathematics 20 (1971), 415–440;
+[publisher record](https://doi.org/10.1090/pspum/020/0316385).
+Stephen C. Pohlig and Martin E. Hellman, *An Improved Algorithm for
+Computing Logarithms over GF(p) and Its Cryptographic Significance*,
+IEEE TIT 24 (1978), 106–110;
+[author-hosted paper](https://ee.stanford.edu/~hellman/publications/28.pdf).
+
+**Core dependencies, 58, 60–61:** BSGS table/coverage and exact discrete
+log reconstruction; prime-power Pohlig–Hellman digits and CRT where
+used. The remaining class-number, factorization and proposed encryption
+systems are context. These algorithms can be deterministic given valid
+group orders and complete finite searches. A table collision must preserve
+candidate completeness, not arbitrarily discard the true representative.
+RSA duplicate-key exponents live modulo `p-1`/`q-1`, not `p`/`q`.
+
+### P27 — Antipa et al.: invalid-curve validation
+
+Adrian Antipa, Daniel Brown, Alfred Menezes, René Struik and Scott
+Vanstone, *Validation of Elliptic Curve Public Keys*, PKC 2003, 211–223.
+[Primary paper](https://iacr.org/archive/pkc2003/25670211/25670211.pdf).
+
+**Core, 59; dependency, 60:** invalid-curve small-order queries, reuse
+of the same addition formulas, residue observations and complete
+scalar reconstruction, plus the validation checks that stop the attack.
+Its other protocol instantiations are context. Full fault-injection
+hardware attacks are not implied. Include exact orders, membership,
+identity and point-search termination; public order constants alone do
+not implement the curve-counting bonus. Evidence: [Set 8](SET8.md),
+[PublishedCurveOrdersCertified.lean](../lean/PublishedCurveOrdersCertified.lean).
+
+### P28 — Schoof 1985: deterministic point counting
+
+René Schoof, *Elliptic Curves over Finite Fields and the Computation of
+Square Roots mod p*, Mathematics of Computation 44 (1985), 483–494.
+[Paper](https://pages.cs.wisc.edu/~cs812-1/Schoof85.pdf).
+
+**Extension, 59–60:** the entire prime-field, characteristic greater
+than three **point-counting algorithm**, not merely torsion examples:
+division polynomials, Frobenius, trace residues, exceptional cases,
+enough auxiliary primes and unique integer reconstruction. The
+paper's square-root application is a distinct algorithm. We use a
+manual modular-square-root route and must prove that route; implementing
+Schoof's separate square-root application is not required by this bonus.
+Do not transfer an asymptotic bit bound directly to wall time or to
+certificate compilation. Correct deterministic counting has zero
+mathematical failure; insufficient CRT modulus or omitted branches do not.
+
+### P29 — Schoof 1995: precise SEA source scope
+
+René Schoof, *Counting Points on Elliptic Curves over Finite Fields*,
+JTNB 7 (1995), 219–254.
+[Author-hosted full paper](https://www.mat.uniroma2.it/~schoof/ctg.pdf),
+[journal record](https://numdam.org/item/JTNB_1995__7_1_219_0/).
+
+**Extension, 59–60:** §5 torsion counting; §6, especially Propositions
+6.1–6.3, for modular factorization and Frobenius restrictions; §§7–8
+for Elkies/isogeny/kernel computation. The kernel-series route includes
+Theorem 8.3 and its supporting identities. Theorem 2.1 supplies the
+Hasse interval for reconstruction. §§2–3 supply BSGS background where
+used. §4 counting
+from a known endomorphism ring/Cornacchia is a separate route and is
+not required. Neither are all small-characteristic generalizations.
+
+The implementation must respect ordinary/supersingular, special-j,
+repeated-specialization and denominator hypotheses. Deterministic
+fallback may cover unsupported fast cases. An expected supply of
+useful Elkies primes is a performance claim, not a reason to assume
+they always appear before a hard cap. A certified fallback preserves
+correctness without making that heuristic a theorem.
+
+### P30 — Elkies: modular curves and isogenies
+
+Noam D. Elkies, *Elliptic and Modular Curves over Finite Fields and
+Related Computational Issues*, author manuscript March 1997, based
+on a 1995 talk.
+[Author-hosted full paper](https://people.math.harvard.edu/~elkies/modular.pdf).
+
+**Extension, SEA:** the genus-one point-counting, modular-polynomial
+and isogeny machinery actually selected. Higher-genus varieties and
+unrelated applications are outside scope. Atkin's contributions are
+also explicitly reported in P29; its bibliography identifies manuscripts
+and public email, not a single all-encompassing published “SEA paper.”
+Use P29's precise propositions as the main Atkin proof contract rather
+than inventing such a source.
+
+Coefficient data may be proposed by an external source, but correctness
+must be checked independently. The existing level-3 table is linked to
+[Sutherland's coefficient file](https://math.mit.edu/~drew/modpolys/jfiles/phi_j_3.txt).
+Copying a table and proving it matches that copy establishes provenance;
+it does not alone prove the polynomial parametrizes the required
+isogenies.
+
+Jacques Vélu, *Isogénies entre courbes elliptiques*, C. R. Acad. Sci.
+Paris A 273 (1971), 238–241, is a supporting source **if the chosen
+isogeny bridge uses Vélu's formulas**. The required part is the finite
+kernel quotient map, resulting curve, kernel and normalization; not a
+claim to implement every later fast-isogeny algorithm. A
+[scan of the original issue](https://gallica.bnf.fr/ark:/12148/bpt6k56191248/f52.item)
+was located, but returned HTTP 403 during this review; its original text
+has not been freshly checked here. Do not replace that limitation with
+a claim of a completed paper audit.
+
+The formal Vélu route now establishes the actual odd cyclic-kernel
+`veluX` and `veluY` rational sums and their normalized differential
+identity `D(veluX) = 2*veluY` in the source function field; see
+[`SEAElkiesVeluInvariantDifferentialActual`](../lean/SEAElkiesVeluInvariantDifferentialActual.lean).
+[`SEAElkiesActualVeluTargetCurve`](../lean/SEAElkiesActualVeluTargetCurve.lean)
+also proves the genuine quotient is the classical short curve whose
+coefficients are Vélu's complete cyclic-kernel root sums (for its stated
+prime-field and kernel-size hypotheses). Its retained coefficient stream
+matches the mathematical host recurrence. Equality of that genuine
+quotient with the **eta-selected extension-field target**, and literal
+Python/C# execution refinement, remain unfinished.
+The actual y-coordinate is now also transported to the invariant-parameter
+Laurent completion; its first four cells are `-1,0,0,0` at exponents
+`-3,-2,-1,0` ([proof](../lean/SEAElkiesActualVeluYLeading.lean)).
+This supplies the y-side local normalization needed for the remaining
+coefficient comparison, without presuming the eta-selected curve is the
+quotient.
+The x-side Laurent cells are likewise `1,0,0,0` at exponents `-2,-1,0,1`
+([proof](../lean/SEAElkiesActualVeluXLeading.lean)). The subsequent
+[`target-curve proof`](../lean/SEAElkiesActualVeluTargetCurve.lean) compares
+the required later x/y cells with the quotient equation and determines
+its low Weierstrass coefficients.
+
+### P30a — Newman eta-quotient modularity, with Savitt's elementary proof
+
+Morris Newman, *Construction and Application of a Class of Modular Functions*,
+Proceedings of the London Mathematical Society s3-7 (1957), 334–350
+([publisher record](https://doi.org/10.1112/plms/s3-7.1.334));
+David Savitt, *An Elementary Proof of Newman's Eta-Quotient Theorem*
+([author-hosted paper](https://math.jhu.edu/~savitt/papers/pdfs/newman.pdf)),
+Theorem 1.1 and §§2–4.
+
+**Core, 59 SEA eta generator:** for
+`f(z) = (eta(z)/eta(ell*z))^(2*s)`, the weight is zero and the two
+Newman congruences are the opposite signs of `2*s*(ell-1) ≡ 0 (mod 24)`.
+The source chooses the least positive `s` with
+`12 | s*(ell-1)`, so both congruences follow exactly. The theorem's
+Nebentypus is trivial because the level factor appears to an even power.
+The relevant multiplier-system and congruence-subgroup argument, or an
+equivalent specialization, is needed to treat the eta quotient as invariant
+under all of `Γ₀(ell)`. The equivalent specialization is now
+proved in [`SEAEtaSourceModularity.lean`](../lean/SEAEtaSourceModularity.lean).
+The earlier Lean character bridge first showed that its factor is a constant
+twelfth root and equals one on translation `T`.
+[`SEAEtaNewmanLower.lean`](../lean/SEAEtaNewmanLower.lean)
+now derives the exact lower-unipotent fractional transformation from the
+source's Fricke and translation identities, constructs its integral
+`SL₂(ℤ)` matrix, and proves the character is one there too. Savitt explicitly
+explains that `T` and the lower
+unipotent matrix alone do **not** generate `Γ₁(ell)`; their invariance
+cannot by themselves be promoted to full Γ₀ invariance. The completed
+finite-character specialization supplies the missing argument directly for
+the source quotient; it does not formalize Savitt's general Theorem 1.3 or
+every step of his alternative group-generation proof.
+[`SEANewmanGeneration.lean`](../lean/SEANewmanGeneration.lean) now proves the
+first step of Proposition 3.8: `Γ(N)` together with `T` generates `Γ₁(N)`.
+Its prime-by-prime reduction from an arbitrary congruence level to `N`
+remains open as an independent general theorem.
+[`SEAEtaMultiplierSquare.lean`](../lean/SEAEtaMultiplierSquare.lean) proves
+the global integer-weight multiplier for `eta²`: its ratio to the weight-one
+denominator is a constant twelfth root of unity, defines a genuine character
+on `SL₂(ℤ)`, and has the exact values at `S` and `T`. This is not yet the
+general congruence formula in Savitt's Theorem 1.3. Its source-specific
+congruence consequence is established below.
+[`SEAEtaCharacterRatio.lean`](../lean/SEAEtaCharacterRatio.lean) now proves
+that the source quotient is a power of an `eta²` ratio and that, for each
+`Γ₀(ell)` matrix, its existing point-independent factor equals the ratio of
+the global `eta²` character at that matrix and its integral scaling
+conjugate. The source-specific deduction that this ratio is trivial is now
+proved by finite character reduction; Savitt's general explicit formula is
+not asserted.
+[`SEAEtaCongruenceBridge.lean`](../lean/SEAEtaCongruenceBridge.lean) now
+identifies the host's selected exponent exactly as
+`12 / gcd(12,ell-1)`, proves the conjugate matrix agrees with the original
+modulo `gcd(12,ell-1)`, and proves full source Gamma0 invariance from the
+single explicit premise that the selected power of the `eta²` character
+factors through that modulus. It proves this premise and full invariance
+unconditionally at level 2. Subsequent modules discharge every remaining
+possible gcd class without adding a hypothesis.
+[`SEAEtaModTwo.lean`](../lean/SEAEtaModTwo.lean) now proves the selected
+character-factorization premise whenever `gcd(12,ell-1)=2`: the sixth power
+of the global `eta²` character equals the sign character obtained from
+reduction to `SL₂(F₂)`. It checks the finite character law and its `S,T`
+values in Lean, then uses the proved generation of `SL₂(ℤ)` by `S,T`.
+Consequently the source eta quotient is invariant under all of `Γ₀(ell)`
+for these levels, including an unconditional level-3 theorem.
+[`SEAEtaModThree.lean`](../lean/SEAEtaModThree.lean) and
+[`SEAEtaModFour.lean`](../lean/SEAEtaModFour.lean) identify the fourth and
+third character powers with finite characters modulo 3 and 4. Their finite
+group multiplication tables are checked inside Lean; these two small
+certificates require `-M4096`, while the analytic transport uses `-M2048`.
+[`SEAEtaModSix.lean`](../lean/SEAEtaModSix.lean) and
+[`SEAEtaModTwelve.lean`](../lean/SEAEtaModTwelve.lean) combine the powers by
+coprime cancellation. Since `gcd(12,ell-1)` is one of `1,2,3,4,6,12`,
+[`SEAEtaSourceModularity.lean`](../lean/SEAEtaSourceModularity.lean)
+proves the selected source quotient is invariant under all of `Γ₀(ell)` for
+every positive level. Its focused axiom audit finds only `propext`,
+`Classical.choice`, and `Quot.sound`. This is the needed upper-half-plane
+transformation law, not yet the global cusp or isogeny-fiber theorem.
+[`SEAEtaTraceDescent.lean`](../lean/SEAEtaTraceDescent.lean) now bundles
+the source quotient and each Fricke-transformed Newton power as weight-zero
+`Γ₀(ell)` slash-invariant forms, then uses Mathlib's finite-index trace to
+obtain level-one invariant forms. Lean also proves that the identity trace
+term is the exceptional Fricke value and every proposed `S T^r` term is the
+ordinary translate at `(z+r)/ell`; their explicit finite sum equals the
+host's analytic ordinary-plus-exceptional power sum.
+[`SEAEtaPrimeCosets.lean`](../lean/SEAEtaPrimeCosets.lean) now proves the
+prime-level coset classification constructively: each `Γ₀(ell)` coset in
+`SL₂(ℤ)` is exactly the identity or one unique `(S T^r)⁻¹` with `r<ell`.
+Its finite equivalence with `Option (Fin ell)` gives the index `ell+1`
+and passes the standard-axiom audit.
+[`SEAEtaCosetTraceBridge.lean`](../lean/SEAEtaCosetTraceBridge.lean)
+transports those cosets to Mathlib's real-matrix trace quotient and identifies
+the trace exactly with the host's ordinary-plus-exceptional Newton power sum.
+It thereby proves the full analytic power sum invariant under every
+`SL₂(ℤ)` transformation at prime level, and transfers the earlier
+upper-half-plane holomorphicity theorem to the explicit trace. Its nine
+focused endpoints pass Lean 4.35.0-rc3 with only `propext`,
+`Classical.choice`, and `Quot.sound`.
+[`SEAEtaCuspGrowth.lean`](../lean/SEAEtaCuspGrowth.lean) now proves the
+source-specific cusp budget directly from the convergent Euler coefficient
+streams: `q^(i*v/ell)` times the complete trace tends to the exact constant
+coefficient of the host's complete series. The resulting bound holds after
+every `SL₂(ℤ)` transform. Eight focused endpoints pass Lean 4.35.0-rc3
+with only `propext`, `Classical.choice`, and `Quot.sound`. It gives an
+**upper** pole bound; it does not assert
+that the leading coefficient is nonzero. This route avoids importing a
+general eta-quotient cusp theorem from Savitt's Remark 1.2.
+[`SEAEtaNewmanConditions.lean`](../lean/SEAEtaNewmanConditions.lean) proves
+both signed weighted sums vanish modulo 24 for every positive `ell` and
+hence discharges the two congruences at the exact source-selected exponent.
+It also proves that the level factor `ell^(-2*s)` is a rational square,
+the arithmetic reason the stated Nebentypus is trivial. The source-specific
+character calculation and the Newton-sum cusp bound are discharged above;
+the isogeny-fiber identification remains. The local `q`-series and cusp
+bridge is now proved in [`SEAEtaPolynomialSeries.lean`](../lean/SEAEtaPolynomialSeries.lean):
+it evaluates the source-extracted finite `j` polynomial analytically and
+shows the exact coefficient residual decays after pole removal. Then
+[`SEAEtaPolynomialIdentity.lean`](../lean/SEAEtaPolynomialIdentity.lean)
+identifies that residual with the trace minus the polynomial and applies
+`SEAEtaWeightZeroResidual.zero_of_invariant_holomorphic_cusp`. This proves
+the global prime-level trace polynomial identity with 20 newly audited
+endpoints at `-M2048`, using only standard axioms. The modeled finite target
+row is now identified with the complete analytic coefficient stream through
+the needed precision in
+[`SEAEtaFiniteGeneratorBridge.lean`](../lean/SEAEtaFiniteGeneratorBridge.lean),
+and four more `-M2048` endpoints prove its extracted polynomial equals the
+analytic trace. [`SEAEtaAnalyticNorm.lean`](../lean/SEAEtaAnalyticNorm.lean)
+then proves that the finite generator's Newton-assembled polynomial is the
+product over all `ell+1` explicit analytic conjugates, each of which is a
+root. Its seven endpoints pass `-M2048` with only standard axioms. This
+closes the analytic norm and root semantics. The seven endpoints of
+[`SEAPrimeProjectiveLines.lean`](../lean/SEAPrimeProjectiveLines.lean)
+classify every nonzero vector over a field by a canonical projective
+coordinate and prove two vectors have the same coordinate exactly when they
+span the same line. The five endpoints of
+[`SEAEtaCosetProjective.lean`](../lean/SEAEtaCosetProjective.lean)
+prove that the eta trace's `Γ₀(ell)` coset index is exactly the projective
+coordinate of the representative matrix's first column modulo `ell`, for
+every integral determinant-one matrix. Both audits pass `-M2048` with only
+standard axioms. [`SEAPrimeCyclicSubgroups.lean`](../lean/SEAPrimeCyclicSubgroups.lean)
+constructs the associated additive subgroups of `(ZMod ell)²`, proves their
+classification by the same projective coordinates, and proves every subgroup
+has `ell` elements. Its thirteen listed endpoints pass the same memory and
+axiom audit. [`SEAEtaCosetCyclicSubgroup.lean`](../lean/SEAEtaCosetCyclicSubgroup.lean)
+composes the coset and subgroup bijections, proves that a matrix maps to
+the subgroup generated by its reduced first column, and reindexes the
+proved eta norm over all modeled subgroups without collapsing repeated
+values. The [`SEAUnitTorusTorsion.lean`](../lean/SEAUnitTorusTorsion.lean)
+bridge identifies this module with prime torsion of the real two-torus.
+[`SEAComplexLatticeCoordinates.lean`](../lean/SEAComplexLatticeCoordinates.lean)
+gives the upper-half-plane period coordinates.
+[`SEAComplexTorusQuotient.lean`](../lean/SEAComplexTorusQuotient.lean)
+proves the additive quotient equivalence `C/(Z+tau Z) ~= (R/Z)^2` and
+transports the full `ell`-torsion. The audited
+[`SEAComplexTorusCyclicFiber.lean`](../lean/SEAComplexTorusCyclicFiber.lean)
+then maps eta cosets injectively to `ell+1` order-`ell` subgroups of the
+complex torus torsion and identifies every reduced first-column generator.
+Its subgroup type is defined as the image of the coset map. The audited
+[`SEAPrimeLineExhaustive.lean`](../lean/SEAPrimeLineExhaustive.lean)
+proves that every `ell`-element additive subgroup of `(ZMod ell)^2` is a
+projective line. The audited
+[`SEAComplexTorusFiberComplete.lean`](../lean/SEAComplexTorusFiberComplete.lean)
+transports that classification to a bijection with **all** order-`ell`
+subgroups of the complex torus torsion. The audited
+[`SEAComplexTorusAllCyclic.lean`](../lean/SEAComplexTorusAllCyclic.lean)
+proves that every order-`ell` subgroup of the whole complex torus lies in
+that torsion subgroup, so the same cosets classify the full ambient fiber.
+[`SEAComplexLatticeIsogeny.lean`](../lean/SEAComplexLatticeIsogeny.lean)
+then proves that each subgroup lifts to a superlattice containing the
+period lattice, with relative index `ell`; every such prime-index
+superlattice comes from exactly one eta coset. The quotient torus is
+additively equivalent to the complex plane modulo that superlattice.
+[`SEAComplexLatticeNormIndex.lean`](../lean/SEAComplexLatticeNormIndex.lean)
+checks the convention needed for the value bridge: the ordinary coset's
+first-column line `(r,-1)` must be reindexed by `r ↦ -r` to match the
+analytic parameter `(tau+r)/ell` and its generator line `(r,1)`.
+Lean proves that generator's complex-torus class and its membership in the
+corresponding superlattice, and reindexes the complete analytic norm over
+all `ell+1` superlattices while retaining repeated values.
+[`SEAComplexPeriodPair.lean`](../lean/SEAComplexPeriodPair.lean) identifies
+the same base period lattice with Mathlib's analytic period pair and proves
+Weierstrass P periodicity and the cubic differential equation there. The
+torus-to-curve bijection, eta value on each quotient, finite-field
+specialization, and Python/C# source-to-Lean runtime refinement remain
+separate obligations.
+[`SEAComplexQuotientPeriods.lean`](../lean/SEAComplexQuotientPeriods.lean)
+constructs every ordinary parameter `(tau+r)/ell` in the upper half-plane
+and places its Weierstrass period lattice inside the matching classified
+superlattice. [`SEAComplexOrdinaryPeriodEquality.lean`](../lean/SEAComplexOrdinaryPeriodEquality.lean)
+proves equality: every element of the matched superlattice differs from an
+integer multiple of that analytic generator by a base period. The
+exceptional quotient is handled by
+[`SEAComplexExceptionalPeriodEquality.lean`](../lean/SEAComplexExceptionalPeriodEquality.lean):
+its superlattice is exactly the period lattice generated by `1/ell` and
+`tau`. The eta invariant of these quotient curves is still required for
+the value-preserving fiber statement.
+[`SEAComplexAllQuotientPeriods.lean`](../lean/SEAComplexAllQuotientPeriods.lean)
+packages both branches, proves exact period-lattice equality for every
+index, and gives an additive quotient-torus equivalence with each target
+period torus. This is not yet the analytic elliptic-curve uniformization or
+the eta-value formula.
+[`SEAComplexExceptionalScale.lean`](../lean/SEAComplexExceptionalScale.lean)
+and [`SEAComplexFrickePeriod.lean`](../lean/SEAComplexFrickePeriod.lean)
+prove that the exceptional pair is homothetic to the period lattices of
+`ell*tau` and `-1/(ell*tau)` respectively. The second is the precise
+exceptional eta-conjugate parameter. The quotient eta-value formula as a
+curve invariant remains to be proved.
+[`SEAComplexEtaQuotientCoordinates.lean`](../lean/SEAComplexEtaQuotientCoordinates.lean)
+then gives a single parameter and homothety for every cyclic quotient and
+proves the actual eta conjugate is evaluated at that parameter. This is an
+exact coordinate-level value statement; it does not yet prove modular
+basis independence or analytic elliptic-curve uniformization.
+[`SEAComplexEtaNormFiber.lean`](../lean/SEAComplexEtaNormFiber.lean)
+composes that coordinate alignment with the finite Newton generator to
+give its complete norm as a product over the quotient period-lattice fiber,
+retaining repeated analytic values. An intrinsic elliptic-curve invariant
+and finite-field specialization are still required.
+[`SEAComplexEtaMarkedInvariant.lean`](../lean/SEAComplexEtaMarkedInvariant.lean)
+applies the proved source `Gamma0(ell)` invariance at every quotient
+parameter. A moduli theorem connecting all allowed changes of a marked
+cyclic isogeny to that subgroup is still needed.
+[`SEAComplexMarkedBasisStabilizer.lean`](../lean/SEAComplexMarkedBasisStabilizer.lean)
+closes the integral determinant-one matrix portion: two matrices mark the
+same prime torsion line exactly when their transition is in `Gamma0(ell)`,
+and their eta values agree. The remaining moduli step concerns general
+isomorphisms of marked analytic elliptic curves.
+[`SEAComplexAllWeierstrass.lean`](../lean/SEAComplexAllWeierstrass.lean)
+proves Weierstrass P periodicity and the cubic equation at all exact
+ordinary and exceptional quotient lattices. Analytic uniformization as a
+bijection onto each cubic remains open.
+[`SEAComplexWeierstrassDescent.lean`](../lean/SEAComplexWeierstrassDescent.lean)
+constructs Weierstrass P and derivative as functions on each actual
+quotient torus and proves the cubic equation at every nonzero class.
+Bijectivity and group-law compatibility remain open.
+
+The additive-group correspondence between eta cosets, all order-`ell`
+subgroups of the complex torus, and all prime-index superlattices is complete.
+The remaining P30 bridge is a **value-preserving multiset** statement:
+identify each proved lattice quotient with the analytic elliptic isogeny,
+then prove that evaluating the selected eta function on it gives exactly
+the analytic conjugate in the proved norm. Repeated values at CM
+points still count with their isogeny multiplicities. Elkies describes both
+the `X₀(ell)` parametrization and the singular `j,j'` model in §3 and the
+classical degree-`ell+1` polynomial construction in §4; comparing distinct
+root sets would lose multiplicities at those singular points. The later
+finite-field use also needs an integral-model/specialization bridge in the
+host's stated characteristic range. Neither follows solely from the complex
+analytic norm theorem.
+
+### SEA obligations retained from the legacy implementation
+
+The substantial legacy routes are
+[C# `SchoofElkiesAtkin`](../CSharp/Legacy/Utility.cs#L3778) and
+[Python `schoofElkiesAtkin`](../Python/Legacy/utility.py#L2473), with manual
+integer and prime-field modular-polynomial generators in both utilities.
+It supplied substantial material for the general ports described below;
+its existence alone certifies neither archive nor port. Preserve these
+specific obligations:
+
+- **Modular-function convention.** The legacy generators use eta-product
+  Laurent series with an explicitly tracked pole order and an exponent
+  chosen from `s*(ell-1) % 12 == 0`. Their two variables describe that
+  modular function and `j`. This relation must not be silently treated
+  as the classical polynomial in two j-invariants. Derive the correct
+  involution, scaling and specialization for the selected convention.
+- **Finite precision and both coefficient rings.** Prove that the chosen
+  truncation determines the whole modular relation, rather than merely
+  fitting several coefficients. Keep the integer generator and its
+  field counterpart, their exact divisions, Laurent offsets and parity
+  checks. A published table remains a reference route.
+- **Isogeny and kernel construction.** Cover the legacy derivative
+  formulas, transformed curve, kernel-coordinate sum, Laurent-series
+  exponential and extraction of the degree `(ell-1)/2` kernel polynomial.
+  Check every denominator in the actual characteristic. An equivalent
+  algebraic derivation is acceptable if it proves the same map and kernel.
+- **Eigenvalue signs.** Recover the eigenvalue using both coordinates,
+  then derive the trace from it and the determinant. An x-coordinate
+  equality alone cannot choose between the two signs.
+- **Atkin candidate combinations.** Preserve complete candidate sets,
+  signed CRT representatives and the legacy two-list matching idea.
+  Handle duplicate x-coordinates and absent/multiple matches. One point
+  annihilation test does not by itself establish a unique curve order.
+- **Exceptional cases and completion.** Special j-invariants, repeated
+  modular factors and vanishing derivatives/denominators need proved
+  branches or deterministic Schoof fallback. Useful-prime search and
+  candidate enumeration need finite accounting. `ExpectedBase`, `realT`
+  and other answer-bearing diagnostic values must not control recovery.
+
+These are implementation/proof requirements, not alleged errata in P29
+or P30. Do not add a paper erratum without a demonstrated mathematical
+counterexample and the exact source location.
+
+### Schoof and SEA: current evidence and completion gates
+
+Both languages contain handwritten Schoof counters:
+[Python](../Python/Set8/schoof.py) and
+[C#](../CSharp/Set8/Schoof.cs).
+They compute from curve coefficients; a separate
+[order certificate route](../Python/Set8/order_certificate.py) validates
+proposed orders. Both routes are valuable and must remain distinct.
+
+The retained level-3 reference files—[Python](../Python/Set8/sea_small_prime.py) and
+[C#](../CSharp/Set8/SeaSmallPrime.cs)—currently provide **level-3** modular
+specialization/projective-cycle candidates and a genuine level-3
+Elkies residue, then use Schoof for the other primes. They are explicitly
+a hybrid checkpoint, **not full SEA**. `SEAThree*.lean` establishes parts
+of that level-3 algebra; this is not a general-prime SEA proof.
+
+The modern [Python eta generator](../Python/Set8/eta_modular.py) and
+[C# eta generator](../CSharp/Set8/EtaModular.cs) now preserve both legacy
+coefficient-ring routes. Their exact convention is
+
+```text
+s = 12 / gcd(12, ell-1),  v = s*(ell-1)/12
+f(q) = (eta(q)/eta(q^ell))^(2s)
+G_ell(f(q), j(q^ell)) = 0.
+```
+
+For example `G_3(X,Y) = (X+27)(X+3)^3 - Y*X`; its Y-degree is one,
+unlike the classical j-j polynomial.
+[`SEAThreeEtaParameter.lean`](../lean/SEAThreeEtaParameter.lean) now
+formalizes this exact low-first equation and the two level-three rational
+`j` maps from [Elkies, Section 4, equation (80)](https://people.math.harvard.edu/~elkies/modular.pdf).
+It proves their Fricke interchange when the characteristic is not three
+and that every nonzero root of the explicit eta fiber yields a pair on
+the classical `Phi_3` curve, over any field. Its axiom audit has only
+foundational axioms at `-M2048`. Python and C# independently verify their
+generated level-three rows and the classical-polynomial identity on 15
+prime-field examples. Lean has not yet identified the generated
+finite-field row with this explicit table or proved that its roots classify
+actual finite-field cyclic kernels; general-level geometric norm and
+Frobenius equivariance remain open.
+
+The generator computes the norm's
+power sums by retaining exponents divisible by `ell`, adds the exceptional
+conjugate `ell^s/f(q^ell)`, uses exact Newton divisions, then extracts the
+polynomial in `j`. Newton stage `i` has pole weight `floor(i*v/ell)`;
+superadditivity determines the shift of every truncated product. Both
+routes use manual series inversion and exponentiation. Nonunit Newton
+denominators are rejected before expensive work.
+
+The extraction index in both modern generators is now the nonnegative
+`ell*n + (i*v mod ell)`. [Lean's phase proof](../lean/SEAEtaPhase.lean)
+establishes its equality to the signed Laurent expression
+`ell*(n-floor(i*v/ell))+i*v` and proves it is strictly below the allocated
+`ell*precision` for every loop index `n<precision`. C# therefore avoids a
+checked intermediate product that could overflow before cancellation.
+The full-block character-sum theorem selects exactly that cell out of each
+`ell`-cell coefficient block; the exceptional reciprocal access is also
+proved safe under the actual loop guard. This closes the local source-index
+and phase-selection steps. The shifted-convolution proof establishes local
+finite-prefix sufficiency for each retained Newton product coefficient and
+shows the host's natural subtraction computes the signed pole-weight shift.
+The complete-inner-sum theorem identifies the finite host Newton total with
+the corresponding sum of untruncated weighted Laurent-product coefficient
+expressions at each
+retained coefficient;
+the same Lean module defines the manual inverse-unit recurrence, proves its
+source-oriented coefficient formula, two-sided convolution identity, and
+retained-prefix independence from unavailable high coefficients. A finite
+append-loop model of the host inverse array is proved cell-for-cell equal to
+the full inverse prefix at its selected precision. These
+local series identities match the Python/C# low-first loops. They do not establish the
+eta quotient's global modular-function or pole/truncation semantics.
+[The formal Laurent bridge](../lean/SEAEtaFormalLaurent.lean) additionally
+identifies the manual convolution with multiplication in Mathlib's actual
+power- and Laurent-series rings, then lifts that identification across the
+whole host Newton inner sum. The analytic eta and modular-fiber steps remain
+separate.
+[The formal ordinary-conjugate proof](../lean/SEAEtaConjugates.lean) defines
+root-of-unity twists in `t=q^(1/ell)` as Laurent series and proves the full
+coefficient cancellation law. At the host's stored exponent it yields
+exactly `ell*f_power[sourceIndex]`, even with the allocated finite input
+array. A positive Laurent shift models the exceptional reciprocal branch;
+the proof identifies its guarded finite-array entry and combines both
+contributions into the exact host power-sum row. It does not yet prove
+that `f_power` is the analytic eta quotient's power; the later formal-unit
+and Fricke bridges address its source formula and exceptional scalar.
+[The finite-power proof](../lean/SEAEtaPowerStreams.lean) shows the repeated
+fixed-precision `f_power` and `reciprocal_power` loops retain exactly the
+coefficients of formal powers; the manual inverse is a two-sided power-series
+inverse, and its powers remain reciprocal. This closes the local stream-power
+step but does not identify the base stream with the analytic eta quotient.
+[The Euler coefficient bridge](../lean/SEAEtaEuler.lean) proves that the
+source's positive/negative generalized-pentagonal exponents and alternating
+sign yield, at every retained precision index, Mathlib's formal infinite
+product `prod(n>=1)(1-q^n)`. It uses the kernel-checked pentagonal theorem;
+it does not derive the analytic modular transformation law.
+[The eta source-loop proof](../lean/SEAEtaSourceLoop.lean) then models the
+Python/C# lower-and-upper cell assignments and exact first failed `while`
+guard. It proves all retained integer cells equal those Euler coefficients
+and that their images in every commutative coefficient ring do too. This is
+a mathematical cell-update refinement, not a verification of runtime or
+machine memory semantics.
+[The formal eta-unit bridge](../lean/SEAEtaFormalUnit.lean), with its
+[substitution lemma](../lean/SEAEtaSubstitution.lean), proves that the source
+finite substitution is `E(q^ell)`, its manual inverse is an actual formal
+reciprocal, and the source quotient and `2s`-th power retain exactly the
+coefficients of `(E(q)/E(q^ell))^(2s)`. Relating this formal q-series to
+analytic eta values and the full modular fiber remains separate.
+[The concrete host-row bridge](../lean/SEAEtaHostRow.lean) substitutes that
+formal eta quotient for the previously abstract `unit` in every ordinary
+and exceptional conjugate-row coefficient. It proves the source's finite
+reciprocal and repeated power arrays have the required formal prefixes, and
+that the formal unit has a reciprocal. The exceptional scalar is explicit
+in this component; the later Fricke proof establishes its analytic origin.
+[The exceptional-scale refinement](../lean/SEAEtaExceptionalScale.lean)
+proves that the source's one-cell power computation yields `ell^(s*i)` and
+instantiates the entire row with that exact value. This is arithmetic
+source fidelity. The later Fricke proof establishes the analytic reciprocal
+factor; identifying the full row with the modular-function fiber is separate.
+[The parameter arithmetic](../lean/SEAEtaParameters.lean) proves that the
+source's first admissible `s` is the least positive multiplier with
+`12 | s(ell-1)`, lies in `1..12`, and gives `12v=s(ell-1)` for the source's
+pole order `v`. This fixes the formal `q^-v` shift without relying on an
+unproved modular-function identity.
+The pinned Mathlib `NumberTheory/ModularForms/DedekindEta.lean` defines the
+analytic eta product, proves nonvanishing and computes its logarithmic
+derivative. Its `Discriminant.lean` companion proves the exact
+`eta_comp_eq_csqrt_I_inv` inversion formula under `S`, including the root
+factor and branch. [The Fricke bridge](../lean/SEAEtaFricke.lean) uses that
+theorem to prove the analytic quotient identity
+`f(-1/(ell*z)) = ell^s/f(z)` for `Im(z)>0` and positive `ell`, including the
+branch cancellation under exponent `2s`. This establishes the analytic
+origin of the exceptional scalar. Matching the entire formal source row
+to analytic q-expansions and the global modular-function fiber remains open.
+
+[Full-prefix coefficient parity](benchmarks/sea-eta-full-route-parity.json)
+passes **64 modern cases**, covering all sixteen auxiliary primes through
+59, over integers and three finite fields. Python/C# coefficients agree
+exactly; each field construction also equals reduction of the integer
+construction. The archive is attempted in both languages in every case.
+Its 124 successful results agree; four route errors expose two limitations:
+
+| Archived case | Python | C# | Modern result |
+|---|---|---|---|
+| `ell=37`, characteristic `101` | `IndexError` on a zero residual constant | `IndexOutOfRangeException` on the same extraction | Integer reduction and both field generators agree, including the zero coefficient |
+| `ell=59`, characteristic `1009` | Residual-check `ValueError` | Residual-check `ArgumentException` | Integer reduction and both field generators agree; modern finite-series checks pass |
+
+These are reproducible **software observations**, not errata in P29/P30.
+The second archive rejection is not yet attributed to a specific old
+precision or representation step. Do not invent that diagnosis. Neither
+case changes the original archived sources. The earlier
+[28-case checkpoint](benchmarks/sea-eta-route-parity.json) had no archive
+errors; it did not cover these larger levels. The 57 eta tests also check
+increased precision, independent Euler-product expansion and direct larger
+Laurent-series evaluation. The C# harness adapts only a mangled BOM in a
+copy of the archived utility. **Finite-series checks are not a proof of
+the global modular relation, its pole bound, or its isogeny interpretation.** Those remain
+required before a complete research-mathematics claim.
+
+[General signed-eigenvalue theory](../lean/SEAElkiesEigenvalue.lean) now
+proves, for every auxiliary prime, that an exact-order torsion point with
+Frobenius eigenvalue `lambda` gives the trace `lambda + p/lambda`, using
+the actual curve cardinality and coordinate Frobenius. Its three public
+lemmas pass an [isolated standard-axiom audit](benchmarks/sea-elkies-eigenvalue-isolated.json).
+The three lemmas also pass ordinary Lake integration and the combined
+453-dependency audit below. This discharges the trace-algebra step; the
+additional kernel and matching theory is described next. It does not by
+itself discharge the host's coordinate/sign checks.
+
+
+General SEA is now implemented in
+[Python `count_points_sea`](../Python/Set8/sea.py) and
+[C# `SeaPointCount.Count`](../CSharp/Set8/SeaPointCount.cs), with separate
+[Python Elkies](../Python/Set8/sea_elkies.py),
+[C# Elkies](../CSharp/Set8/SeaElkies.cs),
+[Python Atkin](../Python/Set8/sea_atkin.py), and
+[C# Atkin](../CSharp/Set8/SeaAtkin.cs) modules. This is the general executable
+algorithm; **its entire mathematical/source formalization is not complete**.
+The earlier level-3 alternatives are retained.
+
+- **Kernel construction:** the eta relation's actual monomial derivatives
+  produce the normalized isogenous curve and the kernel-coordinate sum.
+  The section-8 Weierstrass recurrence and formal exponential then extract
+  the monic degree `(ell-1)/2` kernel. Both signs of an exceptional target
+  curve are considered and checked. The implementation uses `e4=-a/3`,
+  `e6=-b/2`; its `coordinate_sum` counts each distinct x-root once, hence
+  each nonzero `+/-` point pair once. Tests establish that this equals the
+  negative next-to-leading kernel coefficient. The normalization must be
+  proved explicitly against P29; an all-points sum has a factor of two.
+- **Kernel acceptance and eigenvalues:** check squarefreeness and exclusion
+  of two-torsion, multiplication by `ell` in the small quotient, closure
+  under every required scalar multiple, and both signed Frobenius
+  coordinates. Every factor/sign child must agree on the eigenvalue.
+  Independent validation also divides the full manually generated division
+  polynomial by the kernel. No proposed order controls construction.
+- **Atkin restrictions:** cached Frobenius composition establishes equal
+  factor degree `r`. Proper-suborder gcd tests exclude mixed-degree fibers
+  whose permutation merely has least common multiple `r`. Enumerating
+  traces with irreducible companion matrix of exact projective order `r`
+  avoids an unproved primitive-generator search in a quadratic extension;
+  both trace signs are retained. Its modular meaning still needs ordinary
+  reduction and the modular-fiber/isogeny theorem.
+- **Ordinary gate:** the controller first obtains an actual nonzero
+  singleton trace residue from Elkies or Schoof. Hasse with `p>4` implies
+  that the trace is nonzero modulo `p`. It accepts no external Boolean
+  asserting ordinary reduction. The arithmetic inference is proved in
+  [SEAOrdinaryTrace](../lean/SEAOrdinaryTrace.lean). The new
+  [geometric bridge](../lean/SEAOrdinaryGeometry.lean) identifies it with
+  genuine ordinary reduction, defined by characteristic torsion over an
+  algebraic closure, and proves the required endomorphism commutativity.
+  A nonspecial supersingular example is tested to avoid Atkin use.
+- **Signed reconstruction:** partition by actual Cartesian-product sizes;
+  center the first CRT list and retain both `r` and `r-m` for the second.
+  Group matching uses full `(x,y)` keys, infinity and lists of every
+  colliding representative. It never overwrites an x-only bucket. A
+  generator assumption is unnecessary, but a unique *complete* match set
+  is required; additional points can remove ambiguity.
+- **Finite completion:** try at most `bitlength(p)` x-coordinates, cap each
+  Tonelli-Shanks nonresidue search at `bitlength(p)` trials, and use a
+  default two-list work budget of `bitlength(p)^2`. Search exhaustion is
+  distinct from a proved nonsquare. Incomplete match sets are discarded;
+  remaining multivalued restrictions are refined with exact Schoof
+  residues if matching cannot finish. This replaces the legacy unbounded
+  point/kangaroo completion with a deterministic finite path. It introduces
+  no random-point independence or kangaroo-landing premise. Complete manual
+  square-root and built-in-power reference alternatives remain available.
+
+[Full-prefix branch parity](benchmarks/sea-branches-full-route-parity.json)
+passes **652 paired cases**, with **376 accepted kernels** and **274 Atkin
+restrictions**, across
+both coefficient rings and languages, including every published auxiliary
+prime through 59. Each accepted kernel divides the full division polynomial
+in both independent host checks; every applicable restriction/result agrees with an independently
+counted or certified order. [Full small/31-bit executions](benchmarks/sea-host-routes.json)
+pass **36 executions**, including a zero matching budget and a real prime
+`8089` whose first nonresidue, `17`, lies outside the fast trial budget.
+[Full published executions](benchmarks/sea-published-host-routes.json) pass
+**16 executions**: all four curves, both languages and both coefficient
+rings. Complete results and control metadata agree; both general branches
+are actually used, without refining an Atkin set by Schoof in these runs.
+Python times are approximately 30-60 seconds per published execution in the
+recorded shared environment; total elapsed includes all sixteen runs and
+concurrent validations. The **126 focused Python tests** additionally cover
+exhaustive small GL2 actions, independent Laurent expansions, hostile and
+repeated kernels, low-order/infinite matching points, duplicate buckets,
+signed lifts, nonresidue limits, supersingular inputs and deterministic
+fallback. All source/assembly invariants in these records pass.
+
+The current general SEA Lean components are:
+
+| Component | Proved mathematics | Boundary |
+|---|---|---|
+| [Kernel factors](../lean/SEAElkiesKernel.lean) | A nonconstant verified division-polynomial factor supplies an exact-order point; its signed eigenvalue determines the actual curve trace | Uniform quotient-coordinate checks must still be connected to that eigenvalue premise |
+| [Companion reduction](../lean/SEAAtkinCompanion.lean) | Explicit invertible cyclic basis for nonsquare discriminant; similarity preserves all scalar-power tests and exact projective order | Modular factor degrees must still be identified with actual Frobenius on torsion lines |
+| [Uniform projective orbits](../lean/SEAAtkinProjective.lean) | An eigenvector forces square discriminant; every nonzero vector is cyclic in the irreducible case; a commuting line-fixing matrix is scalar; the exact orbit length of **one** nonzero line is equivalent to the matrix's projective order | The modular-fiber roots must still be identified with those torsion lines |
+| [Exact order and candidate scan](../lean/SEAAtkinCandidateScan.lean) | Scalar-power tests coincide with identity in PGL; testing `r` and all `r/q` for prime divisors `q` is equivalent to exact projective order by [SEAAtkinOrder](../lean/SEAAtkinOrder.lean). The candidate-set theorem proves the true Frobenius trace is retained under nonsquare discriminant and certified projective order, or equivalently one certified nonzero line orbit; a returned candidate conversely has that exact companion order. The quantified test equals the finite prime-divisor scan used by the hosts | Identify the eta fiber's factor degree with Frobenius on actual torsion lines; refine manual Legendre, matrix-power and enumeration loops |
+| [Equal factor degrees](../lean/SEAAtkinFactorDegree.lean) | A checked mathematical Frobenius remainder and unit gcds at all `r/q` imply that **every irreducible factor** has degree `r`, excluding mixed degrees with lcm `r` | Manual cached composition, remainders and normalized gcds must still supply these mathematical premises |
+| [Proper-suborder early rejection](../lean/SEAAtkinEarlyReject.lean) | A nonunit gcd at `r/q` has an irreducible common factor of degree at most `r/q < r`, so no later order can make all factors have that later degree. The theorems cover both the proper-suborder failure and the initial degree-one fixed-point guard on the literal `powers[0]` seed, using the exact source Frobenius array and normalized gcd length, then the `[1]`-initialized fast-cache array. The factor, source and fast audits pass at `-M2048` | The hosts' earlier loop iterations rule out smaller orders; literal runtime control flow and mutable object-state refinement remain, along with the finite-field eta/isogeny interpretation |
+| [Manual Atkin prime divisors](../lean/SEAAtkinManualDivisors.lean) | Explicit finite integer trial over smaller divisors selects exactly the prime divisors of a positive order, without a library factorization call in the proof route. The controller's manual-list guard is equivalent to its former `Nat.primeFactors` guard. Python/C# efficient scans match independent direct enumerators on 0–2048 and four larger cases; the Lean axiom audits pass at `-M2048`. | Prove the efficient host trial loops refine the manual list for arbitrary orders. |
+| [Accepted equal-factor-degree controller](../lean/SEAAtkinDegreeController.lean) | The full functional guard and bounded order-scan model returns only an order satisfying the monic shape, derivative gcd, Frobenius period, and every prime-divisor gcd. Every root has exactly that Frobenius orbit length. The `[1]`-initialized fast arithmetic model has the same return as the manual source model. Under explicit finite-field eta norm and Frobenius premises, either accepted return retains the true trace. Its axiom audit passes at `-M2048`; exhaustive small-field Python and C# comparisons each cover 1,354 monic fibers. | Refine the literal Python/C# control flow and efficient divisor loops to this model; prove finite-field eta specialization. The model does not certify rejection outcomes for malformed inputs or runtime exceptions. |
+| [Fiber-root orbit and trace handoff](../lean/SEAAtkinFiberToTrace.lean) | [SEAAtkinFiberOrbit](../lean/SEAAtkinFiberOrbit.lean) proves the checked remainder/gcds give **every root** exact Frobenius orbit length `r`. [Reduced composition](../lean/SEAAtkinComposition.lean), [source binary-power base](../lean/SEAAtkinSourcePower.lean), [source integer cache](../lean/SEAAtkinSourceCache.lean), [binary Frobenius cache](../lean/SEAAtkinFrobeniusCache.lean) and [cached orbit](../lean/SEAAtkinCachedOrbit.lean) prove that source-shaped reduced Horner steps, repeated squaring and bit selection yield the requested Frobenius power at each fiber root, and that remainder/gcd checks on the cached polynomial certify exact orbit length. [Host coefficient-list refinement](../lean/SEAAtkinHostList.lean) proves both C#'s one-reduction and Python's two-reduction reverse Horner loops, with the manual schoolbook reducer discharged by the existing Schoof high-to-low array-sweep and zero-skip proof. [Integer composition refinement](../lean/SEAAtkinIntegerCompose.lean) proves the source-shaped integer Karatsuba/add/long-division Horner loop and transports its result to `ZMod p`. [Fast Atkin reducer](../lean/SEAAtkinFastReduction.lean) instantiates the cached Newton remainder theorem for short and long inputs and proves Python's two-reduction reverse loop under its explicit cache invariant. [Gcd length checks](../lean/SEAAtkinGcdCheck.lean) identify the source Euclid loop's literal singleton-length result with a unit mathematical gcd, and [source-facing trace retention](../lean/SEAAtkinSourceGcdTrace.lean) consumes the normalized derivative and proper-suborder gcd lengths plus the `[0,1]` Frobenius output. [Cached trace retention](../lean/SEAAtkinCachedTrace.lean) carries the cached checks through actual-trace candidate retention. [Canonical projective coordinates](../lean/SEAAtkinProjectiveCoordinate.lean) identify scalar-fixed matrix powers with fixed directions and prove iteration. The trace theorems derive eta-value injectivity from the derivative-gcd check and finite norm, root membership from that norm, and nonsquare discriminant from `r>1` using [fixed-direction algebra](../lean/SEAAtkinFixedDirection.lean) | Prove that the **actual specialized eta fiber** is the norm over finite-field cyclic kernels and that its value map commutes with one actual Frobenius step. The source integer cache now proves root actions without per-output denotation premises. Refine literal Python/C# cache object state and method control flow, gcd method correspondence and branch return. The generic nonexceptional level-three norm, Frobenius, trace, and determinant are now proved above. General-prime geometry, exceptional fibers, and literal host refinement remain open; this is not a completed SEA proof |
+| [Mutable Atkin Frobenius scan](../lean/SEAAtkinMutableCache.lean) | The modeled Python/C# grow-on-demand `powers` list appends precisely the next source tower cell, uses the exact `powers[bit]` entry, and returns the same canonical low-first integer array as `sourcePower` for every bit string. The invariant persists through any finite sequence of calls reusing the same cache. [Fast initial power](../lean/SEAAtkinFastInitialPower.lean) proves Python's Karatsuba/fast-reduced binary seed equals the manual canonical array, including from `[1]`. [Fast-cache agreement](../lean/SEAAtkinFastCacheAgreement.lean) proves Python's two-reduction cached composition yields identical arrays across the whole reused-cache scan under the reciprocal invariant. [Host-shaped trace handoff](../lean/SEAAtkinHostTrace.lean) consumes both manual and fast arrays in the accepted remainder/gcd checks and retains the actual trace under the explicit eta norm and Frobenius premises; the `[1]`-initialized fast theorem has no reciprocal-cache premise. All four axiom audits pass at `-M2048` | Prove literal Python/C# object-state and reducer-call correspondence, gcd method and return control flow; establish the finite-field eta norm and one-step Frobenius law |
+| [Signed two-list matching](../lean/SEAAtkinMatching.lean) | Range of the second lift, sufficiency of both representatives, group-match/annihilation equivalence, unique complete match implies actual group cardinality | Generated candidate completeness and literal bounded controller execution remain separate |
+| [Ordinary arithmetic](../lean/SEAOrdinaryTrace.lean) | Signed Hasse trace has absolute value below `p`; a nonzero auxiliary residue implies trace prime to characteristic | Geometric meaning is supplied by the following bridge |
+| [Ordinary geometry](../lean/SEAOrdinaryGeometry.lean) | Actual trace equals geometric Frobenius trace; nonzero characteristic residue is equivalent to ordinary reduction; the auxiliary witness gives ordinary reduction and commuting endomorphisms; supersingular iff trace zero for `p>4` | Does not itself identify eta modular fibers with torsion lines |
+| [Cyclic quotient and descent](../lean/SEAElkiesQuotient.lean) | Exact-order points construct separable Vélu quotients with the right degree, exact cyclic kernel and normalized coordinate pullbacks; over finite extensions, Frobenius-stable cyclic kernels give quotient curves over the base field | The whole-factor equality now follows from the closure checks in the next rows; derivative/series target-coefficient identification remains |
+| [Whole cyclic x-kernel](../lean/SEAElkiesKernelIdentification.lean) | Monic degree, prime annihilation and half-multiple closure identify the entire polynomial with the cyclic x-kernel; division-polynomial divisibility is a consequence, not an input; no exact-order point is supplied | Uniform mathematical root checks still need refinement from the actual quotient arithmetic, splitting and loops |
+| [Accepted division factor and quotient-kernel check](../lean/SEAElkiesDivisionAcceptance.lean) | Full odd-division-polynomial divisibility supplies root annihilation; the [homogenized Horner proof](../lean/SEAElkiesHomogeneousHorner.lean) and [quotient-pair specialization](../lean/SEAElkiesQuotientKernelCheck.lean) show a zero host-shaped kernel evaluation gives a true polynomial root at every finite point above a component root, with the exact low-first coefficient orientation. [The visited-point theorem](../lean/SEAElkiesVisitedKernelRoot.lean) composes this with a certified Jacobian scalar run to identify that root with an actual curve multiple and proves nonzero projective Z from a nonzero actual scalar multiple | Prove component splitting covers every original root, literal Python/C# execution supplies the run certificates, and every required half-multiple is visited |
+| [Host receipt acceptance](../lean/SEAElkiesHostCertificateAcceptance.lean) | A monic degree-`d` factor of the odd division polynomial plus explicit certified quotient-zero receipts for every root and each required scalar identifies the whole cyclic x-kernel, with nonzero projective coordinates derived from exact prime order | Literal Python/C# component splitting and branch decisions still need to produce the receipts over all algebraic-closure roots from base-field arrays; this theorem does not prove an eta root yields the factor |
+| [Base-field quotient check in extensions](../lean/SEAElkiesKernelBaseChange.lean) | An arbitrary field homomorphism preserves evaluation of the actual host-shaped quotient-pair arithmetic and homogenized kernel loop at a mapped modulus root; zero in the base quotient forces a root of the mapped low-first polynomial at a finite specialized point | Does not yet transfer the adaptive scalar-loop branch decisions or cover all roots through splits |
+| [Base-field scalar visits in extensions](../lean/SEAElkiesProjectiveBaseChange.lean) | [Zero/inverse branch certificates](../lean/SEAElkiesBranchBaseChange.lean) fix both y-sign decisions in any extension. The quotient Jacobian double, add, and binary scalar loop specialize to actual curve multiplication, and [a zero quotient-kernel visit](../lean/SEAElkiesVisitedKernelBaseChange.lean) gives a mapped polynomial root. [Complete pointwise receipts](../lean/SEAElkiesBaseFieldAcceptance.lean) identify the entire cyclic kernel over an algebraic closure | Literal Python/C# execution must supply all run certificates and cover every root through adaptive splits; transfer checked base-field odd-division factor to its mapped counterpart |
+| [Normalized quotient constant](../lean/SEAElkiesNormalizedQuotient.lean) | The accepted polynomial's nonzero root points are exactly the actual separable quotient kernel; its all-point abscissa sum is `-2*kernel.coeff(d-1)`; the normalized pullback adds `2*kernel.coeff(d-1)` to the translated sum | Does not identify the eta derivative target curve or prove the Weierstrass-series identity |
+| [Finite Elkies kernel series](../lean/SEAElkiesKernelSeriesExtraction.lean) | The source's Weierstrass coefficient recurrence and logarithmic-derivative exponential have unique retained prefixes; accepted divisions obey their undivided equations. Successful inversion of all exponential-loop divisors forces `d<p`. The literal residual-subtraction recurrence selects exactly the triangular coefficient, writes the same low-first kernel value and zeros every visited cell. The exact host logarithm cells are modeled, and the prescribed logarithmic-derivative identity is sufficient for recovering all coefficients of any supplied monic kernel array. The normalized host cells equal coefficients of a genuine power series, and a single formal derivative identity implies the exact finite recurrence. Pole clearing for any invertible local parameter and formal Laurent polynomial substitution yield the normalized host series. Thirty focused endpoints pass the standard-axiom audit at `-M2048` | Establish that identity for the actual Vélu quotient and eta-derived target, then refine Python/C# runtime semantics |
+| [Actual cyclic-kernel recovery criterion](../lean/SEAElkiesKernelSeriesCorrectness.lean) | For a genuine elliptic point of order `2d+1`, the host's first logarithm cell equals the actual cyclic x-kernel's subleading coefficient, counting each `±` pair once. If its normalized Weierstrass series satisfies the explicit logarithmic-derivative identity using the supplied source/target arrays, the source loop recovers every coefficient of that genuine kernel. A third endpoint derives the same full recovery from one formal derivative identity for the genuine cyclic kernel. All three focused endpoints pass the standard-axiom audit at `-M2048` | Prove the arrays represent the actual source and normalized target curves, derive the stated identity from the finite-field Vélu pullback, and prove the eta root yields that target; this is a conditional criterion, not a closed geometric theorem |
+| [Actual cyclic-kernel Laurent substitution](../lean/SEAElkiesLaurentKernel.lean) | The genuine cyclic x-kernel, evaluated at the formal coordinate t^-1 U(t) and multiplied by t^d, equals the precise normalized series whose coefficients both Elkies hosts extract. The focused `-M2048` audit uses only standard foundational axioms | Identify host `wpUnit` with the actual curve parameter and prove the target derivative identity from the normalized finite-field quotient |
+| [Paired Vélu x-coordinate](../lean/SEAElkiesVeluPair.lean) | Reindexes the actual normalized `veluX` of an odd-order cyclic subgroup into the identity and `P,-P` pairs. It proves the generic and kernel-point short-Weierstrass equations, identifies both signed translations with their secant slopes, eliminates the varying y-coordinate, and expresses the whole Vélu `x`-coordinate as a finite rational-function sum over distinct kernel abscissae. Algebra gives `(2d+1)X - 2Σuᵢ - ΣLᵢ`; the quotient rule identifies `Lᵢ` with a second logarithmic derivative under an explicit short-Weierstrass derivation premise. Twenty-six endpoints pass the `-M2048` standard-axiom audit. The actual function-field derivation `2Y d/dX` satisfies the required equations, removing the differential premise from the whole-subgroup identity. The finite product rule equates the reciprocal root sum to the logarithmic derivative of the genuine cyclic x-kernel polynomial, giving a polynomial form of the Vélu pullback. This covers finite-sum, rational-algebra and differential portions of [Schoof's §8](https://www.mat.uniroma2.it/~schoof/ctg.pdf) | Identify the host wpUnit with the actual invariant-parameter expansion, derive the source/target formal derivative identity, then identify the eta root with the finite-field quotient curve |
+| [Weighted finite-field recovery](../lean/SEAElkiesTargetRecovery.lean) | The even invariant-parameter operator `Q+2tQ'` has coefficient multiplier `2k+1`; [the prefix theorem](../lean/SEAElkiesDerivativePrefix.lean) uses exactly the host's accepted denominators to derive the finite recurrence. [The canonical quotient](../lean/SEAElkiesCanonicalQuotient.lean) constructs `Q=H'/H` from the genuine cyclic kernel, and [its constant theorem](../lean/SEAElkiesCanonicalConstant.lean) proves the first weighted cell is `-Σuᵢ`. The final audited theorem recovers every genuine kernel coefficient from the positive-degree source/target equation alone. All focused audits pass Lean 4.35.0-rc3 at `-M2048` with standard axioms | Derive that positive-degree equation from the actual finite-field Vélu quotient, prove the invariant-parameter expansion represented by `wpUnit`, and identify the eta-selected normalized target. TauCeti's `z=-x/y` parameter requires a proved reparameterization; the conditional theorem does not establish the quotient geometry |
+| [Accepted Elkies characteristic bound](../lean/SEAElkiesPrimeBound.lean) | For characteristic `p>3`, accepted host logarithm divisions imply `2d<p`; when the auxiliary prime `2d+1` differs from `p`, they imply `2d+1<p`. Both endpoints pass the Lean 4.35.0-rc3 `-M2048` standard-axiom audit | This bounds the accepted branch's finite-characteristic arithmetic; it does not prove that any modular root or quotient exists |
+| [Even-parameter differential](../lean/SEAElkiesCyclicEvenDifferential.lean) | [Even substitution](../lean/SEAElkiesEvenParameter.lean) proves the parity stream is `Q(z²)` and differentiating `2zQ(z²)` gives twice the weighted operator. [The unit-series chain rule](../lean/SEAElkiesEvenLogDerivative.lean) proves `d(H(z²))/dz = 2zQ(z²)H(z²)` for `Q=H'/H` without formal logarithm divisions. The actual cyclic kernel satisfies both identities. Seven focused endpoints pass the `-M2048` standard-axiom audit | Identify this host-shaped formal series with the actual completed finite-field curve's invariant parameter, not TauCeti's raw `z=-x/y` coordinate |
+| [Vélu logarithmic kernel and pole correction](../lean/SEAElkiesVeluLogKernel.lean) | [Polynomial chain rule](../lean/SEAElkiesPolynomialChain.lean) and [generic nonvanishing](../lean/SEAElkiesKernelEvalNonzero.lean) turn the real finite-field Vélu pullback into the second logarithmic derivative of its evaluated genuine cyclic kernel. [Pole clearing](../lean/SEAElkiesPoleLogDerivative.lean) proves the correction `m/z²` in any differential field when `H=z^m K`. Five focused endpoints pass the `-M2048` standard-axiom audit | Construct a completed local parameter with derivative one, transport the actual function-field equality to Laurent series, and prove its normalized target coefficient stream agrees with the eta-selected curve; do not assume such a parameter lives in the ordinary function field |
+| [Raw formal coordinate and bounded invariant integration](../lean/SEAElkiesFiniteInvariantParameter.lean) | [The raw equation](../lean/SEAElkiesRawFormalEquation.lean) uses TauCeti's actual `s=-x/y` formal solution for the short curve and proves its unit equation; [parity](../lean/SEAElkiesRawFormalParity.lean) gives odd `w` and even `u`. [The differential-density algebra](../lean/SEAElkiesRawInvariantDensity.lean) proves `2uE=2u+s u'`, `E(0)=1`, evenness, and vanishing odd coefficients outside characteristic two for `E=1+s u'/(2u)`. Finite integration yields an odd parameter with derivative `E` on the `2d+1` prefix when `2d+1<p`, unit linear coefficient, a two-sided compositional inverse, and an exact inverse chain rule. Nineteen endpoints pass Lean 4.35.0-rc3 at `-M2048` with standard axioms | Identify the host `wpUnit` with the invariant reparameterization and the eta-selected target with the normalized finite-field quotient; this is not yet the completed geometric bridge |
+| [Raw Laurent curve and differential algebra](../lean/SEAElkiesRawLaurentCurve.lean) | [The algebraic lemmas](../lean/SEAElkiesRawDifferentialAlgebra.lean) prove `y²=x³+ax+b` and `D x=2yE` for `x=1/(s²u)`, `y=-1/(s³u)`. TauCeti's actual formal unit, embedded in Mathlib's Laurent field, satisfies its unit equation and gives nonzero raw coordinates on the short curve with `s=-x/y` and `w=-1/y`. [The density transport](../lean/SEAElkiesRawLaurentDifferential.lean) proves the actual `2uE=2u+s u'` identity in the Laurent ring. Nine focused endpoints pass the `-M2048` standard-axiom audit | Transport the normalized Vélu quotient through the finite inverse parameter and identify the eta-selected target |
+| [Laurent differentiation and bounded parameter transport](../lean/SEAElkiesRawLaurentDerivative.lean) | [Laurent derivative compatibility](../lean/SEAElkiesLaurentDerivative.lean) proves differentiation commutes with the power-series embedding and gives the monomial-shift product rule. Ten focused raw-coordinate endpoints identify the actual Laurent derivative `dx/ds=2yE`. [Finite transport](../lean/SEAElkiesFiniteParameterTransport.lean) proves the inverse parameter transforms `E(s) ds` into `dt` through every retained coefficient when `2d+1<p`. Fourteen focused endpoints pass Lean 4.35.0-rc3 at `-M2048` with standard axioms | Identify the host's `wpUnit` with the reparameterized x-coordinate, transport the normalized Vélu quotient and source/target coefficient streams, and prove the eta root selects that target |
+| [Signed Frobenius kernel](../lean/SEAElkiesSignedKernel.lean) | Prime-field root sets are Frobenius-stable; the cyclic kernel has one common signed eigenvalue; the half-multiple plus/minus scan is complete; annihilation and closure imply existence of the actual trace formula | Literal coordinate-equality tests, branch splitting and scan implementation still need source refinement; an x-only match is insufficient |
+| [Norm and Newton construction](../lean/SEAEtaNewton.lean) | Correct power-sum signs and coefficients of `prod(X-root)`; reconstruction and denominator conditions; cached prefix program and complete polynomial assembly; `N(N+1)/2` dot-product multiplications | Eta conjugates, integrality/descent, Laurent weighting/truncation and global modularity remain separate; the local count is not a complete bit-cost result |
+| [Laurent phase and finite series](../lean/SEAEtaPhase.lean) | Exact root-of-unity filtering, including negative exponents; source-index equality and bounds; full `ell`-cell block filter selecting exactly the host array cell; exceptional reciprocal access bound; Newton pole weights have carry zero or one, with signed shift equality; the entire finite host inner Newton sum equals the untruncated Laurent-product sum coefficientwise; manual inverse-unit recurrence, two-sided convolution identity, retained-prefix invariance, and a verified finite append-loop output array | Must still identify actual eta conjugates with the formal character-sum expression, establish end-to-end finite-precision sufficiency, and prove the global pole bound |
+| [Actual formal Laurent series](../lean/SEAEtaFormalLaurent.lean) | Low-first streams embed into Mathlib power series; pole shifts embed them into Laurent series; manual convolution equals the actual product coefficient at every integer exponent; the finite host Newton inner sum equals the formal Laurent product-coefficient sum | Analytic q-expansion matching, modular-function descent, and isogeny-fiber interpretation remain open; the Fricke module separately proves inversion |
+| [Formal eta conjugate rows](../lean/SEAEtaConjugates.lean) | Root-of-unity-twisted Laurent series in `t=q^(1/ell)` have exact all-exponent cancellation; each retained ordinary power-sum coefficient equals finite `ell*f_power[sourceIndex]`; the exceptional positive-shift inverse matches its guarded finite reciprocal read; their sum equals the complete host row | The downstream local analytic bridges identify both rows on a cusp disk; global modular-fiber meaning remains open |
+| [Finite power streams](../lean/SEAEtaPowerStreams.lean) | Repeated truncated multiplication retains exact formal-series power coefficients; the manually constructed inverse multiplies to one; its powers are reciprocal; the complete host row is expressed through these formal powers | Analytic q-expansion and modular-fiber meaning remain open; formal source unit and Fricke inversion are established below |
+| [Euler coefficient bridge](../lean/SEAEtaEuler.lean) | Source-shaped generalized-pentagonal exponents and parity sign yield every retained coefficient of the genuine formal Euler product via Mathlib's pentagonal theorem | Analytic q-expansion and modular-fiber interpretation remain open |
+| [Eta source loop](../lean/SEAEtaSourceLoop.lean) | Exact per-cell lower/upper writes, first failed loop guard, retention, Euler-product equality, and reduction into arbitrary commutative rings | Runtime/memory semantics, analytic q-expansion, and modular-fiber interpretation remain open |
+| [Formal eta quotient](../lean/SEAEtaFormalUnit.lean) | Source substitution equals formal `E(q^ell)`; its manual inverse is a two-sided formal reciprocal; the finite quotient and power match `(E(q)/E(q^ell))^(2s)` coefficientwise | Analytic q-expansion identification and modular-fiber interpretation remain open |
+| [Concrete eta host row](../lean/SEAEtaHostRow.lean) | The exact source `unit` and `reciprocal` arrays feed the ordinary and exceptional root-of-unity conjugate row as powers of the formal eta quotient; constant term one and reciprocal identity hold | Global modularity and isogeny-fiber interpretation remain open; Fricke scalar is established below |
+| [Exceptional scale](../lean/SEAEtaExceptionalScale.lean) | The source's one-cell power routine returns precisely `ell^(s*i)` and the complete row uses that computed scalar | Analytic origin follows from the Fricke theorem below; modular-fiber interpretation remains open |
+| [Eta parameters](../lean/SEAEtaParameters.lean) | The source picks the least positive admissible `s` in `1..12`, and its `v` satisfies `12v=s(ell-1)` exactly | Analytic modularity and isogeny-fiber interpretation remain open |
+| [Analytic Fricke eta quotient](../lean/SEAEtaFricke.lean) | Using Mathlib's exact eta `S` law, proves `f(-1/(ell*z))=ell^s/f(z)` on the upper half-plane, including square-root branch cancellation | Link analytic q-expansions to the formal source row; prove global modular-fiber and isogeny interpretation |
+| [Analytic eta translation](../lean/SEAEtaTranslation.lean) | Derives eta's integer-shift phase from its infinite product; the source identity `12v=s(ell-1)` cancels that phase and proves `f(z+1)=f(z)` for the source exponent | Identify all analytic q-expansions with formal conjugates, then establish descent and the isogeny fiber |
+| [Analytic Euler expansion](../lean/SEAEtaAnalyticExpansion.lean) | For every upper-half-plane argument, identifies Mathlib's analytic eta product with `q_24(z)=exp(2*pi*i*z/24)` times the convergent Euler function whose coefficients are exactly `PowerSeries.pentagonalSeries`; proves the scaled argument is `q^ell` and the Euler factor is nonzero | A separate evaluation/Cauchy-product bridge must identify powers and inverses of the formal source series with these analytic values |
+| [Analytic pole shift](../lean/SEAEtaAnalyticPole.lean) | Proves the source's `s*ell=s+12v` identity makes `f(z)*q^v` exactly the quotient of convergent pentagonal coefficient sums raised to `2s`; the prefactor and its branch are explicit | Evaluate the finite formal power/inverse streams at analytic q, then connect the conjugates below to the modular fiber |
+| [Analytic eta conjugates](../lean/SEAEtaAnalyticConjugates.lean) | Proves the analytic root `exp(2*pi*i/ell)` is primitive and the translated local parameter is its `r`-th power times `q(z/ell)`; derives the complete ordinary translated eta quotient as the corresponding root-twisted convergent Euler ratio and the exceptional Fricke quotient as its scaled reciprocal, at every Newton power `i` with the source's `i*v` phase and `ell^(s*i)` scale | Downstream local bridges identify both formal rows with these values; global modular-function descent and isogeny-fiber meaning remain open |
+| [Analytic source-series evaluation](../lean/SEAEtaAnalyticEvaluation.lean) | The exact low-first source convolution evaluates to a Cauchy product under explicit absolute-summability hypotheses; repeated power streams preserve that summability and evaluate to analytic powers; the pentagonal Euler stream is absolutely summable throughout the unit disc, so every formal Euler numerator power evaluates to the corresponding analytic Euler power. A `2^n` bound proves absolute convergence for the actual substituted-denominator manual inverse on `2*|q|<1`; reindexing identifies the denominator with `E(q^ell)`. On that disk the complete formal quotient and all Newton powers evaluate to Euler ratios, and the source-exponent unit equals the analytic eta quotient after the exact pole shift | Extend evaluation beyond the local cusp disk; downstream modules identify the ordinary and exceptional formal rows locally |
+| [Analytic ordinary twists](../lean/SEAEtaAnalyticTwists.lean) | Proves the primitive root has unit norm and each translated local parameter preserves the cusp convergence bound; the complete source unit at that twist agrees with the ordinary analytic eta conjugate at every Newton power. The literal formal Laurent coefficient stream evaluates to the analytic ordinary conjugate with its pole factor after exact root-phase cancellation; the earlier finite host-prefix theorem supplies retained-coefficient parity | Global descent and cusp upper bound are closed downstream; local coefficient equality remains near the cusp and fiber meaning remains |
+| [Analytic exceptional row](../lean/SEAEtaAnalyticExceptional.lean) | Identifies the actual manual reciprocal with the swapped Euler quotient power as a complete formal series, proves local absolute convergence and exact value, and evaluates the literal positive-shift exceptional Laurent stream as the analytic Fricke conjugate with the source-computed `ell^(s*i)` factor | Global descent and cusp upper bound are closed downstream; fiber meaning and finite-precision sufficiency remain |
+| [Analytic ordinary root filter](../lean/SEAEtaAnalyticFilter.lean) | Proves absolute convergence of the actual source quotient powers and all primitive-root twists near the cusp; justifies interchange of the finite conjugate sum with the infinite series; the analytic ordinary power sum after its pole shift equals precisely the source's divisibility-filtered coefficient series | Global descent and cusp upper bound are closed downstream; fiber meaning and finite-precision sufficiency remain |
+| [Analytic host-series reindex](../lean/SEAEtaAnalyticHostSeries.lean) | Reindexes the selected Laurent residue class into the source's `q` series; the analytic ordinary power sum equals the complete host-selected `sourceIndex ell v i n` coefficient stream after the exact pole and residue phases | Global descent and cusp upper bound are closed downstream; fiber classification and finite-precision sufficiency remain; this series equality is local |
+| [Complete local eta power sum](../lean/SEAEtaAnalyticPowerSum.lean) | Cancels the ordinary residue phase to obtain the exact `q^(-i*v/ell)` host stream, proves the local cusp condition also covers the exceptional row, and adds its exact `q^(i*v)` Fricke reciprocal stream; together these equal the analytic ordinary-plus-exceptional Newton power sum | Global descent and cusp upper bound are closed downstream; fiber meaning and sufficient finite precision remain; this equality is local |
+| [Finite/local eta coefficient bridge](../lean/SEAEtaAnalyticFiniteRow.lean) | At every retained index `n<precision`, the actual finite host extraction equals the naturally shifted coefficientwise sum with exact `i*v+i*v/ell` exceptional start; the ordinary selected stream is proved absolutely summable by residue-subsequence reindexing, and the complete stream evaluates to `q^(i*v/ell)` times the genuine ordinary-plus-Fricke analytic power sum on the cusp disk | Global modularity and cusp growth are closed downstream; isogeny meaning and finite-precision sufficiency remain |
+| [Newton-sum cusp growth](../lean/SEAEtaCuspGrowth.lean) | Absolute convergence of the complete coefficient stream, the exact `q^(i*v/ell)` times trace limit, and the upper pole bound after every `SL₂(ℤ)` transform | The later polynomial-identity module applies this; exact leading pole order is not asserted |
+| [Triangular `j` extraction](../lean/SEAEtaJTriangular.lean) | For a normalized `j`-unit, the descending `q^w P(j)` coefficient system has diagonal one, so its first `w+1` cells uniquely determine any degree-`w` polynomial; finite power arrays agree on retained cells, and the actual `v+2+verificationTerms` source precision covers them for every Newton stage `i≤ell+1` | The global polynomial and finite-row bridges now apply this; identify the cyclic-isogeny fiber |
+| [Constructive descending `j` extraction](../lean/SEAEtaJExtraction.lean) | A source-shaped update at each cell constructs coefficients that cancel every pole-through-constant Laurent term, with no prior polynomial-representation assumption. The precise finite allocation and the literal binary-power `jUnit` array preserve this cancellation for every stage through `ell+1`; if a polynomial representation exists, uniqueness identifies the extracted coefficients with it | The later residual and rigidity modules establish the global identity; identify the cyclic-isogeny fiber |
+| [Eta quotient interior regularity](../lean/SEAEtaHolomorphic.lean) | The actual analytic eta quotient is nowhere zero and holomorphic on the upper half-plane for every positive auxiliary level and exponent | The next row carries this through all conjugates; their transformation and cusp upper bound are now closed downstream; isogeny-fiber meaning remains |
+| [Newton power-sum interior regularity](../lean/SEAEtaPowerSumHolomorphic.lean) | Every ordinary translated quotient power is holomorphic; Fricke inversion makes the exceptional term a reciprocal of the nonvanishing quotient; their exact finite sum is therefore holomorphic on the entire upper half-plane | The trace and cusp-growth bridges now close invariance and the cusp upper bound; isogeny-fiber interpretation remains |
+| [Γ₀ integral scaling bridge](../lean/SEAEtaGamma0Matrix.lean) | For every matrix in `Γ₀(ell)`, constructs its integral determinant-one conjugate under `z ↦ ell·z`; proves the exact upper-half-plane fractional-linear identity | The source quotient's character is now shown trivial by later modules; the full conjugate power sums now descend with a proved cusp upper bound; isogeny-fiber meaning remains |
+| [Γ₀ discriminant-ratio invariance](../lean/SEAEtaGamma0Discriminant.lean) | Proves `Δ(Az)/Δ(ell·Az) = Δ(z)/Δ(ell·z)` for every `A ∈ Γ₀(ell)` and positive `ell`; the actual source eta quotient raised to the twelfth power is the `s`-th power of this ratio, so its pointwise transformation factor is a twelfth root of unity; the source-selected exponent kills it on translation `T` | Constancy and triviality on all of `Γ₀(ell)` are now closed by later modules; level-one Newton-sum descent and cusp upper bounds are now closed downstream; isogeny-fiber meaning remains |
+| [Γ₀ eta character](../lean/SEAEtaGamma0Character.lean) | Uses continuity and connectedness to prove the twelfth-root factor is constant in `z`; bundles it as a multiplicative `Γ₀(ell) →* ℂ` character, proves its values have twelfth power one, and proves the source-selected character sends translation `T` to one | The finite-character route now proves triviality on all Γ₀ matrices; descent and cusp bounds for Newton sums are now closed downstream; identify the isogeny fiber |
+| [Residual power-series decay](../lean/SEAEtaResidualSeries.lean) | An absolutely convergent residual series whose coefficients vanish through the proposed pole degree tends to zero after division by that pole power; four endpoints pass the `-M2048` axiom audit | Specialized and applied by the extracted polynomial and identity modules below |
+| [Extracted polynomial series](../lean/SEAEtaPolynomialSeries.lean) | Proves absolute convergence and exact analytic evaluation of the finite descending `j` coefficient array, then proves cusp decay for the actual source-extracted trace residual; 12 endpoints pass `-M2048` with standard axioms | Connect the executable finite target row to the analytic coefficient stream and identify the isogeny fiber |
+| [Prime-level polynomial identity](../lean/SEAEtaPolynomialIdentity.lean) | Identifies the local residual with the Fricke/Newton trace minus the extracted `j` polynomial, proves global invariance and holomorphicity, then uses level-one rigidity to prove exact equality; eight endpoints pass `-M2048` with standard axioms | Isogeny-fiber meaning remains; modeled finite-row equality is closed below |
+| [Finite eta-generator row bridge](../lean/SEAEtaFiniteGeneratorBridge.lean) | Proves every retained modeled finite target coefficient equals the analytic stream, the resulting descending extraction is identical, and the finite row's polynomial equals the prime-level trace; four endpoints pass `-M2048` with standard axioms | Geometric isogeny-fiber identification and Python/C# source-to-Lean refinement remain |
+| [Analytic eta norm](../lean/SEAEtaAnalyticNorm.lean) | Identifies each trace with the power sum of the actual ordinary and Fricke analytic conjugates; Newton assembly of the finite generator equals their degree-`ell+1` norm polynomial, and every conjugate is a root; seven endpoints pass `-M2048` with standard axioms | Prove those conjugates classify cyclic-isogeny fibers and refine the Python/C# runtime loops |
+| [Prime projective lines](../lean/SEAPrimeProjectiveLines.lean) | Every nonzero two-vector has a canonical coordinate in `Option F`; equal coordinates characterize scalar-equivalent lines, and `Option (ZMod ell)` has `ell+1` elements; seven endpoints pass `-M2048` with standard axioms | Identify the directions with actual elliptic `ell`-torsion cyclic subgroups |
+| [Eta cosets as projective directions](../lean/SEAEtaCosetProjective.lean) | Right `Γ₀(ell)` multiplication preserves the first-column direction; for every `SL₂(ℤ)` matrix, its prime-level coset index equals that direction modulo `ell`; five endpoints pass `-M2048` with standard axioms | Uniformize the elliptic isogeny fiber, preserve multiplicities, and specialize the integral relation to finite fields |
+| [Prime cyclic subgroups](../lean/SEAPrimeCyclicSubgroups.lean) | Scalar-generated additive subgroups of `(ZMod ell)²` are in bijection with the projective coordinates; there are `ell+1`, each with exactly `ell` elements; thirteen endpoints pass `-M2048` with standard axioms | Identify actual elliptic `ell`-torsion with the model and match each subgroup to the analytic eta conjugate, preserving multiplicities |
+| [Eta coset–subgroup norm](../lean/SEAEtaCosetCyclicSubgroup.lean) | Every eta coset maps bijectively to the subgroup generated by its representative's first column; the finite generator's norm is reindexed over all `ell+1` modeled subgroups, retaining repeated analytic values | Identify modeled subgroups with the actual complex elliptic isogeny fiber and prove the quotient-value formula; then specialize to the host fields |
+| [Unit-torus prime torsion](../lean/SEAUnitTorusTorsion.lean) | `ZMod ell` is additively equivalent to the `ell`-torsion of `R/Z`; the two-torus torsion is `(ZMod ell)^2`, and the modeled projective lines map to distinct order-`ell` subgroups | Transport into the complex torus is closed by the two rows below; elliptic quotient values remain |
+| [Complex period-lattice coordinates](../lean/SEAComplexLatticeCoordinates.lean) | For upper-half-plane `tau`, `(a,b) -> a+b*tau` is an additive equivalence `R^2 ~= C`; the preimage of the integer period lattice is exactly `Z^2` | Quotient descent is closed by the next row; analytic elliptic-curve uniformization remains |
+| [Complex torus quotient and torsion](../lean/SEAComplexTorusQuotient.lean) | The real-coordinate map has the integer period lattice as its exact kernel and descends to an additive equivalence `C/(Z+tau Z) ~= (R/Z)^2`; full `ell`-torsion is `(ZMod ell)^2` | Identify this additive complex torus with the analytic elliptic curve and its quotient isogenies |
+| [Eta cosets in complex torus torsion](../lean/SEAComplexTorusCyclicFiber.lean) | Eta cosets index `ell+1` distinct order-`ell` subgroups of the complex torus torsion, with reduced first-column generators | Exhaustiveness is closed by the two rows below; eta quotient values and finite-field specialization remain |
+| [Prime subgroup exhaustiveness](../lean/SEAPrimeLineExhaustive.lean) | Every additive subgroup of `(ZMod ell)^2` with exactly `ell` elements is a projective scalar line | Transport to the complex torus is closed by the next row; analytic elliptic-curve meaning remains |
+| [Complete complex-torus cyclic fiber](../lean/SEAComplexTorusFiberComplete.lean) | Eta cosets are in bijection with all order-`ell` subgroups of the complex torus torsion, giving exactly `ell+1` such subgroups | Prove the eta value of each elliptic quotient, analytic curve uniformization, finite-field specialization, and host refinement |
+| [All complex-torus prime subgroups](../lean/SEAComplexTorusAllCyclic.lean) | Every order-`ell` subgroup of `C/(Z+tau Z)` lies in its `ell`-torsion; eta cosets classify all of them, and their number is `ell+1` | Identify their elliptic quotient eta values, prove analytic uniformization and finite-field specialization |
+| [Prime-index complex superlattices](../lean/SEAComplexLatticeIsogeny.lean) | Every order-`ell` torus subgroup lifts to a superlattice of relative index `ell`, every such superlattice is an eta coset, and the torus/subgroup quotient is additively equivalent to the complex-plane/superlattice quotient | Prove analytic elliptic-curve uniformization, quotient eta values with multiplicity, finite-field specialization, and host refinement |
+| [Sign-corrected eta norm index](../lean/SEAComplexLatticeNormIndex.lean) | The `(tau+r)/ell` analytic argument belongs to the line `(r,1)` in the actual complex torus; negating the ordinary coset index corrects its `(r,-1)` first-column convention. The proved eta norm is a product over all prime-index superlattices with repeated values retained | Identify each factor with the eta invariant of its quotient elliptic curve, then specialize to the host fields |
+| [Analytic period-pair bridge](../lean/SEAComplexPeriodPair.lean) | The period pair `(1,tau)` has exactly the integer lattice used by the proved torus and superlattice constructions; Weierstrass P is periodic there and obeys its cubic differential equation away from the lattice; four endpoints pass `-M2048` with standard axioms | Prove the torus-to-curve equivalence and eta value of each quotient curve, then specialize to host fields |
+| [Ordinary quotient periods](../lean/SEAComplexQuotientPeriods.lean) | Each `(tau+r)/ell` is in the upper half-plane, and its `(1,(tau+r)/ell)` period lattice is contained in the corresponding prime-index superlattice; three endpoints pass `-M2048` with standard axioms | Equality is closed by the next row; prove the exceptional quotient and eta values |
+| [Exact ordinary quotient lattice](../lean/SEAComplexOrdinaryPeriodEquality.lean) | Every line element is an integer multiple of the analytic generator modulo the base lattice, so the ordinary period lattice equals the indexed prime superlattice | Exceptional lattice is closed by the next row; prove analytic eta quotient values and specialize |
+| [Exact exceptional quotient lattice](../lean/SEAComplexExceptionalPeriodEquality.lean) | The `none` line has complex-torus generator `1/ell`, and its lifted superlattice equals the lattice generated by `1/ell` and `tau`; together with the ordinary equality this covers all `ell+1` cyclic quotients | Identify both branches' eta values as quotient-curve invariants, then specialize to finite fields |
+| [All quotient period tori](../lean/SEAComplexAllQuotientPeriods.lean) | A single family gives the exact period lattice for every index and an additive equivalence from each quotient complex torus to the target period torus | Prove analytic uniformization as elliptic curves, eta quotient-value identity with multiplicities, and finite-field specialization |
+| [Exceptional scaling and Fricke periods](../lean/SEAComplexFrickePeriod.lean) | Multiplication by `ell` and by `-1/tau` carries the exceptional quotient lattice to the conventional `ell*tau` and Fricke `-1/(ell*tau)` period lattices, respectively | Identify the eta conjugate as a well-defined quotient-curve invariant, prove the full value-preserving multiset identity, and specialize |
+| [Eta conjugate quotient coordinates](../lean/SEAComplexEtaQuotientCoordinates.lean) | For every index, the actual eta conjugate is evaluation at an upper-half-plane parameter homothetic to the exact quotient period pair; the ordinary and exceptional coordinate identities are proved uniformly | Prove basis-independent modular transformation and analytic elliptic-curve uniformization, then preserve values through finite-field specialization |
+| [Eta norm on the quotient period fiber](../lean/SEAComplexEtaNormFiber.lean) | The completed finite SEA generator is exactly the product of coordinate eta values over every prime-index quotient period lattice, with repeated values retained | Prove the basis-independent elliptic isogeny-fiber interpretation and finite-field specialization |
+| [Marked eta coordinate invariance](../lean/SEAComplexEtaMarkedInvariant.lean) | The source eta quotient is `Gamma0(ell)`-invariant at every normalized quotient parameter by the already proved global modularity theorem | Prove that marked cyclic-isogeny basis changes correspond exactly to the permitted `Gamma0(ell)` action, then uniformize the curves and specialize |
+| [Marked line stabilizer](../lean/SEAComplexMarkedBasisStabilizer.lean) | Two integral determinant-one matrices have the same prime first-column line exactly when their transition is in `Gamma0(ell)`; the normalized quotient eta values agree under that transition | Connect arbitrary marked analytic-curve isomorphisms to this matrix action, then specialize |
+| [Weierstrass equations on every quotient](../lean/SEAComplexAllWeierstrass.lean) | Weierstrass P is periodic at each exact quotient lattice and its derivative obeys the associated cubic equation away from that lattice | Bijectivity is proved below; prove compatibility with addition and the cyclic isogenies |
+| [Weierstrass descent to quotient tori](../lean/SEAComplexWeierstrassDescent.lean) | P and its derivative are well-defined functions on every quotient torus, and their coordinates satisfy the cubic equation at each nonzero class | Injectivity and surjectivity are proved below; prove elliptic group-law compatibility, then specialize |
+| [Weierstrass curve-point bridge](../lean/SEAComplexWeierstrassCurve.lean) | The quotient cubic has discriminant `g₂³-27g₃²`; under an explicit nonvanishing premise, zero maps to infinity and other torus classes map to `(℘, ℘'/2)`; the premise is discharged below for every indexed quotient | Bijectivity is proved below; prove the complete group law, then compare with finite-field isogenies |
+| [Weierstrass negation compatibility](../lean/SEAComplexWeierstrassNegation.lean) | The torus-to-curve point map preserves additive inverses under its now-proved nonzero-discriminant premise | Prove compatibility with addition of arbitrary points and specialization; bijectivity is proved below |
+| [Complex curve zero fiber](../lean/SEAComplexCurveKernel.lean) | The source-to-indexed-quotient torus projection is additive with exact order-`ell` cyclic kernel; its composite curve-point map has the same zero fiber and preserves negation under the now-proved target-discriminant premise | Prove addition preservation to obtain the elliptic isogeny, then specialize to finite fields; bijectivity is proved below |
+| [Raw cubic infinity fiber](../lean/SEAComplexRawCurveFiber.lean) | Every indexed quotient has an unconditional raw cubic infinity fiber of exactly `ell` source torus classes; the actual nonsingular curve-point map is now available too | Prove addition/bijection for the full elliptic isogeny, then specialize |
+| [Lattice-to-modular Eisenstein normalization](../lean/SEAComplexLatticeEisenstein.lean) | Reindexes `PeriodPair.G` to the full integer-pair Eisenstein sum and proves its exact relation to Mathlib's modular series; [base constants](../lean/SEAComplexLatticeEisensteinBase.lean) include zeta at six, and [scaling](../lean/SEAComplexLatticeScaling.lean) covers homothetic lattices | Weight-four/six normalization and exceptional scaling are complete; the remaining work is the elliptic-curve group bridge |
+| [All indexed quotient discriminants](../lean/SEAComplexAllDiscriminant.lean) | With [exceptional normalization](../lean/SEAComplexExceptionalEisenstein.lean) and the [modular discriminant bridge](../lean/SEAComplexModularDiscriminantBridge.lean), proves every ordinary and exceptional quotient cubic nonsingular; its unconditional curve map preserves negation, has exactly the order-`ell` analytic subgroup as zero fiber, and is constant on its cosets | Prove arbitrary-point addition, marked-moduli completeness, and finite-field specialization; bijective uniformization is proved below |
+| [Source and quotient-curve `j`](../lean/SEAComplexJInvariant.lean) | The algebraic Weierstrass `j` of the source curve equals analytic `j=E₄³/η²⁴` at the source parameter. For every indexed quotient, its algebraic `j` equals the same analytic function at the exact parameter used by that quotient's eta conjugate; the exceptional Fricke alignment follows from modular `S` invariance. Thirteen focused endpoints pass the standard-axiom audit | Prove that the analytic torus map is additive; its bijectivity is proved below. Establish intrinsic marked eta values and specialize the relation to finite fields |
+| [Finite norm over source-curve `j`](../lean/SEAComplexJNormBridge.lean) | The finite Newton generator evaluated at the actual source curve's algebraic `j` equals the eta norm over all exact prime-index quotient period lattices, retaining repeated factors | Establish intrinsic marked-curve meaning for each eta factor and specialize the relation to finite fields |
+| [Quotient algebraic curve models](../lean/SEAComplexJModelIsomorphism.lean) | Every ordinary quotient curve is definitionally the standard Weierstrass curve at its ordinary eta parameter; every ordinary or exceptional quotient is related by an invertible Weierstrass variable change over `ℂ` to the standard curve at its exact eta parameter. Both endpoints pass the standard-axiom audit | Prove that the analytic torus map realizes the curve isomorphism and preserves addition, then carry marked cyclic-subgroup data through the change and specialize |
+| [Explicit exceptional cubic scaling](../lean/SEAComplexExceptionalCurveScale.lean) | The exceptional quotient's actual weight-four/six Weierstrass coefficients scale by `ell^4`/`ell^6`; the concrete invertible variable change with `u=ell` takes its cubic to the standard cubic at `ell*tau`. Four focused endpoints pass the standard-axiom audit | Transport the analytic point map and marked subgroup; specialize to finite fields |
+| [Explicit Fricke curve model](../lean/SEAComplexFrickeCurveScale.lean) | The modular `S` transformation scales the standard weight-four/six forms exactly. A concrete invertible change with `u=-1/tau` takes the exceptional quotient cubic directly to the standard curve at the Fricke eta parameter; the all-index theorem uses the identity change for ordinary quotients. Nine focused endpoints pass the standard-axiom audit | Prove analytic torus addition and intrinsic marked eta meaning; bijectivity is proved below. Finite-field specialization and host refinement remain |
+| [Prime-cyclic torus first isomorphism](../lean/SEAComplexTorusFirstIso.lean) | The indexed projection is onto, and the source torus modulo the previously classified order-`ell` analytic kernel is additively equivalent to the exact target-period torus. The composite curve map has precisely the target Weierstrass point map's range. Three focused endpoints pass the standard-axiom audit | Prove that the final torus-to-curve point map is additive, then transport the marked subgroup and specialize; bijectivity is proved below |
+| [Fricke point-coordinate equivalence](../lean/SEAComplexFrickePointEquiv.lean) | The explicit exceptional curve scaling induces inverse maps of its actual nonsingular point set and the standard Fricke curve point set by `(x,y) ↦ (tau²*x,-tau³*y)`. The all-index equivalence uses identity maps for ordinary quotients; every branch preserves negation. Eight focused endpoints pass the standard-axiom audit | Identify this map with the analytic period homothety, then specialize |
+| [Fricke elliptic group isomorphism](../lean/SEAComplexFrickeAddition.lean) | Proves the vertical, secant, tangent, and output-coordinate scaling laws for the actual affine point addition; the explicit exceptional change preserves addition. Every indexed quotient is additively equivalent to the standard curve at its eta parameter. Twelve focused endpoints pass the standard-axiom audit | Establish addition for the analytic torus-to-curve Weierstrass map, transport marked eta data, and specialize; bijectivity is proved below |
+| [Analytic Weierstrass homothety](../lean/SEAComplexWeierstrassScaling.lean) | Reindexes the full `℘` and derivative lattice sums and proves the exact weight-two/three scaling for all indexed quotient period pairs, including explicit exceptional Fricke factors `τ²` and `-τ³` that match the algebraic point map. Eight focused endpoints pass the standard-axiom audit | Prove that the descended torus-to-curve map preserves arbitrary addition; bijectivity is proved below. Then connect the analytic point map and marked eta data to the finite-field model |
+| [Normalized quotient-torus homothety](../lean/SEAComplexWeierstrassTorusScale.lean) | The same scaling induces an explicit additive equivalence of the actual quotient complex tori, with a proved representative formula for every ordinary and exceptional index. Five focused endpoints pass the standard-axiom audit | Combine with the proved analytic point-map commuting square; finish normalized uniformization and specialize |
+| [Analytic point-map compatibility](../lean/SEAComplexAnalyticPointCompatibility.lean) | Both Weierstrass point maps descend to full quotient tori, mapping lattice classes to infinity; for every ordinary and exceptional index, the torus-scale and curve-point equivalences form a commuting square. Seventeen focused endpoints pass the standard-axiom audit | Prove normalized Weierstrass addition, then specialize; bijectivity is proved below |
+| [Uniformization reduction](../lean/SEAComplexUniformizationReduction.lean) | From the commuting square, addition and bijectivity of one normalized Weierstrass point map imply the same for every indexed quotient. Both focused endpoints pass the standard-axiom audit; the normalized bijectivity premise is now discharged below | Prove the normalized analytic addition formula, then use the reduction and finite-field specialization |
+| [Global analytic injectivity](../lean/SEAComplexWeierstrassGlobalInjectivity.lean) | An order-of-zeros argument gives local uniqueness for two Weierstrass translates with equal value and derivative. The analytic identity principle extends equality across the connected complement of both pole sets; comparing a double pole with an analytic point forces a lattice period. The full normalized torus map is injective, and the commuting square transfers injectivity to all indexed quotients. The regular `℘` fibers are classified up to sign. Nine focused endpoints pass the standard-axiom audit | Pair with the surjectivity theorem below; then prove arbitrary-point addition, marked moduli, finite-field and host-refinement gates |
+| [Global analytic surjectivity](../lean/SEAComplexWeierstrassSurjectivity.lean) | Reciprocal pole order, analytic extension, periodic boundedness and Liouville prove every complex value is attained by `P` off the lattice; cubic signs give bijective normalized and indexed torus-to-curve maps. Focused audits use only standard axioms | Addition is closed by the rows below; marked moduli and finite-field specialization remain |
+| [Secant differential input](../lean/SEAComplexSecantDifferential.lean) | Proves the moving chord slope derivative, the chord x/y differential identity, and its equality with Mathlib curve addition. [Laurent cancellation](../lean/SEAComplexSecantLimit.lean), [analytic origin extension](../lean/SEAComplexSecantAnalyticOrigin.lean), and [cubic ODE](../lean/SEAComplexSecantCubic.lean) provide the local initial data. Focused audits use only standard axioms | The analytic identification and exceptional pairs are closed by the next two rows |
+| [Analytic addition law](../lean/SEAComplexNormalizedAddition.lean) | [Second-order ODE](../lean/SEAComplexSecantSecondDerivative.lean), [analytic uniqueness](../lean/SEAComplexSecantLocalAddition.lean), [global secant continuation](../lean/SEAComplexSecantGlobalAddition.lean), [half-period critical set](../lean/SEAComplexCriticalPoints.lean), and [auxiliary-point avoidance](../lean/SEAComplexAuxiliaryPoint.lean) prove addition for every normalized torus pair. [Indexed transport](../lean/SEAComplexIndexedAddition.lean) packages bijective maps as additive equivalences for every ordinary and Fricke quotient. All focused audits show only standard axioms | Marked moduli and finite-field transfer remain |
+| [Source-to-quotient analytic isogeny](../lean/SEAComplexIndexedIsogeny.lean) | [Compatibility](../lean/SEAComplexCurveMapCompatibility.lean) identifies the older source map with the indexed analytic group isomorphism after the exact superlattice/period-lattice equivalence. The source map is additive and surjective with the proved cyclic kernel of cardinality `ell`. [First isomorphism](../lean/SEAComplexIndexedIsogenyFirstIso.lean) identifies the source torus modulo that kernel with the actual target elliptic curve and proves the quotient equivalence commutes with the original point map. Focused audits show only standard axioms | Marked eta interpretation, finite-field specialization, host refinement and resource bounds remain |
+| [Matrix-marked analytic isogeny](../lean/SEAComplexMarkedIsogeny.lean) | [Marked kernel](../lean/SEAComplexMarkedKernel.lean) and [index bridge](../lean/SEAComplexMarkedKernelIndex.lean) identify each eta coset with an actual order-ell subgroup of the source complex elliptic curve, including the ordinary-index sign. The indexed map on that curve is a surjective additive homomorphism with exactly that kernel; its marked quotient is additively equivalent to the target curve. Kernel equality is equivalent to the Gamma0(ell) transition and preserves the analytic eta value. [Complete classification](../lean/SEAComplexEllipticKernelComplete.lean) proves all order-ell source-curve subgroups occur, exactly ell+1. [Analytic kernel norm](../lean/SEAComplexEllipticEtaNorm.lean) reindexes the finite SEA generator over every actual source-curve order-ell kernel, with each eta factor paired to the isogeny having precisely that kernel. Its root iff theorem classifies every complex root by such a kernel, while the norm retains repeated eta values. Focused audits report only standard foundational axioms | Arbitrary algebraic marked-curve moduli, algebraic finite-field isogeny and executable host refinement remain |
+| [Integer-to-field eta arithmetic](../lean/SEAEtaNewtonIntegralSpecialization.lean) | An exact integer Newton recurrence maps to direct prime-field recovery and its assembled polynomial when p exceeds the degree. [Extraction specialization](../lean/SEAEtaExtractionSpecialization.lean) proves reduction compatibility for low-first convolution, full and finite powers, unit inversion, normalized j cells and descending extraction. [Source-unit specialization](../lean/SEAEtaUnitSpecialization.lean) adds the Euler substitution, eta quotient unit, E4 and j unit. [Target-row specialization](../lean/SEAEtaTargetRowSpecialization.lean) proves that the actual root-filtered finite-field host row equals the reduction of the integral ordinary-plus-exceptional target cell under explicit primitive-root and precision conditions, and that its descending j extraction commutes with reduction. [Weighted Newton specialization](../lean/SEAEtaWeightedNewtonSpecialization.lean) models the host's pole-weight carry cellwise, proves exact integer row reduction, verifies that accepted remainder-checked integer divisions satisfy the recurrence, and composes the result with the actual eta target cells through the extracted j relation row. [Finite host target cells](../lean/SEAEtaFiniteHostLoop.lean) match the finite ordinary/exceptional power arrays to the integral formula without a root-of-unity premise. [Finite Newton loop](../lean/SEAEtaFiniteNewtonLoop.lean) reindexes the source-shaped finite convolution sum, proves precision-bounded integer/direct-field parity for accepted divisions, and covers every extracted row through ell+1 at the actual source allocation. Thirty-seven focused endpoints pass at -M2048 with standard foundational axioms; Python SEA tests pass 128/128 and the C# integer/direct-field eta parity check passes at seven levels over three fields | Prove formal connection to Python/C# language runtimes and unconditional success of integer divisions for requested eta cells; algebraic finite-field isogeny roots remain open |
+| [Normalized analytic identity and inverse](../lean/SEAComplexNormalizedPointNegation.lean) | The normalized torus-to-curve point map sends zero to infinity and preserves negation. Two focused endpoints pass the standard-axiom audit | Prove arbitrary addition; bijective uniformization is proved above |
+| [Weight-zero residual rigidity](../lean/SEAEtaWeightZeroResidual.lean) | Mathlib's level-one dimension theorem implies a weight-zero modular form with vanishing constant q-expansion coefficient is zero; this step is now applied to the source-extracted residual | Isogeny-fiber meaning and executable-row refinement remain |
+
+The [formal `j`-unit source bridge](../lean/SEAEtaJUnit.lean) proves the
+source-shaped E4 divisor and Euler eta cells feed finite low-first powers,
+an exact unit inverse and a final product whose retained cells equal the
+formal `E4^3/eta^24` series. Its constant coefficient is one, as required
+by triangular extraction. The [binary-power refinement](../lean/SEAEtaBinaryPower.lean)
+proves the Python/C# exponentiation-by-squaring control flow, including the
+final unused-square branch, gives the same retained powers over any
+commutative semiring. The `j` bridge applies it to E4, eta, extraction
+cells and ordinary eta-quotient powers. The analytic classical-`j`
+identity, global polynomial representation and isogeny-fiber
+interpretation remain separate obligations.
+
+The [E4 modular bridge](../lean/SEAEtaE4Modular.lean) identifies the
+hand-written divisor cells with `1+240 Σ σ₃(n)qⁿ`, then with Mathlib's
+normalized weight-four Eisenstein q-expansion and its analytic value at
+every upper-half-plane point. This proves the numerator's modular-form
+meaning. The [local `j`-quotient bridge](../lean/SEAEtaJAnalytic.lean)
+proves the manual eta-to-the-24th reciprocal series converges and evaluates
+to the Euler reciprocal power near the cusp. Together these results identify
+the complete source `j` unit with `q·(E4³/eta²⁴)` on `2‖q‖<1`.
+The [global `j` invariance bridge](../lean/SEAEtaJModular.lean) divides
+Mathlib's weight-12 `E4³` form by its weight-12 discriminant `eta²⁴`
+and proves the quotient invariant under all `SL₂(ℤ)` slash actions. It also
+proves the quotient holomorphic throughout the upper half-plane using the
+discriminant's nonvanishing there.
+Global modularity and the cusp upper pole bound for the **eta-quotient
+Newton power sums** are now established by the trace and cusp-growth
+bridges. The polynomial-series, identity and finite-generator modules prove
+their polynomial representation with the source's pole-degree bound, and the
+analytic-norm module identifies their exact conjugate roots. The
+cyclic-isogeny-fiber interpretation remains to be proved.
+
+The earlier 102 general SEA public results, including the three earlier
+signed-eigenvalue lemmas, pass ordinary builds and the current combined
+453-dependency standard-axiom audit. Most individual SEA modules use
+2048 MiB; the kernel/quotient bridge and combined audit use the measured
+2304 MiB exceptions described below. The separate
+isolated audits for [kernels](benchmarks/sea-elkies-kernel-isolated.json),
+[companion reduction](benchmarks/sea-atkin-companion-isolated.json),
+[matching](benchmarks/sea-atkin-matching-isolated.json), and
+[ordinary arithmetic](benchmarks/sea-ordinary-trace-isolated.json) retain
+source hashes and measurements. The newer isolated audits for
+[projective orbits](benchmarks/sea-atkin-projective-isolated.json),
+[exact order tests](benchmarks/sea-atkin-order-isolated.json), and
+[factor degrees](benchmarks/sea-atkin-factor-degree-isolated.json) also
+pass at 2048 MiB. These cover the linear-algebra and factor-degree parts
+of P29 Proposition 6.2; they do not assume its modular-geometric premise
+has thereby been proved. **Do not infer a completed SEA `2^-128`
+proof from these component proofs or successful executions.** Global eta
+modularity, modular-fiber/target-isogeny identification, the Weierstrass
+extraction theorem, manual square-root invariants and complete source/controller/refinement
+and resource accounting remain required.
+
+The additional thirty public results in those four modules pass
+isolated compiler and standard-axiom gates:
+[geometry](benchmarks/sea-geometry-isolated.json),
+[Newton](benchmarks/sea-eta-newton-isolated.json), and
+[phase selection](benchmarks/sea-eta-phase-isolated.json).
+The geometry record also audits ten selected upstream quotient/descent and
+ordinary-reduction theorems. Its 42 additional foundational modules compile
+unchanged against the pinned Mathlib at 2048 MiB. The combined kernel/quotient
+bridge has a measured 2304 MiB exception after a 2048 MiB failure at about
+2050 MiB observed working set. The other three new consuming modules pass
+at 2048 MiB. Ordinary project integration now passes for all 423 sources
+and the four consuming modules. The complete focused 453-dependency gate
+also passes.
+[The 42-module compatibility record](benchmarks/sea-geometry-foundation-compatibility.json)
+retains exact source hashes and per-module compiler times. These are
+component results, not a complete SEA formalization.
+
+The geometric quotient is constructed from the explicit finite Vélu
+coordinate sums. The upstream quotient-curve coefficients are uniquely
+characterized by their equation, rather than computed by our eta derivative
+formulas. Identifying those normalizations is still required. Likewise,
+the norm constructor takes power sums only and recovers the monic product
+polynomial; its proof uses the mathematical roots to establish the result.
+It does not take a proposed coefficient list or monic polynomial as an
+answer-bearing input. The cached-prefix proof matches the Newton outer
+loop, but does not yet refine the weighted/truncated coefficient arrays.
+
+
+The following 41 public results close the earlier whole-factor boundary:
+[cyclic half multiples](../lean/SEAElkiesCyclicKernel.lean),
+[actual short-curve kernels](../lean/SEAElkiesKernelIdentification.lean),
+[normalized quotients](../lean/SEAElkiesNormalizedQuotient.lean), and
+[signed Frobenius](../lean/SEAElkiesSignedKernel.lean).
+[Their isolated audit](benchmarks/sea-cyclic-kernel-isolated.json) and
+ordinary project builds pass; the combined focused gate now has 453
+dependencies. Exact order is derived from a root and the prime annihilation
+check. Distinct half-multiple abscissas and the monic degree force equality
+of the entire polynomial, so a mixture of unrelated torsion factors cannot
+satisfy these mathematical checks. The argument also proves the accepted
+kernel divides the full division polynomial without requiring the runtime
+to generate that larger polynomial.
+
+The coefficient normalization is explicit: if `c` is the degree-`d-1`
+coefficient, the sum of distinct x-roots is `-c`; the sum over all nonzero
+cyclic points is `-2c`. Infinity contributes zero to the coordinate sum.
+The actual Velu pullback is the translated sum plus `2c`. This settles that
+factor of two; it does not establish the eta derivative formulas for the
+target coefficients or the Weierstrass exponential/extraction identity.
+
+Frobenius preserves roots because the coefficients lie in the prime field.
+It is injective on curve points, so its cyclic-kernel eigenvalue is nonzero.
+The signed eigenvalue is unique among residues and propagates from a
+generator to every kernel point. The finite half-multiple scan with both
+signs contains it. The actual trace formula is therefore derived from the
+annihilation/closure conditions, with no supplied eigenvalue witness.
+These are mathematical acceptance checks; interpreting each mutable
+quotient operation, projective equality, exceptional split and loop as
+those checks remains a source obligation.
+
+The cyclic and kernel-identification compilers pass at 2048 MiB. The
+normalized-quotient compiler uses the established 2304 MiB geometry-import
+allowance, at about 2077 MiB observed working set. The complete signed
+module exceeded the 2048 MiB heap limit and passes at 2304 MiB, at about
+2058 MiB observed working set. The 41-result isolated audit passes at
+2304 MiB. These are recorded per-compiler exceptions, not a larger global
+memory policy or a cap on Windows private commit.
+
+These port corrections and guards are implementation work, not newly
+claimed errata in Schoof or Elkies. Preserve the original second-list sign
+fix and credit the historical implementation; its exact sufficient range
+is now proved. The new sparse derivative evaluator uses monomial exponents,
+rather than inferring exponents from positions in a potentially sparse row.
+
+Both historical utilities already contain the larger route:
+[C#](../CSharp/Legacy/Utility.cs#L3778) has `SchoofElkiesAtkin`,
+`getModularPoly` and `getModularPolyGF`;
+[Python](../Python/Legacy/utility.py#L2473) has `schoofElkiesAtkin`
+and the corresponding integer/field generators at lines 2163/2302. Both dispatchers
+select two modular-polynomial construction routes and also contain
+Atkin candidate handling, Elkies work and a final elliptic-curve kangaroo
+search. Treat this as substantial implementation material to preserve,
+audit and compare against the general modern ports above. Its existence
+alone did not certify either the old or the new implementation. The legacy `ExpectedBase`/`realT`
+parameter, diagnostics and unused `mval` calculation must disappear from
+the independent counter interface. Its fixed kangaroo setting, random
+point selection, exceptional-j handling and candidate/sign reconstruction
+need the same explicit correctness and total-budget treatment as the new
+routes. This inspection does not certify the legacy implementation or
+both modular-polynomial generators; their algorithms and source
+attribution belong in the full SEA audit.
+
+Required completion is:
+
+1. **Schoof theory:** prove the chosen auxiliary division polynomials
+   represent all nonzero torsion; lift roots and conversely cover torsion;
+   derive the Frobenius relation from curve geometry, not from a guessed
+   trace or a preloaded order.
+2. **Schoof algorithm:** justify quotient arithmetic even with zero
+   divisors, zero/unit/split decisions, exceptional additions and scalar
+   loops. Prove component splitting terminates, covers the parent and
+   cannot change the trace. Connect the *incremental host scan*, including
+   its final-iteration behavior, to the group theorem.
+3. **Schoof reconstruction:** prove every residue actually used and the
+   stopping interval. Hasse gives `|t| <= 2 sqrt(p)`; the separate elementary
+   route uses a wider proved interval and therefore needs more primes.
+   A theorem about one interval must not certify a host stopping on the
+   other. Then recover all four published orders independently from inputs.
+4. **General Elkies branch:** determine applicable primes and compute a
+   certified isogeny kernel of degree `(ell-1)/2`; compute the Frobenius
+   eigenvalue with its sign, and recover `t = lambda + p/lambda (mod ell)`.
+   A rational 3-torsion example cannot substitute for this algorithm.
+5. **General Atkin branch:** justify modular-polynomial specialization and
+   factor-degree/projective-Frobenius restrictions; retain *all* possible
+   traces. Cover exceptional inputs or defer them to proved Schoof.
+6. **SEA integration:** actually use both branches in reconstruction,
+   resolve candidate combinations without assuming uniqueness, retain
+   checked fallback, and compare Python/C# with Schoof and independently
+   certified orders. General code must work beyond a list of fixture curves.
+7. **Cost and evidence:** record finite arithmetic/search bounds, distinct
+   runtime and Lean compilation costs, and small, medium and published-curve
+   validations. A faster asymptotic source algorithm can still have expensive
+   kernel certificates. RAM near 2 GiB is preferred, with measured exceptions.
+
+Current Schoof evidence (2026-10-16):
+
+| Layer | Established result | Evidence / boundary |
+|---|---|---|
+| General geometry | Universal odd division-polynomial root/torsion equivalence; separability; `#E[n]=n^2` when `n` is invertible; true-cardinality Frobenius characteristic equation and Hasse | [Division roots](../lean/SchoofDivisionRoots.lean), [torsion](../lean/SchoofGeneralTorsion.lean), [Frobenius](../lean/SchoofGeneralFrobenius.lean); attributed foundational sources and exact compatibility patches are described below |
+| Coefficients | Complete tagged and division-free evaluators, every reached guard, `n+1` recursion fuel, canonical arrays, equal outputs and manual monic normalization | [Division-source audit](../lean/AuditSet8SchoofDivisionSource.lean), [monic constructor](../lean/SchoofModulusSource.lean); neither recurrence representation nor an input modulus is supplied as a correctness premise |
+| Source scan and splits | Prepared coordinate powers; exceptional group operations; checked gcd/quotient and signed-root constructors; child coverage, validity, degree/sign weight and finite retry | [Prepared-source audit](../lean/AuditSet8SchoofPreparedSource.lean), [raw attempt](../lean/SchoofRawAttempt.lean); data interface contains no trace/order or geometry argument |
+| Uniform per-prime recovery | Generate the actual polynomial, derive squarefreeness and geometry, recover the actual trace residue, and bound attempts and reached tests for either backend | [SchoofPrimeResidue](../lean/SchoofPrimeResidue.lean); no successful-scan certificate, correct-residue premise or proposed order |
+| Signed reconstruction | Reduce negative integer traces correctly; transport both scalar conventions; use exact integer square-root stopping/check bounds; compute every CRT inverse manually | [Trace reduction](../lean/SchoofTraceReduction.lean), [map transport](../lean/SchoofFrobeniusTransport.lean), [source CRT](../lean/SchoofSourceCRT.lean), [finite-prefix composition](../lean/SchoofGeneralSource.lean) |
+| Automatic prime prefix | Exact trial division, a bounded next-prime scan, characteristic exclusion, strict growth, coprimality and first sufficient CRT width | [SchoofPrimeSearch](../lean/SchoofPrimeSearch.lean), [typed prefix](../lean/SchoofAuxiliaryPrefix.lean); Bertrand's theorem supplies the finite scan bound, without a probable-prime premise |
+| Published selector evaluation | The actual answer-free selector computes sixteen primes, ending at 59, and modulus `961380175077106319535` on the published field | [SchoofPublishedPrefix](../lean/SchoofPublishedPrefix.lean); kernel evaluation, with the list/product only in postconditions, not a preloaded prime table; this is a concrete bound rather than the missing generic bit-cost theorem |
+| Automatic source counter | From prime `p>3` and smooth short-curve coefficients, the complete mathematical source model returns `#E(F_p)` | [SchoofAutomaticSource.canonical_count_correct](../lean/SchoofAutomaticSource.lean); no proposed order, auxiliary-prime list, polynomial, residue list or torsion/Frobenius callback is supplied |
+| Published instances | The same automatic counter returns all four published curve orders, for either backend; the program receives no order and no algebraic-closure witness | [Four closed result theorems](../lean/SchoofPublishedSource.lean); known cardinalities occur only in theorem conclusions and their independent instantiation proofs |
+| Functional caches | Correct Newton quotient/high-cell guard; reciprocal growth/persistence; literal equality with manual reduction; untrimmed Karatsuba span; positive-unit-cache hits/misses and first-split preservation | [Stateful-source audit](../lean/AuditSet8SchoofStatefulSource.lean), 40 theorems; the full literal mutable host refinement remains distinct |
+
+The automatic model is deterministic and total on its stated domain;
+wrong-result and exhaustion probability are zero **in that model**.
+The exact prefix uses at most `bitlength(2*stopBound)` auxiliary primes,
+where `stopBound = 2*isqrt(p)+2`. Every prime is odd and differs from `p`.
+The final trace check uses `2*isqrt(p)+1`. The elementary `[-p,p]` route
+remains available with its own wider stopping rule; one interval's theorem
+must not certify a controller using the other.
+
+For an auxiliary prime `ell`, write `d=(ell^2-1)/2`. The composed source
+route bounds the complete split tree by `4d-1` component attempts, and its
+actual reached zero tests by
+
+```text
+(4d-1) * (8*bitlength(p mod ell) + 10*ell).
+```
+
+An aborting test, failed parent and both factor/sign children are charged.
+The uniform cubic-unit result derives its certificate from smoothness;
+it uses the identity `psi_(2m+1)(x)=(-1)^m(3x^2+a)^(m(m+1))` at cubic roots.
+These are primitive/control-flow bounds, **not a complete coefficient
+bit-complexity theorem**. Frobenius preparation, multiplication, gcd/inverse
+costs, the trial-division prime search and their full composition need the
+separate cost statements required for any advertised asymptotic claim.
+Bertrand alone is not a sharp prime-density bound for classical Schoof
+complexity.
+
+Verification boundaries:
+
+- All 423 foundational source modules compile in isolation against the
+  existing Mathlib. Seven core results pass
+  [their standard-axiom audit](benchmarks/schoof-general-core-isolated.json).
+  The 23 Cryptopals theory/source/automatic-selection theorems pass
+  [their isolated compilation and axiom gate](benchmarks/schoof-general-composition-isolated.json).
+  Those isolated axiom checks use 2048 MiB. The typed-prefix compiler needs
+  2304 MiB after 2048 MiB failures, with about 2059 MiB peak observed working
+  set. The four closed published instances also pass
+  [their isolated audit](benchmarks/schoof-published-source-isolated.json)
+  at 2304 MiB (about 2086 MiB observed working set for that audit).
+  These are per-compiler limits and sampled measurements, not caps on all
+  Windows memory.
+- Expanded ordinary Lake integration **passes**, including all 423 sources,
+  the canonical automatic counter and its four published instances. The
+  combined focused checkpoint is **453 dependencies**, including 102
+  general SEA lemmas and two computed-prefix results, with standard
+  foundational axioms only. Its combined import/axiom load needs 2304 MiB
+  after a measured 2048 MiB failure; earlier 334 checks passed at 2048 MiB.
+  Reproduce it with `python scripts/check_schoof_source_proofs.py --memory-mib 2304` after
+  its listed targets are current. The script verifies Lake hashes before
+  auditing. This is not the repository-wide coverage audit: existing
+  generated/helper/declaration bookkeeping still needs reconciliation.
+- Python's point-count file passes **101 tests**, with 8 optional heavy
+  tests skipped. C# builds with zero warnings/errors and passes
+  `--schoof-exact-checks`. Five small curves pass four independent executions
+  each: both controllers in both languages, with exact trace, modulus and
+  residue-list parity. [The runtime record](benchmarks/schoof-host-routes.json)
+  pins source and assembly hashes. The manual odd route also uses the
+  handwritten integer square root in Python; the earlier library-backed
+  square-root/controller route is retained.
+- [Four-route coefficient parity](benchmarks/schoof-division-route-parity.json)
+  passes 119 cases on current sources and assembly, including all four
+  published curves through index 59. Both languages retain both recurrences.
+  This checks coefficients; it is not a replacement for a whole count.
+  The base curve and all three invalid curves (`b=210`, `504`, `727`) now
+  pass all four complete executions: sixteen completed runs. The
+  [full batch report](benchmarks/schoof-published-host-routes.json) has
+  `passed: true`. Proposed-order certificates are used only to validate
+  returned answers. This records completion of the earlier running batch;
+  new work is focused on the reopened RC4 gate.
+- The older numerical nineteen-torsion effort retains 710 checked product
+  stages, root/count/Frobenius representation work and independent circuit
+  certificates. Its final trace and concrete 17/19 source aggregates remain
+  unclaimed until their live serial build passes. General source correctness
+  now covers all supported auxiliary primes without requiring another large
+  numerical theorem family for each prime. Preserve these independent
+  checks, but do not confuse an unfinished literal certificate with an
+  assumed premise in the new general counter.
+- [Certificate-build measurements](benchmarks/schoof-certificate-build.json)
+  keep numerical compilation separate from source-algorithm cost: batching
+  four doubling identities took about 8.4 seconds rather than 34.2 seconds;
+  larger additions needed measured 4 GiB exceptions. A failed monolithic
+  coefficient-reduction experiment at index 11 is not an accepted theorem.
+  No native computation axiom replaces kernel checks.
+
+Before calling the complete host solution finished, close its remaining
+literal mutable-state/source and full resource-accounting obligations,
+reproduce published runs and reconcile the final evidence. The general
+SEA branches are implemented and exercised; complete their selected
+modular-function/isogeny mathematics and source proofs above. The detailed
+live build frontier and historical numerical work belong in [the execution plan](PLAN_55_66.md) and
+[formalization ledger](FORMALIZATION_STATUS.md).
+
+### P31 — Montgomery: ladders, twists and signs
+
+Peter L. Montgomery, *Speeding the Pollard and Elliptic Curve Methods
+of Factorization*, Mathematics of Computation 48 (1987), 243–264.
+[Paper](https://wstein.org/edu/124/misc/montgomery.pdf).
+Daniel J. Bernstein, *Curve25519: New Diffie-Hellman Speed Records*,
+PKC 2006, is additional ladder/twist context;
+[author's paper](https://cr.yp.to/ecdh/curve25519-20060209.pdf).
+The [Explicit-Formulas Database](https://www.hyperelliptic.org/EFD/g1p/auto-montgom.html)
+is the challenge's formula reference.
+
+**Core, 60:** the used x-only differential addition/doubling, ladder
+invariant, birational conversion, quadratic twist, and curve/twist
+order relation. The factorization algorithms and implementing X25519
+itself are outside scope. Cover infinity/zero denominators and the
+scalar bit-width convention, not just ordinary affine points.
+
+Keep ± residues until actual observations resolve them. A base-subgroup
+x-coordinate identifies a sign pair in that subgroup, not an invariant
+pair for twist transcripts of another order. The final combined-order
+twist query must distinguish the candidates in the actual attack.
+Evidence: [Solution8_60.py](../Python/Set8/Solution8_60.py),
+[Set 8](SET8.md), [challenge clarification](CRYPTOPALS_ERRATA.md).
+
+### P32 — Duplicate-signature key selection
+
+Alfred Menezes and Nigel P. Smart, *Security of Signature Schemes in a
+Multi-User Setting*, Designs, Codes and Cryptography 33 (2004), 261–274.
+[Publisher DOI](https://doi.org/10.1023/B:DESI.0000036250.18062.3F).
+Neal Koblitz and Alfred Menezes, *Another Look at Security Definitions*,
+2011 manuscript, revised 2012, §2;
+[authors' full paper](https://cacr.uwaterloo.ca/techreports/2011/cacr2011-25.pdf).
+
+**Core, 61:** both ECDSA changed-domain and RSA changed-key constructions,
+with a valid corresponding private key. Preserve modular inverse
+conditions, point order, smooth-order logarithms, and generalized CRT
+compatibility. The papers' wider signature-security models, unrelated
+signature schemes, SSH and leakage discussions are context. Do not
+equate a deterministic verification certificate with a bounded probability
+of finding suitable new RSA primes/exponents. Earlier DSKS attribution
+to Blake-Wilson–Menezes is historical context rather than an extra protocol
+implementation. Evidence: [Solution8_61.py](../Python/Set8/Solution8_61.py).
+
+### P33 — Boneh–Venkatesan: hidden-number background
+
+Dan Boneh and Ramarathnam Venkatesan, *Hardness of Computing the Most
+Significant Bits of Secret Keys in Diffie-Hellman and Related Schemes*,
+CRYPTO 1996, 129–142.
+[Author's primary publication record](https://crypto.stanford.edu/~dabo/abstracts/dhmsb.html).
+
+**Context/dependency, 62:** the hidden-number viewpoint and lattice
+translation of approximate modular relations. The original oracle,
+distribution and reduction are not automatically the challenge's
+low-bit-biased ECDSA experiment. Do not advertise its full DH hard-bit
+theorem as proved here. Use P34 and the actual challenge equations
+to state the concrete reduction and required success condition.
+
+### P34 — Howgrave-Graham–Smart: lattice signature attacks
+
+Nick A. Howgrave-Graham and Nigel P. Smart, *Lattice Attacks on Digital
+Signature Schemes*, Designs, Codes and Cryptography 23 (2001), 283–290;
+earlier report HPL-1999-90.
+[Publisher DOI](https://doi.org/10.1023/A:1011214926272).
+
+**Core mathematics, 62:** translate nonce leakage into bounded modular
+equations; construct the actual scaled embedding; show which vector
+encodes the private key and how sign/scaling candidates are checked.
+Other leakage patterns and alternative attacks are context. A paper's
+heuristic lattice success or experiments do not establish that twenty
+signatures always produce an identifiable LLL output. Prove an adequate
+gap/distribution theorem, provide a complete bounded fallback, or limit
+the result honestly to the checked instance. For the official twenty-signature
+fixture, [`ConcreteLll62Result`](../lean/ConcreteLll62Result.lean) proves that
+the 15,417 recorded integer row operations expose the full private-key
+witness from the exact host-shaped basis. Python and C# emit the same
+operation trace. This fixed-fixture certificate is not that universal theorem.
+
+### P35 — Nguyen–Shparlinski: provable partial-nonce recovery
+
+Phong Q. Nguyen and Igor E. Shparlinski, *The Insecurity of the Elliptic
+Curve Digital Signature Algorithm with Partially Known Nonces*, Designs,
+Codes and Cryptography 30 (2003), 201–217.
+[Publisher DOI](https://doi.org/10.1023/A:1025436905711),
+[author's institutional publication record](https://research.unsw.edu.au/people/professor-igor-shparlinski/publications?page=12).
+
+**Supporting probability audit, 62:** examine the input-distribution,
+hash and approximation hypotheses of a provable partial-nonce attack
+before applying its success result to our low-bit-biased ECDSA source.
+Its theorem is an alternative theoretical route, not a certificate that
+our particular 20-signature LLL embedding always works. Only results
+actually transferred to that experiment become required formal lemmas;
+the paper's other parameter regimes do not become additional challenge
+implementations. A finite `2^-128` claim needs explicit constants and a
+matching algorithm, not just asymptotic polynomial-time recovery.
+
+### P36 — Lenstra–Lenstra–Lovász: basis reduction
+
+Arjen K. Lenstra, Hendrik W. Lenstra Jr. and László Lovász,
+*Factoring Polynomials with Rational Coefficients*, Math. Ann. 261
+(1982), 515–534.
+[Full paper](https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Lovasz/LovaszLenstraLenstrafactor.pdf),
+[institutional preprint record](https://ir.cwi.nl/pub/9304).
+
+**Core, 62: the lattice-basis reduction part**, its invariants,
+termination and applicable output/complexity bounds. Factoring
+polynomials over the rationals is a separate application and is not
+required. Prove exact rational Gram–Schmidt, integer unimodular row
+updates, swaps, rounding and Lovász checks for the implementation.
+Use `1/4 < delta < 1` for the standard polynomial-time guarantee;
+the challenge permits `delta=1`, but our chosen `99/100` avoids that
+endpoint issue. LLL's approximation theorem alone does not prove that
+the hidden-key vector is returned. The official fixture's row transformation
+and operation-index validity are Lean checked; exact Gram–Schmidt/branch
+refinement and a general success theorem remain open. Evidence:
+[Python lattice](../Python/Set8/lattice.py),
+[C# lattice](../CSharp/Set8/Lattice.cs),
+[Solution8_62.lean](../lean/Solution8_62.lean).
+
+## GCM, polynomial factorization and faults
+
+### P37 — McGrew–Viega: the GCM construction
+
+David A. McGrew and John Viega, *The Security and Performance of the
+Galois/Counter Mode (GCM) of Operation*, INDOCRYPT 2004; full version
+ePrint 2004/193.
+[Primary version record](https://eprint.iacr.org/2004/193).
+
+**Core construction background, 63–65:** the counter-plus-polynomial-MAC
+design and assumptions behind its authentication claims. S10 governs
+the final-standard bytes and lengths we implement. Require the concrete
+GHASH/AES correctness used in the attacks; a full ideal-cipher security
+reduction and performance benchmark reproduction are outside scope.
+Do not apply a nonce-respecting theorem to nonce reuse, nor infer a
+key-recovery bound from a bound on an honest scheme's forgery probability.
+
+### P38 — Joux: GCM authentication failures
+
+Antoine Joux, *Authentication Failures in NIST Version of GCM*, 2006.
+[Primary NIST-hosted paper](https://csrc.nist.gov/csrc/media/projects/block-cipher-techniques/documents/bcm/joux_comments.pdf).
+
+**Core, 63:** nonce reuse, cancellation of the tag mask, the polynomial
+in `H`, roots/candidate selection, and a valid new-message forgery.
+Its chosen variable-length-IV issue concerns a historical draft and
+is a distinct attack; do not attribute it to the unchanged final
+96-bit-IV construction. Full IV-based attacks are outside challenge
+63 unless separately added. Recovering `H` and a reused-nonce mask is
+not recovery of the AES key. Evidence:
+[GF128WordFullFactorization.lean](../lean/GF128WordFullFactorization.lean),
+[GF128OneBlockUnique.lean](../lean/GF128OneBlockUnique.lean),
+[Set 8](SET8.md).
+
+### P39 — Ferguson: truncated GCM
+
+Niels Ferguson, *Authentication Weaknesses in GCM*, 2005.
+[Primary NIST-hosted memo](https://csrc.nist.gov/csrc/media/projects/block-cipher-techniques/documents/bcm/comments/cwc-gcm/ferguson2.pdf).
+
+**Core, 64–65:** the attack-relevant authentication analysis: low
+truncated-tag strength, linearized polynomial differences, forced zero
+rows, oracle-accepted forgeries and accumulation of key equations.
+Use S10 for final-standard encoding and short-tag guidance. The
+challenge 65 length-extension affine construction must be derived
+and proved separately; it must not be presented as a verbatim
+algorithm in Ferguson's memo.
+
+Forging often is not the same as gaining independent equations.
+For a total recovery bound, prove the actual adaptive candidate law
+gives rank progress, handle zero `H`, exclude uninformative accepted
+changes and account for retry exhaustion. The memo's attack estimates
+do not prove those properties for our Gray-code/nullspace enumerator.
+Our independent proof now closes the algebraic rank-existence obligation:
+[`GCM64UniversalWordWindow`](../lean/GCM64UniversalWordWindow.lean)
+constructs 17 editable-word effects with 16 forced tag bits zero for every
+independent candidate basis of dimension at least two. It combines
+variable-size Moore interpolation below dimension 18 with a surjective
+17-output-bit source map above it. The existing final probe handles the
+one-dimensional case. This is a source-word theorem, not yet a proof that
+the literal Python/C# packed-row solver and Gray-code control flow select
+and enumerate that window. The 32-bit packed-row and manual-dot lemmas now
+cover every visible tag bit, leaving full host-loop correspondence open.
+[`GCM64GreedyWindow`](../lean/GCM64GreedyWindow.lean) adds the selection
+theorem: a complete nullspace basis whose linear public images span those
+17 independent witnesses yields at least 17 rank-greedy choices. The
+hosts retain their fast highest-pivot selection, then use an explicit
+subset-XOR span fallback if it fails. [`GCM64ExplicitSpan`](../lean/GCM64ExplicitSpan.lean)
+proves that the fallback's finite set is the exact GF(2) span and that its
+selector finds the seventeen effects under the basis-image premise. The
+remaining source-to-model obligation identifies the hosts' packed signatures
+and nullspace basis with those linear images; it does not require a proof
+of fast pivot-selector completeness or assume Ferguson supplied one.
+[`GCM64CertifiedExplicitWindow`](../lean/GCM64CertifiedExplicitWindow.lean)
+already composes a host-checkable complete packed nullspace certificate
+with the explicit selector. [`GCM64HostSignatureRows`](../lean/GCM64HostSignatureRows.lean)
+and [`GCM64UniversalCertifiedSelector`](../lean/GCM64UniversalCertifiedSelector.lean)
+now prove that the universal source edits annihilate the forced host rows
+and have independent images under the full residual host rows, in the
+row-major order used by both hosts.
+[`GCM64PackedSignatureSpan`](../lean/GCM64PackedSignatureSpan.lean),
+[`GCM64PackedSignatureEffect`](../lean/GCM64PackedSignatureEffect.lean), and
+[`GCM64PackedCertifiedSelector`](../lean/GCM64PackedCertifiedSelector.lean)
+prove the bounded integer XOR-set scan finds seventeen effects when the
+host-checkable packed nullspace certificate holds. Both hosts now use a
+direct packed-row signature scan for the proof-route fallback. Lean proves
+this scan's mathematical row-evaluator equals the packed linear image.
+[`GCM64SourceWindow`](../lean/GCM64SourceWindow.lean) proves the scan selects
+at least seventeen paired source tweaks. Literal Python/C# loop refinement
+remains.
+[`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
+Challenge 65 authentication calls to the conditional Challenge 64 query
+trace, giving a same-victim cap of 16,646,020. The remaining source trace
+refinement and search premise are unchanged.
+Evidence: [Solution8_64.py](../Python/Set8/Solution8_64.py),
+[Solution8_65.py](../Python/Set8/Solution8_65.py), [reliability](RELIABILITY.md).
+
+### P40 — Cantor–Zassenhaus and finite-field factorization
+
+David G. Cantor and Hans Zassenhaus, *A New Algorithm for Factoring
+Polynomials over Finite Fields*, Mathematics of Computation 36 (1981),
+587–592.
+[Publisher DOI](https://doi.org/10.1090/S0025-5718-1981-0606517-5).
+
+**Core supporting algorithms, 63; SEA dependencies where selected:**
+square-free decomposition (including characteristic-two derivative-zero
+cases), distinct-degree and equal-degree splitting, field trace and
+verification of factors, multiplicities and reconstruction. This names
+the algorithmic lineage; our deterministic basis fallback requires its
+own completeness argument and does not inherit a randomized splitter's
+probability automatically. The required subset is finite-field
+factorization used by these routes, not unrelated integer/rational
+factorization. Prove a bounded splitter or include its exhaustion risk.
+Existing evidence: [gf128.py](../Python/Set8/gf128.py),
+`GF128Word*.lean`, [GF128 certificate](GF128_CERTIFICATE.md).
+
+### P41 — Devlin–Valsorda: PARIS256
+
+Sean Devlin and Filippo Valsorda, *The PARIS256 Attack, or Squeezing a
+Key Through a Carry Bit*, Black Hat USA 2018 white paper.
+[Primary full paper](https://i.blackhat.com/us-18/Wed-August-8/us-18-Valsorda-Squeezing-A-Key-Through-A-Carry-Bit-wp.pdf).
+
+**Core, 66:** the official artificial point-operation fault oracle,
+coefficient-trace reasoning, negative observations, prefix recovery and
+final public-key disambiguation. **Extension: the complete relevant
+historical attack**, including Go's vulnerable limb/flag arithmetic,
+noncanonical subtraction propagation through actual point formulas,
+observable behavior, and the adaptive five-bit recovery strategy.
+The artificial oracle is a separate permitted exercise, not a
+reproduction of the Go implementation.
+
+The official deterministic 32-bit fixture now has a premise-free Lean
+certificate in
+[`ConcreteFault66AcceptedBridge.lean`](../lean/ConcreteFault66AcceptedBridge.lean):
+thirty complete
+no-fault oracle traces, canonical point lifts, branch decisions and accepted
+scan steps imply the exact scalar and bounded recovery. This proves the
+fixed mathematical oracle instance. The literal Python/C# Tonelli-Shanks
+and search-loop refinements remain separate.
+
+[`P256CarryLimb.lean`](../lean/P256CarryLimb.lean) now proves the arithmetic
+of the paper's four 64-bit subtraction/correction registers and faulty
+selector for all canonical inputs. Its final output is exactly the existing
+`P256CarryFault.buggySub`; Python and C# run the same register chain and
+cross-check the aggregate result at word boundaries. This still does not
+prove that actual scalar-multiplication operands
+are uniform or that the real fault-to-observation chain is complete.
+The five-bit signed-window arithmetic is implemented independently in
+Python/C# and proved in [`P256Booth.lean`](../lean/P256Booth.lean): each
+window digit lies in `[-16,16]`, the local carry identity holds, and 52
+iterated shift-and-mask windows reconstruct every 256-bit scalar. This closes the scalar
+recoding mathematics. A generic additive-group theorem proves the signed
+point sum equals ordinary scalar multiplication, and Python/C# compare the
+reference signed schedule against binary multiplication on actual P-256
+points. This does not close the adaptive point-fault attack or the historical
+source-loop refinement. See [PARIS256.md](PARIS256.md) for the source boundary.
+The two `CVE-2017-8932` Wycheproof fixtures now check the correct
+signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
+and 1.8.2 confirms the exact selector-only assembly patch and identical
+scalar-multiplication wrapper. The earlier zero-or-prime predicate model was
+removed from this route after source inspection showed it exists in later Go
+but not in the vulnerable 1.8.1 point code. The concrete historical formula
+chain still needs a separate source-level model. The official Go 1.8.1
+runtime now reproduces the two wrong, off-curve outputs; Go 1.8.2 returns
+the correct, on-curve outputs. Both hosts mirror the 1.8.1 four-word scalar
+window schedule and compare it with the independent recoding. The
+[historical regression](../scripts/check_paris256_history.py) pins release
+archive hashes and all returned coordinates, but no Lean theorem yet covers
+the source-level point-formula propagation.
+The new [`P256InlineDouble.lean`](../lean/P256InlineDouble.lean) closes one
+local propagation step: a faulty raw subtraction result `p+d` entering the
+source's inline doubling macro changes field residue exactly when
+`2d >= 2^256-p`. Both hosts reproduce the source carry/borrow selector at
+the threshold. Wycheproof case 330 actually reaches this step: the pinned
+[Go 1.8.1/1.8.2 trace](../data/paris256-go-regression.json) records the
+different raw outputs at subtraction call 870, their transport as y limbs to
+the next point double, the different inline macro outputs, and the first
+field-residue divergence at call 872. Python/C# check the receipt,
+[`P256HistoricalCall870.lean`](../lean/P256HistoricalCall870.lean) proves its
+decisive arithmetic, and the optional
+[GDB replay](../scripts/check_paris256_trace.py) checks actual runtime
+order. Full point-formula refinement and adaptive key recovery remain open.
+The `gap/p` ratio is not a per-operation probability without a
+distribution theorem. The official point search also needs a
+completeness or exhaustion bound under its actual predicate. Evidence:
+[PARIS256.md](PARIS256.md),
+[p256_carry_fault.py](../Python/Set8/p256_carry_fault.py).
+
+The separate artificial-oracle route now has a conditional engineering
+bound: [`Fault66HazardTree.lean`](../lean/Fault66HazardTree.lean) proves that
+history-dependent trials with at most 511 failing outcomes among 512 uniform
+choices have at most `511^n` failing paths. The exact
+[`Reliability.lean`](../lean/Reliability.lean) allocation gives 68,096 trials
+per bit for thirty bits within the hosts' `2^21` coordinate cap and a union
+bound below `2^-128`. Neither the PARIS256 paper nor the current code proves
+this per-coordinate hazard for the deterministic SHA-256 predicate. The
+official fixed fixture retains its stronger premise-free `2^20` certificate.
+The host scan is deterministic, whereas `Fault66HazardTree` counts uniform
+random choices; it is therefore a conditional probability model, not an
+end-to-end theorem for the current host. A direct published-fixture audit
+finds zero accepted probes in the fixed 512-coordinate blocks for stages
+1, 19, 25 and 28, so merely randomizing within those blocks would not
+repair the bridge. See
+[`check_fault66_blocks.py`](../scripts/check_fault66_blocks.py).
+
+## Shared arithmetic and probability dependencies
+
+These sources are required when their algorithms appear in a proof route,
+even though they are not separate Cryptopals exercises.
+
+| Source | Exact required subset | Reliability / proof boundary |
+|---|---|---|
+| Shay Gueron and Vlad Krasnov, *Fast Prime Field Elliptic Curve Cryptography with 256-Bit Primes* (2013), [ePrint 2013/816](https://eprint.iacr.org/2013/816.pdf) | The P-256 Montgomery-friendly field representation, word-by-word multiplication/reduction, canonical-input invariant, and point-arithmetic assumptions underlying the historical Go amd64 implementation cited by that source. We do not need the paper's TLS benchmark or unrelated curves. | Its multiplication algorithms explicitly require `0 <= a,b < p`; Go 1.8.1's subtraction can violate that precondition. The local inline-doubling propagation theorem is proved, but complete multiplication/point-formula refinement and five-bit attack reliability remain open. The paper's performance data do not supply a fault-success probability. |
+| Gary L. Miller, *Riemann's Hypothesis and Tests for Primality* (1976), [author's paper](https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf); Michael O. Rabin, *Probabilistic Algorithm for Testing Primality* (1980), [paper](https://www.mat.uniroma2.it/~pasquale/dida/references/rabin1980probabilistic.pdf) | The actual strong probable-prime test, witness sampling and composite false-acceptance bound | `4^-k` applies to appropriate independent uniform witnesses for a fixed odd composite. Union-bound all tested candidates. It says nothing by itself about finding a prime before the outer cap. Do not inherit Miller's conditional deterministic complexity without its hypothesis. |
+| Vaughan Pratt, *Every Prime Has a Succinct Certificate* (1975), [publisher DOI](https://doi.org/10.1137/0204018) | Recursive factor/order primality certificates wherever used | A checked certificate can remove probable-prime uncertainty for that integer. It does not certify unrelated generated primes or their search budget. Existing `PrattOrder.lean` and concrete certificates are instance evidence. |
+| Daniel Shanks, *Five Number-Theoretic Algorithms*, Proc. Second Manitoba Conference on Numerical Mathematics, Congressus Numerantium 7 (1973), 51–70; [bibliographic citation in an AMS paper](https://www.ams.org/mcom/1974-28-125/S0025-5718-1974-0352042-5/) | Tonelli–Shanks modular square roots: valuation, invariant, nonresidue selection and verification | Given a valid nonresidue, the main loop is deterministic. Finding one needs a complete scan or a separately bounded random search. Schoof's square-root application is an alternative, not this algorithm's proof. The original proceedings still need a pinned full-text copy. |
+| Wassily Hoeffding, *Probability Inequalities for Sums of Bounded Random Variables* (1963), [publisher DOI](https://doi.org/10.1080/01621459.1963.10500830) | The concentration inequality actually instantiated for independent bounded observations | State range, gap, sample count and all comparison/calibration union bounds. Cannot infer population separation from concentration. The RC4 likelihood/Hellinger route has additional direct Lean proofs and must retain its exact-law premise. |
+| Elwyn R. Berlekamp, *Factoring Polynomials over Finite Fields* (1967), [publisher DOI](https://doi.org/10.1002/j.1538-7305.1967.tb03174.x) | Frobenius-fixed algebra and linear-algebra factorization when that route is used | Algorithmic context for P40 and deterministic alternatives; do not claim the hosts implement the entire Berlekamp matrix algorithm merely because they use a trace/basis splitter. Prove the splitter actually selected. |
+| Elementary linear algebra over GF(2), finite-field trace and rank-nullity | Gaussian elimination/nullspace, basis independence, linearized powers and reconstruction in 63–65 | No external matrix package is needed. A large nullspace proves possible edits, not uniformly distributed residual rows or rank growth. Distinguish `rank=127` plus `H!=0` from rank-128 recovery. |
+| Doron Zeilberger, *A Combinatorial Proof of Newton's Identities*, Discrete Mathematics 49 (1984), 319, [author's one-page paper](https://sites.math.rutgers.edu/~zeilberg/mamarimY/Zeilberger_y1984_p319.pdf), [DOI](https://doi.org/10.1016/0012-365X(84)90171-7) | The whole one-page cancellation proof of Newton's identities, as formalized by Mathlib and used by the manual eta norm reconstruction | The identity has no probabilistic premise. Our consuming proof establishes coefficient signs, the cached recurrence and norm assembly; modularity and finite-precision sufficiency do not follow from Newton's identity alone. |
+| Hasse / elliptic-curve group and Frobenius theory, used in P28–P30 | Point group, torsion dimension, determinant/trace, cardinality interval and twist relation | Reusing proved Mathlib theorems is allowed. Any still-assumed geometric or cardinality fact must be discharged before calling the counting route unconditional. Checked CRT arithmetic alone does not prove residues are correct. |
+| Joseph H. Silverman, *The Arithmetic of Elliptic Curves*, second edition (2009), [publisher / DOI](https://link.springer.com/book/10.1007/978-0-387-09494-6) | The structural dependencies of the selected counting proof: division polynomials/torsion, isogenies, Weil-pairing determinant, Frobenius and Hasse. The candidate formal sources cite III.6.4(b), III.8.6, V.1.1 and V.2.3 | These mathematical results support P28–P30. The rest of the book, including global-field and Mordell–Weil algorithms, is outside this counting scope. The publisher metadata and formal-source references were checked; this is not a fresh full-text audit of the book. |
+
+The foundation is Lean 4.35.0-rc3 with the project's pinned Mathlib.
+Use proved definitions/theorems and kernel-checked certificates; no
+`sorry`, native computation axiom or custom cryptographic axiom can
+silently close these obligations. Runtime arbitrary-precision integers
+and rational representations are not a claim of compiler/machine-code
+verification. Manual cryptographic algorithms are proved mathematically;
+reference-library outputs are cross-checks.
+
+### Reusable formal sources and their verification boundary
+
+The [TauCeti project](https://github.com/TauCetiProject/TauCeti) supplies
+public proof sources for the general scalar-multiplication/division-
+polynomial correspondence and larger torsion, Frobenius and Hasse
+theorems. The reviewed snapshot is commit
+`71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb`, under Apache-2.0. Its Lean
+toolchain matches this project, while its Mathlib revision differs.
+
+The minimal 24-module multiplication-law closure compiled unchanged
+against **our existing Mathlib**, with a 2 GiB compiler cap. The three
+Cryptopals bridge theorems in
+[`SchoofDivisionRoots.lean`](../lean/SchoofDivisionRoots.lean) also compiled
+in isolation and passed a dependency audit using only `propext`,
+`Classical.choice` and `Quot.sound`. They establish the odd root/torsion
+equivalence uniformly, including coefficient transport, and eliminate
+the per-index root-law premise of source geometry. These sources are
+retained with their original author/license notices;
+[`UPSTREAM.json`](../lean/TauCeti/UPSTREAM.json) records exact hashes and
+both Mathlib revisions. [The isolated evidence](benchmarks/schoof-general-root-isolated.json)
+retains the compiler and axiom results. Normal project Lake integration
+also passed (26 libraries refreshed); the three bridge theorems are now
+included in the combined 311-dependency standard-axiom checkpoint.
+
+The expanded 381-module closure now compiles in isolation against the
+same pinned Mathlib, at 2 GiB per compiler. Seven general theorems,
+including separability, multiplication-kernel size, coordinate Frobenius,
+the true-cardinality trace, characteristic equation and Hasse, pass
+[the isolated core axiom audit](benchmarks/schoof-general-core-isolated.json).
+Twenty-three Cryptopals bridges also pass
+[their isolated axiom audit](benchmarks/schoof-general-composition-isolated.json):
+squarefreeness, natural-scalar torsion size, the coordinate characteristic
+equation, its short-curve transport, the actual trace's Hasse bound and
+the exact residue scan equation. The per-prime recovery and finite-prefix
+collector/CRT/cardinality composition now also compile and pass that audit.
+They use manually generated coefficients and source-computed residues,
+not supplied correct residues. No proposed order is supplied.
+Exact bounded prime selection and the complete automatic source counter
+now also pass that isolated gate, with the compiler-cap exception above.
+
+The expanded sources are now retained under `lean/TauCeti`, with four
+prominently marked compatibility adaptations and
+[exact diffs](../lean/TauCeti/UPSTREAM_PATCHES.json). Ordinary Lake integration
+passes for the full subset. A checked topological build chain and exact
+per-module library ownership keep it sequential; an initial parent-prefix ownership
+cycle was detected and corrected before any result was accepted.
+The Python/C# algorithms continue to use manual arithmetic. The automatic
+mathematical source counter and its four closed published results now pass
+ordinary project gates and the combined audit above. Full published host
+runs and the host counter's remaining source/resource gates remain separate.
+
+Within that candidate, the general separability and multiplication-kernel
+count theorems now compile and pass
+[an isolated axiom audit](benchmarks/schoof-general-separability-isolated.json).
+Two further bridge theorems prove squarefreeness for this project's
+integer-defined classical polynomial, and `#E[n] = n^2` for its natural-
+scalar torsion subgroup over an algebraically closed field when `n` is
+invertible. [Their isolated audit](benchmarks/schoof-general-torsion-isolated.json)
+passes under 2 GiB with standard axioms. The full Frobenius/Hasse closure
+also passes ordinary project integration and the combined audit above.
+Recorded compatibility patches adapt local Mathlib API differences
+without changing the mathematical statements.
+
+## Errata and claim classification
+
+Keep four categories distinct when preparing a video or Palomar import:
+
+| Category | Examples | Required treatment |
+|---|---|---|
+| Author-reported correction | Naito's missing Wang conditions and interfering modifications | Credit Naito, cite the exact version; do not claim discovery here |
+| Independently demonstrated paper error | Wang Table 2 rotation; Naito long Table 7 selector | Cite page/table, minimal counterexample or general theorem, corrected implementation and parity fixture; details in [MD4 errata](MD4_ERRATA.md) |
+| Model/precision limitation | RC4 approximate equalities; related MD4 inner trials; heuristic kangaroo landings | Record missing hypotheses and required replacement theorem. This is not evidence that the paper's empirical result is false |
+| Challenge-text error or ambiguity | 17 padding ambiguity; 28 MAC claim; 40 CRT reduction; 41 invertibility; 45 zero exponent; 46 odd modulus; 59 doubling denominator; 61 CRT moduli | Maintain [challenge errata](CRYPTOPALS_ERRATA.md); distinguish an actual text correction from our own previous misunderstanding, especially 60's signs |
+
+Research citations also need corrections: Naito's surname; the different
+English/Japanese versions; PARIS256's authors **Devlin and Valsorda**;
+the difference between 1998 RSA decryption and 2006 RSA signature attacks;
+the distinction between historical GCM draft attacks and the final
+standard. Preserve source notation, then state the repository's indexing,
+endianness and coordinate conventions explicitly.
+
+## Palomar handoff: obligations that must remain visible
+
+| Gate | What is established / implemented | What must still be closed before a maximal completion claim |
+|---|---|---|
+| 1–54 foundations | Manual/reference routes and substantial theorem/fixture coverage recorded in the set ledgers | Do not infer a new blanket `2^-128` certification from passing tests. Preserve ambiguity specifications, statistical assumptions and prime/search budget limits |
+| 55 | Corrected Wang/Naito modeled source, path-to-collision, deterministic zero-block completion; both host implementations | General host-to-model refinement; fresh-block success and optimized average complexity remain separate research claims if advertised |
+| 56 | Full real recovery experiment; the conditional Lean total-event theorem counts calibration rejection, wrong cookie and missing margin under named `H_RC4`. `RC4EmpiricalGate` additionally proves the unconditional joint-event bound `Pr[independent validation passes AND subsequent recovery fails] ≤ 2^-128`, using `2^-130` false certification and the sharper `3·2^-130` conditional recovery bound. Python/C# have matching integer guards and Python independently audits the empirical receipt. The published table passes arithmetically but helped choose the weights. The 53,687,091,200-key total calibration finished with every observed guard passing; its linked fresh attack finished all 16,271,766,400 queries and passed the independent receipt audit with all 30 margin certificates | The separate predeclared IID `2^39`-key validation completed on 2026-10-18; its immutable result and checkpoint are cached and independently verified. This is empirical qualification, not a deductive population-law proof. Validation rejection has no unconditional bound. Retain the actual uniform-key output-law interior as an explicit, empirically supported **unproved hypothesis**, plus the OS entropy and literal host-refinement assumptions. Do not claim unconditional RC4-law proof |
+| 57–58 | Modeled exact-order scans/CRT/recovery and deterministic BSGS completion; conditional ideal-tag bounds | Byte/source refinement and actual tag assumption remain explicit |
+| 59 Schoof | Both hosts now retain default and exact odd-prefix routes; the general automatic source counter, including prime selection and actual cardinality, passes ordinary builds and the combined kernel/axiom audit, including four closed published result theorems | Full published host runs; remaining literal mutable-host refinement and complete bit-cost accounting; independent numerical aggregates remain separate |
+| 59 SEA | Python and C# implement Elkies and Atkin branches, integer and field coefficient routes, signed matching and bounded Schoof refinement; the certified route is now the default and has matching command-line reports. Lean proves arbitrary-candidate certified completion, accepted source kernels, the actual general-field Vélu quotient target, source eta invariance, finite extraction and analytic norm, prime cyclic quotient lattices, indexed nonsingular curves and algebraic j identities. The complex analytic source and indexed tori are additively isomorphic to their elliptic curves. Each matrix-marked source-curve isogeny is surjective with the exact cyclic order-ell kernel, and its marked quotient is additively equivalent to the target. Equal kernels correspond exactly to Gamma0(ell) and preserve the eta value. The finite generator is the analytic eta norm over all actual source-curve order-ell kernels. The finite-array eta target cells and source-shaped shifted Newton convolution agree with their integral formulas; at the actual allocation, accepted integer divisions and every extracted j relation row commute with direct prime-field recovery. | Prove arbitrary algebraic marked-curve moduli and finite-field specialization for the standalone fast-route theorem, literal Python/C# source/controller refinement, and complete complexity/resource bounds. The certified mathematical route does not depend on fast-route candidate soundness. |
+| 60 | Ladder/twist/sign-recovery host routes, actual curve/twist order certificates | End-to-end ladder/oracle/sign/CRT/log refinement and total bounded recovery |
+| 61 | Both DSKS host routes. Lean proves the group-valued ECDSA generator change and now certifies the concrete published curve point, nonce, signature arithmetic, changed generator/public key and equality of verification points. For RSA, `Pratt61` kernel-certifies both replacement primes and their complete `p-1` factorizations; separate modules check the exact local logarithms and periods, then prove the copied signature verifies under the literal new exponent/modulus and the literal private exponent roundtrips the message. | Refine Python/C# Pohlig–Hellman and CRT outputs to the checked constants, and bound search/resource failure. The concrete ECDSA and RSA certificates cover the published run; universal host termination remains open. |
+| 62 | Exact 22-dimensional host LLL and checked key/signatures. Lean now derives the hidden-number congruence from the biased ECDSA signing equation and proves that the exact scaled source-basis row combination contains the nonce-bias vector with sentinels `-d,q`. C# matches Python's degenerate-signature and minimum-basis-size guards. | Prove the source LLL invariants/termination and that its returned basis exposes this vector (or use a certified complete search), then connect the actual 20 signatures and host arrays to the theorem inputs and bound exhaustion. Existence of the short vector alone does not imply LLL returns it as a row. |
+| 63 | Manual GCM and full factorization/candidate routes; detailed field proofs and deterministic chosen-pair uniqueness. Both hosts now check canonical monic irreducible factors, positive multiplicities, and full reconstruction; Lean proves that such a certified list contains the true key in a two-word linear factor. | Complete factor/search resource budget and literal host validator/packing/control-flow refinement |
+| 64 | Full-size host matrix/oracle attack and recovered instance. Both hosts make one final public-effect query to distinguish zero from the rank-127 nonzero direction; Lean proves the decision and the resulting 16,646,018 conditional query cap. `GCM64ProbeExistence` proves that every nonzero candidate has a detectable single-bit edit among the first 128 host word columns, already in the first tag row. Both published runs use 74 rounds and 49,108 queries. | Adaptive rank-progress/exhaustion proof and literal packed-row/source-loop refinement. Both hosts now restrict the final probe to the first 128 columns covered by Lean; literal packed-integer row/test refinement remains open. |
+| 65 | Length-extension affine host route and 64 fallback. Both hosts now isolate the victim's key and decide the affine attempt from one Boolean authentication query; the key-dependent GHASH computation is a separate postcondition check. Lean proves the GHASH length-block difference in both abstract-field and executable 128-bit word models. Source-shaped byte chunking and Python/C# reverse-byte loops give identical GHASH input blocks for the eight-zero extension; Lean checks both official 16-byte length encodings and their polynomial delta `blockToField(0x1ffffc0)`. Both hosts reuse their GHASH length encoder; executable GHASH cases check the combined equation. The Python and C# full published attempts agree on the exact 2,176-variable affine tweak and rank. A recomputed receipt pins the 15 unforced tag rows, and Lean proves their actual-key residual is `0x13a00000`, rejecting this fixture's tweak. Lean proves the Moore root-count obstruction, sparse coefficient uniqueness, and full abstract 2,176-column rank using 17 output coordinates, 128 input power-basis vectors, rank-nullity, and the degree-`2^16` root bound. A finite-field squaring bijection covers the hosts' `2^1` through `2^17` powers. Lean proves the source-shaped word columns and XOR accumulation equal the abstract field map, identifies the 128 tested single-bit words with that field basis and low output bits with field coordinates, and concludes the entire 2,176-by-2,176 Boolean word matrix has trivial kernel. The verified Challenge 64 fallback recovers the key. | The manual fixed-width shift-and-mask parity loop and packed-row inner product are proved in Lean. Literal Python/C# row assembly, host-to-receipt derivation, affine solver control flow, and the fallback budget remain. The affine attempt alone has no general success guarantee. |
+| 66 official | Artificial operation-fault attack, trace mathematics, Lean bounded-scan soundness/completeness, and a 30-stage manual-SHA-256 host receipt for the fixed challenge secret. The kernel now verifies every targeted fault and no-fault operation, canonical point lift, classifier and accepted probe, and proves the exact official scalar without a premise. | The fault-only finite scan still lacks all-secret exhaustion without a SHA hazard law. Both hosts now use deterministic bounded EC logarithm after exhaustion; Lean proves that the sound partial scan retains its MSB-first prefix on exhaustion and that deterministic offline completion recovers every 32-bit scalar on the published base with 46,341 baby entries, without a SHA hazard premise. Literal Python/C# dictionary, curve, Tonelli–Shanks and oracle-loop refinement, plus an operational completion policy for larger unknown suffixes, remain. |
+| 66 historical | Noncanonical subtraction interval models in all three languages | Limb/flag-to-point-to-observation chain, real adaptive five-bit strategy and total failure bound |
+
+Challenge 65's subsequent rank bridge is recorded in
+[`GCM65WordBasis.lean`](../lean/GCM65WordBasis.lean) and
+[`GCM65PackedRow.lean`](../lean/GCM65PackedRow.lean). The former proves the
+2,176-by-2,176 Boolean word map is bijective; the latter proves the generic
+bitwise-OR row packer preserves every entry and the exact 17-by-128 variable
+ordering. [`GCM65DotParity.lean`](../lean/GCM65DotParity.lean) proves the
+manual shift-and-mask parity loop and packed-row inner product. The
+[pinned full-matrix digest](benchmarks/gcm65-forced-matrix.json)
+is checked against all forced Python rows reconstructed directly from field
+columns and agrees with the C# report. Literal row-building loop refinement,
+affine solver control flow, and fallback budget remain open.
+
+Before changing an entry to complete, attach a reviewable evidence record:
+
+1. Exact paper version, stable URL and, for a retained local copy/data set,
+   its hash; page/section/table/theorem used. Retrieval failures must be
+   recorded rather than filled in from a secondary summary.
+2. The supported input domain, oracle, output relation, randomness law,
+   finite budget and the precise unconditional or conditional claim.
+3. Python and C# manual entry points, retained reference routes, and parity
+   checks across ordinary, boundary, sign, exceptional and failure cases.
+4. Lean theorem names, actual conclusions and remaining hypotheses;
+   distinguish universal lemmas, concrete certificates and unproved generated
+   proposals. Include a successful build and foundational axiom audit.
+5. Exact total-failure arithmetic, resource cost, deterministic fallback
+   coverage and empirical run artifacts. Do not substitute success in a
+   single run for the probability proof.
+6. Any erratum's evidence and classification, plus the corresponding code,
+   proof and educational-plan correction.
+
+### Source review limitations
+
+This pass inspected the official challenge indexes/texts, existing source
+and proof ledgers, and primary full texts for the major MD4, RC4, Schoof,
+SEA, GCM, LLL and carry-fault scope decisions. Some publisher/author links
+were unavailable to the browser, notably several old IACR PDFs, the IPSJ
+long-report record and some DSKS/lattice publisher endpoints. Their
+bibliographic links and existing repository audits are retained, but this
+document does **not** claim a fresh line-by-line re-audit of every such
+paper, nor that every numbered theorem in the bibliography is formalized.
+Recover and pin those exact versions before extending their theorem-level
+claims. The specific MD4/RC4 errata ledgers remain the detailed evidence.
+
+### SEA invariant-coordinate bridge, 2026-10-18
+
+The finite-field Elkies route now has a formal local-coordinate prefix for
+the source curve. `SEAElkiesInvariantXUnit` identifies the genuine
+reparameterized x-coordinate's pole-cleared unit, proves it even, and
+`SEAElkiesInvariantXLaurent` proves its Laurent interpretation.
+`SEAElkiesLowOrder` carries the raw short-curve equation through invariant
+density, finite integration, compositional inversion and unit arithmetic.
+It proves that the unit differs from one only from degree four onward.
+`SEAElkiesActualWpUnit` compresses to `t=z^2`, and
+`SEAElkiesWpHostBridge` identifies the resulting `1,0,...` layout with the
+host's `wpUnit` cells. These Lean results use only standard foundational
+axioms under the 2 GB build setting. They do **not** yet prove the host's
+numerical Weierstrass recurrence computes the remaining cells or establish
+the normalized Velu quotient and eta-selected finite-field target. Those
+are explicit remaining parts of the Schoof/SEA paper coverage.
+`SEAElkiesInvariantCurveEquation` now also proves that these actual
+normalized x/y units satisfy the short-curve equation exactly in power
+series. Its four focused endpoints pass the same foundational-axiom audit.
+The host coefficient recurrence remains a source-coordinate obligation.
+`SEAElkiesInvariantDerivative` proves the exact actual x-unit and inverse
+parameter derivatives and the substituted density identity. Its algebraic
+lemma gives the desired differential combination in a field. Its four
+endpoints pass the 2 GB foundational-axiom audit.
+`SEAElkiesActualInvariantDifferential` proves the exact normalized
+power-series differential and, using finite density transport, its
+accepted-prefix `ZMod p` specialization and squared Weierstrass equation.
+All five endpoints pass the same audit. The host recurrence, normalized Velu
+target, and eta-selected finite-field target remain open.
+
+The later `SEAElkiesEvenOde` audit carries this equation into the host's
+even parameter `t=z^2` over the accepted `ZMod p` prefix. The
+`SEAElkiesOdeLow` proof then identifies the first two computed cells as
+`-a/5` and `-b/7`. Both hosts now independently evaluate the corresponding
+ODE recurrence alongside the efficient recurrence and reject disagreement.
+An all-degree proof that these finite arrays compute the actual series,
+plus normalized Velu and eta-target transport, remains necessary for full
+SEA paper coverage.
+`SEAElkiesOdeUniqueness` proves all-degree uniqueness under the accepted
+odd denominators. Any normalized host stream proved to satisfy the ODE
+through the retained precision must equal the actual source stream. The
+mathematical recurrence is connected to that premise below; literal host
+array semantics remain to be refined.
+`SEAElkiesOdeHostSums` verifies the exact square and triple-convolution
+indexing used by the manual host recurrence, including its shifted curve
+terms. `SEAElkiesOdeStep` proves the prior-sum update cancels the ODE
+residual. `SEAElkiesOdeManualSeries` proves every resulting cell and its
+accepted `ZMod p` specialization equal the genuine source curve. Literal
+Python/C# array semantics, normalized Velu and eta-target identification
+remain separate obligations.
+`SEAElkiesOdeArrayModel` additionally proves that the functional array with
+the literal `n=2..d` host bounds yields the manual series and the true source
+`wpUnit` coefficient layout. This closes the mathematical source recurrence
+without assuming the paper's coefficient table; it does not verify Python
+or C# runtime semantics.
+The `SEAElkiesActualKernelUnit` bridge also specializes the paper's
+pole-cleared kernel identity to the actual source Laurent coordinate.
+Transport to the normalized Velu target and the eta-selected root remains
+outside the proved subset.
+`SEAElkiesActualKernelNonzero` proves the evaluated cyclic kernel is
+nonzero in the source Laurent field, so its logarithmic derivative is
+well-defined when the remaining differential transport is constructed.
+
+The later 2026-10-18 quotient audit supersedes the preceding open
+differential-transport checkpoint. The actual finite cyclic Vélu
+x-pullback, its derivative residual, and the residual's missing retained
+even coefficients are now proved in Lean. The genuine cyclic-point
+reciprocal sum is its kernel polynomial's logarithmic derivative.
+`SEAElkiesActualVeluHostCells` proves the second-logarithmic host
+identity for the quotient, `SEAElkiesActualQuotientCells` states the
+positive-degree source-minus-quotient-target equation, and
+`SEAElkiesActualQuotientConstant` proves the zero constant x-cell.
+`SEAElkiesActualQuotientRecovery` proves that Schoof's finite extraction
+recovers the genuine cyclic x-kernel from the actual quotient stream.
+All three focused audits use only standard foundational axioms. This
+establishes the geometric coefficient part of the paper for an actual
+cyclic quotient. The remaining paper-to-program link is to show that
+the eta-selected target coefficients fed to Python and C# equal this
+quotient stream, or to give a fully audited alternate acceptance proof
+for every returned candidate.
+
+The 2026-10-18 target-validation pass narrows this gap further. Lean
+proves the finite `1..d-1` target-cell boundary for kernel recovery and
+the exact first-three Newton identities taking a monic cyclic kernel's
+high coefficients to its root power sums. The cyclic specialization
+proves that the host's proposed normalized Vélu target triple equals the
+direct root-sum formula whenever its candidate is the genuine kernel.
+Python and C# now require that equality before accepting an Elkies
+residue. This independently rejects eta target/coefficient mismatches,
+but it is not yet a proof that the root-sum triple is the coefficients of
+the actual `veluCurve` in the chosen normalization, or that the literal
+candidate acceptance checks imply all hypotheses of the Lean cyclic
+kernel theorem. The paper-to-host SEA route therefore remains open; the
+conditional theorem and runtime certificate must not be reported as an
+unconditional order proof.
+
+The next Vélu/Schoof audit adds two independent local calculations.
+`SEAVeluPairLocalExpansion` formally expands each opposite-point rational
+correction and sums its first two regular terms over the finite kernel.
+`SEAVeluTargetLocalAlgebra` formally derives the target coefficients
+`a−5t` and `b−7w` from the first two cells of a normalized short-curve
+equation. `SEAVeluCheckedTarget` also obtains the required cyclic
+generator from the mathematical acceptance conditions, so its Newton
+certificate does not presuppose that the candidate is the true kernel.
+These results prove the algebra behind the literature formula; a local
+transport theorem for the actual quotient coordinates, its normalized
+differential, and source-language refinement remain necessary to claim
+the formula for every accepted host result.
+
+The actual x-coordinate transport is now proved. The exact Laurent
+opposite-point formula is carried through the even parameter embedding
+to `sourceFunctionFieldLift veluX`; after normalization, every quotient
+x-cell equals the finite power-series model's cell. In particular, its
+first two regular cells are the classical second- and third-power-sum
+expressions for the genuine cyclic kernel. For odd kernel order
+`2d+1` with `d>2` and `2d+1<p`, the proved source ODE also identifies
+the proposed `a−5t`, `b−7w` values with `−5` and `−7` times the respective
+actual quotient x-cells. This closes the x-side of the
+Vélu/Schoof local calculation without treating a truncated expansion as
+an exact identity. The corresponding y/differential transport and actual
+short-Weierstrass target-coefficient identification are still open, as are
+eta-selected target equality and literal host acceptance refinement.
+The y-side finite algebra is now proved as well: the opposite-point
+secant formula yields the rational y-correction, and the actual `veluY`
+sum over the whole odd cyclic subgroup equals the resulting finite
+kernel-root sum in the source function field. Its Laurent specialization,
+normalization, and differential consequences remain open; the finite
+y-formula alone does not identify `veluCurve` coefficients.
+
+The accepted-kernel proof now has a direct link to an executable
+division-polynomial check. `SEAElkiesDivisionAcceptance` proves that a
+candidate factor of the odd division polynomial annihilates every point
+over each root and, together with root-multiple closure, is the full
+cyclic x-kernel. Python and C# perform that exact manual factor check
+before returning a signed Elkies residue. The proof still needs a
+source-level composition of the quotient-ring root-multiple check.
+`SEAElkiesHomogeneousHorner`, `SEAElkiesQuotientKernelCheck`, and
+`SEAElkiesVisitedKernelRoot` prove the arithmetic recurrence, root
+specialization, low-first coefficient orientation, and its meaning for
+each finite certified scalar-loop visit. Nonzero actual scalar multiples
+force nonzero projective Z. `SEAElkiesHostCertificateAcceptance` composes
+those pointwise receipts with division-factor annihilation to identify
+the complete cyclic x-kernel. Component-splitting coverage, literal
+run-certificate production, and visitation of every required half-multiple
+remain. The factor condition does not
+establish that the eta-selected target equals the genuine Vélu quotient.
+
+The subsequent base-change acceptance bridge proves the base-field
+division-factor check transports to every root in an algebraic closure.
+It models both the unsplit quadratic torsion component and the signed
+linear component, and the host's incremental addition at every kernel
+visit. Exact visited zero/inverse decisions and quotient Horner checks
+imply the full cyclic kernel under explicit per-root receipts. Individual
+factor and sign split coverage is also proved over arbitrary field
+extensions. `SEAElkiesRetryAcceptance` composes a successful certified
+split/retry tree with the leaf receipts. The remaining source refinement
+is to extract those receipts and tree choices from literal Python/C#;
+the eta-selected quotient target and normalized y/differential transport
+are still independent mathematical obligations.
+The successful-leaf premise has been reduced to a finite base-field
+transcript in `SEAElkiesLeafTranscript`: checked zero/inverse branches
+for reached additions and exact kernel-Horner zeros for each visit.
+One transcript applies to every compatible root and selected sign; the
+remaining bridge is producing it from the host implementations.
+The branch transcript now follows all five source addition exits and
+accepts the hosts' checked low-first polynomial inverse identity as its
+nonzero witness. This reduces the paper-to-code acceptance gap to literal
+transcript extraction and the eta/quotient-target mathematics above.
+The odd division-polynomial factor check is now linked as well:
+`SEAElkiesSourceFactorAcceptance` combines the manual polynomial
+construction theorem with the low-first division reconstruction. A
+zero-remainder source-shaped receipt proves the factor condition and
+feeds the cyclic-kernel theorem. Its array endpoint also derives monicity,
+degree, and coefficient orientation from the low-first host array.
+This does not yet prove that literal
+Python/C# executions emit the required receipt and branch/retry tree.
+`SEAElkiesSourceSamePointTrace` verifies the sign-sensitive comparison
+used by both hosts: all six branch outcomes map to exact point equality
+or inequality after specialization. A positive certified Frobenius-versus-
+signed-multiple comparison implies the actual trace formula. The full
+source scan still needs literal operand/receipt extraction.
+`SEAElkiesSignedScan` closes the signed enumeration mathematics: each
+nonzero point of the odd cyclic kernel appears exactly once among the
+positive and negative half-multiples, and the selected scalar gives the
+actual trace residue. `SEAElkiesSignedScanKernel` derives the scan's
+Frobenius membership/nonzero premises from the verified kernel. The
+literal Python/C# comparison bits and scan control still require a
+source-to-proof bridge.
+The quotient comparison now has an extension-field theorem as well:
+`SEAElkiesSamePointBaseChange` transports its exact reversed cross
+differences and zero/unit branches to every algebraic-closure root.
+`SEAElkiesSignedScanReceipt` combines one finite branch receipt per
+signed candidate with checked operand meanings to derive the unique
+match and actual trace residue. Literal host extraction of those finite
+receipts and operands remains the final scan interface.
+The Frobenius side of that interface is now discharged by
+`SEAElkiesFrobeniusOperand` and `SEAElkiesSignedScanHostFrobenius`:
+binary squaring in the Python half-power and C# quotient-pair power
+specializes to the same actual Frobenius point on both component forms.
+The signed scan no longer assumes a free Frobenius operand.
+`SEAElkiesCandidateOperand` independently derives each positive and
+negative candidate from host-shaped incremental addition and sign flip.
+`SEAElkiesCandidateInt` supplies the coefficient and dependent-curve
+transport, and `SEAElkiesSignedScanConcrete` composes both host-shaped
+operands with the finite scan to obtain the actual trace residue.
+Checked-addition and exact comparison receipts from literal host runs,
+and the separate eta/isogeny target theorem, remain.
+The host's two-comparison-per-visit list and one-match return are also
+modeled in `SEAElkiesSignedScanLoop`, with the trace-return composition in
+`SEAElkiesSignedScanReturn` and a source-leaf addition corollary. The
+mathematical signed-scan selection is therefore connected to a concrete
+returned scalar, conditional on the finite source-shaped receipts.
+The full-kernel return endpoint derives all scan polynomial-shape and
+root premises from the cyclic `x`-kernel equality already obtained by
+accepted-factor mathematics. `SEAElkiesSelectedRoot` proves every nonzero
+root of that prime-order kernel generates it. The source-array acceptance
+theorem now feeds that selected-root return, so the generator mismatch is
+closed. `SEAElkiesRetryAncestry` proves that a successful retry reaches a
+successful leaf over each compatible point and that its factor divides the
+initial kernel. The split type now carries the divisor certificates,
+including through curve transport and source-array restoration.
+`SEAElkiesAcceptedRetryReturn` composes that chosen leaf with the checked
+source factor and signed scan to prove the scan's sole result satisfies the
+actual trace formula. `SEAElkiesAcceptedStartPoint` proves the accepted
+cyclic-kernel generator supplies a compatible initial affine point.
+`SEAElkiesAcceptedSourceReturn` composes that point with the checked
+source factor and accepted retry, then proves the retry residue's trace
+formula under an explicit leaf return receipt. `SEAElkiesHostMatchLoop`
+proves the source-shaped positive/negative append loop and one-entry
+return agree with the formal scan, and restates the receipt in that form.
+`SEAElkiesSamePointHost` proves that the hosts' ordered infinity/x/y
+zero-test exits construct the matching `SameTrace` whenever the returned
+tests have quotient certificates. It does not infer those certificates
+from a Python or C# execution. Its focused Lake build and `-M2048`
+standard-axiom audit pass. This is a host-control refinement of the
+Elkies comparison, not a new assertion about the paper's probability.
+The mathematical zero/inverse/split oracle has a separate soundness proof;
+a checked low-first array inverse receipt implies its nonzero branch.
+Literal host production of that receipt still must be connected.
+The accepted source-return endpoint now uses these successful host-shaped
+comparison returns to build the signed-scan trace conclusion directly.
+The paper-level result remains conditional on the actual host zero-test
+certificates, retry return link, and eta/isogeny target identification.
+The retry model now includes a failed leaf, matching `None`/`null` in both
+hosts. Its successful branch excludes that outcome; total recovery requires
+a separate no-failure premise on valid reachable leaves. Lean proves the
+two-child Python set/C# `Distinct()` aggregation agrees with the retry
+model and composes it with the accepted-factor trace endpoint. This closes
+the host aggregation rule, not literal source certificate production or
+the eta/isogeny identification.
+`SEAElkiesHostAttempt` also embeds the one-match list return in the
+result/failure/split leaf type and proves the return receipt for a result.
+It models generic early order and kernel-membership rejection as failure;
+the current Python/C# implementation uses the later division-polynomial
+factor check to certify prime order and omits the redundant early scalar
+test. A unique comparison match alone is insufficient.
+The actual first-exception split selector remains to be refined.
+The accepted host-shaped retry yields a successful dividing leaf with
+every guard passed and the unique match equal to the returned scalar.
+The literal controller
+must still refine its split decisions to certified constructors and
+produce finite arithmetic, comparison, and return receipts. The eta target remains
+independent and open.
+The checked integer-array factor reconstruction now proves each child
+divides its parent, while sign splits preserve the modulus; this divisor
+relation is transitive. Its certificates are carried by `RuntimeSplit`
+and automatically compose along the modeled retry path.
+`SEAElkiesCheckedAdvance` and the checked signed-comparison callback now
+give normalized, preserved children for the first failed source operand.
+The original cubic Bézout certificate supplies each recursive child's
+certificate and canonical arrays. Preparation, kernel equality, and the
+removed redundant order test have no split path; the accepted retry model
+therefore has no callback split-preservation hypotheses. The existing
+division-root theorem proves exact prime order if the final manual factor
+check succeeds. This is a verified mathematical callback composition, not
+yet a literal Python/C# mutable-cache or reducer refinement; the latter
+and the accepted source trace connection remain part of SEA coverage.
+
+The accepted leaf additionally reaches every homogenized monic-kernel
+guard, giving the kernel-zero half of its finite source transcript.
+Successful nonfinal point-advance calls are also located on that same leaf;
+their cache-machine success states still need visited addition traces.
+
+Current checkpoint: the checked adder now produces the visited addition
+traces for those calls, completing the finite source leaf transcript. Retry
+coverage across both children of every checked split, combined with a monic
+prime-order odd division factor, identifies the entire cyclic kernel of an
+accepted retry. The registered cyclic-kernel audit passed with standard
+foundational axioms. Every signed comparison on the accepted checked leaf
+has a source point-equality trace, and the leaf's one-match scan returns
+the accepted residue. The checked accepted-trace theorem now composes those
+receipts with the cyclic kernel and a compatible point to prove the actual
+Frobenius trace equation. A source-division corollary takes the manual
+low-first quotient/remainder receipt in place of an abstract factor
+assumption. Literal Python/C# acceptance refinement and the
+independent eta/isogeny target remain open;
+these are not claims supplied by the Schoof–Elkies–Atkin literature alone.
+
+The checked source model also proves that reusing a certified positive-unit
+cache across any finite ordered mixture of signed comparisons and point
+additions preserves the decision sequence and first failing split operand.
+This is an implementation refinement lemma, independent of the paper's
+eta/isogeny identification; it does not yet verify the literal Python/C#
+mutable containers or reducer arithmetic.
+
+The checked SEA source-context endpoint now derives squarefreeness and the
+cubic Bézout certificate from the formal source-gcd guards and derives the
+monic kernel shape from the source array. A successful formal checked retry
+with the manual odd-division zero remainder then gives the actual trace
+equation. Its 5,081-job axiom audit passes with standard foundational axioms
+only. This narrows the implementation boundary; it does not establish that
+the Python/C# gcd, cache, reducer, and retry operations implement those
+formal guards. Identifying the finite-field eta-selected target with the
+actual normalized Vélu quotient remains a separate research-paper
+formalization obligation.
+
+The host's final odd-division guard now also reconstructs the complete
+division polynomial with an independent manual schoolbook product. Lean
+proves that equality certifies divisibility and composes it with accepted
+retry to derive the actual trace equation without trusting the divider's
+remainder flag. The source-loop equivalence and eta-selected quotient
+identification are still separate obligations; this certificate is a
+soundness check on a returned kernel, not a proof that every Elkies kernel
+will be found.
+
+The formal schoolbook factor guard is now exact for monic factors: a true
+factor has a quotient from the source-shaped divider whose reconstructed
+product matches the complete odd division polynomial, and any such match
+proves divisibility. Lean also equates the Python-style zero-row-skip and
+C#-style full-row array loops. This resolves false rejection by that
+additional check in the formal model. It does not prove the literal host
+loops or retry behavior refine the model, nor does it establish that the
+eta-selected candidate includes the true Vélu quotient.
+
+The initial SEA derivative and cubic coprimality guards now have explicit
+schoolbook Bézout certificates in both hosts. Lean proves their finite
+array reconstructions force the required unit gcds, and that such receipts
+exist for every genuine unit on a canonical positive-degree kernel. These
+receipts compose with the full odd-factor certificate and accepted retry
+to prove the actual trace equation without free initial gcd premises.
+They strengthen the soundness and modeled completeness of kernel checks;
+literal host refinement and the eta-root-to-quotient identification remain
+open research and implementation obligations.
+
+**SEA controller completion, 2026-10-20.**
+The source-shaped combination-list proof now retains the true group
+residue through every nested CRT comprehension. Its signed index formulas
+yield a paired true-trace/full-point collision; a complete list-based
+bucket scan inserts that trace, and a singleton result is exact. The
+modeled budgeted scan returns `none` on an abort and cannot return an
+incomplete list. These are source-aligned mathematical/algorithmic
+theorems, not a proof of literal Python/C# hash-container behavior or
+all general-prime branch results.
+`SEAControllerTwoList` now proves the two signed CRT representatives cover
+the true bounded trace under the list-produced modular congruences, and
+the true order forces a full-point collision. Translating the host
+combination lists, dictionary buckets, and budget behavior into those
+premises remains an implementation proof obligation.
+[`SEAControllerFallback`](../lean/SEAControllerFallback.lean) formalizes
+the host rule that refines every multivalued Atkin observation with an
+exact Schoof residue. [`SEAControllerExactCompletion`](../lean/SEAControllerExactCompletion.lean)
+composes the refined observations, bounded auxiliary-prime search, and
+manual extended-Euclid CRT to recover the actual bounded trace. Its
+premises still require sound per-prime observations, correct exact Schoof
+residues, and agreement between the observation list and selected prefix.
+This proves the deterministic full-refinement endpoint. It does not yet
+verify literal Python/C# control flow or early two-list uniqueness, and
+does not fill general-prime Atkin/Elkies geometric gaps in the papers.
+
+The default certified route in Python (`verify_observations=True`) and C#
+(`verifyObservations: true`) computes an independent manual Schoof residue
+for each SEA candidate list. It canonicalizes retained candidates and
+replaces a disagreeing list with the exact residue, then uses the complete
+CRT fallback without point matching. In
+[`SEAControllerCertifiedObservations`](../lean/SEAControllerCertifiedObservations.lean),
+Lean proves the check retains the true residue under exact Schoof and
+composes it with the bounded selected-prime search and manual CRT. This
+gives a route around the unproved general-prime eta-fiber/Atkin/Elkies
+observation-soundness step; it does not prove those paper claims. Its
+remaining premises are exact Schoof output, observed-prefix identity, and
+the Hasse interval, plus literal source-code refinement to the model.
+
+Both hosts now reject composite field characteristics before counting. They
+use the manual-sampling, 80-round Miller–Rabin route above `2^64` and the
+deterministic seven-base route below it. Under independent uniform entropy
+and the standard strong-liar bound, [`Reliability`](../lean/Reliability.lean)
+checks that false acceptance plus bounded rejection-sampler exhaustion is
+below `2^-128` for one field validation. This arithmetic does not itself
+formalize Miller–Rabin or the OS entropy source.
+
+Those first three premises are discharged **within the mathematical
+source-shaped model** by
+[`SEACertifiedSchoofBridge`](../lean/SEACertifiedSchoofBridge.lean) and
+[`SEACertifiedSourceCandidates`](../lean/SEACertifiedSourceCandidates.lean).
+The former invokes the general Schoof residue theorem at every prime chosen
+by the verified selector and derives the Hasse bound for the actual curve;
+the latter constructs exactly one observation per selected prime and allows
+arbitrary candidate lists. The resulting theorem recovers the actual trace
+even if all SEA branch candidate lists are wrong or empty. It avoids assuming
+the disputed general-prime eta-fiber claims; it does not prove them. A
+literal Python/C# execution refinement to the modeled source algorithms
+remains necessary for an end-to-end software theorem.
+The model now matches the hosts' modular normalization and first-occurrence
+deduplication of accepted candidate lists. The direct `finish` check is
+proved in [`SEACertifiedHostFinish`](../lean/SEACertifiedHostFinish.lean):
+after selected-prime Schoof certification and all refinements, each final
+observation contains the actual canonical residue as a raw list element.
+This is stronger than modular-set retention. The certified Python/C# loops
+also refine in selected-prime order. These links still do not constitute a
+formal interpretation of the literal host language execution.
+If the Elkies or Atkin construction raises an arithmetic or argument error,
+the optional certified hosts record the exception in the observation and
+use the manual Schoof singleton for that prime. The default fast route
+continues to surface the exception. Such a diagnostic is evidence to audit
+the implementation or literature claim, not an automatic paper erratum.
+

@@ -1,0 +1,411 @@
+using System.Numerics;
+
+namespace Cryptopals.Set8;
+
+internal sealed record PolynomialFactor(UInt128[] Coefficients, int Multiplicity);
+internal sealed record PolynomialFactorization(UInt128 LeadingCoefficient, PolynomialFactor[] Factors)
+{
+    public UInt128[] Reconstruct()
+    {
+        UInt128[] result = [LeadingCoefficient];
+        foreach (PolynomialFactor factor in Factors)
+            for (int copy = 0; copy < factor.Multiplicity; copy++)
+                result = Gf128.MultiplyPoly(result, factor.Coefficients);
+        return result;
+    }
+}
+
+internal static class Gf128
+{
+    public const int FieldBits = 128;
+    private static readonly UInt128 Reduction = 0x87;
+    private static readonly byte[] Reverse = Enumerable.Range(0, 256)
+        .Select(value => ReverseByte((byte)value)).ToArray();
+
+    private static byte ReverseByte(byte value)
+    {
+        byte reversed = 0;
+        for (int bit = 0; bit < 8; bit++)
+        {
+            reversed = (byte)((reversed << 1) | (value & 1));
+            value >>= 1;
+        }
+        return reversed;
+    }
+
+    public static UInt128 Multiply(UInt128 left, UInt128 right)
+    {
+        UInt128 result = 0;
+        while (right != 0)
+        {
+            if ((right & 1) != 0) result ^= left;
+            right >>= 1;
+            bool carry = (left >> (FieldBits - 1)) != 0;
+            left <<= 1;
+            if (carry) left ^= Reduction;
+        }
+        return result;
+    }
+
+    public static UInt128 Power(UInt128 value, BigInteger exponent)
+    {
+        if (exponent.Sign < 0)
+            return Power(Inverse(value), BigInteger.Negate(exponent));
+        UInt128 result = 1;
+        while (exponent > 0)
+        {
+            if (!exponent.IsEven) result = Multiply(result, value);
+            value = Multiply(value, value);
+            exponent >>= 1;
+        }
+        return result;
+    }
+    public static UInt128 Inverse(UInt128 value) => value == 0
+        ? throw new ArgumentException("Zero has no field inverse.")
+        : Power(value, (BigInteger.One << FieldBits) - 2);
+    public static UInt128 SquareRoot(UInt128 value)
+    {
+        for (int index = 0; index < FieldBits - 1; index++) value = Multiply(value, value);
+        return value;
+    }
+
+    public static UInt128 FromBlock(ReadOnlySpan<byte> block)
+    {
+        if (block.Length != 16) throw new ArgumentException("Field block must be 16 bytes.");
+        UInt128 result = 0;
+        for (int index = 15; index >= 0; index--) result = (result << 8) | Reverse[block[index]];
+        return result;
+    }
+    public static byte[] ToBlock(UInt128 value)
+    {
+        byte[] encoded = new byte[16];
+        for (int index = 0; index < 16; index++) { encoded[index] = Reverse[(byte)value]; value >>= 8; }
+        return encoded;
+    }
+    public static string Hex(UInt128 value) => Convert.ToHexStringLower(ToBlock(value));
+    public static string CanonicalHex(UInt128 value) => value.ToString("x32");
+
+    private static UInt128[] Trim(IEnumerable<UInt128> values)
+    {
+        UInt128[] result = values.ToArray();
+        int length = result.Length;
+        while (length > 0 && result[length - 1] == 0) length--;
+        return result[..length];
+    }
+    internal static UInt128[] Add(UInt128[] left, UInt128[] right) => Trim(
+        Enumerable.Range(0, Math.Max(left.Length, right.Length)).Select(index =>
+            (index < left.Length ? left[index] : 0) ^ (index < right.Length ? right[index] : 0)));
+    public static UInt128[] MultiplyPoly(UInt128[] left, UInt128[] right)
+    {
+        if (left.Length == 0 || right.Length == 0) return [];
+        UInt128[] result = new UInt128[left.Length + right.Length - 1];
+        for (int i = 0; i < left.Length; i++)
+            for (int j = 0; j < right.Length; j++) result[i + j] ^= Multiply(left[i], right[j]);
+        return Trim(result);
+    }
+    internal static (UInt128[] Quotient, UInt128[] Remainder) DivRem(UInt128[] dividend, UInt128[] divisor)
+    {
+        dividend = Trim(dividend);
+        divisor = Trim(divisor);
+        if (divisor.Length == 0) throw new DivideByZeroException();
+        List<UInt128> remainder = [.. dividend];
+        UInt128[] quotient = new UInt128[Math.Max(0, dividend.Length - divisor.Length + 1)];
+        UInt128 leadingInverse = Inverse(divisor[^1]);
+        while (remainder.Count >= divisor.Length)
+        {
+            UInt128 coefficient = Multiply(remainder[^1], leadingInverse);
+            int offset = remainder.Count - divisor.Length;
+            quotient[offset] ^= coefficient;
+            for (int index = 0; index < divisor.Length; index++)
+                remainder[offset + index] ^= Multiply(coefficient, divisor[index]);
+            while (remainder.Count > 0 && remainder[^1] == 0)
+                remainder.RemoveAt(remainder.Count - 1);
+        }
+        return (Trim(quotient), [.. remainder]);
+    }
+    private static UInt128[] Mod(UInt128[] value, UInt128[] modulus) => DivRem(value, modulus).Remainder;
+    private static UInt128[] Monic(UInt128[] value)
+    {
+        if (value.Length == 0) return [];
+        UInt128 factor = Inverse(value[^1]);
+        return Trim(value.Select(coefficient => Multiply(coefficient, factor)));
+    }
+    internal static UInt128[] Gcd(UInt128[] left, UInt128[] right)
+    {
+        left = Trim(left);
+        right = Trim(right);
+        while (right.Length > 0) (left, right) = (right, Mod(left, right));
+        return Monic(left);
+    }
+    private static UInt128[] Derivative(UInt128[] value) => Trim(
+        Enumerable.Range(1, Math.Max(0, value.Length - 1)).Select(index => (index & 1) != 0 ? value[index] : 0));
+
+    private static bool IsOne(UInt128[] value) => value.Length == 1 && value[0] == 1;
+
+    private static UInt128[] ExactQuotient(UInt128[] dividend, UInt128[] divisor)
+    {
+        var (quotient, remainder) = DivRem(dividend, divisor);
+        if (remainder.Length != 0)
+            throw new ArithmeticException("Polynomial division was not exact.");
+        return quotient;
+    }
+
+    public static PolynomialFactor[] SquareFreeDecomposition(UInt128[] value)
+    {
+        value = Monic(Trim(value));
+        if (value.Length == 0)
+            throw new ArgumentException("Zero polynomial has no finite factorization.");
+        if (value.Length == 1)
+            return [];
+        UInt128[] repeated = Gcd(value, Derivative(value));
+        UInt128[] remaining = ExactQuotient(value, repeated);
+        List<PolynomialFactor> factors = [];
+        int multiplicity = 1;
+        while (!IsOne(remaining))
+        {
+            UInt128[] shared = Gcd(remaining, repeated);
+            UInt128[] layer = ExactQuotient(remaining, shared);
+            if (!IsOne(layer))
+                factors.Add(new(layer, multiplicity));
+            remaining = shared;
+            repeated = ExactQuotient(repeated, shared);
+            multiplicity++;
+        }
+        if (!IsOne(repeated))
+        {
+            if (Enumerable.Range(0, repeated.Length / 2).Any(index => repeated[index * 2 + 1] != 0))
+                throw new ArithmeticException("Inseparable remainder is not a square.");
+            UInt128[] root = Trim(Enumerable.Range(0, (repeated.Length + 1) / 2)
+                .Select(index => SquareRoot(repeated[index * 2])));
+            factors.AddRange(SquareFreeDecomposition(root)
+                .Select(factor => new PolynomialFactor(factor.Coefficients, 2 * factor.Multiplicity)));
+        }
+        return factors.OrderBy(factor => factor.Multiplicity).ToArray();
+    }
+
+    public static UInt128[] SquareFreePart(UInt128[] value)
+    {
+        UInt128[] result = [1];
+        foreach (PolynomialFactor layer in SquareFreeDecomposition(value))
+            result = MultiplyPoly(result, layer.Coefficients);
+        return result;
+    }
+
+    private static UInt128[] Frobenius(UInt128[] value, UInt128[] modulus, int steps = FieldBits)
+    {
+        for (int step = 0; step < steps; step++)
+            value = Mod(MultiplyPoly(value, value), modulus);
+        return value;
+    }
+
+    public static (UInt128[] Polynomial, int Degree)[] DistinctDegreeFactorization(UInt128[] value)
+    {
+        value = Monic(Trim(value));
+        if (value.Length == 0)
+            throw new ArgumentException("Zero polynomial has no finite factorization.");
+        if (!IsOne(Gcd(value, Derivative(value))))
+            throw new ArgumentException("Distinct-degree input must be square-free.");
+        UInt128[] x = [0, 1];
+        UInt128[] frobenius = Mod(x, value);
+        int degree = 1;
+        List<(UInt128[] Polynomial, int Degree)> factors = [];
+        while (2 * degree <= value.Length - 1)
+        {
+            frobenius = Frobenius(frobenius, value);
+            UInt128[] layer = Gcd(value, Add(frobenius, x));
+            if (!IsOne(layer))
+            {
+                factors.Add((layer, degree));
+                value = ExactQuotient(value, layer);
+                frobenius = Mod(frobenius, value);
+            }
+            degree++;
+        }
+        if (!IsOne(value))
+            factors.Add((value, value.Length - 1));
+        return factors.ToArray();
+    }
+
+    public static UInt128[] PowMod(UInt128[] value, BigInteger exponent, UInt128[] modulus)
+    {
+        if (exponent.Sign < 0)
+            throw new ArgumentOutOfRangeException(nameof(exponent), "Polynomial exponent must be nonnegative.");
+        UInt128[] result = Mod([1], modulus);
+        value = Mod(value, modulus);
+        while (exponent > 0)
+        {
+            if (!exponent.IsEven)
+                result = Mod(MultiplyPoly(result, value), modulus);
+            value = Mod(MultiplyPoly(value, value), modulus);
+            exponent >>= 1;
+        }
+        return result;
+    }
+
+    private static UInt128[] Trace(UInt128[] seed, UInt128[] modulus, int steps = FieldBits)
+    {
+        UInt128[] trace = [], term = Mod(seed, modulus);
+        for (int index = 0; index < steps; index++)
+        {
+            trace = Add(trace, term); term = Mod(MultiplyPoly(term, term), modulus);
+        }
+        return trace;
+    }
+    private static IEnumerable<UInt128[]> TraceSeeds()
+    {
+        for (UInt128 counter = 1; counter <= 8; counter++)
+            yield return [counter, 1, Multiply(counter, counter) ^ 1];
+        for (int bit = FieldBits - 1; bit >= 0; bit--)
+            yield return [0, (UInt128)1 << bit];
+    }
+    private static void SplitLinear(UInt128[] value, List<UInt128[]> output)
+    {
+        if (value.Length == 2) { output.Add(Monic(value)); return; }
+        // The final 128 seeds span the field; the prelude usually splits first.
+        foreach (UInt128[] seed in TraceSeeds())
+        {
+            UInt128[] divisor = Gcd(Trace(seed, value), value);
+            if (divisor.Length is <= 1 || divisor.Length >= value.Length) continue;
+            SplitLinear(divisor, output);
+            SplitLinear(ExactQuotient(value, divisor), output);
+            return;
+        }
+        throw new ArithmeticException("Field trace basis failed to separate distinct roots.");
+    }
+
+    private static UInt128[][]? TryFactorSplit(UInt128[] value, UInt128[] divisor, int degree)
+    {
+        if (divisor.Length <= 1 || divisor.Length >= value.Length)
+            return null;
+        return [.. EqualDegreeFactorization(divisor, degree),
+            .. EqualDegreeFactorization(ExactQuotient(value, divisor), degree)];
+    }
+
+    public static UInt128[][] EqualDegreeFactorization(UInt128[] value, int degree)
+    {
+        value = Monic(Trim(value));
+        int size = value.Length - 1;
+        if (degree < 1 || size < degree || size % degree != 0)
+            throw new ArgumentException("Invalid equal-degree factorization dimensions.");
+        if (size == degree)
+            return [value];
+        if (degree == 1)
+        {
+            List<UInt128[]> factors = [];
+            SplitLinear(value, factors);
+            return factors.ToArray();
+        }
+        BigInteger exponent = ((BigInteger.One << checked(FieldBits * degree)) - 1) / 3;
+        for (UInt128 counter = 1; counter <= 8; counter++)
+        {
+            UInt128[] seed = [counter, 1, Multiply(counter, counter) ^ 1];
+            UInt128[] divisor = Gcd(seed, value);
+            UInt128[][]? split = TryFactorSplit(value, divisor, degree);
+            if (split is not null)
+                return split;
+            if (IsOne(divisor))
+            {
+                divisor = Gcd(Add(PowMod(seed, exponent, value), [1]), value);
+                split = TryFactorSplit(value, divisor, degree);
+                if (split is not null)
+                    return split;
+            }
+        }
+        // Absolute traces lie in F₂ in every degree-d CRT component. All
+        // coefficient monomials span the residue algebra; constants cannot
+        // distinguish equal-degree components, so only positive powers matter.
+        for (int powerIndex = 1; powerIndex < size; powerIndex++)
+            for (int bit = FieldBits - 1; bit >= 0; bit--)
+            {
+                UInt128[] seed = new UInt128[powerIndex + 1];
+                seed[powerIndex] = (UInt128)1 << bit;
+                UInt128[] divisor = Gcd(Trace(seed, value, checked(FieldBits * degree)), value);
+                UInt128[][]? split = TryFactorSplit(value, divisor, degree);
+                if (split is not null)
+                    return split;
+            }
+        throw new ArithmeticException("Complete trace basis failed to split equal-degree factors.");
+    }
+
+    public static bool IsIrreducible(UInt128[] value)
+    {
+        value = Monic(Trim(value));
+        int degree = value.Length - 1;
+        if (degree < 1)
+            return false;
+        HashSet<int> primes = [];
+        int remaining = degree;
+        for (int divisor = 2; divisor <= remaining / divisor; divisor++)
+            if (remaining % divisor == 0)
+            {
+                primes.Add(divisor);
+                while (remaining % divisor == 0)
+                    remaining /= divisor;
+            }
+        if (remaining > 1)
+            primes.Add(remaining);
+        HashSet<int> checkSteps = primes.Select(prime => degree / prime).ToHashSet();
+        UInt128[] x = Mod([0, 1], value);
+        UInt128[] frobenius = x;
+        for (int step = 1; step <= degree; step++)
+        {
+            frobenius = Frobenius(frobenius, value);
+            if (checkSteps.Contains(step) && !IsOne(Gcd(value, Add(frobenius, x))))
+                return false;
+        }
+        return frobenius.SequenceEqual(x);
+    }
+
+    internal static bool CertifiesFactorization(UInt128[] value,
+        PolynomialFactorization result)
+    {
+        if (value.Length == 0 || !Trim(value).SequenceEqual(value) ||
+            result.LeadingCoefficient != value[^1])
+            return false;
+        int remainingDegree = value.Length - 1;
+        foreach (PolynomialFactor factor in result.Factors)
+        {
+            int degree = factor.Coefficients.Length - 1;
+            if (factor.Multiplicity <= 0 || degree <= 0 ||
+                factor.Multiplicity > remainingDegree / degree ||
+                !Trim(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
+                !Monic(factor.Coefficients).SequenceEqual(factor.Coefficients) ||
+                !IsIrreducible(factor.Coefficients))
+                return false;
+            remainingDegree -= factor.Multiplicity * degree;
+        }
+        return remainingDegree == 0 && result.Reconstruct().SequenceEqual(value);
+    }
+
+    public static PolynomialFactorization FactorPolynomial(UInt128[] value)
+    {
+        value = Trim(value);
+        if (value.Length == 0)
+            throw new ArgumentException("Zero polynomial has every field element as a root.");
+        List<PolynomialFactor> factors = [];
+        foreach (PolynomialFactor layer in SquareFreeDecomposition(value))
+            foreach (var (group, degree) in DistinctDegreeFactorization(layer.Coefficients))
+                factors.AddRange(EqualDegreeFactorization(group, degree)
+                    .Select(factor => new PolynomialFactor(factor, layer.Multiplicity)));
+        PolynomialFactorization result = new(value[^1], factors
+            .OrderBy(factor => factor.Coefficients.Length)
+            .ThenBy(factor => string.Concat(factor.Coefficients.Select(CanonicalHex)), StringComparer.Ordinal)
+            .ToArray());
+        if (!CertifiesFactorization(value, result))
+            throw new ArithmeticException("Factorization postcondition failed.");
+        return result;
+    }
+
+    public static UInt128[] LinearRoots(UInt128[] polynomial)
+    {
+        PolynomialFactorization factorization = FactorPolynomial(polynomial);
+        UInt128[] roots = factorization.Factors
+            .Where(factor => factor.Coefficients.Length == 2)
+            .Select(factor => factor.Coefficients[0]).Order().ToArray();
+        if (!roots.All(root => Mod(polynomial, [root, 1]).Length == 0))
+            throw new ArithmeticException("Factorization returned a non-root.");
+        return roots;
+    }
+
+    public static UInt128[] Polynomial(params UInt128[] values) => Trim(values);
+}

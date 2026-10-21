@@ -1,0 +1,18 @@
+import RC4ScoreMoment
+
+#print axioms Cryptopals.RC4ScoreMoment.root_upper_positive
+#print axioms Cryptopals.RC4ScoreMoment.root_upper_square_error
+#print axioms Cryptopals.RC4ScoreMoment.sqrt_le_root_upper
+#print axioms Cryptopals.RC4ScoreMoment.signed_ceiling_division_dominates
+#print axioms Cryptopals.RC4ScoreMoment.rounded_weight_dominates
+#print axioms Cryptopals.RC4ScoreMoment.mean_bounds
+#print axioms Cryptopals.RC4ScoreMoment.centered_second_moment
+#print axioms Cryptopals.RC4ScoreMoment.centered_exponential_moment
+#print axioms Cryptopals.RC4ScoreMoment.finite_exponential_markov
+#print axioms Cryptopals.RC4ScoreMoment.lower_mean_tail
+#print axioms Cryptopals.RC4ScoreMoment.second_moment_exponential
+#print axioms Cryptopals.RC4ScoreMoment.lower_second_moment_tail
+#print axioms Cryptopals.RC4ScoreMoment.false_guard_bound
+#print axioms Cryptopals.RC4ScoreMoment.upper_weights_bound_score_moment
+#print axioms Cryptopals.RC4ScoreMoment.row_false_guard_100
+#print axioms Cryptopals.RC4ScoreMoment.calibration_union_budget_130

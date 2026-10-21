@@ -1,0 +1,4 @@
+import SEAAtkinSourceGcdTrace
+
+#print axioms Cryptopals.SEAAtkinSourceGcdTrace.checked_source_gcd_eta_retains_actual_trace
+#print axioms Cryptopals.SEAAtkinSourceGcdTrace.checked_source_cache_gcd_eta_retains_actual_trace

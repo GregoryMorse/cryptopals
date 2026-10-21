@@ -1,0 +1,4 @@
+import SchoofPublishedPrefix
+
+#print axioms Cryptopals.SchoofPublishedPrefix.computed_prefix
+#print axioms Cryptopals.SchoofPublishedPrefix.computed_prefix_bounds

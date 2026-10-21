@@ -1,0 +1,228 @@
+import Reliability
+import Solution7_49
+import Solution7_50
+import Solution7_51
+import Solution7_52
+import Solution7_53
+import Solution7_54
+import Solution7_55
+import MD4ModificationCore
+import Solution7_56
+import RC4Core
+import RC4Concentration
+import RC4Budget
+import RC4Total
+import RC4Estimator
+import RC4Alignment
+
+-- Reliability
+#print axioms Cryptopals.Reliability.verified_result_cannot_be_wrong
+#print axioms Cryptopals.Reliability.independent_failures_count
+#print axioms Cryptopals.Reliability.failure_bound_monotone
+#print axioms Cryptopals.Reliability.wang_4282_meets
+#print axioms Cryptopals.Reliability.wang_4281_misses
+#print axioms Cryptopals.Reliability.corrected_309_meets
+#print axioms Cryptopals.Reliability.corrected_308_misses
+#print axioms Cryptopals.Reliability.miller_rabin_80_rsa_generation_union
+#print axioms Cryptopals.Reliability.nonzero_bytes_17_union
+#print axioms Cryptopals.Reliability.two_half_allocations_meet_128
+#print axioms Cryptopals.Reliability.sixty_six_challenge_allocation
+#print axioms Cryptopals.Reliability.sixty_six_challenges_two_modes
+#print axioms Cryptopals.Reliability.twelve_miller_rabin_batches_meet_128
+
+-- Solution7_49
+#print axioms Cryptopals.CBCMACForgery.variable_iv_preserves_first_input
+#print axioms Cryptopals.CBCMACForgery.foldMac_append
+#print axioms Cryptopals.CBCMACForgery.bridge_recreates_controlled_state
+#print axioms Cryptopals.CBCMACForgery.length_extension_reuses_tag
+
+-- Solution7_50
+#print axioms Cryptopals.CBCMACJavaScript.bridge_input_equals_original
+#print axioms Cryptopals.CBCMACJavaScript.equal_state_equal_suffix_tag
+#print axioms Cryptopals.CBCMACJavaScript.collision_after_bridge
+
+-- Solution7_51
+#print axioms Cryptopals.CompressionOracle.stream_oracle_preserves_length_difference
+#print axioms Cryptopals.CompressionOracle.cbc_boundary_exposes_one_byte
+#print axioms Cryptopals.CompressionOracle.every_residue_has_boundary_alignment
+#print axioms Cryptopals.CompressionOracle.one_byte_gain_visible_at_boundary
+
+-- Solution7_52
+#print axioms Cryptopals.Joux.iterate_append
+#print axioms Cryptopals.Joux.append_equal_state_pair
+#print axioms Cryptopals.Joux.nine_levels_count
+#print axioms Cryptopals.Joux.cascade_pigeonhole_threshold
+
+-- Solution7_53
+#print axioms Cryptopals.ExpandableMessage.choose_short_or_long
+#print axioms Cryptopals.ExpandableMessage.bridge_then_shared_suffix
+#print axioms Cryptopals.ExpandableMessage.eight_level_length_range
+#print axioms Cryptopals.ExpandableMessage.selected_prefix_accounting
+
+-- Solution7_54
+#print axioms Cryptopals.Herding.edge_preserves_parent
+#print axioms Cryptopals.Herding.bridge_and_path_reach_commitment
+#print axioms Cryptopals.Herding.depth_eight_leaf_count
+#print axioms Cryptopals.Herding.published_total_length
+
+-- Solution7_55
+#print axioms Cryptopals.MD4Collision.f_independent_of_third_iff
+#print axioms Cryptopals.MD4Collision.naito_table7_corrected_bit
+#print axioms Cryptopals.MD4Collision.naito_table7_printed_zero_fails
+#print axioms Cryptopals.MD4Collision.wang_table2_step10_shift
+#print axioms Cryptopals.MD4Collision.wang_probability_numerator
+#print axioms Cryptopals.MD4Collision.wang_probability_denominator
+#print axioms Cryptopals.MD4Collision.wang_probability_cross_product
+#print axioms Cryptopals.MD4Collision.corrected_conditions_probability_denominator
+#print axioms Cryptopals.MD4Collision.wang_retry_budget_128
+#print axioms Cryptopals.MD4Collision.corrected_retry_budget_128
+#print axioms Cryptopals.MD4Collision.naito_inner_search_bound
+#print axioms Cryptopals.MD4Collision.wang_right_is_challenge_differential
+#print axioms Cryptopals.MD4Collision.naito_right_is_challenge_differential
+#print axioms Cryptopals.MD4Collision.wang_messages_are_distinct
+#print axioms Cryptopals.MD4Collision.naito_messages_are_distinct
+#print axioms Cryptopals.MD4Collision.wang_paper_compression_state
+#print axioms Cryptopals.MD4Collision.naito_paper_compression_state
+#print axioms Cryptopals.MD4Collision.wang_paper_collision
+#print axioms Cryptopals.MD4Collision.naito_paper_collision
+
+-- Solution7_56
+#print axioms Cryptopals.RC4Bias.recover_plaintext_from_mode
+#print axioms Cryptopals.RC4Bias.z16_bias_constant
+#print axioms Cryptopals.RC4Bias.z32_bias_constant
+#print axioms Cryptopals.RC4Bias.cookie_alignment_coverage
+#print axioms Cryptopals.RC4Bias.comparison_count_30_bytes
+#print axioms Cryptopals.RC4Bias.ordered_comparisons_fit_21_bits
+#print axioms Cryptopals.RC4Bias.known_mode_comparisons_30_bytes
+#print axioms Cryptopals.RC4Bias.known_mode_comparison_exponent
+#print axioms Cryptopals.RC4Bias.union_bound_from_pairwise
+#print axioms Cryptopals.RC4Bias.thirty_byte_union_contract
+#print axioms Cryptopals.RC4Bias.calibrated_known_mode_union_contract
+#print axioms Cryptopals.RC4Bias.empirical_failure_union
+#print axioms Cryptopals.RC4Bias.empirical_comparison_card_30_bytes
+#print axioms Cryptopals.RC4Bias.certified_wrong_mode_covered
+#print axioms Cryptopals.RC4Bias.thirty_byte_empirical_failure_union
+#print axioms Cryptopals.RC4Bias.certified_wrong_mode_probability
+#print axioms Cryptopals.RC4Bias.illustrative_sample_budget_is_minimal
+#print axioms Cryptopals.RC4Bias.illustrative_sample_budget_is_large
+#print axioms Cryptopals.RC4Core.swapEntries_apply_left
+#print axioms Cryptopals.RC4Core.swapEntries_apply_right
+#print axioms Cryptopals.RC4Core.stream_length
+#print axioms Cryptopals.RC4Core.stream_succ
+#print axioms Cryptopals.RC4Core.stream_position
+#print axioms Cryptopals.RC4Core.xor_left_twice
+#print axioms Cryptopals.RC4Core.decryptByte_encryptByte
+#print axioms Cryptopals.RC4Core.encryptByte_eq_iff_keyByte_eq
+#print axioms Cryptopals.RC4Core.keySchedule_starts_canonical
+#print axioms Cryptopals.RC4Core.initialState_indices_zero
+#print axioms Cryptopals.RC4Concentration.bounded_mode_comparison
+#print axioms Cryptopals.RC4Concentration.bounded_gap_comparison
+#print axioms Cryptopals.RC4Concentration.keystream_samples_independent
+#print axioms Cryptopals.RC4Concentration.ciphertext_samples_independent
+#print axioms Cryptopals.RC4Concentration.ciphertext_probability_shift
+#print axioms Cryptopals.RC4Concentration.ciphertext_mode_of_keystream_mode
+#print axioms Cryptopals.RC4Concentration.byteComparison_bounded
+#print axioms Cryptopals.RC4Concentration.byteComparison_sum_eq_count_difference
+#print axioms Cryptopals.RC4Concentration.byteComparison_sum_range_eq_count_difference
+#print axioms Cryptopals.RC4Concentration.byteComparison_mean
+#print axioms Cryptopals.RC4Concentration.byteComparison_mean_nonpositive_of_mode
+#print axioms Cryptopals.RC4Concentration.fresh_byte_mode_comparison
+#print axioms Cryptopals.RC4Concentration.fresh_byte_count_comparison
+#print axioms Cryptopals.RC4Concentration.fresh_byte_margin_shortfall
+#print axioms Cryptopals.RC4Concentration.whole_cookie_margin_shortfall
+#print axioms Cryptopals.RC4Concentration.exponential_149_budget
+#print axioms Cryptopals.RC4Concentration.exponential_dyadic_budget
+#print axioms Cryptopals.RC4Concentration.exponential_budget_of_integer_margin
+#print axioms Cryptopals.RC4Concentration.exponential_budget_of_integer_margin_bits
+#print axioms Cryptopals.RC4Concentration.whole_cookie_shortfall_probability_bits
+#print axioms Cryptopals.RC4Concentration.certified_wrong_cookie_probability
+#print axioms Cryptopals.RC4Concentration.certified_wrong_cookie_probability_bits
+#print axioms Cryptopals.RC4Concentration.no_certificate_shortfall_of_maximal_winner
+#print axioms Cryptopals.RC4Concentration.conditional_total_failure_probability
+#print axioms Cryptopals.RC4Budget.comparison_budget
+#print axioms Cryptopals.RC4Budget.illustrative_two_tail_margins
+#print axioms Cryptopals.RC4Budget.half_gap_margin_real
+#print axioms Cryptopals.RC4Budget.exact_total_budget
+#print axioms Cryptopals.RC4Budget.ceiling_quotient_sufficient
+#print axioms Cryptopals.RC4Budget.sampleBudget_margins
+#print axioms Cryptopals.RC4Budget.sampleBudget_two_tails
+#print axioms Cryptopals.RC4Budget.sampleBudget_real_tails
+#print axioms Cryptopals.RC4Budget.illustrative_samples_match_formula
+#print axioms Cryptopals.RC4Total.budgeted_conditional_total_failure
+#print axioms Cryptopals.RC4Estimator.choose_current_le
+#print axioms Cryptopals.RC4Estimator.choose_next_le
+#print axioms Cryptopals.RC4Estimator.choose_tie_keeps_first
+#print axioms Cryptopals.RC4Estimator.fold_current_le
+#print axioms Cryptopals.RC4Estimator.fold_member_le
+#print axioms Cryptopals.RC4Estimator.winner_max
+#print axioms Cryptopals.RC4Estimator.certificateBool_eq_true_iff
+#print axioms Cryptopals.RC4Estimator.boolean_failure_eq_propositional_failure
+#print axioms Cryptopals.RC4Estimator.budgeted_estimator_total_failure
+#print axioms Cryptopals.RC4Estimator.budgeted_boolean_estimator_total_failure
+
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation3
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation5
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation7
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation9
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation11
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation13
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation15
+#print axioms Cryptopals.MD4ModificationCore.recover_word_rotation19
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation3
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation5
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation7
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation9
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation11
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation13
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation15
+#print axioms Cryptopals.MD4ModificationCore.force_word_rotation19
+#print axioms Cryptopals.MD4ModificationCore.md4_step_rotation_valid
+#print axioms Cryptopals.MD4ModificationCore.recover_word_of_valid_rotation
+#print axioms Cryptopals.MD4ModificationCore.force_word_of_valid_rotation
+#print axioms Cryptopals.MD4ModificationCore.recover_first_word_rotation3
+#print axioms Cryptopals.MD4ModificationCore.force_first_word
+#print axioms Cryptopals.MD4ModificationCore.recover_second_word
+#print axioms Cryptopals.MD4ModificationCore.force_second_word
+#print axioms Cryptopals.MD4ModificationCore.recover_third_word
+#print axioms Cryptopals.MD4ModificationCore.force_third_word
+#print axioms Cryptopals.MD4ModificationCore.md4_word_index_within
+#print axioms Cryptopals.MD4ModificationCore.input_word_after_rewrite
+#print axioms Cryptopals.MD4ModificationCore.first_round_step_output
+#print axioms Cryptopals.MD4ModificationCore.second_round_step_output
+#print axioms Cryptopals.MD4ModificationCore.third_round_step_output
+#print axioms Cryptopals.MD4ModificationCore.first_round_rewrite_forces_output
+#print axioms Cryptopals.MD4ModificationCore.second_round_rewrite_forces_output
+#print axioms Cryptopals.MD4ModificationCore.third_round_rewrite_forces_output
+
+#print axioms Cryptopals.MD4ModificationCore.recover_first_word
+
+#print axioms Cryptopals.MD4ModificationCore.rotate_left_right_cancel
+#print axioms Cryptopals.MD4ModificationCore.rotate_right_left_cancel
+#print axioms Cryptopals.MD4ModificationCore.modular_word_recovery
+#print axioms Cryptopals.MD4ModificationCore.modular_word_forcing
+#print axioms Cryptopals.MD4ModificationCore.recover_word_any_rotation
+#print axioms Cryptopals.MD4ModificationCore.force_word_any_rotation
+
+#print axioms Cryptopals.MD4ModificationCore.rewrite_preserves_other_word
+
+#print axioms Cryptopals.RC4Alignment.xor_cancel_right
+#print axioms Cryptopals.RC4Alignment.recover_target
+#print axioms Cryptopals.RC4Alignment.calibration_z16
+#print axioms Cryptopals.RC4Alignment.calibration_z32
+#print axioms Cryptopals.RC4Alignment.wrong_cookie_has_wrong_mode
+#print axioms Cryptopals.RC4Alignment.budgeted_cookie_total_failure
+
+#print axioms Cryptopals.RC4Alignment.countLoop_eq_countRange
+#print axioms Cryptopals.RC4Alignment.budgeted_count_loop_cookie_failure
+
+#print axioms Cryptopals.MD4ModificationCore.first_round_read
+#print axioms Cryptopals.MD4ModificationCore.preceding_first_round_step_unchanged
+#print axioms Cryptopals.MD4ModificationCore.prefix_rewrite_preserves_before
+#print axioms Cryptopals.MD4ModificationCore.prefix_rewrite_forces_next
+#print axioms Cryptopals.MD4ModificationCore.first_round_prefix_eq_foldl
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_step_preserves_prefix
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_step_forces_output
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_succ
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_preserves_all_targets
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_all_sixteen_targets
+#print axioms Cryptopals.MD4ModificationCore.force_first_round_actual_foldl_targets

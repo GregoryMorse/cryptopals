@@ -1,0 +1,20 @@
+import MD4B5FirstRoundBridge55
+
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.d3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.c3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.b3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.a4_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.d4_selector_bit16
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_c3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_b3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_a4_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_d3_selector_bits
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_d4_selector_bit16
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.local_c3_trace
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.local_b3_trace
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.local_a4_trace
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.local_d4_trace
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_m10_guards28
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_m11_guards
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_m10_guards
+#print axioms Cryptopals.MD4B5FirstRoundBridge55.source_b5_correction_branches

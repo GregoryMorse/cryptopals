@@ -1,0 +1,7 @@
+import SEAElkiesReachedZeroOperands
+
+#print axioms Cryptopals.SEAElkiesReachedZeroOperands.reducedPair_qsameCrossX
+#print axioms Cryptopals.SEAElkiesReachedZeroOperands.reducedPair_qsameCrossY
+#print axioms Cryptopals.SEAElkiesReachedZeroOperands.reducedZ_qaddHost
+#print axioms Cryptopals.SEAElkiesReachedZeroOperands.reducedY_qdoubleHost
+#print axioms Cryptopals.SEAElkiesReachedZeroOperands.reducedY_qaddHost

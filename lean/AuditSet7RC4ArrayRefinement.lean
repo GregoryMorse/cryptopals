@@ -1,0 +1,15 @@
+import RC4ArrayRefinement
+
+#print axioms Cryptopals.RC4ArrayRefinement.mask_byte
+#print axioms Cryptopals.RC4ArrayRefinement.masked_three_byte_sum
+#print axioms Cryptopals.RC4ArrayRefinement.masked_two_byte_sum
+#print axioms Cryptopals.RC4ArrayRefinement.masked_increment
+#print axioms Cryptopals.RC4ArrayRefinement.ksa_sum_fits_int32
+#print axioms Cryptopals.RC4ArrayRefinement.prga_sum_fits_int32
+#print axioms Cryptopals.RC4ArrayRefinement.swap_table_eq_core
+#print axioms Cryptopals.RC4ArrayRefinement.schedule_eq_core
+#print axioms Cryptopals.RC4ArrayRefinement.initial_represents
+#print axioms Cryptopals.RC4ArrayRefinement.step_refines
+#print axioms Cryptopals.RC4ArrayRefinement.advance_refines
+#print axioms Cryptopals.RC4ArrayRefinement.key_byte_eq_core
+#print axioms Cryptopals.RC4ArrayRefinement.encrypt_byte_eq_core

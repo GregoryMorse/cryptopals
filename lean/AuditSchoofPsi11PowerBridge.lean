@@ -1,0 +1,4 @@
+import SchoofPsi11PowerBridge
+
+#print axioms Cryptopals.SchoofPsi11PowerBridge.x_frobenius_at_classical_root
+#print axioms Cryptopals.SchoofPsi11PowerBridge.yratio_frobenius_at_classical_root

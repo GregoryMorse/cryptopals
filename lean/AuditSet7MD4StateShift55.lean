@@ -1,0 +1,13 @@
+import MD4StateShift55
+
+#print axioms Cryptopals.MD4StateShift55.round_step_is_shift
+#print axioms Cryptopals.MD4StateShift55.four_outputs_determine_state
+#print axioms Cryptopals.MD4StateShift55.first_prefix_succ_is_shift
+#print axioms Cryptopals.MD4StateShift55.first_five_expansion
+#print axioms Cryptopals.MD4StateShift55.first_five_rejoin
+#print axioms Cryptopals.MD4StateShift55.first_step_same_word
+#print axioms Cryptopals.MD4StateShift55.first_round_rejoin_continues
+#print axioms Cryptopals.MD4StateShift55.first_four_expansion
+#print axioms Cryptopals.MD4StateShift55.first_four_rejoin
+#print axioms Cryptopals.MD4StateShift55.first_round_rejoin_continues_from
+#print axioms Cryptopals.MD4StateShift55.shift_four_first

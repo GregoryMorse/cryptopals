@@ -1,0 +1,5 @@
+import MD4NaitoSourceFinalShield55
+
+#print axioms Cryptopals.MD4NaitoSourceShield55.source_through_complete_c6_has_free_shields
+#print axioms Cryptopals.MD4NaitoSourceShield55.source_prepared_has_path_and_free_shields
+#print axioms Cryptopals.MD4NaitoSourceShield55.source_trials_preserve_first_round_and_c6

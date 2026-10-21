@@ -1,0 +1,4 @@
+import SEAEtaHostSpecialize
+
+#print axioms Cryptopals.SEAEtaHostSpecialize.specialize_row_correct
+#print axioms Cryptopals.SEAEtaHostSpecialize.specialize_rows_correct

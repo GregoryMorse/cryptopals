@@ -1,0 +1,9 @@
+import RC4EmpiricalInterior
+
+#print axioms Cryptopals.RC4EmpiricalInterior.paper_table_has_margin
+#print axioms Cryptopals.RC4EmpiricalInterior.integer_histogram_guard_iff
+#print axioms Cryptopals.RC4EmpiricalInterior.all_integer_evidence_iff
+#print axioms Cryptopals.RC4EmpiricalInterior.row_false_interior_100
+#print axioms Cryptopals.RC4EmpiricalInterior.false_interior_130
+#print axioms Cryptopals.RC4EmpiricalInterior.uniform_key_false_interior_130
+#print axioms Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130

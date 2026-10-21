@@ -1,0 +1,4 @@
+import SEAThreeKernelTransport
+
+#print axioms Cryptopals.SEAThreeKernelTransport.order_three_zmultiples_members
+#print axioms Cryptopals.SEAThreeKernelTransport.eta_root_gives_source_three_torsion

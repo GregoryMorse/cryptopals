@@ -1,0 +1,192 @@
+import SchoofPsi19ClassicalStep1Chunk18
+
+namespace Cryptopals.SchoofPsi19ClassicalStep1
+
+open Cryptopals.SchoofPsi19ClassicalData
+open Cryptopals.SchoofPsi7PublishedBase (denote)
+open Cryptopals.SchoofTorsionRing
+open Cryptopals.SchoofIntBridge
+open Polynomial
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+theorem checked : denote tenCube =
+    denote tenSquare * denote psi10 := by
+  apply Polynomial.ext
+  intro n
+  by_cases within : n < 145
+  · interval_cases n
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_0
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_1
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_2
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_3
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_4
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_5
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_6
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk0.coeff_7
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_8
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_9
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_10
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_11
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_12
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_13
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_14
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk1.coeff_15
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_16
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_17
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_18
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_19
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_20
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_21
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_22
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk2.coeff_23
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_24
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_25
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_26
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_27
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_28
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_29
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_30
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk3.coeff_31
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_32
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_33
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_34
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_35
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_36
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_37
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_38
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk4.coeff_39
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_40
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_41
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_42
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_43
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_44
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_45
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_46
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk5.coeff_47
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_48
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_49
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_50
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_51
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_52
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_53
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_54
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk6.coeff_55
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_56
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_57
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_58
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_59
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_60
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_61
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_62
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk7.coeff_63
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_64
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_65
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_66
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_67
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_68
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_69
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_70
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk8.coeff_71
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_72
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_73
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_74
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_75
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_76
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_77
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_78
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk9.coeff_79
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_80
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_81
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_82
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_83
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_84
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_85
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_86
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk10.coeff_87
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_88
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_89
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_90
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_91
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_92
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_93
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_94
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk11.coeff_95
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_96
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_97
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_98
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_99
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_100
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_101
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_102
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk12.coeff_103
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_104
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_105
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_106
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_107
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_108
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_109
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_110
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk13.coeff_111
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_112
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_113
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_114
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_115
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_116
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_117
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_118
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk14.coeff_119
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_120
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_121
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_122
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_123
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_124
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_125
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_126
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk15.coeff_127
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_128
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_129
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_130
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_131
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_132
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_133
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_134
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk16.coeff_135
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_136
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_137
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_138
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_139
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_140
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_141
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_142
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk17.coeff_143
+    · exact Cryptopals.SchoofPsi19ClassicalStep1Chunk18.coeff_144
+  · have outBound := fromCoefficients_natDegree_lt_length
+      (castCoefficients field tenCube) (by decide)
+    have leftBound := fromCoefficients_natDegree_lt_length
+      (castCoefficients field tenSquare) (by decide)
+    have rightBound := fromCoefficients_natDegree_lt_length
+      (castCoefficients field psi10) (by decide)
+    simp only [castCoefficients_length] at outBound leftBound rightBound
+    have lengths : tenCube.length = 145 ∧
+        tenSquare.length = 97 ∧
+        psi10.length = 49 := by decide
+    rcases lengths with ⟨ho, hl, hr⟩
+    rw [ho] at outBound
+    rw [hl] at leftBound
+    rw [hr] at rightBound
+    change (denote tenCube).natDegree < 145 at outBound
+    change (denote tenSquare).natDegree < 97 at leftBound
+    change (denote psi10).natDegree < 49 at rightBound
+    have productBound := Polynomial.natDegree_mul_le
+      (p := denote tenSquare) (q := denote psi10)
+    have outZero : (denote tenCube).coeff n = 0 := by
+      apply Polynomial.coeff_eq_zero_of_natDegree_lt
+      omega
+    have productZero : (denote tenSquare * denote psi10).coeff n = 0 := by
+      apply Polynomial.coeff_eq_zero_of_natDegree_lt
+      omega
+    rw [outZero, productZero]
+
+end Cryptopals.SchoofPsi19ClassicalStep1

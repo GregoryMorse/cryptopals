@@ -1,0 +1,7 @@
+import MD4C6HighD655
+
+#print axioms Cryptopals.MD4C6HighA655.signed_a6_preserves_high_ready
+#print axioms Cryptopals.MD4C6HighA655.checked_a6_preserves_high_ready
+#print axioms Cryptopals.MD4C6HighA655.ready_a6_preserves_high_ready
+#print axioms Cryptopals.MD4C6HighD655.signed_d6_preserves_high_ready
+#print axioms Cryptopals.MD4C6HighD655.checked_d6_preserves_high_ready

@@ -1,0 +1,6 @@
+import SchoofPsi11ScanCrossFinal
+import SchoofPsi11ScanBaseCross
+
+#print axioms Cryptopals.SchoofPsi11FastPair.pairMul_at_root
+#print axioms Cryptopals.SchoofPsi11ScanBaseCross.second_y_matches_checked_ladders
+#print axioms Cryptopals.SchoofPsi11ScanCrossFinal.checked_projective_cross_products

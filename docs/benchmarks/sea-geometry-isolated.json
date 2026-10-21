@@ -1,0 +1,146 @@
+{
+  "recordedAtUtc": "2026-10-16T02:35:21.921254+00:00",
+  "passed": true,
+  "scope": "Isolated ordinary-reduction and cyclic quotient/descent bridges; global eta and source/refinement gates remain distinct",
+  "commit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "newFoundationalModules": 42,
+  "modules": [
+    "SEAOrdinaryGeometry",
+    "SEAElkiesQuotient"
+  ],
+  "memoryCapMiB": 2304,
+  "sourceSha256": {
+    "outputs/research/tauceti-sea/SEAOrdinaryGeometry.lean": "54fe1b185d9379b46bb3c120b960113db4b3e8efe4d2ef9b68075e950d3be3cd",
+    "outputs/research/tauceti-sea/SEAElkiesQuotient.lean": "70d0c11a07f9c44e5e59466a06b75afdfbae0fae74dffe2ed88f617c9ac9676e"
+  },
+  "compilerMeasurements": {
+    "SEAOrdinaryGeometry": {
+      "module": "SEAOrdinaryGeometry",
+      "sourceSha256": "54fe1b185d9379b46bb3c120b960113db4b3e8efe4d2ef9b68075e950d3be3cd",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.9,
+      "peakObservedWorkingSetMiB": 2036.35,
+      "peakObservedPrivateCommitMiB": 4851.54
+    },
+    "SEAElkiesQuotient": {
+      "module": "SEAElkiesQuotient",
+      "sourceSha256": "70d0c11a07f9c44e5e59466a06b75afdfbae0fae74dffe2ed88f617c9ac9676e",
+      "memoryCapMiB": 2304,
+      "returncode": 0,
+      "wallSeconds": 10.74,
+      "peakObservedWorkingSetMiB": 2084.62,
+      "peakObservedPrivateCommitMiB": 4921.62
+    }
+  },
+  "dependencies": {
+    "Cryptopals.SEAOrdinaryGeometry.actual_trace_eq_frobeniusTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryGeometry.ordinary_iff_trace_nonzero_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryGeometry.ordinary_from_nonzero_auxiliary_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryGeometry.supersingular_iff_zero_actual_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryGeometry.endomorphisms_commute_from_nonzero_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.eigenline_stable": [
+      "propext"
+    ],
+    "Cryptopals.SEAElkiesQuotient.cyclic_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.cyclic_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.factor_supplies_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.galois_stable_of_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.frobenius_stable_quotient_descends": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesQuotient.cyclic_eigenkernel_quotient_descends": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.isOrdinary_iff_not_dvd_frobeniusTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.isSupersingular_iff_frobeniusTrace_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.mul_comm_of_isOrdinary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.degree_veluIsogeny": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.ker_veluIsogeny": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.isSeparable_veluIsogeny": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.isElliptic_veluCurve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.existsUnique_comp_veluIsogeny_eq_iff_le_ker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.exists_baseChange_eq_veluCurve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeierstrassCurve.Affine.existsUnique_variableChangeIsogeny_comp_veluIsogeny_eq_of_isSeparable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

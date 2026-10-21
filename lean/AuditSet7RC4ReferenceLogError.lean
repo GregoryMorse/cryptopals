@@ -1,0 +1,5 @@
+import RC4ReferenceLogError
+
+#print axioms Cryptopals.RC4ReferenceLogError.bounded_eight_term_error
+#print axioms Cryptopals.RC4ReferenceLogError.z16_eight_term_error
+#print axioms Cryptopals.RC4ReferenceLogError.z32_eight_term_error

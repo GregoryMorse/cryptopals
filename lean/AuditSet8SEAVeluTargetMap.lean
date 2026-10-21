@@ -1,0 +1,6 @@
+import SEAVeluTargetMap
+
+#print axioms Cryptopals.SEAVeluTargetMap.target_from_head_map
+#print axioms Cryptopals.SEAVeluTargetMap.array_head_map
+#print axioms Cryptopals.SEAVeluTargetMap.source_array_target_map
+#print axioms Cryptopals.SEAVeluTargetMap.polynomial_head_map

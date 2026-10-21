@@ -1,0 +1,9 @@
+import MD4WangTotalSearch55
+
+#print axioms Cryptopals.MD4WangTotalSearch55.attempt_sound
+
+#print axioms Cryptopals.MD4WangTotalSearch55.zero_attempt_succeeds
+
+#print axioms Cryptopals.MD4WangTotalSearch55.random_search_sound
+
+#print axioms Cryptopals.MD4WangTotalSearch55.complete_always_returns_collision

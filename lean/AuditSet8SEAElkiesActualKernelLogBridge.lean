@@ -1,0 +1,4 @@
+import SEAElkiesActualKernelLogBridge
+
+#print axioms Cryptopals.SEAElkiesActualKernelLogBridge.actual_source_normalized_kernel_constant
+#print axioms Cryptopals.SEAElkiesActualKernelLogBridge.actual_source_kernel_host_log_derivative

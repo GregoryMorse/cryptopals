@@ -1,0 +1,10 @@
+import MD4B5Concrete55
+
+#print axioms Cryptopals.MD4B5Concrete55.bit29_changes_m11_as_requested
+#print axioms Cryptopals.MD4B5Concrete55.bit30_changes_m11_as_requested
+#print axioms Cryptopals.MD4B5Concrete55.bit29_keeps_last_four_first_round_outputs
+#print axioms Cryptopals.MD4B5Concrete55.bit30_keeps_last_four_first_round_outputs
+#print axioms Cryptopals.MD4B5Concrete55.bit29_keeps_earlier_second_round
+#print axioms Cryptopals.MD4B5Concrete55.bit30_keeps_earlier_second_round
+#print axioms Cryptopals.MD4B5Concrete55.m11_bit29_flips_b5_bit29
+#print axioms Cryptopals.MD4B5Concrete55.m11_bit30_flips_b5_bit31

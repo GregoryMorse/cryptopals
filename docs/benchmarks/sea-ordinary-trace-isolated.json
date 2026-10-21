@@ -1,0 +1,46 @@
+{
+  "recordedAtUtc": "2026-10-16T01:06:49.718868+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAOrdinaryTrace": 2048
+  },
+  "compilerMeasurements": {
+    "SEAOrdinaryTrace": {
+      "module": "SEAOrdinaryTrace",
+      "sourceSha256": "014d7a4ff29f492c233c9f9ae585640f90e5029052e6bb91188738ba3004d3a2",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 47.39,
+      "peakObservedWorkingSetMiB": 2044.09,
+      "peakObservedPrivateCommitMiB": 4846.19
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAOrdinaryTrace"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAOrdinaryTrace.lean": "014d7a4ff29f492c233c9f9ae585640f90e5029052e6bb91188738ba3004d3a2"
+  },
+  "dependencies": {
+    "Cryptopals.SEAOrdinaryTrace.hasse_abs_lt_characteristic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryTrace.nonzero_residue_prime_to_characteristic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAOrdinaryTrace.actual_trace_prime_to_characteristic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

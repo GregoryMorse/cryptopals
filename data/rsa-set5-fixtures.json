@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "generator": "OpenSSL 3.2.4 11 Feb 2025 (Library: OpenSSL 3.2.4 11 Feb 2025)",
+    "command": "openssl prime -generate -bits 256 -hex; retain p mod 3 = 2",
+    "validation": "openssl prime -hex -checks 64",
+    "purpose": "Public educational fixtures only; never use their private keys outside the challenge",
+    "recorded_on": "2026-10-07"
+  },
+  "keys": [
+    {
+      "p_hex": "c1ce6fc3903215a7f75dc343ab36574ec1dc5d269f930e5063d9777538872983",
+      "q_hex": "ef8e0016e76354aebffb127a0131adeb88bb0af5d52992d41a23bde84df6c443"
+    },
+    {
+      "p_hex": "c843a7f39e030d5ca3ddf25f7bac9a1ca3db4b21fb2bbe6ba54b43dfd593b8bf",
+      "q_hex": "d46470281e164f846a0f5f468232cf64b768ff32f93cf23138122ddefecb72cd"
+    },
+    {
+      "p_hex": "db0d4e2de4983af8570cb9cc127f4100cf4a3c69e14593f1e3fc83906a385885",
+      "q_hex": "dcd3a4087604df1405cd2436519e7a76e15a659f922deb3066e274f13ccc005b"
+    }
+  ]
+}

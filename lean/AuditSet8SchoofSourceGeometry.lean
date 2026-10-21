@@ -1,0 +1,6 @@
+import SchoofSourceGeometry
+
+#print axioms Cryptopals.SchoofSourceGeometry.transport_killed
+#print axioms Cryptopals.SchoofSourceGeometry.cubic_at
+#print axioms Cryptopals.SchoofSourceGeometry.on_curve
+#print axioms Cryptopals.SchoofSourceGeometry.geometry_of_root_law

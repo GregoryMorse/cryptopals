@@ -1,0 +1,4 @@
+import SEAThreeAtkinMovedLine
+
+#print axioms Cryptopals.SEAThreeAtkinMovedLine.checked_orbit_moves_first_line
+#print axioms Cryptopals.SEAThreeAtkinMovedLine.checked_orbit_trace_eq_of_characteristic

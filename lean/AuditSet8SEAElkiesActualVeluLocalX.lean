@@ -1,0 +1,3 @@
+import SEAElkiesActualVeluLocalX
+
+#print axioms Cryptopals.SEAElkiesActualVeluLocalX.actual_velu_x_is_even_local_rational

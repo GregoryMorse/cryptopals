@@ -1,0 +1,4 @@
+import RC4ArrayUniformLaw
+
+#print axioms Cryptopals.RC4ArrayUniformLaw.byte_probability_eq_core
+#print axioms Cryptopals.RC4ArrayUniformLaw.key_byte_law_of_uniform_key

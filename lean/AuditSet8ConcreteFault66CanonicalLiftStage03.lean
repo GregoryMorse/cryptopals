@@ -1,0 +1,3 @@
+import ConcreteFault66CanonicalLiftStage03
+
+#print axioms Cryptopals.ConcreteFault66CanonicalLiftStage03.lift

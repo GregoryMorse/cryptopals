@@ -1,0 +1,5 @@
+import SEAAtkinHostTrace
+
+#print axioms Cryptopals.SEAAtkinHostTrace.accepted_mutable_cache_checks_retain_actual_trace
+#print axioms Cryptopals.SEAAtkinHostTrace.accepted_fast_cache_checks_retain_actual_trace
+#print axioms Cryptopals.SEAAtkinHostTrace.accepted_initialized_fast_checks_retain_actual_trace

@@ -1,0 +1,4 @@
+import SEAElkiesFirstCoefficient
+
+#print axioms Cryptopals.SEAElkiesFirstCoefficient.wp_power_first_zero
+#print axioms Cryptopals.SEAElkiesFirstCoefficient.normalized_kernel_first

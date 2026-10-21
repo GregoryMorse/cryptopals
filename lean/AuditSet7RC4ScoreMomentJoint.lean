@@ -1,0 +1,12 @@
+import RC4ScoreMomentJoint
+
+#print axioms Cryptopals.RC4ScoreMomentJoint.sample_event_pushforward
+#print axioms Cryptopals.RC4ScoreMomentJoint.all_mean_false_qualification_130
+#print axioms Cryptopals.RC4ScoreMomentJoint.all_score_moment_false_qualification_130
+#print axioms Cryptopals.RC4ScoreMomentJoint.uniform_key_score_moment_false_qualification_130
+#print axioms Cryptopals.RC4ScoreMomentJoint.exact_key_weight_sum
+#print axioms Cryptopals.RC4ScoreMomentJoint.integer_key_sum_implies_moment_gap
+#print axioms Cryptopals.RC4ScoreMomentJoint.integer_weight_range
+#print axioms Cryptopals.RC4ScoreMomentJoint.histogram_integer_linear_sum
+#print axioms Cryptopals.RC4ScoreMomentJoint.histogram_integer_square_sum
+#print axioms Cryptopals.RC4ScoreMomentJoint.integer_histogram_guard_iff

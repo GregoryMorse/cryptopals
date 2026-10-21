@@ -1,0 +1,97 @@
+"""Deterministic elliptic-curve baby-step/giant-step interval completion."""
+
+from math import isqrt
+
+from Python.Set8.elliptic_curve import WEIERSTRASS, Point
+from Python.Set8.number_theory import inverse
+
+
+def integer_sqrt_manual(value: int) -> int:
+    """Newton's integer square root using arithmetic alone."""
+    if value < 0:
+        raise ValueError("square root requires a nonnegative integer")
+    if value < 2:
+        return value
+    estimate = value
+    while True:
+        next_estimate = (estimate + value // estimate) // 2
+        if next_estimate >= estimate:
+            return estimate
+        estimate = next_estimate
+
+
+def add_manual(left: Point, right: Point) -> Point:
+    """Affine curve addition through the project's extended-Euclid inverse."""
+    if left is None:
+        return right
+    if right is None:
+        return left
+    prime = WEIERSTRASS.prime
+    x1, y1 = left
+    x2, y2 = right
+    if x1 == x2 and (y1 + y2) % prime == 0:
+        return None
+    if left == right:
+        numerator, denominator = 3 * x1 * x1 + WEIERSTRASS.a, 2 * y1
+    else:
+        numerator, denominator = y2 - y1, x2 - x1
+    slope = numerator * inverse(denominator, prime) % prime
+    x3 = (slope * slope - x1 - x2) % prime
+    return x3, (slope * (x1 - x3) - y1) % prime
+
+
+def scale_manual(point: Point, scalar: int) -> Point:
+    result: Point = None
+    while scalar:
+        if scalar & 1:
+            result = add_manual(result, point)
+        point = add_manual(point, point)
+        scalar >>= 1
+    return result
+
+
+def bounded_log(base: Point, target: Point, upper: int, *, manual: bool = False) -> int:
+    """Find ``n <= upper`` with ``n * base == target``, or reject the interval.
+
+    The table and walk use explicit curve addition. The final scalar
+    multiplication checks the answer independently of the hash-table lookup.
+    """
+    if (
+        base is None
+        or not WEIERSTRASS.contains(base)
+        or not WEIERSTRASS.contains(target)
+    ):
+        raise ValueError("bounded log requires points on the curve and a finite base")
+    if upper < 0:
+        raise ValueError("bounded log requires a nonnegative upper bound")
+    if target is None:
+        return 0
+    add = add_manual if manual else lambda left, right: WEIERSTRASS.add(
+        left, right, validate=False
+    )
+    width = integer_sqrt_manual(upper) + 1
+    if width != isqrt(upper) + 1:
+        raise ArithmeticError("manual and platform square roots disagreed")
+    babies: dict[Point, int] = {}
+    point: Point = None
+    for baby in range(width):
+        babies.setdefault(point, baby)
+        point = add(point, base)
+    stride = WEIERSTRASS.negate(point)
+    point = target
+    for giant in range(width):
+        baby = babies.get(point)
+        if baby is not None:
+            candidate = giant * width + baby
+            if (
+                candidate <= upper
+                and (
+                    scale_manual(base, candidate)
+                    if manual
+                    else WEIERSTRASS.scale(base, candidate, validate=False)
+                )
+                == target
+            ):
+                return candidate
+        point = add(point, stride)
+    raise ValueError("target has no discrete logarithm in the stated interval")

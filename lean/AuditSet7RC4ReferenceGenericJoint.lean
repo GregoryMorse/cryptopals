@@ -1,0 +1,3 @@
+import RC4ReferenceGenericJoint
+
+#print axioms Cryptopals.RC4ReferenceGenericJoint.whole_cookie_near_event_of_table_certificate

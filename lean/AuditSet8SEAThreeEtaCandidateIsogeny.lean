@@ -1,0 +1,3 @@
+import SEAThreeEtaCandidateIsogeny
+
+#print axioms Cryptopals.SEAThreeEtaCandidateIsogeny.eta_root_has_explicit_target_isogeny

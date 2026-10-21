@@ -1,0 +1,6 @@
+import SEAAtkinIntegerCompose
+
+#print axioms Cryptopals.SEAAtkinIntegerCompose.integer_reduce_correct
+#print axioms Cryptopals.SEAAtkinIntegerCompose.integer_compose_eq_reverse_foldl
+#print axioms Cryptopals.SEAAtkinIntegerCompose.integer_compose_refines_reduced
+#print axioms Cryptopals.SEAAtkinIntegerCompose.integer_compose_at_root

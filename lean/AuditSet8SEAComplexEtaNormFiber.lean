@@ -1,0 +1,3 @@
+import SEAComplexEtaNormFiber
+
+#print axioms Cryptopals.SEAComplexEtaNormFiber.assembled_generator_eq_quotient_period_norm

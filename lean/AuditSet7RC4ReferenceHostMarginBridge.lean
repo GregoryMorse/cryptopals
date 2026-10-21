@@ -1,0 +1,5 @@
+import RC4ReferenceHostMarginBridge
+
+#print axioms Cryptopals.RC4ReferenceHostMarginBridge.normalized_score_eq_host
+#print axioms Cryptopals.RC4ReferenceHostMarginBridge.small_host_margin_implies_normalized_margin
+#print axioms Cryptopals.RC4ReferenceHostMarginBridge.bounded_host_margin_implies_ideal_near

@@ -1,0 +1,5 @@
+import SEAElkiesEvenLaurentDerivative
+
+#print axioms Cryptopals.SEAElkiesEvenLaurentDerivative.derivative_even_laurent
+#print axioms Cryptopals.SEAElkiesEvenLaurentDerivative.derivative_even_log_operator
+#print axioms Cryptopals.SEAElkiesEvenLaurentDerivative.log_derivative_even_laurent

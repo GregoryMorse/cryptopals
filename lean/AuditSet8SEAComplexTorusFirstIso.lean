@@ -1,0 +1,5 @@
+import SEAComplexTorusFirstIso
+
+#print axioms Cryptopals.SEAComplexTorusFirstIso.indexedTorusProjection_surjective
+#print axioms Cryptopals.SEAComplexTorusFirstIso.sourceModuloAnalyticKernelEquiv
+#print axioms Cryptopals.SEAComplexTorusFirstIso.indexedEllipticPointMap_range

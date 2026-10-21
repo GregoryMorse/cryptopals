@@ -1,0 +1,4 @@
+import SEAComplexSecantSecondDerivative
+
+#print axioms Cryptopals.SEAComplexSecantSecondDerivative.normalized_secant_origin_cubic
+#print axioms Cryptopals.SEAComplexSecantSecondDerivative.normalized_secant_origin_second_derivative

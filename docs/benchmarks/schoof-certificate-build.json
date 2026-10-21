@@ -1,0 +1,249 @@
+{
+  "recordedAt": "2026-10-15T18:37:49.810346+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Local kernel-certificate compilation, not Schoof runtime or mathematical complexity",
+  "method": "Same Lean identity expressions; one compiler per measured child; another serial dependency refresh was running. Wall time depends on that load. Windows peak resident and commit figures refer to the measured child only.",
+  "generatorSha256": "d0ad2d330117a54961a9d1ab84eef63455c1bc5f6492d90a0ee8d64eee408686",
+  "doublingComparison": {
+    "memoryCapMiB": 2048,
+    "modules": [
+      "SchoofPsi19CircuitP2Step3",
+      "SchoofPsi19CircuitP2Step5",
+      "SchoofPsi19CircuitP2Step7",
+      "SchoofPsi19CircuitP2Step9"
+    ],
+    "sourceSha256": {
+      "SchoofPsi19CircuitP2Step3": "8d1b0e7cdeaebdf2661a350dc22fafe8598d1b727f73edf4432c7e9ad3a6c368",
+      "SchoofPsi19CircuitP2Step5": "058dc6468488af8b7a2ac7cadba868416b362ddf3fe199725ea6ead643d3a4c3",
+      "SchoofPsi19CircuitP2Step7": "d9ca153d39087eb59b6fc79d74d637b7d72253ef1a35975ba86be1968df362e8",
+      "SchoofPsi19CircuitP2Step9": "6588a4932376d7710ac1677feac7f1dc90c1dda7efa929b623aff5ef9b234fa3"
+    },
+    "records": [
+      {
+        "label": "SchoofPsi19CircuitP2Step3",
+        "exitCode": 0,
+        "wallSeconds": 8.371,
+        "cpuSeconds": 8.266,
+        "peakWorkingSetMiB": 1743.4,
+        "peakCommitMiB": 4035.4
+      },
+      {
+        "label": "SchoofPsi19CircuitP2Step5",
+        "exitCode": 0,
+        "wallSeconds": 8.445,
+        "cpuSeconds": 8.297,
+        "peakWorkingSetMiB": 1742.7,
+        "peakCommitMiB": 4035.7
+      },
+      {
+        "label": "SchoofPsi19CircuitP2Step7",
+        "exitCode": 0,
+        "wallSeconds": 8.733,
+        "cpuSeconds": 8.5,
+        "peakWorkingSetMiB": 1742.0,
+        "peakCommitMiB": 4035.5
+      },
+      {
+        "label": "SchoofPsi19CircuitP2Step9",
+        "exitCode": 0,
+        "wallSeconds": 8.628,
+        "cpuSeconds": 8.375,
+        "peakWorkingSetMiB": 1742.1,
+        "peakCommitMiB": 4036.0
+      },
+      {
+        "label": "same-four-certificates-batched",
+        "exitCode": 0,
+        "wallSeconds": 8.426,
+        "cpuSeconds": 8.297,
+        "peakWorkingSetMiB": 1748.9,
+        "peakCommitMiB": 4058.3
+      }
+    ],
+    "note": "A separate serial dependency refresh was running concurrently; CPU and peak memory are per child process. The batch copies exactly the same declaration bodies."
+  },
+  "generatedDoubling": {
+    "ell": 19,
+    "trace": 8,
+    "batchSize": 4,
+    "primitiveIdentities": 19,
+    "certificateModules": 5,
+    "memoryCapMiB": 2048,
+    "records": [
+      {
+        "module": "SchoofPsi19CircuitP2Batch0",
+        "wallSeconds": 8.625,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP2Batch1",
+        "wallSeconds": 8.466,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP2Batch2",
+        "wallSeconds": 8.628,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP2Batch3",
+        "wallSeconds": 8.247,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP2Batch4",
+        "wallSeconds": 8.456,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP2Final",
+        "wallSeconds": 8.451,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "sourceFilesModified": false
+  },
+  "additionMemory": {
+    "records": [
+      {
+        "label": "single-addition-identity-2048",
+        "exitCode": 3221226505,
+        "wallSeconds": 10.647,
+        "peakWorkingSetMiB": 2048.4,
+        "peakCommitMiB": 4350.8,
+        "error": "Lean interpreter memory limit"
+      },
+      {
+        "label": "four-addition-identities-3072",
+        "exitCode": 1,
+        "wallSeconds": 21.882,
+        "peakWorkingSetMiB": 3072.2,
+        "peakCommitMiB": 5375.8,
+        "error": "Lean interpreter memory limit"
+      },
+      {
+        "label": "single-addition-identity-4096",
+        "exitCode": 0,
+        "wallSeconds": 14.151,
+        "peakWorkingSetMiB": 2859.4,
+        "peakCommitMiB": 5164.6
+      },
+      {
+        "label": "four-addition-identities-4096",
+        "exitCode": 0,
+        "wallSeconds": 21.179,
+        "peakWorkingSetMiB": 3226.6,
+        "peakCommitMiB": 5530.6
+      }
+    ],
+    "sourceFilesModified": false
+  },
+  "generatedAddition": {
+    "ell": 19,
+    "trace": 8,
+    "operation": "p17",
+    "kind": "add",
+    "batchSize": 4,
+    "primitiveIdentities": 23,
+    "certificateModules": 6,
+    "records": [
+      {
+        "module": "SchoofPsi19CircuitP17Batch0",
+        "wallSeconds": 21.054,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Batch1",
+        "wallSeconds": 9.647,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Batch2",
+        "wallSeconds": 27.701,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Batch3",
+        "wallSeconds": 27.946,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Batch4",
+        "wallSeconds": 27.529,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Batch5",
+        "wallSeconds": 16.138,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "module": "SchoofPsi19CircuitP17Final",
+        "wallSeconds": 8.824,
+        "memoryCapMiB": 4096,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "sourceFilesModified": false,
+    "isolatedSaveAndCheckPassed": true,
+    "existingMemoryCapUpgradePassed": true
+  }
+}

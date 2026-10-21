@@ -1,0 +1,3 @@
+import SEAElkiesEvenPoleLogBridge
+
+#print axioms Cryptopals.SEAElkiesEvenPoleLogBridge.even_second_log_with_pole

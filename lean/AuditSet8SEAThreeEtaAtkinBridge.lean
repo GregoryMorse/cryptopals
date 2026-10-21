@@ -1,0 +1,4 @@
+import SEAThreeEtaAtkinBridge
+
+#print axioms Cryptopals.SEAThreeEtaAtkinBridge.accepted_explicit_eta_root_orbit
+#print axioms Cryptopals.SEAThreeEtaAtkinBridge.explicit_root_phi3_over_extension

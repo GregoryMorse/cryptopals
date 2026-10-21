@@ -1,0 +1,4 @@
+import SEAVariableChangeKernel
+
+#print axioms Cryptopals.SEAVariableChangeKernel.kernel_comp_change_eq_comap
+#print axioms Cryptopals.SEAVariableChangeKernel.mem_kernel_comp_change_cast_iff

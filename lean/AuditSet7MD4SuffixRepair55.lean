@@ -1,0 +1,8 @@
+import MD4SuffixRepair55
+
+#print axioms Cryptopals.MD4SuffixRepair55.repair_succ
+#print axioms Cryptopals.MD4SuffixRepair55.repair_preserves_prefix
+#print axioms Cryptopals.MD4SuffixRepair55.repair_forces_targets
+#print axioms Cryptopals.MD4SuffixRepair55.all_ten_suffix_outputs
+#print axioms Cryptopals.MD4SuffixRepair55.repair_m5_keeps_earlier_steps
+#print axioms Cryptopals.MD4SuffixRepair55.repair_m5_restores_later_steps

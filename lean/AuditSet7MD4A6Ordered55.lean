@@ -1,0 +1,16 @@
+import MD4A6Ordered55
+
+#print axioms Cryptopals.MD4A6Ordered55.run_a6_preserves_through_b5
+
+#print axioms Cryptopals.MD4A6Ordered55.signed_candidate_meets_target
+#print axioms Cryptopals.MD4A6Ordered55.checked_meets_target
+#print axioms Cryptopals.MD4A6Ordered55.checked_accepts_shielded
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_through_b5
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_b1
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_shield
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_lower
+#print axioms Cryptopals.MD4A6Ordered55.ready_run_a6
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_through_c5
+#print axioms Cryptopals.MD4A6Ordered55.run_a6_preserves_through_c5
+#print axioms Cryptopals.MD4A6Ordered55.checked_preserves_first_round
+#print axioms Cryptopals.MD4A6Ordered55.run_a6_preserves_first_round

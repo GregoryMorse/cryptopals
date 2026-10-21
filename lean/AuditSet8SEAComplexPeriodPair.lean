@@ -1,0 +1,6 @@
+import SEAComplexPeriodPair
+
+#print axioms Cryptopals.SEAComplexPeriodPair.basePeriodPair
+#print axioms Cryptopals.SEAComplexPeriodPair.base_lattice_eq
+#print axioms Cryptopals.SEAComplexPeriodPair.base_weierstrassP_periodic
+#print axioms Cryptopals.SEAComplexPeriodPair.base_weierstrass_curve_equation

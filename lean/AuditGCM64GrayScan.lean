@@ -1,0 +1,14 @@
+import GCM64GrayScan
+
+#print axioms Cryptopals.GCM64GrayScan.gray_difference_lowbit
+#print axioms Cryptopals.GCM64GrayScan.lowbit_is_ctz_bit
+#print axioms Cryptopals.GCM64GrayScan.gray_step_flip
+#print axioms Cryptopals.GCM64GrayScan.full_seventeen_scan_covers
+#print axioms Cryptopals.GCM64GrayScan.selectedTweak_xor
+#print axioms Cryptopals.GCM64GrayScan.selectedTweak_onehot
+#print axioms Cryptopals.GCM64GrayScan.selectedTweak_gray_step
+#print axioms Cryptopals.GCM64GrayScan.scan_finds_acceptable
+#print axioms Cryptopals.GCM64GrayScan.rank_certified_gray_scan_finds_progress
+#print axioms Cryptopals.GCM64GrayScan.injective_signature_gray_scan_finds_progress
+#print axioms Cryptopals.GCM64GrayScan.onehot_signature_selectedTweak
+#print axioms Cryptopals.GCM64GrayScan.onehot_signature_gray_scan_finds_progress

@@ -1,0 +1,4 @@
+import SEAComplexWeierstrassImmersion
+
+#print axioms Cryptopals.SEAComplexWeierstrassImmersion.normalized_critical_second_derivative_ne_zero
+#print axioms Cryptopals.SEAComplexWeierstrassImmersion.normalized_coordinate_derivative_nonzero

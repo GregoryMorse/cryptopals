@@ -1,0 +1,19 @@
+import SEAElkiesFrobeniusOperand
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.polynomialPower_eval
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.pairPower_eval
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.pythonFrobenius_meaning
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.csharpFrobenius_meaning
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.componentBase_meaning
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.component_frobenius_routes_agree
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.component_pythonFrobenius_receipt
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.component_csharpFrobenius_receipt
+
+#print axioms Cryptopals.SEAElkiesFrobeniusOperand.component_hostFrobenius_receipt

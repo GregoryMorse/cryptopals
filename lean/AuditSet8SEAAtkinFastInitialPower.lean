@@ -1,0 +1,6 @@
+import SEAAtkinFastInitialPower
+
+#print axioms Cryptopals.SEAAtkinFastInitialPower.fast_product_eq_source
+#print axioms Cryptopals.SEAAtkinFastInitialPower.fast_power_loop_eq_source
+#print axioms Cryptopals.SEAAtkinFastInitialPower.fast_power_x_eq_source
+#print axioms Cryptopals.SEAAtkinFastInitialPower.fast_power_x_initial_cache

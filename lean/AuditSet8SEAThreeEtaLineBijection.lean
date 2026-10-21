@@ -1,0 +1,12 @@
+import SEAThreeEtaLineBijection
+
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaRootLine_represents
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaRootLine_injective
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaRootLine_surjective
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaRootLineEquiv
+#print axioms Cryptopals.SEAThreeEtaLineBijection.curve_order_three_line_card_four
+#print axioms Cryptopals.SEAThreeEtaLineBijection.every_order_three_line_has_unique_eta
+#print axioms Cryptopals.SEAThreeEtaLineBijection.eta_of_order_three_line_abscissa
+#print axioms Cryptopals.SEAThreeEtaLineBijection.eta_formula_of_nonzero_line_member
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaOfLine_represents
+#print axioms Cryptopals.SEAThreeEtaLineBijection.etaOfLine_formula_of_nonzero_member

@@ -1,0 +1,8 @@
+import RC4ReferenceHistogramLoop
+
+#print axioms Cryptopals.RC4ReferenceHistogramLoop.tally_eq_histogram
+
+#print axioms Cryptopals.RC4ReferenceHistogramLoop.tally_resume
+#print axioms Cryptopals.RC4ReferenceHistogramLoop.tally_bin_le_sample_count
+#print axioms Cryptopals.RC4ReferenceHistogramLoop.tally_ciphertext_eq_alignment
+#print axioms Cryptopals.RC4ReferenceHistogramLoop.sixteen_run_query_counter_safe

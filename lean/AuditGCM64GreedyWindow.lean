@@ -1,0 +1,9 @@
+import GCM64GreedyWindow
+
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_span
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_independent
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_card_at_least_rank
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_finds_seventeen_of_spanning_witness
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_linear_image_finds_seventeen
+#print axioms Cryptopals.GCM64GreedyWindow.greedy_linear_image_seventeen_independent
+#print axioms Cryptopals.GCM64GreedyWindow.exists_seventeen_effect_window

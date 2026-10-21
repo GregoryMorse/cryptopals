@@ -1,0 +1,4 @@
+import SEAThreeActualQuotient
+
+#print axioms Cryptopals.SEAThreeActualQuotient.marked_base_order
+#print axioms Cryptopals.SEAThreeActualQuotient.actual_three_quotient

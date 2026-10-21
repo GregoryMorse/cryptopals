@@ -1,0 +1,8 @@
+import SchoofPsi17FirstFourDoubleFinal
+
+namespace Cryptopals.SchoofPsi17ScalarFirstEight
+
+theorem checked : Cryptopals.SchoofPsi17JacobianSource.sourceDouble Cryptopals.SchoofPsi17JacobianSource.curveA Cryptopals.SchoofPsi17ScalarData.firstFour = Cryptopals.SchoofPsi17ScalarData.firstEight :=
+  Cryptopals.SchoofPsi17FirstFourDoubleFinal.checked
+
+end Cryptopals.SchoofPsi17ScalarFirstEight

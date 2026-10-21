@@ -1,0 +1,32 @@
+import MD4WangThirdRound55
+
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b9_input_difference
+#print axioms Cryptopals.MD4WangThirdRound55.b9_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b9_input_bit_16_set
+#print axioms Cryptopals.MD4WangThirdRound55.rotateLeft_xor_15
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b9_output_toggle
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b9_signed_difference
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_state_after_b9
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a10_input_difference
+#print axioms Cryptopals.MD4WangThirdRound55.a10_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a10_input_bit_28_set
+#print axioms Cryptopals.MD4WangThirdRound55.rotateLeft_xor_3
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a10_output_toggle
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a10_signed_difference
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_state_after_a10
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_d10_input_equal
+#print axioms Cryptopals.MD4WangThirdRound55.d10_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_d10_output_equal
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_state_after_d10
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_c10_input_equal
+#print axioms Cryptopals.MD4WangThirdRound55.c10_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_c10_output_equal
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_state_after_c10
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b10_input_equal
+#print axioms Cryptopals.MD4WangThirdRound55.b10_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_b10_output_equal
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_state_after_b10
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a11_input_equal
+#print axioms Cryptopals.MD4WangThirdRound55.a11_step_word_is_rotated_input
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_a11_output_equal
+#print axioms Cryptopals.MD4WangThirdRound55.full_path_equal_after_a11

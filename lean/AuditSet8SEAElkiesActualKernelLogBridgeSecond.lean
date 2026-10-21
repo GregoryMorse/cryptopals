@@ -1,0 +1,3 @@
+import SEAElkiesActualKernelLogBridgeSecond
+
+#print axioms Cryptopals.SEAElkiesActualKernelLogBridge.actual_source_kernel_host_second_log_derivative

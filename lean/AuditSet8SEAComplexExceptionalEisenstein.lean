@@ -1,0 +1,6 @@
+import SEAComplexExceptionalEisenstein
+
+#print axioms Cryptopals.SEAComplexExceptionalEisenstein.exceptional_coordinates_scaled
+#print axioms Cryptopals.SEAComplexExceptionalEisenstein.exceptional_G_scale
+#print axioms Cryptopals.SEAComplexExceptionalEisenstein.exceptional_g₂_normalized
+#print axioms Cryptopals.SEAComplexExceptionalEisenstein.exceptional_g₃_normalized

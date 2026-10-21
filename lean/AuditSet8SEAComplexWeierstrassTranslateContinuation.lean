@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassTranslateContinuation
+
+#print axioms Cryptopals.SEAComplexWeierstrassTranslateContinuation.normalized_equal_coordinates_imply_translate_eqOn

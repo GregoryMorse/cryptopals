@@ -1,0 +1,3 @@
+import SEAElkiesCyclicEvenDifferential
+
+#print axioms Cryptopals.SEAElkiesCyclicEvenDifferential.actual_cyclic_kernel_even_differential

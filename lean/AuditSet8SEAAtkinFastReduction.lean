@@ -1,0 +1,13 @@
+import SEAAtkinFastReduction
+
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_reduce_correct
+#print axioms Cryptopals.SEAAtkinFastReduction.singleton_cache_correct
+#print axioms Cryptopals.SEAAtkinFastReduction.arbitrary_cache_requests_correct
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_eq_reverse_foldl
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_refines_reduced
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_at_root
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_double_eq_reverse_foldl
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_double_refines_reduced
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_double_at_root
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_double_initial_cache
+#print axioms Cryptopals.SEAAtkinFastReduction.fast_compose_double_after_requests

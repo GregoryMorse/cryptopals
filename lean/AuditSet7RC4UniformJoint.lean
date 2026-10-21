@@ -1,0 +1,11 @@
+import RC4UniformJoint
+
+#print axioms Cryptopals.RC4UniformJoint.distribution_nonnegative
+
+#print axioms Cryptopals.RC4UniformJoint.distribution_normalized
+
+#print axioms Cryptopals.RC4UniformJoint.recovered_byte_eq_joint_winner
+
+#print axioms Cryptopals.RC4UniformJoint.wrong_cookie_eq_joint_wrong
+
+#print axioms Cryptopals.RC4UniformJoint.uniform_key_cookie_wrong_mass_128

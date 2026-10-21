@@ -1,0 +1,11 @@
+import SEAComplexFrickeCurveScale
+
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.modularForm_S
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.base_g₂_fricke
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.base_g₃_fricke
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.exceptional_fricke_g₂
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.exceptional_fricke_g₃
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.frickeScalingChange
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.exceptional_curve_explicit_fricke
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.indexedScalingChange
+#print axioms Cryptopals.SEAComplexFrickeCurveScale.indexed_curve_explicit_standard

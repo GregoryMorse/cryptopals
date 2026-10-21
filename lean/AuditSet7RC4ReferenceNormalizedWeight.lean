@@ -1,0 +1,7 @@
+import RC4ReferenceNormalizedWeight
+
+#print axioms Cryptopals.RC4ReferenceNormalizedWeight.normalized_log_identity
+#print axioms Cryptopals.RC4ReferenceNormalizedWeight.bounded_normalized_weight_error
+
+#print axioms Cryptopals.RC4ReferenceNormalizedWeight.z16_normalized_weight_error
+#print axioms Cryptopals.RC4ReferenceNormalizedWeight.z32_normalized_weight_error

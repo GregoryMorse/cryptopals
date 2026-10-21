@@ -1,0 +1,5 @@
+import MD4Generated55
+
+#print axioms Cryptopals.MD4Generated55.generated_partner_is_differential
+#print axioms Cryptopals.MD4Generated55.generated_messages_distinct
+#print axioms Cryptopals.MD4Generated55.generated_fixture_collision

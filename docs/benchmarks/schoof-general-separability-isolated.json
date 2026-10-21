@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "memoryCapMiB": 2048,
+  "theorems": [
+    "WeierstrassCurve.separable_pre\u03a8",
+    "TauCeti.Isogeny.card_ker_mulByIntIsogeny_of_isAlgClosed",
+    "WeierstrassCurve.Affine.natCard_torsionBy_of_torsion_rational"
+  ],
+  "scope": "Isolated general mathematics audit; project adaptation and source composition remain required",
+  "upstreamCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "compatibilityPatches": {
+    "TauCeti/FieldTheory/Galois/FixedField.lean": {
+      "originalGitBlob": "2ec9b3e4f18d2237d7d60c6a57f2ab60a2514249",
+      "patchedSha256": "9df47311062047628de3b42d44e8055699b01eab526108602ee2a6d69dd11d14",
+      "reason": "The local Mathlib lacks a newer simp lemma. The coercion equality is definitional, so use the hypothesis directly. The mathematical statement is unchanged.",
+      "before": "      simpa only [coe_fixingSubgroupEquiv_symm_apply] using\n        hx _ (E.fixingSubgroupEquiv.symm \u03c3).2",
+      "after": "      exact hx _ (E.fixingSubgroupEquiv.symm \u03c3).2"
+    },
+    "TauCeti/AlgebraicGeometry/EllipticCurve/FormalGroup/Add/Assoc.lean": {
+      "originalGitBlob": "2bd18d273476130fb828b78df30a60f7b14feab4",
+      "patchedSha256": "37ba0cea75c12b68dabd37b37a0dd7347fc107d663dc786ac0aa6351ed837b1d",
+      "reason": "The local Mathlib lacks X_mem_nonZeroDivisors. The needed conclusion is only X != 0, obtained by its unit coefficient. The statement and coefficient ring are unchanged.",
+      "before": "    nonZeroDivisors.ne_zero X_mem_nonZeroDivisors",
+      "after": "Three explicit coefficient-at-variable contradictions, using the same variable as each nonzero goal."
+    }
+  }
+}

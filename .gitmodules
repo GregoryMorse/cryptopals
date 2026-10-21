@@ -1,0 +1,3 @@
+[submodule "vendor/manim"]
+	path = vendor/manim
+	url = https://github.com/ManimCommunity/manim.git

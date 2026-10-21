@@ -1,0 +1,3 @@
+import SEAElkiesAcceptedGeneratorReturn
+
+#print axioms Cryptopals.SEAElkiesAcceptedGeneratorReturn.accepted_generator_leaf_scan_returns_trace

@@ -1,0 +1,53 @@
+{
+  "recordedAtUtc": "2026-10-16T00:52:45.871478+00:00",
+  "scope": "Isolated bridge compilation/axiom audit; ordinary project integration and full counter completion are separate gates",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "compilerCapsMiB": {
+    "SEAAtkinMatching": 2048
+  },
+  "compilerMeasurements": {
+    "SEAAtkinMatching": {
+      "module": "SEAAtkinMatching",
+      "sourceSha256": "144b904feb444e505b32dd211fd848af57182c42228e53c4068f374de6ae4afd",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 10.44,
+      "peakObservedWorkingSetMiB": 1761.15,
+      "peakObservedPrivateCommitMiB": 3989.63
+    }
+  },
+  "passed": true,
+  "modules": [
+    "SEAAtkinMatching"
+  ],
+  "sourceSha256": {
+    "outputs\\research\\tauceti\\SEAAtkinMatching.lean": "144b904feb444e505b32dd211fd848af57182c42228e53c4068f374de6ae4afd"
+  },
+  "dependencies": {
+    "Cryptopals.SEAAtkinMatching.signed_lift_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinMatching.two_representatives_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinMatching.group_match_iff_annihilation": [
+      "propext"
+    ],
+    "Cryptopals.SEAAtkinMatching.singleton_match_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAAtkinMatching.singleton_match_recovers_cardinality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "candidateCommit": "71d0c01b9c4dbbe7b85d80cda75b30e1d44a8afb",
+  "candidateCompatibilityComplete": true
+}

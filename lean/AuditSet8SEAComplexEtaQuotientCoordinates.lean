@@ -1,0 +1,6 @@
+import SEAComplexEtaQuotientCoordinates
+
+#print axioms Cryptopals.SEAComplexEtaQuotientCoordinates.quotientAnalyticParameter
+#print axioms Cryptopals.SEAComplexEtaQuotientCoordinates.quotientScale
+#print axioms Cryptopals.SEAComplexEtaQuotientCoordinates.quotient_period_homothety
+#print axioms Cryptopals.SEAComplexEtaQuotientCoordinates.conjugate_eq_quotient_parameter

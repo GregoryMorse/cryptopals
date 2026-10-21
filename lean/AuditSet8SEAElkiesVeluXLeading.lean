@@ -1,0 +1,6 @@
+import SEAElkiesActualVeluXLeading
+
+#print axioms Cryptopals.SEAVeluXLeading.pair_normalized_low
+#print axioms Cryptopals.SEAVeluXLeading.normalized_velu_x_low
+#print axioms Cryptopals.SEAElkiesActualVeluXLow.actual_normalized_velu_x_low
+#print axioms Cryptopals.SEAElkiesActualVeluXLeading.actual_velu_x_leading_four

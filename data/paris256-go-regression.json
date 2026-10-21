@@ -1,0 +1,26 @@
+{
+  "vector": "Wycheproof CVE-2017-8932 tcId 330",
+  "go_releases": [
+    "1.8.1",
+    "1.8.2"
+  ],
+  "subtraction_calls_per_two_vectors": 2800,
+  "first_field_divergence_call": 872,
+  "trigger_call": 870,
+  "trigger_site": "p256PointDoubleAsm:2283",
+  "trigger_left_hex": "2244747278e9c89e49b3b4ab37f38b98f9d580f7a7c1ad9e5eece65613d67a3b",
+  "trigger_right_hex": "224474718ed86f68f0674c03072fedc6f8ab54df45e37efad27783809419ea3e",
+  "vulnerable_y_hex": "ffffffffea115936594c68a830c39dd2012a2c1961de2ea38c7562d57fbc8ffc",
+  "patched_y_hex": "00000000ea115935594c68a830c39dd2012a2c1861de2ea38c7562d57fbc8ffd",
+  "next_double_call": 871,
+  "next_double_y_vulnerable_hex": "ffffffffea115936594c68a830c39dd2012a2c1961de2ea38c7562d57fbc8ffc",
+  "next_double_y_patched_hex": "00000000ea115935594c68a830c39dd2012a2c1861de2ea38c7562d57fbc8ffd",
+  "inline_double_site": "p256PointDoubleAsm:2225",
+  "vulnerable_inline_hex": "00000000d422b26bb298d15061873ba402545831c3bc5d4718eac5aaff791ff9",
+  "patched_inline_hex": "00000001d422b26ab298d15061873ba402545830c3bc5d4718eac5aaff791ffa",
+  "first_divergent_input_site": "p256PointDoubleAsm:2266",
+  "trace_sha256": {
+    "181": "f3701e564d53fb51f76a26eb69a41f19da16afa36c0ae5b5145bd6767a827814",
+    "182": "aacb8b171989a92e0b00a01165a8f4f223f45a6e4603ef5c7c75787a518ecb25"
+  }
+}

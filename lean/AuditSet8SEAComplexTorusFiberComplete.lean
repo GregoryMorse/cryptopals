@@ -1,0 +1,5 @@
+import SEAComplexTorusFiberComplete
+
+#print axioms Cryptopals.SEAComplexTorusFiberComplete.prime_card_complex_line
+#print axioms Cryptopals.SEAComplexTorusFiberComplete.cosetFullFiberEquiv
+#print axioms Cryptopals.SEAComplexTorusFiberComplete.full_fiber_card

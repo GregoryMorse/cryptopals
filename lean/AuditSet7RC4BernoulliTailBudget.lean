@@ -1,0 +1,8 @@
+import RC4BernoulliTailBudget
+
+#print axioms Cryptopals.RC4BernoulliTailBudget.exp_neg_one_le_three_eighths
+#print axioms Cryptopals.RC4BernoulliTailBudget.exp_le_quadratic
+#print axioms Cryptopals.RC4BernoulliTailBudget.bernoulli_centered_mgf_quadratic
+#print axioms Cryptopals.RC4BernoulliTailBudget.eight_million_exponent
+#print axioms Cryptopals.RC4BernoulliTailBudget.eight_million_tail_budget_130
+#print axioms Cryptopals.RC4BernoulliTailBudget.eight_million_attack_budget_129

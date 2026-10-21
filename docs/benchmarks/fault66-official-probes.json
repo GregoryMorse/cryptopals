@@ -1,0 +1,161 @@
+{
+  "fixture": "cryptopals-66-artificial-sha256-fault",
+  "secret_hex": "d3a5b79d",
+  "bits": 32,
+  "fault_denominator": 64,
+  "max_candidate_x": 1048576,
+  "oracle_queries": 79,
+  "curve_points_screened": 3557,
+  "stages": [
+    {
+      "x": 17,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 72,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 214,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 294,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 514,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 673,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 699,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 771,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 1052,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 1079,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 1349,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 1641,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 1739,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 2372,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 2987,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 3216,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 4185,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 4199,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 4559,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 4714,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 4879,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 5037,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 5541,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 5646,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 5761,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 5773,
+      "targeted": 1,
+      "bit": 0
+    },
+    {
+      "x": 6144,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 6611,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 6996,
+      "targeted": 0,
+      "bit": 1
+    },
+    {
+      "x": 7134,
+      "targeted": 1,
+      "bit": 0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import SEAElkiesRawInvariantDensity
+
+#print axioms Cryptopals.SEAElkiesRawInvariantDensity.raw_density_identity
+#print axioms Cryptopals.SEAElkiesRawInvariantDensity.raw_density_constant
+#print axioms Cryptopals.SEAElkiesRawInvariantDensity.raw_density_even
+#print axioms Cryptopals.SEAElkiesRawInvariantDensity.raw_density_odd_coefficient_zero

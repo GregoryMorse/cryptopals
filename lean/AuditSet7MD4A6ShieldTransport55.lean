@@ -1,0 +1,10 @@
+import MD4A6ShieldTransport55
+
+#print axioms Cryptopals.MD4A6ShieldTransport55.a5_repair_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.a5_checked_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.run_a5_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.d5_bit18_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.d5_high_step_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.run_high_d5_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.run_complete_d5_preserves_b1
+#print axioms Cryptopals.MD4A6ShieldTransport55.source_after_a5_d5_a6_shields

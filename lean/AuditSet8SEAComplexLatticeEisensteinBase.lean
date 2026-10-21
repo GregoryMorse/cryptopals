@@ -1,0 +1,6 @@
+import SEAComplexLatticeEisensteinBase
+
+#print axioms Cryptopals.SEAComplexLatticeEisensteinBase.base_G_eq_two_zeta_mul_E
+#print axioms Cryptopals.SEAComplexLatticeEisensteinBase.base_g₂_normalized
+#print axioms Cryptopals.SEAComplexLatticeEisensteinBase.riemannZeta_six
+#print axioms Cryptopals.SEAComplexLatticeEisensteinBase.base_g₃_normalized

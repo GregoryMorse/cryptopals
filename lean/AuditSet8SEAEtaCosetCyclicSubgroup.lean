@@ -1,0 +1,10 @@
+import SEAEtaCosetCyclicSubgroup
+
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.cosetLineEquiv
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.coset_line_eq_first_column_coordinate
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.first_column_nonzero
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.coset_line_eq_first_column
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.coset_line_card
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.indexLineEquiv
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.subgroupConjugate
+#print axioms Cryptopals.SEAEtaCosetCyclicSubgroup.assembled_finite_generator_eq_subgroup_norm

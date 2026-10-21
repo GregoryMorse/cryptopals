@@ -1,0 +1,4 @@
+import SEAComplexAllWeierstrass
+
+#print axioms Cryptopals.SEAComplexAllWeierstrass.quotient_weierstrassP_periodic
+#print axioms Cryptopals.SEAComplexAllWeierstrass.quotient_weierstrass_curve_equation

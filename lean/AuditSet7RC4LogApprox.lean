@@ -1,0 +1,3 @@
+import RC4LogApprox
+
+#print axioms Cryptopals.RC4LogApprox.centered_log_polynomial_error

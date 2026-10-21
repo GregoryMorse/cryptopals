@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptopals-films"
+version = "0.1.0"
+description = "Verified Cryptopals solutions and a Manim narration studio"
+requires-python = ">=3.11"
+authors = [{name = "Gregory Morse"}]
+dependencies = ["cryptography==50.0.2"]
+
+[project.optional-dependencies]
+video = ["manim==0.21.0", "imageio-ffmpeg==0.6.0"]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
+
+[project.scripts]
+manimext = "manimext.cli:main"
+cryptopals-video = "manimext.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["manimext*", "Python", "Python.Set1", "Python.Set2", "Python.Set3", "Python.Set4", "Python.Set5", "Python.Set6", "Python.Set7", "Python.Set8", "VideoPlan"]
+exclude = ["VideoPlan.legacy*", "Python.Legacy*"]
+
+[tool.setuptools.package-data]
+manimext = ["upload.html", "studio/*.html", "studio/*.js", "studio/*.css", "studio/*.mjs", "studio/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+cache_dir = "outputs/.pytest-cache"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["vendor", "Python/Legacy", "VideoPlan/legacy", ".tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# This implementation transcribes the papers' long bit-condition formulae. Keeping
+# each condition on one line makes comparison against the source tables practical.
+"Python/Set7/md4_collision.py" = ["E501"]

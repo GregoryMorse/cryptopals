@@ -1,0 +1,6 @@
+import SchoofTraceReduction
+
+#print axioms Cryptopals.SchoofTraceReduction.zsmul_emod_of_killed
+#print axioms Cryptopals.SchoofTraceReduction.trace_equation_modulo
+#print axioms Cryptopals.SchoofTraceReduction.hasse_integer_sqrt_bound
+#print axioms Cryptopals.SchoofTraceReduction.hasse_stopping_interval

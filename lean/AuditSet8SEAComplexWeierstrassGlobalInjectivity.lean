@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassGlobalInjectivity
+
+#print axioms Cryptopals.SEAComplexWeierstrassGlobalInjectivity.normalized_equal_coordinates_imply_period

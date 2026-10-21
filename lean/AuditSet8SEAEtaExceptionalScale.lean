@@ -1,0 +1,5 @@
+import SEAEtaExceptionalScale
+
+#print axioms Cryptopals.SEAEtaExceptionalScale.finite_constant_power_zero
+#print axioms Cryptopals.SEAEtaExceptionalScale.source_scale_value
+#print axioms Cryptopals.SEAEtaExceptionalScale.source_host_row_with_scale

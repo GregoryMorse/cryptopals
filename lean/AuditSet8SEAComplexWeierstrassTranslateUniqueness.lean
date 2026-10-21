@@ -1,0 +1,3 @@
+import SEAComplexWeierstrassTranslateUniqueness
+
+#print axioms Cryptopals.SEAComplexWeierstrassTranslateUniqueness.normalized_equal_coordinates_imply_local_translate_eq

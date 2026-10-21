@@ -1,0 +1,4 @@
+import SEAComplexJModelIsomorphism
+
+#print axioms Cryptopals.SEAComplexJModelIsomorphism.ordinary_quotientCurve_eq_sourceCurve
+#print axioms Cryptopals.SEAComplexJModelIsomorphism.quotientCurve_exists_standard_variableChange

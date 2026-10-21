@@ -1,0 +1,5 @@
+import SEAComplexOrdinaryPeriodEquality
+
+#print axioms Cryptopals.SEAComplexOrdinaryPeriodEquality.base_periods_le_ordinary
+#print axioms Cryptopals.SEAComplexOrdinaryPeriodEquality.ordinary_superlattice_le_periods
+#print axioms Cryptopals.SEAComplexOrdinaryPeriodEquality.ordinary_period_lattice_eq_superlattice

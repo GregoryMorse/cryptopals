@@ -1,0 +1,4 @@
+import MD4WangExecutableSuccess55
+
+#print axioms Cryptopals.MD4WangExecutableSuccess55.source_program_selected_is_collision
+#print axioms Cryptopals.MD4WangExecutableSuccess55.source_program_checked_eq_selected

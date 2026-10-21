@@ -1,0 +1,18 @@
+import MD4FirstMiddle55
+
+#print axioms Cryptopals.MD4FirstMiddle55.a3_target_host_formula
+#print axioms Cryptopals.MD4FirstMiddle55.d3_target_host_formula
+#print axioms Cryptopals.MD4FirstMiddle55.a3_target_required
+#print axioms Cryptopals.MD4FirstMiddle55.a3_target_cleared
+#print axioms Cryptopals.MD4FirstMiddle55.a3_target_aligned
+#print axioms Cryptopals.MD4FirstMiddle55.d3_target_required
+#print axioms Cryptopals.MD4FirstMiddle55.d3_target_cleared
+#print axioms Cryptopals.MD4FirstMiddle55.d3_target_aligned_early
+#print axioms Cryptopals.MD4FirstMiddle55.d3_target_aligned_multi
+#print axioms Cryptopals.MD4FirstMiddle55.after_a3_forces_target
+#print axioms Cryptopals.MD4FirstMiddle55.after_d3_forces_target
+#print axioms Cryptopals.MD4FirstMiddle55.after_d3_preserves_a3
+#print axioms Cryptopals.MD4FirstMiddle55.first_ten_preserves_low_guard
+#print axioms Cryptopals.MD4FirstMiddle55.first_ten_preserves_d5_prepared
+#print axioms Cryptopals.MD4FirstMiddle55.first_ten_a3_path
+#print axioms Cryptopals.MD4FirstMiddle55.first_ten_d3_path

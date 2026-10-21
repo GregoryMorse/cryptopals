@@ -1,0 +1,5 @@
+import SchoofPsi11FirstPointMeaning
+
+#print axioms Cryptopals.SchoofPsi11FirstPointMeaning.first_x_at_classical_root
+#print axioms Cryptopals.SchoofPsi11FirstPointMeaning.first_y_at_classical_root
+#print axioms Cryptopals.SchoofPsi11FirstPointMeaning.first_z_is_one

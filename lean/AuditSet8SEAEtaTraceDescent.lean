@@ -1,0 +1,9 @@
+import SEAEtaTraceDescent
+
+#print axioms Cryptopals.SEAEtaTraceDescent.sourceForm
+#print axioms Cryptopals.SEAEtaTraceDescent.source_trace_level_one
+#print axioms Cryptopals.SEAEtaTraceDescent.frickePowerForm
+#print axioms Cryptopals.SEAEtaTraceDescent.fricke_power_eq_exceptional
+#print axioms Cryptopals.SEAEtaTraceDescent.fricke_trace_level_one
+#print axioms Cryptopals.SEAEtaTraceDescent.fricke_power_on_ST
+#print axioms Cryptopals.SEAEtaTraceDescent.proposed_coset_sum_eq_analytic

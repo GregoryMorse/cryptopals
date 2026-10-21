@@ -1,0 +1,4 @@
+import SEAComplexWeierstrassLaurent
+
+#print axioms Cryptopals.SEAComplexWeierstrassLaurent.normalized_weierstrassP_leading
+#print axioms Cryptopals.SEAComplexWeierstrassLaurent.normalized_derivWeierstrassP_leading

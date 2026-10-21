@@ -1,0 +1,90 @@
+import Solution4_25
+import Solution4_26
+import Solution4_27
+import Solution4_28
+import Solution4_29
+import Solution4_30
+import Solution4_31
+import Solution4_32
+
+-- MerkleDamgard
+#print axioms Cryptopals.MerkleDamgard.glue_length
+#print axioms Cryptopals.MerkleDamgard.glue_length_bounds
+#print axioms Cryptopals.MerkleDamgard.padded_length_aligned
+#print axioms Cryptopals.MerkleDamgard.padding_starts_with_marker
+#print axioms Cryptopals.MerkleDamgard.boundary_55
+#print axioms Cryptopals.MerkleDamgard.boundary_56
+#print axioms Cryptopals.MerkleDamgard.sha1_length_abc
+#print axioms Cryptopals.MerkleDamgard.md4_length_abc
+#print axioms Cryptopals.MerkleDamgard.continue_blocks
+#print axioms Cryptopals.MerkleDamgard.length_extension
+#print axioms Cryptopals.MerkleDamgard.words_big_endian
+#print axioms Cryptopals.MerkleDamgard.words_little_endian
+#print axioms Cryptopals.MerkleDamgard.blocks_append_aligned
+#print axioms Cryptopals.MerkleDamgard.continuation_bytes
+#print axioms Cryptopals.MerkleDamgard.forged_bytes_continue
+
+-- Solution4_25
+#print axioms Cryptopals.CTREdit.zero_edit_recovers
+#print axioms Cryptopals.CTREdit.zero_edit_same_length
+#print axioms Cryptopals.CTREdit.arbitrary_aes_key_recovery
+#print axioms Cryptopals.CTREdit.edit_chunk_alignment
+
+-- Solution4_26
+#print axioms Cryptopals.CTRBitflip.forged_byte_decrypts
+#print axioms Cryptopals.CTRBitflip.chosen_bytes_decrypt
+#print axioms Cryptopals.CTRBitflip.quoting_removes_metacharacters
+#print axioms Cryptopals.CTRBitflip.same_position_only
+
+-- Solution4_27
+#print axioms Cryptopals.IVKey.recover_key_equation
+#print axioms Cryptopals.IVKey.forged_cbc_recovers
+#print axioms Cryptopals.IVKey.final_plaintext_preserved
+#print axioms Cryptopals.IVKey.high_bit_flip_forces_error
+
+-- Solution4_28
+#print axioms Cryptopals.SHA1.expansion_length
+#print axioms Cryptopals.SHA1.continuation
+#print axioms Cryptopals.SHA1.prefix_mac_definition
+#print axioms Cryptopals.SHA1.abc_known_answer
+#print axioms Cryptopals.SHA1.keyed_tamper_changes_tag
+
+-- Solution4_29
+#print axioms Cryptopals.SHA1Extension.forgery_equation
+#print axioms Cryptopals.SHA1Extension.successful_guess_included
+#print axioms Cryptopals.SHA1Extension.returned_forgery_accepted
+#print axioms Cryptopals.SHA1Extension.guessed_prefix_alignment
+#print axioms Cryptopals.SHA1Extension.actual_prefix_mac_extension
+
+-- Solution4_30
+#print axioms Cryptopals.MD4.continuation
+#print axioms Cryptopals.MD4.forgery_equation
+#print axioms Cryptopals.MD4.guessed_prefix_alignment
+#print axioms Cryptopals.MD4.actual_prefix_mac_extension
+#print axioms Cryptopals.MD4.abc_known_answer
+#print axioms Cryptopals.MD4.keyed_tamper_changes_tag
+
+-- Solution4_31
+#print axioms Cryptopals.HMACTiming.state_bytes_length
+#print axioms Cryptopals.HMACTiming.normalized_key_fits
+#print axioms Cryptopals.HMACTiming.key_block_length
+#print axioms Cryptopals.HMACTiming.rfc2202_jefe
+#print axioms Cryptopals.HMACTiming.matching_prefix_length
+#print axioms Cryptopals.HMACTiming.common_prefix_delay
+#print axioms Cryptopals.HMACTiming.prefix_count_bounded
+#print axioms Cryptopals.HMACTiming.full_prefix_iff_equal
+#print axioms Cryptopals.HMACTiming.best_ge_initial
+#print axioms Cryptopals.HMACTiming.best_ge_member
+#print axioms Cryptopals.HMACTiming.best_recovers_unique
+#print axioms Cryptopals.HMACTiming.correct_next_byte_slower
+#print axioms Cryptopals.HMACTiming.recover_next_byte
+
+-- Solution4_32
+#print axioms Cryptopals.NoisyTiming.paired_baseline_cancels
+#print axioms Cryptopals.NoisyTiming.constant_samples_median
+#print axioms Cryptopals.NoisyTiming.median_majority_bounds
+#print axioms Cryptopals.NoisyTiming.separated_scores_recover
+#print axioms Cryptopals.NoisyTiming.bounded_score_error_separates
+#print axioms Cryptopals.NoisyTiming.median_certificate_recovers
+#print axioms Cryptopals.NoisyTiming.majority_samples_recover
+#print axioms Cryptopals.NoisyTiming.zero_signal_cannot_separate

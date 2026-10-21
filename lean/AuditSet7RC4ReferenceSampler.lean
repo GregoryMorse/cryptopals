@@ -1,0 +1,8 @@
+import RC4ReferenceSampler
+
+#print axioms Cryptopals.RC4ReferenceSampler.product_byte_sequence_law
+#print axioms Cryptopals.RC4ReferenceSampler.selected_law_eq_output
+#print axioms Cryptopals.RC4ReferenceSampler.uniform_run_product_marginal
+#print axioms Cryptopals.RC4ReferenceSampler.event_mass_eq_measure_real
+#print axioms Cryptopals.RC4ReferenceSampler.uniform_key_guarded_wrong_or_no_certificate_129
+#print axioms Cryptopals.RC4ReferenceSampler.uniform_array_attack_wrong_or_no_certificate_129

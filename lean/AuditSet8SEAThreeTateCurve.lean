@@ -1,0 +1,31 @@
+import SEAThreeTateCurve
+
+#print axioms Cryptopals.SEAThreeTateCurve.tate_curve_discriminant
+#print axioms Cryptopals.SEAThreeTateCurve.tate_curve_c4
+#print axioms Cryptopals.SEAThreeTateCurve.tate_curve_is_elliptic
+#print axioms Cryptopals.SEAThreeTateCurve.tate_origin_nonsingular
+#print axioms Cryptopals.SEAThreeTateCurve.tate_origin_ne_zero
+#print axioms Cryptopals.SEAThreeTateCurve.tate_origin_double
+#print axioms Cryptopals.SEAThreeTateCurve.tate_origin_order_three
+#print axioms Cryptopals.SEAThreeTateCurve.tate_source_x_zero
+#print axioms Cryptopals.SEAThreeTateCurve.tate_curve_j
+#print axioms Cryptopals.SEAThreeTateCurve.tate_curve_j_eq_sourceJ
+#print axioms Cryptopals.SEAThreeTateCurve.tate_quotient_candidate_discriminant
+#print axioms Cryptopals.SEAThreeTateCurve.tate_quotient_candidate_c4
+#print axioms Cryptopals.SEAThreeTateCurve.tate_quotient_candidate_is_elliptic
+#print axioms Cryptopals.SEAThreeTateCurve.tate_quotient_candidate_j
+#print axioms Cryptopals.SEAThreeTateCurve.tate_quotient_candidate_j_eq_quotientJ
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_numerator_identity
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_x_relation
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_differential_numerator
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_maps_equation
+#print axioms Cryptopals.SEAThreeTateCurve.tate_secant_slopes
+#print axioms Cryptopals.SEAThreeTateCurve.tate_secant_coordinates
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_x_secant_identity
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_y_secant_identity
+#print axioms Cryptopals.SEAThreeTateCurve.tate_velu_is_secant_sum
+#print axioms Cryptopals.SEAThreeTateCurve.eta_root_has_tate_model
+#print axioms Cryptopals.SEAThreeTateCurve.eta_root_has_order_three_model
+#print axioms Cryptopals.SEAThreeTateCurve.eta_root_has_velu_j_pair
+#print axioms Cryptopals.SEAThreeTateCurve.eta_root_matches_source_with_cube
+#print axioms Cryptopals.SEAThreeTateCurve.eta_root_matches_source

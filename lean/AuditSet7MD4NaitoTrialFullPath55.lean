@@ -1,0 +1,5 @@
+import MD4NaitoTrialFullPath55
+
+#print axioms Cryptopals.MD4NaitoTrialFullPath55.indexed_trial_preserves_first_124_conditions
+#print axioms Cryptopals.MD4NaitoTrialFullPath55.source_all_trials_satisfy_first_124
+#print axioms Cryptopals.MD4NaitoTrialFullPath55.source_all_trials_full_path_iff_tail

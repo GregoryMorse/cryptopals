@@ -1,0 +1,276 @@
+{
+  "recordedAtUtc": "2026-10-16T03:20:38.938675+00:00",
+  "passed": true,
+  "scope": "Whole cyclic x-kernel identification, derived division-polynomial divisibility, actual quotient root set and normalized coordinate constant, Frobenius stability and complete signed eigenvalue mathematics; literal quotient source and global eta/derivative/series identification remain separate",
+  "modules": [
+    "SEAElkiesCyclicKernel",
+    "SEAElkiesKernelIdentification",
+    "SEAElkiesNormalizedQuotient",
+    "SEAElkiesSignedKernel"
+  ],
+  "sourceSha256": {
+    "outputs/research/tauceti-sea/SEAElkiesCyclicKernel.lean": "aae6159407216b488610c316290036c2fced4e3f37b0a33d84776bc00fc94546",
+    "outputs/research/tauceti-sea/SEAElkiesKernelIdentification.lean": "a46e1fd9e6c7460fb154242c6b34c59ecde8cf2ff9c2afaf9509bb3fc47e076f",
+    "outputs/research/tauceti-sea/SEAElkiesNormalizedQuotient.lean": "e095ebefa2b070976f4ac321cae82770396886db868511f31f83e55d77ad8690",
+    "outputs/research/tauceti-sea/SEAElkiesSignedKernel.lean": "07901105282980d22a6de1131175ccba00f1f6704683316883d5b84803de27a2"
+  },
+  "compilerMeasurements": {
+    "SEAElkiesCyclicKernel": {
+      "module": "SEAElkiesCyclicKernel",
+      "sourceSha256": "aae6159407216b488610c316290036c2fced4e3f37b0a33d84776bc00fc94546",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 9.3,
+      "peakObservedWorkingSetMiB": 1789.61,
+      "peakObservedPrivateCommitMiB": 4056.27
+    },
+    "SEAElkiesKernelIdentification": {
+      "module": "SEAElkiesKernelIdentification",
+      "sourceSha256": "a46e1fd9e6c7460fb154242c6b34c59ecde8cf2ff9c2afaf9509bb3fc47e076f",
+      "memoryCapMiB": 2048,
+      "returncode": 0,
+      "wallSeconds": 17.43,
+      "peakObservedWorkingSetMiB": 2052.77,
+      "peakObservedPrivateCommitMiB": 4877.1
+    },
+    "SEAElkiesNormalizedQuotient": {
+      "module": "SEAElkiesNormalizedQuotient",
+      "sourceSha256": "e095ebefa2b070976f4ac321cae82770396886db868511f31f83e55d77ad8690",
+      "memoryCapMiB": 2304,
+      "returncode": 0,
+      "wallSeconds": 10.43,
+      "peakObservedWorkingSetMiB": 2077.12,
+      "peakObservedPrivateCommitMiB": 4923.74
+    },
+    "SEAElkiesSignedKernel": {
+      "module": "SEAElkiesSignedKernel",
+      "sourceSha256": "07901105282980d22a6de1131175ccba00f1f6704683316883d5b84803de27a2",
+      "memoryCapMiB": 2304,
+      "returncode": 0,
+      "wallSeconds": 10.29,
+      "peakObservedWorkingSetMiB": 2057.62,
+      "peakObservedPrivateCommitMiB": 4880.2
+    }
+  },
+  "auditCompiler": {
+    "module": "SEACyclicKernelAudit",
+    "sourceSha256": "24ed2066537c4709b389b873404c694ded83a050f2c067c575cd7b0f6b24ca6f",
+    "memoryCapMiB": 2304,
+    "returncode": 0,
+    "wallSeconds": 10.4,
+    "peakObservedWorkingSetMiB": 2037.12,
+    "peakObservedPrivateCommitMiB": 4909.01
+  },
+  "failedCapExperiments": {
+    "SEAElkiesSignedKernel": {
+      "memoryCapMiB": 2048,
+      "returncode": 1,
+      "reason": "excessive memory consumption at interpreter",
+      "peakObservedWorkingSetMiB": 2048.5
+    }
+  },
+  "dependencies": {
+    "Cryptopals.SEAElkiesCyclicKernel.half_point_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.half_point_ne_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.half_points_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.half_abscissas_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.complementary_multiples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_nonzero_iff_half_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_kernel_monic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_kernel_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.checked_closure_identifies_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_kernel_root_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.coordinate_sum_from_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.sum_cyclic_representatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_subgroup_coordinate_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.all_points_sum_is_twice_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.transport_cyclic_membership": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.transport_cyclic_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesCyclicKernel.cyclic_kernel_divides_of_vanishing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.abscissa_agrees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.abscissa_fibers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.checked_kernel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.checked_kernel_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.checked_kernel_subleading_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.checked_kernel_full_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.root_supplies_exact_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.checked_factor_supplies_cyclic_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.cyclic_kernel_divides_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.accepted_kernel_divides_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesKernelIdentification.accepted_signed_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesNormalizedQuotient.checked_kernel_base_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesNormalizedQuotient.checked_quotient_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesNormalizedQuotient.accepted_kernel_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesNormalizedQuotient.checked_velu_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesNormalizedQuotient.checked_velu_pullback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.cyclic_eigenvalue_propagates": [
+      "propext"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.signed_eigenvalue_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.prime_field_root_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.short_curve_abscissa_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.prime_field_kernel_frobenius_stable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.checked_kernel_has_signed_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.checked_half_scan_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Cryptopals.SEAElkiesSignedKernel.accepted_kernel_signed_trace_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+import MD4ExecutableFixture55
+
+#print axioms Cryptopals.MD4ExecutableFixture55.source_program_fixture_exact
+#print axioms Cryptopals.MD4ExecutableFixture55.source_program_fixture_finds_collision

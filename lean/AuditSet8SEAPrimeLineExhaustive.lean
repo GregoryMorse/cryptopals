@@ -1,0 +1,4 @@
+import SEAPrimeLineExhaustive
+
+#print axioms Cryptopals.SEAPrimeLineExhaustive.line_le_of_mem
+#print axioms Cryptopals.SEAPrimeLineExhaustive.prime_card_subgroup_is_line

@@ -1,0 +1,12 @@
+import SEAAtkinDegreeController
+
+#print axioms Cryptopals.SEAAtkinDegreeController.mem_order_list_iff
+#print axioms Cryptopals.SEAAtkinDegreeController.scan_some
+#print axioms Cryptopals.SEAAtkinDegreeController.proper_guard_all_primes
+#print axioms Cryptopals.SEAAtkinDegreeController.proper_guard_iff_prime_factors
+#print axioms Cryptopals.SEAAtkinDegreeController.fast_degree_model_eq_source
+#print axioms Cryptopals.SEAAtkinDegreeController.source_degree_some
+#print axioms Cryptopals.SEAAtkinDegreeController.source_degree_return_root_orbit
+#print axioms Cryptopals.SEAAtkinDegreeController.fast_degree_return_root_orbit
+#print axioms Cryptopals.SEAAtkinDegreeController.source_degree_return_retains_actual_trace
+#print axioms Cryptopals.SEAAtkinDegreeController.fast_degree_return_retains_actual_trace

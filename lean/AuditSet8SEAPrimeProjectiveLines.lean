@@ -1,0 +1,9 @@
+import SEAPrimeProjectiveLines
+
+#print axioms Cryptopals.SEAPrimeProjectiveLines.coordinate_representative
+#print axioms Cryptopals.SEAPrimeProjectiveLines.coordinate_scale
+#print axioms Cryptopals.SEAPrimeProjectiveLines.normalize
+#print axioms Cryptopals.SEAPrimeProjectiveLines.representative_nonzero
+#print axioms Cryptopals.SEAPrimeProjectiveLines.representative_unique
+#print axioms Cryptopals.SEAPrimeProjectiveLines.same_line_iff_coordinate_eq
+#print axioms Cryptopals.SEAPrimeProjectiveLines.directions_card

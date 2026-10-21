@@ -1,0 +1,20 @@
+import MD4C5M14Tail55
+
+#print axioms Cryptopals.MD4C5M14Tail55.checked31_preserves_a5_source_bits
+
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_keeps_prefix14
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_keeps_outside_word
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_keeps_c4
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_keeps_b4
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_keeps_a5
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_preserves_shields
+#print axioms Cryptopals.MD4C5M14Tail55.shields_and_carry_prepare_table3
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_prepares_table3
+#print axioms Cryptopals.MD4C5M14Tail55.correct31_checked_output_meets_target
+#print axioms Cryptopals.MD4C5M14Tail55.correct31_checked_accepts_prepared
+#print axioms Cryptopals.MD4C5M14Tail55.signed_tail_then_checked31_accepts
+#print axioms Cryptopals.MD4C5M14Tail55.table3_preserves_prior_c5_bit
+#print axioms Cryptopals.MD4C5M14Tail55.checked31_preserves_prior_c5_target
+#print axioms Cryptopals.MD4C5M14Tail55.checked31_preserves_d5_bit18_target
+#print axioms Cryptopals.MD4C5M14Tail55.checked31_preserves_d5_high_target
+#print axioms Cryptopals.MD4C5M14Tail55.checked_c5_suffix_after_complete_d5

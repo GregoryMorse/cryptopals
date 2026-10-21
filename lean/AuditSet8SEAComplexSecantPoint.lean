@@ -1,0 +1,5 @@
+import SEAComplexSecantPoint
+
+#print axioms Cryptopals.SEAComplexSecantPoint.normalized_secant_slope_eq_curve_slope
+#print axioms Cryptopals.SEAComplexSecantPoint.normalized_secant_curve_equation
+#print axioms Cryptopals.SEAComplexSecantPoint.normalized_secant_point_eq_curve_sum

@@ -1,0 +1,3 @@
+import Fault66CanonicalPoint
+
+#print axioms Cryptopals.FaultOracle.canonical_point_from_x_of_square

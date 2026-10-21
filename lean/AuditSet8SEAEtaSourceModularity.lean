@@ -1,0 +1,18 @@
+import SEAEtaSourceModularity
+
+#print axioms Cryptopals.SEAEtaModThree.exponent_mul
+#print axioms Cryptopals.SEAEtaModThree.eta_four_eq_finite
+#print axioms Cryptopals.SEAEtaModThree.eta_four_congruent
+#print axioms Cryptopals.SEAEtaModThree.source_quotient_gamma0_modulus_three
+#print axioms Cryptopals.SEAEtaModSix.eta_two_congruent_mod_six
+#print axioms Cryptopals.SEAEtaModSix.source_quotient_gamma0_level_seven
+#print axioms Cryptopals.SEAEtaModFour.exponent_mul
+#print axioms Cryptopals.SEAEtaModFour.root_eq_I
+#print axioms Cryptopals.SEAEtaModFour.eta_three_eq_finite
+#print axioms Cryptopals.SEAEtaModFour.eta_three_congruent
+#print axioms Cryptopals.SEAEtaModFour.source_quotient_gamma0_level_five
+#print axioms Cryptopals.SEAEtaModTwelve.eta_square_congruent_mod_twelve
+#print axioms Cryptopals.SEAEtaModTwelve.source_quotient_gamma0_level_thirteen
+#print axioms Cryptopals.SEAEtaSourceModularity.source_character_factors
+#print axioms Cryptopals.SEAEtaSourceModularity.source_eta_factor_one
+#print axioms Cryptopals.SEAEtaSourceModularity.source_quotient_gamma0

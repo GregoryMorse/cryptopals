@@ -1,0 +1,5 @@
+import SchoofPsi13Initial
+
+#print axioms Cryptopals.SchoofPsi13Initial.classical_psi13_six_seven_cross
+#print axioms Cryptopals.SchoofPsi13Initial.classical_psi13_root_iff_six_seven_x
+#print axioms Cryptopals.SchoofPsi13Initial.psi13_root_implies_thirteen_torsion_of_coordinate_formulas

@@ -1,0 +1,192 @@
+import Solution6_41
+import RSABlindingPrime
+import Solution6_42
+import SignatureForgeryConcrete
+import Solution6_43
+import DSAConcrete43
+import Solution6_44
+import DSAConcrete44
+import Solution6_45
+import DSAConcrete45
+import Solution6_46
+import RSAParityExact
+import RSAParityPrime
+import Solution6_47
+import PaddingOracleHistory
+import PaddingOracleConcrete47
+import Solution6_48
+
+-- DSAAlgebra
+#print axioms Cryptopals.DSAAlgebra.congruent_add
+#print axioms Cryptopals.DSAAlgebra.congruent_sub
+#print axioms Cryptopals.DSAAlgebra.congruent_mul
+#print axioms Cryptopals.DSAAlgebra.canonical_unique
+#print axioms Cryptopals.DSAAlgebra.inverse_cancels
+#print axioms Cryptopals.DSAAlgebra.signing_equation
+
+-- PaddingIntervals
+#print axioms Cryptopals.PaddingIntervals.leading_bytes_interval
+#print axioms Cryptopals.PaddingIntervals.ceiling_division
+#print axioms Cryptopals.PaddingIntervals.refinement_exact
+#print axioms Cryptopals.PaddingIntervals.refinement_preserves
+#print axioms Cryptopals.PaddingIntervals.refinement_subset
+#print axioms Cryptopals.PaddingIntervals.quotient_bounds
+#print axioms Cryptopals.PaddingIntervals.bounded_multiplier_search
+#print axioms Cryptopals.PaddingIntervals.euclidean_quotient_witness
+#print axioms Cryptopals.PaddingIntervals.prefix_interval
+#print axioms Cryptopals.PaddingIntervals.singleton_recovers
+
+-- Solution6_41
+#print axioms Cryptopals.RSABlinding.blinded_decryption
+#print axioms Cryptopals.RSABlinding.inverse_unblinds
+#print axioms Cryptopals.RSABlinding.recover
+#print axioms Cryptopals.RSABlinding.concrete_recover
+#print axioms Cryptopals.RSABlinding.hashed_replay_rejected
+#print axioms Cryptopals.RSABlinding.sample_fingerprints_differ
+#print axioms Cryptopals.RSABlinding.replay_rejected
+#print axioms Cryptopals.RSABlinding.fresh_ciphertext_decrypted
+#print axioms Cryptopals.RSABlinding.replay_filter_bypassed
+
+-- Solution6_42
+#print axioms Cryptopals.SignatureForgery.suffix_ignored
+#print axioms Cryptopals.SignatureForgery.strict_rejects_garbage
+#print axioms Cryptopals.SignatureForgery.exact_block_accepted
+#print axioms Cryptopals.SignatureForgery.ceiling_cube_above
+#print axioms Cryptopals.SignatureForgery.cube_forgery_window
+#print axioms Cryptopals.SignatureForgery.prefix_window_allows_suffix
+#print axioms Cryptopals.SignatureForgery.rounded_cube_example
+#print axioms Cryptopals.SignatureForgery.hi_mom_sha1
+#print axioms Cryptopals.SignatureForgery.header_length
+#print axioms Cryptopals.SignatureForgery.strict_length
+#print axioms Cryptopals.SignatureForgery.header_from_sha1
+#print axioms Cryptopals.SignatureForgery.strict_from_sha1
+#print axioms Cryptopals.SignatureForgery.candidate_geometry
+#print axioms Cryptopals.SignatureForgery.concrete_prefix_accepted
+#print axioms Cryptopals.SignatureForgery.concrete_strict_rejected
+
+-- Solution6_43
+#print axioms Cryptopals.SmallNonceDSA.private_recovery_congruence
+#print axioms Cryptopals.SmallNonceDSA.private_recovery_exact
+#print axioms Cryptopals.SmallNonceDSA.search_contains_small_nonce
+#print axioms Cryptopals.SmallNonceDSA.published_r_inverse
+#print axioms Cryptopals.SmallNonceDSA.published_recovery
+#print axioms Cryptopals.SmallNonceDSA.published_message_sha1
+#print axioms Cryptopals.SmallNonceDSA.published_fingerprint
+#print axioms Cryptopals.SmallNonceDSA.nonce_generates_r
+#print axioms Cryptopals.SmallNonceDSA.recovered_key_matches_public
+#print axioms Cryptopals.SmallNonceDSA.hash_integer_from_digest
+#print axioms Cryptopals.SmallNonceDSA.published_signing_equation
+#print axioms Cryptopals.SmallNonceDSA.published_s_inverse
+#print axioms Cryptopals.SmallNonceDSA.published_signature_verifies
+
+-- Solution6_44
+#print axioms Cryptopals.RepeatedNonceDSA.subtract_signatures
+#print axioms Cryptopals.RepeatedNonceDSA.nonce_recovery_congruence
+#print axioms Cryptopals.RepeatedNonceDSA.nonce_recovery_exact
+#print axioms Cryptopals.RepeatedNonceDSA.equal_signatures_no_inverse
+#print axioms Cryptopals.RepeatedNonceDSA.small_repeated_nonce
+#print axioms Cryptopals.RepeatedNonceDSA.first_message_sha1
+#print axioms Cryptopals.RepeatedNonceDSA.second_message_sha1
+#print axioms Cryptopals.RepeatedNonceDSA.private_fingerprint
+#print axioms Cryptopals.RepeatedNonceDSA.first_hash_integer
+#print axioms Cryptopals.RepeatedNonceDSA.second_hash_integer
+#print axioms Cryptopals.RepeatedNonceDSA.published_r_inverse
+#print axioms Cryptopals.RepeatedNonceDSA.first_signing_equation
+#print axioms Cryptopals.RepeatedNonceDSA.second_signing_equation
+#print axioms Cryptopals.RepeatedNonceDSA.difference_inverse
+#print axioms Cryptopals.RepeatedNonceDSA.published_nonce_recovery
+#print axioms Cryptopals.RepeatedNonceDSA.published_private_recovery
+#print axioms Cryptopals.RepeatedNonceDSA.nonce_generates_shared_r
+#print axioms Cryptopals.RepeatedNonceDSA.recovered_key_matches_public
+#print axioms Cryptopals.RepeatedNonceDSA.first_s_inverse
+#print axioms Cryptopals.RepeatedNonceDSA.second_s_inverse
+#print axioms Cryptopals.RepeatedNonceDSA.first_signature_verifies
+#print axioms Cryptopals.RepeatedNonceDSA.second_signature_verifies
+
+-- Solution6_45
+#print axioms Cryptopals.DSAParameterTampering.zero_generator_r
+#print axioms Cryptopals.DSAParameterTampering.zero_generator_verifier
+#print axioms Cryptopals.DSAParameterTampering.one_mod_p
+#print axioms Cryptopals.DSAParameterTampering.magic_signature_hash_independent
+#print axioms Cryptopals.DSAParameterTampering.magic_signature_equation
+#print axioms Cryptopals.DSAParameterTampering.magic_verification_exponent
+#print axioms Cryptopals.DSAParameterTampering.zero_rejected
+#print axioms Cryptopals.DSAParameterTampering.one_rejected
+#print axioms Cryptopals.DSAParameterTampering.p_plus_one_rejected
+#print axioms Cryptopals.DSAParameterTampering.zero_exponent_exception
+#print axioms Cryptopals.DSAParameterTampering.small_magic_signature
+#print axioms Cryptopals.DSAParameterTampering.hello_sha1
+#print axioms Cryptopals.DSAParameterTampering.goodbye_sha1
+#print axioms Cryptopals.DSAParameterTampering.hello_hash_integer
+#print axioms Cryptopals.DSAParameterTampering.goodbye_hash_integer
+#print axioms Cryptopals.DSAParameterTampering.public_from_private
+#print axioms Cryptopals.DSAParameterTampering.zero_signature_from_nonce
+#print axioms Cryptopals.DSAParameterTampering.zero_signature_inverse
+#print axioms Cryptopals.DSAParameterTampering.zero_hello_exponent
+#print axioms Cryptopals.DSAParameterTampering.zero_goodbye_exponent
+#print axioms Cryptopals.DSAParameterTampering.zero_hello_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_goodbye_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_not_universal
+#print axioms Cryptopals.DSAParameterTampering.magic_r_from_public
+#print axioms Cryptopals.DSAParameterTampering.magic_s_from_z
+#print axioms Cryptopals.DSAParameterTampering.magic_s_inverse
+#print axioms Cryptopals.DSAParameterTampering.magic_verifier_exponent
+#print axioms Cryptopals.DSAParameterTampering.magic_any_hash
+#print axioms Cryptopals.DSAParameterTampering.magic_hello_accepted
+#print axioms Cryptopals.DSAParameterTampering.magic_goodbye_accepted
+
+-- Solution6_46
+#print axioms Cryptopals.RSAParity.parity_doubling
+#print axioms Cryptopals.RSAParity.lower_half_preserves
+#print axioms Cryptopals.RSAParity.upper_half_preserves
+#print axioms Cryptopals.RSAParity.numerator_width_preserved
+#print axioms Cryptopals.RSAParity.interval_isolates_integer
+#print axioms Cryptopals.RSAParity.composite_modulus_suffices
+#print axioms Cryptopals.RSAParity.even_modulus_fails
+#print axioms Cryptopals.RSAParityExact.parity_of_quotient
+#print axioms Cryptopals.RSAParityExact.quotient_double
+#print axioms Cryptopals.RSAParityExact.even_step
+#print axioms Cryptopals.RSAParityExact.odd_step
+#print axioms Cryptopals.RSAParityExact.ciphertext_next
+#print axioms Cryptopals.RSAParityExact.decrypted_ciphertext_at
+#print axioms Cryptopals.RSAParityExact.initial_bounds
+#print axioms Cryptopals.RSAParityExact.step_bounds
+#print axioms Cryptopals.RSAParityExact.run_bounds
+#print axioms Cryptopals.RSAParityExact.run_denominator
+#print axioms Cryptopals.RSAParityExact.exact_width
+#print axioms Cryptopals.RSAParityExact.run_width
+#print axioms Cryptopals.RSAParityExact.exact_bounds_contains
+#print axioms Cryptopals.RSAParityExact.narrow_interval_unique
+#print axioms Cryptopals.RSAParityExact.run_recovers
+#print axioms Cryptopals.RSAParityExact.rsa_roundtrip_reduced
+#print axioms Cryptopals.RSAParityExact.rsa_parity_oracle_at
+
+-- Solution6_47
+#print axioms Cryptopals.SimplePaddingOracle.conforming_initial_interval
+#print axioms Cryptopals.SimplePaddingOracle.oracle_refinement_keeps_plaintext
+#print axioms Cryptopals.SimplePaddingOracle.strict_separator_not_implied
+#print axioms Cryptopals.SimplePaddingOracle.exact_single_interval_example
+
+-- PaddingOracleHistory
+#print axioms Cryptopals.PaddingOracleHistory.candidate_after_iff
+#print axioms Cryptopals.PaddingOracleHistory.initial_represents
+#print axioms Cryptopals.PaddingOracleHistory.advance_represents
+#print axioms Cryptopals.PaddingOracleHistory.singleton_representation_recovers
+
+-- PaddingOracleConcrete47
+#print axioms Cryptopals.SimplePaddingOracle.fixture_modulus
+#print axioms Cryptopals.SimplePaddingOracle.fixture_rsa_exponent_relation
+#print axioms Cryptopals.SimplePaddingOracle.fixture_ciphertext
+#print axioms Cryptopals.SimplePaddingOracle.fixture_decrypts
+#print axioms Cryptopals.SimplePaddingOracle.fixture_prefix
+#print axioms Cryptopals.SimplePaddingOracle.fixture_bytes_decode
+#print axioms Cryptopals.SimplePaddingOracle.fixture_padding_structure
+#print axioms Cryptopals.SimplePaddingOracle.fixture_message
+
+-- Solution6_48
+#print axioms Cryptopals.CompletePaddingOracle.refinement_union_preserves
+#print axioms Cryptopals.CompletePaddingOracle.merge_adjacent_exact
+#print axioms Cryptopals.CompletePaddingOracle.discard_empty_interval
+#print axioms Cryptopals.CompletePaddingOracle.singleton_union_recovers
+#print axioms Cryptopals.CompletePaddingOracle.remove_initial_blinding
+#print axioms Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate

@@ -1,0 +1,12 @@
+import SchoofPsi17FrobeniusTrace
+import SchoofPsi17TraceSelection
+
+/-! Trust audit for the source-shaped 17-torsion Frobenius calculation,
+    geometric group equation, and resulting matrix residue. -/
+#print axioms Cryptopals.SchoofPsi17ScanMeaning.scan_same_point_at_root
+#print axioms Cryptopals.SchoofPsi17GeometricScan.geometric_scan_on_classical_root
+#print axioms Cryptopals.SchoofPsi17FullScan.published_seventeen_torsion_scan
+#print axioms Cryptopals.SchoofPsi17FrobeniusTrace.published_seventeen_torsion_matrix_trace
+#print axioms Cryptopals.SchoofPsi17TraceSelection.published_geometric_trace_scan_singleton
+#print axioms Cryptopals.SchoofPsi17TraceSelection.published_incremental_trace_scan_singleton
+#print axioms Cryptopals.SchoofPsi17TraceSelection.published_projective_trace_scan_singleton

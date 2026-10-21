@@ -1,0 +1,3 @@
+import ConcreteFault66RecoveryGoal
+
+#print axioms Cryptopals.ConcreteFault66RecoveryGoal.official_recovery_of_accepted_receipts

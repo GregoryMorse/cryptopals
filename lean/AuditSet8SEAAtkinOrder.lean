@@ -1,0 +1,6 @@
+import SEAAtkinOrder
+
+#print axioms Cryptopals.SEAAtkinOrder.projective_power_eq_one
+#print axioms Cryptopals.SEAAtkinOrder.projective_order_eq_orderOf
+#print axioms Cryptopals.SEAAtkinOrder.prime_divisor_test_exact
+#print axioms Cryptopals.SEAAtkinOrder.companion_test_complete

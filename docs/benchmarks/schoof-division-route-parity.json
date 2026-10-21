@@ -1,0 +1,857 @@
+{
+  "cases": [
+    {
+      "field": "5",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "5",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "5",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "5",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "5",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "5",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "5",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "5",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "5",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "7",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "7",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "7",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "7",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "7",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "7",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "7",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "7",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "7",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "11",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "11",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 0
+    },
+    {
+      "field": "11",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "11",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "11",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 56
+    },
+    {
+      "field": "11",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "11",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "11",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 1
+    },
+    {
+      "field": "11",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "101",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "101",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "101",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "101",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "101",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "101",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "101",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "101",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "101",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "1009",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "1009",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "1009",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "1009",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "1009",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "1009",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "1009",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "1009",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "1009",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 0,
+      "b": 0,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 0,
+      "b": 0,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 0,
+      "b": 0,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 2,
+      "b": 3,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 2,
+      "b": 3,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": 2,
+      "b": 3,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 1,
+      "coefficientCount": 1
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 5,
+      "coefficientCount": 13
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 7,
+      "coefficientCount": 25
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 13,
+      "coefficientCount": 85
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 17,
+      "coefficientCount": 145
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 23,
+      "coefficientCount": 265
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 29,
+      "coefficientCount": 421
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 31,
+      "coefficientCount": 481
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 37,
+      "coefficientCount": 685
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 41,
+      "coefficientCount": 841
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 43,
+      "coefficientCount": 925
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 47,
+      "coefficientCount": 1105
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 53,
+      "coefficientCount": 1405
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 11279326,
+      "index": 59,
+      "coefficientCount": 1741
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 1,
+      "coefficientCount": 1
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 5,
+      "coefficientCount": 13
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 7,
+      "coefficientCount": 25
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 13,
+      "coefficientCount": 85
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 17,
+      "coefficientCount": 145
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 23,
+      "coefficientCount": 265
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 29,
+      "coefficientCount": 421
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 31,
+      "coefficientCount": 481
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 37,
+      "coefficientCount": 685
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 41,
+      "coefficientCount": 841
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 43,
+      "coefficientCount": 925
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 47,
+      "coefficientCount": 1105
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 53,
+      "coefficientCount": 1405
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 210,
+      "index": 59,
+      "coefficientCount": 1741
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 1,
+      "coefficientCount": 1
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 5,
+      "coefficientCount": 13
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 7,
+      "coefficientCount": 25
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 13,
+      "coefficientCount": 85
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 17,
+      "coefficientCount": 145
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 23,
+      "coefficientCount": 265
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 29,
+      "coefficientCount": 421
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 31,
+      "coefficientCount": 481
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 37,
+      "coefficientCount": 685
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 41,
+      "coefficientCount": 841
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 43,
+      "coefficientCount": 925
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 47,
+      "coefficientCount": 1105
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 53,
+      "coefficientCount": 1405
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 504,
+      "index": 59,
+      "coefficientCount": 1741
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 1,
+      "coefficientCount": 1
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 3,
+      "coefficientCount": 5
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 5,
+      "coefficientCount": 13
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 7,
+      "coefficientCount": 25
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 11,
+      "coefficientCount": 61
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 13,
+      "coefficientCount": 85
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 17,
+      "coefficientCount": 145
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 19,
+      "coefficientCount": 181
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 23,
+      "coefficientCount": 265
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 29,
+      "coefficientCount": 421
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 31,
+      "coefficientCount": 481
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 37,
+      "coefficientCount": 685
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 41,
+      "coefficientCount": 841
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 43,
+      "coefficientCount": 925
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 47,
+      "coefficientCount": 1105
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 53,
+      "coefficientCount": 1405
+    },
+    {
+      "field": "233970423115425145524320034830162017933",
+      "a": -95051,
+      "b": 727,
+      "index": 59,
+      "coefficientCount": 1741
+    }
+  ],
+  "passed": true,
+  "routes": [
+    "Python tagged",
+    "Python division-free",
+    "C# tagged",
+    "C# division-free"
+  ],
+  "publishedCurvesThrough59": true,
+  "additionalWallSeconds": 24.77,
+  "scope": "Exact coefficient parity across Python tagged/division-free and C# tagged/division-free routes; not a full point-count or probability certification",
+  "sourceSha256": {
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Runner.cs": "a36f02c246372bf22cf5258ee3280660facabfbfd15164c0e2108ea3669c6502",
+    "CSharp/Set8/Checks.cs": "c79f7efd2f11ad7119edd8ada3ad5021da9da15d0b83f84128f34988ec377c08",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0"
+  },
+  "testedAssemblySha256": "98852bd9500e414b6795db82dcdf91bfaafd4d70574348d745d09667b3a9f3a3",
+  "recordedAtUtc": "2026-10-15T22:42:19.831407+00:00"
+}

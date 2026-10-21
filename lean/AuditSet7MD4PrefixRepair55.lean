@@ -1,0 +1,11 @@
+import MD4PrefixRepair55
+
+#print axioms Cryptopals.MD4PrefixRepair55.repair_succ
+#print axioms Cryptopals.MD4PrefixRepair55.repair_preserves_first_step
+#print axioms Cryptopals.MD4PrefixRepair55.repair_forces_targets
+#print axioms Cryptopals.MD4PrefixRepair55.repair_m0_retains_new_first_step
+#print axioms Cryptopals.MD4PrefixRepair55.repair_m0_restores_next_four_outputs
+#print axioms Cryptopals.MD4PrefixRepair55.repair_m0_rejoins_after_m4
+#print axioms Cryptopals.MD4PrefixRepair55.repair_keeps_later_words
+#print axioms Cryptopals.MD4PrefixRepair55.repair_m0_keeps_later_words
+#print axioms Cryptopals.MD4PrefixRepair55.repair_m0_preserves_rest_of_first_round

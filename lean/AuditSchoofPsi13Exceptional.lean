@@ -1,0 +1,8 @@
+import SchoofPsi13Exceptional
+
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi13_at_vertical
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi13_root_nonvertical
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi5_root_psi6_nonzero
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi13_root_psi6_nonzero
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi13_root_six_denominator_nonzero
+#print axioms Cryptopals.SchoofPsi13Exceptional.psi13_root_psi3_nonzero

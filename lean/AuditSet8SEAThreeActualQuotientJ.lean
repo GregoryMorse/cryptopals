@@ -1,0 +1,3 @@
+import SEAThreeActualQuotientJ
+
+#print axioms Cryptopals.SEAThreeActualQuotientJ.actual_three_quotient_j

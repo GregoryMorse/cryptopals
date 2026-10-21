@@ -1,0 +1,5 @@
+import SEAElkiesVeluDerivativeResidual
+
+#print axioms Cryptopals.SEAElkiesVeluDerivativeResidual.rational_pair_derivative_residual
+#print axioms Cryptopals.SEAElkiesVeluDerivativeResidual.rational_pair_derivation_residual
+#print axioms Cryptopals.SEAElkiesVeluDerivativeResidual.rational_kernel_derivation_residual
