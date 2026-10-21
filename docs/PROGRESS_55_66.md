@@ -366,8 +366,9 @@ integrated `-M2048` Lean audits show only foundational axioms. Python's
 exhaustive small-system and malformed-certificate tests pass, C# builds, and
 its complete 8.64 run still recovers in 74 rounds and 49,108 queries.
 Python's full 8.64/8.65 and alternate-victim regression passes. C# 8.65
-passes with the expected NIST-caveat fallback and recovered authentication
-key. Challenge 66's focused Python tests and C# official run also pass:
+passes with the fallback expressly permitted by Challenge 65 and recovers
+the authentication key. Challenge 66's focused Python tests and C# official
+run also pass:
 the latter recovers the scalar with 79 queries and 3,557 screened points.
 Literal refinement of the Python/C# bit-scan loops to Lean's proved mask
 fold and universal solver success remain open.

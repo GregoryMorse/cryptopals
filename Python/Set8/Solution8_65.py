@@ -234,7 +234,7 @@ def main() -> None:
     attempt = result.affine_attempt
     print(f"Affine T*d=t rows forced: {attempt.forced_rows}")
     print(f"Unique length-extension tweak accepted: {attempt.accepted}")
-    print(f"NIST-caveat fallback used: {result.used_fallback}")
+    print(f"Challenge 64 fallback forgery used: {result.used_fallback}")
     print(f"Recovered GCM authentication key: {result.recovered:032x}")
 
 

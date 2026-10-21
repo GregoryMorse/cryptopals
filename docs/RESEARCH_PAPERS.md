@@ -2833,6 +2833,15 @@ endianness and coordinate conventions explicitly.
 | 66 official | Artificial operation-fault attack, trace mathematics, Lean bounded-scan soundness/completeness, and a 30-stage manual-SHA-256 host receipt for the fixed challenge secret. The kernel now verifies every targeted fault and no-fault operation, canonical point lift, classifier and accepted probe, and proves the exact official scalar without a premise. | The fault-only finite scan still lacks all-secret exhaustion without a SHA hazard law. Both hosts now use deterministic bounded EC logarithm after exhaustion; Lean proves that the sound partial scan retains its MSB-first prefix on exhaustion and that deterministic offline completion recovers every 32-bit scalar on the published base with 46,341 baby entries, without a SHA hazard premise. Literal Python/C# dictionary, curve, Tonelli–Shanks and oracle-loop refinement, plus an operational completion policy for larger unknown suffixes, remain. |
 | 66 historical | Noncanonical subtraction interval models in all three languages | Limb/flag-to-point-to-observation chain, real adaptive five-bit strategy and total failure bound |
 
+The [official Challenge 65](https://cryptopals.com/sets/8/challenges/65)
+explicitly permits falling back to Challenge 64 when the affine length
+extension offers no successful tweak. In the published fixture the unique
+affine tweak fails, with its nonzero residual proved in Lean. The hosts'
+`used_fallback` value identifies which forged packet was accepted; both
+hosts currently use Challenge 64 to recover `H` even when the affine packet
+is accepted. Thus the affine construction is implemented and audited, while
+an independent length-extension key-recovery improvement remains open.
+
 Challenge 65's subsequent rank bridge is recorded in
 [`GCM65WordBasis.lean`](../lean/GCM65WordBasis.lean) and
 [`GCM65PackedRow.lean`](../lean/GCM65PackedRow.lean). The former proves the
