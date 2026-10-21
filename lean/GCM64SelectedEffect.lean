@@ -190,6 +190,81 @@ theorem selectedXor_clear_lowbit {width output : Nat}
         selectedXor basis (selection ^^^ low) (List.finRange width) := by
           rw [onehot, BitVec.xor_comm]
 
+private theorem clear_lowbit_toNat_lt {width : Nat}
+    (selection : BitVec width) (nonzero : selection ≠ 0) :
+    (selection ^^^ (selection &&& -selection)).toNat < selection.toNat := by
+  let cleared := selection ^^^ (selection &&& -selection)
+  let position := selection.ctz.toNat
+  apply Nat.lt_of_testBit position
+  · change cleared.getLsbD position = false
+    have inside : position < width := by
+      simpa [position, BitVec.lt_def] using
+        (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero
+    let index : Fin width := ⟨position, inside⟩
+    simpa [cleared, position, index] using
+      clear_lowbit_bit selection nonzero index
+  · change selection.getLsbD position = true
+    exact BitVec.getLsbD_true_ctz_of_ne_zero nonzero
+  · intro later above
+    change cleared.getLsbD later = selection.getLsbD later
+    by_cases inside : later < width
+    · let index : Fin width := ⟨later, inside⟩
+      have different : later ≠ position := Nat.ne_of_gt above
+      simpa [cleared, position, index, different] using
+        clear_lowbit_bit selection nonzero index
+    · have beyond : width ≤ later := Nat.le_of_not_lt inside
+      simp [BitVec.getLsbD_of_ge _ _ beyond]
+
+/-- A terminating model of the Python lowbit loop. The host's bounded
+    integer selector is represented by a bit vector of its exact width. -/
+def xorSelectedLowbit {width output : Nat}
+    (basis : Fin width → BitVec output) (selection : BitVec width) :
+    BitVec output :=
+  if zero : selection = 0 then 0 else
+    let chosen : Fin width := ⟨selection.ctz.toNat, by
+      simpa [BitVec.lt_def] using
+        (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr zero⟩
+    basis chosen ^^^
+      xorSelectedLowbit basis (selection ^^^ (selection &&& -selection))
+termination_by selection.toNat
+decreasing_by
+  exact clear_lowbit_toNat_lt selection zero
+
+private theorem selectedXor_zero {width output : Nat}
+    (basis : Fin width → BitVec output)
+    (items : List (Fin width)) :
+    selectedXor basis 0 items = 0 := by
+  induction items with
+  | nil => rfl
+  | cons index rest ih => simpa [selectedXor] using ih
+
+/-- The complete source-shaped lowbit loop returns the same effect as the
+    finite all-bit fold, including the zero-selector base case. -/
+theorem xorSelectedLowbit_eq_fold {width output : Nat}
+    (basis : Fin width → BitVec output) (selection : BitVec width) :
+    xorSelectedLowbit basis selection =
+      selectedXor basis selection (List.finRange width) := by
+  have main : ∀ n (current : BitVec width), current.toNat = n →
+      xorSelectedLowbit basis current =
+        selectedXor basis current (List.finRange width) := by
+    intro n
+    induction n using Nat.strong_induction_on with
+    | h n ih =>
+      intro current size
+      by_cases zero : current = 0
+      · subst current
+        simpa [xorSelectedLowbit] using
+          (selectedXor_zero basis (List.finRange width)).symm
+      · have smaller := clear_lowbit_toNat_lt current zero
+        let cleared := current ^^^ (current &&& -current)
+        have recursion := ih cleared.toNat (by simpa [cleared, size] using smaller)
+          cleared rfl
+        rw [xorSelectedLowbit]
+        simp only [zero, dite_false]
+        rw [recursion]
+        exact (selectedXor_clear_lowbit basis current zero).symm
+  exact main selection.toNat selection rfl
+
 private theorem selectedOnehot_bit {width : Nat} (selection : BitVec width)
     (items : List (Fin width)) (nodup : items.Nodup)
     (index : Fin width) :
@@ -256,5 +331,15 @@ theorem selected_effect_eq_packed {count : Nat} (rows : Fin count → Nat)
     selection (List.finRange 2176) (packedRows rows)
     (packedRows_xor rows) (packedRows_zero rows)]
   rw [selectedOnehot_all]
+
+/-- The lowbit iteration used to evaluate an arbitrary cached delta gives
+    exactly the packed GCM effect of that delta. -/
+theorem lowbit_effect_eq_packed {count : Nat} (rows : Fin count → Nat)
+    (selection : BitVec 2176) :
+    xorSelectedLowbit
+      (fun index : Fin 2176 =>
+        packedRows rows ((1 : BitVec 2176) <<< index.val))
+      selection = packedRows rows selection := by
+  rw [xorSelectedLowbit_eq_fold, selected_effect_eq_packed]
 
 end Cryptopals.GCM64SelectedEffect

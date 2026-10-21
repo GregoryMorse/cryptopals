@@ -6,3 +6,7 @@ import GCM64SelectedEffect
 #print axioms Cryptopals.GCM64SelectedEffect.clear_lowbit_bit
 
 #print axioms Cryptopals.GCM64SelectedEffect.selectedXor_clear_lowbit
+
+#print axioms Cryptopals.GCM64SelectedEffect.xorSelectedLowbit_eq_fold
+
+#print axioms Cryptopals.GCM64SelectedEffect.lowbit_effect_eq_packed
