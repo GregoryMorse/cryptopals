@@ -5,7 +5,14 @@ import subprocess
 import tomllib
 
 from _common import ROOT, entrypoint, tool_environment
-from check_proof_coverage import audit_batch, batches, inventory, lean_path
+from check_proof_coverage import (
+    audit_batch,
+    batches,
+    build_module,
+    inventory,
+    lean_path,
+    module_needs_build,
+)
 
 ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
 LEAN_MEMORY_MIB = 2048
@@ -46,8 +53,13 @@ def build_sequentially(*, env):
 
 
 def audit(path, *, env):
+    source = path.read_text(encoding="utf-8")
+    for module in re.findall(r"^import ([\w.]+)$", source, re.MULTILINE):
+        module_source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
+        if module_source.is_file() and module_needs_build(module):
+            build_module(module, env)
     expected = re.findall(
-        r"^#print axioms (\S+)$", path.read_text(encoding="utf-8"), re.MULTILINE
+        r"^#print axioms (\S+)$", source, re.MULTILINE
     )
     lean_env = env.copy()
     lean_env["LEAN_PATH"] = lean_path()

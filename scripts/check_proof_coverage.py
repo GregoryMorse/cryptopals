@@ -136,8 +136,18 @@ def lean_path() -> str:
     return os.pathsep.join(str(path.resolve()) for path in paths)
 
 
-def build_missing_module(module: str, environment: dict[str, str]) -> None:
-    print(f"Building previously uncompiled Lean module {module}", flush=True)
+def module_needs_build(module: str) -> bool:
+    source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
+    object_file = (
+        ROOT / "lean/.lake/build/lib/lean" / f"{module.replace('.', '/')}.olean"
+    )
+    return not object_file.is_file() or (
+        source.is_file() and source.stat().st_mtime_ns > object_file.stat().st_mtime_ns
+    )
+
+
+def build_module(module: str, environment: dict[str, str]) -> None:
+    print(f"Building missing or stale Lean module {module}", flush=True)
     log = ROOT / "outputs/proof-coverage" / f"build-{module.replace('.', '_')}.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open("w", encoding="utf-8") as stream:
@@ -167,12 +177,8 @@ def audit_batch(
     modules = dict.fromkeys(item.module for item in declarations)
     environment = tool_environment()
     for module in modules:
-        object_file = (
-            ROOT / "lean/.lake/build/lib/lean" / f"{module.replace('.', '/')}.olean"
-        )
-        if object_file.is_file():
-            continue
-        build_missing_module(module, environment)
+        if module_needs_build(module):
+            build_module(module, environment)
     target.write_text(
         "\n".join(
             [
@@ -199,11 +205,8 @@ def audit_batch(
         if missing:
             module = missing.group(1)
             source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
-            object_file = (
-                ROOT / "lean/.lake/build/lib/lean" / f"{module.replace('.', '/')}.olean"
-            )
-            if source.is_file() and not object_file.is_file():
-                build_missing_module(module, environment)
+            if source.is_file() and module_needs_build(module):
+                build_module(module, environment)
                 continue
         break
     else:

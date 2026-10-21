@@ -1,11 +1,13 @@
 """Regression cases for the Lean theorem inventory used by the axiom gate."""
 
+import os
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import check_proof_coverage as coverage  # noqa: E402
 from check_proof_coverage import THEOREM, without_comments  # noqa: E402
 
 
@@ -21,3 +23,21 @@ def test_prime_suffixed_names_remain_distinct() -> None:
     names = THEOREM.findall(without_comments(source))
     assert "source_array_target_eq_polynomial_target" in names
     assert "source_array_target_eq_polynomial_target'" in names
+
+
+def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> None:
+    monkeypatch.setattr(coverage, "ROOT", tmp_path)
+    source = tmp_path / "lean/Example.lean"
+    object_file = tmp_path / "lean/.lake/build/lib/lean/Example.olean"
+    source.parent.mkdir(parents=True)
+    source.write_text("theorem example : True := trivial\n", encoding="utf-8")
+    assert coverage.module_needs_build("Example")
+
+    object_file.parent.mkdir(parents=True)
+    object_file.write_bytes(b"compiled")
+    os.utime(source, ns=(1_000_000_000, 1_000_000_000))
+    os.utime(object_file, ns=(2_000_000_000, 2_000_000_000))
+    assert not coverage.module_needs_build("Example")
+
+    os.utime(source, ns=(3_000_000_000, 3_000_000_000))
+    assert coverage.module_needs_build("Example")
