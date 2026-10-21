@@ -1,5 +1,6 @@
 {
   "chunks": [
-    {"seed": "noise", "start": 2, "count": 32}
+    {"seed": "noise", "start": 2, "count": 32},
+    {"seed": "attacker", "start": 2, "count": 32}
   ]
 }
