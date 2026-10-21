@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,470 public theorem declarations in root Lean
+listings, inventories all 29,477 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -45,6 +45,17 @@ focused axiom audit. Literal language execution correspondence, point
 serialization and affine-arithmetic refinement remain open; the exact hash
 formula is immaterial to the proved search result because the theorem holds
 for any hash into the masked table.
+[`Fault66ConcreteMaskedCompletion.lean`](../lean/Fault66ConcreteMaskedCompletion.lean)
+specializes both masked routes to the certified prime-order Challenge 60/66
+base point. A 17-bit table covers every offline suffix of at most 32 bits.
+Given a sound prefix and the public point, both source-shaped array routes
+return the exact canonical scalar. The composed partial-scan theorem allows
+the deterministic fault-point search to exhaust at any stage and still
+recovers the scalar, without a point-existence or SHA output-distribution
+premise. It retains the explicit premise that an accepted no-fault inference
+matches the victim bit. Literal Python/C# point arithmetic, serialization,
+and loop execution remain to be connected to the model. All seven public
+endpoints pass the focused `-M2048` foundational-axiom audit.
 
 **Challenge 66 manual table capacity (2026-10-21).**
 [`Fault66ProbeCapacity.lean`](../lean/Fault66ProbeCapacity.lean) proves that
