@@ -2,12 +2,29 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,405 public theorem declarations in root Lean
+listings, inventories all 29,431 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Challenge 59 certified SEA report verification (2026-10-21).**
+[`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the
+independent Python/C# report guards under explicit prime/smooth-curve
+preconditions: selected-prime prefix, cross-check
+count, bounded trace, order formula, every recomputed Schoof residue and
+candidate range, and the final modulus width. Its theorem proves that an
+accepted report has the actual order whenever the recomputed residues are
+the certified prime-prefix residues and the actual trace meets Hasse's
+bound. [`SEACertifiedVerifierSource`](../lean/SEACertifiedVerifierSource.lean)
+discharges those residue and Hasse premises using the existing selected
+prefix and source-shaped exact Schoof theorem. No correctness assumption on
+the Elkies/Atkin candidate lists enters the result. All five public theorem
+endpoints compile under `-M2048` and pass focused axiom audits with only
+standard foundational axioms. Python tests cover acceptance, tampering,
+and repair of an incorrect Elkies observation. Literal Python/C# execution
+refinement and general eta fast-path completeness remain open.
 
 **Challenge 66 manual table capacity (2026-10-21).**
 [`Fault66ProbeCapacity.lean`](../lean/Fault66ProbeCapacity.lean) proves that

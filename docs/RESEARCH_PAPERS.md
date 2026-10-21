@@ -8,6 +8,12 @@ remaining fast-path eta/isogeny theorem. That theorem and literal host
 refinement remain research obligations for the explicitly selected fast SEA
 route; no paper claim about them is silently imported into the certified
 result.
+The [`SEACertifiedVerifierSource`](../lean/SEACertifiedVerifierSource.lean)
+theorem now also proves that any report accepted by the source-shaped
+independent verifier has the actual curve cardinality, even with arbitrary
+Elkies/Atkin candidate lists. It derives the exact residues and Hasse bound
+from the existing selected-prime Schoof model; literal language execution
+remains outside that theorem.
 
 **Finite-field SEA eta root saturation (2026-10-20).**
 [`SEAEtaAssembledMonic.lean`](../lean/SEAEtaAssembledMonic.lean)
