@@ -440,6 +440,59 @@ def test_manual_median_matches_order_statistic():
         median_manual([])
 
 
+def test_paired_source_loops_match_exact_prefix_model():
+    class IdentityOrderEntropy:
+        def bytes(self, count: int) -> bytes:
+            return bytes(count)
+
+        def below(self, bound: int) -> int:
+            return bound - 1
+
+    expected = bytes(range(20))
+
+    def measure(candidate: bytes) -> TimingMeasurement:
+        prefix = 0
+        while prefix < 20 and candidate[prefix] == expected[prefix]:
+            prefix += 1
+        return TimingMeasurement(candidate == expected, 10_000 + 5000 * prefix)
+
+    source = IdentityOrderEntropy()
+    assert recover_signature(
+        measure, samples=3, paired=True, entropy=source, attempts=1
+    ) == expected
+    assert recover_signature_noisy_manual(
+        measure, samples=3, entropy=source, attempts=1
+    ) == expected
+
+    for recover in (recover_signature, recover_signature_noisy_manual):
+        calls = 0
+
+        def accept_first(candidate: bytes) -> TimingMeasurement:
+            nonlocal calls
+            calls += 1
+            return TimingMeasurement(candidate == bytes(20), 0)
+
+        kwargs = {"samples": 1, "entropy": source, "attempts": 1}
+        if recover is recover_signature:
+            kwargs["paired"] = True
+        assert recover(accept_first, **kwargs) == bytes(20)
+        assert calls == 1
+
+        calls = 0
+        last_candidate = None
+
+        def reject_all(candidate: bytes) -> TimingMeasurement:
+            nonlocal calls, last_candidate
+            calls += 1
+            last_candidate = candidate
+            return TimingMeasurement(False, 0)
+
+        with pytest.raises(ValueError):
+            recover(reject_all, **kwargs)
+        assert calls == 20 * 256 * 2 + 1
+        assert last_candidate == bytes(20)
+
+
 def test_single_sample_fails_in_the_noisy_5ms_fixture():
     service = HmacTimingService(key=b"another unknown fixture", delay_us=5000)
     transport = VirtualTimingTransport(service, noise=FixtureNoise(b"Timing noise"))

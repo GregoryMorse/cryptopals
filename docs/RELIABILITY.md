@@ -213,7 +213,7 @@ prevents an incorrect tag from being returned. For the deterministic Challenge
 32 fixture, the two-attempt cap is 2,662,402 queries; Python and C# both
 accept the Lean-certified HMAC tag at query 632,372 with identical query hashes
 and 19 median rows. The manual routes generate the entire fixture stream with
-handwritten SHA-256. Lean checks 37 of 158,094 noise blocks and 355 of 39,398
+handwritten SHA-256. Lean checks 37 of 158,094 noise blocks and 515 of 39,398
 attacker blocks, including their final consumed prefixes. It proves both
 observed rejection branches and the recorded median-row winners. The first,
 second and final attacker shuffle windows each have a kernel-checked complete
@@ -223,20 +223,34 @@ offset from 0 to 1,020 to 2,040 without rejection or exhaustion. The final
 window's 26th control byte is the true tag byte `0x2e`, but
 its starting offset is still a host-replay premise until the intervening
 draw schedule is certified.
-The complete seed-to-transcript calculation and a probabilistic tail for genuinely
-random or network noise remain open as [Rounds 03b–03c](REMAINING_GAPS.md).
+The complete seed-to-transcript calculation is retained as a Python/C#
+regression, not a Lean proof gate. An algorithm-level host refinement and a
+probabilistic tail for modeled random noise remain open as
+[Rounds 03b.2a and 03c](REMAINING_GAPS.md).
 
-A possible certified random-noise configuration uses 1,025 paired samples per
-candidate. **This is an analysis target, not yet an implemented or Lean-proved
-guarantee.** Assume independent uniform jitter in `[-4000, 4000]` for each
+An implemented statistical variant uses 1,025 paired samples per candidate
+and one attempt, with at most 10,496,001 timing queries. **The full
+`2^-128` guarantee is not yet Lean-proved.** Assume independent uniform
+jitter in `[-4000, 4000]` for each
 measurement and independent positive `40000`-microsecond outliers with
-probability `1/19`. For a paired sample, the probability that the noise
-difference is at most `-2500` is exactly
-`289075933/1100465541 < 27/100`; the upper tail is symmetric. A median
+probability `1/19`. The fixture's drift grows by `3` microseconds between
+the candidate and control measurements, so the paired difference includes
+`-3`. Its noise probability at most `-2500` is exactly
+`2025320006/7703258787 < 27/100`; its probability at least `2500` is
+`673914677/2567752929`, which is smaller.
+Both fractions are now derived in Lean from an explicit finite sample
+space of 23,109,776,361 equally likely jitter/outlier pairs: the lower
+bad event contains exactly 6,075,960,018 pairs and the upper event exactly
+6,065,232,093 pairs.
+A median
 can leave the plus/minus-2499 interval only if at least half of its 1,025
 samples fall in one tail. Hoeffding would then bound the union of two tails
 across all `20 x 256` candidate scores by
-`10240 x exp(-2 x 1025 x (23/100)^2) < 2^-128`. The 5,000-microsecond
+`10240 x exp(-2 x 1025 x (23/100)^2) < 2^-129`. The configured
+10,496,001-query route makes at most 26,219,502 bounded uniform-sampler
+calls; assigning each a `2^-256` exhaustion bound contributes less than
+`2^-129`. Lean proves these numerical envelopes sum to at most `2^-128`.
+The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the
 uniform sampler's 256-attempt exhaustion event, and the source's chosen

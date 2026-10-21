@@ -69,6 +69,31 @@
       "seed": "attacker",
       "start": 290,
       "count": 32
+    },
+    {
+      "seed": "attacker",
+      "start": 322,
+      "count": 32
+    },
+    {
+      "seed": "attacker",
+      "start": 354,
+      "count": 32
+    },
+    {
+      "seed": "attacker",
+      "start": 386,
+      "count": 32
+    },
+    {
+      "seed": "attacker",
+      "start": 418,
+      "count": 32
+    },
+    {
+      "seed": "attacker",
+      "start": 450,
+      "count": 32
     }
   ]
 }

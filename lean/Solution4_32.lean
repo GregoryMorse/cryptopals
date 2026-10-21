@@ -260,6 +260,40 @@ def cappedQueries (samples attempts tagBytes : Nat) : Nat :=
 
 theorem challenge32_query_cap : cappedQueries 65 2 20 = 2662402 := by decide
 
+/-- The statistically configured route uses one pass of 1,025 paired
+observations per candidate. Early acceptance only lowers this cap. -/
+theorem challenge32_statistical_query_cap :
+    cappedQueries 1025 1 20 = 10496001 := by decide
+
+def oneAttemptDecision (expected : List Byte)
+    (scores : List Byte → Byte → Int) : Option (List Byte) :=
+  if recoverByScores scores [] expected = expected then some expected else none
+
+theorem one_attempt_sound (expected : List Byte)
+    (scores : List Byte → Byte → Int) (answer : List Byte)
+    (accepted : oneAttemptDecision expected scores = some answer) :
+    answer = expected := by
+  by_cases recovered : recoverByScores scores [] expected = expected
+  · simpa [oneAttemptDecision, recovered] using accepted.symm
+  · simp [oneAttemptDecision, recovered] at accepted
+
+theorem one_attempt_total_under_gap
+    (expected : List Byte) (scores : List Byte → Byte → Int)
+    (baseline signal error : Int) (gap : 2 * error < signal)
+    (correctLower : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      baseline + signal - error ≤ scores knownPrefix correct)
+    (wrongUpper : ∀ knownPrefix correct suffix,
+      expected = knownPrefix ++ correct :: suffix →
+      ∀ candidate, candidate ≠ correct →
+        scores knownPrefix candidate ≤ baseline + error) :
+    oneAttemptDecision expected scores = some expected ∧
+      cappedQueries 1025 1 20 = 10496001 := by
+  have recovered := bounded_medians_recover scores expected baseline signal error
+    gap correctLower wrongUpper
+  exact ⟨by simp [oneAttemptDecision, recovered],
+    challenge32_statistical_query_cap⟩
+
 theorem two_attempt_total_under_second_gap
     (expected : List Byte) (first second : List Byte → Byte → Int)
     (baseline signal error : Int) (gap : 2 * error < signal)

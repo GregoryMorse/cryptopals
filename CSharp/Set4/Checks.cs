@@ -191,6 +191,59 @@ internal static class Set4Checks
         Check(TimingAttack.MedianManual([9, 9, 1, 5, 8]) == 8,
             "Manual median order statistic");
         Reject(() => TimingAttack.RecoverSignature(_ => new(false, 0), samples: 2));
+
+        byte[] exact = Enumerable.Range(0, 20).Select(i => (byte)i).ToArray();
+        static TimingMeasurement PrefixMeasure(byte[] candidate, byte[] expected)
+        {
+            int prefix = 0;
+            while (prefix < 20 && candidate[prefix] == expected[prefix]) prefix++;
+            return new(candidate.SequenceEqual(expected), 10_000 + 5000 * prefix);
+        }
+        var identity = new IdentityOrderEntropy();
+        Check(TimingAttack.RecoverSignature(candidate => PrefixMeasure(candidate, exact),
+                samples: 3, paired: true, entropy: identity, attempts: 1).SequenceEqual(exact),
+            "Reference paired loop matches exact-prefix model");
+        Check(TimingAttack.RecoverSignatureNoisyManual(candidate => PrefixMeasure(candidate, exact),
+                samples: 3, entropy: identity, attempts: 1).SequenceEqual(exact),
+            "Manual paired loop matches exact-prefix model");
+        foreach (bool manual in new[] { false, true })
+        {
+            int calls = 0;
+            TimingMeasurement AcceptFirst(byte[] candidate)
+            {
+                calls++;
+                return new(candidate.SequenceEqual(new byte[20]), 0);
+            }
+            byte[] first = manual
+                ? TimingAttack.RecoverSignatureNoisyManual(AcceptFirst,
+                    samples: 1, entropy: identity, attempts: 1)
+                : TimingAttack.RecoverSignature(AcceptFirst,
+                    samples: 1, paired: true, entropy: identity, attempts: 1);
+            Check(first.SequenceEqual(new byte[20]) && calls == 1,
+                "Early acceptance returns exact full tag");
+            calls = 0;
+            byte[]? lastCandidate = null;
+            TimingMeasurement RejectAll(byte[] candidate)
+            {
+                calls++;
+                lastCandidate = (byte[])candidate.Clone();
+                return new(false, 0);
+            }
+            if (manual)
+                Reject(() => TimingAttack.RecoverSignatureNoisyManual(RejectAll,
+                    samples: 1, entropy: identity, attempts: 1));
+            else
+                Reject(() => TimingAttack.RecoverSignature(RejectAll,
+                    samples: 1, paired: true, entropy: identity, attempts: 1));
+            Check(calls == 20 * 256 * 2 + 1
+                && lastCandidate is not null && lastCandidate.SequenceEqual(new byte[20]),
+                "Failed paired pass has exact query cap and first-byte ties");
+        }
+    }
+    private sealed class IdentityOrderEntropy : IEntropy
+    {
+        public byte[] Bytes(int count) => new byte[count];
+        public int Below(int bound) => bound - 1;
     }
     private static async Task CheckHttp()
     {

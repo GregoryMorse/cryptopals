@@ -1,6 +1,15 @@
 import Timing32NoiseBudget
 
 #print axioms Cryptopals.NoisyTimingBudget.one_sided_tail_exact
+#print axioms Cryptopals.NoisyTimingBudget.upper_tail_exact
+#print axioms Cryptopals.NoisyTimingBudget.one_sided_tail_eq_finite_probability
+#print axioms Cryptopals.NoisyTimingBudget.upper_tail_eq_finite_probability
+#print axioms Cryptopals.NoisyTimingBudget.upper_tail_le_one_sided
 #print axioms Cryptopals.NoisyTimingBudget.one_sided_tail_lt_27_percent
 #print axioms Cryptopals.NoisyTimingBudget.median_exponent_at_least_105
+#print axioms Cryptopals.NoisyTimingBudget.candidate_union_envelope_129
 #print axioms Cryptopals.NoisyTimingBudget.candidate_union_envelope_128
+#print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_call_cap
+#print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_rejection_half
+#print axioms Cryptopals.NoisyTimingBudget.statistical_sampler_envelope_129
+#print axioms Cryptopals.NoisyTimingBudget.statistical_combined_envelope_128
