@@ -86,13 +86,13 @@ def audit(path, *, env):
 
 
 def main():
+    declarations, static_names, duplicates = inventory()
     env = tool_environment()
     build_sequentially(env=env)
     audits = sorted((ROOT / "lean").glob("Audit*.lean"))
     if not audits:
         raise RuntimeError("No Lean proof audits found")
     count = sum(audit(path, env=env) for path in audits)
-    declarations, static_names, duplicates = inventory()
     generated = batches(declarations, static_names, 128)
     for index, batch in enumerate(generated):
         audit_batch(index, batch)
