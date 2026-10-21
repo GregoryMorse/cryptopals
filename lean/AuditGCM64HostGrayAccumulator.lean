@@ -1,0 +1,9 @@
+import GCM64HostGrayAccumulator
+
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_lowbit_index_eq_ctz
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_tweak_eq_selected
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_cast
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_bounded
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_eq_selected
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_accumulator_reaches_progress
+#print axioms Cryptopals.GCM64HostGrayAccumulator.host_nat_accumulator_reaches_progress
