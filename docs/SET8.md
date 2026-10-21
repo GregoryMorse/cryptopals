@@ -1,5 +1,15 @@
 # Set 8 implementation and proof scope
 
+**SEA checkpoint (2026-10-21):** Challenge 59's default Python and C#
+counting path is the certified one: it checks every selected-prime observation
+against independent manual Schoof, completes with exact CRT, and verifies the
+returned transcript. The source-shaped Lean theorem proves that this route
+returns the actual curve order even when every optional SEA candidate list is
+wrong. The independently selectable fast SEA path still lacks the general-prime
+eta/isogeny specialization and literal host refinement recorded in
+[`RESEARCH_PAPERS.md`](RESEARCH_PAPERS.md). Work proceeds to Challenges 60–66
+with that research obligation explicit; the certified path does not rely on it.
+
 **Challenge 62 extractor (2026-10-20):**
 [`ConcreteLll62Extractor`](../lean/ConcreteLll62Extractor.lean) proves that the
 source-shaped first-match scan over the certified final matrix succeeds.
@@ -45,8 +55,12 @@ enumeration now visits each field residue at most once and reports exhaustion
 explicitly. `TwistFiniteCoordinateSearch` proves the finite first-match loop
 returns a witness when the published factor seed at offset four or combined
 seed at offset zero passes the acceptance test. The existing concrete Lean
-probe certificates establish the mathematical seed properties. The literal
-host Boolean-to-probe identification remains to be formalized.
+probe certificates establish the mathematical seed properties.
+[`ConcreteChallenge60HostPredicate`](../lean/ConcreteChallenge60HostPredicate.lean)
+identifies the modeled host acceptance test with all seven prime probes and
+the combined-order probe, and proves that none of the eight modeled scans
+exhausts. A source-language refinement of the Python/C# field, curve and
+fixed-width ladder operations remains open.
 
 Challenge 61's ECDSA verification now checks membership in the specified
 prime-order subgroup for both generator and public point. The duplicate
