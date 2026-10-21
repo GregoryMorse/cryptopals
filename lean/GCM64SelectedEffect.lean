@@ -1,0 +1,102 @@
+import GCM64PackedGrayWindow
+
+set_option autoImplicit false
+set_option maxRecDepth 10000
+
+/-! The host precomputes one 128-bit effect per editable ciphertext bit and
+XORs the effects selected by a 2,176-bit tweak. This finite bit-index fold agrees
+with the packed-row map used by the recovery proof. -/
+namespace Cryptopals.GCM64SelectedEffect
+
+open Cryptopals.GCM64PackedGrayWindow
+
+private theorem onehot_bit {width : Nat} (selected index : Fin width) :
+    (((1 : BitVec width) <<< selected.val).getLsbD index.val) =
+      decide (index = selected) := by
+  simp only [BitVec.getLsbD_shiftLeft]
+  by_cases same : index = selected
+  · subst index
+    have positive : 0 < width :=
+      lt_of_le_of_lt (Nat.zero_le selected.val) selected.isLt
+    simp [positive]
+  · have different : index.val ≠ selected.val :=
+      fun equal => same (Fin.ext equal)
+    simp [same]
+    omega
+
+def selectedXor {width output : Nat} (basis : Fin width → BitVec output)
+    (selection : BitVec width) :
+    List (Fin width) → BitVec output
+  | [] => 0
+  | index :: rest =>
+      (if selection.getLsbD index.val then basis index else 0) ^^^
+        selectedXor basis selection rest
+
+private theorem selectedOnehot_bit {width : Nat} (selection : BitVec width)
+    (items : List (Fin width)) (nodup : items.Nodup)
+    (index : Fin width) :
+    (selectedXor (fun position => (1 : BitVec width) <<< position.val)
+      selection items).getLsbD index.val =
+      (selection.getLsbD index.val && decide (index ∈ items)) := by
+  induction items with
+  | nil => simp [selectedXor]
+  | cons head tail ih =>
+      obtain ⟨absent, tailNodup⟩ := List.nodup_cons.mp nodup
+      rw [selectedXor, BitVec.getLsbD_xor, ih tailNodup]
+      by_cases same : head = index
+      · subst head
+        cases selected : selection.getLsbD index.val <;>
+          simp_all
+      · have reverse : index ≠ head := Ne.symm same
+        cases selected : selection.getLsbD head.val with
+        | false => simp [reverse]
+        | true =>
+            simp only [selected, ite_true] at *
+            rw [onehot_bit head index]
+            simp [reverse]
+
+private theorem selectedOnehot_all {width : Nat} (selection : BitVec width) :
+    selectedXor (fun position => (1 : BitVec width) <<< position.val)
+      selection (List.finRange width) = selection := by
+  apply BitVec.eq_of_getLsbD_eq_iff.mpr
+  intro position inside
+  let index : Fin width := ⟨position, inside⟩
+  change (selectedXor _ selection (List.finRange width)).getLsbD
+    index.val = selection.getLsbD index.val
+  rw [selectedOnehot_bit selection (List.finRange width)
+    (List.nodup_finRange width) index]
+  simp
+
+private theorem map_selectedXor {width output mapped : Nat}
+    (basis : Fin width → BitVec output)
+    (selection : BitVec width) (items : List (Fin width))
+    (map : BitVec output → BitVec mapped)
+    (mapXor : ∀ left right, map (left ^^^ right) =
+      map left ^^^ map right)
+    (mapZero : map 0 = 0) :
+    map (selectedXor basis selection items) =
+      selectedXor (fun index => map (basis index)) selection items := by
+  induction items with
+  | nil => simpa [selectedXor] using mapZero
+  | cons index rest ih =>
+      simp only [selectedXor, mapXor, ih]
+      cases observed : selection.getLsbD index.val with
+      | false =>
+          simp only [Bool.false_eq_true, ite_false]
+          rw [mapZero]
+      | true => simp
+
+theorem selected_effect_eq_packed {count : Nat} (rows : Fin count → Nat)
+    (selection : BitVec 2176) :
+    selectedXor
+      (fun index : Fin 2176 =>
+        packedRows rows ((1 : BitVec 2176) <<< index.val))
+      selection (List.finRange 2176) =
+      packedRows rows selection := by
+  rw [← map_selectedXor
+    (fun index : Fin 2176 => (1 : BitVec 2176) <<< index.val)
+    selection (List.finRange 2176) (packedRows rows)
+    (packedRows_xor rows) (packedRows_zero rows)]
+  rw [selectedOnehot_all]
+
+end Cryptopals.GCM64SelectedEffect

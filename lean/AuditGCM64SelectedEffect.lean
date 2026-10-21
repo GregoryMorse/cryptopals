@@ -1,0 +1,3 @@
+import GCM64SelectedEffect
+
+#print axioms Cryptopals.GCM64SelectedEffect.selected_effect_eq_packed

@@ -2537,6 +2537,10 @@ literal host solver and controller refinement is still open.
 the victim's incremental XOR-delta effect equals a fresh packed evaluation,
 and therefore preserves the same truncated-tag decision. Its two endpoints
 pass the focused `-M2048` axiom audit with only standard foundational axioms.
+[`GCM64SelectedEffect.lean`](../lean/GCM64SelectedEffect.lean) proves that the
+finite XOR fold of all precomputed effects selected by a 2,176-bit tweak is
+exactly the packed-row effect. Its focused `-M2048` audit passes; the literal
+Python/C# lowest-set-bit iteration still needs refinement to that fold.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
 The Challenge 65 packed matrix now has a Lean proof that every affine target
