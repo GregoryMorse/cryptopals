@@ -100,6 +100,10 @@ import Solution4_32
 #print axioms Cryptopals.NoisyTiming.two_attempt_complete_from_second
 #print axioms Cryptopals.NoisyTiming.challenge32_query_cap
 #print axioms Cryptopals.NoisyTiming.challenge32_statistical_query_cap
+#print axioms Cryptopals.NoisyTiming.median_sort_routes_agree
+#print axioms Cryptopals.NoisyTiming.best_ties_keep_incumbent
+#print axioms Cryptopals.NoisyTiming.candidate_keys_nodup
+#print axioms Cryptopals.NoisyTiming.shuffled_round_complete
 #print axioms Cryptopals.NoisyTiming.one_attempt_sound
 #print axioms Cryptopals.NoisyTiming.one_attempt_total_under_gap
 #print axioms Cryptopals.NoisyTiming.two_attempt_total_under_second_gap

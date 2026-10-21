@@ -1,4 +1,5 @@
 import Solution4_31
+import Mathlib.Data.List.Sort
 
 /-! Noise recovery is conditional on a separated aggregate score. No network-noise guarantee. -/
 namespace Cryptopals.NoisyTiming
@@ -16,6 +17,43 @@ theorem paired_baseline_cancels (baseline signal candidateNoise controlNoise : I
 def median (values : List Int) : Int :=
   let sorted := values.mergeSort (· ≤ ·)
   sorted.getD (values.length / 2) 0
+
+/-- The Python/C# handwritten insertion-sort route and their library-sort
+    route select the same middle order statistic for every observation list. -/
+def medianInsertion (values : List Int) : Int :=
+  (values.insertionSort (· ≤ ·)).getD (values.length / 2) 0
+
+theorem median_sort_routes_agree (values : List Int) :
+    medianInsertion values = median values := by
+  simp only [medianInsertion, median, List.mergeSort_eq_insertionSort]
+
+/-- The byte scan updates only for a strict improvement, matching the
+    first-maximum tie rule used by both host implementations. -/
+theorem best_ties_keep_incumbent (score : Byte → Int)
+    (values : List Byte) (incumbent : Byte)
+    (ties : ∀ value ∈ values, score value = score incumbent) :
+    best score incumbent values = incumbent := by
+  induction values generalizing incumbent with
+  | nil => rfl
+  | cons head tail ih =>
+      have equal : score head = score incumbent := ties head (by simp)
+      have rest : ∀ value ∈ tail, score value = score incumbent := by
+        intro value member
+        exact ties value (by simp [member])
+      simp only [best]
+      have noImprovement : ¬ score incumbent < score head := by omega
+      simp only [ite_eq_right noImprovement]
+      exact ih incumbent rest
+
+theorem candidate_keys_nodup : keys.Nodup := by decide +kernel
+
+theorem shuffled_round_complete (order : List Byte)
+    (permutation : order.Perm keys) (candidate : Byte) :
+    candidate ∈ order ∧ order.count candidate = 1 := by
+  have member : candidate ∈ order :=
+    permutation.mem_iff.mpr (all_keys candidate)
+  have nodup : order.Nodup := permutation.nodup_iff.mpr candidate_keys_nodup
+  exact ⟨member, List.count_eq_one_of_mem nodup member⟩
 
 theorem constant_samples_median (value : Int) (count : Nat) (positive : 0 < count) :
     median (List.replicate count value) = value := by
