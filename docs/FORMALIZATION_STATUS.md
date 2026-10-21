@@ -242,6 +242,8 @@ shows that these host-shaped XOR signatures also yield seventeen choices
 under the complete nullspace-certificate premises. The literal Python
 `selector & -selector` and C# `BigInteger` scans, plus generation of their
 source maps, still need source-level refinement.
+The six bridge endpoints and three composed selector endpoints pass their
+focused axiom audits at `-M2048` with only foundational axioms.
 
 **Challenge 65 same-victim query budget (2026-10-21).**
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) composes Challenge 64's
