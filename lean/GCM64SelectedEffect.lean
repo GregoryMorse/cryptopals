@@ -107,6 +107,89 @@ def selectedXor {width output : Nat} (basis : Fin width → BitVec output)
       (if selection.getLsbD index.val then basis index else 0) ^^^
         selectedXor basis selection rest
 
+private theorem xor_cancel_shuffle {output : Nat}
+    (value left right : BitVec output) :
+    value ^^^ (left ^^^ (value ^^^ right)) = left ^^^ right := by
+  have rearrange :
+      value ^^^ (left ^^^ (value ^^^ right)) =
+        (value ^^^ value) ^^^ (left ^^^ right) := by
+    ac_rfl
+  rw [rearrange, BitVec.xor_self, BitVec.zero_xor]
+
+private theorem selectedXor_xor {width output : Nat}
+    (basis : Fin width → BitVec output) (left right : BitVec width)
+    (items : List (Fin width)) :
+    selectedXor basis (left ^^^ right) items =
+      selectedXor basis left items ^^^ selectedXor basis right items := by
+  induction items with
+  | nil => simp [selectedXor]
+  | cons index rest ih =>
+      simp only [selectedXor, BitVec.getLsbD_xor]
+      rw [ih]
+      cases leftBit : left.getLsbD index.val <;>
+        cases rightBit : right.getLsbD index.val <;>
+          simp_all [BitVec.xor_assoc]
+      · ac_rfl
+      · symm
+        exact xor_cancel_shuffle _ _ _
+
+private theorem selectedXor_onehot {width output : Nat}
+    (basis : Fin width → BitVec output) (chosen : Fin width)
+    (items : List (Fin width)) (nodup : items.Nodup) :
+    selectedXor basis ((1 : BitVec width) <<< chosen.val) items =
+      if chosen ∈ items then basis chosen else 0 := by
+  induction items with
+  | nil => simp [selectedXor]
+  | cons head tail ih =>
+      obtain ⟨absent, tailNodup⟩ := List.nodup_cons.mp nodup
+      rw [selectedXor, ih tailNodup, onehot_bit]
+      by_cases same : head = chosen
+      · subst head
+        simp [absent]
+      · have reverse : chosen ≠ head := Ne.symm same
+        simp [same, reverse]
+
+/-- One iteration of the Python lowbit loop: the selected effect equals the
+    lowest-bit effect XOR the effect of the remaining selector. -/
+theorem selectedXor_clear_lowbit {width output : Nat}
+    (basis : Fin width → BitVec output) (selection : BitVec width)
+    (nonzero : selection ≠ 0) :
+    let chosen : Fin width := ⟨selection.ctz.toNat, by
+      simpa [BitVec.lt_def] using
+        (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero⟩
+    selectedXor basis selection (List.finRange width) =
+      basis chosen ^^^
+        selectedXor basis (selection ^^^ (selection &&& -selection))
+          (List.finRange width) := by
+  dsimp
+  have ctzBound : selection.ctz.toNat < width := by
+    simpa [BitVec.lt_def] using
+      (BitVec.ctz_lt_iff_ne_zero (x := selection)).mpr nonzero
+  let chosen : Fin width := ⟨selection.ctz.toNat, ctzBound⟩
+  let low : BitVec width := selection &&& -selection
+  have decompose : selection = (selection ^^^ low) ^^^ low := by
+    simp [BitVec.xor_assoc]
+  have onehot :
+      selectedXor basis low (List.finRange width) = basis chosen := by
+    change selectedXor basis (selection &&& -selection)
+      (List.finRange width) = basis chosen
+    rw [lowbit_is_ctz_bit selection nonzero]
+    simpa [chosen] using
+      selectedXor_onehot basis chosen (List.finRange width)
+        (List.nodup_finRange width)
+  calc
+    selectedXor basis selection (List.finRange width) =
+        selectedXor basis ((selection ^^^ low) ^^^ low)
+          (List.finRange width) :=
+            congrArg (fun value : BitVec width =>
+              selectedXor basis value (List.finRange width)) decompose
+    _ = selectedXor basis (selection ^^^ low) (List.finRange width) ^^^
+        selectedXor basis low (List.finRange width) :=
+          selectedXor_xor basis _ _ _
+    _ = basis chosen ^^^
+        selectedXor basis (selection ^^^ low) (List.finRange width) := by
+          rw [onehot, BitVec.xor_comm]
+
 private theorem selectedOnehot_bit {width : Nat} (selection : BitVec width)
     (items : List (Fin width)) (nodup : items.Nodup)
     (index : Fin width) :

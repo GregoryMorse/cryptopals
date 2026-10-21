@@ -2542,7 +2542,9 @@ finite XOR fold of all precomputed effects selected by a 2,176-bit tweak is
 exactly the packed-row effect. It also proves for arbitrary widths that the
 host's `mask & -mask` picks the single bit at the trailing-zero index, and
 that XORing this mask clears exactly that bit while preserving all others.
-All three endpoints pass the focused `-M2048` audit; the complete Python/C# iteration
+It also proves the exact lowbit-loop recurrence for the finite XOR fold of
+the source's 2,176 per-edit effects. All four endpoints pass the focused
+`-M2048` audit; the complete Python/C# iteration
 still needs refinement to that fold.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
