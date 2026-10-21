@@ -174,7 +174,9 @@ public static class TimingAttack
 
     public static byte[] RecoverSignatureNoisyManual(
         Func<byte[], TimingMeasurement> measure, int samples = 65,
-        IEntropy? entropy = null, int attempts = 2)
+        IEntropy? entropy = null, int attempts = 2,
+        Action<int, int, long[]>? onScores = null,
+        Action<int, int, byte[]>? onAccept = null)
     {
         if (samples < 1 || samples % 2 == 0 || attempts < 1)
             throw new ArgumentException("Use a positive odd sample count and positive attempt count.");
@@ -200,32 +202,49 @@ public static class TimingAttack
                     {
                         guess[position] = (byte)candidate;
                         TimingMeasurement result = measure((byte[])guess.Clone());
-                        if (result.Accepted) return guess;
+                        if (result.Accepted)
+                        {
+                            onAccept?.Invoke(attempt, position, (byte[])guess.Clone());
+                            return guess;
+                        }
                         guess[position] = (byte)(candidate ^ 128);
                         TimingMeasurement control = measure((byte[])guess.Clone());
-                        if (control.Accepted) return guess;
+                        if (control.Accepted)
+                        {
+                            onAccept?.Invoke(attempt, position, (byte[])guess.Clone());
+                            return guess;
+                        }
                         scores[candidate].Add(result.ElapsedUs - control.ElapsedUs);
                     }
                 }
                 long bestScore = long.MinValue;
+                long[] medians = new long[256];
                 for (int candidate = 0; candidate < 256; candidate++)
                 {
                     long score = MedianManual(scores[candidate]);
+                    medians[candidate] = score;
                     if (score > bestScore)
                     {
                         bestScore = score;
                         guess[position] = (byte)candidate;
                     }
                 }
+                onScores?.Invoke(attempt, position, medians);
             }
-            if (measure((byte[])guess.Clone()).Accepted) return guess;
+            if (measure((byte[])guess.Clone()).Accepted)
+            {
+                onAccept?.Invoke(attempt, 20, (byte[])guess.Clone());
+                return guess;
+            }
         }
         throw new ArgumentException("Timing recovery failed; increase samples or reduce noise.");
     }
 
     public static byte[] RecoverSignature(
         Func<byte[], TimingMeasurement> measure, int samples = 1, bool paired = false,
-        IEntropy? entropy = null, int attempts = 1)
+        IEntropy? entropy = null, int attempts = 1,
+        Action<int, int, long[]>? onScores = null,
+        Action<int, int, byte[]>? onAccept = null)
     {
         if (samples < 1 || samples % 2 == 0 || attempts < 1)
             throw new ArgumentException("Use a positive odd sample count and positive attempt count.");
@@ -248,27 +267,42 @@ public static class TimingAttack
                     {
                         guess[position] = (byte)candidate;
                         var result = measure((byte[])guess.Clone());
-                        if (result.Accepted) return guess;
+                        if (result.Accepted)
+                        {
+                            onAccept?.Invoke(attempt, position, (byte[])guess.Clone());
+                            return guess;
+                        }
                         long value = result.ElapsedUs;
                         if (paired)
                         {
                             guess[position] = (byte)(candidate ^ 128);
                             var control = measure((byte[])guess.Clone());
-                            if (control.Accepted) return guess;
+                            if (control.Accepted)
+                            {
+                                onAccept?.Invoke(attempt, position, (byte[])guess.Clone());
+                                return guess;
+                            }
                             value -= control.ElapsedUs;
                         }
                         scores[candidate].Add(value);
                     }
                 }
                 long best = long.MinValue;
+                long[] medians = new long[256];
                 for (int candidate = 0; candidate < 256; candidate++)
                 {
                     scores[candidate].Sort();
                     long score = scores[candidate][scores[candidate].Count / 2];
+                    medians[candidate] = score;
                     if (score > best) { best = score; guess[position] = (byte)candidate; }
                 }
+                onScores?.Invoke(attempt, position, medians);
             }
-            if (measure((byte[])guess.Clone()).Accepted) return guess;
+            if (measure((byte[])guess.Clone()).Accepted)
+            {
+                onAccept?.Invoke(attempt, 20, (byte[])guess.Clone());
+                return guess;
+            }
         }
         throw new ArgumentException("Timing recovery failed; increase samples or reduce transport noise.");
     }

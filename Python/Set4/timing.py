@@ -28,9 +28,7 @@ def hmac_sha1_manual(key: bytes, message: bytes) -> bytes:
     for index in range(64):
         inner[index] = block[index] ^ 0x36
         outer[index] = block[index] ^ 0x5C
-    return sha1_digest_manual(
-        bytes(outer) + sha1_digest_manual(bytes(inner) + message)
-    )
+    return sha1_digest_manual(bytes(outer) + sha1_digest_manual(bytes(inner) + message))
 
 
 def insecure_compare(
@@ -73,9 +71,7 @@ class HmacTimingService:
 
     def _tag_manual(self, file: str) -> bytes:
         if file not in self._manual_tags:
-            self._manual_tags[file] = hmac_sha1_manual(
-                self._key, file.encode("utf-8")
-            )
+            self._manual_tags[file] = hmac_sha1_manual(self._key, file.encode("utf-8"))
         return self._manual_tags[file]
 
     def verify_manual(
@@ -154,6 +150,8 @@ def recover_signature(
     paired: bool = False,
     entropy: Entropy | None = None,
     attempts: int = 1,
+    on_scores: Callable[[int, int, tuple[int, ...]], None] | None = None,
+    on_accept: Callable[[int, int, bytes], None] | None = None,
 ) -> bytes:
     """Rank all byte candidates; noisy mode uses randomized paired medians.
 
@@ -177,17 +175,26 @@ def recover_signature(
                     guess[position] = candidate
                     result = measure(bytes(guess))
                     if result.accepted:
+                        if on_accept is not None:
+                            on_accept(attempt, position, bytes(guess))
                         return bytes(guess)
                     value = result.elapsed_us
                     if paired:
                         guess[position] = candidate ^ 128
                         control = measure(bytes(guess))
                         if control.accepted:
+                            if on_accept is not None:
+                                on_accept(attempt, position, bytes(guess))
                             return bytes(guess)
                         value -= control.elapsed_us
                     scores[candidate].append(value)
-            guess[position] = max(range(256), key=lambda byte: median_low(scores[byte]))
+            medians = tuple(median_low(values) for values in scores)
+            if on_scores is not None:
+                on_scores(attempt, position, medians)
+            guess[position] = max(range(256), key=medians.__getitem__)
         if measure(bytes(guess)).accepted:
+            if on_accept is not None:
+                on_accept(attempt, 20, bytes(guess))
             return bytes(guess)
     raise ValueError(
         "Timing recovery failed; increase samples or reduce transport noise"
@@ -236,6 +243,8 @@ def recover_signature_noisy_manual(
     samples: int = 65,
     entropy: Entropy | None = None,
     attempts: int = 2,
+    on_scores: Callable[[int, int, tuple[int, ...]], None] | None = None,
+    on_accept: Callable[[int, int, bytes], None] | None = None,
 ) -> bytes:
     if samples < 1 or samples % 2 == 0 or attempts < 1:
         raise ValueError("Use a positive odd sample count and positive attempt count")
@@ -253,21 +262,31 @@ def recover_signature_noisy_manual(
                     guess[position] = candidate
                     result = measure(bytes(guess))
                     if result.accepted:
+                        if on_accept is not None:
+                            on_accept(attempt, position, bytes(guess))
                         return bytes(guess)
                     guess[position] = candidate ^ 128
                     control = measure(bytes(guess))
                     if control.accepted:
+                        if on_accept is not None:
+                            on_accept(attempt, position, bytes(guess))
                         return bytes(guess)
                     scores[candidate].append(result.elapsed_us - control.elapsed_us)
             best_score = None
             best_byte = 0
+            medians = []
             for candidate in range(256):
                 score = median_manual(scores[candidate])
+                medians.append(score)
                 if best_score is None or score > best_score:
                     best_score = score
                     best_byte = candidate
+            if on_scores is not None:
+                on_scores(attempt, position, tuple(medians))
             guess[position] = best_byte
         if measure(bytes(guess)).accepted:
+            if on_accept is not None:
+                on_accept(attempt, 20, bytes(guess))
             return bytes(guess)
     raise ValueError("Timing recovery failed; increase samples or reduce noise")
 
