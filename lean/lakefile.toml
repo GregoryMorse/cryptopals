@@ -33348,3 +33348,40 @@ needs = ['P256HistoricalCall870']
 [[lean_lib]]
 name = 'AuditP256Booth'
 needs = ['P256Booth']
+
+# Source modules retained by the generated all-theorem axiom audit.
+[[lean_lib]]
+name = 'BiasedECDSALatticeWitness'
+
+[[lean_lib]]
+name = 'ConcreteDuplicateRSA61'
+
+[[lean_lib]]
+name = 'ConcreteDuplicateRSA61Inputs'
+
+[[lean_lib]]
+name = 'ConcreteDuplicateRSA61P'
+
+[[lean_lib]]
+name = 'ConcreteDuplicateRSA61Q'
+
+[[lean_lib]]
+name = 'ConcreteLll62TracePair'
+
+[[lean_lib]]
+name = 'DuplicateSignatureECDSA'
+
+[[lean_lib]]
+name = 'DuplicateSignatureRSA'
+
+[[lean_lib]]
+name = 'MD4SourceInterop55'
+
+[[lean_lib]]
+name = 'Pratt61'
+
+[[lean_lib]]
+name = 'Runner'
+
+[[lean_lib]]
+name = 'SEAEtaAcceptedSourceAtkin'

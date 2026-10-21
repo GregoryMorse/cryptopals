@@ -11,6 +11,7 @@ import argparse
 import os
 import re
 import subprocess
+import tomllib
 from dataclasses import dataclass
 from functools import cache
 
@@ -113,6 +114,14 @@ def inventory() -> tuple[list[Declaration], set[str], int]:
     qualified = [item.qualified_name for item in declarations]
     if len(qualified) != len(set(qualified)):
         raise RuntimeError("A public theorem is declared in more than one file")
+    configuration = tomllib.loads(
+        (lean_dir / "lakefile.toml").read_text(encoding="utf-8")
+    )
+    registered = {target["name"] for target in configuration.get("lean_lib", [])}
+    if missing_targets := sorted({item.module for item in declarations} - registered):
+        raise RuntimeError(
+            f"Lean theorem modules absent from lakefile.toml: {missing_targets}"
+        )
 
     static = [
         name
