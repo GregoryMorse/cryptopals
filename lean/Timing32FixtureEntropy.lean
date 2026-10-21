@@ -114,6 +114,19 @@ theorem fixture_read_word (seed : List Byte) (counter blocks word : Nat)
     (4 * word) 32 4 (by omega)]
   rw [fixture_read_block seed counter blocks hcounter]
 
+/-- Every four-byte sampler draw is in counter block `draw / 8` at word
+`draw % 8`. This connects a numeric chunk certificate to the source's
+sequential `below` calls without assuming block-aligned reads by hand. -/
+theorem fixture_read_draw (seed : List Byte) (blocks draw : Nat)
+    (h : draw < 8 * blocks) :
+    fixtureRead (fixtureStream seed blocks) (4 * draw) 4 =
+      fixtureRead (fixtureHashBlock seed (draw / 8)) (4 * (draw % 8)) 4 := by
+  have hcounter : draw / 8 < blocks := by omega
+  have hword : draw % 8 < 8 := Nat.mod_lt _ (by decide)
+  have offset : 4 * draw = 32 * (draw / 8) + 4 * (draw % 8) := by omega
+  rw [offset]
+  exact fixture_read_word seed (draw / 8) blocks (draw % 8) hcounter hword
+
 /-- The host sampler reads four bytes in network order, then rejects the
 incomplete final interval before reducing modulo the requested bound. -/
 def fixtureWord32 (bytes : List Byte) : Nat :=
@@ -145,6 +158,16 @@ theorem fixture_below_first (stream : List Byte) (offset bound tries : Nat)
     fixtureBelow stream offset bound (tries + 1) =
       some (fixtureWord32 (fixtureRead stream offset 4) % bound, offset + 4) := by
   simp [fixtureBelow, h]
+
+theorem fixture_below_second (stream : List Byte) (offset bound tries : Nat)
+    (reject : ¬ fixtureWord32 (fixtureRead stream offset 4) <
+      2 ^ 32 - 2 ^ 32 % bound)
+    (accept : fixtureWord32 (fixtureRead stream (offset + 4) 4) <
+      2 ^ 32 - 2 ^ 32 % bound) :
+    fixtureBelow stream offset bound (tries + 2) =
+      some (fixtureWord32 (fixtureRead stream (offset + 4) 4) % bound,
+        offset + 8) := by
+  simp [fixtureBelow, reject, accept, Nat.add_assoc]
 
 theorem fixture_below_result_lt (stream : List Byte) (offset bound tries value next : Nat)
     (hbound : 0 < bound)
