@@ -41,6 +41,14 @@ fault-only route. Literal Python/C# Tonelli-Shanks, dictionary/walk and
 search-loop refinement remain open. The configured 32-unknown-bit fallback
 does not supply the same guarantee for larger unknown suffixes.
 
+`Fault66HostTable` strengthens the mathematical bridge for that fallback:
+below the certified base order, no baby point repeats within the host's
+square-root table width. The full first-insert table and giant scan therefore
+agree with the previously proved early-repeat model. Lean composes a sound
+finite scan's prefix with exact full-table suffix recovery. This is a
+group-level model of the Python/C# loop; literal dictionary, curve-operation,
+point-lift, and control-flow refinement remain open.
+
 `Fault66FullBudget` additionally bounds a full-width 125-bit scalar's
 123 nonfinal unknown bits. Conditional on the adaptive `1/512` per-coordinate
 success premise, 60,416 uniform trials per bit give an exhaustion union bound

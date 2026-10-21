@@ -1,5 +1,17 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-21: Challenge 66 full-table offline proof bridge
+
+`Fault66HostTable.lean` proves a baby-step repeat is impossible whenever the
+square-root table width stays below the base point's order. In particular,
+the complete first-insert baby table and giant scan used by the Python/C#
+bounded-log routes have the same mathematical result as the existing Lean
+early-repeat model throughout the canonical Challenge 66 suffix interval.
+Its soundness and exact-recovery theorems specialize to the certified base
+point and compose with a sound finite scan's MSB prefix. The focused axiom
+audit runs at `-M2048`. Literal host dictionary, affine arithmetic,
+Tonelli-Shanks, and scanner control-flow refinement remain open.
+
 ## 2026-10-21: Challenge 66 full-width conditional scan allocation
 
 `Fault66FullBudget.lean` proves the published base order has 125 bits. A

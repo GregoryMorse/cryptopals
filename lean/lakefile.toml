@@ -33159,6 +33159,12 @@ name = 'Fault66FullBudget'
 name = 'AuditFault66FullBudget'
 
 [[lean_lib]]
+name = 'Fault66HostTable'
+
+[[lean_lib]]
+name = 'AuditFault66HostTable'
+
+[[lean_lib]]
 name = 'GCM64GrayScan'
 
 [[lean_lib]]

@@ -2642,6 +2642,14 @@ scan steps imply the exact scalar and bounded recovery. This proves the
 fixed mathematical oracle instance. The literal Python/C# Tonelli-Shanks
 and search-loop refinements remain separate.
 
+[`Fault66HostTable.lean`](../lean/Fault66HostTable.lean) proves that the
+complete first-insert baby table used for deterministic offline completion
+cannot encounter a repeat below the certified base order. It identifies the
+full-table and early-repeat mathematical models, proves soundness and exact
+recovery on the challenge curve, and composes a sound finite scan's prefix
+with the full-table suffix result. Literal Python/C# data-structure and curve
+refinement remain outside that theorem.
+
 [`P256CarryLimb.lean`](../lean/P256CarryLimb.lean) now proves the arithmetic
 of the paper's four 64-bit subtraction/correction registers and faulty
 selector for all canonical inputs. Its final output is exactly the existing

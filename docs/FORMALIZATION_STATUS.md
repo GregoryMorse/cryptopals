@@ -2,12 +2,21 @@
 
 **Repository-wide audit coverage (2026-10-21).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,349 public theorem declarations in root Lean
+listings, inventories all 29,358 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,036 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Challenge 66 full-table offline bridge (2026-10-21).**
+[`Fault66HostTable.lean`](../lean/Fault66HostTable.lean) rules out any baby-step
+repeat before the base order, identifies the full first-insert table/giant
+scan with the previous early-repeat model below that order, and proves
+soundness and exact suffix recovery for the certified curve base. A final
+theorem composes a sound finite scan's known prefix directly with this
+full-table model. Its focused axiom audit passes at `-M2048`; literal
+Python/C# dictionary and elliptic-arithmetic refinement remains open.
 
 **Challenge 66 full-width conditional allocation (2026-10-21).**
 [`Fault66FullBudget.lean`](../lean/Fault66FullBudget.lean) proves the challenge

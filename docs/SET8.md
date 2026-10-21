@@ -2269,6 +2269,14 @@ bound is below `2^-128` if every history has conditional success probability
 at least `1/512`. The deterministic SHA-256 predicate and sequential host x
 scan have not been shown to satisfy that premise.
 
+`Fault66HostTable.lean` closes a separate mathematical mismatch in offline
+completion: the hosts populate the whole first-insert baby table, while the
+older Lean model had an early-repeat branch. Below the certified base order,
+the repeat cannot occur. The resulting full-table soundness and exact-recovery
+theorems compose with the finite scan's known prefix for the actual challenge
+curve. Literal dictionary, point-lift, affine-arithmetic, and scanner-loop
+refinement remain open.
+
 `SchoofElementaryBound.lean` provides an unconditional alternative to the
 Hasse interval for the final CRT step. An odd-characteristic short curve has
 at least the identity and at most two points above each field element, hence

@@ -1,0 +1,11 @@
+import Fault66HostTable
+
+#print axioms Cryptopals.Fault66HostTable.no_repeat_below_order
+#print axioms Cryptopals.Fault66HostTable.full_table_eq_host_below_order
+#print axioms Cryptopals.Fault66HostTable.full_table_additive_eq_host_below_order
+#print axioms Cryptopals.Fault66HostTable.full_table_additive_sound
+#print axioms Cryptopals.Fault66HostTable.full_table_additive_recovers_exponent
+#print axioms Cryptopals.Fault66HostTable.challenge_base_full_table_eq_host
+#print axioms Cryptopals.Fault66HostTable.challenge_base_full_table_recovers
+#print axioms Cryptopals.Fault66HostTable.known_prefix_full_table_exact
+#print axioms Cryptopals.Fault66HostTable.scanned_prefix_full_table_exact
