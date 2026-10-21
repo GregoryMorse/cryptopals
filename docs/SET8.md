@@ -2555,6 +2555,13 @@ index 2,176, and the full shifted-effect fold's equality to the packed GCM
 map. Its five endpoints pass the focused `-M2048` audit. The literal C#
 `BigInteger` loop and array-index semantics remain to be refined to this
 bounded model.
+[`GCM64RowAssembly.lean`](../lean/GCM64RowAssembly.lean) now models the
+128-row XOR accumulator of `MapForTweak`. It proves each accumulated row is
+the selected-effect fold, that Python's lowbit enumeration and C#'s shifted
+bit scan assemble identical row arrays for every bounded selector and every
+cached basis map. Its four endpoints pass the focused `-M2048` axiom audit.
+The host integer bounds, array lengths, and cached basis-map construction
+still need direct source refinement.
 When the final homogeneous matrix has full rank, both hosts return `H = 0`
 without the final probe; Lean proves that consequence of full rank.
 The Challenge 65 packed matrix now has a Lean proof that every affine target
