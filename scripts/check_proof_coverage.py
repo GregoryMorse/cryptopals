@@ -118,9 +118,14 @@ def inventory() -> tuple[list[Declaration], set[str], int]:
         (lean_dir / "lakefile.toml").read_text(encoding="utf-8")
     )
     registered = {target["name"] for target in configuration.get("lean_lib", [])}
-    if missing_targets := sorted({item.module for item in declarations} - registered):
+    required_targets = {
+        path.stem
+        for path in lean_dir.glob("*.lean")
+        if not path.stem.startswith("Audit")
+    } | {item.module for item in declarations}
+    if missing_targets := sorted(required_targets - registered):
         raise RuntimeError(
-            f"Lean theorem modules absent from lakefile.toml: {missing_targets}"
+            f"Lean source modules absent from lakefile.toml: {missing_targets}"
         )
 
     static = [
