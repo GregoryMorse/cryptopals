@@ -29,7 +29,6 @@ UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
 EXCEPTION_MEMORY_MIB = 4096
-BUILD_GROUP_SIZE = 1
 
 
 @dataclass(frozen=True)
@@ -191,47 +190,46 @@ def module_needs_build(module: str) -> bool:
 
 
 def build_module(module: str, environment: dict[str, str]) -> None:
-    print(f"Building missing or stale Lean module {module}", flush=True)
-    log = ROOT / "outputs/proof-coverage" / f"build-{module.replace('.', '_')}.log"
-    log.parent.mkdir(parents=True, exist_ok=True)
-    with log.open("w", encoding="utf-8") as stream:
-        result = subprocess.run(
-            ["lake", "build", module],
-            cwd=ROOT / "lean",
-            env=environment,
-            stdout=stream,
-            stderr=subprocess.STDOUT,
-        )
-    if result.returncode:
-        raise RuntimeError(
-            f"Lake failed to build {module}; see {log}:\n"
-            f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
-        )
-    module_needs_build.cache_clear()
+    build_batch_modules([module], module.replace(".", "_"), environment)
+
+
+def stale_build_order(modules: list[str]) -> list[str]:
+    """Put stale local imports before importers so Lake cannot spawn them together."""
+    ordered: list[str] = []
+    visited: set[str] = set()
+
+    def visit(module: str) -> None:
+        if module in visited or not module_needs_build(module):
+            return
+        visited.add(module)
+        source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
+        for dependency in IMPORT.findall(source.read_text(encoding="utf-8")):
+            visit(dependency)
+        ordered.append(module)
+
+    for module in modules:
+        visit(module)
+    return ordered
 
 
 def build_batch_modules(
     modules: list[str], label: str, environment: dict[str, str]
 ) -> None:
-    """Build one target at a time to avoid concurrent multi-GiB Lean jobs."""
-    for start in range(0, len(modules), BUILD_GROUP_SIZE):
-        group = [
-            module
-            for module in modules[start : start + BUILD_GROUP_SIZE]
-            if module_needs_build(module)
-        ]
-        if not group:
+    """Build stale local dependencies first, one Lake root at a time."""
+    ordered = stale_build_order(modules)
+    for start, module in enumerate(ordered):
+        if not module_needs_build(module):
             continue
         print(
-            f"Building {len(group)} missing or stale Lean modules "
-            f"for generated audit {label}: {group[0]} to {group[-1]}",
+            f"Building stale Lean module {start + 1}/{len(ordered)} "
+            f"for audit {label}: {module}",
             flush=True,
         )
         log = ROOT / "outputs/proof-coverage" / f"build-audit-{label}-{start:04d}.log"
         log.parent.mkdir(parents=True, exist_ok=True)
         with log.open("w", encoding="utf-8") as stream:
             result = subprocess.run(
-                ["lake", "build", *group],
+                ["lake", "build", module],
                 cwd=ROOT / "lean",
                 env=environment,
                 stdout=stream,
@@ -239,7 +237,7 @@ def build_batch_modules(
             )
         if result.returncode:
             raise RuntimeError(
-                f"Lake failed to build generated audit {label}; see {log}:\n"
+                f"Lake failed to build {module} for audit {label}; see {log}:\n"
                 f"{log.read_text(encoding='utf-8', errors='replace')[-2500:]}"
             )
         module_needs_build.cache_clear()
