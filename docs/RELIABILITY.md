@@ -330,9 +330,7 @@ controls early rejection; proving its Miller–Rabin arithmetic and strong-liar
 law belongs to Round 04c. Each realized call is tagged with the repository's
 `CallSlot`: ordinal zero is the candidate, ordinals one through eighty are
 witnesses. Lean proves that the tag maps to its existing `candidateCallIndex`
-and that the tagged call is a measurable past-byte event. The outer prime
-search, pair retries and `FromPrimes` rechecks still need source-specific
-controllers and abort attribution.
+and that the tagged call is a measurable past-byte event.
 [`Rsa39PrimeController.lean`](../lean/Rsa39PrimeController.lean) now folds a
 flat call-result history into the source's `2^17` candidate trials. Failed
 screens and rejected witnesses advance to the next candidate; 80 accepted
@@ -341,7 +339,18 @@ outer abort implies an actual nested sampler `none`, while reaching the
 candidate cap merely stops further calls. Every candidate and witness draw
 is assigned its `CallSlot` and `candidateCallIndex`, and its realized tag is
 prefix-determined. The witness verdict is still an abstract deterministic
-function, and the two-prime/key-pair controller and rechecks remain open.
+function.
+[`Rsa39KeyController.lean`](../lean/Rsa39KeyController.lean) now composes two
+prime searches, up to 256 pair rounds and both 80-witness `FromPrimes`
+rechecks. Its pair acceptance is proved equivalent to the earlier
+`pairGood` model, and every emitted candidate, witness or recheck call has
+one of the exact raw-space, mask and upper-half parameters required by the
+`2^-256` OS-byte theorem. Its tagged call is a measurable past-byte event.
+The remaining Round 04b work is to prove the interpreter's visited-call
+sequence obeys the finite slot budget, attribute every actual abort to one
+visited slot, and instantiate the per-slot OS-byte bound. Round 04c must
+replace the abstract witness verdict with the source's modular-arithmetic
+Miller–Rabin test and its quantitative strong-liar law.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

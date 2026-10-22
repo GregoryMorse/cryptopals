@@ -128,10 +128,9 @@ with the addressed raw-table event;
 `≤2^-256` finite fraction for upper-half bounds;
 [`Rsa39CursorOsLaw.lean`](../lean/Rsa39CursorOsLaw.lean) derives fixed-call
 and prefix-determined adaptive-call `≤2^-256` bounds directly from IID OS
-bytes. All focused Lean audits pass under `-M 2048`. The next 04b step is
-the nested source trace: show each actual Python/C# call's starting offset,
-bound and width are determined by already consumed bytes and map each abort
-to its indexed fault slot. The global Challenge 39 guarantee remains
+bytes. All focused Lean audits pass under `-M 2048`. The nested source trace
+is developed in the controllers below; visited-call budgeting and abort
+attribution remain open. The global Challenge 39 guarantee remains
 conditional on that trace and 04c–04e.
 [`Rsa39AdaptiveCursorTrace.lean`](../lean/Rsa39AdaptiveCursorTrace.lean)
 also proves that a source-shaped sampler's result is determined by bytes
@@ -147,17 +146,23 @@ candidate draw, lazy witness sequence and early stop under an abstract
 deterministic witness verdict. It proves no more than 81 call slots, the
 candidate/witness widths and upper-half witness bounds, exact existing
 `candidateCallIndex` tags, and a measurable past-byte event for each tagged
-call. The next 04b step is to compose candidate iterations into the
-`2^17`-trial prime search, then the two searches, 256 pair rounds and
-`FromPrimes` rechecks. Round 04c must replace the abstract witness verdict
+call. The outer composition is detailed below. Round 04c must replace the abstract witness verdict
 with the actual modular-exponentiation Miller–Rabin algorithm and its
 quantitative error law.
 [`Rsa39PrimeController.lean`](../lean/Rsa39PrimeController.lean) now composes
 candidate iterations into one capped prime search and proves its early
 stopping, slot identity, past-byte measurability, and that an outer abort
-implies a nested sampler `none`. The next 04b step is the source's two-prime
-pair retry and `FromPrimes` recheck controller, followed by a theorem that
-each observed abort is one of the existing indexed `CallSlot` faults.
+implies a nested sampler `none`.
+[`Rsa39KeyController.lean`](../lean/Rsa39KeyController.lean) now composes
+both prime searches, 256 pair retries and both `FromPrimes` rechecks in a
+source-shaped flat call-history interpreter. It proves the source's
+distinct/full-width pair check equals the earlier `pairGood` predicate,
+tags every emitted call with an existing candidate or recheck `CallSlot`,
+derives its prefix measurability, and proves all emitted sampler bounds meet
+the exact finite raw-space and mask hypotheses of the `≤2^-256` call law.
+The next 04b obligation is a visited-call sequence bound and an abort-to-slot
+theorem that instantiate that law once for each actual call; merely defining
+the controller does not yet supply those events to the total bound.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host
