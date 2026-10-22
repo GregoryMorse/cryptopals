@@ -275,8 +275,9 @@ the complete 126-condition path yields equal MD4 digests and that the
 two encoded messages are always distinct. The
 [source-selection bridge](../lean/MD4WangSourceSuccess55.lean) proves
 that every candidate returned by the modeled source selector is a
-collision; its final verifier cannot reject that candidate. The
-search reliability bound remains open.
+collision; its final verifier cannot reject that candidate. The modeled
+finite search has a deterministic all-zero fallback and zero exhaustion;
+arbitrary-input Python/C# control-flow refinement remains open.
 
 The [executable Lean source](../lean/MD4ExecutableSource55.lean)
 composes the checked correction stages into one `Option` program.
@@ -286,8 +287,14 @@ the [paper-variant fixture](../lean/MD4ExecutableFixture55.lean)
 certifies the exact prepared block and index-7 fallback that Python
 and C# observe. The
 [three-way source comparison](../scripts/check_md4_source_parity.py)
-also matches 644 structured and seeded starting blocks byte-for-byte.
-General host-to-model refinement and the search probability still need work.
+matches all eight correction-stage blocks on 644 structured and seeded
+starting blocks. [`MD4SourceStageTrace55.lean`](../lean/MD4SourceStageTrace55.lean)
+proves that observing these stages leaves the modeled result and rejection
+unchanged for every starting block. The separate
+[one-attempt comparison](../scripts/check_md4_attempt_parity.py) checks the
+selector and final candidate across all three languages. These finite host
+checks do not yet prove arbitrary-input Python/C# refinement; the modeled
+fallback does not require a random-search probability bound.
 
 [`MD4ModificationCore.lean`](../lean/MD4ModificationCore.lean) proves that
 all 48 MD4 steps use one of eight certified rotations and a valid indexed

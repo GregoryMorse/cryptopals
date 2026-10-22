@@ -205,9 +205,20 @@ to verify the host certificate table matches the Lean witnesses, then
 `python scripts/check_padding48_pratt_hosts.py` to check both host routes and
 a deliberately altered factor.
 [PARI/GP's `isprime` documentation](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html)
-describes its BPSW screen, Selfridge P−1 option, APRCL for medium inputs, and
-ECPP for larger ones; its default `primecert` emits an ECPP certificate. This
-project needs neither PARI nor AKS for the checked fixture.
+describes a BPSW compositeness screen followed by an actual primality proof:
+APRCL for general medium inputs and ECPP for larger ones. Its optional
+Selfridge–Pocklington–Lehmer P−1 route uses predecessor factors, and
+`primecert` can emit an ECPP certificate. `ispseudoprime` is the separate
+probable-prime interface. The Python and C# Lucas/Pratt validators above are
+our own exact, finite-certificate checkers for the active fixture; they do not
+call PARI or reproduce its general APRCL/ECPP algorithms. The corresponding
+Lean theorem checks the same factor tree. Consequently, the primality part of
+this fixed Challenge 48 run spends **zero** of its `2^-128` total failure
+allowance. AKS would add substantial proof work without improving that bound.
+The 80-round Miller–Rabin route for other, uncertified factors has a distinct
+`2^-160` per-odd-composite false-acceptance bound under independent uniform
+witnesses; every challenge using it must also count all candidate tests and
+all other failure events in its *whole-challenge* budget.
 
 ## Lean guarantees and limits
 

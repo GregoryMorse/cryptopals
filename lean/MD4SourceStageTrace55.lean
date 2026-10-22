@@ -1,0 +1,47 @@
+import MD4ExecutableSource55
+
+set_option autoImplicit false
+
+namespace Cryptopals.MD4SourceStageTrace55
+
+abbrev Block := Vector (BitVec 32) 16
+
+/-- The eight observable source boundaries, with no additional choices or
+    repair operations beyond `MD4ExecutableSource55.sourceProgram`. -/
+structure Stages where
+  firstRound : Block
+  afterA5 : Block
+  beforeC5 : Block
+  afterC5 : Block
+  afterB5 : Block
+  afterA6 : Block
+  afterD6 : Block
+  afterC6 : Block
+
+def run (initial : Block) : Option Stages := do
+  let firstRound := Cryptopals.MD4FirstMiddleTail55.firstRoundSource initial
+  let afterA5 := Cryptopals.MD4A5FullLoop55.runA5 firstRound
+  let beforeC5 := Cryptopals.MD4D5HighLoop55.runCompleteD5 afterA5
+  let after25 ← Cryptopals.MD4C5LowLoop55.correct25Checked beforeC5
+  let after26 ← Cryptopals.MD4C5LowLoop55.correct26Checked after25
+  let after28 ← Cryptopals.MD4C5LowTo28.correct28Checked after26
+  let afterC5 ← Cryptopals.MD4C5M14Tail55.correct31Checked
+    (Cryptopals.MD4C5M8Loop55.runSignedM8Tail after28)
+  let afterB5 ← Cryptopals.MD4B5Ordered55.runB5Checked afterC5
+  let afterA6 ← Cryptopals.MD4A6Ordered55.runA6Checked afterB5
+  let afterD6 ← Cryptopals.MD4D6Ordered55.correctD6Checked afterA6
+  let beforeHigh ← Cryptopals.MD4C6Ordered55.runC6LowChecked afterD6
+  let afterC6 ← Cryptopals.MD4C6HighOrdered55.correctHighChecked beforeHigh
+  return ⟨firstRound, afterA5, beforeC5, afterC5, afterB5,
+    afterA6, afterD6, afterC6⟩
+
+/-- Stage instrumentation cannot alter the modifier result or its rejection
+    behavior, for any of the `2^512` starting blocks. -/
+theorem run_final_eq_source (initial : Block) :
+    (run initial).map Stages.afterC6 =
+      Cryptopals.MD4ExecutableSource55.sourceProgram initial := by
+  simp [run, Cryptopals.MD4ExecutableSource55.sourceProgram,
+    Cryptopals.MD4C6ShieldSource55.beforeC5Source, Option.map_eq_bind,
+    Option.bind_assoc]
+
+end Cryptopals.MD4SourceStageTrace55
