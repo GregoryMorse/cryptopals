@@ -3,4 +3,8 @@ import Timing32PairBridge
 #print axioms Cryptopals.NoisyTimingBudget.timing_pair_space_mem_iff
 #print axioms Cryptopals.NoisyTimingBudget.timing_pair_atom_card
 #print axioms Cryptopals.NoisyTimingBudget.timing_pair_atom_uniform_event
+#print axioms Cryptopals.NoisyTimingBudget.lower_tail_atom_uniform_exact
+#print axioms Cryptopals.NoisyTimingBudget.upper_tail_atom_uniform_exact
 #print axioms Cryptopals.NoisyTimingBudget.source_pair_atom_sample_eq
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_lower_atom_iff
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_upper_atom_iff
