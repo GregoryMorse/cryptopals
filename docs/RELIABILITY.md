@@ -457,6 +457,14 @@ The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.
 
+The Python/C# reliability helpers compute Miller-Rabin rounds for a declared
+maximum test count and a *separate* false-prime allowance. For example,
+`2^27` candidate tests at 80 independent uniform bases per composite give the
+simple union bound `2^27 * 4^-80 = 2^-133`. The Challenge 39 Lean theorem uses
+its sharper adaptive bound and separately accounts for sampler, prime-search
+and pair-search exhaustion before asserting `<2^-128` for the whole run. The
+fixed Challenge 48 certificate route spends zero probability on primality.
+
 For Challenge 59's published curve orders, Lean independently proves the
 128-bit field modulus and every selected order component prime using recursive
 Lucas certificates. This removes primality uncertainty from those fixed

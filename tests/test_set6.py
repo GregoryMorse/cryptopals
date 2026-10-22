@@ -455,6 +455,21 @@ def test_complete_case_pratt_certificate_rejects_modified_factor():
     assert not rsa.verify_padding48_pratt(p + 2, q, manual=True)
 
 
+def test_general_lucas_certificate_checks_factorization_and_order():
+    from Python.Set5.primality_certificate import LucasNode, verify_lucas_certificate
+
+    valid = (LucasNode(101, 2, (2, 2, 5, 5)),)
+    for manual in (False, True):
+        assert verify_lucas_certificate((101,), valid, manual=manual)
+        assert not verify_lucas_certificate((105,), valid, manual=manual)
+        for malformed in (
+            LucasNode(101, 4, (2, 2, 5, 5)),
+            LucasNode(101, 2, (2, 5, 5)),
+            LucasNode(101, 2, (2, 2, 25)),
+        ):
+            assert not verify_lucas_certificate((101,), (malformed,), manual=manual)
+
+
 def test_padding_oracle_rejects_invalid_inputs_and_limits_false_oracle():
     public = rsa.fixture_key(256).public
     for value in (0, -1, public.modulus):

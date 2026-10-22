@@ -1,7 +1,6 @@
 """Set 6 RSA fixtures and exact-width integer transformations."""
 
 import json
-from math import gcd
 from dataclasses import dataclass
 from functools import cache
 
@@ -9,7 +8,8 @@ from Python.data import DATA
 from Python.entropy import Entropy
 from Python.reliability import byte_rejection_attempts
 from Python.Set1.Solution1_1 import decode_hex_manual
-from Python.Set5.arithmetic import decode_integer_manual, extended_gcd, invmod, is_probable_prime, modexp
+from Python.Set5.arithmetic import decode_integer_manual, invmod, is_probable_prime, modexp
+from Python.Set5.primality_certificate import LucasNode, verify_lucas_certificate
 from Python.Set5.Solution5_39 import RsaPublicKey
 
 FIXTURE_PRIMALITY_ROUNDS = 80
@@ -20,29 +20,11 @@ def verify_padding48_pratt(p: int, q: int, *, manual: bool = False) -> bool:
     certificate = json.loads((DATA / "pratt-padding48.json").read_text(encoding="utf-8"))
     if (int(certificate["roots"]["p"]), int(certificate["roots"]["q"])) != (p, q):
         return False
-    certified: set[int] = set()
-    power = modexp if manual else pow
-    gcd_fn = (lambda left, right: extended_gcd(left, right)[0]) if manual else gcd
-    for row in certificate["nodes"]:
-        n, base = int(row["n"]), int(row["base"])
-        factors = [int(factor) for factor in row["factors"]]
-        product = 1
-        for factor in factors:
-            if factor not in certified:
-                if factor >= 1_000_000 or factor < 2:
-                    return False
-                divisor = 2
-                while divisor <= factor // divisor:
-                    if factor % divisor == 0:
-                        return False
-                    divisor += 1
-            product *= factor
-        if n <= 2 or n in certified or product != n - 1 or power(base, n - 1, n) != 1:
-            return False
-        if any(gcd_fn(power(base, (n - 1) // factor, n) - 1, n) != 1 for factor in set(factors)):
-            return False
-        certified.add(n)
-    return p in certified and q in certified
+    nodes = tuple(
+        LucasNode(int(row["n"]), int(row["base"]), tuple(map(int, row["factors"])))
+        for row in certificate["nodes"]
+    )
+    return verify_lucas_certificate((p, q), nodes, manual=manual)
 
 
 @dataclass(frozen=True)

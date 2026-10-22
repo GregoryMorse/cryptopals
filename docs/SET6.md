@@ -218,7 +218,13 @@ allowance. AKS would add substantial proof work without improving that bound.
 The 80-round Miller–Rabin route for other, uncertified factors has a distinct
 `2^-160` per-odd-composite false-acceptance bound under independent uniform
 witnesses; every challenge using it must also count all candidate tests and
-all other failure events in its *whole-challenge* budget.
+all other failure events in its *whole-challenge* budget. The exact Lucas
+checker is now reusable in Python and C# for any supplied complete P-1 factor
+tree; the Challenge 48 fixture uses that shared checker. The round-budget
+helper computes the minimum Miller-Rabin rounds for an explicitly allocated
+false-prime allowance across a bounded number of tests. For example, at most
+`2^27` tests and an allocated `2^-133` error require 80 rounds. This does not
+allocate the sampler, search or other challenge failure events.
 
 ## Lean guarantees and limits
 

@@ -534,6 +534,14 @@ def test_primality_small_domain_and_generated_key_bit_lengths():
         ar.is_probable_prime(101, rounds=0)
 
 
+def test_whole_challenge_primality_round_allocation():
+    from Python.reliability import primality_rounds_for_tests
+
+    rounds = primality_rounds_for_tests(1 << 27, error_bits=133)
+    assert rounds == 80
+    assert (1 << 27) * (1 << 133) <= 1 << (2 * rounds)
+
+
 def test_openssl_fixtures_validate_independently_as_rsa_private_keys():
     fixture = json.loads((DATA / "rsa-set5-fixtures.json").read_text(encoding="utf-8"))
     primes = []

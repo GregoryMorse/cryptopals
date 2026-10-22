@@ -19,6 +19,17 @@ public static class Reliability
         return result;
     }
 
+    /// <summary>
+    /// Miller-Rabin rounds allocating at most 2^-errorBits false acceptances
+    /// across maxTests. Sampler and search exhaustion have separate budgets.
+    /// </summary>
+    public static int PrimalityRoundsForTests(int maxTests, int errorBits)
+    {
+        if (maxTests < 1 || errorBits < 1)
+            throw new ArgumentException("Use positive test count and error bits.");
+        return checked((errorBits + CeilLog2(maxTests) + 1) / 2);
+    }
+
     public static int ByteRejectionAttempts(int outputCount)
     {
         if (outputCount < 0) throw new ArgumentException("Output count must be nonnegative.");

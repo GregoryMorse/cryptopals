@@ -20,6 +20,18 @@ def ceil_log2(value: int) -> int:
     return (value - 1).bit_length()
 
 
+def primality_rounds_for_tests(max_tests: int, *, error_bits: int) -> int:
+    """Rounds giving at most 2^-error_bits false primes across max_tests.
+
+    Each independent uniform Miller-Rabin base fools any fixed odd composite
+    with probability at most 1/4. This budgets only false acceptance; bounded
+    witness sampling and prime-search exhaustion require separate allowances.
+    """
+    if max_tests < 1 or error_bits < 1:
+        raise ValueError("Use positive test count and error bits")
+    return (error_bits + ceil_log2(max_tests) + 1) // 2
+
+
 def retry_budget(
     failure_numerator: int,
     denominator: int,

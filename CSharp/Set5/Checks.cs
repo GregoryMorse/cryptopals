@@ -269,6 +269,19 @@ internal static class Set5Checks
                 "Manual prime sampling parity");
         }
         Check(!Arithmetic.IsProbablePrime(341550071728321) && !Arithmetic.IsProbablePrime(3825123056546413051), "Strong pseudoprimes");
+        Check(Reliability.PrimalityRoundsForTests(1 << 27, 133) == Reliability.PrimalityRounds,
+            "whole-challenge Miller-Rabin test budget");
+        foreach (bool manual in new[] { false, true })
+        {
+            Check(PrimalityCertificate.VerifyLucas([101],
+                [new LucasNode(101, 2, [2, 2, 5, 5])], manual),
+                "generic exact Lucas primality certificate");
+            Check(!PrimalityCertificate.VerifyLucas([101],
+                [new LucasNode(101, 4, [2, 2, 5, 5])], manual)
+                && !PrimalityCertificate.VerifyLucas([101],
+                    [new LucasNode(101, 2, [2, 2, 25])], manual),
+                "Lucas certificate rejects invalid order and composite factors");
+        }
     }
     private static void Check5_40()
     {
