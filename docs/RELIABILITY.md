@@ -253,8 +253,11 @@ does not claim its source-level probability premises are proved.
 [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a
 finite-valued sampler bound chosen from earlier observations does not increase
 the `2^-256` failure budget: a `2^-256` conditional bound on every bound fiber
-mixes to the same unconditional bound. The required conditional law for the
-fresh, variable-length OS stream remains open.
+mixes to the same unconditional bound. It also proves the 256-draw prefix
+contraction from a per-draw conditional half-rejection law on each adaptive
+bound fiber, and identifies complete rejection with the source's
+`firstGood = none` branch. The required conditional fresh-draw law for the
+variable-length OS stream remains open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
