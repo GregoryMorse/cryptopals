@@ -361,10 +361,14 @@ probable-prime predicate on each sampled base. Its modular exponentiation
 uses the already proved manual arithmetic in `ModularArithmetic`.
 [`Rsa39WitnessTable.lean`](../lean/Rsa39WitnessTable.lean) proves that a
 quarter bound on the exact passing-base count yields at most `4^-80` for a
-fixed uniform 80-witness table. This does not yet establish the Rabin/Monier
-strong-liar cardinal theorem in Lean, nor the adaptive source sampler's
-independent accepted-witness law or the connection to the prime/key
-controllers; those are the remaining Round 04c obligations.
+fixed uniform 80-witness table. It also proves that Rabin's published
+full-range `1..n-1` quarter premise implies the source's `2..n-2` quarter
+bound: base 1 is always a liar and its removal more than compensates for the
+smaller denominator. [`Rsa39MillerRabinHost.lean`](../lean/Rsa39MillerRabinHost.lean)
+ties a sampled witness and the prime controller's found branch to the
+canonical predicate. The Rabin/Monier cardinal theorem remains a named
+premise, not a Lean-proved group theorem. The adaptive accepted-witness law,
+prime no-false-rejection and whole-controller report event still need proofs.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

@@ -177,8 +177,8 @@ def witnessPass (modulus basis : Nat) : Bool :=
     initial == 1 || initial == modulus - 1 ||
       acceptsSquareChain modulus initial (parts.2 - 1)
 
-/-- The mathematical strong probable-prime predicate on the exact bases
-sampled by the host. The first disjunct is the initial `d`th power; the
+/-- The mathematical strong probable-prime predicate on nonzero residue
+bases, including the exact bases sampled by the host. The first disjunct is the initial `d`th power; the
 second includes `count = 0` for the initial `n-1` check. -/
 def strongPass (modulus basis : Nat) : Prop :=
   let parts := splitTwos (modulus - 1)
@@ -188,7 +188,7 @@ def strongPass (modulus basis : Nat) : Prop :=
 
 theorem witnessPass_iff_strongPass (modulus basis : Nat)
     (hModulus : 3 ≤ modulus) (hOdd : modulus % 2 = 1)
-    (hLower : 2 ≤ basis) (hUpper : basis ≤ modulus - 2) :
+    (hLower : 1 ≤ basis) (hUpper : basis ≤ modulus - 1) :
     witnessPass modulus basis = true ↔ strongPass modulus basis := by
   have hBasisLt : basis < modulus := by omega
   have hReduced : basis % modulus = basis :=

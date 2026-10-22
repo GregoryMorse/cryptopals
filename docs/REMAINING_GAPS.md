@@ -103,7 +103,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 |---|---|
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
 | 04b | **Closed 2026-10-22.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget, no-repeat property, source abort attribution and optional stopped-offset IID-byte law are proved. `Rsa39SlotSelector` now instantiates the finite per-slot selector from the Python/C# source-shaped trace, proves every selector fiber is prefix-determined, and derives `≤2^-256` for each visited slot and `≤2^-222` for their union. Python RSA-focused tests and C# Set 5 checks pass; focused Lean axiom audits pass with `-M 2048`. |
-| 04c | **In progress.** `Rsa39MillerRabinSource` now proves that the source's early-exit modular-square loop is equivalent to the standard strong probable-prime predicate on every sampled base. `Rsa39WitnessTable` counts all 80-witness acceptance tables and proves the `4^-80 = 2^-160` conditional finite probability bound. Still prove or explicitly import Rabin/Monier's strong-liar quarter bound for the exact `[2,n-2]` interval, couple each adaptively visited witness batch to independent uniform accepted samples while charging sampler aborts, and connect the concrete verdict to the prime/key controllers. Then establish the per-slot report-disagreement law. |
+| 04c | **In progress.** `Rsa39MillerRabinSource` proves the source's early-exit square loop equivalent to the standard strong probable-prime predicate for every nonzero base. `Rsa39WitnessTable` counts all 80-witness tables, proves the conditional `4^-80 = 2^-160` bound, and formally transfers Rabin's full `1..n-1` quarter premise to the source's `2..n-2` interval by accounting for base 1. `Rsa39MillerRabinHost` links each controller witness decision and its success branch to this predicate. Still prove or retain as a clearly named published-theorem premise the Rabin/Monier full-range quarter count; couple each adaptively visited witness batch to independent uniform accepted samples while charging sampler aborts; prove prime no-false-rejection and the per-slot report-disagreement law through the complete controller trace. |
 | 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
 | 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
@@ -185,13 +185,16 @@ controller's prefix-determined call events, and proves the actual
 source-shaped sampler failure bound `≤2^-222` after the indexed union.
 This closes 04b under the independent-uniform-OS-byte model; 04c–04f still
 need the Miller–Rabin, prime, pair and final failure-event coupling.
-Round 04c starts in
+Round 04c continues in
 [`Rsa39MillerRabinSource.lean`](../lean/Rsa39MillerRabinSource.lean):
-the manual power-of-two stripping has proved factorization and odd-part
-properties, the source witness decision and square chain are explicit,
-and a successful witness draw is proved to lie in `[2,n-2]`. The next
-obligations are the source arithmetic refinement, the composite
-strong-liar count, and the adaptive 80-witness report law.
+the manual power-of-two stripping, modular exponentiation and early-exit
+square chain now have source-to-strong-test proofs. The full-range published
+quarter premise transfers to the host range in
+[`Rsa39WitnessTable.lean`](../lean/Rsa39WitnessTable.lean), and
+[`Rsa39MillerRabinHost.lean`](../lean/Rsa39MillerRabinHost.lean) connects the
+prime controller's witness step to that test. The remaining obligations are
+the composite strong-liar theorem/premise, prime completeness and the
+adaptive 80-witness report law across the complete trace.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

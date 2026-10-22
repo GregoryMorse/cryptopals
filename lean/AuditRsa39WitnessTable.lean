@@ -1,8 +1,15 @@
 import Rsa39WitnessTable
 
 #print axioms Cryptopals.Rsa39WitnessTable.passingTable_iff
+#print axioms Cryptopals.Rsa39WitnessTable.embedSample_injective
+#print axioms Cryptopals.Rsa39WitnessTable.witnessPass_one
+#print axioms Cryptopals.Rsa39WitnessTable.source_quarter_of_full_quarter
 #print axioms Cryptopals.Rsa39WitnessTable.passingTable_card
 #print axioms Cryptopals.Rsa39WitnessTable.eighty_witness_count
 #print axioms Cryptopals.Rsa39WitnessTable.uniform_eighty_witness_bound
 #print axioms Cryptopals.Rsa39WitnessTable.source_eighty_witness_bound
 #print axioms Cryptopals.Rsa39WitnessTable.passingSamples_iff_strongPass
+#print axioms Cryptopals.Rsa39WitnessTable.fullPassingSamples_iff_strongPass
+#print axioms Cryptopals.Rsa39WitnessTable.fullPassing_eq_strongLiars
+#print axioms Cryptopals.Rsa39WitnessTable.source_quarter_of_rabin
+#print axioms Cryptopals.Rsa39WitnessTable.uniform_eighty_witness_bound_of_rabin

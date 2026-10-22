@@ -13,12 +13,73 @@ explicit premise rather than silently attributed to the source algorithm.
 namespace Cryptopals.Rsa39WitnessTable
 
 open Cryptopals.Rsa39MillerRabinSource
+open Cryptopals.ModularArithmetic
 open ProbabilityTheory MeasureTheory
 open scoped ENNReal
 
 /-- The source samples `random_below(n - 3)` and adds two. -/
 def passingSamples (modulus : Nat) : Finset (Fin (modulus - 3)) :=
   Finset.univ.filter (fun sample => witnessPass modulus (2 + sample.val) = true)
+
+/-- Rabin's usual base range is `1 ≤ a ≤ n-1`. The host instead samples
+`2 ≤ a ≤ n-2`; the exact conversion is proved below. -/
+def fullPassingSamples (modulus : Nat) : Finset (Fin (modulus - 1)) :=
+  Finset.univ.filter (fun sample => witnessPass modulus (1 + sample.val) = true)
+
+def embedSample (modulus : Nat) (sample : Fin (modulus - 3)) :
+    Fin (modulus - 1) :=
+  ⟨sample.val + 1, by omega⟩
+
+theorem embedSample_injective (modulus : Nat) :
+    Function.Injective (embedSample modulus) := by
+  intro a b h
+  apply Fin.ext
+  exact Nat.add_right_cancel (Fin.mk.inj h)
+
+theorem witnessPass_one (modulus : Nat) (hModulus : 3 ≤ modulus) :
+    witnessPass modulus 1 = true := by
+  have hOne : 1 % modulus = 1 := Nat.mod_eq_of_lt (by omega)
+  have hPower : powMod 1 (splitTwos (modulus - 1)).1 modulus = 1 := by
+    rw [powMod_eq, one_pow, hOne]
+  simp [witnessPass, hOne, hPower]
+
+/-- The usual `1..n-1` strong-liar quarter theorem suffices for the
+source's narrower `2..n-2` sampling interval. Removing the base `1`,
+which always passes, offsets the smaller denominator. -/
+theorem source_quarter_of_full_quarter (modulus : Nat)
+    (hModulus : 3 ≤ modulus)
+    (hFull : 4 * (fullPassingSamples modulus).card ≤ modulus - 1) :
+    4 * (passingSamples modulus).card ≤ modulus - 3 := by
+  let one : Fin (modulus - 1) := ⟨0, by omega⟩
+  let interior := (passingSamples modulus).image (embedSample modulus)
+  have hOneMember : one ∈ fullPassingSamples modulus := by
+    simp [one, fullPassingSamples, witnessPass_one modulus hModulus]
+  have hOneOutside : one ∉ interior := by
+    intro h
+    obtain ⟨sample, _, hImage⟩ := Finset.mem_image.mp h
+    have hValue := Fin.mk.inj hImage
+    change sample.val + 1 = 0 at hValue
+    omega
+  have hInterior : interior ⊆ fullPassingSamples modulus := by
+    intro base h
+    obtain ⟨sample, hPass, hImage⟩ := Finset.mem_image.mp h
+    subst base
+    simp only [fullPassingSamples, Finset.mem_filter,
+      Finset.mem_univ, true_and]
+    simpa only [embedSample, passingSamples, Finset.mem_filter,
+      Finset.mem_univ, true_and, Nat.add_assoc, Nat.add_comm,
+      Nat.add_left_comm] using hPass
+  have hSubset : insert one interior ⊆ fullPassingSamples modulus := by
+    intro base h
+    rcases Finset.mem_insert.mp h with hOne | hInner
+    · exact hOne ▸ hOneMember
+    · exact hInterior hInner
+  have hImageCard : interior.card = (passingSamples modulus).card := by
+    exact Finset.card_image_iff.mpr
+      (embedSample_injective modulus).injOn
+  have hCount := Finset.card_le_card hSubset
+  rw [Finset.card_insert_of_notMem hOneOutside, hImageCard] at hCount
+  omega
 
 def passingTable (modulus rounds : Nat) :
     Finset (Fin rounds → Fin (modulus - 3)) :=
@@ -126,6 +187,51 @@ theorem passingSamples_iff_strongPass (modulus : Nat)
   have hRange := sampled_basis_range modulus sample.val sample.isLt
   simp only [passingSamples, Finset.mem_filter, Finset.mem_univ, true_and]
   exact witnessPass_iff_strongPass modulus (2 + sample.val)
-    hModulus hOdd hRange.1 hRange.2
+    hModulus hOdd (by omega) (by omega)
+
+theorem fullPassingSamples_iff_strongPass (modulus : Nat)
+    (hModulus : 3 ≤ modulus) (hOdd : modulus % 2 = 1)
+    (sample : Fin (modulus - 1)) :
+    sample ∈ fullPassingSamples modulus ↔
+      strongPass modulus (1 + sample.val) := by
+  simp only [fullPassingSamples, Finset.mem_filter,
+    Finset.mem_univ, true_and]
+  exact witnessPass_iff_strongPass modulus (1 + sample.val)
+    hModulus hOdd (by omega) (by omega)
+
+/-- The canonical strong-liar set on Rabin's full nonzero base range.
+Its quarter bound is a published number-theoretic result, kept as an
+explicit premise until formalized from group arithmetic in this repository. -/
+noncomputable def strongLiars (modulus : Nat) :
+    Finset (Fin (modulus - 1)) := by
+  classical
+  exact Finset.univ.filter
+    (fun sample => strongPass modulus (1 + sample.val))
+
+theorem fullPassing_eq_strongLiars (modulus : Nat)
+    (hModulus : 3 ≤ modulus) (hOdd : modulus % 2 = 1) :
+    fullPassingSamples modulus = strongLiars modulus := by
+  classical
+  ext sample
+  simpa only [strongLiars, Finset.mem_filter,
+    Finset.mem_univ, true_and] using
+    fullPassingSamples_iff_strongPass modulus hModulus hOdd sample
+
+theorem source_quarter_of_rabin (modulus : Nat)
+    (hModulus : 3 ≤ modulus) (hOdd : modulus % 2 = 1)
+    (hRabin : 4 * (strongLiars modulus).card ≤ modulus - 1) :
+    4 * (passingSamples modulus).card ≤ modulus - 3 := by
+  rw [← fullPassing_eq_strongLiars modulus hModulus hOdd] at hRabin
+  exact source_quarter_of_full_quarter modulus hModulus hRabin
+
+theorem uniform_eighty_witness_bound_of_rabin (modulus : Nat)
+    (hModulus : 5 ≤ modulus) (hOdd : modulus % 2 = 1)
+    (hRabin : 4 * (strongLiars modulus).card ≤ modulus - 1)
+    [MeasurableSpace (Fin 80 → Fin (modulus - 3))]
+    [MeasurableSingletonClass (Fin 80 → Fin (modulus - 3))] :
+    (uniformOn (Set.univ : Set (Fin 80 → Fin (modulus - 3)))).real
+      (passingTable modulus 80 : Set _) ≤ (1 : ℝ) / 4^80 := by
+  exact uniform_eighty_witness_bound modulus (by omega)
+    (source_quarter_of_rabin modulus (by omega) hOdd hRabin)
 
 end Cryptopals.Rsa39WitnessTable
