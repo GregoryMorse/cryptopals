@@ -48,7 +48,11 @@ or discharge the adaptive OS-byte event assembly. The reported candidates
 are now proved to have passed the source screen. `Rsa39KeyWitnessSlots`
 maps each live witness prefix to the finite selected slot and byte cursor,
 and proves a passing nonfinal sample advances exactly one source call and
-one ordinal. Assembly over all 80 slots, prime/pair escape laws, and total
+one ordinal. `Rsa39WitnessRun` composes all 80 actual-source-call slots under
+explicit sampler-result and passing-verdict premises. `Rsa39WitnessOrigin`
+recovers real starting source steps for both runs in a reported key, while
+`Rsa39AnswerPrefix` links final-answer prefixes to actual sampler calls. The
+remaining report-to-80-sample induction, prime/pair escape laws, and total
 host failure-event
 composition also remain open. Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit

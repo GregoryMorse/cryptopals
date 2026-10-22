@@ -1,0 +1,11 @@
+import Rsa39WitnessOrigin
+
+#print axioms Cryptopals.Rsa39WitnessOrigin.firstPrime_origin_step
+#print axioms Cryptopals.Rsa39WitnessOrigin.secondPrime_origin_step
+#print axioms Cryptopals.Rsa39WitnessOrigin.originKey_step
+#print axioms Cryptopals.Rsa39WitnessOrigin.originKey_loggedAt
+#print axioms Cryptopals.Rsa39WitnessOrigin.found_key_has_two_origins
+#print axioms Cryptopals.Rsa39WitnessOrigin.found_first_source_start
+#print axioms Cryptopals.Rsa39WitnessOrigin.found_second_source_start
+#print axioms Cryptopals.Rsa39WitnessOrigin.first_live_bounds_of_future_answer
+#print axioms Cryptopals.Rsa39WitnessOrigin.second_live_bounds_of_future_answer

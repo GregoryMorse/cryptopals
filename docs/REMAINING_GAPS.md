@@ -114,7 +114,7 @@ the open 04c row; they do not change the 40-row repository count.
 | Round | Focused gate |
 |---|---|
 | 04c.1 | **Closed 2026-10-22.** Prove the 80 passing results for each reported prime are actual contiguous source-answer segments, retain both segments across the full key controller, and audit the Lean modules under `-M 2048`. |
-| 04c.2 | **In progress.** The strengthened log proves every reported candidate passed the source screen. `Rsa39KeyWitnessSlots` proves any live first- or second-search witness prefix selects its exact `CallSlot`, step, and byte cursor, and a passing nonfinal sample appends exactly one source answer while selecting the next ordinal at step `+1` and the sampler's consumed cursor. Assemble these local transitions over each reported factor's full 80-result run, including the final phase transition, to prove every recorded result occupies its corresponding selected slot with no intervening call. |
+| 04c.2 | **In progress.** The strengthened log proves every reported candidate passed the source screen. `Rsa39KeyWitnessSlots` identifies each live slot and cursor. `Rsa39WitnessRun` proves all 80 successive selected ordinals and the final phase transition for both searches under hypotheses naming each actual bounded-sampler result. `Rsa39WitnessOrigin` finds exact historical start prefixes and real source start steps for both lists in a reported key. `Rsa39AnswerPrefix` proves that final answers fix the actual next sampler result. Finish the induction matching each reported list element to its source result, including round/trial bounds and no intervening call. |
 | 04c.3 | Equate each candidate's 80-step indexed passing event with the `Rsa39OptionalWitnessPrefixTail` event; union over the finite candidate slots and prove the false-prime report bound using the named Rabin/Monier quarter premise. |
 | 04c.4 | Prove the whole-source wrong-report inclusion, separating sampler aborts and recheck aborts from passing-witness errors; attach their existing finite abort budgets without counting them twice. |
 
@@ -248,6 +248,15 @@ certificates; the indexed OS-byte probability event, sampler-abort charge,
 and report inclusion remain open in 04c. `Rsa39KeyWitnessSlots` ties each
 live witness prefix to its finite selected call slot and exact byte cursor,
 then proves source-step and cursor succession after a passing nonfinal call.
+`Rsa39WitnessRun` composes all 80 selected ordinals and adaptive cursors in
+both searches and proves their eightieth-answer phase transitions, with each
+actual bounded-sampler result as an explicit premise. `Rsa39WitnessOrigin`
+proves both reported runs have exact historical controller start prefixes and
+real source start steps. `Rsa39AnswerPrefix` proves each final-answer prefix
+occurred at a source step, future answers require an active call, and the
+next recorded answer equals that call's actual sampler result. The remaining
+induction must extract the 80 result premises from each reported list and
+derive its start-step round/trial bounds before applying the full-run theorem.
 The focused `-M 2048` axiom audits use only Lean's standard foundational
 axioms.
 

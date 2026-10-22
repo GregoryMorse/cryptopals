@@ -415,6 +415,13 @@ ordinal and exactly the bytes its bounded sampler consumed. The 80-ordinal
 assembly for each reported segment and the adaptive event union remain
 to be proved; these deterministic certificates alone do not establish the
 fresh-key failure probability.
+`Rsa39WitnessRun` now proves the 80-step selected-slot and cursor history,
+including the final phase transition, when the actual source sampler results
+are supplied. `Rsa39WitnessOrigin` finds a real source start step for each
+reported run. `Rsa39AnswerPrefix` proves every final-answer prefix occurred
+at a source step, future answers require an active call, and the next
+recorded answer is that call's actual sampler result. Matching all 80
+reported values to those source calls remains open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

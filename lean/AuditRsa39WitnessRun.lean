@@ -1,0 +1,10 @@
+import Rsa39WitnessRun
+
+#print axioms Cryptopals.Rsa39WitnessRun.valuesAt_sampleAt_eq_self
+#print axioms Cryptopals.Rsa39WitnessRun.tagged_step_result
+#print axioms Cryptopals.Rsa39WitnessRun.first_run_prefix
+#print axioms Cryptopals.Rsa39WitnessRun.second_run_prefix
+#print axioms Cryptopals.Rsa39WitnessRun.first_run_selected_slots
+#print axioms Cryptopals.Rsa39WitnessRun.second_run_selected_slots
+#print axioms Cryptopals.Rsa39WitnessRun.first_run_complete
+#print axioms Cryptopals.Rsa39WitnessRun.second_run_complete
