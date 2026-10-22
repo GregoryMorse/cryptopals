@@ -86,4 +86,35 @@ theorem source_candidate_atoms_law (position : Fin 20)
   rw [same] at composed
   exact composed
 
+
+theorem source_candidate_atoms_product_law (position : Fin 20)
+    (slots : Fin 1025 → Fin 256) :
+    HasLaw (fun table : SourceResidueTable =>
+      fun round => sourcePairAtom table position round (slots round))
+      (MeasureTheory.Measure.pi fun _round : Fin 1025 =>
+        uniformOn (Set.univ : Set TimingPairAtom))
+      (uniformOn (Set.univ : Set SourceResidueTable)) := by
+  have law := source_candidate_atoms_law position slots
+  rw [show (Set.univ : Set (Fin 1025 → TimingPairAtom)) =
+    Set.univ.pi (fun _round : Fin 1025 =>
+      (Set.univ : Set TimingPairAtom)) by ext; simp] at law
+  rw [uniformOn_pi] at law
+  exact law
+
+
+set_option linter.style.haveILetI false in
+theorem source_candidate_atoms_independent (position : Fin 20)
+    (slots : Fin 1025 → Fin 256) :
+    iIndepFun (fun round (table : SourceResidueTable) =>
+      sourcePairAtom table position round (slots round))
+      (uniformOn (Set.univ : Set SourceResidueTable)) := by
+  letI : MeasureTheory.IsProbabilityMeasure
+      (uniformOn (Set.univ : Set SourceResidueTable)) :=
+    (source_candidate_atoms_product_law position slots).isProbabilityMeasure
+  apply (iIndepFun_iff_map_fun_eq_pi_map (by intro round; fun_prop)).2
+  rw [(source_candidate_atoms_product_law position slots).map_eq]
+  congr 1
+  funext round
+  exact (source_pair_atom_law position round (slots round)).map_eq.symm
+
 end Cryptopals.NoisyTimingBudget
