@@ -98,4 +98,26 @@ theorem false_acceptance_probability
     _ ≤ (1 : ℝ) / 4^80 := hP
     _ = (1 : ℝ) / 2^160 := by norm_num
 
+/-- The acceptance error and at most 160 bounded witness-sampler aborts
+    together fit the engineering budget.  `hSampler` must be supplied by a
+    source-level IID-byte argument; it is not inferred from the host fixture. -/
+theorem validation_fault_budget
+    {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
+    (pDraws : Ω → Fin 80 → Fin (concreteP - 3))
+    (qDraws : Ω → Fin 80 → Fin (concreteQ - 3))
+    (hPLaw : HasLaw pDraws
+      (uniformOn (Set.univ : Set (Fin 80 → Fin (concreteP - 3)))) P)
+    (samplerAbort : Set Ω)
+    (hSampler : P.real samplerAbort ≤ (160 : ℝ) / 2^256) :
+    P.real ({ω | FalseAcceptance pDraws qDraws ω} ∪ samplerAbort) <
+      (1 : ℝ) / 2^128 := by
+  have hFalse := false_acceptance_probability P pDraws qDraws hPLaw
+  have hUnion := measureReal_union_le (μ := P)
+    {ω | FalseAcceptance pDraws qDraws ω} samplerAbort
+  calc
+    P.real ({ω | FalseAcceptance pDraws qDraws ω} ∪ samplerAbort) ≤
+        P.real {ω | FalseAcceptance pDraws qDraws ω} + P.real samplerAbort := hUnion
+    _ ≤ (1 : ℝ) / 2^160 + 160 / 2^256 := add_le_add hFalse hSampler
+    _ < (1 : ℝ) / 2^128 := by norm_num
+
 end Cryptopals.PaddingOraclePrimeConfidence48
