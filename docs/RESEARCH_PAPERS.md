@@ -38,8 +38,8 @@ premise. The concrete key-controller phase at each selected slot is proved
 past-byte measurable. The optional 80-call source-phase tail is bounded by
 `2^-160` under explicit passing-prefix event equalities. The concrete
 controller now has exact nonfinal next-call and final-witness phase
-equalities, with actual next-slot selection and consumed-cursor propagation;
-these still need assembly over 80 finite slot indices. The proof-only
+equalities, with actual next-slot selection and consumed-cursor propagation.
+The proof-only
 `Rsa39WitnessLog` exposes 80 actual contiguous passing
 prime-search answers, while `Rsa39KeyWitnessLog` carries two 80-witness
 passing segments in the full key-generation answer list to a reported key,
@@ -48,12 +48,13 @@ or discharge the adaptive OS-byte event assembly. The reported candidates
 are now proved to have passed the source screen. `Rsa39KeyWitnessSlots`
 maps each live witness prefix to the finite selected slot and byte cursor,
 and proves a passing nonfinal sample advances exactly one source call and
-one ordinal. `Rsa39WitnessRun` composes all 80 actual-source-call slots under
-explicit sampler-result and passing-verdict premises. `Rsa39WitnessOrigin`
-recovers real starting source steps for both runs in a reported key, while
-`Rsa39AnswerPrefix` links final-answer prefixes to actual sampler calls. The
-remaining report-to-80-sample induction, prime/pair escape laws, and total
-host failure-event
+one ordinal. `Rsa39WitnessRun` composes all 80 source-call slots under
+explicit sampler-result premises. `Rsa39WitnessOrigin` locates both reported
+run starts; `Rsa39AnswerPrefix` and `Rsa39AnswerSegment` identify their 80
+consecutive actual sampler results. `Rsa39ReportedWitnessRun` therefore
+certifies all 160 selected source slots and byte cursors from a reported key,
+and `Rsa39PairReadyTrace` certifies the source's pair test. The adaptive
+indexed-event union, prime/pair escape laws, and total host failure-event
 composition also remain open. Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

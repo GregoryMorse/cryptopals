@@ -1,0 +1,5 @@
+import Rsa39AnswerSegment
+
+#print axioms Cryptopals.Rsa39AnswerSegment.take_head_drop
+#print axioms Cryptopals.Rsa39AnswerSegment.stateAt_segment_prefix
+#print axioms Cryptopals.Rsa39AnswerSegment.stateAt_segment_sampled

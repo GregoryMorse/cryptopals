@@ -1,11 +1,11 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-22
-found **30,345 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 15,309 of those names; 15,036 names
+found **31,023 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 15,942 of those names; 15,081 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
-15,036 additional names into 114 batches and asks Lean for each theorem's
+15,081 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
 Run `python scripts/check_proof_coverage.py --report` for the inventory,
@@ -21,6 +21,8 @@ At the 2026-10-21 checkpoint, the resumed generated run had passed batches
 dependency rebuild recorded (81 of 384 identified leaves); it has no passing
 batch receipt. These are partial results, not a repository-wide pass.
 
+Because the theorem inventory has grown, earlier numbered batch receipts
+must be reconciled against the current generated contents before reuse.
 Before checking a batch, the gate asks Lake to identify the smallest stale
 dependencies, then builds each one in a separate invocation. This follows
 Lake's content-aware build trace and avoids simultaneous large Lean jobs.

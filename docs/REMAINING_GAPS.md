@@ -36,8 +36,8 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 30,380 public theorems, 15,344 statically listed and 15,036
-requiring 114 generated batches. The latter are present in Lean source, not
+inventory is 31,023 public theorems, 15,942 statically listed and 15,081
+requiring 115 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
 | Round | Gap and exact exit gate |
@@ -92,7 +92,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 38 · 66 PARIS256 | Implement and prove the paper's adaptive five-bit recovery, observation classification, finite resource/failure budget and end-to-end key result for the historical defect, distinct from the official synthetic oracle. |
 | 39.1 · repository | Complete generated axiom batches 42–63, recording actual Lean exits; reconcile the previous 0–41 receipts and rerun any batch without a trustworthy result. The resumed gate passed batch 42 and is rebuilding Schoof dependencies for batch 43. |
 | 39.2 · repository | Complete generated axiom batches 64–85 under the 2,048 MiB default, documenting each justified 4,096 MiB exception. Resolve any missing target or nonfoundational axiom before advancing. |
-| 39.3 · repository | Complete generated axiom batches 86–113 with the same memory and axiom rules. Generated files are not proof receipts until Lean actually exits successfully. |
+| 39.3 · repository | Complete generated axiom batches 86–114 with the same memory and axiom rules. Generated files are not proof receipts until Lean actually exits successfully. |
 | 39.4 · repository | Run `python scripts/check_proofs.py` without a resumed start index and obtain a green complete Lake/static/generated gate. Recheck the full `sorry`/`admit`/custom-`axiom` scan and update the inventory from that command's output. |
 | 40 · release | Run all Python tests, all C# challenge checks, the complete Lean build/audit and cross-language official/parity fixtures. Reconcile [research papers](RESEARCH_PAPERS.md), [reliability](RELIABILITY.md), [Cryptopals errata](CRYPTOPALS_ERRATA.md), Wang/Naito errata and each set guide; add and run an actual GitHub gate before claiming remote validation. |
 
@@ -103,7 +103,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 |---|---|
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
 | 04b | **Closed 2026-10-22.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget, no-repeat property, source abort attribution and optional stopped-offset IID-byte law are proved. `Rsa39SlotSelector` now instantiates the finite per-slot selector from the Python/C# source-shaped trace, proves every selector fiber is prefix-determined, and derives `≤2^-256` for each visited slot and `≤2^-222` for their union. Python RSA-focused tests and C# Set 5 checks pass; focused Lean axiom audits pass with `-M 2048`. |
-| 04c | **In progress.** `Rsa39MillerRabinSource` equates the source square loop with the strong probable-prime predicate. `Rsa39WitnessTable` transfers the published Rabin/Monier quarter premise to the source interval; `Rsa39PrimeWitnessCompleteness` and `Rsa39MillerRabinHost` prove an eligible genuine prime completes all successful witness calls. `Rsa39FirstAcceptedLabel` and `Rsa39CursorOutput` prove first-hit residue counting and exact source byte-cursor output. `Rsa39CursorOutputLaw` proves the one-call `<=1/4` passing bound under IID OS bytes, including adaptively selected prefix-determined calls. `Rsa39SourceWitnessStep` now identifies that event with the actual prime-phase transition, including the eightieth `.found` step, and proves its fixed and relative adaptive `<=1/4` laws. `Rsa39StoppedRelative` and `Rsa39WitnessPrefixTail` compose 80 such calls to `<=2^-160` times the initial prefix mass, conditional on source-prefix and next-call equalities. `Rsa39KeyPhasePrefix` proves per-slot past-byte measurability; `Rsa39OptionalWitnessPrefixTail` handles skipped calls and gives the conditional 80-step `2^-160` tail. `Rsa39KeyWitnessTransition` proves local next-call equivalences and constructs the next selected source slot after passing nonfinal witnesses; still assemble the 80 indexed controller passing-prefix event equalities and report inclusion, including sampler aborts in the per-slot report-disagreement event, and retain or prove the named published strong-liar quarter premise. |
+| 04c | **In progress.** `Rsa39MillerRabinSource` equates the source square loop with the strong probable-prime predicate. `Rsa39WitnessTable` transfers the published Rabin/Monier quarter premise to the source interval; `Rsa39PrimeWitnessCompleteness` and `Rsa39MillerRabinHost` prove an eligible genuine prime completes all successful witness calls. `Rsa39FirstAcceptedLabel` and `Rsa39CursorOutput` prove first-hit residue counting and exact source byte-cursor output. `Rsa39CursorOutputLaw` proves the one-call `<=1/4` passing bound under IID OS bytes, including adaptively selected prefix-determined calls. `Rsa39SourceWitnessStep` identifies that event with the actual prime-phase transition, including the eightieth `.found` step, and proves its fixed and relative adaptive `<=1/4` laws. `Rsa39StoppedRelative` and `Rsa39WitnessPrefixTail` compose 80 such calls to `<=2^-160` times the initial prefix mass, conditional on source-prefix and next-call equalities. `Rsa39KeyPhasePrefix` proves per-slot past-byte measurability; `Rsa39OptionalWitnessPrefixTail` handles skipped calls and gives the conditional 80-step `2^-160` tail. `Rsa39KeyWitnessTransition` proves local next-call equivalences. The completed 04c.1–04c.2 bridge derives both reported factors' 80 real selected witness calls and exact cursors from a final reported key. Next equate their indexed passing events with the optional-tail events, union over finite candidate slots, and prove report inclusion with aborts, while retaining the named published strong-liar quarter premise. |
 | 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
 | 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
@@ -114,7 +114,7 @@ the open 04c row; they do not change the 40-row repository count.
 | Round | Focused gate |
 |---|---|
 | 04c.1 | **Closed 2026-10-22.** Prove the 80 passing results for each reported prime are actual contiguous source-answer segments, retain both segments across the full key controller, and audit the Lean modules under `-M 2048`. |
-| 04c.2 | **In progress.** The strengthened log proves every reported candidate passed the source screen. `Rsa39KeyWitnessSlots` identifies each live slot and cursor. `Rsa39WitnessRun` proves all 80 successive selected ordinals and the final phase transition for both searches under hypotheses naming each actual bounded-sampler result. `Rsa39WitnessOrigin` finds exact historical start prefixes and real source start steps for both lists in a reported key. `Rsa39AnswerPrefix` proves that final answers fix the actual next sampler result. Finish the induction matching each reported list element to its source result, including round/trial bounds and no intervening call. |
+| 04c.2 | **Closed 2026-10-22.** `Rsa39AnswerSegment` proves every value of a reported 80-answer segment occurred at the next consecutive source step and equals that step's actual bounded-sampler result. `Rsa39ReportedWitnessRun` combines this with both reported-key origins, derives live round/trial bounds, identifies all 160 selected finite witness slots and byte cursors, and proves the eightieth-result phase transitions. `Rsa39PairReadyTrace` proves a reported pair passed the source's distinct/full-width test. Focused `-M 2048` axiom audits cover all three modules. |
 | 04c.3 | Equate each candidate's 80-step indexed passing event with the `Rsa39OptionalWitnessPrefixTail` event; union over the finite candidate slots and prove the false-prime report bound using the named Rabin/Monier quarter premise. |
 | 04c.4 | Prove the whole-source wrong-report inclusion, separating sampler aborts and recheck aborts from passing-witness errors; attach their existing finite abort budgets without counting them twice. |
 
@@ -249,14 +249,15 @@ and report inclusion remain open in 04c. `Rsa39KeyWitnessSlots` ties each
 live witness prefix to its finite selected call slot and exact byte cursor,
 then proves source-step and cursor succession after a passing nonfinal call.
 `Rsa39WitnessRun` composes all 80 selected ordinals and adaptive cursors in
-both searches and proves their eightieth-answer phase transitions, with each
-actual bounded-sampler result as an explicit premise. `Rsa39WitnessOrigin`
-proves both reported runs have exact historical controller start prefixes and
-real source start steps. `Rsa39AnswerPrefix` proves each final-answer prefix
-occurred at a source step, future answers require an active call, and the
-next recorded answer equals that call's actual sampler result. The remaining
-induction must extract the 80 result premises from each reported list and
-derive its start-step round/trial bounds before applying the full-run theorem.
+both searches and proves their eightieth-answer phase transitions given the
+actual bounded-sampler results. `Rsa39WitnessOrigin` locates each reported
+run's historical start. `Rsa39AnswerPrefix` and `Rsa39AnswerSegment` prove
+each value of the two 80-answer segments was the actual sampler result at
+the next consecutive source step. `Rsa39ReportedWitnessRun` derives the
+source round/trial bounds, all 160 finite selected slots and byte cursors,
+and both phase transitions directly from a reported key. `Rsa39PairReadyTrace`
+proves the reported pair passed the source's distinct/full-width test.
+The adaptive 80-step event union and false-prime bound remain open in 04c.3.
 The focused `-M 2048` axiom audits use only Lean's standard foundational
 axioms.
 

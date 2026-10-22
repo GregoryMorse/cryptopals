@@ -411,17 +411,17 @@ selection and rechecks; both candidate words passed the source screen.
 `Rsa39KeyWitnessSlots` proves exact finite slot, step and byte-cursor
 selection for any live logged witness prefix in either prime search, and
 proves that a passing nonfinal sample advances one source step, one witness
-ordinal and exactly the bytes its bounded sampler consumed. The 80-ordinal
-assembly for each reported segment and the adaptive event union remain
-to be proved; these deterministic certificates alone do not establish the
-fresh-key failure probability.
-`Rsa39WitnessRun` now proves the 80-step selected-slot and cursor history,
-including the final phase transition, when the actual source sampler results
-are supplied. `Rsa39WitnessOrigin` finds a real source start step for each
-reported run. `Rsa39AnswerPrefix` proves every final-answer prefix occurred
-at a source step, future answers require an active call, and the next
-recorded answer is that call's actual sampler result. Matching all 80
-reported values to those source calls remains open.
+ordinal and exactly the bytes its bounded sampler consumed. `Rsa39WitnessRun`
+assembles 80 selected slots and their final phase transition when actual
+sampler results are supplied. `Rsa39WitnessOrigin` finds each reported run's
+historical source start, while `Rsa39AnswerPrefix` and `Rsa39AnswerSegment`
+prove its 80 answers are consecutive actual sampler results.
+`Rsa39ReportedWitnessRun` consequently derives both 80-slot source traces,
+including live round/trial bounds and exact byte cursors, from a reported key.
+`Rsa39PairReadyTrace` proves that key passed the distinct/full-width source
+test. The adaptive indexed-event union and false-prime bound remain open;
+these deterministic certificates alone do not establish the fresh-key
+failure probability.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

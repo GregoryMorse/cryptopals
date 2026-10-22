@@ -1,9 +1,9 @@
 # End-to-end proof status
 
-**Repository-wide audit coverage (2026-10-21).** The corrected
+**Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 29,492 public theorem declarations in root Lean
-modules, and generates axiom checks for the 15,036 not listed in the static
+listings, inventories all 31,023 public theorem declarations in root Lean
+modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)

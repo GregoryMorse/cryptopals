@@ -1,0 +1,12 @@
+import Rsa39ReportedWitnessRun
+
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.first_logged_answer_prefix
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.second_logged_answer_prefix
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.first_live_choice_spec
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.second_live_choice_spec
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.first_source_segment_sample_at
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.second_source_segment_sample_at
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.first_origin_source_samples
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.second_origin_source_samples
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.found_first_eighty_selected_slots
+#print axioms Cryptopals.Rsa39ReportedWitnessRun.found_second_eighty_selected_slots
