@@ -72,16 +72,24 @@ public static class Bleichenbacher
         }
         return manual ? MergeIntervalsManual(narrowed) : MergeIntervals(narrowed);
     }
-    private static BigInteger Search(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> oracle, BigInteger first)
+    private static BigInteger Search(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> oracle,
+        BigInteger first, BleichenbacherTrace? trace, string phase = "first")
     {
         for (BigInteger s = first; ; s++)
-            if (oracle(ciphertext * Arithmetic.ModExp(s, publicKey.Exponent, publicKey.Modulus) % publicKey.Modulus)) return s;
+            if (oracle(ciphertext * Arithmetic.ModExp(s, publicKey.Exponent, publicKey.Modulus) % publicKey.Modulus))
+            {
+                trace?.Bands.Add(new(phase, first, s, s));
+                return s;
+            }
     }
-    public static BleichenbacherResult RecoverPlaintext(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> isConforming, bool assumeConforming, int maxQueries = 2_000_000, bool manual = false)
+    public static BleichenbacherResult RecoverPlaintext(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> isConforming,
+        bool assumeConforming, int maxQueries = 2_000_000, bool manual = false, BleichenbacherTrace? trace = null)
     {
         BigInteger n = publicKey.Modulus;
         if (ciphertext <= 0 || ciphertext >= n) throw new ArgumentException("Ciphertext must be a nonzero canonical RSA representative.");
         if (maxQueries < 1) throw new ArgumentException("Positive oracle query budget required.");
+        if (trace is not null && (trace.InitialQueries != 0 || trace.Bands.Count != 0 || trace.Rounds.Count != 0))
+            throw new ArgumentException("A fresh attack trace is required.");
         int width = checked((int)(n.GetBitLength() + 7) / 8);
         if (manual)
         {
@@ -118,11 +126,14 @@ public static class Bleichenbacher
         }
         Interval[] intervals = [new(2 * b, 3 * b - 1)];
         int maximumIntervals = 1, rounds = 0;
-        BigInteger multiplier = Search(publicKey, blinded, Ask, RsaEncoding.CeilDivide(n, 3 * b));
+        if (trace is not null) { trace.InitialQueries = queries; trace.BlindingFactor = s0; }
+        BigInteger multiplier = Search(publicKey, blinded, Ask, RsaEncoding.CeilDivide(n, 3 * b), trace);
         while (true)
         {
             rounds++;
+            Interval[] before = trace is null ? [] : intervals.ToArray();
             intervals = Refine(intervals, multiplier, n, b, manual);
+            trace?.Rounds.Add(new(multiplier, before, intervals.ToArray(), queries));
             if (intervals.Length == 0) throw new ArgumentException("A conforming response eliminated every interval.");
             maximumIntervals = Math.Max(maximumIntervals, intervals.Length);
             if (intervals.Length == 1 && intervals[0].Lower == intervals[0].Upper)
@@ -133,7 +144,7 @@ public static class Bleichenbacher
             }
             if (intervals.Length > 1)
             {
-                multiplier = Search(publicKey, blinded, Ask, multiplier + 1);
+                multiplier = Search(publicKey, blinded, Ask, multiplier + 1, trace, "multiple");
                 continue;
             }
             BigInteger lower = intervals[0].Lower, upper = intervals[0].Upper;
@@ -145,13 +156,20 @@ public static class Bleichenbacher
                 BigInteger last = RsaEncoding.FloorDivide(3 * b - 1 + r * n, lower);
                 for (BigInteger candidate = first; candidate <= last; candidate++)
                     if (Ask(blinded * Arithmetic.ModExp(candidate, publicKey.Exponent, n) % n))
-                    { multiplier = candidate; found = true; break; }
-                if (!found) r++;
+                    {
+                        trace?.Bands.Add(new("single", first, last, candidate, r));
+                        multiplier = candidate; found = true; break;
+                    }
+                if (!found)
+                {
+                    trace?.Bands.Add(new("single", first, last, null, r));
+                    r++;
+                }
             }
         }
     }
     public static BleichenbacherResult RecoverPlaintextManual(
         RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> isConforming,
-        bool assumeConforming, int maxQueries = 2_000_000) =>
-        RecoverPlaintext(publicKey, ciphertext, isConforming, assumeConforming, maxQueries, manual: true);
+        bool assumeConforming, int maxQueries = 2_000_000, BleichenbacherTrace? trace = null) =>
+        RecoverPlaintext(publicKey, ciphertext, isConforming, assumeConforming, maxQueries, manual: true, trace: trace);
 }

@@ -1,0 +1,89 @@
+import PaddingOracleHostRefine
+import PaddingOracleHostMerge
+import PaddingOracleSearchGap
+import PaddingOracleSourceTrace
+import PaddingOracleTrace47
+import PrattPadding47
+import RSACrtManual
+import PaddingOracleRsa47
+
+/-! Focused trust audit of the complete Challenge 47 attack transcript. -/
+
+-- PaddingOracleHostRefine
+#print axioms Cryptopals.PaddingOracleHostRefine.intRange_mem
+#print axioms Cryptopals.PaddingOracleHostRefine.rawRefine_exact
+#print axioms Cryptopals.PaddingOracleHostRefine.rawRefine_keeps_plaintext
+
+-- PaddingOracleHostMerge
+#print axioms Cryptopals.PaddingOracleHostMerge.insertInterval_mem
+#print axioms Cryptopals.PaddingOracleHostMerge.sortIntervals_mem
+#print axioms Cryptopals.PaddingOracleHostMerge.sortIntervals_ordered
+#print axioms Cryptopals.PaddingOracleHostMerge.containsAny_cons
+#print axioms Cryptopals.PaddingOracleHostMerge.sortIntervals_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.mergeStep_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.mergeSorted_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.refine_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.refine_represents
+
+-- PaddingOracleSearchGap
+#print axioms Cryptopals.PaddingOracleSearchGap.gapCheck_sound
+#print axioms Cryptopals.PaddingOracleSearchGap.first_hit_certificate
+#print axioms Cryptopals.PaddingOracleSearchGap.first_hit_unique
+
+-- PaddingOracleSourceTrace
+#print axioms Cryptopals.PaddingOracleSourceTrace.band_valid_responses
+#print axioms Cryptopals.PaddingOracleSourceTrace.trace_refines_source
+#print axioms Cryptopals.PaddingOracleSourceTrace.source_execution_transport
+#print axioms Cryptopals.PaddingOracleSourceTrace.source_execution_transport_nonnegative
+#print axioms Cryptopals.PaddingOracleSourceTrace.source_execution_preserves
+#print axioms Cryptopals.PaddingOracleSourceTrace.source_execution_recovers
+#print axioms Cryptopals.PaddingOracleSourceTrace.trace_preserves_plaintext
+#print axioms Cryptopals.PaddingOracleSourceTrace.trace_query_accounting
+#print axioms Cryptopals.PaddingOracleSourceTrace.completed_trace_recovers
+
+-- PaddingOracleTrace47
+#print axioms Cryptopals.PaddingOracleTrace47.certificate_valid
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_source_execution
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_query_accounting
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_within_budget
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_rounds_and_intervals
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_positive_bands
+#print axioms Cryptopals.PaddingOracleTrace47.fixture_final_singleton
+
+-- PrattPadding47
+#print axioms Cryptopals.PrattPadding47.prime_1615253
+#print axioms Cryptopals.PrattPadding47.prime_2082737
+#print axioms Cryptopals.PrattPadding47.prime_5450101
+#print axioms Cryptopals.PrattPadding47.prime_87201617
+#print axioms Cryptopals.PrattPadding47.prime_248023231
+#print axioms Cryptopals.PrattPadding47.prime_3413668381
+#print axioms Cryptopals.PrattPadding47.prime_8008466021827
+#print axioms Cryptopals.PrattPadding47.prime_11683382319487
+#print axioms Cryptopals.PrattPadding47.prime_384406369047697
+#print axioms Cryptopals.PrattPadding47.prime_223806871712092973
+#print axioms Cryptopals.PrattPadding47.prime_268166855728463428208393
+#print axioms Cryptopals.PrattPadding47.prime_13675436974728720984915209429
+#print axioms Cryptopals.PrattPadding47.prime_4381990081587251666123406343238461
+#print axioms Cryptopals.PrattPadding47.prime_255850293209732429486113666642217348801
+#print axioms Cryptopals.PrattPadding47.prime_294907932490822037130105246899948425301
+
+-- RSACrtManual
+#print axioms Cryptopals.RSACrtManual.recombine_mod_p
+#print axioms Cryptopals.RSACrtManual.recombine_mod_q
+#print axioms Cryptopals.RSACrtManual.recombine_bound
+#print axioms Cryptopals.RSACrtManual.recombine_unique
+#print axioms Cryptopals.RSACrtManual.prime_exponent_reduced
+#print axioms Cryptopals.RSACrtManual.privateCRT_eq_powMod
+
+-- PaddingOracleRsa47
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_factors_prime
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_exponent_relation
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_roundtrip
+#print axioms Cryptopals.PaddingOracleRsa47.multiplied_ciphertext_decrypts
+#print axioms Cryptopals.PaddingOracleRsa47.rsa_oracle_equiv
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_crt_private_matches_powMod
+#print axioms Cryptopals.PaddingOracleRsa47.crt_oracle_equiv
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_band_starts_nonnegative
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_real_oracle_execution
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_attack_completes
+
