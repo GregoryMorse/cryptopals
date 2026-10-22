@@ -422,6 +422,11 @@ including live round/trial bounds and exact byte cursors, from a reported key.
 test. The adaptive indexed-event union and false-prime bound remain open;
 these deterministic certificates alone do not establish the fresh-key
 failure probability.
+`Rsa39ReportedPassingSlots` proves a false-prime report includes a composite
+factor's actual 80 selected passing calls. `Rsa39PassingPrefixEvent` matches
+their next-prefix event to the source transition and gives `≤2^-160` for one
+fixed candidate slot under the published quarter premise and a named
+past-byte fiber premise. That fiber and the finite-slot union remain open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

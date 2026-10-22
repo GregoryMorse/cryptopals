@@ -430,7 +430,12 @@ theorem found_first_eighty_selected_slots
         choice.1.val = start + k.val ∧
         choice.2.1.val =
           (runStateAt witnessPass
-            (fun index => bytes index ω) (start + k.val)).cursor) ∧
+            (fun index => bytes index ω) (start + k.val)).cursor ∧
+        (sampleLoop (candidateWord firstWord - 3) 128
+          (fun index => bytes index ω) 256 choice.2.1.val).1 =
+            some (sampleAt values k.val) ∧
+        witnessPass (candidateWord firstWord)
+          (2 + sampleAt values k.val) = true) ∧
       loggedKeyAt
         (runStateAt witnessPass
           (fun index => bytes index ω) (start + 80)).answers =
@@ -469,7 +474,12 @@ theorem found_first_eighty_selected_slots
   refine ⟨⟨round, hRound⟩, ⟨trial, hTrial⟩,
     start, firstValues, hComplete, ?_, ?_⟩
   · intro k
-    simpa using hSlots k.val k.isLt
+    obtain ⟨choice, hSelected, hStep, hCursor⟩ :=
+      hSlots k.val k.isLt
+    refine ⟨choice, hSelected, hStep, hCursor, ?_,
+      hPassSamples k.val k.isLt⟩
+    rw [hCursor]
+    exact hSamples k.val k.isLt
   · simpa [hValuesAt] using hFinished
 
 /-- A reported key's second factor also has eighty actual consecutive
@@ -492,7 +502,12 @@ theorem found_second_eighty_selected_slots
         choice.1.val = start + k.val ∧
         choice.2.1.val =
           (runStateAt witnessPass
-            (fun index => bytes index ω) (start + k.val)).cursor) ∧
+            (fun index => bytes index ω) (start + k.val)).cursor ∧
+        (sampleLoop (candidateWord secondWord - 3) 128
+          (fun index => bytes index ω) 256 choice.2.1.val).1 =
+            some (sampleAt values k.val) ∧
+        witnessPass (candidateWord secondWord)
+          (2 + sampleAt values k.val) = true) ∧
       loggedKeyAt
         (runStateAt witnessPass
           (fun index => bytes index ω) (start + 80)).answers =
@@ -536,7 +551,12 @@ theorem found_second_eighty_selected_slots
     start, firstValues, values,
     hFirstComplete, hComplete, ?_, ?_⟩
   · intro k
-    simpa using hSlots k.val k.isLt
+    obtain ⟨choice, hSelected, hStep, hCursor⟩ :=
+      hSlots k.val k.isLt
+    refine ⟨choice, hSelected, hStep, hCursor, ?_,
+      hPassSamples k.val k.isLt⟩
+    rw [hCursor]
+    exact hSamples k.val k.isLt
   · simpa [hValuesAt] using hFinished
 
 end Cryptopals.Rsa39ReportedWitnessRun

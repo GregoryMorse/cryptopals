@@ -1,0 +1,8 @@
+import Rsa39ReportedPassingSlots
+
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.passingPrefix_zero
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.passingPrefix_succ
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.passingRun_iff_prefix_eighty
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.found_first_passing_run
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.found_second_passing_run
+#print axioms Cryptopals.Rsa39ReportedPassingSlots.false_prime_report_has_passing_run

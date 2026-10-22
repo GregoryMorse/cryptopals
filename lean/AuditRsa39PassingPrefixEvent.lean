@@ -1,0 +1,5 @@
+import Rsa39PassingPrefixEvent
+
+#print axioms Cryptopals.Rsa39PassingPrefixEvent.passingSlot_iff_source_transition
+#print axioms Cryptopals.Rsa39PassingPrefixEvent.passingPrefix_next_event
+#print axioms Cryptopals.Rsa39PassingPrefixEvent.passingRun_probability_of_prefix_fibers
