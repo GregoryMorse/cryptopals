@@ -321,6 +321,18 @@ next-call descriptor is a measurable cylinder event over bytes before its
 starting cursor. A source-specific controller still has to encode the RSA
 candidate, Miller–Rabin witness, pair and recheck control flow and attach
 those call descriptors to the existing numbered fault slots.
+[`Rsa39CandidateController.lean`](../lean/Rsa39CandidateController.lean)
+instantiates that controller for one default 1024-bit prime candidate. It
+uses the source's forced-bit candidate expression and e=3/small-divisor
+screens, reads one 129-byte candidate word, then requests at most 80 lazy
+128-byte witness draws. An abstract deterministic witness-report function
+controls early rejection; proving its Miller–Rabin arithmetic and strong-liar
+law belongs to Round 04c. Each realized call is tagged with the repository's
+`CallSlot`: ordinal zero is the candidate, ordinals one through eighty are
+witnesses. Lean proves that the tag maps to its existing `candidateCallIndex`
+and that the tagged call is a measurable past-byte event. The outer prime
+search, pair retries and `FromPrimes` rechecks still need source-specific
+controllers and abort attribution.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

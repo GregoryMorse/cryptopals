@@ -1,0 +1,12 @@
+import Rsa39CandidateController
+
+#print axioms Cryptopals.Rsa39CandidateController.candidateWord_range
+#print axioms Cryptopals.Rsa39CandidateController.candidateWord_eq_core
+#print axioms Cryptopals.Rsa39CandidateController.witness_spec_width
+#print axioms Cryptopals.Rsa39CandidateController.witness_spec_upper_half
+#print axioms Cryptopals.Rsa39CandidateController.chooseCandidate_call_limit
+#print axioms Cryptopals.Rsa39CandidateController.chooseCandidate_spec_cases
+#print axioms Cryptopals.Rsa39CandidateController.chooseCandidate_source_bounds
+#print axioms Cryptopals.Rsa39CandidateController.candidateCallWithOrdinal_index
+#print axioms Cryptopals.Rsa39CandidateController.candidateTagged_slot
+#print axioms Cryptopals.Rsa39CandidateController.candidateTagged_fiber_is_prefix

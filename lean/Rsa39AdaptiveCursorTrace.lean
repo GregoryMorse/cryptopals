@@ -177,4 +177,80 @@ theorem nextCall_fiber_is_prefix
       hPrefix
     simpa only [pastBytes] using hSame
 
+/-- A deterministic tag on the next call, such as its RSA round/candidate
+slot, does not change the past-byte measurability argument. -/
+def taggedNextCall {Label : Type*}
+    (choose : RunState → Option CallSpec)
+    (tag : RunState → Option Label)
+    (bytes : Nat → Fin 256) (steps : Nat)
+    (start : RunState) : Option (Nat × Label) :=
+  (tag (stateAt choose bytes steps start)).map
+    (fun label => ((stateAt choose bytes steps start).cursor, label))
+
+theorem taggedNextCall_causal {Label : Type*}
+    (choose : RunState → Option CallSpec)
+    (tag : RunState → Option Label)
+    (first second : Nat → Fin 256) (steps : Nat) (start : RunState)
+    (offset : Nat) (label : Label)
+    (hCall : taggedNextCall choose tag first steps start =
+      some (offset, label))
+    (hPrefix : ∀ index < offset, first index = second index) :
+    taggedNextCall choose tag second steps start =
+      some (offset, label) := by
+  let state := stateAt choose first steps start
+  have hOffset : state.cursor = offset := by
+    change (tag state).map (fun selected =>
+      (state.cursor, selected)) = some (offset, label) at hCall
+    cases hTag : tag state with
+    | none =>
+        simp only [hTag, Option.map_none] at hCall
+        cases hCall
+    | some selected =>
+        simp only [hTag, Option.map_some, Option.some.injEq,
+          Prod.mk.injEq] at hCall
+        exact hCall.1
+  have hState := stateAt_causal choose first second steps start (by
+    intro index hIndex
+    apply hPrefix index
+    rw [← hOffset]
+    exact hIndex)
+  unfold taggedNextCall at hCall ⊢
+  rw [← hState]
+  exact hCall
+
+theorem taggedNextCall_fiber_is_prefix
+    {Ω Label : Type*} [MeasurableSpace Ω]
+    (choose : RunState → Option CallSpec)
+    (tag : RunState → Option Label)
+    (bytes : Nat → Ω → Fin 256)
+    (steps : Nat) (start : RunState)
+    (offset : Nat) (label : Label) :
+    ∃ pastEvent : Set (Finset.range offset → Fin 256),
+      MeasurableSet pastEvent ∧
+      {ω | taggedNextCall choose tag
+        (fun index => bytes index ω) steps start =
+          some (offset, label)} =
+            pastBytes bytes offset ⁻¹' pastEvent := by
+  let pastEvent : Set (Finset.range offset → Fin 256) :=
+    {prior | ∃ ω,
+      pastBytes bytes offset ω = prior ∧
+      taggedNextCall choose tag (fun index => bytes index ω)
+        steps start = some (offset, label)}
+  refine ⟨pastEvent, (Set.toFinite _).measurableSet, ?_⟩
+  ext ω
+  constructor
+  · intro hCall
+    exact ⟨ω, rfl, hCall⟩
+  · rintro ⟨witness, hPrefix, hCall⟩
+    apply taggedNextCall_causal choose tag
+      (fun index => bytes index witness)
+      (fun index => bytes index ω)
+      steps start offset label hCall
+    intro index hIndex
+    have hMember : index ∈ Finset.range offset :=
+      Finset.mem_range.mpr hIndex
+    have hSame := congrArg (fun prior => prior ⟨index, hMember⟩)
+      hPrefix
+    simpa only [pastBytes] using hSame
+
 end Cryptopals.Rsa39AdaptiveCursorTrace

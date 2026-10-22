@@ -6,3 +6,5 @@ import Rsa39AdaptiveCursorTrace
 #print axioms Cryptopals.Rsa39AdaptiveCursorTrace.stateAt_causal
 #print axioms Cryptopals.Rsa39AdaptiveCursorTrace.nextCall_causal
 #print axioms Cryptopals.Rsa39AdaptiveCursorTrace.nextCall_fiber_is_prefix
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.taggedNextCall_causal
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.taggedNextCall_fiber_is_prefix

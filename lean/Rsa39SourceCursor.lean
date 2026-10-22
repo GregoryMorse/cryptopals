@@ -144,6 +144,21 @@ theorem sampleLoop_none_consumes_all
         rw [ih (cursor + width) hNone, Nat.succ_mul]
         omega
 
+theorem sampleLoop_some_lt
+    (bound width fuel cursor value : Nat) (bytes : Nat → Fin 256)
+    (hSome : (sampleLoop bound width bytes fuel cursor).1 =
+      some value) : value < bound := by
+  induction fuel generalizing cursor with
+  | zero => simp [sampleLoop] at hSome
+  | succ fuel ih =>
+      simp only [sampleLoop] at hSome
+      by_cases hAccept : sourceValue bound bytes cursor width < bound
+      · simp only [hAccept, ↓reduceIte, Option.some.injEq] at hSome
+        subst value
+        exact hAccept
+      · simp only [hAccept, ↓reduceIte] at hSome
+        exact ih (cursor + width) hSome
+
 /-- Strong causality: only bytes actually consumed on the first execution
 are needed to reproduce its result and final cursor on another stream. -/
 theorem sampleLoop_congr_consumed

@@ -141,6 +141,17 @@ measurable past-byte event for each observed call. The remaining 04b
 instantiation must encode the concrete nested RSA control decisions and
 identify their candidate/witness/recheck call slots; that is more specific
 than the generic adaptive-cursor theorem.
+[`Rsa39CandidateController.lean`](../lean/Rsa39CandidateController.lean)
+now covers one candidate's forced-bit arithmetic, deterministic screens,
+candidate draw, lazy witness sequence and early stop under an abstract
+deterministic witness verdict. It proves no more than 81 call slots, the
+candidate/witness widths and upper-half witness bounds, exact existing
+`candidateCallIndex` tags, and a measurable past-byte event for each tagged
+call. The next 04b step is to compose candidate iterations into the
+`2^17`-trial prime search, then the two searches, 256 pair rounds and
+`FromPrimes` rechecks. Round 04c must replace the abstract witness verdict
+with the actual modular-exponentiation Miller–Rabin algorithm and its
+quantitative error law.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

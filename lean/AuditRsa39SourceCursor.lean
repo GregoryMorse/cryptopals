@@ -5,4 +5,5 @@ import Rsa39SourceCursor
 #print axioms Cryptopals.Rsa39SourceCursor.sampleLoop_cursor_bounds
 #print axioms Cryptopals.Rsa39SourceCursor.sampleLoop_none_iff_all_rejected
 #print axioms Cryptopals.Rsa39SourceCursor.sampleLoop_none_consumes_all
+#print axioms Cryptopals.Rsa39SourceCursor.sampleLoop_some_lt
 #print axioms Cryptopals.Rsa39SourceCursor.sampleLoop_congr_consumed
