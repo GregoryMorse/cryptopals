@@ -28,7 +28,7 @@ internal static class Set5Checks
             Check(Arithmetic.DecodeIntegerManual(Arithmetic.EncodeIntegerManual(value)) == value,
                 "Manual unsigned integer decoding");
         }
-        foreach (BigInteger bound in new BigInteger[] { 1, 3, 37, Solution5_33.P })
+        foreach (BigInteger bound in new BigInteger[] { 1, 3, 37, Solution5_33.P, BigInteger.One << 1024 })
             Check(Arithmetic.RandomBelowManual(bound, new FixtureEntropy("Manual sampling"u8.ToArray()))
                 == Arithmetic.RandomBelow(bound, new FixtureEntropy("Manual sampling"u8.ToArray())),
                 "Manual random rejection sampling");

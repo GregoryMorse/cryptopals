@@ -180,8 +180,12 @@ connects the source population to that ideal law. [`Rsa39SamplerMap.lean`](../le
 proves four distinct accepted-word preimages per candidate core, transfers
 the `1/800` prime-density count to accepted words exactly, and proves that
 the 1025-bit mask accepts exactly half its values for the power-of-two
-candidate bound. The 129-byte decoding and full bounded-retry sampler,
-Miller–Rabin control flow and the host failure-event union
+candidate bound. [`Rsa39ByteSampler.lean`](../lean/Rsa39ByteSampler.lean) matches the manual
+big-endian fold, bounds its 129-byte result, proves each masked residue has
+128 raw-word preimages, and counts exactly 512 raw preimages per prime core.
+Under independent uniform raw blocks this gives a `1/1600` prime hit per
+raw draw, with rejected mask values included. The finite first-accepted
+retry law, Miller–Rabin control flow and the host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

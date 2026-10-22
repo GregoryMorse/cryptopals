@@ -114,10 +114,24 @@ def test_unsigned_encodings_are_unambiguous_and_rejection_sampling_retries():
     source = ScriptedEntropy()
     assert ar.random_below(3, source) == 1 and source.calls == 3
     assert ar.random_below(1, FixtureEntropy(b"one")) == 0
-    for bound in (1, 3, 37, dh.P):
+    for bound in (1, 3, 37, dh.P, 1 << 1024):
         assert ar.random_below_manual(bound, FixtureEntropy(b"manual sampling")) == (
             ar.random_below(bound, FixtureEntropy(b"manual sampling"))
         )
+    class WideScriptedEntropy:
+        def __init__(self):
+            self.blocks = iter([b"\x01" + bytes(128), bytes(128) + b"\xab"])
+            self.calls = 0
+
+        def bytes(self, count):
+            assert count == 129
+            self.calls += 1
+            return next(self.blocks)
+
+    for sample in (ar.random_below, ar.random_below_manual):
+        wide_source = WideScriptedEntropy()
+        assert sample(1 << 1024, wide_source) == 0xAB
+        assert wide_source.calls == 2
     with pytest.raises(ValueError):
         ar.random_below(0, source)
 

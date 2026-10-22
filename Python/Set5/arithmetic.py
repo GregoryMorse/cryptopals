@@ -33,7 +33,7 @@ def encode_integer_manual(value: int) -> bytes:
 def decode_integer_manual(data: bytes) -> int:
     value = 0
     for digit in data:
-        value = (value << 8) | digit
+        value = 256 * value + digit
     return value
 
 
@@ -94,9 +94,9 @@ def random_below_manual(bound: int, entropy: Entropy) -> int:
     if bound <= 0:
         raise ValueError("Bound must be positive")
     width = (bound.bit_length() + 7) // 8
-    mask = (1 << bound.bit_length()) - 1
+    range_size = 1 << bound.bit_length()
     for _ in range(UNIFORM_REJECTION_ATTEMPTS):
-        value = decode_integer_manual(entropy.bytes(width)) & mask
+        value = decode_integer_manual(entropy.bytes(width)) % range_size
         if value < bound:
             return value
     raise RuntimeError("Uniform rejection sampling exceeded its reliability budget")

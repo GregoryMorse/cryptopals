@@ -1,0 +1,12 @@
+import Rsa39ByteSampler
+
+#print axioms Cryptopals.Rsa39ByteSampler.manualDecode_eq_wideByteWord
+#print axioms Cryptopals.Rsa39ByteSampler.manualDecode_129_lt
+#print axioms Cryptopals.Rsa39ByteSampler.raw_acceptance_count
+#print axioms Cryptopals.Rsa39ByteSampler.raw_residue_fiber_count
+#print axioms Cryptopals.Rsa39ByteSampler.raw_event_card
+#print axioms Cryptopals.Rsa39ByteSampler.acceptedCoreEvent_card
+#print axioms Cryptopals.Rsa39ByteSampler.raw_core_event_card
+#print axioms Cryptopals.Rsa39ByteSampler.source_raw_acceptance_count
+#print axioms Cryptopals.Rsa39ByteSampler.source_prime_raw_count
+#print axioms Cryptopals.Rsa39ByteSampler.source_prime_raw_density

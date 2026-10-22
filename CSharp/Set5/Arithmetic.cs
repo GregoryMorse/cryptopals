@@ -37,7 +37,7 @@ public static class Arithmetic
     {
         BigInteger value = 0;
         foreach (byte digit in data)
-            value = (value << 8) | digit;
+            value = 256 * value + digit;
         return value;
     }
 
@@ -122,10 +122,10 @@ public static class Arithmetic
     {
         if (bound <= 0) throw new ArgumentException("Bound must be positive.");
         int bits = checked((int)bound.GetBitLength());
-        BigInteger mask = (BigInteger.One << bits) - 1;
+        BigInteger rangeSize = BigInteger.One << bits;
         for (int attempt = 0; attempt < Reliability.UniformRejectionAttempts; attempt++)
         {
-            BigInteger value = DecodeIntegerManual(entropy.Bytes((bits + 7) / 8)) & mask;
+            BigInteger value = DecodeIntegerManual(entropy.Bytes((bits + 7) / 8)) % rangeSize;
             if (value < bound) return value;
         }
         throw new InvalidOperationException("Uniform rejection sampling exceeded its reliability budget.");
