@@ -87,10 +87,13 @@ class MD4:
         self.dontInit = True
 
     def pad(message_array, priorBlocks=0):
+        if priorBlocks < 0:
+            raise ValueError("Prior MD4 block count must be nonnegative")
         r = len(message_array) % 64
+        zeros = (55 - r) % 64
         return (
             message_array
-            + bytes([0x80] + [0] * (55 - r))
+            + bytes([0x80] + [0] * zeros)
             + (len(message_array) * 8 + priorBlocks * 64 * 8).to_bytes(8, "little")
         )
 
@@ -138,13 +141,11 @@ class MD4:
             self.bytesProcessed += 1
 
     def padding(self):
+        zeros = (55 - self.bytesProcessed % 64) % 64
         return bytes(
             [0x80]
-            + [0]
-            * (((self.bytesProcessed + 8) & 0x7FFFFFC0) + 55 - self.bytesProcessed)
-        ) + (self.bytesProcessed << 3).to_bytes(
-            8, "little" if self._bigEndian else "little"
-        )
+            + [0] * zeros
+        ) + ((self.bytesProcessed << 3) & ((1 << 64) - 1)).to_bytes(8, "little")
 
     def process16WordBlock(self):
         aa, bb, cc, dd = self.a, self.b, self.c, self.d

@@ -17,6 +17,13 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         return snapshot;
     }
 
+    private static byte[] EncodeLength(ulong bits)
+    {
+        byte[] encoded = new byte[sizeof(ulong)];
+        BinaryPrimitives.WriteUInt64LittleEndian(encoded, bits);
+        return encoded;
+    }
+
     internal static uint A3Target(uint raw, uint b2)
     {
         uint target = raw | ((1u << 12) | (1u << 13) | (1u << 14) | (1u << 21));
@@ -95,17 +102,22 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
     }
     public void InitFromHashLen(byte[] h, int blocks)
     {
-        _a = BitConverter.ToUInt32(h, 0);
-        _b = BitConverter.ToUInt32(h, 4);
-        _c = BitConverter.ToUInt32(h, 8);
-        _d = BitConverter.ToUInt32(h, 12);
+        _a = BinaryPrimitives.ReadUInt32LittleEndian(h.AsSpan(0, 4));
+        _b = BinaryPrimitives.ReadUInt32LittleEndian(h.AsSpan(4, 4));
+        _c = BinaryPrimitives.ReadUInt32LittleEndian(h.AsSpan(8, 4));
+        _d = BinaryPrimitives.ReadUInt32LittleEndian(h.AsSpan(12, 4));
         _bytesProcessed = (ulong)blocks * 64;
         _dontInit = true;
     }
     static public byte[] MD4Pad(byte[] message_array, int PriorBlocks = 0)
     {
+        if (PriorBlocks < 0) throw new ArgumentOutOfRangeException(nameof(PriorBlocks));
         int r = message_array.Length % 64;
-        return message_array.Concat(new byte[] { 0x80 }).Concat(Enumerable.Repeat((byte)0, 55 - r)).Concat(BitConverter.GetBytes((ulong)(message_array.Length * 8 + PriorBlocks * 64 * 8))).ToArray();
+        int zeros = (55 - r + 64) % 64;
+        ulong bits = checked(((ulong)message_array.Length + (ulong)PriorBlocks * 64UL) * 8UL);
+        return message_array.Concat(new byte[] { 0x80 })
+            .Concat(Enumerable.Repeat((byte)0, zeros))
+            .Concat(EncodeLength(bits)).ToArray();
     }
     public override void Initialize()
     {
@@ -132,7 +144,11 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         {
             if (!_dontPad) ProcessMessage(Padding());
 
-            return new uint[] { _a, _b, _c, _d }.SelectMany(word => _bigEndian ? BitConverter.GetBytes(word).Reverse() : BitConverter.GetBytes(word)).ToArray();
+            byte[] digest = SnapshotWords([_a, _b, _c, _d]);
+            if (_bigEndian)
+                for (int offset = 0; offset < digest.Length; offset += sizeof(uint))
+                    Array.Reverse(digest, offset, sizeof(uint));
+            return digest;
         }
         finally
         {
@@ -160,9 +176,10 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
     }
     private IEnumerable<byte> Padding()
     {
+        int zeros = (55 - (int)(_bytesProcessed % 64) + 64) % 64;
         return new byte[] { 0x80 }
-           .Concat(Enumerable.Repeat((byte)0, (int)(((_bytesProcessed + 8) & 0x7fffffc0) + 55 - _bytesProcessed)))
-           .Concat(_bigEndian ? BitConverter.GetBytes((ulong)(_bytesProcessed << 3)) : BitConverter.GetBytes((ulong)(_bytesProcessed << 3)));
+           .Concat(Enumerable.Repeat((byte)0, zeros))
+           .Concat(EncodeLength(_bytesProcessed << 3));
     }
 
     private void Process16WordBlock()
@@ -260,10 +277,6 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
     {
         uint[] x = new uint[16];
         int processed = 0;
-        //padding can be added for short messages...
-        //Enumerable.Repeat((byte)128, 1)
-        //.Concat(Enumerable.Repeat((byte)0, (int)(((_bytesProcessed + 8) & 0x7fffffc0) + 55 - _bytesProcessed)))
-        //.Concat(BitConverter.GetBytes((ulong)(_bytesProcessed << 3)));
         foreach (byte b in bytes)
         {
             int i = processed >> 2;
@@ -278,7 +291,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             x[2] += ((uint)1 << 31) - (1 << 28);
             x[12] -= ((uint)1 << 16);
         }
-        return x.SelectMany((b) => BitConverter.GetBytes(b)).ToArray();
+        return SnapshotWords(x);
     }
     public static bool HasWangsConditions(uint[] x, bool bNaito, int stage = 0)
     { //stage 0 is first round, stages 1-7 around second round per modification variable, stage 8 is third round
@@ -423,10 +436,6 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         //satisfying condition in 3rd round probability 1/4
         uint[] x = new uint[16];
         int processed = 0;
-        //padding can be added for short messages...
-        //Enumerable.Repeat((byte)128, 1)
-        //.Concat(Enumerable.Repeat((byte)0, (int)(((_bytesProcessed + 8) & 0x7fffffc0) + 55 - _bytesProcessed)))
-        //.Concat(BitConverter.GetBytes((ulong)(_bytesProcessed << 3)));
         foreach (byte b in bytes)
         {
             int i = processed >> 2;
@@ -586,7 +595,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
         //    throw new ArgumentException();
 
-        if (!bMulti) return x.SelectMany((b) => BitConverter.GetBytes(b)).ToArray();
+        if (!bMulti) return SnapshotWords(x);
 
         //round/step 2 and 3 - multi-step modification
         //must not "stomp" on the first round conditions
@@ -982,7 +991,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             if ((bNaito || (b4 & ((uint)1 << 31)) == (c4 & ((uint)1 << 31)) && ((a6 & (1 << 29)) == 0)) && ((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0))
-                return x.SelectMany((b) => BitConverter.GetBytes(b)).ToArray();
+                return SnapshotWords(x);
         } while (!bNaito);
         if (bNaito)
         {
@@ -1024,7 +1033,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                 b9 = Round3Operation(b8, c9, d9, a9, x[12], 15);
                 //a10,32 = 1
                 a10 = Round3Operation(a9, b9, c9, d9, x[2], 3);
-                if (((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0)) return x.SelectMany((b) => BitConverter.GetBytes(b)).ToArray();
+                if (((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0)) return SnapshotWords(x);
                 b3 = b3save;
                 x[11] = x11save;
                 x[15] = x15save;

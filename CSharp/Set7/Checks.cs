@@ -135,6 +135,20 @@ internal static class Set7Checks
                 Check(state.SequenceEqual(manualDiamond.Root), "diamond leaf reaches root");
             }
         }
+        foreach (int length in new[] { 0, 1, 55, 56, 63, 64, 119, 120 })
+        {
+            byte[] source = Enumerable.Range(0, length).Select(index => (byte)index).ToArray();
+            byte[] padded = Md4CollisionEngine.MD4Pad(source, PriorBlocks: 2);
+            int zeros = (55 - length % 64 + 64) % 64;
+            Check(padded.Length % 64 == 0 && padded.AsSpan(0, length).SequenceEqual(source)
+                && padded[length] == 0x80 && padded.AsSpan(length + 1, zeros).IndexOfAnyExcept((byte)0) < 0
+                && BinaryPrimitives.ReadUInt64LittleEndian(padded.AsSpan(padded.Length - 8)) ==
+                    (ulong)(length + 128) * 8, "MD4 padding at the 56-byte boundary");
+            using var legacyMd4 = new Md4CollisionEngine();
+            Check(legacyMd4.ComputeHash(source).SequenceEqual(Hashes.Md4.Digest(source))
+                && Hashes.Md4DigestManual(source).SequenceEqual(Hashes.Md4.Digest(source)),
+                "MD4 digest at the 56-byte boundary");
+        }
         Check(Solution7_55.Challenge55(), "Wang/Naito MD4 collision");
         uint a3Required = (1u << 12) | (1u << 13) | (1u << 14) | (1u << 21);
         uint a3Cleared = (1u << 16) | (1u << 18) | (1u << 19) | (1u << 20);

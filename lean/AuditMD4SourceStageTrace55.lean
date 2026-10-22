@@ -1,3 +1,5 @@
 import MD4SourceStageTrace55
 
 #print axioms Cryptopals.MD4SourceStageTrace55.run_final_eq_source
+#print axioms Cryptopals.MD4SourceStageTrace55.run_exists
+#print axioms Cryptopals.MD4SourceStageTrace55.attempt_via_trace_eq_source

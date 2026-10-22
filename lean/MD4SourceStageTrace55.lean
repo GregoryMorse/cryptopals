@@ -44,4 +44,31 @@ theorem run_final_eq_source (initial : Block) :
     Cryptopals.MD4C6ShieldSource55.beforeC5Source, Option.map_eq_bind,
     Option.bind_assoc]
 
+/-- All checked stage guards succeed for an arbitrary starting block. In
+    particular, the trace can never hide a rejected source prefix. -/
+theorem run_exists (initial : Block) : ∃ stages, run initial = some stages := by
+  obtain ⟨prepared, source, _, _⟩ :=
+    Cryptopals.MD4ExecutableSource55.source_program_succeeds_with_path_and_shields
+      initial
+  cases observed : run initial with
+  | none =>
+      have same := run_final_eq_source initial
+      rw [observed] at same
+      simp [source] at same
+  | some stages => exact ⟨stages, rfl⟩
+
+/-- The observable correction trace followed by the actual finite selector
+    is extensionally identical to the executable one-attempt model. -/
+def attemptViaTrace (initial : Block) : Option (Nat × Block) :=
+  (run initial).bind fun stages =>
+    Cryptopals.MD4NaitoSearch55.checkedSelection stages.afterC6
+
+theorem attempt_via_trace_eq_source (initial : Block) :
+    attemptViaTrace initial =
+      (Cryptopals.MD4ExecutableSource55.sourceProgram initial).bind
+        Cryptopals.MD4NaitoSearch55.checkedSelection := by
+  unfold attemptViaTrace
+  rw [← run_final_eq_source initial]
+  cases run initial <;> rfl
+
 end Cryptopals.MD4SourceStageTrace55

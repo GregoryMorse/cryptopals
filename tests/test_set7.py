@@ -307,6 +307,19 @@ def test_wang_and_naito_vectors_and_generated_collision_verify_independently():
     assert result.naito_compression_state == md4_attack.NAITO_COMPRESSION_STATE
 
 
+@pytest.mark.parametrize("length", (0, 1, 55, 56, 63, 64, 119, 120))
+def test_md4_padding_and_digest_block_boundaries(length):
+    from Python.Set4.hashes import md4_digest_manual
+    from Python.Set7.md4_collision import MD4 as WangMD4
+
+    source = bytes(index & 255 for index in range(length))
+    padded = WangMD4.pad(source, priorBlocks=2)
+    zeros = (55 - length % 64) % 64
+    assert len(padded) % 64 == 0
+    assert padded == source + b"\x80" + bytes(zeros) + ((length + 128) * 8).to_bytes(8, "little")
+    assert WangMD4().computeHash(source) == MD4.digest(source) == md4_digest_manual(source)
+
+
 def test_md4_certified_zero_source_completion():
     from Python.Set7.md4_collision import generate_collision
 

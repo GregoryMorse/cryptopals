@@ -289,10 +289,17 @@ and C# observe. The
 [three-way source comparison](../scripts/check_md4_source_parity.py)
 matches all eight correction-stage blocks on 644 structured and seeded
 starting blocks. [`MD4SourceStageTrace55.lean`](../lean/MD4SourceStageTrace55.lean)
-proves that observing these stages leaves the modeled result and rejection
-unchanged for every starting block. The separate
+proves that observing these stages leaves the modeled result unchanged for
+every starting block, that every checked modifier stage completes, and that
+the trace followed by selection equals the executable one-attempt model.
+The separate
 [one-attempt comparison](../scripts/check_md4_attempt_parity.py) checks the
-selector and final candidate across all three languages. These finite host
+selector and final candidate across all three languages (52 tested inputs in
+the current focused run). C# now serializes all MD4 words and length fields
+explicitly in little-endian order, matching Python and the Lean message
+encoding. Both hosts now pad correctly across the 55/56 and 63/64 byte
+boundaries; the boundary digests agree with their independent MD4 routes.
+These finite host
 checks do not yet prove arbitrary-input Python/C# refinement; the modeled
 fallback does not require a random-search probability bound.
 
