@@ -172,8 +172,10 @@ conditional accepted-pair premise, the 256-pair exhaustion tail is `<=2^-160`.
 [`Rsa39PrimeBands.lean`](../lean/Rsa39PrimeBands.lean) now derives the finite
 `1/800` count and two upper-band fractions from the published theta estimate
 as an explicit theorem premise. [`Rsa39PairPopulation.lean`](../lean/Rsa39PairPopulation.lean)
-proves the source valid-pair rectangle count and its `3/8` fraction. The
-first-accepted-prime distribution and the host failure-event union
+proves the source valid-pair rectangle count and its `3/8` fraction.
+[`Rsa39FirstPrimeLaw.lean`](../lean/Rsa39FirstPrimeLaw.lean) proves generic
+first-hit exchangeability for uniform finite candidate tables. The conditional
+two-prime product law and the host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

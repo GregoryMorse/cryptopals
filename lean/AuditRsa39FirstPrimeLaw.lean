@@ -1,0 +1,5 @@
+import Rsa39FirstPrimeLaw
+
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.firstGood_map
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.outputEvent_card_equivariant
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.all_good_outputs_equiprobable
