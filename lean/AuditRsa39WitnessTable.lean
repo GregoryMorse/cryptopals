@@ -1,0 +1,8 @@
+import Rsa39WitnessTable
+
+#print axioms Cryptopals.Rsa39WitnessTable.passingTable_iff
+#print axioms Cryptopals.Rsa39WitnessTable.passingTable_card
+#print axioms Cryptopals.Rsa39WitnessTable.eighty_witness_count
+#print axioms Cryptopals.Rsa39WitnessTable.uniform_eighty_witness_bound
+#print axioms Cryptopals.Rsa39WitnessTable.source_eighty_witness_bound
+#print axioms Cryptopals.Rsa39WitnessTable.passingSamples_iff_strongPass

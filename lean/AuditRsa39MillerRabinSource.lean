@@ -4,6 +4,12 @@ import Rsa39MillerRabinSource
 #print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_odd_step
 #print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_factor
 #print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_odd
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_even_has_step
+#print axioms Cryptopals.Rsa39MillerRabinSource.squareIter_from_first_square
+#print axioms Cryptopals.Rsa39MillerRabinSource.squareIter_eq_powMod
+#print axioms Cryptopals.Rsa39MillerRabinSource.squareIter_eq_power_of_initial
+#print axioms Cryptopals.Rsa39MillerRabinSource.acceptsSquareChain_iff
+#print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_iff_strongPass
 #print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_reduced_zero
 #print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_basis_mod
 #print axioms Cryptopals.Rsa39MillerRabinSource.sampled_basis_range

@@ -24,8 +24,12 @@ proves every eligible prime has the same first-hit count under a uniform
 candidate table, partitions successful tables by that first hit, and proves
 the exact two-table conditional product law. The source cardinalities and
 subset are connected in [`Rsa39SourcePairLaw.lean`](../lean/Rsa39SourcePairLaw.lean)
-without unfolding the huge candidate set. The bounded OS-byte sampler,
-Miller–Rabin branches and total host failure-event composition remain open, so this
+without unfolding the huge candidate set. The source-shaped bounded OS-byte
+sampler now has an adaptive `2^-222` total-abort theorem. The Miller–Rabin
+source loop is formally matched to the standard strong probable-prime test,
+and its 80-witness table has a conditional `4^-80` theorem. The exact
+Rabin/Monier strong-liar count, adaptive witness coupling, prime/pair escape
+laws and total host failure-event composition remain open, so this
 does not yet certify the complete fresh-key API. Arbitrary caller-selected
 bit sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.

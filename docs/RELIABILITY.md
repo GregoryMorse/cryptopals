@@ -354,9 +354,17 @@ attributes each real sampler exhaustion to its unique slot, while
 [`Rsa39SlotSelector.lean`](../lean/Rsa39SlotSelector.lean) derive the
 optional adaptive per-slot `≤2^-256` law and the complete source sampler
 union `≤2^-222` from independent uniform OS bytes. All focused Lean
-audits pass under `-M 2048`. Round 04c must replace the abstract witness
-verdict with the source's modular-arithmetic Miller–Rabin test and its
-quantitative strong-liar law.
+audits pass under `-M 2048`.
+[`Rsa39MillerRabinSource.lean`](../lean/Rsa39MillerRabinSource.lean) now
+proves the modular-square early-exit loop equivalent to the canonical strong
+probable-prime predicate on each sampled base. Its modular exponentiation
+uses the already proved manual arithmetic in `ModularArithmetic`.
+[`Rsa39WitnessTable.lean`](../lean/Rsa39WitnessTable.lean) proves that a
+quarter bound on the exact passing-base count yields at most `4^-80` for a
+fixed uniform 80-witness table. This does not yet establish the Rabin/Monier
+strong-liar cardinal theorem in Lean, nor the adaptive source sampler's
+independent accepted-witness law or the connection to the prime/key
+controllers; those are the remaining Round 04c obligations.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
