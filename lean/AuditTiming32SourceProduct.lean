@@ -1,0 +1,7 @@
+import Timing32SourceProduct
+
+#print axioms Cryptopals.NoisyTimingBudget.source_ideal_table_is_pi
+#print axioms Cryptopals.NoisyTimingBudget.source_ideal_coordinates_independent
+#print axioms Cryptopals.NoisyTimingBudget.source_ideal_coordinate_law
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_draw_injective
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_words_independent

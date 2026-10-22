@@ -309,9 +309,15 @@ instantiates the accepted-table theorem at those bounds and proves that the
 union of all source-schedule sampler rejections is below `2^-129` under
 uniform 192-bit word laws. Python/C# reference and manual trace tests confirm
 the same bounds at early candidate, early control, round-end, and final-verifier
-stops. The remaining source bridge must prove the live loops consume a prefix
-of that schedule for every branch and transfer the finite paired noise event
-to each candidate-score product law.
+stops. [`Timing32SourcePair.lean`](../lean/Timing32SourcePair.lean) identifies
+each source jitter/outlier quadruple and the three-microsecond paired drift
+with the finite one-pair lower/upper tail events; it proves distinct loop
+coordinates use distinct noise draws. [`Timing32SourceProduct.lean`](../lean/Timing32SourceProduct.lean)
+shows the ideal dependent residue table is a product measure with the exact
+uniform coordinate marginals and proves independence across every potential
+candidate/control noise word. The remaining source bridge must prove the live
+loops consume a prefix for every branch, then group the independent draws
+through each round's shuffle into each candidate's 1,025-pair score law.
 [`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
 proves by a finite table bijection that relabeling independent uniform slot
 noise by any fixed sequence of 1,025 candidate permutations preserves every
