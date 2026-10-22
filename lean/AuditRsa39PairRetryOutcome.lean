@@ -1,0 +1,4 @@
+import Rsa39PairRetryOutcome
+
+#print axioms Cryptopals.Rsa39PairRetryOutcome.second_final_rejected_pair_outcome
+#print axioms Cryptopals.Rsa39PairRetryOutcome.called_second_found_rejection_outcome

@@ -93,8 +93,16 @@ population assumption. `Rsa39CertifiedPairTail` proves the full 256-round
 first-hit history probability is `≤2^-160` under IID uniform OS bytes and
 the named theta estimate. `Rsa39SourceFirstHit` connects source factors to
 these events, including a live second factor before a failed pair test can
-discard it. Source pair-cap coverage, including that discarded factor when
-composite, and total failure composition remain in 04e.4–04f.
+discard it. `Rsa39SecondFinalOrigin` now also reconstructs all eighty
+witness answers for that discarded factor; `Rsa39CompositeRun` includes
+its composite case in the shared `≤2^-134` event under the quarter premise.
+`Rsa39PairRetryOutcome` and `Rsa39PairSearchProgress` carry the rejected-hit
+history through every actual retry. `Rsa39PairCapCoverage` proves any
+reached pair cap implies the full history or that composite event, with
+no factor for observation times. Thus clean pair-cap exhaustion is
+`≤2^-160` under IID bytes and theta, closing 04e. Total stopped-source
+classification, failure composition and discharge of the remaining
+mathematical premises remain in 04f.
 Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

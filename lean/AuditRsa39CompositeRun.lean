@@ -1,0 +1,5 @@
+import Rsa39CompositeRun
+
+#print axioms Cryptopals.Rsa39CompositeRun.retained_composite_has_run
+#print axioms Cryptopals.Rsa39CompositeRun.composite_run_covered
+#print axioms Cryptopals.Rsa39CompositeRun.composite_run_probability

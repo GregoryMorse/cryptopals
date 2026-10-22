@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,188 public theorem declarations in root Lean
+listings, inventories all 31,203 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -109,9 +109,25 @@ retained first factors and live second factors to these events, including
 the moment before a failed pair test discards the second factor. All 26
 endpoints pass focused axiom audits at `-M 2048`, with only `propext`,
 `Classical.choice` and `Quot.sound`; 21 Python RSA tests and C# Set 5 checks
-pass. This closes 04e.3. Source pair-cap coverage and the discarded composite
-second-factor branch remain in 04e.4a–04e.4b, then 04f must compose the full
-wrong-or-no-key guarantee.
+pass. This closes 04e.3; actual cap coverage is recorded below.
+
+**Challenge 39 actual pair-cap coverage (2026-10-22).**
+`Rsa39SecondFinalOrigin` reconstructs all eighty actual witness answers even
+when a failed pair test immediately discards the second factor.
+`Rsa39CompositeRun` includes these and retained composites in the same
+`≤2^-134` event under IID OS bytes and the named quarter premise.
+`Rsa39PairRetryOutcome` proves every actual retry has a certified bad
+first-hit pair or that composite event. `Rsa39PairSearchProgress` carries
+the complete rejected-pair history through the actual key interpreter.
+`Rsa39PairCapCoverage` proves any reached nonterminal phase at round 256 or
+later implies the full history or a composite passing run. The clean cap
+event is `≤2^-160` under IID OS bytes and theta; the whole cap event is
+`≤2^-160 + 2^-134` with the quarter premise. The clean-run assumption is
+used for deterministic inclusion only, never to assert a conditional
+probability law. All 15 new endpoints pass focused `-M 2048` builds and
+standard-only axiom audits; 21 Python RSA tests and C# Set 5 checks pass.
+This closes 04e. Total stopped-source classification, probability
+composition and remaining mathematical-premise discharge remain in 04f.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

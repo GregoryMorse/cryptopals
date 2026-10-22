@@ -1,0 +1,7 @@
+import Rsa39PairCapCoverage
+
+#print axioms Cryptopals.Rsa39PairCapCoverage.pairCapPhase_history
+#print axioms Cryptopals.Rsa39PairCapCoverage.pair_cap_history_or_composite
+#print axioms Cryptopals.Rsa39PairCapCoverage.clean_pair_cap_covered
+#print axioms Cryptopals.Rsa39PairCapCoverage.clean_pair_cap_probability
+#print axioms Cryptopals.Rsa39PairCapCoverage.pair_cap_probability
