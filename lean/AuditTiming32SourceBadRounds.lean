@@ -1,0 +1,10 @@
+import Timing32SourceBadRounds
+
+#print axioms Cryptopals.NoisyTimingBudget.source_lower_bad_rounds_law
+#print axioms Cryptopals.NoisyTimingBudget.source_upper_bad_rounds_law
+#print axioms Cryptopals.NoisyTimingBudget.source_lower_bad_set_law
+#print axioms Cryptopals.NoisyTimingBudget.source_upper_bad_set_law
+#print axioms Cryptopals.NoisyTimingBudget.source_lower_bad_count_law
+#print axioms Cryptopals.NoisyTimingBudget.source_upper_bad_count_law
+#print axioms Cryptopals.NoisyTimingBudget.source_lower_bad_majority_lt_2pow_143
+#print axioms Cryptopals.NoisyTimingBudget.source_upper_bad_majority_lt_2pow_143

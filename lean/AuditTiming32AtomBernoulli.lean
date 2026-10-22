@@ -1,0 +1,6 @@
+import Timing32AtomBernoulli
+
+#print axioms Cryptopals.NoisyTimingBudget.lower_atom_event_real
+#print axioms Cryptopals.NoisyTimingBudget.upper_atom_event_real
+#print axioms Cryptopals.NoisyTimingBudget.lower_atom_bad_bernoulli
+#print axioms Cryptopals.NoisyTimingBudget.upper_atom_bad_bernoulli
