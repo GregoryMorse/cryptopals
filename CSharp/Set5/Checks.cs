@@ -271,6 +271,15 @@ internal static class Set5Checks
         Check(!Arithmetic.IsProbablePrime(341550071728321) && !Arithmetic.IsProbablePrime(3825123056546413051), "Strong pseudoprimes");
         Check(Reliability.PrimalityRoundsForTests(1 << 27, 133) == Reliability.PrimalityRounds,
             "whole-challenge Miller-Rabin test budget");
+        Check(!PariGpPrimality.IsPrimeProven(BigInteger.One),
+            "PARI/GP exact reference rejects one without launching a process");
+        string? gpExecutable = Environment.GetEnvironmentVariable("PARI_GP_EXECUTABLE");
+        if (!string.IsNullOrWhiteSpace(gpExecutable))
+            Check(PariGpPrimality.IsPrimeProven(101, gpExecutable)
+                && !PariGpPrimality.IsPrimeProven(561, gpExecutable)
+                && RsaPrivateKey.FromPrimes(101, 107,
+                    proveWithPariGp: true, gpExecutable: gpExecutable).Public.Modulus == 10807,
+                "PARI/GP exact reference prime/composite decisions");
         foreach (bool manual in new[] { false, true })
         {
             Check(PrimalityCertificate.VerifyLucas([101],

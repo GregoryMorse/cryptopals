@@ -507,6 +507,50 @@ def test_miller_rabin_rejects_composites_and_strong_pseudoprimes(composite):
     assert not ar.is_probable_prime(composite)
 
 
+def test_pari_gp_exact_reference_protocol(monkeypatch):
+    from types import SimpleNamespace
+
+    from Python.Set5 import pari_gp
+
+    calls = []
+
+    def gp_reply(arguments, **kwargs):
+        calls.append((arguments, kwargs))
+        proven = "isprime(101," in kwargs["input"] or "isprime(107," in kwargs["input"]
+        return SimpleNamespace(returncode=0, stdout="1\n" if proven else "0\n")
+
+    monkeypatch.setattr(pari_gp.subprocess, "run", gp_reply)
+    assert pari_gp.is_prime_proven(101)
+    assert not pari_gp.is_prime_proven(561)
+    assert not pari_gp.is_prime_proven(1)
+    key = textbook.RsaPrivateKey.from_primes(101, 107, prove_with_pari_gp=True)
+    assert key.decrypt_int(key.public.encrypt_int(42)) == 42
+    with pytest.raises(ValueError, match="accepted prime factors"):
+        textbook.RsaPrivateKey.from_primes(101, 561, prove_with_pari_gp=True)
+    assert len(calls) == 6
+    assert calls[0][0] == ["gp", "-q", "-f"]
+    assert calls[0][1]["input"] == "print(isprime(101, 0));\nquit();\n"
+    monkeypatch.setattr(
+        pari_gp.subprocess, "run",
+        lambda *args, **kwargs: SimpleNamespace(returncode=0, stdout="probably\n"),
+    )
+    with pytest.raises(RuntimeError, match="valid decision"):
+        pari_gp.is_prime_proven(101)
+
+
+def test_pari_gp_exact_reference_when_installed():
+    from shutil import which
+
+    from Python.Set5.pari_gp import is_prime_proven
+
+    if which("gp") is None:
+        pytest.skip("PARI/GP is not installed")
+    assert is_prime_proven(101)
+    assert not is_prime_proven(561)
+    key = textbook.RsaPrivateKey.from_primes(101, 107, prove_with_pari_gp=True)
+    assert key.decrypt_int(key.public.encrypt_int(42)) == 42
+
+
 def test_primality_small_domain_and_generated_key_bit_lengths():
     for value in range(2, 2000):
         reference = all(

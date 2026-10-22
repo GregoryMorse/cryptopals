@@ -223,6 +223,22 @@ stated in [the reliability contract](RELIABILITY.md).
 Probable-prime testing is not a Lean primality certificate. Generation requires
 exact modulus bit length and `gcd(e,phi)=1`.
 
+For supplied RSA factors, both hosts also expose an **optional exact PARI/GP
+reference route**: Python's `RsaPrivateKey.from_primes(...,
+prove_with_pari_gp=True, gp_executable="gp")` and C#'s
+`RsaPrivateKey.FromPrimes(..., proveWithPariGp: true, gpExecutable: "gp")`.
+The adapters in [Python](../Python/Set5/pari_gp.py) and
+[C#](../CSharp/Set5/PariGpPrimality.cs) invoke `gp -q -f` with
+`isprime(n,0)`, parse only an exact `0` or `1`, and raise on an unavailable
+executable, timeout or malformed result. They do not use `ispseudoprime`.
+PARI's [current `isprime` documentation](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html)
+describes a Baillie–PSW compositeness screen followed by a suitable rigorous
+P−1, APR-CL or ECPP proof. The default standalone challenge route remains
+the handwritten 80-witness Miller–Rabin implementation, whose full-run
+probability accounting is described above. The fixed Challenge 48 route uses
+its in-repository exact recursive Lucas certificates. GP is an optional
+library reference, not a hidden premise of either Lean result.
+
 These are textbook RSA primitives: randomized padding such as
 [RSAES-OAEP in RFC 8017](https://www.rfc-editor.org/info/rfc8017/) is absent
 because repeated unpadded plaintext is the condition challenge 40 explores.

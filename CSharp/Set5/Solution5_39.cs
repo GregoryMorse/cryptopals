@@ -46,12 +46,16 @@ public sealed class RsaPrivateKey
         Public = new(modulus, exponent);
         _private = privateExponent;
     }
-    public static RsaPrivateKey FromPrimes(BigInteger p, BigInteger q, int exponent = 3, IEntropy? entropy = null, bool manual = false)
+    public static RsaPrivateKey FromPrimes(BigInteger p, BigInteger q, int exponent = 3,
+        IEntropy? entropy = null, bool manual = false, bool proveWithPariGp = false,
+        string gpExecutable = "gp")
     {
         IEntropy source = entropy ?? new SecureEntropy();
-        if (p == q || !Arithmetic.IsProbablePrime(p, entropy: source, manual: manual)
-            || !Arithmetic.IsProbablePrime(q, entropy: source, manual: manual))
-            throw new ArgumentException("RSA requires distinct probable primes.");
+        bool PrimeCheck(BigInteger value) => proveWithPariGp
+            ? PariGpPrimality.IsPrimeProven(value, gpExecutable)
+            : Arithmetic.IsProbablePrime(value, entropy: source, manual: manual);
+        if (p == q || !PrimeCheck(p) || !PrimeCheck(q))
+            throw new ArgumentException("RSA requires distinct accepted prime factors.");
         BigInteger totient = (p - 1) * (q - 1);
         BigInteger divisor = manual ? Arithmetic.ExtendedGcd(exponent, totient).Gcd
             : BigInteger.GreatestCommonDivisor(exponent, totient);

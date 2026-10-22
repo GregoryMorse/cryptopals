@@ -485,6 +485,16 @@ the faster randomized Miller–Rabin route. Its 80-witness false-acceptance
 allowance is only one term in the proved Challenge 39 whole-run bound; witness
 sampling, prime/pair search exhaustion and aborts are counted separately.
 Reimplementing APR-CL, ECPP or AKS in both hosts is unnecessary for this route.
+For an independent exact reference, both hosts now expose an optional
+`gp -q -f` adapter that calls `isprime(n,0)` for supplied Challenge 39 RSA
+factors. This removes false-prime acceptance for a completed GP call, but a
+missing GP installation, timeout or process failure is an operational failure;
+it does **not** by itself prove a `2^-128` whole-challenge completion bound.
+The default fresh-key path retains the Lean-budgeted 80-witness Miller–Rabin
+search, while the fixed Challenge 48 path uses the exact recursive Lucas
+certificate checked in Python, C# and Lean. GP is not installed in the
+current development environment, so the host protocol tests use a controlled
+process response and the real-GP smoke test is conditional on installation.
 
 For Challenge 59's published curve orders, Lean independently proves the
 128-bit field modulus and every selected order component prime using recursive

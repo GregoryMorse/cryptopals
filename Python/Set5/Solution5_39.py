@@ -17,6 +17,7 @@ from Python.Set5.arithmetic import (
     is_probable_prime,
     modexp,
 )
+from Python.Set5.pari_gp import is_prime_proven
 
 MESSAGE = b"Cryptopals: textbook RSA"
 
@@ -65,15 +66,22 @@ class RsaPrivateKey:
     @classmethod
     def from_primes(
         cls, p: int, q: int, *, exponent: int = 3, entropy: Entropy | None = None,
-        manual: bool = False,
+        manual: bool = False, prove_with_pari_gp: bool = False,
+        gp_executable: str = "gp",
     ) -> "RsaPrivateKey":
         source = entropy or SecureEntropy()
+
+        def prime_check(value: int) -> bool:
+            if prove_with_pari_gp:
+                return is_prime_proven(value, executable=gp_executable)
+            return is_probable_prime(value, entropy=source, manual=manual)
+
         if (
             p == q
-            or not is_probable_prime(p, entropy=source, manual=manual)
-            or not is_probable_prime(q, entropy=source, manual=manual)
+            or not prime_check(p)
+            or not prime_check(q)
         ):
-            raise ValueError("RSA requires distinct probable primes")
+            raise ValueError("RSA requires distinct accepted prime factors")
         totient = (p - 1) * (q - 1)
         divisor = (extended_gcd(exponent, totient)[0] if manual
                    else gcd(exponent, totient))
