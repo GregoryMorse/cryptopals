@@ -1,0 +1,4 @@
+import Rsa39WitnessPrefixTail
+
+#print axioms Cryptopals.Rsa39WitnessPrefixTail.adaptive_prefix_tail_on
+#print axioms Cryptopals.Rsa39WitnessPrefixTail.eighty_adaptive_witness_prefix_tail

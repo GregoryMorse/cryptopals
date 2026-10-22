@@ -1,0 +1,18 @@
+import Rsa39FirstAcceptedLabel
+
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.labelOutputEvent_iff
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.labelOutputEvent_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.selectedOutputEvent_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.selectedOutputEvent_iff
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.acceptedResidues_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.selectedRawWords_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.goodRawWords_eq_selectedRawWords
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.raw_success_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.rawSelectedOutputEvent_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.raw_selected_quarter_fraction
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.selectedWitnessResidues_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.one_witness_raw_quarter
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.uniform_one_witness_raw_quarter
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.uniform_one_witness_raw_quarter_of_rabin
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.raw_good_label_fiber_card
+#print axioms Cryptopals.Rsa39FirstAcceptedLabel.accepted_residue_event_equiprobable

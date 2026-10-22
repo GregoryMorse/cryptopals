@@ -1,0 +1,5 @@
+import Rsa39CursorOutputLaw
+
+#print axioms Cryptopals.Rsa39CursorOutputLaw.fixed_source_one_witness_pass_probability
+#print axioms Cryptopals.Rsa39CursorOutputLaw.stopped_source_one_witness_pass_probability
+#print axioms Cryptopals.Rsa39CursorOutputLaw.stopped_source_one_witness_pass_probability_on

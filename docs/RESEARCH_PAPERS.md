@@ -27,9 +27,14 @@ subset are connected in [`Rsa39SourcePairLaw.lean`](../lean/Rsa39SourcePairLaw.l
 without unfolding the huge candidate set. The source-shaped bounded OS-byte
 sampler now has an adaptive `2^-222` total-abort theorem. The Miller–Rabin
 source loop is formally matched to the standard strong probable-prime test,
-and its 80-witness table has a conditional `4^-80` theorem. The exact
-Rabin/Monier strong-liar count, adaptive witness coupling, prime/pair escape
-laws and total host failure-event composition remain open, so this
+and its 80-witness table has a conditional `4^-80` theorem. The bounded
+first-hit sampler's residue law is now proved by finite counting; its exact
+source byte cursor has a fixed and adaptive `<=1/4` one-witness probability
+under IID OS bytes. An 80-call `2^-160` stopped-prefix theorem is proved
+under explicit controller-trace premises. The exact Rabin/Monier strong-liar
+count remains a named published-theorem premise, and the actual controller
+trace, prime/pair escape laws and total host failure-event composition remain
+open, so this
 does not yet certify the complete fresh-key API. Arbitrary caller-selected
 bit sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.

@@ -372,8 +372,16 @@ premise, not a Lean-proved group theorem.
 proves the other direction from Fermat's theorem and a general integral-domain
 square-chain lemma: every nonzero base passes for a genuine prime. The host
 bridge proves eligible primes pass the deterministic screen and reach
-`.found` after 80 successfully sampled witnesses. The adaptive
-accepted-witness law and whole-controller report event still need proofs.
+`.found` after 80 successfully sampled witnesses. `Rsa39FirstAcceptedLabel`
+counts the bounded rejection sampler's first accepted masked value and proves
+uniform accepted residue labels. `Rsa39CursorOutput` identifies that value
+with the exact source byte cursor. `Rsa39CursorOutputLaw` proves the fixed and
+adaptively selected one-witness passing probability is at most `1/4` under
+IID OS bytes and the named Rabin/Monier premise. `Rsa39StoppedRelative` and
+`Rsa39WitnessPrefixTail` give a relative stopped-prefix law and conditional
+80-witness tail at most `2^-160`. The prime/key controller still must establish
+the actual passing-prefix trace equalities and whole-report failure event,
+including sampler aborts.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
@@ -437,7 +445,9 @@ its starting offset is still a host-replay premise until the intervening
 draw schedule is certified.
 The complete seed-to-transcript calculation is retained as a Python/C#
 regression, not a Lean proof gate. The modeled random-noise probability
-bound remains open in [Round 03c](REMAINING_GAPS.md).
+bound and algorithmic host correspondence are closed in
+[Round 03c](REMAINING_GAPS.md), under its stated virtual timing and OS-word
+model. Literal Lean replay of all 197,492 SHA-256 blocks is unnecessary.
 
 The algorithm-level refinement is now closed. The Python and C# loops use
 Fisher–Yates swaps with each bounded draw in `0..index`; Lean proves the
@@ -448,12 +458,13 @@ score list with exactly 1,025 observations. Lean also proves the two sorting
 routes choose the same median, ties retain the first incumbent, accepted
 full-length tags are exact, and the one-pass query cap. Both host routes pass
 synthetic early-acceptance, rejection, exact-prefix, and three distinct
-shuffle-pattern checks. The remaining Challenge 32 obligation is the
-distributional failure bound in [Round 03c](REMAINING_GAPS.md).
+shuffle-pattern checks. The distributional failure bound is now closed in
+[Round 03c](REMAINING_GAPS.md).
 
 An implemented statistical variant uses 1,025 paired samples per candidate
-and one attempt, with at most 10,496,001 timing queries. **The full
-`2^-128` guarantee is not yet Lean-proved.** Assume independent uniform
+and one attempt, with at most 10,496,001 timing queries. The full modeled
+`2^-128` guarantee is Lean-proved in the later source-level theorems listed in
+[Round 03c](REMAINING_GAPS.md). Assume independent uniform
 jitter in `[-4000, 4000]` for each
 measurement and independent positive `40000`-microsecond outliers with
 probability `1/19`. The fixture's drift grows by `3` microseconds between
@@ -483,9 +494,9 @@ connects those parameters to the finite jitter/outlier event counts. The
 [`Timing32BinomialLaw.lean`](../lean/Timing32BinomialLaw.lean) now identifies
 the majority event with the corresponding binomial probability and transfers
 its bound through an explicit Bernoulli product law for the 1,025 bad-sample
-indicators. The remaining theorem must show that the source's independent
-bounded draws induce that product law, including adaptive candidate choice
-and rejection-sampler exhaustion. The full guarantee is therefore still open.
+indicators. Later Round 03c theorems establish that the source's independent
+bounded draws induce this product law, including the source candidate order
+and rejection-sampler exhaustion.
 [`Timing32MedianBridge.lean`](../lean/Timing32MedianBridge.lean) proves that
 at most 512 observations in either tail give the score gap needed for full-tag
 recovery within the configured query cap. [`Timing32EventBudget.lean`](../lean/Timing32EventBudget.lean)
@@ -527,8 +538,9 @@ with the finite one-pair lower/upper tail events; it proves distinct loop
 coordinates use distinct noise draws. [`Timing32PairBridge.lean`](../lean/Timing32PairBridge.lean)
 gives an equivalence between typed four-draw atoms and the exact finite pair
 space, together with a uniform atom-event formula. The lower/upper event
-preimage card identities still need a kernel-efficient proof before that
-formula can use the published finite tail counts.
+preimage card identities are supplied by the later `Timing32SourceAtomLaw`
+and `Timing32PairBridge` proofs; the finite tail counts are no longer
+external facts on this route.
 [`Timing32SourceProduct.lean`](../lean/Timing32SourceProduct.lean)
 shows the ideal dependent residue table is a product measure with the exact
 uniform coordinate marginals and proves independence across every potential
@@ -551,15 +563,16 @@ are independent, and have their joint product law.
 any consumed-prefix sampler rejection, including a fault partway through a
 shuffle or timing measurement, is contained in the full-schedule rejection
 event and remains below `2^-129`. Python/C# manual and reference routes
-exercise actual rejection at those three boundaries. The remaining
-source bridge must turn noise coordinates into the uniform per-slot pair
-table, combine it with the random source order to obtain each candidate's
-1,025-pair score law, and refine all host branches to the cursor model.
-The 5,000-microsecond
-signal exceeds twice the 2,499-microsecond median error. A complete proof
-must still cover adaptive sampling, exact verifier/early acceptance, the
-certified sampler's single-draw rejection event, and the source's chosen
-configuration. Measured network timing does not automatically satisfy the
+exercise actual rejection at those three boundaries. The later
+`Timing32SourceRoundAtoms`, `Timing32SourceShuffleMix`,
+`Timing32SourceDecision` and `Timing32SourceScoreFold` proofs turn source
+noise coordinates into the uniform per-slot pair table, combine the random
+source order into each candidate's 1,025-pair score law, and refine the host
+branches to the cursor model. The 5,000-microsecond signal exceeds twice the
+2,499-microsecond median error. The completed modeled proof covers exact
+verifier/early acceptance, the certified sampler's single-draw rejection
+event, and the source's chosen configuration. Measured network timing does
+not automatically satisfy the
 stated independence or distribution assumptions.
 
 For Challenge 56, the current full-cookie route is the exact score-moment

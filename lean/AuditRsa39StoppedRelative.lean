@@ -1,0 +1,4 @@
+import Rsa39StoppedRelative
+
+#print axioms Cryptopals.Rsa39StoppedRelative.stopped_next_event_bound_on
+#print axioms Cryptopals.Rsa39StoppedRelative.stopped_uniform_next_event_bound_on

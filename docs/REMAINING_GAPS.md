@@ -103,7 +103,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 |---|---|
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
 | 04b | **Closed 2026-10-22.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget, no-repeat property, source abort attribution and optional stopped-offset IID-byte law are proved. `Rsa39SlotSelector` now instantiates the finite per-slot selector from the Python/C# source-shaped trace, proves every selector fiber is prefix-determined, and derives `≤2^-256` for each visited slot and `≤2^-222` for their union. Python RSA-focused tests and C# Set 5 checks pass; focused Lean axiom audits pass with `-M 2048`. |
-| 04c | **In progress.** `Rsa39MillerRabinSource` proves the source's early-exit square loop equivalent to the standard strong probable-prime predicate for every nonzero base. `Rsa39WitnessTable` counts all 80-witness tables, proves the conditional `4^-80 = 2^-160` bound, and transfers Rabin's full `1..n-1` quarter premise to the source's `2..n-2` interval. `Rsa39PrimeWitnessCompleteness` proves with Fermat's theorem that a genuine prime passes every source witness. `Rsa39MillerRabinHost` proves an eligible prime passes the deterministic screen and all 80 successfully sampled witnesses reach `.found`. Still prove or retain as a clearly named published-theorem premise the Rabin/Monier full-range quarter count; couple each adaptively visited witness batch to independent uniform accepted samples while charging sampler aborts; establish the per-slot report-disagreement law through the complete controller trace. |
+| 04c | **In progress.** `Rsa39MillerRabinSource` equates the source square loop with the strong probable-prime predicate. `Rsa39WitnessTable` transfers the published Rabin/Monier quarter premise to the source interval; `Rsa39PrimeWitnessCompleteness` and `Rsa39MillerRabinHost` prove an eligible genuine prime completes all successful witness calls. `Rsa39FirstAcceptedLabel` and `Rsa39CursorOutput` prove first-hit residue counting and exact source byte-cursor output. `Rsa39CursorOutputLaw` proves the one-call `<=1/4` passing bound under IID OS bytes, including adaptively selected prefix-determined calls. `Rsa39StoppedRelative` and `Rsa39WitnessPrefixTail` compose 80 such calls to `<=2^-160` times the initial prefix mass, conditional on source-prefix and next-call equalities. Still instantiate those equalities over the actual prime/key controller, charge sampler aborts in the per-slot report-disagreement event, and retain or prove the named published strong-liar quarter premise. |
 | 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
 | 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
@@ -195,15 +195,23 @@ quarter premise transfers to the host range in
 prime controller's witness step to that test. It also proves all eighty
 accepted source witnesses complete an eligible genuine prime candidate,
 using [`Rsa39PrimeWitnessCompleteness.lean`](../lean/Rsa39PrimeWitnessCompleteness.lean)
-for Fermat and the square-chain lemma. The remaining obligations are the
-composite strong-liar theorem/premise and the adaptive 80-witness report law
-across the complete trace, including sampler aborts.
+for Fermat and the square-chain lemma. The source's first accepted masked
+word, byte cursor, fixed and adaptive one-call probability, and stopped
+relative prefix law are now in `Rsa39FirstAcceptedLabel`, `Rsa39CursorOutput`,
+`Rsa39CursorOutputLaw` and `Rsa39StoppedRelative`. Under prefix and next-call
+trace equalities, `Rsa39WitnessPrefixTail` gives the conditional 80-witness
+`2^-160` tail. The actual controller must supply those equalities and the
+per-slot failure-event inclusion, including sampler aborts. The published
+Rabin/Monier strong-liar quarter count remains a named premise on this route.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host
 values and Lake registrations; `--certify` repeats a focused Lean
-kernel and axiom check. Further bulk `--extend` runs are not part of
-the ordered proof gate.
+kernel and axiom check. The full 197,492-block SHA-256 transcript remains
+Python/C# execution evidence; literal Lean replay of every block is not a
+proof gate. The gate is the algorithmic correspondence and modeled
+`<2^-128` failure theorem already closed in 03c. Further bulk `--extend`
+runs are not part of the ordered proof gate.
 
 After each round, mark its row closed only when its exact gate has evidence; if a
 paper premise cannot be proved, record it as a named hypothesis with a

@@ -1,0 +1,6 @@
+import Rsa39CursorOutput
+
+#print axioms Cryptopals.Rsa39CursorOutput.sampleLoop_value_eq_firstGood
+#print axioms Cryptopals.Rsa39CursorOutput.firstGood_map_output
+#print axioms Cryptopals.Rsa39CursorOutput.sampleLoop_value_eq_raw_table
+#print axioms Cryptopals.Rsa39CursorOutput.sampleLoop_pass_iff_selected_table
