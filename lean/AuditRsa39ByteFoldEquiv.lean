@@ -7,3 +7,5 @@ import Rsa39ByteFoldEquiv
 #print axioms Cryptopals.Rsa39ByteFoldEquiv.candidate_raw_space
 #print axioms Cryptopals.Rsa39ByteFoldEquiv.witness_raw_space_lower
 #print axioms Cryptopals.Rsa39ByteFoldEquiv.witness_raw_space_upper
+#print axioms Cryptopals.Rsa39ByteFoldEquiv.candidate_source_width
+#print axioms Cryptopals.Rsa39ByteFoldEquiv.witness_source_width

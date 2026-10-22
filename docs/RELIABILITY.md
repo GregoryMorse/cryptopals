@@ -282,12 +282,15 @@ with the fixed-table event.
 the manual left-to-right base-256 fold is exactly a bijection from an ordered
 byte block to a raw integer. The proof includes the source-style `BitVec 8`
 fold, 129-byte candidate and both 128-byte witness mask sizes, and exact
-uniform-event transfer under that bijection. [`Rsa39ByteChunks.lean`](../lean/Rsa39ByteChunks.lean)
+uniform-event transfer under that bijection. It also proves the source's
+`(bit_length + 7) / 8` formula gives 129 candidate bytes and 128 witness
+bytes throughout the allowed witness range. [`Rsa39ByteChunks.lean`](../lean/Rsa39ByteChunks.lean)
 proves that the 256 consecutive width-byte attempts after an offset use
 precisely byte `offset + coordinate + width * attempt`.
 [`Rsa39SourceRawTable.lean`](../lean/Rsa39SourceRawTable.lean) composes these
 equivalences and transfers any finite uniform byte-block event to its
-raw-word-table event. [`Rsa39SourceRawLaw.lean`](../lean/Rsa39SourceRawLaw.lean)
+raw-word-table event; its explicit per-attempt formula is the source-style
+left-to-right fold of exactly those addressed bytes. [`Rsa39SourceRawLaw.lean`](../lean/Rsa39SourceRawLaw.lean)
 derives that table law directly from IID OS bytes at a fixed offset, then
 proves a bound for any finite adaptive selection whose offset and width are
 prefix-determined. These are mathematical models of the manual Python/C#

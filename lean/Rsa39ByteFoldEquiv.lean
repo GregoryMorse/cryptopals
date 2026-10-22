@@ -1,6 +1,7 @@
 import Rsa39ByteSampler
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Rev
+import Mathlib.Data.Nat.Size
 import Mathlib.Probability.UniformOn
 
 /-!
@@ -155,5 +156,21 @@ theorem witness_raw_space_lower :
 
 theorem witness_raw_space_upper :
     256^128 = 1 * (2 * 2^1023) := by decide
+
+/-- Python `bit_length` and .NET `GetBitLength` both correspond to
+`Nat.size` for a nonnegative integer. These are the byte widths selected by
+their shared `(bits + 7) / 8` sampler formula. -/
+theorem candidate_source_width :
+    (Nat.size (2^1024) + 7) / 8 = 129 := by
+  rw [Nat.size_pow]
+
+theorem witness_source_width (bound : Nat)
+    (hLower : 2^1022 ≤ bound) (hUpper : bound < 2^1024) :
+    (Nat.size bound + 7) / 8 = 128 := by
+  have hSizeLower : 1022 < Nat.size bound := by
+    exact Nat.lt_size.mpr hLower
+  have hSizeUpper : Nat.size bound ≤ 1024 :=
+    Nat.size_le.mpr hUpper
+  omega
 
 end Cryptopals.Rsa39ByteFoldEquiv

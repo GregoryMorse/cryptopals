@@ -110,10 +110,12 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 
 Round 04b now also has an exact byte-to-word bridge:
 [`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) proves the manual
-big-endian fold is a bijection, [`Rsa39ByteChunks.lean`](../lean/Rsa39ByteChunks.lean)
+big-endian fold is a bijection and checks the 129-byte candidate and 128-byte
+witness widths, [`Rsa39ByteChunks.lean`](../lean/Rsa39ByteChunks.lean)
 proves the offset plus attempt/coordinate byte address, and
 [`Rsa39SourceRawTable.lean`](../lean/Rsa39SourceRawTable.lean) transfers finite
-uniform byte-block events to the 256-word raw table.
+uniform byte-block events to the 256-word raw table while spelling out the
+per-attempt fold over addressed bytes.
 [`Rsa39SourceRawLaw.lean`](../lean/Rsa39SourceRawLaw.lean) derives the fixed
 uniform table law from IID OS bytes and a finite adaptive event bound when
 the offset and width choices are prefix-determined. All four focused Lean
