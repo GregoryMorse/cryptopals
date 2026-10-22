@@ -312,7 +312,12 @@ the same bounds at early candidate, early control, round-end, and final-verifier
 stops. [`Timing32SourcePair.lean`](../lean/Timing32SourcePair.lean) identifies
 each source jitter/outlier quadruple and the three-microsecond paired drift
 with the finite one-pair lower/upper tail events; it proves distinct loop
-coordinates use distinct noise draws. [`Timing32SourceProduct.lean`](../lean/Timing32SourceProduct.lean)
+coordinates use distinct noise draws. [`Timing32PairBridge.lean`](../lean/Timing32PairBridge.lean)
+gives an equivalence between typed four-draw atoms and the exact finite pair
+space, together with a uniform atom-event formula. The lower/upper event
+preimage card identities still need a kernel-efficient proof before that
+formula can use the published finite tail counts.
+[`Timing32SourceProduct.lean`](../lean/Timing32SourceProduct.lean)
 shows the ideal dependent residue table is a product measure with the exact
 uniform coordinate marginals and proves independence across every potential
 candidate/control noise word. It also proves the full 1,025-round product law
