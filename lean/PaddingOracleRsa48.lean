@@ -1,11 +1,12 @@
 import PaddingOracleTrace48
 import RSACrtManual
 import PrattPadding48Q
+import PrattPadding48P
 
 /-!
-The complete 768-bit challenge source bridge. The trace itself is fully
-checked. The all-residue RSA/CRT oracle bridge exposes the two fixture-prime
-certificates as explicit premises until their primality is kernel-certified.
+The complete 768-bit challenge source bridge. The trace and both fixture-prime
+certificates are kernel-checked. The original OpenSSL P remains in the
+reference fixture; this teaching fixture has a recursively certified P.
 -/
 
 namespace Cryptopals.PaddingOracleRsa48
@@ -16,6 +17,9 @@ open Cryptopals.CompletePaddingOracle
 open Cryptopals.PaddingOracleTrace48
 open Cryptopals.PaddingOracleSourceTrace
 open Cryptopals.RSABroadcast
+
+theorem concrete_p_prime : concreteP.Prime := by
+  simpa only [concreteP] using Cryptopals.PrattPadding48P.certified_p_prime
 
 theorem concrete_q_prime : concreteQ.Prime := by
   simpa only [concreteQ] using Cryptopals.PrattPadding48.prime_31398202075621054360074876090066442089600752363182688065001718048663605085634607335936510324350502612130726013844079
@@ -107,10 +111,19 @@ theorem fixture_attack_completes (hP : concreteP.Prime) (hQ : concreteQ.Prime) :
       concreteN concreteB final initial steps ∧
     final.intervals = [((concreteConforming : Int), (concreteConforming : Int))] ∧
     concreteConforming * inverseNat 3 concreteN % concreteN = concretePlaintext ∧
-    final.queries = 63740 ∧ final.queries < 2000000 ∧
-    steps.length = 737 ∧ final.maximum = 2 := by
+    final.queries = 124074 ∧ final.queries < 2000000 ∧
+    steps.length = 737 ∧ final.maximum = 3 := by
   exact ⟨fixture_real_oracle_execution hP hQ, fixture_final_singleton,
     fixture_unblinds, by decide +kernel, fixture_within_budget,
     fixture_rounds_and_intervals⟩
+
+theorem fixture_attack_completes_certified :
+    SourceExecution (fun multiplier => CrtOracle multiplier.toNat)
+      concreteN concreteB final initial steps ∧
+    final.intervals = [((concreteConforming : Int), (concreteConforming : Int))] ∧
+    concreteConforming * inverseNat 3 concreteN % concreteN = concretePlaintext ∧
+    final.queries = 124074 ∧ final.queries < 2000000 ∧
+    steps.length = 737 ∧ final.maximum = 3 :=
+  fixture_attack_completes concrete_p_prime concrete_q_prime
 
 end Cryptopals.PaddingOracleRsa48

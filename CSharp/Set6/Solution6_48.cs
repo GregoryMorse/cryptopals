@@ -15,7 +15,7 @@ public static class Solution6_48
     private static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) RecoverFixture()
     {
         var key = RsaEncoding.FixtureKey(768);
-        byte[] block = RsaEncoding.Pad(Message, key.Width, new FixtureEntropy("Challenge 48/121"u8.ToArray()));
+        byte[] block = RsaEncoding.Pad(Message, key.Width, new FixtureEntropy("Challenge 48/certified/2"u8.ToArray()));
         BigInteger plaintext = Arithmetic.DecodeInteger(block) * Arithmetic.InvMod(3, key.Public.Modulus) % key.Public.Modulus;
         var oracle = new Pkcs1PrefixOracle(key);
         var result = Bleichenbacher.RecoverPlaintext(key.Public, key.Public.EncryptInt(plaintext), oracle.IsConforming, false);
@@ -32,7 +32,7 @@ public static class Solution6_48
     private static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) RecoverFixtureManual()
     {
         var key = RsaEncoding.FixtureKeyManual(768);
-        byte[] block = RsaEncoding.Pad(Message, key.Width, new FixtureEntropy("Challenge 48/121"u8.ToArray()));
+        byte[] block = RsaEncoding.Pad(Message, key.Width, new FixtureEntropy("Challenge 48/certified/2"u8.ToArray()));
         BigInteger conforming = Arithmetic.DecodeIntegerManual(block);
         BigInteger plaintext = conforming * Arithmetic.InvMod(3, key.Public.Modulus) % key.Public.Modulus;
         var oracle = new Pkcs1PrefixOracle(key, manual: true);
@@ -49,6 +49,6 @@ public static class Solution6_48
         return result.Message.SequenceEqual(Message) && result.Message.SequenceEqual(manual.Message)
             && result.Queries == manual.Queries && result.MaximumIntervals == manual.MaximumIntervals
             && result.BlindingFactor == manual.BlindingFactor
-            && result.Queries > 0 && result.MaximumIntervals > 1 && result.BlindingFactor > 1;
+            && result.Queries == 124074 && result.MaximumIntervals == 3 && result.BlindingFactor == 3;
     }
 }

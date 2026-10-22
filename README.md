@@ -595,7 +595,7 @@ bounds. A 256-bit example recovers `kick it, CC` in 81,474 queries.
 
 The 768-bit example exercises initial blinding, linear searches while several
 intervals remain, and bounded searches once one interval survives. It reaches
-two intervals and recovers in 63,740 queries. Lean proves refinement,
+three intervals and recovers in 124,074 queries. Lean proves refinement,
 quotient/search bounds, safe interval merging, singleton recovery and
 unblinding; termination and query complexity are tested for the fixtures.
 

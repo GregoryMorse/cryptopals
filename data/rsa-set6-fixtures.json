@@ -1,10 +1,13 @@
 {
   "provenance": {
-    "generator": "OpenSSL 3.2.4 11 Feb 2025 (Library: OpenSSL 3.2.4 11 Feb 2025)",
-    "command": "openssl prime -generate -bits (modulus_bits/2) -hex; retain prime mod 3 = 2",
-    "validation": "openssl prime -hex -checks 64",
+    "generator": "OpenSSL 3.2.4 for the 256-bit and 1024-bit keys and the retained 768-bit reference key; recursive Lucas/Pratt construction for the active 768-bit P",
+    "command": "OpenSSL: openssl prime -generate -bits (modulus_bits/2) -hex; retain prime mod 3 = 2. Certified P: search odd 384-bit candidates with the fully factored predecessor below.",
+    "validation": "The active 768-bit factors pass native Python/C# and Lean Lucas certificates; the other fixtures pass 80 fresh Miller-Rabin rounds",
     "recorded_on": "2026-10-07",
-    "purpose": "Public Cryptopals teaching fixtures"
+    "certified_768_recorded_on": "2026-10-22",
+    "purpose": "Public Cryptopals teaching fixtures",
+    "certified_768_p_minus_one": "2^51 * 20230361 * 134448277 * 918075907241 * 4571241419 * 1436645192047909774592241757085263435024473119044671611813932423",
+    "certified_768_padding_seed": "Challenge 48/certified/2"
   },
   "keys": {
     "256": {
@@ -12,12 +15,18 @@
       "q_hex": "c07af95e709a354927d98f4c56252ec1"
     },
     "768": {
-      "p_hex": "e08a94ccdaa7f432e7754b6b7f3f2a3ff27e6b5c6887a5a4de033a6155935cab9df7c1650256d50602a4b20eeeec70f5",
+      "p_hex": "efec620e00becb2d1569330b45b2290bf47a7bc12629c6d93700154ce8e00e7c81d1540e2733d0996e88000000000001",
       "q_hex": "cbff8c5940d4e0e574ab20454533f4b8bebbc4673bb96ca403c5f2737fd44ff22fe0b0058bc60d4b8c519f0d81003a6f"
     },
     "1024": {
       "p_hex": "e1a036f5bc2ae1eed63bf3d875c74c38bc3765eabafa6b35610e31d9d25ba2568fa51f020426279f50c23aaf6b087b05830cec43b05a36854e78923ac6027fd5",
       "q_hex": "fdfa091e7a1f76ff2d43ed0325cdd6da632c3d69362d762ecd1c017c8f1ff56c9837b519786c54434e4aca09b2f6608994beb8ca343f55f043f08147ffaee83b"
+    }
+  },
+  "historical_keys": {
+    "768_openssl": {
+      "p_hex": "e08a94ccdaa7f432e7754b6b7f3f2a3ff27e6b5c6887a5a4de033a6155935cab9df7c1650256d50602a4b20eeeec70f5",
+      "q_hex": "cbff8c5940d4e0e574ab20454533f4b8bebbc4673bb96ca403c5f2737fd44ff22fe0b0058bc60d4b8c519f0d81003a6f"
     }
   }
 }

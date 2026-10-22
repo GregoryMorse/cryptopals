@@ -1,6 +1,7 @@
 """Set 6 RSA fixtures and exact-width integer transformations."""
 
 import json
+from math import gcd
 from dataclasses import dataclass
 from functools import cache
 
@@ -14,6 +15,35 @@ from Python.Set5.Solution5_39 import RsaPublicKey
 FIXTURE_PRIMALITY_ROUNDS = 80
 
 
+def verify_padding48_pratt(p: int, q: int, *, manual: bool = False) -> bool:
+    """Check the complete Lucas certificates used by the 768-bit fixture."""
+    certificate = json.loads((DATA / "pratt-padding48.json").read_text(encoding="utf-8"))
+    if (int(certificate["roots"]["p"]), int(certificate["roots"]["q"])) != (p, q):
+        return False
+    certified: set[int] = set()
+    power = modexp if manual else pow
+    for row in certificate["nodes"]:
+        n, base = int(row["n"]), int(row["base"])
+        factors = [int(factor) for factor in row["factors"]]
+        product = 1
+        for factor in factors:
+            if factor not in certified:
+                if factor >= 1_000_000 or factor < 2:
+                    return False
+                divisor = 2
+                while divisor <= factor // divisor:
+                    if factor % divisor == 0:
+                        return False
+                    divisor += 1
+            product *= factor
+        if n <= 2 or n in certified or product != n - 1 or power(base, n - 1, n) != 1:
+            return False
+        if any(gcd(power(base, (n - 1) // factor, n) - 1, n) != 1 for factor in set(factors)):
+            return False
+        certified.add(n)
+    return p in certified and q in certified
+
+
 @dataclass(frozen=True)
 class RsaKeyPair:
     public: RsaPublicKey
@@ -24,14 +54,15 @@ class RsaKeyPair:
 
     @classmethod
     def from_primes(
-        cls, p: int, q: int, exponent: int = 3, *, manual: bool = False
+        cls, p: int, q: int, exponent: int = 3, *, manual: bool = False,
+        certified_padding48: bool = False,
     ) -> "RsaKeyPair":
         if p <= 2 or q <= 2 or p == q or p % 2 == 0 or q % 2 == 0:
             raise ValueError("RSA factors must be distinct odd integers above two")
-        # Eighty fresh, uniform Miller–Rabin bases per large factor give a
-        # two-factor false-acceptance bound of 2^-159.  The manual route uses
-        # the handwritten rejection sampler; both routes use handwritten MR.
-        if not is_probable_prime(p, rounds=FIXTURE_PRIMALITY_ROUNDS, manual=manual) or not is_probable_prime(
+        if certified_padding48:
+            if not verify_padding48_pratt(p, q, manual=manual):
+                raise ValueError("RSA factor failed Lucas certificate validation")
+        elif not is_probable_prime(p, rounds=FIXTURE_PRIMALITY_ROUNDS, manual=manual) or not is_probable_prime(
             q, rounds=FIXTURE_PRIMALITY_ROUNDS, manual=manual
         ):
             raise ValueError("RSA factor failed Miller–Rabin validation")
@@ -77,7 +108,7 @@ class RsaKeyPair:
 
 @cache
 def fixture_key(bits: int) -> RsaKeyPair:
-    """Load public OpenSSL-generated teaching factors for a requested modulus size."""
+    """Load public teaching factors, checking the 768-bit Lucas certificates."""
     fixture = json.loads((DATA / "rsa-set6-fixtures.json").read_text(encoding="utf-8"))[
         "keys"
     ]
@@ -85,7 +116,8 @@ def fixture_key(bits: int) -> RsaKeyPair:
         entry = fixture[str(bits)]
     except KeyError as error:
         raise ValueError("Unknown Set 6 RSA fixture size") from error
-    key = RsaKeyPair.from_primes(int(entry["p_hex"], 16), int(entry["q_hex"], 16))
+    key = RsaKeyPair.from_primes(int(entry["p_hex"], 16), int(entry["q_hex"], 16),
+                                  certified_padding48=bits == 768)
     if key.public.modulus.bit_length() != bits:
         raise ValueError("Fixture modulus has the wrong bit length")
     return key
@@ -102,7 +134,7 @@ def fixture_key_manual(bits: int) -> RsaKeyPair:
         raise ValueError("Unknown Set 6 RSA fixture size") from error
     p = decode_integer_manual(decode_hex_manual(entry["p_hex"]))
     q = decode_integer_manual(decode_hex_manual(entry["q_hex"]))
-    key = RsaKeyPair.from_primes(p, q, manual=True)
+    key = RsaKeyPair.from_primes(p, q, manual=True, certified_padding48=bits == 768)
     if key.public.modulus.bit_length() != bits:
         raise ValueError("Fixture modulus has the wrong bit length")
     return key

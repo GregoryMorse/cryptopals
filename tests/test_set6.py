@@ -438,9 +438,20 @@ def test_interval_union_merges_only_overlap_or_adjacency():
 def test_complete_case_exercises_blinding_and_multiple_intervals():
     message, queries, intervals, factor = complete.solve()
     assert message == complete.MESSAGE
-    assert queries == 63740 and intervals == 2 and factor == 3
+    assert queries == 124074 and intervals == 3 and factor == 3
     assert complete.solve_manual() == (message, queries, intervals, factor)
     assert simple.solve() == simple.solve_manual() == (simple.MESSAGE, 81474, 2)
+
+
+def test_complete_case_pratt_certificate_rejects_modified_factor():
+    import json
+    from Python.data import DATA
+
+    entry = json.loads((DATA / "rsa-set6-fixtures.json").read_text(encoding="utf-8"))["keys"]["768"]
+    p, q = int(entry["p_hex"], 16), int(entry["q_hex"], 16)
+    assert rsa.verify_padding48_pratt(p, q)
+    assert rsa.verify_padding48_pratt(p, q, manual=True)
+    assert not rsa.verify_padding48_pratt(p + 2, q)
 
 
 def test_padding_oracle_rejects_invalid_inputs_and_limits_false_oracle():

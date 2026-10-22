@@ -1,4 +1,5 @@
 using System.Collections.Concurrent;
+using System.Globalization;
 using System.Numerics;
 using System.Text.Json;
 using Cryptopals.Set5;
@@ -13,13 +14,16 @@ public sealed class RsaKeyPair
     public RsaPublicKey Public { get; }
     public int Width => checked((int)(Public.Modulus.GetBitLength() + 7) / 8);
 
-    private RsaKeyPair(BigInteger p, BigInteger q, int exponent, bool manual)
+    private RsaKeyPair(BigInteger p, BigInteger q, int exponent, bool manual, bool certifiedPadding48)
     {
         if (p <= 2 || q <= 2 || p == q || p.IsEven || q.IsEven)
             throw new ArgumentException("RSA factors must be distinct odd integers above two.");
-        // Two independent eighty-witness batches have false-acceptance risk
-        // at most 2^-159 for fixed odd composite factors under uniform draws.
-        if (!Arithmetic.IsProbablePrime(p, rounds: FixturePrimalityRounds, manual: manual)
+        if (certifiedPadding48)
+        {
+            if (!PrattPadding48.Verify(p, q, manual))
+                throw new ArgumentException("RSA factor failed Lucas certificate validation.");
+        }
+        else if (!Arithmetic.IsProbablePrime(p, rounds: FixturePrimalityRounds, manual: manual)
             || !Arithmetic.IsProbablePrime(q, rounds: FixturePrimalityRounds, manual: manual))
             throw new ArgumentException("RSA factor failed Miller-Rabin validation.");
         BigInteger d = Arithmetic.InvMod(exponent, (p - 1) * (q - 1));
@@ -28,7 +32,8 @@ public sealed class RsaKeyPair
     }
 
     public static RsaKeyPair FromPrimes(BigInteger p, BigInteger q, int exponent = 3,
-        bool manual = false) => new(p, q, exponent, manual);
+        bool manual = false, bool certifiedPadding48 = false) =>
+        new(p, q, exponent, manual, certifiedPadding48);
 
     public BigInteger PrivateTransform(BigInteger value)
     {
@@ -51,6 +56,50 @@ public sealed class RsaKeyPair
 
 }
 
+internal static class PrattPadding48
+{
+    private static BigInteger Decimal(JsonElement value) =>
+        BigInteger.Parse(value.GetString()!, NumberStyles.None, CultureInfo.InvariantCulture);
+
+    private static bool SmallPrime(BigInteger value)
+    {
+        if (value < 2 || value >= 1_000_000) return false;
+        for (BigInteger divisor = 2; divisor <= value / divisor; divisor++)
+            if (value % divisor == 0) return false;
+        return true;
+    }
+
+    public static bool Verify(BigInteger p, BigInteger q, bool manual)
+    {
+        using var data = JsonDocument.Parse(File.ReadAllText(ChallengeData.PathTo("pratt-padding48.json")));
+        JsonElement roots = data.RootElement.GetProperty("roots");
+        if (Decimal(roots.GetProperty("p")) != p || Decimal(roots.GetProperty("q")) != q)
+            return false;
+        HashSet<BigInteger> certified = [];
+        BigInteger Power(BigInteger value, BigInteger exponent, BigInteger modulus) =>
+            manual ? Arithmetic.ModExp(value, exponent, modulus) : BigInteger.ModPow(value, exponent, modulus);
+        foreach (JsonElement row in data.RootElement.GetProperty("nodes").EnumerateArray())
+        {
+            BigInteger n = Decimal(row.GetProperty("n"));
+            BigInteger basis = row.GetProperty("base").GetInt32();
+            BigInteger[] factors = row.GetProperty("factors").EnumerateArray().Select(Decimal).ToArray();
+            BigInteger product = 1;
+            foreach (BigInteger factor in factors)
+            {
+                if (!certified.Contains(factor) && !SmallPrime(factor)) return false;
+                product *= factor;
+            }
+            if (n <= 2 || certified.Contains(n) || product != n - 1 || Power(basis, n - 1, n) != 1)
+                return false;
+            if (factors.Distinct().Any(factor =>
+                BigInteger.GreatestCommonDivisor(Power(basis, (n - 1) / factor, n) - 1, n) != 1))
+                return false;
+            certified.Add(n);
+        }
+        return certified.Contains(p) && certified.Contains(q);
+    }
+}
+
 public static class RsaEncoding
 {
     private static readonly ConcurrentDictionary<int, RsaKeyPair> Fixtures = new();
@@ -60,7 +109,8 @@ public static class RsaEncoding
         using var data = JsonDocument.Parse(File.ReadAllText(ChallengeData.PathTo("rsa-set6-fixtures.json")));
         if (!data.RootElement.GetProperty("keys").TryGetProperty(size.ToString(), out var entry))
             throw new ArgumentException("Unknown Set 6 RSA fixture size.");
-        var key = RsaKeyPair.FromPrimes(HexInteger(entry.GetProperty("p_hex").GetString()!), HexInteger(entry.GetProperty("q_hex").GetString()!));
+        var key = RsaKeyPair.FromPrimes(HexInteger(entry.GetProperty("p_hex").GetString()!), HexInteger(entry.GetProperty("q_hex").GetString()!),
+            certifiedPadding48: size == 768);
         if (key.Public.Modulus.GetBitLength() != size) throw new ArgumentException("Fixture modulus has the wrong bit length.");
         return key;
     });
@@ -72,7 +122,8 @@ public static class RsaEncoding
             throw new ArgumentException("Unknown Set 6 RSA fixture size.");
         var key = RsaKeyPair.FromPrimes(
             HexIntegerManual(entry.GetProperty("p_hex").GetString()!),
-            HexIntegerManual(entry.GetProperty("q_hex").GetString()!), manual: true);
+            HexIntegerManual(entry.GetProperty("q_hex").GetString()!), manual: true,
+            certifiedPadding48: size == 768);
         if (key.Public.Modulus.GetBitLength() != size)
             throw new ArgumentException("Fixture modulus has the wrong bit length.");
         return key;

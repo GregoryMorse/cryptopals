@@ -38,7 +38,7 @@ bool complete = args.Contains("--challenge48");
 int width = complete ? 768 : 256;
 var key = manual ? RsaEncoding.FixtureKeyManual(width) : RsaEncoding.FixtureKey(width);
 byte[] block = RsaEncoding.Pad(complete ? Solution6_48.Message : Solution6_47.Message,
-    key.Width, new FixtureEntropy(complete ? "Challenge 48/121"u8.ToArray() : "Challenge 47"u8.ToArray()));
+    key.Width, new FixtureEntropy(complete ? "Challenge 48/certified/2"u8.ToArray() : "Challenge 47"u8.ToArray()));
 var conforming = manual ? Arithmetic.DecodeIntegerManual(block) : Arithmetic.DecodeInteger(block);
 var plaintext = complete ? conforming * Arithmetic.InvMod(3, key.Public.Modulus) % key.Public.Modulus : conforming;
 var ciphertext = key.Public.EncryptInt(plaintext);
@@ -66,7 +66,7 @@ def python_transcript(manual: bool = False, challenge: int = 47) -> dict:
     width = 768 if challenge == 48 else 256
     key = (fixture_key_manual if manual else fixture_key)(width)
     block = pkcs1_v1_5_pad(complete_solution.MESSAGE if challenge == 48 else solution.MESSAGE,
-                            key.width, FixtureEntropy(b"Challenge 48/121" if challenge == 48 else b"Challenge 47"))
+                            key.width, FixtureEntropy(b"Challenge 48/certified/2" if challenge == 48 else b"Challenge 47"))
     conforming = decode_integer_manual(block) if manual else int.from_bytes(block, "big")
     plaintext = conforming * invmod(3, key.public.modulus) % key.public.modulus if challenge == 48 else conforming
     ciphertext = key.public.encrypt_int(plaintext)
@@ -140,7 +140,7 @@ def verify_transcript(receipt: dict) -> dict:
         raise AssertionError("Unknown padding-oracle challenge")
     fixture = fixture_key(768 if challenge == 48 else 256)
     expected_block = pkcs1_v1_5_pad(complete_solution.MESSAGE if challenge == 48 else solution.MESSAGE,
-                                     fixture.width, FixtureEntropy(b"Challenge 48/121" if challenge == 48 else b"Challenge 47"))
+                                     fixture.width, FixtureEntropy(b"Challenge 48/certified/2" if challenge == 48 else b"Challenge 47"))
     conforming = int.from_bytes(expected_block, "big")
     expected_message = conforming * invmod(3, n) % n if challenge == 48 else conforming
     factor = 3 if challenge == 48 else 1
@@ -237,6 +237,7 @@ def main():
         data_directory = executable.parent / "data"
         data_directory.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / "data/rsa-set6-fixtures.json", data_directory / "rsa-set6-fixtures.json")
+        shutil.copyfile(ROOT / "data/pratt-padding48.json", data_directory / "pratt-padding48.json")
         for options in ([], ["--manual"]):
             if args.challenge == 48:
                 options = [*options, "--challenge48"]

@@ -1,7 +1,7 @@
 import PaddingOracleTrace48
 import PaddingOracleRsa48
 
-/-! Trust audit of the complete Challenge 48 interval transcript and conditional RSA bridge. -/
+/-! Trust audit of the complete Challenge 48 interval transcript and certified RSA bridge. -/
 
 -- PaddingOracleTrace48
 #print axioms Cryptopals.PaddingOracleTrace48.certificate_valid
@@ -12,6 +12,7 @@ import PaddingOracleRsa48
 #print axioms Cryptopals.PaddingOracleTrace48.fixture_positive_bands
 #print axioms Cryptopals.PaddingOracleTrace48.fixture_final_singleton
 #print axioms Cryptopals.PaddingOracleTrace48.fixture_blinding
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_first_three_ranges
 
 -- PaddingOracleRsa48
 #print axioms Cryptopals.PaddingOracleRsa48.concrete_exponent_relation
@@ -23,3 +24,4 @@ import PaddingOracleRsa48
 #print axioms Cryptopals.PaddingOracleRsa48.fixture_real_oracle_execution
 #print axioms Cryptopals.PaddingOracleRsa48.fixture_unblinds
 #print axioms Cryptopals.PaddingOracleRsa48.fixture_attack_completes
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_attack_completes_certified

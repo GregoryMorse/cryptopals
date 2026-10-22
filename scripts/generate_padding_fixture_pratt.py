@@ -20,7 +20,9 @@ Q_LARGE_FACTORS = (
 )
 Q_FACTORS = {2: 1, 250301: 1, 40460723: 1, 918075907241: 1,
              Q_LARGE_FACTORS[0]: 1, Q_LARGE_FACTORS[1]: 1}
-P = 34560074197842264993722563738711034496395820962512120888793686154464243765386287610495146152610096133528720893571317
+# The optional historical OpenSSL P; the active certified P is proved separately
+# in PrattPadding48P.lean using the already certified Q predecessor factors.
+HISTORICAL_P = 34560074197842264993722563738711034496395820962512120888793686154464243765386287610495146152610096133528720893571317
 
 
 def factors_of_predecessor(value: int) -> dict[int, int]:
@@ -96,11 +98,14 @@ def render(root: int, cutoff: int) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--factor", choices=("p", "q"), default="q")
+    parser.add_argument("--factor", choices=("historical-p", "q"), default="q")
     parser.add_argument("--cutoff", type=int, default=1_000_000)
-    parser.add_argument("--output", type=Path, default=Path("lean/PrattPadding48Q.lean"))
+    parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    args.output.write_text(render(P if args.factor == "p" else Q, args.cutoff), encoding="utf-8")
+    if args.output is None:
+        args.output = Path("lean/PrattPadding48HistoricalP.lean" if args.factor == "historical-p"
+                           else "lean/PrattPadding48Q.lean")
+    args.output.write_text(render(HISTORICAL_P if args.factor == "historical-p" else Q, args.cutoff), encoding="utf-8")
     print(f"Wrote {args.output}")
 
 

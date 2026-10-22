@@ -32,7 +32,7 @@ independently verified; exhausted liveness budgets raise exceptions.
 | [45: DSA parameter tampering](https://cryptopals.com/sets/6/challenges/45) | [Python](../Python/Set6/Solution6_45.py), [C#](../CSharp/Set6/Solution6_45.cs), [Lean algebra](../lean/Solution6_45.lean), [concrete Lean certificate](../lean/DSAConcrete45.lean) | Manual/reference SHA-1 sign/verify for `g=0` and `g=p+1`; both messages and the zero-exponent qualification proved; strict validation controls |
 | [46: RSA parity oracle](https://cryptopals.com/sets/6/challenges/46) | [Python](../Python/Set6/Solution6_46.py), [C#](../CSharp/Set6/Solution6_46.cs), [Lean basics](../lean/Solution6_46.lean), [all-round interval proof](../lean/RSAParityExact.lean), [two-prime RSA link](../lean/RSAParityPrime.lean) | Manual/reference oracle and published plaintext; every parity bit, exact interval recurrence, and sufficient-round uniqueness formally proved |
 | [47: Simple padding oracle](https://cryptopals.com/sets/6/challenges/47) | [Python](../Python/Set6/Solution6_47.py), [C#](../CSharp/Set6/Solution6_47.cs), [Lean intervals](../lean/Solution6_47.lean), [history](../lean/PaddingOracleHistory.lean), [concrete certificate](../lean/PaddingOracleConcrete47.lean) | Manual/reference 256-bit block recovery; generic exact candidate-set narrowing and certified fixed ciphertext, block and message |
-| [48: Complete padding oracle](https://cryptopals.com/sets/6/challenges/48) | [Python](../Python/Set6/Solution6_48.py), [C#](../CSharp/Set6/Solution6_48.cs), [Lean intervals](../lean/Solution6_48.lean), [concrete certificate](../lean/PaddingOracleConcrete48.lean) | Manual/reference 768-bit recovery; factor-3 blinding and a real two-interval split certified |
+| [48: Complete padding oracle](https://cryptopals.com/sets/6/challenges/48) | [Python](../Python/Set6/Solution6_48.py), [C#](../CSharp/Set6/Solution6_48.cs), [Lean intervals](../lean/Solution6_48.lean), [concrete certificate](../lean/PaddingOracleConcrete48.lean) | Manual/reference 768-bit recovery; factor-3 blinding and a real three-interval split certified |
 
 ## RSA representation and server separation
 
@@ -186,13 +186,25 @@ The 256-bit example recovers `kick it, CC` in **81,474 queries**. It also happen
 to reach two intervals, and the shared complete engine handles that case.
 The 768-bit example starts from a conforming block multiplied by `3⁻¹ mod n`,
 ensuring a nonconforming target. It exercises initial blinding and step 2b,
-reaching **two intervals** and recovering in **63,740 queries**, with initial
+reaching **three intervals** and recovering in **124,074 queries**, with initial
 blinding factor **3**. The first candidate multiplier, 2, fails before 3 succeeds.
 After recovery, the example reverses its initial transformation to display the
 block's message. Query counts include all initial
 conformity/blinding queries and agree exactly across languages. Repeated fixture
 results are cached within a process; the generic attack functions remain fresh.
 The final recovered representative must also re-encrypt to the input ciphertext.
+
+For this fixed 768-bit case, Python and C# check the same recursive Lucas/Pratt
+factor certificates that Lean proves. The active P was constructed with a fully
+factored predecessor; the original OpenSSL P is retained in the fixture file as
+a reference. Thus the certified run has no random primality-test failure or
+sampler exhaustion. Other RSA factors retain the manual and native 80-round
+Miller–Rabin route. Run `python scripts/generate_padding48_pratt_data.py --check`
+to verify the host certificate table matches the Lean witnesses.
+[PARI/GP's `isprime` documentation](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html)
+describes its BPSW screen, Selfridge P−1 option, APRCL for medium inputs, and
+ECPP for larger ones; its default `primecert` emits an ECPP certificate. This
+project needs neither PARI nor AKS for the checked fixture.
 
 ## Lean guarantees and limits
 
@@ -205,7 +217,7 @@ The final recovered representative must also re-encrypt to the input ciphertext.
 | 6.45 | Degenerate generator powers, hash independence, magic-signature inverse relations and generator-range rejection |
 | 6.46 | Odd-modulus parity equivalence; both rational-half update invariants; preserved numerator width and uniqueness once the interval is narrow enough |
 | 6.47 | Prefix quotient/interval equivalence, exact floor/ceiling refinement and bounded search; arbitrary-round candidate-set invariant and singleton recovery; concrete 256-bit encryption, decryption, padding and message certificate |
-| 6.48 | Union refinement retains every admissible candidate; safe adjacency/overlap merging; empty-range rejection, singleton recovery and undoing blinding; concrete 768-bit blinding and real two-interval split |
+| 6.48 | Union refinement retains every admissible candidate; safe adjacency/overlap merging; empty-range rejection, singleton recovery and undoing blinding; concrete 768-bit blinding and real three-interval split. Both RSA factors have checked recursive Lucas certificates. |
 
 [DSAAlgebra.lean](../lean/DSAAlgebra.lean) works with integer residue congruence
 and supplied inverse certificates; it does not postulate a cryptographic field.

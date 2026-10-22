@@ -19,7 +19,7 @@
     <Compile Include="Set8/**/*.cs" />
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <Compile Include="Shared/**/*.cs" />
-    <None Include="../data/4.txt;../data/6.txt;../data/7.txt;../data/8.txt;../data/10.txt;../data/19.txt;../data/20.txt;../data/mt19937-reference.json;../data/25.txt;../data/hash-reference.json;../data/rsa-set5-fixtures.json;../data/44.txt;../data/dsa-set6-vectors.json;../data/rsa-set6-fixtures.json;../data/paris256-go-regression.json"
+    <None Include="../data/4.txt;../data/6.txt;../data/7.txt;../data/8.txt;../data/10.txt;../data/19.txt;../data/20.txt;../data/mt19937-reference.json;../data/25.txt;../data/hash-reference.json;../data/rsa-set5-fixtures.json;../data/44.txt;../data/dsa-set6-vectors.json;../data/rsa-set6-fixtures.json;../data/pratt-padding48.json;../data/paris256-go-regression.json"
           Link="data/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../data/rc4_reference_z16_z32.tsv"
           Link="data/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
