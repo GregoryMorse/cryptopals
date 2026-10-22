@@ -265,8 +265,19 @@ table probability at most `2^-256`, transfers that bound under an explicit
 uniform-table law, and proves every generated 1024-bit candidate's
 Miller–Rabin witness bound `candidate - 3` falls in one of the two applicable
 upper-half ranges. Thus the fixed-bound witness law no longer relies on the
-power-of-two special case. Conditioning that table law on the source's
+power-of-two special case. Applying that table law to the source's concrete
 adaptive history and variable OS offset is still open.
+[`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves the
+probabilistic stopping-offset bridge from an IID uniform OS-byte family:
+any event determined by bytes before a fixed offset is independent of the
+next block, that next block has the uniform finite-table law, and finite
+mixing over prefix-determined choices of offset, width and bound preserves
+the fixed-block error bound. The call schedule also proves fewer than
+`2^48` bytes can be consumed even if every potential call uses 256
+maximum-width draws. To instantiate the bridge, the concrete Python/C#
+execution still needs a proof that each call's chosen offset and bound depend
+only on the consumed prefix and that its byte fold/rejection event agrees
+with the fixed-table event.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

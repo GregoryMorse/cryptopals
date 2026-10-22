@@ -193,7 +193,7 @@ theorem witness_bound_upper_half (core : Fin (2^1022)) :
     ∃ M : Nat,
       (M = 2^1022 ∨ M = 2^1023) ∧
       M ≤ candidate core - 3 ∧
-      candidate core - 3 ≤ 2 * M := by
+      candidate core - 3 < 2 * M := by
   have hCandidate := candidate_in_range core
   have hLower : 2^1022 ≤ candidate core - 3 := by
     have hGap : 2^1022 + 3 ≤ 2^1023 := by decide

@@ -20,6 +20,13 @@ def recheckCallCount : Nat := 256 * 2 * 80
 theorem all_calls_fit : candidateCallCount + recheckCallCount < 2^34 := by
   norm_num [candidateCallCount, recheckCallCount]
 
+/-- Even if every potential call uses all 256 attempts at the maximum
+129-byte width, the default key generator consumes fewer than 2^48 OS
+bytes. This finite bound supports indexing adaptive stopping offsets. -/
+theorem all_call_bytes_fit :
+    (candidateCallCount + recheckCallCount) * 256 * 129 < 2^48 := by
+  norm_num [candidateCallCount, recheckCallCount]
+
 abbrev CandidateCall := Fin 81
 abbrev RecheckCall := Fin 80
 

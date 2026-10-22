@@ -1,5 +1,7 @@
 import Rsa39SamplerCallSchedule
 
+#print axioms Cryptopals.Rsa39SamplerCallSchedule.all_call_bytes_fit
+
 #print axioms Cryptopals.Rsa39SamplerCallSchedule.all_calls_fit
 #print axioms Cryptopals.Rsa39SamplerCallSchedule.candidate_index_before_rechecks
 #print axioms Cryptopals.Rsa39SamplerCallSchedule.recheck_index_after_candidates
