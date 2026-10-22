@@ -2,7 +2,10 @@ import Rsa39PairPopulation
 
 #print axioms Cryptopals.Rsa39PairPopulation.acceptedRectangle_card
 #print axioms Cryptopals.Rsa39PairPopulation.acceptedRectangle_members
+#print axioms Cryptopals.Rsa39PairPopulation.acceptedRectangle_sound
 #print axioms Cryptopals.Rsa39PairPopulation.quarter_subset_third
 #print axioms Cryptopals.Rsa39PairPopulation.band_pair_properties
 #print axioms Cryptopals.Rsa39PairPopulation.rectangle_fraction_of_card
+#print axioms Cryptopals.Rsa39PairPopulation.rectangle_count_identity
 #print axioms Cryptopals.Rsa39PairPopulation.sourceRectangle_card
+#print axioms Cryptopals.Rsa39PairPopulation.source_rectangle_fraction

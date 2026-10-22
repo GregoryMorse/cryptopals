@@ -17,7 +17,8 @@ bounds, finite prime count, and `49/100` and `65/100` upper-band fractions.
 [`Rsa39PrimeBudget.lean`](../lean/Rsa39PrimeBudget.lean) proves the finite
 retry arithmetic. [`Rsa39PairPopulation.lean`](../lean/Rsa39PairPopulation.lean)
 counts a disjoint union of full-width, distinct-prime pair rectangles and
-proves its generic `3/8` arithmetic. The source-level accepted-pair
+proves the source-specific `3/8` population fraction using abstract cardinal
+variables to stay under the 2 GB Lean limit. The first-accepted-prime
 distribution and total host failure-event composition are still open, so this
 does not yet certify the complete fresh-key API. Arbitrary caller-selected
 bit sizes and exponents require separate density bounds; the deterministic

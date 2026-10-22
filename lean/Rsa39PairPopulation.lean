@@ -58,6 +58,24 @@ theorem acceptedRectangle_members (A B : Finset α) (pair : α × α)
     exact ⟨(Finset.mem_sdiff.mp hProd.1).1,
       (Finset.mem_sdiff.mp hProd.1).2, hProd.2⟩
 
+theorem acceptedRectangle_sound (A B : Finset α) (value : α → Nat)
+    (U : Nat)
+    (hA : ∀ x ∈ A, 3 * U ≤ 4 * value x)
+    (hB : ∀ x ∈ B, 2 * U ≤ 3 * value x)
+    (pair : α × α) (h : pair ∈ acceptedRectangle A B) :
+    pair.1 ≠ pair.2 ∧ U * U ≤ 2 * (value pair.1 * value pair.2) := by
+  rcases acceptedRectangle_members A B pair h with
+    ⟨hFirst, hSecond, hNe⟩ | ⟨hSecond, hNotFirst, hFirst⟩
+  · exact ⟨hNe, full_width_of_upper_bands _ _ _
+      (hA _ hFirst) (hB _ hSecond)⟩
+  · have hNe : pair.1 ≠ pair.2 := by
+      intro equality
+      exact hNotFirst (by simpa [← equality] using hFirst)
+    have hWidth := full_width_of_upper_bands
+      (value pair.2) (value pair.1) U
+      (hA _ hFirst) (hB _ hSecond)
+    exact ⟨hNe, by simpa only [Nat.mul_comm] using hWidth⟩
+
 theorem quarter_subset_third : upperQuarter ⊆ upperThird := by
   have hCut : thirdCut ≤ quarterCut := by unfold thirdCut quarterCut; decide
   intro core hCore
@@ -99,6 +117,23 @@ theorem rectangle_fraction_of_card (n a b c : Nat)
     nlinarith only [hFrac, hCardInt]
   exact_mod_cast hResult
 
+theorem rectangle_count_identity (a b c : Nat)
+    (hab : a ≤ b)
+    (hCard : c = a * b - a + (b - a) * a) :
+    c + a * a + a = a * b + a * b := by
+  have hMul : a ≤ a * b := by
+    by_cases hZero : a = 0
+    · simp [hZero]
+    · have hPositive : 1 ≤ b := by omega
+      simpa only [mul_one] using Nat.mul_le_mul_left a hPositive
+  have hDiff : (b - a) * a + a * a = b * a := by
+    calc
+      _ = ((b - a) + a) * a := by rw [add_mul]
+      _ = b * a := by rw [Nat.sub_add_cancel hab]
+  have hSub : a * b - a + a = a * b := Nat.sub_add_cancel hMul
+  have hComm : b * a = a * b := Nat.mul_comm _ _
+  omega
+
 def sourceRectangle : Finset (Core × Core) :=
   acceptedRectangle upperQuarter upperThird
 
@@ -106,5 +141,34 @@ theorem sourceRectangle_card : sourceRectangle.card =
     upperQuarter.card * upperThird.card - upperQuarter.card +
       (upperThird.card - upperQuarter.card) * upperQuarter.card := by
   exact acceptedRectangle_card upperQuarter upperThird quarter_subset_third
+
+/-- Abstract cardinal variables keep the kernel from unfolding a 2^1022-
+element interval while composing the source counts. The equalities identify
+those variables with the actual source filters and pair rectangle. -/
+theorem source_rectangle_fraction
+    (h : PublishedThetaBound)
+    (n a b c : Nat)
+    (hn : n = primeCores.card)
+    (ha : a = upperQuarter.card)
+    (hb : b = upperThird.card)
+    (hc : c = sourceRectangle.card) :
+    3 * n^2 ≤ 8 * c := by
+  obtain ⟨_, hN, hA, hB⟩ := source_band_counts_from_published h
+  have hAB : a ≤ b := by
+    rw [ha, hb]
+    exact Finset.card_le_card quarter_subset_third
+  have hBN : b ≤ n := by
+    rw [hb, hn]
+    exact Finset.card_le_card (Finset.filter_subset _ _)
+  have hSourceCard := sourceRectangle_card
+  rw [← ha, ← hb, ← hc] at hSourceCard
+  have hMain := rectangle_count_identity a b c hAB hSourceCard
+  apply rectangle_fraction_of_card n a b c
+  · simpa only [hn] using hN
+  · simpa only [hn, ha] using hA
+  · simpa only [hn, hb] using hB
+  · exact hAB
+  · exact hBN
+  · exact hMain
 
 end Cryptopals.Rsa39PairPopulation
