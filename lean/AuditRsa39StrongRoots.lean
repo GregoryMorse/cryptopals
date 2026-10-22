@@ -1,0 +1,13 @@
+import Rsa39StrongRoots
+
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_mem
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_one_card
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_card_of_root
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_card_le
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_equiv_card
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_prod_card
+#print axioms Cryptopals.Rsa39StrongRoots.powerRoots_pi_card
+#print axioms Cryptopals.Rsa39StrongRoots.initial_stage_disjoint
+#print axioms Cryptopals.Rsa39StrongRoots.distinct_stages_disjoint
+#print axioms Cryptopals.Rsa39StrongRoots.strongRoots_mem
+#print axioms Cryptopals.Rsa39StrongRoots.strongRoots_card

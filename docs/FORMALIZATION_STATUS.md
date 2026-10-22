@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,210 public theorem declarations in root Lean
+listings, inventories all 31,236 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -143,6 +143,22 @@ cap-inclusion or calibration-success premise remains. All seven new public
 endpoints pass focused `-M 2048` builds and standard-only axiom audits.
 This closes 04f.1–04f.3. Row 04 remains open for a Lean proof of the
 strong-liar count and final instantiation without `hQuarter` (04f.4).
+
+**Challenge 39 algebraic strong-liar bridge (2026-10-22).**
+`Rsa39StrongUnitBridge` proves nonunit exclusion and an exact finite
+bijection between the full source passing-base interval and passing units.
+`Rsa39StrongRoots` proves cyclic power-fiber gcd counts, their product/Pi
+transport, and the disjoint initial/negative-one square-level sum.
+`Rsa39StrongGroupSource` identifies that sum with the actual source count.
+`Rsa39StrongCrt` transports the root fibers through actual binary CRT,
+retaining a shared square level, and proves the exact prime-power fiber
+size when a root exists (zero otherwise). A kernel-checked modulus-nine
+certificate distinguishes the valid full-base denominator from the
+exceptional totient denominator. All 26 endpoints pass focused `-M 2048`
+builds and standard-only axiom audits; Python RSA and C# Set 5 checks pass.
+These close 04f.4a.1 without assuming a strong-liar count. Local root
+existence, all-factor CRT assembly and the quarter inequality remain in
+04f.4a.2–04f.4b; the total source theorem still exposes `hQuarter`.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

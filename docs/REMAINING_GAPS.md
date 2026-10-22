@@ -36,7 +36,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,210 public theorems, 16,129 statically listed and 15,081
+inventory is 31,236 public theorems, 16,155 statically listed and 15,081
 requiring 115 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -135,9 +135,15 @@ The source-side 04f gates are now separate from the remaining number theory:
 | 04f.1 | **Closed 2026-10-22.** `Rsa39PhaseShape` proves live witness/recheck counters stay below eighty and the controller never retains a nested prime terminal. `Rsa39StoppedPhase` proves that after the finite source-call budget, the actual state is found, aborted, prime-capped or pair-capped. This rules out an uncharged stopped state without replaying a concrete entropy transcript. |
 | 04f.2 | **Closed 2026-10-22.** `Rsa39AllAbortCoverage` attributes every actual outer abort to a visited sampler fault or an earlier composite passing run, including both prime searches and both recheck phases. |
 | 04f.3 | **Closed 2026-10-22 under explicit premises.** `Rsa39SourceTotalFailure` covers a wrong key OR no key at every step after the finite call budget by the shared composite event, sampler fault, prime cap or full rejected-pair history. Under IID uniform OS bytes, the named theta estimate and `hQuarter`, the sum is `2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`. All seven new public endpoints pass focused `-M 2048` builds and standard-only axiom audits. This is the complete source probability composition, but does not discharge the mathematical quarter premise. |
-| 04f.4a | **Next: algebraic strong-liar count.** Express the canonical strong-test pass set through unit-group roots and CRT over odd prime powers. Prove nonunit exclusion and count the synchronized first `-1` level; do not assume the quarter inequality being proved. Reuse `Rsa39MillerRabinSource` for the source-to-canonical predicate. |
+| 04f.4a | **In progress: exact source/unit/root bridge and binary CRT closed; local root-existence and complete factorization assembly remain.** `Rsa39StrongUnitBridge` puts the actual full source base set in bijection with passing units and excludes nonunits. `Rsa39StrongRoots` proves exact cyclic fiber sizes, disjoint square levels and product counts. `Rsa39StrongGroupSource` identifies the actual source count with that disjoint root sum. `Rsa39StrongCrt` proves binary CRT transport with a shared square level and exact prime-power fiber size when a root exists. These do not assume `hQuarter`. The remaining local existence test and all-factor formula are separate gates below. |
 | 04f.4b | Derive `4 * fullPassingSamples(n).card ≤ n - 1` for every relevant odd composite, including single-prime-power and multiple-prime-factor cases. Audit every auxiliary counting theorem; use `source_quarter_of_full_quarter` to obtain the exact sampled-interval bound. |
 | 04f.4c | Instantiate `Rsa39SourceTotalFailure.wrong_or_no_key_probability` without `hQuarter`, retain only IID uniform OS entropy and the named published theta estimate, and rerun focused host/manual/reference parity plus all affected axiom audits. Close row 04 and advance to row 05 (Challenge 47). |
+
+| Subround of 04f.4a | Focused gate |
+|---|---|
+| 04f.4a.1 | **Closed 2026-10-22.** Exact source-to-unit bijection, unit-group strong-root sum, disjoint synchronized square levels, cyclic power-fiber count, product/Pi transport and binary CRT. The exact prime-power fiber size is the gcd with `p^(e-1)*(p-1)` when a root exists, otherwise zero. All 26 public endpoints pass focused `-M 2048` builds and standard-only axiom audits; 21 Python RSA tests and C# Set 5 checks pass. A concrete modulus-nine certificate proves the full-base quarter bound holds there while the stronger totient-denominator version fails. |
+| 04f.4a.2 | **Next: local root existence.** Prove when `-1` is in the image of each cyclic prime-power power map. Derive the explicit square-level cutoff and local gcd factor, with the prime-power repetition factor removed using coprimality with `n-1`. No root-existence or quarter-count premise may remain. |
+| 04f.4a.3 | Assemble the source count across the complete prime-power factorization by CRT. Prove Monier's synchronized-level formula, including the initial root-of-one fiber. Then proceed to the universal inequality in 04f.4b; do not replace the common square level by independently passing local strong tests. |
 
 Round 04b now also has an exact byte-to-word bridge:
 [`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) proves the manual

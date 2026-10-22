@@ -115,6 +115,30 @@ fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.
 
+**Strong-liar algebra and denominators (Challenge 39, 2026-10-22).**
+`Rsa39StrongUnitBridge` now proves an exact source-base/passing-unit
+bijection and nonunit exclusion. `Rsa39StrongRoots` counts cyclic power
+fibers by a gcd, proves the square levels disjoint, and transports their
+counts through products. `Rsa39StrongGroupSource` identifies the actual
+source passing count with that root sum. `Rsa39StrongCrt` proves binary CRT
+transport and the exact prime-power fiber size, conditional only on local
+root existence. All 26 endpoints pass focused axiom audits at `-M 2048`.
+The next obligations are to discharge local negative-one root existence,
+assemble the complete prime-power factorization and prove the quarter
+inequality. No quarter-count premise is used in these new bridge modules.
+
+For the counting route, Damgård, Landrock and Pomerance,
+[*Average case error estimates for the strong probable prime test* (1993),
+§2, Lemma 1, equations (2.1)–(2.3), pp. 179–180](https://math.dartmouth.edu/~carlp/PDF/paper88.pdf),
+records Monier's synchronized-level formula and a useful upper bound.
+Only this worst-case counting argument is needed here; its average-case
+tables are not substitutes for the source's total failure theorem.
+The paper explicitly excludes `n=9` from `S(n) ≤ φ(n)/4`. This exception
+must not be lost when importing the stronger denominator: Lean checks
+`S(9)=2`, `φ(9)=6`, and zero passing source samples in `2..7`.
+Thus `4*S(9)=9-1` holds, whereas `4*S(9) ≤ φ(9)` fails. This is a scope
+boundary, not an erratum in that paper.
+
 **SEA route boundary (2026-10-20).** The default Python/C# counter checks
 every Elkies/Atkin observation with an independent manual Schoof residue and
 finishes through exact CRT. A separate verifier recomputes the whole returned
