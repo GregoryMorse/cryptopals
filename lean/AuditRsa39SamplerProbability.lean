@@ -1,0 +1,4 @@
+import Rsa39SamplerProbability
+
+#print axioms Cryptopals.Rsa39SamplerProbability.uniform_exhausted
+#print axioms Cryptopals.Rsa39SamplerProbability.source_exhausted_probability

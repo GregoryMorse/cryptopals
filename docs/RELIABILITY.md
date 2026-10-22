@@ -220,9 +220,13 @@ proves that all `5,435,858,944` potential candidate and `FromPrimes` recheck
 calls fit within it, with disjoint injective indices. It derives the indexed
 bound from a per-call law, and counts recheck aborts as host failures under
 explicit fault-attribution premises.
-Coupling the latent table to variable-length OS byte consumption and proving
-those per-slot laws, the fault-attribution premises, and the conditional pair
-tail remain.
+[`Rsa39SamplerProbability.lean`](../lean/Rsa39SamplerProbability.lean)
+transfers the exact finite raw-table count into a real-valued
+`2^-256` exhaustion probability for each **fixed** positive sampler bound
+under an explicit uniform-table `HasLaw` premise. Witness bounds depend on
+earlier candidate values, so their conditional law and the OS-stream
+coupling are still required. The prime-tail and strong-liar per-slot laws,
+fault attribution, and conditional pair tail also remain open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
