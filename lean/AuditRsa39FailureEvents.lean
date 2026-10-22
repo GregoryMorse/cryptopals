@@ -1,0 +1,5 @@
+import Rsa39FailureEvents
+
+#print axioms Cryptopals.Rsa39FailureEvents.noMisclassified_iff
+#print axioms Cryptopals.Rsa39FailureEvents.found_key_sound
+#print axioms Cryptopals.Rsa39FailureEvents.total_failure_included

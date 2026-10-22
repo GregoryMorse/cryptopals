@@ -1,0 +1,3 @@
+import Rsa39TotalProbability
+
+#print axioms Cryptopals.Rsa39TotalProbability.total_failure_below_two_pow_128

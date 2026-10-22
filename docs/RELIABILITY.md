@@ -194,7 +194,12 @@ separates Miller–Rabin misclassification from prime/pair exhaustion, and
 proves that a returned pair gives a valid 2048-bit RSA key and decrypts every
 in-range integer message. Variable-length OS stream consumption, the
 quantitative source witness/recheck law and the final host failure-event union
-still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
+still need proofs. [`Rsa39FailureEvents.lean`](../lean/Rsa39FailureEvents.lean)
+proves the exact wrong-or-no-key event inclusion, and
+[`Rsa39TotalProbability.lean`](../lean/Rsa39TotalProbability.lean) proves
+the `<2^-128` union inequality once the three source-event bounds are supplied.
+Those bounds are explicit theorem premises, so the fresh-key guarantee is
+still conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.
