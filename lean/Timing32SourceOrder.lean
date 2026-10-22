@@ -36,10 +36,10 @@ def sourcePositionOrders (table : SourceResidueTable)
     (position : Fin 20) : Fin 1025 → (Fin 256 ≃ Byte) :=
   fun round => sourceRoundOrder table position round
 
+set_option linter.style.haveILetI false in
 /-- Conditional on any realized source shuffle table, every candidate event
 has exactly its ideal uniform-table probability. This does not assume the
 shuffle itself is uniformly distributed over permutations. -/
-set_option linter.style.haveILetI false in
 theorem source_order_uniform_event
     {Sample : Type*} [Fintype Sample] [MeasurableSpace Sample]
     [MeasurableSingletonClass Sample]
