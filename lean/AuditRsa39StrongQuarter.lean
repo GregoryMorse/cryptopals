@@ -1,0 +1,6 @@
+import Rsa39StrongQuarter
+
+#print axioms Cryptopals.Rsa39StrongQuarter.fermatProduct_le_radicalTotient
+#print axioms Cryptopals.Rsa39StrongQuarter.radicalTotient_lt_modulus
+#print axioms Cryptopals.Rsa39StrongQuarter.two_gcd_square_le_product
+#print axioms Cryptopals.Rsa39StrongQuarter.full_source_quarter

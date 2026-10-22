@@ -442,11 +442,15 @@ covered by one composite event, sampler fault, prime cap or full
 rejected-pair history. Under IID uniform OS bytes, the named published theta
 estimate and the explicit strong-liar quarter count, their total bound is
 `2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`. This is a source probability
-theorem, not an exhaustive entropy-fixture replay. The formal proof of the
-quarter count remains open in Round 04f.4; the theorem does not hide it as
-an axiom or claim that its signature is premise-free.
-The fresh-key guarantee remains conditional. Failure to find a prime raises
-an exception. The repository's challenge runners use fixed,
+theorem, not an exhaustive entropy-fixture replay. The quarter count is now
+proved in `Rsa39StrongMonier` and `Rsa39StrongQuarter` from exact unit-group
+roots and complete prime-power CRT. `Rsa39SourceGuarantee` instantiates this
+source theorem without the strong-liar premise. Its remaining assumptions
+are IID uniform OS bytes and the named published theta estimate, for the
+default fresh 2048-bit e=3 generator. The full wrong-key OR no-key bound
+includes prime/pair exhaustion and all sampler/recheck aborts. A failed
+search raises an exception and is included in that bound.
+The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.
 

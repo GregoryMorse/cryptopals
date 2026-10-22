@@ -1,0 +1,6 @@
+import Rsa39StrongCountBound
+
+#print axioms Cryptopals.Rsa39StrongCountBound.coefficient_bound
+#print axioms Cryptopals.Rsa39StrongCountBound.minimumCutoff_positive
+#print axioms Cryptopals.Rsa39StrongCountBound.scaledOddProduct_le_fermatProduct
+#print axioms Cryptopals.Rsa39StrongCountBound.strong_count_bound

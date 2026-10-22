@@ -2,12 +2,20 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,261 public theorem declarations in root Lean
+listings, inventories all 31,271 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
-generated audit is still running; neither its full pass nor the complete
+generated audit remains incomplete; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Current ordered gate (2026-10-22).** Challenge 39's default fresh-key
+gate is closed in `Rsa39SourceGuarantee`: total wrong-key OR no-key failure
+is below `2^-128` under IID uniform OS bytes and the named published theta
+estimate. The strong-liar count is proved. The dated intermediate lemmas
+below retain their reusable parameters; the final corollary discharges
+`hQuarter`. The next open gate is Challenge 47's complete padding-oracle
+transcript refinement.
 
 **Challenge 39 report/recheck/sampler budget (2026-10-22).**
 `Rsa39ReportedKeySound` proves that a reported prime pair has distinct
@@ -185,7 +193,27 @@ odd modulus `n ≥ 3`; no factorization, root-existence or quarter-count
 premise remains. All 15 new endpoints pass focused `-M 2048` builds and
 standard-only axiom audits; Python RSA and C# Set 5 checks pass. This closes
 04f.4a.3 and parent 04f.4a. The universal quarter inequality and final
-probability instantiation remain in 04f.4b–04f.4c.
+probability instantiation are closed in the following checkpoint.
+
+**Challenge 39 fresh-key gate closed (2026-10-22).**
+`Rsa39StrongCountBound` derives the geometric count bound from the exact
+Monier formula. `Rsa39StrongQuarter.full_source_quarter` proves the
+full-base quarter inequality for every odd composite, including repeated
+prime powers and the modulus-nine boundary. Its two-squarefree-factor case
+uses the common Fermat gcd, avoiding a separate equal-cutoff assumption.
+`Rsa39SourceGuarantee.candidate_source_quarter` proves the exact source
+interval bound, and `wrong_or_no_key_probability` instantiates the actual
+stopped-source guarantee without `hQuarter`:
+`2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`.
+This includes wrong keys, sampler/recheck aborts, and both exhaustion caps,
+with composites charged once. The only external model/mathematical
+premises are IID uniform OS bytes and the named published theta estimate.
+All ten new endpoints pass focused `-M 2048` builds and standard-only
+axiom audits; Python RSA manual/reference tests and C# Set 5 checks pass.
+This closes 04f.4b, 04f.4c and parent row 04 for the default 2048-bit e=3
+generator. The older conditional lemmas remain reusable; their quarter
+premise is now discharged by this final corollary. The next open row is
+Challenge 47's full padding-oracle transcript refinement.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

@@ -1,5 +1,17 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current Challenge 39 closure (2026-10-22).** The default fresh 2048-bit
+e=3 source now has a proved total wrong-key OR no-key bound below `2^-128`
+under IID uniform OS bytes and the named published theta estimate.
+`Rsa39StrongMonier` proves the exact strong-liar count, including every
+prime-power factor and synchronized square level. `Rsa39StrongCountBound`
+and `Rsa39StrongQuarter` prove the universal full-base quarter inequality.
+`Rsa39SourceGuarantee` instantiates the entire actual-source failure budget
+without `hQuarter`, including sampler/recheck aborts and both exhaustion
+caps. All 25 new endpoints pass focused `-M 2048` axiom audits and the
+focused Python/C# checks pass. This closes row 04; older conditional
+intermediate statements below retain their reusable parameters.
+
 **RSA prime-search density (Challenge 39, 2026-10-22).** The fresh 2048-bit,
 `e=3` key generator needs a quantitative count of primes congruent to 2 modulo
 3 in its 1024-bit candidate interval. Bennett, Martin, O'Bryant and
@@ -110,8 +122,8 @@ the named theta estimate and the explicit strong-liar quarter premise.
 All adaptive source laws and event inclusions are discharged. A Lean
 group-theoretic proof of the quarter count and instantiation without that
 premise remain in 04f.4; 04f.1–04f.3 are closed.
-Thus this does not yet certify the complete
-fresh-key API. Arbitrary caller-selected bit
+The final `Rsa39SourceGuarantee` corollary now certifies the default
+fresh-key API under the stated entropy and theta premises. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.
 
@@ -128,13 +140,13 @@ an explicit power-map-image divisibility test. `Rsa39StrongLocalCutoff`
 proves the exact square-level cutoff and removes prime-power repetitions
 from the passing gcd factor. It also proves a prime divisor of `n` cannot
 divide the odd part of `n-1`, so this source condition is not assumed.
-These ten further endpoints pass focused `-M 2048` axiom audits. The next
-factorization assembly is now complete in `Rsa39StrongFactorCrt` and
+These ten further endpoints pass focused `-M 2048` axiom audits. Complete
+factorization assembly is now proved in `Rsa39StrongFactorCrt` and
 `Rsa39StrongFactorSum`. `Rsa39StrongMonier` proves Monier's exact formula
 for the actual full source passing set and proves the minimum local cutoff
 fits the source square-loop bound. All 15 new endpoints pass focused
-`-M 2048` axiom audits. The universal quarter inequality remains in 04f.4b,
-followed by final source-probability instantiation. No quarter-count premise
+`-M 2048` axiom audits. The universal quarter inequality is now proved in `Rsa39StrongQuarter`,
+and the source-probability instantiation is in `Rsa39SourceGuarantee`. No quarter-count premise
 is used in these bridge or exact-formula modules.
 
 For the counting route, Damgård, Landrock and Pomerance,
@@ -2889,7 +2901,7 @@ even though they are not separate Cryptopals exercises.
 | Source | Exact required subset | Reliability / proof boundary |
 |---|---|---|
 | Shay Gueron and Vlad Krasnov, *Fast Prime Field Elliptic Curve Cryptography with 256-Bit Primes* (2013), [ePrint 2013/816](https://eprint.iacr.org/2013/816.pdf) | The P-256 Montgomery-friendly field representation, word-by-word multiplication/reduction, canonical-input invariant, and point-arithmetic assumptions underlying the historical Go amd64 implementation cited by that source. We do not need the paper's TLS benchmark or unrelated curves. | Its multiplication algorithms explicitly require `0 <= a,b < p`; Go 1.8.1's subtraction can violate that precondition. The local inline-doubling propagation theorem is proved, but complete multiplication/point-formula refinement and five-bit attack reliability remain open. The paper's performance data do not supply a fault-success probability. |
-| Gary L. Miller, *Riemann's Hypothesis and Tests for Primality* (1976), [author's paper](https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf); Michael O. Rabin, *Probabilistic Algorithm for Testing Primality* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0022314X80900840); Louis Monier, *Evaluation and Comparison of Two Efficient Probabilistic Primality Testing Algorithms* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0304397580900079) | The actual strong probable-prime test, full-range strong-liar quarter count, witness sampling and composite false-acceptance bound | `Rsa39MillerRabinSource` proves the manual source test equivalent to the canonical predicate. `Rsa39WitnessTable` takes the published `1..n-1` quarter count as an explicit premise, proves its transfer to source bases `2..n-2`, and derives `4^-80` for an independent uniform witness table. `Rsa39PrimeWitnessCompleteness` and `Rsa39MillerRabinHost` prove by Fermat and the square-chain argument that an eligible genuine prime cannot be rejected by a successfully sampled witness and completes the 80-witness candidate path. The adaptive OS-byte coupling and total wrong-key OR no-key composition are now proved through `Rsa39SourceTotalFailure`; a Lean group-theoretic proof of the quarter count remains open in 04f.4. This bound says nothing by itself about finding a prime before the outer cap. Do not inherit Miller's conditional deterministic complexity without its hypothesis. |
+| Gary L. Miller, *Riemann's Hypothesis and Tests for Primality* (1976), [author's paper](https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf); Michael O. Rabin, *Probabilistic Algorithm for Testing Primality* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0022314X80900840); Louis Monier, *Evaluation and Comparison of Two Efficient Probabilistic Primality Testing Algorithms* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0304397580900079) | The actual strong probable-prime test, full-range strong-liar quarter count, witness sampling and composite false-acceptance bound | `Rsa39MillerRabinSource` proves the manual source test equivalent to the canonical strong predicate. `Rsa39StrongMonier` derives the exact full source-base count from unit-group roots and complete prime-power CRT; `Rsa39StrongCountBound` and `Rsa39StrongQuarter` prove the worst-case quarter inequality, including the modulus-nine full-base boundary. `Rsa39WitnessTable` transfers it to sampled bases 2 through n-2. The 80-witness adaptive OS-byte coupling and total wrong-key OR no-key composition are proved, and `Rsa39SourceGuarantee` instantiates the result without a strong-liar premise. Genuine primes always pass successful in-range witnesses. Prime-search exhaustion is covered using the named theta estimate, which remains explicit alongside IID entropy. Miller’s ERH-conditional deterministic complexity is outside this probabilistic route. |
 | Vaughan Pratt, *Every Prime Has a Succinct Certificate* (1975), [publisher DOI](https://doi.org/10.1137/0204018) | Recursive factor/order primality certificates wherever used | A checked certificate can remove probable-prime uncertainty for that integer. It does not certify unrelated generated primes or their search budget. Existing `PrattOrder.lean` and concrete certificates are instance evidence. |
 | Daniel Shanks, *Five Number-Theoretic Algorithms*, Proc. Second Manitoba Conference on Numerical Mathematics, Congressus Numerantium 7 (1973), 51–70; [bibliographic citation in an AMS paper](https://www.ams.org/mcom/1974-28-125/S0025-5718-1974-0352042-5/) | Tonelli–Shanks modular square roots: valuation, invariant, nonresidue selection and verification | Given a valid nonresidue, the main loop is deterministic. Finding one needs a complete scan or a separately bounded random search. Schoof's square-root application is an alternative, not this algorithm's proof. The original proceedings still need a pinned full-text copy. |
 | Wassily Hoeffding, *Probability Inequalities for Sums of Bounded Random Variables* (1963), [publisher DOI](https://doi.org/10.1080/01621459.1963.10500830) | The concentration inequality actually instantiated for independent bounded observations | State range, gap, sample count and all comparison/calibration union bounds. Cannot infer population separation from concentration. The RC4 likelihood/Hellinger route has additional direct Lean proofs and must retain its exact-law premise. |
