@@ -185,7 +185,11 @@ big-endian fold, bounds its 129-byte result, proves each masked residue has
 128 raw-word preimages, and counts exactly 512 raw preimages per prime core.
 Under independent uniform raw blocks this gives a `1/1600` prime hit per
 raw draw, with rejected mask values included. The finite first-accepted
-retry law, Miller–Rabin control flow and the host failure-event union
+retry law is now proved in [`Rsa39BoundedSampler.lean`](../lean/Rsa39BoundedSampler.lean):
+all 256 raw draws reject with exact probability `2^-256`, and every
+accepted candidate core has the same finite first-hit count. The raw-to-mask
+table pushforward count is also exact. Variable-length source stream
+consumption, Miller–Rabin control flow and the host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

@@ -1,6 +1,7 @@
 import Rsa39SamplerMap
 import Timing32WideBytes
 import Mathlib.Logic.Equiv.Fin.Basic
+import Mathlib.Data.Fintype.BigOperators
 
 /-!
 Challenge 39's manual integer sampler. The host folds big-endian bytes by
@@ -117,6 +118,54 @@ theorem raw_event_card (H M : Nat) (hM : 0 < M)
       simpa only [maskedWord, Fin.ext_iff] using
         raw_residue_fiber_count H M word
     _ = H * event.card := by simp [Nat.mul_comm]
+
+/-- Split each raw word into its ignored high coordinate and its masked
+low coordinate. The equivalence applies pointwise to a complete draw table. -/
+def rawTableEquiv (H M attempts : Nat) :
+    (Fin attempts → Fin (H * (2 * M))) ≃
+      ((Fin attempts → Fin H) × (Fin attempts → Fin (2 * M))) where
+  toFun draws :=
+    (fun index => (finProdFinEquiv.symm (draws index)).1,
+     fun index => (finProdFinEquiv.symm (draws index)).2)
+  invFun pair index := finProdFinEquiv (pair.1 index, pair.2 index)
+  left_inv draws := by
+    funext index
+    exact finProdFinEquiv.apply_symm_apply (draws index)
+  right_inv pair := by
+    apply Prod.ext <;> funext index <;> simp
+
+theorem rawTableEquiv_masked (H M attempts : Nat) (hM : 0 < M)
+    (draws : Fin attempts → Fin (H * (2 * M))) (index : Fin attempts) :
+    (rawTableEquiv H M attempts draws).2 index =
+      maskedWord H M hM (draws index) := rfl
+
+/-- For every event of complete masked-word tables, the raw source table
+has precisely `H^attempts` preimages per masked table. This is the exact
+finite IID pushforward law needed to transfer first-hit probabilities. -/
+theorem rawTable_event_card (H M attempts : Nat)
+    (event : Finset (Fin attempts → Fin (2 * M))) :
+    ((Finset.univ : Finset (Fin attempts → Fin (H * (2 * M)))).filter
+      (fun draws => (rawTableEquiv H M attempts draws).2 ∈ event)).card =
+      H^attempts * event.card := by
+  let equiv := rawTableEquiv H M attempts
+  have hEvent :
+      (Finset.univ : Finset (Fin attempts → Fin (H * (2 * M)))).filter
+        (fun draws => (equiv draws).2 ∈ event) =
+          ((Finset.univ : Finset (Fin attempts → Fin H)).product event).image
+            equiv.symm := by
+    ext draws
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+    constructor
+    · intro h
+      apply Finset.mem_image.mpr
+      exact ⟨equiv draws, Finset.mem_product.mpr ⟨Finset.mem_univ _, h⟩,
+        equiv.symm_apply_apply draws⟩
+    · intro h
+      obtain ⟨pair, hPair, rfl⟩ := Finset.mem_image.mp h
+      simpa only [equiv.apply_symm_apply] using (Finset.mem_product.mp hPair).2
+  rw [hEvent, Finset.card_image_iff.mpr]
+  · simp
+  · exact equiv.symm.injective.injOn
 
 /-- The accepted 4K-valued mask residues whose forced middle-bit core
 belongs to an arbitrary finite event. -/
