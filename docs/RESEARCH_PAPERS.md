@@ -21,8 +21,11 @@ proves the source-specific `3/8` population fraction using abstract cardinal
 variables to stay under the 2 GB Lean limit. The generic finite-table
 exchangeability theorem in [`Rsa39FirstPrimeLaw.lean`](../lean/Rsa39FirstPrimeLaw.lean)
 proves every eligible prime has the same first-hit count under a uniform
-candidate table. The conditional two-prime product law and total host
-failure-event composition are still open, so this
+candidate table, partitions successful tables by that first hit, and proves
+the exact two-table conditional product law. The source cardinalities and
+subset are connected in [`Rsa39SourcePairLaw.lean`](../lean/Rsa39SourcePairLaw.lean)
+without unfolding the huge candidate set. The bounded OS-byte sampler,
+Miller–Rabin branches and total host failure-event composition remain open, so this
 does not yet certify the complete fresh-key API. Arbitrary caller-selected
 bit sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.

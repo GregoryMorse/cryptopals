@@ -3,3 +3,9 @@ import Rsa39FirstPrimeLaw
 #print axioms Cryptopals.Rsa39FirstPrimeLaw.firstGood_map
 #print axioms Cryptopals.Rsa39FirstPrimeLaw.outputEvent_card_equivariant
 #print axioms Cryptopals.Rsa39FirstPrimeLaw.all_good_outputs_equiprobable
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.successEvent_card
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.pairOutputEvent_disjoint
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.pairAcceptedEvent_card
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.pairSuccessEvent_card
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.pair_conditional_uniform
+#print axioms Cryptopals.Rsa39FirstPrimeLaw.pair_acceptance_at_least_three_eighths

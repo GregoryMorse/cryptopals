@@ -1,0 +1,5 @@
+import Rsa39SourcePairLaw
+
+#print axioms Cryptopals.Rsa39SourcePairLaw.sourceGood_values
+#print axioms Cryptopals.Rsa39SourcePairLaw.sourceRectangle_subset
+#print axioms Cryptopals.Rsa39SourcePairLaw.source_cardinal_pair_law

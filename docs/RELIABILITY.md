@@ -174,8 +174,10 @@ conditional accepted-pair premise, the 256-pair exhaustion tail is `<=2^-160`.
 as an explicit theorem premise. [`Rsa39PairPopulation.lean`](../lean/Rsa39PairPopulation.lean)
 proves the source valid-pair rectangle count and its `3/8` fraction.
 [`Rsa39FirstPrimeLaw.lean`](../lean/Rsa39FirstPrimeLaw.lean) proves generic
-first-hit exchangeability for uniform finite candidate tables. The conditional
-two-prime product law and the host failure-event union
+first-hit exchangeability, successful-table partitioning and the exact
+conditional two-table product law. [`Rsa39SourcePairLaw.lean`](../lean/Rsa39SourcePairLaw.lean)
+connects the source population to that ideal law. The bounded byte sampler,
+Miller–Rabin control flow and the host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

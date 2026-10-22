@@ -76,6 +76,15 @@ theorem acceptedRectangle_sound (A B : Finset α) (value : α → Nat)
       (hA _ hFirst) (hB _ hSecond)
     exact ⟨hNe, by simpa only [Nat.mul_comm] using hWidth⟩
 
+theorem acceptedRectangle_subset_product (A B G : Finset α)
+    (hA : A ⊆ G) (hB : B ⊆ G) :
+    acceptedRectangle A B ⊆ G.product G := by
+  intro pair hPair
+  rcases acceptedRectangle_members A B pair hPair with
+    ⟨hFirst, hSecond, _⟩ | ⟨hFirst, _, hSecond⟩
+  · exact Finset.mem_product.mpr ⟨hA hFirst, hB hSecond⟩
+  · exact Finset.mem_product.mpr ⟨hB hFirst, hA hSecond⟩
+
 theorem quarter_subset_third : upperQuarter ⊆ upperThird := by
   have hCut : thirdCut ≤ quarterCut := by unfold thirdCut quarterCut; decide
   intro core hCore
