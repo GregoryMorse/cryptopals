@@ -450,6 +450,64 @@ def test_wide_entropy_192_acceptance_and_rejection_boundaries():
                 sampler.below(0)
 
 
+@pytest.mark.parametrize("manual", [False, True])
+@pytest.mark.parametrize(
+    ("cutoff", "samples", "accepted"),
+    [(1, 1025, True), (2, 1025, True), (512, 1025, False),
+     (10_241, 1, False)],
+)
+def test_statistical_source_draws_follow_fixed_prefix(manual, cutoff, samples, accepted):
+    class ZeroBytes:
+        def bytes(self, count: int) -> bytes:
+            assert count == 24
+            return bytes(count)
+
+        def below(self, bound: int) -> int:
+            raise AssertionError("The wide sampler must read bytes")
+
+    class TraceEntropy:
+        def __init__(self):
+            self.bounds: list[int] = []
+            self.sampler = WideEntropy192(ZeroBytes(), manual=manual)
+
+        def bytes(self, count: int) -> bytes:
+            return self.sampler.bytes(count)
+
+        def below(self, bound: int) -> int:
+            self.bounds.append(bound)
+            return self.sampler.below(bound)
+
+    class EndTrace(Exception):
+        pass
+
+    attacker = TraceEntropy()
+    noise_source = TraceEntropy()
+    noise = FixtureNoise(b"unused", entropy=noise_source)
+    queries = 0
+
+    def measure(_candidate: bytes) -> TimingMeasurement:
+        nonlocal queries
+        queries += 1
+        elapsed = noise()
+        if queries == cutoff and not accepted:
+            raise EndTrace
+        return TimingMeasurement(queries == cutoff and accepted, elapsed)
+
+    recover = recover_signature_noisy_manual if manual else recover_signature
+    kwargs = {"samples": samples, "entropy": attacker, "attempts": 1}
+    if not manual:
+        kwargs["paired"] = True
+    if accepted:
+        assert len(recover(measure, **kwargs)) == 20
+    else:
+        with pytest.raises(EndTrace):
+            recover(measure, **kwargs)
+    expected_rounds = 20 if cutoff == 10_241 else 1
+    assert queries == cutoff
+    assert attacker.bounds == list(range(256, 1, -1)) * expected_rounds
+    assert noise_source.bounds == [8001, 19] * cutoff
+
+
 @pytest.mark.parametrize("seed", [b"Timing noise", b"Second noise", b"Third noise"])
 def test_paired_medians_recover_with_jitter_outliers_and_drift(seed):
     service = HmacTimingService(key=b"another unknown fixture", delay_us=5000)

@@ -1,0 +1,14 @@
+import Timing32SourceCursors
+
+#print axioms Cryptopals.NoisyTimingBudget.completed_rounds_lt
+#print axioms Cryptopals.NoisyTimingBudget.early_stop_shuffle_cursor_le_cap
+#print axioms Cryptopals.NoisyTimingBudget.early_stop_noise_cursor_le_cap
+#print axioms Cryptopals.NoisyTimingBudget.candidate_control_are_consecutive
+#print axioms Cryptopals.NoisyTimingBudget.full_round_noise_cursor
+#print axioms Cryptopals.NoisyTimingBudget.source_noise_jitter_bound
+#print axioms Cryptopals.NoisyTimingBudget.source_noise_outlier_bound
+#print axioms Cryptopals.NoisyTimingBudget.source_shuffle_bound_at
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_bound_range
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_bound_call_count
+#print axioms Cryptopals.NoisyTimingBudget.early_stop_both_streams_within_cap
+#print axioms Cryptopals.NoisyTimingBudget.final_verifier_both_streams_exact

@@ -205,6 +205,56 @@ internal static class Set4Checks
                 "Wide sampler fixed draw count");
             Reject(() => sampler.Below(0));
         }
+        foreach (bool manual in new[] { false, true })
+        foreach ((int cutoff, int samples, bool accepted) in new[]
+            { (1, 1025, true), (2, 1025, true), (512, 1025, false),
+                (10_241, 1, false) })
+        {
+            var attacker = new RecordingWideEntropy(manual);
+            var noiseSource = new RecordingWideEntropy(manual);
+            var noise = new FixtureNoise("unused"u8.ToArray(), entropy: noiseSource);
+            int queries = 0;
+            TimingMeasurement MeasureTrace(byte[] _)
+            {
+                queries++;
+                long elapsed = noise.Next();
+                if (queries == cutoff && !accepted) throw new EndTimingRoundException();
+                return new(queries == cutoff && accepted, elapsed);
+            }
+            if (accepted)
+            {
+                byte[] tag = manual
+                    ? TimingAttack.RecoverSignatureNoisyManual(MeasureTrace,
+                        samples: samples, entropy: attacker, attempts: 1)
+                    : TimingAttack.RecoverSignature(MeasureTrace,
+                        samples: samples, paired: true, entropy: attacker, attempts: 1);
+                Check(tag.Length == 20, "Early source trace returns a tag");
+            }
+            else
+            {
+                bool stopped = false;
+                try
+                {
+                    if (manual)
+                        TimingAttack.RecoverSignatureNoisyManual(MeasureTrace,
+                            samples: samples, entropy: attacker, attempts: 1);
+                    else
+                        TimingAttack.RecoverSignature(MeasureTrace,
+                            samples: samples, paired: true, entropy: attacker, attempts: 1);
+                }
+                catch (EndTimingRoundException) { stopped = true; }
+                Check(stopped, "Source trace reaches the selected stop");
+            }
+            int rounds = cutoff == 10_241 ? 20 : 1;
+            Check(queries == cutoff && attacker.Bounds.SequenceEqual(
+                Enumerable.Range(0, rounds).SelectMany(_ =>
+                    Enumerable.Range(2, 255).Reverse()))
+                && noiseSource.Bounds.Count == 2 * cutoff
+                && Enumerable.Range(0, cutoff).All(i =>
+                    noiseSource.Bounds[2 * i] == 8001 &&
+                    noiseSource.Bounds[2 * i + 1] == 19),
+                "Wide source streams consume the scheduled prefixes");
+        }
         Check(Solution4_32.Challenge32(), "5 ms model with jitter and outliers");
         var service = new HmacTimingService(Solution4_31.Key, 5000);
         var transport = new VirtualTimingTransport(service,
@@ -299,6 +349,23 @@ internal static class Set4Checks
     {
         public byte[] Bytes(int count) => new byte[count];
         public int Below(int bound) => bound - 1;
+    }
+    private sealed class ZeroWordEntropy : IEntropy
+    {
+        public byte[] Bytes(int count) => count == 24
+            ? new byte[count] : throw new ArgumentException("Expected a 192-bit draw.");
+        public int Below(int bound) => throw new InvalidOperationException("Raw bytes expected.");
+    }
+    private sealed class RecordingWideEntropy(bool manual) : IEntropy
+    {
+        private readonly WideEntropy192 _wide = new(new ZeroWordEntropy(), manual);
+        public List<int> Bounds { get; } = [];
+        public byte[] Bytes(int count) => _wide.Bytes(count);
+        public int Below(int bound)
+        {
+            Bounds.Add(bound);
+            return _wide.Below(bound);
+        }
     }
     private sealed class WideBlockEntropy(params System.Numerics.BigInteger[] words) : IEntropy
     {

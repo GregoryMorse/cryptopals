@@ -301,9 +301,17 @@ final verifier. [`Timing32WideProduct.lean`](../lean/Timing32WideProduct.lean)
 proves that under independent uniform 192-bit word laws, every finite event
 of accepted bounded outputs has at most its ideal uniform-table probability.
 This uses exact per-residue and finite-event product laws, with rejection
-accounted for separately. The remaining source bridge must prove that the
-live loops consume a prefix of that schedule and transfer the finite paired
-noise event to each candidate-score product law.
+accounted for separately. [`Timing32SourceCursors.lean`](../lean/Timing32SourceCursors.lean)
+models the source's early-stop and final-verifier draw cursors and proves the
+8,001/19 noise and descending shuffle bounds fit 26,219,502 word calls.
+[`Timing32SourceDistribution.lean`](../lean/Timing32SourceDistribution.lean)
+instantiates the accepted-table theorem at those bounds and proves that the
+union of all source-schedule sampler rejections is below `2^-129` under
+uniform 192-bit word laws. Python/C# reference and manual trace tests confirm
+the same bounds at early candidate, early control, round-end, and final-verifier
+stops. The remaining source bridge must prove the live loops consume a prefix
+of that schedule for every branch and transfer the finite paired noise event
+to each candidate-score product law.
 [`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
 proves by a finite table bijection that relabeling independent uniform slot
 noise by any fixed sequence of 1,025 candidate permutations preserves every
