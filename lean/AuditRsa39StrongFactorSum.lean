@@ -1,0 +1,5 @@
+import Rsa39StrongFactorSum
+
+#print axioms Cryptopals.Rsa39StrongFactorSum.source_one_fiber
+#print axioms Cryptopals.Rsa39StrongFactorSum.source_minus_fiber
+#print axioms Cryptopals.Rsa39StrongFactorSum.full_base_factor_sum

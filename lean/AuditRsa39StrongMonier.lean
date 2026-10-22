@@ -1,0 +1,9 @@
+import Rsa39StrongMonier
+
+#print axioms Cryptopals.Rsa39StrongMonier.minimumCutoff_lt_iff
+#print axioms Cryptopals.Rsa39StrongMonier.minimumCutoff_le_each
+#print axioms Cryptopals.Rsa39StrongMonier.splitTwos_factorization_two
+#print axioms Cryptopals.Rsa39StrongMonier.minimumCutoff_le_shifts
+#print axioms Cryptopals.Rsa39StrongMonier.gcd_square_level
+#print axioms Cryptopals.Rsa39StrongMonier.negativeLevelProduct_eq
+#print axioms Cryptopals.Rsa39StrongMonier.monier_formula

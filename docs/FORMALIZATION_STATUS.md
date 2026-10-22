@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,246 public theorem declarations in root Lean
+listings, inventories all 31,261 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -168,9 +168,24 @@ to the exact square-level cutoff. For an odd prime power and odd `d` with
 `(p-1).factorization 2`, otherwise zero. Prime-power repetition is removed
 by a proved coprime-factor gcd identity, and `p ∣ n` excludes `p ∣ d` for
 the source odd part of `n-1`. All ten endpoints pass focused `-M 2048`
-builds and standard-only axiom audits. This closes 04f.4a.2. Complete
-factorization assembly and the quarter inequality remain in
-04f.4a.3–04f.4b; the total source theorem still exposes `hQuarter`.
+builds and standard-only axiom audits. This closes 04f.4a.2. The complete
+factorization result follows below; the total source theorem still exposes
+`hQuarter`.
+
+**Challenge 39 exact Monier formula (2026-10-22).**
+`Rsa39StrongFactorCrt` proves exact root-count transport through arbitrary
+finite coprime products and every prime power in the canonical
+factorization. `Rsa39StrongFactorSum` derives all local premises from the
+actual modulus and source exponent. `Rsa39StrongMonier` proves the exact
+full-base passing count
+`S(n) = (1 + sum(j < v, 2^(j*r))) * product(p divides n, gcd(d,p-1))`.
+It proves the minimum local cutoff `v` is at most the source square-loop
+length, so no unexecuted levels are included. The theorem requires only an
+odd modulus `n ≥ 3`; no factorization, root-existence or quarter-count
+premise remains. All 15 new endpoints pass focused `-M 2048` builds and
+standard-only axiom audits; Python RSA and C# Set 5 checks pass. This closes
+04f.4a.3 and parent 04f.4a. The universal quarter inequality and final
+probability instantiation remain in 04f.4b–04f.4c.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

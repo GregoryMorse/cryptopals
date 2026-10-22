@@ -1,0 +1,7 @@
+import Rsa39StrongFactorCrt
+
+#print axioms Cryptopals.Rsa39StrongFactorCrt.unitRootCount_eq
+#print axioms Cryptopals.Rsa39StrongFactorCrt.unitRootCount_one
+#print axioms Cryptopals.Rsa39StrongFactorCrt.unitRootCount_mul
+#print axioms Cryptopals.Rsa39StrongFactorCrt.unitRootCount_prod
+#print axioms Cryptopals.Rsa39StrongFactorCrt.unitRootCount_factorization

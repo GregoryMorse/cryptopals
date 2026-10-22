@@ -129,8 +129,13 @@ proves the exact square-level cutoff and removes prime-power repetitions
 from the passing gcd factor. It also proves a prime divisor of `n` cannot
 divide the odd part of `n-1`, so this source condition is not assumed.
 These ten further endpoints pass focused `-M 2048` axiom audits. The next
-obligations are complete prime-power factorization assembly and the quarter
-inequality. No quarter-count premise is used in these new bridge modules.
+factorization assembly is now complete in `Rsa39StrongFactorCrt` and
+`Rsa39StrongFactorSum`. `Rsa39StrongMonier` proves Monier's exact formula
+for the actual full source passing set and proves the minimum local cutoff
+fits the source square-loop bound. All 15 new endpoints pass focused
+`-M 2048` axiom audits. The universal quarter inequality remains in 04f.4b,
+followed by final source-probability instantiation. No quarter-count premise
+is used in these bridge or exact-formula modules.
 
 For the counting route, Damgård, Landrock and Pomerance,
 [*Average case error estimates for the strong probable prime test* (1993),
