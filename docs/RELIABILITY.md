@@ -176,7 +176,11 @@ proves the source valid-pair rectangle count and its `3/8` fraction.
 [`Rsa39FirstPrimeLaw.lean`](../lean/Rsa39FirstPrimeLaw.lean) proves generic
 first-hit exchangeability, successful-table partitioning and the exact
 conditional two-table product law. [`Rsa39SourcePairLaw.lean`](../lean/Rsa39SourcePairLaw.lean)
-connects the source population to that ideal law. The bounded byte sampler,
+connects the source population to that ideal law. [`Rsa39SamplerMap.lean`](../lean/Rsa39SamplerMap.lean)
+proves four distinct accepted-word preimages per candidate core, transfers
+the `1/800` prime-density count to accepted words exactly, and proves that
+the 1025-bit mask accepts exactly half its values for the power-of-two
+candidate bound. The 129-byte decoding and full bounded-retry sampler,
 Miller–Rabin control flow and the host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,

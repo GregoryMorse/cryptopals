@@ -1,0 +1,9 @@
+import Rsa39SamplerMap
+
+#print axioms Cryptopals.Rsa39SamplerMap.core_four_preimages
+#print axioms Cryptopals.Rsa39SamplerMap.core_fiber_card
+#print axioms Cryptopals.Rsa39SamplerMap.coreMap_fiber_card
+#print axioms Cryptopals.Rsa39SamplerMap.coreMap_event_card
+#print axioms Cryptopals.Rsa39SamplerMap.source_prime_word_density
+#print axioms Cryptopals.Rsa39SamplerMap.masked_half_acceptance_count
+#print axioms Cryptopals.Rsa39SamplerMap.source_forced_candidate
