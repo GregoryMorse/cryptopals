@@ -508,6 +508,67 @@ def test_statistical_source_draws_follow_fixed_prefix(manual, cutoff, samples, a
     assert noise_source.bounds == [8001, 19] * cutoff
 
 
+@pytest.mark.parametrize("manual", [False, True])
+@pytest.mark.parametrize(
+    ("fault", "reject_at", "expected_queries", "expected_noise_bounds"),
+    [("shuffle", 2, 0, []), ("jitter", 1, 1, [8001]),
+     ("outlier", 2, 1, [8001, 19])],
+)
+def test_statistical_source_rejection_stops_at_consumed_prefix(
+    manual, fault, reject_at, expected_queries, expected_noise_bounds
+):
+    class RejectNthWord:
+        def __init__(self, index: int):
+            self.index = index
+            self.calls = 0
+
+        def bytes(self, count: int) -> bytes:
+            assert count == 24
+            self.calls += 1
+            return b"\xff" * count if self.calls == self.index else bytes(count)
+
+        def below(self, bound: int) -> int:
+            raise AssertionError("The wide sampler must read bytes")
+
+    class TraceEntropy:
+        def __init__(self, source: RejectNthWord):
+            self.bounds: list[int] = []
+            self.wide = WideEntropy192(source, manual=manual)
+
+        def bytes(self, count: int) -> bytes:
+            return self.wide.bytes(count)
+
+        def below(self, bound: int) -> int:
+            self.bounds.append(bound)
+            return self.wide.below(bound)
+
+    attacker_raw = RejectNthWord(reject_at if fault == "shuffle" else -1)
+    noise_raw = RejectNthWord(reject_at if fault != "shuffle" else -1)
+    attacker = TraceEntropy(attacker_raw)
+    noise_source = TraceEntropy(noise_raw)
+    noise = FixtureNoise(b"unused", entropy=noise_source)
+    queries = 0
+
+    def measure(_candidate: bytes) -> TimingMeasurement:
+        nonlocal queries
+        queries += 1
+        return TimingMeasurement(False, noise())
+
+    recover = recover_signature_noisy_manual if manual else recover_signature
+    kwargs = {"samples": 1025, "entropy": attacker, "attempts": 1}
+    if not manual:
+        kwargs["paired"] = True
+    with pytest.raises(RuntimeError, match="Wide uniform sampling exhausted"):
+        recover(measure, **kwargs)
+    assert queries == expected_queries
+    assert attacker.bounds == (
+        [256, 255] if fault == "shuffle" else list(range(256, 1, -1))
+    )
+    assert noise_source.bounds == expected_noise_bounds
+    assert attacker_raw.calls == len(attacker.bounds)
+    assert noise_raw.calls == len(noise_source.bounds)
+
+
 @pytest.mark.parametrize("seed", [b"Timing noise", b"Second noise", b"Third noise"])
 def test_paired_medians_recover_with_jitter_outliers_and_drift(seed):
     service = HmacTimingService(key=b"another unknown fixture", delay_us=5000)

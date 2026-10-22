@@ -329,10 +329,15 @@ upgrades the finite bijection to an exact fixed-order event probability;
 the actual 255 descending bounded draws per source round. Independently,
 [`Timing32SourceStreams.lean`](../lean/Timing32SourceStreams.lean) proves the
 complete ideal noise and shuffle streams have uniform product marginals,
-are independent, and have their joint product law. The remaining
+are independent, and have their joint product law.
+[`Timing32SourcePrefix.lean`](../lean/Timing32SourcePrefix.lean) proves that
+any consumed-prefix sampler rejection, including a fault partway through a
+shuffle or timing measurement, is contained in the full-schedule rejection
+event and remains below `2^-129`. Python/C# manual and reference routes
+exercise actual rejection at those three boundaries. The remaining
 source bridge must turn noise coordinates into the uniform per-slot pair
 table, combine it with the random source order to obtain each candidate's
-1,025-pair score law, and cover every adaptive early-stop prefix.
+1,025-pair score law, and refine all host branches to the cursor model.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the

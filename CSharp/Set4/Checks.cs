@@ -255,6 +255,49 @@ internal static class Set4Checks
                     noiseSource.Bounds[2 * i + 1] == 19),
                 "Wide source streams consume the scheduled prefixes");
         }
+        foreach (bool manual in new[] { false, true })
+        foreach ((string fault, int rejectAt, int expectedQueries, int[] expectedNoise)
+            in new[]
+            {
+                ("shuffle", 2, 0, Array.Empty<int>()),
+                ("jitter", 1, 1, new[] { 8001 }),
+                ("outlier", 2, 1, new[] { 8001, 19 }),
+            })
+        {
+            var attackerRaw = new RejectNthWordEntropy(fault == "shuffle" ? rejectAt : -1);
+            var noiseRaw = new RejectNthWordEntropy(fault == "shuffle" ? -1 : rejectAt);
+            var attacker = new RecordingWideEntropy(manual, attackerRaw);
+            var noiseSource = new RecordingWideEntropy(manual, noiseRaw);
+            var noise = new FixtureNoise("unused"u8.ToArray(), entropy: noiseSource);
+            int queries = 0;
+            TimingMeasurement MeasureUntilReject(byte[] _)
+            {
+                queries++;
+                return new(false, noise.Next());
+            }
+            bool rejected = false;
+            try
+            {
+                if (manual)
+                    TimingAttack.RecoverSignatureNoisyManual(MeasureUntilReject,
+                        samples: 1025, entropy: attacker, attempts: 1);
+                else
+                    TimingAttack.RecoverSignature(MeasureUntilReject,
+                        samples: 1025, paired: true, entropy: attacker, attempts: 1);
+            }
+            catch (InvalidOperationException error) when (
+                error.Message.Contains("Wide uniform sampling exhausted"))
+            {
+                rejected = true;
+            }
+            Check(rejected && queries == expectedQueries &&
+                attacker.Bounds.SequenceEqual(fault == "shuffle"
+                    ? new[] { 256, 255 } : Enumerable.Range(2, 255).Reverse()) &&
+                noiseSource.Bounds.SequenceEqual(expectedNoise) &&
+                attackerRaw.Calls == attacker.Bounds.Count &&
+                noiseRaw.Calls == noiseSource.Bounds.Count,
+                "Wide sampler rejection stops at its consumed source prefix");
+        }
         Check(Solution4_32.Challenge32(), "5 ms model with jitter and outliers");
         var service = new HmacTimingService(Solution4_31.Key, 5000);
         var transport = new VirtualTimingTransport(service,
@@ -356,9 +399,9 @@ internal static class Set4Checks
             ? new byte[count] : throw new ArgumentException("Expected a 192-bit draw.");
         public int Below(int bound) => throw new InvalidOperationException("Raw bytes expected.");
     }
-    private sealed class RecordingWideEntropy(bool manual) : IEntropy
+    private sealed class RecordingWideEntropy(bool manual, IEntropy? source = null) : IEntropy
     {
-        private readonly WideEntropy192 _wide = new(new ZeroWordEntropy(), manual);
+        private readonly WideEntropy192 _wide = new(source ?? new ZeroWordEntropy(), manual);
         public List<int> Bounds { get; } = [];
         public byte[] Bytes(int count) => _wide.Bytes(count);
         public int Below(int bound)
@@ -366,6 +409,19 @@ internal static class Set4Checks
             Bounds.Add(bound);
             return _wide.Below(bound);
         }
+    }
+    private sealed class RejectNthWordEntropy(int rejectAt) : IEntropy
+    {
+        public int Calls { get; private set; }
+        public byte[] Bytes(int count)
+        {
+            if (count != 24) throw new ArgumentException("Expected a 192-bit draw.");
+            Calls++;
+            var bytes = new byte[count];
+            if (Calls == rejectAt) Array.Fill(bytes, (byte)0xff);
+            return bytes;
+        }
+        public int Below(int bound) => throw new InvalidOperationException("Raw bytes expected.");
     }
     private sealed class WideBlockEntropy(params System.Numerics.BigInteger[] words) : IEntropy
     {
