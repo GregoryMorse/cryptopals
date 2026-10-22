@@ -2,15 +2,18 @@ import Rsa39AdaptiveTail
 
 #print axioms Cryptopals.Rsa39AdaptiveTail.adaptive_prefix_tail
 #print axioms Cryptopals.Rsa39AdaptiveTail.hazard_step
+#print axioms Cryptopals.Rsa39AdaptiveTail.escape_step
 #print axioms Cryptopals.Rsa39AdaptiveTail.prime_ratio_tail
 #print axioms Cryptopals.Rsa39AdaptiveTail.pair_ratio_tail
 #print axioms Cryptopals.Rsa39AdaptiveTail.prime_step_from_hit
+#print axioms Cryptopals.Rsa39AdaptiveTail.prime_step_from_escape
 #print axioms Cryptopals.Rsa39AdaptiveTail.prime_prefix_zero
 #print axioms Cryptopals.Rsa39AdaptiveTail.prime_prefix_full
 #print axioms Cryptopals.Rsa39AdaptiveTail.prime_slot_from_fresh_step
 #print axioms Cryptopals.Rsa39AdaptiveTail.pair_step_from_hit
+#print axioms Cryptopals.Rsa39AdaptiveTail.pair_step_from_escape
 #print axioms Cryptopals.Rsa39AdaptiveTail.pair_prefix_zero
 #print axioms Cryptopals.Rsa39AdaptiveTail.clean_pair_exhaustion_covered
 #print axioms Cryptopals.Rsa39AdaptiveTail.pair_tail_from_fresh_step
 #print axioms Cryptopals.Rsa39AdaptiveTail.scheduled_failure_from_fresh_steps
-#print axioms Cryptopals.Rsa39AdaptiveTail.scheduled_failure_from_conditional_hits
+#print axioms Cryptopals.Rsa39AdaptiveTail.scheduled_failure_from_conditional_escapes

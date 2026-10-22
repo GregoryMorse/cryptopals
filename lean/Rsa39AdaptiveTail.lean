@@ -66,6 +66,24 @@ theorem hazard_step
   rw [hUnion] at hMono
   nlinarith
 
+/-- A prefix ends when the next trial is not another clean rejection.
+This escape also includes a sampler abort, which is charged separately by
+the per-call fault budget. -/
+theorem escape_step
+    {Ω : Type*} [MeasurableSpace Ω]
+    (P : Measure Ω) [IsProbabilityMeasure P]
+    (current next : Set Ω) (hit : ℝ)
+    (hNext : next ⊆ current)
+    (hMeas : MeasurableSet (current \ next))
+    (hEscape : hit * P.real current ≤ P.real (current \ next)) :
+    P.real next ≤ (1 - hit) * P.real current := by
+  have hDisjoint : Disjoint next (current \ next) := by
+    apply Set.disjoint_left.mpr
+    intro ω hIn hDiff
+    exact hDiff.2 hIn
+  exact hazard_step P current next (current \ next) hit
+    hNext Set.sdiff_subset hDisjoint hMeas hEscape
+
 theorem prime_ratio_tail :
     ((799 : ℝ) / 800)^(2^17) ≤ (1 : ℝ) / 2^192 := by
   have hNat := prime_search_131072
@@ -104,6 +122,36 @@ def primeHitAt {Ω : Type*}
   {ω | ω ∈ primeFailurePrefix table round side k ∧
     ∃ trial, table ω round side ⟨k, hk⟩ = some trial ∧
       trial.1 ∈ primeCores}
+
+def primeEscapeAt {Ω : Type*}
+    (table : Ω → TrialTable (2^17))
+    (round : RoundIndex) (side : SideIndex) (k : Nat) : Set Ω :=
+  primeFailurePrefix table round side k \
+    primeFailurePrefix table round side (k + 1)
+
+theorem prime_step_from_escape
+    {Ω : Type*} [MeasurableSpace Ω]
+    (P : Measure Ω) [IsProbabilityMeasure P]
+    (table : Ω → TrialTable (2^17))
+    (round : RoundIndex) (side : SideIndex)
+    (k : Nat) (_hk : k < 2^17)
+    (hMeas : MeasurableSet (primeEscapeAt table round side k))
+    (hEscape : ((1 : ℝ) / 800) *
+      P.real (primeFailurePrefix table round side k) ≤
+        P.real (primeEscapeAt table round side k)) :
+    P.real (primeFailurePrefix table round side (k + 1)) ≤
+      ((799 : ℝ) / 800) *
+        P.real (primeFailurePrefix table round side k) := by
+  have hNext : primeFailurePrefix table round side (k + 1) ⊆
+      primeFailurePrefix table round side k := by
+    intro ω h candidate hc
+    exact h candidate (by omega)
+  have hBound := escape_step P
+    (primeFailurePrefix table round side k)
+    (primeFailurePrefix table round side (k + 1))
+    ((1 : ℝ) / 800) hNext hMeas hEscape
+  have hRatio : (1 : ℝ) - 1 / 800 = 799 / 800 := by norm_num
+  simpa only [primeEscapeAt, hRatio] using hBound
 
 theorem prime_step_from_hit
     {Ω : Type*} [MeasurableSpace Ω]
@@ -198,6 +246,30 @@ def pairFailurePrefix {Ω : Type*} {cap : Nat}
     (table : Ω → TrialTable cap) (count : Nat) : Set Ω :=
   {ω | ∀ round : RoundIndex, round.val < count →
     pairRejectedAt table ω round}
+
+def pairEscapeAt {Ω : Type*} {cap : Nat}
+    (table : Ω → TrialTable cap) (k : Nat) : Set Ω :=
+  pairFailurePrefix table k \ pairFailurePrefix table (k + 1)
+
+theorem pair_step_from_escape
+    {Ω : Type*} {cap : Nat} [MeasurableSpace Ω]
+    (P : Measure Ω) [IsProbabilityMeasure P]
+    (table : Ω → TrialTable cap)
+    (k : Nat) (_hk : k < 256)
+    (hMeas : MeasurableSet (pairEscapeAt table k))
+    (hEscape : ((3 : ℝ) / 8) * P.real (pairFailurePrefix table k) ≤
+      P.real (pairEscapeAt table k)) :
+    P.real (pairFailurePrefix table (k + 1)) ≤
+      ((5 : ℝ) / 8) * P.real (pairFailurePrefix table k) := by
+  have hNext : pairFailurePrefix table (k + 1) ⊆
+      pairFailurePrefix table k := by
+    intro ω h round hr
+    exact h round (by omega)
+  have hBound := escape_step P
+    (pairFailurePrefix table k) (pairFailurePrefix table (k + 1))
+    ((3 : ℝ) / 8) hNext hMeas hEscape
+  have hRatio : (1 : ℝ) - 3 / 8 = 5 / 8 := by norm_num
+  simpa only [pairEscapeAt, hRatio] using hBound
 
 def pairHitAt {Ω : Type*} {cap : Nat}
     (table : Ω → TrialTable cap)
@@ -332,10 +404,11 @@ theorem scheduled_failure_from_fresh_steps
     hCandidateCall hRecheckCall
     (pair_tail_from_fresh_step P table hPairStep)
 
-/-- The public failure bound stated directly in terms of conditional hit
-masses for the adaptive prime and pair scans. Each hypothesis concerns the
-actual source-shaped prefix, not an idealized preallocated IID table. -/
-theorem scheduled_failure_from_conditional_hits
+/-- The public failure bound stated directly in terms of conditional escape
+masses for the adaptive prime and pair scans. Escapes include successful
+hits and sampler aborts; the latter are budgeted separately. Each premise
+concerns an actual source-shaped prefix. -/
+theorem scheduled_failure_from_conditional_escapes
     {Ω : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) [IsProbabilityMeasure P]
     (table : Ω → TrialTable (2^17))
@@ -352,35 +425,35 @@ theorem scheduled_failure_from_conditional_hits
     (hMrSlot : ∀ round side candidate,
       P.real {ω | disagreeAt (table ω) round side candidate} ≤
         (1 : ℝ) / 2^160)
-    (hPrimeMeas : ∀ round side k (hk : k < 2^17),
-      MeasurableSet (primeHitAt table round side k hk))
-    (hPrimeHit : ∀ round side k (hk : k < 2^17),
+    (hPrimeMeas : ∀ round side k (_hk : k < 2^17),
+      MeasurableSet (primeEscapeAt table round side k))
+    (hPrimeEscape : ∀ round side k (_hk : k < 2^17),
       ((1 : ℝ) / 800) *
         P.real (primeFailurePrefix table round side k) ≤
-          P.real (primeHitAt table round side k hk))
+          P.real (primeEscapeAt table round side k))
     (hCandidateCall : ∀ round side candidate call,
       P.real {ω | candidateFault ω round side candidate call} ≤
         (1 : ℝ) / 2^256)
     (hRecheckCall : ∀ round side call,
       P.real {ω | recheckFault ω round side call} ≤
         (1 : ℝ) / 2^256)
-    (hPairMeas : ∀ k (hk : k < 256),
-      MeasurableSet (pairHitAt table k hk))
-    (hPairHit : ∀ k (hk : k < 256),
+    (hPairMeas : ∀ k (_hk : k < 256),
+      MeasurableSet (pairEscapeAt table k))
+    (hPairEscape : ∀ k (_hk : k < 256),
       ((3 : ℝ) / 8) * P.real (pairFailurePrefix table k) ≤
-        P.real (pairHitAt table k hk)) :
+        P.real (pairEscapeAt table k)) :
     P.real ({ω | TotalFailure (scheduledRounds (table ω))} ∪
       recheckAbort) < (1 : ℝ) / 2^128 := by
   exact scheduled_failure_from_fresh_steps
     P table recheckAbort candidateFault recheckFault
     hCandidateCause hRecheckCause hMrSlot
     (fun round side k hk =>
-      prime_step_from_hit P table round side k hk
+      prime_step_from_escape P table round side k hk
         (hPrimeMeas round side k hk)
-        (hPrimeHit round side k hk))
+        (hPrimeEscape round side k hk))
     hCandidateCall hRecheckCall
     (fun k hk =>
-      pair_step_from_hit P table k hk
-        (hPairMeas k hk) (hPairHit k hk))
+      pair_step_from_escape P table k hk
+        (hPairMeas k hk) (hPairEscape k hk))
 
 end Cryptopals.Rsa39AdaptiveTail
