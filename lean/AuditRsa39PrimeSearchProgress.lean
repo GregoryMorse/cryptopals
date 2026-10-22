@@ -1,0 +1,8 @@
+import Rsa39PrimeSearchProgress
+
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.drawRecord_of_source_tag
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.core_mem_eligible
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.screened_rejection_not_eligible
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.witness_rejection_not_eligible
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.drawRecord_not_eligible_missed
+#print axioms Cryptopals.Rsa39PrimeSearchProgress.primeProgress_after_source_call

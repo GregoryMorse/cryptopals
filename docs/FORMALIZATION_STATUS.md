@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,108 public theorem declarations in root Lean
+listings, inventories all 31,121 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -47,6 +47,21 @@ premises are IID uniform OS bytes and the named eligible-prime population
 bound; there is no assumed source-prefix law. All 11 new endpoints pass
 focused axiom audits at `-M 2048`. Actual source cap-exhaustion coverage
 remains the distinct 04d.3 obligation.
+
+**Challenge 39 source prime-cap coverage (2026-10-22).**
+`Rsa39PrimeSearchProgress` records the actual selected candidate words and
+proves that an eligible prime cannot fail the source screen or an in-range
+sampled witness. `Rsa39KeySearchProgress` proves this rejected-prefix
+invariant for the complete adaptive source key interpreter, including both
+searches, pair resets, rechecks and terminal states. `Rsa39PrimeCapCoverage`
+therefore covers any actual prime-search cap exhaustion by the full
+missed-prime event, at any observation step and without assuming no sampler
+faults. Its union across all 512 search slots has probability `≤2^-183`
+under IID uniform OS bytes and the named prime-population bound derived
+from the explicit theta estimate. All 13 endpoints pass focused axiom
+audits at `-M 2048`; 21 Python RSA tests and the C# Set 5 checks pass.
+Round 04d is closed. Actual pair-loop transfer and total wrong-or-no-key
+composition remain in 04e–04f.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

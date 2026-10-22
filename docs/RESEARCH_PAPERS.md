@@ -66,8 +66,16 @@ report/recheck/sampler budget is `≤2^-134 + 2^-222 < 2^-133`, counting the
 shared accepted-composite event once. `Rsa39CandidateOutputLaw` now proves
 the actual bounded candidate sampler's `≥1/800` prime-hit-or-abort law,
 including a relative adaptive version with an explicit past-byte prefix
-premise. Complete source candidate-history causality, prime/pair exhaustion
-coverage and total host failure-event composition remain open in 04d–04f.
+premise. `Rsa39CandidatePrefixCausal` now discharges that premise for the
+complete selected-candidate history, and `Rsa39CandidatePrefixLaw` proves
+the `≤2^-192` full missed-prime tail per search. `Rsa39PrimeSearchProgress`
+and `Rsa39KeySearchProgress` retain every rejected candidate's actual draw
+through the byte interpreter and exclude rejection of an eligible prime.
+`Rsa39PrimeCapCoverage` covers actual prime-search cap exhaustion, at any
+observation step, by all 512 full missed-prime prefixes at total probability
+`≤2^-183`. This closes 04d under IID OS bytes and the named theta-backed
+prime-population premise. Pair-loop probability transfer and total host
+failure-event composition remain open in 04e–04f.
 Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
