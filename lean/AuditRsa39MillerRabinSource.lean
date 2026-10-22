@@ -1,0 +1,12 @@
+import Rsa39MillerRabinSource
+
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_even_step
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_odd_step
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_factor
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_odd
+#print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_reduced_zero
+#print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_basis_mod
+#print axioms Cryptopals.Rsa39MillerRabinSource.sampled_basis_range
+#print axioms Cryptopals.Rsa39MillerRabinSource.splitTwos_twelve
+#print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_nine_two
+#print axioms Cryptopals.Rsa39MillerRabinSource.witnessPass_thirteen_two
