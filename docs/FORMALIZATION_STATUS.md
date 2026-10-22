@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,097 public theorem declarations in root Lean
+listings, inventories all 31,108 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -35,6 +35,18 @@ premise. The source's full candidate-history causality and exhaustion-event
 coverage remain open in 04d.2–04d.3. All 19 endpoints pass focused axiom
 audits at `-M 2048`; one concrete-space proof attempt exceeded that limit
 and was replaced with the passing generic proof.
+
+**Challenge 39 full selected-candidate tail (2026-10-22).**
+`Rsa39SelectedCallCausal` and `Rsa39CandidatePrefixCausal` discharge the
+past-byte conditioning premise for the full actual selected-candidate
+history, retaining each call's exact sampler specification and consumed
+cursor. `Rsa39CandidatePrefixLaw` proves its missed-prime prefix has
+probability `≤(799/800)^k`, at most `2^-192` at the `2^17` cap, and at most
+`2^-183` after the union over all 512 search slots. The only probability
+premises are IID uniform OS bytes and the named eligible-prime population
+bound; there is no assumed source-prefix law. All 11 new endpoints pass
+focused axiom audits at `-M 2048`. Actual source cap-exhaustion coverage
+remains the distinct 04d.3 obligation.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

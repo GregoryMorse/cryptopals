@@ -1,0 +1,5 @@
+import Rsa39CandidatePrefixLaw
+
+#print axioms Cryptopals.Rsa39CandidatePrefixLaw.missedPrefix_probability
+#print axioms Cryptopals.Rsa39CandidatePrefixLaw.full_missedPrefix_probability
+#print axioms Cryptopals.Rsa39CandidatePrefixLaw.any_full_missed_search_probability
