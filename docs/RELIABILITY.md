@@ -407,8 +407,12 @@ contiguously after its candidate word in the actual prime-search answer
 sequence. `Rsa39KeyWitnessLog` projects exactly to the source key controller
 and proves a reported key carries two such 80-witness passing segments in
 the full key-generation answer list through both prime searches, pair
-selection and rechecks. Their placement into selected OS-byte slots and the
-adaptive event union remain
+selection and rechecks; both candidate words passed the source screen.
+`Rsa39KeyWitnessSlots` proves exact finite slot, step and byte-cursor
+selection for any live logged witness prefix in either prime search, and
+proves that a passing nonfinal sample advances one source step, one witness
+ordinal and exactly the bytes its bounded sampler consumed. The 80-ordinal
+assembly for each reported segment and the adaptive event union remain
 to be proved; these deterministic certificates alone do not establish the
 fresh-key failure probability.
 The fresh-key guarantee remains conditional. Failure to find a prime raises

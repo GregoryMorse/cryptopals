@@ -133,7 +133,8 @@ theorem eraseKey_loggedAt (answers : List (Option Nat)) :
   exact eraseKey_fold (.first 0 (.candidate 0)) answers
 
 def CompleteWitnesses (word : Nat) (values : List Nat) : Prop :=
-  values.length = 80 ∧ allPass word values
+  values.length = 80 ∧ allPass word values ∧
+    candidateScreen (candidateWord word) = true
 
 def GoodKey : LoggedKeyPhase → Prop
   | .first _ prime => GoodLog prime

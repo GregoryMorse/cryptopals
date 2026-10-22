@@ -1,0 +1,8 @@
+import Rsa39KeyWitnessSlots
+
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.first_live_witness_selected
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.second_live_witness_selected
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.first_logged_witness_next_selected
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.second_logged_witness_next_selected
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.first_logged_witness_advance_values
+#print axioms Cryptopals.Rsa39KeyWitnessSlots.second_logged_witness_advance_values

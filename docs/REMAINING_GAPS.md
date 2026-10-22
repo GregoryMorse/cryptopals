@@ -114,7 +114,7 @@ the open 04c row; they do not change the 40-row repository count.
 | Round | Focused gate |
 |---|---|
 | 04c.1 | **Closed 2026-10-22.** Prove the 80 passing results for each reported prime are actual contiguous source-answer segments, retain both segments across the full key controller, and audit the Lean modules under `-M 2048`. |
-| 04c.2 | Prove each key-wide segment corresponds to one screened candidate and its successive selected `CallSlot` witness ordinals, with exact byte-cursor succession and no intervening selected call. |
+| 04c.2 | **In progress.** The strengthened log proves every reported candidate passed the source screen. `Rsa39KeyWitnessSlots` proves any live first- or second-search witness prefix selects its exact `CallSlot`, step, and byte cursor, and a passing nonfinal sample appends exactly one source answer while selecting the next ordinal at step `+1` and the sampler's consumed cursor. Assemble these local transitions over each reported factor's full 80-result run, including the final phase transition, to prove every recorded result occupies its corresponding selected slot with no intervening call. |
 | 04c.3 | Equate each candidate's 80-step indexed passing event with the `Rsa39OptionalWitnessPrefixTail` event; union over the finite candidate slots and prove the false-prime report bound using the named Rabin/Monier quarter premise. |
 | 04c.4 | Prove the whole-source wrong-report inclusion, separating sampler aborts and recheck aborts from passing-witness errors; attach their existing finite abort budgets without counting them twice. |
 
@@ -241,11 +241,15 @@ passing-prefix event and establish candidate-wide failure-event inclusion.
 passing witness results in one contiguous segment of the actual sampler
 answer list. `Rsa39KeyWitnessLog` retains both 80-witness passing lists
 through the second search and pair/recheck phases, proves both runs appear
-as contiguous segments of the full key-generation answer list, and erases
+as contiguous segments of the full key-generation answer list, certifies
+that both candidate words passed the source screen, and erases
 exactly to the existing key controller. These are deterministic source-trace
 certificates; the indexed OS-byte probability event, sampler-abort charge,
-and report inclusion remain open in 04c. Both new focused `-M 2048` axiom
-audits use only Lean's standard foundational axioms.
+and report inclusion remain open in 04c. `Rsa39KeyWitnessSlots` ties each
+live witness prefix to its finite selected call slot and exact byte cursor,
+then proves source-step and cursor succession after a passing nonfinal call.
+The focused `-M 2048` axiom audits use only Lean's standard foundational
+axioms.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

@@ -99,8 +99,12 @@ def allPass (word : Nat) (values : List Nat) : Prop :=
 
 def GoodLog : LoggedPrimePhase → Prop
   | .candidate _ => True
-  | .witness _ word values => values.length < 80 ∧ allPass word values
-  | .found word values => values.length = 80 ∧ allPass word values
+  | .witness _ word values =>
+      values.length < 80 ∧ allPass word values ∧
+        candidateScreen (candidateWord word) = true
+  | .found word values =>
+      values.length = 80 ∧ allPass word values ∧
+        candidateScreen (candidateWord word) = true
   | .aborted => True
 
 theorem allPass_append (word : Nat) (values : List Nat) (value : Nat)
@@ -123,9 +127,9 @@ theorem good_step (phase : LoggedPrimePhase) (result : Option Nat)
       | none => simp [loggedStep, GoodLog]
       | some word =>
           simp [loggedStep, GoodLog, allPass]
-          split_ifs <;> simp
+          split_ifs <;> simp_all
   | witness trial word values =>
-      obtain ⟨hLength, hValues⟩ := hGood
+      obtain ⟨hLength, hValues, hScreen⟩ := hGood
       cases result with
       | none => simp [loggedStep, GoodLog]
       | some value =>
@@ -136,14 +140,17 @@ theorem good_step (phase : LoggedPrimePhase) (result : Option Nat)
             · have hFinal : (values ++ [value]).length = 80 := by
                 simp [hLast]
               simp [loggedStep, hPass, GoodLog,
-                hFinal, hNext]
+                hFinal, hNext, hScreen]
             · have hShort : (values ++ [value]).length < 80 := by
                 simp only [List.length_append, List.length_singleton]
                 omega
               have hShort' : values.length + 1 < 80 := by
                 simpa using hShort
               simpa [loggedStep, hPass, hLast, GoodLog] using
-                (And.intro hShort' hNext)
+                (show values.length + 1 < 80 ∧
+                    allPass word (values ++ [value]) ∧
+                    candidateScreen (candidateWord word) = true from
+                  ⟨hShort', hNext, hScreen⟩)
           · have hFalse : witnessPass (candidateWord word)
                 (2 + value) = false := Bool.eq_false_iff.mpr hPass
             simp [loggedStep, hFalse, GoodLog]
@@ -242,7 +249,8 @@ theorem found_has_eighty_passing_witnesses
     (hFound : primePhaseAt witnessPass answers = .found word) :
     ∃ values : List Nat,
       (loggedAt answers) = .found word values ∧
-      values.length = 80 ∧ allPass word values := by
+      values.length = 80 ∧ allPass word values ∧
+      candidateScreen (candidateWord word) = true := by
   have hErase := erase_loggedAt answers
   rw [hFound] at hErase
   have hGood := good_loggedAt answers
@@ -254,7 +262,10 @@ theorem found_has_eighty_passing_witnesses
         simpa [erase, hLogged] using hErase
       subst foundWord
       refine ⟨values, rfl, ?_⟩
-      simpa [GoodLog, hLogged] using hGood
+      have hCertified : values.length = 80 ∧ allPass word values ∧
+          candidateScreen (candidateWord word) = true := by
+        simpa [GoodLog, hLogged] using hGood
+      exact hCertified
   | aborted => simp [erase, hLogged] at hErase
 
 /-- Strong source certificate: the eighty passing witness results are a
@@ -265,12 +276,13 @@ theorem found_has_eighty_source_answers
     (hFound : primePhaseAt witnessPass answers = .found word) :
     ∃ prior later : List (Option Nat), ∃ values : List Nat,
       answers = prior ++ [some word] ++ values.map some ++ later ∧
-      values.length = 80 ∧ allPass word values := by
-  obtain ⟨values, hLogged, hLength, hPass⟩ :=
+      values.length = 80 ∧ allPass word values ∧
+      candidateScreen (candidateWord word) = true := by
+  obtain ⟨values, hLogged, hLength, hPass, hScreen⟩ :=
     found_has_eighty_passing_witnesses answers word hFound
   have hTrace := trace_loggedAt answers
   rw [hLogged] at hTrace
   obtain ⟨prior, later, hAnswers⟩ := hTrace
-  exact ⟨prior, later, values, hAnswers, hLength, hPass⟩
+  exact ⟨prior, later, values, hAnswers, hLength, hPass, hScreen⟩
 
 end Cryptopals.Rsa39WitnessLog

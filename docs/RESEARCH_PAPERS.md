@@ -44,8 +44,12 @@ these still need assembly over 80 finite slot indices. The proof-only
 prime-search answers, while `Rsa39KeyWitnessLog` carries two 80-witness
 passing segments in the full key-generation answer list to a reported key,
 with exact controller erasure. This does not replace the Rabin/Monier premise
-or discharge the adaptive OS-byte
-event assembly. Prime/pair escape laws and total host failure-event
+or discharge the adaptive OS-byte event assembly. The reported candidates
+are now proved to have passed the source screen. `Rsa39KeyWitnessSlots`
+maps each live witness prefix to the finite selected slot and byte cursor,
+and proves a passing nonfinal sample advances exactly one source call and
+one ordinal. Assembly over all 80 slots, prime/pair escape laws, and total
+host failure-event
 composition also remain open. Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
