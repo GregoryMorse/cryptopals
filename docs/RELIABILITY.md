@@ -471,6 +471,21 @@ its sharper adaptive bound and separately accounts for sampler, prime-search
 and pair-search exhaustion before asserting `<2^-128` for the whole run. The
 fixed Challenge 48 certificate route spends zero probability on primality.
 
+PARI/GP is a useful certificate producer, but the solution does not depend
+on calling GP at runtime. Its documented `isprime` first screens with
+Baillie–PSW, then proves survivors by a suitable p−1 test, APR-CL (typically
+below 1,500 bits), or ECPP. Its `ispseudoprime` alone is not a proof. See the
+[PARI/GP primality documentation](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html)
+and [FAQ](https://pari.math.u-bordeaux.fr/faq.html). The Python and C#
+`PrimalityCertificate` implementations instead check complete recursive Lucas
+factor trees using integer multiplication, modular powers and gcd. The fixed
+Challenge 48 primes have such certificates, which Lean also checks; their
+primality has zero statistical failure. Fresh 2048-bit RSA generation keeps
+the faster randomized Miller–Rabin route. Its 80-witness false-acceptance
+allowance is only one term in the proved Challenge 39 whole-run bound; witness
+sampling, prime/pair search exhaustion and aborts are counted separately.
+Reimplementing APR-CL, ECPP or AKS in both hosts is unnecessary for this route.
+
 For Challenge 59's published curve orders, Lean independently proves the
 128-bit field modulus and every selected order component prime using recursive
 Lucas certificates. This removes primality uncertainty from those fixed

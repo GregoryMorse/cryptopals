@@ -514,11 +514,12 @@ theorem low_checked_preserves_high_ready (block final : Block)
 
 /-- Once the preceding source stages supply both low selectors and the
     separate high guard, all three checked c6 corrections accept in order. -/
-theorem ready_run_complete_c6 (block : Block)
+theorem ready_run_complete_c6_with_ready (block : Block)
     (shields : Cryptopals.MD4C6Ordered55.allC6LowShields block)
     (ready : Cryptopals.MD4C6HighOrdered55.highReady block) :
     ∃ beforeHigh final,
       Cryptopals.MD4C6Ordered55.runC6LowChecked block = some beforeHigh ∧
+      Cryptopals.MD4C6HighOrdered55.highReady beforeHigh ∧
       Cryptopals.MD4C6HighOrdered55.correctHighChecked beforeHigh =
         some final ∧
       Cryptopals.MD4C6Ordered55.allC6LowTargets final ∧
@@ -535,7 +536,24 @@ theorem ready_run_complete_c6 (block : Block)
   obtain ⟨final, ranHigh, highTarget, lowStill, prefixHigh⟩ :=
     Cryptopals.MD4C6HighOrdered55.ready_run_c6_high
       beforeHigh highReady lowTargets
-  exact ⟨beforeHigh, final, ranLow, ranHigh, lowStill, highTarget,
+  exact ⟨beforeHigh, final, ranLow, highReady, ranHigh, lowStill, highTarget,
     prefixHigh.trans prefixLow⟩
+
+theorem ready_run_complete_c6 (block : Block)
+    (shields : Cryptopals.MD4C6Ordered55.allC6LowShields block)
+    (ready : Cryptopals.MD4C6HighOrdered55.highReady block) :
+    ∃ beforeHigh final,
+      Cryptopals.MD4C6Ordered55.runC6LowChecked block = some beforeHigh ∧
+      Cryptopals.MD4C6HighOrdered55.correctHighChecked beforeHigh =
+        some final ∧
+      Cryptopals.MD4C6Ordered55.allC6LowTargets final ∧
+      Cryptopals.MD4C6Ordered55.c6BitMet final (31#5) false ∧
+      Cryptopals.MD4SecondRound55.secondPrefix final 6 =
+        Cryptopals.MD4SecondRound55.secondPrefix block 6 := by
+  obtain ⟨beforeHigh, final, ranLow, _, ranHigh, lowStill,
+    highTarget, samePrefix⟩ :=
+    ready_run_complete_c6_with_ready block shields ready
+  exact ⟨beforeHigh, final, ranLow, ranHigh, lowStill,
+    highTarget, samePrefix⟩
 
 end Cryptopals.MD4C6HighSource55

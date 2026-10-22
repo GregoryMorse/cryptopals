@@ -1,4 +1,5 @@
 import MD4ExecutableSource55
 
 #print axioms Cryptopals.MD4ExecutableSource55.source_program_of_stages
+#print axioms Cryptopals.MD4ExecutableSource55.source_program_uses_host_late
 #print axioms Cryptopals.MD4ExecutableSource55.source_program_succeeds_with_path_and_shields

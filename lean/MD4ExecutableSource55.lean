@@ -80,6 +80,60 @@ theorem source_program_of_stages (initial beforeB5 beforeA6 beforeD6
     Option.bind_some, d6, Option.bind_some, c6low,
     Option.bind_some, c6high]
 
+/-- For every initial block, the source reaches a prepared A6 input, and its
+    checked late stages compute exactly the active guard-free host sequence. -/
+theorem source_program_uses_host_late (initial : Block) :
+    ∃ beforeB5 beforeA6,
+      Cryptopals.MD4C6ShieldSource55.c5Stages
+        (Cryptopals.MD4C6ShieldSource55.beforeC5Source initial) beforeB5 ∧
+      Cryptopals.MD4B5Ordered55.runB5Checked beforeB5 = some beforeA6 ∧
+      sourceProgram initial = some (hostLate beforeA6) := by
+  obtain ⟨beforeB5, beforeA6, beforeD6, beforeC6,
+    ranB5, ranA6, ranD6, a6Guard, d6Guard, lowGuard,
+    _, _, highGuard, ranC5⟩ :=
+    Cryptopals.MD4C6ShieldSource55.source_through_d6_c6_low_shields_with_guards
+      initial
+  obtain ⟨beforeHigh, final, ranLow, highPrepared, ranHigh,
+    _, _, _⟩ :=
+    Cryptopals.MD4C6HighSource55.ready_run_complete_c6_with_ready
+      beforeC6 lowGuard highGuard
+  have a6Host := Cryptopals.MD4A6Ordered55.checked_run_eq_host_of_shields
+    beforeA6 a6Guard
+  have sameA6 : beforeD6 = Cryptopals.MD4A6Ordered55.hostA6Run beforeA6 :=
+    Option.some.inj (ranA6.symm.trans a6Host)
+  subst beforeD6
+  have d6Host := Cryptopals.MD4D6Ordered55.checked_eq_host_of_shield
+    _ d6Guard
+  have sameD6 : beforeC6 = Cryptopals.MD4D6Ordered55.hostD6Step
+      (Cryptopals.MD4A6Ordered55.hostA6Run beforeA6) :=
+    Option.some.inj (ranD6.symm.trans d6Host)
+  subst beforeC6
+  have lowHost := Cryptopals.MD4C6Ordered55.checked_run_eq_host_of_shields
+    _ lowGuard
+  have sameLow : beforeHigh = Cryptopals.MD4C6Ordered55.hostC6LowRun
+      (Cryptopals.MD4D6Ordered55.hostD6Step
+        (Cryptopals.MD4A6Ordered55.hostA6Run beforeA6)) :=
+    Option.some.inj (ranLow.symm.trans lowHost)
+  subst beforeHigh
+  have late := checked_late_eq_host beforeA6 a6Guard d6Guard
+    lowGuard highPrepared
+  have ranChecked : checkedLate beforeA6 = some final := by
+    unfold checkedLate
+    rw [ranA6, Option.bind_some, ranD6, Option.bind_some,
+      ranLow, Option.bind_some, ranHigh]
+  have sameFinal : final = hostLate beforeA6 :=
+    Option.some.inj (ranChecked.symm.trans late)
+  have ranSource := source_program_of_stages initial beforeB5 beforeA6
+    (Cryptopals.MD4A6Ordered55.hostA6Run beforeA6)
+    (Cryptopals.MD4D6Ordered55.hostD6Step
+      (Cryptopals.MD4A6Ordered55.hostA6Run beforeA6))
+    (Cryptopals.MD4C6Ordered55.hostC6LowRun
+      (Cryptopals.MD4D6Ordered55.hostD6Step
+        (Cryptopals.MD4A6Ordered55.hostA6Run beforeA6)))
+    final ranC5 ranB5 ranA6 ranD6 ranLow ranHigh
+  rw [sameFinal] at ranSource
+  exact ⟨beforeB5, beforeA6, ranC5, ranB5, ranSource⟩
+
 /-- The executable source never takes a failed checked branch; its result
     satisfies the first 124 Wang/Naito conditions and the free-bit shields. -/
 theorem source_program_succeeds_with_path_and_shields (initial : Block) :

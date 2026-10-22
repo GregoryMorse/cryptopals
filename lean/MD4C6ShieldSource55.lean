@@ -230,11 +230,13 @@ theorem source_through_b5_high_ready (block : Block) :
   exact ⟨beforeB5, final, ranB5, a6Shields, d6Shield,
     c6Shields, highFinal⟩
 
-theorem source_through_d6_c6_low_shields (block : Block) :
+theorem source_through_d6_c6_low_shields_with_guards (block : Block) :
     ∃ beforeB5 beforeA6 beforeD6 final,
       Cryptopals.MD4B5Ordered55.runB5Checked beforeB5 = some beforeA6 ∧
       Cryptopals.MD4A6Ordered55.runA6Checked beforeA6 = some beforeD6 ∧
       Cryptopals.MD4D6Ordered55.correctD6Checked beforeD6 = some final ∧
+      Cryptopals.MD4A6Ordered55.allA6Shields beforeA6 ∧
+      Cryptopals.MD4D6Ordered55.b2Shield beforeD6 ∧
       Cryptopals.MD4C6Ordered55.allC6LowShields final ∧
       Cryptopals.MD4D6Ordered55.d6Bit28Met final ∧
       Cryptopals.MD4A6Ordered55.allA6Targets final ∧
@@ -294,8 +296,24 @@ theorem source_through_d6_c6_low_shields (block : Block) :
   have c6Still := Cryptopals.MD4C6ShieldA6D655.a6_d6_preserve_c6_shields
     beforeA6 beforeD6 final ranA6 ranD6 c6AfterB5
   exact ⟨beforeB5, beforeA6, beforeD6, final,
-    ranB5, ranA6, ranD6, c6Still, d6Target, a6Still,
+    ranB5, ranA6, ranD6, a6Ready, stillD6, c6Still, d6Target, a6Still,
     highFinal, ranC5⟩
+
+theorem source_through_d6_c6_low_shields (block : Block) :
+    ∃ beforeB5 beforeA6 beforeD6 final,
+      Cryptopals.MD4B5Ordered55.runB5Checked beforeB5 = some beforeA6 ∧
+      Cryptopals.MD4A6Ordered55.runA6Checked beforeA6 = some beforeD6 ∧
+      Cryptopals.MD4D6Ordered55.correctD6Checked beforeD6 = some final ∧
+      Cryptopals.MD4C6Ordered55.allC6LowShields final ∧
+      Cryptopals.MD4D6Ordered55.d6Bit28Met final ∧
+      Cryptopals.MD4A6Ordered55.allA6Targets final ∧
+      Cryptopals.MD4C6HighOrdered55.highReady final ∧
+      c5Stages (beforeC5Source block) beforeB5 := by
+  obtain ⟨beforeB5, beforeA6, beforeD6, final,
+    ranB5, ranA6, ranD6, _, _, low, d6, a6, high, c5⟩ :=
+    source_through_d6_c6_low_shields_with_guards block
+  exact ⟨beforeB5, beforeA6, beforeD6, final,
+    ranB5, ranA6, ranD6, low, d6, a6, high, c5⟩
 
 /-- Every initial message block reaches both checked low-c6 corrections after
     the source-ordered c5, b5, a6, and d6 stages. -/

@@ -188,7 +188,11 @@ envelope preserves value and leading zeros. The 101×107 teaching key is a
 concrete theorem covering all 10,807 residues; larger fixture primes are
 runtime checked, without separate Lean primality certificates. Miller–Rabin
 false-prime risk has a finite union bound in [RELIABILITY.md](RELIABILITY.md);
-prime-search exhaustion is still an open operational bound.
+the Challenge 39 source-shaped prime and pair search, including exhaustion,
+has a conditional whole-run bound in [RELIABILITY.md](RELIABILITY.md). Its
+assumptions are IID uniform OS bytes and the named published prime-population
+estimate; the six historical 512-bit fixture factors do not have separate
+Lean primality certificates.
 
 
 RSA uses distinct probable primes, `n=p*q`, `phi=(p−1)*(q−1)`, `e=3` and
@@ -213,8 +217,9 @@ composite, independent uniformly chosen witnesses give the usual at-most
 most `2^17` candidates per prime search. Across all 256 possible key-pair
 attempts and final checks, fewer than `2^27` witness batches give a
 `2^-133` union bound. Lean checks the exact finite-outcome inequality; see
-[the reliability contract](RELIABILITY.md). Fresh prime-search exhaustion has
-a separate population and accepted-pair proof obligation.
+[the reliability contract](RELIABILITY.md). The source-shaped fresh-prime
+exhaustion and accepted-pair obligations are discharged under the hypotheses
+stated in [the reliability contract](RELIABILITY.md).
 Probable-prime testing is not a Lean primality certificate. Generation requires
 exact modulus bit length and `gcd(e,phi)=1`.
 
