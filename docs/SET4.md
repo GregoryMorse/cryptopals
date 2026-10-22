@@ -220,17 +220,21 @@ length-field limit; the generic proof does not claim lengths beyond it are valid
 | 4.29 | Actual secret-prefix byte-level extension equality, aligned processed count, candidate-search completeness and accepted returned guesses |
 | 4.30 | Concrete 48-step MD4 compression and `abc` vector; actual secret-prefix byte-level extension equality with little-endian padding; a concrete keyed tamper changes the tag |
 | 4.31 | Concrete HMAC with the RFC 2202 Jefe vector; normalized keys fit the block; matching-prefix bounds and equality; positive delay makes the correct next byte the unique maximal candidate |
-| 4.32 | Pairing cancels baseline; medians stay inside bounds when fewer than half the samples lie below/above them; the candidate is recovered when its aggregate gap exceeds twice the error |
+| 4.32 | For the virtual 1,025-pair, one-pass route, the actual 192-bit sampler, shuffled score-append loop, median selection, exact verifier branches, and sampler exhaustion give total failure probability below `2^-128` under independent uniform OS words |
 
-The formal models are pure Lean programs. They do not certify Python, .NET,
-network clocks or browser execution. Hash continuation starts from the correctly
+The formal models are pure Lean programs. Python/C# correspondence is
+algorithmic and checked by branch traces; compiler, runtime and network-clock
+behavior are outside this proof. Hash continuation starts from the correctly
 decoded public state; runtime endian/serialization checks cover that decoding.
-The noisy timing recovery theorem assumes the stated sample-majority bounds
-and signal gap. It proves their consequence and does not assert that arbitrary
-real-world noise satisfies them. A final positive verifier response prevents a
-wrong returned tag under the modeled verifier. The fixed attempt budget can
-still fail to return a tag; no 2^-128 termination bound has been established for
-real HTTP noise or the fixture's stochastic process.
+The statistical route in [`Solution4_32.py`](../Python/Set4/Solution4_32.py)
+and [`Solution4_32.cs`](../CSharp/Set4/Solution4_32.cs) uses 1,025 paired
+samples and one pass. Its [source-shaped Lean proof](../lean/Timing32SourceScoreFold.lean)
+establishes total wrong-answer or no-answer probability below `2^-128` for
+the specified virtual jitter/outlier law, conditional on independent uniform
+192-bit OS words. The proof covers the bounded sampler, shuffled candidate
+visits, score appends, medians, exact early/final verifier and exhaustion.
+The seeded fixture and real HTTP scheduling have different noise sources;
+this probability bound does not apply to them.
 
 [AuditSet4.lean](../lean/AuditSet4.lean) audits **64** new public theorems.
 Across Sets 1–4, every named public theorem has audit coverage.

@@ -1,0 +1,12 @@
+import Timing32SourceScoreFold
+
+#print axioms Cryptopals.NoisyTimingBudget.append_score_values_correct
+#print axioms Cryptopals.NoisyTimingBudget.source_round_append_value
+#print axioms Cryptopals.NoisyTimingBudget.source_full_scores_eq_samples
+#print axioms Cryptopals.NoisyTimingBudget.source_round_order_matches_shuffle
+#print axioms Cryptopals.NoisyTimingBudget.source_round_visits_match_host_order
+#print axioms Cryptopals.NoisyTimingBudget.source_observed_full_scores_eq_model
+#print axioms Cryptopals.NoisyTimingBudget.source_fold_score_eq_median_score
+#print axioms Cryptopals.NoisyTimingBudget.source_virtual_observed_pair_eq
+#print axioms Cryptopals.NoisyTimingBudget.source_fold_host_decision_eq
+#print axioms Cryptopals.NoisyTimingBudget.source_fold_host_failure_lt_2pow_128
