@@ -654,6 +654,8 @@ class MD4:
                     or i == 31
                     and (c5 & (1 << 31)) == (d5 & (1 << 31))
                 ):
+                    if stage_observer is not None and i != 31:
+                        stage_observer(f"c5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
                     continue
                 if i == 29 or i == 30:
                     old_a3 = a3
@@ -735,6 +737,8 @@ class MD4:
                     if (corrected_c5 & (1 << i)) != (d5 & (1 << i)):
                         return None
                 c5 = MD4.round2Operation(c4, d5, a5, b4, x[8], 9)
+                if stage_observer is not None and i != 31:
+                    stage_observer(f"c5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
                 # if (not MD4.verifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito)):
                 #  raise ValueError
             # if (bContinue): continue
@@ -756,6 +760,8 @@ class MD4:
                     or i == 31
                     and (b5 & (1 << 31)) == 0
                 ):
+                    if stage_observer is not None and i != 31:
+                        stage_observer(f"b5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
                     continue
                 if i == 29:
                     old_b5 = b5
@@ -821,6 +827,8 @@ class MD4:
                     ):
                         return None
                 b5 = MD4.round2Operation(b4, c5, d5, a5, x[12], 13)
+                if stage_observer is not None and i != 31:
+                    stage_observer(f"b5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
                 # if (not MD4.verifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito)):
                 #  raise ValueError
             # if (not MD4.verifyConditions2(x, a0, b0, c0, d0, a5, b5, c5, d5, a6, b6, c6, d6, a7, b7, c7, d7, a8, b8, c8, d8, bNaito, 4)):

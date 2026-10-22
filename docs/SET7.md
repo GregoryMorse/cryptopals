@@ -287,8 +287,10 @@ the [paper-variant fixture](../lean/MD4ExecutableFixture55.lean)
 certifies the exact prepared block and index-7 fallback that Python
 and C# observe. The
 [three-way source comparison](../scripts/check_md4_source_parity.py)
-matches all eight correction-stage blocks on 644 structured and seeded
-starting blocks. [`MD4SourceStageTrace55.lean`](../lean/MD4SourceStageTrace55.lean)
+matches all 15 correction-stage blocks on 644 structured and seeded
+starting blocks. The six C5 and three B5 bit stages expose intermediate
+blocks; both unchanged and changed outputs occurred at every stage in this run.
+[`MD4SourceStageTrace55.lean`](../lean/MD4SourceStageTrace55.lean)
 proves that observing these stages leaves the modeled result unchanged for
 every starting block, that every checked modifier stage completes, and that
 the trace followed by selection equals the executable one-attempt model.

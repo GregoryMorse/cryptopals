@@ -753,7 +753,11 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                     i == 28 && (c5 & (1 << 28)) == (d5 & (1 << 28)) ||
                     i == 29 && (c5 & (1 << 29)) == (d5 & (1 << 29)) ||
                     i == 30 && (c5 & (1 << 30)) != 0 ||
-                    i == 31 && (c5 & (1 << 31)) == (d5 & (1 << 31))) continue;
+                    i == 31 && (c5 & (1 << 31)) == (d5 & (1 << 31)))
+                {
+                    if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWords(x));
+                    continue;
+                }
                 if (i == 29 || i == 30)
                 {
                     uint oldA3 = a3;
@@ -818,6 +822,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                         return null;
                 }
                 c5 = Round2Operation(c4, d5, a5, b4, x[8], 9);
+                if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWords(x));
                 //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
                 //    throw new ArgumentException();
             }
@@ -834,7 +839,11 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             {
                 if (i == 28 && (b5 & (1 << 28)) == (c5 & (1 << 28)) ||
                     i == 29 && (b5 & (1 << 29)) != 0 ||
-                    i == 31 && (b5 & ((uint)1 << 31)) == 0) continue;
+                    i == 31 && (b5 & ((uint)1 << 31)) == 0)
+                {
+                    if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWords(x));
+                    continue;
+                }
                 if (i == 29) {
                     uint oldB5 = b5;
                     uint oldB3 = b3;
@@ -886,6 +895,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                         return null;
                 }
                 b5 = Round2Operation(b4, c5, d5, a5, x[12], 13);
+                if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWords(x));
                 //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
                 ///    throw new ArgumentException();
             }

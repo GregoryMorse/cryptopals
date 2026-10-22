@@ -39,8 +39,10 @@ internal static class Md4SourceInterop
                 throw new InvalidOperationException("Missing c6 preparation stage.");
             if (stagesMode)
             {
-                string[] expected = ["first_round", "after_a5", "before_c5", "after_c5",
-                    "after_b5", "after_a6", "after_d6", "after_c6"];
+                string[] expected = ["first_round", "after_a5", "before_c5",
+                    "c5_25", "c5_26", "c5_28", "c5_29", "c5_30", "after_c5",
+                    "b5_28", "b5_29", "after_b5",
+                    "after_a6", "after_d6", "after_c6"];
                 if (stages.Count != expected.Length ||
                     !stages.Select(item => item.Name).SequenceEqual(expected))
                     throw new InvalidOperationException("Unexpected MD4 source stage order.");

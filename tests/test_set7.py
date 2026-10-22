@@ -345,7 +345,8 @@ def test_md4_naito_fallback_selects_first_passing_trial():
                            stage_observer=lambda stage, block: early_observed.append((stage, block))) == (
         md4_attack.solve().generated.left
     )
-    assert [stage for stage, _ in early_observed] == [
+    assert [stage for stage, _ in early_observed
+            if not stage.startswith(("c5_", "b5_"))] == [
         "first_round", "after_a5", "before_c5", "after_c5",
         "after_b5", "after_a6", "after_d6", "after_c6",
     ]
@@ -389,7 +390,8 @@ def test_md4_naito_fallback_selects_first_passing_trial():
     observed_prepared = []
     assert MD4.wangsAttack(bytes(source), True, True,
                            stage_observer=lambda stage, block: observed_prepared.append((stage, block))) == expected
-    assert observed_prepared == [
+    assert [(stage, block) for stage, block in observed_prepared
+            if not stage.startswith(("c5_", "b5_"))] == [
         ("first_round", first_round),
         ("after_a5", after_a5),
         ("before_c5", before_c5),

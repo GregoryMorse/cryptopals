@@ -140,8 +140,9 @@ input, certifies the concrete index-7 host fixture, and certifies zero-block
 index-1 completion. `MD4WangTotalSearch55.lean` proves the complete modeled
 loop always returns a collision. The source-to-host
 refinement proof for arbitrary inputs remains open, although the
-read-only three-way parity harness matches all eight source-stage blocks for
-644 structured and seeded inputs across Lean, Python, and C#. The Lean stage
+read-only three-way parity harness matches all 15 source-stage blocks for
+644 structured and seeded inputs across Lean, Python, and C#. All six C5 and
+three B5 bit stages had both unchanged and changed outputs in that sample. The Lean stage
 trace is proved result- and rejection-equivalent to the modeled source for
 every 16-word input; the host parity count remains finite regression evidence.
 `scripts/profile_md4_sampler.py` probes the exhaustion event:

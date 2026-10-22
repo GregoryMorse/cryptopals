@@ -1018,7 +1018,10 @@ internal static class Set7Checks
         Check(Md4CollisionEngine.WangsAttack(earlySource, true, true,
             (stage, block) => unexpectedFallback.Add((stage, block)))!
                 .SequenceEqual(md4.Generated.Left) &&
-            unexpectedFallback.Select(item => item.Stage).SequenceEqual(new[]
+            unexpectedFallback.Where(item =>
+                !item.Stage.StartsWith("c5_", StringComparison.Ordinal) &&
+                !item.Stage.StartsWith("b5_", StringComparison.Ordinal))
+                .Select(item => item.Stage).SequenceEqual(new[]
             {
                 "first_round", "after_a5", "before_c5", "after_c5",
                 "after_b5", "after_a6", "after_d6", "after_c6"
@@ -1036,10 +1039,13 @@ internal static class Set7Checks
             ("after_d6", fallbackAfterD6), ("after_c6", fallbackPrepared),
             ("fallback", fallbackPrepared)
         ];
-        Check(observedFallback.Count == expectedFallbackStages.Length &&
-            Enumerable.Range(0, observedFallback.Count).All(index =>
-                observedFallback[index].Stage == expectedFallbackStages[index].Stage &&
-                observedFallback[index].Block.SequenceEqual(
+        var majorFallback = observedFallback.Where(item =>
+            !item.Stage.StartsWith("c5_", StringComparison.Ordinal) &&
+            !item.Stage.StartsWith("b5_", StringComparison.Ordinal)).ToArray();
+        Check(majorFallback.Length == expectedFallbackStages.Length &&
+            Enumerable.Range(0, majorFallback.Length).All(index =>
+                majorFallback[index].Stage == expectedFallbackStages[index].Stage &&
+                majorFallback[index].Block.SequenceEqual(
                     expectedFallbackStages[index].Block)),
             "Naito source-order stages match Lean certificates");
         for (int index = 1; index <= 7; index++)

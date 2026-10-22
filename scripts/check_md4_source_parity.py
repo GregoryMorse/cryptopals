@@ -1,4 +1,4 @@
-"""Compare all eight corrected-source stage boundaries in Lean, Python, C#.
+"""Compare the corrected-source stage boundaries in Lean, Python, C#.
 
 This is differential evidence for host-to-model refinement, not a formal
 proof of Python runtime semantics or a sampler probability bound.
@@ -23,8 +23,10 @@ def source_words(block: bytes) -> str:
                     for index in range(0, 64, 4))
 
 
-STAGES = ("first_round", "after_a5", "before_c5", "after_c5",
-          "after_b5", "after_a6", "after_d6", "after_c6")
+STAGES = ("first_round", "after_a5", "before_c5",
+          "c5_25", "c5_26", "c5_28", "c5_29", "c5_30", "after_c5",
+          "b5_28", "b5_29", "after_b5",
+          "after_a6", "after_d6", "after_c6")
 
 
 def python_stages(block: bytes) -> list[tuple[str, bytes]]:
@@ -74,6 +76,7 @@ def seed_blocks(random_count: int, structured_bits: int) -> list[bytes]:
 
 def run(random_count: int, structured_bits: int, batch_size: int) -> None:
     seeds = seed_blocks(random_count, structured_bits)
+    correction_outcomes = {stage: [0, 0] for stage in STAGES[3:12]}
     environment = tool_environment()
     environment["LEAN_PATH"] = lean_path()
     subprocess.run(["dotnet", "build", "--no-restore", "CSharp"],
@@ -112,7 +115,14 @@ def run(random_count: int, structured_bits: int, batch_size: int) -> None:
                     if lean_stage != python_stage or lean_stage != csharp_stage:
                         raise AssertionError(f"Stage {STAGES[index]} differs at input {start + offset}")
                 raise AssertionError(f"Source stage mismatch at input {start + offset}")
+            for index in range(3, 12):
+                changed = modeled[index][1] != modeled[index - 1][1]
+                correction_outcomes[STAGES[index]][int(changed)] += 1
     print(f"Lean/Python/C# source parity: {len(seeds)} inputs x {len(STAGES)} stages matched")
+    print("C5/B5 unchanged/changed transitions: " + ", ".join(
+        f"{stage}={unchanged}/{changed}"
+        for stage, (unchanged, changed) in correction_outcomes.items()
+    ))
 
 
 def main() -> None:
