@@ -235,6 +235,19 @@ published-theta premise when the latent pair/accepted-set cardinalities match
 the proved source sets. The remaining host bridge must show that clean pair
 exhaustion is covered by this independent latent table under variable-length
 OS reads.
+[`Rsa39AdaptiveTail.lean`](../lean/Rsa39AdaptiveTail.lean) now proves the
+adaptive retry argument directly on source-shaped failure prefixes. If each
+prime candidate, conditional on all earlier genuine misses, has hit mass at
+least `1/800` of its prefix mass, all `2^17` trials fail with probability at
+most `2^-192`. If each pair round, conditional on earlier genuine rejections,
+has accepted-pair mass at least `3/8`, all 256 rounds fail with probability at
+most `2^-160`. Lean proves the deterministic hit/rejection disjointness and
+combines those conditional laws with the Miller–Rabin and per-call sampler
+premises to obtain total wrong-or-no-key probability `<2^-128`. The focused
+`-M 2048` axiom audit uses only foundational Lean axioms. The two conditional
+hit laws, adaptive witness-sampler probability, Miller–Rabin strong-liar law,
+and abort fault attribution still need derivation from the source's sequential
+independent OS blocks; this theorem does not claim those premises are proved.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
