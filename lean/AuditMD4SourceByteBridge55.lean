@@ -1,0 +1,14 @@
+import MD4SourceByteBridge55
+
+#print axioms Cryptopals.MD4SourceByteBridge55.decode_encode
+#print axioms Cryptopals.MD4SourceByteBridge55.byte_index_in_bounds
+#print axioms Cryptopals.MD4SourceByteBridge55.decode_word_formula
+#print axioms Cryptopals.MD4SourceByteBridge55.encode_injective
+#print axioms Cryptopals.MD4SourceByteBridge55.encode_surjective
+#print axioms Cryptopals.MD4SourceByteBridge55.encode_decode
+#print axioms Cryptopals.MD4SourceByteBridge55.prepare_bytes_reparse
+#print axioms Cryptopals.MD4SourceByteBridge55.prepare_bytes_succeeds
+#print axioms Cryptopals.MD4SourceByteBridge55.prepare_bytes_uses_host_late
+#print axioms Cryptopals.MD4SourceByteBridge55.attempt_bytes_reparse
+#print axioms Cryptopals.MD4SourceByteBridge55.attempt_bytes_sound
+#print axioms Cryptopals.MD4SourceByteBridge55.attempt_bytes_collision
