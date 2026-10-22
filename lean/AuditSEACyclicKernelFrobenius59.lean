@@ -1,0 +1,14 @@
+import SEACyclicKernelFrobenius59
+
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.point_x_fibers
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.map_cyclic_kernel
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.cyclic_kernel_eq_iff
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.mapped_kernel_eq_iff
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.polynomial_descends_of_p_power_coefficients
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.kernel_frobenius_naturality
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.kernel_frobenius_fixed_iff
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.stable_kernel_descends
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.kernel_descends_iff
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.frobenius_power_apply
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.kernel_frobenius_orbit_iff
+#print axioms Cryptopals.SEACyclicKernelFrobenius59.kernel_frobenius_period_iff

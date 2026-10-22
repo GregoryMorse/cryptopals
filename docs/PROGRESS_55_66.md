@@ -1,5 +1,38 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual cyclic-kernel Frobenius, descent and signed eigenvalues
+
+`SEACyclicKernelFrobenius59` proves the x-coordinate fiber property for
+Weierstrass points, generator-independent equality of odd cyclic x-kernels,
+coefficient-map naturality, and exact equality of all coefficient and
+subgroup Frobenius periods. The kernel descends to the prime field exactly
+when its actual cyclic subgroup is Frobenius-stable. These statements do
+not assume an eta-root labeling.
+
+`SEARationalKernelQuotient59` derives full Galois stability from a rational
+kernel, then constructs a smooth base-field quotient target and a genuine
+extension-field Vélu isogeny with exact kernel, degree and separable
+function-field extension. It applies to arbitrary Galois extensions,
+including the algebraic closure; no rational generator or finite-extension
+restriction remains. The isogeny is constructed over the extension, with
+its target proved to descend; descent of the morphism itself is not asserted.
+
+`SEAElkiesDescendedSource59` connects the actual checked retry callbacks to
+that quotient construction, deriving the complete cyclic kernel from the
+accepted source run. Its second endpoint proves that every rational cyclic
+kernel has a nonzero **signed** Frobenius eigenvalue and derives the actual
+curve trace from it, allowing the generator to be nonrational.
+
+All 17 public theorem endpoints compile and their three focused axiom
+audits contain only `propext`, `Classical.choice`, and `Quot.sound`. The
+kernel and quotient modules pass at 2 GiB; the combined checked-source
+module passes at 3 GiB after a real 2 GiB memory-limit failure. All targets
+and audits are registered in Lake and the focused source audit script.
+These discharge kernel geometry and descent sub-obligations of rounds
+16–17. The general-prime **eta fiber equals actual quotient-kernel norm**
+identity is still unproved, so neither parent round is marked closed.
+The current-source published Schoof measurement continues independently.
+
 ## 2026-10-23: Isolated Schoof resource measurement and restartable receipts
 
 `check_schoof_host_routes.py` now launches a fresh worker for every Python

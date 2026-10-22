@@ -1,5 +1,21 @@
 # Set 8 implementation and proof scope
 
+**Actual SEA kernel geometry (2026-10-23):**
+[`SEACyclicKernelFrobenius59`](../lean/SEACyclicKernelFrobenius59.lean)
+proves that an odd cyclic subgroup's monic x-kernel determines the subgroup,
+intertwines every Frobenius iterate, and is defined over the prime field
+exactly when the subgroup is Frobenius-stable.
+[`SEARationalKernelQuotient59`](../lean/SEARationalKernelQuotient59.lean)
+constructs a smooth base-field target and a genuine separable extension-field
+Vélu quotient with exact degree and kernel from a rational kernel polynomial.
+[`SEAElkiesDescendedSource59`](../lean/SEAElkiesDescendedSource59.lean)
+connects the checked accepted retry to that quotient and proves the signed
+eigenvalue/actual-trace law without assuming a rational generator. All 17
+endpoints pass foundational-only axiom audits; the first two modules use
+2 GiB and the combined checked-source module uses 3 GiB. The general-prime
+eta norm/quotient identification and the fast SEA controller remain open;
+the x-kernel orbit theorem does not assert an eta-root interpretation.
+
 **Schoof checkpoint (2026-10-23):** The depth-first memo table is now proved
 equivalent, coefficient for coefficient, to the tagged classical recurrence
 in [`SchoofDivisionMemo`](../lean/SchoofDivisionMemo.lean).

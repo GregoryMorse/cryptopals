@@ -73,8 +73,8 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 13 · 59 | **Closed 2026-10-23 under the agreed mathematical/algorithmic scope.** [`SchoofMemoizedRecurrence`](../lean/SchoofMemoizedRecurrence.lean) proves depth-first cache lookup, recursive child visits, insertion and cache validity for every decreasing recurrence. [`SchoofDivisionMemo`](../lean/SchoofDivisionMemo.lean) instantiates the actual tagged odd/even recurrence, including both repeated child reads in the even branch, parity guards and exact cubic division. It proves fuel stability, success for every valid index, erasure to the uncached evaluator and canonical coefficient equality with classical `preΨ`. [`SchoofMemoizedResidue59`](../lean/SchoofMemoizedResidue59.lean) transports this exact output through monic normalization to the division-free initialized source, then through the unchanged split/retry scan. Existing stateful reciprocal/unit-cache, quotient reduction, torsion-ring and exceptional-point theorems supply the arithmetic part. The memo core passes `-M 2048`; the combined source/geometry bridge uses `-M 3072`. This is algorithmic correspondence, not AST/compiler verification. |
 | 14 · 59 | **Closed 2026-10-23 mathematically for every selected auxiliary prime.** `SchoofMemoizedResidue59.residue_memo_correct` derives each residue from the memoized source scan and actual curve Frobenius, without a proposed residue, order or successful-scan premise. [`SchoofCountReport59`](../lean/SchoofCountReport59.lean) executes that proved source's entire selected-prime prefix, retains each scan's attempt/test counts, proves primality, field-characteristic exclusion and actual residue for every receipt, and sums the per-prime finite budgets. Its automatic report theorem composes the receipts with CRT/Hasse to return the actual cardinality. The general theorem covers all selected primes; no new per-prime numerical certificate family is needed. Focused standard-only axiom audits and host checks include 20 small Schoof executions, 36 fast SEA executions, and independent Python/C# odd-prime Schoof checks over the 31-bit field. |
 | 15 · 59 | **Mathematical composition closed; integration/resource receipt remains open.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the complete published-field source bounds concrete: 16 residues, 33,456 component attempts and 15,941,068 zero-test calls. The mathematical report has no wrong-answer or search-exhaustion outcome. The four independent 128-bit order certificates and the earlier sixteen full host computations remain available. The cached published runs take 1,804–6,021 seconds each, but did not record peak memory, and six supporting source files have changed since that receipt; it must not be relabeled as a fresh current-source execution. Complete the current source/verifier/certificate integration and record honest time/memory evidence without confusing an independent order certificate with execution of the counter. |
-| 16 · 59 SEA | Prove the general-prime finite-field eta-fiber roots, their distinctness, Frobenius action, and identification with actual cyclic-kernel isogenies. The level-three case and several analytic/finite-field bridges exist; the general-prime quotient-equation identification remains open. |
-| 17 · 59 SEA | Discharge the Elkies eigenvalue/trace branch from that genuine isogeny and the checked host modular data, including exceptional fibers and denominator guards. |
+| 16 · 59 SEA | **Actual kernel Frobenius and quotient descent subgates closed 2026-10-23.** `SEACyclicKernelFrobenius59` proves kernel/subgroup equality, coefficient naturality, exact Frobenius periods and prime-field descent iff subgroup stability. `SEARationalKernelQuotient59` constructs the smooth descended target and genuine separable extension-field quotient isogeny with exact degree/kernel, with no rational-generator premise. Still prove the general-prime finite-field **eta**-fiber root/norm identity and its compatibility with those actual quotients. The level-three case is already proved; no general eta identification is inferred from the new x-kernel theorems. |
+| 17 · 59 SEA | **Signed eigenvalue and checked-source quotient subgates closed 2026-10-23.** `SEAElkiesDescendedSource59` proves a rational cyclic kernel supplies a nonzero signed eigenvalue and the actual trace, and connects the actual checked retry to a genuine quotient with descended target. Finish the eta-selected target/recovery link, host modular data, exceptional fibers, denominator guards and accepted/rejected branch integration. The 17 new endpoints pass focused foundational-only axiom audits; core geometry uses 2 GiB, the combined checked-source import uses 3 GiB after a real 2 GiB memory-limit failure. |
 | 18 · 59 SEA | Discharge the Atkin factor-degree/Frobenius-order branch from the genuine finite-field fiber, including nonsplit and exceptional cases; prove its returned trace set contains the actual trace. |
 | 19 · 59 SEA | Refine the explicitly selected fast Python/C# SEA controller, both branches, cache/CRT and termination to those theorems. Compare small, 31-bit and published curves with independent Schoof. The default **independently Schoof-checked** route remains the delivery path until this separate fast route is proved. |
 | 20 · 60 | Refine finite coordinate probing, point lift, actual twist/base orders and host ladder acceptance to the existing Lean predicates for every selected factor; prove no missed accepted seed within each configured `p`-sized scan. |
@@ -101,6 +101,41 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 39.3 · repository | Complete generated axiom batches 86–114 with the same memory and axiom rules. Generated files are not proof receipts until Lean actually exits successfully. |
 | 39.4 · repository | Run `python scripts/check_proofs.py` without a resumed start index and obtain a green complete Lake/static/generated gate. Recheck the full `sorry`/`admit`/custom-`axiom` scan and update the inventory from that command's output. |
 | 40 · release | Run all Python tests, all C# challenge checks, the complete Lean build/audit and cross-language official/parity fixtures. Reconcile [research papers](RESEARCH_PAPERS.md), [reliability](RELIABILITY.md), [Cryptopals errata](CRYPTOPALS_ERRATA.md), Wang/Naito errata and each set guide; add and run an actual GitHub gate before claiming remote validation. |
+
+Challenge 59's current dependency order is the following. These subgates do
+not add rows to the parent-round totals:
+
+1. **15a: current-source integration/resource receipt (running).** Preserve
+   the live isolated Python/C# published counters and their checkpoints;
+   compare all sixteen results with the four independent order certificates.
+   Only a complete passing report with current hashes closes this gate.
+2. **16a: actual kernel geometry (closed).** Distinct subgroup/kernel
+   polynomials, all Frobenius iterates, rationality, Galois stability,
+   descended smooth target, exact quotient degree/kernel and separability.
+   The quotient morphism is constructed over the extension; only its target
+   is asserted to descend here.
+3. **16b: finite-characteristic eta norm (open, next mathematical gate).**
+   Connect `SEAEtaRelationSpecialization.assembledFiber` to the norm over
+   actual cyclic quotient kernels. In particular discharge `norm` and
+   `kernelFrobenius` in `SEAPrimeKernelEta.kernel_eta_retains_curve_trace`.
+   The complex analytic norm and coefficient specialization alone do not
+   supply reduction of the isogeny interpretation to characteristic `p`.
+   Distinctness is required only on the host's accepted squarefree fibers;
+   repeated/exceptional fibers must follow their explicit rejected branches.
+4. **17a: signed kernel geometry (closed).** Rational kernels, including
+   those without rational generators, give the signed eigenvalue/trace law;
+   the checked accepted retry identifies a genuine descended-target quotient.
+5. **17b: eta proposal and source return (open).** Identify the proposed
+   target with that quotient, prove its recovery and guard/exception paths,
+   and compose the current source receipts without new geometric premises.
+6. **18: Atkin integration (open, depends on 16b).** Instantiate actual
+   fiber/Frobenius hypotheses in the existing equal-factor-degree and true
+   trace inclusion theorems; include nonsplit and rejected fibers.
+7. **19: fast-controller integration (open, depends on 17b and 18).**
+   Instantiate per-prime soundness, ordinary witness, cache, matching, CRT
+   and finite completion for the explicitly selected fast route. Compare
+   small, 31-bit and published curves with independent Schoof. Certifying
+   each observation by Schoof does not discharge this fast-route theorem.
 
 Challenge 39 is being closed in the following smaller rounds before advancing
 to row 05. These subdivide row 04; they do not add challenges to the total.

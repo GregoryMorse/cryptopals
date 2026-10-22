@@ -1,0 +1,5 @@
+import SEARationalKernelQuotient59
+
+#print axioms Cryptopals.SEARationalKernelQuotient59.isElliptic_of_baseChange
+#print axioms Cryptopals.SEARationalKernelQuotient59.rational_kernel_galois_stable
+#print axioms Cryptopals.SEARationalKernelQuotient59.rational_kernel_quotient_descends

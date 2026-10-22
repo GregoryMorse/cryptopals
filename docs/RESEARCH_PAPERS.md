@@ -1,5 +1,22 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**SEA kernel geometry (Challenge 59, 2026-10-23).** Actual odd cyclic
+x-kernels now have proved generator independence, coefficient naturality,
+exact Frobenius periods and prime-field descent iff subgroup stability in
+`SEACyclicKernelFrobenius59`. `SEARationalKernelQuotient59` constructs the
+smooth descended target and a genuine separable extension-field Vélu
+quotient with exact kernel and degree. `SEAElkiesDescendedSource59` connects
+checked accepted source callbacks to that quotient and proves the nonzero
+signed-eigenvalue/actual-trace law without a rational-generator premise.
+The 17 focused endpoints pass standard-only axiom audits at 2 GiB, with
+3 GiB needed for the combined source module. This closes concrete pieces
+of Schoof's Elkies-kernel mathematics, **not** the general-prime
+finite-characteristic eta norm. The missing gate remains the connection
+between the computed eta fiber and actual cyclic quotient invariants,
+including its reduction/Frobenius law; see the exact dependency list in
+[remaining gaps](REMAINING_GAPS.md). Target descent is proved; descent of
+the constructed quotient morphism itself is not asserted by these endpoints.
+
 **Current Challenge 39 closure (2026-10-22).** The default fresh 2048-bit
 e=3 source now has a proved total wrong-key OR no-key bound below `2^-128`
 under IID uniform OS bytes and the named published theta estimate.
