@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,236 public theorem declarations in root Lean
+listings, inventories all 31,246 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -156,9 +156,21 @@ size when a root exists (zero otherwise). A kernel-checked modulus-nine
 certificate distinguishes the valid full-base denominator from the
 exceptional totient denominator. All 26 endpoints pass focused `-M 2048`
 builds and standard-only axiom audits; Python RSA and C# Set 5 checks pass.
-These close 04f.4a.1 without assuming a strong-liar count. Local root
-existence, all-factor CRT assembly and the quarter inequality remain in
-04f.4a.2–04f.4b; the total source theorem still exposes `hQuarter`.
+These close 04f.4a.1 without assuming a strong-liar count.
+
+**Challenge 39 explicit local root law (2026-10-22).**
+`Rsa39StrongInvolution` proves uniqueness of a cyclic group's nonidentity
+involution and its subgroup-membership criterion: the subgroup order is
+even. Applied to the power-map image, this gives a root-existence test
+using only integer gcd/division. `Rsa39StrongLocalCutoff` converts that test
+to the exact square-level cutoff. For an odd prime power and odd `d` with
+`p ∤ d`, level `j` contributes `(p-1).gcd(d*2^j)` precisely below
+`(p-1).factorization 2`, otherwise zero. Prime-power repetition is removed
+by a proved coprime-factor gcd identity, and `p ∣ n` excludes `p ∣ d` for
+the source odd part of `n-1`. All ten endpoints pass focused `-M 2048`
+builds and standard-only axiom audits. This closes 04f.4a.2. Complete
+factorization assembly and the quarter inequality remain in
+04f.4a.3–04f.4b; the total source theorem still exposes `hQuarter`.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

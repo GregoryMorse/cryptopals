@@ -123,8 +123,13 @@ counts through products. `Rsa39StrongGroupSource` identifies the actual
 source passing count with that root sum. `Rsa39StrongCrt` proves binary CRT
 transport and the exact prime-power fiber size, conditional only on local
 root existence. All 26 endpoints pass focused axiom audits at `-M 2048`.
-The next obligations are to discharge local negative-one root existence,
-assemble the complete prime-power factorization and prove the quarter
+`Rsa39StrongInvolution` now discharges local negative-one root existence by
+an explicit power-map-image divisibility test. `Rsa39StrongLocalCutoff`
+proves the exact square-level cutoff and removes prime-power repetitions
+from the passing gcd factor. It also proves a prime divisor of `n` cannot
+divide the odd part of `n-1`, so this source condition is not assumed.
+These ten further endpoints pass focused `-M 2048` axiom audits. The next
+obligations are complete prime-power factorization assembly and the quarter
 inequality. No quarter-count premise is used in these new bridge modules.
 
 For the counting route, Damgård, Landrock and Pomerance,

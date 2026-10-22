@@ -1,0 +1,7 @@
+import Rsa39StrongInvolution
+
+#print axioms Cryptopals.Rsa39StrongInvolution.cyclic_involution_unique
+#print axioms Cryptopals.Rsa39StrongInvolution.involution_mem_subgroup_iff_even_card
+#print axioms Cryptopals.Rsa39StrongInvolution.involution_root_exists_iff
+#print axioms Cryptopals.Rsa39StrongInvolution.involution_root_count
+#print axioms Cryptopals.Rsa39StrongInvolution.primePower_minus_one_root_count
