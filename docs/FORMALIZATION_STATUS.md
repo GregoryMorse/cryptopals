@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,078 public theorem declarations in root Lean
+listings, inventories all 31,097 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -21,6 +21,20 @@ bytes and the explicit Rabin/Monier quarter premise. All 19 new endpoints
 pass focused axiom audits with a 2,048 MiB Lean limit. This closes 04c,
 including 04c.4; the source's prime/pair exhaustion bounds and remaining
 mathematical-premise discharge are still required in 04d–04f.
+
+**Challenge 39 candidate escape law (2026-10-22).** `Rsa39CandidateOutput`
+counts every first-accepted residue subset, including the four-to-one
+forced-bit map and bounded-retry abort. `Rsa39SelectedOutputLaw` proves the
+generic IID-byte transfer, measurable output events and relative optional
+stopping law. `Rsa39CandidateOutputLaw` specializes this to the actual
+129-byte/256-attempt candidate sampler: under the explicit prime-population
+lower bound derived in `Rsa39PrimeBands`, successful non-prime-core output
+has probability `≤799/800`, while eligible-prime hit or abort has probability
+`≥1/800`. The adaptive conditional version retains a named past-byte prefix
+premise. The source's full candidate-history causality and exhaustion-event
+coverage remain open in 04d.2–04d.3. All 19 endpoints pass focused axiom
+audits at `-M 2048`; one concrete-space proof attempt exceeded that limit
+and was replaced with the passing generic proof.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

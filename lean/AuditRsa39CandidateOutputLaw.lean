@@ -1,0 +1,10 @@
+import Rsa39CandidateOutputLaw
+
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.candidateEscape_iff_not_miss
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.candidateMiss_iff_selected
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.candidateMiss_event_eq_selected
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.candidateMiss_measurable
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.fixed_candidate_miss_probability
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.fixed_candidate_escape_probability
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.stopped_optional_candidate_miss_probability_on
+#print axioms Cryptopals.Rsa39CandidateOutputLaw.stopped_optional_candidate_escape_probability_on

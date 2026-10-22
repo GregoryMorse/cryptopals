@@ -1,0 +1,6 @@
+import Rsa39SelectedOutputLaw
+
+#print axioms Cryptopals.Rsa39SelectedOutputLaw.selectedOutput_iff_raw
+#print axioms Cryptopals.Rsa39SelectedOutputLaw.selectedOutput_measurable
+#print axioms Cryptopals.Rsa39SelectedOutputLaw.fixed_selectedOutput_probability
+#print axioms Cryptopals.Rsa39SelectedOutputLaw.stopped_optional_selectedOutput_probability_on

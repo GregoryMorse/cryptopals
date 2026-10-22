@@ -36,7 +36,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,078 public theorems, 15,997 statically listed and 15,081
+inventory is 31,097 public theorems, 16,016 statically listed and 15,081
 requiring 115 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -104,7 +104,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
 | 04b | **Closed 2026-10-22.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget, no-repeat property, source abort attribution and optional stopped-offset IID-byte law are proved. `Rsa39SlotSelector` now instantiates the finite per-slot selector from the Python/C# source-shaped trace, proves every selector fiber is prefix-determined, and derives `≤2^-256` for each visited slot and `≤2^-222` for their union. Python RSA-focused tests and C# Set 5 checks pass; focused Lean axiom audits pass with `-M 2048`. |
 | 04c | **Closed 2026-10-22 under the named Rabin/Monier quarter premise.** `Rsa39MillerRabinSource` equates the source square loop with the strong probable-prime predicate; `Rsa39WitnessTable` transfers the quarter premise to the source interval. Genuine primes pass every successful in-range witness/recheck. The completed 04c.1–04c.4 bridge connects accepted factors, including abandoned pair rounds, to 80 actual selected passing calls, proves prefix causality, and mixes over adaptively selected moduli. The finite candidate union is `≤2^-134`. `Rsa39ReportedKeySound` proves prime reported factors imply the width, distinctness, e=3 and all-message RSA postconditions. `Rsa39RecheckAbort` attributes actual interpreter recheck aborts to an accepted composite or sampler exhaustion. `Rsa39SourceClassificationFault` combines wrong reports, all recheck aborts and all sampler faults at `≤2^-134 + 2^-222 < 2^-133`, counting the shared composite event once. Focused `-M 2048` builds and axiom audits pass. Prime/pair exhaustion and discharge of remaining mathematical premises remain in 04d–04f. |
-| 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
+| 04d | **In progress.** `Rsa39CandidateOutput` proves exact first-accepted subset counting and transfers the theta-backed prime population to the real candidate residues. `Rsa39SelectedOutputLaw` transfers this count through the byte interpreter without unfolding huge concrete finite spaces. `Rsa39CandidateOutputLaw` proves the actual 129-byte/256-attempt sampler has miss probability `≤799/800` and prime-hit-or-abort probability `≥1/800`, including the relative adaptive-cursor law under a past-byte prefix premise. All 19 new endpoints pass focused `-M 2048` axiom audits. Remaining: discharge that premise for the complete actual candidate history and prove source exhaustion is covered by the full missed-prime prefix or a separately charged fault. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
 | 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
 
@@ -117,6 +117,9 @@ row 04; they do not change the 40-row repository count. The next gate is 04d.
 | 04c.2 | **Closed 2026-10-22.** `Rsa39AnswerSegment` proves every value of a reported 80-answer segment occurred at the next consecutive source step and equals that step's actual bounded-sampler result. `Rsa39ReportedWitnessRun` combines this with both reported-key origins, derives live round/trial bounds, identifies all 160 selected finite witness slots and byte cursors, and proves the eightieth-result phase transitions. `Rsa39PairReadyTrace` proves a reported pair passed the source's distinct/full-width test. Focused `-M 2048` axiom audits cover all three modules. |
 | 04c.3 | **Closed 2026-10-22.** `Rsa39ReportedPassingSlots` proves a false-prime report contains an actual 80-slot passing run for a composite factor, with the exact source sampler specification in every event. `Rsa39SelectedSlotOrder` and `Rsa39PassingPrefixCausal` prove earlier passing calls are determined by bytes before a later selected call's cursor. `Rsa39QuarterSelected` packages the adaptively chosen modulus and its quarter certificate in a finite selector; `Rsa39QuarterPrefixLaw` proves its 80-call event has probability `≤2^-160` for each candidate slot under IID uniform OS bytes. `Rsa39FalsePrimeUnion` covers any observation time and all `2^26` candidate slots, yielding `≤2^-134` for a false-prime report under the named Rabin/Monier quarter premise. Focused `-M 2048` axiom audits pass. |
 | 04c.4 | **Closed 2026-10-22.** `Rsa39AcceptedComposite` generalizes the eighty-call bridge from final reports to every retained accepted factor, even in an abandoned pair round. Its union over candidate slots is `≤2^-134` under IID uniform OS bytes and the named strong-liar quarter premise. `Rsa39RecheckComposite` proves an in-range sampled recheck cannot reject a genuine prime. `Rsa39RecheckAbort` proves actual byte-interpreter recheck aborts imply an earlier accepted composite or a visited sampler fault. `Rsa39SourceClassificationFault` covers all unsound reports, recheck aborts and sampler exhaustion with `≤2^-134 + 2^-222 < 2^-133`, without separate charges for report/recheck errors. `Rsa39ReportedKeySound` proves all-message RSA correctness for a reported prime pair. All 19 new public endpoints pass focused `-M 2048` builds and axiom audits. |
+| 04d.1 | **Closed 2026-10-22.** Prove exact bounded-candidate output counting, fixed-source `≤799/800` miss and `≥1/800` prime-hit-or-abort laws, and their optional adaptive-cursor relative forms under a named past-byte conditioning premise. Generic finite-space proofs avoid a concrete-universe kernel expansion; all final builds and focused audits pass at `-M 2048`. |
+| 04d.2 | **Next.** Define the source's missed-prime prefix using actual selected candidate calls with the exact candidate sampler specification. Prove earlier candidate results depend only on bytes consumed before the next selected candidate, discharge every selected-prefix fiber premise, and derive the `≤(799/800)^k` bound for each round/side without any factor for candidate words, cursors or observation times. |
+| 04d.3 | Prove an actual clean prime-search cap exhaustion implies all `2^17` candidate calls occurred and missed eligible prime cores. Use genuine-prime witness completeness to exclude rejection of a sampled eligible prime, attribute sampler aborts separately, and take the finite union over the 512 source prime searches at `≤2^-183`. This closes 04d and leaves 04e then 04f. |
 
 Round 04b now also has an exact byte-to-word bridge:
 [`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) proves the manual
@@ -140,8 +143,8 @@ with the addressed raw-table event;
 and prefix-determined adaptive-call `≤2^-256` bounds directly from IID OS
 bytes. All focused Lean audits pass under `-M 2048`. The nested source trace
 is developed in the controllers below; visited-call budgeting and abort
-attribution remain open. The global Challenge 39 guarantee remains
-conditional on that trace and 04c–04e.
+attribution are now closed by 04b and 04c.4. The global Challenge 39
+guarantee still requires 04d–04f and the named mathematical premises.
 [`Rsa39AdaptiveCursorTrace.lean`](../lean/Rsa39AdaptiveCursorTrace.lean)
 also proves that a source-shaped sampler's result is determined by bytes
 actually consumed and that any deterministic sequence of such calls has
@@ -154,9 +157,9 @@ candidate draw, lazy witness sequence and early stop under an abstract
 deterministic witness verdict. It proves no more than 81 call slots, the
 candidate/witness widths and upper-half witness bounds, exact existing
 `candidateCallIndex` tags, and a measurable past-byte event for each tagged
-call. The outer composition is detailed below. Round 04c must replace the abstract witness verdict
-with the actual modular-exponentiation Miller–Rabin algorithm and its
-quantitative error law.
+call. The outer composition is detailed below. Round 04c replaces the
+abstract witness verdict with the actual modular-exponentiation
+Miller–Rabin algorithm and its quantitative law under the quarter premise.
 [`Rsa39PrimeController.lean`](../lean/Rsa39PrimeController.lean) now composes
 candidate iterations into one capped prime search and proves its early
 stopping, slot identity, past-byte measurability, and that an outer abort
@@ -193,9 +196,10 @@ stopping offset. [`Rsa39SlotSelector.lean`](../lean/Rsa39SlotSelector.lean)
 constructs the finite per-slot selector, identifies its fibers with the
 controller's prefix-determined call events, and proves the actual
 source-shaped sampler failure bound `≤2^-222` after the indexed union.
-This closes 04b under the independent-uniform-OS-byte model; 04c–04f still
-need the Miller–Rabin, prime, pair and final failure-event coupling.
-Round 04c continues in
+This closes 04b under the independent-uniform-OS-byte model. The
+Miller–Rabin and recheck coupling is closed in 04c; 04d–04f still need
+the prime, pair and final wrong-or-no-key coupling.
+The Round 04c proof starts in
 [`Rsa39MillerRabinSource.lean`](../lean/Rsa39MillerRabinSource.lean):
 the manual power-of-two stripping, modular exponentiation and early-exit
 square chain now have source-to-strong-test proofs. The full-range published
@@ -212,10 +216,10 @@ relative prefix law are now in `Rsa39FirstAcceptedLabel`, `Rsa39CursorOutput`,
 trace equalities, `Rsa39WitnessPrefixTail` gives the conditional 80-witness
 `2^-160` tail. `Rsa39SourceWitnessStep` proves the exact prime-phase
 continuation/`.found` transition has the same fixed and adaptive passing
-event, using the source's 128-byte mask branches. The actual controller must
-assemble those per-call fibers into candidate-wide passing-prefix events,
-prove their next-call equalities, and establish per-slot failure-event
-inclusion, including sampler aborts. The published
+event, using the source's 128-byte mask branches. The later 04c.1–04c.4
+modules assemble those per-call fibers into candidate-wide passing-prefix
+events, prove their next-call equalities, and establish per-slot
+failure-event inclusion, including sampler aborts. The published
 Rabin/Monier strong-liar quarter count remains a named premise on this route.
 `Rsa39KeyPhasePrefix` proves that a concrete selected key-controller slot
 and any predicate of its current phase form a measurable event of the prior
@@ -223,8 +227,8 @@ OS bytes. `Rsa39OptionalRelative` and `Rsa39OptionalWitness` now retain the
 relative quarter bound when a candidate is screened out or a witness slot is
 skipped; `Rsa39OptionalWitnessPrefixTail` composes 80 actual source-phase
 success transitions to `2^-160` under explicit passing-prefix/next-call
-equalities. The controller-wide event equality and report inclusion are the
-remaining 04c bridge.
+equalities. The controller-wide event equality and report inclusion are
+discharged by the completed 04c.1–04c.4 bridge.
 `Rsa39KeyWitnessTransition` now proves the actual key controller's local
 next-call equality in both directions for nonfinal first- and second-prime
 witnesses: after the bounded byte sampler, the next ordinal appears exactly
@@ -234,9 +238,9 @@ and records both `FromPrimes` recheck transitions. `Rsa39SlotSelector` now
 constructs a unique finite selected choice from every live tagged call.
 The first/second-prime transition theorems use it to prove a passing nonfinal
 witness produces the next selected source slot at step `steps+1`, with its
-cursor equal to the sampler's actual consumed-byte cursor. The remaining
-step is to assemble the 80 indexed transitions into each candidate's
-passing-prefix event and establish candidate-wide failure-event inclusion.
+cursor equal to the sampler's actual consumed-byte cursor. The subsequent
+run, origin and union modules assemble the 80 indexed transitions into each
+candidate's passing-prefix event and establish failure-event inclusion.
 `Rsa39WitnessLog` now proves that a prime-search `.found` phase has 80
 passing witness results in one contiguous segment of the actual sampler
 answer list. `Rsa39KeyWitnessLog` retains both 80-witness passing lists
@@ -245,7 +249,8 @@ as contiguous segments of the full key-generation answer list, certifies
 that both candidate words passed the source screen, and erases
 exactly to the existing key controller. These are deterministic source-trace
 certificates; the indexed OS-byte probability event, sampler-abort charge,
-and report inclusion remain open in 04c. `Rsa39KeyWitnessSlots` ties each
+and report inclusion are supplied by the later 04c.1–04c.4 modules.
+`Rsa39KeyWitnessSlots` ties each
 live witness prefix to its finite selected call slot and exact byte cursor,
 then proves source-step and cursor succession after a passing nonfinal call.
 `Rsa39WitnessRun` composes all 80 selected ordinals and adaptive cursors in

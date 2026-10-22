@@ -43,8 +43,9 @@ The proof-only
 `Rsa39WitnessLog` exposes 80 actual contiguous passing
 prime-search answers, while `Rsa39KeyWitnessLog` carries two 80-witness
 passing segments in the full key-generation answer list to a reported key,
-with exact controller erasure. This does not replace the Rabin/Monier premise
-or discharge the adaptive OS-byte event assembly. The reported candidates
+with exact controller erasure. This does not replace the Rabin/Monier premise;
+the later selected-slot and union modules discharge the adaptive OS-byte
+assembly for the eighty-witness events. The reported candidates
 are now proved to have passed the source screen. `Rsa39KeyWitnessSlots`
 maps each live witness prefix to the finite selected slot and byte cursor,
 and proves a passing nonfinal sample advances exactly one source call and
@@ -58,8 +59,16 @@ and `Rsa39PairReadyTrace` certifies the source's pair test.
 Rabin/Monier quarter premise with IID uniform OS bytes to prove a
 `≤2^-134` false-prime report bound across all `2^26` candidate slots and
 all observation times, without multiplying by possible candidate words.
-The prime/pair escape laws and total host failure-event
-composition also remain open. Thus this does not yet certify the complete
+`Rsa39AcceptedComposite` extends this bound to retained factors from
+abandoned pair rounds, and `Rsa39RecheckAbort` attributes actual source
+recheck aborts to that event or sampler exhaustion. The combined unsound
+report/recheck/sampler budget is `≤2^-134 + 2^-222 < 2^-133`, counting the
+shared accepted-composite event once. `Rsa39CandidateOutputLaw` now proves
+the actual bounded candidate sampler's `≥1/800` prime-hit-or-abort law,
+including a relative adaptive version with an explicit past-byte prefix
+premise. Complete source candidate-history causality, prime/pair exhaustion
+coverage and total host failure-event composition remain open in 04d–04f.
+Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.

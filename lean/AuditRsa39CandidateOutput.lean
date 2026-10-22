@@ -1,0 +1,9 @@
+import Rsa39CandidateOutput
+
+#print axioms Cryptopals.Rsa39CandidateOutput.raw_selected_fraction
+#print axioms Cryptopals.Rsa39CandidateOutput.uniform_raw_selected_fraction
+#print axioms Cryptopals.Rsa39CandidateOutput.sampleLoop_selected_iff
+#print axioms Cryptopals.Rsa39CandidateOutput.nonPrimeResidues_iff
+#print axioms Cryptopals.Rsa39CandidateOutput.nonPrimeResidues_below
+#print axioms Cryptopals.Rsa39CandidateOutput.nonPrimeResidues_fraction
+#print axioms Cryptopals.Rsa39CandidateOutput.uniform_candidate_nonprime_probability
