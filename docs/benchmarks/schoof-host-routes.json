@@ -1,8 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-22T22:38:55.589383+00:00",
+  "recordedAtUtc": "2026-10-22T23:02:36.970949+00:00",
   "scope": "Independent runtime executions; expected orders are used only to check returned results. Compiler verification and probability proofs are separate gates.",
+  "measurement": "One fresh process per route; peakWorkingSetBytes is the OS process high-water mark including interpreter/runtime overhead. seconds times the counter; processWallSeconds also includes process startup.",
   "published": false,
   "sourceSha256": {
+    "scripts/check_schoof_host_routes.py": "6766e51d59abf286b6657d419f8c4b28d4b34d503c9d7bbe9b61ab50df208111",
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
     "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
@@ -18,7 +21,7 @@
     "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
     "CSharp/Runner.cs": "286001ea4d131c5ab30c96b2d5bc2eedc7c386074dc7c6bfc7c8ef110f973a6c"
   },
-  "testedAssemblySha256": "1e27e2b098e8f5802e1fdbf93bd69add65f5352719abe105c5cfe1b844a32472",
+  "testedAssemblySha256": "e4235d7055ecf69668c507609c67224b83b9203055016974cc23b292494ef66a",
   "passed": true,
   "cases": [
     {
@@ -45,7 +48,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.006
+          "seconds": 0.007636800000909716,
+          "peakWorkingSetBytes": 26443776,
+          "processWallSeconds": 0.189
         },
         "odd": {
           "order": "6",
@@ -61,14 +66,13 @@
               "value": 0
             }
           ],
-          "seconds": 0.006
+          "seconds": 0.0057895000209100544,
+          "peakWorkingSetBytes": 26255360,
+          "processWallSeconds": 0.17
         }
       },
       "csharp": {
         "default": {
-          "field": "5",
-          "a": "0",
-          "b": "1",
           "order": "6",
           "trace": "0",
           "modulus": "42",
@@ -86,12 +90,11 @@
               "value": 0
             }
           ],
-          "seconds": 0.192
+          "seconds": 0.0294482,
+          "peakWorkingSetBytes": 31297536,
+          "processWallSeconds": 0.135
         },
         "odd": {
-          "field": "5",
-          "a": "0",
-          "b": "1",
           "order": "6",
           "trace": "0",
           "modulus": "21",
@@ -105,7 +108,9 @@
               "value": 0
             }
           ],
-          "seconds": 0.123
+          "seconds": 0.0283793,
+          "peakWorkingSetBytes": 31215616,
+          "processWallSeconds": 0.135
         }
       }
     },
@@ -133,7 +138,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.005
+          "seconds": 0.005002600024454296,
+          "peakWorkingSetBytes": 26673152,
+          "processWallSeconds": 0.178
         },
         "odd": {
           "order": "5",
@@ -149,14 +156,13 @@
               "value": 3
             }
           ],
-          "seconds": 0.005
+          "seconds": 0.004864300019107759,
+          "peakWorkingSetBytes": 26947584,
+          "processWallSeconds": 0.167
         }
       },
       "csharp": {
         "default": {
-          "field": "7",
-          "a": "1",
-          "b": "1",
           "order": "5",
           "trace": "3",
           "modulus": "30",
@@ -174,12 +180,11 @@
               "value": 3
             }
           ],
-          "seconds": 0.128
+          "seconds": 0.02678,
+          "peakWorkingSetBytes": 30322688,
+          "processWallSeconds": 0.122
         },
         "odd": {
-          "field": "7",
-          "a": "1",
-          "b": "1",
           "order": "5",
           "trace": "3",
           "modulus": "15",
@@ -193,7 +198,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.112
+          "seconds": 0.0261793,
+          "peakWorkingSetBytes": 30474240,
+          "processWallSeconds": 0.133
         }
       }
     },
@@ -221,7 +228,9 @@
               "value": 3
             }
           ],
-          "seconds": 0.006
+          "seconds": 0.006260499998461455,
+          "peakWorkingSetBytes": 26935296,
+          "processWallSeconds": 0.186
         },
         "odd": {
           "order": "14",
@@ -241,14 +250,13 @@
               "value": 5
             }
           ],
-          "seconds": 0.024
+          "seconds": 0.022720100008882582,
+          "peakWorkingSetBytes": 27058176,
+          "processWallSeconds": 0.199
         }
       },
       "csharp": {
         "default": {
-          "field": "11",
-          "a": "1",
-          "b": "1",
           "order": "14",
           "trace": "-2",
           "modulus": "30",
@@ -266,12 +274,11 @@
               "value": 3
             }
           ],
-          "seconds": 0.148
+          "seconds": 0.0281182,
+          "peakWorkingSetBytes": 31506432,
+          "processWallSeconds": 0.122
         },
         "odd": {
-          "field": "11",
-          "a": "1",
-          "b": "1",
           "order": "14",
           "trace": "-2",
           "modulus": "105",
@@ -289,7 +296,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.143
+          "seconds": 0.0463341,
+          "peakWorkingSetBytes": 35647488,
+          "processWallSeconds": 0.153
         }
       }
     },
@@ -321,7 +330,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.028
+          "seconds": 0.027405399945564568,
+          "peakWorkingSetBytes": 26951680,
+          "processWallSeconds": 0.203
         },
         "odd": {
           "order": "96",
@@ -341,14 +352,13 @@
               "value": 6
             }
           ],
-          "seconds": 0.026
+          "seconds": 0.026573200011625886,
+          "peakWorkingSetBytes": 26456064,
+          "processWallSeconds": 0.202
         }
       },
       "csharp": {
         "default": {
-          "field": "101",
-          "a": "2",
-          "b": "3",
           "order": "96",
           "trace": "6",
           "modulus": "210",
@@ -370,12 +380,11 @@
               "value": 6
             }
           ],
-          "seconds": 0.159
+          "seconds": 0.0476653,
+          "peakWorkingSetBytes": 35004416,
+          "processWallSeconds": 0.146
         },
         "odd": {
-          "field": "101",
-          "a": "2",
-          "b": "3",
           "order": "96",
           "trace": "6",
           "modulus": "105",
@@ -393,7 +402,9 @@
               "value": 6
             }
           ],
-          "seconds": 0.13
+          "seconds": 0.0476262,
+          "peakWorkingSetBytes": 34996224,
+          "processWallSeconds": 0.145
         }
       }
     },
@@ -425,7 +436,9 @@
               "value": 5
             }
           ],
-          "seconds": 0.038
+          "seconds": 0.04483509995043278,
+          "peakWorkingSetBytes": 26456064,
+          "processWallSeconds": 0.21
         },
         "odd": {
           "order": "1068",
@@ -449,14 +462,13 @@
               "value": 8
             }
           ],
-          "seconds": 0.261
+          "seconds": 0.24779180000768974,
+          "peakWorkingSetBytes": 26628096,
+          "processWallSeconds": 0.435
         }
       },
       "csharp": {
         "default": {
-          "field": "1009",
-          "a": "2",
-          "b": "3",
           "order": "1068",
           "trace": "-58",
           "modulus": "210",
@@ -478,12 +490,11 @@
               "value": 5
             }
           ],
-          "seconds": 0.229
+          "seconds": 0.0518781,
+          "peakWorkingSetBytes": 37232640,
+          "processWallSeconds": 0.148
         },
         "odd": {
-          "field": "1009",
-          "a": "2",
-          "b": "3",
           "order": "1068",
           "trace": "-58",
           "modulus": "1155",
@@ -505,9 +516,12 @@
               "value": 8
             }
           ],
-          "seconds": 0.294
+          "seconds": 0.1837589,
+          "peakWorkingSetBytes": 47579136,
+          "processWallSeconds": 0.282
         }
       }
     }
-  ]
+  ],
+  "resumedFromUtc": "2026-10-22T23:02:06.680868+00:00"
 }

@@ -1,5 +1,18 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Isolated Schoof resource measurement and restartable receipts
+
+`check_schoof_host_routes.py` now launches a fresh worker for every Python
+and C# route, records the OS process peak working set and both computation
+and process wall time, and checkpoints each finished route. The counting
+workers receive only field/curve coefficients; expected orders remain in the
+parent comparison. Source and measured-assembly hashes guard resumed runs.
+Only a complete passing run replaces the committed report. All twenty small
+executions pass, with peak working sets of 27,058,176 bytes (Python) and
+47,579,136 bytes (C#); a matching resume also passes without repeating counts.
+The published sixteen-execution measurement is the next resource receipt;
+these small measurements are not substituted for it.
+
 ## 2026-10-23: Memoized Schoof recurrence and complete scan reports
 
 Added `SchoofMemoizedRecurrence`, `SchoofDivisionMemo`,

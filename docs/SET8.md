@@ -19,6 +19,17 @@ the complete bound to all smooth curves over the published field: exactly
 zero-test calls. The report theorem rules out both wrong answers and search
 exhaustion in this finite model. It does not assign an OS time/RAM cap.
 
+The host benchmark now runs each counter in a fresh process and records both
+counter time, process wall time and the OS peak working set, including runtime
+overhead. Python uses [`GetProcessMemoryInfo`](https://learn.microsoft.com/en-us/windows/win32/psapi/process-memory-usage-information)
+on Windows and `getrusage` on Unix; C# uses `Process.PeakWorkingSet64`.
+Run `python scripts/check_schoof_host_routes.py --published` for all sixteen
+published-curve executions. Progress is checkpointed after each route under
+`outputs/benchmarks`; `--published --resume` accepts only matching source and
+assembly hashes. The previous committed report is replaced only after every
+new comparison passes. Memory is a process high-water measurement, not a
+bound on allocation or a proof of portability to every machine.
+
 **SEA checkpoint (2026-10-21):** Challenge 59's default Python and C#
 counting path is the certified one: it checks every selected-prime observation
 against independent manual Schoof, completes with exact CRT, and verifies the
