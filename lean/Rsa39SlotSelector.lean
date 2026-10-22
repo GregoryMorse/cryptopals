@@ -11,6 +11,7 @@ namespace Cryptopals.Rsa39SlotSelector
 
 open Cryptopals.Rsa39AdaptiveCursorTrace
 open Cryptopals.Rsa39ObservedAbort
+open Cryptopals.Rsa39ExecutionOrder
 open Cryptopals.Rsa39KeyController
 open Cryptopals.Rsa39SamplerCallSchedule
 open Cryptopals.Rsa39EventBudget
@@ -194,6 +195,67 @@ theorem finiteHM_valid (spec : FiniteSpec) :
     obtain ⟨H, M, hRaw, hMask, hH, hM, hLower, hUpper⟩ :=
       spec.property
     exact ⟨(H, M), hRaw, hMask, hH, hM, hLower, hUpper⟩)
+
+/-- A live tagged call has exactly one finite optional slot choice. This
+exposes its source step, consumed-byte cursor and sampler specification for
+later witness-transition and failure-event refinements. -/
+theorem selectedSlot_of_live_tag {Ω : Type*}
+    (passes : Nat → Nat → Bool) (bytes : Nat → Ω → Fin 256)
+    (slot : CallSlot) (ω : Ω) (steps : Nat) (spec : CallSpec)
+    (hSteps : steps < 2^34)
+    (hTag : tagKey passes
+      (runStateAt passes (fun index => bytes index ω) steps) =
+        some (slot, spec)) :
+    ∃ choice : SlotChoice,
+      selectedSlot passes bytes slot ω = some choice ∧
+      choice.1.val = steps ∧
+      choice.2.1.val =
+        (runStateAt passes (fun index => bytes index ω) steps).cursor ∧
+      choice.2.2.toCallSpec = spec := by
+  let state := runStateAt passes (fun index => bytes index ω) steps
+  let finiteSpec := finiteSpecOfTag passes state slot spec hTag
+  let choice : SlotChoice :=
+    (⟨steps, hSteps⟩,
+      ⟨state.cursor, tagged_cursor_lt passes
+        (fun index => bytes index ω) steps hSteps⟩,
+      finiteSpec)
+  refine ⟨choice, ?_, rfl, rfl,
+    finiteSpecOfTag_eq passes state slot spec hTag⟩
+  apply (selectedSlot_eq_some_iff passes bytes slot ω choice).2
+  have hFiniteSpec : finiteSpec.toCallSpec = spec :=
+    finiteSpecOfTag_eq passes state slot spec hTag
+  refine ⟨?_, rfl⟩
+  change tagKey passes state =
+    some (slot, finiteSpec.toCallSpec)
+  rw [hFiniteSpec]
+  exact hTag
+
+/-- Any observed key-controller tag lies within the finite call budget and
+therefore has a corresponding selected slot without a separate step premise. -/
+theorem selectedSlot_of_tag {Ω : Type*}
+    (passes : Nat → Nat → Bool) (bytes : Nat → Ω → Fin 256)
+    (slot : CallSlot) (ω : Ω) (steps : Nat) (spec : CallSpec)
+    (hTag : tagKey passes
+      (runStateAt passes (fun index => bytes index ω) steps) =
+        some (slot, spec)) :
+    ∃ choice : SlotChoice,
+      selectedSlot passes bytes slot ω = some choice ∧
+      choice.1.val = steps ∧
+      choice.2.1.val =
+        (runStateAt passes (fun index => bytes index ω) steps).cursor ∧
+      choice.2.2.toCallSpec = spec := by
+  have hSteps : steps < 2^34 := by
+    by_contra hTooLate
+    have hBudget : 2^34 ≤ steps := by omega
+    have hNone : tagKey passes
+        (runStateAt passes (fun index => bytes index ω) steps) =
+          none := by
+      exact no_key_call_after_budget passes
+        (fun index => bytes index ω) sourceStart steps hBudget
+    rw [hNone] at hTag
+    cases hTag
+  exact selectedSlot_of_live_tag passes bytes slot ω steps spec
+    hSteps hTag
 
 /-- The genuine source-level abort event at any fixed candidate, witness,
 or recheck slot has the same `2^-256` bound as one stopped sampler. The

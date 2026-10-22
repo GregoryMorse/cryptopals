@@ -37,7 +37,9 @@ The exact Rabin/Monier strong-liar count remains a named published-theorem
 premise. The concrete key-controller phase at each selected slot is proved
 past-byte measurable. The optional 80-call source-phase tail is bounded by
 `2^-160` under explicit passing-prefix event equalities. The concrete
-whole-controller trace must supply those equalities; prime/pair escape laws
+controller now has exact nonfinal next-call and final-witness phase
+equalities, with actual next-slot selection and consumed-cursor propagation;
+these still need assembly over 80 finite slot indices. Prime/pair escape laws
 and total host failure-event composition also remain open. Thus this does
 not yet certify the complete fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

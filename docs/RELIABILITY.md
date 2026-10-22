@@ -395,6 +395,13 @@ the selected call is absent. `Rsa39OptionalWitnessPrefixTail` then gives the
 80-step `2^-160` tail for optional source-phase transitions under explicit
 controller event equalities. The whole-controller trace still must supply
 those equalities before the fresh-key claim closes.
+`Rsa39KeyWitnessTransition` proves the local source-controller equality
+behind the nonfinal next-call event for both prime searches, including the
+variable byte cursor. It separately proves the eightieth successful witness
+changes controller phase, and records both recheck transitions. It now also
+proves a passing nonfinal witness yields the next finite selected slot at
+exactly the next source step and the actual consumed-byte cursor. The 80-step
+indexed event assembly and final wrong-report event are still open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

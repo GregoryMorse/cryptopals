@@ -7,5 +7,9 @@ import Rsa39SlotSelector
 #print axioms Cryptopals.Rsa39SlotSelector.visitChoice_eq_taggedNextCall
 #print axioms Cryptopals.Rsa39SlotSelector.selectedSlot_fiber_is_prefix
 #print axioms Cryptopals.Rsa39SlotSelector.finiteHM_valid
+
+#print axioms Cryptopals.Rsa39SlotSelector.selectedSlot_of_live_tag
+
+#print axioms Cryptopals.Rsa39SlotSelector.selectedSlot_of_tag
 #print axioms Cryptopals.Rsa39SlotSelector.slotSamplerFault_probability
 #print axioms Cryptopals.Rsa39SlotSelector.observedSamplerFault_probability
