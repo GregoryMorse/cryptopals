@@ -53,8 +53,12 @@ explicit sampler-result premises. `Rsa39WitnessOrigin` locates both reported
 run starts; `Rsa39AnswerPrefix` and `Rsa39AnswerSegment` identify their 80
 consecutive actual sampler results. `Rsa39ReportedWitnessRun` therefore
 certifies all 160 selected source slots and byte cursors from a reported key,
-and `Rsa39PairReadyTrace` certifies the source's pair test. The adaptive
-indexed-event union, prime/pair escape laws, and total host failure-event
+and `Rsa39PairReadyTrace` certifies the source's pair test.
+`Rsa39QuarterPrefixLaw` and `Rsa39FalsePrimeUnion` now combine the named
+Rabin/Monier quarter premise with IID uniform OS bytes to prove a
+`≤2^-134` false-prime report bound across all `2^26` candidate slots and
+all observation times, without multiplying by possible candidate words.
+The prime/pair escape laws and total host failure-event
 composition also remain open. Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

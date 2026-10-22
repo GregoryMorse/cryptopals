@@ -427,8 +427,12 @@ factor's actual 80 selected passing calls. `Rsa39PassingPrefixEvent` matches
 their next-prefix event to the source transition. `Rsa39SelectedSlotOrder`
 and `Rsa39PassingPrefixCausal` prove the required past-byte fibers and give
 `≤2^-160` for one fixed candidate and word under the published quarter
-premise. Mixing over the adaptively selected word and taking the finite-slot
-union remain open.
+premise. `Rsa39QuarterSelected` and `Rsa39QuarterPrefixLaw` mix over the
+adaptively selected word at no extra factor; `Rsa39FalsePrimeUnion` takes
+the `2^26` candidate-slot union and proves a false-prime report at any
+observation time has probability `≤2^-134`. This remains conditional on
+IID uniform OS bytes and the named Rabin/Monier strong-liar quarter premise.
+Abort and whole-source failure accounting remain open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

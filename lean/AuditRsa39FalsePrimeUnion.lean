@@ -1,0 +1,4 @@
+import Rsa39FalsePrimeUnion
+
+#print axioms Cryptopals.Rsa39FalsePrimeUnion.false_prime_report_covered
+#print axioms Cryptopals.Rsa39FalsePrimeUnion.false_prime_report_probability

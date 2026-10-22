@@ -1,0 +1,9 @@
+import Rsa39QuarterPrefixLaw
+
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPrefix_zero
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPrefix_succ
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPassingSlot_causal
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPrefix_causal
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.selected_quarterPrefix_fiber_is_prefix
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPrefix_next_event
+#print axioms Cryptopals.Rsa39QuarterPrefixLaw.quarterPrefix_eighty_probability

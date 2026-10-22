@@ -1,0 +1,9 @@
+import Rsa39QuarterSelected
+
+#print axioms Cryptopals.Rsa39QuarterSelected.quarterFilter_of_some
+#print axioms Cryptopals.Rsa39QuarterSelected.quarterFilter_some_source
+#print axioms Cryptopals.Rsa39QuarterSelected.selectedQuarterSlot_of_selected
+#print axioms Cryptopals.Rsa39QuarterSelected.selectedQuarterSlot_source
+#print axioms Cryptopals.Rsa39QuarterSelected.quarterEligible_of_word
+#print axioms Cryptopals.Rsa39QuarterSelected.passingSlot_implies_quarterPassingSlot
+#print axioms Cryptopals.Rsa39QuarterSelected.passingRun_implies_quarterPrefix

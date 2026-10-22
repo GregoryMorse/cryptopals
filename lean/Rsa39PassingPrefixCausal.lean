@@ -82,6 +82,103 @@ theorem selected_slot_causal
   rw [← hState]
   exact hVisit
 
+/-- The sampled result at an earlier witness ordinal is already determined
+by the byte prefix before a later selected ordinal's starting cursor. -/
+theorem earlier_selected_sample_causal
+    {Ω : Type*} (bytes : Nat → Ω → Fin 256)
+    (first second : Ω)
+    (round : RoundIndex) (side : SideIndex)
+    (trial : CandidateIndex)
+    (earlier later : Fin 80) (hOrdinal : earlier.val < later.val)
+    (previousChoice currentChoice : SlotChoice) (value : Nat)
+    (hPrevious : selectedSlot witnessPass bytes
+      (.inl (round, side, trial,
+        ⟨earlier.val + 1, by omega⟩)) first = some previousChoice)
+    (hCurrent : selectedSlot witnessPass bytes
+      (.inl (round, side, trial,
+        ⟨later.val + 1, by omega⟩)) first = some currentChoice)
+    (hSample : (sampleLoop previousChoice.2.2.toCallSpec.bound
+      previousChoice.2.2.toCallSpec.width
+      (fun index => bytes index first) 256
+      previousChoice.2.1.val).1 = some value)
+    (hBytes : ∀ index < currentChoice.2.1.val,
+      bytes index first = bytes index second) :
+    selectedSlot witnessPass bytes
+      (.inl (round, side, trial,
+        ⟨earlier.val + 1, by omega⟩)) second = some previousChoice ∧
+    (sampleLoop previousChoice.2.2.toCallSpec.bound
+      previousChoice.2.2.toCallSpec.width
+      (fun index => bytes index second) 256
+      previousChoice.2.1.val).1 = some value := by
+  have hTime := earlier_witness_selected_before bytes first
+    round side trial earlier later hOrdinal previousChoice
+    currentChoice hPrevious hCurrent
+  have hPreviousVisit :=
+    (selectedSlot_eq_some_iff witnessPass bytes
+      (.inl (round, side, trial,
+        ⟨earlier.val + 1, by omega⟩)) first previousChoice).mp
+        hPrevious
+  have hCurrentVisit :=
+    (selectedSlot_eq_some_iff witnessPass bytes
+      (.inl (round, side, trial,
+        ⟨later.val + 1, by omega⟩)) first currentChoice).mp
+        hCurrent
+  let previousState := runStateAt witnessPass
+    (fun index => bytes index first) previousChoice.1.val
+  have hChoose : chooseKey witnessPass previousState =
+      some previousChoice.2.2.toCallSpec := by
+    have hTag : tagKey witnessPass previousState =
+        some ((.inl (round, side, trial,
+          ⟨earlier.val + 1, by omega⟩)),
+          previousChoice.2.2.toCallSpec) := hPreviousVisit.1
+    rw [chooseKey, hTag]
+    rfl
+  have hNextCursor :
+      (runStateAt witnessPass
+        (fun index => bytes index first)
+        (previousChoice.1.val + 1)).cursor =
+      (sampleLoop previousChoice.2.2.toCallSpec.bound
+        previousChoice.2.2.toCallSpec.width
+        (fun index => bytes index first) 256
+        previousChoice.2.1.val).2 := by
+    change (advance (chooseKey witnessPass)
+      (fun index => bytes index first) previousState).cursor = _
+    simp only [advance, hChoose]
+    rw [← hPreviousVisit.2]
+  have hEndBound :
+      (sampleLoop previousChoice.2.2.toCallSpec.bound
+        previousChoice.2.2.toCallSpec.width
+        (fun index => bytes index first) 256
+        previousChoice.2.1.val).2 ≤ currentChoice.2.1.val := by
+    have hCursorOrder := runStateAt_cursor_mono bytes first
+      (previousChoice.1.val + 1) currentChoice.1.val
+      (by omega)
+    rw [hNextCursor, hCurrentVisit.2] at hCursorOrder
+    exact hCursorOrder
+  have hPreviousCursorBound :
+      previousChoice.2.1.val ≤ currentChoice.2.1.val := by
+    have hCursorOrder := runStateAt_cursor_mono bytes first
+      previousChoice.1.val currentChoice.1.val (by omega)
+    rw [hPreviousVisit.2, hCurrentVisit.2] at hCursorOrder
+    exact hCursorOrder
+  have hPreviousSecond := selected_slot_causal bytes first second
+    (.inl (round, side, trial,
+      ⟨earlier.val + 1, by omega⟩)) previousChoice hPrevious
+    (by
+      intro index hIndex
+      exact hBytes index (lt_of_lt_of_le hIndex hPreviousCursorBound))
+  have hSameSample := sampleLoop_congr_consumed
+    previousChoice.2.2.toCallSpec.bound
+    previousChoice.2.2.toCallSpec.width 256 previousChoice.2.1.val
+    (fun index => bytes index first)
+    (fun index => bytes index second)
+    (by
+      intro index hIndex
+      exact hBytes index (lt_of_lt_of_le hIndex hEndBound))
+  refine ⟨hPreviousSecond, ?_⟩
+  rw [← hSameSample]
+  exact hSample
+
 /-- A passed earlier witness can be replayed from the bytes preceding any
 later selected ordinal of the same candidate. The exact-spec conjunct is
 essential: it makes the event's sampler consumption match the source. -/
