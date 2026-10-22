@@ -1,5 +1,8 @@
 import Rsa39FailureEvents
 
 #print axioms Cryptopals.Rsa39FailureEvents.noMisclassified_iff
+#print axioms Cryptopals.Rsa39FailureEvents.clean_prime_failure_modes
 #print axioms Cryptopals.Rsa39FailureEvents.found_key_sound
 #print axioms Cryptopals.Rsa39FailureEvents.total_failure_included
+#print axioms Cryptopals.Rsa39FailureEvents.total_failure_partitioned
+#print axioms Cryptopals.Rsa39FailureEvents.partition_disjoint

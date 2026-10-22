@@ -198,8 +198,16 @@ still need proofs. [`Rsa39FailureEvents.lean`](../lean/Rsa39FailureEvents.lean)
 proves the exact wrong-or-no-key event inclusion, and
 [`Rsa39TotalProbability.lean`](../lean/Rsa39TotalProbability.lean) proves
 the `<2^-128` union inequality once the three source-event bounds are supplied.
-Those bounds are explicit theorem premises, so the fresh-key guarantee is
-still conditional. Failure to find a prime raises
+The failure events are priority-partitioned: prime-search failure excludes
+Miller–Rabin disagreement, and pair exhaustion excludes both earlier faults.
+For a clean failed pair trial, Lean further identifies either a bounded
+sampler abort or a complete scan of genuinely ineligible prime cores.
+[`Rsa39EventBudget.lean`](../lean/Rsa39EventBudget.lean) derives the required
+three bounds from per-index probabilities over the configured `2^27`
+primality tests, 512 prime searches, and `2^34` bounded samplers, plus the
+clean pair-exhaustion bound. Coverage of the actual variable-length source
+trace and its independent-OS per-index laws are still explicit premises, so
+the fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.

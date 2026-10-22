@@ -23,18 +23,18 @@ theorem total_failure_below_two_pow_128
     (hMisclassified :
       P.real {ω | Misclassified (trace ω)} ≤ (1 : ℝ) / 2^133)
     (hPrimeFailure :
-      P.real {ω | PrimeFailure (trace ω)} ≤
+      P.real {ω | CleanPrimeFailure (trace ω)} ≤
         (1 : ℝ) / 2^183 + 1 / 2^222)
     (hPairExhaustion :
-      P.real {ω | PairExhaustion (trace ω)} ≤ (1 : ℝ) / 2^160) :
+      P.real {ω | CleanPairExhaustion (trace ω)} ≤ (1 : ℝ) / 2^160) :
     P.real {ω | TotalFailure (trace ω)} < (1 : ℝ) / 2^128 := by
   let wrong : Set Ω := {ω | Misclassified (trace ω)}
-  let prime : Set Ω := {ω | PrimeFailure (trace ω)}
-  let pair : Set Ω := {ω | PairExhaustion (trace ω)}
+  let prime : Set Ω := {ω | CleanPrimeFailure (trace ω)}
+  let pair : Set Ω := {ω | CleanPairExhaustion (trace ω)}
   let failure : Set Ω := {ω | TotalFailure (trace ω)}
   have hSubset : failure ⊆ wrong ∪ (prime ∪ pair) := by
     intro ω hω
-    rcases total_failure_included (trace ω) hω with hWrong | hPrime | hPair
+    rcases total_failure_partitioned (trace ω) hω with hWrong | hPrime | hPair
     · exact Or.inl hWrong
     · exact Or.inr (Or.inl hPrime)
     · exact Or.inr (Or.inr hPair)

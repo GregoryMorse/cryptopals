@@ -45,6 +45,12 @@ def PairExhaustion (rounds : List KeyRound) : Prop :=
 def TotalFailure (rounds : List KeyRound) : Prop :=
   ¬ ∃ pair, sourceKeyFromObserved rounds = .found pair ∧ KeySound pair
 
+def CleanPrimeFailure (rounds : List KeyRound) : Prop :=
+  ¬ Misclassified rounds ∧ PrimeFailure rounds
+
+def CleanPairExhaustion (rounds : List KeyRound) : Prop :=
+  ¬ Misclassified rounds ∧ ¬ PrimeFailure rounds ∧ PairExhaustion rounds
+
 theorem noMisclassified_iff (rounds : List KeyRound) :
     ¬ Misclassified rounds ↔
       ∀ round ∈ rounds,
@@ -66,6 +72,42 @@ theorem noMisclassified_iff (rounds : List KeyRound) :
         ⟨trial, hMember, hDiff⟩
     · exact hDiff (hAgreement.1 trial hMember)
     · exact hDiff (hAgreement.2 trial hMember)
+
+/-- After excluding Miller–Rabin disagreement, a failed nested search is
+either a bounded-sampler abort or a full scan of genuinely ineligible cores.
+The latter is the event to which the prime-population tail applies. -/
+theorem clean_prime_failure_modes (rounds : List KeyRound)
+    (hFailure : CleanPrimeFailure rounds) :
+    ∃ round ∈ rounds,
+      none ∈ round.1 ∨
+        (∀ trial ∈ round.1, ∃ value, trial = some value ∧
+          value.1 ∉ primeCores) ∨
+        none ∈ round.2 ∨
+        (∀ trial ∈ round.2, ∃ value, trial = some value ∧
+          value.1 ∉ primeCores) := by
+  obtain ⟨hNoWrong, ⟨round, hRound, hNone⟩⟩ := hFailure
+  have hAgreement := (noMisclassified_iff rounds).mp hNoWrong round hRound
+  refine ⟨round, hRound, ?_⟩
+  rcases observedPairTrial_none_modes round.1 round.2 hNone with
+      hAbort | hExhaust | hAbort | hExhaust
+  · exact Or.inl hAbort
+  · refine Or.inr (Or.inl ?_)
+    intro trial hMember
+    obtain ⟨value, hEq, hReport⟩ := hExhaust trial hMember
+    have hValueMember : some value ∈ round.1 := by simpa [hEq] using hMember
+    have hTruth := hAgreement.1 value hValueMember
+    refine ⟨value, hEq, ?_⟩
+    have hFalse : primeGood value.1 = false := hTruth ▸ hReport
+    simpa [primeGood] using hFalse
+  · exact Or.inr (Or.inr (Or.inl hAbort))
+  · refine Or.inr (Or.inr (Or.inr ?_))
+    intro trial hMember
+    obtain ⟨value, hEq, hReport⟩ := hExhaust trial hMember
+    have hValueMember : some value ∈ round.2 := by simpa [hEq] using hMember
+    have hTruth := hAgreement.2 value hValueMember
+    refine ⟨value, hEq, ?_⟩
+    have hFalse : primeGood value.1 = false := hTruth ▸ hReport
+    simpa [primeGood] using hFalse
 
 theorem found_key_sound (rounds : List KeyRound) (pair : Core × Core)
     (hNo : ¬ Misclassified rounds)
@@ -103,5 +145,30 @@ theorem total_failure_included (rounds : List KeyRound)
     | found pair =>
         exact False.elim (hFailure ⟨pair, hResult,
           found_key_sound rounds pair hWrong hResult⟩)
+
+/-- A disjoint priority partition of the same total failure event. The
+clean prime-search and pair-exhaustion laws need only be established after
+earlier faults have been excluded. -/
+theorem total_failure_partitioned (rounds : List KeyRound)
+    (hFailure : TotalFailure rounds) :
+    Misclassified rounds ∨ CleanPrimeFailure rounds ∨
+      CleanPairExhaustion rounds := by
+  rcases total_failure_included rounds hFailure with hMR | hPrime | hPair
+  · exact Or.inl hMR
+  · by_cases hMR : Misclassified rounds
+    · exact Or.inl hMR
+    · exact Or.inr (Or.inl ⟨hMR, hPrime⟩)
+  · by_cases hMR : Misclassified rounds
+    · exact Or.inl hMR
+    · by_cases hPrime : PrimeFailure rounds
+      · exact Or.inr (Or.inl ⟨hMR, hPrime⟩)
+      · exact Or.inr (Or.inr ⟨hMR, hPrime, hPair⟩)
+
+theorem partition_disjoint (rounds : List KeyRound) :
+    ¬ (Misclassified rounds ∧ CleanPrimeFailure rounds) ∧
+    ¬ (Misclassified rounds ∧ CleanPairExhaustion rounds) ∧
+    ¬ (CleanPrimeFailure rounds ∧ CleanPairExhaustion rounds) := by
+  unfold CleanPrimeFailure CleanPairExhaustion
+  tauto
 
 end Cryptopals.Rsa39FailureEvents

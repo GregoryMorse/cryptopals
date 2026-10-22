@@ -217,6 +217,35 @@ def observedPairTrial (first second : List (Option (Core × Bool))) :
   pairTrial (coreResult (observedPrimeSearch first))
     (coreResult (observedPrimeSearch second))
 
+/-- A failed pair trial has a concrete reason in one of its two prime scans:
+either a bounded sampler aborted, or every returned candidate was rejected.
+This classifies ordinary cap exhaustion separately from sampler failure. -/
+theorem observedPairTrial_none_modes
+    (first second : List (Option (Core × Bool)))
+    (hNone : observedPairTrial first second = none) :
+    none ∈ first ∨
+      (∀ trial ∈ first, ∃ value, trial = some value ∧ value.2 = false) ∨
+      none ∈ second ∨
+      (∀ trial ∈ second, ∃ value, trial = some value ∧ value.2 = false) := by
+  cases hFirst : observedPrimeSearch first with
+  | abort =>
+      exact Or.inl (scan_abort_implies_fault (fun trial : Core × Bool => trial.2)
+        first hFirst)
+  | exhausted =>
+      exact Or.inr (Or.inl ((scan_exhausted_iff
+        (fun trial : Core × Bool => trial.2) first).mp hFirst))
+  | found p =>
+      cases hSecond : observedPrimeSearch second with
+      | abort =>
+          exact Or.inr (Or.inr (Or.inl
+            (scan_abort_implies_fault (fun trial : Core × Bool => trial.2)
+              second hSecond)))
+      | exhausted =>
+          exact Or.inr (Or.inr (Or.inr ((scan_exhausted_iff
+            (fun trial : Core × Bool => trial.2) second).mp hSecond)))
+      | found q =>
+          simp [observedPairTrial, hFirst, hSecond, coreResult, pairTrial] at hNone
+
 theorem observedPairTrial_primes
     (first second : List (Option (Core × Bool))) (pair : Core × Core)
     (hFirst : ∀ trial, some trial ∈ first →

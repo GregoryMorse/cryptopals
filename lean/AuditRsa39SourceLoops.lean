@@ -12,6 +12,7 @@ import Rsa39SourceLoops
 #print axioms Cryptopals.Rsa39SourceLoops.sourcePrimeSearch_found_coprime
 #print axioms Cryptopals.Rsa39SourceLoops.observedPrimeSearch_agrees
 #print axioms Cryptopals.Rsa39SourceLoops.observedPrimeSearch_found_prime
+#print axioms Cryptopals.Rsa39SourceLoops.observedPairTrial_none_modes
 #print axioms Cryptopals.Rsa39SourceLoops.observedPairTrial_primes
 #print axioms Cryptopals.Rsa39SourceLoops.source_manual_candidate
 #print axioms Cryptopals.Rsa39SourceLoops.sourceKeySearch_clean
