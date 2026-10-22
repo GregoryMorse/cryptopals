@@ -226,7 +226,15 @@ transfers the exact finite raw-table count into a real-valued
 under an explicit uniform-table `HasLaw` premise. Witness bounds depend on
 earlier candidate values, so their conditional law and the OS-stream
 coupling are still required. The prime-tail and strong-liar per-slot laws,
-fault attribution, and conditional pair tail also remain open.
+fault attribution, and adaptive sampler law also remain open.
+[`Rsa39PairRetryLaw.lean`](../lean/Rsa39PairRetryLaw.lean) proves the exact
+256-round finite all-reject bound `≤2^-160` from a `3/8` accepted-pair
+fraction, transfers it under a uniform pair-table law, and composes it with
+the source-indexed failure budget. The accepted fraction follows from the
+published-theta premise when the latent pair/accepted-set cardinalities match
+the proved source sets. The remaining host bridge must show that clean pair
+exhaustion is covered by this independent latent table under variable-length
+OS reads.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

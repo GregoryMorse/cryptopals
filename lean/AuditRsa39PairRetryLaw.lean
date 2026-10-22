@@ -1,0 +1,9 @@
+import Rsa39PairRetryLaw
+
+#print axioms Cryptopals.Rsa39PairRetryLaw.rejected_card_bound
+#print axioms Cryptopals.Rsa39PairRetryLaw.published_pair_fraction
+#print axioms Cryptopals.Rsa39PairRetryLaw.allRejected_card
+#print axioms Cryptopals.Rsa39PairRetryLaw.ideal_pair_retry_budget
+#print axioms Cryptopals.Rsa39PairRetryLaw.uniform_pair_retry_bound
+#print axioms Cryptopals.Rsa39PairRetryLaw.source_pair_retry_bound
+#print axioms Cryptopals.Rsa39PairRetryLaw.scheduled_failure_with_pair_law
