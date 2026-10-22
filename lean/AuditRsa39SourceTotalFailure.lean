@@ -1,0 +1,4 @@
+import Rsa39SourceTotalFailure
+
+#print axioms Cryptopals.Rsa39SourceTotalFailure.wrong_or_no_key_covered
+#print axioms Cryptopals.Rsa39SourceTotalFailure.wrong_or_no_key_probability

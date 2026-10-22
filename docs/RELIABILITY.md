@@ -432,7 +432,19 @@ adaptively selected word at no extra factor; `Rsa39FalsePrimeUnion` takes
 the `2^26` candidate-slot union and proves a false-prime report at any
 observation time has probability `≤2^-134`. This remains conditional on
 IID uniform OS bytes and the named Rabin/Monier strong-liar quarter premise.
-Abort and whole-source failure accounting remain open.
+Abort and whole-source failure accounting are now proved in
+[`Rsa39AllAbortCoverage.lean`](../lean/Rsa39AllAbortCoverage.lean) and
+[`Rsa39SourceTotalFailure.lean`](../lean/Rsa39SourceTotalFailure.lean).
+Every actual stopped state is found, aborted, prime-capped or pair-capped;
+no live-counter overflow or nested terminal state is silently treated as
+success. A wrong key OR no key after the finite source-call budget is
+covered by one composite event, sampler fault, prime cap or full
+rejected-pair history. Under IID uniform OS bytes, the named published theta
+estimate and the explicit strong-liar quarter count, their total bound is
+`2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`. This is a source probability
+theorem, not an exhaustive entropy-fixture replay. The formal proof of the
+quarter count remains open in Round 04f.4; the theorem does not hide it as
+an axiom or claim that its signature is premise-free.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,203 public theorem declarations in root Lean
+listings, inventories all 31,210 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -126,8 +126,23 @@ event is `≤2^-160` under IID OS bytes and theta; the whole cap event is
 used for deterministic inclusion only, never to assert a conditional
 probability law. All 15 new endpoints pass focused `-M 2048` builds and
 standard-only axiom audits; 21 Python RSA tests and C# Set 5 checks pass.
-This closes 04e. Total stopped-source classification, probability
-composition and remaining mathematical-premise discharge remain in 04f.
+This closes 04e. The subsequent stopped-source proof is recorded below.
+
+**Challenge 39 total source failure (2026-10-22).** `Rsa39PhaseShape`
+proves the actual controller cannot retain a nested prime terminal or
+overflow a live witness/recheck counter. `Rsa39StoppedPhase` classifies
+every state after the finite call budget as found, aborted, prime-capped
+or pair-capped. `Rsa39AllAbortCoverage` covers every actual outer abort by
+the shared composite event or a visited sampler fault.
+`Rsa39SourceTotalFailure.wrong_or_no_key_probability` now proves the full
+actual stopped-source wrong-key OR no-key bound
+`2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`, counting composites once.
+It retains IID uniform OS bytes, the named published theta estimate and
+the exact strong-liar quarter count as explicit premises. No source-prefix,
+cap-inclusion or calibration-success premise remains. All seven new public
+endpoints pass focused `-M 2048` builds and standard-only axiom audits.
+This closes 04f.1–04f.3. Row 04 remains open for a Lean proof of the
+strong-liar count and final instantiation without `hQuarter` (04f.4).
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

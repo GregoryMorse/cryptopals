@@ -7,7 +7,7 @@ where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
 There are **53 rows: 9 closed, 4 superseded, and 40 open** at this checkpoint.
-Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. The next open row is **04 - Challenge 39**, the fresh RSA prime-search exhaustion tail.
+Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. The next open row is **04 - Challenge 39**, the final formal strong-liar count for fresh RSA generation (04f.4).
 
 The ordered audit treats Challenges 1–54 as complete under its stated
 mathematical proof scope **except** the open refinements below. Challenges
@@ -17,7 +17,7 @@ table below gives the exact exit test for each round.
 | Challenge or gate | Open rounds | Outstanding work |
 |---|---:|---|
 | 32 | 0 | Closed under the specified virtual timing law; seeded fixtures and HTTP have separate limits. |
-| 39 | 1 | Fresh RSA prime-search exhaustion tail. |
+| 39 | 1 | Discharge the strong-liar count premise and instantiate the final fresh-key bound. |
 | 47–48 | 2 | Two complete padding-oracle transcript refinements. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
 | 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
@@ -25,7 +25,7 @@ table below gives the exact exit test for each round.
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **40** | **Next: Challenge 39 fresh-prime exhaustion.** |
+| **Total** | **40** | **Next: Challenge 39 strong-liar count (04f.4).** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -36,7 +36,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,203 public theorems, 16,122 statically listed and 15,081
+inventory is 31,210 public theorems, 16,129 statically listed and 15,081
 requiring 115 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -106,11 +106,11 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 | 04c | **Closed 2026-10-22 under the named Rabin/Monier quarter premise.** `Rsa39MillerRabinSource` equates the source square loop with the strong probable-prime predicate; `Rsa39WitnessTable` transfers the quarter premise to the source interval. Genuine primes pass every successful in-range witness/recheck. The completed 04c.1–04c.4 bridge connects accepted factors, including abandoned pair rounds, to 80 actual selected passing calls, proves prefix causality, and mixes over adaptively selected moduli. The finite candidate union is `≤2^-134`. `Rsa39ReportedKeySound` proves prime reported factors imply the width, distinctness, e=3 and all-message RSA postconditions. `Rsa39RecheckAbort` attributes actual interpreter recheck aborts to an accepted composite or sampler exhaustion. `Rsa39SourceClassificationFault` combines wrong reports, all recheck aborts and all sampler faults at `≤2^-134 + 2^-222 < 2^-133`, counting the shared composite event once. Focused `-M 2048` builds and axiom audits pass. Prime/pair exhaustion and discharge of remaining mathematical premises remain in 04d–04f. |
 | 04d | **Closed 2026-10-22 under IID uniform OS bytes and the named theta-backed prime-population bound.** The exact bounded candidate-output law, complete selected-prefix causality and `≤2^-192` per-search missed-prime tail are proved. `Rsa39PrimeSearchProgress` records each actual drawn word and proves deterministic screening and in-range witnesses cannot reject an eligible prime. `Rsa39KeySearchProgress` preserves that certificate through the full adaptive byte interpreter, both searches, abandoned pair rounds and rechecks. `Rsa39PrimeCapCoverage` proves actual prime-search cap exhaustion at any observation step is covered by the union of all 512 full missed-prime prefixes, yielding `≤2^-183`. Sampler aborts remain distinct terminal events in the existing fault budget. Focused host checks, `-M 2048` Lean builds and axiom audits pass. |
 | 04e | **Closed 2026-10-22.** `Rsa39PairHistoryCausal` discharges conditioning on the complete rejected-pair history for both searches. `Rsa39CertifiedBadPairs` derives the finite bad-pair population from the exact source filters and named theta estimate. `Rsa39CertifiedPairTail` proves the actual 256-round first-hit history has probability `≤2^-160`. `Rsa39CompositeRun` also covers a composite second factor discarded after its eightieth passing witness. `Rsa39PairSearchProgress` carries the rejected-pair history through the actual interpreter; `Rsa39PairCapCoverage` proves any reached pair cap implies that history or the shared composite event. Under IID OS bytes and theta, clean cap exhaustion is `≤2^-160`; with the named Rabin/Monier quarter premise, the whole cap event is `≤2^-160 + 2^-134`. Focused `-M 2048` builds and axiom audits pass. Total stopped-source classification/composition remains in 04f. |
-| 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
+| 04f | **04f.1?04f.3 closed; 04f.4 remains.** Actual stopped-source classification, all-abort coverage and the composed `<2^-128` theorem now pass. `hQuarter` remains an explicit theorem premise, alongside IID OS bytes and the named theta estimate. Close row 04 only after proving the strong-liar count in Lean and instantiating the total theorem without that premise. See the three remaining mathematical gates below. |
 
 The completed 04c and 04d work is recorded as one proof gate per round.
 These refine row 04; they do not change the 40-row repository count. The next
-gate is 04f, the total stopped-source classification and probability composition.
+gate is 04f.4, the remaining strong-liar count and final theorem instantiation.
 
 | Round | Focused gate |
 |---|---|
@@ -127,6 +127,17 @@ gate is 04f, the total stopped-source classification and probability composition
 | 04e.4 | **Closed 2026-10-22; 04e.4a–04e.4b below.** Actual pair-cap exhaustion is covered by the certified first-hit history or a composite passing run, at any observation step. No time-index multiplier or independence conditioned on a clean run is assumed. |
 | 04e.4a | **Closed 2026-10-22.** `Rsa39SecondFinalOrigin` reconstructs the discarded second factor's full eighty-answer source segment from the live log and next actual sampler result. `Rsa39CompositeRun` includes these factors as well as retained composites in one `≤2^-134` finite union under IID OS bytes and the quarter premise. `Rsa39PairRetryOutcome` proves every actual pair retry either has the certified bad first-hit pair or that composite event. |
 | 04e.4b | **Closed 2026-10-22.** `Rsa39PairSearchProgress` carries the rejected-pair history through every actual key-controller transition, assuming only the absence of the shared composite event. `Rsa39PairCapCoverage` proves any nonterminal phase at round 256 or later has the full history or a composite run. The clean cap event is `≤2^-160` under IID bytes and theta; the full cap event is `≤2^-160 + 2^-134` with the quarter premise. All 15 new public endpoints pass focused `-M 2048` builds and standard-only axiom audits; 21 Python RSA tests and C# Set 5 checks pass. This closes 04e; 04f must still classify the stopped source and compose the total bound, charging composites once. |
+
+The source-side 04f gates are now separate from the remaining number theory:
+
+| Round | Focused gate |
+|---|---|
+| 04f.1 | **Closed 2026-10-22.** `Rsa39PhaseShape` proves live witness/recheck counters stay below eighty and the controller never retains a nested prime terminal. `Rsa39StoppedPhase` proves that after the finite source-call budget, the actual state is found, aborted, prime-capped or pair-capped. This rules out an uncharged stopped state without replaying a concrete entropy transcript. |
+| 04f.2 | **Closed 2026-10-22.** `Rsa39AllAbortCoverage` attributes every actual outer abort to a visited sampler fault or an earlier composite passing run, including both prime searches and both recheck phases. |
+| 04f.3 | **Closed 2026-10-22 under explicit premises.** `Rsa39SourceTotalFailure` covers a wrong key OR no key at every step after the finite call budget by the shared composite event, sampler fault, prime cap or full rejected-pair history. Under IID uniform OS bytes, the named theta estimate and `hQuarter`, the sum is `2^-134 + 2^-222 + 2^-183 + 2^-160 < 2^-128`. All seven new public endpoints pass focused `-M 2048` builds and standard-only axiom audits. This is the complete source probability composition, but does not discharge the mathematical quarter premise. |
+| 04f.4a | **Next: algebraic strong-liar count.** Express the canonical strong-test pass set through unit-group roots and CRT over odd prime powers. Prove nonunit exclusion and count the synchronized first `-1` level; do not assume the quarter inequality being proved. Reuse `Rsa39MillerRabinSource` for the source-to-canonical predicate. |
+| 04f.4b | Derive `4 * fullPassingSamples(n).card ? n - 1` for every relevant odd composite, including single-prime-power and multiple-prime-factor cases. Audit every auxiliary counting theorem; use `source_quarter_of_full_quarter` to obtain the exact sampled-interval bound. |
+| 04f.4c | Instantiate `Rsa39SourceTotalFailure.wrong_or_no_key_probability` without `hQuarter`, retain only IID uniform OS entropy and the named published theta estimate, and rerun focused host/manual/reference parity plus all affected axiom audits. Close row 04 and advance to row 05 (Challenge 47). |
 
 Round 04b now also has an exact byte-to-word bridge:
 [`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) proves the manual
