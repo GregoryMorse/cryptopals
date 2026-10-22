@@ -379,9 +379,16 @@ with the exact source byte cursor. `Rsa39CursorOutputLaw` proves the fixed and
 adaptively selected one-witness passing probability is at most `1/4` under
 IID OS bytes and the named Rabin/Monier premise. `Rsa39StoppedRelative` and
 `Rsa39WitnessPrefixTail` give a relative stopped-prefix law and conditional
-80-witness tail at most `2^-160`. The prime/key controller still must establish
-the actual passing-prefix trace equalities and whole-report failure event,
-including sampler aborts.
+80-witness tail at most `2^-160`. `Rsa39SourceWitnessStep` additionally
+identifies the bounded-sampler event with the actual prime-phase continuation
+or eightieth `.found` transition, and transfers the fixed and adaptive
+one-call bounds to that transition. The prime/key controller still must
+establish the candidate-wide passing-prefix trace equalities and whole-report
+failure event, including sampler aborts.
+`Rsa39KeyPhasePrefix` proves a selected source slot, together with any
+predicate of the key phase at that call, is determined by OS bytes before the
+slot's cursor. This covers the phase, candidate word and prior witness count
+as per-call prefix facts; the 80-step assembly remains open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

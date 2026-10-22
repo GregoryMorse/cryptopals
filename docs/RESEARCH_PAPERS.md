@@ -30,12 +30,15 @@ source loop is formally matched to the standard strong probable-prime test,
 and its 80-witness table has a conditional `4^-80` theorem. The bounded
 first-hit sampler's residue law is now proved by finite counting; its exact
 source byte cursor has a fixed and adaptive `<=1/4` one-witness probability
-under IID OS bytes. An 80-call `2^-160` stopped-prefix theorem is proved
-under explicit controller-trace premises. The exact Rabin/Monier strong-liar
-count remains a named published-theorem premise, and the actual controller
-trace, prime/pair escape laws and total host failure-event composition remain
-open, so this
-does not yet certify the complete fresh-key API. Arbitrary caller-selected
+under IID OS bytes. `Rsa39SourceWitnessStep` transfers this law to the exact
+prime-phase continuation and final `.found` transitions. An 80-call `2^-160`
+stopped-prefix theorem is proved under explicit controller-trace premises.
+The exact Rabin/Monier strong-liar
+count remains a named published-theorem premise. The concrete key-controller
+phase at each selected slot is now proved past-byte measurable; assembling
+all 80 phase/slot fibers into a report event, prime/pair escape laws and total
+host failure-event composition remain open, so this does not yet certify the
+complete fresh-key API. Arbitrary caller-selected
 bit sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.
 

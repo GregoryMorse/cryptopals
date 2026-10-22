@@ -1,0 +1,5 @@
+import Rsa39KeyPhasePrefix
+
+#print axioms Cryptopals.Rsa39KeyPhasePrefix.tagged_state_fiber_is_prefix
+#print axioms Cryptopals.Rsa39KeyPhasePrefix.key_phase_slot_fiber_is_prefix
+#print axioms Cryptopals.Rsa39KeyPhasePrefix.selected_slot_phase_fiber_is_prefix
