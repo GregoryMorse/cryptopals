@@ -1,0 +1,15 @@
+import Rsa39PrimeBudget
+
+#print axioms Cryptopals.Rsa39PrimeBudget.candidate_in_range
+#print axioms Cryptopals.Rsa39PrimeBudget.candidate_odd
+#print axioms Cryptopals.Rsa39PrimeBudget.candidate_injective
+#print axioms Cryptopals.Rsa39PrimeBudget.accepted_pair_fraction
+#print axioms Cryptopals.Rsa39PrimeBudget.full_width_of_upper_bands
+#print axioms Cryptopals.Rsa39PrimeBudget.prime_block_2048
+#print axioms Cryptopals.Rsa39PrimeBudget.prime_search_131072
+#print axioms Cryptopals.Rsa39PrimeBudget.all_prime_searches
+#print axioms Cryptopals.Rsa39PrimeBudget.all_miller_rabin_batches
+#print axioms Cryptopals.Rsa39PrimeBudget.pair_block_16
+#print axioms Cryptopals.Rsa39PrimeBudget.pair_search_256
+#print axioms Cryptopals.Rsa39PrimeBudget.all_uniform_samplers
+#print axioms Cryptopals.Rsa39PrimeBudget.four_failure_allocations

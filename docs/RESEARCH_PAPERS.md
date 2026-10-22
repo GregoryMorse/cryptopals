@@ -1,5 +1,23 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**RSA prime-search density (Challenge 39, 2026-10-22).** The fresh 2048-bit,
+`e=3` key generator needs a quantitative count of primes congruent to 2 modulo
+3 in its 1024-bit candidate interval. Bennett, Martin, O'Bryant and
+Rechnitzer, [*Explicit bounds for primes in arithmetic progressions*,
+Theorem 1.2](https://arxiv.org/pdf/1802.00085), prove for `q=3` and
+`x >= 8·10^9` that `|theta(x;3,2) - x/2| < x/(160 log x)`. Applying it at
+`2^1023` and `2^1024`, dividing the resulting theta difference by
+`log(2^1024)`, and using the uniform forced-top/odd candidate map gives
+a deliberately slack candidate-prime fraction of at least `1/800`.
+[`Rsa39PrimeBudget.lean`](../lean/Rsa39PrimeBudget.lean) proves the candidate
+range/injectivity and all finite retry-budget arithmetic for that fraction.
+The **finite prime-count consequence itself is an explicit, undischarged
+premise** in Lean; so is the conditional `>=3/8` accepted-pair probability.
+Neither this paper nor the numerical Lean theorem alone certifies the complete
+fresh-key API. Arbitrary caller-selected bit sizes and exponents require
+separate density bounds; the deterministic official Challenge 39 fixture is
+unaffected.
+
 **SEA route boundary (2026-10-20).** The default Python/C# counter checks
 every Elkies/Atkin observation with an independent manual Schoof residue and
 finishes through exact CRT. A separate verifier recomputes the whole returned

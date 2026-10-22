@@ -9,7 +9,7 @@ public static class Reliability
     public const int UniformRejectionAttempts = 256;
     public const int OperationRetryLimit = 256;
     public const int PrimalityRounds = 80;
-    public const int PrimeCandidateLimit = 1 << 16;
+    public const int PrimeCandidateLimit = 1 << 17;
 
     public static int CeilLog2(int value)
     {

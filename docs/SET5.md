@@ -210,8 +210,11 @@ Miller–Rabin uses the seven
 Larger integers use 80 independently sampled witnesses by default. For a fixed odd
 composite, independent uniformly chosen witnesses give the usual at-most
 `4^(-80) = 2^-160` false-positive bound per candidate. Prime search examines at
-most `2^16` candidates, so the union bound is at most `2^-144`. Lean checks the
-exact finite-outcome inequality; see [the reliability contract](RELIABILITY.md).
+most `2^17` candidates per prime search. Across all 256 possible key-pair
+attempts and final checks, fewer than `2^27` witness batches give a
+`2^-133` union bound. Lean checks the exact finite-outcome inequality; see
+[the reliability contract](RELIABILITY.md). Fresh prime-search exhaustion has
+a separate population and accepted-pair proof obligation.
 Probable-prime testing is not a Lean primality certificate. Generation requires
 exact modulus bit length and `gcd(e,phi)=1`.
 

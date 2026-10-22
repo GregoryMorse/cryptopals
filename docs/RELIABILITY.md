@@ -157,13 +157,22 @@ deterministic fallback runs after those attempts.
 
 Random RSA generation uses 80 independently sampled Miller–Rabin witnesses.
 For an odd composite, the standard worst-case false-prime bound is `4^-80 =
-2^-160` per candidate. One capped RSA operation performs fewer than `2^26`
+2^-160` per candidate. With the `2^17` prime-candidate cap, one capped RSA
+operation performs fewer than `2^27`
 witness batches across both prime searches, all 256 key-pair attempts and the
-final parameter checks. Its union bound is therefore at most `2^-134`, below
-the baseline. Lean proves that whole-operation inequality with exact integers.
+final parameter checks. Its union bound is therefore at most `2^-133`, below
+the baseline. Lean proves that whole-operation inequality with exact integers
+in [`Rsa39PrimeBudget.lean`](../lean/Rsa39PrimeBudget.lean).
 
-Candidate generation and rejection sampling are separately bounded. Failure to
-find a prime raises an exception. The repository's challenge runners use fixed,
+Candidate generation and rejection sampling are separately bounded. Under the
+explicit 1024-bit, `e=3` population premise that at least `1/800` of forced-bit
+candidates are suitable primes, Lean bounds one `2^17`-candidate search by
+`2^-192` and all potential searches by `2^-183`. Under a separate `>=3/8`
+conditional accepted-pair premise, the 256-pair exhaustion tail is `<=2^-160`.
+The finite prime-density and pair-distribution premises still need a Lean
+bridge from the published arithmetic-progression theorem and the source loops;
+the total fresh-key guarantee is therefore open. Failure to find a prime raises
+an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.
 
