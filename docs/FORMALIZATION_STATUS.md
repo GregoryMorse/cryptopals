@@ -2,12 +2,25 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,059 public theorem declarations in root Lean
+listings, inventories all 31,078 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
 `check_proofs.py` gate is green yet. See [proof coverage](PROOF_COVERAGE.md)
 for the exact scope and current limitations.
+
+**Challenge 39 report/recheck/sampler budget (2026-10-22).**
+`Rsa39ReportedKeySound` proves that a reported prime pair has distinct
+factors, a 2048-bit modulus, an e=3-coprime totient and an all-message RSA
+round trip. `Rsa39AcceptedComposite` covers every retained composite factor,
+including abandoned pair rounds, by its eighty actual selected witness calls.
+`Rsa39RecheckAbort` attributes an actual source recheck abort to this event
+or bounded-sampler exhaustion. `Rsa39SourceClassificationFault` proves their
+combined probability is `≤2^-134 + 2^-222 < 2^-133`, under IID uniform OS
+bytes and the explicit Rabin/Monier quarter premise. All 19 new endpoints
+pass focused axiom audits with a 2,048 MiB Lean limit. This closes 04c,
+including 04c.4; the source's prime/pair exhaustion bounds and remaining
+mathematical-premise discharge are still required in 04d–04f.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

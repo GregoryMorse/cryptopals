@@ -1,0 +1,7 @@
+import Rsa39AcceptedComposite
+
+#print axioms Cryptopals.Rsa39AcceptedComposite.accepted_factor_has_origin
+#print axioms Cryptopals.Rsa39AcceptedComposite.complete_samples_pass
+#print axioms Cryptopals.Rsa39AcceptedComposite.completed_origin_has_passing_run
+#print axioms Cryptopals.Rsa39AcceptedComposite.accepted_composite_covered
+#print axioms Cryptopals.Rsa39AcceptedComposite.accepted_composite_probability
