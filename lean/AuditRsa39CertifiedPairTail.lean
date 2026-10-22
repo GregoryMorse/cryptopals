@@ -1,0 +1,4 @@
+import Rsa39CertifiedPairTail
+
+#print axioms Cryptopals.Rsa39CertifiedPairTail.published_prime_population_positive
+#print axioms Cryptopals.Rsa39CertifiedPairTail.full_certified_bad_history_probability

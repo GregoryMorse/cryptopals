@@ -84,9 +84,17 @@ now carries a first-search hit into the second search and earlier-round
 hits into later rounds. `Rsa39PairDomination` gives the conditional
 subuniform pair bound and published-cardinality rejection transfer;
 `Rsa39FirstHitPairLaw` applies it to the two actual first-hit event families
-under the explicit finite bad-pair certificate. Connecting source-accepted
-factors and complete earlier rejected-pair histories to these events, then
-composing the pair-cap and total failure bounds, remains open in 04e–04f.
+under the explicit finite bad-pair certificate. `Rsa39PairHistoryCausal`
+now discharges conditioning on complete earlier rejected-hit histories.
+`Rsa39CertifiedBadPairs` derives the finite bad population from the exact
+source filters; a constructor-checked opaque snapshot prevents kernel
+enumeration of those huge finite sets and introduces no axiom or sampled
+population assumption. `Rsa39CertifiedPairTail` proves the full 256-round
+first-hit history probability is `≤2^-160` under IID uniform OS bytes and
+the named theta estimate. `Rsa39SourceFirstHit` connects source factors to
+these events, including a live second factor before a failed pair test can
+discard it. Source pair-cap coverage, including that discarded factor when
+composite, and total failure composition remain in 04e.4–04f.
 Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

@@ -1,0 +1,6 @@
+import Rsa39CertifiedBadPairs
+
+#print axioms Cryptopals.Rsa39CertifiedBadPairs.certifiedBadPairs_members
+#print axioms Cryptopals.Rsa39CertifiedBadPairs.certifiedBadPairs_fraction
+#print axioms Cryptopals.Rsa39CertifiedBadPairs.outside_rectangle_mem_bad
+#print axioms Cryptopals.Rsa39CertifiedBadPairs.rejected_pair_mem_bad

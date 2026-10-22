@@ -1,0 +1,4 @@
+import Rsa39PairHistoryLaw
+
+#print axioms Cryptopals.Rsa39PairHistoryLaw.badHitPrefix_probability
+#print axioms Cryptopals.Rsa39PairHistoryLaw.full_badHitPrefix_probability

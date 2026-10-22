@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,162 public theorem declarations in root Lean
+listings, inventories all 31,188 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -93,6 +93,25 @@ Conditioning on a complete earlier rejected-pair prefix, matching accepted
 source factors to their first hits, and actual pair-cap coverage remain
 open in 04e.3–04e.4. These results do not yet prove the source's full
 256-round pair retry tail.
+
+**Challenge 39 complete rejected-hit history and concrete population
+(2026-10-22).** `Rsa39PairHistoryCausal` proves conditioning on the entire
+earlier rejected-hit history is past-byte measurable for both source
+searches, and `Rsa39PairHistoryLaw` derives the geometric prefix tail.
+`Rsa39CertifiedBadPairs` derives the actual finite bad-pair population from
+the source prime/band filters and the named published theta estimate. Its
+opaque snapshot carries constructor-checked equalities to those exact
+filters; it is not an empirical cache or an additional axiom.
+`Rsa39CertifiedPairTail` proves the 256-round first-hit history probability
+is `≤2^-160` under IID uniform OS bytes and the theta premise, with no
+assumed bad-pair count or source-prefix law. `Rsa39SourceFirstHit` matches
+retained first factors and live second factors to these events, including
+the moment before a failed pair test discards the second factor. All 26
+endpoints pass focused axiom audits at `-M 2048`, with only `propext`,
+`Classical.choice` and `Quot.sound`; 21 Python RSA tests and C# Set 5 checks
+pass. This closes 04e.3. Source pair-cap coverage and the discarded composite
+second-factor branch remain in 04e.4a–04e.4b, then 04f must compose the full
+wrong-or-no-key guarantee.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

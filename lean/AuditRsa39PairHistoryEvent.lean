@@ -1,0 +1,8 @@
+import Rsa39PairHistoryEvent
+
+#print axioms Cryptopals.Rsa39PairHistoryEvent.firstHitOn_current_inter
+#print axioms Cryptopals.Rsa39PairHistoryEvent.firstHitPairOn_current_inter
+#print axioms Cryptopals.Rsa39PairHistoryEvent.badHitPairOn_current_inter
+#print axioms Cryptopals.Rsa39PairHistoryEvent.badHitPrefix_zero
+#print axioms Cryptopals.Rsa39PairHistoryEvent.badHitPrefix_succ
+#print axioms Cryptopals.Rsa39PairHistoryEvent.badHitPrefix_next_event

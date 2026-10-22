@@ -1,0 +1,10 @@
+import Rsa39SourceFirstHit
+
+#print axioms Cryptopals.Rsa39SourceFirstHit.drawRecord_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.first_witness_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.second_witness_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.first_origin_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.second_origin_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.second_phase_first_factor_firstHit
+#print axioms Cryptopals.Rsa39SourceFirstHit.second_witness_pair_firstHits
+#print axioms Cryptopals.Rsa39SourceFirstHit.screened_prime_core_eligible
