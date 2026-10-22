@@ -346,11 +346,17 @@ rechecks. Its pair acceptance is proved equivalent to the earlier
 `pairGood` model, and every emitted candidate, witness or recheck call has
 one of the exact raw-space, mask and upper-half parameters required by the
 `2^-256` OS-byte theorem. Its tagged call is a measurable past-byte event.
-The remaining Round 04b work is to prove the interpreter's visited-call
-sequence obeys the finite slot budget, attribute every actual abort to one
-visited slot, and instantiate the per-slot OS-byte bound. Round 04c must
-replace the abstract witness verdict with the source's modular-arithmetic
-Miller–Rabin test and its quantitative strong-liar law.
+[`Rsa39ExecutionOrder.lean`](../lean/Rsa39ExecutionOrder.lean) proves that
+the actual interpreter visits each potential slot at most once and makes
+fewer than `2^34` entropy calls. [`Rsa39ObservedAbort.lean`](../lean/Rsa39ObservedAbort.lean)
+attributes each real sampler exhaustion to its unique slot, while
+[`Rsa39PartialStop.lean`](../lean/Rsa39PartialStop.lean) and
+[`Rsa39SlotSelector.lean`](../lean/Rsa39SlotSelector.lean) derive the
+optional adaptive per-slot `≤2^-256` law and the complete source sampler
+union `≤2^-222` from independent uniform OS bytes. All focused Lean
+audits pass under `-M 2048`. Round 04c must replace the abstract witness
+verdict with the source's modular-arithmetic Miller–Rabin test and its
+quantitative strong-liar law.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

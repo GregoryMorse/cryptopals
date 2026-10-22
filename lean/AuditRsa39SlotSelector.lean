@@ -1,0 +1,11 @@
+import Rsa39SlotSelector
+
+#print axioms Cryptopals.Rsa39SlotSelector.finiteSpec_toCallSpec_injective
+#print axioms Cryptopals.Rsa39SlotSelector.finiteSpecOfTag_eq
+#print axioms Cryptopals.Rsa39SlotSelector.visitChoice_unique
+#print axioms Cryptopals.Rsa39SlotSelector.selectedSlot_eq_some_iff
+#print axioms Cryptopals.Rsa39SlotSelector.visitChoice_eq_taggedNextCall
+#print axioms Cryptopals.Rsa39SlotSelector.selectedSlot_fiber_is_prefix
+#print axioms Cryptopals.Rsa39SlotSelector.finiteHM_valid
+#print axioms Cryptopals.Rsa39SlotSelector.slotSamplerFault_probability
+#print axioms Cryptopals.Rsa39SlotSelector.observedSamplerFault_probability

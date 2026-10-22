@@ -102,7 +102,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 | Round | Exact Challenge 39 exit gate |
 |---|---|
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
-| 04b | **In progress.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget and no-repeat property are proved. Still charge each actual abort to its unique indexed slot and instantiate the per-slot law for the Python/C# algorithmic route. |
+| 04b | **Closed 2026-10-22.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. The source-shaped candidate, prime and key controllers now tag every potential candidate, witness and `FromPrimes` recheck call with prefix-determined offsets and proven finite sampler parameters. The visited-call budget, no-repeat property, source abort attribution and optional stopped-offset IID-byte law are proved. `Rsa39SlotSelector` now instantiates the finite per-slot selector from the Python/C# source-shaped trace, proves every selector fiber is prefix-determined, and derives `≤2^-256` for each visited slot and `≤2^-222` for their union. Python RSA-focused tests and C# Set 5 checks pass; focused Lean axiom audits pass with `-M 2048`. |
 | 04c | Prove the source's 80-witness Miller–Rabin strong-liar law for each adaptive candidate slot, including witness sampler bounds and all early-exit branches. Establish the per-slot `≤2^-160` report-disagreement law or a stronger bound. |
 | 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
@@ -171,9 +171,20 @@ The rank agrees exactly with both prime and key controller call tags.
 Every live `keyPhaseStep` moves to a higher rank; this is lifted through
 the actual append-on-sample `advance` and iterated `stateAt` interpreter.
 Lean proves no call occurs from step `2^34` onward, terminal states stay
-terminal, and no potential source slot is visited twice. The remaining
-04b bridge is to charge each observed sampler `none` to its unique slot
-and apply the adaptive IID-byte `2^-256` law and finite union budget.
+terminal, and no potential source slot is visited twice.
+[`Rsa39ObservedAbort.lean`](../lean/Rsa39ObservedAbort.lean) now proves that
+an actual sampler `none` aborts the next key phase, identifies its unique
+visited slot and includes every such event in the existing finite failure
+index. It bounds every visited cursor below `2^50`, leaving finite room for
+adaptive stop choices. [`Rsa39PartialStop.lean`](../lean/Rsa39PartialStop.lean)
+proves the optional stopped-offset `2^-256` sampler law directly from IID
+uniform OS bytes, so a slot that is never visited needs no artificial
+stopping offset. [`Rsa39SlotSelector.lean`](../lean/Rsa39SlotSelector.lean)
+constructs the finite per-slot selector, identifies its fibers with the
+controller's prefix-determined call events, and proves the actual
+source-shaped sampler failure bound `≤2^-222` after the indexed union.
+This closes 04b under the independent-uniform-OS-byte model; 04c–04f still
+need the Miller–Rabin, prime, pair and final failure-event coupling.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host
