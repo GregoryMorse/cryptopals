@@ -188,8 +188,12 @@ raw draw, with rejected mask values included. The finite first-accepted
 retry law is now proved in [`Rsa39BoundedSampler.lean`](../lean/Rsa39BoundedSampler.lean):
 all 256 raw draws reject with exact probability `2^-256`, and every
 accepted candidate core has the same finite first-hit count. The raw-to-mask
-table pushforward count is also exact. Variable-length source stream
-consumption, Miller–Rabin control flow and the host failure-event union
+table pushforward count is also exact. [`Rsa39SourceLoops.lean`](../lean/Rsa39SourceLoops.lean)
+proves the fault-aware prime and key early exits over preallocated trials,
+separates Miller–Rabin misclassification from prime/pair exhaustion, and
+proves that a returned pair gives a valid 2048-bit RSA key and decrypts every
+in-range integer message. Variable-length OS stream consumption, the
+quantitative source witness/recheck law and the final host failure-event union
 still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

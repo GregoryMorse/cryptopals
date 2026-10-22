@@ -1,0 +1,27 @@
+import Rsa39SourceLoops
+
+#print axioms Cryptopals.Rsa39SourceLoops.scan_clean
+#print axioms Cryptopals.Rsa39SourceLoops.scan_congr_on
+#print axioms Cryptopals.Rsa39SourceLoops.scan_found_good
+#print axioms Cryptopals.Rsa39SourceLoops.scan_found_member
+#print axioms Cryptopals.Rsa39SourceLoops.scan_abort_implies_fault
+#print axioms Cryptopals.Rsa39SourceLoops.scan_exhausted_iff
+#print axioms Cryptopals.Rsa39SourceLoops.sourcePrimeSearch_clean
+#print axioms Cryptopals.Rsa39SourceLoops.sourcePrimeSearch_found_prime
+#print axioms Cryptopals.Rsa39SourceLoops.e3_coprime_of_mod_three_two
+#print axioms Cryptopals.Rsa39SourceLoops.sourcePrimeSearch_found_coprime
+#print axioms Cryptopals.Rsa39SourceLoops.observedPrimeSearch_agrees
+#print axioms Cryptopals.Rsa39SourceLoops.observedPrimeSearch_found_prime
+#print axioms Cryptopals.Rsa39SourceLoops.observedPairTrial_primes
+#print axioms Cryptopals.Rsa39SourceLoops.source_manual_candidate
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeySearch_clean
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeySearch_found_valid
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_found_sound
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_found_totient_coprime
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_found_modulus_width
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_roundtrip
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_abort_implies_prime_failure
+#print axioms Cryptopals.Rsa39SourceLoops.sourceKeyFromObserved_exhausted_iff
+#print axioms Cryptopals.Rsa39SourceLoops.upper_band_pairGood
+#print axioms Cryptopals.Rsa39SourceLoops.pairGood_swap
+#print axioms Cryptopals.Rsa39SourceLoops.rectangle_pairGood

@@ -204,7 +204,11 @@ def generate_prime(
     source = entropy or SecureEntropy()
     for _ in range(candidate_limit):
         sample = random_below_manual if manual else random_below
-        candidate = sample(1 << bits, source) | (1 << (bits - 1)) | 1
+        word = sample(1 << bits, source)
+        candidate = (
+            (1 << (bits - 1)) + 2 * ((word // 2) % (1 << (bits - 2))) + 1
+            if manual else word | (1 << (bits - 1)) | 1
+        )
         divisor = (extended_gcd(candidate - 1, exponent)[0] if manual
                    else gcd(candidate - 1, exponent))
         if divisor == 1 and is_probable_prime(

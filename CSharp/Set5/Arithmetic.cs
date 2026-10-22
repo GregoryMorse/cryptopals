@@ -223,10 +223,13 @@ public static class Arithmetic
         IEntropy source = entropy ?? new SecureEntropy();
         for (int attempt = 0; attempt < candidateLimit; attempt++)
         {
-            BigInteger candidate = (manual
+            BigInteger word = manual
                 ? RandomBelowManual(BigInteger.One << bits, source)
-                : RandomBelow(BigInteger.One << bits, source))
-                | (BigInteger.One << (bits - 1)) | 1;
+                : RandomBelow(BigInteger.One << bits, source);
+            BigInteger candidate = manual
+                ? (BigInteger.One << (bits - 1))
+                    + 2 * ((word / 2) % (BigInteger.One << (bits - 2))) + 1
+                : word | (BigInteger.One << (bits - 1)) | 1;
             BigInteger divisor = manual
                 ? ExtendedGcd(candidate - 1, exponent).Gcd
                 : BigInteger.GreatestCommonDivisor(candidate - 1, exponent);
