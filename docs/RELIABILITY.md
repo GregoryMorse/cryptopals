@@ -333,6 +333,15 @@ witnesses. Lean proves that the tag maps to its existing `candidateCallIndex`
 and that the tagged call is a measurable past-byte event. The outer prime
 search, pair retries and `FromPrimes` rechecks still need source-specific
 controllers and abort attribution.
+[`Rsa39PrimeController.lean`](../lean/Rsa39PrimeController.lean) now folds a
+flat call-result history into the source's `2^17` candidate trials. Failed
+screens and rejected witnesses advance to the next candidate; 80 accepted
+witness reports finish the search; a sampler `none` aborts. It proves an
+outer abort implies an actual nested sampler `none`, while reaching the
+candidate cap merely stops further calls. Every candidate and witness draw
+is assigned its `CallSlot` and `candidateCallIndex`, and its realized tag is
+prefix-determined. The witness verdict is still an abstract deterministic
+function, and the two-prime/key-pair controller and rechecks remain open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

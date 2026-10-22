@@ -68,6 +68,17 @@ theorem candidateWord_range (word : Nat) :
   dsimp [candidateWord]
   omega
 
+theorem candidateWord_above_small_divisors (word divisor : Nat)
+    (hDivisor : divisor ∈ smallDivisors) :
+    divisor < candidateWord word := by
+  have hSmall : divisor ≤ 37 := by
+    simp only [smallDivisors, List.mem_cons,
+      List.not_mem_nil, or_false] at hDivisor
+    omega
+  have hLarge : 37 < 2^1023 := by decide
+  have hRange := (candidateWord_range word).1
+  omega
+
 theorem candidateWord_eq_core (word : Nat) :
     candidateWord word =
       candidate ⟨(word / 2) % 2^1022,

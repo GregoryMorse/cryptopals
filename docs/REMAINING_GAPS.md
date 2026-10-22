@@ -152,6 +152,12 @@ call. The next 04b step is to compose candidate iterations into the
 `FromPrimes` rechecks. Round 04c must replace the abstract witness verdict
 with the actual modular-exponentiation Miller–Rabin algorithm and its
 quantitative error law.
+[`Rsa39PrimeController.lean`](../lean/Rsa39PrimeController.lean) now composes
+candidate iterations into one capped prime search and proves its early
+stopping, slot identity, past-byte measurability, and that an outer abort
+implies a nested sampler `none`. The next 04b step is the source's two-prime
+pair retry and `FromPrimes` recheck controller, followed by a theorem that
+each observed abort is one of the existing indexed `CallSlot` faults.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

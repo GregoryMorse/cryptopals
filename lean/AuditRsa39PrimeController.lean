@@ -1,0 +1,10 @@
+import Rsa39PrimeController
+
+#print axioms Cryptopals.Rsa39PrimeController.primePhaseStep_some_ne_aborted
+#print axioms Cryptopals.Rsa39PrimeController.primePhaseAt_abort_implies_sampler_none
+#print axioms Cryptopals.Rsa39PrimeController.choosePrime_aborted
+#print axioms Cryptopals.Rsa39PrimeController.choosePrime_found
+#print axioms Cryptopals.Rsa39PrimeController.choosePrime_candidate_cap
+#print axioms Cryptopals.Rsa39PrimeController.nextPrimeCall_shape
+#print axioms Cryptopals.Rsa39PrimeController.tagPrime_slot
+#print axioms Cryptopals.Rsa39PrimeController.tagPrime_fiber_is_prefix

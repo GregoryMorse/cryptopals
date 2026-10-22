@@ -1,6 +1,7 @@
 import Rsa39CandidateController
 
 #print axioms Cryptopals.Rsa39CandidateController.candidateWord_range
+#print axioms Cryptopals.Rsa39CandidateController.candidateWord_above_small_divisors
 #print axioms Cryptopals.Rsa39CandidateController.candidateWord_eq_core
 #print axioms Cryptopals.Rsa39CandidateController.witness_spec_width
 #print axioms Cryptopals.Rsa39CandidateController.witness_spec_upper_half
