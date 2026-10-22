@@ -258,6 +258,15 @@ contraction from a per-draw conditional half-rejection law on each adaptive
 bound fiber, and identifies complete rejection with the source's
 `firstGood = none` branch. The required conditional fresh-draw law for the
 variable-length OS stream remains open.
+[`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) extends the
+finite raw-word count to every non-power-of-two limit in the upper half of a
+masked range. It proves that the complete `firstGood = none` event has uniform
+table probability at most `2^-256`, transfers that bound under an explicit
+uniform-table law, and proves every generated 1024-bit candidate's
+Miller–Rabin witness bound `candidate - 3` falls in one of the two applicable
+upper-half ranges. Thus the fixed-bound witness law no longer relies on the
+power-of-two special case. Conditioning that table law on the source's
+adaptive history and variable OS offset is still open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

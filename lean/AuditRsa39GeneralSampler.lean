@@ -1,0 +1,10 @@
+import Rsa39GeneralSampler
+
+#print axioms Cryptopals.Rsa39GeneralSampler.upperRejectedWords_card
+#print axioms Cryptopals.Rsa39GeneralSampler.rawUpperRejectedWords_card
+#print axioms Cryptopals.Rsa39GeneralSampler.firstGood_none_iff_upper_table
+#print axioms Cryptopals.Rsa39GeneralSampler.rawUpperRejectedTable_card
+#print axioms Cryptopals.Rsa39GeneralSampler.upper_bound_256_exhaustion_fraction
+#print axioms Cryptopals.Rsa39GeneralSampler.uniform_upper_bound_exhaustion_probability
+#print axioms Cryptopals.Rsa39GeneralSampler.source_upper_bound_exhaustion_probability
+#print axioms Cryptopals.Rsa39GeneralSampler.witness_bound_upper_half
