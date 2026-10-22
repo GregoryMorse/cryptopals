@@ -5,7 +5,14 @@ now uses a Lean-certified all-zero starting block as a deterministic fallback
 after its random attempts, with the ordinary Wang/Naito modifier and final
 digest verification in both hosts. The modeled complete search therefore has
 zero exhaustion probability; arbitrary Python/C# source-to-Lean refinement is
-still an evidence boundary. Challenge 56
+still an evidence boundary. The modifier's 64-byte input and each emitted
+stage/candidate now use explicit manual little-endian word conversion in both
+hosts; native conversion remains a checked reference. The manual formulas
+match [`MD4SourceByteBridge55.lean`](../lean/MD4SourceByteBridge55.lean),
+whose arbitrary-block proofs cover both encoding directions and the byte-level
+digest collision of a reported candidate. All 644 structured/seeded inputs
+still match across the fifteen Lean/Python/C# stage boundaries. Early
+correction-branch and selector control-flow refinement remains open. Challenge 56
 has a completed real-oracle full-cookie run and exact integer-margin checks,
 and the adopted conditional total `2^-128` contract is now proved under the
 explicit `H_RC4` output-law hypothesis. The new

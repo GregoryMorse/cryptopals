@@ -8,7 +8,44 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
     internal const uint NaitoShieldMask = ((1u << 15) - 1u) |
         (1u << 17) | (1u << 23) | (1u << 24) | (1u << 30);
 
-    private static byte[] SnapshotWords(uint[] words)
+    internal static uint[] DecodeBlockWordsManual(ReadOnlySpan<byte> block)
+    {
+        if (block.Length != 64)
+            throw new ArgumentException("MD4 word decoding requires one 64-byte block.");
+        uint[] words = new uint[16];
+        for (int index = 0; index < 16; index++)
+        {
+            int start = 4 * index;
+            words[index] = (uint)block[start]
+                | ((uint)block[start + 1] << 8)
+                | ((uint)block[start + 2] << 16)
+                | ((uint)block[start + 3] << 24);
+        }
+        return words;
+    }
+
+    internal static uint[] DecodeBlockWords(ReadOnlySpan<byte> block)
+    {
+        if (block.Length != 64)
+            throw new ArgumentException("MD4 word decoding requires one 64-byte block.");
+        uint[] words = new uint[16];
+        for (int index = 0; index < 16; index++)
+            words[index] = BinaryPrimitives.ReadUInt32LittleEndian(block.Slice(4 * index, 4));
+        return words;
+    }
+
+    internal static byte[] SnapshotWordsManual(ReadOnlySpan<uint> words)
+    {
+        if (words.Length != 16)
+            throw new ArgumentException("MD4 word encoding requires sixteen words.");
+        byte[] snapshot = new byte[64];
+        for (int index = 0; index < 16; index++)
+            for (int offset = 0; offset < 4; offset++)
+                snapshot[4 * index + offset] = (byte)(words[index] >> (8 * offset));
+        return snapshot;
+    }
+
+    internal static byte[] SnapshotWords(uint[] words)
     {
         byte[] snapshot = new byte[4 * words.Length];
         for (int index = 0; index < words.Length; index++)
@@ -275,16 +312,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
     }
     public static byte[] ApplyWangDifferential(byte[] bytes)
     {
-        uint[] x = new uint[16];
-        int processed = 0;
-        foreach (byte b in bytes)
-        {
-            int i = processed >> 2;
-            int s = (processed & 3) << 3;
-            x[i] = (x[i] & ~((uint)255 << s)) | ((uint)b << s);
-            if (processed == 63) break;
-            processed++;
-        }
+        uint[] x = DecodeBlockWords(bytes);
         unchecked
         {
             x[1] += ((uint)1 << 31);
@@ -434,16 +462,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         //wrong correction of c5,29 probability 1/2
         //Change the modification method of c5,32 so that both of c5,32 = d5,32 and c6,32 = d6,32 + 1 can be corrected probability 3/4
         //satisfying condition in 3rd round probability 1/4
-        uint[] x = new uint[16];
-        int processed = 0;
-        foreach (byte b in bytes)
-        {
-            int i = processed >> 2;
-            int s = (processed & 3) << 3;
-            x[i] = (x[i] & ~((uint)255 << s)) | ((uint)b << s);
-            if (processed == 63) break;
-            processed++;
-        }
+        uint[] x = DecodeBlockWordsManual(bytes);
 
         //step 1 - weak message - single step rules 2^25
         uint a0 = 0x67452301;
@@ -591,11 +610,11 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
         //extra condition to allow correcting c5,29, c5,32 in 2nd round
         if (bMulti && bNaito) b4 ^= (b4 & (1 << 19)) ^ (d4 & (1 << 19)) ^ (b4 & (1 << 21)) ^ (d4 & (1 << 21));
         x[15] = Unround1Operation(b3, c4, d4, a4, b4, 19);
-        stageObserver?.Invoke("first_round", SnapshotWords(x));
+        stageObserver?.Invoke("first_round", SnapshotWordsManual(x));
         //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
         //    throw new ArgumentException();
 
-        if (!bMulti) return SnapshotWords(x);
+        if (!bMulti) return SnapshotWordsManual(x);
 
         //round/step 2 and 3 - multi-step modification
         //must not "stomp" on the first round conditions
@@ -692,7 +711,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             //d5,19 = a5,19, d5,26 = b4,26, d5,27 = b4,27, d5,29 = b4,29, d5,32 = b4,32
-            stageObserver?.Invoke("after_a5", SnapshotWords(x));
+            stageObserver?.Invoke("after_a5", SnapshotWordsManual(x));
             d5 = Round2Operation(d4, a5, b4, c4, x[4], 5);
             int[] d5mods = new int[] { 18, 25, 26, 28, 31 };
             foreach (int i in d5mods)
@@ -741,7 +760,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             //c5,26 = d5,26, c5,27 = d5,27, c5,29 = d5,29, c5,30 = d5,30, c5,32 = d5,32
-            stageObserver?.Invoke("before_c5", SnapshotWords(x));
+            stageObserver?.Invoke("before_c5", SnapshotWordsManual(x));
             c5 = Round2Operation(c4, d5, a5, b4, x[8], 9);
             int[] c5mods = bNaito ? new int[] { 25, 26, 28, 29, 30, 31 } :
                 new int[] { 25, 26, 28, 29, 31 };
@@ -755,7 +774,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                     i == 30 && (c5 & (1 << 30)) != 0 ||
                     i == 31 && (c5 & (1 << 31)) == (d5 & (1 << 31)))
                 {
-                    if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWords(x));
+                    if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWordsManual(x));
                     continue;
                 }
                 if (i == 29 || i == 30)
@@ -822,7 +841,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                         return null;
                 }
                 c5 = Round2Operation(c4, d5, a5, b4, x[8], 9);
-                if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWords(x));
+                if (i != 31) stageObserver?.Invoke($"c5_{i}", SnapshotWordsManual(x));
                 //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
                 //    throw new ArgumentException();
             }
@@ -832,7 +851,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             //b5,29 = c5,29, b5,30 = 1, b5,32 = 0
-            stageObserver?.Invoke("after_c5", SnapshotWords(x));
+            stageObserver?.Invoke("after_c5", SnapshotWordsManual(x));
             b5 = Round2Operation(b4, c5, d5, a5, x[12], 13);
             int[] b5mods = new int[] { 28, 29, 31 };
             foreach (int i in b5mods)
@@ -841,7 +860,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                     i == 29 && (b5 & (1 << 29)) != 0 ||
                     i == 31 && (b5 & ((uint)1 << 31)) == 0)
                 {
-                    if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWords(x));
+                    if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWordsManual(x));
                     continue;
                 }
                 if (i == 29) {
@@ -895,7 +914,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                         return null;
                 }
                 b5 = Round2Operation(b4, c5, d5, a5, x[12], 13);
-                if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWords(x));
+                if (i != 31) stageObserver?.Invoke($"b5_{i}", SnapshotWordsManual(x));
                 //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
                 ///    throw new ArgumentException();
             }
@@ -904,7 +923,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
 
             //a6,29 = 1, a6,32 = 1
             //newly discovered condition: a6,30 = 0
-            stageObserver?.Invoke("after_b5", SnapshotWords(x));
+            stageObserver?.Invoke("after_b5", SnapshotWordsManual(x));
             a6 = Round2Operation(a5, b5, c5, d5, x[1], 3);
             int[] a6mods = bNaito ? new int[] { 28, 29, 31 } : new int[] { 28, 31 };
             foreach (int i in a6mods)
@@ -927,7 +946,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             //d6,29 = b5,29
-            stageObserver?.Invoke("after_a6", SnapshotWords(x));
+            stageObserver?.Invoke("after_a6", SnapshotWordsManual(x));
             d6 = Round2Operation(d5, a6, b5, c5, x[5], 5);
             if ((d6 & (1 << 28)) != (b5 & (1 << 28)))
             {
@@ -946,7 +965,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             //c6,29 = d6,29, c6,30 = d6,30 + 1, c6,32 = d6,32 + 1
-            stageObserver?.Invoke("after_d6", SnapshotWords(x));
+            stageObserver?.Invoke("after_d6", SnapshotWordsManual(x));
             c6 = Round2Operation(c5, d6, a6, b5, x[9], 9);
             int[] c6mods = new int[] { 28, 29 };
             foreach (int i in c6mods)
@@ -982,7 +1001,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //if (!VerifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito))
             //    throw new ArgumentException();
 
-            stageObserver?.Invoke("after_c6", SnapshotWords(x));
+            stageObserver?.Invoke("after_c6", SnapshotWordsManual(x));
             b6 = Round2Operation(b5, c6, d6, a6, x[13], 13);
             a7 = Round2Operation(a6, b6, c6, d6, x[2], 3);
             d7 = Round2Operation(d6, a7, b6, c6, x[6], 5);
@@ -1001,7 +1020,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //    throw new ArgumentException();
 
             if ((bNaito || (b4 & ((uint)1 << 31)) == (c4 & ((uint)1 << 31)) && ((a6 & (1 << 29)) == 0)) && ((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0))
-                return SnapshotWords(x);
+                return SnapshotWordsManual(x);
         } while (!bNaito);
         if (bNaito)
         {
@@ -1010,7 +1029,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
             //cannot stomp on these first round bit positions either: 10, 12, 29 + 7, 9, 10, 28, 31 + 0, 3, 7, 9, 12, 29
             int[] permutebits = new int[] { 4, 5, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 30 }; //b3 free bit indexes: { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 23, 24, 30 };
             uint b3save = b3, x11save = x[11], x15save = x[15];
-            stageObserver?.Invoke("fallback", SnapshotWords(x));
+            stageObserver?.Invoke("fallback", SnapshotWordsManual(x));
             //if (!((c3 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) ==
             //     (d3 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) &&
             //     (a4 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) == 0 &&
@@ -1043,7 +1062,7 @@ internal sealed class Md4CollisionEngine : HashAlgorithm
                 b9 = Round3Operation(b8, c9, d9, a9, x[12], 15);
                 //a10,32 = 1
                 a10 = Round3Operation(a9, b9, c9, d9, x[2], 3);
-                if (((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0)) return SnapshotWords(x);
+                if (((b9 & ((uint)1 << 31)) != 0 && (a10 & ((uint)1 << 31)) != 0)) return SnapshotWordsManual(x);
                 b3 = b3save;
                 x[11] = x11save;
                 x[15] = x15save;

@@ -211,9 +211,20 @@ internal static class Set7Checks
         foreach (byte[] block in new[] { new byte[64],
             Enumerable.Range(0, 64).Select(i => (byte)i).ToArray(),
             Enumerable.Repeat((byte)255, 64).ToArray() })
+        {
+            uint[] manualWords = Md4CollisionEngine.DecodeBlockWordsManual(block);
+            Check(manualWords.SequenceEqual(Md4CollisionEngine.DecodeBlockWords(block)) &&
+                Md4CollisionEngine.SnapshotWordsManual(manualWords).SequenceEqual(block) &&
+                Md4CollisionEngine.SnapshotWordsManual(manualWords).SequenceEqual(
+                    Md4CollisionEngine.SnapshotWords(manualWords)),
+                "MD4 source manual/native little-endian block round trip");
             Check(Solution7_55.ApplyWangDifferentialManual(block).SequenceEqual(
                 Solution7_55.ApplyWangDifferential(block)),
                 "manual Wang differential across carry boundaries");
+        }
+        Check(Md4CollisionEngine.DecodeBlockWordsManual(
+                [0x12, 0x34, 0x56, 0x78, ..new byte[60]])[0] == 0x78563412u,
+            "MD4 source byte order");
         Md4Result md4 = Solution7_55.Solve();
         uint[] generatedWords = new uint[16];
         for (int word = 0; word < 16; word++)

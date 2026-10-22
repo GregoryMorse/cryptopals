@@ -16,6 +16,45 @@ from Python.Set7.md4_path_conditions import has_implemented_path
 NAITO_SHIELD_MASK = ((1 << 15) - 1) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30)
 
 
+def decode_block_words_manual(block: bytes) -> list[int]:
+    """Decode one MD4 block with the four-byte formula proved in Lean."""
+    if len(block) != 64:
+        raise ValueError("MD4 word decoding requires one 64-byte block")
+    return [
+        block[start]
+        | (block[start + 1] << 8)
+        | (block[start + 2] << 16)
+        | (block[start + 3] << 24)
+        for start in range(0, 64, 4)
+    ]
+
+
+def decode_block_words(block: bytes) -> list[int]:
+    """Native reference for the same little-endian block conversion."""
+    if len(block) != 64:
+        raise ValueError("MD4 word decoding requires one 64-byte block")
+    return [int.from_bytes(block[start:start + 4], "little")
+            for start in range(0, 64, 4)]
+
+
+def encode_block_words_manual(words: list[int]) -> bytes:
+    """Encode sixteen 32-bit words without an integer/byte conversion API."""
+    if len(words) != 16 or any(not 0 <= word < 1 << 32 for word in words):
+        raise ValueError("MD4 word encoding requires sixteen 32-bit words")
+    output = bytearray(64)
+    for index, word in enumerate(words):
+        for offset in range(4):
+            output[4 * index + offset] = (word >> (8 * offset)) & 255
+    return bytes(output)
+
+
+def encode_block_words(words: list[int]) -> bytes:
+    """Native reference for the same little-endian block conversion."""
+    if len(words) != 16 or any(not 0 <= word < 1 << 32 for word in words):
+        raise ValueError("MD4 word encoding requires sixteen 32-bit words")
+    return b"".join(word.to_bytes(4, "little") for word in words)
+
+
 def a3_target(raw: int, b2: int) -> int:
     """Force the first-round a3 path bits before inverse-solving message word 8."""
     target = raw | ((1 << 12) | (1 << 13) | (1 << 14) | (1 << 21))
@@ -190,25 +229,11 @@ class MD4:
         return (MD4.ror(xk, s) - a - ((b & c) | (~b & d))) % 0x100000000
 
     def applyWangDifferential(bts):
-        x = [0] * 16
-        processed = 0
-        for b in bts:
-            i = processed >> 2
-            s = (processed & 3) << 3
-            x[i] = (x[i] & ~(255 << s)) | (b << s)
-            if processed == 63:
-                break
-            processed += 1
+        x = decode_block_words(bts)
         x[1] = (x[1] + (1 << 31)) & 0xFFFFFFFF
         x[2] = (x[2] + (1 << 31) - (1 << 28)) & 0xFFFFFFFF
         x[12] = (x[12] - (1 << 16)) & 0xFFFFFFFF
-        return bytes(
-            [
-                item
-                for sublist in [y.to_bytes(4, "little") for y in x]
-                for item in sublist
-            ]
-        )
+        return encode_block_words(x)
 
     def wangsAttack(bts, bMulti, bNaito, stage_observer=None):
         if len(bts) != 64:
@@ -220,19 +245,7 @@ class MD4:
         # wrong correction of c5,29 probability 1/2
         # Change the modification method of c5,32 so that both of c5,32 = d5,32 and c6,32 = d6,32 + 1 can be corrected probability 3/4
         # satisfying condition in 3rd round probability 1/4
-        x = [0] * 16
-        processed = 0
-        # padding can be added for short messages...
-        # Enumerable.Repeat((byte)128, 1)
-        # .Concat(Enumerable.Repeat((byte)0, (int)(((_bytesProcessed + 8) & 0x7fffffc0) + 55 - _bytesProcessed)))
-        # .Concat(BitConverter.GetBytes((ulong)(_bytesProcessed << 3)))
-        for b in bts:
-            i = processed >> 2
-            s = (processed & 3) << 3
-            x[i] = (x[i] & ~(255 << s)) | (b << s)
-            if processed == 63:
-                break
-            processed += 1
+        x = decode_block_words_manual(bts)
 
         # step 1 - weak message - single step rules 2^25
         a0 = 0x67452301
@@ -448,18 +461,12 @@ class MD4:
             )
         x[15] = MD4.unround1Operation(b3, c4, d4, a4, b4, 19)
         if stage_observer is not None:
-            stage_observer("first_round", b"".join(word.to_bytes(4, "little") for word in x))
+            stage_observer("first_round", encode_block_words_manual(x))
         # if (not MD4.verifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito)):
         #  raise ValueError
 
         if not bMulti:
-            return bytes(
-                [
-                    item
-                    for sublist in [y.to_bytes(4, "little") for y in x]
-                    for item in sublist
-                ]
-            )
+            return encode_block_words_manual(x)
 
         # round/step 2 and 3 - multi-step modification
         # must not "stomp" on the first round conditions
@@ -571,7 +578,7 @@ class MD4:
 
             # d5,19 = a5,19, d5,26 = b4,26, d5,27 = b4,27, d5,29 = b4,29, d5,32 = b4,32
             if stage_observer is not None:
-                stage_observer("after_a5", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_a5", encode_block_words_manual(x))
             d5 = MD4.round2Operation(d4, a5, b4, c4, x[4], 5)
             d5mods = [18, 25, 26, 28, 31]
             for i in d5mods:
@@ -635,7 +642,7 @@ class MD4:
 
             # c5,26 = d5,26, c5,27 = d5,27, c5,29 = d5,29, c5,30 = d5,30, c5,32 = d5,32
             if stage_observer is not None:
-                stage_observer("before_c5", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("before_c5", encode_block_words_manual(x))
             c5 = MD4.round2Operation(c4, d5, a5, b4, x[8], 9)
             c5mods = [25, 26, 28, 29, 30, 31] if bNaito else [25, 26, 28, 29, 31]
             # bContinue = False
@@ -655,7 +662,7 @@ class MD4:
                     and (c5 & (1 << 31)) == (d5 & (1 << 31))
                 ):
                     if stage_observer is not None and i != 31:
-                        stage_observer(f"c5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
+                        stage_observer(f"c5_{i}", encode_block_words_manual(x))
                     continue
                 if i == 29 or i == 30:
                     old_a3 = a3
@@ -738,7 +745,7 @@ class MD4:
                         return None
                 c5 = MD4.round2Operation(c4, d5, a5, b4, x[8], 9)
                 if stage_observer is not None and i != 31:
-                    stage_observer(f"c5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
+                    stage_observer(f"c5_{i}", encode_block_words_manual(x))
                 # if (not MD4.verifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito)):
                 #  raise ValueError
             # if (bContinue): continue
@@ -748,7 +755,7 @@ class MD4:
 
             # b5,29 = c5,29, b5,30 = 1, b5,32 = 0
             if stage_observer is not None:
-                stage_observer("after_c5", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_c5", encode_block_words_manual(x))
             b5 = MD4.round2Operation(b4, c5, d5, a5, x[12], 13)
             b5mods = [28, 29, 31]
             for i in b5mods:
@@ -761,7 +768,7 @@ class MD4:
                     and (b5 & (1 << 31)) == 0
                 ):
                     if stage_observer is not None and i != 31:
-                        stage_observer(f"b5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
+                        stage_observer(f"b5_{i}", encode_block_words_manual(x))
                     continue
                 if i == 29:
                     old_b5 = b5
@@ -828,7 +835,7 @@ class MD4:
                         return None
                 b5 = MD4.round2Operation(b4, c5, d5, a5, x[12], 13)
                 if stage_observer is not None and i != 31:
-                    stage_observer(f"b5_{i}", b"".join(word.to_bytes(4, "little") for word in x))
+                    stage_observer(f"b5_{i}", encode_block_words_manual(x))
                 # if (not MD4.verifyConditions(x, a0, b0, c0, d0, a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4, bMulti, bNaito)):
                 #  raise ValueError
             # if (not MD4.verifyConditions2(x, a0, b0, c0, d0, a5, b5, c5, d5, a6, b6, c6, d6, a7, b7, c7, d7, a8, b8, c8, d8, bNaito, 4)):
@@ -837,7 +844,7 @@ class MD4:
             # a6,29 = 1, a6,32 = 1
             # newly discovered condition: a6,30 = 0
             if stage_observer is not None:
-                stage_observer("after_b5", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_b5", encode_block_words_manual(x))
             a6 = MD4.round2Operation(a5, b5, c5, d5, x[1], 3)
             a6mods = [28, 29, 31] if bNaito else [28, 31]
             for i in a6mods:
@@ -869,7 +876,7 @@ class MD4:
 
             # d6,29 = b5,29
             if stage_observer is not None:
-                stage_observer("after_a6", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_a6", encode_block_words_manual(x))
             d6 = MD4.round2Operation(d5, a6, b5, c5, x[5], 5)
             if (d6 & (1 << 28)) != (b5 & (1 << 28)):
                 # if (not ((b2 & (1 << 30)) != 0)):
@@ -889,7 +896,7 @@ class MD4:
 
             # c6,29 = d6,29, c6,30 = d6,30 + 1, c6,32 = d6,32 + 1
             if stage_observer is not None:
-                stage_observer("after_d6", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_d6", encode_block_words_manual(x))
             c6 = MD4.round2Operation(c5, d6, a6, b5, x[9], 9)
             c6mods = [28, 29]
             for i in c6mods:
@@ -932,7 +939,7 @@ class MD4:
             #  raise ValueError
 
             if stage_observer is not None:
-                stage_observer("after_c6", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("after_c6", encode_block_words_manual(x))
             b6 = MD4.round2Operation(b5, c6, d6, a6, x[13], 13)
             a7 = MD4.round2Operation(a6, b6, c6, d6, x[2], 3)
             d7 = MD4.round2Operation(d6, a7, b6, c6, x[6], 5)
@@ -955,13 +962,7 @@ class MD4:
                 or (b4 & (1 << 31)) == (c4 & (1 << 31))
                 and ((a6 & (1 << 29)) == 0)
             ) and ((b9 & (1 << 31)) != 0 and (a10 & (1 << 31)) != 0):
-                return bytes(
-                    [
-                        item
-                        for sublist in [y.to_bytes(4, "little") for y in x]
-                        for item in sublist
-                    ]
-                )
+                return encode_block_words_manual(x)
             if bNaito:
                 break
         if bNaito:
@@ -991,7 +992,7 @@ class MD4:
             ]  # b3 free bit indexes: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 23, 24, 30]
             b3save, x11save, x15save = b3, x[11], x[15]
             if stage_observer is not None:
-                stage_observer("fallback", b"".join(word.to_bytes(4, "little") for word in x))
+                stage_observer("fallback", encode_block_words_manual(x))
             # if (not ((c3 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) ==
             #     (d3 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) and
             #     (a4 & ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3) | (1 << 4) | (1 << 5) | (1 << 6) | (1 << 7) | (1 << 8) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 12) | (1 << 13) | (1 << 14) | (1 << 17) | (1 << 23) | (1 << 24) | (1 << 30))) == 0 and
@@ -1024,13 +1025,7 @@ class MD4:
                 # a10,32 = 1
                 a10 = MD4.round3Operation(a9, b9, c9, d9, x[2], 3)
                 if (b9 & (1 << 31)) != 0 and (a10 & (1 << 31)) != 0:
-                    return bytes(
-                        [
-                            item
-                            for sublist in [y.to_bytes(4, "little") for y in x]
-                            for item in sublist
-                        ]
-                    )
+                    return encode_block_words_manual(x)
                 b3 = b3save
                 x[11] = x11save
                 x[15] = x15save

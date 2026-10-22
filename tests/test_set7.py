@@ -320,6 +320,35 @@ def test_md4_padding_and_digest_block_boundaries(length):
     assert WangMD4().computeHash(source) == MD4.digest(source) == md4_digest_manual(source)
 
 
+def test_md4_source_block_word_encoding_routes():
+    from Python.Set7.md4_collision import (
+        decode_block_words,
+        decode_block_words_manual,
+        encode_block_words,
+        encode_block_words_manual,
+    )
+
+    blocks = [
+        bytes(64),
+        bytes(range(64)),
+        bytes([255]) * 64,
+        bytes([0x80, 0, 0, 0] * 16),
+        bytes([0, 0, 0, 0x80] * 16),
+    ]
+    for block in blocks:
+        manual = decode_block_words_manual(block)
+        assert manual == decode_block_words(block)
+        assert encode_block_words_manual(manual) == block
+        assert encode_block_words(manual) == block
+    mixed = bytes([0x12, 0x34, 0x56, 0x78] + [0] * 60)
+    assert decode_block_words_manual(mixed)[0] == 0x78563412
+    for malformed in (b"", bytes(63), bytes(65)):
+        with pytest.raises(ValueError):
+            decode_block_words_manual(malformed)
+        with pytest.raises(ValueError):
+            decode_block_words(malformed)
+
+
 def test_md4_certified_zero_source_completion():
     from Python.Set7.md4_collision import generate_collision
 
