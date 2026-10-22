@@ -102,7 +102,7 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 | Round | Exact Challenge 39 exit gate |
 |---|---|
 | 04a | **Closed 2026-10-22.** Prove adaptive source-shaped prime and pair prefix contractions, exact finite tails and composition into `<2^-128` under named conditional escape laws. The focused `-M 2048` Lean axiom audit passes. |
-| 04b | **In progress.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. Still prove that each concrete Python/C# call's chosen offset and bound depend only on consumed bytes, that its byte fold/rejection event matches the fixed-table event, and that every `none` trial and `FromPrimes` recheck abort maps to its indexed call. |
+| 04b | **In progress.** [`Rsa39AdaptiveSampler.lean`](../lean/Rsa39AdaptiveSampler.lean) proves that a finite adaptive bound with `≤2^-256` conditional exhaustion on each bound fiber retains that bound after mixing, independent of the number of possible bounds. Its source-shaped 256-draw prefix theorem derives the same tail from a conditional half-rejection law at every fresh draw and equates complete rejection to `firstGood = none`. [`Rsa39GeneralSampler.lean`](../lean/Rsa39GeneralSampler.lean) proves the exact raw rejection count and `≤2^-256` uniform-table tail for every upper-half limit, including the source's non-power-of-two Miller–Rabin witness bounds. [`Rsa39FreshOffset.lean`](../lean/Rsa39FreshOffset.lean) proves independence of past and future bytes, the uniform future-block law, and finite stopping-offset mixing directly from an IID uniform OS-byte hypothesis; the call schedule supplies a `<2^48` maximum byte budget. The source-shaped cursor loop, exact rejection-table event and fixed/adaptive `≤2^-256` OS-byte law are now proved in `Rsa39SourceCursor`, `Rsa39CursorTable`, `Rsa39CursorFraction` and `Rsa39CursorOsLaw`. Still show each concrete Python/C# nested call's offset, bound and width are prefix-determined and map every `none` trial and `FromPrimes` recheck abort to its indexed call. |
 | 04c | Prove the source's 80-witness Miller–Rabin strong-liar law for each adaptive candidate slot, including witness sampler bounds and all early-exit branches. Establish the per-slot `≤2^-160` report-disagreement law or a stronger bound. |
 | 04d | Transfer the published-theta-backed prime population count through the source's actual first-accepted core sampler to prove conditional escape mass `≥1/800` after every clean prime-search prefix. Escape includes a genuine prime hit or a separately charged abort. |
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
@@ -118,12 +118,21 @@ uniform byte-block events to the 256-word raw table while spelling out the
 per-attempt fold over addressed bytes.
 [`Rsa39SourceRawLaw.lean`](../lean/Rsa39SourceRawLaw.lean) derives the fixed
 uniform table law from IID OS bytes and a finite adaptive event bound when
-the offset and width choices are prefix-determined. All four focused Lean
-audits pass under `-M 2048`. The next 04b step is to relate each concrete
-Python/C# variable-length call to this model: its stopping offset and bound
-must be prefix-determined, its rejection event must be the table event, and
-its abort must map to the appropriate indexed fault slot. The global
-Challenge 39 guarantee is still conditional on that source trace and 04c–04e.
+the offset and width choices are prefix-determined.
+[`Rsa39SourceCursor.lean`](../lean/Rsa39SourceCursor.lean) proves a
+source-shaped sequential 256-attempt loop is non-anticipating, consumes at
+most its budget, and aborts exactly after all 256 attempts reject.
+[`Rsa39CursorTable.lean`](../lean/Rsa39CursorTable.lean) equates that abort
+with the addressed raw-table event;
+[`Rsa39CursorFraction.lean`](../lean/Rsa39CursorFraction.lean) obtains its
+`≤2^-256` finite fraction for upper-half bounds;
+[`Rsa39CursorOsLaw.lean`](../lean/Rsa39CursorOsLaw.lean) derives fixed-call
+and prefix-determined adaptive-call `≤2^-256` bounds directly from IID OS
+bytes. All focused Lean audits pass under `-M 2048`. The next 04b step is
+the nested source trace: show each actual Python/C# call's starting offset,
+bound and width are determined by already consumed bytes and map each abort
+to its indexed fault slot. The global Challenge 39 guarantee remains
+conditional on that trace and 04c–04e.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

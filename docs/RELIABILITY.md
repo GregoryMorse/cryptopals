@@ -297,6 +297,21 @@ prefix-determined. These are mathematical models of the manual Python/C#
 loops; the unproved step is still the source execution trace's correspondence
 to the model, including the prefix property of adaptive call choices and
 every abort.
+[`Rsa39SourceCursor.lean`](../lean/Rsa39SourceCursor.lean) models the actual
+256-attempt sequential loop with a byte cursor. It proves that both the
+outcome and cursor depend only on the bytes the call could read, that the
+cursor stays within its fixed budget, and that an abort consumes all 256
+blocks and occurs exactly when all their masked values reject.
+[`Rsa39CursorTable.lean`](../lean/Rsa39CursorTable.lean) identifies this
+abort with the 256-word raw table event despite successful calls stopping
+early. [`Rsa39CursorFraction.lean`](../lean/Rsa39CursorFraction.lean) transfers
+the general upper-half rejection count to that exact event.
+[`Rsa39CursorOsLaw.lean`](../lean/Rsa39CursorOsLaw.lean) proves a fixed call's
+abort chance is at most `2^-256` from IID OS bytes and proves the same bound
+for a finite adaptive choice under an explicit prefix-determined-choice
+premise. The nested RSA execution must still provide that premise for each
+actual candidate, witness, pair retry and `FromPrimes` recheck, and attribute
+each abort to its indexed call.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

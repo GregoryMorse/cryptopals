@@ -1,0 +1,4 @@
+import Rsa39CursorOsLaw
+
+#print axioms Cryptopals.Rsa39CursorOsLaw.fixed_source_loop_abort_probability
+#print axioms Cryptopals.Rsa39CursorOsLaw.stopped_source_loop_abort_probability
