@@ -1,0 +1,6 @@
+import Timing32SourceSignal
+
+#print axioms Cryptopals.NoisyTimingBudget.source_control_ne
+#print axioms Cryptopals.NoisyTimingBudget.source_probe_length
+#print axioms Cryptopals.NoisyTimingBudget.source_probe_suffix_length
+#print axioms Cryptopals.NoisyTimingBudget.source_ideal_pair_signal
