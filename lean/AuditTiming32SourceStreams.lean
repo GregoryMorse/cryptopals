@@ -1,3 +1,7 @@
 import Timing32SourceStreams
 
+#print axioms Cryptopals.NoisyTimingBudget.bounded_uniform_table_is_pi
+#print axioms Cryptopals.NoisyTimingBudget.source_noise_stream_law
+#print axioms Cryptopals.NoisyTimingBudget.source_shuffle_stream_law
 #print axioms Cryptopals.NoisyTimingBudget.source_noise_shuffle_independent
+#print axioms Cryptopals.NoisyTimingBudget.source_streams_joint_law

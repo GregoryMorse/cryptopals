@@ -328,7 +328,8 @@ upgrades the finite bijection to an exact fixed-order event probability;
 [`Timing32SourceOrder.lean`](../lean/Timing32SourceOrder.lean) applies it to
 the actual 255 descending bounded draws per source round. Independently,
 [`Timing32SourceStreams.lean`](../lean/Timing32SourceStreams.lean) proves the
-complete ideal noise and shuffle streams are independent. The remaining
+complete ideal noise and shuffle streams have uniform product marginals,
+are independent, and have their joint product law. The remaining
 source bridge must turn noise coordinates into the uniform per-slot pair
 table, combine it with the random source order to obtain each candidate's
 1,025-pair score law, and cover every adaptive early-stop prefix.
