@@ -74,8 +74,14 @@ through the byte interpreter and exclude rejection of an eligible prime.
 `Rsa39PrimeCapCoverage` covers actual prime-search cap exhaustion, at any
 observation step, by all 512 full missed-prime prefixes at total probability
 `≤2^-183`. This closes 04d under IID OS bytes and the named theta-backed
-prime-population premise. Pair-loop probability transfer and total host
-failure-event composition remain open in 04e–04f.
+prime-population premise. `Rsa39SelectedOutputRatio`, `Rsa39OptionalRatio`
+and `Rsa39StoppedOutputRatio` now transfer exact subset ratios through
+optional adaptive source calls. `Rsa39CoreSubsetLaw` and `Rsa39FirstHitLaw`
+prove the actual first-eligible-prime subset law, including conditional
+domination under a named past-byte selected-prefix premise and an
+unconditional source corollary that discharges it. Connecting both
+source-accepted factors and earlier pair history to these events, then
+composing the pair-cap and total failure bounds, remains open in 04e–04f.
 Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic

@@ -1,8 +1,8 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-22
-found **31,121 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 16,040 of those names; 15,081 names
+found **31,149 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 16,068 of those names; 15,081 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
 15,081 additional names into 115 batches and asks Lean for each theorem's
@@ -30,7 +30,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,297 local Lean files, including the copied
+The inventory also scans 9,307 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms

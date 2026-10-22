@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,121 public theorem declarations in root Lean
+listings, inventories all 31,149 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -62,6 +62,20 @@ from the explicit theta estimate. All 13 endpoints pass focused axiom
 audits at `-M 2048`; 21 Python RSA tests and the C# Set 5 checks pass.
 Round 04d is closed. Actual pair-loop transfer and total wrong-or-no-key
 composition remain in 04e–04f.
+
+**Challenge 39 actual first-eligible-prime law (2026-10-22).**
+`Rsa39SelectedOutputRatio`, `Rsa39OptionalRatio` and
+`Rsa39StoppedOutputRatio` prove exact accepted-output subset ratios through
+the bounded byte sampler and optional adaptive stopping.
+`Rsa39CoreSubsetLaw` transfers the common retry factor through the four-to-one
+forced-bit map. `Rsa39FirstHitLaw` proves disjoint first-hit events in the
+actual selected candidate history and their exact eligible-prime subset
+ratio. It gives conditional subset domination under an explicit past-byte
+selected-prefix premise; the unconditional source version discharges that
+premise. All 28 endpoints pass focused axiom audits at `-M 2048`. The two
+source-accepted factors and prior pair history still need to be connected
+to those events in 04e.3–04e.4. A completed search's distribution cannot be
+declared uniform merely by discarding witness/sampler aborts.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

@@ -1,0 +1,14 @@
+import Rsa39FirstHitLaw
+
+#print axioms Cryptopals.Rsa39FirstHitLaw.unconditional_prefix_condition
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitAt_prefix
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitAt_not_missedDraw
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitAt_pairwise_disjoint
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitAt_measurable
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitOn_measurable
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitAt_ratio_on
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitOn_ratio_on
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitOn_subset_current
+#print axioms Cryptopals.Rsa39FirstHitLaw.firstHitOn_subset_domination
+#print axioms Cryptopals.Rsa39FirstHitLaw.source_firstHit_ratio
+#print axioms Cryptopals.Rsa39FirstHitLaw.source_firstHit_subset_bound

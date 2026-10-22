@@ -1,0 +1,9 @@
+import Rsa39CoreSubsetLaw
+
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.coreResidues_iff
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.coreResidues_card
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.coreResidues_below
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.coreOutput_iff_selected
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.coreOutput_event_eq_selected
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.stopped_coreOutput_measurable
+#print axioms Cryptopals.Rsa39CoreSubsetLaw.stopped_coreOutput_ratio_on

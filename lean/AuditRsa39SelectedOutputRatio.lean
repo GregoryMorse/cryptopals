@@ -1,0 +1,6 @@
+import Rsa39SelectedOutputRatio
+
+#print axioms Cryptopals.Rsa39SelectedOutputRatio.raw_selected_card_ratio
+#print axioms Cryptopals.Rsa39SelectedOutputRatio.uniform_raw_selected_ratio
+#print axioms Cryptopals.Rsa39SelectedOutputRatio.fixed_selectedOutput_eq_uniform_raw
+#print axioms Cryptopals.Rsa39SelectedOutputRatio.fixed_selectedOutput_ratio

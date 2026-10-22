@@ -1,0 +1,5 @@
+import Rsa39OptionalRatio
+
+#print axioms Cryptopals.Rsa39OptionalRatio.optional_fiber_measurable
+#print axioms Cryptopals.Rsa39OptionalRatio.optional_next_event_measurable
+#print axioms Cryptopals.Rsa39OptionalRatio.stopped_optional_next_event_ratio_on
