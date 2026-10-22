@@ -389,6 +389,12 @@ failure event, including sampler aborts.
 predicate of the key phase at that call, is determined by OS bytes before the
 slot's cursor. This covers the phase, candidate word and prior witness count
 as per-call prefix facts; the 80-step assembly remains open.
+`Rsa39OptionalRelative` and `Rsa39OptionalWitness` prove the source witness
+bound remains relative to the mass of an earlier passing prefix even when
+the selected call is absent. `Rsa39OptionalWitnessPrefixTail` then gives the
+80-step `2^-160` tail for optional source-phase transitions under explicit
+controller event equalities. The whole-controller trace still must supply
+those equalities before the fresh-key claim closes.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

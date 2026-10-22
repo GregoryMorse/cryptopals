@@ -33,13 +33,14 @@ source byte cursor has a fixed and adaptive `<=1/4` one-witness probability
 under IID OS bytes. `Rsa39SourceWitnessStep` transfers this law to the exact
 prime-phase continuation and final `.found` transitions. An 80-call `2^-160`
 stopped-prefix theorem is proved under explicit controller-trace premises.
-The exact Rabin/Monier strong-liar
-count remains a named published-theorem premise. The concrete key-controller
-phase at each selected slot is now proved past-byte measurable; assembling
-all 80 phase/slot fibers into a report event, prime/pair escape laws and total
-host failure-event composition remain open, so this does not yet certify the
-complete fresh-key API. Arbitrary caller-selected
-bit sizes and exponents require separate density bounds; the deterministic
+The exact Rabin/Monier strong-liar count remains a named published-theorem
+premise. The concrete key-controller phase at each selected slot is proved
+past-byte measurable. The optional 80-call source-phase tail is bounded by
+`2^-160` under explicit passing-prefix event equalities. The concrete
+whole-controller trace must supply those equalities; prime/pair escape laws
+and total host failure-event composition also remain open. Thus this does
+not yet certify the complete fresh-key API. Arbitrary caller-selected bit
+sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.
 
 **SEA route boundary (2026-10-20).** The default Python/C# counter checks
