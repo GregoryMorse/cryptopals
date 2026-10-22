@@ -1,0 +1,10 @@
+import Rsa39KeyWitnessLog
+
+#print axioms Cryptopals.Rsa39KeyWitnessLog.eraseKey_step
+#print axioms Cryptopals.Rsa39KeyWitnessLog.eraseKey_loggedAt
+#print axioms Cryptopals.Rsa39KeyWitnessLog.goodKey_step
+#print axioms Cryptopals.Rsa39KeyWitnessLog.goodKey_loggedAt
+#print axioms Cryptopals.Rsa39KeyWitnessLog.found_key_has_two_eighty_witness_logs
+#print axioms Cryptopals.Rsa39KeyWitnessLog.traceKey_step
+#print axioms Cryptopals.Rsa39KeyWitnessLog.traceKey_loggedAt
+#print axioms Cryptopals.Rsa39KeyWitnessLog.found_key_has_two_source_answer_segments

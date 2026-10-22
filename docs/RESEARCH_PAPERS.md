@@ -39,9 +39,15 @@ past-byte measurable. The optional 80-call source-phase tail is bounded by
 `2^-160` under explicit passing-prefix event equalities. The concrete
 controller now has exact nonfinal next-call and final-witness phase
 equalities, with actual next-slot selection and consumed-cursor propagation;
-these still need assembly over 80 finite slot indices. Prime/pair escape laws
-and total host failure-event composition also remain open. Thus this does
-not yet certify the complete fresh-key API. Arbitrary caller-selected bit
+these still need assembly over 80 finite slot indices. The proof-only
+`Rsa39WitnessLog` exposes 80 actual contiguous passing
+prime-search answers, while `Rsa39KeyWitnessLog` carries two 80-witness
+passing segments in the full key-generation answer list to a reported key,
+with exact controller erasure. This does not replace the Rabin/Monier premise
+or discharge the adaptive OS-byte
+event assembly. Prime/pair escape laws and total host failure-event
+composition also remain open. Thus this does not yet certify the complete
+fresh-key API. Arbitrary caller-selected bit
 sizes and exponents require separate density bounds; the deterministic
 official Challenge 39 fixture is unaffected.
 

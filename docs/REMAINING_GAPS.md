@@ -108,6 +108,16 @@ to row 05. These subdivide row 04; they do not add challenges to the total.
 | 04e | Transfer first-prime exchangeability and the source-specific distinct/full-width pair population to the variable-length, fresh-OS pair loop. Prove conditional escape mass `≥3/8` after every clean rejected-pair prefix, including abort and recheck branches. |
 | 04f | Instantiate the audited total-failure theorem with 04b–04e, prove source wrong-or-no-key event inclusion, and run focused Python/C# default and manual/reference parity checks. Close row 04 only when the source-level bound is unconditional apart from independent uniform OS entropy and the named published theta estimate. |
 
+The remaining 04c work is split into one proof gate per round. These refine
+the open 04c row; they do not change the 40-row repository count.
+
+| Round | Focused gate |
+|---|---|
+| 04c.1 | **Closed 2026-10-22.** Prove the 80 passing results for each reported prime are actual contiguous source-answer segments, retain both segments across the full key controller, and audit the Lean modules under `-M 2048`. |
+| 04c.2 | Prove each key-wide segment corresponds to one screened candidate and its successive selected `CallSlot` witness ordinals, with exact byte-cursor succession and no intervening selected call. |
+| 04c.3 | Equate each candidate's 80-step indexed passing event with the `Rsa39OptionalWitnessPrefixTail` event; union over the finite candidate slots and prove the false-prime report bound using the named Rabin/Monier quarter premise. |
+| 04c.4 | Prove the whole-source wrong-report inclusion, separating sampler aborts and recheck aborts from passing-witness errors; attach their existing finite abort budgets without counting them twice. |
+
 Round 04b now also has an exact byte-to-word bridge:
 [`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) proves the manual
 big-endian fold is a bijection and checks the 129-byte candidate and 128-byte
@@ -227,6 +237,15 @@ witness produces the next selected source slot at step `steps+1`, with its
 cursor equal to the sampler's actual consumed-byte cursor. The remaining
 step is to assemble the 80 indexed transitions into each candidate's
 passing-prefix event and establish candidate-wide failure-event inclusion.
+`Rsa39WitnessLog` now proves that a prime-search `.found` phase has 80
+passing witness results in one contiguous segment of the actual sampler
+answer list. `Rsa39KeyWitnessLog` retains both 80-witness passing lists
+through the second search and pair/recheck phases, proves both runs appear
+as contiguous segments of the full key-generation answer list, and erases
+exactly to the existing key controller. These are deterministic source-trace
+certificates; the indexed OS-byte probability event, sampler-abort charge,
+and report inclusion remain open in 04c. Both new focused `-M 2048` axiom
+audits use only Lean's standard foundational axioms.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

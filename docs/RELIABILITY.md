@@ -402,6 +402,15 @@ changes controller phase, and records both recheck transitions. It now also
 proves a passing nonfinal witness yields the next finite selected slot at
 exactly the next source step and the actual consumed-byte cursor. The 80-step
 indexed event assembly and final wrong-report event are still open.
+`Rsa39WitnessLog` proves a reported prime has 80 passing sample results
+contiguously after its candidate word in the actual prime-search answer
+sequence. `Rsa39KeyWitnessLog` projects exactly to the source key controller
+and proves a reported key carries two such 80-witness passing segments in
+the full key-generation answer list through both prime searches, pair
+selection and rechecks. Their placement into selected OS-byte slots and the
+adaptive event union remain
+to be proved; these deterministic certificates alone do not establish the
+fresh-key failure probability.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
