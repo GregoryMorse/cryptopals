@@ -37,6 +37,20 @@ def correctA6Checked (block : Block) (bit : BitVec 5)
     some (Cryptopals.MD4A6Correction55.naitoSignedA6Candidate block bit)
   else none
 
+/-- The active Python/C# branch omits the commented-out shield rejection. -/
+def hostA6Step (block : Block) (bit : BitVec 5) (wanted : Bool) : Block :=
+  if a6BitMet block bit wanted then block
+  else Cryptopals.MD4A6Correction55.naitoSignedA6Candidate block bit
+
+/-- Once the earlier round supplies the shield, omitting that rejection is
+    valid for every block, including both skip and correction branches. -/
+theorem checked_eq_host_of_shield (block : Block) (bit : BitVec 5)
+    (wanted : Bool) (shield : b1Shield block bit) :
+    correctA6Checked block bit wanted = some (hostA6Step block bit wanted) := by
+  by_cases met : a6BitMet block bit wanted
+  · simp [correctA6Checked, hostA6Step, met]
+  · simp [correctA6Checked, hostA6Step, met, shield]
+
 theorem signed_candidate_meets_target (block : Block) (bit : BitVec 5)
     (wanted : Bool)
     (valid : bit = 25#5 ∨ bit = 26#5 ∨ bit = 28#5)
@@ -156,6 +170,43 @@ def runA6Checked (block : Block) : Option Block :=
     (fun current => correctA6Checked current (25#5) true)
     (fun current => correctA6Checked current (26#5) false)
     (fun current => correctA6Checked current (28#5) true) block
+
+/-- The three source corrections in the exact Python/C# loop order. -/
+def hostA6Run (block : Block) : Block :=
+  let after28 := hostA6Step block (25#5) true
+  let after29 := hostA6Step after28 (26#5) false
+  hostA6Step after29 (28#5) true
+
+/-- All three omitted host shield checks are justified by the prepared
+    first-round state, and each correction preserves the later shields. -/
+theorem checked_run_eq_host_of_shields (block : Block)
+    (shields : allA6Shields block) :
+    runA6Checked block = some (hostA6Run block) := by
+  let after28 := hostA6Step block (25#5) true
+  let after29 := hostA6Step after28 (26#5) false
+  have first : correctA6Checked block (25#5) true = some after28 :=
+    checked_eq_host_of_shield block (25#5) true shields.1
+  have shield29 : b1Shield after28 (26#5) :=
+    checked_preserves_shield block after28 (25#5) true (26#5)
+      shields.2.1 first
+  have shield31After28 : b1Shield after28 (28#5) :=
+    checked_preserves_shield block after28 (25#5) true (28#5)
+      shields.2.2 first
+  have second : correctA6Checked after28 (26#5) false = some after29 :=
+    checked_eq_host_of_shield after28 (26#5) false shield29
+  have shield31 : b1Shield after29 (28#5) :=
+    checked_preserves_shield after28 after29 (26#5) false (28#5)
+      shield31After28 second
+  have third : correctA6Checked after29 (28#5) true =
+      some (hostA6Step after29 (28#5) true) :=
+    checked_eq_host_of_shield after29 (28#5) true shield31
+  change Cryptopals.MD4B5Ordered55.composeThree
+    (fun current => correctA6Checked current (25#5) true)
+    (fun current => correctA6Checked current (26#5) false)
+    (fun current => correctA6Checked current (28#5) true) block =
+      some (hostA6Step after29 (28#5) true)
+  exact Cryptopals.MD4B5Ordered55.compose_three_accepts
+    _ _ _ block after28 after29 _ first second third
 
 /-- The accepted three-branch a6 run leaves every c5 and b5 path bit
     unchanged, regardless of which branches needed correction. -/

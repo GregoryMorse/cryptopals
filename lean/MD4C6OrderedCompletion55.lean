@@ -46,6 +46,28 @@ def runC6LowChecked (block : Block) : Option Block :=
     (fun current => correctC6Checked current (28#5) true)
     (fun current => correctC6Checked current (29#5) false) block
 
+def hostC6LowRun (block : Block) : Block :=
+  let after28 := hostC6LowStep block (28#5) true
+  hostC6LowStep after28 (29#5) false
+
+theorem checked_run_eq_host_of_shields (block : Block)
+    (shields : allC6LowShields block) :
+    runC6LowChecked block = some (hostC6LowRun block) := by
+  let after28 := hostC6LowStep block (28#5) true
+  have first : correctC6Checked block (28#5) true = some after28 :=
+    checked_eq_host_of_shield block (28#5) true shields.1
+  have shield29 : b3Shield after28 (29#5) :=
+    checked_preserves_later_shield block after28 (28#5) (29#5)
+      true shields.2 first
+  have second : correctC6Checked after28 (29#5) false =
+      some (hostC6LowStep after28 (29#5) false) :=
+    checked_eq_host_of_shield after28 (29#5) false shield29
+  change composeTwo
+    (fun current => correctC6Checked current (28#5) true)
+    (fun current => correctC6Checked current (29#5) false) block =
+      some (hostC6LowStep after28 (29#5) false)
+  exact compose_two_accepts _ _ block after28 _ first second
+
 theorem run_c6_low_preserves_through_c5 (block final : Block)
     (accepted : runC6LowChecked block = some final) :
     secondPrefix final 3 = secondPrefix block 3 := by

@@ -33,6 +33,17 @@ def correctD6Checked (block : Block) : Option Block :=
     some (Cryptopals.MD4D6Correction55.naitoSignedD6Candidate block)
   else none
 
+def hostD6Step (block : Block) : Block :=
+  if d6Bit28Met block then block
+  else Cryptopals.MD4D6Correction55.naitoSignedD6Candidate block
+
+theorem checked_eq_host_of_shield (block : Block)
+    (shield : b2Shield block) :
+    correctD6Checked block = some (hostD6Step block) := by
+  by_cases met : d6Bit28Met block
+  · simp [correctD6Checked, hostD6Step, met]
+  · simp [correctD6Checked, hostD6Step, met, shield]
+
 private theorem b5_of_a6_state (block : Block) :
     (secondPrefix block 5)[2] = (secondPrefix block 4)[1] := by
   change (Cryptopals.MD4.roundStep (secondPrefix block 4) 1 4 block)[2] = _

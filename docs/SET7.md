@@ -294,6 +294,13 @@ blocks; both unchanged and changed outputs occurred at every stage in this run.
 proves that observing these stages leaves the modeled result unchanged for
 every starting block, that every checked modifier stage completes, and that
 the trace followed by selection equals the executable one-attempt model.
+The host code comments out shield rejection in its three A6 repairs, D6
+repair, and three C6 repairs. Lean now defines those guard-free host branches
+and proves they equal the checked branches whenever the previously proved
+shields hold. The proof covers the complete ordered A6 and low-C6 loops,
+including preservation of the later shields after earlier repairs, and
+composes the entire late A6/D6/C6 sequence under its stage-specific shields. It does
+not yet establish the entire Python/C# modifier correspondence.
 The separate
 [one-attempt comparison](../scripts/check_md4_attempt_parity.py) checks the
 selector and final candidate across all three languages (52 tested inputs in

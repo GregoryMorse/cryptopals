@@ -27,6 +27,17 @@ def correctHighChecked (block : Block) : Option Block :=
     some (Cryptopals.MD4C6Bit32Correction55.specialCorrection block)
   else none
 
+def hostC6HighStep (block : Block) : Block :=
+  if Cryptopals.MD4C6Ordered55.c6BitMet block (31#5) false then block
+  else Cryptopals.MD4C6Bit32Correction55.specialCorrection block
+
+theorem checked_eq_host_of_ready (block : Block)
+    (ready : highReady block) :
+    correctHighChecked block = some (hostC6HighStep block) := by
+  by_cases met : Cryptopals.MD4C6Ordered55.c6BitMet block (31#5) false
+  · simp [correctHighChecked, hostC6HighStep, met]
+  · simp [correctHighChecked, hostC6HighStep, met, ready]
+
 theorem correction_meets_high_target (block : Block)
     (ready : highReady block)
     (missing : ¬ Cryptopals.MD4C6Ordered55.c6BitMet block (31#5) false) :

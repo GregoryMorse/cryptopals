@@ -3,3 +3,11 @@ import MD4SourceStageTrace55
 #print axioms Cryptopals.MD4SourceStageTrace55.run_final_eq_source
 #print axioms Cryptopals.MD4SourceStageTrace55.run_exists
 #print axioms Cryptopals.MD4SourceStageTrace55.attempt_via_trace_eq_source
+
+#print axioms Cryptopals.MD4A6Ordered55.checked_eq_host_of_shield
+#print axioms Cryptopals.MD4A6Ordered55.checked_run_eq_host_of_shields
+#print axioms Cryptopals.MD4D6Ordered55.checked_eq_host_of_shield
+#print axioms Cryptopals.MD4C6Ordered55.checked_eq_host_of_shield
+#print axioms Cryptopals.MD4C6Ordered55.checked_run_eq_host_of_shields
+#print axioms Cryptopals.MD4C6HighOrdered55.checked_eq_host_of_ready
+#print axioms Cryptopals.MD4ExecutableSource55.checked_late_eq_host

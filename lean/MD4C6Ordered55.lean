@@ -43,6 +43,18 @@ def correctC6Checked (block : Block) (bit : BitVec 5)
       (bit - 9))
   else none
 
+def hostC6LowStep (block : Block) (bit : BitVec 5) (equal : Bool) : Block :=
+  if c6BitMet block bit equal then block
+  else Cryptopals.MD4C6Correction55.naitoSignedC6Candidate block (bit - 9)
+
+theorem checked_eq_host_of_shield (block : Block) (bit : BitVec 5)
+    (equal : Bool) (shield : b3Shield block bit) :
+    correctC6Checked block bit equal =
+      some (hostC6LowStep block bit equal) := by
+  by_cases met : c6BitMet block bit equal
+  · simp [correctC6Checked, hostC6LowStep, met]
+  · simp [correctC6Checked, hostC6LowStep, met, shield]
+
 theorem signed_candidate_meets_target (block : Block) (bit : BitVec 5)
     (equal : Bool) (valid : bit = 28#5 ∨ bit = 29#5)
     (shield : b3Shield block bit)

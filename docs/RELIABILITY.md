@@ -145,6 +145,12 @@ read-only three-way parity harness matches all 15 source-stage blocks for
 three B5 bit stages had both unchanged and changed outputs in that sample. The Lean stage
 trace is proved result- and rejection-equivalent to the modeled source for
 every 16-word input; the host parity count remains finite regression evidence.
+For A6, D6 and C6, the guard-free host skip/repair expressions now have Lean
+equivalence theorems under the prepared shields, including the complete
+three-step A6 and two-step low-C6 loops, composed into one late-stage result.
+This removes the apparent mismatch
+caused by commented-out host guard rejections on the source-reachable path;
+the other host branches still need arbitrary-input refinement.
 `scripts/profile_md4_sampler.py` probes the exhaustion event:
 with seed `0x55a55a`, all 100,000 reproducible candidate blocks passed the
 implemented path and manual digest checks, and no fallback search went beyond
