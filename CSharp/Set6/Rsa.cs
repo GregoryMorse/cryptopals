@@ -78,6 +78,8 @@ internal static class PrattPadding48
         HashSet<BigInteger> certified = [];
         BigInteger Power(BigInteger value, BigInteger exponent, BigInteger modulus) =>
             manual ? Arithmetic.ModExp(value, exponent, modulus) : BigInteger.ModPow(value, exponent, modulus);
+        BigInteger Gcd(BigInteger left, BigInteger right) => manual
+            ? Arithmetic.ExtendedGcd(left, right).Gcd : BigInteger.GreatestCommonDivisor(left, right);
         foreach (JsonElement row in data.RootElement.GetProperty("nodes").EnumerateArray())
         {
             BigInteger n = Decimal(row.GetProperty("n"));
@@ -92,7 +94,7 @@ internal static class PrattPadding48
             if (n <= 2 || certified.Contains(n) || product != n - 1 || Power(basis, n - 1, n) != 1)
                 return false;
             if (factors.Distinct().Any(factor =>
-                BigInteger.GreatestCommonDivisor(Power(basis, (n - 1) / factor, n) - 1, n) != 1))
+                Gcd(Power(basis, (n - 1) / factor, n) - 1, n) != 1))
                 return false;
             certified.Add(n);
         }

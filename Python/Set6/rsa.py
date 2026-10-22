@@ -9,7 +9,7 @@ from Python.data import DATA
 from Python.entropy import Entropy
 from Python.reliability import byte_rejection_attempts
 from Python.Set1.Solution1_1 import decode_hex_manual
-from Python.Set5.arithmetic import decode_integer_manual, invmod, is_probable_prime, modexp
+from Python.Set5.arithmetic import decode_integer_manual, extended_gcd, invmod, is_probable_prime, modexp
 from Python.Set5.Solution5_39 import RsaPublicKey
 
 FIXTURE_PRIMALITY_ROUNDS = 80
@@ -22,6 +22,7 @@ def verify_padding48_pratt(p: int, q: int, *, manual: bool = False) -> bool:
         return False
     certified: set[int] = set()
     power = modexp if manual else pow
+    gcd_fn = (lambda left, right: extended_gcd(left, right)[0]) if manual else gcd
     for row in certificate["nodes"]:
         n, base = int(row["n"]), int(row["base"])
         factors = [int(factor) for factor in row["factors"]]
@@ -38,7 +39,7 @@ def verify_padding48_pratt(p: int, q: int, *, manual: bool = False) -> bool:
             product *= factor
         if n <= 2 or n in certified or product != n - 1 or power(base, n - 1, n) != 1:
             return False
-        if any(gcd(power(base, (n - 1) // factor, n) - 1, n) != 1 for factor in set(factors)):
+        if any(gcd_fn(power(base, (n - 1) // factor, n) - 1, n) != 1 for factor in set(factors)):
             return False
         certified.add(n)
     return p in certified and q in certified

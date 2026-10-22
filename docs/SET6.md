@@ -195,12 +195,15 @@ results are cached within a process; the generic attack functions remain fresh.
 The final recovered representative must also re-encrypt to the input ciphertext.
 
 For this fixed 768-bit case, Python and C# check the same recursive Lucas/Pratt
-factor certificates that Lean proves. The active P was constructed with a fully
+factor certificates that Lean proves, using handwritten modular exponentiation
+and Euclidean gcd in their manual routes. The active P was constructed with a fully
 factored predecessor; the original OpenSSL P is retained in the fixture file as
 a reference. Thus the certified run has no random primality-test failure or
 sampler exhaustion. Other RSA factors retain the manual and native 80-round
 Miller–Rabin route. Run `python scripts/generate_padding48_pratt_data.py --check`
-to verify the host certificate table matches the Lean witnesses.
+to verify the host certificate table matches the Lean witnesses, then
+`python scripts/check_padding48_pratt_hosts.py` to check both host routes and
+a deliberately altered factor.
 [PARI/GP's `isprime` documentation](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html)
 describes its BPSW screen, Selfridge P−1 option, APRCL for medium inputs, and
 ECPP for larger ones; its default `primecert` emits an ECPP certificate. This

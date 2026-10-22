@@ -452,6 +452,7 @@ def test_complete_case_pratt_certificate_rejects_modified_factor():
     assert rsa.verify_padding48_pratt(p, q)
     assert rsa.verify_padding48_pratt(p, q, manual=True)
     assert not rsa.verify_padding48_pratt(p + 2, q)
+    assert not rsa.verify_padding48_pratt(p + 2, q, manual=True)
 
 
 def test_padding_oracle_rejects_invalid_inputs_and_limits_false_oracle():
