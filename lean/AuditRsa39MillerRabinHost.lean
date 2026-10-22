@@ -4,3 +4,9 @@ import Rsa39MillerRabinHost
 #print axioms Cryptopals.Rsa39MillerRabinHost.candidateWord_at_least_five
 #print axioms Cryptopals.Rsa39MillerRabinHost.accepted_sample_iff_strongPass
 #print axioms Cryptopals.Rsa39MillerRabinHost.witness_step_found_iff
+#print axioms Cryptopals.Rsa39MillerRabinHost.prime_sample_always_accepted
+#print axioms Cryptopals.Rsa39MillerRabinHost.eligible_prime_passes_screen
+#print axioms Cryptopals.Rsa39MillerRabinHost.prime_witness_step_of_prime
+#print axioms Cryptopals.Rsa39MillerRabinHost.eligible_prime_starts_witnesses
+#print axioms Cryptopals.Rsa39MillerRabinHost.prime_witness_list_complete
+#print axioms Cryptopals.Rsa39MillerRabinHost.eligible_prime_eighty_witnesses_found

@@ -1,0 +1,7 @@
+import Rsa39PrimeWitnessCompleteness
+
+#print axioms Cryptopals.Rsa39PrimeWitnessCompleteness.square_chain_hits_neg_one
+#print axioms Cryptopals.Rsa39PrimeWitnessCompleteness.powMod_eq_iff_zmod
+#print axioms Cryptopals.Rsa39PrimeWitnessCompleteness.cast_modulus_minus_one
+#print axioms Cryptopals.Rsa39PrimeWitnessCompleteness.strongPass_of_prime
+#print axioms Cryptopals.Rsa39PrimeWitnessCompleteness.witnessPass_of_prime

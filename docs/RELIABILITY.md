@@ -367,8 +367,13 @@ bound: base 1 is always a liar and its removal more than compensates for the
 smaller denominator. [`Rsa39MillerRabinHost.lean`](../lean/Rsa39MillerRabinHost.lean)
 ties a sampled witness and the prime controller's found branch to the
 canonical predicate. The Rabin/Monier cardinal theorem remains a named
-premise, not a Lean-proved group theorem. The adaptive accepted-witness law,
-prime no-false-rejection and whole-controller report event still need proofs.
+premise, not a Lean-proved group theorem.
+[`Rsa39PrimeWitnessCompleteness.lean`](../lean/Rsa39PrimeWitnessCompleteness.lean)
+proves the other direction from Fermat's theorem and a general integral-domain
+square-chain lemma: every nonzero base passes for a genuine prime. The host
+bridge proves eligible primes pass the deterministic screen and reach
+`.found` after 80 successfully sampled witnesses. The adaptive
+accepted-witness law and whole-controller report event still need proofs.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
