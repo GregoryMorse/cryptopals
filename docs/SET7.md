@@ -285,6 +285,14 @@ that every candidate returned by the modeled source selector is a
 collision; its final verifier cannot reject that candidate. The modeled
 finite search has a deterministic all-zero fallback and zero exhaustion;
 arbitrary-input Python/C# control-flow refinement remains open.
+[`MD4HostRetry55.lean`](../lean/MD4HostRetry55.lean) strengthens that
+model at the byte boundary: it proves the fallback input is exactly 64 zero
+bytes, the one-based outer attempt count never exceeds the random budget plus
+one, and every returned byte pair is distinct with equal fully padded MD4
+digests. Its registered audit has only standard Lean axioms. The C# manual
+outer verifier now parses the candidate with the same explicit little-endian
+loader as the modifier and byte bridge; the concise route retains the native
+reader.
 
 The [executable Lean source](../lean/MD4ExecutableSource55.lean)
 composes the checked correction stages into one `Option` program.

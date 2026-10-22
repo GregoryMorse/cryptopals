@@ -1,0 +1,9 @@
+import MD4HostRetry55
+
+#print axioms Cryptopals.MD4HostRetry55.zero_bytes_literal
+#print axioms Cryptopals.MD4HostRetry55.zero_attempt
+#print axioms Cryptopals.MD4HostRetry55.counted_search_with_collision
+#print axioms Cryptopals.MD4HostRetry55.counted_search_with_bounds
+#print axioms Cryptopals.MD4HostRetry55.counted_search_collision
+#print axioms Cryptopals.MD4HostRetry55.counted_search_bounds
+#print axioms Cryptopals.MD4HostRetry55.complete_counted_collision

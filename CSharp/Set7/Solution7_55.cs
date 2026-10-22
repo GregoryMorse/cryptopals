@@ -112,10 +112,9 @@ public static class Solution7_55
         Md4Collision? Verify(byte[]? candidate, int attempt)
         {
             if (candidate is null) return null;
-            uint[] words = new uint[16];
-            for (int index = 0; index < words.Length; index++)
-                words[index] = BinaryPrimitives.ReadUInt32LittleEndian(
-                    candidate.AsSpan(index * 4, 4));
+            uint[] words = manualDigest
+                ? Md4CollisionEngine.DecodeBlockWordsManual(candidate)
+                : Md4CollisionEngine.DecodeBlockWords(candidate);
             if (!Md4CollisionEngine.HasWangsConditions(words, true, stage: 8)) return null;
             byte[] partner = manualDigest ? ApplyWangDifferentialManual(candidate)
                 : ApplyWangDifferential(candidate);
