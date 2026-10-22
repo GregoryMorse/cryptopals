@@ -1,0 +1,6 @@
+import Rsa39ReportedKeySound
+
+#print axioms Cryptopals.Rsa39ReportedKeySound.source_key_sound_of_primes_and_screens
+#print axioms Cryptopals.Rsa39ReportedKeySound.reported_key_sound_or_false_prime
+#print axioms Cryptopals.Rsa39ReportedKeySound.unsound_report_covered
+#print axioms Cryptopals.Rsa39ReportedKeySound.unsound_report_probability

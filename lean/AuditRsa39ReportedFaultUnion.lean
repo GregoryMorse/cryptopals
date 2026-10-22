@@ -1,0 +1,3 @@
+import Rsa39ReportedFaultUnion
+
+#print axioms Cryptopals.Rsa39ReportedFaultUnion.report_or_sampler_fault_probability
