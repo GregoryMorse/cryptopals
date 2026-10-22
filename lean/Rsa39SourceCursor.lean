@@ -144,4 +144,49 @@ theorem sampleLoop_none_consumes_all
         rw [ih (cursor + width) hNone, Nat.succ_mul]
         omega
 
+/-- Strong causality: only bytes actually consumed on the first execution
+are needed to reproduce its result and final cursor on another stream. -/
+theorem sampleLoop_congr_consumed
+    (bound width fuel cursor : Nat) (first second : Nat → Fin 256)
+    (hPrefix : ∀ index < (sampleLoop bound width first fuel cursor).2,
+      first index = second index) :
+    sampleLoop bound width first fuel cursor =
+      sampleLoop bound width second fuel cursor := by
+  induction fuel generalizing cursor with
+  | zero => rfl
+  | succ fuel ih =>
+      by_cases hAccept : sourceValue bound first cursor width < bound
+      · have hEnd : (sampleLoop bound width first (fuel + 1) cursor).2 =
+            cursor + width := by simp [sampleLoop, hAccept]
+        have hWord : sourceValue bound first cursor width =
+            sourceValue bound second cursor width :=
+          sourceValue_congr bound first second cursor width
+            (by
+              intro index hIndex
+              apply hPrefix index
+              rw [hEnd]
+              exact hIndex)
+        simp [sampleLoop, hAccept, ← hWord]
+      · have hEnd : (sampleLoop bound width first (fuel + 1) cursor).2 =
+            (sampleLoop bound width first fuel (cursor + width)).2 := by
+          simp [sampleLoop, hAccept]
+        have hLower : cursor + width ≤
+            (sampleLoop bound width first fuel (cursor + width)).2 :=
+          (sampleLoop_cursor_bounds bound width fuel
+            (cursor + width) first).1
+        have hWord : sourceValue bound first cursor width =
+            sourceValue bound second cursor width :=
+          sourceValue_congr bound first second cursor width
+            (by
+              intro index hIndex
+              apply hPrefix index
+              rw [hEnd]
+              omega)
+        have hTail := ih (cursor + width) (by
+          intro index hIndex
+          apply hPrefix index
+          rw [hEnd]
+          exact hIndex)
+        simp [sampleLoop, hAccept, ← hWord, hTail]
+
 end Cryptopals.Rsa39SourceCursor

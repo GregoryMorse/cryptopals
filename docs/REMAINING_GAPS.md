@@ -133,6 +133,14 @@ the nested source trace: show each actual Python/C# call's starting offset,
 bound and width are determined by already consumed bytes and map each abort
 to its indexed fault slot. The global Challenge 39 guarantee remains
 conditional on that trace and 04c–04e.
+[`Rsa39AdaptiveCursorTrace.lean`](../lean/Rsa39AdaptiveCursorTrace.lean)
+also proves that a source-shaped sampler's result is determined by bytes
+actually consumed and that any deterministic sequence of such calls has
+prefix-determined state and next-call descriptor. It constructs the
+measurable past-byte event for each observed call. The remaining 04b
+instantiation must encode the concrete nested RSA control decisions and
+identify their candidate/witness/recheck call slots; that is more specific
+than the generic adaptive-cursor theorem.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host

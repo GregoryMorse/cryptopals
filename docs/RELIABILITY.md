@@ -312,6 +312,15 @@ for a finite adaptive choice under an explicit prefix-determined-choice
 premise. The nested RSA execution must still provide that premise for each
 actual candidate, witness, pair retry and `FromPrimes` recheck, and attribute
 each abort to its indexed call.
+[`Rsa39AdaptiveCursorTrace.lean`](../lean/Rsa39AdaptiveCursorTrace.lean)
+proves a stronger causality statement: a completed sampler call can be
+reproduced from only the bytes it actually consumed, even when it accepted
+early. For any deterministic controller choosing later call parameters from
+earlier results, the entire run state is prefix-determined; each observed
+next-call descriptor is a measurable cylinder event over bytes before its
+starting cursor. A source-specific controller still has to encode the RSA
+candidate, Miller–Rabin witness, pair and recheck control flow and attach
+those call descriptors to the existing numbered fault slots.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

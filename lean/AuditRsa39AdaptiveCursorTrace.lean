@@ -1,0 +1,8 @@
+import Rsa39AdaptiveCursorTrace
+
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.advance_cursor_le
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.advance_causal
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.stateAt_cursor_le
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.stateAt_causal
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.nextCall_causal
+#print axioms Cryptopals.Rsa39AdaptiveCursorTrace.nextCall_fiber_is_prefix
