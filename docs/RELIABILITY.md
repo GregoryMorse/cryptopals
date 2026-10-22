@@ -211,10 +211,18 @@ trace and its independent-OS per-index laws are still explicit premises.
 Miller–Rabin disagreement in the full 256-by-two-by-`2^17` potential-trial
 schedule to a unique indexed candidate event. It likewise maps each clean
 prime failure to one of 512 full failed scans or a specific sampler abort.
-The three indexed bounds follow from per-slot strong-liar, prime-tail, and
-sampler-tail laws. Coupling that latent table to variable-length OS byte
-consumption and proving those per-slot laws and the conditional pair tail
-remain.
+The primality and prime-search bounds follow from per-slot strong-liar and
+prime-tail laws. A candidate trial may contain up to 81 bounded sampler
+calls, so the `2^-256` bound belongs to each *call*, not each candidate.
+The sampler bound therefore uses an explicit `2^34`-call event family.
+[`Rsa39SamplerCallSchedule.lean`](../lean/Rsa39SamplerCallSchedule.lean)
+proves that all `5,435,858,944` potential candidate and `FromPrimes` recheck
+calls fit within it, with disjoint injective indices. It derives the indexed
+bound from a per-call law, and counts recheck aborts as host failures under
+explicit fault-attribution premises.
+Coupling the latent table to variable-length OS byte consumption and proving
+those per-slot laws, the fault-attribution premises, and the conditional pair
+tail remain.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

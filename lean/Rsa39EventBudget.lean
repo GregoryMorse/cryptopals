@@ -38,15 +38,18 @@ theorem indexed_failure_bound
     (mrBad : Fin (2^27) → Set Ω)
     (primeBad : Fin 512 → Set Ω)
     (samplerBad : Fin (2^34) → Set Ω)
+    (extraFailure : Set Ω)
     (hMrCover : {ω | Misclassified (trace ω)} ⊆ ⋃ i, mrBad i)
     (hPrimeCover : {ω | CleanPrimeFailure (trace ω)} ⊆
       (⋃ i, primeBad i) ∪ (⋃ i, samplerBad i))
+    (hExtraCover : extraFailure ⊆ ⋃ i, samplerBad i)
     (hMrCell : ∀ i, P.real (mrBad i) ≤ (1 : ℝ) / 2^160)
     (hPrimeCell : ∀ i, P.real (primeBad i) ≤ (1 : ℝ) / 2^192)
     (hSamplerCell : ∀ i, P.real (samplerBad i) ≤ (1 : ℝ) / 2^256)
     (hPair : P.real {ω | CleanPairExhaustion (trace ω)} ≤
       (1 : ℝ) / 2^160) :
-    P.real {ω | TotalFailure (trace ω)} < (1 : ℝ) / 2^128 := by
+    P.real ({ω | TotalFailure (trace ω)} ∪ extraFailure) <
+      (1 : ℝ) / 2^128 := by
   have hMrUnion : P.real (⋃ i, mrBad i) ≤ (1 : ℝ) / 2^133 := by
     have h := finite_union_budget P mrBad ((1 : ℝ) / 2^160) hMrCell
     calc
@@ -66,19 +69,54 @@ theorem indexed_failure_bound
       P.real (⋃ i, samplerBad i) ≤ (2^34 : ℝ) * (1 / 2^256) := by
         simpa only [Fintype.card_fin, Nat.cast_pow, Nat.cast_ofNat] using h
       _ = (1 : ℝ) / 2^222 := by norm_num
-  have hMr : P.real {ω | Misclassified (trace ω)} ≤
-      (1 : ℝ) / 2^133 :=
-    le_trans (measureReal_mono hMrCover) hMrUnion
-  have hPrime : P.real {ω | CleanPrimeFailure (trace ω)} ≤
-      (1 : ℝ) / 2^183 + 1 / 2^222 := by
+  let mr : Set Ω := ⋃ i, mrBad i
+  let prime : Set Ω := ⋃ i, primeBad i
+  let sampler : Set Ω := ⋃ i, samplerBad i
+  let pair : Set Ω := {ω | CleanPairExhaustion (trace ω)}
+  let failure : Set Ω := {ω | TotalFailure (trace ω)}
+  have hSubset : failure ∪ extraFailure ⊆
+      mr ∪ (prime ∪ (sampler ∪ pair)) := by
+    intro ω hω
+    rcases hω with hTrace | hExtra
+    · rcases total_failure_partitioned (trace ω) hTrace with
+        hWrong | hPrime | hPair
+      · exact Or.inl (hMrCover hWrong)
+      · rcases hPrimeCover hPrime with hPrime | hSampler
+        · exact Or.inr (Or.inl hPrime)
+        · exact Or.inr (Or.inr (Or.inl hSampler))
+      · exact Or.inr (Or.inr (Or.inr hPair))
+    · exact Or.inr (Or.inr (Or.inl (hExtraCover hExtra)))
+  have hOne := measureReal_union_le (μ := P) mr (prime ∪ (sampler ∪ pair))
+  have hTwo := measureReal_union_le (μ := P) prime (sampler ∪ pair)
+  have hThree := measureReal_union_le (μ := P) sampler pair
+  have hNumeric : (1 : ℝ) / 2^133 + 1 / 2^183 +
+      1 / 2^222 + 1 / 2^160 < 1 / 2^128 := by norm_num
+  have hTotal := measureReal_mono (μ := P) hSubset
+  dsimp [failure] at hTotal ⊢
+  dsimp [mr, prime, sampler, pair] at hOne hTwo hThree hTotal
+  have hSum : P.real ({ω | TotalFailure (trace ω)} ∪ extraFailure) ≤
+      P.real (⋃ i, mrBad i) + P.real (⋃ i, primeBad i) +
+        P.real (⋃ i, samplerBad i) +
+          P.real {ω | CleanPairExhaustion (trace ω)} := by
     calc
-      P.real {ω | CleanPrimeFailure (trace ω)} ≤
-          P.real ((⋃ i, primeBad i) ∪ (⋃ i, samplerBad i)) :=
-        measureReal_mono hPrimeCover
-      _ ≤ P.real (⋃ i, primeBad i) +
-          P.real (⋃ i, samplerBad i) := measureReal_union_le _ _
-      _ ≤ (1 : ℝ) / 2^183 + 1 / 2^222 :=
-        add_le_add hPrimeUnion hSamplerUnion
-  exact total_failure_below_two_pow_128 P trace hMr hPrime hPair
+      _ ≤ P.real (mr ∪ (prime ∪ (sampler ∪ pair))) := hTotal
+      _ ≤ P.real mr + P.real (prime ∪ (sampler ∪ pair)) := hOne
+      _ ≤ P.real mr +
+          (P.real prime + P.real (sampler ∪ pair)) :=
+        add_le_add_right hTwo _
+      _ ≤ P.real mr +
+          (P.real prime + (P.real sampler + P.real pair)) :=
+        add_le_add_right (add_le_add_right hThree _) _
+      _ = P.real (⋃ i, mrBad i) + P.real (⋃ i, primeBad i) +
+          P.real (⋃ i, samplerBad i) +
+            P.real {ω | CleanPairExhaustion (trace ω)} := by
+        dsimp [mr, prime, sampler, pair]
+        ring
+  have hBudget : P.real ({ω | TotalFailure (trace ω)} ∪ extraFailure) ≤
+      (1 : ℝ) / 2^133 + 1 / 2^183 + 1 / 2^222 + 1 / 2^160 := by
+    exact le_trans hSum
+      (add_le_add (add_le_add (add_le_add hMrUnion hPrimeUnion)
+        hSamplerUnion) hPair)
+  exact lt_of_le_of_lt hBudget hNumeric
 
 end Cryptopals.Rsa39EventBudget

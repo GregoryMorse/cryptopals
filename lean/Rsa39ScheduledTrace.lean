@@ -145,47 +145,25 @@ theorem primeIndex_injective
   dsimp [primeIndex] at hValue
   constructor <;> apply Fin.ext <;> omega
 
-def samplerIndex (round : RoundIndex) (side : SideIndex)
-    (candidate : CandidateIndex) : Fin (2^34) :=
-  ⟨(slotIndex round side candidate).val, by
-    have h := (slotIndex round side candidate).isLt
-    omega⟩
-
-theorem samplerIndex_injective
-    (round₁ round₂ : RoundIndex) (side₁ side₂ : SideIndex)
-    (candidate₁ candidate₂ : CandidateIndex)
-    (h : samplerIndex round₁ side₁ candidate₁ =
-      samplerIndex round₂ side₂ candidate₂) :
-    round₁ = round₂ ∧ side₁ = side₂ ∧ candidate₁ = candidate₂ := by
-  have hValue := congrArg Fin.val h
-  have hSlot : slotIndex round₁ side₁ candidate₁ =
-      slotIndex round₂ side₂ candidate₂ := Fin.ext hValue
-  exact slotIndex_injective round₁ round₂ side₁ side₂
-    candidate₁ candidate₂ hSlot
-
 def primeBad {Ω : Type*} (table : Ω → TrialTable (2^17))
     (index : Fin 512) : Set Ω :=
   {ω | ∃ round side, primeIndex round side = index ∧
     exhaustedAt (table ω) round side}
 
-def samplerBad {Ω : Type*} (table : Ω → TrialTable (2^17))
-    (index : Fin (2^34)) : Set Ω :=
-  {ω | ∃ round side candidate,
-    samplerIndex round side candidate = index ∧
-      table ω round side candidate = none}
-
 theorem clean_prime_failure_covered {Ω : Type*}
-    (table : Ω → TrialTable (2^17)) :
+    (table : Ω → TrialTable (2^17))
+    (samplerFault : Fin (2^34) → Set Ω)
+    (hAbortCover : ∀ ω round side candidate,
+      table ω round side candidate = none →
+        ω ∈ ⋃ index, samplerFault index) :
     {ω | CleanPrimeFailure (scheduledRounds (table ω))} ⊆
       (⋃ index, primeBad table index) ∪
-        (⋃ index, samplerBad table index) := by
+        (⋃ index, samplerFault index) := by
   intro ω hBad
   obtain ⟨round, side, hAbort | hExhaust⟩ :=
     clean_prime_failure_has_slot (table ω) hBad
   · obtain ⟨candidate, hNone⟩ := hAbort
-    exact Or.inr (Set.mem_iUnion.mpr
-      ⟨samplerIndex round side candidate,
-        round, side, candidate, rfl, hNone⟩)
+    exact Or.inr (hAbortCover ω round side candidate hNone)
   · exact Or.inl (Set.mem_iUnion.mpr
       ⟨primeIndex round side, round, side, rfl, hExhaust⟩)
 
@@ -205,7 +183,7 @@ theorem misclassified_covered {Ω : Type*}
   exact Set.mem_iUnion.mpr
     ⟨slotIndex round side candidate, round, side, candidate, rfl, hSlot⟩
 
-private theorem injective_index_cell_bound
+theorem injective_index_cell_bound
     {Ω I J : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) [IsProbabilityMeasure P]
     (encode : I → J) (hInjective : Function.Injective encode)
@@ -262,33 +240,6 @@ theorem prime_cell_bound
     (fun position => hSlot position.1 position.2) index
   simpa only [primeBad, Prod.exists, Set.mem_ofPred_eq] using h
 
-theorem sampler_cell_bound
-    {Ω : Type*} [MeasurableSpace Ω]
-    (P : Measure Ω) [IsProbabilityMeasure P]
-    (table : Ω → TrialTable (2^17))
-    (hSlot : ∀ round side candidate,
-      P.real {ω | table ω round side candidate = none} ≤
-        (1 : ℝ) / 2^256)
-    (index : Fin (2^34)) :
-    P.real (samplerBad table index) ≤ (1 : ℝ) / 2^256 := by
-  have hInjective : Function.Injective
-      (fun position : RoundIndex × SideIndex × CandidateIndex =>
-        samplerIndex position.1 position.2.1 position.2.2) := by
-    intro ⟨round₁, side₁, candidate₁⟩
-      ⟨round₂, side₂, candidate₂⟩ h
-    obtain ⟨rfl, rfl, rfl⟩ := samplerIndex_injective
-      round₁ round₂ side₁ side₂ candidate₁ candidate₂ h
-    rfl
-  have h := injective_index_cell_bound P
-    (fun position : RoundIndex × SideIndex × CandidateIndex =>
-      samplerIndex position.1 position.2.1 position.2.2)
-    hInjective
-    (fun position : RoundIndex × SideIndex × CandidateIndex =>
-      {ω | table ω position.1 position.2.1 position.2.2 = none})
-    ((1 : ℝ) / 2^256) (by positivity)
-    (fun position => hSlot position.1 position.2.1 position.2.2) index
-  simpa only [samplerBad, Prod.exists, Set.mem_ofPred_eq] using h
-
 /-- A potential-call index names at most one source candidate slot. Thus its
 failure probability is bounded by the per-candidate 80-witness law, with no
 extra union factor hidden inside one index. -/
@@ -337,26 +288,35 @@ theorem scheduled_failure_bound
     {Ω : Type*} [MeasurableSpace Ω]
     (P : Measure Ω) [IsProbabilityMeasure P]
     (table : Ω → TrialTable (2^17))
+    (samplerFault : Fin (2^34) → Set Ω)
+    (hAbortCover : ∀ ω round side candidate,
+      table ω round side candidate = none →
+        ω ∈ ⋃ index, samplerFault index)
+    (recheckAbort : Set Ω)
+    (hRecheckCover : recheckAbort ⊆ ⋃ index, samplerFault index)
     (hMrSlot : ∀ round side candidate,
       P.real {ω | disagreeAt (table ω) round side candidate} ≤
         (1 : ℝ) / 2^160)
     (hPrimeSlot : ∀ round side,
       P.real {ω | exhaustedAt (table ω) round side} ≤
         (1 : ℝ) / 2^192)
-    (hSamplerSlot : ∀ round side candidate,
-      P.real {ω | table ω round side candidate = none} ≤
+    (hSamplerCall : ∀ index,
+      P.real (samplerFault index) ≤
         (1 : ℝ) / 2^256)
     (hPair : P.real
       {ω | CleanPairExhaustion (scheduledRounds (table ω))} ≤
         (1 : ℝ) / 2^160) :
-    P.real {ω | TotalFailure (scheduledRounds (table ω))} <
+    P.real ({ω | TotalFailure (scheduledRounds (table ω))} ∪
+      recheckAbort) <
       (1 : ℝ) / 2^128 := by
   exact indexed_failure_bound P
     (fun ω => scheduledRounds (table ω))
-    (mrBad table) (primeBad table) (samplerBad table)
-    (misclassified_covered table) (clean_prime_failure_covered table)
+    (mrBad table) (primeBad table) samplerFault recheckAbort
+    (misclassified_covered table)
+    (clean_prime_failure_covered table samplerFault hAbortCover)
+    hRecheckCover
     (mr_cell_bound P table hMrSlot)
     (prime_cell_bound P table hPrimeSlot)
-    (sampler_cell_bound P table hSamplerSlot) hPair
+    hSamplerCall hPair
 
 end Cryptopals.Rsa39ScheduledTrace
