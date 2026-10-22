@@ -1,0 +1,3 @@
+import Timing32ShuffleUniform
+
+#print axioms Cryptopals.NoisyTimingBudget.shuffle_uniform_event

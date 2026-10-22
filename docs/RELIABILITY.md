@@ -315,18 +315,23 @@ with the finite one-pair lower/upper tail events; it proves distinct loop
 coordinates use distinct noise draws. [`Timing32SourceProduct.lean`](../lean/Timing32SourceProduct.lean)
 shows the ideal dependent residue table is a product measure with the exact
 uniform coordinate marginals and proves independence across every potential
-candidate/control noise word. The remaining source bridge must prove the live
-loops consume a prefix for every branch, then group the independent draws
-through each round's shuffle into each candidate's 1,025-pair score law.
+candidate/control noise word. It also proves the full 1,025-round product law
+for any fixed candidate slot sequence.
 [`Timing32ShuffleNoiseLaw.lean`](../lean/Timing32ShuffleNoiseLaw.lean)
 proves by a finite table bijection that relabeling independent uniform slot
 noise by any fixed sequence of 1,025 candidate permutations preserves every
 event count; even an uneven independent distribution over shuffle orders
 cannot bias those counts. [`Timing32SourceShuffleNoise.lean`](../lean/Timing32SourceShuffleNoise.lean)
 constructs the required slot-to-byte equivalence from the source-shaped
-Fisher–Yates invariant. The remaining link is the actual dynamic entropy
-stream's conditional independence across bounded sampler calls and adaptive
-prefixes.
+Fisher–Yates invariant. [`Timing32ShuffleUniform.lean`](../lean/Timing32ShuffleUniform.lean)
+upgrades the finite bijection to an exact fixed-order event probability;
+[`Timing32SourceOrder.lean`](../lean/Timing32SourceOrder.lean) applies it to
+the actual 255 descending bounded draws per source round. Independently,
+[`Timing32SourceStreams.lean`](../lean/Timing32SourceStreams.lean) proves the
+complete ideal noise and shuffle streams are independent. The remaining
+source bridge must turn noise coordinates into the uniform per-slot pair
+table, combine it with the random source order to obtain each candidate's
+1,025-pair score law, and cover every adaptive early-stop prefix.
 The 5,000-microsecond
 signal exceeds twice the 2,499-microsecond median error. A complete proof
 must still cover adaptive sampling, exact verifier/early acceptance, the

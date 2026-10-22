@@ -101,4 +101,76 @@ theorem source_pair_words_independent :
       (uniformOn (Set.univ : Set SourceResidueTable)) := by
   exact source_ideal_coordinates_independent.precomp source_pair_draw_injective
 
+def sourcePairWordDraw (position : Fin 20) (round : Fin 1025)
+    (slot : Fin 256) (sideWord : Fin 2 × Fin 2) : SourceDraw :=
+  sourcePairDraw ⟨⟨⟨⟨position, round⟩, slot⟩, sideWord.1⟩, sideWord.2⟩
+
+theorem source_pair_word_draw_injective (position : Fin 20)
+    (round : Fin 1025) (slot : Fin 256) :
+    Function.Injective (sourcePairWordDraw position round slot) := by
+  intro a b equal
+  have same :
+      (⟨⟨⟨⟨position, round⟩, slot⟩, a.1⟩, a.2⟩ : SourcePairNoiseVisit) =
+      ⟨⟨⟨⟨position, round⟩, slot⟩, b.1⟩, b.2⟩ :=
+    source_pair_draw_injective equal
+  exact Prod.ext
+    (congrArg (fun visit : SourcePairNoiseVisit => visit.1.2) same)
+    (congrArg (fun visit : SourcePairNoiseVisit => visit.2) same)
+
+/-- A candidate/control observation consists of four independent bounded
+draws, with bounds 8,001 and 19 for each side. -/
+theorem source_pair_four_law (position : Fin 20)
+    (round : Fin 1025) (slot : Fin 256) :
+    HasLaw
+      (fun table : SourceResidueTable =>
+        fun sideWord : Fin 2 × Fin 2 =>
+          table (sourcePairWordDraw position round slot sideWord))
+      (Measure.pi fun sideWord : Fin 2 × Fin 2 =>
+        uniformOn (Set.univ : Set
+          (Fin (sourceWideBound (sourcePairWordDraw position round slot sideWord)))))
+      (uniformOn (Set.univ : Set SourceResidueTable)) := by
+  have independent := source_ideal_coordinates_independent.precomp
+    (source_pair_word_draw_injective position round slot)
+  exact independent.hasLaw_pi (fun sideWord =>
+    source_ideal_coordinate_law (sourcePairWordDraw position round slot sideWord))
+
+abbrev SourceCandidateVisit := Fin 1025 × (Fin 2 × Fin 2)
+
+def sourceCandidateDraw (position : Fin 20)
+    (slots : Fin 1025 → Fin 256) (visit : SourceCandidateVisit) : SourceDraw :=
+  sourcePairWordDraw position visit.1 (slots visit.1) visit.2
+
+theorem source_candidate_draw_injective (position : Fin 20)
+    (slots : Fin 1025 → Fin 256) :
+    Function.Injective (sourceCandidateDraw position slots) := by
+  intro a b equal
+  have same :
+      (⟨⟨⟨⟨position, a.1⟩, slots a.1⟩, a.2.1⟩, a.2.2⟩ :
+        SourcePairNoiseVisit) =
+      ⟨⟨⟨⟨position, b.1⟩, slots b.1⟩, b.2.1⟩, b.2.2⟩ :=
+    source_pair_draw_injective equal
+  exact Prod.ext
+    (congrArg (fun visit : SourcePairNoiseVisit => visit.1.1.1.2) same)
+    (Prod.ext
+      (congrArg (fun visit : SourcePairNoiseVisit => visit.1.2) same)
+      (congrArg (fun visit : SourcePairNoiseVisit => visit.2) same))
+
+/-- For any predetermined candidate visit slot in each of the 1,025 rounds,
+all four noise draws per pair have their joint product law. This holds for
+every slot sequence, including the inverse of any realized shuffle order. -/
+theorem source_candidate_rounds_law (position : Fin 20)
+    (slots : Fin 1025 → Fin 256) :
+    HasLaw
+      (fun table : SourceResidueTable =>
+        fun visit : SourceCandidateVisit =>
+          table (sourceCandidateDraw position slots visit))
+      (Measure.pi fun visit : SourceCandidateVisit =>
+        uniformOn (Set.univ : Set
+          (Fin (sourceWideBound (sourceCandidateDraw position slots visit)))))
+      (uniformOn (Set.univ : Set SourceResidueTable)) := by
+  have independent := source_ideal_coordinates_independent.precomp
+    (source_candidate_draw_injective position slots)
+  exact independent.hasLaw_pi (fun visit =>
+    source_ideal_coordinate_law (sourceCandidateDraw position slots visit))
+
 end Cryptopals.NoisyTimingBudget
