@@ -8,7 +8,7 @@ namespace Cryptopals.NoisyTimingBudget
 open ProbabilityTheory
 
 
-private theorem finite_uniform_equiv_hasLaw
+theorem finite_uniform_equiv_hasLaw
     {α β : Type} [Fintype α] [Fintype β]
     [MeasurableSpace α] [MeasurableSpace β]
     [MeasurableSingletonClass α] [MeasurableSingletonClass β]
