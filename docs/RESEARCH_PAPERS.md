@@ -79,8 +79,13 @@ and `Rsa39StoppedOutputRatio` now transfer exact subset ratios through
 optional adaptive source calls. `Rsa39CoreSubsetLaw` and `Rsa39FirstHitLaw`
 prove the actual first-eligible-prime subset law, including conditional
 domination under a named past-byte selected-prefix premise and an
-unconditional source corollary that discharges it. Connecting both
-source-accepted factors and earlier pair history to these events, then
+unconditional source corollary that discharges it. `Rsa39FirstHitCausal`
+now carries a first-search hit into the second search and earlier-round
+hits into later rounds. `Rsa39PairDomination` gives the conditional
+subuniform pair bound and published-cardinality rejection transfer;
+`Rsa39FirstHitPairLaw` applies it to the two actual first-hit event families
+under the explicit finite bad-pair certificate. Connecting source-accepted
+factors and complete earlier rejected-pair histories to these events, then
 composing the pair-cap and total failure bounds, remains open in 04e–04f.
 Thus this does not yet certify the complete
 fresh-key API. Arbitrary caller-selected bit

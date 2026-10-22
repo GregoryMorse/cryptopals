@@ -1,0 +1,5 @@
+import Rsa39PairDomination
+
+#print axioms Cryptopals.Rsa39PairDomination.rejected_product_fraction
+#print axioms Cryptopals.Rsa39PairDomination.weighted_pair_rejection_bound
+#print axioms Cryptopals.Rsa39PairDomination.source_cardinal_rejected_fraction

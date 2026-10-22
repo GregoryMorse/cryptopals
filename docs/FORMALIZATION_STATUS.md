@@ -2,7 +2,7 @@
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
-listings, inventories all 31,149 public theorem declarations in root Lean
+listings, inventories all 31,162 public theorem declarations in root Lean
 modules, and generates axiom checks for the 15,081 not listed in the static
 audits. It also checks for unproved markers and missing Lake targets. The
 generated audit is still running; neither its full pass nor the complete
@@ -76,6 +76,23 @@ premise. All 28 endpoints pass focused axiom audits at `-M 2048`. The two
 source-accepted factors and prior pair history still need to be connected
 to those events in 04e.3–04e.4. A completed search's distribution cannot be
 declared uniform merely by discarding witness/sampler aborts.
+
+**Challenge 39 joint first-hit bound and cross-search causality
+(2026-10-22).** `Rsa39FirstHitCausal` proves a first-search hit can be
+replayed before any second-search candidate call, and an earlier-round hit
+before later-round calls. It discharges the source second-search
+conditioning premise for an observed first hit.
+`Rsa39PairDomination` derives a `≤5/8` pair-rejection bound from conditional
+subuniform label laws, with stopping mass retained, and transfers the
+published rectangle count using explicit source cardinalities.
+`Rsa39FirstHitPairLaw` applies that bound to the two actual source first-hit
+event families; its unconditional corollary discharges the first-hit
+conditioning premises and retains an explicit finite bad-pair population
+certificate. All 13 endpoints pass focused axiom audits at `-M 2048`.
+Conditioning on a complete earlier rejected-pair prefix, matching accepted
+source factors to their first hits, and actual pair-cap coverage remain
+open in 04e.3–04e.4. These results do not yet prove the source's full
+256-round pair retry tail.
 
 **Challenge 59 certified SEA report verification (2026-10-21).**
 [`SEACertifiedVerifier`](../lean/SEACertifiedVerifier.lean) models the

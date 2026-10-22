@@ -1,0 +1,6 @@
+import Rsa39FirstHitPairLaw
+
+#print axioms Cryptopals.Rsa39FirstHitPairLaw.singleton_subset_primes
+#print axioms Cryptopals.Rsa39FirstHitPairLaw.firstHitPair_second_domination
+#print axioms Cryptopals.Rsa39FirstHitPairLaw.firstHitPair_bad_bound_on
+#print axioms Cryptopals.Rsa39FirstHitPairLaw.source_firstHitPair_bad_bound
