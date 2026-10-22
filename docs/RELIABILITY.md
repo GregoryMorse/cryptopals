@@ -206,8 +206,16 @@ sampler abort or a complete scan of genuinely ineligible prime cores.
 three bounds from per-index probabilities over the configured `2^27`
 primality tests, 512 prime searches, and `2^34` bounded samplers, plus the
 clean pair-exhaustion bound. Coverage of the actual variable-length source
-trace and its independent-OS per-index laws are still explicit premises, so
-the fresh-key guarantee remains conditional. Failure to find a prime raises
+trace and its independent-OS per-index laws are still explicit premises.
+[`Rsa39ScheduledTrace.lean`](../lean/Rsa39ScheduledTrace.lean) maps each
+Miller–Rabin disagreement in the full 256-by-two-by-`2^17` potential-trial
+schedule to a unique indexed candidate event. It likewise maps each clean
+prime failure to one of 512 full failed scans or a specific sampler abort.
+The three indexed bounds follow from per-slot strong-liar, prime-tail, and
+sampler-tail laws. Coupling that latent table to variable-length OS byte
+consumption and proving those per-slot laws and the conditional pair tail
+remain.
+The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.
