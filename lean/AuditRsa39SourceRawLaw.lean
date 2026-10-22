@@ -1,0 +1,4 @@
+import Rsa39SourceRawLaw
+
+#print axioms Cryptopals.Rsa39SourceRawLaw.fixed_source_raw_table_event
+#print axioms Cryptopals.Rsa39SourceRawLaw.stopped_source_raw_table_event_bound

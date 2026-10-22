@@ -278,6 +278,22 @@ maximum-width draws. To instantiate the bridge, the concrete Python/C#
 execution still needs a proof that each call's chosen offset and bound depend
 only on the consumed prefix and that its byte fold/rejection event agrees
 with the fixed-table event.
+[`Rsa39ByteFoldEquiv.lean`](../lean/Rsa39ByteFoldEquiv.lean) now proves that
+the manual left-to-right base-256 fold is exactly a bijection from an ordered
+byte block to a raw integer. The proof includes the source-style `BitVec 8`
+fold, 129-byte candidate and both 128-byte witness mask sizes, and exact
+uniform-event transfer under that bijection. [`Rsa39ByteChunks.lean`](../lean/Rsa39ByteChunks.lean)
+proves that the 256 consecutive width-byte attempts after an offset use
+precisely byte `offset + coordinate + width * attempt`.
+[`Rsa39SourceRawTable.lean`](../lean/Rsa39SourceRawTable.lean) composes these
+equivalences and transfers any finite uniform byte-block event to its
+raw-word-table event. [`Rsa39SourceRawLaw.lean`](../lean/Rsa39SourceRawLaw.lean)
+derives that table law directly from IID OS bytes at a fixed offset, then
+proves a bound for any finite adaptive selection whose offset and width are
+prefix-determined. These are mathematical models of the manual Python/C#
+loops; the unproved step is still the source execution trace's correspondence
+to the model, including the prefix property of adaptive call choices and
+every abort.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
