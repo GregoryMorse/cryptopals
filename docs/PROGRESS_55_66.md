@@ -14,22 +14,28 @@ kernel, then constructs a smooth base-field quotient target and a genuine
 extension-field Vélu isogeny with exact kernel, degree and separable
 function-field extension. It applies to arbitrary Galois extensions,
 including the algebraic closure; no rational generator or finite-extension
-restriction remains. The isogeny is constructed over the extension, with
-its target proved to descend; descent of the morphism itself is not asserted.
+restriction remains. This first construction gives an extension-field
+isogeny; the following result descends that morphism as well.
+
+`SEACyclicQuotientDescent59` further descends the morphism itself. The
+invariant Vélu x/y pullbacks establish Galois equivariance, so the existing
+isogeny-descent theorem supplies a base-field isogeny. Degree and
+separability descend, and the base-changed morphism has the exact original
+geometric kernel and Vélu coordinates. No finite-extension premise is used.
 
 `SEAElkiesDescendedSource59` connects the actual checked retry callbacks to
-that quotient construction, deriving the complete cyclic kernel from the
+this base-field isogeny, deriving the complete cyclic kernel from the
 accepted source run. Its second endpoint proves that every rational cyclic
 kernel has a nonzero **signed** Frobenius eigenvalue and derives the actual
 curve trace from it, allowing the generator to be nonrational.
 
-All 17 public theorem endpoints compile and their three focused axiom
+All 19 public theorem endpoints compile and their four focused axiom
 audits contain only `propext`, `Classical.choice`, and `Quot.sound`. The
-kernel and quotient modules pass at 2 GiB; the combined checked-source
+kernel, quotient and morphism-descent modules pass at 2 GiB; the combined checked-source
 module passes at 3 GiB after a real 2 GiB memory-limit failure. All targets
 and audits are registered in Lake and the focused source audit script.
 These discharge kernel geometry and descent sub-obligations of rounds
-16–17. The general-prime **eta fiber equals actual quotient-kernel norm**
+16–17, including morphism descent. The general-prime **eta fiber equals actual quotient-kernel norm**
 identity is still unproved, so neither parent round is marked closed.
 The current-source published Schoof measurement continues independently.
 

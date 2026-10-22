@@ -67,6 +67,7 @@ AUDITS = (
     "AuditSet8SEAElkiesCyclicKernel",
     "AuditSEACyclicKernelFrobenius59",
     "AuditSEARationalKernelQuotient59",
+    "AuditSEACyclicQuotientDescent59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

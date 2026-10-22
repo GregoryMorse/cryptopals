@@ -1,0 +1,4 @@
+import SEACyclicQuotientDescent59
+
+#print axioms Cryptopals.SEACyclicQuotientDescent59.velu_isogeny_descends
+#print axioms Cryptopals.SEACyclicQuotientDescent59.rational_kernel_supplies_base_isogeny

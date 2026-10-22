@@ -8,10 +8,13 @@ exactly when the subgroup is Frobenius-stable.
 [`SEARationalKernelQuotient59`](../lean/SEARationalKernelQuotient59.lean)
 constructs a smooth base-field target and a genuine separable extension-field
 Vélu quotient with exact degree and kernel from a rational kernel polynomial.
+[`SEACyclicQuotientDescent59`](../lean/SEACyclicQuotientDescent59.lean)
+descends the actual morphism to the base field, preserving degree,
+separability and its geometric kernel.
 [`SEAElkiesDescendedSource59`](../lean/SEAElkiesDescendedSource59.lean)
-connects the checked accepted retry to that quotient and proves the signed
-eigenvalue/actual-trace law without assuming a rational generator. All 17
-endpoints pass foundational-only axiom audits; the first two modules use
+connects the checked accepted retry to that base-field isogeny and proves
+the signed eigenvalue/actual-trace law without assuming a rational generator. All 19
+endpoints pass foundational-only axiom audits; the three geometry modules use
 2 GiB and the combined checked-source module uses 3 GiB. The general-prime
 eta norm/quotient identification and the fast SEA controller remain open;
 the x-kernel orbit theorem does not assert an eta-root interpretation.

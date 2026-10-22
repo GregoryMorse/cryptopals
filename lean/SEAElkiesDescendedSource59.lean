@@ -1,4 +1,4 @@
-import SEARationalKernelQuotient59
+import SEACyclicQuotientDescent59
 import SEAElkiesCheckedCyclicKernel
 
 set_option autoImplicit false
@@ -11,7 +11,7 @@ that the eta proposal succeeds or identifies every modular-fiber root. -/
 namespace Cryptopals.SEAElkiesDescendedSource59
 
 open Polynomial QuadraticTwistCount
-open SEAElkiesCyclicKernel SEARationalKernelQuotient59
+open SEAElkiesCyclicKernel SEARationalKernelQuotient59 SEACyclicQuotientDescent59
 open SchoofSplitTermination SchoofComponentInvariant
 open SEAElkiesInstantiatedCallbacks SEAElkiesReachedTrajectory
 open SEAElkiesSourceControlFlow SEAElkiesHostRetryReturn SEAElkiesPureGuards
@@ -104,12 +104,12 @@ theorem checked_source_supplies_descended_quotient
       addOrderOf P = 2 * d + 1 ∧
       kernel.map (algebraMap (ZMod p) K) = cyclicKernel Point.xCoord P d ∧
       ∃ V : WeierstrassCurve (ZMod p), V.IsElliptic ∧
-        ∃ phi : Isogeny ((shortCurve ctx.a b)⁄K).toAffine (V⁄K).toAffine,
+        ∃ phi : Isogeny (shortCurve ctx.a b).toAffine V.toAffine,
           phi.degree = 2 * d + 1 ∧
-          phi.ker = AddSubgroup.zmultiples
+          (phi.map (algebraMap (ZMod p) K)).ker = AddSubgroup.zmultiples
             (Point.equivBaseChangeSelf ((shortCurve ctx.a b)⁄K).toAffine P) ∧
           Algebra.IsSeparable phi.fieldPullback.fieldRange
-            ((shortCurve ctx.a b)⁄K).toAffine.FunctionField := by
+            (shortCurve ctx.a b).toAffine.FunctionField := by
   have curveCast : ((shortCurve ctx.a b)⁄K).toAffine =
       shortCurve (ctx.hom ctx.a) (ctx.hom b) := by
     ext <;> simp [homEq, shortCurve, WeierstrassCurve.baseChange]
@@ -126,8 +126,8 @@ theorem checked_source_supplies_descended_quotient
     Eq.mpr (congrArg property curveCast) source
   obtain ⟨P, order, full⟩ := converted
   rw [homEq] at full
-  obtain ⟨V, smooth, _, phi, actualDegree, actualKernel, separable⟩ :=
-    rational_kernel_quotient_descends (shortCurve ctx.a b) P d order kernel full
+  obtain ⟨V, smooth, phi, actualDegree, separable, actualKernel⟩ :=
+    rational_kernel_supplies_base_isogeny (shortCurve ctx.a b) P d order kernel full
   exact ⟨P, order, full, V, smooth, phi, actualDegree, actualKernel, separable⟩
 
 end Cryptopals.SEAElkiesDescendedSource59
