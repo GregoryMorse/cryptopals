@@ -1,0 +1,25 @@
+import PaddingOracleTrace48
+import PaddingOracleRsa48
+
+/-! Trust audit of the complete Challenge 48 interval transcript and conditional RSA bridge. -/
+
+-- PaddingOracleTrace48
+#print axioms Cryptopals.PaddingOracleTrace48.certificate_valid
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_source_execution
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_query_accounting
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_within_budget
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_rounds_and_intervals
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_positive_bands
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_final_singleton
+#print axioms Cryptopals.PaddingOracleTrace48.fixture_blinding
+
+-- PaddingOracleRsa48
+#print axioms Cryptopals.PaddingOracleRsa48.concrete_exponent_relation
+#print axioms Cryptopals.PaddingOracleRsa48.concrete_roundtrip
+#print axioms Cryptopals.PaddingOracleRsa48.multiplied_ciphertext_decrypts
+#print axioms Cryptopals.PaddingOracleRsa48.concrete_crt_private_matches_powMod
+#print axioms Cryptopals.PaddingOracleRsa48.crt_oracle_equiv
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_band_starts_nonnegative
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_real_oracle_execution
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_unblinds
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_attack_completes

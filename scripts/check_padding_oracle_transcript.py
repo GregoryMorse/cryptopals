@@ -217,14 +217,21 @@ def verify_transcript(receipt: dict) -> dict:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--python-only", action="store_true")
+    parser.add_argument("--reuse-receipt", action="store_true",
+                        help="Verify an existing Python receipt and compare C# without rerunning Python")
     parser.add_argument("--challenge", type=int, choices=(47, 48), default=47)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.output is None:
         args.output = ROOT / f"outputs/research/padding{args.challenge}-transcript.json"
-    reference = python_transcript(challenge=args.challenge)
-    if python_transcript(manual=True, challenge=args.challenge) != reference:
-        raise AssertionError("Python manual/reference traces differ")
+    if args.reuse_receipt:
+        reference = json.loads(args.output.read_text(encoding="utf-8"))
+        if reference["challenge"] != args.challenge:
+            raise AssertionError("Receipt belongs to a different challenge")
+    else:
+        reference = python_transcript(challenge=args.challenge)
+        if python_transcript(manual=True, challenge=args.challenge) != reference:
+            raise AssertionError("Python manual/reference traces differ")
     if not args.python_only:
         executable, environment = build_csharp_harness(f"padding{args.challenge}-transcript", CSHARP)
         data_directory = executable.parent / "data"
