@@ -169,9 +169,12 @@ explicit 1024-bit, `e=3` population premise that at least `1/800` of forced-bit
 candidates are suitable primes, Lean bounds one `2^17`-candidate search by
 `2^-192` and all potential searches by `2^-183`. Under a separate `>=3/8`
 conditional accepted-pair premise, the 256-pair exhaustion tail is `<=2^-160`.
-The finite prime-density and pair-distribution premises still need a Lean
-bridge from the published arithmetic-progression theorem and the source loops;
-the total fresh-key guarantee is therefore open. Failure to find a prime raises
+[`Rsa39PrimeBands.lean`](../lean/Rsa39PrimeBands.lean) now derives the finite
+`1/800` count and two upper-band fractions from the published theta estimate
+as an explicit theorem premise. [`Rsa39PairPopulation.lean`](../lean/Rsa39PairPopulation.lean)
+proves the generic valid-pair rectangle count. The selected-prime distribution,
+the last source-level pair-count composition and the host failure-event union
+still need proofs; the total fresh-key guarantee is therefore open. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend
 on fresh prime-search luck.

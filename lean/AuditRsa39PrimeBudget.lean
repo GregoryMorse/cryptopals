@@ -3,6 +3,7 @@ import Rsa39PrimeBudget
 #print axioms Cryptopals.Rsa39PrimeBudget.candidate_in_range
 #print axioms Cryptopals.Rsa39PrimeBudget.candidate_odd
 #print axioms Cryptopals.Rsa39PrimeBudget.candidate_injective
+#print axioms Cryptopals.Rsa39PrimeBudget.candidate_surjective_on_odd
 #print axioms Cryptopals.Rsa39PrimeBudget.accepted_pair_fraction
 #print axioms Cryptopals.Rsa39PrimeBudget.full_width_of_upper_bands
 #print axioms Cryptopals.Rsa39PrimeBudget.prime_block_2048

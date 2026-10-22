@@ -39,6 +39,22 @@ theorem candidate_injective : Function.Injective candidate := by
   unfold candidate at equality
   omega
 
+/-- Every odd integer in the source interval has exactly one 1022-bit core.
+Together with injectivity this makes the forced-bit sampler's four-to-one
+map from raw words precise. -/
+theorem candidate_surjective_on_odd (p : Nat)
+    (hLower : 2^1023 ≤ p) (hUpper : p < 2^1024) (hOdd : p % 2 = 1) :
+    ∃ core : Fin (2^1022), candidate core = p := by
+  have hPowLow : 2^1023 = 2 * 2^1022 := by decide
+  have hPowHigh : 2^1024 = 4 * 2^1022 := by decide
+  let value := (p - 2^1023 - 1) / 2
+  have hValue : value < 2^1022 := by
+    dsimp [value]
+    omega
+  refine ⟨⟨value, hValue⟩, ?_⟩
+  dsimp [candidate, value]
+  omega
+
 /-- A coarse prime-population consequence sufficient for the key-pair loop.
 `a` counts eligible primes in the upper quarter of the bit interval and `b`
 counts those above two thirds. Every ordered pair in `A×B ∪ B×A`, except
@@ -76,9 +92,12 @@ population of `p ≡ 2 (mod 3)` primes in `[2^1023, 2^1024)` meets the stated
 finite count. This numerical premise is supported by the explicit
 arithmetic-progression bound of Bennett--Martin--O'Bryant--Rechnitzer;
 the prime-counting-to-integer bridge is tracked separately. -/
+def primeCores : Finset (Fin (2^1022)) :=
+  (Finset.univ : Finset (Fin (2^1022))).filter
+    (fun core => Nat.Prime (candidate core) ∧ candidate core % 3 = 2)
+
 def PrimePopulationLowerBound : Prop :=
-  800 * ((Finset.univ : Finset (Fin (2^1022))).filter
-    (fun core => Nat.Prime (candidate core) ∧ candidate core % 3 = 2)).card ≥ 2^1022
+  800 * primeCores.card ≥ 2^1022
 
 /-- One block of 2048 independent attempts loses by at most 1/8. -/
 theorem prime_block_2048 : MeetsFailureBound 799 800 2048 3 := by

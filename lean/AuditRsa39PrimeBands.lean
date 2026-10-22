@@ -1,0 +1,18 @@
+import Rsa39PrimeBands
+
+#print axioms Cryptopals.Rsa39PrimeBands.log_power_endpoints
+#print axioms Cryptopals.Rsa39PrimeBands.candidate_prime_image
+#print axioms Cryptopals.Rsa39PrimeBands.residuePrimes_partition
+#print axioms Cryptopals.Rsa39PrimeBands.theta_interval
+#print axioms Cryptopals.Rsa39PrimeBands.thetaMass_eq_interval_sum
+#print axioms Cryptopals.Rsa39PrimeBands.thetaMass_eq_endpoint_difference
+#print axioms Cryptopals.Rsa39PrimeBands.candidate_band_image
+#print axioms Cryptopals.Rsa39PrimeBands.quarter_mass_eq_endpoint_difference
+#print axioms Cryptopals.Rsa39PrimeBands.third_mass_eq_endpoint_difference
+#print axioms Cryptopals.Rsa39PrimeBands.candidate_log_bounds
+#print axioms Cryptopals.Rsa39PrimeBands.thetaMass_card_bounds
+#print axioms Cryptopals.Rsa39PrimeBands.band_counts_from_theta_masses
+#print axioms Cryptopals.Rsa39PrimeBands.masses_from_endpoint_estimates
+#print axioms Cryptopals.Rsa39PrimeBands.source_band_counts_from_endpoint_estimates
+#print axioms Cryptopals.Rsa39PrimeBands.source_band_counts_from_published
+#print axioms Cryptopals.Rsa39PrimeBands.source_band_counts
