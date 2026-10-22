@@ -27,6 +27,7 @@ def PassingSlot {Ω : Type*} (bytes : Nat → Ω → Fin 256)
     selectedSlot witnessPass bytes
       (.inl (round, side, trial, ⟨ordinal.val + 1, by omega⟩)) ω =
         some choice ∧
+    choice.2.2.toCallSpec = witnessSpec (candidateWord word) ∧
     ∃ value : Nat,
       (sampleLoop (candidateWord word - 3) 128
         (fun index => bytes index ω) 256 choice.2.1.val).1 =
@@ -109,9 +110,9 @@ theorem found_first_passing_run
       firstWord secondWord hFound
   refine ⟨round, trial, ?_⟩
   intro ordinal
-  obtain ⟨choice, hSelected, _, _, hSample, hPass⟩ :=
+  obtain ⟨choice, hSelected, _, _, hSpec, hSample, hPass⟩ :=
     hSlots ordinal
-  exact ⟨choice, hSelected, _, hSample, hPass⟩
+  exact ⟨choice, hSelected, hSpec, _, hSample, hPass⟩
 
 theorem found_second_passing_run
     {Ω : Type*} (bytes : Nat → Ω → Fin 256) (ω : Ω)
@@ -127,9 +128,9 @@ theorem found_second_passing_run
       firstWord secondWord hFound
   refine ⟨round, trial, ?_⟩
   intro ordinal
-  obtain ⟨choice, hSelected, _, _, hSample, hPass⟩ :=
+  obtain ⟨choice, hSelected, _, _, hSpec, hSample, hPass⟩ :=
     hSlots ordinal
-  exact ⟨choice, hSelected, _, hSample, hPass⟩
+  exact ⟨choice, hSelected, hSpec, _, hSample, hPass⟩
 
 /-- A false-prime report cannot bypass the eighty real passing calls for
 whichever reported factor is composite. -/

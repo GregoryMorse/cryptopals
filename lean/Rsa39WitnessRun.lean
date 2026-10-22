@@ -192,13 +192,14 @@ theorem first_run_selected_slots
       choice.1.val = start + k ∧
       choice.2.1.val =
         (runStateAt witnessPass
-          (fun index => bytes index ω) (start + k)).cursor := by
+          (fun index => bytes index ω) (start + k)).cursor ∧
+      choice.2.2.toCallSpec = witnessSpec (candidateWord word) := by
   have hLive := first_run_prefix bytes ω start round trial word
     samples hStart hRound hTrial hSample hPass k hk
-  obtain ⟨choice, _, hSelected, hStep, hCursor, _, _⟩ :=
+  obtain ⟨choice, _, hSelected, hStep, hCursor, _, _, hSpec⟩ :=
     first_live_witness_selected bytes ω (start + k) round trial word
       (valuesAt samples k) hLive hRound hTrial
-  refine ⟨choice, ?_, hStep, hCursor⟩
+  refine ⟨choice, ?_, hStep, hCursor, hSpec⟩
   simpa [valuesAt_length] using hSelected
 
 /-- The same eighty-slot and cursor statement for the second-prime search. -/
@@ -228,13 +229,14 @@ theorem second_run_selected_slots
       choice.1.val = start + k ∧
       choice.2.1.val =
         (runStateAt witnessPass
-          (fun index => bytes index ω) (start + k)).cursor := by
+          (fun index => bytes index ω) (start + k)).cursor ∧
+      choice.2.2.toCallSpec = witnessSpec (candidateWord word) := by
   have hLive := second_run_prefix bytes ω start round firstWord trial
     word firstValues samples hStart hRound hTrial hSample hPass k hk
-  obtain ⟨choice, _, hSelected, hStep, hCursor, _, _⟩ :=
+  obtain ⟨choice, _, hSelected, hStep, hCursor, _, _, hSpec⟩ :=
     second_live_witness_selected bytes ω (start + k) round firstWord
       trial word firstValues (valuesAt samples k) hLive hRound hTrial
-  refine ⟨choice, ?_, hStep, hCursor⟩
+  refine ⟨choice, ?_, hStep, hCursor, hSpec⟩
   simpa [valuesAt_length] using hSelected
 
 /-- The eightieth real passing source witness completes the first prime

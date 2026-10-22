@@ -57,7 +57,8 @@ theorem first_live_witness_selected
       (runStateAt witnessPass
         (fun index => bytes index ω) steps).answers =
           prior ++ [some word] ++ values.map some ∧
-      candidateScreen (candidateWord word) = true := by
+      candidateScreen (candidateWord word) = true ∧
+      choice.2.2.toCallSpec = witnessSpec (candidateWord word) := by
   let state := runStateAt witnessPass (fun index => bytes index ω) steps
   have hGood := goodKey_loggedAt state.answers
   rw [hLogged] at hGood
@@ -78,7 +79,7 @@ theorem first_live_witness_selected
       simpa only [show (2 : Nat)^17 = 131072 by decide] using hTrial
     simp [tagKey, hPhase, callOfKeyPhase, primeCallOfPhase,
       hRound, hTrial', hCertified.1]
-  obtain ⟨choice, hSelected, hStep, hCursor, _⟩ :=
+  obtain ⟨choice, hSelected, hStep, hCursor, hSpec⟩ :=
     selectedSlot_of_tag witnessPass bytes
       (Sum.inl (⟨round, hRound⟩,
         (⟨0, by decide⟩ : SideIndex), ⟨trial, hTrial⟩,
@@ -88,7 +89,7 @@ theorem first_live_witness_selected
   rw [hLogged] at hTrace
   obtain ⟨prior, hAnswers⟩ := hTrace
   exact ⟨choice, prior, hSelected, hStep, hCursor,
-    hAnswers, hCertified.2.2⟩
+    hAnswers, hCertified.2.2, hSpec⟩
 
 /-- The same selected-slot and cursor refinement for a live second-prime
 witness prefix. -/
@@ -119,7 +120,8 @@ theorem second_live_witness_selected
       (runStateAt witnessPass
         (fun index => bytes index ω) steps).answers =
           prior ++ [some word] ++ values.map some ∧
-      candidateScreen (candidateWord word) = true := by
+      candidateScreen (candidateWord word) = true ∧
+      choice.2.2.toCallSpec = witnessSpec (candidateWord word) := by
   let state := runStateAt witnessPass (fun index => bytes index ω) steps
   have hGood := goodKey_loggedAt state.answers
   rw [hLogged] at hGood
@@ -140,7 +142,7 @@ theorem second_live_witness_selected
       simpa only [show (2 : Nat)^17 = 131072 by decide] using hTrial
     simp [tagKey, hPhase, callOfKeyPhase, primeCallOfPhase,
       hRound, hTrial', hCertified.1]
-  obtain ⟨choice, hSelected, hStep, hCursor, _⟩ :=
+  obtain ⟨choice, hSelected, hStep, hCursor, hSpec⟩ :=
     selectedSlot_of_tag witnessPass bytes
       (Sum.inl (⟨round, hRound⟩,
         (⟨1, by decide⟩ : SideIndex), ⟨trial, hTrial⟩,
@@ -151,7 +153,7 @@ theorem second_live_witness_selected
   obtain ⟨_, hWitnessTrace⟩ := hTrace
   obtain ⟨prior, hAnswers⟩ := hWitnessTrace
   exact ⟨choice, prior, hSelected, hStep, hCursor,
-    hAnswers, hCertified.2.2⟩
+    hAnswers, hCertified.2.2, hSpec⟩
 
 /-- A passing nonfinal witness logged in the first search produces the
 immediately next selected ordinal and the sampler's consumed-byte cursor. -/

@@ -36,7 +36,7 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,032 public theorems, 15,951 statically listed and 15,081
+inventory is 31,042 public theorems, 15,961 statically listed and 15,081
 requiring 115 generated batches. The latter are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -115,7 +115,7 @@ the open 04c row; they do not change the 40-row repository count.
 |---|---|
 | 04c.1 | **Closed 2026-10-22.** Prove the 80 passing results for each reported prime are actual contiguous source-answer segments, retain both segments across the full key controller, and audit the Lean modules under `-M 2048`. |
 | 04c.2 | **Closed 2026-10-22.** `Rsa39AnswerSegment` proves every value of a reported 80-answer segment occurred at the next consecutive source step and equals that step's actual bounded-sampler result. `Rsa39ReportedWitnessRun` combines this with both reported-key origins, derives live round/trial bounds, identifies all 160 selected finite witness slots and byte cursors, and proves the eightieth-result phase transitions. `Rsa39PairReadyTrace` proves a reported pair passed the source's distinct/full-width test. Focused `-M 2048` axiom audits cover all three modules. |
-| 04c.3 | **In progress.** `Rsa39ReportedPassingSlots` proves a false-prime report contains an actual 80-slot passing run for a composite factor, and defines its ordinal prefix events. `Rsa39PassingPrefixEvent` equates the next prefix with the source prime-phase transition and derives a `≤2^-160` fixed-candidate-slot bound from the named Rabin/Monier quarter premise **and an explicit past-byte fiber premise**. Prove that fiber premise for the actual controller, then union over finite candidate slots without multiplying by the number of possible modulus values. |
+| 04c.3 | **In progress.** `Rsa39ReportedPassingSlots` proves a false-prime report contains an actual 80-slot passing run for a composite factor, with the exact source sampler specification in every event. `Rsa39PassingPrefixEvent` identifies the source transition. `Rsa39SelectedSlotOrder` and `Rsa39PassingPrefixCausal` prove earlier passing calls are determined by bytes before a later selected call's cursor, discharge the past-byte fiber premise, and derive `≤2^-160` for each fixed candidate **and word** under the named Rabin/Monier quarter premise. Finish the adaptive word mixture and finite candidate-slot union without multiplying by the number of possible words. |
 | 04c.4 | Prove the whole-source wrong-report inclusion, separating sampler aborts and recheck aborts from passing-witness errors; attach their existing finite abort budgets without counting them twice. |
 
 Round 04b now also has an exact byte-to-word bridge:
@@ -257,8 +257,9 @@ the next consecutive source step. `Rsa39ReportedWitnessRun` derives the
 source round/trial bounds, all 160 finite selected slots and byte cursors,
 and both phase transitions directly from a reported key. `Rsa39PairReadyTrace`
 proves the reported pair passed the source's distinct/full-width test.
-The 04c.3 deterministic false-report-to-passing-run bridge and conditional
-one-slot `2^-160` tail are proved. Its past-byte fiber bridge, finite-slot
+The 04c.3 deterministic false-report-to-passing-run bridge, exact sampler
+specifications, past-byte fibers, and conditional fixed-candidate-and-word
+`2^-160` tail are proved. Its adaptive word mixture, finite candidate-slot
 union and final false-prime bound remain open.
 The focused `-M 2048` axiom audits use only Lean's standard foundational
 axioms.

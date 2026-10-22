@@ -424,9 +424,11 @@ these deterministic certificates alone do not establish the fresh-key
 failure probability.
 `Rsa39ReportedPassingSlots` proves a false-prime report includes a composite
 factor's actual 80 selected passing calls. `Rsa39PassingPrefixEvent` matches
-their next-prefix event to the source transition and gives `≤2^-160` for one
-fixed candidate slot under the published quarter premise and a named
-past-byte fiber premise. That fiber and the finite-slot union remain open.
+their next-prefix event to the source transition. `Rsa39SelectedSlotOrder`
+and `Rsa39PassingPrefixCausal` prove the required past-byte fibers and give
+`≤2^-160` for one fixed candidate and word under the published quarter
+premise. Mixing over the adaptively selected word and taking the finite-slot
+union remain open.
 The fresh-key guarantee remains conditional. Failure to find a prime raises
 an exception. The repository's challenge runners use fixed,
 independently generated RSA fixtures, so routine verification does not depend

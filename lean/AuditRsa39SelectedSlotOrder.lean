@@ -1,0 +1,4 @@
+import Rsa39SelectedSlotOrder
+
+#print axioms Cryptopals.Rsa39SelectedSlotOrder.selected_slot_time_order
+#print axioms Cryptopals.Rsa39SelectedSlotOrder.earlier_witness_selected_before
