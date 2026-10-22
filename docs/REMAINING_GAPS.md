@@ -136,10 +136,8 @@ conditional on that trace and 04c–04e.
 also proves that a source-shaped sampler's result is determined by bytes
 actually consumed and that any deterministic sequence of such calls has
 prefix-determined state and next-call descriptor. It constructs the
-measurable past-byte event for each observed call. The remaining 04b
-instantiation must encode the concrete nested RSA control decisions and
-identify their candidate/witness/recheck call slots; that is more specific
-than the generic adaptive-cursor theorem.
+measurable past-byte event for each observed call. The concrete controllers
+below now instantiate the nested RSA decisions and call slots.
 [`Rsa39CandidateController.lean`](../lean/Rsa39CandidateController.lean)
 now covers one candidate's forced-bit arithmetic, deterministic screens,
 candidate draw, lazy witness sequence and early stop under an abstract
@@ -163,6 +161,18 @@ the exact finite raw-space and mask hypotheses of the `≤2^-256` call law.
 The next 04b obligation is a visited-call sequence bound and an abort-to-slot
 theorem that instantiate that law once for each actual call; merely defining
 the controller does not yet supply those events to the total bound.
+[`Rsa39ExecutionOrder.lean`](../lean/Rsa39ExecutionOrder.lean) adds a
+chronological rank distinct from the probability audit's slot index. It
+proves that candidate calls precede rechecks in their round, the first
+prime search precedes the second, and every call in an earlier pair round
+precedes every call in a later round. It also proves advancement within
+candidate trials and recheck witnesses, with every rank below `2^34`.
+The rank agrees exactly with both prime and key controller call tags, and
+every live `primePhaseStep` moves to a higher rank.
+The remaining 04b bridge is to prove that each live `keyPhaseStep` moves
+to a higher rank, lift that over `stateAt`, charge every observed sampler
+`none` to the corresponding unique visited slot, and apply the adaptive
+IID-byte `2^-256` law and finite union budget to those events.
 
 The pinned Challenge 32 block certificates are retained as bounded regression
 checks. `python scripts/check_timing32_blocks.py` verifies their host
