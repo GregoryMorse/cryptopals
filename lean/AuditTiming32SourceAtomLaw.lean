@@ -1,0 +1,9 @@
+import Timing32SourceAtomLaw
+
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_four_table_law
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_four_atom_left_inv
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_four_atom_right_inv
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_atom_from_four
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_atom_law
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_lower_atom_probability_exact
+#print axioms Cryptopals.NoisyTimingBudget.source_pair_upper_atom_probability_exact
