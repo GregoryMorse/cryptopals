@@ -1,5 +1,34 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Memoized Schoof recurrence and complete scan reports
+
+Added `SchoofMemoizedRecurrence`, `SchoofDivisionMemo`,
+`SchoofMemoizedResidue59` and `SchoofCountReport59` with focused axiom audits.
+The recursion model performs the real cache-hit/miss and insertion protocol;
+its child traversal includes the repeated even-branch reads. It computes
+canonical classical division-polynomial coefficients and initializes the same
+monic torsion component as the previously proved division-free source.
+The scan theorem derives each actual Frobenius residue without accepting an
+answer as a premise. The automatic report preserves every component-attempt
+and zero-test count, proves aggregate bounds and actual CRT/Hasse cardinality.
+`SchoofPublishedBudget59` checks the selector's concrete 16-prime list and
+proves the complete caps of 33,456 component attempts and 15,941,068
+zero-test calls for every smooth curve over the published field. The source
+report cannot return a wrong answer or exhaust its mathematical search.
+The core passes a 2 GiB cap; combined geometry uses 3 GiB after a 2 GiB
+memory-limit exit. All audited axioms are foundational.
+
+Fresh checks: 20 complete small-curve Schoof executions across both languages
+and both controllers; 103 SEA tests; 36 complete fast SEA executions with
+matching reports; independent Python/C# odd-prime Schoof counts over
+`p=2147483647`, both returning `2147477024` with residues
+`(3,0),(5,4),(7,2),(11,2),(13,7),(17,11)`.
+The earlier sixteen published 128-bit executions remain historical evidence;
+their core Schoof/division-polynomial files match, but six supporting source
+files changed and peak memory was not recorded. The receipt is not relabeled
+as a fresh execution. Rows 13–14 close under the agreed mathematical scope;
+row 15's resource/integration receipt and SEA rows 16–19 remain open.
+
 ## 2026-10-21: Challenge 66 source-shaped group loops
 
 `Fault66HostWalk.lean` models the Python/C# baby loop with a running point

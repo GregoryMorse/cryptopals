@@ -1,12 +1,12 @@
 # Remaining work, in challenge order
 
-Checkpoint: 2026-10-22. This is the execution queue for the full Python/C#,
+Checkpoint: 2026-10-23. This is the execution queue for the full Python/C#,
 Lean 4.35.0-rc3, research, and `2^-128` objective. A **round** addresses one
 named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **53 rows: 12 closed, 4 superseded, and 37 open** at this checkpoint.
+There are **53 rows: 14 closed, 4 superseded, and 35 open** at this checkpoint.
 Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. Challenge 39 is also closed for the default fresh-key source under IID uniform OS bytes and the named published theta estimate; its strong-liar count is now proved. Challenge 47's fixed 256-bit run has a checked complete oracle transcript and zero fixture failure. Challenge 48's fixed 768-bit run now has a certified two-prime CRT/oracle bridge and zero modeled failure. The next open parent row is **07 - Challenge 55**.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
@@ -21,11 +21,11 @@ table below gives the exact exit test for each round.
 | 47–48 | 0 | Both fixed oracle transcripts and prime/CRT bridges are certified. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
 | 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
-| 59 Schoof/SEA | 7 | Three Schoof source/certificate rounds and four separate SEA rounds. |
+| 59 Schoof/SEA | 5 | Schoof integration/resource evidence and four separate SEA rounds; the memoized recurrence and uniform odd-prime residue gates are closed under the agreed algorithmic proof scope. |
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **37** | **Next: Challenge 55 Wang/Naito source refinement.** |
+| **Total** | **35** | **Current requested focus: Challenge 59; the earlier Challenge 55 gaps remain open.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -70,9 +70,9 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 10 · 56 | Publish the exact `H_RC4` uniform-key population-moment hypothesis and the complete wrong-answer **plus calibration-rejection/exhaustion** allocation at `≤2^-128`, with source keys, sample count and finite-resource assumptions explicit. The user has accepted this as a *hypothesis*, not an axiom or a proved RC4 law; a cached empirical pass cannot discharge it. No exhaustive keyspace run is scheduled. |
 | 11 · 57 | Connect exact subgroup order, finite MAC scan, CRT and scalar verification to the manual host loops and byte/tag representation. Retain the explicit ideal-HMAC assumption for the `<2^-128` tag-collision budget; mathematical scan exhaustion is already zero under distinct tags. |
 | 12 · 58 | Refine the host's capped kangaroo, deterministic BSGS completion, first-match table, CRT and final group check to the Lean model. Verify the stated walk/table limits and the ideal-tag union budget; a timeout or memory allocation must count as exhaustion. |
-| 13 · 59 | Close the memoized Python/C# division-polynomial recurrence and torsion-ring arithmetic refinement to the existing Schoof polynomial theorems, including exceptional points and quotient reduction. |
-| 14 · 59 | Derive the actual selected odd-prime Frobenius trace residues from the executable Schoof scans, rather than accepting scan results as premises; audit every prime used by the certified route. |
-| 15 · 59 | Compose those residues with CRT/Hasse uniqueness, the independent report verifier and the published four 128-bit order certificates. Record time and memory for computation from coefficients alone; the independent certificates are not evidence that the counter executed within a claimed bound. |
+| 13 · 59 | **Closed 2026-10-23 under the agreed mathematical/algorithmic scope.** [`SchoofMemoizedRecurrence`](../lean/SchoofMemoizedRecurrence.lean) proves depth-first cache lookup, recursive child visits, insertion and cache validity for every decreasing recurrence. [`SchoofDivisionMemo`](../lean/SchoofDivisionMemo.lean) instantiates the actual tagged odd/even recurrence, including both repeated child reads in the even branch, parity guards and exact cubic division. It proves fuel stability, success for every valid index, erasure to the uncached evaluator and canonical coefficient equality with classical `preΨ`. [`SchoofMemoizedResidue59`](../lean/SchoofMemoizedResidue59.lean) transports this exact output through monic normalization to the division-free initialized source, then through the unchanged split/retry scan. Existing stateful reciprocal/unit-cache, quotient reduction, torsion-ring and exceptional-point theorems supply the arithmetic part. The memo core passes `-M 2048`; the combined source/geometry bridge uses `-M 3072`. This is algorithmic correspondence, not AST/compiler verification. |
+| 14 · 59 | **Closed 2026-10-23 mathematically for every selected auxiliary prime.** `SchoofMemoizedResidue59.residue_memo_correct` derives each residue from the memoized source scan and actual curve Frobenius, without a proposed residue, order or successful-scan premise. [`SchoofCountReport59`](../lean/SchoofCountReport59.lean) executes that proved source's entire selected-prime prefix, retains each scan's attempt/test counts, proves primality, field-characteristic exclusion and actual residue for every receipt, and sums the per-prime finite budgets. Its automatic report theorem composes the receipts with CRT/Hasse to return the actual cardinality. The general theorem covers all selected primes; no new per-prime numerical certificate family is needed. Focused standard-only axiom audits and host checks include 20 small Schoof executions, 36 fast SEA executions, and independent Python/C# odd-prime Schoof checks over the 31-bit field. |
+| 15 · 59 | **Mathematical composition closed; integration/resource receipt remains open.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the complete published-field source bounds concrete: 16 residues, 33,456 component attempts and 15,941,068 zero-test calls. The mathematical report has no wrong-answer or search-exhaustion outcome. The four independent 128-bit order certificates and the earlier sixteen full host computations remain available. The cached published runs take 1,804–6,021 seconds each, but did not record peak memory, and six supporting source files have changed since that receipt; it must not be relabeled as a fresh current-source execution. Complete the current source/verifier/certificate integration and record honest time/memory evidence without confusing an independent order certificate with execution of the counter. |
 | 16 · 59 SEA | Prove the general-prime finite-field eta-fiber roots, their distinctness, Frobenius action, and identification with actual cyclic-kernel isogenies. The level-three case and several analytic/finite-field bridges exist; the general-prime quotient-equation identification remains open. |
 | 17 · 59 SEA | Discharge the Elkies eigenvalue/trace branch from that genuine isogeny and the checked host modular data, including exceptional fibers and denominator guards. |
 | 18 · 59 SEA | Discharge the Atkin factor-degree/Frobenius-order branch from the genuine finite-field fiber, including nonsplit and exceptional cases; prove its returned trace set contains the actual trace. |

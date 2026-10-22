@@ -1,5 +1,24 @@
 # Set 8 implementation and proof scope
 
+**Schoof checkpoint (2026-10-23):** The depth-first memo table is now proved
+equivalent, coefficient for coefficient, to the tagged classical recurrence
+in [`SchoofDivisionMemo`](../lean/SchoofDivisionMemo.lean).
+[`SchoofMemoizedResidue59`](../lean/SchoofMemoizedResidue59.lean) connects
+that generator to the complete odd-prime split/retry scan and derives the
+actual Frobenius residue for every admissible auxiliary prime.
+[`SchoofCountReport59`](../lean/SchoofCountReport59.lean) retains all scan
+counters, proves their aggregate bounds, and reconstructs actual cardinality
+through the automatically selected prime prefix and CRT/Hasse. The memo core
+uses a 2 GiB Lean limit; the combined geometry modules use 3 GiB after the
+2 GiB compile exhausted its cap. These are mathematical and algorithmic
+theorems. Current published-run resource receipts and the general-prime SEA
+eta/isogeny identification remain open in [the queue](REMAINING_GAPS.md).
+[`SchoofPublishedBudget59`](../lean/SchoofPublishedBudget59.lean) specializes
+the complete bound to all smooth curves over the published field: exactly
+16 auxiliary residues, at most 33,456 component attempts and 15,941,068
+zero-test calls. The report theorem rules out both wrong answers and search
+exhaustion in this finite model. It does not assign an OS time/RAM cap.
+
 **SEA checkpoint (2026-10-21):** Challenge 59's default Python and C#
 counting path is the certified one: it checks every selected-prime observation
 against independent manual Schoof, completes with exact CRT, and verifies the

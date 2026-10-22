@@ -1,0 +1,7 @@
+import SchoofMemoizedResidue59
+
+#print axioms Cryptopals.SchoofMemoizedResidue59.division_modulus_memo_eq_free
+#print axioms Cryptopals.SchoofMemoizedResidue59.initial_component_memo_eq
+#print axioms Cryptopals.SchoofMemoizedResidue59.execute_memo_eq
+#print axioms Cryptopals.SchoofMemoizedResidue59.residue_memo_eq
+#print axioms Cryptopals.SchoofMemoizedResidue59.residue_memo_correct

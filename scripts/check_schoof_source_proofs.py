@@ -22,9 +22,10 @@ from _common import ROOT, entrypoint
 from build_lean_serial import invoke, lake_path
 from check_proofs import ALLOWED_AXIOMS, DEPENDENCIES
 
-# The combined geometry/published-instance import load exceeds 2048 MiB.
-# Individual source libraries retain their smaller per-library limits.
-DEFAULT_MEMORY_MIB = 2304
+# The combined geometry/report import load exceeds 2048 MiB. The memo core
+# retains its separate 2048 MiB library limit; the composed source reports
+# were checked at 3072 MiB after an actual memory-limit exit at 2048 MiB.
+DEFAULT_MEMORY_MIB = 3072
 
 AUDITS = (
     "AuditSet8SchoofIntegerProjective",
@@ -44,6 +45,10 @@ AUDITS = (
     "AuditSet8SchoofGeneralMath",
     "AuditSet8SchoofGeneralSource",
     "AuditSet8SchoofAutomaticSource",
+    "AuditSchoofDivisionMemo",
+    "AuditSchoofMemoizedResidue59",
+    "AuditSchoofCountReport59",
+    "AuditSchoofPublishedBudget59",
     "AuditSet8SchoofPublishedSource",
     "AuditSet8SEAElkiesEigenvalue",
     "AuditSet8SEAElkiesKernel",

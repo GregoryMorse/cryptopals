@@ -1,5 +1,26 @@
 # End-to-end proof status
 
+**Challenge 59 memoization and complete residue reports (2026-10-23).**
+`SchoofMemoizedRecurrence` proves a depth-first memo evaluator correct for
+every decreasing dependency recurrence and every valid initial cache.
+`SchoofDivisionMemo` specializes it to the hosts' odd/even child-visit order,
+including duplicate lookups, parity guards and exact cubic division, and
+proves exact canonical coefficient equality with the classical evaluator.
+`SchoofMemoizedResidue59` transports the generated modulus through the
+answer-free source scan and proves the actual residue and finite scan budgets
+for every admissible odd prime. `SchoofCountReport59` collects a receipt for
+every automatically selected prime, proves their exact residues and summed
+attempt/test bounds, and returns actual cardinality through CRT/Hasse.
+`SchoofPublishedBudget59` proves the actual 16-prime prefix has at most
+33,456 component attempts and 15,941,068 zero-test calls for every smooth
+curve over the published field; the report also has no wrong-answer or
+mathematical-exhaustion outcome. No OS wall-clock/RAM theorem is claimed.
+The memo core compiles at 2 GiB; the combined geometry/report requires the
+documented 3 GiB cap. No successful scan, expected residue, or curve order is
+an input. General eta specialization and current published host-resource
+receipts are separate open gates; no SEA completeness claim follows from
+these Schoof proofs.
+
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static
 listings, inventories all 31,271 public theorem declarations in root Lean

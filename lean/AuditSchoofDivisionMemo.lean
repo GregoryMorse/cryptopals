@@ -1,0 +1,15 @@
+import SchoofDivisionMemo
+
+#print axioms Cryptopals.SchoofMemoizedRecurrence.empty_valid
+#print axioms Cryptopals.SchoofMemoizedRecurrence.insert_valid
+#print axioms Cryptopals.SchoofMemoizedRecurrence.children_correct
+#print axioms Cryptopals.SchoofMemoizedRecurrence.evaluate_correct
+#print axioms Cryptopals.SchoofDivisionMemo.dependencies_descend
+#print axioms Cryptopals.SchoofDivisionMemo.psiFuel_stable
+#print axioms Cryptopals.SchoofDivisionMemo.psi_exists
+#print axioms Cryptopals.SchoofDivisionMemo.spec_returned
+#print axioms Cryptopals.SchoofDivisionMemo.assemble_spec
+#print axioms Cryptopals.SchoofDivisionMemo.memoPsi_correct
+#print axioms Cryptopals.SchoofDivisionMemo.memoPsi_erases
+#print axioms Cryptopals.SchoofDivisionMemo.divisionPolynomialMemo_eq
+#print axioms Cryptopals.SchoofDivisionMemo.divisionPolynomialMemo_correct
