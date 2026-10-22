@@ -8,8 +8,10 @@ from Python.data import DATA
 from Python.entropy import Entropy
 from Python.reliability import byte_rejection_attempts
 from Python.Set1.Solution1_1 import decode_hex_manual
-from Python.Set5.arithmetic import decode_integer_manual, invmod, modexp
+from Python.Set5.arithmetic import decode_integer_manual, invmod, is_probable_prime, modexp
 from Python.Set5.Solution5_39 import RsaPublicKey
+
+FIXTURE_PRIMALITY_ROUNDS = 80
 
 
 @dataclass(frozen=True)
@@ -21,9 +23,18 @@ class RsaKeyPair:
     _q_inverse: int
 
     @classmethod
-    def from_primes(cls, p: int, q: int, exponent: int = 3) -> "RsaKeyPair":
+    def from_primes(
+        cls, p: int, q: int, exponent: int = 3, *, manual: bool = False
+    ) -> "RsaKeyPair":
         if p <= 2 or q <= 2 or p == q or p % 2 == 0 or q % 2 == 0:
             raise ValueError("RSA factors must be distinct odd integers above two")
+        # Eighty fresh, uniform Miller–Rabin bases per large factor give a
+        # two-factor false-acceptance bound of 2^-159.  The manual route uses
+        # the handwritten rejection sampler; both routes use handwritten MR.
+        if not is_probable_prime(p, rounds=FIXTURE_PRIMALITY_ROUNDS, manual=manual) or not is_probable_prime(
+            q, rounds=FIXTURE_PRIMALITY_ROUNDS, manual=manual
+        ):
+            raise ValueError("RSA factor failed Miller–Rabin validation")
         phi = (p - 1) * (q - 1)
         return cls(
             RsaPublicKey(p * q, exponent), invmod(exponent, phi), p, q, invmod(q, p)
@@ -91,7 +102,7 @@ def fixture_key_manual(bits: int) -> RsaKeyPair:
         raise ValueError("Unknown Set 6 RSA fixture size") from error
     p = decode_integer_manual(decode_hex_manual(entry["p_hex"]))
     q = decode_integer_manual(decode_hex_manual(entry["q_hex"]))
-    key = RsaKeyPair.from_primes(p, q)
+    key = RsaKeyPair.from_primes(p, q, manual=True)
     if key.public.modulus.bit_length() != bits:
         raise ValueError("Fixture modulus has the wrong bit length")
     return key

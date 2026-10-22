@@ -1,11 +1,11 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The inventory on 2026-10-22
-found **31,350 public theorem declarations** in root `lean/*.lean` modules.
-The existing `Audit*.lean` files list 16,269 of those names; 15,081 names
+found **31,373 public theorem declarations** in root `lean/*.lean` modules.
+The existing `Audit*.lean` files list 16,274 of those names; 15,099 names
 are absent from those *audit listings*, not absent from the Lean sources.
 There are 189 repeated static listings. The generated gate groups the
-15,081 additional names into 115 batches and asks Lean for each theorem's
+15,099 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
 Run `python scripts/check_proof_coverage.py --report` for the inventory,

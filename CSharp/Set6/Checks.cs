@@ -9,6 +9,13 @@ internal static class Set6Checks
     {
         Check(Solution6_41.Challenge41(), "Replay-filtered RSA recovery");
         var small = RsaKeyPair.FromPrimes(101, 107);
+        foreach (bool manual in new[] { false, true })
+        {
+            bool rejectedComposite = false;
+            try { RsaKeyPair.FromPrimes(101 * 107, 109, manual: manual); }
+            catch (ArgumentException) { rejectedComposite = true; }
+            Check(rejectedComposite, "RSA rejects a composite factor past the tiny-prime screen");
+        }
         for (int m = 0; m < 10807; m++) Check(small.PrivateTransform(small.Public.EncryptInt(m)) == m, "CRT including nonunits");
         var replay = new ReplayProtectedOracle(small);
         replay.DecryptOnce(small.Public.EncryptInt(42));

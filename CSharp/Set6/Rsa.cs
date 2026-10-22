@@ -8,20 +8,27 @@ namespace Cryptopals.Set6;
 /// <summary>Server-owned RSA key with CRT acceleration for repeated oracle queries.</summary>
 public sealed class RsaKeyPair
 {
+    private const int FixturePrimalityRounds = 80;
     private readonly BigInteger _p, _q, _dp, _dq, _qInverse;
     public RsaPublicKey Public { get; }
     public int Width => checked((int)(Public.Modulus.GetBitLength() + 7) / 8);
 
-    private RsaKeyPair(BigInteger p, BigInteger q, int exponent)
+    private RsaKeyPair(BigInteger p, BigInteger q, int exponent, bool manual)
     {
         if (p <= 2 || q <= 2 || p == q || p.IsEven || q.IsEven)
             throw new ArgumentException("RSA factors must be distinct odd integers above two.");
+        // Two independent eighty-witness batches have false-acceptance risk
+        // at most 2^-159 for fixed odd composite factors under uniform draws.
+        if (!Arithmetic.IsProbablePrime(p, rounds: FixturePrimalityRounds, manual: manual)
+            || !Arithmetic.IsProbablePrime(q, rounds: FixturePrimalityRounds, manual: manual))
+            throw new ArgumentException("RSA factor failed Miller-Rabin validation.");
         BigInteger d = Arithmetic.InvMod(exponent, (p - 1) * (q - 1));
         Public = new(p * q, exponent);
         (_p, _q, _dp, _dq, _qInverse) = (p, q, d % (p - 1), d % (q - 1), Arithmetic.InvMod(q, p));
     }
 
-    public static RsaKeyPair FromPrimes(BigInteger p, BigInteger q, int exponent = 3) => new(p, q, exponent);
+    public static RsaKeyPair FromPrimes(BigInteger p, BigInteger q, int exponent = 3,
+        bool manual = false) => new(p, q, exponent, manual);
 
     public BigInteger PrivateTransform(BigInteger value)
     {
@@ -65,7 +72,7 @@ public static class RsaEncoding
             throw new ArgumentException("Unknown Set 6 RSA fixture size.");
         var key = RsaKeyPair.FromPrimes(
             HexIntegerManual(entry.GetProperty("p_hex").GetString()!),
-            HexIntegerManual(entry.GetProperty("q_hex").GetString()!));
+            HexIntegerManual(entry.GetProperty("q_hex").GetString()!), manual: true);
         if (key.Public.Modulus.GetBitLength() != size)
             throw new ArgumentException("Fixture modulus has the wrong bit length.");
         return key;

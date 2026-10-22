@@ -57,6 +57,13 @@ def test_crt_private_transform_for_every_small_rsa_residue():
         assert key.private_transform(message) == pow(message, key.private, 10807)
 
 
+@pytest.mark.parametrize("manual", [False, True])
+def test_rsa_rejects_odd_composite_factor(manual):
+    # 101*107 evades the tiny-prime screen; the Miller–Rabin path rejects it.
+    with pytest.raises(ValueError, match="Miller–Rabin"):
+        rsa.RsaKeyPair.from_primes(101 * 107, 109, manual=manual)
+
+
 @pytest.mark.parametrize("bits", [256, 768, 1024])
 def test_fixture_crt_matches_independent_modular_power(bits):
     key = rsa.fixture_key(bits)

@@ -1,5 +1,6 @@
 import PaddingOracleTrace48
 import RSACrtManual
+import PrattPadding48Q
 
 /-!
 The complete 768-bit challenge source bridge. The trace itself is fully
@@ -15,6 +16,9 @@ open Cryptopals.CompletePaddingOracle
 open Cryptopals.PaddingOracleTrace48
 open Cryptopals.PaddingOracleSourceTrace
 open Cryptopals.RSABroadcast
+
+theorem concrete_q_prime : concreteQ.Prime := by
+  simpa only [concreteQ] using Cryptopals.PrattPadding48.prime_31398202075621054360074876090066442089600752363182688065001718048663605085634607335936510324350502612130726013844079
 
 theorem concrete_exponent_relation :
     3 * concreteD = 1 + ((3 * concreteD) / ((concreteP - 1) * (concreteQ - 1))) *
