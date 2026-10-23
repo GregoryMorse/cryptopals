@@ -76,7 +76,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 14 · 59 | **Closed 2026-10-23 mathematically for every selected auxiliary prime.** `SchoofMemoizedResidue59.residue_memo_correct` derives each residue from the memoized source scan and actual curve Frobenius, without a proposed residue, order or successful-scan premise. [`SchoofCountReport59`](../lean/SchoofCountReport59.lean) executes that proved source's entire selected-prime prefix, retains each scan's attempt/test counts, proves primality, field-characteristic exclusion and actual residue for every receipt, and sums the per-prime finite budgets. Its automatic report theorem composes the receipts with CRT/Hasse to return the actual cardinality. The general theorem covers all selected primes; no new per-prime numerical certificate family is needed. Focused standard-only axiom audits and host checks include 20 small Schoof executions, 36 fast SEA executions, and independent Python/C# odd-prime Schoof checks over the 31-bit field. |
 | 15 · 59 | **Closed 2026-10-23.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the published-field bounds concrete: 16 odd residues, 33,456 component attempts and 15,941,068 zero-test calls. There is no mathematical wrong-answer or search-exhaustion outcome. The fresh [published host receipt](benchmarks/schoof-published-host-routes.json) records all sixteen complete executions: four independently certified 128-bit curves, default and exact odd-prime routes, Python and C#. Expected orders, traces, moduli and every residue agree. Current source and tested assembly SHA-256 pins match. Measured process wall times are 1,847.566-6,820.450 seconds and peak working sets 40.56-91.91 MiB. These are measured executions of the counters, distinct from the independent order certificates. |
 | 16 · 59 SEA | **Actual kernel Frobenius and quotient/isogeny descent subgates closed 2026-10-23.** `SEACyclicKernelFrobenius59` proves kernel/subgroup equality, coefficient naturality, exact Frobenius periods and prime-field descent iff subgroup stability. `SEARationalKernelQuotient59` constructs the smooth descended target; `SEACyclicQuotientDescent59` descends the actual morphism, proving its degree, separability and geometric kernel, with no rational-generator or finite-extension premise. Still prove the general-prime finite-field **eta**-fiber root/norm identity and its compatibility with those actual quotients. The level-three case is already proved; no general eta identification is inferred from the new x-kernel theorems. |
-| 17 · 59 SEA | **Signed eigenvalue and checked-source quotient subgates closed 2026-10-23.** `SEAElkiesDescendedSource59` proves a rational cyclic kernel supplies a nonzero signed eigenvalue and the actual trace, and connects the actual checked retry to a genuine separable base-field quotient isogeny with exact degree/kernel. Finish the eta-selected target/recovery link, host modular data, exceptional fibers, denominator guards and accepted/rejected branch integration. The 19 new endpoints pass focused foundational-only axiom audits; core geometry uses 2 GiB, the combined checked-source import uses 3 GiB after a real 2 GiB memory-limit failure. |
+| 17 · 59 SEA | **Accepted literal Elkies reconstruction, signed retry and finite restart budget closed 2026-10-23.** `SEAReconstructedBounded59.accepted_literal_retry_bounded` derives the actual original-curve kernel, initial gcd checks, checked callbacks, successful retry and true trace from an actual eta root and the literal proposal's acceptance. Every reached kernel guard is proved; completed scans have one signed match; both split children agree on the original subgroup's eigenvalue. The complete retry takes at most `4d-1` component attempts, including unsuccessful parent scans. No successful-run, supplied leaf, comparison or no-failure premise remains. The [26-endpoint completion audit](benchmarks/sea-retry-completion-audit.json) and [3-endpoint budget audit](benchmarks/sea-retry-budget-audit.json) pass. Still finish host modular/root data, exceptional fibers, sign/square-root completeness, denominator rejection and full accepted/rejected branch integration. |
 | 18 · 59 SEA | Discharge the Atkin factor-degree/Frobenius-order branch from the genuine finite-field fiber, including nonsplit and exceptional cases; prove its returned trace set contains the actual trace. |
 | 19 · 59 SEA | Refine the explicitly selected fast Python/C# SEA controller, both branches, cache/CRT and termination to those theorems. Compare small, 31-bit and published curves with independent Schoof. The default **independently Schoof-checked** route remains the delivery path until this separate fast route is proved. |
 | 20 · 60 | Refine finite coordinate probing, point lift, actual twist/base orders and host ladder acceptance to the existing Lean predicates for every selected factor; prove no missed accepted seed within each configured `p`-sized scan. |
@@ -260,9 +260,24 @@ not add rows to the parent-round totals:
    polynomial encoding remains in that final context endpoint:
    [7-endpoint receipt](benchmarks/sea-initial-source-checks-audit.json).
    Both composed modules pass at 3 GiB after measured 2 GiB failures.
-   Still compose the signed return loop, root/data generation and full
-   accepted/rejected control flow, and finish exceptional finite-field
-   targets and B-sign/square-root completeness. The prior 36 full fast
+   **Accepted signed retry and budget are now closed.** Geometric
+   vanishing is reflected to the literal reduced pair zero, with both
+   signs on unsigned components and a proved constant-pair invariant on
+   signed components. A failed scan exposes its first rejected kernel
+   and all earlier additions; genuine cyclic closure rules that exit
+   out. Every completed scan has exactly one signed match, and every
+   valid split child returns the same eigenvalue of the original subgroup.
+   The literal retry therefore completes and gives the actual trace in
+   at most `4d-1` component attempts, including internal failed scans.
+   `SEAReconstructedBounded59.accepted_literal_retry_bounded` composes
+   the original native program and derived context without a returned
+   scalar, completed scan, supplied subgroup, leaf or callback premise:
+   [completion audit](benchmarks/sea-retry-completion-audit.json),
+   [budget audit](benchmarks/sea-retry-budget-audit.json).
+   Seven modules use 2 GiB; five use 3 GiB after actual 2 GiB exits.
+   Still finish root/data generation and full accepted/rejected control
+   flow, exceptional finite-field targets and B-sign/square-root
+   completeness. The prior 36 full fast
    SEA executions and 245 focused Python tests remain unchanged-source
    regression evidence. Parent 17 stays open.
 6. **18: Atkin integration (open, depends on 16b).** Instantiate actual

@@ -165,6 +165,21 @@ The following parts of Schoof's general-prime mathematics are proved:
   endpoints pass foundational-only audits at 3 GiB after measured 2 GiB
   failures: [receipt](benchmarks/sea-initial-source-checks-audit.json).
 
+- The literal accepted Elkies retry now completes in at most `4d-1`
+  component attempts, including unsuccessful internal scans. Reached
+  additions, cyclic closure and zero reflection prove the actual kernel
+  guards. Actual completed scans have one signed match, equal to the same
+  original-subgroup eigenvalue on every factor/sign child. The final
+  original-source theorem derives successful retry and true trace from
+  the eta root and literal proposal acceptance, with no success, supplied
+  subgroup, leaf, comparison or no-failure premise. All 29 endpoints in
+  twelve source/audit pairs pass foundational-only audits:
+  [completion receipt](benchmarks/sea-retry-completion-audit.json),
+  [budget receipt](benchmarks/sea-retry-budget-audit.json). Seven pairs use
+  2 GiB and five use 3 GiB after actual 2 GiB exits. This accepted
+  subroutine has zero modeled wrong-answer or exhaustion probability
+  within that finite budget; the full fast SEA path remains a separate gate.
+
 The remaining research obligations are specific:
 
 1. Prove injectivity/surjectivity of the accepted finite-field eta-root/
@@ -175,8 +190,9 @@ The remaining research obligations are specific:
    denominator rejection and fallback paths,
    general integer Newton division acceptance, and accepted/rejected
    source integration. Direct original-host reconstruction and native
-   inverse acceptance are now closed; compose its signed return loop and
-   root/data generation. Direct-convolution/ODE correspondence is closed.
+   inverse acceptance, complete signed retry and restart budget are now
+   closed. Finish root/data generation. Direct-convolution/ODE
+   correspondence is closed.
 3. Derive the actual Atkin trace-set inclusion and fast-controller
    cache/matching/CRT/termination from those geometric results. Checking
    every fast observation by Schoof does not prove the fast branches.

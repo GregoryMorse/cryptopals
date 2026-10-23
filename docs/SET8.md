@@ -3,6 +3,21 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Accepted Elkies retry completion and budget (2026-10-23):**
+`SEAReconstructedBounded59.accepted_literal_retry_bounded` derives the
+literal original kernel, initial checks, source context, successful signed
+retry and actual trace from an eta root and the original proposal's
+acceptance. No supplied subgroup, returned scalar, completed scan,
+no-failure premise or callback receipt remains. Geometric zero is proved
+to be the literal reduced pair zero, and split children return the same
+signed eigenvalue. The whole retry takes at most `4d-1` component attempts,
+including internal failed scans. All 29 endpoints pass foundational-only
+audits: [completion receipt](benchmarks/sea-retry-completion-audit.json),
+[budget receipt](benchmarks/sea-retry-budget-audit.json). Seven modules use
+2 GiB; five use 3 GiB after actual 2 GiB failures. This closes the accepted
+retry subgate. Eta norm/bijection, modular/root generation, exceptional and
+rejected branches, Atkin and the full fast controller remain open.
+
 **Literal initial checks and source context (2026-10-23):** The actual
 direct kernel derives the exact odd-division factor, squarefreeness and
 cubic coprimality. Its reified low-first integer array's derivative and
@@ -10,8 +25,9 @@ cubic gcd checks both return `[1]`, supplying a valid normalized checked
 source context for either host. No caller-supplied gcd success, inverse
 receipt or array encoding is needed. All seven endpoints pass
 foundational-only audits at 3 GiB after actual 2 GiB failures:
-[receipt](benchmarks/sea-initial-source-checks-audit.json). Signed retry
-completion/return and the exceptional/eta/Atkin/controller gates remain open.
+[receipt](benchmarks/sea-initial-source-checks-audit.json). The signed retry
+subgate is closed by the later checkpoint above; the exceptional/eta/Atkin/
+controller gates remain open.
 
 **Direct original-source kernel (2026-10-23):** The complete literal
 ODE, logarithm, exponential and descending kernel program now has proved

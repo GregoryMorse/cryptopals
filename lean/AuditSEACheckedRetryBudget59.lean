@@ -1,0 +1,4 @@
+import SEACheckedRetryBudget59
+
+#print axioms Cryptopals.SEACheckedRetryBudget59.checked_attempts_le_twice_weight
+#print axioms Cryptopals.SEACheckedRetryBudget59.initial_checked_attempts_le_four_degree

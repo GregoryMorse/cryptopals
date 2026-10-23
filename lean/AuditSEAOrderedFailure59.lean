@@ -1,0 +1,7 @@
+import SEAOrderedFailure59
+
+#print axioms Cryptopals.SEAOrderedFailure59.earlier_mem_rejected_prefix
+#print axioms Cryptopals.SEAOrderedFailure59.scan_none_has_rejected_prefix
+#print axioms Cryptopals.SEAOrderedFailure59.run_none_classification
+#print axioms Cryptopals.SEAOrderedFailure59.run_ne_none_of_reached_guards
+#print axioms Cryptopals.SEAOrderedFailure59.completed_scan_singleton_of_result

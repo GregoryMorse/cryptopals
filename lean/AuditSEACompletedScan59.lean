@@ -1,0 +1,5 @@
+import SEACompletedScan59
+
+#print axioms Cryptopals.SEACompletedScan59.completed_leaf_transcript
+#print axioms Cryptopals.SEACompletedScan59.completed_comparison_trace
+#print axioms Cryptopals.SEACompletedScan59.completed_cyclic_scan_returns_trace

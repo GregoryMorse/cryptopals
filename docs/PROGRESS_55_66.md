@@ -1,5 +1,54 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Literal accepted Elkies retry completes within a finite budget
+
+`SEAReconstructedBounded59.accepted_literal_retry_bounded` now starts
+with the actual eta root and literal original proposal's inverse
+acceptance, reconstructs the actual direct kernel, derives the initial
+gcd checks and context, and proves the checked signed retry returns the
+true curve trace. It also bounds the complete retry by `4d-1` component
+attempts for `ell=2d+1`, counting unsuccessful internal scans. There is
+no supplied retry result, no-failure condition, geometric subgroup,
+leaf transcript, point-addition or comparison receipt. Ordinary prime,
+admissible-characteristic and smooth-curve inputs remain explicit.
+
+The completion proof separates the two actual failed exits. A kernel
+rejection identifies the exact source prefix and all earlier successful
+advances. Those advances specialize to true curve multiples; cyclic
+closure and polynomial root counting force the literal reduced kernel
+pair to zero. Unsigned components require both y signs. On a selected
+sign, the proof establishes that every source coordinate and Horner
+value has zero y coefficient; without that invariant geometric zero
+would not imply literal pair zero. A completed scan supplies the actual
+checked addition/comparison transcripts even before the final match-count
+test. It has one signed match, and that match equals the common eigenvalue
+of the original subgroup. In particular, equality of trace formulas is
+not substituted for equality of eigenvalues when merging split children.
+
+The well-founded actual retry now derives both no failure and agreement
+of all valid normalized leaves. Degree/sign weight conservation gives the
+finite bound. This accepted subroutine is deterministic, with zero modeled
+wrong-answer or exhaustion probability inside that bound. Upstream root
+selection, rejected proposals, exceptional signs/square roots and the
+whole fast SEA algorithm do not inherit that claim yet.
+
+All 29 endpoints in twelve new source/audit pairs passed fresh direct
+builds and foundational-only transitive axiom audits:
+[26-endpoint completion receipt](benchmarks/sea-retry-completion-audit.json),
+[3-endpoint budget receipt](benchmarks/sea-retry-budget-audit.json).
+Seven pairs pass at 2 GiB; five use 3 GiB after actual 2 GiB memory-limit
+exits. All 24 source/audit files are hash-pinned and registered in Lake
+and the focused source checker. The inventory is now 32,158 public
+declarations, 17,058 statically listed public names, and 15,100 additional
+names in 115 generated batches. This is not a full repository audit pass.
+Host code is unchanged, so the preceding 364-case Python/C# source/assembly
+receipt remains the relevant runtime regression evidence.
+
+Parent rounds 16-19 remain open. The next mathematical gate is still the
+finite-characteristic eta norm/bijection; then complete modular/root
+generation and exceptional/rejected source branches, genuine Atkin
+trace inclusion, and the full fast controller/cache/CRT integration.
+
 ## 2026-10-23: Reconstructed kernel passes the literal initial checks
 
 `SEAInitialKernelGuards59` reflects the actual cyclic-kernel division

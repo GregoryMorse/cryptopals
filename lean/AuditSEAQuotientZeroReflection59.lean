@@ -1,0 +1,4 @@
+import SEAQuotientZeroReflection59
+
+#print axioms Cryptopals.SEAQuotientZeroReflection59.reduced_polynomial_zero
+#print axioms Cryptopals.SEAQuotientZeroReflection59.reduced_pair_zero

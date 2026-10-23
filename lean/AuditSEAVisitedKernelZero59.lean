@@ -1,0 +1,4 @@
+import SEAVisitedKernelZero59
+
+#print axioms Cryptopals.SEAVisitedKernelZero59.visited_incremental_kernel_evaluates_zero
+#print axioms Cryptopals.SEAVisitedKernelZero59.cyclic_kernel_guard_zero

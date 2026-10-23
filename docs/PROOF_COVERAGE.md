@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,129 explicit public theorem and lemma declarations**
+2026-10-23 found **32,158 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,154 unique names, of which 17,029
+The existing `Audit*.lean` files list 17,183 unique names, of which 17,058
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -43,16 +43,30 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks seven further endpoints for the
+The latest Challenge 59 checkpoint checks 29 further endpoints in twelve
+source/audit pairs. The literal accepted original-curve reconstruction now
+derives a successful checked signed retry and true trace, within `4d-1`
+component attempts. Kernel guards are proved from reached additions and
+cyclic geometry; completed scans have a unique signed match and all split
+leaves agree on the original subgroup's eigenvalue. No successful-run,
+completed-scan, no-failure or caller-supplied callback receipt remains.
+The [completion receipt](benchmarks/sea-retry-completion-audit.json) and
+[budget receipt](benchmarks/sea-retry-budget-audit.json) pin all 24 files.
+Seven pairs pass at 2 GiB; five use 3 GiB after actual 2 GiB memory-limit
+exits. Every endpoint has foundational-only transitive dependencies.
+Exceptional/rejected branches, eta bijection, integer divisions, Atkin and
+full fast-controller integration remain open; this is not a full build gate.
+
+The preceding Challenge 59 checkpoint checks seven further endpoints for the
 actual reconstructed kernel's odd-division factor, squarefreeness, cubic
 coprimality, both literal initial gcd outputs and derived valid/normalized
 source context. The final endpoint requires neither successful gcd nor
 inverse/array-encoding receipts. Its
 [receipt](benchmarks/sea-initial-source-checks-audit.json) pins four files;
 both modules pass at 3 GiB after measured 2 GiB memory-limit exits. All
-endpoints use foundational axioms only. Signed retry completion/return,
-exceptional branches, eta bijection, integer divisions, Atkin and controller
-integration remain open.
+endpoints use foundational axioms only. At that checkpoint, signed retry
+completion/return, exceptional branches, eta bijection, integer divisions,
+Atkin and controller integration remained open.
 
 The preceding Challenge 59 checkpoint checks 29 endpoints for full
 series/ODE/kernel weight covariance, equality of direct original-host and

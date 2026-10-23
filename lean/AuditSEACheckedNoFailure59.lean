@@ -1,0 +1,4 @@
+import SEACheckedNoFailure59
+
+#print axioms Cryptopals.SEACheckedNoFailure59.reached_kernel_guard_passes
+#print axioms Cryptopals.SEACheckedNoFailure59.actual_checked_attempt_ne_failed

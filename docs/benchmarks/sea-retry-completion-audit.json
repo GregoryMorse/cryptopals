@@ -1,0 +1,161 @@
+{
+  "recordedAtUtc": "2026-10-23T10:37:45.474278+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 26,
+  "modules": [
+    {
+      "module": "SEAReconstructedRetry59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 21.177,
+      "auditSeconds": 10.92,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAOrderedFailure59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.934,
+      "auditSeconds": 10.27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAQuotientZeroReflection59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.372,
+      "auditSeconds": 8.9,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEASignedKernelNormalForm59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.148,
+      "auditSeconds": 9.939,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAVisitedKernelZero59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.181,
+      "auditSeconds": 9.774,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompletedScan59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.135,
+      "auditSeconds": 9.855,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACheckedNoFailure59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 10.212,
+      "auditSeconds": 10.004,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACheckedLeafEigenvalue59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 10.128,
+      "auditSeconds": 9.916,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACheckedRetryCompletion59",
+      "theorems": 1,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.135,
+      "auditSeconds": 11.08,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAReconstructedCompletion59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 11.494,
+      "auditSeconds": 11.588,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAReconstructedRetry59.lean": "78832f8c2dbc6c56023ffb4c28a17792b719fab6b07eb25bbeb02b9ee026daee",
+    "lean/AuditSEAReconstructedRetry59.lean": "cba76298b405f207b90268ca3477bf0e0398a303a6fc4cb791e24934d071e02d",
+    "lean/SEAOrderedFailure59.lean": "0b96c69b6b5390e3a36a7598682b1b2eca2b226dd653193756494e7d5f4121f1",
+    "lean/AuditSEAOrderedFailure59.lean": "df871eefd062957aedce97348ea2919ace83693c85c0f8a2ff2382cbb0bef799",
+    "lean/SEAQuotientZeroReflection59.lean": "694f275912da45b8273671f1c30dc322fa80cfe43435578a0c0cc8ae3319b137",
+    "lean/AuditSEAQuotientZeroReflection59.lean": "5e87da3788bd693b3c41d6dcb60e200e5471c496079bbec9404e3edafd827389",
+    "lean/SEASignedKernelNormalForm59.lean": "a5e8e8f74a78781a9b55b7305f4c85778d95839e1c17eb042d903ffe11bcf24c",
+    "lean/AuditSEASignedKernelNormalForm59.lean": "af6ee7eea63cf0f580246dabacc383c2ebb2451b2b832699f09ce12e67c745d1",
+    "lean/SEAVisitedKernelZero59.lean": "86b0e7b06bd02cb2c6b1f04a384efda05b407e5b0bdb4c8991af5cf27770c403",
+    "lean/AuditSEAVisitedKernelZero59.lean": "506d6df7f7cc7c32c131b19ba49908dfdf94fb08e5f890d077be819143cfb0da",
+    "lean/SEACompletedScan59.lean": "aae26acc79f1eb0c6c71d0b12e4cbc9c57ddeca36aa79c971e600398741eb12b",
+    "lean/AuditSEACompletedScan59.lean": "fb09fd65ccfe9917345f704a3860d3a016769d90fc4ca829c78ff567d60df1b5",
+    "lean/SEACheckedNoFailure59.lean": "3564272237007a10fb6becc5b592739147abb286ee3365d06e873cd735b8ba41",
+    "lean/AuditSEACheckedNoFailure59.lean": "48d894012cf82288a660b6afc65db05cd54e80cd90b860ad4312ae2488ef8c0e",
+    "lean/SEACheckedLeafEigenvalue59.lean": "42e4da682c1dbe4e4a2f9b1da4c71286bf5208335aef298aaace7cc7ceb0f209",
+    "lean/AuditSEACheckedLeafEigenvalue59.lean": "bc7b42fdd2a5fc577b842bcf7f9bd2b6010e2121c57f76961c6084045be9d598",
+    "lean/SEACheckedRetryCompletion59.lean": "6162b0a12dda7903ecf90694e1f323598c31f01ee3712617f1be007b3e5b9d98",
+    "lean/AuditSEACheckedRetryCompletion59.lean": "29a1096c9f44cd34d9fe9076ab026540c2cbe3ff7edd1f3e6e717d805ee58010",
+    "lean/SEAReconstructedCompletion59.lean": "dd10f1885acb96bd3fb9d2aca84ed8bc0c4ea0454f3ccd36b6482ae77263cb37",
+    "lean/AuditSEAReconstructedCompletion59.lean": "91b1766e3d0dcb677e2cc4660edaf6760abec90e828e8baf12af982b98e5b655"
+  }
+}
