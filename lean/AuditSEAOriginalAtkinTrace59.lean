@@ -1,0 +1,4 @@
+import SEAOriginalAtkinTrace59
+
+#print axioms Cryptopals.SEAOriginalAtkinTrace59.canonical_trace_eq_or_neg
+#print axioms Cryptopals.SEAOriginalAtkinTrace59.original_fast_order_retains_actual_trace

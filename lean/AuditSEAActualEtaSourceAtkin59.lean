@@ -1,0 +1,6 @@
+import SEAActualEtaSourceAtkin59
+
+#print axioms Cryptopals.SEAActualEtaSourceAtkin59.denominator_norm_embedding_nonzero_iff
+#print axioms Cryptopals.SEAActualEtaSourceAtkin59.source_order_retains_actual_trace
+#print axioms Cryptopals.SEAActualEtaSourceAtkin59.fast_order_retains_actual_trace
+#print axioms Cryptopals.SEAActualEtaSourceAtkin59.prime_fast_order_retains_actual_trace

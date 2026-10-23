@@ -1,5 +1,43 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual eta Frobenius, source-order Atkin, and original trace signs
+
+The accepted complete fiber is transported onto the actual base-changed
+prime-field curve. Its root permutation now equals actual torsion
+Frobenius, so reindexing by a chosen torsion basis derives the real eta norm
+and one-step matrix law. Ellipticity and the torsion basis are derived.
+Neither norm, equivariance nor a geometric labeling is supplied.
+
+The literal source-array degree scan and its cached fast variant now
+compose directly with that geometry. Their own return supplies the orbit
+checks. `prime_fast_order_retains_actual_trace` uses the constructed prime
+specialization and a finite-field denominator-norm nonzero condition,
+without supplied observed/proper gcd checks. The final
+`SEAOriginalAtkinTrace59.original_fast_order_retains_actual_trace` returns
+the **original** curve's actual trace in the Atkin candidate set. A square
+canonical scale gives a point-group equivalence and equal traces; a
+nonsquare scale uses paired affine/projective point counts and negates the
+trace. The companion scalar-power tests, every proper-suborder test and
+the complete candidate set preserve both signs. A base-field square root
+or equality of canonical/original traces is never assumed.
+
+All sixteen new endpoints pass fresh source builds and foundational-only
+axiom audits: [10-endpoint geometry/source receipt](benchmarks/sea-actual-eta-frobenius-audit.json),
+[6-endpoint sign/original-curve receipt](benchmarks/sea-original-atkin-sign-audit.json).
+The four composed geometry pairs use 3 GiB after actual 2 GiB memory-limit
+exits; the sign algebra uses 2 GiB. Current inventory: 32,223 public
+declarations, 17,123 static public matches, 17,248 unique static names,
+15,100 missing static listings in 115 generated batches, 189 duplicates.
+These scoped receipts do not establish the full repository build/audit gate.
+Hosts are unchanged; the prior 364-case source and assembly pins still match.
+
+The remaining boundary is concrete: the theorem's denominator-norm check
+is stronger than the current host's squarefree/equal-degree checks. It is
+not yet proved automatic for them. Zero-denominator and exceptional fibers,
+integer Newton division acceptance, generated-row/root serialization and
+full fast-controller/cache/CRT termination remain open. The accepted
+source-order subgate is closed; parent rounds 16-19 remain open.
+
 ## 2026-10-23: Guarded kernel norm and complete accepted fiber
 
 The literal kernel numerator now retains the full source guard product.

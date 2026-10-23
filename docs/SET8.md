@@ -3,6 +3,21 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Actual eta Frobenius and original-curve Atkin trace (2026-10-23):**
+The complete accepted labeling now intertwines actual torsion Frobenius
+and the source roots. It derives the projective eta norm and matrix step,
+with a derived torsion basis and ellipticity. Literal and cached source-array
+order returns then retain the real curve trace, without supplied abstract
+order/gcd or geometric premises. The final original-curve theorem handles
+nonsquare canonical scaling: paired point counts negate the trace, while
+all companion/suborder tests preserve both signs. Sixteen new endpoints
+pass foundational-only audits: [geometry/source](benchmarks/sea-actual-eta-frobenius-audit.json),
+[sign/original curve](benchmarks/sea-original-atkin-sign-audit.json).
+Four pairs use 3 GiB after actual 2 GiB exits; sign algebra uses 2 GiB.
+The explicit denominator-norm condition is additional to the current
+host's squarefree/equal-degree checks. Zero-denominator and exceptional
+fibers, actual generated rows/roots and the full fast controller remain open.
+
 **Guarded eta-kernel product and complete accepted fiber (2026-10-23):**
 The literal guarded resultant satisfies the division-polynomial product
 identity over the integer localization, without assuming eventual analytic

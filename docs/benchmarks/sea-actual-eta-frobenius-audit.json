@@ -1,0 +1,56 @@
+{
+  "recordedAtUtc": "2026-10-23T12:08:07.818297+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 10,
+  "modules": [
+    {
+      "module": "SEAActualFiberLabels59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 11.514,
+      "auditSeconds": 10.748,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAActualEtaFrobenius59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.246,
+      "auditSeconds": 12.098,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAActualEtaSourceAtkin59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 11.445,
+      "auditSeconds": 11.185,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAActualFiberLabels59.lean": "c7bbd5e6e9aadf21651899ce44029fff4878dc249e5f799cebdedc640ab86591",
+    "lean/AuditSEAActualFiberLabels59.lean": "677e3b65d73c11aa5399001356846332c11cf22ab97e4081daac4de8ab8d51f9",
+    "lean/SEAActualEtaFrobenius59.lean": "cc3d213d8c7921770b71f0073a98025025e3ffb7d4f7f6b5c4069653083bf266",
+    "lean/AuditSEAActualEtaFrobenius59.lean": "8d50750188622a530c33869ea04bd7ca7fa337c8115444a7d438620a61bcc21a",
+    "lean/SEAActualEtaSourceAtkin59.lean": "4af81e93d90e7bf160c2be3e43c617919138b052d2852f7c22dd6361995d4164",
+    "lean/AuditSEAActualEtaSourceAtkin59.lean": "023dbec303584e7a901b653fedfb65810a4d4fe7283393170d4389164f664275"
+  }
+}

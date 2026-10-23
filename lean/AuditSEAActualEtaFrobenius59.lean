@@ -1,0 +1,4 @@
+import SEAActualEtaFrobenius59
+
+#print axioms Cryptopals.SEAActualEtaFrobenius59.actual_eta_norm_and_frobenius
+#print axioms Cryptopals.SEAActualEtaFrobenius59.accepted_atkin_retains_actual_trace

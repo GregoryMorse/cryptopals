@@ -1,0 +1,41 @@
+{
+  "recordedAtUtc": "2026-10-23T12:18:54.094797+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 6,
+  "modules": [
+    {
+      "module": "SEAAtkinTraceSign59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.816,
+      "auditSeconds": 10.129,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAOriginalAtkinTrace59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.14,
+      "auditSeconds": 11.761,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAAtkinTraceSign59.lean": "5ba907c462000908c683d3625dda7184a3f2f21d90708975b0dcbce0678f24e8",
+    "lean/AuditSEAAtkinTraceSign59.lean": "eb8bf3ca2e027e637609ed48edfbe5da4aaf9809dc7338171d44b412b7ce4381",
+    "lean/SEAOriginalAtkinTrace59.lean": "4db7a6dcde02d19ee6dd5b700339637924c1ddad3aeb7ec531cba468eec72486",
+    "lean/AuditSEAOriginalAtkinTrace59.lean": "d675156f260605fed7788e0a346fc83f25f657b7275721584c9460eee94a4395"
+  }
+}

@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,207 explicit public theorem and lemma declarations**
+2026-10-23 found **32,223 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,232 unique names, of which 17,107
+The existing `Audit*.lean` files list 17,248 unique names, of which 17,123
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,626 local Lean files, including the copied
+The inventory also scans 9,636 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,21 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 49 further endpoints in fourteen
+The latest Challenge 59 checkpoint checks sixteen further endpoints in five
+source/audit pairs. Actual finite-field eta Frobenius and the projective
+norm are derived on the explicit all-root accepted domain. The literal and
+cached source-order scans retain the original curve trace, with a proved
+square/nonsquare canonical-scaling sign distinction. The final theorem has
+no supplied norm, equivariance, basis, order-check or sign premise. The
+[10-endpoint receipt](benchmarks/sea-actual-eta-frobenius-audit.json) and
+[6-endpoint receipt](benchmarks/sea-original-atkin-sign-audit.json) pin all
+ten files. Four composed pairs use 3 GiB after actual 2 GiB exits; sign
+algebra uses 2 GiB. All transitive dependencies are foundational only.
+The actual cell/fiber denotation and nonzero denominator norm remain
+upstream inputs; exceptional fibers and the full native controller remain
+open. This is not a full repository build/audit pass.
+
+The preceding Challenge 59 checkpoint checks 49 further endpoints in fourteen
 source/audit pairs. The unconditional localized guarded-kernel product
 identity gives the actual finite-field cyclic-kernel bijection on the
 explicit nonzero denominator-norm domain. Actual division-polynomial

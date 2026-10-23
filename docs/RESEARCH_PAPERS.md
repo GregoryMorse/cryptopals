@@ -84,6 +84,19 @@ The following parts of Schoof's general-prime mathematics are proved:
   use 2 GiB and seven use 3 GiB after measured 2 GiB failures. Frobenius
   composition and zero-denominator/exceptional fibers still remain; these
   conditional-domain results do not close the full finite-field eta gate.
+- On the explicit all-root acceptance domain, actual torsion Frobenius
+  now permutes the constructed eta labels, deriving the projective norm
+  and one-step matrix law. Literal and cached source-array degree returns
+  retain the actual original-curve trace. Square and nonsquare canonical
+  scales are distinguished by point-group equivalence or paired point
+  counts; the Atkin companion scan preserves both trace signs and every
+  proper-suborder test. Sixteen endpoints pass foundational-only audits
+  ([geometry/source](benchmarks/sea-actual-eta-frobenius-audit.json),
+  [sign/original curve](benchmarks/sea-original-atkin-sign-audit.json)).
+  Four pairs use 3 GiB after actual 2 GiB exits; sign algebra uses 2 GiB.
+  The finite nonzero denominator-norm input is stronger than the host's
+  present squarefree/equal-degree checks. Exceptional/zero-denominator
+  fibers and full native generation/controller integration remain open.
 - The `dj=0` proposal's fourth-weight formula now includes the second
   j-partial. Eleven new endpoints prove its actual implicit/Ramanujan
   derivation and generated quotient coefficient at 2 GiB. A nonlinear-j

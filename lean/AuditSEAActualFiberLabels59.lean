@@ -1,0 +1,6 @@
+import SEAActualFiberLabels59
+
+#print axioms Cryptopals.SEAActualFiberLabels59.base_fiber_exists
+#print axioms Cryptopals.SEAActualFiberLabels59.base_curve_is_elliptic
+#print axioms Cryptopals.SEAActualFiberLabels59.subtype_frobenius_commutes
+#print axioms Cryptopals.SEAActualFiberLabels59.labeled_subgroup_frobenius

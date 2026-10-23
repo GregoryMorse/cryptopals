@@ -1,0 +1,6 @@
+import SEAAtkinTraceSign59
+
+#print axioms Cryptopals.SEAAtkinTraceSign59.scalar_power_neg_iff
+#print axioms Cryptopals.SEAAtkinTraceSign59.companion_neg_scalar_power_iff
+#print axioms Cryptopals.SEAAtkinTraceSign59.companion_prime_divisor_test_neg_iff
+#print axioms Cryptopals.SEAAtkinTraceSign59.neg_mem_candidates_iff
