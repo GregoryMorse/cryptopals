@@ -37,9 +37,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,611 explicit public theorems/lemmas, 17,511 of them
+inventory is 32,632 explicit public theorems/lemmas, 17,532 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,636 unique names in total. The remaining declarations
+lists contain 17,657 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 

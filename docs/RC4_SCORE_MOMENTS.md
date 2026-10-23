@@ -1,5 +1,15 @@
 # RC4 direct score moments: proof and remaining gate
 
+**Host-release update, 2026-10-24.** The complete operational calibration
+and attack histograms are now committed in
+[the qualified-recovery cache](../data/rc4_qualified_56/README.md), alongside
+the separate empirical cache. Current Python/C# checkpoint runners replay
+the completed recovery and a missing-margin control with zero new queries.
+The manual score/first-winner/runner-up folds, fixed table guard and complete
+thirty-byte release are connected to the conditional total theorem in
+[the host proof map](RC4_HOST_REFINEMENT.md). The three new models compile
+at 2 GiB; the fresh dependency build and combined axiom gate remain pending.
+
 Status: conditional release route, 2026-10-17. The direct-moment route removes
 the historical table-accuracy premise from a selective theorem and proves a
 **total** theorem under explicit actual-RC4 population inequalities. We call
@@ -284,7 +294,12 @@ dotnet run --project CSharp -- --run-rc4-56 1016985400 --calibration-result outp
 rejects a failed calibration, resumes the distinct qualified attack
 checkpoint, and writes `reference-qualified-...-audit.json` only after an
 independent result audit. The four-worker finisher completed on 2026-10-17.
-The qualified result and independent audit are in `outputs/7.56/`.
+The qualified result and original independent audit are in `outputs/7.56/`.
+The complete calibration/attack checkpoints and result files are also
+preserved in the committed `data/rc4_qualified_56/` cache. Run
+`python scripts/cache_rc4_qualified.py` to verify them, and
+`python scripts/check_rc4_host_routes.py` to replay the actual current
+Python/C# runners without collecting fresh keys.
 
 Use one full attack implementation, then independently audit its checkpoint.
 For a completed qualified run, pass all three artifacts to the auditor:

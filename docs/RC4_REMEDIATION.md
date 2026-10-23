@@ -1,5 +1,15 @@
 # RC4 Challenge 56: remediation plan for the `2^-128` gate
 
+**Operational cache and source refinement, 2026-10-24.** The completed
+calibration and attack checkpoints/results are committed in
+[`data/rc4_qualified_56`](../data/rc4_qualified_56/README.md). The current
+manual Python/C# runners release the same cookie and reject a synthetic
+missing-margin control with no fresh queries. The source-shaped final
+release theorem includes calibration rejection under the adopted `H_RC4`
+premise. See [the exact host/proof map](RC4_HOST_REFINEMENT.md); its combined
+fresh-build/axiom receipt is still pending. The optional sequential proposal
+below is not required by this implementation.
+
 **Adopted proof contract (2026-10-17).** We use the literature's observed
 z16/z32 separation to motivate an explicit *population hypothesis*:
 `RC4ScoreMomentTotal.H_RC4`, the exact first- and second-score-moment
