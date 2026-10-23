@@ -205,10 +205,19 @@ not add rows to the parent-round totals:
    complete specialized host fiber equals the universal Newton fiber.
    Its complex version is the actual eta norm, while its admissible
    prime-field version is the integral specialization. All thirteen
-   endpoints pass foundational-only audits at 2 GiB. The general equality
-   of the default weighted-series order to this polynomial order still
-   needs its formal commutation proof; current cross-language/ring parity
-   is regression evidence. Transfer the actual kernel interpretation, not
+   endpoints pass foundational-only audits at 2 GiB.
+   **Default weighted-series order is now proved equal, not just tested:**
+   `SEAEtaTraceSeriesIdentity59` proves coefficient uniqueness along the
+   cusp, the entire analytic trace-series identity, and every retained
+   integer/arbitrary-ring target cell. `SEAEtaWeightedPolynomial59` uses
+   homogenization to prove the exact carry shifts and weighted Newton
+   recurrence. `SEAEtaWeightedSource59` proves bounded-prefix refinement,
+   descending extraction, equality of both complete source fibers, the
+   actual complex eta norm, and admissible prime-field specialization.
+   All thirty endpoints pass foundational-only audits at 2 GiB. The
+   checked integer route also agrees whenever its exact divisions accept;
+   general integer-division acceptance is still a separate obligation.
+   Transfer the actual kernel interpretation, not
    only coefficient arithmetic, to characteristic p with Frobenius
    compatibility. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.

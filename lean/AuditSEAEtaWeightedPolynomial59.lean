@@ -1,0 +1,14 @@
+import SEAEtaWeightedPolynomial59
+
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_expansion
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_coefficient
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.homogenize_reweight
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_reweight
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_product
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_product_coefficient
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_one_zero
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_neg
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_sum
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encode_constant_mul
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.encoded_newton_step
+#print axioms Cryptopals.SEAEtaWeightedPolynomial59.weighted_recover_eq_polynomial

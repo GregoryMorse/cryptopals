@@ -1,5 +1,18 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Default weighted-series norm (Challenge 59, 2026-10-23).**
+The weighted-series/polynomial-order commutation gate is now proved.
+`SEAEtaTraceSeriesIdentity59` identifies the entire trace coefficient
+stream and descends its retained cells through Z to arbitrary rings.
+`SEAEtaWeightedPolynomial59` proves exact carry shifts by homogenization;
+`SEAEtaWeightedSource59` proves finite-prefix refinement, descending
+extraction, equality of both source fibers, the actual complex norm and
+admissible prime-field integral specialization. All thirty endpoints pass
+foundational-only audits at 2 GiB. Checked integer divisions are covered
+under explicit acceptance; general acceptance is not inferred. The
+finite-field cyclic-kernel interpretation and its Frobenius law remain
+open. The older commutation status below is superseded by this checkpoint.
+
 **Source polynomial-Newton norm (Challenge 59, 2026-10-23).**
 `SEAEtaPolynomialNewtonLoop59` proves the actual stage/convolution
 reindexing, finite low-first cells, pole-weight degree bounds and complete

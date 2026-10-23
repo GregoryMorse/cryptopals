@@ -1,5 +1,20 @@
 # Set 8 implementation and proof scope
 
+**Default source-order norm (2026-10-23):** The weighted-series and
+polynomial-first orders now have a general equality proof. The entire
+analytic trace coefficient identity descends through the integers to
+arbitrary rings; homogenization proves the precise carry shifts and
+weighted Newton recurrence. Bounded-prefix refinement and descending
+extraction identify the default source fiber with the universal norm:
+the actual complex eta product and its admissible prime-field integral
+specialization. All thirty new endpoints in `SEAEtaTraceSeriesIdentity59`,
+`SEAEtaWeightedPolynomial59`, and `SEAEtaWeightedSource59` pass
+foundational-only audits at 2 GiB. The checked integer-source theorem
+keeps successful exact division explicit. General division acceptance
+and the finite-field geometric kernel/Frobenius transfer remain open,
+followed by the later SEA integration gates. This supersedes the older
+commutation status immediately below.
+
 **Polynomial source-loop norm (2026-10-23):**
 [`SEAEtaPolynomialNewtonLoop59`](../lean/SEAEtaPolynomialNewtonLoop59.lean)
 proves every finite low-first array cell of polynomial Newton recovery,
