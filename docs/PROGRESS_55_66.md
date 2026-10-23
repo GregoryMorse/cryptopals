@@ -1,5 +1,40 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Analytic eta identities transfer through an actual integer localization
+
+`SEAEtaCuspSeparation59` computes the exact leading constants of every
+ordinary eta conjugate and the exceptional conjugate. For every prime
+level, the source pole exponent is positive and coprime to the level;
+the constants are injective. Every sufficiently high cusp parameter
+therefore has all `ell+1` distinct conjugates and a separable actual norm.
+
+`SEAEtaAlgebraicTransfer59` proves `q*j -> 1`, eventual avoidance of every
+fixed j value, and polynomial coefficient uniqueness along that cusp.
+For a monic bivariate norm with the actual conjugates, polynomial identities
+on all of them imply divisibility over the coefficient ring. The proof
+uses monic remainder degree, distinct-root counting and the proved j
+density; it does not assume a finite-field geometric norm identity.
+
+`SEAEtaLocalizedNorm59` instantiates that theorem for the source norm
+over `Z[1/(ell+1)!]`. It proves the monic degree, inverse constraint,
+injective complex embedding, admissible prime-field maps, both source
+specializations, and transfer of complex polynomial identities to every
+specialized norm root, including roots in prime-field extensions.
+Every map is an actual ring homomorphism; there is no Q-to-Fp cast.
+
+All thirty-two new endpoints compile and pass focused foundational-only
+axiom audits at `-M 2048`. Together with the preceding source-order work,
+this turn adds 62 checked endpoints. Native code is unchanged. The live
+published Schoof benchmark has completed 8/16 executions and is running
+the third curve; no partial receipt is promoted to passing evidence.
+
+The specific rational kernel recovery expressions and their cleared
+identities still have to be instantiated in this transfer theorem, then
+proved bijective/Frobenius compatible under the accepted finite-field
+guards. General integer Newton division acceptance is also still open.
+These are listed separately inside 16b in `REMAINING_GAPS.md`; no parent
+round is relabeled closed by the new general transfer machinery.
+
 ## 2026-10-23: Default weighted-series order computes the same universal norm
 
 `SEAEtaTraceSeriesIdentity59` proves every coefficient of the analytic

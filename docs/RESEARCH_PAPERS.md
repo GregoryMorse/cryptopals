@@ -1,5 +1,19 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Analytic-to-algebraic norm transfer (Challenge 59, 2026-10-23).**
+`SEAEtaCuspSeparation59` proves distinct leading constants and generic
+separability of the actual eta conjugates. `SEAEtaAlgebraicTransfer59`
+proves the actual j pole/density and promotes polynomial identities on
+all those conjugates to monic polynomial divisibility.
+`SEAEtaLocalizedNorm59` instantiates the source norm over
+`Z[1/(ell+1)!]`, proving its degree, complex embedding and finite-field
+maps. Every complex polynomial identity on its actual eta conjugates
+transfers to every norm root over admissible prime fields and their
+extensions. All thirty-two endpoints pass foundational-only audits at
+2 GiB. The specific cleared kernel-recovery identities still need to be
+instantiated; a finite-field eta-root/cyclic-kernel bijection and its
+Frobenius law are not inferred solely from this transfer mechanism.
+
 **Default weighted-series norm (Challenge 59, 2026-10-23).**
 The weighted-series/polynomial-order commutation gate is now proved.
 `SEAEtaTraceSeriesIdentity59` identifies the entire trace coefficient

@@ -1,5 +1,19 @@
 # Set 8 implementation and proof scope
 
+**Algebraic specialization mechanism (2026-10-23):** Distinct eta leading
+constants now prove generic separability. The actual j pole/density and
+monic remainder argument promote identities on complex eta conjugates
+to coefficient-ring divisibility. The source norm is constructed over
+`Z[1/(ell+1)!]`, with its injective complex embedding and admissible
+prime-field maps; identities then transfer to every specialized norm
+root, including extension-field roots. All thirty-two endpoints in
+`SEAEtaCuspSeparation59`, `SEAEtaAlgebraicTransfer59`, and
+`SEAEtaLocalizedNorm59` pass foundational-only audits at 2 GiB.
+Instantiating the specific kernel-recovery identities, proving the
+finite-field kernel bijection/Frobenius law, and general integer Newton
+division acceptance remain open. The new mechanism is not substituted
+for those geometric obligations.
+
 **Default source-order norm (2026-10-23):** The weighted-series and
 polynomial-first orders now have a general equality proof. The entire
 analytic trace coefficient identity descends through the integers to

@@ -1,0 +1,7 @@
+import SEAEtaAlgebraicTransfer59
+
+#print axioms Cryptopals.SEAEtaAlgebraicTransfer59.q_times_j_limit
+#print axioms Cryptopals.SEAEtaAlgebraicTransfer59.eventually_j_ne
+#print axioms Cryptopals.SEAEtaAlgebraicTransfer59.polynomial_zero_of_eventual_j_identity
+#print axioms Cryptopals.SEAEtaAlgebraicTransfer59.norm_dvd_of_analytic_identities
+#print axioms Cryptopals.SEAEtaAlgebraicTransfer59.identity_at_specialized_root

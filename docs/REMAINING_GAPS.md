@@ -217,9 +217,29 @@ not add rows to the parent-round totals:
    All thirty endpoints pass foundational-only audits at 2 GiB. The
    checked integer route also agrees whenever its exact divisions accept;
    general integer-division acceptance is still a separate obligation.
-   Transfer the actual kernel interpretation, not
-   only coefficient arithmetic, to characteristic p with Frobenius
-   compatibility. The accepted/rejected finite-field paths still
+   **The analytic-to-algebraic transfer mechanism is now proved:**
+   `SEAEtaCuspSeparation59` derives all conjugates' leading constants,
+   their injectivity and norm separability near the cusp.
+   `SEAEtaAlgebraicTransfer59` proves the actual j pole/density and uses
+   monic division to turn identities on those conjugates into polynomial
+   divisibility. `SEAEtaLocalizedNorm59` constructs the monic degree
+   `ell+1` norm over `Z[1/(ell+1)!]`, its injective complex embedding and
+   admissible prime-field maps. Polynomial identities established on the
+   actual complex conjugates therefore hold at every specialized norm
+   root, also over prime-field extensions. All thirty-two endpoints pass
+   foundational-only audits at 2 GiB. This is an actual transfer theorem,
+   but it still needs the specific kernel identities instantiated.
+   Remaining work inside 16b is now:
+   (i) encode the source target/kernel recovery as rational expressions
+   over this coefficient ring, with cleared, explicit denominators;
+   (ii) prove their complex evaluations recover the actual cyclic kernel,
+   and apply the transfer theorem to its division/closure identities;
+   (iii) prove the accepted finite-field root-to-kernel map is a bijection
+   and respects Frobenius, with exceptional denominators handled by the
+   stated rejection/fallback paths; and
+   (iv) discharge general acceptance of the integer Newton divisions.
+   Transfer the actual kernel interpretation, not only coefficient
+   arithmetic. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;

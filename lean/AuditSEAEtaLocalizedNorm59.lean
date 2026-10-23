@@ -1,0 +1,17 @@
+import SEAEtaLocalizedNorm59
+
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.evaluation_map
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_degree_le
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_top_coefficient
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_monic
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.norm_polynomial_degree
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.norm_specialization
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.inverse_constraint
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.mapped_inverse_constraint
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.complex_embedding_int
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.complex_embedding_injective
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.complex_localized_norm
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.prime_localized_norm
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.localized_norm_dvd_of_analytic_identities
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.analytic_identity_at_specialized_root
+#print axioms Cryptopals.SEAEtaLocalizedNorm59.analytic_identity_at_prime_extension_root
