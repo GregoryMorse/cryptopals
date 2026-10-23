@@ -1,5 +1,59 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Subgroup Frobenius, original-curve signed trace and Schoof receipt
+
+`SEAComputedSubgroupFrobenius59` identifies the computed generic kernel with
+one unique actual cyclic subgroup. Every Frobenius iterate of an accepted
+eta root is again a root and remains accepted; the entire computed kernel
+is the actual point subgroup's Frobenius image. Its coefficient period is
+exactly the subgroup period. This does not yet assert that distinct eta
+roots give distinct subgroups.
+
+`SEAAcceptedRationalKernel59` maps a prime-field accepted root into the
+algebraic closure and derives the actual rational cyclic kernel, source
+smoothness, nonzero signed eigenvalue and trace, and a genuine separable
+base-field quotient of degree ell. Characteristic exclusion follows from
+the actual localized coefficient map. No rational generator is assumed.
+
+`SEAUnscaledKernel59` proves rational polynomial substitution transports
+that complete kernel back through the canonical x-scale. The polynomial
+is independent of the chosen square root. `SEAAcceptedOriginalKernel59`
+chooses the required square root in the algebraic closure, unscales the
+computed kernel, and derives the signed trace of the **original** curve.
+It never equates the original trace with its possible canonical twist.
+`accepted_original_trace` instantiates the actual admissible prime map and
+constructs the complex root of unity, so neither an arbitrary coefficient
+map nor analytic/geometric witness remains in that endpoint's premises.
+It still assumes an actual eta root and generic inverse acceptance.
+
+All 27 new endpoints in four source/audit pairs pass fresh direct source
+and foundational-only axiom checks. The
+[9-endpoint Frobenius receipt](benchmarks/sea-computed-subgroup-frobenius-audit.json),
+[7-endpoint rational-kernel receipt](benchmarks/sea-accepted-rational-kernel-audit.json)
+and [11-endpoint original-curve receipt](benchmarks/sea-original-curve-kernel-audit.json)
+pin all eight files. Polynomial unscaling passes at 2 GiB; the three
+combined modules use 3 GiB after observed 2 GiB memory-limit exits.
+Together with the preceding checkpoint this adds 61 checked endpoints.
+The refreshed inventory is 32,093 public declarations, 16,993 statically
+listed public names and 15,100 additional names in 115 batches. No full
+Lake/static/generated gate is claimed.
+
+The protected Schoof benchmark also completed all sixteen executions,
+covering all four published 128-bit curves in Python/C#, both default and
+exact odd-prime routes. The complete
+[receipt](benchmarks/schoof-published-host-routes.json) matches current source
+and assembly hashes; all orders, traces, moduli and residues agree with
+the independent certified orders and each other. Measured wall time is
+1,847.566-6,820.450 seconds per process; peak working set is 40.56-91.91 MiB.
+This closes parent round 15. There are now 34 open parent rows, including
+four Challenge 59 rows (16-19).
+
+Next are the root/kernel bijection and integer Newton division acceptance;
+direct original-host reconstruction/return-loop integration, exceptional
+branches, Atkin and fast-controller obligations remain open. The canonical
+unscaling proof is a mathematical route, not yet an equality proof for the
+direct original-host kernel array.
+
 ## 2026-10-23: Accepted generic eta roots yield actual cyclic kernels
 
 `SEAScalarCoordinates59` derives every nonzero multiple's division-polynomial

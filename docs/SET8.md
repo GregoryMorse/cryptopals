@@ -3,6 +3,28 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Actual subgroup Frobenius and original trace (2026-10-23):** Every
+Frobenius iterate of an accepted generic eta root remains a root and
+accepted; its computed kernel follows its unique actual subgroup, with
+matching kernel/subgroup periods. An accepted prime-field root supplies
+the rational cyclic kernel, nonzero signed eigenvalue, actual trace and
+separable base-field quotient. Rational polynomial unscaling transports
+the kernel to the original curve even for nonsquare scales and recovers
+that curve's signed trace. All 27 further endpoints pass foundational-only
+audits, at 2 GiB for polynomial algebra and 3 GiB for combined geometry:
+[9-endpoint receipt](benchmarks/sea-computed-subgroup-frobenius-audit.json),
+[7-endpoint receipt](benchmarks/sea-accepted-rational-kernel-audit.json),
+[11-endpoint receipt](benchmarks/sea-original-curve-kernel-audit.json).
+The root/kernel bijection, integer division acceptance, direct original-
+host reconstruction/return refinement and exceptional/Atkin/controller
+gates remain open.
+
+The [published Schoof receipt](benchmarks/schoof-published-host-routes.json)
+is now complete: all sixteen full executions pass with current source/
+assembly hashes and independent certified orders. Wall times are
+1,847.566-6,820.450 seconds and measured peak working sets 40.56-91.91 MiB.
+This closes parent round 15; Challenge 59 parent rounds 16-19 remain open.
+
 **Accepted generic kernels and scalar closure (2026-10-23):** Every
 accepted specialized eta root now gives an actual prime cyclic kernel.
 Universal integer scalar remainders specialize without new inverses;

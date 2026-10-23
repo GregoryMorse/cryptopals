@@ -1,0 +1,8 @@
+import SEAAcceptedOriginalKernel59
+
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.base_short_curve
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.map_j_invariant
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.map_coordinate_scale
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.accepted_original_kernel
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.accepted_original_signed_trace
+#print axioms Cryptopals.SEAAcceptedOriginalKernel59.accepted_original_trace

@@ -1,24 +1,27 @@
 {
-  "recordedAtUtc": "2026-10-15T22:53:11.680052+00:00",
+  "recordedAtUtc": "2026-10-22T23:03:34.729568+00:00",
   "scope": "Independent runtime executions; expected orders are used only to check returned results. Compiler verification and probability proofs are separate gates.",
+  "measurement": "One fresh process per route; peakWorkingSetBytes is the OS process high-water mark including interpreter/runtime overhead. seconds times the counter; processWallSeconds also includes process startup.",
   "published": true,
   "sourceSha256": {
+    "scripts/check_schoof_host_routes.py": "6766e51d59abf286b6657d419f8c4b28d4b34d503c9d7bbe9b61ab50df208111",
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
     "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
-    "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
-    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",
     "Python/Set8/elliptic_curve.py": "28cf24f7fa83f9411f8269862ce5ef969ebf9987460ae1ba40679206119505fb",
     "Python/Set8/order_certificate.py": "cf0099efed845e386bea499c8026491fd51c35e9797d5e83380d4f7020e3e170",
-    "Python/Set8/Solution8_59.py": "081dd5645d235620a26a5357d8413558414ab44f130429e8c13e18ed261f2dab",
+    "Python/Set8/Solution8_59.py": "e486e3c6281f2b0cb0f368c356c980f8e7429483f5b768ab6447795a23de9f2b",
     "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
-    "CSharp/Set8/NumberTheory.cs": "66c3d0d0d94dd970e37dafa745ce3ecfd8b3ceed0c88c288303676e0a593db62",
+    "CSharp/Set8/NumberTheory.cs": "c50872ac5ebe2a599ad515646c93c37974c0a8368ff9030ffae05c47700eb88a",
     "CSharp/Set8/OrderCertificate.cs": "b5c9424e04e55c2fe3e90297127a98c34a700b901448f1ae3c2c9c08472724cf",
-    "CSharp/Set5/Arithmetic.cs": "1e28b42a778e42b95c636f5b720ae1bb0bd0d068688d41658e7c6f71d3b894a1",
-    "CSharp/Runner.cs": "a36f02c246372bf22cf5258ee3280660facabfbfd15164c0e2108ea3669c6502"
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "CSharp/Runner.cs": "286001ea4d131c5ab30c96b2d5bc2eedc7c386074dc7c6bfc7c8ef110f973a6c"
   },
-  "testedAssemblySha256": "98852bd9500e414b6795db82dcdf91bfaafd4d70574348d745d09667b3a9f3a3",
+  "testedAssemblySha256": "91976949e717f3ac2db993f3017d1e45bfaa15203de5445469145ae112bde7a7",
   "passed": true,
   "cases": [
     {
@@ -101,7 +104,9 @@
               "value": 2
             }
           ],
-          "seconds": 2514.143
+          "seconds": 2479.836168000009,
+          "peakWorkingSetBytes": 48787456,
+          "processWallSeconds": 2480.015
         },
         "odd": {
           "order": "233970423115425145498902418297807005944",
@@ -173,14 +178,13 @@
               "value": 2
             }
           ],
-          "seconds": 2619.162
+          "seconds": 2791.902956200007,
+          "peakWorkingSetBytes": 42532864,
+          "processWallSeconds": 2792.083
         }
       },
       "csharp": {
         "default": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "11279326",
           "order": "233970423115425145498902418297807005944",
           "trace": "25417616532355011990",
           "modulus": "1922760350154212639070",
@@ -254,12 +258,11 @@
               "value": 2
             }
           ],
-          "seconds": 1845.248
+          "seconds": 1895.4845906,
+          "peakWorkingSetBytes": 95514624,
+          "processWallSeconds": 1895.587
         },
         "odd": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "11279326",
           "order": "233970423115425145498902418297807005944",
           "trace": "25417616532355011990",
           "modulus": "961380175077106319535",
@@ -329,7 +332,9 @@
               "value": 2
             }
           ],
-          "seconds": 1943.733
+          "seconds": 2000.0682006,
+          "peakWorkingSetBytes": 94507008,
+          "processWallSeconds": 2000.179
         }
       }
     },
@@ -413,7 +418,9 @@
               "value": 3
             }
           ],
-          "seconds": 3117.858
+          "seconds": 5010.593453100009,
+          "peakWorkingSetBytes": 49422336,
+          "processWallSeconds": 5010.828
         },
         "odd": {
           "order": "233970423115425145550826547352470124412",
@@ -485,14 +492,13 @@
               "value": 3
             }
           ],
-          "seconds": 2691.677
+          "seconds": 3541.452313099988,
+          "peakWorkingSetBytes": 49324032,
+          "processWallSeconds": 3541.635
         }
       },
       "csharp": {
         "default": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "210",
           "order": "233970423115425145550826547352470124412",
           "trace": "-26506512522308106478",
           "modulus": "1922760350154212639070",
@@ -566,12 +572,11 @@
               "value": 3
             }
           ],
-          "seconds": 1959.79
+          "seconds": 3211.2814499,
+          "peakWorkingSetBytes": 92852224,
+          "processWallSeconds": 3211.796
         },
         "odd": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "210",
           "order": "233970423115425145550826547352470124412",
           "trace": "-26506512522308106478",
           "modulus": "961380175077106319535",
@@ -641,7 +646,9 @@
               "value": 3
             }
           ],
-          "seconds": 2415.237
+          "seconds": 3943.0511172,
+          "peakWorkingSetBytes": 95199232,
+          "processWallSeconds": 3943.214
         }
       }
     },
@@ -725,7 +732,9 @@
               "value": 38
             }
           ],
-          "seconds": 2463.124
+          "seconds": 2444.4242823999957,
+          "peakWorkingSetBytes": 48660480,
+          "processWallSeconds": 2444.654
         },
         "odd": {
           "order": "233970423115425145544350131142039591210",
@@ -797,14 +806,13 @@
               "value": 38
             }
           ],
-          "seconds": 2506.515
+          "seconds": 5893.704123800038,
+          "peakWorkingSetBytes": 48918528,
+          "processWallSeconds": 5893.942
         }
       },
       "csharp": {
         "default": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "504",
           "order": "233970423115425145544350131142039591210",
           "trace": "-20030096311877573276",
           "modulus": "1922760350154212639070",
@@ -878,12 +886,11 @@
               "value": 38
             }
           ],
-          "seconds": 1804.088
+          "seconds": 1847.2343905,
+          "peakWorkingSetBytes": 96378880,
+          "processWallSeconds": 1847.566
         },
         "odd": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "504",
           "order": "233970423115425145544350131142039591210",
           "trace": "-20030096311877573276",
           "modulus": "961380175077106319535",
@@ -953,7 +960,9 @@
               "value": 38
             }
           ],
-          "seconds": 1826.554
+          "seconds": 2938.5078234,
+          "peakWorkingSetBytes": 95031296,
+          "processWallSeconds": 2938.783
         }
       }
     },
@@ -1037,7 +1046,9 @@
               "value": 0
             }
           ],
-          "seconds": 5549.936
+          "seconds": 6319.9112723,
+          "peakWorkingSetBytes": 43364352,
+          "processWallSeconds": 6320.207
         },
         "odd": {
           "order": "233970423115425145545378039958152057148",
@@ -1109,14 +1120,13 @@
               "value": 0
             }
           ],
-          "seconds": 6020.913
+          "seconds": 6820.186108299997,
+          "peakWorkingSetBytes": 43761664,
+          "processWallSeconds": 6820.45
         }
       },
       "csharp": {
         "default": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "727",
           "order": "233970423115425145545378039958152057148",
           "trace": "-21058005127990039214",
           "modulus": "1922760350154212639070",
@@ -1190,12 +1200,11 @@
               "value": 0
             }
           ],
-          "seconds": 3847.536
+          "seconds": 4397.5224395,
+          "peakWorkingSetBytes": 86880256,
+          "processWallSeconds": 4398.054
         },
         "odd": {
-          "field": "233970423115425145524320034830162017933",
-          "a": "-95051",
-          "b": "727",
           "order": "233970423115425145545378039958152057148",
           "trace": "-21058005127990039214",
           "modulus": "961380175077106319535",
@@ -1265,7 +1274,9 @@
               "value": 0
             }
           ],
-          "seconds": 4247.61
+          "seconds": 4450.1421436,
+          "peakWorkingSetBytes": 86671360,
+          "processWallSeconds": 4450.353
         }
       }
     }

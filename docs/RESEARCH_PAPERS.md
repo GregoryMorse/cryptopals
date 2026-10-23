@@ -127,22 +127,42 @@ The following parts of Schoof's general-prime mathematics are proved:
   [31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json),
   [3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json).
 
+- The computed generic kernel now follows its unique actual subgroup under
+  every Frobenius iterate; root and inverse acceptance are preserved, and
+  kernel coefficient periods equal subgroup periods. Accepted prime-field
+  roots give rational cyclic kernels, signed eigenvalues, actual traces
+  and separable base-field quotients. Rational polynomial unscaling brings
+  the computed kernel back to the original curve even for nonsquare
+  scales; its signed trace is recovered on that original curve, without
+  assuming the canonical twist has the same trace. The final endpoint
+  constructs its complex root of unity and admissible prime coefficient
+  map. All 27 endpoints pass foundational-only audits, at 2 GiB for
+  polynomial unscaling and 3 GiB for composed geometry after measured
+  2 GiB failures:
+  [9-endpoint receipt](benchmarks/sea-computed-subgroup-frobenius-audit.json),
+  [7-endpoint receipt](benchmarks/sea-accepted-rational-kernel-audit.json),
+  [11-endpoint receipt](benchmarks/sea-original-curve-kernel-audit.json).
+
 The remaining research obligations are specific:
 
-1. Prove the accepted finite-field eta-root/kernel bijection and identify
-   coefficient Frobenius with the actual subgroup action. Scalar closure,
-   root-to-cyclic-kernel classification and native inverse-witness refinement
-   are closed. They do not alone prove injectivity or surjectivity.
+1. Prove injectivity/surjectivity of the accepted finite-field eta-root/
+   kernel map and thus the full eta norm identity. Generic actual subgroup
+   Frobenius, scalar closure, root-to-cyclic-kernel classification and
+   native inverse-witness refinement are closed.
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,
    general integer Newton division acceptance, and accepted/rejected
-   source integration. Direct-convolution/ODE correspondence is closed.
+   source integration. Identify the direct original-host reconstruction
+   with the proved rationally unscaled canonical kernel and compose its
+   signed return loop. Direct-convolution/ODE correspondence is closed.
 3. Derive the actual Atkin trace-set inclusion and fast-controller
    cache/matching/CRT/termination from those geometric results. Checking
    every fast observation by Schoof does not prove the fast branches.
-4. Finish the current-source published Schoof time/memory receipt. The
-   mathematical residue/CRT/Hasse composition is proved, but a partial
-   host run is not a completed resource receipt.
+4. **Closed:** the complete current-source published Schoof receipt now
+   records all sixteen Python/C# counter executions, expected orders,
+   trace/modulus/residue parity, current source/assembly hashes and actual
+   wall-time/peak-memory measurements. See the
+   [receipt](benchmarks/schoof-published-host-routes.json).
 
 These are deterministic mathematical/source obligations. This checkpoint
 makes no new claim that the whole fast SEA route meets the final

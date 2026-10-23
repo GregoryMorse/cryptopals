@@ -6,7 +6,7 @@ named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **53 rows: 14 closed, 4 superseded, and 35 open** at this checkpoint.
+There are **53 rows: 15 closed, 4 superseded, and 34 open** at this checkpoint.
 Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. Challenge 39 is also closed for the default fresh-key source under IID uniform OS bytes and the named published theta estimate; its strong-liar count is now proved. Challenge 47's fixed 256-bit run has a checked complete oracle transcript and zero fixture failure. Challenge 48's fixed 768-bit run now has a certified two-prime CRT/oracle bridge and zero modeled failure. The next open parent row is **07 - Challenge 55**.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
@@ -21,11 +21,11 @@ table below gives the exact exit test for each round.
 | 47–48 | 0 | Both fixed oracle transcripts and prime/CRT bridges are certified. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
 | 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
-| 59 Schoof/SEA | 5 | Schoof integration/resource evidence and four separate SEA rounds; the memoized recurrence and uniform odd-prime residue gates are closed under the agreed algorithmic proof scope. |
+| 59 Schoof/SEA | 4 | Schoof integration/resource evidence is closed; four separate SEA rounds remain; the memoized recurrence and uniform odd-prime residue gates are closed under the agreed algorithmic proof scope. |
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **35** | **Current requested focus: Challenge 59; the earlier Challenge 55 gaps remain open.** |
+| **Total** | **34** | **Current requested focus: Challenge 59; the earlier Challenge 55 gaps remain open.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,066 explicit public theorems/lemmas, 16,966 of them
+inventory is 32,093 explicit public theorems/lemmas, 16,993 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,091 unique names in total. The remaining declarations
+lists contain 17,118 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -74,7 +74,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 12 · 58 | Refine the host's capped kangaroo, deterministic BSGS completion, first-match table, CRT and final group check to the Lean model. Verify the stated walk/table limits and the ideal-tag union budget; a timeout or memory allocation must count as exhaustion. |
 | 13 · 59 | **Closed 2026-10-23 under the agreed mathematical/algorithmic scope.** [`SchoofMemoizedRecurrence`](../lean/SchoofMemoizedRecurrence.lean) proves depth-first cache lookup, recursive child visits, insertion and cache validity for every decreasing recurrence. [`SchoofDivisionMemo`](../lean/SchoofDivisionMemo.lean) instantiates the actual tagged odd/even recurrence, including both repeated child reads in the even branch, parity guards and exact cubic division. It proves fuel stability, success for every valid index, erasure to the uncached evaluator and canonical coefficient equality with classical `preΨ`. [`SchoofMemoizedResidue59`](../lean/SchoofMemoizedResidue59.lean) transports this exact output through monic normalization to the division-free initialized source, then through the unchanged split/retry scan. Existing stateful reciprocal/unit-cache, quotient reduction, torsion-ring and exceptional-point theorems supply the arithmetic part. The memo core passes `-M 2048`; the combined source/geometry bridge uses `-M 3072`. This is algorithmic correspondence, not AST/compiler verification. |
 | 14 · 59 | **Closed 2026-10-23 mathematically for every selected auxiliary prime.** `SchoofMemoizedResidue59.residue_memo_correct` derives each residue from the memoized source scan and actual curve Frobenius, without a proposed residue, order or successful-scan premise. [`SchoofCountReport59`](../lean/SchoofCountReport59.lean) executes that proved source's entire selected-prime prefix, retains each scan's attempt/test counts, proves primality, field-characteristic exclusion and actual residue for every receipt, and sums the per-prime finite budgets. Its automatic report theorem composes the receipts with CRT/Hasse to return the actual cardinality. The general theorem covers all selected primes; no new per-prime numerical certificate family is needed. Focused standard-only axiom audits and host checks include 20 small Schoof executions, 36 fast SEA executions, and independent Python/C# odd-prime Schoof checks over the 31-bit field. |
-| 15 · 59 | **Mathematical composition closed; integration/resource receipt remains open.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the complete published-field source bounds concrete: 16 residues, 33,456 component attempts and 15,941,068 zero-test calls. The mathematical report has no wrong-answer or search-exhaustion outcome. The four independent 128-bit order certificates and the earlier sixteen full host computations remain available. The cached published runs take 1,804–6,021 seconds each, but did not record peak memory, and six supporting source files have changed since that receipt; it must not be relabeled as a fresh current-source execution. Complete the current source/verifier/certificate integration and record honest time/memory evidence without confusing an independent order certificate with execution of the counter. |
+| 15 · 59 | **Closed 2026-10-23.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the published-field bounds concrete: 16 odd residues, 33,456 component attempts and 15,941,068 zero-test calls. There is no mathematical wrong-answer or search-exhaustion outcome. The fresh [published host receipt](benchmarks/schoof-published-host-routes.json) records all sixteen complete executions: four independently certified 128-bit curves, default and exact odd-prime routes, Python and C#. Expected orders, traces, moduli and every residue agree. Current source and tested assembly SHA-256 pins match. Measured process wall times are 1,847.566-6,820.450 seconds and peak working sets 40.56-91.91 MiB. These are measured executions of the counters, distinct from the independent order certificates. |
 | 16 · 59 SEA | **Actual kernel Frobenius and quotient/isogeny descent subgates closed 2026-10-23.** `SEACyclicKernelFrobenius59` proves kernel/subgroup equality, coefficient naturality, exact Frobenius periods and prime-field descent iff subgroup stability. `SEARationalKernelQuotient59` constructs the smooth descended target; `SEACyclicQuotientDescent59` descends the actual morphism, proving its degree, separability and geometric kernel, with no rational-generator or finite-extension premise. Still prove the general-prime finite-field **eta**-fiber root/norm identity and its compatibility with those actual quotients. The level-three case is already proved; no general eta identification is inferred from the new x-kernel theorems. |
 | 17 · 59 SEA | **Signed eigenvalue and checked-source quotient subgates closed 2026-10-23.** `SEAElkiesDescendedSource59` proves a rational cyclic kernel supplies a nonzero signed eigenvalue and the actual trace, and connects the actual checked retry to a genuine separable base-field quotient isogeny with exact degree/kernel. Finish the eta-selected target/recovery link, host modular data, exceptional fibers, denominator guards and accepted/rejected branch integration. The 19 new endpoints pass focused foundational-only axiom audits; core geometry uses 2 GiB, the combined checked-source import uses 3 GiB after a real 2 GiB memory-limit failure. |
 | 18 · 59 SEA | Discharge the Atkin factor-degree/Frobenius-order branch from the genuine finite-field fiber, including nonsplit and exceptional cases; prove its returned trace set contains the actual trace. |
@@ -107,10 +107,11 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 Challenge 59's current dependency order is the following. These subgates do
 not add rows to the parent-round totals:
 
-1. **15a: current-source integration/resource receipt (running).** Preserve
-   the live isolated Python/C# published counters and their checkpoints;
-   compare all sixteen results with the four independent order certificates.
-   Only a complete passing report with current hashes closes this gate.
+1. **15a: current-source integration/resource receipt (closed).** All
+   sixteen isolated published Python/C# routes completed successfully;
+   current source and assembly hashes, independent expected orders,
+   residue/trace/modulus parity, wall time and peak memory are verified.
+   See the [complete receipt](benchmarks/schoof-published-host-routes.json).
 2. **16a: actual kernel geometry (closed).** Distinct subgroup/kernel
    polynomials, all Frobenius iterates, rationality, Galois stability,
    descended smooth target and morphism, exact quotient degree/geometric
@@ -202,11 +203,14 @@ not add rows to the parent-round totals:
    and [3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json)
    pin all eighteen source/audit files. Pure scalar/naturality algebra uses
    2 GiB; combined geometry uses 3 GiB after actual 2 GiB failures.
-   (ii) Prove the accepted finite-field root/kernel map is a bijection
-   and identify its Frobenius action with the actual subgroup action;
-   include the round-17 exceptional branches wherever their fibers are
-   accepted. Coefficient naturality and root-to-cyclic-kernel classification
-   alone do not supply injectivity, surjectivity or the eta norm identity.
+   (ii) **Generic subgroup Frobenius closed; bijection remains open.**
+   Every accepted generic root stays a root and stays accepted under every
+   Frobenius iterate. The computed kernel follows its unique actual
+   subgroup, and kernel coefficient periods equal subgroup periods:
+   [9-endpoint receipt](benchmarks/sea-computed-subgroup-frobenius-audit.json).
+   Prove injectivity/surjectivity of the accepted root/kernel map, including
+   the round-17 exceptional branches wherever accepted. Equivariance alone
+   does not give the eta norm identity.
    (iii) Discharge general acceptance of the integer Newton divisions.
    The `dj=0` fourth-weight formula has now been corrected in both hosts
    and proved analytically, including actual generated quotient a4; all
@@ -220,11 +224,22 @@ not add rows to the parent-round totals:
    the checked accepted retry identifies a genuine descended-target quotient.
 5. **17b: eta proposal and source return (open).** Literal generic complex
    target/recovery, direct-convolution/ODE agreement and the zero-j-partial
-   fourth-weight analytic subgates are closed. Finish finite-field
-   specialization, guard/exception paths and accepted/rejected branch
-   composition without new geometric premises. Fresh
-   Python/C# integer/reduced-eta regression and 36 full fast SEA runs pass
-   after its native correction; all 245 focused Python tests pass.
+   analytic subgates are closed. An accepted prime-field eta root now gives
+   the complete rational kernel, nonzero signed eigenvalue, actual trace
+   and separable base-field quotient on the canonical curve:
+   [7-endpoint receipt](benchmarks/sea-accepted-rational-kernel-audit.json).
+   Rational polynomial unscaling transports the actual kernel back to the
+   **original** curve even for a nonsquare scale; the actual original trace
+   is then recovered with its own signed Frobenius eigenvalue. The final
+   theorem uses the explicit prime specialization and constructed complex
+   root of unity, with no supplied geometric/analytic witness:
+   [11-endpoint receipt](benchmarks/sea-original-curve-kernel-audit.json).
+   Still identify the direct original-host reconstruction with this
+   unscaled polynomial, compose its signed return loop, and finish the
+   exceptional finite-field targets, B-sign/square-root completeness and
+   accepted/rejected paths. Fresh Python/C# integer/reduced-eta regression
+   and 36 full fast SEA runs pass after the native zero-partial correction;
+   all 245 focused Python tests pass.
 6. **18: Atkin integration (open, depends on 16b).** Instantiate actual
    fiber/Frobenius hypotheses in the existing equal-factor-degree and true
    trace inclusion theorems; include nonsplit and rejected fibers.
