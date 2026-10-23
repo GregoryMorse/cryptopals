@@ -157,9 +157,17 @@ not add rows to the parent-round totals:
    derivative formula. `SEAEtaSparsePartials59` proves first/second sparse
    low-first monomial partial evaluation over arbitrary commutative rings.
    These 45 further endpoints pass foundational-only audits at 2 GiB.
-   Finish the sixth-weight/coordinate-sum formulas, the exact normalized
-   curve/host-scale identification, and integral reduction with Frobenius
-   compatibility. The parent remains open.
+   **Closed guarded characteristic-zero sixth-weight bridge:**
+   `SEAEtaReciprocalRoot59` identifies the reciprocal eta value itself with
+   the actual target conjugate (ordinary/exceptional interchange) and
+   proves its generated-relation root. `SEAEtaActualSixthTarget59`
+   differentiates that dual relation, proves the exact extra `ell` divisor,
+   and derives the signed sixth-weight output with `ell^-6` normalization.
+   Its final endpoint substitutes the source's explicit f_dot expression.
+   All eleven further endpoints pass foundational-only audits at 2 GiB.
+   Finish the coordinate-sum formula, the exact normalized curve/host-scale
+   identification, discriminant-to-native target-j handoff, and integral
+   reduction with Frobenius compatibility. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.

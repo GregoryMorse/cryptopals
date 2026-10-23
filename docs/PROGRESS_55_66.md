@@ -1,5 +1,26 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Exact reciprocal eta roots and signed sixth-weight target
+
+`SEAEtaReciprocalRoot59` proves that `ell^s/g` is the exceptional eta
+conjugate at the ordinary quotient parameter, or the ordinary zero-index
+conjugate at the exceptional quotient parameter. This is equality of the
+eta values themselves, preserving root-of-unity information. The dual
+root's computed eta relation follows from the finite generator.
+
+`SEAEtaActualSixthTarget59` proves the actual target j derivative, the
+reciprocal derivative and the derivative recovered from the dual relation.
+The extra divisor by ell is explicit. It derives the exact signed
+sixth-weight output `targetE6/ell^6`; its final endpoint uses the source's
+f_dot expression, not an unspecified derivative. The nonvanishing target
+fourth-weight and dual-partial guards are explicit.
+
+All eleven public endpoints compile and both axiom audits contain only
+foundational axioms at 2 GiB. This closes the guarded characteristic-zero
+sixth-weight derivative calculation. It does not close the source-curve
+scale, discriminant-to-native target-j handoff, coordinate-sum,
+exceptional-path completeness or finite-field norm/Frobenius gates.
+
 ## 2026-10-23: Generated-relation derivatives reach the actual fourth-weight target
 
 Six further modules close the guarded characteristic-zero source-partial

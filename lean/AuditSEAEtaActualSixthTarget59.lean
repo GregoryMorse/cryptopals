@@ -1,0 +1,11 @@
+import SEAEtaActualSixthTarget59
+
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.target_j_parameter
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.target_delta_nonzero
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.target_j_ratio
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.target_j_regular
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.target_j_q_derivative
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.reciprocal_q_derivative
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.dual_j_partial_derivative
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.generated_sixth_target
+#print axioms Cryptopals.SEAEtaActualSixthTarget59.generated_source_sixth_target

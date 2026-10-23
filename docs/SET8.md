@@ -1,5 +1,17 @@
 # Set 8 implementation and proof scope
 
+**Reciprocal/sixth-weight formula (2026-10-23):**
+[`SEAEtaReciprocalRoot59`](../lean/SEAEtaReciprocalRoot59.lean) proves the
+exact reciprocal eta value is a conjugate on the actual target parameter
+and a root of the computed relation.
+[`SEAEtaActualSixthTarget59`](../lean/SEAEtaActualSixthTarget59.lean)
+derives the dual relation's target j derivative, including its extra ell
+divisor, and the signed sixth-weight output with `ell^-6` normalization.
+Its source endpoint substitutes f_dot explicitly. All eleven endpoints
+pass foundational-only audits at 2 GiB. The source-curve scale,
+discriminant-to-native target-j connection, coordinate sum, exceptional
+paths and finite-field norm/Frobenius transfer remain open.
+
 **Generated-relation fourth-weight formula (2026-10-23):** Six new modules
 prove the actual source modular derivatives and weighted-partial chain
 rules, construct the bivariate eta relation from the finite generator and
@@ -86,7 +98,7 @@ theorems. Current published-run resource receipts and the general-prime SEA
 eta/isogeny identification remain open in [the queue](REMAINING_GAPS.md).
 [`SchoofPublishedBudget59`](../lean/SchoofPublishedBudget59.lean) specializes
 the complete bound to all smooth curves over the published field: exactly
-16 auxiliary residues, at most 33,456 component attempts and 15,941,068
+16 odd-prime auxiliary residues, at most 33,456 component attempts and 15,941,068
 zero-test calls. The report theorem rules out both wrong answers and search
 exhaustion in this finite model. It does not assign an OS time/RAM cap.
 

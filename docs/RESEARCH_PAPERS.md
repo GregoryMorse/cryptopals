@@ -1,5 +1,17 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Exact reciprocal and sixth-weight formula (Challenge 59, 2026-10-23).**
+`SEAEtaReciprocalRoot59` identifies `ell^s/g` with an actual target eta
+conjugate in both ordinary and exceptional branches, without passing to a
+discriminant power, and proves its computed relation. Differentiating
+that dual relation in `SEAEtaActualSixthTarget59` gives the exact ell
+divisor and signed sixth-weight output. The final endpoint substitutes
+the source f_dot expression. All eleven endpoints pass foundational-only
+audits at 2 GiB. These characteristic-zero results have explicit target
+fourth-weight and dual-partial guards. Source-curve scaling, the
+discriminant-to-native target-j connection, coordinate sums, exceptional
+completion and integral finite-field norm/Frobenius transfer remain open.
+
 **Actual generated-relation fourth-weight formula (Challenge 59, 2026-10-23).**
 The source's E0 partial-to-Ramanujan connection is now proved over the
 complex numbers. `SEAEtaPartialCalculus59` establishes the bivariate and
