@@ -1,5 +1,20 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Actual kernel coordinate sum (Challenge 59, 2026-10-23).**
+`SEAComplexKernelRepresentatives59` proves the complete ordinary and
+exceptional coset enumerations and their actual P coordinates.
+`SEAComplexKernelCoordinateSum59` transfers the ordered weight-two sum
+to the genuine curve kernel. Its full x-sum is
+`-ell*(pi^2/3)*E2difference`; the half-kernel sum is half that, and the monic
+kernel coefficient has the opposite sign. The source endpoint substitutes
+the generated relation's weighted partials and period scale to prove the
+actual generic p1 formula. All twelve endpoints pass foundational-only
+audits at 2 GiB. Thus the characteristic-zero a4/a6/p1 ingredients are
+proved for the actual normalized quotient. Their integral finite-field
+transfer and the source's exceptional/rejected branches remain open;
+the complex result alone does not discharge the finite-field norm or its
+Frobenius law.
+
 **Ordered weight-two kernel sums (Challenge 59, 2026-10-23).**
 The coordinate-sum argument now has a proved convergence foundation in
 `SEAComplexOrderedG2Sum59`, `SEAComplexOrderedP59`,

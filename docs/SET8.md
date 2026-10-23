@@ -1,5 +1,17 @@
 # Set 8 implementation and proof scope
 
+**Actual coordinate-sum handoff (2026-10-23):**
+[`SEAComplexKernelRepresentatives59`](../lean/SEAComplexKernelRepresentatives59.lean)
+proves that the explicit ordinary/exceptional points enumerate all actual
+quotient-lattice cosets, with their exact P values.
+[`SEAComplexKernelCoordinateSum59`](../lean/SEAComplexKernelCoordinateSum59.lean)
+transfers the sum to actual curve-kernel x-coordinates and proves the
+half-kernel factor, monic coefficient sign and generic source p1 expression,
+including the period scale. All twelve endpoints pass foundational-only
+audits at 2 GiB. The characteristic-zero coordinate-sum subgate is closed;
+integral finite-field transfer, exceptional paths, Atkin integration and
+fast-controller completion remain open.
+
 **Ordered weight-two distribution (2026-10-23):** Four new modules prove
 the horizontal/outer G2 convergence, the regularized P row decomposition,
 the exact integer residue bijection and both ordinary/exceptional finite

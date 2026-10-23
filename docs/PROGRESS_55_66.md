@@ -1,5 +1,31 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual coordinate sum and source p1 are proved in characteristic zero
+
+`SEAComplexKernelRepresentatives59` constructs a complete coset
+enumeration from the ordinary `(tau+r)/ell` and exceptional `1/ell`
+generators. Membership, injectivity, cardinality and representative
+independence of the P values are all proved; the zero representative is
+handled explicitly.
+
+`SEAComplexKernelCoordinateSum59` transports the ordered weight-two
+distribution through the actual coset-to-curve-kernel equivalence. The
+full x-coordinate sum is `-ell*(pi^2/3)*E2difference`. For every generator
+of that actual odd cyclic kernel, its half-kernel sum is exactly half this
+value. The monic kernel coefficient has the opposite sign. The final
+endpoint substitutes the generated relation's weighted partials and exact
+period scale to identify the generic source p1 expression itself with the
+genuine half-kernel sum; it does not assume a coordinate-sum formula.
+
+All twelve public endpoints compile and both focused axiom audits use only
+foundational axioms at 2 GiB. This closes the characteristic-zero
+coordinate-sum subgate, superseding the preceding open handoff. Together
+with the prior coefficient proofs it supplies the complex target a4/a6 and
+p1 needed by genuine kernel recovery. Integral finite-field transfer,
+exception/rejection completion, Atkin and fast-controller integration are
+still open. The live published Schoof resource run has completed five of
+sixteen executions; its incomplete checkpoint is not a passing final report.
+
 ## 2026-10-23: Ordered weight-two distribution for the coordinate sum
 
 `SEAComplexOrderedG2Sum59` proves summability of every horizontal

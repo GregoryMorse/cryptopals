@@ -179,10 +179,16 @@ not add rows to the parent-round totals:
    P sum into those rows. `SEAComplexResidueEquiv59` provides the exact
    integer residue bijection; `SEAComplexWeightTwoDistribution59` derives
    the ordinary and exceptional finite P sums. All 24 endpoints pass
-   foundational-only audits at 2 GiB. Identifying these explicit
-   representatives with the entire actual curve kernel remains to finish
-   the coordinate-sum formula. Integral reduction with Frobenius
-   compatibility is still open. The accepted/rejected finite-field paths still
+   foundational-only audits at 2 GiB.
+   **The characteristic-zero coordinate-sum bridge is now closed:**
+   `SEAComplexKernelRepresentatives59` proves that the explicit points
+   enumerate every actual quotient-lattice coset and preserves their P
+   values. `SEAComplexKernelCoordinateSum59` transports that sum to all
+   actual curve-kernel x-coordinates, proves the half-kernel factor and
+   monic coefficient sign, and identifies the generic source p1 expression
+   with the genuine half-kernel sum, including the period scale. All twelve
+   endpoints pass foundational-only audits at 2 GiB. Integral reduction with
+   Frobenius compatibility is the next mathematical gate. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;

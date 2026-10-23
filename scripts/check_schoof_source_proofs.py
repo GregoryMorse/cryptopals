@@ -88,6 +88,8 @@ AUDITS = (
     "AuditSEAComplexOrderedP59",
     "AuditSEAComplexResidueEquiv59",
     "AuditSEAComplexWeightTwoDistribution59",
+    "AuditSEAComplexKernelRepresentatives59",
+    "AuditSEAComplexKernelCoordinateSum59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

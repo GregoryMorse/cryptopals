@@ -1,0 +1,8 @@
+import SEAComplexKernelCoordinateSum59
+
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.representative_zero
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.representative_P_sum
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.actual_kernel_x_sum
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.actual_half_kernel_x_sum
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.actual_kernel_coefficient
+#print axioms Cryptopals.SEAComplexKernelCoordinateSum59.actual_half_kernel_source_formula
