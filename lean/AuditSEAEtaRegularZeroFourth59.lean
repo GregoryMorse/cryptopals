@@ -1,0 +1,5 @@
+import SEAEtaRegularZeroFourth59
+
+#print axioms Cryptopals.SEAEtaRegularZeroFourth59.zero_difference
+#print axioms Cryptopals.SEAEtaRegularZeroFourth59.zero_coordinate_sum
+#print axioms Cryptopals.SEAEtaRegularZeroFourth59.zero_fourth

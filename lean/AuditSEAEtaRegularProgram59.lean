@@ -1,0 +1,6 @@
+import SEAEtaRegularProgram59
+
+#print axioms Cryptopals.SEAEtaRegularProgram59.value_four
+#print axioms Cryptopals.SEAEtaRegularProgram59.value_h
+#print axioms Cryptopals.SEAEtaRegularProgram59.value_fourth
+#print axioms Cryptopals.SEAEtaRegularProgram59.fourth_derivative

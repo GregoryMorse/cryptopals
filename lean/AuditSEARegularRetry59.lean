@@ -1,0 +1,4 @@
+import SEARegularRetry59
+
+#print axioms Cryptopals.SEARegularRetry59.regular_initial_guards
+#print axioms Cryptopals.SEARegularRetry59.accepted_regular_retry_bounded

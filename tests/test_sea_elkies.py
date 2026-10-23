@@ -191,15 +191,15 @@ def test_eta_target_mismatch_cannot_pass_independent_velu_check(monkeypatch):
     a, b, p, ell = 1, 1, 1009, 11
     accepted = elkies_trace_residue(a, b, p, ell)
     assert accepted is not None
-    original = sea_elkies._isogenous_curves
+    original = sea_elkies.regular_proposal
 
     def forged_targets(curve_a, curve_b, field, relation, root):
-        for target_a, target_b, coordinate_sum in original(
+        target_a, target_b, coordinate_sum = original(
             curve_a, curve_b, field, relation, root
-        ):
-            yield (target_a + 1) % field, target_b, coordinate_sum
+        )
+        return (target_a + 1) % field, target_b, coordinate_sum
 
-    monkeypatch.setattr(sea_elkies, "_isogenous_curves", forged_targets)
+    monkeypatch.setattr(sea_elkies, "regular_proposal", forged_targets)
     monkeypatch.setattr(
         sea_elkies, "kernel_from_isogenous_curve", lambda *_: accepted.kernel
     )

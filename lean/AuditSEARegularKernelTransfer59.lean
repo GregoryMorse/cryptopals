@@ -1,0 +1,11 @@
+import SEARegularKernelTransfer59
+
+#print axioms Cryptopals.SEARegularKernelTransfer59.recovery_good_iff
+#print axioms Cryptopals.SEARegularKernelTransfer59.universal_expression_good
+#print axioms Cryptopals.SEARegularKernelTransfer59.evaluated_universal
+#print axioms Cryptopals.SEARegularKernelTransfer59.evaluated_remainder
+#print axioms Cryptopals.SEARegularKernelTransfer59.evaluated_closure
+#print axioms Cryptopals.SEARegularKernelTransfer59.analytic_remainder_zero
+#print axioms Cryptopals.SEARegularKernelTransfer59.analytic_closure_zero
+#print axioms Cryptopals.SEARegularKernelTransfer59.specialized_remainder_zero
+#print axioms Cryptopals.SEARegularKernelTransfer59.specialized_closure_zero

@@ -1,0 +1,5 @@
+import SEARegularZeroTarget59
+
+#print axioms Cryptopals.SEARegularZeroTarget59.accepted_discriminant
+#print axioms Cryptopals.SEARegularZeroTarget59.accepted_delta_nonzero
+#print axioms Cryptopals.SEARegularZeroTarget59.manual_reference_complete_or_exhausted

@@ -37,6 +37,7 @@ from .schoof import (
     _TorsionComponent,
 )
 from .schoof_primes import trial_prime
+from .sea_regular import regular_proposal
 
 
 @dataclass(frozen=True)
@@ -394,31 +395,31 @@ def elkies_trace_residue(
         return None  # A nonunit Newton denominator: use integer relation or Schoof.
     for root in roots:
         try:
-            for target_a, target_b, coordinate_sum in _isogenous_curves(
-                a, b, p, relation, root
+            # The regular signed route also covers dj=0 and special targets.
+            # _isogenous_curves retains the independent dual/square-root route.
+            target_a, target_b, coordinate_sum = regular_proposal(a, b, p, relation, root)
+            kernel = kernel_from_isogenous_curve(
+                ell, a, b, target_a, target_b, coordinate_sum, p
+            )
+            if velu_target_from_kernel(a, b, kernel, p) != (
+                target_a % p,
+                target_b % p,
+                coordinate_sum % p,
             ):
-                kernel = kernel_from_isogenous_curve(
-                    ell, a, b, target_a, target_b, coordinate_sum, p
+                continue
+            eigenvalue = checked_kernel_eigenvalue(a, b, p, ell, kernel)
+            if eigenvalue is not None:
+                trace = (eigenvalue + p * inverse(eigenvalue, ell)) % ell
+                return ElkiesResidue(
+                    ell,
+                    root,
+                    kernel,
+                    target_a,
+                    target_b,
+                    coordinate_sum,
+                    eigenvalue,
+                    trace,
                 )
-                if velu_target_from_kernel(a, b, kernel, p) != (
-                    target_a % p,
-                    target_b % p,
-                    coordinate_sum % p,
-                ):
-                    continue
-                eigenvalue = checked_kernel_eigenvalue(a, b, p, ell, kernel)
-                if eigenvalue is not None:
-                    trace = (eigenvalue + p * inverse(eigenvalue, ell)) % ell
-                    return ElkiesResidue(
-                        ell,
-                        root,
-                        kernel,
-                        target_a,
-                        target_b,
-                        coordinate_sum,
-                        eigenvalue,
-                        trace,
-                    )
         except (ValueError, SquareRootSearchExhausted):
             continue  # Explicit derivative/series denominator exception.
     return None

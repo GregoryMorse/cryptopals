@@ -326,19 +326,19 @@ internal static class SeaElkies
         {
             try
             {
-                foreach (var (targetA, targetB, sum) in IsogenousCurves(a, b, p, relation, root))
-                {
-                    BigInteger[] kernel = KernelFromIsogenousCurve(ell, a, b, targetA, targetB, sum, p);
-                    if (VeluTargetFromKernel(a, b, kernel, p) !=
-                        (NumberTheory.Mod(targetA, p), NumberTheory.Mod(targetB, p),
-                            NumberTheory.Mod(sum, p)))
-                        continue;
-                    int? eigenvalue = CheckedKernelEigenvalue(a, b, p, ell, kernel);
-                    if (eigenvalue is null) continue;
-                    int trace = (int)NumberTheory.Mod(eigenvalue.Value
-                        + p * NumberTheory.Inverse(eigenvalue.Value, ell), ell);
-                    return new Residue(ell, root, kernel, targetA, targetB, sum, eigenvalue.Value, trace);
-                }
+                // The regular signed route includes dj=0 and special targets.
+                // IsogenousCurves retains the independent dual/square-root route.
+                var (targetA, targetB, sum) = SeaRegular.Proposal(a, b, p, relation, root);
+                BigInteger[] kernel = KernelFromIsogenousCurve(ell, a, b, targetA, targetB, sum, p);
+                if (VeluTargetFromKernel(a, b, kernel, p) !=
+                    (NumberTheory.Mod(targetA, p), NumberTheory.Mod(targetB, p),
+                        NumberTheory.Mod(sum, p)))
+                    continue;
+                int? eigenvalue = CheckedKernelEigenvalue(a, b, p, ell, kernel);
+                if (eigenvalue is null) continue;
+                int trace = (int)NumberTheory.Mod(eigenvalue.Value
+                    + p * NumberTheory.Inverse(eigenvalue.Value, ell), ell);
+                return new Residue(ell, root, kernel, targetA, targetB, sum, eigenvalue.Value, trace);
             }
             catch (ArgumentException) { /* Vanishing derivative/series denominator: defer to Schoof. */ }
             catch (SquareRootSearchExhausted) { /* Bounded fast path: defer to Schoof. */ }

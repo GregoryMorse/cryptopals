@@ -1,0 +1,7 @@
+import SEARegularDiscriminant59
+
+#print axioms Cryptopals.SEARegularDiscriminant59.actual_target_discriminant
+#print axioms Cryptopals.SEARegularDiscriminant59.canonical_source_delta
+#print axioms Cryptopals.SEARegularDiscriminant59.analytic_delta_value
+#print axioms Cryptopals.SEARegularDiscriminant59.analytic_discriminant
+#print axioms Cryptopals.SEARegularDiscriminant59.specialized_discriminant

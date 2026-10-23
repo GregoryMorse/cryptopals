@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-23T14:34:27.108938+00:00",
+  "recordedAtUtc": "2026-10-23T17:07:10.762821+00:00",
   "passed": true,
   "scope": "Both actual manual programs versus exhaustive root maps; regression, not a general proof",
   "primes": [
@@ -26,7 +26,7 @@
     "absent": 8638,
     "transcriptSha256": "81cf20997c0c45fb4da26983eab8db0fe5abc6907ae77bf0c8860df192469362"
   },
-  "testedAssemblySha256": "6a3ea05efb6e9f25460a5cd7c6f1536e6b2f117743e178232bcdcfc3cb7ba122",
+  "testedAssemblySha256": "eba1dd931543c8afa3eb5a18938616f88d51276f5522f171a73f56c19e069d1b",
   "sourceSha256": {
     "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
     "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",

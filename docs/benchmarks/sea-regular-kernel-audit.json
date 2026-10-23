@@ -1,0 +1,132 @@
+{
+  "recordedAtUtc": "2026-10-23T16:52:46.427447+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 53,
+  "modules": [
+    {
+      "module": "SEAEtaRationalDirection59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 21.849,
+      "auditSeconds": 21.187,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRegularProgram59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 25.162,
+      "auditSeconds": 21.35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRegularProgramAnalytic59",
+      "theorems": 10,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 23.471,
+      "auditSeconds": 21.852,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularCompiledKernel59",
+      "theorems": 8,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 27.148,
+      "auditSeconds": 23.635,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularKernelTransfer59",
+      "theorems": 9,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 24.362,
+      "auditSeconds": 22.865,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularRecoveryAcceptance59",
+      "theorems": 1,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 23.06,
+      "auditSeconds": 23.748,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularCyclicKernel59",
+      "theorems": 8,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 24.953,
+      "auditSeconds": 22.351,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularDiscriminant59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 25.018,
+      "auditSeconds": 22.2,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaRationalDirection59.lean": "122eff43849768b690efea7175eb5984486186f610736856f1e186c80774ce5a",
+    "lean/AuditSEAEtaRationalDirection59.lean": "e636b8f50aa2ecdcebbd192e68f6cb910a3e6181b3a3af51e19c991011241bbe",
+    "lean/SEAEtaRegularProgram59.lean": "16b6e11cd82cccbc93f5c180f978c1991891573a894805751df49cadd44f1696",
+    "lean/AuditSEAEtaRegularProgram59.lean": "b9c0acb5096585442d22660ae388541f2ad16dec31a1804795773431bf2ac62a",
+    "lean/SEAEtaRegularProgramAnalytic59.lean": "5a3a3dfa97ac57924e025541fe243a7974f8dfd696f2da0832ff4743d2673ef9",
+    "lean/AuditSEAEtaRegularProgramAnalytic59.lean": "8fe899001bb6a8e4e7690fbe9100567709242db7c3710cd8582d23ac318d931e",
+    "lean/SEARegularCompiledKernel59.lean": "8223e73d2ffd34ebd7f6b9d8858d063941ed84611c6e5195c16b6169d3902dfb",
+    "lean/AuditSEARegularCompiledKernel59.lean": "ff135158c5f2df322a87c107ff008bfee1a00f447349a6a7317a37be4679db80",
+    "lean/SEARegularKernelTransfer59.lean": "5d064680402f36ce31c7f45756dfe67924d0b2d55df73850bb2948a8d15f53e8",
+    "lean/AuditSEARegularKernelTransfer59.lean": "d2d2eb55278a257d12c18f2b47bfa561b94f14bcc24373e28310c82146bb3631",
+    "lean/SEARegularRecoveryAcceptance59.lean": "11d08bbc0384e08154ce52d0a323e69d13e4d676ad000db8dda8736cd15e40d8",
+    "lean/AuditSEARegularRecoveryAcceptance59.lean": "9de87d00b7dbe1a1aac0daea707ed8d97c635b919275835a76854cf75b326e1e",
+    "lean/SEARegularCyclicKernel59.lean": "8c655284836e9944a1018891d36540862e5e0eb7adb2461b873d68be4868a521",
+    "lean/AuditSEARegularCyclicKernel59.lean": "deda9948999e156e135aa77a48b529c2a111cfef88f58085103b83151eb7267e",
+    "lean/SEARegularDiscriminant59.lean": "89f05cb53218438342af5d8ae98a11434899272afcb484b9d216772755615425",
+    "lean/AuditSEARegularDiscriminant59.lean": "91a3d65046b40e6afc4a46a912718b7a52cd181b3e73eb70cf53178818684343"
+  },
+  "resumedAtUtc": "2026-10-23T17:01:55.997586+00:00"
+}

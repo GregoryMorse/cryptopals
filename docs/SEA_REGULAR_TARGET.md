@@ -65,8 +65,40 @@ derivative, linearity, field-map compatibility, and preservation of the
 source's nonzero-value guards. This is a finite algebraic construction;
 it does not call a numerical derivative or a symbolic algebra library.
 
-Still required before closing the exceptional finite-field gate: identify
-the literal compiled program with these analytic expressions, transfer
-its kernel and discriminant identities through the localized eta norm,
-and compose both host signs and all rejected/accepted controller branches.
-The analytic receipt alone does not close rounds 16, 17 or 19.
+The [53-endpoint kernel receipt](benchmarks/sea-regular-kernel-audit.json)
+now identifies the literal compiled program, reconstructs the actual
+indexed complex kernel, and transfers its division and scalar-closure
+identities through the localized eta norm. In particular,
+`SEARegularCyclicKernel59.accepted_kernel_is_cyclic` proves that every
+accepted specialized root produces a genuine prime cyclic kernel.
+`SEARegularDiscriminant59.specialized_discriminant` transfers the signed
+target's discriminant identity, including exceptional targets. Source
+smoothness and every kernel-loop inverse follow from the branch guards
+and the localized small-integer units; they are not extra success inputs.
+
+The [13-endpoint original-curve receipt](benchmarks/sea-regular-original-audit.json)
+adds the corrected zero-j-partial formula, true-sign coverage or explicit
+bounded exhaustion for the square-root reference, original-curve transport
+and the complete signed retry. The direct native kernel is identified
+through rational coordinate unscaling, including nonsquare scales.
+`SEARegularRetry59.accepted_regular_retry_bounded` derives the initial gcd
+checks and a true signed eigenvalue in at most `4d−1` component attempts.
+It requires an actual eta root and branch acceptance, without a supplied
+kernel, subgroup, callback receipt, completed scan or eigenvalue.
+
+Both hosts now use this regular signed proposal in native Elkies recovery:
+[Python](../Python/Set8/sea_regular.py), [C#](../CSharp/Set8/SeaRegular.cs).
+The former dual-partial/two-sign proposal remains an independent reference.
+The [host receipt](benchmarks/sea-regular-target-host-routes.json) checks
+494 paired cases: 486 accepted targets, six zero-j-partial targets, and eight
+explicit rejections. It checks reconstructed kernels, Vélu coefficients,
+division factors, signed eigenvalues and exhaustive small-field counts.
+Field/integer coefficient generation and coordinate rescaling are included.
+The 36 complete-count and prior scaling, quotient and square-root receipts
+have also been refreshed for the current native sources.
+
+The mathematical exceptional finite-field geometry gate in round 16 is
+therefore closed. Still compose the selected-root return/denominator
+branches with the retry (round 17), then the complete fast controller's
+ordinary witness, cache, matching, CRT and fallback (round 19). This is not
+yet a theorem about the complete fast counting entry point.

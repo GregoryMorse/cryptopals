@@ -1,0 +1,10 @@
+import SEARegularCompiledKernel59
+
+#print axioms Cryptopals.SEARegularCompiledKernel59.evaluated_kernel_coefficient
+#print axioms Cryptopals.SEARegularCompiledKernel59.kernel_monic_degree
+#print axioms Cryptopals.SEARegularCompiledKernel59.complex_evaluation_eq
+#print axioms Cryptopals.SEARegularCompiledKernel59.branch_good_iff
+#print axioms Cryptopals.SEARegularCompiledKernel59.analytic_guards
+#print axioms Cryptopals.SEARegularCompiledKernel59.physical_scale
+#print axioms Cryptopals.SEARegularCompiledKernel59.analytic_targets
+#print axioms Cryptopals.SEARegularCompiledKernel59.analytic_kernel_eq_indexed

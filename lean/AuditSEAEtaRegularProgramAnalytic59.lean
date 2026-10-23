@@ -1,0 +1,12 @@
+import SEAEtaRegularProgramAnalytic59
+
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.partial_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.weighted_values
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.four_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.h_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.eta_dot_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.derivative_chain_values
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.fourth_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.locally_fourth_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.fourth_dot_value
+#print axioms Cryptopals.SEAEtaRegularProgramAnalytic59.signed_sixth_value

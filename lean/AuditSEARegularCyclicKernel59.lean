@@ -1,0 +1,10 @@
+import SEARegularCyclicKernel59
+
+#print axioms Cryptopals.SEARegularCyclicKernel59.small_integer_nonzero
+#print axioms Cryptopals.SEARegularCyclicKernel59.recovery_iff_branch
+#print axioms Cryptopals.SEARegularCyclicKernel59.source_values
+#print axioms Cryptopals.SEARegularCyclicKernel59.accepted_parameters
+#print axioms Cryptopals.SEARegularCyclicKernel59.accepted_is_elliptic
+#print axioms Cryptopals.SEARegularCyclicKernel59.specialized_divides
+#print axioms Cryptopals.SEARegularCyclicKernel59.specialized_closed
+#print axioms Cryptopals.SEARegularCyclicKernel59.accepted_kernel_is_cyclic

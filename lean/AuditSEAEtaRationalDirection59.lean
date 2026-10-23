@@ -1,0 +1,10 @@
+import SEAEtaRationalDirection59
+
+#print axioms Cryptopals.SEAEtaRationalDirection59.coefficient_evaluation
+#print axioms Cryptopals.SEAEtaRationalDirection59.argument_values
+#print axioms Cryptopals.SEAEtaRationalDirection59.direction_good_hom
+#print axioms Cryptopals.SEAEtaRationalDirection59.direction_good
+#print axioms Cryptopals.SEAEtaRationalDirection59.evaluated_direction
+#print axioms Cryptopals.SEAEtaRationalDirection59.complex_evaluation
+#print axioms Cryptopals.SEAEtaRationalDirection59.complex_atoms
+#print axioms Cryptopals.SEAEtaRationalDirection59.expression_derivative

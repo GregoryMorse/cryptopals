@@ -1,0 +1,7 @@
+import SEARegularOriginalKernel59
+
+#print axioms Cryptopals.SEARegularOriginalKernel59.native_kernel_monic_degree
+#print axioms Cryptopals.SEARegularOriginalKernel59.specialized_kernel_map
+#print axioms Cryptopals.SEARegularOriginalKernel59.acceptance_map_iff
+#print axioms Cryptopals.SEARegularOriginalKernel59.unscale_is_direct
+#print axioms Cryptopals.SEARegularOriginalKernel59.accepted_original_kernel

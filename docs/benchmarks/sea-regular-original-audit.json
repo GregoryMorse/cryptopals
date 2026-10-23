@@ -1,0 +1,75 @@
+{
+  "recordedAtUtc": "2026-10-23T17:09:27.395193+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 13,
+  "modules": [
+    {
+      "module": "SEAEtaRegularZeroFourth59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 23.236,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 31.219,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularZeroTarget59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 26.711,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 22.919,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularOriginalKernel59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 24.431,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 23.601,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularRetry59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 24.151,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 22.819,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaRegularZeroFourth59.lean": "7e9dac58451ad7193a10f8c84ed5a0c214f92a6795bed5698d79c5373b034d17",
+    "lean/AuditSEAEtaRegularZeroFourth59.lean": "6c3b011373ea9d3915e252ce971a5b6e41c909b91d024d46ca24f027d3f8538e",
+    "lean/SEARegularZeroTarget59.lean": "823798ab31ab332ca97472a9c6f6b325ce4acc74bde8369958c1a1e93a9f9a61",
+    "lean/AuditSEARegularZeroTarget59.lean": "85ddad1a71c364b9799be3dacf4c4c9d82a26a1d9a8e995bafea68461038eb79",
+    "lean/SEARegularOriginalKernel59.lean": "dbd9581c7a6f134e6696dab00ab1a811b47c209d0844fbf674f117bb26e413e5",
+    "lean/AuditSEARegularOriginalKernel59.lean": "2ea5d563b2f131769acbbb81d1522a8a86532e8a10383435d753843ed5ef4e16",
+    "lean/SEARegularRetry59.lean": "facfeb880d54d8c56d6587e5627575aed040950949b5ba172adb747f927d72ed",
+    "lean/AuditSEARegularRetry59.lean": "22ca36b1bcd9662e910650a255c9048c049d0641d5c32d9e668fb5a378a2da71"
+  }
+}
