@@ -1,0 +1,91 @@
+{
+  "recordedAtUtc": "2026-10-23T18:10:33.421340+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 27,
+  "modules": [
+    {
+      "module": "SEAControllerCompositeInverse59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.616,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 10.161,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerPrimePartition59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.942,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 10.943,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerSingletonState59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.239,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 9.361,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerCompleteMatching59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.786,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 9.726,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerResolve59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.84,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 9.187,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAControllerCompositeInverse59.lean": "faac532c0c549d6d831991f2f2d6ff8eeb744d1ff1153bd2b6f83c524834af75",
+    "lean/AuditSEAControllerCompositeInverse59.lean": "6f0b13c232f44a345c5a7be4aede733bd302a38e9e450aa8b2c675031ab35e59",
+    "lean/SEAControllerPrimePartition59.lean": "62404c71bffc0c6b672e02b49dd49567fe17dd76893dbe227c643da1e9322c10",
+    "lean/AuditSEAControllerPrimePartition59.lean": "008a96e33a56668aab78739bf7decc6782b49a9db2abd8d1137701bc5506881c",
+    "lean/SEAControllerSingletonState59.lean": "137c50f9ff0c4c8176f9a4e743fc60f6055dac7f50c69bd584f402c8b5fd5eb3",
+    "lean/AuditSEAControllerSingletonState59.lean": "ea2b8a2767b3192c19bdb7580077fc83709a09cb3f24b295a78bca67b472d0c8",
+    "lean/SEAControllerCompleteMatching59.lean": "a6e82ce61e7978dea794098af8a7c5874532fb91b593328e9db75e0aa89e331a",
+    "lean/AuditSEAControllerCompleteMatching59.lean": "692d70a2aac35a6213d812ec9ea06c2c77b82a9dae352e74d3326367992d66ac",
+    "lean/SEAControllerResolve59.lean": "2a2663030f917075f6f62c133052331a7b1e6afcf9b4baa3618323e00cd0ecd2",
+    "lean/AuditSEAControllerResolve59.lean": "4e15f021ab2d3681840ecc77c31eab2713bbcbfaaf422100d78f889d35498695"
+  }
+}

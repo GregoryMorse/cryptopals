@@ -1,0 +1,10 @@
+import SEAControllerPrimePartition59
+
+#print axioms Cryptopals.SEAControllerPrimePartition59.ready_weaken
+#print axioms Cryptopals.SEAControllerPrimePartition59.ready_append
+#print axioms Cryptopals.SEAControllerPrimePartition59.ready_perm
+#print axioms Cryptopals.SEAControllerPrimePartition59.ready_product_positive
+#print axioms Cryptopals.SEAControllerPrimePartition59.ready_product_coprime
+#print axioms Cryptopals.SEAControllerPrimePartition59.foldl_groups_perm
+#print axioms Cryptopals.SEAControllerPrimePartition59.distributed_groups_perm
+#print axioms Cryptopals.SEAControllerPrimePartition59.partition_arithmetic

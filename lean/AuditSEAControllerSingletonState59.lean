@@ -1,0 +1,6 @@
+import SEAControllerSingletonState59
+
+#print axioms Cryptopals.SEAControllerSingletonState59.partition_perm
+#print axioms Cryptopals.SEAControllerSingletonState59.chosen_singleton_correct
+#print axioms Cryptopals.SEAControllerSingletonState59.fold_singles_correct
+#print axioms Cryptopals.SEAControllerSingletonState59.single_state_correct

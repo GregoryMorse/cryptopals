@@ -1,0 +1,8 @@
+import SEAControllerCompleteMatching59
+
+#print axioms Cryptopals.SEAControllerCompleteMatching59.sorted_restrictions_perm
+#print axioms Cryptopals.SEAControllerCompleteMatching59.combinations_modulus
+#print axioms Cryptopals.SEAControllerCompleteMatching59.ready_integer_product
+#print axioms Cryptopals.SEAControllerCompleteMatching59.ready_combinations_modulus
+#print axioms Cryptopals.SEAControllerCompleteMatching59.matching_some_contains_actual
+#print axioms Cryptopals.SEAControllerCompleteMatching59.matching_singleton_actual

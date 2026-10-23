@@ -1,0 +1,5 @@
+import SEAControllerCompositeInverse59
+
+#print axioms Cryptopals.SEAControllerCompositeInverse59.manual_inverse_nat_coprime
+#print axioms Cryptopals.SEAControllerCompositeInverse59.inverse_correct
+#print axioms Cryptopals.SEAControllerCompositeInverse59.valid_group_from_ready
