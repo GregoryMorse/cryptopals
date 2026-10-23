@@ -18,6 +18,7 @@ from _common import ROOT, build_csharp_harness, entrypoint, modern_csharp_source
 sys.path.insert(0, str(ROOT))
 
 from cache_rc4_qualified import CACHE, FILES, verify  # noqa: E402
+from check_rc4_l2_proofs import lean_reference_row  # noqa: E402
 
 from Python.Set7.reference_run_56 import run  # noqa: E402
 from Python.Set7.Solution7_56 import (  # noqa: E402
@@ -52,10 +53,18 @@ return 0;
 
 def main() -> None:
     cache = verify()
+    lean_counts = (ROOT / "lean/RC4ReferenceCounts.lean").read_text(encoding="utf-8")
+    if (
+        tuple(lean_reference_row(lean_counts, name) for name in ("z16", "z32"))
+        != reference_counts()
+    ):
+        raise RuntimeError("Lean reference counts differ from the host table")
     original = json.loads((CACHE / FILES[2]).read_bytes())
     sources = [
         "scripts/check_rc4_host_routes.py",
         "scripts/cache_rc4_qualified.py",
+        "scripts/check_rc4_l2_proofs.py",
+        "lean/RC4ReferenceCounts.lean",
         "Python/Set7/Solution7_56.py",
         "Python/Set7/reference_run_56.py",
         "Python/Set7/rc4_qualification.py",
@@ -193,6 +202,7 @@ def main() -> None:
             "release/rejection; no new sampling"
         ),
         "pairedScoreCases": len(cases),
+        "leanReferenceBinsChecked": 512,
         "replays": replays,
         "sourceSha256": pins,
         "testedHarnessSha256": sha256(assembly.read_bytes()).hexdigest(),

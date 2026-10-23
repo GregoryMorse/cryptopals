@@ -1,8 +1,9 @@
 {
-  "recordedAtUtc": "2026-10-23T22:24:07.041746+00:00",
+  "recordedAtUtc": "2026-10-23T23:05:09.734567+00:00",
   "passed": true,
   "scope": "Manual/reference score parity and actual cached host release/rejection; no new sampling",
   "pairedScoreCases": 44,
+  "leanReferenceBinsChecked": 512,
   "replays": [
     {
       "case": "observed",
@@ -26,8 +27,10 @@
     }
   ],
   "sourceSha256": {
-    "scripts/check_rc4_host_routes.py": "dc671f67d1156f07b1f9bad16af40e3d421f52c09e1e7f6a4cbbe7d5c6834a2a",
+    "scripts/check_rc4_host_routes.py": "27d1feed6bbf41a1027f94c912ac7aaea46086ed70baabbaa4ff21eeb278778c",
     "scripts/cache_rc4_qualified.py": "fe79f115c2cb946a46e35c24f9da12e8fdc38f4c71d18a9984cc5facca06a74a",
+    "scripts/check_rc4_l2_proofs.py": "112017a1ec90b6bcd25560dd28047b045a1335f0bcd5551ce450fc16ab9c8688",
+    "lean/RC4ReferenceCounts.lean": "387e59d4926f8cc71110281121ab8f012ce8d3704a5948e36b58fe27559d5cfa",
     "Python/Set7/Solution7_56.py": "a67d078c51c6d6e3b2e2ecef60674fcb154f81bb36e264a555b9d8aef21b013a",
     "Python/Set7/reference_run_56.py": "3ae1260c79be268eb3e613ac9a368b6592b3dc828bdc38856a6950a34646eed6",
     "Python/Set7/rc4_qualification.py": "dd41147ce4380813a23f275f2a448cd3d36dfc96d71363972a71b55fbd0c356f",
@@ -165,7 +168,7 @@
     "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
     "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64"
   },
-  "testedHarnessSha256": "e32a96b13a3b35ffedf3620fa139f22f37d576bf43f8297f1c774b5d1560483b",
+  "testedHarnessSha256": "c8f8a678e4701457cdc320230c22eff20499352680b87c84d6f31c493b04ba3c",
   "cacheFilesSha256": {
     "total-calibration-53687091200.json": "549bb9f900ebb9a3f39103ea052931f8072b3200fae619367fab82a16d0bad2b",
     "total-calibration-53687091200-result.json": "ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea",
