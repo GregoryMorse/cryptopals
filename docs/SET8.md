@@ -1,5 +1,18 @@
 # Set 8 implementation and proof scope
 
+**Zero-j-partial correction (2026-10-23):** The eta proposal now includes
+the second j-partial on the `dj=0` branch. The old shortcut was invalid
+for a nonlinear-j relation; level 11 over F103 supplies a checked
+counterexample. Python/C# now recover the corrected quotient/kernel and
+signed eigenvalue with integer and reduced-field eta generation. The
+independent curve order is 110. All 245 focused Python tests and 36 fresh
+complete fast SEA host runs pass. Eleven Lean endpoints prove the actual
+analytic derivative, scaling and generated quotient a4 at 2 GiB, with
+foundational-only audits. See the
+[correction and precise proof scope](SEA_DJ_ZERO_CORRECTION.md).
+Finite-field eta identification, sign/square-root completeness, guards
+and accepted/rejected controller composition remain open.
+
 **Canonical complex recovery and conditional transfer (2026-10-23):**
 The canonical model now has a genuine point-group isomorphism, with
 explicit square root, exact torsion-order preservation and rational

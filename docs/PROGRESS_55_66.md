@@ -1,5 +1,43 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Correct and prove the zero-j-partial fourth-weight branch
+
+A focused exceptional-branch probe found a real native defect: `dj=0`
+does not imply the second j-partial vanishes. Level 11 over F103, on
+`y^2=x^3+3*x+12`, has an eta root `g=90` with `Phi_j=0` and `Phi_jj=98`.
+The omitted second-partial term changed the proposed target. Both hosts
+now use the general differentiated identity, preserving both sixth-weight
+sign candidates. The corrected target `(11,83)` has the checked kernel
+`[66,8,0,61,0,1]`, signed eigenvalue 4 and trace 5 modulo 11. An independent
+full point count is 110. This is our implementation correction, not a
+claimed erratum in the paper; the complete
+[derivation and regression](SEA_DJ_ZERO_CORRECTION.md) are recorded.
+
+`SEAEtaZeroDifference59` proves the zero-difference implication, actual
+analytic product derivative, second-partial formula, Ramanujan target,
+scale covariance and actual generated quotient a4. All eleven endpoints
+pass fresh `-M 2048` direct source compilation and foundational-only
+transitive axiom audits, with a pinned
+[source receipt](benchmarks/sea-zero-difference-source-audit.json).
+Lake and the focused audit registry include both new files.
+
+The exact exceptional branch passes Python/C# checks with both integer
+and reduced-field eta generation. The checker uses an isolated C# build
+and preserves the live Schoof benchmark assembly. Its
+[host receipt](benchmarks/sea-zero-difference-host-routes.json) and the
+fresh [36 full fast SEA executions](benchmarks/sea-host-routes.json)
+pin the corrected sources. All 245 focused SEA/eta Python tests pass.
+The inventory is now 31,947 public declarations, 16,847 static public
+listings and 15,100 additional names in 115 generated batches. This is
+still a scoped checkpoint, not a full repository gate.
+
+Parent 16 remains open for literal generic-proposal/canonical-target
+identification, actual finite-field eta bijection and Frobenius, and
+integer division acceptance. Parent 17 still needs exceptional finite-
+field/sign completeness and source integration; parents 18–19 remain
+open. The protected published Schoof resource run continues on its final
+curve and is not restarted or promoted from a partial receipt.
+
 ## 2026-10-23: Actual canonical quotient recovery and conditional specialization
 
 `SEAScaledCurvePoints59` constructs the actual additive point-group

@@ -32,9 +32,9 @@ from .eta_modular import EtaModularRelation, _SeriesRing, eta_modular_relation
 from .number_theory import inverse, pow_mod_manual
 from .prime_field import SquareRootSearchExhausted, square_root_manual
 from .schoof import (
+    _polynomial_inverse_mod,
     _SplitTorsionComponent,
     _TorsionComponent,
-    _polynomial_inverse_mod,
 )
 from .schoof_primes import trial_prime
 
@@ -98,8 +98,11 @@ def _isogenous_curves(a: int, b: int, p: int, relation: EtaModularRelation, g: i
     exy = _partial(relation, g, j, p, 1, 1)
     dg, dj = g * eg % p, j * ej % p
     delta_l = delta * power(g, 12 // s) * inv(power(ell, 12)) % p
+    j_dot = -e4 * e4 * e6 * inv(delta) % p
     if dj == 0:
-        e4_l = e4 * inv(ell * ell) % p
+        # Differentiate Phi(g,j)=0 twice: the j-j partial need not vanish.
+        e2_dot = 12 * _partial(relation, g, j, p, 0, 2) * j_dot**2 * inv(s * dg) % p
+        e4_l = (e4 + 12 * e2_dot) * inv(ell * ell) % p
         j_l = e4_l**3 * inv(delta_l) % p
         root = square_root_manual(
             (j_l - 1728) * delta_l, p, nonresidue_budget=p.bit_length()
@@ -115,7 +118,6 @@ def _isogenous_curves(a: int, b: int, p: int, relation: EtaModularRelation, g: i
         return
     e2 = -12 * e6 * dj * inv(s * e4 * dg) % p
     g_dot = -s * inv(12) * e2 * g % p
-    j_dot = -e4 * e4 * e6 * inv(delta) % p
     e0 = e6 * inv(e4 * e2) % p
     dg_dot = (
         g_dot * eg + g * (g_dot * _partial(relation, g, j, p, 2, 0) + j_dot * exy)
@@ -338,7 +340,7 @@ def _unit_bezout_certificate(
 def kernel_divides_division_polynomial(
     a: int, b: int, p: int, ell: int, kernel: Polynomial
 ) -> bool:
-    """Certify the full factor with division and independent schoolbook multiplication."""
+    """Certify the factor with division and independent schoolbook multiplication."""
     _validate_auxiliary(p, ell)
     if not kernel:
         return False

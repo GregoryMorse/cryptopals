@@ -1,0 +1,74 @@
+{
+  "recordedAtUtc": "2026-10-23T06:16:17.551936+00:00",
+  "passed": true,
+  "scope": "Python/C#, integer/reduced eta, nonlinear-j regression",
+  "field": 103,
+  "ell": 11,
+  "a": 3,
+  "b": 12,
+  "j": 30,
+  "g": 90,
+  "partialYY": 98,
+  "sourceSha256": {
+    "scripts/check_sea_zero_difference.py": "825b753e7962f73cbee09dac642db377826b529f1682094fd9db7d80078d6da3",
+    "Python/Set8/sea_elkies.py": "11b37cb8e46474fc02ca4ad953346e610f68f650ae49d629844d6ebc48072033",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "CSharp/Set8/SeaElkies.cs": "38ab257fd9c7d068393f42b8c5c8332d262cd1d5113558d4676dbb9daa7842dd",
+    "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
+    "tests/test_sea_elkies.py": "8ef1a7641eb6042af97e585649bad9978aa84064a861d2f6f8b5a4dad4fe4465"
+  },
+  "cases": [
+    {
+      "integer": false,
+      "order": 110,
+      "targets": [
+        [
+          "11",
+          "20",
+          "0"
+        ],
+        [
+          "11",
+          "83",
+          "0"
+        ]
+      ],
+      "kernel": [
+        "66",
+        "8",
+        "0",
+        "61",
+        "0",
+        "1"
+      ],
+      "eigenvalue": 4,
+      "trace": 5
+    },
+    {
+      "integer": true,
+      "order": 110,
+      "targets": [
+        [
+          "11",
+          "20",
+          "0"
+        ],
+        [
+          "11",
+          "83",
+          "0"
+        ]
+      ],
+      "kernel": [
+        "66",
+        "8",
+        "0",
+        "61",
+        "0",
+        "1"
+      ],
+      "eigenvalue": 4,
+      "trace": 5
+    }
+  ]
+}

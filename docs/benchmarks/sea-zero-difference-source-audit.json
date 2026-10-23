@@ -1,0 +1,26 @@
+{
+  "recordedAtUtc": "2026-10-23T06:17:09.543846+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 11,
+  "modules": [
+    {
+      "module": "SEAEtaZeroDifference59",
+      "theorems": 11,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 22.81,
+      "auditSeconds": 21.491,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaZeroDifference59.lean": "1767320ee211277ecb5e30b7c7a925f46a6266d76e0f27b916a8aabfaaaec498",
+    "lean/AuditSEAEtaZeroDifference59.lean": "8a435d3bfda617a53a90f036cbab51eb27c0d926600c9ee2c3ecdbf0e1ce1e69"
+  }
+}

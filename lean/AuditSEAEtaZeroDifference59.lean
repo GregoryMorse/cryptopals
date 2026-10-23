@@ -1,0 +1,13 @@
+import SEAEtaZeroDifference59
+
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_difference_dot_of_weighted_chain
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_fourth_from_ramanujan
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_difference_dot_scale
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_fourth_scale
+#print axioms Cryptopals.SEAEtaZeroDifference59.implicit_product_identity
+#print axioms Cryptopals.SEAEtaZeroDifference59.difference_zero_of_dj_zero
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_product_derivative
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_difference_derivative
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_fourth_actual_target
+#print axioms Cryptopals.SEAEtaZeroDifference59.zero_branch_actual_a4
+#print axioms Cryptopals.SEAEtaZeroDifference59.generated_zero_branch_actual_a4

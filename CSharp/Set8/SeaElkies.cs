@@ -46,9 +46,13 @@ internal static class SeaElkies
         BigInteger exy = Partial(relation, g, j, p, 1, 1);
         BigInteger dg = M(g * eg), dj = M(j * ej);
         BigInteger deltaL = M(delta * Power(g, 12 / s) * Inv(Power(ell, 12)));
+        BigInteger jDot = M(-e4 * e4 * e6 * Inv(delta));
         if (dj.IsZero)
         {
-            BigInteger e4L = M(e4 * Inv((BigInteger)ell * ell));
+            // Differentiate Phi(g,j)=0 twice; its j-j partial need not vanish.
+            BigInteger e2Dot = M(12 * Partial(relation, g, j, p, 0, 2)
+                * jDot * jDot * Inv(s * dg));
+            BigInteger e4L = M((e4 + 12 * e2Dot) * Inv((BigInteger)ell * ell));
             BigInteger jL = M(e4L * e4L * e4L * Inv(deltaL));
             BigInteger? root = PrimeField.SquareRootManual((jL - 1728) * deltaL, p, checked((int)p.GetBitLength()));
             if (root is null) yield break;
@@ -60,7 +64,6 @@ internal static class SeaElkies
         }
         BigInteger e2 = M(-12 * e6 * dj * Inv(s * e4 * dg));
         BigInteger gDot = M(-s * Inv(12) * e2 * g);
-        BigInteger jDot = M(-e4 * e4 * e6 * Inv(delta));
         BigInteger e0 = M(e6 * Inv(e4 * e2));
         BigInteger dgDot = M(gDot * eg + g * (gDot * Partial(relation, g, j, p, 2, 0) + jDot * exy));
         BigInteger djDot = M(jDot * ej + j * (jDot * Partial(relation, g, j, p, 0, 2) + gDot * exy));

@@ -8,7 +8,7 @@ import pytest
 import Python.Set8.sea_elkies as sea_elkies
 from Python.Set8.division_polynomials import gcd, multiply
 from Python.Set8.elliptic_curve import FIELD, tonelli_shanks
-from Python.Set8.eta_modular import EtaModularRelation
+from Python.Set8.eta_modular import EtaModularRelation, eta_modular_relation
 from Python.Set8.prime_field import legendre_manual, square_root_manual
 from Python.Set8.sea_elkies import (
     _partial,
@@ -92,6 +92,30 @@ def test_sparse_derivatives_use_stored_exponents():
     assert _partial(relation, x, y, p, 1, 0) == (3 * x * x * y**4 + 14 * x * y) % p
     assert _partial(relation, x, y, p, 0, 1) == (4 * x**3 * y**3 + 7 * x * x) % p
     assert _partial(relation, x, y, p, 1, 1) == (12 * x * x * y**3 + 14 * x) % p
+
+
+@pytest.mark.parametrize("modulus", (None, 103))
+def test_zero_j_partial_retains_nonzero_second_derivative(modulus):
+    # Phi_11 has degree five in j; the linear-in-j shortcut misses this kernel.
+    p, ell, a, b, j, g = 103, 11, 3, 12, 30, 90
+    relation = eta_modular_relation(ell, modulus=modulus)
+    assert _partial(relation, g, j, p, 0, 0) == 0
+    assert _partial(relation, g, j, p, 0, 1) == 0
+    assert _partial(relation, g, j, p, 0, 2) == 98
+    targets = set(sea_elkies._isogenous_curves(a, b, p, relation, g))
+    assert targets == {(11, 20, 0), (11, 83, 0)}
+    kernel = kernel_from_isogenous_curve(ell, a, b, 11, 83, 0, p)
+    assert kernel == (66, 8, 0, 61, 0, 1)
+    assert velu_target_from_kernel(a, b, kernel, p) == (11, 83, 0)
+    assert kernel_divides_division_polynomial(a, b, p, ell, kernel)
+    assert checked_kernel_eigenvalue(a, b, p, ell, kernel) == 4
+    order = 1 + sum(
+        1 if (v := (x**3 + a * x + b) % p) == 0
+        else 2 if pow(v, (p - 1) // 2, p) == 1 else 0
+        for x in range(p)
+    )
+    assert order == 110
+    assert (4 + p * pow(4, -1, ell)) % ell == (p + 1 - order) % ell
 
 
 @pytest.mark.parametrize("ell", (3, 5, 7, 11, 13, 17, 19))

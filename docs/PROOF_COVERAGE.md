@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **31,936 explicit public theorem and lemma declarations**
+2026-10-23 found **31,947 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 16,961 unique names, of which 16,836
+The existing `Audit*.lean` files list 16,972 unique names, of which 16,847
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,524 local Lean files, including the copied
+The inventory also scans 9,526 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,14 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks all 58 endpoints in six
+The latest Challenge 59 checkpoint checks eleven zero-j-partial
+endpoints for the corrected actual analytic derivative and generated
+quotient a4 at 2 GiB. Its
+[scoped receipt](benchmarks/sea-zero-difference-source-audit.json) pins
+the source/audit pair and lists only foundational dependencies. This
+does not close finite-field eta or the full exceptional branch.
+
+The preceding checkpoint checks all 58 endpoints in six
 source/audit pairs for actual canonical point/kernel transport, indexed
 complex host recovery and conditional rational transfer. Its
 [scoped receipt](benchmarks/sea-canonical-recovery-audit.json) records 2 GiB

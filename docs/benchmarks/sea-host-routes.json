@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-23T02:15:05.717162+00:00",
+  "recordedAtUtc": "2026-10-23T06:05:12.602292+00:00",
   "passed": true,
   "scope": "Full SEA host executions, not completed mathematical/source formalization",
   "sourceSha256": {
@@ -7,7 +7,7 @@
     "scripts/check_sea_count_routes.py": "3c67d153a86b559e3f176b8a8148d6788c6e510987a29f75c92769bca6e89c35",
     "Python/Set8/sea.py": "31a595c02ac3dae26fa89892c8f92751526436357d12c06e47b234159502815e",
     "Python/Set8/sea_atkin.py": "38de5f5d074a65aabcb588b977984db8236732668d3b5c625e6f8a8beee1354e",
-    "Python/Set8/sea_elkies.py": "01970497f1c06fc852e4e31d395bc3fd80c156f2af0bdefddb0f3d1f54abfac9",
+    "Python/Set8/sea_elkies.py": "11b37cb8e46474fc02ca4ad953346e610f68f650ae49d629844d6ebc48072033",
     "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
     "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
     "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
@@ -131,7 +131,7 @@
     "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
     "CSharp/Set8/SeaAtkin.cs": "f9630a17e28a00237d95b60b8c4adbec896d42c1f118114d7133083c78d886fe",
-    "CSharp/Set8/SeaElkies.cs": "567092397ed47673788070f902f409ba2ca7b7ad0fa3a5816adef7fcb2725920",
+    "CSharp/Set8/SeaElkies.cs": "38ab257fd9c7d068393f42b8c5c8332d262cd1d5113558d4676dbb9daa7842dd",
     "CSharp/Set8/SeaPointCount.cs": "2207b810afa6430ba9fa194af98475dc9fac590bfeed907679923bf182785618",
     "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
     "CSharp/Set8/Solution8_57.cs": "7bb2c60f3713052ebd89cd384f3e5bb2d6d21eaa7705250e56d93aca5103a293",
@@ -149,7 +149,7 @@
     "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64"
   },
   "preservedChallengeRunnerSha256": "1e27e2b098e8f5802e1fdbf93bd69add65f5352719abe105c5cfe1b844a32472",
-  "wallSeconds": 13.0,
+  "wallSeconds": 8.94,
   "cases": [
     {
       "case": {
@@ -278,7 +278,7 @@
         "matching_work": 0,
         "point_attempts": 3
       },
-      "pythonWallSeconds": 0.01
+      "pythonWallSeconds": 0.02
     },
     {
       "case": {
@@ -323,7 +323,7 @@
         "matching_work": 0,
         "point_attempts": 3
       },
-      "pythonWallSeconds": 0.01
+      "pythonWallSeconds": 0.02
     },
     {
       "case": {
@@ -488,7 +488,7 @@
         "matching_work": 7,
         "point_attempts": 7
       },
-      "pythonWallSeconds": 0.03
+      "pythonWallSeconds": 0.02
     },
     {
       "case": {
@@ -807,7 +807,7 @@
         "matching_work": 9,
         "point_attempts": 10
       },
-      "pythonWallSeconds": 0.05
+      "pythonWallSeconds": 0.06
     },
     {
       "case": {
@@ -870,7 +870,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.56
+      "pythonWallSeconds": 0.65
     },
     {
       "case": {
@@ -933,7 +933,7 @@
         "matching_work": 0,
         "point_attempts": 1
       },
-      "pythonWallSeconds": 0.56
+      "pythonWallSeconds": 0.58
     },
     {
       "case": {
@@ -1014,7 +1014,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.23
+      "pythonWallSeconds": 0.25
     },
     {
       "case": {
@@ -1095,7 +1095,7 @@
         "matching_work": 0,
         "point_attempts": 31
       },
-      "pythonWallSeconds": 0.23
+      "pythonWallSeconds": 0.24
     },
     {
       "case": {
@@ -1160,7 +1160,7 @@
         "matching_work": 0,
         "point_attempts": 0
       },
-      "pythonWallSeconds": 0.59
+      "pythonWallSeconds": 0.64
     },
     {
       "case": {
@@ -1225,7 +1225,7 @@
         "matching_work": 0,
         "point_attempts": 0
       },
-      "pythonWallSeconds": 0.63
+      "pythonWallSeconds": 0.62
     }
   ]
 }

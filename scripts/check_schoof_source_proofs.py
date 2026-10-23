@@ -127,6 +127,7 @@ AUDITS = (
     "AuditSEACanonicalKernelRecovery59",
     "AuditSEAComplexCanonicalRecovery59",
     "AuditSEAEtaConditionalTransfer59",
+    "AuditSEAEtaZeroDifference59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

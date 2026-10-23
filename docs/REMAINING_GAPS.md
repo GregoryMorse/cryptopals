@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,936 explicit public theorems/lemmas, 16,836 of them
+inventory is 31,947 explicit public theorems/lemmas, 16,847 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 16,961 unique names in total. The remaining declarations
+lists contain 16,972 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -171,14 +171,22 @@ not add rows to the parent-round totals:
    wherever their fibers are accepted. The already proved x-kernel
    Frobenius and quotient descent do not supply this eta identification.
    (iv) Discharge general acceptance of the integer Newton divisions.
-   The `dj=0` proposal, direct-convolution/ODE agreement and native branch
-   acceptance/rejection remain round-17 obligations. Parent 16 stays open.
+   The `dj=0` fourth-weight formula has now been corrected in both hosts
+   and proved analytically, including actual generated quotient a4; all
+   eleven endpoints pass at 2 GiB. See the
+   [derivation and counterexample](SEA_DJ_ZERO_CORRECTION.md). Its finite-
+   field specialization, B-sign/square-root completeness, direct-
+   convolution/ODE agreement and native branch acceptance/rejection
+   remain round-17 obligations. Parent 16 stays open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.
 5. **17b: eta proposal and source return (open).** Identify the proposed
    target with that quotient, prove its recovery and guard/exception paths,
    and compose the current source receipts without new geometric premises.
+   The zero-j-partial fourth-weight analytic subgate is closed. Fresh
+   Python/C# integer/reduced-eta regression and 36 full fast SEA runs pass
+   after its native correction; all 245 focused Python tests pass.
 6. **18: Atkin integration (open, depends on 16b).** Instantiate actual
    fiber/Frobenius hypotheses in the existing equal-factor-degree and true
    trace inclusion theorems; include nonsplit and rejected fibers.

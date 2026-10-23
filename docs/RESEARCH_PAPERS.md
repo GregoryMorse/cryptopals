@@ -71,6 +71,12 @@ The following parts of Schoof's general-prime mathematics are proved:
   quotient and signed eigenvalue/trace without a rational-generator premise.
   The general-prime eta-root interpretation is separate; level three has
   its own completed geometric norm/Frobenius construction.
+- The `dj=0` proposal's fourth-weight formula now includes the second
+  j-partial. Eleven new endpoints prove its actual implicit/Ramanujan
+  derivation and generated quotient coefficient at 2 GiB. A nonlinear-j
+  level-11 counterexample exposed an implementation error in both hosts;
+  both are corrected, with both target signs retained. This is an
+  [implementation correction](SEA_DJ_ZERO_CORRECTION.md), not a paper erratum.
 
 The remaining research obligations are specific:
 
@@ -80,7 +86,8 @@ The remaining research obligations are specific:
    are now proved. Encode the division/closure identities and instantiate
    conditional transfer, then prove the accepted finite-field eta-root/
    kernel bijection and Frobenius law.
-2. Finish the exceptional `dj=0`, denominator rejection and fallback paths,
+2. Finish the exceptional branch's sign/square-root completeness,
+   denominator rejection and fallback paths,
    direct-convolution/ODE Weierstrass correspondence, general integer
    Newton division acceptance, and accepted/rejected source integration.
 3. Derive the actual Atkin trace-set inclusion and fast-controller
@@ -92,9 +99,11 @@ The remaining research obligations are specific:
 
 These are deterministic mathematical/source obligations. This checkpoint
 makes no new claim that the whole fast SEA route meets the final
-wrong-or-no-answer engineering guarantee. The 243 focused Python tests,
-28 six-generator eta parity cases and 36 complete fast SEA executions
-remain regression evidence for unchanged native sources.
+wrong-or-no-answer engineering guarantee. All 245 focused Python tests
+pass after the correction. Fresh pinned receipts record the exact
+zero-partial regression with both hosts/generators and 36 complete fast
+SEA executions on small and 31-bit curves. These are host regression
+evidence, distinct from the eleven new analytic proof endpoints.
 
 **Current Challenge 39 closure (2026-10-22).** The default fresh 2048-bit
 e=3 source now has a proved total wrong-key OR no-key bound below `2^-128`
