@@ -1,0 +1,9 @@
+import SEAEtaPartialCalculus59
+
+#print axioms Cryptopals.SEAEtaPartialCalculus59.partials_commute
+#print axioms Cryptopals.SEAEtaPartialCalculus59.value_hasDerivAt
+#print axioms Cryptopals.SEAEtaPartialCalculus59.value_q_derivative
+#print axioms Cryptopals.SEAEtaPartialCalculus59.product_q_derivative
+#print axioms Cryptopals.SEAEtaPartialCalculus59.weighted_x_q_derivative
+#print axioms Cryptopals.SEAEtaPartialCalculus59.weighted_y_q_derivative
+#print axioms Cryptopals.SEAEtaPartialCalculus59.source_e0_q_derivative

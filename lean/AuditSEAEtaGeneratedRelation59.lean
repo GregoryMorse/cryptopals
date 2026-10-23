@@ -1,0 +1,6 @@
+import SEAEtaGeneratedRelation59
+
+#print axioms Cryptopals.SEAEtaGeneratedRelation59.symbolic_recover_value
+#print axioms Cryptopals.SEAEtaGeneratedRelation59.trace_polynomial_value
+#print axioms Cryptopals.SEAEtaGeneratedRelation59.generated_relation_value
+#print axioms Cryptopals.SEAEtaGeneratedRelation59.actual_conjugate_is_generated_root

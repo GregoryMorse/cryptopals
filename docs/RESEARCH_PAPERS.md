@@ -1,5 +1,24 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Actual generated-relation fourth-weight formula (Challenge 59, 2026-10-23).**
+The source's E0 partial-to-Ramanujan connection is now proved over the
+complex numbers. `SEAEtaPartialCalculus59` establishes the bivariate and
+weighted-partial chain rules, while `SEAEtaModularDerivatives59` derives
+the actual source E4/E6/discriminant/j derivatives. The bivariate
+polynomial in `SEAEtaGeneratedRelation59` is computed from finite trace
+extraction and the symbolic Newton recurrence; its actual eta-root
+relation follows from the proved norm. `SEAEtaImplicitSource59` uses that
+relation to recover the source E2 difference and identifies E0 and its
+derivative with the Ramanujan ratio. Together with
+`SEAEtaActualFourthTarget59` this proves the guarded fourth-weight target,
+including ordinary and exceptional level factors. `SEAEtaSparsePartials59`
+proves the actual first/second monomial-exponent evaluator in arbitrary
+commutative rings. All 45 endpoints pass foundational-only audits at 2 GiB.
+The source-curve/host scale, sixth-weight and coordinate-sum formulas,
+exceptional-path completeness and integral finite-field norm/Frobenius
+transfer remain open; this is not an assertion that the SEA parent gates
+are complete.
+
 **Eta derivative checkpoint (Challenge 59, 2026-10-23).**
 `SEAEtaLogDerivative59` proves actual affine eta logarithmic derivatives,
 ordinary/Fricke conjugate formulas and the source E2 difference, together

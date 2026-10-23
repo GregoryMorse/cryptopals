@@ -1,0 +1,14 @@
+import SEAEtaModularDerivatives59
+
+#print axioms Cryptopals.SEAEtaModularDerivatives59.e2_regular
+#print axioms Cryptopals.SEAEtaModularDerivatives59.e4_regular
+#print axioms Cryptopals.SEAEtaModularDerivatives59.e6_regular
+#print axioms Cryptopals.SEAEtaModularDerivatives59.ramanujan_e4
+#print axioms Cryptopals.SEAEtaModularDerivatives59.ramanujan_e6
+#print axioms Cryptopals.SEAEtaModularDerivatives59.delta_eq_eta
+#print axioms Cryptopals.SEAEtaModularDerivatives59.delta_nonzero
+#print axioms Cryptopals.SEAEtaModularDerivatives59.delta_regular
+#print axioms Cryptopals.SEAEtaModularDerivatives59.j_regular
+#print axioms Cryptopals.SEAEtaModularDerivatives59.j_agrees
+#print axioms Cryptopals.SEAEtaModularDerivatives59.delta_q_derivative
+#print axioms Cryptopals.SEAEtaModularDerivatives59.j_q_derivative

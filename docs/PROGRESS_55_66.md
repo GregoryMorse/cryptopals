@@ -1,5 +1,36 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Generated-relation derivatives reach the actual fourth-weight target
+
+Six further modules close the guarded characteristic-zero source-partial
+bridge. `SEAEtaPartialCalculus59` proves the actual bivariate chain rule,
+commuting mixed partials, and the precise source dg_dot/dj_dot/E0_dot
+expressions. `SEAEtaSparsePartials59` verifies all first/second sparse
+low-first monomial partials over arbitrary commutative rings, using the
+actual exponents rather than row positions after filtering.
+
+`SEAEtaModularDerivatives59` derives actual source E4/E6, discriminant and
+j derivatives from Ramanujan and proves that j agrees with the finite
+generator's analytic j. `SEAEtaGeneratedRelation59` constructs a bivariate
+polynomial by finite trace extraction and symbolic Newton recovery; its
+evaluation equals the already proved scalar norm, so its eta-root relation
+is established rather than supplied.
+
+`SEAEtaActualFourthTarget59` proves the ordinary/Fricke E2-difference
+derivative and actual fourth-weight target. `SEAEtaImplicitSource59`
+differentiates the generated relation, proves local equality of the source
+E0 with the actual Ramanujan ratio, transfers their derivatives, recovers
+the source E2 difference, and reaches the exact fourth-weight output. The
+final generated-relation endpoint uses ordinary nonvanishing guards and
+does not assume the desired derivative or root identity.
+
+All 45 public endpoints compile, and all six focused axiom audits pass
+using only foundational axioms at 2 GiB. The sixth-weight and coordinate-sum
+formulas, normalized source-curve/host scaling, integral finite-field
+norm/Frobenius transfer, exceptional branch completion, Atkin integration
+and the fast controller remain open. This supersedes the preceding
+checkpoint's open E0 partial-to-Ramanujan bridge, not the parent rounds.
+
 ## 2026-10-23: Actual eta derivatives and guarded fourth-weight algebra
 
 `SEAEtaLogDerivative59` proves actual complex derivatives of affine eta

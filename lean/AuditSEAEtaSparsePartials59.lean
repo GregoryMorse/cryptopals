@@ -1,0 +1,7 @@
+import SEAEtaSparsePartials59
+
+#print axioms Cryptopals.SEAEtaSparsePartials59.term_x_partial
+#print axioms Cryptopals.SEAEtaSparsePartials59.term_y_partial
+#print axioms Cryptopals.SEAEtaSparsePartials59.term_value
+#print axioms Cryptopals.SEAEtaSparsePartials59.sparse_first_partials
+#print axioms Cryptopals.SEAEtaSparsePartials59.sparse_second_partials

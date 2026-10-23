@@ -1,5 +1,18 @@
 # Set 8 implementation and proof scope
 
+**Generated-relation fourth-weight formula (2026-10-23):** Six new modules
+prove the actual source modular derivatives and weighted-partial chain
+rules, construct the bivariate eta relation from the finite generator and
+Newton recurrence, and recover the E2 difference and local E0/Ramanujan
+derivative equality. The final
+[`generated_source_fourth_target`](../lean/SEAEtaImplicitSource59.lean)
+proves the guarded ordinary/Fricke fourth-weight output without an assumed
+root or derivative identity. Sparse first/second partials are proved over
+arbitrary commutative rings. All 45 endpoints pass foundational-only audits
+at 2 GiB. The source-curve/host scale, sixth-weight and coordinate-sum
+formulas, exceptional paths and integral finite-field norm/Frobenius
+transfer remain separate open obligations.
+
 **Eta derivative checkpoint (2026-10-23):**
 [`SEAEtaLogDerivative59`](../lean/SEAEtaLogDerivative59.lean) proves the
 actual ordinary/Fricke eta logarithmic derivatives, the source E2

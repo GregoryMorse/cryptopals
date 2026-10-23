@@ -1,0 +1,8 @@
+import SEAEtaActualFourthTarget59
+
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.target_e2_regular
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.target_e2_q_derivative
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.difference_regular
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.difference_q_derivative
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.ratio_q_derivative
+#print axioms Cryptopals.SEAEtaActualFourthTarget59.actual_fourth_target

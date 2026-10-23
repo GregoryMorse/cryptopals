@@ -144,11 +144,22 @@ not add rows to the parent-round totals:
    guarded fourth-weight target algebra, including its exact `ell^4`
    normalization, over every field of characteristic other than 2 or 3.
    All fifteen endpoints pass foundational-only audits at 2 GiB.
-   The source's E0 derivative still needs to be connected from the modular
-   polynomial partials to the Ramanujan quotient derivative used in that
-   algebra. Finish that connection, the sixth-weight/coordinate-sum
-   formulas, and integral reduction with Frobenius compatibility. The
-   parent remains open.
+   **Closed guarded characteristic-zero fourth-weight bridge:**
+   `SEAEtaPartialCalculus59` proves the actual weighted-partial chain rules;
+   `SEAEtaModularDerivatives59` derives the source E4/E6/discriminant/j
+   derivatives. `SEAEtaGeneratedRelation59` constructs a bivariate relation
+   from the finite trace generator and Newton recurrence and proves its
+   actual eta roots. `SEAEtaImplicitSource59` differentiates that relation,
+   identifies the source E0 with the Ramanujan ratio locally (including its
+   derivative), recovers the source E2 difference, and composes the actual
+   fourth-weight target in `SEAEtaActualFourthTarget59`. Its final generated
+   endpoint has explicit nonvanishing guards, with no assumed root or
+   derivative formula. `SEAEtaSparsePartials59` proves first/second sparse
+   low-first monomial partial evaluation over arbitrary commutative rings.
+   These 45 further endpoints pass foundational-only audits at 2 GiB.
+   Finish the sixth-weight/coordinate-sum formulas, the exact normalized
+   curve/host-scale identification, and integral reduction with Frobenius
+   compatibility. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.
