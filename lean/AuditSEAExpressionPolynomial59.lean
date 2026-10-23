@@ -1,0 +1,7 @@
+import SEAExpressionPolynomial59
+
+#print axioms Cryptopals.SEAExpressionPolynomial59.value_list_product
+#print axioms Cryptopals.SEAExpressionPolynomial59.good_list_product
+#print axioms Cryptopals.SEAExpressionPolynomial59.good_list_sum_iff
+#print axioms Cryptopals.SEAExpressionPolynomial59.value_polynomial_expression
+#print axioms Cryptopals.SEAExpressionPolynomial59.good_polynomial_expression

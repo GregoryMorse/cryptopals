@@ -1,0 +1,8 @@
+import SEACompiledDivisionTransfer59
+
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.recovery_witness_good_iff
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.remainder_expression_good
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.evaluated_remainder_coefficient
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.analytic_remainder_zero
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.specialized_remainder_zero
+#print axioms Cryptopals.SEACompiledDivisionTransfer59.specialized_native_kernel_divides

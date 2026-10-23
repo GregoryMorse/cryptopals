@@ -1,0 +1,9 @@
+import SEACompiledCanonicalKernel59
+
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.native_kernel_monic_degree
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.evaluated_kernel_coefficient
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.complex_coefficients_comp
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.complex_argument_values
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.complex_field_arithmetic
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.analytic_accepted_guards
+#print axioms Cryptopals.SEACompiledCanonicalKernel59.analytic_kernel_coefficient

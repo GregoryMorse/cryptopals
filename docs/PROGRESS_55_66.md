@@ -1,5 +1,60 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Accepted analytic guards and concrete division transfer
+
+`SEAElkiesGuardScale59` transports the complete native acceptance domain
+through the rational canonical-coordinate scale. `SEAEtaStageIdentification59`
+identifies the actual source weights, weighted partials, difference, E0
+derivative, fourth weight, target j, reciprocal eta root and dual partial.
+The fourth-weight/target-j calculation is proved before using the dual
+guard, preventing circular target correctness. `SEACanonicalAcceptedKernel59`
+derives the original source E4/E6 nonzeros, unscales native acceptance and
+obtains the actual canonical cyclic kernel with no separate analytic guard,
+target or successful-recovery premise.
+
+`SEAElkiesCoefficientMap59` proves every iterated partial commutes with
+coefficient mapping and identifies both compiler/stage interpretations
+with the same mapped polynomial. `SEACompiledCanonicalKernel59` instantiates
+the actual localized eta norm and canonical rational source expressions.
+Its computed coefficient values equal the actual indexed kernel's
+coefficients whenever the compiled branch witness accepts. The generic
+native kernel's monicity and exact degree are also proved independently
+of geometry or acceptance.
+
+`SEAExpressionPolynomial59` compiles arbitrary finite-variable integer
+polynomials with no extra inverses. `SEAUniversalKernelRemainder59`
+constructs one universal degree-d monic kernel and its actual division-
+polynomial remainder over integer coefficient variables. Monic reduction
+commutes with specialization, so no additional long-division program or
+new denominator hypothesis is needed.
+
+`SEACompiledDivisionTransfer59` instantiates that remainder in the actual
+compiled kernel cells. The complete witness retains the branch, canonical
+source expressions and every lower kernel cell's inverse guards. The
+analytic remainder vanishes because the computed kernel is genuinely
+cyclic; multiplying by the complete guard product handles rejected analytic
+inputs. The localized norm then transfers the identity to every accepted
+specialized root. The final theorem proves the **computed** kernel divides
+the actual source curve's division polynomial over any target field with
+the stated coefficient map, including admissible prime-field extensions.
+Neither an analytic identity, successful remainder check, torsion point nor
+finite-field cyclic kernel is an input premise.
+
+All 40 endpoints in eight source/audit pairs pass fresh source compilation
+and transitive foundational-only axiom audits. Five scalar/analytic modules
+use 2 GiB; the three composed geometry modules use 3 GiB after actual 2 GiB
+memory-limit exits. The [scoped receipt](benchmarks/sea-compiled-division-audit.json)
+pins all sixteen files. The refreshed inventory is 32,032 public declarations,
+16,932 static public names and 15,100 additional names in 115 batches. This
+remains a direct-compiler checkpoint, not a full Lake/static/generated pass.
+
+The next 16b subgate is actual scalar-closure specialization, followed by
+the eta-root/kernel bijection and Frobenius law. The complete recovery
+witness still needs the final native acceptance/numeric-guard refinement;
+integer Newton division acceptance and exceptional/Atkin/controller gates
+remain open. The published Schoof benchmark continues on its final two
+routes without restarting or changing its protected source/assembly.
+
 ## 2026-10-23: Native stages and accepted inverse guards
 
 `SEAElkiesProposalGuards59` exposes the literal generic program's stages

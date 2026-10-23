@@ -96,14 +96,29 @@ The following parts of Schoof's general-prime mathematics are proved:
   nonzero stage values. The complete stage interpreter preserves values;
   target fourth/delta weights and j invariance are proved. These seven
   endpoints pass foundational-only audits at 2 GiB:
-  [receipt](benchmarks/sea-native-guard-audit.json). Matching the native
-  stages to the analytic guards at norm roots is still required.
+  [receipt](benchmarks/sea-native-guard-audit.json). Their analytic
+  identification is supplied by the following checkpoint.
+- Those native stages are now identified with the actual analytic
+  difference, fourth weight, target j, reciprocal root and dual partial.
+  The proof establishes the target before reading its dual inverse guard.
+  Accepted guards transport back from the canonical scale; no extra
+  analytic guard premises remain in the accepted complex kernel theorem.
+- The localized norm and exact coefficient/partial maps now instantiate
+  the compiled kernel coefficient theorem. Universal integer monic
+  reduction encodes the genuine division-polynomial remainder with no
+  added inverses. Conditional transfer proves the computed kernel divides
+  the curve's division polynomial at every accepted specialized eta root,
+  including extension-field roots. The complete recovery inverse witness
+  is explicit; no analytic identity or successful factor check is supplied.
+  All 40 endpoints pass foundational-only audits, with 2 GiB for scalar
+  and analytic work and 3 GiB for composed geometry:
+  [receipt](benchmarks/sea-compiled-division-audit.json).
 
 The remaining research obligations are specific:
 
-1. Encode the now-proved literal kernel division/closure identities and
-   instantiate conditional transfer. The retained source witness now
-   supplies native nonzeros; identify them with the analytic guards. Then prove
+1. Encode and specialize the scalar-closure identities; division transfer
+   and analytic guard identification are closed. Refine the complete
+   recovery witness to the native guard checks. Then prove
    the accepted finite-field eta-root/kernel bijection and Frobenius law.
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,

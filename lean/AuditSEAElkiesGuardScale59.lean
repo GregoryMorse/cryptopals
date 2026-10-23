@@ -1,0 +1,4 @@
+import SEAElkiesGuardScale59
+
+#print axioms Cryptopals.SEAElkiesGuardScale59.native_prefix_scale
+#print axioms Cryptopals.SEAElkiesGuardScale59.native_guards_unscale

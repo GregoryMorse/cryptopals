@@ -1,0 +1,6 @@
+import SEAElkiesCoefficientMap59
+
+#print axioms Cryptopals.SEAElkiesCoefficientMap59.iterated_partial_map
+#print axioms Cryptopals.SEAElkiesCoefficientMap59.field_arithmetic_mapped
+#print axioms Cryptopals.SEAElkiesCoefficientMap59.compiled_proposal_mapped
+#print axioms Cryptopals.SEAElkiesCoefficientMap59.compiled_guards_mapped

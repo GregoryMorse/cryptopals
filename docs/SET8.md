@@ -3,6 +3,20 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Computed division identity in finite characteristic (2026-10-23):**
+The native guards now supply every analytic guard of the literal generic
+proposal. The localized norm, specialized partials and guarded compiler
+give the genuine indexed kernel coefficients. A universal integer monic
+remainder introduces no new inverses. Its actual analytic vanishing
+transfers to every accepted specialized eta root, so the computed kernel
+divides the actual curve's division polynomial, including over prime-field
+extensions. No analytic identity, successful factor check, target or cyclic
+kernel is an input premise. All 40 endpoints pass foundational-only audits;
+scalar/analytic algebra uses 2 GiB and composed geometry 3 GiB. The
+[receipt](benchmarks/sea-compiled-division-audit.json) pins all sixteen files.
+Scalar-closure specialization, native acceptance/refinement, eta bijection/
+Frobenius, integer division acceptance and later integrations remain open.
+
 **Native inverse guards (2026-10-23):** Acceptance of the compiled
 generic b-output now supplies eleven native nonzeros, including the
 source weighted partials, difference/ratio, target E4/j/delta, dual partial

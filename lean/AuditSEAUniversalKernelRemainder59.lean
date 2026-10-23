@@ -1,0 +1,8 @@
+import SEAUniversalKernelRemainder59
+
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_kernel_degree_le
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_kernel_top
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_kernel_monic
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_curve_map
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_kernel_map
+#print axioms Cryptopals.SEAUniversalKernelRemainder59.universal_remainder_specializes

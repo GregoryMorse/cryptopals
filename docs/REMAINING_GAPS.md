@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,992 explicit public theorems/lemmas, 16,892 of them
+inventory is 32,032 explicit public theorems/lemmas, 16,932 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,017 unique names in total. The remaining declarations
+lists contain 17,057 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -174,14 +174,27 @@ not add rows to the parent-round totals:
      ratio, target E4/j/delta, dual partial and eta root. Exact stage
      interpretation, fourth/delta weight covariance and target-j invariance
      are proved: [7-endpoint receipt](benchmarks/sea-native-guard-audit.json).
+   - All native stage guards are now identified with the actual analytic
+     quantities, including the fourth-weight/target-j calculation before
+     the dual guard. Acceptance transports from the canonical model to
+     the original curve and supplies the complete analytic kernel theorem.
+   - The actual localized norm, coefficient maps and guarded compiler now
+     give exactly the genuine indexed kernel coefficients. Universal
+     integer monic reduction encodes the division identity without adding
+     inverses. Conditional transfer proves that the computed kernel at
+     **every accepted specialized eta root**, including extension-field
+     roots, divides the actual curve's division polynomial. No analytic
+     identity, successful factor check or finite-field cyclic kernel is a
+     premise. These last two items have a
+     [40-endpoint receipt](benchmarks/sea-compiled-division-audit.json).
+     Scalar/analytic algebra uses 2 GiB; composed geometry uses 3 GiB.
 
    Remaining work inside 16b, in execution order:
 
-   (i) Encode the actual division/closure identities and instantiate the
-   conditional transfer theorem at the computed finite-field eta roots.
-   The retained witness now supplies the native stage nonzeros. Identify
-   those stage values with the corresponding analytic quantities to
-   instantiate the literal proposal theorem's remaining analytic guards.
+   (i) Encode and specialize the actual **scalar-closure** identities.
+   The division-polynomial identity and complete analytic guard
+   identification are closed. Refine the full recovery witness to native
+   branch acceptance and its known small-denominator guard checks.
    Do not reopen an eventual-all-conjugates-accept guard obligation.
    (ii) Prove the accepted finite-field root/kernel map is a bijection
    and commutes with Frobenius; include the round-17 exceptional branches

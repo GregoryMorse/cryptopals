@@ -1,0 +1,131 @@
+{
+  "recordedAtUtc": "2026-10-23T07:31:32.508904+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 40,
+  "modules": [
+    {
+      "module": "SEAElkiesGuardScale59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 19.6,
+      "auditSeconds": 18.443,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaStageIdentification59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 27.645,
+      "auditSeconds": 21.33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAElkiesCoefficientMap59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 18.439,
+      "auditSeconds": 18.714,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACanonicalAcceptedKernel59",
+      "theorems": 7,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 24.166,
+      "auditSeconds": 22.914,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledCanonicalKernel59",
+      "theorems": 7,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 24.9,
+      "auditSeconds": 22.956,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAExpressionPolynomial59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 18.76,
+      "auditSeconds": 18.042,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAUniversalKernelRemainder59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 18.888,
+      "auditSeconds": 18.595,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledDivisionTransfer59",
+      "theorems": 6,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 46.47,
+      "auditSeconds": 23.363,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAElkiesGuardScale59.lean": "1008fd9dcdb8f032b2f3b382373862d1d385db404f9fb00e2173c03470eeb96b",
+    "lean/AuditSEAElkiesGuardScale59.lean": "ea6face8e76e22329e233ff8f77b1cf600f7761b8fa26a1b01e9c874b60ddcee",
+    "lean/SEAEtaStageIdentification59.lean": "45e26fd7e463d545dd298da7746a7e74f168b5222345c18b29bb40067b619cfe",
+    "lean/AuditSEAEtaStageIdentification59.lean": "2e94dddd3394db2a8f68ab4ed711861d18fa6935c81cbcb8d186182e72fe2f31",
+    "lean/SEAElkiesCoefficientMap59.lean": "2ff640fd24b2c1d4c05a63416e0edca1174702758e2f0899b796bc8e854d8d0c",
+    "lean/AuditSEAElkiesCoefficientMap59.lean": "595179fb26021715f4a989e79edf914faeb3e6d5f2bc1876ad3cc6bbba02ad3b",
+    "lean/SEACanonicalAcceptedKernel59.lean": "3dcd382ee48f56021696005092c985c6993e79e2cab00f6251b1c4aa770e3770",
+    "lean/AuditSEACanonicalAcceptedKernel59.lean": "c88f1491ab30b632b603a5ba1998bc128cf40632d1809da287a6314624fe6c83",
+    "lean/SEACompiledCanonicalKernel59.lean": "58bad430eacd232f3259535217dbd6ab811f48c5a5b7a8946d666a613707dc34",
+    "lean/AuditSEACompiledCanonicalKernel59.lean": "b9b0095fcc62ae90b2e8c487fbe2c788c6080b21cfe91f39a1ce980483dc8434",
+    "lean/SEAExpressionPolynomial59.lean": "dcabc10ab69a7fee0073428a054427b120d0e5da7b0e2750ff38ae25113aee05",
+    "lean/AuditSEAExpressionPolynomial59.lean": "c9b736814ff1a744ba6fc4e8acd9264c04c978c3cbb6302444c1a57245c1ac27",
+    "lean/SEAUniversalKernelRemainder59.lean": "a018b3769fbaebee92ffb813c25f22cce3d361832a3cb2640eaac601e2f0c243",
+    "lean/AuditSEAUniversalKernelRemainder59.lean": "17bf56dd68e9e9525c2a2137d4dac176ecbb311bf49521778ee39bc93a0f7859",
+    "lean/SEACompiledDivisionTransfer59.lean": "633255f840716985357232d2c02ac7106c1c0e800a782ec102f0b88f72128d19",
+    "lean/AuditSEACompiledDivisionTransfer59.lean": "3ee3bff7381b1be544ccc0a4d88d76152bda7ce57951077eb762613c3f8c9104"
+  }
+}
