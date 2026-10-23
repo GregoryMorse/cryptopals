@@ -24,6 +24,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TOOLCHAIN = "leanprover/lean4:v4.35.0-rc3"
 JOBS = 32
+# Linux's native import/interpreter working set differs from the local Windows
+# toolchain: measured 2 GiB failures included one 3 GiB failure, passing at 4 GiB.
+# This is an allocation ceiling on the large build host, not an RSS reservation.
+COMPILER_MEMORY_MIB = 6144
 UTC = timezone.utc  # noqa: UP017 -- the remote bootstrap also supports Python 3.9.
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 DEPENDENCIES = re.compile(
@@ -234,7 +238,8 @@ def compiler_environment(root: Path) -> tuple[dict, Path]:
         "                os.close(fd)\n"
         "                continue\n"
         "            os.set_inheritable(fd, True)\n"
-        "            os.execv(real, [real, *sys.argv[1:]])\n"
+        "            os.execv(real, [real, *sys.argv[1:], "
+        f"'-M', '{COMPILER_MEMORY_MIB}'])\n"
         "        time.sleep(0.1)\n"
         "os.execv(real, [real, *sys.argv[1:]])\n",
         encoding="utf-8",
@@ -260,14 +265,23 @@ def run() -> None:
         "recordedAtUtc": datetime.now(UTC).isoformat(), "passed": False,
         "toolchain": TOOLCHAIN, "platform": platform.platform(),
         "logicalCpus": os.cpu_count(), "compilerConcurrencyLimit": JOBS,
+        "compilerAllocationCapMiB": COMPILER_MEMORY_MIB,
+        "allocationPolicy": (
+            "Remote Linux compiler invocations override configured allocation "
+            "ceilings only; proof options and sources are unchanged. Two "
+            "measured 2 GiB import/interpreter failures included a 3 GiB "
+            "failure that passed at 4 GiB. The 6 GiB ceiling provides headroom "
+            "on this large host; local Lake caps remain unchanged."
+        ),
         "threadsPerCompiler": 2, "localDependencyModules": len(snapshot["modules"]),
         "sourceSnapshotSha256": digest(ROOT / "curve-order59-snapshot.json"),
         "originalConfigurationSha256": digest(ROOT / "lean/lakefile.toml"),
         "focusedConfigurationSha256": digest(ROOT / "lean/lakefile.order59.toml"),
         "configurationScope": (
-            "Complete local dependency closure; retained library options, needs "
-            "and allocation caps unchanged. Only unrelated library registrations "
-            "and default targets are removed in a separate configuration file."
+            "Complete local dependency closure; retained library entries and "
+            "needs unchanged. Unrelated library registrations and default "
+            "targets are removed in a separate configuration file. The Linux "
+            "worker overrides allocation ceilings as recorded separately."
         ),
         "sourceSha256": snapshot["files"], "stages": [],
         "scope": (
@@ -303,7 +317,8 @@ def run() -> None:
         )),
     ])
     result = subprocess.run(
-        [str(lake.with_name("lean")), "-M3072", "CurveOrder59CombinedAudit.lean"],
+        [str(lake.with_name("lean")), f"-M{COMPILER_MEMORY_MIB}",
+         "CurveOrder59CombinedAudit.lean"],
         cwd=ROOT / "lean", env=environment, capture_output=True,
         text=True, encoding="utf-8",
     )
@@ -332,7 +347,9 @@ def run() -> None:
     audit = {
         "recordedAtUtc": datetime.now(UTC).isoformat(), "toolchain": TOOLCHAIN,
         "passed": True, "theorems": len(found), "lakeFreshnessChecked": True,
-        "memoryCapMiB": 3072, "allowedAxioms": sorted(ALLOWED_AXIOMS),
+        "memoryCapMiB": COMPILER_MEMORY_MIB,
+        "allowedAxioms": sorted(ALLOWED_AXIOMS),
+        "allocationPolicy": report["allocationPolicy"],
         "auditFiles": [f"{name}.lean" for name in snapshot["audits"]],
         "additionalNamespace": "Cryptopals.SchoofSplitTermination",
         "auditSourceSha256": {

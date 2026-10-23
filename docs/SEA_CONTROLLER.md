@@ -144,8 +144,10 @@ the unchanged snapshot before and after the build. It uses the pinned
 Mathlib cache, compiles the local proofs from source, checks Lake freshness,
 then audits the exact same 1,632 endpoints. It supports the build host's
 Python 3.9 without changing the proof sources. Thirty-two compiler slots
-limit concurrency; this worker is intended for a host with enough memory
-for those configured per-module allocation caps. Transfer and launch are
+limit concurrency. Its Linux worker uses a 6 GiB allocation ceiling per
+compiler, including the final combined audit, and records that override.
+This is a ceiling, not a reservation; the host must have enough memory.
+Transfer and launch are
 separate explicit steps; preparing the bundle performs no upload.
 
 The bundle retains the original `lakefile.toml` and separately generates
@@ -157,3 +159,11 @@ allocation caps; it changes only the default targets and unrelated library
 registrations. Both configurations and all proof sources are hash-pinned.
 This avoids changing proof inputs to work around an operating-system limit.
 The repository-wide Linux launch issue remains part of the release gate.
+
+The Linux allocation exception is measured rather than assumed:
+`SchoofDivisionSteps` and `SchoofOddVertical` failed at 2 GiB during native
+import/interpreter setup. The former passed at 3 GiB with 2,561,552 KiB
+peak RSS. The latter failed at 3 GiB and passed at 4 GiB with 3,488,396 KiB
+peak RSS. The remote worker gives the complete graph 6 GiB of allocation
+headroom; the original local Lake limits remain unchanged. These limits
+affect resource policy, not theorem premises or accepted axioms.
