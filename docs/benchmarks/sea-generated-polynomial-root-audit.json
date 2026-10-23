@@ -1,0 +1,41 @@
+{
+  "recordedAtUtc": "2026-10-23T14:15:11.041752+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 15,
+  "modules": [
+    {
+      "module": "SEAEtaGeneratedPolynomial59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.25,
+      "auditSeconds": 10.215,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRootSelection59",
+      "theorems": 9,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.961,
+      "auditSeconds": 10.723,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaGeneratedPolynomial59.lean": "059eb0985a7326e39bcfcbdb2c97f1e043990779ef1ef0c2c05258d883a31f4c",
+    "lean/AuditSEAEtaGeneratedPolynomial59.lean": "eadf6730fd8ebe92fdb7b3f27546412e13e2a3f1dbff96ab58da5e5bfeee9a72",
+    "lean/SEAEtaRootSelection59.lean": "e812a91662857c343730a5b9ca9a6b8603c0317e94798de30fd51908220af2b8",
+    "lean/AuditSEAEtaRootSelection59.lean": "7d0e5c9e906002d7315516d0304cf9441b45c6df250a3065d6f52a059e9ca95e"
+  }
+}

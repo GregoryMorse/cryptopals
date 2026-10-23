@@ -1,5 +1,53 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Complete eta generator, polynomial identity and native root data
+
+The proved integer Newton stream now feeds the whole descending j solve.
+Every retained residual is zero, including the positive cells beyond the
+pole degree and the literal finite binary j-series residual sum. The
+integer stream maps to the direct field recurrence under its actual small
+denominator condition. The polynomial-first integer alternative has exact
+Newton division at every cell and sufficient allocated degree windows;
+its rows equal the weighted route. No successful-generation or residual
+receipt is a premise.
+
+The actual low-first stored arrays, reversed Newton rows, trailing-zero
+trimming and modular Horner specialization denote the universal fiber in
+both generator modes. `SEAGeneratedAtkinTrace59` supplies those cells to the
+native cached degree scan and retains the original curve trace, including
+the nonsquare canonical-scale case. This removes its caller-supplied
+coefficient-denotation premise. It still requires the explicit nonzero
+denominator norm; host squarefreeness alone has not established that guard.
+
+The generated nested integer relation is also identified with the entire
+localized norm before j specialization. The proof uses the faithful complex
+embedding and polynomial identity, then reduces to admissible prime fields.
+It consequently covers arbitrary modular partial orders, rather than
+inferring derivative equality from finite-field function values. Source
+monic-gcd roots belong to the generated fiber. Linear/quadratic candidate
+selection covers both signs, removes duplicates without losing roots, and
+handles zero discriminant. The square-root law is an explicit checked API
+input here; this does not yet formalize the Tonelli-Shanks execution.
+
+Forty-four endpoints in seven new pairs have scoped foundational-only
+audits: [29-endpoint generator receipt](benchmarks/sea-integer-generator-audit.json)
+and [15-endpoint polynomial/root receipt](benchmarks/sea-generated-polynomial-root-audit.json).
+Six pairs use 2 GiB; the composed Atkin pair uses 3 GiB after an actual
+2 GiB memory-limit exit. Hosts are unchanged; the earlier 364-case source
+and assembly pins remain regression evidence. Current inventory: 32,315
+public declarations, 17,215 static public matches, 17,340 unique static
+names, 15,100 missing static listings in 115 generated batches and 189
+duplicates. The scoped receipts do not establish a full build/audit pass.
+The fresh focused Python SEA suite passes all 121 tests. All 186 endpoints
+across the ten current completion/generator receipt scopes retain matching
+source hashes and registered memory limits; the 364-case cross-language
+receipt still matches the current host source and tested assembly.
+
+Remaining Challenge 59 boundaries: exceptional/zero-denominator finite
+fibers, finite-characteristic `dj=0` target and B-sign/square-root execution,
+and complete fast-controller/cache/matching/CRT termination. Parent rounds
+16-19 stay open; no further challenge is being advanced.
+
 ## 2026-10-23: General exact integer Newton division, without a success premise
 
 The default weighted integer generator's division gate is now proved.

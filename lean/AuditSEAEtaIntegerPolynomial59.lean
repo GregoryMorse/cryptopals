@@ -1,0 +1,11 @@
+import SEAEtaIntegerPolynomial59
+
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.row_polynomial_degree
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.trace_polynomial_degree
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.row_polynomial_map
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.trace_polynomial_map
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.polynomial_newton_numerator
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.integer_polynomial_newton
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.integer_polynomial_cell
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.polynomial_first_prefix_complete
+#print axioms Cryptopals.SEAEtaIntegerPolynomial59.polynomial_trace_residual_zero

@@ -109,8 +109,17 @@ The following parts of Schoof's general-prime mathematics are proved:
   audits at 2 GiB ([integral norm](benchmarks/sea-integer-series-norm-audit.json),
   [source division](benchmarks/sea-integer-newton-source-audit.json)). The 65
   prior scoped endpoints were rebuilt after the resultant generalization.
-  Native j-extraction/residual/serialization and polynomial-first integration
-  remain distinct obligations; this does not close the full SEA controller.
+  Native j-extraction, every retained residual, serialization and the
+  polynomial-first integer divisions are now composed without a successful
+  construction premise. Both generator modes feed the native Atkin return:
+  [29-endpoint receipt](benchmarks/sea-integer-generator-audit.json).
+  The entire nested integer relation equals the localized norm before j
+  specialization, so its arbitrary modular partials also reduce correctly.
+  Linear/quadratic source-gcd root selection covers both signs and repeated
+  roots: [15-endpoint receipt](benchmarks/sea-generated-polynomial-root-audit.json).
+  These seven pairs use 2 GiB except the composed Atkin theorem, which uses
+  3 GiB after a measured 2 GiB failure. Exceptional/zero-denominator fibers,
+  square-root execution and full fast-controller integration remain open.
 - The `dj=0` proposal's fourth-weight formula now includes the second
   j-partial. Eleven new endpoints prove its actual implicit/Ramanujan
   derivation and generated quotient coefficient at 2 GiB. A nonlinear-j

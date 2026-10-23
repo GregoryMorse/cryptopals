@@ -1,0 +1,6 @@
+import SEAEtaIntegerFieldBridge59
+
+#print axioms Cryptopals.SEAEtaIntegerFieldBridge59.weighted_term_map_bounded
+#print axioms Cryptopals.SEAEtaIntegerFieldBridge59.integer_source_matches_field
+#print axioms Cryptopals.SEAEtaIntegerFieldBridge59.integer_source_matches_characteristic_zero
+#print axioms Cryptopals.SEAEtaIntegerFieldBridge59.integer_source_matches_prime_field

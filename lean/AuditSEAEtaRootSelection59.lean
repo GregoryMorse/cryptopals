@@ -1,0 +1,11 @@
+import SEAEtaRootSelection59
+
+#print axioms Cryptopals.SEAEtaRootSelection59.source_gcd_root_iff
+#print axioms Cryptopals.SEAEtaRootSelection59.frobenius_gcd_roots
+#print axioms Cryptopals.SEAEtaRootSelection59.linear_root_iff
+#print axioms Cryptopals.SEAEtaRootSelection59.quadratic_roots_iff
+#print axioms Cryptopals.SEAEtaRootSelection59.quadratic_candidates_bound
+#print axioms Cryptopals.SEAEtaRootSelection59.quadratic_zero_discriminant_singleton
+#print axioms Cryptopals.SEAEtaRootSelection59.selected_generated_root
+#print axioms Cryptopals.SEAEtaRootSelection59.selected_linear_generated_root
+#print axioms Cryptopals.SEAEtaRootSelection59.selected_quadratic_generated_root

@@ -1,0 +1,5 @@
+import SEAGeneratedAtkinTrace59
+
+#print axioms Cryptopals.SEAGeneratedAtkinTrace59.source_j_cast
+#print axioms Cryptopals.SEAGeneratedAtkinTrace59.generated_original_fiber
+#print axioms Cryptopals.SEAGeneratedAtkinTrace59.generated_fast_order_retains_actual_trace

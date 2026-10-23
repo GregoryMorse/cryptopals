@@ -1,0 +1,8 @@
+import SEAEtaGeneratedPolynomial59
+
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.integer_relation_specialization
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.integer_relation_localized
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.integer_relation_prime_map
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.as_bivariate_map
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.integer_bivariate_prime_map
+#print axioms Cryptopals.SEAEtaGeneratedPolynomial59.generated_modular_partials

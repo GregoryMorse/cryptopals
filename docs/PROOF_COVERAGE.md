@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,271 explicit public theorem and lemma declarations**
+2026-10-23 found **32,315 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,296 unique names, of which 17,171
+The existing `Audit*.lean` files list 17,340 unique names, of which 17,215
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,658 local Lean files, including the copied
+The inventory also scans 9,672 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,23 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 48 further endpoints in eleven
+The latest Challenge 59 checkpoint checks 44 further endpoints in seven
+source/audit pairs. Both actual generator modes pass through complete
+j extraction, all retained residuals, row reversal/trimming and modular
+Horner serialization. The polynomial-first integer divisions and degree
+windows are proved. The complete generated nested relation equals the
+localized norm before specializing j, including arbitrary modular partials.
+Linear/quadratic root selection preserves both signs and the repeated-root
+case; selected source-gcd roots belong to that actual fiber. The composed
+Atkin theorem consumes the generated cells without a denotation premise.
+See the [29-endpoint generator receipt](benchmarks/sea-integer-generator-audit.json)
+and [15-endpoint polynomial/root receipt](benchmarks/sea-generated-polynomial-root-audit.json).
+Six pairs pass at 2 GiB; the composed Atkin pair needs 3 GiB after a measured
+2 GiB exit. All audited transitive dependencies are foundational only.
+The nonzero denominator norm, exceptional targets, square-root execution
+and full fast controller remain open. This is not a full repository gate.
+
+The preceding Challenge 59 checkpoint checks 48 further endpoints in eleven
 source/audit pairs. The cyclic norm over integer power series supplies the
 whole integral coefficient stream and its exact phase support. Newton's
 identities then prove acceptance of every retained default weighted

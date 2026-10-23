@@ -1,0 +1,9 @@
+import SEAEtaIntegerExtraction59
+
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.integer_coefficients_match_field
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.integer_extraction_matches_field
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.integer_extracted_row_matches_polynomial
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.integer_normalized_cell
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.integer_retained_residual_zero
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.field_retained_residual_zero
+#print axioms Cryptopals.SEAEtaIntegerExtraction59.literal_integer_residual_zero

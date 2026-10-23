@@ -1,0 +1,8 @@
+import SEAEtaGeneratedRows59
+
+#print axioms Cryptopals.SEAEtaGeneratedRows59.integer_row_maps_to_polynomial_coeff
+#print axioms Cryptopals.SEAEtaGeneratedRows59.integer_row_eq_polynomial_first
+#print axioms Cryptopals.SEAEtaGeneratedRows59.integer_row_cast_eq_field_row
+#print axioms Cryptopals.SEAEtaGeneratedRows59.assembled_integer_fiber_eq_universal
+#print axioms Cryptopals.SEAEtaGeneratedRows59.serialized_integer_fiber
+#print axioms Cryptopals.SEAEtaGeneratedRows59.generated_cells_denote_fiber
