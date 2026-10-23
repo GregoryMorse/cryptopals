@@ -93,6 +93,7 @@ AUDITS = (
     "AuditSEAEtaCoefficientNaturality59",
     "AuditSEAEtaIntegralTrace59",
     "AuditSEAEtaUniversalNewton59",
+    "AuditSEAEtaPolynomialNewtonLoop59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

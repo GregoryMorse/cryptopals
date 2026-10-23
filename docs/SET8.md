@@ -1,5 +1,16 @@
 # Set 8 implementation and proof scope
 
+**Polynomial source-loop norm (2026-10-23):**
+[`SEAEtaPolynomialNewtonLoop59`](../lean/SEAEtaPolynomialNewtonLoop59.lean)
+proves every finite low-first array cell of polynomial Newton recovery,
+the source sum reindexing and the degree bounds that make truncation
+exact. Its full fiber is the universal norm construction. The complex
+fiber is the actual eta norm; the admissible prime-field fiber is the
+same integral specialization. All thirteen endpoints pass
+foundational-only audits at 2 GiB. General equality with the default
+weighted-series order and finite-field kernel/Frobenius transfer remain
+open, along with the later SEA integration gates.
+
 **Integral norm construction (2026-10-23):** The manual eta arithmetic
 now has arbitrary coefficient-map proofs; its complex trace coefficients
 are the finite integer j-polynomials. `SEAEtaUniversalNewton59` constructs

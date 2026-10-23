@@ -1,5 +1,28 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Finite polynomial-Newton arrays compute the universal norm
+
+`SEAEtaPolynomialNewtonLoop59` proves the exact native stage/sum
+reindexing and every retained array coefficient of the new polynomial
+Newton route. The source pole weights are superadditive, so the proved
+polynomial degree bounds show that each allocated array loses no term.
+Its low-first trace cells have the correct descending extraction index,
+including cells outside the allocated degree.
+
+The complete host fiber equals `SEAEtaUniversalNewton59.fiber`. Over C
+it is the actual eta-conjugate product for every analytic parameter; over
+ZMod p, with `ell+1<p`, the source loop is an integral specialization of
+the same universal relation. No proposed norm, independent coefficient
+table or desired result is an input to these endpoints. All thirteen
+public endpoints and their focused axiom audit pass at 2 GiB using only
+foundational axioms.
+
+This closes the new polynomial-order array-to-norm subgate. The default
+weighted-series order still needs a general commutation proof; its current
+parity checks remain regression evidence. The actual finite-field cyclic
+kernel interpretation and Frobenius law remain open, followed by the
+exception/rejection, Atkin and fast-controller integrations.
+
 ## 2026-10-23: One integral Newton relation for characteristic zero and finite fields
 
 `SEAEtaCoefficientNaturality59` proves that the actual finite eta

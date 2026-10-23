@@ -199,9 +199,18 @@ not add rows to the parent-round totals:
    foundational-only audits at 2 GiB. The Python/C# polynomial-Newton
    alternative agrees with weighted-series Newton in 28 level/ring cases;
    243 focused Python tests and 36 complete fast SEA executions pass.
-   Next connect the finite polynomial-array loop to this universal norm
-   and transfer the actual kernel interpretation, not only coefficient
-   arithmetic, to characteristic p with Frobenius compatibility. The accepted/rejected finite-field paths still
+   **The polynomial-Newton array loop is now connected to that norm:**
+   `SEAEtaPolynomialNewtonLoop59` proves the exact source inner-sum
+   reindexing, the retained degree bounds and every finite array cell. The
+   complete specialized host fiber equals the universal Newton fiber.
+   Its complex version is the actual eta norm, while its admissible
+   prime-field version is the integral specialization. All thirteen
+   endpoints pass foundational-only audits at 2 GiB. The general equality
+   of the default weighted-series order to this polynomial order still
+   needs its formal commutation proof; current cross-language/ring parity
+   is regression evidence. Transfer the actual kernel interpretation, not
+   only coefficient arithmetic, to characteristic p with Frobenius
+   compatibility. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;

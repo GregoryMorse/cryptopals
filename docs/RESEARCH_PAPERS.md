@@ -1,5 +1,18 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Source polynomial-Newton norm (Challenge 59, 2026-10-23).**
+`SEAEtaPolynomialNewtonLoop59` proves the actual stage/convolution
+reindexing, finite low-first cells, pole-weight degree bounds and complete
+host fiber for the polynomial Newton order. Its source fiber equals the
+universal norm construction: the complex eta-conjugate product in
+characteristic zero and the same integral specialization in an admissible
+prime field. All thirteen endpoints pass foundational-only audits at
+2 GiB. The degree bounds justify truncation rather than merely checking
+sample coefficients. A general weighted-series/polynomial-order
+commutation theorem and the finite-field cyclic-kernel/Frobenius
+interpretation remain open; observed cross-route parity does not prove
+either claim.
+
 **Integral universal eta norm (Challenge 59, 2026-10-23).**
 The complex analytic trace coefficients now have a proved finite integer
 j-polynomial construction in `SEAEtaIntegralTrace59`, using the arbitrary
