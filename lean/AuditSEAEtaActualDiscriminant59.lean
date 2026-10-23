@@ -1,0 +1,9 @@
+import SEAEtaActualDiscriminant59
+
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.source_eta_power
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.eta_twentyfour_nat_shift
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.source_curve_discriminant
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.source_discriminant_ratio
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.exceptional_quotient_discriminant
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.eta_conjugate_power_eq_actual_discriminant_ratio
+#print axioms Cryptopals.SEAEtaActualDiscriminant59.actual_discriminant_cross

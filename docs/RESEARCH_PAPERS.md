@@ -1,5 +1,22 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**SEA normalization/distribution (Challenge 59, 2026-10-23).**
+`SEAEtaActualDiscriminant59` proves the exact characteristic-zero identity
+`etaConjugate^gcd(12,ell-1) = Delta(quotient)/Delta(source)` for all indexed
+cyclic quotients, including the Fricke `ell^12` factor. The source's period
+normalization contributes `(2*pi)^12`, which cancels from the final
+polynomial identity. `SEAComplexLatticeDistribution59` justifies the finite
+coset decomposition of absolutely convergent lattice Eisenstein sums and
+computes their fourth/sixth power sums from Weierstrass derivatives.
+`SEAComplexIndexedDistribution59` identifies each coset with an actual
+source-curve kernel point and proves the quotient's classical finite Vélu
+coefficient formulas. Its exact index and finite enumeration are derived,
+not supplied as geometric hypotheses. All 29 endpoints pass focused
+foundational-only axiom audits under 2 GiB. The general-prime
+finite-characteristic eta norm is still open: the power identity loses
+root-of-unity information, and the normalized algebraic quotient/eta
+derivative target and integral specialization must still be connected.
+
 **SEA kernel geometry (Challenge 59, 2026-10-23).** Actual odd cyclic
 x-kernels now have proved generator independence, coefficient naturality,
 exact Frobenius periods and prime-field descent iff subgroup stability in

@@ -121,6 +121,17 @@ not add rows to the parent-round totals:
    supply reduction of the isogeny interpretation to characteristic `p`.
    Distinctness is required only on the host's accepted squarefree fibers;
    repeated/exceptional fibers must follow their explicit rejected branches.
+   **Closed characteristic-zero components, 2026-10-23:**
+   `SEAEtaActualDiscriminant59` proves the actual quotient/source
+   discriminant ratio, its exact source-selected eta exponent and Fricke
+   `ell^12` scaling. `SEAComplexLatticeDistribution59` proves the absolutely
+   convergent lattice-to-finite-coset distribution, and
+   `SEAComplexIndexedDistribution59` identifies those cosets with the actual
+   curve kernel and proves the target's finite Vélu `a4`/`a6` sums. All 29
+   new endpoints pass focused foundational-only audits at 2 GiB. The
+   power/discriminant identity alone does not determine the eta value:
+   finish the normalized algebraic quotient/eta-target identification and
+   integral reduction with Frobenius compatibility. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.

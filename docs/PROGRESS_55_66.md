@@ -1,5 +1,41 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual eta discriminants and finite lattice/kernel distribution
+
+`SEAEtaActualDiscriminant59` proves that each analytic eta conjugate to
+the exact exponent `gcd(12, ell-1)` equals the discriminant ratio of its
+actual indexed quotient and source curves. The source period normalization
+is `(2*pi)^12`; the exceptional quotient contributes exactly `ell^12`.
+The final cross-multiplied identity has no quotient denominator or analytic
+normalization constant left. This is proved over the complex numbers.
+
+`SEAComplexLatticeDistribution59` constructs the lattice/coset bijection,
+justifies reindexing the absolutely convergent Eisenstein sums, and derives
+the fourth/sixth inverse-power sums from actual Weierstrass derivatives.
+It proves the complete finite `g2`/`g3` quotient formulas, including the
+identity coset's contribution; no unexplained distribution formula is a
+premise.
+
+`SEAComplexIndexedDistribution59` supplies every indexed prime quotient's
+inclusion and exact coset cardinality from the proved superlattice
+classification. Its additive equivalence identifies those cosets with the
+actual source-curve kernel points, with the exact Weierstrass x-coordinate.
+Reindexing gives the normalized target's classical finite Vélu formulas:
+`a4' = a4 - 5*sum(3*x(P)^2+a4)` and
+`a6' = a6 - 7*sum(5*x(P)^3+3*a4*x(P)+2*a6)` over nonzero kernel points.
+The finite kernel enumeration is constructed from the coset equivalence.
+
+All 29 public endpoints compile and their three focused axiom audits contain
+only the foundational axioms. Every new module passes the 2 GiB cap. Lake
+targets and the focused source audit script include the new modules.
+This closes concrete characteristic-zero normalization/distribution pieces
+of rounds 16–17. It does **not** identify the finite-characteristic eta
+fiber with the actual isogeny norm. In particular, a power/discriminant
+identity cannot choose the eta value among its roots of unity. The remaining
+work must connect the normalized algebraic quotient and eta derivative
+target formulas, then establish integral specialization/Frobenius compatibility.
+The Atkin handoff and explicitly fast SEA controller remain open.
+
 ## 2026-10-23: Actual cyclic-kernel Frobenius, descent and signed eigenvalues
 
 `SEACyclicKernelFrobenius59` proves the x-coordinate fiber property for

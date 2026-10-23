@@ -1,5 +1,21 @@
 # Set 8 implementation and proof scope
 
+**Eta quotient normalization (2026-10-23):**
+[`SEAEtaActualDiscriminant59`](../lean/SEAEtaActualDiscriminant59.lean)
+proves the actual indexed quotient/source discriminant ratio to the exact
+source-selected eta exponent, including exceptional `ell^12` scaling.
+[`SEAComplexLatticeDistribution59`](../lean/SEAComplexLatticeDistribution59.lean)
+proves lattice-to-finite-coset Eisenstein distribution and the fourth/sixth
+power-sum formulas.
+[`SEAComplexIndexedDistribution59`](../lean/SEAComplexIndexedDistribution59.lean)
+identifies those cosets with actual source-curve kernel points and proves
+the quotient target's finite Vélu `a4` and `a6` formulas. Its exact prime
+index and finite enumeration are derived. All 29 new endpoints compile
+and pass foundational-only axiom audits at 2 GiB. These are
+characteristic-zero statements. Normalized algebraic quotient/eta-target
+identification, integral reduction, and the finite-field eta norm remain
+open; the discriminant power identity alone does not choose an eta root.
+
 **Actual SEA kernel geometry (2026-10-23):**
 [`SEACyclicKernelFrobenius59`](../lean/SEACyclicKernelFrobenius59.lean)
 proves that an odd cyclic subgroup's monic x-kernel determines the subgroup,
