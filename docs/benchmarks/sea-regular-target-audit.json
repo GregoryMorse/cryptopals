@@ -1,0 +1,116 @@
+{
+  "recordedAtUtc": "2026-10-23T16:23:03.858191+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 40,
+  "modules": [
+    {
+      "module": "SEAEtaRegularFourth59",
+      "theorems": 10,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.841,
+      "auditSeconds": 8.977,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRegularFourthAnalytic59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.805,
+      "auditSeconds": 10.145,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldJet59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.727,
+      "auditSeconds": 9.046,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldJetAnalytic59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.055,
+      "auditSeconds": 9.626,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaCanonicalConnection59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.63,
+      "auditSeconds": 10.875,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaTargetFourthDerivative59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.477,
+      "auditSeconds": 11.698,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaCanonicalRegularTarget59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.366,
+      "auditSeconds": 11.951,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaRegularFourth59.lean": "8c5a0ac6ec358500204301c3a2b0f0e64c435eb70d88a6f8c743ea32069c9e1e",
+    "lean/AuditSEAEtaRegularFourth59.lean": "0aacea5d73c96deaae09295e9c5d6fd9e1bc1fcb66357bda303f85778f24e6fe",
+    "lean/SEAEtaRegularFourthAnalytic59.lean": "877d3944023748de4abb571718eb1cf4f082b63ff1ae2941f1c442b28b04e907",
+    "lean/AuditSEAEtaRegularFourthAnalytic59.lean": "7a50d00b4aced63ef54a06307bf6d59c3d7a36fcf7abb68793690d95953b3915",
+    "lean/SEAFieldJet59.lean": "2030aad3b66fe72c9bb10e28541d9a834235afdaaf30906f3b596fe4232789b8",
+    "lean/AuditSEAFieldJet59.lean": "a6f4526df2ba1366f76aa68ccb8cb0969d7b76d3c79b436fa0521b0692a759ee",
+    "lean/SEAFieldJetAnalytic59.lean": "2e2d771f1a1eddfac6f735e5ddbc56fc830772fa5c7d5456986d48ebd6d85e66",
+    "lean/AuditSEAFieldJetAnalytic59.lean": "4291386a3c1e725754ebec843ff0285d20e8399e46272e371329270dee6a303d",
+    "lean/SEAEtaCanonicalConnection59.lean": "8435bd71d5c0d90f3a6466fb2fb145c17ed4098ced7e52b5f60d49eab1a14c65",
+    "lean/AuditSEAEtaCanonicalConnection59.lean": "bbe81188978f1a457a7ed53e1c95e7be2cc112ec2760b9fa5e99cd559898a704",
+    "lean/SEAEtaTargetFourthDerivative59.lean": "c3a925fb7eda726ce66d780a772a592110df49d80bad75e28fb7278f1e6dd591",
+    "lean/AuditSEAEtaTargetFourthDerivative59.lean": "ec188c0b7bdfc19449ff7ee80ab3212020032a13c7e3a8c52cad1d1c430322ac",
+    "lean/SEAEtaCanonicalRegularTarget59.lean": "64ddb3bb7ec98fd185905792fc9a8627784d540b5fa2f9325db6c4cfa5b008e7",
+    "lean/AuditSEAEtaCanonicalRegularTarget59.lean": "4bb4f38a38251431d3e5d00e70cdf9f8c3f16bc4183a7063caff00c473aa2975"
+  }
+}

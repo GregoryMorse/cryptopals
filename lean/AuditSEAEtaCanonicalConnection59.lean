@@ -1,0 +1,10 @@
+import SEAEtaCanonicalConnection59
+
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.scale_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.canonical_four_scaled
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.canonical_six_scaled
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.canonical_four_j
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.scale_regular
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.scale_q_derivative
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.canonical_connection
+#print axioms Cryptopals.SEAEtaCanonicalConnection59.canonical_j_derivative

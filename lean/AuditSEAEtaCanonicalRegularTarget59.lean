@@ -1,0 +1,7 @@
+import SEAEtaCanonicalRegularTarget59
+
+#print axioms Cryptopals.SEAEtaCanonicalRegularTarget59.actual_fourth
+#print axioms Cryptopals.SEAEtaCanonicalRegularTarget59.locally_actual_fourth
+#print axioms Cryptopals.SEAEtaCanonicalRegularTarget59.actual_fourth_derivative
+#print axioms Cryptopals.SEAEtaCanonicalRegularTarget59.actual_signed_sixth
+#print axioms Cryptopals.SEAEtaCanonicalRegularTarget59.generated_signed_sixth

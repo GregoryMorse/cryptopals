@@ -1,0 +1,7 @@
+import SEAEtaRegularFourthAnalytic59
+
+#print axioms Cryptopals.SEAEtaRegularFourthAnalytic59.implicit_product_derivative
+#print axioms Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_difference
+#print axioms Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_serre_difference
+#print axioms Cryptopals.SEAEtaRegularFourthAnalytic59.actual_regular_fourth_target
+#print axioms Cryptopals.SEAEtaRegularFourthAnalytic59.generated_regular_fourth_target

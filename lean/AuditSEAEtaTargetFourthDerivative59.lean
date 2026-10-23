@@ -1,0 +1,5 @@
+import SEAEtaTargetFourthDerivative59
+
+#print axioms Cryptopals.SEAEtaTargetFourthDerivative59.target_e4_regular
+#print axioms Cryptopals.SEAEtaTargetFourthDerivative59.target_e4_q_derivative
+#print axioms Cryptopals.SEAEtaTargetFourthDerivative59.normalized_target_e4_q_derivative

@@ -355,6 +355,14 @@ not add rows to the parent-round totals:
    target identification. The prior 36 full fast
    SEA executions and 245 focused Python tests remain unchanged-source
    regression evidence. Parent 17 stays open.
+   **Regular signed analytic target is now closed.** The 40-endpoint
+   [regular-target audit](benchmarks/sea-regular-target-audit.json) proves
+   the actual fourth-weight quotient at `dj=0` and a signed sixth-weight
+   quotient without a dual-partial or target-form inverse. Canonical
+   normalization makes its derivative rational in eta and j. All seven
+   source/audit pairs pass at 2 GiB. The literal program identification,
+   finite-field kernel/discriminant transfer and controller composition
+   remain open; see [the formulas and exact scope](SEA_REGULAR_TARGET.md).
 6. **18: guarded fast Atkin integration (closed).**
    `SEAOriginalAtkinTrace59.original_fast_order_retains_actual_trace`
    composes the complete actual eta geometry, cached literal source order,

@@ -1,0 +1,12 @@
+import SEAEtaRegularFourth59
+
+#print axioms Cryptopals.SEAEtaRegularFourth59.difference_of_weighted_identity
+#print axioms Cryptopals.SEAEtaRegularFourth59.difference_nonzero
+#print axioms Cryptopals.SEAEtaRegularFourth59.generic_e0_rewritten
+#print axioms Cryptopals.SEAEtaRegularFourth59.generic_fourth_eq_regular
+#print axioms Cryptopals.SEAEtaRegularFourth59.serre_difference_of_weighted_derivative
+#print axioms Cryptopals.SEAEtaRegularFourth59.fourth_from_ramanujan
+#print axioms Cryptopals.SEAEtaRegularFourth59.fourth_at_zero_j_partial
+#print axioms Cryptopals.SEAEtaRegularFourth59.difference_scale
+#print axioms Cryptopals.SEAEtaRegularFourth59.serre_difference_scale
+#print axioms Cryptopals.SEAEtaRegularFourth59.fourth_scale
