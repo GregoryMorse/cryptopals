@@ -1,5 +1,22 @@
 # End-to-end proof status
 
+**Challenge 59 complete Schoof/SEA closure (2026-10-23).** All seven
+rounds 13–19 in `REMAINING_GAPS.md` are closed under the agreed
+mathematical/algorithmic scope. `SEAFastNativeCount59.count_correct`
+selects its prime prefix and bounded manual point list, evaluates both
+generated SEA branches and exact fallback, performs complete bounded
+matching and finite ambiguity refinement, and returns actual cardinality.
+The theorem has no proposed order, successful matching or ordinary-curve
+premise. Both backends and generation routes are covered, including zero
+matching budget. The wrong-or-no-order event is empty and its explicit
+probability is at most `2^-128`. The final 68 controller endpoints pass
+standard-only axiom audits at 2 GiB for arithmetic and 3 GiB for composed
+imports. All 16 published fast runs, 36 small/31-bit runs and 122 focused
+Python tests pass. See [the exact source/proof map](SEA_CONTROLLER.md).
+The dated intermediate statements below retain their historical scopes;
+their earlier open Challenge 59 gates are superseded by this closure.
+The full repository build/generated-audit gate remains open.
+
 **Challenge 59 memoization and complete residue reports (2026-10-23).**
 `SchoofMemoizedRecurrence` proves a depth-first memo evaluator correct for
 every decreasing dependency recurrence and every valid initial cache.
@@ -17,9 +34,9 @@ curve over the published field; the report also has no wrong-answer or
 mathematical-exhaustion outcome. No OS wall-clock/RAM theorem is claimed.
 The memo core compiles at 2 GiB; the combined geometry/report requires the
 documented 3 GiB cap. No successful scan, expected residue, or curve order is
-an input. General eta specialization and current published host-resource
-receipts are separate open gates; no SEA completeness claim follows from
-these Schoof proofs.
+an input. General eta specialization and the current published host
+receipts have since been completed separately; the complete SEA result
+is the endpoint described above, rather than a consequence of Schoof alone.
 
 **Repository-wide audit coverage (2026-10-22).** The corrected
 [`check_proofs.py`](../scripts/check_proofs.py) gate accepts duplicate static

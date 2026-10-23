@@ -1,0 +1,7 @@
+import SEAControllerObservations59
+
+#print axioms Cryptopals.SEAControllerObservations59.raw_member_retains
+#print axioms Cryptopals.SEAControllerObservations59.collect_completes
+#print axioms Cryptopals.SEAControllerObservations59.exact_value_correct
+#print axioms Cryptopals.SEAControllerObservations59.ready_from_same_ells
+#print axioms Cryptopals.SEAControllerObservations59.refined_retains

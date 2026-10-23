@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,367 explicit public theorem and lemma declarations**
+2026-10-23 found **32,558 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,392 unique names, of which 17,267
+The existing `Audit*.lean` files list 17,583 unique names, of which 17,458
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,692 local Lean files, including the copied
+The inventory also scans 9,784 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,21 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 13 further endpoints in four
+The final Challenge 59 controller checkpoint checks 68 endpoints in eleven
+source/audit pairs: [27 arithmetic endpoints](benchmarks/sea-controller-core-audit.json)
+at 2 GiB and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json)
+at 3 GiB inherited from their geometry imports. Every transitive dependency
+is foundational only. These identify computed points and observations,
+derive the full matching/CRT conditions, prove finite exact refinement,
+and return actual curve cardinality with zero wrong-or-no-order probability.
+All Challenge 59 rounds 13–19 are closed under the algorithmic scope;
+[the source/proof map](SEA_CONTROLLER.md) states its limits. All source pins
+and target caps across the final 429-endpoint focused receipt group match.
+The full repository-generated gate is still incomplete. The historical
+checkpoints below retain the open-gate wording from their dates; those
+Challenge 59 obligations are superseded by the final endpoints.
+
+The preceding Challenge 59 checkpoint checks 13 further endpoints in four
 source/audit pairs. Checked rational-expression evaluation over a quotient
 supplies every field inverse guard at every geometric root. Quotient units
 are exactly polynomial coprimality; the completed eta splitting then proves

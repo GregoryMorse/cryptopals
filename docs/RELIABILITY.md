@@ -10,6 +10,19 @@ total-failure theorem is conditional on the explicit, empirically supported
 `H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
 are not claimed as proved.
 
+Challenge 59's complete manual Schoof and fast SEA counting models now
+have **zero** wrong-order or mathematical no-order probability over prime
+fields and smooth curves. `SEAFastNativeCount59.count_correct` includes
+the automatic prime prefix and bounded manual point scan, both generated
+SEA branches, whole-fiber unit guards, manual CRT/matching and finite exact
+refinement. Point-search and matching-budget exhaustion hand off to exact
+completion; they are not assumed improbable. `SEAFastReliability59` proves
+the failure event empty and its probability at most `2^-128` for any law
+of valid optimization choices. Published field primality is independently
+certified. Arbitrary external input primality validation and machine/OS
+resource failure are outside that mathematical counting statement.
+See [the proof map and validation receipts](SEA_CONTROLLER.md).
+
 The [direct RC4 score-moment checkpoint](RC4_SCORE_MOMENTS.md) proves
 `Pr[fresh qualification accepts AND wrong or missing margin] < 2^-128`
 without assuming historical table accuracy. A second profile bounds

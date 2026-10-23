@@ -1,0 +1,8 @@
+import SEAFastNativeCount59
+
+#print axioms Cryptopals.SEAFastNativeCount59.scan_points_length
+#print axioms Cryptopals.SEAFastNativeCount59.matching_points_length
+#print axioms Cryptopals.SEAFastNativeCount59.count_correct
+#print axioms Cryptopals.SEAFastNativeCount59.zero_budget_completes
+#print axioms Cryptopals.SEAFastNativeCount59.native_backends_agree
+#print axioms Cryptopals.SEAFastNativeCount59.native_failure_probability_zero

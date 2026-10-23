@@ -1,5 +1,46 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Challenge 59 Schoof and SEA fully closed
+
+All seven Challenge 59 parent rows 13–19 are closed under the agreed
+mathematical/algorithmic scope. The final
+`SEAFastNativeCount59.count_correct` selects the actual prime prefix,
+constructs its bounded point list using the manual square-root program,
+evaluates generated Elkies and guarded cached Atkin observations with
+exact source fallback, and returns the actual curve cardinality.
+No trace/order, successful match, accepted-root receipt, supplied point
+list or ordinary-curve assumption is an input.
+
+The controller proofs derive every composite CRT inverse, prime partition,
+signed representative and true full-point collision. Additional point
+filters preserve the true trace. A budget-aborted partial scan cannot
+supply a uniqueness certificate. The descending-ambiguity refinement
+schedule reaches its own complete singleton state, whose unchanged prime
+product exceeds twice the Hasse bound. Thus the first-return scan completes
+even at zero matching budget or after empty/exhausted point search.
+The failure event, including both wrong and no answer, is empty; the
+explicit probability theorem is at most `2^-128` for any distribution of
+valid optimization choices.
+
+The final [27 arithmetic endpoints](benchmarks/sea-controller-core-audit.json)
+and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json)
+pass standard-only axiom audits. Arithmetic uses 2 GiB; the six composed
+pairs use 3 GiB inherited from their geometry dependencies. All 16
+published fast Python/C# counts pass across four independently certified
+128-bit curves and both generation modes, with Elkies and Atkin both
+contributing. The 36 small/31-bit counts and 122 focused Python tests pass.
+The final 429-endpoint receipt group's hashes, Lake caps and audit
+registrations match. See [the complete source/proof map](SEA_CONTROLLER.md).
+
+The fresh inventory reports 32,558 public declarations, 17,458 static
+public matches, 17,583 unique static names, 15,100 names requiring 115
+generated batches, 189 repeated listings and 9,784 scanned local Lean
+files without unproved markers. This remains a focused closure: the full
+repository-generated audit is not green. The queue now has 53 rows:
+19 closed, four superseded and 30 open. No work on later challenges is
+included in this closure. Historical open-gate statements below are
+superseded by this checkpoint.
+
 ## 2026-10-23: Guarded fast Atkin closed through the actual eta quotient
 
 Both native Atkin entry points now enforce the previously missing inverse

@@ -1,0 +1,36 @@
+{
+  "recordedAtUtc": "2026-10-23T18:29:38.786058+00:00",
+  "scope": "Focused Challenge 59 closure; not a complete repository-generated audit",
+  "passed": true,
+  "leanToolchain": "leanprover/lean4:v4.35.0-rc3",
+  "controllerTheorems": 68,
+  "closingReceiptGroupTheorems": 429,
+  "sourcePinsAndTargetCapsMatch": true,
+  "pythonFocusedTests": 122,
+  "smallAnd31BitHostExecutions": 36,
+  "published128BitHostExecutions": 16,
+  "globalInventory": {
+    "publicDeclarations": 32558,
+    "staticPublicMatches": 17458,
+    "uniqueStaticNames": 17583,
+    "missingStaticListings": 15100,
+    "generatedBatchesRequired": 115,
+    "redundantStaticListings": 189,
+    "localLeanFilesScanned": 9784,
+    "unprovedMarkersFound": false,
+    "fullGeneratedAuditPassed": false
+  },
+  "challenge59OpenParentRows": 0,
+  "remainingQueue": {
+    "totalRows": 53,
+    "closed": 19,
+    "superseded": 4,
+    "open": 30
+  },
+  "receipts": [
+    "sea-controller-core-audit.json",
+    "sea-fast-controller-audit.json",
+    "sea-published-host-routes.json",
+    "sea-host-routes.json"
+  ]
+}

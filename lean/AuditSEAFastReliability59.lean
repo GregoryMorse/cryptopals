@@ -1,0 +1,6 @@
+import SEAFastReliability59
+
+#print axioms Cryptopals.SEAFastReliability59.failure_event_empty
+#print axioms Cryptopals.SEAFastReliability59.failure_probability_zero
+#print axioms Cryptopals.SEAFastReliability59.engineering_failure_bound
+#print axioms Cryptopals.SEAFastReliability59.automatic_controller_schedule_bound

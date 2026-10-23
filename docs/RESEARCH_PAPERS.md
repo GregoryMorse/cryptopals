@@ -1,7 +1,27 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-**Current Challenge 59 proof scope (2026-10-23).** Schoof/SEA remains the
-active research gate. The detailed dated construction history is in
+**Current Challenge 59 proof scope (2026-10-23): closed.** All seven
+Schoof/SEA rows 13–19 are discharged under the agreed mathematical and
+algorithmic scope. The complete fast endpoint is
+[`SEAFastNativeCount59.count_correct`](../lean/SEAFastNativeCount59.lean):
+computed bounded points, selected prime prefix, generated-root Elkies,
+guarded cached Atkin, actual manual Schoof fallback, CRT matching,
+ambiguity refinement, finish guards and actual cardinality. Its wrong-or-no-order
+event is empty over prime fields and smooth curves. Neither a successful
+optimization nor an empirical point-distribution hypothesis is assumed.
+Both generation modes and host backends are included. The final 68
+controller endpoints have standard-only axiom dependencies; arithmetic
+pairs use 2 GiB and composed geometry/controller pairs use 3 GiB.
+All 16 published fast counts and 36 small/31-bit counts agree across hosts
+and with independent certified orders/Schoof; 122 focused Python tests pass.
+See [the complete source/proof map and limits](SEA_CONTROLLER.md).
+
+The construction milestones below retain their earlier conditional scope;
+their mentions of remaining Challenge 59 gates are historical, superseded
+by this closure. They are not additional current obligations. AST/compiler
+verification and complete machine bit-cost/resource proofs are outside the
+agreed algorithmic scope. The full repository-generated audit remains open.
+The detailed dated construction history is in
 [the execution ledger](PROGRESS_55_66.md); the current obligations are in
 [the remaining-gap queue](REMAINING_GAPS.md).
 
@@ -254,35 +274,28 @@ The following parts of Schoof's general-prime mathematics are proved:
   subroutine has zero modeled wrong-answer or exhaustion probability
   within that finite budget; the full fast SEA path remains a separate gate.
 
-The remaining research obligations are specific:
+The former Challenge 59 research obligations are now all discharged:
 
-1. Prove injectivity/surjectivity of the accepted finite-field eta-root/
-   kernel map and thus the full eta norm identity. Generic actual subgroup
-   Frobenius, scalar closure, root-to-cyclic-kernel classification and
-   native inverse-witness refinement are closed.
-2. Finish the exceptional branch's sign/square-root completeness,
-   denominator rejection and fallback paths,
-   general integer Newton division acceptance, and accepted/rejected
-   source integration. Direct original-host reconstruction and native
-   inverse acceptance, complete signed retry and restart budget are now
-   closed. Finish root/data generation. Direct-convolution/ODE
-   correspondence is closed.
-3. Derive the actual Atkin trace-set inclusion and fast-controller
-   cache/matching/CRT/termination from those geometric results. Checking
-   every fast observation by Schoof does not prove the fast branches.
+1. The accepted finite-field eta-root/kernel bijection, localized norm
+   identity, actual Frobenius action and whole-fiber acceptance domain.
+2. The regular signed exceptional target, original-curve kernel, complete
+   selected-root retry, denominator rejection, manual square-root branches,
+   and actual integer/field generation.
+3. The actual guarded Atkin inclusion and complete fast controller:
+   cache, matching, manual CRT, finite exact refinement and total recovery.
+   Fast observation soundness uses its own geometry, rather than checking
+   each accepted observation against Schoof.
 4. **Closed:** the complete current-source published Schoof receipt now
    records all sixteen Python/C# counter executions, expected orders,
    trace/modulus/residue parity, current source/assembly hashes and actual
    wall-time/peak-memory measurements. See the
    [receipt](benchmarks/schoof-published-host-routes.json).
 
-These are deterministic mathematical/source obligations. This checkpoint
-makes no new claim that the whole fast SEA route meets the final
-wrong-or-no-answer engineering guarantee. All 245 focused Python tests
-pass after the correction. Fresh pinned receipts record the exact
-zero-partial regression with both hosts/generators and 36 complete fast
-SEA executions on small and 31-bit curves. These are host regression
-evidence, distinct from the eleven new analytic proof endpoints.
+The final deterministic mathematical/source theorem now meets the
+wrong-or-no-answer engineering guarantee with zero failure, including
+optimization exhaustion. The current receipts and theorem scope are in
+[SEA_CONTROLLER.md](SEA_CONTROLLER.md); earlier test counts below describe
+their respective checkpoints, not additional current gates.
 
 **Current Challenge 39 closure (2026-10-22).** The default fresh 2048-bit
 e=3 source now has a proved total wrong-key OR no-key bound below `2^-128`
@@ -2184,6 +2197,13 @@ counterexample and the exact source location.
 
 ### Schoof and SEA: current evidence and completion gates
 
+**Current gate: closed (2026-10-23).** The tables below are a retained
+construction record; their former open gaps are discharged by the final
+[controller and geometry endpoints](SEA_CONTROLLER.md). The definitive
+queue has zero open Challenge 59 rows. These records do not claim AST or
+compiler verification, and the full repository-generated audit is separate.
+
+
 Both languages contain handwritten Schoof counters:
 [Python](../Python/Set8/schoof.py) and
 [C#](../CSharp/Set8/Schoof.cs).
@@ -3292,8 +3312,8 @@ endianness and coordinate conventions explicitly.
 | 55 | Corrected Wang/Naito modeled source, path-to-collision, deterministic zero-block completion; both host implementations | General host-to-model refinement; fresh-block success and optimized average complexity remain separate research claims if advertised |
 | 56 | Full real recovery experiment; the conditional Lean total-event theorem counts calibration rejection, wrong cookie and missing margin under named `H_RC4`. `RC4EmpiricalGate` additionally proves the unconditional joint-event bound `Pr[independent validation passes AND subsequent recovery fails] ≤ 2^-128`, using `2^-130` false certification and the sharper `3·2^-130` conditional recovery bound. Python/C# have matching integer guards and Python independently audits the empirical receipt. The published table passes arithmetically but helped choose the weights. The 53,687,091,200-key total calibration finished with every observed guard passing; its linked fresh attack finished all 16,271,766,400 queries and passed the independent receipt audit with all 30 margin certificates | The separate predeclared IID `2^39`-key validation completed on 2026-10-18; its immutable result and checkpoint are cached and independently verified. This is empirical qualification, not a deductive population-law proof. Validation rejection has no unconditional bound. Retain the actual uniform-key output-law interior as an explicit, empirically supported **unproved hypothesis**, plus the OS entropy and literal host-refinement assumptions. Do not claim unconditional RC4-law proof |
 | 57–58 | Modeled exact-order scans/CRT/recovery and deterministic BSGS completion; conditional ideal-tag bounds | Byte/source refinement and actual tag assumption remain explicit |
-| 59 Schoof | Both hosts now retain default and exact odd-prefix routes; the general automatic source counter, including prime selection and actual cardinality, passes ordinary builds and the combined kernel/axiom audit, including four closed published result theorems | Full published host runs; remaining literal mutable-host refinement and complete bit-cost accounting; independent numerical aggregates remain separate |
-| 59 SEA | Python and C# implement Elkies and Atkin branches, integer and field coefficient routes, signed matching and bounded Schoof refinement; the certified route is now the default and has matching command-line reports. Lean proves arbitrary-candidate certified completion, accepted source kernels, the actual general-field Vélu quotient target, source eta invariance, finite extraction and analytic norm, prime cyclic quotient lattices, indexed nonsingular curves and algebraic j identities. The complex analytic source and indexed tori are additively isomorphic to their elliptic curves. Each matrix-marked source-curve isogeny is surjective with the exact cyclic order-ell kernel, and its marked quotient is additively equivalent to the target. Equal kernels correspond exactly to Gamma0(ell) and preserve the eta value. The finite generator is the analytic eta norm over all actual source-curve order-ell kernels. The finite-array eta target cells and source-shaped shifted Newton convolution agree with their integral formulas; at the actual allocation, accepted integer divisions and every extracted j relation row commute with direct prime-field recovery. | Prove arbitrary algebraic marked-curve moduli and finite-field specialization for the standalone fast-route theorem, literal Python/C# source/controller refinement, and complete complexity/resource bounds. The certified mathematical route does not depend on fast-route candidate soundness. |
+| 59 Schoof | Complete automatic manual counter, memoized recurrence/source correspondence, selected prime receipts, CRT/Hasse cardinality and finite scan budgets; all 16 published host executions match independent certificates | Closed under the agreed algorithmic scope. AST/compiler and complete machine bit-cost/resource verification are outside that scope. |
+| 59 SEA | Complete generated Elkies/guarded cached Atkin, exceptional signed target, computed point selection, matching/CRT, finite exact refinement and actual cardinality; both hosts/generators, including zero matching budget, have a zero mathematical failure theorem | Closed under the agreed algorithmic scope: [complete source/proof map](SEA_CONTROLLER.md), [27 arithmetic](benchmarks/sea-controller-core-audit.json) and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json). Published, small and 31-bit parity passes; full repository-generated auditing remains separate. |
 | 60 | Ladder/twist/sign-recovery host routes, actual curve/twist order certificates | End-to-end ladder/oracle/sign/CRT/log refinement and total bounded recovery |
 | 61 | Both DSKS host routes. Lean proves the group-valued ECDSA generator change and now certifies the concrete published curve point, nonce, signature arithmetic, changed generator/public key and equality of verification points. For RSA, `Pratt61` kernel-certifies both replacement primes and their complete `p-1` factorizations; separate modules check the exact local logarithms and periods, then prove the copied signature verifies under the literal new exponent/modulus and the literal private exponent roundtrips the message. | Refine Python/C# Pohlig–Hellman and CRT outputs to the checked constants, and bound search/resource failure. The concrete ECDSA and RSA certificates cover the published run; universal host termination remains open. |
 | 62 | Exact 22-dimensional host LLL and checked key/signatures. Lean now derives the hidden-number congruence from the biased ECDSA signing equation and proves that the exact scaled source-basis row combination contains the nonce-bias vector with sentinels `-d,q`. C# matches Python's degenerate-signature and minimum-basis-size guards. | Prove the source LLL invariants/termination and that its returned basis exposes this vector (or use a certified complete search), then connect the actual 20 signatures and host arrays to the theorem inputs and bound exhaustion. Existence of the short vector alone does not imply LLL returns it as a row. |

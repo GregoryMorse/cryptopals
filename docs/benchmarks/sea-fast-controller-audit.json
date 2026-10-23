@@ -1,0 +1,108 @@
+{
+  "recordedAtUtc": "2026-10-23T18:19:59.731329+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 41,
+  "modules": [
+    {
+      "module": "SEAFastObservation59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.311,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 11.432,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerObservations59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.307,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 11.606,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAControllerRefinement59",
+      "theorems": 17,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.172,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 12.864,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFastCount59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 17.965,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 12.199,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFastReliability59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 13.257,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 12.651,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFastNativeCount59",
+      "theorems": 6,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 13.933,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 20.416,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAFastObservation59.lean": "0b33216963d231c3b35dea59de6c07a1ae3b5ae786c651afc5c32c528e9adbd5",
+    "lean/AuditSEAFastObservation59.lean": "8f7e579f401021ea4c504cf7a9dd266e994344e521625645f2bc1e44e7ea6d23",
+    "lean/SEAControllerObservations59.lean": "69d5bd3d8e82c91026519542573b5bc06da823ca86237fa1e1315368d24f7e2b",
+    "lean/AuditSEAControllerObservations59.lean": "783242e82393b258a72b844a8d3995b8f938192acbadeec7b23ca4538b0b9401",
+    "lean/SEAControllerRefinement59.lean": "1927bc07aa25fd9bac024bd1adf830f55b34e91016f16bd2eca92a572a277d8b",
+    "lean/AuditSEAControllerRefinement59.lean": "ffdfb7a2dcb3a7172f1399c417e0ce4183d3b1cb152d495fd3022862ae953284",
+    "lean/SEAFastCount59.lean": "191716dfda6542a68c810008b5a3fe04d94f10844aa5dc150e900a5cb3493193",
+    "lean/AuditSEAFastCount59.lean": "49c201f5f79eb70ae9ab6aa3d109ff001b9e40184415fbaff193814936554acb",
+    "lean/SEAFastReliability59.lean": "b7b7a8b9633ad65cc6a68fda1f7dda50902b2ed95b409310895cd5c4fc3667c7",
+    "lean/AuditSEAFastReliability59.lean": "0cef134a9c386fd7c346a94fb26e6c3e6fc03047ba257112d60b4b8f0e59eaa5",
+    "lean/SEAFastNativeCount59.lean": "35d3442fd08f4edc6f91538afe9fdd4339d89e2ae1d7d4330299de76b0dfa196",
+    "lean/AuditSEAFastNativeCount59.lean": "9833a7d60fa5adecbea6cbca80b7184e46b8ddedcee72b05cb9c0dd14e2dfba8"
+  },
+  "resumedAtUtc": "2026-10-23T18:23:56.080557+00:00"
+}

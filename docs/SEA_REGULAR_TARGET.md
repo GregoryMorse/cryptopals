@@ -108,7 +108,9 @@ result is not selected by choice from a correctness theorem.
 all selected candidates' checked denominator programs. Unsupported degree,
 nonsquare and finite root-search exhaustion produce an empty candidate list.
 
-The exceptional finite-field geometry and complete Elkies return gates are
-closed. Round 19 still needs the complete fast controller's ordinary
-witness, cache, matching, CRT and exact fallback composition. This is not
-yet a theorem about the complete fast counting entry point.
+The exceptional finite-field geometry, complete Elkies return and full
+fast-controller gates are now closed. `SEAFastNativeCount59.count_correct`
+composes the actual generated-root return with guarded cached Atkin,
+computed points, matching, CRT and finite exact fallback. It returns actual
+cardinality without a proposed order or successful optimization premise.
+See [the complete controller proof map and scope](SEA_CONTROLLER.md).

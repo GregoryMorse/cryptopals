@@ -1,0 +1,7 @@
+import SEAFastObservation59
+
+#print axioms Cryptopals.SEAFastObservation59.trace_val
+#print axioms Cryptopals.SEAFastObservation59.candidate_ints_contains
+#print axioms Cryptopals.SEAFastObservation59.fast_some_contains
+#print axioms Cryptopals.SEAFastObservation59.exact_observation_completes
+#print axioms Cryptopals.SEAFastObservation59.observation_completes
