@@ -114,12 +114,25 @@ The following parts of Schoof's general-prime mathematics are proved:
   and analytic work and 3 GiB for composed geometry:
   [receipt](benchmarks/sea-compiled-division-audit.json).
 
+- Universal integer homogeneous scalar remainders now specialize with no
+  added inverses. Actual nonzero-multiple coordinates give all scalar
+  identities, and conversely these identities plus division identify the
+  computed polynomial as a genuine prime cyclic kernel. Source smoothness
+  and exact subgroup root membership are derived. The kernel and inverse
+  acceptance domain commute with field embeddings and coefficient
+  Frobenius. Generic b-output acceptance alone supplies the complete
+  recovery witness and every small numeric unit. All 34 endpoints pass
+  foundational-only audits, at 2 GiB for scalar/naturality algebra and
+  3 GiB for combined geometry after actual 2 GiB failures:
+  [31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json),
+  [3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json).
+
 The remaining research obligations are specific:
 
-1. Encode and specialize the scalar-closure identities; division transfer
-   and analytic guard identification are closed. Refine the complete
-   recovery witness to the native guard checks. Then prove
-   the accepted finite-field eta-root/kernel bijection and Frobenius law.
+1. Prove the accepted finite-field eta-root/kernel bijection and identify
+   coefficient Frobenius with the actual subgroup action. Scalar closure,
+   root-to-cyclic-kernel classification and native inverse-witness refinement
+   are closed. They do not alone prove injectivity or surjectivity.
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,
    general integer Newton division acceptance, and accepted/rejected

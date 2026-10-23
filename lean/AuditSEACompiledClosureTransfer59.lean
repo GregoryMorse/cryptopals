@@ -1,0 +1,8 @@
+import SEACompiledClosureTransfer59
+
+#print axioms Cryptopals.SEACompiledClosureTransfer59.closure_expression_good
+#print axioms Cryptopals.SEACompiledClosureTransfer59.evaluated_universal_expression
+#print axioms Cryptopals.SEACompiledClosureTransfer59.evaluated_closure_coefficient
+#print axioms Cryptopals.SEACompiledClosureTransfer59.analytic_closure_zero
+#print axioms Cryptopals.SEACompiledClosureTransfer59.specialized_closure_zero
+#print axioms Cryptopals.SEACompiledClosureTransfer59.specialized_native_closure_divides

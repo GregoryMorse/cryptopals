@@ -1,0 +1,7 @@
+import SEACompiledSourceCurve59
+
+#print axioms Cryptopals.SEACompiledSourceCurve59.mapped_small_integer_nonzero
+#print axioms Cryptopals.SEACompiledSourceCurve59.specialized_argument_values
+#print axioms Cryptopals.SEACompiledSourceCurve59.accepted_canonical_parameters
+#print axioms Cryptopals.SEACompiledSourceCurve59.accepted_canonical_is_elliptic
+#print axioms Cryptopals.SEACompiledSourceCurve59.specialized_kernel_divides_canonical

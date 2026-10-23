@@ -1,0 +1,8 @@
+import SEAEtaExpressionNaturality59
+
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.map_expression_value
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.good_comp_iff
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.nested_evaluation_comp
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.coefficient_maps_unique
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.fiber_map
+#print axioms Cryptopals.SEAEtaExpressionNaturality59.root_map

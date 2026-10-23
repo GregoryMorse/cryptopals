@@ -3,6 +3,21 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Accepted generic kernels and scalar closure (2026-10-23):** Every
+accepted specialized eta root now gives an actual prime cyclic kernel.
+Universal integer scalar remainders specialize without new inverses;
+source smoothness, exact division, closure and subgroup root membership
+are derived. Generic b-output acceptance is equivalent to the full
+recovery witness. The computed kernel and acceptance domain commute with
+field embeddings and coefficient Frobenius. All 34 endpoints pass
+foundational-only audits, at 2 GiB for scalar/naturality algebra and 3 GiB
+for combined geometry after observed 2 GiB failures:
+[31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json),
+[3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json).
+The eta-root/kernel bijection, actual subgroup Frobenius identification,
+integer Newton division acceptance and exceptional/Atkin/controller
+integration remain open. Parent rounds 16-19 remain open.
+
 **Computed division identity in finite characteristic (2026-10-23):**
 The native guards now supply every analytic guard of the literal generic
 proposal. The localized norm, specialized partials and guarded compiler

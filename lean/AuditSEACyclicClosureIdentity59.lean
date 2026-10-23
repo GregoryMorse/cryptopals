@@ -1,0 +1,4 @@
+import SEACyclicClosureIdentity59
+
+#print axioms Cryptopals.SEACyclicClosureIdentity59.cyclic_kernel_divides_scalar_substitution
+#print axioms Cryptopals.SEACyclicClosureIdentity59.factor_from_scalar_identities

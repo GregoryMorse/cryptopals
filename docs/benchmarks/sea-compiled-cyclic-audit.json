@@ -1,0 +1,131 @@
+{
+  "recordedAtUtc": "2026-10-23T08:14:25.567278+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 31,
+  "modules": [
+    {
+      "module": "SEAScalarCoordinates59",
+      "theorems": 1,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 22.324,
+      "auditSeconds": 21.021,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAUniversalKernelClosure59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 20.032,
+      "auditSeconds": 19.372,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACyclicClosureIdentity59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 22.406,
+      "auditSeconds": 22.726,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledSourceCurve59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 46.818,
+      "auditSeconds": 23.934,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledClosureTransfer59",
+      "theorems": 6,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 26.012,
+      "auditSeconds": 23.128,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledCyclicKernel59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 23.739,
+      "auditSeconds": 23.411,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaExpressionNaturality59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 22.669,
+      "auditSeconds": 22.185,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledKernelNaturality59",
+      "theorems": 5,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 25.058,
+      "auditSeconds": 24.136,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAScalarCoordinates59.lean": "76c741428b596facd09e767348aba5c4cc3cab6724e05ec3fd60e8617ddee4f6",
+    "lean/AuditSEAScalarCoordinates59.lean": "14d89c3195f212b972ba474380982732bf152d85c480ddd76868a8a0e0b53140",
+    "lean/SEAUniversalKernelClosure59.lean": "8cafcb07d8b866453bc372f193d157550f11c796f438b3dfff5425ae02c59c09",
+    "lean/AuditSEAUniversalKernelClosure59.lean": "eed1fee45e63b4f268eb1e6f28166c89299f885c254d3dd8623aae913b797376",
+    "lean/SEACyclicClosureIdentity59.lean": "f8af79822e246653edd3c3287157a40e31785ba504767eb9db6abf65322dcbb1",
+    "lean/AuditSEACyclicClosureIdentity59.lean": "eb97e3a2e253abdcb2426f3890a6de91807f58e049d939655cabc95a281818a8",
+    "lean/SEACompiledSourceCurve59.lean": "521b9e4e0f40d82116068cd77a18c780e15a50d93ccd2482c3523ec741fa8f9b",
+    "lean/AuditSEACompiledSourceCurve59.lean": "9547fe1bdfd7e110782d7cc2562a642c60632c14e6d9a5d4fa61d8fdb7e201ca",
+    "lean/SEACompiledClosureTransfer59.lean": "fbd5c8a6d6441239303357376b6b92bc089b5c2a139f0a2523dbc38fb2cdc454",
+    "lean/AuditSEACompiledClosureTransfer59.lean": "926297d6fe6bcbc605038842a3d11e4ea5cc8916937c53cbdec287e9fdefb7ba",
+    "lean/SEACompiledCyclicKernel59.lean": "0af2948b8407c9976a748ce0033e4b00bda1cf38bd457e73d4523426df577583",
+    "lean/AuditSEACompiledCyclicKernel59.lean": "10e55a19033b9c1450a2f855f2e36c4a591f77806400d03aca060697c1588c46",
+    "lean/SEAEtaExpressionNaturality59.lean": "d846ddd8925536c242c6e54527a564a4b76dca2be89a56dd6b73ddae6b0ef2bc",
+    "lean/AuditSEAEtaExpressionNaturality59.lean": "0d0c2c65f812b5cdfa3f9b08130db2dc8dbe2285ba6be5e23a04feaeb1f60891",
+    "lean/SEACompiledKernelNaturality59.lean": "3aa927446be0979ae61d6d6a6254e7f12215fb6487b834f48454edf9e1dd6a95",
+    "lean/AuditSEACompiledKernelNaturality59.lean": "284783940ed6f89ba915a63adc84067e06a86f37eb96deffadc56e2f66f41723"
+  }
+}

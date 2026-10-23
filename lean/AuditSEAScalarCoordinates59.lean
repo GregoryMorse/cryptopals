@@ -1,0 +1,3 @@
+import SEAScalarCoordinates59
+
+#print axioms Cryptopals.SEAScalarCoordinates59.nonzero_multiple_coordinates

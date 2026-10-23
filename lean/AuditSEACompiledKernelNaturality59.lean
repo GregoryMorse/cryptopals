@@ -1,0 +1,7 @@
+import SEACompiledKernelNaturality59
+
+#print axioms Cryptopals.SEACompiledKernelNaturality59.specialized_kernel_coefficient
+#print axioms Cryptopals.SEACompiledKernelNaturality59.specialized_kernel_map
+#print axioms Cryptopals.SEACompiledKernelNaturality59.recovery_witness_map_iff
+#print axioms Cryptopals.SEACompiledKernelNaturality59.frobenius_kernel
+#print axioms Cryptopals.SEACompiledKernelNaturality59.frobenius_recovery_iff

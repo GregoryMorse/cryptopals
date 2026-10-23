@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,032 explicit public theorem and lemma declarations**
+2026-10-23 found **32,066 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,057 unique names, of which 16,932
+The existing `Audit*.lean` files list 17,091 unique names, of which 16,966
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,552 local Lean files, including the copied
+The inventory also scans 9,570 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,14 +43,22 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 40 endpoints for native/analytic
-guard identification, coefficient specialization, the exact compiled
-kernel and concrete finite-field division-polynomial transfer. Its
-[receipt](benchmarks/sea-compiled-division-audit.json) pins sixteen source/
-audit files. Scalar/analytic work uses 2 GiB; three composed geometry
-modules use 3 GiB after measured 2 GiB memory-limit exits. All dependencies
-are foundational. The complete recovery inverse witness remains explicit;
-scalar closure, eta bijection and fast-controller integration remain open.
+The latest Challenge 59 checkpoint checks 34 endpoints in nine source/audit
+pairs. It proves scalar-closure specialization, computed generic-kernel
+cyclicity, canonical source smoothness, exact subgroup root membership,
+coefficient/acceptance Frobenius, and equivalence of the full recovery
+witness to generic b-output acceptance. The
+[31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json) and
+[3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json) pin all
+eighteen files. Three scalar/naturality modules use 2 GiB; six combined
+modules use 3 GiB after actual 2 GiB memory-limit exits. All endpoints use
+foundational axioms only. Eta bijection, actual subgroup Frobenius and
+exceptional/Atkin/controller integration remain open.
+
+The prior [40-endpoint receipt](benchmarks/sea-compiled-division-audit.json)
+checks native/analytic guard identification, coefficient specialization and
+concrete finite-field division-polynomial transfer. Its complete recovery
+witness is now derived from native acceptance by the latest checkpoint.
 
 The preceding checkpoint checks seven native-stage/guard
 endpoints at 2 GiB, with foundational-only dependencies. Its

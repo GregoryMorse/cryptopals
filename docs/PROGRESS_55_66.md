@@ -1,5 +1,49 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Accepted generic eta roots yield actual cyclic kernels
+
+`SEAScalarCoordinates59` derives every nonzero multiple's division-polynomial
+coordinates from the actual point group. `SEAUniversalKernelClosure59`
+encodes homogeneous scalar substitution and monic remainders over integer
+variables, introducing no inverses. `SEACyclicClosureIdentity59` proves both
+the actual cyclic kernel's scalar identities and the converse: a monic
+prime-division factor satisfying every retained scalar identity is a genuine
+prime cyclic kernel.
+
+`SEACompiledSourceCurve59` derives canonical source smoothness and small
+numeric units from actual compiled acceptance and the localized coefficient
+map. `SEACompiledClosureTransfer59` specializes the real analytic scalar
+identities at every accepted eta root. `SEACompiledCyclicKernel59` composes
+these results: the entire computed polynomial is a genuine cyclic kernel,
+and its roots are exactly that subgroup's nonzero point x-coordinates. No
+successful factor check, supplied target, scalar-closure premise or supplied
+finite-field cyclic kernel is needed.
+
+`SEAEtaExpressionNaturality59` and `SEACompiledKernelNaturality59` prove the
+computed coefficients, eta roots and inverse acceptance domain are preserved
+by field embeddings, including Frobenius. `SEACompiledRecoveryAcceptance59`
+then proves that generic b-output acceptance supplies every source/proposal
+input and every kernel-loop guard: it is equivalent to the complete recovery
+witness. Its final cyclic-kernel theorem therefore needs only the actual eta
+root and generic branch inverse acceptance.
+
+All 34 endpoints in nine source/audit pairs pass fresh direct compilation
+and foundational-only transitive axiom audits. The
+[31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json) and
+[3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json) pin all
+eighteen files. Three scalar/naturality modules use 2 GiB; six combined
+modules use 3 GiB after observed 2 GiB memory-limit exits. The inventory is
+32,066 public declarations, 16,966 statically listed public names and 15,100
+additional names in 115 batches. This is not a full Lake/static/generated
+pass.
+
+This closes 16b(i). The next mathematical gate is the accepted eta-root/kernel
+bijection and actual subgroup Frobenius action, followed by integer Newton
+division acceptance. Exceptional/Atkin/controller integration remains open;
+coefficient Frobenius alone does not prove the full eta interpretation. The
+published Schoof benchmark remains on its final Python odd-prime route;
+15/16 executions have finished, so the integration/resource gate stays open.
+
 ## 2026-10-23: Accepted analytic guards and concrete division transfer
 
 `SEAElkiesGuardScale59` transports the complete native acceptance domain

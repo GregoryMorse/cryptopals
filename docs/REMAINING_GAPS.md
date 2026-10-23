@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,032 explicit public theorems/lemmas, 16,932 of them
+inventory is 32,066 explicit public theorems/lemmas, 16,966 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,057 unique names in total. The remaining declarations
+lists contain 17,091 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -191,15 +191,22 @@ not add rows to the parent-round totals:
 
    Remaining work inside 16b, in execution order:
 
-   (i) Encode and specialize the actual **scalar-closure** identities.
-   The division-polynomial identity and complete analytic guard
-   identification are closed. Refine the full recovery witness to native
-   branch acceptance and its known small-denominator guard checks.
-   Do not reopen an eventual-all-conjugates-accept guard obligation.
+   (i) **Closed: scalar closure and native inverse acceptance.** Universal
+   integer homogeneous scalar remainders specialize with no added inverses.
+   Every accepted generic eta root now gives a genuine prime cyclic kernel;
+   source smoothness, monicity, degree, division and closure are derived.
+   Generic b-output acceptance is equivalent to the complete recovery
+   witness; the coefficient map supplies all small numeric denominators.
+   The computed kernel and acceptance domain commute with field embeddings
+   and coefficient Frobenius. The [31-endpoint receipt](benchmarks/sea-compiled-cyclic-audit.json)
+   and [3-endpoint receipt](benchmarks/sea-recovery-acceptance-audit.json)
+   pin all eighteen source/audit files. Pure scalar/naturality algebra uses
+   2 GiB; combined geometry uses 3 GiB after actual 2 GiB failures.
    (ii) Prove the accepted finite-field root/kernel map is a bijection
-   and commutes with Frobenius; include the round-17 exceptional branches
-   wherever their fibers are accepted. The already proved x-kernel
-   Frobenius and quotient descent do not supply this eta identification.
+   and identify its Frobenius action with the actual subgroup action;
+   include the round-17 exceptional branches wherever their fibers are
+   accepted. Coefficient naturality and root-to-cyclic-kernel classification
+   alone do not supply injectivity, surjectivity or the eta norm identity.
    (iii) Discharge general acceptance of the integer Newton divisions.
    The `dj=0` fourth-weight formula has now been corrected in both hosts
    and proved analytically, including actual generated quotient a4; all

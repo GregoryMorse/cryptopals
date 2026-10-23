@@ -1,0 +1,6 @@
+import SEAUniversalKernelClosure59
+
+#print axioms Cryptopals.SEAUniversalKernelClosure59.homogeneous_substitution_map
+#print axioms Cryptopals.SEAUniversalKernelClosure59.homogeneous_substitution_eval
+#print axioms Cryptopals.SEAUniversalKernelClosure59.universal_closure_specializes
+#print axioms Cryptopals.SEAUniversalKernelClosure59.universal_closure_remainder_specializes

@@ -1,0 +1,4 @@
+import SEACompiledCyclicKernel59
+
+#print axioms Cryptopals.SEACompiledCyclicKernel59.specialized_kernel_is_cyclic
+#print axioms Cryptopals.SEACompiledCyclicKernel59.specialized_kernel_root_subgroup
