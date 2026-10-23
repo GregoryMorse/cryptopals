@@ -81,6 +81,14 @@ def main() -> None:
         "sourceSha256": snapshot["files"],
         "originalConfigurationSha256": digest(ROOT / "lean/lakefile.toml"),
         "focusedConfigurationSha256": digest(ROOT / "lean/lakefile.rc4-host56.toml"),
+        "relaxedCertificateScheduling": snapshot.get(
+            "relaxedCertificateScheduling", {}
+        ),
+        "configurationScope": (
+            "Complete original source closure is built explicitly; only unrelated "
+            "registrations/default targets and declared certificate scheduling "
+            "edges are changed. Imports, roots, globs and compiler options remain."
+        ),
         "stages": [],
         "populationHypothesis": "RC4ScoreMomentTotal.H_RC4",
         "populationHypothesisProved": False,
@@ -100,7 +108,7 @@ def main() -> None:
                 "lakefile.rc4-host56.toml",
                 "--fail-fast",
                 "build",
-                *snapshot["audits"],
+                *snapshot["modules"],
             ],
         ),
         (
@@ -112,7 +120,7 @@ def main() -> None:
                 "--no-build",
                 "--fail-fast",
                 "build",
-                *snapshot["audits"],
+                *snapshot["modules"],
             ],
         ),
     )

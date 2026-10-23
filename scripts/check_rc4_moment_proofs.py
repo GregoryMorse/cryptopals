@@ -240,9 +240,7 @@ def main() -> None:
             originalConfigurationSha256=sha256(
                 (lean / "lakefile.toml").read_bytes()
             ).hexdigest(),
-            focusedConfigurationSha256=sha256(
-                focused_configuration.encode()
-            ).hexdigest(),
+            focusedConfigurationSha256=sha256(configuration.read_bytes()).hexdigest(),
             configurationScope=(
                 "Complete local dependency closure and retained library entries "
                 "unchanged; separate generated configuration omits unrelated "

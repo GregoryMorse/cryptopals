@@ -1,5 +1,4 @@
 import RC4ReferenceL1Core
-import RC4L1Z32Chunk60
 
 set_option maxRecDepth 8192
 set_option maxHeartbeats 0
