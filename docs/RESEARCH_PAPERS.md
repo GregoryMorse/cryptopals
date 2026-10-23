@@ -1,5 +1,18 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Actual normalized source/target handoff (Challenge 59, 2026-10-23).**
+`SEAEtaCurveTarget59` proves the exact period scale `pi^2/3` for source and
+quotient a4/a6 and their common discriminant normalization. The exact eta
+power identity gives the native delta_l-to-target-j calculation, including
+the source exponent `12/sourceS`. Fourth/sixth formula scale covariance
+then composes the generated-relation derivative results with the actual
+quotient curve's coefficients. Both source endpoints return that genuine
+normalized quotient's a4/a6 under explicit nonvanishing guards. All fifteen
+endpoints pass foundational-only audits at 2 GiB. This supersedes the
+earlier characteristic-zero coefficient-scale and target-j gaps; it does
+not establish the coordinate sum, integral finite-field norm/Frobenius
+transfer or accepted/rejected source-path completeness.
+
 **Exact reciprocal and sixth-weight formula (Challenge 59, 2026-10-23).**
 `SEAEtaReciprocalRoot59` identifies `ell^s/g` with an actual target eta
 conjugate in both ordinary and exceptional branches, without passing to a

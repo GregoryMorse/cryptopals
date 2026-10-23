@@ -165,9 +165,16 @@ not add rows to the parent-round totals:
    and derives the signed sixth-weight output with `ell^-6` normalization.
    Its final endpoint substitutes the source's explicit f_dot expression.
    All eleven further endpoints pass foundational-only audits at 2 GiB.
-   Finish the coordinate-sum formula, the exact normalized curve/host-scale
-   identification, discriminant-to-native target-j handoff, and integral
-   reduction with Frobenius compatibility. The parent remains open.
+   **Closed characteristic-zero normalized coefficient/j handoff:**
+   `SEAEtaCurveTarget59` proves the exact period scale `pi^2/3`, the actual
+   source/quotient a4/a6 and discriminants, and the native target-j identity
+   with the exact source exponent `12/sourceS`. Fourth-/sixth-weight scale
+   covariance composes the generated-relation formulas with the genuine
+   quotient's actual a4/a6; the stated nonvanishing guards remain explicit.
+   All fifteen endpoints pass foundational-only audits at 2 GiB.
+   Finish the coordinate-sum formula and integral reduction with Frobenius
+   compatibility. The source's accepted/rejected finite-field paths still
+   require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.

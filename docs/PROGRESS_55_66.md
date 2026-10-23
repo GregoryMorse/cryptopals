@@ -1,5 +1,31 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Source-shaped coefficients reach the genuine normalized quotient
+
+`SEAEtaCurveTarget59` proves the exact period scale `c=pi^2/3` and the
+actual source coefficients `a4=-3*c^2*E4`, `a6=-2*c^3*E6`. It identifies
+every indexed quotient's coefficients with the corresponding target
+forms, including exceptional ell powers. Source and target discriminants
+have the same exact factor `1728^2*c^6`.
+
+The eta discriminant theorem then gives the source delta-to-target-delta
+identity. Its source exponent is proved to be exactly `12/sourceS`.
+Combining this with the recovered fourth-weight output proves that the
+native target-j computation is the actual quotient's j.
+
+Finally the module proves the fourth/sixth formula scale covariance and
+composes both generated-relation derivatives with the actual quotient
+coefficients. The two source endpoints return that curve's a4/a6, with
+the actual period scale and scaled derivative explicit. All fifteen
+endpoints and their axiom audit pass at 2 GiB with only foundational axioms.
+
+This closes the characteristic-zero normalized coefficient and native
+target-j handoff, superseding those open items in the prior checkpoints.
+The coordinate sum, integral finite-field norm/Frobenius transfer,
+exception/rejection completion, Atkin integration and the explicitly fast
+SEA controller remain open. The published Schoof benchmark remains live;
+only its first four route executions have finished and passed so far.
+
 ## 2026-10-23: Exact reciprocal eta roots and signed sixth-weight target
 
 `SEAEtaReciprocalRoot59` proves that `ell^s/g` is the exceptional eta

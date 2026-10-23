@@ -1,0 +1,17 @@
+import SEAEtaCurveTarget59
+
+#print axioms Cryptopals.SEAEtaCurveTarget59.period_scale_nonzero
+#print axioms Cryptopals.SEAEtaCurveTarget59.source_a4
+#print axioms Cryptopals.SEAEtaCurveTarget59.source_a6
+#print axioms Cryptopals.SEAEtaCurveTarget59.quotient_a4
+#print axioms Cryptopals.SEAEtaCurveTarget59.quotient_a6
+#print axioms Cryptopals.SEAEtaCurveTarget59.source_discriminant
+#print axioms Cryptopals.SEAEtaCurveTarget59.quotient_discriminant
+#print axioms Cryptopals.SEAEtaCurveTarget59.eta_target_delta
+#print axioms Cryptopals.SEAEtaCurveTarget59.native_target_j
+#print axioms Cryptopals.SEAEtaCurveTarget59.source_discriminant_exponent
+#print axioms Cryptopals.SEAEtaCurveTarget59.native_target_j_source_exponent
+#print axioms Cryptopals.SEAEtaCurveTarget59.fourth_scale_covariance
+#print axioms Cryptopals.SEAEtaCurveTarget59.generated_source_actual_a4
+#print axioms Cryptopals.SEAEtaCurveTarget59.sixth_scale_covariance
+#print axioms Cryptopals.SEAEtaCurveTarget59.generated_source_actual_a6

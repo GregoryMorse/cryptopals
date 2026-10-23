@@ -1,5 +1,16 @@
 # Set 8 implementation and proof scope
 
+**Actual normalized coefficient/j handoff (2026-10-23):**
+[`SEAEtaCurveTarget59`](../lean/SEAEtaCurveTarget59.lean) proves the exact
+source and quotient period scale `pi^2/3`, a4/a6 and discriminants. It
+derives the native target-j computation using the source's exact
+`12/sourceS` exponent and composes the scaled fourth/sixth formulas with
+the genuine quotient coefficients. Both source endpoints return the
+actual curve's a4/a6 under explicit nonvanishing guards. All fifteen
+endpoints pass foundational-only audits at 2 GiB. The coordinate sum,
+finite-field norm/Frobenius transfer, exceptional source paths, Atkin
+integration and fast controller remain open.
+
 **Reciprocal/sixth-weight formula (2026-10-23):**
 [`SEAEtaReciprocalRoot59`](../lean/SEAEtaReciprocalRoot59.lean) proves the
 exact reciprocal eta value is a conjugate on the actual target parameter

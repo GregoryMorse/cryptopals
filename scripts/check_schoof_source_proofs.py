@@ -83,6 +83,7 @@ AUDITS = (
     "AuditSEAEtaSparsePartials59",
     "AuditSEAEtaReciprocalRoot59",
     "AuditSEAEtaActualSixthTarget59",
+    "AuditSEAEtaCurveTarget59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",
