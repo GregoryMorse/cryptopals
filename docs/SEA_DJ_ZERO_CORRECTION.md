@@ -58,8 +58,17 @@ formula, scale covariance and the actual generated quotient's fourth
 coefficient. All eleven endpoints pass fresh `-M 2048` source compilation
 and foundational-only transitive axiom audits; the
 [scoped receipt](benchmarks/sea-zero-difference-source-audit.json) pins the
-source and audit. This is not the full finite-characteristic exceptional
-branch theorem: eta-root specialization, square-root/sign completeness,
+source and audit. The manual square-root and sign-enumeration subgate is
+now proved separately: all Tonelli-Shanks initialization, squaring search,
+updates, termination, Euler rejection, shortcut, bounded nonresidue scan
+and canonical sign have a [39-endpoint receipt](benchmarks/sea-manual-square-root-audit.json).
+The exact slow-path error is bounded nonresidue exhaustion, sent to fallback.
+Both B signs cover the true sixth weight under its discriminant identity,
+including zero/repeated signs. Both actual host programs pass 17,398
+exhaustive root/budget checks, including 3,952 deliberate exhaustions
+([receipt](benchmarks/sea-square-root-host-routes.json)).
+This is not the full finite-characteristic exceptional branch theorem:
+identifying that actual target/discriminant after eta-root specialization,
 denominator guards and controller composition remain in rounds 16–19.
 
 For the general modular-relation differentiation and quotient context,

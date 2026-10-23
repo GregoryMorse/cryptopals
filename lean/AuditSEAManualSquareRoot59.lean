@@ -1,0 +1,10 @@
+import SEAManualSquareRoot59
+
+#print axioms Cryptopals.SEAManualSquareRoot59.tonelli_state_complete
+#print axioms Cryptopals.SEAManualSquareRoot59.tonelli_returned_square
+#print axioms Cryptopals.SEAManualSquareRoot59.manual_root_sound
+#print axioms Cryptopals.SEAManualSquareRoot59.manual_square_completes
+#print axioms Cryptopals.SEAManualSquareRoot59.manual_nonsquare_rejected
+#print axioms Cryptopals.SEAManualSquareRoot59.slow_error_iff_nonresidue_exhausted
+#print axioms Cryptopals.SEAManualSquareRoot59.manual_none_iff_nonsquare
+#print axioms Cryptopals.SEAManualSquareRoot59.manual_root_two

@@ -1,0 +1,10 @@
+import SEATonelliSource59
+
+#print axioms Cryptopals.SEATonelliSource59.half_exponent
+#print axioms Cryptopals.SEATonelliSource59.initial_invariant
+#print axioms Cryptopals.SEATonelliSource59.initialized_run_complete
+#print axioms Cryptopals.SEATonelliSource59.shortcut_square
+#print axioms Cryptopals.SEATonelliSource59.square_euler
+#print axioms Cryptopals.SEATonelliSource59.canonical_cast_eq_or_neg
+#print axioms Cryptopals.SEATonelliSource59.canonical_root_square
+#print axioms Cryptopals.SEATonelliSource59.canonical_root_range

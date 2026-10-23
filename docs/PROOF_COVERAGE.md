@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,315 explicit public theorem and lemma declarations**
+2026-10-23 found **32,354 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,340 unique names, of which 17,215
+The existing `Audit*.lean` files list 17,379 unique names, of which 17,254
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,672 local Lean files, including the copied
+The inventory also scans 9,684 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,21 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 44 further endpoints in seven
+The latest Challenge 59 checkpoint checks 39 further endpoints in six
+source/audit pairs. The manual Tonelli-Shanks initialization, inner squaring
+search, invariant-preserving updates, strict exponent descent, bounded
+nonresidue scan, Euler rejection, shortcut and canonical root are proved.
+Every root is correct; nonsquare rejection is exact; the only possible
+slow-branch error is bounded nonresidue exhaustion. Both target B signs
+cover the true sixth weight under the target discriminant law. All six
+pairs pass at 2 GiB with foundational-only dependencies:
+[39-endpoint receipt](benchmarks/sea-manual-square-root-audit.json).
+The actual hosts pass 17,398 exhaustive root/budget cases, including 3,952
+exhaustions ([receipt](benchmarks/sea-square-root-host-routes.json)).
+Finite-field exceptional target geometry and full fast-controller
+integration remain open; this is not a full repository gate.
+
+The preceding Challenge 59 checkpoint checks 44 further endpoints in seven
 source/audit pairs. Both actual generator modes pass through complete
 j extraction, all retained residuals, row reversal/trimming and modular
 Horner serialization. The polynomial-first integer divisions and degree

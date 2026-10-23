@@ -1,0 +1,7 @@
+import SEATonelliParameters59
+
+#print axioms Cryptopals.SEATonelliParameters59.split_twos_spec
+#print axioms Cryptopals.SEATonelliParameters59.split_twos_even_positive
+#print axioms Cryptopals.SEATonelliParameters59.nonresidue_scan_some
+#print axioms Cryptopals.SEATonelliParameters59.nonresidue_scan_exists
+#print axioms Cryptopals.SEATonelliParameters59.nonresidue_scan_none_iff

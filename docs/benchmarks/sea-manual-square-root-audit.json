@@ -1,0 +1,101 @@
+{
+  "recordedAtUtc": "2026-10-23T14:36:19.655616+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 39,
+  "modules": [
+    {
+      "module": "SEATonelliStep59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 8.926,
+      "auditSeconds": 8.763,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEATonelliLoop59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 8.925,
+      "auditSeconds": 8.563,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEATonelliSource59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 8.882,
+      "auditSeconds": 8.759,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEATonelliParameters59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.265,
+      "auditSeconds": 8.757,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAManualSquareRoot59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 8.849,
+      "auditSeconds": 8.534,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAZeroTargetSigns59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.23,
+      "auditSeconds": 10.012,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+    "lean/AuditSEATonelliStep59.lean": "930191c1fc2d2dc5f6d226db8adf829f95985b93c28bb9adfccf80346405bd57",
+    "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+    "lean/AuditSEATonelliLoop59.lean": "ae03897a9d6f4dba8c4910b2619b8235de0d8c66f0171ea0edfc033e4cde5814",
+    "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+    "lean/AuditSEATonelliSource59.lean": "7dcbbff44fa1f5a6664460d5b6d6932d8c3b0cd4711989b94fc0c6661cb1ef4f",
+    "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+    "lean/AuditSEATonelliParameters59.lean": "226a2cab3d74c924c3170827ef8a8af31c76faa9b84d0be91600acfb59d97840",
+    "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+    "lean/AuditSEAManualSquareRoot59.lean": "49c9d5fe8f1279d6cd7453e83ea6d106118af22b629b74ac03e2d23e5095d869",
+    "lean/SEAZeroTargetSigns59.lean": "e4c4cf961511f0cfa28704a9b83ac22e2cc886f6adbec9feb8e4959a25bc9f1f",
+    "lean/AuditSEAZeroTargetSigns59.lean": "ebdf718e9109a987c16e643ed75b903a883383f1a0544eca5078598063954131"
+  }
+}

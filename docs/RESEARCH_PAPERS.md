@@ -96,7 +96,7 @@ The following parts of Schoof's general-prime mathematics are proved:
   Four pairs use 3 GiB after actual 2 GiB exits; sign algebra uses 2 GiB.
   The finite nonzero denominator-norm input is stronger than the host's
   present squarefree/equal-degree checks. Exceptional/zero-denominator
-  fibers and full native generation/controller integration remain open.
+  fibers and full native controller integration remain open.
 - General exactness of the default integer weighted-Newton divisions is
   now derived from the whole cyclic norm over `PowerSeries Int`. Phase
   decomposition and conjugate rotation prove integrality and exact support,
@@ -126,6 +126,19 @@ The following parts of Schoof's general-prime mathematics are proved:
   level-11 counterexample exposed an implementation error in both hosts;
   both are corrected, with both target signs retained. This is an
   [implementation correction](SEA_DJ_ZERO_CORRECTION.md), not a paper erratum.
+- The manual prime-field square-root mathematics is now proved through
+  repeated halving, Euler checks, the 3-mod-4 shortcut, consecutive bounded
+  nonresidue scan, inner repeated squaring and every Tonelli-Shanks update.
+  The loop strictly lowers its exponent and completes in at most
+  `exponent-1` updates after a nonresidue is found. Canonical root selection
+  preserves the square law; nonsquare rejection is exact. Slow-branch
+  errors are exactly bounded nonresidue exhaustion, which the SEA caller
+  sends to fallback. Both target B signs cover the true sixth weight under
+  its discriminant law; finite-field exceptional target identification is
+  still separate. All 39 endpoints pass at 2 GiB
+  ([proof receipt](benchmarks/sea-manual-square-root-audit.json)); both hosts
+  pass 17,398 exhaustive root/budget cases, including 3,952 exhaustions
+  ([regression receipt](benchmarks/sea-square-root-host-routes.json)).
 - The literal generic program now returns the actual indexed complex
   quotient and coordinate sum under its explicit inverse guards. General
   field covariance supplies the exact canonical-model target; complete

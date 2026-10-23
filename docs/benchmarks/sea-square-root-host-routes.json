@@ -1,0 +1,37 @@
+{
+  "recordedAtUtc": "2026-10-23T14:34:27.108938+00:00",
+  "passed": true,
+  "scope": "Both actual manual programs versus exhaustive root maps; regression, not a general proof",
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    13,
+    17,
+    41,
+    97,
+    257,
+    1009
+  ],
+  "python": {
+    "cases": 17398,
+    "exhausted": 3952,
+    "absent": 8638,
+    "transcriptSha256": "81cf20997c0c45fb4da26983eab8db0fe5abc6907ae77bf0c8860df192469362"
+  },
+  "csharp": {
+    "cases": 17398,
+    "exhausted": 3952,
+    "absent": 8638,
+    "transcriptSha256": "81cf20997c0c45fb4da26983eab8db0fe5abc6907ae77bf0c8860df192469362"
+  },
+  "testedAssemblySha256": "6a3ea05efb6e9f25460a5cd7c6f1536e6b2f117743e178232bcdcfc3cb7ba122",
+  "sourceSha256": {
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/NumberTheory.cs": "c50872ac5ebe2a599ad515646c93c37974c0a8368ff9030ffae05c47700eb88a",
+    "scripts/check_sea_square_roots.py": "a4dc0220fb1117ea08dd976786f14431fc3cea308a9c6d5767f2102b5df65aae"
+  }
+}

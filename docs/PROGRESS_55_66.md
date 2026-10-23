@@ -1,5 +1,51 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Manual Tonelli-Shanks and complete target signs
+
+The shared manual Python/C# square-root mathematics is now proved through
+the algorithmic loop. Repeated halving gives the exact odd/two-power
+decomposition. The consecutive bounded nonresidue scan has exact range,
+return and exhaustion laws. Initialization establishes the root/residue
+and exact two-power factor invariants from the source Euler checks.
+The literal inner repeated-squaring search agrees with the power-index
+specification and finds its first valid index. Every outer update preserves
+the invariants and strictly decreases the exponent, so the loop returns a
+verified root in at most `exponent-1` updates.
+
+`SEAManualSquareRoot59` models the zero, prime-two, Euler rejection,
+3-mod-4 shortcut, Tonelli and min(root,p-root) branches. Every returned
+root is correct and canonical-range bounded; rejection as nonsquare is
+exact. A square completes when the bounded nonresidue scan finds a
+candidate. On the slow branch its only possible error is precisely that
+scan's exhaustion, not an internal order or root-verification failure.
+The callers already route such an exhaustion to exact fallback; no
+unproved probability of finding a small nonresidue is introduced.
+
+`SEAZeroTargetSigns59` derives the zero-branch radicand from the target
+discriminant law and proves both target B signs cover the true normalized
+sixth weight. Duplicate/zero signs remain complete. Its final theorem
+composes the manual root algorithm rather than assuming a returned square
+root. The actual exceptional finite-field quotient/discriminant identity
+is still an upstream geometric obligation; the sign theorem does not
+manufacture it.
+
+All 39 endpoints in six pairs pass fresh 2 GiB source builds and
+foundational-only axiom audits:
+[root/sign proof receipt](benchmarks/sea-manual-square-root-audit.json).
+The isolated actual Python/C# programs agree with exhaustive small-field
+root maps on 17,398 cases, including negative representatives, canonical
+signs and 3,952 explicit bounded exhaustions:
+[host receipt](benchmarks/sea-square-root-host-routes.json).
+The protected published Schoof assembly is preserved. This closes the
+manual root/sign subgate under the stated algorithmic scope, not parent
+rounds 16-19. Current inventory: 32,354 public declarations, 17,254 static
+public matches, 17,379 unique static names, 15,100 missing static listings
+in 115 generated batches and 189 duplicates. No full build/audit pass is
+claimed.
+The eleven current scoped receipts retain matching source hashes and
+registered memory limits for all 225 endpoints. Both current host receipts
+also match their source and tested assembly hashes.
+
 ## 2026-10-23: Complete eta generator, polynomial identity and native root data
 
 The proved integer Newton stream now feeds the whole descending j solve.
