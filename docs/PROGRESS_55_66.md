@@ -1,5 +1,39 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Reconstructed kernel passes the literal initial checks
+
+`SEAInitialKernelGuards59` reflects the actual cyclic-kernel division
+identity through an injective coefficient map and obtains the exact
+original-curve odd division factor. Separability of the prime-to-field
+division polynomial gives squarefreeness; its odd-order cubic coprimality
+gives the cubic guard. The accepted literal eta program derives all of
+these properties for its actual direct kernel, including monicity, exact
+degree and positive degree, without a supplied factor/gcd success premise.
+
+`SEAInitialSourceChecks59` reifies that kernel into its canonical low-first
+integer array. The previously proved manual extended-Euclid semantics then
+force both actual source gcd outputs to be `[1]`, including the normalized
+integer-derivative array. The final `accepted_literal_source_context`
+endpoint constructs the checked split/compare context for either Python
+or C#, with the correct homomorphism, original kernel, curve, a-parameter,
+host model, valid initial component and normalized root state. No successful
+gcd, inverse receipt or caller-supplied array encoding is an input premise.
+
+All seven endpoints in two source/audit pairs pass fresh direct source
+compilation and foundational-only transitive axiom checks. Both modules
+use 3 GiB after measured 2 GiB memory-limit exits. The
+[receipt](benchmarks/sea-initial-source-checks-audit.json) pins all four
+files. The refreshed inventory is 32,129 public declarations, 17,029
+statically listed public names and 15,100 additional names in 115 batches.
+This is a scoped source/axiom result, not a full Lake/static/generated pass.
+The preceding 364-case Python/C# runtime receipt still matches unchanged
+host sources and its isolated assembly; no additional host code changed.
+
+The actual signed retry return and its completion still need composition
+with this derived context and kernel. Eta bijection, integer Newton division
+acceptance, exceptional finite-field signs/square roots, Atkin inclusion
+and fast-controller integration remain open. Parent rounds 16-19 stay open.
+
 ## 2026-10-23: Literal original-source kernel and acceptance bridge
 
 `SEASeriesScale59` proves exact q^n covariance for every convolution,

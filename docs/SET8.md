@@ -3,6 +3,16 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Literal initial checks and source context (2026-10-23):** The actual
+direct kernel derives the exact odd-division factor, squarefreeness and
+cubic coprimality. Its reified low-first integer array's derivative and
+cubic gcd checks both return `[1]`, supplying a valid normalized checked
+source context for either host. No caller-supplied gcd success, inverse
+receipt or array encoding is needed. All seven endpoints pass
+foundational-only audits at 3 GiB after actual 2 GiB failures:
+[receipt](benchmarks/sea-initial-source-checks-audit.json). Signed retry
+completion/return and the exceptional/eta/Atkin/controller gates remain open.
+
 **Direct original-source kernel (2026-10-23):** The complete literal
 ODE, logarithm, exponential and descending kernel program now has proved
 scale covariance. Its direct original-curve output equals the unscaled

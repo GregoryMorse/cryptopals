@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,122 explicit public theorem and lemma declarations**
+2026-10-23 found **32,129 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,147 unique names, of which 17,022
+The existing `Audit*.lean` files list 17,154 unique names, of which 17,029
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,594 local Lean files, including the copied
+The inventory also scans 9,598 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,18 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 29 further endpoints for full
+The latest Challenge 59 checkpoint checks seven further endpoints for the
+actual reconstructed kernel's odd-division factor, squarefreeness, cubic
+coprimality, both literal initial gcd outputs and derived valid/normalized
+source context. The final endpoint requires neither successful gcd nor
+inverse/array-encoding receipts. Its
+[receipt](benchmarks/sea-initial-source-checks-audit.json) pins four files;
+both modules pass at 3 GiB after measured 2 GiB memory-limit exits. All
+endpoints use foundational axioms only. Signed retry completion/return,
+exceptional branches, eta bijection, integer divisions, Atkin and controller
+integration remain open.
+
+The preceding Challenge 59 checkpoint checks 29 endpoints for full
 series/ODE/kernel weight covariance, equality of direct original-host and
 unscaled canonical reconstruction, equivalence of native guards and
 compiled inverse acceptance, and the actual original-source cyclic kernel

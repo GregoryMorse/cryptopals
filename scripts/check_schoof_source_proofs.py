@@ -162,6 +162,8 @@ AUDITS = (
     "AuditSEANativeCanonicalAcceptance59",
     "AuditSEADirectOriginalKernel59",
     "AuditSEAOriginalAcceptedSource59",
+    "AuditSEAInitialKernelGuards59",
+    "AuditSEAInitialSourceChecks59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

@@ -157,6 +157,14 @@ The following parts of Schoof's general-prime mathematics are proved:
   scaling regressions, including nonsquares and zero parameters/scales:
   [host receipt](benchmarks/sea-kernel-scale-parity.json).
 
+- The actual direct kernel now has the exact odd-division, squarefree and
+  cubic-coprime guards derived. Reifying its low-first integer array forces
+  both literal derivative/cubic gcd outputs to `[1]` and supplies the valid
+  normalized checked source context for either host. The final endpoint
+  has no supplied gcd, inverse receipt or array-encoding premise. All seven
+  endpoints pass foundational-only audits at 3 GiB after measured 2 GiB
+  failures: [receipt](benchmarks/sea-initial-source-checks-audit.json).
+
 The remaining research obligations are specific:
 
 1. Prove injectivity/surjectivity of the accepted finite-field eta-root/

@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,122 explicit public theorems/lemmas, 17,022 of them
+inventory is 32,129 explicit public theorems/lemmas, 17,029 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,147 unique names in total. The remaining declarations
+lists contain 17,154 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -252,6 +252,14 @@ not add rows to the parent-round totals:
    both real Python/C# kernel programs, coefficient and substitution
    covariance, nonsquare/zero scales, zero source/target parameters and
    small/published fields.
+   The direct kernel now also derives the initial torsion-factor,
+   squarefree and cubic-coprime guards. Its canonical low-first array's
+   **literal derivative and cubic gcd checks return `[1]`**; the actual
+   reified kernel constructs a valid normalized split/compare context
+   for either host model. No supplied gcd success, inverse receipt or
+   polynomial encoding remains in that final context endpoint:
+   [7-endpoint receipt](benchmarks/sea-initial-source-checks-audit.json).
+   Both composed modules pass at 3 GiB after measured 2 GiB failures.
    Still compose the signed return loop, root/data generation and full
    accepted/rejected control flow, and finish exceptional finite-field
    targets and B-sign/square-root completeness. The prior 36 full fast
