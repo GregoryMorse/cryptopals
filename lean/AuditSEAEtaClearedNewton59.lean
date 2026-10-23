@@ -1,0 +1,6 @@
+import SEAEtaClearedNewton59
+
+#print axioms Cryptopals.SEAEtaClearedNewton59.norm_series_expansion
+#print axioms Cryptopals.SEAEtaClearedNewton59.integral_cleared_newton
+#print axioms Cryptopals.SEAEtaClearedNewton59.norm_series_zero
+#print axioms Cryptopals.SEAEtaClearedNewton59.recovery_series_zero

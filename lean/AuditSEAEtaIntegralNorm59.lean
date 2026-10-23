@@ -1,0 +1,5 @@
+import SEAEtaIntegralNorm59
+
+#print axioms Cryptopals.SEAEtaIntegralNorm59.full_norm_integral
+#print axioms Cryptopals.SEAEtaIntegralNorm59.every_norm_coefficient_integral
+#print axioms Cryptopals.SEAEtaIntegralNorm59.every_norm_cell_integral

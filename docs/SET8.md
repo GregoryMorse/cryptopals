@@ -3,6 +3,25 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**General exact integer weighted Newton division (2026-10-23):**
+The actual cyclic conjugate product is a resultant over `PowerSeries Int`.
+Its whole coefficient stream is integral, with the correct phase support;
+the exceptional integer series is included. Normalization gives the exact
+host weights, indices, filtered power sums and carry shifts. Newton's
+identities now prove every retained checked integer division accepts.
+`integer_source_prefix_complete` constructs the complex root of unity
+internally, and `valid_prefix_next_cell_accepts` proves the source's next
+step from a correct prior prefix. No supplied successful generation,
+division receipt or numerical coefficient certificate remains. All 48
+new endpoints pass foundational-only audits at 2 GiB:
+[integral norm](benchmarks/sea-integer-series-norm-audit.json),
+[source division](benchmarks/sea-integer-newton-source-audit.json).
+All 65 prior scoped eta/kernel/Frobenius/Atkin endpoints were also rebuilt
+after generalizing the resultant theorem to integral domains. Hosts are
+unchanged. Still connect j extraction, retained residuals, serialization
+and the polynomial-first integer alternative, then finish exceptional
+fibers, root handling and the full fast controller.
+
 **Actual eta Frobenius and original-curve Atkin trace (2026-10-23):**
 The complete accepted labeling now intertwines actual torsion Frobenius
 and the source roots. It derives the projective eta norm and matrix step,

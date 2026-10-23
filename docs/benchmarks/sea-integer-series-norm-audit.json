@@ -1,0 +1,116 @@
+{
+  "recordedAtUtc": "2026-10-23T12:54:23.157677+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 25,
+  "modules": [
+    {
+      "module": "SEACyclotomicNorm59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.623,
+      "auditSeconds": 10.975,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaPhaseSeries59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.729,
+      "auditSeconds": 11.348,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEANormCoefficientAlgebra59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.716,
+      "auditSeconds": 18.633,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaIntegralNorm59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.894,
+      "auditSeconds": 10.835,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaPhaseRotation59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.017,
+      "auditSeconds": 11.693,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaNormSupport59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 13.781,
+      "auditSeconds": 11.584,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaIntegerNormalization59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 14.279,
+      "auditSeconds": 12.97,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEACyclotomicNorm59.lean": "14e8c699923583412b42b8df59d11c7122b582e12080503572076419f322e7af",
+    "lean/AuditSEACyclotomicNorm59.lean": "5b56d948840f01b6a336d45c4af3b0f265171413c70d587147b8c3ba5f73fc53",
+    "lean/SEAEtaPhaseSeries59.lean": "442d4a5884c20e7c42416e87ffef171f83d998ad4733811fc0006ff2e9586dd6",
+    "lean/AuditSEAEtaPhaseSeries59.lean": "f443c35a5cecf485c7f7567b420abf938212f62c2b2c051485dde2d36d60057f",
+    "lean/SEANormCoefficientAlgebra59.lean": "7e9304825ba5bcfef8b92e59a1e4edf676f167ab1552b8593b05703bf5d6c83d",
+    "lean/AuditSEANormCoefficientAlgebra59.lean": "c91850773e61902386acf82d86b14a276ec2b20bc941deacf4dfaa16869dc959",
+    "lean/SEAEtaIntegralNorm59.lean": "e5c709b336d57b97cce1570be011d808ca18288f2dfddc92411ecb70fe522332",
+    "lean/AuditSEAEtaIntegralNorm59.lean": "f5e86d4280aefdb0c47e009ab19859d109fe80791e08d42a4fb6bb985c7b4a1e",
+    "lean/SEAEtaPhaseRotation59.lean": "545847640aa1c71712e0cb0ca656173e139855f6b338bcbad09dba0456262d24",
+    "lean/AuditSEAEtaPhaseRotation59.lean": "0a801fc3dd6c4b1b43fb246630c2189b06671b6e238a3442627f0d6ad11b687d",
+    "lean/SEAEtaNormSupport59.lean": "3f5f0e6617845cae42d934d3f3bfffaf1e1117ba5235708569dcc14b3a0ccbdd",
+    "lean/AuditSEAEtaNormSupport59.lean": "07d622295c033581eaee39368a6509a9deef167e0b714821fa018df223733ed8",
+    "lean/SEAEtaIntegerNormalization59.lean": "5fea071336f736a99c7495aa17af55096eaae655cdd52012c894416f297c337d",
+    "lean/AuditSEAEtaIntegerNormalization59.lean": "697a25855b62358dfe16f64b513d326708580e3734822bcaa6e2b789d5e8e83a"
+  }
+}

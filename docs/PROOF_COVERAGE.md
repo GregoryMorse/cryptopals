@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,223 explicit public theorem and lemma declarations**
+2026-10-23 found **32,271 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,248 unique names, of which 17,123
+The existing `Audit*.lean` files list 17,296 unique names, of which 17,171
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,636 local Lean files, including the copied
+The inventory also scans 9,658 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,22 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks sixteen further endpoints in five
+The latest Challenge 59 checkpoint checks 48 further endpoints in eleven
+source/audit pairs. The cyclic norm over integer power series supplies the
+whole integral coefficient stream and its exact phase support. Newton's
+identities then prove acceptance of every retained default weighted
+integer division, with no supplied successful construction. The native
+prefix theorem constructs its primitive complex root internally. All eleven
+pairs pass at 2 GiB: [25-endpoint integral norm receipt](benchmarks/sea-integer-series-norm-audit.json),
+[23-endpoint source receipt](benchmarks/sea-integer-newton-source-audit.json).
+Every endpoint has foundational-only transitive dependencies. The 65 prior
+eta/kernel/Frobenius/Atkin endpoints were freshly rebuilt and audited after
+the resultant specialization was generalized to integral domains. Integer
+j-extraction/residual/serialization and polynomial-first integration,
+exceptional fibers and the full fast controller remain open. This is a
+scoped pass, not a repository-wide green gate.
+
+The preceding Challenge 59 checkpoint checks sixteen further endpoints in five
 source/audit pairs. Actual finite-field eta Frobenius and the projective
 norm are derived on the explicit all-root accepted domain. The literal and
 cached source-order scans retain the original curve trace, with a proved

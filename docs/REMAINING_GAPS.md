@@ -234,7 +234,29 @@ not add rows to the parent-round totals:
    host's squarefree/equal-degree checks**; it is not inferred from them.
    Zero-denominator/exceptional fibers remain outside the theorem. Parent
    16 stays open.
-   (iii) Discharge general acceptance of the integer Newton divisions.
+   (iii) **Default integer Newton division gate closed 2026-10-23.**
+   The ordinary eta conjugates are a cyclic resultant over
+   `PowerSeries Int`. Phase decomposition, actual conjugate rotation and
+   the exceptional series give the full integral norm and its exact
+   remainder-class support. Removing the common phase gives the source's
+   `floor(i*v/ell)` weights and carry shifts. Its filtered power sums are
+   the literal retained Python/C# target cells. Newton's identities now
+   descend to an integer coefficient identity, so
+   `SEAEtaIntegerSource59.integer_source_prefix_complete` proves the base
+   row and every retained checked division. The final theorem constructs
+   its own complex root of unity. A valid computed prefix always extends
+   through `valid_prefix_next_cell_accepts`, with no supplied successful
+   generation or exact-division premise. All parameters/precision are
+   general, rather than a family of numerical coefficient certificates:
+   [25-endpoint integral norm receipt](benchmarks/sea-integer-series-norm-audit.json),
+   [23-endpoint source receipt](benchmarks/sea-integer-newton-source-audit.json).
+   All eleven pairs pass at 2 GiB. This closes the mathematical/algorithmic
+   division gate for the default weighted integer route. Still compose
+   these rows through j extraction, every retained residual check and
+   serialization into the actual generated fiber; connect the
+   polynomial-first integer alternative as well. This is the next native
+   generator integration step, not a request for exhaustive cell evaluation.
+   (iv) **Exceptional finite-field proposal integration remains open.**
    The `dj=0` fourth-weight formula has now been corrected in both hosts
    and proved analytically, including actual generated quotient a4; all
    eleven endpoints pass at 2 GiB. See the
@@ -309,8 +331,8 @@ not add rows to the parent-round totals:
    and original-curve trace/sign handoff on the explicit nonzero
    denominator-norm domain. Nonsplit roots need no rational generators.
    Next cover the host's accepted squarefree fibers with a zero denominator
-   norm, then connect the actual generated/serialized rows (including
-   integer-division acceptance). Do not replace these obligations with a
+   norm, then connect the actual generated/serialized rows using the proved
+   integer-division theorem. Do not replace these obligations with a
    supplied geometric premise or a per-observation Schoof check.
 7. **19: fast-controller integration (open, depends on 17b and 18).**
    Instantiate per-prime soundness, ordinary witness, cache, matching, CRT

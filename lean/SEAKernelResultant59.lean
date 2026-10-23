@@ -60,7 +60,7 @@ theorem eval_swap (t : R) (P : R[X][X]) :
     rw [Bivariate.swap_monomial,Polynomial.eval_mul,coeff,Polynomial.eval_C,Polynomial.map_monomial]
     exact Polynomial.C_mul_X_pow_eq_monomial
 
-theorem norm_specializes_to_product {F I : Type*} [Field F] [Fintype I]
+theorem norm_specializes_to_product {F I : Type*} [CommRing F] [IsDomain F] [Fintype I]
     (f : R →+* F) (fiber : R[X]) (P : R[X][X]) (n : Nat)
     (bound : (Bivariate.swap P).natDegree ≤ n) (eta : I → F)
     (factorization : fiber.map f = ∏ i : I, (Polynomial.X-Polynomial.C (eta i))) :
@@ -96,7 +96,7 @@ theorem norm_specializes_to_product {F I : Type*} [Field F] [Fintype I]
   congr 1
   ext r <;> simp [RingHom.comp_apply,Polynomial.coe_mapRingHom,Polynomial.coe_evalRingHom]
 
-theorem scalar_resultant_specializes_to_product {F I : Type*} [Field F] [Fintype I]
+theorem scalar_resultant_specializes_to_product {F I : Type*} [CommRing F] [IsDomain F] [Fintype I]
     (f : R →+* F) (fiber P : R[X]) (n : Nat) (bound : P.natDegree ≤ n) (eta : I → F)
     (factorization : fiber.map f = ∏ i : I, (Polynomial.X-Polynomial.C (eta i))) :
     f (Polynomial.resultant fiber P (Fintype.card I) n) = ∏ i : I, P.eval₂ f (eta i) := by

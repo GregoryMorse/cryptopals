@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-23T11:49:49.448467+00:00",
+  "recordedAtUtc": "2026-10-23T12:44:01.342783+00:00",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
   "passed": true,
@@ -10,8 +10,8 @@
       "theorems": 4,
       "memoryCapMiB": 2048,
       "memory2048FailureObserved": false,
-      "sourceSeconds": 15.518,
-      "auditSeconds": 21.092,
+      "sourceSeconds": 10.013,
+      "auditSeconds": 10.062,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -23,8 +23,8 @@
       "theorems": 3,
       "memoryCapMiB": 3072,
       "memory2048FailureObserved": true,
-      "sourceSeconds": 23.621,
-      "auditSeconds": 11.271,
+      "sourceSeconds": 10.997,
+      "auditSeconds": 10.525,
       "axioms": [
         "Classical.choice",
         "Quot.sound",

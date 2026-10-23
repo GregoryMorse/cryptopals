@@ -1,0 +1,5 @@
+import SEACyclotomicNorm59
+
+#print axioms Cryptopals.SEACyclotomicNorm59.cyclic_element_evaluation
+#print axioms Cryptopals.SEACyclotomicNorm59.cyclic_norm_product
+#print axioms Cryptopals.SEACyclotomicNorm59.cyclic_norm_coefficient

@@ -1,5 +1,49 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: General exact integer Newton division, without a success premise
+
+The default weighted integer generator's division gate is now proved.
+`SEAEtaIntegerSource59.integer_source_prefix_complete` constructs the base
+row and proves every retained `checkedDivide` accepts the prescribed
+integer quotient. `valid_prefix_next_cell_accepts` supplies the inductive
+algorithmic step for an arbitrary correct computed prefix. The parameters
+`ell>0`, `s`, `v` and precision are general. No successful full generation,
+exact-division receipt, finite sample or cached coefficient table is an
+input. The final theorem constructs its own primitive complex root.
+
+The proof takes a cyclic resultant over `PowerSeries Int`. Grouping an
+arbitrary integer stream by the phase of its Laurent exponent recovers
+the actual root-of-unity conjugates after specialization. This proves the
+entire ordinary product integral, and multiplying by the exceptional
+integer series proves the whole norm integral. Conjugate rotation proves
+its precise congruence-class support. Downsampling then gives the hosts'
+exact remainder-plus-ell*n indices and pole weights. The exceptional
+contribution and ordinary filtered powers equal the literal finite target
+cells. Newton's identities descend through the injective integer map and
+q=t^ell expansion; their carry shifts agree with the actual finite
+convolutions. Thus the checked numerator is exactly `i * coefficient`.
+
+The resultant specialization theorem was generalized from fields to
+commutative integral domains, which is needed for the power-series ring.
+All 65 previously scoped eta/kernel/Frobenius/Atkin endpoints were freshly
+rebuilt and re-audited after that signature change. The 48 new endpoints
+in eleven pairs pass fresh source and foundational-only axiom audits:
+[25-endpoint integral-series receipt](benchmarks/sea-integer-series-norm-audit.json),
+[23-endpoint source-division receipt](benchmarks/sea-integer-newton-source-audit.json).
+All new pairs use 2 GiB. The resultant is a proof witness; the efficient
+manual Python/C# algorithm is unchanged. The earlier 364-case source and
+assembly pins remain regression evidence.
+
+This closes the default integer weighted-Newton mathematical/algorithmic
+division obligation. Complete integer modular-generation integration still
+needs the j-extraction/retained-residual/serialized-row handoff and the
+polynomial-first integer alternative. Exceptional/zero-denominator finite
+fibers, root handling and the full fast SEA controller remain open. Parent
+rounds 16-19 are not marked complete. Current inventory: 32,271 public
+declarations, 17,171 static public matches, 17,296 unique static names,
+15,100 missing static listings in 115 generated batches, 189 duplicates.
+These scoped checks do not establish a full repository build/audit pass.
+
 ## 2026-10-23: Actual eta Frobenius, source-order Atkin, and original trace signs
 
 The accepted complete fiber is transported onto the actual base-changed

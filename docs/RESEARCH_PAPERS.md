@@ -97,6 +97,20 @@ The following parts of Schoof's general-prime mathematics are proved:
   The finite nonzero denominator-norm input is stronger than the host's
   present squarefree/equal-degree checks. Exceptional/zero-denominator
   fibers and full native generation/controller integration remain open.
+- General exactness of the default integer weighted-Newton divisions is
+  now derived from the whole cyclic norm over `PowerSeries Int`. Phase
+  decomposition and conjugate rotation prove integrality and exact support,
+  including the exceptional series. The normalized power sums are the
+  literal finite source target cells. Newton's identities give the exact
+  integer numerator, and every correct prior prefix extends with an accepted
+  quotient. No sampled coefficient, successful-generation receipt or
+  exact-division hypothesis remains. The final source theorem supplies its
+  own complex root of unity. Forty-eight endpoints pass foundational-only
+  audits at 2 GiB ([integral norm](benchmarks/sea-integer-series-norm-audit.json),
+  [source division](benchmarks/sea-integer-newton-source-audit.json)). The 65
+  prior scoped endpoints were rebuilt after the resultant generalization.
+  Native j-extraction/residual/serialization and polynomial-first integration
+  remain distinct obligations; this does not close the full SEA controller.
 - The `dj=0` proposal's fourth-weight formula now includes the second
   j-partial. Eleven new endpoints prove its actual implicit/Ramanujan
   derivation and generated quotient coefficient at 2 GiB. A nonlinear-j

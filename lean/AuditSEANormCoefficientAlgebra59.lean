@@ -1,0 +1,5 @@
+import SEANormCoefficientAlgebra59
+
+#print axioms Cryptopals.SEANormCoefficientAlgebra59.norm_coefficient_map
+#print axioms Cryptopals.SEANormCoefficientAlgebra59.norm_coefficient_equiv
+#print axioms Cryptopals.SEANormCoefficientAlgebra59.norm_coefficient_scale

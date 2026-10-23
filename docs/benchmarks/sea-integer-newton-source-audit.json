@@ -1,0 +1,71 @@
+{
+  "recordedAtUtc": "2026-10-23T13:20:58.995800+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 23,
+  "modules": [
+    {
+      "module": "SEAEtaClearedPowerSums59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 14.737,
+      "auditSeconds": 10.664,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaClearedNewton59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.062,
+      "auditSeconds": 11.674,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaNewtonReweight59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 12.386,
+      "auditSeconds": 11.543,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaIntegerSource59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 17.786,
+      "auditSeconds": 20.637,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaClearedPowerSums59.lean": "e0df4cd26a6bc8039316e37becbfe962c8d6cf47f2f11daedfdd512b6c5c62c1",
+    "lean/AuditSEAEtaClearedPowerSums59.lean": "97fe1583196f05ec12eabf1fd1a04d34fea6306878c32988985a63d45d2d2a9f",
+    "lean/SEAEtaClearedNewton59.lean": "a7f5fcc43d4699e417e81433113e4ad8a18622d67c62259f4f3d486a645d08ce",
+    "lean/AuditSEAEtaClearedNewton59.lean": "63f920823375056ce4b01ce8a55e41f9fd26624ff4189f4bf0c37d53aab2c375",
+    "lean/SEAEtaNewtonReweight59.lean": "86b3c08b3c2508ac9f016097c16740742037ecff9ac5fecadab02cdc972e9038",
+    "lean/AuditSEAEtaNewtonReweight59.lean": "8060e03c20c32f7fb7d0dfe90329555d52ef7021836d9284a4d9e2a9397bbda9",
+    "lean/SEAEtaIntegerSource59.lean": "85cc57b6980e48c71a6c767a76fecf55e9460a3e4a774baea1d309cb5f69319a",
+    "lean/AuditSEAEtaIntegerSource59.lean": "c7d849365d7e9b0c7ff412fcbaf61a3e544e4709b7f9b5e7c6ebd00153fcc0c6"
+  }
+}
