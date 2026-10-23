@@ -60,6 +60,7 @@ def main() -> None:
     lake = lake_path(None)
     audits = (*AUDITS, *HOST_AUDITS) if options.host else AUDITS
     focused_configuration = None
+    source_hashes = {}
     if options.host:
         from check_curve_order59_remote import focused_configuration as focus
 
@@ -74,6 +75,14 @@ def main() -> None:
             }
         )
         modules, _ = dependency_order(list(audits))
+        source_names = [f"lean/{name.replace('.', '/')}.lean" for name in modules]
+        source_names.extend(
+            ["lean/lakefile.toml", "lean/lake-manifest.json", "lean/lean-toolchain"]
+        )
+        source_hashes = {
+            name: sha256((ROOT / name).read_bytes()).hexdigest()
+            for name in source_names
+        }
         focused_configuration = focus(
             (lean / "lakefile.toml").read_text(encoding="utf-8"),
             modules,
@@ -220,7 +229,14 @@ def main() -> None:
         "unconditionalFailureBoundCertified": False,
     }
     if options.host:
+        if any(
+            sha256((ROOT / name).read_bytes()).hexdigest() != expected_hash
+            for name, expected_hash in source_hashes.items()
+        ):
+            raise RuntimeError("RC4 proof sources changed during the build/audit")
         report.update(
+            sourceSha256=source_hashes,
+            localDependencyModules=len(modules),
             originalConfigurationSha256=sha256(
                 (lean / "lakefile.toml").read_bytes()
             ).hexdigest(),

@@ -20,6 +20,16 @@ whole-cookie result differs from `some cookie` with probability at most
 rejection, a wrong byte and no released cookie. Its public corollary
 `conditional_finish_failure_128` gives the required `2^-128` bound.
 
+| Failure event | Bound under `H_RC4` and the sampling model |
+|---|---:|
+| Operational calibration rejects | `2^-130` |
+| Some selected cookie byte is wrong or lacks its required margin | `2^-129` |
+| Either event | `3*2^-130 < 2^-128` |
+
+The separate empirical validation has false-certification probability at
+most `2^-130`. Its rejection event is not part of the operational recovery
+experiment and is not silently assigned that bound.
+
 `H_RC4` remains the exact population first/second-moment premise described
 in [the moment audit](RC4_SCORE_MOMENTS.md). A cached observation is not a
 deductive proof of it. The paper's sampled table fixes weights; its
@@ -55,6 +65,10 @@ The individual histograms are bounded by their sample counts. The saved
 experiment completed those configured budgets. The model assumes its
 specified draws complete; OS, file-integrity and machine-resource behavior
 are separate from the entropy and population laws.
+
+This is algorithmic correspondence between explicit host loops and Lean
+definitions. It does not verify literal Python/C# syntax trees, compilers,
+the operating system or physical randomness.
 
 ## Replaying the completed experiment
 
