@@ -1,5 +1,17 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Ordered weight-two kernel sums (Challenge 59, 2026-10-23).**
+The coordinate-sum argument now has a proved convergence foundation in
+`SEAComplexOrderedG2Sum59`, `SEAComplexOrderedP59`,
+`SEAComplexResidueEquiv59` and `SEAComplexWeightTwoDistribution59`.
+Horizontal rows converge absolutely; the Fourier expansion proves the
+outer G2 rows summable. Only the regularized P series is rearranged as a
+two-dimensional absolutely convergent series. The exact residue bijection
+gives the ordinary finite P sum `G2((tau+r)/ell)-ell*G2(tau)` and exceptional
+sum `ell^2*G2(ell*tau)-ell*G2(tau)`. All 24 endpoints pass foundational-only
+audits at 2 GiB. The full actual-kernel reindexing, half-kernel coefficient
+normalization and finite-field transfer remain separate obligations.
+
 **Actual normalized source/target handoff (Challenge 59, 2026-10-23).**
 `SEAEtaCurveTarget59` proves the exact period scale `pi^2/3` for source and
 quotient a4/a6 and their common discriminant normalization. The exact eta

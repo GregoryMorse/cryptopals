@@ -1,5 +1,28 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Ordered weight-two distribution for the coordinate sum
+
+`SEAComplexOrderedG2Sum59` proves summability of every horizontal
+inverse-square row and, using the actual Fourier expansion, absolute
+summability of the outer G2 rows. It identifies that ordered sum with
+Mathlib's G2 and its exact normalized E2 value. It does not assert
+absolute convergence of the unregularized two-dimensional weight-two
+lattice series.
+
+`SEAComplexOrderedP59` transports the absolutely convergent regularized
+Weierstrass P sum to integer coordinates, justifies its row decomposition,
+and proves that each shifted outer-row sum is P(q)+G2. An exact integer
+residue bijection in `SEAComplexResidueEquiv59` then allows finite-coset
+reindexing in `SEAComplexWeightTwoDistribution59`.
+
+The resulting ordinary sum is `G2((tau+r)/ell)-ell*G2(tau)`; the exceptional
+sum is `ell^2*G2(ell*tau)-ell*G2(tau)`. Both sums include the zero
+representative, whose regularized P value is zero. All 24 endpoints compile
+and their four axiom audits contain only foundational axioms at 2 GiB.
+The actual full-kernel representative bijection and half-kernel/source
+coordinate-sum handoff remain to be composed. The finite-characteristic
+norm/Frobenius gate remains open.
+
 ## 2026-10-23: Source-shaped coefficients reach the genuine normalized quotient
 
 `SEAEtaCurveTarget59` proves the exact period scale `c=pi^2/3` and the

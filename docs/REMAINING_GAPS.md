@@ -172,8 +172,17 @@ not add rows to the parent-round totals:
    covariance composes the generated-relation formulas with the genuine
    quotient's actual a4/a6; the stated nonvanishing guards remain explicit.
    All fifteen endpoints pass foundational-only audits at 2 GiB.
-   Finish the coordinate-sum formula and integral reduction with Frobenius
-   compatibility. The source's accepted/rejected finite-field paths still
+   **Closed ordered weight-two distribution:**
+   `SEAComplexOrderedG2Sum59` proves horizontal convergence and absolute
+   summability of the outer G2 rows from their Fourier series.
+   `SEAComplexOrderedP59` splits only the absolutely convergent regularized
+   P sum into those rows. `SEAComplexResidueEquiv59` provides the exact
+   integer residue bijection; `SEAComplexWeightTwoDistribution59` derives
+   the ordinary and exceptional finite P sums. All 24 endpoints pass
+   foundational-only audits at 2 GiB. Identifying these explicit
+   representatives with the entire actual curve kernel remains to finish
+   the coordinate-sum formula. Integral reduction with Frobenius
+   compatibility is still open. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;

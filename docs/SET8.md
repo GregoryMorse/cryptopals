@@ -1,5 +1,13 @@
 # Set 8 implementation and proof scope
 
+**Ordered weight-two distribution (2026-10-23):** Four new modules prove
+the horizontal/outer G2 convergence, the regularized P row decomposition,
+the exact integer residue bijection and both ordinary/exceptional finite
+P sums. All 24 endpoints pass foundational-only audits at 2 GiB. The
+unregularized two-dimensional weight-two series is not rearranged.
+Actual full-kernel reindexing, the half-kernel/source coordinate-sum
+handoff and finite-field norm/Frobenius transfer remain open.
+
 **Actual normalized coefficient/j handoff (2026-10-23):**
 [`SEAEtaCurveTarget59`](../lean/SEAEtaCurveTarget59.lean) proves the exact
 source and quotient period scale `pi^2/3`, a4/a6 and discriminants. It

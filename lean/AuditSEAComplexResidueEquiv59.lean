@@ -1,0 +1,4 @@
+import SEAComplexResidueEquiv59
+
+#print axioms Cryptopals.SEAComplexResidueEquiv59.residue_index_bijective
+#print axioms Cryptopals.SEAComplexResidueEquiv59.residue_equiv_value

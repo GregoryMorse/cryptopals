@@ -1,0 +1,10 @@
+import SEAComplexOrderedP59
+
+#print axioms Cryptopals.SEAComplexOrderedP59.lattice_index_value
+#print axioms Cryptopals.SEAComplexOrderedP59.p_term_summable
+#print axioms Cryptopals.SEAComplexOrderedP59.p_eq_product_sum
+#print axioms Cryptopals.SEAComplexOrderedP59.p_row_sum
+#print axioms Cryptopals.SEAComplexOrderedP59.p_eq_ordered_sum
+#print axioms Cryptopals.SEAComplexOrderedP59.horizontal_rows_summable
+#print axioms Cryptopals.SEAComplexOrderedP59.shifted_rows_summable
+#print axioms Cryptopals.SEAComplexOrderedP59.shifted_rows_value

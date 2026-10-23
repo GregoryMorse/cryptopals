@@ -1,0 +1,8 @@
+import SEAComplexWeightTwoDistribution59
+
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.ordinary_row_residue
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.ordinary_G2_distribution
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.ordinary_P_sum
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.horizontal_division_distribution
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.exceptional_G2_distribution
+#print axioms Cryptopals.SEAComplexWeightTwoDistribution59.exceptional_P_sum
