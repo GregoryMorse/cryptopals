@@ -167,3 +167,11 @@ peak RSS. The latter failed at 3 GiB and passed at 4 GiB with 3,488,396 KiB
 peak RSS. The remote worker gives the complete graph 6 GiB of allocation
 headroom; the original local Lake limits remain unchanged. These limits
 affect resource policy, not theorem premises or accepted axioms.
+
+The [Linux environment receipt](benchmarks/curve-order59-build-environment.json)
+records these probes, the cache client's source/binary hashes and the
+process file limit. On the 128-core host, cached Mathlib unpacking exceeded
+the default 1,024-descriptor soft limit. Set `ulimit -n 65536` before
+launching there; this changes the build process's limit, not system policy.
+The cache-private curl is linked to the system OpenSSL and retains normal
+TLS certificate verification. Use a new result directory for a new launch.

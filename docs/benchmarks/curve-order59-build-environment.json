@@ -1,0 +1,67 @@
+{
+  "recordedAtUtc": "2026-10-23T21:00:18.475112+00:00",
+  "scope": "Linux build environment and allocation measurements; not a theorem or clean-build receipt",
+  "platform": "Linux-5.14.0-687.36.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "logicalCpus": 128,
+  "initialCompilerAllocationFailures": {
+    "capMiB": 2048,
+    "modules": [
+      "SchoofDivisionSteps",
+      "SchoofOddVertical"
+    ],
+    "exitCode": 134,
+    "logSha256": "378983342ce4fc1f2936e4d33d3e524e58a5d302cd035cff255f75e5e8f17c68"
+  },
+  "measuredProbes": [
+    {
+      "module": "SchoofDivisionSteps",
+      "sourceSha256": "5fa26422c0cba61b13640de083005da1fc59da6ab5d486247caf317f91ebe415",
+      "allocationCapMiB": 3072,
+      "exitCode": 0,
+      "peakRssKiB": 2561552,
+      "mode": "source typecheck with Lake-generated setup; no output artifact",
+      "logSha256": "992ef7151970e4ca5c304ffba042ca74feaaaa572ca306c504f8274ac0327feb"
+    },
+    {
+      "module": "SchoofOddVertical",
+      "sourceSha256": "6e7c70167476eb7bd36d697876c9305a0736943477ab864e625501d6f0004fb4",
+      "allocationCapMiB": 3072,
+      "exitCode": 134,
+      "peakRssKiB": 3300472,
+      "mode": "source typecheck with Lake-generated setup; no output artifact",
+      "logSha256": "784c3d6a524d89f29c8296ffb0b426c5ef4657d74ce94a24ee4c70acd92a6805"
+    },
+    {
+      "module": "SchoofOddVertical",
+      "sourceSha256": "6e7c70167476eb7bd36d697876c9305a0736943477ab864e625501d6f0004fb4",
+      "allocationCapMiB": 4096,
+      "exitCode": 0,
+      "peakRssKiB": 3488396,
+      "mode": "source typecheck with Lake-generated setup; no output artifact",
+      "logSha256": "706ad9189e14e4fda8d847f91f50c253ad71556ff7aefa28b1b6fd9170dbf8a0"
+    }
+  ],
+  "remoteCompilerAllocationCeilingMiB": 6144,
+  "compilerConcurrencyLimit": 32,
+  "threadsPerCompiler": 2,
+  "runtimeLaunch": {
+    "openFileLimitBefore": [
+      1024,
+      524288
+    ],
+    "openFileLimit": [
+      65536,
+      524288
+    ],
+    "reason": "128-core Mathlib cache unpacking exceeded default 1024 descriptor soft limit; no local proof artifacts existed before restart",
+    "mathlibCurlProvenance": "../private-curl-cache/curl-provenance.json"
+  },
+  "mathlibCacheCurl": {
+    "sourceUrl": "https://curl.se/download/curl-7.88.1.tar.xz",
+    "sourceSha256": "1dae31b2a7c1fe269de99c0c31bb488346aab3459b5ffca909d6938249ae415f",
+    "binarySha256": "93d0efe6f42b92afbc6aa87b9e79c61120304b4d1b7876d62b48e484cb223a14",
+    "version": "curl 7.88.1 (x86_64-pc-linux-gnu) libcurl/7.88.1 OpenSSL/3.5.5 zlib/1.2.11 zstd/1.5.5\nRelease-Date: 2023-02-20\nProtocols: dict file ftp ftps gopher gophers http https imap imaps mqtt pop3 pop3s rtsp smb smbs smtp smtps telnet tftp\nFeatures: alt-svc AsynchDNS HSTS HTTPS-proxy IPv6 Largefile libz NTLM NTLM_WB SSL threadsafe TLS-SRP UnixSockets zstd\n",
+    "tlsVerification": "enabled"
+  },
+  "sourceSnapshotSha256": "579dad3672cb8f328192731cf6e67030171e5ff9b12b84d9e0e7d2d5e264ccbf"
+}
