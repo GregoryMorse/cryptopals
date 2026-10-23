@@ -63,6 +63,7 @@ def main():
             for name in (
                 "sea",
                 "sea_atkin",
+                "sea_proposal",
                 "sea_elkies",
                 "eta_modular",
                 "prime_field",

@@ -16,6 +16,7 @@ from .number_theory import inverse
 from .prime_field import legendre_manual
 from .schoof import _PolynomialQuotient
 from .schoof_primes import trial_prime
+from .sea_proposal import all_roots_guarded
 
 Matrix = tuple[int, int, int, int]
 
@@ -165,7 +166,7 @@ def atkin_restriction(
     except ValueError:
         return None
     order = equal_factor_degree(relation.specialize(j, p), p, ell)
-    if order is None:
+    if order is None or not all_roots_guarded(relation, j, p):
         return None
     candidates = atkin_candidates_from_projective_order(ell, p, order)
     return AtkinRestriction(ell, order, candidates) if candidates else None

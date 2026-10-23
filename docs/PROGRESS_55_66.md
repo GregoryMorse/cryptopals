@@ -1,5 +1,47 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Guarded fast Atkin closed through the actual eta quotient
+
+Both native Atkin entry points now enforce the previously missing inverse
+domain. The new shared generic proposal runs over the whole generated eta
+quotient, using the manual extended-Euclid inverse and its checked product
+certificate for every division. A nonunit rejects the restriction and the
+existing controller takes exact fallback. The guard neither factors the
+fiber nor computes a Schoof observation.
+
+`SEAUnitCheckedExpression59` proves that success supplies every original
+field inverse guard at every quotient root; any certified inverse gives
+the same ring element. `SEAQuotientDomain59` identifies quotient units with
+polynomial coprimality and constructs evaluation at any extension-field
+root. `SEAQuotientNormDomain59` constructs the complete splitting and
+derives the actual denominator norm's nonvanishing from that checked
+program. `SEAUnitGuardedAtkin59.guarded_degree_retains_actual_trace`
+combines the actual field/integer generated rows, unit check and cached
+degree scan into one guarded return retaining the original trace. No
+caller-supplied norm, splitting, kernel labeling, matrix, basis or trace
+sign is introduced. The original specialized field program remains an
+independent reference for the shared generic arithmetic.
+
+All 13 endpoints pass focused foundational-only audits in four pairs:
+[proof receipt](benchmarks/sea-quotient-domain-source-audit.json).
+The two pure ring/quotient pairs use 2 GiB; the two composed pairs use
+3 GiB after actual 2 GiB memory-limit exits. Both hosts agree on 1,350
+field programs and 96 quotient domains, including six fully split
+accept/reject cases ([receipt](benchmarks/sea-quotient-domain-host-routes.json)).
+The fresh [36-execution receipt](benchmarks/sea-host-routes.json) has identical
+Python/C# outputs and control metadata; the [364-case scaling receipt](benchmarks/sea-kernel-scale-parity.json)
+also passes on current sources. All 121 existing focused Python tests and
+the new injected equal-degree/zero-j-partial boundary regression pass.
+
+[The domain derivation](SEA_UNIT_DOMAIN.md) states the algorithmic proof
+scope and exact fallback behavior. Round 18 is closed for this guarded
+fast route. Rounds 16-17 still require exceptional finite-field Elkies
+target identities/composition; round 19 still requires the complete fast
+counting-controller/cache/matching/CRT theorem. Current inventory: 32,367
+public declarations, 17,267 static public matches, 17,392 unique static
+names, 15,100 missing static listings in 115 generated batches and 189
+duplicates. These focused receipts do not establish a full build/audit pass.
+
 ## 2026-10-23: Manual Tonelli-Shanks and complete target signs
 
 The shared manual Python/C# square-root mathematics is now proved through

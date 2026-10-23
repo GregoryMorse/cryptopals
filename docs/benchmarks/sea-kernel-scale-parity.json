@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-23T09:30:01.379095+00:00",
+  "recordedAtUtc": "2026-10-23T15:15:10.777281+00:00",
   "passed": true,
   "scope": "Actual Python/C# full-kernel coefficient and substitution scaling parity; regression, not a geometry proof",
   "sourceSha256": {
@@ -26,8 +26,9 @@
     "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Set8/sea.py": "31a595c02ac3dae26fa89892c8f92751526436357d12c06e47b234159502815e",
-    "Python/Set8/sea_atkin.py": "38de5f5d074a65aabcb588b977984db8236732668d3b5c625e6f8a8beee1354e",
+    "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
     "Python/Set8/sea_elkies.py": "11b37cb8e46474fc02ca4ad953346e610f68f650ae49d629844d6ebc48072033",
+    "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
     "Python/Set8/sea_small_prime.py": "1bfb8bdf13bcb45ad82843780d205577b22ecd68ea62507fb403373b216a8355",
     "Python/Set8/Solution8_57.py": "fe777896661fa6369117e624adf5c445a705e09d75e592cb1f48674421604009",
     "Python/Set8/Solution8_58.py": "c7fa56b6ebef6eaf10ab69cbeac2c8de392e9f81dfbdcc32d70b46e53a21b4e4",
@@ -151,9 +152,10 @@
     "CSharp/Set8/Runner.cs": "34b36247bf4d5058817639d4d565833a8750d316ce29d87990df0ae6c4a5b6fd",
     "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
-    "CSharp/Set8/SeaAtkin.cs": "f9630a17e28a00237d95b60b8c4adbec896d42c1f118114d7133083c78d886fe",
+    "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
     "CSharp/Set8/SeaElkies.cs": "38ab257fd9c7d068393f42b8c5c8332d262cd1d5113558d4676dbb9daa7842dd",
     "CSharp/Set8/SeaPointCount.cs": "2207b810afa6430ba9fa194af98475dc9fac590bfeed907679923bf182785618",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
     "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
     "CSharp/Set8/Solution8_57.cs": "7bb2c60f3713052ebd89cd384f3e5bb2d6d21eaa7705250e56d93aca5103a293",
     "CSharp/Set8/Solution8_58.cs": "fd212c43327f9721fbfd7b8b6fe0cb93f58a12da111a26558514cb100168fa0c",
@@ -169,8 +171,8 @@
     "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
     "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64"
   },
-  "testedAssemblySha256": "48cc18e473f4440604ba3ed0eba04d7ea2f07d88fbefb1dca6920bc09c33feef",
-  "wallSeconds": 5.539,
+  "testedAssemblySha256": "f02e625fa89699779e3379cf40a0369f2b8a5b2a457aa28b46569a8e864d7539",
+  "wallSeconds": 3.147,
   "nonsquareScales": {
     "101": 2,
     "1009": 11,

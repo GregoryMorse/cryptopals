@@ -6,7 +6,7 @@ named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **53 rows: 15 closed, 4 superseded, and 34 open** at this checkpoint.
+There are **53 rows: 16 closed, 4 superseded, and 33 open** at this checkpoint.
 Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. Challenge 39 is also closed for the default fresh-key source under IID uniform OS bytes and the named published theta estimate; its strong-liar count is now proved. Challenge 47's fixed 256-bit run has a checked complete oracle transcript and zero fixture failure. Challenge 48's fixed 768-bit run now has a certified two-prime CRT/oracle bridge and zero modeled failure. The next open parent row is **07 - Challenge 55**.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
@@ -21,11 +21,11 @@ table below gives the exact exit test for each round.
 | 47–48 | 0 | Both fixed oracle transcripts and prime/CRT bridges are certified. |
 | 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
 | 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
-| 59 Schoof/SEA | 4 | Schoof integration/resource evidence is closed; four separate SEA rounds remain; the memoized recurrence and uniform odd-prime residue gates are closed under the agreed algorithmic proof scope. |
+| 59 Schoof/SEA | 3 | Schoof integration/resource evidence and guarded fast Atkin are closed; exceptional finite-field Elkies geometry and complete fast-controller integration remain. |
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **34** | **Current requested focus: Challenge 59; the earlier Challenge 55 gaps remain open.** |
+| **Total** | **33** | **Current requested focus: Challenge 59; the earlier Challenge 55 gaps remain open.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,354 explicit public theorems/lemmas, 17,254 of them
+inventory is 32,367 explicit public theorems/lemmas, 17,267 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,379 unique names in total. The remaining declarations
+lists contain 17,392 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -77,7 +77,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 15 · 59 | **Closed 2026-10-23.** `SchoofCountReport59.count_report_correct` proves automatic finite-prefix completion, actual cardinality and aggregate scan bounds. `SchoofPublishedBudget59` makes the published-field bounds concrete: 16 odd residues, 33,456 component attempts and 15,941,068 zero-test calls. There is no mathematical wrong-answer or search-exhaustion outcome. The fresh [published host receipt](benchmarks/schoof-published-host-routes.json) records all sixteen complete executions: four independently certified 128-bit curves, default and exact odd-prime routes, Python and C#. Expected orders, traces, moduli and every residue agree. Current source and tested assembly SHA-256 pins match. Measured process wall times are 1,847.566-6,820.450 seconds and peak working sets 40.56-91.91 MiB. These are measured executions of the counters, distinct from the independent order certificates. |
 | 16 · 59 SEA | **Actual kernel Frobenius and quotient/isogeny descent subgates closed 2026-10-23.** `SEACyclicKernelFrobenius59` proves kernel/subgroup equality, coefficient naturality, exact Frobenius periods and prime-field descent iff subgroup stability. `SEARationalKernelQuotient59` constructs the smooth descended target; `SEACyclicQuotientDescent59` descends the actual morphism, proving its degree, separability and geometric kernel, with no rational-generator or finite-extension premise. The guarded product identity and actual eta-root/torsion-line bijection are now derived when the explicit denominator norm is nonzero, without a supplied splitting or bijection. The actual eta/Frobenius and generated-source-order Atkin handoffs are now derived on that domain, including the original curve under nonsquare scaling. Still cover fibers outside this domain, exceptional targets and the complete native controller. The extra acceptance-domain condition is not inferred from the host's present squarefree-fiber check. |
 | 17 · 59 SEA | **Accepted literal Elkies reconstruction, signed retry and finite restart budget closed 2026-10-23.** `SEAReconstructedBounded59.accepted_literal_retry_bounded` derives the actual original-curve kernel, initial gcd checks, checked callbacks, successful retry and true trace from an actual eta root and the literal proposal's acceptance. Every reached kernel guard is proved; completed scans have one signed match; both split children agree on the original subgroup's eigenvalue. The complete retry takes at most `4d-1` component attempts, including unsuccessful parent scans. No successful-run, supplied leaf, comparison or no-failure premise remains. The [26-endpoint completion audit](benchmarks/sea-retry-completion-audit.json) and [3-endpoint budget audit](benchmarks/sea-retry-budget-audit.json) pass. Generated modular rows/partials, linear/quadratic root data and manual square-root/B-sign enumeration are now proved. Still compose exceptional finite-field targets, denominator rejection and full accepted/rejected branches. |
-| 18 · 59 SEA | **All-root accepted source-order and generated-row subgates closed 2026-10-23.** The actual eta norm and Frobenius law are derived. Literal and cached source-array order returns retain the original curve trace, including nonsquare canonical scaling; all companion/suborder tests preserve both trace signs. The actual field/integer rows, trimming, row reversal and modular Horner specialization now feed that theorem without a coefficient-correctness premise. The final theorem constructs the torsion basis and prime specialization and uses a finite-field denominator-norm nonzero check. The host does not currently check that extra domain condition. Zero-denominator/exceptional fibers remain open. |
+| 18 · 59 SEA | **Closed 2026-10-23 for the guarded fast Atkin route under the agreed algorithmic scope.** Both hosts now execute the generic proposal in the whole eta quotient and require every divisor to be a unit. Manual extended Euclid and its checked product certificate implement the test. `SEAQuotientNormDomain59` proves that success supplies the formerly missing denominator-norm domain at every extension-field root. `SEAUnitGuardedAtkin59.guarded_degree_retains_actual_trace` consumes the actual generated rows, this explicit check and the cached degree scan as a single guarded return; the original curve trace and both signs are retained. Unsupported fibers return no restriction and take exact fallback; accepted observations are not checked by Schoof. The [13-endpoint proof receipt](benchmarks/sea-quotient-domain-source-audit.json) and [1,350-program/96-domain host receipt](benchmarks/sea-quotient-domain-host-routes.json) pass, as do 36 complete fast Python/C# executions. See [the domain derivation](SEA_UNIT_DOMAIN.md). |
 | 19 · 59 SEA | Refine the explicitly selected fast Python/C# SEA controller, both branches, cache/CRT and termination to those theorems. Compare small, 31-bit and published curves with independent Schoof. The default **independently Schoof-checked** route remains the delivery path until this separate fast route is proved. |
 | 20 · 60 | Refine finite coordinate probing, point lift, actual twist/base orders and host ladder acceptance to the existing Lean predicates for every selected factor; prove no missed accepted seed within each configured `p`-sized scan. |
 | 21 · 60 | Refine unsigned residues, both sign choices, generalized CRT, two public-key lifts, bounded log and final scalar validation. Cover the zero-residue singleton and every branch of the source search. |
@@ -230,10 +230,11 @@ not add rows to the parent-round totals:
    The final theorem needs no supplied norm, equivariance, matrix, basis,
    abstract order/gcd checks or trace-sign premise. Its upstream inputs
    still include the actual cell/fiber denotation and a nonzero denominator
-   norm. This last finite-field condition is **additional to the current
-   host's squarefree/equal-degree checks**; it is not inferred from them.
-   Zero-denominator/exceptional fibers remain outside the theorem. Parent
-   16 stays open.
+   norm. This last finite-field condition is **additional to squarefree and
+   equal-degree checks**; it is not inferred from them. The generated-row
+   and whole-quotient unit programs below now supply those two inputs
+   internally. Atkin rejects zero-denominator fibers to exact fallback.
+   Exceptional finite-field Elkies targets keep parent 16 open.
    (iii) **Default integer Newton division gate closed 2026-10-23.**
    The ordinary eta conjugates are a cyclic resultant over
    `PowerSeries Int`. Phase decomposition, actual conjugate rotation and
@@ -354,16 +355,27 @@ not add rows to the parent-round totals:
    target identification. The prior 36 full fast
    SEA executions and 245 focused Python tests remain unchanged-source
    regression evidence. Parent 17 stays open.
-6. **18: Atkin integration (partly closed, parent open).**
+6. **18: guarded fast Atkin integration (closed).**
    `SEAOriginalAtkinTrace59.original_fast_order_retains_actual_trace`
    composes the complete actual eta geometry, cached literal source order,
    and original-curve trace/sign handoff on the explicit nonzero
    denominator-norm domain. Nonsplit roots need no rational generators.
    `SEAGeneratedAtkinTrace59.generated_fast_order_retains_actual_trace`
    now supplies the actual generated/serialized rows internally, for either
-   integer or field generation. Next cover the host's accepted squarefree
-   fibers with a zero denominator norm. Do not replace that obligation with
-   a supplied geometric premise or a per-observation Schoof check.
+   integer or field generation. Both hosts now require every generic
+   proposal inverse to be a unit in the whole eta quotient. This is a
+   manual Euclidean/Bezout check, not a factorization or Schoof observation.
+   `SEAQuotientNormDomain59` derives the exact nonzero denominator norm at
+   every geometric root from its successful execution. The final
+   `SEAUnitGuardedAtkin59.guarded_degree_retains_actual_trace` consumes one
+   guarded return and retains the original curve trace. Zero-denominator
+   fibers cannot pass; rejected fibers take exact fallback. All 13 endpoints
+   pass in four pairs, with pure algebra at 2 GiB and two composed pairs at
+   3 GiB after actual 2 GiB exits. Both actual hosts pass 1,350 proposal
+   programs, 96 quotient domains and 36 complete fast executions. The new
+   regression injects an irreducible equal-degree fiber whose zero
+   j-partial makes the unit guard reject, so the old degree check cannot
+   bypass this boundary. See [the derivation](SEA_UNIT_DOMAIN.md).
 7. **19: fast-controller integration (open, depends on 17b and 18).**
    Instantiate per-prime soundness, ordinary witness, cache, matching, CRT
    and finite completion for the explicitly selected fast route. Compare

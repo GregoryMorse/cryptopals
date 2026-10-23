@@ -120,7 +120,7 @@ internal static class SeaAtkin
         try { relation = EtaModular.Generate(ell, integerRelation ? null : p); }
         catch (ArgumentException) { return null; }
         int? order = EqualFactorDegree(relation.Specialize(j, p), p, ell);
-        if (order is null) return null;
+        if (order is null || !SeaProposal.AllRootsGuarded(relation, j, p)) return null;
         int[] candidates = CandidatesFromProjectiveOrder(ell, p, order.Value);
         return candidates.Length == 0 ? null : new Restriction(ell, order.Value, candidates);
     }

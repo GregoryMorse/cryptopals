@@ -1,0 +1,4 @@
+import SEAUnitGuardedAtkin59
+
+#print axioms Cryptopals.SEAUnitGuardedAtkin59.unit_guarded_generated_fast_order
+#print axioms Cryptopals.SEAUnitGuardedAtkin59.guarded_degree_retains_actual_trace

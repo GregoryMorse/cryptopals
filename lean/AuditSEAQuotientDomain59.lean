@@ -1,0 +1,6 @@
+import SEAQuotientDomain59
+
+#print axioms Cryptopals.SEAQuotientDomain59.quotient_unit_iff_coprime
+#print axioms Cryptopals.SEAQuotientDomain59.quotient_map_root
+#print axioms Cryptopals.SEAQuotientDomain59.quotient_checked_guards
+#print axioms Cryptopals.SEAQuotientDomain59.quotient_checked_value

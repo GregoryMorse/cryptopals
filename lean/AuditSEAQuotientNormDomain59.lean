@@ -1,0 +1,5 @@
+import SEAQuotientNormDomain59
+
+#print axioms Cryptopals.SEAQuotientNormDomain59.coefficient_evaluation_naturality
+#print axioms Cryptopals.SEAQuotientNormDomain59.fiber_naturality
+#print axioms Cryptopals.SEAQuotientNormDomain59.quotient_branch_establishes_norm_domain

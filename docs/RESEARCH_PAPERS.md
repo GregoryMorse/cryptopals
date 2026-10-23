@@ -94,9 +94,9 @@ The following parts of Schoof's general-prime mathematics are proved:
   ([geometry/source](benchmarks/sea-actual-eta-frobenius-audit.json),
   [sign/original curve](benchmarks/sea-original-atkin-sign-audit.json)).
   Four pairs use 3 GiB after actual 2 GiB exits; sign algebra uses 2 GiB.
-  The finite nonzero denominator-norm input is stronger than the host's
-  present squarefree/equal-degree checks. Exceptional/zero-denominator
-  fibers and full native controller integration remain open.
+  The finite nonzero denominator-norm input is stronger than squarefree
+  and equal-degree checks. The native unit-check program below now
+  establishes it; exceptional Elkies targets and the full controller remain.
 - General exactness of the default integer weighted-Newton divisions is
   now derived from the whole cyclic norm over `PowerSeries Int`. Phase
   decomposition and conjugate rotation prove integrality and exact support,
@@ -139,6 +139,18 @@ The following parts of Schoof's general-prime mathematics are proved:
   ([proof receipt](benchmarks/sea-manual-square-root-audit.json)); both hosts
   pass 17,398 exhaustive root/budget cases, including 3,952 exhaustions
   ([regression receipt](benchmarks/sea-square-root-host-routes.json)).
+- The guarded fast Atkin gate is now closed. Both hosts execute the same
+  generic proposal in the whole eta quotient and require every divisor to
+  be a unit via manual, certificate-checked polynomial Euclid. Successful
+  quotient evaluation supplies every original inverse guard at every
+  extension-field root, proving the exact denominator-norm domain.
+  The single guarded cached-degree return retains the original curve trace
+  from actual generated rows. Rejected fibers take exact fallback; accepted
+  observations are not checked by Schoof. The [13-endpoint receipt](benchmarks/sea-quotient-domain-source-audit.json)
+  passes at 2 GiB for two pure pairs and 3 GiB for two composed pairs after
+  actual 2 GiB exits. Both hosts agree on 1,350 field proposal programs,
+  96 quotient domains, 36 complete fast executions and 364 scaling cases.
+  See [the acceptance-domain derivation](SEA_UNIT_DOMAIN.md).
 - The literal generic program now returns the actual indexed complex
   quotient and coordinate sum under its explicit inverse guards. General
   field covariance supplies the exact canonical-model target; complete

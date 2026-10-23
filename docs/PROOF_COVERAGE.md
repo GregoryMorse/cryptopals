@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,354 explicit public theorem and lemma declarations**
+2026-10-23 found **32,367 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,379 unique names, of which 17,254
+The existing `Audit*.lean` files list 17,392 unique names, of which 17,267
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,684 local Lean files, including the copied
+The inventory also scans 9,692 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,23 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 39 further endpoints in six
+The latest Challenge 59 checkpoint checks 13 further endpoints in four
+source/audit pairs. Checked rational-expression evaluation over a quotient
+supplies every field inverse guard at every geometric root. Quotient units
+are exactly polynomial coprimality; the completed eta splitting then proves
+the exact denominator-norm domain. The final guarded-degree return uses
+the actual generated rows and retains the original trace without a supplied
+symbolic norm condition. Both hosts now enforce the check, sending rejected
+fibers to exact fallback. See [the derivation](SEA_UNIT_DOMAIN.md) and
+[13-endpoint receipt](benchmarks/sea-quotient-domain-source-audit.json).
+Two pure pairs use 2 GiB; two composed pairs use 3 GiB after actual 2 GiB
+exits. All transitive dependencies are foundational only. Native checks
+cover 1,350 proposal programs, 96 quotient domains, 36 complete fast counts
+and 364 kernel-scaling cases. Round 18 is closed; exceptional finite-field
+Elkies targets and the complete fast controller remain open. This is not
+a full repository build/audit gate.
+
+The preceding Challenge 59 checkpoint checks 39 further endpoints in six
 source/audit pairs. The manual Tonelli-Shanks initialization, inner squaring
 search, invariant-preserving updates, strict exponent descent, bounded
 nonresidue scan, Euler rejection, shortcut and canonical root are proved.

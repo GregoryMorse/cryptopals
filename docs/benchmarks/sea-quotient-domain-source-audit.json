@@ -1,0 +1,72 @@
+{
+  "recordedAtUtc": "2026-10-23T15:18:48.730933+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 13,
+  "modules": [
+    {
+      "module": "SEAUnitCheckedExpression59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 10.25,
+      "auditSeconds": 9.72,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAQuotientDomain59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 9.888,
+      "auditSeconds": 10.192,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAQuotientNormDomain59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.463,
+      "auditSeconds": 11.747,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAUnitGuardedAtkin59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.581,
+      "auditSeconds": 12.048,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAUnitCheckedExpression59.lean": "706c347de3d63a76c45f1ec4a528ece71ab401a4487907a0067172bfc9b51f84",
+    "lean/AuditSEAUnitCheckedExpression59.lean": "914e4d14a5a923632f6ed87c1e76efe055dfd5382d1c0bac12204f4d1835e9bc",
+    "lean/SEAQuotientDomain59.lean": "140574f35146ce3f0a447fd019dfeee943ac6377708cdaa2559c39b810866c50",
+    "lean/AuditSEAQuotientDomain59.lean": "841c7afc13f0f4156a26ff5ae9738b6b6a7b4761572e11c890be6af243b42587",
+    "lean/SEAQuotientNormDomain59.lean": "e06f1981083b786c4f270db97cad46c42b27bfe602f482fc4b76b121285996c1",
+    "lean/AuditSEAQuotientNormDomain59.lean": "31406f30201a1c7f94ae1e122800e0bffab4341178e7e8c12b643fab4c9b1784",
+    "lean/SEAUnitGuardedAtkin59.lean": "1dcb8dccd2c4a8f65f13067e54dce73a8be3c8139a983bcfbfbccf5064484e9a",
+    "lean/AuditSEAUnitGuardedAtkin59.lean": "bd391cd5841ded3126b292afe997e61a16fa36afef18b3f65580d61829cd19d8"
+  },
+  "resumedAtUtc": "2026-10-23T15:28:41.987302+00:00"
+}

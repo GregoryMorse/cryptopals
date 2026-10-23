@@ -3,9 +3,11 @@
 from itertools import product
 
 import pytest
+import Python.Set8.sea_atkin as sea_atkin
 
 from Python.Set8.division_polynomials import multiply, power_mod
 from Python.Set8.elliptic_curve import FIELD
+from Python.Set8.eta_modular import EtaModularRelation
 from Python.Set8.sea_atkin import (
     _compose,
     _prime_divisors,
@@ -21,6 +23,17 @@ from Python.Set8.Solution8_59 import published_order_certificates
 def test_ramified_eta_fibers_defer_to_exact_schoof():
     assert atkin_restriction(0, 1, 101, 11) is None  # j = 0
     assert atkin_restriction(1, 0, 101, 11) is None  # j = 1728
+
+
+def test_equal_degree_alone_does_not_bypass_the_whole_fiber_inverse_check(monkeypatch):
+    # X^4-2 is irreducible here, so the orbit controller accepts order four.
+    # A relation independent of j has a zero j-partial and cannot pass the
+    # reconstruction domain. Inject it at the data boundary to check that
+    # a successful degree scan cannot bypass the new all-root guard.
+    relation = EtaModularRelation(3, 6, 1, ((-2,), (), (), (), (1,)), 101, 0)
+    assert equal_factor_degree(relation.specialize(1, 101), 101, 3) == 4
+    monkeypatch.setattr(sea_atkin, "eta_modular_relation", lambda *args, **kwargs: relation)
+    assert atkin_restriction(2, 3, 101, 3) is None
 
 
 def test_prime_divisor_scan_matches_manual_trial_reference():
