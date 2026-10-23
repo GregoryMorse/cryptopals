@@ -1,0 +1,26 @@
+import SEAEtaCanonicalModel59
+
+#print axioms Cryptopals.SEAEtaCanonicalModel59.twelve_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.invariant_constant_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.short_factor_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.source_discriminant
+#print axioms Cryptopals.SEAEtaCanonicalModel59.source_delta_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.source_j
+#print axioms Cryptopals.SEAEtaCanonicalModel59.j_minus_constant
+#print axioms Cryptopals.SEAEtaCanonicalModel59.generic_j_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.generic_j_ne_constant
+#print axioms Cryptopals.SEAEtaCanonicalModel59.coordinate_scale_nonzero
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_a_is_scaled
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_b_is_scaled
+#print axioms Cryptopals.SEAEtaCanonicalModel59.discriminant_scale
+#print axioms Cryptopals.SEAEtaCanonicalModel59.scaled_curve_smooth
+#print axioms Cryptopals.SEAEtaCanonicalModel59.j_scale
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_curve_smooth
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_j
+#print axioms Cryptopals.SEAEtaCanonicalModel59.point_equation_scale
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_point_equation
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_discriminant
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_model_smooth
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_model_j
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_source_weights
+#print axioms Cryptopals.SEAEtaCanonicalModel59.canonical_native_j_dot

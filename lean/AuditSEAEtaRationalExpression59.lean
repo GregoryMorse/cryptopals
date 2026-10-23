@@ -1,0 +1,12 @@
+import SEAEtaRationalExpression59
+
+#print axioms Cryptopals.SEAEtaRationalExpression59.good_add
+#print axioms Cryptopals.SEAEtaRationalExpression59.good_mul
+#print axioms Cryptopals.SEAEtaRationalExpression59.good_neg
+#print axioms Cryptopals.SEAEtaRationalExpression59.good_inv
+#print axioms Cryptopals.SEAEtaRationalExpression59.denominator_nonzero
+#print axioms Cryptopals.SEAEtaRationalExpression59.value_eq_fraction
+#print axioms Cryptopals.SEAEtaRationalExpression59.value_zero_iff
+#print axioms Cryptopals.SEAEtaRationalExpression59.inverse_guard_iff
+#print axioms Cryptopals.SEAEtaRationalExpression59.values_eq_iff_cleared
+#print axioms Cryptopals.SEAEtaRationalExpression59.values_eq_of_cleared

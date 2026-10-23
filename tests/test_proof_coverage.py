@@ -25,6 +25,36 @@ def test_prime_suffixed_names_remain_distinct() -> None:
     assert "source_array_target_eq_polynomial_target'" in names
 
 
+def test_decorated_public_theorems_and_lemmas_are_inventoried() -> None:
+    source = """namespace Example
+@[simp] theorem decorated : True := trivial
+@[simp] @[aesop safe] lemma twice_decorated : True := trivial
+@[simp]
+theorem separate_line : True := trivial
+protected theorem protected_result : True := trivial
+public lemma exported_result : True := trivial
+private theorem helper : True := trivial
+@[simp] private lemma private_helper : True := trivial
+/- @[simp] theorem commented : False := by sorry -/
+end Example
+"""
+    assert THEOREM.findall(without_comments(source)) == [
+        "decorated",
+        "twice_decorated",
+        "separate_line",
+        "protected_result",
+        "exported_result",
+    ]
+
+
+def test_rational_kernel_simp_theorems_are_not_omitted() -> None:
+    source = (ROOT / "lean/SEAElkiesRationalKernel59.lean").read_text(encoding="utf-8")
+    names = THEOREM.findall(without_comments(source))
+    assert "value_add" in names
+    assert "value_ite" in names
+    assert "value_kernel_cell" in names
+
+
 def test_private_proof_placeholders_are_rejected() -> None:
     commented = "/- private theorem scratch : True := by sorry -/\n"
     coverage.reject_unproved_markers("Comment.lean", without_comments(commented))

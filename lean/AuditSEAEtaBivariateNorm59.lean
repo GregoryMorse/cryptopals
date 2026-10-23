@@ -1,0 +1,5 @@
+import SEAEtaBivariateNorm59
+
+#print axioms Cryptopals.SEAEtaBivariateNorm59.as_bivariate_value
+#print axioms Cryptopals.SEAEtaBivariateNorm59.complex_localized_relation
+#print axioms Cryptopals.SEAEtaBivariateNorm59.prime_field_bivariate_value

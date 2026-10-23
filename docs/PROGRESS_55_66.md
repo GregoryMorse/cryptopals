@@ -1,5 +1,54 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Canonical curve and guarded rational compilation of the actual Elkies source
+
+The generic source arithmetic now has a concrete polynomial-fraction
+representation over the localized coefficient ring. This is no longer
+an instruction to supply unspecified rational recovery formulas.
+
+`SEAEtaCanonicalModel59` proves the rational x-coordinate scaling to
+`a=-3*j/(j-1728), b=-2*j/(j-1728)`, the exact native E4/E6/discriminant/j
+formulas, generic smoothness and `j_dot=-j` in that model. A y-coordinate
+transport explicitly requires a square root of the scale; no base-field
+isomorphism is inferred when it is nonsquare.
+
+`SEAEtaBivariateNorm59` identifies the localized nested norm with the
+same bivariate relation used by the existing complex derivative proofs.
+`SEAEtaRationalExpression59` compiles rational expressions to polynomial
+numerators/denominators and retains every intermediate inverse guard.
+`SEAEtaGuardedTransfer59` then transfers such guarded rational identities
+from actual complex eta conjugates to specialized norm roots.
+
+`SEAElkiesRationalKernel59` encodes the native ODE coefficient reference
+route, logarithm, exponential and descending extraction. Every evaluated
+cell equals its existing field source model. `SEAElkiesRationalGuards59`
+derives all new loop guards from the small positive integer bounds.
+`SEAEtaRationalPolynomial59` compiles the actual polynomial and its
+ordered partial derivatives, also at the reciprocal eta/target-j pair.
+`SEAElkiesProposalProgram59` encodes the entire generic proposal, proves
+interpreter preservation and composes it with kernel recovery. Its
+prime-field-extension theorem supplies every required numeric inverse
+when `p>2d+1`. Python and C# generic arithmetic were both inspected;
+their native sources were unchanged.
+
+All 94 endpoints pass focused direct `-M 2048` builds and transitive
+axiom audits using only `propext`, `Classical.choice` and `Quot.sound`.
+The [scoped receipt](benchmarks/sea-rational-source-audit.json) pins all
+eight source/audit pairs. Lake targets and the focused Schoof checker
+include them. Seven regression tests also pass after fixing the global
+inventory scanner to include same-line theorem attributes and public
+lemmas. A focused pass is not a full Lake/static/generated gate pass.
+
+The missing geometric step is now concrete: transport the actual complex
+curves/kernels to the canonical model, establish the complete source
+recovery there, and transfer its cleared division/closure identities.
+The existing complete recovery theorem is still prime-field-specific.
+Then prove the finite-field root/kernel bijection and Frobenius law.
+The `dj=0` branch, direct-convolution/ODE correspondence, general integer
+Newton divisibility and the later Atkin/controller integrations remain
+explicit obligations. Challenge 59 parent rounds 15–19 remain open.
+The published Schoof job is intact at 11/16 completed executions.
+
 ## 2026-10-23: Analytic eta identities transfer through an actual integer localization
 
 `SEAEtaCuspSeparation59` computes the exact leading constants of every

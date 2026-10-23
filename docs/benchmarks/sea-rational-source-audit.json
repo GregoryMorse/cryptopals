@@ -1,0 +1,108 @@
+{
+  "recordedAtUtc": "2026-10-23T04:11:52.560415+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "passed": true,
+  "theorems": 94,
+  "modules": [
+    {
+      "module": "SEAEtaCanonicalModel59",
+      "theorems": 24,
+      "seconds": 18.529,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRationalExpression59",
+      "theorems": 10,
+      "seconds": 18.733,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAElkiesRationalKernel59",
+      "theorems": 22,
+      "seconds": 18.527,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAElkiesRationalGuards59",
+      "theorems": 19,
+      "seconds": 18.327,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaBivariateNorm59",
+      "theorems": 3,
+      "seconds": 21.938,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaGuardedTransfer59",
+      "theorems": 2,
+      "seconds": 21.283,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaRationalPolynomial59",
+      "theorems": 8,
+      "seconds": 18.404,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAElkiesProposalProgram59",
+      "theorems": 6,
+      "seconds": 18.331,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAEtaCanonicalModel59.lean": "be33577c3cf2b12f9a743e0e4ef012594be4e25317f0363490c33e465f5a6466",
+    "lean/AuditSEAEtaCanonicalModel59.lean": "ad73bfd8b5f92c50521140c64687c14fda4c1f6ad9f793c4a7c43d4770f82a58",
+    "lean/SEAEtaRationalExpression59.lean": "599e2a4b40d7e83c351a3582474606ef2898046ced98c6f785c4ff17c37b533c",
+    "lean/AuditSEAEtaRationalExpression59.lean": "a31b3104024eab6946808d0a8f84e1eb5473522f431240714fd0a23042de1aea",
+    "lean/SEAElkiesRationalKernel59.lean": "88c3a519c7b638896f2249f6a40df3db5a7f43bbe9159276df5bf5a192657dd2",
+    "lean/AuditSEAElkiesRationalKernel59.lean": "67ba31a9f2bbacb05e6b9a54565d433bd97f5a4899d3d2b684038bd776d7cc88",
+    "lean/SEAElkiesRationalGuards59.lean": "bf1ac2eedff5749a7fb951af764a88c9a2363d4510f91c843fbc7c5e300f11bc",
+    "lean/AuditSEAElkiesRationalGuards59.lean": "533588b9fff0b84953bbd4e439a72d1e2c09500998f7cb88019cad29b1063bde",
+    "lean/SEAEtaBivariateNorm59.lean": "579b5d10257f6b997d05c9faad343eaa667b594f9719feca9ccff3a5e427321f",
+    "lean/AuditSEAEtaBivariateNorm59.lean": "faf64ecd021dc4b0a41a171b7952a2cff97e51551ecee6d9b4b2767e5fea01b4",
+    "lean/SEAEtaGuardedTransfer59.lean": "4dd3b646524f0509b2c94c4d9e0bc470749676d9ef8b1e633c2513be52273feb",
+    "lean/AuditSEAEtaGuardedTransfer59.lean": "f338055b224906d538bb1a4bceb6ba4ee0e048f7abbbfe8a81719b47465507a2",
+    "lean/SEAEtaRationalPolynomial59.lean": "a6cf6ff32832265cdc2965776a6c445f430fb875bee7adc974b29800c1ca6ca1",
+    "lean/AuditSEAEtaRationalPolynomial59.lean": "078c0ac18f7eca23d129e04a225d2a56d5d3065576be530bb3b3cda3acd91755",
+    "lean/SEAElkiesProposalProgram59.lean": "913a2df49a02bb8c9c41307d8ec0ed3fd0cee6ff78c6ba17c896d93c4e6f8b8e",
+    "lean/AuditSEAElkiesProposalProgram59.lean": "7ffb6e291fe3126bbd1eea2f663a0cea1088837a37d52982317d96f8d3c9c46e"
+  },
+  "scope": "Focused direct Lean builds and transitive axiom checks for canonical normalization, guarded rational source compilation and specialization. Not a full repository or Lake freshness audit, nor a finite-field cyclic-kernel bijection theorem."
+}

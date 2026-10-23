@@ -36,8 +36,10 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,374 public theorems, 16,275 statically listed and 15,099
-requiring 115 generated batches. The latter are present in Lean source, not
+inventory is 31,812 explicit public theorems/lemmas, 16,712 of them
+statically listed and 15,100 requiring 115 generated batches. The static
+lists contain 16,837 unique names in total. The remaining declarations
+are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
 | Round | Gap and exact exit gate |
@@ -229,11 +231,31 @@ not add rows to the parent-round totals:
    root, also over prime-field extensions. All thirty-two endpoints pass
    foundational-only audits at 2 GiB. This is an actual transfer theorem,
    but it still needs the specific kernel identities instantiated.
+   **The generic source's rational encoding and guards are now proved:**
+   `SEAEtaCanonicalModel59` proves the canonical j model, rational
+   coordinate scale, exact source discriminant/j and normalized weights;
+   transporting y explicitly requires a square root in an extension.
+   `SEAEtaBivariateNorm59` identifies the localized norm with the exact
+   generated relation used by the source partial derivatives.
+   `SEAEtaRationalExpression59` and `SEAEtaGuardedTransfer59` clear
+   polynomial denominators while preserving every intermediate inverse
+   guard. `SEAElkiesRationalKernel59`, `SEAElkiesRationalGuards59`,
+   `SEAEtaRationalPolynomial59` and `SEAElkiesProposalProgram59` compile
+   the generic native eta proposal, its actual modular partials and dual
+   root, the ODE coefficient route, logarithm, exponential and full
+   descending kernel extraction. Evaluation agrees with the existing
+   field source models; `p>2d+1` discharges the kernel loop's additional
+   inverse guards over every prime-field extension. All 94 endpoints pass
+   foundational-only audits at 2 GiB; see the scoped
+   [audit receipt](benchmarks/sea-rational-source-audit.json).
    Remaining work inside 16b is now:
-   (i) encode the source target/kernel recovery as rational expressions
-   over this coefficient ring, with cleared, explicit denominators;
-   (ii) prove their complex evaluations recover the actual cyclic kernel,
-   and apply the transfer theorem to its division/closure identities;
+   (i) the generic arithmetic encoding is closed; the `dj=0` proposal
+   and direct-convolution/ODE Weierstrass correspondence remain part of
+   the round-17 branch/source integration;
+   (ii) transport the actual complex curves/kernels to the canonical
+   model, prove the source recovery computes that kernel (the current
+   complete recovery theorem is prime-field-specific), then instantiate
+   the cleared division/closure identities in the transfer theorem;
    (iii) prove the accepted finite-field root-to-kernel map is a bijection
    and respects Frobenius, with exceptional denominators handled by the
    stated rejection/fallback paths; and

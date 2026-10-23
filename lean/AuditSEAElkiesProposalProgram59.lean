@@ -1,0 +1,8 @@
+import SEAElkiesProposalProgram59
+
+#print axioms Cryptopals.SEAElkiesProposalProgram59.generic_proposal_map
+#print axioms Cryptopals.SEAElkiesProposalProgram59.expression_arithmetic_preserves
+#print axioms Cryptopals.SEAElkiesProposalProgram59.value_generic_proposal
+#print axioms Cryptopals.SEAElkiesProposalProgram59.value_kernel_from_proposal
+#print axioms Cryptopals.SEAElkiesProposalProgram59.good_kernel_from_proposal
+#print axioms Cryptopals.SEAElkiesProposalProgram59.prime_extension_denominators

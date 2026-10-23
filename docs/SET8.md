@@ -1,5 +1,23 @@
 # Set 8 implementation and proof scope
 
+**Concrete guarded source compilation (2026-10-23):** The canonical j
+model, exact native source normalizations, and rational coordinate scale
+are proved. The localized norm is the exact bivariate generated relation.
+The generic eta proposal, modular partials and reciprocal-root derivative,
+ODE reference route, logarithm, exponential and descending kernel loop
+now compile to polynomial fractions with every intermediate inverse
+guard retained. Evaluation matches the existing field source models;
+the kernel loop's additional guards follow from `p>2d+1`, including in
+prime-field extensions. Guarded rational identities on the actual
+complex conjugates transfer to every admissible norm root.
+All 94 endpoints pass foundational-only audits at 2 GiB; the
+[scoped receipt](benchmarks/sea-rational-source-audit.json) pins the files.
+Actual complex recovery/canonical kernel transport, finite-field kernel
+bijection/Frobenius, the `dj=0` branch, direct-convolution/ODE agreement,
+integer Newton division acceptance and the later integrations remain
+open. A nonsquare coordinate scale is not treated as a base-field
+isomorphism.
+
 **Algebraic specialization mechanism (2026-10-23):** Distinct eta leading
 constants now prove generic separability. The actual j pole/density and
 monic remainder argument promote identities on complex eta conjugates

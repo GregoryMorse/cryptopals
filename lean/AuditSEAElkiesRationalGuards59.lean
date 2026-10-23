@@ -1,0 +1,21 @@
+import SEAElkiesRationalGuards59
+
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_atom
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_zero
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_one
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_natural
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_plus
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_times
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_negative
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_minus
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_divide
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_ite
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_sum_range
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_ode_next
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_ode_rows
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_logarithm
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_exponential
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_power_stream
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_normalized_cell
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_extraction
+#print axioms Cryptopals.SEAElkiesRationalGuards59.good_kernel_cell

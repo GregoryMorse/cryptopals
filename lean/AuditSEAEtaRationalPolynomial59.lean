@@ -1,0 +1,10 @@
+import SEAEtaRationalPolynomial59
+
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.value_power
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.good_power
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.value_list_sum
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.good_list_sum
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.value_polynomial_at
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.good_polynomial_at
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.value_partial_at
+#print axioms Cryptopals.SEAEtaRationalPolynomial59.good_partial_at

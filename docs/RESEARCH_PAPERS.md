@@ -1,194 +1,75 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-**Analytic-to-algebraic norm transfer (Challenge 59, 2026-10-23).**
-`SEAEtaCuspSeparation59` proves distinct leading constants and generic
-separability of the actual eta conjugates. `SEAEtaAlgebraicTransfer59`
-proves the actual j pole/density and promotes polynomial identities on
-all those conjugates to monic polynomial divisibility.
-`SEAEtaLocalizedNorm59` instantiates the source norm over
-`Z[1/(ell+1)!]`, proving its degree, complex embedding and finite-field
-maps. Every complex polynomial identity on its actual eta conjugates
-transfers to every norm root over admissible prime fields and their
-extensions. All thirty-two endpoints pass foundational-only audits at
-2 GiB. The specific cleared kernel-recovery identities still need to be
-instantiated; a finite-field eta-root/cyclic-kernel bijection and its
-Frobenius law are not inferred solely from this transfer mechanism.
+**Current Challenge 59 proof scope (2026-10-23).** Schoof/SEA remains the
+active research gate. The detailed dated construction history is in
+[the execution ledger](PROGRESS_55_66.md); the current obligations are in
+[the remaining-gap queue](REMAINING_GAPS.md).
 
-**Default weighted-series norm (Challenge 59, 2026-10-23).**
-The weighted-series/polynomial-order commutation gate is now proved.
-`SEAEtaTraceSeriesIdentity59` identifies the entire trace coefficient
-stream and descends its retained cells through Z to arbitrary rings.
-`SEAEtaWeightedPolynomial59` proves exact carry shifts by homogenization;
-`SEAEtaWeightedSource59` proves finite-prefix refinement, descending
-extraction, equality of both source fibers, the actual complex norm and
-admissible prime-field integral specialization. All thirty endpoints pass
-foundational-only audits at 2 GiB. Checked integer divisions are covered
-under explicit acceptance; general acceptance is not inferred. The
-finite-field cyclic-kernel interpretation and its Frobenius law remain
-open. The older commutation status below is superseded by this checkpoint.
+The following parts of Schoof's general-prime mathematics are proved:
 
-**Source polynomial-Newton norm (Challenge 59, 2026-10-23).**
-`SEAEtaPolynomialNewtonLoop59` proves the actual stage/convolution
-reindexing, finite low-first cells, pole-weight degree bounds and complete
-host fiber for the polynomial Newton order. Its source fiber equals the
-universal norm construction: the complex eta-conjugate product in
-characteristic zero and the same integral specialization in an admissible
-prime field. All thirteen endpoints pass foundational-only audits at
-2 GiB. The degree bounds justify truncation rather than merely checking
-sample coefficients. A general weighted-series/polynomial-order
-commutation theorem and the finite-field cyclic-kernel/Frobenius
-interpretation remain open; observed cross-route parity does not prove
-either claim.
+- Actual complex cyclic quotients and their normalized algebraic Velu
+  models, with exact degree, separability, kernel and discriminant ratio.
+  Ordered weight-two and absolutely convergent higher-weight lattice
+  distributions give the actual kernel coordinate sums, including the
+  full/half-kernel factor and coefficient sign.
+- The generated eta relation's actual complex norm, Ramanujan and implicit
+  derivative identities, reciprocal eta root, fourth/signed sixth-weight
+  target, and exact source/target period scaling. The extra level divisor
+  in the dual derivative is included.
+- The manual eta coefficient arithmetic over arbitrary rings, finite
+  integer trace polynomials, universal Newton norm and equality of the
+  weighted-series and polynomial-first source orders, including all
+  retained cells and descending extraction.
+- A monic degree-ell+1 norm over `Z[1/(ell+1)!]`, with an injective complex
+  embedding and admissible prime-field maps. Actual cusp leading constants
+  prove generic separability; the j pole/density and monic remainder
+  argument transfer polynomial identities on actual complex eta
+  conjugates to every specialized norm root, including extension-field
+  roots. No map from Q into a prime field is used.
+- The canonical j curve and rational x-coordinate scale, exact native
+  E4/E6/discriminant/j formulas and normalized weights. A y-coordinate
+  transport explicitly requires a square root of that scale; a nonsquare
+  scale does not establish a base-field isomorphism.
+- Concrete guarded rational-expression compilation of the generic native
+  eta proposal and modular partials, reciprocal-root derivative, ODE
+  reference route, logarithm, exponential and full kernel extraction.
+  Evaluation matches the existing field source models. All intermediate
+  inverse guards survive denominator clearing; the kernel loop's new
+  numeric guards follow from `p>2d+1` over prime-field extensions.
+  `SEAEtaBivariateNorm59` identifies the localized norm with the exact
+  relation used by the complex derivative proofs. The latest 94 endpoints
+  pass foundational-only audits at 2 GiB, with a pinned
+  [scoped audit receipt](benchmarks/sea-rational-source-audit.json).
+- Actual finite-field cyclic x-kernel generator independence, coefficient
+  naturality, Frobenius periods, descent iff subgroup stability, and target
+  and isogeny descent. Checked accepted Elkies callbacks identify a genuine
+  quotient and signed eigenvalue/trace without a rational-generator premise.
+  The general-prime eta-root interpretation is separate; level three has
+  its own completed geometric norm/Frobenius construction.
 
-**Integral universal eta norm (Challenge 59, 2026-10-23).**
-The complex analytic trace coefficients now have a proved finite integer
-j-polynomial construction in `SEAEtaIntegralTrace59`, using the arbitrary
-coefficient-ring naturality in `SEAEtaCoefficientNaturality59`.
-`SEAEtaUniversalNewton59` constructs one integer polynomial in `(g,j,t)`
-under `(ell+1)!*t=1`, represents every Newton inverse explicitly and proves
-specialization to its scalar norm in any admissible field. The complex
-fiber is the actual eta-conjugate product, and the prime-field denominator
-condition is proved for `ell+1<p`. All 31 endpoints pass foundational-only
-audits at 2 GiB. The new manual Python/C# polynomial-Newton alternative
-matches the existing weighted-series order across all 28 tested level/ring
-cases; 243 focused Python tests and 36 full fast SEA executions pass.
-The source polynomial-array refinement and finite-field kernel/isogeny
-interpretation with Frobenius compatibility remain open; coefficient
-specialization is not itself the geometric reduction theorem.
+The remaining research obligations are specific:
 
-**Actual kernel coordinate sum (Challenge 59, 2026-10-23).**
-`SEAComplexKernelRepresentatives59` proves the complete ordinary and
-exceptional coset enumerations and their actual P coordinates.
-`SEAComplexKernelCoordinateSum59` transfers the ordered weight-two sum
-to the genuine curve kernel. Its full x-sum is
-`-ell*(pi^2/3)*E2difference`; the half-kernel sum is half that, and the monic
-kernel coefficient has the opposite sign. The source endpoint substitutes
-the generated relation's weighted partials and period scale to prove the
-actual generic p1 formula. All twelve endpoints pass foundational-only
-audits at 2 GiB. Thus the characteristic-zero a4/a6/p1 ingredients are
-proved for the actual normalized quotient. Their integral finite-field
-transfer and the source's exceptional/rejected branches remain open;
-the complex result alone does not discharge the finite-field norm or its
-Frobenius law.
+1. Transport the actual complex curves/kernels to the canonical model and
+   prove that the complete source recovery computes their kernel. Its
+   current complete recovery theorem is restricted to prime fields.
+   Instantiate the cleared division/closure identities in the transfer
+   theorem, then prove the accepted finite-field eta-root/kernel bijection
+   and its Frobenius law.
+2. Finish the exceptional `dj=0`, denominator rejection and fallback paths,
+   direct-convolution/ODE Weierstrass correspondence, general integer
+   Newton division acceptance, and accepted/rejected source integration.
+3. Derive the actual Atkin trace-set inclusion and fast-controller
+   cache/matching/CRT/termination from those geometric results. Checking
+   every fast observation by Schoof does not prove the fast branches.
+4. Finish the current-source published Schoof time/memory receipt. The
+   mathematical residue/CRT/Hasse composition is proved, but a partial
+   host run is not a completed resource receipt.
 
-**Ordered weight-two kernel sums (Challenge 59, 2026-10-23).**
-The coordinate-sum argument now has a proved convergence foundation in
-`SEAComplexOrderedG2Sum59`, `SEAComplexOrderedP59`,
-`SEAComplexResidueEquiv59` and `SEAComplexWeightTwoDistribution59`.
-Horizontal rows converge absolutely; the Fourier expansion proves the
-outer G2 rows summable. Only the regularized P series is rearranged as a
-two-dimensional absolutely convergent series. The exact residue bijection
-gives the ordinary finite P sum `G2((tau+r)/ell)-ell*G2(tau)` and exceptional
-sum `ell^2*G2(ell*tau)-ell*G2(tau)`. All 24 endpoints pass foundational-only
-audits at 2 GiB. The full actual-kernel reindexing, half-kernel coefficient
-normalization and finite-field transfer remain separate obligations.
-
-**Actual normalized source/target handoff (Challenge 59, 2026-10-23).**
-`SEAEtaCurveTarget59` proves the exact period scale `pi^2/3` for source and
-quotient a4/a6 and their common discriminant normalization. The exact eta
-power identity gives the native delta_l-to-target-j calculation, including
-the source exponent `12/sourceS`. Fourth/sixth formula scale covariance
-then composes the generated-relation derivative results with the actual
-quotient curve's coefficients. Both source endpoints return that genuine
-normalized quotient's a4/a6 under explicit nonvanishing guards. All fifteen
-endpoints pass foundational-only audits at 2 GiB. This supersedes the
-earlier characteristic-zero coefficient-scale and target-j gaps; it does
-not establish the coordinate sum, integral finite-field norm/Frobenius
-transfer or accepted/rejected source-path completeness.
-
-**Exact reciprocal and sixth-weight formula (Challenge 59, 2026-10-23).**
-`SEAEtaReciprocalRoot59` identifies `ell^s/g` with an actual target eta
-conjugate in both ordinary and exceptional branches, without passing to a
-discriminant power, and proves its computed relation. Differentiating
-that dual relation in `SEAEtaActualSixthTarget59` gives the exact ell
-divisor and signed sixth-weight output. The final endpoint substitutes
-the source f_dot expression. All eleven endpoints pass foundational-only
-audits at 2 GiB. These characteristic-zero results have explicit target
-fourth-weight and dual-partial guards. Source-curve scaling, the
-discriminant-to-native target-j connection, coordinate sums, exceptional
-completion and integral finite-field norm/Frobenius transfer remain open.
-
-**Actual generated-relation fourth-weight formula (Challenge 59, 2026-10-23).**
-The source's E0 partial-to-Ramanujan connection is now proved over the
-complex numbers. `SEAEtaPartialCalculus59` establishes the bivariate and
-weighted-partial chain rules, while `SEAEtaModularDerivatives59` derives
-the actual source E4/E6/discriminant/j derivatives. The bivariate
-polynomial in `SEAEtaGeneratedRelation59` is computed from finite trace
-extraction and the symbolic Newton recurrence; its actual eta-root
-relation follows from the proved norm. `SEAEtaImplicitSource59` uses that
-relation to recover the source E2 difference and identifies E0 and its
-derivative with the Ramanujan ratio. Together with
-`SEAEtaActualFourthTarget59` this proves the guarded fourth-weight target,
-including ordinary and exceptional level factors. `SEAEtaSparsePartials59`
-proves the actual first/second monomial-exponent evaluator in arbitrary
-commutative rings. All 45 endpoints pass foundational-only audits at 2 GiB.
-The source-curve/host scale, sixth-weight and coordinate-sum formulas,
-exceptional-path completeness and integral finite-field norm/Frobenius
-transfer remain open; this is not an assertion that the SEA parent gates
-are complete.
-
-**Eta derivative checkpoint (Challenge 59, 2026-10-23).**
-`SEAEtaLogDerivative59` proves actual affine eta logarithmic derivatives,
-ordinary/Fricke conjugate formulas and the source E2 difference, together
-with the actual affine E2 Ramanujan derivative. `SEAEtaTargetAlgebra59`
-proves the guarded fourth-weight target identity and exact `ell^4` scaling
-in fields of characteristic other than 2 or 3. Its derivative is the
-Ramanujan quotient derivative; the implementation obtains E0's derivative
-from modular-polynomial partials, and that connection is still required.
-All fifteen endpoints pass foundational-only audits at 2 GiB. These results
-do not discharge the sixth-weight, coordinate-sum or integral
-finite-characteristic norm/Frobenius obligations.
-
-**Normalized algebraic eta quotients (Challenge 59, 2026-10-23).**
-`SEAVeluCyclicFullSums59` proves the sign-independent half/full-kernel sum
-conversion for the genuine Vélu quotient. `SEAComplexActualVelu59` then
-identifies each odd prime-index analytic quotient curve with the actual
-algebraic Vélu curve by equality of normalized coefficients. It constructs
-the degree-ell separable isogeny, its exact geometric kernel and normalized
-Vélu coordinate pullbacks. Its all-kernel endpoint gives every actual cyclic
-source kernel a root of the computed complex eta fiber and that genuine
-isogeny, together with the discriminant ratio. Ten new endpoints pass
-foundational-only axiom audits at 3 GiB after a 2 GiB import-limit failure.
-The characteristic-zero algebraic quotient connection is now proved;
-the eta derivative target formulas and integral reduction to the finite-field
-norm/Frobenius statement are still open. The pinned Mathlib Ramanujan formulas
-prove the E2/E4/E6 differential identities needed for the former.
-
-**SEA normalization/distribution (Challenge 59, 2026-10-23).**
-`SEAEtaActualDiscriminant59` proves the exact characteristic-zero identity
-`etaConjugate^gcd(12,ell-1) = Delta(quotient)/Delta(source)` for all indexed
-cyclic quotients, including the Fricke `ell^12` factor. The source's period
-normalization contributes `(2*pi)^12`, which cancels from the final
-polynomial identity. `SEAComplexLatticeDistribution59` justifies the finite
-coset decomposition of absolutely convergent lattice Eisenstein sums and
-computes their fourth/sixth power sums from Weierstrass derivatives.
-`SEAComplexIndexedDistribution59` identifies each coset with an actual
-source-curve kernel point and proves the quotient's classical finite Vélu
-coefficient formulas. Its exact index and finite enumeration are derived,
-not supplied as geometric hypotheses. All 29 endpoints pass focused
-foundational-only axiom audits under 2 GiB. The general-prime
-finite-characteristic eta norm is still open: the power identity loses
-root-of-unity information, and the normalized algebraic quotient/eta
-derivative target and integral specialization must still be connected.
-
-**SEA kernel geometry (Challenge 59, 2026-10-23).** Actual odd cyclic
-x-kernels now have proved generator independence, coefficient naturality,
-exact Frobenius periods and prime-field descent iff subgroup stability in
-`SEACyclicKernelFrobenius59`. `SEARationalKernelQuotient59` constructs the
-smooth descended target and a genuine separable extension-field Vélu
-quotient with exact kernel and degree. `SEACyclicQuotientDescent59` then
-descends the morphism to the base field with degree, separability and
-geometric kernel preserved. `SEAElkiesDescendedSource59` connects
-checked accepted source callbacks to that base-field isogeny and proves the nonzero
-signed-eigenvalue/actual-trace law without a rational-generator premise.
-The 19 focused endpoints pass standard-only axiom audits at 2 GiB, with
-3 GiB needed for the combined source module. This closes concrete pieces
-of Schoof's Elkies-kernel mathematics, **not** the general-prime
-finite-characteristic eta norm. The missing gate remains the connection
-between the computed eta fiber and actual cyclic quotient invariants,
-including its reduction/Frobenius law; see the exact dependency list in
-[remaining gaps](REMAINING_GAPS.md). Both target and morphism descent are
-proved by these endpoints.
+These are deterministic mathematical/source obligations. This checkpoint
+makes no new claim that the whole fast SEA route meets the final
+wrong-or-no-answer engineering guarantee. The 243 focused Python tests,
+28 six-generator eta parity cases and 36 complete fast SEA executions
+remain regression evidence for unchanged native sources.
 
 **Current Challenge 39 closure (2026-10-22).** The default fresh 2048-bit
 e=3 source now has a proved total wrong-key OR no-key bound below `2^-128`

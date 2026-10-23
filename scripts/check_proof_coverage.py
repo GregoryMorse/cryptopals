@@ -22,7 +22,11 @@ DEPENDENCIES = re.compile(
     r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
 )
 PRINT = re.compile(r"^#print axioms (\S+)$", re.MULTILINE)
-THEOREM = re.compile(r"^theorem ([\w.']+)", re.MULTILINE)
+THEOREM = re.compile(
+    r"^(?:@\[[^\n]*\][ \t]*)?"
+    r"(?:(?:public|protected)[ \t]+)?(?:theorem|lemma)[ \t]+([\w.']+)",
+    re.MULTILINE,
+)
 NAMESPACE = re.compile(r"^namespace (\S+)", re.MULTILINE)
 IMPORT = re.compile(r"^import ([\w.]+)", re.MULTILINE)
 UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")

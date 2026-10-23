@@ -1,0 +1,24 @@
+import SEAElkiesRationalKernel59
+
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_add
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_mul
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_neg
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_inv
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_sub
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_div
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_zero
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_one
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_ite
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_numeral
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_natural
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_sum_range
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_ode_next
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_ode_rows
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_curve_cell
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_logarithm
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_exponential
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_power_stream
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_normalized_cell
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_extraction
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_unit_stream
+#print axioms Cryptopals.SEAElkiesRationalKernel59.value_kernel_cell

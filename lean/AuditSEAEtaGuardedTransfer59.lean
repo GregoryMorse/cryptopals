@@ -1,0 +1,4 @@
+import SEAEtaGuardedTransfer59
+
+#print axioms Cryptopals.SEAEtaGuardedTransfer59.cleared_identity_divisible
+#print axioms Cryptopals.SEAEtaGuardedTransfer59.specialized_rational_identity
