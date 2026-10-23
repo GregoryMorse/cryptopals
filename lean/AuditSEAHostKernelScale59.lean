@@ -1,0 +1,6 @@
+import SEAHostKernelScale59
+
+#print axioms Cryptopals.SEAHostKernelScale59.host_logarithm_scale
+#print axioms Cryptopals.SEAHostKernelScale59.host_kernel_coefficient_scale
+#print axioms Cryptopals.SEAHostKernelScale59.host_kernel_comp_scale
+#print axioms Cryptopals.SEAHostKernelScale59.host_kernel_unscale

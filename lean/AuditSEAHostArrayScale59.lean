@@ -1,0 +1,5 @@
+import SEAHostArrayScale59
+
+#print axioms Cryptopals.SEAHostArrayScale59.host_next_scale
+#print axioms Cryptopals.SEAHostArrayScale59.host_rows_scale
+#print axioms Cryptopals.SEAHostArrayScale59.host_curve_coefficient_scale

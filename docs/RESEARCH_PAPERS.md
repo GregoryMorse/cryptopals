@@ -143,6 +143,20 @@ The following parts of Schoof's general-prime mathematics are proved:
   [7-endpoint receipt](benchmarks/sea-accepted-rational-kernel-audit.json),
   [11-endpoint receipt](benchmarks/sea-original-curve-kernel-audit.json).
 
+- The direct original-host kernel is now exactly the unscaled canonical
+  kernel. Every finite ODE, logarithm, exponential and descending cell has
+  its proved scale weight. Native stage guards are equivalent to compiled
+  inverse acceptance, and original guards supply canonical acceptance.
+  The final original-source theorem derives the actual direct cyclic
+  kernel and signed trace from the actual eta root and literal proposal
+  acceptance, with no canonical-success or supplied geometric/analytic
+  witness. All 29 endpoints pass foundational-only audits, at 2 GiB for
+  three algebra modules and 3 GiB for five composed modules after measured
+  2 GiB failures: [receipt](benchmarks/sea-direct-original-source-audit.json).
+  The actual Python/C# kernels pass 364 paired coefficient/substitution
+  scaling regressions, including nonsquares and zero parameters/scales:
+  [host receipt](benchmarks/sea-kernel-scale-parity.json).
+
 The remaining research obligations are specific:
 
 1. Prove injectivity/surjectivity of the accepted finite-field eta-root/
@@ -152,9 +166,9 @@ The remaining research obligations are specific:
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,
    general integer Newton division acceptance, and accepted/rejected
-   source integration. Identify the direct original-host reconstruction
-   with the proved rationally unscaled canonical kernel and compose its
-   signed return loop. Direct-convolution/ODE correspondence is closed.
+   source integration. Direct original-host reconstruction and native
+   inverse acceptance are now closed; compose its signed return loop and
+   root/data generation. Direct-convolution/ODE correspondence is closed.
 3. Derive the actual Atkin trace-set inclusion and fast-controller
    cache/matching/CRT/termination from those geometric results. Checking
    every fast observation by Schoof does not prove the fast branches.

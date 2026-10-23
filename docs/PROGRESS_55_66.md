@@ -1,5 +1,63 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Literal original-source kernel and acceptance bridge
+
+`SEASeriesScale59` proves exact q^n covariance for every convolution,
+series power, normalized polynomial cell, descending extraction prefix,
+exponential, Weierstrass unit, logarithm and kernel coefficient.
+`SEAHostArrayScale59` proves the complete literal ODE row has that weight,
+including all future zero cells. `SEAHostKernelScale59` composes the
+actual host coefficient arrays and shows the whole monic polynomial
+satisfies K_scaled(q X)=q^d K_original(X).
+
+`SEANativeKernelScale59` combines this identity with the literal eta
+proposal's target and coordinate-sum weights. Consequently the direct
+original-curve program is exactly the rationally unscaled canonical
+program. `SEADirectOriginalKernel59` instantiates the previously proved
+finite-characteristic cyclic-kernel and signed-trace theorem with that
+actual direct polynomial, removing the alternate-reconstruction premise.
+
+`SEAProposalAcceptance59` proves the converse of native guard extraction:
+all eleven stage guards suffice for every inverse in the compiled generic
+proposal, given accepted inputs. Source discriminant and numeric inverses
+are derived from those stages. `SEANativeCanonicalAcceptance59` transports
+those actual guards to the canonical source and discharges its source
+expression inverses from the original smooth nonzero parameters.
+`SEAOriginalAcceptedSource59` then derives those nonzeros too. Its final
+`accepted_literal_original_trace` endpoint uses the actual admissible
+prime coefficient map and constructs its complex root of unity. Its
+algorithmic premises are only the actual eta root and the literal original
+proposal's inverse acceptance; it derives the actual direct cyclic kernel
+and original curve's nonzero signed Frobenius eigenvalue and trace.
+No canonical-success, supplied target, supplied cyclic subgroup or analytic
+identity is a premise. The finite signed return loop and exceptional
+branches are still separate obligations.
+
+All 29 endpoints in eight source/audit pairs pass fresh direct compilation
+and foundational-only transitive axiom audits. The
+[receipt](benchmarks/sea-direct-original-source-audit.json) pins all sixteen
+files. Series, ODE-array and acceptance algebra use 2 GiB; five composed
+modules use 3 GiB after measured 2 GiB memory-limit exits. The refreshed
+inventory is 32,122 public declarations, 17,022 statically listed public
+names and 15,100 additional names in 115 batches; this is not a complete
+Lake/static/generated gate.
+
+The reusable `scripts/check_sea_scale_routes.py` also passes **364 paired
+full-kernel cases** in the actual Python/C# programs. It checks the entire
+coefficient vector and independent polynomial substitution evaluations,
+including zero source/target parameters, zero/one/negative/nonsquare
+scales, seven auxiliary primes and two small plus the published field.
+The [host receipt](benchmarks/sea-kernel-scale-parity.json) pins source,
+isolated tested assembly, cases and kernel output hashes. These are runtime
+regressions, distinct from the general Lean covariance theorems. The main
+runner and completed Schoof benchmark assembly were preserved.
+
+Remaining Challenge 59 gates: accepted root/kernel bijection and integer
+Newton division acceptance; the signed source return loop, root/data
+construction and exceptional sign/square-root paths; actual Atkin inclusion;
+and the fast controller/cache/CRT/termination composition. Parent rows
+16-19 remain open, with 34 open parent rows overall.
+
 ## 2026-10-23: Subgroup Frobenius, original-curve signed trace and Schoof receipt
 
 `SEAComputedSubgroupFrobenius59` identifies the computed generic kernel with

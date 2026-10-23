@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,093 explicit public theorem and lemma declarations**
+2026-10-23 found **32,122 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,118 unique names, of which 16,993
+The existing `Audit*.lean` files list 17,147 unique names, of which 17,022
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,578 local Lean files, including the copied
+The inventory also scans 9,594 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,20 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 27 further endpoints for the
+The latest Challenge 59 checkpoint checks 29 further endpoints for full
+series/ODE/kernel weight covariance, equality of direct original-host and
+unscaled canonical reconstruction, equivalence of native guards and
+compiled inverse acceptance, and the actual original-source cyclic kernel
+and signed trace. The final endpoint assumes an actual eta root and the
+literal original proposal's acceptance, with no canonical-success,
+supplied subgroup or analytic-identity premise. Its
+[receipt](benchmarks/sea-direct-original-source-audit.json) pins sixteen
+source/audit files. Three algebra modules use 2 GiB; five composed modules
+use 3 GiB after actual 2 GiB failures. All endpoints use foundational
+axioms only. The signed return loop, exceptional branches, eta bijection,
+integer divisions, Atkin and controller integration remain open.
+
+The preceding checkpoint checks 27 endpoints for the
 actual subgroup Frobenius orbit, rational accepted kernels, signed trace
 and separable quotient, and transport back to the original curve even for
 a nonsquare canonical scale. The
@@ -52,9 +65,10 @@ a nonsquare canonical scale. The
 [11-endpoint](benchmarks/sea-original-curve-kernel-audit.json) receipts pin
 eight files. Polynomial unscaling uses 2 GiB; combined geometry uses 3 GiB
 after measured 2 GiB memory-limit exits. All endpoints use foundational
-axioms only. The root/kernel bijection, integer division acceptance,
-direct original-host array/return refinement and exceptional/Atkin/
-controller integration remain open.
+axioms only. At that checkpoint the root/kernel bijection, integer division
+acceptance, direct original-host array/return refinement and exceptional/
+Atkin/controller integration were open. The latest checkpoint closes the
+array refinement; its remaining obligations are listed above.
 
 The preceding 34 endpoints establish scalar closure, computed cyclicity,
 source smoothness, exact subgroup roots, coefficient/acceptance Frobenius,

@@ -3,6 +3,22 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Direct original-source kernel (2026-10-23):** The complete literal
+ODE, logarithm, exponential and descending kernel program now has proved
+scale covariance. Its direct original-curve output equals the unscaled
+canonical kernel. Native guards are equivalent to inverse acceptance and
+supply canonical acceptance; the actual original-source endpoint derives
+the direct cyclic kernel and signed trace from the actual eta root and
+literal proposal acceptance, with no canonical-success, supplied subgroup
+or analytic premise. All 29 endpoints pass foundational-only audits:
+[receipt](benchmarks/sea-direct-original-source-audit.json). Three algebra
+modules use 2 GiB; five composed modules use 3 GiB after measured 2 GiB
+failures. The real Python/C# full-kernel programs also pass
+[364 paired scaling regressions](benchmarks/sea-kernel-scale-parity.json),
+including nonsquare/zero scales and zero parameters. The signed source
+return loop, exceptional paths, eta bijection, integer divisions, Atkin
+and controller integration remain open.
+
 **Actual subgroup Frobenius and original trace (2026-10-23):** Every
 Frobenius iterate of an accepted generic eta root remains a root and
 accepted; its computed kernel follows its unique actual subgroup, with

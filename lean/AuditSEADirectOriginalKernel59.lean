@@ -1,0 +1,6 @@
+import SEADirectOriginalKernel59
+
+#print axioms Cryptopals.SEADirectOriginalKernel59.specialized_unscale_is_direct
+#print axioms Cryptopals.SEADirectOriginalKernel59.accepted_direct_kernel
+#print axioms Cryptopals.SEADirectOriginalKernel59.accepted_direct_signed_trace
+#print axioms Cryptopals.SEADirectOriginalKernel59.accepted_direct_trace

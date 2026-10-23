@@ -1,0 +1,4 @@
+import SEANativeCanonicalAcceptance59
+
+#print axioms Cryptopals.SEANativeCanonicalAcceptance59.native_guards_scale
+#print axioms Cryptopals.SEANativeCanonicalAcceptance59.original_guards_imply_canonical_acceptance

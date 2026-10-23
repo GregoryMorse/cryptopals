@@ -1,0 +1,5 @@
+import SEAProposalAcceptance59
+
+#print axioms Cryptopals.SEAProposalAcceptance59.stage_guards_imply_compiled_b
+#print axioms Cryptopals.SEAProposalAcceptance59.native_guards_imply_compiled_b
+#print axioms Cryptopals.SEAProposalAcceptance59.compiled_b_iff_native_guards

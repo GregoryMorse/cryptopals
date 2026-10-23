@@ -1,0 +1,10 @@
+import SEASeriesScale59
+
+#print axioms Cryptopals.SEASeriesScale59.convolution_scale
+#print axioms Cryptopals.SEASeriesScale59.power_stream_scale
+#print axioms Cryptopals.SEASeriesScale59.normalized_cell_scale
+#print axioms Cryptopals.SEASeriesScale59.extracted_prefix_scale
+#print axioms Cryptopals.SEASeriesScale59.exp_stream_scale
+#print axioms Cryptopals.SEASeriesScale59.wp_unit_scale
+#print axioms Cryptopals.SEASeriesScale59.elkies_logarithm_scale
+#print axioms Cryptopals.SEASeriesScale59.kernel_coefficient_scale

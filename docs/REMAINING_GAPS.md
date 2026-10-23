@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,093 explicit public theorems/lemmas, 16,993 of them
+inventory is 32,122 explicit public theorems/lemmas, 17,022 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,118 unique names in total. The remaining declarations
+lists contain 17,147 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -234,12 +234,29 @@ not add rows to the parent-round totals:
    theorem uses the explicit prime specialization and constructed complex
    root of unity, with no supplied geometric/analytic witness:
    [11-endpoint receipt](benchmarks/sea-original-curve-kernel-audit.json).
-   Still identify the direct original-host reconstruction with this
-   unscaled polynomial, compose its signed return loop, and finish the
-   exceptional finite-field targets, B-sign/square-root completeness and
-   accepted/rejected paths. Fresh Python/C# integer/reduced-eta regression
-   and 36 full fast SEA runs pass after the native zero-partial correction;
-   all 245 focused Python tests pass.
+   **Direct original-host reconstruction and inverse acceptance are now
+   closed.** The complete ODE rows, logarithm, exponential, descending
+   subtraction and kernel polynomial have exact scale covariance. The
+   direct original program equals the unscaled canonical polynomial.
+   Native guards are equivalent to compiled inverse acceptance; the
+   canonical guards and all source/numeric inverse premises are derived.
+   `SEAOriginalAcceptedSource59.accepted_literal_original_trace` therefore
+   obtains the actual direct kernel and original signed trace from the
+   actual eta root and original proposal acceptance alone, under the
+   ordinary prime/curve inputs. No canonical-success, supplied subgroup,
+   supplied target or analytic witness remains. The
+   [29-endpoint receipt](benchmarks/sea-direct-original-source-audit.json)
+   pins sixteen source/audit files; three modules use 2 GiB and five use
+   3 GiB after measured 2 GiB memory-limit exits. The corresponding
+   [364-case host receipt](benchmarks/sea-kernel-scale-parity.json) checks
+   both real Python/C# kernel programs, coefficient and substitution
+   covariance, nonsquare/zero scales, zero source/target parameters and
+   small/published fields.
+   Still compose the signed return loop, root/data generation and full
+   accepted/rejected control flow, and finish exceptional finite-field
+   targets and B-sign/square-root completeness. The prior 36 full fast
+   SEA executions and 245 focused Python tests remain unchanged-source
+   regression evidence. Parent 17 stays open.
 6. **18: Atkin integration (open, depends on 16b).** Instantiate actual
    fiber/Frobenius hypotheses in the existing equal-factor-degree and true
    trace inclusion theorems; include nonsplit and rejected fibers.
