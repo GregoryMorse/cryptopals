@@ -1,0 +1,27 @@
+{
+  "scope": "Cached operational experiment; no new sampling or population proof",
+  "calibrationSamples": 53687091200,
+  "attackQueries": 16271766400,
+  "candidateHex": "4245205355524520544f204452494e4b20594f5552204f56414c54494e45",
+  "certifiedByteMargins": 30,
+  "referenceSha256": "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9",
+  "files": {
+    "total-calibration-53687091200.json": "549bb9f900ebb9a3f39103ea052931f8072b3200fae619367fab82a16d0bad2b",
+    "total-calibration-53687091200-result.json": "ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea",
+    "reference-qualified-1016985400-ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea.json": "1c99f1105c3d95480d7eb39768ebb29a3d83f1fbcfbf7721e38ccf0151383d15",
+    "reference-qualified-1016985400-ef5012bd41df0ed589abeeac8e8ab80ff5c1b4d6fbb0c604b96afb781966b8ea-result.json": "588a0a34d6de96745d78b201450c793c728a1b98946e7bd04bfca4a5954ba6b7"
+  },
+  "populationHypothesis": "RC4ScoreMomentTotal.H_RC4",
+  "populationHypothesisProved": false,
+  "conditionalTotalFailureBound": "3*2^-130 < 2^-128",
+  "conditionalFailureIncludes": [
+    "calibration-rejection",
+    "wrong-cookie",
+    "missing-margin"
+  ],
+  "samplingAssumptions": [
+    "independent-uniform-128-bit-keys-per-query",
+    "independent-calibration-and-attack-samples"
+  ],
+  "unconditionalFailureBoundCertified": false
+}

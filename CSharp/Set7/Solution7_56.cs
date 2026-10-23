@@ -184,6 +184,33 @@ public static class Solution7_56
             reference.Select(ReferenceIntegerWeight).ToArray());
     }
 
+    /// <summary>Explicit score, first-maximum and runner-up folds for the proof route.</summary>
+    public static (byte Candidate, BigInteger Margin) ReferenceIntegerLikelihoodMarginManual(
+        long[] ciphertextCounts, long[] reference)
+    {
+        if (ciphertextCounts.Length != 256 || reference.Length != 256)
+            throw new ArgumentException("RC4 reference scorer needs two 256-bin histograms.");
+        BigInteger[] weights = new BigInteger[256];
+        for (int value = 0; value < 256; value++)
+        {
+            if (ciphertextCounts[value] < 0)
+                throw new ArgumentException("RC4 counts must be nonnegative.");
+            weights[value] = ReferenceIntegerWeight(reference[value]);
+        }
+        BigInteger[] scores = new BigInteger[256];
+        byte winner = 0;
+        for (int candidate = 0; candidate < 256; candidate++)
+        {
+            for (int value = 0; value < 256; value++)
+                scores[candidate] += ciphertextCounts[value ^ candidate] * weights[value];
+            if (scores[candidate] > scores[winner]) winner = (byte)candidate;
+        }
+        BigInteger runnerUp = scores[winner == 0 ? 1 : 0];
+        for (int rival = 0; rival < 256; rival++)
+            if (rival != winner && scores[rival] > runnerUp) runnerUp = scores[rival];
+        return (winner, scores[winner] - runnerUp);
+    }
+
     public static byte[] Rc4(byte[] data, byte[] key)
     {
         if (key.Length == 0) throw new ArgumentException("RC4 key must be nonempty.");

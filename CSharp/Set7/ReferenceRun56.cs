@@ -143,16 +143,15 @@ internal static class ReferenceRun56
             return 0;
         }
 
-        byte[] candidate = Solution7_56.RecoverFromReference(state.Z16,
-            state.Z32, reference.Z16, reference.Z32, length);
-        BigInteger[] integerMargins = [
-            .. state.Z16.Take(length).Select(row =>
-                Solution7_56.ReferenceIntegerLikelihoodMargin(row, reference.Z16)
-                    .Margin),
-            .. state.Z32.Select(row =>
-                Solution7_56.ReferenceIntegerLikelihoodMargin(row, reference.Z32)
-                    .Margin)
-        ];
+        byte[] candidate = new byte[length];
+        BigInteger[] integerMargins = new BigInteger[length];
+        for (int position = 0; position < length; position++)
+        {
+            long[] histogram = position < 16 ? state.Z16[position] : state.Z32[position - 16];
+            long[] weights = position < 16 ? reference.Z16 : reference.Z32;
+            (candidate[position], integerMargins[position]) =
+                Solution7_56.ReferenceIntegerLikelihoodMarginManual(histogram, weights);
+        }
         BigInteger marginThreshold = 2 * (BigInteger)samples * 8193;
         bool hostMarginCertificatePresent =
             integerMargins.All(margin => margin > marginThreshold);

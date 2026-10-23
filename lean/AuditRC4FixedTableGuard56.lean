@@ -1,0 +1,6 @@
+import RC4FixedTableGuard56
+
+#print axioms Cryptopals.RC4FixedTableGuard56.rows_total
+#print axioms Cryptopals.RC4FixedTableGuard56.rows_discrete_guard
+#print axioms Cryptopals.RC4FixedTableGuard56.first_max_eq_mode
+#print axioms Cryptopals.RC4FixedTableGuard56.fixed_table_host_guard

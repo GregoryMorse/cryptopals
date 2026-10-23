@@ -99,6 +99,8 @@ def invoke(
     lake: str, targets: list[str], *, check_only: bool = False
 ) -> subprocess.CompletedProcess[str]:
     command = [lake, "--log-level=error", "--quiet", "--fail-fast"]
+    if configuration := os.environ.get("CRYPTOPALS_LEAN_CONFIG"):
+        command.extend(["--file", configuration])
     if check_only:
         command.append("--no-build")
     return subprocess.run(

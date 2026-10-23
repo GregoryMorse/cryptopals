@@ -268,3 +268,6 @@ config.local.json
 .env
 .env.*
 !.env.example
+
+# Generated focused Lean configuration; the checker removes it on exit.
+/lean/lakefile.rc4-host56-*.toml

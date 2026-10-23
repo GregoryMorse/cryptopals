@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-17T15:41:35.029388+00:00",
+  "recordedAtUtc": "2026-10-23T22:24:46.839640+00:00",
   "passed": true,
   "scope": "Exact cross-language arithmetic and observed guards; no new calibration experiment",
   "pairedCases": 12,
@@ -1090,7 +1090,7 @@
     "scripts/check_rc4_moment_routes.py": "ce32442443dd18ad8722e7277316f25242797f8d496145f5307c44397c46fc48",
     "data/rc4_reference_z16_z32.tsv": "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9"
   },
-  "testedHarnessSha256": "107738039c6ceb02d9165e0e36e984f97c64013186d06c5c43600c1f66014443",
+  "testedHarnessSha256": "defb06550fdae111f605ce5e9bb39e4398f33d555be8df868b3c4274986bc8c0",
   "unconditionalFailureBoundCertified": false,
   "cases": [
     {

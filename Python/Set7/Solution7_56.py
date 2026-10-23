@@ -15,7 +15,9 @@ Z16_INDEX = 15
 Z32_INDEX = 31
 Z16_BIAS = 0xF0
 Z32_BIAS = 0xE0
-REFERENCE_TABLE_SHA256 = "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9"
+REFERENCE_TABLE_SHA256 = (
+    "de08d923f9b049a0f5a14fb1889c35dcff9d681989d9a4f7327c6598cbe6c9f9"
+)
 REFERENCE_CONDITIONAL_SAMPLE_BUDGET = 1_016_985_400
 REFERENCE_LOG_SCALE_BITS = 96
 _REFERENCE_LOG_CENTER = 1 << 37
@@ -57,7 +59,10 @@ def reference_observed_guard(row: tuple[int, ...]) -> bool:
     if sum(row) != 1 << 45 or min(row) < 137_209_261_181 or max(row) > 142_391_746_746:
         return False
     mode = max(range(256), key=row.__getitem__)
-    if row[mode] - max(row[value] for value in range(256) if value != mode) < 2_592_348_203:
+    if (
+        row[mode] - max(row[value] for value in range(256) if value != mode)
+        < 2_592_348_203
+    ):
         return False
     return all(
         sum(abs(row[value ^ shift] - row[value]) for value in range(256))
@@ -73,15 +78,20 @@ def reference_likelihood_byte(
     if len(ciphertext_counts) != 256 or len(reference) != 256:
         raise ValueError("RC4 reference scorer needs two 256-bin histograms")
     if min(ciphertext_counts) < 0 or min(reference) <= 0:
-        raise ValueError("RC4 reference scorer needs nonnegative samples and positive weights")
+        raise ValueError(
+            "RC4 reference scorer needs nonnegative samples and positive weights"
+        )
     # Subtract the common log(2^37) before accumulation. Every candidate
     # uses the same sample total, so this improves float resolution without
     # changing the ideal ranking.
     weights = tuple(log(count / (1 << 37)) for count in reference)
-    return max(range(256), key=lambda candidate: sum(
-        ciphertext_counts[value ^ candidate] * weights[value]
-        for value in range(256)
-    ))
+    return max(
+        range(256),
+        key=lambda candidate: sum(
+            ciphertext_counts[value ^ candidate] * weights[value]
+            for value in range(256)
+        ),
+    )
 
 
 def _floor_div(numerator: int, denominator: int) -> int:
@@ -107,8 +117,9 @@ def reference_integer_weight(count: int) -> int:
         for odd in range(1, 16, 2)
     )
     polynomial_denominator = _ODD_LCM * _power_manual(denominator, 15)
-    return _floor_div(polynomial_numerator << REFERENCE_LOG_SCALE_BITS,
-                      polynomial_denominator)
+    return _floor_div(
+        polynomial_numerator << REFERENCE_LOG_SCALE_BITS, polynomial_denominator
+    )
 
 
 @lru_cache(maxsize=2)
@@ -132,12 +143,41 @@ def reference_integer_likelihood_margin(
     if len(ciphertext_counts) != 256 or min(ciphertext_counts) < 0:
         raise ValueError("RC4 reference scorer needs 256 nonnegative bins")
     weights = _reference_integer_weights(reference)
-    scores = tuple(sum(
-        ciphertext_counts[value ^ candidate] * weights[value]
-        for value in range(256)
-    ) for candidate in range(256))
+    scores = tuple(
+        sum(
+            ciphertext_counts[value ^ candidate] * weights[value]
+            for value in range(256)
+        )
+        for candidate in range(256)
+    )
     winner = max(range(256), key=scores.__getitem__)
-    runner_up = max(scores[candidate] for candidate in range(256) if candidate != winner)
+    runner_up = max(
+        scores[candidate] for candidate in range(256) if candidate != winner
+    )
+    return winner, scores[winner] - runner_up
+
+
+def reference_integer_likelihood_margin_manual(
+    ciphertext_counts: tuple[int, ...], reference: tuple[int, ...]
+) -> tuple[int, int]:
+    """Explicit score, first-maximum and runner-up folds for the proof route."""
+    if len(ciphertext_counts) != 256:
+        raise ValueError("RC4 reference scorer needs 256 nonnegative bins")
+    for count in ciphertext_counts:
+        if type(count) is not int or count < 0:
+            raise ValueError("RC4 reference scorer needs 256 nonnegative bins")
+    weights = _reference_integer_weights(reference)
+    scores = [0] * 256
+    winner = 0
+    for candidate in range(256):
+        for value in range(256):
+            scores[candidate] += ciphertext_counts[value ^ candidate] * weights[value]
+        if scores[candidate] > scores[winner]:
+            winner = candidate
+    runner_up = scores[1 if winner == 0 else 0]
+    for rival in range(256):
+        if rival != winner and scores[rival] > runner_up:
+            runner_up = scores[rival]
     return winner, scores[winner] - runner_up
 
 
@@ -363,12 +403,16 @@ def correlation_is_certified(
     if n * a * a < 71 * d * d:
         return False
     scores = [
-        sum(ciphertext_counts[value ^ candidate] * keystream_counts[value]
-            for value in range(256))
+        sum(
+            ciphertext_counts[value ^ candidate] * keystream_counts[value]
+            for value in range(256)
+        )
         for candidate in range(256)
     ]
     winner = max(range(256), key=scores.__getitem__)
-    runner_up = max(scores[candidate] for candidate in range(256) if candidate != winner)
+    runner_up = max(
+        scores[candidate] for candidate in range(256) if candidate != winner
+    )
     return (scores[winner] - runner_up) * d > 4 * a * n * n
 
 
@@ -386,7 +430,10 @@ def recover_from_correlation(
         raise ValueError("Insufficient z32 histograms")
     return bytes(
         [correlation_byte(z16_counts[index], key16) for index in range(min(16, length))]
-        + [correlation_byte(z32_counts[index], key32) for index in range(max(0, length - 16))]
+        + [
+            correlation_byte(z32_counts[index], key32)
+            for index in range(max(0, length - 16))
+        ]
     )
 
 
@@ -404,7 +451,10 @@ def recover_from_likelihood(
         raise ValueError("Insufficient z32 histograms")
     return bytes(
         [likelihood_byte(z16_counts[index], key16) for index in range(min(16, length))]
-        + [likelihood_byte(z32_counts[index], key32) for index in range(max(0, length - 16))]
+        + [
+            likelihood_byte(z32_counts[index], key32)
+            for index in range(max(0, length - 16))
+        ]
     )
 
 
@@ -420,10 +470,14 @@ def recover_from_reference(
         raise ValueError("Insufficient z32 histograms")
     key16, key32 = reference_counts()
     return bytes(
-        [reference_integer_likelihood_byte(z16_counts[index], key16)
-         for index in range(min(16, length))]
-        + [reference_integer_likelihood_byte(z32_counts[index], key32)
-           for index in range(max(0, length - 16))]
+        [
+            reference_integer_likelihood_byte(z16_counts[index], key16)
+            for index in range(min(16, length))
+        ]
+        + [
+            reference_integer_likelihood_byte(z32_counts[index], key32)
+            for index in range(max(0, length - 16))
+        ]
     )
 
 
@@ -587,8 +641,7 @@ def solve(
     # RFC 6229 checks both key scheduling and the z16/z32 positions used here.
     vector = rc4(bytes(32), bytes(range(1, 17)))
     if vector.hex() != (
-        "9ac7cc9a609d1ef7b2932899cde41b97"
-        "5248c4959014126a6e8a84f11d1a9e1c"
+        "9ac7cc9a609d1ef7b2932899cde41b975248c4959014126a6e8a84f11d1a9e1c"
     ):
         raise ValueError("RC4 implementation failed the RFC 6229 vector")
     if sample_count < 0:
@@ -604,9 +657,10 @@ def solve(
     length = len(oracle.encrypt(b""))
     budget = (
         REFERENCE_CONDITIONAL_SAMPLE_BUDGET
-        if estimator == "reference" else
-        None if minimum_gap is None else
-        total_failure_sample_budget(length, minimum_gap=minimum_gap)
+        if estimator == "reference"
+        else None
+        if minimum_gap is None
+        else total_failure_sample_budget(length, minimum_gap=minimum_gap)
     )
     if sample_count == 0:
         return BiasResult(
@@ -647,10 +701,15 @@ def solve(
         and _mode_and_margin(histogram)[1] >= planned_margin
         for histogram in required
     )
-    correlation_certified = estimator == "correlation" and correlation_radius is not None and all(
-        correlation_is_certified(histogram, key16 if index < 16 else key32,
-                                 radius=correlation_radius)
-        for index, histogram in enumerate((*first, *second))
+    correlation_certified = (
+        estimator == "correlation"
+        and correlation_radius is not None
+        and all(
+            correlation_is_certified(
+                histogram, key16 if index < 16 else key32, radius=correlation_radius
+            )
+            for index, histogram in enumerate((*first, *second))
+        )
     )
     certified = mode_certified or correlation_certified
     reference_margins = None
@@ -689,9 +748,7 @@ def challenge56() -> bool:
 
 def main() -> None:
     solve()
-    example_budget = total_failure_sample_budget(
-        30, minimum_gap=Fraction(7, 160_000)
-    )
+    example_budget = total_failure_sample_budget(30, minimum_gap=Fraction(7, 160_000))
     print("RC4 cookie recovery: awaiting real oracle samples")
     print(
         "Conditional total-failure 2^-128 budget if the bias gap is 7/160000: "

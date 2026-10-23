@@ -1,0 +1,10 @@
+import RC4HostMargin56
+
+#print axioms Cryptopals.RC4HostMargin56.loop_score_eq_model
+#print axioms Cryptopals.RC4HostMargin56.manual_winner_eq_model
+#print axioms Cryptopals.RC4HostMargin56.other_byte_ne
+#print axioms Cryptopals.RC4HostMargin56.fold_max_lt
+#print axioms Cryptopals.RC4HostMargin56.runner_up_lt_iff
+#print axioms Cryptopals.RC4HostMargin56.manual_margin_eq_model
+#print axioms Cryptopals.RC4HostMargin56.margin_guard_iff_certificate
+#print axioms Cryptopals.RC4HostMargin56.winner_margin_nonnegative

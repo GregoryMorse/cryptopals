@@ -20,7 +20,7 @@ from Python.Set7.Solution7_56 import (
     Z32_INDEX,
     Rc4CookieOracle,
     reference_counts,
-    reference_integer_likelihood_margin,
+    reference_integer_likelihood_margin_manual,
     reference_observed_guard,
 )
 
@@ -214,8 +214,12 @@ def run(
         }
 
     scored = [
-        reference_integer_likelihood_margin(tuple(row), key16) for row in state["Z16"]
-    ] + [reference_integer_likelihood_margin(tuple(row), key32) for row in state["Z32"]]
+        reference_integer_likelihood_margin_manual(tuple(row), key16)
+        for row in state["Z16"]
+    ] + [
+        reference_integer_likelihood_margin_manual(tuple(row), key32)
+        for row in state["Z32"]
+    ]
     candidate = bytes(value for value, _ in scored)
     margin_threshold = 2 * samples * 8193
     certificate_present = all(margin > margin_threshold for _, margin in scored)

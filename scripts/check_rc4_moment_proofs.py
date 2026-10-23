@@ -7,17 +7,19 @@ actual RC4. Sampled guard acceptance cannot discharge that assumption.
 from __future__ import annotations
 
 import argparse
+import atexit
 import json
 import os
 import re
 import subprocess
+import sys
 import tempfile
 from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
 
 from _common import ROOT, entrypoint
-from build_lean_serial import invoke, lake_path
+from build_lean_serial import dependency_order, invoke, lake_path
 from check_proofs import ALLOWED_AXIOMS, DEPENDENCIES
 
 AUDITS = (
@@ -30,27 +32,78 @@ AUDITS = (
     "AuditSet7RC4ScoreMomentKeyspace",
 )
 
+HOST_AUDITS = (
+    "AuditSet7RC4ReferencePowerLoop",
+    "AuditSet7RC4ReferenceHistogramLoop",
+    "AuditSet7RC4MomentCalibrationHost",
+    "AuditSet7RC4MomentCalibrationDecision",
+    "AuditRC4HostMargin56",
+    "AuditRC4FixedTableGuard56",
+    "AuditRC4HostResult56",
+)
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--memory-mib", type=int, default=2304)
-    memory = parser.parse_args().memory_mib
+    parser.add_argument(
+        "--host", action="store_true", help="include complete host-release refinement"
+    )
+    parser.add_argument(
+        "--refresh", action="store_true", help="refresh stale targets serially"
+    )
+    options = parser.parse_args()
+    memory = options.memory_mib
     if memory <= 0:
         parser.error("--memory-mib must be positive")
     lean = ROOT / "lean"
     lake = lake_path(None)
-    current = invoke(lake, list(AUDITS), check_only=True)
+    audits = (*AUDITS, *HOST_AUDITS) if options.host else AUDITS
+    focused_configuration = None
+    if options.host:
+        from check_curve_order59_remote import focused_configuration as focus
+
+        modules, _ = dependency_order(list(audits))
+        focused_configuration = focus(
+            (lean / "lakefile.toml").read_text(encoding="utf-8"),
+            modules,
+            list(audits),
+        )
+        with tempfile.NamedTemporaryFile(
+            prefix="lakefile.rc4-host56-",
+            suffix=".toml",
+            dir=lean,
+            delete=False,
+        ) as temporary:
+            configuration = Path(temporary.name)
+        configuration.write_text(focused_configuration, encoding="utf-8")
+        atexit.register(configuration.unlink, missing_ok=True)
+        os.environ["CRYPTOPALS_LEAN_CONFIG"] = str(configuration)
+    if options.refresh:
+        subprocess.run(
+            [
+                sys.executable,
+                str(ROOT / "scripts/build_lean_serial.py"),
+                "--strategy",
+                "dfs",
+                *audits,
+            ],
+            cwd=ROOT,
+            check=True,
+        )
+    print(f"CHECK Lake freshness for {len(audits)} RC4 audit targets", flush=True)
+    current = invoke(lake, list(audits), check_only=True)
     if current.returncode:
         raise RuntimeError(
             "RC4 moment artifacts are stale. First run: "
-            "python scripts/build_lean_serial.py "
-            + AUDITS[-1]
+            "python scripts/check_rc4_moment_proofs.py --refresh"
+            + (" --host" if options.host else "")
             + "\n"
             + (current.stdout + current.stderr)[-2000:]
         )
 
     expected, imports, arts = [], [], {}
-    for name in AUDITS:
+    for name in audits:
         source = (lean / f"{name}.lean").read_text(encoding="utf-8")
         expected.extend(re.findall(r"^#print axioms (\S+)$", source, re.MULTILINE))
         imports.extend(re.findall(r"^import (\S+)$", source, re.MULTILINE))
@@ -129,6 +182,7 @@ def main() -> None:
         "recordedAtUtc": datetime.now(UTC).isoformat(),
         "toolchain": (lean / "lean-toolchain").read_text(encoding="utf-8").strip(),
         "passed": True,
+        "lakeFreshnessChecked": True,
         "theorems": len(found),
         "theoremNames": expected,
         "memoryCapMiB": memory,
@@ -138,7 +192,7 @@ def main() -> None:
             f"lean/{name}.lean": sha256(
                 (lean / f"{name}.lean").read_bytes()
             ).hexdigest()
-            for name in AUDITS
+            for name in audits
         },
         "directImportSourceSha256": {
             f"lean/{name}.lean": sha256(
@@ -151,13 +205,38 @@ def main() -> None:
         "population interior: calibration rejection <= 2^-130 and total wrong, "
         "no-margin or rejection < 2^-128. The 1,020 exact keyspace inequalities "
         "are proved sufficient for that interior, not proved for RC4. "
-        "The actual population interior, "
-        "host-runtime refinement, and OS entropy are not certified.",
+        "The population interior, literal AST/compiler correctness, "
+        "and OS entropy are not certified.",
         "unconditionalFailureBoundCertified": False,
     }
+    if options.host:
+        report.update(
+            originalConfigurationSha256=sha256(
+                (lean / "lakefile.toml").read_bytes()
+            ).hexdigest(),
+            focusedConfigurationSha256=sha256(
+                focused_configuration.encode()
+            ).hexdigest(),
+            configurationScope=(
+                "Complete local dependency closure and retained library entries "
+                "unchanged; separate generated configuration omits unrelated "
+                "registrations and changes default targets only"
+            ),
+            populationHypothesis="RC4ScoreMomentTotal.H_RC4",
+            populationHypothesisProved=False,
+            conditionalTotalFailureBound="3*2^-130 < 2^-128",
+            hostScope=(
+                "Actual histogram folds, manual integer first-maximum and "
+                "runner-up scans, fixed-table guard, calibration rejection "
+                "and whole-cookie release; fixed official sample budget"
+            ),
+        )
+    filename = (
+        "rc4-host56-proofs.json" if options.host else "rc4-score-moment-proofs.json"
+    )
     for folder in (output, ROOT / "docs/benchmarks"):
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "rc4-score-moment-proofs.json").write_text(
+        (folder / filename).write_text(
             json.dumps(report, indent=2) + "\n", encoding="utf-8"
         )
     print(f"PASS: {len(found)} RC4 moment theorems; standard axioms only; -M{memory}")

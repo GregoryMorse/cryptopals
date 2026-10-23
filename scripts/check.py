@@ -34,6 +34,8 @@ def main():
     for command in commands:
         run(command, env=env)
     run([python(), "scripts/cache_rc4_empirical.py"], env=env)
+    run([python(), "scripts/cache_rc4_qualified.py"], env=env)
+    run([python(), "scripts/check_rc4_host_routes.py"], env=env)
     run([python(), "scripts/check_rc4_qualified_routes.py"], env=env)
     run([python(), "scripts/check_timing32_trace.py"], env=env)
     run([python(), "scripts/check_timing32_blocks.py"], env=env)
