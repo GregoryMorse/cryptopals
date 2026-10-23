@@ -63,6 +63,16 @@ def main() -> None:
     if options.host:
         from check_curve_order59_remote import focused_configuration as focus
 
+        # Keep Lake's scheduler live while serializing compiler processes;
+        # preserve project-local artifacts for the exact endpoint audit.
+        os.environ.update(
+            {
+                "LEAN_NUM_THREADS": "2",
+                "LAKE_ARTIFACT_CACHE": "false",
+                "LAKE_RESTORE_ARTIFACTS": "false",
+                "LAKE_CACHE_DIR": "",
+            }
+        )
         modules, _ = dependency_order(list(audits))
         focused_configuration = focus(
             (lean / "lakefile.toml").read_text(encoding="utf-8"),
@@ -223,6 +233,8 @@ def main() -> None:
                 "registrations and changes default targets only"
             ),
             populationHypothesis="RC4ScoreMomentTotal.H_RC4",
+            threadsPerCompiler=2,
+            sharedArtifactCacheEnabled=False,
             populationHypothesisProved=False,
             conditionalTotalFailureBound="3*2^-130 < 2^-128",
             hostScope=(
