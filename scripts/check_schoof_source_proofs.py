@@ -272,7 +272,10 @@ def main() -> None:
         "--memory-mib",
         type=int,
         default=DEFAULT_MEMORY_MIB,
-        help="per-compiler limit; defaults to the measured combined-audit requirement",
+        help=(
+            "combined-audit compiler limit; serial rebuilds retain each "
+            "Lake target's configured limit"
+        ),
     )
     parser.add_argument(
         "--refresh",

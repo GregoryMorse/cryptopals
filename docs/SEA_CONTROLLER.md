@@ -130,3 +130,20 @@ The published fast command checks four independently certified 128-bit
 curves in both generation modes and both languages. The sixteen slower
 complete Schoof executions remain in their source- and assembly-pinned
 receipt; rerunning the fast checks preserves that assembly.
+
+An optional source-only bundle for a separate Linux build host is prepared
+without copying credentials or existing build artifacts:
+
+```console
+python scripts/check_curve_order59_remote.py prepare
+```
+
+Its manifest lists the complete local dependency closure and every file's
+SHA-256 hash. The launcher refuses an existing result directory and checks
+the unchanged snapshot before and after the build. It uses the pinned
+Mathlib cache, compiles the local proofs from source, checks Lake freshness,
+then audits the exact same 1,632 endpoints. It supports the build host's
+Python 3.9 without changing the proof sources. Thirty-two compiler slots
+limit concurrency; this worker is intended for a host with enough memory
+for those configured per-module allocation caps. Transfer and launch are
+separate explicit steps; preparing the bundle performs no upload.
