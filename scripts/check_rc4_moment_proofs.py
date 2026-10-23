@@ -130,7 +130,7 @@ def main() -> None:
             f"Cryptopals.{name}.{theorem}"
             for theorem in re.findall(r"^theorem (\w+)", source, re.MULTILINE)
         )
-    if expected != declared:
+    if len(declared) != len(set(declared)) or set(expected) != set(declared):
         raise RuntimeError("Public theorem/audit coverage differs")
 
     output = ROOT / "outputs/benchmarks"
