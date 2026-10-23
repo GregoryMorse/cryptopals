@@ -147,3 +147,13 @@ Python 3.9 without changing the proof sources. Thirty-two compiler slots
 limit concurrency; this worker is intended for a host with enough memory
 for those configured per-module allocation caps. Transfer and launch are
 separate explicit steps; preparing the bundle performs no upload.
+
+The bundle retains the original `lakefile.toml` and separately generates
+`lakefile.order59.toml`. The full repository currently registers 9,629
+libraries, which makes Lake repeat source directories until Linux's
+per-environment-variable limit is exceeded. The focused configuration
+retains the complete dependency closure, library dependencies, options and
+allocation caps; it changes only the default targets and unrelated library
+registrations. Both configurations and all proof sources are hash-pinned.
+This avoids changing proof inputs to work around an operating-system limit.
+The repository-wide Linux launch issue remains part of the release gate.

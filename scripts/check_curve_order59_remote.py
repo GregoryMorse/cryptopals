@@ -35,6 +35,50 @@ def digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def focused_configuration(source: str, modules: list[str], audits: list[str]) -> str:
+    """Retain exact library blocks while avoiding an oversized Linux environment."""
+    import tomllib  # Only preparation runs locally; bootstrap supports Python 3.9.
+
+    config = tomllib.loads(source)
+    entries = {entry["name"]: entry for entry in config["lean_lib"]}
+    retained = {
+        name for name, entry in entries.items()
+        if any(module == name or module.startswith(name + ".") for module in modules)
+        or "roots" in entry or "globs" in entry
+    }
+    while True:
+        needed = {
+            dependency for name in retained
+            for dependency in entries[name].get("needs", [])
+            if dependency in entries
+        }
+        if needed <= retained:
+            break
+        retained.update(needed)
+    header, *blocks = re.split(r"(?m)^\[\[lean_lib\]\][ \t]*$", source)
+    header = re.sub(
+        r"^defaultTargets\s*=.*$", "defaultTargets = " + json.dumps(audits),
+        header, flags=re.M,
+    )
+    chosen = []
+    for block in blocks:
+        entry = tomllib.loads("[[lean_lib]]" + block)["lean_lib"][0]
+        if entry["name"] in retained:
+            chosen.append("[[lean_lib]]" + block)
+    result = header + "".join(chosen)
+    focused = tomllib.loads(result)
+    assert {entry["name"]: entry for entry in focused["lean_lib"]} == {
+        name: entries[name] for name in retained
+    }
+    assert focused["defaultTargets"] == audits
+    assert {key: value for key, value in focused.items()
+            if key not in ("lean_lib", "defaultTargets")} == {
+        key: value for key, value in config.items()
+        if key not in ("lean_lib", "defaultTargets")
+    }
+    return result
+
+
 def prepare() -> None:
     from build_lean_serial import dependency_order
     from check_schoof_source_proofs import AUDITS
@@ -69,6 +113,11 @@ def prepare() -> None:
         "curve-order59-%Y%m%dT%H%M%SZ"
     )
     folder.mkdir(parents=True, exist_ok=False)
+    focused = folder / "lakefile.order59.toml"
+    focused.write_text(focused_configuration(
+        (ROOT / "lean/lakefile.toml").read_text(encoding="utf-8"),
+        modules, list(AUDITS),
+    ), encoding="utf-8")
     combined = folder / "CurveOrder59CombinedAudit.lean"
     combined.write_text(
         "".join(f"import {name}\n" for name in snapshot["imports"])
@@ -77,6 +126,7 @@ def prepare() -> None:
     )
     snapshot["generatedFiles"] = {
         "lean/CurveOrder59CombinedAudit.lean": digest(combined),
+        "lean/lakefile.order59.toml": digest(focused),
     }
     manifest = folder / "curve-order59-snapshot.json"
     manifest.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
@@ -87,6 +137,7 @@ def prepare() -> None:
             assert path.resolve().is_relative_to(ROOT.resolve()), name
             bundle.add(path, arcname=name, recursive=False)
         bundle.add(combined, arcname="lean/CurveOrder59CombinedAudit.lean")
+        bundle.add(focused, arcname="lean/lakefile.order59.toml")
         bundle.add(manifest, arcname=manifest.name)
     print(json.dumps({
         "archive": str(archive), "archiveSha256": digest(archive),
@@ -110,12 +161,13 @@ def verify_snapshot(root: Path) -> dict:
 def launch(archive_name: str, directory: str) -> None:
     if platform.system() != "Linux":
         raise RuntimeError("The isolated launcher requires Linux")
-    if not directory.startswith("curve-order59-") or not all(
+    if not directory.startswith(("curve-order59-", "run-")) or not all(
         char.isalnum() or char == "-" for char in directory
     ):
         raise ValueError("Expected a new curve-order59 directory name")
-    root = Path.home() / directory
-    assert root.resolve().parent == Path.home().resolve()
+    parent = Path(archive_name).resolve().parent
+    root = parent / directory
+    assert root.resolve().parent == parent
     if root.exists():
         raise FileExistsError(f"Refusing to overwrite an existing run: {root}")
     if shutil.disk_usage(Path.home()).free < 10 * 2**30:
@@ -210,6 +262,13 @@ def run() -> None:
         "logicalCpus": os.cpu_count(), "compilerConcurrencyLimit": JOBS,
         "threadsPerCompiler": 2, "localDependencyModules": len(snapshot["modules"]),
         "sourceSnapshotSha256": digest(ROOT / "curve-order59-snapshot.json"),
+        "originalConfigurationSha256": digest(ROOT / "lean/lakefile.toml"),
+        "focusedConfigurationSha256": digest(ROOT / "lean/lakefile.order59.toml"),
+        "configurationScope": (
+            "Complete local dependency closure; retained library options, needs "
+            "and allocation caps unchanged. Only unrelated library registrations "
+            "and default targets are removed in a separate configuration file."
+        ),
         "sourceSha256": snapshot["files"], "stages": [],
         "scope": (
             "Clean isolated Linux Lake build of the complete focused local "
@@ -219,11 +278,14 @@ def run() -> None:
     }
     destination = ROOT / "docs/benchmarks/curve-order59-clean-build.json"
     destination.parent.mkdir(parents=True)
+    focused_lake = [str(lake), "--file", "lakefile.order59.toml"]
     commands = (
-        ("pinnedMathlibCache", [str(lake), "exe", "cache", "get"]),
-        ("cleanFocusedBuild", [str(lake), "--fail-fast", "build", *snapshot["audits"]]),
+        ("pinnedMathlibCache", [*focused_lake, "exe", "cache", "get"]),
+        ("cleanFocusedBuild", [
+            *focused_lake, "--fail-fast", "build", *snapshot["audits"],
+        ]),
         ("lakeFreshnessCheck", [
-            str(lake), "--no-build", "--fail-fast", "build", *snapshot["audits"],
+            *focused_lake, "--no-build", "--fail-fast", "build", *snapshot["audits"],
         ]),
     )
     for stage, command in commands:
@@ -285,6 +347,9 @@ def run() -> None:
         },
         "sourceSnapshotSha256": report["sourceSnapshotSha256"],
         "executionPlatform": report["platform"], "scope": report["scope"],
+        "focusedConfigurationSha256": report["focusedConfigurationSha256"],
+        "originalConfigurationSha256": report["originalConfigurationSha256"],
+        "configurationScope": report["configurationScope"],
     }
     (ROOT / "docs/benchmarks/schoof-source-audit.json").write_text(
         json.dumps(audit, indent=2) + "\n", encoding="utf-8",

@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import tarfile
+import tomllib
 
 import pytest
 
@@ -33,7 +34,7 @@ def test_launch_refuses_existing_directory(tmp_path, monkeypatch):
     marker = prior / "keep.txt"
     marker.write_text("existing result")
     with pytest.raises(FileExistsError, match="Refusing to overwrite"):
-        remote.launch("not-needed.tar.gz", prior.name)
+        remote.launch(str(tmp_path / "not-needed.tar.gz"), prior.name)
     assert marker.read_text() == "existing result"
 
 
@@ -54,3 +55,23 @@ def test_archive_cannot_escape_staging_directory(tmp_path, monkeypatch, symbolic
     with pytest.raises(ValueError, match="archive member"):
         remote.launch(str(archive), "curve-order59-rejected")
     assert not (tmp_path / "outside.txt").exists()
+
+
+def test_focused_configuration_preserves_dependencies_and_memory_caps():
+    original = '''name = "example"
+weakLeanArgs = ["-M", "4096"]
+defaultTargets = ["A", "Unrelated"]
+[[lean_lib]]
+name = "A"
+weakLeanArgs = ["-M", "2048"]
+needs = ["RequiredAudit"]
+[[lean_lib]]
+name = 'RequiredAudit'
+weakLeanArgs = ["-M", "3072"]
+[[lean_lib]]
+name = "Unrelated"
+'''
+    focused = tomllib.loads(remote.focused_configuration(original, ["A"], ["A"]))
+    assert focused["weakLeanArgs"] == ["-M", "4096"]
+    assert focused["defaultTargets"] == ["A"]
+    assert focused["lean_lib"] == tomllib.loads(original)["lean_lib"][:2]

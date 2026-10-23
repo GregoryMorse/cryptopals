@@ -132,6 +132,14 @@ and [SEA_UNIT_DOMAIN.md](SEA_UNIT_DOMAIN.md). The full repository-generated
 axiom gate remains open in rows 39.1-39.4; Challenge 59 closure does not
 close those unrelated audit batches.
 
+The source-only Linux rebuild also exposed a repository-wide launch issue:
+the full Lake configuration's 9,629 library registrations make its repeated
+`LEAN_SRC_PATH` exceed Linux's per-variable environment limit. The focused
+Challenge 59 build uses a separate, hash-pinned configuration retaining
+all relevant dependencies and their original options and allocation caps.
+Resolving the full configuration for the complete Linux/CI gate remains
+in rows 39.4 and 40; the focused build does not discharge that release task.
+
 Challenge 39 is being closed in the following smaller rounds before advancing
 to row 05. These subdivide row 04; they do not add challenges to the total.
 
