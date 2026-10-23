@@ -714,7 +714,8 @@ selector in Python and C#. Lean proves that calibration rejection, wrong
 recovery, or no certificate has probability at most `3·2^-130 < 2^-128`
 under the explicitly assumed `H_RC4` uniform-key output-law interior. A
 separate predeclared `2^39`-key test has a `2^-130` false-certification bound
-and is queued after the fresh attack. Its possible rejection is not inside
+and completed after the fresh attack; its independently verified checkpoint
+and result are committed in `data/rc4_empirical_2p39/`. Its possible rejection is not inside
 the unconditional pass-and-failure theorem. The older estimators below are
 documented comparisons; [RC4_REMEDIATION.md](RC4_REMEDIATION.md) states the
 adopted event and its empirical boundary.

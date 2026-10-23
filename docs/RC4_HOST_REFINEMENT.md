@@ -1,6 +1,7 @@
 # Challenge 56: host collection, certified release and total failure
 
-Status, 2026-10-24: the three new source models compile at 2 GiB. The
+Status, 2026-10-24: the three new source models
+[compile at 2 GiB](benchmarks/rc4-host56-local-sources.json). The
 operational cache, both current host runners and 55 focused Python tests
 pass. The fresh dependency build and combined axiom gate are in progress;
 remaining-gap rows 09–10 stay open until that receipt passes.

@@ -1,0 +1,26 @@
+{
+  "recordedAtUtc": "2026-10-23T23:36:55.123163+00:00",
+  "passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct compilation of the three new source modules; not a fresh dependency build or the combined axiom audit. Memory is the Lean allocation cap, not measured peak RSS.",
+  "modules": {
+    "lean/RC4HostMargin56.lean": {
+      "sourceSha256": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "seconds": 204.338
+    },
+    "lean/RC4FixedTableGuard56.lean": {
+      "sourceSha256": "0a8075e46bb305d007e3030069d9e30bef7405761050fdc6167f3dc1fe2cd695",
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "seconds": 10.145
+    },
+    "lean/RC4HostResult56.lean": {
+      "sourceSha256": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "seconds": 12.774
+    }
+  }
+}
