@@ -1,0 +1,8 @@
+import SEACanonicalDivisionFraction59
+
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.expression_values
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.coefficient_expression_value
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.coefficient_expression_good
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.normalized_division_shape
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.division_numerator_specializes
+#print axioms Cryptopals.SEACanonicalDivisionFraction59.division_denominator_nonzero

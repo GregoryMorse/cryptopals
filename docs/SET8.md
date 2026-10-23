@@ -3,6 +3,21 @@
 Checkpoints are newest first. The current remaining obligations are in
 [the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
 
+**Guarded eta-kernel product and complete accepted fiber (2026-10-23):**
+The literal guarded resultant satisfies the division-polynomial product
+identity over the integer localization, without assuming eventual analytic
+acceptance. On the nonzero denominator-norm domain, its specialization
+forces distinct actual kernels and a bijection onto all order-ell torsion
+lines. Root injectivity, source separability, complete factorization and
+an actual torsion basis are derived. The final constructor supplies its
+own complex root of unity. All 49 endpoints pass foundational-only audits:
+[product/bijection receipt](benchmarks/sea-kernel-norm-audit.json),
+[complete-fiber receipt](benchmarks/sea-complete-fiber-audit.json).
+Seven pairs use 2 GiB; seven use 3 GiB after actual 2 GiB failures.
+The inverse-bijection/Frobenius handoff, zero-denominator and exceptional
+fibers, root/integer generation, Atkin and fast-controller integration
+remain open. No unconditional full SEA correctness claim follows yet.
+
 **Accepted Elkies retry completion and budget (2026-10-23):**
 `SEAReconstructedBounded59.accepted_literal_retry_bounded` derives the
 literal original kernel, initial checks, source context, successful signed

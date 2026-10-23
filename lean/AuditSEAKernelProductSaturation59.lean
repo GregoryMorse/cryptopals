@@ -1,0 +1,4 @@
+import SEAKernelProductSaturation59
+
+#print axioms Cryptopals.SEAKernelProductSaturation59.positive_factors_injective_of_squarefree_product
+#print axioms Cryptopals.SEAKernelProductSaturation59.cyclic_subgroups_injective_of_product

@@ -1,0 +1,191 @@
+{
+  "recordedAtUtc": "2026-10-23T11:43:07.289856+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 42,
+  "modules": [
+    {
+      "module": "SEACyclicKernelProduct59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.415,
+      "auditSeconds": 10.543,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAComplexKernelProduct59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 15.09,
+      "auditSeconds": 10.812,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAGuardedKernelPolynomial59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.262,
+      "auditSeconds": 9.765,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAKernelResultant59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.292,
+      "auditSeconds": 11.691,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACanonicalDivisionFraction59",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.501,
+      "auditSeconds": 10.623,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledKernelProduct59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.255,
+      "auditSeconds": 11.062,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACompiledNormSpecialization59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 17.684,
+      "auditSeconds": 20.681,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAAnalyticKernelNorm59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 14.053,
+      "auditSeconds": 12.378,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAKernelProductSaturation59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.469,
+      "auditSeconds": 11.23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAAllAcceptedKernelProduct59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.0,
+      "auditSeconds": 10.759,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEATorsionKernelBijection59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 11.351,
+      "auditSeconds": 10.02,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAAllAcceptedKernelBijection59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 12.195,
+      "auditSeconds": 12.132,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEACyclicKernelProduct59.lean": "c87ff1566bf4544c34a11ec7344b1831db013c0355620a5d493dc5fc278538d7",
+    "lean/AuditSEACyclicKernelProduct59.lean": "f25cad3323c4b67bf8eb412734133c684f422789d20192893699f8db5c0e6c07",
+    "lean/SEAComplexKernelProduct59.lean": "be6c64f1e1ccca8d3406dd5ab838b8a9db8e6ae44446fc4a151bce8ea6e204c9",
+    "lean/AuditSEAComplexKernelProduct59.lean": "3fd327fbdf7e81a94810c965929b9112367f7a658c0aa4843b3ac5ec92457c03",
+    "lean/SEAGuardedKernelPolynomial59.lean": "afd1e87888f55d9d885fd29425315bf80d02b9d4ac8fed7a3fa611d78b715586",
+    "lean/AuditSEAGuardedKernelPolynomial59.lean": "4e239088e7026c503c7af9472a1c85d91ef526b8468efbdd59766b7183892fa9",
+    "lean/SEAKernelResultant59.lean": "2170b24efbbdc84c716c8f33a60eb087b73e8676a26fb1cf5963eb88c6c95480",
+    "lean/AuditSEAKernelResultant59.lean": "2f219236508e6cea71ec3db3f4ee0fed916edb31eb90a947cdb571ef2bdfbfc8",
+    "lean/SEACanonicalDivisionFraction59.lean": "44bc721df379b7521a096f26e8534fcee0ec5f437aa1913043c01405d1765b7f",
+    "lean/AuditSEACanonicalDivisionFraction59.lean": "b7281e75f92cd855f3108c9cffc8de57cb80abc7502bf297bdb94b12010b32d6",
+    "lean/SEACompiledKernelProduct59.lean": "1c340d1b32683f1f59a17617176a030fa673ef4ea8bb69e808f7d80f548f43e4",
+    "lean/AuditSEACompiledKernelProduct59.lean": "d9255cab526307a2615fb80291031dfa984e5efaf9bef32fcb7753ac27c228dd",
+    "lean/SEACompiledNormSpecialization59.lean": "44cd2f88cbf23e69f02c8f4bde540abb845eff2886f37fe3cff980f08741106c",
+    "lean/AuditSEACompiledNormSpecialization59.lean": "247f4bf5992a717b25cef3e2ed3a2a80280bc32d3faa72b9720e3ee5a7776e3b",
+    "lean/SEAAnalyticKernelNorm59.lean": "5daf9a6b6037504902667c7027ab93dfa97b619f432c6c030668dd1f76ddc936",
+    "lean/AuditSEAAnalyticKernelNorm59.lean": "57a5f94e93a18aeff9f931bd1e256d33914e9575bbb60e92a31cdbd54c1d34ea",
+    "lean/SEAKernelProductSaturation59.lean": "885aedfca579b054648437b9ed36eb28fbc01dce5513cfcc1b123c803a34d41b",
+    "lean/AuditSEAKernelProductSaturation59.lean": "bebe6c53b752035d654af1abe666d21a2cee4870c64fc291949d901134bfa0e7",
+    "lean/SEAAllAcceptedKernelProduct59.lean": "d89adfbf98c63af39e3d37ee28ef6c5bba65e49d176290a9c3c07feca93aa325",
+    "lean/AuditSEAAllAcceptedKernelProduct59.lean": "90c0f96cba57df3b368a7a226b980ac63f623567dfa9f8667669ef7f47d2864a",
+    "lean/SEATorsionKernelBijection59.lean": "d56a5adb82656ec96965c754e86391568c13d970b154dbc71f2356616af1efdd",
+    "lean/AuditSEATorsionKernelBijection59.lean": "43fc763c9ae3991a637a6f0152fbc9cb24876265c38bb73c57a3616f4e7f1d8d",
+    "lean/SEAAllAcceptedKernelBijection59.lean": "cd2e06717e08d4751959784cdeb798329131e0f673982b0522ad71918119e057",
+    "lean/AuditSEAAllAcceptedKernelBijection59.lean": "bbd7924fb738d63e8bd5fb5cd1f1a2535a8940f23934da28dec9dae962265c99"
+  }
+}

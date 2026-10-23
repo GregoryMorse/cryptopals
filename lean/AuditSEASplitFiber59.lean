@@ -1,0 +1,6 @@
+import SEASplitFiber59
+
+#print axioms Cryptopals.SEASplitFiber59.monic_complete_factorization
+#print axioms Cryptopals.SEASplitFiber59.fiber_monic_degree
+#print axioms Cryptopals.SEASplitFiber59.fiber_complete_factorization
+#print axioms Cryptopals.SEASplitFiber59.root_of_complete_factorization

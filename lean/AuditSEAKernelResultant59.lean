@@ -1,0 +1,7 @@
+import SEAKernelResultant59
+
+#print axioms Cryptopals.SEAKernelResultant59.swap_map
+#print axioms Cryptopals.SEAKernelResultant59.norm_map
+#print axioms Cryptopals.SEAKernelResultant59.eval_swap
+#print axioms Cryptopals.SEAKernelResultant59.norm_specializes_to_product
+#print axioms Cryptopals.SEAKernelResultant59.scalar_resultant_specializes_to_product

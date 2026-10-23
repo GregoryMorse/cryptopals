@@ -1,0 +1,5 @@
+import SEATorsionKernelBijection59
+
+#print axioms Cryptopals.SEATorsionKernelBijection59.torsion_generator_order
+#print axioms Cryptopals.SEATorsionKernelBijection59.torsion_generator_subgroup_map
+#print axioms Cryptopals.SEATorsionKernelBijection59.torsion_generators_bijection

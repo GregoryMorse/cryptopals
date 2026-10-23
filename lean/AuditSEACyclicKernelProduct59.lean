@@ -1,0 +1,5 @@
+import SEACyclicKernelProduct59
+
+#print axioms Cryptopals.SEACyclicKernelProduct59.prime_member_generates
+#print axioms Cryptopals.SEACyclicKernelProduct59.distinct_cyclic_kernels_coprime
+#print axioms Cryptopals.SEACyclicKernelProduct59.all_cyclic_kernel_product

@@ -1,0 +1,6 @@
+import SEACompiledNormSpecialization59
+
+#print axioms Cryptopals.SEACompiledNormSpecialization59.kernel_numerator_at
+#print axioms Cryptopals.SEACompiledNormSpecialization59.kernel_norm_specializes
+#print axioms Cryptopals.SEACompiledNormSpecialization59.denominator_norm_specializes
+#print axioms Cryptopals.SEACompiledNormSpecialization59.denominator_norm_nonzero_iff

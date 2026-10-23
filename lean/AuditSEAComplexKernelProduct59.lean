@@ -1,0 +1,5 @@
+import SEAComplexKernelProduct59
+
+#print axioms Cryptopals.SEAComplexKernelProduct59.indexed_kernel_injective
+#print axioms Cryptopals.SEAComplexKernelProduct59.canonical_kernel_of_indexed_generator
+#print axioms Cryptopals.SEAComplexKernelProduct59.canonical_indexed_kernel_product

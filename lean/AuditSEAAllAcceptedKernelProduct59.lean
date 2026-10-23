@@ -1,0 +1,4 @@
+import SEAAllAcceptedKernelProduct59
+
+#print axioms Cryptopals.SEAAllAcceptedKernelProduct59.all_accepted_kernel_product
+#print axioms Cryptopals.SEAAllAcceptedKernelProduct59.all_accepted_subgroups_distinct

@@ -1,0 +1,5 @@
+import SEAAcceptedFiberParametrization59
+
+#print axioms Cryptopals.SEAAcceptedFiberParametrization59.complete_fiber_exists
+#print axioms Cryptopals.SEAAcceptedFiberParametrization59.CompleteFiber.root_accepted
+#print axioms Cryptopals.SEAAcceptedFiberParametrization59.CompleteFiber.separable

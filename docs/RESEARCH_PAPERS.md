@@ -71,6 +71,19 @@ The following parts of Schoof's general-prime mathematics are proved:
   quotient and signed eigenvalue/trace without a rational-generator premise.
   The general-prime eta-root interpretation is separate; level three has
   its own completed geometric norm/Frobenius construction.
+- The full guarded kernel numerator/resultant now transfers the actual
+  complex product to a polynomial identity over the integer localization.
+  No eventual analytic all-root acceptance is required: rejected factors
+  vanish on both sides. On the explicit nonzero denominator-norm domain,
+  the specialized actual division polynomial forces distinct recovered
+  subgroups; rank-two torsion forces coverage of every order-ell line.
+  Complete splitting, root distinctness, fiber separability and the complex
+  root of unity are derived. The 49 new endpoints pass foundational-only
+  audits ([product/bijection](benchmarks/sea-kernel-norm-audit.json),
+  [complete fiber](benchmarks/sea-complete-fiber-audit.json)); seven pairs
+  use 2 GiB and seven use 3 GiB after measured 2 GiB failures. Frobenius
+  composition and zero-denominator/exceptional fibers still remain; these
+  conditional-domain results do not close the full finite-field eta gate.
 - The `dj=0` proposal's fourth-weight formula now includes the second
   j-partial. Eleven new endpoints prove its actual implicit/Ramanujan
   derivation and generated quotient coefficient at 2 GiB. A nonlinear-j

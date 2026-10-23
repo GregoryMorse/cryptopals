@@ -1,0 +1,5 @@
+import SEAAnalyticKernelNorm59
+
+#print axioms Cryptopals.SEAAnalyticKernelNorm59.accepted_analytic_kernel
+#print axioms Cryptopals.SEAAnalyticKernelNorm59.analytic_kernel_norm_identity
+#print axioms Cryptopals.SEAAnalyticKernelNorm59.localized_kernel_norm_identity

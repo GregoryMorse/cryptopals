@@ -1,0 +1,5 @@
+import SEACompiledKernelProduct59
+
+#print axioms Cryptopals.SEACompiledKernelProduct59.kernel_numerator_specializes
+#print axioms Cryptopals.SEACompiledKernelProduct59.kernel_denominator_nonzero_iff
+#print axioms Cryptopals.SEACompiledKernelProduct59.rejected_kernel_numerator_zero

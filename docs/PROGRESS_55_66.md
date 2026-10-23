@@ -1,5 +1,44 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Guarded kernel norm and complete accepted fiber
+
+The literal kernel numerator now retains the full source guard product.
+Consequently it equals its guarded denominator times the entire native
+kernel even at rejected inputs, where both sides vanish. A fixed-degree
+resultant specializes with multiplicities and degree drops. The actual
+complex product over all distinct cyclic subgroups is the monic odd
+division polynomial. Coefficientwise cusp density transfers that identity
+to `Z[1/(ell+1)!][j]` without any map from characteristic zero into a prime
+field or any eventual all-conjugate acceptance premise.
+
+When the explicit denominator norm is nonzero, every source root passes
+its recovery guards. The actual finite-field division polynomial is then
+`ell` times the product of the literal kernels. Its squarefreeness forces
+distinct cyclic subgroups. A derived basis of actual rank-two torsion and
+the count `ell+1` force their bijection onto all order-ell torsion lines.
+Eta-root injectivity and fiber separability are consequences. The complete
+factorization is constructed with multiplicities, and the complex root of
+unity is constructed internally. `complete_fiber_exists` requires neither
+a supplied factorization, geometric generator, basis nor root/subgroup
+bijection.
+
+All 49 new endpoints in fourteen source/audit pairs pass fresh direct
+builds and foundational-only transitive axiom audits:
+[42-endpoint product/bijection receipt](benchmarks/sea-kernel-norm-audit.json),
+[7-endpoint complete-fiber receipt](benchmarks/sea-complete-fiber-audit.json).
+Seven pairs use 2 GiB; seven use 3 GiB after actual 2 GiB failures. Current
+inventory: 32,207 public declarations; 17,107 static public matches; 17,232
+unique static names; 15,100 missing static listings in 115 generated
+batches; 189 repeated listings. These are scoped receipts, not a full
+repository build/audit pass. Hosts are unchanged; the 364-case Python/C#
+source/assembly receipt remains pinned regression evidence.
+
+The explicit all-root acceptance domain is essential. Its complement is
+not proved away. Compose the inverse bijection with actual Frobenius next;
+then finish zero-denominator/exceptional fibers, integer/root generation,
+B-sign/square-root completeness, Atkin and the fast controller. Parent
+rounds 16-19 remain open.
+
 ## 2026-10-23: Literal accepted Elkies retry completes within a finite budget
 
 `SEAReconstructedBounded59.accepted_literal_retry_bounded` now starts

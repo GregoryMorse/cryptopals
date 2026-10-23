@@ -1,0 +1,41 @@
+{
+  "recordedAtUtc": "2026-10-23T11:49:49.448467+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 7,
+  "modules": [
+    {
+      "module": "SEASplitFiber59",
+      "theorems": 4,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 15.518,
+      "auditSeconds": 21.092,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAAcceptedFiberParametrization59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 23.621,
+      "auditSeconds": 11.271,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEASplitFiber59.lean": "92b86003558c6ce5ed43b7e0f2fde9323644f95da485165f79e20b5aaa00cf90",
+    "lean/AuditSEASplitFiber59.lean": "fd378685ca51cbdba0b65b766188be76e4e231bf897b46e901d8f95aeab290e9",
+    "lean/SEAAcceptedFiberParametrization59.lean": "8bab21896b76b7bafced38fc7834007e4d4333a74a80383b4fc168079c6a6293",
+    "lean/AuditSEAAcceptedFiberParametrization59.lean": "70dad37bd9f82d87e74a79df20d0187f126d94400f68f49431bfa33252af2d67"
+  }
+}

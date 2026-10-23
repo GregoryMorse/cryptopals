@@ -1,0 +1,5 @@
+import SEAAllAcceptedKernelBijection59
+
+#print axioms Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_kernel_bijection
+#print axioms Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_eta_injective
+#print axioms Cryptopals.SEAAllAcceptedKernelBijection59.all_accepted_fiber_separable
