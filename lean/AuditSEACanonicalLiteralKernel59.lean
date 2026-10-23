@@ -1,0 +1,8 @@
+import SEACanonicalLiteralKernel59
+
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_literal_proposal_actual
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_native_kernel_eq_indexed
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_native_kernel_is_cyclic
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_native_kernel_divides
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_native_kernel_monic_degree
+#print axioms Cryptopals.SEACanonicalLiteralKernel59.canonical_native_kernel_closed

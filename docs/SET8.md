@@ -1,5 +1,24 @@
 # Set 8 implementation and proof scope
 
+**Literal proposal and default coefficient route (2026-10-23):** The
+literal generic eta program now returns the actual indexed complex
+quotient, coordinate sum and signed sixth-weight coefficient under its
+explicit inverse guards. General field covariance identifies its exact
+canonical target. Complete literal kernel recovery consequently has
+proved cyclicity, monicity, degree, division and scalar closure. All 22
+endpoints pass foundational-only audits, at 2 GiB except the combined
+geometry's measured 3 GiB requirement; see its
+[receipt](benchmarks/sea-literal-proposal-audit.json).
+
+The default direct quadratic-convolution Weierstrass recurrence now
+agrees with the independent ODE route and every subsequent kernel
+coefficient. The finite-precision energy/second-order argument includes
+`-a/5`, `-b/7` and all later convolution terms. All 16 endpoints pass
+at 2 GiB, including prime-field extensions with `p>2d+1`; see its
+[receipt](benchmarks/sea-weierstrass-convolution-audit.json).
+Next are the concrete guarded finite-field division/closure identities,
+eta-root/kernel bijection/Frobenius and exceptional/controller integration.
+
 **Zero-j-partial correction (2026-10-23):** The eta proposal now includes
 the second j-partial on the `dj=0` branch. The old shortcut was invalid
 for a nonlinear-j relation; level 11 over F103 supplies a checked

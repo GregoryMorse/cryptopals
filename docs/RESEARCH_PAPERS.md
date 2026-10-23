@@ -77,19 +77,32 @@ The following parts of Schoof's general-prime mathematics are proved:
   level-11 counterexample exposed an implementation error in both hosts;
   both are corrected, with both target signs retained. This is an
   [implementation correction](SEA_DJ_ZERO_CORRECTION.md), not a paper erratum.
+- The literal generic program now returns the actual indexed complex
+  quotient and coordinate sum under its explicit inverse guards. General
+  field covariance supplies the exact canonical-model target; complete
+  ODE extraction then returns its actual cyclic kernel, with degree,
+  monicity, division and closure. All 22 endpoints pass foundational-only
+  audits, at 2 GiB for scalar/analytic algebra and 3 GiB for combined
+  geometry after a real 2 GiB failure:
+  [receipt](benchmarks/sea-literal-proposal-audit.json).
+- The direct quadratic-convolution Weierstrass recurrence agrees with
+  the independent ODE array and its complete kernel extraction. The proof
+  derives the second-order equation from the energy equation without
+  losing finite precision, and includes the separate fifth/seventh
+  denominators in the initial cells. All 16 endpoints pass at 2 GiB;
+  `p>2d+1` discharges every denominator in prime-field extensions:
+  [receipt](benchmarks/sea-weierstrass-convolution-audit.json).
 
 The remaining research obligations are specific:
 
-1. Identify the literal generic proposal with the proved canonical indexed
-   target and coordinate sum, including scale covariance and its explicit
-   inverse guards. The actual group/kernel transport and complete recovery
-   are now proved. Encode the division/closure identities and instantiate
-   conditional transfer, then prove the accepted finite-field eta-root/
-   kernel bijection and Frobenius law.
+1. Encode the now-proved literal kernel division/closure identities and
+   instantiate conditional transfer. Derive their explicit nonzero
+   premises from the complete retained source guard witness. Then prove
+   the accepted finite-field eta-root/kernel bijection and Frobenius law.
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,
-   direct-convolution/ODE Weierstrass correspondence, general integer
-   Newton division acceptance, and accepted/rejected source integration.
+   general integer Newton division acceptance, and accepted/rejected
+   source integration. Direct-convolution/ODE correspondence is closed.
 3. Derive the actual Atkin trace-set inclusion and fast-controller
    cache/matching/CRT/termination from those geometric results. Checking
    every fast observation by Schoof does not prove the fast branches.

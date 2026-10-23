@@ -1,0 +1,16 @@
+import SEAElkiesProposalScale59
+
+#print axioms Cryptopals.SEAElkiesProposalScale59.literal_proposal_weights
+#print axioms Cryptopals.SEAElkiesProposalScale59.eta_difference_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.eta_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.invariant_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.ratio_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.x_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.y_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.ratio_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.fourth_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.dual_derivative_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.sixth_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.weights_proposal_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.source_delta_scale
+#print axioms Cryptopals.SEAElkiesProposalScale59.literal_proposal_scale

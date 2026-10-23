@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,947 explicit public theorems/lemmas, 16,847 of them
+inventory is 31,985 explicit public theorems/lemmas, 16,885 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 16,972 unique names in total. The remaining declarations
+lists contain 17,010 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -156,35 +156,48 @@ not add rows to the parent-round totals:
      actual memory-limit failures. The construction history and individual
      modules are in [the execution ledger](PROGRESS_55_66.md) and
      [the research scope](RESEARCH_PAPERS.md).
+   - The literal generic proposal now equals the actual indexed complex
+     quotient, including both derivative chains, reciprocal-root level,
+     signed sixth weight, coordinate sum and canonical scale covariance.
+     The complete literal ODE kernel is consequently cyclic, monic, of
+     the correct degree, divides the division polynomial and passes every
+     half-multiple closure check under its explicit inverse guards:
+     [22-endpoint receipt](benchmarks/sea-literal-proposal-audit.json).
+   - The default direct quadratic-convolution Weierstrass recurrence now
+     agrees with the ODE array in every field with the required small
+     integers invertible. The proof preserves finite precision and includes
+     the separate `-a/5`, `-b/7` bases. Every resulting kernel coefficient
+     is identical, including over prime-field extensions with `p>2d+1`:
+     [16-endpoint receipt](benchmarks/sea-weierstrass-convolution-audit.json).
 
    Remaining work inside 16b, in execution order:
 
-   (i) Identify the literal `genericProposal` field evaluation with the
-   proved canonical indexed target and coordinate sum, including the
-   proposal's scale covariance and all explicit source inverse guards.
-   The curve/group transport and complete recovery are already proved.
-   (ii) Encode the actual division/closure identities and instantiate the
+   (i) Encode the actual division/closure identities and instantiate the
    conditional transfer theorem at the computed finite-field eta roots.
+   Derive the analytic branch's explicit nonzero conditions from the
+   retained complete source witness; those guards are still premises
+   of the now-proved literal proposal theorem.
    Do not reopen an eventual-all-conjugates-accept guard obligation.
-   (iii) Prove the accepted finite-field root/kernel map is a bijection
+   (ii) Prove the accepted finite-field root/kernel map is a bijection
    and commutes with Frobenius; include the round-17 exceptional branches
    wherever their fibers are accepted. The already proved x-kernel
    Frobenius and quotient descent do not supply this eta identification.
-   (iv) Discharge general acceptance of the integer Newton divisions.
+   (iii) Discharge general acceptance of the integer Newton divisions.
    The `dj=0` fourth-weight formula has now been corrected in both hosts
    and proved analytically, including actual generated quotient a4; all
    eleven endpoints pass at 2 GiB. See the
    [derivation and counterexample](SEA_DJ_ZERO_CORRECTION.md). Its finite-
-   field specialization, B-sign/square-root completeness, direct-
-   convolution/ODE agreement and native branch acceptance/rejection
+   field specialization, B-sign/square-root completeness and native
+   branch acceptance/rejection
    remain round-17 obligations. Parent 16 stays open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.
-5. **17b: eta proposal and source return (open).** Identify the proposed
-   target with that quotient, prove its recovery and guard/exception paths,
-   and compose the current source receipts without new geometric premises.
-   The zero-j-partial fourth-weight analytic subgate is closed. Fresh
+5. **17b: eta proposal and source return (open).** Literal generic complex
+   target/recovery, direct-convolution/ODE agreement and the zero-j-partial
+   fourth-weight analytic subgates are closed. Finish finite-field
+   specialization, guard/exception paths and accepted/rejected branch
+   composition without new geometric premises. Fresh
    Python/C# integer/reduced-eta regression and 36 full fast SEA runs pass
    after its native correction; all 245 focused Python tests pass.
 6. **18: Atkin integration (open, depends on 16b).** Instantiate actual

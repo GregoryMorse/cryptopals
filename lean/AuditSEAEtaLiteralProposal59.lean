@@ -1,0 +1,4 @@
+import SEAEtaLiteralProposal59
+
+#print axioms Cryptopals.SEAEtaLiteralProposal59.weights_proposal_actual
+#print axioms Cryptopals.SEAEtaLiteralProposal59.literal_proposal_actual

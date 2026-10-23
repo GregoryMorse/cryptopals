@@ -1,5 +1,54 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Literal eta program and direct Weierstrass recurrence
+
+`SEAElkiesProposalScale59` proves the exact generic field program's
+covariance under rational x-coordinate scaling: target coefficients
+have weights two and three, and the coordinate sum has weight one.
+Every source derivative chain is retained, including the dual relation's
+extra level divisor. The factored scalar program is definitionally equal
+to the existing `genericProposal`, rather than a replacement formula.
+
+`SEAEtaLiteralProposal59` instantiates the computed polynomial's actual
+partial derivatives, Ramanujan difference and derivative of E0. It proves
+that the entire literal generic proposal returns the actual indexed
+complex quotient's a4/a6 and half-kernel coordinate sum, with exact period
+and level normalizations. Nonzero source E4/E6, dg/dj, target E4 and dual
+partial remain explicit branch guards; no target/recovery theorem is
+assumed. `SEACanonicalLiteralKernel59` composes this with canonical-model
+transport and complete ODE reconstruction. The actual literal kernel is
+cyclic, monic, has degree `(ell-1)/2`, divides the division polynomial and
+annihilates/closes every represented nonzero root point.
+
+All 22 endpoints pass fresh source compilation and foundational-only
+transitive axiom audits. Scalar and analytic modules use 2 GiB; combined
+kernel geometry uses 3 GiB after an actual 2 GiB memory-limit exit. The
+[scoped receipt](benchmarks/sea-literal-proposal-audit.json) pins six files.
+
+`SEAWeierstrassConvolution59` derives the direct quadratic-convolution
+recurrence from the independent ODE energy equation. Its differentiated
+identity preserves the original finite precision; the factor with constant
+term -1 can be cancelled coefficient by coefficient. The proof handles
+the separate `-a/5`, `-b/7` bases, every later convolution, both source and
+target streams and every resulting kernel coefficient. It works in every
+field with the specified small integers invertible; `p>2d+1` supplies them
+in prime-field extensions. All 16 endpoints pass at 2 GiB with a pinned
+[scoped receipt](benchmarks/sea-weierstrass-convolution-audit.json).
+
+Lake and the focused audit registry include all eight source/audit files.
+The native files have not changed since the zero-partial correction and
+its passing 245 Python tests, both-host exceptional regression and 36
+complete fast SEA executions. The new checks prove mathematics/source
+correspondence, not another execution of the published counters.
+
+The remaining queue removes literal complex target identification and
+direct-convolution/ODE agreement. Next are the concrete division/closure
+transfer identities with their full guard witness, finite-field eta
+bijection/Frobenius, integer Newton division acceptance, exceptional sign/
+guard completeness and Atkin/controller integration. Parent rounds 15–19
+stay open. The protected Schoof resource run is continuing; only a complete
+current-source receipt can close round 15.
+
 ## 2026-10-23: Correct and prove the zero-j-partial fourth-weight branch
 
 A focused exceptional-branch probe found a real native defect: `dj=0`

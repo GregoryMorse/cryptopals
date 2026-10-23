@@ -1,0 +1,56 @@
+{
+  "recordedAtUtc": "2026-10-23T06:32:38.731774+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 22,
+  "modules": [
+    {
+      "module": "SEAElkiesProposalScale59",
+      "theorems": 14,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 19.949,
+      "auditSeconds": 18.334,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaLiteralProposal59",
+      "theorems": 2,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 28.966,
+      "auditSeconds": 21.561,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACanonicalLiteralKernel59",
+      "theorems": 6,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 23.743,
+      "auditSeconds": 22.973,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAElkiesProposalScale59.lean": "b5fac675d74af0f7ab4ae160aeae9f345b15efa68c62c518662ce7605e90a554",
+    "lean/AuditSEAElkiesProposalScale59.lean": "64662e7bcee70d4c97168a799b8de07e97bfb2664c31c5956cbde4139e3a47b8",
+    "lean/SEAEtaLiteralProposal59.lean": "acade21500a7261b234fd95a518220ec8698108d6588ebea2d0bd128f97025e8",
+    "lean/AuditSEAEtaLiteralProposal59.lean": "b0e9c8d8f3cc5ff58b45334f3c4df9b675a29b0b950c5ccc5941a0f6df664059",
+    "lean/SEACanonicalLiteralKernel59.lean": "c3a199e20c583ce2bca8c067388851b4fa22193f7841855f74e31eeb69a06754",
+    "lean/AuditSEACanonicalLiteralKernel59.lean": "853d528fdd72bd810d02e9d2c400a9e3dc908fa7ebb7514f20efff620f4cd989"
+  }
+}

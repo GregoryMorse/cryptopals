@@ -1,0 +1,18 @@
+import SEAWeierstrassConvolution59
+
+#print axioms Cryptopals.SEAWeierstrassConvolution59.euler_sub
+#print axioms Cryptopals.SEAWeierstrassConvolution59.euler_mul
+#print axioms Cryptopals.SEAWeierstrassConvolution59.euler_pow
+#print axioms Cryptopals.SEAWeierstrassConvolution59.euler_C
+#print axioms Cryptopals.SEAWeierstrassConvolution59.euler_X
+#print axioms Cryptopals.SEAWeierstrassConvolution59.energy_derivative_factor
+#print axioms Cryptopals.SEAWeierstrassConvolution59.coeff_euler
+#print axioms Cryptopals.SEAWeierstrassConvolution59.second_residual_prefix
+#print axioms Cryptopals.SEAWeierstrassConvolution59.strip_sum_endpoints
+#print axioms Cryptopals.SEAWeierstrassConvolution59.square_interior
+#print axioms Cryptopals.SEAWeierstrassConvolution59.direct_recurrence_of_ode
+#print axioms Cryptopals.SEAWeierstrassConvolution59.direct_coefficient_matches_ode
+#print axioms Cryptopals.SEAWeierstrassConvolution59.host_first_zero
+#print axioms Cryptopals.SEAWeierstrassConvolution59.direct_and_ode_host_coefficients
+#print axioms Cryptopals.SEAWeierstrassConvolution59.prime_extension_direct_and_ode
+#print axioms Cryptopals.SEAWeierstrassConvolution59.direct_kernel_coefficient_eq_ode
