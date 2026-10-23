@@ -115,6 +115,16 @@ stale Lake targets serially, then checks all 1,632 exact endpoints from
 [combined receipt](benchmarks/schoof-source-audit.json) records the actual
 completed gate; the command also prints build and audit progress.
 
+The [clean Linux rebuild](benchmarks/curve-order59-clean-build.json) passed
+on 2026-10-23 UTC: all 1,614 local dependency modules compiled from source,
+all 6,241 Lake jobs were current, and the combined audit checked all 1,632
+exact endpoints with only `Classical.choice`, `Quot.sound` and `propext`.
+All 1,624 pinned source/configuration/support files match the checkout.
+The remote worker used 32 compiler slots and a documented 6 GiB allocation
+ceiling; [measured Linux exceptions](benchmarks/curve-order59-build-environment.json)
+explain why the local 2 GiB preference was relaxed there. This revalidates
+the seven already-closed rows; the queue totals remain unchanged.
+
 | Subgate | Completed result and evidence |
 |---|---|
 | 15a: complete Schoof/resource receipt | Sixteen complete published Python/C# counts, source/assembly pins, independent order certificates and finite source budgets: [receipt](benchmarks/schoof-published-host-routes.json). |
@@ -137,6 +147,8 @@ the full Lake configuration's 9,629 library registrations make its repeated
 `LEAN_SRC_PATH` exceed Linux's per-variable environment limit. The focused
 Challenge 59 build uses a separate, hash-pinned configuration retaining
 all relevant dependencies and their original options and allocation caps.
+The remote worker records its allocation-ceiling override separately;
+the original local configuration is unchanged.
 Resolving the full configuration for the complete Linux/CI gate remains
 in rows 39.4 and 40; the focused build does not discharge that release task.
 

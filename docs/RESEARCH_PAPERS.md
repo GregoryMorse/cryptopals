@@ -31,6 +31,16 @@ All 16 published fast counts and 36 small/31-bit counts agree across hosts
 and with independent certified orders/Schoof; 122 focused Python tests pass.
 See [the complete source/proof map and limits](SEA_CONTROLLER.md).
 
+The complete focused dependency closure also passed a fresh Linux source
+build on 2026-10-23 UTC: 1,614 local modules, 6,241 Lake jobs, a successful
+no-build freshness check and all 1,632 exact axiom endpoints. All 1,624
+pinned inputs match the checkout; only the three standard foundational
+axioms occur. The remote allocation ceiling was 6 GiB, with measured
+exceptions recorded separately from the earlier local 2/3 GiB receipts.
+See the [clean rebuild](benchmarks/curve-order59-clean-build.json) and
+[combined audit](benchmarks/schoof-source-audit.json). This validates the
+Schoof/SEA closure described here; the repository-wide audit remains open.
+
 The construction milestones below retain their earlier conditional scope;
 their mentions of remaining Challenge 59 gates are historical, superseded
 by this closure. They are not additional current obligations. AST/compiler

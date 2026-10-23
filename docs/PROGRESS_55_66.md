@@ -1,5 +1,34 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23 UTC: Challenge 59 clean Linux rebuild and combined audit passed
+
+All 1,614 local Schoof/SEA dependency modules compiled from the source-only
+snapshot. Lake completed 6,241 jobs and then reported every target current.
+The combined audit checked the exact 1,632 endpoints from 233 audit files
+and the split-termination namespace, with only `Classical.choice`,
+`Quot.sound` and `propext`. All 1,624 pinned inputs match the checkout.
+See the [clean-build receipt](benchmarks/curve-order59-clean-build.json)
+and [combined axiom receipt](benchmarks/schoof-source-audit.json).
+
+The refreshed host receipts cover 36 small/31-bit and 16 published fast
+Python/C# executions. The sixteen slower complete Schoof executions retain
+matching source and tested-assembly pins. The 122 SEA tests, 92 selected
+Schoof tests and five source-bundle safety tests pass. The completed curve
+counting model still has zero wrong-or-no-order failure for valid prime-field
+curves, including exhausted optimization budgets.
+
+The Linux environment required a focused configuration to avoid the full
+repository's oversized source-path environment variable, a working private
+TLS cache client, a 65,536-descriptor soft limit and a 6 GiB compiler ceiling
+on the large host. Thirty-two compiler slots bound concurrency. These
+resource exceptions are explicit in the
+[environment receipt](benchmarks/curve-order59-build-environment.json);
+the local Lake configuration and mathematical sources are unchanged.
+
+This is fresh validation of the seven already-closed rows 13–19, not seven
+additional closures. The queue remains 53 rows: 21 closed, four superseded,
+28 open. The full repository generated-audit and Linux/CI gates remain open.
+
 ## 2026-10-23: Challenge 55 host refinement and total reliability closed
 
 Rounds 07–08 are closed. Seven new source/audit pairs check 53 endpoints

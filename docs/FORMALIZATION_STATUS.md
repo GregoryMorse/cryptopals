@@ -1,5 +1,18 @@
 # End-to-end proof status
 
+**Challenge 59 clean source validation (2026-10-23 UTC).** The isolated
+Linux rebuild passed for all 1,614 local dependency modules, followed by a
+6,241-job Lake freshness check and the exact 1,632-endpoint axiom audit.
+Only `Classical.choice`, `Quot.sound` and `propext` occur. All 1,624 pinned
+inputs match the checkout. The remote worker uses 32 compiler slots and a
+documented 6 GiB allocation ceiling after measured Linux import/interpreter
+failures at smaller limits; local Lake limits are unchanged. See the
+[clean-build receipt](benchmarks/curve-order59-clean-build.json),
+[combined axiom receipt](benchmarks/schoof-source-audit.json) and
+[environment measurements](benchmarks/curve-order59-build-environment.json).
+This revalidates all seven closed curve-order rows 13–19. It does not close
+the repository-wide generated audit or its full Linux configuration gate.
+
 **Challenge 55 host refinement and total completion (2026-10-23).**
 Rounds 07–08 are closed under the agreed mathematical/algorithmic scope.
 `MD4HostComplete55.complete_counted_collision` connects the actual D5/C5/B5

@@ -89,6 +89,14 @@ runs and does not spend a failure budget on an optimization's exhaustion.
 
 Evidence is recorded separately from those general theorems:
 
+- [Clean Linux source build](benchmarks/curve-order59-clean-build.json):
+  1,614 local modules, 6,241 successful Lake jobs and a subsequent no-build
+  freshness check. All 1,624 pinned inputs match the current checkout.
+- [Combined exact axiom audit](benchmarks/schoof-source-audit.json):
+  1,632 endpoints from 233 audit files plus the split-termination namespace.
+  Only `Classical.choice`, `Quot.sound` and `propext` occur. This Linux run
+  uses the documented 6 GiB remote allocation ceiling; the individual
+  Windows receipts below retain their original, smaller limits.
 - [Controller arithmetic audit](benchmarks/sea-controller-core-audit.json):
   27 endpoints, five source/audit pairs, all at 2 GiB.
 - [Complete fast-controller audit](benchmarks/sea-fast-controller-audit.json):
