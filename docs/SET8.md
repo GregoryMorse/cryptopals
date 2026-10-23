@@ -1,5 +1,16 @@
 # Set 8 implementation and proof scope
 
+**Integral norm construction (2026-10-23):** The manual eta arithmetic
+now has arbitrary coefficient-map proofs; its complex trace coefficients
+are the finite integer j-polynomials. `SEAEtaUniversalNewton59` constructs
+one integer polynomial under `(ell+1)!*t=1`, proves its complex norm
+interpretation and its admissible prime-field Newton specialization.
+All 31 endpoints pass foundational-only audits at 2 GiB. Python/C# also
+offer `polynomial` Newton order alongside the default weighted-series
+order. Both agree in all 28 tested level/ring cases; 243 Python tests and
+36 complete fast SEA executions pass. The finite polynomial-array
+refinement and finite-field geometric norm/Frobenius transfer remain open.
+
 **Actual coordinate-sum handoff (2026-10-23):**
 [`SEAComplexKernelRepresentatives59`](../lean/SEAComplexKernelRepresentatives59.lean)
 proves that the explicit ordinary/exceptional points enumerate all actual

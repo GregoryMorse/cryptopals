@@ -14,6 +14,7 @@ obligation; a finite check alone must not certify an isogeny kernel.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from typing import Literal
 
 from .number_theory import inverse
 from .schoof_primes import trial_prime
@@ -124,21 +125,58 @@ class EtaModularRelation:
         return tuple(result)
 
 
+def _extract_j_rows(
+    ring: _SeriesRing,
+    series: list[list[int]],
+    weights: list[int],
+    j_powers: list[list[int]],
+    precision: int,
+) -> list[list[int]]:
+    """Recover each j-polynomial and check every retained residual cell."""
+    rows = []
+    for i, coefficient in enumerate(series):
+        residual = coefficient.copy()
+        row = [0] * (weights[i] + 1)
+        for degree in range(weights[i], -1, -1):
+            shift = weights[i] - degree
+            value = residual[shift]
+            row[degree] = value
+            for k in range(precision - shift):
+                residual[k + shift] = ring.reduce(
+                    residual[k + shift] - value * j_powers[degree][k]
+                )
+        if any(residual):
+            raise ArithmeticError("eta relation has a nonzero finite-series residual")
+        rows.append(row)
+    return rows
+
+
 def eta_modular_relation(
-    ell: int, *, modulus: int | None = None, verification_terms: int = 2
+    ell: int,
+    *,
+    modulus: int | None = None,
+    verification_terms: int = 2,
+    newton_order: Literal["series", "polynomial"] = "series",
 ) -> EtaModularRelation:
-    """Construct G_ell(X,Y), monic of X-degree ell+1, by two manual routes.
+    """Construct G_ell(X,Y), monic of X-degree ell+1, by manual arithmetic.
 
     The finite-field route requires all Newton denominators 1..ell+1 to
     be units (in particular, prime characteristic greater than ell+1).
     precision=v+2+verification_terms is carried with the pole bound
     floor(i*v/ell) at Newton stage i; products shift by the difference of
     the bounds, so unavailable high coefficients never enter a known one.
+
+    ``series`` performs Newton recovery before j extraction. ``polynomial``
+    first extracts each power sum's integer j-polynomial, then performs
+    ordinary polynomial Newton recovery, matching the universal Lean norm.
+    Both orders check all retained extraction residuals.
     """
     if ell < 3 or not trial_prime(ell):
         raise ValueError("ell must be an odd prime")
     if verification_terms < 0:
         raise ValueError("verification_terms must be nonnegative")
+    if newton_order not in ("series", "polynomial"):
+        raise ValueError("newton_order must be 'series' or 'polynomial'")
     ring = _SeriesRing(modulus)
     # Validate every denominator before allocating series or doing expensive work.
     for divisor in range(1, ell + 2):
@@ -174,34 +212,34 @@ def eta_modular_relation(
                 row[n] += exceptional * reciprocal_power[exponent - i * v]
             row[n] = ring.reduce(row[n])
         sums.append(row)
-    newton = [[1] + [0] * (precision - 1)]
-    for i in range(1, ell + 2):
-        total = [0] * precision
-        for j in range(1, i + 1):
-            shift = weights[i] - weights[j] - weights[i - j]
-            product = ring.multiply(sums[j], newton[i - j], precision - shift)
-            for k, value in enumerate(product):
-                total[k + shift] += value
-        newton.append([ring.divide(-value, i) for value in total])
     j_unit = _j_unit(ring, precision)
     j_powers = [ring.power(j_unit, d, precision) for d in range(v + 1)]
-    rows = []
-    for i, coefficient in enumerate(newton):
-        residual = coefficient.copy()
-        row = [0] * (weights[i] + 1)
-        for degree in range(weights[i], -1, -1):
-            shift = weights[i] - degree
-            value = residual[shift]
-            row[degree] = value
-            for k in range(precision - shift):
-                residual[k + shift] = ring.reduce(
-                    residual[k + shift] - value * j_powers[degree][k]
-                )
-        if any(residual):
-            raise ArithmeticError("eta relation has a nonzero finite-series residual")
+    if newton_order == "polynomial":
+        power_sums = _extract_j_rows(ring, sums, weights, j_powers, precision)
+        rows = [[1]]
+        for i in range(1, ell + 2):
+            total = [0] * (weights[i] + 1)
+            for j in range(1, i + 1):
+                product = ring.multiply(power_sums[j], rows[i - j], len(total))
+                for k, value in enumerate(product):
+                    total[k] += value
+            rows.append([ring.divide(-value, i) for value in total])
+    else:
+        newton = [[1] + [0] * (precision - 1)]
+        for i in range(1, ell + 2):
+            total = [0] * precision
+            for j in range(1, i + 1):
+                shift = weights[i] - weights[j] - weights[i - j]
+                product = ring.multiply(sums[j], newton[i - j], precision - shift)
+                for k, value in enumerate(product):
+                    total[k + shift] += value
+            newton.append([ring.divide(-value, i) for value in total])
+        rows = _extract_j_rows(ring, newton, weights, j_powers, precision)
+    canonical = []
+    for row in rows:
         while row and row[-1] == 0:
             row.pop()
-        rows.append(tuple(row))
+        canonical.append(tuple(row))
     return EtaModularRelation(
-        ell, s, v, tuple(reversed(rows)), modulus, precision - v - 1
+        ell, s, v, tuple(reversed(canonical)), modulus, precision - v - 1
     )

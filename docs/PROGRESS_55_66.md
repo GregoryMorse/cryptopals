@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: One integral Newton relation for characteristic zero and finite fields
+
+`SEAEtaCoefficientNaturality59` proves that the actual finite eta
+convolution, powers, inverse, unit, j stream, target cells and extraction
+commute with arbitrary coefficient-ring homomorphisms.
+`SEAEtaIntegralTrace59` uses root-of-unity filtering to identify the actual
+complex traces with finite j-polynomials having these integer coefficients.
+
+`SEAEtaUniversalNewton59` constructs a single polynomial over the integers
+in `(g,j,t)`, with the explicit constraint `(ell+1)!*t=1`. Each Newton
+inverse is represented by `((ell+1)!/k)*t`. Its specialization agrees with
+the Newton norm in every field satisfying that constraint. Over C its fiber
+is the already proved actual eta-conjugate product; over ZMod p the
+denominator condition is proved for `ell+1<p`. No homomorphism Q→ZMod p is
+assumed. All 31 public endpoints compile and their focused axiom audits
+use only foundational axioms at 2 GiB.
+
+Python and C# now also offer polynomial Newton recovery: extract each
+power sum's j-polynomial first, then run the ordinary polynomial Newton
+recurrence. Weighted-series Newton remains the default. Both orders use
+manual arithmetic and checked finite extraction residuals. The two orders,
+integer/direct-field routes, and Python/C# agree in all 28 level/ring cases;
+the archived routes also agree. All 243 focused Python tests and 36 complete
+fast SEA executions pass. Their fresh source-hashed reports are committed.
+
+The remaining bridge must prove the finite polynomial-array loop computes
+this norm, then carry the actual kernel/isogeny interpretation through
+integral specialization with its Frobenius action. The integral coefficient
+construction alone does not establish that finite-field geometric norm.
+
 ## 2026-10-23: Actual coordinate sum and source p1 are proved in characteristic zero
 
 `SEAComplexKernelRepresentatives59` constructs a complete coset

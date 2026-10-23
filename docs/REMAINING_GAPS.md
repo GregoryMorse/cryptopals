@@ -187,8 +187,21 @@ not add rows to the parent-round totals:
    actual curve-kernel x-coordinates, proves the half-kernel factor and
    monic coefficient sign, and identifies the generic source p1 expression
    with the genuine half-kernel sum, including the period scale. All twelve
-   endpoints pass foundational-only audits at 2 GiB. Integral reduction with
-   Frobenius compatibility is the next mathematical gate. The accepted/rejected finite-field paths still
+   endpoints pass foundational-only audits at 2 GiB.
+   **The integral coefficient/norm construction is now explicit:**
+   `SEAEtaCoefficientNaturality59` proves arbitrary-ring coefficient-map
+   compatibility of the manual eta arithmetic. `SEAEtaIntegralTrace59`
+   identifies the actual complex trace coefficients with finite integer
+   j-polynomials. `SEAEtaUniversalNewton59` constructs one integer
+   three-variable relation with the constraint `(ell+1)!*t=1`; its complex
+   fiber is the actual analytic eta norm, and its prime-field evaluation
+   is the same Newton construction when `ell+1<p`. These 31 endpoints pass
+   foundational-only audits at 2 GiB. The Python/C# polynomial-Newton
+   alternative agrees with weighted-series Newton in 28 level/ring cases;
+   243 focused Python tests and 36 complete fast SEA executions pass.
+   Next connect the finite polynomial-array loop to this universal norm
+   and transfer the actual kernel interpretation, not only coefficient
+   arithmetic, to characteristic p with Frobenius compatibility. The accepted/rejected finite-field paths still
    require their round-17 integration. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;

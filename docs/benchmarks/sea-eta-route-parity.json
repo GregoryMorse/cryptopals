@@ -1,23 +1,23 @@
 {
-  "recordedAtUtc": "2026-10-16T20:25:05.348825+00:00",
+  "recordedAtUtc": "2026-10-23T02:12:21.101739+00:00",
   "passed": true,
-  "scope": "Modern Python/C# and integer/field routes agree coefficient-for-coefficient; archived generators are compared wherever they return, with errors recorded; not a global modular-function, kernel, or full SEA proof",
+  "scope": "Modern Python/C#, integer/field and series/polynomial Newton routes agree coefficient-for-coefficient; archived generators are compared wherever they return, with errors recorded; not a global modular-function, kernel, or full SEA proof",
   "convention": "G_ell(f(q), j(q^ell)) = 0; f=(eta(q)/eta(q^ell))^(2s)",
   "sourceSha256": {
-    "scripts/check_sea_eta_routes.py": "e7f019f3bb7715ee6618e4f96193587afd985934ef293ab7edcb6789dd30ba8d",
-    "Python/Set5/arithmetic.py": "4d83e3ab19c45c172610c6826f3455c98c0aba5009b13c150af600fe14512a66",
-    "Python/Set8/eta_modular.py": "428d06f457b53059170c25aa21d77f70628fc94a29c49a891887a3b016c9a4a4",
-    "Python/Set8/number_theory.py": "42324e3ec7384b9f0ece202a23b9daf1d132348cef19e2b8ba22c128c2152b56",
+    "scripts/check_sea_eta_routes.py": "8429630f8badc438c34984d723a27c3c9cd5d37954ee21ebc555feb9bd8832e8",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "Python/Set8/number_theory.py": "f526ae3cd66e1ca8c40a7485083b7c34b4a64bbc4bc84e22f57f824c865db422",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Legacy/utility.py": "7156d8631d1a5202b072d1fb602cd2fc6d0ce6d51d604e165bee37f41b655340",
-    "CSharp/Set8/EtaModular.cs": "bd0e51cf71fafa75ecbfae5d8135cf133197615b84c1260a688d6067c2c77287",
+    "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
     "CSharp/Legacy/Utility.cs": "8a8c7fa4fb41d6351bb87f87a95138841975c84d87f40454dc12cca3ee5a44ce"
   },
-  "wallSeconds": 5.0,
+  "wallSeconds": 7.95,
   "legacyCSharpHarnessAdaptation": {
     "removedMangledBom": true
   },
-  "generatorsComparedPerCase": 4,
+  "generatorsComparedPerCase": 6,
   "legacyAllPassed": true,
   "legacyFailures": [],
   "fullPublishedPrefix": false,
@@ -36,196 +36,308 @@
       "modulus": null,
       "xDegree": 4,
       "yDegree": 1,
-      "coefficientSha256": "de3ff4b40aab1c51509319e225d05b3493a32c294c22aef3bb06a7e7ce92000d"
+      "coefficientSha256": "de3ff4b40aab1c51509319e225d05b3493a32c294c22aef3bb06a7e7ce92000d",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 3,
       "modulus": 101,
       "xDegree": 4,
       "yDegree": 1,
-      "coefficientSha256": "5603df95aef0bb3d7212c36dc29483484b5485602cdc527c0d4e194fcbfbfeba"
+      "coefficientSha256": "5603df95aef0bb3d7212c36dc29483484b5485602cdc527c0d4e194fcbfbfeba",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 3,
       "modulus": 1009,
       "xDegree": 4,
       "yDegree": 1,
-      "coefficientSha256": "a6cd003acbc9643242a155a1317ac55decef7454301c04ac1165b1b2fe8656c4"
+      "coefficientSha256": "a6cd003acbc9643242a155a1317ac55decef7454301c04ac1165b1b2fe8656c4",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 3,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 4,
       "yDegree": 1,
-      "coefficientSha256": "94eefd4c67aabd0e7dab02483f4836936154a985f9b762f1dad15b47c0c6dd0b"
+      "coefficientSha256": "94eefd4c67aabd0e7dab02483f4836936154a985f9b762f1dad15b47c0c6dd0b",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 5,
       "modulus": null,
       "xDegree": 6,
       "yDegree": 1,
-      "coefficientSha256": "c9d979794fbff3b2bceb792556c409c905863c2e8307e6b0d4d0ee260f2774e1"
+      "coefficientSha256": "c9d979794fbff3b2bceb792556c409c905863c2e8307e6b0d4d0ee260f2774e1",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 5,
       "modulus": 101,
       "xDegree": 6,
       "yDegree": 1,
-      "coefficientSha256": "075269671ea6d72a5c0b256b7c9f1c54781d8ef57e4f1f51f0df4228a972183d"
+      "coefficientSha256": "075269671ea6d72a5c0b256b7c9f1c54781d8ef57e4f1f51f0df4228a972183d",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 5,
       "modulus": 1009,
       "xDegree": 6,
       "yDegree": 1,
-      "coefficientSha256": "3880e1a0e823419d64e68519c6a92aa82044828d1e9d93bf9c1c1a1161178285"
+      "coefficientSha256": "3880e1a0e823419d64e68519c6a92aa82044828d1e9d93bf9c1c1a1161178285",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 5,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 6,
       "yDegree": 1,
-      "coefficientSha256": "2e67a1d126e05c9b32ca48898a1d25918baedb85f1f9cc27791f105b70eb80d2"
+      "coefficientSha256": "2e67a1d126e05c9b32ca48898a1d25918baedb85f1f9cc27791f105b70eb80d2",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 7,
       "modulus": null,
       "xDegree": 8,
       "yDegree": 1,
-      "coefficientSha256": "a488beeedd4409d3ac3d6c74232746cc53b3b967e11091a544910d5e9269909c"
+      "coefficientSha256": "a488beeedd4409d3ac3d6c74232746cc53b3b967e11091a544910d5e9269909c",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 7,
       "modulus": 101,
       "xDegree": 8,
       "yDegree": 1,
-      "coefficientSha256": "029ea7edc6339010f6e5c83105f5ad2a51eb56de5ae7a97b9c8d1cba50212f77"
+      "coefficientSha256": "029ea7edc6339010f6e5c83105f5ad2a51eb56de5ae7a97b9c8d1cba50212f77",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 7,
       "modulus": 1009,
       "xDegree": 8,
       "yDegree": 1,
-      "coefficientSha256": "c3805bb8ce866eea7c9c90bcf141f396ef44f3ef48f08e262eec565e44c87789"
+      "coefficientSha256": "c3805bb8ce866eea7c9c90bcf141f396ef44f3ef48f08e262eec565e44c87789",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 7,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 8,
       "yDegree": 1,
-      "coefficientSha256": "827fee138ecf1ed3a3e8cdb6d3024b94229bb990e10f310b5b550ac578cce354"
+      "coefficientSha256": "827fee138ecf1ed3a3e8cdb6d3024b94229bb990e10f310b5b550ac578cce354",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 11,
       "modulus": null,
       "xDegree": 12,
       "yDegree": 5,
-      "coefficientSha256": "ece64a5ddab360a5eb0b94ca09e481dac018ee6d1a0e385a8b7d603ba7ddaed1"
+      "coefficientSha256": "ece64a5ddab360a5eb0b94ca09e481dac018ee6d1a0e385a8b7d603ba7ddaed1",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 11,
       "modulus": 101,
       "xDegree": 12,
       "yDegree": 5,
-      "coefficientSha256": "29cc5c51598855cd327090d23fdace79028c1270d2a171bd206fdaef3718e845"
+      "coefficientSha256": "29cc5c51598855cd327090d23fdace79028c1270d2a171bd206fdaef3718e845",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 11,
       "modulus": 1009,
       "xDegree": 12,
       "yDegree": 5,
-      "coefficientSha256": "5d86b763c32dcfcb8243fb12c6a223f7bb3e97b349057eb6ad7c2f5f5c1ec202"
+      "coefficientSha256": "5d86b763c32dcfcb8243fb12c6a223f7bb3e97b349057eb6ad7c2f5f5c1ec202",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 11,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 12,
       "yDegree": 5,
-      "coefficientSha256": "d5824f90ca237c23017cd19f51ac9572467965b48a0f72c081348d8200bef00f"
+      "coefficientSha256": "d5824f90ca237c23017cd19f51ac9572467965b48a0f72c081348d8200bef00f",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 13,
       "modulus": null,
       "xDegree": 14,
       "yDegree": 1,
-      "coefficientSha256": "c32d680361ed47d754a9948c01c127e6f2592a2c1f580a399e8a60ea3e9eb744"
+      "coefficientSha256": "c32d680361ed47d754a9948c01c127e6f2592a2c1f580a399e8a60ea3e9eb744",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 13,
       "modulus": 101,
       "xDegree": 14,
       "yDegree": 1,
-      "coefficientSha256": "f74d191ae9e517a29afbf99067630fba83cbf36a6bcf6f90cac8ef9e16b074b4"
+      "coefficientSha256": "f74d191ae9e517a29afbf99067630fba83cbf36a6bcf6f90cac8ef9e16b074b4",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 13,
       "modulus": 1009,
       "xDegree": 14,
       "yDegree": 1,
-      "coefficientSha256": "413ef9d9540c542562fefad3a911c049e236cbced1c7bf478e4fbb3ca8b8ad62"
+      "coefficientSha256": "413ef9d9540c542562fefad3a911c049e236cbced1c7bf478e4fbb3ca8b8ad62",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 13,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 14,
       "yDegree": 1,
-      "coefficientSha256": "d6ab2022023f2a19244a3b2d6527c29c0c68b31b01ac3d801225b7c352baf825"
+      "coefficientSha256": "d6ab2022023f2a19244a3b2d6527c29c0c68b31b01ac3d801225b7c352baf825",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 17,
       "modulus": null,
       "xDegree": 18,
       "yDegree": 4,
-      "coefficientSha256": "a80e220f19b614b59b6789096baa5b23f212e89c72399984d27e20d08d558364"
+      "coefficientSha256": "a80e220f19b614b59b6789096baa5b23f212e89c72399984d27e20d08d558364",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 17,
       "modulus": 101,
       "xDegree": 18,
       "yDegree": 4,
-      "coefficientSha256": "1773a9bd161e79937b4e76f515f49b5cb7b136a9ea40f62600a74322034e9471"
+      "coefficientSha256": "1773a9bd161e79937b4e76f515f49b5cb7b136a9ea40f62600a74322034e9471",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 17,
       "modulus": 1009,
       "xDegree": 18,
       "yDegree": 4,
-      "coefficientSha256": "f2ec2be5164c1ab21343d5de30d949db2bb123259b60ce39198be55b90fc88e7"
+      "coefficientSha256": "f2ec2be5164c1ab21343d5de30d949db2bb123259b60ce39198be55b90fc88e7",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 17,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 18,
       "yDegree": 4,
-      "coefficientSha256": "6c783516945d1918265e42713ba6452baf4f069b18d5430706e4beb836459de0"
+      "coefficientSha256": "6c783516945d1918265e42713ba6452baf4f069b18d5430706e4beb836459de0",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 19,
       "modulus": null,
       "xDegree": 20,
       "yDegree": 3,
-      "coefficientSha256": "5291ddb0bf98ceae7ca97dfb32a79ca5836770819770107a0124cb03ee3e5bea"
+      "coefficientSha256": "5291ddb0bf98ceae7ca97dfb32a79ca5836770819770107a0124cb03ee3e5bea",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 19,
       "modulus": 101,
       "xDegree": 20,
       "yDegree": 3,
-      "coefficientSha256": "0f775b1f43dedb932d0fdfe3a38818adb7994297184e08a0c721aacebbd39a9f"
+      "coefficientSha256": "0f775b1f43dedb932d0fdfe3a38818adb7994297184e08a0c721aacebbd39a9f",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 19,
       "modulus": 1009,
       "xDegree": 20,
       "yDegree": 3,
-      "coefficientSha256": "9b4eaed21a0d2b29fe503c4155a85a98cd796c28129c0a33b1a0158a29d98fa9"
+      "coefficientSha256": "9b4eaed21a0d2b29fe503c4155a85a98cd796c28129c0a33b1a0158a29d98fa9",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     },
     {
       "ell": 19,
       "modulus": 233970423115425145524320034830162017933,
       "xDegree": 20,
       "yDegree": 3,
-      "coefficientSha256": "c8676388b25403de1e58b66744d90a822ad544fe8c528ad6e28024e2328b0222"
+      "coefficientSha256": "c8676388b25403de1e58b66744d90a822ad544fe8c528ad6e28024e2328b0222",
+      "newtonOrders": [
+        "series",
+        "polynomial"
+      ]
     }
   ]
 }

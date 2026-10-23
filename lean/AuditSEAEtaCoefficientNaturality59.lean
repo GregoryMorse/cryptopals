@@ -1,0 +1,16 @@
+import SEAEtaCoefficientNaturality59
+
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.convolution_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.power_stream_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.finite_prefix_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.finite_power_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.inverse_unit_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.normalized_cell_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.extracted_prefix_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.source_substitute_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.source_quotient_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.source_unit_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.eta_coefficient_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.e4_coefficient_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.j_unit_map
+#print axioms Cryptopals.SEAEtaCoefficientNaturality59.finite_target_map

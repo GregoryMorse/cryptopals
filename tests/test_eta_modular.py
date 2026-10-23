@@ -34,6 +34,16 @@ def test_field_construction_matches_exact_integer_reduction(ell, p):
 
 
 @pytest.mark.parametrize("ell", (3, 5, 7, 11, 13, 17, 19))
+@pytest.mark.parametrize(
+    "modulus", (None, 101, 1009, 233970423115425145524320034830162017933)
+)
+def test_polynomial_newton_matches_weighted_series_newton(ell, modulus):
+    series = eta_modular_relation(ell, modulus=modulus)
+    polynomial = eta_modular_relation(ell, modulus=modulus, newton_order="polynomial")
+    assert polynomial == series
+
+
+@pytest.mark.parametrize("ell", (3, 5, 7, 11, 13, 17, 19))
 def test_extra_precision_does_not_change_the_relation(ell):
     short = eta_modular_relation(ell, verification_terms=0)
     long = eta_modular_relation(ell, verification_terms=6)
@@ -41,8 +51,9 @@ def test_extra_precision_does_not_change_the_relation(ell):
     assert long.checked_positive_terms == 7
 
 
-def test_level_three_eta_relation_is_not_classical_phi_three():
-    assert eta_modular_relation(3).coefficients == (
+@pytest.mark.parametrize("newton_order", ("series", "polynomial"))
+def test_level_three_eta_relation_is_not_classical_phi_three(newton_order):
+    assert eta_modular_relation(3, newton_order=newton_order).coefficients == (
         (729,),
         (756, -1),
         (270,),
@@ -58,7 +69,8 @@ def test_level_three_eta_parameter_maps_to_classical_isogeny_pair(p, h):
     source_j = (h + 27) * (h + 3) ** 3 * pow(h, -1, p) % p
     quotient_j = (h + 27) * (h + 243) ** 3 * pow(h, -3, p) % p
     eta = eta_modular_relation(3)
-    assert sum(c * pow(h, k, p) for k, c in enumerate(eta.specialize(source_j, p))) % p == 0
+    eta_value = sum(c * pow(h, k, p) for k, c in enumerate(eta.specialize(source_j, p)))
+    assert eta_value % p == 0
     phi = classical_phi3_at(source_j, p)
     assert sum(c * pow(quotient_j, k, p) for k, c in enumerate(phi)) % p == 0
 
@@ -97,10 +109,11 @@ def test_pentagonal_eta_matches_independent_product(n):
 
 
 @pytest.mark.parametrize("ell", (3, 5, 7, 11, 13, 17, 19))
-def test_relation_on_independent_larger_laurent_expansions(ell):
+@pytest.mark.parametrize("newton_order", ("series", "polynomial"))
+def test_relation_on_independent_larger_laurent_expansions(ell, newton_order):
     """Evaluate G(f(q), j(q^ell)) beyond the generator's extraction window."""
     p = 1009
-    relation = eta_modular_relation(ell, modulus=p)
+    relation = eta_modular_relation(ell, modulus=p, newton_order=newton_order)
     shift = relation.pole_order * (ell + 1)
     n = shift + 3 * ell + 1
     eta = _product_eta(n, p)
@@ -144,9 +157,10 @@ def test_invalid_levels_are_rejected(ell):
 
 
 @pytest.mark.parametrize("modulus", (0, 1, 2, 3, 4, 9, 15, 21))
-def test_nonunit_newton_denominators_are_rejected(modulus):
+@pytest.mark.parametrize("newton_order", ("series", "polynomial"))
+def test_nonunit_newton_denominators_are_rejected(modulus, newton_order):
     with pytest.raises((ValueError, ArithmeticError)):
-        eta_modular_relation(7, modulus=modulus)
+        eta_modular_relation(7, modulus=modulus, newton_order=newton_order)
 
 
 def test_invalid_precision_and_coefficient_field_change_are_rejected():
@@ -154,3 +168,5 @@ def test_invalid_precision_and_coefficient_field_change_are_rejected():
         eta_modular_relation(3, verification_terms=-1)
     with pytest.raises(ValueError, match="coefficient field"):
         eta_modular_relation(3, modulus=101).specialize(42, 103)
+    with pytest.raises(ValueError, match="newton_order"):
+        eta_modular_relation(3, newton_order="invalid")

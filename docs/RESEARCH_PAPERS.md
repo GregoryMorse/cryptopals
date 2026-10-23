@@ -1,5 +1,21 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Integral universal eta norm (Challenge 59, 2026-10-23).**
+The complex analytic trace coefficients now have a proved finite integer
+j-polynomial construction in `SEAEtaIntegralTrace59`, using the arbitrary
+coefficient-ring naturality in `SEAEtaCoefficientNaturality59`.
+`SEAEtaUniversalNewton59` constructs one integer polynomial in `(g,j,t)`
+under `(ell+1)!*t=1`, represents every Newton inverse explicitly and proves
+specialization to its scalar norm in any admissible field. The complex
+fiber is the actual eta-conjugate product, and the prime-field denominator
+condition is proved for `ell+1<p`. All 31 endpoints pass foundational-only
+audits at 2 GiB. The new manual Python/C# polynomial-Newton alternative
+matches the existing weighted-series order across all 28 tested level/ring
+cases; 243 focused Python tests and 36 full fast SEA executions pass.
+The source polynomial-array refinement and finite-field kernel/isogeny
+interpretation with Frobenius compatibility remain open; coefficient
+specialization is not itself the geometric reduction theorem.
+
 **Actual kernel coordinate sum (Challenge 59, 2026-10-23).**
 `SEAComplexKernelRepresentatives59` proves the complete ordinary and
 exceptional coset enumerations and their actual P coordinates.

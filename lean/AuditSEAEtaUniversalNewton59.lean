@@ -1,0 +1,13 @@
+import SEAEtaUniversalNewton59
+
+#print axioms Cryptopals.SEAEtaUniversalNewton59.evaluation_C
+#print axioms Cryptopals.SEAEtaUniversalNewton59.evaluation_X
+#print axioms Cryptopals.SEAEtaUniversalNewton59.inverse_cell_value
+#print axioms Cryptopals.SEAEtaUniversalNewton59.recover_evaluation
+#print axioms Cryptopals.SEAEtaUniversalNewton59.trace_polynomial_value
+#print axioms Cryptopals.SEAEtaUniversalNewton59.relation_value
+#print axioms Cryptopals.SEAEtaUniversalNewton59.complex_trace_value
+#print axioms Cryptopals.SEAEtaUniversalNewton59.complex_fiber_is_actual_norm
+#print axioms Cryptopals.SEAEtaUniversalNewton59.characteristic_zero_denominator
+#print axioms Cryptopals.SEAEtaUniversalNewton59.prime_field_denominator
+#print axioms Cryptopals.SEAEtaUniversalNewton59.prime_field_relation_value

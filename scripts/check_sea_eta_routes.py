@@ -1,4 +1,4 @@
-"""Compare modern/legacy Python/C# eta generators in both coefficient rings.
+"""Compare modern/legacy Python/C# eta generators and both Newton orders.
 
 The C# harness has its own output directory. It never rebuilds or overwrites
 the challenge runner, so a concurrent long Schoof validation keeps its pinned
@@ -34,6 +34,12 @@ foreach (BigInteger? p in new BigInteger?[]{null,101,1009,
     Console.Error.WriteLine(
         $"C# eta: ell={ell}, modulus={p?.ToString() ?? "integers"}");
     var r=EtaModular.Generate(ell,p);
+    var polynomial=EtaModular.Generate(
+        ell,p,newtonOrder:EtaModular.NewtonOrder.Polynomial);
+    if(r.Coefficients.Length!=polynomial.Coefficients.Length ||
+        r.Coefficients.Where((row,index)=>
+            !row.SequenceEqual(polynomial.Coefficients[index])).Any())
+        throw new ArithmeticException($"C# Newton order disagreement for {ell}, {p}.");
     var method=typeof(Cryptopals.Utility).GetMethod(
         p is null ? "getModularPoly" : "getModularPolyGF",
         BindingFlags.NonPublic|BindingFlags.Static);
@@ -185,6 +191,10 @@ def main() -> None:
         )
         print(f"Python eta: ell={ell}, modulus={modulus or 'integers'}", flush=True)
         relation = eta_modular_relation(ell, modulus=modulus)
+        polynomial = eta_modular_relation(
+            ell, modulus=modulus, newton_order="polynomial"
+        )
+        assert polynomial == relation, (ell, modulus, "Python Newton order")
         try:
             old = (
                 legacy["getModularPoly"](ell)
@@ -234,6 +244,7 @@ def main() -> None:
                 "xDegree": ell + 1,
                 "yDegree": max(len(row) - 1 for row in actual),
                 "coefficientSha256": sha256(json.dumps(actual).encode()).hexdigest(),
+                "newtonOrders": ["series", "polynomial"],
             }
         )
     assert hashes == {
@@ -243,7 +254,7 @@ def main() -> None:
         "recordedAtUtc": datetime.now(UTC).isoformat(),
         "passed": True,
         "scope": (
-            "Modern Python/C# and integer/field routes agree "
+            "Modern Python/C#, integer/field and series/polynomial Newton routes agree "
             "coefficient-for-coefficient; "
             "archived generators are compared wherever they return, "
             "with errors recorded; "
@@ -253,7 +264,7 @@ def main() -> None:
         "sourceSha256": hashes,
         "wallSeconds": round(monotonic() - started, 2),
         "legacyCSharpHarnessAdaptation": {"removedMangledBom": removed_prefix},
-        "generatorsComparedPerCase": 4,
+        "generatorsComparedPerCase": 6,
         "legacyAllPassed": not legacy_failures,
         "legacyFailures": legacy_failures,
         "fullPublishedPrefix": full,
