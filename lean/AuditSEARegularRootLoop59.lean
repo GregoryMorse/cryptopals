@@ -1,0 +1,10 @@
+import SEARegularRootLoop59
+
+#print axioms Cryptopals.SEARegularRootLoop59.root_scan_completes
+#print axioms Cryptopals.SEARegularRootLoop59.root_return_some_actual
+#print axioms Cryptopals.SEARegularRootLoop59.root_return_of_checked
+#print axioms Cryptopals.SEARegularRootLoop59.root_return_none_iff
+#print axioms Cryptopals.SEARegularRootLoop59.first_some_is_member
+#print axioms Cryptopals.SEARegularRootLoop59.first_some_none_iff
+#print axioms Cryptopals.SEARegularRootLoop59.elkies_return_some_actual
+#print axioms Cryptopals.SEARegularRootLoop59.elkies_return_none_iff

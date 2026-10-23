@@ -64,6 +64,7 @@ def main():
                 "sea",
                 "sea_atkin",
                 "sea_proposal",
+                "sea_regular",
                 "sea_elkies",
                 "eta_modular",
                 "prime_field",
@@ -116,7 +117,8 @@ def main():
         )
     cases = [case for case, _ in fixtures]
     started = monotonic()
-    assembly, environment = build_csharp_harness("sea-count-parity", HARNESS)
+    harness_name = "sea-count-published" if args.published else "sea-count-parity"
+    assembly, environment = build_csharp_harness(harness_name, HARNESS)
     path = assembly.parents[3] / "cases.json"
     path.write_text(json.dumps(cases), encoding="utf-8")
     result = subprocess.run(

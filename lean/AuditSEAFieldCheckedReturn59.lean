@@ -1,0 +1,5 @@
+import SEAFieldCheckedReturn59
+
+#print axioms Cryptopals.SEAFieldCheckedReturn59.checked_value_of_good
+#print axioms Cryptopals.SEAFieldCheckedReturn59.checked_value_some_iff
+#print axioms Cryptopals.SEAFieldCheckedReturn59.checked_value_none_iff

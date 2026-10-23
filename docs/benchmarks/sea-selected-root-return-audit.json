@@ -1,0 +1,75 @@
+{
+  "recordedAtUtc": "2026-10-23T17:43:12.806114+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 17,
+  "modules": [
+    {
+      "module": "SEAFieldCheckedReturn59",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 195.027,
+      "memoryCapInheritedFromComposedDependencies": false,
+      "auditSeconds": 9.725,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEASelectedEtaRoots59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 45.115,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 10.576,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularSourceReturn59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 47.486,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 11.657,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEARegularRootLoop59",
+      "theorems": 8,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 14.388,
+      "memoryCapInheritedFromComposedDependencies": true,
+      "auditSeconds": 11.667,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAFieldCheckedReturn59.lean": "e09f15fdcd05d61b47cb7f988f00e7238eaff7a912cbfe5205377b16ca41148c",
+    "lean/AuditSEAFieldCheckedReturn59.lean": "5cf85ef6b7668550d3c154136ee10f787b3a035a14856eb218b4f952044dd106",
+    "lean/SEASelectedEtaRoots59.lean": "c61fd8426a55a8606ee9bc52b35eca1500fc14202aacc77216b9743552ef14fc",
+    "lean/AuditSEASelectedEtaRoots59.lean": "8aa45b2ce3289c098b718d309fc0724b01da505a766828fd21c7ccdfbe02ef90",
+    "lean/SEARegularSourceReturn59.lean": "e842fc0faace4c4c229d6170640aeda72d230f8be51673cbf4018fb533050b69",
+    "lean/AuditSEARegularSourceReturn59.lean": "8a251b1cf4ce5a45ccf32afc060f79ef1cae03b8834c8eaf5f8c58610d5ecd94",
+    "lean/SEARegularRootLoop59.lean": "5f58ce078928c24a86dc1b5eb8a0b8dd0011f4682fb0bf5a9c76690cfd557db7",
+    "lean/AuditSEARegularRootLoop59.lean": "28643cbfe4ca30d77aacae76ff1395297994384a6aae55545bb7b916a12d756e"
+  }
+}

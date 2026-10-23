@@ -97,8 +97,18 @@ Field/integer coefficient generation and coordinate rescaling are included.
 The 36 complete-count and prior scaling, quotient and square-root receipts
 have also been refreshed for the current native sources.
 
-The mathematical exceptional finite-field geometry gate in round 16 is
-therefore closed. Still compose the selected-root return/denominator
-branches with the retry (round 17), then the complete fast controller's
-ordinary witness, cache, matching, CRT and fallback (round 19). This is not
+The [17-endpoint source-return receipt](benchmarks/sea-selected-root-return-audit.json)
+now closes round 17 as well. It proves the literal generated linear/quadratic
+selector, exact inverse-rejection law and complete first-return loop.
+`SEARegularRootLoop59.rootScan` computes the actual signed retry using a
+context prepared solely from the initial kernel/gcd certificates; its
+result is not selected by choice from a correctness theorem.
+`elkies_return_some_actual` identifies every return, while
+`elkies_return_none_iff` identifies every empty return with rejection of
+all selected candidates' checked denominator programs. Unsupported degree,
+nonsquare and finite root-search exhaustion produce an empty candidate list.
+
+The exceptional finite-field geometry and complete Elkies return gates are
+closed. Round 19 still needs the complete fast controller's ordinary
+witness, cache, matching, CRT and exact fallback composition. This is not
 yet a theorem about the complete fast counting entry point.
