@@ -1,5 +1,58 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Complete actual cyclic-kernel reconstruction over arbitrary fields
+
+`SEAFieldActualKernelRecovery59` proves the entire source ODE/logarithm/
+exponential/descending-extraction route returns the genuine cyclic kernel
+of a point of odd order `2d+1`. Both source and target use the literal
+functional-array ODE, with the actual Velu quotient supplying the target.
+The theorem works over characteristic-zero fields and arbitrary
+prime-field extensions; `p>2d+1` discharges all numeric inverses.
+
+The proof does not assume exact differentiation commutes with the finite
+invariant parameter. `SEAFieldVeluLaurentResidual59`,
+`SEAFieldVeluRegularJacobian59` and `SEAFieldVeluResidualOrder59` derive
+the actual quotient residual and its high order. `SEAFieldVeluEvenOde59`
+and `SEAFieldHostOde59` identify its complete retained target stream.
+`SEAFieldKernelLog59`, `SEAFieldKernelResidual59` and
+`SEAFieldVeluError59` control both logarithmic-chain errors before
+`SEAFieldVeluKernelCells59` extracts any host cell.
+`SEAFieldKernelRecovery59` performs finite integration using only the
+listed nonzero small integers. `SEAFieldKernelPrefix59` proves the exact
+finite source/target input dependence, so the actual source stream can
+also be replaced by the host array.
+
+`SEAFieldHostKernel59` identifies the entire low-first polynomial with
+the actual cyclic kernel. Division-polynomial divisibility and exact
+nonzero-point subgroup closure follow from geometry, with no supplied
+kernel coefficients, successful reconstruction, or logarithmic identity.
+The division-polynomial corollary uses the existing `Type`-universe
+root law; the reconstruction and root/subgroup results are universal
+in the field universe.
+
+All 66 explicit endpoints in 13 source/audit pairs pass fresh focused
+compilation and transitive axiom audits using only `propext`,
+`Classical.choice` and `Quot.sound`. Actual 2 GiB import-limit failures
+justify the combined geometry's 3 GiB exception; finite-prefix algebra
+retains 2 GiB. The [scoped receipt](benchmarks/sea-field-recovery-audit.json)
+pins all 26 files. Lake and the focused Schoof checker include every
+source and audit. Seven coverage regression tests and Ruff pass.
+The refreshed inventory has 31,878 public declarations, 16,778 static
+public listings and 15,100 missing static listings in 115 batches.
+The full Lake/static/generated gate remains incomplete.
+
+The remaining 16b step is now the actual complex-to-canonical
+curve/kernel transport and identification of the eta-selected target and
+coordinate sum with that quotient, then instantiation of the cleared
+recovery identities and the finite-field eta-root/kernel bijection and
+Frobenius law. The prime-field-only recovery restriction is removed.
+Integer Newton division acceptance, the exceptional proposal branches,
+direct-convolution/ODE agreement and Atkin/controller integration remain
+open. Parent rounds 15-19 are not closed by this checkpoint. Native
+Python/C# sources and the existing published Schoof benchmark are intact;
+the latter still needs its complete 16-execution resource receipt.
+
+
 ## 2026-10-23: Canonical curve and guarded rational compilation of the actual Elkies source
 
 The generic source arithmetic now has a concrete polynomial-fraction

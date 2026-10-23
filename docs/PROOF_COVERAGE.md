@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **31,812 explicit public theorem and lemma declarations**
+2026-10-23 found **31,878 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 16,837 unique names, of which 16,712
+The existing `Audit*.lean` files list 16,903 unique names, of which 16,778
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,486 local Lean files, including the copied
+The inventory also scans 9,512 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,12 +43,16 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 source-compilation checkpoint checks all 94
-explicit endpoints in eight modules, including their same-line simp
-theorems, at `-M 2048`. Its
-[scoped receipt](benchmarks/sea-rational-source-audit.json) pins the source
-and audit files and reports only foundational axioms. It is a focused
-direct-compiler result, not a full Lake/static/generated pass.
+The latest Challenge 59 checkpoint checks all 66 explicit endpoints in
+13 modules for characteristic-independent actual cyclic-kernel recovery.
+The [scoped receipt](benchmarks/sea-field-recovery-audit.json) pins every
+source/audit pair, records actual 2,048 MiB failures and 3,072 MiB retries,
+and lists only foundational axioms. The finite-prefix algebra retains the
+2,048 MiB limit; combined geometry imports need the documented exception.
+The previous 94-endpoint guarded rational-source
+[receipt](benchmarks/sea-rational-source-audit.json) remains valid for its
+unchanged files. These are focused direct-compiler results, not a full
+Lake/static/generated pass.
 
 This gate establishes kernel proof and axiom coverage for the scanned Lean
 declarations. It does **not** by itself prove that every Python or C# loop

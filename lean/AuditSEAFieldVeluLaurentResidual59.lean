@@ -1,0 +1,4 @@
+import SEAFieldVeluLaurentResidual59
+
+#print axioms Cryptopals.SEAFieldVeluLaurentResidual59.actual_source_x_ne_constant
+#print axioms Cryptopals.SEAFieldVeluLaurentResidual59.actual_velu_laurent_differential_residual

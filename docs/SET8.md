@@ -1,5 +1,21 @@
 # Set 8 implementation and proof scope
 
+**Actual cyclic-kernel recovery over arbitrary fields (2026-10-23):**
+The complete ODE, logarithm, exponential and descending extraction now
+recover the actual cyclic kernel over characteristic-zero fields and
+prime-field extensions. Both source and target use the literal host ODE
+arrays. Every retained coefficient is justified despite the finite
+invariant parameter's differential errors. `p>2d+1` supplies all numeric
+units. The entire computed polynomial is the genuine kernel, divides
+the odd division polynomial and has precisely that subgroup's nonzero
+points as roots. All 66 endpoints pass focused foundational-only audits;
+combined geometry uses 3 GiB after actual 2 GiB failures, while finite
+prefix algebra retains 2 GiB. The
+[scoped receipt](benchmarks/sea-field-recovery-audit.json) pins the files.
+The eta-selected canonical-target identification and transfer of these
+specific identities remain open, followed by the finite-field eta
+bijection/Frobenius law and the branch/controller obligations below.
+
 **Concrete guarded source compilation (2026-10-23):** The canonical j
 model, exact native source normalizations, and rational coordinate scale
 are proved. The localized norm is the exact bivariate generated relation.
@@ -12,7 +28,7 @@ prime-field extensions. Guarded rational identities on the actual
 complex conjugates transfer to every admissible norm root.
 All 94 endpoints pass foundational-only audits at 2 GiB; the
 [scoped receipt](benchmarks/sea-rational-source-audit.json) pins the files.
-Actual complex recovery/canonical kernel transport, finite-field kernel
+Eta-selected canonical kernel transport, finite-field kernel
 bijection/Frobenius, the `dj=0` branch, direct-convolution/ODE agreement,
 integer Newton division acceptance and the later integrations remain
 open. A nonsquare coordinate scale is not treated as a base-field

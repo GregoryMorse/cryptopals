@@ -1,0 +1,7 @@
+import SEAFieldKernelPrefix59
+
+#print axioms Cryptopals.SEAFieldKernelPrefix59.power_stream_eq_of_prefix
+#print axioms Cryptopals.SEAFieldKernelPrefix59.normalized_cell_eq_of_unit_prefix
+#print axioms Cryptopals.SEAFieldKernelPrefix59.extracted_prefix_eq_of_inputs_prefix
+#print axioms Cryptopals.SEAFieldKernelPrefix59.logarithm_eq_of_inputs_prefix
+#print axioms Cryptopals.SEAFieldKernelPrefix59.kernel_coefficient_eq_of_inputs_prefix

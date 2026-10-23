@@ -37,9 +37,20 @@ The following parts of Schoof's general-prime mathematics are proved:
   inverse guards survive denominator clearing; the kernel loop's new
   numeric guards follow from `p>2d+1` over prime-field extensions.
   `SEAEtaBivariateNorm59` identifies the localized norm with the exact
-  relation used by the complex derivative proofs. The latest 94 endpoints
+  relation used by the complex derivative proofs. Those 94 endpoints
   pass foundational-only audits at 2 GiB, with a pinned
   [scoped audit receipt](benchmarks/sea-rational-source-audit.json).
+- Complete actual cyclic-kernel recovery over arbitrary fields with the
+  required small integers invertible. Both source and target are the
+  literal ODE host arrays. The finite invariant parameter's derivative
+  errors are explicitly pole-cleared and miss every retained cell.
+  Characteristic zero needs no numeric premises; `p>2d+1` supplies them
+  in every prime-field extension. The whole computed polynomial is the
+  actual cyclic kernel, divides the odd division polynomial, and has
+  exactly the nonzero points of that subgroup as roots. All 66 new
+  endpoints pass foundational-only audits, with the combined geometry
+  at 3 GiB after actual 2 GiB failures; see the
+  [scoped receipt](benchmarks/sea-field-recovery-audit.json).
 - Actual finite-field cyclic x-kernel generator independence, coefficient
   naturality, Frobenius periods, descent iff subgroup stability, and target
   and isogeny descent. Checked accepted Elkies callbacks identify a genuine
@@ -50,10 +61,11 @@ The following parts of Schoof's general-prime mathematics are proved:
 The remaining research obligations are specific:
 
 1. Transport the actual complex curves/kernels to the canonical model and
-   prove that the complete source recovery computes their kernel. Its
-   current complete recovery theorem is restricted to prime fields.
-   Instantiate the cleared division/closure identities in the transfer
-   theorem, then prove the accepted finite-field eta-root/kernel bijection
+   identify the eta-selected target and coordinate sum with that genuine
+   quotient. Complete ODE reconstruction now applies over the complex
+   numbers and arbitrary prime-field extensions. Instantiate its cleared
+   division/closure identities in the transfer theorem, then prove the
+   accepted finite-field eta-root/kernel bijection
    and its Frobenius law.
 2. Finish the exceptional `dj=0`, denominator rejection and fallback paths,
    direct-convolution/ODE Weierstrass correspondence, general integer

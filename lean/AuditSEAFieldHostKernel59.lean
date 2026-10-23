@@ -1,0 +1,8 @@
+import SEAFieldHostKernel59
+
+#print axioms Cryptopals.SEAFieldHostKernel59.host_kernel_coefficient
+#print axioms Cryptopals.SEAFieldHostKernel59.host_kernel_eq_actual
+#print axioms Cryptopals.SEAFieldHostKernel59.host_kernel_divides_division_polynomial
+#print axioms Cryptopals.SEAFieldHostKernel59.host_kernel_root_iff_subgroup
+#print axioms Cryptopals.SEAFieldHostKernel59.prime_extension_denominators
+#print axioms Cryptopals.SEAFieldHostKernel59.host_kernel_eq_actual_prime_extension

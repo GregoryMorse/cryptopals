@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,812 explicit public theorems/lemmas, 16,712 of them
+inventory is 31,878 explicit public theorems/lemmas, 16,778 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 16,837 unique names in total. The remaining declarations
+lists contain 16,903 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -248,14 +248,28 @@ not add rows to the parent-round totals:
    inverse guards over every prime-field extension. All 94 endpoints pass
    foundational-only audits at 2 GiB; see the scoped
    [audit receipt](benchmarks/sea-rational-source-audit.json).
+   **Closed arbitrary-field actual kernel reconstruction:**
+   `SEAFieldActualKernelRecovery59` proves complete recovery using both
+   host ODE arrays, over characteristic-zero fields and arbitrary
+   prime-field extensions. The source's `p>2d+1` guard discharges every
+   numeric inverse. The finite invariant parameter's two differential
+   errors are explicitly bounded beyond the retained cells; no exact
+   differentiation-commutation or successful-recovery premise is used.
+   `SEAFieldHostKernel59` identifies the entire computed polynomial with
+   the actual cyclic kernel, proves division-polynomial divisibility and
+   the exact nonzero-point subgroup/root equivalence. All 66 endpoints
+   pass foundational-only audits; the finite-prefix algebra uses 2 GiB
+   and combined geometry uses 3 GiB after memory-limit failures. See the
+   [scoped receipt](benchmarks/sea-field-recovery-audit.json).
    Remaining work inside 16b is now:
    (i) the generic arithmetic encoding is closed; the `dj=0` proposal
    and direct-convolution/ODE Weierstrass correspondence remain part of
    the round-17 branch/source integration;
    (ii) transport the actual complex curves/kernels to the canonical
-   model, prove the source recovery computes that kernel (the current
-   complete recovery theorem is prime-field-specific), then instantiate
-   the cleared division/closure identities in the transfer theorem;
+   model and identify the eta-selected target/coordinate sum with the
+   genuine quotient; the complete ODE recovery theorem now applies there.
+   Then instantiate its cleared division/closure identities in the
+   transfer theorem;
    (iii) prove the accepted finite-field root-to-kernel map is a bijection
    and respects Frobenius, with exceptional denominators handled by the
    stated rejection/fallback paths; and

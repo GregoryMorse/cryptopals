@@ -1,0 +1,6 @@
+import SEAFieldHostOde59
+
+#print axioms Cryptopals.SEAFieldHostOde59.actual_ode_prefix_unique
+#print axioms Cryptopals.SEAFieldHostOde59.manual_series_matches_actual
+#print axioms Cryptopals.SEAFieldHostOde59.host_curve_coefficient_eq_actual
+#print axioms Cryptopals.SEAFieldHostOde59.actual_quotient_host_target_cells

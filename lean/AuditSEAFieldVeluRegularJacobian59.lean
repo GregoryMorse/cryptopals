@@ -1,0 +1,3 @@
+import SEAFieldVeluRegularJacobian59
+
+#print axioms Cryptopals.SEAFieldVeluRegularJacobian59.actual_velu_jacobian_regular

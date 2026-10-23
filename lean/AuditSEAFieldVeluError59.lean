@@ -1,0 +1,14 @@
+import SEAFieldVeluError59
+
+#print axioms Cryptopals.SEAFieldVeluError59.actual_source_y_residual_relation
+#print axioms Cryptopals.SEAFieldVeluError59.actual_source_y_ne_zero
+#print axioms Cryptopals.SEAFieldVeluError59.pair_error_from_x_residual
+#print axioms Cryptopals.SEAFieldVeluError59.actual_pair_error_from_x_residual
+#print axioms Cryptopals.SEAFieldVeluError59.actual_kernel_rational_derivative_residual
+#print axioms Cryptopals.SEAFieldVeluError59.actual_velu_x_laurent_error_form
+#print axioms Cryptopals.SEAFieldVeluError59.actual_velu_x_single_residual_form
+#print axioms Cryptopals.SEAFieldVeluError59.actual_pair_weight_regular
+#print axioms Cryptopals.SEAFieldVeluError59.actual_kernel_weight_regular
+#print axioms Cryptopals.SEAFieldVeluError59.residual_weight_product_high_order
+#print axioms Cryptopals.SEAFieldVeluError59.actual_velu_error_high_order
+#print axioms Cryptopals.SEAFieldVeluError59.actual_velu_error_even_prefix_zero

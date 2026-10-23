@@ -1,0 +1,5 @@
+import SEAFieldKernelRecovery59
+
+#print axioms Cryptopals.SEAFieldKernelRecovery59.source_kernel_recovers_actual_of_log_derivative
+#print axioms Cryptopals.SEAFieldKernelRecovery59.cyclic_log_derivative_identity
+#print axioms Cryptopals.SEAFieldKernelRecovery59.cyclic_log_derivative_constant

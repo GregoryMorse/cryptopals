@@ -1,0 +1,206 @@
+{
+  "recordedAtUtc": "2026-10-23T04:45:56.353818+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 66,
+  "modules": [
+    {
+      "module": "SEAFieldVeluLaurentResidual59",
+      "theorems": 2,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 25.383,
+      "auditSeconds": 21.533,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldVeluRegularJacobian59",
+      "theorems": 1,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 26.225,
+      "auditSeconds": 21.531,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldVeluResidualOrder59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 44.495,
+      "auditSeconds": 22.054,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldVeluEvenOde59",
+      "theorems": 1,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 24.346,
+      "auditSeconds": 21.439,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldKernelRecovery59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 22.317,
+      "auditSeconds": 21.118,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldKernelLog59",
+      "theorems": 10,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 44.379999999999995,
+      "auditSeconds": 20.608,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldHostOde59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 42.498000000000005,
+      "auditSeconds": 20.288,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldKernelResidual59",
+      "theorems": 8,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 44.326,
+      "auditSeconds": 21.182,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldVeluError59",
+      "theorems": 12,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 49.643,
+      "auditSeconds": 21.631,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldVeluKernelCells59",
+      "theorems": 7,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 46.054,
+      "auditSeconds": 21.218,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldKernelPrefix59",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 18.501,
+      "auditSeconds": 18.109,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldActualKernelRecovery59",
+      "theorems": 4,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 44.547,
+      "auditSeconds": 21.406,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAFieldHostKernel59",
+      "theorems": 6,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 43.448,
+      "auditSeconds": 21.058,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAFieldVeluLaurentResidual59.lean": "dba537d31348b627c965bd413d2e1b5b6ca4532c47cd941ce7cea5401fe32fea",
+    "lean/AuditSEAFieldVeluLaurentResidual59.lean": "eabbb3e3c278c98429213fe33e4afe26248d9f2a4de0b6b8de330c887e8a2814",
+    "lean/SEAFieldVeluRegularJacobian59.lean": "0371a78c72386134ee97c081e61e4e87c9adcf88bcb833d4cc97e231084a05e8",
+    "lean/AuditSEAFieldVeluRegularJacobian59.lean": "710453ee2140e459ac49b470163c32476b0d15f692105d29a5a93db547a5e1c3",
+    "lean/SEAFieldVeluResidualOrder59.lean": "2f61109a6e0f5eba48d6ba119dcb314767b1dce4dc90cb717aba7db0cbb54a5e",
+    "lean/AuditSEAFieldVeluResidualOrder59.lean": "11b96b268605cbc62fbeeccacdc536e0fdf679428bce923aeb08d2d0d5de9229",
+    "lean/SEAFieldVeluEvenOde59.lean": "fce23b48db72f3974bdda10489701a35da1cef7da1a458f1a93c3e16a2581f05",
+    "lean/AuditSEAFieldVeluEvenOde59.lean": "6b9a8c6ce73530b51b6ba31fd10ecda73169d901900b0cccdb3385f5879abed1",
+    "lean/SEAFieldKernelRecovery59.lean": "6b649baf86927bd062e8d29a303edb0435dfe3f247f3feaa80b914368d6d4ad4",
+    "lean/AuditSEAFieldKernelRecovery59.lean": "fbb30abe2589083fad9b39dd32539c46a663720e1546b222b8358f2fbf034c93",
+    "lean/SEAFieldKernelLog59.lean": "0eab3d1f013f29cae60c7d25fd09c9812e97c7bc10def8b17fb3d0f76678a993",
+    "lean/AuditSEAFieldKernelLog59.lean": "63692c54cd54b60c95d349ca86793386faa1aba5477422c30e3881d84d8d14fd",
+    "lean/SEAFieldHostOde59.lean": "b7067bbe9db2eb985f12fec140234e16d147528360f4a7298425cd222aacc5f0",
+    "lean/AuditSEAFieldHostOde59.lean": "873b8dfca791a074701bd344f0bd0be9046e7868c696a92f2e9a7ef0cfbaf626",
+    "lean/SEAFieldKernelResidual59.lean": "c0589ae643bb393d220ccd1d93a4adb1156161841d2254157a17aa53b677a157",
+    "lean/AuditSEAFieldKernelResidual59.lean": "6467330af3380a32792a74a9e8ce0d9e620ce9132d58f7cbe297060ada5f8337",
+    "lean/SEAFieldVeluError59.lean": "1d7912d04ec009631fdbbe67b636e07b0bdcd840c7b5bbed4eca33150a97b2cd",
+    "lean/AuditSEAFieldVeluError59.lean": "eab36d4c1dc95e9289788b0f5b5d0d44ab5cae04480240754ff6f83bf3316cfd",
+    "lean/SEAFieldVeluKernelCells59.lean": "bc044d69ec127f399be698a0a647293f798bfea79ab406df0307d591b270a839",
+    "lean/AuditSEAFieldVeluKernelCells59.lean": "ad33119e510ce580d1ce22c7faef32891e415795c4f1c321e558b8220911748e",
+    "lean/SEAFieldKernelPrefix59.lean": "d5d22d38075002aaf7dd996c8abec0cd65c7af09db2fc9291ff3dd2f371f38a4",
+    "lean/AuditSEAFieldKernelPrefix59.lean": "a5f01c05c404354b7db816958f2deaf94394e095137b5ba0120ef395c422a980",
+    "lean/SEAFieldActualKernelRecovery59.lean": "d6e1e1ac163a946ac7833180e80b158921e433d9b175a96ae226e63ae51453ac",
+    "lean/AuditSEAFieldActualKernelRecovery59.lean": "1a4c16704ecbbf2004ed02cb1605ce820298775bebfcaa6f8a928eceaca6fbfa",
+    "lean/SEAFieldHostKernel59.lean": "5865213c107ac53241a3cd815171b787fe20714b2af7c3d3b9abf17236dde193",
+    "lean/AuditSEAFieldHostKernel59.lean": "f02299c4feb2b13c64eedce8546d3844f44d89d05faeea327cca28ccd992ee76"
+  }
+}
