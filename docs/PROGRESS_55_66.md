@@ -1,5 +1,58 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual canonical quotient recovery and conditional specialization
+
+`SEAScaledCurvePoints59` constructs the actual additive point-group
+isomorphism `(x,y)->(u^2*x,u^3*y)`. `SEACanonicalCurveTransport59`
+instantiates the rational canonical j-model, proves exact torsion-order
+and half-kernel transport, and removes the square-root choice from the
+x-kernel. Its polynomial evaluation identity gives the exact rational
+coordinate scaling. Nonsquare scales require the stated extension root.
+
+`SEAVeluScaleCovariance59` proves the actual quotient coefficient scale
+weights from the complete finite kernel sums. It transports raw points
+explicitly to the self-base-change point type used by the genuine Velu
+construction. `SEACanonicalKernelRecovery59` composes that target and its
+coordinate sum with complete ODE host reconstruction, proving the whole
+canonical kernel, divisibility and subgroup/root equivalence.
+
+`SEAComplexCanonicalRecovery59` instantiates this for every indexed
+complex quotient when source E4/E6 are nonzero. It derives a generator
+from the actual prime-cardinality kernel, identifies its exact normalized
+quotient, and proves that the computed canonical polynomial is cyclic,
+monic, has degree `(ell-1)/2`, annihilates every nonzero root point and
+passes every half-multiple closure check. No generator, target or
+successful-recovery hypothesis is supplied to the final indexed theorems.
+
+`SEAEtaConditionalTransfer59` replaces the previous eventual-acceptance
+requirement with a proved guard-product identity. At rejected analytic
+inputs the product vanishes; at accepted specialized roots it is nonzero
+and cancels. A separate witness retains the full upstream program guards
+even if a low-degree output never reads those values. The theorem still
+needs the concrete source identity instantiated; it does not assert a
+finite-field eta norm interpretation on its own.
+
+All 58 endpoints in six source/audit pairs pass fresh focused builds and
+transitive foundational-only axiom audits. Point transport and conditional
+transfer use `-M 2048`; the three combined geometry modules use `-M 3072`
+after actual 2 GiB memory-limit exits. The
+[scoped receipt](benchmarks/sea-canonical-recovery-audit.json) pins all
+12 files. The previous 66- and 94-endpoint receipts remain current.
+The complete repository gate remains incomplete. The 16b section of
+REMAINING_GAPS now lists the closed prerequisites and exact remaining
+steps; the dated construction history is retained here and in the
+research-paper scope.
+
+Next is literal `genericProposal` evaluation: its guarded field arithmetic
+must equal the now-proved canonical indexed target and coordinate sum,
+including scale covariance. Then encode and specialize the division/
+closure identities, prove the accepted eta-root/kernel bijection and
+Frobenius law, and finish the integer-division, exceptional source, Atkin
+and fast-controller gates. Parent rounds 15-19 remain open. The unchanged
+published Schoof run has completed twelve of sixteen executions and is
+working on the final curve; a partial resource receipt is not promoted.
+
+
 ## 2026-10-23: Complete actual cyclic-kernel reconstruction over arbitrary fields
 
 `SEAFieldActualKernelRecovery59` proves the entire source ODE/logarithm/

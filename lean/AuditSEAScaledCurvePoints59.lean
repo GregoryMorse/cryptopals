@@ -1,0 +1,14 @@
+import SEAScaledCurvePoints59
+
+#print axioms Cryptopals.SEAScaledCurvePoints59.scale_change_curve
+#print axioms Cryptopals.SEAScaledCurvePoints59.scaled_is_elliptic
+#print axioms Cryptopals.SEAScaledCurvePoints59.cast_point_x
+#print axioms Cryptopals.SEAScaledCurvePoints59.cast_point_y
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_x
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_y
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_nsmul
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_order
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_half
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_half_x
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_half_x_sum
+#print axioms Cryptopals.SEAScaledCurvePoints59.point_scale_half_x_power_sum

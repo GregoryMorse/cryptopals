@@ -26,10 +26,13 @@ The following parts of Schoof's general-prime mathematics are proved:
   argument transfer polynomial identities on actual complex eta
   conjugates to every specialized norm root, including extension-field
   roots. No map from Q into a prime field is used.
-- The canonical j curve and rational x-coordinate scale, exact native
-  E4/E6/discriminant/j formulas and normalized weights. A y-coordinate
-  transport explicitly requires a square root of that scale; a nonsquare
-  scale does not establish a base-field isomorphism.
+- The canonical j curve, exact native source normalizations and genuine
+  point-group isomorphism over a field containing the explicit square
+  root of its rational x-coordinate scale. Exact torsion order, every
+  half-kernel point and its coordinate sum transport. The x-kernel is
+  independent of the chosen square root; no nonsquare base-field
+  isomorphism is assumed. The actual Velu quotient coefficients have the
+  proved scale weights.
 - Concrete guarded rational-expression compilation of the generic native
   eta proposal and modular partials, reciprocal-root derivative, ODE
   reference route, logarithm, exponential and full kernel extraction.
@@ -51,6 +54,17 @@ The following parts of Schoof's general-prime mathematics are proved:
   endpoints pass foundational-only audits, with the combined geometry
   at 3 GiB after actual 2 GiB failures; see the
   [scoped receipt](benchmarks/sea-field-recovery-audit.json).
+- For nonzero source E4/E6, every indexed actual complex quotient now
+  supplies a canonical cyclic kernel computed by the whole ODE host,
+  with no supplied generator, target or successful-recovery premise.
+  Its monicity, degree, annihilation and scalar closure are proved.
+  Conditional transfer preserves the entire source guard product and
+  cancels it only at accepted specialized roots; it does not require
+  eventual acceptance of every analytic conjugate. Separate witness
+  guards retain computations unused by low-degree output cells. All 58
+  endpoints pass foundational-only audits, at 2 GiB for the point/transfer
+  algebra and 3 GiB for combined geometry after actual 2 GiB failures;
+  see the [scoped receipt](benchmarks/sea-canonical-recovery-audit.json).
 - Actual finite-field cyclic x-kernel generator independence, coefficient
   naturality, Frobenius periods, descent iff subgroup stability, and target
   and isogeny descent. Checked accepted Elkies callbacks identify a genuine
@@ -60,13 +74,12 @@ The following parts of Schoof's general-prime mathematics are proved:
 
 The remaining research obligations are specific:
 
-1. Transport the actual complex curves/kernels to the canonical model and
-   identify the eta-selected target and coordinate sum with that genuine
-   quotient. Complete ODE reconstruction now applies over the complex
-   numbers and arbitrary prime-field extensions. Instantiate its cleared
-   division/closure identities in the transfer theorem, then prove the
-   accepted finite-field eta-root/kernel bijection
-   and its Frobenius law.
+1. Identify the literal generic proposal with the proved canonical indexed
+   target and coordinate sum, including scale covariance and its explicit
+   inverse guards. The actual group/kernel transport and complete recovery
+   are now proved. Encode the division/closure identities and instantiate
+   conditional transfer, then prove the accepted finite-field eta-root/
+   kernel bijection and Frobenius law.
 2. Finish the exceptional `dj=0`, denominator rejection and fallback paths,
    direct-convolution/ODE Weierstrass correspondence, general integer
    Newton division acceptance, and accepted/rejected source integration.

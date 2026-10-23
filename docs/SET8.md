@@ -1,5 +1,27 @@
 # Set 8 implementation and proof scope
 
+**Canonical complex recovery and conditional transfer (2026-10-23):**
+The canonical model now has a genuine point-group isomorphism, with
+explicit square root, exact torsion-order preservation and rational
+x-kernel scaling independent of that root choice. Actual Velu targets
+have the proved coefficient scale weights. For nonzero source E4/E6,
+every indexed complex quotient has a canonical host-recovered cyclic
+kernel with proved monicity, degree, annihilation and scalar closure.
+The generator and target are derived from the quotient.
+
+Conditional rational transfer now multiplies each cleared identity by
+the complete source guard product. It cancels that product at accepted
+finite-field roots, including a separate witness for upstream guards
+unused by low-degree outputs. No eventual-all-conjugates-accept premise
+is needed. All 58 endpoints pass focused foundational-only audits, at
+2 GiB for point/transfer algebra and 3 GiB for combined geometry after
+actual memory-limit failures; the
+[scoped receipt](benchmarks/sea-canonical-recovery-audit.json) pins the files.
+The literal generic proposal's equality with this canonical target and
+coordinate sum, instantiation of the division/closure transfer, finite-
+field eta bijection/Frobenius and the later branch/controller gates
+remain open. The updated queue retains those exact obligations.
+
 **Actual cyclic-kernel recovery over arbitrary fields (2026-10-23):**
 The complete ODE, logarithm, exponential and descending extraction now
 recover the actual cyclic kernel over characteristic-zero fields and
@@ -12,7 +34,7 @@ points as roots. All 66 endpoints pass focused foundational-only audits;
 combined geometry uses 3 GiB after actual 2 GiB failures, while finite
 prefix algebra retains 2 GiB. The
 [scoped receipt](benchmarks/sea-field-recovery-audit.json) pins the files.
-The eta-selected canonical-target identification and transfer of these
+The literal eta-proposal identification and transfer of these
 specific identities remain open, followed by the finite-field eta
 bijection/Frobenius law and the branch/controller obligations below.
 
@@ -28,7 +50,7 @@ prime-field extensions. Guarded rational identities on the actual
 complex conjugates transfer to every admissible norm root.
 All 94 endpoints pass foundational-only audits at 2 GiB; the
 [scoped receipt](benchmarks/sea-rational-source-audit.json) pins the files.
-Eta-selected canonical kernel transport, finite-field kernel
+Literal eta-proposal identification, finite-field kernel
 bijection/Frobenius, the `dj=0` branch, direct-convolution/ODE agreement,
 integer Newton division acceptance and the later integrations remain
 open. A nonsquare coordinate scale is not treated as a base-field

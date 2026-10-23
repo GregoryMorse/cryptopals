@@ -1,0 +1,101 @@
+{
+  "recordedAtUtc": "2026-10-23T05:42:50.602215+00:00",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Direct source compilation and exact endpoint axiom audits; not a full Lake/static/generated gate",
+  "passed": true,
+  "theorems": 58,
+  "modules": [
+    {
+      "module": "SEAScaledCurvePoints59",
+      "theorems": 12,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 20.267,
+      "auditSeconds": 18.595,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACanonicalCurveTransport59",
+      "theorems": 14,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 20.136,
+      "auditSeconds": 18.497,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAVeluScaleCovariance59",
+      "theorems": 8,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 62.489,
+      "auditSeconds": 21.692,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEACanonicalKernelRecovery59",
+      "theorems": 3,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 44.156,
+      "auditSeconds": 20.894,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAComplexCanonicalRecovery59",
+      "theorems": 13,
+      "memoryCapMiB": 3072,
+      "memory2048FailureObserved": true,
+      "sourceSeconds": 51.002,
+      "auditSeconds": 23.056,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SEAEtaConditionalTransfer59",
+      "theorems": 8,
+      "memoryCapMiB": 2048,
+      "memory2048FailureObserved": false,
+      "sourceSeconds": 23.727,
+      "auditSeconds": 21.366,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/SEAScaledCurvePoints59.lean": "b7e44ac35456c8ea9bc003a6ad48a35c97380189b77d3eea7186b9342913ff7e",
+    "lean/AuditSEAScaledCurvePoints59.lean": "52266e0f1aa563251b082334d78c2fc1c990cd7494cff11815db207e69ff18e7",
+    "lean/SEACanonicalCurveTransport59.lean": "3286665b4a36a098805d747fa0381be01ac2054102d095e82bb7b451d5cfbaf7",
+    "lean/AuditSEACanonicalCurveTransport59.lean": "383f54f99b55e71e90a096a7be63d906fb9029314da3bee47d4cdfa39e74cf3d",
+    "lean/SEAVeluScaleCovariance59.lean": "9d4b6d2a1a0aafbcd78ea2d439c0ee82541d06109256de62cac6c4c2796ec533",
+    "lean/AuditSEAVeluScaleCovariance59.lean": "e71bb3026b9b170251f7ae5b599fdee2c1510a06985365fec6d4b51df54be0c7",
+    "lean/SEACanonicalKernelRecovery59.lean": "5ee4425f5a340eec80c42e093f350086d3a440804c366ce507281ffae5416795",
+    "lean/AuditSEACanonicalKernelRecovery59.lean": "1b4b16860441e6d0dc78bfa47c6accfb60c085fbd9caf997b514ee1a6a7ab3fc",
+    "lean/SEAComplexCanonicalRecovery59.lean": "2dc8960b0da640338e6b3b53aa0978c892d0a6bf161a29f328530760afe31bb0",
+    "lean/AuditSEAComplexCanonicalRecovery59.lean": "32d75a516b4350a6c231c4eaa5647c8658554edf62bb132fa080133f56adf10c",
+    "lean/SEAEtaConditionalTransfer59.lean": "e7c97bc764e09c6056983f4e3819838be8877060dd1220b42ac759111396cea7",
+    "lean/AuditSEAEtaConditionalTransfer59.lean": "59dcd75d6fdcfde563cecb7d41a822abe04a5bce8781730bba6df6bf5ab87fa3"
+  }
+}

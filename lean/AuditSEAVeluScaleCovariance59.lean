@@ -1,0 +1,10 @@
+import SEAVeluScaleCovariance59
+
+#print axioms Cryptopals.SEAVeluScaleCovariance59.velu_curve_congr
+#print axioms Cryptopals.SEAVeluScaleCovariance59.self_lift_half_x
+#print axioms Cryptopals.SEAVeluScaleCovariance59.self_lift_kernel
+#print axioms Cryptopals.SEAVeluScaleCovariance59.actual_velu_half_sums
+#print axioms Cryptopals.SEAVeluScaleCovariance59.half_x_power_sum_of_equiv
+#print axioms Cryptopals.SEAVeluScaleCovariance59.actual_velu_coefficients_of_scaled_equiv
+#print axioms Cryptopals.SEAVeluScaleCovariance59.actual_velu_coefficients_scale
+#print axioms Cryptopals.SEAVeluScaleCovariance59.actual_canonical_velu_coefficients

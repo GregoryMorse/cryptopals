@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,878 explicit public theorems/lemmas, 16,778 of them
+inventory is 31,936 explicit public theorems/lemmas, 16,836 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 16,903 unique names in total. The remaining declarations
+lists contain 16,961 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -116,167 +116,63 @@ not add rows to the parent-round totals:
    descended smooth target and morphism, exact quotient degree/geometric
    kernel and separability over the base field.
 3. **16b: finite-characteristic eta norm (open, next mathematical gate).**
-   Connect `SEAEtaRelationSpecialization.assembledFiber` to the norm over
-   actual cyclic quotient kernels. In particular discharge `norm` and
-   `kernelFrobenius` in `SEAPrimeKernelEta.kernel_eta_retains_curve_trace`.
-   The complex analytic norm and coefficient specialization alone do not
-   supply reduction of the isogeny interpretation to characteristic `p`.
-   Distinctness is required only on the host's accepted squarefree fibers;
-   repeated/exceptional fibers must follow their explicit rejected branches.
-   **Closed characteristic-zero components, 2026-10-23:**
-   `SEAEtaActualDiscriminant59` proves the actual quotient/source
-   discriminant ratio, its exact source-selected eta exponent and Fricke
-   `ell^12` scaling. `SEAComplexLatticeDistribution59` proves the absolutely
-   convergent lattice-to-finite-coset distribution, and
-   `SEAComplexIndexedDistribution59` identifies those cosets with the actual
-   curve kernel and proves the target's finite Vélu `a4`/`a6` sums. All 29
-   new endpoints pass focused foundational-only audits at 2 GiB. The
-   power/discriminant identity alone does not determine the eta value:
-   **The normalized algebraic quotient identification is also closed:**
-   `SEAVeluCyclicFullSums59` converts the genuine Vélu coefficients to full
-   nonzero-kernel sums; `SEAComplexActualVelu59` proves equality of every
-   indexed complex quotient with that actual algebraic curve and constructs
-   its degree-ell separable isogeny with exact kernel and Vélu pullbacks.
-   Every actual cyclic kernel supplies a root of the computed complex eta
-   fiber and that isogeny. These ten additional endpoints pass
-   foundational-only audits at 3 GiB after a 2 GiB memory-limit failure.
-   `SEAEtaLogDerivative59` now proves the actual ordinary/Fricke eta
-   logarithmic derivatives, their source E2 difference, and the actual
-   affine E2 Ramanujan derivative. `SEAEtaTargetAlgebra59` proves the
-   guarded fourth-weight target algebra, including its exact `ell^4`
-   normalization, over every field of characteristic other than 2 or 3.
-   All fifteen endpoints pass foundational-only audits at 2 GiB.
-   **Closed guarded characteristic-zero fourth-weight bridge:**
-   `SEAEtaPartialCalculus59` proves the actual weighted-partial chain rules;
-   `SEAEtaModularDerivatives59` derives the source E4/E6/discriminant/j
-   derivatives. `SEAEtaGeneratedRelation59` constructs a bivariate relation
-   from the finite trace generator and Newton recurrence and proves its
-   actual eta roots. `SEAEtaImplicitSource59` differentiates that relation,
-   identifies the source E0 with the Ramanujan ratio locally (including its
-   derivative), recovers the source E2 difference, and composes the actual
-   fourth-weight target in `SEAEtaActualFourthTarget59`. Its final generated
-   endpoint has explicit nonvanishing guards, with no assumed root or
-   derivative formula. `SEAEtaSparsePartials59` proves first/second sparse
-   low-first monomial partial evaluation over arbitrary commutative rings.
-   These 45 further endpoints pass foundational-only audits at 2 GiB.
-   **Closed guarded characteristic-zero sixth-weight bridge:**
-   `SEAEtaReciprocalRoot59` identifies the reciprocal eta value itself with
-   the actual target conjugate (ordinary/exceptional interchange) and
-   proves its generated-relation root. `SEAEtaActualSixthTarget59`
-   differentiates that dual relation, proves the exact extra `ell` divisor,
-   and derives the signed sixth-weight output with `ell^-6` normalization.
-   Its final endpoint substitutes the source's explicit f_dot expression.
-   All eleven further endpoints pass foundational-only audits at 2 GiB.
-   **Closed characteristic-zero normalized coefficient/j handoff:**
-   `SEAEtaCurveTarget59` proves the exact period scale `pi^2/3`, the actual
-   source/quotient a4/a6 and discriminants, and the native target-j identity
-   with the exact source exponent `12/sourceS`. Fourth-/sixth-weight scale
-   covariance composes the generated-relation formulas with the genuine
-   quotient's actual a4/a6; the stated nonvanishing guards remain explicit.
-   All fifteen endpoints pass foundational-only audits at 2 GiB.
-   **Closed ordered weight-two distribution:**
-   `SEAComplexOrderedG2Sum59` proves horizontal convergence and absolute
-   summability of the outer G2 rows from their Fourier series.
-   `SEAComplexOrderedP59` splits only the absolutely convergent regularized
-   P sum into those rows. `SEAComplexResidueEquiv59` provides the exact
-   integer residue bijection; `SEAComplexWeightTwoDistribution59` derives
-   the ordinary and exceptional finite P sums. All 24 endpoints pass
-   foundational-only audits at 2 GiB.
-   **The characteristic-zero coordinate-sum bridge is now closed:**
-   `SEAComplexKernelRepresentatives59` proves that the explicit points
-   enumerate every actual quotient-lattice coset and preserves their P
-   values. `SEAComplexKernelCoordinateSum59` transports that sum to all
-   actual curve-kernel x-coordinates, proves the half-kernel factor and
-   monic coefficient sign, and identifies the generic source p1 expression
-   with the genuine half-kernel sum, including the period scale. All twelve
-   endpoints pass foundational-only audits at 2 GiB.
-   **The integral coefficient/norm construction is now explicit:**
-   `SEAEtaCoefficientNaturality59` proves arbitrary-ring coefficient-map
-   compatibility of the manual eta arithmetic. `SEAEtaIntegralTrace59`
-   identifies the actual complex trace coefficients with finite integer
-   j-polynomials. `SEAEtaUniversalNewton59` constructs one integer
-   three-variable relation with the constraint `(ell+1)!*t=1`; its complex
-   fiber is the actual analytic eta norm, and its prime-field evaluation
-   is the same Newton construction when `ell+1<p`. These 31 endpoints pass
-   foundational-only audits at 2 GiB. The Python/C# polynomial-Newton
-   alternative agrees with weighted-series Newton in 28 level/ring cases;
-   243 focused Python tests and 36 complete fast SEA executions pass.
-   **The polynomial-Newton array loop is now connected to that norm:**
-   `SEAEtaPolynomialNewtonLoop59` proves the exact source inner-sum
-   reindexing, the retained degree bounds and every finite array cell. The
-   complete specialized host fiber equals the universal Newton fiber.
-   Its complex version is the actual eta norm, while its admissible
-   prime-field version is the integral specialization. All thirteen
-   endpoints pass foundational-only audits at 2 GiB.
-   **Default weighted-series order is now proved equal, not just tested:**
-   `SEAEtaTraceSeriesIdentity59` proves coefficient uniqueness along the
-   cusp, the entire analytic trace-series identity, and every retained
-   integer/arbitrary-ring target cell. `SEAEtaWeightedPolynomial59` uses
-   homogenization to prove the exact carry shifts and weighted Newton
-   recurrence. `SEAEtaWeightedSource59` proves bounded-prefix refinement,
-   descending extraction, equality of both complete source fibers, the
-   actual complex eta norm, and admissible prime-field specialization.
-   All thirty endpoints pass foundational-only audits at 2 GiB. The
-   checked integer route also agrees whenever its exact divisions accept;
-   general integer-division acceptance is still a separate obligation.
-   **The analytic-to-algebraic transfer mechanism is now proved:**
-   `SEAEtaCuspSeparation59` derives all conjugates' leading constants,
-   their injectivity and norm separability near the cusp.
-   `SEAEtaAlgebraicTransfer59` proves the actual j pole/density and uses
-   monic division to turn identities on those conjugates into polynomial
-   divisibility. `SEAEtaLocalizedNorm59` constructs the monic degree
-   `ell+1` norm over `Z[1/(ell+1)!]`, its injective complex embedding and
-   admissible prime-field maps. Polynomial identities established on the
-   actual complex conjugates therefore hold at every specialized norm
-   root, also over prime-field extensions. All thirty-two endpoints pass
-   foundational-only audits at 2 GiB. This is an actual transfer theorem,
-   but it still needs the specific kernel identities instantiated.
-   **The generic source's rational encoding and guards are now proved:**
-   `SEAEtaCanonicalModel59` proves the canonical j model, rational
-   coordinate scale, exact source discriminant/j and normalized weights;
-   transporting y explicitly requires a square root in an extension.
-   `SEAEtaBivariateNorm59` identifies the localized norm with the exact
-   generated relation used by the source partial derivatives.
-   `SEAEtaRationalExpression59` and `SEAEtaGuardedTransfer59` clear
-   polynomial denominators while preserving every intermediate inverse
-   guard. `SEAElkiesRationalKernel59`, `SEAElkiesRationalGuards59`,
-   `SEAEtaRationalPolynomial59` and `SEAElkiesProposalProgram59` compile
-   the generic native eta proposal, its actual modular partials and dual
-   root, the ODE coefficient route, logarithm, exponential and full
-   descending kernel extraction. Evaluation agrees with the existing
-   field source models; `p>2d+1` discharges the kernel loop's additional
-   inverse guards over every prime-field extension. All 94 endpoints pass
-   foundational-only audits at 2 GiB; see the scoped
-   [audit receipt](benchmarks/sea-rational-source-audit.json).
-   **Closed arbitrary-field actual kernel reconstruction:**
-   `SEAFieldActualKernelRecovery59` proves complete recovery using both
-   host ODE arrays, over characteristic-zero fields and arbitrary
-   prime-field extensions. The source's `p>2d+1` guard discharges every
-   numeric inverse. The finite invariant parameter's two differential
-   errors are explicitly bounded beyond the retained cells; no exact
-   differentiation-commutation or successful-recovery premise is used.
-   `SEAFieldHostKernel59` identifies the entire computed polynomial with
-   the actual cyclic kernel, proves division-polynomial divisibility and
-   the exact nonzero-point subgroup/root equivalence. All 66 endpoints
-   pass foundational-only audits; the finite-prefix algebra uses 2 GiB
-   and combined geometry uses 3 GiB after memory-limit failures. See the
-   [scoped receipt](benchmarks/sea-field-recovery-audit.json).
-   Remaining work inside 16b is now:
-   (i) the generic arithmetic encoding is closed; the `dj=0` proposal
-   and direct-convolution/ODE Weierstrass correspondence remain part of
-   the round-17 branch/source integration;
-   (ii) transport the actual complex curves/kernels to the canonical
-   model and identify the eta-selected target/coordinate sum with the
-   genuine quotient; the complete ODE recovery theorem now applies there.
-   Then instantiate its cleared division/closure identities in the
-   transfer theorem;
-   (iii) prove the accepted finite-field root-to-kernel map is a bijection
-   and respects Frobenius, with exceptional denominators handled by the
-   stated rejection/fallback paths; and
-   (iv) discharge general acceptance of the integer Newton divisions.
-   Transfer the actual kernel interpretation, not only coefficient
-   arithmetic. The accepted/rejected finite-field paths still
-   require their round-17 integration. The parent remains open.
+   Identify `SEAEtaRelationSpecialization.assembledFiber` with the norm over
+   actual cyclic quotient kernels and discharge `norm` and `kernelFrobenius`
+   in `SEAPrimeKernelEta.kernel_eta_retains_curve_trace`. Distinctness is
+   needed only on accepted squarefree fibers; exceptional and rejected
+   fibers must take their stated host branches.
+
+   The completed dependencies are now:
+
+   - The actual complex cyclic quotient, degree/kernel/separability,
+     ordered weight-two and higher-weight distributions, full/half-kernel
+     sums and signs, eta discriminant ratio, implicit/Ramanujan derivatives,
+     reciprocal root and signed fourth-/sixth-weight normalization.
+   - The actual integer trace coefficients, universal Newton norm, and
+     equality of weighted-series and polynomial-first source arrays. The
+     monic norm lives over `Z[1/(ell+1)!]`, with proved complex and admissible
+     prime-field maps. Cusp separation and j density transfer polynomial
+     identities without a map from Q to a prime field.
+   - Exact guarded rational compilation of the generic native proposal,
+     modular partials, ODE arrays, logarithm, exponential and descending
+     extraction: [94-endpoint receipt](benchmarks/sea-rational-source-audit.json).
+   - Complete actual kernel reconstruction over arbitrary fields, using
+     both literal ODE host arrays. Numeric units follow from `p>2d+1`;
+     finite-parameter errors are proved beyond every retained cell. The
+     whole computed polynomial is the actual cyclic kernel and satisfies
+     division and subgroup closure: [66-endpoint receipt](benchmarks/sea-field-recovery-audit.json).
+   - Genuine canonical-model point-group transport, exact torsion order,
+     rational x-kernel scaling independent of the chosen square root, and
+     actual Velu quotient coefficient scaling. For nonzero source E4/E6,
+     every indexed complex quotient now has a canonical host-recovered
+     cyclic kernel, with monicity, degree, annihilation and scalar closure.
+   - Conditional rational transfer with the complete source guard product.
+     Rejected analytic inputs require no acceptance proof; accepted
+     specialized roots cancel the nonzero product. A separate witness
+     retains upstream guards even when a low-degree output does not read
+     those values. These last two items have a
+     [58-endpoint receipt](benchmarks/sea-canonical-recovery-audit.json).
+     Pure transport/transfer uses 2 GiB; combined geometry uses 3 GiB after
+     actual memory-limit failures. The construction history and individual
+     modules are in [the execution ledger](PROGRESS_55_66.md) and
+     [the research scope](RESEARCH_PAPERS.md).
+
+   Remaining work inside 16b, in execution order:
+
+   (i) Identify the literal `genericProposal` field evaluation with the
+   proved canonical indexed target and coordinate sum, including the
+   proposal's scale covariance and all explicit source inverse guards.
+   The curve/group transport and complete recovery are already proved.
+   (ii) Encode the actual division/closure identities and instantiate the
+   conditional transfer theorem at the computed finite-field eta roots.
+   Do not reopen an eventual-all-conjugates-accept guard obligation.
+   (iii) Prove the accepted finite-field root/kernel map is a bijection
+   and commutes with Frobenius; include the round-17 exceptional branches
+   wherever their fibers are accepted. The already proved x-kernel
+   Frobenius and quotient descent do not supply this eta identification.
+   (iv) Discharge general acceptance of the integer Newton divisions.
+   The `dj=0` proposal, direct-convolution/ODE agreement and native branch
+   acceptance/rejection remain round-17 obligations. Parent 16 stays open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.
