@@ -1,0 +1,5 @@
+import SEAEtaTargetAlgebra59
+
+#print axioms Cryptopals.SEAEtaTargetAlgebra59.source_ratio_log_identity
+#print axioms Cryptopals.SEAEtaTargetAlgebra59.fourth_target_correct
+#print axioms Cryptopals.SEAEtaTargetAlgebra59.target_a4_scaling

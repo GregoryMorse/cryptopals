@@ -138,8 +138,17 @@ not add rows to the parent-round totals:
    Every actual cyclic kernel supplies a root of the computed complex eta
    fiber and that isogeny. These ten additional endpoints pass
    foundational-only audits at 3 GiB after a 2 GiB memory-limit failure.
-   Finish the eta derivative target formulas and integral reduction with
-   Frobenius compatibility. The parent remains open.
+   `SEAEtaLogDerivative59` now proves the actual ordinary/Fricke eta
+   logarithmic derivatives, their source E2 difference, and the actual
+   affine E2 Ramanujan derivative. `SEAEtaTargetAlgebra59` proves the
+   guarded fourth-weight target algebra, including its exact `ell^4`
+   normalization, over every field of characteristic other than 2 or 3.
+   All fifteen endpoints pass foundational-only audits at 2 GiB.
+   The source's E0 derivative still needs to be connected from the modular
+   polynomial partials to the Ramanujan quotient derivative used in that
+   algebra. Finish that connection, the sixth-weight/coordinate-sum
+   formulas, and integral reduction with Frobenius compatibility. The
+   parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.

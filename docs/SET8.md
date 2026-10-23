@@ -1,5 +1,16 @@
 # Set 8 implementation and proof scope
 
+**Eta derivative checkpoint (2026-10-23):**
+[`SEAEtaLogDerivative59`](../lean/SEAEtaLogDerivative59.lean) proves the
+actual ordinary/Fricke eta logarithmic derivatives, the source E2
+difference, and the affine E2 Ramanujan derivative.
+[`SEAEtaTargetAlgebra59`](../lean/SEAEtaTargetAlgebra59.lean) proves the
+guarded fourth-weight algebra and its exact `ell^4` normalization over
+fields of characteristic other than 2 or 3. All fifteen endpoints pass
+foundational-only audits at 2 GiB. Connecting the source's modular-partial
+E0 derivative to that algebra, the sixth-weight and coordinate-sum formulas,
+and integral finite-field norm/Frobenius transfer remain open.
+
 **Normalized algebraic quotient (2026-10-23):**
 [`SEAVeluCyclicFullSums59`](../lean/SEAVeluCyclicFullSums59.lean) converts the
 genuine Vélu coefficient theorem to full nonzero-kernel sums.

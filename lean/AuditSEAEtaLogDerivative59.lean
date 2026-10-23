@@ -1,0 +1,14 @@
+import SEAEtaLogDerivative59
+
+#print axioms Cryptopals.SEAEtaLogDerivative59.q_deriv_affine
+#print axioms Cryptopals.SEAEtaLogDerivative59.ramanujan_e2_affine
+#print axioms Cryptopals.SEAEtaLogDerivative59.eta_affine_log_derivative
+#print axioms Cryptopals.SEAEtaLogDerivative59.affine_eta_ratio_q_log_derivative
+#print axioms Cryptopals.SEAEtaLogDerivative59.ordinary_eta_eq_quotient
+#print axioms Cryptopals.SEAEtaLogDerivative59.exceptional_eta_eq_fricke
+#print axioms Cryptopals.SEAEtaLogDerivative59.e2_nat_shift
+#print axioms Cryptopals.SEAEtaLogDerivative59.ordinary_eta_q_log_derivative
+#print axioms Cryptopals.SEAEtaLogDerivative59.exceptional_eta_q_log_derivative
+#print axioms Cryptopals.SEAEtaLogDerivative59.complex_conjugate_agrees
+#print axioms Cryptopals.SEAEtaLogDerivative59.conjugate_q_log_derivative
+#print axioms Cryptopals.SEAEtaLogDerivative59.source_e2_difference

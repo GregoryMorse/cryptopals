@@ -73,6 +73,8 @@ AUDITS = (
     "AuditSEAComplexIndexedDistribution59",
     "AuditSEAVeluCyclicFullSums59",
     "AuditSEAComplexActualVelu59",
+    "AuditSEAEtaLogDerivative59",
+    "AuditSEAEtaTargetAlgebra59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

@@ -1,5 +1,17 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Eta derivative checkpoint (Challenge 59, 2026-10-23).**
+`SEAEtaLogDerivative59` proves actual affine eta logarithmic derivatives,
+ordinary/Fricke conjugate formulas and the source E2 difference, together
+with the actual affine E2 Ramanujan derivative. `SEAEtaTargetAlgebra59`
+proves the guarded fourth-weight target identity and exact `ell^4` scaling
+in fields of characteristic other than 2 or 3. Its derivative is the
+Ramanujan quotient derivative; the implementation obtains E0's derivative
+from modular-polynomial partials, and that connection is still required.
+All fifteen endpoints pass foundational-only audits at 2 GiB. These results
+do not discharge the sixth-weight, coordinate-sum or integral
+finite-characteristic norm/Frobenius obligations.
+
 **Normalized algebraic eta quotients (Challenge 59, 2026-10-23).**
 `SEAVeluCyclicFullSums59` proves the sign-independent half/full-kernel sum
 conversion for the genuine Vélu quotient. `SEAComplexActualVelu59` then

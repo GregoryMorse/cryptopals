@@ -1,5 +1,26 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Actual eta derivatives and guarded fourth-weight algebra
+
+`SEAEtaLogDerivative59` proves actual complex derivatives of affine eta
+ratios, the ordinary and exceptional/Fricke conjugates, and their uniform
+source E2-difference formula. It derives the affine E2 derivative from
+Mathlib's proved Ramanujan formula; no derivative formula is supplied as an
+unproved premise. The upper-half-plane domain and period-shift details are
+discharged in both branches.
+
+`SEAEtaTargetAlgebra59` proves that the guarded host fourth-weight algebra
+has exactly the target's `ell^-4` scaling once E0's derivative is identified
+with its Ramanujan quotient derivative. Multiplying by the host's
+`-3*ell^4` gives the target a4. This algebra holds in every field of
+characteristic other than 2 or 3. It does not yet identify the derivative
+computed from the native modular-polynomial partials with that derivative.
+
+All fifteen public endpoints compile and their focused axiom audits contain
+only foundational axioms at 2 GiB. The source partial-derivative bridge,
+sixth-weight and coordinate-sum formulas, finite-characteristic norm and
+Frobenius transfer remain open; rounds 16–17 are not closed by this stage.
+
 ## 2026-10-23: The complex eta kernels now have genuine normalized algebraic quotients
 
 `SEAVeluCyclicFullSums59` derives a generator from prime subgroup cardinality,
