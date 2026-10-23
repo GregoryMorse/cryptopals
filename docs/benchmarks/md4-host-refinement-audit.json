@@ -1,0 +1,109 @@
+{
+  "recordedAtUtc": "2026-10-23T19:13:20.263216+00:00",
+  "passed": true,
+  "scope": "Focused Challenge 55 algorithmic source and standard-only axiom audit",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theorems": 53,
+  "modules": [
+    {
+      "module": "MD4HostC5Replay55",
+      "theorems": 12,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 6.424,
+      "auditSeconds": 5.814,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostD5Replay55",
+      "theorems": 3,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 5.625,
+      "auditSeconds": 5.772,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostB5Replay55",
+      "theorems": 10,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 6.166,
+      "auditSeconds": 6.259,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostSelector55",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 8.66,
+      "auditSeconds": 6.055,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostEarlyProgram55",
+      "theorems": 5,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 6.098,
+      "auditSeconds": 5.73,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostProgram55",
+      "theorems": 6,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 5.823,
+      "auditSeconds": 5.728,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "MD4HostComplete55",
+      "theorems": 11,
+      "memoryCapMiB": 2048,
+      "sourceSeconds": 9.4,
+      "auditSeconds": 7.298,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "lean/MD4HostC5Replay55.lean": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+    "lean/AuditMD4HostC5Replay55.lean": "44af23072cc2de83a4ef1fda9bea00cd6e2ad72bc29297dc797d19880241bae6",
+    "lean/MD4HostD5Replay55.lean": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+    "lean/AuditMD4HostD5Replay55.lean": "3a64e7689b041f0e2e94f703c76285821d82dfb187b178b8f261cd617c4edd51",
+    "lean/MD4HostB5Replay55.lean": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+    "lean/AuditMD4HostB5Replay55.lean": "06e2ae37cc415e3b32237a6a5f179cecf510750ca457784e6c8fe08b6c2e0635",
+    "lean/MD4HostSelector55.lean": "6e4fe75405b5184416e6e351c47d3333bf4faf36d81f135b782e6ce12660ecd8",
+    "lean/AuditMD4HostSelector55.lean": "e3cfa5569d05cac190cc360a1ff651f52afa143db35d7377e4c69c8aa271b674",
+    "lean/MD4HostEarlyProgram55.lean": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+    "lean/AuditMD4HostEarlyProgram55.lean": "6e317b3b790ad9d81ed9ba02386b2dcfe38856c9f82d49f89e88ef3131ef706c",
+    "lean/MD4HostProgram55.lean": "57dff43db5e031c393f3e4402a8d17bb54f72ab35667fecefe3c06bfdbb7ae42",
+    "lean/AuditMD4HostProgram55.lean": "3663a16fbbecbaeec7430b6f8eccb98b5ae85848a6a5990b7002650b40e26f9c",
+    "lean/MD4HostComplete55.lean": "3034424450ab531b7392dcfcab4e3cf829e1ce8cbd0f4820bbb346480a990000",
+    "lean/AuditMD4HostComplete55.lean": "67ba9de569d4f752ba9e62240f65be6f6a130c8ebcffa325d0016d181b14779c"
+  }
+}

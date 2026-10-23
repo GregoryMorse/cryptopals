@@ -1,0 +1,14 @@
+import MD4HostC5Replay55
+
+#print axioms Cryptopals.MD4HostC5Replay55.second_prefix_shift
+#print axioms Cryptopals.MD4HostC5Replay55.previous_second_from_two
+#print axioms Cryptopals.MD4HostC5Replay55.low_replay_from_guard
+#print axioms Cryptopals.MD4HostC5Replay55.host25_eq_checked
+#print axioms Cryptopals.MD4HostC5Replay55.host26_eq_checked
+#print axioms Cryptopals.MD4HostC5Replay55.m8_replay_unconditional
+#print axioms Cryptopals.MD4HostC5Replay55.host29_eq_model
+#print axioms Cryptopals.MD4HostC5Replay55.host30_eq_model
+#print axioms Cryptopals.MD4HostC5Replay55.m14_bit28_replay
+#print axioms Cryptopals.MD4HostC5Replay55.m14_bit31_replay
+#print axioms Cryptopals.MD4HostC5Replay55.host28_eq_checked
+#print axioms Cryptopals.MD4HostC5Replay55.host31_eq_checked

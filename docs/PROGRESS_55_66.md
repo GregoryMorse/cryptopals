@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: Challenge 55 host refinement and total reliability closed
+
+Rounds 07–08 are closed. Seven new source/audit pairs check 53 endpoints
+at 2 GiB with only foundational axioms. They compose the actual D5/C5/B5
+replay guards, source-shaped early modifier, guard-free A6/D6/C6 sequence,
+reset-based first-match selector and cached second-round state. The cache
+condition is derived from the computed source shields for every trial.
+Manual byte encoding and the independent full path/distinctness/padded-MD4
+checks then compose with the one-based counted outer controller.
+
+The final `MD4HostComplete55.complete_counted_collision` holds for every
+finite sequence of 64-byte starting blocks. The complete wrong-or-no-answer
+event is empty, so the explicit `2^-128` theorem needs no IID or per-attempt
+success premise. The zero-input completion runs the same modifier and
+selector; it does not embed a collision pair. C#'s attempt counter/result
+now use 64 bits, preventing wrap at its maximum 32-bit budget plus one.
+
+The [proof receipt](benchmarks/md4-host-refinement-audit.json) passes. The
+[complete-attempt receipt](benchmarks/md4-host-attempt-parity.json) records
+52 matching Lean/Python/C# results; 33 focused Python tests pass. Generic
+composition and known-value/filter lemmas avoid the expanded crypto-circuit
+reductions in earlier drafts; all final modules fit `-M2048`.
+See [the source/proof map](MD4_HOST_REFINEMENT.md).
+
+The remaining queue has 53 rows: 21 closed, four superseded and 28 open.
+The next ordered parent gate is row 09, Challenge 56. The repository-wide
+generated audit remains open.
+
 ## 2026-10-23: Challenge 59 Schoof and SEA fully closed
 
 All seven Challenge 59 parent rows 13–19 are closed under the agreed

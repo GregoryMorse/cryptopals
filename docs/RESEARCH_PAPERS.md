@@ -1,5 +1,20 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current Challenge 55 source scope (2026-10-23): closed.** The full
+Wang/Naito path implication and corrected source now compose with the actual
+host replay guards, reset selector, derived cached prefix, manual bytes,
+independent full-digest/path verifier and finite outer loop.
+`MD4HostComplete55.complete_counted_collision` returns a collision for every
+finite starting-block prefix, completing with the same modifier on zero
+input. All 53 new source endpoints pass standard-only audits at 2 GiB;
+52 complete host-model attempts match Python and C#. Thus its total modeled
+failure is zero, including exhaustion, independently of the papers' trial
+distribution assumptions. Their `1/4`, `21/1024` and related-trial
+independence statements retain the qualifications in
+[MD4_ERRATA.md](MD4_ERRATA.md); they are not claimed as exact laws of the
+fresh-block sampler. [The full source/proof map](MD4_HOST_REFINEMENT.md)
+states the algorithmic scope and the C# count-boundary correction.
+
 **Current Challenge 59 proof scope (2026-10-23): closed.** All seven
 Schoof/SEA rows 13–19 are discharged under the agreed mathematical and
 algorithmic scope. The complete fast endpoint is

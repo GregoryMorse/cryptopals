@@ -7,6 +7,19 @@ first passing inner trial has index 1 and is a distinct MD4 collision, and
 that the complete modeled search returns a collision for every finite random
 prefix. The paper probability figures below remain historical and conditional.
 
+The Python/C# host connection is now closed too. The final
+[`MD4HostComplete55.complete_counted_collision`](../lean/MD4HostComplete55.lean)
+composes every early guard/replay check, the actual reset selector and its
+derived cache validity, manual bytes, independent path/digest verification
+and one-based outer retry. All 53 endpoints in seven pairs pass at 2 GiB
+with standard-only axiom dependencies. The complete wrong-or-no-answer
+event is empty for every finite supplied starting-block prefix; no IID or
+per-attempt success premise is needed. The C# outer counter/result now use
+64 bits so the `int.MaxValue + 1` completion count cannot wrap.
+See [the precise source/proof map and limits](MD4_HOST_REFINEMENT.md).
+Earlier open host-refinement statements below describe their checkpoints;
+the paper's unproved distribution/independence claims remain conditional.
+
 This ledger separates corrections stated by the authors from errors found while
 implementing the papers. It covers Xiaoyun Wang et al., *Cryptanalysis of the
 Hash Functions MD4 and RIPEMD* ([EUROCRYPT 2005 PDF](https://iacr.org/archive/eurocrypt2005/34940001/34940001.pdf)),

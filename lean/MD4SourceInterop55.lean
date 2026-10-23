@@ -1,4 +1,5 @@
 import MD4SourceStageTrace55
+import MD4HostProgram55
 
 set_option autoImplicit false
 
@@ -40,9 +41,10 @@ def main (args : List String) : IO Unit := do
   let (mode, inputs) := match args with
     | "--stages" :: rest => ("stages", rest)
     | "--attempt" :: rest => ("attempt", rest)
+    | "--host-attempt" :: rest => ("host-attempt", rest)
     | _ => ("prepared", args)
   if inputs.isEmpty then
-    throw (IO.userError "Usage: lean --run MD4SourceInterop55.lean [--stages|--attempt] w0,...,w15 [more blocks]")
+    throw (IO.userError "Usage: lean --run MD4SourceInterop55.lean [--stages|--attempt|--host-attempt] w0,...,w15 [more blocks]")
   for input in inputs do
     match parseBlock input with
     | none => throw (IO.userError "Expected exactly 16 decimal MD4 words")
@@ -54,6 +56,10 @@ def main (args : List String) : IO Unit := do
         else if mode == "attempt" then
           match (Cryptopals.MD4ExecutableSource55.sourceProgram initial).bind
               Cryptopals.MD4NaitoSearch55.checkedSelection with
+          | none => IO.println "none"
+          | some (_, candidate) => IO.println (renderBlock candidate)
+        else if mode == "host-attempt" then
+          match Cryptopals.MD4HostProgram55.rawAttempt initial with
           | none => IO.println "none"
           | some (_, candidate) => IO.println (renderBlock candidate)
         else

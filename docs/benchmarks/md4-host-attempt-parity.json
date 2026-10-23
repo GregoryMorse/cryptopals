@@ -1,0 +1,29 @@
+{
+  "recordedAtUtc": "2026-10-23T19:19:34.699291+00:00",
+  "passed": true,
+  "scope": "Differential host regression; general refinement is proved separately in Lean",
+  "model": "host-guards-and-reset",
+  "inputs": 52,
+  "candidates": 52,
+  "inputSha256": "605112830fe95cc0243e08471a58a90292c55a88dcafbb214017dc8b6c402801",
+  "sourceSha256": {
+    "Python/Set7/md4_collision.py": "c7e1a494677d3db546e5e0e990a6def9173e664f97cf983e730ec81fc436614b",
+    "Python/Set7/md4_first_round_repair.py": "6ac502664502c81ae0f0c6ac97859ed0f85eb6084c44e2e48275f8dcae986a2e",
+    "Python/Set7/md4_path_conditions.py": "cfdef71be8ffd57f9f26e15c5c7dfbac63ecb3de70b100a317152542c39fee29",
+    "Python/Set4/hashes.py": "ac6ec25332ea8f402b69cee1a138a4294497e9ae3a3701d9d396808921378eb9",
+    "CSharp/Set7/Md4CollisionEngine.cs": "8fc70dd2279ebbe9ff9803001a59968c84321b88d6830f1b910f6060c9e6793a",
+    "CSharp/Set7/Md4FirstRoundRepair.cs": "929dc7639c2e50aa9e030eac05262ee9ba6a7337a975f71cc83582803a234016",
+    "CSharp/Set7/Md4SourceInterop.cs": "926a97da8652906472658e59a5717f25901686f0a3d492d98c32d3ea72c2381a",
+    "CSharp/Set7/Solution7_55.cs": "461cf59bf50799b6316f2051e3181b84d5510be384f70c98c5b09448e8088472",
+    "lean/MD4SourceInterop55.lean": "445f94fa3ce7b490b82e4cf50439c9da0296d407e7f1853aa100483a5237966d",
+    "scripts/check_md4_attempt_parity.py": "5ee5bc4aa88bdc02219acf0f205238a85d08d528800485701c2417c3a93d4596",
+    "lean/MD4HostB5Replay55.lean": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+    "lean/MD4HostC5Replay55.lean": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+    "lean/MD4HostComplete55.lean": "3034424450ab531b7392dcfcab4e3cf829e1ce8cbd0f4820bbb346480a990000",
+    "lean/MD4HostD5Replay55.lean": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+    "lean/MD4HostEarlyProgram55.lean": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+    "lean/MD4HostProgram55.lean": "57dff43db5e031c393f3e4402a8d17bb54f72ab35667fecefe3c06bfdbb7ae42",
+    "lean/MD4HostRetry55.lean": "9cd0b1aa2839c8993e3d1a14a8d086aa2f4d973629154e376c26e305049b5d1d",
+    "lean/MD4HostSelector55.lean": "6e4fe75405b5184416e6e351c47d3333bf4faf36d81f135b782e6ce12660ecd8"
+  }
+}

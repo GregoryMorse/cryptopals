@@ -1,0 +1,8 @@
+import MD4HostProgram55
+
+#print axioms Cryptopals.MD4HostProgram55.program_eq_source
+#print axioms Cryptopals.MD4HostProgram55.program_completes
+#print axioms Cryptopals.MD4HostProgram55.every_program_trial_has_actual_cache
+#print axioms Cryptopals.MD4HostProgram55.raw_attempt_eq_selected
+#print axioms Cryptopals.MD4HostProgram55.raw_attempt_is_collision
+#print axioms Cryptopals.MD4HostProgram55.outer_verifier_never_rejects

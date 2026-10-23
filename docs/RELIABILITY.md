@@ -10,6 +10,18 @@ total-failure theorem is conditional on the explicit, empirically supported
 `H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
 are not claimed as proved.
 
+Challenge 55 now has a complete **zero** wrong-or-no-answer theorem for the
+reviewed Python/C# algorithmic route, including the actual host guards,
+cached/reset selector, independent verifier and counted outer loop.
+`MD4HostComplete55` proves completion for every finite sequence of valid
+64-byte starting blocks. The same modifier on zero input supplies the
+verified final attempt, rather than a stored collision pair. Its failure
+event is empty for any distribution of that prefix, so no IID assumption
+or paper-model per-trial success probability enters the `2^-128` bound.
+Both serialization/digest routes remain checked. C#'s widened counter
+also accommodates its largest supported random-attempt budget plus one.
+See [the exact source/proof scope](MD4_HOST_REFINEMENT.md).
+
 Challenge 59's complete manual Schoof and fast SEA counting models now
 have **zero** wrong-order or mathematical no-order probability over prime
 fields and smooth curves. `SEAFastNativeCount59.count_correct` includes

@@ -1,0 +1,8 @@
+import MD4HostSelector55
+
+#print axioms Cryptopals.MD4HostSelector55.restore_trial
+#print axioms Cryptopals.MD4HostSelector55.trial_preserves_second_prefix14
+#print axioms Cryptopals.MD4HostSelector55.cached_second_round_eq_full
+#print axioms Cryptopals.MD4HostSelector55.host_scan_eq_search
+#print axioms Cryptopals.MD4HostSelector55.host_selection_eq_model
+#print axioms Cryptopals.MD4HostSelector55.host_scan_exhausts_iff

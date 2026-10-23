@@ -1,0 +1,5 @@
+import MD4HostD5Replay55
+
+#print axioms Cryptopals.MD4HostD5Replay55.post_from_guard
+#print axioms Cryptopals.MD4HostD5Replay55.host_bit18_eq_model_of_guard
+#print axioms Cryptopals.MD4HostD5Replay55.host_bit18_rejects_iff

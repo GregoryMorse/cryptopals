@@ -6,12 +6,12 @@ named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
 for that fixture, not a general probability theorem. Work in the order below;
 do not treat an optional fast path as the proof of a certified fallback.
-There are **53 rows: 19 closed, 4 superseded, and 30 open** at this checkpoint.
-Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. Challenge 39 is also closed for the default fresh-key source under IID uniform OS bytes and the named published theta estimate; its strong-liar count is now proved. Challenge 47's fixed 256-bit run has a checked complete oracle transcript and zero fixture failure. Challenge 48's fixed 768-bit run now has a certified two-prime CRT/oracle bridge and zero modeled failure. The next open parent row is **07 - Challenge 55**.
+There are **53 rows: 21 closed, 4 superseded, and 28 open** at this checkpoint.
+Challenge 32 is closed for the specified independent-uniform-OS-word virtual timing law, with a Lean total failure bound below 2^-128 and algorithmic Python/C# correspondence. The full-stream SHA-256 fixture replay remains regression evidence, not a Lean exit gate. Challenge 39 is also closed for the default fresh-key source under IID uniform OS bytes and the named published theta estimate; its strong-liar count is now proved. Challenge 47's fixed 256-bit run has a checked complete oracle transcript and zero fixture failure. Challenge 48's fixed 768-bit run now has a certified two-prime CRT/oracle bridge and zero modeled failure. The next open parent row is **09 - Challenge 56**.
 
 The ordered audit treats Challenges 1–54 as complete under its stated
 mathematical proof scope **except** the open refinements below. Challenges
-55–66, except the now-closed Challenge 59, still have open rounds. This is the concise map; the
+55 and 59 are closed; the other challenges from 56 through 66 still have open rounds. This is the concise map; the
 table below gives the exact exit test for each round.
 
 | Challenge or gate | Open rounds | Outstanding work |
@@ -19,13 +19,14 @@ table below gives the exact exit test for each round.
 | 32 | 0 | Closed under the specified virtual timing law; seeded fixtures and HTTP have separate limits. |
 | 39 | 0 | Default fresh-key total failure is below `2^-128` under the stated entropy and theta premises; no strong-liar premise remains. |
 | 47–48 | 0 | Both fixed oracle transcripts and prime/CRT bridges are certified. |
-| 55–56 | 4 | Wang/Naito source and retry refinement; RC4 collection and explicit population-hypothesis budget. |
+| 55 | 0 | Closed: complete Wang/Naito host refinement and finite zero-input completion; zero wrong-or-no-answer probability. |
+| 56 | 2 | RC4 source collection and conditional total-failure budget under the accepted explicit population hypothesis. |
 | 57–58 | 2 | Subgroup and kangaroo/BSGS host refinements. |
 | 59 Schoof/SEA | 0 | Closed: complete manual Schoof and fast SEA, both generation/backends, computed point selection, matching/CRT, finite exact completion and zero mathematical failure. |
 | 60–63 | 9 | Curve attack, duplicate-key, lattice, and polynomial-factorization refinements. |
 | 64–66 | 10 | GCM attacks, fault oracle and historical PARIS256 research route. |
 | Repository and release | 5 | Four generated/full Lean audit rounds and one final cross-language/research release gate. |
-| **Total** | **30** | **Challenge 59 is closed; the earlier Challenge 55 gaps remain open.** |
+| **Total** | **28** | **Challenges 55 and 59 are closed; continue at Challenge 56.** |
 
 The [ordered audit](ORDERED_AUDIT.md) records Challenges 1–54 as complete
 under its *agreed mathematical proof scope*. That is narrower than a claim
@@ -36,9 +37,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 32,558 explicit public theorems/lemmas, 17,458 of them
+inventory is 32,611 explicit public theorems/lemmas, 17,511 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,583 unique names in total. The remaining declarations
+lists contain 17,636 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -66,8 +67,8 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 06b.2 · 48 | **Closed as a reference analysis.** For the historical OpenSSL P, Python/C# retain 80-witness Miller–Rabin and Lean proves `≤2^-160` composite false acceptance under a uniform table law, plus a conditional sampler-abort union below `2^-128`. This does not bound no-answer for that historical key. The active fixed run uses the deterministic Lucas route, so this probabilistic limitation does not enter its guarantee. |
 | 06b.3 · 48 | **Closed 2026-10-22.** A new 384-bit P with `P-1 = 2^51·20230361·134448277·918075907241·4571241419·1436645192047909774592241757085263435024473119044671611813932423` reuses the Q certificate subtree. Lean checks the base-three Lucas witness and both fixture-prime theorems. The deterministic padding seed yields a genuine three-interval, 124,074-query CRT oracle run with zero modeled failure. |
 
-| 07 · 55 | Refine one arbitrary 16-word Python/C# Wang–Naito modifier attempt to [`MD4WangSourceSuccess55.lean`](../lean/MD4WangSourceSuccess55.lean): every skip, guard, correction and rejection must match. [`MD4SourceStageTrace55.lean`](../lean/MD4SourceStageTrace55.lean) proves for every starting block that the 15-stage Lean trace completes, returns exactly the modeled prepared block, and composes with the checked selector to the one-attempt model. All 15 stage blocks match Python and C# on 644 structured/seeded inputs. Six C5 stages and three B5 stages isolate ordered correction bits; each had both unchanged and changed outputs. Fifty-two complete one-attempt outputs also match. C# MD4 serialization is explicitly little-endian, and both hosts' MD4 padding is corrected and checked at block boundaries. [`MD4ExecutableSource55.lean`](../lean/MD4ExecutableSource55.lean) now proves for **every initial block** that its prepared A6 input and checked late stages compute exactly the host guard-free A6/D6/C6 sequence, transporting all four guards from the source stages. [`MD4SourceByteBridge55.lean`](../lean/MD4SourceByteBridge55.lean) proves the arbitrary 64-byte little-endian word formula, both encode/decode directions, and that a byte-level attempted result and its Wang partner are distinct with equal fully padded MD4 digests. Both hosts now load and emit all modifier stages through explicit manual little-endian formulas matching the proved byte bridge, retain native references, and still agree with Lean on all 644 by 15 stage comparisons. The remaining gap is literal Python/C# early correction branches, fallback selector and control-flow correspondence to the Lean model; finite host comparisons remain regression evidence. |
-| 08 · 55 | [`MD4HostRetry55.lean`](../lean/MD4HostRetry55.lean) now proves the source-shaped one-based outer attempt count, collision soundness for every accepted byte result, the exact all-zero 64-byte fallback input, and guaranteed verified completion within `random_attempts + 1`. It uses the byte-level digest theorem from [`MD4SourceByteBridge55.lean`](../lean/MD4SourceByteBridge55.lean) and the certified zero-source result from [`MD4WangTotalSearch55.lean`](../lean/MD4WangTotalSearch55.lean); the focused `-M 2048` axiom audit has standard axioms only. Literal Python/C# early correction, fallback-selector and independent outer-verifier control-flow correspondence remain to prove. An actual per-attempt Wang probability is **not** required for the modeled zero-exhaustion guarantee. Reconcile the stale Challenge 55 row in the ordered audit and the Wang/Naito errata. |
+| 07 · 55 | **Closed 2026-10-23 under the agreed algorithmic scope.** `MD4HostC5Replay55`, `MD4HostD5Replay55` and `MD4HostB5Replay55` derive every early post-edit replay and target check. `MD4HostEarlyProgram55` and `MD4HostProgram55.program_eq_source` compose the actual ordered host branches with the proved late A6/D6/C6 sequence for every initial block. `MD4HostSelector55` proves reset and exact first-match/exhaustion behavior; `every_program_trial_has_actual_cache` derives the full cached second-round state from the computed source shields. Manual bytes and the independent path/full-digest verifier compose in `MD4HostComplete55`. All 53 endpoints pass foundational-only audits at `-M2048`; 52 complete new host-model attempts match Python/C#, and 33 focused Python tests pass. See [the source/proof map](MD4_HOST_REFINEMENT.md). |
+| 08 · 55 | **Closed 2026-10-23.** `MD4HostComplete55.complete_counted_collision` instantiates the actual host attempt and independent byte verifier in the counted outer loop. For every finite random-block prefix it returns a distinct padded-MD4 collision within `random_attempts+1`, using the same modifier on literal zero input for completion. Wrong and no-answer events are empty, with an explicit probability bound at most `2^-128` for any prefix law. No per-attempt Wang/Naito success or IID premise is needed. C# now uses a 64-bit loop counter/result and widened completion ordinal; Lean proves the count fits even at its maximum signed 32-bit budget. The ordered audit, research scope and [paper errata](MD4_ERRATA.md) are reconciled; the papers' distribution claims remain explicitly conditional. |
 | 09 · 56 | Refine the actual Python/C# fresh-key collection, histogram arrays, first-maximum selection, integer margin guards, cookie XOR and rejection path to the conditional Lean total-search theorem. Check the complete cached fresh-calibration/attack/validation receipts. |
 | 10 · 56 | Publish the exact `H_RC4` uniform-key population-moment hypothesis and the complete wrong-answer **plus calibration-rejection/exhaustion** allocation at `≤2^-128`, with source keys, sample count and finite-resource assumptions explicit. The user has accepted this as a *hypothesis*, not an axiom or a proved RC4 law; a cached empirical pass cannot discharge it. No exhaustive keyspace run is scheduled. |
 | 11 · 57 | Connect exact subgroup order, finite MAC scan, CRT and scalar verification to the manual host loops and byte/tag representation. Retain the explicit ideal-HMAC assumption for the `<2^-128` tag-collision budget; mathematical scan exhaustion is already zero under distinct tags. |

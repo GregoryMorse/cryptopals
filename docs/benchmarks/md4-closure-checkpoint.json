@@ -1,0 +1,37 @@
+{
+  "recordedAtUtc": "2026-10-23T19:24:00.647777+00:00",
+  "passed": true,
+  "scope": "Challenge 55 algorithmic host refinement and total mathematical completion; not full repository-generated auditing",
+  "leanToolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theorems": 53,
+  "sourceAuditPairs": 7,
+  "memoryCapMiB": 2048,
+  "pythonFocusedTests": 33,
+  "completeLeanPythonCSharpAttempts": 52,
+  "csharpSet7ChecksPassed": true,
+  "csharpAttemptCounterBits": 64,
+  "largestCsharpRandomBudget": 2147483647,
+  "largestCsharpCompletionOrdinal": 2147483648,
+  "modeledFailureProbability": "0",
+  "iidOrPerAttemptSuccessPremiseRequired": false,
+  "proofReceipt": "md4-host-refinement-audit.json",
+  "hostReceipt": "md4-host-attempt-parity.json",
+  "globalInventory": {
+    "publicDeclarations": 32611,
+    "staticPublicMatches": 17511,
+    "uniqueStaticNames": 17636,
+    "missingStaticListings": 15100,
+    "generatedBatchesRequired": 115,
+    "redundantStaticListings": 189,
+    "localLeanFilesScanned": 9798,
+    "unprovedMarkersFound": false,
+    "fullGeneratedAuditPassed": false
+  },
+  "remainingQueue": {
+    "totalRows": 53,
+    "closed": 21,
+    "superseded": 4,
+    "open": 28,
+    "nextParentRow": "09 - Challenge 56"
+  }
+}

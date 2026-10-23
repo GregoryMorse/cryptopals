@@ -1,0 +1,13 @@
+import MD4HostComplete55
+
+#print axioms Cryptopals.MD4HostComplete55.raw_word_attempt_eq_model
+#print axioms Cryptopals.MD4HostComplete55.raw_bytes_eq_model
+#print axioms Cryptopals.MD4HostComplete55.computed_candidate_passes_independent_check
+#print axioms Cryptopals.MD4HostComplete55.verified_bytes_eq_model
+#print axioms Cryptopals.MD4HostComplete55.complete_eq_model
+#print axioms Cryptopals.MD4HostComplete55.complete_counted_collision
+#print axioms Cryptopals.MD4HostComplete55.native_count_fits_int64
+#print axioms Cryptopals.MD4HostComplete55.no_wrong_or_exhaustion
+#print axioms Cryptopals.MD4HostComplete55.failure_event_empty
+#print axioms Cryptopals.MD4HostComplete55.failure_probability_zero
+#print axioms Cryptopals.MD4HostComplete55.engineering_failure_bound

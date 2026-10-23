@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **32,558 explicit public theorem and lemma declarations**
+2026-10-23 found **32,611 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,583 unique names, of which 17,458
+The existing `Audit*.lean` files list 17,636 unique names, of which 17,511
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,784 local Lean files, including the copied
+The inventory also scans 9,798 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,20 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The final Challenge 59 controller checkpoint checks 68 endpoints in eleven
+The latest Challenge 55 checkpoint closes the host-refinement and complete
+retry gates with 53 endpoints in seven source/audit pairs, all at 2 GiB.
+The [focused receipt](benchmarks/md4-host-refinement-audit.json) checks every
+new public theorem and its transitive foundational-only dependencies.
+Actual replay guards, derived source-cache validity, byte-level independent
+verification and the counted deterministic completion are composed for
+every finite valid starting-block prefix, with zero wrong-or-no-answer
+probability. The [source/proof map](MD4_HOST_REFINEMENT.md) states the
+algorithmic scope. The corrected C# 64-bit counter handles its maximum
+random budget plus one. Complete-attempt parity (52 inputs), 33 focused
+Python tests and C# Set 7 checks pass. The full generated repository gate
+remains open.
+
+The preceding final Challenge 59 controller checkpoint checks 68 endpoints in eleven
 source/audit pairs: [27 arithmetic endpoints](benchmarks/sea-controller-core-audit.json)
 at 2 GiB and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json)
 at 3 GiB inherited from their geometry imports. Every transitive dependency

@@ -3,7 +3,7 @@ using Cryptopals.Set4;
 
 namespace Cryptopals.Set7;
 
-public sealed record Md4Collision(byte[] Left, byte[] Right, byte[] Digest, int Attempts);
+public sealed record Md4Collision(byte[] Left, byte[] Right, byte[] Digest, long Attempts);
 public sealed record Md4Result(Md4Collision Generated, byte[] WangVectorDigest,
     byte[] NaitoVectorDigest, uint[] WangCompressionState, uint[] NaitoCompressionState,
     int WangIidAttempts128, int CorrectedIidAttempts128);
@@ -109,7 +109,7 @@ public static class Solution7_55
             throw new ArgumentException("Collision search needs a nonnegative random-attempt budget.");
         IEntropy source = entropy ?? new SecureEntropy();
 
-        Md4Collision? Verify(byte[]? candidate, int attempt)
+        Md4Collision? Verify(byte[]? candidate, long attempt)
         {
             if (candidate is null) return null;
             uint[] words = manualDigest
@@ -127,7 +127,7 @@ public static class Solution7_55
             return null;
         }
 
-        for (int attempt = 1; attempt <= limit; attempt++)
+        for (long attempt = 1; attempt <= limit; attempt++)
         {
             Md4Collision? result = Verify(
                 Md4CollisionEngine.WangsAttack(source.Bytes(64), true, true), attempt);
@@ -136,7 +136,7 @@ public static class Solution7_55
 
         // Lean certifies this trivial input reaches a collision via mask 1.
         Md4Collision? completion = Verify(
-            Md4CollisionEngine.WangsAttack(new byte[64], true, true), limit + 1);
+            Md4CollisionEngine.WangsAttack(new byte[64], true, true), (long)limit + 1);
         return completion ?? throw new InvalidOperationException(
             "Certified zero-block MD4 completion failed.");
     }

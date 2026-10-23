@@ -1,0 +1,12 @@
+import MD4HostB5Replay55
+
+#print axioms Cryptopals.MD4HostB5Replay55.tail_replay_from_rejoined_states
+#print axioms Cryptopals.MD4HostB5Replay55.bit_flip_mask_nonzero
+#print axioms Cryptopals.MD4HostB5Replay55.b3_replayed28
+#print axioms Cryptopals.MD4HostB5Replay55.b3_replayed31
+#print axioms Cryptopals.MD4HostB5Replay55.post28_from_guard
+#print axioms Cryptopals.MD4HostB5Replay55.post29_from_guard
+#print axioms Cryptopals.MD4HostB5Replay55.post31_from_guard
+#print axioms Cryptopals.MD4HostB5Replay55.host28_eq_checked
+#print axioms Cryptopals.MD4HostB5Replay55.host29_eq_checked
+#print axioms Cryptopals.MD4HostB5Replay55.host31_eq_checked
