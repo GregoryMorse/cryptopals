@@ -92,12 +92,18 @@ The following parts of Schoof's general-prime mathematics are proved:
   denominators in the initial cells. All 16 endpoints pass at 2 GiB;
   `p>2d+1` discharges every denominator in prime-field extensions:
   [receipt](benchmarks/sea-weierstrass-convolution-audit.json).
+- Acceptance of the compiled b-output supplies eleven actual native
+  nonzero stage values. The complete stage interpreter preserves values;
+  target fourth/delta weights and j invariance are proved. These seven
+  endpoints pass foundational-only audits at 2 GiB:
+  [receipt](benchmarks/sea-native-guard-audit.json). Matching the native
+  stages to the analytic guards at norm roots is still required.
 
 The remaining research obligations are specific:
 
 1. Encode the now-proved literal kernel division/closure identities and
-   instantiate conditional transfer. Derive their explicit nonzero
-   premises from the complete retained source guard witness. Then prove
+   instantiate conditional transfer. The retained source witness now
+   supplies native nonzeros; identify them with the analytic guards. Then prove
    the accepted finite-field eta-root/kernel bijection and Frobenius law.
 2. Finish the exceptional branch's sign/square-root completeness,
    denominator rejection and fallback paths,

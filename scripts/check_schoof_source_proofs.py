@@ -132,6 +132,7 @@ AUDITS = (
     "AuditSEAEtaLiteralProposal59",
     "AuditSEACanonicalLiteralKernel59",
     "AuditSEAWeierstrassConvolution59",
+    "AuditSEAElkiesProposalGuards59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

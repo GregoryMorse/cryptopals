@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-23 found **31,985 explicit public theorem and lemma declarations**
+2026-10-23 found **31,992 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,010 unique names, of which 16,885
+The existing `Audit*.lean` files list 17,017 unique names, of which 16,892
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,534 local Lean files, including the copied
+The inventory also scans 9,536 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -43,7 +43,13 @@ public theorem endpoints against the standard foundational axioms
 those endpoints are checked transitively. The lexical scan covers private
 declarations that are otherwise not named in generated batches.
 
-The latest Challenge 59 checkpoint checks 22 endpoints for the literal
+The latest Challenge 59 checkpoint checks seven native-stage/guard
+endpoints at 2 GiB, with foundational-only dependencies. Its
+[receipt](benchmarks/sea-native-guard-audit.json) pins the source/audit pair.
+It derives eleven native nonzeros from compiled b-output acceptance,
+without claiming their remaining analytic specialization identification.
+
+The preceding checkpoint checks 22 endpoints for the literal
 generic proposal, field scaling and actual canonical kernel, plus 16
 for direct-convolution/ODE agreement and complete kernel-coefficient
 agreement. The [literal proposal receipt](benchmarks/sea-literal-proposal-audit.json)

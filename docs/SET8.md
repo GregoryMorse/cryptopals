@@ -1,5 +1,17 @@
 # Set 8 implementation and proof scope
 
+Checkpoints are newest first. The current remaining obligations are in
+[the gap queue](REMAINING_GAPS.md); earlier notes retain their dated scope.
+
+**Native inverse guards (2026-10-23):** Acceptance of the compiled
+generic b-output now supplies eleven native nonzeros, including the
+source weighted partials, difference/ratio, target E4/j/delta, dual partial
+and eta root. The stage interpreter is exact; target fourth/delta weight
+covariance and j invariance are proved. All seven endpoints pass at 2 GiB
+with foundational-only dependencies in the
+[receipt](benchmarks/sea-native-guard-audit.json). Instantiating the
+corresponding analytic guards remains part of finite-field transfer.
+
 **Literal proposal and default coefficient route (2026-10-23):** The
 literal generic eta program now returns the actual indexed complex
 quotient, coordinate sum and signed sixth-weight coefficient under its

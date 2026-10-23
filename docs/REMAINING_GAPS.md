@@ -36,9 +36,9 @@ theorems: Challenges 6, 19–20, 22, 24, 38, 50–51, and 53–54 use fixed
 challenge inputs, explicit signal/coverage premises, or complete candidate
 sets. The earlier audit itself identifies the actionable exceptions below.
 The last full repository-wide axiom gate is **not** green: the current
-inventory is 31,985 explicit public theorems/lemmas, 16,885 of them
+inventory is 31,992 explicit public theorems/lemmas, 16,892 of them
 statically listed and 15,100 requiring 115 generated batches. The static
-lists contain 17,010 unique names in total. The remaining declarations
+lists contain 17,017 unique names in total. The remaining declarations
 are present in Lean source, not
 missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 
@@ -169,14 +169,19 @@ not add rows to the parent-round totals:
      the separate `-a/5`, `-b/7` bases. Every resulting kernel coefficient
      is identical, including over prime-field extensions with `p>2d+1`:
      [16-endpoint receipt](benchmarks/sea-weierstrass-convolution-audit.json).
+   - Acceptance of the compiled generic b-output now supplies eleven
+     concrete nonzero native stage values, including dg/dj, the difference,
+     ratio, target E4/j/delta, dual partial and eta root. Exact stage
+     interpretation, fourth/delta weight covariance and target-j invariance
+     are proved: [7-endpoint receipt](benchmarks/sea-native-guard-audit.json).
 
    Remaining work inside 16b, in execution order:
 
    (i) Encode the actual division/closure identities and instantiate the
    conditional transfer theorem at the computed finite-field eta roots.
-   Derive the analytic branch's explicit nonzero conditions from the
-   retained complete source witness; those guards are still premises
-   of the now-proved literal proposal theorem.
+   The retained witness now supplies the native stage nonzeros. Identify
+   those stage values with the corresponding analytic quantities to
+   instantiate the literal proposal theorem's remaining analytic guards.
    Do not reopen an eventual-all-conjugates-accept guard obligation.
    (ii) Prove the accepted finite-field root/kernel map is a bijection
    and commutes with Frobenius; include the round-17 exceptional branches
