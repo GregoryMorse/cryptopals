@@ -1,0 +1,6 @@
+import SEAVeluCyclicFullSums59
+
+#print axioms Cryptopals.SEAVeluCyclicFullSums59.generator_of_prime_card
+#print axioms Cryptopals.SEAVeluCyclicFullSums59.cyclic_nonzero_sum
+#print axioms Cryptopals.SEAVeluCyclicFullSums59.actual_velu_curve_eq_full_sum_target
+#print axioms Cryptopals.SEAVeluCyclicFullSums59.actual_velu_curve_eq_prime_full_sum_target

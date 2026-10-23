@@ -130,8 +130,16 @@ not add rows to the parent-round totals:
    curve kernel and proves the target's finite Vélu `a4`/`a6` sums. All 29
    new endpoints pass focused foundational-only audits at 2 GiB. The
    power/discriminant identity alone does not determine the eta value:
-   finish the normalized algebraic quotient/eta-target identification and
-   integral reduction with Frobenius compatibility. The parent remains open.
+   **The normalized algebraic quotient identification is also closed:**
+   `SEAVeluCyclicFullSums59` converts the genuine Vélu coefficients to full
+   nonzero-kernel sums; `SEAComplexActualVelu59` proves equality of every
+   indexed complex quotient with that actual algebraic curve and constructs
+   its degree-ell separable isogeny with exact kernel and Vélu pullbacks.
+   Every actual cyclic kernel supplies a root of the computed complex eta
+   fiber and that isogeny. These ten additional endpoints pass
+   foundational-only audits at 3 GiB after a 2 GiB memory-limit failure.
+   Finish the eta derivative target formulas and integral reduction with
+   Frobenius compatibility. The parent remains open.
 4. **17a: signed kernel geometry (closed).** Rational kernels, including
    those without rational generators, give the signed eigenvalue/trace law;
    the checked accepted retry identifies a genuine descended-target quotient.

@@ -71,6 +71,8 @@ AUDITS = (
     "AuditSEAEtaActualDiscriminant59",
     "AuditSEAComplexLatticeDistribution59",
     "AuditSEAComplexIndexedDistribution59",
+    "AuditSEAVeluCyclicFullSums59",
+    "AuditSEAComplexActualVelu59",
     "AuditSEAElkiesDescendedSource59",
     "AuditSet8SEAElkiesKernelIdentification",
     "AuditSet8SEAElkiesNormalizedQuotient",

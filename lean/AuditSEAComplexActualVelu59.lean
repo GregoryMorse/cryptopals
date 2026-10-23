@@ -1,0 +1,8 @@
+import SEAComplexActualVelu59
+
+#print axioms Cryptopals.SEAComplexActualVelu59.base_change_self_nonzero_sum
+#print axioms Cryptopals.SEAComplexActualVelu59.indexed_lifted_kernel_card
+#print axioms Cryptopals.SEAComplexActualVelu59.quotient_curve_eq_actual_velu
+#print axioms Cryptopals.SEAComplexActualVelu59.eta_power_eq_actual_velu_discriminant
+#print axioms Cryptopals.SEAComplexActualVelu59.indexed_algebraic_isogeny
+#print axioms Cryptopals.SEAComplexActualVelu59.every_kernel_has_eta_root_and_actual_isogeny

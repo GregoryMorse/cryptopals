@@ -1,5 +1,20 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Normalized algebraic eta quotients (Challenge 59, 2026-10-23).**
+`SEAVeluCyclicFullSums59` proves the sign-independent half/full-kernel sum
+conversion for the genuine Vélu quotient. `SEAComplexActualVelu59` then
+identifies each odd prime-index analytic quotient curve with the actual
+algebraic Vélu curve by equality of normalized coefficients. It constructs
+the degree-ell separable isogeny, its exact geometric kernel and normalized
+Vélu coordinate pullbacks. Its all-kernel endpoint gives every actual cyclic
+source kernel a root of the computed complex eta fiber and that genuine
+isogeny, together with the discriminant ratio. Ten new endpoints pass
+foundational-only axiom audits at 3 GiB after a 2 GiB import-limit failure.
+The characteristic-zero algebraic quotient connection is now proved;
+the eta derivative target formulas and integral reduction to the finite-field
+norm/Frobenius statement are still open. The pinned Mathlib Ramanujan formulas
+prove the E2/E4/E6 differential identities needed for the former.
+
 **SEA normalization/distribution (Challenge 59, 2026-10-23).**
 `SEAEtaActualDiscriminant59` proves the exact characteristic-zero identity
 `etaConjugate^gcd(12,ell-1) = Delta(quotient)/Delta(source)` for all indexed

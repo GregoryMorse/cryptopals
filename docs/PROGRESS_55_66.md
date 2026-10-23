@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-23: The complex eta kernels now have genuine normalized algebraic quotients
+
+`SEAVeluCyclicFullSums59` derives a generator from prime subgroup cardinality,
+proves the exact nonzero/half-kernel sum identity, and converts the existing
+genuine Vélu coefficient theorem to full-kernel sums in characteristic zero.
+Both formulas are independent of the generator's sign and orientation.
+
+`SEAComplexActualVelu59` transports those sums through actual curve base
+change and proves that every odd prime-index analytic quotient curve is
+**equal** to the algebraic Vélu curve; no unspecified differential scaling
+or same-j isomorphism is substituted for equality. It constructs the
+algebraic isogeny with exact degree/kernel, separability and actual Vélu x/y
+pullbacks. For every actual cyclic source-curve kernel, its final theorem
+provides a root of the computed complex eta fiber and such an isogeny, with
+the eta power equal to that quotient's discriminant ratio.
+
+All ten new public theorem endpoints compile and their two focused axiom
+audits have only foundational axioms. These composed modules require 3 GiB
+after the full-sum import exceeded the 2 GiB cap. Lake and the focused source
+audit register them. Fresh host validation includes 36 complete fast SEA
+executions with identical Python/C# results and control metadata, including
+the 31-bit field, and all 119 focused SEA Python tests passing.
+
+This closes the normalized **characteristic-zero algebraic quotient**
+connection, strengthening the prior analytic group-homomorphism result.
+The eta-selected derivative target formulas and integral specialization to
+the finite-characteristic kernel norm/Frobenius action remain separate open
+obligations. Mathlib's pinned `RamanujanFormula` contains the proved E2/E4/E6
+differential identities needed for the derivative-target step.
+
 ## 2026-10-23: Actual eta discriminants and finite lattice/kernel distribution
 
 `SEAEtaActualDiscriminant59` proves that each analytic eta conjugate to

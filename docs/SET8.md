@@ -1,5 +1,17 @@
 # Set 8 implementation and proof scope
 
+**Normalized algebraic quotient (2026-10-23):**
+[`SEAVeluCyclicFullSums59`](../lean/SEAVeluCyclicFullSums59.lean) converts the
+genuine Vélu coefficient theorem to full nonzero-kernel sums.
+[`SEAComplexActualVelu59`](../lean/SEAComplexActualVelu59.lean) proves exact
+equality of every odd prime-index analytic quotient curve with that
+algebraic curve and constructs the separable degree-ell isogeny with exact
+kernel and Vélu coordinate pullbacks. Every actual cyclic kernel supplies
+a root of the computed complex eta fiber and that isogeny. Ten endpoints
+pass foundational-only audits at 3 GiB after a 2 GiB memory-limit failure.
+The eta derivative target formulas and integral finite-field
+specialization/Frobenius connection remain open.
+
 **Eta quotient normalization (2026-10-23):**
 [`SEAEtaActualDiscriminant59`](../lean/SEAEtaActualDiscriminant59.lean)
 proves the actual indexed quotient/source discriminant ratio to the exact
