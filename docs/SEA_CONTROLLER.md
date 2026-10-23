@@ -107,3 +107,26 @@ Evidence is recorded separately from those general theorems:
 
 The full repository-wide generated axiom gate remains a separate open
 task. These focused receipts do not certify unrelated challenge modules.
+
+## Reproducing the closure checks
+
+The focused proof gate checks Lake freshness before auditing the exact
+theorem list. Its refresh mode builds stale dependencies with one compiler
+at a time; it does not bypass the freshness check or permit extra axioms:
+
+```console
+python scripts/check_schoof_source_proofs.py --refresh
+```
+
+The source tests and independent complete fast counts are separate checks:
+
+```console
+python -m pytest tests/test_sea_small_prime.py tests/test_sea_count.py tests/test_sea_elkies.py tests/test_sea_atkin.py -q
+python scripts/check_sea_count_routes.py
+python scripts/check_sea_count_routes.py --published
+```
+
+The published fast command checks four independently certified 128-bit
+curves in both generation modes and both languages. The sixteen slower
+complete Schoof executions remain in their source- and assembly-pinned
+receipt; rerunning the fast checks preserves that assembly.

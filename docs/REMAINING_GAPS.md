@@ -108,6 +108,13 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 Challenge 59 is closed in all seven parent rows (13-19). The completed
 subgates do not add rows to the totals above:
 
+Reproduce its focused build/axiom gate with
+`python scripts/check_schoof_source_proofs.py --refresh`. This refreshes
+stale Lake targets serially, then checks all 1,632 exact endpoints from
+233 audit files and the additional split-termination namespace. The
+[combined receipt](benchmarks/schoof-source-audit.json) records the actual
+completed gate; the command also prints build and audit progress.
+
 | Subgate | Completed result and evidence |
 |---|---|
 | 15a: complete Schoof/resource receipt | Sixteen complete published Python/C# counts, source/assembly pins, independent order certificates and finite source budgets: [receipt](benchmarks/schoof-published-host-routes.json). |

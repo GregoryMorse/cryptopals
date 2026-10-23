@@ -4,6 +4,7 @@ Includes the four published counter-result theorems. It does not replace
 the full repository coverage audit or separate numerical per-prime replay.
 It requires current Lake artifacts, and never launches
 a parallel stale-dependency rebuild.
+Use --refresh to update stale targets serially before the audit.
 """
 
 from __future__ import annotations
@@ -14,12 +15,13 @@ import os
 import re
 import subprocess
 import tempfile
+import tomllib
 from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
 
 from _common import ROOT, entrypoint
-from build_lean_serial import invoke, lake_path
+from build_lean_serial import build_frontiers, invoke, lake_path
 from check_proofs import ALLOWED_AXIOMS, DEPENDENCIES
 
 # The combined geometry/report import load exceeds 2048 MiB. The memo core
@@ -272,20 +274,30 @@ def main() -> None:
         default=DEFAULT_MEMORY_MIB,
         help="per-compiler limit; defaults to the measured combined-audit requirement",
     )
-    memory = parser.parse_args().memory_mib
+    parser.add_argument(
+        "--refresh",
+        action="store_true",
+        help="refresh stale focused Lake targets with one compiler at a time",
+    )
+    options = parser.parse_args()
+    memory = options.memory_mib
     if memory <= 0:
         parser.error("--memory-mib must be positive")
     lean = ROOT / "lean"
     lake = lake_path(None)
-    current = invoke(lake, list(AUDITS), check_only=True)
-    if current.returncode:
-        raise RuntimeError(
-            "Focused artifacts are stale. First run: "
-            "python scripts/build_lean_serial.py "
-            + " ".join(AUDITS)
-            + "\n"
-            + (current.stdout + current.stderr)[-2000:]
-        )
+    print(f"CHECK Lake freshness for {len(AUDITS)} focused audit targets", flush=True)
+    if options.refresh:
+        config = tomllib.loads((lean / "lakefile.toml").read_text(encoding="utf-8"))
+        registered = {entry["name"] for entry in config["lean_lib"]}
+        build_frontiers(lake, list(AUDITS), registered)
+    else:
+        current = invoke(lake, list(AUDITS), check_only=True)
+        if current.returncode:
+            raise RuntimeError(
+                "Focused artifacts are stale. Run: "
+                "python scripts/check_schoof_source_proofs.py --refresh\n"
+                + (current.stdout + current.stderr)[-2000:]
+            )
 
     expected, imports, arts = [], [], {}
     for name in AUDITS:
@@ -317,6 +329,10 @@ def main() -> None:
         )
     )
     compiler = Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")
+    print(
+        f"AUDIT {len(expected)} exact theorem dependencies at -M{memory}",
+        flush=True,
+    )
     with tempfile.TemporaryDirectory(
         prefix="schoof-source-audit-", dir=output
     ) as temporary:
@@ -363,6 +379,7 @@ def main() -> None:
         "recordedAtUtc": datetime.now(UTC).isoformat(),
         "toolchain": (lean / "lean-toolchain").read_text(encoding="utf-8").strip(),
         "theorems": len(found),
+        "lakeFreshnessChecked": True,
         "memoryCapMiB": memory,
         "allowedAxioms": sorted(ALLOWED_AXIOMS),
         "passed": True,
