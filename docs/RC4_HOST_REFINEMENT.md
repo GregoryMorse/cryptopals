@@ -99,3 +99,15 @@ separate generated configuration. This avoids the full repository's
 thousands of unrelated registrations during each metadata probe. It still
 requires a fresh Lake build and exact axiom audit. The full repository-wide
 generated audit remains its separate release gate.
+
+For the large Linux host, `prepare_rc4_host_remote.py` produces a
+source-only closure and a separately hashed parallel configuration.
+Independent L1 chunks import their arithmetic core directly; their
+collector explicitly imports every chunk. The ordinary local Lake
+configuration retains the former conservative sequence through `needs`.
+The remote configuration relaxes only declared numerical-certificate
+scheduling edges and builds every closure module explicitly, including
+the boundary audit. Source imports, compiler options, roots, globs and
+other requirements remain intact. A 32-slot compiler wrapper bounds
+concurrency. These scheduling changes do not change any numerical proof
+body, theorem statement or population hypothesis.

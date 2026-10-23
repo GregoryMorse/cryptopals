@@ -1,0 +1,436 @@
+{
+  "passed": true,
+  "baselineCommit": "5d0eee7",
+  "scope": "Import/scheduling-only comparison, not the clean build or combined axiom receipt. Numerical proof bodies and all 102 expected endpoints are unchanged.",
+  "numericalChunks": {
+    "lean/RC4L1Z16Chunk00.lean": {
+      "sourceSha256": "c80e22a09b34b5b91f46b2aa2536f77cf72a98f95b4c7089e5b333c3bbe8e89a",
+      "unchangedProofBodySha256": "0b39daccfb716b1e7aea5e9f1e631f3447e05a2953ea3eaa922fde95c0c65ded"
+    },
+    "lean/RC4L1Z16Chunk10.lean": {
+      "sourceSha256": "633dbaea7160a07103cdb022e13e8b6cc084514123b472af58228a2d83332fbc",
+      "unchangedProofBodySha256": "a405ea59b04058596ffe5bde668bf400a04ac123fcd695614ac174c381d3bf21"
+    },
+    "lean/RC4L1Z16Chunk20.lean": {
+      "sourceSha256": "2370ab53d1384182ff0b77d597c42d35912bcf92a470ab87ffa429c8c88bbc21",
+      "unchangedProofBodySha256": "ba8a7b47a0633cb8b895e741c9456651ac7717d53d15bf77fdef52ffac2937b0"
+    },
+    "lean/RC4L1Z16Chunk30.lean": {
+      "sourceSha256": "d20183e9974291d37064d5b9c1b4fb15cae3cc132469aace9f31152ee92bbe37",
+      "unchangedProofBodySha256": "b0de25517a14bdd1cadc04aafeb82b2ddd1c44742f44e7331f8a775d734bb68d"
+    },
+    "lean/RC4L1Z16Chunk40.lean": {
+      "sourceSha256": "e60d5851d40912683cf2747f99105130e154ab4424ac7cf0b99417dd5cb25013",
+      "unchangedProofBodySha256": "8840a7e9fe76c65eb8b43b1b63bd0f567ac1ecf755d69b06b6abceb79d0c471f"
+    },
+    "lean/RC4L1Z16Chunk50.lean": {
+      "sourceSha256": "cef075fea676e359310b323fe267cb69dcb7f44b18fba80fa43b03bf0eea4720",
+      "unchangedProofBodySha256": "924ea85eb80f1ad5477cab74b89d0dd97da2c083aaaf370a970df49cb96ee206"
+    },
+    "lean/RC4L1Z16Chunk60.lean": {
+      "sourceSha256": "ba4d4e0c6c29a97eee3748b18d925a9daf478a391dbdd6e36a74ad2e4cee8a81",
+      "unchangedProofBodySha256": "95c362a5b46bf7911ede76996ded4528bf76d26d8326f67710f9a68cd3086c5b"
+    },
+    "lean/RC4L1Z16Chunk70.lean": {
+      "sourceSha256": "d71fef7652010a60b2c99328dfc59982f6f79f31262aad6937a3d7ae4616ff25",
+      "unchangedProofBodySha256": "b2ae501d30bd62f8d0e625c8deef9b77bf9834754e480fb36850dc3dc5f4ca9f"
+    },
+    "lean/RC4L1Z16Chunk80.lean": {
+      "sourceSha256": "2dd46bac0e4b85666a8c7ccb47ea8c3f569d7986c02484eadf13a1df6c658ee2",
+      "unchangedProofBodySha256": "18afacbede0b36ff84facc862e66d721a67dbdbbc368ae63357c821ad1d0d341"
+    },
+    "lean/RC4L1Z16Chunk90.lean": {
+      "sourceSha256": "6bd51a3faa518d0d9160d3cdaf936907e17040ad39294cdd10b5373cf128e49a",
+      "unchangedProofBodySha256": "194c94f0ef419af4772e1e5667136b78b039e715318490d618fa0f054689e341"
+    },
+    "lean/RC4L1Z16ChunkA0.lean": {
+      "sourceSha256": "7ee97c1d00331c80d966d52c6fad984f245c615dc937ffc5febaa46657a9e4a3",
+      "unchangedProofBodySha256": "a28d2983db5c1c39c3d6f07feeaaa3ce67dfed4d1239f11a41543982bcb626aa"
+    },
+    "lean/RC4L1Z16ChunkB0.lean": {
+      "sourceSha256": "1ae400d34a4e06e2385afd27d98d92e4322bdd7994ef56f99e766e942393ff00",
+      "unchangedProofBodySha256": "0d43bdc550ead30319d1dca7bd147ff0ddbca7472459e649b42e1cfb09a22a63"
+    },
+    "lean/RC4L1Z16ChunkC0.lean": {
+      "sourceSha256": "1efa334be7d3288076e9606e66be9ea68d53a0179bc1963ae386542f4e0e074b",
+      "unchangedProofBodySha256": "9b3204ba6f94c02efbf1ba939c31ceaddc98292cec3b22dbeaa2da8193e850ea"
+    },
+    "lean/RC4L1Z16ChunkD0.lean": {
+      "sourceSha256": "cb88a9e813407f1e49d274905b244424f706e83b8935c660c0577c9cf53cb8fe",
+      "unchangedProofBodySha256": "896c66fba659dd6556211ba4ba5b4e98355758d759c58bd8758e5ba6abe28f94"
+    },
+    "lean/RC4L1Z16ChunkE0.lean": {
+      "sourceSha256": "c84b54d2e68e049d9f5ca3275f5c9d574fe6a1bd750dd181bbe470f4ffcd1492",
+      "unchangedProofBodySha256": "19e51cdc66fe561cbc13690de34989384894d29f065392cc16931c29b1b8c772"
+    },
+    "lean/RC4L1Z16ChunkF0.lean": {
+      "sourceSha256": "761437b8bbd62490d91642ca22f777e5a05104a55c10f93a5d92c15123284382",
+      "unchangedProofBodySha256": "ee849d1584dbc54a06cc0d7095d473b9502a8a6e54ae34d9a03cfe7af3691658"
+    },
+    "lean/RC4L1Z32Chunk00.lean": {
+      "sourceSha256": "da6e322f6b3a3430348d5e36b2fc5f11f965584760095556e300248e6290afdb",
+      "unchangedProofBodySha256": "45b3fd283fbf9b3f14f21847602b137708d1e681bd7085b62c9215b27a0ccacf"
+    },
+    "lean/RC4L1Z32Chunk10.lean": {
+      "sourceSha256": "c41c442103c3d4773e5496dd4386cf50c1b2d9f4449f692edec26c2c9c5176f4",
+      "unchangedProofBodySha256": "929d6e3522f447ed3be665e198e76ea45425f07e68a0f911d8067212fb2252ce"
+    },
+    "lean/RC4L1Z32Chunk20.lean": {
+      "sourceSha256": "6acf5f6fc5a21b152120333b27d1b777c8b543246a434cd883fe498399bbd6df",
+      "unchangedProofBodySha256": "5e1f7cc2628274d6a539dcdcc0b9d610fa7ccbe2a34e7ed6d7305700c1d09831"
+    },
+    "lean/RC4L1Z32Chunk30.lean": {
+      "sourceSha256": "cedd2f435d6182481bbebe4adf5bfa6b472987be387916162060d7f121f68d8e",
+      "unchangedProofBodySha256": "1c87e85923832bb9f6ea59bb1b1cc2f489a5a2897f11fdb3fbf239dbe4f9804b"
+    },
+    "lean/RC4L1Z32Chunk40.lean": {
+      "sourceSha256": "62e52672c642dd4e4063e22cf04218eef54f3c8c02d02f98f5d3f46462c6fd33",
+      "unchangedProofBodySha256": "a6cc109715a7b05a7b6f252312614eeaffa3169b5a4aba6caf1a936e7249a3a7"
+    },
+    "lean/RC4L1Z32Chunk50.lean": {
+      "sourceSha256": "8ca1e61ce4f211206bf537c98ab713bb1470b7268eaa078c3067faf2f94ff4b3",
+      "unchangedProofBodySha256": "71c70908cccbb4aa8863eb1d25ff024cf43a430016c3c250dcd78b59dec55526"
+    },
+    "lean/RC4L1Z32Chunk60.lean": {
+      "sourceSha256": "b8175cb5f882e7e37bdfb5d961082e7c9c29c4db4f516eb66f231da3c895fd2d",
+      "unchangedProofBodySha256": "2af288784fa0332642e298c184e3f0fe0f0bb42136971936ca5595053a4a7168"
+    },
+    "lean/RC4L1Z32Chunk70.lean": {
+      "sourceSha256": "1c8918fe4d14cd0a9040ad869c9b8f33a1cf6eb58c5fb5c20d1c3f2587c69f7f",
+      "unchangedProofBodySha256": "a9661e461b2dbd6aa41df39db845939c1116bd7b61f94a2379ddf305a262bc4d"
+    },
+    "lean/RC4L1Z32Chunk80.lean": {
+      "sourceSha256": "88aa03536a6101bbe05f3216b6af87696e77b01fd5bd97b126322043da4baedd",
+      "unchangedProofBodySha256": "ff0b010861013ba76322e3586ef8c906ec198ca7354042ca99ab22fccfdb0895"
+    },
+    "lean/RC4L1Z32Chunk90.lean": {
+      "sourceSha256": "1bef64813e0e8ea2881f2b4fb4558b22fa02e7f4ab95714c8146884180f654ba",
+      "unchangedProofBodySha256": "3fc4697204646b866848a199242952f85c6ad60f46fea8feb29a3944c93bc135"
+    },
+    "lean/RC4L1Z32ChunkA0.lean": {
+      "sourceSha256": "6c446523c2c1b283a43301bb1b848377472c61b9fee51f8caaf753fe838d406b",
+      "unchangedProofBodySha256": "60c167b6f7f3b82c3c3913a46b050e0b34cd9bbc4fd202ed35c1fca8462defb0"
+    },
+    "lean/RC4L1Z32ChunkB0.lean": {
+      "sourceSha256": "e6a3657fa37b8891f7f7dbf634f739af2971a7f46c7c28262145dcd49218dd2b",
+      "unchangedProofBodySha256": "50e57e3c98c2e371745d79eea272a00ef32465c7346904afc9aa879d29191fba"
+    },
+    "lean/RC4L1Z32ChunkC0.lean": {
+      "sourceSha256": "ed70191438e9a0d875c9ff8e21247a8339f00d3659e19c9f2ece0b6ce0d03a33",
+      "unchangedProofBodySha256": "1e489cf01cdd47a74a9c3edf4716f9dfe8226713c1b12739220e75d723efbd11"
+    },
+    "lean/RC4L1Z32ChunkD0.lean": {
+      "sourceSha256": "018c1bdec182ce20c6f2bdbe6f87eddd4718a4d02f90e0000ab9769f6a461869",
+      "unchangedProofBodySha256": "61fda95d9db7a6c9edfe6ac09cfb087e0cd473fefcc359bc7a95aa25d1538b2b"
+    },
+    "lean/RC4L1Z32ChunkE0.lean": {
+      "sourceSha256": "942b54aafe68a9e9ba0959adbd44be9b6680b70a0f771c2229d4c64f4d6bf68e",
+      "unchangedProofBodySha256": "0c601df8988b4ac01d060d4b9971f4ba249174ee14809b2634c63f4e3af37567"
+    },
+    "lean/RC4L1Z32ChunkF0.lean": {
+      "sourceSha256": "25bb43eb911e057e92745714e8f7ca16fb81b980ca3f1a4edbf3c050081a6d79",
+      "unchangedProofBodySha256": "d0176986505873b2fb410505f451e4ccbf889852eb85c918355b74f069b49b52"
+    }
+  },
+  "completeLocalModules": 222,
+  "expectedAxiomEndpoints": 102,
+  "relaxedRemoteScheduling": {
+    "RC4L1Z16Chunk10": [
+      "RC4L1Z16Chunk00"
+    ],
+    "RC4L1Z16Chunk20": [
+      "RC4L1Z16Chunk10"
+    ],
+    "RC4L1Z16Chunk30": [
+      "RC4L1Z16Chunk20"
+    ],
+    "RC4L1Z16Chunk40": [
+      "RC4L1Z16Chunk30"
+    ],
+    "RC4L1Z16Chunk50": [
+      "RC4L1Z16Chunk40"
+    ],
+    "RC4L1Z16Chunk60": [
+      "RC4L1Z16Chunk50"
+    ],
+    "RC4L1Z16Chunk70": [
+      "RC4L1Z16Chunk60"
+    ],
+    "RC4L1Z16Chunk80": [
+      "RC4L1Z16Chunk70"
+    ],
+    "RC4L1Z16Chunk90": [
+      "RC4L1Z16Chunk80"
+    ],
+    "RC4L1Z16ChunkA0": [
+      "RC4L1Z16Chunk90"
+    ],
+    "RC4L1Z16ChunkB0": [
+      "RC4L1Z16ChunkA0"
+    ],
+    "RC4L1Z16ChunkC0": [
+      "RC4L1Z16ChunkB0"
+    ],
+    "RC4L1Z16ChunkD0": [
+      "RC4L1Z16ChunkC0"
+    ],
+    "RC4L1Z16ChunkE0": [
+      "RC4L1Z16ChunkD0"
+    ],
+    "RC4L1Z16ChunkF0": [
+      "RC4L1Z16ChunkE0"
+    ],
+    "RC4L1Z32Chunk00": [
+      "RC4L1Z16ChunkF0"
+    ],
+    "RC4L1Z32Chunk10": [
+      "RC4L1Z32Chunk00"
+    ],
+    "RC4L1Z32Chunk20": [
+      "RC4L1Z32Chunk10"
+    ],
+    "RC4L1Z32Chunk30": [
+      "RC4L1Z32Chunk20"
+    ],
+    "RC4L1Z32Chunk40": [
+      "RC4L1Z32Chunk30"
+    ],
+    "RC4L1Z32Chunk50": [
+      "RC4L1Z32Chunk40"
+    ],
+    "RC4L1Z32Chunk60": [
+      "RC4L1Z32Chunk50"
+    ],
+    "RC4L1Z32Chunk70": [
+      "RC4L1Z32Chunk60"
+    ],
+    "RC4L1Z32Chunk80": [
+      "RC4L1Z32Chunk70"
+    ],
+    "RC4L1Z32Chunk90": [
+      "RC4L1Z32Chunk80"
+    ],
+    "RC4L1Z32ChunkA0": [
+      "RC4L1Z32Chunk90"
+    ],
+    "RC4L1Z32ChunkB0": [
+      "RC4L1Z32ChunkA0"
+    ],
+    "RC4L1Z32ChunkC0": [
+      "RC4L1Z32ChunkB0"
+    ],
+    "RC4L1Z32ChunkD0": [
+      "RC4L1Z32ChunkC0"
+    ],
+    "RC4L1Z32ChunkE0": [
+      "RC4L1Z32ChunkD0"
+    ],
+    "RC4L1Z32ChunkF0": [
+      "RC4L1Z32ChunkE0"
+    ],
+    "RC4L2Z16Chunk01": [
+      "RC4L2Z16Chunk00"
+    ],
+    "RC4L2Z16Chunk02": [
+      "RC4L2Z16Chunk01"
+    ],
+    "RC4L2Z16Chunk03": [
+      "RC4L2Z16Chunk02"
+    ],
+    "RC4L2Z16Chunk04": [
+      "RC4L2Z16Chunk03"
+    ],
+    "RC4L2Z16Chunk05": [
+      "RC4L2Z16Chunk04"
+    ],
+    "RC4L2Z16Chunk06": [
+      "RC4L2Z16Chunk05"
+    ],
+    "RC4L2Z16Chunk07": [
+      "RC4L2Z16Chunk06"
+    ],
+    "RC4L2Z16Chunk08": [
+      "RC4L2Z16Chunk07"
+    ],
+    "RC4L2Z16Chunk09": [
+      "RC4L2Z16Chunk08"
+    ],
+    "RC4L2Z16Chunk0A": [
+      "RC4L2Z16Chunk09"
+    ],
+    "RC4L2Z16Chunk0B": [
+      "RC4L2Z16Chunk0A"
+    ],
+    "RC4L2Z16Chunk0C": [
+      "RC4L2Z16Chunk0B"
+    ],
+    "RC4L2Z16Chunk0D": [
+      "RC4L2Z16Chunk0C"
+    ],
+    "RC4L2Z16Chunk0E": [
+      "RC4L2Z16Chunk0D"
+    ],
+    "RC4L2Z16Chunk0F": [
+      "RC4L2Z16Chunk0E"
+    ],
+    "RC4L2Z16Chunk10": [
+      "RC4L2Z16Chunk0F"
+    ],
+    "RC4L2Z16Chunk11": [
+      "RC4L2Z16Chunk10"
+    ],
+    "RC4L2Z16Chunk12": [
+      "RC4L2Z16Chunk11"
+    ],
+    "RC4L2Z16Chunk13": [
+      "RC4L2Z16Chunk12"
+    ],
+    "RC4L2Z16Chunk14": [
+      "RC4L2Z16Chunk13"
+    ],
+    "RC4L2Z16Chunk15": [
+      "RC4L2Z16Chunk14"
+    ],
+    "RC4L2Z16Chunk16": [
+      "RC4L2Z16Chunk15"
+    ],
+    "RC4L2Z16Chunk17": [
+      "RC4L2Z16Chunk16"
+    ],
+    "RC4L2Z16Chunk18": [
+      "RC4L2Z16Chunk17"
+    ],
+    "RC4L2Z16Chunk19": [
+      "RC4L2Z16Chunk18"
+    ],
+    "RC4L2Z16Chunk1A": [
+      "RC4L2Z16Chunk19"
+    ],
+    "RC4L2Z16Chunk1B": [
+      "RC4L2Z16Chunk1A"
+    ],
+    "RC4L2Z16Chunk1C": [
+      "RC4L2Z16Chunk1B"
+    ],
+    "RC4L2Z16Chunk1D": [
+      "RC4L2Z16Chunk1C"
+    ],
+    "RC4L2Z16Chunk1E": [
+      "RC4L2Z16Chunk1D"
+    ],
+    "RC4L2Z16Chunk1F": [
+      "RC4L2Z16Chunk1E"
+    ],
+    "RC4L2Z32Chunk00": [
+      "AuditSet7RC4L2Z16"
+    ],
+    "RC4L2Z32Chunk01": [
+      "RC4L2Z32Chunk00"
+    ],
+    "RC4L2Z32Chunk02": [
+      "RC4L2Z32Chunk01"
+    ],
+    "RC4L2Z32Chunk03": [
+      "RC4L2Z32Chunk02"
+    ],
+    "RC4L2Z32Chunk04": [
+      "RC4L2Z32Chunk03"
+    ],
+    "RC4L2Z32Chunk05": [
+      "RC4L2Z32Chunk04"
+    ],
+    "RC4L2Z32Chunk06": [
+      "RC4L2Z32Chunk05"
+    ],
+    "RC4L2Z32Chunk07": [
+      "RC4L2Z32Chunk06"
+    ],
+    "RC4L2Z32Chunk08": [
+      "RC4L2Z32Chunk07"
+    ],
+    "RC4L2Z32Chunk09": [
+      "RC4L2Z32Chunk08"
+    ],
+    "RC4L2Z32Chunk0A": [
+      "RC4L2Z32Chunk09"
+    ],
+    "RC4L2Z32Chunk0B": [
+      "RC4L2Z32Chunk0A"
+    ],
+    "RC4L2Z32Chunk0C": [
+      "RC4L2Z32Chunk0B"
+    ],
+    "RC4L2Z32Chunk0D": [
+      "RC4L2Z32Chunk0C"
+    ],
+    "RC4L2Z32Chunk0E": [
+      "RC4L2Z32Chunk0D"
+    ],
+    "RC4L2Z32Chunk0F": [
+      "RC4L2Z32Chunk0E"
+    ],
+    "RC4L2Z32Chunk10": [
+      "RC4L2Z32Chunk0F"
+    ],
+    "RC4L2Z32Chunk11": [
+      "RC4L2Z32Chunk10"
+    ],
+    "RC4L2Z32Chunk12": [
+      "RC4L2Z32Chunk11"
+    ],
+    "RC4L2Z32Chunk13": [
+      "RC4L2Z32Chunk12"
+    ],
+    "RC4L2Z32Chunk14": [
+      "RC4L2Z32Chunk13"
+    ],
+    "RC4L2Z32Chunk15": [
+      "RC4L2Z32Chunk14"
+    ],
+    "RC4L2Z32Chunk16": [
+      "RC4L2Z32Chunk15"
+    ],
+    "RC4L2Z32Chunk17": [
+      "RC4L2Z32Chunk16"
+    ],
+    "RC4L2Z32Chunk18": [
+      "RC4L2Z32Chunk17"
+    ],
+    "RC4L2Z32Chunk19": [
+      "RC4L2Z32Chunk18"
+    ],
+    "RC4L2Z32Chunk1A": [
+      "RC4L2Z32Chunk19"
+    ],
+    "RC4L2Z32Chunk1B": [
+      "RC4L2Z32Chunk1A"
+    ],
+    "RC4L2Z32Chunk1C": [
+      "RC4L2Z32Chunk1B"
+    ],
+    "RC4L2Z32Chunk1D": [
+      "RC4L2Z32Chunk1C"
+    ],
+    "RC4L2Z32Chunk1E": [
+      "RC4L2Z32Chunk1D"
+    ],
+    "RC4L2Z32Chunk1F": [
+      "RC4L2Z32Chunk1E"
+    ]
+  },
+  "ordinaryLocalOrderingRetained": true,
+  "localSourceChecks": {
+    "RC4L1Z16Chunk10": {
+      "sourceSha256": "633dbaea7160a07103cdb022e13e8b6cc084514123b472af58228a2d83332fbc",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 79.073
+    },
+    "RC4ReferenceL1": {
+      "sourceSha256": "6ed296d9793f8136612c500e7f167f75d8454b2e79fa52dddb5af6ca094dfdcc",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 6.896
+    }
+  }
+}
