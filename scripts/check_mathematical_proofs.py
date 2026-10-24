@@ -78,6 +78,16 @@ MODULES = (
     "LllMagnitudeBits62",
     "LllExecutionBounds62",
     "ConcreteLll62MagnitudeBounds",
+    "LllPrefixSpan62",
+    "LllOrthogonalResidual62",
+    "LllAdjugateProjection62",
+    "LllDecompositionUnique62",
+    "LllGramFractions62",
+    "RationalCommonDenominator",
+    "LllRationalDenominators62",
+    "LllExecutionRationals62",
+    "LllFreshChecker62",
+    "ConcreteLll62RationalBounds",
 )
 
 
@@ -299,8 +309,17 @@ def main() -> None:
         "integer multipliers and raw integer coordinate arithmetic. Explicit "
         "polynomial binary exponents depend only on input dimensions/height; "
         "the published matrix instantiates the all-execution/frontier theorems. "
-        "Rational numerator/denominator bit growth, full arithmetic cost, "
-        "quantitative basis quality, fresh-checker correspondence and "
+        "An integer Gram-adjugate numerator identifies every source prefix "
+        "projection residual. Prefix spans and projection uniqueness give "
+        "uniqueness of orthogonal witnesses, norms and used coefficients. "
+        "Exact adjacent Gram-determinant ratios supply common denominators "
+        "for stored coordinates/norms/coefficients; normalized numerator and "
+        "denominator binary bounds follow throughout reached source frontiers "
+        "and initialization projection prefixes. Guarded fresh Gram-Schmidt "
+        "plus finite size/Lovasz scans accepts the total reducer's output "
+        "on independent nonempty input at the source delta=99/100. "
+        "Temporary rational accumulators/raw operands, full arithmetic cost, "
+        "quantitative basis quality and "
         "complete published branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }

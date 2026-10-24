@@ -1,0 +1,12 @@
+import LllAdjugateProjection62
+
+#print axioms Cryptopals.LllAdjugateProjection62.rational_dot_cast
+#print axioms Cryptopals.LllAdjugateProjection62.gram_weight_equation
+#print axioms Cryptopals.LllAdjugateProjection62.numerator_dot_basis
+#print axioms Cryptopals.LllAdjugateProjection62.numerator_cast
+#print axioms Cryptopals.LllAdjugateProjection62.projection_difference_span
+#print axioms Cryptopals.LllAdjugateProjection62.projection_dot_basis
+#print axioms Cryptopals.LllAdjugateProjection62.projection_is_residual
+#print axioms Cryptopals.LllAdjugateProjection62.scaled_residual_integer
+#print axioms Cryptopals.LllAdjugateProjection62.scaled_orthogonal_integer
+#print axioms Cryptopals.LllAdjugateProjection62.source_projection_scaled_integer

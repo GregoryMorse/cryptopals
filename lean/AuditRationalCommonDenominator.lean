@@ -1,0 +1,11 @@
+import RationalCommonDenominator
+
+#print axioms Cryptopals.RationalCommonDenominator.denominator_dvd
+#print axioms Cryptopals.RationalCommonDenominator.denominator_bound
+#print axioms Cryptopals.RationalCommonDenominator.numerator_bound
+#print axioms Cryptopals.RationalCommonDenominator.binary_representation_bound
+#print axioms Cryptopals.RationalCommonDenominator.integer_has_denominator
+#print axioms Cryptopals.RationalCommonDenominator.add_same_denominator
+#print axioms Cryptopals.RationalCommonDenominator.sub_same_denominator
+#print axioms Cryptopals.RationalCommonDenominator.mul_denominators
+#print axioms Cryptopals.RationalCommonDenominator.sum_same_denominator
