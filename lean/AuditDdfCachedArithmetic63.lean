@@ -1,0 +1,10 @@
+import DdfCachedArithmetic63
+
+#print axioms Cryptopals.DdfCachedArithmetic63.remainder_congruent
+#print axioms Cryptopals.DdfCachedArithmetic63.initial_cache
+#print axioms Cryptopals.DdfCachedArithmetic63.advanceN_congruent
+#print axioms Cryptopals.DdfCachedArithmetic63.modular_power_step
+#print axioms Cryptopals.DdfCachedArithmetic63.advance_cacheN
+#print axioms Cryptopals.DdfCachedArithmetic63.advance_cache
+#print axioms Cryptopals.DdfCachedArithmetic63.cached_bucket_eq
+#print axioms Cryptopals.DdfCachedArithmetic63.reduce_cache

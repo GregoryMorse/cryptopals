@@ -1,0 +1,12 @@
+import PolynomialWordCanonical
+
+#print axioms Cryptopals.PolynomialWordCanonical.canonical_tail
+#print axioms Cryptopals.PolynomialWordCanonical.denote_zero_iff
+#print axioms Cryptopals.PolynomialWordCanonical.canonical_injective
+#print axioms Cryptopals.PolynomialWordCanonical.trim_eq_iff
+#print axioms Cryptopals.PolynomialWordCanonical.denote_one
+#print axioms Cryptopals.PolynomialWordCanonical.canonical_one_iff
+#print axioms Cryptopals.PolynomialWordCanonical.monic_nonunit_iff_degree
+#print axioms Cryptopals.PolynomialWordCanonical.monic_gcd_congruent
+#print axioms Cryptopals.PolynomialWordCanonical.monic_gcd_words_congruent
+#print axioms Cryptopals.PolynomialWordCanonical.divide_unit

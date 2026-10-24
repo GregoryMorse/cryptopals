@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PolynomialWordCanonical",
+    "DdfCachedArithmetic63",
     "LllCompleteReadout62",
     "ConcreteLll62NumericalCertificate",
     "ConcreteLll62ReceiptBridge00",
