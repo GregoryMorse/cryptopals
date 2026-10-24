@@ -1,0 +1,10 @@
+import ConcreteLll62Quality
+
+#print axioms Cryptopals.ConcreteLll62Quality.published_first_quality
+#print axioms Cryptopals.ConcreteLll62Quality.published_successive_quality
+#print axioms Cryptopals.ConcreteLll62Quality.published_product_quality
+#print axioms Cryptopals.ConcreteLll62Quality.published_first_power_quality
+#print axioms Cryptopals.ConcreteLll62Quality.published_volume
+#print axioms Cryptopals.ConcreteLll62Quality.published_quality_with_work
+#print axioms Cryptopals.ConcreteLll62Quality.published_strong_gap_impossible
+#print axioms Cryptopals.ConcreteLll62Quality.published_direction_exposure

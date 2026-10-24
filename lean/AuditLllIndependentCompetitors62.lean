@@ -1,0 +1,7 @@
+import LllIndependentCompetitors62
+
+#print axioms Cryptopals.LllIndependentCompetitors62.prefix_coordinates
+#print axioms Cryptopals.LllIndependentCompetitors62.independent_has_tail
+#print axioms Cryptopals.LllIndependentCompetitors62.independent_combination_quality
+#print axioms Cryptopals.LllIndependentCompetitors62.independent_lattice_quality
+#print axioms Cryptopals.LllIndependentCompetitors62.independent_radius_quality

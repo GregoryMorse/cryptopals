@@ -1,0 +1,9 @@
+import LllVolumePreservation62
+
+#print axioms Cryptopals.LllVolumePreservation62.volume_norm_product
+#print axioms Cryptopals.LllVolumePreservation62.volume_prefix_norm
+#print axioms Cryptopals.LllVolumePreservation62.descending_volume
+#print axioms Cryptopals.LllVolumePreservation62.swap_volume
+#print axioms Cryptopals.LllVolumePreservation62.iteration_volume
+#print axioms Cryptopals.LllVolumePreservation62.execution_volume
+#print axioms Cryptopals.LllVolumePreservation62.complete_volume

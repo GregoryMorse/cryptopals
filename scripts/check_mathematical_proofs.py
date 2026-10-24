@@ -123,6 +123,14 @@ MODULES = (
     "LllIntegerCoordinates62",
     "LllVectorQuality62",
     "LllDeterminantQuality62",
+    "LllIndependentCompetitors62",
+    "LllSuccessiveMinima62",
+    "LllPrimitiveExposure62",
+    "LllExposureGapAudit62",
+    "LllVolumePreservation62",
+    "LllCompleteQuality62",
+    "LllEuclideanMinima62",
+    "ConcreteLll62Quality",
 )
 
 
@@ -385,8 +393,24 @@ def main() -> None:
         "rows+columns+input-height+1. Ring checks every expanded coefficient. "
         "This is the stated elementary bit-cost model, not runtime/GC "
         "internals, optional arbitrary callbacks or a time prediction. "
-        "quantitative basis quality and "
-        "complete published branch-to-receipt composition remain separate obligations. "
+        "Reducedness implies adjacent norm ratios, all-row bounds, first-vector "
+        "approximation against every nonzero integer lattice vector, and "
+        "prefix/full Gram-determinant product and Hermite bounds. A proved "
+        "dimension argument handles independent competitors. Actual squared "
+        "successive minima are attained, monotone, positive at positive rank "
+        "and lattice-invariant. Integer Gram determinants bridge rational "
+        "and real linear independence; the minima are least among all real "
+        "squared radii for explicit Euclidean sums of squares. These quality "
+        "theorems concern the actual computed output and original input "
+        "lattice, minima and determinant. Full Gram volume is preserved. "
+        "The published input instantiates quality together with program work. "
+        "Relative basis primitivity gives both signs under an explicit "
+        "direction gap excluding all integer multiples; a finite orthogonal "
+        "certificate suffices for that gap. The stronger all-vector gap "
+        "excluding only zero and the two signs is proved impossible from "
+        "dimension six because of the doubled vector. Exact published "
+        "branch-to-receipt composition and a justified actual extraction "
+        "domain remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

@@ -1,0 +1,11 @@
+import LllCompleteQuality62
+
+#print axioms Cryptopals.LllCompleteQuality62.source_row_nonzero
+#print axioms Cryptopals.LllCompleteQuality62.source_row_member
+#print axioms Cryptopals.LllCompleteQuality62.source_first_quality
+#print axioms Cryptopals.LllCompleteQuality62.source_minimum_invariant
+#print axioms Cryptopals.LllCompleteQuality62.source_successive_quality
+#print axioms Cryptopals.LllCompleteQuality62.source_product_quality
+#print axioms Cryptopals.LllCompleteQuality62.source_first_power_quality
+#print axioms Cryptopals.LllCompleteQuality62.source_direction_exposure
+#print axioms Cryptopals.LllCompleteQuality62.source_quality_with_work
