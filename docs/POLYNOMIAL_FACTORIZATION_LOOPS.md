@@ -10,7 +10,7 @@ those programs; protocol, authentication and recovery behavior are separate.
 |---|---|---|
 | M07.1 | Unique canonical coefficient lists, unit guards, congruent gcds and cached Frobenius arithmetic. | **Closed.** Eighteen exact endpoints pass fresh builds and standard-only axiom queries at 2 GiB. |
 | M07.2 | Actual cached DDF branches, early stopping, classified nonunit buckets and finite completion. | **Closed.** Forty-one endpoints prove the source-shaped controller, output order, exact division guards and checked input branches. |
-| M07.3 | Fast-prefix EDF splits, complete first-match trace fallback, recursive product/irreducibility and finite work. | Open. |
+| M07.3 | Fast-prefix EDF splits, complete first-match trace fallback, recursive product/irreducibility and finite work. | **Closed.** One hundred endpoints cover M07.3a, M07.3b and M07.3c on certified EDF buckets. |
 | M07.4 | Yun word guards, inseparable recursion, multiplicity/order preservation and full pipeline composition. | Open. |
 
 `PolynomialWordCanonical` proves that canonical coefficient lists have
@@ -47,61 +47,102 @@ proves that the actual cached gcd divides the current input and that
 the source's empty-remainder check always accepts its nonunit division.
 No successful factor-search or precomputed output list is a premise.
 
+`EdfProperGcd63` constructs both actual child buckets from a computed
+proper gcd, using manual exact division. It derives square-freeness,
+classification, coprimality, the degree sum and strict child descent.
+The seed-first gcd order used in both implementations is proved equivalent.
+
+`PolynomialWordPower63` proves the manual binary multiply/remainder loop,
+canonical output, quotient congruence and evaluation at every modulus root.
+For an exponent below `2^b` it uses at most `b` iterations and `2*b`
+polynomial multiplications, including the final unconditional squaring.
+
+`EdfCubicIdentity63` derives each component's cardinality and the computed
+exponent identity `3*((2^(128*d)-1)/3)=2^(128*d)-1`. The preliminary unit
+gcd proves the seed is nonzero in every component, so the computed power
+cubes to one. The subsequent gcd selects exactly the components where the
+power equals one. The eight source seeds use binary coefficient words,
+not natural-number casts into a characteristic-two field.
+
+`EdfLinearScan63` proves the separate linear path: eight mixed seeds then
+the 128 descending-bit coefficient multiples of **X only**. Separation
+follows by applying the component theorem to the degree-two product of two
+distinct linear factors. First-match behavior, complete separation,
+exhaustion iff irreducibility and the 136-attempt bound are proved.
+
+`EdfFastPrefix63` follows the preliminary gcd, properness test, unit guard
+and conditional cubic attempt for each of the eight seeds. It stops on
+the first successful attempt, uses at most 16 gcd tests/eight powers,
+and has at most `1024*d` power-loop iterations and `2048*d` polynomial
+multiplications per node. These deterministic seeds receive no randomized
+Cantor–Zassenhaus success probability.
+
+`EdfSource63` composes coefficient-count dimension checks, the degree base
+case, the specialized linear scan, the guarded cubic prefix and complete
+higher-degree trace fallback. Its actual left-then-right recursion is
+well founded by strict child degrees. The output is irreducible, monic,
+canonical and of the recorded degree; its product is the original bucket.
+If there are `k` leaves, `k*d=n` and the split count is exactly `k-1`.
+`EdfWork63` identifies the counted fallback with the exact first-match scan,
+proves its length `128*(n-1)`, and bounds whole-tree gcd tests by
+`(n-1)*(136+128*n)`. These are operation counts, not runtime predictions.
+
+The domain is a nonzero monic canonical square-free bucket with positive
+recorded degree and every irreducible factor of that degree. Optimized
+DDF supplies exactly this invariant. No successful split, factor list or
+stochastic assumption is supplied to the EDF algorithm.
+
 ## Verification
 
-All **59** new endpoints pass source/audit builds with zero diagnostics
-and standard-only axiom queries. The combined gate passes **1,499 exact
-endpoints** over **718 local modules**; all **725** audit source pins match.
-Every new target and every axiom-query process use `-M 2048` on Lean
-4.35.0-rc3. The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json)
-records every theorem and its axiom dependencies; the
-[full receipt](benchmarks/mathematics-first-proofs.json) records the complete
-mathematics gate.
+All **159** polynomial endpoints (59 DDF and 100 EDF) pass source/audit
+builds with zero diagnostics and standard-only axiom queries. The combined
+gate passes **1,599 exact endpoints** over **734 local modules**;
+all **741** audit source pins match. Every new target and every
+axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
+
+The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),
+[EDF receipt](benchmarks/edf-source-polynomial-proofs.json) and
+[complete mathematics receipt](benchmarks/mathematics-first-proofs.json)
+record exact theorem names, axiom dependencies and input hashes.
 
 | Source | Exact endpoints |
 |---|---:|
-| [PolynomialWordCanonical](../lean/PolynomialWordCanonical.lean) | 10 |
-| [DdfCachedArithmetic63](../lean/DdfCachedArithmetic63.lean) | 8 |
-| [DdfCachedState63](../lean/DdfCachedState63.lean) | 13 |
-| [DdfCachedLoop63](../lean/DdfCachedLoop63.lean) | 17 |
-| [DdfCachedResult63](../lean/DdfCachedResult63.lean) | 7 |
-| [DdfCachedExactDivision63](../lean/DdfCachedExactDivision63.lean) | 4 |
+| PolynomialWordCanonical | 10 |
+| DdfCachedArithmetic63 | 8 |
+| DdfCachedState63 | 13 |
+| DdfCachedLoop63 | 17 |
+| DdfCachedResult63 | 7 |
+| DdfCachedExactDivision63 | 4 |
+| EdfProperGcd63 | 9 |
+| PolynomialWordPower63 | 16 |
+| EdfCubicIdentity63 | 19 |
+| EdfLinearScan63 | 16 |
+| EdfFastPrefix63 | 11 |
+| EdfSource63 | 16 |
+| EdfWork63 | 13 |
 
-Loading all numerical LLL and binary-field certificates into one query
-exceeded 2 GiB. The checker now derives three disjoint query families from
-the actual local import graph: symbolic mathematics, numerical LLL and
-binary-field arithmetic. It checks each expected theorem name exactly
-once, preserves each actual Lean exit/log and verifies all source hashes
-before/after. This is a complete aggregate audit, not a sampled theorem
-selection or a higher-memory exception.
+The checker derives three disjoint query families from the local import
+graph: symbolic mathematics, numerical LLL and binary-field arithmetic.
+Every expected theorem is queried exactly once, every actual Lean exit/log
+is retained, and all pinned source hashes match before/after the audit.
 
 ## Remaining steps in order
 
-1. **M07.3a:** construct both exact EDF child buckets from any computed
-   proper gcd; prove manual binary polynomial modular powering and its
-   bit-length iteration bound for the eight cubic-residue seed attempts.
-   Derive the computed exponent's cubic identity in each finite component
-   when the preliminary seed gcd is a unit. The actual eight seeds are
-   deterministic, so a uniform-random splitter bound cannot be assigned
-   to them; complete fallback must supply the success guarantee.
-2. **M07.3b:** prove the actual linear-factor scan of eight mixed seeds
-   followed by the 128 coefficient-basis seeds, with first-match semantics.
-   Its complete fallback uses power **one**; do not substitute the larger
-   all-monomial scan used for higher-degree buckets.
-3. **M07.3c:** compose dimension/base-case guards, fast-prefix attempts,
-   complete trace fallback and strict recursive child degrees, with exact
-   factor products, irreducibility and finite split/work bounds.
-4. **M07.4:** identify Yun's word-level unit guards and inseparable
-   recursion; retain multiplicities, ordering and required coprimality,
-   then compose the actual square-free/DDF/EDF pipeline and normalization.
+1. **M07.4a — Yun word guards and loop:** identify the actual initial
+   derivative/gcd/quotient state, source unit guards, omitted unit layers,
+   exact quotients and multiplicity increments with the existing proved
+   Yun loop. Prove the source loop measure and terminal unit/square guard.
+2. **M07.4b — inseparable recursion and multiplicities:** identify the
+   actual odd-coefficient check and even-coefficient square-root list;
+   reuse the inverse Frobenius and degree-halving theorems. Compose the
+   strictly decreasing recursion, multiplicity doubling, square-free
+   coprime layers and stable increasing multiplicity order.
+3. **M07.4c — full pipeline and normalization:** run optimized DDF and
+   source EDF over every actual layer, preserve all multiplicities, restore
+   the leading coefficient and prove exact reconstruction/irreducibility.
+   Cover zero/constant branches and deterministic final factor ordering,
+   including the fixed-width hexadecimal C# key versus Python coefficient
+   tuple order. Compose the factor checker with the computed result.
 
 Protocol returns, authentication selection and cryptographic distribution
-claims remain separately delegated.
-
-M07.3a source checkpoint: `EdfProperGcd63` adds eight endpoints deriving
-actual exact child buckets, their coprimality and the complete proper-gcd
-guard. `PolynomialWordPower63` adds sixteen endpoints for the manual
-binary modular-power loop, its quotient/evaluation semantics, canonical
-output, and exponent-bit iteration/multiplication bounds. All bodies
-compile with zero diagnostics at 2 GiB. The component cubic identity and
-expanded axiom audit remain pending for this subgate.
+claims remain separately delegated. M07 stays partial until M07.4 closes.

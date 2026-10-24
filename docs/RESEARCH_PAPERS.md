@@ -3280,8 +3280,14 @@ cached Frobenius/gcd branches, degree-based early stopping, exact
 reconstruction, classified buckets and irreducible tail, strict degree
 ordering, bounded iterations, and complete input/exact-division guards.
 These deterministic results do not use a randomized splitter assumption.
-Actual fast-prefix EDF, the specialized linear trace scan and Yun/source
-multiplicity composition remain explicit subgates in the
+A further 100 audited endpoints now close the actual EDF mathematics:
+proper manual-gcd children, binary modular powers, finite-component cubic
+identities, the specialized 136-seed linear scan, guarded eight-seed prefix,
+complete deterministic trace fallback and well-founded exact recursion.
+Leaf/split counts and a quadratic whole-tree gcd-test bound are proved.
+Consequently EDF termination on certified same-degree square-free buckets
+needs no probabilistic splitter hypothesis and has zero exhaustion risk.
+Yun/source multiplicity, sorting and full-pipeline composition remain in the
 [factorization loop map](POLYNOMIAL_FACTORIZATION_LOOPS.md).
 
 ### P41 — Devlin–Valsorda: PARIS256
