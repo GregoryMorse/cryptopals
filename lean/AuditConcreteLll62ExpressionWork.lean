@@ -1,0 +1,9 @@
+import ConcreteLll62ExpressionWork
+
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.expression_exponents
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_dot_work
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_squared_dot_work
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_projection_work
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_swap_work
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_size_cell_work
+#print axioms Cryptopals.ConcreteLll62ExpressionWork.published_lovasz_work

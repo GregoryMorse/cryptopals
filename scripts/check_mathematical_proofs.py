@@ -98,6 +98,15 @@ MODULES = (
     "LllSourceArithmeticBounds62",
     "LllInitializationDotBounds62",
     "ConcreteLll62ArithmeticWork",
+    "LllCanonicalArithmetic62",
+    "LllDotWork62",
+    "LllInitializationOperandBounds62",
+    "LllProjectionWork62",
+    "LllInitializationProjectionWork62",
+    "LllReductionExpressionBounds62",
+    "LllExpressionCallWork62",
+    "LllReachedExpressionBounds62",
+    "ConcreteLll62ExpressionWork",
 )
 
 
@@ -339,7 +348,18 @@ def main() -> None:
         "initialization dot and squared-norm prefixes instantiate these "
         "bounds, including the published matrix. This scalar model does not "
         "verify arbitrary-precision runtime internals or measured runtime. "
-        "Composition through nested projection/size/swap temporary expressions, "
+        "Canonical field bridges compose every manual normalized scalar "
+        "operation. The literal dot recurrence has raw product/sum, gcd, "
+        "per-step work and exact two-scalars-per-coordinate bounds. "
+        "Input height supplies actual initialization dot and cached-norm "
+        "projection-loop work bounds, including every reached residual prefix. "
+        "Every source swap/size/Lovasz scalar expression node has derived "
+        "representation bounds. Literal scalar call graphs bound both "
+        "manual subtraction routes; reached used fields instantiate swap "
+        "work including its zero-norm guard and all later-row updates. "
+        "The published matrix instantiates these bounds without a supplied "
+        "trace or temporary-size premise. Full initialization/reduction "
+        "operation-count composition, integer coercion/array bookkeeping, "
         "whole-reducer/checker arithmetic cost, "
         "quantitative basis quality and "
         "complete published branch-to-receipt composition remain separate obligations. "

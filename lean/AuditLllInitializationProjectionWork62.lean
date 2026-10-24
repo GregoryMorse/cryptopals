@@ -1,0 +1,7 @@
+import LllInitializationProjectionWork62
+
+#print axioms Cryptopals.LllInitializationProjectionWork62.source_member_index
+#print axioms Cryptopals.LllInitializationProjectionWork62.cached_norm_correct
+#print axioms Cryptopals.LllInitializationProjectionWork62.member_operands
+#print axioms Cryptopals.LllInitializationProjectionWork62.initialization_projection_work
+#print axioms Cryptopals.LllInitializationProjectionWork62.paired_loop_projection

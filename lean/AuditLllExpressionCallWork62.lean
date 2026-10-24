@@ -1,0 +1,12 @@
+import LllExpressionCallWork62
+
+#print axioms Cryptopals.LllExpressionCallWork62.call_cost_bound
+#print axioms Cryptopals.LllExpressionCallWork62.calls_cost_bound
+#print axioms Cryptopals.LllExpressionCallWork62.core_calls_nodes
+#print axioms Cryptopals.LllExpressionCallWork62.later_calls_nodes
+#print axioms Cryptopals.LllExpressionCallWork62.source_call_counts
+#print axioms Cryptopals.LllExpressionCallWork62.core_work_bound
+#print axioms Cryptopals.LllExpressionCallWork62.later_work_bound
+#print axioms Cryptopals.LllExpressionCallWork62.core_raw_operand_bound
+#print axioms Cryptopals.LllExpressionCallWork62.size_work_bound
+#print axioms Cryptopals.LllExpressionCallWork62.lovasz_work_bound
