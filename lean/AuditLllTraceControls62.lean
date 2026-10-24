@@ -1,0 +1,20 @@
+import LllTraceControls62
+
+#print axioms Cryptopals.LllTraceControls62.positive_half_accepts
+#print axioms Cryptopals.LllTraceControls62.negative_half_accepts
+#print axioms Cryptopals.LllTraceControls62.half_toward_zero_rejected
+#print axioms Cryptopals.LllTraceControls62.negative_half_toward_zero_rejected
+#print axioms Cryptopals.LllTraceControls62.missing_decision_rejected
+#print axioms Cryptopals.LllTraceControls62.extra_decision_rejected
+#print axioms Cryptopals.LllTraceControls62.wrong_index_rejected
+#print axioms Cryptopals.LllTraceControls62.wrong_multiple_rejected
+#print axioms Cryptopals.LllTraceControls62.wrong_forward_rejected
+#print axioms Cryptopals.LllTraceControls62.wrong_swap_rejected
+#print axioms Cryptopals.LllTraceControls62.unfinished_rejected
+#print axioms Cryptopals.LllTraceControls62.extra_round_rejected
+#print axioms Cryptopals.LllTraceControls62.row_zero_rejected
+#print axioms Cryptopals.LllTraceControls62.zero_decision_accepts
+#print axioms Cryptopals.LllTraceControls62.omitted_zero_rejected
+#print axioms Cryptopals.LllTraceControls62.zero_emits_no_operation
+#print axioms Cryptopals.LllTraceControls62.checked_iterations
+#print axioms Cryptopals.LllTraceControls62.checked_rows

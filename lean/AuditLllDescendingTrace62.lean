@@ -1,0 +1,12 @@
+import LllDescendingTrace62
+
+#print axioms Cryptopals.LllDescendingTrace62.check_computed
+#print axioms Cryptopals.LllDescendingTrace62.check_sound
+#print axioms Cryptopals.LllDescendingTrace62.check_iff
+#print axioms Cryptopals.LllDescendingTrace62.decisions_length
+#print axioms Cryptopals.LllDescendingTrace62.decisions_before
+#print axioms Cryptopals.LllDescendingTrace62.instructions_length
+#print axioms Cryptopals.LllDescendingTrace62.instructions_admissible
+#print axioms Cryptopals.LllDescendingTrace62.replay_instructions
+#print axioms Cryptopals.LllDescendingTrace62.accepted_replay
+#print axioms Cryptopals.LllDescendingTrace62.accepted_length

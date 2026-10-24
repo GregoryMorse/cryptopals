@@ -131,6 +131,14 @@ MODULES = (
     "LllCompleteQuality62",
     "LllEuclideanMinima62",
     "ConcreteLll62Quality",
+    "LllDescendingTrace62",
+    "LllIterationTrace62",
+    "LllTraceVerification62",
+    "LllComputedTrace62",
+    "LllTraceArrayBridge62",
+    "ConcreteLll62DirectionObstruction",
+    "LllTraceControls62",
+    "ConcreteLll62DecisionTrace",
 )
 
 
@@ -217,7 +225,7 @@ def main() -> None:
                 sys.executable,
                 str(ROOT / "scripts/build_lean_serial.py"),
                 "--strategy",
-                "dfs",
+                "frontier",
                 *audits,
             ],
             cwd=ROOT,
@@ -410,7 +418,22 @@ def main() -> None:
         "excluding only zero and the two signs is proved impossible from "
         "dimension six because of the doubled vector. Exact published "
         "branch-to-receipt composition and a justified actual extraction "
-        "domain remain separate obligations. "
+        "domain remain separate obligations. A complete decision checker "
+        "enforces every descending index and exact rounding choice, including "
+        "zero decisions, actual Lovasz branches and forward transitions. "
+        "Acceptance identifies a unique total source execution, final state, "
+        "iteration count and exact integer/nested-array replay. The source "
+        "computes an accepting complete trace without a supplied schedule. "
+        "Sparse operation counts are at most rows times iterations; explicit "
+        "published bounds follow. Eighteen kernel controls cover half signs, "
+        "zeros, incorrect choices, incorrect branches, incomplete schedules "
+        "and extra rounds. A single executable published-certificate guard "
+        "composes with the already certified row receipt to identify row one. "
+        "No complete published decision schedule is asserted to pass this "
+        "guard. The fixed lattice contains a shorter vector outside the "
+        "specified witness's direction, proving even the meaningful first-"
+        "vector direction gap false for this witness. Thus its actual "
+        "certificate must preserve row-one correspondence. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
