@@ -1,0 +1,14 @@
+import SubgroupSource57
+
+#print axioms Cryptopals.SubgroupSource57.difference_zero_iff
+#print axioms Cryptopals.SubgroupSource57.bytes_equal_iff
+#print axioms Cryptopals.SubgroupSource57.encode_integer_injective
+#print axioms Cryptopals.SubgroupSource57.scan_count_bounded
+#print axioms Cryptopals.SubgroupSource57.scan_result_eq_first
+#print axioms Cryptopals.SubgroupSource57.scan_return_cost
+#print axioms Cryptopals.SubgroupSource57.scan_eq_model
+#print axioms Cryptopals.SubgroupSource57.scan_recovers_no_false_match
+#print axioms Cryptopals.SubgroupSource57.scan_completes_with_cost
+#print axioms Cryptopals.SubgroupSource57.distinct_wrong_power
+#print axioms Cryptopals.SubgroupSource57.unit_value_product
+#print axioms Cryptopals.SubgroupSource57.unit_value_power

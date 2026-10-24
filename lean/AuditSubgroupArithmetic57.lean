@@ -1,0 +1,7 @@
+import SubgroupArithmetic57
+
+#print axioms Cryptopals.SubgroupArithmetic57.gcd_loop_correct
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_loop_gcd
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_loop_invariant
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_correct
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime

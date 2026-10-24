@@ -1,0 +1,17 @@
+import SubgroupPlan57
+
+#print axioms Cryptopals.SubgroupPlan57.candidate_initial
+#print axioms Cryptopals.SubgroupPlan57.candidate_successor
+#print axioms Cryptopals.SubgroupPlan57.candidate_budget_complete
+#print axioms Cryptopals.SubgroupPlan57.candidate_before_budget
+#print axioms Cryptopals.SubgroupPlan57.candidate_counter_safe
+#print axioms Cryptopals.SubgroupPlan57.trial_result_length
+#print axioms Cryptopals.SubgroupPlan57.selected_prefix_length
+#print axioms Cryptopals.SubgroupPlan57.official_factor_plan
+#print axioms Cryptopals.SubgroupPlan57.selected_prefix_not_wide_early
+#print axioms Cryptopals.SubgroupPlan57.official_plan_query_count
+#print axioms Cryptopals.SubgroupPlan57.official_plan_comparison_budget
+#print axioms Cryptopals.SubgroupPlan57.seed_success_stable
+#print axioms Cryptopals.SubgroupPlan57.four_candidates_suffice
+#print axioms Cryptopals.SubgroupPlan57.first_seed_eq_host
+#print axioms Cryptopals.SubgroupPlan57.computed_seed_exact_order
