@@ -1,0 +1,21 @@
+import BinaryPivotSearch
+
+#print axioms Cryptopals.BinaryPivotSearch.find_none_iff
+#print axioms Cryptopals.BinaryPivotSearch.find_some_spec
+#print axioms Cryptopals.BinaryPivotSearch.find_minimum
+#print axioms Cryptopals.BinaryPivotSearch.index_ordered
+#print axioms Cryptopals.BinaryPivotSearch.first_none_iff
+#print axioms Cryptopals.BinaryPivotSearch.first_some_spec
+#print axioms Cryptopals.BinaryPivotSearch.first_exhausted
+#print axioms Cryptopals.BinaryPivotSearch.first_some_iff_minimum
+#print axioms Cryptopals.BinaryPivotSearch.counted_refines
+#print axioms Cryptopals.BinaryPivotSearch.counted_work_bound
+#print axioms Cryptopals.BinaryPivotSearch.stage_trace_exec
+#print axioms Cryptopals.BinaryPivotSearch.stage_pivot_column
+#print axioms Cryptopals.BinaryPivotSearch.stage_keeps_prior_column
+#print axioms Cryptopals.BinaryPivotSearch.stage_skipped_column
+#print axioms Cryptopals.BinaryPivotSearch.stage_preserves_span
+#print axioms Cryptopals.BinaryPivotSearch.stage_preserves_kernel
+#print axioms Cryptopals.BinaryPivotSearch.stage_computed_provenance
+#print axioms Cryptopals.BinaryPivotSearch.stage_provenance_from
+#print axioms Cryptopals.BinaryPivotSearch.stage_work_bound

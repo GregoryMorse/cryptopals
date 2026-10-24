@@ -141,6 +141,12 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PackedMatrixSemantics",
+    "BinaryRowSpan",
+    "BinaryPivotSweep",
+    "BinaryPivotSearch",
+    "PackedPivotRefinement",
+    "PackedRowConstruction64",
     "PackedBinaryIndependence",
     "SelectedPackedWindow",
     "SourceSelectedWindow64",
@@ -753,6 +759,18 @@ def main() -> None:
         "Gray indices, also for the exact bounded running integer XOR "
         "accumulator. No public-signature identity-minor or signature-injectivity "
         "premise is supplied to that composition. "
+        "M09.1 composes dimension-parametric integer packing/truncation, "
+        "manual shifted parity, transpose and exact nested row-major lists, "
+        "including zero sizes, with the existing full-width source rows. "
+        "M09.2 proves exact first qualifying pivot/minimum and empty-search "
+        "conditions, counted search, computed swap and conditional XOR sweep, "
+        "pivot-column clearing and preservation of prior zero-tail columns. "
+        "The actual computed operation trace preserves row span, kernel and "
+        "source provenance. Unsigned packed operations and the literal saved-"
+        "pivot sweep refine this stage, retain width bounds, and have the "
+        "same cleared/prior column bits. The column controller and extraction "
+        "are remaining M09 subgates; no RREF output is assumed as a proof "
+        "of those uncompleted loops. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

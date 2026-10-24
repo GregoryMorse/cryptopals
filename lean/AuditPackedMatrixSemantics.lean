@@ -1,0 +1,23 @@
+import PackedMatrixSemantics
+
+#print axioms Cryptopals.PackedMatrixSemantics.unpack_zero
+#print axioms Cryptopals.PackedMatrixSemantics.unpack_mod
+#print axioms Cryptopals.PackedMatrixSemantics.unpack_pack
+#print axioms Cryptopals.PackedMatrixSemantics.pack_unpack
+#print axioms Cryptopals.PackedMatrixSemantics.pack_unpack_bounded
+#print axioms Cryptopals.PackedMatrixSemantics.manual_dot_linear
+#print axioms Cryptopals.PackedMatrixSemantics.shifted_dot_linear
+#print axioms Cryptopals.PackedMatrixSemantics.manual_dot_zero_iff
+#print axioms Cryptopals.PackedMatrixSemantics.manual_dot_width_zero
+#print axioms Cryptopals.PackedMatrixSemantics.transpose_bit
+#print axioms Cryptopals.PackedMatrixSemantics.transpose_bounded
+#print axioms Cryptopals.PackedMatrixSemantics.unpack_transpose
+#print axioms Cryptopals.PackedMatrixSemantics.transpose_dot
+#print axioms Cryptopals.PackedMatrixSemantics.flat_row_nested
+#print axioms Cryptopals.PackedMatrixSemantics.flat_row_numeric
+#print axioms Cryptopals.PackedMatrixSemantics.row_major_eq_ofFn
+#print axioms Cryptopals.PackedMatrixSemantics.row_major_length
+#print axioms Cryptopals.PackedMatrixSemantics.row_major_get
+#print axioms Cryptopals.PackedMatrixSemantics.row_major_zero_outer
+#print axioms Cryptopals.PackedMatrixSemantics.row_major_zero_inner
+#print axioms Cryptopals.PackedMatrixSemantics.packed_kernel_iff
