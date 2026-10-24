@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 607-endpoint/331-local-module gate,
+gate and now pass in its expanded 698-endpoint/351-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,7 +32,7 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 607-endpoint/331-module audit,
+All 67 endpoints pass in the expanded 698-endpoint/351-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
 Another 61 audited endpoints now prove the complete finite Gram–Schmidt
 initialization, including its actual tables, positive residuals, all
@@ -82,7 +82,10 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    Integer potential, total-loop termination and polynomial outer-work
    bounds and all-frontier integer row/multiplier binary bounds are now
    proved. Normalized rational representations and the fresh source checker
-   are also proved. Discharge temporary rational arithmetic/cost and
+   are also proved. Another 91 endpoints establish scalar raw heights,
+   normalization, Euclidean/scalar bit-model work and normalized
+   initialization dot prefixes; see [the scalar map](LLL_SCALAR_ARITHMETIC.md).
+   Discharge nested temporary and whole-program cost composition and
    quantitative basis quality, then connect the fixed
    execution to its 15,417-operation receipt. The general assertion that
    LLL exposes a specified hidden vector still needs a separate justified

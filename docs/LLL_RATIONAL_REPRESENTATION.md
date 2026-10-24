@@ -3,8 +3,8 @@
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **607 exact endpoints**, Lake freshness across
-**331 local dependency modules**, and all **338 pinned input hashes**.
+combined gate passes **698 exact endpoints**, Lake freshness across
+**351 local dependency modules**, and all **358 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -121,11 +121,13 @@ Python/C# AST or exception-runtime verification.
 M06.1c.1–2 and the mathematical fresh-checker/decomposition bridge M06.3a
 are closed for the endpoints above. M06 and parent rows 25–26 remain open:
 
-1. **Temporary arithmetic and cost, M06.1c.3.** Bound finite dot/projection
-   accumulators, raw rational operands in initialization, size reduction
-   and adjacent swaps, and the source normalizer's arithmetic. Compose the
-   manual integer/rational cost model with the proved loop counts. Bounds
-   on normalized stored entries do not alone prove this endpoint.
+1. **Temporary arithmetic and cost, M06.1c.3.** The next 91 endpoints
+   prove raw scalar height bounds, nonincreasing normalization, actual gcd
+   iterations, explicit scalar bit-model work and normalized dot prefixes,
+   including actual initialization. See [the scalar map](LLL_SCALAR_ARITHMETIC.md).
+   Compose those bounds through nested projection, size-reduction and swap
+   expressions, then count their use across the whole reducer/checker.
+   Normalized accumulator bounds alone do not bound every raw operand.
 2. **Quantitative basis quality, M06.2.** Prove the applicable approximation
    theorem from the size and Lovasz inequalities, keeping a specified
    hidden-vector exposure claim separate.
@@ -143,9 +145,9 @@ evidence; no mathematical implementation changed in those languages here.
 
 | Block | Concrete endpoint |
 |---|---|
-| M06.1c.3a | Bound the literal integer cross-products/sums used by rational addition, subtraction, multiplication, division, comparison and nearest rounding. Prove sign changes and gcd normalization do not increase the established raw magnitude bounds. Cover both manual routes, including Python subtraction's extra negation/normalization. |
-| M06.1c.3b | Bound every partial dot/projection accumulator and temporary size-reduction/adjacent-swap coefficient/norm expression. Reuse common-denominator preservation for finite partial sums and the proved stored-entry bounds. Include initialization and fresh-checker recomputation, not just outer-loop boundary states. |
-| M06.1c.3c | Give the actual manual Euclidean loop a quantitative iteration bound; state the elementary integer-arithmetic bit-cost model, count source scalar operations and compose a polynomial whole-reducer/checker work bound. A profiling result or cost premise merely assuming the desired polynomial is not an endpoint. |
+| M06.1c.3a — closed | Raw rational cross-products/sums, division, comparison and rounding have proved heights. Sign handling and gcd cancellation cannot increase them. Both manual subtraction routes agree, including Python's extra normalized negation. |
+| M06.1c.3b — partial | Every normalized finite dot prefix has proved common-denominator and representation bounds; actual initialization dots instantiate them. Next: raw dot operands and nested projection/size/swap expressions, including fresh-checker recomputation. |
+| M06.1c.3c — partial | Actual handwritten Euclidean iterations and explicit scalar bit-model costs are proved. Next: count source expressions and compose the complete reducer/checker bit-work bound. |
 
 These mathematical cost results need not verify the implementation of a
 language runtime's primitive arbitrary-precision integer library, in

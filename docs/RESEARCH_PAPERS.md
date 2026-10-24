@@ -3042,8 +3042,10 @@ source-loop termination/reduced output are Lean checked. Input height gives
 polynomial swap and outer-iteration bounds. All-frontier integer row,
 multiplier and raw coordinate-update binary bounds are also proved.
 Actual normalized rational representation bounds and the mathematical
-fresh source checker are also proved. Temporary rational accumulators/raw
-operands and arithmetic cost, the applicable quantitative basis-quality
+fresh source checker are also proved. Raw scalar heights, normalization,
+Euclidean/scalar bit-model work and normalized initialization dot prefixes
+are now proved too. Nested projection/size/swap raw temporary and cost
+composition, whole-reducer/checker arithmetic work, the quantitative basis-quality
 theorem, exact branch-to-receipt composition and a general exposure theorem
 remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
@@ -3083,9 +3085,16 @@ binary bounds throughout execution and source initialization prefixes.
 Used decomposition uniqueness proves fresh table agreement. The guarded
 fresh Gram–Schmidt result feeds finite size/Lovasz scans, which accept the
 total reducer's output on independent nonempty input at `delta=99/100`.
-Remaining: temporary rational accumulators/raw operands and arithmetic
-cost, quantitative basis-quality/approximation bounds, and exact
-branch-to-receipt composition.
+Another 91 endpoints prove literal raw rational heights, nonincreasing
+normalization, both manual subtraction routes, half-away rounding bounds,
+the actual Euclidean loop's quantitative iterations and an explicit
+elementary scalar bit-cost model. Every normalized finite dot prefix has
+a common-denominator representation bound, instantiated on actual source
+initialization and the published matrix. The gcd/scalar work model is not
+a claim about primitive arbitrary-precision runtime internals.
+Remaining: nested projection/size/swap raw temporary and cost composition,
+whole-reducer/checker bit work, quantitative basis-quality/approximation
+bounds, and exact branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
 polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
@@ -3093,7 +3102,8 @@ and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
 [the global invariant](LLL_REDUCTION_INVARIANT.md) and
 [total reduction and quantitative work](LLL_TERMINATION.md), followed by
 [all-frontier magnitudes](LLL_MAGNITUDE_BOUNDS.md), followed by
-[rational representations, fresh checking and exact remaining gates](LLL_RATIONAL_REPRESENTATION.md).
+[rational representations and fresh checking](LLL_RATIONAL_REPRESENTATION.md),
+followed by [scalar work and the exact remaining gates](LLL_SCALAR_ARITHMETIC.md).
 
 ## GCM, polynomial factorization and faults
 

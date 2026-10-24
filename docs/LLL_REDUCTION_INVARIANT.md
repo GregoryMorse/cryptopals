@@ -5,13 +5,13 @@ This is the next mathematical part of M06 after
 It proves the full source update/iteration invariants for arbitrary finite
 rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
 also closes termination and input-height swap/outer-iteration bounds.
-Temporary rational arithmetic/cost and the complete published branch
+Nested temporary arithmetic/cost composition and the complete published branch
 certificate remain separate obligations.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **607 exact endpoints**, Lake freshness across **331 local
-dependency modules**, and all **338 pinned input hashes**. Only `propext`,
+gate passes **698 exact endpoints**, Lake freshness across **351 local
+dependency modules**, and all **358 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -94,10 +94,11 @@ Another 89 endpoints prove actual normalized rational representations,
 decomposition uniqueness and fresh guarded source-checker acceptance.
 See [the representation/checker map](LLL_RATIONAL_REPRESENTATION.md).
 
-1. **Temporary rational arithmetic and cost.** Bound finite accumulators
-   and raw rational operands throughout initialization/reductions/swaps,
-   then compose the arithmetic cost model. Normalized stored-entry bounds
-   do not establish these temporary/cost bounds.
+1. **Temporary rational arithmetic and cost.** The next 91 endpoints prove
+   scalar raw heights/normalization, actual Euclidean and scalar bit-model
+   work, and normalized initialization dot prefixes. See
+   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Nested projection/size/swap
+   raw temporary and whole-reducer/checker cost composition remain.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from returned size/Lovasz inequalities. This does not itself
    establish exposure of a specified hidden vector.

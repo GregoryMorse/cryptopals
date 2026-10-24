@@ -3,7 +3,12 @@
 This continues [the representation and fresh-checker proofs](LLL_RATIONAL_REPRESENTATION.md).
 Ten source/audit pairs add **91** endpoints. All ten mathematical source
 modules compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The expanded combined axiom/freshness audit is pending at this source checkpoint.
+The expanded gate passes **698 exact endpoints**, Lake freshness across
+**351 local dependency modules**, and all **358 pinned input hashes**.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use the 2 GiB cap; retained dependency caps are
+unchanged. Source checkpoint: `beef0bc`. See the
+[completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Mathematical result |
 |---|---:|---|
@@ -72,8 +77,8 @@ every operation in the complete reducer or its fresh checker.
 
 ## Every prefix of the actual dot loop
 
-Suppose the left coordinates have a common integer denominator `D`, the
-right coordinates have common denominator `E`, and their magnitudes are
+Suppose the left coordinates have a positive common integer denominator
+`D`, the right coordinates have positive common denominator `E`, and their magnitudes are
 bounded by `2^a` and `2^b`. Every prefix of the literal normalized dot
 accumulator has common denominator `D*E`, including the empty prefix and
 signed cancellation. If `D <= 2^d`, `E <= 2^e`, its normalized denominator
@@ -117,6 +122,20 @@ The remaining ordered obligations are:
    loop counts for a whole-reducer/checker polynomial bit-work theorem.
 3. Prove quantitative basis quality, exact published branch/receipt
    composition and the separately justified short-vector/exposure scope.
+
+The next cost-composition blocks have these concrete endpoints:
+
+| Order | Endpoint required to close the block |
+|---|---|
+| M06.1c.3b.1 | At every coordinate prefix, bound the raw product, raw accumulator addition and normalization work in `dotAccumulator`, using the normalized prefix bounds already proved. |
+| M06.1c.3b.2 | Bound coefficient division and each residual product/subtraction in `projectAndCoefficients` and `projectLoop`, then compose through every initialization projection prefix. |
+| M06.1c.3b.3 | Bound every scalar temporary of a descending size reduction and adjacent swap, including denominator guards and the source's used coefficient regions. Reuse reached-frontier bounds rather than assume bounds on the temporaries. |
+| M06.1c.3c.1 | Count dot/projection/size/swap scalar expressions over their actual finite index ranges. Include initialization and guarded fresh-checker recomputation and scans. |
+| M06.1c.3c.2 | Combine those expression counts and proved operand heights with scalar costs and total-loop bounds into one input-dimension/height polynomial work theorem. State the modeled integer and array bookkeeping charges. |
+
+Each block requires compiled source, exact axiom queries and a current
+receipt. These are mathematical proof blocks within the existing gap;
+they are not additional challenge requirements or estimates of elapsed time.
 
 M06 and parent rows 25–26 remain open. These endpoints concern pure
 arithmetic and lattice mathematics; they make no cryptographic distribution

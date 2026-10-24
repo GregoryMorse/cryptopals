@@ -1,5 +1,45 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: scalar arithmetic, Euclidean work and dot prefixes, 91 new endpoints
+
+Ten source/audit pairs prove literal raw rational heights and that the
+actual sign/gcd normalizer cannot increase magnitudes. Both manual
+subtraction routes agree, including Python's extra normalized negation.
+Quotient, remainder, doubled remainder and half-away signed rounding have
+explicit bounds. The counted handwritten Euclidean recurrence computes
+the actual gcd loop; two-step halving gives a quantitative iteration bound.
+Explicit normalization, comparison, rounding and scalar-expression costs
+are polynomial in a stated elementary integer bit model. This does not
+verify arbitrary-precision runtime internals or measured execution time.
+
+Every prefix of the actual dot accumulator retains a common denominator
+and has a normalized representation bound. Actual source initialization
+input/orthogonal and orthogonal/squared dot prefixes instantiate these
+theorems, including the published 22-dimensional basis. Its base scalar
+height is 13,704, the common scalar budget argument is 27,409, and raw-sum
+normalization uses at most 54,821 gcd steps. These conservative bounds
+depend on the input, not a supplied successful trace or temporary-size
+premise. Nested expression temporaries can require larger heights.
+
+All 91 bodies compile with Lean 4.35.0-rc3 and `-M 2048`, zero diagnostics.
+The combined gate passes **698 exact endpoints**, Lake freshness across
+**351 local dependency modules**, and all **358 pinned hashes**, with
+only foundational axioms. All prior library/compiler settings are
+preserved. Source checkpoint: `beef0bc`. Both cached arithmetic host
+receipts still match every source pin and their tested assembly; the
+Python/C# implementations were unchanged. See
+[the scope and remaining work](LLL_SCALAR_ARITHMETIC.md) and
+[completed receipt](benchmarks/mathematics-first-proofs.json).
+
+Scalar M06.1c.3a is closed. Dot-prefix representation and gcd/scalar-cost
+portions of M06.1c.3b–c are proved. Next: raw operand/cost composition
+through nested projection, size reduction and adjacent swaps, including
+initialization and fresh recomputation; then whole-reducer/checker
+bit-work counting. Quantitative basis quality, exact published branch
+composition and justified exposure scope remain later gates. M06 and
+parent rows 25–26 stay open. This pass remains exclusively mathematical;
+unrelated protocol work is preserved.
+
 ## 2026-10-24: rational representations and fresh checker, 89 new endpoints
 
 Ten source/audit pairs prove equality of integer/orthogonal prefix spans,
