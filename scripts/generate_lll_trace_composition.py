@@ -92,6 +92,15 @@ def compose_final(boundaries: list[dict]) -> None:
         f"    {block(0)}.input {block(99)}.output 22",
         "    ConcreteLll62InitialCertificate.source_initial valid (by decide)",
         "",
+        "theorem source_iteration_count : "
+        "ConcreteLll62Termination.output.iterations = 9966 := by",
+        "  have counted := LllTableComposition62.accepted_iteration_count",
+        "    ConcreteLll62ReductionState.initial "
+        "ConcreteLll62Termination.output.state 1",
+        "    ConcreteLll62Termination.output.iterations records",
+        "    ConcreteLll62Termination.source_execution source_accepts",
+        "  exact counted.trans record_count",
+        "",
         "theorem matches_receipt : "
         "ConcreteLll62DecisionTrace.matchesReceipt records = true := by",
         "  exact Bool.and_eq_true_iff.mpr",

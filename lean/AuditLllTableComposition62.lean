@@ -1,3 +1,4 @@
 import LllTableComposition62
 
 #print axioms Cryptopals.LllTableComposition62.raw_append
+#print axioms Cryptopals.LllTableComposition62.accepted_iteration_count

@@ -85,13 +85,17 @@ its equality with the first proposed numerical table. These ten endpoints
 compile with zero diagnostics at 2 GiB, without evaluating or assuming a
 successful complete numerical Gram--Schmidt initialization.
 
-`LllPrefixExposure62` adds five general endpoints for a finite orthogonal
+`LllPrefixExposure62` adds nine general endpoints for a finite orthogonal
 separation certificate around a whole short prefix. If there are `k`
 independent lattice vectors of squared length at most `R`, and every
 reference orthogonal norm from index `k` exceeds `alpha^(m-1) * R`, the
 actual reducer's first `k` rows belong to that reference prefix's integer
 sublattice. The hypotheses are explicit. This conclusion is membership,
-not an exact target, sign or extraction-success claim. In particular, this
+not an exact target, sign or extraction-success claim. It identifies the
+actual integer sublattice and proves saturation within the full lattice:
+membership of a nonzero integer multiple implies membership of the vector.
+An additional version constructs the admissible radius from the finite
+reference prefix itself. In particular, this
 does not assert that the fixed rank-22 instance satisfies the certificate.
 It handles nuisance directions without replacing the false first-vector
 premise by another unproved assumption.
