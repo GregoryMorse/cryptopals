@@ -1,0 +1,7 @@
+import YunSeparation63
+
+#print axioms Cryptopals.YunSeparation63.layer_coprime_next
+#print axioms Cryptopals.YunSeparation63.entry_divides_current
+#print axioms Cryptopals.YunSeparation63.terminal_divides_current
+#print axioms Cryptopals.YunSeparation63.loop_pairwise_coprime
+#print axioms Cryptopals.YunSeparation63.loop_layers_coprime_terminal

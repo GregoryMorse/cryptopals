@@ -1,0 +1,10 @@
+import PolynomialEvenCoefficients63
+
+#print axioms Cryptopals.PolynomialEvenCoefficients63.odd_values_cons_cons
+#print axioms Cryptopals.PolynomialEvenCoefficients63.even_values_cons_cons
+#print axioms Cryptopals.PolynomialEvenCoefficients63.odd_check_exact
+#print axioms Cryptopals.PolynomialEvenCoefficients63.even_root_exact
+#print axioms Cryptopals.PolynomialEvenCoefficients63.indexed_root_exact
+#print axioms Cryptopals.PolynomialEvenCoefficients63.indexed_root_canonical
+#print axioms Cryptopals.PolynomialEvenCoefficients63.indexed_root_square
+#print axioms Cryptopals.PolynomialEvenCoefficients63.terminal_check_passes

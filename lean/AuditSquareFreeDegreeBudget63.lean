@@ -1,0 +1,15 @@
+import SquareFreeDegreeBudget63
+
+#print axioms Cryptopals.SquareFreeDegreeBudget63.product_monic
+#print axioms Cryptopals.SquareFreeDegreeBudget63.entry_length
+#print axioms Cryptopals.SquareFreeDegreeBudget63.weight_eq_product_degree
+#print axioms Cryptopals.SquareFreeDegreeBudget63.length_le_weight
+#print axioms Cryptopals.SquareFreeDegreeBudget63.run_weight
+#print axioms Cryptopals.SquareFreeDegreeBudget63.run_layer_bound
+#print axioms Cryptopals.SquareFreeDegreeBudget63.output_sort_comparisons
+#print axioms Cryptopals.SquareFreeDegreeBudget63.run_entries_sorted
+#print axioms Cryptopals.SquareFreeDegreeBudget63.candidate_length
+#print axioms Cryptopals.SquareFreeDegreeBudget63.node_sort_comparisons
+#print axioms Cryptopals.SquareFreeDegreeBudget63.whole_sort_comparisons
+#print axioms Cryptopals.SquareFreeDegreeBudget63.whole_gcd_budget
+#print axioms Cryptopals.SquareFreeDegreeBudget63.whole_division_budget

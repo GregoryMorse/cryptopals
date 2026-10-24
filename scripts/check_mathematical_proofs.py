@@ -141,6 +141,12 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "YunSource63",
+    "YunSeparation63",
+    "PolynomialEvenCoefficients63",
+    "StableMultiplicitySort63",
+    "SquareFreeSource63",
+    "SquareFreeDegreeBudget63",
     "EdfSource63",
     "EdfWork63",
     "EdfLinearScan63",
@@ -684,8 +690,22 @@ def main() -> None:
         "product reconstruction, degree labels, exact leaf/split counts "
         "and a degree-quadratic bound on total gcd tests. No random "
         "splitter law is assigned to deterministic seeds. Remaining "
-        "Yun/source multiplicity, sorting and full-pipeline composition "
-        "are not included in this EDF closure. "
+        "Yun's word-level unit guard, omitted unit layers, exact divisions "
+        "and multiplicity increments refine its polynomial loop. Every "
+        "source invariant is initialized and preserved. Terminal remaining "
+        "is exactly one and its repeated polynomial passes the actual "
+        "indexed odd-coefficient check. The indexed even-coefficient "
+        "square-root list is exact, halves degree and initializes a smaller "
+        "canonical monic input. Complete inseparable recursion, multiplicity "
+        "doubling and manual stable sorting reconstruct the original "
+        "polynomial with square-free pairwise-coprime positive layers. "
+        "Equal-key subsequences and all multiplicities are preserved. "
+        "Total Yun rounds are at most twice input degree; square-root "
+        "depth is bounded by its bit length; output size, actual sort "
+        "candidates and complete manual-sort work have degree bounds. "
+        "The coefficient-count multiplicity budget is exactly polynomial "
+        "degree. Normalization, final factor ordering and optimized "
+        "full-pipeline composition remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

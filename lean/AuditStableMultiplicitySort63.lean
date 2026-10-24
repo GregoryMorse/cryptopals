@@ -1,0 +1,14 @@
+import StableMultiplicitySort63
+
+#print axioms Cryptopals.StableMultiplicitySort63.insert_perm
+#print axioms Cryptopals.StableMultiplicitySort63.sort_perm
+#print axioms Cryptopals.StableMultiplicitySort63.sort_mem
+#print axioms Cryptopals.StableMultiplicitySort63.sort_length
+#print axioms Cryptopals.StableMultiplicitySort63.insert_ordered
+#print axioms Cryptopals.StableMultiplicitySort63.sort_ordered
+#print axioms Cryptopals.StableMultiplicitySort63.insert_at_key
+#print axioms Cryptopals.StableMultiplicitySort63.sort_stable
+#print axioms Cryptopals.StableMultiplicitySort63.yun_product_perm
+#print axioms Cryptopals.StableMultiplicitySort63.sort_product
+#print axioms Cryptopals.StableMultiplicitySort63.insert_comparisons_bound
+#print axioms Cryptopals.StableMultiplicitySort63.sort_comparisons_bound
