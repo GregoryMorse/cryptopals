@@ -1,0 +1,19 @@
+import SubgroupCrt57
+
+#print axioms Cryptopals.SubgroupCrt57.reduced_period_eq_lcm
+#print axioms Cryptopals.SubgroupCrt57.compatibility_of_actual
+#print axioms Cryptopals.SubgroupCrt57.updated_congruences
+#print axioms Cryptopals.SubgroupCrt57.step_succeeds_of_compatible
+#print axioms Cryptopals.SubgroupCrt57.step_rejects_conflict
+#print axioms Cryptopals.SubgroupCrt57.step_recovers_actual
+#print axioms Cryptopals.SubgroupCrt57.step_none_iff_conflict
+#print axioms Cryptopals.SubgroupCrt57.normalized_tmod_eq_emod
+#print axioms Cryptopals.SubgroupCrt57.remainder_zero_agrees
+#print axioms Cryptopals.SubgroupCrt57.compatible_signed_quotient
+#print axioms Cryptopals.SubgroupCrt57.signed_step_rejects_nonpositive
+#print axioms Cryptopals.SubgroupCrt57.period_positive
+#print axioms Cryptopals.SubgroupCrt57.canonical_remainder
+#print axioms Cryptopals.SubgroupCrt57.fold_recovers_actual
+#print axioms Cryptopals.SubgroupCrt57.run_empty
+#print axioms Cryptopals.SubgroupCrt57.run_recovers_actual
+#print axioms Cryptopals.SubgroupCrt57.period_of_mapped_records
