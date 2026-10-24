@@ -141,6 +141,23 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "ConcreteLll62NumericalCertificate",
+    "ConcreteLll62ReceiptBridge00",
+    "ConcreteLll62ReceiptBridge01",
+    "ConcreteLll62ReceiptBridge02",
+    "ConcreteLll62ReceiptBridge03",
+    "ConcreteLll62ReceiptBridge04",
+    "ConcreteLll62ReceiptBridge05",
+    "ConcreteLll62ReceiptBridge06",
+    "ConcreteLll62ReceiptBridge07",
+    "ConcreteLll62ReceiptBridge08",
+    "ConcreteLll62ReceiptBridge09",
+    "LllRawReceiptComposition62",
+    "ConcreteLll62TableGroup09",
+    "ConcreteLll62TableGroup08",
+    "LllPlanarReadout62",
+    "ConcreteLll62TableGroup07",
+    "ConcreteLll62TableGroup06",
     "ConcreteLll62TableGroup05",
     "ConcreteLll62TableGroup03",
     "ConcreteLll62TableGroup04",
@@ -304,6 +321,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
+    assert {
+        "ConcreteLll62NumericalCertificate",
+        "ConcreteLll62InitialCertificate",
+        "LllPrefixExposure62",
+        "LllPlanarReadout62",
+    } <= set(MODULES), "Published numerical scope requires its complete proof module"
     lean = ROOT / "lean"
     audits = ["Audit" + name for name in MODULES]
     closure, _ = dependency_order(audits)
@@ -530,8 +553,8 @@ def main() -> None:
         "certificate suffices for that gap. The stronger all-vector gap "
         "excluding only zero and the two signs is proved impossible from "
         "dimension six because of the doubled vector. Exact published "
-        "branch-to-receipt composition and a justified actual extraction "
-        "domain remain separate obligations. A complete decision checker "
+        "branch-to-receipt composition is included; a justified wider "
+        "extraction domain remains separate. A complete decision checker "
         "enforces every descending index and exact rounding choice, including "
         "zero decisions, actual Lovasz branches and forward transitions. "
         "Acceptance identifies a unique total source execution, final state, "
@@ -542,8 +565,10 @@ def main() -> None:
         "zeros, incorrect choices, incorrect branches, incomplete schedules "
         "and extra rounds. A single executable published-certificate guard "
         "composes with the already certified row receipt to identify row one. "
-        "No complete published decision schedule is asserted to pass this "
-        "guard. The fixed lattice contains a shorter vector outside the "
+        "The full 9966-round published schedule passes this guard through "
+        "bounded kernel checks and structural composition, identifying the "
+        "actual source output, its exact iteration count and row one. "
+        "The fixed lattice contains a shorter vector outside the "
         "specified witness's direction, proving even the meaningful first-"
         "vector direction gap false for this witness. Thus its actual "
         "certificate must preserve row-one correspondence. "
@@ -553,6 +578,16 @@ def main() -> None:
         "A finite segment checker skips zero updates and composes checked "
         "cache endpoints; full accepted segments lift to the existing "
         "complete source checker. No numerical snapshot is trusted. "
+        "A closed-form diagonal decomposition and uniqueness identify "
+        "the actual scaled-basis initialization; its first numeric table "
+        "is kernel checked. Prefix coordinates identify the actual integer "
+        "sublattice and prove saturation. A finite orthogonal separation "
+        "certificate isolates whole short prefixes of computed output, "
+        "with an explicit reference-derived admissible radius. This does "
+        "not assert that the fixed instance meets that geometric premise. "
+        "Planar integer readout resolves both unit signs and arbitrary "
+        "integer axis shifts modulo the positive modulus; suitable-row "
+        "existence remains separate from this arithmetic implication. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

@@ -1,0 +1,3 @@
+import ConcreteLll62ReceiptBridge00
+
+#print axioms Cryptopals.ConcreteLll62ReceiptBridge00.receipt_equal

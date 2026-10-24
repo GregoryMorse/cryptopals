@@ -1,15 +1,24 @@
 # Bounded numerical LLL certificates
 
 This continues [the complete decision-trace proof](LLL_DECISION_TRACE.md).
-Two source/audit pairs add **20** mathematical endpoints. Their source
-bodies compile with zero diagnostics on Lean 4.35.0-rc3 at `-M 2048`.
-The expanded axiom/freshness audit is pending at this source checkpoint.
-The full published numerical certificate remains open.
+The complete published numerical certificate now compiles with zero
+diagnostics on Lean 4.35.0-rc3 at `-M 2048`. It checks **9,966 rounds**,
+**106,380 decisions** and the exact **15,417-operation** receipt. The
+actual total source reducer returns the certified integer matrix, takes
+exactly 9,966 iterations, and has the specified target in **row 1**.
+The expanded combined axiom/freshness audit is pending at this checkpoint.
 
 | Module | Endpoints | Result |
 |---|---:|---|
 | `LllDecisionTables62` | 11 | Canonical projection to meaningful coefficients and norms; exact size/swap/round projection; a total array decoder and checked round lifting. |
 | `LllTableSegments62` | 9 | Finite segments, append composition, exact cache comparison, certificate soundness/completeness and lifting accepted complete segments to the original source checker. |
+| Source initialization | 10 | Closed-form decomposition, actual initializer identification and checked equality with the first numerical table. |
+| `LllTableComposition62` | 2 | Sparse append and exact source iteration count. |
+| Numerical blocks | 300 | All 100 blocks, record counts and operation counts, composing 20-round primitive checks. |
+| Structural groups | 40 | Ten composed groups with exact sparse emission. |
+| Receipt correspondence | 11 | Ten bounded comparisons with the existing operation stages and a general split/reassembly identity. |
+| `ConcreteLll62NumericalCertificate` | 10 | Full certificate, counts, original source acceptance, receipt guard, actual output and row-one target. |
+| Wider-domain arithmetic | 14 | Nine prefix/saturation/separation endpoints and five planar sign/readout endpoints, with explicit hypotheses. |
 
 ## Meaningful tables and undefined cells
 
@@ -49,30 +58,36 @@ Normalized rational literals carry kernel-checked denominator and
 coprimality proofs. Numerical checks use `decide +kernel`; no native
 decision axiom or trusted external evaluator supplies their proofs.
 
-## Current numerical evidence
+## Complete numerical evidence
 
-The first, middle and final 20-round pilots pass kernel checking under
-2,048 MiB, with zero diagnostics and process times near eight seconds.
-Those are bounded pilot proofs, not a complete 9,966-round receipt.
-The full run still needs every block, an initial-source-table certificate,
-the complete sparse-operation equality and the composed final theorem.
+Every production block passes kernel checking under 2,048 MiB. Their
+aggregate Lake freshness check passes. The initial-source-table equality,
+all ten structural groups, every bounded operation-stage comparison and
+the complete final theorem also compile with zero diagnostics under the
+same limit. The 100-leaf build took 2,043.411 seconds with two compilers;
+the final composed source proof took 10.118 seconds. These are measured
+build times, not complexity bounds.
 
-The previous monolithic attempt is stopped. Kernel evaluation is measured
-before choosing the final block size. Generation/runtime agreement alone
-does not close M06.3b.2 or the parent challenge.
-
-The subsequent 100-round middle pilot also passes at 2 GiB. The production
-proposal now has 100 independent source/audit pairs, each with a numerical
-segment theorem and exact record/operation counts. Their full kernel build
-is in progress; these generated theorem bodies are not a passing receipt.
-The source proposal is reproducible with
+The checked source is reproducible with
 `python scripts/generate_lll_bounded_certificates.py --write`.
+Generate the structural groups, receipt bridges and final composition with
+`python scripts/generate_lll_trace_composition.py`. Generators propose data;
+Lean checking supplies the proofs.
 
 The production checks now compose 20-round primitive certificates inside
 each 100-round module. The first larger checks exceeded their resource
 limit; the smaller checks preserve the identical schedule and endpoint
 tables. Structural groups connect their sparse operations to explicit
-integer lists before the final receipt comparison.
+integer lists. Ten bounded comparisons identify those lists with fragments
+of the existing 100-operation receipt stages. A general take/drop identity
+reassembles the fragments structurally. No final 15,417-item decision
+calculation or definitional comparison is needed.
+
+Earlier monolithic round checking failed at 2 GiB. A later whole-receipt
+comparison also exceeded both 2 and 3 GiB. Those probes are stopped and
+superseded by the bounded construction; the final proof uses 2 GiB.
+Numerical M06.3b.2 is closed in source. Wider extraction success and the
+mixed parent challenge obligations are separate.
 
 ## Source initialization and wider-domain mathematics
 
@@ -99,3 +114,12 @@ reference prefix itself. In particular, this
 does not assert that the fixed rank-22 instance satisfies the certificate.
 It handles nuisance directions without replacing the false first-vector
 premise by another unproved assumption.
+
+`LllPlanarReadout62` proves five integer-arithmetic endpoints for coordinates
+`(a*q - b*d, b*q)`. For `q > 0`, a final-coordinate absolute value of `q`
+forces `b = 1` or `b = -1`; orienting the other coordinate by that sign and
+reducing modulo `q` returns `d % q`, independently of the integer `a`.
+For canonical `0 <= d < q`, it returns `d` exactly. This proves the sign
+and axis-shift implication, not that an arbitrary reduced basis must
+contain a row satisfying the guard. All five source bodies compile with
+zero diagnostics at 2 GiB.

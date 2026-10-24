@@ -1,0 +1,12 @@
+import ConcreteLll62NumericalCertificate
+
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.valid
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.record_count
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.operation_count
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.emitted_eq
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.receipt_eq
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.source_accepts
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.source_iteration_count
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.matches_receipt
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.source_output
+#print axioms Cryptopals.ConcreteLll62NumericalCertificate.source_row_one

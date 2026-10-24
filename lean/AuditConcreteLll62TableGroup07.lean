@@ -1,0 +1,6 @@
+import ConcreteLll62TableGroup07
+
+#print axioms Cryptopals.ConcreteLll62TableGroup07.valid
+#print axioms Cryptopals.ConcreteLll62TableGroup07.record_count
+#print axioms Cryptopals.ConcreteLll62TableGroup07.emitted_eq
+#print axioms Cryptopals.ConcreteLll62TableGroup07.operation_count

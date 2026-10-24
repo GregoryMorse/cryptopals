@@ -1,0 +1,7 @@
+import LllPlanarReadout62
+
+#print axioms Cryptopals.LllPlanarReadout62.vertical_unit
+#print axioms Cryptopals.LllPlanarReadout62.positive_readout
+#print axioms Cryptopals.LllPlanarReadout62.negative_readout
+#print axioms Cryptopals.LllPlanarReadout62.guarded_readout
+#print axioms Cryptopals.LllPlanarReadout62.guarded_canonical_readout

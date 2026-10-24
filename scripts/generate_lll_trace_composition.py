@@ -10,16 +10,70 @@ def block(index: int) -> str:
     return f"ConcreteLll62TableBlock{index:03d}"
 
 
+def receipt_bridges(receipt: dict, records: list[list]) -> None:
+    offset = 0
+    for group in range(10):
+        selected = records[group * 1000 : (group + 1) * 1000]
+        count = sum(
+            sum(bool(multiple) for _, multiple in choices) + int(exchanged)
+            for _, choices, exchanged in selected
+        )
+        finish = offset + count
+        stages, fragments = [], []
+        for stage in range(offset // 100, (finish - 1) // 100 + 1):
+            name = f"ConcreteLll62TraceStage{stage:02d}"
+            stages.append(name)
+            lower = max(offset - stage * 100, 0)
+            upper = min(finish - stage * 100, len(receipt["steps"]) - stage * 100, 100)
+            term = name + ".steps"
+            if lower:
+                term = f"({term}.drop {lower})"
+            if upper < min(100, len(receipt["steps"]) - stage * 100):
+                term = f"({term}.take {upper - lower})"
+            fragments.append(term)
+        module = f"ConcreteLll62ReceiptBridge{group:02d}"
+        owner = f"ConcreteLll62TableGroup{group:02d}"
+        text = "\n".join(
+            [
+                f"import {owner}",
+                *(f"import {name}" for name in stages),
+                "",
+                "set_option autoImplicit false",
+                "set_option maxRecDepth 10000",
+                "set_option maxHeartbeats 0",
+                "",
+                "/-! Bounded exact comparison with the existing "
+                "row-operation receipt. -/",
+                f"namespace Cryptopals.{module}",
+                "",
+                "def receipt : List LllRowReplay62.Step :=\n  "
+                + " ++\n    ".join(fragments),
+                "",
+                f"theorem receipt_equal : {owner}.rawSteps = receipt := by",
+                "  decide +kernel",
+                "",
+                f"end Cryptopals.{module}",
+                "",
+            ]
+        )
+        (ROOT / "lean" / f"{module}.lean").write_text(
+            text, encoding="utf-8", newline="\n"
+        )
+        offset = finish
+    assert offset == len(receipt["steps"])
+
+
 def compose_final(boundaries: list[dict]) -> None:
     def group(index: int) -> str:
         return f"ConcreteLll62TableGroup{index:02d}"
 
     module = "ConcreteLll62NumericalCertificate"
     lines = [
-        *(f"import {group(i)}" for i in range(10)),
+        *(f"import ConcreteLll62ReceiptBridge{i:02d}" for i in range(10)),
         "import ConcreteLll62InitialCertificate",
         "import ConcreteLll62DecisionTrace",
         "import LllTableComposition62",
+        "import LllRawReceiptComposition62",
         "",
         "set_option autoImplicit false",
         "set_option maxRecDepth 30000",
@@ -83,7 +137,19 @@ def compose_final(boundaries: list[dict]) -> None:
         + "]",
         "",
         "theorem receipt_eq : rawSteps = ConcreteLll62TraceGroup15.allSteps := by",
-        "  decide +kernel",
+        "  unfold rawSteps",
+        "  rw ["
+        + ", ".join(
+            f"ConcreteLll62ReceiptBridge{i:02d}.receipt_equal" for i in range(10)
+        )
+        + "]",
+        "  simp only ["
+        + ", ".join(f"ConcreteLll62ReceiptBridge{i:02d}.receipt" for i in range(10))
+        + ",",
+        "    "
+        + ", ".join(f"ConcreteLll62TraceGroup{i:02d}.allSteps" for i in range(16))
+        + ",",
+        "    List.append_assoc, LllRawReceiptComposition62.split_join]",
         "",
         "theorem source_accepts :",
         "    (LllTraceVerification62.check ConcreteLll62ReductionState.initial "
@@ -124,7 +190,7 @@ def compose_final(boundaries: list[dict]) -> None:
 
 
 def main() -> None:
-    _, boundaries, records = propose(100)
+    receipt, boundaries, records = propose(100)
     for group in range(10):
         first, last = group * 10, group * 10 + 9
         module = f"ConcreteLll62TableGroup{group:02d}"
@@ -210,6 +276,7 @@ def main() -> None:
         ]
         path = ROOT / "lean" / f"{module}.lean"
         path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+    receipt_bridges(receipt, records)
     compose_final(boundaries)
     print(
         "Generated ten proposed structural groups; their kernel checks remain required"
