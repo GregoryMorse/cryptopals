@@ -1,0 +1,7 @@
+import LllInitializationFoldWork62
+
+#print axioms Cryptopals.LllInitializationFoldWork62.work_bound
+#print axioms Cryptopals.LllInitializationFoldWork62.prefix_orthogonal
+#print axioms Cryptopals.LllInitializationFoldWork62.projected_row
+#print axioms Cryptopals.LllInitializationFoldWork62.source_push_bound
+#print axioms Cryptopals.LllInitializationFoldWork62.initialization_work_bound

@@ -1,0 +1,11 @@
+import LllConstructionCharges62
+
+#print axioms Cryptopals.LllConstructionCharges62.constructor_budget_mono
+#print axioms Cryptopals.LllConstructionCharges62.integer_constructor_bound
+#print axioms Cryptopals.LllConstructionCharges62.absolute_constructor_bound
+#print axioms Cryptopals.LllConstructionCharges62.guard_work_bound
+#print axioms Cryptopals.LllConstructionCharges62.integer_row_work_bound
+#print axioms Cryptopals.LllConstructionCharges62.natural_index_size
+#print axioms Cryptopals.LllConstructionCharges62.move_work_bound
+#print axioms Cryptopals.LllConstructionCharges62.eight_moves_bounded
+#print axioms Cryptopals.LllConstructionCharges62.bookkeeping_positive

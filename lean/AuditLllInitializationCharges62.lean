@@ -1,0 +1,7 @@
+import LllInitializationCharges62
+
+#print axioms Cryptopals.LllInitializationCharges62.row_constructors_bound
+#print axioms Cryptopals.LllInitializationCharges62.row_guards_bound
+#print axioms Cryptopals.LllInitializationCharges62.row_work_bound
+#print axioms Cryptopals.LllInitializationCharges62.initialization_cost_bound
+#print axioms Cryptopals.LllInitializationCharges62.projected_constructor_count

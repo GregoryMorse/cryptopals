@@ -107,6 +107,12 @@ MODULES = (
     "LllExpressionCallWork62",
     "LllReachedExpressionBounds62",
     "ConcreteLll62ExpressionWork",
+    "LllInitializationFoldWork62",
+    "LllConstructionCharges62",
+    "LllInitializationCharges62",
+    "LllUniformWorkUnits62",
+    "LllDescendingWork62",
+    "LllOuterWork62",
 )
 
 

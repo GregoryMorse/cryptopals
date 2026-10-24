@@ -1,0 +1,6 @@
+import LllOuterWork62
+
+#print axioms Cryptopals.LllOuterWork62.reached_iteration_cost
+#print axioms Cryptopals.LllOuterWork62.finish_cost_bound
+#print axioms Cryptopals.LllOuterWork62.reduction_cost_by_iterations
+#print axioms Cryptopals.LllOuterWork62.reduction_cost_bound

@@ -1,0 +1,6 @@
+import LllDescendingWork62
+
+#print axioms Cryptopals.LllDescendingWork62.skipped_zero_state
+#print axioms Cryptopals.LllDescendingWork62.single_cost_bound
+#print axioms Cryptopals.LllDescendingWork62.cost_bound
+#print axioms Cryptopals.LllDescendingWork62.reached_cost_bound
