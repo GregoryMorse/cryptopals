@@ -1,5 +1,44 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: 67 LLL mathematics endpoints and all-route matrix parity
+
+The next M06 checkpoint adds six source/audit pairs with 67 endpoints:
+manual rational normalization (22), signed nearest-integer rounding (9),
+local Gram–Schmidt size/swap algebra (18), finite dot/projection loops (7),
+general source-layout full rank (5) and its actual published host-matrix
+instance (6). The structural rank argument works in arbitrary dimensions
+and with arbitrary final row prefixes; it expands no large determinant.
+See [the full proof map](LLL_RATIONAL_ARITHMETIC.md).
+
+The combined mathematics gate passes **232 exact endpoints**, Lake
+freshness across **247 local dependency modules**, and all **254 pinned
+input hashes**. Only `propext`, `Quot.sound` and `Classical.choice` occur.
+All new source/audit targets and the combined query use `-M 2048`; retained
+dependency caps are unchanged. See the
+[completed proof receipt](benchmarks/mathematics-first-proofs.json).
+
+C# now offers an explicit manual normalization route for the entire LLL
+reduction, alongside the existing efficient gcd route. Generic policy
+selection shares one rational/Gram–Schmidt/reduction implementation.
+The source/assembly-pinned checker passes 1,584 rational cases, comparisons
+and rejection controls, plus 29 exact matrix traces in all four Python/C#
+manual/reference routes. Every one of the published 22-dimensional
+matrix's 15,417 instructions and every final matrix entry agree with the
+existing receipt; the other 28 cases add 127 instructions. Ten focused
+Python tests pass. The integer-root/group-search regression also passes
+against the current rebuilt assembly. See the
+[LLL runtime receipt](benchmarks/lll-mathematics-host-routes.json).
+
+M06's rational/rounding subgate is closed. The local update, finite
+dot/projection and structural input-rank subgates are proved and audited.
+Remaining: the outer Gram–Schmidt/positive-residual invariant, transport
+of all used coefficients through the full loop, global integer potential,
+termination/reducedness and complete branch-to-receipt composition.
+The general exposure premise for a specified hidden vector is separate.
+Five mathematical tasks remain closed and seven open/partial; the parent
+queue still has 26 open rows. This pass touched no protocol implementation or
+remote RC4 operation. Source checkpoint: `a02236e`.
+
 ## 2026-10-24: 93 further mathematical endpoints; M05 closed
 
 The second mathematics checkpoint adds 78 endpoints for M05 and 15 for

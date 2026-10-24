@@ -25,10 +25,11 @@ a witness to the input equation; it is not an argument to the program.
 
 These eleven source/audit pairs add **78** endpoints. The two array/lattice
 modules in [the lattice refinement](LATTICE_ARRAY_REFINEMENT.md) add another
-15. All 93 new bodies compile under `-M 2048`. The combined gate passes
-165 exact axiom endpoints and Lake freshness over 234 local dependency
-modules; all 241 pinned inputs match. Only standard foundational axioms
-occur. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
+15. All 93 bodies compile under `-M 2048`. The original 165-endpoint gate
+is now included in the expanded 232-endpoint/247-local-module gate, which
+also covers the [next LLL mathematics checkpoint](LLL_RATIONAL_ARITHMETIC.md).
+All 254 pinned inputs match; only standard foundational axioms occur.
+See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 ## Manual and reference numerical routes
 

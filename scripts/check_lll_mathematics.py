@@ -10,8 +10,12 @@ from datetime import UTC, datetime
 from fractions import Fraction
 from hashlib import sha256
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 from _common import ROOT, entrypoint
+
+if TYPE_CHECKING:
+    from Python.Set8.rational import Rational
 
 SOURCES = (
     "CSharp/Set8/Lattice.cs",
@@ -140,7 +144,7 @@ Console.WriteLine(JsonSerializer.Serialize(
 """
 
 
-def pair(value: Fraction) -> str:
+def pair(value: Fraction | Rational) -> str:
     return f"{value.numerator}/{value.denominator}"
 
 

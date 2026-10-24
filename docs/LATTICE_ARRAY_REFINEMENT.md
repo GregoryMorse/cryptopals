@@ -23,15 +23,18 @@ It reuses the existing kernel-certified replay rather than recomputing
 all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
-freshness pass in the combined 165-endpoint, 234-local-module mathematics
-gate, with only standard foundational axioms. See the
+freshness first passed in the 165-endpoint/234-local-module mathematics
+gate and now pass in its expanded 232-endpoint/247-local-module gate,
+with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-The combined audit is pending at that source checkpoint. The outer
+All 67 endpoints pass in the expanded 232-endpoint/247-module audit,
+with focused source/audit targets and the combined query capped at 2 GiB.
+The outer
 Gram–Schmidt and LLL controller invariants still need to connect these
 local results to every recorded branch decision. The initial basis identity and the
 fixed receipt/extractor are already certified. General lattice preservation
@@ -41,7 +44,7 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
 
 ## Next mathematical subgates
 
-1. **Rational representation and nearest integer: proved in source.**
+1. **Rational representation and nearest integer: audited and closed.**
    Both hosts have complete manual and efficient reference routes. New
    Lean proofs establish sign/cancellation, canonical uniqueness,
    arithmetic correspondence, signed division semantics and exact

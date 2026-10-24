@@ -7,8 +7,11 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 ## Proof map
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
-compile with Lean 4.35.0-rc3 and `-M 2048`. The combined freshness/axiom gate
-is pending at this source checkpoint.
+compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
+**232 exact endpoints**, Lake freshness across **247 local dependency
+modules**, and all **254 pinned input hashes**. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. See the
+[completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Mathematical scope |
 |---|---:|---|
@@ -57,7 +60,7 @@ the universal Lean theorems.
 
 ## Remaining global obligations
 
-The normalization/nearest-integer subgate is complete in source. The local
+The normalization/nearest-integer subgate is audited and complete. The local
 Gram–Schmidt algebra and finite dot/projection subgates are also proved.
 They do not yet establish the entire LLL controller. Continue in this order:
 

@@ -6,14 +6,19 @@ coverage, signed congruence enumeration and integer lattice preservation.
 Another 93 now cover finite algebraic selection, exact published orders,
 computed projected-search/CRT reconstruction, exact square-free helper
 widths/guards, manual Newton roots with logarithmic iteration counts, and
-literal array/fixture lattice preservation. The focused 234-local-module
-freshness check and all 165 exact axiom queries pass; focused targets and
+literal array/fixture lattice preservation. Another 67 establish manual
+rational normalization/rounding, finite dot/projection loops, the local
+Gram–Schmidt size/swap identities and structural full rank of the general
+source basis and published instance. The focused 247-local-module
+freshness check and all 232 exact axiom queries pass; focused targets and
 the combined query use 2 GiB, with only foundational axioms. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's next subgates are rational normalization/rounding,
-Gram–Schmidt updates and reduction control. Mixed parent challenge rows
+partial. M06's remaining subgates are the outer Gram–Schmidt invariant,
+global coefficient/control preservation and termination/reducedness.
+All four host routes also reproduce the complete published matrix trace.
+See [the exact LLL scope](LLL_RATIONAL_ARITHMETIC.md). Mixed parent challenge rows
 and the full repository audit remain open.
 
 **Challenge 57 first source checkpoint (2026-10-24): partial, row 11 open.**
