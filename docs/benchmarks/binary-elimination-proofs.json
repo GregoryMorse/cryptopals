@@ -1,13 +1,24 @@
 {
-  "recordedAtUtc": "2026-10-24T22:47:30.092892+00:00",
+  "recordedAtUtc": "2026-10-24T23:24:03.022563+00:00",
   "passed": true,
-  "status": "M09.1-and-M09.2-mathematical-subgates-closed",
+  "status": "M09.1-through-M09.3-mathematical-subgates-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
-  "theorems": 101,
+  "theorems": 209,
+  "newTheorems": 108,
+  "newModules": [
+    "BinaryColumnController",
+    "BinaryColumnInvariant",
+    "BinaryColumnRank",
+    "PackedColumnController",
+    "BinaryInputPreparation",
+    "BinaryControllerWork",
+    "CompleteBinaryController"
+  ],
   "subgateTheorems": {
     "M09.1": 31,
-    "M09.2": 70
+    "M09.2": 70,
+    "M09.3": 108
   },
   "modules": [
     "PackedMatrixSemantics",
@@ -15,7 +26,14 @@
     "BinaryRowSpan",
     "BinaryPivotSweep",
     "BinaryPivotSearch",
-    "PackedPivotRefinement"
+    "PackedPivotRefinement",
+    "BinaryColumnController",
+    "BinaryColumnInvariant",
+    "BinaryColumnRank",
+    "PackedColumnController",
+    "BinaryInputPreparation",
+    "BinaryControllerWork",
+    "CompleteBinaryController"
   ],
   "moduleTheorems": {
     "PackedMatrixSemantics": 21,
@@ -23,10 +41,17 @@
     "BinaryRowSpan": 15,
     "BinaryPivotSweep": 18,
     "BinaryPivotSearch": 19,
-    "PackedPivotRefinement": 18
+    "PackedPivotRefinement": 18,
+    "BinaryColumnController": 20,
+    "BinaryColumnInvariant": 13,
+    "BinaryColumnRank": 13,
+    "PackedColumnController": 15,
+    "BinaryInputPreparation": 21,
+    "BinaryControllerWork": 4,
+    "CompleteBinaryController": 22
   },
-  "combinedMathematicalEndpoints": 1957,
-  "localDependencyModules": 831,
+  "combinedMathematicalEndpoints": 2065,
+  "localDependencyModules": 845,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -155,6 +180,10 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "BinaryColumnController",
+        "BinaryColumnInvariant",
+        "BinaryColumnRank",
+        "BinaryControllerWork",
         "BinaryRowSpan",
         "BinaryPivotSweep",
         "BinaryPivotSearch",
@@ -167,10 +196,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1140,
+      "theorems": 1190,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "a6a39399ceeeb2825e12467ff02120661216fda8a1548387c713a9a15300f7eb"
+      "querySourceSha256": "ddfae09b9387ce00216ec977c9a3be224b69d95bee853a0a7a3cd92d0d3cae01"
     },
     {
       "name": "NumericalLll",
@@ -306,6 +335,9 @@
     {
       "name": "BinaryField",
       "modules": [
+        "PackedColumnController",
+        "BinaryInputPreparation",
+        "CompleteBinaryController",
         "PackedMatrixSemantics",
         "PackedPivotRefinement",
         "PackedRowConstruction64",
@@ -341,10 +373,10 @@
         "PolynomialWordCanonical",
         "DdfCachedArithmetic63"
       ],
-      "theorems": 455,
+      "theorems": 513,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "907627a733164364d34a5263b4103f8a6385e2596e7e71193438b70eaceb75ff"
+      "querySourceSha256": "8e498c6c458b1aeb2b0ea13901c19c39dab05fdd501a3550821031599d8633d1"
     }
   ],
   "theoremNames": [
@@ -448,7 +480,115 @@
     "Cryptopals.PackedPivotRefinement.packed_stage_span",
     "Cryptopals.PackedPivotRefinement.packed_stage_provenance",
     "Cryptopals.PackedPivotRefinement.packed_stage_column",
-    "Cryptopals.PackedPivotRefinement.packed_stage_prior_column"
+    "Cryptopals.PackedPivotRefinement.packed_stage_prior_column",
+    "Cryptopals.BinaryColumnController.initial_rank",
+    "Cryptopals.BinaryColumnController.operations_append",
+    "Cryptopals.BinaryColumnController.step_full",
+    "Cryptopals.BinaryColumnController.step_absent",
+    "Cryptopals.BinaryColumnController.step_found",
+    "Cryptopals.BinaryColumnController.step_rank_bounds",
+    "Cryptopals.BinaryColumnController.step_rank_le_rows",
+    "Cryptopals.BinaryColumnController.step_executes",
+    "Cryptopals.BinaryColumnController.step_operation_bound",
+    "Cryptopals.BinaryColumnController.run_full",
+    "Cryptopals.BinaryColumnController.run_exhausted",
+    "Cryptopals.BinaryColumnController.run_executes",
+    "Cryptopals.BinaryColumnController.run_rank_le_rows",
+    "Cryptopals.BinaryColumnController.run_rank_bounds",
+    "Cryptopals.BinaryColumnController.run_operation_bound",
+    "Cryptopals.BinaryColumnController.reduce_executes",
+    "Cryptopals.BinaryColumnController.reduce_preserves_span",
+    "Cryptopals.BinaryColumnController.reduce_preserves_kernel",
+    "Cryptopals.BinaryColumnController.reduce_provenance",
+    "Cryptopals.BinaryColumnController.reduce_operation_bound",
+    "Cryptopals.BinaryColumnInvariant.initial_prefix",
+    "Cryptopals.BinaryColumnInvariant.prefix_full_promote",
+    "Cryptopals.BinaryColumnInvariant.skipped_prefix",
+    "Cryptopals.BinaryColumnInvariant.grown_rank",
+    "Cryptopals.BinaryColumnInvariant.grown_get_old",
+    "Cryptopals.BinaryColumnInvariant.grown_get_last",
+    "Cryptopals.BinaryColumnInvariant.grown_prior_column",
+    "Cryptopals.BinaryColumnInvariant.grown_prefix",
+    "Cryptopals.BinaryColumnInvariant.step_prefix",
+    "Cryptopals.BinaryColumnInvariant.run_prefix",
+    "Cryptopals.BinaryColumnInvariant.reduce_prefix",
+    "Cryptopals.BinaryColumnInvariant.reduce_tail_zero",
+    "Cryptopals.BinaryColumnInvariant.reduce_ordered_pivots",
+    "Cryptopals.BinaryColumnRank.select_operation",
+    "Cryptopals.BinaryColumnRank.select_operations",
+    "Cryptopals.BinaryColumnRank.select_self",
+    "Cryptopals.BinaryColumnRank.active_pivot_minor",
+    "Cryptopals.BinaryColumnRank.active_rows_surjective",
+    "Cryptopals.BinaryColumnRank.active_kernel_eq",
+    "Cryptopals.BinaryColumnRank.prefix_rank_exact",
+    "Cryptopals.BinaryColumnRank.reduce_selected_kernel",
+    "Cryptopals.BinaryColumnRank.reduce_rank_exact",
+    "Cryptopals.BinaryColumnRank.reduce_rank_bounds",
+    "Cryptopals.BinaryColumnRank.reduce_full_rank",
+    "Cryptopals.BinaryColumnRank.reduce_zero_tail",
+    "Cryptopals.BinaryColumnRank.reduce_empty_budget",
+    "Cryptopals.PackedColumnController.refines_rank",
+    "Cryptopals.PackedColumnController.step_refines",
+    "Cryptopals.PackedColumnController.run_refines",
+    "Cryptopals.PackedColumnController.reduce_refines",
+    "Cryptopals.PackedColumnController.step_bounded",
+    "Cryptopals.PackedColumnController.run_bounded",
+    "Cryptopals.PackedColumnController.reduce_bounded",
+    "Cryptopals.PackedColumnController.prefix_transfer",
+    "Cryptopals.PackedColumnController.reduce_prefix",
+    "Cryptopals.PackedColumnController.reduce_rank_exact",
+    "Cryptopals.PackedColumnController.reduce_rank_bounds",
+    "Cryptopals.PackedColumnController.reduce_executes",
+    "Cryptopals.PackedColumnController.reduce_full_rank",
+    "Cryptopals.PackedColumnController.reduce_empty_budget",
+    "Cryptopals.PackedColumnController.reduce_empty_rows",
+    "Cryptopals.BinaryInputPreparation.masked_eq_mod",
+    "Cryptopals.BinaryInputPreparation.masked_bounded",
+    "Cryptopals.BinaryInputPreparation.unpack_masked",
+    "Cryptopals.BinaryInputPreparation.kept_mem_iff",
+    "Cryptopals.BinaryInputPreparation.kept_nodup",
+    "Cryptopals.BinaryInputPreparation.kept_length_le",
+    "Cryptopals.BinaryInputPreparation.source_index_injective",
+    "Cryptopals.BinaryInputPreparation.prepared_bounded",
+    "Cryptopals.BinaryInputPreparation.prepared_nonzero",
+    "Cryptopals.BinaryInputPreparation.unpack_prepared",
+    "Cryptopals.BinaryInputPreparation.masked_zero_row",
+    "Cryptopals.BinaryInputPreparation.prepared_span",
+    "Cryptopals.BinaryInputPreparation.prepared_kernel",
+    "Cryptopals.BinaryInputPreparation.prepared_rank",
+    "Cryptopals.BinaryInputPreparation.prepared_combination",
+    "Cryptopals.BinaryInputPreparation.provenance_mask_bounded",
+    "Cryptopals.BinaryInputPreparation.provenance_mask_bit",
+    "Cryptopals.BinaryInputPreparation.unpack_provenance_mask",
+    "Cryptopals.BinaryInputPreparation.source_list_filter",
+    "Cryptopals.BinaryInputPreparation.source_list_prepared",
+    "Cryptopals.BinaryInputPreparation.kept_zero_width",
+    "Cryptopals.BinaryControllerWork.sweep_charge_le",
+    "Cryptopals.BinaryControllerWork.compute_refines",
+    "Cryptopals.BinaryControllerWork.compute_bounds",
+    "Cryptopals.BinaryControllerWork.reduce_visit_bounds",
+    "Cryptopals.CompleteBinaryController.unpack_mask_operation",
+    "Cryptopals.CompleteBinaryController.unpack_masks",
+    "Cryptopals.CompleteBinaryController.mask_operation_bounded",
+    "Cryptopals.CompleteBinaryController.masks_bounded",
+    "Cryptopals.CompleteBinaryController.initial_mask_embedding",
+    "Cryptopals.CompleteBinaryController.result_mask_coefficients",
+    "Cryptopals.CompleteBinaryController.result_masks_bounded",
+    "Cryptopals.CompleteBinaryController.result_executes",
+    "Cryptopals.CompleteBinaryController.result_provenance",
+    "Cryptopals.CompleteBinaryController.result_bounded",
+    "Cryptopals.CompleteBinaryController.result_prefix",
+    "Cryptopals.CompleteBinaryController.result_span",
+    "Cryptopals.CompleteBinaryController.result_kernel",
+    "Cryptopals.CompleteBinaryController.result_rank_exact",
+    "Cryptopals.CompleteBinaryController.result_rank_bounds",
+    "Cryptopals.CompleteBinaryController.result_unit_minor",
+    "Cryptopals.CompleteBinaryController.result_leading_zero",
+    "Cryptopals.CompleteBinaryController.result_tail_zero",
+    "Cryptopals.CompleteBinaryController.result_pivots_ordered",
+    "Cryptopals.CompleteBinaryController.result_pivots_nodup",
+    "Cryptopals.CompleteBinaryController.result_operation_bound",
+    "Cryptopals.CompleteBinaryController.result_visit_bound"
   ],
   "axiomDependencies": {
     "Cryptopals.PackedMatrixSemantics.unpack_zero": [
@@ -944,6 +1084,520 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.BinaryColumnController.initial_rank": [],
+    "Cryptopals.BinaryColumnController.operations_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_absent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_found": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_rank_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_rank_le_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_executes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.step_operation_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_exhausted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_executes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_rank_le_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_rank_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.run_operation_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.reduce_executes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.reduce_preserves_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.reduce_preserves_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.reduce_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnController.reduce_operation_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.initial_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.prefix_full_promote": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.skipped_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.grown_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.grown_get_old": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.grown_get_last": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.grown_prior_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.grown_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.step_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.run_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.reduce_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.reduce_tail_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnInvariant.reduce_ordered_pivots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.select_operation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.select_operations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.select_self": [],
+    "Cryptopals.BinaryColumnRank.active_pivot_minor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.active_rows_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.active_kernel_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.prefix_rank_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_selected_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_rank_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_rank_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_full_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_zero_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryColumnRank.reduce_empty_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.refines_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.step_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.run_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.step_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.run_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.prefix_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_rank_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_rank_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_executes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_full_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_empty_budget": [
+      "propext"
+    ],
+    "Cryptopals.PackedColumnController.reduce_empty_rows": [
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.masked_eq_mod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.masked_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.unpack_masked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.kept_mem_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.kept_nodup": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.kept_length_le": [
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.source_index_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_nonzero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.unpack_prepared": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.masked_zero_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.prepared_combination": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.provenance_mask_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.provenance_mask_bit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.unpack_provenance_mask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.source_list_filter": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.source_list_prepared": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryInputPreparation.kept_zero_width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryControllerWork.sweep_charge_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryControllerWork.compute_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryControllerWork.compute_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryControllerWork.reduce_visit_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.unpack_mask_operation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.unpack_masks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.mask_operation_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.masks_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.initial_mask_embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_mask_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_masks_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_executes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_rank_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_rank_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_unit_minor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_leading_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_tail_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_pivots_ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_pivots_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_operation_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteBinaryController.result_visit_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "sourceSha256": {
@@ -1384,6 +2038,17 @@
     "lean/AuditLllDecisionTables62.lean": "81f5d50bc44b5062575e18c89f158dce76a5017d4704304119b5c8fcadf313fa",
     "lean/LllTableSegments62.lean": "20107a819f13305ed585cb68485ac7a0126e4acaf69e4fa409dbf4d5006b216a",
     "lean/AuditLllTableSegments62.lean": "64463e19d94911c487ce9183c2fbfb69218480527abcf100f377b69f48d6eb01",
+    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
+    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
+    "lean/BinaryRowSpan.lean": "6bb39f9c11b2000d3defe8dc4d9224ac60d4158be03c06f894c54c897a551792",
+    "lean/BinaryPivotSweep.lean": "8ee24a97608819afb8829ad9df0d1bd8a9bb661a50ab897b445f27c8ea675d17",
+    "lean/BinaryPivotSearch.lean": "63783e6a561de441107db44b5a5179f2b3c5b7cd4d6df2dd49eff926f53c056f",
+    "lean/BinaryColumnController.lean": "c62edc8b2580accb7b5c5ad1b22e26823d92aff1a075e6fd156a8ab6bec1f6e9",
+    "lean/AuditBinaryColumnController.lean": "3799a0c57cd3e446634941a7467bd424a1ec42ac9c15f90182ad8d74465726a8",
+    "lean/BinaryColumnInvariant.lean": "c70ff25707b5bc05c2beb319a57e6353c9aedf67e48ee57eac4bb5915cd32b28",
+    "lean/AuditBinaryColumnInvariant.lean": "f5ed7f03600f9688b83777b152e4f2e2feb59c176334a9945ae9d6300e8a194a",
+    "lean/BinaryColumnRank.lean": "62ca10d8b418074e7a65db8ee6e5077ac69328329a12c2b9d0e9749d4c0c6267",
+    "lean/AuditBinaryColumnRank.lean": "6f47f84944f15834c5be225bd10bfcdaf4b3740e9f8332375d57fb9098a4d37b",
     "lean/GCM65MooreBound.lean": "f6b474313fc4399846cf5d830640c6526a45ca9d9fbab8413d7ac1d0d07894cf",
     "lean/GCM65SparseCoeff.lean": "d45852e1ff2179d2b09cdd364adb66db2825e5530d1a89fc030a3324bbe9eeb2",
     "lean/GCM65MooreInjective.lean": "3c0f55eecd7c4301212232069494ba328ab7a694d4d205e68cd6d1d3c9de2c23",
@@ -1400,17 +2065,20 @@
     "lean/GCM64GreedyWindow.lean": "fb08d29102ed3526ae31e24b9d8aedd236783a09926e0977c8034a539c4be444",
     "lean/GCM64ExplicitSpan.lean": "765b02f2f64161da6787103fe64c3bc63573e7412cdea1e392143233fd9755f7",
     "lean/GCM64PackedSignatureSpan.lean": "78519966e8407c21517fc4d3c587b120cc6573668a1de45faf04cd720a205162",
-    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
     "lean/PackedMatrixSemantics.lean": "c4ca264dd763ad6e5d1f9f3262e989e40b8d3e0ffd0a3721d26687dae6148ba8",
-    "lean/AuditPackedMatrixSemantics.lean": "f413be02729b5ae7d26b86c286c145f17137d20603146a6ac4e4b7ec8dd0f91f",
-    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
-    "lean/BinaryRowSpan.lean": "6bb39f9c11b2000d3defe8dc4d9224ac60d4158be03c06f894c54c897a551792",
-    "lean/AuditBinaryRowSpan.lean": "c6fcc52ae90f25307d8112f82e816bd327f580cde113efd8b4c5bab7a82cfde9",
-    "lean/BinaryPivotSweep.lean": "8ee24a97608819afb8829ad9df0d1bd8a9bb661a50ab897b445f27c8ea675d17",
-    "lean/AuditBinaryPivotSweep.lean": "a25576187dbe83936bc2df79fe5c18133a65dba223614995a43f4961b18c68c1",
-    "lean/BinaryPivotSearch.lean": "63783e6a561de441107db44b5a5179f2b3c5b7cd4d6df2dd49eff926f53c056f",
-    "lean/AuditBinaryPivotSearch.lean": "dc668bdb6f45469e34ccd4bfed0cd3029bc0343290811391d076dbc988ebad3e",
     "lean/PackedPivotRefinement.lean": "97bf40b4859b53596b9b79e628a2f42eea5feee64e4180af1a570570eb074e24",
+    "lean/PackedColumnController.lean": "bc9e4b59bc5fbf730ca143cb39b6d3aa11d2f7e8bcfced14a0a576426c68baed",
+    "lean/AuditPackedColumnController.lean": "3d9bd3ab018c2bb119524f44bfacc15614377e2d7d3ded0ce62bf55da58071cf",
+    "lean/BinaryInputPreparation.lean": "724a159425654ead86d9f71a7c58320785f096cec0a6225e336148248ea001af",
+    "lean/AuditBinaryInputPreparation.lean": "431b852c697668c94b11f2b4703ed40e2f01093d821c225fcff1782192ad17ae",
+    "lean/BinaryControllerWork.lean": "a2cd3e558c0260227db22734d84f2f152f029a225ff732a2d64d50077fdd19f4",
+    "lean/AuditBinaryControllerWork.lean": "fe3f2e7c88a1516a91d89aa8c7db985c522f87f04450e30bdf76de78f47dee35",
+    "lean/CompleteBinaryController.lean": "ccadac2f369b46a65ebce9caf61605e2ccd4c958e860d339ac9b55e3c81e7f68",
+    "lean/AuditCompleteBinaryController.lean": "06fffb4b2acd7ba41d5d8a71e72ba364430a580a14316666763a237b2c2a38f0",
+    "lean/AuditPackedMatrixSemantics.lean": "f413be02729b5ae7d26b86c286c145f17137d20603146a6ac4e4b7ec8dd0f91f",
+    "lean/AuditBinaryRowSpan.lean": "c6fcc52ae90f25307d8112f82e816bd327f580cde113efd8b4c5bab7a82cfde9",
+    "lean/AuditBinaryPivotSweep.lean": "a25576187dbe83936bc2df79fe5c18133a65dba223614995a43f4961b18c68c1",
+    "lean/AuditBinaryPivotSearch.lean": "dc668bdb6f45469e34ccd4bfed0cd3029bc0343290811391d076dbc988ebad3e",
     "lean/AuditPackedPivotRefinement.lean": "d2b3e8eab1debec6d1f58ab97bde57ce86e3fa1b244eeef409c4339bcd3561ce",
     "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a",
     "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
@@ -1778,13 +2446,13 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "c7e365f8aea426cb3123d31187d2e34b9a1ca90ef267ae7f1881b29f6a26d75e",
+    "lean/lakefile.toml": "e9ec4a30a91d6062f9925be92763d19d7136a0ccfa314dc839a98180187c3016",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "6430684bb938b78717d5a16f359808f4e1e831ed146086660462a1ac02bf11a4",
+    "scripts/check_mathematical_proofs.py": "5f3663f40cb09cb8c75f068782ff83ff54fa898300469d2457e20a3d076c05cb",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
   },
-  "scope": "Dimension-parametric unsigned integer binary matrix semantics: exact pack/unpack and truncation, shift-and-mask manual parity, transpose, nested row-major lists, zero dimensions, complete 128-bit source rows and concrete row ordering. Exact first qualifying/minimum pivot and no-result conditions, counted search, computed swap/conditional XOR sweep, cleared pivot and preserved prior zero-tail columns. Computed operation traces preserve row span, kernel and source provenance; at most rows+1 operations per stage. Packed integer guards, swaps, XOR and saved pivot sweep refine the algebraic stage and retain width bounds and exact column bits. M09.3 full column controller, M09.4 generated complete kernel certificate and M09.5 highest-pivot helper remain open. No completed RREF output, native runtime implementation or protocol distribution is asserted."
+  "scope": "M09.1/M09.2 retain exact unsigned packing/parity/transpose/row-order, computed first/minimum pivot and swap/XOR sweep, kernel/span/provenance, bounds and packed saved-pivot refinement. M09.3 establishes the actual finite column controller invariant: ordered pivots, global unit minor, leading zeros and zero unprocessed tails, with skip and early-exit cases. The computed pivot count is the actual coefficient rank, including a separate unpivoted affine column. The packed integer controller refines it and retains width bounds. Actual masking/zero-row filtering preserve rank/span/kernel and retain original row indices and one-bit masks. The combined packed pipeline computes an RREF with the original rank and bounded original-row provenance masks, without a supplied preprocessing or RREF certificate. There are at most w columns, 2*w*r row-search/sweep visits and w*(r+1) emitted elementary operations in the stated loop-unit model. Empty sizes/budgets are included. M09.4 extracted kernel vectors and generated certificate, and M09.5 highest-pivot helper remain open. No native runtime implementation or protocol distribution is asserted."
 }

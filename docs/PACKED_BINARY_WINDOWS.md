@@ -58,6 +58,7 @@ Only the standard foundational axioms are allowed by that gate.
 
 This closes the M08 mathematical composition. Native language/runtime
 composition and protocol interpretation belong to the delegated workstream.
-M09 is in progress: packing/row construction and the computed pivot stage
-are proved. The complete controller, extraction/certificate and highest-pivot
-helper remain; see [the exact loop map](BINARY_ELIMINATION_LOOPS.md).
+M09 is in progress: packed rows, pivot stages and the complete controller
+with input preparation and exact original rank/provenance are proved.
+Extraction/certificate and the highest-pivot helper remain; see
+[the exact loop map](BINARY_ELIMINATION_LOOPS.md).

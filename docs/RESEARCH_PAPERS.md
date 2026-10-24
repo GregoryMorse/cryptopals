@@ -3262,8 +3262,12 @@ that kernel certificate is M09. Its first two mathematical subgates now
 have 101 additional audited endpoints: generic pack/unpack/truncation,
 manual shifted parity, source transpose/row order, exact first pivot,
 computed swap/XOR sweep and provenance, and packed saved-pivot refinement.
-The full column controller, free-column extraction/certificate and
-highest-pivot helper remain. See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
+Another 108 endpoints close the complete column controller, its derived
+RREF/rank invariant, partial pivotable columns, actual width masking and
+zero-row removal, bounded original-row provenance masks and finite loop
+work. The packed result has the original coefficient rank; no preprocessing
+or RREF certificate is assumed. Free-column extraction/certificate and
+the highest-pivot helper remain. See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
 Native runtime/protocol composition remains delegated.
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query
