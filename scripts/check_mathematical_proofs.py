@@ -139,6 +139,8 @@ MODULES = (
     "ConcreteLll62DirectionObstruction",
     "LllTraceControls62",
     "ConcreteLll62DecisionTrace",
+    "LllDecisionTables62",
+    "LllTableSegments62",
 )
 
 
@@ -434,6 +436,12 @@ def main() -> None:
         "specified witness's direction, proving even the meaningful first-"
         "vector direction gap false for this witness. Thus its actual "
         "certificate must preserve row-one correspondence. "
+        "Canonical decision tables retain every used coefficient and norm "
+        "while assigning zero to undefined unused cells. The original "
+        "triangular identities prove size/swap/round projection exactly. "
+        "A finite segment checker skips zero updates and composes checked "
+        "cache endpoints; full accepted segments lift to the existing "
+        "complete source checker. No numerical snapshot is trusted. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

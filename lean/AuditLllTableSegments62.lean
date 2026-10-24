@@ -1,0 +1,11 @@
+import LllTableSegments62
+
+#print axioms Cryptopals.LllTableSegments62.follow_append
+#print axioms Cryptopals.LllTableSegments62.follow_composes
+#print axioms Cryptopals.LllTableSegments62.follow_lifts
+#print axioms Cryptopals.LllTableSegments62.full_source_accepts
+#print axioms Cryptopals.LllTableSegments62.equal_iff
+#print axioms Cryptopals.LllTableSegments62.certificate_sound
+#print axioms Cryptopals.LllTableSegments62.certificate_complete
+#print axioms Cryptopals.LllTableSegments62.certificate_append
+#print axioms Cryptopals.LllTableSegments62.certified_full_source
