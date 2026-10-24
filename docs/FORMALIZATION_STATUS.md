@@ -1,25 +1,28 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-293 exact axiom queries and Lake freshness across 257 local dependency
+386 exact axiom queries and Lake freshness across 279 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
 reconstruction, manual integer roots, integer lattice preservation,
-normalized rational arithmetic and structural basis rank. The latest
-61 endpoints prove the complete finite Gram–Schmidt initialization:
+normalized rational arithmetic and structural basis rank. Complete
+Gram–Schmidt initialization is proved:
 prefix spans, orthogonality, positive residuals, actual coefficient/norm
 tables, every row's reconstruction and all zero-norm guards. The actual
 published 22-dimensional matrix instantiates that program without
-precomputed orthogonal data. See the
+precomputed orthogonal data. The latest 93 endpoints prove the global
+unit-triangular state invariant, full integer/descending size reductions,
+adjacent swaps, finite replay, the exact outer iteration and processed-prefix
+preservation. Reaching the end index gives the reduction inequalities;
+termination is still open. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are global reduction coefficient/control
-preservation, integer potential/termination and complexity, reducedness,
-and complete branch-to-receipt composition.
+partial. M06's remaining subgates are positive integer potential/termination,
+applicable work/bit complexity, final checker and published-branch composition.
 All four host routes also reproduce the complete published matrix trace.
-See [the exact initialization scope and next LLL obligations](LLL_GRAM_SCHMIDT.md).
+See [the global invariant scope and next LLL obligations](LLL_REDUCTION_INVARIANT.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 

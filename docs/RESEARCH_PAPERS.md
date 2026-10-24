@@ -3036,9 +3036,11 @@ Use `1/4 < delta < 1` for the standard polynomial-time guarantee;
 the challenge permits `delta=1`, but our chosen `99/100` avoids that
 endpoint issue. LLL's approximation theorem alone does not prove that
 the hidden-key vector is returned. The official fixture's row transformation,
-operation-index validity and complete guarded Gram–Schmidt initialization
-are Lean checked. Full reduction-loop preservation, termination/reducedness,
-branch-to-receipt composition and a general exposure theorem remain open. Evidence:
+operation-index validity, complete guarded Gram–Schmidt initialization,
+global update/iteration invariant and processed-prefix preservation are
+Lean checked. Positive integer potential/termination, applicable complexity,
+final checker/branch-to-receipt composition and a general exposure theorem
+remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
 [Solution8_62.lean](../lean/Solution8_62.lean).
@@ -3054,13 +3056,18 @@ and all 15,417 instructions. Another 61 endpoints now prove the complete
 finite Gram–Schmidt construction, exact used coefficient/norm tables,
 every input row's reconstruction, positive residuals and successful
 zero-norm guards on nonempty independent input. The actual host matrix
-instantiates that program without precomputed orthogonal data. Remaining:
-transport through the complete reduction loop, global integer potential,
-termination/reducedness, applicable complexity and branch-to-receipt composition.
+instantiates that program without precomputed orthogonal data. Another
+93 endpoints now prove the complete global update invariant, descending
+size reduction, adjacent swaps, finite replay, the exact source outer
+iteration and processed-prefix preservation across both branches. Reaching
+the end index gives all size/Lovasz inequalities. Remaining: global integer
+potential and complete-loop termination, applicable complexity, and final
+checker/branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
 polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
-and [complete initialization scope](LLL_GRAM_SCHMIDT.md).
+and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
+[the global invariant and exact remaining gates](LLL_REDUCTION_INVARIANT.md).
 
 ## GCM, polynomial factorization and faults
 

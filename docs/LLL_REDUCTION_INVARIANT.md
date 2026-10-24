@@ -8,7 +8,11 @@ branch certificate remain separate obligations.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-freshness/axiom gate is pending at this source checkpoint.
+gate passes **386 exact endpoints**, Lake freshness across **279 local
+dependency modules**, and all **286 pinned input hashes**. Only `propext`,
+`Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
+the combined query use the 2 GiB cap; retained dependency caps are unchanged.
+See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Scope |
 |---|---:|---|

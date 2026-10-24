@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **293 exact endpoints**, Lake freshness across **257 local
-dependency modules**, and all **264 pinned input hashes**. Only `propext`,
+gate passes **386 exact endpoints**, Lake freshness across **279 local
+dependency modules**, and all **286 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -61,26 +61,25 @@ separate from the new universal and concrete Lean proofs.
 
 ## Remaining LLL mathematics
 
-Initialization is proved and audited. Continue with the complete reducer:
+Initialization is proved and audited. The next 93 endpoints also prove
+the global integer-basis/coefficient/norm invariant, complete size
+reduction and adjacent swaps, finite replay, the exact source outer
+iteration and its processed-prefix invariant. They preserve independence,
+dimensions, positivity and the integer lattice. Reaching the end index
+gives all reduction inequalities. See
+[the global proof map](LLL_REDUCTION_INVARIANT.md).
 
-1. **Global coefficient invariant and update preservation.** Connect the
-   current integer basis to its orthogonal rows, norms and every used
-   coefficient. Lift the existing local formulas through a size reduction
-   and an adjacent swap, including unchanged earlier/later rows. Preserve
-   independence, dimensions and all index bounds. The fixed input's full
-   rank is already proved; it must be preserved by each integer update.
-2. **Reduction decisions and processed prefix.** The descending reduction
-   loop must establish `|mu[i,j]| ≤ 1/2` while preserving previously reduced
-   columns. A passed Lovasz test extends the reduced prefix; a swap and
-   `max(index-1,1)` preserve the appropriate earlier-prefix invariant.
-3. **Integer potential, termination and complexity.** Relate rational
+The complete reducer still needs:
+
+1. **Integer potential, termination and complexity.** Relate rational
    Gram–Schmidt norms to the positive integer Gram determinants of the
    original integer-row prefixes. Prove size reduction leaves the global
    potential unchanged and a swap decreases it by the already-proved local
    ratio. Use that natural potential and the bounded source index for
    termination/reducedness, then discharge the applicable quantitative
    work/bit bounds. A local ratio inequality alone is insufficient.
-4. **Published complete execution.** Connect all reached rounding and
+2. **Final checker and published complete execution.** Connect the fresh
+   reducedness checker and all reached rounding and
    Lovasz decisions to the existing row receipt. Its certified integer
    replay and returned witness are already available. Neither lattice
    membership nor general LLL reducedness proves that an arbitrary dataset

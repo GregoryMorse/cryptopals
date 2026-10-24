@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**293 exact endpoints**, Lake freshness across **257 local dependency
-modules**, and all **264 pinned input hashes**. Only `propext`, `Quot.sound`
+**386 exact endpoints**, Lake freshness across **279 local dependency
+modules**, and all **286 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -68,16 +68,23 @@ completion of every zero-norm guard. The actual published matrix
 instantiates these theorems. See
 [the initialization proof map](LLL_GRAM_SCHMIDT.md).
 
-The remaining obligations concern the entire LLL reducer:
+Another 93 endpoints now transport the initialized invariant through the
+complete descending reductions, adjacent swaps, finite replay and actual
+outer iteration. The processed prefix is preserved across both branches,
+including the boundary retreat. Every used coefficient is covered; unused
+default host cells remain unconstrained. See
+[the global invariant proof map](LLL_REDUCTION_INVARIANT.md).
 
-1. Transport the initialized invariant through the descending size-reduction loop
-   and adjacent swap, including every coefficient actually read. C#'s
-   unused default rational cells have denominator zero; the invariant
-   must cover used cells rather than assert all allocated cells are valid.
-2. Connect the `delta = 99/100` controller, index transitions and its global
-   integer Gram-determinant potential to termination/reducedness. Compose
-   the branch decisions with the existing row receipt. The local potential
-   ratio theorem alone is not the global termination argument.
+The remaining obligations concern total completion and final execution:
+
+1. Prove the global integer Gram-determinant potential is preserved by
+   size reductions and decreases on the failed `delta = 99/100` branch.
+   Use it to prove complete-loop termination, then compose the branch
+   decisions with the existing row receipt. The local ratio theorem alone
+   is not the global termination argument.
+2. Discharge applicable quantitative work/bit bounds and the final fresh
+   checker/extraction composition. General hidden-vector exposure still
+   needs its separate justified success domain.
 
 The existing array proofs establish dimensions and lattice preservation;
 the fixed row replay/extractor is kernel-certified. A general theorem that

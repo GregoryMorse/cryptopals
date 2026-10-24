@@ -1,7 +1,7 @@
 # Literal array rows and integer lattice preservation
 
 The mathematical row-update part of M06 now has two additional modules.
-The rational reduction decisions remain a separate obligation.
+The published branch-decision certificate and termination remain separate obligations.
 
 `LllArrayLattice62` proves ten endpoints for the exact `Array (Array Int)`
 operations in `LllRowReplay62.applyStep`. Its well-formedness predicate
@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 293-endpoint/257-local-module gate,
+gate and now pass in its expanded 386-endpoint/279-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,14 +32,16 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 293-endpoint/257-module audit,
+All 67 endpoints pass in the expanded 386-endpoint/279-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
 Another 61 audited endpoints now prove the complete finite Gram–Schmidt
 initialization, including its actual tables, positive residuals, all
 zero-norm guards and the published instance. See
-[the initialization proof map](LLL_GRAM_SCHMIDT.md). The global LLL reducer
-invariant still needs to connect these results to every recorded branch
-decision. The initial basis identity and the
+[the initialization proof map](LLL_GRAM_SCHMIDT.md). The next 93 audited
+endpoints prove the full update/iteration invariant and processed-prefix
+preservation; see [the global proof map](LLL_REDUCTION_INVARIANT.md).
+Termination, complexity and the complete recorded branch decisions remain
+open. The initial basis identity and the
 fixed receipt/extractor are already certified. General lattice preservation
 does not establish that arbitrary data exposes a chosen hidden vector;
 any broader success claim still needs a justified short-vector/exposure
@@ -59,15 +61,18 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    proofs. The general source basis and published instance have structural
    full-rank proofs. The complete finite initialization now has exact
    coefficient/norm tables, reconstruction, positive residuals and a
-   proved guard-completion theorem. Remaining: transport of that invariant
-   through every reached size reduction and swap. C# leaves unused
+   proved guard-completion theorem. The global invariant is now proved
+   through every admissible size reduction/swap and the complete descending
+   loop. C# leaves unused
    `Rational[][]` cells at the default denominator-zero struct value: the
    invariant must cover every cell actually read below the diagonal, rather
    than falsely assert that all allocated cells are normalized rationals.
-3. **Reduction control and fixed execution.** Connect the source's
-   `delta = 99/100`, rounding choices, descending previous-row loop and
-   `max(index-1,1)` swap transition to valid row instructions. Establish the
-   appropriate LLL potential/reducedness properties and connect the fixed
+3. **Reduction control preserved; total completion/fixed execution open.**
+   The exact `delta = 99/100` iteration, descending rounding loop, source
+   index bounds and `max(index-1,1)` transition preserve the processed
+   prefix. Reaching the end index supplies all reduction inequalities.
+   Establish the integer potential, termination and complexity, then
+   complete the fresh checker and connect the fixed
    execution to its 15,417-operation receipt. The general assertion that
    LLL exposes a specified hidden vector still needs a separate justified
    premise; it does not follow from lattice preservation or reducedness.

@@ -1,5 +1,43 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: global LLL invariants, 93 new endpoints
+
+Eleven source/audit pairs prove the global integer-basis/orthogonal
+decomposition invariant, complete source row/coefficient size reduction,
+the full descending rounding loop, actual initialization-table copying,
+adjacent-swap reconstruction/norm/orthogonality preservation, finite
+instruction replay, the exact `99/100` outer iteration and processed-prefix
+preservation. The actual published matrix instantiates all these results.
+Every step preserves the integer lattice and rational linear independence.
+No new rank or successful-result callback is supplied after initialization.
+See [the 93-endpoint proof map](LLL_REDUCTION_INVARIANT.md).
+
+The end-index theorem gives every half-size and Lovasz inequality. The
+passed branch extends the processed prefix, and the swap branch preserves
+exactly the source retreat `max(index-1,1)`, including index one. The source
+next index remains within `[1,m]`. This proves the controller's preservation
+properties; it does not establish termination of its unbounded loop.
+
+The combined mathematics gate passes **386 exact endpoints**, Lake
+freshness across **279 local dependency modules**, and all **286 pinned
+input hashes**. Only `propext`, `Quot.sound` and `Classical.choice` occur.
+All new source/audit targets and the combined query use `-M 2048`; retained
+dependency caps are unchanged. See the
+[completed proof receipt](benchmarks/mathematics-first-proofs.json).
+
+No Python/C# implementation changed. Both existing numerical receipts
+still match every pinned source and the tested assembly, including all
+four routes' agreement on the published 15,417 instructions. Those results
+remain runtime evidence, not a kernel certificate of every branch choice.
+
+M06's global update and processed-prefix subgates are closed. Remaining:
+the positive integer Gram-determinant potential and complete-loop
+termination, applicable work/bit bounds, final fresh checker and complete
+published-branch composition. The general hidden-vector exposure domain
+is still separate. Five mathematical tasks are closed and seven remain
+open/partial; the parent queue still has 26 open rows. Source checkpoint:
+`6626356`. No protocol implementation or remote operation was touched.
+
 ## 2026-10-24: complete guarded Gram–Schmidt, 61 new endpoints
 
 Five source/audit pairs prove the complete finite initialization. Their
