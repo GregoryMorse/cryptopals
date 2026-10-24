@@ -58,5 +58,6 @@ Only the standard foundational axioms are allowed by that gate.
 
 This closes the M08 mathematical composition. Native language/runtime
 composition and protocol interpretation belong to the delegated workstream.
-M09 is next: prove the binary elimination and kernel-basis computation
-produces its stated certificate, including all dimensions and branches.
+M09 is in progress: packing/row construction and the computed pivot stage
+are proved. The complete controller, extraction/certificate and highest-pivot
+helper remain; see [the exact loop map](BINARY_ELIMINATION_LOOPS.md).

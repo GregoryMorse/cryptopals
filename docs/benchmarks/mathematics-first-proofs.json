@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-24T22:22:39.530843+00:00",
+  "recordedAtUtc": "2026-10-24T22:47:30.092892+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and each dependency-family endpoint query; retained dependency target caps are unchanged",
-  "theorems": 1856,
-  "localDependencyModules": 816,
+  "theorems": 1957,
+  "localDependencyModules": 831,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -445,18 +445,9 @@
     "lean/AuditLllDecisionTables62.lean": "81f5d50bc44b5062575e18c89f158dce76a5017d4704304119b5c8fcadf313fa",
     "lean/LllTableSegments62.lean": "20107a819f13305ed585cb68485ac7a0126e4acaf69e4fa409dbf4d5006b216a",
     "lean/AuditLllTableSegments62.lean": "64463e19d94911c487ce9183c2fbfb69218480527abcf100f377b69f48d6eb01",
-    "lean/GCM64GreedyWindow.lean": "fb08d29102ed3526ae31e24b9d8aedd236783a09926e0977c8034a539c4be444",
-    "lean/GCM64ExplicitSpan.lean": "765b02f2f64161da6787103fe64c3bc63573e7412cdea1e392143233fd9755f7",
-    "lean/GCM64PackedSignatureSpan.lean": "78519966e8407c21517fc4d3c587b120cc6573668a1de45faf04cd720a205162",
-    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a",
-    "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
-    "lean/PackedBinaryIndependence.lean": "11c6554b2e242b7cdfc0150bac95cc6d3946c0256716c8dd78714762e01ff131",
-    "lean/AuditPackedBinaryIndependence.lean": "1afa3cedd4c0f4b15f7f998068578b937435d85b6ffcb63308c969c91febb0fd",
-    "lean/GCM64PairedSelector.lean": "97b448235e85a914c01aa3b57088b70a61bcc3bb2b66aefed4f6de1019eaffe9",
     "lean/GCM65MooreBound.lean": "f6b474313fc4399846cf5d830640c6526a45ca9d9fbab8413d7ac1d0d07894cf",
     "lean/GCM65SparseCoeff.lean": "d45852e1ff2179d2b09cdd364adb66db2825e5530d1a89fc030a3324bbe9eeb2",
     "lean/GCM65MooreInjective.lean": "3c0f55eecd7c4301212232069494ba328ab7a694d4d205e68cd6d1d3c9de2c23",
-    "lean/GCM64MooreInterpolation.lean": "70ee5d491a48c933961ad577f1677f3aee6d009bc7604ab98619c18a6a8d94df",
     "lean/GF128Bit.lean": "354b73dabd3ed2e998dac26c0bd9c5c2bc429e5adb53caf71d6c410349950ac9",
     "lean/GF128Polynomial.lean": "3226423714aa059b43a2f76e9f4d1d1795e19563b73c42fcf48e728934ec11e2",
     "lean/GF128Rabin.lean": "1efbfa4b920a69c9a992fb88a2cacb28fc2dc2dddc653fc5b2183caa5bf0445e",
@@ -465,13 +456,31 @@
     "lean/GCM65WordColumns.lean": "5709d07095bff2da136c53fd371a63dc2b5a218df964b89d54e08c3a2411d333",
     "lean/GCM65Coordinates.lean": "7aa6252d860011b3306d958d322fa60dfe217412bba5f21c19a0f9a2401bca19",
     "lean/GCM65WordBasis.lean": "5a513bdf8f0beec4f8891a4c51c8b90d446b336173925ff6febec900f4e4b879",
+    "lean/GCM65PackedRow.lean": "96ab5d41b84d38a398da928ff0fca496800319faeb1ac6f1dd9673d7f13298f5",
+    "lean/GCM65DotParity.lean": "2299bc8c776aa86538c436d8ba8eefc5d90e2db2f5b57cef384047cc67727ffc",
+    "lean/GCM64GreedyWindow.lean": "fb08d29102ed3526ae31e24b9d8aedd236783a09926e0977c8034a539c4be444",
+    "lean/GCM64ExplicitSpan.lean": "765b02f2f64161da6787103fe64c3bc63573e7412cdea1e392143233fd9755f7",
+    "lean/GCM64PackedSignatureSpan.lean": "78519966e8407c21517fc4d3c587b120cc6573668a1de45faf04cd720a205162",
+    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
+    "lean/PackedMatrixSemantics.lean": "c4ca264dd763ad6e5d1f9f3262e989e40b8d3e0ffd0a3721d26687dae6148ba8",
+    "lean/AuditPackedMatrixSemantics.lean": "f413be02729b5ae7d26b86c286c145f17137d20603146a6ac4e4b7ec8dd0f91f",
+    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
+    "lean/BinaryRowSpan.lean": "6bb39f9c11b2000d3defe8dc4d9224ac60d4158be03c06f894c54c897a551792",
+    "lean/AuditBinaryRowSpan.lean": "c6fcc52ae90f25307d8112f82e816bd327f580cde113efd8b4c5bab7a82cfde9",
+    "lean/BinaryPivotSweep.lean": "8ee24a97608819afb8829ad9df0d1bd8a9bb661a50ab897b445f27c8ea675d17",
+    "lean/AuditBinaryPivotSweep.lean": "a25576187dbe83936bc2df79fe5c18133a65dba223614995a43f4961b18c68c1",
+    "lean/BinaryPivotSearch.lean": "63783e6a561de441107db44b5a5179f2b3c5b7cd4d6df2dd49eff926f53c056f",
+    "lean/AuditBinaryPivotSearch.lean": "dc668bdb6f45469e34ccd4bfed0cd3029bc0343290811391d076dbc988ebad3e",
+    "lean/PackedPivotRefinement.lean": "97bf40b4859b53596b9b79e628a2f42eea5feee64e4180af1a570570eb074e24",
+    "lean/AuditPackedPivotRefinement.lean": "d2b3e8eab1debec6d1f58ab97bde57ce86e3fa1b244eeef409c4339bcd3561ce",
+    "lean/GCMGray.lean": "2b8dbacde38e55e2e7b10b4f64251afaad5b94b1a02ec65875cfc5eaaee5951a",
+    "lean/GCM64GrayScan.lean": "2d765083e231e2eb4f9fb285a39c63f75e5907d5dd290961b6daf1e38cdf1424",
+    "lean/GCM64MooreInterpolation.lean": "70ee5d491a48c933961ad577f1677f3aee6d009bc7604ab98619c18a6a8d94df",
     "lean/GCM64SmallCandidateRank.lean": "223a7b978ce0badeacb0140c0713f1ce3d6f7cb2a0858cfd1589d2ed61c76936",
     "lean/GCM64EditPadding.lean": "14130d17c95863dff45afb217b75d4db0fb186fd6f6865a6be7c4cc8004ae7a2",
     "lean/GCM64ProjectedMapSurjective.lean": "6fb2f6651aac34e17f4e097c4adaa1470110caaac1d69467d178569225106a55",
     "lean/GCM64LargeCandidateRank.lean": "1493b8b062b529ddbd2461a81f9e09591aaab8b1cd58d283d415272b90da252c",
     "lean/GCM64UniversalWordWindow.lean": "9f9d841dea8e331246d01efc3398687810283891e316a4e2a34d2ebdf989b55f",
-    "lean/GCM65PackedRow.lean": "96ab5d41b84d38a398da928ff0fca496800319faeb1ac6f1dd9673d7f13298f5",
-    "lean/GCM65DotParity.lean": "2299bc8c776aa86538c436d8ba8eefc5d90e2db2f5b57cef384047cc67727ffc",
     "lean/GCM64PackedDependency.lean": "67d3ebd381b6e028cd4ceb39a1d4b41db185a856c49e9a14aa0072465385928b",
     "lean/GCM64ProbeExistence.lean": "c7b3f2e74d5290da74ce1d20325cf679b11b5740533b8cf86dda18d27afa29b6",
     "lean/GCM64CandidateEffect.lean": "4cba135bf193c9bfccec9e7d674c883839ba8cf28c77052037599d98248d4319",
@@ -479,16 +488,22 @@
     "lean/GCM64SourceProgress.lean": "894f47e2665ffdc2a846749081a51557e467ca74a356009bb55a7ff15b3fe074",
     "lean/GCM64PackedEdit.lean": "1b0d0d73ba66b858df5ed337cc13f39adf41d6456f79277d5053f6c303376535",
     "lean/GCM64PackedGrayWindow.lean": "af41b6392d3377ad01fd6c211c22ef87d539e1ac8f867c9c9ba195d08aa69a0d",
+    "lean/GCM64PackedBasisCertificate.lean": "03a1e71ab471226e39ebb1bc0edc21e2c12bccbb92cc9808adcc165c10a60531",
+    "lean/GCM64HostSignatureRows.lean": "a19f80dd90762c899cce134c229734a90d046fbd41bf1e4f02165e7ca5052c19",
+    "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
+    "lean/GCM64ShiftScan.lean": "6d58d2f5b9b047a29718bae6564d906309ff4f80ec54445cd04a4d7abfce5892",
+    "lean/GCM64RowAssembly.lean": "d44ad7fcee9859aa17b5a0fcd9aca5e241b524042d3c0d09600fe57be75286e6",
+    "lean/GCM64FullMapRows.lean": "830f21fe0498a9e02d77c2d70f5f6d6e5783c1d3d40868563ec03a02ea1c7ce5",
+    "lean/PackedRowConstruction64.lean": "6750c83dc62a2cbc3f5821b13ad0b4867d0138cd1c8401f88aacdea037355140",
+    "lean/AuditPackedRowConstruction64.lean": "f01deac915f7d534dae6e24feb4b146c4ad7a0a123cf3ceb75fd8c3543519422",
+    "lean/PackedBinaryIndependence.lean": "11c6554b2e242b7cdfc0150bac95cc6d3946c0256716c8dd78714762e01ff131",
+    "lean/AuditPackedBinaryIndependence.lean": "1afa3cedd4c0f4b15f7f998068578b937435d85b6ffcb63308c969c91febb0fd",
+    "lean/GCM64PairedSelector.lean": "97b448235e85a914c01aa3b57088b70a61bcc3bb2b66aefed4f6de1019eaffe9",
     "lean/GCM64HostGrayAccumulator.lean": "c56fb33fccd7c32854af220b7161cfabb75b6895c46cbcb0880b65e3fd469bb0",
     "lean/SelectedPackedWindow.lean": "8463df991b5acf7c5b67460e9db1f7f85e4929f1ac79504be1ab20ce35623a68",
     "lean/AuditSelectedPackedWindow.lean": "8d32d25de4d26ec1b89a5a4e12b9bebeb264d524a7e805504fc5d5952d0e0f54",
-    "lean/GCM64RrefNullspace.lean": "332b17d794db7ef6767b84e57af30b2f283f1383ab8f0226b646a21391a3c0fa",
-    "lean/GCM64PackedBasisCertificate.lean": "03a1e71ab471226e39ebb1bc0edc21e2c12bccbb92cc9808adcc165c10a60531",
-    "lean/GCM64HostSignatureRows.lean": "a19f80dd90762c899cce134c229734a90d046fbd41bf1e4f02165e7ca5052c19",
     "lean/GCM64PackedSignatureEffect.lean": "6c0dd7928eb600fd21988bf7fcc80ccfe02c43c1946ddb8572e0cad454dbd8f0",
-    "lean/GCM64RowProvenanceCertificate.lean": "be0c8f6ea3d2d9d2524e3052f567325612358c051ef89fbcb4c000f763874feb",
     "lean/GCM64PackedRowProvenance.lean": "24cd91b4b1f298765f13e8966599923fa9fff741da36651c30d364a596b0cc97",
-    "lean/GCM64SelectedEffect.lean": "fb952f6fd9861763d432ea68490067fbe02da36f0e3dce656b72e3d5a46ac342",
     "lean/GCM64HostXorSelected.lean": "3672c8b82be046f564622794d3bf5e75253edebc47f670c29c5cc91648884ffc",
     "lean/GCM64CertifiedExplicitWindow.lean": "cf714e5f95a8d3368b6e319d2bacec49ee099573e527bccf58daf631490a2c47",
     "lean/GCM64UniversalCertifiedSelector.lean": "ac658e42c19a2394162cb49af101acd1ac3460978826592f0b006d0822aab838",
@@ -824,10 +839,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "9ebfacedf00d4b3bac7c9c5629a01bd69386cb46d957c22b6e5c531e20dc3e5b",
+    "lean/lakefile.toml": "c7e365f8aea426cb3123d31187d2e34b9a1ca90ef267ae7f1881b29f6a26d75e",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "3316cb83a4cc3fa9344320f2b5bf86571bf0fd38605cdc1f08bf3f32451803d0",
+    "scripts/check_mathematical_proofs.py": "6430684bb938b78717d5a16f359808f4e1e831ed146086660462a1ac02bf11a4",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -1882,6 +1897,107 @@
     "Cryptopals.LllTableSegments62.certificate_complete",
     "Cryptopals.LllTableSegments62.certificate_append",
     "Cryptopals.LllTableSegments62.certified_full_source",
+    "Cryptopals.PackedMatrixSemantics.unpack_zero",
+    "Cryptopals.PackedMatrixSemantics.unpack_mod",
+    "Cryptopals.PackedMatrixSemantics.unpack_pack",
+    "Cryptopals.PackedMatrixSemantics.pack_unpack",
+    "Cryptopals.PackedMatrixSemantics.pack_unpack_bounded",
+    "Cryptopals.PackedMatrixSemantics.manual_dot_linear",
+    "Cryptopals.PackedMatrixSemantics.shifted_dot_linear",
+    "Cryptopals.PackedMatrixSemantics.manual_dot_zero_iff",
+    "Cryptopals.PackedMatrixSemantics.manual_dot_width_zero",
+    "Cryptopals.PackedMatrixSemantics.transpose_bit",
+    "Cryptopals.PackedMatrixSemantics.transpose_bounded",
+    "Cryptopals.PackedMatrixSemantics.unpack_transpose",
+    "Cryptopals.PackedMatrixSemantics.transpose_dot",
+    "Cryptopals.PackedMatrixSemantics.flat_row_nested",
+    "Cryptopals.PackedMatrixSemantics.flat_row_numeric",
+    "Cryptopals.PackedMatrixSemantics.row_major_eq_ofFn",
+    "Cryptopals.PackedMatrixSemantics.row_major_length",
+    "Cryptopals.PackedMatrixSemantics.row_major_get",
+    "Cryptopals.PackedMatrixSemantics.row_major_zero_outer",
+    "Cryptopals.PackedMatrixSemantics.row_major_zero_inner",
+    "Cryptopals.PackedMatrixSemantics.packed_kernel_iff",
+    "Cryptopals.BinaryRowSpan.row_mem_span",
+    "Cryptopals.BinaryRowSpan.xor_row_span_le",
+    "Cryptopals.BinaryRowSpan.xor_row_involutive",
+    "Cryptopals.BinaryRowSpan.xor_row_span",
+    "Cryptopals.BinaryRowSpan.swap_row_span_le",
+    "Cryptopals.BinaryRowSpan.swap_row_span",
+    "Cryptopals.BinaryRowSpan.swap_keeps_equal_column",
+    "Cryptopals.BinaryRowSpan.operation_preserves_span",
+    "Cryptopals.BinaryRowSpan.operations_preserve_span",
+    "Cryptopals.BinaryRowSpan.swap_combined",
+    "Cryptopals.BinaryRowSpan.xor_combined",
+    "Cryptopals.BinaryRowSpan.operation_combined",
+    "Cryptopals.BinaryRowSpan.operations_combined",
+    "Cryptopals.BinaryRowSpan.identity_combined",
+    "Cryptopals.BinaryRowSpan.computed_provenance",
+    "Cryptopals.BinaryPivotSweep.binary_ne_one_zero",
+    "Cryptopals.BinaryPivotSweep.clear_one_pivot",
+    "Cryptopals.BinaryPivotSweep.clear_one_other",
+    "Cryptopals.BinaryPivotSweep.clear_one_column",
+    "Cryptopals.BinaryPivotSweep.clear_one_zero_preserved",
+    "Cryptopals.BinaryPivotSweep.clear_one_keeps_column",
+    "Cryptopals.BinaryPivotSweep.sweep_pivot",
+    "Cryptopals.BinaryPivotSweep.sweep_zero_preserved",
+    "Cryptopals.BinaryPivotSweep.sweep_clears_member",
+    "Cryptopals.BinaryPivotSweep.sweep_keeps_column",
+    "Cryptopals.BinaryPivotSweep.all_rows_pivot_column",
+    "Cryptopals.BinaryPivotSweep.all_rows_preserves_prior_column",
+    "Cryptopals.BinaryPivotSweep.computed_trace_exec",
+    "Cryptopals.BinaryPivotSweep.sweep_preserves_kernel",
+    "Cryptopals.BinaryPivotSweep.sweep_preserves_span",
+    "Cryptopals.BinaryPivotSweep.sweep_computed_provenance",
+    "Cryptopals.BinaryPivotSweep.trace_length_le",
+    "Cryptopals.BinaryPivotSweep.all_rows_work_bound",
+    "Cryptopals.BinaryPivotSearch.find_none_iff",
+    "Cryptopals.BinaryPivotSearch.find_some_spec",
+    "Cryptopals.BinaryPivotSearch.find_minimum",
+    "Cryptopals.BinaryPivotSearch.index_ordered",
+    "Cryptopals.BinaryPivotSearch.first_none_iff",
+    "Cryptopals.BinaryPivotSearch.first_some_spec",
+    "Cryptopals.BinaryPivotSearch.first_exhausted",
+    "Cryptopals.BinaryPivotSearch.first_some_iff_minimum",
+    "Cryptopals.BinaryPivotSearch.counted_refines",
+    "Cryptopals.BinaryPivotSearch.counted_work_bound",
+    "Cryptopals.BinaryPivotSearch.stage_trace_exec",
+    "Cryptopals.BinaryPivotSearch.stage_pivot_column",
+    "Cryptopals.BinaryPivotSearch.stage_keeps_prior_column",
+    "Cryptopals.BinaryPivotSearch.stage_skipped_column",
+    "Cryptopals.BinaryPivotSearch.stage_preserves_span",
+    "Cryptopals.BinaryPivotSearch.stage_preserves_kernel",
+    "Cryptopals.BinaryPivotSearch.stage_computed_provenance",
+    "Cryptopals.BinaryPivotSearch.stage_provenance_from",
+    "Cryptopals.BinaryPivotSearch.stage_work_bound",
+    "Cryptopals.PackedPivotRefinement.unpack_xor",
+    "Cryptopals.PackedPivotRefinement.unpack_swap",
+    "Cryptopals.PackedPivotRefinement.unpack_entry_one",
+    "Cryptopals.PackedPivotRefinement.shifted_guard",
+    "Cryptopals.PackedPivotRefinement.unpack_clear_one",
+    "Cryptopals.PackedPivotRefinement.packed_clear_pivot",
+    "Cryptopals.PackedPivotRefinement.unpack_sweep",
+    "Cryptopals.PackedPivotRefinement.saved_sweep_eq",
+    "Cryptopals.PackedPivotRefinement.unpack_saved_sweep",
+    "Cryptopals.PackedPivotRefinement.packed_find_refines",
+    "Cryptopals.PackedPivotRefinement.packed_stage_refines",
+    "Cryptopals.PackedPivotRefinement.packed_sweep_bounded",
+    "Cryptopals.PackedPivotRefinement.packed_stage_bounded",
+    "Cryptopals.PackedPivotRefinement.packed_stage_kernel",
+    "Cryptopals.PackedPivotRefinement.packed_stage_span",
+    "Cryptopals.PackedPivotRefinement.packed_stage_provenance",
+    "Cryptopals.PackedPivotRefinement.packed_stage_column",
+    "Cryptopals.PackedPivotRefinement.packed_stage_prior_column",
+    "Cryptopals.PackedRowConstruction64.full_row_transpose",
+    "Cryptopals.PackedRowConstruction64.full_row_manual_dot",
+    "Cryptopals.PackedRowConstruction64.candidate_equation_manual_route",
+    "Cryptopals.PackedRowConstruction64.forced_row_major",
+    "Cryptopals.PackedRowConstruction64.residual_row_major",
+    "Cryptopals.PackedRowConstruction64.forced_row_numeric",
+    "Cryptopals.PackedRowConstruction64.residual_row_numeric",
+    "Cryptopals.PackedRowConstruction64.nested_index_numeric",
+    "Cryptopals.PackedRowConstruction64.empty_forced_row_list",
+    "Cryptopals.PackedRowConstruction64.empty_residual_row_list",
     "Cryptopals.PackedBinaryIndependence.bits_zero",
     "Cryptopals.PackedBinaryIndependence.bits_xor",
     "Cryptopals.PackedBinaryIndependence.bits_injective",
@@ -7751,6 +7867,500 @@
       "Quot.sound",
       "propext"
     ],
+    "Cryptopals.PackedMatrixSemantics.unpack_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.unpack_mod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.unpack_pack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.pack_unpack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.pack_unpack_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.manual_dot_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.shifted_dot_linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.manual_dot_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.manual_dot_width_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.transpose_bit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.transpose_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.unpack_transpose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.transpose_dot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.flat_row_nested": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.flat_row_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.row_major_eq_ofFn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.row_major_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.row_major_get": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.row_major_zero_outer": [
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.row_major_zero_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedMatrixSemantics.packed_kernel_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.row_mem_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.xor_row_span_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.xor_row_involutive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.xor_row_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.swap_row_span_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.swap_row_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.swap_keeps_equal_column": [
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.operation_preserves_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.operations_preserve_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.swap_combined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.xor_combined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.operation_combined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.operations_combined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.identity_combined": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryRowSpan.computed_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.binary_ne_one_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.clear_one_pivot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.clear_one_other": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.clear_one_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.clear_one_zero_preserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.clear_one_keeps_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_pivot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_zero_preserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_clears_member": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_keeps_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.all_rows_pivot_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.all_rows_preserves_prior_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.computed_trace_exec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_preserves_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_preserves_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.sweep_computed_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.trace_length_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSweep.all_rows_work_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.find_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.find_some_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.find_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.index_ordered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.first_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.first_some_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.first_exhausted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.first_some_iff_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.counted_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.counted_work_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_trace_exec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_pivot_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_keeps_prior_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_skipped_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_preserves_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_preserves_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_computed_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_provenance_from": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BinaryPivotSearch.stage_work_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_xor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_entry_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.shifted_guard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_clear_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_clear_pivot": [
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_sweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.saved_sweep_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.unpack_saved_sweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_find_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_sweep_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_provenance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedPivotRefinement.packed_stage_prior_column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.full_row_transpose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.full_row_manual_dot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.candidate_equation_manual_route": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.forced_row_major": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.residual_row_major": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.forced_row_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.residual_row_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.nested_index_numeric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.empty_forced_row_list": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PackedRowConstruction64.empty_residual_row_list": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "Cryptopals.PackedBinaryIndependence.bits_zero": [
       "Classical.choice",
       "Quot.sound",
@@ -11404,6 +12014,9 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "BinaryRowSpan",
+        "BinaryPivotSweep",
+        "BinaryPivotSearch",
         "PackedBinaryIndependence",
         "LllCompleteReadout62",
         "LllRawReceiptComposition62",
@@ -11413,10 +12026,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1088,
+      "theorems": 1140,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d99645e44ff6a3ca164eae6947e3751f9b72b4b2f895dc0e722647bd004c7334"
+      "querySourceSha256": "a6a39399ceeeb2825e12467ff02120661216fda8a1548387c713a9a15300f7eb"
     },
     {
       "name": "NumericalLll",
@@ -11552,6 +12165,9 @@
     {
       "name": "BinaryField",
       "modules": [
+        "PackedMatrixSemantics",
+        "PackedPivotRefinement",
+        "PackedRowConstruction64",
         "SelectedPackedWindow",
         "SourceSelectedWindow64",
         "PolynomialNormalization63",
@@ -11584,12 +12200,12 @@
         "PolynomialWordCanonical",
         "DdfCachedArithmetic63"
       ],
-      "theorems": 406,
+      "theorems": 455,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "58dbea41a47bf238b5ae93c951329252a8b9ceb78a9f356c4157a081ec513810"
+      "querySourceSha256": "907627a733164364d34a5263b4103f8a6385e2596e7e71193438b70eaceb75ff"
     }
   ],
-  "focusedConfigurationSha256": "96bc8813d1788c5e7789f8ff67d06954e64137273a3abf4c1a991add5c618016",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. Canonical polynomial coefficient lists have unique field meaning; unit tests, division by one and congruent monic gcds are exact. A symbolic-width Frobenius cache law is instantiated at 128 bits. The actual cached DDF state derives its invariant across both unit-skipping and exact-division/modulus-reduction branches. The optimized early-stop loop terminates by decreasing list length minus degree index, preserves its product and emits classified nonunit buckets plus an irreducible terminal tail. Output degree labels are strictly increasing. Its derivative-gcd input guard accepts every valid square-free input and rejects exactly the nonsquare-free cases on the stated nonzero monic canonical domain. The actual cached gcd divides the current polynomial; the exact-quotient remainder guard always accepts the computed nonunit split. Any computed proper gcd constructs exact coprime EDF children with strictly smaller degrees. Manual binary polynomial modular powers have quotient/evaluation semantics and exponent-bit work bounds. Finite-component cardinality and the preliminary unit gcd derive the cubic identity; the exact eight mixed coefficient seeds and cubic component-selection gcd are identified. The separate linear path uses eight mixed seeds followed by only the 128 descending-bit multiples of X, with first-match completeness and at most 136 tests. The guarded cubic prefix uses at most 16 gcd tests and eight modular powers. Dimension checks, the degree base case, both prefixes, complete trace fallback and exact left-then-right recursion compose into irreducible output with product reconstruction, degree labels, exact leaf/split counts and a degree-quadratic bound on total gcd tests. No random splitter law is assigned to deterministic seeds. Yun's word-level unit guard, omitted unit layers, exact divisions and multiplicity increments refine its polynomial loop. Every source invariant is initialized and preserved. Terminal remaining is exactly one and its repeated polynomial passes the actual indexed odd-coefficient check. The indexed even-coefficient square-root list is exact, halves degree and initializes a smaller canonical monic input. Complete inseparable recursion, multiplicity doubling and manual stable sorting reconstruct the original polynomial with square-free pairwise-coprime positive layers. Equal-key subsequences and all multiplicities are preserved. Total Yun rounds are at most twice input degree; square-root depth is bounded by its bit length; output size, actual sort candidates and complete manual-sort work have degree bounds. The coefficient-count multiplicity budget is exactly polynomial degree. Computed square-free layers feed the actual cached DDF and source EDF loops, preserving source multiplicities, exact irreducible products and pairwise coprimality of all final factors. Each returned factor is traced to its computed multiplicity layer. Public manual monic normalization restores the original leading coefficient; exact word reconstruction, zero rejection and the explicit constant branch are proved for raw coefficient lists. A manual fixed-width radix renderer proves numeric coefficient tuple order equivalent to 32-digit lowercase hexadecimal ordinal order, including leading zeros. Manual stable final sorting preserves products, irreducibility, exponents and both host orders. Every returned exponent is the exact algebraic multiplicity; all monic irreducible divisors occur uniquely and factors do not repeat. The actual shrinking-remainder trial divisor loop returns exactly the degree's prime divisors. The cached Rabin loop's word gcd screens and final reduced-list equality accept exactly irreducible normalized inputs. Counted early stopping has at most n Frobenius rounds/gcds and 128*n squarings. The manual shrinking degree-budget/canonical/monic/Rabin/reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimmed input and the C# additional canonical-input guard are covered. The complete checked mathematical pipeline rejects exactly zero and terminates successfully on every nonzero input. This closes M07 mathematics, not protocol execution or native runtime/library implementation verification. For M08, exact bit-vector/integer unpacking preserves binary coefficients, and independence implies injectivity of an arbitrary-width packed signature on the 17 selected directions. The actual paired subset-XOR selector's first 17 vectors retain their source signatures and independence. The existing kernel-basis certificate supplies the size guard. The same returned window, rather than an existential replacement, reaches a nonzero distinguishable vector annihilated by any 16-bit linear constraint within 131071 positive Gray indices, also for the exact bounded running integer XOR accumulator. No public-signature identity-minor or signature-injectivity premise is supplied to that composition. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "4f536e9c639e2e748e85e93b14ea2d72f8f1ca9173187bcf41243a939b32fd13",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. Canonical polynomial coefficient lists have unique field meaning; unit tests, division by one and congruent monic gcds are exact. A symbolic-width Frobenius cache law is instantiated at 128 bits. The actual cached DDF state derives its invariant across both unit-skipping and exact-division/modulus-reduction branches. The optimized early-stop loop terminates by decreasing list length minus degree index, preserves its product and emits classified nonunit buckets plus an irreducible terminal tail. Output degree labels are strictly increasing. Its derivative-gcd input guard accepts every valid square-free input and rejects exactly the nonsquare-free cases on the stated nonzero monic canonical domain. The actual cached gcd divides the current polynomial; the exact-quotient remainder guard always accepts the computed nonunit split. Any computed proper gcd constructs exact coprime EDF children with strictly smaller degrees. Manual binary polynomial modular powers have quotient/evaluation semantics and exponent-bit work bounds. Finite-component cardinality and the preliminary unit gcd derive the cubic identity; the exact eight mixed coefficient seeds and cubic component-selection gcd are identified. The separate linear path uses eight mixed seeds followed by only the 128 descending-bit multiples of X, with first-match completeness and at most 136 tests. The guarded cubic prefix uses at most 16 gcd tests and eight modular powers. Dimension checks, the degree base case, both prefixes, complete trace fallback and exact left-then-right recursion compose into irreducible output with product reconstruction, degree labels, exact leaf/split counts and a degree-quadratic bound on total gcd tests. No random splitter law is assigned to deterministic seeds. Yun's word-level unit guard, omitted unit layers, exact divisions and multiplicity increments refine its polynomial loop. Every source invariant is initialized and preserved. Terminal remaining is exactly one and its repeated polynomial passes the actual indexed odd-coefficient check. The indexed even-coefficient square-root list is exact, halves degree and initializes a smaller canonical monic input. Complete inseparable recursion, multiplicity doubling and manual stable sorting reconstruct the original polynomial with square-free pairwise-coprime positive layers. Equal-key subsequences and all multiplicities are preserved. Total Yun rounds are at most twice input degree; square-root depth is bounded by its bit length; output size, actual sort candidates and complete manual-sort work have degree bounds. The coefficient-count multiplicity budget is exactly polynomial degree. Computed square-free layers feed the actual cached DDF and source EDF loops, preserving source multiplicities, exact irreducible products and pairwise coprimality of all final factors. Each returned factor is traced to its computed multiplicity layer. Public manual monic normalization restores the original leading coefficient; exact word reconstruction, zero rejection and the explicit constant branch are proved for raw coefficient lists. A manual fixed-width radix renderer proves numeric coefficient tuple order equivalent to 32-digit lowercase hexadecimal ordinal order, including leading zeros. Manual stable final sorting preserves products, irreducibility, exponents and both host orders. Every returned exponent is the exact algebraic multiplicity; all monic irreducible divisors occur uniquely and factors do not repeat. The actual shrinking-remainder trial divisor loop returns exactly the degree's prime divisors. The cached Rabin loop's word gcd screens and final reduced-list equality accept exactly irreducible normalized inputs. Counted early stopping has at most n Frobenius rounds/gcds and 128*n squarings. The manual shrinking degree-budget/canonical/monic/Rabin/reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimmed input and the C# additional canonical-input guard are covered. The complete checked mathematical pipeline rejects exactly zero and terminates successfully on every nonzero input. This closes M07 mathematics, not protocol execution or native runtime/library implementation verification. For M08, exact bit-vector/integer unpacking preserves binary coefficients, and independence implies injectivity of an arbitrary-width packed signature on the 17 selected directions. The actual paired subset-XOR selector's first 17 vectors retain their source signatures and independence. The existing kernel-basis certificate supplies the size guard. The same returned window, rather than an existential replacement, reaches a nonzero distinguishable vector annihilated by any 16-bit linear constraint within 131071 positive Gray indices, also for the exact bounded running integer XOR accumulator. No public-signature identity-minor or signature-injectivity premise is supplied to that composition. M09.1 composes dimension-parametric integer packing/truncation, manual shifted parity, transpose and exact nested row-major lists, including zero sizes, with the existing full-width source rows. M09.2 proves exact first qualifying pivot/minimum and empty-search conditions, counted search, computed swap and conditional XOR sweep, pivot-column clearing and preservation of prior zero-tail columns. The actual computed operation trace preserves row span, kernel and source provenance. Unsigned packed operations and the literal saved-pivot sweep refine this stage, retain width bounds, and have the same cleared/prior column bits. The column controller and extraction are remaining M09 subgates; no RREF output is assumed as a proof of those uncompleted loops. No cryptographic distribution, protocol execution or physical resource claim."
 }

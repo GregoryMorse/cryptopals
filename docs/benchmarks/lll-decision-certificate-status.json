@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-24T22:22:39.530843+00:00",
+  "recordedAtUtc": "2026-10-24T22:47:30.092892+00:00",
   "passed": true,
   "status": "full-numerical-kernel-certificate-closed",
   "compilerMemoryCapMiB": 2048,
@@ -13,8 +13,8 @@
   "primitiveRoundsPerCheck": 20,
   "independentBuildJobs": 2,
   "leafBuildSeconds": 2043.411,
-  "combinedMathematicalEndpoints": 1856,
-  "localDependencyModules": 816,
+  "combinedMathematicalEndpoints": 1957,
+  "localDependencyModules": 831,
   "standardAxiomsOnly": true,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
@@ -736,10 +736,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "9ebfacedf00d4b3bac7c9c5629a01bd69386cb46d957c22b6e5c531e20dc3e5b",
+    "lean/lakefile.toml": "c7e365f8aea426cb3123d31187d2e34b9a1ca90ef267ae7f1881b29f6a26d75e",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "3316cb83a4cc3fa9344320f2b5bf86571bf0fd38605cdc1f08bf3f32451803d0",
+    "scripts/check_mathematical_proofs.py": "6430684bb938b78717d5a16f359808f4e1e831ed146086660462a1ac02bf11a4",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -886,6 +886,9 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "BinaryRowSpan",
+        "BinaryPivotSweep",
+        "BinaryPivotSearch",
         "PackedBinaryIndependence",
         "LllCompleteReadout62",
         "LllRawReceiptComposition62",
@@ -895,10 +898,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1088,
+      "theorems": 1140,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d99645e44ff6a3ca164eae6947e3751f9b72b4b2f895dc0e722647bd004c7334"
+      "querySourceSha256": "a6a39399ceeeb2825e12467ff02120661216fda8a1548387c713a9a15300f7eb"
     },
     {
       "name": "NumericalLll",
@@ -1034,6 +1037,9 @@
     {
       "name": "BinaryField",
       "modules": [
+        "PackedMatrixSemantics",
+        "PackedPivotRefinement",
+        "PackedRowConstruction64",
         "SelectedPackedWindow",
         "SourceSelectedWindow64",
         "PolynomialNormalization63",
@@ -1066,10 +1072,10 @@
         "PolynomialWordCanonical",
         "DdfCachedArithmetic63"
       ],
-      "theorems": 406,
+      "theorems": 455,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "58dbea41a47bf238b5ae93c951329252a8b9ceb78a9f356c4157a081ec513810"
+      "querySourceSha256": "907627a733164364d34a5263b4103f8a6385e2596e7e71193438b70eaceb75ff"
     }
   ]
 }

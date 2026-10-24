@@ -3258,8 +3258,13 @@ guard. These 34 exact endpoints use no public-signature identity-minor,
 assumed injection or successful scan premise, and introduce no
 random-sampling claim. See the
 [proof map](PACKED_BINARY_WINDOWS.md). Proving the elimination loop produces
-that kernel certificate is M09; native runtime/protocol composition remains
-delegated.
+that kernel certificate is M09. Its first two mathematical subgates now
+have 101 additional audited endpoints: generic pack/unpack/truncation,
+manual shifted parity, source transpose/row order, exact first pivot,
+computed swap/XOR sweep and provenance, and packed saved-pivot refinement.
+The full column controller, free-column extraction/certificate and
+highest-pivot helper remain. See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
+Native runtime/protocol composition remains delegated.
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query
 trace, giving a same-victim cap of 16,646,020. The remaining source trace
