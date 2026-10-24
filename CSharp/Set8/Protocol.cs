@@ -20,6 +20,16 @@ internal static class Protocol
     public static byte[] Mac(byte[] secret, bool manual = false) => manual
         ? Set5.Sha256Manual.HmacDigest(Set5.Sha256Manual.Digest(secret), Message)
         : HMACSHA256.HashData(SHA256.HashData(secret), Message);
+
+    public static bool Equal(byte[] left, byte[] right, bool manual = false)
+    {
+        if (!manual) return CryptographicOperations.FixedTimeEquals(left, right);
+        if (left.Length != right.Length) return false;
+        int difference = 0;
+        for (int index = 0; index < left.Length; index++)
+            difference |= left[index] ^ right[index];
+        return difference == 0;
+    }
 }
 
 internal sealed class MultiplicativeVictim(BigInteger secret, BigInteger prime)
@@ -31,7 +41,7 @@ internal sealed class MultiplicativeVictim(BigInteger secret, BigInteger prime)
     public byte[] Exchange(BigInteger peer) => Protocol.Mac(Protocol.Encode(BigInteger.ModPow(peer, secret, prime)));
 
     public byte[] ExchangeManual(BigInteger peer) =>
-        Protocol.Mac(Protocol.Encode(NumberTheory.PowModManual(peer, secret, prime)));
+        Protocol.Mac(Protocol.Encode(NumberTheory.PowModManual(peer, secret, prime), true), true);
 }
 
 internal sealed class InvalidCurveVictim(BigInteger secret, WeierstrassCurve arithmetic)

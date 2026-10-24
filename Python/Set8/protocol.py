@@ -52,10 +52,16 @@ class MultiplicativeVictim:
         return power(generator, self.secret, self.prime)
 
     def exchange(
-        self, peer_public: int, *, power: Callable[[int, int, int], int] = pow
+        self,
+        peer_public: int,
+        *,
+        power: Callable[[int, int, int], int] = pow,
+        manual: bool = False,
     ) -> AuthenticatedMessage:
         shared = power(peer_public, self.secret, self.prime)
-        return AuthenticatedMessage(MESSAGE, mac(encode_integer(shared)))
+        return AuthenticatedMessage(
+            MESSAGE, mac(encode_integer(shared, manual=manual), manual=manual)
+        )
 
 
 @dataclass(frozen=True)
@@ -70,5 +76,15 @@ class InvalidCurveVictim:
         return AuthenticatedMessage(MESSAGE, mac(encode_point(shared)))
 
 
-def tag_matches(packet: AuthenticatedMessage, secret: bytes) -> bool:
-    return compare_digest(packet.tag, mac(secret, packet.message))
+def tag_matches(
+    packet: AuthenticatedMessage, secret: bytes, *, manual: bool = False
+) -> bool:
+    expected = mac(secret, packet.message, manual=manual)
+    if not manual:
+        return compare_digest(packet.tag, expected)
+    if len(packet.tag) != len(expected):
+        return False
+    difference = 0
+    for received, computed in zip(packet.tag, expected, strict=True):
+        difference |= received ^ computed
+    return difference == 0

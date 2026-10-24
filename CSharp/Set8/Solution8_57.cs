@@ -1,11 +1,21 @@
 using System.Numerics;
-using System.Security.Cryptography;
 
 namespace Cryptopals.Set8;
 
 internal sealed record ConfinementResult(
     BigInteger Recovered, BigInteger Secret, BigInteger ModulusProduct,
-    BigInteger[] Moduli, BigInteger[] Residues);
+    BigInteger[] Moduli, BigInteger[] Residues)
+{
+    public long TagComparisons
+    {
+        get
+        {
+            long total = 0;
+            foreach (BigInteger residue in Residues) total += checked((long)residue + 1);
+            return total;
+        }
+    }
+}
 
 internal sealed class HonestAlice(BigInteger secret)
 {
@@ -18,8 +28,7 @@ internal sealed class HonestAlice(BigInteger secret)
         BigInteger shared = manual ?
             NumberTheory.PowModManual(bobPublic, secret, Solution8_57.P) :
             BigInteger.ModPow(bobPublic, secret, Solution8_57.P);
-        return CryptographicOperations.FixedTimeEquals(packet,
-            Protocol.Mac(Protocol.Encode(shared)));
+        return Protocol.Equal(packet, Protocol.Mac(Protocol.Encode(shared, manual), manual), manual);
     }
 }
 
@@ -42,15 +51,17 @@ internal static class Solution8_57
         return alice.Accepts(bobPublic, packet, manual);
     }
 
-    private static int Recover(MultiplicativeVictim victim, int order, bool manual)
+    public static int RecoverResidue(Func<BigInteger, byte[]> oracle, int order, bool manual)
     {
+        if (order < 2) throw new ArgumentOutOfRangeException(nameof(order));
         Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
             manual ? NumberTheory.PowModManual : BigInteger.ModPow;
         BigInteger element = NumberTheory.ExactOrderElement(P, P - 1, order, power), shared = 1;
-        byte[] expected = manual ? victim.ExchangeManual(element) : victim.Exchange(element);
+        byte[] expected = oracle(element);
         for (int residue = 0; residue < order; residue++)
         {
-            if (CryptographicOperations.FixedTimeEquals(expected, Protocol.Mac(Protocol.Encode(shared)))) return residue;
+            if (Protocol.Equal(expected, Protocol.Mac(Protocol.Encode(shared, manual), manual), manual))
+                return residue;
             shared = shared * element % P;
         }
         throw new InvalidOperationException("Subgroup oracle failed.");
@@ -66,10 +77,16 @@ internal static class Solution8_57
         BigInteger product = 1;
         foreach (int order in NumberTheory.SmallPrimeFactors(J, 65535))
         {
-            moduli.Add(order); residues.Add(Recover(victim, order, manual)); product *= order;
+            moduli.Add(order);
+            residues.Add(RecoverResidue(manual ? victim.ExchangeManual : victim.Exchange, order, manual));
+            product *= order;
             if (product > Q) break;
         }
-        (BigInteger recovered, BigInteger period) = NumberTheory.Crt(residues, moduli);
+        (BigInteger recovered, BigInteger period) = NumberTheory.Crt(residues, moduli, manual);
+        BigInteger publicKey = manual ? NumberTheory.PowModManual(G, recovered, P) :
+            BigInteger.ModPow(G, recovered, P);
+        if (recovered < 1 || recovered >= Q || publicKey != victim.PublicKey(G, manual))
+            throw new ArithmeticException("Subgroup residues failed public-key verification.");
         return new(recovered, secretValue, period, [.. moduli], [.. residues]);
     }
 

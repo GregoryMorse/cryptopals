@@ -41,7 +41,17 @@ def inverse(value: int, modulus: int) -> int:
     return old_s % modulus
 
 
-def crt(residues: Iterable[int], moduli: Iterable[int]) -> tuple[int, int]:
+def gcd_manual(left: int, right: int) -> int:
+    """Euclid's remainder loop, retained beside the native gcd reference."""
+    left, right = abs(left), abs(right)
+    while right:
+        left, right = right, left % right
+    return left
+
+
+def crt(
+    residues: Iterable[int], moduli: Iterable[int], *, manual: bool = False
+) -> tuple[int, int]:
     """Generalized CRT, returning the least solution and its period."""
     x, period = 0, 1
     pairs = list(zip(residues, moduli, strict=True))
@@ -50,7 +60,7 @@ def crt(residues: Iterable[int], moduli: Iterable[int]) -> tuple[int, int]:
     for residue, modulus in pairs:
         if modulus <= 0:
             raise ValueError("CRT moduli must be positive")
-        common = gcd(period, modulus)
+        common = gcd_manual(period, modulus) if manual else gcd(period, modulus)
         difference = residue - x
         if difference % common:
             raise ValueError("inconsistent congruences")

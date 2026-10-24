@@ -1,8 +1,6 @@
 """Challenge 57: recover a DH exponent with small-subgroup confinement."""
 
 from dataclasses import dataclass
-from itertools import count
-from math import prod
 
 from Python.Set8.number_theory import (
     crt,
@@ -41,6 +39,13 @@ class ConfinementResult:
     moduli: tuple[int, ...]
     modulus_product: int
 
+    @property
+    def tag_comparisons(self) -> int:
+        total = 0
+        for residue in self.residues:
+            total += residue + 1
+        return total
+
 
 @dataclass(frozen=True)
 class HonestAlice:
@@ -55,7 +60,7 @@ class HonestAlice:
     ) -> bool:
         power = pow_mod_manual if manual else pow
         shared = power(bob_public, self.secret, P)
-        return tag_matches(packet, encode_integer(shared))
+        return tag_matches(packet, encode_integer(shared, manual=manual), manual=manual)
 
 
 def honest_exchange(*, manual: bool = True) -> bool:
@@ -63,19 +68,21 @@ def honest_exchange(*, manual: bool = True) -> bool:
     bob = MultiplicativeVictim(BOB_SECRET, P)
     power = pow_mod_manual if manual else pow
     bob_public = bob.public_key(G, power=power)
-    packet = bob.exchange(alice.public_key(manual=manual), power=power)
+    packet = bob.exchange(alice.public_key(manual=manual), power=power, manual=manual)
     return alice.accepts(bob_public, packet, manual=manual)
 
 
 def recover_residue(
     victim: MultiplicativeVictim, order: int, *, manual: bool = True
 ) -> int:
+    if order < 2:
+        raise ValueError("subgroup order must exceed one")
     power = pow_mod_manual if manual else pow
-    element = exact_order_element(P, P - 1, order, count(2), power=power)
-    response = victim.exchange(element, power=power)
+    element = exact_order_element(P, P - 1, order, range(2, P), power=power)
+    response = victim.exchange(element, power=power, manual=manual)
     shared = 1
     for residue in range(order):
-        if tag_matches(response, encode_integer(shared)):
+        if tag_matches(response, encode_integer(shared, manual=manual), manual=manual):
             return residue
         shared = shared * element % P
     raise RuntimeError("authenticated oracle did not identify a subgroup residue")
@@ -87,12 +94,19 @@ def solve(secret: int = BOB_SECRET, *, manual: bool = True) -> ConfinementResult
     victim = MultiplicativeVictim(secret, P)
     moduli: list[int] = []
     residues: list[int] = []
+    product = 1
     for order in small_prime_factors(J, (1 << 16) - 1):
         moduli.append(order)
         residues.append(recover_residue(victim, order, manual=manual))
-        if prod(moduli) > Q:
+        product *= order
+        if product > Q:
             break
-    recovered, modulus_product = crt(residues, moduli)
+    recovered, modulus_product = crt(residues, moduli, manual=manual)
+    power = pow_mod_manual if manual else pow
+    if not 1 <= recovered < Q or power(G, recovered, P) != victim.public_key(
+        G, power=power
+    ):
+        raise RuntimeError("subgroup residues failed public-key verification")
     return ConfinementResult(
         recovered, secret, tuple(residues), tuple(moduli), modulus_product
     )

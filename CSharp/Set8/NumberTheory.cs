@@ -38,8 +38,17 @@ internal static class NumberTheory
         return Mod(oldS, modulus);
     }
 
+    public static BigInteger GcdManual(BigInteger left, BigInteger right)
+    {
+        left = BigInteger.Abs(left);
+        right = BigInteger.Abs(right);
+        while (right != 0) (left, right) = (right, left % right);
+        return left;
+    }
+
     public static (BigInteger Value, BigInteger Period) Crt(
-        IReadOnlyList<BigInteger> residues, IReadOnlyList<BigInteger> moduli)
+        IReadOnlyList<BigInteger> residues, IReadOnlyList<BigInteger> moduli,
+        bool manual = false)
     {
         if (residues.Count == 0 || residues.Count != moduli.Count)
             throw new ArgumentException("CRT requires matching nonempty inputs.");
@@ -48,7 +57,8 @@ internal static class NumberTheory
         {
             BigInteger modulus = moduli[index];
             if (modulus <= 0) throw new ArgumentException("CRT moduli must be positive.");
-            BigInteger common = BigInteger.GreatestCommonDivisor(period, modulus);
+            BigInteger common = manual ? GcdManual(period, modulus) :
+                BigInteger.GreatestCommonDivisor(period, modulus);
             BigInteger difference = residues[index] - value;
             if (difference % common != 0) throw new ArgumentException("Inconsistent congruences.");
             BigInteger reduced = modulus / common;
@@ -91,11 +101,12 @@ internal static class NumberTheory
     {
         if (groupOrder % order != 0) throw new ArgumentException("Order does not divide group order.");
         power ??= BigInteger.ModPow;
-        for (BigInteger candidate = 2; ; candidate++)
+        for (BigInteger candidate = 2; candidate < prime; candidate++)
         {
             BigInteger element = power(candidate, groupOrder / order, prime);
             if (element != 1 && power(element, order, prime) == 1) return element;
         }
+        throw new ArgumentException("No exact-order element in the finite candidate range.");
     }
 
     public static BigInteger MultiplicativeKangaroo(
