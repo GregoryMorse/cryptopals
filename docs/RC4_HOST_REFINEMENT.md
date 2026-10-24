@@ -3,7 +3,9 @@
 Status, 2026-10-24: the three new source models
 [compile at 2 GiB](benchmarks/rc4-host56-local-sources.json). The
 operational cache, both current host runners and 55 focused Python tests
-pass. The fresh dependency build and combined axiom gate are in progress;
+pass. All 21 new endpoints also pass a
+[direct standard-axiom audit at 2 GiB](benchmarks/rc4-host56-direct-audit.json).
+The fresh dependency build and combined axiom gate are in progress;
 remaining-gap rows 09–10 stay open until that receipt passes.
 
 ## Exact contract

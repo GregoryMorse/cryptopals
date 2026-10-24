@@ -1,0 +1,149 @@
+{
+  "recordedAtUtc": "2026-10-24T00:04:56.060764+00:00",
+  "passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "seconds": 13.121,
+  "theorems": 21,
+  "theoremNames": [
+    "Cryptopals.RC4HostMargin56.loop_score_eq_model",
+    "Cryptopals.RC4HostMargin56.manual_winner_eq_model",
+    "Cryptopals.RC4HostMargin56.other_byte_ne",
+    "Cryptopals.RC4HostMargin56.fold_max_lt",
+    "Cryptopals.RC4HostMargin56.runner_up_lt_iff",
+    "Cryptopals.RC4HostMargin56.manual_margin_eq_model",
+    "Cryptopals.RC4HostMargin56.margin_guard_iff_certificate",
+    "Cryptopals.RC4HostMargin56.winner_margin_nonnegative",
+    "Cryptopals.RC4FixedTableGuard56.rows_total",
+    "Cryptopals.RC4FixedTableGuard56.rows_discrete_guard",
+    "Cryptopals.RC4FixedTableGuard56.first_max_eq_mode",
+    "Cryptopals.RC4FixedTableGuard56.fixed_table_host_guard",
+    "Cryptopals.RC4HostResult56.counts_eq_model",
+    "Cryptopals.RC4HostResult56.selected_eq_model",
+    "Cryptopals.RC4HostResult56.recover_eq_correct_iff",
+    "Cryptopals.RC4HostResult56.recover_failure_iff",
+    "Cryptopals.RC4HostResult56.finish_failure_iff",
+    "Cryptopals.RC4HostResult56.minimum_query_budget",
+    "Cryptopals.RC4HostResult56.minimum_query_counter_safe",
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled",
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_128"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.RC4HostMargin56.loop_score_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.manual_winner_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.other_byte_ne": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.fold_max_lt": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.runner_up_lt_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.manual_margin_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.margin_guard_iff_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostMargin56.winner_margin_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4FixedTableGuard56.rows_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4FixedTableGuard56.rows_discrete_guard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4FixedTableGuard56.first_max_eq_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4FixedTableGuard56.fixed_table_host_guard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.counts_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.selected_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.recover_eq_correct_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.recover_failure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.finish_failure_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.minimum_query_budget": [
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.minimum_query_counter_safe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256": {
+    "lean/RC4HostMargin56.lean": "4117b9e2eabf82df254312b00649027adae0465519eac79c68100178d0779428",
+    "lean/AuditRC4HostMargin56.lean": "697e9c5426088080f379a9ca133c6e22f70aadb5b74fb7f6c0bdcf5bdc625f53",
+    "lean/RC4FixedTableGuard56.lean": "0a8075e46bb305d007e3030069d9e30bef7405761050fdc6167f3dc1fe2cd695",
+    "lean/AuditRC4FixedTableGuard56.lean": "aff4bebc43599a00a18175ddec39e326046f34cafedffd7a9e25e4f8a9274733",
+    "lean/RC4HostResult56.lean": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6",
+    "lean/AuditRC4HostResult56.lean": "dc29fca6c7318142bb9c401321869dd631810d2d06cc0911354162cab16e9ea3"
+  },
+  "auditOutputSha256": "8f45cba31ab295aa8214b483e43aac4cbe5f122c802a9b08c804fee0fa6e5189",
+  "lakeFreshnessChecked": false,
+  "populationHypothesis": "RC4ScoreMomentTotal.H_RC4",
+  "populationHypothesisProved": false,
+  "conditionalTotalFailureBound": "3*2^-130 < 2^-128",
+  "unconditionalFailureBoundCertified": false,
+  "scope": "Direct axiom audit of all 21 new host endpoints using explicit existing artifact maps; three matching source modules separately compile at 2048 MiB. This is not the full fresh 222-module dependency gate."
+}
