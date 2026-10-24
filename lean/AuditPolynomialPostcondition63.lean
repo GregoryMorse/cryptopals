@@ -1,0 +1,20 @@
+import PolynomialPostcondition63
+
+#print axioms Cryptopals.PolynomialPostcondition63.monic_fixed
+#print axioms Cryptopals.PolynomialPostcondition63.irreducible_words_iff
+#print axioms Cryptopals.PolynomialPostcondition63.entry_check_sound
+#print axioms Cryptopals.PolynomialPostcondition63.entry_check_complete
+#print axioms Cryptopals.PolynomialPostcondition63.budget_check_sound
+#print axioms Cryptopals.PolynomialPostcondition63.budget_check_complete
+#print axioms Cryptopals.PolynomialPostcondition63.budget_check_iff
+#print axioms Cryptopals.PolynomialPostcondition63.weight_perm
+#print axioms Cryptopals.PolynomialPostcondition63.input_degree
+#print axioms Cryptopals.PolynomialPostcondition63.computed_certificate
+#print axioms Cryptopals.PolynomialPostcondition63.certificate_sound
+#print axioms Cryptopals.PolynomialPostcondition63.factor_accepts
+#print axioms Cryptopals.PolynomialPostcondition63.factor_rejects_iff
+#print axioms Cryptopals.PolynomialPostcondition63.certificate_trim
+#print axioms Cryptopals.PolynomialPostcondition63.csharp_certificate_iff
+#print axioms Cryptopals.PolynomialPostcondition63.computed_csharp_certificate
+#print axioms Cryptopals.PolynomialPostcondition63.factor_constant
+#print axioms Cryptopals.PolynomialPostcondition63.complete_nonzero

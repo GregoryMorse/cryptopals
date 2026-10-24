@@ -1,0 +1,17 @@
+import TrialPrimeDivisors63
+
+#print axioms Cryptopals.TrialPrimeDivisors63.strip_le
+#print axioms Cryptopals.TrialPrimeDivisors63.strip_positive
+#print axioms Cryptopals.TrialPrimeDivisors63.strip_not_divisible
+#print axioms Cryptopals.TrialPrimeDivisors63.strip_divides
+#print axioms Cryptopals.TrialPrimeDivisors63.strip_preserves_other_primes
+#print axioms Cryptopals.TrialPrimeDivisors63.trial_is_prime
+#print axioms Cryptopals.TrialPrimeDivisors63.next_divisor
+#print axioms Cryptopals.TrialPrimeDivisors63.next_remaining_le
+#print axioms Cryptopals.TrialPrimeDivisors63.next_strict
+#print axioms Cryptopals.TrialPrimeDivisors63.loop_stopped
+#print axioms Cryptopals.TrialPrimeDivisors63.terminal_prime
+#print axioms Cryptopals.TrialPrimeDivisors63.primes_are_prime
+#print axioms Cryptopals.TrialPrimeDivisors63.primes_complete
+#print axioms Cryptopals.TrialPrimeDivisors63.division_guard
+#print axioms Cryptopals.TrialPrimeDivisors63.rounds_bound

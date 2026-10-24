@@ -1,0 +1,13 @@
+import PolynomialMultiplicity63
+
+#print axioms Cryptopals.PolynomialMultiplicity63.coprime_product
+#print axioms Cryptopals.PolynomialMultiplicity63.member_multiplicity
+#print axioms Cryptopals.PolynomialMultiplicity63.scalar_unit
+#print axioms Cryptopals.PolynomialMultiplicity63.output_scalar_product
+#print axioms Cryptopals.PolynomialMultiplicity63.output_multiplicity
+#print axioms Cryptopals.PolynomialMultiplicity63.output_power_dvd_iff
+#print axioms Cryptopals.PolynomialMultiplicity63.output_multiplicity_nat
+#print axioms Cryptopals.PolynomialMultiplicity63.output_no_repeated_factors
+#print axioms Cryptopals.PolynomialMultiplicity63.prime_divides_product
+#print axioms Cryptopals.PolynomialMultiplicity63.output_covers_irreducibles
+#print axioms Cryptopals.PolynomialMultiplicity63.output_unique_monic_factor

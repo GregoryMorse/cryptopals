@@ -1,0 +1,23 @@
+import PolynomialNormalization63
+
+#print axioms Cryptopals.PolynomialNormalization63.normalized_degree
+#print axioms Cryptopals.PolynomialNormalization63.as_entries_product
+#print axioms Cryptopals.PolynomialNormalization63.factors_product
+#print axioms Cryptopals.PolynomialNormalization63.factors_irreducible
+#print axioms Cryptopals.PolynomialNormalization63.factors_good
+#print axioms Cryptopals.PolynomialNormalization63.factors_pairwise
+#print axioms Cryptopals.PolynomialNormalization63.factors_weight
+#print axioms Cryptopals.PolynomialNormalization63.factors_length_bound
+#print axioms Cryptopals.PolynomialNormalization63.factors_constant
+#print axioms Cryptopals.PolynomialNormalization63.leading_nonzero
+#print axioms Cryptopals.PolynomialNormalization63.scalar_reconstruction
+#print axioms Cryptopals.PolynomialNormalization63.repeat_multiply_denote
+#print axioms Cryptopals.PolynomialNormalization63.reconstruct_loop_denote
+#print axioms Cryptopals.PolynomialNormalization63.reconstruct_denote
+#print axioms Cryptopals.PolynomialNormalization63.reconstruct_canonical
+#print axioms Cryptopals.PolynomialNormalization63.reconstruct_exact
+#print axioms Cryptopals.PolynomialNormalization63.constant_shape
+#print axioms Cryptopals.PolynomialNormalization63.checked_accepts
+#print axioms Cryptopals.PolynomialNormalization63.checked_rejects_iff
+#print axioms Cryptopals.PolynomialNormalization63.checked_sound
+#print axioms Cryptopals.PolynomialNormalization63.checked_constant

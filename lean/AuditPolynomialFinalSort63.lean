@@ -1,0 +1,20 @@
+import PolynomialFinalSort63
+
+#print axioms Cryptopals.PolynomialFinalSort63.insert_perm
+#print axioms Cryptopals.PolynomialFinalSort63.sort_perm
+#print axioms Cryptopals.PolynomialFinalSort63.sort_mem
+#print axioms Cryptopals.PolynomialFinalSort63.insert_ordered
+#print axioms Cryptopals.PolynomialFinalSort63.sort_ordered
+#print axioms Cryptopals.PolynomialFinalSort63.insert_at_key
+#print axioms Cryptopals.PolynomialFinalSort63.sort_stable
+#print axioms Cryptopals.PolynomialFinalSort63.sort_product
+#print axioms Cryptopals.PolynomialFinalSort63.factor_permutation
+#print axioms Cryptopals.PolynomialFinalSort63.factor_good
+#print axioms Cryptopals.PolynomialFinalSort63.factor_irreducible
+#print axioms Cryptopals.PolynomialFinalSort63.factor_pairwise
+#print axioms Cryptopals.PolynomialFinalSort63.factor_numeric_ordered
+#print axioms Cryptopals.PolynomialFinalSort63.factor_ordinal_ordered
+#print axioms Cryptopals.PolynomialFinalSort63.factor_python_ordered
+#print axioms Cryptopals.PolynomialFinalSort63.factor_reconstruction
+#print axioms Cryptopals.PolynomialFinalSort63.checked_accepts
+#print axioms Cryptopals.PolynomialFinalSort63.checked_rejects_iff

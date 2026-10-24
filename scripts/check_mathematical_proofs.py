@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PolynomialNormalization63",
+    "FixedWidthRadixOrder63",
+    "PolynomialHexOrder63",
+    "PolynomialFinalSort63",
+    "PolynomialMultiplicity63",
+    "TrialPrimeDivisors63",
+    "RabinCached63",
+    "RabinSource63",
+    "PolynomialPostcondition63",
     "PolynomialFactorPipeline63",
     "YunSource63",
     "YunSeparation63",
@@ -709,8 +718,27 @@ def main() -> None:
         "and source EDF loops, preserving source multiplicities, exact "
         "irreducible products and pairwise coprimality of all final factors. "
         "Each returned factor is traced to its computed multiplicity layer. "
-        "Public input normalization, zero/constant branches, final factor "
-        "ordering and source postcondition-checker composition remain open. "
+        "Public manual monic normalization restores the original leading "
+        "coefficient; exact word reconstruction, zero rejection and the "
+        "explicit constant branch are proved for raw coefficient lists. "
+        "A manual fixed-width radix renderer proves numeric coefficient "
+        "tuple order equivalent to 32-digit lowercase hexadecimal ordinal "
+        "order, including leading zeros. Manual stable final sorting "
+        "preserves products, irreducibility, exponents and both host orders. "
+        "Every returned exponent is the exact algebraic multiplicity; "
+        "all monic irreducible divisors occur uniquely and factors do not "
+        "repeat. The actual shrinking-remainder trial divisor loop returns "
+        "exactly the degree's prime divisors. The cached Rabin loop's "
+        "word gcd screens and final reduced-list equality accept exactly "
+        "irreducible normalized inputs. Counted early stopping has at most "
+        "n Frobenius rounds/gcds and 128*n squarings. The manual shrinking "
+        "degree-budget/canonical/monic/Rabin/reconstruction postcondition "
+        "checker is sound and accepts the computed sorted result. Python "
+        "trimmed input and the C# additional canonical-input guard are "
+        "covered. The complete checked mathematical pipeline rejects "
+        "exactly zero and terminates successfully on every nonzero input. "
+        "This closes M07 mathematics, not protocol execution or native "
+        "runtime/library implementation verification. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

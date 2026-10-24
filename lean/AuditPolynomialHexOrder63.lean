@@ -1,0 +1,18 @@
+import PolynomialHexOrder63
+
+#print axioms Cryptopals.PolynomialHexOrder63.hex_char_eq
+#print axioms Cryptopals.PolynomialHexOrder63.hex_char_lt
+#print axioms Cryptopals.PolynomialHexOrder63.word_bound
+#print axioms Cryptopals.PolynomialHexOrder63.word_digits_length
+#print axioms Cryptopals.PolynomialHexOrder63.word_digits_bound
+#print axioms Cryptopals.PolynomialHexOrder63.word_digits_code
+#print axioms Cryptopals.PolynomialHexOrder63.hex_values_length
+#print axioms Cryptopals.PolynomialHexOrder63.hex_key_length
+#print axioms Cryptopals.PolynomialHexOrder63.hex_values_bound
+#print axioms Cryptopals.PolynomialHexOrder63.hex_values_code
+#print axioms Cryptopals.PolynomialHexOrder63.alphabet_lex
+#print axioms Cryptopals.PolynomialHexOrder63.hex_lex_iff_numeric
+#print axioms Cryptopals.PolynomialHexOrder63.ordinal_map_lex
+#print axioms Cryptopals.PolynomialHexOrder63.numeric_ordinal_lt
+#print axioms Cryptopals.PolynomialHexOrder63.numeric_ordinal_le
+#print axioms Cryptopals.PolynomialHexOrder63.python_numeric_lt
