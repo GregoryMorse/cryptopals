@@ -1,0 +1,8 @@
+import LllScaledBasisTables62
+
+#print axioms Cryptopals.LllScaledBasisTables62.diagonal_dot
+#print axioms Cryptopals.LllScaledBasisTables62.diagonal_combination
+#print axioms Cryptopals.LllScaledBasisTables62.axis_nonzero
+#print axioms Cryptopals.LllScaledBasisTables62.matrix_expansion
+#print axioms Cryptopals.LllScaledBasisTables62.reference_valid
+#print axioms Cryptopals.LllScaledBasisTables62.source_tables

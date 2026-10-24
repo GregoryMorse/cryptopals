@@ -1,0 +1,4 @@
+import ConcreteLll62InitialTables
+
+#print axioms Cryptopals.ConcreteLll62InitialTables.input_layout
+#print axioms Cryptopals.ConcreteLll62InitialTables.source_projection

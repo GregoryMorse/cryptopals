@@ -1,0 +1,4 @@
+import ConcreteLll62InitialCertificate
+
+#print axioms Cryptopals.ConcreteLll62InitialCertificate.initial_tables
+#print axioms Cryptopals.ConcreteLll62InitialCertificate.source_initial
