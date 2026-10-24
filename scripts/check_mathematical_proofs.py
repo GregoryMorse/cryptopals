@@ -141,6 +141,13 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "BinaryColumnController",
+    "BinaryColumnInvariant",
+    "BinaryColumnRank",
+    "PackedColumnController",
+    "BinaryInputPreparation",
+    "BinaryControllerWork",
+    "CompleteBinaryController",
     "PackedMatrixSemantics",
     "BinaryRowSpan",
     "BinaryPivotSweep",
@@ -768,9 +775,22 @@ def main() -> None:
         "The actual computed operation trace preserves row span, kernel and "
         "source provenance. Unsigned packed operations and the literal saved-"
         "pivot sweep refine this stage, retain width bounds, and have the "
-        "same cleared/prior column bits. The column controller and extraction "
-        "are remaining M09 subgates; no RREF output is assumed as a proof "
-        "of those uncompleted loops. "
+        "same cleared/prior column bits. M09.3 proves the entire finite "
+        "column controller: increasing pivots, global unit minor, leading "
+        "zeros and unprocessed zero-tail invariant, including skipped "
+        "columns and early full-row completion. The actual pivot count is "
+        "the coefficient rank; column projection commutes with the computed "
+        "trace, including an unpivoted affine right-hand side. The packed "
+        "controller refines it and preserves bounds. Actual width masking "
+        "and zero-row filtering preserve span, kernel and rank and retain "
+        "original indices and one-bit provenance masks. The complete packed "
+        "pipeline has the original rank, exact RREF columns/leading zeros, "
+        "zero remaining rows and computed bounded original-row provenance. "
+        "There are at most w visited columns, 2*w*r row-search/sweep visits "
+        "and w*(r+1) emitted elementary operations, in the stated loop-unit "
+        "model. Zero sizes and budgets are included. No preprocessing or "
+        "RREF certificate is supplied. M09.4 kernel extraction/certificate "
+        "and M09.5 highest-pivot helper remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

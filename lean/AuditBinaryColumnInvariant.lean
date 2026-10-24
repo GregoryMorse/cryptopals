@@ -1,0 +1,15 @@
+import BinaryColumnInvariant
+
+#print axioms Cryptopals.BinaryColumnInvariant.initial_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.prefix_full_promote
+#print axioms Cryptopals.BinaryColumnInvariant.skipped_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.grown_rank
+#print axioms Cryptopals.BinaryColumnInvariant.grown_get_old
+#print axioms Cryptopals.BinaryColumnInvariant.grown_get_last
+#print axioms Cryptopals.BinaryColumnInvariant.grown_prior_column
+#print axioms Cryptopals.BinaryColumnInvariant.grown_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.step_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.run_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.reduce_prefix
+#print axioms Cryptopals.BinaryColumnInvariant.reduce_tail_zero
+#print axioms Cryptopals.BinaryColumnInvariant.reduce_ordered_pivots

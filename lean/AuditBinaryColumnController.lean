@@ -1,0 +1,22 @@
+import BinaryColumnController
+
+#print axioms Cryptopals.BinaryColumnController.initial_rank
+#print axioms Cryptopals.BinaryColumnController.operations_append
+#print axioms Cryptopals.BinaryColumnController.step_full
+#print axioms Cryptopals.BinaryColumnController.step_absent
+#print axioms Cryptopals.BinaryColumnController.step_found
+#print axioms Cryptopals.BinaryColumnController.step_rank_bounds
+#print axioms Cryptopals.BinaryColumnController.step_rank_le_rows
+#print axioms Cryptopals.BinaryColumnController.step_executes
+#print axioms Cryptopals.BinaryColumnController.step_operation_bound
+#print axioms Cryptopals.BinaryColumnController.run_full
+#print axioms Cryptopals.BinaryColumnController.run_exhausted
+#print axioms Cryptopals.BinaryColumnController.run_executes
+#print axioms Cryptopals.BinaryColumnController.run_rank_le_rows
+#print axioms Cryptopals.BinaryColumnController.run_rank_bounds
+#print axioms Cryptopals.BinaryColumnController.run_operation_bound
+#print axioms Cryptopals.BinaryColumnController.reduce_executes
+#print axioms Cryptopals.BinaryColumnController.reduce_preserves_span
+#print axioms Cryptopals.BinaryColumnController.reduce_preserves_kernel
+#print axioms Cryptopals.BinaryColumnController.reduce_provenance
+#print axioms Cryptopals.BinaryColumnController.reduce_operation_bound

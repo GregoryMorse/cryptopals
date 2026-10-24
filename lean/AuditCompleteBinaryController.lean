@@ -1,0 +1,24 @@
+import CompleteBinaryController
+
+#print axioms Cryptopals.CompleteBinaryController.unpack_mask_operation
+#print axioms Cryptopals.CompleteBinaryController.unpack_masks
+#print axioms Cryptopals.CompleteBinaryController.mask_operation_bounded
+#print axioms Cryptopals.CompleteBinaryController.masks_bounded
+#print axioms Cryptopals.CompleteBinaryController.initial_mask_embedding
+#print axioms Cryptopals.CompleteBinaryController.result_mask_coefficients
+#print axioms Cryptopals.CompleteBinaryController.result_masks_bounded
+#print axioms Cryptopals.CompleteBinaryController.result_executes
+#print axioms Cryptopals.CompleteBinaryController.result_provenance
+#print axioms Cryptopals.CompleteBinaryController.result_bounded
+#print axioms Cryptopals.CompleteBinaryController.result_prefix
+#print axioms Cryptopals.CompleteBinaryController.result_span
+#print axioms Cryptopals.CompleteBinaryController.result_kernel
+#print axioms Cryptopals.CompleteBinaryController.result_rank_exact
+#print axioms Cryptopals.CompleteBinaryController.result_rank_bounds
+#print axioms Cryptopals.CompleteBinaryController.result_unit_minor
+#print axioms Cryptopals.CompleteBinaryController.result_leading_zero
+#print axioms Cryptopals.CompleteBinaryController.result_tail_zero
+#print axioms Cryptopals.CompleteBinaryController.result_pivots_ordered
+#print axioms Cryptopals.CompleteBinaryController.result_pivots_nodup
+#print axioms Cryptopals.CompleteBinaryController.result_operation_bound
+#print axioms Cryptopals.CompleteBinaryController.result_visit_bound
