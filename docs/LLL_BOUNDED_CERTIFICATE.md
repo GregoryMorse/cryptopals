@@ -67,3 +67,31 @@ segment theorem and exact record/operation counts. Their full kernel build
 is in progress; these generated theorem bodies are not a passing receipt.
 The source proposal is reproducible with
 `python scripts/generate_lll_bounded_certificates.py --write`.
+
+The production checks now compose 20-round primitive certificates inside
+each 100-round module. The first larger checks exceeded their resource
+limit; the smaller checks preserve the identical schedule and endpoint
+tables. Structural groups connect their sparse operations to explicit
+integer lists before the final receipt comparison.
+
+## Source initialization and wider-domain mathematics
+
+`LllScaledBasisTables62` proves the closed-form diagonal decomposition for
+the scaled diagonal/two-row layout in every dimension, with nonzero
+modulus and scale. Decomposition uniqueness identifies the actual source
+initializer's coefficient and norm tables. `ConcreteLll62InitialTables`
+instantiates this theorem; `ConcreteLll62InitialCertificate` kernel-checks
+its equality with the first proposed numerical table. These ten endpoints
+compile with zero diagnostics at 2 GiB, without evaluating or assuming a
+successful complete numerical Gram--Schmidt initialization.
+
+`LllPrefixExposure62` adds five general endpoints for a finite orthogonal
+separation certificate around a whole short prefix. If there are `k`
+independent lattice vectors of squared length at most `R`, and every
+reference orthogonal norm from index `k` exceeds `alpha^(m-1) * R`, the
+actual reducer's first `k` rows belong to that reference prefix's integer
+sublattice. The hypotheses are explicit. This conclusion is membership,
+not an exact target, sign or extraction-success claim. In particular, this
+does not assert that the fixed rank-22 instance satisfies the certificate.
+It handles nuisance directions without replacing the false first-vector
+premise by another unproved assumption.
