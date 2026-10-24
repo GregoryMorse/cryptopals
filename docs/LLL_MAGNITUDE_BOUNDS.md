@@ -3,8 +3,8 @@
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **698 exact endpoints**, Lake freshness across
-**351 local dependency modules**, and all **358 pinned input hashes**.
+combined gate passes **778 exact endpoints**, Lake freshness across
+**369 local dependency modules**, and all **376 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -120,8 +120,12 @@ closed for these mathematical endpoints. The entire M06 task remains open:
    [the rational representation map](LLL_RATIONAL_REPRESENTATION.md).
    Another 91 prove scalar raw heights, normalization, Euclidean/scalar
    bit-model work and normalized initialization dot prefixes; see
-   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Nested projection/size/swap
-   raw temporary bounds and whole-reducer/checker cost composition remain.
+   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80 prove raw dot
+   operands, actual initialization projection-loop work and reached
+   size/swap/Lovasz expression/call-graph bounds; see
+   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
+   coercion/integer row/bookkeeping charges and fresh-recomputation
+   cost composition remain before whole-reducer/checker arithmetic work.
 2. **Quantitative basis quality (M06.2).** Derive the applicable approximation
    theorem from the final size and Lovasz inequalities. Keep a specific
    hidden-vector exposure assertion separate.
@@ -146,7 +150,7 @@ with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row. See
 |---|---|
 | M06.1c.1 — closed | The integer Gram-adjugate residual is identified with the actual source projection and stored orthogonal row. Its `D_k` scaling has integer coordinates, including source initialization prefixes. |
 | M06.1c.2 — closed | Exact norm ratios and integer-scaled used coefficients prove denominator divisibility. Positive Gram determinants and existing value bounds give actual normalized numerator/denominator binary bounds at all reached frontiers. |
-| M06.1c.3 — partial | Scalar raw heights/normalization, Euclidean/scalar bit-model work and normalized initialization dot prefixes are proved. Next: nested projection/size/swap raw temporary bounds and whole-reducer/checker cost composition. See [the scalar map](LLL_SCALAR_ARITHMETIC.md). |
+| M06.1c.3 — partial | Scalar bounds, raw dot/projection work and reached size/swap/Lovasz expression/call-graph bounds are proved. Next: full loop counts, coercion/integer row/bookkeeping and fresh-recomputation cost composition. See [the expression map](LLL_EXPRESSION_WORK.md). |
 
 The new mathematical fresh-checker/decomposition bridge M06.3a is also
 closed. Quantitative basis quality and exact published-branch correspondence

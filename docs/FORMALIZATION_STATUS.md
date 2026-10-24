@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-698 exact axiom queries and Lake freshness across 351 local dependency
+778 exact axiom queries and Lake freshness across 369 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -25,16 +25,18 @@ representation bounds, used decomposition uniqueness and fresh guarded
 checker acceptance by the total reducer. Another 91 prove raw rational
 heights, nonincreasing normalization, actual Euclidean iteration bounds,
 an explicit scalar bit-cost model and every normalized initialization
-dot prefix. See the
+dot prefix. Another 80 prove canonical operation bridges, raw dot operands,
+actual initialization projection-loop work and reached size/swap/Lovasz
+expression/call-graph bounds, including the published matrix. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are nested projection/size/swap raw
-temporary and cost composition, whole-reducer/checker arithmetic work,
+partial. M06's remaining subgates are full initialization/reduction counting,
+coercion/integer row/bookkeeping charges, fresh-recomputation cost composition,
 quantitative basis quality, exact published-branch
 composition, and justified exposure scope.
 All four host routes also reproduce the complete published matrix trace.
-See [the scalar arithmetic scope and next obligations](LLL_SCALAR_ARITHMETIC.md).
+See [the expression work scope and next obligations](LLL_EXPRESSION_WORK.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 

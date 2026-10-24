@@ -3044,8 +3044,11 @@ multiplier and raw coordinate-update binary bounds are also proved.
 Actual normalized rational representation bounds and the mathematical
 fresh source checker are also proved. Raw scalar heights, normalization,
 Euclidean/scalar bit-model work and normalized initialization dot prefixes
-are now proved too. Nested projection/size/swap raw temporary and cost
-composition, whole-reducer/checker arithmetic work, the quantitative basis-quality
+are now proved too. Another 80 endpoints derive raw dot operands, actual
+initialization projection-loop work and reached size/swap/Lovasz expression
+and call-graph bounds. Full initialization/reduction counting,
+coercion/integer row/bookkeeping charges, fresh-recomputation cost composition,
+the quantitative basis-quality
 theorem, exact branch-to-receipt composition and a general exposure theorem
 remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
@@ -3092,8 +3095,14 @@ elementary scalar bit-cost model. Every normalized finite dot prefix has
 a common-denominator representation bound, instantiated on actual source
 initialization and the published matrix. The gcd/scalar work model is not
 a claim about primitive arbitrary-precision runtime internals.
-Remaining: nested projection/size/swap raw temporary and cost composition,
-whole-reducer/checker bit work, quantitative basis-quality/approximation
+Another 80 endpoints prove canonical manual-operation composition, raw dot
+operands and actual initialization projection-loop work. Every reached
+size/swap/Lovasz scalar expression has derived polynomial height, with
+literal call graphs and a full swap scalar-work sum including its guard
+and later-row updates. The published matrix instantiates these results.
+Remaining: full initialization/reduction counts, coercion/integer row/
+bookkeeping charges, fresh-recomputation cost composition, complete
+reducer/checker bit work, quantitative basis-quality/approximation
 bounds, and exact branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
@@ -3103,7 +3112,8 @@ and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
 [total reduction and quantitative work](LLL_TERMINATION.md), followed by
 [all-frontier magnitudes](LLL_MAGNITUDE_BOUNDS.md), followed by
 [rational representations and fresh checking](LLL_RATIONAL_REPRESENTATION.md),
-followed by [scalar work and the exact remaining gates](LLL_SCALAR_ARITHMETIC.md).
+followed by [scalar work](LLL_SCALAR_ARITHMETIC.md) and
+[expression work and the exact remaining gates](LLL_EXPRESSION_WORK.md).
 
 ## GCM, polynomial factorization and faults
 

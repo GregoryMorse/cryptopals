@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**698 exact endpoints**, Lake freshness across **351 local dependency
-modules**, and all **358 pinned input hashes**. Only `propext`, `Quot.sound`
+**778 exact endpoints**, Lake freshness across **369 local dependency
+modules**, and all **376 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -88,9 +88,12 @@ Remaining:
 
 1. The next 91 endpoints prove scalar raw heights/normalization,
    Euclidean/scalar bit-model work and normalized initialization dot
-   prefixes; see [the scalar map](LLL_SCALAR_ARITHMETIC.md). Compose
-   raw temporary heights and costs through nested projection/size/swap
-   expressions, then prove whole-reducer/checker arithmetic work.
+   prefixes; see [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80
+   prove raw dot operands, actual initialization projection-loop work
+   and reached size/swap/Lovasz expression/call-graph bounds; see
+   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
+   coercion/integer row/bookkeeping charges and fresh-recomputation
+   cost composition remain before whole-reducer/checker arithmetic work.
 2. Derive the applicable quantitative basis-quality/approximation bounds
    from the final size/Lovasz inequalities.
 3. Connect every published branch decision to the existing receipt and

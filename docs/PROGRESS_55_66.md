@@ -1,5 +1,45 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: expression heights and reached work, 80 new endpoints
+
+Nine source/audit pairs compose the manual normalized operations with
+canonical rational fields. The literal dot recurrence has raw product/add
+operand bounds, gcd iteration bounds, explicit per-step work, an exact
+two-scalar-calls-per-coordinate count and total finite recurrence work.
+Actual initialization dot and squared-dot operands/prefixes satisfy the
+bounds from input dimensions and height alone.
+
+The entire finite initialization projection loop now has an arithmetic
+work bound. Actual source table membership, cached-norm equality/positivity
+and every reached residual prefix discharge its premises. Both manual
+residual subtraction routes are charged. Reached used fields and selected
+integer multipliers give derived size/swap/Lovasz expression heights;
+literal call graphs bound their scalar work. A complete swap sum includes
+its zero-norm guard and all later-row updates. Unused default coefficient
+cells remain unconstrained.
+
+The published basis instantiates the theorems. With base height 13,704,
+raw dot product/sum heights are 27,408/41,113, swap node height is 137,043,
+and its raw operand/budget exponent is 274,087. Swap scalar work is at most
+96 times that scalar budget. These are conservative mathematical bounds,
+not runtime predictions or budgets fitted to a supplied successful trace.
+
+All 80 bodies compile on Lean 4.35.0-rc3 with `-M 2048`, zero diagnostics.
+The combined gate passes **778 exact endpoints**, Lake freshness across
+**369 local modules** and all **376 pinned input hashes**, with standard
+axioms only. Prior library settings are preserved. Source checkpoint:
+`3131523`. Cached arithmetic host receipts still match every source pin
+and their tested assembly. See [the exact scope](LLL_EXPRESSION_WORK.md)
+and [completed receipt](benchmarks/mathematics-first-proofs.json).
+
+M06.1c.3b.1–2 close for these raw dot and actual initialization projection
+endpoints. Size/swap/Lovasz scalar-node/call-graph parts are proved too.
+Next: complete initialization/descending/rounding/skip and fresh-checker
+counts; coercion, integer row and array/control bookkeeping charges; then
+whole-reducer/checker bit-work composition. Quantitative basis quality,
+exact published branches and justified exposure scope remain separate.
+M06 and parent rows 25–26 stay open. This work remains purely mathematical.
+
 ## 2026-10-24: scalar arithmetic, Euclidean work and dot prefixes, 91 new endpoints
 
 Ten source/audit pairs prove literal raw rational heights and that the

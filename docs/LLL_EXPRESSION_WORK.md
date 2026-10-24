@@ -3,7 +3,12 @@
 This continues [the scalar arithmetic checkpoint](LLL_SCALAR_ARITHMETIC.md).
 Nine source/audit pairs add **80** endpoints. All nine mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined axiom/freshness audit is pending at this source checkpoint.
+gate passes **778 exact endpoints**, Lake freshness across **369 local
+dependency modules**, and all **376 pinned input hashes**. Only
+`propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use 2 GiB; retained dependency caps are unchanged.
+Source checkpoint: `3131523`. See the
+[completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Result |
 |---|---:|---|

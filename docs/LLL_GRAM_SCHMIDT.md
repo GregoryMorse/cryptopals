@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **698 exact endpoints**, Lake freshness across **351 local
-dependency modules**, and all **358 pinned input hashes**. Only `propext`,
+gate passes **778 exact endpoints**, Lake freshness across **369 local
+dependency modules**, and all **376 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -83,8 +83,12 @@ Remaining:
 1. **Temporary rational arithmetic and cost.** Another 91 endpoints prove
    scalar raw heights, normalization, Euclidean/scalar bit-model costs
    and normalized initialization dot prefixes. See
-   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Nested projection/size/swap
-   raw temporary bounds and whole-reducer/checker cost composition remain.
+   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80 prove raw dot
+   operands, actual initialization projection-loop work and reached
+   size/swap/Lovasz expression/call-graph bounds; see
+   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
+   coercion/integer row/bookkeeping charges and fresh-recomputation
+   cost composition remain before whole-reducer/checker arithmetic work.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from the final size/Lovasz inequalities; a specified hidden
    vector's exposure still needs its justified domain.

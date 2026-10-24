@@ -3,8 +3,8 @@
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **698 exact endpoints**, Lake freshness across
-**351 local dependency modules**, and all **358 pinned input hashes**.
+combined gate passes **778 exact endpoints**, Lake freshness across
+**369 local dependency modules**, and all **376 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -125,9 +125,11 @@ are closed for the endpoints above. M06 and parent rows 25–26 remain open:
    prove raw scalar height bounds, nonincreasing normalization, actual gcd
    iterations, explicit scalar bit-model work and normalized dot prefixes,
    including actual initialization. See [the scalar map](LLL_SCALAR_ARITHMETIC.md).
-   Compose those bounds through nested projection, size-reduction and swap
-   expressions, then count their use across the whole reducer/checker.
-   Normalized accumulator bounds alone do not bound every raw operand.
+   Another 80 prove raw dot operands, actual initialization projection-loop
+   work and reached size/swap/Lovasz expression/call-graph bounds; see
+   [the expression map](LLL_EXPRESSION_WORK.md). Full source loop counts,
+   coercion/integer row/bookkeeping charges and fresh-recomputation cost
+   composition remain before a whole-reducer/checker bit-work theorem.
 2. **Quantitative basis quality, M06.2.** Prove the applicable approximation
    theorem from the size and Lovasz inequalities, keeping a specified
    hidden-vector exposure claim separate.
@@ -146,8 +148,8 @@ evidence; no mathematical implementation changed in those languages here.
 | Block | Concrete endpoint |
 |---|---|
 | M06.1c.3a — closed | Raw rational cross-products/sums, division, comparison and rounding have proved heights. Sign handling and gcd cancellation cannot increase them. Both manual subtraction routes agree, including Python's extra normalized negation. |
-| M06.1c.3b — partial | Every normalized finite dot prefix has proved common-denominator and representation bounds; actual initialization dots instantiate them. Next: raw dot operands and nested projection/size/swap expressions, including fresh-checker recomputation. |
-| M06.1c.3c — partial | Actual handwritten Euclidean iterations and explicit scalar bit-model costs are proved. Next: count source expressions and compose the complete reducer/checker bit-work bound. |
+| M06.1c.3b — expression endpoints proved | Raw dot operands, actual initialization projection-loop work and reached size/swap/Lovasz expression/call-graph bounds are proved. See [the expression map](LLL_EXPRESSION_WORK.md). Fresh recomputation still needs composition on the final basis's proved height. |
+| M06.1c.3c — partial | Euclidean/scalar costs, dot/projection loops and complete swap scalar-work sums are proved. Next: full initialization/reduction counts, coercions/integer rows/bookkeeping and whole-reducer/checker bit-work composition. |
 
 These mathematical cost results need not verify the implementation of a
 language runtime's primitive arbitrary-precision integer library, in
