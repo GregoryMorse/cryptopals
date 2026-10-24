@@ -3,7 +3,7 @@
 Current status (2026-10-24): **M06's stated mathematical scope is closed**.
 The complete published execution and the finite-domain readout theorem
 pass the [bounded certificate gate](LLL_BOUNDED_CERTIFICATE.md). The combined
-audit passes 1,440 exact endpoints over 695 local modules at 2 GiB.
+audit passes 1,499 exact endpoints over 718 local modules at 2 GiB.
 The detailed remaining-work lists below retain the earlier checkpoint's
 ordering; those M06 mathematical steps are now discharged. Mixed parent
 challenge and cryptographic sampling claims remain separate.
@@ -18,10 +18,10 @@ The exact published branch certificate and justified exposure scope remain open.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **1,440 exact endpoints**, Lake freshness across **695 local
-dependency modules**, and all **702 pinned input hashes**. Only `propext`,
+gate passes **1,499 exact endpoints**, Lake freshness across **718 local
+dependency modules**, and all **725 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
-the combined query use the 2 GiB cap; retained dependency caps are unchanged.
+the each dependency-family query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Scope |

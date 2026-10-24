@@ -3,10 +3,10 @@
 This continues [the polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md).
 Thirteen source/audit pairs add **101** exact endpoints. Every mathematical
 body compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The combined gate passes **1,440 exact endpoints**, Lake freshness across
-**695 local dependency modules**, and all **702 pinned input hashes**.
+The combined gate passes **1,499 exact endpoints**, Lake freshness across
+**718 local dependency modules**, and all **725 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
-and the combined query use 2 GiB; retained dependency caps are unchanged.
+and the each dependency-family query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoints: `f8d6e74` and `b4e6a14`. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 

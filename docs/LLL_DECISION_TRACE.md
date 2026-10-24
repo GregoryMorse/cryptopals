@@ -2,9 +2,9 @@
 
 Eight source/audit pairs add **87** endpoints. All mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-gate now passes **1,440 exact endpoints**, Lake freshness across **695 local
-modules**, and all **702 pinned input hashes**. Only `propext`, `Quot.sound`
-and `Classical.choice` occur. Focused targets and the combined query use
+gate now passes **1,499 exact endpoints**, Lake freshness across **718 local
+modules**, and all **725 pinned input hashes**. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. Focused targets and the each dependency-family query use
 2 GiB; retained dependency caps are unchanged. Source checkpoint: `4c3a69a`.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 

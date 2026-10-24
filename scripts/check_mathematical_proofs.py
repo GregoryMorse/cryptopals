@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "DdfCachedExactDivision63",
+    "DdfCachedState63",
+    "DdfCachedLoop63",
+    "DdfCachedResult63",
     "PolynomialWordCanonical",
     "DdfCachedArithmetic63",
     "LllCompleteReadout62",
@@ -333,7 +337,7 @@ def main() -> None:
     } <= set(MODULES), "Published numerical scope requires its complete proof module"
     lean = ROOT / "lean"
     audits = ["Audit" + name for name in MODULES]
-    closure, _ = dependency_order(audits)
+    closure, dependencies = dependency_order(audits)
     files = [f"lean/{name.replace('.', '/')}.lean" for name in closure]
     files += ["lean/lakefile.toml", "lean/lake-manifest.json", "lean/lean-toolchain"]
     files += [
@@ -382,7 +386,7 @@ def main() -> None:
             "Stale mathematics targets; rerun with --refresh\n"
             + (fresh.stdout + fresh.stderr)[-2500:]
         )
-    expected, artifacts, setup = [], {}, None
+    expected, module_names = [], {}
     for module, audit in zip(MODULES, audits, strict=True):
         names = re.findall(
             r"^theorem (\w+)",
@@ -395,50 +399,96 @@ def main() -> None:
             re.M,
         )
         assert printed == [f"Cryptopals.{module}.{name}" for name in names]
+        module_names[module] = printed
         expected.extend(printed)
-        setup = json.loads((lean / f".lake/build/ir/{audit}.setup.json").read_text())
-        artifacts.update(setup["importArts"])
     assert len(expected) == len(set(expected))
     work = ROOT / "outputs/research/mathematics"
     work.mkdir(parents=True, exist_ok=True)
-    source = work / "FocusedMathematicsAudit.lean"
-    source.write_text(
-        "".join(f"import {name}\n" for name in MODULES)
-        + "\n"
-        + "".join(f"#print axioms {name}\n" for name in expected),
-        encoding="utf-8",
-    )
-    setup.update(name=source.stem, importArts=artifacts)
-    setup_path = work / "FocusedMathematicsAudit.setup.json"
-    setup_path.write_text(json.dumps(setup), encoding="utf-8")
-    print(
-        f"Querying exact axiom dependencies for {len(expected)} mathematical endpoints",
-        flush=True,
-    )
-    result = subprocess.run(
-        [
-            str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
-            "-M",
-            "2048",
-            str(source),
-            "--setup",
-            str(setup_path),
-        ],
-        cwd=lean,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-    )
-    (work / "focused-axioms.log").write_text(
-        result.stdout + result.stderr, encoding="utf-8"
-    )
-    if result.returncode:
-        raise RuntimeError((result.stdout + result.stderr)[-4000:])
-    found = DEPENDENCIES.findall(result.stdout)
-    assert [name for name, _ in found] == expected
+    # Keep large numerical certificates separate from symbolic mathematics
+    # and binary-field arithmetic. Classification follows the actual pinned
+    # dependency graph; every exact endpoint is queried once at 2 GiB.
+    binary_field, numerical_lll = {}, {}
+    for module in closure:
+        assert all(name in binary_field for name in dependencies[module])
+        binary_field[module] = module == "GF128Polynomial" or any(
+            binary_field[name] for name in dependencies[module]
+        )
+        numerical_lll[module] = module.startswith("ConcreteLll62TableBlock") or any(
+            numerical_lll[name] for name in dependencies[module]
+        )
+    assert not any(binary_field[m] and numerical_lll[m] for m in MODULES)
+    batches = [
+        (
+            "SymbolicMathematics",
+            [m for m in MODULES if not binary_field[m] and not numerical_lll[m]],
+        ),
+        ("NumericalLll", [m for m in MODULES if numerical_lll[m]]),
+        ("BinaryField", [m for m in MODULES if binary_field[m]]),
+    ]
+    queried, found, logs, query_receipts = [], [], [], []
+    for label, modules in batches:
+        if not modules:
+            continue
+        names = [name for module in modules for name in module_names[module]]
+        source = work / f"FocusedMathematicsAudit{label}.lean"
+        source.write_text(
+            "".join(f"import {name}\n" for name in modules)
+            + "\n"
+            + "".join(f"#print axioms {name}\n" for name in names),
+            encoding="utf-8",
+        )
+        artifacts, setup = {}, None
+        for module in modules:
+            setup = json.loads(
+                (lean / f".lake/build/ir/Audit{module}.setup.json").read_text()
+            )
+            artifacts.update(setup["importArts"])
+        assert setup is not None
+        batch_setup = dict(setup, name=source.stem, importArts=artifacts)
+        setup_path = work / f"{source.stem}.setup.json"
+        setup_path.write_text(json.dumps(batch_setup), encoding="utf-8")
+        print(f"Querying {label}: {len(names)} exact endpoints at 2048 MiB", flush=True)
+        result = subprocess.run(
+            [
+                str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
+                "-M",
+                "2048",
+                str(source),
+                "--setup",
+                str(setup_path),
+            ],
+            cwd=lean,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        log = result.stdout + result.stderr
+        (work / f"focused-axioms-{label}.log").write_text(log, encoding="utf-8")
+        logs.append(f"== {label} ==\n{log}")
+        (work / "focused-axioms.log").write_text("\n".join(logs), encoding="utf-8")
+        if result.returncode:
+            raise RuntimeError(log[-4000:])
+        actual = DEPENDENCIES.findall(result.stdout)
+        assert [name for name, _ in actual] == names
+        queried.extend(names)
+        found.extend(actual)
+        query_receipts.append(
+            {
+                "name": label,
+                "modules": modules,
+                "theorems": len(names),
+                "memoryCapMiB": 2048,
+                "exitCode": result.returncode,
+                "querySourceSha256": sha256(source.read_bytes()).hexdigest(),
+            }
+        )
+    assert len(queried) == len(set(queried)) == len(expected)
+    assert set(queried) == set(expected)
+    found_by_name = dict(found)
+    assert set(found_by_name) == set(expected)
     used = {
-        name: sorted(v.strip() for v in values.split(",") if v.strip())
-        for name, values in found
+        name: sorted(v.strip() for v in found_by_name[name].split(",") if v.strip())
+        for name in expected
     }
     assert all(set(values) <= ALLOWED_AXIOMS for values in used.values())
     assert all(
@@ -451,7 +501,7 @@ def main() -> None:
         "toolchain": (lean / "lean-toolchain").read_text().strip(),
         "memoryCapMiB": 2048,
         "memoryCapScope": "Listed mathematical source/audit targets "
-        "and combined endpoint query; "
+        "and each dependency-family endpoint query; "
         "retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
@@ -459,6 +509,8 @@ def main() -> None:
         "sourceSha256": pins,
         "theoremNames": expected,
         "axiomDependencies": used,
+        "axiomQueryStrategy": "dependency-family-batches",
+        "axiomQueryBatches": query_receipts,
         "focusedConfigurationSha256": sha256(config.read_bytes()).hexdigest(),
         "scope": "Pure mathematical generalized CRT solution sets, signed integer "
         "arithmetic, finite group search, first-insert tables, counted loop bounds, "
@@ -597,6 +649,21 @@ def main() -> None:
         "orthogonal reference certificate for the same integer lattice. "
         "Both signs and canonical representatives are covered; the fixed "
         "published target uses its separate exact row-one certificate. "
+        "Canonical polynomial coefficient lists have unique field meaning; "
+        "unit tests, division by one and congruent monic gcds are exact. "
+        "A symbolic-width Frobenius cache law is instantiated at 128 bits. "
+        "The actual cached DDF state derives its invariant across both "
+        "unit-skipping and exact-division/modulus-reduction branches. "
+        "The optimized early-stop loop terminates by decreasing list length "
+        "minus degree index, preserves its product and emits classified "
+        "nonunit buckets plus an irreducible terminal tail. Output degree "
+        "labels are strictly increasing. Its derivative-gcd input guard "
+        "accepts every valid square-free input and rejects exactly the "
+        "nonsquare-free cases on the stated nonzero monic canonical domain. "
+        "The actual cached gcd divides the current polynomial; the exact-"
+        "quotient remainder guard always accepts the computed nonunit split. "
+        "Fast-prefix EDF and remaining Yun/source composition are not "
+        "included in this DDF closure. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

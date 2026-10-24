@@ -3274,6 +3274,16 @@ factorization. Prove a bounded splitter or include its exhaustion risk.
 Existing evidence: [gf128.py](../Python/Set8/gf128.py),
 `GF128Word*.lean`, [GF128 certificate](GF128_CERTIFICATE.md).
 
+The optimized cached DDF controller now has 59 additional audited
+mathematical endpoints: canonical coefficient-list equality, actual
+cached Frobenius/gcd branches, degree-based early stopping, exact
+reconstruction, classified buckets and irreducible tail, strict degree
+ordering, bounded iterations, and complete input/exact-division guards.
+These deterministic results do not use a randomized splitter assumption.
+Actual fast-prefix EDF, the specialized linear trace scan and Yun/source
+multiplicity composition remain explicit subgates in the
+[factorization loop map](POLYNOMIAL_FACTORIZATION_LOOPS.md).
+
 ### P41 — Devlin–Valsorda: PARIS256
 
 Sean Devlin and Filippo Valsorda, *The PARIS256 Attack, or Squeezing a
