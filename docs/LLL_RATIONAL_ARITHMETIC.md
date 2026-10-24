@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**841 exact endpoints**, Lake freshness across **391 local dependency
-modules**, and all **398 pinned input hashes**. Only `propext`, `Quot.sound`
+**942 exact endpoints**, Lake freshness across **417 local dependency
+modules**, and all **424 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -89,11 +89,18 @@ now closes M06.1c.3 for the default untraced algorithm in the stated
 elementary model. Complete initialization, constructors/guards,
 descending/outer loops, integer rows, administrative charges and
 fresh checking compose into an explicit degree-eleven bit-work
-polynomial. Remaining:
+polynomial.
 
-1. Derive the applicable quantitative basis-quality/approximation bounds
-   from the final size/Lovasz inequalities.
-2. Connect every published branch decision to the existing receipt and
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Remaining:
+
+1. Connect every published branch decision to the existing receipt and
    compose extraction. Fresh source-checker correspondence is proved. General
    hidden-vector exposure still needs its separate justified success domain.
 

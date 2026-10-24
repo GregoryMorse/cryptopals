@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-841 exact axiom queries and Lake freshness across 391 local dependency
+942 exact axiom queries and Lake freshness across 417 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -31,16 +31,21 @@ expression/call-graph bounds, including the published matrix. Another 63
 compose all initialization, constructor/guard, descending/outer and fresh
 checker costs. The stated elementary bit model gives an explicit
 degree-eleven whole-program polynomial in dimensions plus input height.
+Another 101 prove actual-output first/all-row quality, attained squared
+successive minima over real radii, volume preservation and product/Hermite
+bounds against the original input determinant. Relative basis primitivity
+gives both signs under a meaningful direction gap; the stronger all-vector
+gap is proved impossible in dimensions at least six.
 See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
 partial. M06.1's mathematical magnitude/representation/bit-work subgates
 are closed for the default untraced algorithm and stated elementary model.
-M06's remaining subgates are quantitative basis quality, exact published-branch
-composition, and justified exposure scope.
+M06.2's basis-quality mathematics is closed. Remaining, in order: exact
+published branches (M06.3b), then justified actual exposure scope.
 All four host routes also reproduce the complete published matrix trace.
-See [the polynomial work scope and next obligations](LLL_POLYNOMIAL_WORK.md).
+See [the quality scope and next obligations](LLL_QUALITY.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 

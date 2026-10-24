@@ -3,8 +3,8 @@
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **841 exact endpoints**, Lake freshness across
-**391 local dependency modules**, and all **398 pinned input hashes**.
+combined gate passes **942 exact endpoints**, Lake freshness across
+**417 local dependency modules**, and all **424 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -118,12 +118,18 @@ now closes M06.1c.3 for the default untraced algorithm in the stated
 elementary model. Complete initialization, constructors/guards,
 descending/outer loops, integer rows, administrative charges and
 fresh checking compose into an explicit degree-eleven bit-work
-polynomial. Remaining:
+polynomial.
 
-1. **Quantitative basis quality (M06.2).** Derive the applicable approximation
-   theorem from the final size and Lovasz inequalities. Keep a specific
-   hidden-vector exposure assertion separate.
-2. **Exact published execution (M06.3b).** Used decomposition uniqueness
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Remaining:
+
+1. **Exact published execution (M06.3b).** Used decomposition uniqueness
    and the fresh guarded source checker are now proved. Certify all
    rounding/Lovasz choices against the existing row receipt, including
    zero skips and forward moves. The total computed reducer is not yet
@@ -148,5 +154,5 @@ with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row. See
 | M06.1c.3 — closed in the stated model | Complete constructor/scalar/integer/loop and administrative charges, including fresh checking, give an explicit degree-eleven whole-program bound. See [the precise scope](LLL_POLYNOMIAL_WORK.md). |
 
 The new mathematical fresh-checker/decomposition bridge M06.3a is also
-closed. Quantitative basis quality and exact published-branch correspondence
-remain separate subsequent blocks. M06 as a whole stays open.
+closed. M06.2's quantitative quality is now closed as well; exact published
+branches and the justified actual exposure domain remain. M06 stays open.

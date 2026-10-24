@@ -3,8 +3,8 @@
 This continues [the expression-work checkpoint](LLL_EXPRESSION_WORK.md).
 Eleven source/audit pairs add **63** endpoints. Every mathematical body
 compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-gate passes **841 exact endpoints**, Lake freshness across **391 local
-dependency modules**, and all **398 pinned input hashes**. Only
+gate passes **942 exact endpoints**, Lake freshness across **417 local
+dependency modules**, and all **424 pinned input hashes**. Only
 `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoints: `169fce4` and `f64aafd`. See the
@@ -20,8 +20,9 @@ s = rows + columns + inputHeight + 1.
 
 The input bound is `abs(entry) <= 2^inputHeight`. No successful trace,
 precomputed orthogonal table, temporary-size bound or polynomial-cost
-premise is supplied. The paper's remaining quantitative basis-quality
-and exact published-execution obligations are separate.
+premise is supplied. The following [quality checkpoint](LLL_QUALITY.md)
+closes quantitative basis quality; exact published execution and the
+justified exposure domain remain separate.
 
 | Module | Endpoints | Result |
 |---|---:|---|
@@ -164,26 +165,21 @@ for the default untraced algorithm and stated elementary bit model.**
 This completes M06.1's norm, magnitude, representation and bit-work
 obligations. It does not close M06 or parent rows 25–26.
 
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
 Next, in order:
 
-1. M06.2: quantitative basis-quality/approximation theorems from the
-   returned size and Lovasz inequalities.
-2. M06.3b: exact published rounding/Lovasz branches, including zero skips
+1. M06.3b: exact published rounding/Lovasz branches, including zero skips
    and forward transitions, composed with the existing row receipt.
-3. The separately justified extraction/exposure success domain.
-
-The next basis-quality block should prove the adjacent squared-norm ratio
-`37/50` at `delta=99/100`, then use the largest nonzero integer-combination
-coordinate to compare arbitrary nonzero lattice vectors. Its target
-first-vector inequality is
-
-```
-normSquared(firstRow) <= (50/37)^(m-1)*normSquared(v),
-```
-
-for every nonzero lattice vector `v`. Product/Gram-determinant and
-independent-competitor bounds should accompany it. Those are pending
-endpoints, not consequences claimed merely from this work certificate.
+2. The separately justified extraction/exposure success domain. The
+   direction-gap theorem is conditional; actual data must discharge it or
+   use another justified domain. The stronger all-vector gap cannot apply
+   in the published dimension, as the quality audit now proves.
 
 The full repository release audit and delegated security/protocol work
 remain separate. This checkpoint concerns only mathematics and Lean.

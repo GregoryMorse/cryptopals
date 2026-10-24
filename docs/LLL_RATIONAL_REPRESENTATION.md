@@ -3,8 +3,8 @@
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **841 exact endpoints**, Lake freshness across
-**391 local dependency modules**, and all **398 pinned input hashes**.
+combined gate passes **942 exact endpoints**, Lake freshness across
+**417 local dependency modules**, and all **424 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -122,12 +122,18 @@ M06.1c.1–2 and the mathematical fresh-checker/decomposition bridge M06.3a
 are closed for the endpoints above. Following scalar/expression checkpoints,
 the [63-endpoint polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md) closes
 M06.1c.3 for the default untraced algorithm in the stated elementary model.
-M06 and parent rows 25–26 remain open:
+M06 and parent rows 25–26 remain open.
 
-1. **Quantitative basis quality, M06.2.** Prove the applicable approximation
-   theorem from the size and Lovasz inequalities, keeping a specified
-   hidden-vector exposure claim separate.
-2. **Exact published branches, M06.3b.** Identify every reached rounding
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Remaining:
+
+1. **Exact published branches, M06.3b.** Identify every reached rounding
    and Lovasz decision with the fixed row receipt, including zero skips and
    forward moves, then compose its replay/extractor. Total reduced output
    and fresh-checker acceptance do not identify the exact final matrix

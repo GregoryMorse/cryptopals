@@ -5,13 +5,13 @@ This is the next mathematical part of M06 after
 It proves the full source update/iteration invariants for arbitrary finite
 rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
 also closes termination and input-height swap/outer-iteration bounds.
-Whole-program bit work is now proved in the stated elementary model;
-quantitative basis quality and the published branch certificate remain open.
+Whole-program bit work and quantitative basis quality are now proved.
+The exact published branch certificate and justified exposure scope remain open.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **841 exact endpoints**, Lake freshness across **391 local
-dependency modules**, and all **398 pinned input hashes**. Only `propext`,
+gate passes **942 exact endpoints**, Lake freshness across **417 local
+dependency modules**, and all **424 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -99,12 +99,18 @@ now closes M06.1c.3 for the default untraced algorithm in the stated
 elementary model. Complete initialization, constructors/guards,
 descending/outer loops, integer rows, administrative charges and
 fresh checking compose into an explicit degree-eleven bit-work
-polynomial. Remaining:
+polynomial.
 
-1. **Quantitative basis quality.** Derive the applicable approximation
-   bounds from returned size/Lovasz inequalities. This does not itself
-   establish exposure of a specified hidden vector.
-2. **Published execution.** Fresh used-table/reducedness correspondence
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Remaining:
+
+1. **Published execution.** Fresh used-table/reducedness correspondence
    and the guarded finite source checker are now proved. Certify all reached
    rounding/Lovasz decisions against the published row receipt, including
    zero/skipped reductions and forward index transitions. The exact integer

@@ -3,8 +3,8 @@
 This continues [the representation and fresh-checker proofs](LLL_RATIONAL_REPRESENTATION.md).
 Ten source/audit pairs add **91** endpoints. All ten mathematical source
 modules compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The expanded gate passes **841 exact endpoints**, Lake freshness across
-**391 local dependency modules**, and all **398 pinned input hashes**.
+The expanded gate passes **942 exact endpoints**, Lake freshness across
+**417 local dependency modules**, and all **424 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency caps are
 unchanged. Source checkpoint: `beef0bc`. See the
@@ -130,8 +130,15 @@ Each block requires compiled source, exact axiom queries and a current
 receipt. These are mathematical proof blocks within the existing gap;
 they are not additional challenge requirements or estimates of elapsed time.
 
-Quantitative basis quality, exact published branch/receipt composition
-and justified exposure scope remain separate subsequent obligations.
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Exact published branch/receipt composition and justified exposure scope
+remain separate obligations.
 
 M06 and parent rows 25–26 remain open. These endpoints concern pure
 arithmetic and lattice mathematics; they make no cryptographic distribution

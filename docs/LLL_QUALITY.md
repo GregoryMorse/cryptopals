@@ -3,11 +3,14 @@
 This continues [the polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md).
 Thirteen source/audit pairs add **101** exact endpoints. Every mathematical
 body compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The combined freshness and axiom audit is pending at this source checkpoint;
-the last completed receipt has 841 endpoints. The expanded gate checks the
-exact new theorem list, rather than accepting a source count as a proof.
+The combined gate passes **942 exact endpoints**, Lake freshness across
+**417 local dependency modules**, and all **424 pinned input hashes**.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use 2 GiB; retained dependency caps are unchanged.
+Source checkpoints: `f8d6e74` and `b4e6a14`. See the
+[completed receipt](benchmarks/mathematics-first-proofs.json).
 
-**M06.2's quantitative basis-quality mathematics is complete in source.**
+**M06.2's quantitative basis-quality mathematics is closed.**
 It covers the actual computed reducer on independent rectangular integer
 input at the source parameter `delta=99/100`. No successful output, branch
 trace, supplied shortest vector, or precomputed orthogonal table is an
@@ -143,6 +146,11 @@ large remaining orthogonal squared norms gives a finite sufficient
 certificate for that gap. **No theorem here asserts that the actual
 challenge data satisfies the certificate or gap.** Nor is the sign resolved
 by this geometric result alone.
+
+The existing certified fixed replay places its specified witness in
+**row 1**, as recorded by `ConcreteLll62Result.receipt_witness_row`.
+The exact-execution gate must preserve that row/extractor correspondence;
+it must not substitute a claim that this witness is the first vector.
 
 ## Remaining mathematical gates
 

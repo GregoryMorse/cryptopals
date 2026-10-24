@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **841 exact endpoints**, Lake freshness across **391 local
-dependency modules**, and all **398 pinned input hashes**. Only `propext`,
+gate passes **942 exact endpoints**, Lake freshness across **417 local
+dependency modules**, and all **424 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -83,12 +83,18 @@ now closes M06.1c.3 for the default untraced algorithm in the stated
 elementary model. Complete initialization, constructors/guards,
 descending/outer loops, integer rows, administrative charges and
 fresh checking compose into an explicit degree-eleven bit-work
-polynomial. Remaining:
+polynomial.
 
-1. **Quantitative basis quality.** Derive the applicable approximation
-   bounds from the final size/Lovasz inequalities; a specified hidden
-   vector's exposure still needs its justified domain.
-2. **Published complete execution.** The fresh source checker is proved.
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Remaining:
+
+1. **Published complete execution.** The fresh source checker is proved.
    Connect all reached rounding and
    Lovasz decisions to the existing row receipt. Its certified integer
    replay and returned witness are already available. Neither lattice

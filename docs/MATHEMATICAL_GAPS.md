@@ -7,24 +7,19 @@ workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-This queue has twelve scoped tasks: five tasks are closed,
-and seven tasks remain open or partial. M06 additionally has its general
-and literal-array lattice-preservation, rational normalization/rounding,
-local update, structural input-rank and complete guarded Gram–Schmidt
-initialization, global update/iteration invariants, processed-prefix
-preservation, integer potential, total-loop termination and polynomial
-swap/outer-iteration bounds, uniform norm bounds and all-frontier integer
-row/multiplier magnitude, normalized rational representation and
-mathematical fresh-checker subgates closed. The latest scalar checkpoint
-also proves raw rational height preservation, actual Euclidean iteration
-and scalar bit-model costs, and normalized initialization dot prefixes.
-Another 80 endpoints derive raw dot operands, actual initialization
-projection-loop work, and reached size/swap/Lovasz expression and call-graph
-bounds. Another 63 compose complete initialization, constructors/guards,
-descending/outer loops, integer rows, administration and fresh checking
-into an explicit degree-eleven bit-work polynomial. M06.1 is closed in
-the stated elementary model for the default untraced algorithm. The parent queue
-still has 26 open rows.
+Five of the twelve mathematical tasks are closed; seven remain open or
+partial. The current task is M06. Its initialization, invariant,
+termination, representation, complete bit-work and quantitative quality
+subgates are closed in their stated models. The latest 101 endpoints
+prove actual-output approximation, attained squared successive minima
+over real radii, volume preservation and input-determinant product/Hermite
+bounds. See [the exact quality scope](LLL_QUALITY.md).
+
+Next, in order: exact published LLL branches and row correspondence, then
+its justified extraction domain; polynomial factorization; packed binary
+independence; row reduction/nullspaces; affine solving; bounded group
+tables; historical integer arithmetic. The table below states the endpoint
+and delegation boundary for each. The parent queue still has 26 open rows.
 
 Schoof and SEA's mathematical obligations, including actual curve cardinality,
 signed Frobenius residues, Elkies kernels, guarded Atkin observations and the
@@ -43,13 +38,20 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M03: finite coordinate selection | 20 | Prove complete coverage, injectivity and predicate-scan termination over all canonical coordinates from any start. Reuse the certified accepted coordinates for the published curves. | **Closed for this mathematical endpoint.** Nine endpoints in `CyclicCoordinateEnumeration` prove generic coverage/counting. Existing `ConcreteChallenge60HostPredicate.published_prime_host_scans_succeed` and `published_combined_host_scan_succeeds` supply accepted-coordinate existence. Remaining host arithmetic/predicate correspondence belongs to the mixed parent row. |
 | M04: signed residue combinations | 21 | Prove finite enumeration retains exactly all compatible combinations of the two residue signs; handle zero and coincident signs without losing the actual class. Compose with generalized CRT. | **Closed for this mathematical endpoint.** Twelve endpoints in `SignedCongruenceEnumeration` characterize the full union of solution classes and prove a `2^n` combination bound. The separate public-point-lift/source composition remains in parent row 21; `ConcreteChallenge60Sign` already proves the coordinate translation and published sign distinction. |
 | M05: alternative-domain algebra and finite selection | 23–24 | Reuse the concrete prime/exact-order certificates; prove the finite arithmetic candidate selector preserves its specified domain and its defining group/exponent equations. | **Closed for this mathematical endpoint.** Seventy-eight new endpoints pass the combined 2 GiB audit: exact-order screens, finite affine selection, full projected-search/CRT reconstruction, exact square-free helper widths/guards, published instances, actual curve-point orders and manual integer Newton roots with logarithmic iteration bounds. See [the precise scope and program map](FINITE_GROUP_SELECTION.md). Remaining protocol/host adapters stay in parent rows 23–24. |
-| M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice and connect the reduction decisions to the certified replay. Arbitrary-data success must retain an explicit justified short-vector/exposure hypothesis. | **Partial; mathematical M06.1 and M06.3a closed.** Initialization/update invariants, total reduced output, magnitudes/representations, manual arithmetic and fresh checking are proved. The latest 63 endpoints compose the complete default untraced reducer and checker into a degree-eleven bit-work bound under the explicit elementary model, including constructors, guards, integer rows and administrative allowances. The published matrix instantiates it. Remaining: quantitative basis quality, exact published branches and justified exposure scope. See [the polynomial-work scope and next gates](LLL_POLYNOMIAL_WORK.md). |
+| M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice and connect the reduction decisions to the certified replay. Arbitrary-data success must retain an explicit justified short-vector/exposure hypothesis. | **Partial; mathematical M06.1, M06.2 and M06.3a closed.** Complete default untraced reducer/checker bit work is bounded by an explicit degree-eleven polynomial in the stated elementary model. Another 101 endpoints prove actual-output first/all-row approximation, attained squared successive minima over real radii, volume preservation and product/Hermite bounds against the input determinant. Relative primitivity gives both signs under a meaningful direction gap; the stronger gap excluding only zero and the signs is impossible from dimension six. The published matrix instantiates quality and work. Remaining, in order: M06.3b exact published branches, then a justified actual exposure scope. See [the quality scope and next gates](LLL_QUALITY.md). |
 | M07: finite-field polynomial factorization | 27 | Prove the implemented square-free, distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, with multiplicities, first-match selection and finite termination. | Open loop refinement. `GF128WordFactorization` and `GF128WordFullFactorization` contain the existing finite splitter mathematics. |
 | M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | Open composition. Abstract independence, bit packing, explicit spans and Gray enumeration have existing proofs. |
 | M09: binary row reduction and nullspaces | 30 | Prove the mathematical row-generation and elimination loops implement the specified linear maps for dimensions 1–128, preserving their row space and returning a certified kernel basis. | Open loop refinement; existing packed row, RREF and nullspace certificates are reusable. |
 | M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-equation affine solver and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
 | M11: coordinate search and bounded group tables | Mathematical part of 35 | Reuse the finite coordinate enumeration and group-search lemmas to identify the source-shaped bounded table computation with its existing fixed-fixture and 32-bit-domain mathematical completion theorem. | Open refinement. Fault predicates and oracle interpretation are delegated. |
 | M12: historical integer arithmetic | Mathematical part of 37 | Identify the isolated limb/carry computation with the proved noncanonical subtraction interval, including all boundary cases. | Mathematical interval theorem exists; literal arithmetic-loop correspondence is open. The historical fault implementation and adaptive recovery are delegated. |
+
+The next M06 gate is exact arithmetic execution: prove the rounding and
+Lovasz branches, including zero skips and forward transitions, select the
+existing integer row receipt. Its fixed witness is in row 1, so preserve
+that correspondence rather than assert first-vector exposure. The later
+arbitrary-input statement needs a justified domain; the useful direction
+gap is explicit and has not been established for actual data.
 
 These are twelve scoped mathematical/refinement tasks, not twelve new parent
 rows. A task closes only after its Lean source compiles, its exact theorem
@@ -79,10 +81,14 @@ size/swap/Lovasz expression and call-graph bounds.
 Another **63** compose complete initialization, constructors/guards,
 descending/outer loops, integer rows, administration and fresh
 checking into an explicit degree-eleven whole-program bit bound.
-The combined **391-local-module** freshness check and **841-endpoint**
+Another **101** prove quantitative output quality, actual attained squared
+successive minima over real radii, volume/product/Hermite bounds, relative
+primitivity and meaningful conditional direction exposure. A negative
+control proves the stronger gap impossible from dimension six.
+The combined **417-local-module** freshness check and **942-endpoint**
 axiom audit pass.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 398 pinned input hashes match. Only `propext`,
+update/fold theorems. All 424 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and combined query use `-M 2048`; retained dependency caps are unchanged.
 

@@ -3,8 +3,8 @@
 This continues [the scalar arithmetic checkpoint](LLL_SCALAR_ARITHMETIC.md).
 Nine source/audit pairs add **80** endpoints. All nine mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-gate passes **841 exact endpoints**, Lake freshness across **391 local
-dependency modules**, and all **398 pinned input hashes**. Only
+gate passes **942 exact endpoints**, Lake freshness across **417 local
+dependency modules**, and all **424 pinned input hashes**. Only
 `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoint: `3131523`. See the
@@ -119,7 +119,15 @@ stated elementary model, including explicit administrative charges.
 The model remains the explicit elementary integer bit-cost model from
 the preceding checkpoint. No arbitrary-precision runtime internals or
 literal host AST are verified. Arbitrary user callbacks and physical
-runtime/GC timings are outside that default untraced model. Quantitative basis quality, exact published
-branch/receipt composition and justified exposure scope remain separate
-M06 obligations. The focused result does not close M06 or parent rows
+runtime/GC timings are outside that default untraced model.
+
+The following [101-endpoint quality checkpoint](LLL_QUALITY.md) closes
+M06.2: all-row and first-vector approximation, attained squared
+successive minima over real radii, and product/Hermite bounds against
+the original input Gram determinant. It also proves both signs under
+a meaningful direction gap and audits the stronger all-vector gap
+as impossible from dimension six. The actual-data gap remains unproved.
+
+Exact published branch/receipt composition and justified exposure scope
+remain separate M06 obligations. The focused result does not close M06 or parent rows
 25–26, and does not replace the full repository audit.

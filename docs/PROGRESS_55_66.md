@@ -1,5 +1,48 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: LLL quality, successive minima and volume, 101 new endpoints
+
+Thirteen source/audit pairs close M06.2's quantitative mathematics at the
+implemented delta=99/100. The exact adjacent squared-norm ratio is 37/50.
+Integer lattice coordinates and their largest nonzero index prove the
+first-vector bound against every nonzero lattice member. A dimension
+argument gives all-row bounds against independent competitors.
+
+Squared successive minima are defined as genuine least admissible radii,
+with existence, attainment, monotonicity, positive-rank positivity and
+lattice invariance. Positive integer Gram determinants bridge rational
+and real independence. Integer squared lengths and the floor map prove
+the minimum characterization for every nonnegative real squared radius.
+Real Euclidean squared length is explicitly a sum of coordinate squares.
+
+Prefix/full products and Hermite bounds have the exact triangular
+exponent. Full Gram determinant is preserved through every update and
+complete reduction, so computed-output bounds refer to the original
+input determinant and minima. Published rank-22 instances use (50/37)^21
+and (50/37)^231, and compose quality with the prior C*178^11 work bound.
+
+A proof-premise audit found that the stronger gap excluding only zero and
+the two signs is impossible from dimension six: the doubled target has
+four times its squared norm. The meaningful direction gap excludes all
+integer multiples. Relative basis primitivity then gives both signs. A
+finite orthogonal certificate suffices, but no actual-data gap is claimed.
+This corrects our premise, not a research-paper erratum.
+
+All 101 bodies compile with zero diagnostics on Lean 4.35.0-rc3 at -M 2048.
+The combined gate passes **942 exact endpoints**, Lake freshness across
+**417 local modules**, and all **424 pinned input hashes**; dependencies
+are foundational only. All earlier library settings and targets are
+preserved. Both cached host arithmetic receipts still match every source
+pin and their tested assembly. Source checkpoints: `f8d6e74`, `b4e6a14`.
+See [the exact quality scope](LLL_QUALITY.md) and
+[completed receipt](benchmarks/mathematics-first-proofs.json).
+
+M06.1, M06.2 and M06.3a are closed in their stated mathematical scopes.
+Next: M06.3b exact published branches, then a justified actual exposure
+domain. M06 and mixed parent rows 25–26 remain open; the queue still has
+five closed and seven open/partial mathematical tasks, and 26 open parent
+rows. This workstream remains purely mathematical.
+
 ## 2026-10-24: complete polynomial bit work, 63 new endpoints
 
 Eleven source/audit pairs compose the complete default untraced LLL
