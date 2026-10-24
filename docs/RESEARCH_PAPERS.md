@@ -3246,8 +3246,20 @@ host-checkable packed nullspace certificate holds. Both hosts now use a
 direct packed-row signature scan for the proof-route fallback. Lean proves
 this scan's mathematical row-evaluator equals the packed linear image.
 [`GCM64SourceWindow`](../lean/GCM64SourceWindow.lean) proves the scan selects
-at least seventeen paired source tweaks. Literal Python/C# loop refinement
-remains.
+at least seventeen paired source tweaks. The mathematics-only M08
+composition is now complete: `PackedBinaryIndependence` proves arbitrary-width
+packed signature injectivity from independence; `SelectedPackedWindow`
+preserves the exact vector/signature pairing through the first 17 outputs;
+`SourceSelectedWindow64` identifies those vectors with the actual returned
+list. The bounded running integer XOR accumulator reaches a nonzero selected
+combination satisfying any 16-bit linear constraint within 131,071 positive
+Gray indices. The existing complete kernel certificate supplies the size
+guard. These 34 exact endpoints use no public-signature identity-minor,
+assumed injection or successful scan premise, and introduce no
+random-sampling claim. See the
+[proof map](PACKED_BINARY_WINDOWS.md). Proving the elimination loop produces
+that kernel certificate is M09; native runtime/protocol composition remains
+delegated.
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query
 trace, giving a same-victim cap of 16,646,020. The remaining source trace

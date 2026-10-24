@@ -178,8 +178,8 @@ belong to the separate repository release/delegation gates.
 All **382** polynomial endpoints (59 DDF, 100 EDF, 96 Yun/core and
 127 public-boundary/order/Rabin/checker endpoints) pass source/audit
 builds with zero diagnostics and standard-only axiom queries. The combined
-gate passes **1,822 exact endpoints** over **768 local modules**;
-all **775** audit source pins match. Every new target and every
+gate passes **1,856 exact endpoints** over **816 local modules**;
+all **823** audit source pins match. Every new target and every
 axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
 
 The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),
@@ -234,6 +234,7 @@ standard-only axiom queries at the stated compiler cap. No successful
 factor search, irreducibility oracle, cached factor list or stochastic
 splitter assumption is supplied to the completed route.
 
-Next is **M08: packed linear independence and selected windows** in the
+M08 is also closed; see its [selected-window proof map](PACKED_BINARY_WINDOWS.md).
+Next is **M09: binary elimination and kernel bases** in the
 [mathematical queue](MATHEMATICAL_GAPS.md). Mixed challenge/protocol
 and host/runtime adapters remain separately delegated.

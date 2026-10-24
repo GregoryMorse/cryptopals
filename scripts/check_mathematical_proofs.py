@@ -751,8 +751,8 @@ def main() -> None:
         "existential replacement, reaches a nonzero distinguishable vector "
         "annihilated by any 16-bit linear constraint within 131071 positive "
         "Gray indices, also for the exact bounded running integer XOR "
-        "accumulator. No identity-minor or signature-injectivity premise "
-        "is supplied to that composition. "
+        "accumulator. No public-signature identity-minor or signature-injectivity "
+        "premise is supplied to that composition. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

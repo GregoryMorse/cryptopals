@@ -1,15 +1,21 @@
 # Mathematics-first work queue
 
-Checkpoint: 2026-10-24. This is a decomposition of the existing
+Checkpoint: 2026-10-25. This is a decomposition of the existing
 [remaining-gap queue](REMAINING_GAPS.md), not a new claim that every parent
 row is a missing mathematical theorem. Per the current instruction, this
 workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-Seven of the twelve mathematical tasks are closed in their stated domains;
-five remain. The current task is **M08: packed independence and selected
-windows**. M07 is closed with 382 audited endpoints: manual canonical
+Eight of the twelve mathematical tasks are closed in their stated domains;
+four remain. The current task is **M09: binary elimination and kernel bases**.
+M08 is closed with 34 new exact endpoints: independence of the actual first
+17 returned vectors implies injectivity of their exact packed signatures;
+the same selected window and running integer XOR accumulator reach a
+nonzero combination in every 16-bit linear kernel within 131,071 positive
+Gray indices. See [the proof map](PACKED_BINARY_WINDOWS.md).
+
+M07 is closed with 382 audited endpoints: manual canonical
 polynomial arithmetic, optimized cached DDF, complete deterministic EDF,
 recursive square-free layers, public normalization and zero/constant
 branches, stable cross-language final ordering, exact unique multiplicities,
@@ -30,10 +36,9 @@ integer saturation and axis-shift arithmetic are also proved. No theorem
 asserts arbitrary-data exposure or a fresh cryptographic sampling law.
 See [the complete numerical and domain proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-Next, in order: polynomial factorization; packed binary independence; row
-reduction/nullspaces; affine solving; bounded group tables; historical
-integer arithmetic. The table below states the endpoint and delegation
-boundary. The mixed parent queue's 26 open rows are unchanged by this
+Next, in order: binary elimination/kernel bases; affine solving; bounded
+group tables; historical integer arithmetic. The table below states the
+endpoint and delegation boundary. The mixed parent queue's 26 open rows are unchanged by this
 mathematics-only closure.
 
 Schoof and SEA's mathematical obligations, including actual curve cardinality,
@@ -55,7 +60,7 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M05: alternative-domain algebra and finite selection | 23–24 | Reuse the concrete prime/exact-order certificates; prove the finite arithmetic candidate selector preserves its specified domain and its defining group/exponent equations. | **Closed for this mathematical endpoint.** Seventy-eight new endpoints pass the combined 2 GiB audit: exact-order screens, finite affine selection, full projected-search/CRT reconstruction, exact square-free helper widths/guards, published instances, actual curve-point orders and manual integer Newton roots with logarithmic iteration bounds. See [the precise scope and program map](FINITE_GROUP_SELECTION.md). Remaining protocol/host adapters stay in parent rows 23–24. |
 | M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice, connect every reduction decision to the certified replay, and give a precise sufficient domain for wider readout. | **Closed for the stated mathematics.** The actual source has proved initialization, invariants, totality, degree-eleven elementary bit work and quantitative quality. All 9,966 published rounds and 106,380 decisions are kernel checked, giving the exact 15,417-operation receipt, output matrix and row-one target. General finite orthogonal separation implies exact oriented modular readout, with both signs and canonical representatives; prefix isolation/saturation and arbitrary integer axis shifts are proved too. The fixed target uses its exact certificate because its first-vector direction gap is false. No arbitrary-data or cryptographic sampling success law is asserted. See [the precise domain](LLL_BOUNDED_CERTIFICATE.md). |
 | M07: finite-field polynomial factorization | 27 | Prove square-free, cached distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, multiplicities, first-match choices and finite termination. | **Closed for this mathematical endpoint.** The 382 audited endpoints cover the actual manual cached DDF/EDF/Yun route, exact division and complete deterministic scans, indexed roots and inseparable recursion, public trim/monic/scalar normalization and zero/constant branches, stable numeric/32-digit-hex order, exact unique multiplicities, manual prime-degree factorization and cached Rabin iff irreducible, and the sound accepting source postcondition checker. Every nonzero raw coefficient list receives an exact certified irreducible factorization. See [the complete proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md). |
-| M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | Open composition. Abstract independence, bit packing, explicit spans and Gray enumeration have existing proofs. |
+| M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | **Closed for this mathematical endpoint.** Thirty-four exact endpoints compose the paired selector's actual first 17 vectors, arbitrary-width packed binary signatures, indexed independence, integer injectivity and the bounded running XOR accumulator. A complete kernel-basis certificate supplies the size guard; any 16-bit linear constraint has a nonzero distinguishable selected combination by index 131,071. No public-signature identity-minor or scan-success premise is assumed. See [the proof map](PACKED_BINARY_WINDOWS.md). |
 | M09: binary row reduction and nullspaces | 30 | Prove the mathematical row-generation and elimination loops implement the specified linear maps for dimensions 1–128, preserving their row space and returning a certified kernel basis. | Open loop refinement; existing packed row, RREF and nullspace certificates are reusable. |
 | M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-equation affine solver and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
 | M11: coordinate search and bounded group tables | Mathematical part of 35 | Reuse the finite coordinate enumeration and group-search lemmas to identify the source-shaped bounded table computation with its existing fixed-fixture and 32-bit-domain mathematical completion theorem. | Open refinement. Fault predicates and oracle interpretation are delegated. |
@@ -73,6 +78,27 @@ These are twelve scoped mathematical/refinement tasks, not twelve new parent
 rows. A task closes only after its Lean source compiles, its exact theorem
 names pass an axiom audit, and its scope is recorded. Use the pinned Lean
 4.35.0-rc3 toolchain and a 2,048 MiB compiler ceiling where feasible.
+
+## Next task: M09 in bounded subgates
+
+M09 is ordinary binary linear algebra. Reuse the existing row-operation,
+RREF/free-vector and complete-kernel certificate theorems. Each subgate
+ends with compiled exact endpoints and a recorded axiom audit.
+
+| Order | Missing mathematical composition | Completion criterion |
+| --- | --- | --- |
+| M09.1 | Packed row construction and parity loops | The computed bounded integers denote exactly the specified binary rows and dot products. Cover nested index order, width truncation and zero dimensions. |
+| M09.2 | Pivot search and elimination sweep | The first qualifying row is selected exactly; the swap and conditional XOR sweep preserve row span, kernel and tracked row provenance, clear the pivot column and preserve earlier pivot columns. |
+| M09.3 | Complete column controller | Induction over visited columns proves the actual output's RREF minor, zero remaining rows, distinct increasing pivots and exact rank. Include skipped columns, dependent/zero rows and early completion, with finite work bounds. |
+| M09.4 | Free-column construction and certificate | The actual free-column scan and packed one-bit insertion return independent kernel vectors with the complete rank/nullity equation. The generated homogeneous certificate accepts; include empty kernel and empty equation lists. |
+| M09.5 | Highest-pivot helper | Its decreasing packed row loop terminates and preserves the input span while returning independent rows. Reuse M08 for the complete fallback; no new distribution or success assumption is needed. |
+
+The proofs should be dimension-parametric; widths 128 and 2,176 are
+instances. Afterwards M10 composes the affine right-hand side and rejection
+branches; M11 connects the finite coordinate/group-table calculation;
+M12 closes the isolated limb/carry interval calculation. These are the
+remaining mathematical endpoints, distinct from native runtime and protocol
+composition assigned to the other workstream.
 
 ## Verification of this pass
 
@@ -107,12 +133,13 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **768-local-module**
-freshness check and **1,822-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **816-local-module**
+freshness check and **1,856-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
-complete public checked polynomial factorizer.
+complete public checked polynomial factorizer. Another **34** close M08
+for the exact selected binary window and bounded integer Gray accumulator.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 775 pinned input hashes match. Only `propext`,
+update/fold theorems. All 823 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
