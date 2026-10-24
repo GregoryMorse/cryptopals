@@ -197,7 +197,10 @@ internal static class NumberTheory
     {
         Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
             manual ? PowModManual : BigInteger.ModPow;
-        int width = (int)Math.Ceiling(Math.Sqrt(order));
+        if (order < 1) throw new ArgumentException("Order must be positive.");
+        BigInteger root = manual ? OrderCertificates.IntegerSqrtManual(order) : 0;
+        int width = manual ? checked((int)(root + (root * root < order ? 1 : 0))) :
+            (int)Math.Ceiling(Math.Sqrt(order));
         Dictionary<BigInteger, int> table = [];
         BigInteger value = 1;
         for (int exponent = 0; exponent < width; exponent++)

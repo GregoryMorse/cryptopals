@@ -1,0 +1,12 @@
+import FiniteAffineSelection
+
+#print axioms Cryptopals.FiniteAffineSelection.affine_root_unique
+#print axioms Cryptopals.FiniteAffineSelection.one_of_two_nonzero_admissible
+#print axioms Cryptopals.FiniteAffineSelection.one_of_three_distinct_admissible
+#print axioms Cryptopals.FiniteAffineSelection.selection_sound
+#print axioms Cryptopals.FiniteAffineSelection.selection_complete
+#print axioms Cryptopals.FiniteAffineSelection.selection_cost_le
+#print axioms Cryptopals.FiniteAffineSelection.three_candidate_selection
+#print axioms Cryptopals.FiniteAffineSelection.reconstructs_vector
+#print axioms Cryptopals.FiniteAffineSelection.changed_generator_nonzero
+#print axioms Cryptopals.FiniteAffineSelection.changed_generator_exact_order

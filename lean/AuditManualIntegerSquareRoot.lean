@@ -1,0 +1,17 @@
+import ManualIntegerSquareRoot
+
+#print axioms Cryptopals.ManualIntegerSquareRoot.integer_amgm
+#print axioms Cryptopals.ManualIntegerSquareRoot.next_upper
+#print axioms Cryptopals.ManualIntegerSquareRoot.iterate_lower
+#print axioms Cryptopals.ManualIntegerSquareRoot.iterate_upper
+#print axioms Cryptopals.ManualIntegerSquareRoot.iterate_exact
+#print axioms Cryptopals.ManualIntegerSquareRoot.positive_estimate
+#print axioms Cryptopals.ManualIntegerSquareRoot.iterate_cost_le
+#print axioms Cryptopals.ManualIntegerSquareRoot.manual_exact
+#print axioms Cryptopals.ManualIntegerSquareRoot.manual_root_bounds
+#print axioms Cryptopals.ManualIntegerSquareRoot.manual_cost_le
+#print axioms Cryptopals.ManualIntegerSquareRoot.logarithm_monotone
+#print axioms Cryptopals.ManualIntegerSquareRoot.root_is_stopping_point
+#print axioms Cryptopals.ManualIntegerSquareRoot.next_gap_halves
+#print axioms Cryptopals.ManualIntegerSquareRoot.iterate_cost_log
+#print axioms Cryptopals.ManualIntegerSquareRoot.manual_cost_log

@@ -1,0 +1,11 @@
+import FactoredPowerReconstruction
+
+#print axioms Cryptopals.FactoredPowerReconstruction.local_search_recovers
+#print axioms Cryptopals.FactoredPowerReconstruction.local_search_cost_le
+#print axioms Cryptopals.FactoredPowerReconstruction.collect_recovers_records
+#print axioms Cryptopals.FactoredPowerReconstruction.collection_cost_le
+#print axioms Cryptopals.FactoredPowerReconstruction.record_consistency
+#print axioms Cryptopals.FactoredPowerReconstruction.assembled_result
+#print axioms Cryptopals.FactoredPowerReconstruction.verification_sound
+#print axioms Cryptopals.FactoredPowerReconstruction.verification_accepts_exact
+#print axioms Cryptopals.FactoredPowerReconstruction.full_reconstruction

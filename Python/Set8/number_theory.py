@@ -12,6 +12,20 @@ from typing import TypeVar
 Element = TypeVar("Element")
 
 
+def integer_sqrt_manual(value: int) -> int:
+    """Newton's floor square root, using integer arithmetic alone."""
+    if value < 0:
+        raise ValueError("square root requires a nonnegative integer")
+    if value < 2:
+        return value
+    estimate = value
+    while True:
+        next_estimate = (estimate + value // estimate) // 2
+        if next_estimate >= estimate:
+            return estimate
+        estimate = next_estimate
+
+
 def pow_mod_manual(base: int, exponent: int, modulus: int) -> int:
     """Square-and-multiply route corresponding to Lean's ``powMod``."""
     if exponent < 0 or modulus <= 0:
@@ -137,7 +151,8 @@ def baby_step_giant_step(
     """Shanks' O(sqrt(order))-time and -space discrete logarithm."""
     if order < 1:
         raise ValueError("order must be positive")
-    width = isqrt(order) + (isqrt(order) ** 2 < order)
+    root = integer_sqrt_manual(order) if manual else isqrt(order)
+    width = root + (root * root < order)
     table: dict[int, int] = {}
     value = 1
     for exponent in range(width):

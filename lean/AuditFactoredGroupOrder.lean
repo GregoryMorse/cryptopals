@@ -1,0 +1,8 @@
+import FactoredGroupOrder
+
+#print axioms Cryptopals.FactoredGroupOrder.prime_divisor_mem
+#print axioms Cryptopals.FactoredGroupOrder.screen_iff_exact_order
+#print axioms Cryptopals.FactoredGroupOrder.selection_sound
+#print axioms Cryptopals.FactoredGroupOrder.selection_complete
+#print axioms Cryptopals.FactoredGroupOrder.selection_cost_le
+#print axioms Cryptopals.FactoredGroupOrder.projected_order

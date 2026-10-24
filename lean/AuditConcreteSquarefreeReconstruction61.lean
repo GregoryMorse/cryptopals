@@ -1,0 +1,4 @@
+import ConcreteSquarefreeReconstruction61
+
+#print axioms Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_p_reconstruction
+#print axioms Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_q_reconstruction

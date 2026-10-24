@@ -1,0 +1,12 @@
+import ConcreteFactoredGroups61
+
+#print axioms Cryptopals.ConcreteFactoredGroups61.signature_p_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.signature_q_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.message_p_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.message_q_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.base_p_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.base_q_exact_order
+#print axioms Cryptopals.ConcreteFactoredGroups61.p_moduli_valid
+#print axioms Cryptopals.ConcreteFactoredGroups61.q_moduli_valid
+#print axioms Cryptopals.ConcreteFactoredGroups61.p_moduli_cover
+#print axioms Cryptopals.ConcreteFactoredGroups61.q_moduli_cover

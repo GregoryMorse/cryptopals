@@ -1,0 +1,7 @@
+import ConcreteAffineSelection61
+
+#print axioms Cryptopals.ConcreteAffineSelection61.chosen_admissible
+#print axioms Cryptopals.ConcreteAffineSelection61.first_selection_computed
+#print axioms Cryptopals.ConcreteAffineSelection61.three_candidate_completion
+#print axioms Cryptopals.ConcreteAffineSelection61.selected_generator_preserves_order
+#print axioms Cryptopals.ConcreteAffineSelection61.selected_generator_reconstructs_vector

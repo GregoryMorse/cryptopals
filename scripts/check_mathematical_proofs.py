@@ -27,6 +27,18 @@ MODULES = (
     "CyclicCoordinateEnumeration",
     "SignedCongruenceEnumeration",
     "IntegerLatticeRowOperations",
+    "FactoredGroupOrder",
+    "FiniteAffineSelection",
+    "FactoredPowerReconstruction",
+    "ConcreteFactoredGroups61",
+    "ConcreteFactoredReconstruction61",
+    "ConcreteAffineSelection61",
+    "SquarefreeSourceGroupSearch",
+    "SquarefreeSourceReconstruction",
+    "ConcreteSquarefreeReconstruction61",
+    "LllArrayLattice62",
+    "ConcreteLll62Lattice",
+    "ManualIntegerSquareRoot",
 )
 
 
@@ -203,7 +215,12 @@ def main() -> None:
         "scope": "Pure mathematical generalized CRT solution sets, signed integer "
         "arithmetic, finite group search, first-insert tables, counted loop bounds, "
         "cyclic coordinate coverage, signed solution classes "
-        "and integer lattice preservation. "
+        "and integer lattice preservation; finite affine selection, exact "
+        "factored orders and computed projected-power reconstruction. "
+        "Exact ceiling-width square-free helper guards, nested-array lattice "
+        "updates and the certified finite row receipt are included. "
+        "The manual integer Newton loop has exact floor-root and logarithmic "
+        "iteration-count theorems. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

@@ -1,0 +1,8 @@
+import ConcreteFactoredReconstruction61
+
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.p_target_power
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.q_target_power
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.p_work_bound
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.q_work_bound
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.computed_p_reconstruction
+#print axioms Cryptopals.ConcreteFactoredReconstruction61.computed_q_reconstruction

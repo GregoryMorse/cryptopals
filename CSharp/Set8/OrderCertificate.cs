@@ -18,6 +18,18 @@ internal static class OrderCertificates
         if (value < 0) throw new ArgumentException("Square root requires a nonnegative integer.");
         if (value < 2) return value;
         BigInteger estimate = BigInteger.One << checked((int)((value.GetBitLength() + 1) / 2));
+        return IntegerSqrtFrom(value, estimate);
+    }
+
+    internal static BigInteger IntegerSqrtManual(BigInteger value)
+    {
+        if (value < 0) throw new ArgumentException("Square root requires a nonnegative integer.");
+        if (value < 2) return value;
+        return IntegerSqrtFrom(value, value);
+    }
+
+    private static BigInteger IntegerSqrtFrom(BigInteger value, BigInteger estimate)
+    {
         while (true)
         {
             BigInteger next = (estimate + value / estimate) / 2;

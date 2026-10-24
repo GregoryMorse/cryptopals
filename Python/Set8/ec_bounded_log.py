@@ -3,21 +3,7 @@
 from math import isqrt
 
 from Python.Set8.elliptic_curve import WEIERSTRASS, Point
-from Python.Set8.number_theory import inverse
-
-
-def integer_sqrt_manual(value: int) -> int:
-    """Newton's integer square root using arithmetic alone."""
-    if value < 0:
-        raise ValueError("square root requires a nonnegative integer")
-    if value < 2:
-        return value
-    estimate = value
-    while True:
-        next_estimate = (estimate + value // estimate) // 2
-        if next_estimate >= estimate:
-            return estimate
-        estimate = next_estimate
+from Python.Set8.number_theory import integer_sqrt_manual, inverse
 
 
 def add_manual(left: Point, right: Point) -> Point:

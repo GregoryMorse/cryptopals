@@ -1,0 +1,9 @@
+import SquarefreeSourceGroupSearch
+
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_eq
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_le_order
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.successful_prefix_stable
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.search_sound
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.search_recovers_with_cost
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.search_cost_le
+#print axioms Cryptopals.SquarefreeSourceGroupSearch.search_result_eq_bounded
