@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 232-endpoint/247-local-module gate,
+gate and now pass in its expanded 293-endpoint/257-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,11 +32,14 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 232-endpoint/247-module audit,
+All 67 endpoints pass in the expanded 293-endpoint/257-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
-The outer
-Gram–Schmidt and LLL controller invariants still need to connect these
-local results to every recorded branch decision. The initial basis identity and the
+Another 61 audited endpoints now prove the complete finite Gram–Schmidt
+initialization, including its actual tables, positive residuals, all
+zero-norm guards and the published instance. See
+[the initialization proof map](LLL_GRAM_SCHMIDT.md). The global LLL reducer
+invariant still needs to connect these results to every recorded branch
+decision. The initial basis identity and the
 fixed receipt/extractor are already certified. General lattice preservation
 does not establish that arbitrary data exposes a chosen hidden vector;
 any broader success claim still needs a justified short-vector/exposure
@@ -50,13 +53,14 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    arithmetic correspondence, signed division semantics and exact
    nearest-integer rounding with ties away from zero. The published
    matrix's 15,417 instructions match in all four executable routes.
-2. **Gram–Schmidt and incremental updates: local algebra proved.**
+2. **Gram–Schmidt initialization closed; local update algebra proved.**
    The dot accumulator, finite projections, residual/orthogonality,
    size-reduction and all adjacent-swap norm/coefficient formulas have
    proofs. The general source basis and published instance have structural
-   full-rank proofs. Remaining: the complete outer construction invariant,
-   positive residual norms, dimensions and transport through all reached steps.
-   C# leaves unused
+   full-rank proofs. The complete finite initialization now has exact
+   coefficient/norm tables, reconstruction, positive residuals and a
+   proved guard-completion theorem. Remaining: transport of that invariant
+   through every reached size reduction and swap. C# leaves unused
    `Rational[][]` cells at the default denominator-zero struct value: the
    invariant must cover every cell actually read below the diagonal, rather
    than falsely assert that all allocated cells are normalized rationals.

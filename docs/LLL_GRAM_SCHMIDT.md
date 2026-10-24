@@ -8,7 +8,11 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-freshness/axiom gate is pending at this source checkpoint.
+gate passes **293 exact endpoints**, Lake freshness across **257 local
+dependency modules**, and all **264 pinned input hashes**. Only `propext`,
+`Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
+the combined query use the 2 GiB cap; retained dependency caps are unchanged.
+See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Result |
 |---|---:|---|
@@ -57,7 +61,7 @@ separate from the new universal and concrete Lean proofs.
 
 ## Remaining LLL mathematics
 
-Initialization is now proved in source. Continue with the complete reducer:
+Initialization is proved and audited. Continue with the complete reducer:
 
 1. **Global coefficient invariant and update preservation.** Connect the
    current integer basis to its orthogonal rows, norms and every used

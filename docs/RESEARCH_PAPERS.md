@@ -3035,9 +3035,10 @@ updates, swaps, rounding and Lovász checks for the implementation.
 Use `1/4 < delta < 1` for the standard polynomial-time guarantee;
 the challenge permits `delta=1`, but our chosen `99/100` avoids that
 endpoint issue. LLL's approximation theorem alone does not prove that
-the hidden-key vector is returned. The official fixture's row transformation
-and operation-index validity are Lean checked; exact Gram–Schmidt/branch
-refinement and a general success theorem remain open. Evidence:
+the hidden-key vector is returned. The official fixture's row transformation,
+operation-index validity and complete guarded Gram–Schmidt initialization
+are Lean checked. Full reduction-loop preservation, termination/reducedness,
+branch-to-receipt composition and a general exposure theorem remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
 [Solution8_62.lean](../lean/Solution8_62.lean).
@@ -3049,12 +3050,17 @@ and structural full rank of the source basis in arbitrary dimensions,
 including its actual published host instance.
 The failed Lovasz test gives the local potential ratio decrease. Both
 hosts' manual/reference routes reproduce the pinned 22-dimensional matrix
-and all 15,417 instructions. Remaining proof scope: the complete
-Gram–Schmidt construction invariant, positive residual norms, transport of
-all used coefficients, global potential/termination and final reducedness.
+and all 15,417 instructions. Another 61 endpoints now prove the complete
+finite Gram–Schmidt construction, exact used coefficient/norm tables,
+every input row's reconstruction, positive residuals and successful
+zero-norm guards on nonempty independent input. The actual host matrix
+instantiates that program without precomputed orthogonal data. Remaining:
+transport through the complete reduction loop, global integer potential,
+termination/reducedness, applicable complexity and branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
-polynomial bit bound. See [the exact proof map](LLL_RATIONAL_ARITHMETIC.md).
+polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
+and [complete initialization scope](LLL_GRAM_SCHMIDT.md).
 
 ## GCM, polynomial factorization and faults
 

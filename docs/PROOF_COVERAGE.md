@@ -13,8 +13,8 @@ from those *audit listings*, not absent from the Lean sources. There are
 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
-The later mathematics-first checkpoints add 210 public endpoints (50,
-then 93, then 67) and pass their combined 247-local-module/232-endpoint focused
+The later mathematics-first checkpoints add 271 public endpoints (50,
+then 93, then 67, then 61) and pass their combined 257-local-module/293-endpoint focused
 gate. Focused targets and the combined query use 2 GiB; see
 [the exact receipt](benchmarks/mathematics-first-proofs.json). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because

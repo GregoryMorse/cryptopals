@@ -1,5 +1,40 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: complete guarded Gram–Schmidt, 61 new endpoints
+
+Five source/audit pairs prove the complete finite initialization. Their
+61 endpoints cover projection/span/nonzero-residual mathematics (9), the
+outer append/fold construction and every prefix (12), actual coefficient
+and norm state tables plus row reconstruction (23), guarded completion
+and accepted-output refinement (8), and the actual published host-matrix
+instance (9). No precomputed orthogonal data or successful-run premise is
+supplied. The existing structural input-rank theorem supplies ordinary
+linear independence; every positive residual and passed zero-norm guard
+is derived. See [the exact proof map](LLL_GRAM_SCHMIDT.md).
+
+The combined mathematics gate passes **293 exact endpoints**, Lake
+freshness across **257 local dependency modules**, and all **264 pinned
+input hashes**. Only `propext`, `Quot.sound` and `Classical.choice` occur.
+All new source/audit targets and the combined query use `-M 2048`; retained
+dependency caps are unchanged. See the
+[completed proof receipt](benchmarks/mathematics-first-proofs.json).
+
+No Python/C# implementation changed. The current numerical receipt hashes
+and tested assembly still match: all four manual/reference routes agree
+on 1,584 rational cases and 29 complete matrix traces, including the
+published 15,417 instructions. These checks were reused with their scope
+explicit, rather than claimed as new universal mathematical evidence.
+
+M06's outer Gram–Schmidt initialization subgate is now closed. The full
+reducer still needs global coefficient/control preservation through the
+descending reductions and swaps, its integer Gram-determinant potential,
+termination/reducedness and applicable complexity, and complete
+branch-to-receipt composition. An arbitrary-data hidden-vector exposure
+claim remains separate. The mathematical queue still has five tasks
+closed and seven open/partial; the parent queue still has 26 open rows.
+Source checkpoint: `2bd0606`. No protocol implementation or remote job
+was touched in this mathematics-only pass.
+
 ## 2026-10-24: 67 LLL mathematics endpoints and all-route matrix parity
 
 The next M06 checkpoint adds six source/audit pairs with 67 endpoints:

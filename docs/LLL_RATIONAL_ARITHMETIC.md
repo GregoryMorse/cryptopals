@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**232 exact endpoints**, Lake freshness across **247 local dependency
-modules**, and all **254 pinned input hashes**. Only `propext`, `Quot.sound`
+**293 exact endpoints**, Lake freshness across **257 local dependency
+modules**, and all **264 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -60,21 +60,21 @@ the universal Lean theorems.
 
 ## Remaining global obligations
 
-The normalization/nearest-integer subgate is audited and complete. The local
-Gram–Schmidt algebra and finite dot/projection subgates are also proved.
-They do not yet establish the entire LLL controller. Continue in this order:
+The normalization/nearest-integer, local-update and structural-rank
+subgates are audited. The next 61 endpoints now also prove the complete
+finite Gram–Schmidt initialization: positive residuals, exact used
+coefficient/norm tables, every row's reconstruction, prefix spans and
+completion of every zero-norm guard. The actual published matrix
+instantiates these theorems. See
+[the initialization proof map](LLL_GRAM_SCHMIDT.md).
 
-1. Maintain the outer Gram–Schmidt invariant: all previously built rows
-   have the required lengths, are pairwise orthogonal, reconstruct the
-   original row prefix and have positive norms for full-row-rank input.
-   The general source-layout and published input full-rank premises are now
-   proved structurally; their transport to every constructed residual
-   still requires this invariant.
-2. Transport that invariant through the descending size-reduction loop
+The remaining obligations concern the entire LLL reducer:
+
+1. Transport the initialized invariant through the descending size-reduction loop
    and adjacent swap, including every coefficient actually read. C#'s
    unused default rational cells have denominator zero; the invariant
    must cover used cells rather than assert all allocated cells are valid.
-3. Connect the `delta = 99/100` controller, index transitions and its global
+2. Connect the `delta = 99/100` controller, index transitions and its global
    integer Gram-determinant potential to termination/reducedness. Compose
    the branch decisions with the existing row receipt. The local potential
    ratio theorem alone is not the global termination argument.

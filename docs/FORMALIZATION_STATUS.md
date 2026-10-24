@@ -1,24 +1,26 @@
 # End-to-end proof status
 
-**Mathematics-first checkpoint (2026-10-24).** The initial 50 theorems cover
-generalized CRT solution sets, counted group search, cyclic coordinate
-coverage, signed congruence enumeration and integer lattice preservation.
-Another 93 now cover finite algebraic selection, exact published orders,
-computed projected-search/CRT reconstruction, exact square-free helper
-widths/guards, manual Newton roots with logarithmic iteration counts, and
-literal array/fixture lattice preservation. Another 67 establish manual
-rational normalization/rounding, finite dot/projection loops, the local
-Gram–Schmidt size/swap identities and structural full rank of the general
-source basis and published instance. The focused 247-local-module
-freshness check and all 232 exact axiom queries pass; focused targets and
-the combined query use 2 GiB, with only foundational axioms. See the
+**Mathematics-first checkpoint (2026-10-24).** The focused gate passes
+293 exact axiom queries and Lake freshness across 257 local dependency
+modules; focused targets and the combined query use 2 GiB, with only
+foundational axioms. Its scope covers generalized CRT, finite group and
+coordinate searches, signed enumeration, algebraic selection/exponent
+reconstruction, manual integer roots, integer lattice preservation,
+normalized rational arithmetic and structural basis rank. The latest
+61 endpoints prove the complete finite Gram–Schmidt initialization:
+prefix spans, orthogonality, positive residuals, actual coefficient/norm
+tables, every row's reconstruction and all zero-norm guards. The actual
+published 22-dimensional matrix instantiates that program without
+precomputed orthogonal data. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are the outer Gram–Schmidt invariant,
-global coefficient/control preservation and termination/reducedness.
+partial. M06's remaining subgates are global reduction coefficient/control
+preservation, integer potential/termination and complexity, reducedness,
+and complete branch-to-receipt composition.
 All four host routes also reproduce the complete published matrix trace.
-See [the exact LLL scope](LLL_RATIONAL_ARITHMETIC.md). Mixed parent challenge rows
+See [the exact initialization scope and next LLL obligations](LLL_GRAM_SCHMIDT.md).
+Mixed parent challenge rows
 and the full repository audit remain open.
 
 **Challenge 57 first source checkpoint (2026-10-24): partial, row 11 open.**

@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-24T07:25:22.663820+00:00",
+  "recordedAtUtc": "2026-10-24T08:14:36.330518+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and combined endpoint query; retained dependency target caps are unchanged",
-  "theorems": 232,
-  "localDependencyModules": 247,
+  "theorems": 293,
+  "localDependencyModules": 257,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -255,10 +255,20 @@
     "lean/AuditLllBasisFullRank62.lean": "66648042186768a6942aafad21b547789fbf297250f963141f9856944b56db00",
     "lean/ConcreteLll62FullRank.lean": "9f4d1f241f1167a920d496e8ac1bc06159d91eccd38d9c0f9f66376d1acb21de",
     "lean/AuditConcreteLll62FullRank.lean": "447ed83962d07b2caa9644a9b479a5566d21263e9169b8914bc0329c12e16dc0",
-    "lean/lakefile.toml": "411058d62b4d6523d71069f525fbce5046d9d53d0554bbacebfd1610f937aa39",
+    "lean/LllOrthogonalProjection62.lean": "572f9d8710c7e07d22b20d9cf665abd87084995bdf7ca246b284b128242f7a9a",
+    "lean/AuditLllOrthogonalProjection62.lean": "76afac6979d078e6c063f5d64ea23c264981b0282d7bf98654470e98b0aff717",
+    "lean/LllGramSchmidtConstruction62.lean": "69cd7cdc6c7143e265dcb19df2a16bb4ad0c805efd345046541ad74f9ed461e8",
+    "lean/AuditLllGramSchmidtConstruction62.lean": "a1dfe032e2dc141087c62dbb694d51e833423642a161df2d2b2bd4a2de7ced9e",
+    "lean/LllGramSchmidtState62.lean": "cfd18925956ee5b328f6b4d22e03015e50ed8be2674a4d705f02a8893fe792b2",
+    "lean/AuditLllGramSchmidtState62.lean": "5ea4a8e42f04d04d921454438fbf208fbddfd9aefc7399a2442531527959971d",
+    "lean/LllGramSchmidtGuard62.lean": "f46e25d0087e7d10ac5554ac193d9239a56ede60f0e495555e19bb37d3ce56dc",
+    "lean/AuditLllGramSchmidtGuard62.lean": "66f3c624ea815feb6125377cdc78b5c9f97e31bde83599366cea69240685dba0",
+    "lean/ConcreteLll62GramSchmidt.lean": "621ef20edcc228bcc5902f3fb1e188b1ad7b8a7236b93ea991b04f81b11f0aa6",
+    "lean/AuditConcreteLll62GramSchmidt.lean": "d5fd20be0a78e8ca4bc1b3f1f79a9a2f455a3947d6a8e0b39afd3fb778a4aa26",
+    "lean/lakefile.toml": "0b7ac941788f752625f6986e238086a66a3673b14b01a0ef04a6ed73008d5df8",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "6257b889b9e97a1df0cdbe0bbd1140033eb18dea6486b973aaa4eb3ea6d705ad",
+    "scripts/check_mathematical_proofs.py": "6bd828c9afb03de5c9db45b47a67004af735ffa0390493ab6af7d7bb2c152902",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -495,7 +505,68 @@
     "Cryptopals.ConcreteLll62FullRank.basis_diagonal",
     "Cryptopals.ConcreteLll62FullRank.diagonal_nonzero",
     "Cryptopals.ConcreteLll62FullRank.determinant_nonzero",
-    "Cryptopals.ConcreteLll62FullRank.rows_linearly_independent"
+    "Cryptopals.ConcreteLll62FullRank.rows_linearly_independent",
+    "Cryptopals.LllOrthogonalProjection62.span_rows_append",
+    "Cryptopals.LllOrthogonalProjection62.weighted_sum_mem",
+    "Cryptopals.LllOrthogonalProjection62.projection_difference_mem",
+    "Cryptopals.LllOrthogonalProjection62.projection_span",
+    "Cryptopals.LllOrthogonalProjection62.independent_residual_nonzero",
+    "Cryptopals.LllOrthogonalProjection62.independent_residual_positive",
+    "Cryptopals.LllOrthogonalProjection62.projection_loop_orthogonal",
+    "Cryptopals.LllOrthogonalProjection62.projected_row_orthogonal",
+    "Cryptopals.LllOrthogonalProjection62.append_projected_orthogonal",
+    "Cryptopals.LllGramSchmidtConstruction62.fold_length",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_length",
+    "Cryptopals.LllGramSchmidtConstruction62.fold_prefix",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_append",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_append_take",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_take",
+    "Cryptopals.LllGramSchmidtConstruction62.fold_span",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_span",
+    "Cryptopals.LllGramSchmidtConstruction62.independent_prefixes",
+    "Cryptopals.LllGramSchmidtConstruction62.prefix_invariant",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_orthogonal_positive",
+    "Cryptopals.LllGramSchmidtConstruction62.gram_row_formula",
+    "Cryptopals.LllGramSchmidtState62.inner_loop_value",
+    "Cryptopals.LllGramSchmidtState62.fold_orthogonal",
+    "Cryptopals.LllGramSchmidtState62.run_orthogonal",
+    "Cryptopals.LllGramSchmidtState62.push_norms",
+    "Cryptopals.LllGramSchmidtState62.fold_norms",
+    "Cryptopals.LllGramSchmidtState62.run_norms",
+    "Cryptopals.LllGramSchmidtState62.push_lengths",
+    "Cryptopals.LllGramSchmidtState62.fold_lengths",
+    "Cryptopals.LllGramSchmidtState62.run_lengths",
+    "Cryptopals.LllGramSchmidtState62.coefficient_row_count",
+    "Cryptopals.LllGramSchmidtState62.coefficient_column_count",
+    "Cryptopals.LllGramSchmidtState62.run_append",
+    "Cryptopals.LllGramSchmidtState62.latest_coefficient_row",
+    "Cryptopals.LllGramSchmidtState62.run_norms_positive",
+    "Cryptopals.LllGramSchmidtState62.latest_row_reconstruction",
+    "Cryptopals.LllGramSchmidtState62.fold_coefficient_prefix",
+    "Cryptopals.LllGramSchmidtState62.coefficients_append_take",
+    "Cryptopals.LllGramSchmidtState62.coefficients_take",
+    "Cryptopals.LllGramSchmidtState62.coefficient_row_option",
+    "Cryptopals.LllGramSchmidtState62.used_coefficient_value",
+    "Cryptopals.LllGramSchmidtState62.zip_weights",
+    "Cryptopals.LllGramSchmidtState62.run_row_value",
+    "Cryptopals.LllGramSchmidtState62.run_row_reconstruction",
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_refines",
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_refines",
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_complete",
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_complete",
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_rejects_empty",
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_orthogonal_positive",
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_orthogonal_positive",
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_contract",
+    "Cryptopals.ConcreteLll62GramSchmidt.input_length",
+    "Cryptopals.ConcreteLll62GramSchmidt.input_cell",
+    "Cryptopals.ConcreteLll62GramSchmidt.input_independent",
+    "Cryptopals.ConcreteLll62GramSchmidt.initialization_returns",
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_shape_and_norms",
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_orthogonal_positive",
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_used_coefficients",
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_row_reconstruction",
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_span"
   ],
   "axiomDependencies": {
     "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
@@ -1545,8 +1616,311 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.span_rows_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.weighted_sum_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.projection_difference_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.projection_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.independent_residual_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.independent_residual_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.projection_loop_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.projected_row_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllOrthogonalProjection62.append_projected_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.fold_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.fold_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_append_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.fold_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.independent_prefixes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.prefix_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_orthogonal_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtConstruction62.gram_row_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.inner_loop_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.fold_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.push_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.fold_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.push_lengths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.fold_lengths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_lengths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.coefficient_row_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.coefficient_column_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.latest_coefficient_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_norms_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.latest_row_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.fold_coefficient_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.coefficients_append_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.coefficients_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.coefficient_row_option": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.used_coefficient_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.zip_weights": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_row_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtState62.run_row_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_rejects_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_fold_orthogonal_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_orthogonal_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllGramSchmidtGuard62.checked_run_contract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.input_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.input_cell": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.input_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initialization_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_shape_and_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_orthogonal_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_used_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_row_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62GramSchmidt.initial_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
-  "focusedConfigurationSha256": "99dc729896d1546e868de69ce44f0351735c140925bb481e4b5e6fb04e137630",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included; the complete LLL controller and its global invariants remain separate obligations. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "e6aba90090a256c341782be50ea878476de967bf40ebeeafc9ac7095117e13ca",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included; the complete LLL controller and its global invariants remain separate obligations. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. No cryptographic distribution, protocol execution or physical resource claim."
 }
