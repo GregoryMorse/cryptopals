@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-518 exact axiom queries and Lake freshness across 311 local dependency
+607 exact axiom queries and Lake freshness across 331 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -19,15 +19,18 @@ potential, total-loop termination, reduced output and polynomial
 swap/outer-iteration bounds from input height. The next 74 prove uniform
 norm bounds and input-height polynomial binary exponents for integer rows,
 selected multipliers and raw coordinate arithmetic at every reached
-descending frontier, including the actual published matrix. See the
+descending frontier, including the actual published matrix. Another 89
+prove integer Gram-adjugate projection, actual normalized rational
+representation bounds, used decomposition uniqueness and fresh guarded
+checker acceptance by the total reducer. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are rational numerator/denominator bounds
-and arithmetic cost, quantitative basis quality, the fresh checker and exact published-branch
+partial. M06's remaining subgates are temporary rational accumulators/raw
+operands and arithmetic cost, quantitative basis quality, exact published-branch
 composition, and justified exposure scope.
 All four host routes also reproduce the complete published matrix trace.
-See [the all-execution magnitude scope and next LLL obligations](LLL_MAGNITUDE_BOUNDS.md).
+See [the rational representation/checker scope and next obligations](LLL_RATIONAL_REPRESENTATION.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 

@@ -3,8 +3,8 @@
 This continues [the global LLL invariant](LLL_REDUCTION_INVARIANT.md).
 Seven source/audit pairs add 58 endpoints. All seven mathematical bodies
 compile with Lean 4.35.0-rc3, `-M 2048` and no diagnostics. The expanded
-combined gate passes **518 exact endpoints**, Lake freshness across
-**311 local dependency modules**, and all **318 pinned input hashes**.
+combined gate passes **607 exact endpoints**, Lake freshness across
+**331 local dependency modules**, and all **338 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -87,25 +87,27 @@ runtime evidence for the supplied matrix receipt.
 
 ## Remaining M06 obligations
 
-1. **Rational representation and arithmetic cost.** The next 74 endpoints
+1. **Temporary arithmetic and cost.** The next 74 endpoints
    prove uniform norm bounds and explicit polynomial binary exponents for
    integer rows, selected multipliers and raw coordinate-update arithmetic
    at every reached descending frontier. See
    [the all-execution magnitude proof map](LLL_MAGNITUDE_BOUNDS.md).
-   Rational numerator/denominator bounds and the composed arithmetic cost
-   model remain open. Bounds on rational values alone do not establish
-   those representation bounds or the entire polynomial bit-complexity theorem.
+   A further 89 prove normalized rational representations for stored entries
+   and initialization residuals; see [the representation map](LLL_RATIONAL_REPRESENTATION.md).
+   Temporary accumulators/raw operands and the composed arithmetic cost
+   model remain open. Stored-entry bounds do not establish the entire
+   polynomial bit-complexity theorem.
 2. **Quantitative basis quality.** Connect the returned reducedness
    inequalities to the applicable short-vector/approximation bounds.
    Preserve the distinction between a basis-quality guarantee and proof
    that a particular hidden vector is returned. No generic LLL
    approximation theorem was identified in the current mathematical map.
-3. **Fresh checker and published branch correspondence.** Relate the final
-   invariant's tables to the freshly recomputed Gram–Schmidt checker, then
-   certify the reached rounding and Lovasz choices against the existing
-   row receipt, including skipped zero reductions and forward moves. The
-   total program's reduced-output theorem does not identify its exact
-   output with that supplied receipt.
+3. **Published branch correspondence.** The used decomposition is now
+   proved unique, and the guarded fresh source checker accepts the total
+   reducer's output on independent nonempty input. Certify the reached
+   rounding and Lovasz choices against the existing row receipt, including
+   skipped zero reductions and forward moves. Fresh-checker acceptance
+   does not identify the exact output with that supplied receipt.
 
 The official matrix's fixed replay, extraction and witness certificates
 already exist. A general assertion that a specified hidden vector is
@@ -113,7 +115,7 @@ returned still requires a justified exposure/success domain; neither
 total reduction nor lattice membership supplies that assertion. M06 and
 the mixed parent rows stay open for these remaining requirements.
 
-### Next mathematical proof blocks
+### Ordered mathematical proof blocks
 
 These are subdivisions of the existing M06 obligations, not new challenge
 requirements or a claim that one lemma closes the entire paper.
@@ -122,7 +124,8 @@ requirements or a claim that one lemma closes the entire paper.
 |---|---|
 | M06.1a — closed | Initialization does not increase the corresponding input squared norm. All reached outer states and descending frontiers have uniform upper and reciprocal lower orthogonal-norm bounds, derived from positive integer prefix Gram determinants. See [the 74-endpoint magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md). |
 | M06.1b — closed | Every reached outer state and internal descending frontier has input-height polynomial binary exponents for integer row coordinates, selected nearest multiples and raw integer coordinate-update arithmetic, including signs and both source branches. |
-| M06.1c — next | Express actual used coefficients/residuals through integer Gram minors, bound reduced and temporary rational representations, and compose the manual arithmetic cost model. See [the three precise next representation targets](LLL_MAGNITUDE_BOUNDS.md#next-rational-representation-targets). |
+| M06.1c.1–2 — closed | Integer Gram-adjugate projections and actual normalized numerator/denominator bounds are proved, including all reached frontiers and initialization prefixes. See [the representation map](LLL_RATIONAL_REPRESENTATION.md). |
+| M06.1c.3 — next | Bound temporary rational accumulators/raw operands and compose the manual arithmetic cost model. Stored normalized representation bounds do not establish this cost endpoint. |
 | M06.2 | Derive the applicable short-vector/approximation bounds from the final size and Lovasz inequalities. Keep a specific hidden-vector exposure claim separate. |
-| M06.3a | Prove uniqueness of the used Gram–Schmidt decomposition of a fixed independent integer basis, then identify the final stored tables with the freshly recomputed checker. |
+| M06.3a — closed | Used Gram–Schmidt decomposition uniqueness, fresh table agreement, successful independent-input guard and exact finite size/Lovasz scans prove the fresh source checker accepts the total output. |
 | M06.3b | Certify the exact source rounding/Lovasz sequence for the published receipt, including zero skips and forward index moves, and compose with its existing replay/extractor. |

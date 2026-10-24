@@ -3,8 +3,8 @@
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **518 exact endpoints**, Lake freshness across
-**311 local dependency modules**, and all **318 pinned input hashes**.
+combined gate passes **607 exact endpoints**, Lake freshness across
+**331 local dependency modules**, and all **338 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -113,37 +113,39 @@ conservative universal bounds, not measurements of the published trace.
 M06.1a and M06.1b in [the ordered proof blocks](LLL_TERMINATION.md) are
 closed for these mathematical endpoints. The entire M06 task remains open:
 
-1. **Rational representation and arithmetic cost (M06.1c).** A small rational
-   value can still have large numerator and denominator. Prove the integer
-   Gram-minor/denominator relationships for the actual used coefficients
-   and residuals, then bound intermediate normalized and raw rational
-   arithmetic and compose the applicable cost model. Integer row/multiplier
-   bounds and rational value bounds alone do not establish this.
+1. **Temporary arithmetic and cost (M06.1c.3).** The next 89 endpoints
+   prove integer Gram-adjugate residuals and normalized representation
+   bounds for stored norms, used coefficients, orthogonal coordinates and
+   source initialization prefixes. See
+   [the rational representation map](LLL_RATIONAL_REPRESENTATION.md).
+   Temporary accumulators/raw operands and the composed arithmetic cost
+   model remain open; stored-entry bounds alone do not establish these.
 2. **Quantitative basis quality (M06.2).** Derive the applicable approximation
    theorem from the final size and Lovasz inequalities. Keep a specific
    hidden-vector exposure assertion separate.
-3. **Final checker and exact published execution (M06.3a–b).** Prove used
-   decomposition uniqueness/fresh-checker correspondence and certify all
-   rounding/Lovasz choices against the existing row receipt, including zero
-   skips and forward moves. The total computed reducer is not yet proved
-   equal to that receipt's final matrix.
+3. **Exact published execution (M06.3b).** Used decomposition uniqueness
+   and the fresh guarded source checker are now proved. Certify all
+   rounding/Lovasz choices against the existing row receipt, including
+   zero skips and forward moves. The total computed reducer is not yet
+   proved equal to that receipt's final matrix.
 
 The existing Python/C# runtime receipts remain separate executable evidence;
 the mathematical implementations are unchanged in this pass. No complete
 polynomial bit-complexity or whole-challenge success claim is made here.
 
-### Next rational representation targets
+### Rational representation targets and status
 
-The following are the next proof targets, not results claimed by this
-checkpoint. Let `D_k` denote the integer Gram determinant of the first `k`
-current rows, with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row.
+The next 89-endpoint checkpoint closes the first two targets below. Let
+`D_k` denote the integer Gram determinant of the first `k` current rows,
+with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row. See
+[the completed proof map](LLL_RATIONAL_REPRESENTATION.md).
 
 | Order | Required endpoint |
 |---|---|
-| M06.1c.1 | Express the orthogonal projection of an arbitrary integer vector off a valid integer-row prefix using the prefix Gram adjugate. Prove the residual times `D_k` has integer coordinates. Specialize to `w_k` and identify it with the actual used decomposition. This also supplies intermediate initialization residuals. |
-| M06.1c.2 | Prove `norms[k]=D_(k+1)/D_k` and that each used `mu[i,k]*D_(k+1)` is integral. Deduce divisibility of reduced denominators. Combine those facts with `D_k<=C^k` and the proved value bounds to bound reduced numerator/denominator heights. |
-| M06.1c.3 | Cover temporary finite dot/projection accumulators, size-reduction and adjacent-swap coefficient/norm updates, and the source normalizer's raw sum/product/division operands. Compose the manual integer/rational arithmetic cost model with the already proved loop counts. Bounds only on final stored table entries are insufficient for this endpoint. |
+| M06.1c.1 — closed | The integer Gram-adjugate residual is identified with the actual source projection and stored orthogonal row. Its `D_k` scaling has integer coordinates, including source initialization prefixes. |
+| M06.1c.2 — closed | Exact norm ratios and integer-scaled used coefficients prove denominator divisibility. Positive Gram determinants and existing value bounds give actual normalized numerator/denominator binary bounds at all reached frontiers. |
+| M06.1c.3 — next | Cover temporary finite dot/projection accumulators, size-reduction and adjacent-swap coefficient/norm updates, and the source normalizer's raw sum/product/division operands. Compose the manual integer/rational arithmetic cost model with the already proved loop counts. Bounds only on final stored table entries are insufficient for this endpoint. |
 
-Each block must compile and receive an exact axiom audit before being
-counted as closed. Quantitative basis quality and the final checker/receipt
-bridges remain separate subsequent blocks.
+The new mathematical fresh-checker/decomposition bridge M06.3a is also
+closed. Quantitative basis quality and exact published-branch correspondence
+remain separate subsequent blocks. M06 as a whole stays open.

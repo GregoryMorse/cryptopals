@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 518-endpoint/311-local-module gate,
+gate and now pass in its expanded 607-endpoint/331-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,7 +32,7 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 518-endpoint/311-module audit,
+All 67 endpoints pass in the expanded 607-endpoint/331-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
 Another 61 audited endpoints now prove the complete finite Gram–Schmidt
 initialization, including its actual tables, positive residuals, all
@@ -44,8 +44,10 @@ Another 58 endpoints now prove integer potential, total reduction and
 polynomial input-height swap/outer-iteration bounds; see
 [the total-reduction proof map](LLL_TERMINATION.md). The next 74 endpoints
 give uniform norms and all-frontier integer row/multiplier binary bounds;
-see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Rational representation
-and arithmetic cost, basis quality and complete recorded branch decisions
+see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Another 89 prove
+normalized rational representation and fresh checker correspondence;
+see [the representation map](LLL_RATIONAL_REPRESENTATION.md). Temporary
+rational arithmetic/cost, basis quality and complete recorded branch decisions
 remain open.
 The initial basis identity and the
 fixed receipt/extractor are already certified. General lattice preservation
@@ -79,8 +81,9 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    prefix. Reaching the end index supplies all reduction inequalities.
    Integer potential, total-loop termination and polynomial outer-work
    bounds and all-frontier integer row/multiplier binary bounds are now
-   proved. Discharge rational numerator/denominator bounds, arithmetic cost
-   and quantitative basis quality, complete the fresh checker and connect the fixed
+   proved. Normalized rational representations and the fresh source checker
+   are also proved. Discharge temporary rational arithmetic/cost and
+   quantitative basis quality, then connect the fixed
    execution to its 15,417-operation receipt. The general assertion that
    LLL exposes a specified hidden vector still needs a separate justified
    premise; it does not follow from lattice preservation or reducedness.

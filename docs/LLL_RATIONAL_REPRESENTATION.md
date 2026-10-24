@@ -3,7 +3,11 @@
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined freshness/axiom gate is pending at this source checkpoint.
+combined gate passes **607 exact endpoints**, Lake freshness across
+**331 local dependency modules**, and all **338 pinned input hashes**.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use the 2 GiB cap; retained dependency settings
+are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Result |
 |---|---:|---|
@@ -134,3 +138,16 @@ are closed for the endpoints above. M06 and parent rows 25–26 remain open:
 The justified extraction-success domain remains separate. Existing
 Python/C# runtime receipts continue to supply their distinct executable
 evidence; no mathematical implementation changed in those languages here.
+
+### Next temporary-arithmetic proof blocks
+
+| Block | Concrete endpoint |
+|---|---|
+| M06.1c.3a | Bound the literal integer cross-products/sums used by rational addition, subtraction, multiplication, division, comparison and nearest rounding. Prove sign changes and gcd normalization do not increase the established raw magnitude bounds. Cover both manual routes, including Python subtraction's extra negation/normalization. |
+| M06.1c.3b | Bound every partial dot/projection accumulator and temporary size-reduction/adjacent-swap coefficient/norm expression. Reuse common-denominator preservation for finite partial sums and the proved stored-entry bounds. Include initialization and fresh-checker recomputation, not just outer-loop boundary states. |
+| M06.1c.3c | Give the actual manual Euclidean loop a quantitative iteration bound; state the elementary integer-arithmetic bit-cost model, count source scalar operations and compose a polynomial whole-reducer/checker work bound. A profiling result or cost premise merely assuming the desired polynomial is not an endpoint. |
+
+These mathematical cost results need not verify the implementation of a
+language runtime's primitive arbitrary-precision integer library, in
+accordance with the project's algorithmic rather than literal-AST scope.
+They must state the model and bound the actual manual arithmetic algorithm.

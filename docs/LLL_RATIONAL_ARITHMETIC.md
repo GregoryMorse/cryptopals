@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**518 exact endpoints**, Lake freshness across **311 local dependency
-modules**, and all **318 pinned input hashes**. Only `propext`, `Quot.sound`
+**607 exact endpoints**, Lake freshness across **331 local dependency
+modules**, and all **338 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -81,15 +81,18 @@ from input dimensions and coefficient height. See
 [the total-reduction proof map](LLL_TERMINATION.md). The next 74 endpoints
 prove uniform norms and polynomial binary exponents for every reached
 descending frontier's integer coordinates, multipliers and raw coordinate
-arithmetic; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Remaining:
+arithmetic; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). A further 89
+prove actual normalized rational representations, uniqueness and fresh
+source-checker acceptance; see [the representation map](LLL_RATIONAL_REPRESENTATION.md).
+Remaining:
 
-1. Bound the actual intermediate rational numerators/denominators and
-   compose the applicable bit-cost model. Bounded rational values alone
-   do not establish those representation heights.
+1. Bound temporary rational accumulators and raw arithmetic operands,
+   then compose the applicable bit-cost model. Bounds only on normalized
+   stored entries do not establish these temporary/cost bounds.
 2. Derive the applicable quantitative basis-quality/approximation bounds
    from the final size/Lovasz inequalities.
-3. Complete the final fresh checker/extraction composition and connect
-   every published branch decision to the existing receipt. General
+3. Connect every published branch decision to the existing receipt and
+   compose extraction. Fresh source-checker correspondence is proved. General
    hidden-vector exposure still needs its separate justified success domain.
 
 The existing array proofs establish dimensions and lattice preservation;

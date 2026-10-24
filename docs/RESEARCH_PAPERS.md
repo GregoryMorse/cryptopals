@@ -3041,10 +3041,11 @@ global update/iteration invariant, processed-prefix preservation and total
 source-loop termination/reduced output are Lean checked. Input height gives
 polynomial swap and outer-iteration bounds. All-frontier integer row,
 multiplier and raw coordinate-update binary bounds are also proved.
-Rational numerator/denominator heights, arithmetic cost, the applicable
-quantitative basis-quality theorem, final checker/branch-to-receipt
-composition and a general exposure theorem remain
-open. Evidence:
+Actual normalized rational representation bounds and the mathematical
+fresh source checker are also proved. Temporary rational accumulators/raw
+operands and arithmetic cost, the applicable quantitative basis-quality
+theorem, exact branch-to-receipt composition and a general exposure theorem
+remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
 [Solution8_62.lean](../lean/Solution8_62.lean).
@@ -3074,16 +3075,25 @@ ceiling. Another 74 endpoints prove uniform orthogonal-norm bounds and
 input-height polynomial binary exponents for every reached descending
 frontier's integer rows, selected multipliers and raw coordinate-update
 arithmetic. Used rational values are bounded too, but that does not bound
-their representation heights. Remaining: rational numerator/denominator
-bit-growth and arithmetic cost, quantitative basis-quality/approximation
-bounds, and final checker/branch-to-receipt composition.
+their representation heights. A further 89 endpoints now close that
+representation gap: integer Gram-adjugate residuals, exact norm ratios and
+integer-scaled used coefficients prove denominator divisibility; positive
+Gram determinants and value bounds give normalized numerator/denominator
+binary bounds throughout execution and source initialization prefixes.
+Used decomposition uniqueness proves fresh table agreement. The guarded
+fresh Gram–Schmidt result feeds finite size/Lovasz scans, which accept the
+total reducer's output on independent nonempty input at `delta=99/100`.
+Remaining: temporary rational accumulators/raw operands and arithmetic
+cost, quantitative basis-quality/approximation bounds, and exact
+branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
 polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
 and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
 [the global invariant](LLL_REDUCTION_INVARIANT.md) and
 [total reduction and quantitative work](LLL_TERMINATION.md), followed by
-[all-frontier magnitudes and exact remaining gates](LLL_MAGNITUDE_BOUNDS.md).
+[all-frontier magnitudes](LLL_MAGNITUDE_BOUNDS.md), followed by
+[rational representations, fresh checking and exact remaining gates](LLL_RATIONAL_REPRESENTATION.md).
 
 ## GCM, polynomial factorization and faults
 

@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **518 exact endpoints**, Lake freshness across **311 local
-dependency modules**, and all **318 pinned input hashes**. Only `propext`,
+gate passes **607 exact endpoints**, Lake freshness across **331 local
+dependency modules**, and all **338 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -75,17 +75,20 @@ give polynomial swap and outer-iteration bounds. See
 [the total-reduction proof map](LLL_TERMINATION.md). The next 74 endpoints
 prove uniform norms and polynomial binary exponents for integer rows,
 selected multipliers and raw coordinate arithmetic at every reached
-descending frontier; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Remaining:
+descending frontier; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md).
+Another 89 prove actual normalized rational representations and the
+mathematical fresh source checker; see [the representation map](LLL_RATIONAL_REPRESENTATION.md).
+Remaining:
 
-1. **Rational representation and arithmetic cost.** Bound the actual rational
-   numerators/denominators during reduction, then compose the applicable
-   arithmetic cost model. Rational value bounds do not imply these
-   representation heights or the entire polynomial bit-complexity theorem.
+1. **Temporary rational arithmetic and cost.** Bound finite accumulators
+   and raw operands during initialization/reduction/swaps, then compose
+   the applicable arithmetic cost model. Stored normalized representation
+   bounds alone are not the entire polynomial bit-complexity theorem.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from the final size/Lovasz inequalities; a specified hidden
    vector's exposure still needs its justified domain.
-3. **Final checker and published complete execution.** Connect the fresh
-   reducedness checker and all reached rounding and
+3. **Published complete execution.** The fresh source checker is proved.
+   Connect all reached rounding and
    Lovasz decisions to the existing row receipt. Its certified integer
    replay and returned witness are already available. Neither lattice
    membership nor general LLL reducedness proves that an arbitrary dataset

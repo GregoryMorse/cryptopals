@@ -5,13 +5,13 @@ This is the next mathematical part of M06 after
 It proves the full source update/iteration invariants for arbitrary finite
 rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
 also closes termination and input-height swap/outer-iteration bounds.
-Rational representation/arithmetic cost and the complete published branch
+Temporary rational arithmetic/cost and the complete published branch
 certificate remain separate obligations.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **518 exact endpoints**, Lake freshness across **311 local
-dependency modules**, and all **318 pinned input hashes**. Only `propext`,
+gate passes **607 exact endpoints**, Lake freshness across **331 local
+dependency modules**, and all **338 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -90,16 +90,19 @@ The next 74 endpoints also prove uniform norms and polynomial binary
 exponents for every reached descending frontier's integer rows, selected
 multipliers and raw coordinate arithmetic. See
 [the all-execution magnitude map](LLL_MAGNITUDE_BOUNDS.md).
+Another 89 endpoints prove actual normalized rational representations,
+decomposition uniqueness and fresh guarded source-checker acceptance.
+See [the representation/checker map](LLL_RATIONAL_REPRESENTATION.md).
 
-1. **Rational representation and arithmetic cost.** Bound rational
-   numerators/denominators through all reached reductions/swaps and
-   compose the arithmetic cost model. Integer row/multiplier bounds and
-   rational value bounds do not supply representation heights.
+1. **Temporary rational arithmetic and cost.** Bound finite accumulators
+   and raw rational operands throughout initialization/reductions/swaps,
+   then compose the arithmetic cost model. Normalized stored-entry bounds
+   do not establish these temporary/cost bounds.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from returned size/Lovasz inequalities. This does not itself
    establish exposure of a specified hidden vector.
-3. **Final checker and published execution.** Complete correspondence to
-   the fresh Gram–Schmidt reducedness checker and certify all reached
+3. **Published execution.** Fresh used-table/reducedness correspondence
+   and the guarded finite source checker are now proved. Certify all reached
    rounding/Lovasz decisions against the published row receipt, including
    zero/skipped reductions and forward index transitions. The exact integer
    replay, extractor and fixed witness certificates already exist.

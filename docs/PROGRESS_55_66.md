@@ -1,5 +1,46 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: rational representations and fresh checker, 89 new endpoints
+
+Ten source/audit pairs prove equality of integer/orthogonal prefix spans,
+projection uniqueness and an integer Gram-adjugate projection numerator.
+The numerator is identified with the actual source finite projection and
+stored orthogonal row. Exact consecutive Gram-determinant ratios supply
+common denominators for orthogonal coordinates, norms and used coefficients.
+Actual normalized denominator divisibility and numerator bounds follow;
+small rational values are not used as a substitute for these proofs.
+
+The bounds apply at every reached descending frontier and every source
+initialization projection prefix. For the published matrix, normalized
+denominators are at most `2^6358`, with numerator magnitudes at most
+`2^13050` for used coefficients, `2^6647` for norms and `2^6648` for
+orthogonal/initialization-residual coordinates. These are conservative
+general bounds instantiated on the input, not a computed final trajectory.
+
+Used decomposition uniqueness proves fresh table/reducedness agreement.
+A source-shaped checker rejects empty dimensions, recomputes guarded
+Gram–Schmidt, then performs finite used-coefficient and Lovasz scans.
+It accepts the total reducer's output on independent nonempty input at
+the hosts' default `99/100` delta, including the actual published basis.
+The result is an algorithmic mathematical bridge, not literal host AST or
+exception-runtime verification. Unused coefficient cells stay unconstrained.
+
+All 89 bodies compile under Lean 4.35.0-rc3 and `-M 2048` with zero
+diagnostics. The combined gate passes **607 exact endpoints**, Lake
+freshness across **331 local dependency modules**, and all **338 pinned
+input hashes**, with only foundational axioms. Existing dependency compiler
+settings are preserved. Source checkpoint: `4b874bd`. See
+[the proof map and remaining scope](LLL_RATIONAL_REPRESENTATION.md) and
+[completed audit receipt](benchmarks/mathematics-first-proofs.json).
+
+M06.1c.1–2 and mathematical M06.3a are closed. Next: temporary rational
+accumulators/raw operands and arithmetic cost (M06.1c.3), quantitative basis
+quality (M06.2), exact published branches (M06.3b), and the separate justified
+extraction-success domain. Five mathematical tasks are closed and seven
+remain open/partial; the mixed parent queue still has 26 open rows. Both
+existing Python/C# mathematical runtime receipts remain current and supply
+their separate executable evidence; their implementations did not change.
+
 ## 2026-10-24: all-frontier LLL magnitudes, 74 new endpoints
 
 Nine source/audit pairs prove exact squared-norm decomposition, uniform

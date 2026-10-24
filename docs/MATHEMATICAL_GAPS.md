@@ -14,7 +14,8 @@ local update, structural input-rank and complete guarded Gram–Schmidt
 initialization, global update/iteration invariants, processed-prefix
 preservation, integer potential, total-loop termination and polynomial
 swap/outer-iteration bounds, uniform norm bounds and all-frontier integer
-row/multiplier magnitude subgates closed. The parent queue
+row/multiplier magnitude, normalized rational representation and
+mathematical fresh-checker subgates closed. The parent queue
 still has 26 open rows.
 
 Schoof and SEA's mathematical obligations, including actual curve cardinality,
@@ -34,7 +35,7 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M03: finite coordinate selection | 20 | Prove complete coverage, injectivity and predicate-scan termination over all canonical coordinates from any start. Reuse the certified accepted coordinates for the published curves. | **Closed for this mathematical endpoint.** Nine endpoints in `CyclicCoordinateEnumeration` prove generic coverage/counting. Existing `ConcreteChallenge60HostPredicate.published_prime_host_scans_succeed` and `published_combined_host_scan_succeeds` supply accepted-coordinate existence. Remaining host arithmetic/predicate correspondence belongs to the mixed parent row. |
 | M04: signed residue combinations | 21 | Prove finite enumeration retains exactly all compatible combinations of the two residue signs; handle zero and coincident signs without losing the actual class. Compose with generalized CRT. | **Closed for this mathematical endpoint.** Twelve endpoints in `SignedCongruenceEnumeration` characterize the full union of solution classes and prove a `2^n` combination bound. The separate public-point-lift/source composition remains in parent row 21; `ConcreteChallenge60Sign` already proves the coordinate translation and published sign distinction. |
 | M05: alternative-domain algebra and finite selection | 23–24 | Reuse the concrete prime/exact-order certificates; prove the finite arithmetic candidate selector preserves its specified domain and its defining group/exponent equations. | **Closed for this mathematical endpoint.** Seventy-eight new endpoints pass the combined 2 GiB audit: exact-order screens, finite affine selection, full projected-search/CRT reconstruction, exact square-free helper widths/guards, published instances, actual curve-point orders and manual integer Newton roots with logarithmic iteration bounds. See [the precise scope and program map](FINITE_GROUP_SELECTION.md). Remaining protocol/host adapters stay in parent rows 23–24. |
-| M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice and connect the reduction decisions to the certified replay. Arbitrary-data success must retain an explicit justified short-vector/exposure hypothesis. | **Partial; M06.1a–b now closed.** Actual initialization, all source update invariants, positive integer potential, total reduced output and polynomial outer-work bounds are proved. Another 74 endpoints prove uniform orthogonal norms and input-height polynomial binary exponents for every intermediate integer row, selected multiplier and raw coordinate computation at every reached source frontier, including the actual published matrix. Used rational values are bounded; representation heights are not inferred from them. Remaining: rational numerator/denominator bounds and arithmetic cost, quantitative basis quality, fresh checker/exact published branches, and justified exposure scope. See [the all-execution magnitude map and next obligations](LLL_MAGNITUDE_BOUNDS.md). |
+| M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice and connect the reduction decisions to the certified replay. Arbitrary-data success must retain an explicit justified short-vector/exposure hypothesis. | **Partial; M06.1c.1–2 and mathematical M06.3a now closed.** Actual initialization/update invariants, total reduced output, polynomial outer-work and all-frontier magnitude bounds are proved. Another 89 endpoints give integer Gram-adjugate residuals, denominator divisibility, actual normalized numerator/denominator bounds and fresh decomposition/checker agreement. The actual published matrix instantiates the bounds and fresh-checker success without supplied successful output/trace. Remaining: temporary rational accumulators/raw operands and arithmetic cost, quantitative basis quality, exact published branches and justified exposure scope. See [the representation/checker map and next obligations](LLL_RATIONAL_REPRESENTATION.md). |
 | M07: finite-field polynomial factorization | 27 | Prove the implemented square-free, distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, with multiplicities, first-match selection and finite termination. | Open loop refinement. `GF128WordFactorization` and `GF128WordFullFactorization` contain the existing finite splitter mathematics. |
 | M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | Open composition. Abstract independence, bit packing, explicit spans and Gray enumeration have existing proofs. |
 | M09: binary row reduction and nullspaces | 30 | Prove the mathematical row-generation and elimination loops implement the specified linear maps for dimensions 1–128, preserving their row space and returning a certified kernel basis. | Open loop refinement; existing packed row, RREF and nullspace certificates are reusable. |
@@ -59,10 +60,12 @@ Another **58** prove total reduction, the integer potential and quantitative
 input-height swap/outer-iteration bounds.
 Another **74** prove uniform norms and every reached descending frontier's
 integer row/multiplier/raw-coordinate magnitude bounds.
-The combined **311-local-module** freshness check and **518-endpoint**
+Another **89** prove exact integer denominators, normalized rational
+representations, decomposition uniqueness and the guarded fresh source checker.
+The combined **331-local-module** freshness check and **607-endpoint**
 axiom audit pass.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 318 pinned input hashes match. Only `propext`,
+update/fold theorems. All 338 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and combined query use `-M 2048`; retained dependency caps are unchanged.
 
