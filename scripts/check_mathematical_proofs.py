@@ -40,6 +40,12 @@ MODULES = (
     "ConcreteLll62Lattice",
     "ManualIntegerSquareRoot",
     "ConcreteAffineCurveOrder61",
+    "LllRationalNormalization62",
+    "LllNearestInteger62",
+    "LllGramSchmidtUpdates62",
+    "LllProjectionLoop62",
+    "LllBasisFullRank62",
+    "ConcreteLll62FullRank",
 )
 
 
@@ -224,6 +230,12 @@ def main() -> None:
         "iteration-count theorems. "
         "Concrete curve-point orders are established without a module "
         "assumption on the full cofactor-bearing curve group. "
+        "Manual rational normalization, signed nearest-integer rounding, "
+        "finite dot/projection loops and local Gram-Schmidt size/swap "
+        "identities are included; the complete LLL controller and "
+        "its global invariants remain separate obligations. "
+        "The scaled basis layout has a structural full-rank proof in every "
+        "dimension, with the published host matrix identified as an instance. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

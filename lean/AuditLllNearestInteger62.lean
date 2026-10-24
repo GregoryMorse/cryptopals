@@ -1,0 +1,11 @@
+import LllNearestInteger62
+
+#print axioms Cryptopals.LllNearestInteger62.magnitude_nonnegative
+#print axioms Cryptopals.LllNearestInteger62.magnitude_error
+#print axioms Cryptopals.LllNearestInteger62.round_error_scaled
+#print axioms Cryptopals.LllNearestInteger62.round_error_half
+#print axioms Cryptopals.LllNearestInteger62.round_minimizes_distance
+#print axioms Cryptopals.LllNearestInteger62.round_zero
+#print axioms Cryptopals.LllNearestInteger62.round_negation
+#print axioms Cryptopals.LllNearestInteger62.round_tie_away_from_zero
+#print axioms Cryptopals.LllNearestInteger62.magnitude_truncated_division

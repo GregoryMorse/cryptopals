@@ -3042,6 +3042,20 @@ refinement and a general success theorem remain open. Evidence:
 [C# lattice](../CSharp/Set8/Lattice.cs),
 [Solution8_62.lean](../lean/Solution8_62.lean).
 
+**2026-10-24 mathematical refinement:** 67 new endpoints prove the manual
+rational normalizer and signed rounding, the finite dot/projection loops,
+the local size-reduction/adjacent-swap norm and coefficient identities,
+and structural full rank of the source basis in arbitrary dimensions,
+including its actual published host instance.
+The failed Lovasz test gives the local potential ratio decrease. Both
+hosts' manual/reference routes reproduce the pinned 22-dimensional matrix
+and all 15,417 instructions. Remaining proof scope: the complete
+Gram–Schmidt construction invariant, positive residual norms, transport of
+all used coefficients, global potential/termination and final reducedness.
+The general hidden-vector exposure premise is still separate. This
+checkpoint does not claim the paper's entire reduction theorem or its
+polynomial bit bound. See [the exact proof map](LLL_RATIONAL_ARITHMETIC.md).
+
 ## GCM, polynomial factorization and faults
 
 ### P37 — McGrew–Viega: the GCM construction

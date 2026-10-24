@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-24T03:59:20.164016+00:00",
+  "recordedAtUtc": "2026-10-24T07:11:19.666352+00:00",
   "passed": true,
   "sourceSha256": {
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
@@ -11,7 +11,7 @@
     "scripts/check_integer_square_root_routes.py": "5db50b429b5966250611fb7e03e75b8d4a72519ae67366d102b9cbfaf9566b44",
     "tests/test_integer_square_root.py": "7ea8b7a87b9984a3bd75e9eb8beb2b8b3eaca66998fd6f093a741ad6d857ad66"
   },
-  "testedAssemblySha256": "93dcf63a2ff2927fbbaea56a69c71b1f9b51ba432259958c8c038b125bde9016",
+  "testedAssemblySha256": "c37904dfe4fd6306518740be60273d8d4e633aeeb392cc4987e4a37f8cbbed1f",
   "vectorsSha256": "557ec3e67578a2bb48aa383c3a7308ca8befae4af45f856b38dbfb3053fc6e19",
   "harnessSourceSha256": "344f039ef05e385f1f9d665e7bedf6ada9d43c27175df16f36b9fc44facae698",
   "pythonRootCases": 4112,

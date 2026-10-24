@@ -1,0 +1,31 @@
+{
+  "recordedAtUtc": "2026-10-24T07:10:32.472437+00:00",
+  "passed": true,
+  "sourceSha256": {
+    "CSharp/Set8/Lattice.cs": "0d84c1d5da2f2ab00df7a8b6bae90f635daa12eaf78ee2c1e5a2c8f0907f3787",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "Python/Set8/rational.py": "99ee44c6a843ac8f637849b45f9132d8bde8899b054886b1a6c1fc657725a114",
+    "Python/Set8/lattice.py": "d39d0b5ed8b88d79714a9537dfd066b63a72f4c6ab4b46a572a8816fda0212da",
+    "lean/LllRationalPair62.lean": "11aedeb0cec8c4105e309863b51da5e5725797df03e210b2578068dd24fc9ffe",
+    "lean/LllRationalNormalization62.lean": "b658e291a7d54135c922f7d206c630e1291b87ce2bb58ecc3fea8e5441f9afd7",
+    "lean/LllNearestInteger62.lean": "363adc9fb7677e04d85cbee306ffceeda41872301fb5b82fd77a1e130e00c229",
+    "scripts/check_lll_mathematics.py": "ca4259248b3beafe2a994177b4e6d6beb8f44ac63a689e6435f5f03f99851042",
+    "tests/test_lll_mathematics.py": "38ee293ce5cab1eb27da9609d3cfe6517d30b5153e207005145d84998fd0cd38",
+    "docs/benchmarks/lll62-trace.json": "659a8eca72edc787c110a7837f0e7687fcbb5856870e4c96ecf758b8141b72b9"
+  },
+  "testedAssemblySha256": "c37904dfe4fd6306518740be60273d8d4e633aeeb392cc4987e4a37f8cbbed1f",
+  "vectorsSha256": "0efc95bc3aaf35408df7788226152475c3f1481eff031ec1057724346a852581",
+  "harnessSourceSha256": "5c25be7700c6c30d487140fcc60b88035fa7f7250a83f1374a0ce802e048fbcb",
+  "pythonRationalCases": 1584,
+  "pythonMatrixCases": 29,
+  "pythonTraceSteps": 15544,
+  "pythonInvalidMatrixCases": 10,
+  "includesPublishedMatrix": true,
+  "csharp": {
+    "passed": true,
+    "rationalCases": 3168,
+    "matrixCases": 58,
+    "rejected": 150
+  },
+  "scope": "Exact rational normalization/arithmetic/rounding and full finite LLL trace/reducedness parity across manual/reference Python and compiled C#. When includesPublishedMatrix is true, the pinned 22-dimensional matrix's 15,417 steps are also reproduced in all four routes. Runtime evidence is separate from universal Lean proofs and general LLL correctness."
+}

@@ -27,9 +27,13 @@ freshness pass in the combined 165-endpoint, 234-local-module mathematics
 gate, with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
-Remaining M06 work is precise: connect the source's rational normalization,
-Gram–Schmidt coefficients, nearest-integer rule and Lovasz branch decisions
-to the recorded operation sequence. The initial basis identity and the
+The next mathematical checkpoint adds source proofs for rational
+normalization, exact rounding, finite dot/projection loops and all local
+Gram–Schmidt size/swap formulas. See
+[the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
+The combined audit is pending at that source checkpoint. The outer
+Gram–Schmidt and LLL controller invariants still need to connect these
+local results to every recorded branch decision. The initial basis identity and the
 fixed receipt/extractor are already certified. General lattice preservation
 does not establish that arbitrary data exposes a chosen hidden vector;
 any broader success claim still needs a justified short-vector/exposure
@@ -37,16 +41,19 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
 
 ## Next mathematical subgates
 
-1. **Rational representation and nearest integer.** Python's manual
-   `Rational` has its own Euclid normalization; C#'s constructor currently
-   uses `BigInteger.GreatestCommonDivisor`. Supply an explicit manual C#
-   normalization route while preserving the efficient reference route.
-   Prove denominator sign, common-factor cancellation, arithmetic/comparison
-   correspondence and exact half-away-from-zero rounding.
-2. **Gram–Schmidt and incremental updates.** Identify the rectangular dot
-   and projection loops with exact rational Gram–Schmidt. Derive positive
-   norms from full rank, then prove the source size-reduction and adjacent
-   swap formulas preserve all used coefficients and norms. C# leaves unused
+1. **Rational representation and nearest integer: proved in source.**
+   Both hosts have complete manual and efficient reference routes. New
+   Lean proofs establish sign/cancellation, canonical uniqueness,
+   arithmetic correspondence, signed division semantics and exact
+   nearest-integer rounding with ties away from zero. The published
+   matrix's 15,417 instructions match in all four executable routes.
+2. **Gram–Schmidt and incremental updates: local algebra proved.**
+   The dot accumulator, finite projections, residual/orthogonality,
+   size-reduction and all adjacent-swap norm/coefficient formulas have
+   proofs. The general source basis and published instance have structural
+   full-rank proofs. Remaining: the complete outer construction invariant,
+   positive residual norms, dimensions and transport through all reached steps.
+   C# leaves unused
    `Rational[][]` cells at the default denominator-zero struct value: the
    invariant must cover every cell actually read below the diagonal, rather
    than falsely assert that all allocated cells are normalized rationals.
