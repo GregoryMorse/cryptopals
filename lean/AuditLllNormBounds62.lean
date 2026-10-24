@@ -1,0 +1,11 @@
+import LllNormBounds62
+
+#print axioms Cryptopals.LllNormBounds62.input_bound_one_le
+#print axioms Cryptopals.LllNormBounds62.input_row_bound
+#print axioms Cryptopals.LllNormBounds62.initialization_norm_bound
+#print axioms Cryptopals.LllNormBounds62.descending_norm_bound
+#print axioms Cryptopals.LllNormBounds62.failed_swap_norm_bound
+#print axioms Cryptopals.LllNormBounds62.iteration_norm_bound
+#print axioms Cryptopals.LllNormBounds62.execution_norm_bound
+#print axioms Cryptopals.LllNormBounds62.reciprocal_norm_bound
+#print axioms Cryptopals.LllNormBounds62.reciprocal_norm_lower

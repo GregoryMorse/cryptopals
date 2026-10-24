@@ -1,0 +1,6 @@
+import LllWeightGrowth62
+
+#print axioms Cryptopals.LllWeightGrowth62.processed_earlier_reduced
+#print axioms Cryptopals.LllWeightGrowth62.nearest_abs_bound
+#print axioms Cryptopals.LllWeightGrowth62.nearest_preserves_earlier
+#print axioms Cryptopals.LllWeightGrowth62.nearest_weight_growth

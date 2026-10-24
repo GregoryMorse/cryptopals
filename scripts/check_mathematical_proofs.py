@@ -69,6 +69,15 @@ MODULES = (
     "LllWorkBound62",
     "LllInputHeight62",
     "ConcreteLll62Termination",
+    "LllNormIdentities62",
+    "LllNormBounds62",
+    "LllRowBounds62",
+    "LllWeightGrowth62",
+    "LllPartialReduction62",
+    "LllIntermediateBounds62",
+    "LllMagnitudeBits62",
+    "LllExecutionBounds62",
+    "ConcreteLll62MagnitudeBounds",
 )
 
 
@@ -284,7 +293,14 @@ def main() -> None:
         "basis of the same integer lattice on independent input. Initial "
         "coefficient height gives an explicit polynomial potential-bit budget "
         "and swap/outer-iteration bound, instantiated on the published matrix. "
-        "Intermediate rational bit growth, fresh-checker correspondence and "
+        "All reached outer states have uniform orthogonal-norm and integer-row "
+        "bounds. Every internal descending frontier preserves those norms and "
+        "has proved bounds on row coordinates, used coefficients, selected "
+        "integer multipliers and raw integer coordinate arithmetic. Explicit "
+        "polynomial binary exponents depend only on input dimensions/height; "
+        "the published matrix instantiates the all-execution/frontier theorems. "
+        "Rational numerator/denominator bit growth, full arithmetic cost, "
+        "quantitative basis quality, fresh-checker correspondence and "
         "complete published branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }

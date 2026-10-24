@@ -1,0 +1,12 @@
+import LllMagnitudeBits62
+
+#print axioms Cryptopals.LllMagnitudeBits62.integer_product_binary
+#print axioms Cryptopals.LllMagnitudeBits62.integer_reduce_coordinate_binary
+#print axioms Cryptopals.LllMagnitudeBits62.input_bound_binary
+#print axioms Cryptopals.LllMagnitudeBits62.coefficient_bound_binary
+#print axioms Cryptopals.LllMagnitudeBits62.row_magnitude_binary
+#print axioms Cryptopals.LllMagnitudeBits62.multiplier_magnitude_binary
+#print axioms Cryptopals.LllMagnitudeBits62.intermediate_coordinate_binary
+#print axioms Cryptopals.LllMagnitudeBits62.intermediate_multiplier_binary
+#print axioms Cryptopals.LllMagnitudeBits62.intermediate_coefficient_value_binary
+#print axioms Cryptopals.LllMagnitudeBits62.orthogonal_value_binary
