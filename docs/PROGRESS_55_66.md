@@ -1,5 +1,48 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: complete polynomial bit work, 63 new endpoints
+
+Eleven source/audit pairs compose the complete default untraced LLL
+reducer and fresh checker under the explicit elementary integer bit model.
+The actual initialization push fold includes every projected row and
+squared-norm dot. Additional charges cover integer coercions, zero cells,
+dot starts, absolute values, norm guards, integer row arithmetic and
+explicit indexed-data/control allowances.
+
+The descending recurrence follows each actual nearest-integer reduction,
+including zero skips, lower coefficient and pivot updates. The outer cost
+recursion uses the same states, branches and decreasing measure as the
+proved reducer. Its computed iteration count supplies the work bound;
+the input-height potential theorem bounds that count polynomially.
+
+The returned basis has coordinate height at most rows+columns+2*height+2,
+supplying fresh initialization with proved preserved independence. Fresh
+size/Lovasz scans include abs/half constructors and both host squaring
+forms. With s=rows+columns+height+1, original/fresh capacities are bounded
+by 512*s^2 and iterations by 1024*s^3. Budget monotonicity produces an
+explicit positive-coefficient polynomial of degree eleven. Lean ring
+checks its expansion and the bound C*s^11, C=847515827363384485.
+This is a conservative model complexity certificate, not a runtime
+prediction, runtime/GC proof or allowance for arbitrary callbacks.
+
+The published basis instantiates it with s=178, final coordinate height
+312, fresh field height 30,530 and iteration ceiling 30,008,221. Returned
+reducedness and fresh-checker acceptance accompany the complete counted
+work bound without a supplied successful trace or temporary-size premise.
+
+All 63 bodies compile on Lean 4.35.0-rc3 with -M 2048 and zero diagnostics.
+The combined gate passes **841 exact endpoints**, Lake freshness across
+**391 local modules** and all **398 pinned input hashes**, with standard
+axioms only. Existing library settings and both cached host arithmetic
+receipts still match. Source checkpoints: `169fce4` and `f64aafd`.
+See [the exact scope and remaining gates](LLL_POLYNOMIAL_WORK.md) and
+[completed receipt](benchmarks/mathematics-first-proofs.json).
+
+M06.1 and its scalar/temporary/bit-work subgates are closed for the stated
+model and default untraced program. Next: M06.2 quantitative basis quality,
+then M06.3b exact published branches and the justified exposure domain.
+M06 and parent rows 25–26 remain open. This pass is purely mathematical.
+
 ## 2026-10-24: expression heights and reached work, 80 new endpoints
 
 Nine source/audit pairs compose the manual normalized operations with

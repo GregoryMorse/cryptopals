@@ -3,8 +3,8 @@
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **778 exact endpoints**, Lake freshness across
-**369 local dependency modules**, and all **376 pinned input hashes**.
+combined gate passes **841 exact endpoints**, Lake freshness across
+**391 local dependency modules**, and all **398 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -113,31 +113,26 @@ conservative universal bounds, not measurements of the published trace.
 M06.1a and M06.1b in [the ordered proof blocks](LLL_TERMINATION.md) are
 closed for these mathematical endpoints. The entire M06 task remains open:
 
-1. **Temporary arithmetic and cost (M06.1c.3).** The next 89 endpoints
-   prove integer Gram-adjugate residuals and normalized representation
-   bounds for stored norms, used coefficients, orthogonal coordinates and
-   source initialization prefixes. See
-   [the rational representation map](LLL_RATIONAL_REPRESENTATION.md).
-   Another 91 prove scalar raw heights, normalization, Euclidean/scalar
-   bit-model work and normalized initialization dot prefixes; see
-   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80 prove raw dot
-   operands, actual initialization projection-loop work and reached
-   size/swap/Lovasz expression/call-graph bounds; see
-   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
-   coercion/integer row/bookkeeping charges and fresh-recomputation
-   cost composition remain before whole-reducer/checker arithmetic work.
-2. **Quantitative basis quality (M06.2).** Derive the applicable approximation
+The following 63-endpoint [polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md)
+now closes M06.1c.3 for the default untraced algorithm in the stated
+elementary model. Complete initialization, constructors/guards,
+descending/outer loops, integer rows, administrative charges and
+fresh checking compose into an explicit degree-eleven bit-work
+polynomial. Remaining:
+
+1. **Quantitative basis quality (M06.2).** Derive the applicable approximation
    theorem from the final size and Lovasz inequalities. Keep a specific
    hidden-vector exposure assertion separate.
-3. **Exact published execution (M06.3b).** Used decomposition uniqueness
+2. **Exact published execution (M06.3b).** Used decomposition uniqueness
    and the fresh guarded source checker are now proved. Certify all
    rounding/Lovasz choices against the existing row receipt, including
    zero skips and forward moves. The total computed reducer is not yet
    proved equal to that receipt's final matrix.
 
 The existing Python/C# runtime receipts remain separate executable evidence;
-the mathematical implementations are unchanged in this pass. No complete
-polynomial bit-complexity or whole-challenge success claim is made here.
+the mathematical implementations are unchanged in this pass. The complete
+mathematical bit-work scope is recorded in the following
+checkpoint; whole-challenge success remains separate.
 
 ### Rational representation targets and status
 
@@ -150,7 +145,7 @@ with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row. See
 |---|---|
 | M06.1c.1 — closed | The integer Gram-adjugate residual is identified with the actual source projection and stored orthogonal row. Its `D_k` scaling has integer coordinates, including source initialization prefixes. |
 | M06.1c.2 — closed | Exact norm ratios and integer-scaled used coefficients prove denominator divisibility. Positive Gram determinants and existing value bounds give actual normalized numerator/denominator binary bounds at all reached frontiers. |
-| M06.1c.3 — partial | Scalar bounds, raw dot/projection work and reached size/swap/Lovasz expression/call-graph bounds are proved. Next: full loop counts, coercion/integer row/bookkeeping and fresh-recomputation cost composition. See [the expression map](LLL_EXPRESSION_WORK.md). |
+| M06.1c.3 — closed in the stated model | Complete constructor/scalar/integer/loop and administrative charges, including fresh checking, give an explicit degree-eleven whole-program bound. See [the precise scope](LLL_POLYNOMIAL_WORK.md). |
 
 The new mathematical fresh-checker/decomposition bridge M06.3a is also
 closed. Quantitative basis quality and exact published-branch correspondence

@@ -3,8 +3,8 @@
 This continues [the scalar arithmetic checkpoint](LLL_SCALAR_ARITHMETIC.md).
 Nine source/audit pairs add **80** endpoints. All nine mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-gate passes **778 exact endpoints**, Lake freshness across **369 local
-dependency modules**, and all **376 pinned input hashes**. Only
+gate passes **841 exact endpoints**, Lake freshness across **391 local
+dependency modules**, and all **398 pinned input hashes**. Only
 `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoint: `3131523`. See the
@@ -108,25 +108,18 @@ M06.1c.3b.1 and M06.1c.3b.2 are closed for the raw dot and actual
 initialization-projection endpoints above. The scalar-node and call-graph
 parts of M06.1c.3b.3 are proved for reached size/swap/Lovasz expressions.
 
-The next work is quantitative composition, rather than another assumed
-polynomial scalar bound:
-
-1. Count and compose all source initialization pushes, descending
-   size-reduction cells, pivot updates, rounding and skipped-zero branches,
-   swaps and fresh-checker scans over their actual finite ranges.
-2. Charge integer-to-rational constructors/coercions, integer row
-   arithmetic, allocation/indexing/control bookkeeping and initial scalar
-   constants in the stated elementary model. The work here charges the
-   explicit arithmetic recurrence/call graphs; it does not claim these
-   additional costs are already included. Orthogonal swap vectors used
-   only as proof witnesses are not runtime operations in either host.
-3. Apply initialization bounds to fresh recomputation on the final basis
-   using its proved row-height bound, then compose with total iteration
-   bounds for a complete reducer/checker polynomial bit-work theorem.
+The following 63-endpoint [polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md)
+now closes this composition: actual initialization pushes, constructors
+and guards, descending size/pivot/rounding/skip costs, integer rows,
+outer branches and fresh recomputation/scans are bounded. The final basis
+has a proved linear coordinate height. A kernel-checked degree-eleven
+polynomial bounds the complete counted reducer plus checker under the
+stated elementary model, including explicit administrative charges.
 
 The model remains the explicit elementary integer bit-cost model from
 the preceding checkpoint. No arbitrary-precision runtime internals or
-literal host AST are verified. Quantitative basis quality, exact published
+literal host AST are verified. Arbitrary user callbacks and physical
+runtime/GC timings are outside that default untraced model. Quantitative basis quality, exact published
 branch/receipt composition and justified exposure scope remain separate
 M06 obligations. The focused result does not close M06 or parent rows
 25–26, and does not replace the full repository audit.

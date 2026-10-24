@@ -3,8 +3,8 @@
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **778 exact endpoints**, Lake freshness across
-**369 local dependency modules**, and all **376 pinned input hashes**.
+combined gate passes **841 exact endpoints**, Lake freshness across
+**391 local dependency modules**, and all **398 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -119,21 +119,15 @@ Python/C# AST or exception-runtime verification.
 ## Remaining mathematical scope
 
 M06.1c.1–2 and the mathematical fresh-checker/decomposition bridge M06.3a
-are closed for the endpoints above. M06 and parent rows 25–26 remain open:
+are closed for the endpoints above. Following scalar/expression checkpoints,
+the [63-endpoint polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md) closes
+M06.1c.3 for the default untraced algorithm in the stated elementary model.
+M06 and parent rows 25–26 remain open:
 
-1. **Temporary arithmetic and cost, M06.1c.3.** The next 91 endpoints
-   prove raw scalar height bounds, nonincreasing normalization, actual gcd
-   iterations, explicit scalar bit-model work and normalized dot prefixes,
-   including actual initialization. See [the scalar map](LLL_SCALAR_ARITHMETIC.md).
-   Another 80 prove raw dot operands, actual initialization projection-loop
-   work and reached size/swap/Lovasz expression/call-graph bounds; see
-   [the expression map](LLL_EXPRESSION_WORK.md). Full source loop counts,
-   coercion/integer row/bookkeeping charges and fresh-recomputation cost
-   composition remain before a whole-reducer/checker bit-work theorem.
-2. **Quantitative basis quality, M06.2.** Prove the applicable approximation
+1. **Quantitative basis quality, M06.2.** Prove the applicable approximation
    theorem from the size and Lovasz inequalities, keeping a specified
    hidden-vector exposure claim separate.
-3. **Exact published branches, M06.3b.** Identify every reached rounding
+2. **Exact published branches, M06.3b.** Identify every reached rounding
    and Lovasz decision with the fixed row receipt, including zero skips and
    forward moves, then compose its replay/extractor. Total reduced output
    and fresh-checker acceptance do not identify the exact final matrix
@@ -143,13 +137,13 @@ The justified extraction-success domain remains separate. Existing
 Python/C# runtime receipts continue to supply their distinct executable
 evidence; no mathematical implementation changed in those languages here.
 
-### Next temporary-arithmetic proof blocks
+### Temporary-arithmetic proof status
 
 | Block | Concrete endpoint |
 |---|---|
 | M06.1c.3a — closed | Raw rational cross-products/sums, division, comparison and rounding have proved heights. Sign handling and gcd cancellation cannot increase them. Both manual subtraction routes agree, including Python's extra normalized negation. |
-| M06.1c.3b — expression endpoints proved | Raw dot operands, actual initialization projection-loop work and reached size/swap/Lovasz expression/call-graph bounds are proved. See [the expression map](LLL_EXPRESSION_WORK.md). Fresh recomputation still needs composition on the final basis's proved height. |
-| M06.1c.3c — partial | Euclidean/scalar costs, dot/projection loops and complete swap scalar-work sums are proved. Next: full initialization/reduction counts, coercions/integer rows/bookkeeping and whole-reducer/checker bit-work composition. |
+| M06.1c.3b — closed in the stated model | Raw dot/projection and reached size/swap/Lovasz expressions compose with the actual recurrences; final-row height supplies fresh recomputation. |
+| M06.1c.3c — closed in the stated model | Constructors, guards, integer rows and administrative allowances compose with actual loop counts into an explicit degree-eleven whole-reducer/checker bit-work polynomial. See [the complete scope](LLL_POLYNOMIAL_WORK.md). |
 
 These mathematical cost results need not verify the implementation of a
 language runtime's primitive arbitrary-precision integer library, in

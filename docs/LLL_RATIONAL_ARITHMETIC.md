@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**778 exact endpoints**, Lake freshness across **369 local dependency
-modules**, and all **376 pinned input hashes**. Only `propext`, `Quot.sound`
+**841 exact endpoints**, Lake freshness across **391 local dependency
+modules**, and all **398 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -84,19 +84,16 @@ descending frontier's integer coordinates, multipliers and raw coordinate
 arithmetic; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). A further 89
 prove actual normalized rational representations, uniqueness and fresh
 source-checker acceptance; see [the representation map](LLL_RATIONAL_REPRESENTATION.md).
-Remaining:
+The following 63-endpoint [polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md)
+now closes M06.1c.3 for the default untraced algorithm in the stated
+elementary model. Complete initialization, constructors/guards,
+descending/outer loops, integer rows, administrative charges and
+fresh checking compose into an explicit degree-eleven bit-work
+polynomial. Remaining:
 
-1. The next 91 endpoints prove scalar raw heights/normalization,
-   Euclidean/scalar bit-model work and normalized initialization dot
-   prefixes; see [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80
-   prove raw dot operands, actual initialization projection-loop work
-   and reached size/swap/Lovasz expression/call-graph bounds; see
-   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
-   coercion/integer row/bookkeeping charges and fresh-recomputation
-   cost composition remain before whole-reducer/checker arithmetic work.
-2. Derive the applicable quantitative basis-quality/approximation bounds
+1. Derive the applicable quantitative basis-quality/approximation bounds
    from the final size/Lovasz inequalities.
-3. Connect every published branch decision to the existing receipt and
+2. Connect every published branch decision to the existing receipt and
    compose extraction. Fresh source-checker correspondence is proved. General
    hidden-vector exposure still needs its separate justified success domain.
 

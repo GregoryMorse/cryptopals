@@ -3046,10 +3046,11 @@ fresh source checker are also proved. Raw scalar heights, normalization,
 Euclidean/scalar bit-model work and normalized initialization dot prefixes
 are now proved too. Another 80 endpoints derive raw dot operands, actual
 initialization projection-loop work and reached size/swap/Lovasz expression
-and call-graph bounds. Full initialization/reduction counting,
-coercion/integer row/bookkeeping charges, fresh-recomputation cost composition,
-the quantitative basis-quality
-theorem, exact branch-to-receipt composition and a general exposure theorem
+and call-graph bounds. Another 63 compose the complete default untraced
+reducer and fresh checker into an explicit degree-eleven bit-work
+polynomial under the stated elementary model, including constructors,
+guards, integer rows and administrative allowances. The quantitative
+basis-quality theorem, exact branch-to-receipt composition and a justified exposure domain
 remain open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
@@ -3100,20 +3101,27 @@ operands and actual initialization projection-loop work. Every reached
 size/swap/Lovasz scalar expression has derived polynomial height, with
 literal call graphs and a full swap scalar-work sum including its guard
 and later-row updates. The published matrix instantiates these results.
-Remaining: full initialization/reduction counts, coercion/integer row/
-bookkeeping charges, fresh-recomputation cost composition, complete
-reducer/checker bit work, quantitative basis-quality/approximation
-bounds, and exact branch-to-receipt composition.
-The general hidden-vector exposure premise is still separate. This
-checkpoint does not claim the paper's entire reduction theorem or its
-polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
+Another 63 compose the entire source initialization fold, constructors,
+norm guards, descending rounding/zero skips, integer row/coefficient/pivot
+updates, outer branches and fresh scans in the explicit elementary bit
+model. The returned basis has an input-derived linear coordinate-height
+bound, supplying fresh recomputation. The whole default untraced program
+has a positive-coefficient degree-eleven bound in dimensions plus input
+height; `ring` verifies its complete expansion. This closes the
+mathematical bit-work component for the implemented `delta=99/100`, not a
+tight runtime estimate or language-runtime/GC verification.
+Remaining: quantitative basis-quality/approximation bounds and exact
+branch-to-receipt composition. The justified hidden-vector exposure
+domain is still separate, so the paper's full applicable reduction
+obligation stays open. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
 and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
 [the global invariant](LLL_REDUCTION_INVARIANT.md) and
 [total reduction and quantitative work](LLL_TERMINATION.md), followed by
 [all-frontier magnitudes](LLL_MAGNITUDE_BOUNDS.md), followed by
 [rational representations and fresh checking](LLL_RATIONAL_REPRESENTATION.md),
 followed by [scalar work](LLL_SCALAR_ARITHMETIC.md) and
-[expression work and the exact remaining gates](LLL_EXPRESSION_WORK.md).
+[expression work](LLL_EXPRESSION_WORK.md), followed by
+[complete polynomial work and the exact remaining gates](LLL_POLYNOMIAL_WORK.md).
 
 ## GCM, polynomial factorization and faults
 
@@ -3456,7 +3464,7 @@ endianness and coordinate conventions explicitly.
 | 59 SEA | Complete generated Elkies/guarded cached Atkin, exceptional signed target, computed point selection, matching/CRT, finite exact refinement and actual cardinality; both hosts/generators, including zero matching budget, have a zero mathematical failure theorem | Closed under the agreed algorithmic scope: [complete source/proof map](SEA_CONTROLLER.md), [27 arithmetic](benchmarks/sea-controller-core-audit.json) and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json). Published, small and 31-bit parity passes; full repository-generated auditing remains separate. |
 | 60 | Ladder/twist/sign-recovery host routes, actual curve/twist order certificates | End-to-end ladder/oracle/sign/CRT/log refinement and total bounded recovery |
 | 61 | Both DSKS host routes. Lean proves the group-valued ECDSA generator change and now certifies the concrete published curve point, nonce, signature arithmetic, changed generator/public key and equality of verification points. For RSA, `Pratt61` kernel-certifies both replacement primes and their complete `p-1` factorizations; separate modules check the exact local logarithms and periods, then prove the copied signature verifies under the literal new exponent/modulus and the literal private exponent roundtrips the message. | Refine Python/C# Pohlig–Hellman and CRT outputs to the checked constants, and bound search/resource failure. The concrete ECDSA and RSA certificates cover the published run; universal host termination remains open. |
-| 62 | Exact 22-dimensional host LLL and checked key/signatures. Lean now derives the hidden-number congruence from the biased ECDSA signing equation and proves that the exact scaled source-basis row combination contains the nonce-bias vector with sentinels `-d,q`. C# matches Python's degenerate-signature and minimum-basis-size guards. | Prove the source LLL invariants/termination and that its returned basis exposes this vector (or use a certified complete search), then connect the actual 20 signatures and host arrays to the theorem inputs and bound exhaustion. Existence of the short vector alone does not imply LLL returns it as a row. |
+| 62 | Exact 22-dimensional host LLL and checked key/signatures. Lean proves the hidden-number congruence and source-basis combination containing the nonce-bias vector with sentinels `-d,q`; source LLL initialization/update invariants, total reduced output, rational representations and complete default untraced reducer/checker bit work are now proved. The stated elementary model gives an explicit degree-eleven bound. | Quantitative basis quality and exact published branch/receipt composition remain, followed by justified vector exposure, the actual 20-signature/host-array input bridge and exhaustion accounting. Existence of the short vector alone does not imply LLL returns it as a row. See [the precise mathematical scope](LLL_POLYNOMIAL_WORK.md). |
 | 63 | Manual GCM and full factorization/candidate routes; detailed field proofs and deterministic chosen-pair uniqueness. Both hosts now check canonical monic irreducible factors, positive multiplicities, and full reconstruction; Lean proves that such a certified list contains the true key in a two-word linear factor. | Complete factor/search resource budget and literal host validator/packing/control-flow refinement |
 | 64 | Full-size host matrix/oracle attack and recovered instance. Both hosts make one final public-effect query to distinguish zero from the rank-127 nonzero direction; Lean proves the decision and the resulting 16,646,018 conditional query cap. `GCM64ProbeExistence` proves that every nonzero candidate has a detectable single-bit edit among the first 128 host word columns, already in the first tag row. Both published runs use 74 rounds and 49,108 queries. | Adaptive rank-progress/exhaustion proof and literal packed-row/source-loop refinement. Both hosts now restrict the final probe to the first 128 columns covered by Lean; literal packed-integer row/test refinement remains open. |
 | 65 | Length-extension affine host route and 64 fallback. Both hosts now isolate the victim's key and decide the affine attempt from one Boolean authentication query; the key-dependent GHASH computation is a separate postcondition check. Lean proves the GHASH length-block difference in both abstract-field and executable 128-bit word models. Source-shaped byte chunking and Python/C# reverse-byte loops give identical GHASH input blocks for the eight-zero extension; Lean checks both official 16-byte length encodings and their polynomial delta `blockToField(0x1ffffc0)`. Both hosts reuse their GHASH length encoder; executable GHASH cases check the combined equation. The Python and C# full published attempts agree on the exact 2,176-variable affine tweak and rank. A recomputed receipt pins the 15 unforced tag rows, and Lean proves their actual-key residual is `0x13a00000`, rejecting this fixture's tweak. Lean proves the Moore root-count obstruction, sparse coefficient uniqueness, and full abstract 2,176-column rank using 17 output coordinates, 128 input power-basis vectors, rank-nullity, and the degree-`2^16` root bound. A finite-field squaring bijection covers the hosts' `2^1` through `2^17` powers. Lean proves the source-shaped word columns and XOR accumulation equal the abstract field map, identifies the 128 tested single-bit words with that field basis and low output bits with field coordinates, and concludes the entire 2,176-by-2,176 Boolean word matrix has trivial kernel. The verified Challenge 64 fallback recovers the key. | The manual fixed-width shift-and-mask parity loop and packed-row inner product are proved in Lean. Literal Python/C# row assembly, host-to-receipt derivation, affine solver control flow, and the fallback budget remain. The affine attempt alone has no general success guarantee. |

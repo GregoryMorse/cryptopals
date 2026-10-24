@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 778-endpoint/369-local-module gate,
+gate and now pass in its expanded 841-endpoint/391-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,7 +32,7 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 778-endpoint/369-module audit,
+All 67 endpoints pass in the expanded 841-endpoint/391-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
 Another 61 audited endpoints now prove the complete finite Gram–Schmidt
 initialization, including its actual tables, positive residuals, all
@@ -75,7 +75,7 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    `Rational[][]` cells at the default denominator-zero struct value: the
    invariant must cover every cell actually read below the diagonal, rather
    than falsely assert that all allocated cells are normalized rationals.
-3. **Total reduction proved; bit cost/fixed execution open.**
+3. **Total reduction and mathematical bit work proved; quality/fixed execution open.**
    The exact `delta = 99/100` iteration, descending rounding loop, source
    index bounds and `max(index-1,1)` transition preserve the processed
    prefix. Reaching the end index supplies all reduction inequalities.
@@ -87,9 +87,12 @@ premise. See [the full mathematical queue](MATHEMATICAL_GAPS.md).
    initialization dot prefixes; see [the scalar map](LLL_SCALAR_ARITHMETIC.md).
    Another 80 prove raw dot operands, actual initialization projection-loop
    work and reached size/swap/Lovasz expression/call-graph bounds; see
-   [the expression map](LLL_EXPRESSION_WORK.md). Discharge full loop counts,
-   coercion/integer row/bookkeeping and fresh-recomputation cost composition and
-   quantitative basis quality, then connect the fixed
+   [the expression map](LLL_EXPRESSION_WORK.md). Another 63 compose all
+   phases into an explicit degree-eleven bit-work bound for the default
+   untraced algorithm in the stated elementary model, including constructors,
+   guards, integer rows and administrative allowances; see
+   [the polynomial-work map](LLL_POLYNOMIAL_WORK.md). Derive quantitative
+   basis quality, then connect the fixed
    execution to its 15,417-operation receipt. The general assertion that
    LLL exposes a specified hidden vector still needs a separate justified
    premise; it does not follow from lattice preservation or reducedness.

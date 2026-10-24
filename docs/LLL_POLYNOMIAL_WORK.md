@@ -3,10 +3,15 @@
 This continues [the expression-work checkpoint](LLL_EXPRESSION_WORK.md).
 Eleven source/audit pairs add **63** endpoints. Every mathematical body
 compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined freshness/axiom audit is pending at this source checkpoint.
+gate passes **841 exact endpoints**, Lake freshness across **391 local
+dependency modules**, and all **398 pinned input hashes**. Only
+`propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use 2 GiB; retained dependency caps are unchanged.
+Source checkpoints: `169fce4` and `f64aafd`. See the
+[completed receipt](benchmarks/mathematics-first-proofs.json).
 
-The endpoint is the complete default, untraced reducer and fresh checker
-on independent rectangular integer input. Its counted work is bounded by
+The endpoint is the complete default, untraced manual reducer and fresh
+checker on nonempty independent rectangular integer input. Its counted work is bounded by
 an explicit polynomial of degree eleven in
 
 ```
@@ -41,6 +46,9 @@ copy operations. The source's handwritten Euclidean recurrence and exact
 normalization divisions have quantitative bounds. Language runtime
 implementations of primitive arbitrary-precision arithmetic are outside
 the proof scope, as requested.
+
+Efficient library-reference routes retain their separate runtime parity
+evidence. This cost theorem follows the handwritten-normalization routes.
 
 New costs use actual computed values at each source recurrence node:
 
@@ -163,6 +171,19 @@ Next, in order:
 2. M06.3b: exact published rounding/Lovasz branches, including zero skips
    and forward transitions, composed with the existing row receipt.
 3. The separately justified extraction/exposure success domain.
+
+The next basis-quality block should prove the adjacent squared-norm ratio
+`37/50` at `delta=99/100`, then use the largest nonzero integer-combination
+coordinate to compare arbitrary nonzero lattice vectors. Its target
+first-vector inequality is
+
+```
+normSquared(firstRow) <= (50/37)^(m-1)*normSquared(v),
+```
+
+for every nonzero lattice vector `v`. Product/Gram-determinant and
+independent-competitor bounds should accompany it. Those are pending
+endpoints, not consequences claimed merely from this work certificate.
 
 The full repository release audit and delegated security/protocol work
 remain separate. This checkpoint concerns only mathematics and Lean.

@@ -5,13 +5,13 @@ This is the next mathematical part of M06 after
 It proves the full source update/iteration invariants for arbitrary finite
 rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
 also closes termination and input-height swap/outer-iteration bounds.
-Whole-program work composition and the complete published branch
-certificate remain separate obligations.
+Whole-program bit work is now proved in the stated elementary model;
+quantitative basis quality and the published branch certificate remain open.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **778 exact endpoints**, Lake freshness across **369 local
-dependency modules**, and all **376 pinned input hashes**. Only `propext`,
+gate passes **841 exact endpoints**, Lake freshness across **391 local
+dependency modules**, and all **398 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -94,19 +94,17 @@ Another 89 endpoints prove actual normalized rational representations,
 decomposition uniqueness and fresh guarded source-checker acceptance.
 See [the representation/checker map](LLL_RATIONAL_REPRESENTATION.md).
 
-1. **Temporary rational arithmetic and cost.** The next 91 endpoints prove
-   scalar raw heights/normalization, actual Euclidean and scalar bit-model
-   work, and normalized initialization dot prefixes. See
-   [the scalar map](LLL_SCALAR_ARITHMETIC.md). Another 80 prove raw dot
-   operands, actual initialization projection-loop work and reached
-   size/swap/Lovasz expression/call-graph bounds; see
-   [the expression map](LLL_EXPRESSION_WORK.md). Full loop counts,
-   coercion/integer row/bookkeeping charges and fresh-recomputation
-   cost composition remain before whole-reducer/checker arithmetic work.
-2. **Quantitative basis quality.** Derive the applicable approximation
+The following 63-endpoint [polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md)
+now closes M06.1c.3 for the default untraced algorithm in the stated
+elementary model. Complete initialization, constructors/guards,
+descending/outer loops, integer rows, administrative charges and
+fresh checking compose into an explicit degree-eleven bit-work
+polynomial. Remaining:
+
+1. **Quantitative basis quality.** Derive the applicable approximation
    bounds from returned size/Lovasz inequalities. This does not itself
    establish exposure of a specified hidden vector.
-3. **Published execution.** Fresh used-table/reducedness correspondence
+2. **Published execution.** Fresh used-table/reducedness correspondence
    and the guarded finite source checker are now proved. Certify all reached
    rounding/Lovasz decisions against the published row receipt, including
    zero/skipped reductions and forward index transitions. The exact integer

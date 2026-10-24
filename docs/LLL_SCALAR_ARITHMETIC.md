@@ -3,8 +3,8 @@
 This continues [the representation and fresh-checker proofs](LLL_RATIONAL_REPRESENTATION.md).
 Ten source/audit pairs add **91** endpoints. All ten mathematical source
 modules compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The expanded gate passes **778 exact endpoints**, Lake freshness across
-**369 local dependency modules**, and all **376 pinned input hashes**.
+The expanded gate passes **841 exact endpoints**, Lake freshness across
+**391 local dependency modules**, and all **398 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency caps are
 unchanged. Source checkpoint: `beef0bc`. See the
@@ -115,15 +115,16 @@ proved. Normalized dot-prefix bounds close a portion of M06.1c.3b.
 The following 80-endpoint [expression checkpoint](LLL_EXPRESSION_WORK.md)
 now proves raw dot operands, actual initialization projection-loop work,
 and reached size/swap/Lovasz expression and call-graph bounds. Updated
-cost-composition status is:
+cost-composition status, after the following
+[63-endpoint whole-program checkpoint](LLL_POLYNOMIAL_WORK.md), is:
 
 | Order | Endpoint required to close the block |
 |---|---|
 | M06.1c.3b.1 — closed | Every raw dot product/addition and its normalization work has a bound. Actual initialization dots and squared dots satisfy the whole recurrence work bound from input height. |
 | M06.1c.3b.2 — closed | Actual initialization coefficient divisions and residual product/subtractions compose through every source projection prefix, using proved cached norms. Both manual residual routes are charged. |
-| M06.1c.3b.3 — scalar endpoints proved | Reached used fields and selected multipliers instantiate size/swap/Lovasz expression heights and literal scalar call-graph work. A complete swap sum includes its guard and all later-row updates. |
-| M06.1c.3c.1 — partial | Dot/projection recurrences and swap scalar sums have finite bounds. Next: complete initialization pushes, descending size/pivot/rounding/skip counts and fresh-checker recomputation/scans. |
-| M06.1c.3c.2 — open | Charge coercions, integer row arithmetic and array/control bookkeeping, then compose all expression counts and operand heights with total-loop bounds into a whole-reducer/checker polynomial bit-work theorem. |
+| M06.1c.3b.3 — closed in the stated model | Reached size/swap/Lovasz expressions, all used update cells and integer row operations have input-derived height/work bounds, including zero skips and coercions. |
+| M06.1c.3c.1 — closed | The complete initialization fold, descending and outer recurrences, and fresh recomputation/scans have composed finite work bounds. |
+| M06.1c.3c.2 — closed in the stated model | Constructors, integer rows and indexed-data/control allowances compose with iteration counts into an explicit degree-eleven whole-program bit-work polynomial. Default untraced independent-input scope; runtime/GC internals and arbitrary callbacks are outside this model. |
 
 Each block requires compiled source, exact axiom queries and a current
 receipt. These are mathematical proof blocks within the existing gap;

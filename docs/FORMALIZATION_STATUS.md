@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-778 exact axiom queries and Lake freshness across 369 local dependency
+841 exact axiom queries and Lake freshness across 391 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -27,16 +27,20 @@ heights, nonincreasing normalization, actual Euclidean iteration bounds,
 an explicit scalar bit-cost model and every normalized initialization
 dot prefix. Another 80 prove canonical operation bridges, raw dot operands,
 actual initialization projection-loop work and reached size/swap/Lovasz
-expression/call-graph bounds, including the published matrix. See the
+expression/call-graph bounds, including the published matrix. Another 63
+compose all initialization, constructor/guard, descending/outer and fresh
+checker costs. The stated elementary bit model gives an explicit
+degree-eleven whole-program polynomial in dimensions plus input height.
+See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are full initialization/reduction counting,
-coercion/integer row/bookkeeping charges, fresh-recomputation cost composition,
-quantitative basis quality, exact published-branch
+partial. M06.1's mathematical magnitude/representation/bit-work subgates
+are closed for the default untraced algorithm and stated elementary model.
+M06's remaining subgates are quantitative basis quality, exact published-branch
 composition, and justified exposure scope.
 All four host routes also reproduce the complete published matrix trace.
-See [the expression work scope and next obligations](LLL_EXPRESSION_WORK.md).
+See [the polynomial work scope and next obligations](LLL_POLYNOMIAL_WORK.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 
