@@ -21,6 +21,24 @@ theorem candidate_nonempty (state : EDFBucket) (seed : List Word) : trimWords (c
 theorem candidate_divides (state : EDFBucket) (seed : List Word) : denote (candidate state seed) ∣ denote state.value :=
   (monicGcdWords_universal state.value seed).1
 
+theorem candidate_seed_first (state : EDFBucket) (seed : List Word) :
+    candidate state seed = monicGcdWords seed state.value := by
+  have first := monicGcdWords_universal state.value seed
+  have second := monicGcdWords_universal seed state.value
+  have secondNonempty : monicGcdWords seed state.value ≠ [] := by
+    intro empty
+    have divides := second.2.1
+    rw [empty] at divides
+    exact state.monic.ne_zero (zero_dvd_iff.mp divides)
+  have firstMonic := monicGcdWords_is_monic state.value seed
+    (monicGcdWords_nonempty_of_left state.value seed state.nonempty)
+  have secondMonic := monicGcdWords_is_monic seed state.value secondNonempty
+  apply PolynomialWordCanonical.canonical_injective _ _ (monicGcdWords_canonical _ _) (monicGcdWords_canonical _ _)
+  exact Polynomial.eq_of_dvd_of_natDegree_le_of_leadingCoeff
+    (second.2.2 _ first.2.1 first.1)
+    (Polynomial.natDegree_le_of_dvd (first.2.2 _ second.2.1 second.1) firstMonic.ne_zero)
+    (firstMonic.trans secondMonic.symm)
+
 def Proper (state : EDFBucket) (seed : List Word) : Prop :=
   1 < (candidate state seed).length ∧ (candidate state seed).length < state.value.length
 

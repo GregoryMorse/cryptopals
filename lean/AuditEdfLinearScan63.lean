@@ -1,0 +1,18 @@
+import EdfLinearScan63
+
+#print axioms Cryptopals.EdfLinearScan63.basis_seed_exact
+#print axioms Cryptopals.EdfLinearScan63.seeds_length
+#print axioms Cryptopals.EdfLinearScan63.seeds_basis_mem
+#print axioms Cryptopals.EdfLinearScan63.seeds_mixed_mem
+#print axioms Cryptopals.EdfLinearScan63.first_seed_sound
+#print axioms Cryptopals.EdfLinearScan63.first_seed_first_match
+#print axioms Cryptopals.EdfLinearScan63.proper_of_component_separation
+#print axioms Cryptopals.EdfLinearScan63.linear_basis_separates
+#print axioms Cryptopals.EdfLinearScan63.linear_basis_proper
+#print axioms Cryptopals.EdfLinearScan63.first_seed_complete
+#print axioms Cryptopals.EdfLinearScan63.proper_implies_reducible
+#print axioms Cryptopals.EdfLinearScan63.first_seed_none_iff
+#print axioms Cryptopals.EdfLinearScan63.counted_scan_refines
+#print axioms Cryptopals.EdfLinearScan63.counted_scan_bound
+#print axioms Cryptopals.EdfLinearScan63.linear_scan_work
+#print axioms Cryptopals.EdfLinearScan63.linear_scan_exact

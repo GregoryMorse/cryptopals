@@ -1,0 +1,21 @@
+import EdfCubicIdentity63
+
+#print axioms Cryptopals.EdfCubicIdentity63.three_divides_even_power_sub_one
+#print axioms Cryptopals.EdfCubicIdentity63.component_exponent_exact
+#print axioms Cryptopals.EdfCubicIdentity63.component_exponent_lt
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_iterations_bound
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_multiplications_bound
+#print axioms Cryptopals.EdfCubicIdentity63.component_cardinality
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_in_field
+#print axioms Cryptopals.EdfCubicIdentity63.unit_gcd_component_nonzero
+#print axioms Cryptopals.EdfCubicIdentity63.word_cubic_component
+#print axioms Cryptopals.EdfCubicIdentity63.mixed_counters_length
+#print axioms Cryptopals.EdfCubicIdentity63.mixed_counters_mem
+#print axioms Cryptopals.EdfCubicIdentity63.mixed_counter_word_exact
+#print axioms Cryptopals.EdfCubicIdentity63.mixed_seed_canonical
+#print axioms Cryptopals.EdfCubicIdentity63.mixed_seed_denote
+#print axioms Cryptopals.EdfCubicIdentity63.eight_seed_iterations_bound
+#print axioms Cryptopals.EdfCubicIdentity63.eight_seed_multiplications_bound
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_seed_canonical
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_seed_at_root
+#print axioms Cryptopals.EdfCubicIdentity63.cubic_gcd_component_iff

@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "EdfSource63",
+    "EdfWork63",
+    "EdfLinearScan63",
+    "EdfFastPrefix63",
+    "EdfCubicIdentity63",
     "EdfProperGcd63",
     "PolynomialWordPower63",
     "DdfCachedExactDivision63",
@@ -664,8 +669,23 @@ def main() -> None:
         "nonsquare-free cases on the stated nonzero monic canonical domain. "
         "The actual cached gcd divides the current polynomial; the exact-"
         "quotient remainder guard always accepts the computed nonunit split. "
-        "Fast-prefix EDF and remaining Yun/source composition are not "
-        "included in this DDF closure. "
+        "Any computed proper gcd constructs exact coprime EDF children "
+        "with strictly smaller degrees. Manual binary polynomial modular "
+        "powers have quotient/evaluation semantics and exponent-bit work "
+        "bounds. Finite-component cardinality and the preliminary unit gcd "
+        "derive the cubic identity; the exact eight mixed coefficient seeds "
+        "and cubic component-selection gcd are identified. The separate "
+        "linear path uses eight mixed seeds followed by only the 128 "
+        "descending-bit multiples of X, with first-match completeness "
+        "and at most 136 tests. The guarded cubic prefix uses at most 16 "
+        "gcd tests and eight modular powers. Dimension checks, the degree "
+        "base case, both prefixes, complete trace fallback and exact "
+        "left-then-right recursion compose into irreducible output with "
+        "product reconstruction, degree labels, exact leaf/split counts "
+        "and a degree-quadratic bound on total gcd tests. No random "
+        "splitter law is assigned to deterministic seeds. Remaining "
+        "Yun/source multiplicity, sorting and full-pipeline composition "
+        "are not included in this EDF closure. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
