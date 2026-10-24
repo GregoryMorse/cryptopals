@@ -958,14 +958,16 @@ The following patterns have zero modeled wrong-answer probability:
   1,048,577 baby entries for fallback. The actual HMAC distribution,
   source-level refinement, and byte-level memory-allocation guarantees remain
   open;
-- Challenge 57's twelve host-selected subgroup elements have kernel-checked
-  exact prime orders, and its finite MAC scans plus CRT recover every scalar in
-  the official range when tested subgroup powers have distinct tags. There is
-  no scan-exhaustion event under that premise. The scans compare at most
-  268,057 wrong tags; `268057 / 2^256 < 2^-128` under an independent uniform
-  256-bit-tag model. This is a conditional ideal-tag bound. Actual HMAC-SHA256
-  pseudorandomness, source-to-Lean representation, and runtime behavior remain
-  trust boundaries;
+- Challenge 57 now has 32 audited source endpoints covering the actual
+  computed factor/seed plan, byte comparison, injective encoding, finite
+  incremental scan and generic manual gcd/inverse. The new scan theorem
+  needs only absence of a wrong-vs-true tag match. Both fully manual hosts
+  recover the official and boundary secrets and perform a final public
+  check. The arithmetic budget `268057 / 2^256 < 2^-128` is established,
+  but the full manual CRT/final-return theorem and actual failure-event
+  composition with a complete-derived-tag ideal model remain open. The
+  assumption boundary must include SHA-256 key derivation; distinct HMAC
+  keys alone do not establish it. See [the remaining composition](SUBGROUP_HOST_REFINEMENT.md);
 - the x-only Challenge 60 attack uses a twist MAC transcript to select one
   scalar from the two base-coordinate sign candidates; if its bounded elliptic
   kangaroo escapes, a deterministic baby-step/giant-step search covers the

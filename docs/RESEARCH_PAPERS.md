@@ -1,5 +1,15 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current Challenge 57 source scope (2026-10-24): partial.** Full manual
+Python/C# protocol routes and three complete recovery cases pass. Thirty-two
+new endpoints formally connect byte equality, injective encoding,
+incremental scans, computed factor/seed selection and manual Euclid/inverse.
+The actual CRT/final return and total probability composition remain open.
+The collision model must cover the complete derived-tag service, including
+the SHA-256 key derivation, and compare wrong candidates to the fixed true
+shared value. Injectivity of every subgroup tag pair is stronger than the
+268,057-event budget justifies. See [the exact remaining work](SUBGROUP_HOST_REFINEMENT.md).
+
 **Current Challenge 56 source scope (2026-10-24): conditionally closed.**
 The manual Python/C# score, histogram and whole-cookie release routes now
 compose with the rejection-inclusive `3*2^-130 < 2^-128` theorem under

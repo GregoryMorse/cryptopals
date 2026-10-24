@@ -1,12 +1,12 @@
 # Lean proof coverage
 
 The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
-2026-10-24 found **32,632 explicit public theorem and lemma declarations**
+2026-10-24 found **32,664 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,657 unique names, of which 17,532
+The existing `Audit*.lean` files list 17,689 unique names, of which 17,564
 match the current public inventory. Another 15,100 public names are absent
 from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
@@ -35,7 +35,7 @@ Every non-audit root Lean source has a registered Lake target. The gate uses a
 2,048 MiB Lean limit for axiom queries and permits an explicit 4,096 MiB
 retry for an individual theorem that exceeds it.
 
-The inventory also scans 9,804 local Lean files, including the copied
+The inventory also scans 9,810 local Lean files, including the copied
 `TauCeti` sources, for executable `sorry`, `admit`, and custom `axiom`
 markers; none were present at this checkpoint. `#print axioms` checks
 public theorem endpoints against the standard foundational axioms
@@ -67,6 +67,15 @@ import-only normalization; the actual host models match byte-for-byte.
 The later parallel scheduling configuration has separate release validation
 and is not claimed fresh. See [the receipt verification and scope](RC4_HOST_REFINEMENT.md).
 The 15,100 generated repository endpoints remain their own open gate.
+
+Challenge 57's first source checkpoint adds 32 statically audited endpoints
+in three source/audit pairs. The
+[focused gate](benchmarks/subgroup57-source-proofs.json) passes a 16-module
+Lake freshness check and exact foundational-only axiom query at 2 GiB for
+the new pairs. It certifies manual byte comparison, encoding injectivity,
+incremental residue scans/cost, the computed factor/seed plan and general
+manual gcd/inverse correctness. The complete manual CRT and total ideal-tag
+failure composition remain open in [row 11](SUBGROUP_HOST_REFINEMENT.md).
 
 The preceding final Challenge 59 controller checkpoint checks 68 endpoints in eleven
 source/audit pairs: [27 arithmetic endpoints](benchmarks/sea-controller-core-audit.json)

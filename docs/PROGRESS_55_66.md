@@ -1,5 +1,34 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: Challenge 57 manual routes and 32 source endpoints verified
+
+The manual flag now reaches unsigned encoding, handwritten SHA-256/HMAC,
+tag comparison and Euclidean gcd in both hosts. Efficient reference routes
+remain. Seed generation has a finite range, and recovered scalars must pass
+their range and Bob's public-key check. Complete manual/reference recoveries
+for the official secret, one and `Q-1` agree in both languages; comparison
+counts are respectively 95,843, 24 and 117,532, below 268,069. Fourteen
+focused tests and two generalized-CRT route controls pass.
+
+Three source/audit pairs add 32 endpoints: source-shaped byte/scan proofs,
+computed factor/seed plan and generic manual gcd/inverse. The plan actually
+evaluates the trial-divisor program over its 32,768-step range, then proves
+the product stopping rule and first accepted seeds. The full focused gate
+checks a 16-module closure and all 32 exact endpoints, with only standard
+foundational axioms. New source/audit pairs and the combined query pass
+at 2 GiB; inherited dependency caps remain unchanged. Broad proof search
+caused an early memory/heartbeat failure; replacing it with direct
+conjunction association restored the 2 GiB build. No permanent higher cap
+was needed.
+
+See [the host receipt](benchmarks/subgroup57-host-routes.json),
+[proof receipt](benchmarks/subgroup57-source-proofs.json) and
+[remaining source composition](SUBGROUP_HOST_REFINEMENT.md). Row 11 stays
+open for the manual CRT/final result and exact complete-derived-tag
+wrong-or-no-answer union bound. Parent counts remain 58 rows: 28 closed,
+four superseded and 26 open. The inventory now contains 32,664 public
+theorems, 17,564 statically listed and the same 15,100 generated endpoints.
+
 ## 2026-10-24: Challenge 56 conditional host and total-failure gates closed
 
 Rows 09–10 are closed under the accepted explicit `H_RC4` premise. The
@@ -29,7 +58,7 @@ a 6 GiB remote ceiling; the new models and direct audit separately pass
 at 2 GiB locally. No unconditional RC4-law or repository-wide audit claim
 is made. The queue has 58 rows: 28 closed, four superseded and 26 open.
 Five already-closed historical rows had been omitted from the old header
-totals; that bookkeeping correction is not new progress. Only rows 09?10
+totals; that bookkeeping correction is not new progress. Only rows 09–10
 are new closures in this checkpoint.
 Next is row 11, Challenge 57; its concrete source findings are in
 [the queued refinement](SUBGROUP_HOST_REFINEMENT.md).

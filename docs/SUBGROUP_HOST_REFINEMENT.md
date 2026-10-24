@@ -1,46 +1,63 @@
-# Challenge 57: queued host refinement
+# Challenge 57: host refinement and remaining composition
 
-Status, 2026-10-24: row 11 remains open. This source inspection prepares
-the next ordered round while Challenge 56's fresh audit runs.
+Status, 2026-10-24: row 11 remains **open**. Complete manual/reference host
+recovery and 32 new source-refinement endpoints now pass. The manual CRT
+fold and end-to-end ideal-tag probability composition are the remaining
+exit obligations; this checkpoint does not claim the whole challenge's
+`2^-128` guarantee.
 
-The existing `Solution8_57.lean` proves exact orders for the twelve selected
-elements, their CRT product, bounded-secret recovery and a numerical ideal
-256-bit-tag budget. The following connections are still required.
+## Completed source work
 
-1. **Wire the manual protocol route completely.** Python's `manual=True`
-   currently chooses modular exponentiation, while `exchange`,
-   `tag_matches` and integer encoding still use their reference defaults.
-   C#'s candidate-side MAC/encoding and comparisons also need explicit
-   manual routes. Reuse the handwritten SHA-256/HMAC and unsigned encoding;
-   retain the efficient implementations and check both routes.
-2. **Certify the actual finite selection.** Connect trial division and the
-   product stopping test to the selected factor prefix. The accepted
-   candidate is two except at order three, where candidates two, three
-   and four reject before five succeeds. The existing exact-order
-   certificates provide finite completion witnesses for these source scans.
-3. **Refine the incremental shared-value and MAC scan.** Prove the
-   accumulator after `i` multiplications is the encoded subgroup power,
-   with the actual first-match return and rejection branch. The existing
-   scan theorem assumes tag injectivity for every pair in a subgroup.
-   The stated 268,057-comparison budget instead concerns each wrong
-   candidate versus the fixed true shared value. Use that weaker, precise
-   no-false-match event when composing the probability bound.
-4. **Compose the source CRT and final check.** Refine extended Euclid and
-   the generalized CRT update to the canonical pairwise-coprime result.
-   Include the scalar range/public-key verification and every reject path;
-   the current `Solve` functions return the CRT candidate without that
-   final public check. A rejecting verification counts as no answer.
-5. **State the ideal-tag model at the correct boundary.** The source tag
-   is `HMAC-SHA256(SHA256(encode(shared)), message)`. An ideal-HMAC claim
-   only for distinct derived keys does not itself exclude collisions in
-   the SHA-256 key derivation. Either name an ideal model for the complete
-   derived-tag service, or explicitly budget the KDF and MAC collision
-   events. Proving the hash implementation computes SHA-256 does not prove
-   cryptographic collision resistance.
+Both languages now use handwritten modular powers, unsigned encoding,
+SHA-256, HMAC and byte comparison on the manual route. Manual CRT uses
+an explicit Euclidean gcd; the efficient reference routes remain. The
+result must pass its scalar range and Bob's public-key check. Generation
+uses a finite candidate range. Current hosts recover the official secret,
+one and `Q-1` through both routes, with identical moduli, residues and
+comparison counts. See [the complete host receipt](benchmarks/subgroup57-host-routes.json).
 
-Exit evidence: complete Python/C# manual/reference recovery and boundary
-checks, deliberate tie/collision/rejection controls, a finite scan/query
-budget, and a focused Lean build with exact foundational-axiom audit.
-The result must count wrong output and no output together under the named
-ideal cryptographic model. It is algorithmic correspondence, with no
-literal AST/compiler or physical entropy claim.
+Fourteen focused tests cover platform-crypto exclusion on the manual path,
+binary encodings/tags, malformed tag exhaustion, forged-residue public
+rejection and gcd parity. Two generalized CRT controls also pass through
+both gcd routes, including compatible shared factors and conflicts.
+
+| Lean source | Verified correspondence |
+|---|---|
+| `SubgroupSource57` — 12 endpoints | XOR/OR byte comparison equals list equality; unsigned encoding is injective; incremental multiplication visits the exact subgroup powers; the finite scan returns the first match with exact comparison count; no wrong-vs-true tag match gives the true residue; canonical modular multiplication/powers agree with the unit-group model. |
+| `SubgroupPlan57` — 15 endpoints | The actual trial-divisor program computes the selected twelve-factor prefix from the published cofactor. Its 32,768-step candidate budget and counter range are proved. Product stopping is certified. The seed program accepts the first candidate within four tests, and instantiates the existing exact-order certificates. Twelve oracle queries and at most 268,069 tag comparisons suffice. |
+| `SubgroupArithmetic57` — 5 endpoints | Manual Euclid computes gcd; the signed inverse loop preserves its modular invariant and computes gcd; every coprime admissible inverse returns correctly; non-coprime input rejects. No library gcd/inverse is called by the program definitions. |
+
+The [focused proof receipt](benchmarks/subgroup57-source-proofs.json)
+checks all 32 exact endpoints with only standard foundational axioms,
+after a 16-module Lake freshness check. The three new source/audit pairs
+and combined query use `-M 2048`; inherited dependency caps are unchanged.
+
+```console
+python scripts/check_subgroup57_routes.py
+python -m pytest tests/test_subgroup57_host.py -q
+python scripts/check_subgroup57_proofs.py --refresh
+```
+
+## Exact remaining work
+
+1. **Manual CRT and final source result.** Refine the hosts' generalized
+   CRT update, including negative differences, compatible shared-factor
+   branches and reject behavior. Compose the actual selected coprime
+   prefix, incremental residue scans, scalar range and public-key check
+   into the complete host return. The existing mathematical CRT theorem
+   and the newly proved inverse loop supply its ingredients, but not yet
+   this full program theorem.
+2. **Total ideal-tag bound.** Use the exact wrong-vs-true candidate event,
+   rather than full subgroup tag injectivity. There are 268,057 possible
+   wrong comparisons. State the ideal law at the complete service
+   `HMAC-SHA256(SHA256(encode(shared)), message)`, or separately account for
+   KDF collisions. Distinct HMAC keys alone do not rule out a collision
+   in that SHA-256 derivation. Prove actual wrong output OR no output is
+   covered by this union, including a rejected final public check; then
+   derive the engineering bound. No independence between comparison
+   events is needed for the union bound.
+
+These are two subgates of existing row 11, not additional queue rows.
+The proof scope remains algorithmic correspondence, with no literal
+AST/compiler or physical-randomness claim. Implementation correctness of
+SHA-256/HMAC does not prove their cryptographic collision resistance.

@@ -1,5 +1,16 @@
 # End-to-end proof status
 
+**Challenge 57 first source checkpoint (2026-10-24): partial, row 11 open.**
+Both hosts now execute fully manual arithmetic, unsigned encoding,
+SHA-256/HMAC and comparison, retain efficient reference routes, and check
+the recovered scalar against Bob's public key. Three complete cases
+(official secret and both boundaries) agree in both languages and routes.
+Thirty-two new source endpoints pass fresh foundational-only audits at
+2 GiB: exact byte equality, injective encoding, incremental scan and cost,
+computed trial-factor/seed plan and general Euclid/inverse correctness.
+The actual CRT fold/final-return theorem and its complete ideal-derived-tag
+failure bound are still required. See [the precise source map](SUBGROUP_HOST_REFINEMENT.md).
+
 **Challenge 56 accepted conditional closure (2026-10-24).** Rows 09–10
 are closed under explicit `RC4ScoreMomentTotal.H_RC4` and the stated
 independent uniform-key model. The actual manual histogram/score folds,

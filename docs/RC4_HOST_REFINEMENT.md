@@ -14,8 +14,10 @@ all 222 local modules, passed 4,009 Lake freshness jobs and checked
 checks hashes, exact names and every axiom dependency. All 222 current
 Lean definition/proof bodies
 [match that baseline](benchmarks/rc4-host56-source-body-identity.json):
-190 files are byte-identical and 32 differ only in imports. Current host
-model files and all 140 host-source pins match exactly.
+190 files are byte-identical and 32 differ only in imports. The RC4 host
+model files match exactly; the dated host receipt pins all 140 compilation
+inputs of its tested harness. Later work on other challenges can change
+those unrelated inputs; the final release gate refreshes host receipts.
 
 The remote baseline used a 6 GiB compiler ceiling and at most 32 compilers;
 this does not replace the separate local 2 GiB results. The later
