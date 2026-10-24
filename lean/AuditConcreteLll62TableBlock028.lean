@@ -1,0 +1,5 @@
+import ConcreteLll62TableBlock028
+
+#print axioms Cryptopals.ConcreteLll62TableBlock028.valid
+#print axioms Cryptopals.ConcreteLll62TableBlock028.record_count
+#print axioms Cryptopals.ConcreteLll62TableBlock028.operation_count

@@ -60,3 +60,10 @@ the complete sparse-operation equality and the composed final theorem.
 The previous monolithic attempt is stopped. Kernel evaluation is measured
 before choosing the final block size. Generation/runtime agreement alone
 does not close M06.3b.2 or the parent challenge.
+
+The subsequent 100-round middle pilot also passes at 2 GiB. The production
+proposal now has 100 independent source/audit pairs, each with a numerical
+segment theorem and exact record/operation counts. Their full kernel build
+is in progress; these generated theorem bodies are not a passing receipt.
+The source proposal is reproducible with
+`python scripts/generate_lll_bounded_certificates.py --write`.
