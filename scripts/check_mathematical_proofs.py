@@ -141,6 +141,7 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "LllCompleteReadout62",
     "ConcreteLll62NumericalCertificate",
     "ConcreteLll62ReceiptBridge00",
     "ConcreteLll62ReceiptBridge01",
@@ -326,6 +327,7 @@ def main() -> None:
         "ConcreteLll62InitialCertificate",
         "LllPrefixExposure62",
         "LllPlanarReadout62",
+        "LllCompleteReadout62",
     } <= set(MODULES), "Published numerical scope requires its complete proof module"
     lean = ROOT / "lean"
     audits = ["Audit" + name for name in MODULES]
@@ -588,6 +590,11 @@ def main() -> None:
         "Planar integer readout resolves both unit signs and arbitrary "
         "integer axis shifts modulo the positive modulus; suitable-row "
         "existence remains separate from this arithmetic implication. "
+        "The actual total reducer's oriented readout is proved under a "
+        "meaningful direction gap, derived from an explicit finite "
+        "orthogonal reference certificate for the same integer lattice. "
+        "Both signs and canonical representatives are covered; the fixed "
+        "published target uses its separate exact row-one certificate. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

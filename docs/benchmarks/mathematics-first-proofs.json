@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-24T16:34:18.080348+00:00",
+  "recordedAtUtc": "2026-10-24T19:02:20.763028+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and combined endpoint query; retained dependency target caps are unchanged",
-  "theorems": 1029,
-  "localDependencyModules": 433,
+  "theorems": 1440,
+  "localDependencyModules": 695,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -441,10 +441,272 @@
     "lean/AuditLllTraceControls62.lean": "a66fb813666119e4fd32466ff00ed79683d32270ec4f59da178cbf3d6153d3ae",
     "lean/ConcreteLll62DecisionTrace.lean": "8dfa9c892d3f1f0ff610f50b1a0b0664fae03ad4ef62673f52ebd31833e5ed9b",
     "lean/AuditConcreteLll62DecisionTrace.lean": "1cd960f20e24f5783d7bfaec582a8efe3908b8a4ebb7d3f1ae5d8166ab016fb1",
-    "lean/lakefile.toml": "eb27338546358d57f5f402178fcd6508d8fd297c70124b6d107e4d21f8959f5a",
+    "lean/LllDecisionTables62.lean": "12821baf6308eef3540db639d40e0b7545f15a7bb56d5eba1a26c605b76939b6",
+    "lean/AuditLllDecisionTables62.lean": "81f5d50bc44b5062575e18c89f158dce76a5017d4704304119b5c8fcadf313fa",
+    "lean/LllTableSegments62.lean": "20107a819f13305ed585cb68485ac7a0126e4acaf69e4fa409dbf4d5006b216a",
+    "lean/AuditLllTableSegments62.lean": "64463e19d94911c487ce9183c2fbfb69218480527abcf100f377b69f48d6eb01",
+    "lean/LllPlanarReadout62.lean": "ff5128e0c0a6c0c9f1d2e3502185ade2f0b2905c6e3bf1d89f6604002564495a",
+    "lean/LllCompleteReadout62.lean": "909be24c56e8a12fa3358e06f809d8ab62b602c2a743bd2cfdf9a2ccaacc3c3d",
+    "lean/AuditLllCompleteReadout62.lean": "c841540d79c4cdf792ebd77d7fca230f5293e1da29d571c68faf731a19997903",
+    "lean/ConcreteLll62TableBlock000.lean": "5d6c1047fb617e3301797a34d98a496f3d2c75401b749ecd7550602539b438af",
+    "lean/ConcreteLll62TableBlock001.lean": "906395a1048c9557c37664fa9757da7d189b4e511d371cf0e117dd92a83d2fe4",
+    "lean/ConcreteLll62TableBlock002.lean": "25c65d4cd746ac935d6dd2e9269bc2330bcf12de0a5d901bd2e37414080fd2d4",
+    "lean/ConcreteLll62TableBlock003.lean": "b32a10cace1a0873233b62b7665bfe8d64e283aef48cd3290eb91280aadef957",
+    "lean/ConcreteLll62TableBlock004.lean": "216d6d3c5cecab0a125615a9e52b676f5f2f5a63e9e7ef7d3cf55161bcaa96d3",
+    "lean/ConcreteLll62TableBlock005.lean": "7cc60b9ff1a1726e8edb11e453d823cfe020f8ae48500882d4a81be524206f58",
+    "lean/ConcreteLll62TableBlock006.lean": "38e9258a10a31130197c1166c4835c9314c0ccf1718e5ee0fa7682509ff02bda",
+    "lean/ConcreteLll62TableBlock007.lean": "c4b03bc4f583ce2451fb2b2976f308d347291100356f064f0f9d161cb03fe21a",
+    "lean/ConcreteLll62TableBlock008.lean": "754f322be2f528164a7a58927e0c0a82ed88fd17fb9fa552d41e6c5c0bc372ca",
+    "lean/ConcreteLll62TableBlock009.lean": "745d7e4b40953f5881147c50dc43837f61fec7cee66e15bb1dcabf8b730eaac7",
+    "lean/ConcreteLll62TableGroup00.lean": "c1a894acf4ff8382f8e9c388252a16d674daae0378530fd36583595cfc51a08e",
+    "lean/ConcreteLll62ReceiptBridge00.lean": "980777b468955f78b92583e9fa42d8238a1fad186a12d24c55c4ad1f0e36fc22",
+    "lean/ConcreteLll62TableBlock010.lean": "35e1d284f8eca5399b768f11d2e66b6d114e3c2fe63c2d45734513d39204b785",
+    "lean/ConcreteLll62TableBlock011.lean": "85dc7c87ef44e572a3b3044af0ec643e51f92a032438be6d6f5e28a03995addf",
+    "lean/ConcreteLll62TableBlock012.lean": "777c9345b5e61da635396c5f6d498bfecf44d8849e640ea032d7d2fa07af4bf5",
+    "lean/ConcreteLll62TableBlock013.lean": "3257bf1558ef0469e4e6f8932e29e20f3d54945dd7b1f5caa17132143501ccfb",
+    "lean/ConcreteLll62TableBlock014.lean": "feebd6d0806708a3e4403170e90478d0504ee46c3b868a7ec285c743b015c704",
+    "lean/ConcreteLll62TableBlock015.lean": "3334db974df994f5111a300a4df3559ba49870e87918bffbfc369d0b36e7e83a",
+    "lean/ConcreteLll62TableBlock016.lean": "b2803b48875e377222e3052c5d752154d46123ee228208b72422d6db69d0249c",
+    "lean/ConcreteLll62TableBlock017.lean": "5a06f5959f45e3a13248a8d9576e748a76b157dd551cd71f6c6fd94ce7c58951",
+    "lean/ConcreteLll62TableBlock018.lean": "b449d788363d74aaa36bf187269eb6d2015ddb9d433de4315146bdba82c8a8f4",
+    "lean/ConcreteLll62TableBlock019.lean": "82af6e463697eeec1517a5b6777ac79f228b3dc314e4cc4a51adec7b2077c37a",
+    "lean/ConcreteLll62TableGroup01.lean": "f014783f88758f5c8926cf030df6ceb0b5a1c829d410611e22941cd1303fa740",
+    "lean/ConcreteLll62ReceiptBridge01.lean": "82088d47ee443fcb117897c16f8bfb6c44d80508796b0228b4535ebcbba7e495",
+    "lean/ConcreteLll62TableBlock020.lean": "c69dd0c6a7717856f9f46ae9d1d3a09276c497b633ce9d2e78b6dcba2c2f64ee",
+    "lean/ConcreteLll62TableBlock021.lean": "6abdb43c9de2e4dba4f85efb9a0ebde27705f7c3118e0689ea0faba3af1cebeb",
+    "lean/ConcreteLll62TableBlock022.lean": "351d9c73dae2e024aeaf2b1506554b911c2f39f880e11a0cef603ab4d7584692",
+    "lean/ConcreteLll62TableBlock023.lean": "e731689ff710eecbe5d793e4bc77e29647dc2c17a281aabc89f9dae4bb468c79",
+    "lean/ConcreteLll62TableBlock024.lean": "673cdcaf90060c5e2c69a29fba7b102aa3957fe0ac2a78ebda10b55a5ea4e97e",
+    "lean/ConcreteLll62TableBlock025.lean": "24cd225f07189e6ac88c3fdd1c6292b8ca31807c5a0e179f222c0e258215928b",
+    "lean/ConcreteLll62TableBlock026.lean": "20d59bc5f4b805f1ca0caeb373396b1a6a41a1c4e7edc9b29d4514643b20f174",
+    "lean/ConcreteLll62TableBlock027.lean": "3fe5db98d9e28a13249e0a2e4782eb55a807063f16b5d08e57bdf218f9871c43",
+    "lean/ConcreteLll62TableBlock028.lean": "6f6c05b30ed8f96d9622135b278951a9286512426ce7075e95028e8c9958c723",
+    "lean/ConcreteLll62TableBlock029.lean": "8d95d7cc9e0104ee4821a1d29eb48f00776dd87af484b9d0524fbc571de191ad",
+    "lean/ConcreteLll62TableGroup02.lean": "2ef6260c3cf960c571d4b2017d9576fdf3ad204922e80ac711069c98237aa8e0",
+    "lean/ConcreteLll62ReceiptBridge02.lean": "3802f56a82c639565d5019d184de2e553ce55a82b955ff07673738782b04dedf",
+    "lean/ConcreteLll62TableBlock030.lean": "49eb4c11600fa8a69df1f1b97e07cd44f4f1562f21e63bc77a75c2e90d2eec3f",
+    "lean/ConcreteLll62TableBlock031.lean": "6aeda5ccfadf431d3f2e1d827122662a19da09faaf38a9093b230268502053af",
+    "lean/ConcreteLll62TableBlock032.lean": "70e2a26fa9dbf5e270db1d0ea671254cc8018ac8b5bc17f91d7a45781176605d",
+    "lean/ConcreteLll62TableBlock033.lean": "c11ca9acacf66c22d2460fb35c5c1f0cedd67b5b6e683abab1a7ce37a792ab47",
+    "lean/ConcreteLll62TableBlock034.lean": "b0245bc943ffe1ff71394548526acb4cb26e4b6951690a6d8130e05dd0ce6421",
+    "lean/ConcreteLll62TableBlock035.lean": "bea41073ae888bdb08aaba47ee5bb73cc9ba58d8ab0bc22c6d398ceaa1402b76",
+    "lean/ConcreteLll62TableBlock036.lean": "8da04977fd386644649094f64d197f9e6cb9345d140cd956e332b196e9b63cbc",
+    "lean/ConcreteLll62TableBlock037.lean": "b0ff9e33071a51a87dc15ed781ccf7f6aca5165bac85eb2871ebeb284bb5bf3b",
+    "lean/ConcreteLll62TableBlock038.lean": "e073b9a11e4a9f24993f35a24d492db689cbd0603d1e3505f41bd14337641056",
+    "lean/ConcreteLll62TableBlock039.lean": "833adeb01394e83f3dbbe0482c4e11dfbeeeb21d029afb140e023e31ca86c214",
+    "lean/ConcreteLll62TableGroup03.lean": "f92c555dcf9e5b66e652cdd4caee88029fe428255078b438a697c7c5b68c3b19",
+    "lean/ConcreteLll62ReceiptBridge03.lean": "a490dc87615eac8698516b16a4070c085ab4022bdaad82d4908c8815a9413d80",
+    "lean/ConcreteLll62TableBlock040.lean": "383dbc6881ed036789c4bd58e42cdf8ce85b71c52e487c09bd597a6fde7aeb47",
+    "lean/ConcreteLll62TableBlock041.lean": "9a5890b9dee3700dcccb8213ae71495e898e515c9a3b1b593655a1d937ee1278",
+    "lean/ConcreteLll62TableBlock042.lean": "b739df163ec629018dfd740f9b6d604c9f8cd449b8a7c3c85987366874441d32",
+    "lean/ConcreteLll62TableBlock043.lean": "ac16caa1cf6f58610addb98b4433386734eb9560c5858aa20bd7d0f451ebced5",
+    "lean/ConcreteLll62TableBlock044.lean": "f2baf9d6d2939f599efb1193720e91f9eb7115ca5f00e6f0550cdac287527480",
+    "lean/ConcreteLll62TableBlock045.lean": "7f92dad327e0c36ef64d7daa273d8615775256fadc74fafb3bc4e64477185a53",
+    "lean/ConcreteLll62TableBlock046.lean": "17e3b37a0f5fa9e3cce91b0a9fdf2d64adc073d2ea8e206fd59848f79262f9ca",
+    "lean/ConcreteLll62TableBlock047.lean": "9c86291113e902f5657975e7af490978fe6b90c8e6f020b93d3f17d69766ebe8",
+    "lean/ConcreteLll62TableBlock048.lean": "39caeac04a1513cf17fa90956da69652d5c1c2950ea303543067d6cdeea7267d",
+    "lean/ConcreteLll62TableBlock049.lean": "6c042c2e95ba24c771d1cc814d369be3cf5bf4d0d9269bbbc1bc01a0f2069ed5",
+    "lean/ConcreteLll62TableGroup04.lean": "aac77f98471f74554896bf08cfaf10247c187ea193b0a3916ee99d7c7186382f",
+    "lean/ConcreteLll62ReceiptBridge04.lean": "fff1d788358d8acb455a6351927ff83cb65b73631248724730180a5254ccd0ae",
+    "lean/ConcreteLll62TableBlock050.lean": "3e7f98ba07425ecf1f18410a964070cad2dd0e8d2a855ed7bec14f0d18f966f8",
+    "lean/ConcreteLll62TableBlock051.lean": "c2bbddc046a909e69a0b6a7e11a7dcb01a37e7025f434af5aa4bec216a727695",
+    "lean/ConcreteLll62TableBlock052.lean": "20ea4fade0acd057719902185f63b73d75bb71cfadfee57fbd3ad0c3971c29bf",
+    "lean/ConcreteLll62TableBlock053.lean": "0e2915da1b2ae6ae302ed3a6f6e2c7595d7c3538a318606b057ad9c5dd23f9c9",
+    "lean/ConcreteLll62TableBlock054.lean": "e0952af6ccd1ab53c7d13444572081347bbc352d72d12700236b6c0d9c1ab900",
+    "lean/ConcreteLll62TableBlock055.lean": "038602f15bf8fc0b1c3fb437b10140f324ffcae2edcbdf3263a2e1a40153791e",
+    "lean/ConcreteLll62TableBlock056.lean": "b686116fe6db9a296773ce1e3bb0d6b9ba51a1b87a49700bd89b9bb26f4cdd00",
+    "lean/ConcreteLll62TableBlock057.lean": "e71f70a15931e178826564377cb9a8c0e308367fe46f77579a926d814dd8b5f6",
+    "lean/ConcreteLll62TableBlock058.lean": "93277986612f9d18b472a98be88355ac899b741bbed1e034661afe0ecf558722",
+    "lean/ConcreteLll62TableBlock059.lean": "1bb236c028200672642aef6e7d3c2b6dcda85071f02f93e06d2ae02e5a46166c",
+    "lean/ConcreteLll62TableGroup05.lean": "48270d63cab8f141220f876b764d2e6823a3f18b1754370cb8d08df095ecb1c0",
+    "lean/ConcreteLll62ReceiptBridge05.lean": "9d1ab3e791a38902bd439cd0f31b931c7398638fce59bb72b86602c3892afeaf",
+    "lean/ConcreteLll62TableBlock060.lean": "a67f547a7c69d764014406f6c23cd72c0896aaae1b0a78ce6ca21c7199631d84",
+    "lean/ConcreteLll62TableBlock061.lean": "8b47cf513f6f2c8236db1fc2d55dc50e81ead40032de19191f53519682f715dc",
+    "lean/ConcreteLll62TableBlock062.lean": "c80b0f8368aad8acf81dc9619c276cb8e164341fbeff91ad3e15b7f3f159a5d6",
+    "lean/ConcreteLll62TableBlock063.lean": "31d2691aa52453e6bc2504fee40d649aa5d385c1697eac7da2226192318a6a57",
+    "lean/ConcreteLll62TableBlock064.lean": "42cd4f7c6d4baf32c1a9ad5cfbe734ad37dee890f7c6dc3f5c47a4bddd6ce1f2",
+    "lean/ConcreteLll62TableBlock065.lean": "58ee3a5b070e18423fd02361a6f4befa2feb31d7ed642880323888efddbbd036",
+    "lean/ConcreteLll62TableBlock066.lean": "8cd8b88e062c26bf5d4d097e7e5d09655a16aa5165be0bd3abbb6a5434d31640",
+    "lean/ConcreteLll62TableBlock067.lean": "a44bcad247330012235c1468b7c3d89ccdaa132290a67ee49e581b2e57a066a1",
+    "lean/ConcreteLll62TableBlock068.lean": "d764371d7b11939b2f1c81b4f260c73296c6e054722b398185c620982bef068a",
+    "lean/ConcreteLll62TableBlock069.lean": "0ee524c89ca17ab2d6714a8b0b448b2de2fddb374644aaf88298d5fb22f76868",
+    "lean/ConcreteLll62TableGroup06.lean": "cc3940544729884d70b423d67a66a0fd9ff128c151af4068f561f6e1447e5d74",
+    "lean/ConcreteLll62ReceiptBridge06.lean": "afd76f11f27fc884627b13636a7e746d0ff9992988de517aaf866d9c8642be44",
+    "lean/ConcreteLll62TableBlock070.lean": "606af0c2f8b8739c421155c500a46443d7f28f28aefc68df71e12036e0a43ced",
+    "lean/ConcreteLll62TableBlock071.lean": "036dfd97e00d9ac6cd00c80ad44d3b1400368fd084cc76e478555127567ceb3e",
+    "lean/ConcreteLll62TableBlock072.lean": "2bed2f9d774ff6c7ac001dde5b30b37bec0b83ed9b95f95f63df846a079f9380",
+    "lean/ConcreteLll62TableBlock073.lean": "5278f0dbf3748fb2121897ce1e9b95d2ccf0f656e1c185a6917c6888efba81ee",
+    "lean/ConcreteLll62TableBlock074.lean": "dddc63117a2b05354b30b5aba6207aa44d3cebe27a57c1f16c1b413a54e99e90",
+    "lean/ConcreteLll62TableBlock075.lean": "471c00d3228bbbec09744767d894b5417bbebd32c2645dbee73e4e8a59836761",
+    "lean/ConcreteLll62TableBlock076.lean": "988c3d740f59fdb4f65ac2c628afd63c2ad370ae91cafe9c1b87b697704cbba1",
+    "lean/ConcreteLll62TableBlock077.lean": "4ebf0ab389b4a85f722e0c00843c90e642d4c5a9fc22ad768d76c06892a93119",
+    "lean/ConcreteLll62TableBlock078.lean": "cba7d5f4aa2c1c29593ec8f0e35c255fca8528e65cbcb451e973a093b4624458",
+    "lean/ConcreteLll62TableBlock079.lean": "7677733271488c32b09df6908ce979f27daaa6283ca4ca4b3535adc3f42a8eb0",
+    "lean/ConcreteLll62TableGroup07.lean": "99de38d671cbcfa9b3e1e8d289e12c8289dada83ca5eeea6bf009ebed3454064",
+    "lean/ConcreteLll62ReceiptBridge07.lean": "d58fd84ac9fce5a55d60a53382a4e35f4f3fafc46b964fc515bb667a8c004f3b",
+    "lean/ConcreteLll62TableBlock080.lean": "bc60e6b27962d22c3d5e3eb54625c106e0947a1d0c2b7c48a5e4a6b40fcd7ef3",
+    "lean/ConcreteLll62TableBlock081.lean": "194bb10b47d02747d18c54c5b9cec99f45c80b449910027e1f68c74839d12646",
+    "lean/ConcreteLll62TableBlock082.lean": "873295f691d6fb4dacc7a91ecbaf54a07084be8b36c20a12cb560bdd0d43619b",
+    "lean/ConcreteLll62TableBlock083.lean": "8babeac1a43af345335a1a69479d85e9f83fdd7222429fcee8f32eba18c250de",
+    "lean/ConcreteLll62TableBlock084.lean": "463071ba56bd9607be2f618021476ba4f1ccb537f94f9044e25f59d55a769740",
+    "lean/ConcreteLll62TableBlock085.lean": "1012135e54fae9818c32303c70d84433aec3c8a960c51767455b637950320a4e",
+    "lean/ConcreteLll62TableBlock086.lean": "292644823728817bb157c9089cb6db18c41d7528c30828f22ce65c848b1df060",
+    "lean/ConcreteLll62TableBlock087.lean": "0abf562023b7df0329880e4c8f1b6c84897e759b2b18ea08ba88ebdcde5dd50d",
+    "lean/ConcreteLll62TableBlock088.lean": "424ec209a96d64801626c7c436c7f8f49fe921861d2d5640917d3c3b68929527",
+    "lean/ConcreteLll62TableBlock089.lean": "151e5eccfc2522689c5608a7964734bf76080545e75ef868c2eca7b566e7fc14",
+    "lean/ConcreteLll62TableGroup08.lean": "a14fcf5804c0874e6d31c1f69419ac9d0af405019428552bd95986f2143fc1c3",
+    "lean/ConcreteLll62ReceiptBridge08.lean": "e45354700e0a0cfa59f39e3fe308a92d799be01fc8f613cd044db6e23172914b",
+    "lean/ConcreteLll62TableBlock090.lean": "8adb5871827d2908c13feafd2462261e7ff684a964d6d6a6c23731c11d7d282d",
+    "lean/ConcreteLll62TableBlock091.lean": "102bda9385ca3a7f8cc68942638dd9ad4eee76bd4f524c4b01dc2e43410cfaa5",
+    "lean/ConcreteLll62TableBlock092.lean": "e9876c1f44f04dcf8e24ee5f70ddeb63be8ca71b3f1ffeb6137f886dd531a820",
+    "lean/ConcreteLll62TableBlock093.lean": "5f82fc9e0678273545f9a95c3c664985f3b038f661ed98ffc0222cf91dd71c18",
+    "lean/ConcreteLll62TableBlock094.lean": "38e3d1a2354ca1bf177c4ed3c275f981f47773bd0262893cee23f97491d01470",
+    "lean/ConcreteLll62TableBlock095.lean": "46995ca2561bb40f73f7c97ab23e25711926e5002535f63ecd28ff0d8bf40176",
+    "lean/ConcreteLll62TableBlock096.lean": "a2061df4ca100b74c0b36bcb2ef8f186ace9d05dc4274441e2d048a55828c1e9",
+    "lean/ConcreteLll62TableBlock097.lean": "83b89750cb3af1128c1b65dc39284e514414b3cab2e37ae59b643b0937f7c203",
+    "lean/ConcreteLll62TableBlock098.lean": "743cbc18cf0c44ad47095d087e0870a6b6a793b52012fb51cc3eecd6b13e9637",
+    "lean/ConcreteLll62TableBlock099.lean": "a4bbde19d4866d57603798efe497606fd55bd4d0139980fb7c621a16b3f094f7",
+    "lean/ConcreteLll62TableGroup09.lean": "121be219fb8720ffb0ea3ad691a329e7228142246bb022c0a3823e730cfcbbeb",
+    "lean/ConcreteLll62ReceiptBridge09.lean": "ebc479ca3841c4c3d4c9fe30fb52d095598fcecd830871c9ededa480c418c0c2",
+    "lean/LllScaledBasisTables62.lean": "1cd408f5cade64990bcd85bb6df6d272244b324a71ffb987217d2c22a8ef4af8",
+    "lean/ConcreteLll62InitialTables.lean": "1b4f68d24ecea64652ce643b2b23de6c23f5fda16a39d2bb7f6ee4fbde4ab886",
+    "lean/ConcreteLll62InitialCertificate.lean": "470491e8e2c4188914a4f3c929a9bd1aaa5889d3a6dc11f099fd9b7ab0886db8",
+    "lean/LllTableComposition62.lean": "3401acfdeb51c5981dc64571543627dda8db7689566fb28c49e5360cfb36f71e",
+    "lean/LllRawReceiptComposition62.lean": "42078595d206a0fa5998a0d3be2d3fe86efc0b7cafd260a2d91d0f8284ce409f",
+    "lean/ConcreteLll62NumericalCertificate.lean": "3fd7260eb366166df8287365630dbc2892675cefad9357539856132f6d55e33a",
+    "lean/AuditConcreteLll62NumericalCertificate.lean": "2f0549f2321efe05b6e74b2e4485637a723d3cb546bd0fde9eb9dbb13d5425d1",
+    "lean/AuditConcreteLll62ReceiptBridge00.lean": "98aa9b7dd83efcf6ef1f46c4f4d44a96590a2a024a04c2e0964de00d7957a8fa",
+    "lean/AuditConcreteLll62ReceiptBridge01.lean": "f553f710f515c0df5fa8928214522bb2a7312cbf30951e8f9c7af81627f2cfab",
+    "lean/AuditConcreteLll62ReceiptBridge02.lean": "beee6dd52c1541295a3ddc2d2c764895e54bf560514a854344c18dbab4210dbd",
+    "lean/AuditConcreteLll62ReceiptBridge03.lean": "6b7d05471132960bf3c490676ae802c7cc39b470a6caaecacab6a00042b4cc80",
+    "lean/AuditConcreteLll62ReceiptBridge04.lean": "2e61db4f708a4841efde29c23664f504ab6f7b285e16fea7b7a6c623d2fb7ece",
+    "lean/AuditConcreteLll62ReceiptBridge05.lean": "de87b054965066705d97e8946be00b2e096fc515760205e988b8ca2e9bdfd3ff",
+    "lean/AuditConcreteLll62ReceiptBridge06.lean": "1ff7f0abac06917149c44e65d71b6e919f1adaecc2c52ef6e1b7d1e578d57143",
+    "lean/AuditConcreteLll62ReceiptBridge07.lean": "72ef12b22c29d9f96c2a82d8fc2ae2963d1cdb9ba673c87f6dae63411f254f99",
+    "lean/AuditConcreteLll62ReceiptBridge08.lean": "198cc66df59bbe0cfa8c161b8d6a179326035a02665ed7e03f03af4bf17b8e48",
+    "lean/AuditConcreteLll62ReceiptBridge09.lean": "9a7c58d101242ccf2f49aa1763453a7df64bf4b8e73c46d557855e35158e81fe",
+    "lean/AuditLllRawReceiptComposition62.lean": "b3ba0a06ce88fbfe1d82f49d3fc877cb9c7d442a04da000adfde92a3ac9cc0e0",
+    "lean/AuditConcreteLll62TableGroup09.lean": "dc9f0dbcd36dbb1a32d6872bdb7d58a268e686ab3a3f805caef5207eea57bb99",
+    "lean/AuditConcreteLll62TableGroup08.lean": "c998e46ff88d93457a8c9b49b673b673c43a052db4669b72ec6f408160256db1",
+    "lean/AuditLllPlanarReadout62.lean": "8685ce8cd70a1e23b9d9fe91190f7e4be66e4a83ffc58133edd79cd4353b6d52",
+    "lean/AuditConcreteLll62TableGroup07.lean": "996f174104059cbb44a3931ac0ad56f39c51dcb06e577277428b90fb55c9f02d",
+    "lean/AuditConcreteLll62TableGroup06.lean": "b18a4432cee97b0cab76b24e61c6a40bc45807e7c803ae3db025d783b97915db",
+    "lean/AuditConcreteLll62TableGroup05.lean": "408cae8cb4bca7052b6b3039d327f6fd975216c7370d83b49702a91f66e1e73b",
+    "lean/AuditConcreteLll62TableGroup03.lean": "16aa5128feadee10eb20d0e057608bea86ee8fe2de798b71ab9d4849b3f6bfd0",
+    "lean/AuditConcreteLll62TableGroup04.lean": "8f3630d5da081b8030c3046b21ba35b1757794b86b5ab341035b5de6b05e1c0a",
+    "lean/LllPrefixExposure62.lean": "6f7ee94a6057ba4672807571bcc86f215cc137ceffc2b90c4e84e5e09d092c59",
+    "lean/AuditLllPrefixExposure62.lean": "93448ecb96ad370f059202ed1a94a194d056e87e7075f0f21f1620b418dc5a8a",
+    "lean/AuditConcreteLll62TableGroup02.lean": "f972e5d9e0d4d0490a804e7a93a547094460423ce661134f425839a82139be9d",
+    "lean/AuditLllTableComposition62.lean": "552c50a5935aad0e360930e73797e471b032aafc566132bf139171f64ade1624",
+    "lean/AuditConcreteLll62TableGroup00.lean": "1d05998fbffbda75e9e8a4fdcc8995875340b39cd63d0c45bccdeb326dce9e76",
+    "lean/AuditConcreteLll62TableGroup01.lean": "35648d25dc628cda6315ac19b5326b2eef91b703a4c9e9158ed91c08bb2c9b8c",
+    "lean/AuditConcreteLll62InitialCertificate.lean": "12cb4ba8ecf6e52df129b688c9ce82633134b477af8d55840faf573cbdf385ac",
+    "lean/AuditLllScaledBasisTables62.lean": "f029eae4150687e61fa230236b618f9cdc1394be76c8bd68ed2fcb1deae1e8e3",
+    "lean/AuditConcreteLll62InitialTables.lean": "ce4296e9d26185044beb2d47a5304ec446e99d3b1c734ec94597849bdc409df9",
+    "lean/AuditConcreteLll62TableBlock000.lean": "809cfd9e8b69bad9a685c7378d07b5b2878957d86585c6c55daba6c7eac14d0e",
+    "lean/AuditConcreteLll62TableBlock001.lean": "c5ef3c4e56251266fb2d564fd5fed06ee0f1d7d94710e5d1a6943e434f0d984c",
+    "lean/AuditConcreteLll62TableBlock002.lean": "e159f31ef3482c9f931fc36bc7ff724c1b18a267de315565f666c08df5d01df9",
+    "lean/AuditConcreteLll62TableBlock003.lean": "e4ffc6389ed90598d0c9acbcf13bf4e6eb8b11beab5c1e098e1f96ceb1974753",
+    "lean/AuditConcreteLll62TableBlock004.lean": "458f9b62b4f026d137b006a07fc835c1d4c488a449d874a86db5c61266ff8c50",
+    "lean/AuditConcreteLll62TableBlock005.lean": "922088d08e597a7dd65ecd7e000315bd17c76f88c6da8e47b07beae99ea5a2b3",
+    "lean/AuditConcreteLll62TableBlock006.lean": "d1abeedbae47d4ca0edb0044fb9f4e1ac496836bd4e80bd1e0ce14cc090d0cb1",
+    "lean/AuditConcreteLll62TableBlock007.lean": "f0e1f35c945e1c8c69ced665b930eb4731ca6b764bdcf427d47639df2f7460ad",
+    "lean/AuditConcreteLll62TableBlock008.lean": "3a5984f82bbbcbb7205504392aa46ed69e9ef092c168522a5309444a16841893",
+    "lean/AuditConcreteLll62TableBlock009.lean": "f13711cdb96a75a9ac6b07ef17fffbbc0a8b2875df43cc8152c68a36c70b7781",
+    "lean/AuditConcreteLll62TableBlock010.lean": "e0e58c5c6c06e491733c2640ec5b36a57611b5d08daffe6482423f1423565589",
+    "lean/AuditConcreteLll62TableBlock011.lean": "2d06501e6ba7bf6d1918c3db48fd96932b9545f83c4ab2dff68cacba185408a3",
+    "lean/AuditConcreteLll62TableBlock012.lean": "b15e709eeef38ed77601f20abfea86ee0a875b14cfe35490f76a2481327e1123",
+    "lean/AuditConcreteLll62TableBlock013.lean": "7b197be1af8cfba07dad14329b9f2bb863254c1fc773f9adccf265d0ea675a42",
+    "lean/AuditConcreteLll62TableBlock014.lean": "8b33b991d450d8b9d92f5549cec05ed22fabf60a935bd54073ab8dbb7681754b",
+    "lean/AuditConcreteLll62TableBlock015.lean": "bbfbdcffbc824d8e8802e14c493601ea3563df4d5ec10d3455220b11f085d569",
+    "lean/AuditConcreteLll62TableBlock016.lean": "a0e017654262da9b0afbcc850ff9570df606cdd79c28552362e140dbbd0007e6",
+    "lean/AuditConcreteLll62TableBlock017.lean": "e5c2e44bb0f58182ccf4948bf8cef0a838cd6c5be195e64f572921475b261a06",
+    "lean/AuditConcreteLll62TableBlock018.lean": "e2e4cd93219ca5065085c6c9c46cc894221c6ed0927684ae71fa1900ec81056e",
+    "lean/AuditConcreteLll62TableBlock019.lean": "db4cea583e7aceabb7c2244797c515b83b8501c4fa67a6afbec1c79635332e50",
+    "lean/AuditConcreteLll62TableBlock020.lean": "da917b685db69044e4988a8cef5f3c4d642489a4b09879ff3a5d0aad18ba36f8",
+    "lean/AuditConcreteLll62TableBlock021.lean": "fd1012fefb929670aa06d28742eadca4287488928ab978cdb30f624b75a9ad2e",
+    "lean/AuditConcreteLll62TableBlock022.lean": "02364e1269acb419d001d378157790daa974ee9adbbf0e663ce0a932d4f7ff59",
+    "lean/AuditConcreteLll62TableBlock023.lean": "dc37748c66cf7e454176a5a8b092484069f0694ddf1576e66b7c7ba150033b18",
+    "lean/AuditConcreteLll62TableBlock024.lean": "3856f2e86d40e57322217c88ff3896a5f25d01d8ad73090184bee8614abffb41",
+    "lean/AuditConcreteLll62TableBlock025.lean": "3e22c2fdc40a9ddcda41721875f3a93dfa71c9edcd945c04d3349a9f2683109f",
+    "lean/AuditConcreteLll62TableBlock026.lean": "59d2f45e67bd8e4845b9f36c29bd83cbe61c5af9aa6260da7dd1ecea0e907326",
+    "lean/AuditConcreteLll62TableBlock027.lean": "84bacdf9fc8ed217ac0b0e9b8d3162ddcff60718df5ca4282b5ff39f6470f7a2",
+    "lean/AuditConcreteLll62TableBlock028.lean": "beb8c3c8ff56b6c532c1e054b0130748ce4ebdad20918017d677a69edd21c73f",
+    "lean/AuditConcreteLll62TableBlock029.lean": "7c26f7aa989036d8a23696e521da0108092f40112923f9bac169808dfb317146",
+    "lean/AuditConcreteLll62TableBlock030.lean": "5f7b54381895e20e3abb8c1342ca0449495e9999fb8917f059228954a85e626c",
+    "lean/AuditConcreteLll62TableBlock031.lean": "49c4ae38cd331e45b0699ce164286ae2afae2eaaa7a050a7856776e3c3ac83b4",
+    "lean/AuditConcreteLll62TableBlock032.lean": "e563e90cdea1d6911172044b6cce7538461eba272f83a25e8c76fe22ebfaac09",
+    "lean/AuditConcreteLll62TableBlock033.lean": "768e20f2ad626c5843f530312d6fb7d91792b8e9b339ec39d0317d9a192578b3",
+    "lean/AuditConcreteLll62TableBlock034.lean": "88b741bce7d198ed049b85caa346387a8072fa72009885bb31c2e291d8ae8744",
+    "lean/AuditConcreteLll62TableBlock035.lean": "c6686498e287d66c14e783ae94f72ea599ae989a20cea6b3483f988b049f7a67",
+    "lean/AuditConcreteLll62TableBlock036.lean": "ea8595a51bc54e4887a8c009479d7e73a14621076758a9f7d128652e4fb8c7f3",
+    "lean/AuditConcreteLll62TableBlock037.lean": "8a6823574624bfb5e3e1ec5685ebbae5167d94be37bb0f4eb56c292c68824b0d",
+    "lean/AuditConcreteLll62TableBlock038.lean": "7ac57dbae12e68df5124fe0050a64924874b4f591df38dfe8f370dbea2ddd156",
+    "lean/AuditConcreteLll62TableBlock039.lean": "8c8e07a73b1d66d664db3d5ab2165b5ae93830fe5c1e025e14d8e8ba0230126a",
+    "lean/AuditConcreteLll62TableBlock040.lean": "cd852a2823187c46a940d91fb1a2195419b3aebe5e5a0d7c8598dd72060ed630",
+    "lean/AuditConcreteLll62TableBlock041.lean": "7eeb10098b2457c438d476e1c4defd6a0e40ea4cd0a7e6033d2bb958ef5a26ee",
+    "lean/AuditConcreteLll62TableBlock042.lean": "db8f10e2bbb22468a965c1fa7bef7d71b975e58f0edb8cc3fccc7e9996eb3ce0",
+    "lean/AuditConcreteLll62TableBlock043.lean": "9271e8cadb4e305d492bfbd2fe49fae79ca4c4a6034f9b07e228114a53383772",
+    "lean/AuditConcreteLll62TableBlock044.lean": "28adc7a4cbe68d6b024be08db816e400503c9585620c7baee9f9b667a2605bdc",
+    "lean/AuditConcreteLll62TableBlock045.lean": "69baac4ea944cc408a63182af40044918e4376633dd380ea622ae42e4693283b",
+    "lean/AuditConcreteLll62TableBlock046.lean": "b5a974f4d93f4e932f14d2b8c526b52b115da4f38da8b9ea091ba2bbc499277c",
+    "lean/AuditConcreteLll62TableBlock047.lean": "fcd82078df7a2307bc3fecc157f042082f95de686989eb2e0780dd1a1ccc8ced",
+    "lean/AuditConcreteLll62TableBlock048.lean": "85f31922980ddc22b309f37e583755fca2205350c97c7accbeb32f2d972ccac5",
+    "lean/AuditConcreteLll62TableBlock049.lean": "f94a444f3cd8905dc893949681c45927a311426b5d6afa72503131d1277fa0fa",
+    "lean/AuditConcreteLll62TableBlock050.lean": "10b236a6edbddae9580313ee02ab14d15ef112c097e65621b7f99467d2b94cd5",
+    "lean/AuditConcreteLll62TableBlock051.lean": "2ee3a452b8a57294fada01667e51d9a205abd5e0b00997f928dc84f03a19a7bd",
+    "lean/AuditConcreteLll62TableBlock052.lean": "b7a7488e668bccfdc4f703a05f18a53d436e11a5aaf3f09cc21d50250280d006",
+    "lean/AuditConcreteLll62TableBlock053.lean": "073c4c901f4741413889bc70392dca53b1e5506b4e7648b73c25dced1aa8b5a3",
+    "lean/AuditConcreteLll62TableBlock054.lean": "9b98131d3b1e6f6487301e86feeca3358c0551717c7cb5889b8fbd0bfcd3d8da",
+    "lean/AuditConcreteLll62TableBlock055.lean": "976a91129e30e4b18cd91fc45940b43534792d3bd61b3bb47514b3a8c5b1ce26",
+    "lean/AuditConcreteLll62TableBlock056.lean": "8dbd33a36313400741390a6436acbc21243d5426fca136ed249e3c4aab7c2e5c",
+    "lean/AuditConcreteLll62TableBlock057.lean": "967852f9cbcc53e18c31c3c5abbe4b638fe25a56f80da225d5c03eb79f52a54e",
+    "lean/AuditConcreteLll62TableBlock058.lean": "940aeb689e85e819e150e2b3e142d1119d6ec9a887382826cb74d97958fbc979",
+    "lean/AuditConcreteLll62TableBlock059.lean": "d3f457df5eebc5b10916233c629a649924e17677d729256e56caac512ac944a4",
+    "lean/AuditConcreteLll62TableBlock060.lean": "d9975f37a6bbdd455d3d7ea81620633f6a8db67c0ccb73fcef9813dc8c275fb2",
+    "lean/AuditConcreteLll62TableBlock061.lean": "99c9dac7ac3cd0f4cc2f751590604d611e1bf84bab026377c76b9597529647f3",
+    "lean/AuditConcreteLll62TableBlock062.lean": "99d93d5ae5667baf305938d47ff08e99dcb8680118225ba2bfbe81f13e20d210",
+    "lean/AuditConcreteLll62TableBlock063.lean": "021a471c54d17e4d44bfc44dd634ce283bdfd72d4857ba04a71dbaf672ff5eec",
+    "lean/AuditConcreteLll62TableBlock064.lean": "1008ba3878c1b2d6b7ed1255d7d86da02e40eda9bff3ab4f29c774b3d947c7f7",
+    "lean/AuditConcreteLll62TableBlock065.lean": "29e51dfdd8c64584e65b97c6814b2264f71ebebb7dcdd39d721814c955427ae5",
+    "lean/AuditConcreteLll62TableBlock066.lean": "2bdbf9da50e91e69273a57956d5a09668e0177b4daf6acd025380a1f317cbce7",
+    "lean/AuditConcreteLll62TableBlock067.lean": "e3add9ec548ee7a5d7b3ece2659e7c2123f04fc4ed33b4a42f01320bfc2c7455",
+    "lean/AuditConcreteLll62TableBlock068.lean": "4894a75af1de79f879022d1c8025f2e7b2900dcfc463a9ece45ed65280ebdcd8",
+    "lean/AuditConcreteLll62TableBlock069.lean": "ac60c5248fa94ee5f84baae0802e2e5113743edd62c00de5058a3f3e790458b5",
+    "lean/AuditConcreteLll62TableBlock070.lean": "57762c09a4bc2ec10213787f17a83e4a1e3d840c6388539aaf07051b147769ab",
+    "lean/AuditConcreteLll62TableBlock071.lean": "b93a0686505969a2effba9afbad7f8e58556cf30520579fb644be0b9155d1f04",
+    "lean/AuditConcreteLll62TableBlock072.lean": "1213ff72f2d38c58a95e081c2c90e9b48fbfe88737a48df6bb2ccef04211998d",
+    "lean/AuditConcreteLll62TableBlock073.lean": "eb86df23f43902a538717116908eb434cc0d0b370a07ecce8fa24a1f4d503350",
+    "lean/AuditConcreteLll62TableBlock074.lean": "2a397e7d5ccdce5a0c3bd3db6cdc9f258574d560ac243ff7d201c27605b8dc2a",
+    "lean/AuditConcreteLll62TableBlock075.lean": "2545733aabdbf78dc5f6bf73c6b32c78ebe608fc15b43a38121fb57f33a67c23",
+    "lean/AuditConcreteLll62TableBlock076.lean": "7099e51f64b27aa6677c0c3496f3805db5cae84fd604cd6be739ae523670c9bd",
+    "lean/AuditConcreteLll62TableBlock077.lean": "e9b4052adf77466eebaab8cf3bdfd76154ab3b57caf22632f72933011c3bd480",
+    "lean/AuditConcreteLll62TableBlock078.lean": "ce422b86dd1629014f3e13bca3135a4b7a993e6648c151e0f255f83fb334db02",
+    "lean/AuditConcreteLll62TableBlock079.lean": "2c6765d80f50ea50a852d8c2205fb2ffcd8ddaf605d98b45ca8af063e6e5279a",
+    "lean/AuditConcreteLll62TableBlock080.lean": "766dcdbdd4e83f624de2f1c5550a5d264f19b0dc35cf527c65b7bceb2e4c1a83",
+    "lean/AuditConcreteLll62TableBlock081.lean": "5991f4add8bfa9851dcdd346da0f088cb37ee6f3718d8a538b7d0df01a225aa7",
+    "lean/AuditConcreteLll62TableBlock082.lean": "7448dfc548a9477ba198ca457aa18ae09aa25e632fb03e63f7052fba25f190d6",
+    "lean/AuditConcreteLll62TableBlock083.lean": "96b1ddeb180b57801fdfd675487f6cd46fbe4701be16cf6dd07c727a6071b76e",
+    "lean/AuditConcreteLll62TableBlock084.lean": "44085e99a4153f838af3f0b6dd6603ba1518283a6414490eebe958a7ce25e518",
+    "lean/AuditConcreteLll62TableBlock085.lean": "e4466dc868f95e43844d4330fa49a3b3e1e1dddcae7e04df962402938ef4eb6b",
+    "lean/AuditConcreteLll62TableBlock086.lean": "5c06186eff8307fb366eca84072aad7ab0f63b141ef5d4916f1ef50b10488bcb",
+    "lean/AuditConcreteLll62TableBlock087.lean": "06b60c6ce59da6dc9e1bad542aae343aaca16e6787184df412c97c3cd0bed00b",
+    "lean/AuditConcreteLll62TableBlock088.lean": "5478c116c0b4121456a26702d633190879452db0dc54695ae373d95681af00c2",
+    "lean/AuditConcreteLll62TableBlock089.lean": "d1aa201b2fe5e8ee8a7fb5fb765ece5c7460facc765175f9bf5991183bcf556d",
+    "lean/AuditConcreteLll62TableBlock090.lean": "5540c80e31e31e178f7cf686afc83b6e7f3a06b95bc0d4c1b2aac88220754899",
+    "lean/AuditConcreteLll62TableBlock091.lean": "7965aaeb4252bf296c5b3c707a22ba53bbfe54da9e1afd25ba412c147c7381c7",
+    "lean/AuditConcreteLll62TableBlock092.lean": "375f6cb9e726277ab0f0132997e5b456686e312922f3ad158cfc10af77f65701",
+    "lean/AuditConcreteLll62TableBlock093.lean": "d5f9dfc96510feb90a97fcd146175cdae1c660b64482e20b08f8b02af00a9cca",
+    "lean/AuditConcreteLll62TableBlock094.lean": "96b0dd30fad639280616ec27523bac7abd7aff6e53026df394ba8bd50546ac20",
+    "lean/AuditConcreteLll62TableBlock095.lean": "957079aea71bbd63906003e338ceedfd7695d6b06ee295a83975c30eaaf33d3f",
+    "lean/AuditConcreteLll62TableBlock096.lean": "d875b6f715e7913d4a02ac97bf1fa08e56025f4cd61e1142ef01d085298bd560",
+    "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
+    "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
+    "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
+    "lean/lakefile.toml": "f120fb00ca05ea26b1fb2a1428e154336534ac558eaa65cbfab8810e5351de88",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "1a09719e2c4e19250fe92e4b916b2cdcb7512197197f848f7c1c63e44054970a",
+    "scripts/check_mathematical_proofs.py": "72e6d35afe57ca62e3beb16bf1579764e84579a24782ba6b67fd0d392b9ab8f8",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -1478,7 +1740,418 @@
     "Cryptopals.ConcreteLll62DecisionTrace.instruction_bound",
     "Cryptopals.ConcreteLll62DecisionTrace.array_replay",
     "Cryptopals.ConcreteLll62DecisionTrace.matching_receipt_output",
-    "Cryptopals.ConcreteLll62DecisionTrace.matching_receipt_witness"
+    "Cryptopals.ConcreteLll62DecisionTrace.matching_receipt_witness",
+    "Cryptopals.LllDecisionTables62.mask_below",
+    "Cryptopals.LllDecisionTables62.triangular_mask",
+    "Cryptopals.LllDecisionTables62.mask_reduce",
+    "Cryptopals.LllDecisionTables62.mask_exchange",
+    "Cryptopals.LllDecisionTables62.freeze_eq",
+    "Cryptopals.LllDecisionTables62.project_reduce",
+    "Cryptopals.LllDecisionTables62.project_exchange",
+    "Cryptopals.LllDecisionTables62.project_forward",
+    "Cryptopals.LllDecisionTables62.project_prefix",
+    "Cryptopals.LllDecisionTables62.project_round",
+    "Cryptopals.LllDecisionTables62.round_lifts",
+    "Cryptopals.LllTableSegments62.follow_append",
+    "Cryptopals.LllTableSegments62.follow_composes",
+    "Cryptopals.LllTableSegments62.follow_lifts",
+    "Cryptopals.LllTableSegments62.full_source_accepts",
+    "Cryptopals.LllTableSegments62.equal_iff",
+    "Cryptopals.LllTableSegments62.certificate_sound",
+    "Cryptopals.LllTableSegments62.certificate_complete",
+    "Cryptopals.LllTableSegments62.certificate_append",
+    "Cryptopals.LllTableSegments62.certified_full_source",
+    "Cryptopals.LllCompleteReadout62.signed_readout",
+    "Cryptopals.LllCompleteReadout62.source_direction_readout",
+    "Cryptopals.LllCompleteReadout62.source_finite_readout",
+    "Cryptopals.LllCompleteReadout62.source_finite_canonical",
+    "Cryptopals.ConcreteLll62NumericalCertificate.valid",
+    "Cryptopals.ConcreteLll62NumericalCertificate.record_count",
+    "Cryptopals.ConcreteLll62NumericalCertificate.operation_count",
+    "Cryptopals.ConcreteLll62NumericalCertificate.emitted_eq",
+    "Cryptopals.ConcreteLll62NumericalCertificate.receipt_eq",
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_accepts",
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_iteration_count",
+    "Cryptopals.ConcreteLll62NumericalCertificate.matches_receipt",
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_output",
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_row_one",
+    "Cryptopals.ConcreteLll62ReceiptBridge00.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge01.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge02.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge03.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge04.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge05.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge06.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge07.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge08.receipt_equal",
+    "Cryptopals.ConcreteLll62ReceiptBridge09.receipt_equal",
+    "Cryptopals.LllRawReceiptComposition62.split_join",
+    "Cryptopals.ConcreteLll62TableGroup09.valid",
+    "Cryptopals.ConcreteLll62TableGroup09.record_count",
+    "Cryptopals.ConcreteLll62TableGroup09.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup09.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup08.valid",
+    "Cryptopals.ConcreteLll62TableGroup08.record_count",
+    "Cryptopals.ConcreteLll62TableGroup08.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup08.operation_count",
+    "Cryptopals.LllPlanarReadout62.vertical_unit",
+    "Cryptopals.LllPlanarReadout62.positive_readout",
+    "Cryptopals.LllPlanarReadout62.negative_readout",
+    "Cryptopals.LllPlanarReadout62.guarded_readout",
+    "Cryptopals.LllPlanarReadout62.guarded_canonical_readout",
+    "Cryptopals.ConcreteLll62TableGroup07.valid",
+    "Cryptopals.ConcreteLll62TableGroup07.record_count",
+    "Cryptopals.ConcreteLll62TableGroup07.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup07.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup06.valid",
+    "Cryptopals.ConcreteLll62TableGroup06.record_count",
+    "Cryptopals.ConcreteLll62TableGroup06.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup06.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup05.valid",
+    "Cryptopals.ConcreteLll62TableGroup05.record_count",
+    "Cryptopals.ConcreteLll62TableGroup05.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup05.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup03.valid",
+    "Cryptopals.ConcreteLll62TableGroup03.record_count",
+    "Cryptopals.ConcreteLll62TableGroup03.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup03.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup04.valid",
+    "Cryptopals.ConcreteLll62TableGroup04.record_count",
+    "Cryptopals.ConcreteLll62TableGroup04.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup04.operation_count",
+    "Cryptopals.LllPrefixExposure62.zero_member",
+    "Cryptopals.LllPrefixExposure62.prefix_member_lattice",
+    "Cryptopals.LllPrefixExposure62.prefix_member_iff",
+    "Cryptopals.LllPrefixExposure62.prefix_coordinates",
+    "Cryptopals.LllPrefixExposure62.prefix_saturated",
+    "Cryptopals.LllPrefixExposure62.outside_prefix_norm_bound",
+    "Cryptopals.LllPrefixExposure62.source_prefix_radius",
+    "Cryptopals.LllPrefixExposure62.source_prefix_exposed",
+    "Cryptopals.LllPrefixExposure62.source_prefix_from_orthogonal",
+    "Cryptopals.ConcreteLll62TableGroup02.valid",
+    "Cryptopals.ConcreteLll62TableGroup02.record_count",
+    "Cryptopals.ConcreteLll62TableGroup02.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup02.operation_count",
+    "Cryptopals.LllTableComposition62.raw_append",
+    "Cryptopals.LllTableComposition62.accepted_iteration_count",
+    "Cryptopals.ConcreteLll62TableGroup00.valid",
+    "Cryptopals.ConcreteLll62TableGroup00.record_count",
+    "Cryptopals.ConcreteLll62TableGroup00.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup00.operation_count",
+    "Cryptopals.ConcreteLll62TableGroup01.valid",
+    "Cryptopals.ConcreteLll62TableGroup01.record_count",
+    "Cryptopals.ConcreteLll62TableGroup01.emitted_eq",
+    "Cryptopals.ConcreteLll62TableGroup01.operation_count",
+    "Cryptopals.ConcreteLll62InitialCertificate.initial_tables",
+    "Cryptopals.ConcreteLll62InitialCertificate.source_initial",
+    "Cryptopals.LllScaledBasisTables62.diagonal_dot",
+    "Cryptopals.LllScaledBasisTables62.diagonal_combination",
+    "Cryptopals.LllScaledBasisTables62.axis_nonzero",
+    "Cryptopals.LllScaledBasisTables62.matrix_expansion",
+    "Cryptopals.LllScaledBasisTables62.reference_valid",
+    "Cryptopals.LllScaledBasisTables62.source_tables",
+    "Cryptopals.ConcreteLll62InitialTables.input_layout",
+    "Cryptopals.ConcreteLll62InitialTables.source_projection",
+    "Cryptopals.ConcreteLll62TableBlock000.valid",
+    "Cryptopals.ConcreteLll62TableBlock000.record_count",
+    "Cryptopals.ConcreteLll62TableBlock000.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock001.valid",
+    "Cryptopals.ConcreteLll62TableBlock001.record_count",
+    "Cryptopals.ConcreteLll62TableBlock001.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock002.valid",
+    "Cryptopals.ConcreteLll62TableBlock002.record_count",
+    "Cryptopals.ConcreteLll62TableBlock002.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock003.valid",
+    "Cryptopals.ConcreteLll62TableBlock003.record_count",
+    "Cryptopals.ConcreteLll62TableBlock003.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock004.valid",
+    "Cryptopals.ConcreteLll62TableBlock004.record_count",
+    "Cryptopals.ConcreteLll62TableBlock004.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock005.valid",
+    "Cryptopals.ConcreteLll62TableBlock005.record_count",
+    "Cryptopals.ConcreteLll62TableBlock005.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock006.valid",
+    "Cryptopals.ConcreteLll62TableBlock006.record_count",
+    "Cryptopals.ConcreteLll62TableBlock006.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock007.valid",
+    "Cryptopals.ConcreteLll62TableBlock007.record_count",
+    "Cryptopals.ConcreteLll62TableBlock007.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock008.valid",
+    "Cryptopals.ConcreteLll62TableBlock008.record_count",
+    "Cryptopals.ConcreteLll62TableBlock008.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock009.valid",
+    "Cryptopals.ConcreteLll62TableBlock009.record_count",
+    "Cryptopals.ConcreteLll62TableBlock009.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock010.valid",
+    "Cryptopals.ConcreteLll62TableBlock010.record_count",
+    "Cryptopals.ConcreteLll62TableBlock010.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock011.valid",
+    "Cryptopals.ConcreteLll62TableBlock011.record_count",
+    "Cryptopals.ConcreteLll62TableBlock011.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock012.valid",
+    "Cryptopals.ConcreteLll62TableBlock012.record_count",
+    "Cryptopals.ConcreteLll62TableBlock012.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock013.valid",
+    "Cryptopals.ConcreteLll62TableBlock013.record_count",
+    "Cryptopals.ConcreteLll62TableBlock013.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock014.valid",
+    "Cryptopals.ConcreteLll62TableBlock014.record_count",
+    "Cryptopals.ConcreteLll62TableBlock014.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock015.valid",
+    "Cryptopals.ConcreteLll62TableBlock015.record_count",
+    "Cryptopals.ConcreteLll62TableBlock015.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock016.valid",
+    "Cryptopals.ConcreteLll62TableBlock016.record_count",
+    "Cryptopals.ConcreteLll62TableBlock016.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock017.valid",
+    "Cryptopals.ConcreteLll62TableBlock017.record_count",
+    "Cryptopals.ConcreteLll62TableBlock017.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock018.valid",
+    "Cryptopals.ConcreteLll62TableBlock018.record_count",
+    "Cryptopals.ConcreteLll62TableBlock018.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock019.valid",
+    "Cryptopals.ConcreteLll62TableBlock019.record_count",
+    "Cryptopals.ConcreteLll62TableBlock019.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock020.valid",
+    "Cryptopals.ConcreteLll62TableBlock020.record_count",
+    "Cryptopals.ConcreteLll62TableBlock020.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock021.valid",
+    "Cryptopals.ConcreteLll62TableBlock021.record_count",
+    "Cryptopals.ConcreteLll62TableBlock021.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock022.valid",
+    "Cryptopals.ConcreteLll62TableBlock022.record_count",
+    "Cryptopals.ConcreteLll62TableBlock022.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock023.valid",
+    "Cryptopals.ConcreteLll62TableBlock023.record_count",
+    "Cryptopals.ConcreteLll62TableBlock023.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock024.valid",
+    "Cryptopals.ConcreteLll62TableBlock024.record_count",
+    "Cryptopals.ConcreteLll62TableBlock024.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock025.valid",
+    "Cryptopals.ConcreteLll62TableBlock025.record_count",
+    "Cryptopals.ConcreteLll62TableBlock025.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock026.valid",
+    "Cryptopals.ConcreteLll62TableBlock026.record_count",
+    "Cryptopals.ConcreteLll62TableBlock026.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock027.valid",
+    "Cryptopals.ConcreteLll62TableBlock027.record_count",
+    "Cryptopals.ConcreteLll62TableBlock027.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock028.valid",
+    "Cryptopals.ConcreteLll62TableBlock028.record_count",
+    "Cryptopals.ConcreteLll62TableBlock028.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock029.valid",
+    "Cryptopals.ConcreteLll62TableBlock029.record_count",
+    "Cryptopals.ConcreteLll62TableBlock029.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock030.valid",
+    "Cryptopals.ConcreteLll62TableBlock030.record_count",
+    "Cryptopals.ConcreteLll62TableBlock030.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock031.valid",
+    "Cryptopals.ConcreteLll62TableBlock031.record_count",
+    "Cryptopals.ConcreteLll62TableBlock031.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock032.valid",
+    "Cryptopals.ConcreteLll62TableBlock032.record_count",
+    "Cryptopals.ConcreteLll62TableBlock032.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock033.valid",
+    "Cryptopals.ConcreteLll62TableBlock033.record_count",
+    "Cryptopals.ConcreteLll62TableBlock033.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock034.valid",
+    "Cryptopals.ConcreteLll62TableBlock034.record_count",
+    "Cryptopals.ConcreteLll62TableBlock034.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock035.valid",
+    "Cryptopals.ConcreteLll62TableBlock035.record_count",
+    "Cryptopals.ConcreteLll62TableBlock035.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock036.valid",
+    "Cryptopals.ConcreteLll62TableBlock036.record_count",
+    "Cryptopals.ConcreteLll62TableBlock036.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock037.valid",
+    "Cryptopals.ConcreteLll62TableBlock037.record_count",
+    "Cryptopals.ConcreteLll62TableBlock037.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock038.valid",
+    "Cryptopals.ConcreteLll62TableBlock038.record_count",
+    "Cryptopals.ConcreteLll62TableBlock038.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock039.valid",
+    "Cryptopals.ConcreteLll62TableBlock039.record_count",
+    "Cryptopals.ConcreteLll62TableBlock039.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock040.valid",
+    "Cryptopals.ConcreteLll62TableBlock040.record_count",
+    "Cryptopals.ConcreteLll62TableBlock040.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock041.valid",
+    "Cryptopals.ConcreteLll62TableBlock041.record_count",
+    "Cryptopals.ConcreteLll62TableBlock041.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock042.valid",
+    "Cryptopals.ConcreteLll62TableBlock042.record_count",
+    "Cryptopals.ConcreteLll62TableBlock042.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock043.valid",
+    "Cryptopals.ConcreteLll62TableBlock043.record_count",
+    "Cryptopals.ConcreteLll62TableBlock043.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock044.valid",
+    "Cryptopals.ConcreteLll62TableBlock044.record_count",
+    "Cryptopals.ConcreteLll62TableBlock044.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock045.valid",
+    "Cryptopals.ConcreteLll62TableBlock045.record_count",
+    "Cryptopals.ConcreteLll62TableBlock045.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock046.valid",
+    "Cryptopals.ConcreteLll62TableBlock046.record_count",
+    "Cryptopals.ConcreteLll62TableBlock046.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock047.valid",
+    "Cryptopals.ConcreteLll62TableBlock047.record_count",
+    "Cryptopals.ConcreteLll62TableBlock047.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock048.valid",
+    "Cryptopals.ConcreteLll62TableBlock048.record_count",
+    "Cryptopals.ConcreteLll62TableBlock048.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock049.valid",
+    "Cryptopals.ConcreteLll62TableBlock049.record_count",
+    "Cryptopals.ConcreteLll62TableBlock049.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock050.valid",
+    "Cryptopals.ConcreteLll62TableBlock050.record_count",
+    "Cryptopals.ConcreteLll62TableBlock050.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock051.valid",
+    "Cryptopals.ConcreteLll62TableBlock051.record_count",
+    "Cryptopals.ConcreteLll62TableBlock051.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock052.valid",
+    "Cryptopals.ConcreteLll62TableBlock052.record_count",
+    "Cryptopals.ConcreteLll62TableBlock052.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock053.valid",
+    "Cryptopals.ConcreteLll62TableBlock053.record_count",
+    "Cryptopals.ConcreteLll62TableBlock053.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock054.valid",
+    "Cryptopals.ConcreteLll62TableBlock054.record_count",
+    "Cryptopals.ConcreteLll62TableBlock054.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock055.valid",
+    "Cryptopals.ConcreteLll62TableBlock055.record_count",
+    "Cryptopals.ConcreteLll62TableBlock055.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock056.valid",
+    "Cryptopals.ConcreteLll62TableBlock056.record_count",
+    "Cryptopals.ConcreteLll62TableBlock056.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock057.valid",
+    "Cryptopals.ConcreteLll62TableBlock057.record_count",
+    "Cryptopals.ConcreteLll62TableBlock057.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock058.valid",
+    "Cryptopals.ConcreteLll62TableBlock058.record_count",
+    "Cryptopals.ConcreteLll62TableBlock058.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock059.valid",
+    "Cryptopals.ConcreteLll62TableBlock059.record_count",
+    "Cryptopals.ConcreteLll62TableBlock059.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock060.valid",
+    "Cryptopals.ConcreteLll62TableBlock060.record_count",
+    "Cryptopals.ConcreteLll62TableBlock060.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock061.valid",
+    "Cryptopals.ConcreteLll62TableBlock061.record_count",
+    "Cryptopals.ConcreteLll62TableBlock061.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock062.valid",
+    "Cryptopals.ConcreteLll62TableBlock062.record_count",
+    "Cryptopals.ConcreteLll62TableBlock062.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock063.valid",
+    "Cryptopals.ConcreteLll62TableBlock063.record_count",
+    "Cryptopals.ConcreteLll62TableBlock063.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock064.valid",
+    "Cryptopals.ConcreteLll62TableBlock064.record_count",
+    "Cryptopals.ConcreteLll62TableBlock064.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock065.valid",
+    "Cryptopals.ConcreteLll62TableBlock065.record_count",
+    "Cryptopals.ConcreteLll62TableBlock065.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock066.valid",
+    "Cryptopals.ConcreteLll62TableBlock066.record_count",
+    "Cryptopals.ConcreteLll62TableBlock066.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock067.valid",
+    "Cryptopals.ConcreteLll62TableBlock067.record_count",
+    "Cryptopals.ConcreteLll62TableBlock067.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock068.valid",
+    "Cryptopals.ConcreteLll62TableBlock068.record_count",
+    "Cryptopals.ConcreteLll62TableBlock068.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock069.valid",
+    "Cryptopals.ConcreteLll62TableBlock069.record_count",
+    "Cryptopals.ConcreteLll62TableBlock069.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock070.valid",
+    "Cryptopals.ConcreteLll62TableBlock070.record_count",
+    "Cryptopals.ConcreteLll62TableBlock070.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock071.valid",
+    "Cryptopals.ConcreteLll62TableBlock071.record_count",
+    "Cryptopals.ConcreteLll62TableBlock071.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock072.valid",
+    "Cryptopals.ConcreteLll62TableBlock072.record_count",
+    "Cryptopals.ConcreteLll62TableBlock072.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock073.valid",
+    "Cryptopals.ConcreteLll62TableBlock073.record_count",
+    "Cryptopals.ConcreteLll62TableBlock073.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock074.valid",
+    "Cryptopals.ConcreteLll62TableBlock074.record_count",
+    "Cryptopals.ConcreteLll62TableBlock074.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock075.valid",
+    "Cryptopals.ConcreteLll62TableBlock075.record_count",
+    "Cryptopals.ConcreteLll62TableBlock075.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock076.valid",
+    "Cryptopals.ConcreteLll62TableBlock076.record_count",
+    "Cryptopals.ConcreteLll62TableBlock076.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock077.valid",
+    "Cryptopals.ConcreteLll62TableBlock077.record_count",
+    "Cryptopals.ConcreteLll62TableBlock077.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock078.valid",
+    "Cryptopals.ConcreteLll62TableBlock078.record_count",
+    "Cryptopals.ConcreteLll62TableBlock078.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock079.valid",
+    "Cryptopals.ConcreteLll62TableBlock079.record_count",
+    "Cryptopals.ConcreteLll62TableBlock079.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock080.valid",
+    "Cryptopals.ConcreteLll62TableBlock080.record_count",
+    "Cryptopals.ConcreteLll62TableBlock080.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock081.valid",
+    "Cryptopals.ConcreteLll62TableBlock081.record_count",
+    "Cryptopals.ConcreteLll62TableBlock081.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock082.valid",
+    "Cryptopals.ConcreteLll62TableBlock082.record_count",
+    "Cryptopals.ConcreteLll62TableBlock082.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock083.valid",
+    "Cryptopals.ConcreteLll62TableBlock083.record_count",
+    "Cryptopals.ConcreteLll62TableBlock083.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock084.valid",
+    "Cryptopals.ConcreteLll62TableBlock084.record_count",
+    "Cryptopals.ConcreteLll62TableBlock084.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock085.valid",
+    "Cryptopals.ConcreteLll62TableBlock085.record_count",
+    "Cryptopals.ConcreteLll62TableBlock085.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock086.valid",
+    "Cryptopals.ConcreteLll62TableBlock086.record_count",
+    "Cryptopals.ConcreteLll62TableBlock086.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock087.valid",
+    "Cryptopals.ConcreteLll62TableBlock087.record_count",
+    "Cryptopals.ConcreteLll62TableBlock087.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock088.valid",
+    "Cryptopals.ConcreteLll62TableBlock088.record_count",
+    "Cryptopals.ConcreteLll62TableBlock088.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock089.valid",
+    "Cryptopals.ConcreteLll62TableBlock089.record_count",
+    "Cryptopals.ConcreteLll62TableBlock089.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock090.valid",
+    "Cryptopals.ConcreteLll62TableBlock090.record_count",
+    "Cryptopals.ConcreteLll62TableBlock090.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock091.valid",
+    "Cryptopals.ConcreteLll62TableBlock091.record_count",
+    "Cryptopals.ConcreteLll62TableBlock091.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock092.valid",
+    "Cryptopals.ConcreteLll62TableBlock092.record_count",
+    "Cryptopals.ConcreteLll62TableBlock092.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock093.valid",
+    "Cryptopals.ConcreteLll62TableBlock093.record_count",
+    "Cryptopals.ConcreteLll62TableBlock093.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock094.valid",
+    "Cryptopals.ConcreteLll62TableBlock094.record_count",
+    "Cryptopals.ConcreteLll62TableBlock094.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock095.valid",
+    "Cryptopals.ConcreteLll62TableBlock095.record_count",
+    "Cryptopals.ConcreteLll62TableBlock095.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock096.valid",
+    "Cryptopals.ConcreteLll62TableBlock096.record_count",
+    "Cryptopals.ConcreteLll62TableBlock096.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock097.valid",
+    "Cryptopals.ConcreteLll62TableBlock097.record_count",
+    "Cryptopals.ConcreteLll62TableBlock097.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock098.valid",
+    "Cryptopals.ConcreteLll62TableBlock098.record_count",
+    "Cryptopals.ConcreteLll62TableBlock098.operation_count",
+    "Cryptopals.ConcreteLll62TableBlock099.valid",
+    "Cryptopals.ConcreteLll62TableBlock099.record_count",
+    "Cryptopals.ConcreteLll62TableBlock099.operation_count"
   ],
   "axiomDependencies": {
     "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
@@ -6443,8 +7116,1634 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.mask_below": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.triangular_mask": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.mask_reduce": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.mask_exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.freeze_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.project_reduce": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.project_exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.project_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.project_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.project_round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllDecisionTables62.round_lifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.follow_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.follow_composes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.follow_lifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.full_source_accepts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.equal_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.certificate_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.certificate_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.certificate_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableSegments62.certified_full_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllCompleteReadout62.signed_readout": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllCompleteReadout62.source_direction_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllCompleteReadout62.source_finite_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllCompleteReadout62.source_finite_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.operation_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.receipt_eq": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_accepts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_iteration_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.matches_receipt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_output": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62NumericalCertificate.source_row_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62ReceiptBridge00.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge01.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge02.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge03.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge04.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge05.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge06.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge07.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge08.receipt_equal": [],
+    "Cryptopals.ConcreteLll62ReceiptBridge09.receipt_equal": [],
+    "Cryptopals.LllRawReceiptComposition62.split_join": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup09.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup09.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup09.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup09.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup08.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup08.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup08.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup08.operation_count": [],
+    "Cryptopals.LllPlanarReadout62.vertical_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPlanarReadout62.positive_readout": [
+      "propext"
+    ],
+    "Cryptopals.LllPlanarReadout62.negative_readout": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPlanarReadout62.guarded_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPlanarReadout62.guarded_canonical_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup07.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup07.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup07.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup07.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup06.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup06.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup06.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup06.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup05.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup05.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup05.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup05.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup03.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup03.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup03.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup03.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup04.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup04.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup04.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup04.operation_count": [],
+    "Cryptopals.LllPrefixExposure62.zero_member": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.prefix_member_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.prefix_member_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.prefix_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.prefix_saturated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.outside_prefix_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.source_prefix_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.source_prefix_exposed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPrefixExposure62.source_prefix_from_orthogonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup02.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup02.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup02.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup02.operation_count": [],
+    "Cryptopals.LllTableComposition62.raw_append": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllTableComposition62.accepted_iteration_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup00.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup00.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup00.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup00.operation_count": [],
+    "Cryptopals.ConcreteLll62TableGroup01.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup01.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup01.emitted_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableGroup01.operation_count": [],
+    "Cryptopals.ConcreteLll62InitialCertificate.initial_tables": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62InitialCertificate.source_initial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.diagonal_dot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.diagonal_combination": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.axis_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.matrix_expansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.reference_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllScaledBasisTables62.source_tables": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62InitialTables.input_layout": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62InitialTables.source_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock000.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock000.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock000.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock001.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock001.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock001.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock002.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock002.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock002.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock003.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock003.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock003.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock004.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock004.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock004.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock005.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock005.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock005.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock006.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock006.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock006.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock007.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock007.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock007.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock008.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock008.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock008.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock009.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock009.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock009.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock010.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock010.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock010.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock011.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock011.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock011.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock012.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock012.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock012.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock013.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock013.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock013.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock014.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock014.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock014.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock015.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock015.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock015.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock016.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock016.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock016.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock017.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock017.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock017.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock018.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock018.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock018.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock019.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock019.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock019.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock020.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock020.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock020.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock021.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock021.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock021.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock022.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock022.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock022.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock023.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock023.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock023.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock024.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock024.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock024.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock025.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock025.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock025.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock026.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock026.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock026.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock027.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock027.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock027.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock028.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock028.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock028.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock029.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock029.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock029.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock030.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock030.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock030.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock031.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock031.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock031.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock032.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock032.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock032.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock033.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock033.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock033.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock034.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock034.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock034.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock035.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock035.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock035.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock036.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock036.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock036.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock037.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock037.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock037.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock038.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock038.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock038.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock039.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock039.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock039.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock040.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock040.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock040.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock041.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock041.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock041.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock042.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock042.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock042.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock043.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock043.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock043.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock044.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock044.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock044.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock045.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock045.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock045.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock046.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock046.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock046.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock047.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock047.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock047.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock048.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock048.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock048.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock049.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock049.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock049.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock050.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock050.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock050.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock051.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock051.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock051.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock052.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock052.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock052.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock053.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock053.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock053.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock054.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock054.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock054.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock055.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock055.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock055.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock056.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock056.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock056.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock057.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock057.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock057.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock058.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock058.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock058.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock059.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock059.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock059.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock060.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock060.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock060.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock061.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock061.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock061.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock062.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock062.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock062.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock063.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock063.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock063.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock064.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock064.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock064.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock065.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock065.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock065.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock066.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock066.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock066.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock067.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock067.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock067.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock068.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock068.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock068.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock069.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock069.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock069.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock070.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock070.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock070.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock071.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock071.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock071.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock072.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock072.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock072.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock073.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock073.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock073.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock074.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock074.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock074.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock075.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock075.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock075.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock076.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock076.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock076.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock077.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock077.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock077.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock078.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock078.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock078.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock079.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock079.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock079.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock080.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock080.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock080.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock081.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock081.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock081.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock082.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock082.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock082.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock083.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock083.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock083.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock084.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock084.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock084.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock085.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock085.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock085.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock086.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock086.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock086.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock087.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock087.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock087.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock088.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock088.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock088.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock089.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock089.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock089.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock090.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock090.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock090.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock091.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock091.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock091.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock092.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock092.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock092.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock093.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock093.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock093.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock094.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock094.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock094.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock095.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock095.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock095.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock096.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock096.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock096.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock097.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock097.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock097.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock098.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock098.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock098.operation_count": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock099.valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock099.record_count": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62TableBlock099.operation_count": [
+      "Quot.sound",
+      "propext"
     ]
   },
-  "focusedConfigurationSha256": "e44005e90f03cf6e81d0c95a081e807700f89d223ad41d37e572951777e2c013",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition and a justified actual extraction domain remain separate obligations. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. No complete published decision schedule is asserted to pass this guard. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "28ae8f7d78538db71e1456962b782755f678da4eca0add0a012d8d5cf7d90a74",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. No cryptographic distribution, protocol execution or physical resource claim."
 }

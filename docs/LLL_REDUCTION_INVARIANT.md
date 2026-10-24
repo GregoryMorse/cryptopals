@@ -1,5 +1,13 @@
 # Global LLL state and processed-prefix preservation
 
+Current status (2026-10-24): **M06's stated mathematical scope is closed**.
+The complete published execution and the finite-domain readout theorem
+pass the [bounded certificate gate](LLL_BOUNDED_CERTIFICATE.md). The combined
+audit passes 1,440 exact endpoints over 695 local modules at 2 GiB.
+The detailed remaining-work lists below retain the earlier checkpoint's
+ordering; those M06 mathematical steps are now discharged. Mixed parent
+challenge and cryptographic sampling claims remain separate.
+
 This is the next mathematical part of M06 after
 [complete guarded Gram–Schmidt initialization](LLL_GRAM_SCHMIDT.md).
 It proves the full source update/iteration invariants for arbitrary finite
@@ -10,8 +18,8 @@ The exact published branch certificate and justified exposure scope remain open.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **1,029 exact endpoints**, Lake freshness across **433 local
-dependency modules**, and all **440 pinned input hashes**. Only `propext`,
+gate passes **1,440 exact endpoints**, Lake freshness across **695 local
+dependency modules**, and all **702 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -109,11 +117,12 @@ a meaningful direction gap and audits the stronger all-vector gap
 as impossible from dimension six. The following
 [87-endpoint decision checkpoint](LLL_DECISION_TRACE.md) proves complete
 checked traces, exact source/array replay and general receipt composition.
-Its full published numerical certificate remains open. It also disproves
+Its full published numerical certificate is now closed by the
+[bounded construction](LLL_BOUNDED_CERTIFICATE.md). It also disproves
 the meaningful first-vector direction gap for the fixed target; preserve
 its certified row-one correspondence instead.
 
-Remaining:
+Original remaining work (now completed for the stated M06 mathematics):
 
 1. **Published execution.** Fresh used-table/reducedness correspondence
    and the guarded finite source checker are now proved. Certify all reached

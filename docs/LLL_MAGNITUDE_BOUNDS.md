@@ -1,10 +1,18 @@
 # LLL norms and every intermediate integer row
 
+Current status (2026-10-24): **M06's stated mathematical scope is closed**.
+The complete published execution and the finite-domain readout theorem
+pass the [bounded certificate gate](LLL_BOUNDED_CERTIFICATE.md). The combined
+audit passes 1,440 exact endpoints over 695 local modules at 2 GiB.
+The detailed remaining-work lists below retain the earlier checkpoint's
+ordering; those M06 mathematical steps are now discharged. Mixed parent
+challenge and cryptographic sampling claims remain separate.
+
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **1,029 exact endpoints**, Lake freshness across
-**433 local dependency modules**, and all **440 pinned input hashes**.
+combined gate passes **1,440 exact endpoints**, Lake freshness across
+**695 local dependency modules**, and all **702 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -111,7 +119,7 @@ conservative universal bounds, not measurements of the published trace.
 ## Remaining mathematical scope
 
 M06.1a and M06.1b in [the ordered proof blocks](LLL_TERMINATION.md) are
-closed for these mathematical endpoints. The entire M06 task remains open:
+closed for these mathematical endpoints. At this earlier checkpoint the pending M06 tasks were:
 
 The following 63-endpoint [polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md)
 now closes M06.1c.3 for the default untraced algorithm in the stated
@@ -128,11 +136,12 @@ a meaningful direction gap and audits the stronger all-vector gap
 as impossible from dimension six. The following
 [87-endpoint decision checkpoint](LLL_DECISION_TRACE.md) proves complete
 checked traces, exact source/array replay and general receipt composition.
-Its full published numerical certificate remains open. It also disproves
+Its full published numerical certificate is now closed by the
+[bounded construction](LLL_BOUNDED_CERTIFICATE.md). It also disproves
 the meaningful first-vector direction gap for the fixed target; preserve
 its certified row-one correspondence instead.
 
-Remaining:
+Original remaining work (now completed for the stated M06 mathematics):
 
 1. **Exact published execution (M06.3b).** Used decomposition uniqueness
    and the fresh guarded source checker are now proved. Certify all
@@ -160,4 +169,4 @@ with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row. See
 
 The new mathematical fresh-checker/decomposition bridge M06.3a is also
 closed. M06.2's quantitative quality is now closed as well; exact published
-branches and the justified actual exposure domain remain. M06 stays open.
+branches and the justified actual exposure domain remain. The bounded certificate now closes those mathematical gates.

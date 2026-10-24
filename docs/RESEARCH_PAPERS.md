@@ -3120,8 +3120,9 @@ preservation and product/Hermite bounds against the original input Gram
 determinant. Actual computed output and published instances are composed
 with the prior program-work theorem. The applicable LLL reduction/quality
 mathematics at the implemented parameter is closed. The connection to
-the exact published receipt and the justified actual hidden-vector
-exposure domain remain separate open challenge obligations.
+the exact published receipt is now proved by bounded numerical
+certificates. Actual readout under a finite geometric certificate is also
+proved; fresh-data exposure/distribution and protocol claims remain separate.
 
 A premise audit also proves that the stronger gap excluding only zero
 and the two signs is impossible from dimension six, since the doubled
@@ -3133,15 +3134,21 @@ is not attributed as a paper erratum. Another 87 endpoints prove the
 complete decision checker, unique source execution/counts, source-generated
 accepting traces and exact sparse/array replay. A single Boolean guard
 composes an accepted numerical schedule with the existing certified
-row-one receipt. The complete proposed schedule remains unproved: its
-monolithic 2 GiB attempt failed after 61 seconds.
+row-one receipt. The complete schedule is now certified: 100 numerical
+blocks, bounded stage correspondences and structural composition prove
+all 9,966 rounds, the 15,417-operation receipt and actual source row one.
+Every new target and the aggregate proof use 2 GiB. The earlier failed
+monolithic probes are historical and superseded. Four further endpoints
+compose the actual reducer with a finite orthogonal exposure certificate
+and sign-correct modular readout. No arbitrary-data sampling law is inferred.
 
 The fixed target's meaningful direction gap is now also disproved. Its
 lattice contains the vector with only coordinate 20 equal to -q, with
 squared norm q^2; the target's final coordinate is q, and that shorter
 vector is outside its direction. The exact row-one certificate, rather
 than an assumed first-vector gap, is the required fixed-data route. See
-[the decision scope and remaining numerical gate](LLL_DECISION_TRACE.md),
+[the decision scope](LLL_DECISION_TRACE.md),
+[the complete numerical and finite-domain readout certificate](LLL_BOUNDED_CERTIFICATE.md),
 [the exact quality scope](LLL_QUALITY.md),
 [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
 and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by

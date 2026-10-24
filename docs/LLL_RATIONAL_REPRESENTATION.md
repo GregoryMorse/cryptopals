@@ -1,10 +1,18 @@
 # LLL rational representations and fresh checking
 
+Current status (2026-10-24): **M06's stated mathematical scope is closed**.
+The complete published execution and the finite-domain readout theorem
+pass the [bounded certificate gate](LLL_BOUNDED_CERTIFICATE.md). The combined
+audit passes 1,440 exact endpoints over 695 local modules at 2 GiB.
+The detailed remaining-work lists below retain the earlier checkpoint's
+ordering; those M06 mathematical steps are now discharged. Mixed parent
+challenge and cryptographic sampling claims remain separate.
+
 This continues [the norm and integer-magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md).
 Ten source/audit pairs add 89 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined gate passes **1,029 exact endpoints**, Lake freshness across
-**433 local dependency modules**, and all **440 pinned input hashes**.
+combined gate passes **1,440 exact endpoints**, Lake freshness across
+**695 local dependency modules**, and all **702 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -132,11 +140,12 @@ a meaningful direction gap and audits the stronger all-vector gap
 as impossible from dimension six. The following
 [87-endpoint decision checkpoint](LLL_DECISION_TRACE.md) proves complete
 checked traces, exact source/array replay and general receipt composition.
-Its full published numerical certificate remains open. It also disproves
+Its full published numerical certificate is now closed by the
+[bounded construction](LLL_BOUNDED_CERTIFICATE.md). It also disproves
 the meaningful first-vector direction gap for the fixed target; preserve
 its certified row-one correspondence instead.
 
-Remaining:
+Original remaining work (now completed for the stated M06 mathematics):
 
 1. **Exact published branches, M06.3b.** Identify every reached rounding
    and Lovasz decision with the fixed row receipt, including zero skips and

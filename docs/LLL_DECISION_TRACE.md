@@ -2,14 +2,17 @@
 
 Eight source/audit pairs add **87** endpoints. All mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-gate passes **1,029 exact endpoints**, Lake freshness across **433 local
-modules**, and all **440 pinned input hashes**. Only `propext`, `Quot.sound`
+gate now passes **1,440 exact endpoints**, Lake freshness across **695 local
+modules**, and all **702 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. Focused targets and the combined query use
 2 GiB; retained dependency caps are unchanged. Source checkpoint: `4c3a69a`.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 **M06.3b.1's general mathematical checker and composition are closed.
-M06.3b.2's full published numerical certificate remains open.**
+M06.3b.2's full published numerical certificate is closed.**
+The [bounded construction and exact domain](LLL_BOUNDED_CERTIFICATE.md)
+prove the actual 9,966-round output, operation receipt and row-one target
+at 2 GiB, plus a general finite-certificate readout theorem.
 This continues [LLL basis quality](LLL_QUALITY.md). It concerns exact
 arithmetic execution and lattice geometry.
 
@@ -73,18 +76,17 @@ row-one witness. No proposed successful output is part of this guard.
 An untrusted local mathematical generator proposes 9,966 rounds, 106,380
 rounding decisions, 95,956 zero decisions and 4,993 swaps. Its 15,417 emitted
 operations and complete final integer matrix match the pinned receipt.
-**This is generation/runtime evidence, not a completed Lean certificate.**
-The proposal remains under ignored research outputs until the full guard
-is kernel checked. No generated file alone closes M06.3b.2.
+The complete bounded Lean certificate now checks those decisions and
+the operation-stage correspondence, deriving the actual source output
+and its row-one witness. Generation alone is not the proof. Reproduce
+the checked sources and audit using the commands in the
+[bounded proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-Reproduce the proposal with
-`python scripts/generate_lll_decision_certificate.py`. The bounded
-monolithic attempt used a 120-second deadline and 2,048 MiB limit; it
+The historical monolithic attempt used a 120-second deadline and 2,048 MiB limit; it
 failed with Lean's interpreter memory exception after **61.105 seconds**.
 The [numerical-gate status receipt](benchmarks/lll-decision-certificate-status.json)
-pins the generator, manual arithmetic, input receipt, checker and proposed
-Lean-source hash. It explicitly records failure to obtain a full numerical
-certificate. Do not repeat that monolithic attempt unchanged.
+retains the original failed probe and now records the passing bounded
+construction, final source hash and expanded mathematical audit. Do not repeat that monolithic attempt unchanged.
 
 The symbolic wrappers keep concrete trace values opaque where needed.
 Early proof terms caused Lean to evaluate the entire concrete loop while
@@ -113,17 +115,14 @@ dataset. The existing witness is at row 1, and exact decision/receipt
 composition preserves that fact. This is a proof-premise correction,
 not an attributed research-paper erratum.
 
-## Remaining order
+## Completed numerical gate and next order
 
-1. M06.3b.2: kernel-check the full proposed numerical schedule, with
-   bounded chunks or another justified certificate representation if a
-   monolithic evaluation exceeds the compiler limit. The general checker
-   and final row-receipt composition are proved already.
-2. State the wider extraction-success domain precisely. Arbitrary input
-   needs a justified condition; the fixed target cannot use the first-
-   vector direction gap disproved here.
-3. Continue to M07 polynomial-factorization loops and then the remaining
-   binary linear-algebra tasks in [the mathematical queue](MATHEMATICAL_GAPS.md).
+The full schedule, initial-source equality, bounded segment endpoints,
+exact operation-stage correspondence and final source composition now pass.
+The general wider readout theorem has an explicit, proved finite geometric
+domain. See [the complete proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-M06 and mixed parent rows 25–26 remain open. This focused checkpoint makes
-no repository-wide release claim.
+M06's stated mathematical scope is closed. Continue to M07's polynomial
+factorization loops, then the remaining binary linear-algebra tasks in
+[the mathematics queue](MATHEMATICAL_GAPS.md). Mixed parent challenge rows
+and the repository-wide release audit remain separate.

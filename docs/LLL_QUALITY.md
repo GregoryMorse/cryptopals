@@ -3,8 +3,8 @@
 This continues [the polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md).
 Thirteen source/audit pairs add **101** exact endpoints. Every mathematical
 body compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The combined gate passes **1,029 exact endpoints**, Lake freshness across
-**433 local dependency modules**, and all **440 pinned input hashes**.
+The combined gate passes **1,440 exact endpoints**, Lake freshness across
+**695 local dependency modules**, and all **702 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoints: `f8d6e74` and `b4e6a14`. See the
@@ -157,18 +157,17 @@ The existing certified fixed replay places its specified witness in
 The exact-execution gate must preserve that row/extractor correspondence;
 it must not substitute a claim that this witness is the first vector.
 
-## Remaining mathematical gates
+## Completed mathematical scope
 
-M06.1's stated elementary bit-work model and M06.2's basis-quality
-mathematics are complete; M06.3a's certified integer row receipt was
-already complete. M06.3b.1's complete decision checker, generated source
-trace and exact sparse/array/receipt composition are now proved; see
-[the decision scope](LLL_DECISION_TRACE.md). M06.3b.2 must still kernel-
-check the full published numerical schedule. The extraction domain also needs a justified certificate or an
-accurately restricted statement; an explicit conditional theorem alone
-does not establish success on arbitrary data.
+M06.1's stated elementary bit work, M06.2's basis quality and M06.3's exact
+published execution are closed. The full numerical certificate identifies
+the actual returned matrix, 9,966 rounds and row-one target at 2 GiB.
+The general readout theorem uses a proved finite orthogonal separation
+certificate, including sign orientation and canonical modular output.
+The fixed witness uses its separate exact certificate, since its
+first-vector direction gap is false.
 
-M06 and mixed parent rows 25–26 remain open. M07 follows these gates in
-the ordered [mathematics queue](MATHEMATICAL_GAPS.md). Protocol behavior,
-cryptographic distributions, operational failure accounting and the
-repository-wide release audit remain separately delegated.
+See [the numerical and precise-domain proof map](LLL_BOUNDED_CERTIFICATE.md).
+M07's factorization loops are next in [the mathematics queue](MATHEMATICAL_GAPS.md).
+Protocol behavior, fresh cryptographic distribution laws, operational
+failure accounting and the repository-wide release audit remain delegated.

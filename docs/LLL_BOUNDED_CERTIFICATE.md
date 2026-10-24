@@ -6,7 +6,11 @@ diagnostics on Lean 4.35.0-rc3 at `-M 2048`. It checks **9,966 rounds**,
 **106,380 decisions** and the exact **15,417-operation** receipt. The
 actual total source reducer returns the certified integer matrix, takes
 exactly 9,966 iterations, and has the specified target in **row 1**.
-The expanded combined axiom/freshness audit is pending at this checkpoint.
+The expanded gate passes **1,440 exact endpoints**, Lake freshness across
+**695 local modules**, and all **702 pinned input hashes**. Only
+`propext`, `Quot.sound` and `Classical.choice` occur. Every new source/
+audit target and the combined query use `-M 2048`; retained dependency
+caps are unchanged. See [the exact receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Result |
 |---|---:|---|
@@ -87,8 +91,8 @@ calculation or definitional comparison is needed.
 Earlier monolithic round checking failed at 2 GiB. A later whole-receipt
 comparison also exceeded both 2 and 3 GiB. Those probes are stopped and
 superseded by the bounded construction; the final proof uses 2 GiB.
-Numerical M06.3b.2 is closed in source. Wider extraction success and the
-mixed parent challenge obligations are separate.
+Numerical M06.3b.2 is closed. M06.3c's finite geometric domain is proved
+below; fresh-data sampling laws and mixed parent obligations remain separate.
 
 ## Source initialization and wider-domain mathematics
 
