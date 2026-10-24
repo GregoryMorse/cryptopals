@@ -3,8 +3,8 @@
 This continues [the polynomial-work checkpoint](LLL_POLYNOMIAL_WORK.md).
 Thirteen source/audit pairs add **101** exact endpoints. Every mathematical
 body compiles on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics.
-The combined gate passes **942 exact endpoints**, Lake freshness across
-**417 local dependency modules**, and all **424 pinned input hashes**.
+The combined gate passes **1,029 exact endpoints**, Lake freshness across
+**433 local dependency modules**, and all **440 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoints: `f8d6e74` and `b4e6a14`. See the
@@ -145,7 +145,12 @@ A valid reference basis with target as its first row and sufficiently
 large remaining orthogonal squared norms gives a finite sufficient
 certificate for that gap. **No theorem here asserts that the actual
 challenge data satisfies the certificate or gap.** Nor is the sign resolved
-by this geometric result alone.
+by this geometric result alone. The subsequent
+[decision-trace checkpoint](LLL_DECISION_TRACE.md) proves a stronger fixed-
+input obstruction: this specified witness does **not** satisfy the
+meaningful direction gap either. A shorter vector in its original lattice
+lies outside all its integer multiples. The conditional theorem remains
+useful on inputs meeting its premise; it cannot certify this fixed target.
 
 The existing certified fixed replay places its specified witness in
 **row 1**, as recorded by `ConcreteLll62Result.receipt_witness_row`.
@@ -156,9 +161,10 @@ it must not substitute a claim that this witness is the first vector.
 
 M06.1's stated elementary bit-work model and M06.2's basis-quality
 mathematics are complete; M06.3a's certified integer row receipt was
-already complete. Next is M06.3b: connect exact published rounding and
-Lovasz decisions, including zero skips and forward transitions, to that
-receipt. The extraction domain also needs a justified certificate or an
+already complete. M06.3b.1's complete decision checker, generated source
+trace and exact sparse/array/receipt composition are now proved; see
+[the decision scope](LLL_DECISION_TRACE.md). M06.3b.2 must still kernel-
+check the full published numerical schedule. The extraction domain also needs a justified certificate or an
 accurately restricted statement; an explicit conditional theorem alone
 does not establish success on arbitrary data.
 

@@ -2,12 +2,14 @@
 
 Eight source/audit pairs add **87** endpoints. All mathematical bodies
 compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined audit is pending at this source checkpoint; its previous completed
-receipt has 942 endpoints. Source compilation alone is not an axiom-audit
-receipt.
+gate passes **1,029 exact endpoints**, Lake freshness across **433 local
+modules**, and all **440 pinned input hashes**. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. Focused targets and the combined query use
+2 GiB; retained dependency caps are unchanged. Source checkpoint: `4c3a69a`.
+See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
-**M06.3b.1's general mathematical checker and composition are complete in
-source. M06.3b.2's full published numerical certificate remains open.**
+**M06.3b.1's general mathematical checker and composition are closed.
+M06.3b.2's full published numerical certificate remains open.**
 This continues [LLL basis quality](LLL_QUALITY.md). It concerns exact
 arithmetic execution and lattice geometry.
 
@@ -74,6 +76,15 @@ operations and complete final integer matrix match the pinned receipt.
 **This is generation/runtime evidence, not a completed Lean certificate.**
 The proposal remains under ignored research outputs until the full guard
 is kernel checked. No generated file alone closes M06.3b.2.
+
+Reproduce the proposal with
+`python scripts/generate_lll_decision_certificate.py`. The bounded
+monolithic attempt used a 120-second deadline and 2,048 MiB limit; it
+failed with Lean's interpreter memory exception after **61.105 seconds**.
+The [numerical-gate status receipt](benchmarks/lll-decision-certificate-status.json)
+pins the generator, manual arithmetic, input receipt, checker and proposed
+Lean-source hash. It explicitly records failure to obtain a full numerical
+certificate. Do not repeat that monolithic attempt unchanged.
 
 The symbolic wrappers keep concrete trace values opaque where needed.
 Early proof terms caused Lean to evaluate the entire concrete loop while

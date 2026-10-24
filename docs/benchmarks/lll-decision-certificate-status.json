@@ -1,0 +1,39 @@
+{
+  "recordedAtUtc": "2026-10-24T16:32:33.678679+00:00",
+  "passed": false,
+  "status": "full-numerical-kernel-certificate-open",
+  "generationPassed": true,
+  "generationRoute": "manual rational normalization",
+  "sourceSha256": {
+    "scripts/generate_lll_decision_certificate.py": "6c409528a60369798e9316b1dc8ffec3acd8df9db9b9237e051c9e01e3e21fd5",
+    "Python/Set8/lattice.py": "d39d0b5ed8b88d79714a9537dfd066b63a72f4c6ab4b46a572a8816fda0212da",
+    "Python/Set8/rational.py": "99ee44c6a843ac8f637849b45f9132d8bde8899b054886b1a6c1fc657725a114",
+    "docs/benchmarks/lll62-trace.json": "659a8eca72edc787c110a7837f0e7687fcbb5856870e4c96ecf758b8141b72b9",
+    "lean/ConcreteLll62DecisionTrace.lean": "8dfa9c892d3f1f0ff610f50b1a0b0664fae03ad4ef62673f52ebd31833e5ed9b",
+    "lean/ConcreteLll62DirectionObstruction.lean": "372fedd4e0730cae5d68a4a4243946fc21a8eea465e4d0c620e683d3cf7933be",
+    "lean/LllTraceVerification62.lean": "c04cbe1ff31498e377dd797d399f7e1969c335191fccb36eefc7629bf197cee3",
+    "lean/LllTraceArrayBridge62.lean": "ca7176dc3523e00cc20f33593a333e64580683c7ae973203d70d337cef93c815"
+  },
+  "proposal": {
+    "status": "proposed-not-kernel-certified",
+    "receiptSha256": "659a8eca72edc787c110a7837f0e7687fcbb5856870e4c96ecf758b8141b72b9",
+    "rounds": 9966,
+    "decisions": 106380,
+    "zeroDecisions": 95956,
+    "swaps": 4993,
+    "sparseInstructions": 15417,
+    "seconds": 7.659
+  },
+  "monolithicProbe": {
+    "sourceSha256": "bac5edb35dc588ede130225053742177945659d64274950aae1fb28923c6fd2e",
+    "memoryCapMiB": 2048,
+    "timeoutSeconds": 120,
+    "passed": false,
+    "exitCode": 3221226505,
+    "status": "failed",
+    "diagnosticLines": 2,
+    "seconds": 61.105
+  },
+  "diagnostic": "Lean interpreter memory_exception at the 2048 MiB limit; no certificate was obtained",
+  "scope": "The generated complete decisions emit exactly the pinned 15417 sparse operations and final integer matrix. The full 9966-round guard is not kernel certified. Its monolithic probe failed after 61.105 seconds; do not repeat it unchanged or treat this status receipt as a passing mathematical proof. The separately audited general checker/composition endpoints are not affected."
+}

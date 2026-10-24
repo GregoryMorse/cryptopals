@@ -10,8 +10,8 @@ The exact published branch certificate and justified exposure scope remain open.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **942 exact endpoints**, Lake freshness across **417 local
-dependency modules**, and all **424 pinned input hashes**. Only `propext`,
+gate passes **1,029 exact endpoints**, Lake freshness across **433 local
+dependency modules**, and all **440 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -106,7 +106,12 @@ M06.2: all-row and first-vector approximation, attained squared
 successive minima over real radii, and product/Hermite bounds against
 the original input Gram determinant. It also proves both signs under
 a meaningful direction gap and audits the stronger all-vector gap
-as impossible from dimension six. The actual-data gap remains unproved.
+as impossible from dimension six. The following
+[87-endpoint decision checkpoint](LLL_DECISION_TRACE.md) proves complete
+checked traces, exact source/array replay and general receipt composition.
+Its full published numerical certificate remains open. It also disproves
+the meaningful first-vector direction gap for the fixed target; preserve
+its certified row-one correspondence instead.
 
 Remaining:
 

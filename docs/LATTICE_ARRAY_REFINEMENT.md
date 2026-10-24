@@ -24,7 +24,7 @@ all 15,417 row operations in a new proof.
 
 Both modules compile under `-M 2048`. Their exact axiom audits and source
 freshness first passed in the 165-endpoint/234-local-module mathematics
-gate and now pass in its expanded 942-endpoint/417-local-module gate,
+gate and now pass in its expanded 1,029-endpoint/433-local-module gate,
 with only standard foundational axioms. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -32,7 +32,7 @@ The next mathematical checkpoint adds source proofs for rational
 normalization, exact rounding, finite dot/projection loops and all local
 Gram–Schmidt size/swap formulas. See
 [the 67-endpoint proof map and runtime receipt](LLL_RATIONAL_ARITHMETIC.md).
-All 67 endpoints pass in the expanded 942-endpoint/417-module audit,
+All 67 endpoints pass in the expanded 1,029-endpoint/433-module audit,
 with focused source/audit targets and the combined query capped at 2 GiB.
 Another 61 audited endpoints now prove the complete finite Gram–Schmidt
 initialization, including its actual tables, positive residuals, all
@@ -54,7 +54,12 @@ M06.2: all-row and first-vector approximation, attained squared
 successive minima over real radii, and product/Hermite bounds against
 the original input Gram determinant. It also proves both signs under
 a meaningful direction gap and audits the stronger all-vector gap
-as impossible from dimension six. The actual-data gap remains unproved.
+as impossible from dimension six. Another 87 endpoints prove complete
+checked decisions, generated accepting traces and exact sparse/array
+replay. The general final receipt composition is proved; its full
+published numerical certificate remains open. The fixed target's
+meaningful first-vector direction gap is disproved by a shorter vector
+in its original lattice. See [the decision scope](LLL_DECISION_TRACE.md).
 
 Complete recorded branch decisions and justified actual exposure remain open.
 The initial basis identity and the

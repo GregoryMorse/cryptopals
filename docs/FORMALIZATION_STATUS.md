@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-942 exact axiom queries and Lake freshness across 417 local dependency
+1,029 exact axiom queries and Lake freshness across 433 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -35,17 +35,23 @@ Another 101 prove actual-output first/all-row quality, attained squared
 successive minima over real radii, volume preservation and product/Hermite
 bounds against the original input determinant. Relative basis primitivity
 gives both signs under a meaningful direction gap; the stronger all-vector
-gap is proved impossible in dimensions at least six.
+gap is proved impossible in dimensions at least six. Another 87 prove
+complete decision checking, unique execution/counts, source-generated
+accepting schedules and exact sparse/array replay. Eighteen kernel
+controls pass. The fixed target's meaningful direction gap is disproved
+by a shorter lattice vector outside its direction.
 See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
 partial. M06.1's mathematical magnitude/representation/bit-work subgates
 are closed for the default untraced algorithm and stated elementary model.
-M06.2's basis-quality mathematics is closed. Remaining, in order: exact
-published branches (M06.3b), then justified actual exposure scope.
+M06.2's basis quality and M06.3b.1's general checked-trace/receipt
+composition are closed. Remaining: M06.3b.2's full published numerical
+guard certificate, then the justified wider extraction scope. The
+monolithic 2 GiB probe failed after 61 seconds; it is not a proof receipt.
 All four host routes also reproduce the complete published matrix trace.
-See [the quality scope and next obligations](LLL_QUALITY.md).
+See [the exact decision-certificate gate](LLL_DECISION_TRACE.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 

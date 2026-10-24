@@ -1,5 +1,57 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: complete checked LLL decisions and array replay, 87 new endpoints
+
+Eight source/audit pairs close M06.3b.1's general mathematical checker and
+composition. Every descending index and nearest integer is checked,
+including zero decisions and both half signs. Full rounds enforce the
+actual Lovasz branch and forward/swap index move. Complete acceptance
+identifies the unique source execution, exact final state and iteration
+count, rejecting unfinished schedules and extra rounds.
+
+The source computes an accepting complete trace by its original decreasing
+measure, without a supplied schedule. Sparse replay filters zeros and
+equals the full source state. The array bridge identifies exact nested-
+array rows, handling the reversed swap-constructor order by symmetry.
+Sparse instructions number at most rows times iterations. Published
+ceilings are 30,008,221 rounds and 660,180,862 operations; these are proved
+bounds, not measured counts. Eighteen small kernel controls cover valid
+and malformed complete schedules, output rows and iteration count.
+
+A fixed-input geometric audit finds an additional obstruction. The
+original lattice contains the vector with -q in coordinate 20 and zeros
+elsewhere. It has squared length q^2, while the specified witness's last
+coordinate is q. This shorter vector is outside its integer-multiple
+direction, so even the meaningful first-vector direction gap is false
+for this target. Preserve the certified row-one correspondence; do not
+assume that gap for the fixed dataset. This corrects our proof premise,
+not an attributed research-paper erratum.
+
+One executable Boolean guard combines complete schedule acceptance with
+equality of emitted operations to the existing receipt. Its success gives
+the actual source output and row-one witness. The untrusted manual-rational
+generator proposes 9,966 rounds, 106,380 rounding choices, 95,956 zeros and
+4,993 swaps; every emitted operation and final matrix matches the pinned
+15,417-operation receipt. The monolithic kernel attempt exceeded its
+2,048 MiB limit after 61.105 seconds, within a 120-second deadline. It is
+stopped and supplies no certificate. The proposal generator and explicit
+failed-gate status are committed for reproducibility; generated data is
+kept under ignored research outputs.
+
+All 87 mathematical bodies compile with zero diagnostics at -M 2048.
+The expanded gate passes **1,029 exact endpoints**, Lake freshness across
+**433 local modules**, and all **440 pinned input hashes**. Dependencies
+are foundational only. The refresh strategy uses Lake's stale frontier,
+serially building verified leaves while retaining full aggregate freshness.
+Existing library options and both cached arithmetic receipts still match.
+Source checkpoint: `4c3a69a`. See [the exact proof/numerical split](LLL_DECISION_TRACE.md)
+and [the numerical-gate status](benchmarks/lll-decision-certificate-status.json).
+
+Next is M06.3b.2's bounded full numerical certificate, then the justified
+wider extraction domain. M06 and parent rows 25–26 remain open. Five of
+twelve mathematical tasks are closed, seven are open/partial, and 26
+mixed parent rows remain open. This workstream remains purely mathematical.
+
 ## 2026-10-24: LLL quality, successive minima and volume, 101 new endpoints
 
 Thirteen source/audit pairs close M06.2's quantitative mathematics at the
