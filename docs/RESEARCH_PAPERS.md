@@ -3293,9 +3293,36 @@ and manual stable sorting. Layers are square-free and pairwise coprime;
 the computed cached-DDF/source-EDF core preserves their multiplicities and
 returns an exact pairwise-coprime irreducible product. Total Yun rounds,
 square-root bit depth, output degree budget and whole manual-sort work
-are bounded. No fresh probability assumption is introduced. Public input
-normalization, final factor ordering and checker composition remain in the
-[factorization loop map](POLYNOMIAL_FACTORIZATION_LOOPS.md).
+are bounded. No fresh probability assumption is introduced. A further
+127 audited endpoints close public normalization/zero/constant branches,
+numeric versus fixed-width hexadecimal final order, exact unique algebraic
+multiplicities, manual prime-degree factorization, cached Rabin testing and
+the sound accepting source checker. All 382 M07 endpoints now compose into
+a total certified factorization of every nonzero raw word polynomial.
+See the [complete proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md) and
+[exact receipt](benchmarks/complete-polynomial-proofs.json).
+
+### P40a — Rabin’s finite-field irreducibility criterion
+
+Michael O. Rabin, *Probabilistic Algorithms in Finite Fields*, SIAM Journal
+on Computing 9(2) (May 1980), 273–280.
+[Publisher DOI and abstract](https://epubs.siam.org/doi/10.1137/0209024).
+
+**Required subset:** the deterministic criterion for a monic polynomial
+`f` of positive degree `n` over a field of size `Q`: `f` divides
+`X^(Q^n)-X`, and `gcd(f, X^(Q^(n/r))-X)=1` for every prime divisor `r`
+of `n`. `TrialPrimeDivisors63`, `RabinCached63` and `RabinSource63`
+prove the manual source loops and both directions of that criterion.
+Prime-divisor coverage, canonical remainder uniqueness and cached state
+correctness are derived rather than assumed. Zero/constant rejection and
+the source checker composition are proved too. This route has no random
+sampling premise or nonzero false-classification probability.
+
+The paper’s probabilistic polynomial construction, root finding and other
+factorization algorithms are outside this selected source route. Publisher
+metadata and abstract were checked; this entry makes no full-text errata
+claim. The criterion used here is independently derived in Lean from
+finite-field factor-degree theorems, not adopted as a paper hypothesis.
 
 ### P41 — Devlin–Valsorda: PARIS256
 

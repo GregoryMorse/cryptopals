@@ -11,7 +11,7 @@ those programs; protocol, authentication and recovery behavior are separate.
 | M07.1 | Unique canonical coefficient lists, unit guards, congruent gcds and cached Frobenius arithmetic. | **Closed.** Eighteen exact endpoints pass fresh builds and standard-only axiom queries at 2 GiB. |
 | M07.2 | Actual cached DDF branches, early stopping, classified nonunit buckets and finite completion. | **Closed.** Forty-one endpoints prove the source-shaped controller, output order, exact division guards and checked input branches. |
 | M07.3 | Fast-prefix EDF splits, complete first-match trace fallback, recursive product/irreducibility and finite work. | **Closed.** One hundred endpoints cover M07.3a, M07.3b and M07.3c on certified EDF buckets. |
-| M07.4 | Yun word guards, inseparable recursion, multiplicity/order preservation and full pipeline composition. | **Partial.** M07.4a, M07.4b and M07.4c.1 are closed with 96 audited endpoints; public normalization, final ordering and checker composition remain. |
+| M07.4 | Yun word guards, inseparable recursion, multiplicity/order preservation and full pipeline composition. | **Closed.** The 223 endpoints cover recursive layers, the optimized core, public boundary/order, exact exponents and the sound manual postcondition checker. |
 
 `PolynomialWordCanonical` proves that canonical coefficient lists have
 unique polynomial meaning, including exact zero/unit tests. Modulus
@@ -124,20 +124,68 @@ recursive level. These are manual operation counts, not native sort timings.
 every computed layer. The irreducible factors retain their actual source
 multiplicities, are pairwise coprime, and reconstruct every canonical monic
 nonzero input. Every factor is traced to a particular computed layer that
-it divides. The source still needs its public normalization/error branches,
-final factor ordering and postcondition checker composed with this core.
+it divides. The public boundary, final ordering and postcondition checker
+are composed with this core by the following endpoints.
+
+`PolynomialNormalization63` composes manual trim/monic inverse/scaling
+with the core, restores the exact original leading word, and reconstructs
+with repeated schoolbook multiplication. Zero is rejected exactly; the
+actual coefficient-count constant branch returns only the leading scalar.
+All nonzero raw lists, including trailing zero coefficients, are covered.
+
+`FixedWidthRadixOrder63` proves positional digits preserve numeric and
+lexicographic order. `PolynomialHexOrder63` instantiates the result at 32
+lowercase hexadecimal digits per 128-bit word, with a kernel-checked
+alphabet. Fixed width preserves leading zeros. Python degree/coefficient
+tuple order and C# coefficient-count/hexadecimal ordinal order agree on
+nonempty factor lists. `PolynomialFinalSort63` implements manual stable
+final sorting, preserving every entry/exponent, product and equal-key
+subsequence. The result has both host orders and exact word reconstruction.
+
+`PolynomialMultiplicity63` proves each reported exponent equals algebraic
+multiplicity, equivalently `f^k` divides the input exactly when `k <= m`.
+Factors do not repeat. Every monic irreducible divisor occurs as one unique
+coefficient-list/exponent pair; arbitrary irreducibles are covered up to
+association. This uses the computed output and its proved coprimality.
+
+`TrialPrimeDivisors63` follows the shrinking remainder and increasing trial
+divisor, removing all repeated powers. It returns exactly the prime divisors
+of the degree; its proof invariants are erased, not primality-library calls.
+Python's multiplication guard and C#'s division guard are equivalent.
+`RabinCached63` derives every cached Frobenius state, gcd screen and final
+list equality from manual arithmetic and uniqueness of reduced canonical
+representatives. `RabinSource63` proves the complete source Rabin criterion
+in both directions. Its counted early stopping takes at most `n` Frobenius
+rounds, `n` gcd tests and `128*n` modular squarings.
+
+`PolynomialPostcondition63` composes leading-word equality, the actual
+shrinking degree budget, canonical/monic checks, manual Rabin testing and
+manual reconstruction. The checker is sound and accepts the computed result.
+Python's trimmed-input contract and C#'s extra canonical-input guard are
+both proved. `complete_nonzero` exposes the actual returned result with
+accepting certificate, exact word reconstruction, canonical monic
+irreducibles, exact exponents and both final orders.
+
+The mathematical pipeline is total: `factor_rejects_iff` states that no
+result is returned exactly for the zero polynomial. Thus missing output
+on valid nonzero input is impossible, without a stochastic hypothesis.
+This algebraic totality does not assert a packet/key recovery distribution.
+Native runtime/library implementation checks and source GHASH adapters
+belong to the separate repository release/delegation gates.
 
 ## Verification
 
-All **255** polynomial endpoints (59 DDF, 100 EDF and 96 Yun/pipeline) pass source/audit
+All **382** polynomial endpoints (59 DDF, 100 EDF, 96 Yun/core and
+127 public-boundary/order/Rabin/checker endpoints) pass source/audit
 builds with zero diagnostics and standard-only axiom queries. The combined
-gate passes **1,695 exact endpoints** over **750 local modules**;
-all **757** audit source pins match. Every new target and every
+gate passes **1,822 exact endpoints** over **768 local modules**;
+all **775** audit source pins match. Every new target and every
 axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
 
 The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),
 [EDF receipt](benchmarks/edf-source-polynomial-proofs.json),
-[Yun/pipeline receipt](benchmarks/yun-squarefree-polynomial-proofs.json) and
+[Yun/pipeline receipt](benchmarks/yun-squarefree-polynomial-proofs.json),
+[complete polynomial receipt](benchmarks/complete-polynomial-proofs.json) and
 [complete mathematics receipt](benchmarks/mathematics-first-proofs.json)
 record exact theorem names, axiom dependencies and input hashes.
 
@@ -163,27 +211,29 @@ record exact theorem names, axiom dependencies and input hashes.
 | SquareFreeSource63 | 21 |
 | SquareFreeDegreeBudget63 | 13 |
 | PolynomialFactorPipeline63 | 15 |
+| PolynomialNormalization63 | 21 |
+| FixedWidthRadixOrder63 | 7 |
+| PolynomialHexOrder63 | 16 |
+| PolynomialFinalSort63 | 18 |
+| PolynomialMultiplicity63 | 11 |
+| TrialPrimeDivisors63 | 15 |
+| RabinCached63 | 9 |
+| RabinSource63 | 12 |
+| PolynomialPostcondition63 | 18 |
 
 The checker derives three disjoint query families from the local import
 graph: symbolic mathematics, numerical LLL and binary-field arithmetic.
 Every expected theorem is queried exactly once, every actual Lean exit/log
 is retained, and all pinned source hashes match before/after the audit.
 
-## Remaining steps in order
+## Closure and next mathematical task
 
-1. **M07.4c.2 — public normalization and boundary branches:** compose the
-   actual trim/monic inverse/scaling loops with the optimized core; restore
-   the original leading coefficient. Prove zero rejection, constant output
-   and exact reconstruction for every nonzero raw coefficient list.
-2. **M07.4c.3 — final order and postcondition checker:** identify final
-   degree/coefficient tuple order with fixed-width hexadecimal ordinal order
-   in C#. Prove the actual final ordering preserves every factor/exponent
-   and compose the source degree-budget, canonical/monic/irreducible and
-   reconstruction checks with the computed result. State the unique
-   irreducible multiplicity characterization of the completed output.
+M07.1–M07.4 are closed for the mathematical domains stated above. All
+29 source modules and their exact endpoint audits pass fresh builds and
+standard-only axiom queries at the stated compiler cap. No successful
+factor search, irreducibility oracle, cached factor list or stochastic
+splitter assumption is supplied to the completed route.
 
-M07.4a (word Yun loop), M07.4b (inseparable recursion/multiplicity order)
-and M07.4c.1 (computed square-free/cached-DDF/source-EDF core) are closed.
-Protocol returns, authentication selection and cryptographic distribution
-claims remain separately delegated. M07 stays partial until both remaining
-public pipeline subgates close.
+Next is **M08: packed linear independence and selected windows** in the
+[mathematical queue](MATHEMATICAL_GAPS.md). Mixed challenge/protocol
+and host/runtime adapters remain separately delegated.

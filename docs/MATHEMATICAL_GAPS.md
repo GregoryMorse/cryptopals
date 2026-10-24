@@ -7,15 +7,16 @@ workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-Six of the twelve mathematical tasks are closed in their stated domains;
-six remain. The current task is **M07: polynomial-factorization loops**.
-M07.1–M07.3, M07.4a–b and M07.4c.1 are now closed: 255 audited endpoints
-cover cached DDF, complete deterministic EDF, the actual Yun/recursive
-square-free computation and their optimized core composition. Exact products,
-coprimality, multiplicities and finite operation counts are proved.
-**M07.4c.2: public normalization and boundary branches** is next, followed
-by final factor ordering and source checker composition. See
-[the precise remaining subgates](POLYNOMIAL_FACTORIZATION_LOOPS.md).
+Seven of the twelve mathematical tasks are closed in their stated domains;
+five remain. The current task is **M08: packed independence and selected
+windows**. M07 is closed with 382 audited endpoints: manual canonical
+polynomial arithmetic, optimized cached DDF, complete deterministic EDF,
+recursive square-free layers, public normalization and zero/constant
+branches, stable cross-language final ordering, exact unique multiplicities,
+manual degree factorization/Rabin testing and a sound accepting source
+postcondition checker. The computed mathematical route returns a certified
+result on every nonzero polynomial input. See
+[the complete proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md).
 M06 now includes initialization, invariants, termination, representations,
 complete bit work, basis quality and the full published numerical decision
 certificate. The actual total reducer takes 9,966 rounds and returns the
@@ -53,7 +54,7 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M04: signed residue combinations | 21 | Prove finite enumeration retains exactly all compatible combinations of the two residue signs; handle zero and coincident signs without losing the actual class. Compose with generalized CRT. | **Closed for this mathematical endpoint.** Twelve endpoints in `SignedCongruenceEnumeration` characterize the full union of solution classes and prove a `2^n` combination bound. The separate public-point-lift/source composition remains in parent row 21; `ConcreteChallenge60Sign` already proves the coordinate translation and published sign distinction. |
 | M05: alternative-domain algebra and finite selection | 23–24 | Reuse the concrete prime/exact-order certificates; prove the finite arithmetic candidate selector preserves its specified domain and its defining group/exponent equations. | **Closed for this mathematical endpoint.** Seventy-eight new endpoints pass the combined 2 GiB audit: exact-order screens, finite affine selection, full projected-search/CRT reconstruction, exact square-free helper widths/guards, published instances, actual curve-point orders and manual integer Newton roots with logarithmic iteration bounds. See [the precise scope and program map](FINITE_GROUP_SELECTION.md). Remaining protocol/host adapters stay in parent rows 23–24. |
 | M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice, connect every reduction decision to the certified replay, and give a precise sufficient domain for wider readout. | **Closed for the stated mathematics.** The actual source has proved initialization, invariants, totality, degree-eleven elementary bit work and quantitative quality. All 9,966 published rounds and 106,380 decisions are kernel checked, giving the exact 15,417-operation receipt, output matrix and row-one target. General finite orthogonal separation implies exact oriented modular readout, with both signs and canonical representatives; prefix isolation/saturation and arbitrary integer axis shifts are proved too. The fixed target uses its exact certificate because its first-vector direction gap is false. No arbitrary-data or cryptographic sampling success law is asserted. See [the precise domain](LLL_BOUNDED_CERTIFICATE.md). |
-| M07: finite-field polynomial factorization | 27 | Prove square-free, cached distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, multiplicities, first-match choices and finite termination. | **Partial: M07.1–M07.3, M07.4a–b and M07.4c.1 closed.** The 255 audited endpoints cover optimized DDF/EDF, actual word Yun guards and exact divisions, indexed square-root checks/lists, complete inseparable recursion and stable multiplicity sorting, pairwise coprime layers/factors, degree/bit-depth/whole-sort bounds and the computed optimized pipeline core. Remaining: M07.4c.2 public normalization/zero/constant branches; M07.4c.3 final order, multiplicity characterization and source checker composition. See [the exact subgates](POLYNOMIAL_FACTORIZATION_LOOPS.md). |
+| M07: finite-field polynomial factorization | 27 | Prove square-free, cached distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, multiplicities, first-match choices and finite termination. | **Closed for this mathematical endpoint.** The 382 audited endpoints cover the actual manual cached DDF/EDF/Yun route, exact division and complete deterministic scans, indexed roots and inseparable recursion, public trim/monic/scalar normalization and zero/constant branches, stable numeric/32-digit-hex order, exact unique multiplicities, manual prime-degree factorization and cached Rabin iff irreducible, and the sound accepting source postcondition checker. Every nonzero raw coefficient list receives an exact certified irreducible factorization. See [the complete proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md). |
 | M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | Open composition. Abstract independence, bit packing, explicit spans and Gray enumeration have existing proofs. |
 | M09: binary row reduction and nullspaces | 30 | Prove the mathematical row-generation and elimination loops implement the specified linear maps for dimensions 1–128, preserving their row space and returning a certified kernel basis. | Open loop refinement; existing packed row, RREF and nullspace certificates are reusable. |
 | M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-equation affine solver and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
@@ -106,13 +107,12 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **750-local-module**
-freshness check and **1,695-endpoint** axiom audit pass.
-A further **255** close M07.1–M07.3, M07.4a–b and M07.4c.1: cached DDF,
-source EDF, recursive square-free layers and the optimized pipeline core. The full factorizer is not yet a closed source
-refinement.
+and actual finite-domain readout. The combined **768-local-module**
+freshness check and **1,822-endpoint** axiom audit pass.
+A further **382** close all M07 mathematical subgates, including the
+complete public checked polynomial factorizer.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 757 pinned input hashes match. Only `propext`,
+update/fold theorems. All 775 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
