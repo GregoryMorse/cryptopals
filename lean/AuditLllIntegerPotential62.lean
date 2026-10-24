@@ -1,0 +1,13 @@
+import LllIntegerPotential62
+
+#print axioms Cryptopals.LllIntegerPotential62.integer_potential_cast
+#print axioms Cryptopals.LllIntegerPotential62.integer_potential_positive
+#print axioms Cryptopals.LllIntegerPotential62.potential_cast
+#print axioms Cryptopals.LllIntegerPotential62.potential_positive
+#print axioms Cryptopals.LllIntegerPotential62.prefix_norm_positive
+#print axioms Cryptopals.LllIntegerPotential62.rational_potential_positive
+#print axioms Cryptopals.LllIntegerPotential62.descending_preserves_potential
+#print axioms Cryptopals.LllIntegerPotential62.product_pair_replacement
+#print axioms Cryptopals.LllIntegerPotential62.swap_prefix_norm
+#print axioms Cryptopals.LllIntegerPotential62.swap_potential_ratio
+#print axioms Cryptopals.LllIntegerPotential62.failed_swap_decreases_potential

@@ -62,6 +62,13 @@ MODULES = (
     "LllIteration62",
     "LllReducedPrefix62",
     "ConcreteLll62ReductionState",
+    "LllGramDeterminant62",
+    "LllIntegerPotential62",
+    "LllTermination62",
+    "LllCompleteReduction62",
+    "LllWorkBound62",
+    "LllInputHeight62",
+    "ConcreteLll62Termination",
 )
 
 
@@ -155,6 +162,10 @@ def main() -> None:
             check=True,
         )
     lake = lake_path(None)
+    print(
+        f"Checking Lake freshness across {len(closure)} local mathematical modules",
+        flush=True,
+    )
     fresh = invoke(lake, audits, check_only=True)
     if fresh.returncode:
         raise RuntimeError(
@@ -190,6 +201,10 @@ def main() -> None:
     setup.update(name=source.stem, importArts=artifacts)
     setup_path = work / "FocusedMathematicsAudit.setup.json"
     setup_path.write_text(json.dumps(setup), encoding="utf-8")
+    print(
+        f"Querying exact axiom dependencies for {len(expected)} mathematical endpoints",
+        flush=True,
+    )
     result = subprocess.run(
         [
             str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
@@ -263,8 +278,14 @@ def main() -> None:
         "outer iteration preserve that invariant and the integer lattice. "
         "The processed prefix is preserved across both source branches; "
         "reaching the end index gives the reduction inequalities. "
-        "Integer-potential termination, full complexity and complete published "
-        "branch-to-receipt composition remain separate obligations. "
+        "Every prefix Gram determinant equals its rational norm product; "
+        "the global potential is a positive integer with the exact swap ratio. "
+        "The complete source-shaped loop terminates and returns a valid reduced "
+        "basis of the same integer lattice on independent input. Initial "
+        "coefficient height gives an explicit polynomial potential-bit budget "
+        "and swap/outer-iteration bound, instantiated on the published matrix. "
+        "Intermediate rational bit growth, fresh-checker correspondence and "
+        "complete published branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

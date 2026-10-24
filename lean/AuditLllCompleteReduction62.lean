@@ -1,0 +1,8 @@
+import LllCompleteReduction62
+
+#print axioms Cryptopals.LllCompleteReduction62.reduction_correct
+#print axioms Cryptopals.LllCompleteReduction62.reduction_preserves_independence
+#print axioms Cryptopals.LllCompleteReduction62.reduction_preserves_lattice
+#print axioms Cryptopals.LllCompleteReduction62.reduction_returns_reduced
+#print axioms Cryptopals.LllCompleteReduction62.reduction_iteration_bound
+#print axioms Cryptopals.LllCompleteReduction62.nonempty_source_execution

@@ -1,0 +1,103 @@
+# Total LLL reduction and quantitative work
+
+This continues [the global LLL invariant](LLL_REDUCTION_INVARIANT.md).
+Seven source/audit pairs add 58 endpoints. All seven mathematical bodies
+compile with Lean 4.35.0-rc3, `-M 2048` and no diagnostics. The expanded
+combined freshness/axiom gate is pending at this source checkpoint.
+
+| Module | Endpoints | Mathematical result |
+|---|---:|---|
+| `LllGramDeterminant62` | 10 | Every integer basis prefix factors through the actual unit-triangular rational transformation. Its Gram determinant is exactly the product of orthogonal squared norms and is a positive integer. The empty determinant is one. |
+| `LllIntegerPotential62` | 11 | The product of all prefix determinants is a positive integer. Descending size reduction preserves it. A source adjacent swap multiplies it by exactly `combinedNorm / oldLeftNorm`; a failed Lovasz test strictly decreases its natural value. |
+| `LllTermination62` | 9 | `potential * (m+1) + (m-index)` strictly decreases on every source outer iteration. A total recursive reducer has a finite execution of those iterations and returns a valid reduced state with the same integer lattice. |
+| `LllCompleteReduction62` | 6 | The proved actual initialization composes with the complete loop on arbitrary independent integer input. The empty basis is included as a zero-step case. The output preserves linear independence and the lattice, and satisfies every size and Lovasz inequality. |
+| `LllWorkBound62` | 8 | A trace with `s` swaps multiplies the potential by at most `(99/100)^s`; its outer-iteration count is at most `m-index+2s`. Every 100 swaps halve the bound. Initial potential below `2^B` gives fewer than `100B` swaps and at most `m-index+200B` outer iterations. |
+| `LllInputHeight62` | 7 | From dimensions and input coefficient height alone, bound every Gram entry and prefix determinant, then the global integer potential. This supplies an explicit polynomial `B` for the work theorem. |
+| `ConcreteLll62Termination` | 7 | The published 22-dimensional input instantiates total source execution, valid reduced output, independence, lattice preservation and a conservative finite iteration bound. No final matrix or successful branch trace is supplied. |
+
+## Exact potential and termination
+
+For the first `k` integer rows, let `G_k` be their Gram matrix, formed with
+integer dot products. The invariant's orthogonal rows give
+
+```
+G_k = U_k D_k U_k^T,
+det(U_k) = 1,
+det(G_k) = product_{i<k} norms[i] > 0.
+```
+
+The proof uses algebra over the rationals and the integer-cast determinant
+identity. It does not supply real-valued determinant estimates or computed
+Gram determinants as hypotheses. The potential is
+
+```
+P = product_{k=1..m} det(G_k), a positive integer.
+```
+
+All prefix products survive size reduction. An adjacent swap changes only
+the prefix ending at its left row; the complete prefix containing both
+rows has the unchanged two-norm product. Consequently the global ratio
+is exactly `combinedNorm / oldLeftNorm`. On the failed `delta=99/100`
+branch that ratio is strictly below `99/100`.
+
+The natural measure `P*(m+1)+(m-index)` decreases on both branches. A
+forward move keeps `P` and lowers the second term. A swap lowers integer
+`P` by at least one, which absorbs any retreat of the bounded source index.
+This justifies a total `finish` function for the actual outer iteration,
+including its full descending rounding loop and boundary retreat.
+
+`Execution` records exactly those source iterations and a terminal index.
+`finish_execution` proves the total function produces such a finite
+execution. Preservation and processed-prefix theorems then establish the
+output postconditions. There is no externally supplied termination
+predicate, successful-result callback or preselected instruction list.
+
+## Quantitative work from input size
+
+If the absolute value of each entry of an `m` by `n` basis is at most
+`2^h`, the proved sufficient potential bit budget is
+
+```
+B = m*m*(m+n+2*h) + 1.
+```
+
+The bound deliberately uses the elementary determinant expansion estimate
+`k! * maxEntry^k` rather than requiring a sharp Hadamard estimate. It is
+loose but polynomial in dimensions and input coefficient height.
+The source reducer performs at most
+
+```
+m - 1 + 200*B
+```
+
+outer iterations. The theorem also constructs a swap count below `100*B`.
+The published input has every entry at most `2^133`, checked in the kernel.
+Thus `B=150041` and the proved conservative outer-iteration ceiling is
+`30,008,221`. This is an upper bound, not the measured instruction count;
+an outer iteration can perform several row reductions.
+
+The generic proof is instantiated without evaluating a 22-dimensional
+determinant or the entire numerical reduction in Lean. The existing four
+Python/C# routes' exact 15,417-instruction comparison remains separate
+runtime evidence for the supplied matrix receipt.
+
+## Remaining M06 obligations
+
+1. **Intermediate arithmetic and bit complexity.** The initial potential
+   height and polynomial swap/outer-iteration counts are proved. Bound the
+   actual intermediate rational numerators/denominators and integer row
+   entries through descending reductions and swaps, then compose the
+   applicable arithmetic cost model. The entire polynomial bit-complexity
+   theorem is not claimed from a count of outer iterations alone.
+2. **Fresh checker and published branch correspondence.** Relate the final
+   invariant's tables to the freshly recomputed Gram–Schmidt checker, then
+   certify the reached rounding and Lovasz choices against the existing
+   row receipt, including skipped zero reductions and forward moves. The
+   total program's reduced-output theorem does not identify its exact
+   output with that supplied receipt.
+
+The official matrix's fixed replay, extraction and witness certificates
+already exist. A general assertion that a specified hidden vector is
+returned still requires a justified exposure/success domain; neither
+total reduction nor lattice membership supplies that assertion. M06 and
+the mixed parent rows stay open for these remaining requirements.

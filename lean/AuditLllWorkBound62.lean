@@ -1,0 +1,10 @@
+import LllWorkBound62
+
+#print axioms Cryptopals.LllWorkBound62.hundred_swaps_halve
+#print axioms Cryptopals.LllWorkBound62.descending_rational_potential
+#print axioms Cryptopals.LllWorkBound62.failed_swap_scaled_bound
+#print axioms Cryptopals.LllWorkBound62.execution_swap_accounting
+#print axioms Cryptopals.LllWorkBound62.swaps_below_bit_budget
+#print axioms Cryptopals.LllWorkBound62.execution_bit_bound
+#print axioms Cryptopals.LllWorkBound62.finish_bit_bound
+#print axioms Cryptopals.LllWorkBound62.reduction_bit_bound
