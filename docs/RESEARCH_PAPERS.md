@@ -3266,8 +3266,13 @@ Another 108 endpoints close the complete column controller, its derived
 RREF/rank invariant, partial pivotable columns, actual width masking and
 zero-row removal, bounded original-row provenance masks and finite loop
 work. The packed result has the original coefficient rank; no preprocessing
-or RREF certificate is assumed. Free-column extraction/certificate and
-the highest-pivot helper remain. See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
+or RREF certificate is assumed. Another 79 endpoints close actual free-column
+and packed OR-vector extraction, the complete independent original kernel,
+exact integer provenance replay and finite-array certificate checks. The
+checker is sound for kernel and rank; the generated arrays and their
+shape/range guards accept on bounded unsigned input. Empty/full kernels are
+covered. Only the highest-pivot helper remains in M09. See
+[the precise loop map](BINARY_ELIMINATION_LOOPS.md).
 Native runtime/protocol composition remains delegated.
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query

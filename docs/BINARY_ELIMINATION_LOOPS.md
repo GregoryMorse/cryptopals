@@ -1,8 +1,7 @@
 # Binary elimination: mathematical loop proofs
 
 This is task M09 in the [mathematical queue](MATHEMATICAL_GAPS.md).
-The first three subgates are closed; kernel extraction and the highest-pivot
-helper remain open.
+The first four subgates are closed. The highest-pivot helper remains open.
 The domain is unsigned packed integers and finite matrices over GF(2).
 Dimensions are parameters; 128 and 2,176 are concrete widths.
 
@@ -13,8 +12,8 @@ Dimensions are parameters; 128 and 2,176 are concrete widths.
 | M09.1 | Exact packing/truncation, manual parity, transposition and nested row order. | **Closed:** 31 exact endpoints. |
 | M09.2 | First qualifying pivot, its computed swap/XOR sweep, cleared and preserved columns, row space, kernel, provenance and counted work. | **Closed:** 70 exact endpoints. |
 | M09.3 | Complete column controller and RREF/rank invariant, including masking, zero-row filtering, skipped columns, dependent rows and early completion. | **Closed:** 108 exact endpoints. The computed packed result has the original rank and bounded original-row provenance; no preprocessing or RREF certificate is supplied. |
-| M09.4 | Free-column enumeration, actual packed vectors and acceptance of the generated complete kernel-basis certificate. | **Next.** Reuse the computed RREF/rank/provenance and existing abstract free-vector and rank/nullity theorems. |
-| M09.5 | Highest-pivot helper termination, independence and span preservation. | Open; M08 already supplies the complete subset-XOR fallback. |
+| M09.4 | Free-column enumeration, actual packed vectors and acceptance of the generated complete kernel-basis certificate. | **Closed:** 79 exact endpoints. The actual scan/OR loop returns a complete independent kernel basis. Provenance replays as exact integers; the finite-array checker is sound for basis and rank, and the generated data and exported shape/range guards accept. |
+| M09.5 | Highest-pivot helper termination, independence and span preservation. | **Next.** M08 already supplies the complete subset-XOR fallback. |
 
 ## Proof map
 
@@ -33,6 +32,12 @@ Dimensions are parameters; 128 and 2,176 are concrete widths.
 | [BinaryInputPreparation](../lean/BinaryInputPreparation.lean) | 21 | Literal width masking and zero-row filtering preserve span, kernel and rank. Retained original indices are injective; the actual source loop returns precisely the prepared rows and bounded one-bit provenance masks. |
 | [BinaryControllerWork](../lean/BinaryControllerWork.lean) | 4 | Counted execution refines the controller and bounds visited columns, pivot-search tests and conditional sweep visits. |
 | [CompleteBinaryController](../lean/CompleteBinaryController.lean) | 22 | Actual preparation and packed elimination compose into an RREF of the original rank with ordered unique pivots, zero remaining rows and bounded computed original-row provenance masks. Original span/kernel and finite work are preserved. |
+| [BinaryFreeColumns](../lean/BinaryFreeColumns.lean) | 12 | The exact ordered nonpivot scan is duplicate-free, covers every nonpivot coordinate and derives rank plus nullity equals width. Empty/full pivot sets and zero width are included. |
+| [PackedFreeVector](../lean/PackedFreeVector.lean) | 8 | The literal free-bit initialization and conditional pivot-bit OR fold is bounded and equals the abstract `freeVector`, using derived pivot distinctness and free/pivot disjointness. |
+| [ComputedBinaryKernel](../lean/ComputedBinaryKernel.lean) | 20 | The actual extracted vectors are bounded, nonzero, independent and span the original kernel. Their free-coordinate minor and original manual-dot equations hold. Output order/count, empty/full kernels and zero-rank unit vectors are proved. |
+| [BinaryProvenanceReplay](../lean/BinaryProvenanceReplay.lean) | 7 | Original-row XOR recomputation unpacks to the generated linear combination and agrees with the existing low-bit loop. Width bounds make provenance replay exact integer equality. |
+| [BinaryKernelCertificate](../lean/BinaryKernelCertificate.lean) | 10 | Executable finite-array checks cover bounds, distinctness, provenance, pivot/free minors and original manual equations. Acceptance proves the entire kernel basis and exact claimed rank; wrong count/provenance rejects. Exported shape and coordinate-range guards are proved. |
+| [GeneratedBinaryCertificate](../lean/GeneratedBinaryCertificate.lean) | 22 | The actual computed certificate accepts on bounded input. The paired source scan, exported pivot/provenance prefixes and vector arrays match, with rank/nullity and a quadratic extraction bound. |
 
 ## What the stage theorem does and does not assume
 
@@ -62,14 +67,14 @@ zero budgets and early full-row completion without requiring such an index.
 
 ## Verification
 
-All 209 endpoints have diagnostic-free direct compilation on Lean
+All 288 endpoints have diagnostic-free direct compilation on Lean
 4.35.0-rc3 with `-M 2048`. Their exact axiom audit and fresh dependency
 builds are recorded in the [elimination receipt](benchmarks/binary-elimination-proofs.json)
 and [aggregate mathematical receipt](benchmarks/mathematics-first-proofs.json).
 The gate permits only `propext`, `Quot.sound` and `Classical.choice`.
 
 No native runtime implementation or protocol distribution is claimed here.
-The remaining work is M09.4 and M09.5 above.
+The remaining work is M09.5 above.
 
 ## Derived controller invariant and rank
 
@@ -110,11 +115,31 @@ at most `w` visited columns, `2*w*r` pivot-search/sweep row visits, and
 explicit mathematical units; these are not measured runtime or a claim
 about arbitrary-precision runtime internals.
 
-## Next: generated complete kernel basis
+## Computed kernel and generated certificate
 
-M09.4 must enumerate exactly the nonpivot columns, prove the packed
-free-vector OR loop equals the existing abstract `freeVector`, and show
-the actual generated homogeneous certificate accepts. The unit minor,
-rank/nullity equation and original-row provenance now come from the
-computed controller. Include empty/full kernels and zero dimensions.
-M09.5 then closes the separate decreasing highest-pivot helper.
+`ComputedBinaryKernel.basis_spans_kernel` identifies the actual packed
+extraction with the original kernel. Independence, nonzero vectors, their
+free-coordinate identity minor and all original manual-dot equations are
+proved. The paired outer scan preserves the exact free-column/vector order.
+The vector list is empty exactly at full rank; zero rank produces ordinary
+unit vectors, and zero width produces an empty list.
+
+`GeneratedBinaryCertificate.complete_generated_basis` composes the computed
+data with accepting finite certificate checks. Original input rows must be
+unsigned and below `2^width`, matching the certificate checker's input
+domain. Rank, RREF, basis vectors and provenance are all computed; none is
+supplied as a successful-output premise. Pivot/provenance exports are
+exactly the first `rank` rows of their computed arrays. The source extraction
+performs at most `width^2` pivot-row tests.
+
+`BinaryKernelCertificate.check_sound` and `checked_rank_exact` establish
+soundness for any accepted data in the typed finite-array interface.
+Arity and coordinate ranges are explicit in that interface; the generated
+exports also pass their list-length/range guards. The core executes finite
+loops for the remaining bounds, distinctness, integer provenance replay,
+both minors and original equations. This is the mathematical checker and
+generated-output route, not a claim about parsing arbitrary malformed raw
+lists or native language/runtime internals.
+
+Next is M09.5: termination, independence and span preservation for the
+separate decreasing highest-pivot helper.
