@@ -88,6 +88,16 @@ MODULES = (
     "LllExecutionRationals62",
     "LllFreshChecker62",
     "ConcreteLll62RationalBounds",
+    "LllRawPairBounds62",
+    "LllNormalizationBounds62",
+    "EuclideanWorkBound",
+    "LllNormalizationWork62",
+    "LllRoundingBounds62",
+    "LllScalarWork62",
+    "LllDotAccumulatorBounds62",
+    "LllSourceArithmeticBounds62",
+    "LllInitializationDotBounds62",
+    "ConcreteLll62ArithmeticWork",
 )
 
 
@@ -318,7 +328,19 @@ def main() -> None:
         "and initialization projection prefixes. Guarded fresh Gram-Schmidt "
         "plus finite size/Lovasz scans accepts the total reducer's output "
         "on independent nonempty input at the source delta=99/100. "
-        "Temporary rational accumulators/raw operands, full arithmetic cost, "
+        "Raw rational pair heights and nonincreasing normalization magnitudes "
+        "cover both manual routes, including Python subtraction's extra "
+        "negation/normalization and canonical agreement. The actual handwritten "
+        "Euclidean recurrence has a two-step halving and quantitative iteration "
+        "bound. An explicit elementary integer bit-cost model bounds source "
+        "normalization, scalar operations, comparisons and signed rounding. "
+        "All normalized finite dot-accumulator prefixes retain a common "
+        "denominator with proved representation bounds; the literal source "
+        "initialization dot and squared-norm prefixes instantiate these "
+        "bounds, including the published matrix. This scalar model does not "
+        "verify arbitrary-precision runtime internals or measured runtime. "
+        "Composition through nested projection/size/swap temporary expressions, "
+        "whole-reducer/checker arithmetic cost, "
         "quantitative basis quality and "
         "complete published branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",

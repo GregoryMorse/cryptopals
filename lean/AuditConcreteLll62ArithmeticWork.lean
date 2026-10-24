@@ -1,0 +1,8 @@
+import ConcreteLll62ArithmeticWork
+
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.arithmetic_exponents
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.frontier_scalar_heights
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.primitive_costs
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.raw_add_normalization_steps
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.initialization_accumulator_representations
+#print axioms Cryptopals.ConcreteLll62ArithmeticWork.rounding_work

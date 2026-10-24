@@ -1,0 +1,9 @@
+import LllNormalizationWork62
+
+#print axioms Cryptopals.LllNormalizationWork62.endpoint_strict
+#print axioms Cryptopals.LllNormalizationWork62.height_nat_abs
+#print axioms Cryptopals.LllNormalizationWork62.positive_pair_abs_operands
+#print axioms Cryptopals.LllNormalizationWork62.counted_normalization_gcd
+#print axioms Cryptopals.LllNormalizationWork62.common_natural_bound
+#print axioms Cryptopals.LllNormalizationWork62.normalization_gcd_steps
+#print axioms Cryptopals.LllNormalizationWork62.normalization_cost_bound

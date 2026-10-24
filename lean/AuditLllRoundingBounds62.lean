@@ -1,0 +1,8 @@
+import LllRoundingBounds62
+
+#print axioms Cryptopals.LllRoundingBounds62.quotient_limits
+#print axioms Cryptopals.LllRoundingBounds62.magnitude_increment_bound
+#print axioms Cryptopals.LllRoundingBounds62.round_abs_magnitude
+#print axioms Cryptopals.LllRoundingBounds62.round_height
+#print axioms Cryptopals.LllRoundingBounds62.quotient_remainder_binary
+#print axioms Cryptopals.LllRoundingBounds62.doubled_remainder_binary

@@ -1,0 +1,15 @@
+import LllScalarWork62
+
+#print axioms Cryptopals.LllScalarWork62.integer_charge_bound
+#print axioms Cryptopals.LllScalarWork62.operation_budget_mono
+#print axioms Cryptopals.LllScalarWork62.four_charges_budget
+#print axioms Cryptopals.LllScalarWork62.add_cost_bound
+#print axioms Cryptopals.LllScalarWork62.sub_cost_bound
+#print axioms Cryptopals.LllScalarWork62.mul_cost_bound
+#print axioms Cryptopals.LllScalarWork62.div_cost_bound
+#print axioms Cryptopals.LllScalarWork62.neg_cost_bound
+#print axioms Cryptopals.LllScalarWork62.comparison_cost_quadratic
+#print axioms Cryptopals.LllScalarWork62.comparison_cost_bound
+#print axioms Cryptopals.LllScalarWork62.python_sub_cost_bound
+#print axioms Cryptopals.LllScalarWork62.zero_normalization_cost
+#print axioms Cryptopals.LllScalarWork62.rounding_cost_bound
