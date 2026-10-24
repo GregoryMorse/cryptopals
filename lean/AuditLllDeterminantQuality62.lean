@@ -1,0 +1,10 @@
+import LllDeterminantQuality62
+
+#print axioms Cryptopals.LllDeterminantQuality62.index_sum_doubled
+#print axioms Cryptopals.LllDeterminantQuality62.index_sum
+#print axioms Cryptopals.LllDeterminantQuality62.power_product
+#print axioms Cryptopals.LllDeterminantQuality62.weighted_prefix_product
+#print axioms Cryptopals.LllDeterminantQuality62.prefix_row_product
+#print axioms Cryptopals.LllDeterminantQuality62.prefix_first_power
+#print axioms Cryptopals.LllDeterminantQuality62.full_row_product
+#print axioms Cryptopals.LllDeterminantQuality62.full_first_power

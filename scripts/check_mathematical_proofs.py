@@ -118,6 +118,11 @@ MODULES = (
     "LllPolynomialWork62",
     "LllExpandedWorkPolynomial62",
     "ConcreteLll62PolynomialWork",
+    "LllQualityNorms62",
+    "LllQualityRows62",
+    "LllIntegerCoordinates62",
+    "LllVectorQuality62",
+    "LllDeterminantQuality62",
 )
 
 
