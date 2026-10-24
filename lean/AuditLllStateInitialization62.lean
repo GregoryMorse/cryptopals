@@ -1,0 +1,12 @@
+import LllStateInitialization62
+
+#print axioms Cryptopals.LllStateInitialization62.source_length
+#print axioms Cryptopals.LllStateInitialization62.source_row
+#print axioms Cryptopals.LllStateInitialization62.source_independent
+#print axioms Cryptopals.LllStateInitialization62.source_orthogonal_length
+#print axioms Cryptopals.LllStateInitialization62.source_norm_length
+#print axioms Cryptopals.LllStateInitialization62.source_coefficient_length
+#print axioms Cryptopals.LllStateInitialization62.initialized_orthogonal_list
+#print axioms Cryptopals.LllStateInitialization62.initialized_reconstruction
+#print axioms Cryptopals.LllStateInitialization62.initialized_valid
+#print axioms Cryptopals.LllStateInitialization62.initialization_guard_returns

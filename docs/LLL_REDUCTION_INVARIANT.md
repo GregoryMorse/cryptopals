@@ -1,0 +1,99 @@
+# Global LLL state and processed-prefix preservation
+
+This is the next mathematical part of M06 after
+[complete guarded Gram–Schmidt initialization](LLL_GRAM_SCHMIDT.md).
+It proves the full source update/iteration invariants for arbitrary finite
+rectangular bases. Termination, complexity and the complete published
+branch certificate remain separate obligations.
+
+Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
+Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
+freshness/axiom gate is pending at this source checkpoint.
+
+| Module | Endpoints | Scope |
+|---|---:|---|
+| `LllReductionState62` | 12 | A global unit-triangular reconstruction invariant connects integer basis rows, rational orthogonal witnesses, used coefficients and positive norms. It derives every used dot-product quotient and linear independence of both row families. |
+| `LllSizeReduction62` | 13 | The literal integer-row and coefficient update preserves the entire invariant, lattice and independence. Zero reduction is a no-op. The manual nearest-integer rule gives the exact pivot half-size bound. |
+| `LllDescendingReduction62` | 7 | The complete finite descending loop preserves the invariant/lattice and every unrelated row, leaves geometry unchanged, preserves completed columns and reduces all previous coefficients to magnitude at most `1/2`. |
+| `LllFinitePrefixSums62` | 4 | Used-prefix list tables are identified with finite triangular sums, with exact lengths and no lost zip terms. |
+| `LllStateInitialization62` | 10 | The global state copies the actual proved initialization tables. General independent integer input supplies the global invariant and successful initialization guard; no new orthogonal values or successful-result premise is supplied. |
+| `LllSwapReconstruction62` | 4 | The two-vector change of coordinates and complete finite reconstruction are proved. The actual adjacent-swap source coefficient update equals that coordinate change, including earlier columns and both later-row updates. |
+| `LllAdjacentSwap62` | 13 | The complete adjacent swap preserves reconstruction, mutual orthogonality, positive norms, correct norm values, independence and the integer lattice. It preserves the selected norm product. |
+| `LllStateReplay62` | 7 | Every finite admissible instruction replay preserves the global invariant, independence and integer lattice. Its basis projection is exactly the earlier integer-row replay. Admissibility concerns index order, not rounding/branch selection. |
+| `LllIteration62` | 6 | One complete source outer iteration performs descending size reduction, the `delta=99/100` Lovasz test and the exact source index update. Both branches preserve the global invariant/lattice/independence and keep the next index in `[1,m]`. A failed test gives the local combined-norm ratio decrease. |
+| `LllReducedPrefix62` | 7 | The processed prefix initially holds at index one, extends after a passed test and survives the source swap retreat `max(index-1,1)`. Every outer iteration preserves it. Reaching the end index gives all size and Lovasz inequalities. |
+| `ConcreteLll62ReductionState` | 10 | The actual published integer basis instantiates initialization, full size reduction, finite replay, outer-iteration preservation and the initial/first processed prefixes. Its copied source data are proved equal to the already-certified concrete Gram–Schmidt data. |
+
+## Meaning of the invariant
+
+For `m` rows with `n` coordinates, the state carries an integer basis,
+rational orthogonal witnesses, a total coefficient table and a norm table.
+The reconstruction matrix has entries `mu[i,j]` for `j<i`, one on its
+diagonal and zero above. The last two values are mathematical entries of
+the change-of-basis matrix, not claims about unused C# array cells.
+
+The invariant states reconstruction of every integer row, orthogonality
+of distinct witnesses, correct squared norm values and strict positivity.
+Ordinary linear independence is derived from those properties, rather
+than supplied anew after each update. The source basis and stored tables
+are the algorithm's data; orthogonal witnesses are auxiliary mathematics.
+The hosts need not store them during incremental reduction.
+
+The update proofs cover actual source formulas and signs. In particular,
+the later-row swap updates are `oldLeft - oldMu*oldRight` and
+`oldRight + newMu*updatedRight`; the preceding-column exchange and both
+norm assignments are included. Integer row operations preserve the
+integer lattice, while the orthogonal witnesses describe rational spans.
+
+Every below-diagonal cell read in these proofs has a valid finite index.
+The initialization bridge copies its used table prefixes. It totalizes
+unused cells harmlessly; no result assumes that the hosts' unused default
+structs contain valid normalized rationals.
+
+## Controller result and its boundary
+
+The size-reduction loop runs in source order and uses the proved manual
+rounding rule. A zero selected multiple may be skipped because its full
+update is proved to be the identity. Previously completed columns stay
+within the half-size bound.
+
+A passed Lovasz test extends the processed prefix. On a swap, all earlier
+metadata needed by the retained prefix are unchanged. The boundary case
+at index one is included. The next source index is bounded above by the
+number of rows, so a terminating run's end index is exactly `m`.
+
+The end-index theorem establishes the size and Lovasz inequalities for
+the globally valid state. It does not prove that the unbounded loop
+reaches that index. The fixed instruction replay theorem likewise does
+not establish that rounding and Lovasz selected a supplied instruction
+sequence. Those distinctions are part of the remaining work below.
+
+No Python/C# implementation changed. Both existing runtime receipts still
+match every pinned source and the tested assembly. The full four-route
+comparison of all 15,417 published instructions is reused as runtime
+evidence; it is not promoted to a kernel proof of every branch decision.
+
+## Remaining M06 mathematics
+
+1. **Positive integer potential and termination.** Prove the integer Gram
+   determinant of each basis prefix equals the corresponding product of
+   rational orthogonal norms. Their positive integer product gives a
+   natural measure. Size reduction leaves it unchanged; an adjacent swap
+   multiplies it by the local combined/old-norm ratio, strictly below
+   `99/100` on the failed branch. Combine it with the bounded source index
+   to prove termination of the actual complete loop.
+2. **Applicable complexity bounds.** Bound that initial potential from
+   input dimensions and coefficient heights, derive quantitative swap and
+   iteration bounds, and discharge the relevant arithmetic/bit-growth
+   obligations. Finite operation preservation and a local ratio bound
+   alone are not the paper's polynomial bit-complexity theorem.
+3. **Final checker and published execution.** Complete correspondence to
+   the fresh Gram–Schmidt reducedness checker and certify all reached
+   rounding/Lovasz decisions against the published row receipt, including
+   zero/skipped reductions and forward index transitions. The exact integer
+   replay, extractor and fixed witness certificates already exist.
+
+An arbitrary-data assertion that LLL exposes a specified hidden vector
+still needs its own justified exposure/success domain. Reducedness and
+lattice membership do not establish it. M06 and parent rows 25–26 stay open
+until their remaining requirements are actually discharged.

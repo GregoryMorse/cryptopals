@@ -1,0 +1,6 @@
+import LllSwapReconstruction62
+
+#print axioms Cryptopals.LllSwapReconstruction62.combination_split_two
+#print axioms Cryptopals.LllSwapReconstruction62.swap_two_terms
+#print axioms Cryptopals.LllSwapReconstruction62.swapped_combination
+#print axioms Cryptopals.LllSwapReconstruction62.source_triangular_swap

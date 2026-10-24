@@ -51,6 +51,17 @@ MODULES = (
     "LllGramSchmidtState62",
     "LllGramSchmidtGuard62",
     "ConcreteLll62GramSchmidt",
+    "LllReductionState62",
+    "LllSizeReduction62",
+    "LllDescendingReduction62",
+    "LllFinitePrefixSums62",
+    "LllStateInitialization62",
+    "LllSwapReconstruction62",
+    "LllAdjacentSwap62",
+    "LllStateReplay62",
+    "LllIteration62",
+    "LllReducedPrefix62",
+    "ConcreteLll62ReductionState",
 )
 
 
@@ -246,6 +257,15 @@ def main() -> None:
         "and norm tables reconstruct every input row, and independent nonempty "
         "input passes the actual zero-norm guard. The published host matrix "
         "instantiates this initialization without supplied orthogonal data. "
+        "A global unit-triangular state invariant connects integer rows, "
+        "orthogonal witnesses and the used source tables. Actual table "
+        "initialization, integer and descending size reductions, complete "
+        "adjacent swaps, finite instruction replay and the delta=99/100 "
+        "outer iteration preserve that invariant and the integer lattice. "
+        "The processed prefix is preserved across both source branches; "
+        "reaching the end index gives the reduction inequalities. "
+        "Integer-potential termination, full complexity and complete published "
+        "branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
