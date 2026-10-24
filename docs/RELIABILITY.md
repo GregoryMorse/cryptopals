@@ -964,8 +964,9 @@ The following patterns have zero modeled wrong-answer probability:
   needs only absence of a wrong-vs-true tag match. Both fully manual hosts
   recover the official and boundary secrets and perform a final public
   check. The arithmetic budget `268057 / 2^256 < 2^-128` is established,
-  but the full manual CRT/final-return theorem and actual failure-event
-  composition with a complete-derived-tag ideal model remain open. The
+  and the actual manual CRT fold and full solution-set semantics now have
+  audited mathematical proofs. The protocol final-return theorem and actual
+  failure-event composition with a complete-derived-tag ideal model remain open. The
   assumption boundary must include SHA-256 key derivation; distinct HMAC
   keys alone do not establish it. See [the remaining composition](SUBGROUP_HOST_REFINEMENT.md);
 - the x-only Challenge 60 attack uses a twist MAC transcript to select one

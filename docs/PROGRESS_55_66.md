@@ -1,5 +1,46 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: mathematics-first checkpoint, 50 new endpoints
+
+The current instruction prioritizes pure mathematics and delegates the
+protocol/security-model work separately. The precise task/delegation map is
+in [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Mixed parent rows remain
+open: this pass closes mathematical subgates rather than whole challenges.
+
+Five new source/audit pairs prove:
+
+- `GeneralizedCrtCorrectness` (8): soundness of the manual CRT fold,
+  rejection exactly for unsatisfiable positive-modulus systems, the complete
+  solution set modulo its LCM, and a unique canonical representative.
+- `BoundedSearchBudget` (13): counted finite scans and incremental tables,
+  exact exhaustion counts, table cardinality at most the width, bounded
+  search work at most twice the width, and completeness even with repeated
+  powers. These are abstract iteration/table counts, not machine resources.
+- `CyclicCoordinateEnumeration` (9): coverage and injectivity of a full
+  modular coordinate scan from any starting offset, exact image cardinality,
+  predicate-scan completeness and finite cost. Existing concrete curve
+  certificates already supply accepted coordinates for the published scans.
+- `SignedCongruenceEnumeration` (12): both residue signs, zero and
+  self-inverse singleton cases, all compatible generalized-CRT classes,
+  soundness/completeness and at most `2^n` combinations.
+- `IntegerLatticeRowOperations` (8): inverse integer row reductions,
+  preservation of the entire integer lattice by reductions/permutations,
+  and preservation by every finite valid sequence. This does not assert
+  that a reduction algorithm always exposes a chosen short vector.
+
+`python scripts/check_mathematical_proofs.py --refresh` passes a fresh
+18-local-module check and all 72 exact axiom endpoints: these 50 plus the
+22 existing manual Euclid/inverse and CRT update/fold endpoints. Only
+standard foundational axioms occur. All new pairs and the combined query
+use `-M 2048`; source/configuration/checker hashes match before and after.
+The [receipt](benchmarks/mathematics-first-proofs.json) records the scope.
+The focused registry preserves the exact original mathematical library
+blocks and options, avoiding repeated loading of unrelated registrations.
+
+No protocol implementation or new remote RC4 job is part of this pass.
+The full repository-generated audit remains open, and the parent queue
+still contains 58 rows: 28 closed, four superseded and 26 open.
+
 ## 2026-10-24: Challenge 57 manual routes and 32 source endpoints verified
 
 The manual flag now reaches unsigned encoding, handwritten SHA-256/HMAC,

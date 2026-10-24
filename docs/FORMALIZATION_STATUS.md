@@ -1,5 +1,14 @@
 # End-to-end proof status
 
+**Mathematics-first checkpoint (2026-10-24).** Five new source/audit pairs
+add 50 theorems on generalized CRT solution sets, counted group search,
+cyclic coordinate coverage, signed congruence enumeration and integer
+lattice preservation. The focused 18-module freshness check and all 72
+exact axiom queries pass at 2 GiB with only foundational axioms. See the
+[mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
+[receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
+subgates; mixed parent challenge rows and the full repository audit remain open.
+
 **Challenge 57 first source checkpoint (2026-10-24): partial, row 11 open.**
 Both hosts now execute fully manual arithmetic, unsigned encoding,
 SHA-256/HMAC and comparison, retain efficient reference routes, and check
@@ -8,8 +17,10 @@ the recovered scalar against Bob's public key. Three complete cases
 Thirty-two new source endpoints pass fresh foundational-only audits at
 2 GiB: exact byte equality, injective encoding, incremental scan and cost,
 computed trial-factor/seed plan and general Euclid/inverse correctness.
-The actual CRT fold/final-return theorem and its complete ideal-derived-tag
-failure bound are still required. See [the precise source map](SUBGROUP_HOST_REFINEMENT.md).
+The actual manual CRT fold and complete solution-set semantics now have
+audited mathematical proofs. Their composition with the protocol's final
+return and the complete ideal-derived-tag failure bound are still required.
+See [the precise source map](SUBGROUP_HOST_REFINEMENT.md).
 
 **Challenge 56 accepted conditional closure (2026-10-24).** Rows 09–10
 are closed under explicit `RC4ScoreMomentTotal.H_RC4` and the stated

@@ -1,10 +1,12 @@
 # Challenge 57: host refinement and remaining composition
 
-Status, 2026-10-24: row 11 remains **open**. Complete manual/reference host
-recovery and 32 new source-refinement endpoints now pass. The manual CRT
-fold and end-to-end ideal-tag probability composition are the remaining
-exit obligations; this checkpoint does not claim the whole challenge's
-`2^-128` guarantee.
+Status, 2026-10-24: row 11 remains **open**. The earlier 32-endpoint source
+audit is supplemented by audited mathematical proofs of the actual manual
+generalized CRT update/fold and its complete solution-set semantics.
+The protocol's final-return composition and end-to-end ideal-tag probability
+composition remain open; this checkpoint does not claim the whole
+challenge's `2^-128` guarantee. See the
+[mathematics-only checkpoint](MATHEMATICAL_GAPS.md).
 
 ## Completed source work
 
@@ -26,6 +28,8 @@ both gcd routes, including compatible shared factors and conflicts.
 | `SubgroupSource57` — 12 endpoints | XOR/OR byte comparison equals list equality; unsigned encoding is injective; incremental multiplication visits the exact subgroup powers; the finite scan returns the first match with exact comparison count; no wrong-vs-true tag match gives the true residue; canonical modular multiplication/powers agree with the unit-group model. |
 | `SubgroupPlan57` — 15 endpoints | The actual trial-divisor program computes the selected twelve-factor prefix from the published cofactor. Its 32,768-step candidate budget and counter range are proved. Product stopping is certified. The seed program accepts the first candidate within four tests, and instantiates the existing exact-order certificates. Twelve oracle queries and at most 268,069 tag comparisons suffice. |
 | `SubgroupArithmetic57` — 5 endpoints | Manual Euclid computes gcd; the signed inverse loop preserves its modular invariant and computes gcd; every coprime admissible inverse returns correctly; non-coprime input rejects. No library gcd/inverse is called by the program definitions. |
+| `SubgroupCrt57` — 17 endpoints | Actual manual gcd/inverse CRT update, compatible shared factors, conflict rejection, signed division/remainder agreement, canonical residues and the sequential fold's reconstruction of every common integer solution. |
+| `GeneralizedCrtCorrectness` — 8 endpoints | Complete fold soundness; rejection exactly for unsatisfiable systems with positive moduli; every solution characterized modulo the computed LCM; uniqueness of the canonical representative. |
 
 The [focused proof receipt](benchmarks/subgroup57-source-proofs.json)
 checks all 32 exact endpoints with only standard foundational axioms,
@@ -40,13 +44,14 @@ python scripts/check_subgroup57_proofs.py --refresh
 
 ## Exact remaining work
 
-1. **Manual CRT and final source result.** Refine the hosts' generalized
-   CRT update, including negative differences, compatible shared-factor
-   branches and reject behavior. Compose the actual selected coprime
+1. **Final source result.** The generalized CRT mathematical update and
+   complete fold are now proved, including negative differences, compatible
+   shared-factor branches and conflict rejection. Compose the selected coprime
    prefix, incremental residue scans, scalar range and public-key check
-   into the complete host return. The existing mathematical CRT theorem
-   and the newly proved inverse loop supply its ingredients, but not yet
-   this full program theorem.
+   into the complete host return. The preserved `SubgroupHost57.lean` draft
+   remains unregistered and has not passed compilation; it is not a proof
+   receipt. The [mathematical audit](benchmarks/mathematics-first-proofs.json)
+   covers the manual CRT components, not this protocol composition.
 2. **Total ideal-tag bound.** Use the exact wrong-vs-true candidate event,
    rather than full subgroup tag injectivity. There are 268,057 possible
    wrong comparisons. State the ideal law at the complete service

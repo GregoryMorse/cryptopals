@@ -272,3 +272,4 @@ config.local.json
 # Generated focused Lean configuration; the checker removes it on exit.
 /lean/lakefile.rc4-host56-*.toml
 /lean/lakefile.subgroup57-*.toml
+/lean/lakefile.mathematics-*.toml

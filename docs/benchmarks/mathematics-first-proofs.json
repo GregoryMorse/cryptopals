@@ -1,0 +1,425 @@
+{
+  "recordedAtUtc": "2026-10-24T02:51:01.966326+00:00",
+  "passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "memoryCapMiB": 2048,
+  "memoryCapScope": "Listed mathematical source/audit targets and combined endpoint query; retained dependency target caps are unchanged",
+  "theorems": 72,
+  "localDependencyModules": 18,
+  "lakeFreshnessChecked": true,
+  "sourceSha256": {
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/AuditSubgroupArithmetic57.lean": "57866e06c7a859ac182f816d490d5312a992cf8ec9fad16688a2d01af29d2b13",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/AuditSubgroupCrt57.lean": "544e88c60e0464e0f5843656d8d7ffefc5cbbd7d94e507cb14377f1b0977a780",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/AuditGeneralizedCrtCorrectness.lean": "b59998635b492a3aa69b3757992f3fe2beae9227e8211fdd75b348f18d342405",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/AuditBoundedSearchBudget.lean": "f4cb01ea047263fca5bad393b760490341bb741057d880ce5b1e470ea242904b",
+    "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+    "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+    "lean/AuditCyclicCoordinateEnumeration.lean": "68ca49120ef867748cae478ac135f79a7c85adf95790e439c47272cf6a3d3bd0",
+    "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+    "lean/AuditSignedCongruenceEnumeration.lean": "010642f3ec5487e41f029137da426ab49e8ee24b1ddac433fc94c8486c8d3c71",
+    "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25",
+    "lean/AuditIntegerLatticeRowOperations.lean": "a3d47abbb5ca7a779e10d8cf176c2942607df976a782691d75d25b42873f052e",
+    "lean/lakefile.toml": "de6ce2c1bc4998d1c024aa7c4b2a5cc105dfdd790172800fffacfa3bc808df2c",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "scripts/check_mathematical_proofs.py": "6cebcc87ad711674a41264956768e792ee905e8e88f2fa752cd2fb27ec54e8bb",
+    "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
+    "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
+  },
+  "theoremNames": [
+    "Cryptopals.SubgroupArithmetic57.gcd_loop_correct",
+    "Cryptopals.SubgroupArithmetic57.inverse_loop_gcd",
+    "Cryptopals.SubgroupArithmetic57.inverse_loop_invariant",
+    "Cryptopals.SubgroupArithmetic57.inverse_correct",
+    "Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime",
+    "Cryptopals.SubgroupCrt57.reduced_period_eq_lcm",
+    "Cryptopals.SubgroupCrt57.compatibility_of_actual",
+    "Cryptopals.SubgroupCrt57.updated_congruences",
+    "Cryptopals.SubgroupCrt57.step_succeeds_of_compatible",
+    "Cryptopals.SubgroupCrt57.step_rejects_conflict",
+    "Cryptopals.SubgroupCrt57.step_recovers_actual",
+    "Cryptopals.SubgroupCrt57.step_none_iff_conflict",
+    "Cryptopals.SubgroupCrt57.normalized_tmod_eq_emod",
+    "Cryptopals.SubgroupCrt57.remainder_zero_agrees",
+    "Cryptopals.SubgroupCrt57.compatible_signed_quotient",
+    "Cryptopals.SubgroupCrt57.signed_step_rejects_nonpositive",
+    "Cryptopals.SubgroupCrt57.period_positive",
+    "Cryptopals.SubgroupCrt57.canonical_remainder",
+    "Cryptopals.SubgroupCrt57.fold_recovers_actual",
+    "Cryptopals.SubgroupCrt57.run_empty",
+    "Cryptopals.SubgroupCrt57.run_recovers_actual",
+    "Cryptopals.SubgroupCrt57.period_of_mapped_records",
+    "Cryptopals.GeneralizedCrtCorrectness.step_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.fold_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.run_sound",
+    "Cryptopals.GeneralizedCrtCorrectness.run_some_iff",
+    "Cryptopals.GeneralizedCrtCorrectness.run_none_iff_unsatisfiable",
+    "Cryptopals.GeneralizedCrtCorrectness.input_modulus_divides_period",
+    "Cryptopals.GeneralizedCrtCorrectness.solution_set",
+    "Cryptopals.GeneralizedCrtCorrectness.unique_canonical_solution",
+    "Cryptopals.BoundedSearchBudget.first_some_result",
+    "Cryptopals.BoundedSearchBudget.first_some_count_le",
+    "Cryptopals.BoundedSearchBudget.failed_scan_counts_all",
+    "Cryptopals.BoundedSearchBudget.table_domain_card_le",
+    "Cryptopals.BoundedSearchBudget.table_domain_card_exact",
+    "Cryptopals.BoundedSearchBudget.table_domain_iff_lookup",
+    "Cryptopals.BoundedSearchBudget.counted_walk_result",
+    "Cryptopals.BoundedSearchBudget.counted_walk_cost_le",
+    "Cryptopals.BoundedSearchBudget.counted_search_result",
+    "Cryptopals.BoundedSearchBudget.counted_search_cost_le",
+    "Cryptopals.BoundedSearchBudget.counted_search_recovers",
+    "Cryptopals.BoundedSearchBudget.walk_search_complete",
+    "Cryptopals.BoundedSearchBudget.counted_search_none_iff",
+    "Cryptopals.CyclicCoordinateEnumeration.offset_within_and_hits",
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_scan_injective",
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_image_eq_range",
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_image_card",
+    "Cryptopals.CyclicCoordinateEnumeration.counted_scan_result",
+    "Cryptopals.CyclicCoordinateEnumeration.counted_scan_cost_le",
+    "Cryptopals.CyclicCoordinateEnumeration.scan_complete",
+    "Cryptopals.CyclicCoordinateEnumeration.scan_none_iff",
+    "Cryptopals.CyclicCoordinateEnumeration.failed_scan_cost_exact",
+    "Cryptopals.SignedCongruenceEnumeration.mem_sign_options",
+    "Cryptopals.SignedCongruenceEnumeration.sign_options_length_le",
+    "Cryptopals.SignedCongruenceEnumeration.zero_has_one_sign",
+    "Cryptopals.SignedCongruenceEnumeration.self_inverse_has_one_sign",
+    "Cryptopals.SignedCongruenceEnumeration.enumerate_length_le",
+    "Cryptopals.SignedCongruenceEnumeration.enumerated_moduli_positive",
+    "Cryptopals.SignedCongruenceEnumeration.enumeration_covers",
+    "Cryptopals.SignedCongruenceEnumeration.enumeration_sound",
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_represented",
+    "Cryptopals.SignedCongruenceEnumeration.returned_signed_solution",
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_set",
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_count_le",
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_at",
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_other",
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_inverse",
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_lattice_le",
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_preserves_lattice",
+    "Cryptopals.IntegerLatticeRowOperations.permutation_preserves_lattice",
+    "Cryptopals.IntegerLatticeRowOperations.operation_preserves_lattice",
+    "Cryptopals.IntegerLatticeRowOperations.replay_preserves_lattice"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupArithmetic57.inverse_loop_gcd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupArithmetic57.inverse_loop_invariant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupArithmetic57.inverse_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.reduced_period_eq_lcm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.compatibility_of_actual": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.updated_congruences": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_succeeds_of_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_rejects_conflict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.step_none_iff_conflict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.normalized_tmod_eq_emod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.remainder_zero_agrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.compatible_signed_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.signed_step_rejects_nonpositive": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.period_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.canonical_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.fold_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.run_empty": [
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.run_recovers_actual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SubgroupCrt57.period_of_mapped_records": [],
+    "Cryptopals.GeneralizedCrtCorrectness.step_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.fold_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_some_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.run_none_iff_unsatisfiable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.input_modulus_divides_period": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.solution_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GeneralizedCrtCorrectness.unique_canonical_solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.first_some_result": [
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.first_some_count_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.failed_scan_counts_all": [
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.table_domain_card_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.table_domain_card_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.table_domain_iff_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_walk_result": [
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_walk_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_search_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_search_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_search_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.walk_search_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.BoundedSearchBudget.counted_search_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.offset_within_and_hits": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_scan_injective": [
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_image_eq_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.coordinate_image_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.counted_scan_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.counted_scan_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.scan_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.scan_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CyclicCoordinateEnumeration.failed_scan_cost_exact": [
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.mem_sign_options": [
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.sign_options_length_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.zero_has_one_sign": [
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.self_inverse_has_one_sign": [
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.enumerate_length_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.enumerated_moduli_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.enumeration_covers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.enumeration_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_represented": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.returned_signed_solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignedCongruenceEnumeration.signed_solution_count_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_at": [
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_other": [
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_lattice_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.reduce_row_preserves_lattice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.permutation_preserves_lattice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.operation_preserves_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.IntegerLatticeRowOperations.replay_preserves_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "focusedConfigurationSha256": "5c3d6c02fcfa28993631cadf2010805eb6a7090e19a8e95c12f3b58a7a84853d",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation. No cryptographic distribution, protocol execution or physical resource claim."
+}

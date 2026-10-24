@@ -1,6 +1,6 @@
 # Lean proof coverage
 
-The Lean toolchain is pinned to `v4.35.0-rc3`. The refreshed inventory on
+The Lean toolchain is pinned to `v4.35.0-rc3`. The last successful inventory on
 2026-10-24 found **32,664 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
@@ -12,6 +12,15 @@ from those *audit listings*, not absent from the Lean sources. There are
 189 repeated static listings. The generated gate groups the 15,100
 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
+
+The later mathematics-first checkpoint adds 50 public endpoints and passes
+its separate 18-module/72-endpoint focused gate at 2 GiB; see
+[the exact receipt](benchmarks/mathematics-first-proofs.json). A subsequent
+`python scripts/check_proof_coverage.py --report` exits with an error because
+the preserved `SubgroupHost57.lean` protocol draft is unregistered. Thus the
+figures above are the earlier successful inventory, not refreshed totals.
+That draft and the global audit remain separate open work; the focused
+mathematical result does not imply repository-wide success.
 
 Run `python scripts/check_proof_coverage.py --report` for the inventory,
 `python scripts/check_proof_coverage.py` for its generated axiom checks,

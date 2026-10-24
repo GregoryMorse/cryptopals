@@ -1,0 +1,216 @@
+"""Build and audit the mathematics-only arithmetic, search and lattice endpoints."""
+
+from __future__ import annotations
+
+import argparse
+import atexit
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import tomllib
+from datetime import UTC, datetime
+from hashlib import sha256
+from pathlib import Path
+
+from _common import ROOT, entrypoint
+from build_lean_serial import dependency_order, invoke, lake_path
+from check_proof_coverage import ALLOWED_AXIOMS, DEPENDENCIES
+
+MODULES = (
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "GeneralizedCrtCorrectness",
+    "BoundedSearchBudget",
+    "CyclicCoordinateEnumeration",
+    "SignedCongruenceEnumeration",
+    "IntegerLatticeRowOperations",
+)
+
+
+def mathematics_configuration(
+    source: str, closure: list[str], audits: list[str]
+) -> str:
+    """Keep exact registry blocks for this closure of root modules only."""
+    config = tomllib.loads(source)
+    assert all("." not in name for name in closure), (
+        "Extend library-owner selection for nested modules"
+    )
+    entries = {entry["name"]: entry for entry in config["lean_lib"]}
+    assert set(closure) <= entries.keys()
+    assert all(set(entries[name].get("needs", [])) <= set(closure) for name in closure)
+    assert all(
+        "roots" not in entries[name] and "globs" not in entries[name]
+        for name in closure
+    ), "This gate expects ordinary root-library registrations"
+    header, *blocks = re.split(r"(?m)^\[\[lean_lib\]\][ \t]*$", source)
+    header = re.sub(
+        r"^defaultTargets\s*=.*$",
+        "defaultTargets = " + json.dumps(audits),
+        header,
+        flags=re.M,
+    )
+    chosen = [
+        "[[lean_lib]]" + block
+        for block in blocks
+        if tomllib.loads("[[lean_lib]]" + block)["lean_lib"][0]["name"] in closure
+    ]
+    result = header + "".join(chosen)
+    focused = tomllib.loads(result)
+    assert {entry["name"]: entry for entry in focused["lean_lib"]} == {
+        name: entries[name] for name in closure
+    }
+    assert focused["defaultTargets"] == audits
+    assert {
+        key: value
+        for key, value in focused.items()
+        if key not in ("lean_lib", "defaultTargets")
+    } == {
+        key: value
+        for key, value in config.items()
+        if key not in ("lean_lib", "defaultTargets")
+    }
+    return result
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--refresh", action="store_true")
+    args = parser.parse_args()
+    lean = ROOT / "lean"
+    audits = ["Audit" + name for name in MODULES]
+    closure, _ = dependency_order(audits)
+    files = [f"lean/{name.replace('.', '/')}.lean" for name in closure]
+    files += ["lean/lakefile.toml", "lean/lake-manifest.json", "lean/lean-toolchain"]
+    files += [
+        "scripts/check_mathematical_proofs.py",
+        "scripts/build_lean_serial.py",
+        "scripts/check_proof_coverage.py",
+        "scripts/_common.py",
+    ]
+    pins = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in files}
+    focused = mathematics_configuration(
+        (lean / "lakefile.toml").read_text(encoding="utf-8"), closure, audits
+    )
+    with tempfile.NamedTemporaryFile(
+        prefix="lakefile.mathematics-", suffix=".toml", dir=lean, delete=False
+    ) as temporary:
+        config = Path(temporary.name)
+    config.write_text(focused, encoding="utf-8")
+    atexit.register(config.unlink, missing_ok=True)
+    os.environ.update(
+        CRYPTOPALS_LEAN_CONFIG=str(config),
+        LEAN_NUM_THREADS="2",
+        LAKE_ARTIFACT_CACHE="false",
+        LAKE_RESTORE_ARTIFACTS="false",
+        LAKE_CACHE_DIR="",
+    )
+    if args.refresh:
+        subprocess.run(
+            [
+                sys.executable,
+                str(ROOT / "scripts/build_lean_serial.py"),
+                "--strategy",
+                "dfs",
+                *audits,
+            ],
+            cwd=ROOT,
+            check=True,
+        )
+    lake = lake_path(None)
+    fresh = invoke(lake, audits, check_only=True)
+    if fresh.returncode:
+        raise RuntimeError(
+            "Stale mathematics targets; rerun with --refresh\n"
+            + (fresh.stdout + fresh.stderr)[-2500:]
+        )
+    expected, artifacts, setup = [], {}, None
+    for module, audit in zip(MODULES, audits, strict=True):
+        names = re.findall(
+            r"^theorem (\w+)",
+            (lean / f"{module}.lean").read_text(encoding="utf-8"),
+            re.M,
+        )
+        printed = re.findall(
+            r"^#print axioms (\S+)$",
+            (lean / f"{audit}.lean").read_text(encoding="utf-8"),
+            re.M,
+        )
+        assert printed == [f"Cryptopals.{module}.{name}" for name in names]
+        expected.extend(printed)
+        setup = json.loads((lean / f".lake/build/ir/{audit}.setup.json").read_text())
+        artifacts.update(setup["importArts"])
+    assert len(expected) == len(set(expected))
+    work = ROOT / "outputs/research/mathematics"
+    work.mkdir(parents=True, exist_ok=True)
+    source = work / "FocusedMathematicsAudit.lean"
+    source.write_text(
+        "".join(f"import {name}\n" for name in MODULES)
+        + "\n"
+        + "".join(f"#print axioms {name}\n" for name in expected),
+        encoding="utf-8",
+    )
+    setup.update(name=source.stem, importArts=artifacts)
+    setup_path = work / "FocusedMathematicsAudit.setup.json"
+    setup_path.write_text(json.dumps(setup), encoding="utf-8")
+    result = subprocess.run(
+        [
+            str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
+            "-M",
+            "2048",
+            str(source),
+            "--setup",
+            str(setup_path),
+        ],
+        cwd=lean,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    (work / "focused-axioms.log").write_text(
+        result.stdout + result.stderr, encoding="utf-8"
+    )
+    if result.returncode:
+        raise RuntimeError((result.stdout + result.stderr)[-4000:])
+    found = DEPENDENCIES.findall(result.stdout)
+    assert [name for name, _ in found] == expected
+    used = {
+        name: sorted(v.strip() for v in values.split(",") if v.strip())
+        for name, values in found
+    }
+    assert all(set(values) <= ALLOWED_AXIOMS for values in used.values())
+    assert all(
+        sha256((ROOT / name).read_bytes()).hexdigest() == value
+        for name, value in pins.items()
+    )
+    report = {
+        "recordedAtUtc": datetime.now(UTC).isoformat(),
+        "passed": True,
+        "toolchain": (lean / "lean-toolchain").read_text().strip(),
+        "memoryCapMiB": 2048,
+        "memoryCapScope": "Listed mathematical source/audit targets "
+        "and combined endpoint query; "
+        "retained dependency target caps are unchanged",
+        "theorems": len(expected),
+        "localDependencyModules": len(closure),
+        "lakeFreshnessChecked": True,
+        "sourceSha256": pins,
+        "theoremNames": expected,
+        "axiomDependencies": used,
+        "focusedConfigurationSha256": sha256(config.read_bytes()).hexdigest(),
+        "scope": "Pure mathematical generalized CRT solution sets, signed integer "
+        "arithmetic, finite group search, first-insert tables, counted loop bounds, "
+        "cyclic coordinate coverage, signed solution classes "
+        "and integer lattice preservation. "
+        "No cryptographic distribution, protocol execution or physical resource claim.",
+    }
+    (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
+        json.dumps(report, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"PASS {len(expected)} exact mathematical endpoints; standard axioms only")
+
+
+if __name__ == "__main__":
+    entrypoint(main)

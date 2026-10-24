@@ -1,0 +1,90 @@
+# Mathematics-first work queue
+
+Checkpoint: 2026-10-24. This is a decomposition of the existing
+[remaining-gap queue](REMAINING_GAPS.md), not a new claim that every parent
+row is a missing mathematical theorem. Per the current instruction, this
+workstream handles pure mathematics and Lean proofs. Protocol execution,
+attack implementation, cryptographic distribution hypotheses and operational
+failure accounting belong to the separately delegated workstream.
+
+This queue has twelve scoped tasks: four mathematical endpoints are closed,
+and eight tasks remain open or partial. M06 additionally has its general
+lattice-preservation subgate closed. The parent queue still has 26 open rows.
+
+Schoof and SEA's mathematical obligations, including actual curve cardinality,
+signed Frobenius residues, Elkies kernels, guarded Atkin observations and the
+complete controller, are already recorded as closed in rows 13–19. Do not
+reimplement them. Their repository-wide release audit remains a different gate.
+
+## Ordered mathematical tasks
+
+Each task has a concrete endpoint. A checked existing theorem is reused;
+an unproved host-to-model bridge is not described as missing group theory.
+
+| Task | Parent rows | Mathematical endpoint | State |
+|---|---|---|---|
+| M01: generalized CRT solution set | 11, 21, 23 | For arbitrary integer residues and positive, possibly overlapping moduli, prove the manual fold rejects exactly the unsatisfiable systems. Characterize every solution modulo the LCM and prove uniqueness of the canonical representative. Include signed remainder/division semantics. | **Closed for this mathematical endpoint.** Eight endpoints in `GeneralizedCrtCorrectness`, reusing the proved manual arithmetic and CRT update. |
+| M02: bounded group search and finite work | 12, mathematical part of 22 | Relate a counted first-success scan and counted first-insert table to the already-proved bounded search. Prove finite lookup/iteration/table-entry bounds, including duplicate points and early termination. | **Closed for this mathematical endpoint.** Thirteen endpoints in `BoundedSearchBudget`. Search completeness does not require unique exponents. Table cardinality is at most the width; counted work is at most twice the width. |
+| M03: finite coordinate selection | 20 | Prove complete coverage, injectivity and predicate-scan termination over all canonical coordinates from any start. Reuse the certified accepted coordinates for the published curves. | **Closed for this mathematical endpoint.** Nine endpoints in `CyclicCoordinateEnumeration` prove generic coverage/counting. Existing `ConcreteChallenge60HostPredicate.published_prime_host_scans_succeed` and `published_combined_host_scan_succeeds` supply accepted-coordinate existence. Remaining host arithmetic/predicate correspondence belongs to the mixed parent row. |
+| M04: signed residue combinations | 21 | Prove finite enumeration retains exactly all compatible combinations of the two residue signs; handle zero and coincident signs without losing the actual class. Compose with generalized CRT. | **Closed for this mathematical endpoint.** Twelve endpoints in `SignedCongruenceEnumeration` characterize the full union of solution classes and prove a `2^n` combination bound. The separate public-point-lift/source composition remains in parent row 21; `ConcreteChallenge60Sign` already proves the coordinate translation and published sign distinction. |
+| M05: alternative-domain algebra and finite selection | 23–24 | Reuse the concrete prime/exact-order certificates; prove the finite arithmetic candidate selector preserves its specified domain and its defining group/exponent equations. | Open algorithmic composition. The duplicate-domain identities themselves already exist. Security-oracle integration is delegated. |
+| M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice and connect the reduction decisions to the certified replay. Arbitrary-data success must retain an explicit justified short-vector/exposure hypothesis. | **General lattice preservation closed:** eight endpoints in `IntegerLatticeRowOperations`, including inverses and finite sequences of valid reductions/swaps, pass compilation, freshness and exact axiom checks at 2 GiB. `ConcreteLll62SourceBridge.receipt_input_eq_host_basis` already identifies the 22-dimensional basis. The remaining exact row-array correspondence and rational Gram–Schmidt/rounding/Lovasz decisions must still connect the host execution to the 15,417-operation replay; its fixed witness and first-match extractor are already certified. |
+| M07: finite-field polynomial factorization | 27 | Prove the implemented square-free, distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, with multiplicities, first-match selection and finite termination. | Open loop refinement. `GF128WordFactorization` and `GF128WordFullFactorization` contain the existing finite splitter mathematics. |
+| M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | Open composition. Abstract independence, bit packing, explicit spans and Gray enumeration have existing proofs. |
+| M09: binary row reduction and nullspaces | 30 | Prove the mathematical row-generation and elimination loops implement the specified linear maps for dimensions 1–128, preserving their row space and returning a certified kernel basis. | Open loop refinement; existing packed row, RREF and nullspace certificates are reusable. |
+| M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-equation affine solver and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
+| M11: coordinate search and bounded group tables | Mathematical part of 35 | Reuse the finite coordinate enumeration and group-search lemmas to identify the source-shaped bounded table computation with its existing fixed-fixture and 32-bit-domain mathematical completion theorem. | Open refinement. Fault predicates and oracle interpretation are delegated. |
+| M12: historical integer arithmetic | Mathematical part of 37 | Identify the isolated limb/carry computation with the proved noncanonical subtraction interval, including all boundary cases. | Mathematical interval theorem exists; literal arithmetic-loop correspondence is open. The historical fault implementation and adaptive recovery are delegated. |
+
+These are twelve scoped mathematical/refinement tasks, not twelve new parent
+rows. A task closes only after its Lean source compiles, its exact theorem
+names pass an axiom audit, and its scope is recorded. Use the pinned Lean
+4.35.0-rc3 toolchain and a 2,048 MiB compiler ceiling where feasible.
+
+## Verification of this pass
+
+This pass adds **50** exact theorem endpoints: 42 for M01–M04 and eight for
+the general lattice-preservation part of M06. The **18-module** freshness
+check and **72-endpoint** combined axiom audit pass. The additional 22
+endpoints are the existing manual Euclid/inverse and CRT update/fold theorems.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. All new source/audit
+targets and the combined query use `-M 2048`.
+
+Run `python scripts/check_mathematical_proofs.py --refresh`. The checker
+retains the original registry blocks and compiler options for the exact
+local mathematical dependency closure, verifies source hashes before/after,
+and compares the exact expected theorem list with the actual axiom output.
+The final [focused receipt](benchmarks/mathematics-first-proofs.json) records
+its completed scope. No parent challenge row closes just from this receipt.
+
+The separate repository inventory command currently fails on the preserved,
+unregistered `SubgroupHost57.lean` draft. The existing global inventory totals
+are consequently labeled as the last successful snapshot in
+[PROOF_COVERAGE.md](PROOF_COVERAGE.md). This pass does not register or repair
+that unfinished protocol composition as part of a mathematical proof claim.
+
+## Delegation boundary
+
+The following remain visible in the parent queue but are outside this
+mathematics-only execution pass:
+
+- Row 11's complete derived-tag collision law, probability composition and
+  protocol final-return bridge; corresponding ideal-tag/oracle parts of 12
+  and 22. Generic counting/union lemmas may be reused, but this pass does not
+  assert a cryptographic distribution law. The preserved, unregistered
+  `SubgroupHost57.lean` draft has not passed compilation and must not be
+  cited as a finished theorem. Compose its residue-scan result with the now
+  proved manual CRT semantics, then account for both wrong and absent output.
+- Protocol, oracle and cross-language execution refinements in 24, 28,
+  31–32, 34–35, and their operational resource/failure accounting.
+- Row 36's actual adaptive SHA-coordinate hazard; the existing conditional
+  `1/512` theorem does not establish that premise.
+- Historical fault reproduction and adaptive five-bit recovery in 37–38.
+- RC4 distribution/security work and remote RC4 build operations. The accepted
+  conditional result remains documented; this pass does not reopen it.
+- Global generated audits and release work in 39.1–40. These validate proofs
+  and software but are not additional missing mathematical arguments.
+
+No new remote job is started by this workstream. Earlier partial source work
+is preserved. A mathematics task closing does not automatically close its
+mixed parent challenge row.

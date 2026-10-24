@@ -1,0 +1,15 @@
+import BoundedSearchBudget
+
+#print axioms Cryptopals.BoundedSearchBudget.first_some_result
+#print axioms Cryptopals.BoundedSearchBudget.first_some_count_le
+#print axioms Cryptopals.BoundedSearchBudget.failed_scan_counts_all
+#print axioms Cryptopals.BoundedSearchBudget.table_domain_card_le
+#print axioms Cryptopals.BoundedSearchBudget.table_domain_card_exact
+#print axioms Cryptopals.BoundedSearchBudget.table_domain_iff_lookup
+#print axioms Cryptopals.BoundedSearchBudget.counted_walk_result
+#print axioms Cryptopals.BoundedSearchBudget.counted_walk_cost_le
+#print axioms Cryptopals.BoundedSearchBudget.counted_search_result
+#print axioms Cryptopals.BoundedSearchBudget.counted_search_cost_le
+#print axioms Cryptopals.BoundedSearchBudget.counted_search_recovers
+#print axioms Cryptopals.BoundedSearchBudget.walk_search_complete
+#print axioms Cryptopals.BoundedSearchBudget.counted_search_none_iff

@@ -4,7 +4,11 @@
 Python/C# protocol routes and three complete recovery cases pass. Thirty-two
 new endpoints formally connect byte equality, injective encoding,
 incremental scans, computed factor/seed selection and manual Euclid/inverse.
-The actual CRT/final return and total probability composition remain open.
+The manual generalized CRT update/fold and full solution-set semantics are
+now mathematically certified. The protocol final-return and total probability
+composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
+records 50 new endpoints on arithmetic, finite enumeration and lattices;
+it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
 shared value. Injectivity of every subgroup tag pair is stronger than the
