@@ -141,6 +141,12 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "BinaryFreeColumns",
+    "PackedFreeVector",
+    "ComputedBinaryKernel",
+    "BinaryProvenanceReplay",
+    "BinaryKernelCertificate",
+    "GeneratedBinaryCertificate",
     "BinaryColumnController",
     "BinaryColumnInvariant",
     "BinaryColumnRank",
@@ -789,8 +795,23 @@ def main() -> None:
         "There are at most w visited columns, 2*w*r row-search/sweep visits "
         "and w*(r+1) emitted elementary operations, in the stated loop-unit "
         "model. Zero sizes and budgets are included. No preprocessing or "
-        "RREF certificate is supplied. M09.4 kernel extraction/certificate "
-        "and M09.5 highest-pivot helper remain open. "
+        "RREF certificate is supplied. M09.4 computes exactly the ordered "
+        "nonpivot coordinates and derives rank+nullity=width. The literal "
+        "packed free-bit/pivot-bit OR loop equals the abstract free vector; "
+        "the returned vectors are bounded, nonzero, independent and span "
+        "the original kernel. Empty/full kernels and zero sizes are included. "
+        "Original-row provenance replays as exact bounded integers and agrees "
+        "with the low-bit XOR loop. The executable finite-array certificate "
+        "core checks all bounds, distinctness, provenance, both minors and "
+        "manual original equations; acceptance proves the complete kernel "
+        "basis and exact claimed rank. Wrong counts/provenance reject. The "
+        "generated certificate and its exported array shape/range guards "
+        "accept for bounded unsigned input. Exact paired extraction, array "
+        "prefixes and a quadratic extraction work bound are proved. Array "
+        "arities and coordinates are explicit in the typed checker interface; "
+        "no arbitrary malformed raw-list parser is claimed. No supplied "
+        "rank, RREF, basis or accepted certificate is needed by the generated "
+        "route. M09.5 highest-pivot helper remains open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

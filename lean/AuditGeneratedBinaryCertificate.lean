@@ -1,0 +1,24 @@
+import GeneratedBinaryCertificate
+
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_pivot_bit
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_pivot_bounded
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_pivot_replays
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_pivot_nodup
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_free_nodup
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_checks
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_accepted
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_shape_accepted
+#print axioms Cryptopals.GeneratedBinaryCertificate.generated_source_checks
+#print axioms Cryptopals.GeneratedBinaryCertificate.scan_eq_filter
+#print axioms Cryptopals.GeneratedBinaryCertificate.scanned_free_columns
+#print axioms Cryptopals.GeneratedBinaryCertificate.scanned_vectors
+#print axioms Cryptopals.GeneratedBinaryCertificate.scanned_length
+#print axioms Cryptopals.GeneratedBinaryCertificate.scanned_nullity
+#print axioms Cryptopals.GeneratedBinaryCertificate.prefix_ofFn
+#print axioms Cryptopals.GeneratedBinaryCertificate.exported_pivot_prefix
+#print axioms Cryptopals.GeneratedBinaryCertificate.exported_provenance_prefix
+#print axioms Cryptopals.GeneratedBinaryCertificate.exported_pivots
+#print axioms Cryptopals.GeneratedBinaryCertificate.exported_free
+#print axioms Cryptopals.GeneratedBinaryCertificate.exported_vectors
+#print axioms Cryptopals.GeneratedBinaryCertificate.extraction_work_bound
+#print axioms Cryptopals.GeneratedBinaryCertificate.complete_generated_basis
