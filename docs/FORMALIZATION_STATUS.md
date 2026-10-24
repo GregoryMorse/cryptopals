@@ -1,5 +1,17 @@
 # End-to-end proof status
 
+**Challenge 56 accepted conditional closure (2026-10-24).** Rows 09–10
+are closed under explicit `RC4ScoreMomentTotal.H_RC4` and the stated
+independent uniform-key model. The actual manual histogram/score folds,
+first maximum, runner-up margin, fixed-table guard and complete cookie
+release count calibration rejection, wrong output and absent release
+together at `3*2^-130 < 2^-128`. All 21 new endpoints pass direct
+standard-only audits at 2 GiB. The clean baseline passes 222 modules,
+4,009 freshness jobs and 102 exact endpoints. All current Lean bodies
+match that baseline modulo imports, and current host/cache checks pass.
+The revised parallel configuration remains a repository release-validation
+item; `H_RC4` remains unproved. See [the exact source and receipt scope](RC4_HOST_REFINEMENT.md).
+
 **Challenge 59 clean source validation (2026-10-23 UTC).** The isolated
 Linux rebuild passed for all 1,614 local dependency modules, followed by a
 6,241-job Lake freshness check and the exact 1,632-endpoint axiom audit.

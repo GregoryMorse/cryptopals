@@ -1,12 +1,28 @@
 # Challenge 56: host collection, certified release and total failure
 
-Status, 2026-10-24: the three new source models
-[compile at 2 GiB](benchmarks/rc4-host56-local-sources.json). The
-operational cache, both current host runners and 55 focused Python tests
-pass. All 21 new endpoints also pass a
+Status, 2026-10-24: rows 09–10 are **closed under the accepted explicit
+`H_RC4` hypothesis and agreed mathematical/algorithmic scope**. The three
+new source models [compile at 2 GiB](benchmarks/rc4-host56-local-sources.json),
+and all 21 endpoints pass a
 [direct standard-axiom audit at 2 GiB](benchmarks/rc4-host56-direct-audit.json).
-The fresh dependency build and combined axiom gate are in progress;
-remaining-gap rows 09–10 stay open until that receipt passes.
+Current operational-cache replays and 55 focused Python tests pass.
+
+The [clean source baseline](benchmarks/rc4-host56-clean-build.json) compiled
+all 222 local modules, passed 4,009 Lake freshness jobs and checked
+[102 exact axiom endpoints](benchmarks/rc4-host56-proofs.json). The
+[local receipt verification](benchmarks/rc4-host56-local-verification.json)
+checks hashes, exact names and every axiom dependency. All 222 current
+Lean definition/proof bodies
+[match that baseline](benchmarks/rc4-host56-source-body-identity.json):
+190 files are byte-identical and 32 differ only in imports. Current host
+model files and all 140 host-source pins match exactly.
+
+The remote baseline used a 6 GiB compiler ceiling and at most 32 compilers;
+this does not replace the separate local 2 GiB results. The later
+import/scheduling configuration has local source checks and structural
+tests, but has **not** passed a complete fresh build. That configuration
+validation remains in repository release row 39.4. Neither this closure
+nor the baseline receipt claims a green repository-wide generated audit.
 
 ## Exact contract
 

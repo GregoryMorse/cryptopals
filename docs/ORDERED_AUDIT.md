@@ -3,7 +3,7 @@
 **Current execution queue:** [Remaining gaps](REMAINING_GAPS.md) supersedes
 the historical `Next: Challenge 55` pointer and the old sampler-probability
 claim in row 55. It lists the actual pre-55 exceptions, the deterministic
-Challenge 55 fallback, and the remaining work in numerical order. Challenges 55 and 59 are now closed; the next parent gate is Challenge 56. Historical construction notes below retain their earlier scopes.
+Challenge 55 fallback, and the remaining work in numerical order. Challenges 55, 56 and 59 are now closed under their stated scopes; the next parent gate is Challenge 57. Challenge 56 retains explicit `H_RC4`; [its proof map](RC4_HOST_REFINEMENT.md) separates the clean mathematical baseline from still-open parallel-configuration validation. Historical construction notes below retain their earlier scopes.
 
 Audit challenges in numerical order. For each challenge, retain useful library
 implementations as reference routes, provide a manual Python and C# route for

@@ -1,5 +1,39 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: Challenge 56 conditional host and total-failure gates closed
+
+Rows 09–10 are closed under the accepted explicit `H_RC4` premise. The
+manual score/first-maximum/runner-up loops and complete calibrated cookie
+release now compose with the total bound `3*2^-130 < 2^-128`, including
+calibration rejection and no release. All 21 new theorem endpoints pass
+direct standard-only axiom checks at 2 GiB. Current Python/C# hosts agree
+on 44 score cases, all 512 reference bins and four zero-query checkpoint
+replays; 55 focused Python tests pass. The complete operational calibration
+and attack are now committed beside the independent empirical cache.
+
+The approved source-only remote baseline compiled all 222 local modules,
+passed 4,009 Lake freshness jobs and audited 102 exact endpoints. The
+receiver independently checked snapshot/source hashes, endpoint names,
+axiom sets and successful stages. All current Lean proof/definition bodies
+match that baseline: 190 files are byte-identical and 32 differ only in
+imports. Actual host models and all 140 host-source pins match exactly.
+See [the proof map and receipts](RC4_HOST_REFINEMENT.md).
+
+Independent certificate imports now permit parallel builds. Local ordering
+is retained through explicit requirements; the separate remote
+configuration relaxes 94 scheduling edges behind a 32-compiler cap and
+builds every closure module explicitly. Its revised source-only upload
+awaits specific approval, so that configuration has not passed a fresh
+build. Repository row 39.4 retains this validation. The clean baseline used
+a 6 GiB remote ceiling; the new models and direct audit separately pass
+at 2 GiB locally. No unconditional RC4-law or repository-wide audit claim
+is made. The queue has 58 rows: 28 closed, four superseded and 26 open.
+Five already-closed historical rows had been omitted from the old header
+totals; that bookkeeping correction is not new progress. Only rows 09?10
+are new closures in this checkpoint.
+Next is row 11, Challenge 57; its concrete source findings are in
+[the queued refinement](SUBGROUP_HOST_REFINEMENT.md).
+
 ## 2026-10-23 UTC: Challenge 59 clean Linux rebuild and combined audit passed
 
 All 1,614 local Schoof/SEA dependency modules compiled from the source-only

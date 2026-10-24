@@ -7,8 +7,11 @@ the separate empirical cache. Current Python/C# checkpoint runners replay
 the completed recovery and a missing-margin control with zero new queries.
 The manual score/first-winner/runner-up folds, fixed table guard and complete
 thirty-byte release are connected to the conditional total theorem in
-[the host proof map](RC4_HOST_REFINEMENT.md). The three new models compile
-at 2 GiB; the fresh dependency build and combined axiom gate remain pending.
+[the host proof map](RC4_HOST_REFINEMENT.md). Its accepted mathematical gate
+is closed: the three new models and 21 direct axiom endpoints pass at
+2 GiB; the clean baseline passes 222 modules and 102 exact endpoints.
+All current Lean bodies match that baseline modulo imports. The revised
+parallel build configuration has separate, still-open release validation.
 
 Status: conditional release route, 2026-10-17. The direct-moment route removes
 the historical table-accuracy premise from a selective theorem and proves a
@@ -351,8 +354,10 @@ weight-range and integer moment checks, together with the sample minimum,
 are exactly the Lean qualification event. Its host-shaped rejection theorem
 and full wrong-or-rejected theorem still take the exact RC4-law interior as
 an explicit premise. The bridge does not verify Python/C# compilation or
-the OS entropy implementation. The OS entropy distribution, runtime source
-equivalence and actual RC4 population inequalities remain obligations. The
+the OS entropy implementation. Algorithmic host-loop correspondence is
+now closed in [the host refinement](RC4_HOST_REFINEMENT.md). Physical OS
+entropy and the actual RC4 population inequalities remain explicit model
+premises, rather than conclusions of the implementation proofs. The
 independent attack run has completed; ideal OS-entropy sampling is still a
 model assumption.
 

@@ -10,6 +10,16 @@ total-failure theorem is conditional on the explicit, empirically supported
 `H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
 are not claimed as proved.
 
+Challenge 56's actual manual host release now has its complete algorithmic
+bridge in `RC4HostResult56.conditional_finish_failure_128`. It includes
+operational calibration rejection and every missing-margin/no-cookie path.
+The configured minimum experiment uses 69,958,857,600 queries, with its
+counter bound proved; committed caches make ordinary replay cost zero
+new queries. The 21 new endpoints pass direct 2 GiB axiom checks and a
+clean baseline passes all 102 combined endpoints. Its current Lean bodies
+are unchanged modulo imports. The later parallel configuration remains
+a separate release-validation item. See [the exact contract](RC4_HOST_REFINEMENT.md).
+
 Challenge 55 now has a complete **zero** wrong-or-no-answer theorem for the
 reviewed Python/C# algorithmic route, including the actual host guards,
 cached/reset selector, independent verifier and counted outer loop.

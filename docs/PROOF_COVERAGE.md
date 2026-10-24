@@ -56,6 +56,18 @@ random budget plus one. Complete-attempt parity (52 inputs), 33 focused
 Python tests and C# Set 7 checks pass. The full generated repository gate
 remains open.
 
+Challenge 56 rows 09–10 are also closed under explicit `H_RC4` and the
+agreed mathematical/algorithmic scope. Three new source/audit pairs add
+21 endpoints, all compiled and directly axiom-checked at 2 GiB. The
+[clean source baseline](benchmarks/rc4-host56-clean-build.json) passes
+222 local modules, 4,009 freshness jobs and
+[102 exact endpoints](benchmarks/rc4-host56-proofs.json), with only standard
+axioms. All 222 current definition/proof bodies match that baseline after
+import-only normalization; the actual host models match byte-for-byte.
+The later parallel scheduling configuration has separate release validation
+and is not claimed fresh. See [the receipt verification and scope](RC4_HOST_REFINEMENT.md).
+The 15,100 generated repository endpoints remain their own open gate.
+
 The preceding final Challenge 59 controller checkpoint checks 68 endpoints in eleven
 source/audit pairs: [27 arithmetic endpoints](benchmarks/sea-controller-core-audit.json)
 at 2 GiB and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json)

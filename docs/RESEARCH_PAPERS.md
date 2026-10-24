@@ -1,5 +1,19 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current Challenge 56 source scope (2026-10-24): conditionally closed.**
+The manual Python/C# score, histogram and whole-cookie release routes now
+compose with the rejection-inclusive `3*2^-130 < 2^-128` theorem under
+explicit `RC4ScoreMomentTotal.H_RC4`. Its operational experiment and
+independent empirical validation are committed, verified caches. Neither
+the paper's sampled table nor a passing validation is promoted to a proof
+of the actual uniform-key RC4 output law. All 21 new endpoints pass direct
+axiom checks at 2 GiB; the clean 222-module baseline passes 102 exact
+endpoints. Current Lean bodies match that baseline modulo imports, while
+the subsequent parallel configuration has separate release validation.
+See [the full source/proof map and failure allocation](RC4_HOST_REFINEMENT.md).
+The remaining distribution premise is an accepted research hypothesis,
+not a custom axiom or an outstanding demand for a new RC4 theorem.
+
 **Current Challenge 55 source scope (2026-10-23): closed.** The full
 Wang/Naito path implication and corrected source now compose with the actual
 host replay guards, reset selector, derived cached prefix, manual bytes,
@@ -3335,7 +3349,7 @@ endianness and coordinate conventions explicitly.
 |---|---|---|
 | 1–54 foundations | Manual/reference routes and substantial theorem/fixture coverage recorded in the set ledgers | Do not infer a new blanket `2^-128` certification from passing tests. Preserve ambiguity specifications, statistical assumptions and prime/search budget limits |
 | 55 | Corrected Wang/Naito modeled source, path-to-collision, deterministic zero-block completion; both host implementations | General host-to-model refinement; fresh-block success and optimized average complexity remain separate research claims if advertised |
-| 56 | Full real recovery experiment; the conditional Lean total-event theorem counts calibration rejection, wrong cookie and missing margin under named `H_RC4`. `RC4EmpiricalGate` additionally proves the unconditional joint-event bound `Pr[independent validation passes AND subsequent recovery fails] ≤ 2^-128`, using `2^-130` false certification and the sharper `3·2^-130` conditional recovery bound. Python/C# have matching integer guards and Python independently audits the empirical receipt. The published table passes arithmetically but helped choose the weights. The 53,687,091,200-key total calibration finished with every observed guard passing; its linked fresh attack finished all 16,271,766,400 queries and passed the independent receipt audit with all 30 margin certificates | The separate predeclared IID `2^39`-key validation completed on 2026-10-18; its immutable result and checkpoint are cached and independently verified. This is empirical qualification, not a deductive population-law proof. Validation rejection has no unconditional bound. Retain the actual uniform-key output-law interior as an explicit, empirically supported **unproved hypothesis**, plus the OS entropy and literal host-refinement assumptions. Do not claim unconditional RC4-law proof |
+| 56 | Closed under accepted explicit `H_RC4`: actual manual Python/C# histogram, score, first-winner, runner-up, calibration and whole-cookie release. The conditional theorem counts calibration rejection, wrong output and no release at `3*2^-130 < 2^-128`. Complete operational and independent empirical experiments are committed and replayed without new sampling. All 21 new endpoints pass direct 2 GiB audits; the clean baseline passes 222 modules and 102 exact endpoints, with every current Lean body unchanged modulo imports. | `H_RC4` remains an empirically supported, unproved uniform-key population-moment hypothesis. The independent validation has its own false-certification bound and no unconditional rejection bound. Physical entropy is a model premise. The later parallel configuration still needs release validation; neither an unconditional RC4-law proof nor a green repository-wide audit is claimed. See [the exact contract](RC4_HOST_REFINEMENT.md). |
 | 57–58 | Modeled exact-order scans/CRT/recovery and deterministic BSGS completion; conditional ideal-tag bounds | Byte/source refinement and actual tag assumption remain explicit |
 | 59 Schoof | Complete automatic manual counter, memoized recurrence/source correspondence, selected prime receipts, CRT/Hasse cardinality and finite scan budgets; all 16 published host executions match independent certificates | Closed under the agreed algorithmic scope. AST/compiler and complete machine bit-cost/resource verification are outside that scope. |
 | 59 SEA | Complete generated Elkies/guarded cached Atkin, exceptional signed target, computed point selection, matching/CRT, finite exact refinement and actual cardinality; both hosts/generators, including zero matching budget, have a zero mathematical failure theorem | Closed under the agreed algorithmic scope: [complete source/proof map](SEA_CONTROLLER.md), [27 arithmetic](benchmarks/sea-controller-core-audit.json) and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json). Published, small and 31-bit parity passes; full repository-generated auditing remains separate. |

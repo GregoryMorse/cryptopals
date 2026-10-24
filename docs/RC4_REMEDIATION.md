@@ -6,8 +6,11 @@ calibration and attack checkpoints/results are committed in
 manual Python/C# runners release the same cookie and reject a synthetic
 missing-margin control with no fresh queries. The source-shaped final
 release theorem includes calibration rejection under the adopted `H_RC4`
-premise. See [the exact host/proof map](RC4_HOST_REFINEMENT.md); its combined
-fresh-build/axiom receipt is still pending. The optional sequential proposal
+premise. See [the exact host/proof map](RC4_HOST_REFINEMENT.md): its accepted
+mathematical gate is closed, with a clean 222-module baseline and 102 exact
+axiom endpoints, plus current-host replays and unchanged Lean-body checks.
+The later parallel scheduling configuration still needs release validation.
+The optional sequential proposal
 below is not required by this implementation.
 
 **Adopted proof contract (2026-10-17).** We use the literature's observed
