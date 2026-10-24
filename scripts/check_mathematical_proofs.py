@@ -46,6 +46,11 @@ MODULES = (
     "LllProjectionLoop62",
     "LllBasisFullRank62",
     "ConcreteLll62FullRank",
+    "LllOrthogonalProjection62",
+    "LllGramSchmidtConstruction62",
+    "LllGramSchmidtState62",
+    "LllGramSchmidtGuard62",
+    "ConcreteLll62GramSchmidt",
 )
 
 
@@ -236,6 +241,11 @@ def main() -> None:
         "its global invariants remain separate obligations. "
         "The scaled basis layout has a structural full-rank proof in every "
         "dimension, with the published host matrix identified as an instance. "
+        "The complete finite Gram-Schmidt construction preserves prefix spans, "
+        "orthogonality and positivity on independent input. Its used coefficient "
+        "and norm tables reconstruct every input row, and independent nonempty "
+        "input passes the actual zero-norm guard. The published host matrix "
+        "instantiates this initialization without supplied orthogonal data. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

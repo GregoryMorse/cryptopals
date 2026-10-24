@@ -1,0 +1,86 @@
+# Complete finite Gram–Schmidt initialization
+
+This formalizes the outer-construction part of M06 in
+[the mathematical queue](MATHEMATICAL_GAPS.md), after its exact rational,
+local-update and structural-rank proofs. It concerns rational vector
+spaces and a finite initialization algorithm. Protocols, oracles and
+cryptographic probability models are outside this workstream.
+
+Five source/audit pairs add 61 theorem endpoints. Every body compiles on
+Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
+freshness/axiom gate is pending at this source checkpoint.
+
+| Module | Endpoints | Result |
+|---|---:|---|
+| `LllOrthogonalProjection62` | 9 | Projection against an ordered orthogonal prefix removes every old direction, preserves the rational span when appending a row, and cannot give a zero residual for a row outside that span. |
+| `LllGramSchmidtConstruction62` | 12 | The actual finite append/fold construction preserves lengths and every prefix span, leaves all earlier rows unchanged, and gives orthogonal positive-norm output for arbitrary independent rectangular input. Ordinary linear independence supplies every prefix nonmembership condition. The computed row formula is proved at every index. |
+| `LllGramSchmidtState62` | 23 | The interleaved inner loop returns exactly the projected row and its coefficient list. The source-shaped outer state has the right norm table, one coefficient row per input row and exactly `i` used coefficients in row `i`. Every used coefficient is the exact dot-product quotient against the final orthogonal rows. The returned rows and actual coefficient table reconstruct every original row. |
+| `LllGramSchmidtGuard62` | 8 | The real zero-norm guard accepts every nonempty independent input, without a supplied successful-run premise. Arbitrary accepted executions refine the same state program and have orthogonal positive-norm rows. Empty input rejects. The complete valid-input contract includes shapes, norms, span and positivity. |
+| `ConcreteLll62GramSchmidt` | 9 | The actual published host cells instantiate the general program. Structural input independence proves that initialization returns, with 22 orthogonal rows, coefficient-row lengths `0,…,21`, positive norms, correct used coefficients, exact reconstruction and unchanged rational span. No precomputed orthogonal data are supplied. |
+
+## Program and invariant
+
+`projectAndCoefficients` visits the previous orthogonal rows in source
+order. It computes each coefficient against the original input row,
+subtracts that projection from the evolving residual, and records the
+coefficient. `push` appends the residual, its norm and its coefficient row;
+`run` folds this step over the original rows. `checkedFold` performs the
+source's zero-norm rejection, and `checkedRun` also rejects empty input.
+
+The proof does not assume positive denominators/norms to make the outer
+algorithm appear successful. Earlier manual-rational theorems supply the
+arithmetic value/normalization correspondence. The new outer proof derives
+positive squared norms from linear independence: prefix spans are equal,
+the next independent input lies outside the previous span, its residual is
+nonzero, and a nonzero rational vector has positive squared length.
+
+Coefficient storage models exactly the strictly-below-diagonal cells that
+the hosts use. C# allocates square rows whose unused default structs have
+denominator zero; no theorem declares those unused cells normalized.
+Length theorems ensure that each reconstruction sum pairs all `i` previous
+orthogonal rows with all `i` coefficients, so list zipping loses no terms.
+The preserved span here is a **rational** span. Integer lattice preservation
+for the actual LLL row operations is a separate, already-proved result.
+
+The concrete input wrapper keeps the input definition irreducible to the
+elaborator. Its cell theorem still identifies every element with the real
+host matrix. This prevents accidental numerical evaluation of the whole
+Gram–Schmidt run during type checking; all conclusions follow from the
+general program theorem and the proved input rank.
+
+No Python/C# implementation changed in this checkpoint. The existing
+[current runtime receipt](benchmarks/lll-mathematics-host-routes.json) still
+matches its pinned sources and assembly: all four manual/reference routes
+agree on 1,584 rational cases and 29 matrix traces, including every one of
+the published matrix's 15,417 instructions. This executable evidence is
+separate from the new universal and concrete Lean proofs.
+
+## Remaining LLL mathematics
+
+Initialization is now proved in source. Continue with the complete reducer:
+
+1. **Global coefficient invariant and update preservation.** Connect the
+   current integer basis to its orthogonal rows, norms and every used
+   coefficient. Lift the existing local formulas through a size reduction
+   and an adjacent swap, including unchanged earlier/later rows. Preserve
+   independence, dimensions and all index bounds. The fixed input's full
+   rank is already proved; it must be preserved by each integer update.
+2. **Reduction decisions and processed prefix.** The descending reduction
+   loop must establish `|mu[i,j]| ≤ 1/2` while preserving previously reduced
+   columns. A passed Lovasz test extends the reduced prefix; a swap and
+   `max(index-1,1)` preserve the appropriate earlier-prefix invariant.
+3. **Integer potential, termination and complexity.** Relate rational
+   Gram–Schmidt norms to the positive integer Gram determinants of the
+   original integer-row prefixes. Prove size reduction leaves the global
+   potential unchanged and a swap decreases it by the already-proved local
+   ratio. Use that natural potential and the bounded source index for
+   termination/reducedness, then discharge the applicable quantitative
+   work/bit bounds. A local ratio inequality alone is insufficient.
+4. **Published complete execution.** Connect all reached rounding and
+   Lovasz decisions to the existing row receipt. Its certified integer
+   replay and returned witness are already available. Neither lattice
+   membership nor general LLL reducedness proves that an arbitrary dataset
+   exposes a specified hidden vector; that separate domain/exposure claim
+   must remain explicit.
+
+These are subgates of M06 and parent rows 25–26, not new challenge rows.
