@@ -1,0 +1,17 @@
+import PolynomialFactorPipeline63
+
+#print axioms Cryptopals.PolynomialFactorPipeline63.buckets_product
+#print axioms Cryptopals.PolynomialFactorPipeline63.buckets_irreducible
+#print axioms Cryptopals.PolynomialFactorPipeline63.squarefree_product
+#print axioms Cryptopals.PolynomialFactorPipeline63.squarefree_irreducible
+#print axioms Cryptopals.PolynomialFactorPipeline63.bucket_member_divides
+#print axioms Cryptopals.PolynomialFactorPipeline63.layers_product
+#print axioms Cryptopals.PolynomialFactorPipeline63.layers_irreducible
+#print axioms Cryptopals.PolynomialFactorPipeline63.monic_product
+#print axioms Cryptopals.PolynomialFactorPipeline63.monic_irreducible
+#print axioms Cryptopals.PolynomialFactorPipeline63.layers_multiplicity_origin
+#print axioms Cryptopals.PolynomialFactorPipeline63.monic_multiplicity_origin
+#print axioms Cryptopals.PolynomialFactorPipeline63.bucket_product_pairwise
+#print axioms Cryptopals.PolynomialFactorPipeline63.squarefree_pairwise
+#print axioms Cryptopals.PolynomialFactorPipeline63.layers_pairwise
+#print axioms Cryptopals.PolynomialFactorPipeline63.monic_pairwise

@@ -3287,7 +3287,14 @@ complete deterministic trace fallback and well-founded exact recursion.
 Leaf/split counts and a quadratic whole-tree gcd-test bound are proved.
 Consequently EDF termination on certified same-degree square-free buckets
 needs no probabilistic splitter hypothesis and has zero exhaustion risk.
-Yun/source multiplicity, sorting and full-pipeline composition remain in the
+A further 96 audited endpoints close word-level Yun extraction, actual
+indexed square-root validation, inseparable recursion, multiplicity doubling
+and manual stable sorting. Layers are square-free and pairwise coprime;
+the computed cached-DDF/source-EDF core preserves their multiplicities and
+returns an exact pairwise-coprime irreducible product. Total Yun rounds,
+square-root bit depth, output degree budget and whole manual-sort work
+are bounded. No fresh probability assumption is introduced. Public input
+normalization, final factor ordering and checker composition remain in the
 [factorization loop map](POLYNOMIAL_FACTORIZATION_LOOPS.md).
 
 ### P41 — Devlin–Valsorda: PARIS256

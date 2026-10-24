@@ -11,7 +11,7 @@ those programs; protocol, authentication and recovery behavior are separate.
 | M07.1 | Unique canonical coefficient lists, unit guards, congruent gcds and cached Frobenius arithmetic. | **Closed.** Eighteen exact endpoints pass fresh builds and standard-only axiom queries at 2 GiB. |
 | M07.2 | Actual cached DDF branches, early stopping, classified nonunit buckets and finite completion. | **Closed.** Forty-one endpoints prove the source-shaped controller, output order, exact division guards and checked input branches. |
 | M07.3 | Fast-prefix EDF splits, complete first-match trace fallback, recursive product/irreducibility and finite work. | **Closed.** One hundred endpoints cover M07.3a, M07.3b and M07.3c on certified EDF buckets. |
-| M07.4 | Yun word guards, inseparable recursion, multiplicity/order preservation and full pipeline composition. | Open. |
+| M07.4 | Yun word guards, inseparable recursion, multiplicity/order preservation and full pipeline composition. | **Partial.** M07.4a, M07.4b and M07.4c.1 are closed with 96 audited endpoints; public normalization, final ordering and checker composition remain. |
 
 `PolynomialWordCanonical` proves that canonical coefficient lists have
 unique polynomial meaning, including exact zero/unit tests. Modulus
@@ -92,16 +92,52 @@ recorded degree and every irreducible factor of that degree. Optimized
 DDF supplies exactly this invariant. No successful split, factor list or
 stochastic assumption is supplied to the EDF algorithm.
 
+`YunSource63` identifies the word-level unit guard with the polynomial
+degree stop. It initializes and preserves canonical, monic, square-free
+remaining states and the derivative-divisibility invariant; all actual
+divisions are exact. Its counted source loop equals `yunLoop`, emits only
+nonunit layers, strictly increases their multiplicities, reaches exactly
+`[1]`, and takes at most the input degree in rounds.
+
+`YunSeparation63` proves the emitted layers pairwise coprime and coprime to
+the terminal residual square. `PolynomialEvenCoefficients63` identifies
+the actual indexed odd check and even-coefficient square-root list, using
+127 field squarings per selected coefficient. The terminal check always
+passes; no success premise or precomputed root is supplied.
+
+`StableMultiplicitySort63` implements manual stable insertion sorting.
+It preserves the exact permutation, product and every equal-key subsequence.
+`SquareFreeSource63` composes the computed Yun loop, explicit square check,
+smaller indexed root, recursive multiplicity doubling and stable sorting.
+It proves exact reconstruction, positive canonical monic square-free layers,
+pairwise coprimality, increasing multiplicity order, at most `2*n` total Yun
+rounds, and square-root depth bounded by the bit length of input degree.
+
+`SquareFreeDegreeBudget63` identifies the source's coefficient-count
+multiplicity weight with polynomial degree. There are at most `n` layers;
+the actual unsorted candidates and complete manual stable-sort recursion
+use at most `2*n^2` comparisons. The recurrence permits at most `3*n+1`
+gcd calls and `5*n+1` exact divisions, counting an initial call at every
+recursive level. These are manual operation counts, not native sort timings.
+
+`PolynomialFactorPipeline63` runs optimized cached DDF and source EDF over
+every computed layer. The irreducible factors retain their actual source
+multiplicities, are pairwise coprime, and reconstruct every canonical monic
+nonzero input. Every factor is traced to a particular computed layer that
+it divides. The source still needs its public normalization/error branches,
+final factor ordering and postcondition checker composed with this core.
+
 ## Verification
 
-All **159** polynomial endpoints (59 DDF and 100 EDF) pass source/audit
+All **255** polynomial endpoints (59 DDF, 100 EDF and 96 Yun/pipeline) pass source/audit
 builds with zero diagnostics and standard-only axiom queries. The combined
-gate passes **1,599 exact endpoints** over **734 local modules**;
-all **741** audit source pins match. Every new target and every
+gate passes **1,695 exact endpoints** over **750 local modules**;
+all **757** audit source pins match. Every new target and every
 axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
 
 The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),
-[EDF receipt](benchmarks/edf-source-polynomial-proofs.json) and
+[EDF receipt](benchmarks/edf-source-polynomial-proofs.json),
+[Yun/pipeline receipt](benchmarks/yun-squarefree-polynomial-proofs.json) and
 [complete mathematics receipt](benchmarks/mathematics-first-proofs.json)
 record exact theorem names, axiom dependencies and input hashes.
 
@@ -120,6 +156,13 @@ record exact theorem names, axiom dependencies and input hashes.
 | EdfFastPrefix63 | 11 |
 | EdfSource63 | 16 |
 | EdfWork63 | 13 |
+| YunSource63 | 22 |
+| YunSeparation63 | 5 |
+| PolynomialEvenCoefficients63 | 8 |
+| StableMultiplicitySort63 | 12 |
+| SquareFreeSource63 | 21 |
+| SquareFreeDegreeBudget63 | 13 |
+| PolynomialFactorPipeline63 | 15 |
 
 The checker derives three disjoint query families from the local import
 graph: symbolic mathematics, numerical LLL and binary-field arithmetic.
@@ -128,21 +171,19 @@ is retained, and all pinned source hashes match before/after the audit.
 
 ## Remaining steps in order
 
-1. **M07.4a — Yun word guards and loop:** identify the actual initial
-   derivative/gcd/quotient state, source unit guards, omitted unit layers,
-   exact quotients and multiplicity increments with the existing proved
-   Yun loop. Prove the source loop measure and terminal unit/square guard.
-2. **M07.4b — inseparable recursion and multiplicities:** identify the
-   actual odd-coefficient check and even-coefficient square-root list;
-   reuse the inverse Frobenius and degree-halving theorems. Compose the
-   strictly decreasing recursion, multiplicity doubling, square-free
-   coprime layers and stable increasing multiplicity order.
-3. **M07.4c — full pipeline and normalization:** run optimized DDF and
-   source EDF over every actual layer, preserve all multiplicities, restore
-   the leading coefficient and prove exact reconstruction/irreducibility.
-   Cover zero/constant branches and deterministic final factor ordering,
-   including the fixed-width hexadecimal C# key versus Python coefficient
-   tuple order. Compose the factor checker with the computed result.
+1. **M07.4c.2 — public normalization and boundary branches:** compose the
+   actual trim/monic inverse/scaling loops with the optimized core; restore
+   the original leading coefficient. Prove zero rejection, constant output
+   and exact reconstruction for every nonzero raw coefficient list.
+2. **M07.4c.3 — final order and postcondition checker:** identify final
+   degree/coefficient tuple order with fixed-width hexadecimal ordinal order
+   in C#. Prove the actual final ordering preserves every factor/exponent
+   and compose the source degree-budget, canonical/monic/irreducible and
+   reconstruction checks with the computed result. State the unique
+   irreducible multiplicity characterization of the completed output.
 
+M07.4a (word Yun loop), M07.4b (inseparable recursion/multiplicity order)
+and M07.4c.1 (computed square-free/cached-DDF/source-EDF core) are closed.
 Protocol returns, authentication selection and cryptographic distribution
-claims remain separately delegated. M07 stays partial until M07.4 closes.
+claims remain separately delegated. M07 stays partial until both remaining
+public pipeline subgates close.

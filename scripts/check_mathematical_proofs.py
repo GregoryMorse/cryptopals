@@ -141,6 +141,7 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PolynomialFactorPipeline63",
     "YunSource63",
     "YunSeparation63",
     "PolynomialEvenCoefficients63",
@@ -689,7 +690,7 @@ def main() -> None:
         "left-then-right recursion compose into irreducible output with "
         "product reconstruction, degree labels, exact leaf/split counts "
         "and a degree-quadratic bound on total gcd tests. No random "
-        "splitter law is assigned to deterministic seeds. Remaining "
+        "splitter law is assigned to deterministic seeds. "
         "Yun's word-level unit guard, omitted unit layers, exact divisions "
         "and multiplicity increments refine its polynomial loop. Every "
         "source invariant is initialized and preserved. Terminal remaining "
@@ -704,8 +705,12 @@ def main() -> None:
         "depth is bounded by its bit length; output size, actual sort "
         "candidates and complete manual-sort work have degree bounds. "
         "The coefficient-count multiplicity budget is exactly polynomial "
-        "degree. Normalization, final factor ordering and optimized "
-        "full-pipeline composition remain open. "
+        "degree. Computed square-free layers feed the actual cached DDF "
+        "and source EDF loops, preserving source multiplicities, exact "
+        "irreducible products and pairwise coprimality of all final factors. "
+        "Each returned factor is traced to its computed multiplicity layer. "
+        "Public input normalization, zero/constant branches, final factor "
+        "ordering and source postcondition-checker composition remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

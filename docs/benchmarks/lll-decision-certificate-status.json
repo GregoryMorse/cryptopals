@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-24T20:44:32.267535+00:00",
+  "recordedAtUtc": "2026-10-24T21:11:25.785896+00:00",
   "passed": true,
   "status": "full-numerical-kernel-certificate-closed",
   "compilerMemoryCapMiB": 2048,
@@ -13,8 +13,8 @@
   "primitiveRoundsPerCheck": 20,
   "independentBuildJobs": 2,
   "leafBuildSeconds": 2043.411,
-  "combinedMathematicalEndpoints": 1599,
-  "localDependencyModules": 734,
+  "combinedMathematicalEndpoints": 1695,
+  "localDependencyModules": 750,
   "standardAxiomsOnly": true,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
@@ -736,10 +736,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "da6fb6ad03eea6f40e666b4781508463caca4369c9d4a86fafebf64ad700654f",
+    "lean/lakefile.toml": "87348438d1476a686582164298ea025e19d799b8fd21e77b49639925290dd62b",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "2a20f4538a6f6295cb68d17bb7f1811828e8daf90cfdc97d360f04e4b2bc5f3e",
+    "scripts/check_mathematical_proofs.py": "30ed0b623eed5b93102015f418f8d1defd339775089c63adc180cc4d79d60863",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -1033,6 +1033,13 @@
     {
       "name": "BinaryField",
       "modules": [
+        "PolynomialFactorPipeline63",
+        "YunSource63",
+        "YunSeparation63",
+        "PolynomialEvenCoefficients63",
+        "StableMultiplicitySort63",
+        "SquareFreeSource63",
+        "SquareFreeDegreeBudget63",
         "EdfSource63",
         "EdfWork63",
         "EdfLinearScan63",
@@ -1047,10 +1054,10 @@
         "PolynomialWordCanonical",
         "DdfCachedArithmetic63"
       ],
-      "theorems": 159,
+      "theorems": 255,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "8f9cfcb1303b6b26ce3493d63f9b8c98dd6ecdf911ef6c5cb6fddea577ede66b"
+      "querySourceSha256": "7c30cc3fbf73a3fb1add89e837ec1cdd0a54ace7aa8b51e7c9eae3637c995731"
     }
   ]
 }
