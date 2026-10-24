@@ -1,0 +1,15 @@
+import SourceSelectedWindow64
+
+#print axioms Cryptopals.SourceSelectedWindow64.returned_window_eq_pairs
+#print axioms Cryptopals.SourceSelectedWindow64.selected_pairs_length
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_get
+#print axioms Cryptopals.SourceSelectedWindow64.source_pairs_signature
+#print axioms Cryptopals.SourceSelectedWindow64.source_pairs_bounded
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_bounded
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_signature_independent
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_packed_injective
+#print axioms Cryptopals.SourceSelectedWindow64.source_signature_bitvec
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_integer_injective
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_gray_coverage
+#print axioms Cryptopals.SourceSelectedWindow64.selected_window_integer_accumulator_coverage
+#print axioms Cryptopals.SourceSelectedWindow64.complete_selected_window

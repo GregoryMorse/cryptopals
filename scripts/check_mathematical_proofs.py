@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PackedBinaryIndependence",
+    "SelectedPackedWindow",
+    "SourceSelectedWindow64",
     "PolynomialNormalization63",
     "FixedWidthRadixOrder63",
     "PolynomialHexOrder63",
@@ -739,6 +742,17 @@ def main() -> None:
         "exactly zero and terminates successfully on every nonzero input. "
         "This closes M07 mathematics, not protocol execution or native "
         "runtime/library implementation verification. "
+        "For M08, exact bit-vector/integer unpacking preserves binary "
+        "coefficients, and independence implies injectivity of an arbitrary-"
+        "width packed signature on the 17 selected directions. The actual "
+        "paired subset-XOR selector's first 17 vectors retain their source "
+        "signatures and independence. The existing kernel-basis certificate "
+        "supplies the size guard. The same returned window, rather than an "
+        "existential replacement, reaches a nonzero distinguishable vector "
+        "annihilated by any 16-bit linear constraint within 131071 positive "
+        "Gray indices, also for the exact bounded running integer XOR "
+        "accumulator. No identity-minor or signature-injectivity premise "
+        "is supplied to that composition. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

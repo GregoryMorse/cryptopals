@@ -1,0 +1,13 @@
+import SelectedPackedWindow
+
+#print axioms Cryptopals.SelectedPackedWindow.paired_mem
+#print axioms Cryptopals.SelectedPackedWindow.pairAt_mem
+#print axioms Cryptopals.SelectedPackedWindow.prefix_length
+#print axioms Cryptopals.SelectedPackedWindow.window_bounded
+#print axioms Cryptopals.SelectedPackedWindow.signatureAt_get
+#print axioms Cryptopals.SelectedPackedWindow.signatureAt_injective
+#print axioms Cryptopals.SelectedPackedWindow.selected_signatures_independent
+#print axioms Cryptopals.SelectedPackedWindow.window_signature_independent
+#print axioms Cryptopals.SelectedPackedWindow.window_signature_injective
+#print axioms Cryptopals.SelectedPackedWindow.window_gray_coverage
+#print axioms Cryptopals.SelectedPackedWindow.window_accumulator_coverage

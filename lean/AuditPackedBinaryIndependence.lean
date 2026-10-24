@@ -1,0 +1,12 @@
+import PackedBinaryIndependence
+
+#print axioms Cryptopals.PackedBinaryIndependence.bits_zero
+#print axioms Cryptopals.PackedBinaryIndependence.bits_xor
+#print axioms Cryptopals.PackedBinaryIndependence.bits_injective
+#print axioms Cryptopals.PackedBinaryIndependence.bits_injective_iff
+#print axioms Cryptopals.PackedBinaryIndependence.bits_coefficient
+#print axioms Cryptopals.PackedBinaryIndependence.signature_selected_fold
+#print axioms Cryptopals.PackedBinaryIndependence.signature_selected_sum
+#print axioms Cryptopals.PackedBinaryIndependence.independent_signature_injective
+#print axioms Cryptopals.PackedBinaryIndependence.independent_signature_nonzero
+#print axioms Cryptopals.PackedBinaryIndependence.independent_window_gray_coverage
