@@ -113,6 +113,11 @@ MODULES = (
     "LllUniformWorkUnits62",
     "LllDescendingWork62",
     "LllOuterWork62",
+    "LllFinalBasisHeight62",
+    "LllFreshCheckerWork62",
+    "LllPolynomialWork62",
+    "LllExpandedWorkPolynomial62",
+    "ConcreteLll62PolynomialWork",
 )
 
 
@@ -364,9 +369,17 @@ def main() -> None:
         "manual subtraction routes; reached used fields instantiate swap "
         "work including its zero-norm guard and all later-row updates. "
         "The published matrix instantiates these bounds without a supplied "
-        "trace or temporary-size premise. Full initialization/reduction "
-        "operation-count composition, integer coercion/array bookkeeping, "
-        "whole-reducer/checker arithmetic cost, "
+        "trace or temporary-size premise. The complete source initialization "
+        "fold, constructors, norm guards, indexed-data charges, descending "
+        "rounding/zero-skip/integer-row/coefficient/pivot loops and outer "
+        "controller now have composed work bounds. A proved linear final-row "
+        "height supplies fresh recomputation and size/Lovasz scan costs. "
+        "Both host square expressions are identified. The whole default "
+        "untraced independent-input reducer plus fresh checker is bounded "
+        "by an explicit positive-coefficient degree-eleven polynomial in "
+        "rows+columns+input-height+1. Ring checks every expanded coefficient. "
+        "This is the stated elementary bit-cost model, not runtime/GC "
+        "internals, optional arbitrary callbacks or a time prediction. "
         "quantitative basis quality and "
         "complete published branch-to-receipt composition remain separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",

@@ -1,0 +1,5 @@
+import ConcreteLll62PolynomialWork
+
+#print axioms Cryptopals.ConcreteLll62PolynomialWork.published_sizes
+#print axioms Cryptopals.ConcreteLll62PolynomialWork.published_program_cost
+#print axioms Cryptopals.ConcreteLll62PolynomialWork.published_reduced_checked_with_work

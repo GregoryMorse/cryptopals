@@ -1,0 +1,5 @@
+import LllExpandedWorkPolynomial62
+
+#print axioms Cryptopals.LllExpandedWorkPolynomial62.expanded_polynomial
+#print axioms Cryptopals.LllExpandedWorkPolynomial62.degree_eleven_upper_bound
+#print axioms Cryptopals.LllExpandedWorkPolynomial62.source_program_degree_eleven

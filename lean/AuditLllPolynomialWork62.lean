@@ -1,0 +1,11 @@
+import LllPolynomialWork62
+
+#print axioms Cryptopals.LllPolynomialWork62.source_bits_quadratic
+#print axioms Cryptopals.LllPolynomialWork62.original_capacity
+#print axioms Cryptopals.LllPolynomialWork62.fresh_capacity
+#print axioms Cryptopals.LllPolynomialWork62.iteration_count_cubic
+#print axioms Cryptopals.LllPolynomialWork62.initialization_budget_mono
+#print axioms Cryptopals.LllPolynomialWork62.iteration_budget_mono
+#print axioms Cryptopals.LllPolynomialWork62.checker_budget_mono
+#print axioms Cryptopals.LllPolynomialWork62.program_cost_bound
+#print axioms Cryptopals.LllPolynomialWork62.polynomial_cost_bound
