@@ -19,6 +19,7 @@ The expanded combined axiom/freshness audit is pending at this checkpoint.
 | Receipt correspondence | 11 | Ten bounded comparisons with the existing operation stages and a general split/reassembly identity. |
 | `ConcreteLll62NumericalCertificate` | 10 | Full certificate, counts, original source acceptance, receipt guard, actual output and row-one target. |
 | Wider-domain arithmetic | 14 | Nine prefix/saturation/separation endpoints and five planar sign/readout endpoints, with explicit hypotheses. |
+| `LllCompleteReadout62` | 4 | The actual total reducer's oriented modular readout under a proved finite geometric certificate, including both signs and canonical representatives. |
 
 ## Meaningful tables and undefined cells
 
@@ -123,3 +124,19 @@ For canonical `0 <= d < q`, it returns `d` exactly. This proves the sign
 and axis-shift implication, not that an arbitrary reduced basis must
 contain a row satisfying the guard. All five source bodies compile with
 zero diagnostics at 2 GiB.
+
+`LllCompleteReadout62` composes the geometric and arithmetic results for
+the **actual total reducer**. Its finite-reference theorem assumes an
+independent input basis, a valid reference basis for the same integer
+lattice, explicit orthogonal separation, and target coordinates
+`(a*q - d, q)` with `q > 0`. It derives the first returned row up to sign
+and proves that oriented modular readout returns `d % q`, or `d` for a
+canonical representative. No successful output, supplied trace or
+readout-success hypothesis is assumed. All four source bodies compile
+with zero diagnostics at 2 GiB.
+
+This is a precise sufficient domain for the wider theorem. The published
+target does not meet the first-vector direction condition and is instead
+covered by its unconditional, exact **row-one** certificate above. Neither
+result asserts success for arbitrary data outside its stated domain or
+establishes a probability law for fresh cryptographic samples.
