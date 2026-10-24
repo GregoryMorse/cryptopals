@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "EdfProperGcd63",
+    "PolynomialWordPower63",
     "DdfCachedExactDivision63",
     "DdfCachedState63",
     "DdfCachedLoop63",

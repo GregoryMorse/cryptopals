@@ -97,3 +97,11 @@ selection or a higher-memory exception.
 
 Protocol returns, authentication selection and cryptographic distribution
 claims remain separately delegated.
+
+M07.3a source checkpoint: `EdfProperGcd63` adds eight endpoints deriving
+actual exact child buckets, their coprimality and the complete proper-gcd
+guard. `PolynomialWordPower63` adds sixteen endpoints for the manual
+binary modular-power loop, its quotient/evaluation semantics, canonical
+output, and exponent-bit iteration/multiplication bounds. All bodies
+compile with zero diagnostics at 2 GiB. The component cubic identity and
+expanded axiom audit remain pending for this subgate.

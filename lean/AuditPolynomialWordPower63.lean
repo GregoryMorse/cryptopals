@@ -1,0 +1,18 @@
+import PolynomialWordPower63
+
+#print axioms Cryptopals.PolynomialWordPower63.remainder_residue
+#print axioms Cryptopals.PolynomialWordPower63.multiplyMod_residue
+#print axioms Cryptopals.PolynomialWordPower63.multiplyMod_canonical
+#print axioms Cryptopals.PolynomialWordPower63.powerLoop_zero
+#print axioms Cryptopals.PolynomialWordPower63.powerLoop_step
+#print axioms Cryptopals.PolynomialWordPower63.powerLoop_residue
+#print axioms Cryptopals.PolynomialWordPower63.powerLoop_canonical
+#print axioms Cryptopals.PolynomialWordPower63.powerWords_residue
+#print axioms Cryptopals.PolynomialWordPower63.powerWords_congruent
+#print axioms Cryptopals.PolynomialWordPower63.powerWords_canonical
+#print axioms Cryptopals.PolynomialWordPower63.powerWords_at_root
+#print axioms Cryptopals.PolynomialWordPower63.iterations_zero
+#print axioms Cryptopals.PolynomialWordPower63.multiplications_zero
+#print axioms Cryptopals.PolynomialWordPower63.iterations_le_bits
+#print axioms Cryptopals.PolynomialWordPower63.multiplications_le_twice_iterations
+#print axioms Cryptopals.PolynomialWordPower63.multiplications_le_bits
