@@ -1,0 +1,5 @@
+import ConcreteAffineCurveOrder61
+
+#print axioms Cryptopals.ConcreteAffineCurveOrder61.verification_point_exact_order
+#print axioms Cryptopals.ConcreteAffineCurveOrder61.selected_generator_exact_order
+#print axioms Cryptopals.ConcreteAffineCurveOrder61.selected_public_point_exact_order

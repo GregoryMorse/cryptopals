@@ -14,6 +14,7 @@ a witness to the input equation; it is not an argument to the program.
 | `FactoredGroupOrder` — 6 endpoints | A complete prime-factor list makes the finite period/quotient-power screen equivalent to exact order. Repeated factors are allowed. First-success selection is sound, completes when the finite list contains a valid element, and checks at most the list length. |
 | `FiniteAffineSelection` — 10 endpoints | A nonconstant affine expression has at most one root. For nondegenerate coefficients, three distinct candidates include a nonzero admissible parameter. The finite selector has a proved cost bound; its invertible change of generator reconstructs the original vector and preserves exact additive order. |
 | `ConcreteAffineSelection61` — 5 endpoints | The published prime scalar field and selected parameter instantiate the general construction. The first candidate is computed to succeed in one check. The vector-space results apply to any module over that scalar field. |
+| `ConcreteAffineCurveOrder61` — 3 endpoints | The actual published verification point, selected generator and selected public point all have the exact prime subgroup order. These proofs use scalar multiplication in the actual curve group; they require no module structure on its full cofactor-bearing group. |
 | `FactoredPowerReconstruction` — 9 endpoints | Actual projected finite searches produce every exponent residue; manual generalized CRT combines them. Any positive divisor moduli whose LCM is the full period suffice, including overlapping/composite moduli. Range and power verification cover the final return. |
 | `ConcreteFactoredGroups61` — 10 endpoints | All four published modular values have their full claimed order, rather than merely that period. Both complete factor lists have the computed LCM and positive divisor properties required by reconstruction. |
 | `ConcreteFactoredReconstruction61` — 6 endpoints | The general computed program returns both published local exponents, with at most 4,434 and 3,668 counted search iterations. No successful local-search premise is supplied. |
@@ -22,10 +23,12 @@ a witness to the input equation; it is not an argument to the program.
 | `ConcreteSquarefreeReconstruction61` — 2 endpoints | Both published computations instantiate the exact square-free helper model, with the same 4,434/3,668 search bounds. |
 | `ManualIntegerSquareRoot` — 15 endpoints | The integer Newton loop computes the exact floor root, preserves positive estimates on its valid input path and takes at most `log2(n)+2` loop tests. The program definition invokes no square-root primitive. |
 
-These ten source/audit pairs add **75** endpoints. The two array/lattice
+These eleven source/audit pairs add **78** endpoints. The two array/lattice
 modules in [the lattice refinement](LATTICE_ARRAY_REFINEMENT.md) add another
-15. All 90 new bodies compile under `-M 2048`; the combined 162-endpoint
-freshness/axiom gate is in progress at this source checkpoint.
+15. All 93 new bodies compile under `-M 2048`. The combined gate passes
+165 exact axiom endpoints and Lake freshness over 234 local dependency
+modules; all 241 pinned inputs match. Only standard foundational axioms
+occur. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 ## Manual and reference numerical routes
 

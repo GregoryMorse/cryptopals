@@ -1848,6 +1848,20 @@ group orders and complete finite searches. A table collision must preserve
 candidate completeness, not arbitrarily discard the true representative.
 RSA duplicate-key exponents live modulo `p-1`/`q-1`, not `p`/`q`.
 
+**2026-10-24 mathematical implementation scope:** the shared Python/C#
+helpers implement the explicitly named square-free specialization. The
+Lean program now models its ceiling-root width, first-insert table,
+projected finite searches, complete-product guard, manual CRT, returned
+period and final power checks. Its concrete theorems compute both published
+exponents, with search bounds 4,434 and 3,668; exact orders and complete
+factor coverage are independently certified. A second, more general
+divisor/LCM reconstruction theorem permits overlapping moduli but uses
+complete projected searches. Neither result claims the general prime-power
+digit-lifting optimization. See [the exact mathematical program map](FINITE_GROUP_SELECTION.md).
+Integer Newton roots have a separate manual implementation, exact-floor
+theorem and logarithmic iteration bound. These are mathematical results;
+the remaining protocol and host adapters stay open in parent rows 23–24.
+
 ### P27 — Antipa et al.: invalid-curve validation
 
 Adrian Antipa, Daniel Brown, Alfred Menezes, René Struik and Scott

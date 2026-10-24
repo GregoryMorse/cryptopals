@@ -1,13 +1,20 @@
 # End-to-end proof status
 
-**Mathematics-first checkpoint (2026-10-24).** Five new source/audit pairs
-add 50 theorems on generalized CRT solution sets, counted group search,
-cyclic coordinate coverage, signed congruence enumeration and integer
-lattice preservation. The focused 18-module freshness check and all 72
-exact axiom queries pass at 2 GiB with only foundational axioms. See the
+**Mathematics-first checkpoint (2026-10-24).** The initial 50 theorems cover
+generalized CRT solution sets, counted group search, cyclic coordinate
+coverage, signed congruence enumeration and integer lattice preservation.
+Another 93 now cover finite algebraic selection, exact published orders,
+computed projected-search/CRT reconstruction, exact square-free helper
+widths/guards, manual Newton roots with logarithmic iteration counts, and
+literal array/fixture lattice preservation. The focused 234-local-module
+freshness check and all 165 exact axiom queries pass; focused targets and
+the combined query use 2 GiB, with only foundational axioms. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
-subgates; mixed parent challenge rows and the full repository audit remain open.
+subgates: M01–M05 are closed, and seven mathematical tasks remain open or
+partial. M06's next subgates are rational normalization/rounding,
+Gram–Schmidt updates and reduction control. Mixed parent challenge rows
+and the full repository audit remain open.
 
 **Challenge 57 first source checkpoint (2026-10-24): partial, row 11 open.**
 Both hosts now execute fully manual arithmetic, unsigned encoding,

@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-24T02:51:01.966326+00:00",
+  "recordedAtUtc": "2026-10-24T04:44:43.418899+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and combined endpoint query; retained dependency target caps are unchanged",
-  "theorems": 72,
-  "localDependencyModules": 18,
+  "theorems": 165,
+  "localDependencyModules": 234,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -26,10 +26,226 @@
     "lean/AuditSignedCongruenceEnumeration.lean": "010642f3ec5487e41f029137da426ab49e8ee24b1ddac433fc94c8486c8d3c71",
     "lean/IntegerLatticeRowOperations.lean": "868030631e32b9ba774e6243d64a5ff730eeaff6dd74b78d9d7ff22ffeb20a25",
     "lean/AuditIntegerLatticeRowOperations.lean": "a3d47abbb5ca7a779e10d8cf176c2942607df976a782691d75d25b42873f052e",
-    "lean/lakefile.toml": "de6ce2c1bc4998d1c024aa7c4b2a5cc105dfdd790172800fffacfa3bc808df2c",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/AuditFactoredGroupOrder.lean": "104368b7152a1f2e56546996d2c4488f70514719f5c7c0dc865105b8f92504ae",
+    "lean/FiniteAffineSelection.lean": "c4a40ea3e9836aa0429c373fc43b6652af26801666bf48b7292138825cfc43e8",
+    "lean/AuditFiniteAffineSelection.lean": "d47d60369dc0f3078100349139ba4eac1af810dcc9b720bc256fd72958fb3535",
+    "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+    "lean/AuditFactoredPowerReconstruction.lean": "d36cfd8811a945e4d5d2063c753e38320c01ca5cc278eafe01da65ad0f11d11c",
+    "lean/DuplicateRSA61FactorTables.lean": "ce320aad38c686070453e3e12eef12b778ab17c3906eabdbc3f0f321dc5c4910",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/Pratt61.lean": "55916e5ac02fdabb165f76995907f48f358b083c56a441a75fb5274a3adbd2c0",
+    "lean/DuplicateSignatureRSA.lean": "7df942d24843a29980427662b722e15904ae56c59994d7e0725d6607161f2d90",
+    "lean/ConcreteDuplicateRSA61Inputs.lean": "fee427067b60f06530b4da20f701d1c72dade023fc884365e458ad01ceab1361",
+    "lean/ConcreteFactoredGroups61.lean": "0339963612085c34612c140501f88afbf82b3028add570b0e9177c9fdbd45f57",
+    "lean/AuditConcreteFactoredGroups61.lean": "b578672dcfa2271113581db56138f7ebf0785f5cdbfb650f07c6179650a744cc",
+    "lean/ConcreteDuplicateRSA61P.lean": "10c232604bea0889ec5f7900d5f20a3758f6281b8f09833e178fe74080044c27",
+    "lean/ConcreteDuplicateRSA61Q.lean": "07de60ec89752728055af068a721cc782948795fb5ea3ad486e1519408940b8c",
+    "lean/ConcreteFactoredReconstruction61.lean": "27e3aa7cfe148a56cec42c0617e2692f44845f4ad3cec2813289ff0752fd9d8a",
+    "lean/AuditConcreteFactoredReconstruction61.lean": "1c816605c58e5b9ce07ecf932f3f1bf85a32473d010557c5d73d35bc626b22bb",
+    "lean/ConcreteDuplicateECDSA61Arithmetic.lean": "300bd80ca6c0c5c95fef3917330929f67751a70b54ba22c4189d42c5a5903bdb",
+    "lean/PrattOrder.lean": "08cc64c6aabe044a35961da44250575aa5b44765121f9f83e227b791b4143952",
+    "lean/ConcreteAffineSelection61.lean": "27d5ca9f2745d0e203b524f6522723868580702a7402661cc5cb31eaa73588a2",
+    "lean/AuditConcreteAffineSelection61.lean": "cd3bef1f577fccf5b9bc1bf8246a8b22e6d9c1a5302ac08e2ac92fb7c4873310",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/AuditSquarefreeSourceGroupSearch.lean": "e181b2a6388eaf784fd85f382a008202f37fb054e75fbb9723c58125843cba05",
+    "lean/SquarefreeSourceReconstruction.lean": "0c8e5dc124941c9cf5e3f31a15ffcc0a62480d4e1e4d4db163617a9a6aac1a72",
+    "lean/AuditSquarefreeSourceReconstruction.lean": "81ac54b1a249cbb843e1d0e4b344361d6e97c02fac7ebdfd2663a7cf8d884c91",
+    "lean/ConcreteSquarefreeReconstruction61.lean": "678e831e261f9f6b611118d2eba9be5723f8f1eecdf43a1ee890f39b9452e2a7",
+    "lean/AuditConcreteSquarefreeReconstruction61.lean": "4cc0eb0df5405a399a99fd576ad8988166d7aa801a043fe1f116fba7863356b5",
+    "lean/LllRowReplay62.lean": "df83e45094265808331df4c9d803b3ef05d7acc3743ac419b56492b864c726bf",
+    "lean/LllArrayLattice62.lean": "40e4af1bcba4f6abd7d2e2437cf2ed611103c320983aa69ff9c7207e134f3ba7",
+    "lean/AuditLllArrayLattice62.lean": "1b52b6c81ac4e4209267683bb998603be784b294fd0b3f9a2c7eba315b941c07",
+    "lean/ConcreteLll62TraceStage00.lean": "b02e865c362f2a55f7e3068aae0fa6cf169a88acfda135e86c94f404056bf801",
+    "lean/ConcreteLll62TraceStage01.lean": "30a1a6bca80dbdafcb47b7a62baaf4a26d2f696f5ce52d14f20d92f3a7ba160b",
+    "lean/ConcreteLll62TraceStage02.lean": "56d89db3966ccbcf75c20ce8b479857378e20c47e7fe97df63b6b776d67a0fd7",
+    "lean/ConcreteLll62TraceStage03.lean": "f2626ccf9096826843768aaee5f1f75c501c7f07bdd9a3098ec7c9aebce010c1",
+    "lean/ConcreteLll62TraceStage04.lean": "3dc9c15f0f33f7d870e7c2705d826e052d3af13767f20dba4e56b0a0d7c3205e",
+    "lean/ConcreteLll62TraceStage05.lean": "a538d9449a734b5f8ab877e29c72d0450410292964a161fffb5bdd9e6445f256",
+    "lean/ConcreteLll62TraceStage06.lean": "6eeece0a1ff2c347bdb93966b5fe64528ba310ad58f3a701e917476f5494d84f",
+    "lean/ConcreteLll62TraceStage07.lean": "b5c01e338c2d7585ec8161432f9c170321c43668fba9d465b2c8d6d366557354",
+    "lean/ConcreteLll62TraceStage08.lean": "c3ac04640ad4639604899356a8a8a0f90c4fb90c14b35421f5bf9a9163dc9215",
+    "lean/ConcreteLll62TraceStage09.lean": "23275ea10f870731d7f4ea9d137836f5f27bb768ef6b56555e713ab8f2a29b71",
+    "lean/ConcreteLll62TraceGroup00.lean": "f57b8860a41a11ceb290a2da18ecd2b88bbd0116973e6ccb577ae8c5cdd13583",
+    "lean/ConcreteLll62TraceStage10.lean": "d434571e6dc145699749235163e47a62fd090d22ea33ec9bfe2155d16b79010f",
+    "lean/ConcreteLll62TraceStage11.lean": "503a7782a75e54ed602ebe4417b6c66909470d6588fe20b0711bd4617ee53ec3",
+    "lean/ConcreteLll62TraceStage12.lean": "daa87d5228721891fc193ad491338568f32bf0fb716c561748e469a626f0fb27",
+    "lean/ConcreteLll62TraceStage13.lean": "5012bb87ef69833578ac27ef0610567d4a878175ae1e9b76e5ee6c54167e9b6c",
+    "lean/ConcreteLll62TraceStage14.lean": "ed982bba42ab1f9be702025ae737954dce59423fad4f0fce69131c0ce4dc253f",
+    "lean/ConcreteLll62TraceStage15.lean": "a87f887d291e00aa48cf78c79a777205704be8cdf24bf414dd8717a5c84aa924",
+    "lean/ConcreteLll62TraceStage16.lean": "7607f07b10ec6e3be28b2602e63a83b3c3980bbf3fa692ae0c95870f29a661a9",
+    "lean/ConcreteLll62TraceStage17.lean": "d52ca4ab093f78dc5048d3d3872687b4be6f78ea5996fa56132e47d58a672a18",
+    "lean/ConcreteLll62TraceStage18.lean": "da9cd684a56ebd1c01cabdf37a1f5c803f97bd93be6b00a6ae6adaeabb04797f",
+    "lean/ConcreteLll62TraceStage19.lean": "e1ad1b259edf405b2f9fa5048f56c117516ce7111829a98b3c49240d869d4c14",
+    "lean/ConcreteLll62TraceGroup01.lean": "59b875addc48c9a60626c87352831bf64c082dd4a94276fabfa7855788b3a106",
+    "lean/ConcreteLll62TraceStage20.lean": "20774968409f4cd6ebed8381faa4c50d3f7ff09d06576e79abee95e27f67bd38",
+    "lean/ConcreteLll62TraceStage21.lean": "f3f50aa34ff73a99cace82084a14cd8e66c8cc5997648f94ff1666511cfb7d7d",
+    "lean/ConcreteLll62TraceStage22.lean": "56cbbd94f52f4b536d4ba7ff05114e2e90de95fb1668f9c330f789723d8e393a",
+    "lean/ConcreteLll62TraceStage23.lean": "b8220654c81595ac06da3746fb78a23d1a3c4448b8a08506a5298636465129f2",
+    "lean/ConcreteLll62TraceStage24.lean": "59cd71a8d07e163df317541db727bb6cec4974d6d555c560647f2c1138fb9ec1",
+    "lean/ConcreteLll62TraceStage25.lean": "36a3482f239a1d20e9cd4b9dcae732acfb565a31a3d38edf2a1aed3429d2d3f6",
+    "lean/ConcreteLll62TraceStage26.lean": "0ba19b54d9c1ccd015d91efa75ffcef21bc464c54a95aafedbaf6477ef77b408",
+    "lean/ConcreteLll62TraceStage27.lean": "663d5af0cff358bece9d190de4c0d2d19a59b67b873c97c20c560ed8ff547b8a",
+    "lean/ConcreteLll62TraceStage28.lean": "3b115594de2e450fa351cc3cb875dbbbf20df017d4f2483ad42ba3a90ec90c20",
+    "lean/ConcreteLll62TraceStage29.lean": "b32f0718a19cc597ef3784bda41a65679f30ea25ec476db5993802cf93ec31e9",
+    "lean/ConcreteLll62TraceGroup02.lean": "a46f1888d41a3ab033cb757b5085e730783301478556c1c6f394ba60fe558a76",
+    "lean/ConcreteLll62TraceStage30.lean": "4dbfa191c159dba8a70583608b1e6fd73381a424ec7cc38f8f1d2a1b6aa346cf",
+    "lean/ConcreteLll62TraceStage31.lean": "d8ecab6187c8ea144cfe127dca4e7d6a3d78dd1f0f50bc4822efd552c3118d4d",
+    "lean/ConcreteLll62TraceStage32.lean": "4e422cb4c5ec1b9fb9321c517501104197d9892879244923eb25149070397568",
+    "lean/ConcreteLll62TraceStage33.lean": "c12861697a6fe6af77bdaef057b1c0db56e76dd209d280b1caadc918bff17807",
+    "lean/ConcreteLll62TraceStage34.lean": "3cd9e5aeaade301525a97838e9c736c34da9ec39af8b6c9fddd8562b7e6da463",
+    "lean/ConcreteLll62TraceStage35.lean": "c69f253e63197e35600511676b94e7548da1a4bfbfddf781da8b1f136074fa41",
+    "lean/ConcreteLll62TraceStage36.lean": "d5eb84072e4c2453232c1d1c5aef25d16f86949e77db739bc40885cc484ce1de",
+    "lean/ConcreteLll62TraceStage37.lean": "fc9e33717e665a20cab16034b5b82dc089acf4a3a6b3cdf671bbb82df813aaa4",
+    "lean/ConcreteLll62TraceStage38.lean": "3c87b23d0a1be28fcde0ab5eb19739b8dcfea6e7a361bdaef85e495f20342d5c",
+    "lean/ConcreteLll62TraceStage39.lean": "cfacb5626a9e2fbfc38f239f5cf5addbeeb08aef042446a9286e18470c4ad7a7",
+    "lean/ConcreteLll62TraceGroup03.lean": "25ad54095b5160339d2f73e6efcc9aa23559a68a82fda4de791d82ee6f352752",
+    "lean/ConcreteLll62TraceStage40.lean": "e53c530789d445f456026bc12e4779557d2daf4d100e7d0a7f8399e38d7eba2e",
+    "lean/ConcreteLll62TraceStage41.lean": "6873a785aed20f579ab721abf1e0982a606363b22f7a3847fe64a7b1e78791e0",
+    "lean/ConcreteLll62TraceStage42.lean": "fcd9ab9aa24266d505c8eb52a552adf72c916d123c0b5150dc94560b5c10d675",
+    "lean/ConcreteLll62TraceStage43.lean": "a085a2c9f4aae81618bc72057229da505dffcdffa3e09f3db7a28ebeaf92d52b",
+    "lean/ConcreteLll62TraceStage44.lean": "53238524fad8f2790e8c9a8d6eb3ce46a6669244042dfc1aa8b05788c28e1982",
+    "lean/ConcreteLll62TraceStage45.lean": "7fa7f331c6e91a0818fbedb2ebd294f7468926b2e5277fe87f0ddea873a8eaba",
+    "lean/ConcreteLll62TraceStage46.lean": "0b5c0960f22ccaf01799626842c7e10f7a48e424aec50eb32e132418dfdfff7a",
+    "lean/ConcreteLll62TraceStage47.lean": "1422ebb9317986c4e3c04f95c4ca29ba57abcbdcf3c94726a8a21165eae9470b",
+    "lean/ConcreteLll62TraceStage48.lean": "aac8383412f2b575862e46758617398cd88b61311d8658ce156be88289d7dc53",
+    "lean/ConcreteLll62TraceStage49.lean": "e9643f451a984760ea9e84379f3f0b5dccd1a3d85e49eb2065cc1e03cb5ddbe4",
+    "lean/ConcreteLll62TraceGroup04.lean": "90e02c947609a46507f6abf93a3dc2de628fdbdf4fd22d4c35264252adc200e6",
+    "lean/ConcreteLll62TraceStage50.lean": "fd47aa03f95a735d608d8a3ba441daa5bcbd0e13934eeef8b6970aa33ac04c96",
+    "lean/ConcreteLll62TraceStage51.lean": "00d0e59b3113a83b27f4a420cfdc5128e99efbfcfc679c6f2360dfd2a00ed549",
+    "lean/ConcreteLll62TraceStage52.lean": "d448f9c8a5cc01def111a536a7fcdfcd519e241dc1683f7ca61b09daa58eed3d",
+    "lean/ConcreteLll62TraceStage53.lean": "27de1e62a88b6743b3e41cfdf89a76aa4ebe45029fe9a24e122348f077f5b292",
+    "lean/ConcreteLll62TraceStage54.lean": "5f7fe7497ade34945a0d1636985d86c26145d5510482a9ca75926fa9a5bda6be",
+    "lean/ConcreteLll62TraceStage55.lean": "f31a337cae77e48434b5c361c3c4f057e0735cb643d9b60c007ccabae93b57ef",
+    "lean/ConcreteLll62TraceStage56.lean": "bf1adf437503cd6368862bb3db0179547625a3e3b88b54c8146a1dfc75e74559",
+    "lean/ConcreteLll62TraceStage57.lean": "760c184c4a6da784680a5ba18c5d70a8836e0e7bc1a9d8012a22ffbda9ceada9",
+    "lean/ConcreteLll62TraceStage58.lean": "fc6e488421fda2d9fe14986276b083d3fe4983a4910727ad53de3a0c46ae4f8d",
+    "lean/ConcreteLll62TraceStage59.lean": "ff02d25348b15074a16ee0fae23e6f5fe4185f467e17b38cca9f4740f442d6d5",
+    "lean/ConcreteLll62TraceGroup05.lean": "6c00b600d3d99c69dbe739073d9d4002583f756a04576b823d1e1717f72d023a",
+    "lean/ConcreteLll62TraceStage60.lean": "b70cfba5695bf87e4e74ca4d999b105268893650e84bdddede06355c93de8e4d",
+    "lean/ConcreteLll62TraceStage61.lean": "c029c746037985c67ec2823b8bfe214a993e0464aafbba856cf9f5a05b50fe89",
+    "lean/ConcreteLll62TraceStage62.lean": "e04f626c3f65710dfe9567347a933e71ccbaf989e795960d49dcb727c32be2a9",
+    "lean/ConcreteLll62TraceStage63.lean": "bb820a6367df8b8c5f4ed636d6abc9b47e5d8a6643ef091562b7db0190ac213a",
+    "lean/ConcreteLll62TraceStage64.lean": "fd8dde8228e59eba3132e708d57af4c9586fffa9ef297d49cedfc5ce20e8ab70",
+    "lean/ConcreteLll62TraceStage65.lean": "bd622b8fc25638787721387ca306ff488270918544ea9d91449df6fb4ce29123",
+    "lean/ConcreteLll62TraceStage66.lean": "b5edda1418c96f99fcedb3628e071012f0ff83765f71cccfb7d893dba78fe8a8",
+    "lean/ConcreteLll62TraceStage67.lean": "5642b7f8079400ecc26b503122a7c1ab04ad6e377bd705c205e0e135adb68cd8",
+    "lean/ConcreteLll62TraceStage68.lean": "43bbb6e506fccd345c563767fbfdd629de94552d956a119290ae933737e5fb7c",
+    "lean/ConcreteLll62TraceStage69.lean": "1772ac418474a19dbef68431a3a4d7312c090de7450d7b71d521608c309bc8ed",
+    "lean/ConcreteLll62TraceGroup06.lean": "b2c056a30b92a3715c8b34ae6f59641e339842dd40c1e0a1b69f1650a95fec84",
+    "lean/ConcreteLll62TraceStage70.lean": "383283096732c7c1631ba9de7b3ed21b11f53e73da70abe5145154c4356a9f3b",
+    "lean/ConcreteLll62TraceStage71.lean": "0ad01e40627ae04fcb9e8e4dd10061359f5737f9cc63bbb896ecba3d4b58b552",
+    "lean/ConcreteLll62TraceStage72.lean": "a6a0325a7d5e18e761144387f7161b79db3a980cbba604521af594f96625f414",
+    "lean/ConcreteLll62TraceStage73.lean": "98a7c6f31aafdf151373b7417a745e178d37bca3699bb06a7fe2bc73ba77da3f",
+    "lean/ConcreteLll62TraceStage74.lean": "8ef303f69ca07c129e369e8cd318dd035b1d44917f2d7dd6f1c245a6d3c2214d",
+    "lean/ConcreteLll62TraceStage75.lean": "8b6f6922c3f898a003d76926a45a40ef51b676d0418af8052db21ec86fc70a71",
+    "lean/ConcreteLll62TraceStage76.lean": "a3eb74721463202efbd4851c6b66d4521bb067823382d71e1ccc8fa97a4491b3",
+    "lean/ConcreteLll62TraceStage77.lean": "cbb0509dd1479fc4dedd5be4e33b67c8da173032fc0f92cdbe1f618bfde6561d",
+    "lean/ConcreteLll62TraceStage78.lean": "143567edf769e7ae44a3436d5634964c7b2f67bb30bd4668a8e68fca3785175f",
+    "lean/ConcreteLll62TraceStage79.lean": "4fd620c4e4a4d77a9041f42be3beb1046248bed4ac13887211a7aadde57f648b",
+    "lean/ConcreteLll62TraceGroup07.lean": "981700d1289a43e714b39537ba9db27c7e3b8ca9f1bc90995f980e0178227bcc",
+    "lean/ConcreteLll62TraceStage80.lean": "77d4d3a9e5f0ef21f859e9c7b92a45d6dc234a435ec7eda8326a2824b371817b",
+    "lean/ConcreteLll62TraceStage81.lean": "09c4674d28ec153c27712e68075c6ffd058d58265ae1221c62abdef3c553e3e2",
+    "lean/ConcreteLll62TraceStage82.lean": "392244cca2124b28debdeed2030b38c3d530d7cf32653b085f575eeeccfbbc60",
+    "lean/ConcreteLll62TraceStage83.lean": "70b3520d517e8bcf2f46d3779669713f5979498018ed9ef6f8df3bf64e5e7e07",
+    "lean/ConcreteLll62TraceStage84.lean": "3bb5c87a5ebb4ccc3f1bea85844ddfb841d0e8b717cd808d13bfc03b3d387c11",
+    "lean/ConcreteLll62TraceStage85.lean": "08a2ac9cb392b494972db186b10426381c3d2edc451d9706be9385825f3fa68b",
+    "lean/ConcreteLll62TraceStage86.lean": "7a3e732fbcc88996d40ff6da0f4da2d24b2b849e069d7d6bb8fbab35a6d6293c",
+    "lean/ConcreteLll62TraceStage87.lean": "17ce4bdc68bec7544218fc66a2dfb48d675470f494956ae1a052ae37955773b5",
+    "lean/ConcreteLll62TraceStage88.lean": "6ff6c6b320eb3601bd9d5082274e6e0509e01b50184bfc7796396d868ac9f1c3",
+    "lean/ConcreteLll62TraceStage89.lean": "7781c46bc7decfad5b0ccdbaee021144cb1e1c7a0fc4b0e42499136b5f4029ad",
+    "lean/ConcreteLll62TraceGroup08.lean": "587c243eec4db74661e9463710b56fc098b60d06a156c1920235150bc257a362",
+    "lean/ConcreteLll62TraceStage90.lean": "d65c5016804c4053afdb67eef347bb1aea33734d5ed880a5a586a139f9d3f252",
+    "lean/ConcreteLll62TraceStage91.lean": "b0db0623e49909cb7c2cdd152c3ca65aac5868dde32b76a28a89474530644395",
+    "lean/ConcreteLll62TraceStage92.lean": "fdecb83afe53b9729794d282a6e62d4c4d7b3bf2fe97d51a91a0dc6c0fe9039e",
+    "lean/ConcreteLll62TraceStage93.lean": "c712b1ca37a9f4f6eb6aa183e84195cb579851a5354511261fd4ef9bd078b0e3",
+    "lean/ConcreteLll62TraceStage94.lean": "6d2148b7d70408e285bb9ff97682594d14d7aeac3112b2242dd527c527e8d021",
+    "lean/ConcreteLll62TraceStage95.lean": "5b2026a9d0345e8a430ac09f9d1cda7d6fe9fc858179b8ed90c302a3152ae2be",
+    "lean/ConcreteLll62TraceStage96.lean": "5dfe276870e443acd0eb99ff89a4fbbc8e9d4a72e1fb12675ceb602f56407b36",
+    "lean/ConcreteLll62TraceStage97.lean": "20443dd78ee14cb002ce2ceec1c87eca7552bc18f02a22a39036a940e3daa7c2",
+    "lean/ConcreteLll62TraceStage98.lean": "973992ced4099d681b2dba589e6443a8ff0072a4bb649e043ad20877d16ad204",
+    "lean/ConcreteLll62TraceStage99.lean": "fed8bed5c63216aa9998aa7e7149f3d182a0218e664d715082ad583ee832478e",
+    "lean/ConcreteLll62TraceGroup09.lean": "da44e846cee9d1ebb249aa55a163ae11f7b31f315c89f8d87822e33097d888e7",
+    "lean/ConcreteLll62TraceStage100.lean": "53961c2ae4fa3da05da50ad587d4fe3fa8a427d1b99868875193abeea7631ede",
+    "lean/ConcreteLll62TraceStage101.lean": "2f43dfe8a6ee92501f770adaaf758c3744ddddcf814c80ee06d3fafa3db191fd",
+    "lean/ConcreteLll62TraceStage102.lean": "38c17a1c4d3254a78fd97a9fb7151f303438e2c8664f138f6e4959de3fbf1696",
+    "lean/ConcreteLll62TraceStage103.lean": "fed111e0eba31d658203556bc694cac52dd8fb78a41e7be6a1a61470e221379f",
+    "lean/ConcreteLll62TraceStage104.lean": "f0037ce9d11c51b32eac2dc889b84338a7ef2954e0148e82d6174050c01362b2",
+    "lean/ConcreteLll62TraceStage105.lean": "b0c93abac2ab0a8fa18afee860bfb28253670e31bea163deb625576dc01b836f",
+    "lean/ConcreteLll62TraceStage106.lean": "05b5396c8c2fb1a1e9faab88688bc70b6c7c6fe3d9c0e937c7253f701602c059",
+    "lean/ConcreteLll62TraceStage107.lean": "9d0464611a642009fb2f413362eb22c7f05e27ec99c54b6366f316392054207b",
+    "lean/ConcreteLll62TraceStage108.lean": "d89e180b516a9c792293fddd586addc592b90d214f0c5caf848e6c14b8a33d74",
+    "lean/ConcreteLll62TraceStage109.lean": "ed665d82e5d3ca6ad366b3a37f3f8806ad6d3f7ea0806982fb3f284b7814bbb0",
+    "lean/ConcreteLll62TraceGroup10.lean": "35c21b63b56b50302cb6a87a67e76f4d71cc7f07a4c55a9e96f5ba7870095213",
+    "lean/ConcreteLll62TraceStage110.lean": "ac536daa3fe87851805f72b8bcab39d5666d2a3aa0a1363f6b742052bcdfd04f",
+    "lean/ConcreteLll62TraceStage111.lean": "c8e44b5a53f0c1b9742c3bb16ba57c3059752b7c26f6209c5ceb072171162a11",
+    "lean/ConcreteLll62TraceStage112.lean": "7d8f6aa97ac854c36c1214aecd1308c2b7cc5d1aa07ee3450df42a0cd5fc2631",
+    "lean/ConcreteLll62TraceStage113.lean": "79cc66375b89cc9d580e9340e47c85813bf4e7e71eb0e5ab0cdd73f7bfe76032",
+    "lean/ConcreteLll62TraceStage114.lean": "7d1b586035d7d62f6f8c48f8003139adc78e2d5d158e1e48055868caf37b07c5",
+    "lean/ConcreteLll62TraceStage115.lean": "45382807a9b6e15119fd8707f8404a94072dd73ef2cbcc656b5ee82aa7b8f4f7",
+    "lean/ConcreteLll62TraceStage116.lean": "a37c1a412557fed19deb47ea1d9b603ee27104b80f73a6a2cdd7dc49f8a12240",
+    "lean/ConcreteLll62TraceStage117.lean": "29c239259d1de54b272be8e6141dd06d309cc252ad401b2b9de65bd98eef6d70",
+    "lean/ConcreteLll62TraceStage118.lean": "bcdf8fdaf9ef52e421b786448f9009b81e976d5fecbc99b01289ba9902f9f563",
+    "lean/ConcreteLll62TraceStage119.lean": "37ee16ea8808b7fe299e01a3a79d865c3de1a2733ba048f14202b0f07987e2de",
+    "lean/ConcreteLll62TraceGroup11.lean": "fe6802caaa6ca3cb5d75e712c3046b54b5dc6a3cd5fe1d3ed7fa34b3b473c0e7",
+    "lean/ConcreteLll62TraceStage120.lean": "8651b041b03fc1d2d437dcd64344f6ae72754d9b6da6503ec9ded46947ac636c",
+    "lean/ConcreteLll62TraceStage121.lean": "278c70f1a71a99c5bc3b938c652960ba39016dc5a478318562759d5cbe043f67",
+    "lean/ConcreteLll62TraceStage122.lean": "b9672d2c899b2d082a3498b9352a23c9196c2a532aa11d815c79ed5cb31b1e3f",
+    "lean/ConcreteLll62TraceStage123.lean": "f5d8ddc60c85628b11400b456d875aa4d20b18ac04feb51759df40a2f76bcf64",
+    "lean/ConcreteLll62TraceStage124.lean": "17aab56b6f669f945f24541deed7c1f67a88f8b1f508e2bb4e3f763d3a5cee3b",
+    "lean/ConcreteLll62TraceStage125.lean": "2d8417c4ad6e07793bc241199eb1a6b572c2e339fddc694bde9ba0daf4e6b8f0",
+    "lean/ConcreteLll62TraceStage126.lean": "62825accd7e462349268cd8c6d0bab5a4916f696a66f88a5df4aed131d55b18b",
+    "lean/ConcreteLll62TraceStage127.lean": "516e84d35f6197b247196aff3669eb6cf2c693cef81e401a71acd7673e1a60aa",
+    "lean/ConcreteLll62TraceStage128.lean": "4980063510c95aca23ae24f81ba79ec6dd9bbe44fadb33ea1443479ad50e73ab",
+    "lean/ConcreteLll62TraceStage129.lean": "e399cf5c67ce7de1df1acf10cbb4d154d4382581cf6e350ff428d5d35809d21a",
+    "lean/ConcreteLll62TraceGroup12.lean": "c22216d60a313eb1aa0384b670af1b249f705ca0a014526c704ff89e6dd67650",
+    "lean/ConcreteLll62TraceStage130.lean": "b403abc458d053646bdd9a65ef15bfde8d4c1c12ee55a616a8b016bcbe616ff1",
+    "lean/ConcreteLll62TraceStage131.lean": "612cdda7a9afbdfe9db554d37b3d2e4b6a4119271d9bf3f9c678c10bf6db0d22",
+    "lean/ConcreteLll62TraceStage132.lean": "7f4ceb03b7f192b3fd018aa10aa8857fce7947e39b95c3341cff1dfafd515d65",
+    "lean/ConcreteLll62TraceStage133.lean": "45976290aa0c3b06262facf7db44fe44ee1c7d1dd9ab9ff129ec836c13a5188f",
+    "lean/ConcreteLll62TraceStage134.lean": "4fb338f8af078720d53ced2b8429cb39b5f6ff7c4c4f7ee17e74ea4982c3a54a",
+    "lean/ConcreteLll62TraceStage135.lean": "cd824a735956e723c2903b9a7009b7db40472995ea33e9dfed128e938ab7d2d3",
+    "lean/ConcreteLll62TraceStage136.lean": "fb2433cd82484d5eb3af5fdd864aa5dbc74a677c4acbabbd9021e16f3ccc4ae8",
+    "lean/ConcreteLll62TraceStage137.lean": "a93ecb08078a893efe5cd781bdad42fc513e6423e955e3b8c56ab8593e2c1b0c",
+    "lean/ConcreteLll62TraceStage138.lean": "2e5d52e6a88d517d3ad4efcd9cc714535236695fa00d29a21abe140faf98686c",
+    "lean/ConcreteLll62TraceStage139.lean": "e929b50822b32c7aead0e99185ba87e4a859e90f2b51687f88924baa4f3db8d1",
+    "lean/ConcreteLll62TraceGroup13.lean": "37b2ff319d986968eedf3cdc02ee9ed6a3204311aa261e4a8bd93364b489ee84",
+    "lean/ConcreteLll62TraceStage140.lean": "fb88153beac9aaea6801246ded615e5cc90546e09bb9e3202bd1a1f343124f55",
+    "lean/ConcreteLll62TraceStage141.lean": "8a859bfbf5171c044089ad4a53f6ab28e72facdc14bcaf6e09065803fb47ed02",
+    "lean/ConcreteLll62TraceStage142.lean": "5572cf97ea54b9a0c77c85e58fe9d62512adab971ab291e89c077cb9061f0c7d",
+    "lean/ConcreteLll62TraceStage143.lean": "7e28d28c300af0789726e93a5360c43c82fc99e0faa3765ef27aabbb38c40355",
+    "lean/ConcreteLll62TraceStage144.lean": "42eb2e2db842702fd54e885af5420031d09d4103e9816baa39282473546d12f1",
+    "lean/ConcreteLll62TraceStage145.lean": "27596ef3abaffbcfb9fdff23cef71bc71c6244e9c6a53837e2473ed04892019e",
+    "lean/ConcreteLll62TraceStage146.lean": "7443c166954c01c0c4e3ba2db8d07a53dff8661a6a822011f3db3294e7258191",
+    "lean/ConcreteLll62TraceStage147.lean": "3d6136241afee06d440f456f3ebbdf62eb5ce299adbe939dbb62ed0251123a38",
+    "lean/ConcreteLll62TraceStage148.lean": "6bc7e101ce3cdeb5272e79504cfebf503bf69b63d9f2724998ec50752350ec11",
+    "lean/ConcreteLll62TraceStage149.lean": "43be0695280c26971d8fae3b33aa6db39fff7fdb6da4d0980e92fbef29615047",
+    "lean/ConcreteLll62TraceGroup14.lean": "99cdcad5b3a91760c42772471a298558aab88c02796f16a22bad5fe3d1840a54",
+    "lean/ConcreteLll62TraceStage150.lean": "2175ef1f35871cb81ad1ea519f854e72c68018c53f1dce1638f6c2abf3571457",
+    "lean/ConcreteLll62TraceStage151.lean": "d4b465715d4c5083c6968e3d084c2ec06692ae365d4f7f0c3a2c815ebf472772",
+    "lean/ConcreteLll62TraceStage152.lean": "0f739f17480638faf7a7447b5ed1910e2609f128c341aa347058582d2e2688bd",
+    "lean/ConcreteLll62TraceStage153.lean": "57d6b7f7d7345d9768b9374c2fc3b6da0f0e7f19ed62e1d70eff86a8da05fcbd",
+    "lean/ConcreteLll62TraceStage154.lean": "f33063be5caa2017090c2343e0e6a55c3eef7acdf3eea6ad6de86b2abcebe3cd",
+    "lean/ConcreteLll62TraceGroup15.lean": "221f7910933d6ffe0ba9b746130da2e485f4f3efef0bb6b170022ab3abdec5bf",
+    "lean/BiasedECDSALatticeWitness.lean": "f0c41f9ecea09d58ad175850573db6dc2ed952f24298d1ef62ed4c5030fbf01f",
+    "lean/ConcreteBiasedECDSA62.lean": "52eb17c48dc922c56eb96a7c951d02c76764ec05b365d6448a153871e31d5bce",
+    "lean/ConcreteLll62SourceBridge.lean": "49fe8c151b81f5f2eab7d77572d71e4bc271d32b9ec0d58ca912986732f1d5d6",
+    "lean/ConcreteLll62Result.lean": "36798f0e2ae1b2e3fa187a2644d1a6ec18f7e13814b6c11d69537ddcb552187a",
+    "lean/ConcreteLll62Lattice.lean": "0fe25e1350fc93a67e95adbc1b5f614414872398da43b68c1f1acff4f497a341",
+    "lean/AuditConcreteLll62Lattice.lean": "8964b1420f40035c5fa4d75a370c9e1bc5087f5df1305e2ebbf33c36ce88d143",
+    "lean/ManualIntegerSquareRoot.lean": "282253c5e4a131d3fa910266ecb54c6377d46a3686a7fcd402a0ed50b9dc8a30",
+    "lean/AuditManualIntegerSquareRoot.lean": "53f86b303dbc8d0738fcf5dcb95184e4a1c09bf3c8ce89efaa26f97539c296c6",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/ConcreteChallenge60Base.lean": "238d72cd21ffef1fa53e354483e9020f5cbb42f937c11d4be2a9550faaae9777",
+    "lean/DuplicateSignatureECDSA.lean": "5ab70a5eaecf09dca59044a9f793ba3ba8bf4cfc28291cb5aec808b9579ab1da",
+    "lean/ConcreteDuplicateECDSA61.lean": "2183b214c31ffabef681564813cb4ad6af4aa6b3f2c8b2aeaf0d5e1562c57677",
+    "lean/ConcreteAffineCurveOrder61.lean": "aa724feae58da3897b13cce5ac5bf30f52beca6f9e2dc77fb1d2dcbef302990b",
+    "lean/AuditConcreteAffineCurveOrder61.lean": "fd044ad83ebae79d4bfae30ffc3e079b7a0c55c3948cef0bf1fe41ca9e0b66da",
+    "lean/lakefile.toml": "8d164956b3d972d24aba07b877e3b5a3d0c1ac0bf410fb628dd0e16e8f61c3c5",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "6cebcc87ad711674a41264956768e792ee905e8e88f2fa752cd2fb27ec54e8bb",
+    "scripts/check_mathematical_proofs.py": "9f7920293c7f1d5cab423b8d432ec4c5b327ec4c51f5fd498cf1d38cc11caff5",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -106,7 +322,100 @@
     "Cryptopals.IntegerLatticeRowOperations.reduce_row_preserves_lattice",
     "Cryptopals.IntegerLatticeRowOperations.permutation_preserves_lattice",
     "Cryptopals.IntegerLatticeRowOperations.operation_preserves_lattice",
-    "Cryptopals.IntegerLatticeRowOperations.replay_preserves_lattice"
+    "Cryptopals.IntegerLatticeRowOperations.replay_preserves_lattice",
+    "Cryptopals.FactoredGroupOrder.prime_divisor_mem",
+    "Cryptopals.FactoredGroupOrder.screen_iff_exact_order",
+    "Cryptopals.FactoredGroupOrder.selection_sound",
+    "Cryptopals.FactoredGroupOrder.selection_complete",
+    "Cryptopals.FactoredGroupOrder.selection_cost_le",
+    "Cryptopals.FactoredGroupOrder.projected_order",
+    "Cryptopals.FiniteAffineSelection.affine_root_unique",
+    "Cryptopals.FiniteAffineSelection.one_of_two_nonzero_admissible",
+    "Cryptopals.FiniteAffineSelection.one_of_three_distinct_admissible",
+    "Cryptopals.FiniteAffineSelection.selection_sound",
+    "Cryptopals.FiniteAffineSelection.selection_complete",
+    "Cryptopals.FiniteAffineSelection.selection_cost_le",
+    "Cryptopals.FiniteAffineSelection.three_candidate_selection",
+    "Cryptopals.FiniteAffineSelection.reconstructs_vector",
+    "Cryptopals.FiniteAffineSelection.changed_generator_nonzero",
+    "Cryptopals.FiniteAffineSelection.changed_generator_exact_order",
+    "Cryptopals.FactoredPowerReconstruction.local_search_recovers",
+    "Cryptopals.FactoredPowerReconstruction.local_search_cost_le",
+    "Cryptopals.FactoredPowerReconstruction.collect_recovers_records",
+    "Cryptopals.FactoredPowerReconstruction.collection_cost_le",
+    "Cryptopals.FactoredPowerReconstruction.record_consistency",
+    "Cryptopals.FactoredPowerReconstruction.assembled_result",
+    "Cryptopals.FactoredPowerReconstruction.verification_sound",
+    "Cryptopals.FactoredPowerReconstruction.verification_accepts_exact",
+    "Cryptopals.FactoredPowerReconstruction.full_reconstruction",
+    "Cryptopals.ConcreteFactoredGroups61.signature_p_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.signature_q_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.message_p_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.message_q_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.base_p_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.base_q_exact_order",
+    "Cryptopals.ConcreteFactoredGroups61.p_moduli_valid",
+    "Cryptopals.ConcreteFactoredGroups61.q_moduli_valid",
+    "Cryptopals.ConcreteFactoredGroups61.p_moduli_cover",
+    "Cryptopals.ConcreteFactoredGroups61.q_moduli_cover",
+    "Cryptopals.ConcreteFactoredReconstruction61.p_target_power",
+    "Cryptopals.ConcreteFactoredReconstruction61.q_target_power",
+    "Cryptopals.ConcreteFactoredReconstruction61.p_work_bound",
+    "Cryptopals.ConcreteFactoredReconstruction61.q_work_bound",
+    "Cryptopals.ConcreteFactoredReconstruction61.computed_p_reconstruction",
+    "Cryptopals.ConcreteFactoredReconstruction61.computed_q_reconstruction",
+    "Cryptopals.ConcreteAffineSelection61.chosen_admissible",
+    "Cryptopals.ConcreteAffineSelection61.first_selection_computed",
+    "Cryptopals.ConcreteAffineSelection61.three_candidate_completion",
+    "Cryptopals.ConcreteAffineSelection61.selected_generator_preserves_order",
+    "Cryptopals.ConcreteAffineSelection61.selected_generator_reconstructs_vector",
+    "Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_eq",
+    "Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_le_order",
+    "Cryptopals.SquarefreeSourceGroupSearch.successful_prefix_stable",
+    "Cryptopals.SquarefreeSourceGroupSearch.search_sound",
+    "Cryptopals.SquarefreeSourceGroupSearch.search_recovers_with_cost",
+    "Cryptopals.SquarefreeSourceGroupSearch.search_cost_le",
+    "Cryptopals.SquarefreeSourceGroupSearch.search_result_eq_bounded",
+    "Cryptopals.SquarefreeSourceReconstruction.local_reconstruction",
+    "Cryptopals.SquarefreeSourceReconstruction.complete_collection",
+    "Cryptopals.SquarefreeSourceReconstruction.rejects_incomplete_product",
+    "Cryptopals.SquarefreeSourceReconstruction.full_source_reconstruction",
+    "Cryptopals.SquarefreeSourceReconstruction.returned_power_is_exact",
+    "Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_p_reconstruction",
+    "Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_q_reconstruction",
+    "Cryptopals.LllArrayLattice62.well_formed_set",
+    "Cryptopals.LllArrayLattice62.vectors_set",
+    "Cryptopals.LllArrayLattice62.mapped_row_value",
+    "Cryptopals.LllArrayLattice62.typed_operation_valid",
+    "Cryptopals.LllArrayLattice62.double_update_swap",
+    "Cryptopals.LllArrayLattice62.source_step_well_formed",
+    "Cryptopals.LllArrayLattice62.source_step_vectors",
+    "Cryptopals.LllArrayLattice62.source_step_preserves_lattice",
+    "Cryptopals.LllArrayLattice62.source_replay_well_formed",
+    "Cryptopals.LllArrayLattice62.source_replay_preserves_lattice",
+    "Cryptopals.ConcreteLll62Lattice.host_basis_well_formed",
+    "Cryptopals.ConcreteLll62Lattice.receipt_steps_valid",
+    "Cryptopals.ConcreteLll62Lattice.receipt_dimensions_preserved",
+    "Cryptopals.ConcreteLll62Lattice.receipt_lattice_preserved",
+    "Cryptopals.ConcreteLll62Lattice.certified_row_in_original_lattice",
+    "Cryptopals.ManualIntegerSquareRoot.integer_amgm",
+    "Cryptopals.ManualIntegerSquareRoot.next_upper",
+    "Cryptopals.ManualIntegerSquareRoot.iterate_lower",
+    "Cryptopals.ManualIntegerSquareRoot.iterate_upper",
+    "Cryptopals.ManualIntegerSquareRoot.iterate_exact",
+    "Cryptopals.ManualIntegerSquareRoot.positive_estimate",
+    "Cryptopals.ManualIntegerSquareRoot.iterate_cost_le",
+    "Cryptopals.ManualIntegerSquareRoot.manual_exact",
+    "Cryptopals.ManualIntegerSquareRoot.manual_root_bounds",
+    "Cryptopals.ManualIntegerSquareRoot.manual_cost_le",
+    "Cryptopals.ManualIntegerSquareRoot.logarithm_monotone",
+    "Cryptopals.ManualIntegerSquareRoot.root_is_stopping_point",
+    "Cryptopals.ManualIntegerSquareRoot.next_gap_halves",
+    "Cryptopals.ManualIntegerSquareRoot.iterate_cost_log",
+    "Cryptopals.ManualIntegerSquareRoot.manual_cost_log",
+    "Cryptopals.ConcreteAffineCurveOrder61.verification_point_exact_order",
+    "Cryptopals.ConcreteAffineCurveOrder61.selected_generator_exact_order",
+    "Cryptopals.ConcreteAffineCurveOrder61.selected_public_point_exact_order"
   ],
   "axiomDependencies": {
     "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
@@ -418,8 +727,427 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.prime_divisor_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.screen_iff_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.selection_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.selection_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.selection_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredGroupOrder.projected_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.affine_root_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.one_of_two_nonzero_admissible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.one_of_three_distinct_admissible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.selection_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.selection_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.selection_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.three_candidate_selection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.reconstructs_vector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.changed_generator_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteAffineSelection.changed_generator_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.local_search_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.local_search_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.collect_recovers_records": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.collection_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.record_consistency": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.assembled_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.verification_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.verification_accepts_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FactoredPowerReconstruction.full_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.signature_p_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.signature_q_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.message_p_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.message_q_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.base_p_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.base_q_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.p_moduli_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.q_moduli_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredGroups61.p_moduli_cover": [],
+    "Cryptopals.ConcreteFactoredGroups61.q_moduli_cover": [],
+    "Cryptopals.ConcreteFactoredReconstruction61.p_target_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredReconstruction61.q_target_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredReconstruction61.p_work_bound": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredReconstruction61.q_work_bound": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredReconstruction61.computed_p_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteFactoredReconstruction61.computed_q_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineSelection61.chosen_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineSelection61.first_selection_computed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineSelection61.three_candidate_completion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineSelection61.selected_generator_preserves_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineSelection61.selected_generator_reconstructs_vector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.ceiling_width_le_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.successful_prefix_stable": [
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.search_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.search_recovers_with_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.search_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceGroupSearch.search_result_eq_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceReconstruction.local_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceReconstruction.complete_collection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceReconstruction.rejects_incomplete_product": [
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceReconstruction.full_source_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquarefreeSourceReconstruction.returned_power_is_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_p_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteSquarefreeReconstruction61.source_computed_q_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.well_formed_set": [
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.vectors_set": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.mapped_row_value": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.typed_operation_valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.double_update_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.source_step_well_formed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.source_step_vectors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.source_step_preserves_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.source_replay_well_formed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllArrayLattice62.source_replay_preserves_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62Lattice.host_basis_well_formed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62Lattice.receipt_steps_valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62Lattice.receipt_dimensions_preserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62Lattice.receipt_lattice_preserved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62Lattice.certified_row_in_original_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.integer_amgm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.next_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.iterate_lower": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.iterate_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.iterate_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.positive_estimate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.iterate_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.manual_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.manual_root_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.manual_cost_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.logarithm_monotone": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.root_is_stopping_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.next_gap_halves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.iterate_cost_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ManualIntegerSquareRoot.manual_cost_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineCurveOrder61.verification_point_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineCurveOrder61.selected_generator_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteAffineCurveOrder61.selected_public_point_exact_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
-  "focusedConfigurationSha256": "5c3d6c02fcfa28993631cadf2010805eb6a7090e19a8e95c12f3b58a7a84853d",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "68435c8c41de5e0ad8826065e5f9e583ca2498513a9d5148efc30377c278d81a",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. No cryptographic distribution, protocol execution or physical resource claim."
 }

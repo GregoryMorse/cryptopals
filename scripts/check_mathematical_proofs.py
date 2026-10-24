@@ -39,6 +39,7 @@ MODULES = (
     "LllArrayLattice62",
     "ConcreteLll62Lattice",
     "ManualIntegerSquareRoot",
+    "ConcreteAffineCurveOrder61",
 )
 
 
@@ -221,6 +222,8 @@ def main() -> None:
         "updates and the certified finite row receipt are included. "
         "The manual integer Newton loop has exact floor-root and logarithmic "
         "iteration-count theorems. "
+        "Concrete curve-point orders are established without a module "
+        "assumption on the full cofactor-bearing curve group. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

@@ -1,5 +1,46 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: 93 further mathematical endpoints; M05 closed
+
+The second mathematics checkpoint adds 78 endpoints for M05 and 15 for
+M06's literal array/fixture subgate. The combined gate passes all **165
+exact theorem queries**, Lake freshness over **234 local dependency
+modules**, and all **241 input hashes**. Only `propext`, `Quot.sound` and
+`Classical.choice` occur. The new source/audit targets and combined query
+use `-M 2048`; inherited dependency caps are unchanged. See the
+[completed proof receipt](benchmarks/mathematics-first-proofs.json).
+
+The new mathematics covers exact-order screens and bounded first-success
+selection; affine parameter existence and change of generator; computed
+projected finite searches and manual generalized CRT; the square-free
+helpers' actual ceiling width, complete-product/period/power guards; and
+both published reconstruction results with 4,434/3,668 search bounds.
+The actual curve verification point, selected generator and selected
+public point have the exact subgroup order, without assuming a module
+structure on the full cofactor-bearing curve group. General prime-power
+digit lifting is not claimed for the square-free implementation.
+
+Manual integer Newton roots are exact and have a proved `log2(n)+2`
+iteration bound. Both host manual group-search routes now use this root;
+efficient reference routes remain. The source/assembly-pinned runtime
+checker passes 4,112 root values and nine finite group-search cases in
+both languages, plus rejection controls. Seven focused Python tests pass;
+C# builds with no warnings/errors. See the
+[runtime receipt](benchmarks/integer-square-root-host-routes.json).
+
+The literal nested-array LLL operations preserve every dimension and the
+entire integer lattice; the published 22-by-22 replay's returned witness
+therefore belongs to the actual initial lattice. This reuses its existing
+15,417-operation certificate. Rational normalization/rounding,
+Gram–Schmidt updates and the Lovasz/control decisions still need their
+separate proofs. The three next subgates are specified in
+[LATTICE_ARRAY_REFINEMENT.md](LATTICE_ARRAY_REFINEMENT.md).
+
+The [mathematical queue](MATHEMATICAL_GAPS.md) now has five scoped tasks
+closed and seven open or partial. The mixed parent queue still has 26 open
+rows; no protocol/distribution claim or repository-wide audit is closed
+by this mathematics checkpoint. No remote job was started.
+
 ## 2026-10-24: mathematics-first checkpoint, 50 new endpoints
 
 The current instruction prioritizes pure mathematics and delegates the
