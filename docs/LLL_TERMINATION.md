@@ -3,7 +3,11 @@
 This continues [the global LLL invariant](LLL_REDUCTION_INVARIANT.md).
 Seven source/audit pairs add 58 endpoints. All seven mathematical bodies
 compile with Lean 4.35.0-rc3, `-M 2048` and no diagnostics. The expanded
-combined freshness/axiom gate is pending at this source checkpoint.
+combined gate passes **444 exact endpoints**, Lake freshness across
+**293 local dependency modules**, and all **300 pinned input hashes**.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use the 2 GiB cap; retained dependency settings
+are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Mathematical result |
 |---|---:|---|
@@ -89,7 +93,12 @@ runtime evidence for the supplied matrix receipt.
    entries through descending reductions and swaps, then compose the
    applicable arithmetic cost model. The entire polynomial bit-complexity
    theorem is not claimed from a count of outer iterations alone.
-2. **Fresh checker and published branch correspondence.** Relate the final
+2. **Quantitative basis quality.** Connect the returned reducedness
+   inequalities to the applicable short-vector/approximation bounds.
+   Preserve the distinction between a basis-quality guarantee and proof
+   that a particular hidden vector is returned. No generic LLL
+   approximation theorem was identified in the current mathematical map.
+3. **Fresh checker and published branch correspondence.** Relate the final
    invariant's tables to the freshly recomputed Gram–Schmidt checker, then
    certify the reached rounding and Lovasz choices against the existing
    row receipt, including skipped zero reductions and forward moves. The
@@ -101,3 +110,17 @@ already exist. A general assertion that a specified hidden vector is
 returned still requires a justified exposure/success domain; neither
 total reduction nor lattice membership supplies that assertion. M06 and
 the mixed parent rows stay open for these remaining requirements.
+
+### Next mathematical proof blocks
+
+These are subdivisions of the existing M06 obligations, not new challenge
+requirements or a claim that one lemma closes the entire paper.
+
+| Order | Concrete endpoint |
+|---|---|
+| M06.1a | Bound every orthogonal norm throughout the actual source execution. Prove initialization does not increase the corresponding input squared norm, failed swaps preserve a common upper bound, and positive integer prefix determinants give a quantitative lower bound. |
+| M06.1b | Bound integer row coordinates and selected nearest multiples through the complete descending reduction, including the unreduced intermediate prefixes and both swap/index branches. |
+| M06.1c | Express the actual used Gram–Schmidt coefficients/residuals through integer Gram minors, bound reduced rational denominators and numerators, and compose these bounds with the manual arithmetic cost model. |
+| M06.2 | Derive the applicable short-vector/approximation bounds from the final size and Lovasz inequalities. Keep a specific hidden-vector exposure claim separate. |
+| M06.3a | Prove uniqueness of the used Gram–Schmidt decomposition of a fixed independent integer basis, then identify the final stored tables with the freshly recomputed checker. |
+| M06.3b | Certify the exact source rounding/Lovasz sequence for the published receipt, including zero skips and forward index moves, and compose with its existing replay/extractor. |

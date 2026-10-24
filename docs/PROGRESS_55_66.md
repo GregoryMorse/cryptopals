@@ -1,5 +1,41 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: total LLL and input-height work bounds, 58 new endpoints
+
+Seven source/audit pairs prove the exact prefix Gram-determinant identity,
+positive integer global potential, size-reduction preservation and exact
+swap ratio. The natural measure `P*(m+1)+(m-index)` decreases on both
+source branches. It justifies a total complete reducer that returns a
+valid reduced basis of the same integer lattice on independent input,
+composed with the actual proved Gram–Schmidt initialization. Empty input
+has an explicit zero-step mathematical case.
+
+The finite source execution has a swap count `s` with potential contraction
+at most `(99/100)^s` and outer count at most `m-index+2s`. Input potential
+below `2^B` gives fewer than `100B` swaps and at most `m-index+200B` outer
+iterations. For an `m` by `n` basis with entry magnitudes at most `2^h`,
+the proved sufficient budget is `B=m*m*(m+n+2*h)+1`. The actual published
+matrix has `h=133`; the generic complete program consequently satisfies a
+conservative 30,008,221-outer-iteration bound, without a supplied output,
+branch receipt or large determinant evaluation.
+
+All 58 bodies compile under Lean 4.35.0-rc3 and `-M 2048` with zero
+diagnostics. The expanded mathematics gate passes **444 exact endpoints**,
+Lake freshness across **293 local dependency modules**, and all **300
+pinned input hashes**, with only foundational axioms. Existing dependency
+compiler settings are preserved. Source checkpoint: `745acac`.
+See [the proof map and exact remaining scope](LLL_TERMINATION.md) and
+[completed audit receipt](benchmarks/mathematics-first-proofs.json).
+
+The intermediate arithmetic bit-growth/cost proof, applicable quantitative
+basis-quality theorem, fresh-checker correspondence and exact published
+branch composition remain open. A specified hidden-vector exposure claim
+still needs its justified success domain. M06 and parent rows 25–26 remain
+open. The previously tested Python/C# mathematical implementations are
+unchanged; their current pinned runtime receipts remain separate evidence.
+Five mathematical tasks are closed and seven remain open/partial; the
+parent queue still has 26 open rows.
+
 ## 2026-10-24: global LLL invariants, 93 new endpoints
 
 Eleven source/audit pairs prove the global integer-basis/orthogonal

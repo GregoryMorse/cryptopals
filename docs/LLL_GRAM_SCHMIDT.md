@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **386 exact endpoints**, Lake freshness across **279 local
-dependency modules**, and all **286 pinned input hashes**. Only `propext`,
+gate passes **444 exact endpoints**, Lake freshness across **293 local
+dependency modules**, and all **300 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -69,16 +69,19 @@ dimensions, positivity and the integer lattice. Reaching the end index
 gives all reduction inequalities. See
 [the global proof map](LLL_REDUCTION_INVARIANT.md).
 
-The complete reducer still needs:
+The next 58 endpoints prove positive integer Gram-determinant potential,
+total reduction and reduced output. Input dimensions/coefficient height
+give polynomial swap and outer-iteration bounds. See
+[the total-reduction proof map](LLL_TERMINATION.md). Remaining:
 
-1. **Integer potential, termination and complexity.** Relate rational
-   Gram–Schmidt norms to the positive integer Gram determinants of the
-   original integer-row prefixes. Prove size reduction leaves the global
-   potential unchanged and a swap decreases it by the already-proved local
-   ratio. Use that natural potential and the bounded source index for
-   termination/reducedness, then discharge the applicable quantitative
-   work/bit bounds. A local ratio inequality alone is insufficient.
-2. **Final checker and published complete execution.** Connect the fresh
+1. **Intermediate arithmetic bit complexity.** Bound the actual rational
+   numerators/denominators and integer rows during reduction, then compose
+   the applicable arithmetic cost model. The polynomial outer-work count
+   does not by itself prove the whole polynomial bit-complexity theorem.
+2. **Quantitative basis quality.** Derive the applicable approximation
+   bounds from the final size/Lovasz inequalities; a specified hidden
+   vector's exposure still needs its justified domain.
+3. **Final checker and published complete execution.** Connect the fresh
    reducedness checker and all reached rounding and
    Lovasz decisions to the existing row receipt. Its certified integer
    replay and returned witness are already available. Neither lattice

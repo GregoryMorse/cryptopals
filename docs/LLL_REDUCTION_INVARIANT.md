@@ -3,13 +3,15 @@
 This is the next mathematical part of M06 after
 [complete guarded Gram–Schmidt initialization](LLL_GRAM_SCHMIDT.md).
 It proves the full source update/iteration invariants for arbitrary finite
-rectangular bases. Termination, complexity and the complete published
-branch certificate remain separate obligations.
+rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
+also closes termination and input-height swap/outer-iteration bounds.
+Intermediate arithmetic bit complexity and the complete published branch
+certificate remain separate obligations.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **386 exact endpoints**, Lake freshness across **279 local
-dependency modules**, and all **286 pinned input hashes**. Only `propext`,
+gate passes **444 exact endpoints**, Lake freshness across **293 local
+dependency modules**, and all **300 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -67,10 +69,12 @@ at index one is included. The next source index is bounded above by the
 number of rows, so a terminating run's end index is exactly `m`.
 
 The end-index theorem establishes the size and Lovasz inequalities for
-the globally valid state. It does not prove that the unbounded loop
-reaches that index. The fixed instruction replay theorem likewise does
-not establish that rounding and Lovasz selected a supplied instruction
-sequence. Those distinctions are part of the remaining work below.
+the globally valid state. The next 58 endpoints prove that the complete
+loop reaches an end index: a positive integer Gram-determinant potential
+supplies a natural measure for both source branches. The resulting total
+reducer returns a valid reduced state of the same lattice. The fixed
+instruction replay theorem still does not establish that rounding and
+Lovasz selected a supplied instruction sequence.
 
 No Python/C# implementation changed. Both existing runtime receipts still
 match every pinned source and the tested assembly. The full four-route
@@ -79,18 +83,17 @@ evidence; it is not promoted to a kernel proof of every branch decision.
 
 ## Remaining M06 mathematics
 
-1. **Positive integer potential and termination.** Prove the integer Gram
-   determinant of each basis prefix equals the corresponding product of
-   rational orthogonal norms. Their positive integer product gives a
-   natural measure. Size reduction leaves it unchanged; an adjacent swap
-   multiplies it by the local combined/old-norm ratio, strictly below
-   `99/100` on the failed branch. Combine it with the bounded source index
-   to prove termination of the actual complete loop.
-2. **Applicable complexity bounds.** Bound that initial potential from
-   input dimensions and coefficient heights, derive quantitative swap and
-   iteration bounds, and discharge the relevant arithmetic/bit-growth
-   obligations. Finite operation preservation and a local ratio bound
-   alone are not the paper's polynomial bit-complexity theorem.
+The integer potential, total termination/reducedness and polynomial
+input-height swap/outer-iteration bounds are now proved. See
+[the precise 58-endpoint map and formulas](LLL_TERMINATION.md).
+
+1. **Intermediate arithmetic bit complexity.** Bound rational
+   numerators/denominators and integer row entries through all reached
+   reductions/swaps and compose the arithmetic cost model. The polynomial
+   outer-iteration theorem alone is not the entire polynomial bit bound.
+2. **Quantitative basis quality.** Derive the applicable approximation
+   bounds from returned size/Lovasz inequalities. This does not itself
+   establish exposure of a specified hidden vector.
 3. **Final checker and published execution.** Complete correspondence to
    the fresh Gram–Schmidt reducedness checker and certify all reached
    rounding/Lovasz decisions against the published row receipt, including

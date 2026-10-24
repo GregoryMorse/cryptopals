@@ -1,7 +1,7 @@
 # End-to-end proof status
 
 **Mathematics-first checkpoint (2026-10-24).** The focused gate passes
-386 exact axiom queries and Lake freshness across 279 local dependency
+444 exact axiom queries and Lake freshness across 293 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and
 coordinate searches, signed enumeration, algebraic selection/exponent
@@ -11,18 +11,20 @@ Gram–Schmidt initialization is proved:
 prefix spans, orthogonality, positive residuals, actual coefficient/norm
 tables, every row's reconstruction and all zero-norm guards. The actual
 published 22-dimensional matrix instantiates that program without
-precomputed orthogonal data. The latest 93 endpoints prove the global
+precomputed orthogonal data. A further 93 endpoints prove the global
 unit-triangular state invariant, full integer/descending size reductions,
 adjacent swaps, finite replay, the exact outer iteration and processed-prefix
-preservation. Reaching the end index gives the reduction inequalities;
-termination is still open. See the
+preservation. Another 58 endpoints prove integer Gram-determinant
+potential, total-loop termination, reduced output and polynomial
+swap/outer-iteration bounds from input height. See the
 [mathematical tasks and delegation map](MATHEMATICAL_GAPS.md) and
 [receipt](benchmarks/mathematics-first-proofs.json). These close mathematical
 subgates: M01–M05 are closed, and seven mathematical tasks remain open or
-partial. M06's remaining subgates are positive integer potential/termination,
-applicable work/bit complexity, final checker and published-branch composition.
+partial. M06's remaining subgates are intermediate arithmetic bit growth/cost,
+quantitative basis quality, the fresh checker and exact published-branch
+composition, and justified exposure scope.
 All four host routes also reproduce the complete published matrix trace.
-See [the global invariant scope and next LLL obligations](LLL_REDUCTION_INVARIANT.md).
+See [the total-reduction scope and next LLL obligations](LLL_TERMINATION.md).
 Mixed parent challenge rows
 and the full repository audit remain open.
 
@@ -529,8 +531,10 @@ Focused Python/C# runs and the `-M2048` Lean audit pass.
 **Challenge 62 input parity (2026-10-21).** C# now explicitly writes the
 nonce fixture index in big-endian order, matching Python on both little- and
 big-endian hosts. The published Python/C# recovery runs pass. This removes
-an architecture-dependent input mismatch; LLL source-loop termination and
-general extraction completeness remain open.
+an architecture-dependent input mismatch. The later 2026-10-24 mathematics
+checkpoint proves source-loop termination and polynomial outer-work
+bounds; general extraction completeness remains open. See
+[the current total-reduction scope](LLL_TERMINATION.md).
 
 **Challenge 61 host/certificate parity (2026-10-21).** Both Python and C#
 now check their independently computed ECDSA and RSA result fields against

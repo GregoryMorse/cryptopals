@@ -3037,10 +3037,12 @@ the challenge permits `delta=1`, but our chosen `99/100` avoids that
 endpoint issue. LLL's approximation theorem alone does not prove that
 the hidden-key vector is returned. The official fixture's row transformation,
 operation-index validity, complete guarded Gram–Schmidt initialization,
-global update/iteration invariant and processed-prefix preservation are
-Lean checked. Positive integer potential/termination, applicable complexity,
-final checker/branch-to-receipt composition and a general exposure theorem
-remain open. Evidence:
+global update/iteration invariant, processed-prefix preservation and total
+source-loop termination/reduced output are Lean checked. Input height gives
+polynomial swap and outer-iteration bounds. Intermediate arithmetic bit
+complexity, the applicable quantitative basis-quality theorem, final
+checker/branch-to-receipt composition and a general exposure theorem remain
+open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
 [Solution8_62.lean](../lean/Solution8_62.lean).
@@ -3060,14 +3062,21 @@ instantiates that program without precomputed orthogonal data. Another
 93 endpoints now prove the complete global update invariant, descending
 size reduction, adjacent swaps, finite replay, the exact source outer
 iteration and processed-prefix preservation across both branches. Reaching
-the end index gives all size/Lovasz inequalities. Remaining: global integer
-potential and complete-loop termination, applicable complexity, and final
+the end index gives all size/Lovasz inequalities. Another 58 endpoints
+identify every prefix Gram determinant with its norm product, prove a
+positive integer global potential and total reduction, and derive explicit
+polynomial swap/outer-iteration bounds from dimensions and coefficient
+height. The actual 22-dimensional basis instantiates the complete program
+without supplied output or trace, with a conservative 30,008,221-iteration
+ceiling. Remaining: intermediate rational/integer bit-growth and arithmetic
+cost, quantitative basis-quality/approximation bounds, and final
 checker/branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
 polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
 and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
-[the global invariant and exact remaining gates](LLL_REDUCTION_INVARIANT.md).
+[the global invariant](LLL_REDUCTION_INVARIANT.md) and
+[total reduction, quantitative work and exact remaining gates](LLL_TERMINATION.md).
 
 ## GCM, polynomial factorization and faults
 

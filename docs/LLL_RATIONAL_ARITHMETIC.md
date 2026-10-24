@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**386 exact endpoints**, Lake freshness across **279 local dependency
-modules**, and all **286 pinned input hashes**. Only `propext`, `Quot.sound`
+**444 exact endpoints**, Lake freshness across **293 local dependency
+modules**, and all **300 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -75,16 +75,18 @@ including the boundary retreat. Every used coefficient is covered; unused
 default host cells remain unconstrained. See
 [the global invariant proof map](LLL_REDUCTION_INVARIANT.md).
 
-The remaining obligations concern total completion and final execution:
+The next 58 endpoints prove the global positive integer potential, total
+reduction and reduced output, plus polynomial swap/outer-iteration counts
+from input dimensions and coefficient height. See
+[the total-reduction proof map](LLL_TERMINATION.md). Remaining:
 
-1. Prove the global integer Gram-determinant potential is preserved by
-   size reductions and decreases on the failed `delta = 99/100` branch.
-   Use it to prove complete-loop termination, then compose the branch
-   decisions with the existing row receipt. The local ratio theorem alone
-   is not the global termination argument.
-2. Discharge applicable quantitative work/bit bounds and the final fresh
-   checker/extraction composition. General hidden-vector exposure still
-   needs its separate justified success domain.
+1. Bound the actual intermediate rational numerators/denominators and
+   integer rows and compose the applicable bit-cost model.
+2. Derive the applicable quantitative basis-quality/approximation bounds
+   from the final size/Lovasz inequalities.
+3. Complete the final fresh checker/extraction composition and connect
+   every published branch decision to the existing receipt. General
+   hidden-vector exposure still needs its separate justified success domain.
 
 The existing array proofs establish dimensions and lattice preservation;
 the fixed row replay/extractor is kernel-certified. A general theorem that
