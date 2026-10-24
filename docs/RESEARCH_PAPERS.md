@@ -3039,9 +3039,11 @@ the hidden-key vector is returned. The official fixture's row transformation,
 operation-index validity, complete guarded Gram–Schmidt initialization,
 global update/iteration invariant, processed-prefix preservation and total
 source-loop termination/reduced output are Lean checked. Input height gives
-polynomial swap and outer-iteration bounds. Intermediate arithmetic bit
-complexity, the applicable quantitative basis-quality theorem, final
-checker/branch-to-receipt composition and a general exposure theorem remain
+polynomial swap and outer-iteration bounds. All-frontier integer row,
+multiplier and raw coordinate-update binary bounds are also proved.
+Rational numerator/denominator heights, arithmetic cost, the applicable
+quantitative basis-quality theorem, final checker/branch-to-receipt
+composition and a general exposure theorem remain
 open. Evidence:
 [Python lattice](../Python/Set8/lattice.py),
 [C# lattice](../CSharp/Set8/Lattice.cs),
@@ -3068,15 +3070,20 @@ positive integer global potential and total reduction, and derive explicit
 polynomial swap/outer-iteration bounds from dimensions and coefficient
 height. The actual 22-dimensional basis instantiates the complete program
 without supplied output or trace, with a conservative 30,008,221-iteration
-ceiling. Remaining: intermediate rational/integer bit-growth and arithmetic
-cost, quantitative basis-quality/approximation bounds, and final
-checker/branch-to-receipt composition.
+ceiling. Another 74 endpoints prove uniform orthogonal-norm bounds and
+input-height polynomial binary exponents for every reached descending
+frontier's integer rows, selected multipliers and raw coordinate-update
+arithmetic. Used rational values are bounded too, but that does not bound
+their representation heights. Remaining: rational numerator/denominator
+bit-growth and arithmetic cost, quantitative basis-quality/approximation
+bounds, and final checker/branch-to-receipt composition.
 The general hidden-vector exposure premise is still separate. This
 checkpoint does not claim the paper's entire reduction theorem or its
 polynomial bit bound. See [the arithmetic proof map](LLL_RATIONAL_ARITHMETIC.md)
 and [complete initialization scope](LLL_GRAM_SCHMIDT.md), followed by
 [the global invariant](LLL_REDUCTION_INVARIANT.md) and
-[total reduction, quantitative work and exact remaining gates](LLL_TERMINATION.md).
+[total reduction and quantitative work](LLL_TERMINATION.md), followed by
+[all-frontier magnitudes and exact remaining gates](LLL_MAGNITUDE_BOUNDS.md).
 
 ## GCM, polynomial factorization and faults
 

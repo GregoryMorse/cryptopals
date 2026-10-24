@@ -5,13 +5,13 @@ This is the next mathematical part of M06 after
 It proves the full source update/iteration invariants for arbitrary finite
 rectangular bases. The following [total-reduction checkpoint](LLL_TERMINATION.md)
 also closes termination and input-height swap/outer-iteration bounds.
-Intermediate arithmetic bit complexity and the complete published branch
+Rational representation/arithmetic cost and the complete published branch
 certificate remain separate obligations.
 
 Eleven source/audit pairs add 93 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **444 exact endpoints**, Lake freshness across **293 local
-dependency modules**, and all **300 pinned input hashes**. Only `propext`,
+gate passes **518 exact endpoints**, Lake freshness across **311 local
+dependency modules**, and all **318 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -86,11 +86,15 @@ evidence; it is not promoted to a kernel proof of every branch decision.
 The integer potential, total termination/reducedness and polynomial
 input-height swap/outer-iteration bounds are now proved. See
 [the precise 58-endpoint map and formulas](LLL_TERMINATION.md).
+The next 74 endpoints also prove uniform norms and polynomial binary
+exponents for every reached descending frontier's integer rows, selected
+multipliers and raw coordinate arithmetic. See
+[the all-execution magnitude map](LLL_MAGNITUDE_BOUNDS.md).
 
-1. **Intermediate arithmetic bit complexity.** Bound rational
-   numerators/denominators and integer row entries through all reached
-   reductions/swaps and compose the arithmetic cost model. The polynomial
-   outer-iteration theorem alone is not the entire polynomial bit bound.
+1. **Rational representation and arithmetic cost.** Bound rational
+   numerators/denominators through all reached reductions/swaps and
+   compose the arithmetic cost model. Integer row/multiplier bounds and
+   rational value bounds do not supply representation heights.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from returned size/Lovasz inequalities. This does not itself
    establish exposure of a specified hidden vector.

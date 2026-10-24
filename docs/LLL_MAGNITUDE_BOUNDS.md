@@ -3,7 +3,11 @@
 This continues [total LLL reduction and work bounds](LLL_TERMINATION.md).
 Nine source/audit pairs add 74 endpoints. Every mathematical body compiles
 on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
-combined freshness/axiom gate is pending at this source checkpoint.
+combined gate passes **518 exact endpoints**, Lake freshness across
+**311 local dependency modules**, and all **318 pinned input hashes**.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
+and the combined query use the 2 GiB cap; retained dependency settings
+are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
 
 | Module | Endpoints | Scope |
 |---|---:|---|
@@ -127,3 +131,19 @@ closed for these mathematical endpoints. The entire M06 task remains open:
 The existing Python/C# runtime receipts remain separate executable evidence;
 the mathematical implementations are unchanged in this pass. No complete
 polynomial bit-complexity or whole-challenge success claim is made here.
+
+### Next rational representation targets
+
+The following are the next proof targets, not results claimed by this
+checkpoint. Let `D_k` denote the integer Gram determinant of the first `k`
+current rows, with `D_0=1`, and let `w_k` be the zero-indexed orthogonal row.
+
+| Order | Required endpoint |
+|---|---|
+| M06.1c.1 | Express the orthogonal projection of an arbitrary integer vector off a valid integer-row prefix using the prefix Gram adjugate. Prove the residual times `D_k` has integer coordinates. Specialize to `w_k` and identify it with the actual used decomposition. This also supplies intermediate initialization residuals. |
+| M06.1c.2 | Prove `norms[k]=D_(k+1)/D_k` and that each used `mu[i,k]*D_(k+1)` is integral. Deduce divisibility of reduced denominators. Combine those facts with `D_k<=C^k` and the proved value bounds to bound reduced numerator/denominator heights. |
+| M06.1c.3 | Cover temporary finite dot/projection accumulators, size-reduction and adjacent-swap coefficient/norm updates, and the source normalizer's raw sum/product/division operands. Compose the manual integer/rational arithmetic cost model with the already proved loop counts. Bounds only on final stored table entries are insufficient for this endpoint. |
+
+Each block must compile and receive an exact axiom audit before being
+counted as closed. Quantitative basis quality and the final checker/receipt
+bridges remain separate subsequent blocks.

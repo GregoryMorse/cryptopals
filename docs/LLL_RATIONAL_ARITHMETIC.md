@@ -8,8 +8,8 @@ It introduces no protocol, oracle or cryptographic distribution premise.
 
 Six new source/audit pairs add 67 exact theorem endpoints. All six bodies
 compile with Lean 4.35.0-rc3 and `-M 2048`. The combined gate passes
-**444 exact endpoints**, Lake freshness across **293 local dependency
-modules**, and all **300 pinned input hashes**. Only `propext`, `Quot.sound`
+**518 exact endpoints**, Lake freshness across **311 local dependency
+modules**, and all **318 pinned input hashes**. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. See the
 [completed proof receipt](benchmarks/mathematics-first-proofs.json).
 
@@ -78,10 +78,14 @@ default host cells remain unconstrained. See
 The next 58 endpoints prove the global positive integer potential, total
 reduction and reduced output, plus polynomial swap/outer-iteration counts
 from input dimensions and coefficient height. See
-[the total-reduction proof map](LLL_TERMINATION.md). Remaining:
+[the total-reduction proof map](LLL_TERMINATION.md). The next 74 endpoints
+prove uniform norms and polynomial binary exponents for every reached
+descending frontier's integer coordinates, multipliers and raw coordinate
+arithmetic; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Remaining:
 
 1. Bound the actual intermediate rational numerators/denominators and
-   integer rows and compose the applicable bit-cost model.
+   compose the applicable bit-cost model. Bounded rational values alone
+   do not establish those representation heights.
 2. Derive the applicable quantitative basis-quality/approximation bounds
    from the final size/Lovasz inequalities.
 3. Complete the final fresh checker/extraction composition and connect

@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-24T10:14:36.637200+00:00",
+  "recordedAtUtc": "2026-10-24T10:49:06.118172+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and combined endpoint query; retained dependency target caps are unchanged",
-  "theorems": 444,
-  "localDependencyModules": 293,
+  "theorems": 518,
+  "localDependencyModules": 311,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -301,10 +301,28 @@
     "lean/AuditLllInputHeight62.lean": "fa58dab724ceec8ff16e2577aae50e16a9c83b5f4b827cc43ee6f88782f1fdd7",
     "lean/ConcreteLll62Termination.lean": "1a9a4fc052e55f2f72b0023ad86eea841c225ccafd80adafd130b18a399eee43",
     "lean/AuditConcreteLll62Termination.lean": "48c88c980f41f27ef1a48f057096b313f8428bfc254108d990c30b353d7a585c",
-    "lean/lakefile.toml": "9c2b79eab8518c7cf5b9f804a87a1296489135fd2c2108a4d6b8feff8def9266",
+    "lean/LllNormIdentities62.lean": "582ed6e19e802ca53bc6b09a48d47f4c07c5d02dfe1003d293b580cef80b3abf",
+    "lean/AuditLllNormIdentities62.lean": "93a19b558bc04b6a411dc969bcfc2154dcc727bdf347a767374a9d550efacd23",
+    "lean/LllNormBounds62.lean": "fbfe2121d7630d0a16f2e022f760242f1dde20b1862cb48fe7ff1dc701d24e2e",
+    "lean/AuditLllNormBounds62.lean": "334e8ac273c247000b388f5b3c76f02a0403aafa22c0050dc6425a955a1148d5",
+    "lean/LllRowBounds62.lean": "e4636f059b7e96566652ac09b80e142336468ddeeec39d5f890702e4726a4253",
+    "lean/AuditLllRowBounds62.lean": "5aa67e612cdea2900864e2dc431e04864ecd72510a1c6d5113d3477defb53899",
+    "lean/LllWeightGrowth62.lean": "245de6faf702f20152e2bfda7d0076d330ad9c5935f5d7c6a99120220d507d28",
+    "lean/AuditLllWeightGrowth62.lean": "d442b0bfd3643bf9f3c57676087f53d40f0113d81fe7d8664a5a3a95ab53d939",
+    "lean/LllPartialReduction62.lean": "60857fdf046c3058b7c183f3282d361a703009e1d79216df8264aae3109ec554",
+    "lean/AuditLllPartialReduction62.lean": "764bd4abafef3ee91a964350ff999b8ecb6fd9b873e9c5f452db262f7b9f51b2",
+    "lean/LllIntermediateBounds62.lean": "5b74c4564c95cc4d8e9ac082e9e4380a6862f06a9f663f721cb62ea330b621b8",
+    "lean/AuditLllIntermediateBounds62.lean": "221d757ee5b0acd186565f499d21252f09f8eb94a18aa21139ea8f9ae0ffcff4",
+    "lean/LllMagnitudeBits62.lean": "ccbee5c2f3fe52508d08af33db87a3ff469cc95968d1c3deca8f98d2d6dd5dd5",
+    "lean/AuditLllMagnitudeBits62.lean": "bca36f2df463f305b4da3c903524d94693c5654df304f72d0fbdfef113f2c7d9",
+    "lean/LllExecutionBounds62.lean": "d5168d817241870a258552ff474a72fa8edd3470c91bd6fee7b31db3f4c5c972",
+    "lean/AuditLllExecutionBounds62.lean": "0969b6fd4615b28800d6a7e3ce6019e32741c9731ea29e33cac366e6d467ce88",
+    "lean/ConcreteLll62MagnitudeBounds.lean": "06fd67632c9bb25818d3b3321dd338619c8e1654eaffa6ddafcca420b19d3787",
+    "lean/AuditConcreteLll62MagnitudeBounds.lean": "5d407d1f02ee5a56087d1ae28eb0b9329c5395da1a67e3a99f83d74a00f354f0",
+    "lean/lakefile.toml": "2127629396de4fdbf5ec06352ec131e80e0d5a46ffeb8ec27ea3cb811072d330",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "47371956f1aae71b2a68571abb227b870f6f3406d843d5855fb1536a72a65569",
+    "scripts/check_mathematical_proofs.py": "961ed7ef49a1e0bffeaea125b3017cb728f32cce10ddb35dfa7bb8479e0bbac3",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -753,7 +771,81 @@
     "Cryptopals.ConcreteLll62Termination.output_lattice",
     "Cryptopals.ConcreteLll62Termination.output_independent",
     "Cryptopals.ConcreteLll62Termination.source_execution",
-    "Cryptopals.ConcreteLll62Termination.output_iteration_budget"
+    "Cryptopals.ConcreteLll62Termination.output_iteration_budget",
+    "Cryptopals.LllNormIdentities62.combination_norm",
+    "Cryptopals.LllNormIdentities62.basis_norm_sum",
+    "Cryptopals.LllNormIdentities62.component_norm_le",
+    "Cryptopals.LllNormIdentities62.orthogonal_norm_le_basis",
+    "Cryptopals.LllNormIdentities62.coefficient_square_bound",
+    "Cryptopals.LllNormIdentities62.coordinate_square_le_norm",
+    "Cryptopals.LllNormIdentities62.abs_le_square_budget",
+    "Cryptopals.LllNormIdentities62.coordinate_abs_bound",
+    "Cryptopals.LllNormIdentities62.coefficient_abs_bound",
+    "Cryptopals.LllNormIdentities62.row_norm_from_weights",
+    "Cryptopals.LllNormIdentities62.reduced_row_weights",
+    "Cryptopals.LllNormBounds62.input_bound_one_le",
+    "Cryptopals.LllNormBounds62.input_row_bound",
+    "Cryptopals.LllNormBounds62.initialization_norm_bound",
+    "Cryptopals.LllNormBounds62.descending_norm_bound",
+    "Cryptopals.LllNormBounds62.failed_swap_norm_bound",
+    "Cryptopals.LllNormBounds62.iteration_norm_bound",
+    "Cryptopals.LllNormBounds62.execution_norm_bound",
+    "Cryptopals.LllNormBounds62.reciprocal_norm_bound",
+    "Cryptopals.LllNormBounds62.reciprocal_norm_lower",
+    "Cryptopals.LllRowBounds62.complete_descending_row_bound",
+    "Cryptopals.LllRowBounds62.swap_row_bound",
+    "Cryptopals.LllRowBounds62.iteration_row_bound",
+    "Cryptopals.LllRowBounds62.execution_row_bound",
+    "Cryptopals.LllRowBounds62.input_initial_rows",
+    "Cryptopals.LllRowBounds62.input_initial_norms",
+    "Cryptopals.LllRowBounds62.coefficient_bound_one_le",
+    "Cryptopals.LllRowBounds62.used_coefficient_bound",
+    "Cryptopals.LllRowBounds62.all_row_weights_bound",
+    "Cryptopals.LllWeightGrowth62.processed_earlier_reduced",
+    "Cryptopals.LllWeightGrowth62.nearest_abs_bound",
+    "Cryptopals.LllWeightGrowth62.nearest_preserves_earlier",
+    "Cryptopals.LllWeightGrowth62.nearest_weight_growth",
+    "Cryptopals.LllPartialReduction62.take_all_eq_prefix",
+    "Cryptopals.LllPartialReduction62.take_preserves_valid",
+    "Cryptopals.LllPartialReduction62.take_keeps_geometry",
+    "Cryptopals.LllPartialReduction62.take_other_row",
+    "Cryptopals.LllPartialReduction62.take_keeps_earlier",
+    "Cryptopals.LllPartialReduction62.take_weight_growth",
+    "Cryptopals.LllPartialReduction62.take_selected_multiplier",
+    "Cryptopals.LllIntermediateBounds62.take_active_row_bound",
+    "Cryptopals.LllIntermediateBounds62.take_all_rows_bound",
+    "Cryptopals.LllIntermediateBounds62.take_uniform_coefficients",
+    "Cryptopals.LllIntermediateBounds62.take_uniform_coordinate_bound",
+    "Cryptopals.LllIntermediateBounds62.take_uniform_multiplier_bound",
+    "Cryptopals.LllIntermediateBounds62.take_uniform_orthogonal_bounds",
+    "Cryptopals.LllMagnitudeBits62.integer_product_binary",
+    "Cryptopals.LllMagnitudeBits62.integer_reduce_coordinate_binary",
+    "Cryptopals.LllMagnitudeBits62.input_bound_binary",
+    "Cryptopals.LllMagnitudeBits62.coefficient_bound_binary",
+    "Cryptopals.LllMagnitudeBits62.row_magnitude_binary",
+    "Cryptopals.LllMagnitudeBits62.multiplier_magnitude_binary",
+    "Cryptopals.LllMagnitudeBits62.intermediate_coordinate_binary",
+    "Cryptopals.LllMagnitudeBits62.intermediate_multiplier_binary",
+    "Cryptopals.LllMagnitudeBits62.intermediate_coefficient_value_binary",
+    "Cryptopals.LllMagnitudeBits62.orthogonal_value_binary",
+    "Cryptopals.LllExecutionBounds62.reached_invariants",
+    "Cryptopals.LllExecutionBounds62.execution_reaches_end",
+    "Cryptopals.LllExecutionBounds62.input_reached_invariants",
+    "Cryptopals.LllExecutionBounds62.input_frontier_coordinates",
+    "Cryptopals.LllExecutionBounds62.input_frontier_multipliers",
+    "Cryptopals.LllExecutionBounds62.input_frontier_coefficient_values",
+    "Cryptopals.LllExecutionBounds62.input_frontier_norms",
+    "Cryptopals.LllExecutionBounds62.input_frontier_coordinate_arithmetic",
+    "Cryptopals.LllExecutionBounds62.reduction_reached_end",
+    "Cryptopals.LllExecutionBounds62.reduction_norm_and_row_bounds",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.published_exponents",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.reached_properties",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coordinates",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_multipliers",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coefficient_values",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_norms",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.output_norm_and_row_bounds",
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coordinate_arithmetic"
   ],
   "axiomDependencies": {
     "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
@@ -2854,8 +2946,376 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.combination_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.basis_norm_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.component_norm_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.orthogonal_norm_le_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.coefficient_square_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.coordinate_square_le_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.abs_le_square_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.coordinate_abs_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.coefficient_abs_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.row_norm_from_weights": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormIdentities62.reduced_row_weights": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.input_bound_one_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.input_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.initialization_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.descending_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.failed_swap_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.iteration_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.execution_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.reciprocal_norm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllNormBounds62.reciprocal_norm_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.complete_descending_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.swap_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.iteration_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.execution_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.input_initial_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.input_initial_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.coefficient_bound_one_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.used_coefficient_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllRowBounds62.all_row_weights_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllWeightGrowth62.processed_earlier_reduced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllWeightGrowth62.nearest_abs_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllWeightGrowth62.nearest_preserves_earlier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllWeightGrowth62.nearest_weight_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_all_eq_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_preserves_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_keeps_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_other_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_keeps_earlier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_weight_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllPartialReduction62.take_selected_multiplier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_active_row_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_all_rows_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_uniform_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_uniform_coordinate_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_uniform_multiplier_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllIntermediateBounds62.take_uniform_orthogonal_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.integer_product_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.integer_reduce_coordinate_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.input_bound_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.coefficient_bound_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.row_magnitude_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.multiplier_magnitude_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.intermediate_coordinate_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.intermediate_multiplier_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.intermediate_coefficient_value_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllMagnitudeBits62.orthogonal_value_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.reached_invariants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.execution_reaches_end": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_reached_invariants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_frontier_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_frontier_multipliers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_frontier_coefficient_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_frontier_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.input_frontier_coordinate_arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.reduction_reached_end": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LllExecutionBounds62.reduction_norm_and_row_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.published_exponents": [
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.reached_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_multipliers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coefficient_values": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_norms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.output_norm_and_row_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ConcreteLll62MagnitudeBounds.frontier_coordinate_arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
-  "focusedConfigurationSha256": "b5099cdb06d5d14f09f767ba872694d5071b8686db4614f3b3ca5afce3f471c5",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. Intermediate rational bit growth, fresh-checker correspondence and complete published branch-to-receipt composition remain separate obligations. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "ec2aeca4b0a753454f9096ea051fe9caf3df754f1443c1b8f283add86ac08a61",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. Rational numerator/denominator bit growth, full arithmetic cost, quantitative basis quality, fresh-checker correspondence and complete published branch-to-receipt composition remain separate obligations. No cryptographic distribution, protocol execution or physical resource claim."
 }

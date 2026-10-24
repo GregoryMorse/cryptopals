@@ -8,8 +8,8 @@ cryptographic probability models are outside this workstream.
 
 Five source/audit pairs add 61 theorem endpoints. Every body compiles on
 Lean 4.35.0-rc3 with `-M 2048` and no diagnostics. The expanded combined
-gate passes **444 exact endpoints**, Lake freshness across **293 local
-dependency modules**, and all **300 pinned input hashes**. Only `propext`,
+gate passes **518 exact endpoints**, Lake freshness across **311 local
+dependency modules**, and all **318 pinned input hashes**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Focused source/audit targets and
 the combined query use the 2 GiB cap; retained dependency caps are unchanged.
 See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -72,12 +72,15 @@ gives all reduction inequalities. See
 The next 58 endpoints prove positive integer Gram-determinant potential,
 total reduction and reduced output. Input dimensions/coefficient height
 give polynomial swap and outer-iteration bounds. See
-[the total-reduction proof map](LLL_TERMINATION.md). Remaining:
+[the total-reduction proof map](LLL_TERMINATION.md). The next 74 endpoints
+prove uniform norms and polynomial binary exponents for integer rows,
+selected multipliers and raw coordinate arithmetic at every reached
+descending frontier; see [the magnitude map](LLL_MAGNITUDE_BOUNDS.md). Remaining:
 
-1. **Intermediate arithmetic bit complexity.** Bound the actual rational
-   numerators/denominators and integer rows during reduction, then compose
-   the applicable arithmetic cost model. The polynomial outer-work count
-   does not by itself prove the whole polynomial bit-complexity theorem.
+1. **Rational representation and arithmetic cost.** Bound the actual rational
+   numerators/denominators during reduction, then compose the applicable
+   arithmetic cost model. Rational value bounds do not imply these
+   representation heights or the entire polynomial bit-complexity theorem.
 2. **Quantitative basis quality.** Derive the applicable approximation
    bounds from the final size/Lovasz inequalities; a specified hidden
    vector's exposure still needs its justified domain.

@@ -1,5 +1,44 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-24: all-frontier LLL magnitudes, 74 new endpoints
+
+Nine source/audit pairs prove exact squared-norm decomposition, uniform
+orthogonal-norm upper and reciprocal lower bounds, bounded integer rows
+at every reached outer state, and bounds on all internal descending
+frontiers. The source processed-prefix invariant supplies earlier reduced
+rows. Each selected nearest-integer step grows active triangular weights
+by at most two, with the exact half-integer rounding error and all signs
+included. The complete partial-descent model is proved equal to the
+existing descending loop at its full count.
+
+For input dimensions `m,n` and coefficient magnitude at most `2^h`, explicit
+polynomial binary exponents bound every intermediate integer coordinate,
+selected nearest multiple and raw integer coordinate-update arithmetic.
+The actual published matrix instantiates every reached source execution:
+coordinates are at most `2^13696`, multipliers at most `2^6693`, and raw
+coordinate subtraction at most `2^20390`. Used rational coefficient values
+are at most `2^6692` in magnitude; orthogonal norms are between
+`1/2^6358` and `2^289`. These are conservative proven bounds, not measured
+sizes of one cached trace. Rational numerator/denominator heights are not
+inferred from those value bounds.
+
+All 74 bodies compile on Lean 4.35.0-rc3 under `-M 2048` with zero
+diagnostics. The combined mathematical gate passes **518 exact endpoints**,
+Lake freshness across **311 local dependency modules**, and all **318
+pinned input hashes**, with only foundational axioms. Existing dependency
+compiler settings are preserved. Source checkpoint: `49e233e`. See
+[the proof map and remaining scope](LLL_MAGNITUDE_BOUNDS.md) and
+[completed receipt](benchmarks/mathematics-first-proofs.json).
+
+M06.1a and M06.1b are closed for their mathematical endpoints. Next:
+rational numerator/denominator bounds and arithmetic cost (M06.1c), then
+quantitative basis quality, fresh-checker uniqueness/correspondence and
+exact published branch composition. The extraction success domain remains
+separate. Five mathematical tasks are closed and seven remain open/partial;
+the mixed parent queue still has 26 open rows. The mathematical Python/C#
+implementations are unchanged, and both current pinned runtime receipts
+are reused as separate executable evidence.
+
 ## 2026-10-24: total LLL and input-height work bounds, 58 new endpoints
 
 Seven source/audit pairs prove the exact prefix Gram-determinant identity,

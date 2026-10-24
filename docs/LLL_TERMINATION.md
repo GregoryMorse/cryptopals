@@ -3,8 +3,8 @@
 This continues [the global LLL invariant](LLL_REDUCTION_INVARIANT.md).
 Seven source/audit pairs add 58 endpoints. All seven mathematical bodies
 compile with Lean 4.35.0-rc3, `-M 2048` and no diagnostics. The expanded
-combined gate passes **444 exact endpoints**, Lake freshness across
-**293 local dependency modules**, and all **300 pinned input hashes**.
+combined gate passes **518 exact endpoints**, Lake freshness across
+**311 local dependency modules**, and all **318 pinned input hashes**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
 and the combined query use the 2 GiB cap; retained dependency settings
 are unchanged. See the [completed receipt](benchmarks/mathematics-first-proofs.json).
@@ -87,12 +87,14 @@ runtime evidence for the supplied matrix receipt.
 
 ## Remaining M06 obligations
 
-1. **Intermediate arithmetic and bit complexity.** The initial potential
-   height and polynomial swap/outer-iteration counts are proved. Bound the
-   actual intermediate rational numerators/denominators and integer row
-   entries through descending reductions and swaps, then compose the
-   applicable arithmetic cost model. The entire polynomial bit-complexity
-   theorem is not claimed from a count of outer iterations alone.
+1. **Rational representation and arithmetic cost.** The next 74 endpoints
+   prove uniform norm bounds and explicit polynomial binary exponents for
+   integer rows, selected multipliers and raw coordinate-update arithmetic
+   at every reached descending frontier. See
+   [the all-execution magnitude proof map](LLL_MAGNITUDE_BOUNDS.md).
+   Rational numerator/denominator bounds and the composed arithmetic cost
+   model remain open. Bounds on rational values alone do not establish
+   those representation bounds or the entire polynomial bit-complexity theorem.
 2. **Quantitative basis quality.** Connect the returned reducedness
    inequalities to the applicable short-vector/approximation bounds.
    Preserve the distinction between a basis-quality guarantee and proof
@@ -118,9 +120,9 @@ requirements or a claim that one lemma closes the entire paper.
 
 | Order | Concrete endpoint |
 |---|---|
-| M06.1a | Bound every orthogonal norm throughout the actual source execution. Prove initialization does not increase the corresponding input squared norm, failed swaps preserve a common upper bound, and positive integer prefix determinants give a quantitative lower bound. |
-| M06.1b | Bound integer row coordinates and selected nearest multiples through the complete descending reduction, including the unreduced intermediate prefixes and both swap/index branches. |
-| M06.1c | Express the actual used Gram–Schmidt coefficients/residuals through integer Gram minors, bound reduced rational denominators and numerators, and compose these bounds with the manual arithmetic cost model. |
+| M06.1a — closed | Initialization does not increase the corresponding input squared norm. All reached outer states and descending frontiers have uniform upper and reciprocal lower orthogonal-norm bounds, derived from positive integer prefix Gram determinants. See [the 74-endpoint magnitude checkpoint](LLL_MAGNITUDE_BOUNDS.md). |
+| M06.1b — closed | Every reached outer state and internal descending frontier has input-height polynomial binary exponents for integer row coordinates, selected nearest multiples and raw integer coordinate-update arithmetic, including signs and both source branches. |
+| M06.1c — next | Express actual used coefficients/residuals through integer Gram minors, bound reduced and temporary rational representations, and compose the manual arithmetic cost model. See [the three precise next representation targets](LLL_MAGNITUDE_BOUNDS.md#next-rational-representation-targets). |
 | M06.2 | Derive the applicable short-vector/approximation bounds from the final size and Lovasz inequalities. Keep a specific hidden-vector exposure claim separate. |
 | M06.3a | Prove uniqueness of the used Gram–Schmidt decomposition of a fixed independent integer basis, then identify the final stored tables with the freshly recomputed checker. |
 | M06.3b | Certify the exact source rounding/Lovasz sequence for the published receipt, including zero skips and forward index moves, and compose with its existing replay/extractor. |
