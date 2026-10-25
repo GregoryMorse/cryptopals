@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "ManualModularPower",
+    "ProjectiveIntegerLadder",
+    "ConcreteProjectiveIntegerLadder",
     "AffineSignedValidation",
     "AffineMembershipWork",
     "EuclidCoefficientInvariant",
@@ -983,6 +986,14 @@ def main() -> None:
         "is charged only after canonical range checks. Both raw coefficient "
         "heights are explicit. These extend the scalar-core projection to "
         "cover API membership checks in the same elementary work model. "
+        "The projective integer ladder extension proves the actual reduced "
+        "accumulator-style square-and-multiply program, its canonical output "
+        "and logarithmic round/product counts. Every integer projective "
+        "update and the complete fixed-width fold refine the field ladder, "
+        "including the final manual Fermat power and degenerate states. "
+        "The scalar guard accepts exactly the nonnegative values below "
+        "2^field.size. Composition with the existing base and twist geometry "
+        "covers all accepted scalar values and arbitrary signed coordinates. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
