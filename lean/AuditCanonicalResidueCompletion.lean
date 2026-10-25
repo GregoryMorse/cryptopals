@@ -1,0 +1,10 @@
+import CanonicalResidueCompletion
+
+#print axioms Cryptopals.CanonicalResidueCompletion.complete_sound
+#print axioms Cryptopals.CanonicalResidueCompletion.complete_total
+#print axioms Cryptopals.CanonicalResidueCompletion.complete_correct
+#print axioms Cryptopals.CanonicalResidueCompletion.scalar_sign_class
+#print axioms Cryptopals.CanonicalResidueCompletion.complete_scalar_class
+#print axioms Cryptopals.CanonicalResidueCompletion.complete_count
+#print axioms Cryptopals.CanonicalResidueCompletion.signed_crt_completion
+#print axioms Cryptopals.CanonicalResidueCompletion.signed_crt_count

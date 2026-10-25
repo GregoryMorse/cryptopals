@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "CanonicalPointSigns",
+    "CanonicalResidueCompletion",
+    "ConcreteCanonicalResidueCompletion",
+    "ConcreteCompletionValidation",
     "CanonicalRootSigns",
     "BoundedResidueCompletion",
     "FiniteResidueGroupCompletion",
@@ -1054,6 +1058,17 @@ def main() -> None:
         "Every release is canonical and satisfies its public observation; "
         "coverage of a lifted point and residue implies a return, with "
         "at most points.length times residues.length pair attempts. "
+        "Canonical manual point lifts followed by actual negation equal "
+        "the full finite coordinate fiber, without a supplied root-success "
+        "certificate. Their computed composition with signed CRT returns "
+        "the complete scalar sign class on exact-order bases. The full "
+        "published scalar interval is instantiated, with the actual "
+        "Montgomery-to-short conversion and both zero/positive public-check "
+        "branches. Integer ladder validation and short-coordinate validation "
+        "are equivalent on canonical candidate scalars. At most four pair "
+        "attempts are needed for two narrowed residues, or 256 for all "
+        "seven-factor signed representatives, with the exact quotient and "
+        "886434-entry maximum bounded-search width. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
