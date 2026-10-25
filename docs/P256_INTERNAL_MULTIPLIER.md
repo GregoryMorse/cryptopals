@@ -89,10 +89,10 @@ actual source state, rather than assumed as an accepted trace.
 | **Total** | **84** | **Pure deterministic arithmetic.** |
 
 Each source/audit target and dependency-family axiom query uses `-M 2048`.
-The completed combined audit passes **3,624 exact endpoints** across
-**1,287 local source/audit modules**, with all **1,294 main input hashes**
+The completed combined audit passes **3,683 exact endpoints** across
+**1,307 local source/audit modules**, with all **1,314 main input hashes**
 matching and only standard axioms. The focused receipt additionally pins
-the source transcription and regeneration inputs, for **1,304 hashes**.
+the source transcription and regeneration inputs, for **1,324 hashes**.
 
 ## Regeneration and independent arithmetic checks
 
@@ -122,10 +122,12 @@ public multiplier and decoder are also closed in **A3a.4**, with 128
 endpoints; see [their source map](P256_PUBLIC_WORD_ARITHMETIC.md). Their
 complete source proofs are independent of finite route agreement. The
 point primitives are also closed in A3b.1, with 124 endpoints and all 107
-literal instructions; see [their map](P256_POINT_PRIMITIVES.md). Complete point doubling is also closed
+literal instructions; see [their map](P256_POINT_PRIMITIVES.md).
+Complete point doubling is also closed
 in A3b.2 with 95 endpoints and actual-field primality; see
-[the doubling map](P256_POINT_DOUBLING.md).
-Next is A3b.3 full addition, followed by mixed addition and A3c windows.
+[the doubling map](P256_POINT_DOUBLING.md). Full addition is also closed with
+59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md).
+Next is A3b.4 mixed addition, followed by A3c windows.
 
 The word machine models unsigned-word arithmetic and the carry/borrow flag.
 Native instruction encoding, calling conventions, compiler/ABI correctness,
