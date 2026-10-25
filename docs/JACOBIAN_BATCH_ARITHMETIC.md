@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-25. This closes mathematical subgates **M15a and M15b**
 with **46 exact endpoints** in four modules. Every new source compiles
 without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined audit passes **2,804 exact endpoints** over **1,039 local
-modules**, with all **1,046 pinned inputs** current. Only `propext`,
+The combined audit passes **2,843 exact endpoints** over **1,043 local
+modules**, with all **1,050 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Each new source/audit target
 and exact query use `-M 2048`; retained dependency caps are unchanged.
 

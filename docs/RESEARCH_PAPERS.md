@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,804 exact endpoints covering fifteen closed mathematical tasks;
+records 2,843 exact endpoints covering sixteen closed mathematical tasks;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3499,6 +3499,16 @@ complete decoded group windows with raw chunk/cursor composition.
 The characteristic-not-two domain is explicit. Native arithmetic
 checks cover 330 doublings, 5,505 mixed additions and 1,680 windows.
 See [the group/window map](JACOBIAN_GROUP_ARITHMETIC.md).
+M16 adds 39 exact endpoints connecting the manual integer Euler decoder to
+field quadratic characters and the actual cubic-coordinate test, including
+zero and signed inputs. The existing total manual canonical-root program
+composes with the finite first-lift scan, with exact next cursor and
+exhaustion counts. Both native/manual Python/C# arithmetic routes pass
+941 field-value and 2,763 coordinate cases. This reuses Euler/Tonelli
+theory rather than adding a paper or distribution hypothesis. Filtered
+order and two-sign arithmetic composition, and the literal historical
+word-to-point chain, remain explicitly queued. See
+[the coordinate map](INTEGER_CURVE_COORDINATES.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical
