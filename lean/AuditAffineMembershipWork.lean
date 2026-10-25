@@ -1,0 +1,14 @@
+import AffineMembershipWork
+
+#print axioms Cryptopals.AffineMembershipWork.equation_operand_membership
+#print axioms Cryptopals.AffineMembershipWork.equation_operand_height
+#print axioms Cryptopals.AffineMembershipWork.equation_cost_bound
+#print axioms Cryptopals.AffineMembershipWork.comparison_cost_bound
+#print axioms Cryptopals.AffineMembershipWork.arbitrary_input_bound
+#print axioms Cryptopals.AffineMembershipWork.range_rejected_cost
+#print axioms Cryptopals.AffineMembershipWork.point_membership_bound
+#print axioms Cryptopals.AffineMembershipWork.validated_scalar_bound
+#print axioms Cryptopals.AffineMembershipWork.validated_addition_bound
+#print axioms Cryptopals.AffineMembershipWork.membership_budget_polynomial
+#print axioms Cryptopals.AffineMembershipWork.validated_scalar_budget_polynomial
+#print axioms Cryptopals.AffineMembershipWork.validated_addition_budget_polynomial

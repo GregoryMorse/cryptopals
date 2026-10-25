@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "AffineSignedValidation",
+    "AffineMembershipWork",
     "EuclidCoefficientInvariant",
     "EuclidInverseTrace",
     "EuclidInverseWork",
@@ -968,8 +970,19 @@ def main() -> None:
         "projection is bounded by a polynomial cubic in field width and "
         "quadratic in scalar width, including negation and the last doubling. "
         "The published field is instantiated at 128 bits. These are explicit "
-        "elementary arithmetic charges, not native timing; the API's initial "
-        "point-membership check is outside this scalar-core cost projection. "
+        "elementary arithmetic charges, not native timing. The signed-input "
+        "extension checks raw integer coordinates before any canonical "
+        "conversion. Acceptance is equivalent to representation by a curve "
+        "point; negative, oversized and off-curve coordinates are rejected "
+        "before both scalar signs and zero. The explicit negative branch "
+        "rechecks the negated point and equals the checked signed program. "
+        "A separate membership cost projection charges every curve-equation "
+        "operand, reduction and comparison, and composes validated addition "
+        "and signed scalar budgets. Arbitrarily large rejected coordinates "
+        "retain their own input-width comparison charge; polynomial work "
+        "is charged only after canonical range checks. Both raw coefficient "
+        "heights are explicit. These extend the scalar-core projection to "
+        "cover API membership checks in the same elementary work model. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

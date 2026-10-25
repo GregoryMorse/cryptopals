@@ -1,0 +1,22 @@
+import AffineSignedValidation
+
+#print axioms Cryptopals.AffineSignedValidation.lower_lift
+#print axioms Cryptopals.AffineSignedValidation.lift_injective
+#print axioms Cryptopals.AffineSignedValidation.remainder_zero
+#print axioms Cryptopals.AffineSignedValidation.contains_lift
+#print axioms Cryptopals.AffineSignedValidation.accepted_roundtrip
+#print axioms Cryptopals.AffineSignedValidation.contains_point
+#print axioms Cryptopals.AffineSignedValidation.contains_iff_point
+#print axioms Cryptopals.AffineSignedValidation.rejected_iff_no_point
+#print axioms Cryptopals.AffineSignedValidation.negative_coordinate_rejected
+#print axioms Cryptopals.AffineSignedValidation.noncanonical_coordinate_rejected
+#print axioms Cryptopals.AffineSignedValidation.checked_add_exact
+#print axioms Cryptopals.AffineSignedValidation.checked_scalar_exact
+#print axioms Cryptopals.AffineSignedValidation.checked_add_rejects_iff
+#print axioms Cryptopals.AffineSignedValidation.checked_scalar_rejects_iff
+#print axioms Cryptopals.AffineSignedValidation.negated_point_accepted
+#print axioms Cryptopals.AffineSignedValidation.negate_lift
+#print axioms Cryptopals.AffineSignedValidation.negate_point
+#print axioms Cryptopals.AffineSignedValidation.source_scalar_exact
+#print axioms Cryptopals.AffineSignedValidation.source_scalar_eq_checked
+#print axioms Cryptopals.AffineSignedValidation.source_scalar_rejects_iff
