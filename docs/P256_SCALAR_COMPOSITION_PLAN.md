@@ -1,12 +1,13 @@
-# Five-bit scalar mathematics: one step closed, three remaining
+# Five-bit scalar mathematics: two steps closed, two remaining
 
 Checkpoint: 2026-10-25. This decomposes the two existing mathematical gates
-A3c.1–2. **A3c.1a is closed with 88 audited endpoints**; the three later
-substeps remain open. See [the completed table map](P256_WINDOW_TABLE.md).
+A3c.1–2. **A3c.1a is closed with 88 audited endpoints** and **A3c.1b
+with 86**; A3c.2a–b remain open. See [the table map](P256_WINDOW_TABLE.md)
+and [the lookup/window map](P256_WINDOW_SELECTION.md).
 This plan adds no parent challenge rows. The target is the historical
 **five-bit variable-point `p256ScalarMult` program**, including its computed
-raw table and actual
-caller controls. The preceding mixed-addition theorem is documented in
+raw table and actual caller controls. The preceding mixed-addition theorem
+is documented in
 [its proof map](P256_MIXED_ADDITION.md).
 
 ## Exact source
@@ -51,28 +52,26 @@ theorems and the existing scalar/group arithmetic. A canonical repeated-add
 table supplies a reference check; the theorem describes the actual
 temporary-register program.
 
-## A3c.1b: literal lookup and actual word windows
+## A3c.1b closed: literal lookup and actual word windows
 
-Prove the complete `p256Select` scan, including its four-lane counter,
-`PSUBL`, `PADDL`, equality masks, six vector loads per iteration, running
-XOR accumulators, exact table stride and six output stores. The loop takes
-**sixteen** iterations and compares indices **1 through 16**. A low-32-bit
-index equal to zero or outside that range returns the all-zero raw triple;
-higher index bits do not affect selection.
+All exit gates pass in **86 audited endpoints**; see the
+[complete proof map](P256_WINDOW_SELECTION.md). The complete `p256Select`
+scan includes its four-lane counter, `PSUBL`, `PADDL`, equality masks,
+six vector loads per iteration, running XOR accumulators, exact table
+stride, tested `AX` loop and all output stores. It takes **sixteen**
+iterations and compares indices **1 through 16**. A low-32-bit index
+equal to zero or outside that range returns the all-zero raw triple;
+higher index bits do not affect selection. Every address and prefix
+bound is proved, and lookup composes with the actual computed Array.
 
-**Source-comment discrepancy:** the pinned assembly says “Indexed from
-1 to 15”; its literal counter, loop bound and sixteen-point caller table
-include entry 16. Preserve the source and prove the actual endpoint.
+**Source-comment discrepancy:** “Indexed from 1 to 15” should say
+“1 to 16.” The pinned executable source is preserved unchanged.
 
-Connect the caller's four-word extraction to `P256Booth` at every source
-position `254,249,…,4` and the final shifted low window. Include the exact
-array bounds and the shift-by-64 case. Python's unbounded shifts, C#'s
-masked machine shift counts and Go's fixed-width shifts must be related
-through the final six-bit mask, rather than identified without proof.
-
-Exit gate: every lookup returns the exact computed raw table entry or the
-exact zero triple; every extracted magnitude/sign equals the already
-proved arithmetic recoding, including zero and magnitude sixteen.
+The four-word extraction equals integer recoding at every bit position
+below 256, including positions `254,249,…,4` and the final shifted low
+window. All accesses, unsigned Booth results, magnitude/sign bounds
+and the omitted zero top sign are proved. Go shift-by-64 zero and the
+manual C# offset-zero guard are handled explicitly.
 
 ## A3c.2a: standalone sign/move programs and complete raw controller
 

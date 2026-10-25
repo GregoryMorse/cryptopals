@@ -3,8 +3,8 @@
 This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
 parent row 37. It contains **124 audited theorem endpoints in 16 modules**.
 All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
-2,048 MiB cap. The combined audit passes **3,856 exact endpoints** across
-**1,369 local source/audit modules**, with all **1,376 main pins** current.
+2,048 MiB cap. The combined audit passes **3,942 exact endpoints** across
+**1,396 local source/audit modules**, with all **1,403 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every family
 query uses `-M 2048`. A3b.1 is closed; the whole A3b point-formula gate
 remains open. See [the focused proof receipt](benchmarks/p256-point-primitive-proofs.json).
@@ -125,13 +125,13 @@ geometric domain; see [the full-addition map](P256_POINT_ADDITION.md).
 formula and literal SIMD selections; see [its map](P256_MIXED_ADDITION.md).
 **A3c.1a is closed with 88 endpoints** for the complete raw/array table
 and its derived group domain; see [its map](P256_WINDOW_TABLE.md).
-Three ordered substeps remain:
+**A3c.1b is closed with 86 endpoints** for complete literal lookup,
+all source word windows and unsigned recoding; see
+[its map](P256_WINDOW_SELECTION.md). Two ordered substeps remain:
 
-1. **A3c.1b — lookup and word windows:** the literal sixteen-entry SIMD
-   scan, all source word extractions and shift boundaries.
-2. **A3c.2a — raw scalar program:** standalone uncorrected negation,
+1. **A3c.2a — raw scalar program:** standalone uncorrected negation,
    conditional copies and the complete 52-window raw controller.
-3. **A3c.2b — scalar group theorem:** derive the full reached validity
+2. **A3c.2b — scalar group theorem:** derive the full reached validity
    domain and compose every selected group prefix and final coordinate.
 
 These are arithmetic composition tasks. Historical binary/runtime evidence,

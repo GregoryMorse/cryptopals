@@ -2,9 +2,13 @@
 
 Checkpoint: 2026-10-25. A3c.1b has **86 directly compiled endpoints in
 13 modules**, using Lean 4.35.0-rc3 with `-M2048` and no diagnostics.
-The complete combined freshness and axiom audit is pending at this source
-checkpoint. All four manual/reference Python/C# routes and the independent
-source interpreter pass their focused checks. See the
+The combined freshness/axiom audit passes **3,942 exact endpoints** across
+**1,396 local source/audit modules** with all **1,403 main source pins**
+matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; all
+three family queries pass at `-M2048`. **A3c.1b is closed for its stated
+arithmetic/group domains.** All four manual/reference Python/C# routes
+and the source interpreter pass. See the
+[proof receipt](benchmarks/p256-window-select-proofs.json),
 [native receipt](benchmarks/p256-window-select-checks.json) and
 [scalar composition plan](P256_SCALAR_COMPOSITION_PLAN.md).
 

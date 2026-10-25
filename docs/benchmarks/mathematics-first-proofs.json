@@ -1,11 +1,11 @@
 {
-  "recordedAtUtc": "2026-10-25T18:35:19.529013+00:00",
+  "recordedAtUtc": "2026-10-25T19:31:44.490020+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
   "memoryCapScope": "Listed mathematical source/audit targets and each dependency-family endpoint query; retained dependency target caps are unchanged",
-  "theorems": 3856,
-  "localDependencyModules": 1369,
+  "theorems": 3942,
+  "localDependencyModules": 1396,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -445,24 +445,21 @@
     "lean/AuditLllDecisionTables62.lean": "81f5d50bc44b5062575e18c89f158dce76a5017d4704304119b5c8fcadf313fa",
     "lean/LllTableSegments62.lean": "20107a819f13305ed585cb68485ac7a0126e4acaf69e4fa409dbf4d5006b216a",
     "lean/AuditLllTableSegments62.lean": "64463e19d94911c487ce9183c2fbfb69218480527abcf100f377b69f48d6eb01",
-    "lean/P256TableAlgebra.lean": "96b63fe141240af01ae21b316d7034a751d95e4c50ba8ed0a1f0fa49c693de1f",
-    "lean/AuditP256TableAlgebra.lean": "ad0e716b9dfd488346656927c1d2911c70aa7daa8e8adf2e11f1a9298b041243",
+    "lean/P256Booth.lean": "34a24f30ba5ae1700737fb2e63832a7142cf76762e6a579a20ca96d27c9e97ee",
+    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
+    "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
+    "lean/P256WindowArithmetic.lean": "79b0bb7f63bd33f903b128433e42147bd7e09ac5812f0bdbae85228f660d5c5b",
+    "lean/AuditP256WindowArithmetic.lean": "7b5613fdd289fda99b9712d3a2461badc2c9043822b4c435d95f377293f274c6",
+    "lean/P256WindowWords.lean": "c26d2af4530551b621e63772e8618d0c0c6e5b4323a45003151848fde9218c18",
+    "lean/AuditP256WindowWords.lean": "e51e7244806b7836b611576bfe79c0453dd058a37f9101fa6382d87e129deaac",
+    "lean/P256WindowBooth.lean": "682ab5d38f376134b5815c025b2f2195ff2a0657388369e2a05079621ec6373f",
+    "lean/AuditP256WindowBooth.lean": "05d4f5627b6e4b5018c37144aad9dc5fa14ff40abb15a08fbb8f16af4b399bcb",
     "lean/P256PointAlgebra.lean": "2a57d8b900676f1432aa467da14682308e9166ab05bbde4a858a0f56d5b95741",
-    "lean/P256PointSchedule.lean": "9c18d116a6933fd5f4ba437c6167a48e962160b50f22a803db96811b4ab86f26",
-    "lean/P256PointScheduleBounds.lean": "b1d43c30ce5d2fa4ab753449d40a753a4da8b2ce588918bf8f96a9bafaed29eb",
-    "lean/P256TableMachine.lean": "5b580a808fa582b34f6f6ce49d7173a6daed05fac13d31630b1374ac74fa0d48",
-    "lean/AuditP256TableMachine.lean": "ca6f3247b84adba53ddcaa9b0826963bdeb8043b86d19496b6df2fa38fe5f881",
-    "lean/P256TableProgram.lean": "a3eb9923eafaa2ef6f357532efb5439f0a2f7b7e64e2b99bc43c16b03bb7057c",
-    "lean/AuditP256TableProgram.lean": "77e52befe4ddd67df56a22fc867b728918d8f0f6623fa99df62032e01969b1c5",
-    "lean/P256TableSource.lean": "e5ba4d9778baa5d4016ea23c984e3691629ddf584e195b626526932974d23877",
-    "lean/AuditP256TableSource.lean": "cb2779f781a33c69f825d7b4f0bdb0ba1b48e148499bdac2a543e6cfe01661ba",
     "lean/WordMultiplyAccumulate.lean": "16fb64ed858009f8cfcc88861c5ef7e1908be8768ec46dc191d40baf87b7f4de",
     "lean/WordRegisterMachine.lean": "c97380e74461a900e156f5b1c579fdc569669fcd58dbecba8609793be5af5db4",
     "lean/P256InlinePrograms.lean": "a0d81facf2d7b5a3725b876a79382eb816a09707ffbdd7523e566a335d52074d",
     "lean/P256InternalMulProgram.lean": "3440e0c3e9df13cea336c790554a216a45786eac994210161c1552c22bdd6a64",
     "lean/WordRegisterMac.lean": "54f3a21f504f11541aca1304514215be69902226adc087453cd41dffa75be4c8",
-    "lean/P256CarryFault.lean": "e39e1368f97dc57bc0ac342900f28643ab06de5f48443e9f5168303df7f14e53",
-    "lean/P256CarryLimb.lean": "ef8054bcb5b921cd78391c9ca0ccbcc926072b4633c9c666a325b38d72c40784",
     "lean/LimbWordArithmetic.lean": "d3013bb70b1513621e5803c93d0ccb645f0a1c8d335fb2136dbc84f878fa4d7f",
     "lean/LimbArrayLoops.lean": "f2e85fcf1907d3ce7d41a277c941d331ade6f3fd8954376f2c83fda17a19edd5",
     "lean/LimbSourceLayout.lean": "e7569826c96a44d582f9922223862c82d2450ded449cb954a302b0fbf9bca223",
@@ -523,9 +520,30 @@
     "lean/P256SquareSource.lean": "756e82fe83c699841a9157fb0a5c90c7808a5f55d20d68ec06636d1088be3a15",
     "lean/P256SquareCorrect.lean": "7681b4af40770de59ff04128227e500e5b391e296be49a8e30006b2e60b476b8",
     "lean/P256RawPointOps.lean": "70b63326739ac395c6f3216c44be4c6040b28d62cff6d8c9e35b21bba70c6313",
+    "lean/P256PointSchedule.lean": "9c18d116a6933fd5f4ba437c6167a48e962160b50f22a803db96811b4ab86f26",
     "lean/P256PointCalls.lean": "390864524e2727d2bafccd628b831ca98ed36c0700be920ab16f5117d4e12035",
     "lean/P256PointTransfers.lean": "898894710411356a29f5a61dba21bd571d4a3f7e861d47c15087cc0331050d8e",
     "lean/P256VectorCopy.lean": "42ea03561fa07cf060c10ecc4cd0bfc48bb02d35e2c3c55cfd03158c5cbc3a11",
+    "lean/P256SimdLane.lean": "875ce9657598088f5056e08d5e7d78ba9b5abd5c5083d51016bff8b77891335e",
+    "lean/P256SelectLane.lean": "cd39bdbac8afc78cdcbdcf269e3084930830882b204e3159e68dec18f7a77434",
+    "lean/AuditP256SelectLane.lean": "42804e25d086b455fceb61ac88064dae0805f2d73550195e4d8fb471ea17fc56",
+    "lean/P256SelectMachine.lean": "5cedb20e5bd18ee3117ed495e9058a595755476704e2a56e67c3f827a93d084a",
+    "lean/AuditP256SelectMachine.lean": "331e01a02fee6bfc7dc32ab4387a79da083c0a631a98e234637a7406737922f8",
+    "lean/P256SelectProgram.lean": "591252e7faf62d3b257d5688bf3da497cd28c691766e309fc704ae55d6b1b27d",
+    "lean/AuditP256SelectProgram.lean": "60d8d3eda6885863fc04de6dfce434517861edb7f953b7ad74299c2683479995",
+    "lean/P256SelectInvariant.lean": "68738e437d51de8b1cc89cec8fd457738dc630e59259bf25c9a1205cde81ec17",
+    "lean/AuditP256SelectInvariant.lean": "77cd0e7edf291a46761f8583a355af9c0789425699a9524894ad4ea5f533b85a",
+    "lean/P256SelectHeader.lean": "70fce24b623b2a5e5cc30fa99aff0d12153fe05d0ad1c54b820e459a701666b9",
+    "lean/AuditP256SelectHeader.lean": "179e79b106bc0819b6f6583faa4596d90e19bb2c7c72a8344217d466850d62f5",
+    "lean/P256SelectStep.lean": "c177b77a084cbf9a7de1f10102457b70e4a38f4803f98386f55844bca7d2eb31",
+    "lean/AuditP256SelectStep.lean": "06d8ea99d2a63c1b18b6a18bf09126c68295938385b5abe97a663e17f93e0c30",
+    "lean/P256SelectLoop.lean": "59f960c1746dda147a43efede23e5b88980b5734cb3dbbdf98eecf7862a65287",
+    "lean/AuditP256SelectLoop.lean": "7bd406f7c8cabb4e499a1003bf23ef501bfd08a073f4a223a5aa0337f06340e4",
+    "lean/P256TableAlgebra.lean": "96b63fe141240af01ae21b316d7034a751d95e4c50ba8ed0a1f0fa49c693de1f",
+    "lean/P256PointScheduleBounds.lean": "b1d43c30ce5d2fa4ab753449d40a753a4da8b2ce588918bf8f96a9bafaed29eb",
+    "lean/P256TableMachine.lean": "5b580a808fa582b34f6f6ce49d7173a6daed05fac13d31630b1374ac74fa0d48",
+    "lean/P256TableProgram.lean": "a3eb9923eafaa2ef6f357532efb5439f0a2f7b7e64e2b99bc43c16b03bb7057c",
+    "lean/P256TableSource.lean": "e5ba4d9778baa5d4016ea23c984e3691629ddf584e195b626526932974d23877",
     "lean/P256AddProgram.lean": "a4049d33f404d711bdf672e9562b1dd53b77e5ced5545dc40bb1511952deefde",
     "lean/P256AddAlgebra.lean": "eaea5565e8778748888d18e5c6fcea2182ed4ef81c87e48269bbc2ee5e387e2e",
     "lean/P256AddSource.lean": "c77b9ec73276fb0b021fcf5d78e74ac4339d6e9e090368bb15068a37c52df0b8",
@@ -545,28 +563,38 @@
     "lean/P256FieldPrime.lean": "05b2cdc67adca862a3dc7049898841bca07d8b688bfbf4658cc54f890b821559",
     "lean/P256AddCorrect.lean": "d39aa4493008674e5d89266b6ca884ba8712c201b1420795daa913f7cadf30ff",
     "lean/P256TableRaw.lean": "e21729300c9c6bc6566c0057ffecffec05d9e520fdb0bd8bb054ae5254677fcc",
-    "lean/AuditP256TableRaw.lean": "2c29d7d54b4c8622ba3f9741f1d62982cbde4489a6ec1c3bcd74d19b13944980",
     "lean/P256TableLayout.lean": "863bcb8162dedbf72390207ea0a07460e2c1d678ad74836c5f160276a3fc90de",
-    "lean/AuditP256TableLayout.lean": "b557ae9b566ca9933e2533e3a37862d66179d30d793fc886970f3ed90ef38cc9",
-    "lean/P256TableOrder.lean": "4d4719977c60daa667f32f6780d0fff292c76ea4f295cc7ad913f329be4a7514",
-    "lean/AuditP256TableOrder.lean": "d5d76ffe384131d4a81e725e688a3367628205fe252e8cd965f679672b80e0ac",
-    "lean/JacobianRepresentedDomain.lean": "710d21fda03000aea8932729397452cb5769f392f2433d2a8d7bf38faf1c9bc8",
-    "lean/AuditJacobianRepresentedDomain.lean": "50bc8995fc77dd2ab479229c90a578aab2deb2ccbd0a837141d88c74987df22d",
+    "lean/P256SelectStores.lean": "b4771612b1fa865b13942f716ba5ac1d7c420913d0e17900536ccaacf1cbb6bc",
+    "lean/AuditP256SelectStores.lean": "e0bdab63ca624692b69b7d2d687357bd5499ff4329c0f910d87110569b3816f2",
+    "lean/P256SelectComplete.lean": "8269324f3960ecbfb20155b7380fe924b9aff428084aa47d3804b3f2e6b186d9",
+    "lean/AuditP256SelectComplete.lean": "6acfb21af94da0f40347fc18df684de408b4934f19a32e3aebfe7ca98947cefb",
     "lean/P256TableRange.lean": "9b448cb7f3f725fdf788aeb3c2b0a17e0ca0ec9d84978328d78eb67b782a9718",
-    "lean/AuditP256TableRange.lean": "915714794b18c198b865525c7511e2d60e004d9387232bd1750cd2c04652e139",
+    "lean/P256TableOrder.lean": "4d4719977c60daa667f32f6780d0fff292c76ea4f295cc7ad913f329be4a7514",
+    "lean/JacobianRepresentedDomain.lean": "710d21fda03000aea8932729397452cb5769f392f2433d2a8d7bf38faf1c9bc8",
     "lean/P256AddGroup.lean": "0c33e979d329d8f0695ed871999fa6ef05ccc40ee46bbbcf014336ee4f59a33d",
     "lean/P256TableGroupStep.lean": "7cbbd32e2601c6233abc9e6cf694185e9c86fa9e553def1d58bea37f1742ddbf",
-    "lean/AuditP256TableGroupStep.lean": "3a110b81568b1d36c008066d1e713ff7005d0365b08a54008921967b0c3d2bf3",
     "lean/P256TableGroup.lean": "1195096c7929bac04d9483b199103d936eb0e5bba746377de1b36e48285652bb",
-    "lean/AuditP256TableGroup.lean": "0a819a1988fd321985002e05c5509efd84c143afd803b37fbc2515c00b1e7c16",
     "lean/P256TableArray.lean": "24bd679cfea7255bcfd54c5f0425cb6dc142ccaca9acb5469c6c49fbe05dfb45",
-    "lean/AuditP256TableArray.lean": "3d23d9a3a3c2e30a0c9334f9dda577456f8ac5d1fa244735788d264b774e12dd",
     "lean/P256TableArrayBounds.lean": "5b3a0bcca56ba79c67d7d2a43cbe13a6ee7f3418a4bb6c0be12eccf81a5954da",
+    "lean/P256TableComplete.lean": "df277c14cb1ab2628b0e67eea73b5bf037b6e427d7e12d4de620df00af343d6d",
+    "lean/P256SelectTable.lean": "c29664aa5adeb6afc464429dc935932152c11d9d0cf08fd6b6ae683e1cc08656",
+    "lean/AuditP256SelectTable.lean": "8acf6e15865cc794cc8ff5dae3bf9ec057cbe17763de0afe0bbd4cec5bd2e3a8",
+    "lean/AuditP256TableAlgebra.lean": "ad0e716b9dfd488346656927c1d2911c70aa7daa8e8adf2e11f1a9298b041243",
+    "lean/AuditP256TableMachine.lean": "ca6f3247b84adba53ddcaa9b0826963bdeb8043b86d19496b6df2fa38fe5f881",
+    "lean/AuditP256TableProgram.lean": "77e52befe4ddd67df56a22fc867b728918d8f0f6623fa99df62032e01969b1c5",
+    "lean/AuditP256TableSource.lean": "cb2779f781a33c69f825d7b4f0bdb0ba1b48e148499bdac2a543e6cfe01661ba",
+    "lean/AuditP256TableRaw.lean": "2c29d7d54b4c8622ba3f9741f1d62982cbde4489a6ec1c3bcd74d19b13944980",
+    "lean/AuditP256TableLayout.lean": "b557ae9b566ca9933e2533e3a37862d66179d30d793fc886970f3ed90ef38cc9",
+    "lean/AuditP256TableOrder.lean": "d5d76ffe384131d4a81e725e688a3367628205fe252e8cd965f679672b80e0ac",
+    "lean/AuditJacobianRepresentedDomain.lean": "50bc8995fc77dd2ab479229c90a578aab2deb2ccbd0a837141d88c74987df22d",
+    "lean/AuditP256TableRange.lean": "915714794b18c198b865525c7511e2d60e004d9387232bd1750cd2c04652e139",
+    "lean/AuditP256TableGroupStep.lean": "3a110b81568b1d36c008066d1e713ff7005d0365b08a54008921967b0c3d2bf3",
+    "lean/AuditP256TableGroup.lean": "0a819a1988fd321985002e05c5509efd84c143afd803b37fbc2515c00b1e7c16",
+    "lean/AuditP256TableArray.lean": "3d23d9a3a3c2e30a0c9334f9dda577456f8ac5d1fa244735788d264b774e12dd",
     "lean/AuditP256TableArrayBounds.lean": "da3c1500fdbc6b0fa16f0211fcb28301f96a71838181f22c49d3bd4cae3f02c2",
     "lean/P256AddWork.lean": "72d43120670a24de2eb0f43c4904900d18fac44e7d7839d3a371dbaf15aad850",
     "lean/P256TableWork.lean": "911e24345fa9c1b0681a16652a4fb6dbc49f397e65f88c5ce4c5a74f163c7f31",
     "lean/AuditP256TableWork.lean": "e6c42f5757b2ee42e3e78e49bcdf0c45c7072fc07118be55dee922e833caa4aa",
-    "lean/P256TableComplete.lean": "df277c14cb1ab2628b0e67eea73b5bf037b6e427d7e12d4de620df00af343d6d",
     "lean/AuditP256TableComplete.lean": "52bcc96f9e76eaf7229492d8e12dbd7c5fef373604e1b9a404113797ddf025d1",
     "lean/P256MulRegisterFrame.lean": "2576fff950cd7bf833c12dd964795630e0449d236276f10df281fce6fe661c15",
     "lean/AuditP256MulRegisterFrame.lean": "3e610e5d82454698abe9e0511e0a6221a8059503b188c11df1d6bcaa5122d6f1",
@@ -584,7 +612,6 @@
     "lean/AuditP256MixedProgram.lean": "39f22a8d60ec0a0ff8f525b938d76e4fd97cf1e45479371d58390a79f3e2c283",
     "lean/P256MixedSource.lean": "dbb4bd25f9f6db0fb7c27bba2767f7cb7969134e85b730e9f8cfbfcd64a8c814",
     "lean/AuditP256MixedSource.lean": "0f67fb07949fc18aeacc73aba2802a4fdc0963ba6e892ae6157cb96e88c21a64",
-    "lean/P256SimdLane.lean": "875ce9657598088f5056e08d5e7d78ba9b5abd5c5083d51016bff8b77891335e",
     "lean/AuditP256SimdLane.lean": "9946ae575d18723deac7cc54761413ee4d50182426aea621771f26c47579ff62",
     "lean/P256SimdMachine.lean": "bfe0f22aeca2caa57826647e2b7e19ee95804fd28e0f7adc01b53879e4e85f9e",
     "lean/AuditP256SimdMachine.lean": "9b15be8b2dc352c7942388b365182cd51ba1987618047b627bb3ce3dbf1554df",
@@ -1377,10 +1404,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "b5604cb5543bc9ae19ea5f510203f766c2799646bbcb9210d343ee13bb940761",
+    "lean/lakefile.toml": "1a32e4a46df287955c2778d002705a6c484e4b3b525e201a3802d015e02bdbfe",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "5deb0ba172f46dc33eb7b0e6c74a3c053459df92198c74fb484a765823f1ecb6",
+    "scripts/check_mathematical_proofs.py": "93416421e205ddb4040edf9fd2c809c95a82342bfb7393813be065d3087a46d8",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -2435,6 +2462,92 @@
     "Cryptopals.LllTableSegments62.certificate_complete",
     "Cryptopals.LllTableSegments62.certificate_append",
     "Cryptopals.LllTableSegments62.certified_full_source",
+    "Cryptopals.P256WindowArithmetic.truncate_mask",
+    "Cryptopals.P256WindowArithmetic.right_bound",
+    "Cryptopals.P256WindowArithmetic.left_bound",
+    "Cryptopals.P256WindowArithmetic.right_64",
+    "Cryptopals.P256WindowArithmetic.left_64",
+    "Cryptopals.P256WindowArithmetic.mask_bound",
+    "Cryptopals.P256WindowArithmetic.split_power",
+    "Cryptopals.P256WindowArithmetic.combined_quotient",
+    "Cryptopals.P256WindowArithmetic.cross_exact",
+    "Cryptopals.P256WindowArithmetic.low_exact",
+    "Cryptopals.P256WindowWords.at_bound",
+    "Cryptopals.P256WindowWords.packed_bound",
+    "Cryptopals.P256WindowWords.at_quotient",
+    "Cryptopals.P256WindowWords.quotient_mask",
+    "Cryptopals.P256WindowWords.pair_window",
+    "Cryptopals.P256WindowWords.source_bounds",
+    "Cryptopals.P256WindowWords.window_exact",
+    "Cryptopals.P256WindowWords.top_window",
+    "Cryptopals.P256WindowWords.source_window",
+    "Cryptopals.P256WindowWords.top_no_sign",
+    "Cryptopals.P256WindowWords.final_low",
+    "Cryptopals.P256WindowBooth.booth_exact",
+    "Cryptopals.P256WindowBooth.booth_bounds",
+    "Cryptopals.P256WindowBooth.signed_exact",
+    "Cryptopals.P256WindowBooth.source_signed",
+    "Cryptopals.P256WindowBooth.top_sign_zero",
+    "Cryptopals.P256WindowBooth.final_signed",
+    "Cryptopals.P256SelectLane.encode_bound",
+    "Cryptopals.P256SelectLane.add_bound",
+    "Cryptopals.P256SelectLane.sub_bound",
+    "Cryptopals.P256SelectLane.add_shuffled",
+    "Cryptopals.P256SelectLane.compare_shuffled",
+    "Cryptopals.P256SelectLane.sub_zero_mask",
+    "Cryptopals.P256SelectLane.shuffle_mod",
+    "Cryptopals.P256SelectLane.mask_select",
+    "Cryptopals.P256SelectMachine.pair_bound",
+    "Cryptopals.P256SelectMachine.put_bound",
+    "Cryptopals.P256SelectMachine.write_bound",
+    "Cryptopals.P256SelectMachine.execute_bound",
+    "Cryptopals.P256SelectMachine.run_bound",
+    "Cryptopals.P256SelectMachine.every_prefix",
+    "Cryptopals.P256SelectMachine.loop_bound",
+    "Cryptopals.P256SelectMachine.run_append",
+    "Cryptopals.P256SelectProgram.source_lengths",
+    "Cryptopals.P256SelectProgram.instruction_count",
+    "Cryptopals.P256SelectInvariant.prefix_zero",
+    "Cryptopals.P256SelectInvariant.prefix_step",
+    "Cryptopals.P256SelectInvariant.prefix_bound",
+    "Cryptopals.P256SelectInvariant.address_exact",
+    "Cryptopals.P256SelectInvariant.address_bound",
+    "Cryptopals.P256SelectInvariant.complete_prefix",
+    "Cryptopals.P256SelectHeader.index_low",
+    "Cryptopals.P256SelectHeader.initial_accumulators",
+    "Cryptopals.P256SelectHeader.initial_counter",
+    "Cryptopals.P256SelectHeader.initial_control",
+    "Cryptopals.P256SelectHeader.initial_invariant",
+    "Cryptopals.P256SelectStep.address_linear",
+    "Cryptopals.P256SelectStep.row_masks",
+    "Cryptopals.P256SelectStep.row_accumulators",
+    "Cryptopals.P256SelectStep.row_counters",
+    "Cryptopals.P256SelectStep.row_control",
+    "Cryptopals.P256SelectStep.advance_invariant",
+    "Cryptopals.P256SelectLoop.tested_loop",
+    "Cryptopals.P256SelectLoop.rows_invariant",
+    "Cryptopals.P256SelectLoop.rows_bounded",
+    "Cryptopals.P256SelectLoop.row_instruction_prefix",
+    "Cryptopals.P256SelectLoop.every_row_runs",
+    "Cryptopals.P256SelectLoop.actual_loop_complete",
+    "Cryptopals.P256SelectStores.pair_low",
+    "Cryptopals.P256SelectStores.pair_high",
+    "Cryptopals.P256SelectStores.footer_result",
+    "Cryptopals.P256SelectStores.write_outside",
+    "Cryptopals.P256SelectStores.footer_outside",
+    "Cryptopals.P256SelectStores.footer_control",
+    "Cryptopals.P256SelectComplete.complete_lookup",
+    "Cryptopals.P256SelectComplete.selected_row",
+    "Cryptopals.P256SelectComplete.rejected_index",
+    "Cryptopals.P256SelectComplete.index_sixteen",
+    "Cryptopals.P256SelectComplete.low_index_only",
+    "Cryptopals.P256SelectComplete.completed_control",
+    "Cryptopals.P256SelectComplete.completed_bound",
+    "Cryptopals.P256SelectComplete.outside_output",
+    "Cryptopals.P256SelectTable.computed_table_lookup",
+    "Cryptopals.P256SelectTable.zero_represents",
+    "Cryptopals.P256SelectTable.table_group_lookup",
+    "Cryptopals.P256SelectTable.complete_computed_group_lookup",
     "Cryptopals.P256TableAlgebra.calculate_related",
     "Cryptopals.P256TableAlgebra.entries_related",
     "Cryptopals.P256TableAlgebra.entries_length",
@@ -10300,6 +10413,354 @@
       "propext"
     ],
     "Cryptopals.LllTableSegments62.certified_full_source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.truncate_mask": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.right_bound": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.left_bound": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.right_64": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.left_64": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.mask_bound": [],
+    "Cryptopals.P256WindowArithmetic.split_power": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.combined_quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.cross_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowArithmetic.low_exact": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.at_bound": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.packed_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.at_quotient": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.quotient_mask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.pair_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.source_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.window_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.top_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.source_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.top_no_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowWords.final_low": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.booth_exact": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.booth_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.signed_exact": [
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.source_signed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.top_sign_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256WindowBooth.final_signed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.encode_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.add_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.sub_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.add_shuffled": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.compare_shuffled": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.sub_zero_mask": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.shuffle_mod": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectLane.mask_select": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.pair_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.put_bound": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.write_bound": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.execute_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.run_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.every_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.loop_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectMachine.run_append": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectProgram.source_lengths": [],
+    "Cryptopals.P256SelectProgram.instruction_count": [],
+    "Cryptopals.P256SelectInvariant.prefix_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectInvariant.prefix_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectInvariant.prefix_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectInvariant.address_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectInvariant.address_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectInvariant.complete_prefix": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectHeader.index_low": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectHeader.initial_accumulators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectHeader.initial_counter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectHeader.initial_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectHeader.initial_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.address_linear": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.row_masks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.row_accumulators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.row_counters": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.row_control": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStep.advance_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.tested_loop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.rows_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.rows_bounded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.row_instruction_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.every_row_runs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectLoop.actual_loop_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.pair_low": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.pair_high": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.footer_result": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.write_outside": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.footer_outside": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectStores.footer_control": [
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.complete_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.selected_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.rejected_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.index_sixteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.low_index_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.completed_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.completed_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectComplete.outside_output": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectTable.computed_table_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectTable.zero_represents": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectTable.table_group_lookup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.P256SelectTable.complete_computed_group_lookup": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -22753,6 +23214,19 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "P256WindowArithmetic",
+        "P256WindowWords",
+        "P256WindowBooth",
+        "P256SelectLane",
+        "P256SelectMachine",
+        "P256SelectProgram",
+        "P256SelectInvariant",
+        "P256SelectHeader",
+        "P256SelectStep",
+        "P256SelectLoop",
+        "P256SelectStores",
+        "P256SelectComplete",
+        "P256SelectTable",
         "P256TableAlgebra",
         "P256TableMachine",
         "P256TableProgram",
@@ -22970,10 +23444,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 2704,
+      "theorems": 2790,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "15f4abd92d70b0f63154593bdfb0e429b99430da98a01133a6a6350c64c9870f"
+      "querySourceSha256": "0f3710353e22354865d042e618fced94ca66f729a9cb4f2907d75f103aa9f869"
     },
     {
       "name": "NumericalLll",
@@ -23178,6 +23652,6 @@
       "querySourceSha256": "83352acb5ae138c9cbafcebc075a537441473fa448fde05f9025e778cfa10df3"
     }
   ],
-  "focusedConfigurationSha256": "b78b2381ddc45f6d46ecd2564d68ba81844def552e7ccc267f079892345e5bfa",
-  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. Canonical polynomial coefficient lists have unique field meaning; unit tests, division by one and congruent monic gcds are exact. A symbolic-width Frobenius cache law is instantiated at 128 bits. The actual cached DDF state derives its invariant across both unit-skipping and exact-division/modulus-reduction branches. The optimized early-stop loop terminates by decreasing list length minus degree index, preserves its product and emits classified nonunit buckets plus an irreducible terminal tail. Output degree labels are strictly increasing. Its derivative-gcd input guard accepts every valid square-free input and rejects exactly the nonsquare-free cases on the stated nonzero monic canonical domain. The actual cached gcd divides the current polynomial; the exact-quotient remainder guard always accepts the computed nonunit split. Any computed proper gcd constructs exact coprime EDF children with strictly smaller degrees. Manual binary polynomial modular powers have quotient/evaluation semantics and exponent-bit work bounds. Finite-component cardinality and the preliminary unit gcd derive the cubic identity; the exact eight mixed coefficient seeds and cubic component-selection gcd are identified. The separate linear path uses eight mixed seeds followed by only the 128 descending-bit multiples of X, with first-match completeness and at most 136 tests. The guarded cubic prefix uses at most 16 gcd tests and eight modular powers. Dimension checks, the degree base case, both prefixes, complete trace fallback and exact left-then-right recursion compose into irreducible output with product reconstruction, degree labels, exact leaf/split counts and a degree-quadratic bound on total gcd tests. No random splitter law is assigned to deterministic seeds. Yun's word-level unit guard, omitted unit layers, exact divisions and multiplicity increments refine its polynomial loop. Every source invariant is initialized and preserved. Terminal remaining is exactly one and its repeated polynomial passes the actual indexed odd-coefficient check. The indexed even-coefficient square-root list is exact, halves degree and initializes a smaller canonical monic input. Complete inseparable recursion, multiplicity doubling and manual stable sorting reconstruct the original polynomial with square-free pairwise-coprime positive layers. Equal-key subsequences and all multiplicities are preserved. Total Yun rounds are at most twice input degree; square-root depth is bounded by its bit length; output size, actual sort candidates and complete manual-sort work have degree bounds. The coefficient-count multiplicity budget is exactly polynomial degree. Computed square-free layers feed the actual cached DDF and source EDF loops, preserving source multiplicities, exact irreducible products and pairwise coprimality of all final factors. Each returned factor is traced to its computed multiplicity layer. Public manual monic normalization restores the original leading coefficient; exact word reconstruction, zero rejection and the explicit constant branch are proved for raw coefficient lists. A manual fixed-width radix renderer proves numeric coefficient tuple order equivalent to 32-digit lowercase hexadecimal ordinal order, including leading zeros. Manual stable final sorting preserves products, irreducibility, exponents and both host orders. Every returned exponent is the exact algebraic multiplicity; all monic irreducible divisors occur uniquely and factors do not repeat. The actual shrinking-remainder trial divisor loop returns exactly the degree's prime divisors. The cached Rabin loop's word gcd screens and final reduced-list equality accept exactly irreducible normalized inputs. Counted early stopping has at most n Frobenius rounds/gcds and 128*n squarings. The manual shrinking degree-budget/canonical/monic/Rabin/reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimmed input and the C# additional canonical-input guard are covered. The complete checked mathematical pipeline rejects exactly zero and terminates successfully on every nonzero input. This closes M07 mathematics, not protocol execution or native runtime/library implementation verification. For M08, exact bit-vector/integer unpacking preserves binary coefficients, and independence implies injectivity of an arbitrary-width packed signature on the 17 selected directions. The actual paired subset-XOR selector's first 17 vectors retain their source signatures and independence. The existing kernel-basis certificate supplies the size guard. The same returned window, rather than an existential replacement, reaches a nonzero distinguishable vector annihilated by any 16-bit linear constraint within 131071 positive Gray indices, also for the exact bounded running integer XOR accumulator. No public-signature identity-minor or signature-injectivity premise is supplied to that composition. M09.1 composes dimension-parametric integer packing/truncation, manual shifted parity, transpose and exact nested row-major lists, including zero sizes, with the existing full-width source rows. M09.2 proves exact first qualifying pivot/minimum and empty-search conditions, counted search, computed swap and conditional XOR sweep, pivot-column clearing and preservation of prior zero-tail columns. The actual computed operation trace preserves row span, kernel and source provenance. Unsigned packed operations and the literal saved-pivot sweep refine this stage, retain width bounds, and have the same cleared/prior column bits. M09.3 proves the entire finite column controller: increasing pivots, global unit minor, leading zeros and unprocessed zero-tail invariant, including skipped columns and early full-row completion. The actual pivot count is the coefficient rank; column projection commutes with the computed trace, including an unpivoted affine right-hand side. The packed controller refines it and preserves bounds. Actual width masking and zero-row filtering preserve span, kernel and rank and retain original indices and one-bit provenance masks. The complete packed pipeline has the original rank, exact RREF columns/leading zeros, zero remaining rows and computed bounded original-row provenance. There are at most w visited columns, 2*w*r row-search/sweep visits and w*(r+1) emitted elementary operations, in the stated loop-unit model. Zero sizes and budgets are included. No preprocessing or RREF certificate is supplied. M09.4 computes exactly the ordered nonpivot coordinates and derives rank+nullity=width. The literal packed free-bit/pivot-bit OR loop equals the abstract free vector; the returned vectors are bounded, nonzero, independent and span the original kernel. Empty/full kernels and zero sizes are included. Original-row provenance replays as exact bounded integers and agrees with the low-bit XOR loop. The executable finite-array certificate core checks all bounds, distinctness, provenance, both minors and manual original equations; acceptance proves the complete kernel basis and exact claimed rank. Wrong counts/provenance reject. The generated certificate and its exported array shape/range guards accept for bounded unsigned input. Exact paired extraction, array prefixes and a quadratic extraction work bound are proved. Array arities and coordinates are explicit in the typed checker interface; no arbitrary malformed raw-list parser is claimed. No supplied rank, RREF, basis or accepted certificate is needed by the generated route. M09.5 proves the unfuelled highest-bit dictionary XOR loop total and equal to its counted reducer. Manual division bit length and 128-bit split leading-zero index arithmetic agree. Matching highest bits strictly decrease, so each input uses at most width XORs and the complete scan at most inputCount*width. The computed table preserves the input span and returns nonzero independent rows in strictly descending highest-bit order with exactly the original rank. The paired selector retains an ordered sublist of original labelled inputs whose original signatures are independent and span the reduced table; it returns exactly the requested count when the input rank suffices. Empty inputs, zero width and generic limits including 17 are covered. No successful reduction or selection trace is supplied. M10 identifies the literal coefficient mask, RHS parity/shift/OR and zero-augmented-row filter with exactly the original affine equations. The computed controller pivots only on coefficient coordinates, preserves every solution and has the original rank. The terminal contradiction scan rejects iff no solution exists; the actual conditional pivot-bit OR fold returns a bounded particular solution otherwise. The actual free-column vectors are independent and span the original homogeneous kernel; every bounded integer solution is exactly a subset XOR of these vectors with that particular solution. A whole-solver polynomial loop-visit bound and zero/empty/contradictory controls are checked. The 17-by-128 flattened system is computed successfully for every target, using the existing Moore/full-rank uniqueness theorem. The exact packed integer decodes to its unique seventeen edit words. Both manual source byte-reversal routes decode exactly, and the old/new byte-length loop difference supplies the actual affine target. No successful solver output or rank certificate is supplied. M11 connects the actual repeated-point baby and giant walks in paired and split masked arrays, including first-insert duplicates and arbitrary hash collisions. Every insertion has room under the computed half-full capacity. Counted insertion/lookup scans include terminal slots and exhaustion. The actual doubling constructor is total and returns the least adequate power of two with logarithmic growth. Manual integer square root and computed allocation sizes supply all capacity premises. Both configured variants equal boundedLog, return sound results, reject iff the interval is empty, and return the exact exponent below the base order. Actual coordinate keys are injective and their XOR hashes agree. Published prime-order curve instances cover every 32-bit interval, including zero and arbitrary interval subtraction. Capacity is at most 131072; worst-case slot probes are at most twice width times capacity, without average-case hashing. The monotone coordinate scan returns the first accepted payload and next cursor, counts exhaustion exactly and covers every canonical field coordinate. Reused manual Tonelli steps now have a complete nonresidue-existence and full-scan totality proof. Their numeric minimum root equals the canonical field root, and the resulting point lift equals the existing specification. No successful table, root, nonresidue or capacity certificate is supplied. Native curve arithmetic and runtime adapters are separate obligations. M12 proves the actual signed infinite-two-complement Python mask equals Euclidean word remainder, the C# unchecked wrap and borrow comparison match the arithmetic substep, and widened additions match the carry substep while fitting 128 bits. Generic ordered word-pair loops record every flag and supply it to the next word, with exact lengths, bounded flags, prefix composition and telescoping addition/subtraction equations. Literal indexed shift/mask splits and indexed shift/sum joins equal the existing four-word layout, including computed prime words and final flags. Both selectors and both complete source arithmetic routes compose to the proved subtraction interval for canonical operands. Equality, all three branches, the exact threshold, field residue, bounded raw output and exactly eight word visits are covered. No successful trace or arithmetic certificate is supplied. Native execution, historical binary provenance, point formulas and adaptive recovery are separate. M13 extracts the remaining pure affine group arithmetic from the native-adapter boundary. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. The handwritten Euclidean program succeeds on exactly nonzero prime-field denominators, including signed normalization; branch equations discharge all denominator premises. Complete manual addition preserves the curve and obeys the group law. The actual unfuelled right-to-left binary scalar loop is exact on both signs, zero and infinity; every reached operation is valid. Instrumented execution counts the final doubling, takes exactly scalar.size rounds and at most twice that many group additions. Canonical integer coordinates, literal signed modular arithmetic, injective keys and the source membership guard are connected to the group. On a nonsingular curve every accepted raw input supplies its point without a supplied success certificate; addition and signed scalar programs return accepted canonical outputs. This is algorithmic mathematics, not a native compiler/ABI or historical formula proof. M13's quantitative extension proves the actual extended-Euclid coefficients have opposite signs and a conserved weighted absolute value. Every reached coefficient and quotient/product temporary is bounded by the modulus, without primality or coprimality. The generated trace includes its terminal state and refines the actual quotient/product/subtract source loop. Its iteration count is logarithmic and its explicit elementary bit-work budget cubic in the modulus width, including signed normalization. Actual unreduced affine operands and partial expressions fit 3*fieldBits+4 bits when canonical coordinates and the raw coefficient magnitude are bounded by the modulus. Both slope branches are conservatively charged, with manual Euclid, vertical-test and denominator/output normalization and loop administration. The data-dependent signed scalar arithmetic-core projection is bounded by a polynomial cubic in field width and quadratic in scalar width, including negation and the last doubling. The published field is instantiated at 128 bits. These are explicit elementary arithmetic charges, not native timing. The signed-input extension checks raw integer coordinates before any canonical conversion. Acceptance is equivalent to representation by a curve point; negative, oversized and off-curve coordinates are rejected before both scalar signs and zero. The explicit negative branch rechecks the negated point and equals the checked signed program. A separate membership cost projection charges every curve-equation operand, reduction and comparison, and composes validated addition and signed scalar budgets. Arbitrarily large rejected coordinates retain their own input-width comparison charge; polynomial work is charged only after canonical range checks. Both raw coefficient heights are explicit. These extend the scalar-core projection to cover API membership checks in the same elementary work model. The projective integer ladder extension proves the actual reduced accumulator-style square-and-multiply program, its canonical output and logarithmic round/product counts. Every integer projective update and the complete fixed-width fold refine the field ladder, including the final manual Fermat power and degenerate states. The scalar guard accepts exactly the nonnegative values below 2^field.size. Composition with the existing base and twist geometry covers all accepted scalar values and arbitrary signed coordinates. M15a/b prove the actual zero-aware prefix and reverse batch-inverse passes, all stored prefixes and the final product nonzero, exact elementwise output including zeros, and instrumented counts of two arithmetic-pass visits per input, three products per nonzero input and one inversion. Reduced integer passes refine that field program on canonical denominators; the manual Euclidean inversion succeeds without a supplied success certificate. Complete affine and shifted/scaled coordinate batch decoders preserve lengths, order, canonical values and infinity markers. No geometric on-curve premise is needed for this coordinate decoding theorem. M15c connects the Jacobian formulas to the actual short-Weierstrass group, including equal, opposite, distinct and infinite points. Reduced integer mixed addition and doubling cover both host infinity encodings and fourth-power normalization variants. Reached coordinates remain canonical. The computed repeated-add window stores each current point before updating and returns the exact next cursor; chunk composition and complete affine and shifted/scaled decoded group progressions are proved. The group domain has characteristic other than two, stated explicitly. M16 connects the actual signed integer Euler decoder and its defensive branches to the field quadratic character. Normalized short-Weierstrass and Montgomery cubic tests accept exactly the coordinates with a square root, including zero. Complete manual canonical root lifting and the bounded first-success scan compose, with exact next cursor and exhaustion counts. Prime and odd-field domain premises are explicit; no accepted-run certificate is supplied. A1 proves the complete integer coordinate filter equals the existing field predicate, including every projected period and divisor test. The returned projection is canonical and nonzero; full scans reject iff all field inputs reject and first-success work is bounded by a witness offset. The seven published prime scans take exactly five tests and return their certified seed-six projections; the combined scan takes exactly one test and returns its certified seed-1000 projection. Every relevant fixed-width scalar call fits its guard. The word-arithmetic extension proves bounded MUL/ADD/ADC rows, exact manual schoolbook multiplication, all n0'=1 Montgomery folds and correction digits, raw and canonical bounds, low/high rearrangement, extended-word subtraction/restore, concrete four-fold P-256 reduction and the complete normalized manual product and decoder. A closed raw counterexample proves noncanonical output is possible. All 156 literal internal-multiplier instructions now refine that complete manual model, including every product row, rotating fold, preserved final carry, high-half ADC and fifth-word subtraction/restore. Every instruction prefix preserves word and carry/borrow bounds on checked operands; the complete program and all partitions are explicit checked data. Both literal optimized square programs now refine the complete manual square on every bounded input: six cross products, doubled carries, four diagonals, four folds, actual carry clearing, addition, selector and public word-array transfers. All 119 internal and 127 public instructions are retained, both results agree, and every instruction prefix preserves word/flag bounds. Raw residue, canonical-input output and the exact raw canonicality threshold compose. All 60 literal decoder instructions now equal the complete manual decoder on every bounded raw input, including actual zero destinations, the shortened selector, fixed transfers and every-prefix bounds. The general interleaved column/reduction recurrence equals full Montgomery reduction in every width. Every actual public product column, separate high carry update, sixth carry word, rotating five-word fold and cleared old low word is connected to that recurrence. All 162 public multiplication instructions equal the complete manual product on every bounded raw input; both literal multipliers agree. Raw/canonical contracts, the literal boundary counterexample and every prefix bound compose. All five word schedules and all 624 instructions have complete arithmetic refinement. The point-primitives extension proves both literal 19-instruction inline macros on every bounded raw input and the exact sum wrap threshold. Both manual subtraction loops have complete raw subtraction semantics and an exact residue iff. The literal 19-instruction subtraction and 28-instruction conditional ordinate negation derive the actual latched zero flag and all conditional moves. The complete 20-instruction halver preserves the 257th carry, original parity, four restores and cross-word shifts. All five point primitives retain their raw values and every instruction prefix has bounded words and flags. Halving preserves the field residue on all raw inputs, and canonical inputs give canonical halves. Conditional negation preserves noncanonical zero representations. Canonical-looking wrong residues from wrapped sums/differences are proved, not hidden by normalization. Total bounded-word APIs compose these contracts. The complete historical point-double dataflow now refines all nineteen raw arithmetic operations, including all 48 scheduled loads, stores, copies and calls. Unproved callee banks are killed; every read and every prefix succeeds from the supplied input. All reached words, integers, frame slots and outputs are bounded. Every call is linked to its complete literal arithmetic program and every instruction prefix; all four-word MOV schedules, flag preservation and frame-address disjointness are proved. The exact cost is 1310 primitive arithmetic instructions and 116 transfers. An unconditional theorem returns the exact raw final coordinates. Ten explicitly computed range gates suffice for the complete Montgomery field trace, Jacobian a=-3 double and actual group law, including infinity and vertical tangents. These gates are diagnostic mathematical hypotheses, not source-added guards. A nine-node recursive Lucas certificate proves the actual P-256 modulus prime and instantiates the result in its concrete ZMod field. Full point addition now refines all 23 raw operations and 66 dataflow steps, including overwritten temporaries and all known-bank bounds. Its 12 literal MOVOU output operations use bounded 128-bit vectors; both word halves reconstruct the original coordinates with every prefix bound. The exact cost is 2481 arithmetic instructions and 196 word transfers. Every bounded input pair returns exact raw coordinates. Seven computed range gates give the complete decoded field formula. An exact iff characterizes agreement with the complete geometric adder, covering both infinite inputs, distinct and opposite finite points, and coincident vertical tangents. Single-infinity and nonvertical coincident failures are proved, including different projective scales. Group composition and actual P-256 field instantiation use that exact domain; no missing branch is inserted into the source. Complete mixed addition now proves its 18 raw operations, 48 dataflow steps and 75 literal output instructions. Every internal multiplication instruction preserves the right bank, justifying the reused z coordinate. Exact SIMD lane comparisons, broadcasts, masks, both conditional choices and every output store compose on all bounded inputs. The full 64-bit input sign and low-32-bit selector/zero flags are distinguished, including noncanonical signed zero. The signed value computation takes exactly 1969 instructions in this model. Seven reached range gates suffice for the complete field trace; the exact mixed geometric-domain iff exposes infinity/equality failures. The actual group theorem includes both signs and every selection branch, and needs range/geometric premises only when that branch publishes the arithmetic result. The exact computed sixteen-point table now includes all 31 original caller steps, eight doubles, seven full additions and sixteen twelve-word stores. Every raw register, table and actual 192-word Array prefix is bounded. The array program refines the complete unknown-slot machine; all stores preserve other rows and their internal word prefixes. Literal-word and raw integer tables agree at all sixteen entries on arbitrary bounded inputs. All fifteen calls have computed range checks, totaling 129 primitive gates. The group theorem derives every full-add geometric condition from the input being identity or having order at least fifteen, including infinite order. The exact source array then represents P through 16P; its concrete field uses the existing Lucas prime certificate. The cost is 30147 expanded point-program instructions and 192 caller word copies in the stated model. Literal table lookup and complete scalar windows and native compiler/ABI claims remain outside this result. The A2 arithmetic extension proves every canonical root occurs in the computed canonical/negative pair, including coincident zero; all signed-CRT branches have the same computed LCM period and sorted canonical natural representatives describe exactly the signed congruence set. Inclusive quotient intervals and their complete scalar fibers are exact. A computed finite group completion checks optional bounded proposals and uses the proved deterministic interval fallback without assuming optimizer success. Every release is canonical and satisfies its public observation; coverage of a lifted point and residue implies a return, with at most points.length times residues.length pair attempts. Canonical manual point lifts followed by actual negation equal the full finite coordinate fiber, without a supplied root-success certificate. Their computed composition with signed CRT returns the complete scalar sign class on exact-order bases. The full published scalar interval is instantiated, with the actual Montgomery-to-short conversion and both zero/positive public-check branches. Integer ladder validation and short-coordinate validation are equivalent on canonical candidate scalars. At most four pair attempts are needed for two narrowed residues, or 256 for all seven-factor signed representatives, with the exact quotient and 886434-entry maximum bounded-search width. No cryptographic distribution, protocol execution or physical resource claim."
+  "focusedConfigurationSha256": "a77a16dc264e013ef2d58a0103356217368b93d3fb2c3d043827da43c965dafe",
+  "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. Canonical polynomial coefficient lists have unique field meaning; unit tests, division by one and congruent monic gcds are exact. A symbolic-width Frobenius cache law is instantiated at 128 bits. The actual cached DDF state derives its invariant across both unit-skipping and exact-division/modulus-reduction branches. The optimized early-stop loop terminates by decreasing list length minus degree index, preserves its product and emits classified nonunit buckets plus an irreducible terminal tail. Output degree labels are strictly increasing. Its derivative-gcd input guard accepts every valid square-free input and rejects exactly the nonsquare-free cases on the stated nonzero monic canonical domain. The actual cached gcd divides the current polynomial; the exact-quotient remainder guard always accepts the computed nonunit split. Any computed proper gcd constructs exact coprime EDF children with strictly smaller degrees. Manual binary polynomial modular powers have quotient/evaluation semantics and exponent-bit work bounds. Finite-component cardinality and the preliminary unit gcd derive the cubic identity; the exact eight mixed coefficient seeds and cubic component-selection gcd are identified. The separate linear path uses eight mixed seeds followed by only the 128 descending-bit multiples of X, with first-match completeness and at most 136 tests. The guarded cubic prefix uses at most 16 gcd tests and eight modular powers. Dimension checks, the degree base case, both prefixes, complete trace fallback and exact left-then-right recursion compose into irreducible output with product reconstruction, degree labels, exact leaf/split counts and a degree-quadratic bound on total gcd tests. No random splitter law is assigned to deterministic seeds. Yun's word-level unit guard, omitted unit layers, exact divisions and multiplicity increments refine its polynomial loop. Every source invariant is initialized and preserved. Terminal remaining is exactly one and its repeated polynomial passes the actual indexed odd-coefficient check. The indexed even-coefficient square-root list is exact, halves degree and initializes a smaller canonical monic input. Complete inseparable recursion, multiplicity doubling and manual stable sorting reconstruct the original polynomial with square-free pairwise-coprime positive layers. Equal-key subsequences and all multiplicities are preserved. Total Yun rounds are at most twice input degree; square-root depth is bounded by its bit length; output size, actual sort candidates and complete manual-sort work have degree bounds. The coefficient-count multiplicity budget is exactly polynomial degree. Computed square-free layers feed the actual cached DDF and source EDF loops, preserving source multiplicities, exact irreducible products and pairwise coprimality of all final factors. Each returned factor is traced to its computed multiplicity layer. Public manual monic normalization restores the original leading coefficient; exact word reconstruction, zero rejection and the explicit constant branch are proved for raw coefficient lists. A manual fixed-width radix renderer proves numeric coefficient tuple order equivalent to 32-digit lowercase hexadecimal ordinal order, including leading zeros. Manual stable final sorting preserves products, irreducibility, exponents and both host orders. Every returned exponent is the exact algebraic multiplicity; all monic irreducible divisors occur uniquely and factors do not repeat. The actual shrinking-remainder trial divisor loop returns exactly the degree's prime divisors. The cached Rabin loop's word gcd screens and final reduced-list equality accept exactly irreducible normalized inputs. Counted early stopping has at most n Frobenius rounds/gcds and 128*n squarings. The manual shrinking degree-budget/canonical/monic/Rabin/reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimmed input and the C# additional canonical-input guard are covered. The complete checked mathematical pipeline rejects exactly zero and terminates successfully on every nonzero input. This closes M07 mathematics, not protocol execution or native runtime/library implementation verification. For M08, exact bit-vector/integer unpacking preserves binary coefficients, and independence implies injectivity of an arbitrary-width packed signature on the 17 selected directions. The actual paired subset-XOR selector's first 17 vectors retain their source signatures and independence. The existing kernel-basis certificate supplies the size guard. The same returned window, rather than an existential replacement, reaches a nonzero distinguishable vector annihilated by any 16-bit linear constraint within 131071 positive Gray indices, also for the exact bounded running integer XOR accumulator. No public-signature identity-minor or signature-injectivity premise is supplied to that composition. M09.1 composes dimension-parametric integer packing/truncation, manual shifted parity, transpose and exact nested row-major lists, including zero sizes, with the existing full-width source rows. M09.2 proves exact first qualifying pivot/minimum and empty-search conditions, counted search, computed swap and conditional XOR sweep, pivot-column clearing and preservation of prior zero-tail columns. The actual computed operation trace preserves row span, kernel and source provenance. Unsigned packed operations and the literal saved-pivot sweep refine this stage, retain width bounds, and have the same cleared/prior column bits. M09.3 proves the entire finite column controller: increasing pivots, global unit minor, leading zeros and unprocessed zero-tail invariant, including skipped columns and early full-row completion. The actual pivot count is the coefficient rank; column projection commutes with the computed trace, including an unpivoted affine right-hand side. The packed controller refines it and preserves bounds. Actual width masking and zero-row filtering preserve span, kernel and rank and retain original indices and one-bit provenance masks. The complete packed pipeline has the original rank, exact RREF columns/leading zeros, zero remaining rows and computed bounded original-row provenance. There are at most w visited columns, 2*w*r row-search/sweep visits and w*(r+1) emitted elementary operations, in the stated loop-unit model. Zero sizes and budgets are included. No preprocessing or RREF certificate is supplied. M09.4 computes exactly the ordered nonpivot coordinates and derives rank+nullity=width. The literal packed free-bit/pivot-bit OR loop equals the abstract free vector; the returned vectors are bounded, nonzero, independent and span the original kernel. Empty/full kernels and zero sizes are included. Original-row provenance replays as exact bounded integers and agrees with the low-bit XOR loop. The executable finite-array certificate core checks all bounds, distinctness, provenance, both minors and manual original equations; acceptance proves the complete kernel basis and exact claimed rank. Wrong counts/provenance reject. The generated certificate and its exported array shape/range guards accept for bounded unsigned input. Exact paired extraction, array prefixes and a quadratic extraction work bound are proved. Array arities and coordinates are explicit in the typed checker interface; no arbitrary malformed raw-list parser is claimed. No supplied rank, RREF, basis or accepted certificate is needed by the generated route. M09.5 proves the unfuelled highest-bit dictionary XOR loop total and equal to its counted reducer. Manual division bit length and 128-bit split leading-zero index arithmetic agree. Matching highest bits strictly decrease, so each input uses at most width XORs and the complete scan at most inputCount*width. The computed table preserves the input span and returns nonzero independent rows in strictly descending highest-bit order with exactly the original rank. The paired selector retains an ordered sublist of original labelled inputs whose original signatures are independent and span the reduced table; it returns exactly the requested count when the input rank suffices. Empty inputs, zero width and generic limits including 17 are covered. No successful reduction or selection trace is supplied. M10 identifies the literal coefficient mask, RHS parity/shift/OR and zero-augmented-row filter with exactly the original affine equations. The computed controller pivots only on coefficient coordinates, preserves every solution and has the original rank. The terminal contradiction scan rejects iff no solution exists; the actual conditional pivot-bit OR fold returns a bounded particular solution otherwise. The actual free-column vectors are independent and span the original homogeneous kernel; every bounded integer solution is exactly a subset XOR of these vectors with that particular solution. A whole-solver polynomial loop-visit bound and zero/empty/contradictory controls are checked. The 17-by-128 flattened system is computed successfully for every target, using the existing Moore/full-rank uniqueness theorem. The exact packed integer decodes to its unique seventeen edit words. Both manual source byte-reversal routes decode exactly, and the old/new byte-length loop difference supplies the actual affine target. No successful solver output or rank certificate is supplied. M11 connects the actual repeated-point baby and giant walks in paired and split masked arrays, including first-insert duplicates and arbitrary hash collisions. Every insertion has room under the computed half-full capacity. Counted insertion/lookup scans include terminal slots and exhaustion. The actual doubling constructor is total and returns the least adequate power of two with logarithmic growth. Manual integer square root and computed allocation sizes supply all capacity premises. Both configured variants equal boundedLog, return sound results, reject iff the interval is empty, and return the exact exponent below the base order. Actual coordinate keys are injective and their XOR hashes agree. Published prime-order curve instances cover every 32-bit interval, including zero and arbitrary interval subtraction. Capacity is at most 131072; worst-case slot probes are at most twice width times capacity, without average-case hashing. The monotone coordinate scan returns the first accepted payload and next cursor, counts exhaustion exactly and covers every canonical field coordinate. Reused manual Tonelli steps now have a complete nonresidue-existence and full-scan totality proof. Their numeric minimum root equals the canonical field root, and the resulting point lift equals the existing specification. No successful table, root, nonresidue or capacity certificate is supplied. Native curve arithmetic and runtime adapters are separate obligations. M12 proves the actual signed infinite-two-complement Python mask equals Euclidean word remainder, the C# unchecked wrap and borrow comparison match the arithmetic substep, and widened additions match the carry substep while fitting 128 bits. Generic ordered word-pair loops record every flag and supply it to the next word, with exact lengths, bounded flags, prefix composition and telescoping addition/subtraction equations. Literal indexed shift/mask splits and indexed shift/sum joins equal the existing four-word layout, including computed prime words and final flags. Both selectors and both complete source arithmetic routes compose to the proved subtraction interval for canonical operands. Equality, all three branches, the exact threshold, field residue, bounded raw output and exactly eight word visits are covered. No successful trace or arithmetic certificate is supplied. Native execution, historical binary provenance, point formulas and adaptive recovery are separate. M13 extracts the remaining pure affine group arithmetic from the native-adapter boundary. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. The handwritten Euclidean program succeeds on exactly nonzero prime-field denominators, including signed normalization; branch equations discharge all denominator premises. Complete manual addition preserves the curve and obeys the group law. The actual unfuelled right-to-left binary scalar loop is exact on both signs, zero and infinity; every reached operation is valid. Instrumented execution counts the final doubling, takes exactly scalar.size rounds and at most twice that many group additions. Canonical integer coordinates, literal signed modular arithmetic, injective keys and the source membership guard are connected to the group. On a nonsingular curve every accepted raw input supplies its point without a supplied success certificate; addition and signed scalar programs return accepted canonical outputs. This is algorithmic mathematics, not a native compiler/ABI or historical formula proof. M13's quantitative extension proves the actual extended-Euclid coefficients have opposite signs and a conserved weighted absolute value. Every reached coefficient and quotient/product temporary is bounded by the modulus, without primality or coprimality. The generated trace includes its terminal state and refines the actual quotient/product/subtract source loop. Its iteration count is logarithmic and its explicit elementary bit-work budget cubic in the modulus width, including signed normalization. Actual unreduced affine operands and partial expressions fit 3*fieldBits+4 bits when canonical coordinates and the raw coefficient magnitude are bounded by the modulus. Both slope branches are conservatively charged, with manual Euclid, vertical-test and denominator/output normalization and loop administration. The data-dependent signed scalar arithmetic-core projection is bounded by a polynomial cubic in field width and quadratic in scalar width, including negation and the last doubling. The published field is instantiated at 128 bits. These are explicit elementary arithmetic charges, not native timing. The signed-input extension checks raw integer coordinates before any canonical conversion. Acceptance is equivalent to representation by a curve point; negative, oversized and off-curve coordinates are rejected before both scalar signs and zero. The explicit negative branch rechecks the negated point and equals the checked signed program. A separate membership cost projection charges every curve-equation operand, reduction and comparison, and composes validated addition and signed scalar budgets. Arbitrarily large rejected coordinates retain their own input-width comparison charge; polynomial work is charged only after canonical range checks. Both raw coefficient heights are explicit. These extend the scalar-core projection to cover API membership checks in the same elementary work model. The projective integer ladder extension proves the actual reduced accumulator-style square-and-multiply program, its canonical output and logarithmic round/product counts. Every integer projective update and the complete fixed-width fold refine the field ladder, including the final manual Fermat power and degenerate states. The scalar guard accepts exactly the nonnegative values below 2^field.size. Composition with the existing base and twist geometry covers all accepted scalar values and arbitrary signed coordinates. M15a/b prove the actual zero-aware prefix and reverse batch-inverse passes, all stored prefixes and the final product nonzero, exact elementwise output including zeros, and instrumented counts of two arithmetic-pass visits per input, three products per nonzero input and one inversion. Reduced integer passes refine that field program on canonical denominators; the manual Euclidean inversion succeeds without a supplied success certificate. Complete affine and shifted/scaled coordinate batch decoders preserve lengths, order, canonical values and infinity markers. No geometric on-curve premise is needed for this coordinate decoding theorem. M15c connects the Jacobian formulas to the actual short-Weierstrass group, including equal, opposite, distinct and infinite points. Reduced integer mixed addition and doubling cover both host infinity encodings and fourth-power normalization variants. Reached coordinates remain canonical. The computed repeated-add window stores each current point before updating and returns the exact next cursor; chunk composition and complete affine and shifted/scaled decoded group progressions are proved. The group domain has characteristic other than two, stated explicitly. M16 connects the actual signed integer Euler decoder and its defensive branches to the field quadratic character. Normalized short-Weierstrass and Montgomery cubic tests accept exactly the coordinates with a square root, including zero. Complete manual canonical root lifting and the bounded first-success scan compose, with exact next cursor and exhaustion counts. Prime and odd-field domain premises are explicit; no accepted-run certificate is supplied. A1 proves the complete integer coordinate filter equals the existing field predicate, including every projected period and divisor test. The returned projection is canonical and nonzero; full scans reject iff all field inputs reject and first-success work is bounded by a witness offset. The seven published prime scans take exactly five tests and return their certified seed-six projections; the combined scan takes exactly one test and returns its certified seed-1000 projection. Every relevant fixed-width scalar call fits its guard. The word-arithmetic extension proves bounded MUL/ADD/ADC rows, exact manual schoolbook multiplication, all n0'=1 Montgomery folds and correction digits, raw and canonical bounds, low/high rearrangement, extended-word subtraction/restore, concrete four-fold P-256 reduction and the complete normalized manual product and decoder. A closed raw counterexample proves noncanonical output is possible. All 156 literal internal-multiplier instructions now refine that complete manual model, including every product row, rotating fold, preserved final carry, high-half ADC and fifth-word subtraction/restore. Every instruction prefix preserves word and carry/borrow bounds on checked operands; the complete program and all partitions are explicit checked data. Both literal optimized square programs now refine the complete manual square on every bounded input: six cross products, doubled carries, four diagonals, four folds, actual carry clearing, addition, selector and public word-array transfers. All 119 internal and 127 public instructions are retained, both results agree, and every instruction prefix preserves word/flag bounds. Raw residue, canonical-input output and the exact raw canonicality threshold compose. All 60 literal decoder instructions now equal the complete manual decoder on every bounded raw input, including actual zero destinations, the shortened selector, fixed transfers and every-prefix bounds. The general interleaved column/reduction recurrence equals full Montgomery reduction in every width. Every actual public product column, separate high carry update, sixth carry word, rotating five-word fold and cleared old low word is connected to that recurrence. All 162 public multiplication instructions equal the complete manual product on every bounded raw input; both literal multipliers agree. Raw/canonical contracts, the literal boundary counterexample and every prefix bound compose. All five word schedules and all 624 instructions have complete arithmetic refinement. The point-primitives extension proves both literal 19-instruction inline macros on every bounded raw input and the exact sum wrap threshold. Both manual subtraction loops have complete raw subtraction semantics and an exact residue iff. The literal 19-instruction subtraction and 28-instruction conditional ordinate negation derive the actual latched zero flag and all conditional moves. The complete 20-instruction halver preserves the 257th carry, original parity, four restores and cross-word shifts. All five point primitives retain their raw values and every instruction prefix has bounded words and flags. Halving preserves the field residue on all raw inputs, and canonical inputs give canonical halves. Conditional negation preserves noncanonical zero representations. Canonical-looking wrong residues from wrapped sums/differences are proved, not hidden by normalization. Total bounded-word APIs compose these contracts. The complete historical point-double dataflow now refines all nineteen raw arithmetic operations, including all 48 scheduled loads, stores, copies and calls. Unproved callee banks are killed; every read and every prefix succeeds from the supplied input. All reached words, integers, frame slots and outputs are bounded. Every call is linked to its complete literal arithmetic program and every instruction prefix; all four-word MOV schedules, flag preservation and frame-address disjointness are proved. The exact cost is 1310 primitive arithmetic instructions and 116 transfers. An unconditional theorem returns the exact raw final coordinates. Ten explicitly computed range gates suffice for the complete Montgomery field trace, Jacobian a=-3 double and actual group law, including infinity and vertical tangents. These gates are diagnostic mathematical hypotheses, not source-added guards. A nine-node recursive Lucas certificate proves the actual P-256 modulus prime and instantiates the result in its concrete ZMod field. Full point addition now refines all 23 raw operations and 66 dataflow steps, including overwritten temporaries and all known-bank bounds. Its 12 literal MOVOU output operations use bounded 128-bit vectors; both word halves reconstruct the original coordinates with every prefix bound. The exact cost is 2481 arithmetic instructions and 196 word transfers. Every bounded input pair returns exact raw coordinates. Seven computed range gates give the complete decoded field formula. An exact iff characterizes agreement with the complete geometric adder, covering both infinite inputs, distinct and opposite finite points, and coincident vertical tangents. Single-infinity and nonvertical coincident failures are proved, including different projective scales. Group composition and actual P-256 field instantiation use that exact domain; no missing branch is inserted into the source. Complete mixed addition now proves its 18 raw operations, 48 dataflow steps and 75 literal output instructions. Every internal multiplication instruction preserves the right bank, justifying the reused z coordinate. Exact SIMD lane comparisons, broadcasts, masks, both conditional choices and every output store compose on all bounded inputs. The full 64-bit input sign and low-32-bit selector/zero flags are distinguished, including noncanonical signed zero. The signed value computation takes exactly 1969 instructions in this model. Seven reached range gates suffice for the complete field trace; the exact mixed geometric-domain iff exposes infinity/equality failures. The actual group theorem includes both signs and every selection branch, and needs range/geometric premises only when that branch publishes the arithmetic result. The exact computed sixteen-point table now includes all 31 original caller steps, eight doubles, seven full additions and sixteen twelve-word stores. Every raw register, table and actual 192-word Array prefix is bounded. The array program refines the complete unknown-slot machine; all stores preserve other rows and their internal word prefixes. Literal-word and raw integer tables agree at all sixteen entries on arbitrary bounded inputs. All fifteen calls have computed range checks, totaling 129 primitive gates. The group theorem derives every full-add geometric condition from the input being identity or having order at least fifteen, including infinite order. The exact source array then represents P through 16P; its concrete field uses the existing Lucas prime certificate. The cost is 30147 expanded point-program instructions and 192 caller word copies in the stated model. The literal sixteen-row table lookup now includes all 47 source instructions and 407 executed instructions, with independent wrapping 32-bit lanes, every vector load/store, exact byte addresses, XOR accumulator invariant and tested AX loop. Indices one through sixteen select their actual rows; zero and other low-32-bit values return the exact zero point. High index bits do not affect selection, all twelve output words are written and outside words are preserved. The complete computed 192-word table and its group multiples compose with this literal scan. Four-word window extraction equals the integer quotient at every bit position below 256, retaining wrapping shifts/addition and Go's shift-by-64 zero. The manual C# route explicitly handles its different masked shift count. Literal unsigned boothW5 equals signed arithmetic recoding on every six-bit input; every actual top/loop/low source window and the omitted zero top sign compose. Standalone sign/move programs, full scalar controller/group composition and native compiler/ABI claims remain outside this result. The A2 arithmetic extension proves every canonical root occurs in the computed canonical/negative pair, including coincident zero; all signed-CRT branches have the same computed LCM period and sorted canonical natural representatives describe exactly the signed congruence set. Inclusive quotient intervals and their complete scalar fibers are exact. A computed finite group completion checks optional bounded proposals and uses the proved deterministic interval fallback without assuming optimizer success. Every release is canonical and satisfies its public observation; coverage of a lifted point and residue implies a return, with at most points.length times residues.length pair attempts. Canonical manual point lifts followed by actual negation equal the full finite coordinate fiber, without a supplied root-success certificate. Their computed composition with signed CRT returns the complete scalar sign class on exact-order bases. The full published scalar interval is instantiated, with the actual Montgomery-to-short conversion and both zero/positive public-check branches. Integer ladder validation and short-coordinate validation are equivalent on canonical candidate scalars. At most four pair attempts are needed for two narrowed residues, or 256 for all seven-factor signed representatives, with the exact quotient and 886434-entry maximum bounded-search width. No cryptographic distribution, protocol execution or physical resource claim."
 }

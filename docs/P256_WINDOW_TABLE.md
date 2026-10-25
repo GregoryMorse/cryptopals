@@ -2,15 +2,16 @@
 
 Checkpoint: 2026-10-25. A3c.1a has **88 directly compiled endpoints in 15
 modules**, checked with Lean 4.35.0-rc3 and `-M2048`, with no diagnostics.
-The combined freshness/axiom audit passes **3,856 exact endpoints** across
-**1,369 local source/audit modules**, with all **1,376 main source pins**
+The combined freshness/axiom audit passes **3,942 exact endpoints** across
+**1,396 local source/audit modules**, with all **1,403 main source pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; all
 three family queries pass at `-M2048`. **A3c.1a is closed for its documented
 raw/range/order/group domains.** See the
 [focused receipt](benchmarks/p256-window-table-proofs.json).
 
 This is the first step of the [four-step scalar plan](P256_SCALAR_COMPOSITION_PLAN.md).
-The next step is literal table lookup and word-window extraction. All
+Literal lookup and word-window extraction are now closed in the separate
+[86-endpoint map](P256_WINDOW_SELECTION.md). All
 mathematical claims here concern the exact computed table, independently
 of the scalar caller's observations or protocol interpretation.
 
