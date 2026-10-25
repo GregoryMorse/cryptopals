@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "IntegerCoefficientMass",
+    "SchoofSchoolbookBounds",
+    "SchoofSchoolbookWork",
+    "SchoofCoefficientBitBudget",
     "JacobianReductionModes",
     "JacobianPrefixGroup",
     "JacobianInfinityNormalization",
@@ -1423,7 +1427,13 @@ def main() -> None:
         "Jacobian prefix APIs now cover arbitrary starting group points, exact "
         "descending source bits, both fourth-power reduction choices, C# infinity "
         "normalization, signed-input rejection iff, exact cross-language raw "
-        "coordinates and outer-loop double/add call counts. These remain "
+        "coordinates and outer-loop double/add call counts. The coefficient "
+        "bit-work extension proves signed l1 envelopes for the actual source "
+        "schoolbook updates, every partial row and completed-row prefix, "
+        "both hosts' exact update counts, Python zero-row skipping and the "
+        "complete normalized schoolbook arithmetic-core cost in input "
+        "lengths and coefficient/modulus bit sizes. Full Karatsuba, quotient, "
+        "prime-selection and point-counter bit-cost composition remain open. These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
         "The A2 arithmetic extension proves every canonical root occurs in "

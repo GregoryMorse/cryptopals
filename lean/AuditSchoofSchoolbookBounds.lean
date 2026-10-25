@@ -1,0 +1,14 @@
+import SchoofSchoolbookBounds
+
+#print axioms Cryptopals.SchoofSchoolbookBounds.update_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.row_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.rows_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.skipped_rows_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.row_prefix_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.rows_prefix_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.partial_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.partial_within_full
+#print axioms Cryptopals.SchoofSchoolbookBounds.convolution_mass
+#print axioms Cryptopals.SchoofSchoolbookBounds.convolution_length
+#print axioms Cryptopals.SchoofSchoolbookBounds.source_normalization
+#print axioms Cryptopals.SchoofSchoolbookBounds.uniform_convolution_mass

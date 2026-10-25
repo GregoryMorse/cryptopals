@@ -1,0 +1,15 @@
+import SchoofSchoolbookWork
+
+#print axioms Cryptopals.SchoofSchoolbookWork.python_zero_row_cost
+#print axioms Cryptopals.SchoofSchoolbookWork.csharp_updates
+#print axioms Cryptopals.SchoofSchoolbookWork.python_updates
+#print axioms Cryptopals.SchoofSchoolbookWork.nonzero_rows_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.updates_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.charge_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.update_cost_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.row_cost_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.rows_cost_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.input_envelope
+#print axioms Cryptopals.SchoofSchoolbookWork.convolution_cost_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.normalization_cost_bound
+#print axioms Cryptopals.SchoofSchoolbookWork.normalized_cost_bound
