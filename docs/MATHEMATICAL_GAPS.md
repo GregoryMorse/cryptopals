@@ -13,7 +13,7 @@ adapter boundary. Its **83 exact audited endpoints** close the additional
 pure-algebra component: explicit affine formulas, manual Euclid division,
 both scalar signs, canonical coordinates, accepted-input completeness and
 exact binary-loop counts. See [the precise proof map](AFFINE_GROUP_ARITHMETIC.md).
-**Sixteen scoped mathematical gates are closed**, including the
+**Seventeen scoped mathematical gates are closed** (M01–M16 and A1), including the
 reduced integer projective ladder M14 and complete Jacobian batch/update/
 window gate M15. M15 has 70 exact endpoints: 46 for batch inversion and
 decoding, and 24 for the actual group law, reduced mixed updates and
@@ -24,6 +24,12 @@ decoding, both cubic coordinate equations, canonical manual root lifts
 and complete first-success scans. See [the exact map](INTEGER_CURVE_COORDINATES.md).
 This proves the arithmetic coordinate test, including zero; it does not
 prove that additional nonzero/order filters accept every coordinate.
+
+**A1 is also closed with 47 exact endpoints:** the complete integer
+coordinate/order filter equals its field predicate, and every published
+first-match return is exact. Prime scans take five tests; the combined
+scan takes one. All scalar calls fit the fixed-width guard. See
+[the complete filter map](FILTERED_COORDINATE_SCANS.md). A2 is next.
 
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
@@ -94,7 +100,7 @@ integer saturation and axis-shift arithmetic are also proved. No theorem
 asserts arbitrary-data exposure or a fresh cryptographic sampling law.
 See [the complete numerical and domain proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-The sixteen listed mathematical gates are closed for their stated domains.
+The seventeen listed mathematical gates are closed for their stated domains.
 This does not certify arbitrary native runtime behavior or close the mixed
 parent rows. The table states each exact domain and delegation boundary.
 The mixed parent queue's 26 open rows are unchanged by these mathematical
@@ -128,6 +134,7 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M14: reduced integer projective arithmetic | Additional mathematical parts of 20–21 | Prove the actual manual power, reduced projective updates, fixed-width state loop, signed scalar guard and their composition with existing base/twist geometry. | **Closed for this mathematical endpoint.** Thirty-two exact audited endpoints cover the accumulator-style modular power loop, canonical coordinates, every reduced projective branch and full state fold, final manual Fermat exponentiation and exact scalar acceptance/rejection. Published base and twist group laws compose for every bounded scalar and arbitrary signed coordinate. Python/C# expose manual and efficient arithmetic routes, checked against independent full affine sums on eight exhaustive small fields and the published field. See [the proof map](PROJECTIVE_INTEGER_LADDER.md). Candidate/predicate scans, protocol interpretation and native compiler/runtime remain delegated. |
 | M15: Jacobian batch decoding and mixed updates | Further mathematical parts of 20–21 | Prove zero-aware prefix/reverse inversion, complete batch decoding, reduced mixed updates and ordered group windows. | **Closed (70 exact endpoints).** M15a/b's 46 prove computed batch inversion, manual integer passes, exact operation counts and affine/shifted-scaled decoding. M15c's 24 connect the formulas to the actual group law and both reduced host variants, preserving canonical state and complete raw chunk/cursor composition. Full manual decoded windows equal their intended group progression, including zero step, empty input and wraparound. The group domain explicitly excludes characteristic two. See [the batch map](JACOBIAN_BATCH_ARITHMETIC.md) and [the group/window map](JACOBIAN_GROUP_ARITHMETIC.md). Candidate/predicate and protocol composition remain delegated. |
 | M16: integer characters, cubic coordinates and finite lifts | Further mathematical parts of 20–21 and 35 | Connect the manual integer Euler decoder to quadratic characters, exact cubic membership, canonical roots and complete first-lift scans. | **Closed (39 exact endpoints).** Fifteen character endpoints cover all return/guard branches, signed normalization and zero/square classification. Twenty-four cubic/lift endpoints cover raw and pre-normalized evaluation, both curve equations, exact absence, canonical minimum roots, first success, next cursor and exhaustion counts. Unfiltered Montgomery scans always succeed via the proved zero lift. Filtered order predicates and protocol composition remain separate. See [the exact map](INTEGER_CURVE_COORDINATES.md). |
+| A1: complete filtered coordinate scan | Further mathematical part of 20 | Connect the actual integer Boolean conjunction, projected return and complete finite scan to the certified field predicate and published witnesses. | **Closed (47 exact endpoints).** Twenty-four generic endpoints prove every filter/return branch, fixed-width call domain, complete first-success/cursor/count semantics and witness-offset work bound. Twenty-three concrete endpoints prove all seven prime scans take exactly five tests, the combined scan takes exactly one, and the returned numeric projections equal the existing geometric certificates. Explicit roots certify all four earlier rejections. See [the complete map](FILTERED_COORDINATE_SCANS.md). Native preflight/adapter and protocol composition stay in the mixed parent row. |
 
 ## Closed M15 mathematical rounds
 
@@ -154,7 +161,7 @@ at 2 GiB. The earlier failed monolithic probes are superseded, not retried.
 M06.3c is closed for the finite geometric domain stated above. Fresh-data
 exposure/distribution claims and protocol returns remain delegated.
 
-There are sixteen closed scoped mathematical/refinement tasks. They do not add parent rows.
+There are seventeen closed scoped mathematical/refinement tasks (M01–M16 and A1). They do not add parent rows.
 A task closes only after its Lean source compiles, its exact theorem
 names pass an axiom audit, and its scope is recorded. Use the pinned Lean
 4.35.0-rc3 toolchain and a 2,048 MiB compiler ceiling where feasible.
@@ -249,8 +256,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1043-local-module**
-freshness check and **2,843-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1068-local-module**
+freshness check and **2,890-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -289,8 +296,11 @@ group law, both reduced integer mixed-update variants and complete
 decoded windows with exact chunk/cursor composition.
 Another **39** close M16: exact integer character decoding, cubic
 coordinate membership, canonical root lifts and complete finite scans.
+Another **47** close A1: complete integer filter equality, returned
+projections, fixed-width call domains, first-match and exact five/one
+default scan counts, including certified earlier rejections.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1050 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1075 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
@@ -326,13 +336,14 @@ that unfinished protocol composition as part of a mathematical proof claim.
 
 ## Remaining arithmetic composition, in order
 
-The completed M01–M16 endpoints do not close these remaining mathematical
-model bridges. Keep them separate from protocol/security work when assigning
-rounds; no new group theory is needed for the first two.
+M01–M16 and A1 are closed for their stated mathematical domains.
+A1 is retained below as a completed receipt; A2 and A3a–c remain open.
+Keep these arithmetic model bridges separate from protocol/security work.
+A2 reuses existing group/sign theory and needs its computed composition.
 
-| Next round | Exact mathematical exit gate | Reuse and boundary |
+| Round | Exact mathematical exit gate | Reuse and boundary |
 | --- | --- | --- |
-| A1: filtered coordinate predicate (parent 20) | Prove the computed integer Boolean conjunction, including nonzero, cofactor projection, period and every divisor test, equals the existing field acceptance predicate. Transport the published accepted-coordinate witnesses through that equality and the bounded first-match scan, including the projected returned coordinate and rejection path. | Reuse M14, M16 and `ConcreteChallenge60HostPredicate`; no exchange, MAC or security law. A zero x-only result alone is not an exact-order theorem. |
+| **A1 closed: 47 endpoints** (parent 20) | Proved that the computed integer Boolean conjunction, including nonzero, cofactor projection, period and every divisor test, equals the existing field acceptance predicate. Transported the published accepted-coordinate witnesses through that equality and the bounded first-match scan, including the projected returned coordinate and rejection path. Exact default counts are five/one, with certified numeric outputs; see [the completed map](FILTERED_COORDINATE_SCANS.md). | Reused M14, M16 and `ConcreteChallenge60HostPredicate`; no exchange, MAC or security law. A zero x-only result alone is not an exact-order theorem. |
 | A2: canonical two-sign lift and bounded completion (parent 21) | Compose the computed canonical ordinate and its normalized negative, zero/coincident branches, signed CRT representatives and exact quotient interval with the existing field/group results. Prove the finite candidate set contains the intended scalar class and every accepted arithmetic candidate satisfies the public group equations. | Reuse M04, canonical roots, M13 and `ConcreteChallenge60Sign`; protocol transcript discrimination and sampling laws remain delegated. |
 | A3a: historical raw-word multiplication/reduction (parent 37) | Inventory the literal word program, then prove its complete multiplication/reduction recurrence, carry ranges and final selector. State the exact canonical-input invariant and characterize the full bounded raw-input computation without assuming it is field-correct. | M12 covers subtraction only; generic modular multiplication is not a proof of this specific word program. No runtime replay or adaptive recovery belongs in this round. |
 | A3b: historical point-formula arithmetic (parent 37) | Connect literal point doubling/addition dataflow to the word primitives, prove canonical-entry refinement where its hypotheses hold, and track noncanonical values through the deterministic arithmetic composition. Cover infinity/equality/opposite branches actually present in that source. | Reuse M13/M15 for the canonical group formulas and the existing inline-double theorem. Do not infer historical propagation from those generic theorems or a supplied runtime trace. |
@@ -340,8 +351,8 @@ rounds; no new group theory is needed for the first two.
 
 A3a–c are identified mathematical model gaps, not claims that the historical
 word program already exists in a reusable Python/C# helper. Source inventory
-is part of A3a. Their scope is arithmetic only. The first action remains A1,
-then A2, before moving to that historical chain. The repository-wide generated
+is part of A3a. Their scope is arithmetic only. The next action is A2,
+before moving to that historical chain. The repository-wide generated
 audit is also unfinished, but it is proof validation rather than a missing
 mathematical argument. None of these entries adds a parent queue row.
 
@@ -358,7 +369,8 @@ mathematics-only execution pass:
   cited as a finished theorem. Compose its residue-scan result with the now
   proved manual CRT semantics, then account for both wrong and absent output.
 - Rows 20–21's protocol and returned-candidate execution composition;
-  the remaining arithmetic A1/A2 bridges above stay in the mathematical queue.
+  the remaining A2 bridge above stays in the mathematical queue.
+  A1 now supplies the complete integer filter and exact finite return.
   M14/M16 supply integer ladder and character/root/scan arithmetic.
 - Protocol, oracle and cross-language execution refinements in 24, 28,
   31–32, 34–35, and their operational resource/failure accounting.
