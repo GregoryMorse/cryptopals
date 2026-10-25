@@ -1,0 +1,3 @@
+import WordStateIteration
+
+#print axioms Cryptopals.WordStateIteration.montgomery_contract

@@ -141,6 +141,17 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "WordMultiplyAccumulate",
+    "WordSchoolbookProduct",
+    "WordMontgomeryReduction",
+    "WordMontgomerySelector",
+    "WordMontgomeryHigh",
+    "WordStateIteration",
+    "P256MontgomeryFold",
+    "P256MontgomeryFinish",
+    "P256MontgomeryProduct",
+    "P256MontgomeryDecode",
+    "P256MontgomeryBoundary",
     "CanonicalPointSigns",
     "CanonicalResidueCompletion",
     "ConcreteCanonicalResidueCompletion",
@@ -1047,6 +1058,14 @@ def main() -> None:
         "tests and return their certified seed-six projections; the combined "
         "scan takes exactly one test and returns its certified seed-1000 "
         "projection. Every relevant fixed-width scalar call fits its guard. "
+        "The word-arithmetic extension proves bounded MUL/ADD/ADC rows, exact "
+        "manual schoolbook multiplication, all n0'=1 Montgomery folds and "
+        "correction digits, raw and canonical bounds, low/high rearrangement, "
+        "extended-word subtraction/restore, concrete four-fold P-256 reduction "
+        "and the complete normalized manual product and decoder. A closed raw "
+        "counterexample proves noncanonical output is possible. Literal optimized "
+        "and interleaved instruction refinement and point/window composition remain "
+        "outside this arithmetic-model result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "

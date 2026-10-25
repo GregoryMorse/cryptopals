@@ -1,0 +1,12 @@
+import WordMultiplyAccumulate
+
+#print axioms Cryptopals.WordMultiplyAccumulate.add_identity
+#print axioms Cryptopals.WordMultiplyAccumulate.product_identity
+#print axioms Cryptopals.WordMultiplyAccumulate.add_bounds
+#print axioms Cryptopals.WordMultiplyAccumulate.product_bounds
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_total_bound
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_high_sum_bound
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_high_first_bound
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_identity
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_bounds
+#print axioms Cryptopals.WordMultiplyAccumulate.mac_value

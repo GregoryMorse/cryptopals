@@ -1,0 +1,9 @@
+import WordMontgomerySelector
+
+#print axioms Cryptopals.WordMontgomerySelector.low_subtraction
+#print axioms Cryptopals.WordMontgomerySelector.low_difference_bound
+#print axioms Cryptopals.WordMontgomerySelector.borrow_bits
+#print axioms Cryptopals.WordMontgomerySelector.extended_borrow_iff
+#print axioms Cryptopals.WordMontgomerySelector.selected_value
+#print axioms Cryptopals.WordMontgomerySelector.selected_bounded
+#print axioms Cryptopals.WordMontgomerySelector.selected_canonical_iff

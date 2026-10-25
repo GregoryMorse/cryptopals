@@ -1,0 +1,7 @@
+import P256MontgomeryBoundary
+
+#print axioms Cryptopals.P256MontgomeryBoundary.boundary_parameters
+#print axioms Cryptopals.P256MontgomeryBoundary.boundary_reduction
+#print axioms Cryptopals.P256MontgomeryBoundary.boundary_selector
+#print axioms Cryptopals.P256MontgomeryBoundary.manual_boundary_value
+#print axioms Cryptopals.P256MontgomeryBoundary.manual_boundary_noncanonical

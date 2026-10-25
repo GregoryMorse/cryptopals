@@ -1,0 +1,8616 @@
+{
+  "source": "data/research/go181/p256_asm_amd64.s",
+  "sourceSha256": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+  "upstream": "https://github.com/golang/go/blob/go1.8.1/src/crypto/elliptic/p256_asm_amd64.s",
+  "license": "data/research/go181/LICENSE",
+  "wordBits": 64,
+  "programs": {
+    "p256Sqr": {
+      "sourceLine": 160,
+      "instructions": [
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 164
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 166
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 167
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 168
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 169
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 171
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 172
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 173
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 174
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 175
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 177
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 178
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 179
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 180
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 181
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 183
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 185
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 186
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 187
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 188
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 189
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 191
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 192
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 193
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 194
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 195
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 196
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 197
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 199
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 201
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 202
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 203
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 204
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 205
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 206
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 208
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 209
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 210
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 211
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 212
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 213
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 214
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 216
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 217
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 218
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 219
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 221
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 222
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 223
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 224
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 225
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 226
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 228
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 229
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 230
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 231
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 232
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 233
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 235
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 236
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 237
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 238
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 239
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 240
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 242
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 243
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 244
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 245
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 246
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 247
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 248
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 249
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 250
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 251
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 253
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 254
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 255
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 256
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 257
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 258
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 259
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 260
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 261
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 262
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 264
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 265
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 266
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 267
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 268
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 269
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 270
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 271
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 272
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 273
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 275
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 276
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 277
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 278
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 279
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 280
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 281
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 282
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 283
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 284
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 285
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 287
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 288
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 289
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 290
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 291
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 293
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 294
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 295
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 296
+        },
+        {
+          "op": "SUBQ",
+          "args": [
+            [
+              "immediate",
+              "-1"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 298
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "4294967295"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 299
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 300
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 301
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 302
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 304
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 305
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 306
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 307
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "memory",
+              "output",
+              0
+            ]
+          ],
+          "sourceLine": 309
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "memory",
+              "output",
+              1
+            ]
+          ],
+          "sourceLine": 310
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "memory",
+              "output",
+              2
+            ]
+          ],
+          "sourceLine": 311
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "memory",
+              "output",
+              3
+            ]
+          ],
+          "sourceLine": 312
+        }
+      ],
+      "lastSourceLine": 314,
+      "initialWords": {},
+      "outputRegisters": [],
+      "multiplications": 14,
+      "instructionCount": 127
+    },
+    "p256Mul": {
+      "sourceLine": 317,
+      "instructions": [
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "right",
+              0
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 322
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 324
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 325
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 326
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 327
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 329
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 330
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 331
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 332
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 333
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 335
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 336
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 337
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 338
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 339
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 341
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 342
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 343
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 344
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 345
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 346
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 348
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 349
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 350
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 351
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 352
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 353
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 354
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 355
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 356
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 357
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 358
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "right",
+              1
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 360
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 362
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 363
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 364
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 365
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 366
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 368
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 369
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 370
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 371
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 372
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 373
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 374
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 376
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 377
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 378
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 379
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 380
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 381
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 382
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 384
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 385
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 386
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 387
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 388
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 389
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 390
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 392
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 393
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 394
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 395
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 396
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 397
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 398
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 399
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 400
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 401
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 402
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "right",
+              2
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 404
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 406
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 407
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 408
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 409
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 410
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 412
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 413
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 414
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 415
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 416
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 417
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 418
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 420
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 421
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 422
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 423
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 424
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 425
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 426
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 428
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 429
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 430
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 431
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 432
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 433
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 434
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 436
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 437
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 438
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 439
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 440
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 441
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 442
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 443
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 444
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 445
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 446
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "right",
+              3
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 448
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 450
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 451
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 452
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 453
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 454
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 456
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 457
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 458
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 459
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 460
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 461
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 462
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 464
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 465
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 466
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 467
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 468
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 469
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 470
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 472
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 473
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 474
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 475
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 476
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 477
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 478
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 480
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 481
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 482
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 483
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 484
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 485
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 486
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 487
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 488
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 489
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 491
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 492
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 493
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 494
+        },
+        {
+          "op": "SUBQ",
+          "args": [
+            [
+              "immediate",
+              "-1"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 496
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "4294967295"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 497
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 498
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 499
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 500
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 502
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 503
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 504
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 505
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "memory",
+              "output",
+              0
+            ]
+          ],
+          "sourceLine": 507
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "memory",
+              "output",
+              1
+            ]
+          ],
+          "sourceLine": 508
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "memory",
+              "output",
+              2
+            ]
+          ],
+          "sourceLine": 509
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "memory",
+              "output",
+              3
+            ]
+          ],
+          "sourceLine": 510
+        }
+      ],
+      "lastSourceLine": 512,
+      "initialWords": {},
+      "outputRegisters": [],
+      "multiplications": 20,
+      "instructionCount": 162
+    },
+    "p256FromMont": {
+      "sourceLine": 515,
+      "instructions": [
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              0
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 519
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              1
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 520
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              2
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 521
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "memory",
+              "left",
+              3
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 522
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 523
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 527
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 528
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 529
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 530
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 531
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 532
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 533
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 534
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 535
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 536
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 538
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 539
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 540
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 541
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 542
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 543
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 544
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 545
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 546
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 547
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 549
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 550
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 551
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 552
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 553
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 554
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 555
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 556
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 557
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 558
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 560
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 561
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 562
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 563
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 564
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 565
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 566
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 567
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 568
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 570
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 571
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 572
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 573
+        },
+        {
+          "op": "SUBQ",
+          "args": [
+            [
+              "immediate",
+              "-1"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 575
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "4294967295"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 576
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 577
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 578
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 580
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 581
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 582
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 583
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "memory",
+              "output",
+              0
+            ]
+          ],
+          "sourceLine": 585
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "memory",
+              "output",
+              1
+            ]
+          ],
+          "sourceLine": 586
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "memory",
+              "output",
+              2
+            ]
+          ],
+          "sourceLine": 587
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "memory",
+              "output",
+              3
+            ]
+          ],
+          "sourceLine": 588
+        }
+      ],
+      "lastSourceLine": 590,
+      "initialWords": {},
+      "outputRegisters": [],
+      "multiplications": 4,
+      "instructionCount": 60
+    },
+    "p256MulInternal": {
+      "sourceLine": 1326,
+      "instructions": [
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1327
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1328
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1329
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1330
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1332
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1333
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1334
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1335
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1336
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1338
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1339
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1340
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1341
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1342
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1344
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1345
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1346
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1347
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1348
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1350
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1351
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1352
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1353
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1354
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1356
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1357
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1358
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1359
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1360
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1361
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1362
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1364
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1365
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1366
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1367
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1368
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1369
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1370
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1372
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1373
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1374
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1375
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1376
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1377
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1378
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1380
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1381
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1382
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1383
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1384
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1386
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1387
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1388
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1389
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1390
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1391
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1392
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1394
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1395
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1396
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1397
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1398
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1399
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1400
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1402
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1403
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1404
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1405
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1406
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1407
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1408
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1410
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1411
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1412
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1413
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1414
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1416
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1417
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1418
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1419
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1420
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1421
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1422
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1424
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1425
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1426
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1427
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1428
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1429
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1430
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1432
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1433
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1434
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1435
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1436
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1437
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1438
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1440
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1441
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1442
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1443
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1444
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1445
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1446
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1447
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1448
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1449
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1451
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1452
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1453
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1454
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1455
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1456
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1457
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1458
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1459
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1460
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1462
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1463
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1464
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1465
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1466
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1467
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1468
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1469
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1470
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1471
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1473
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1474
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1475
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1476
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1477
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1478
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1479
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1480
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1481
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1482
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1483
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1485
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1486
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1487
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1488
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1489
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1491
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1492
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1493
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1494
+        },
+        {
+          "op": "SUBQ",
+          "args": [
+            [
+              "immediate",
+              "-1"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1496
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "4294967295"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1497
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1498
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1499
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1500
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1502
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1503
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1504
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1505
+        }
+      ],
+      "lastSourceLine": 1507,
+      "initialWords": {
+        "R10": [
+          "left",
+          0
+        ],
+        "R11": [
+          "left",
+          1
+        ],
+        "R12": [
+          "left",
+          2
+        ],
+        "R13": [
+          "left",
+          3
+        ],
+        "R14": [
+          "right",
+          0
+        ],
+        "R15": [
+          "right",
+          1
+        ],
+        "DI": [
+          "right",
+          2
+        ],
+        "SI": [
+          "right",
+          3
+        ]
+      },
+      "outputRegisters": [
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "multiplications": 20,
+      "instructionCount": 156
+    },
+    "p256SqrInternal": {
+      "sourceLine": 1509,
+      "instructions": [
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1511
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1512
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1513
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1514
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1516
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1517
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1518
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1519
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1520
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1522
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1523
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1524
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1525
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1526
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1528
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1529
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1530
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1531
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1532
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1534
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1535
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1536
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1537
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1538
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1539
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1540
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1542
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1543
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1544
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1545
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1546
+        },
+        {
+          "op": "XORQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1547
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1549
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1550
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1551
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1552
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1553
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ],
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1554
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1555
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1557
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1558
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1559
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1560
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R11"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1562
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1563
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1564
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1565
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1566
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1567
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R12"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1569
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1570
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1571
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1572
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1573
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1574
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R13"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1576
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1577
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R10"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1578
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1579
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1580
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1582
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1583
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1584
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1585
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1586
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1587
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1588
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1589
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1590
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1591
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1593
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1594
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1595
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1596
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1597
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1598
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1599
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1600
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1601
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1602
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1604
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1605
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1606
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1607
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1608
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1609
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1610
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1611
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1612
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1613
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "AX"
+            ]
+          ],
+          "sourceLine": 1615
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1616
+        },
+        {
+          "op": "SHLQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1617
+        },
+        {
+          "op": "MULQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ]
+          ],
+          "sourceLine": 1618
+        },
+        {
+          "op": "SHRQ",
+          "args": [
+            [
+              "immediate",
+              "32"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1619
+        },
+        {
+          "op": "ADDQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "BX"
+            ]
+          ],
+          "sourceLine": 1620
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BP"
+            ],
+            [
+              "register",
+              "CX"
+            ]
+          ],
+          "sourceLine": 1621
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "AX"
+            ],
+            [
+              "register",
+              "R8"
+            ]
+          ],
+          "sourceLine": 1622
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "DX"
+            ]
+          ],
+          "sourceLine": 1623
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DX"
+            ],
+            [
+              "register",
+              "R9"
+            ]
+          ],
+          "sourceLine": 1624
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1625
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "BX"
+            ],
+            [
+              "register",
+              "R14"
+            ]
+          ],
+          "sourceLine": 1627
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "CX"
+            ],
+            [
+              "register",
+              "R15"
+            ]
+          ],
+          "sourceLine": 1628
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R8"
+            ],
+            [
+              "register",
+              "DI"
+            ]
+          ],
+          "sourceLine": 1629
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "register",
+              "R9"
+            ],
+            [
+              "register",
+              "SI"
+            ]
+          ],
+          "sourceLine": 1630
+        },
+        {
+          "op": "ADCQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1631
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1633
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1634
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "DI"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1635
+        },
+        {
+          "op": "MOVQ",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1636
+        },
+        {
+          "op": "SUBQ",
+          "args": [
+            [
+              "immediate",
+              "-1"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1638
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "4294967295"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1639
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1640
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "18446744069414584321"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1641
+        },
+        {
+          "op": "SBBQ",
+          "args": [
+            [
+              "immediate",
+              "0"
+            ],
+            [
+              "register",
+              "BP"
+            ]
+          ],
+          "sourceLine": 1642
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R14"
+            ],
+            [
+              "register",
+              "R10"
+            ]
+          ],
+          "sourceLine": 1644
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "R15"
+            ],
+            [
+              "register",
+              "R11"
+            ]
+          ],
+          "sourceLine": 1645
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "DI"
+            ],
+            [
+              "register",
+              "R12"
+            ]
+          ],
+          "sourceLine": 1646
+        },
+        {
+          "op": "CMOVQCS",
+          "args": [
+            [
+              "register",
+              "SI"
+            ],
+            [
+              "register",
+              "R13"
+            ]
+          ],
+          "sourceLine": 1647
+        }
+      ],
+      "lastSourceLine": 1649,
+      "initialWords": {
+        "R10": [
+          "left",
+          0
+        ],
+        "R11": [
+          "left",
+          1
+        ],
+        "R12": [
+          "left",
+          2
+        ],
+        "R13": [
+          "left",
+          3
+        ]
+      },
+      "outputRegisters": [
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "multiplications": 14,
+      "instructionCount": 119
+    }
+  }
+}

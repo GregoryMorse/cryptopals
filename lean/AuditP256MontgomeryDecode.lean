@@ -1,0 +1,7 @@
+import P256MontgomeryDecode
+
+#print axioms Cryptopals.P256MontgomeryDecode.zero_selector_contract
+#print axioms Cryptopals.P256MontgomeryDecode.decode_contract
+#print axioms Cryptopals.P256MontgomeryDecode.bounded_input_canonical
+#print axioms Cryptopals.P256MontgomeryDecode.decode_canonical
+#print axioms Cryptopals.P256MontgomeryDecode.decode_modEq

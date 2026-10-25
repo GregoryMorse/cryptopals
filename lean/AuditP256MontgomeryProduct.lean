@@ -1,0 +1,12 @@
+import P256MontgomeryProduct
+
+#print axioms Cryptopals.P256MontgomeryProduct.words_bounded
+#print axioms Cryptopals.P256MontgomeryProduct.words_pack
+#print axioms Cryptopals.P256MontgomeryProduct.expand_value
+#print axioms Cryptopals.P256MontgomeryProduct.product_bound
+#print axioms Cryptopals.P256MontgomeryProduct.reduce_value_contract
+#print axioms Cryptopals.P256MontgomeryProduct.multiply_contract
+#print axioms Cryptopals.P256MontgomeryProduct.multiply_canonical
+#print axioms Cryptopals.P256MontgomeryProduct.multiply_modEq
+#print axioms Cryptopals.P256MontgomeryProduct.multiply_canonical_iff
+#print axioms Cryptopals.P256MontgomeryProduct.square_expansion

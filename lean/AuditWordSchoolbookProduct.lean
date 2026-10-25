@@ -1,0 +1,9 @@
+import WordSchoolbookProduct
+
+#print axioms Cryptopals.WordSchoolbookProduct.pack_append
+#print axioms Cryptopals.WordSchoolbookProduct.pack_head_tail
+#print axioms Cryptopals.WordSchoolbookProduct.pack_replicate_zero
+#print axioms Cryptopals.WordSchoolbookProduct.row_contract
+#print axioms Cryptopals.WordSchoolbookProduct.row_shift
+#print axioms Cryptopals.WordSchoolbookProduct.loop_contract
+#print axioms Cryptopals.WordSchoolbookProduct.multiply_contract
