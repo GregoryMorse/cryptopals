@@ -67,8 +67,9 @@ def main() -> None:
         assert all(0 <= n < words.RADIX for _, _, row in actual.trace for _, n in row)
         if value < prime:
             assert actual.result < prime
-    # This control is intentionally noncanonical, and must remain so.
-    assert words.execute_program(manifest["program"], prime + 2).result == prime + 1
+        if value == prime + 2:
+            # This control is intentionally noncanonical, and must remain so.
+            assert actual.result == prime + 1
     assert hashes() == before
     receipt = dict(
         recordedAtUtc=datetime.now(UTC).isoformat(),

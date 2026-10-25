@@ -94,7 +94,8 @@ def main() -> None:
         actual = run("negation", value, sign=sign)
         assert actual == (value if sign == 0 else subtract(prime, value))
         assert actual % prime == (value if sign == 0 else -value) % prime
-    assert run("negation", 0, sign=1) == prime
+        if value == 0 and sign == 1:
+            assert actual == prime
     assert hashes() == before
     receipt = dict(
         recordedAtUtc=datetime.now(UTC).isoformat(),

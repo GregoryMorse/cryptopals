@@ -94,8 +94,8 @@ can only skip the later work. These are mathematical loop units; no claim
 about a library's arbitrary-precision bit cost or measured runtime follows.
 
 All eleven new sources compile without diagnostics on Lean 4.35.0-rc3
-with `-M 2048`. The combined audit passes **3,405 exact endpoints**
-across **1224 local modules**, with all **1231 current input hashes**
+with `-M 2048`. The combined audit passes **3,529 exact endpoints**
+across **1257 local modules**, with all **1264 current input hashes**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur.
 Each new source/audit target and each family query use `-M 2048`;
 retained dependency caps are unchanged. M11 and M12 are also closed; see

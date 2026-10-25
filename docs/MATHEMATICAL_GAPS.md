@@ -49,8 +49,13 @@ and 60 decoder instructions equal their complete manual algorithms. Every
 interleaved column/fold, actual carry, clear, input/output transfer and
 prefix bound composes. All five word schedules and **624 instructions**
 are now closed, in **424 word-arithmetic endpoints**; see
-[the public word map](P256_PUBLIC_WORD_ARITHMETIC.md). The two remaining
-math rounds are A3b point formulas and A3c scalar-window composition.
+[the public word map](P256_PUBLIC_WORD_ARITHMETIC.md). **A3b.1 now closes
+124 more endpoints:** all 107 inline add/double, subtraction, conditional
+negation and 257-bit halving instructions have exact raw semantics and
+every-prefix bounds. Both existing manual subtraction loop models cover
+the full raw domain. See [the primitive map](P256_POINT_PRIMITIVES.md).
+The remaining mathematics is A3b.2–4 point composition, then A3c.1–2
+window tables and scalar iteration; the precise gates appear below.
 
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
@@ -279,8 +284,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1224-local-module**
-freshness check and **3,405-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1257-local-module**
+freshness check and **3,529-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -341,8 +346,15 @@ Another **128** close A3a.4: the general interleaved recurrence, all 162
 public multiplier and 60 decoder instructions, exact manual outputs and
 every prefix bound. All five word schedules now have complete arithmetic
 refinement, including all raw/canonical behavior and input/output words.
+Another **124** close A3b.1: the complete literal add/double macros,
+all-raw subtraction in both manual loop models, literal subtraction and
+conditional ordinate negation, and the complete 257-bit halver. Actual
+latched flags, saved words, carry masking and cross-word shifts compose;
+all 107 new instructions have raw contracts and every-prefix bounds.
+Total bounded-word APIs retain noncanonical outputs and the exact
+conditions for canonical-looking wrong residues.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1231 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1264 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
@@ -381,7 +393,7 @@ that unfinished protocol composition as part of a mathematical proof claim.
 M01–M16 and A1–A2 are closed for their stated mathematical domains.
 A1/A2 and the complete A3a word arithmetic are retained below as closed
 receipts. All five literal word schedules are proved. The next round is
-A3b historical point formulas, followed by A3c scalar windows.
+A3b.2 point doubling, followed by full/mixed addition and A3c scalar windows.
 Keep those arithmetic model bridges separate from protocol/security work.
 
 | Round | Exact mathematical exit gate | Reuse and boundary |
@@ -392,15 +404,21 @@ Keep those arithmetic model bridges separate from protocol/security work.
 | **A3a.2 closed: 84 endpoints** | Every one of the 156 literal internal-multiplier instructions refines the complete computed manual algorithm, including all rows, input-register lifetimes, rotating low folds, high-bank frame, zero carry, high-half ADC and fifth-word subtraction/restore. Every prefix preserves word and flag bounds for the checked source program; raw/canonical behavior and the closed literal counterexample compose. | [Exact source/proof map](P256_INTERNAL_MULTIPLIER.md). No successful execution trace, native compiler/ABI, point formula or protocol premise. |
 | **A3a.3 closed: 120 endpoints** | All 119 internal and 127 public square instructions compute the exact manual Montgomery square on every bounded input. Six cross products, doubling carries, four diagonals, actual carry clearing, rotating folds, high-bank preservation, copy directions, final selector and public word transfers compose. Both routes agree; raw residue, canonical-entry output, exact raw canonicality threshold and every prefix bound are proved. | [Exact square proof map](P256_SQUARE_ARITHMETIC.md). No supplied successful trace, native ABI or point/protocol premise. |
 | **A3a.4 closed: 128 endpoints** | All 162 public multiplier and 60 decoder instructions equal the complete manual algorithms. The arbitrary-width interleaved recurrence, all product columns, separate high carries, fifth/sixth words, rotating folds, actual clears, selectors and input/output transfers compose. Both multipliers agree; all raw/canonical contracts, the literal counterexample and every prefix bound are proved. | [Exact public word proof map](P256_PUBLIC_WORD_ARITHMETIC.md). All five word schedules and 624 instructions are closed, in 424 word-arithmetic endpoints. Point/window composition remains below. |
-| A3b: historical point-formula arithmetic (parent 37) | First connect the two 19-instruction inline add/double macros and actual ordinate-negation selection. Compose literal doubling, full addition and mixed addition with the proved word primitives; state the valid canonical group-formula hypotheses and retain every raw noncanonical intermediate. Cover infinity/equality/opposite branches actually present in that source. | Reuse M13/M15 for the canonical group formulas and the existing inline-double theorem. Do not infer historical propagation from those generic theorems or a supplied runtime trace. |
-| A3c: historical scalar-window arithmetic (parent 37) | Compose the computed source window extraction, table construction and ordered point updates with A3b, preserving every raw intermediate and exact final coordinates for the chosen mathematical program. | Reuse `P256Booth` and proved window/group arithmetic. Historical binary provenance, observation classification, adaptive five-bit recovery and probability claims remain delegated. |
+| **A3b.1 closed: 124 endpoints** (part of parent 37) | All 107 literal primitive instructions: both 19-instruction add/double macros, 19-instruction subtraction, 28-instruction conditional ordinate negation and 20-instruction 257-bit halving. Every reached word/flag is bounded. Both manual subtraction loop models now have exact all-raw semantics; complete APIs retain raw outputs and exact residue conditions. | [Exact primitive map](P256_POINT_PRIMITIVES.md). No point-formula or supplied canonical-intermediate premise. |
+| A3b.2: literal point doubling | Compose the exact ordered source temporaries, all primitive calls and 257-bit halving. Prove bounded raw final coordinates for every bounded input, then the precise range/geometry conditions for the existing doubling group formula. | Reuse the closed primitive APIs and Montgomery/square contracts. Do not insert normalization or assume reached canonicality. |
+| A3b.3: literal full addition | Compose both projective input paths and all ordered raw differences/updates. The assembly has no equality/infinity repair branch: retain its exact exceptional outputs and state the nonsingular group-law domain. | Reuse M13/M15 group results only after deriving the actual source arithmetic and range conditions. |
+| A3b.4: literal mixed addition | Compose conditional ordinate negation, the projective/affine update, actual fixed-width `sel`/`zero` controls and SIMD word selection. Cover zero/equality/opposite behavior actually produced by the source. | The 28-instruction negation is closed. Fixed-width loads/masks and complete coordinate selection still need arithmetic refinement. |
+| A3c.1: computed window tables | Prove exact source window extraction and ordered point-table construction using A3b, retaining every raw intermediate and exact cursor/coordinates. | Reuse `P256Booth` and the proved generic window arithmetic. Generic canonical tables alone are not historical raw tables. |
+| A3c.2: complete scalar iteration | Compose computed table selection and ordered point updates to exact final coordinates for the chosen source mathematical program. Prove the canonical group result only on its derived valid domain. | Historical binary provenance, observation classification, adaptive recovery and probability claims remain separately delegated. |
 
 A3a.1 supplies the pinned source inventory and Python word-arithmetic
 interpreter; A3a.2 proves the complete internal multiplier source bridge.
 Finite regression agreement stays separate from the universal source
 theorems. A3a.3–4 close both squares and the public multiplier/decoder,
-completing all five word schedules. The two remaining mathematical rounds
-A3b/c proceed in order and add no parent queue rows.
+completing all five word schedules. A3b.1 closes all five additional point
+primitives and their 107 literal instructions, for **731** proved arithmetic
+instructions in total. The five remaining composition steps above proceed
+in order and add no parent queue rows.
 The repository-wide generated audit is also unfinished, but it is proof
 validation rather than a missing mathematical argument.
 

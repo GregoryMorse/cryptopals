@@ -1,10 +1,13 @@
 # Historical point-arithmetic primitives
 
 This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
-parent row 37. It contains **124 universal theorem endpoints in 16 modules**.
+parent row 37. It contains **124 audited theorem endpoints in 16 modules**.
 All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
-2,048 MiB cap. The combined freshness and axiom audit is in progress;
-the whole A3b point-formula gate remains open.
+2,048 MiB cap. The combined audit passes **3,529 exact endpoints** across
+**1,257 local source/audit modules**, with all **1,264 main pins** current.
+Only `propext`, `Quot.sound` and `Classical.choice` occur. Every family
+query uses `-M 2048`. A3b.1 is closed; the whole A3b point-formula gate
+remains open. See [the focused proof receipt](benchmarks/p256-point-primitive-proofs.json).
 
 ## Exact source correspondence
 
@@ -117,8 +120,10 @@ checks are separate evidence alongside the universal Lean proofs.
    raw operation and derive the exact final coordinates. State the range
    conditions under which the result refines the existing group formula.
 2. **A3b.3 — full point addition:** compose both projective input paths,
-   raw differences and ordered updates; cover the equality and infinity
-   branches actually present in the pinned source.
+   raw differences and ordered updates. The assembly body has no explicit
+   equality or infinity repair branch: state its exceptional-case behavior
+   exactly and prove the nonsingular group-law domain, rather than inserting
+   a branch absent from the source.
 3. **A3b.4 — mixed point addition:** compose the now proved ordinate
    selection with the affine/projective formula and actual selection/zero
    controls, including their fixed-width loads.
@@ -132,3 +137,47 @@ checks are separate evidence alongside the universal Lean proofs.
 These are arithmetic composition tasks. Historical binary/runtime evidence,
 observation interpretation, adaptive recovery and probability/security-model
 claims remain in the separately delegated workstream.
+
+For A3b.2, the next proof target is the following ordered raw computation.
+`M` and `S` denote the proved literal Montgomery multiply and square;
+`A`, `D` and `H` have the exact raw meanings above. These equations are the
+source inventory for the next proof, **not a completed composition theorem**.
+
+```
+z2 = S(z)
+mplus = A(z2,x)
+zy = M(z,y)
+zout = A(zy,zy)
+mminus = D(x,z2)
+m0 = M(mminus,mplus)
+m2 = A(m0,m0)
+m = A(m0,m2)
+y2 = A(y,y)
+s0 = S(y2)
+yfour = S(s0)
+yhalf = H(yfour)
+s = M(x,s0)
+s2 = A(s,s)
+msq = S(m)
+xout = D(msq,s2)
+delta = D(s,xout)
+ytmp = M(delta,m)
+yout = D(ytmp,yhalf)
+```
+
+There are 19 ordered arithmetic operations:
+four multiplies, four squares, two adds, four doubles, four subtracts and
+one halving. Expanding the already proved primitives accounts for 1,310
+arithmetic instructions, excluding the explicit word loads/stores/copies
+which the point-level dataflow proof must also connect. Every `A` requires
+its sum to be below `R+p`, and every `D(a,b)` requires `b ≤ a+p`, before
+replacing it with field arithmetic. These are concrete remaining range
+obligations, not an assumed invariant that all intermediates are canonical.
+
+Reproduce the native arithmetic evidence with
+`python scripts/check_p256_word_arithmetic.py`,
+`python scripts/check_p256_inline_arithmetic.py`,
+`python scripts/check_p256_half_arithmetic.py` and
+`python scripts/check_p256_control_arithmetic.py`.
+The combined universal proof gate is
+`python scripts/check_mathematical_proofs.py --refresh`.

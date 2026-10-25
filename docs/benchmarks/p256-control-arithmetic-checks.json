@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T14:12:52.355249+00:00",
+  "recordedAtUtc": "2026-10-25T14:18:42.173032+00:00",
   "passed": true,
   "scope": "Pure literal subtraction/conditional-negation arithmetic, including all raw ranges.",
   "sourceSha256": {
@@ -10,7 +10,7 @@
     "lean/P256NegProgram.lean": "f417e8276bb27802815501a2e722872e7ebd5e41cd8cf591f55e2baecb3767c5",
     "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
     "scripts/generate_p256_control_programs.py": "f1f595742e18a93ffac681cfc0023e0d0382b397e46c0251b13f6fbefa2b7c34",
-    "scripts/check_p256_control_arithmetic.py": "f3bee67d253b16319b3ca3a1c56b634c48aced29a1b4a7d25140f5bc0e8bce0a",
+    "scripts/check_p256_control_arithmetic.py": "50cf598a0f6747fa89d4a04d5e9a2fb01112474d5eb600737c7fc25679c35ebb",
     ".gitattributes": "681ef5f7490123f5541d61f95ed00f84df26495b994493da8257cda3ef7e3719"
   },
   "programInstructions": 47,

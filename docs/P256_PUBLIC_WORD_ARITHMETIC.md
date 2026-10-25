@@ -8,9 +8,9 @@ schedules and **624 instructions** have complete arithmetic refinement,
 in **424 word-arithmetic endpoints**. The [focused receipt](benchmarks/p256-public-word-proofs.json)
 lists every endpoint, compilation result and current source hash.
 
-The combined audit passes **3,405 exact endpoints** across **1,224 local
-source/audit modules**, with **1,231 current main pins**. The focused receipt
-adds transcription/regeneration inputs for **1,241 hashes**. New targets
+The combined audit passes **3,529 exact endpoints** across **1,257 local
+source/audit modules**, with **1,264 current main pins**. The focused receipt
+adds transcription/regeneration inputs for **1,274 hashes**. New targets
 and all three exact-name axiom queries use `-M 2048` on Lean 4.35.0-rc3;
 retained dependency caps are unchanged. Only `propext`, `Quot.sound` and
 `Classical.choice` occur.
@@ -154,12 +154,13 @@ instruction programs and their layouts without rewriting them. All 4,473
 cases across the five schedules still pass independent unwrapped REDC.
 This finite regression evidence is separate from the universal word proofs.
 
-The next mathematical rounds are **A3b historical point-formula arithmetic**
-and **A3c scalar-window composition**. A3b must retain the actual bounded
-raw integers, including noncanonical intermediates, and state exactly where
-canonical group-formula hypotheses apply. Its first substeps are the two
-19-instruction inline add/double macros and actual ordinate-negation
-selection, followed by complete doubling, full addition and mixed addition.
+**A3b.1 is now closed:** all 107 inline add/double, subtraction, conditional
+ordinate-negation and 257-bit halving instructions have exact raw contracts
+and every-prefix bounds. See [the primitive map](P256_POINT_PRIMITIVES.md).
+Next are **A3b.2–4 point doubling, full addition and mixed addition**, then
+**A3c.1–2 scalar-window tables and iteration**. The point proofs must retain
+actual bounded raw integers, including noncanonical intermediates, and
+derive the exact domain of the canonical group formulas.
 A3c composes real tables, window
 extraction, ordered signed updates and final coordinates. Generic affine/
 Jacobian group mathematics, Booth recoding and Schoof/SEA results are reused.

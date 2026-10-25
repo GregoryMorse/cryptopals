@@ -1,6 +1,23 @@
 # End-to-end proof status
 
-**Mathematics-first checkpoint (2026-10-24).** The focused gate passes
+**Current mathematical checkpoint (2026-10-25).** The current-source
+audit passes **3,529 exact endpoints** across **1,257 local source/audit
+modules**, with all **1,264 main pins** matching and only the three standard
+foundational axioms. All new targets and family axiom queries use 2 GiB.
+M01–M16 and A1–A2 are closed for their documented mathematical domains;
+all five A3a multiplication/square/decoder schedules are closed. A3b.1
+adds 124 endpoints closing all 107 additional point-primitive instructions
+with exact raw semantics and every-prefix bounds.
+
+The five remaining ordered mathematical gates are point doubling, full
+addition, mixed addition, computed scalar-window tables and complete
+scalar iteration. See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
+and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,
+protocol/security refinements and the repository-wide audit remain open.
+The detailed sections below retain dated earlier checkpoints; their old
+remaining-work statements are superseded by that ordered queue.
+
+**Earlier mathematics checkpoint (2026-10-24; superseded above).** The focused gate passes
 1,029 exact axiom queries and Lake freshness across 433 local dependency
 modules; focused targets and the combined query use 2 GiB, with only
 foundational axioms. Its scope covers generalized CRT, finite group and

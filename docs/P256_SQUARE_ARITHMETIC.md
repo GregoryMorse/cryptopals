@@ -97,10 +97,10 @@ Both tails are proved from their actual incoming states.
 
 Every new source/audit target and each exact-name axiom-query batch uses
 `-M 2048` on Lean 4.35.0-rc3. Existing dependency caps are retained. The
-combined freshness and axiom audit passes **3,405 exact endpoints** across
-**1,224 local source/audit modules**, with **1,231 current main pins**.
+combined freshness and axiom audit passes **3,529 exact endpoints** across
+**1,257 local source/audit modules**, with **1,264 current main pins**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. The focused receipt
-also pins source transcription/regeneration, for **1,241 hashes**.
+also pins source transcription/regeneration, for **1,274 hashes**.
 
 ## Regeneration and separate regression evidence
 
@@ -124,10 +124,13 @@ evidence; the general result comes from the exact word theorems.
 A3a.4 is closed separately; all five literal word schedules and their
 624 instructions now have complete arithmetic refinement.
 
-1. **A3b:** compose the literal historical point formulas with the proved
+The five point primitives are closed in A3b.1 with 124 endpoints and all
+107 source instructions; see [their map](P256_POINT_PRIMITIVES.md).
+
+1. **A3b.2–4:** compose the literal historical point formulas with the proved
    word primitives, retaining canonical-entry premises and actual raw
    noncanonical intermediates through all present branches.
-2. **A3c:** compose actual window extraction, tables, ordered signed updates
+2. **A3c.1–2:** compose actual window extraction, tables, ordered signed updates
    and final coordinates with A3b and the existing Booth/window theorems.
 
 Schoof/SEA, generic affine/Jacobian group laws and the completed linear
