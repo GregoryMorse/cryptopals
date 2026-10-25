@@ -1,0 +1,123 @@
+{
+  "recordedAtUtc": "2026-10-25T06:40:33.565710+00:00",
+  "passed": true,
+  "coordinateTests": 72,
+  "ladderCalls": 60,
+  "configuredScans": 8,
+  "routesPerLanguage": 2,
+  "pythonRoutes": [
+    "source-native-power",
+    "source-manual-no-native-pow"
+  ],
+  "csharpRoutes": [
+    "source-native-power",
+    "native-and-manual-filter-replay"
+  ],
+  "inputCases": [
+    {
+      "order": "11",
+      "expected": "173527332646559565669040569905840307859",
+      "start": 2,
+      "factors": [
+        "11"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "107",
+      "expected": "215154098129284057249603159073175023533",
+      "start": 2,
+      "factors": [
+        "107"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "197",
+      "expected": "52396524416597651409496864644031797999",
+      "start": 2,
+      "factors": [
+        "197"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "1621",
+      "expected": "130899696053598384967121774002506011072",
+      "start": 2,
+      "factors": [
+        "1621"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "105143",
+      "expected": "40849869740882110723072970343589825",
+      "start": 2,
+      "factors": [
+        "105143"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "405373",
+      "expected": "180463862953742215773752531127002241311",
+      "start": 2,
+      "factors": [
+        "405373"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "2323367",
+      "expected": "221386548360177329638911329950626002622",
+      "start": 2,
+      "factors": [
+        "2323367"
+      ],
+      "tests": 5,
+      "ladderCalls": 3
+    },
+    {
+      "order": "37220200115549684379403037",
+      "expected": "215088489666258238760691880172832029182",
+      "start": 1000,
+      "factors": [
+        "11",
+        "107",
+        "197",
+        "1621",
+        "105143",
+        "405373",
+        "2323367"
+      ],
+      "tests": 1,
+      "ladderCalls": 9
+    }
+  ],
+  "sourceSha256": {
+    "lean/IntegerCoordinateFilter.lean": "7ca310a51351412f6d9982c5ff0ee7b65fc3a6ca281a71acfdbb548e985eaafb",
+    "lean/ConcreteIntegerCoordinateFilter.lean": "3f1fbc28f794e2913e93fff8624d7e271216858a972dba15c1cd6ee7ffb58734",
+    "Python/Set8/Solution8_60.py": "979cbfff0b563e36eb45c32131ac25835b24e34ec9241207405ec260f80b1767",
+    "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "CSharp/Set8/Solution8_60.cs": "32e3884041ab4ee1f74557015a8f58a5815dc1ffb2f3a30d1ca2e6eb0ba38318",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
+    "scripts/check_filtered_coordinate_routes.py": "2b5b0b8788905fb7a3be02b7cf7efdf289f3d20d708ffcdb57f27545f75a4775"
+  },
+  "vectorsSha256": "18e4a5125d29083465a7fad781d97b9877c885e56c4596a6bc2cc3b4260ffdc2",
+  "assemblySha256": "15dc98f76fb057195c7a70153b96bc9466030bbf67130d8f17dff329d0aa2398",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:03.54",
+  "scope": "Pure finite coordinate filtering and projected arithmetic returns. Both actual source selectors equal the Lean-certified outputs. Python additionally instruments the source's manual/reference calls; C# counts a native/manual arithmetic replay. The seven prime cases take five tests each, the combined case one, with three/nine ladder calls respectively. No exchange, tag, recovery or protocol runs."
+}
