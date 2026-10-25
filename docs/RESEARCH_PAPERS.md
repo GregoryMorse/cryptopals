@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,702 exact endpoints across thirteen scoped mathematical tasks;
+records 2,734 exact endpoints across fourteen scoped mathematical tasks;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3480,6 +3480,13 @@ validated arithmetic budgets preserve the elementary polynomial bound;
 arbitrarily large rejected inputs retain their own width parameter.
 No new paper or distribution assumption is introduced. See
 [the precise signed-input proof map](AFFINE_SIGNED_INPUTS.md).
+M14 adds 32 exact endpoints for manual modular power, the actual reduced
+integer projective updates, complete fixed-width state refinement, final
+manual Fermat power and exact signed scalar guard. It composes the existing
+base/twist geometry for every admitted scalar and signed coordinate.
+Independent affine-group checks exercise both manual and efficient Python/C#
+routes. No distribution hypothesis is involved. See
+[the projective proof map](PROJECTIVE_INTEGER_LADDER.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical
@@ -3649,7 +3656,7 @@ endianness and coordinate conventions explicitly.
 | 57–58 | Modeled exact-order scans/CRT/recovery and deterministic BSGS completion; conditional ideal-tag bounds | Byte/source refinement and actual tag assumption remain explicit |
 | 59 Schoof | Complete automatic manual counter, memoized recurrence/source correspondence, selected prime receipts, CRT/Hasse cardinality and finite scan budgets; all 16 published host executions match independent certificates | Closed under the agreed algorithmic scope. AST/compiler and complete machine bit-cost/resource verification are outside that scope. |
 | 59 SEA | Complete generated Elkies/guarded cached Atkin, exceptional signed target, computed point selection, matching/CRT, finite exact refinement and actual cardinality; both hosts/generators, including zero matching budget, have a zero mathematical failure theorem | Closed under the agreed algorithmic scope: [complete source/proof map](SEA_CONTROLLER.md), [27 arithmetic](benchmarks/sea-controller-core-audit.json) and [41 composed endpoints](benchmarks/sea-fast-controller-audit.json). Published, small and 31-bit parity passes; full repository-generated auditing remains separate. |
-| 60 | Ladder/twist/sign-recovery host routes, actual curve/twist order certificates | End-to-end ladder/oracle/sign/CRT/log refinement and total bounded recovery |
+| 60 | Ladder/twist/sign-recovery host routes and actual curve/twist order certificates; M14 now proves the complete reduced integer ladder and manual power route, exact scalar guard and base/twist geometric composition for all bounded scalars | End-to-end ladder/oracle/sign/CRT/log refinement and total bounded recovery |
 | 61 | Both DSKS host routes. Lean proves the group-valued ECDSA generator change and now certifies the concrete published curve point, nonce, signature arithmetic, changed generator/public key and equality of verification points. For RSA, `Pratt61` kernel-certifies both replacement primes and their complete `p-1` factorizations; separate modules check the exact local logarithms and periods, then prove the copied signature verifies under the literal new exponent/modulus and the literal private exponent roundtrips the message. | Refine Python/C# Pohlig–Hellman and CRT outputs to the checked constants, and bound search/resource failure. The concrete ECDSA and RSA certificates cover the published run; universal host termination remains open. |
 | 62 | Exact 22-dimensional host LLL and checked key/signatures. Lean proves the hidden-number congruence and source-basis combination containing the nonce-bias vector with sentinels `-d,q`; source LLL initialization/update invariants, total reduced output, rational representations and complete default untraced reducer/checker bit work are now proved. The stated elementary model gives an explicit degree-eleven bound. | Quantitative actual-output quality, attained squared successive minima over real radii, volume and input-determinant bounds are now proved. General checked-trace and exact array/receipt composition are now proved; the full published numerical decision certificate remains, followed by a justified wider extraction domain, the actual 20-signature/host-array input bridge and exhaustion accounting. The stronger all-vector gap is impossible in rank 22; the meaningful first-vector direction gap is also proved false for the fixed target. Existence of the short vector alone does not imply LLL returns it as a row. See [the precise mathematical scope](LLL_QUALITY.md). |
 | 63 | Manual GCM and full factorization/candidate routes; detailed field proofs and deterministic chosen-pair uniqueness. Both hosts now check canonical monic irreducible factors, positive multiplicities, and full reconstruction; Lean proves that such a certified list contains the true key in a two-word linear factor. | Complete factor/search resource budget and literal host validator/packing/control-flow refinement |
