@@ -1,9 +1,9 @@
 # Exact table lookup and scalar word windows
 
-Checkpoint: 2026-10-25. A3c.1b has **86 directly compiled endpoints in
+Checkpoint: 2026-10-26. A3c.1b has **86 directly compiled endpoints in
 13 modules**, using Lean 4.35.0-rc3 with `-M2048` and no diagnostics.
-The combined freshness/axiom audit passes **4,235 exact endpoints** across
-**1,861 local source/audit modules** with all **1,868 main source pins**
+The combined freshness/axiom audit passes **4,292 exact endpoints** across
+**1,875 local source/audit modules** with all **1,882 main source pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; the original
 three family queries pass at `-M2048`. **A3c.1b is closed for its stated
 arithmetic/group domains.** All four manual/reference Python/C# routes

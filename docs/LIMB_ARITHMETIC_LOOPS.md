@@ -1,11 +1,11 @@
 # Word arithmetic, ordered carry loops and the subtraction interval
 
-Checkpoint: 2026-10-25. This is pure mathematical task M12 in
+Checkpoint: 2026-10-26. This is pure mathematical task M12 in
 [the ordered queue](MATHEMATICAL_GAPS.md), the arithmetic part of mixed
 parent row 37. There are **55 new exact endpoints** in five modules.
 Every source compiles without diagnostics under Lean 4.35.0-rc3 with
-`-M 2048`. The combined freshness and exact-name axiom audit passes **4,235 endpoints**
-across **1861 local modules**; all **1868 pinned input hashes** match.
+`-M 2048`. The combined freshness and exact-name axiom audit passes **4,292 endpoints**
+across **1875 local modules**; all **1882 pinned input hashes** match.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every new
 source/audit target and its relevant query family use `-M 2048`; retained
 dependency caps are unchanged.

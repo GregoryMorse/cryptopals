@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T22:48:39.413590+00:00",
+  "recordedAtUtc": "2026-10-25T23:37:21.477565+00:00",
   "passed": true,
   "status": "M07.4a-M07.4b-M07.4c.1-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -25,8 +25,8 @@
   },
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
-  "combinedMathematicalEndpoints": 4235,
-  "localDependencyModules": 1861,
+  "combinedMathematicalEndpoints": 4292,
+  "localDependencyModules": 1875,
   "axiomQueryStrategy": "dependency-family-batches",
   "axiomQueryBatches": [
     {
@@ -153,6 +153,13 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "JacobianReductionModes",
+        "JacobianPrefixGroup",
+        "JacobianInfinityNormalization",
+        "JacobianScalarBits",
+        "JacobianScalarSource",
+        "JacobianScalarAPI",
+        "JacobianScalarWork",
         "P256CurveParameters",
         "IntegerJacobianScalar",
         "P256OrderPrime",
@@ -422,10 +429,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 3071,
+      "theorems": 3128,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "07d012d36354a73420d082296340924a11f225c484aefa84f8ec8b1aa746dbf7"
+      "querySourceSha256": "b968dfdd3c767f2a8f72da1186886fec80de33e136b29e7fb98dd7b05e70f7af"
     },
     {
       "name": "NumericalLll",
@@ -1955,10 +1962,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "7c1939ab9bf875c0e6e7e7256e1a99b055fd4ea1754c90e0eaf96caba77ddd9a",
+    "lean/lakefile.toml": "bc0d2cf1fcb73115eba671f516a7723ecde5d37198809e235e47719523422129",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "6995a6ed6eb8052cd7426cb2a21afb0887360d5cc659897bbd49d83190ace733",
+    "scripts/check_mathematical_proofs.py": "e9c93099b26da51984a1834c299ba8e2f981503217e63c6069ceb7d14e9c974e",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3074,7 +3081,21 @@
     "lean/P256CurveCardinality.lean": "3744adae3f0890b5f3df7e11b269f8f8980266b5286688fd3ac9a8af014b8d71",
     "lean/AuditP256CurveCardinality.lean": "e401a948e21de844b949911d02bbbc115b45b95dc395c0c1d90fc5618aad369f",
     "lean/P256PublicConcrete.lean": "77427bea5ce9b405ba8aa633405fa34da7e5e352adc77e5e54160ef3e66e17d2",
-    "lean/AuditP256PublicConcrete.lean": "17e366ea56f21092eeb52a49195a15b6f0b7ab4e6cbd16e09ca07b1074645151"
+    "lean/AuditP256PublicConcrete.lean": "17e366ea56f21092eeb52a49195a15b6f0b7ab4e6cbd16e09ca07b1074645151",
+    "lean/JacobianReductionModes.lean": "bc1b2d529388a501fc906d5b96123c2bb81e8c6ae1019344474b7fd3b63864f4",
+    "lean/AuditJacobianReductionModes.lean": "660dc4e42fb8e0a6c8110d9ebb07316f290752d81ce191fa608054ccdc788ad5",
+    "lean/JacobianPrefixGroup.lean": "12c542008da77a35b218554a5ee1649f96b3036dda64df0ab84ecb7797f02705",
+    "lean/AuditJacobianPrefixGroup.lean": "50c09999041593bb4a834d021d1183e39d24e81358326fc51d86d998ec9aa2a0",
+    "lean/JacobianInfinityNormalization.lean": "0b8f28d0b0244c66129012ae182bc17fac6ca7c00b62b5631cdd28517bd55207",
+    "lean/AuditJacobianInfinityNormalization.lean": "94a4a4dc17653dcc51e15069d8c1c3ee88dc41459df6166e1778a362e957e9f2",
+    "lean/JacobianScalarBits.lean": "505e1157cf75fae99d5af6f8e1fcc3f7bf06345ef46732d0f6ebcbce24e49c22",
+    "lean/AuditJacobianScalarBits.lean": "d8c4a99202c2969a89b9180e24fb40b0f7cebc829c3bf503190165c87705849a",
+    "lean/JacobianScalarSource.lean": "b849f5cc8c95033d267b77bdad25702751d5a69fa8a52d72183e62c45f9677c8",
+    "lean/AuditJacobianScalarSource.lean": "607ec3954decbe4907c63c1b25507b33b993921ef98e087c1a8033a7c7eed5cd",
+    "lean/JacobianScalarAPI.lean": "f4661001e11ee00e6babdd299f223cc8b93dfd0a4ea1efe1e7f73cef45c8c6fe",
+    "lean/AuditJacobianScalarAPI.lean": "8540e1294d7ecbb679dc1cc48ea275f643301a9e91dccdd19be3e41935904046",
+    "lean/JacobianScalarWork.lean": "745799cc0676e63e5a64c1ed3d16d903d357e572fa298cde6e7ce8715602e4c2",
+    "lean/AuditJacobianScalarWork.lean": "317d45e6835936e176ad00096038e081d7ccff8642144d9e74fc0ee229f6796b"
   },
   "scope": "Actual Yun initial state, word unit guards, omitted units, manual exact divisions, multiplicity increments and derived invariant preservation; source loop equals the proved polynomial Yun loop. Pairwise coprime emitted layers and coprimality to the terminal residual square. Indexed odd-coefficient Boolean check and indexed even-coefficient inverse-Frobenius root list are exact; the check always accepts a computed terminal remainder. Smaller canonical monic recursive input, full inseparable recursion, multiplicity doubling, manual stable multiplicity sort, exact product and positive square-free pairwise-coprime output. Total Yun rounds are at most 2*n; root depth is bounded by degree bit length; layer count is at most n; coefficient-count weight equals degree; complete manual-sort comparisons are at most 2*n^2. Yun recurrence budgets are at most 3*n+1 gcds and 5*n+1 divisions. Computed layers feed optimized cached DDF and source EDF, yielding exact irreducible pairwise-coprime factors with multiplicities traced to their actual source layers. Domain: nonzero canonical monic inputs. Public zero/constant/normalization wrappers, final factor key/ordering, postcondition checker composition and protocol behavior remain separate. Budgets count manual operations, not native library runtimes."
 }

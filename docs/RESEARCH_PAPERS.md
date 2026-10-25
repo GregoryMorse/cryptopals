@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,235 exact endpoints covering eighteen closed mathematical tasks
+records 4,292 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -25,6 +25,11 @@ see [the final mathematical map](P256_SCALAR_GROUP.md).
 A4 adds 99 endpoints for the actual standard P-256 cardinality and
 all-point annihilator via exact recursive Lucas, generator-prefix and
 Hasse/Lagrange certificates; see [the curve-order map](P256_CURVE_ORDER.md).
+A5 adds 57 arithmetic endpoints for arbitrary-start reduced Jacobian
+prefix APIs, exact Python/C# coordinate equality, complete signed guards
+and counted outer-loop calls; see [the API map](JACOBIAN_SCALAR_API.md).
+This extends the source/arithmetic boundary and introduces no new paper
+or population assumption.
 These deterministic results add no cryptographic distribution law.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true

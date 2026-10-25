@@ -1,10 +1,10 @@
 # Zero-aware batch inversion and Jacobian decoding
 
-Checkpoint: 2026-10-25. This closes mathematical subgates **M15a and M15b**
+Checkpoint: 2026-10-26. This closes mathematical subgates **M15a and M15b**
 with **46 exact endpoints** in four modules. Every new source compiles
 without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined audit passes **4,235 exact endpoints** over **1,861 local
-modules**, with all **1,868 pinned inputs** current. Only `propext`,
+The combined audit passes **4,292 exact endpoints** over **1,875 local
+modules**, with all **1,882 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Each new source/audit target
 and exact query use `-M 2048`; retained dependency caps are unchanged.
 

@@ -1,6 +1,6 @@
 # Public P-256 multiplier and decoder: complete arithmetic refinement
 
-Checkpoint: 2026-10-25. **A3a.4 closes 128 exact Lean endpoints** for all
+Checkpoint: 2026-10-26. **A3a.4 closes 128 exact Lean endpoints** for all
 162 public multiplication and 60 decoder instructions. Together with the
 [arithmetic core](P256_WORD_ARITHMETIC.md), [internal multiplier](P256_INTERNAL_MULTIPLIER.md)
 and [optimized squares](P256_SQUARE_ARITHMETIC.md), all five pinned word
@@ -8,8 +8,8 @@ schedules and **624 instructions** have complete arithmetic refinement,
 in **424 word-arithmetic endpoints**. The [focused receipt](benchmarks/p256-public-word-proofs.json)
 lists every endpoint, compilation result and current source hash.
 
-The combined audit passes **4,235 exact endpoints** across **1,861 local
-source/audit modules**, with **1,868 current main pins**. The focused receipt
+The combined audit passes **4,292 exact endpoints** across **1,875 local
+source/audit modules**, with **1,882 current main pins**. The focused receipt
 adds transcription/regeneration inputs for **1,878 hashes**. New targets
 and the original three exact-name axiom queries use `-M 2048` on Lean 4.35.0-rc3;
 retained dependency caps are unchanged. Only `propext`, `Quot.sound` and

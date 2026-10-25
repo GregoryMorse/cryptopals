@@ -1,6 +1,6 @@
 # Literal P-256 internal multiplier: complete arithmetic refinement
 
-Checkpoint: 2026-10-25. **A3a.2 closes 84 mathematical endpoints** for every
+Checkpoint: 2026-10-26. **A3a.2 closes 84 mathematical endpoints** for every
 instruction of the internal multiplier in the pinned Go 1.8.1 source.
 This extends the [92-endpoint word-arithmetic core](P256_WORD_ARITHMETIC.md).
 The [focused receipt](benchmarks/p256-internal-multiplier-proofs.json)
@@ -89,8 +89,8 @@ actual source state, rather than assumed as an accepted trace.
 | **Total** | **84** | **Pure deterministic arithmetic.** |
 
 Each source/audit target and dependency-family axiom query uses `-M 2048`.
-The completed combined audit passes **4,235 exact endpoints** across
-**1,861 local source/audit modules**, with all **1,868 main input hashes**
+The completed combined audit passes **4,292 exact endpoints** across
+**1,875 local source/audit modules**, with all **1,882 main input hashes**
 matching and only standard axioms. The focused receipt additionally pins
 the source transcription and regeneration inputs, for **1,878 hashes**.
 

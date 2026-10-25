@@ -1,10 +1,10 @@
 # Euclid coefficient growth and affine arithmetic bit work
 
-Checkpoint: 2026-10-25. This quantitative extension of M13 adds **68 exact
+Checkpoint: 2026-10-26. This quantitative extension of M13 adds **68 exact
 endpoints** in nine modules. It reuses the [83 functional affine
 endpoints](AFFINE_GROUP_ARITHMETIC.md). Every new source compiles without
 diagnostics on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes
-**4,235 exact endpoints** across **1861 local modules**; all **1,868 pinned
+**4,292 exact endpoints** across **1875 local modules**; all **1,882 pinned
 input hashes** match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new source/audit target
 and family query use `-M 2048`; retained dependency caps are unchanged.

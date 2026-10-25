@@ -1,6 +1,6 @@
 # Both optimized P-256 squares: complete arithmetic refinement
 
-Checkpoint: 2026-10-25. **A3a.3 closes 120 exact Lean endpoints** for both
+Checkpoint: 2026-10-26. **A3a.3 closes 120 exact Lean endpoints** for both
 optimized square routines in the pinned Go 1.8.1 word source. This extends
 the [92-endpoint arithmetic core](P256_WORD_ARITHMETIC.md) and reuses the
 [complete internal multiplier's](P256_INTERNAL_MULTIPLIER.md) proved folds
@@ -97,8 +97,8 @@ Both tails are proved from their actual incoming states.
 
 Every new source/audit target and each exact-name axiom-query batch uses
 `-M 2048` on Lean 4.35.0-rc3. Existing dependency caps are retained. The
-combined freshness and axiom audit passes **4,235 exact endpoints** across
-**1,861 local source/audit modules**, with **1,868 current main pins**.
+combined freshness and axiom audit passes **4,292 exact endpoints** across
+**1,875 local source/audit modules**, with **1,882 current main pins**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. The focused receipt
 also pins source transcription/regeneration, for **1,878 hashes**.
 

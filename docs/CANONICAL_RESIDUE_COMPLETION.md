@@ -1,9 +1,9 @@
 # Canonical point signs, signed CRT and complete bounded completion
 
-Checkpoint: 2026-10-25. This closes the mathematical **A2** round with
+Checkpoint: 2026-10-26. This closes the mathematical **A2** round with
 **91 exact endpoints** in eight modules. Each source compiles without
 diagnostics on Lean 4.35.0-rc3 at `-M 2048`. The combined audit passes
-**4,235 exact endpoints** over **1,861 local modules**, with **1,868 current
+**4,292 exact endpoints** over **1,875 local modules**, with **1,882 current
 pinned inputs**. Only `propext`, `Quot.sound` and `Classical.choice` occur.
 This gate's source/audit targets and exact queries uses `-M 2048`; retained
 dependency caps are unchanged. See [the A2 receipt](benchmarks/residue-completion-proofs.json)

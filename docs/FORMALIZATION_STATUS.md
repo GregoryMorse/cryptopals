@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-25).** The current-source
-audit passes **4,235 exact endpoints** across **1,861 local source/audit
-modules**, with all **1,868 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-26).** The current-source
+audit passes **4,292 exact endpoints** across **1,875 local source/audit
+modules**, with all **1,882 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -31,6 +31,9 @@ and its two legacy consumers use the documented 4 GiB exception.
 
 A3c.2b closes the final scoped mathematical substep in 79 endpoints: the complete
 scalar group theorem and manual public byte normalization; see [its map](P256_SCALAR_GROUP.md).
+A5 adds 57 endpoints for arbitrary-start Jacobian prefix APIs, exact
+cross-language coordinates, signed guards and outer-loop call counts;
+all seven modules use 2 GiB. See [the API map](JACOBIAN_SCALAR_API.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,
 protocol/security refinements and the repository-wide audit remain open.

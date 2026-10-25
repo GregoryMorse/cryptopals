@@ -1,11 +1,11 @@
 # Configured bounded group tables and coordinate lifting
 
-Checkpoint: 2026-10-25. This is the pure mathematical endpoint M11 in
+Checkpoint: 2026-10-26. This is the pure mathematical endpoint M11 in
 [the ordered queue](MATHEMATICAL_GAPS.md), part of mixed parent row 35.
 There are **122 new exact endpoints** in thirteen modules. Every source
 compiles without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined freshness and exact-name axiom audit passes **4,235 endpoints**
-across **1861 local modules**; all **1868 pinned input hashes** match.
+The combined freshness and exact-name axiom audit passes **4,292 endpoints**
+across **1875 local modules**; all **1882 pinned input hashes** match.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every new
 source/audit target and its relevant query family use `-M 2048`; retained
 dependency caps are unchanged.

@@ -1,6 +1,6 @@
 # Historical P-256 word arithmetic: complete core and literal schedules
 
-Checkpoint: 2026-10-25. This is the pure mathematics part of A3a in the
+Checkpoint: 2026-10-26. This is the pure mathematics part of A3a in the
 [mathematical queue](MATHEMATICAL_GAPS.md). It does not close parent row 37.
 The normalized manual algorithm has **92 exact Lean endpoints** in eleven
 modules. A3a.2 additionally closes the complete 156-instruction internal
@@ -69,8 +69,8 @@ identity and both complete optimized register schedules are proved in A3a.3.
 
 All modules and their `Audit...` counterparts are registered. Every endpoint
 is included by name in `scripts/check_mathematical_proofs.py`.
-The completed combined audit passes **4,235 exact mathematical endpoints**
-across **1,861 local source/audit modules**, with all **1,868 input pins**
+The completed combined audit passes **4,292 exact mathematical endpoints**
+across **1,875 local source/audit modules**, with all **1,882 input pins**
 matching. Every new endpoint has only standard axiom dependencies.
 
 | Module | Endpoints | Mathematical result |

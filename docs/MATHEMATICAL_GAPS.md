@@ -1,11 +1,21 @@
 # Mathematics-first work queue
 
-Checkpoint: 2026-10-25. This is a decomposition of the existing
+Checkpoint: 2026-10-26. This is a decomposition of the existing
 [remaining-gap queue](REMAINING_GAPS.md), not a new claim that every parent
 row is a missing mathematical theorem. Per the current instruction, this
 workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
+
+The identified pure-mathematics queue is closed for its explicitly stated
+domains: M01–M16, A1–A2, all A3 arithmetic/composition substeps, A4 standard
+curve cardinality, and A5 general Jacobian scalar APIs. The latest gap was
+the arbitrary-start API contract; its 57 endpoints remove a starting-point
+subgroup restriction and prove exact cross-language coordinates, guards
+and outer-loop call counts. See [the A5 proof map](JACOBIAN_SCALAR_API.md).
+This does not assert an unconditional result where a named distribution,
+separation or geometric-domain hypothesis remains explicit. The delegation
+list at the end identifies the remaining mixed parent obligations.
 
 The original **twelve scoped mathematical tasks remain closed**. A follow-on
 audit extracted **M13: affine group arithmetic** from mixed row 35’s native
@@ -108,6 +118,14 @@ scalar theorem now derives its order/period premise. The default cap
 stays 2 GiB; the two legacy Hasse consumers and the separate twelve-
 endpoint Hasse query use 4 GiB after measured 2 GiB exhaustion. See
 [the exact curve-order map](P256_CURVE_ORDER.md). No parent row is added.
+
+**A5 closes another 57 pure-mathematics endpoints:** arbitrary-start
+`2^width * Q + scalar * P`, the actual descending bit fold, exact agreement
+of both fourth-power choices, C# infinity normalization, signed guard and
+rejection iff, canonical accepted output, exact language equality and
+counted outer-loop calls. All seven modules use 2 GiB. Four independent
+arithmetic routes pass 10,488 prefixes, including 4,898 outside-subgroup
+starts and 18 guards per language. See [the API map](JACOBIAN_SCALAR_API.md).
 
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
@@ -296,9 +314,10 @@ are complete and exact through manual Euclid. The actual counted loop
 includes the final doubling. A native guard-order inconsistency found
 by the checks is corrected in Python/C#. See [its proof map](AFFINE_GROUP_ARITHMETIC.md).
 
-The original scoped mathematics queue is closed, with the arithmetic
-composition extensions recorded below. The next open math round is A3b,
-then A3c. Native execution, SHA/fault predicates, protocols,
+The original scoped mathematics queue and the A3–A5 arithmetic
+composition extensions recorded below are closed for their stated
+domains. No further unclosed pure-mathematics round is currently identified
+in this decomposition. Native execution, SHA/fault predicates, protocols,
 distribution hypotheses and operational failure composition remain in the
 parent ledger for the separately delegated workstream. Its open count is
 not reduced merely because a mathematical subgate closes.
@@ -336,8 +355,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1861-local-module**
-freshness check and **4,235-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1875-local-module**
+freshness check and **4,292-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -450,7 +469,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1868 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1882 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried
@@ -516,6 +535,7 @@ Keep those arithmetic model bridges separate from protocol/security work.
 | **A3c.2a closed: 115 endpoints** | The standalone 24-instruction correction-free sign and 44-instruction copy compose with all ten actual caller calls, the complete tested scalar loop, every raw point/callee prefix and exact successful return. Integer API rejection iff, scalar zero, OR flag/history and the 557,180 modeled instruction budget are proved. | [Exact raw scalar map](P256_RAW_SCALAR.md). No canonicality, curve, safe-range or successful-run premise is supplied. Four host routes and the caller interpreter agree at all 65,280 retained points. Computed-domain group correctness is closed by [A3c.2b](P256_SCALAR_GROUP.md). |
 | **A3c.2b closed: 79 endpoints** | Actual 52-window source-order recoding, computed local table/step checks, every selected group prefix, scalar-zero/infinity bypasses and complete integer/word/API group result. Manual public bit/byte reduction equals the efficient route and composes with an explicit point-annihilator premise. | [Exact final group map](P256_SCALAR_GROUP.md). The checker is sufficient, not an iff for final correctness. Historical binary provenance, native ABI, observations, recovery and probability stay in delegated parent rows. |
 | **A4 closed: 99 endpoints** | Proved the actual standard P-256 cardinality, exact generator/nonzero-point orders and every point's annihilator from complete recursive Lucas, exact Jacobian-prefix and Hasse/Lagrange proofs. The concrete public-scalar theorem has no supplied order or period premise. | [Exact curve-order map](P256_CURVE_ORDER.md). Historical raw range/geometry checks remain explicit; generic Schoof/SEA discovery stays independently closed. Default 2 GiB, with documented 4 GiB Hasse consumers/query. |
+| **A5 closed: 57 endpoints** | Both complete reduced Jacobian prefix APIs compute `2^width * Q + scalar * P` for arbitrary starting group point `Q`. Descending source bits, reduction choices, infinity normalization, exact raw language equality, signed guards, rejection iff, zero width and outer-loop call counts compose. | [Exact API proof map](JACOBIAN_SCALAR_API.md). Seven modules at 2 GiB; 10,488 arithmetic checks across four routes include 4,898 starts outside the base subgroup. Group interpretation retains prime-field and valid-point preconditions. |
 
 A3a.1 supplies the pinned source inventory and Python word-arithmetic
 interpreter; A3a.2 proves the complete internal multiplier source bridge.
