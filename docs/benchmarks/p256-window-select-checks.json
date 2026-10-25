@@ -1,7 +1,8 @@
 {
-  "checkedAt": "2026-10-25T19:13:00.347821+00:00",
+  "checkedAt": "2026-10-25T19:24:23.418820+00:00",
   "passed": true,
   "sourceSha256": {
+    ".gitattributes": "4f2eab781717c3069a11351d9ed07769acfb410d07510da05a0b9c42cb21ac22",
     "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
     "data/research/go181/p256_amd64.go": "3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068",
     "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
@@ -10,7 +11,7 @@
     "Python/Set8/p256_window_table.py": "9c650bb8282cd2374a4ce13d232389c996c1b1506c64b72f24238dfd26156ae0",
     "CSharp/Set8/P256WindowSelect.cs": "259a6a34c9e41392bf827fe4231508669f9a5b9b75b2e721d37471af8fb2715f",
     "scripts/generate_p256_window_select.py": "2d834fa9a1aff034c40a6f865d4287560cda03a75736edc7667338f385cb51f1",
-    "scripts/check_p256_window_select.py": "44e5758ba0fe92b5e236c68996b5f7dd513dffae2ddf7281b63880f6277a557d",
+    "scripts/check_p256_window_select.py": "1dac2afbfb1662903ea51e7a318a068a2b1aabbe653332df4326e2083d23610d",
     "lean/P256SelectProgram.lean": "591252e7faf62d3b257d5688bf3da497cd28c691766e309fc704ae55d6b1b27d"
   },
   "inputSha256": "b6f1c6d84e2d124fbb53d3f26e786a60195d032fb9bd1ab5ecd19b210693a71c",

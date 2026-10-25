@@ -1,9 +1,9 @@
 {
-  "recordedAtUtc": "2026-10-25T18:24:56.443612+00:00",
+  "recordedAtUtc": "2026-10-25T19:23:17.869787+00:00",
   "passed": true,
   "scope": "Pure full-add arithmetic, vector copies and geometry; no protocol or native ABI claim.",
   "sourceSha256": {
-    ".gitattributes": "2f1dd081e6a0ac0619479a851504c770e5626ba2a89fb0ff2d8067400df1a00f",
+    ".gitattributes": "4f2eab781717c3069a11351d9ed07769acfb410d07510da05a0b9c42cb21ac22",
     "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
     "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
     "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",

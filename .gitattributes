@@ -16,6 +16,7 @@ data/research/go181/p256-field-primality.json text eol=lf
 data/research/go181/point-add.json text eol=lf
 data/research/go181/point-mixed.json text eol=lf
 data/research/go181/window-table.json text eol=lf
+data/research/go181/window-select.json text eol=lf
 
 ###############################################################################
 # Set default behavior for command prompt diff.

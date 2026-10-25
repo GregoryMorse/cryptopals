@@ -19,6 +19,7 @@ from Python.Set8 import p256_window_select as host  # noqa: E402
 from Python.Set8 import p256_window_table as table_host  # noqa: E402
 
 SOURCES = (
+    ".gitattributes",
     "data/research/go181/p256_asm_amd64.s",
     "data/research/go181/p256_amd64.go",
     "data/research/go181/LICENSE",
