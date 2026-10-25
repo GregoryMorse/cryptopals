@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T04:40:54.689921+00:00",
+  "recordedAtUtc": "2026-10-25T05:12:03.088580+00:00",
   "passed": true,
   "status": "M09-mathematical-endpoint-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -81,8 +81,8 @@
     "HighestPivotPairedSelector": 17,
     "HighestPivotOutput": 9
   },
-  "combinedMathematicalEndpoints": 2734,
-  "localDependencyModules": 1024,
+  "combinedMathematicalEndpoints": 2780,
+  "localDependencyModules": 1033,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -211,6 +211,10 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "ZeroAwareBatchInverse",
+        "ZeroAwareBatchInverseWork",
+        "IntegerBatchInverse",
+        "JacobianBatchDecode",
         "ManualModularPower",
         "ProjectiveIntegerLadder",
         "ConcreteProjectiveIntegerLadder",
@@ -268,10 +272,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1582,
+      "theorems": 1628,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "8cbd943685b10887507e7593924685bb09ef061413505a109c1c2283b5ed17df"
+      "querySourceSha256": "88175d5c29f56a8d4129847d41a3d1de12e329109038fd254c755bf8d7a170e9"
     },
     {
       "name": "NumericalLll",
@@ -3500,10 +3504,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "51f4c4254547fa817d9e0816ce317f7efa8feccc136599e4da24545db6633f5e",
+    "lean/lakefile.toml": "e4e91578ed1ec687b187c83a737aab4bbcfa950527f8ec61664b2dfd9cf8e05f",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "0f46c77880010aa79183c19eecc0c4c4815189c0faed37cc58d9380818d042b8",
+    "scripts/check_mathematical_proofs.py": "8722ed0e6ec980bdef1b90c07d2d576e7cc87c1e45c4f3bc9c4363b130a248dd",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"

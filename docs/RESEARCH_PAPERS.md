@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,734 exact endpoints across fourteen scoped mathematical tasks;
+records 2,780 exact endpoints covering fourteen closed mathematical tasks and completed M15a/b;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3487,6 +3487,12 @@ base/twist geometry for every admitted scalar and signed coordinate.
 Independent affine-group checks exercise both manual and efficient Python/C#
 routes. No distribution hypothesis is involved. See
 [the projective proof map](PROJECTIVE_INTEGER_LADDER.md).
+M15a/b add 46 exact endpoints for zero-aware computed batch inversion,
+prefix/reverse invariants, exact field-operation counts, reduced integer
+manual-Euclid execution and affine/shifted-scaled coordinate decoders.
+Empty/all-zero inputs, lengths, order and infinity markers are covered.
+Python/C# arithmetic checks pass 3,862 batches and 17,360 entries. M15c
+mixed updates/windows remain open. See [the batch proof map](JACOBIAN_BATCH_ARITHMETIC.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical
