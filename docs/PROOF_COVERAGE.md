@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **3,942 exact endpoints**
-across **1396 local source/audit modules**, with all **1403 pinned inputs**
+The current mathematics-first checkpoint passes **4,057 exact endpoints**
+across **1434 local source/audit modules**, with all **1441 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -71,6 +71,8 @@ A3c.1a also closes the complete computed table in 88 endpoints; see
 [the table map](P256_WINDOW_TABLE.md).
 A3c.1b adds 86 audited endpoints for literal lookup and word windows; see
 [the selection map](P256_WINDOW_SELECTION.md).
+A3c.2a adds 115 audited endpoints for standalone controls and the complete
+raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md).
 Point/window composition remains open; see
 [the word map](P256_WORD_ARITHMETIC.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because

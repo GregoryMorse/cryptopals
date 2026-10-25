@@ -1,9 +1,11 @@
-# Five-bit scalar mathematics: two steps closed, two remaining
+# Five-bit scalar mathematics: three steps closed, one remaining
 
 Checkpoint: 2026-10-25. This decomposes the two existing mathematical gates
-A3c.1–2. **A3c.1a is closed with 88 audited endpoints** and **A3c.1b
-with 86**; A3c.2a–b remain open. See [the table map](P256_WINDOW_TABLE.md)
-and [the lookup/window map](P256_WINDOW_SELECTION.md).
+A3c.1–2. **A3c.1a is closed with 88 audited endpoints**, **A3c.1b with
+86** and **A3c.2a with 115**. Only A3c.2b remains open. See
+[the table map](P256_WINDOW_TABLE.md),
+[the lookup/window map](P256_WINDOW_SELECTION.md) and
+[the complete raw caller map](P256_RAW_SCALAR.md).
 This plan adds no parent challenge rows. The target is the historical
 **five-bit variable-point `p256ScalarMult` program**, including its computed
 raw table and actual caller controls. The preceding mixed-addition theorem
@@ -73,30 +75,38 @@ window. All accesses, unsigned Booth results, magnitude/sign bounds
 and the omitted zero top sign are proved. Go shift-by-64 zero and the
 manual C# offset-zero guard are handled explicitly.
 
-## A3c.2a: standalone sign/move programs and complete raw controller
+## A3c.2a closed: standalone controls and complete raw caller
 
-Prove the actual standalone `p256NegCond`. It computes four-word `p-y`
-with wraparound and **does not contain the correction sequence** of the
-28-instruction mixed-input negation. Its exact raw function, prefix bounds,
-full-width sign test and field-correctness range must be proved separately.
-Do not substitute the corrected mixed-input routine.
+All exit gates pass in **115 audited endpoints**; see
+[the complete raw proof map](P256_RAW_SCALAR.md). The actual standalone
+24-instruction `p256NegCond` retains its correction-free four-word
+subtraction, full-width condition, latched flag and in-place stores.
+Its exact field-validity condition is sign zero or `y ≤ p`; the wrapped
+branch decodes to `1-decode(y)`. The mixed-input corrected routine is
+kept distinct. The 44-instruction conditional copy includes every fused
+memory operand, its low-32-bit condition and all six output stores.
 
-Prove `p256MovCond` and its six output stores. Its `MOVQ` input is followed
-by `PSHUFD $0`, so the selection depends on the low 32-bit lane. Establish
-the caller's actual bounded control values and their exact branch meaning.
+The extracted ten-call point-register program derives every read from
+the running point and proves arbitrary old temporary contents irrelevant.
+The actual computed table, top lookup, tested fifty-step index loop and
+separate low window compose to exact bounded raw return on all accepted
+inputs. Scalar zero, input rejection iff, every caller/callee prefix,
+control width and exact OR history are proved. The final low step leaves
+the `zero` variable unchanged, exactly as in the source.
 
-Compose the complete raw scalar controller: initial top lookup; fifty
-loop iterations; the final low window; all sign changes and point updates;
-both conditional copies; and the actual `zero |= sel` updates. After the
-initial lookup this is **255 doublings, 51 full additions, 51 negations and
-102 conditional moves**, with **52 table lookups** overall. These counts
-exclude the separately charged table-construction work.
-
-Exit gate: for every bounded input point and accepted scalar, the complete
-source-shaped computation terminates with its exact bounded raw output,
-including scalar zero. Derive all word, table, counter and flag bounds.
+After precomputation there are **255 doublings, 51 full additions,
+51 negations, 102 conditional moves and 52 lookups**. Including the
+table, the established point/control model takes **557,180 instructions**
+and **192 separate caller word copies**, with its ABI/bookkeeping
+exclusions stated. Four host routes and the extracted caller/control
+interpreter agree at all 65,280 retained points in 128 complete runs.
 
 ## A3c.2b: actual scalar group result and derived validity domain
+
+The public wrapper's `p256GetScalar` reduces a byte scalar modulo the group
+order before the internal call. Keep that interface distinct from the raw
+API's full 256-bit domain, and compose the reduction when stating a public
+wrapper group result.
 
 Prove the `zero` flag means that every magnitude read so far is zero;
 its bitwise-OR update has the required nonzero meaning and remains within

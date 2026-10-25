@@ -69,8 +69,8 @@ identity and both complete optimized register schedules are proved in A3a.3.
 
 All modules and their `Audit...` counterparts are registered. Every endpoint
 is included by name in `scripts/check_mathematical_proofs.py`.
-The completed combined audit passes **3,942 exact mathematical endpoints**
-across **1,396 local source/audit modules**, with all **1,403 input pins**
+The completed combined audit passes **4,057 exact mathematical endpoints**
+across **1,434 local source/audit modules**, with all **1,441 input pins**
 matching. Every new endpoint has only standard axiom dependencies.
 
 | Module | Endpoints | Mathematical result |
@@ -163,7 +163,9 @@ Mixed addition is also closed with
 A3c.1a also closes the complete computed table in 88 endpoints; see
 [the table map](P256_WINDOW_TABLE.md).
 A3c.1b adds 86 audited endpoints for literal lookup and word windows; see
-[the selection map](P256_WINDOW_SELECTION.md). The remaining composition
+[the selection map](P256_WINDOW_SELECTION.md).
+A3c.2a adds 115 audited endpoints for standalone controls and the complete
+raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md). The remaining composition
 steps add no parent queue rows.
 
 1. **A3c.1–2 — Historical scalar-window arithmetic.** Compose table construction,

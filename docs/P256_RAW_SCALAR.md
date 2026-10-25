@@ -2,9 +2,12 @@
 
 Checkpoint: 2026-10-25. A3c.2a has **115 directly compiled endpoints in
 19 modules**, using Lean 4.35.0-rc3 with `-M2048` and no diagnostics.
-The combined freshness/axiom audit and independent host checks are pending
-at this source checkpoint. The mathematical source bodies are complete;
-closure is recorded after both checks pass.
+The combined freshness/axiom audit passes **4,057 exact endpoints** across
+**1,434 local source/audit modules**, with all **1,441 main source pins**
+matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; all
+three family queries use `-M2048`. **A3c.2a is closed for its documented
+bounded raw-input domain.** See the
+[focused proof receipt](benchmarks/p256-raw-scalar-proofs.json).
 
 The [scalar plan](P256_SCALAR_COMPOSITION_PLAN.md) distinguishes this raw
 arithmetic gate from the final represented-group theorem. Every bounded
@@ -116,8 +119,24 @@ compiler/runtime overhead are not being called native instruction counts.
 The matching manual/reference routes are
 [Python](../Python/Set8/p256_raw_scalar.py) and
 [C#](../CSharp/Set8/P256RawScalar.cs). They retain all ten intermediates
-and preserve the original noncanonical representations. Their completed
-independent checks and focused axiom receipt will be recorded here.
+and preserve the original noncanonical representations. The
+[independent checker](../scripts/check_p256_raw_scalar.py) and its
+[receipt](benchmarks/p256-raw-scalar-checks.json) record:
+
+- **128 complete scalar computations** across four host routes.
+- **6,528 complete point steps**, comparing **65,280 retained points**.
+- **1,344 control cases**, including **252 unsafe field-negation controls**.
+- **91,392 standalone-control instructions** and **3,440,128 literal
+  lookup/control instructions** in complete caller runs.
+- **65,408 extracted caller point-register instructions**, using the
+  separately checked raw point callees.
+- Scalar zero, one, word/window boundaries, maximum scalar, raw modulus
+  boundaries, high sign/condition aliases and every final zero flag.
+- Nine Python and seven C# input rejections.
+
+The isolated C# build treats warnings as errors and enables checked
+arithmetic, with explicit source-required word wraps. Group correctness
+is a separate mathematical gate; raw agreement is not used as its proof.
 
 The remaining A3c.2b gate must derive the reached field/geometric/sign
 conditions and compose the actual scalar group result. Protocol execution,
