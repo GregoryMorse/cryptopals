@@ -1,0 +1,17 @@
+import FiniteResidueGroupCompletion
+
+#print axioms Cryptopals.FiniteResidueGroupCompletion.verifies_iff
+#print axioms Cryptopals.FiniteResidueGroupCompletion.release_some_iff
+#print axioms Cryptopals.FiniteResidueGroupCompletion.fallback_sound
+#print axioms Cryptopals.FiniteResidueGroupCompletion.proposed_sound
+#print axioms Cryptopals.FiniteResidueGroupCompletion.proposed_existing_guard
+#print axioms Cryptopals.FiniteResidueGroupCompletion.fallback_complete
+#print axioms Cryptopals.FiniteResidueGroupCompletion.attempt_sound
+#print axioms Cryptopals.FiniteResidueGroupCompletion.attempt_complete
+#print axioms Cryptopals.FiniteResidueGroupCompletion.pairs_mem
+#print axioms Cryptopals.FiniteResidueGroupCompletion.pairs_length
+#print axioms Cryptopals.FiniteResidueGroupCompletion.search_result
+#print axioms Cryptopals.FiniteResidueGroupCompletion.search_count_le
+#print axioms Cryptopals.FiniteResidueGroupCompletion.search_sound
+#print axioms Cryptopals.FiniteResidueGroupCompletion.search_complete
+#print axioms Cryptopals.FiniteResidueGroupCompletion.failed_search_count

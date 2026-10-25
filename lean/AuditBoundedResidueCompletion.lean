@@ -1,0 +1,13 @@
+import BoundedResidueCompletion
+
+#print axioms Cryptopals.BoundedResidueCompletion.quotient_interval
+#print axioms Cryptopals.BoundedResidueCompletion.quotient_decomposition
+#print axioms Cryptopals.BoundedResidueCompletion.assemble_residue
+#print axioms Cryptopals.BoundedResidueCompletion.bounded_decomposition
+#print axioms Cryptopals.BoundedResidueCompletion.exact_quotient_fiber
+#print axioms Cryptopals.BoundedResidueCompletion.candidates_exact
+#print axioms Cryptopals.BoundedResidueCompletion.zero_shortcut_bound
+#print axioms Cryptopals.BoundedResidueCompletion.one_shortcut_bound
+#print axioms Cryptopals.BoundedResidueCompletion.assembled_group
+#print axioms Cryptopals.BoundedResidueCompletion.target_quotient
+#print axioms Cryptopals.BoundedResidueCompletion.assembled_target_iff

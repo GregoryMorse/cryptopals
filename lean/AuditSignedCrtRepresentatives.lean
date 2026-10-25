@@ -1,0 +1,11 @@
+import SignedCrtRepresentatives
+
+#print axioms Cryptopals.SignedCrtRepresentatives.enumerated_period
+#print axioms Cryptopals.SignedCrtRepresentatives.returned_period
+#print axioms Cryptopals.SignedCrtRepresentatives.representatives_mem
+#print axioms Cryptopals.SignedCrtRepresentatives.raw_bounded
+#print axioms Cryptopals.SignedCrtRepresentatives.representatives_bounded
+#print axioms Cryptopals.SignedCrtRepresentatives.raw_exact
+#print axioms Cryptopals.SignedCrtRepresentatives.representatives_exact
+#print axioms Cryptopals.SignedCrtRepresentatives.raw_count_le
+#print axioms Cryptopals.SignedCrtRepresentatives.representatives_count_le

@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "CanonicalRootSigns",
+    "BoundedResidueCompletion",
+    "FiniteResidueGroupCompletion",
+    "SignedCrtRepresentatives",
     "IntegerCoordinateFilter",
     "ConcreteIntegerCoordinateFilter",
     "IntegerQuadraticCharacter",
@@ -1039,6 +1043,17 @@ def main() -> None:
         "tests and return their certified seed-six projections; the combined "
         "scan takes exactly one test and returns its certified seed-1000 "
         "projection. Every relevant fixed-width scalar call fits its guard. "
+        "The A2 arithmetic extension proves every canonical root occurs in "
+        "the computed canonical/negative pair, including coincident zero; "
+        "all signed-CRT branches have the same computed LCM period and "
+        "sorted canonical natural representatives describe exactly the "
+        "signed congruence set. Inclusive quotient intervals and their "
+        "complete scalar fibers are exact. A computed finite group "
+        "completion checks optional bounded proposals and uses the proved "
+        "deterministic interval fallback without assuming optimizer success. "
+        "Every release is canonical and satisfies its public observation; "
+        "coverage of a lifted point and residue implies a return, with "
+        "at most points.length times residues.length pair attempts. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
