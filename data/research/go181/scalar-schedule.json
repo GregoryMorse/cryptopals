@@ -1,0 +1,281 @@
+{
+  "source": "data/research/go181/p256_amd64.go",
+  "sourceSha256": "3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068",
+  "license": "data/research/go181/LICENSE",
+  "statements": [
+    {
+      "sourceLine": 509,
+      "sourceText": "index := uint(254)"
+    },
+    {
+      "sourceLine": 510,
+      "sourceText": "var sel, sign int"
+    },
+    {
+      "sourceLine": 512,
+      "sourceText": "wvalue := (scalar[index/64] >> (index % 64)) & 0x3f"
+    },
+    {
+      "sourceLine": 513,
+      "sourceText": "sel, _ = boothW5(uint(wvalue))"
+    },
+    {
+      "sourceLine": 515,
+      "sourceText": "p256Select(p.xyz[0:12], precomp[0:], sel)"
+    },
+    {
+      "sourceLine": 516,
+      "sourceText": "zero := sel"
+    },
+    {
+      "sourceLine": 518,
+      "sourceText": "for index > 4 {"
+    },
+    {
+      "sourceLine": 519,
+      "sourceText": "index -= 5"
+    },
+    {
+      "sourceLine": 520,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 521,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 522,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 523,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 524,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 526,
+      "sourceText": "if index < 192 {"
+    },
+    {
+      "sourceLine": 527,
+      "sourceText": "wvalue = ((scalar[index/64] >> (index % 64)) + (scalar[index/64+1] << (64 - (index % 64)))) & 0x3f"
+    },
+    {
+      "sourceLine": 528,
+      "sourceText": "} else {"
+    },
+    {
+      "sourceLine": 529,
+      "sourceText": "wvalue = (scalar[index/64] >> (index % 64)) & 0x3f"
+    },
+    {
+      "sourceLine": 530,
+      "sourceText": "}"
+    },
+    {
+      "sourceLine": 532,
+      "sourceText": "sel, sign = boothW5(uint(wvalue))"
+    },
+    {
+      "sourceLine": 534,
+      "sourceText": "p256Select(t0.xyz[0:], precomp[0:], sel)"
+    },
+    {
+      "sourceLine": 535,
+      "sourceText": "p256NegCond(t0.xyz[4:8], sign)"
+    },
+    {
+      "sourceLine": 536,
+      "sourceText": "p256PointAddAsm(t1.xyz[:], p.xyz[:], t0.xyz[:])"
+    },
+    {
+      "sourceLine": 537,
+      "sourceText": "p256MovCond(t1.xyz[0:12], t1.xyz[0:12], p.xyz[0:12], sel)"
+    },
+    {
+      "sourceLine": 538,
+      "sourceText": "p256MovCond(p.xyz[0:12], t1.xyz[0:12], t0.xyz[0:12], zero)"
+    },
+    {
+      "sourceLine": 539,
+      "sourceText": "zero |= sel"
+    },
+    {
+      "sourceLine": 540,
+      "sourceText": "}"
+    },
+    {
+      "sourceLine": 542,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 543,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 544,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 545,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 546,
+      "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])"
+    },
+    {
+      "sourceLine": 548,
+      "sourceText": "wvalue = (scalar[0] << 1) & 0x3f"
+    },
+    {
+      "sourceLine": 549,
+      "sourceText": "sel, sign = boothW5(uint(wvalue))"
+    },
+    {
+      "sourceLine": 551,
+      "sourceText": "p256Select(t0.xyz[0:], precomp[0:], sel)"
+    },
+    {
+      "sourceLine": 552,
+      "sourceText": "p256NegCond(t0.xyz[4:8], sign)"
+    },
+    {
+      "sourceLine": 553,
+      "sourceText": "p256PointAddAsm(t1.xyz[:], p.xyz[:], t0.xyz[:])"
+    },
+    {
+      "sourceLine": 554,
+      "sourceText": "p256MovCond(t1.xyz[0:12], t1.xyz[0:12], p.xyz[0:12], sel)"
+    },
+    {
+      "sourceLine": 555,
+      "sourceText": "p256MovCond(p.xyz[0:12], t1.xyz[0:12], t0.xyz[0:12], zero)"
+    },
+    {
+      "sourceLine": 556,
+      "sourceText": "}"
+    }
+  ],
+  "sections": {
+    "initial": [
+      {
+        "sourceLine": 515,
+        "sourceText": "p256Select(p.xyz[0:12], precomp[0:], sel)",
+        "instruction": ".select 0"
+      }
+    ],
+    "body": [
+      {
+        "sourceLine": 520,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 521,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 522,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 523,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 524,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 534,
+        "sourceText": "p256Select(t0.xyz[0:], precomp[0:], sel)",
+        "instruction": ".select 1"
+      },
+      {
+        "sourceLine": 535,
+        "sourceText": "p256NegCond(t0.xyz[4:8], sign)",
+        "instruction": ".negate 1"
+      },
+      {
+        "sourceLine": 536,
+        "sourceText": "p256PointAddAsm(t1.xyz[:], p.xyz[:], t0.xyz[:])",
+        "instruction": ".add 2 0 1"
+      },
+      {
+        "sourceLine": 537,
+        "sourceText": "p256MovCond(t1.xyz[0:12], t1.xyz[0:12], p.xyz[0:12], sel)",
+        "instruction": ".move 2 2 0 .magnitude"
+      },
+      {
+        "sourceLine": 538,
+        "sourceText": "p256MovCond(p.xyz[0:12], t1.xyz[0:12], t0.xyz[0:12], zero)",
+        "instruction": ".move 0 2 1 .zero"
+      }
+    ],
+    "final": [
+      {
+        "sourceLine": 542,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 543,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 544,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 545,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 546,
+        "sourceText": "p256PointDoubleAsm(p.xyz[:], p.xyz[:])",
+        "instruction": ".double 0 0"
+      },
+      {
+        "sourceLine": 551,
+        "sourceText": "p256Select(t0.xyz[0:], precomp[0:], sel)",
+        "instruction": ".select 1"
+      },
+      {
+        "sourceLine": 552,
+        "sourceText": "p256NegCond(t0.xyz[4:8], sign)",
+        "instruction": ".negate 1"
+      },
+      {
+        "sourceLine": 553,
+        "sourceText": "p256PointAddAsm(t1.xyz[:], p.xyz[:], t0.xyz[:])",
+        "instruction": ".add 2 0 1"
+      },
+      {
+        "sourceLine": 554,
+        "sourceText": "p256MovCond(t1.xyz[0:12], t1.xyz[0:12], p.xyz[0:12], sel)",
+        "instruction": ".move 2 2 0 .magnitude"
+      },
+      {
+        "sourceLine": 555,
+        "sourceText": "p256MovCond(p.xyz[0:12], t1.xyz[0:12], t0.xyz[0:12], zero)",
+        "instruction": ".move 0 2 1 .zero"
+      }
+    ]
+  },
+  "topIndex": 254,
+  "lastIndex": 4,
+  "stride": 5,
+  "iterations": 50,
+  "finalUpdatesZero": false
+}

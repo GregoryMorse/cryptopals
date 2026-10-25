@@ -1,0 +1,8 @@
+import P256StandaloneNegMachine
+
+#print axioms Cryptopals.P256StandaloneNegMachine.execute_bound
+#print axioms Cryptopals.P256StandaloneNegMachine.run_bound
+#print axioms Cryptopals.P256StandaloneNegMachine.every_prefix
+#print axioms Cryptopals.P256StandaloneNegMachine.run_append
+#print axioms Cryptopals.P256StandaloneNegMachine.arithmetic_projection
+#print axioms Cryptopals.P256StandaloneNegMachine.arithmetic_memory

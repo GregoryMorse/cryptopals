@@ -1,0 +1,6 @@
+import P256StandaloneNegProgram
+
+#print axioms Cryptopals.P256StandaloneNegProgram.partitions_exact
+#print axioms Cryptopals.P256StandaloneNegProgram.arithmetic_exact
+#print axioms Cryptopals.P256StandaloneNegProgram.operands_checked
+#print axioms Cryptopals.P256StandaloneNegProgram.instruction_count

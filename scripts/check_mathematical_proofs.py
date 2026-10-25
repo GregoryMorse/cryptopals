@@ -141,6 +141,25 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256StandaloneNegMachine",
+    "P256StandaloneNegProgram",
+    "P256StandaloneNegRaw",
+    "P256StandaloneNegField",
+    "P256MoveMachine",
+    "P256MoveProgram",
+    "P256MoveCorrect",
+    "P256ScalarAlgebra",
+    "P256ScalarSource",
+    "P256ScalarFlags",
+    "P256ScalarSelection",
+    "P256ScalarRaw",
+    "P256ScalarPrefixes",
+    "P256ScalarWork",
+    "P256ScalarZero",
+    "P256ScalarMachine",
+    "P256ScalarProgram",
+    "P256ScalarSchedule",
+    "P256ScalarComplete",
     "P256WindowArithmetic",
     "P256WindowWords",
     "P256WindowBooth",
@@ -1318,8 +1337,27 @@ def main() -> None:
         "different masked shift count. Literal unsigned boothW5 equals "
         "signed arithmetic recoding on every six-bit input; every actual "
         "top/loop/low source window and the omitted zero top sign compose. "
-        "Standalone sign/move programs, full scalar controller/group "
-        "composition and native compiler/ABI claims remain outside this result. "
+        "The actual standalone 24-instruction negation and 44-instruction "
+        "conditional copy now compose with the entire raw scalar caller. "
+        "Correction-free p-y has its exact raw result, full-width condition, "
+        "in-place stores and sharp field-validity iff; a wrapped borrow "
+        "contributes one Montgomery unit. The copy retains its fused "
+        "PANDN memory operands, low-word condition, every store and outside "
+        "preservation. The extracted ten-call point-register program "
+        "derives every read from the known running point and equals the "
+        "retained arithmetic DAG, including bypassed values. The complete "
+        "computed-table, top-lookup, tested fifty-step loop and separate "
+        "low-step route returns exact bounded raw values, with every caller "
+        "and expanded callee prefix. The actual OR flag stays at most 31 "
+        "and its zero history excludes the final low digit as in source. "
+        "Accepted integer inputs derive successful return and invalid "
+        "inputs reject exactly. Scalar zero returns the exact raw zero "
+        "point, without assuming behavior of discarded double/add results. "
+        "The source has 263 doubles and 58 full additions including table "
+        "construction, 52 lookups, 51 negations and 102 copies. Work in the "
+        "stated mixed point/control instruction model is exactly 557180, "
+        "with 192 caller word copies separate. Final derived-domain scalar "
+        "group composition and native compiler/ABI claims remain open. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "
