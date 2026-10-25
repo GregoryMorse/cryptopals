@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "LimbWordArithmetic",
+    "LimbArrayLoops",
+    "LimbSourceLayout",
+    "LimbSubtractionCompletion",
+    "SignedWordMask",
     "BoundedTableWalk",
     "BoundedGroupSearch",
     "BoundedTableInsertion",
@@ -896,6 +901,21 @@ def main() -> None:
         "specification. No successful table, root, nonresidue or capacity "
         "certificate is supplied. Native curve arithmetic and runtime adapters "
         "are separate obligations. "
+        "M12 proves the actual signed infinite-two-complement Python mask "
+        "equals Euclidean word remainder, the C# unchecked wrap and borrow "
+        "comparison match the arithmetic substep, and widened additions "
+        "match the carry substep while fitting 128 bits. Generic ordered "
+        "word-pair loops record every flag and supply it to the next word, "
+        "with exact lengths, bounded flags, prefix composition and telescoping "
+        "addition/subtraction equations. Literal indexed shift/mask splits "
+        "and indexed shift/sum joins equal the existing four-word layout, "
+        "including computed prime words and final flags. Both selectors and "
+        "both complete source arithmetic routes compose to the proved "
+        "subtraction interval for canonical operands. Equality, all three "
+        "branches, the exact threshold, field residue, bounded raw output "
+        "and exactly eight word visits are covered. No successful trace or "
+        "arithmetic certificate is supplied. Native execution, historical "
+        "binary provenance, point formulas and adaptive recovery are separate. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
