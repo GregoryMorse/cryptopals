@@ -38,8 +38,8 @@ internal sealed class WeierstrassCurve(BigInteger prime, BigInteger a, BigIntege
 
     public EcPoint? Scale(EcPoint? point, BigInteger scalar, bool validate = true)
     {
-        if (scalar.Sign < 0) return Scale(Negate(point), -scalar, validate);
         if (validate && !Contains(point)) throw new ArgumentException("Point is off curve.");
+        if (scalar.Sign < 0) return Scale(Negate(point), -scalar, validate);
         EcPoint? result = null, addend = point;
         while (scalar > 0)
         {

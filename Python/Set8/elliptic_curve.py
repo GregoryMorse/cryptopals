@@ -95,10 +95,10 @@ class WeierstrassCurve:
         return result
 
     def scale(self, point: Point, scalar: int, *, validate: bool = True) -> Point:
-        if scalar < 0:
-            return self.scale(self.negate(point), -scalar, validate=validate)
         if validate and not self.contains(point):
             raise ValueError("point is not on this curve")
+        if scalar < 0:
+            return self.scale(self.negate(point), -scalar, validate=validate)
         result: Point = None
         addend = point
         while scalar:
