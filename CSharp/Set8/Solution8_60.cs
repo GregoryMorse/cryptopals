@@ -13,8 +13,6 @@ internal sealed class XOnlyVictim(BigInteger secret, bool manualMac = false)
         Protocol.Mac(Protocol.Encode(Curves.Ladder(peerU, secret), manualMac), manualMac);
 }
 
-internal readonly record struct JacobianPoint(BigInteger X, BigInteger Y, BigInteger Z);
-
 internal static class Solution8_60
 {
     private static readonly BigInteger Secret = BigInteger.Parse("21483256643308447154063720556140949517");
@@ -101,28 +99,8 @@ internal static class Solution8_60
         return new(x, Mod(r * (v - x) - left.Y * hhh), Mod(left.Z * h));
     }
 
-    private static EcPoint?[] BatchAffine(JacobianPoint[] points)
-    {
-        BigInteger[] prefix = new BigInteger[points.Length];
-        BigInteger product = BigInteger.One;
-        for (int index = 0; index < points.Length; index++)
-        {
-            prefix[index] = product;
-            if (!points[index].Z.IsZero) product = Mod(product * points[index].Z);
-        }
-        BigInteger inverse = NumberTheory.Inverse(product, Curves.Field);
-        EcPoint?[] affine = new EcPoint?[points.Length];
-        for (int index = points.Length - 1; index >= 0; index--)
-        {
-            JacobianPoint point = points[index];
-            if (point.Z.IsZero) continue;
-            BigInteger zInverse = Mod(inverse * prefix[index]);
-            inverse = Mod(inverse * point.Z);
-            BigInteger square = Mod(zInverse * zInverse);
-            affine[index] = new EcPoint(Mod(point.X * square), Mod(point.Y * square * zInverse));
-        }
-        return affine;
-    }
+    private static EcPoint?[] BatchAffine(JacobianPoint[] points) =>
+        JacobianBatch.Affine(points, Curves.Field);
 
     private static int RecoverUnsignedResidue(XOnlyVictim victim, BigInteger u, int order)
     {

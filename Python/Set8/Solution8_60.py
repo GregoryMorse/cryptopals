@@ -23,6 +23,14 @@ from Python.Set8.elliptic_curve import (
     legendre,
     tonelli_shanks,
 )
+from Python.Set8.jacobian_batch import (
+    JacobianPoint as _Jacobian,
+)
+from Python.Set8.jacobian_batch import (
+    batch_affine,
+    batch_inverses,
+    batch_x,
+)
 from Python.Set8.number_theory import (
     crt,
     pollard_kangaroo,
@@ -76,15 +84,6 @@ def _twist_u(point: Point) -> int:
     return 0 if point is None else (point[0] * _INVERSE_NONRESIDUE - 178) % FIELD
 
 
-@dataclass(frozen=True, slots=True)
-class _Jacobian:
-    """Twist point with affine coordinates X/Z², Y/Z³; Z=0 is infinity."""
-
-    x: int = 0
-    y: int = 1
-    z: int = 0
-
-
 def _jacobian_double(point: _Jacobian, *, a: int = TWIST_CURVE.a) -> _Jacobian:
     if not point.z or not point.y:
         return _Jacobian()
@@ -127,52 +126,19 @@ def _jacobian_add_fixed(
     )
 
 
-def _batch_z_inverses(points: list[_Jacobian]) -> list[int]:
+def _batch_z_inverses(points: list[_Jacobian], *, manual: bool = False) -> list[int]:
     """Invert all nonzero projective denominators with one field inversion."""
-    prefixes: list[int] = []
-    product = 1
-    for point in points:
-        prefixes.append(product)
-        if point.z:
-            product = product * point.z % FIELD
-    inverse = pow(product, -1, FIELD)
-    inverses = [0] * len(points)
-    for index in range(len(points) - 1, -1, -1):
-        point = points[index]
-        if not point.z:
-            continue
-        inverses[index] = inverse * prefixes[index] % FIELD
-        inverse = inverse * point.z % FIELD
-    return inverses
+    return batch_inverses([point.z for point in points], FIELD, manual=manual)
 
 
-def _batch_twist_u(points: list[_Jacobian]) -> list[int]:
+def _batch_twist_u(points: list[_Jacobian], *, manual: bool = False) -> list[int]:
     """Decode one Jacobian twist window with a single field inversion."""
-    shared = [0] * len(points)
-    for index, (point, z_inverse) in enumerate(
-        zip(points, _batch_z_inverses(points), strict=True)
-    ):
-        if z_inverse:
-            x = point.x * z_inverse * z_inverse % FIELD
-            shared[index] = (x * _INVERSE_NONRESIDUE - 178) % FIELD
-    return shared
+    return batch_x(points, FIELD, _INVERSE_NONRESIDUE, 178, manual=manual)
 
 
-def _batch_affine(points: list[_Jacobian]) -> list[Point]:
+def _batch_affine(points: list[_Jacobian], *, manual: bool = False) -> list[Point]:
     """Decode base-curve points for baby and giant dictionary lookups."""
-    decoded: list[Point] = []
-    for point, z_inverse in zip(points, _batch_z_inverses(points), strict=True):
-        if not z_inverse:
-            decoded.append(None)
-            continue
-        z_squared = z_inverse * z_inverse % FIELD
-        decoded.append(
-            (
-                point.x * z_squared % FIELD,
-                point.y * z_squared * z_inverse % FIELD,
-            )
-        )
-    return decoded
+    return batch_affine(points, FIELD, manual=manual)
 
 
 @cache

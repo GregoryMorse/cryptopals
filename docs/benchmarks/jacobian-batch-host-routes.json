@@ -1,0 +1,40 @@
+{
+  "recordedAtUtc": "2026-10-25T05:08:30.491079+00:00",
+  "passed": true,
+  "batchCases": 3862,
+  "entries": 17360,
+  "manualInversionCalls": 11586,
+  "exhaustiveFields": [
+    2,
+    3,
+    5,
+    7
+  ],
+  "exhaustiveMaximumLength": 4,
+  "otherFields": [
+    11,
+    17,
+    97,
+    "233970423115425145524320034830162017933"
+  ],
+  "pythonRoutes": [
+    "native-inverse",
+    "manual-no-native-pow"
+  ],
+  "csharpRoute": "manual-Euclid",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.59",
+  "sourceSha256": {
+    "Python/Set8/jacobian_batch.py": "060c5e90be0d283e57b385b404fb65a0968209e420df01d57284207412be91e2",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/Solution8_60.py": "3432cdbb127db8aefcb1b12332c2e9e85c9af3658eef0ff7663b95f1750a8c31",
+    "CSharp/Set8/JacobianBatch.cs": "27d30350d22ddfcdd06925e037afa9fc22a87336d18989a747c2f0c7774f9a22",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/Solution8_60.cs": "3eb18e0fad2c7d80a1e18894cdbdc94b2090a6730840e264ce8a5dd30091ba40",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
+    "scripts/check_jacobian_batch_routes.py": "3756dd9a54a8c9c5469ad0acee84421a4feb4c5d905b23c3ab0240a6b9322df1"
+  },
+  "vectorsSha256": "c259e4c715d7b54abf4637acd82e54a2045f54078fe3fc3dc0c75ff38bc46ac1",
+  "assemblySha256": "9870df897919cc985247eee104645f3e36de2141fdbd14ce80722aa5405f8ef8",
+  "scope": "Pure zero-aware batch inversion and affine/shifted-scaled coordinate decoding; no protocol or attack execution. Each decoder or inverse batch uses one inversion, including empty/all-zero input. Field and decoder properties are proved separately in Lean."
+}
