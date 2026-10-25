@@ -1,0 +1,12 @@
+import BoundedTableInsertion
+
+#print axioms Cryptopals.BoundedTableInsertion.insertion_search_exists
+#print axioms Cryptopals.BoundedTableInsertion.source_baby_insertion_exists
+#print axioms Cryptopals.BoundedTableInsertion.array_search_actual_hash
+#print axioms Cryptopals.BoundedTableInsertion.split_search_actual_hash
+#print axioms Cryptopals.BoundedTableInsertion.masked_array_table_slots
+#print axioms Cryptopals.BoundedTableInsertion.masked_split_table_slots
+#print axioms Cryptopals.BoundedTableInsertion.array_table_no_overflow
+#print axioms Cryptopals.BoundedTableInsertion.split_table_no_overflow
+#print axioms Cryptopals.BoundedTableInsertion.array_walk_no_overflow
+#print axioms Cryptopals.BoundedTableInsertion.split_walk_no_overflow

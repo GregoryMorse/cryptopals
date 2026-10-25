@@ -1,0 +1,10 @@
+import CanonicalRootCompletion
+
+#print axioms Cryptopals.CanonicalRootCompletion.nonresidue_exists
+#print axioms Cryptopals.CanonicalRootCompletion.full_nonresidue_scan
+#print axioms Cryptopals.CanonicalRootCompletion.manual_square_total
+#print axioms Cryptopals.CanonicalRootCompletion.manual_total
+#print axioms Cryptopals.CanonicalRootCompletion.manual_ne_error
+#print axioms Cryptopals.CanonicalRootCompletion.manual_none_exact
+#print axioms Cryptopals.CanonicalRootCompletion.canonical_numeric
+#print axioms Cryptopals.CanonicalRootCompletion.manual_canonical

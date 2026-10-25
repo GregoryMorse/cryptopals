@@ -1,0 +1,10 @@
+import CoordinateSourceScan
+
+#print axioms Cryptopals.CoordinateSourceScan.scan_result
+#print axioms Cryptopals.CoordinateSourceScan.scan_count_le
+#print axioms Cryptopals.CoordinateSourceScan.success_details
+#print axioms Cryptopals.CoordinateSourceScan.success_cursor_bounds
+#print axioms Cryptopals.CoordinateSourceScan.none_iff
+#print axioms Cryptopals.CoordinateSourceScan.exhaustion_count
+#print axioms Cryptopals.CoordinateSourceScan.canonical_coverage
+#print axioms Cryptopals.CoordinateSourceScan.complete_field_scan

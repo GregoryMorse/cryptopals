@@ -1,0 +1,9 @@
+import ConfiguredCurveSearch
+
+#print axioms Cryptopals.ConfiguredCurveSearch.additive_python_exact
+#print axioms Cryptopals.ConfiguredCurveSearch.additive_csharp_exact
+#print axioms Cryptopals.ConfiguredCurveSearch.published_32_bit_order
+#print axioms Cryptopals.ConfiguredCurveSearch.published_32_bit_python
+#print axioms Cryptopals.ConfiguredCurveSearch.published_32_bit_csharp
+#print axioms Cryptopals.ConfiguredCurveSearch.interval_subtraction
+#print axioms Cryptopals.ConfiguredCurveSearch.published_interval_exact

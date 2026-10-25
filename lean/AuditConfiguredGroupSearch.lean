@@ -1,0 +1,16 @@
+import ConfiguredGroupSearch
+
+#print axioms Cryptopals.ConfiguredGroupSearch.python_configured
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_configured
+#print axioms Cryptopals.ConfiguredGroupSearch.python_reference
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_reference
+#print axioms Cryptopals.ConfiguredGroupSearch.variants_agree
+#print axioms Cryptopals.ConfiguredGroupSearch.python_sound
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_sound
+#print axioms Cryptopals.ConfiguredGroupSearch.python_none_iff
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_none_iff
+#print axioms Cryptopals.ConfiguredGroupSearch.python_complete
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_complete
+#print axioms Cryptopals.ConfiguredGroupSearch.python_exact
+#print axioms Cryptopals.ConfiguredGroupSearch.csharp_exact
+#print axioms Cryptopals.ConfiguredGroupSearch.source_32_bit_bounds

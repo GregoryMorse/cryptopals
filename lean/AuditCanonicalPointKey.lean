@@ -1,0 +1,7 @@
+import CanonicalPointKey
+
+#print axioms Cryptopals.CanonicalPointKey.python_key_injective
+#print axioms Cryptopals.CanonicalPointKey.csharp_key_injective
+#print axioms Cryptopals.CanonicalPointKey.key_equalities
+#print axioms Cryptopals.CanonicalPointKey.hash_routes_agree
+#print axioms Cryptopals.CanonicalPointKey.finite_coordinates_bounded

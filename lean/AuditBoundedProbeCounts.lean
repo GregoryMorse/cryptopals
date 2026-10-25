@@ -1,0 +1,9 @@
+import BoundedProbeCounts
+
+#print axioms Cryptopals.BoundedProbeCounts.lookup_count_result
+#print axioms Cryptopals.BoundedProbeCounts.insert_count_result
+#print axioms Cryptopals.BoundedProbeCounts.lookup_probe_bound
+#print axioms Cryptopals.BoundedProbeCounts.insert_probe_bound
+#print axioms Cryptopals.BoundedProbeCounts.insert_exhaustion_counts_all
+#print axioms Cryptopals.BoundedProbeCounts.lookup_positive
+#print axioms Cryptopals.BoundedProbeCounts.insert_positive

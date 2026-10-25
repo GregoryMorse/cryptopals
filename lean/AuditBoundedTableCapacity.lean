@@ -1,0 +1,16 @@
+import BoundedTableCapacity
+
+#print axioms Cryptopals.BoundedTableCapacity.grow_spec
+#print axioms Cryptopals.BoundedTableCapacity.constructor_spec
+#print axioms Cryptopals.BoundedTableCapacity.constructor_eq_next_power
+#print axioms Cryptopals.BoundedTableCapacity.configured_fits
+#print axioms Cryptopals.BoundedTableCapacity.configured_capacity
+#print axioms Cryptopals.BoundedTableCapacity.configured_positive
+#print axioms Cryptopals.BoundedTableCapacity.source_width
+#print axioms Cryptopals.BoundedTableCapacity.growth_bound
+#print axioms Cryptopals.BoundedTableCapacity.capacity_lt_four_width
+#print axioms Cryptopals.BoundedTableCapacity.full_32_bit_width
+#print axioms Cryptopals.BoundedTableCapacity.full_32_bit_constructor
+#print axioms Cryptopals.BoundedTableCapacity.at_most_32_bit_width
+#print axioms Cryptopals.BoundedTableCapacity.at_most_32_bit_capacity
+#print axioms Cryptopals.BoundedTableCapacity.at_most_32_bit_growth

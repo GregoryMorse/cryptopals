@@ -1,0 +1,9 @@
+import ConfiguredSearchCounts
+
+#print axioms Cryptopals.ConfiguredSearchCounts.array_result
+#print axioms Cryptopals.ConfiguredSearchCounts.split_result
+#print axioms Cryptopals.ConfiguredSearchCounts.array_probe_bound
+#print axioms Cryptopals.ConfiguredSearchCounts.split_probe_bound
+#print axioms Cryptopals.ConfiguredSearchCounts.source_worst_case
+#print axioms Cryptopals.ConfiguredSearchCounts.array_32_bit_probe_bound
+#print axioms Cryptopals.ConfiguredSearchCounts.split_32_bit_probe_bound

@@ -1,0 +1,10 @@
+import BoundedWalkCounts
+
+#print axioms Cryptopals.BoundedWalkCounts.baby_probe_bound
+#print axioms Cryptopals.BoundedWalkCounts.counted_array_insertion
+#print axioms Cryptopals.BoundedWalkCounts.counted_split_insertion
+#print axioms Cryptopals.BoundedWalkCounts.counted_array_lookup
+#print axioms Cryptopals.BoundedWalkCounts.counted_split_lookup
+#print axioms Cryptopals.BoundedWalkCounts.giant_count_result
+#print axioms Cryptopals.BoundedWalkCounts.giant_count_bounds
+#print axioms Cryptopals.BoundedWalkCounts.combined_probe_bound

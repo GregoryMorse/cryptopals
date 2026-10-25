@@ -1,0 +1,11 @@
+import CanonicalRootSource
+
+#print axioms Cryptopals.CanonicalRootSource.root_some_iff
+#print axioms Cryptopals.CanonicalRootSource.root_none_iff
+#print axioms Cryptopals.CanonicalRootSource.root_sound
+#print axioms Cryptopals.CanonicalRootSource.canonical_field_value
+#print axioms Cryptopals.CanonicalRootSource.root_some_spec
+#print axioms Cryptopals.CanonicalRootSource.root_field_spec
+#print axioms Cryptopals.CanonicalRootSource.root_of_canonical_solution
+#print axioms Cryptopals.CanonicalRootSource.point_lift_eq
+#print axioms Cryptopals.CanonicalRootSource.point_lift_of_canonical_root

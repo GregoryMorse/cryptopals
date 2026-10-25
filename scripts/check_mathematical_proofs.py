@@ -141,6 +141,19 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "BoundedTableWalk",
+    "BoundedGroupSearch",
+    "BoundedTableInsertion",
+    "BoundedProbeCounts",
+    "BoundedTableCapacity",
+    "BoundedWalkCounts",
+    "CanonicalRootCompletion",
+    "CanonicalRootSource",
+    "CanonicalPointKey",
+    "CoordinateSourceScan",
+    "ConfiguredGroupSearch",
+    "ConfiguredCurveSearch",
+    "ConfiguredSearchCounts",
     "BinaryAffineSemantics",
     "PackedAffineInput",
     "PackedAffineController",
@@ -861,6 +874,28 @@ def main() -> None:
         "and the old/new byte-length loop difference supplies the actual "
         "affine target. No successful solver output or rank certificate "
         "is supplied. "
+        "M11 connects the actual repeated-point baby and giant walks in paired "
+        "and split masked arrays, including first-insert duplicates and arbitrary "
+        "hash collisions. Every insertion has room under the computed half-full "
+        "capacity. Counted insertion/lookup scans include terminal slots and "
+        "exhaustion. The actual doubling constructor is total and returns the "
+        "least adequate power of two with logarithmic growth. Manual integer "
+        "square root and computed allocation sizes supply all capacity premises. "
+        "Both configured variants equal boundedLog, return sound results, reject "
+        "iff the interval is empty, and return the exact exponent below the "
+        "base order. Actual coordinate keys are injective and their XOR hashes "
+        "agree. Published prime-order curve instances cover every 32-bit "
+        "interval, including zero and arbitrary interval subtraction. Capacity "
+        "is at most 131072; worst-case slot probes are at most twice width "
+        "times capacity, without average-case hashing. The monotone coordinate "
+        "scan returns the first accepted payload and next cursor, counts "
+        "exhaustion exactly and covers every canonical field coordinate. "
+        "Reused manual Tonelli steps now have a complete nonresidue-existence "
+        "and full-scan totality proof. Their numeric minimum root equals the "
+        "canonical field root, and the resulting point lift equals the existing "
+        "specification. No successful table, root, nonresidue or capacity "
+        "certificate is supplied. Native curve arithmetic and runtime adapters "
+        "are separate obligations. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
