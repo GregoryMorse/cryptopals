@@ -1,0 +1,6 @@
+import WordRegisterSeparateFold
+
+#print axioms Cryptopals.WordRegisterSeparateFold.add_exact
+#print axioms Cryptopals.WordRegisterSeparateFold.prepared_normal
+#print axioms Cryptopals.WordRegisterSeparateFold.exact_fold
+#print axioms Cryptopals.WordRegisterSeparateFold.renamed_fold

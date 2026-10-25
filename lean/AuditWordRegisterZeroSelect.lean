@@ -1,0 +1,5 @@
+import WordRegisterZeroSelect
+
+#print axioms Cryptopals.WordRegisterZeroSelect.source_exact
+#print axioms Cryptopals.WordRegisterZeroSelect.choose_eq
+#print axioms Cryptopals.WordRegisterZeroSelect.renamed_select

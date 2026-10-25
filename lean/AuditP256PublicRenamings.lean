@@ -1,0 +1,7 @@
+import P256PublicRenamings
+
+#print axioms Cryptopals.P256PublicRenamings.decodeFold0_images
+#print axioms Cryptopals.P256PublicRenamings.decodeFold1_images
+#print axioms Cryptopals.P256PublicRenamings.decodeFold2_images
+#print axioms Cryptopals.P256PublicRenamings.decodeFold3_images
+#print axioms Cryptopals.P256PublicRenamings.decodeSelect_images
