@@ -3,7 +3,9 @@
 Checkpoint: 2026-10-25. This is the pure mathematics part of A3a in the
 [mathematical queue](MATHEMATICAL_GAPS.md). It does not close parent row 37.
 The normalized manual algorithm has **92 exact Lean endpoints** in eleven
-modules. Literal optimized/interleaved schedule refinement remains open.
+modules. A3a.2 additionally closes the complete 156-instruction internal
+multiplier with 84 endpoints; see [its source map](P256_INTERNAL_MULTIPLIER.md).
+Literal optimized-square/public-interleaved refinement remains open.
 The [focused proof receipt](benchmarks/p256-word-arithmetic-proofs.json)
 records the completed combined audit and its exact source pins.
 
@@ -63,8 +65,8 @@ identity is also proved, but its optimized register schedule remains below.
 
 All modules and their `Audit...` counterparts are registered. Every endpoint
 is included by name in `scripts/check_mathematical_proofs.py`.
-The completed combined audit passes **3,073 exact mathematical endpoints**
-across **1,108 local source/audit modules**, with all **1,115 input pins**
+The completed combined audit passes **3,157 exact mathematical endpoints**
+across **1,136 local source/audit modules**, with all **1,143 input pins**
 matching. Every new endpoint has only standard axiom dependencies.
 
 | Module | Endpoints | Mathematical result |
@@ -131,32 +133,31 @@ programs against independent unwrapped REDC, canonical/raw boundary inputs,
 residues, word bounds, flag-preserving MOV checkpoints and out-of-domain
 rejection. The [arithmetic receipt](benchmarks/p256-word-arithmetic-checks.json)
 records 4,473 program cases and the exact input/source hashes. These finite
-checks do not prove the universal literal-schedule refinement. No historical
-binary, native calling convention, point formula or protocol is executed.
+checks remain separate from the universal source theorem. The internal
+multiplier now has its complete A3a.2 proof; other literal bridges remain
+below. No historical binary, native calling convention, point formula or
+protocol is executed.
 
 ## Remaining pure mathematics, in order
 
-These are narrower tasks inside A3a; they add no parent queue rows.
+The internal source round **A3a.2 is closed** with 84 endpoints, covering
+all 156 instructions and every prefix word/flag bound; see
+[the complete source map](P256_INTERNAL_MULTIPLIER.md). The four remaining
+arithmetic composition rounds add no parent queue rows.
 
-1. **A3a.2 — Internal multiplication schedule.** Connect all 156 literal
-   instructions and their register lifetimes to the proved row/fold/final
-   selector normal form. Cover the source's abbreviated first row/first
-   column, both separate low additions and their high carries, rotating
-   reduction registers and the preserved final carry. The general MAC and
-   full normalized-product theorems above are inputs, not this bridge itself.
-2. **A3a.3 — Optimized square schedules.** Connect the six cross products,
+1. **A3a.3 — Optimized square schedules.** Connect the six cross products,
    doubled cross-term carry chain and four diagonals to the square identity,
    with every intermediate bound, for both physical-register variants.
    Reuse the common reduction and selector result.
-3. **A3a.4 — Interleaved public multiplier and decoder.** Prove the six-word
+2. **A3a.4 — Interleaved public multiplier and decoder.** Prove the six-word
    rotating product/reduction invariant for the 162-instruction multiplier.
    Connect the 60-instruction decoder's literal shifts and register rotation
    to its already-proved four-fold model. Do not infer these bridges from
    finite agreement or the internal multiplier alone.
-4. **A3b — Historical point arithmetic.** Compose the literal point formulas
+3. **A3b — Historical point arithmetic.** Compose the literal point formulas
    with these source-refined primitives. State the canonical-entry premises
    and track actual noncanonical integers through all present branches.
-5. **A3c — Historical scalar-window arithmetic.** Compose table construction,
+4. **A3c — Historical scalar-window arithmetic.** Compose table construction,
    source window extraction, signed updates and final coordinates with A3b.
 
 Protocol observation/classification, adaptive recovery, distribution laws,

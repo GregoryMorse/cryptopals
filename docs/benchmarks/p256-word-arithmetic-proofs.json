@@ -1,7 +1,7 @@
 {
-  "recordedAtUtc": "2026-10-25T08:58:29.979558+00:00",
+  "recordedAtUtc": "2026-10-25T10:09:53.793806+00:00",
   "passed": true,
-  "status": "A3a.1-normalized-word-arithmetic-core-closed-literal-schedule-bridges-open",
+  "status": "A3a.1-normalized-word-core-closed-internal-literal-bridge-closed-separately",
   "theorems": 92,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -121,8 +121,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 3073,
-  "localDependencyModules": 1108,
+  "combinedMathematicalEndpoints": 3157,
+  "localDependencyModules": 1136,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -251,6 +251,20 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "WordRegisterMachine",
+        "WordRegisterMac",
+        "P256InternalMulProgram",
+        "P256InternalMulRows",
+        "P256InternalMulRowArithmetic",
+        "P256InternalMulProduct",
+        "WordRegisterFold",
+        "WordRegisterFrame",
+        "P256InternalMulFolds",
+        "WordRegisterSubtract",
+        "P256InternalMulTail",
+        "P256InternalMulReduction",
+        "WordRegisterBounds",
+        "P256InternalMulCorrect",
         "WordMultiplyAccumulate",
         "WordSchoolbookProduct",
         "WordMontgomeryReduction",
@@ -338,10 +352,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1921,
+      "theorems": 2005,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "f9d664513861d7ecafa741487ae19525a4a5e8d432efb1e798b10625a8c619b5"
+      "querySourceSha256": "45febf526e4f80933fdd9f6951aaedf5ef126778f010c57cca58bd0d5ca1570a"
     },
     {
       "name": "NumericalLll",
@@ -2158,13 +2172,13 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "620cb948026d8d5180b3fda5b971c148315da6b86d36bfe8a5eb25dccca39736",
+    "lean/lakefile.toml": "7d0c0c942297d379c8c5d6c817b9a7c56cfa3cc554b957c104f3d449269263c6",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "1c60628286c2108c2fb0e71b876fa8f91041805b02d5e8f22c7debd556243aee",
+    "scripts/check_mathematical_proofs.py": "bab4b919c3c603f19053426c136808fc6e88f75395656c30995500df62553f90",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
   },
-  "scope": "Pure deterministic word/integer mathematics. Exact bounded MAC and complete schoolbook rows, correction-digit identities, full n0-inverse-one REDC recurrence, raw and canonical bounds, high-half rearrangement, exact five-word subtraction and conditional restore. Concrete P-256 shifts/correction products, zero final carry and complete four-fold state refinement compose with the computed manual product, reduction and decoder. The exact canonical-output criterion and a closed noncanonical bounded-input counterexample are proved. The optimized square algebraic identity is proved, but its literal carry schedule, the internal multiplier instruction bridge and the public interleaved schedule remain open in A3a.2-4. No native AST/compiler/ABI, point/window composition, protocol, observation, recovery or distribution claim. Parent row 37 remains open."
+  "scope": "Pure deterministic word/integer mathematics. Exact bounded MAC and complete schoolbook rows, correction-digit identities, full n0-inverse-one REDC recurrence, raw and canonical bounds, high-half rearrangement, exact five-word subtraction and conditional restore. Concrete P-256 shifts/correction products, zero final carry and complete four-fold state refinement compose with the computed manual product, reduction and decoder. The exact canonical-output criterion and a closed noncanonical bounded-input counterexample are proved. The optimized square algebraic identity is proved; the literal square and public interleaved schedules remain open in A3a.3-4. The separate 84-endpoint A3a.2 receipt closes all 156 internal multiplier instructions and every prefix word/flag bound. No native AST/compiler/ABI, point/window composition, protocol, observation, recovery or distribution claim. Parent row 37 remains open."
 }

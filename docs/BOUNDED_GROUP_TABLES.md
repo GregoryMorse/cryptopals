@@ -4,8 +4,8 @@ Checkpoint: 2026-10-25. This is the pure mathematical endpoint M11 in
 [the ordered queue](MATHEMATICAL_GAPS.md), part of mixed parent row 35.
 There are **122 new exact endpoints** in thirteen modules. Every source
 compiles without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined freshness and exact-name axiom audit passes **3,073 endpoints**
-across **1108 local modules**; all **1115 pinned input hashes** match.
+The combined freshness and exact-name axiom audit passes **3,157 endpoints**
+across **1136 local modules**; all **1143 pinned input hashes** match.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every new
 source/audit target and each family query use `-M 2048`; retained
 dependency caps are unchanged.
