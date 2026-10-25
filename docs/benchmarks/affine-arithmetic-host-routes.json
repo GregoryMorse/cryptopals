@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T02:59:17.657635+00:00",
+  "recordedAtUtc": "2026-10-25T04:36:32.812816+00:00",
   "passed": true,
   "curves": 7,
   "exhaustiveSmallCurves": 6,
@@ -13,17 +13,17 @@
   "inverseCases": 108,
   "guardCases": 35,
   "associativeTriples": 36833,
-  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:02.93",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.53",
   "sourceSha256": {
-    "Python/Set8/elliptic_curve.py": "8c95101aee1bd168af8980bc6e187d1fc61eb0570885caf6b231d272ed91a251",
+    "Python/Set8/elliptic_curve.py": "9491de0a23073e7de44a91de07c581c1c583baf8239b2015a16fe77f11ed1d4d",
     "Python/Set8/ec_bounded_log.py": "e8564e5dbffef0f1788b36056a1aa93547fe924a698a8059d0c98ab12e83c27f",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
-    "CSharp/Set8/EllipticCurve.cs": "eaae132c2d11db3a913009b2cc48f18b086df9795f2429fb30486cc04357ba3d",
+    "CSharp/Set8/EllipticCurve.cs": "30913bf3b1c7c890d38f1bcd65b7066bc98e9cc696277577b2d731eb8389b46b",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
     "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
     "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86"
   },
   "vectorsSha256": "1bc513807de9255a6a45db7ef3399270a4fbc30c6e139b542cfee6a9b61b060e",
-  "assemblySha256": "de5cede44bc315d903302ca864fb977159195ede6a49550248e2302c9386880a",
+  "assemblySha256": "c809f76bf144427fae4c8acc7c3c0609f1907cf79f58f90db9ce200a912022c0",
   "scope": "Pure affine arithmetic, canonical guards, signs and group laws only; no protocol or attack execution"
 }

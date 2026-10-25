@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 
+from .number_theory import pow_mod_manual
+
 Point = tuple[int, int] | None
 
 
@@ -125,14 +127,15 @@ class MontgomeryCurve:
     def is_curve_coordinate(self, u: int) -> bool:
         return legendre(self.rhs(u), self.prime) >= 0
 
-    def ladder(self, u: int, scalar: int) -> int:
-        """The exact projective ladder printed in Challenge 60."""
+    def ladder(self, u: int, scalar: int, *, manual: bool = False) -> int:
+        """Fixed-width projective arithmetic, with a handwritten power route."""
         if scalar < 0:
             raise ValueError("scalar must be nonnegative")
         p = self.prime
         width = p.bit_length()
         if scalar.bit_length() > width:
             raise ValueError("scalar exceeds the fixed ladder width")
+        power = pow_mod_manual if manual else pow
         u %= p
         u2, w2 = 1, 0
         u3, w3 = u, 1
@@ -143,18 +146,18 @@ class MontgomeryCurve:
                 u2, u3 = u3, u2
                 w2, w3 = w3, w2
             u3, w3 = (
-                pow(u2 * u3 - w2 * w3, 2, p),
-                u * pow(u2 * w3 - w2 * u3, 2, p) % p,
+                power(u2 * u3 - w2 * w3, 2, p),
+                u * power(u2 * w3 - w2 * u3, 2, p) % p,
             )
             u2_squared, w2_squared = u2 * u2 % p, w2 * w2 % p
             u2, w2 = (
-                pow(u2_squared - w2_squared, 2, p),
+                power(u2_squared - w2_squared, 2, p),
                 4 * u2 * w2 * (u2_squared + self.a * u2 * w2 + w2_squared) % p,
             )
             if bit:
                 u2, u3 = u3, u2
                 w2, w3 = w3, w2
-        return u2 * pow(w2, p - 2, p) % p
+        return u2 * power(w2, p - 2, p) % p
 
 
 FIELD = 233970423115425145524320034830162017933

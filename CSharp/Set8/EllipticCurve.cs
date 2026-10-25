@@ -58,6 +58,37 @@ internal sealed class WeierstrassCurve(BigInteger prime, BigInteger a, BigIntege
     }
 }
 
+internal sealed class MontgomeryCurve(BigInteger prime, BigInteger a)
+{
+    public BigInteger Prime { get; } = prime;
+    public BigInteger A { get; } = a;
+
+    public BigInteger Ladder(BigInteger u, BigInteger scalar, bool manual = false)
+    {
+        if (scalar.Sign < 0) throw new ArgumentException("Scalar must be nonnegative.");
+        BigInteger p = Prime;
+        int bits = checked((int)p.GetBitLength());
+        if (scalar.GetBitLength() > bits)
+            throw new ArgumentOutOfRangeException(nameof(scalar), "Scalar exceeds the fixed ladder width.");
+        Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
+            manual ? NumberTheory.PowModManual : BigInteger.ModPow;
+        u = NumberTheory.Mod(u, p);
+        BigInteger u2 = 1, w2 = 0, u3 = u, w3 = 1;
+        for (int index = bits - 1; index >= 0; index--)
+        {
+            bool bit = !((scalar >> index) & 1).IsZero;
+            if (bit) { (u2, u3) = (u3, u2); (w2, w3) = (w3, w2); }
+            (u3, w3) = (power(u2 * u3 - w2 * w3, 2, p),
+                NumberTheory.Mod(u * power(u2 * w3 - w2 * u3, 2, p), p));
+            BigInteger us = u2 * u2 % p, ws = w2 * w2 % p;
+            (u2, w2) = (power(us - ws, 2, p),
+                NumberTheory.Mod(4 * u2 * w2 * (us + A * u2 * w2 + ws), p));
+            if (bit) { (u2, u3) = (u3, u2); (w2, w3) = (w3, w2); }
+        }
+        return u2 * power(w2, p - 2, p) % p;
+    }
+}
+
 internal static class Curves
 {
     public static readonly BigInteger Field = BigInteger.Parse("233970423115425145524320034830162017933");
@@ -65,6 +96,7 @@ internal static class Curves
     public static readonly BigInteger BaseOrder = BigInteger.Parse("29246302889428143187362802287225875743");
     public static readonly EcPoint BasePoint = new(182, BigInteger.Parse("85518893674295321206118380980485522083"));
     public static readonly WeierstrassCurve Weierstrass = new(Field, -95051, 11279326);
+    public static readonly MontgomeryCurve Montgomery = new(Field, 534);
 
     public static int Legendre(BigInteger value, BigInteger prime)
     {
@@ -105,28 +137,11 @@ internal static class Curves
         return BigInteger.Min(rootValue, prime - rootValue);
     }
 
-    public static BigInteger Ladder(BigInteger u, BigInteger scalar)
-    {
-        if (scalar.Sign < 0) throw new ArgumentException("Scalar must be nonnegative.");
-        BigInteger p = Field;
-        int bits = checked((int)p.GetBitLength());
-        if (scalar.GetBitLength() > bits)
-            throw new ArgumentOutOfRangeException(nameof(scalar), "Scalar exceeds the fixed ladder width.");
-        u = NumberTheory.Mod(u, p);
-        BigInteger u2 = 1, w2 = 0, u3 = u, w3 = 1;
-        for (int index = bits - 1; index >= 0; index--)
-        {
-            bool bit = !((scalar >> index) & 1).IsZero;
-            if (bit) { (u2, u3) = (u3, u2); (w2, w3) = (w3, w2); }
-            (u3, w3) = (BigInteger.ModPow(u2 * u3 - w2 * w3, 2, p),
-                NumberTheory.Mod(u * BigInteger.ModPow(u2 * w3 - w2 * u3, 2, p), p));
-            BigInteger us = u2 * u2 % p, ws = w2 * w2 % p;
-            (u2, w2) = (BigInteger.ModPow(us - ws, 2, p),
-                NumberTheory.Mod(4 * u2 * w2 * (us + 534 * u2 * w2 + ws), p));
-            if (bit) { (u2, u3) = (u3, u2); (w2, w3) = (w3, w2); }
-        }
-        return u2 * BigInteger.ModPow(w2, p - 2, p) % p;
-    }
+    public static BigInteger Ladder(BigInteger u, BigInteger scalar) =>
+        Montgomery.Ladder(u, scalar);
+
+    public static BigInteger LadderManual(BigInteger u, BigInteger scalar) =>
+        Montgomery.Ladder(u, scalar, manual: true);
 
     public static bool IsCurveCoordinate(BigInteger u) =>
         Legendre(u * u * u + 534 * u * u + u, Field) >= 0;
