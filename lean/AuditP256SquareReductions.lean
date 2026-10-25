@@ -1,0 +1,11 @@
+import P256SquareReductions
+
+#print axioms Cryptopals.P256SquareReductions.internal_code_same
+#print axioms Cryptopals.P256SquareReductions.internal_contract
+#print axioms Cryptopals.P256SquareReductions.renamed_fold
+#print axioms Cryptopals.P256SquareReductions.public_fold0
+#print axioms Cryptopals.P256SquareReductions.public_fold1
+#print axioms Cryptopals.P256SquareReductions.public_fold2
+#print axioms Cryptopals.P256SquareReductions.public_fold3
+#print axioms Cryptopals.P256SquareReductions.public_clear
+#print axioms Cryptopals.P256SquareReductions.public_contract

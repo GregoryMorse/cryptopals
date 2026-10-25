@@ -1,0 +1,8 @@
+import P256SquareCrossPrograms
+
+#print axioms Cryptopals.P256SquareCrossPrograms.internal_cells
+#print axioms Cryptopals.P256SquareCrossPrograms.public_cells
+#print axioms Cryptopals.P256SquareCrossPrograms.internal_crosses
+#print axioms Cryptopals.P256SquareCrossPrograms.public_crosses
+#print axioms Cryptopals.P256SquareCrossPrograms.internal_input_frame
+#print axioms Cryptopals.P256SquareCrossPrograms.public_input_frame

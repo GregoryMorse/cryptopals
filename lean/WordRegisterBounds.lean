@@ -20,6 +20,7 @@ def instructionCheck (radix : Nat) : Instruction → Bool
   | .mov source _ | .mul source | .add source _ | .adc source _ |
     .sub source _ | .sbb source _ | .cmov source _ => operandCheck radix source
   | .shl count _ | .shr count _ => decide (0 < count ∧ count < 64)
+  | .clear _ => true
 
 def codeCheck (radix : Nat) (code : List Instruction) : Bool := code.all (instructionCheck radix)
 
@@ -99,6 +100,7 @@ theorem execute_bound (radix : Nat) (state : State) (instruction : Instruction)
       split
       · exact put_bound radix state destination _ within (read_bound radix state source within checked)
       · exact within
+  | clear destination => exact write_bound radix state destination 0 0 within positive (by omega)
 
 theorem run_bound (radix : Nat) (state : State) (code : List Instruction)
     (positive : 0 < radix) (within : Bounded radix state) (checked : codeCheck radix code = true) :

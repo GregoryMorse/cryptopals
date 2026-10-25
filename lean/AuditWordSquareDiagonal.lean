@@ -1,0 +1,7 @@
+import WordSquareDiagonal
+
+#print axioms Cryptopals.WordSquareDiagonal.product_high_plus_bit
+#print axioms Cryptopals.WordSquareDiagonal.pair_contract
+#print axioms Cryptopals.WordSquareDiagonal.last_contract
+#print axioms Cryptopals.WordSquareDiagonal.assembly_identity
+#print axioms Cryptopals.WordSquareDiagonal.square_contract

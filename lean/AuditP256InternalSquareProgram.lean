@@ -1,0 +1,4 @@
+import P256InternalSquareProgram
+
+#print axioms Cryptopals.P256InternalSquareProgram.instruction_count
+#print axioms Cryptopals.P256InternalSquareProgram.partition_exact

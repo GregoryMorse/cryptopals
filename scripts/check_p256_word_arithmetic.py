@@ -1,8 +1,8 @@
 """Compare pinned word schedules with unwrapped integer arithmetic only.
 
 This is deterministic regression evidence, separate from the Lean proofs
-of the normalized algorithm and literal internal multiplier. Optimized-square
-and public/interleaved literal bridges remain open.
+of the normalized algorithm, literal internal multiplier and both optimized
+squares. Public multiplication and decoder literal bridges remain open.
 No historical binary, point formula, protocol or recovery routine executes.
 """
 
@@ -17,6 +17,8 @@ from itertools import product
 
 from _common import ROOT, entrypoint
 from generate_p256_internal_mul_lean import render
+from generate_p256_square_lean import render as render_square
+from generate_p256_square_lean import render_renamings
 from generate_p256_word_programs import SOURCE_HASH, extract
 
 SOURCES = (
@@ -29,6 +31,10 @@ SOURCES = (
     "scripts/check_p256_word_arithmetic.py",
     "scripts/generate_p256_internal_mul_lean.py",
     "lean/P256InternalMulProgram.lean",
+    "scripts/generate_p256_square_lean.py",
+    "lean/P256InternalSquareProgram.lean",
+    "lean/P256PublicSquareProgram.lean",
+    "lean/P256SquareRenamings.lean",
 )
 
 
@@ -50,6 +56,16 @@ def main() -> None:
     assert (ROOT / "lean/P256InternalMulProgram.lean").read_text(
         encoding="utf-8"
     ) == render()
+    for variant, module in (
+        ("Internal", "P256InternalSquareProgram"),
+        ("Public", "P256PublicSquareProgram"),
+    ):
+        assert (ROOT / f"lean/{module}.lean").read_text(
+            encoding="utf-8"
+        ) == render_square(variant)
+    assert (ROOT / "lean/P256SquareRenamings.lean").read_text(
+        encoding="utf-8"
+    ) == render_renamings()
     prime, bound = words.PRIME, words.LIMB_MODULUS
     gap = bound - prime
     quotient = bound // gap

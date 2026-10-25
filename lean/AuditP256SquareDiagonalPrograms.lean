@@ -1,0 +1,6 @@
+import P256SquareDiagonalPrograms
+
+#print axioms Cryptopals.P256SquareDiagonalPrograms.internal_cells
+#print axioms Cryptopals.P256SquareDiagonalPrograms.public_cells
+#print axioms Cryptopals.P256SquareDiagonalPrograms.internal_assembly
+#print axioms Cryptopals.P256SquareDiagonalPrograms.public_assembly

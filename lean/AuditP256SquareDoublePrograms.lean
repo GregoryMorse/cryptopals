@@ -1,0 +1,8 @@
+import P256SquareDoublePrograms
+
+#print axioms Cryptopals.P256SquareDoublePrograms.internal_raw
+#print axioms Cryptopals.P256SquareDoublePrograms.internal_double
+#print axioms Cryptopals.P256SquareDoublePrograms.public_code_renamed
+#print axioms Cryptopals.P256SquareDoublePrograms.public_double
+#print axioms Cryptopals.P256SquareDoublePrograms.internal_input_frame
+#print axioms Cryptopals.P256SquareDoublePrograms.public_input_frame

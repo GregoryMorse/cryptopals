@@ -1,0 +1,23 @@
+import P256SquareCorrect
+
+#print axioms Cryptopals.P256SquareCorrect.internal_input
+#print axioms Cryptopals.P256SquareCorrect.public_input
+#print axioms Cryptopals.P256SquareCorrect.internal_contract
+#print axioms Cryptopals.P256SquareCorrect.public_contract
+#print axioms Cryptopals.P256SquareCorrect.manual_value
+#print axioms Cryptopals.P256SquareCorrect.internal_eq_manual
+#print axioms Cryptopals.P256SquareCorrect.public_eq_manual
+#print axioms Cryptopals.P256SquareCorrect.routes_agree
+#print axioms Cryptopals.P256SquareCorrect.internal_canonical
+#print axioms Cryptopals.P256SquareCorrect.public_canonical
+#print axioms Cryptopals.P256SquareCorrect.internal_raw_residue
+#print axioms Cryptopals.P256SquareCorrect.public_raw_residue
+#print axioms Cryptopals.P256SquareCorrect.internal_raw_canonical_iff
+#print axioms Cryptopals.P256SquareCorrect.public_raw_canonical_iff
+#print axioms Cryptopals.P256SquareCorrect.internal_operands_checked
+#print axioms Cryptopals.P256SquareCorrect.public_operands_checked
+#print axioms Cryptopals.P256SquareCorrect.initial_bound
+#print axioms Cryptopals.P256SquareCorrect.internal_every_prefix
+#print axioms Cryptopals.P256SquareCorrect.public_every_prefix
+#print axioms Cryptopals.P256SquareCorrect.internal_square_prefix
+#print axioms Cryptopals.P256SquareCorrect.public_square_prefix

@@ -1,0 +1,11 @@
+import WordRegisterRenaming
+
+#print axioms Cryptopals.WordRegisterRenaming.read_project
+#print axioms Cryptopals.WordRegisterRenaming.update_project
+#print axioms Cryptopals.WordRegisterRenaming.put_project
+#print axioms Cryptopals.WordRegisterRenaming.write_project
+#print axioms Cryptopals.WordRegisterRenaming.add_project
+#print axioms Cryptopals.WordRegisterRenaming.subtract_project
+#print axioms Cryptopals.WordRegisterRenaming.mul_as_updates
+#print axioms Cryptopals.WordRegisterRenaming.execute_project
+#print axioms Cryptopals.WordRegisterRenaming.run_project

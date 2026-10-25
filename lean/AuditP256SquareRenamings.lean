@@ -1,0 +1,8 @@
+import P256SquareRenamings
+
+#print axioms Cryptopals.P256SquareRenamings.doubleMap_images
+#print axioms Cryptopals.P256SquareRenamings.publicFold_images
+#print axioms Cryptopals.P256SquareRenamings.internalAdd_images
+#print axioms Cryptopals.P256SquareRenamings.internalSelect_images
+#print axioms Cryptopals.P256SquareRenamings.publicAdd_images
+#print axioms Cryptopals.P256SquareRenamings.publicSelect_images

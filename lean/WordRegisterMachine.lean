@@ -35,6 +35,7 @@ inductive Instruction where
   | shl : Nat → Nat → Instruction
   | shr : Nat → Nat → Instruction
   | cmov : Operand → Nat → Instruction
+  | clear : Nat → Instruction
   deriving DecidableEq
 
 def read (state : State) : Operand → Nat
@@ -76,6 +77,7 @@ def execute (radix : Nat) (state : State) : Instruction → State
         ((state.registers destination / 2 ^ (count - 1)) % 2)
   | .cmov source destination =>
       if state.carry = 1 then put state destination (read state source) else state
+  | .clear destination => writeFlag state destination 0 0
 
 def run (radix : Nat) : List Instruction → State → State
   | [], state => state

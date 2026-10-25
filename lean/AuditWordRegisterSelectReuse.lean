@@ -1,0 +1,15 @@
+import WordRegisterSelectReuse
+
+#print axioms Cryptopals.WordRegisterSelectReuse.select_partition
+#print axioms Cryptopals.WordRegisterSelectReuse.add_partition
+#print axioms Cryptopals.WordRegisterSelectReuse.mov_unchanged
+#print axioms Cryptopals.WordRegisterSelectReuse.copy_unchanged
+#print axioms Cryptopals.WordRegisterSelectReuse.suffix_exact
+#print axioms Cryptopals.WordRegisterSelectReuse.add_suffix_exact
+#print axioms Cryptopals.WordRegisterSelectReuse.select_canonical
+#print axioms Cryptopals.WordRegisterSelectReuse.renamed_select
+#print axioms Cryptopals.WordRegisterSelectReuse.renamed_suffix
+#print axioms Cryptopals.WordRegisterSelectReuse.renamed_add
+#print axioms Cryptopals.WordRegisterSelectReuse.renamed_add_suffix
+#print axioms Cryptopals.WordRegisterSelectReuse.add_chain_comm
+#print axioms Cryptopals.WordRegisterSelectReuse.finish_comm

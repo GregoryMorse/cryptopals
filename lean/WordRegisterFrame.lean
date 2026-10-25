@@ -12,7 +12,7 @@ def writes : Instruction → List Nat
   | .mul _ => [0, 1]
   | .mov _ destination | .add _ destination | .adc _ destination |
     .sub _ destination | .sbb _ destination | .shl _ destination |
-    .shr _ destination | .cmov _ destination => [destination]
+    .shr _ destination | .cmov _ destination | .clear destination => [destination]
 
 theorem execute_preserves (radix : Nat) (state : State) (instruction : Instruction) (index : Nat)
     (outside : index ∉ writes instruction) :
