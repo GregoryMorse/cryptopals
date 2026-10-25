@@ -97,10 +97,10 @@ Both tails are proved from their actual incoming states.
 
 Every new source/audit target and each exact-name axiom-query batch uses
 `-M 2048` on Lean 4.35.0-rc3. Existing dependency caps are retained. The
-combined freshness and axiom audit passes **3,683 exact endpoints** across
-**1,307 local source/audit modules**, with **1,314 current main pins**.
+combined freshness and axiom audit passes **3,768 exact endpoints** across
+**1,339 local source/audit modules**, with **1,346 current main pins**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. The focused receipt
-also pins source transcription/regeneration, for **1,324 hashes**.
+also pins source transcription/regeneration, for **1,356 hashes**.
 
 ## Regeneration and separate regression evidence
 
@@ -129,6 +129,8 @@ The five point primitives are closed in A3b.1 with 124 endpoints and all
 in A3b.2 with 95 endpoints and actual-field primality; see
 [the doubling map](P256_POINT_DOUBLING.md). Full addition is also closed with
 59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md).
+Mixed addition is also closed with
+85 endpoints in A3b.4; see [its map](P256_MIXED_ADDITION.md).
 
 1. **A3b.4:** compose the literal historical point formulas with the proved
    word primitives, retaining canonical-entry premises and actual raw

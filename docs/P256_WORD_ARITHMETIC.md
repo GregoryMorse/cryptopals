@@ -69,8 +69,8 @@ identity and both complete optimized register schedules are proved in A3a.3.
 
 All modules and their `Audit...` counterparts are registered. Every endpoint
 is included by name in `scripts/check_mathematical_proofs.py`.
-The completed combined audit passes **3,683 exact mathematical endpoints**
-across **1,307 local source/audit modules**, with all **1,314 input pins**
+The completed combined audit passes **3,768 exact mathematical endpoints**
+across **1,339 local source/audit modules**, with all **1,346 input pins**
 matching. Every new endpoint has only standard axiom dependencies.
 
 | Module | Endpoints | Mathematical result |
@@ -157,13 +157,12 @@ instructions with 124 additional endpoints; see
 [the primitive map](P256_POINT_PRIMITIVES.md). Complete point doubling is also closed
 in A3b.2 with 95 endpoints and actual-field primality; see
 [the doubling map](P256_POINT_DOUBLING.md). Full addition is also closed with
-59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md). The remaining composition
+59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md).
+Mixed addition is also closed with
+85 endpoints in A3b.4; see [its map](P256_MIXED_ADDITION.md). The remaining composition
 steps add no parent queue rows.
 
-1. **A3b.4 — Historical point arithmetic.** Compose the literal point formulas
-   with these source-refined primitives. State the canonical-entry premises
-   and track actual noncanonical integers through all present branches.
-2. **A3c.1–2 — Historical scalar-window arithmetic.** Compose table construction,
+1. **A3c.1–2 — Historical scalar-window arithmetic.** Compose table construction,
    source window extraction, signed updates and final coordinates with A3b.
 
 Protocol observation/classification, adaptive recovery, distribution laws,

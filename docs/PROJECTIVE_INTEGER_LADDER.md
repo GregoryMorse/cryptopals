@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-25. Mathematical gate **M14** extracts the reduced-integer
 ladder boundary from mixed parent rows 20–21. It adds **32 exact endpoints**
 in three modules, all compiled without diagnostics under Lean 4.35.0-rc3
-with `-M 2048`. The combined audit passes **3,683 exact endpoints** over **1,307 local
-modules** with all **1,314 pinned inputs** current. Only `propext`,
+with `-M 2048`. The combined audit passes **3,768 exact endpoints** over **1,339 local
+modules** with all **1,346 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. New source/audit targets and
 each exact query use `-M 2048`; retained dependency caps are unchanged.
 

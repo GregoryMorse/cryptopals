@@ -8,9 +8,9 @@ schedules and **624 instructions** have complete arithmetic refinement,
 in **424 word-arithmetic endpoints**. The [focused receipt](benchmarks/p256-public-word-proofs.json)
 lists every endpoint, compilation result and current source hash.
 
-The combined audit passes **3,683 exact endpoints** across **1,307 local
-source/audit modules**, with **1,314 current main pins**. The focused receipt
-adds transcription/regeneration inputs for **1,324 hashes**. New targets
+The combined audit passes **3,768 exact endpoints** across **1,339 local
+source/audit modules**, with **1,346 current main pins**. The focused receipt
+adds transcription/regeneration inputs for **1,356 hashes**. New targets
 and all three exact-name axiom queries use `-M 2048` on Lean 4.35.0-rc3;
 retained dependency caps are unchanged. Only `propext`, `Quot.sound` and
 `Classical.choice` occur.
@@ -161,8 +161,9 @@ Complete point doubling is also closed
 in A3b.2 with 95 endpoints and actual-field primality; see
 [the doubling map](P256_POINT_DOUBLING.md). Full addition is also closed with
 59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md).
-Next are **A3b.4 mixed addition**, then
-**A3c.1–2 scalar-window tables and iteration**. The point proofs must retain
+Mixed addition is also closed with
+85 endpoints in A3b.4; see [its map](P256_MIXED_ADDITION.md).
+Next are **A3c.1–2 scalar-window tables and iteration**. The point proofs must retain
 actual bounded raw integers, including noncanonical intermediates, and
 derive the exact domain of the canonical group formulas.
 A3c composes real tables, window

@@ -2,9 +2,12 @@
 
 Checkpoint: 2026-10-25. A3b.4 has **85 directly compiled endpoints in 16
 modules**, each checked with Lean 4.35.0-rc3 and `-M2048`, with no compiler
-diagnostics. The combined axiom/freshness audit is pending at this source
-checkpoint. Its final receipt will be
-[`p256-point-mixed-proofs.json`](benchmarks/p256-point-mixed-proofs.json).
+diagnostics. The combined freshness/axiom audit passes **3,768 exact
+endpoints** across **1,339 local source/audit modules**, with all **1,346
+main pins** current. Only `propext`, `Quot.sound` and `Classical.choice`
+occur; all three family queries use `-M2048`. **A3b.4 is closed for its
+documented mathematical domains.** See the
+[focused receipt](benchmarks/p256-point-mixed-proofs.json).
 
 The preceding [full-addition proof](P256_POINT_ADDITION.md) remains closed.
 This extension covers deterministic word arithmetic, finite SIMD operations

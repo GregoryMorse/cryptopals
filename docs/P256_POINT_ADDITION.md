@@ -2,8 +2,8 @@
 
 A3b.3 contains **59 theorem endpoints in 10 new modules**. All directly
 compile with Lean 4.35.0-rc3, no diagnostics and a 2,048 MiB cap. The
-combined freshness/axiom audit passes **3,683 exact endpoints** across
-**1,307 local source/audit modules**, with all **1,314 main pins** current.
+combined freshness/axiom audit passes **3,768 exact endpoints** across
+**1,339 local source/audit modules**, with all **1,346 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur; every family
 query uses `-M 2048`. **A3b.3 is closed for its explicit raw/range/geometric
 domains.** See [the focused receipt](benchmarks/p256-point-add-proofs.json).
@@ -151,6 +151,7 @@ generated Lean/data artifacts and checks the source-to-DAG correspondence.
 The combined proof command is
 `python scripts/check_mathematical_proofs.py --refresh`.
 
-Next: A3b.4 mixed addition, then A3c.1 window tables and A3c.2 complete
-scalar iteration. No mixed parent row or repository-wide release gate
+A3b.4 mixed addition is closed with 85 endpoints; see
+[its map](P256_MIXED_ADDITION.md).
+Next: A3c.1 window tables, then A3c.2 complete scalar iteration. No mixed parent row or repository-wide release gate
 closes solely from this mathematics receipt.
