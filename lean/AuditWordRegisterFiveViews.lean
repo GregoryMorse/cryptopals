@@ -1,0 +1,5 @@
+import WordRegisterFiveViews
+
+#print axioms Cryptopals.WordRegisterFiveViews.five_rename
+#print axioms Cryptopals.WordRegisterFiveViews.five_run_transfer
+#print axioms Cryptopals.WordRegisterFiveViews.pair_run_transfer

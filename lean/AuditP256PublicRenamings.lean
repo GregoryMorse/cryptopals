@@ -5,3 +5,11 @@ import P256PublicRenamings
 #print axioms Cryptopals.P256PublicRenamings.decodeFold2_images
 #print axioms Cryptopals.P256PublicRenamings.decodeFold3_images
 #print axioms Cryptopals.P256PublicRenamings.decodeSelect_images
+#print axioms Cryptopals.P256PublicRenamings.wideFold0_images
+#print axioms Cryptopals.P256PublicRenamings.wideFold1_images
+#print axioms Cryptopals.P256PublicRenamings.column1_images
+#print axioms Cryptopals.P256PublicRenamings.wideFold2_images
+#print axioms Cryptopals.P256PublicRenamings.column2_images
+#print axioms Cryptopals.P256PublicRenamings.wideFold3_images
+#print axioms Cryptopals.P256PublicRenamings.column3_images
+#print axioms Cryptopals.P256PublicRenamings.mulSelect_images

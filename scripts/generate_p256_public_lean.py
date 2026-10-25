@@ -122,6 +122,16 @@ def render_layouts() -> str:
         8: 4,
         9: 5,
     }
+    for index in range(4):
+        bank = tuple(4 + (offset + index) % 6 for offset in range(6))
+        layouts[f"wideFold{index}"] = {0: 0, 1: 1, 14: 11} | dict(
+            zip(range(2, 8), bank, strict=True)
+        )
+        if index:
+            layouts[f"column{index}"] = {0: 0, 1: 1, 10: 10, 11: 11} | dict(
+                zip(range(4, 10), bank, strict=True)
+            )
+    layouts["mulSelect"] = layouts["decodeSelect"] | {14: 6}
     text = (
         "import WordRegisterRenaming\n\nset_option autoImplicit false\n\n"
         "/-! Computed physical register permutations; implicit MUL registers\n"

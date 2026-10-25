@@ -1,0 +1,6 @@
+import WordRegisterProductColumn
+
+#print axioms Cryptopals.WordRegisterProductColumn.first_exact
+#print axioms Cryptopals.WordRegisterProductColumn.first_carry
+#print axioms Cryptopals.WordRegisterProductColumn.prefix_top
+#print axioms Cryptopals.WordRegisterProductColumn.column_exact

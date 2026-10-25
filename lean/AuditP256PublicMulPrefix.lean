@@ -1,0 +1,5 @@
+import P256PublicMulPrefix
+
+#print axioms Cryptopals.P256PublicMulPrefix.instruction_count
+#print axioms Cryptopals.P256PublicMulPrefix.program_partition
+#print axioms Cryptopals.P256PublicMulPrefix.source_contract

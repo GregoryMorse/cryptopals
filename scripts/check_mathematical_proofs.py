@@ -141,6 +141,23 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "WordInterleavedMontgomery",
+    "WordFiveAddition",
+    "P256WideMontgomeryFold",
+    "WordRegisterFiveViews",
+    "WordProductColumn",
+    "WordRegisterWideFold",
+    "WordRegisterColumnLast",
+    "WordRegisterProductColumn",
+    "WordRegisterSixTransfer",
+    "WordRegisterWideContract",
+    "P256PublicMulColumns",
+    "P256PublicMulFolds",
+    "P256PublicMulFrames",
+    "P256PublicMulStages",
+    "P256PublicMulPrefix",
+    "P256PublicMulSelector",
+    "P256PublicMulCorrect",
     "P256DecodeProgram",
     "P256PublicMulProgram",
     "P256PublicRenamings",
@@ -1116,9 +1133,21 @@ def main() -> None:
         "and public word-array transfers. All 119 internal and 127 public "
         "instructions are retained, both results agree, and every instruction "
         "prefix preserves word/flag bounds. Raw residue, canonical-input "
-        "output and the exact raw canonicality threshold compose. Public "
-        "multiplier/decoder literal refinement, point/window composition "
-        "and native compiler/ABI claims remain outside this result. "
+        "output and the exact raw canonicality threshold compose. All 60 "
+        "literal decoder instructions now equal the complete manual decoder "
+        "on every bounded raw input, including actual zero destinations, "
+        "the shortened selector, fixed transfers and every-prefix bounds. "
+        "The general interleaved column/reduction recurrence equals full "
+        "Montgomery reduction in every width. Every actual public product "
+        "column, separate high carry update, sixth carry word, rotating "
+        "five-word fold and cleared old low word is connected to that "
+        "recurrence. All 162 public multiplication instructions equal the "
+        "complete manual product on every bounded raw input; both literal "
+        "multipliers agree. Raw/canonical contracts, the literal boundary "
+        "counterexample and every prefix bound compose. All five word "
+        "schedules and all 624 instructions have complete arithmetic "
+        "refinement. Point/window composition and native compiler/ABI "
+        "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "

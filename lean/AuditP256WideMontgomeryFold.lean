@@ -1,0 +1,11 @@
+import P256WideMontgomeryFold
+
+#print axioms Cryptopals.P256WideMontgomeryFold.lower_bound
+#print axioms Cryptopals.P256WideMontgomeryFold.correction_bound
+#print axioms Cryptopals.P256WideMontgomeryFold.correction_value
+#print axioms Cryptopals.P256WideMontgomeryFold.input_split
+#print axioms Cryptopals.P256WideMontgomeryFold.input_low
+#print axioms Cryptopals.P256WideMontgomeryFold.input_high
+#print axioms Cryptopals.P256WideMontgomeryFold.fold_equation
+#print axioms Cryptopals.P256WideMontgomeryFold.fold_contract
+#print axioms Cryptopals.P256WideMontgomeryFold.extend_contract

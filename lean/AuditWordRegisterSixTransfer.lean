@@ -1,0 +1,4 @@
+import WordRegisterSixTransfer
+
+#print axioms Cryptopals.WordRegisterSixTransfer.six_run_transfer
+#print axioms Cryptopals.WordRegisterSixTransfer.pair_run_transfer

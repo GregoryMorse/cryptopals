@@ -1,0 +1,16 @@
+import P256PublicMulCorrect
+
+#print axioms Cryptopals.P256PublicMulCorrect.stores_exact
+#print axioms Cryptopals.P256PublicMulCorrect.source_contract
+#print axioms Cryptopals.P256PublicMulCorrect.input_views
+#print axioms Cryptopals.P256PublicMulCorrect.multiply_contract
+#print axioms Cryptopals.P256PublicMulCorrect.multiply_eq_manual
+#print axioms Cryptopals.P256PublicMulCorrect.routes_agree
+#print axioms Cryptopals.P256PublicMulCorrect.canonical_output
+#print axioms Cryptopals.P256PublicMulCorrect.raw_residue
+#print axioms Cryptopals.P256PublicMulCorrect.raw_canonical_iff
+#print axioms Cryptopals.P256PublicMulCorrect.operands_checked
+#print axioms Cryptopals.P256PublicMulCorrect.initial_bound
+#print axioms Cryptopals.P256PublicMulCorrect.every_prefix
+#print axioms Cryptopals.P256PublicMulCorrect.multiply_prefix
+#print axioms Cryptopals.P256PublicMulCorrect.literal_boundary_noncanonical

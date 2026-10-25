@@ -1,0 +1,5 @@
+import WordRegisterColumnLast
+
+#print axioms Cryptopals.WordRegisterColumnLast.prepare_exact
+#print axioms Cryptopals.WordRegisterColumnLast.tail_exact
+#print axioms Cryptopals.WordRegisterColumnLast.source_exact

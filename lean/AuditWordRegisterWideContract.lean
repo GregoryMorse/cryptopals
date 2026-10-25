@@ -1,0 +1,4 @@
+import WordRegisterWideContract
+
+#print axioms Cryptopals.WordRegisterWideContract.source_contract
+#print axioms Cryptopals.WordRegisterWideContract.cleared_contract
