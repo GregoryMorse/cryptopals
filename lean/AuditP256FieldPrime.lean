@@ -1,0 +1,13 @@
+import P256FieldPrime
+
+#print axioms Cryptopals.P256FieldPrime.prime_6700417
+#print axioms Cryptopals.P256FieldPrime.prime_204061199
+#print axioms Cryptopals.P256FieldPrime.prime_34282281433
+#print axioms Cryptopals.P256FieldPrime.prime_66417393611
+#print axioms Cryptopals.P256FieldPrime.prime_11290956913871
+#print axioms Cryptopals.P256FieldPrime.prime_46076956964474543
+#print axioms Cryptopals.P256FieldPrime.prime_774023187263532362759620327192479577272145303
+#print axioms Cryptopals.P256FieldPrime.prime_835945042244614951780389953367877943453916927241
+#print axioms Cryptopals.P256FieldPrime.prime_115792089210356248762697446949407573530086143415290314195533631308867097853951
+#print axioms Cryptopals.P256FieldPrime.field_prime
+#print axioms Cryptopals.P256FieldPrime.field_characteristic

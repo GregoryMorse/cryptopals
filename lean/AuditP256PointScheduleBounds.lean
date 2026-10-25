@@ -1,0 +1,16 @@
+import P256PointScheduleBounds
+
+#print axioms Cryptopals.P256PointScheduleBounds.some_bound
+#print axioms Cryptopals.P256PointScheduleBounds.none_bound
+#print axioms Cryptopals.P256PointScheduleBounds.read_bound
+#print axioms Cryptopals.P256PointScheduleBounds.write_bound
+#print axioms Cryptopals.P256PointScheduleBounds.returned_bound
+#print axioms Cryptopals.P256PointScheduleBounds.frame_bound
+#print axioms Cryptopals.P256PointScheduleBounds.output_bound
+#print axioms Cryptopals.P256PointScheduleBounds.mapped_bound
+#print axioms Cryptopals.P256PointScheduleBounds.binary_bound
+#print axioms Cryptopals.P256PointScheduleBounds.execute_bound
+#print axioms Cryptopals.P256PointScheduleBounds.run_bound
+#print axioms Cryptopals.P256PointScheduleBounds.initial_bound
+#print axioms Cryptopals.P256PointScheduleBounds.prefix_succeeds
+#print axioms Cryptopals.P256PointScheduleBounds.every_prefix_bound

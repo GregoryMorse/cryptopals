@@ -10,6 +10,8 @@ data/research/go181/word-programs.json text eol=lf
 data/research/go181/point-macros.json text eol=lf
 data/research/go181/half-program.json text eol=lf
 data/research/go181/control-programs.json text eol=lf
+data/research/go181/point-double.json text eol=lf
+data/research/go181/p256-field-primality.json text eol=lf
 
 ###############################################################################
 # Set default behavior for command prompt diff.

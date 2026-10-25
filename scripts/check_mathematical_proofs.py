@@ -141,6 +141,21 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256PointAlgebra",
+    "P256RawPointOps",
+    "P256FieldPrimitives",
+    "P256PointSchedule",
+    "P256PointScheduleBounds",
+    "P256DoubleProgram",
+    "P256DoubleSource",
+    "P256DoubleField",
+    "P256DoubleGeometry",
+    "P256DoubleCorrect",
+    "P256PointCalls",
+    "P256PointTransfers",
+    "P256DoublePrefixes",
+    "P256FieldPrime",
+    "P256DoubleConcrete",
     "WordRawSelector",
     "P256RawAddition",
     "P256InlinePrograms",
@@ -1177,7 +1192,23 @@ def main() -> None:
         "noncanonical zero representations. Canonical-looking wrong "
         "residues from wrapped sums/differences are proved, not hidden by "
         "normalization. Total bounded-word APIs compose these contracts. "
-        "Point/window composition and native compiler/ABI "
+        "The complete historical point-double dataflow now refines all "
+        "nineteen raw arithmetic operations, including all 48 scheduled "
+        "loads, stores, copies and calls. Unproved callee banks are killed; "
+        "every read and every prefix succeeds from the supplied input. "
+        "All reached words, integers, frame slots and outputs are bounded. "
+        "Every call is linked to its complete literal arithmetic program "
+        "and every instruction prefix; all four-word MOV schedules, flag "
+        "preservation and frame-address disjointness are proved. The exact "
+        "cost is 1310 primitive arithmetic instructions and 116 transfers. "
+        "An unconditional theorem returns the exact raw final coordinates. "
+        "Ten explicitly computed range gates suffice for the complete "
+        "Montgomery field trace, Jacobian a=-3 double and actual group law, "
+        "including infinity and vertical tangents. These gates are diagnostic "
+        "mathematical hypotheses, not source-added guards. A nine-node "
+        "recursive Lucas certificate proves the actual P-256 modulus prime "
+        "and instantiates the result in its concrete ZMod field. Full/mixed "
+        "point addition, scalar windows and native compiler/ABI "
         "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

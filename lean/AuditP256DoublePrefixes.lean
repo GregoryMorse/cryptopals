@@ -1,0 +1,6 @@
+import P256DoublePrefixes
+
+#print axioms Cryptopals.P256DoublePrefixes.word_operations_closed
+#print axioms Cryptopals.P256DoublePrefixes.every_word_prefix
+#print axioms Cryptopals.P256DoublePrefixes.every_integer_prefix
+#print axioms Cryptopals.P256DoublePrefixes.expanded_instruction_counts

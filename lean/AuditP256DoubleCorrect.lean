@@ -1,0 +1,11 @@
+import P256DoubleCorrect
+
+#print axioms Cryptopals.P256DoubleCorrect.words_return
+#print axioms Cryptopals.P256DoubleCorrect.integers_return
+#print axioms Cryptopals.P256DoubleCorrect.output_bounded
+#print axioms Cryptopals.P256DoubleCorrect.exact_raw_output
+#print axioms Cryptopals.P256DoubleCorrect.unconditional_source_return
+#print axioms Cryptopals.P256DoubleCorrect.packed_input_bounded
+#print axioms Cryptopals.P256DoubleCorrect.literal_word_field_formula
+#print axioms Cryptopals.P256DoubleCorrect.complete_source_group
+#print axioms Cryptopals.P256DoubleCorrect.checked_source_group

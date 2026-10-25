@@ -1,0 +1,4 @@
+import P256DoubleSource
+
+#print axioms Cryptopals.P256DoubleSource.complete_schedule
+#print axioms Cryptopals.P256DoubleSource.complete_schedule_succeeds

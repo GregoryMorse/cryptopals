@@ -1,0 +1,42 @@
+{
+  "recordedAtUtc": "2026-10-25T15:17:35.083621+00:00",
+  "passed": true,
+  "scope": "Pure complete point-doubling arithmetic and dataflow; no native ABI or protocol execution.",
+  "sourceSha256": {
+    ".gitattributes": "4557fa82591c8e0c9a384d0f7a76d63bf47336dd9435f593c64b8d903b9b06f0",
+    "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+    "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
+    "data/research/go181/point-macros.json": "aa0b03779148ff33d86b635ffb0debe1558458ca7efd0540bad4223de7337947",
+    "data/research/go181/half-program.json": "8aa9db158c465975880cf5773045d18e1a25997852f37fd69276bca17dd9d833",
+    "data/research/go181/point-double.json": "bf2b1a81ea1314c1982687aeefd45cf5b6f3b90865c942515e34be85fbc7cdce",
+    "data/research/go181/control-programs.json": "4cf9fa5c03014262968e086e3ba7b00b99a3b41448afd63b418a1cb5d713a170",
+    "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
+    "lean/P256DoubleProgram.lean": "e889f03bafc37cd0a12ca42bd899568b7ae1ea6964e3fa912103ac09dab7ec0e",
+    "scripts/generate_p256_point_double.py": "293fe2591473dadf60279d26aa947c23d3e45021453c6cf1b9e64d1bcd5c81c8",
+    "scripts/check_p256_point_double.py": "aecd143bb0b7b760e6940ac8d6e87e345b1662b56a05cf38bd76ed1fcef8f5fb",
+    "scripts/generate_p256_half_program.py": "9fc66b4ef93f4eb397f4beaf92bb747cf1b310bf5004e214af72bae37af26c2a",
+    "scripts/generate_p256_inline_programs.py": "3532caad25629d45ee5b8d462aeed4d1d10460260c8090f4a4c538480065b693",
+    "scripts/generate_p256_control_programs.py": "f1f595742e18a93ffac681cfc0023e0d0382b397e46c0251b13f6fbefa2b7c34",
+    "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
+    "scripts/generate_p256_internal_mul_lean.py": "60b71bddad6eb3645f617c849cc36b2b1d9d44193204a579647aa1801b254732",
+    "data/research/go181/p256-field-primality.json": "cbe6d2e2cb25ce8d72c04e861e752ac301b387e19e86ce6018de1319b2e6d388",
+    "scripts/generate_p256_field_prime.py": "0a4bffde7024806f3e6291c7f7c99e4714848ea066972e2bfe4f5a2baa015c0d",
+    "lean/P256FieldPrime.lean": "05b2cdc67adca862a3dc7049898841bca07d8b688bfbf4658cc54f890b821559"
+  },
+  "cases": 952,
+  "safeFieldCases": 867,
+  "unsafeRawCases": 85,
+  "failedRangeGates": {
+    "mminus": 16,
+    "y2": 64,
+    "mplus": 8
+  },
+  "scheduleSteps": 48,
+  "primitiveCallsPerCase": 19,
+  "arithmeticInstructionsPerCase": 1310,
+  "wordTransfersPerCase": 116,
+  "totalArithmeticInstructions": 1247120,
+  "totalWordTransfers": 110432,
+  "inputMatrixSha256": "ac14673f25edb88681d0117295f96aec6054617425242ecf96cf240865dc9e4a"
+}
