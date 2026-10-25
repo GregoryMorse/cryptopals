@@ -141,6 +141,13 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256CurveParameters",
+    "IntegerJacobianScalar",
+    "P256OrderPrime",
+    "P256GeneratorOrder",
+    "CurveCardinalityHasseBound",
+    "P256CurveCardinality",
+    "P256PublicConcrete",
     "P256ScalarHorner",
     "P256ScalarCoefficientStep",
     "P256ScalarCoefficientLoop",
@@ -719,8 +726,9 @@ def main() -> None:
     work.mkdir(parents=True, exist_ok=True)
     # Keep large numerical certificates separate from symbolic mathematics
     # and binary-field arithmetic. Classification follows the actual pinned
-    # dependency graph; every exact endpoint is queried once at 2 GiB.
-    binary_field, numerical_lll = {}, {}
+    # dependency graph; the deep Hasse consumers use a separate 4 GiB batch.
+    # All other exact endpoints retain their 2 GiB query cap.
+    binary_field, numerical_lll, curve_cardinality = {}, {}, {}
     for module in closure:
         assert all(name in binary_field for name in dependencies[module])
         binary_field[module] = module == "GF128Polynomial" or any(
@@ -729,14 +737,24 @@ def main() -> None:
         numerical_lll[module] = module.startswith("ConcreteLll62TableBlock") or any(
             numerical_lll[name] for name in dependencies[module]
         )
+        curve_cardinality[module] = module == "CurveCardinalityHasseBound" or any(
+            curve_cardinality[name] for name in dependencies[module]
+        )
     assert not any(binary_field[m] and numerical_lll[m] for m in MODULES)
     batches = [
         (
             "SymbolicMathematics",
-            [m for m in MODULES if not binary_field[m] and not numerical_lll[m]],
+            [
+                m
+                for m in MODULES
+                if not binary_field[m]
+                and not numerical_lll[m]
+                and not curve_cardinality[m]
+            ],
         ),
         ("NumericalLll", [m for m in MODULES if numerical_lll[m]]),
         ("BinaryField", [m for m in MODULES if binary_field[m]]),
+        ("CurveCardinality", [m for m in MODULES if curve_cardinality[m]]),
     ]
     queried, found, logs, query_receipts = [], [], [], []
     for label, modules in batches:
@@ -760,12 +778,16 @@ def main() -> None:
         batch_setup = dict(setup, name=source.stem, importArts=artifacts)
         setup_path = work / f"{source.stem}.setup.json"
         setup_path.write_text(json.dumps(batch_setup), encoding="utf-8")
-        print(f"Querying {label}: {len(names)} exact endpoints at 2048 MiB", flush=True)
+        memory_cap = 4096 if label == "CurveCardinality" else 2048
+        print(
+            f"Querying {label}: {len(names)} exact endpoints at {memory_cap} MiB",
+            flush=True,
+        )
         result = subprocess.run(
             [
                 str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
                 "-M",
-                "2048",
+                str(memory_cap),
                 str(source),
                 "--setup",
                 str(setup_path),
@@ -790,7 +812,7 @@ def main() -> None:
                 "name": label,
                 "modules": modules,
                 "theorems": len(names),
-                "memoryCapMiB": 2048,
+                "memoryCapMiB": memory_cap,
                 "exitCode": result.returncode,
                 "querySourceSha256": sha256(source.read_bytes()).hexdigest(),
             }
@@ -812,9 +834,12 @@ def main() -> None:
         "recordedAtUtc": datetime.now(UTC).isoformat(),
         "passed": True,
         "toolchain": (lean / "lean-toolchain").read_text().strip(),
-        "memoryCapMiB": 2048,
-        "memoryCapScope": "Listed mathematical source/audit targets "
-        "and each dependency-family endpoint query; "
+        "memoryCapMiB": max(batch["memoryCapMiB"] for batch in query_receipts),
+        "defaultMemoryCapMiB": 2048,
+        "memoryCapScope": "The default source/audit/query cap is 2048 MiB. "
+        "P256CurveCardinality, P256PublicConcrete, their audits and the "
+        "Hasse bridge audit/query use 4096 MiB after verified 2048 MiB "
+        "memory exhaustion while importing the complete Hasse development; "
         "retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
@@ -1381,6 +1406,10 @@ def main() -> None:
         "unneeded range gates. Manual byte reduction uses one subtraction "
         "per bit and composes with the public wrapper; unreduced scalar "
         "periodicity has an explicit point-annihilator premise. These are "
+        "supplemented for the actual standard curve by a ten-node scalar-order "
+        "Lucas proof, 32 exact generator blocks, Hasse/Lagrange cardinality "
+        "and the proved annihilator of every curve point; its public theorem "
+        "therefore needs no supplied order/period premise. These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
         "The A2 arithmetic extension proves every canonical root occurs in "

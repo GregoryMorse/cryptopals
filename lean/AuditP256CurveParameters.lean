@@ -1,0 +1,7 @@
+import P256CurveParameters
+
+#print axioms Cryptopals.P256CurveParameters.elliptic
+#print axioms Cryptopals.P256CurveParameters.generator_nonzero
+#print axioms Cryptopals.P256CurveParameters.generator_coordinates
+#print axioms Cryptopals.P256CurveParameters.coordinates_bounded
+#print axioms Cryptopals.P256CurveParameters.order_width
