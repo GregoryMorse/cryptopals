@@ -6,15 +6,15 @@ in root `lean/*.lean` modules. The scanner now includes same-line
 attributes and public/protected declarations; seven regression tests
 cover the scanner and dependency freshness behavior.
 
-The existing `Audit*.lean` files list 17,689 unique names, of which 17,564
-match the current public inventory. Another 15,100 public names are absent
-from those *audit listings*, not absent from the Lean sources. There are
-189 repeated static listings. The generated gate groups the 15,100
-additional names into 115 batches and asks Lean for each theorem's
+At that inventory checkpoint, `Audit*.lean` files listed 17,689 unique names,
+of which 17,564 matched the public inventory. Another 15,100 public names
+were absent from those *audit listings*, not absent from the Lean sources.
+The inventory recorded 189 repeated static listings. The generated gate
+grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **3,157 exact endpoints**
-across **1136 local source/audit modules**, with all **1143 pinned inputs**
+The current mathematics-first checkpoint passes **3,277 exact endpoints**
+across **1174 local source/audit modules**, with all **1181 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -50,8 +50,11 @@ fold carries, exact fifth-word selector, decoder and bounded raw
 noncanonical counterexample. A3a.2 adds 84 endpoints for every literal
 internal-multiplier instruction, complete manual word equality and every
 prefix's word/flag bounds; see [the source map](P256_INTERNAL_MULTIPLIER.md).
-Optimized-square/public-interleaved bridges and point/window composition
-remain open; see [the word map](P256_WORD_ARITHMETIC.md). The separate
+A3a.3 adds another 120 endpoints for both complete optimized square
+programs, exact manual equality and every prefix bound; see
+[the square map](P256_SQUARE_ARITHMETIC.md). Public multiplier/decoder
+bridges and point/window composition remain open; see
+[the word map](P256_WORD_ARITHMETIC.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because
 the preserved `SubgroupHost57.lean` protocol draft is unregistered. Thus the
 figures above are the earlier successful inventory, not refreshed totals.

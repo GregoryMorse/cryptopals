@@ -89,10 +89,10 @@ actual source state, rather than assumed as an accepted trace.
 | **Total** | **84** | **Pure deterministic arithmetic.** |
 
 Each source/audit target and dependency-family axiom query uses `-M 2048`.
-The completed combined audit passes **3,157 exact endpoints** across
-**1,136 local source/audit modules**, with all **1,143 main input hashes**
+The completed combined audit passes **3,277 exact endpoints** across
+**1,174 local source/audit modules**, with all **1,181 main input hashes**
 matching and only standard axioms. The focused receipt additionally pins
-the source transcription and regeneration inputs, for **1,151 hashes**.
+the source transcription and regeneration inputs, for **1,190 hashes**.
 
 ## Regeneration and independent arithmetic checks
 
@@ -116,12 +116,11 @@ comes from its complete source theorem, not that finite matrix.
 
 ## Remaining boundary
 
-The next math round is **A3a.3: both optimized square schedules**. Their
-six-cross-product/four-diagonal algebraic identity is available; their
-literal carry/dataflow refinement remains open. Then come A3a.4's public
-interleaved multiplier/decoder schedules, A3b's historical point formulas
-and A3c's scalar-window composition. The public multiplier is not proved by
-the internal multiplier's result.
+**A3a.3 is now closed** with 120 endpoints for both complete optimized
+square schedules; see [the square map](P256_SQUARE_ARITHMETIC.md). The
+next math round is **A3a.4: public multiplier and decoder**, followed by
+A3b's historical point formulas and A3c's scalar-window composition. The
+public multiplier is not proved by the internal multiplier's result.
 
 The word machine models unsigned-word arithmetic and the carry/borrow flag.
 Native instruction encoding, calling conventions, compiler/ABI correctness,

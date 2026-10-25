@@ -7,9 +7,10 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 3,157 exact endpoints covering eighteen closed mathematical tasks
-(M01–M16 and A1–A2), the A3a.1 word core and the A3a.2 literal internal
-multiplier. It does not assert new cryptographic distribution laws.
+records 3,277 exact endpoints covering eighteen closed mathematical tasks
+(M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
+multiplier and both A3a.3 optimized squares. It does not assert new
+cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
 shared value. Injectivity of every subgroup tag pair is stronger than the
@@ -3534,9 +3535,15 @@ and A3a.2 now adds 84 exact endpoints proving all 156 literal internal
 multiplier instructions equal the complete manual algorithm. Register
 lifetimes, all rows/rotating folds, zero carry, high-half ADC and the
 fifth-word selector compose, with word/flag bounds for every prefix.
-See [the complete source map](P256_INTERNAL_MULTIPLIER.md). The literal
-optimized-square/public-interleaved bridges A3a.3–4 and point/window
-composition A3b/c remain open; see
+See [the complete source map](P256_INTERNAL_MULTIPLIER.md). A3a.3 now
+adds 120 exact endpoints for both complete optimized square schedules:
+all six cross products, doubled carries, four diagonals, actual carry
+clearing, reductions and final selectors. All 119/127 literal instructions
+equal the computed manual square, including public word transfers. Both
+routes agree on every bounded input; raw/canonical contracts and every
+prefix bound compose. See [the square map](P256_SQUARE_ARITHMETIC.md).
+Public multiplier/decoder bridges A3a.4 and point/window composition
+A3b/c remain open; see
 [the exact word map](P256_WORD_ARITHMETIC.md). No new
 probability hypothesis is introduced by these deterministic results;
 actual transcript/residue interpretation remains separately delegated.

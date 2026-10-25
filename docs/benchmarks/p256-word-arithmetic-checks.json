@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T09:54:35.122703+00:00",
+  "recordedAtUtc": "2026-10-25T11:19:34.902644+00:00",
   "passed": true,
   "scope": "Pure word/integer arithmetic regression; no point, protocol, native ABI or general literal-refinement proof.",
   "sourceSha256": {
@@ -9,9 +9,13 @@
     "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
     "Python/Set8/p256_montgomery.py": "b7266409afa95904a006e98b42217494398f8b67589541b87d38bd1d0876fffd",
     "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
-    "scripts/check_p256_word_arithmetic.py": "8adcef77e2c2a0fb87ae31a9063fc56071e250d05189f8ccbaaed4cb24c4acdb",
+    "scripts/check_p256_word_arithmetic.py": "cd951ad1dc28d1f75cc2124a7314d4a9f45bf10a2f47737c83fdfc99a76df072",
     "scripts/generate_p256_internal_mul_lean.py": "60b71bddad6eb3645f617c849cc36b2b1d9d44193204a579647aa1801b254732",
-    "lean/P256InternalMulProgram.lean": "3440e0c3e9df13cea336c790554a216a45786eac994210161c1552c22bdd6a64"
+    "lean/P256InternalMulProgram.lean": "3440e0c3e9df13cea336c790554a216a45786eac994210161c1552c22bdd6a64",
+    "scripts/generate_p256_square_lean.py": "047793e2186f5accf4a48efcbc138914e2d77a54fd965f56a6e6ab40b78119b4",
+    "lean/P256InternalSquareProgram.lean": "9d5f861bcdafd07c625abb5895ef5ee2963adf9cc8aec254c11c4c21030e6943",
+    "lean/P256PublicSquareProgram.lean": "22e308b411d7ac88ef35967d1af89131bb1399300b732b745e12bae9395125f8",
+    "lean/P256SquareRenamings.lean": "e37f0b398afe305730a207d5333708e4487ca81e811a634a9284ab6f4624067f"
   },
   "inputMatrixSha256": "e1d03f29ffe0b6cfd4538ad01d31a43eb6ef7e996bf4929973e0cd776091ec5a",
   "pairs": 681,
