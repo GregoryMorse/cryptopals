@@ -1,0 +1,12 @@
+import AffineScalarArithmetic
+
+#print axioms Cryptopals.AffineScalarArithmetic.reached_loop
+#print axioms Cryptopals.AffineScalarArithmetic.natural_exact
+#print axioms Cryptopals.AffineScalarArithmetic.signed_exact
+#print axioms Cryptopals.AffineScalarArithmetic.natural_ne_error
+#print axioms Cryptopals.AffineScalarArithmetic.signed_ne_error
+#print axioms Cryptopals.AffineScalarArithmetic.zero_scalar
+#print axioms Cryptopals.AffineScalarArithmetic.identity_scalar
+#print axioms Cryptopals.AffineScalarArithmetic.signed_negation
+#print axioms Cryptopals.AffineScalarArithmetic.repeated_addition
+#print axioms Cryptopals.AffineScalarArithmetic.scalar_composition

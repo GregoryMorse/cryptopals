@@ -1,0 +1,10 @@
+import AffineManualInverse
+
+#print axioms Cryptopals.AffineManualInverse.inverse_nonzero
+#print axioms Cryptopals.AffineManualInverse.inverse_zero
+#print axioms Cryptopals.AffineManualInverse.inverse_none_iff
+#print axioms Cryptopals.AffineManualInverse.inverse_some_iff
+#print axioms Cryptopals.AffineManualInverse.divide_exact
+#print axioms Cryptopals.AffineManualInverse.divide_rejects_zero
+#print axioms Cryptopals.AffineManualInverse.signed_normalization
+#print axioms Cryptopals.AffineManualInverse.inverse_signed_source

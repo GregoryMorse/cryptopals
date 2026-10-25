@@ -1,0 +1,12 @@
+import CanonicalScalarArithmetic
+
+#print axioms Cryptopals.CanonicalScalarArithmetic.natural_exact
+#print axioms Cryptopals.CanonicalScalarArithmetic.signed_exact
+#print axioms Cryptopals.CanonicalScalarArithmetic.counted_exact
+#print axioms Cryptopals.CanonicalScalarArithmetic.counted_budget
+#print axioms Cryptopals.CanonicalScalarArithmetic.natural_canonical
+#print axioms Cryptopals.CanonicalScalarArithmetic.signed_canonical
+#print axioms Cryptopals.CanonicalScalarArithmetic.natural_field_agreement
+#print axioms Cryptopals.CanonicalScalarArithmetic.signed_field_agreement
+#print axioms Cryptopals.CanonicalScalarArithmetic.source_zero_scalar
+#print axioms Cryptopals.CanonicalScalarArithmetic.source_identity

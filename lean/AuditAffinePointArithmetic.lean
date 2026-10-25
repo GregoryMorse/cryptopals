@@ -1,0 +1,11 @@
+import AffinePointArithmetic
+
+#print axioms Cryptopals.AffinePointArithmetic.encode_injective
+#print axioms Cryptopals.AffinePointArithmetic.encode_zero
+#print axioms Cryptopals.AffinePointArithmetic.encode_negate
+#print axioms Cryptopals.AffinePointArithmetic.equal_x_same_or_opposite
+#print axioms Cryptopals.AffinePointArithmetic.nonvertical_same_x
+#print axioms Cryptopals.AffinePointArithmetic.slope_exact
+#print axioms Cryptopals.AffinePointArithmetic.encode_add
+#print axioms Cryptopals.AffinePointArithmetic.tangent_denominator_nonzero
+#print axioms Cryptopals.AffinePointArithmetic.secant_denominator_nonzero

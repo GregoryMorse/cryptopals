@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "AffinePointArithmetic",
+    "AffineManualInverse",
+    "AffineManualAddition",
+    "BinaryScalarLoop",
+    "AffineScalarArithmetic",
+    "AffineCanonicalCoordinates",
+    "BinaryScalarCounts",
+    "CanonicalScalarArithmetic",
+    "AffineCoordinateValidation",
     "LimbWordArithmetic",
     "LimbArrayLoops",
     "LimbSourceLayout",
@@ -916,6 +925,23 @@ def main() -> None:
         "and exactly eight word visits are covered. No successful trace or "
         "arithmetic certificate is supplied. Native execution, historical "
         "binary provenance, point formulas and adaptive recovery are separate. "
+        "M13 extracts the remaining pure affine group arithmetic from the "
+        "native-adapter boundary. Explicit identity, vertical, tangent and "
+        "secant formulas equal the actual short-Weierstrass group law. "
+        "The handwritten Euclidean program succeeds on exactly nonzero "
+        "prime-field denominators, including signed normalization; branch "
+        "equations discharge all denominator premises. Complete manual "
+        "addition preserves the curve and obeys the group law. The actual "
+        "unfuelled right-to-left binary scalar loop is exact on both signs, "
+        "zero and infinity; every reached operation is valid. Instrumented "
+        "execution counts the final doubling, takes exactly scalar.size "
+        "rounds and at most twice that many group additions. Canonical "
+        "integer coordinates, literal signed modular arithmetic, injective "
+        "keys and the source membership guard are connected to the group. "
+        "On a nonsingular curve every accepted raw input supplies its point "
+        "without a supplied success certificate; addition and signed scalar "
+        "programs return accepted canonical outputs. This is algorithmic "
+        "mathematics, not a native compiler/ABI or historical formula proof. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

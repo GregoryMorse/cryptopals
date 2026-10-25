@@ -1,0 +1,21 @@
+import AffineCanonicalCoordinates
+
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalize_value
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalize_bounded
+#print axioms Cryptopals.AffineCanonicalCoordinates.csharp_normalization
+#print axioms Cryptopals.AffineCanonicalCoordinates.import_export
+#print axioms Cryptopals.AffineCanonicalCoordinates.export_import
+#print axioms Cryptopals.AffineCanonicalCoordinates.export_canonical
+#print axioms Cryptopals.AffineCanonicalCoordinates.export_injective
+#print axioms Cryptopals.AffineCanonicalCoordinates.canonical_import_injective
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalized_add
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalized_subtract
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalized_multiply
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalized_negate
+#print axioms Cryptopals.AffineCanonicalCoordinates.normalized_curve_polynomial
+#print axioms Cryptopals.AffineCanonicalCoordinates.point_coordinates_injective
+#print axioms Cryptopals.AffineCanonicalCoordinates.point_coordinates_canonical
+#print axioms Cryptopals.AffineCanonicalCoordinates.negate_export
+#print axioms Cryptopals.AffineCanonicalCoordinates.point_coordinates_negate
+#print axioms Cryptopals.AffineCanonicalCoordinates.add_coordinates_group
+#print axioms Cryptopals.AffineCanonicalCoordinates.coordinates_source_key

@@ -1,0 +1,12 @@
+import AffineManualAddition
+
+#print axioms Cryptopals.AffineManualAddition.slope_nonvertical
+#print axioms Cryptopals.AffineManualAddition.add_identity_left
+#print axioms Cryptopals.AffineManualAddition.add_identity_right
+#print axioms Cryptopals.AffineManualAddition.add_nonvertical
+#print axioms Cryptopals.AffineManualAddition.add_group
+#print axioms Cryptopals.AffineManualAddition.add_ne_error
+#print axioms Cryptopals.AffineManualAddition.add_closed
+#print axioms Cryptopals.AffineManualAddition.add_commutes
+#print axioms Cryptopals.AffineManualAddition.add_associates
+#print axioms Cryptopals.AffineManualAddition.add_opposite

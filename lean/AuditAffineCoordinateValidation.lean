@@ -1,0 +1,9 @@
+import AffineCoordinateValidation
+
+#print axioms Cryptopals.AffineCoordinateValidation.short_equation
+#print axioms Cryptopals.AffineCoordinateValidation.source_equation
+#print axioms Cryptopals.AffineCoordinateValidation.finite_guard
+#print axioms Cryptopals.AffineCoordinateValidation.contains_point
+#print axioms Cryptopals.AffineCoordinateValidation.contains_iff_point
+#print axioms Cryptopals.AffineCoordinateValidation.source_add_total
+#print axioms Cryptopals.AffineCoordinateValidation.source_scalar_total
