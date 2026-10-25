@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T22:26:49.870428+00:00",
+  "recordedAtUtc": "2026-10-25T22:44:31.404577+00:00",
   "passed": true,
   "sourceSha256": {
     "data/research/go181/p256_amd64.go": "3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068",
@@ -7,7 +7,7 @@
     "data/research/go181/p256-generator-order.json": "13c9d76123bcc1c2c983436c0d2c12021b56ae877f62c72889818319e37ac3fa",
     "scripts/generate_p256_curve_order.py": "be843e87e285e01c08d6ba6422f6bf4ea4383bae2ff1b18718831d152f60a4ce",
     "scripts/generate_p256_field_prime.py": "0a4bffde7024806f3e6291c7f7c99e4714848ea066972e2bfe4f5a2baa015c0d",
-    "scripts/check_p256_curve_order.py": "7b1ab154879ec2547995f475cae5eb48780bc4f8c353884a6d0bc09d16c6a607",
+    "scripts/check_p256_curve_order.py": "68ccf7da2e5176ae99b0647f9a22678fa97fdfa14ce024c580d01991b08003b6",
     "Python/Set8/jacobian_scalar.py": "a498d731ecb71c1992f7b8542051953e408698474e739becb8ba7078a374becb",
     "Python/Set8/jacobian_batch.py": "b3689403c953af1d524c1ca7157f2c9337d0d9c62886e9aad29ce932f60462cd",
     "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
@@ -31,7 +31,9 @@
   "scalarPrefixCases": 3279,
   "generatorBlocks": 32,
   "lucasNodes": 10,
+  "pinnedParameterValues": 5,
   "pythonGuardCases": 6,
+  "csharpGuardCases": 6,
   "routes": 4,
   "scope": "Pure finite arithmetic: recursive Lucas certificate, complete binary Jacobian prefixes and the exact standard generator period. Whole-curve cardinality is supplied by the Lean Hasse/Lagrange theorem, not by sampling."
 }

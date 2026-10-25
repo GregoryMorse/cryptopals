@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import subprocess
 import sys
 from dataclasses import astuple
@@ -87,7 +88,10 @@ void Prime(BigInteger n) {
     } else {
         BigInteger[] factors=row.GetProperty("factors").EnumerateArray().Select(e=>BigInteger.Parse(e.GetString()!)).ToArray();
         if (factors.Aggregate(BigInteger.One,(a,b)=>a*b)!=n-1) throw new InvalidOperationException("Factorization mismatch.");
-        foreach (BigInteger q in factors) Prime(q);
+        foreach (BigInteger q in factors) {
+            if (q<2 || q>=n) throw new InvalidOperationException("Nondecreasing Lucas factor.");
+            Prime(q);
+        }
         BigInteger a=row.GetProperty("witness").GetInt32();
         BigInteger Power(BigInteger e) {
             BigInteger manual=NumberTheory.PowModManual(a,e,n);
@@ -112,7 +116,20 @@ foreach (JsonElement value in trace.GetProperty("bytes").EnumerateArray()) {
         throw new InvalidOperationException("Generator checkpoint mismatch.");
 }
 if (!state.Z.IsZero) throw new InvalidOperationException("Nonzero order multiple.");
-File.WriteAllText(args[1],JsonSerializer.Serialize(new { results, lucasNodes=nodes.Count, blocks=index }));
+Action[] invalid = [
+    () => JacobianScalar.BinaryPrefix(generator,-1,8,field,-3),
+    () => JacobianScalar.BinaryPrefix(generator,256,8,field,-3),
+    () => JacobianScalar.BinaryPrefix(generator,0,-1,field,-3),
+    () => JacobianScalar.BinaryPrefix(generator,0,1,2,-3),
+    () => JacobianScalar.BinaryPrefix(new(-1,0),0,1,field,-3),
+    () => JacobianScalar.BinaryPrefix(generator,0,1,field,-3,new(0,0,field))
+];
+int guards=0;
+foreach (Action call in invalid) {
+    try { call(); } catch (ArgumentException) { guards++; }
+}
+if (guards!=invalid.Length) throw new InvalidOperationException("Missing arithmetic guard.");
+File.WriteAllText(args[1],JsonSerializer.Serialize(new { results, lucasNodes=nodes.Count, blocks=index, guards }));
 """
 
 
@@ -138,6 +155,16 @@ def decode(point: JacobianPoint, prime: int):
 def main() -> None:
     before = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in SOURCES}
     prime, trace, params = certificate(), generator_trace(), parameters()
+    parameter_source = (ROOT / "lean/P256CurveParameters.lean").read_text()
+    for formal, source in (
+        ("order", "N"),
+        ("coefficient", "B"),
+        ("generatorX", "Gx"),
+        ("generatorY", "Gy"),
+    ):
+        literal = re.search(r"def " + formal + r" : Nat := (\d+)", parameter_source)
+        assert literal and int(literal.group(1)) == params[source]
+    assert params["P"] == 2**256 - 2**224 + 2**192 + 2**96 - 1
     assert (
         json.loads((ROOT / "data/research/go181/p256-generator-order.json").read_text())
         == trace
@@ -305,7 +332,7 @@ def main() -> None:
         outputs,
     )
     result = json.loads(outputs.read_text())
-    assert result == dict(results=expected_raw, lucasNodes=10, blocks=32)
+    assert result == dict(results=expected_raw, lucasNodes=10, blocks=32, guards=6)
     assert all(
         sha256((ROOT / name).read_bytes()).hexdigest() == digest
         for name, digest in before.items()
@@ -318,7 +345,9 @@ def main() -> None:
         scalarPrefixCases=len(cases),
         generatorBlocks=32,
         lucasNodes=10,
+        pinnedParameterValues=5,
         pythonGuardCases=len(invalid),
+        csharpGuardCases=6,
         routes=4,
         scope="Pure finite arithmetic: recursive Lucas certificate, complete binary Jacobian prefixes and the exact standard generator period. Whole-curve cardinality is supplied by the Lean Hasse/Lagrange theorem, not by sampling.",
     )

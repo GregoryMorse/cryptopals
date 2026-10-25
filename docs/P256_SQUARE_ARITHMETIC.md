@@ -97,10 +97,10 @@ Both tails are proved from their actual incoming states.
 
 Every new source/audit target and each exact-name axiom-query batch uses
 `-M 2048` on Lean 4.35.0-rc3. Existing dependency caps are retained. The
-combined freshness and axiom audit passes **4,136 exact endpoints** across
-**1,466 local source/audit modules**, with **1,473 current main pins**.
+combined freshness and axiom audit passes **4,235 exact endpoints** across
+**1,861 local source/audit modules**, with **1,868 current main pins**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. The focused receipt
-also pins source transcription/regeneration, for **1,483 hashes**.
+also pins source transcription/regeneration, for **1,878 hashes**.
 
 ## Regeneration and separate regression evidence
 

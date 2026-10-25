@@ -1,9 +1,10 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-25).** The current-source
-audit passes **4,136 exact endpoints** across **1,466 local source/audit
-modules**, with all **1,473 main pins** matching and only the three standard
-foundational axioms. All new targets and family axiom queries use 2 GiB.
+audit passes **4,235 exact endpoints** across **1,861 local source/audit
+modules**, with all **1,868 main pins** matching and only the three standard
+foundational axioms. The default compiler/query cap is 2 GiB; A4's
+documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
 all five A3a multiplication/square/decoder schedules are closed. A3b.1
 adds 124 endpoints closing all 107 additional point-primitive instructions
@@ -22,6 +23,11 @@ A3c.1b adds 86 audited endpoints for literal lookup and word windows; see
 [the selection map](P256_WINDOW_SELECTION.md).
 A3c.2a adds 115 audited endpoints for standalone controls and the complete
 raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md).
+A4 adds 99 audited mathematical endpoints for the actual standard curve's
+order and every point's annihilator, removing the concrete public
+scalar theorem's order premise; see [the map](P256_CURVE_ORDER.md).
+The three original axiom families retain 2 GiB; a separate Hasse family
+and its two legacy consumers use the documented 4 GiB exception.
 
 A3c.2b closes the final scoped mathematical substep in 79 endpoints: the complete
 scalar group theorem and manual public byte normalization; see [its map](P256_SCALAR_GROUP.md).

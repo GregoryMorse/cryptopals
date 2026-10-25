@@ -2,10 +2,10 @@
 
 Checkpoint: 2026-10-25. A3c.2b adds **79 exact endpoints in sixteen
 modules**, directly compiled with Lean 4.35.0-rc3 and `-M2048`, without
-diagnostics. The combined audit passes **4,136 exact endpoints** across
-**1,466 local source/audit modules**, with all **1,473 main pins**
+diagnostics. The combined audit passes **4,235 exact endpoints** across
+**1,861 local source/audit modules**, with all **1,868 main pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur,
-and all three family queries use `-M2048`. **A3c.2b is closed for
+and the original three family queries use `-M2048`. **A3c.2b is closed for
 the stated computed sufficient domain.** See the
 [focused receipt](benchmarks/p256-scalar-group-proofs.json).
 
@@ -110,6 +110,9 @@ The efficient integer decoder/remainder routes remain as references.
 `complete_public_group` additionally proves equality to the original
 byte scalar's group multiple under the explicit premise `order • P = 0`.
 It does not silently assert an arbitrary point's order or primality.
+The subsequent [A4 certificate](P256_CURVE_ORDER.md) proves the actual
+standard curve order and every point's annihilator, discharging that
+premise in `P256PublicConcrete.public_group`.
 
 ## Exact proof inventory
 

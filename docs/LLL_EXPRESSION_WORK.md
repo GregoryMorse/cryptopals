@@ -14,7 +14,7 @@ compile on Lean 4.35.0-rc3 with `-M 2048` and zero diagnostics. The expanded
 gate passes **1,499 exact endpoints**, Lake freshness across **718 local
 dependency modules**, and all **725 pinned input hashes**. Only
 `propext`, `Quot.sound` and `Classical.choice` occur. Focused targets
-and the each dependency-family query use 2 GiB; retained dependency caps are unchanged.
+and its relevant dependency-family query use 2 GiB; retained dependency caps are unchanged.
 Source checkpoint: `3131523`. See the
 [completed receipt](benchmarks/mathematics-first-proofs.json).
 

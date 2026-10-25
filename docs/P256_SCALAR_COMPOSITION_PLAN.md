@@ -130,6 +130,15 @@ prefixes. The 32 excluded cases do not imply wrong final output.
 Another 1,593 byte reductions agree across all four routes. The complete
 freshness/axiom gate passes at 2 GiB. This adds no parent queue rows.
 
+## A4 closed: concrete standard-curve order
+
+A further 99 endpoints prove the exact standard curve's cardinality and
+all-point annihilator using recursive Lucas primality, 32 checked binary
+generator blocks and the full Hasse/Lagrange argument. The concrete
+public-scalar theorem supplies the order premise internally. See
+[the complete map](P256_CURVE_ORDER.md). Generic Schoof/SEA discovery
+remains separately proved.
+
 ## Validation discipline
 
 Keep the existing efficient/reference routes. Reuse complete primitive

@@ -4,10 +4,10 @@ Checkpoint: 2026-10-25. This extension of mathematical gate M13 adds
 **32 exact endpoints** in two modules. It closes two boundaries left by
 the earlier proofs: arbitrary signed public coordinates, and the cost
 of the API membership checks. Both sources compile without diagnostics
-on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes **4,136 exact endpoints** across **1,466 local
-modules** with all **1,473 pinned inputs** current. Only `propext`,
+on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes **4,235 exact endpoints** across **1,861 local
+modules** with all **1,868 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The new source/audit targets
-and each family query use `-M 2048`; retained dependency caps are unchanged.
+and its relevant query family use `-M 2048`; retained dependency caps are unchanged.
 
 See [the exact signed-input receipt](benchmarks/affine-signed-input-proofs.json)
 and [the combined receipt](benchmarks/mathematics-first-proofs.json).

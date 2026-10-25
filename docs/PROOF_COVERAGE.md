@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **4,136 exact endpoints**
-across **1466 local source/audit modules**, with all **1473 pinned inputs**
+The current mathematics-first checkpoint passes **4,235 exact endpoints**
+across **1861 local source/audit modules**, with all **1868 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -73,6 +73,11 @@ A3c.1b adds 86 audited endpoints for literal lookup and word windows; see
 [the selection map](P256_WINDOW_SELECTION.md).
 A3c.2a adds 115 audited endpoints for standalone controls and the complete
 raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md).
+A4 adds 99 audited mathematical endpoints for the actual standard curve's
+order and every point's annihilator, removing the concrete public
+scalar theorem's order premise; see [the map](P256_CURVE_ORDER.md).
+The three original axiom families retain 2 GiB; a separate Hasse family
+and its two legacy consumers use the documented 4 GiB exception.
 The scoped computed-domain point/window composition is closed by
 [A3c.2b](P256_SCALAR_GROUP.md); see
 [the word map](P256_WORD_ARITHMETIC.md). The separate

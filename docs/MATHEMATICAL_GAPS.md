@@ -100,6 +100,15 @@ zero-scalar/infinity cases and complete integer/word/API group returns.
 Manual bit/byte/list scalar reduction composes with the public wrapper
 under its explicit point-annihilator premise. See [the final map](P256_SCALAR_GROUP.md).
 
+**A4 closes a further 99 pure-mathematics endpoints:** source-pinned
+standard P-256 parameters, recursive scalar-order primality, 32 exact
+binary generator blocks, Hasse/Lagrange curve cardinality, every point's
+annihilator and every nonzero point's exact order. The concrete public
+scalar theorem now derives its order/period premise. The default cap
+stays 2 GiB; the two legacy Hasse consumers and the separate twelve-
+endpoint Hasse query use 4 GiB after measured 2 GiB exhaustion. See
+[the exact curve-order map](P256_CURVE_ORDER.md). No parent row is added.
+
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
 complete generated traces and the quotient/product/subtract source loop
@@ -327,8 +336,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1466-local-module**
-freshness check and **4,136-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1861-local-module**
+freshness check and **4,235-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -441,11 +450,12 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1473 pinned input hashes match. Only `propext`,
-`Quot.sound` and `Classical.choice` occur. The focused source/audit targets
-and each dependency-family query use `-M 2048`; retained dependency caps
-are unchanged. Every endpoint is queried exactly once across the three
-disjoint families; the per-batch Lean exits and hashes are recorded.
+update/fold theorems. All 1868 pinned input hashes match. Only `propext`,
+`Quot.sound` and `Classical.choice` occur. The default source/audit/query
+cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
+`-M 4096` after verified memory exhaustion. Every endpoint is queried
+exactly once across four disjoint families. The per-batch exits and hashes
+are recorded, and retained dependency caps are unchanged.
 
 The numerical host checks separately pass 4,112 integer-root values and
 nine group-search cases in both Python and C#, including manual/reference
@@ -505,6 +515,7 @@ Keep those arithmetic model bridges separate from protocol/security work.
 | **A3c.1b closed: 86 endpoints** | The complete tested sixteen-row SIMD scan returns exact selected/zero points from the actual 192-word table. All 407 executed instructions, low-word aliases, entry sixteen, every load/output/prefix, four-word shifts at all positions and literal unsigned Booth recoding compose. | [Exact lookup/window map](P256_WINDOW_SELECTION.md). All 52 source windows agree with arithmetic recoding, including Go shift-by-64 and the explicit C# guard. Computed group multiples follow from the earlier table domain. |
 | **A3c.2a closed: 115 endpoints** | The standalone 24-instruction correction-free sign and 44-instruction copy compose with all ten actual caller calls, the complete tested scalar loop, every raw point/callee prefix and exact successful return. Integer API rejection iff, scalar zero, OR flag/history and the 557,180 modeled instruction budget are proved. | [Exact raw scalar map](P256_RAW_SCALAR.md). No canonicality, curve, safe-range or successful-run premise is supplied. Four host routes and the caller interpreter agree at all 65,280 retained points. Computed-domain group correctness is closed by [A3c.2b](P256_SCALAR_GROUP.md). |
 | **A3c.2b closed: 79 endpoints** | Actual 52-window source-order recoding, computed local table/step checks, every selected group prefix, scalar-zero/infinity bypasses and complete integer/word/API group result. Manual public bit/byte reduction equals the efficient route and composes with an explicit point-annihilator premise. | [Exact final group map](P256_SCALAR_GROUP.md). The checker is sufficient, not an iff for final correctness. Historical binary provenance, native ABI, observations, recovery and probability stay in delegated parent rows. |
+| **A4 closed: 99 endpoints** | Proved the actual standard P-256 cardinality, exact generator/nonzero-point orders and every point's annihilator from complete recursive Lucas, exact Jacobian-prefix and Hasse/Lagrange proofs. The concrete public-scalar theorem has no supplied order or period premise. | [Exact curve-order map](P256_CURVE_ORDER.md). Historical raw range/geometry checks remain explicit; generic Schoof/SEA discovery stays independently closed. Default 2 GiB, with documented 4 GiB Hasse consumers/query. |
 
 A3a.1 supplies the pinned source inventory and Python word-arithmetic
 interpreter; A3a.2 proves the complete internal multiplier source bridge.
