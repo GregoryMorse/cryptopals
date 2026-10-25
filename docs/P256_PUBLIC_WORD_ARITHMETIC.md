@@ -8,9 +8,9 @@ schedules and **624 instructions** have complete arithmetic refinement,
 in **424 word-arithmetic endpoints**. The [focused receipt](benchmarks/p256-public-word-proofs.json)
 lists every endpoint, compilation result and current source hash.
 
-The combined audit passes **4,057 exact endpoints** across **1,434 local
-source/audit modules**, with **1,441 current main pins**. The focused receipt
-adds transcription/regeneration inputs for **1,451 hashes**. New targets
+The combined audit passes **4,136 exact endpoints** across **1,466 local
+source/audit modules**, with **1,473 current main pins**. The focused receipt
+adds transcription/regeneration inputs for **1,483 hashes**. New targets
 and all three exact-name axiom queries use `-M 2048` on Lean 4.35.0-rc3;
 retained dependency caps are unchanged. Only `propext`, `Quot.sound` and
 `Classical.choice` occur.

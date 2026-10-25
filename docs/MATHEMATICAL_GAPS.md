@@ -93,8 +93,12 @@ The bounded integer API, scalar zero, actual flag history and
 has its sharp field-validity iff, preserving its unsafe raw branch.
 Four routes and the extracted caller interpreter agree at all
 65,280 retained points. See [the raw scalar map](P256_RAW_SCALAR.md).
-One substep remains: A3c.2b final scalar group composition and its
-derived reached validity domain.
+**A3c.2b closes the final scoped substep in 79 endpoints:** exact source-order
+signed Horner identity, local raw-residue table geometry without an
+order premise, branch-sensitive scalar group refinement, unconditional
+zero-scalar/infinity cases and complete integer/word/API group returns.
+Manual bit/byte/list scalar reduction composes with the public wrapper
+under its explicit point-annihilator premise. See [the final map](P256_SCALAR_GROUP.md).
 
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
@@ -323,8 +327,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1434-local-module**
-freshness check and **4,057-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1466-local-module**
+freshness check and **4,136-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -373,7 +377,8 @@ Another **92** close the A3a.1 normalized word core: actual bounded
 MAC/schoolbook rows, exact Montgomery recurrence, concrete folds and
 zero carries, high-half rearrangement, five-word selector and decoder.
 The raw/canonical distinction has an exact iff and closed counterexample.
-All five literal word schedules are closed. Historical point/window composition remains open.
+All five literal word schedules are closed. Historical computed-domain
+point/window arithmetic composition is closed by A3c.2b.
 Another **84** close A3a.2: the entire 156-instruction internal source
 program, exact register/dataflow composition and every prefix's word/flag
 bounds. The final word tuple equals the manual model for every bounded
@@ -433,8 +438,10 @@ safe-intermediate premise. Control widths, final non-updated OR flag,
 input rejection iff and scalar zero are proved. The instruction model
 takes 557,180 instructions plus 192 caller word copies. Four host
 routes and the caller interpreter agree on 128 complete computations.
+Another **79** close the final A3c.2b computed-domain group composition
+and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1441 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1473 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
@@ -468,12 +475,14 @@ are consequently labeled as the last successful snapshot in
 [PROOF_COVERAGE.md](PROOF_COVERAGE.md). This pass does not register or repair
 that unfinished protocol composition as part of a mathematical proof claim.
 
-## Remaining arithmetic composition, in order
+## Closed arithmetic composition, in order
 
 M01–M16 and A1–A2 are closed for their stated mathematical domains.
 A1/A2 and the complete A3a word arithmetic are retained below as closed
-receipts. All five literal word schedules are proved. The next round is
-A3c.2b final scalar group composition with its derived reached validity domain.
+receipts. All five literal word schedules and the complete computed-domain
+scalar group composition are proved. No extracted mathematical round
+remains open in this queue; newly identified pure-mathematics gaps should
+be added explicitly rather than inferred from delegated mixed rows.
 The [scalar source plan](P256_SCALAR_COMPOSITION_PLAN.md) separates exact raw
 table construction, literal lookup/word windows, standalone sign/move
 controls and the complete scalar group theorem. It records the actual
@@ -494,8 +503,8 @@ Keep those arithmetic model bridges separate from protocol/security work.
 | **A3b.4 closed: 85 endpoints** | Every literal multiplication prefix retains the right bank; all 18 raw operations, 48 dataflow steps and 75 SIMD output instructions compose. Full-width signing, low-word control aliases, zero-flag priority, every vector store and unconditional bounded raw return are proved. Seven computed range gates and an exact geometric-domain iff give the selected signed group return, including the actual P-256 field. | [Exact mixed-addition map](P256_MIXED_ADDITION.md). Both bypasses require no range/geometric premise; the arithmetic branch has explicit conditions and no invented repair. Native ABI and caller flag interpretation remain separate. |
 | **A3c.1a closed: 88 endpoints** | The exact 8-double/7-add/16-store source program produces all sixteen raw entries, all 192 actual array words and every caller/copy prefix bound. The computed 129 range conditions and a derived identity/order-at-least-fifteen domain give every indexed group multiple, including the actual P-256 field. Manual/reference Python/C# routes agree. | [Exact table map](P256_WINDOW_TABLE.md). Every bounded raw input returns its exact source table; no canonical or successful-table premise is supplied. Array stores copy twelve words and preserve all other rows. |
 | **A3c.1b closed: 86 endpoints** | The complete tested sixteen-row SIMD scan returns exact selected/zero points from the actual 192-word table. All 407 executed instructions, low-word aliases, entry sixteen, every load/output/prefix, four-word shifts at all positions and literal unsigned Booth recoding compose. | [Exact lookup/window map](P256_WINDOW_SELECTION.md). All 52 source windows agree with arithmetic recoding, including Go shift-by-64 and the explicit C# guard. Computed group multiples follow from the earlier table domain. |
-| **A3c.2a closed: 115 endpoints** | The standalone 24-instruction correction-free sign and 44-instruction copy compose with all ten actual caller calls, the complete tested scalar loop, every raw point/callee prefix and exact successful return. Integer API rejection iff, scalar zero, OR flag/history and the 557,180 modeled instruction budget are proved. | [Exact raw scalar map](P256_RAW_SCALAR.md). No canonicality, curve, safe-range or successful-run premise is supplied. Four host routes and the caller interpreter agree at all 65,280 retained points. Group correctness remains A3c.2b. |
-| A3c.2b: complete scalar group result | Derive the reached range/geometric/sign conditions, compose every selected signed group prefix and prove the final scalar multiple and decoded coordinates. | Use the actual computed intermediates and only the branch selected by the caller. Historical binary provenance, observation classification, adaptive recovery and probability claims remain separately delegated. |
+| **A3c.2a closed: 115 endpoints** | The standalone 24-instruction correction-free sign and 44-instruction copy compose with all ten actual caller calls, the complete tested scalar loop, every raw point/callee prefix and exact successful return. Integer API rejection iff, scalar zero, OR flag/history and the 557,180 modeled instruction budget are proved. | [Exact raw scalar map](P256_RAW_SCALAR.md). No canonicality, curve, safe-range or successful-run premise is supplied. Four host routes and the caller interpreter agree at all 65,280 retained points. Computed-domain group correctness is closed by [A3c.2b](P256_SCALAR_GROUP.md). |
+| **A3c.2b closed: 79 endpoints** | Actual 52-window source-order recoding, computed local table/step checks, every selected group prefix, scalar-zero/infinity bypasses and complete integer/word/API group result. Manual public bit/byte reduction equals the efficient route and composes with an explicit point-annihilator premise. | [Exact final group map](P256_SCALAR_GROUP.md). The checker is sufficient, not an iff for final correctness. Historical binary provenance, native ABI, observations, recovery and probability stay in delegated parent rows. |
 
 A3a.1 supplies the pinned source inventory and Python word-arithmetic
 interpreter; A3a.2 proves the complete internal multiplier source bridge.
@@ -509,7 +518,8 @@ with 2,481 arithmetic instructions and 196 transfers. A3b.4 closes signed
 mixed addition and both SIMD selections, with 1,969 value instructions.
 A3c.1a closes the exact table in 88 endpoints; A3c.1b closes lookup/word
 windows in 86. A3c.2a closes standalone controls and the raw scalar caller
-in 115. The remaining A3c.2b group theorem adds no parent queue rows.
+in 115. A3c.2b closes the computed-domain group theorem in 79 endpoints
+and adds no parent queue rows.
 The repository-wide generated audit is also unfinished, but it is proof
 validation rather than a missing mathematical argument.
 

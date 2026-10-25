@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-25. A3b.4 has **85 directly compiled endpoints in 16
 modules**, each checked with Lean 4.35.0-rc3 and `-M2048`, with no compiler
-diagnostics. The combined freshness/axiom audit passes **4,057 exact
-endpoints** across **1,434 local source/audit modules**, with all **1,441
+diagnostics. The combined freshness/axiom audit passes **4,136 exact
+endpoints** across **1,466 local source/audit modules**, with all **1,473
 main pins** current. Only `propext`, `Quot.sound` and `Classical.choice`
 occur; all three family queries use `-M2048`. **A3b.4 is closed for its
 documented mathematical domains.** See the
@@ -12,8 +12,8 @@ documented mathematical domains.** See the
 The preceding [full-addition proof](P256_POINT_ADDITION.md) remains closed.
 This extension covers deterministic word arithmetic, finite SIMD operations
 and curve group laws. The computed table and literal lookup/word windows
-are closed in [their separate map](P256_WINDOW_SELECTION.md). The remaining
-mathematical step is final derived-domain scalar group composition.
+are closed in [their separate map](P256_WINDOW_SELECTION.md). The final
+computed-domain scalar group result is closed in [A3c.2b](P256_SCALAR_GROUP.md).
 Standalone controls and raw scalar return are closed in
 [A3c.2a](P256_RAW_SCALAR.md). The mixed parent release row retains its
 separately delegated obligations.

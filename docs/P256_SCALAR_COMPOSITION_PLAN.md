@@ -1,11 +1,13 @@
-# Five-bit scalar mathematics: three steps closed, one remaining
+# Five-bit scalar mathematics: all four steps closed
 
 Checkpoint: 2026-10-25. This decomposes the two existing mathematical gates
 A3c.1–2. **A3c.1a is closed with 88 audited endpoints**, **A3c.1b with
-86** and **A3c.2a with 115**. Only A3c.2b remains open. See
+86**, **A3c.2a with 115**, and **A3c.2b with 79**. All four scoped
+mathematical gates are closed. See
 [the table map](P256_WINDOW_TABLE.md),
 [the lookup/window map](P256_WINDOW_SELECTION.md) and
-[the complete raw caller map](P256_RAW_SCALAR.md).
+[the complete raw caller map](P256_RAW_SCALAR.md), and
+[the final group/public-scalar map](P256_SCALAR_GROUP.md).
 This plan adds no parent challenge rows. The target is the historical
 **five-bit variable-point `p256ScalarMult` program**, including its computed
 raw table and actual caller controls. The preceding mixed-addition theorem
@@ -101,30 +103,32 @@ and **192 separate caller word copies**, with its ABI/bookkeeping
 exclusions stated. Four host routes and the extracted caller/control
 interpreter agree at all 65,280 retained points in 128 complete runs.
 
-## A3c.2b: actual scalar group result and derived validity domain
+## A3c.2b closed: actual scalar group result and computed domain
 
-The public wrapper's `p256GetScalar` reduces a byte scalar modulo the group
-order before the internal call. Keep that interface distinct from the raw
-API's full 256-bit domain, and compose the reduction when stating a public
-wrapper group result.
+All exit gates pass in **79 audited endpoints**; see
+[the complete proof map](P256_SCALAR_GROUP.md). The source-shaped signed
+coefficient caller and exact zero-flag invariant derive its 52-window
+Horner identity for every accepted scalar. Computed table conditions
+prove all sixteen group multiples without an order premise; reached
+raw h/r residues give the geometric checks. Every selected source
+prefix composes with the abstract group caller. The complete integer,
+literal-word and accepted API returns represent the claimed multiple.
 
-Prove the `zero` flag means that every magnitude read so far is zero;
-its bitwise-OR update has the required nonzero meaning and remains within
-the source selection width. Establish the represented group prefix of
-each published state, using only the branch actually selected.
+Checks are branch-sensitive and sufficient, not an iff for the final
+answer. Scalar zero and every bounded projective-infinity input bypass
+unneeded local gates. No canonical replacement or repair is inserted.
 
-Derive and state the complete reached range/geometric/sign domain for
-the source program. Use exact raw values, rather than supplying canonical
-intermediates that the program does not compute. Compose the table proof,
-literal lookups and controls, and `P256Booth` to obtain the final group
-point `k*P` for every scalar in the accepted 256-bit interval on that domain.
-Cover scalar zero and all zero/sign/overlap boundary windows. State the
-exact deterministic operation budget for the complete program.
+Manual bit/byte/list reduction equals the efficient big-endian reference
+route for arbitrary input length, with at most one subtraction per bit.
+The public group theorem retains an explicit point-annihilator premise
+when comparing reduced and unreduced scalars. The internal API remains
+the full unreduced unsigned 256-bit domain.
 
-Exit gate: a kernel-checked end-to-end raw theorem and a complete derived-
-domain group theorem, checked against both manual Python/C# mathematical
-routes and independent group arithmetic. The focused audit must include
-all new endpoints, exact source pins, Lake freshness and standard axioms.
+Four host routes agree on 187 complete runs; independent affine
+arithmetic validates 155 accepted group cases and 5,712 published
+prefixes. The 32 excluded cases do not imply wrong final output.
+Another 1,593 byte reductions agree across all four routes. The complete
+freshness/axiom gate passes at 2 GiB. This adds no parent queue rows.
 
 ## Validation discipline
 

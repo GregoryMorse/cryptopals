@@ -2,8 +2,12 @@
 
 Checkpoint: 2026-10-25. A3c.2b adds **79 exact endpoints in sixteen
 modules**, directly compiled with Lean 4.35.0-rc3 and `-M2048`, without
-diagnostics. The complete dependency/freshness and axiom audit is running;
-this source checkpoint is not yet the audited closure receipt.
+diagnostics. The combined audit passes **4,136 exact endpoints** across
+**1,466 local source/audit modules**, with all **1,473 main pins**
+matching. Only `propext`, `Quot.sound` and `Classical.choice` occur,
+and all three family queries use `-M2048`. **A3c.2b is closed for
+the stated computed sufficient domain.** See the
+[focused receipt](benchmarks/p256-scalar-group-proofs.json).
 
 The theorem describes the actual five-bit variable-point caller from the
 [pinned Go source](../data/research/go181/p256_amd64.go). It composes with

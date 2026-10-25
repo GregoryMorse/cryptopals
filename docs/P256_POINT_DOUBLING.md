@@ -2,8 +2,8 @@
 
 A3b.2 contains **95 theorem endpoints in 15 new modules**. All directly
 compile with Lean 4.35.0-rc3, no diagnostics and a 2,048 MiB cap. The
-combined freshness/axiom audit passes **4,057 exact endpoints** across
-**1,434 local source/audit modules**, with all **1,441 main pins** current.
+combined freshness/axiom audit passes **4,136 exact endpoints** across
+**1,466 local source/audit modules**, with all **1,473 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur; every family
 query uses `-M 2048`. **A3b.2 is closed for its explicit raw/range domains.**
 See [the focused receipt](benchmarks/p256-point-double-proofs.json).
@@ -163,5 +163,7 @@ A3c.1a also closes the complete computed table in 88 endpoints; see
 A3c.1b adds 86 audited endpoints for literal lookup and word windows; see
 [the selection map](P256_WINDOW_SELECTION.md).
 A3c.2a adds 115 audited endpoints for standalone controls and the complete
-raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md). Next: A3c.2b final scalar group composition and its derived validity domain. The 26 mixed parent rows and
+raw scalar caller; see [the raw scalar map](P256_RAW_SCALAR.md). A3c.2b
+now closes the computed-domain scalar group result; see
+[its map](P256_SCALAR_GROUP.md). The 26 mixed parent rows and
 the separate repository-wide release gate retain their existing status.

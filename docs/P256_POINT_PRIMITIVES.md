@@ -3,11 +3,12 @@
 This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
 parent row 37. It contains **124 audited theorem endpoints in 16 modules**.
 All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
-2,048 MiB cap. The combined audit passes **4,057 exact endpoints** across
-**1,434 local source/audit modules**, with all **1,441 main pins** current.
+2,048 MiB cap. The combined audit passes **4,136 exact endpoints** across
+**1,466 local source/audit modules**, with all **1,473 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every family
-query uses `-M 2048`. A3b.1 is closed; the whole A3b point-formula gate
-remains open. See [the focused proof receipt](benchmarks/p256-point-primitive-proofs.json).
+query uses `-M 2048`. A3b.1 and all later scoped point-formula/group gates
+are closed; see [the final composition map](P256_SCALAR_GROUP.md) and
+[the focused proof receipt](benchmarks/p256-point-primitive-proofs.json).
 
 ## Exact source correspondence
 
@@ -131,8 +132,9 @@ all source word windows and unsigned recoding; see
 for complete standalone controls, the raw scalar caller and every
 reached prefix; see [its map](P256_RAW_SCALAR.md).
 
-**A3c.2b remains:** derive the full reached validity domain and compose
-every selected group prefix and final scalar coordinate.
+**A3c.2b is closed in 79 endpoints:** the computed sufficient domain
+composes every selected group prefix and final scalar coordinate;
+see [the complete group/public-scalar map](P256_SCALAR_GROUP.md).
 
 These are arithmetic composition tasks. Historical binary/runtime evidence,
 observation interpretation, adaptive recovery and probability/security-model

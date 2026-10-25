@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-25. A3c.2a has **115 directly compiled endpoints in
 19 modules**, using Lean 4.35.0-rc3 with `-M2048` and no diagnostics.
-The combined freshness/axiom audit passes **4,057 exact endpoints** across
-**1,434 local source/audit modules**, with all **1,441 main source pins**
+The combined freshness/axiom audit passes **4,136 exact endpoints** across
+**1,466 local source/audit modules**, with all **1,473 main source pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; all
 three family queries use `-M2048`. **A3c.2a is closed for its documented
 bounded raw-input domain.** See the
@@ -138,6 +138,7 @@ The isolated C# build treats warnings as errors and enables checked
 arithmetic, with explicit source-required word wraps. Group correctness
 is a separate mathematical gate; raw agreement is not used as its proof.
 
-The remaining A3c.2b gate must derive the reached field/geometric/sign
-conditions and compose the actual scalar group result. Protocol execution,
+A3c.2b now derives the reached field/geometric/sign conditions and
+composes the actual scalar group result in 79 endpoints; see
+[the group proof map](P256_SCALAR_GROUP.md). Protocol execution,
 observations, recovery and probability claims remain separately delegated.
