@@ -1,0 +1,9 @@
+import ZeroAwareBatchInverseWork
+
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.counted_forward_exact
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.counted_backward_exact
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.nonzero_count_reverse
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.nonzero_count_bound
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.execute_value
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.execute_work
+#print axioms Cryptopals.ZeroAwareBatchInverseWork.execute_bound

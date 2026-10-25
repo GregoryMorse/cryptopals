@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "ZeroAwareBatchInverse",
+    "ZeroAwareBatchInverseWork",
+    "IntegerBatchInverse",
+    "JacobianBatchDecode",
     "ManualModularPower",
     "ProjectiveIntegerLadder",
     "ConcreteProjectiveIntegerLadder",
@@ -994,6 +998,16 @@ def main() -> None:
         "The scalar guard accepts exactly the nonnegative values below "
         "2^field.size. Composition with the existing base and twist geometry "
         "covers all accepted scalar values and arbitrary signed coordinates. "
+        "M15a/b prove the actual zero-aware prefix and reverse batch-inverse "
+        "passes, all stored prefixes and the final product nonzero, exact "
+        "elementwise output including zeros, and instrumented counts of "
+        "two arithmetic-pass visits per input, three products per nonzero "
+        "input and one inversion. Reduced integer passes refine that field "
+        "program on canonical denominators; the manual Euclidean inversion "
+        "succeeds without a supplied success certificate. Complete affine "
+        "and shifted/scaled coordinate batch decoders preserve lengths, "
+        "order, canonical values and infinity markers. No geometric "
+        "on-curve premise is needed for this coordinate decoding theorem. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

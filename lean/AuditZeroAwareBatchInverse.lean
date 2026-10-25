@@ -1,0 +1,19 @@
+import ZeroAwareBatchInverse
+
+#print axioms Cryptopals.ZeroAwareBatchInverse.factor_nonzero
+#print axioms Cryptopals.ZeroAwareBatchInverse.advance_eq_product
+#print axioms Cryptopals.ZeroAwareBatchInverse.advance_nonzero
+#print axioms Cryptopals.ZeroAwareBatchInverse.forward_values
+#print axioms Cryptopals.ZeroAwareBatchInverse.forward_length
+#print axioms Cryptopals.ZeroAwareBatchInverse.forward_product
+#print axioms Cryptopals.ZeroAwareBatchInverse.forward_product_nonzero
+#print axioms Cryptopals.ZeroAwareBatchInverse.forward_prefixes_nonzero
+#print axioms Cryptopals.ZeroAwareBatchInverse.backward_append
+#print axioms Cryptopals.ZeroAwareBatchInverse.backward_forward
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_exact
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_length
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_zero_iff
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_product
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_nil
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_all_zero
+#print axioms Cryptopals.ZeroAwareBatchInverse.batch_append
