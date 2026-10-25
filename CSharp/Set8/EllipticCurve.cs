@@ -50,10 +50,15 @@ internal sealed class WeierstrassCurve(BigInteger prime, BigInteger a, BigIntege
         return result;
     }
 
-    public EcPoint? PointFromX(BigInteger x)
+    public EcPoint? PointFromX(BigInteger x) => PointFromXCore(x, manual: false);
+
+    public EcPoint? PointFromXManual(BigInteger x) => PointFromXCore(x, manual: true);
+
+    private EcPoint? PointFromXCore(BigInteger x, bool manual)
     {
         x = NumberTheory.Mod(x, Prime);
-        BigInteger? root = Curves.TonelliShanks(x * x * x + A * x + B, Prime);
+        BigInteger value = x * x * x + A * x + B;
+        BigInteger? root = manual ? PrimeField.SquareRootManual(value, Prime) : Curves.TonelliShanks(value, Prime);
         return root is null ? null : new EcPoint(x, root.Value);
     }
 }
@@ -62,6 +67,11 @@ internal sealed class MontgomeryCurve(BigInteger prime, BigInteger a)
 {
     public BigInteger Prime { get; } = prime;
     public BigInteger A { get; } = a;
+
+    public BigInteger Rhs(BigInteger u) => NumberTheory.Mod(u * u * u + A * u * u + u, Prime);
+
+    public bool IsCurveCoordinate(BigInteger u, bool manual = false) =>
+        (manual ? PrimeField.LegendreManual(Rhs(u), Prime) : Curves.Legendre(Rhs(u), Prime)) >= 0;
 
     public BigInteger Ladder(BigInteger u, BigInteger scalar, bool manual = false)
     {
@@ -100,14 +110,16 @@ internal static class Curves
 
     public static int Legendre(BigInteger value, BigInteger prime)
     {
+        if (prime < 3 || prime.IsEven) throw new ArgumentException("Expected an odd prime.");
         BigInteger symbol = BigInteger.ModPow(NumberTheory.Mod(value, prime), (prime - 1) / 2, prime);
         return symbol == prime - 1 ? -1 : (int)symbol;
     }
 
     public static BigInteger? TonelliShanks(BigInteger value, BigInteger prime)
     {
+        if (prime < 2) throw new ArgumentException("Expected a prime.");
         value = NumberTheory.Mod(value, prime);
-        if (value == 0) return 0;
+        if (prime == 2 || value == 0) return value;
         if (Legendre(value, prime) != 1) return null;
         if (prime % 4 == 3)
         {
@@ -144,5 +156,8 @@ internal static class Curves
         Montgomery.Ladder(u, scalar, manual: true);
 
     public static bool IsCurveCoordinate(BigInteger u) =>
-        Legendre(u * u * u + 534 * u * u + u, Field) >= 0;
+        Montgomery.IsCurveCoordinate(u);
+
+    public static bool IsCurveCoordinateManual(BigInteger u) =>
+        Montgomery.IsCurveCoordinate(u, manual: true);
 }

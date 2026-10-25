@@ -1,0 +1,45 @@
+{
+  "recordedAtUtc": "2026-10-25T06:14:57.033247+00:00",
+  "passed": true,
+  "fieldValueCases": 941,
+  "cubicCoordinateCases": 2763,
+  "exhaustiveFields": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    41,
+    97
+  ],
+  "publishedField": "233970423115425145524320034830162017933",
+  "pythonRoutes": [
+    "native-power",
+    "manual-no-native-pow"
+  ],
+  "csharpRoutes": [
+    "native-power",
+    "manual-square-and-multiply"
+  ],
+  "sourceSha256": {
+    "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
+    "scripts/check_curve_coordinate_routes.py": "b8b0b0882f9db5b7bf06b11ae775c1ae3b2e438274832d23ba144c516df5ee2a"
+  },
+  "vectorsSha256": "ee5042dc54f604530c6c111b88fea258f1b0fd86836d7c629504d843cd78851e",
+  "assemblySha256": "f94a1424bcf13bee44635e07073995d10a941242f3ee684e821647e0d12587f4",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:03.57",
+  "scope": "Pure characters, canonical roots and cubic-coordinate lifting. Small-field expectations independently enumerate all roots. Large-field square cases supply a known root. Includes signed/oversized inputs, zero, nonsquares, prime two for roots and explicit odd-domain guards for characters. No protocol execution or cryptographic sampling claim."
+}

@@ -3,17 +3,23 @@
 from dataclasses import dataclass
 
 from .number_theory import pow_mod_manual
+from .prime_field import legendre_manual, square_root_manual
 
 Point = tuple[int, int] | None
 
 
 def legendre(value: int, prime: int) -> int:
+    """Euler's criterion for an odd prime, using native exponentiation."""
+    if prime < 3 or prime % 2 == 0:
+        raise ValueError("expected an odd prime")
     symbol = pow(value % prime, (prime - 1) // 2, prime)
     return -1 if symbol == prime - 1 else symbol
 
 
 def tonelli_shanks(value: int, prime: int) -> int | None:
     """Return a canonical square root, or ``None`` for a nonsquare."""
+    if prime < 2:
+        raise ValueError("expected a prime")
     value %= prime
     if value == 0:
         return 0
@@ -110,9 +116,10 @@ class WeierstrassCurve:
             scalar >>= 1
         return result
 
-    def point_from_x(self, x: int) -> Point:
+    def point_from_x(self, x: int, *, manual: bool = False) -> Point:
         x %= self.prime
-        root = tonelli_shanks(x**3 + self.a * x + self.b, self.prime)
+        square_root = square_root_manual if manual else tonelli_shanks
+        root = square_root(x * x * x + self.a * x + self.b, self.prime)
         return None if root is None else (x, root)
 
 
@@ -124,8 +131,9 @@ class MontgomeryCurve:
     def rhs(self, u: int) -> int:
         return (u**3 + self.a * u * u + u) % self.prime
 
-    def is_curve_coordinate(self, u: int) -> bool:
-        return legendre(self.rhs(u), self.prime) >= 0
+    def is_curve_coordinate(self, u: int, *, manual: bool = False) -> bool:
+        character = legendre_manual if manual else legendre
+        return character(self.rhs(u), self.prime) >= 0
 
     def ladder(self, u: int, scalar: int, *, manual: bool = False) -> int:
         """Fixed-width projective arithmetic, with a handwritten power route."""

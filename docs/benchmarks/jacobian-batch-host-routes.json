@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T05:44:42.782812+00:00",
+  "recordedAtUtc": "2026-10-25T06:17:13.375668+00:00",
   "passed": true,
   "batchCases": 3862,
   "entries": 17360,
@@ -22,7 +22,7 @@
     "manual-no-native-pow"
   ],
   "csharpRoute": "manual-Euclid",
-  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.65",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.58",
   "sourceSha256": {
     "Python/Set8/jacobian_batch.py": "b3689403c953af1d524c1ca7157f2c9337d0d9c62886e9aad29ce932f60462cd",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
@@ -35,6 +35,6 @@
     "scripts/check_jacobian_batch_routes.py": "3756dd9a54a8c9c5469ad0acee84421a4feb4c5d905b23c3ab0240a6b9322df1"
   },
   "vectorsSha256": "c259e4c715d7b54abf4637acd82e54a2045f54078fe3fc3dc0c75ff38bc46ac1",
-  "assemblySha256": "aab32cd4b79600ec7396c78c6269274ed9f6eddf134c30b5536bde35ecb1c5ca",
+  "assemblySha256": "f94a1424bcf13bee44635e07073995d10a941242f3ee684e821647e0d12587f4",
   "scope": "Pure zero-aware batch inversion and affine/shifted-scaled coordinate decoding; no protocol or attack execution. Each decoder or inverse batch uses one inversion, including empty/all-zero input. Field and decoder properties are proved separately in Lean."
 }

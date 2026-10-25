@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T04:36:59.343949+00:00",
+  "recordedAtUtc": "2026-10-25T06:15:27.200718+00:00",
   "passed": true,
   "ladderCases": 7252,
   "scalarRejections": 45,
@@ -16,17 +16,17 @@
     "native-power",
     "manual-power"
   ],
-  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.54",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.62",
   "sourceSha256": {
-    "Python/Set8/elliptic_curve.py": "9491de0a23073e7de44a91de07c581c1c583baf8239b2015a16fe77f11ed1d4d",
+    "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
-    "CSharp/Set8/EllipticCurve.cs": "30913bf3b1c7c890d38f1bcd65b7066bc98e9cc696277577b2d731eb8389b46b",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
     "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
     "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
     "scripts/check_projective_arithmetic_routes.py": "20da2bf8eaf75ad42e44930ad4eb88956f5203155b52dd8389be8efe38110b6d"
   },
   "vectorsSha256": "dd5eb5393940e9e7c4e82b64af04cefcb0474b93b60107cb2c220c2424018c21",
-  "assemblySha256": "c809f76bf144427fae4c8acc7c3c0609f1907cf79f58f90db9ce200a912022c0",
+  "assemblySha256": "f94a1424bcf13bee44635e07073995d10a941242f3ee684e821647e0d12587f4",
   "scope": "Pure projective/affine arithmetic and modular powers; no protocol or attack execution. Small fields cover every canonical input and every accepted scalar, plus signed/4096-bit inputs; published cases include order and width boundaries."
 }
