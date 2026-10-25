@@ -1,9 +1,11 @@
-# Remaining five-bit scalar mathematics: four concrete steps
+# Five-bit scalar mathematics: one step closed, three remaining
 
 Checkpoint: 2026-10-25. This decomposes the two existing mathematical gates
-A3c.1–2. It adds no parent challenge rows and makes no closure claim for
-these four steps. The target is the historical **five-bit variable-point
-`p256ScalarMult` program**, including its computed raw table and actual
+A3c.1–2. **A3c.1a is closed with 88 audited endpoints**; the three later
+substeps remain open. See [the completed table map](P256_WINDOW_TABLE.md).
+This plan adds no parent challenge rows. The target is the historical
+**five-bit variable-point `p256ScalarMult` program**, including its computed
+raw table and actual
 caller controls. The preceding mixed-addition theorem is documented in
 [its proof map](P256_MIXED_ADDITION.md).
 
@@ -14,25 +16,26 @@ was read directly. Its SHA-256 is
 `3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068`.
 Its copyright header refers to the same retained BSD license as the
 [already pinned assembly](../data/research/go181/p256_asm_amd64.s).
-Before source generation, pin the wrapper bytes beside that assembly
-and give them an explicit byte-preserving Git attribute.
+The [wrapper bytes](../data/research/go181/p256_amd64.go) are pinned beside
+that assembly with an explicit byte-preserving Git attribute.
 
 The scalar caller uses full projective addition followed by the standalone
 `p256NegCond` and two `p256MovCond` calls. It is a different instruction
 schedule from the mixed-addition body. Reuse the proved arithmetic and SIMD
 lemmas by matching each actual source program.
 
-## A3c.1a: exact computed sixteen-point table
+## A3c.1a closed: exact computed sixteen-point table
 
-Transcribe and prove the wrapper's actual temporary-register and table
-updates, preserving every raw intermediate. It uses **eight doublings,
+The wrapper's actual temporary-register and table updates are proved,
+preserving every raw intermediate. It uses **eight doublings,
 seven full additions and sixteen table stores**, in this storage order:
 
 ```text
 1, 2, 4, 8, 16, 3, 5, 9, 6, 10, 7, 11, 12, 14, 13, 15.
 ```
 
-Exit gate:
+**All exit gates below pass.** The complete raw/source/array/group theorem
+is audited, including actual word stores and identity/order-fifteen inputs.
 
 - Every bounded raw input produces all sixteen exact source-coordinate
   triples, at the actual slots, with bounded values throughout.
@@ -40,12 +43,13 @@ Exit gate:
   all other entries; all table accesses fit the 192-word array.
 - Under explicitly computed per-call range conditions and the derived
   geometric domain, entry `i-1` represents `i*P` for every `1 ≤ i ≤ 16`.
-- Derive the sufficient nonexceptional domain from the input point's order
-  where applicable. Retain the source's behavior for small-order inputs.
+- The input point's order derives the sufficient nonexceptional domain;
+  the source's exact raw behavior for small-order inputs is retained.
 
-Reuse `P256DoubleCorrect`, `P256AddCorrect`, their group/domain theorems and
-the existing scalar/group arithmetic. A canonical repeated-add table is a
-reference check; the theorem must describe this temporary-register program.
+The proof reuses `P256DoubleCorrect`, `P256AddCorrect`, their group/domain
+theorems and the existing scalar/group arithmetic. A canonical repeated-add
+table supplies a reference check; the theorem describes the actual
+temporary-register program.
 
 ## A3c.1b: literal lookup and actual word windows
 

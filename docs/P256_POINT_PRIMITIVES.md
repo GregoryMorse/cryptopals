@@ -3,8 +3,8 @@
 This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
 parent row 37. It contains **124 audited theorem endpoints in 16 modules**.
 All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
-2,048 MiB cap. The combined audit passes **3,768 exact endpoints** across
-**1,339 local source/audit modules**, with all **1,346 main pins** current.
+2,048 MiB cap. The combined audit passes **3,856 exact endpoints** across
+**1,369 local source/audit modules**, with all **1,376 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every family
 query uses `-M 2048`. A3b.1 is closed; the whole A3b point-formula gate
 remains open. See [the focused proof receipt](benchmarks/p256-point-primitive-proofs.json).
@@ -123,14 +123,16 @@ and deterministic primality of the actual modulus. See
 geometric domain; see [the full-addition map](P256_POINT_ADDITION.md).
 **A3b.4 is closed with 85 endpoints** for the complete signed mixed
 formula and literal SIMD selections; see [its map](P256_MIXED_ADDITION.md).
-The two remaining gates are:
+**A3c.1a is closed with 88 endpoints** for the complete raw/array table
+and its derived group domain; see [its map](P256_WINDOW_TABLE.md).
+Three ordered substeps remain:
 
-1. **A3c.1 — scalar-window tables:** prove the exact computed source
-   window extraction and ordered table construction, retaining raw state.
-2. **A3c.2 — scalar iteration:** compose table selection and ordered point
-   updates into the exact final coordinates for the chosen mathematical
-   program. Reuse the proved Booth/window/group arithmetic without assuming
-   that a generic canonical formula is the historical raw computation.
+1. **A3c.1b — lookup and word windows:** the literal sixteen-entry SIMD
+   scan, all source word extractions and shift boundaries.
+2. **A3c.2a — raw scalar program:** standalone uncorrected negation,
+   conditional copies and the complete 52-window raw controller.
+3. **A3c.2b — scalar group theorem:** derive the full reached validity
+   domain and compose every selected group prefix and final coordinate.
 
 These are arithmetic composition tasks. Historical binary/runtime evidence,
 observation interpretation, adaptive recovery and probability/security-model

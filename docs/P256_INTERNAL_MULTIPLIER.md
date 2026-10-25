@@ -89,10 +89,10 @@ actual source state, rather than assumed as an accepted trace.
 | **Total** | **84** | **Pure deterministic arithmetic.** |
 
 Each source/audit target and dependency-family axiom query uses `-M 2048`.
-The completed combined audit passes **3,768 exact endpoints** across
-**1,339 local source/audit modules**, with all **1,346 main input hashes**
+The completed combined audit passes **3,856 exact endpoints** across
+**1,369 local source/audit modules**, with all **1,376 main input hashes**
 matching and only standard axioms. The focused receipt additionally pins
-the source transcription and regeneration inputs, for **1,356 hashes**.
+the source transcription and regeneration inputs, for **1,386 hashes**.
 
 ## Regeneration and independent arithmetic checks
 
@@ -129,6 +129,8 @@ in A3b.2 with 95 endpoints and actual-field primality; see
 59 endpoints in A3b.3; see [its map](P256_POINT_ADDITION.md).
 Mixed addition is also closed with
 85 endpoints in A3b.4; see [its map](P256_MIXED_ADDITION.md).
+A3c.1a also closes the complete computed table in 88 endpoints; see
+[the table map](P256_WINDOW_TABLE.md).
 Next is A3c window tables and scalar iteration.
 
 The word machine models unsigned-word arithmetic and the carry/borrow flag.

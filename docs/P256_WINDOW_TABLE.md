@@ -2,9 +2,12 @@
 
 Checkpoint: 2026-10-25. A3c.1a has **88 directly compiled endpoints in 15
 modules**, checked with Lean 4.35.0-rc3 and `-M2048`, with no diagnostics.
-The combined freshness/axiom audit is running at this source checkpoint;
-closure is published after it passes. Its final focused receipt will be
-[`p256-window-table-proofs.json`](benchmarks/p256-window-table-proofs.json).
+The combined freshness/axiom audit passes **3,856 exact endpoints** across
+**1,369 local source/audit modules**, with all **1,376 main source pins**
+matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; all
+three family queries pass at `-M2048`. **A3c.1a is closed for its documented
+raw/range/order/group domains.** See the
+[focused receipt](benchmarks/p256-window-table-proofs.json).
 
 This is the first step of the [four-step scalar plan](P256_SCALAR_COMPOSITION_PLAN.md).
 The next step is literal table lookup and word-window extraction. All
