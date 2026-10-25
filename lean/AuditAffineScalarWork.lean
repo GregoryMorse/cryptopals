@@ -1,0 +1,10 @@
+import AffineScalarWork
+
+#print axioms Cryptopals.AffineScalarWork.halved_size
+#print axioms Cryptopals.AffineScalarWork.natural_bound
+#print axioms Cryptopals.AffineScalarWork.natural_cost_bound
+#print axioms Cryptopals.AffineScalarWork.signed_cost_bound
+#print axioms Cryptopals.AffineScalarWork.signed_budget_polynomial
+#print axioms Cryptopals.AffineScalarWork.published_curve_eq
+#print axioms Cryptopals.AffineScalarWork.published_signed_cost
+#print axioms Cryptopals.AffineScalarWork.published_inverse_word_bounds

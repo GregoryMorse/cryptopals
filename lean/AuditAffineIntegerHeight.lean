@@ -1,0 +1,14 @@
+import AffineIntegerHeight
+
+#print axioms Cryptopals.AffineIntegerHeight.canonical_difference
+#print axioms Cryptopals.AffineIntegerHeight.tangent_numerator
+#print axioms Cryptopals.AffineIntegerHeight.tangent_denominator
+#print axioms Cryptopals.AffineIntegerHeight.tangent_inverse_product
+#print axioms Cryptopals.AffineIntegerHeight.secant_inverse_product
+#print axioms Cryptopals.AffineIntegerHeight.abscissa_expression
+#print axioms Cryptopals.AffineIntegerHeight.ordinate_product
+#print axioms Cryptopals.AffineIntegerHeight.ordinate_expression
+#print axioms Cryptopals.AffineIntegerHeight.curve_equation_expression
+#print axioms Cryptopals.AffineIntegerHeight.polynomial_envelope
+#print axioms Cryptopals.AffineIntegerHeight.envelope_binary_bound
+#print axioms Cryptopals.AffineIntegerHeight.expression_binary_size

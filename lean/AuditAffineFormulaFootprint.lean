@@ -1,0 +1,4 @@
+import AffineFormulaFootprint
+
+#print axioms Cryptopals.AffineFormulaFootprint.footprint_height
+#print axioms Cryptopals.AffineFormulaFootprint.footprint_binary_size

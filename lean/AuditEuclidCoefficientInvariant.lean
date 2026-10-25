@@ -1,0 +1,10 @@
+import EuclidCoefficientInvariant
+
+#print axioms Cryptopals.EuclidCoefficientInvariant.opposite_absolute_difference
+#print axioms Cryptopals.EuclidCoefficientInvariant.opposite_preserved
+#print axioms Cryptopals.EuclidCoefficientInvariant.weight_preserved
+#print axioms Cryptopals.EuclidCoefficientInvariant.next_valid
+#print axioms Cryptopals.EuclidCoefficientInvariant.initial_valid
+#print axioms Cryptopals.EuclidCoefficientInvariant.quotient_bound
+#print axioms Cryptopals.EuclidCoefficientInvariant.coefficient_product_bound
+#print axioms Cryptopals.EuclidCoefficientInvariant.remainder_product_bound

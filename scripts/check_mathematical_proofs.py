@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "EuclidCoefficientInvariant",
+    "EuclidInverseTrace",
+    "EuclidInverseWork",
+    "EuclidSourceExecution",
+    "AffineIntegerHeight",
+    "AffineFormulaFootprint",
+    "AffineArithmeticWork",
+    "AffinePointWork",
+    "AffineScalarWork",
     "AffinePointArithmetic",
     "AffineManualInverse",
     "AffineManualAddition",
@@ -942,6 +951,24 @@ def main() -> None:
         "without a supplied success certificate; addition and signed scalar "
         "programs return accepted canonical outputs. This is algorithmic "
         "mathematics, not a native compiler/ABI or historical formula proof. "
+        "M13's quantitative extension proves the actual extended-Euclid "
+        "coefficients have opposite signs and a conserved weighted absolute "
+        "value. Every reached coefficient and quotient/product temporary "
+        "is bounded by the modulus, without primality or coprimality. The "
+        "generated trace includes its terminal state and refines the actual "
+        "quotient/product/subtract source loop. Its iteration count is "
+        "logarithmic and its explicit elementary bit-work budget cubic in "
+        "the modulus width, including signed normalization. Actual unreduced "
+        "affine operands and partial expressions fit 3*fieldBits+4 bits when "
+        "canonical coordinates and the raw coefficient magnitude are bounded "
+        "by the modulus. Both slope branches are conservatively charged, "
+        "with manual Euclid, denominator/output normalization and loop "
+        "administration. The data-dependent signed scalar arithmetic-core "
+        "projection is bounded by a polynomial cubic in field width and "
+        "quadratic in scalar width, including negation and the last doubling. "
+        "The published field is instantiated at 128 bits. These are explicit "
+        "elementary arithmetic charges, not native timing; the API's initial "
+        "point-membership check is outside this scalar-core cost projection. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

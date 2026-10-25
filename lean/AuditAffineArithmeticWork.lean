@@ -1,0 +1,9 @@
+import AffineArithmeticWork
+
+#print axioms Cryptopals.AffineArithmeticWork.operation_count
+#print axioms Cryptopals.AffineArithmeticWork.operation_inputs
+#print axioms Cryptopals.AffineArithmeticWork.charge_bound
+#print axioms Cryptopals.AffineArithmeticWork.sum_charge_bound
+#print axioms Cryptopals.AffineArithmeticWork.formula_cost_bound
+#print axioms Cryptopals.AffineArithmeticWork.addition_cost_bound
+#print axioms Cryptopals.AffineArithmeticWork.addition_budget_polynomial
