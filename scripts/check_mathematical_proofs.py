@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "JacobianGroupArithmetic",
+    "IntegerJacobianArithmetic",
+    "JacobianWindows",
     "ZeroAwareBatchInverse",
     "ZeroAwareBatchInverseWork",
     "IntegerBatchInverse",
@@ -1008,6 +1011,15 @@ def main() -> None:
         "and shifted/scaled coordinate batch decoders preserve lengths, "
         "order, canonical values and infinity markers. No geometric "
         "on-curve premise is needed for this coordinate decoding theorem. "
+        "M15c connects the Jacobian formulas to the actual short-Weierstrass "
+        "group, including equal, opposite, distinct and infinite points. "
+        "Reduced integer mixed addition and doubling cover both host "
+        "infinity encodings and fourth-power normalization variants. "
+        "Reached coordinates remain canonical. The computed repeated-add "
+        "window stores each current point before updating and returns the "
+        "exact next cursor; chunk composition and complete affine and "
+        "shifted/scaled decoded group progressions are proved. The group "
+        "domain has characteristic other than two, stated explicitly. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

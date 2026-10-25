@@ -1,0 +1,6 @@
+import JacobianGroupArithmetic
+
+#print axioms Cryptopals.JacobianGroupArithmetic.affine_lift
+#print axioms Cryptopals.JacobianGroupArithmetic.double_affine_program
+#print axioms Cryptopals.JacobianGroupArithmetic.double_group
+#print axioms Cryptopals.JacobianGroupArithmetic.add_group
