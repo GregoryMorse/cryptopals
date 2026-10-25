@@ -7,8 +7,9 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,981 exact endpoints covering eighteen closed mathematical tasks (M01–M16 and A1–A2);
-it does not assert new cryptographic distribution laws.
+records 3,073 exact endpoints covering eighteen closed mathematical tasks
+(M01–M16 and A1–A2) plus the A3a.1 word core; it does not assert new
+cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
 shared value. Injectivity of every subgroup tag pair is stronger than the
@@ -3522,8 +3523,16 @@ validation are connected, including zero encoding. Two covered narrowed
 residues require at most four pair attempts; all seven-factor mathematical
 representatives require at most 256. Both hosts pass 2,553 root-sign,
 nine CRT, 42 bounded-search and six source-shortcut cases in the focused
-arithmetic check. See [the A2 map](CANONICAL_RESIDUE_COMPLETION.md). A3a–c
-literal historical word/point/window arithmetic remain queued. No new
+arithmetic check. See [the A2 map](CANONICAL_RESIDUE_COMPLETION.md).
+A3a.1 adds 92 exact endpoints for the complete normalized manual word
+product and decoder, concrete low-fold carries, high-half rearrangement
+and fifth-word selector. Canonical inputs give canonical products;
+bounded raw inputs have an exact canonical-output criterion and a
+closed noncanonical example. This is a domain distinction, not a paper
+erratum. The pinned five schedules pass 4,473 separate arithmetic checks,
+but the literal multiplication/square/interleaved bridges A3a.2–4 and
+point/window composition A3b/c remain open. See
+[the exact word map](P256_WORD_ARITHMETIC.md). No new
 probability hypothesis is introduced by these deterministic results;
 actual transcript/residue interpretation remains separately delegated.
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct

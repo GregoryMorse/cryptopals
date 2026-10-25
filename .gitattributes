@@ -3,6 +3,11 @@
 ###############################################################################
 * text=auto
 
+# Keep the reviewed arithmetic source and license byte-identical on Windows.
+data/research/go181/p256_asm_amd64.s -text
+data/research/go181/LICENSE -text
+data/research/go181/word-programs.json text eol=lf
+
 ###############################################################################
 # Set default behavior for command prompt diff.
 #

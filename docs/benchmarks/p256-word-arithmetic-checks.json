@@ -1,0 +1,32 @@
+{
+  "recordedAtUtc": "2026-10-25T08:49:20.034213+00:00",
+  "passed": true,
+  "scope": "Pure word/integer arithmetic regression; no point, protocol, native ABI or general literal-refinement proof.",
+  "sourceSha256": {
+    ".gitattributes": "6c3b2f0124e98d7901397eaa41748d2be47ff76c08ffc4dbedbe3e5fdecd1c2f",
+    "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+    "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
+    "Python/Set8/p256_montgomery.py": "b7266409afa95904a006e98b42217494398f8b67589541b87d38bd1d0876fffd",
+    "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
+    "scripts/check_p256_word_arithmetic.py": "83a2c156b52e8d897938f7dc678ad0e94a21cd8b3c5c4b36c28a00e56d109e78"
+  },
+  "inputMatrixSha256": "e1d03f29ffe0b6cfd4538ad01d31a43eb6ef7e996bf4929973e0cd776091ec5a",
+  "pairs": 681,
+  "scalarInputs": 1037,
+  "programCases": {
+    "p256Mul": 681,
+    "p256MulInternal": 681,
+    "p256Sqr": 1037,
+    "p256SqrInternal": 1037,
+    "p256FromMont": 1037
+  },
+  "totalProgramExecutions": 4473,
+  "sourceInstructions": 624,
+  "boundary": {
+    "left": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+    "right": "115792089237316195417293883273301227089093912875432730997377589618428077932545",
+    "output": "115792089237316195417293883273301227089093912875432730997377589618423782965248",
+    "canonical": false
+  }
+}

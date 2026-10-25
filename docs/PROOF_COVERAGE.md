@@ -13,8 +13,8 @@ from those *audit listings*, not absent from the Lean sources. There are
 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **2,981 exact endpoints**
-across **1086 local source/audit modules**, with all **1093 pinned inputs**
+The current mathematics-first checkpoint passes **3,073 exact endpoints**
+across **1108 local source/audit modules**, with all **1115 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -44,7 +44,12 @@ see [the filter map](FILTERED_COORDINATE_SCANS.md). A2 adds 91 exact
 endpoints composing canonical point signs, manual signed CRT and the
 complete finite bounded fallback across the full published scalar
 interval, including actual integer validation; see
-[the A2 map](CANONICAL_RESIDUE_COMPLETION.md). The separate
+[the A2 map](CANONICAL_RESIDUE_COMPLETION.md). A3a.1 adds 92 endpoints
+for complete normalized manual word multiplication/reduction, concrete
+fold carries, exact fifth-word selector, decoder and bounded raw
+noncanonical counterexample. Literal optimized/interleaved schedule
+bridges and point/window composition remain open; see
+[the exact word map](P256_WORD_ARITHMETIC.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because
 the preserved `SubgroupHost57.lean` protocol draft is unregistered. Thus the
 figures above are the earlier successful inventory, not refreshed totals.
