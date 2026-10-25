@@ -70,34 +70,11 @@ internal static class Solution8_60
 
     private static BigInteger Mod(BigInteger value) => NumberTheory.Mod(value, Curves.Field);
 
-    private static JacobianPoint Double(JacobianPoint point, BigInteger curveA)
-    {
-        if (point.Z.IsZero || point.Y.IsZero) return default;
-        BigInteger xx = Mod(point.X * point.X);
-        BigInteger yy = Mod(point.Y * point.Y);
-        BigInteger yyyy = Mod(yy * yy);
-        BigInteger s = Mod(4 * point.X * yy);
-        BigInteger zz = Mod(point.Z * point.Z);
-        BigInteger m = Mod(3 * xx + curveA * Mod(zz * zz));
-        BigInteger x = Mod(m * m - 2 * s);
-        return new(x, Mod(m * (s - x) - 8 * yyyy), Mod(2 * point.Y * point.Z));
-    }
+    private static JacobianPoint Double(JacobianPoint point, BigInteger curveA) =>
+        JacobianBatch.Double(point, Curves.Field, curveA);
 
-    private static JacobianPoint AddFixed(JacobianPoint left, EcPoint right, BigInteger curveA)
-    {
-        if (left.Z.IsZero) return new(right.X, right.Y, BigInteger.One);
-        BigInteger zz = Mod(left.Z * left.Z);
-        BigInteger u = Mod(right.X * zz);
-        BigInteger s = Mod(right.Y * left.Z * zz);
-        BigInteger h = Mod(u - left.X);
-        BigInteger r = Mod(s - left.Y);
-        if (h.IsZero) return r.IsZero ? Double(left, curveA) : default;
-        BigInteger hh = Mod(h * h);
-        BigInteger hhh = Mod(h * hh);
-        BigInteger v = Mod(left.X * hh);
-        BigInteger x = Mod(r * r - hhh - 2 * v);
-        return new(x, Mod(r * (v - x) - left.Y * hhh), Mod(left.Z * h));
-    }
+    private static JacobianPoint AddFixed(JacobianPoint left, EcPoint right, BigInteger curveA) =>
+        JacobianBatch.AddFixed(left, right, Curves.Field, curveA);
 
     private static EcPoint?[] BatchAffine(JacobianPoint[] points) =>
         JacobianBatch.Affine(points, Curves.Field);
@@ -112,27 +89,9 @@ internal static class Solution8_60
         for (int start = 0; start <= last; start += batchSize)
         {
             int size = Math.Min(batchSize, last - start + 1);
-            JacobianPoint[] points = new JacobianPoint[size];
-            BigInteger[] prefix = new BigInteger[size];
-            BigInteger product = BigInteger.One;
-            for (int index = 0; index < size; index++)
-            {
-                points[index] = current;
-                prefix[index] = product;
-                if (!current.Z.IsZero) product = Mod(product * current.Z);
-                current = AddFixed(current, generator, TwistCurve.A);
-            }
-            BigInteger inverse = NumberTheory.Inverse(product, Curves.Field);
-            BigInteger[] shared = new BigInteger[size];
-            for (int index = size - 1; index >= 0; index--)
-            {
-                BigInteger z = points[index].Z;
-                if (z.IsZero) continue;
-                BigInteger zInverse = Mod(inverse * prefix[index]);
-                inverse = Mod(inverse * z);
-                BigInteger x = Mod(points[index].X * zInverse * zInverse);
-                shared[index] = Mod(x * InverseNonresidue - 178);
-            }
+            var window = JacobianBatch.Walk(current, generator, size, Curves.Field, TwistCurve.A);
+            current = window.Next;
+            BigInteger[] shared = JacobianBatch.X(window.Points, Curves.Field, InverseNonresidue, 178);
             for (int index = 0; index < size; index++)
                 if (CryptographicOperations.FixedTimeEquals(expected, Tag(shared[index], victim.ManualMac)))
                 {
@@ -216,13 +175,9 @@ internal static class Solution8_60
         for (int start = 0; start < width; start += batchSize)
         {
             int size = Math.Min(batchSize, width - start);
-            JacobianPoint[] points = new JacobianPoint[size];
-            for (int index = 0; index < size; index++)
-            {
-                points[index] = current;
-                current = AddFixed(current, @base, Curves.Weierstrass.A);
-            }
-            EcPoint?[] affine = BatchAffine(points);
+            var window = JacobianBatch.Walk(current, @base, size, Curves.Field, Curves.Weierstrass.A);
+            current = window.Next;
+            EcPoint?[] affine = BatchAffine(window.Points);
             for (int index = 0; index < size; index++)
             {
                 if (babies.TryAdd(LogKey(affine[index]), start + index)) continue;
@@ -238,14 +193,9 @@ internal static class Solution8_60
         for (int start = 0; start < width; start += batchSize)
         {
             int size = Math.Min(batchSize, width - start);
-            JacobianPoint[] points = new JacobianPoint[size];
-            for (int index = 0; index < size; index++)
-            {
-                points[index] = current;
-                if (stride is not null)
-                    current = AddFixed(current, stride.Value, Curves.Weierstrass.A);
-            }
-            EcPoint?[] affine = BatchAffine(points);
+            var window = JacobianBatch.Walk(current, stride, size, Curves.Field, Curves.Weierstrass.A);
+            current = window.Next;
+            EcPoint?[] affine = BatchAffine(window.Points);
             for (int index = 0; index < size; index++)
             {
                 if (!babies.TryGetValue(LogKey(affine[index]), out int babyExponent)) continue;

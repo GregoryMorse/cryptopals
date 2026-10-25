@@ -27,9 +27,12 @@ from Python.Set8.jacobian_batch import (
     JacobianPoint as _Jacobian,
 )
 from Python.Set8.jacobian_batch import (
+    add_fixed,
     batch_affine,
     batch_inverses,
     batch_x,
+    double,
+    walk,
 )
 from Python.Set8.number_theory import (
     crt,
@@ -85,45 +88,13 @@ def _twist_u(point: Point) -> int:
 
 
 def _jacobian_double(point: _Jacobian, *, a: int = TWIST_CURVE.a) -> _Jacobian:
-    if not point.z or not point.y:
-        return _Jacobian()
-    xx = point.x * point.x % FIELD
-    yy = point.y * point.y % FIELD
-    yyyy = yy * yy % FIELD
-    s = 4 * point.x * yy % FIELD
-    zz = point.z * point.z % FIELD
-    m = (3 * xx + a * zz * zz) % FIELD
-    x = (m * m - 2 * s) % FIELD
-    return _Jacobian(
-        x,
-        (m * (s - x) - 8 * yyyy) % FIELD,
-        2 * point.y * point.z % FIELD,
-    )
+    return double(point, FIELD, a)
 
 
 def _jacobian_add_fixed(
     left: _Jacobian, right: Point, *, a: int = TWIST_CURVE.a
 ) -> _Jacobian:
-    if right is None:
-        return left
-    if not left.z:
-        return _Jacobian(*right, 1)
-    zz = left.z * left.z % FIELD
-    u = right[0] * zz % FIELD
-    s = right[1] * left.z * zz % FIELD
-    h = (u - left.x) % FIELD
-    r = (s - left.y) % FIELD
-    if not h:
-        return _jacobian_double(left, a=a) if not r else _Jacobian()
-    hh = h * h % FIELD
-    hhh = h * hh % FIELD
-    v = left.x * hh % FIELD
-    x = (r * r - hhh - 2 * v) % FIELD
-    return _Jacobian(
-        x,
-        (r * (v - x) - left.y * hhh) % FIELD,
-        left.z * h % FIELD,
-    )
+    return add_fixed(left, right, FIELD, a)
 
 
 def _batch_z_inverses(points: list[_Jacobian], *, manual: bool = False) -> list[int]:
@@ -161,8 +132,7 @@ def exact_twist_coordinate(order: int, *, start: int = 2) -> int:
             projected
             and MONTGOMERY.ladder(projected, order) == 0
             and all(
-                MONTGOMERY.ladder(projected, order // factor) != 0
-                for factor in factors
+                MONTGOMERY.ladder(projected, order // factor) != 0 for factor in factors
             )
         ):
             return projected
@@ -180,10 +150,7 @@ def recover_unsigned_residue(victim: XOnlyVictim, u: int, order: int) -> int:
     last = order // 2
     for start in range(0, last + 1, batch_size):
         size = min(batch_size, last - start + 1)
-        points: list[_Jacobian] = []
-        for _ in range(size):
-            points.append(current)
-            current = _jacobian_add_fixed(current, generator)
+        points, current = walk(current, generator, size, FIELD, TWIST_CURVE.a)
         for index, shared in enumerate(_batch_twist_u(points)):
             if compare_digest(expected, _tag(shared, manual_mac=victim.manual_mac)):
                 residue = start + index
@@ -256,10 +223,9 @@ def _ec_baby_step_giant_step(base: Point, target: Point, upper: int) -> int:
     babies: dict[Point, int] = {}
     current = _Jacobian()
     for start in range(0, width, batch_size):
-        points: list[_Jacobian] = []
-        for _ in range(min(batch_size, width - start)):
-            points.append(current)
-            current = _jacobian_add_fixed(current, base, a=WEIERSTRASS.a)
+        points, current = walk(
+            current, base, min(batch_size, width - start), FIELD, WEIERSTRASS.a
+        )
         for offset, point in enumerate(_batch_affine(points)):
             exponent = start + offset
             if point in babies:
@@ -275,10 +241,9 @@ def _ec_baby_step_giant_step(base: Point, target: Point, upper: int) -> int:
     stride = WEIERSTRASS.negate(WEIERSTRASS.scale(base, width, validate=False))
     current = _Jacobian() if target is None else _Jacobian(*target, 1)
     for start in range(0, width, batch_size):
-        points = []
-        for _ in range(min(batch_size, width - start)):
-            points.append(current)
-            current = _jacobian_add_fixed(current, stride, a=WEIERSTRASS.a)
+        points, current = walk(
+            current, stride, min(batch_size, width - start), FIELD, WEIERSTRASS.a
+        )
         for offset, point in enumerate(_batch_affine(points)):
             baby = babies.get(point)
             if baby is None:

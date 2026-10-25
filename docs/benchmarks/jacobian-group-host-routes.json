@@ -1,0 +1,30 @@
+{
+  "recordedAtUtc": "2026-10-25T05:44:38.944865+00:00",
+  "passed": true,
+  "doubles": 330,
+  "additions": 5505,
+  "windows": 1680,
+  "windowEntries": 22224,
+  "curves": 9,
+  "exhaustiveSmallCurves": 7,
+  "infinityEncodings": 3,
+  "pythonRoute": "manual-no-native-pow",
+  "csharpRoute": "manual-field-and-Euclid",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:04.01",
+  "sourceSha256": {
+    "Python/Set8/jacobian_batch.py": "b3689403c953af1d524c1ca7157f2c9337d0d9c62886e9aad29ce932f60462cd",
+    "Python/Set8/elliptic_curve.py": "9491de0a23073e7de44a91de07c581c1c583baf8239b2015a16fe77f11ed1d4d",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/Solution8_60.py": "979cbfff0b563e36eb45c32131ac25835b24e34ec9241207405ec260f80b1767",
+    "CSharp/Set8/JacobianBatch.cs": "502db7d15ea70d1d88a2ff2cefab02ba1a91a3c7775e2870f7060f574d84878b",
+    "CSharp/Set8/EllipticCurve.cs": "30913bf3b1c7c890d38f1bcd65b7066bc98e9cc696277577b2d731eb8389b46b",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/Solution8_60.cs": "32e3884041ab4ee1f74557015a8f58a5815dc1ffb2f3a30d1ca2e6eb0ba38318",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
+    "scripts/check_jacobian_group_routes.py": "349354505f876c22eff0cc291f296b5e0ef73f97b9db2579a2b4e92e6396a32f"
+  },
+  "vectorsSha256": "a675dced686ec88a0296fded50e4ddf4c6625e471e79c7a16c71f2c5bd06a6ef",
+  "assemblySha256": "aab32cd4b79600ec7396c78c6269274ed9f6eddf134c30b5536bde35ecb1c5ca",
+  "scope": "Pure Jacobian doubling/mixed addition/window arithmetic and group decoding, including rescalings, zero-length/chunked windows, infinity/equality/opposites and repeated subgroup wraparound; no protocol/oracle execution."
+}

@@ -1,4 +1,8 @@
-"""Zero-aware projective batch decoding over a certified prime field."""
+"""Reduced Jacobian updates, windows and zero-aware batch decoding.
+
+Group correspondence uses valid curve points in odd characteristic.
+Coordinate decoding alone requires canonical denominators.
+"""
 
 from collections.abc import Sequence
 from dataclasses import dataclass
@@ -15,6 +19,63 @@ class JacobianPoint:
     x: int = 0
     y: int = 1
     z: int = 0
+
+
+def double(point: JacobianPoint, prime: int, a: int) -> JacobianPoint:
+    """Reduced Jacobian doubling; zero ordinate or denominator gives infinity."""
+    if not point.z or not point.y:
+        return JacobianPoint()
+    xx = point.x * point.x % prime
+    yy = point.y * point.y % prime
+    yyyy = yy * yy % prime
+    s = 4 * point.x * yy % prime
+    zz = point.z * point.z % prime
+    m = (3 * xx + a * zz * zz) % prime
+    x = (m * m - 2 * s) % prime
+    return JacobianPoint(
+        x,
+        (m * (s - x) - 8 * yyyy) % prime,
+        2 * point.y * point.z % prime,
+    )
+
+
+def add_fixed(
+    left: JacobianPoint, right: AffinePoint, prime: int, a: int
+) -> JacobianPoint:
+    """Add a fixed affine point, including equality and opposite-point branches."""
+    if right is None:
+        return left
+    if not left.z:
+        return JacobianPoint(*right, 1)
+    zz = left.z * left.z % prime
+    u = right[0] * zz % prime
+    s = right[1] * left.z * zz % prime
+    h, r = (u - left.x) % prime, (s - left.y) % prime
+    if not h:
+        return double(left, prime, a) if not r else JacobianPoint()
+    hh = h * h % prime
+    hhh = h * hh % prime
+    v = left.x * hh % prime
+    x = (r * r - hhh - 2 * v) % prime
+    return JacobianPoint(
+        x,
+        (r * (v - x) - left.y * hhh) % prime,
+        left.z * h % prime,
+    )
+
+
+def walk(
+    start: JacobianPoint, step: AffinePoint, count: int, prime: int, a: int
+) -> tuple[list[JacobianPoint], JacobianPoint]:
+    """Store each current point before updating, and return the next cursor."""
+    if count < 0:
+        raise ValueError("window length must be nonnegative")
+    points: list[JacobianPoint] = []
+    current = start
+    for _ in range(count):
+        points.append(current)
+        current = add_fixed(current, step, prime, a)
+    return points, current
 
 
 def batch_inverses(
