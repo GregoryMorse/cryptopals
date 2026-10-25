@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,780 exact endpoints covering fourteen closed mathematical tasks and completed M15a/b;
+records 2,804 exact endpoints covering fifteen closed mathematical tasks;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3491,8 +3491,14 @@ M15a/b add 46 exact endpoints for zero-aware computed batch inversion,
 prefix/reverse invariants, exact field-operation counts, reduced integer
 manual-Euclid execution and affine/shifted-scaled coordinate decoders.
 Empty/all-zero inputs, lengths, order and infinity markers are covered.
-Python/C# arithmetic checks pass 3,862 batches and 17,360 entries. M15c
-mixed updates/windows remain open. See [the batch proof map](JACOBIAN_BATCH_ARITHMETIC.md).
+Python/C# arithmetic checks pass 3,862 batches and 17,360 entries. See
+[the batch proof map](JACOBIAN_BATCH_ARITHMETIC.md). M15c adds 24 exact
+endpoints for the actual short-Weierstrass group law, reduced mixed
+updates covering both host variants, canonical reached states and
+complete decoded group windows with raw chunk/cursor composition.
+The characteristic-not-two domain is explicit. Native arithmetic
+checks cover 330 doublings, 5,505 mixed additions and 1,680 windows.
+See [the group/window map](JACOBIAN_GROUP_ARITHMETIC.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical

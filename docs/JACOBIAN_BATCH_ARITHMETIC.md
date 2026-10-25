@@ -3,15 +3,16 @@
 Checkpoint: 2026-10-25. This closes mathematical subgates **M15a and M15b**
 with **46 exact endpoints** in four modules. Every new source compiles
 without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined audit passes **2,780 exact endpoints** over **1,033 local
-modules**, with all **1,040 pinned inputs** current. Only `propext`,
+The combined audit passes **2,804 exact endpoints** over **1,039 local
+modules**, with all **1,046 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Each new source/audit target
 and exact query use `-M 2048`; retained dependency caps are unchanged.
 
 See [the exact M15a/b receipt](benchmarks/jacobian-batch-arithmetic-proofs.json)
 and [the combined receipt](benchmarks/mathematics-first-proofs.json).
 
-M15c's mixed updates and repeated-add window composition remain open.
+The subsequent [24-endpoint M15c gate](JACOBIAN_GROUP_ARITHMETIC.md) now
+closes the mixed updates and repeated-add window composition too.
 
 ## Exact proof map
 
@@ -82,8 +83,9 @@ The arithmetic helpers now live in
 Python exposes native-inverse and manual-Euclid routes. C# uses manual
 Euclid. Existing Python arithmetic wrappers and C#'s affine-batch wrapper
 delegate to these helpers. No protocol caller is executed by the checker.
-The original C# inlined consuming loop has separate caller-composition
-work; this gate certifies the shared arithmetic algorithm and decoders.
+The subsequent M15c extraction also routes the C# window builder and
+former inlined decoder through these shared arithmetic helpers. This
+M15a/b receipt continues to certify the batch algorithm and decoders.
 
 Run `python scripts/check_jacobian_batch_routes.py`. The pinned
 [host receipt](benchmarks/jacobian-batch-host-routes.json) passes:
@@ -106,10 +108,10 @@ universal mathematical proofs.
 
 ## Remaining boundary
 
-**M15c remains open:** connect the actual reduced mixed-Jacobian doubling
-and fixed-affine addition branches to the existing field formulas, then
-compose repeated-add windows with these proved decoders. Group validity
-belongs to that next step; coordinate decoding alone does not establish it.
+**M15c is now closed separately:** the actual reduced mixed updates
+and complete repeated-add windows compose with these decoders. See
+[the group proof map](JACOBIAN_GROUP_ARITHMETIC.md). Coordinate decoding
+alone is still not a group-validity theorem; the separate bridge supplies it.
 The wider mixed parent rows also retain candidate, predicate and protocol
 composition. No oracle, cryptographic distribution or recovery claim is
 added by this arithmetic-only gate.

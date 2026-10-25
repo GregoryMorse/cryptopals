@@ -13,10 +13,12 @@ adapter boundary. Its **83 exact audited endpoints** close the additional
 pure-algebra component: explicit affine formulas, manual Euclid division,
 both scalar signs, canonical coordinates, accepted-input completeness and
 exact binary-loop counts. See [the precise proof map](AFFINE_GROUP_ARITHMETIC.md).
-**Fourteen mathematical gates are closed**, including the reduced integer
-projective ladder extracted below as M14. The next identified pure-math
-gap is M15c's mixed updates and window composition. M15a/b are now closed
-with 46 exact endpoints; see [the batch proof map](JACOBIAN_BATCH_ARITHMETIC.md).
+**All fifteen scoped mathematical gates are closed**, including the
+reduced integer projective ladder M14 and complete Jacobian batch/update/
+window gate M15. M15 has 70 exact endpoints: 46 for batch inversion and
+decoding, and 24 for the actual group law, reduced mixed updates and
+complete decoded windows. See [the batch map](JACOBIAN_BATCH_ARITHMETIC.md)
+and [the group/window map](JACOBIAN_GROUP_ARITHMETIC.md).
 M13 additionally has **68 quantitative endpoints**: every actual Euclid
 coefficient and multiplication temporary is bounded by the modulus;
 complete generated traces and the quotient/product/subtract source loop
@@ -86,10 +88,9 @@ integer saturation and axis-shift arithmetic are also proved. No theorem
 asserts arbitrary-data exposure or a fresh cryptographic sampling law.
 See [the complete numerical and domain proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-The completed fourteen gates do not certify every arithmetic optimization
-in the hosts. M15a/b now close zero-aware batch inversion and decoding;
-M15c is the next mathematics-only task. The table states each exact domain
-and the delegation boundary.
+The fifteen listed mathematical gates are closed for their stated domains.
+This does not certify arbitrary native runtime behavior or close the mixed
+parent rows. The table states each exact domain and delegation boundary.
 The mixed parent queue's 26 open rows are unchanged by these mathematical
 closures; use its remaining execution/refinement items for delegation.
 
@@ -119,24 +120,24 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M12: historical integer arithmetic | Mathematical part of 37 | Identify the actual source masking/wrapping, limb/carry loops and layout with the proved noncanonical subtraction interval, including all boundaries. | **Closed for this mathematical endpoint.** The 55 exact audited endpoints connect signed Python masks and C# wrapping/borrow/carry arithmetic, arbitrary-length ordered word loops, shift/mask split and indexed join, computed prime words and both complete four-word output routes. All three canonical-operand branches, equality, the exact threshold, field residue, bounded output and exactly eight word visits are covered. See [the proof map](LIMB_ARITHMETIC_LOOPS.md). Historical binary/point-formula refinement and adaptive recovery remain delegated. |
 | M13: explicit affine group arithmetic | Additional mathematical part of 35 | Prove actual affine formulas, manual Euclid denominators, signed binary scaling and canonical integer-coordinate guards, independently of the host compiler/runtime. | **Closed for this mathematical endpoint.** The 83 exact audited endpoints identify all identity/vertical/tangent/secant branches with the actual group law and derive denominator success. Complete natural/signed scaling preserves valid reached points; instrumented execution takes exactly scalar.size rounds and at most twice that many group calls, including the final doubling. Canonical coordinate arithmetic and the source membership guard supply all mathematical input hypotheses on nonsingular prime-field curves. Python/C# also now reject noncanonical inputs before negative-scalar normalization, with exhaustive small-curve arithmetic checks. See [the proof map](AFFINE_GROUP_ARITHMETIC.md). **An additional 68 quantitative endpoints** prove sharp Euclid coefficient/temporary bounds, complete source traces, cubic inverse bit work, unreduced affine operand widths and the signed scalar arithmetic-core polynomial budget. The vertical test, both signs and the last doubling are charged. See [the cost model](AFFINE_ARITHMETIC_WORK.md). **A further 32 endpoints** cover signed raw inputs, rejection before both scalar signs and zero, the negative recursive guard, and complete validated addition/scalar work, including arbitrary rejected-input widths. See [the signed-input map](AFFINE_SIGNED_INPUTS.md). Native CPU time/ABI, historical propagation, SHA and protocol composition remain delegated. |
 | M14: reduced integer projective arithmetic | Additional mathematical parts of 20–21 | Prove the actual manual power, reduced projective updates, fixed-width state loop, signed scalar guard and their composition with existing base/twist geometry. | **Closed for this mathematical endpoint.** Thirty-two exact audited endpoints cover the accumulator-style modular power loop, canonical coordinates, every reduced projective branch and full state fold, final manual Fermat exponentiation and exact scalar acceptance/rejection. Published base and twist group laws compose for every bounded scalar and arbitrary signed coordinate. Python/C# expose manual and efficient arithmetic routes, checked against independent full affine sums on eight exhaustive small fields and the published field. See [the proof map](PROJECTIVE_INTEGER_LADDER.md). Candidate/predicate scans, protocol interpretation and native compiler/runtime remain delegated. |
-| M15: Jacobian batch decoding and mixed updates | Further mathematical parts of 20–21 | Prove the zero-aware prefix-product/reverse-inverse loops, exact batch decoding and reduced mixed Jacobian arithmetic used by both hosts. | **M15a/b closed (46 endpoints); M15c open.** The actual field and reduced integer prefix/reverse passes, internally successful manual Euclid inverse, exact operation counts and complete affine/shifted-scaled decoders are proved. Length, order, canonical outputs and zero/infinity markers are included. Python/C# helpers and arithmetic wrappers pass 3,862 batches/17,360 entries. See [the batch proof map](JACOBIAN_BATCH_ARITHMETIC.md). Next: reduced mixed-Jacobian updates and repeated-add windows. Reuse existing `SchoofProjective` field formulas. No oracle or protocol execution is needed. |
+| M15: Jacobian batch decoding and mixed updates | Further mathematical parts of 20–21 | Prove zero-aware prefix/reverse inversion, complete batch decoding, reduced mixed updates and ordered group windows. | **Closed (70 exact endpoints).** M15a/b's 46 prove computed batch inversion, manual integer passes, exact operation counts and affine/shifted-scaled decoding. M15c's 24 connect the formulas to the actual group law and both reduced host variants, preserving canonical state and complete raw chunk/cursor composition. Full manual decoded windows equal their intended group progression, including zero step, empty input and wraparound. The group domain explicitly excludes characteristic two. See [the batch map](JACOBIAN_BATCH_ARITHMETIC.md) and [the group/window map](JACOBIAN_GROUP_ARITHMETIC.md). Candidate/predicate and protocol composition remain delegated. |
 
-## Next pure-mathematics rounds: M15
+## Closed M15 mathematical rounds
 
 The completed helpers now live in `Python/Set8/jacobian_batch.py` and
 `CSharp/Set8/JacobianBatch.cs`, with preserved arithmetic wrappers. The
-remaining M15c source evidence is `_jacobian_double` and
+M15c source arithmetic is `_jacobian_double` and
 `_jacobian_add_fixed` in `Python/Set8/Solution8_60.py`, `Double` and
 `AddFixed` in `CSharp/Set8/Solution8_60.cs`, and their ordered window
-builders. The batch wrappers and C# inlined decoder are their consumers;
-M15a/b supply the mathematical decoding result. M15c concerns arithmetic
-and group-point windows, not the callers' protocol meaning.
+builders. The wrappers, window builders and former inlined decoder now
+delegate to reusable arithmetic helpers. M15a/b supply decoding; M15c
+supplies the group-point windows, not the callers' protocol meaning.
 
 | Round | Exact exit gate |
 | --- | --- |
 | **M15a closed: 24 endpoints** | Define the computed prefix pass and reverse update in a field, prove every stored prefix and final product nonzero after zero denominators are skipped, and prove the returned list equals elementwise inverse with zero retained. Cover empty, all-zero, repeated and interspersed-zero inputs, with exact lengths and linear operation counts. |
 | **M15b closed: 22 endpoints** | Refine the reduced integer passes to M15a and instantiate their single inversion with the proved manual Euclid program. Prove every decoded affine point/coordinate equals its projective specification, preserve order and the infinity marker, and cover the exact zip/index lengths used by both source routes. Check the arithmetic in Python/C# without invoking protocol callers. |
-| **M15c next: mixed updates and walks** | Connect every reduced doubling and fixed-affine addition branch to the existing `SchoofProjective` formulas, including infinity, equality and opposite points. Compose the actual repeated-add window with M15b so every batch entry denotes the intended group point. Keep scalar/sign or oracle interpretation outside this subgate. |
+| **M15c closed: 24 endpoints** | Connect every reduced doubling and fixed-affine addition branch to the existing `SchoofProjective` formulas, including infinity, equality and opposite points. Compose the actual repeated-add window with M15b so every batch entry denotes the intended group point. Keep scalar/sign or oracle interpretation outside this subgate. |
 
 M06.3b.1 and M06.3b.2 are closed. The complete schedule has 9,966
 rounds, 106,380 decisions, 95,956 zero decisions and 4,993 swaps, emitting
@@ -146,8 +147,7 @@ at 2 GiB. The earlier failed monolithic probes are superseded, not retried.
 M06.3c is closed for the finite geometric domain stated above. Fresh-data
 exposure/distribution claims and protocol returns remain delegated.
 
-There are fifteen scoped mathematical/refinement tasks: fourteen closed
-and M15 partly closed (M15a/b complete; M15c open). They do not add parent rows.
+There are fifteen closed scoped mathematical/refinement tasks. They do not add parent rows.
 A task closes only after its Lean source compiles, its exact theorem
 names pass an axiom audit, and its scope is recorded. Use the pinned Lean
 4.35.0-rc3 toolchain and a 2,048 MiB compiler ceiling where feasible.
@@ -242,8 +242,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1033-local-module**
-freshness check and **2,780-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1039-local-module**
+freshness check and **2,804-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -277,9 +277,11 @@ Another **32** close M14: manual modular power and complete reduced
 integer projective state/width refinement composed with base/twist geometry.
 Another **46** close M15a/b: computed zero-aware batch inverses, exact
 field operation counts, manual integer passes and complete affine and
-shifted/scaled coordinate decoding. M15c remains open.
+shifted/scaled coordinate decoding. Another **24** close M15c: the actual
+group law, both reduced integer mixed-update variants and complete
+decoded windows with exact chunk/cursor composition.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1040 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1046 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three
