@@ -4,8 +4,8 @@ Checkpoint: 2026-10-25. This closes **M15c** with **24 exact endpoints**
 in three modules, completing M15 together with the earlier
 [46 batch-inverse/decoder endpoints](JACOBIAN_BATCH_ARITHMETIC.md).
 Every new source compiles without diagnostics on Lean 4.35.0-rc3 with
-`-M 2048`. The combined audit passes **3,529 exact endpoints** over **1,257 local
-modules**, with all **1,264 pinned inputs** current. Only `propext`,
+`-M 2048`. The combined audit passes **3,624 exact endpoints** over **1,287 local
+modules**, with all **1,294 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. New source/audit targets and
 all exact queries use `-M 2048`; retained dependency caps are unchanged.
 

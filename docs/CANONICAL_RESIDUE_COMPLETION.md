@@ -3,7 +3,7 @@
 Checkpoint: 2026-10-25. This closes the mathematical **A2** round with
 **91 exact endpoints** in eight modules. Each source compiles without
 diagnostics on Lean 4.35.0-rc3 at `-M 2048`. The combined audit passes
-**3,529 exact endpoints** over **1,257 local modules**, with **1,264 current
+**3,624 exact endpoints** over **1,287 local modules**, with **1,294 current
 pinned inputs**. Only `propext`, `Quot.sound` and `Classical.choice` occur.
 Every new source/audit target and exact query uses `-M 2048`; retained
 dependency caps are unchanged. See [the A2 receipt](benchmarks/residue-completion-proofs.json)

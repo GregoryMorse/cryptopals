@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **3,529 exact endpoints**
-across **1257 local source/audit modules**, with all **1264 pinned inputs**
+The current mathematics-first checkpoint passes **3,624 exact endpoints**
+across **1287 local source/audit modules**, with all **1294 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -58,7 +58,10 @@ manual equality, raw/canonical contracts and every prefix bound. All five
 word schedules and 624 instructions are closed in 424 word-arithmetic
 endpoints; see [the public word map](P256_PUBLIC_WORD_ARITHMETIC.md). A3b.1 adds **124 endpoints** for all
 107 literal point-primitive instructions, exact raw semantics and
-every-prefix bounds; see [the primitive map](P256_POINT_PRIMITIVES.md).
+every-prefix bounds; see [the primitive map](P256_POINT_PRIMITIVES.md). A3b.2 adds **95 endpoints** closing
+the complete point-double schedule, all raw/prefix bounds, the explicit
+ten-gate group domain and actual-modulus primality; see
+[the doubling map](P256_POINT_DOUBLING.md).
 Point/window composition remains open; see
 [the word map](P256_WORD_ARITHMETIC.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because

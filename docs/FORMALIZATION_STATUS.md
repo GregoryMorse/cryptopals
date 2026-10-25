@@ -1,17 +1,20 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-25).** The current-source
-audit passes **3,529 exact endpoints** across **1,257 local source/audit
-modules**, with all **1,264 main pins** matching and only the three standard
+audit passes **3,624 exact endpoints** across **1,287 local source/audit
+modules**, with all **1,294 main pins** matching and only the three standard
 foundational axioms. All new targets and family axiom queries use 2 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
 all five A3a multiplication/square/decoder schedules are closed. A3b.1
 adds 124 endpoints closing all 107 additional point-primitive instructions
-with exact raw semantics and every-prefix bounds.
+with exact raw semantics and every-prefix bounds. A3b.2 adds 95 endpoints
+for complete point doubling: all raw values and prefixes, ten explicit
+range gates for the actual group law, and deterministic primality of the
+actual P-256 modulus. See [the doubling map](P256_POINT_DOUBLING.md).
 
-The five remaining ordered mathematical gates are point doubling, full
-addition, mixed addition, computed scalar-window tables and complete
-scalar iteration. See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
+The four remaining ordered mathematical gates are full addition, mixed
+addition, computed scalar-window tables and complete scalar iteration.
+See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,
 protocol/security refinements and the repository-wide audit remain open.
 The detailed sections below retain dated earlier checkpoints; their old
