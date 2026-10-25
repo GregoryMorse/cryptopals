@@ -4,8 +4,8 @@ Checkpoint: 2026-10-25. This is the pure mathematical endpoint M11 in
 [the ordered queue](MATHEMATICAL_GAPS.md), part of mixed parent row 35.
 There are **122 new exact endpoints** in thirteen modules. Every source
 compiles without diagnostics under Lean 4.35.0-rc3 with `-M 2048`.
-The combined freshness and exact-name axiom audit passes **2,519 endpoints**
-across **959 local modules**; all **966 pinned input hashes** match.
+The combined freshness and exact-name axiom audit passes **2,602 endpoints**
+across **977 local modules**; all **984 pinned input hashes** match.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every new
 source/audit target and each family query use `-M 2048`; retained
 dependency caps are unchanged.
@@ -90,3 +90,9 @@ oracle, nonresidue success hypothesis, SHA-256 distribution, supplied root,
 successful table or probability assumption is introduced. The broader
 parent challenge row remains delegated for its protocol and native
 execution obligations.
+
+
+The follow-on [M13 affine group-arithmetic gate](AFFINE_GROUP_ARITHMETIC.md)
+now closes the pure mathematical affine-addition/inverse and signed-scalar
+layer too, including canonical coordinates and the actual membership guard.
+Native compiler/runtime and protocol composition remain separate.

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T02:27:06.066946+00:00",
+  "recordedAtUtc": "2026-10-25T03:03:50.888875+00:00",
   "passed": true,
   "status": "M10-mathematical-endpoint-closed",
   "theorems": 115,
@@ -126,8 +126,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 2519,
-  "localDependencyModules": 959,
+  "combinedMathematicalEndpoints": 2602,
+  "localDependencyModules": 977,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -256,6 +256,15 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "AffinePointArithmetic",
+        "AffineManualInverse",
+        "AffineManualAddition",
+        "BinaryScalarLoop",
+        "AffineScalarArithmetic",
+        "AffineCanonicalCoordinates",
+        "BinaryScalarCounts",
+        "CanonicalScalarArithmetic",
+        "AffineCoordinateValidation",
         "LimbWordArithmetic",
         "LimbArrayLoops",
         "LimbSourceLayout",
@@ -290,10 +299,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1367,
+      "theorems": 1450,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "87cfbf9ccea79a3b567bc029e950b513553d1429efe00539fc34b6daed3441f5"
+      "querySourceSha256": "982d25d41c5d33d840ccaee8f25794eb6f84423ea41e330a2e0366a13993a7f9"
     },
     {
       "name": "NumericalLll",
@@ -2082,10 +2091,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "cd6b98cc911ef9cbe9c2144d8c55b14ae382665a9d541c88eac739dcfd9a450d",
+    "lean/lakefile.toml": "d69731df8728f8a69425d94c186f844b90c1ef0ffdfd122d7d6a867678654530",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "57ce1e2b9fc1dcbd2551cbbf4090c1ea869209facc2779bd35f64c29ec8a1d6e",
+    "scripts/check_mathematical_proofs.py": "732b8d2ad147fcd308f72c4b6bb02da61e800d9d5964a84eb4ea3160b89ef702",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"

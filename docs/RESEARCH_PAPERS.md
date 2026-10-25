@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 50 new endpoints on arithmetic, finite enumeration and lattices;
+records 2,602 exact endpoints across thirteen scoped mathematical tasks;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3450,6 +3450,20 @@ claim. Fault-predicate density, native curve arithmetic and protocol
 execution remain delegated. See [the exact table/root map](BOUNDED_GROUP_TABLES.md).
 No new probability or distribution assumption is needed for either
 deterministic mathematical gate.
+
+The remaining pure affine group arithmetic is now separately closed as
+M13, with 83 exact endpoints. Explicit identity, vertical, tangent and
+secant formulas equal the actual curve group law. Handwritten extended
+Euclid supplies every required denominator, with branch nonzeroness
+derived from the curve equations. Complete signed binary scaling,
+canonical integer-coordinate expressions and the actual membership guard
+are connected, including zero/infinity and both scalar signs. Instrumented
+execution includes the final doubling and proves a logarithmic group-call
+bound. Six complete small-curve point sets and published cases cross-check
+both languages; a negative-scalar input-validation inconsistency was found
+and fixed. This closes the general affine mathematical subset while leaving
+native compiler/ABI, historical noncanonical point propagation and protocol
+obligations separate. See [the precise affine proof map](AFFINE_GROUP_ARITHMETIC.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical
