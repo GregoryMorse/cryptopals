@@ -602,18 +602,21 @@ MODULES = (
 def mathematics_configuration(
     source: str, closure: list[str], audits: list[str]
 ) -> str:
-    """Keep exact registry blocks for this closure of root modules only."""
+    """Keep exact single-module registry blocks, including nested modules."""
     config = tomllib.loads(source)
-    assert all("." not in name for name in closure), (
-        "Extend library-owner selection for nested modules"
-    )
     entries = {entry["name"]: entry for entry in config["lean_lib"]}
     assert set(closure) <= entries.keys()
     assert all(set(entries[name].get("needs", [])) <= set(closure) for name in closure)
-    assert all(
-        "roots" not in entries[name] and "globs" not in entries[name]
-        for name in closure
-    ), "This gate expects ordinary root-library registrations"
+    for name in closure:
+        entry = entries[name]
+        if "." in name:
+            assert entry.get("roots") == [] and entry.get("globs") == [name], (
+                f"Expected exact nested-module ownership for {name}"
+            )
+        else:
+            assert "roots" not in entry and "globs" not in entry, (
+                f"Expected ordinary root-library registration for {name}"
+            )
     header, *blocks = re.split(r"(?m)^\[\[lean_lib\]\][ \t]*$", source)
     header = re.sub(
         r"^defaultTargets\s*=.*$",
