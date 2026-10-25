@@ -178,8 +178,8 @@ belong to the separate repository release/delegation gates.
 All **382** polynomial endpoints (59 DDF, 100 EDF, 96 Yun/core and
 127 public-boundary/order/Rabin/checker endpoints) pass source/audit
 builds with zero diagnostics and standard-only axiom queries. The combined
-gate passes **2,342 exact endpoints** over **901 local modules**;
-all **908** audit source pins match. Every new target and every
+gate passes **2,519 exact endpoints** over **959 local modules**;
+all **966** audit source pins match. Every new target and every
 axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
 
 The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),
@@ -236,6 +236,6 @@ splitter assumption is supplied to the completed route.
 
 M08 is also closed; see its [selected-window proof map](PACKED_BINARY_WINDOWS.md).
 M10 is also closed; see [the affine solver map](AFFINE_SOLVER_LOOPS.md).
-Next is **M11: bounded coordinate/group tables** in the
+M11 and M12 are also closed in the
 [mathematical queue](MATHEMATICAL_GAPS.md). Mixed challenge/protocol
 and host/runtime adapters remain separately delegated.

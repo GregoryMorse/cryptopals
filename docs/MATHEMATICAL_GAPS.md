@@ -7,8 +7,13 @@ workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-Ten of the twelve mathematical tasks are closed in their stated domains;
-two remain. The current task is **M11: coordinate search and bounded group tables**.
+All **twelve scoped mathematical tasks are closed** in their stated domains.
+The final two gates add **177 exact audited endpoints**: 122 for M11's
+configured bounded tables, coordinate scans and complete manual canonical
+roots; 55 for M12's source word arithmetic, ordered carry loops and exact
+subtraction interval. See [the table/root map](BOUNDED_GROUP_TABLES.md) and
+[the limb arithmetic map](LIMB_ARITHMETIC_LOOPS.md). The mixed parent rows
+remain open for their separately delegated obligations.
 M10 is closed with 115 audited endpoints: exact augmented input and every
 original equation, the complete computed controller and coefficient rank,
 rejection iff unsatisfiable, the actual bounded particular OR fold, and a
@@ -48,10 +53,10 @@ integer saturation and axis-shift arithmetic are also proved. No theorem
 asserts arbitrary-data exposure or a fresh cryptographic sampling law.
 See [the complete numerical and domain proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-Next, in order: bounded coordinate/group tables; historical limb/carry
-arithmetic. The table below states the
-endpoint and delegation boundary. The mixed parent queue's 26 open rows are unchanged by this
-mathematics-only closure.
+There is no remaining open endpoint in this twelve-task pure-mathematics
+queue. The table below states each exact domain and the delegation boundary.
+The mixed parent queue's 26 open rows are unchanged by these mathematical
+closures; use its remaining execution/refinement items for delegation.
 
 Schoof and SEA's mathematical obligations, including actual curve cardinality,
 signed Frobenius residues, Elkies kernels, guarded Atkin observations and the
@@ -75,8 +80,8 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | **Closed for this mathematical endpoint.** Thirty-four exact endpoints compose the paired selector's actual first 17 vectors, arbitrary-width packed binary signatures, indexed independence, integer injectivity and the bounded running XOR accumulator. A complete kernel-basis certificate supplies the size guard; any 16-bit linear constraint has a nonzero distinguishable selected combination by index 131,071. No public-signature identity-minor or scan-success premise is assumed. See [the proof map](PACKED_BINARY_WINDOWS.md). |
 | M09: binary row reduction and nullspaces | 30 | Prove the row-generation and elimination computations preserve their specified binary maps and row space, returning a complete kernel basis. Dimensions are parameters, with ranks 1–128 and widths 128/2,176 as instances. | **Closed for this mathematical endpoint.** The 371 exact endpoints cover the complete packed controller, input preparation, original rank/provenance, actual complete kernel extraction and generated certificate checks, plus total highest-pivot reduction, independent descending output, exact span/rank and finite work. The fast selector keeps independent original signatures in input order and reaches its requested count when the original rank suffices. Empty inputs and zero dimensions are included. See [the loop map](BINARY_ELIMINATION_LOOPS.md). |
 | M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-by-128 binary affine system and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | **Closed for this mathematical endpoint.** The 115 audited endpoints prove literal input packing/filtering, the full computed controller and original rank, rejection iff unsatisfiable, actual particular/kernel extraction and the complete bounded-integer XOR solution set. The full 2,176-bit instance accepts every target and returns its unique computed integer and exact words, connected to both manual byte-block routes and old/new byte-length equations. Finite work and all degenerate dimensions are included. See [the proof map](AFFINE_SOLVER_LOOPS.md). |
-| M11: coordinate search and bounded group tables | Mathematical part of 35 | Reuse the finite coordinate enumeration and group-search lemmas to identify the source-shaped bounded table computation with its existing fixed-fixture and 32-bit-domain mathematical completion theorem. | Open refinement. Fault predicates and oracle interpretation are delegated. |
-| M12: historical integer arithmetic | Mathematical part of 37 | Identify the isolated limb/carry computation with the proved noncanonical subtraction interval, including all boundary cases. | Mathematical interval theorem exists; literal arithmetic-loop correspondence is open. The historical fault implementation and adaptive recovery are delegated. |
+| M11: coordinate search and bounded group tables | Mathematical part of 35 | Identify the source-shaped coordinate/root and bounded table computations with their exact finite specifications and published 32-bit group interval. | **Closed for this mathematical endpoint.** The 122 exact audited endpoints cover actual paired/split point walks, first-insert duplicates, arbitrary hash collisions, insertion room, computed doubling capacity/manual width, exact bounded-search results and rejection, counted worst-case probes, source coordinate cursor, injective keys, complete manual nonresidue/root totality and canonical point lift. The published base covers every 32-bit interval without a supplied table or capacity certificate. See [the proof map](BOUNDED_GROUP_TABLES.md). Native curve arithmetic, fault predicates and oracle interpretation remain delegated. |
+| M12: historical integer arithmetic | Mathematical part of 37 | Identify the actual source masking/wrapping, limb/carry loops and layout with the proved noncanonical subtraction interval, including all boundaries. | **Closed for this mathematical endpoint.** The 55 exact audited endpoints connect signed Python masks and C# wrapping/borrow/carry arithmetic, arbitrary-length ordered word loops, shift/mask split and indexed join, computed prime words and both complete four-word output routes. All three canonical-operand branches, equality, the exact threshold, field residue, bounded output and exactly eight word visits are covered. See [the proof map](LIMB_ARITHMETIC_LOOPS.md). Historical binary/point-formula refinement and adaptive recovery remain delegated. |
 
 M06.3b.1 and M06.3b.2 are closed. The complete schedule has 9,966
 rounds, 106,380 decisions, 95,956 zero decisions and 4,993 swaps, emitting
@@ -119,17 +124,28 @@ side, never a pivot candidate. This is ordinary finite binary algebra.
 | **M10.2 closed (60 endpoints)** | Actual particular vector, rejection and full solution set | The terminal zero-coefficient/nonzero-RHS scan rejects iff no solution exists. Otherwise the actual conditional pivot-bit OR fold satisfies every original equation; all solutions are exactly that particular vector plus the proved homogeneous kernel. Include deficient/full rank and finite work. |
 | **M10.3 closed (14 endpoints)** | Existing 2,176-bit unique-system and length/edit handoff | Instantiate the generic computation with the 17-by-128 row construction. Reuse the existing Moore/full-rank and byte/length theorems to derive the computed unique bounded integer and its exact edits. No supplied successful solver output, rank or solution premise. |
 
-## Next task: M11
+## Closed M11 and M12 compositions
 
-Identify the finite coordinate/group-table calculation with its existing
-completion theorem. Reuse M02's counted first-insert table and bounded
-search, M03's cyclic coordinate coverage, and the existing fixed-fixture
-and complete 32-bit mathematical search theorem. Prove the exact bounded
-table/lookup/index recurrence, including duplicates, first-match selection
-and finite work. Fault predicates, SHA-256 interpretation and oracle
-adapters remain delegated. Afterwards M12 identifies the limb/carry loop
-with its proved subtraction interval. Native runtime and protocol
-composition stay with the separately delegated workstream.
+M11's 122 endpoints compose the actual repeated-point table walk, arbitrary
+hash collisions and first-insert semantics with the manual width and
+computed doubling constructor. No capacity certificate is supplied. The
+configured paired/split searches are complete and exact in their bounded
+group domains. Counted slot probes, full-field coordinate coverage and
+complete canonical Tonelli roots are included. The root totality theorem
+uses a full `p-2` nonresidue budget; it does not promise a shorter host
+budget always succeeds. See [the detailed table map](BOUNDED_GROUP_TABLES.md).
+
+M12's 55 endpoints identify both actual word-arithmetic routes, source
+split/join layout and ordered loops with the existing four-register
+subtraction theorem. They include a proof of signed two's-complement
+masking for every integer. All canonical-operand branches and exact
+thresholds are covered. See [the detailed limb map](LIMB_ARITHMETIC_LOOPS.md).
+
+There is no next open task in this scoped pure-mathematics queue. Native
+execution, point formulas, SHA/fault predicates, protocols, distribution
+hypotheses and operational failure composition remain in the parent ledger
+for the separately delegated workstream. Its open count is not reduced
+merely because a mathematical subgate closes.
 
 ## Verification of this pass
 
@@ -164,8 +180,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **901-local-module**
-freshness check and **2,342-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **959-local-module**
+freshness check and **2,519-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -180,8 +196,15 @@ original-input selector with a proved rank-sufficient count.
 Another **115** close M10 for the complete computed affine solver, actual
 particular/kernel extraction, exact rejection, all bounded solutions and
 the computed unique 2,176-bit edit with both byte-length routes.
+Another **122** close M11: configured bounded tables, actual paired/split
+walks, arbitrary collisions, exact rejection and complete bounded search,
+computed capacity/manual width, counted probes, canonical keys, complete
+Tonelli root totality and the first-success coordinate cursor.
+Another **55** close M12: literal signed/unsigned word arithmetic, arbitrary
+ordered carry loops, exact four-word layout and output composition, all
+subtraction boundaries and exactly eight word visits.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 908 pinned input hashes match. Only `propext`,
+update/fold theorems. All 966 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three

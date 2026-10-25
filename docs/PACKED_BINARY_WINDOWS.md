@@ -63,7 +63,8 @@ with input preparation and exact original rank/provenance are proved.
 Actual complete kernel extraction and generated finite-array certificate
 acceptance are also proved. The highest-pivot loop is now total and its
 paired selector retains independent original signatures in input order,
-reaching exactly seventeen whenever input rank suffices. Next is the
-bounded-table mathematics in M11. The affine solver is also closed; see
+reaching exactly seventeen whenever input rank suffices. M11 and M12 are
+also closed; see [the table/root map](BOUNDED_GROUP_TABLES.md) and
+[the limb arithmetic map](LIMB_ARITHMETIC_LOOPS.md). The affine solver is also closed; see
 [its proof map](AFFINE_SOLVER_LOOPS.md) and
 [the exact loop map](BINARY_ELIMINATION_LOOPS.md).

@@ -13,11 +13,14 @@ from those *audit listings*, not absent from the Lean sources. There are
 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
-The later mathematics-first checkpoints add 1,007 public endpoints (50,
-then 93, then 67, then 61, then 93, then 58, then 74, then 89, then 91, then 80, then 63, then 101, then 87) and pass
-their combined 433-local-module/1,029-endpoint focused
-gate. Focused targets and the combined query use 2 GiB; see
-[the exact receipt](benchmarks/mathematics-first-proofs.json). The separate
+The current mathematics-first checkpoint passes **2,519 exact endpoints**
+across **959 local source/audit modules**, with all **966 pinned inputs**
+matching. All twelve scoped mathematical tasks are closed. The final two
+gates add 177 exact endpoints for configured bounded tables, canonical
+roots, coordinate scans and literal limb/carry arithmetic. Only the standard
+axioms occur; all new targets and the family queries use 2 GiB, preserving
+retained dependency settings. See [the exact receipt](benchmarks/mathematics-first-proofs.json)
+and [the scoped mathematical queue](MATHEMATICAL_GAPS.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because
 the preserved `SubgroupHost57.lean` protocol draft is unregistered. Thus the
 figures above are the earlier successful inventory, not refreshed totals.

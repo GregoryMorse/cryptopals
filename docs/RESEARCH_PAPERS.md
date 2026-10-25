@@ -3426,6 +3426,30 @@ point sum equals ordinary scalar multiplication, and Python/C# compare the
 reference signed schedule against binary multiplication on actual P-256
 points. This does not close the adaptive point-fault attack or the historical
 source-loop refinement. See [PARIS256.md](PARIS256.md) for the source boundary.
+
+The pure arithmetic source-loop bridge is now closed as M12: 55 exact
+audited endpoints prove the actual signed Python mask, C# wrapping and
+borrow/carry arithmetic, ordered word-pair loops, computed shift/mask
+layout, both selectors and both complete four-word outputs. The final
+composition reaches the existing exact noncanonical interval for every
+canonical operand pair, including equality and the exact threshold. It
+also proves exactly eight word visits. This establishes the arithmetic
+subset of P41, not the historical point formula, adaptive observation or
+recovery claims. See [the precise arithmetic map](LIMB_ARITHMETIC_LOOPS.md).
+
+The adjacent M11 mathematical table/root bridge is closed with 122 exact
+endpoints too: actual paired/split point walks, first-insert duplicates,
+arbitrary hash collisions, computed doubling capacity/manual integer root,
+exact bounded search and rejection, worst-case slot probes and every
+32-bit interval on the certified published base. Complete nonresidue
+existence/scan totality discharges the manual Tonelli-root obligation;
+its canonical numeric root supplies the existing point lift. The source
+coordinate cursor is first-match and covers every field coordinate. The
+nonresidue theorem uses the full `p-2` budget, not a short-search success
+claim. Fault-predicate density, native curve arithmetic and protocol
+execution remain delegated. See [the exact table/root map](BOUNDED_GROUP_TABLES.md).
+No new probability or distribution assumption is needed for either
+deterministic mathematical gate.
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical
