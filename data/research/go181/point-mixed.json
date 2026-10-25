@@ -1,0 +1,1509 @@
+{
+  "source": "data/research/go181/p256_asm_amd64.s",
+  "sourceSha256": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+  "license": "data/research/go181/LICENSE",
+  "slots": {
+    "x1in": 0,
+    "y1in": 1,
+    "z1in": 2,
+    "x2in": 3,
+    "y2in": 4,
+    "xout": 5,
+    "yout": 6,
+    "zout": 7,
+    "s2": 8,
+    "z1sqr": 9,
+    "h": 10,
+    "r": 11,
+    "hsqr": 12,
+    "rsqr": 13,
+    "hcub": 14
+  },
+  "steps": [
+    {
+      "sourceLines": [
+        1794
+      ],
+      "sourceText": [
+        "LDacc (z1in)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 2,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1795
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1796
+      ],
+      "sourceText": [
+        "ST (z1sqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 9,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1798
+      ],
+      "sourceText": [
+        "LDt (x2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 3,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1799
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1801
+      ],
+      "sourceText": [
+        "LDt (x1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 0,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1802
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1803
+      ],
+      "sourceText": [
+        "ST (h)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1805
+      ],
+      "sourceText": [
+        "LDt (z1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 2,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1806
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1807
+      ],
+      "sourceText": [
+        "ST (zout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 7,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1809
+      ],
+      "sourceText": [
+        "LDacc (z1sqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 9,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1810
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1812
+      ],
+      "sourceText": [
+        "LDt (y2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 4,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1813
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1814
+      ],
+      "sourceText": [
+        "ST (s2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 8,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1816
+      ],
+      "sourceText": [
+        "LDt (y1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 1,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1817
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1818
+      ],
+      "sourceText": [
+        "ST (r)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 11,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1820
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1821
+      ],
+      "sourceText": [
+        "ST (rsqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 13,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1823
+      ],
+      "sourceText": [
+        "LDacc (h)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1824
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1825
+      ],
+      "sourceText": [
+        "ST (hsqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 12,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1827
+      ],
+      "sourceText": [
+        "LDt (h)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1828
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1829
+      ],
+      "sourceText": [
+        "ST (hcub)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 14,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1831
+      ],
+      "sourceText": [
+        "LDt (y1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 1,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1832
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1833
+      ],
+      "sourceText": [
+        "ST (s2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 8,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1835
+      ],
+      "sourceText": [
+        "LDacc (x1in)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 0,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1836
+      ],
+      "sourceText": [
+        "LDt (hsqr)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 12,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1837
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1838
+      ],
+      "sourceText": [
+        "ST (h)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1840
+      ],
+      "sourceText": [
+        "p256MulBy2Inline"
+      ],
+      "kind": "call",
+      "call": "double",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1841
+      ],
+      "sourceText": [
+        "LDacc (rsqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 13,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1842
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1844
+      ],
+      "sourceText": [
+        "LDt (hcub)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 14,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1845
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1846
+      ],
+      "sourceText": [
+        "ST (xout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 5,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1848,
+        1849,
+        1850,
+        1851
+      ],
+      "sourceText": [
+        "MOVQ acc4, t0",
+        "MOVQ acc5, t1",
+        "MOVQ acc6, t2",
+        "MOVQ acc7, t3"
+      ],
+      "kind": "copy",
+      "bank": "left",
+      "destination": "right",
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1852
+      ],
+      "sourceText": [
+        "LDacc (h)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1853
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1855
+      ],
+      "sourceText": [
+        "LDt (r)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 11,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1856
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1858
+      ],
+      "sourceText": [
+        "LDt (s2)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 8,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        1859
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        1860
+      ],
+      "sourceText": [
+        "ST (yout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 6,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    }
+  ],
+  "tail": [
+    {
+      "sourceLine": 1862,
+      "sourceText": "MOVQ rptr, AX"
+    },
+    {
+      "sourceLine": 1863,
+      "sourceText": "MOVL sel_save, BX"
+    },
+    {
+      "sourceLine": 1864,
+      "sourceText": "MOVL zero_save, CX"
+    },
+    {
+      "sourceLine": 1866,
+      "sourceText": "MOVOU xout(16*0), X0"
+    },
+    {
+      "sourceLine": 1867,
+      "sourceText": "MOVOU xout(16*1), X1"
+    },
+    {
+      "sourceLine": 1868,
+      "sourceText": "MOVOU yout(16*0), X2"
+    },
+    {
+      "sourceLine": 1869,
+      "sourceText": "MOVOU yout(16*1), X3"
+    },
+    {
+      "sourceLine": 1870,
+      "sourceText": "MOVOU zout(16*0), X4"
+    },
+    {
+      "sourceLine": 1871,
+      "sourceText": "MOVOU zout(16*1), X5"
+    },
+    {
+      "sourceLine": 1873,
+      "sourceText": "MOVL BX, X6"
+    },
+    {
+      "sourceLine": 1874,
+      "sourceText": "MOVL CX, X7"
+    },
+    {
+      "sourceLine": 1876,
+      "sourceText": "PXOR X8, X8"
+    },
+    {
+      "sourceLine": 1877,
+      "sourceText": "PCMPEQL X9, X9"
+    },
+    {
+      "sourceLine": 1879,
+      "sourceText": "PSHUFD $0, X6, X6"
+    },
+    {
+      "sourceLine": 1880,
+      "sourceText": "PSHUFD $0, X7, X7"
+    },
+    {
+      "sourceLine": 1882,
+      "sourceText": "PCMPEQL X8, X6"
+    },
+    {
+      "sourceLine": 1883,
+      "sourceText": "PCMPEQL X8, X7"
+    },
+    {
+      "sourceLine": 1885,
+      "sourceText": "MOVOU X6, X15"
+    },
+    {
+      "sourceLine": 1886,
+      "sourceText": "PANDN X9, X15"
+    },
+    {
+      "sourceLine": 1888,
+      "sourceText": "MOVOU x1in(16*0), X9"
+    },
+    {
+      "sourceLine": 1889,
+      "sourceText": "MOVOU x1in(16*1), X10"
+    },
+    {
+      "sourceLine": 1890,
+      "sourceText": "MOVOU y1in(16*0), X11"
+    },
+    {
+      "sourceLine": 1891,
+      "sourceText": "MOVOU y1in(16*1), X12"
+    },
+    {
+      "sourceLine": 1892,
+      "sourceText": "MOVOU z1in(16*0), X13"
+    },
+    {
+      "sourceLine": 1893,
+      "sourceText": "MOVOU z1in(16*1), X14"
+    },
+    {
+      "sourceLine": 1895,
+      "sourceText": "PAND X15, X0"
+    },
+    {
+      "sourceLine": 1896,
+      "sourceText": "PAND X15, X1"
+    },
+    {
+      "sourceLine": 1897,
+      "sourceText": "PAND X15, X2"
+    },
+    {
+      "sourceLine": 1898,
+      "sourceText": "PAND X15, X3"
+    },
+    {
+      "sourceLine": 1899,
+      "sourceText": "PAND X15, X4"
+    },
+    {
+      "sourceLine": 1900,
+      "sourceText": "PAND X15, X5"
+    },
+    {
+      "sourceLine": 1902,
+      "sourceText": "PAND X6, X9"
+    },
+    {
+      "sourceLine": 1903,
+      "sourceText": "PAND X6, X10"
+    },
+    {
+      "sourceLine": 1904,
+      "sourceText": "PAND X6, X11"
+    },
+    {
+      "sourceLine": 1905,
+      "sourceText": "PAND X6, X12"
+    },
+    {
+      "sourceLine": 1906,
+      "sourceText": "PAND X6, X13"
+    },
+    {
+      "sourceLine": 1907,
+      "sourceText": "PAND X6, X14"
+    },
+    {
+      "sourceLine": 1909,
+      "sourceText": "PXOR X9, X0"
+    },
+    {
+      "sourceLine": 1910,
+      "sourceText": "PXOR X10, X1"
+    },
+    {
+      "sourceLine": 1911,
+      "sourceText": "PXOR X11, X2"
+    },
+    {
+      "sourceLine": 1912,
+      "sourceText": "PXOR X12, X3"
+    },
+    {
+      "sourceLine": 1913,
+      "sourceText": "PXOR X13, X4"
+    },
+    {
+      "sourceLine": 1914,
+      "sourceText": "PXOR X14, X5"
+    },
+    {
+      "sourceLine": 1916,
+      "sourceText": "PCMPEQL X9, X9"
+    },
+    {
+      "sourceLine": 1917,
+      "sourceText": "MOVOU X7, X15"
+    },
+    {
+      "sourceLine": 1918,
+      "sourceText": "PANDN X9, X15"
+    },
+    {
+      "sourceLine": 1920,
+      "sourceText": "MOVOU x2in(16*0), X9"
+    },
+    {
+      "sourceLine": 1921,
+      "sourceText": "MOVOU x2in(16*1), X10"
+    },
+    {
+      "sourceLine": 1922,
+      "sourceText": "MOVOU y2in(16*0), X11"
+    },
+    {
+      "sourceLine": 1923,
+      "sourceText": "MOVOU y2in(16*1), X12"
+    },
+    {
+      "sourceLine": 1924,
+      "sourceText": "MOVOU p256one<>+0x00(SB), X13"
+    },
+    {
+      "sourceLine": 1925,
+      "sourceText": "MOVOU p256one<>+0x10(SB), X14"
+    },
+    {
+      "sourceLine": 1927,
+      "sourceText": "PAND X15, X0"
+    },
+    {
+      "sourceLine": 1928,
+      "sourceText": "PAND X15, X1"
+    },
+    {
+      "sourceLine": 1929,
+      "sourceText": "PAND X15, X2"
+    },
+    {
+      "sourceLine": 1930,
+      "sourceText": "PAND X15, X3"
+    },
+    {
+      "sourceLine": 1931,
+      "sourceText": "PAND X15, X4"
+    },
+    {
+      "sourceLine": 1932,
+      "sourceText": "PAND X15, X5"
+    },
+    {
+      "sourceLine": 1934,
+      "sourceText": "PAND X7, X9"
+    },
+    {
+      "sourceLine": 1935,
+      "sourceText": "PAND X7, X10"
+    },
+    {
+      "sourceLine": 1936,
+      "sourceText": "PAND X7, X11"
+    },
+    {
+      "sourceLine": 1937,
+      "sourceText": "PAND X7, X12"
+    },
+    {
+      "sourceLine": 1938,
+      "sourceText": "PAND X7, X13"
+    },
+    {
+      "sourceLine": 1939,
+      "sourceText": "PAND X7, X14"
+    },
+    {
+      "sourceLine": 1941,
+      "sourceText": "PXOR X9, X0"
+    },
+    {
+      "sourceLine": 1942,
+      "sourceText": "PXOR X10, X1"
+    },
+    {
+      "sourceLine": 1943,
+      "sourceText": "PXOR X11, X2"
+    },
+    {
+      "sourceLine": 1944,
+      "sourceText": "PXOR X12, X3"
+    },
+    {
+      "sourceLine": 1945,
+      "sourceText": "PXOR X13, X4"
+    },
+    {
+      "sourceLine": 1946,
+      "sourceText": "PXOR X14, X5"
+    },
+    {
+      "sourceLine": 1948,
+      "sourceText": "MOVOU X0, (16*0)(AX)"
+    },
+    {
+      "sourceLine": 1949,
+      "sourceText": "MOVOU X1, (16*1)(AX)"
+    },
+    {
+      "sourceLine": 1950,
+      "sourceText": "MOVOU X2, (16*2)(AX)"
+    },
+    {
+      "sourceLine": 1951,
+      "sourceText": "MOVOU X3, (16*3)(AX)"
+    },
+    {
+      "sourceLine": 1952,
+      "sourceText": "MOVOU X4, (16*4)(AX)"
+    },
+    {
+      "sourceLine": 1953,
+      "sourceText": "MOVOU X5, (16*5)(AX)"
+    },
+    {
+      "sourceLine": 1954,
+      "sourceText": "MOVQ $0, rptr"
+    }
+  ],
+  "calls": {
+    "square": 3,
+    "multiply": 8,
+    "subtract": 6,
+    "double": 1
+  },
+  "vectorSteps": [
+    {
+      "sourceLine": 1863,
+      "sourceText": "MOVL sel_save, BX",
+      "kind": "flag",
+      "flag": "selector",
+      "destination": 2
+    },
+    {
+      "sourceLine": 1864,
+      "sourceText": "MOVL zero_save, CX",
+      "kind": "flag",
+      "flag": "zero",
+      "destination": 3
+    },
+    {
+      "sourceLine": 1866,
+      "sourceText": "MOVOU xout(16*0), X0",
+      "kind": "load",
+      "slot": 5,
+      "half": 0,
+      "destination": 0
+    },
+    {
+      "sourceLine": 1867,
+      "sourceText": "MOVOU xout(16*1), X1",
+      "kind": "load",
+      "slot": 5,
+      "half": 1,
+      "destination": 1
+    },
+    {
+      "sourceLine": 1868,
+      "sourceText": "MOVOU yout(16*0), X2",
+      "kind": "load",
+      "slot": 6,
+      "half": 0,
+      "destination": 2
+    },
+    {
+      "sourceLine": 1869,
+      "sourceText": "MOVOU yout(16*1), X3",
+      "kind": "load",
+      "slot": 6,
+      "half": 1,
+      "destination": 3
+    },
+    {
+      "sourceLine": 1870,
+      "sourceText": "MOVOU zout(16*0), X4",
+      "kind": "load",
+      "slot": 7,
+      "half": 0,
+      "destination": 4
+    },
+    {
+      "sourceLine": 1871,
+      "sourceText": "MOVOU zout(16*1), X5",
+      "kind": "load",
+      "slot": 7,
+      "half": 1,
+      "destination": 5
+    },
+    {
+      "sourceLine": 1873,
+      "sourceText": "MOVL BX, X6",
+      "kind": "scalar",
+      "source": 2,
+      "destination": 6
+    },
+    {
+      "sourceLine": 1874,
+      "sourceText": "MOVL CX, X7",
+      "kind": "scalar",
+      "source": 3,
+      "destination": 7
+    },
+    {
+      "sourceLine": 1876,
+      "sourceText": "PXOR X8, X8",
+      "kind": "xor",
+      "source": 8,
+      "destination": 8
+    },
+    {
+      "sourceLine": 1877,
+      "sourceText": "PCMPEQL X9, X9",
+      "kind": "equal",
+      "source": 9,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1879,
+      "sourceText": "PSHUFD $0, X6, X6",
+      "kind": "shuffle",
+      "source": 6,
+      "destination": 6
+    },
+    {
+      "sourceLine": 1880,
+      "sourceText": "PSHUFD $0, X7, X7",
+      "kind": "shuffle",
+      "source": 7,
+      "destination": 7
+    },
+    {
+      "sourceLine": 1882,
+      "sourceText": "PCMPEQL X8, X6",
+      "kind": "equal",
+      "source": 8,
+      "destination": 6
+    },
+    {
+      "sourceLine": 1883,
+      "sourceText": "PCMPEQL X8, X7",
+      "kind": "equal",
+      "source": 8,
+      "destination": 7
+    },
+    {
+      "sourceLine": 1885,
+      "sourceText": "MOVOU X6, X15",
+      "kind": "move",
+      "source": 6,
+      "destination": 15
+    },
+    {
+      "sourceLine": 1886,
+      "sourceText": "PANDN X9, X15",
+      "kind": "andNot",
+      "source": 9,
+      "destination": 15
+    },
+    {
+      "sourceLine": 1888,
+      "sourceText": "MOVOU x1in(16*0), X9",
+      "kind": "load",
+      "slot": 0,
+      "half": 0,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1889,
+      "sourceText": "MOVOU x1in(16*1), X10",
+      "kind": "load",
+      "slot": 0,
+      "half": 1,
+      "destination": 10
+    },
+    {
+      "sourceLine": 1890,
+      "sourceText": "MOVOU y1in(16*0), X11",
+      "kind": "load",
+      "slot": 1,
+      "half": 0,
+      "destination": 11
+    },
+    {
+      "sourceLine": 1891,
+      "sourceText": "MOVOU y1in(16*1), X12",
+      "kind": "load",
+      "slot": 1,
+      "half": 1,
+      "destination": 12
+    },
+    {
+      "sourceLine": 1892,
+      "sourceText": "MOVOU z1in(16*0), X13",
+      "kind": "load",
+      "slot": 2,
+      "half": 0,
+      "destination": 13
+    },
+    {
+      "sourceLine": 1893,
+      "sourceText": "MOVOU z1in(16*1), X14",
+      "kind": "load",
+      "slot": 2,
+      "half": 1,
+      "destination": 14
+    },
+    {
+      "sourceLine": 1895,
+      "sourceText": "PAND X15, X0",
+      "kind": "and",
+      "source": 15,
+      "destination": 0
+    },
+    {
+      "sourceLine": 1896,
+      "sourceText": "PAND X15, X1",
+      "kind": "and",
+      "source": 15,
+      "destination": 1
+    },
+    {
+      "sourceLine": 1897,
+      "sourceText": "PAND X15, X2",
+      "kind": "and",
+      "source": 15,
+      "destination": 2
+    },
+    {
+      "sourceLine": 1898,
+      "sourceText": "PAND X15, X3",
+      "kind": "and",
+      "source": 15,
+      "destination": 3
+    },
+    {
+      "sourceLine": 1899,
+      "sourceText": "PAND X15, X4",
+      "kind": "and",
+      "source": 15,
+      "destination": 4
+    },
+    {
+      "sourceLine": 1900,
+      "sourceText": "PAND X15, X5",
+      "kind": "and",
+      "source": 15,
+      "destination": 5
+    },
+    {
+      "sourceLine": 1902,
+      "sourceText": "PAND X6, X9",
+      "kind": "and",
+      "source": 6,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1903,
+      "sourceText": "PAND X6, X10",
+      "kind": "and",
+      "source": 6,
+      "destination": 10
+    },
+    {
+      "sourceLine": 1904,
+      "sourceText": "PAND X6, X11",
+      "kind": "and",
+      "source": 6,
+      "destination": 11
+    },
+    {
+      "sourceLine": 1905,
+      "sourceText": "PAND X6, X12",
+      "kind": "and",
+      "source": 6,
+      "destination": 12
+    },
+    {
+      "sourceLine": 1906,
+      "sourceText": "PAND X6, X13",
+      "kind": "and",
+      "source": 6,
+      "destination": 13
+    },
+    {
+      "sourceLine": 1907,
+      "sourceText": "PAND X6, X14",
+      "kind": "and",
+      "source": 6,
+      "destination": 14
+    },
+    {
+      "sourceLine": 1909,
+      "sourceText": "PXOR X9, X0",
+      "kind": "xor",
+      "source": 9,
+      "destination": 0
+    },
+    {
+      "sourceLine": 1910,
+      "sourceText": "PXOR X10, X1",
+      "kind": "xor",
+      "source": 10,
+      "destination": 1
+    },
+    {
+      "sourceLine": 1911,
+      "sourceText": "PXOR X11, X2",
+      "kind": "xor",
+      "source": 11,
+      "destination": 2
+    },
+    {
+      "sourceLine": 1912,
+      "sourceText": "PXOR X12, X3",
+      "kind": "xor",
+      "source": 12,
+      "destination": 3
+    },
+    {
+      "sourceLine": 1913,
+      "sourceText": "PXOR X13, X4",
+      "kind": "xor",
+      "source": 13,
+      "destination": 4
+    },
+    {
+      "sourceLine": 1914,
+      "sourceText": "PXOR X14, X5",
+      "kind": "xor",
+      "source": 14,
+      "destination": 5
+    },
+    {
+      "sourceLine": 1916,
+      "sourceText": "PCMPEQL X9, X9",
+      "kind": "equal",
+      "source": 9,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1917,
+      "sourceText": "MOVOU X7, X15",
+      "kind": "move",
+      "source": 7,
+      "destination": 15
+    },
+    {
+      "sourceLine": 1918,
+      "sourceText": "PANDN X9, X15",
+      "kind": "andNot",
+      "source": 9,
+      "destination": 15
+    },
+    {
+      "sourceLine": 1920,
+      "sourceText": "MOVOU x2in(16*0), X9",
+      "kind": "load",
+      "slot": 3,
+      "half": 0,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1921,
+      "sourceText": "MOVOU x2in(16*1), X10",
+      "kind": "load",
+      "slot": 3,
+      "half": 1,
+      "destination": 10
+    },
+    {
+      "sourceLine": 1922,
+      "sourceText": "MOVOU y2in(16*0), X11",
+      "kind": "load",
+      "slot": 4,
+      "half": 0,
+      "destination": 11
+    },
+    {
+      "sourceLine": 1923,
+      "sourceText": "MOVOU y2in(16*1), X12",
+      "kind": "load",
+      "slot": 4,
+      "half": 1,
+      "destination": 12
+    },
+    {
+      "sourceLine": 1924,
+      "sourceText": "MOVOU p256one<>+0x00(SB), X13",
+      "kind": "constant",
+      "half": 0,
+      "destination": 13
+    },
+    {
+      "sourceLine": 1925,
+      "sourceText": "MOVOU p256one<>+0x10(SB), X14",
+      "kind": "constant",
+      "half": 1,
+      "destination": 14
+    },
+    {
+      "sourceLine": 1927,
+      "sourceText": "PAND X15, X0",
+      "kind": "and",
+      "source": 15,
+      "destination": 0
+    },
+    {
+      "sourceLine": 1928,
+      "sourceText": "PAND X15, X1",
+      "kind": "and",
+      "source": 15,
+      "destination": 1
+    },
+    {
+      "sourceLine": 1929,
+      "sourceText": "PAND X15, X2",
+      "kind": "and",
+      "source": 15,
+      "destination": 2
+    },
+    {
+      "sourceLine": 1930,
+      "sourceText": "PAND X15, X3",
+      "kind": "and",
+      "source": 15,
+      "destination": 3
+    },
+    {
+      "sourceLine": 1931,
+      "sourceText": "PAND X15, X4",
+      "kind": "and",
+      "source": 15,
+      "destination": 4
+    },
+    {
+      "sourceLine": 1932,
+      "sourceText": "PAND X15, X5",
+      "kind": "and",
+      "source": 15,
+      "destination": 5
+    },
+    {
+      "sourceLine": 1934,
+      "sourceText": "PAND X7, X9",
+      "kind": "and",
+      "source": 7,
+      "destination": 9
+    },
+    {
+      "sourceLine": 1935,
+      "sourceText": "PAND X7, X10",
+      "kind": "and",
+      "source": 7,
+      "destination": 10
+    },
+    {
+      "sourceLine": 1936,
+      "sourceText": "PAND X7, X11",
+      "kind": "and",
+      "source": 7,
+      "destination": 11
+    },
+    {
+      "sourceLine": 1937,
+      "sourceText": "PAND X7, X12",
+      "kind": "and",
+      "source": 7,
+      "destination": 12
+    },
+    {
+      "sourceLine": 1938,
+      "sourceText": "PAND X7, X13",
+      "kind": "and",
+      "source": 7,
+      "destination": 13
+    },
+    {
+      "sourceLine": 1939,
+      "sourceText": "PAND X7, X14",
+      "kind": "and",
+      "source": 7,
+      "destination": 14
+    },
+    {
+      "sourceLine": 1941,
+      "sourceText": "PXOR X9, X0",
+      "kind": "xor",
+      "source": 9,
+      "destination": 0
+    },
+    {
+      "sourceLine": 1942,
+      "sourceText": "PXOR X10, X1",
+      "kind": "xor",
+      "source": 10,
+      "destination": 1
+    },
+    {
+      "sourceLine": 1943,
+      "sourceText": "PXOR X11, X2",
+      "kind": "xor",
+      "source": 11,
+      "destination": 2
+    },
+    {
+      "sourceLine": 1944,
+      "sourceText": "PXOR X12, X3",
+      "kind": "xor",
+      "source": 12,
+      "destination": 3
+    },
+    {
+      "sourceLine": 1945,
+      "sourceText": "PXOR X13, X4",
+      "kind": "xor",
+      "source": 13,
+      "destination": 4
+    },
+    {
+      "sourceLine": 1946,
+      "sourceText": "PXOR X14, X5",
+      "kind": "xor",
+      "source": 14,
+      "destination": 5
+    },
+    {
+      "sourceLine": 1948,
+      "sourceText": "MOVOU X0, (16*0)(AX)",
+      "kind": "store",
+      "source": 0,
+      "slot": 0,
+      "half": 0
+    },
+    {
+      "sourceLine": 1949,
+      "sourceText": "MOVOU X1, (16*1)(AX)",
+      "kind": "store",
+      "source": 1,
+      "slot": 0,
+      "half": 1
+    },
+    {
+      "sourceLine": 1950,
+      "sourceText": "MOVOU X2, (16*2)(AX)",
+      "kind": "store",
+      "source": 2,
+      "slot": 1,
+      "half": 0
+    },
+    {
+      "sourceLine": 1951,
+      "sourceText": "MOVOU X3, (16*3)(AX)",
+      "kind": "store",
+      "source": 3,
+      "slot": 1,
+      "half": 1
+    },
+    {
+      "sourceLine": 1952,
+      "sourceText": "MOVOU X4, (16*4)(AX)",
+      "kind": "store",
+      "source": 4,
+      "slot": 2,
+      "half": 0
+    },
+    {
+      "sourceLine": 1953,
+      "sourceText": "MOVOU X5, (16*5)(AX)",
+      "kind": "store",
+      "source": 5,
+      "slot": 2,
+      "half": 1
+    }
+  ],
+  "oneWords": [
+    1,
+    18446744069414584320,
+    18446744073709551615,
+    4294967294
+  ],
+  "arithmeticInstructions": 1738,
+  "wordTransfers": 120
+}

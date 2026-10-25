@@ -1,0 +1,9 @@
+import P256MulRegisterFrame
+
+#print axioms Cryptopals.P256MulRegisterFrame.right_bank_checked
+#print axioms Cryptopals.P256MulRegisterFrame.right_bank_unwritten
+#print axioms Cryptopals.P256MulRegisterFrame.every_prefix_register
+#print axioms Cryptopals.P256MulRegisterFrame.every_prefix_bank
+#print axioms Cryptopals.P256MulRegisterFrame.complete_bank
+#print axioms Cryptopals.P256MulRegisterFrame.literal_call_retains_right
+#print axioms Cryptopals.P256MulRegisterFrame.complete_call_contract

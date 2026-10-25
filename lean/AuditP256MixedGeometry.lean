@@ -1,0 +1,7 @@
+import P256MixedGeometry
+
+#print axioms Cryptopals.P256MixedGeometry.field_formula
+#print axioms Cryptopals.P256MixedGeometry.exact_group_domain
+#print axioms Cryptopals.P256MixedGeometry.left_infinity_failure
+#print axioms Cryptopals.P256MixedGeometry.complete_domain_group
+#print axioms Cryptopals.P256MixedGeometry.raw_formula

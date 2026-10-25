@@ -1,0 +1,62 @@
+{
+  "recordedAtUtc": "2026-10-25T16:57:48.697888+00:00",
+  "passed": true,
+  "sourceSha256": {
+    ".gitattributes": "77f88c26738623675283aa4b001d297e443e9290ce7d4909db688a209c20a85b",
+    "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+    "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
+    "data/research/go181/point-macros.json": "aa0b03779148ff33d86b635ffb0debe1558458ca7efd0540bad4223de7337947",
+    "data/research/go181/control-programs.json": "4cf9fa5c03014262968e086e3ba7b00b99a3b41448afd63b418a1cb5d713a170",
+    "data/research/go181/point-mixed.json": "9484baa9535341e9e1491a8994515969a4c1c460188fd3e088480b4ceb6e3e15",
+    "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
+    "scripts/check_p256_point_add.py": "6c3a5a3aed0a17b82b755f2352710657dcb8850e7e8dc34d0b198928c7be728c",
+    "scripts/generate_p256_point_add.py": "a6d6b6eccf02cfad4d4acaee243f38a3ae29cf4c5cf1a0812590b277127cd384",
+    "scripts/generate_p256_add_algebra.py": "96169ca1ad0b3ae359d1ad5ecb4449f35b25851868891fec799d91d9eac6ac74",
+    "scripts/generate_p256_add_field.py": "4d2944eaf2ccf8e548f4f5537ddd2d802854b68102d862f48397ad72323c992a",
+    "scripts/generate_p256_point_double.py": "293fe2591473dadf60279d26aa947c23d3e45021453c6cf1b9e64d1bcd5c81c8",
+    "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
+    "scripts/generate_p256_mixed_program.py": "40da2ff0921e0b10d322648a67bf15cd5a38b5e4ee63495e47c1ec31931c5be3",
+    "scripts/generate_p256_mixed_algebra.py": "9a829eec62a731261ad2fd0fda0d17e24e289d8ee4709dd9e0c5046557f0ec5e",
+    "scripts/generate_p256_mixed_field.py": "56815c47860449bea41180e606a9df020e273a5dda0f225df7759e74f91cc3d6",
+    "scripts/check_p256_point_mixed.py": "9c2176a72058f393ba4368c80c81a6be50132d4fd254c1f1d057d7b7ae891866",
+    "lean/P256MixedProgram.lean": "1761129d70c4eecd072942db37bc269d2b249d7d2ef26bc51fed912fed592e14",
+    "lean/P256MixedOutputProgram.lean": "f28c676754dcd21f46165ffab65752565314e95ae938916294b5d02bc5eb352d",
+    "lean/P256MixedAlgebra.lean": "8844cb51de63a3a0624e150ea19c32d82e058c0b60a02e85c24c908184f9098c",
+    "lean/P256MixedField.lean": "fe055a5db9c12b2c85965c361dd0ff059d95ff482af56cede8528c4512f2f10d"
+  },
+  "scope": "Pure deterministic mixed-add arithmetic, signing, SIMD selection and exact geometric domain.",
+  "cases": 1075,
+  "flags": [
+    "0",
+    "1",
+    "4294967296",
+    "4294967297",
+    "18446744073709551615"
+  ],
+  "signs": [
+    "0",
+    "1",
+    "4294967296",
+    "18446744073709551615"
+  ],
+  "retainedMultiplyCalls": 8600,
+  "safeFieldCases": 974,
+  "outputSelections": 26875,
+  "unsafeRawCases": 101,
+  "infinityFailureControls": 16,
+  "coincidentFailureControls": 17,
+  "validGroupCases": 270,
+  "oppositeCases": 30,
+  "failedRangeGates": {
+    "delta": 11,
+    "r": 48,
+    "h": 60
+  },
+  "sourceSteps": 48,
+  "vectorSteps": 75,
+  "arithmeticInstructionsPerCase": 1738,
+  "sourceWordTransfersPerCase": 120,
+  "signedValueInstructionsPerCase": 1969,
+  "totalOutputInstructions": 2015625
+}

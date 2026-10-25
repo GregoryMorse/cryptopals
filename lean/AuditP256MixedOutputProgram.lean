@@ -1,0 +1,3 @@
+import P256MixedOutputProgram
+
+#print axioms Cryptopals.P256MixedOutputProgram.instruction_count

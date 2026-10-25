@@ -141,6 +141,22 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256MulRegisterFrame",
+    "P256MixedSchedule",
+    "P256MixedAlgebra",
+    "P256MixedRaw",
+    "P256MixedField",
+    "P256MixedGeometry",
+    "P256MixedProgram",
+    "P256MixedSource",
+    "P256SimdLane",
+    "P256SimdMachine",
+    "P256MixedOutputProgram",
+    "P256MixedOutput",
+    "P256MixedCorrect",
+    "P256MixedSigned",
+    "P256MixedGroup",
+    "P256MixedWork",
     "P256AddAlgebra",
     "P256VectorCopy",
     "P256AddRaw",
@@ -1231,7 +1247,20 @@ def main() -> None:
         "Single-infinity and nonvertical coincident failures are proved, "
         "including different projective scales. Group composition and "
         "actual P-256 field instantiation use that exact domain; no missing "
-        "branch is inserted into the source. Mixed point addition, scalar "
+        "branch is inserted into the source. Complete mixed addition now "
+        "proves its 18 raw operations, 48 dataflow steps and 75 literal "
+        "output instructions. Every internal multiplication instruction "
+        "preserves the right bank, justifying the reused z coordinate. "
+        "Exact SIMD lane comparisons, broadcasts, masks, both conditional "
+        "choices and every output store compose on all bounded inputs. "
+        "The full 64-bit input sign and low-32-bit selector/zero flags "
+        "are distinguished, including noncanonical signed zero. The signed "
+        "value computation takes exactly 1969 instructions in this model. "
+        "Seven reached range gates suffice for the complete field trace; "
+        "the exact mixed geometric-domain iff exposes infinity/equality "
+        "failures. The actual group theorem includes both signs and every "
+        "selection branch, and needs range/geometric premises only when "
+        "that branch publishes the arithmetic result. Scalar "
         "windows and native compiler/ABI "
         "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
