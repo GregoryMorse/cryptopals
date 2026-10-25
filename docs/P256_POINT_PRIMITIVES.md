@@ -1,0 +1,134 @@
+# Historical point-arithmetic primitives
+
+This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
+parent row 37. It contains **124 universal theorem endpoints in 16 modules**.
+All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
+2,048 MiB cap. The combined freshness and axiom audit is in progress;
+the whole A3b point-formula gate remains open.
+
+## Exact source correspondence
+
+The unchanged Go 1.8.1 arithmetic listing and BSD license remain under
+`data/research/go181`. Its SHA-256 is
+`98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba`.
+The generators reject unsupported instructions, preserve source line numbers
+and physical register aliases, and check flag/input initialization.
+The 107 new instructions are additional to the five already proved
+multiplication/square/decoder schedules and their 624 instructions.
+
+| Actual arithmetic block | Instructions | Source data and universal proof |
+| --- | ---: | --- |
+| `p256AddInline` | 19 | `point-macros.json`; `P256InlinePrograms`, `P256InlineLimb`, `P256InlineCorrect` |
+| `p256MulBy2Inline` | 19 | Same modules, including the actual AX carry word and shared fifth-word selector |
+| `p256SubInternal` | 19 | `control-programs.json`; `P256SubProgram`, `P256SubLimb` |
+| Conditional ordinate negation in mixed addition | 28 | `control-programs.json`; `P256NegProgram`, `P256NegLimb` |
+| Conditional 257-bit halving in point doubling | 20 | `half-program.json`; `P256HalfProgram`, `P256HalfWords`, `P256HalfLimb` |
+
+Each complete source program has an exact raw-value theorem and a bound
+for every instruction prefix. `WordRegisterControl` extends the existing
+carry machine with a latched zero flag, flag-preserving conditional moves,
+bit tests, AND and one-bit cross-word shifts. The source parsers verify that
+every flag read has a defining instruction. A multiply's undefined zero
+flag is never used as a premise. This is a mathematical word machine;
+native code generation, pointers, stack ABI and binary execution are separate.
+
+## Raw semantics and the range gap
+
+Write `R = 2^256`, `p = R - 2^224 + 2^192 + 2^96 - 1` and `g = R - p`.
+The domains below are **all** `0 ≤ a,b < R`, not just canonical operands.
+
+The source addition returns
+
+```
+A(a,b) = a+b                       if a+b < p
+         (a+b-p) mod R             otherwise.
+```
+
+Its residue is correct **iff** `a+b < R+p`. At and beyond that threshold
+the output is below `g`, hence below `p`, but has the wrong field residue.
+Thus checking only that an output is canonical is insufficient.
+The source doubling is exactly `A(a,a)`.
+
+The complete source subtraction returns
+
+```
+D(a,b) = a-b+p                     if b ≤ a and a-b < g
+         a-b                       if b ≤ a and g ≤ a-b
+         a+p-b                     if a < b ≤ a+p
+         R+a-b                     if a+p < b.
+```
+
+Its residue is correct **iff** `b ≤ a+p`. In the last branch its output
+is also below `g` but has the wrong residue. `P256RawSubtractionWords`
+connects both existing manual Python/C# word-loop models to this full raw
+formula; the earlier canonical-input theorem alone did not cover this domain.
+`P256SubLimb` additionally proves the literal 19-instruction program,
+including its actual zero-flag selector.
+
+Conditional negation is `a` when the sign word is zero, and `D(p,a)`
+otherwise. Its field residue is correct on every bounded raw input.
+Its result can be noncanonical: negating zero returns `p` in this source.
+No normalization is inserted in the theorem or the interpreter.
+
+Halving returns
+
+```
+H(a) = a/2                        if a is even
+       (a+p)/2                    if a is odd.
+```
+
+The addition carry is the 257th bit. The original low word supplies the
+latched parity, controls all four restores and masks that carry before
+the four cross-word shifts. The proof derives all of these steps. It proves
+`2*H(a) ≡ a (mod p)` for every raw input and canonical output when `a < p`.
+It preserves noncanonical behavior: `H(p+2) = p+1`.
+
+`P256PointPrimitiveAPI` supplies bounded word tuples and exact packed values
+for subtraction, halving and signed negation. `P256InlineCorrect` supplies
+the corresponding addition/doubling APIs. No successful execution trace,
+canonical intermediate or branch outcome is supplied as a proof premise.
+
+## Proof inventory
+
+| Modules | Endpoints |
+| --- | ---: |
+| `WordRawSelector`, `P256RawAddition` | 16 |
+| `P256InlinePrograms`, `P256InlineLimb`, `P256InlineCorrect` | 26 |
+| `P256RawSubtraction`, `P256RawSubtractionWords` | 14 |
+| `WordRegisterControl` | 6 |
+| `P256HalfWords`, `P256HalfProgram`, `P256HalfLimb` | 25 |
+| `P256SubProgram`, `P256SubLimb` | 13 |
+| `P256NegProgram`, `P256NegLimb` | 13 |
+| `P256PointPrimitiveAPI` | 11 |
+| **Total** | **124** |
+
+Independent integer checks pass **17,581 program executions**: 4,473 for
+the existing five schedules, 1,808 inline add/double cases, 1,799 halving
+cases and 9,501 subtraction/negation cases. They cover raw/canonical
+boundaries, carry/borrow transitions, every bit boundary for halving,
+zero/sign controls and seeded random inputs. Each checker regenerates its
+source data and validates all recorded intermediate words. These finite
+checks are separate evidence alongside the universal Lean proofs.
+
+## Remaining composition, in execution order
+
+1. **A3b.2 — point doubling:** retain the actual ordered temporaries,
+   Montgomery representations and 257-bit halving; compose every reached
+   raw operation and derive the exact final coordinates. State the range
+   conditions under which the result refines the existing group formula.
+2. **A3b.3 — full point addition:** compose both projective input paths,
+   raw differences and ordered updates; cover the equality and infinity
+   branches actually present in the pinned source.
+3. **A3b.4 — mixed point addition:** compose the now proved ordinate
+   selection with the affine/projective formula and actual selection/zero
+   controls, including their fixed-width loads.
+4. **A3c.1 — scalar-window tables:** prove the exact computed source
+   window extraction and ordered table construction, retaining raw state.
+5. **A3c.2 — scalar iteration:** compose table selection and ordered point
+   updates into the exact final coordinates for the chosen mathematical
+   program. Reuse the proved Booth/window/group arithmetic without assuming
+   that a generic canonical formula is the historical raw computation.
+
+These are arithmetic composition tasks. Historical binary/runtime evidence,
+observation interpretation, adaptive recovery and probability/security-model
+claims remain in the separately delegated workstream.

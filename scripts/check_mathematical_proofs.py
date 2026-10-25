@@ -141,6 +141,22 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "WordRawSelector",
+    "P256RawAddition",
+    "P256InlinePrograms",
+    "P256InlineLimb",
+    "P256InlineCorrect",
+    "P256RawSubtraction",
+    "P256RawSubtractionWords",
+    "P256HalfWords",
+    "WordRegisterControl",
+    "P256HalfProgram",
+    "P256HalfLimb",
+    "P256SubProgram",
+    "P256NegProgram",
+    "P256SubLimb",
+    "P256NegLimb",
+    "P256PointPrimitiveAPI",
     "WordInterleavedMontgomery",
     "WordFiveAddition",
     "P256WideMontgomeryFold",
@@ -1146,7 +1162,22 @@ def main() -> None:
         "multipliers agree. Raw/canonical contracts, the literal boundary "
         "counterexample and every prefix bound compose. All five word "
         "schedules and all 624 instructions have complete arithmetic "
-        "refinement. Point/window composition and native compiler/ABI "
+        "refinement. The point-primitives extension proves both literal "
+        "19-instruction inline macros on every bounded raw input and the "
+        "exact sum wrap threshold. Both manual subtraction loops have "
+        "complete raw subtraction semantics and an exact residue iff. The "
+        "literal 19-instruction subtraction and 28-instruction conditional "
+        "ordinate negation derive the actual latched zero flag and all "
+        "conditional moves. The complete 20-instruction halver preserves "
+        "the 257th carry, original parity, four restores and cross-word "
+        "shifts. All five point primitives retain their raw values and "
+        "every instruction prefix has bounded words and flags. Halving "
+        "preserves the field residue on all raw inputs, and canonical "
+        "inputs give canonical halves. Conditional negation preserves "
+        "noncanonical zero representations. Canonical-looking wrong "
+        "residues from wrapped sums/differences are proved, not hidden by "
+        "normalization. Total bounded-word APIs compose these contracts. "
+        "Point/window composition and native compiler/ABI "
         "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

@@ -1,0 +1,20 @@
+{
+  "recordedAtUtc": "2026-10-25T14:09:23.896531+00:00",
+  "passed": true,
+  "scope": "Pure inline word/integer arithmetic; no point, protocol or native ABI execution.",
+  "sourceSha256": {
+    ".gitattributes": "681ef5f7490123f5541d61f95ed00f84df26495b994493da8257cda3ef7e3719",
+    "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+    "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "data/research/go181/point-macros.json": "aa0b03779148ff33d86b635ffb0debe1558458ca7efd0540bad4223de7337947",
+    "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
+    "scripts/generate_p256_inline_programs.py": "3532caad25629d45ee5b8d462aeed4d1d10460260c8090f4a4c538480065b693",
+    "scripts/check_p256_inline_arithmetic.py": "2c1c480f9ae9ad5c8141fca6a2194f4be25da67a0b78160413356675702d5c45",
+    "lean/P256InlinePrograms.lean": "a0d81facf2d7b5a3725b876a79382eb816a09707ffbdd7523e566a335d52074d"
+  },
+  "programInstructions": 38,
+  "addCases": 768,
+  "doubleCases": 1040,
+  "totalProgramExecutions": 1808,
+  "inputMatrixSha256": "3cc43f4e5097f78719d8498c5d34ba9401f8d5d9c4dc7b6fdbd8b7b6fb177a6d"
+}

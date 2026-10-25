@@ -1,0 +1,13 @@
+import P256PointPrimitiveAPI
+
+#print axioms Cryptopals.P256PointPrimitiveAPI.zeros_bounded
+#print axioms Cryptopals.P256PointPrimitiveAPI.view_bounded
+#print axioms Cryptopals.P256PointPrimitiveAPI.initial_bounded
+#print axioms Cryptopals.P256PointPrimitiveAPI.signed_input_views
+#print axioms Cryptopals.P256PointPrimitiveAPI.signed_initial_bounded
+#print axioms Cryptopals.P256PointPrimitiveAPI.subtract_contract
+#print axioms Cryptopals.P256PointPrimitiveAPI.half_contract
+#print axioms Cryptopals.P256PointPrimitiveAPI.negate_contract
+#print axioms Cryptopals.P256PointPrimitiveAPI.half_residue
+#print axioms Cryptopals.P256PointPrimitiveAPI.half_canonical
+#print axioms Cryptopals.P256PointPrimitiveAPI.subtract_residue_iff

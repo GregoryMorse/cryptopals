@@ -1,0 +1,18 @@
+{
+  "recordedAtUtc": "2026-10-25T14:09:24.447712+00:00",
+  "passed": true,
+  "scope": "Pure conditional-halving word/integer arithmetic; no point or protocol execution.",
+  "sourceSha256": {
+    "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+    "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "data/research/go181/half-program.json": "8aa9db158c465975880cf5773045d18e1a25997852f37fd69276bca17dd9d833",
+    "lean/P256HalfProgram.lean": "6a30097f110fe535bf02f6d31b1f9a37f1a279e8c67a150b2c0aa6901ee7554e",
+    "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
+    "scripts/generate_p256_half_program.py": "9fc66b4ef93f4eb397f4beaf92bb747cf1b310bf5004e214af72bae37af26c2a",
+    "scripts/check_p256_half_arithmetic.py": "9eab0af2814075374e5ef46d44315ab516c3201a35bd3b233b94f231048b8a5f",
+    ".gitattributes": "681ef5f7490123f5541d61f95ed00f84df26495b994493da8257cda3ef7e3719"
+  },
+  "programInstructions": 20,
+  "totalProgramExecutions": 1799,
+  "inputMatrixSha256": "08ea967e1289bd76e0b7d6a94f83b10b2b4782dd5cc6194cba6cb95e05703745"
+}

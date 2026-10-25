@@ -1,13 +1,13 @@
 {
-  "recordedAtUtc": "2026-10-25T12:40:33.840022+00:00",
+  "recordedAtUtc": "2026-10-25T14:09:23.337616+00:00",
   "passed": true,
   "scope": "Pure word/integer arithmetic regression; no point, protocol, native ABI or general literal-refinement proof.",
   "sourceSha256": {
-    ".gitattributes": "6c3b2f0124e98d7901397eaa41748d2be47ff76c08ffc4dbedbe3e5fdecd1c2f",
+    ".gitattributes": "681ef5f7490123f5541d61f95ed00f84df26495b994493da8257cda3ef7e3719",
     "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
     "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
     "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
-    "Python/Set8/p256_montgomery.py": "b7266409afa95904a006e98b42217494398f8b67589541b87d38bd1d0876fffd",
+    "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
     "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
     "scripts/check_p256_word_arithmetic.py": "be5acb844f3e86080f080cd4149885e925c4b27318e28c7affca5bee89ad827a",
     "scripts/generate_p256_internal_mul_lean.py": "60b71bddad6eb3645f617c849cc36b2b1d9d44193204a579647aa1801b254732",

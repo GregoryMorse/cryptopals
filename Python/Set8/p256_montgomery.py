@@ -37,19 +37,29 @@ class Execution:
 
 def execute(name: str, left: int, right: int = 0, *, record: bool = False) -> Execution:
     """Execute the exact word schedule on arbitrary bounded raw operands."""
+    return execute_program(programs()[name], left, right, record=record)
+
+
+def execute_program(
+    program: dict, left: int, right: int = 0, *, sign: int = 0, record: bool = False
+) -> Execution:
+    """Execute an explicit transcribed word program with fixed input/output banks."""
     if not 0 <= left < LIMB_MODULUS or not 0 <= right < LIMB_MODULUS:
         raise ValueError("operands must fit four unsigned words")
-    program = programs()[name]
+    if not 0 <= sign < RADIX:
+        raise ValueError("sign condition must fit an unsigned word")
     memory = dict(
         left=[left >> (WORD_BITS * i) & MASK for i in range(4)],
         right=[right >> (WORD_BITS * i) & MASK for i in range(4)],
         output=[0] * 4,
+        sign=[sign],
     )
     registers = {
         register: memory[which][index]
         for register, (which, index) in program["initialWords"].items()
     }
     carry = False
+    zero: bool | None = None
     trace = []
 
     def read(operand):
@@ -74,13 +84,26 @@ def execute(name: str, left: int, right: int = 0, *, record: bool = False) -> Ex
             product = registers["AX"] * read(operands[0])
             registers["AX"], registers["DX"] = product % RADIX, product // RADIX
             carry = registers["DX"] != 0
+            zero = None  # MUL leaves this flag undefined.
         else:
             source, destination = operands
             if op == "XORQ" and source == destination:
                 write(destination, 0)
                 carry = False
-            elif op in ("MOVQ", "CMOVQCS"):
-                if op == "MOVQ" or carry:
+                zero = True
+            elif op in ("MOVQ", "CMOVQCS", "CMOVQEQ", "CMOVQNE"):
+                if op in ("CMOVQEQ", "CMOVQNE") and zero is None:
+                    raise ValueError("conditional move reads an undefined zero flag")
+                selected = (
+                    op == "MOVQ"
+                    or op == "CMOVQCS"
+                    and carry
+                    or op == "CMOVQEQ"
+                    and zero
+                    or op == "CMOVQNE"
+                    and not zero
+                )
+                if selected:
                     write(destination, read(source))
             else:
                 value, old = read(source), read(destination)
@@ -88,21 +111,36 @@ def execute(name: str, left: int, right: int = 0, *, record: bool = False) -> Ex
                     total = old + value + (int(carry) if op == "ADCQ" else 0)
                     write(destination, total % RADIX)
                     carry = total >= RADIX
+                    zero = total % RADIX == 0
                 elif op in ("SUBQ", "SBBQ"):
                     total = old - value - (int(carry) if op == "SBBQ" else 0)
                     write(destination, total % RADIX)
                     carry = total < 0
+                    zero = total % RADIX == 0
                 elif op == "XORQ":
                     write(destination, old ^ value)
                     carry = False
+                    zero = old ^ value == 0
+                elif op == "TESTQ":
+                    carry, zero = False, old & value == 0
+                elif op == "ANDQ":
+                    write(destination, old & value)
+                    carry, zero = False, old & value == 0
+                elif op == "SHRDQ":
+                    # The source uses only SHRQ $1, low:high (Plan 9 syntax).
+                    result = old // 2 + (value % 2) * (RADIX // 2)
+                    write(destination, result)
+                    carry, zero = bool(old % 2), result == 0
                 elif op == "SHLQ":
                     assert 0 < value < WORD_BITS
                     write(destination, old << value & MASK)
                     carry = bool(old >> (WORD_BITS - value) & 1)
+                    zero = old << value & MASK == 0
                 elif op == "SHRQ":
                     assert 0 < value < WORD_BITS
                     write(destination, old >> value)
                     carry = bool(old >> (value - 1) & 1)
+                    zero = old >> value == 0
                 else:
                     raise ValueError(f"unknown opcode: {op}")
         if record:
