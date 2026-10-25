@@ -1,0 +1,29 @@
+{
+  "recordedAtUtc": "2026-10-25T07:44:32.057885+00:00",
+  "passed": true,
+  "rootCases": 2553,
+  "crtCases": 9,
+  "logCases": 42,
+  "shortcutCases": 6,
+  "sourceSha256": {
+    "Python/Set8/Solution8_60.py": "979cbfff0b563e36eb45c32131ac25835b24e34ec9241207405ec260f80b1767",
+    "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/ec_bounded_log.py": "e8564e5dbffef0f1788b36056a1aa93547fe924a698a8059d0c98ab12e83c27f",
+    "Python/Set8/jacobian_batch.py": "b3689403c953af1d524c1ca7157f2c9337d0d9c62886e9aad29ce932f60462cd",
+    "CSharp/Set8/Solution8_60.cs": "32e3884041ab4ee1f74557015a8f58a5815dc1ffb2f3a30d1ca2e6eb0ba38318",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/EcBoundedLog.cs": "790823d49e5a3c1fccc3ff864b8d88244d31b6884bc0ac31fdcc4b14ca489c9f",
+    "CSharp/Set8/JacobianBatch.cs": "502db7d15ea70d1d88a2ff2cefab02ba1a91a3c7775e2870f7060f574d84878b",
+    "CSharp/Cryptopals.Education.csproj": "fe01da3fffdbfd3db1268da3c6691f2243ceb4d6bef308d6ff3a7ef86e06ddd7",
+    "scripts/check_affine_arithmetic_routes.py": "7c7a5182debf0fd38288a21261c92b88dc75d65ae2277a30d102b08cb6607e86",
+    "scripts/check_residue_completion_routes.py": "8d48ce6e743b1c1211b9e6e8ec4611216117e759be4e1f3fb31cf9e47b30297d"
+  },
+  "vectorsSha256": "8dc4529b36575935315e95793b2dab2e7b8673ae33e40853b09f85ea01043dd8",
+  "assemblySha256": "f6f7464991d0f0ec32572bf365e14a5f3c47a27b72205b252004d19006dc7b89",
+  "buildOutput": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:00.64",
+  "scope": "Pure canonical point signs, manual/reference signed CRT, bounded group logs and zero/one-quotient source shortcuts. Root fibers are exhaustively enumerated on small nonsingular odd-prime curves. Bounded log expectations use independent affine enumeration. Both actual Python/C# batched helpers and manual alternatives pass. Python executes the actual signed CRT loop; C# replays the inline mask/CRT fragment. No exchange, tag or recovery runs."
+}

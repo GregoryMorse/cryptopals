@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-25. This is the pure-mathematics **A1** round from
 [the ordered arithmetic queue](MATHEMATICAL_GAPS.md). It adds **47 exact
 endpoints** in two modules, compiled without diagnostics on Lean
-4.35.0-rc3 at `-M 2048`. The combined audit passes **2,890 exact endpoints** over **1,068 local
-modules**, with **1,075 current pinned inputs**. Only `propext`,
+4.35.0-rc3 at `-M 2048`. The combined audit passes **2,981 exact endpoints** over **1,086 local
+modules**, with **1,093 current pinned inputs**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new target and exact
 query uses `-M 2048`; retained dependency caps are unchanged. See
 [the exact A1 receipt](benchmarks/filtered-coordinate-proofs.json) and
@@ -97,8 +97,9 @@ protocol behavior changed in this round.
 
 ## Remaining mathematics
 
-**A2 is next:** compose canonical two-sign lifts, signed CRT classes and
-the bounded arithmetic completion. A3a–c then cover the literal
+**A2 is now closed separately:** complete canonical point signs, manual
+signed CRT and bounded arithmetic completion; see
+[the exact map](CANONICAL_RESIDUE_COMPLETION.md). A3a–c cover the literal
 historical word/point/window programs. Those are distinct from the
 canonical field/group formulas proved here and in M13/M15. The mixed
 parent challenge rows and the repository-wide generated audit remain

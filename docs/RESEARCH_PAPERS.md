@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,890 exact endpoints covering seventeen closed mathematical tasks (M01–M16 and A1);
+records 2,981 exact endpoints covering eighteen closed mathematical tasks (M01–M16 and A1–A2);
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3514,9 +3514,18 @@ take exactly five tests, the combined scan exactly one, and their
 integer returns equal the existing geometric projection certificates.
 Both hosts pass all eight configured arithmetic selectors and manual/
 native arithmetic routes. See [the filter map](FILTERED_COORDINATE_SCANS.md).
-A2 two-sign arithmetic composition and A3a–c literal historical
-word/point/window arithmetic remain queued. No new probability
-hypothesis is introduced by these deterministic results.
+A2 now adds 91 exact endpoints for complete canonical root/point signs,
+manual signed-CRT representative sets, exact inclusive quotient fibers
+and the computed verified proposal/deterministic bounded fallback. The
+full published scalar interval and actual integer/public-coordinate
+validation are connected, including zero encoding. Two covered narrowed
+residues require at most four pair attempts; all seven-factor mathematical
+representatives require at most 256. Both hosts pass 2,553 root-sign,
+nine CRT, 42 bounded-search and six source-shortcut cases in the focused
+arithmetic check. See [the A2 map](CANONICAL_RESIDUE_COMPLETION.md). A3a–c
+literal historical word/point/window arithmetic remain queued. No new
+probability hypothesis is introduced by these deterministic results;
+actual transcript/residue interpretation remains separately delegated.
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical

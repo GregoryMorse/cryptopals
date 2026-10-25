@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-25. **M16** extracts the remaining integer
 quadratic-character/lift mathematics from mixed parent rows 20–21 and 35.
 Its **39 exact endpoints** compile without diagnostics on Lean
-4.35.0-rc3 at `-M 2048`. The combined audit passes **2,890 exact endpoints** over **1,068 local
-modules**, with **1,075 current pinned inputs**. Only `propext`,
+4.35.0-rc3 at `-M 2048`. The combined audit passes **2,981 exact endpoints** over **1,086 local
+modules**, with **1,093 current pinned inputs**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new target and exact
 query uses `-M 2048`; retained dependency caps are unchanged. See
 [the exact M16 receipt](benchmarks/integer-curve-coordinate-proofs.json)
@@ -98,7 +98,8 @@ the appropriate existing group/order hypotheses.
 The subsequent [A1 round](FILTERED_COORDINATE_SCANS.md) now proves the
 complete integer filter and exact published first-match returns/counts.
 Parent rows remain open for native adapters, protocol composition and
-execution/resource evidence; A2 retains two-sign arithmetic completion.
+execution/resource evidence. The subsequent [A2 map](CANONICAL_RESIDUE_COMPLETION.md)
+also closes two-sign arithmetic completion.
 The historical noncanonical raw-word point-formula propagation is a
 separate remaining arithmetic-model gap; the standard canonical group
 formulas in M13/M15 do not prove it. Historical runtime/observation and
