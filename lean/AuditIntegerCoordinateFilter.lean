@@ -1,0 +1,26 @@
+import IntegerCoordinateFilter
+
+#print axioms Cryptopals.IntegerCoordinateFilter.canonical_zero_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.ladder_zero_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.projected_field
+#print axioms Cryptopals.IntegerCoordinateFilter.projected_bounded
+#print axioms Cryptopals.IntegerCoordinateFilter.projected_value
+#print axioms Cryptopals.IntegerCoordinateFilter.curve_rejects_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.accepts_field
+#print axioms Cryptopals.IntegerCoordinateFilter.curve_coordinate_rejected
+#print axioms Cryptopals.IntegerCoordinateFilter.probe_none_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.probe_some_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.probe_sound
+#print axioms Cryptopals.IntegerCoordinateFilter.scan_count_le
+#print axioms Cryptopals.IntegerCoordinateFilter.scan_first
+#print axioms Cryptopals.IntegerCoordinateFilter.scan_sound
+#print axioms Cryptopals.IntegerCoordinateFilter.full_scan_none_iff
+#print axioms Cryptopals.IntegerCoordinateFilter.full_scan_complete
+#print axioms Cryptopals.IntegerCoordinateFilter.scan_before_witness
+#print axioms Cryptopals.IntegerCoordinateFilter.exhausted_count
+#print axioms Cryptopals.IntegerCoordinateFilter.cofactor_fits
+#print axioms Cryptopals.IntegerCoordinateFilter.divisor_call_fits
+#print axioms Cryptopals.IntegerCoordinateFilter.checked_projection
+#print axioms Cryptopals.IntegerCoordinateFilter.checked_period
+#print axioms Cryptopals.IntegerCoordinateFilter.checked_divisor
+#print axioms Cryptopals.IntegerCoordinateFilter.probe_nonzero

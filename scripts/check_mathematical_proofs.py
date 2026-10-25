@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "IntegerCoordinateFilter",
+    "ConcreteIntegerCoordinateFilter",
     "IntegerQuadraticCharacter",
     "IntegerCurveCoordinates",
     "JacobianGroupArithmetic",
@@ -1029,6 +1031,14 @@ def main() -> None:
         "canonical root lifting and the bounded first-success scan compose, "
         "with exact next cursor and exhaustion counts. Prime and odd-field "
         "domain premises are explicit; no accepted-run certificate is supplied. "
+        "A1 proves the complete integer coordinate filter equals the existing "
+        "field predicate, including every projected period and divisor test. "
+        "The returned projection is canonical and nonzero; full scans reject "
+        "iff all field inputs reject and first-success work is bounded by a "
+        "witness offset. The seven published prime scans take exactly five "
+        "tests and return their certified seed-six projections; the combined "
+        "scan takes exactly one test and returns its certified seed-1000 "
+        "projection. Every relevant fixed-width scalar call fits its guard. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
