@@ -19,7 +19,9 @@ def addition (a : Int) (b : ZMod p) : (curve (a : ZMod p) b).Point → (curve (a
   | .zero, _ => administration p
   | _, .zero => administration p
   | .some x₁ y₁ _, .some x₂ y₂ _ =>
-      if x₁ = x₂ ∧ y₁ + y₂ = 0 then administration p else
+      if x₁ = x₂ ∧ y₁ + y₂ = 0 then
+        administration p + charge (y₁.val : Int) (y₂.val : Int) +
+          charge ((y₁.val : Int) + y₂.val) (p : Int) else
         let doubled := (x₁, y₁) = (x₂, y₂)
         let denominator := if doubled then 2 * y₁ else x₂ - x₁
         let factor := (Cryptopals.AffineManualInverse.inverse p denominator).getD 0
@@ -34,6 +36,27 @@ theorem administration_bound (bits : Nat) (within : p < 2 ^ bits) : administrati
   unfold administration additionBudget
   omega
 
+theorem vertical_guard_bound (bits : Nat) (within : p < 2 ^ bits) (left right : ZMod p) :
+    administration p + charge (left.val : Int) (right.val : Int) +
+      charge ((left.val : Int) + right.val) (p : Int) ≤ additionBudget bits := by
+  have leftBound := ZMod.val_lt left
+  have rightBound := ZMod.val_lt right
+  have sumBound : left.val + right.val < 2 ^ (bits + 1) := by rw [pow_succ]; omega
+  have sumSize := Nat.size_le.2 sumBound
+  have pSize := Nat.size_le.2 within
+  have leftSize := Nat.size_le.2 (leftBound.trans within)
+  have rightSize := Nat.size_le.2 (rightBound.trans within)
+  have sumCharged : charge (left.val : Int) (right.val : Int) ≤ (6 * bits + 9) ^ 2 := by
+    unfold charge
+    simp only [Int.natAbs_natCast]
+    exact Nat.pow_le_pow_left (by omega) 2
+  have charged : charge ((left.val : Int) + right.val) (p : Int) ≤ (6 * bits + 9) ^ 2 := by
+    unfold charge
+    rw [← Nat.cast_add, Int.natAbs_natCast, Int.natAbs_natCast]
+    exact Nat.pow_le_pow_left (by omega) 2
+  unfold administration additionBudget
+  omega
+
 theorem addition_bound (a : Int) (b : ZMod p) (bits : Nat) (within : p < 2 ^ bits) (ha : |a| ≤ p)
     (left right : (curve (a : ZMod p) b).Point) : addition p a b left right ≤ additionBudget bits := by
   cases left with
@@ -44,7 +67,7 @@ theorem addition_bound (a : Int) (b : ZMod p) (bits : Nat) (within : p < 2 ^ bit
       | some x₂ y₂ onRight =>
           dsimp only [addition]
           split
-          · exact administration_bound p bits within
+          · exact vertical_guard_bound p bits within y₁ y₂
           · apply addition_cost_bound p bits a _ _ (Fact.out : Nat.Prime p).pos
             · exact ⟨(ZMod.val_lt _).le, (ZMod.val_lt _).le, (ZMod.val_lt _).le,
                 (ZMod.val_lt _).le, (ZMod.val_lt _).le, (ZMod.val_lt _).le, (ZMod.val_lt _).le⟩

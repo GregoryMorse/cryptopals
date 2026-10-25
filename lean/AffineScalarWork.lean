@@ -98,7 +98,7 @@ theorem signed_cost_bound (a : Int) (b : ZMod p) (bits : Nat) (scalar : Int)
 
 theorem signed_budget_polynomial (bits scalarBits : Nat) :
     signedBudget bits scalarBits =
-      2 * scalarBits * (48 * bits ^ 3 + 840 * bits ^ 2 + 2351 * bits + 1774) +
+      2 * scalarBits * (48 * bits ^ 3 + 876 * bits ^ 2 + 2459 * bits + 1855) +
         3 * scalarBits ^ 2 + 12 * scalarBits + 4 * bits ^ 2 + 5 * bits + 6 := by
   unfold signedBudget naturalBudget negationBudget
   rw [addition_budget_polynomial]

@@ -17,7 +17,7 @@ def operations (p : Nat) (a : Int) (v : Coordinates) : List (Int × Int) :=
     (v.y₂, v.y₁), (v.x₂, v.x₁), (2 * v.y₁, p), ((v.x₂ : Int) - v.x₁, p),
     (3 * v.x₁ * v.x₁ + a, v.inverse), ((v.y₂ : Int) - v.y₁, v.inverse),
     ((3 * v.x₁ * v.x₁ + a) * v.inverse, p), (((v.y₂ : Int) - v.y₁) * v.inverse, p),
-    (v.y₁, v.y₂), (v.slope, v.slope), ((v.slope : Int) * v.slope, v.x₁),
+    (v.y₁, v.y₂), ((v.y₁ : Int) + v.y₂, p), (v.slope, v.slope), ((v.slope : Int) * v.slope, v.x₁),
     ((v.slope : Int) * v.slope - v.x₁, v.x₂), ((v.slope : Int) * v.slope - v.x₁ - v.x₂, p),
     (v.x₁, v.x₃), (v.slope, (v.x₁ : Int) - v.x₃),
     ((v.slope : Int) * ((v.x₁ : Int) - v.x₃), v.y₁),
@@ -28,7 +28,7 @@ def charge (left right : Int) : Nat := (left.natAbs.size + right.natAbs.size + 1
 def formulaCost (p : Nat) (a : Int) (v : Coordinates) : Nat :=
   ((operations p a v).map (fun operands => charge operands.1 operands.2)).sum
 
-theorem operation_count (p : Nat) (a : Int) (v : Coordinates) : (operations p a v).length = 21 := rfl
+theorem operation_count (p : Nat) (a : Int) (v : Coordinates) : (operations p a v).length = 22 := rfl
 
 theorem operation_inputs (p : Nat) (a : Int) (v : Coordinates) :
     ∀ operands ∈ operations p a v, operands.1 ∈ footprint p a v ∧ operands.2 ∈ footprint p a v := by
@@ -53,7 +53,7 @@ theorem sum_charge_bound (pairs : List (Int × Int)) (limit : Nat)
 
 theorem formula_cost_bound (p bits : Nat) (a : Int) (v : Coordinates)
     (bounded : Bounded p v) (ha : |a| ≤ p) (within : p < 2 ^ bits) :
-    formulaCost p a v ≤ 21 * (6 * bits + 9) ^ 2 := by
+    formulaCost p a v ≤ 22 * (6 * bits + 9) ^ 2 := by
   have each : ∀ operands ∈ operations p a v, charge operands.1 operands.2 ≤ (6 * bits + 9) ^ 2 := by
     intro operands member
     obtain ⟨left, right⟩ := operation_inputs p a v operands member
@@ -65,7 +65,7 @@ theorem formula_cost_bound (p bits : Nat) (a : Int) (v : Coordinates)
 def additionCost (p : Nat) (a : Int) (v : Coordinates) (denominator : Nat) : Nat :=
   formulaCost p a v + wrapperCost denominator p + 8 * (p.size + 1) + 20
 
-def additionBudget (bits : Nat) : Nat := inverseBudget bits + 21 * (6 * bits + 9) ^ 2 + 8 * (bits + 1) + 20
+def additionBudget (bits : Nat) : Nat := inverseBudget bits + 22 * (6 * bits + 9) ^ 2 + 8 * (bits + 1) + 20
 
 theorem addition_cost_bound (p bits : Nat) (a : Int) (v : Coordinates) (denominator : Nat)
     (positive : 0 < p) (bounded : Bounded p v) (ha : |a| ≤ p) (within : p < 2 ^ bits) (hd : denominator ≤ p) :
@@ -77,7 +77,7 @@ theorem addition_cost_bound (p bits : Nat) (a : Int) (v : Coordinates) (denomina
   omega
 
 theorem addition_budget_polynomial (bits : Nat) :
-    additionBudget bits = 48 * bits ^ 3 + 840 * bits ^ 2 + 2351 * bits + 1774 := by
+    additionBudget bits = 48 * bits ^ 3 + 876 * bits ^ 2 + 2459 * bits + 1855 := by
   unfold additionBudget inverseBudget budget roundBudget
   ring
 
