@@ -1,0 +1,15 @@
+import PackedAffineController
+
+#print axioms Cryptopals.PackedAffineController.result_refines
+#print axioms Cryptopals.PackedAffineController.result_executes
+#print axioms Cryptopals.PackedAffineController.result_prefix
+#print axioms Cryptopals.PackedAffineController.result_bounded
+#print axioms Cryptopals.PackedAffineController.result_kernel
+#print axioms Cryptopals.PackedAffineController.result_equations
+#print axioms Cryptopals.PackedAffineController.result_coefficient_kernel
+#print axioms Cryptopals.PackedAffineController.result_rank_exact
+#print axioms Cryptopals.PackedAffineController.result_rank_bounds
+#print axioms Cryptopals.PackedAffineController.pivots_below_rhs
+#print axioms Cryptopals.PackedAffineController.result_tail_coefficients
+#print axioms Cryptopals.PackedAffineController.operation_bound
+#print axioms Cryptopals.PackedAffineController.visit_bound

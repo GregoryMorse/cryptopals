@@ -1,0 +1,9 @@
+import PackedAffineParticular
+
+#print axioms Cryptopals.PackedAffineParticular.put_eq_free_put
+#print axioms Cryptopals.PackedAffineParticular.build_bit
+#print axioms Cryptopals.PackedAffineParticular.build_bounded
+#print axioms Cryptopals.PackedAffineParticular.unpack_build
+#print axioms Cryptopals.PackedAffineParticular.computed_bounded
+#print axioms Cryptopals.PackedAffineParticular.computed_unpacks
+#print axioms Cryptopals.PackedAffineParticular.build_work

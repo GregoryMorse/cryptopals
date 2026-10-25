@@ -1,0 +1,16 @@
+import BinaryAffineSemantics
+
+#print axioms Cryptopals.BinaryAffineSemantics.augment_coefficients
+#print axioms Cryptopals.BinaryAffineSemantics.augment_rhs
+#print axioms Cryptopals.BinaryAffineSemantics.augment_reconstruct
+#print axioms Cryptopals.BinaryAffineSemantics.lift_coefficients
+#print axioms Cryptopals.BinaryAffineSemantics.lift_last
+#print axioms Cryptopals.BinaryAffineSemantics.binary_add_zero_iff
+#print axioms Cryptopals.BinaryAffineSemantics.augmented_dot
+#print axioms Cryptopals.BinaryAffineSemantics.solves_iff_kernel
+#print axioms Cryptopals.BinaryAffineSemantics.equal_kernel_same_solutions
+#print axioms Cryptopals.BinaryAffineSemantics.operation_same_solutions
+#print axioms Cryptopals.BinaryAffineSemantics.operations_same_solutions
+#print axioms Cryptopals.BinaryAffineSemantics.same_rhs_operations
+#print axioms Cryptopals.BinaryAffineSemantics.zero_extension_kernel
+#print axioms Cryptopals.BinaryAffineSemantics.equal_augmented_kernel_coefficient_kernel

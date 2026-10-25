@@ -1,0 +1,12 @@
+import BinaryAffineReadout
+
+#print axioms Cryptopals.BinaryAffineReadout.pivot_minor
+#print axioms Cryptopals.BinaryAffineReadout.pivot_injective
+#print axioms Cryptopals.BinaryAffineReadout.particular_dot
+#print axioms Cryptopals.BinaryAffineReadout.particular_solves
+#print axioms Cryptopals.BinaryAffineReadout.solution_implies_consistent
+#print axioms Cryptopals.BinaryAffineReadout.consistent_iff_solvable
+#print axioms Cryptopals.BinaryAffineReadout.inconsistent_iff_no_solution
+#print axioms Cryptopals.BinaryAffineReadout.zero_coefficients_iff_tail
+#print axioms Cryptopals.BinaryAffineReadout.affine_coset
+#print axioms Cryptopals.BinaryAffineReadout.complete_solution_set

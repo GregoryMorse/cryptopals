@@ -141,6 +141,17 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "BinaryAffineSemantics",
+    "PackedAffineInput",
+    "PackedAffineController",
+    "BinaryAffineReadout",
+    "PackedAffineParticular",
+    "PackedAffineSolver",
+    "PackedAffineKernel",
+    "PackedAffineComplete",
+    "PackedAffineUnique65",
+    "PackedAffineLength65",
+    "PackedAffineWork",
     "HighestBitElimination",
     "HighestPivotIndependence",
     "HighestPivotReduction",
@@ -832,6 +843,24 @@ def main() -> None:
         "requested count when the input rank suffices. Empty inputs, "
         "zero width and generic limits including 17 are covered. No "
         "successful reduction or selection trace is supplied. "
+        "M10 identifies the literal coefficient mask, RHS parity/shift/OR "
+        "and zero-augmented-row filter with exactly the original affine "
+        "equations. The computed controller pivots only on coefficient "
+        "coordinates, preserves every solution and has the original rank. "
+        "The terminal contradiction scan rejects iff no solution exists; "
+        "the actual conditional pivot-bit OR fold returns a bounded "
+        "particular solution otherwise. The actual free-column vectors "
+        "are independent and span the original homogeneous kernel; every "
+        "bounded integer solution is exactly a subset XOR of these vectors "
+        "with that particular solution. A whole-solver polynomial loop-visit "
+        "bound and zero/empty/contradictory controls are checked. The "
+        "17-by-128 flattened system is computed successfully for every "
+        "target, using the existing Moore/full-rank uniqueness theorem. "
+        "The exact packed integer decodes to its unique seventeen edit "
+        "words. Both manual source byte-reversal routes decode exactly, "
+        "and the old/new byte-length loop difference supplies the actual "
+        "affine target. No successful solver output or rank certificate "
+        "is supplied. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

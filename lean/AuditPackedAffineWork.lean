@@ -1,0 +1,11 @@
+import PackedAffineWork
+
+#print axioms Cryptopals.PackedAffineWork.basis_inner_visits
+#print axioms Cryptopals.PackedAffineWork.complete_visit_bound
+#print axioms Cryptopals.PackedAffineWork.preparation_and_rejection_visits
+#print axioms Cryptopals.PackedAffineWork.particular_visits
+#print axioms Cryptopals.PackedAffineWork.contradictory_constant
+#print axioms Cryptopals.PackedAffineWork.redundant_constant
+#print axioms Cryptopals.PackedAffineWork.empty_equations
+#print axioms Cryptopals.PackedAffineWork.inconsistent_duplicate
+#print axioms Cryptopals.PackedAffineWork.masked_affine_equation

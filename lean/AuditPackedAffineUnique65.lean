@@ -1,0 +1,11 @@
+import PackedAffineUnique65
+
+#print axioms Cryptopals.PackedAffineUnique65.matrix_order
+#print axioms Cryptopals.PackedAffineUnique65.matrix_count
+#print axioms Cryptopals.PackedAffineUnique65.equations_iff
+#print axioms Cryptopals.PackedAffineUnique65.unique_bounded_system
+#print axioms Cryptopals.PackedAffineUnique65.computed_unique
+#print axioms Cryptopals.PackedAffineUnique65.never_rejects
+#print axioms Cryptopals.PackedAffineUnique65.decoded_exact_integer
+#print axioms Cryptopals.PackedAffineUnique65.accepted_edits
+#print axioms Cryptopals.PackedAffineUnique65.computed_edits_unique

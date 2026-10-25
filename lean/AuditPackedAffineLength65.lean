@@ -1,0 +1,7 @@
+import PackedAffineLength65
+
+#print axioms Cryptopals.PackedAffineLength65.python_length_target
+#print axioms Cryptopals.PackedAffineLength65.csharp_length_target
+#print axioms Cryptopals.PackedAffineLength65.source_edit_blocks_agree
+#print axioms Cryptopals.PackedAffineLength65.edit_blocks_roundtrip
+#print axioms Cryptopals.PackedAffineLength65.computed_length_equations

@@ -1,0 +1,13 @@
+import PackedAffineComplete
+
+#print axioms Cryptopals.PackedAffineComplete.binary_representation
+#print axioms Cryptopals.PackedAffineComplete.pack_vector_bounded
+#print axioms Cryptopals.PackedAffineComplete.unpack_pack_vector
+#print axioms Cryptopals.PackedAffineComplete.solvable_iff_bounded_integer
+#print axioms Cryptopals.PackedAffineComplete.returns_some_iff_solvable
+#print axioms Cryptopals.PackedAffineComplete.basis_list_bounded
+#print axioms Cryptopals.PackedAffineComplete.basis_list_span
+#print axioms Cryptopals.PackedAffineComplete.xor_is_difference
+#print axioms Cryptopals.PackedAffineComplete.all_packed_solutions
+#print axioms Cryptopals.PackedAffineComplete.basis_list_count
+#print axioms Cryptopals.PackedAffineComplete.accepted_unique_of_unique_system

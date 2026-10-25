@@ -1,0 +1,13 @@
+import PackedAffineSolver
+
+#print axioms Cryptopals.PackedAffineSolver.zero_mask_iff
+#print axioms Cryptopals.PackedAffineSolver.bad_row_iff
+#print axioms Cryptopals.PackedAffineSolver.state_coefficients
+#print axioms Cryptopals.PackedAffineSolver.reject_iff_inconsistent
+#print axioms Cryptopals.PackedAffineSolver.reject_false_iff_consistent
+#print axioms Cryptopals.PackedAffineSolver.rejected_iff_no_solution
+#print axioms Cryptopals.PackedAffineSolver.accepted_value
+#print axioms Cryptopals.PackedAffineSolver.accepted_bounded
+#print axioms Cryptopals.PackedAffineSolver.accepted_solves
+#print axioms Cryptopals.PackedAffineSolver.accepted_solution_set
+#print axioms Cryptopals.PackedAffineSolver.contradiction_scan_work
