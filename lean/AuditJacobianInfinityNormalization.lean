@@ -1,0 +1,13 @@
+import JacobianInfinityNormalization
+
+#print axioms Cryptopals.JacobianInfinityNormalization.canonical_zero
+#print axioms Cryptopals.JacobianInfinityNormalization.canonical_finite
+#print axioms Cryptopals.JacobianInfinityNormalization.canonical_normal
+#print axioms Cryptopals.JacobianInfinityNormalization.normal_fixed
+#print axioms Cryptopals.JacobianInfinityNormalization.normalized_nonzero
+#print axioms Cryptopals.JacobianInfinityNormalization.double_z_nonzero
+#print axioms Cryptopals.JacobianInfinityNormalization.add_z_nonzero
+#print axioms Cryptopals.JacobianInfinityNormalization.double_normal
+#print axioms Cryptopals.JacobianInfinityNormalization.double_exact
+#print axioms Cryptopals.JacobianInfinityNormalization.add_normal
+#print axioms Cryptopals.JacobianInfinityNormalization.add_exact

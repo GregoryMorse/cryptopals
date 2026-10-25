@@ -141,6 +141,13 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "JacobianReductionModes",
+    "JacobianPrefixGroup",
+    "JacobianInfinityNormalization",
+    "JacobianScalarBits",
+    "JacobianScalarSource",
+    "JacobianScalarAPI",
+    "JacobianScalarWork",
     "P256CurveParameters",
     "IntegerJacobianScalar",
     "P256OrderPrime",
@@ -1412,7 +1419,11 @@ def main() -> None:
         "supplemented for the actual standard curve by a ten-node scalar-order "
         "Lucas proof, 32 exact generator blocks, Hasse/Lagrange cardinality "
         "and the proved annihilator of every curve point; its public theorem "
-        "therefore needs no supplied order/period premise. These remain "
+        "therefore needs no supplied order/period premise. The general reduced "
+        "Jacobian prefix APIs now cover arbitrary starting group points, exact "
+        "descending source bits, both fourth-power reduction choices, C# infinity "
+        "normalization, signed-input rejection iff, exact cross-language raw "
+        "coordinates and outer-loop double/add call counts. These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
         "The A2 arithmetic extension proves every canonical root occurs in "

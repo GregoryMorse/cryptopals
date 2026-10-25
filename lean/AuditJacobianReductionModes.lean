@@ -1,0 +1,5 @@
+import JacobianReductionModes
+
+#print axioms Cryptopals.JacobianReductionModes.slope_choice
+#print axioms Cryptopals.JacobianReductionModes.double_choice
+#print axioms Cryptopals.JacobianReductionModes.add_choice

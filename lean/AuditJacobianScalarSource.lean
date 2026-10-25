@@ -1,0 +1,15 @@
+import JacobianScalarSource
+
+#print axioms Cryptopals.JacobianScalarSource.step_true
+#print axioms Cryptopals.JacobianScalarSource.step_choice
+#print axioms Cryptopals.JacobianScalarSource.recursive_true
+#print axioms Cryptopals.JacobianScalarSource.source_compute
+#print axioms Cryptopals.JacobianScalarSource.source_canonical
+#print axioms Cryptopals.JacobianScalarSource.step_normal
+#print axioms Cryptopals.JacobianScalarSource.cpp_step_exact
+#print axioms Cryptopals.JacobianScalarSource.cpp_fold_exact
+#print axioms Cryptopals.JacobianScalarSource.cpp_source_exact
+#print axioms Cryptopals.JacobianScalarSource.source_group
+#print axioms Cryptopals.JacobianScalarSource.cpp_group
+#print axioms Cryptopals.JacobianScalarSource.source_zero_width
+#print axioms Cryptopals.JacobianScalarSource.cpp_zero_width
