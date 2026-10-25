@@ -4,7 +4,7 @@ Checkpoint: 2026-10-25. This quantitative extension of M13 adds **68 exact
 endpoints** in nine modules. It reuses the [83 functional affine
 endpoints](AFFINE_GROUP_ARITHMETIC.md). Every new source compiles without
 diagnostics on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes
-**2,670 exact endpoints** across **995 local modules**; all **1,002 pinned
+**2,702 exact endpoints** across **999 local modules**; all **1,006 pinned
 input hashes** match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new source/audit target
 and family query use `-M 2048`; retained dependency caps are unchanged.
@@ -116,9 +116,11 @@ actual points into the resource theorem.
 
 These are mathematical elementary bit-work charges. They do not assert
 native CPU time, memory allocation, or a particular bigint library's
-implementation complexity. The scalar-core projection excludes the API's
-point-membership checks; the unreduced curve-equation expression has a
-separate proved height bound that also assumes `abs(b) <= p`.
+implementation complexity. The original scalar-core projection excludes
+the API membership checks. The [32-endpoint signed-input extension](AFFINE_SIGNED_INPUTS.md)
+now bounds those checks and composes complete validated addition/scalar
+budgets. Both raw coefficient heights are explicit; arbitrary rejected
+coordinates retain their own comparison width.
 Compiler/ABI, packet/oracle execution and
 historical P-256 propagation remain separate obligations. None of those
 delegated parent rows closes from this quantitative receipt.

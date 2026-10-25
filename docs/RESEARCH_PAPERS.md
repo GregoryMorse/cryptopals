@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 2,670 exact endpoints across thirteen scoped mathematical tasks;
+records 2,702 exact endpoints across thirteen scoped mathematical tasks;
 it does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -3471,9 +3471,15 @@ and the signed scalar arithmetic-core polynomial projection. It includes
 the vertical sum/reduction, negative-point normalization and the final
 doubling. The field and raw-coefficient width conditions are explicit;
 the published field uses 128 bits. This is elementary mathematical bit
-work, not a native bigint-library timing claim or an API validation-cost
-theorem. No paper distribution hypothesis is needed for these deterministic
+work, not a native bigint-library timing claim; the API validation-cost
+extension is recorded below. No paper distribution hypothesis is needed for these deterministic
 results. See [the detailed cost model](AFFINE_ARITHMETIC_WORK.md).
+A further 32 exact endpoints close signed public-input rejection and API
+membership work, including the second negative-scalar guard. The full
+validated arithmetic budgets preserve the elementary polynomial bound;
+arbitrarily large rejected inputs retain their own width parameter.
+No new paper or distribution assumption is introduced. See
+[the precise signed-input proof map](AFFINE_SIGNED_INPUTS.md).
 The two `CVE-2017-8932` Wycheproof fixtures now check the correct
 signed-window P-256 output in both hosts. A pinned comparison of Go 1.8.1
 and 1.8.2 confirms the exact selector-only assembly patch and identical

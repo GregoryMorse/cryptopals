@@ -13,8 +13,8 @@ from those *audit listings*, not absent from the Lean sources. There are
 additional names into 115 batches and asks Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **2,670 exact endpoints**
-across **995 local source/audit modules**, with all **1002 pinned inputs**
+The current mathematics-first checkpoint passes **2,702 exact endpoints**
+across **999 local source/audit modules**, with all **1006 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -23,7 +23,9 @@ adds 83 for affine formulas, manual inverse completeness, signed scalar
 arithmetic, canonical coordinates and exact instrumented loop counts.
 Another 68 extend M13 with sharp integer growth and complete signed
 scalar arithmetic-core bit-work budgets in an explicit model; see
-[the quantitative proof map](AFFINE_ARITHMETIC_WORK.md). Only the standard
+[the quantitative proof map](AFFINE_ARITHMETIC_WORK.md). Another 32 close
+signed public-input rejection and complete API membership work; see
+[the signed-input map](AFFINE_SIGNED_INPUTS.md). Only the standard
 axioms occur; all new targets and the family queries use 2 GiB, preserving
 retained dependency settings. See [the exact receipt](benchmarks/mathematics-first-proofs.json)
 and [the scoped mathematical queue](MATHEMATICAL_GAPS.md). The separate

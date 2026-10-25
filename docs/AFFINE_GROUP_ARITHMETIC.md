@@ -4,8 +4,8 @@ Checkpoint: 2026-10-25. This is follow-on mathematical gate M13, extracted
 from mixed row 35's native curve-arithmetic boundary after the original
 twelve scoped mathematical tasks closed. It adds **83 exact endpoints**
 in nine modules. Every source compiles without diagnostics under Lean
-4.35.0-rc3 with `-M 2048`. The combined current-source audit passes **2,670 exact endpoints** across
-**995 local modules**, with all **1002 pinned input hashes** matching.
+4.35.0-rc3 with `-M 2048`. The combined current-source audit passes **2,702 exact endpoints** across
+**999 local modules**, with all **1006 pinned input hashes** matching.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Each new source
 and audit target and every family query use `-M 2048`; retained dependency
 caps are unchanged. See [the exact M13 receipt](benchmarks/affine-group-arithmetic-proofs.json).
@@ -58,7 +58,10 @@ bounds the Euclidean coefficients and temporaries sharply, proves cubic
 inverse bit work, bounds unreduced affine operands and composes the signed
 scalar arithmetic-core polynomial budget. It includes vertical-test
 normalization and the final doubling, in an explicit elementary work
-model. The API point-membership checks and native CPU/ABI remain separate.
+model. The [32-endpoint signed-input extension](AFFINE_SIGNED_INPUTS.md)
+now proves exact rejection for arbitrary signed raw coordinates and
+bounds the API membership checks too, including the negative recursive
+guard. Native CPU/ABI remains separate.
 
 ## Host arithmetic checks and correction
 

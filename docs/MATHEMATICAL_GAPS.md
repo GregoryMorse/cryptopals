@@ -22,6 +22,12 @@ have an explicit cubic bit-work budget. Unreduced affine operands fit
 `O(scalarBits*fieldBits^3 + scalarBits^2)` projection, including vertical
 normalization, both signs and the final doubling. The published field
 is instantiated at 128 bits. See [the exact model and proof map](AFFINE_ARITHMETIC_WORK.md).
+A final **32-endpoint extension** closes the signed public-input and API
+validation-cost boundaries: negative, oversized and off-curve inputs
+are rejected before both scalar signs and zero; the negative recursive
+guard is included. Complete validated addition/scalar work is bounded,
+with a separate width for arbitrarily large rejected coordinates. See
+[the signed-input proof map](AFFINE_SIGNED_INPUTS.md).
 
 The earlier M11/M12 gates add **177 exact audited endpoints**: 122 for M11's
 configured bounded tables, coordinate scans and complete manual canonical
@@ -97,7 +103,7 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-by-128 binary affine system and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | **Closed for this mathematical endpoint.** The 115 audited endpoints prove literal input packing/filtering, the full computed controller and original rank, rejection iff unsatisfiable, actual particular/kernel extraction and the complete bounded-integer XOR solution set. The full 2,176-bit instance accepts every target and returns its unique computed integer and exact words, connected to both manual byte-block routes and old/new byte-length equations. Finite work and all degenerate dimensions are included. See [the proof map](AFFINE_SOLVER_LOOPS.md). |
 | M11: coordinate search and bounded group tables | Mathematical part of 35 | Identify the source-shaped coordinate/root and bounded table computations with their exact finite specifications and published 32-bit group interval. | **Closed for this mathematical endpoint.** The 122 exact audited endpoints cover actual paired/split point walks, first-insert duplicates, arbitrary hash collisions, insertion room, computed doubling capacity/manual width, exact bounded-search results and rejection, counted worst-case probes, source coordinate cursor, injective keys, complete manual nonresidue/root totality and canonical point lift. The published base covers every 32-bit interval without a supplied table or capacity certificate. See [the proof map](BOUNDED_GROUP_TABLES.md). Native curve arithmetic, fault predicates and oracle interpretation remain delegated. |
 | M12: historical integer arithmetic | Mathematical part of 37 | Identify the actual source masking/wrapping, limb/carry loops and layout with the proved noncanonical subtraction interval, including all boundaries. | **Closed for this mathematical endpoint.** The 55 exact audited endpoints connect signed Python masks and C# wrapping/borrow/carry arithmetic, arbitrary-length ordered word loops, shift/mask split and indexed join, computed prime words and both complete four-word output routes. All three canonical-operand branches, equality, the exact threshold, field residue, bounded output and exactly eight word visits are covered. See [the proof map](LIMB_ARITHMETIC_LOOPS.md). Historical binary/point-formula refinement and adaptive recovery remain delegated. |
-| M13: explicit affine group arithmetic | Additional mathematical part of 35 | Prove actual affine formulas, manual Euclid denominators, signed binary scaling and canonical integer-coordinate guards, independently of the host compiler/runtime. | **Closed for this mathematical endpoint.** The 83 exact audited endpoints identify all identity/vertical/tangent/secant branches with the actual group law and derive denominator success. Complete natural/signed scaling preserves valid reached points; instrumented execution takes exactly scalar.size rounds and at most twice that many group calls, including the final doubling. Canonical coordinate arithmetic and the source membership guard supply all mathematical input hypotheses on nonsingular prime-field curves. Python/C# also now reject noncanonical inputs before negative-scalar normalization, with exhaustive small-curve arithmetic checks. See [the proof map](AFFINE_GROUP_ARITHMETIC.md). **An additional 68 quantitative endpoints** prove sharp Euclid coefficient/temporary bounds, complete source traces, cubic inverse bit work, unreduced affine operand widths and the signed scalar arithmetic-core polynomial budget. The vertical test, both signs and the last doubling are charged. See [the cost model](AFFINE_ARITHMETIC_WORK.md). Native CPU time/ABI, API point-membership cost, historical propagation, SHA and protocol composition remain delegated. |
+| M13: explicit affine group arithmetic | Additional mathematical part of 35 | Prove actual affine formulas, manual Euclid denominators, signed binary scaling and canonical integer-coordinate guards, independently of the host compiler/runtime. | **Closed for this mathematical endpoint.** The 83 exact audited endpoints identify all identity/vertical/tangent/secant branches with the actual group law and derive denominator success. Complete natural/signed scaling preserves valid reached points; instrumented execution takes exactly scalar.size rounds and at most twice that many group calls, including the final doubling. Canonical coordinate arithmetic and the source membership guard supply all mathematical input hypotheses on nonsingular prime-field curves. Python/C# also now reject noncanonical inputs before negative-scalar normalization, with exhaustive small-curve arithmetic checks. See [the proof map](AFFINE_GROUP_ARITHMETIC.md). **An additional 68 quantitative endpoints** prove sharp Euclid coefficient/temporary bounds, complete source traces, cubic inverse bit work, unreduced affine operand widths and the signed scalar arithmetic-core polynomial budget. The vertical test, both signs and the last doubling are charged. See [the cost model](AFFINE_ARITHMETIC_WORK.md). **A further 32 endpoints** cover signed raw inputs, rejection before both scalar signs and zero, the negative recursive guard, and complete validated addition/scalar work, including arbitrary rejected-input widths. See [the signed-input map](AFFINE_SIGNED_INPUTS.md). Native CPU time/ABI, historical propagation, SHA and protocol composition remain delegated. |
 
 M06.3b.1 and M06.3b.2 are closed. The complete schedule has 9,966
 rounds, 106,380 decisions, 95,956 zero decisions and 4,993 swaps, emitting
@@ -203,8 +209,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **995-local-module**
-freshness check and **2,670-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **999-local-module**
+freshness check and **2,702-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -232,8 +238,10 @@ input guards and exact instrumented scalar-loop counts.
 Another **68** extend M13 with sharp Euclid growth, complete quotient/product
 source execution, cubic inverse bit work, unreduced affine expression
 widths and the complete signed scalar arithmetic-core cost projection.
+A further **32** cover signed public inputs, exact rejection, the negative
+recursive guard and complete API validation work.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1002 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1006 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three

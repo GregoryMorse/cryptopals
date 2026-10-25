@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T03:57:36.775447+00:00",
+  "recordedAtUtc": "2026-10-25T04:18:09.213021+00:00",
   "passed": true,
   "status": "M13-mathematical-endpoint-closed",
   "theorems": 83,
@@ -101,8 +101,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 2670,
-  "localDependencyModules": 995,
+  "combinedMathematicalEndpoints": 2702,
+  "localDependencyModules": 999,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -231,6 +231,8 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "AffineSignedValidation",
+        "AffineMembershipWork",
         "EuclidCoefficientInvariant",
         "EuclidInverseTrace",
         "EuclidInverseWork",
@@ -283,10 +285,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 1518,
+      "theorems": 1550,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d751d8eec4f49c6c7a85d0dc58849c330956671f7bcde37e5b82980c736ee2ac"
+      "querySourceSha256": "22dcd2cd7cabfc337eeebcfe580702f10f45092b9e35e78ca8c5205cd3ab7532"
     },
     {
       "name": "NumericalLll",
@@ -1959,10 +1961,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "890b378684c28de2e7097a99191431df4344cff76eab1e116d1098504a58edc6",
+    "lean/lakefile.toml": "57ebd3cd2d982aa31a8430c8c6a905a764345d68612c392b05c6f23c701a2c48",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "5d669da31c785490823bbf7ce1c1ede52a22d8df1747d644cd2c9d068bf082bb",
+    "scripts/check_mathematical_proofs.py": "e583d151d232c0ec3e8387fe90323c1c6fbb011e895bcf2e445abdbaf96ba158",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
