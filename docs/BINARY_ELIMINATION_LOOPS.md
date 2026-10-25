@@ -180,9 +180,8 @@ cryptographic distribution or protocol-success assumption. M08's complete
 subset-XOR fallback remains available separately.
 
 The eight new sources compile without diagnostics under `-M 2048`. The
-combined audit passes 2,227 exact endpoints across 873 local modules;
-all 880 current input hashes match. Only `propext`, `Quot.sound` and
+combined audit passes 2,342 exact endpoints across 901 local modules;
+all 908 current input hashes match. Only `propext`, `Quot.sound` and
 `Classical.choice` occur. Each new target and family query uses `-M 2048`.
-The next mathematical task is M10: affine right-hand sides,
-inconsistency detection, actual particular-vector construction and the
-complete affine solution set.
+M10 is also closed; see [the complete affine solver map](AFFINE_SOLVER_LOOPS.md).
+Next is M11: bounded coordinate/group-table mathematics.

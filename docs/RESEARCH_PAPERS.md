@@ -3278,9 +3278,22 @@ and has the original span/rank, and the full scan uses at most
 inputs in order; their original signatures are independent and span its
 reduced dictionary. Sufficient rank yields exactly the requested count,
 including seventeen. This closes mathematical M09 with 371 endpoints;
-native runtime and protocol composition remain delegated. Next is the
-affine solver's consistency/rejection and particular-vector mathematics.
+native runtime and protocol composition remain delegated.
 See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
+
+The affine mathematical gate, M10, is now closed too: 115 exact endpoints
+prove actual augmentation/filtering, the complete coefficient-only pivot
+controller, exact original rank, rejection iff unsatisfiable, actual
+particular/kernel extraction and every bounded packed integer solution.
+The computed 17-by-128 instance accepts every target and returns its unique
+2,176-bit integer using the existing Moore/full-rank theorem. Exact
+selected-bit decoding returns the unique seventeen words; both manual
+byte-reversal block routes decode back to those words, and the actual
+old/new byte-length/chunk loops supply their affine target. Polynomial
+loop visits and zero, empty, contradictory and redundant systems are
+covered. No successful output or rank certificate is supplied. Packet
+fixtures, authentication decisions, fallback and cryptographic recovery
+remain delegated. See [the full affine loop map](AFFINE_SOLVER_LOOPS.md).
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query
 trace, giving a same-victim cap of 16,646,020. The remaining source trace
