@@ -141,6 +141,21 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256TableAlgebra",
+    "P256TableMachine",
+    "P256TableProgram",
+    "P256TableSource",
+    "P256TableRaw",
+    "P256TableLayout",
+    "P256TableOrder",
+    "JacobianRepresentedDomain",
+    "P256TableRange",
+    "P256TableGroupStep",
+    "P256TableGroup",
+    "P256TableArray",
+    "P256TableArrayBounds",
+    "P256TableWork",
+    "P256TableComplete",
     "P256MulRegisterFrame",
     "P256MixedSchedule",
     "P256MixedAlgebra",
@@ -1260,7 +1275,22 @@ def main() -> None:
         "the exact mixed geometric-domain iff exposes infinity/equality "
         "failures. The actual group theorem includes both signs and every "
         "selection branch, and needs range/geometric premises only when "
-        "that branch publishes the arithmetic result. Scalar "
+        "that branch publishes the arithmetic result. The exact computed "
+        "sixteen-point table now includes all 31 original caller steps, "
+        "eight doubles, seven full additions and sixteen twelve-word "
+        "stores. Every raw register, table and actual 192-word Array "
+        "prefix is bounded. The array program refines the complete "
+        "unknown-slot machine; all stores preserve other rows and their "
+        "internal word prefixes. Literal-word and raw integer tables "
+        "agree at all sixteen entries on arbitrary bounded inputs. All "
+        "fifteen calls have computed range checks, totaling 129 primitive "
+        "gates. The group theorem derives every full-add geometric "
+        "condition from the input being identity or having order at "
+        "least fifteen, including infinite order. The exact source array "
+        "then represents P through 16P; its concrete field uses the "
+        "existing Lucas prime certificate. The cost is 30147 expanded "
+        "point-program instructions and 192 caller word copies in the "
+        "stated model. Literal table lookup and complete scalar "
         "windows and native compiler/ABI "
         "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "

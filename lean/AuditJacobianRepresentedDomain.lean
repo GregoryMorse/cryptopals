@@ -1,0 +1,5 @@
+import JacobianRepresentedDomain
+
+#print axioms Cryptopals.JacobianRepresentedDomain.infinity_iff_zero
+#print axioms Cryptopals.JacobianRepresentedDomain.equal_cross_implies_equal
+#print axioms Cryptopals.JacobianRepresentedDomain.nonzero_distinct_domain

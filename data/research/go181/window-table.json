@@ -1,0 +1,269 @@
+{
+  "source": "data/research/go181/p256_amd64.go",
+  "sourceSha256": "3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068",
+  "license": "data/research/go181/LICENSE",
+  "steps": [
+    {
+      "sourceLine": 470,
+      "sourceText": "p.p256StorePoint(&precomp, 0)",
+      "kind": "store",
+      "register": 0,
+      "slot": 0
+    },
+    {
+      "sourceLine": 472,
+      "sourceText": "p256PointDoubleAsm(t0.xyz[:], p.xyz[:])",
+      "kind": "double",
+      "destination": 1,
+      "left": 0,
+      "multiple": 2
+    },
+    {
+      "sourceLine": 473,
+      "sourceText": "p256PointDoubleAsm(t1.xyz[:], t0.xyz[:])",
+      "kind": "double",
+      "destination": 2,
+      "left": 1,
+      "multiple": 4
+    },
+    {
+      "sourceLine": 474,
+      "sourceText": "p256PointDoubleAsm(t2.xyz[:], t1.xyz[:])",
+      "kind": "double",
+      "destination": 3,
+      "left": 2,
+      "multiple": 8
+    },
+    {
+      "sourceLine": 475,
+      "sourceText": "p256PointDoubleAsm(t3.xyz[:], t2.xyz[:])",
+      "kind": "double",
+      "destination": 4,
+      "left": 3,
+      "multiple": 16
+    },
+    {
+      "sourceLine": 476,
+      "sourceText": "t0.p256StorePoint(&precomp, 1)",
+      "kind": "store",
+      "register": 1,
+      "slot": 1
+    },
+    {
+      "sourceLine": 477,
+      "sourceText": "t1.p256StorePoint(&precomp, 3)",
+      "kind": "store",
+      "register": 2,
+      "slot": 3
+    },
+    {
+      "sourceLine": 478,
+      "sourceText": "t2.p256StorePoint(&precomp, 7)",
+      "kind": "store",
+      "register": 3,
+      "slot": 7
+    },
+    {
+      "sourceLine": 479,
+      "sourceText": "t3.p256StorePoint(&precomp, 15)",
+      "kind": "store",
+      "register": 4,
+      "slot": 15
+    },
+    {
+      "sourceLine": 481,
+      "sourceText": "p256PointAddAsm(t0.xyz[:], t0.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 1,
+      "left": 1,
+      "multiple": 3,
+      "right": 0
+    },
+    {
+      "sourceLine": 482,
+      "sourceText": "p256PointAddAsm(t1.xyz[:], t1.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 2,
+      "left": 2,
+      "multiple": 5,
+      "right": 0
+    },
+    {
+      "sourceLine": 483,
+      "sourceText": "p256PointAddAsm(t2.xyz[:], t2.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 3,
+      "left": 3,
+      "multiple": 9,
+      "right": 0
+    },
+    {
+      "sourceLine": 484,
+      "sourceText": "t0.p256StorePoint(&precomp, 2)",
+      "kind": "store",
+      "register": 1,
+      "slot": 2
+    },
+    {
+      "sourceLine": 485,
+      "sourceText": "t1.p256StorePoint(&precomp, 4)",
+      "kind": "store",
+      "register": 2,
+      "slot": 4
+    },
+    {
+      "sourceLine": 486,
+      "sourceText": "t2.p256StorePoint(&precomp, 8)",
+      "kind": "store",
+      "register": 3,
+      "slot": 8
+    },
+    {
+      "sourceLine": 488,
+      "sourceText": "p256PointDoubleAsm(t0.xyz[:], t0.xyz[:])",
+      "kind": "double",
+      "destination": 1,
+      "left": 1,
+      "multiple": 6
+    },
+    {
+      "sourceLine": 489,
+      "sourceText": "p256PointDoubleAsm(t1.xyz[:], t1.xyz[:])",
+      "kind": "double",
+      "destination": 2,
+      "left": 2,
+      "multiple": 10
+    },
+    {
+      "sourceLine": 490,
+      "sourceText": "t0.p256StorePoint(&precomp, 5)",
+      "kind": "store",
+      "register": 1,
+      "slot": 5
+    },
+    {
+      "sourceLine": 491,
+      "sourceText": "t1.p256StorePoint(&precomp, 9)",
+      "kind": "store",
+      "register": 2,
+      "slot": 9
+    },
+    {
+      "sourceLine": 493,
+      "sourceText": "p256PointAddAsm(t2.xyz[:], t0.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 3,
+      "left": 1,
+      "multiple": 7,
+      "right": 0
+    },
+    {
+      "sourceLine": 494,
+      "sourceText": "p256PointAddAsm(t1.xyz[:], t1.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 2,
+      "left": 2,
+      "multiple": 11,
+      "right": 0
+    },
+    {
+      "sourceLine": 495,
+      "sourceText": "t2.p256StorePoint(&precomp, 6)",
+      "kind": "store",
+      "register": 3,
+      "slot": 6
+    },
+    {
+      "sourceLine": 496,
+      "sourceText": "t1.p256StorePoint(&precomp, 10)",
+      "kind": "store",
+      "register": 2,
+      "slot": 10
+    },
+    {
+      "sourceLine": 498,
+      "sourceText": "p256PointDoubleAsm(t0.xyz[:], t0.xyz[:])",
+      "kind": "double",
+      "destination": 1,
+      "left": 1,
+      "multiple": 12
+    },
+    {
+      "sourceLine": 499,
+      "sourceText": "p256PointDoubleAsm(t2.xyz[:], t2.xyz[:])",
+      "kind": "double",
+      "destination": 3,
+      "left": 3,
+      "multiple": 14
+    },
+    {
+      "sourceLine": 500,
+      "sourceText": "t0.p256StorePoint(&precomp, 11)",
+      "kind": "store",
+      "register": 1,
+      "slot": 11
+    },
+    {
+      "sourceLine": 501,
+      "sourceText": "t2.p256StorePoint(&precomp, 13)",
+      "kind": "store",
+      "register": 3,
+      "slot": 13
+    },
+    {
+      "sourceLine": 503,
+      "sourceText": "p256PointAddAsm(t0.xyz[:], t0.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 1,
+      "left": 1,
+      "multiple": 13,
+      "right": 0
+    },
+    {
+      "sourceLine": 504,
+      "sourceText": "p256PointAddAsm(t2.xyz[:], t2.xyz[:], p.xyz[:])",
+      "kind": "add",
+      "destination": 3,
+      "left": 3,
+      "multiple": 15,
+      "right": 0
+    },
+    {
+      "sourceLine": 505,
+      "sourceText": "t0.p256StorePoint(&precomp, 12)",
+      "kind": "store",
+      "register": 1,
+      "slot": 12
+    },
+    {
+      "sourceLine": 506,
+      "sourceText": "t2.p256StorePoint(&precomp, 14)",
+      "kind": "store",
+      "register": 3,
+      "slot": 14
+    }
+  ],
+  "storeOrder": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    3,
+    5,
+    9,
+    6,
+    10,
+    7,
+    11,
+    12,
+    14,
+    13,
+    15
+  ],
+  "doubles": 8,
+  "additions": 7,
+  "pointStores": 16,
+  "wordsPerPoint": 12,
+  "tableWords": 192
+}

@@ -1,9 +1,9 @@
 {
-  "recordedAtUtc": "2026-10-25T17:02:48.721343+00:00",
+  "recordedAtUtc": "2026-10-25T18:24:47.795985+00:00",
   "passed": true,
   "scope": "Pure complete point-doubling arithmetic and dataflow; no native ABI or protocol execution.",
   "sourceSha256": {
-    ".gitattributes": "77f88c26738623675283aa4b001d297e443e9290ce7d4909db688a209c20a85b",
+    ".gitattributes": "2f1dd081e6a0ac0619479a851504c770e5626ba2a89fb0ff2d8067400df1a00f",
     "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
     "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
     "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
