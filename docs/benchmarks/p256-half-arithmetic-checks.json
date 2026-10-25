@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T19:22:58.002988+00:00",
+  "recordedAtUtc": "2026-10-25T20:25:12.885150+00:00",
   "passed": true,
   "scope": "Pure conditional-halving word/integer arithmetic; no point or protocol execution.",
   "sourceSha256": {
@@ -10,7 +10,7 @@
     "Python/Set8/p256_montgomery.py": "491ba3b9a8ca172e57cd63a7aff37f39198cc961fc7e50694d9844208c0f8d54",
     "scripts/generate_p256_half_program.py": "9fc66b4ef93f4eb397f4beaf92bb747cf1b310bf5004e214af72bae37af26c2a",
     "scripts/check_p256_half_arithmetic.py": "080e4d02a2eccc8427ee13eeed1b8e2c9767902d40b6cdd1ec98b53c77bad488",
-    ".gitattributes": "4f2eab781717c3069a11351d9ed07769acfb410d07510da05a0b9c42cb21ac22"
+    ".gitattributes": "385dab0c7fa9de959c96710c068f650db7d6c3fb1d933a33b01d9ed9c47e6445"
   },
   "programInstructions": 20,
   "totalProgramExecutions": 1799,
