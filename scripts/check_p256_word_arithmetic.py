@@ -1,7 +1,8 @@
 """Compare pinned word schedules with unwrapped integer arithmetic only.
 
 This is deterministic regression evidence, separate from the Lean proofs
-of the normalized mathematical algorithm and the still-open literal bridge.
+of the normalized algorithm and literal internal multiplier. Optimized-square
+and public/interleaved literal bridges remain open.
 No historical binary, point formula, protocol or recovery routine executes.
 """
 
@@ -15,6 +16,7 @@ from hashlib import sha256
 from itertools import product
 
 from _common import ROOT, entrypoint
+from generate_p256_internal_mul_lean import render
 from generate_p256_word_programs import SOURCE_HASH, extract
 
 SOURCES = (
@@ -25,6 +27,8 @@ SOURCES = (
     "Python/Set8/p256_montgomery.py",
     "scripts/generate_p256_word_programs.py",
     "scripts/check_p256_word_arithmetic.py",
+    "scripts/generate_p256_internal_mul_lean.py",
+    "lean/P256InternalMulProgram.lean",
 )
 
 
@@ -43,6 +47,9 @@ def main() -> None:
     assert (
         extract((ROOT / SOURCES[1]).read_text(encoding="utf-8")) == manifest["programs"]
     )
+    assert (ROOT / "lean/P256InternalMulProgram.lean").read_text(
+        encoding="utf-8"
+    ) == render()
     prime, bound = words.PRIME, words.LIMB_MODULUS
     gap = bound - prime
     quotient = bound // gap

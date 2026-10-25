@@ -1,0 +1,7 @@
+import P256InternalMulProduct
+
+#print axioms Cryptopals.P256InternalMulProduct.prefix_count
+#print axioms Cryptopals.P256InternalMulProduct.source_refines
+#print axioms Cryptopals.P256InternalMulProduct.four_row_values
+#print axioms Cryptopals.P256InternalMulProduct.normalized_contract
+#print axioms Cryptopals.P256InternalMulProduct.literal_product_contract

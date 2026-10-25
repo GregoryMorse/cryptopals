@@ -1,0 +1,5 @@
+import P256InternalMulReduction
+
+#print axioms Cryptopals.P256InternalMulReduction.instruction_count
+#print axioms Cryptopals.P256InternalMulReduction.four_steps
+#print axioms Cryptopals.P256InternalMulReduction.source_contract

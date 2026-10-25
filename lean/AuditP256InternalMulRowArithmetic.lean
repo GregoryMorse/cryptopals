@@ -1,0 +1,11 @@
+import P256InternalMulRowArithmetic
+
+#print axioms Cryptopals.P256InternalMulRowArithmetic.four_cells
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row4_contract
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row0_contract
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row1_as_row4
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row2_as_row4
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row3_as_row4
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row1_contract
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row2_contract
+#print axioms Cryptopals.P256InternalMulRowArithmetic.row3_contract

@@ -1,0 +1,15 @@
+import P256InternalMulCorrect
+
+#print axioms Cryptopals.P256InternalMulCorrect.program_partition
+#print axioms Cryptopals.P256InternalMulCorrect.source_contract
+#print axioms Cryptopals.P256InternalMulCorrect.input_views
+#print axioms Cryptopals.P256InternalMulCorrect.multiply_contract
+#print axioms Cryptopals.P256InternalMulCorrect.multiply_eq_manual
+#print axioms Cryptopals.P256InternalMulCorrect.canonical_output
+#print axioms Cryptopals.P256InternalMulCorrect.raw_residue
+#print axioms Cryptopals.P256InternalMulCorrect.source_operands_checked
+#print axioms Cryptopals.P256InternalMulCorrect.initial_bound
+#print axioms Cryptopals.P256InternalMulCorrect.every_prefix_bounded
+#print axioms Cryptopals.P256InternalMulCorrect.multiply_prefix_bounded
+#print axioms Cryptopals.P256InternalMulCorrect.raw_canonical_iff
+#print axioms Cryptopals.P256InternalMulCorrect.literal_boundary_noncanonical

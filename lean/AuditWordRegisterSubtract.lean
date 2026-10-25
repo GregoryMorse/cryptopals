@@ -1,0 +1,7 @@
+import WordRegisterSubtract
+
+#print axioms Cryptopals.WordRegisterSubtract.sub_instruction
+#print axioms Cryptopals.WordRegisterSubtract.sbb_instruction
+#print axioms Cryptopals.WordRegisterSubtract.cmov_instruction
+#print axioms Cryptopals.WordRegisterSubtract.mov_instruction
+#print axioms Cryptopals.WordRegisterSubtract.words_ite

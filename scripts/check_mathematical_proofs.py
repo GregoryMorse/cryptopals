@@ -141,6 +141,20 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "WordRegisterMachine",
+    "WordRegisterMac",
+    "P256InternalMulProgram",
+    "P256InternalMulRows",
+    "P256InternalMulRowArithmetic",
+    "P256InternalMulProduct",
+    "WordRegisterFold",
+    "WordRegisterFrame",
+    "P256InternalMulFolds",
+    "WordRegisterSubtract",
+    "P256InternalMulTail",
+    "P256InternalMulReduction",
+    "WordRegisterBounds",
+    "P256InternalMulCorrect",
     "WordMultiplyAccumulate",
     "WordSchoolbookProduct",
     "WordMontgomeryReduction",
@@ -1063,9 +1077,14 @@ def main() -> None:
         "correction digits, raw and canonical bounds, low/high rearrangement, "
         "extended-word subtraction/restore, concrete four-fold P-256 reduction "
         "and the complete normalized manual product and decoder. A closed raw "
-        "counterexample proves noncanonical output is possible. Literal optimized "
-        "and interleaved instruction refinement and point/window composition remain "
-        "outside this arithmetic-model result. "
+        "counterexample proves noncanonical output is possible. All 156 literal "
+        "internal-multiplier instructions now refine that complete manual model, "
+        "including every product row, rotating fold, preserved final carry, "
+        "high-half ADC and fifth-word subtraction/restore. Every instruction "
+        "prefix preserves word and carry/borrow bounds on checked operands; "
+        "the complete program and all partitions are explicit checked data. "
+        "Literal optimized-square/public-interleaved refinement, point/window "
+        "composition and native compiler/ABI claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "
