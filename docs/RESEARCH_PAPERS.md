@@ -3271,9 +3271,16 @@ and packed OR-vector extraction, the complete independent original kernel,
 exact integer provenance replay and finite-array certificate checks. The
 checker is sound for kernel and rank; the generated arrays and their
 shape/range guards accept on bounded unsigned input. Empty/full kernels are
-covered. Only the highest-pivot helper remains in M09. See
-[the precise loop map](BINARY_ELIMINATION_LOOPS.md).
-Native runtime/protocol composition remains delegated.
+covered. Another 83 endpoints close the highest-pivot helper: the actual
+unfuelled XOR loop terminates, the computed descending output is independent
+and has the original span/rank, and the full scan uses at most
+`inputCount * width` XORs. The paired fast selector retains original labelled
+inputs in order; their original signatures are independent and span its
+reduced dictionary. Sufficient rank yields exactly the requested count,
+including seventeen. This closes mathematical M09 with 371 endpoints;
+native runtime and protocol composition remain delegated. Next is the
+affine solver's consistency/rejection and particular-vector mathematics.
+See [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
 [`GCM65QueryBudget`](../lean/GCM65QueryBudget.lean) adds the two
 Challenge 65 authentication calls to the conditional Challenge 64 query
 trace, giving a same-victim cap of 16,646,020. The remaining source trace

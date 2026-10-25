@@ -7,15 +7,16 @@ workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-Eight of the twelve mathematical tasks are closed in their stated domains;
-four remain. The current subgate is **M09.5: highest-pivot helper**.
-M09.1–M09.4 are closed with 288 audited endpoints. The complete packed
-controller and actual free-column/OR-vector extraction derive the original
-rank and a complete independent kernel basis. Generated bounded provenance
-replays as exact integers. The finite-array mathematical checker is sound
-for the kernel and rank, and the actual generated data and exported
-shape/range guards accept. Empty/full kernels and zero dimensions are
-included. Only M09.5 remains in M09. See
+Nine of the twelve mathematical tasks are closed in their stated domains;
+three remain. The current task is **M10: affine solving and length equations**.
+M09 is closed with 371 audited endpoints. The complete packed controller,
+actual kernel extraction and generated certificate are proved. Another
+83 endpoints close the highest-pivot dictionary: unfuelled termination,
+exact original span/rank, independent descending output and finite XOR
+work. The paired fast selector retains original labelled inputs in order;
+their original signatures are independent and span the reduced table.
+Sufficient input rank yields exactly the requested count, including
+seventeen. Empty inputs and zero dimensions are included. See
 [the precise loop map](BINARY_ELIMINATION_LOOPS.md).
 M08 is closed with 34 new exact endpoints: independence of the actual first
 17 returned vectors implies injectivity of their exact packed signatures;
@@ -44,7 +45,7 @@ integer saturation and axis-shift arithmetic are also proved. No theorem
 asserts arbitrary-data exposure or a fresh cryptographic sampling law.
 See [the complete numerical and domain proof map](LLL_BOUNDED_CERTIFICATE.md).
 
-Next, in order: binary elimination/kernel bases; affine solving; bounded
+Next, in order: affine solving; bounded
 group tables; historical integer arithmetic. The table below states the
 endpoint and delegation boundary. The mixed parent queue's 26 open rows are unchanged by this
 mathematics-only closure.
@@ -69,8 +70,8 @@ an unproved host-to-model bridge is not described as missing group theory.
 | M06: lattice reduction and extraction | 25–26 | Prove integer row updates preserve the lattice, connect every reduction decision to the certified replay, and give a precise sufficient domain for wider readout. | **Closed for the stated mathematics.** The actual source has proved initialization, invariants, totality, degree-eleven elementary bit work and quantitative quality. All 9,966 published rounds and 106,380 decisions are kernel checked, giving the exact 15,417-operation receipt, output matrix and row-one target. General finite orthogonal separation implies exact oriented modular readout, with both signs and canonical representatives; prefix isolation/saturation and arbitrary integer axis shifts are proved too. The fixed target uses its exact certificate because its first-vector direction gap is false. No arbitrary-data or cryptographic sampling success law is asserted. See [the precise domain](LLL_BOUNDED_CERTIFICATE.md). |
 | M07: finite-field polynomial factorization | 27 | Prove square-free, cached distinct-degree, equal-degree and trace-basis loops preserve their polynomial product/root invariants, multiplicities, first-match choices and finite termination. | **Closed for this mathematical endpoint.** The 382 audited endpoints cover the actual manual cached DDF/EDF/Yun route, exact division and complete deterministic scans, indexed roots and inseparable recursion, public trim/monic/scalar normalization and zero/constant branches, stable numeric/32-digit-hex order, exact unique multiplicities, manual prime-degree factorization and cached Rabin iff irreducible, and the sound accepting source postcondition checker. Every nonzero raw coefficient list receives an exact certified irreducible factorization. See [the complete proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md). |
 | M08: packed linear independence and selected windows | 29 | Convert independence of the 17 selected binary vectors into injectivity of their exact integer-packed signature. Connect the selected window to the finite nonzero Gray enumeration and its 131,071-step bound. | **Closed for this mathematical endpoint.** Thirty-four exact endpoints compose the paired selector's actual first 17 vectors, arbitrary-width packed binary signatures, indexed independence, integer injectivity and the bounded running XOR accumulator. A complete kernel-basis certificate supplies the size guard; any 16-bit linear constraint has a nonzero distinguishable selected combination by index 131,071. No public-signature identity-minor or scan-success premise is assumed. See [the proof map](PACKED_BINARY_WINDOWS.md). |
-| M09: binary row reduction and nullspaces | 30 | Prove the row-generation and elimination computations preserve their specified binary maps and row space, returning a complete kernel basis. Dimensions are parameters, with ranks 1–128 and widths 128/2,176 as instances. | **Partial: M09.1–M09.4 closed.** The 288 exact endpoints cover the complete packed controller/input preparation, exact original rank/provenance, actual nonpivot scan and OR-vector loop, full independent kernel basis, executable finite-array checker soundness and generated shape/value acceptance. Empty/full kernels and finite work are included. Next: M09.5 highest-pivot helper. See [the loop map](BINARY_ELIMINATION_LOOPS.md). |
-| M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-equation affine solver and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
+| M09: binary row reduction and nullspaces | 30 | Prove the row-generation and elimination computations preserve their specified binary maps and row space, returning a complete kernel basis. Dimensions are parameters, with ranks 1–128 and widths 128/2,176 as instances. | **Closed for this mathematical endpoint.** The 371 exact endpoints cover the complete packed controller, input preparation, original rank/provenance, actual complete kernel extraction and generated certificate checks, plus total highest-pivot reduction, independent descending output, exact span/rank and finite work. The fast selector keeps independent original signatures in input order and reaches its requested count when the original rank suffices. Empty inputs and zero dimensions are included. See [the loop map](BINARY_ELIMINATION_LOOPS.md). |
+| M10: affine linear solver and length equations | 33 | Connect the source-shaped 17-by-128 binary affine system and packed edits to the proved unique 2,176-bit solution, with both consistency and rejection branches. | Open loop composition. The abstract and packed full-rank, byte-length and GHASH-difference mathematics is already proved. |
 | M11: coordinate search and bounded group tables | Mathematical part of 35 | Reuse the finite coordinate enumeration and group-search lemmas to identify the source-shaped bounded table computation with its existing fixed-fixture and 32-bit-domain mathematical completion theorem. | Open refinement. Fault predicates and oracle interpretation are delegated. |
 | M12: historical integer arithmetic | Mathematical part of 37 | Identify the isolated limb/carry computation with the proved noncanonical subtraction interval, including all boundary cases. | Mathematical interval theorem exists; literal arithmetic-loop correspondence is open. The historical fault implementation and adaptive recovery are delegated. |
 
@@ -87,7 +88,7 @@ rows. A task closes only after its Lean source compiles, its exact theorem
 names pass an axiom audit, and its scope is recorded. Use the pinned Lean
 4.35.0-rc3 toolchain and a 2,048 MiB compiler ceiling where feasible.
 
-## Next task: M09 in bounded subgates
+## Closed M09 subgates
 
 M09 is ordinary binary linear algebra. Reuse the existing row-operation,
 RREF/free-vector and complete-kernel certificate theorems. Each subgate
@@ -99,14 +100,26 @@ ends with compiled exact endpoints and a recorded axiom audit.
 | **M09.2 closed (70 endpoints)** | Pivot search and elimination sweep | The first qualifying row is selected exactly; the swap and conditional XOR sweep preserve row span, kernel and tracked row provenance, clear the pivot column and preserve earlier pivot columns. |
 | **M09.3 closed (108 endpoints)** | Complete column controller | Induction over visited columns proves the actual output's RREF minor, zero remaining rows, distinct increasing pivots and exact rank. Include skipped columns, dependent/zero rows and early completion, with finite work bounds. |
 | **M09.4 closed (79 endpoints)** | Free-column construction and certificate | The actual free-column scan and packed one-bit insertion return independent kernel vectors with the complete rank/nullity equation. The generated homogeneous certificate accepts; include empty kernel and empty equation lists. |
-| M09.5 | Highest-pivot helper | Its decreasing packed row loop terminates and preserves the input span while returning independent rows. Reuse M08 for the complete fallback; no new distribution or success assumption is needed. |
+| **M09.5 closed (83 endpoints)** | Highest-pivot helper | Its decreasing packed row loop terminates and preserves the input span while returning independent rows. Reuse M08 for the complete fallback; no new distribution or success assumption is needed. |
 
-The proofs should be dimension-parametric; widths 128 and 2,176 are
-instances. Afterwards M10 composes the affine right-hand side and rejection
-branches; M11 connects the finite coordinate/group-table calculation;
-M12 closes the isolated limb/carry interval calculation. These are the
-remaining mathematical endpoints, distinct from native runtime and protocol
-composition assigned to the other workstream.
+These proofs are dimension-parametric; widths 128 and 2,176 are instances.
+
+## Next task: M10 in bounded subgates
+
+Reuse the proved packed controller with `width = columns + 1` and exactly
+`columns` pivotable coordinates. The last coordinate is an affine right-hand
+side, never a pivot candidate. This is ordinary finite binary algebra.
+
+| Order | Mathematical composition | Completion criterion |
+| --- | --- | --- |
+| M10.1 | Augmented input and affine row-operation semantics | Literal masking, RHS parity/shift/OR packing and zero-row filtering preserve exactly every input equation. The computed controller applies identical invertible operations to coefficients and RHS, including zero rows, zero columns and inconsistent constant equations. |
+| M10.2 | Actual particular vector, rejection and full solution set | The terminal zero-coefficient/nonzero-RHS scan rejects iff no solution exists. Otherwise the actual conditional pivot-bit OR fold satisfies every original equation; all solutions are exactly that particular vector plus the proved homogeneous kernel. Include deficient/full rank and finite work. |
+| M10.3 | Existing 2,176-bit unique-system and length/edit handoff | Instantiate the generic computation with the 17-by-128 row construction. Reuse the existing Moore/full-rank and byte/length theorems to derive the computed unique bounded integer and its exact edits. No supplied successful solver output, rank or solution premise. |
+
+M11 then identifies the finite coordinate/group-table calculation with its
+existing completion theorem; M12 identifies the limb/carry loop with its
+proved subtraction interval. Native runtime and protocol composition stay
+with the separately delegated workstream.
 
 ## Verification of this pass
 
@@ -141,8 +154,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **857-local-module**
-freshness check and **2,144-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **873-local-module**
+freshness check and **2,227-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -151,8 +164,11 @@ computed binary pivot stage. Another **108** close M09.3: the complete
 packed controller, input preparation, original rank/provenance and loop work.
 Another **79** close M09.4 for the actual complete kernel extraction,
 exact provenance replay, checker soundness and generated certificate acceptance.
+Another **83** close M09.5: total highest-pivot reduction, actual descending
+independent output, exact span/rank, finite XOR work and the ordered
+original-input selector with a proved rank-sufficient count.
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 864 pinned input hashes match. Only `propext`,
+update/fold theorems. All 880 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The focused source/audit targets
 and each dependency-family query use `-M 2048`; retained dependency caps
 are unchanged. Every endpoint is queried exactly once across the three

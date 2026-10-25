@@ -58,8 +58,11 @@ Only the standard foundational axioms are allowed by that gate.
 
 This closes the M08 mathematical composition. Native language/runtime
 composition and protocol interpretation belong to the delegated workstream.
-M09 is in progress: packed rows, pivot stages and the complete controller
+M09 is mathematically closed: packed rows, pivot stages and the complete controller
 with input preparation and exact original rank/provenance are proved.
 Actual complete kernel extraction and generated finite-array certificate
-acceptance are also proved. Only the highest-pivot helper remains; see
+acceptance are also proved. The highest-pivot loop is now total and its
+paired selector retains independent original signatures in input order,
+reaching exactly seventeen whenever input rank suffices. Next is the
+affine solver in M10; see
 [the exact loop map](BINARY_ELIMINATION_LOOPS.md).
