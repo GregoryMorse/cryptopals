@@ -1,0 +1,257 @@
+{
+  "source": "data/research/go181/p256_asm_amd64.s",
+  "sourceSha256": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+  "wrapperSource": "data/research/go181/p256_amd64.go",
+  "wrapperSha256": "3e39cf063f2ff5e0b50491b5f6ade95ba6bf410b285d23a01528bf3229aae068",
+  "license": "data/research/go181/LICENSE",
+  "sections": {
+    "header": [
+      {
+        "sourceLine": 597,
+        "sourceText": "MOVQ idx+48(FP),AX",
+        "instruction": ".index"
+      },
+      {
+        "sourceLine": 598,
+        "sourceText": "MOVQ table+24(FP),DI",
+        "instruction": ".tableBase"
+      },
+      {
+        "sourceLine": 599,
+        "sourceText": "MOVQ point+0(FP),DX",
+        "instruction": ".outputBase"
+      },
+      {
+        "sourceLine": 601,
+        "sourceText": "PXOR X15, X15",
+        "instruction": ".xor 15 15"
+      },
+      {
+        "sourceLine": 602,
+        "sourceText": "PCMPEQL X14, X14",
+        "instruction": ".equal 14 14"
+      },
+      {
+        "sourceLine": 603,
+        "sourceText": "PSUBL X14, X15",
+        "instruction": ".sub 14 15"
+      },
+      {
+        "sourceLine": 604,
+        "sourceText": "MOVL AX, X14",
+        "instruction": ".low 14"
+      },
+      {
+        "sourceLine": 605,
+        "sourceText": "PSHUFD $0, X14, X14",
+        "instruction": ".shuffle 14 14"
+      },
+      {
+        "sourceLine": 607,
+        "sourceText": "PXOR X0, X0",
+        "instruction": ".xor 0 0"
+      },
+      {
+        "sourceLine": 608,
+        "sourceText": "PXOR X1, X1",
+        "instruction": ".xor 1 1"
+      },
+      {
+        "sourceLine": 609,
+        "sourceText": "PXOR X2, X2",
+        "instruction": ".xor 2 2"
+      },
+      {
+        "sourceLine": 610,
+        "sourceText": "PXOR X3, X3",
+        "instruction": ".xor 3 3"
+      },
+      {
+        "sourceLine": 611,
+        "sourceText": "PXOR X4, X4",
+        "instruction": ".xor 4 4"
+      },
+      {
+        "sourceLine": 612,
+        "sourceText": "PXOR X5, X5",
+        "instruction": ".xor 5 5"
+      },
+      {
+        "sourceLine": 613,
+        "sourceText": "MOVQ $16, AX",
+        "instruction": ".count 16"
+      },
+      {
+        "sourceLine": 615,
+        "sourceText": "MOVOU X15, X13",
+        "instruction": ".move 15 13"
+      }
+    ],
+    "body": [
+      {
+        "sourceLine": 619,
+        "sourceText": "MOVOU X13, X12",
+        "instruction": ".move 13 12"
+      },
+      {
+        "sourceLine": 620,
+        "sourceText": "PADDL X15, X13",
+        "instruction": ".add 15 13"
+      },
+      {
+        "sourceLine": 621,
+        "sourceText": "PCMPEQL X14, X12",
+        "instruction": ".equal 14 12"
+      },
+      {
+        "sourceLine": 623,
+        "sourceText": "MOVOU (16*0)(DI), X6",
+        "instruction": ".load 0 6"
+      },
+      {
+        "sourceLine": 624,
+        "sourceText": "MOVOU (16*1)(DI), X7",
+        "instruction": ".load 16 7"
+      },
+      {
+        "sourceLine": 625,
+        "sourceText": "MOVOU (16*2)(DI), X8",
+        "instruction": ".load 32 8"
+      },
+      {
+        "sourceLine": 626,
+        "sourceText": "MOVOU (16*3)(DI), X9",
+        "instruction": ".load 48 9"
+      },
+      {
+        "sourceLine": 627,
+        "sourceText": "MOVOU (16*4)(DI), X10",
+        "instruction": ".load 64 10"
+      },
+      {
+        "sourceLine": 628,
+        "sourceText": "MOVOU (16*5)(DI), X11",
+        "instruction": ".load 80 11"
+      },
+      {
+        "sourceLine": 629,
+        "sourceText": "ADDQ $(16*6), DI",
+        "instruction": ".advance 96"
+      },
+      {
+        "sourceLine": 631,
+        "sourceText": "PAND X12, X6",
+        "instruction": ".and 12 6"
+      },
+      {
+        "sourceLine": 632,
+        "sourceText": "PAND X12, X7",
+        "instruction": ".and 12 7"
+      },
+      {
+        "sourceLine": 633,
+        "sourceText": "PAND X12, X8",
+        "instruction": ".and 12 8"
+      },
+      {
+        "sourceLine": 634,
+        "sourceText": "PAND X12, X9",
+        "instruction": ".and 12 9"
+      },
+      {
+        "sourceLine": 635,
+        "sourceText": "PAND X12, X10",
+        "instruction": ".and 12 10"
+      },
+      {
+        "sourceLine": 636,
+        "sourceText": "PAND X12, X11",
+        "instruction": ".and 12 11"
+      },
+      {
+        "sourceLine": 638,
+        "sourceText": "PXOR X6, X0",
+        "instruction": ".xor 6 0"
+      },
+      {
+        "sourceLine": 639,
+        "sourceText": "PXOR X7, X1",
+        "instruction": ".xor 7 1"
+      },
+      {
+        "sourceLine": 640,
+        "sourceText": "PXOR X8, X2",
+        "instruction": ".xor 8 2"
+      },
+      {
+        "sourceLine": 641,
+        "sourceText": "PXOR X9, X3",
+        "instruction": ".xor 9 3"
+      },
+      {
+        "sourceLine": 642,
+        "sourceText": "PXOR X10, X4",
+        "instruction": ".xor 10 4"
+      },
+      {
+        "sourceLine": 643,
+        "sourceText": "PXOR X11, X5",
+        "instruction": ".xor 11 5"
+      },
+      {
+        "sourceLine": 645,
+        "sourceText": "DECQ AX",
+        "instruction": ".decrement"
+      },
+      {
+        "sourceLine": 646,
+        "sourceText": "JNE loop_select",
+        "instruction": ".jump"
+      }
+    ],
+    "footer": [
+      {
+        "sourceLine": 648,
+        "sourceText": "MOVOU X0, (16*0)(DX)",
+        "instruction": ".store 0 0"
+      },
+      {
+        "sourceLine": 649,
+        "sourceText": "MOVOU X1, (16*1)(DX)",
+        "instruction": ".store 1 16"
+      },
+      {
+        "sourceLine": 650,
+        "sourceText": "MOVOU X2, (16*2)(DX)",
+        "instruction": ".store 2 32"
+      },
+      {
+        "sourceLine": 651,
+        "sourceText": "MOVOU X3, (16*3)(DX)",
+        "instruction": ".store 3 48"
+      },
+      {
+        "sourceLine": 652,
+        "sourceText": "MOVOU X4, (16*4)(DX)",
+        "instruction": ".store 4 64"
+      },
+      {
+        "sourceLine": 653,
+        "sourceText": "MOVOU X5, (16*5)(DX)",
+        "instruction": ".store 5 80"
+      },
+      {
+        "sourceLine": 655,
+        "sourceText": "RET",
+        "instruction": ".ret"
+      }
+    ]
+  },
+  "iterations": 16,
+  "rows": 16,
+  "wordsPerRow": 12,
+  "strideBytes": 96,
+  "dynamicInstructionsIncludingControlAndReturn": 407,
+  "sourceCommentErratum": "Indexed from 1 to 15 should read 1 to 16.",
+  "modelBoundary": "Independent relative arrays; no pointer alias or native ABI claim."
+}

@@ -141,6 +141,19 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256WindowArithmetic",
+    "P256WindowWords",
+    "P256WindowBooth",
+    "P256SelectLane",
+    "P256SelectMachine",
+    "P256SelectProgram",
+    "P256SelectInvariant",
+    "P256SelectHeader",
+    "P256SelectStep",
+    "P256SelectLoop",
+    "P256SelectStores",
+    "P256SelectComplete",
+    "P256SelectTable",
     "P256TableAlgebra",
     "P256TableMachine",
     "P256TableProgram",
@@ -1290,9 +1303,23 @@ def main() -> None:
         "then represents P through 16P; its concrete field uses the "
         "existing Lucas prime certificate. The cost is 30147 expanded "
         "point-program instructions and 192 caller word copies in the "
-        "stated model. Literal table lookup and complete scalar "
-        "windows and native compiler/ABI "
-        "claims remain outside this result. "
+        "stated model. The literal sixteen-row table lookup now includes "
+        "all 47 source instructions and 407 executed instructions, with "
+        "independent wrapping 32-bit lanes, every vector load/store, exact "
+        "byte addresses, XOR accumulator invariant and tested AX loop. "
+        "Indices one through sixteen select their actual rows; zero and "
+        "other low-32-bit values return the exact zero point. High index "
+        "bits do not affect selection, all twelve output words are written "
+        "and outside words are preserved. The complete computed 192-word "
+        "table and its group multiples compose with this literal scan. "
+        "Four-word window extraction equals the integer quotient at every "
+        "bit position below 256, retaining wrapping shifts/addition and "
+        "Go's shift-by-64 zero. The manual C# route explicitly handles its "
+        "different masked shift count. Literal unsigned boothW5 equals "
+        "signed arithmetic recoding on every six-bit input; every actual "
+        "top/loop/low source window and the omitted zero top sign compose. "
+        "Standalone sign/move programs, full scalar controller/group "
+        "composition and native compiler/ABI claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "

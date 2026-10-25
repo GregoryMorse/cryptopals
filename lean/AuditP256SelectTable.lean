@@ -1,0 +1,6 @@
+import P256SelectTable
+
+#print axioms Cryptopals.P256SelectTable.computed_table_lookup
+#print axioms Cryptopals.P256SelectTable.zero_represents
+#print axioms Cryptopals.P256SelectTable.table_group_lookup
+#print axioms Cryptopals.P256SelectTable.complete_computed_group_lookup
