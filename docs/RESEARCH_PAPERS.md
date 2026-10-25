@@ -7,10 +7,10 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 3,277 exact endpoints covering eighteen closed mathematical tasks
+records 3,405 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
-multiplier and both A3a.3 optimized squares. It does not assert new
-cryptographic distribution laws.
+multiplier, both A3a.3 optimized squares and the complete A3a.4 public
+multiplier/decoder. It does not assert new cryptographic distribution laws.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
 shared value. Injectivity of every subgroup tag pair is stronger than the
@@ -3542,8 +3542,16 @@ clearing, reductions and final selectors. All 119/127 literal instructions
 equal the computed manual square, including public word transfers. Both
 routes agree on every bounded input; raw/canonical contracts and every
 prefix bound compose. See [the square map](P256_SQUARE_ARITHMETIC.md).
-Public multiplier/decoder bridges A3a.4 and point/window composition
-A3b/c remain open; see
+A3a.4 adds 128 exact endpoints for the complete public multiplier and
+decoder. The arbitrary-width interleaved recurrence equals full-product
+Montgomery reduction. Every literal product column, both high carry
+updates, fifth/sixth words, rotating fold and actual clear supplies the
+next reached state without a supplied successful trace. All 162/60
+instructions equal the complete manual algorithms, both multipliers
+agree, and raw/canonical contracts plus every prefix bound compose.
+All five word schedules and 624 instructions are closed in 424 exact
+word-arithmetic endpoints; see [the public word map](P256_PUBLIC_WORD_ARITHMETIC.md).
+Point/window composition A3b/c remains open; see
 [the exact word map](P256_WORD_ARITHMETIC.md). No new
 probability hypothesis is introduced by these deterministic results;
 actual transcript/residue interpretation remains separately delegated.
@@ -3606,7 +3614,7 @@ even though they are not separate Cryptopals exercises.
 
 | Source | Exact required subset | Reliability / proof boundary |
 |---|---|---|
-| Shay Gueron and Vlad Krasnov, *Fast Prime Field Elliptic Curve Cryptography with 256-Bit Primes* (2013), [ePrint 2013/816](https://eprint.iacr.org/2013/816.pdf) | The P-256 Montgomery-friendly field representation, word-by-word multiplication/reduction, canonical-input invariant, and point-arithmetic assumptions underlying the historical Go amd64 implementation cited by that source. We do not need the paper's TLS benchmark or unrelated curves. | Its multiplication algorithms explicitly require `0 <= a,b < p`; Go 1.8.1's subtraction can violate that precondition. The local inline-doubling propagation theorem is proved, but complete multiplication/point-formula refinement and five-bit attack reliability remain open. The paper's performance data do not supply a fault-success probability. |
+| Shay Gueron and Vlad Krasnov, *Fast Prime Field Elliptic Curve Cryptography with 256-Bit Primes* (2013), [ePrint 2013/816](https://eprint.iacr.org/2013/816.pdf) | The P-256 Montgomery-friendly field representation, word-by-word multiplication/reduction, canonical-input invariant, and point-arithmetic assumptions underlying the historical Go amd64 implementation cited by that source. We do not need the paper's TLS benchmark or unrelated curves. | Its multiplication algorithms explicitly require `0 <= a,b < p`; Go 1.8.1's subtraction can violate that precondition. All five complete word schedules and 624 instructions now refine the manual algorithms, including bounded raw inputs; the paper's canonical-input precondition remains explicit. The local inline-doubling propagation theorem is also proved. Full point-formula composition and five-bit recovery reliability remain open. The paper's performance data do not supply a fault-success probability. |
 | Gary L. Miller, *Riemann's Hypothesis and Tests for Primality* (1976), [author's paper](https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf); Michael O. Rabin, *Probabilistic Algorithm for Testing Primality* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0022314X80900840); Louis Monier, *Evaluation and Comparison of Two Efficient Probabilistic Primality Testing Algorithms* (1980), [journal paper](https://www.sciencedirect.com/science/article/pii/0304397580900079) | The actual strong probable-prime test, full-range strong-liar quarter count, witness sampling and composite false-acceptance bound | `Rsa39MillerRabinSource` proves the manual source test equivalent to the canonical strong predicate. `Rsa39StrongMonier` derives the exact full source-base count from unit-group roots and complete prime-power CRT; `Rsa39StrongCountBound` and `Rsa39StrongQuarter` prove the worst-case quarter inequality, including the modulus-nine full-base boundary. `Rsa39WitnessTable` transfers it to sampled bases 2 through n-2. The 80-witness adaptive OS-byte coupling and total wrong-key OR no-key composition are proved, and `Rsa39SourceGuarantee` instantiates the result without a strong-liar premise. Genuine primes always pass successful in-range witnesses. Prime-search exhaustion is covered using the named theta estimate, which remains explicit alongside IID entropy. Miller’s ERH-conditional deterministic complexity is outside this probabilistic route. |
 | Vaughan Pratt, *Every Prime Has a Succinct Certificate* (1975), [publisher DOI](https://doi.org/10.1137/0204018) | Recursive factor/order primality certificates wherever used | `PrattPadding48Q` checks the original Challenge 48 Q through nineteen Lucas certificates; `PrattPadding48P` checks the active replacement P by a base-three Lucas witness over already certified factors. Python/C# independently evaluate the same full factor tree, including small-factor trial division. The fixed Challenge 48 run therefore has no probable-prime failure event. The historical OpenSSL P remains a reference with only conditional randomized-test confidence; a certificate for it would be separate work. `PrattOrder.lean` and other concrete certificates are further instance evidence. |
 | Daniel Shanks, *Five Number-Theoretic Algorithms*, Proc. Second Manitoba Conference on Numerical Mathematics, Congressus Numerantium 7 (1973), 51–70; [bibliographic citation in an AMS paper](https://www.ams.org/mcom/1974-28-125/S0025-5718-1974-0352042-5/) | Tonelli–Shanks modular square roots: valuation, invariant, nonresidue selection and verification | Given a valid nonresidue, the main loop is deterministic. Finding one needs a complete scan or a separately bounded random search. Schoof's square-root application is an alternative, not this algorithm's proof. The original proceedings still need a pinned full-text copy. |

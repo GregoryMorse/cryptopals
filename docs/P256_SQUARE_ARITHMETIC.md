@@ -6,7 +6,9 @@ the [92-endpoint arithmetic core](P256_WORD_ARITHMETIC.md) and reuses the
 [complete internal multiplier's](P256_INTERNAL_MULTIPLIER.md) proved folds
 and selector. The [focused receipt](benchmarks/p256-square-proofs.json)
 contains every theorem name, direct compilation result and current source pin.
-The three remaining mathematical rounds are A3a.4, A3b and A3c.
+A3a.4 also closes the public multiplier/decoder in 128 endpoints; see
+[their map](P256_PUBLIC_WORD_ARITHMETIC.md). The two remaining mathematical
+rounds are A3b and A3c.
 
 ## Exact result and domain
 
@@ -95,10 +97,10 @@ Both tails are proved from their actual incoming states.
 
 Every new source/audit target and each exact-name axiom-query batch uses
 `-M 2048` on Lean 4.35.0-rc3. Existing dependency caps are retained. The
-combined freshness and axiom audit passes **3,277 exact endpoints** across
-**1,174 local source/audit modules**, with **1,181 current main pins**.
+combined freshness and axiom audit passes **3,405 exact endpoints** across
+**1,224 local source/audit modules**, with **1,231 current main pins**.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. The focused receipt
-also pins source transcription/regeneration, for **1,190 hashes**.
+also pins source transcription/regeneration, for **1,241 hashes**.
 
 ## Regeneration and separate regression evidence
 
@@ -119,17 +121,17 @@ evidence; the general result comes from the exact word theorems.
 
 ## Remaining mathematics and delegation boundary
 
-1. **A3a.4:** complete public 162-instruction interleaved multiplier and
-   60-instruction decoder. Prove their actual state invariants, fixed word
-   transfers and every-prefix bounds; reuse the arithmetic core.
-2. **A3b:** compose the literal historical point formulas with the proved
+A3a.4 is closed separately; all five literal word schedules and their
+624 instructions now have complete arithmetic refinement.
+
+1. **A3b:** compose the literal historical point formulas with the proved
    word primitives, retaining canonical-entry premises and actual raw
    noncanonical intermediates through all present branches.
-3. **A3c:** compose actual window extraction, tables, ordered signed updates
+2. **A3c:** compose actual window extraction, tables, ordered signed updates
    and final coordinates with A3b and the existing Booth/window theorems.
 
 Schoof/SEA, generic affine/Jacobian group laws and the completed linear
-algebra are already proved within their documented domains. These three
+algebra are already proved within their documented domains. These two
 rounds connect remaining arithmetic programs to that mathematics.
 
 The square results are deterministic in the stated word model and introduce

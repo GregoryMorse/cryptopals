@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T11:19:34.902644+00:00",
+  "recordedAtUtc": "2026-10-25T12:40:33.840022+00:00",
   "passed": true,
   "scope": "Pure word/integer arithmetic regression; no point, protocol, native ABI or general literal-refinement proof.",
   "sourceSha256": {
@@ -9,13 +9,17 @@
     "data/research/go181/word-programs.json": "b9f41c33b530a778639fca7a0c71d0411a22363a2338576e26fb013ba94cf1ee",
     "Python/Set8/p256_montgomery.py": "b7266409afa95904a006e98b42217494398f8b67589541b87d38bd1d0876fffd",
     "scripts/generate_p256_word_programs.py": "5da37e1fbb8ab652df303b13f0eee242374c6b01344d9d493a190b8ce375d8bb",
-    "scripts/check_p256_word_arithmetic.py": "cd951ad1dc28d1f75cc2124a7314d4a9f45bf10a2f47737c83fdfc99a76df072",
+    "scripts/check_p256_word_arithmetic.py": "be5acb844f3e86080f080cd4149885e925c4b27318e28c7affca5bee89ad827a",
     "scripts/generate_p256_internal_mul_lean.py": "60b71bddad6eb3645f617c849cc36b2b1d9d44193204a579647aa1801b254732",
     "lean/P256InternalMulProgram.lean": "3440e0c3e9df13cea336c790554a216a45786eac994210161c1552c22bdd6a64",
     "scripts/generate_p256_square_lean.py": "047793e2186f5accf4a48efcbc138914e2d77a54fd965f56a6e6ab40b78119b4",
     "lean/P256InternalSquareProgram.lean": "9d5f861bcdafd07c625abb5895ef5ee2963adf9cc8aec254c11c4c21030e6943",
     "lean/P256PublicSquareProgram.lean": "22e308b411d7ac88ef35967d1af89131bb1399300b732b745e12bae9395125f8",
-    "lean/P256SquareRenamings.lean": "e37f0b398afe305730a207d5333708e4487ca81e811a634a9284ab6f4624067f"
+    "lean/P256SquareRenamings.lean": "e37f0b398afe305730a207d5333708e4487ca81e811a634a9284ab6f4624067f",
+    "scripts/generate_p256_public_lean.py": "84d7fbd47c3a7f58dda22d7d472b9fe85008a7351b40e826b900850653e9839b",
+    "lean/P256DecodeProgram.lean": "4e699fefef0f4991b27e56dde5ae140eef38412f983228a5f7fe8ff4fa60f39a",
+    "lean/P256PublicMulProgram.lean": "d4eaf0a4bead4f7515f5290fc64143f471eea97d0805b3628a33a6dce74d17cd",
+    "lean/P256PublicRenamings.lean": "c6c722b7e016960a5da058b4d26e28253ca1886ea445fe9e219eb0c57d4f233c"
   },
   "inputMatrixSha256": "e1d03f29ffe0b6cfd4538ad01d31a43eb6ef7e996bf4929973e0cd776091ec5a",
   "pairs": 681,

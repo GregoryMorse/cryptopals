@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-25. This is the pure-mathematics **A1** round from
 [the ordered arithmetic queue](MATHEMATICAL_GAPS.md). It adds **47 exact
 endpoints** in two modules, compiled without diagnostics on Lean
-4.35.0-rc3 at `-M 2048`. The combined audit passes **3,277 exact endpoints** over **1,174 local
-modules**, with **1,181 current pinned inputs**. Only `propext`,
+4.35.0-rc3 at `-M 2048`. The combined audit passes **3,405 exact endpoints** over **1,224 local
+modules**, with **1,231 current pinned inputs**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new target and exact
 query uses `-M 2048`; retained dependency caps are unchanged. See
 [the exact A1 receipt](benchmarks/filtered-coordinate-proofs.json) and

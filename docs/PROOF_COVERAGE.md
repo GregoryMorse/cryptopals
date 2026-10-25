@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **3,277 exact endpoints**
-across **1174 local source/audit modules**, with all **1181 pinned inputs**
+The current mathematics-first checkpoint passes **3,405 exact endpoints**
+across **1224 local source/audit modules**, with all **1231 pinned inputs**
 matching. The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
@@ -52,8 +52,12 @@ internal-multiplier instruction, complete manual word equality and every
 prefix's word/flag bounds; see [the source map](P256_INTERNAL_MULTIPLIER.md).
 A3a.3 adds another 120 endpoints for both complete optimized square
 programs, exact manual equality and every prefix bound; see
-[the square map](P256_SQUARE_ARITHMETIC.md). Public multiplier/decoder
-bridges and point/window composition remain open; see
+[the square map](P256_SQUARE_ARITHMETIC.md). A3a.4 adds 128 endpoints for
+the complete public multiplier and decoder, their interleaved recurrence,
+manual equality, raw/canonical contracts and every prefix bound. All five
+word schedules and 624 instructions are closed in 424 word-arithmetic
+endpoints; see [the public word map](P256_PUBLIC_WORD_ARITHMETIC.md).
+Point/window composition remains open; see
 [the word map](P256_WORD_ARITHMETIC.md). The separate
 `python scripts/check_proof_coverage.py --report` exits with an error because
 the preserved `SubgroupHost57.lean` protocol draft is unregistered. Thus the
