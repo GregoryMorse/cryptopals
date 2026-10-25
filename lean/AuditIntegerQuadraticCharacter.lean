@@ -1,0 +1,17 @@
+import IntegerQuadraticCharacter
+
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_value
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_bounded
+#print axioms Cryptopals.IntegerQuadraticCharacter.prime_odd
+#print axioms Cryptopals.IntegerQuadraticCharacter.euler_field
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_zero
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_of_character_one
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_of_character_negative
+#print axioms Cryptopals.IntegerQuadraticCharacter.residue_cases
+#print axioms Cryptopals.IntegerQuadraticCharacter.reference_exact
+#print axioms Cryptopals.IntegerQuadraticCharacter.checked_reference
+#print axioms Cryptopals.IntegerQuadraticCharacter.checked_exact
+#print axioms Cryptopals.IntegerQuadraticCharacter.reference_zero_iff
+#print axioms Cryptopals.IntegerQuadraticCharacter.reference_negative_iff
+#print axioms Cryptopals.IntegerQuadraticCharacter.has_root_iff
+#print axioms Cryptopals.IntegerQuadraticCharacter.reference_periodic

@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "IntegerQuadraticCharacter",
+    "IntegerCurveCoordinates",
     "JacobianGroupArithmetic",
     "IntegerJacobianArithmetic",
     "JacobianWindows",
@@ -1020,6 +1022,13 @@ def main() -> None:
         "exact next cursor; chunk composition and complete affine and "
         "shifted/scaled decoded group progressions are proved. The group "
         "domain has characteristic other than two, stated explicitly. "
+        "M16 connects the actual signed integer Euler decoder and its "
+        "defensive branches to the field quadratic character. Normalized "
+        "short-Weierstrass and Montgomery cubic tests accept exactly the "
+        "coordinates with a square root, including zero. Complete manual "
+        "canonical root lifting and the bounded first-success scan compose, "
+        "with exact next cursor and exhaustion counts. Prime and odd-field "
+        "domain premises are explicit; no accepted-run certificate is supplied. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
