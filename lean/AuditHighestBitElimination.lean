@@ -1,0 +1,14 @@
+import HighestBitElimination
+
+#print axioms Cryptopals.HighestBitElimination.highest_below
+#print axioms Cryptopals.HighestBitElimination.highest_set
+#print axioms Cryptopals.HighestBitElimination.above_highest_zero
+#print axioms Cryptopals.HighestBitElimination.same_highest_xor_bound
+#print axioms Cryptopals.HighestBitElimination.same_highest_xor_decreases
+#print axioms Cryptopals.HighestBitElimination.same_highest_xor_highest_decreases
+#print axioms Cryptopals.HighestBitElimination.bit_length_eq
+#print axioms Cryptopals.HighestBitElimination.python_highest_index
+#print axioms Cryptopals.HighestBitElimination.word_highest_index
+#print axioms Cryptopals.HighestBitElimination.high_half_index
+#print axioms Cryptopals.HighestBitElimination.csharp_high_branch
+#print axioms Cryptopals.HighestBitElimination.csharp_low_branch

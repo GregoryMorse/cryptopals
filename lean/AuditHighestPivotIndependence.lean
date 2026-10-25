@@ -1,0 +1,12 @@
+import HighestPivotIndependence
+
+#print axioms Cryptopals.HighestPivotIndependence.highest_family_independent
+#print axioms Cryptopals.HighestPivotIndependence.keys_mem_iff
+#print axioms Cryptopals.HighestPivotIndependence.keys_nodup
+#print axioms Cryptopals.HighestPivotIndependence.keys_length_le
+#print axioms Cryptopals.HighestPivotIndependence.table_bounded
+#print axioms Cryptopals.HighestPivotIndependence.table_independent
+#print axioms Cryptopals.HighestPivotIndependence.ordered_rows_independent
+#print axioms Cryptopals.HighestPivotIndependence.ordered_rows_span
+#print axioms Cryptopals.HighestPivotIndependence.table_finrank
+#print axioms Cryptopals.HighestPivotIndependence.member_space

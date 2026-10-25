@@ -1,0 +1,19 @@
+import HighestPivotPairedSelector
+
+#print axioms Cryptopals.HighestPivotPairedSelector.family_span
+#print axioms Cryptopals.HighestPivotPairedSelector.append_independent
+#print axioms Cryptopals.HighestPivotPairedSelector.initial_sound
+#print axioms Cryptopals.HighestPivotPairedSelector.input_space_append
+#print axioms Cryptopals.HighestPivotPairedSelector.push_sound
+#print axioms Cryptopals.HighestPivotPairedSelector.select_sound
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_originals_independent
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_originals_span
+#print axioms Cryptopals.HighestPivotPairedSelector.step_of_zero
+#print axioms Cryptopals.HighestPivotPairedSelector.push_space
+#print axioms Cryptopals.HighestPivotPairedSelector.push_length
+#print axioms Cryptopals.HighestPivotPairedSelector.select_length_le
+#print axioms Cryptopals.HighestPivotPairedSelector.select_full_or_spans
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_count_eq_limit
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_extension_sublist
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_sublist
+#print axioms Cryptopals.HighestPivotPairedSelector.selected_window

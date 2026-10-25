@@ -1,0 +1,6 @@
+import HighestPivotSourceLoop
+
+#print axioms Cryptopals.HighestPivotSourceLoop.loop_eq_reduce
+#print axioms Cryptopals.HighestPivotSourceLoop.source_residue
+#print axioms Cryptopals.HighestPivotSourceLoop.source_xor_bound
+#print axioms Cryptopals.HighestPivotSourceLoop.reduce_stable

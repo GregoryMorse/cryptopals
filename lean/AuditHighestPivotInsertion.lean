@@ -1,0 +1,11 @@
+import HighestPivotInsertion
+
+#print axioms Cryptopals.HighestPivotInsertion.empty_valid
+#print axioms Cryptopals.HighestPivotInsertion.empty_space
+#print axioms Cryptopals.HighestPivotInsertion.insertion_valid
+#print axioms Cryptopals.HighestPivotInsertion.insertion_space
+#print axioms Cryptopals.HighestPivotInsertion.settled_nonzero_outside
+#print axioms Cryptopals.HighestPivotInsertion.add_mem_iff_of_difference
+#print axioms Cryptopals.HighestPivotInsertion.residue_zero_iff_member
+#print axioms Cryptopals.HighestPivotInsertion.same_extension_of_difference
+#print axioms Cryptopals.HighestPivotInsertion.original_residue_same_extension

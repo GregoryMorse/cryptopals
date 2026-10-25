@@ -141,6 +141,14 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "HighestBitElimination",
+    "HighestPivotIndependence",
+    "HighestPivotReduction",
+    "HighestPivotInsertion",
+    "HighestPivotSourceLoop",
+    "HighestPivotScan",
+    "HighestPivotPairedSelector",
+    "HighestPivotOutput",
     "BinaryFreeColumns",
     "PackedFreeVector",
     "ComputedBinaryKernel",
@@ -811,7 +819,19 @@ def main() -> None:
         "arities and coordinates are explicit in the typed checker interface; "
         "no arbitrary malformed raw-list parser is claimed. No supplied "
         "rank, RREF, basis or accepted certificate is needed by the generated "
-        "route. M09.5 highest-pivot helper remains open. "
+        "route. M09.5 proves the unfuelled highest-bit dictionary XOR loop "
+        "total and equal to its counted reducer. Manual division bit length "
+        "and 128-bit split leading-zero index arithmetic agree. Matching "
+        "highest bits strictly decrease, so each input uses at most width "
+        "XORs and the complete scan at most inputCount*width. The computed "
+        "table preserves the input span and returns nonzero independent "
+        "rows in strictly descending highest-bit order with exactly the "
+        "original rank. The paired selector retains an ordered sublist "
+        "of original labelled inputs whose original signatures are "
+        "independent and span the reduced table; it returns exactly the "
+        "requested count when the input rank suffices. Empty inputs, "
+        "zero width and generic limits including 17 are covered. No "
+        "successful reduction or selection trace is supplied. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
