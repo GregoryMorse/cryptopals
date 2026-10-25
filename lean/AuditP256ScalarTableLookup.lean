@@ -1,0 +1,5 @@
+import P256ScalarTableLookup
+
+#print axioms Cryptopals.P256ScalarTableLookup.related_bounds
+#print axioms Cryptopals.P256ScalarTableLookup.table_bounds
+#print axioms Cryptopals.P256ScalarTableLookup.selection_group

@@ -141,6 +141,22 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256ScalarHorner",
+    "P256ScalarCoefficientStep",
+    "P256ScalarCoefficientLoop",
+    "P256ScalarGroupPrimitives",
+    "P256ScalarIntegerBounds",
+    "P256ScalarGeometry",
+    "P256ScalarAbstractGroup",
+    "P256ScalarTableGroup",
+    "P256ScalarStepDomain",
+    "P256ScalarTableLookup",
+    "P256ScalarGroupLoop",
+    "P256ScalarInfinity",
+    "P256ScalarInfinityLoop",
+    "P256ScalarGroupComplete",
+    "P256ScalarByteReduction",
+    "P256ScalarPublicGroup",
     "P256StandaloneNegMachine",
     "P256StandaloneNegProgram",
     "P256StandaloneNegRaw",
@@ -1356,8 +1372,17 @@ def main() -> None:
         "The source has 263 doubles and 58 full additions including table "
         "construction, 52 lookups, 51 negations and 102 copies. Work in the "
         "stated mixed point/control instruction model is exactly 557180, "
-        "with 192 caller word copies separate. Final derived-domain scalar "
-        "group composition and native compiler/ABI claims remain open. "
+        "with 192 caller word copies separate. The complete source-order "
+        "signed Horner identity and branch-sensitive computed raw-domain "
+        "checks now imply the final scalar group result, through both "
+        "literal word output and the accepted bounded integer API. Table "
+        "geometry is checked from reached h/r residues, without an order "
+        "premise. Zero scalars and all bounded infinity inputs bypass "
+        "unneeded range gates. Manual byte reduction uses one subtraction "
+        "per bit and composes with the public wrapper; unreduced scalar "
+        "periodicity has an explicit point-annihilator premise. These are "
+        "pure arithmetic/group claims; native compiler/ABI, protocol and "
+        "probabilistic recovery claims remain outside this scope. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "

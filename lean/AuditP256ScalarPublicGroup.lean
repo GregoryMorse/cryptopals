@@ -1,0 +1,6 @@
+import P256ScalarPublicGroup
+
+#print axioms Cryptopals.P256ScalarPublicGroup.manual_equals_reference
+#print axioms Cryptopals.P256ScalarPublicGroup.periodic
+#print axioms Cryptopals.P256ScalarPublicGroup.complete_reduced_group
+#print axioms Cryptopals.P256ScalarPublicGroup.complete_public_group

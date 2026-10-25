@@ -1,0 +1,8 @@
+import P256ScalarInfinityLoop
+
+#print axioms Cryptopals.P256ScalarInfinityLoop.zero_valid
+#print axioms Cryptopals.P256ScalarInfinityLoop.related_valid
+#print axioms Cryptopals.P256ScalarInfinityLoop.table_operations
+#print axioms Cryptopals.P256ScalarInfinityLoop.table_valid
+#print axioms Cryptopals.P256ScalarInfinityLoop.scalar_operations
+#print axioms Cryptopals.P256ScalarInfinityLoop.complete_infinity

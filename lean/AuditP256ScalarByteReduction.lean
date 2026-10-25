@@ -1,0 +1,8 @@
+import P256ScalarByteReduction
+
+#print axioms Cryptopals.P256ScalarByteReduction.step_exact
+#print axioms Cryptopals.P256ScalarByteReduction.byte_prefix_exact
+#print axioms Cryptopals.P256ScalarByteReduction.value_congruent
+#print axioms Cryptopals.P256ScalarByteReduction.bytes_exact
+#print axioms Cryptopals.P256ScalarByteReduction.reduced_scalar
+#print axioms Cryptopals.P256ScalarByteReduction.scalar_width

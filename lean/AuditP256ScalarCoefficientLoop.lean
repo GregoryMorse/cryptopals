@@ -1,0 +1,7 @@
+import P256ScalarCoefficientLoop
+
+#print axioms Cryptopals.P256ScalarCoefficientLoop.source_digit
+#print axioms Cryptopals.P256ScalarCoefficientLoop.initial_digit
+#print axioms Cryptopals.P256ScalarCoefficientLoop.loop_zero_meaning
+#print axioms Cryptopals.P256ScalarCoefficientLoop.loop_middle
+#print axioms Cryptopals.P256ScalarCoefficientLoop.complete_coefficient

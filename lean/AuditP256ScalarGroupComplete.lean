@@ -1,0 +1,6 @@
+import P256ScalarGroupComplete
+
+#print axioms Cryptopals.P256ScalarGroupComplete.packed_zero_words
+#print axioms Cryptopals.P256ScalarGroupComplete.complete_integer_group
+#print axioms Cryptopals.P256ScalarGroupComplete.complete_word_group
+#print axioms Cryptopals.P256ScalarGroupComplete.complete_api_group

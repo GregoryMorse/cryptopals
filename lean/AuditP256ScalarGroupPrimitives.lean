@@ -1,0 +1,10 @@
+import P256ScalarGroupPrimitives
+
+#print axioms Cryptopals.P256ScalarGroupPrimitives.decode_zero_iff
+#print axioms Cryptopals.P256ScalarGroupPrimitives.double_group
+#print axioms Cryptopals.P256ScalarGroupPrimitives.add_group
+#print axioms Cryptopals.P256ScalarGroupPrimitives.affine_negative
+#print axioms Cryptopals.P256ScalarGroupPrimitives.negative_group
+#print axioms Cryptopals.P256ScalarGroupPrimitives.signed_field
+#print axioms Cryptopals.P256ScalarGroupPrimitives.infinity_group
+#print axioms Cryptopals.P256ScalarGroupPrimitives.signed_group

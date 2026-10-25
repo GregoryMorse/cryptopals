@@ -1,0 +1,5 @@
+import P256ScalarAbstractGroup
+
+#print axioms Cryptopals.P256ScalarAbstractGroup.operations_related
+#print axioms Cryptopals.P256ScalarAbstractGroup.complete_group
+#print axioms Cryptopals.P256ScalarAbstractGroup.trace_output

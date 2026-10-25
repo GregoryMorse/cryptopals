@@ -1,0 +1,4 @@
+import P256ScalarTableGroup
+
+#print axioms Cryptopals.P256ScalarTableGroup.complete_group_trace
+#print axioms Cryptopals.P256ScalarTableGroup.complete_group_table
