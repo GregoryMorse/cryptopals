@@ -1,9 +1,9 @@
 {
-  "recordedAtUtc": "2026-10-25T15:13:02.110875+00:00",
+  "recordedAtUtc": "2026-10-25T16:07:12.260691+00:00",
   "passed": true,
   "scope": "Pure inline word/integer arithmetic; no point, protocol or native ABI execution.",
   "sourceSha256": {
-    ".gitattributes": "4557fa82591c8e0c9a384d0f7a76d63bf47336dd9435f593c64b8d903b9b06f0",
+    ".gitattributes": "ce10996452e34864c4ef2494ae49a6e889b5601db92a38f3af903c8ce444a347",
     "data/research/go181/p256_asm_amd64.s": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
     "data/research/go181/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
     "data/research/go181/point-macros.json": "aa0b03779148ff33d86b635ffb0debe1558458ca7efd0540bad4223de7337947",

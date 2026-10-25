@@ -141,6 +141,16 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "P256AddAlgebra",
+    "P256VectorCopy",
+    "P256AddRaw",
+    "P256AddField",
+    "P256AddGeometry",
+    "P256AddProgram",
+    "P256AddSource",
+    "P256AddCorrect",
+    "P256AddGroup",
+    "P256AddWork",
     "P256PointAlgebra",
     "P256RawPointOps",
     "P256FieldPrimitives",
@@ -1207,8 +1217,22 @@ def main() -> None:
         "including infinity and vertical tangents. These gates are diagnostic "
         "mathematical hypotheses, not source-added guards. A nine-node "
         "recursive Lucas certificate proves the actual P-256 modulus prime "
-        "and instantiates the result in its concrete ZMod field. Full/mixed "
-        "point addition, scalar windows and native compiler/ABI "
+        "and instantiates the result in its concrete ZMod field. Full point "
+        "addition now refines all 23 raw operations and 66 dataflow steps, "
+        "including overwritten temporaries and all known-bank bounds. Its "
+        "12 literal MOVOU output operations use bounded 128-bit vectors; "
+        "both word halves reconstruct the original coordinates with every "
+        "prefix bound. The exact cost is 2481 arithmetic instructions and "
+        "196 word transfers. Every bounded input pair returns exact raw "
+        "coordinates. Seven computed range gates give the complete decoded "
+        "field formula. An exact iff characterizes agreement with the "
+        "complete geometric adder, covering both infinite inputs, distinct "
+        "and opposite finite points, and coincident vertical tangents. "
+        "Single-infinity and nonvertical coincident failures are proved, "
+        "including different projective scales. Group composition and "
+        "actual P-256 field instantiation use that exact domain; no missing "
+        "branch is inserted into the source. Mixed point addition, scalar "
+        "windows and native compiler/ABI "
         "claims remain outside this result. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

@@ -1,0 +1,18 @@
+import P256AddGeometry
+
+#print axioms Cryptopals.P256AddGeometry.field_formula
+#print axioms Cryptopals.P256AddGeometry.cross_x_zero_output
+#print axioms Cryptopals.P256AddGeometry.equal_cross_output
+#print axioms Cryptopals.P256AddGeometry.equal_coordinates_output
+#print axioms Cryptopals.P256AddGeometry.equal_coordinates_affine
+#print axioms Cryptopals.P256AddGeometry.left_infinity_output
+#print axioms Cryptopals.P256AddGeometry.right_infinity_output
+#print axioms Cryptopals.P256AddGeometry.left_infinity_failure
+#print axioms Cryptopals.P256AddGeometry.right_infinity_failure
+#print axioms Cryptopals.P256AddGeometry.equal_coordinates_failure
+#print axioms Cryptopals.P256AddGeometry.coincident_input_failure
+#print axioms Cryptopals.P256AddGeometry.coincident_vertical_agreement
+#print axioms Cryptopals.P256AddGeometry.finite_host_agreement
+#print axioms Cryptopals.P256AddGeometry.exact_group_domain
+#print axioms Cryptopals.P256AddGeometry.field_group
+#print axioms Cryptopals.P256AddGeometry.raw_formula

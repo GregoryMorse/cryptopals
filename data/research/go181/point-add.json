@@ -1,0 +1,1037 @@
+{
+  "source": "data/research/go181/p256_asm_amd64.s",
+  "sourceSha256": "98a3cd641dcd69dcc9aca7f338dd7fcfc0593664405fd3982820b33ef03bdcba",
+  "license": "data/research/go181/LICENSE",
+  "slots": {
+    "x1in": 0,
+    "y1in": 1,
+    "z1in": 2,
+    "x2in": 3,
+    "y2in": 4,
+    "z2in": 5,
+    "xout": 6,
+    "yout": 7,
+    "zout": 8,
+    "u1": 9,
+    "u2": 10,
+    "s1": 11,
+    "s2": 12,
+    "z1sqr": 13,
+    "z2sqr": 14,
+    "h": 15,
+    "r": 16,
+    "hsqr": 17,
+    "rsqr": 18,
+    "hcub": 19
+  },
+  "steps": [
+    {
+      "sourceLines": [
+        2037
+      ],
+      "sourceText": [
+        "LDacc (z2in)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 5,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2038
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2039
+      ],
+      "sourceText": [
+        "ST (z2sqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 14,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2040
+      ],
+      "sourceText": [
+        "LDt (z2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 5,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2041
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2042
+      ],
+      "sourceText": [
+        "LDt (y1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 1,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2043
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2044
+      ],
+      "sourceText": [
+        "ST (s1)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 11,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2046
+      ],
+      "sourceText": [
+        "LDacc (z1in)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 2,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2047
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2048
+      ],
+      "sourceText": [
+        "ST (z1sqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 13,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2049
+      ],
+      "sourceText": [
+        "LDt (z1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 2,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2050
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2051
+      ],
+      "sourceText": [
+        "LDt (y2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 4,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2052
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2053
+      ],
+      "sourceText": [
+        "ST (s2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 12,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2055
+      ],
+      "sourceText": [
+        "LDt (s1)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 11,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2056
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2057
+      ],
+      "sourceText": [
+        "ST (r)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 16,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2059
+      ],
+      "sourceText": [
+        "LDacc (z2sqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 14,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2060
+      ],
+      "sourceText": [
+        "LDt (x1in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 0,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2061
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2062
+      ],
+      "sourceText": [
+        "ST (u1)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 9,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2063
+      ],
+      "sourceText": [
+        "LDacc (z1sqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 13,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2064
+      ],
+      "sourceText": [
+        "LDt (x2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 3,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2065
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2066
+      ],
+      "sourceText": [
+        "ST (u2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2068
+      ],
+      "sourceText": [
+        "LDt (u1)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 9,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2069
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2070
+      ],
+      "sourceText": [
+        "ST (h)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 15,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2072
+      ],
+      "sourceText": [
+        "LDacc (r)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 16,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2073
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2074
+      ],
+      "sourceText": [
+        "ST (rsqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 18,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2076
+      ],
+      "sourceText": [
+        "LDacc (h)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 15,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2077
+      ],
+      "sourceText": [
+        "CALL p256SqrInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "square",
+      "arithmeticInstructions": 119,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2078
+      ],
+      "sourceText": [
+        "ST (hsqr)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 17,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2080
+      ],
+      "sourceText": [
+        "LDt (h)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 15,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2081
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2082
+      ],
+      "sourceText": [
+        "ST (hcub)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 19,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2084
+      ],
+      "sourceText": [
+        "LDt (s1)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 11,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2085
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2086
+      ],
+      "sourceText": [
+        "ST (s2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 12,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2088
+      ],
+      "sourceText": [
+        "LDacc (z1in)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 2,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2089
+      ],
+      "sourceText": [
+        "LDt (z2in)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 5,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2090
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2091
+      ],
+      "sourceText": [
+        "LDt (h)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 15,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2092
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2093
+      ],
+      "sourceText": [
+        "ST (zout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 8,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2095
+      ],
+      "sourceText": [
+        "LDacc (hsqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 17,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2096
+      ],
+      "sourceText": [
+        "LDt (u1)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 9,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2097
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2098
+      ],
+      "sourceText": [
+        "ST (u2)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2100
+      ],
+      "sourceText": [
+        "p256MulBy2Inline"
+      ],
+      "kind": "call",
+      "call": "double",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2101
+      ],
+      "sourceText": [
+        "LDacc (rsqr)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 18,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2102
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2104
+      ],
+      "sourceText": [
+        "LDt (hcub)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 19,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2105
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2106
+      ],
+      "sourceText": [
+        "ST (xout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 6,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2108,
+        2109,
+        2110,
+        2111
+      ],
+      "sourceText": [
+        "MOVQ acc4, t0",
+        "MOVQ acc5, t1",
+        "MOVQ acc6, t2",
+        "MOVQ acc7, t3"
+      ],
+      "kind": "copy",
+      "bank": "left",
+      "destination": "right",
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2112
+      ],
+      "sourceText": [
+        "LDacc (u2)"
+      ],
+      "kind": "load",
+      "bank": "left",
+      "slot": 10,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2113
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2115
+      ],
+      "sourceText": [
+        "LDt (r)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 16,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2116
+      ],
+      "sourceText": [
+        "CALL p256MulInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "multiply",
+      "arithmeticInstructions": 156,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2118
+      ],
+      "sourceText": [
+        "LDt (s2)"
+      ],
+      "kind": "load",
+      "bank": "right",
+      "slot": 12,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    },
+    {
+      "sourceLines": [
+        2119
+      ],
+      "sourceText": [
+        "CALL p256SubInternal(SB)"
+      ],
+      "kind": "call",
+      "call": "subtract",
+      "arithmeticInstructions": 19,
+      "wordTransfers": 0
+    },
+    {
+      "sourceLines": [
+        2120
+      ],
+      "sourceText": [
+        "ST (yout)"
+      ],
+      "kind": "store",
+      "bank": "left",
+      "slot": 7,
+      "arithmeticInstructions": 0,
+      "wordTransfers": 4
+    }
+  ],
+  "vectorSteps": [
+    {
+      "sourceLines": [
+        2122
+      ],
+      "sourceText": [
+        "MOVOU xout(16*0), X0"
+      ],
+      "kind": "load",
+      "slot": 6,
+      "half": 0,
+      "register": 0
+    },
+    {
+      "sourceLines": [
+        2123
+      ],
+      "sourceText": [
+        "MOVOU xout(16*1), X1"
+      ],
+      "kind": "load",
+      "slot": 6,
+      "half": 1,
+      "register": 1
+    },
+    {
+      "sourceLines": [
+        2124
+      ],
+      "sourceText": [
+        "MOVOU yout(16*0), X2"
+      ],
+      "kind": "load",
+      "slot": 7,
+      "half": 0,
+      "register": 2
+    },
+    {
+      "sourceLines": [
+        2125
+      ],
+      "sourceText": [
+        "MOVOU yout(16*1), X3"
+      ],
+      "kind": "load",
+      "slot": 7,
+      "half": 1,
+      "register": 3
+    },
+    {
+      "sourceLines": [
+        2126
+      ],
+      "sourceText": [
+        "MOVOU zout(16*0), X4"
+      ],
+      "kind": "load",
+      "slot": 8,
+      "half": 0,
+      "register": 4
+    },
+    {
+      "sourceLines": [
+        2127
+      ],
+      "sourceText": [
+        "MOVOU zout(16*1), X5"
+      ],
+      "kind": "load",
+      "slot": 8,
+      "half": 1,
+      "register": 5
+    },
+    {
+      "sourceLines": [
+        2131
+      ],
+      "sourceText": [
+        "MOVOU X0, (16*0)(AX)"
+      ],
+      "kind": "store",
+      "register": 0,
+      "slot": 0,
+      "half": 0
+    },
+    {
+      "sourceLines": [
+        2132
+      ],
+      "sourceText": [
+        "MOVOU X1, (16*1)(AX)"
+      ],
+      "kind": "store",
+      "register": 1,
+      "slot": 0,
+      "half": 1
+    },
+    {
+      "sourceLines": [
+        2133
+      ],
+      "sourceText": [
+        "MOVOU X2, (16*2)(AX)"
+      ],
+      "kind": "store",
+      "register": 2,
+      "slot": 1,
+      "half": 0
+    },
+    {
+      "sourceLines": [
+        2134
+      ],
+      "sourceText": [
+        "MOVOU X3, (16*3)(AX)"
+      ],
+      "kind": "store",
+      "register": 3,
+      "slot": 1,
+      "half": 1
+    },
+    {
+      "sourceLines": [
+        2135
+      ],
+      "sourceText": [
+        "MOVOU X4, (16*4)(AX)"
+      ],
+      "kind": "store",
+      "register": 4,
+      "slot": 2,
+      "half": 0
+    },
+    {
+      "sourceLines": [
+        2136
+      ],
+      "sourceText": [
+        "MOVOU X5, (16*5)(AX)"
+      ],
+      "kind": "store",
+      "register": 5,
+      "slot": 2,
+      "half": 1
+    }
+  ],
+  "excludedPointerInstructions": [
+    {
+      "sourceLine": 2129,
+      "text": "MOVQ rptr, AX",
+      "reason": "Pointer-only ABI administration."
+    },
+    {
+      "sourceLine": 2130,
+      "text": "MOVQ $0, rptr",
+      "reason": "Pointer-only ABI administration."
+    }
+  ],
+  "calls": {
+    "square": 4,
+    "multiply": 12,
+    "subtract": 6,
+    "double": 1
+  },
+  "arithmeticInstructions": 2481,
+  "wordTransfers": 172,
+  "vectorWordTransfers": 24
+}
