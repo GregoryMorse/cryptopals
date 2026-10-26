@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-26. A4 contains **99 directly compiled endpoints in
 seven modules**, with no diagnostics. The combined current-source audit
-passes **4,292 exact endpoints** across **1,875 local modules**, with
-all **1,882 main source pins** matching and only the standard axioms.
+passes **4,344 exact endpoints** across **1,886 local modules**, with
+all **1,893 main source pins** matching and only the standard axioms.
 The three existing query families keep 2 GiB caps; the twelve-endpoint
 Hasse-consumer family uses 4 GiB. **A4 is closed for the stated
 mathematical domains.** See the
@@ -116,7 +116,9 @@ reference powers. The isolated C# build treats warnings as errors and
 uses checked arithmetic. Its integer-square-root dependencies are copied
 as an exact source slice from the existing arithmetic implementation;
 no unrelated challenge runner is executed. Both languages reject six
-invalid arithmetic inputs, and three audit-configuration regressions pass.
+invalid arithmetic inputs, and five audit-configuration regressions pass.
+The latter now include exact dependency-family partitioning and duplicate
+query rejection, added by the coefficient-work audit.
 
 The general and cardinality claims are Lean results. These finite host
 checks provide implementation evidence alongside them.

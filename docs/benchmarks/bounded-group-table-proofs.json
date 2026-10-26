@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-25T23:37:21.477565+00:00",
+  "recordedAtUtc": "2026-10-26T00:27:13.775307+00:00",
   "passed": true,
   "status": "M11-mathematical-endpoint-closed",
   "theorems": 122,
@@ -141,8 +141,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4292,
-  "localDependencyModules": 1875,
+  "combinedMathematicalEndpoints": 4344,
+  "localDependencyModules": 1886,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -551,6 +551,19 @@
       "memoryCapMiB": 2048,
       "exitCode": 0,
       "querySourceSha256": "b968dfdd3c767f2a8f72da1186886fec80de33e136b29e7fb98dd7b05e70f7af"
+    },
+    {
+      "name": "IntegerPolynomialWork",
+      "modules": [
+        "IntegerCoefficientMass",
+        "SchoofSchoolbookBounds",
+        "SchoofSchoolbookWork",
+        "SchoofCoefficientBitBudget"
+      ],
+      "theorems": 52,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "735f10a3f4729e12288a22b081b6674bb5cab9544f752121558df24bb23a1800"
     },
     {
       "name": "NumericalLll",
@@ -2427,10 +2440,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "bc0d2cf1fcb73115eba671f516a7723ecde5d37198809e235e47719523422129",
+    "lean/lakefile.toml": "864527edad024cac5b04fe5dbf9dca44030c2ff8afc512a396694e89ff4e1513",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "e9c93099b26da51984a1834c299ba8e2f981503217e63c6069ceb7d14e9c974e",
+    "scripts/check_mathematical_proofs.py": "910cef696332478a8aa3fad1021b3fb79fd56e85129bd287505bf001e0a3e8e1",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3349,7 +3362,18 @@
     "lean/JacobianScalarAPI.lean": "f4661001e11ee00e6babdd299f223cc8b93dfd0a4ea1efe1e7f73cef45c8c6fe",
     "lean/AuditJacobianScalarAPI.lean": "8540e1294d7ecbb679dc1cc48ea275f643301a9e91dccdd19be3e41935904046",
     "lean/JacobianScalarWork.lean": "745799cc0676e63e5a64c1ed3d16d903d357e572fa298cde6e7ce8715602e4c2",
-    "lean/AuditJacobianScalarWork.lean": "317d45e6835936e176ad00096038e081d7ccff8642144d9e74fc0ee229f6796b"
+    "lean/AuditJacobianScalarWork.lean": "317d45e6835936e176ad00096038e081d7ccff8642144d9e74fc0ee229f6796b",
+    "lean/SchoofTorsionRing.lean": "eeb8e7e9ae2dca64fe8c51480316a29979eaaa771aa2f3ab802c3fd7c14ec005",
+    "lean/SchoofIntBridge.lean": "94b54f63b9a176f3268dc1617cabbb18ca22014f5afa9d25f49b2c843b234e16",
+    "lean/SchoofKaratsuba.lean": "4ba3f57287bb578690345c6e23326116ae2ed4c66a4653d0c9b724f8bc35ba4c",
+    "lean/IntegerCoefficientMass.lean": "955aa0a138f06c8d0f691f5ae83bf762048a51b08e285d53823c23c7fd4ee3ab",
+    "lean/AuditIntegerCoefficientMass.lean": "acebf2a3c98bfc27561dad033551aa26ac43280fbd370b43517c92d77e0a24bb",
+    "lean/SchoofSchoolbookBounds.lean": "9f497370beff8094fd74aaca4ab832e67a9c974ffccf14f5ac9dc2c47b6627b2",
+    "lean/AuditSchoofSchoolbookBounds.lean": "c74e11e815175fd7a6a1c966994356c8f3de0f217c607a62261210753a7f706a",
+    "lean/SchoofSchoolbookWork.lean": "02e26cd879334ea77820110fdbaeacba8bf138d50bae79b6f0c52523ca32a050",
+    "lean/AuditSchoofSchoolbookWork.lean": "0f1329334e600ddc8f16857e701919f464e3df0ec262700738d54be33b609c11",
+    "lean/SchoofCoefficientBitBudget.lean": "95859ab536896eb563338941589d17c44b7a4653f22981d5f6baadd0e9d57787",
+    "lean/AuditSchoofCoefficientBitBudget.lean": "da590937bfd8c71e554ffe5341c57acdfacb97a3a63a0bee268a76a64b5548c9"
   },
   "scope": "Complete deterministic mathematics of source-shaped repeated-point baby/giant walks, paired and split masked arrays, arbitrary hash collisions, first-insert duplicates, insertion nonexhaustion under the computed capacity, exact rejection/completeness and exact exponents below the base order. The actual doubling constructor returns the least adequate power of two; the manual integer square root and computed allocation sizes discharge all capacity premises. Canonical coordinate keys are injective and the two XOR hashes agree. The certified published base covers every 32-bit interval and arbitrary interval subtraction. Worst-case slot examinations are at most 2*width*capacity and less than 8*width^2, including terminal probes and collisions. The full 32-bit capacity is 131072 with at most seventeen doublings. The monotone coordinate cursor returns the first accepted payload and next cursor, counts exhaustion exactly and covers every canonical field coordinate. Nonresidue existence and a complete scan discharge totality of reused manual Tonelli updates; the numeric minimum root and constructed point lift equal their canonical specifications. The root theorem uses the full p-2 budget, not an unproved claim about shorter native budgets. No successful table, supplied capacity, root or nonresidue certificate is a premise. Native compiler/array/curve-arithmetic adapters, fault predicates, SHA-256 interpretation, oracle execution and physical/cryptographic distribution claims remain delegated."
 }

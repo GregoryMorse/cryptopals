@@ -69,8 +69,8 @@ identity and both complete optimized register schedules are proved in A3a.3.
 
 All modules and their `Audit...` counterparts are registered. Every endpoint
 is included by name in `scripts/check_mathematical_proofs.py`.
-The completed combined audit passes **4,292 exact mathematical endpoints**
-across **1,875 local source/audit modules**, with all **1,882 input pins**
+The completed combined audit passes **4,344 exact mathematical endpoints**
+across **1,886 local source/audit modules**, with all **1,893 input pins**
 matching. Every new endpoint has only standard axiom dependencies.
 
 | Module | Endpoints | Mathematical result |

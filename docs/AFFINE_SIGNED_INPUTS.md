@@ -4,8 +4,8 @@ Checkpoint: 2026-10-26. This extension of mathematical gate M13 adds
 **32 exact endpoints** in two modules. It closes two boundaries left by
 the earlier proofs: arbitrary signed public coordinates, and the cost
 of the API membership checks. Both sources compile without diagnostics
-on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes **4,292 exact endpoints** across **1,875 local
-modules** with all **1,882 pinned inputs** current. Only `propext`,
+on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes **4,344 exact endpoints** across **1,886 local
+modules** with all **1,893 pinned inputs** current. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The new source/audit targets
 and its relevant query family use `-M 2048`; retained dependency caps are unchanged.
 

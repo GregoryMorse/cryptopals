@@ -1,0 +1,136 @@
+# Schoof coefficient bit-work obligations
+
+Checkpoint: 2026-10-26. **A6a closes 52 endpoints in four modules** for
+signed schoolbook convolution and its final normalization. Every new
+module directly compiles without diagnostics at `-M 2048`. The
+[focused proof receipt](benchmarks/schoof-schoolbook-work-proofs.json)
+records the combined current-source axiom audit.
+The complete gate passes **4,344 exact endpoints** over **1,886 local
+modules**, with **1,893 main source pins** current and standard axioms only.
+
+The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
+limit during interpreter setup. The audit now queries the 52 cost
+endpoints in a separate 2 GiB family, preserving the exact endpoint set.
+[The measured failure](benchmarks/schoof-work-audit-memory.json) and five
+passing configuration regressions record the reason and coverage checks.
+No source or query cap was raised for this component.
+
+This addresses the cost limitation explicitly retained in the
+[research audit](RESEARCH_PAPERS.md): finite torsion-test or coefficient-
+operation counts do not, by themselves, bound coefficient bit work.
+The completed correctness proofs of Schoof and guarded SEA remain valid.
+Full counter bit-complexity composition is a separate mathematical gate.
+
+## Signed coefficients and every source prefix
+
+For an integer coefficient list `v`, define
+
+```text
+mass(v) = sum(abs(coefficient) for coefficient in v).
+```
+
+Every coefficient has absolute value at most `mass(v)`. Before reducing
+modulo the field, the actual schoolbook convolution has mass at most
+`mass(left) * mass(right)`. The same envelope covers every completed-row
+prefix and every partially completed row of its initially zero array.
+Negative inputs and cancellation are included. These are results about
+the computed loops, without a supplied successful trace.
+
+The useful Karatsuba building block is also proved: adding the low and
+high halves has mass at most the original array's mass. Addition,
+subtraction, multiplication, zero padding, shifts and individual array
+updates have proved envelopes. This does not yet certify every reached
+Karatsuba intermediate or its complete work recurrence; that is A6b.
+
+| Module | Endpoints | Exact result |
+| --- | ---: | --- |
+| [IntegerCoefficientMass](../lean/IntegerCoefficientMass.lean) | 18 | Signed l1 mass; coefficient/index bounds; append/split/take/drop; padded sums, differences, scalar products, convolution, shifts and binary-size consequences. |
+| [SchoofSchoolbookBounds](../lean/SchoofSchoolbookBounds.lean) | 12 | The existing integer array update, full row, zero-skipping rows, completed-row prefixes and partial rows have the proved mass envelopes. The exact raw convolution has the source length and normalizes to the existing verified manual multiplication. |
+| [SchoofSchoolbookWork](../lean/SchoofSchoolbookWork.lean) | 13 | Actual state-dependent multiply/add charges, both hosts' exact update counts, zero-row cost, complete loop cost and final normalization cost. |
+| [SchoofCoefficientBitBudget](../lean/SchoofCoefficientBitBudget.lean) | 9 | Constant-free coefficient bit envelopes, every partial-row coefficient, monotone cost budgets, complete normalized reference-route bound and canonical field-input specialization. |
+
+The source loops are Python's
+[`_schoolbook_convolution`](../Python/Set8/division_polynomials.py)
+and C#'s `PolynomialField.SchoolbookConvolution` in
+[Schoof.cs](../CSharp/Set8/Schoof.cs). C# executes `n*m` multiply/add
+updates. Python skips zero left coefficients and executes
+`nonzero(left)*m` updates. Empty-input returns are included. The previously
+proved zero-row identity justifies using the same reached coefficient
+states for both cost models.
+
+## Explicit cost model and bound
+
+One integer addition, multiplication or remainder receives the conservative
+elementary charge
+
+```text
+(bitlength(abs(left)) + bitlength(abs(right)) + 1)^2.
+```
+
+Each convolution update charges its actual multiplication, addition and
+five administration units. Row/control checks and final coefficient
+remainders/trimming are charged separately. The model concerns the
+arithmetic core; it is not a verified model of native allocation, garbage
+collection, iterator internals, compiler output or wall time.
+
+Let `n,m` be the input lengths, `bL,bR` bounds on absolute input coefficient
+bit lengths, and `bP=bitlength(p)`. Put
+
+```text
+B = bitlength(n) + bitlength(m) + bL + bR + 1
+U = 2*(2*B + 1)^2 + 5
+T = n*(m*U + 4) + (n+m)*((B+bP+1)^2 + 2) + 2.
+```
+
+Lean proves the normalized schoolbook arithmetic cost is at most `T`
+for either host's row policy. This includes arbitrary signed input arrays.
+Every raw output and partial-row coefficient has bit length at most `B`.
+For canonical field coefficients, `bL=bR=bP` suffices. Actual field
+execution uses a positive prime modulus; the cost function alone is a
+total mathematical expression for every natural `p`.
+
+No multiplication or reduction implementation is switched to establish
+this bound. The efficient Karatsuba and cached-Newton paths stay in place;
+this first theorem certifies their existing manual reference component.
+
+## Independent source instrumentation
+
+[The checker](../scripts/check_schoof_schoolbook_work.py) passes
+**1,920 signed input pairs**, including exhaustive arrays of length 0–3
+over `{-1,0,1}`, zero rows, unbalanced lengths, widths around the 64-cell
+cutoff and coefficients through 1,024 bits. It observes **493,828 Python**
+and **658,404 C# multiply/add updates**.
+
+Python executes its unchanged production function on instrumented integer
+subclasses and compares with ordinary integers. C# executes an exact source
+slice of its original method, then a copy whose single multiply/add
+statement calls a checked instrumentation wrapper. Both outputs agree
+with each other and an independent convolution. Every reached update
+checks its l1 envelope; update counts and arithmetic charges agree with
+the formal models. This supplements the universal proofs.
+
+```text
+python scripts/check_schoof_schoolbook_work.py
+python scripts/check_mathematical_proofs.py --refresh
+```
+
+## Remaining mathematical cost rounds
+
+These are additional cost obligations, not reopened curve-counting
+correctness or protocol tasks. Each needs an actual source-shaped cost
+theorem, a standard-axiom audit and a source/proof map before closure.
+
+| Round | Concrete exit gate |
+| --- | --- |
+| A6a | **Closed:** the signed schoolbook loops, every prefix, exact host update counts and full normalized reference arithmetic budget above. |
+| A6b | All reached Karatsuba subarrays, signed middle/recombination prefixes, source output padding and threshold/unbalanced branches have bounded lengths/heights. Prove the complete recursive arithmetic budget without replacing the fast implementation. |
+| A6c.1 | The source's canonical schoolbook quotient reduction and division loops have bounded unreduced subtract/multiply operands, exact row/trim counts and complete coefficient bit-work budgets. |
+| A6c.2 | Compose polynomial Euclid, extended coefficients, manual field inverses and final certificate checks into a bounded source cost. Include nonunit rejection and all discarded intermediate states. |
+| A6c.3 | Prove actual cached Newton precision growth, convolution/truncation/verification costs and cache hit/miss/reset behavior; compose both reduction thresholds. |
+| A6d.1 | Compose binary modular powers, Frobenius preparation and memoized division-polynomial work over the selected auxiliary degrees. Include final squarings and cache administration. |
+| A6d.2 | Compose the full split/retry, curve operations, CRT and fast-controller/fallback coefficient budgets with the existing exact call-count theorems. |
+| A6e | Bound the actual auxiliary-prime search and selected degrees in the field bit size. State precisely which classical asymptotic follows; separate any heuristic SEA speed claim. |
+
+The parent execution queue remains **58 rows: 28 closed, 4 superseded,
+26 open**. This work neither implements a protocol nor supplies a new
+cryptographic distribution hypothesis.

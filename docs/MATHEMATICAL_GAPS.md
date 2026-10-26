@@ -7,15 +7,24 @@ workstream handles pure mathematics and Lean proofs. Protocol execution,
 attack implementation, cryptographic distribution hypotheses and operational
 failure accounting belong to the separately delegated workstream.
 
-The identified pure-mathematics queue is closed for its explicitly stated
+The identified correctness and finite-work queue is closed for its stated
 domains: M01–M16, A1–A2, all A3 arithmetic/composition substeps, A4 standard
-curve cardinality, and A5 general Jacobian scalar APIs. The latest gap was
+curve cardinality, and A5 general Jacobian scalar APIs. That last gap was
 the arbitrary-start API contract; its 57 endpoints remove a starting-point
 subgroup restriction and prove exact cross-language coordinates, guards
 and outer-loop call counts. See [the A5 proof map](JACOBIAN_SCALAR_API.md).
 This does not assert an unconditional result where a named distribution,
 separation or geometric-domain hypothesis remains explicit. The delegation
 list at the end identifies the remaining mixed parent obligations.
+
+**A6: complete coefficient bit complexity remains open.** The broader
+research audit explicitly excluded this from its Schoof coefficient-call
+budgets. A6a now closes 52 endpoints for signed schoolbook convolution,
+every source prefix, both hosts' update counts and complete normalized
+arithmetic-core work. The efficient Karatsuba, quotient/Euclid/Newton,
+Frobenius, controller and prime-search cost composition remains. See
+[the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
+This is additional pure mathematics, with no protocol or distribution task.
 
 The original **twelve scoped mathematical tasks remain closed**. A follow-on
 audit extracted **M13: affine group arithmetic** from mixed row 35’s native
@@ -316,8 +325,9 @@ by the checks is corrected in Python/C#. See [its proof map](AFFINE_GROUP_ARITHM
 
 The original scoped mathematics queue and the A3–A5 arithmetic
 composition extensions recorded below are closed for their stated
-domains. No further unclosed pure-mathematics round is currently identified
-in this decomposition. Native execution, SHA/fault predicates, protocols,
+domains. The broader cost audit adds the open A6 rounds in
+[the coefficient-work map](SCHOOF_COEFFICIENT_WORK.md); A6a's signed
+schoolbook component is closed in 52 endpoints. Native execution, SHA/fault predicates, protocols,
 distribution hypotheses and operational failure composition remain in the
 parent ledger for the separately delegated workstream. Its open count is
 not reduced merely because a mathematical subgate closes.
@@ -355,8 +365,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1875-local-module**
-freshness check and **4,292-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1886-local-module**
+freshness check and **4,344-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -469,7 +479,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1882 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1893 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

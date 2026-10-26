@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,292 exact endpoints covering eighteen closed mathematical tasks
+records 4,344 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -30,6 +30,12 @@ prefix APIs, exact Python/C# coordinate equality, complete signed guards
 and counted outer-loop calls; see [the API map](JACOBIAN_SCALAR_API.md).
 This extends the source/arithmetic boundary and introduces no new paper
 or population assumption.
+A6a adds 52 endpoints for signed schoolbook convolution, every reached
+array prefix, both hosts' update counts and complete normalized arithmetic-
+core bit work at 2 GiB. Full fast polynomial and whole-counter coefficient
+bit complexity remains open in
+[the precisely divided A6 rounds](SCHOOF_COEFFICIENT_WORK.md). The closed
+Schoof/SEA correctness gate does not itself prove that cost claim.
 These deterministic results add no cryptographic distribution law.
 The collision model must cover the complete derived-tag service, including
 the SHA-256 key derivation, and compare wrong candidates to the fixed true
@@ -2286,6 +2292,16 @@ counterexample and the exact source location.
 
 ### Schoof and SEA: current evidence and completion gates
 
+**Historical proof-development ledger, retained for provenance.** The
+geometric and source obligations marked open in this section were recorded
+before the 2026-10-23 closure summarized at the top of this document.
+The current guarded finite-field and complete-controller contracts are in
+[SEA_CONTROLLER.md](SEA_CONTROLLER.md), [SEA_REGULAR_TARGET.md](SEA_REGULAR_TARGET.md)
+and [SEA_UNIT_DOMAIN.md](SEA_UNIT_DOMAIN.md). Their explicit domains still
+apply; older conditional theorems keep their original hypotheses. The
+coefficient bit-complexity limitation below remains current and is now
+tracked by [A6](SCHOOF_COEFFICIENT_WORK.md).
+
 **Current gate: closed (2026-10-23).** The tables below are a retained
 construction record; their former open gaps are discharged by the final
 [controller and geometry endpoints](SEA_CONTROLLER.md). The definitive
@@ -2880,6 +2896,10 @@ costs, the trial-division prime search and their full composition need the
 separate cost statements required for any advertised asymptotic claim.
 Bertrand alone is not a sharp prime-density bound for classical Schoof
 complexity.
+The additional [A6 cost audit](SCHOOF_COEFFICIENT_WORK.md) now proves
+the signed schoolbook convolution and final-normalization component.
+Karatsuba, quotient/Euclid/Newton, Frobenius/controller composition and
+selected-prime cost bounds remain explicit separate mathematical rounds.
 
 Verification boundaries:
 
@@ -3806,6 +3826,13 @@ Recover and pin those exact versions before extending their theorem-level
 claims. The specific MD4/RC4 errata ledgers remain the detailed evidence.
 
 ### SEA invariant-coordinate bridge, 2026-10-18
+
+This dated development record is superseded for completion status by the
+2026-10-23 controller/geometry closure at the top of this document. Its
+older “remaining” statements describe the then-current intermediate
+theorems. Consult [the current controller map](SEA_CONTROLLER.md) for the
+proved guarded domains and the separate [A6 map](SCHOOF_COEFFICIENT_WORK.md)
+for mathematical cost obligations.
 
 The finite-field Elkies route now has a formal local-coordinate prefix for
 the source curve. `SEAElkiesInvariantXUnit` identifies the genuine

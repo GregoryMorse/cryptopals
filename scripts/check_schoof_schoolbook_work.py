@@ -250,8 +250,13 @@ def main():
         cases=len(cases),
         pythonUpdates=python_updates,
         csharpUpdates=csharp_updates,
-        largestInputLength=127,
-        largestInputCoefficientBits=1024,
+        largestInputLength=max(len(values) for pair in cases for values in pair),
+        largestInputCoefficientBits=max(
+            abs(value).bit_length()
+            for pair in cases
+            for values in pair
+            for value in values
+        ),
         nativeMethodSourceSha256=sha256(method.encode()).hexdigest(),
         scope="Exact raw source method, instrumented source method, independent signed convolution and every-update l1 envelope. Python instrumentation uses integer subclasses through the unchanged production function; C# instrumentation changes only its multiply/add statement into a checked wrapper and is compared to the exact original method. Counts and arithmetic-core charges match their Lean models. Neither allocation/runtime cost nor full Karatsuba/counter complexity is claimed.",
     )
