@@ -1,0 +1,10 @@
+import SchoofDivisionWrapperWork
+
+#print axioms Cryptopals.SchoofDivisionWrapperWork.normalization_pointwise
+#print axioms Cryptopals.SchoofDivisionWrapperWork.normalization_canonical
+#print axioms Cryptopals.SchoofDivisionWrapperWork.manual_inverse_canonical
+#print axioms Cryptopals.SchoofDivisionWrapperWork.result_exact
+#print axioms Cryptopals.SchoofDivisionWrapperWork.quotient_length_bound
+#print axioms Cryptopals.SchoofDivisionWrapperWork.quotient_canonical
+#print axioms Cryptopals.SchoofDivisionWrapperWork.cost_bound
+#print axioms Cryptopals.SchoofDivisionWrapperWork.manual_route

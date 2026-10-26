@@ -1,0 +1,16 @@
+import SchoofDivisionLoopWork
+
+#print axioms Cryptopals.SchoofDivisionLoopWork.result_exact
+#print axioms Cryptopals.SchoofDivisionLoopWork.rows_bound
+#print axioms Cryptopals.SchoofDivisionLoopWork.updates_exact
+#print axioms Cryptopals.SchoofDivisionLoopWork.pops_telescope
+#print axioms Cryptopals.SchoofDivisionLoopWork.checks_exact
+#print axioms Cryptopals.SchoofDivisionLoopWork.offsets_count
+#print axioms Cryptopals.SchoofDivisionLoopWork.offsets_bound
+#print axioms Cryptopals.SchoofDivisionLoopWork.offsets_decreasing
+#print axioms Cryptopals.SchoofDivisionLoopWork.remainder_canonical
+#print axioms Cryptopals.SchoofDivisionLoopWork.set_canonical
+#print axioms Cryptopals.SchoofDivisionLoopWork.quotient_length
+#print axioms Cryptopals.SchoofDivisionLoopWork.quotient_canonical
+#print axioms Cryptopals.SchoofDivisionLoopWork.reached_cost_bound
+#print axioms Cryptopals.SchoofDivisionLoopWork.cost_bound
