@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **4,649 exact endpoints** across **1,958 local source/audit
-modules**, with all **1,965 main pins** matching and only the three standard
+audit passes **4,691 exact endpoints** across **1,966 local source/audit
+modules**, with all **1,973 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -48,10 +48,12 @@ complete gcd/inverse budgets, nonunit rejection and both literal final
 checks, including nonmonic moduli. See [the Euclid map](SCHOOF_EUCLID_WORK.md).
 A6c.3a adds 84 endpoints for exact canonical native Newton steps,
 generated reciprocal cache/session invariants and work, and actual fast
-quotient/guard/remainder correctness. The parent cost gate stays open:
-A6c.3b must compose complete fast-reducer, verification and dispatch work.
-See [the precise remaining subgate](SCHOOF_NEWTON_CACHE_WORK.md).
-Four remaining pure-mathematics cost rounds stay in
+quotient/guard/remainder correctness. A6c.3b closes 42 further endpoints
+for raw operands, complete fast-call and verification work, exact threshold
+dispatch, equal native outputs and retained reciprocal cache state. The
+126-endpoint A6c.3 gate is closed; see
+[the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md).
+Three remaining pure-mathematics cost rounds stay in
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

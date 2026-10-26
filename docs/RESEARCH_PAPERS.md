@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,649 exact endpoints covering eighteen closed mathematical tasks
+records 4,691 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -47,10 +47,12 @@ general canonical nonmonic positive-degree moduli. See
 [the Euclid map](SCHOOF_EUCLID_WORK.md).
 A6c.3a closes another 84 endpoints for exact canonical native Newton
 policies, generated reciprocal caches, complete engine/session work and
-actual fast-reducer quotient/guard/remainder correctness. A6c.3b still
-must compose full fast-wrapper, verification and degree-96 dispatch costs;
-see [the precise exit gate](SCHOOF_NEWTON_CACHE_WORK.md).
-That remaining Newton composition and whole-counter bit complexity stay open in
+actual fast-reducer quotient/guard/remainder correctness. A6c.3b closes
+another 42 endpoints for every raw subtraction operand and complete
+fast-wrapper, verification and degree-96 dispatch work, including retained
+cache state and equal canonical native outputs. This closes A6c.3; see
+[the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md).
+Whole-counter and selected-prime bit complexity stay open in
 [the precisely divided A6 rounds](SCHOOF_COEFFICIENT_WORK.md). The closed
 Schoof/SEA correctness gate does not itself prove that cost claim.
 These deterministic results add no cryptographic distribution law.

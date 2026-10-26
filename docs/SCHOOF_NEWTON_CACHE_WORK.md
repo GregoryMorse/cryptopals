@@ -3,12 +3,14 @@
 **A6c.3a closes 84 exact endpoints in seven modules** for the native
 Newton cache engine and the fast reducer's actual quotient/guard/remainder
 correctness. All new modules and axiom audits use **2,048 MiB**.
-The complete current-source audit passes **4,649 exact endpoints** over
-**1,958 local modules**, with all **1,965 main source pins** matching
-and standard axioms only. Its polynomial-work family has 357 endpoints.
-The parent **A6c.3 cost gate remains open**: its remaining A6c.3b work is
-the complete fast-reducer, verification-helper and threshold-dispatch
-cost composition. Those are the next mathematics obligations.
+The complete current-source audit passes **4,691 exact endpoints** over
+**1,966 local modules**, with all **1,973 main source pins** matching
+and standard axioms only. Its polynomial-work family now has 399 endpoints after A6c.3b.
+A6c.3b subsequently closes the complete fast-reducer, verification-helper
+and threshold-dispatch cost composition in another 42 endpoints. The
+126-endpoint **A6c.3 gate is now closed**; see
+[the final composition map](SCHOOF_FAST_REDUCTION_WORK.md). The original
+84-endpoint component below retains its engine/correctness scope.
 
 The [proof receipt](benchmarks/schoof-newton-cache-work-proofs.json)
 records exact endpoint names, dependencies and current source pins. The
@@ -112,7 +114,7 @@ It does not model native allocation, garbage collection, compiler output
 or wall time. One-time modulus construction and the whole curve-counter
 lifecycle remain part of the later composition gates.
 
-## Fast-reduction correctness and remaining costs
+## Fast-reduction correctness and subsequent cost composition
 
 The new source-shaped fast reducer serves its reciprocal from this
 generated cache. It handles both hosts' input normalization policies and
@@ -124,7 +126,7 @@ reciprocal certificate. The mathematical result includes constant monic
 moduli; normal degree-96 dispatch selects the fast path only above its
 actual threshold.
 
-The remaining **A6c.3b exit gate** is precise:
+The **A6c.3b exit gate**, now completed in the linked 42-endpoint component, was:
 
 1. Bound every raw quotient/product subtraction and verification operand.
 2. Compose preparation, cached request, quotient, high guard, low output,
@@ -134,7 +136,7 @@ The remaining **A6c.3b exit gate** is precise:
 4. Compose the actual degree-96 fast/schoolbook dispatch and its retained
    cache behavior into one complete per-call cost theorem.
 
-These costs are not claimed closed by the correctness proofs above.
+These costs are closed by A6c.3b, rather than by the correctness proofs above.
 
 | Module | Endpoints |
 | --- | ---: |
@@ -163,7 +165,7 @@ project. Every reply satisfies the reciprocal congruence, and each step,
 request and session obeys the proved arithmetic budget. This finite
 receipt covers the cache methods; the universal fast-reducer correctness
 claims come from Lean. Complete fast-wrapper costs and their native
-instrumentation belong to A6c.3b.
+instrumentation are covered by A6c.3b.
 
 ```text
 python scripts/check_schoof_newton_cache_work.py

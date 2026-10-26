@@ -34,11 +34,13 @@ gcd/inverse work and exact success/rejection with both literal final
 guards, including nonmonic moduli. See [its proof map](SCHOOF_EUCLID_WORK.md).
 A6c.3a closes 84 more endpoints for the exact native Newton steps,
 generated reciprocal caches, complete engine/session work and actual
-fast-remainder correctness. The full A6c.3 gate stays open: its A6c.3b
-subgate must compose fast-reducer, verification and degree-96 dispatch
-costs. See [the four-step exit gate](SCHOOF_NEWTON_CACHE_WORK.md).
-**Four ordered pure-mathematics cost rounds remain:** A6c.3 cached Newton;
-A6d.1 modular power/Frobenius/division-polynomial preparation; A6d.2 full
+fast-remainder correctness. A6c.3b closes 42 more endpoints for raw
+subtraction bounds and complete fast-reducer, verification and degree-96
+dispatch costs, including actual retained cache state and equal native
+outputs. The 126-endpoint A6c.3 gate is closed; see
+[the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md).
+**Three ordered pure-mathematics cost rounds remain:** A6d.1 modular
+power/Frobenius/division-polynomial preparation; A6d.2 full
 curve-counter/controller composition; A6e selected-prime/degree bounds. See
 [the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 This is additional pure mathematics, with no protocol or distribution task.
@@ -383,8 +385,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1958-local-module**
-freshness check and **4,649-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1966-local-module**
+freshness check and **4,691-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -497,7 +499,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1965 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1973 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

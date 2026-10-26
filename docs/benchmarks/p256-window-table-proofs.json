@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T04:47:23.515336+00:00",
+  "recordedAtUtc": "2026-10-26T05:35:32.610174+00:00",
   "passed": true,
   "status": "A3c.1a-complete-computed-sixteen-point-raw-array-and-group-table",
   "theorems": 88,
@@ -161,8 +161,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4649,
-  "localDependencyModules": 1958,
+  "combinedMathematicalEndpoints": 4691,
+  "localDependencyModules": 1966,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -575,6 +575,10 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofFastCellWork",
+        "SchoofFastReducerWork",
+        "SchoofReverseInverseVerification",
+        "SchoofReductionDispatchWork",
         "SchoofNewtonStepWork",
         "SchoofNewtonCacheExecution",
         "SchoofNewtonCacheLifecycle",
@@ -612,10 +616,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 357,
+      "theorems": 399,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "7e1d9d5c954db6ff6f89114b96cba57b6cd68c86c1e3f4bb72d0322ea053f167"
+      "querySourceSha256": "7e8c6dd796fa00e70cbccbe077e4a8a59c0bfa132191902d4bb09a68762356f9"
     },
     {
       "name": "NumericalLll",
@@ -2629,10 +2633,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "c137e782348ad7899374788f6a6a4220bdca7228754198aead95eaf699116602",
+    "lean/lakefile.toml": "394a25817385bf3ea5ee3e6e97667e80fb72f38ca2db70bd6a9513230189f836",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "01191b07930b5b5f9521a2233c85fd3033e57f66269a0dba2b1a9407e54cf48a",
+    "scripts/check_mathematical_proofs.py": "edbd5d7ecff50505a357dffd44a7b895a4b2e6b43e02e74b3936fc6ff6d4b832",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3264,7 +3268,15 @@
     "lean/AuditSchoofNewtonFastExecution.lean": "c0331f0fd483c59302b7bbf4796c7d618329227900a2c11cb200d103ca2e8f1c",
     "lean/AuditSchoofNewtonPrecisionWork.lean": "a190c15c82e5b253102895935bd606d6f416be7171e22ea00b2f4c260e9bfca6",
     "lean/AuditSchoofFixedCanonicalArrays.lean": "ef18e17549ff6fd62c71407123d82a5824b42ac5d5a90428844c83ae8f5b6e82",
-    "lean/AuditSchoofNewtonCanonicalStep.lean": "08f2b33ce3af232b9b8585f29f6d7d0e01cdaff9a04ec4eea45ab68c0203dd33"
+    "lean/AuditSchoofNewtonCanonicalStep.lean": "08f2b33ce3af232b9b8585f29f6d7d0e01cdaff9a04ec4eea45ab68c0203dd33",
+    "lean/SchoofFastCellWork.lean": "aaa4a2247e7d7e00c4a21f11365fbf94d7186b1628d1e4f3a8ccf88eab1dd252",
+    "lean/AuditSchoofFastCellWork.lean": "ac1a5f952b22b1f54a5346b6469069ea723345f6773c48ee00d3af8fed89f526",
+    "lean/SchoofFastReducerWork.lean": "19746ee14b14bc80b8f5af83528157c61f91bf6372fca5e622cfd13d733eec7a",
+    "lean/AuditSchoofFastReducerWork.lean": "0fee5a164bbc6a85497bc666fb46085921197c5502fee9496a440483264152f8",
+    "lean/SchoofReverseInverseVerification.lean": "2f8cb11aea5d877bafbebeefc1efcd2a41b107a4dd21449daca862c765d0c29e",
+    "lean/AuditSchoofReverseInverseVerification.lean": "4293e3c35100d5032bc2aded00155cbbac82ee61afa623da2b01fb2d5616e53a",
+    "lean/SchoofReductionDispatchWork.lean": "26ed6e080967a67ef2bf393cb7a6c353094178f4bb1a36feef33280208d31bc5",
+    "lean/AuditSchoofReductionDispatchWork.lean": "1c26e032301da046209827135313b53f5a7b76bc02685c798afcccd46f7ffb5d"
   },
   "sourceScheduleSteps": 31,
   "pointDoubles": 8,
