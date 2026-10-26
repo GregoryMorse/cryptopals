@@ -1,0 +1,13 @@
+import SchoofKaratsubaSource
+
+#print axioms Cryptopals.SchoofKaratsubaSource.middle_length
+#print axioms Cryptopals.SchoofKaratsubaSource.combine_length
+#print axioms Cryptopals.SchoofKaratsubaSource.middle_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.combine_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.integer_rows_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.convolution_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.run_length
+#print axioms Cryptopals.SchoofKaratsubaSource.node_fits
+#print axioms Cryptopals.SchoofKaratsubaSource.run_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.cast_run_polynomial
+#print axioms Cryptopals.SchoofKaratsubaSource.normalized_source_reference

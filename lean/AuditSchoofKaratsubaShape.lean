@@ -1,0 +1,15 @@
+import SchoofKaratsubaShape
+
+#print axioms Cryptopals.SchoofKaratsubaShape.span_zero_left
+#print axioms Cryptopals.SchoofKaratsubaShape.span_zero_right
+#print axioms Cryptopals.SchoofKaratsubaShape.span_positive
+#print axioms Cryptopals.SchoofKaratsubaShape.span_bound
+#print axioms Cryptopals.SchoofKaratsubaShape.split_bounds
+#print axioms Cryptopals.SchoofKaratsubaShape.child_lengths_decrease
+#print axioms Cryptopals.SchoofKaratsubaShape.half_depth
+#print axioms Cryptopals.SchoofKaratsubaShape.sum_lengths_bound
+#print axioms Cryptopals.SchoofKaratsubaShape.subtraction_fits
+#print axioms Cryptopals.SchoofKaratsubaShape.assembly_fits
+#print axioms Cryptopals.SchoofKaratsubaShape.child_product_lengths
+#print axioms Cryptopals.SchoofKaratsubaShape.node_iterations
+#print axioms Cryptopals.SchoofKaratsubaShape.equal_children

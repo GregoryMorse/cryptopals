@@ -1,0 +1,12 @@
+import SchoofKaratsubaEnvelope
+
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.middle_mass
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.combine_prefixes
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.combine_mass
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.combine_uniform
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.child_lengths
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.run_mass
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.height_positive
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.input_height
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.result_height
+#print axioms Cryptopals.SchoofKaratsubaEnvelope.child_height
