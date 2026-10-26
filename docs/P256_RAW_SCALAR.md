@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-26. A3c.2a has **115 directly compiled endpoints in
 19 modules**, using Lean 4.35.0-rc3 with `-M2048` and no diagnostics.
-The combined freshness/axiom audit passes **5,127 exact endpoints** across
-**2,059 local source/audit modules**, with all **2,066 main source pins**
+The combined freshness/axiom audit passes **5,212 exact endpoints** across
+**2,093 local source/audit modules**, with all **2,100 main source pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur; the original
 three family queries use `-M2048`. **A3c.2a is closed for its documented
 bounded raw-input domain.** See the

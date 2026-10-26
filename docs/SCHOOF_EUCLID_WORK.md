@@ -6,9 +6,9 @@ every coefficient update including the terminal discarded coefficient,
 the plain gcd's final monic normalization, nonunit rejection, both final
 inverse guards and complete arithmetic budgets. All new modules and
 axiom audits use **2,048 MiB**.
-The combined current-source audit passes **5,127 exact endpoints** across
-**2,059 local modules**, with all **2,066 main pins** current and standard
-axioms only. The polynomial-work family now has 823 endpoints at 2 GiB after A6d.1c.2a.
+The combined current-source audit passes **5,212 exact endpoints** across
+**2,093 local modules**, with all **2,100 main pins** current and standard
+axioms only. The polynomial-work family now has 908 endpoints at 2 GiB after A6d.1c.2b.
 
 The domain is canonical low-first coefficient arrays over a prime field.
 The plain gcd includes zero inputs. The complete modular inverse uses a
@@ -188,8 +188,8 @@ python scripts/check_mathematical_proofs.py --refresh
 
 A6c.3 subsequently closes cached Newton and full fast-reducer/verification/
 dispatch work; see [the final map](SCHOOF_FAST_REDUCTION_WORK.md).
-Three ordered pure-mathematics cost rounds remain: modular
-power/Frobenius/division-polynomial preparation (A6d.1),
-complete curve-counter/controller composition (A6d.2), and selected-prime/
-degree bounds (A6e). Their [exit gates](SCHOOF_COEFFICIENT_WORK.md) retain
-the full remaining coefficient-bit complexity obligation.
+A6d.1 preparation is subsequently closed by
+[complete weighted memo composition](SCHOOF_WEIGHTED_DIVISION_WORK.md).
+The remaining curve-counter/controller (A6d.2) and selected-prime/degree
+(A6e) gates have [seven concrete exits](SCHOOF_COUNTER_COST_GAPS.md).
+The full remaining coefficient-bit complexity obligation stays explicit.

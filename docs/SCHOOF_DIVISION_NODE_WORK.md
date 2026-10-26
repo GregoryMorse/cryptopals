@@ -3,18 +3,19 @@
 **94 exact endpoints in eight modules** close **A6d.1c.2a**, the raw-base,
 eager-setup and local recurrence-arithmetic component. Every module
 compiled without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The
-combined audit passes **5,127 exact endpoints** across **2,059 local
-modules**, with **2,066 main source pins** current and standard axioms only.
+combined audit passes **5,212 exact endpoints** across **2,093 local
+modules**, with **2,100 main source pins** current and standard axioms only.
 
 The [proof receipt](benchmarks/schoof-division-node-work-proofs.json) records
 the combined audit. The [native receipt](benchmarks/schoof-division-node-work-checks.json)
 records original and instrumented Python/C# executions against manual
 arithmetic references.
 
-**A6d.1c.2b remains open:** complete public-entry/control work and the
-weighted arithmetic sum over the executed memo evaluator and retained
-sessions. Complete division-polynomial preparation and full Schoof/SEA
-bit complexity are not claimed by this local component.
+**A6d.1c.2b is subsequently closed** by
+[85 weighted memo/public-entry endpoints](SCHOOF_WEIGHTED_DIVISION_WORK.md).
+The parent A6d.1 preparation gate is closed. This component retains its
+local 94-endpoint scope; full counter costs and field-bit parameter bounds
+remain in [seven ordered exits](SCHOOF_COUNTER_COST_GAPS.md).
 
 | Module | Endpoints | Result |
 | --- | ---: | --- |
@@ -170,7 +171,13 @@ a fresh tagged cache per public call, while C# retains it across roots.
 Eager free-route setup is checked on every call. Extra F normalizations
 and per-even inverses are observed, not assumed away.
 
-## Remaining mathematical exit: A6d.1c.2b
+## Subsequent closure of A6d.1c.2b
+
+All three exits below are now discharged by
+[85 weighted memo/public-entry endpoints](SCHOOF_WEIGHTED_DIVISION_WORK.md).
+They retain this component's exact 94-endpoint local scope.
+
+### Historical exit specification
 
 1. Extend the successful manual memo evaluator with its actual arithmetic
    report. Prove erasure to the existing value evaluator and exact cache

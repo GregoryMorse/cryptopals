@@ -89,8 +89,8 @@ actual source state, rather than assumed as an accepted trace.
 | **Total** | **84** | **Pure deterministic arithmetic.** |
 
 Each source/audit target and dependency-family axiom query uses `-M 2048`.
-The completed combined audit passes **5,127 exact endpoints** across
-**2,059 local source/audit modules**, with all **2,066 main input hashes**
+The completed combined audit passes **5,212 exact endpoints** across
+**2,093 local source/audit modules**, with all **2,100 main input hashes**
 matching and only standard axioms. The focused receipt additionally pins
 the source transcription and regeneration inputs, for **1,878 hashes**.
 

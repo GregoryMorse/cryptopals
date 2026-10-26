@@ -3,8 +3,8 @@
 **85 exact endpoints in eight modules** establish the deterministic memo
 scheduling and cached-value component of A6d.1c. Every module compiled
 without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The combined audit
-passes **5,127 exact endpoints** over **2,059 local modules**, with all
-**2,066 main source pins** current and standard axioms only. The
+passes **5,212 exact endpoints** over **2,093 local modules**, with all
+**2,100 main source pins** current and standard axioms only. The
 [proof receipt](benchmarks/schoof-memo-schedule-work-proofs.json) records the
 combined axiom audit; the [native receipt](benchmarks/schoof-memo-schedule-work-checks.json)
 records independent manual caches and the original Python/C# routes.
@@ -12,8 +12,8 @@ records independent manual caches and the original Python/C# routes.
 This closes **A6d.1c.1: scheduling, lookup-reference work and cached outputs**.
 [A6d.1c.2a subsequently closes 94 endpoints](SCHOOF_DIVISION_NODE_WORK.md)
 for base expressions, all recurrence temporary operands and complete local
-polynomial arithmetic. **A6d.1c remains open** for full public-entry/control
-and weighted memo/session arithmetic composition, A6d.1c.2b. A cached
+polynomial arithmetic. **A6d.1c is now closed** by
+[85 further weighted memo/public-entry endpoints](SCHOOF_WEIGHTED_DIVISION_WORK.md). A cached
 output's degree bound alone does not bound every intermediate by that same
 degree. Complete Schoof/SEA bit complexity is not claimed.
 
@@ -187,8 +187,9 @@ of this component.
 [A6d.1c.2a now closes 94 endpoints](SCHOOF_DIVISION_NODE_WORK.md) for every
 raw base prefix, eager free setup, derived recurrence temporary operands,
 normalized primitive costs and the complete checked tagged even finish.
-The stronger derived width is 4W+12. The next exit is A6d.1c.2b: weighted
-memo arithmetic and full public-entry/control/setup composition.
+The stronger derived width is 4W+12. A6d.1c.2b subsequently closes weighted
+memo arithmetic and full public-entry/control/setup composition; see
+[the final proof map](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 
 ## Original source inventory (superseded by the local-arithmetic closure)
 

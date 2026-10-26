@@ -3,8 +3,8 @@
 **A6d.1a closes 56 exact endpoints in four modules** for native modular
 multiplication and cache-threaded polynomial powers. All four modules
 compile without diagnostics at **2,048 MiB**. The combined audit passes
-**5,127 exact endpoints** across **2,059 local modules**, with all
-**2,066 main source pins** current and standard axioms only. The source powers include
+**5,212 exact endpoints** across **2,093 local modules**, with all
+**2,100 main source pins** current and standard axioms only. The source powers include
 their final unused square; signed bases need no initial normalization.
 
 The [proof receipt](benchmarks/schoof-cached-power-work-proofs.json) records
@@ -12,13 +12,13 @@ exact theorem names, source pins and the combined standard-axiom audit.
 The [native receipt](benchmarks/schoof-cached-power-work-checks.json)
 records independent source traces and complete cost projections.
 
-**The parent A6d.1 preparation gate remains open.** A subsequent
+**The parent A6d.1 preparation gate is closed.** A subsequent
 [96-endpoint component](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) closes the
 reference/pair power routes, modular sums and the lazy cubic cache. The
 [47-endpoint Frobenius-call component](SCHOOF_FROBENIUS_WORK.md) now closes
 actual call/projection composition. The [58-endpoint construction component](SCHOOF_CONSTRUCTION_WORK.md)
 closes one-time initialization and complete signed entry. Division-polynomial
-memoization is the remaining A6d.1 preparation component. A6d.2 whole-counter composition
+memoization is now closed by [85 weighted evaluator/public-entry endpoints](SCHOOF_WEIGHTED_DIVISION_WORK.md). A6d.2 whole-counter composition
 and A6e selected-prime/degree bounds remain later gates. This component
 adds deterministic arithmetic theorems and no distribution assumption.
 
@@ -196,13 +196,14 @@ The parent A6d.1 exit is now divided precisely:
    **A6d.1b.3b closed:** 58 endpoints derive modulus/eager-value
    initialization and complete signed entry guards/costs; see
    [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-5. **A6d.1c.1 closed, A6d.1c.2 open:** 85 endpoints prove literal tagged/free
+5. **A6d.1c.1 and A6d.1c.2 closed:** 85 endpoints prove literal tagged/free
    memo schedules, cached-output degree/height bounds, manual lookup-reference
    work and retained selected-index sessions. A6d.1c.2a closes another 94
    endpoints for raw bases, eager setup, all recurrence temporaries and complete
    local arithmetic including checked cubic division and computed inverses.
-   A6d.1c.2b must compose weighted memo arithmetic, public entry/control,
-   retained/fresh setup and final normalization. See [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md)
+   A6d.1c.2b closes another 85 endpoints composing weighted memo arithmetic,
+   public entry/control, retained/fresh setup and final normalization. See
+   [the complete weighted cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). See [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md)
    and [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md).
 
 The separate signed-domain inconsistency is fixed: both Python and C#

@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,127 exact endpoints** across **2,059 local source/audit
-modules**, with all **2,066 main pins** matching and only the three standard
+audit passes **5,212 exact endpoints** across **2,093 local source/audit
+modules**, with all **2,100 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -56,8 +56,8 @@ dispatch, equal native outputs and retained reciprocal cache state. The
 A6d.1a closes 56 more endpoints for arbitrary signed cached modular
 products and polynomial powers: exact arrays and quotient-ring semantics,
 derived cache invariants, exact binary counts including the final unused
-square, and complete exponent/product/reduction work. The parent A6d.1
-stays open for memoized division-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
+square, and complete exponent/product/reduction work. The parent A6d.1 preparation gate is now closed by the
+[complete weighted memo composition](SCHOOF_WEIGHTED_DIVISION_WORK.md). A6d.1b.1-2 close another **96 endpoints** for general nonmonic
 reference powers, exact modular sums, lazy cubic state, pair powers and
 both valid ordinate signs, with complete arithmetic costs. See
 [the reference/pair proof map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) and
@@ -71,12 +71,15 @@ image semantics. This closes A6d.1b. A6d.1c.1 adds **85 endpoints** for literal 
 schedules, retained sessions, manual lookup work and derived cached-output
 degree/height bounds. A6d.1c.2a now adds **94 endpoints** for derived raw bases, eager setup and
 complete local recurrence arithmetic, including checked cubic division and
-computed inverses. A6d.1c.2b weighted memo/entry arithmetic remains open;
-see [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+computed inverses. A6d.1c.2b now closes **85 endpoints** for weighted memo arithmetic,
+complete signed public entry and fresh/retained sessions; see
+[the complete memo cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). The parent
+A6d.1 preparation gate is closed. See [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-Three remaining pure-mathematics cost rounds stay in
+Two remaining pure-mathematics cost rounds are subdivided in
+[seven concrete exits](SCHOOF_COUNTER_COST_GAPS.md) and
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

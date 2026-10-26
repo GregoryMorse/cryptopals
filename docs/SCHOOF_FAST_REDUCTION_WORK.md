@@ -3,8 +3,8 @@
 **A6c.3b closes 42 exact endpoints in four modules** for raw subtraction
 operands, both native fast-call cost projections, the reciprocal verifier,
 and degree-96 dispatch. All four modules compile without diagnostics at
-**2,048 MiB**. The combined audit passes **5,127 exact endpoints** over
-**2,059 local modules**, with all **2,066 main pins** current and standard
+**2,048 MiB**. The combined audit passes **5,212 exact endpoints** over
+**2,093 local modules**, with all **2,100 main pins** current and standard
 axioms only. Together with the 84-endpoint
 [cache engine](SCHOOF_NEWTON_CACHE_WORK.md), this closes the **A6c.3
 per-call Newton/reduction cost gate**. One-time modulus construction and
@@ -154,7 +154,9 @@ fast-call and verifier projection obeys its universal budget. Schoolbook
 dispatch here checks returned arrays and cache retention; its full work
 projection has the separate A6c.1 native checker and Lean certificate.
 
-**Three ordered pure-mathematics cost gates remain:** A6d.1 modular
-power/Frobenius/division-polynomial preparation; A6d.2 complete curve-counter
-and controller composition; A6e auxiliary-prime/degree bounds in field bit
-size. See [the ordered work map](SCHOOF_COEFFICIENT_WORK.md).
+**A6d.1 preparation is subsequently closed** by
+[complete weighted memo composition](SCHOOF_WEIGHTED_DIVISION_WORK.md).
+Two parent cost gates remain: A6d.2 complete curve-counter/controller
+composition and A6e auxiliary-prime/degree bounds. Their
+[seven concrete exits](SCHOOF_COUNTER_COST_GAPS.md) retain the remaining
+coefficient-bit complexity obligation.

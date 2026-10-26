@@ -1,8 +1,8 @@
 # Complete quotient construction and signed Frobenius entry
 
 **A6d.1b.3b closes 58 endpoints in four modules**, all directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **5,127
-exact endpoints** across **2,059 local modules**, with **2,066 main
+without diagnostics at **2,048 MiB**. The combined audit passes **5,212
+exact endpoints** across **2,093 local modules**, with **2,100 main
 source pins** current and standard axioms only. Together with the preceding
 47-endpoint call component, this closes the 105-endpoint actual
 initialization/Frobenius/projection gate. **A6d.1b is closed**; the remaining
@@ -196,9 +196,8 @@ source traces, outcomes and complete cost projections. Every request
 starts from the original polynomial and a fresh ring. No cached prepared
 answer is supplied.
 
-**Next: A6d.1c**, both memoized division-polynomial recurrences and complete
-operand/degree/cache accounting. A6d.2 then composes full counter/controller
-costs; A6e bounds the actual auxiliary-prime search and selected degrees in
-field bit size. The parent A6d.1 and full Schoof/SEA bit-complexity gates
-remain open. No protocol, cryptographic distribution or recovery claim is
+**A6d.1c and the parent A6d.1 preparation gate are subsequently closed**
+by [complete weighted memo arithmetic](SCHOOF_WEIGHTED_DIVISION_WORK.md).
+A6d.2 full counter/controller costs and A6e actual auxiliary-prime/degree
+bounds remain open in [seven ordered exits](SCHOOF_COUNTER_COST_GAPS.md). No protocol, cryptographic distribution or recovery claim is
 added by this deterministic arithmetic component.
