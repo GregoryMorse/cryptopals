@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T12:31:31.803750+00:00",
+  "recordedAtUtc": "2026-10-26T14:30:16.154325+00:00",
   "passed": true,
   "status": "full-numerical-kernel-certificate-closed",
   "compilerMemoryCapMiB": 2048,
@@ -13,8 +13,8 @@
   "primitiveRoundsPerCheck": 20,
   "independentBuildJobs": 2,
   "leafBuildSeconds": 2043.411,
-  "combinedMathematicalEndpoints": 4948,
-  "localDependencyModules": 2020,
+  "combinedMathematicalEndpoints": 5033,
+  "localDependencyModules": 2043,
   "standardAxiomsOnly": true,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
@@ -736,10 +736,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "2758f8237f99e1b14ea867847c90853a1dfb137b7243b84ad33ce51bce171c04",
+    "lean/lakefile.toml": "03476a10c50c2895577bb4b9822f39ffb1fecc72d460d2611e33ace49d26086b",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "ca208a495b8824b85f7646fcda4a020fc30f4393046e9349911eec2a3908e693",
+    "scripts/check_mathematical_proofs.py": "26062971512d31601b8ef0275ab937927de44267813291d67adf5e9751040dae",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -2049,7 +2049,30 @@
     "lean/SchoofSignedFrobeniusEntryWork.lean": "3176f62ed4479ae2ae587e639c4ff8d82edf80ebd6e52eaa7dbd7b4a57f10d7f",
     "lean/AuditSchoofSignedFrobeniusEntryWork.lean": "cb6cd1cbb3bbf84a03d571901c0dc377da32f4422210ff124d35b77a9e0b6bb2",
     "lean/SchoofConstructedFrobeniusWork.lean": "bf541f4668510a9394c3be0adaf5c333b993fc72424ad368d46c52dcdfdc36e0",
-    "lean/AuditSchoofConstructedFrobeniusWork.lean": "7c43b7ce37b09294612cb617ed6f6b0536b6cbb9a2afc76ccadbb55b4a38800c"
+    "lean/AuditSchoofConstructedFrobeniusWork.lean": "7c43b7ce37b09294612cb617ed6f6b0536b6cbb9a2afc76ccadbb55b4a38800c",
+    "lean/SchoofRecurrenceSchedule.lean": "066a531c3eca870d380a6f17bade72f0b01c60c7f92f5e9859ed4939ccd971fe",
+    "lean/AuditSchoofRecurrenceSchedule.lean": "dff71d5dfdc7b950ab6ac2343ca72a7ea1f5f125cf74813b826b9f64e47e70c8",
+    "lean/SchoofRecurrenceCover.lean": "feb101c571b0246947c9ce1e598c86bcc8d450765a8e6af3b61d87f86dcd22ce",
+    "lean/AuditSchoofRecurrenceCover.lean": "a8c897b3809b8b21b1cbb3093d4636c5221f8e3f61fb68d8df182f158bda7d70",
+    "lean/SchoofMemoScheduleWork.lean": "e178f4b67269ca7ca67c438a9f22ab5836f9e2480e3dcc38184b2f7c90a6a5bd",
+    "lean/AuditSchoofMemoScheduleWork.lean": "47f671e8defc18f7a4d32787ef5d45e9780a63f456b12aa9f156463a829d10d6",
+    "lean/SchoofDivisionSteps.lean": "5fa26422c0cba61b13640de083005da1fc59da6ab5d486247caf317f91ebe415",
+    "lean/SchoofOddDegree.lean": "27611b164aebb9d16575e23324a76079da060240d03512f3b247bfa3f2319566",
+    "lean/SchoofDivisionSource.lean": "ec425343c352679969298c3c0809bf977016b3394bc68aff12ebcebcb32ee429",
+    "lean/SchoofDivisionCanonical.lean": "cf75b4ffffec84540cf016e4ff1cd754b9ed30eb15ee50e86f27cf3ecd353d0d",
+    "lean/SchoofMemoizedRecurrence.lean": "bdcae95fd800a670647d9c8870da1e604baf0ea21220b73eac10723d6a3142bf",
+    "lean/SchoofDivisionMemo.lean": "3b18a29b7a054cbacd2033af5ff40a77a0fcb2fcfb7fde1822ce70b3b5cb6a52",
+    "lean/SchoofMemoScheduleMeaning.lean": "ef676325e52d80fd8e3a46a01607ed22789c5387533085e2c40eaf1f62e95242",
+    "lean/AuditSchoofMemoScheduleMeaning.lean": "d0d2fb4ff31d1b33fde34c27ea1673084bdef8c9e3c7241020537d24b932bdbb",
+    "lean/SchoofMemoLookupWork.lean": "a790f910d42df86ad1d6543a8a4c519e4c899cc75cb13c2ec28ad974890c147c",
+    "lean/AuditSchoofMemoLookupWork.lean": "4f79fce66cc77306abb9ea15e4ccf2917550939480f588ca8832ab2e6444bb3f",
+    "lean/SchoofDivisionFree.lean": "c0282ce28a736dee86d3b0dc913f99dc7819eb31cf84f0c762ce35e561873a62",
+    "lean/SchoofDivisionFreeMemo.lean": "8b34bd8b449963e7ec2209c384a7cbc8af71d2a5d9b0c57e58ec534f9c982d25",
+    "lean/AuditSchoofDivisionFreeMemo.lean": "69c4dbfc56d02b8ffb7410c2e88bd7a9fe1e2374f6f1ee44ed6d547dea746ec6",
+    "lean/SchoofDivisionMemoBounds.lean": "ca5a0258148687971811b0b90d178a4812e55aad2cd61635f985873ad798141b",
+    "lean/AuditSchoofDivisionMemoBounds.lean": "de8b5eb716c4bb8e6adf71bd2a2f6c18619bf8623495ed62b2de92316a6b241a",
+    "lean/SchoofMemoSessionWork.lean": "4808e195b0903f2eeb71072f68021e15670c987d678897add4aff6afca9415d8",
+    "lean/AuditSchoofMemoSessionWork.lean": "4ed3c69d1386c2268c0dc55520e04a76bfdb4f54f89ee44650ce76401f90ba1a"
   },
   "historicalMonolithicProbe": {
     "sourceSha256": "bac5edb35dc588ede130225053742177945659d64274950aae1fb28923c6fd2e",
@@ -2188,6 +2211,7 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofRecurrenceSchedule",
         "JacobianReductionModes",
         "JacobianPrefixGroup",
         "JacobianInfinityNormalization",
@@ -2464,14 +2488,21 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 3128,
+      "theorems": 3140,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "b968dfdd3c767f2a8f72da1186886fec80de33e136b29e7fb98dd7b05e70f7af"
+      "querySourceSha256": "138797c5b096dbff3abbf6f8d0f7b9ec7c61c73ed758579b4142bd25d727a2ff"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofRecurrenceCover",
+        "SchoofMemoScheduleWork",
+        "SchoofMemoScheduleMeaning",
+        "SchoofMemoLookupWork",
+        "SchoofDivisionFreeMemo",
+        "SchoofDivisionMemoBounds",
+        "SchoofMemoSessionWork",
         "SchoofModulusConstructionWork",
         "SchoofPreparedInitializationWork",
         "SchoofSignedFrobeniusEntryWork",
@@ -2533,10 +2564,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 656,
+      "theorems": 729,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "3d322ea5e637afdbfb8af96149d6c09fac4dda20f589b63926deb41ec42c2ee9"
+      "querySourceSha256": "d5a58a80a48180bdc2ed761329de9c6b1f1e504e94ebbc5f69d77ee8fd6758ae"
     },
     {
       "name": "NumericalLll",

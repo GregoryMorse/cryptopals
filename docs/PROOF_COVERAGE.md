@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **4,948 exact endpoints**
-across **2020 local source/audit modules**, with all **2027 pinned inputs**
+The current mathematics-first checkpoint passes **5,033 exact endpoints**
+across **2043 local source/audit modules**, with all **2050 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -55,7 +55,10 @@ reads, complete work, every returned coordinate/state bound and actual
 first/second image semantics. A6d.1b.3b now adds **58 endpoints** deriving
 nonmonic construction and eager/lazy prepared invariants, with exact root
 acceptance, all signed entry/rejection costs and complete original-modulus
-image semantics. This closes A6d.1b; A6d.1c memoization is next. See
+image semantics. This closes A6d.1b. A6d.1c.1 adds **85 endpoints** for literal memo
+schedules, retained sessions, manual lookup work and derived cached-output
+degree/height bounds. A6d.1c.2 base/intermediate arithmetic remains open;
+see [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 The original twelve tasks and the follow-on affine

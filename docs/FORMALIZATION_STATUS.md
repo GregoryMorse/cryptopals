@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **4,948 exact endpoints** across **2,020 local source/audit
-modules**, with all **2,027 main pins** matching and only the three standard
+audit passes **5,033 exact endpoints** across **2,043 local source/audit
+modules**, with all **2,050 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -67,7 +67,10 @@ reads, complete work, every returned coordinate/state bound and actual
 first/second image semantics. A6d.1b.3b now adds **58 endpoints** deriving
 nonmonic construction and eager/lazy prepared invariants, with exact root
 acceptance, all signed entry/rejection costs and complete original-modulus
-image semantics. This closes A6d.1b; A6d.1c memoization is next. See
+image semantics. This closes A6d.1b. A6d.1c.1 adds **85 endpoints** for literal memo
+schedules, retained sessions, manual lookup work and derived cached-output
+degree/height bounds. A6d.1c.2 base/intermediate arithmetic remains open;
+see [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Three remaining pure-mathematics cost rounds stay in

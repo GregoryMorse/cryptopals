@@ -37,13 +37,13 @@ prepared invariants, exact root acceptance and complete signed entry
 semantics/costs from the original modulus. This closes A6d.1b; see
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Three ordered cost rounds remain.**
-The complete gate passes **4,948 exact endpoints** over **2,020 local
-modules**, with **2,027 main source pins** current and standard axioms only.
+The complete gate passes **5,033 exact endpoints** over **2,043 local
+modules**, with **2,050 main source pins** current and standard axioms only.
 
 The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
 limit during interpreter setup. The initial 52 cost endpoints moved into
 a separate 2 GiB family, preserving the exact endpoint set. That family
-now has 656 endpoints after A6d.1b.3b; its cap remains 2 GiB.
+now has 729 endpoints after A6d.1c.1; its cap remains 2 GiB.
 [The measured failure](benchmarks/schoof-work-audit-memory.json) and five
 passing configuration regressions record the reason and coverage checks.
 No source or query cap was raised for this component.
@@ -161,7 +161,7 @@ theorem, a standard-axiom audit and a source/proof map before closure.
 | A6c.1 | **Closed:** 73 endpoints prove both preparation policies, every canonical multiply/subtract operand, exact row/update/offset/trim counts, the source quotient/remainder, and complete per-call reduction/division bit-work budgets including the manual scalar inverse. See [the full map](SCHOOF_QUOTIENT_WORK.md). |
 | A6c.2 | **Closed:** 70 endpoints prove the generated Euclid trace and nonincreasing opposite-remainder length potential, complete canonical gcd/inverse source results, exact unit/nonunit terminal behavior, general nonmonic final checks and all arithmetic costs including discarded terminal updates. See [the full map](SCHOOF_EUCLID_WORK.md). |
 | A6c.3 | **Closed:** 126 endpoints prove exact canonical native Newton policies, generated cache/session precision and complete engine work, hit/reset behavior, actual fast-reducer correctness without an assumed guard, every raw subtraction operand, complete fast-call/verifier work and actual degree-96 dispatch with equal canonical results and retained reciprocal cache state. See [the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md). |
-| A6d.1 | **In progress:** A6d.1a closes 56 endpoints for arbitrary signed cached modular products and powers, exact source semantics/counts/cache invariants and complete per-call work including the final unused square. A6d.1b.1-2 close 96 further endpoints for standalone reference/pair powers, sums, cubic caching, both signs and full costs. A6d.1b.3a closes actual Frobenius/projection calls in 47 endpoints, with full work and both image semantics under explicit prepared-state contracts. A6d.1b.3b closes initialization and complete signed entry in 58 further endpoints, including original-modulus semantics and every rejection cost; A6d.1c must compose both memoized division-polynomial routes, operand/degree bounds and complete cache accounting. See [the exact exits](SCHOOF_CACHED_POWER_WORK.md). |
+| A6d.1 | **In progress:** A6d.1a closes 56 endpoints for arbitrary signed cached modular products and powers, exact source semantics/counts/cache invariants and complete per-call work including the final unused square. A6d.1b.1-2 close 96 further endpoints for standalone reference/pair powers, sums, cubic caching, both signs and full costs. A6d.1b.3a closes actual Frobenius/projection calls in 47 endpoints, with full work and both image semantics under explicit prepared-state contracts. A6d.1b.3b closes initialization and complete signed entry in 58 further endpoints, including original-modulus semantics and every rejection cost; A6d.1c.1 closes 85 endpoints for literal memo schedules, cached-output degree/height bounds, manual lookup work and retained sessions. A6d.1c.2 must bound raw base/temporary operands and compose all polynomial arithmetic with those schedules; see [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See [the exact exits](SCHOOF_CACHED_POWER_WORK.md). |
 | A6d.2 | Compose the full split/retry, curve operations, CRT and fast-controller/fallback coefficient budgets with the existing exact call-count theorems. |
 | A6e | Bound the actual auxiliary-prime search and selected degrees in the field bit size. State precisely which classical asymptotic follows; separate any heuristic SEA speed claim. |
 
