@@ -1,0 +1,15 @@
+import SchoofNewtonCacheExecution
+
+#print axioms Cryptopals.SchoofNewtonCacheExecution.schedule_exact
+#print axioms Cryptopals.SchoofNewtonCacheExecution.length_exact
+#print axioms Cryptopals.SchoofNewtonCacheExecution.widths_exact
+#print axioms Cryptopals.SchoofNewtonCacheExecution.hit_exact
+#print axioms Cryptopals.SchoofNewtonCacheExecution.cache_canonical
+#print axioms Cryptopals.SchoofNewtonCacheExecution.states_canonical
+#print axioms Cryptopals.SchoofNewtonCacheExecution.states_lengths
+#print axioms Cryptopals.SchoofNewtonCacheExecution.states_count
+#print axioms Cryptopals.SchoofNewtonCacheExecution.reciprocal
+#print axioms Cryptopals.SchoofNewtonCacheExecution.returned_length
+#print axioms Cryptopals.SchoofNewtonCacheExecution.returned_reciprocal
+#print axioms Cryptopals.SchoofNewtonCacheExecution.cost_by_rounds
+#print axioms Cryptopals.SchoofNewtonCacheExecution.logarithmic_cost

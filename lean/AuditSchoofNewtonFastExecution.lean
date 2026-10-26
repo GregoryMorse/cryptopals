@@ -1,0 +1,16 @@
+import SchoofNewtonFastExecution
+
+#print axioms Cryptopals.SchoofNewtonFastExecution.reverse_denotation_congr
+#print axioms Cryptopals.SchoofNewtonFastExecution.high_slice_length
+#print axioms Cryptopals.SchoofNewtonFastExecution.raw_quotient_has_width
+#print axioms Cryptopals.SchoofNewtonFastExecution.quotient_length
+#print axioms Cryptopals.SchoofNewtonFastExecution.quotient_canonical
+#print axioms Cryptopals.SchoofNewtonFastExecution.quotient_denotation
+#print axioms Cryptopals.SchoofNewtonFastExecution.long_difference_remainder
+#print axioms Cryptopals.SchoofNewtonFastExecution.high_guard_accepts
+#print axioms Cryptopals.SchoofNewtonFastExecution.output_denotation
+#print axioms Cryptopals.SchoofNewtonFastExecution.output_remainder
+#print axioms Cryptopals.SchoofNewtonFastExecution.execute_canonical
+#print axioms Cryptopals.SchoofNewtonFastExecution.execute_reciprocal
+#print axioms Cryptopals.SchoofNewtonFastExecution.execute_correct
+#print axioms Cryptopals.SchoofNewtonFastExecution.long_guard_from_cache

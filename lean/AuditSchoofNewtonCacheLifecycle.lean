@@ -1,0 +1,13 @@
+import SchoofNewtonCacheLifecycle
+
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.schedule_exact
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.final_length
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.updates_telescope
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.canonical_cache
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.reciprocal_cache
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.replies_correct
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.cost_by_updates
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.amortized_cost
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.hit_cost
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.fresh_reciprocal
+#print axioms Cryptopals.SchoofNewtonCacheLifecycle.reset_reciprocal

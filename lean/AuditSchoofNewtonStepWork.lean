@@ -1,0 +1,11 @@
+import SchoofNewtonStepWork
+
+#print axioms Cryptopals.SchoofNewtonStepWork.product_cost_bound
+#print axioms Cryptopals.SchoofNewtonStepWork.cell_bits
+#print axioms Cryptopals.SchoofNewtonStepWork.raw_coefficient_bits
+#print axioms Cryptopals.SchoofNewtonStepWork.product_cell_bits
+#print axioms Cryptopals.SchoofNewtonStepWork.constant_absolute
+#print axioms Cryptopals.SchoofNewtonStepWork.constant_sub_bits
+#print axioms Cryptopals.SchoofNewtonStepWork.correction_cost_bound
+#print axioms Cryptopals.SchoofNewtonStepWork.retain_cost_bound
+#print axioms Cryptopals.SchoofNewtonStepWork.step_cost_bound

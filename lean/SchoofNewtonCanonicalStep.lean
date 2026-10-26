@@ -51,7 +51,7 @@ theorem step_canonical (csharp : Bool) (p : Nat) (positive : 0<p) (a inverse : L
   · exact mapped_canonical p positive _
   · exact padded_canonical p positive width _ (normalized_canonical p positive _)
 
-theorem product_denotation (csharp : Bool) (p : Nat) (left right : List Int) :
+theorem product_denotation (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (left right : List Int) :
     denote p (product csharp p left right)=denote p left*denote p right := by
   cases csharp
   · exact SchoofKaratsubaSource.cast_run_polynomial p left right

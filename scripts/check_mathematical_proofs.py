@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofNewtonStepWork",
+    "SchoofNewtonCacheExecution",
+    "SchoofNewtonCacheLifecycle",
+    "SchoofNewtonFastExecution",
     "SchoofNewtonPrecisionWork",
     "SchoofFixedCanonicalArrays",
     "SchoofNewtonCanonicalStep",
@@ -1499,8 +1503,14 @@ def main() -> None:
         "nonunit terminal test is exact, and both final literal guards "
         "accept every unit input with a canonical positive-degree modulus, "
         "including nonmonic moduli. All scalar inverses use the proved "
-        "manual algorithm. Cached Newton, prime-selection and point-counter "
-        "bit-cost composition remain open. "
+        "manual algorithm. The canonical cached Newton engine has exact "
+        "native width traces, identical raw-Python/normalized-C# results, "
+        "every reached cache certificate, precise hit and reset behavior, "
+        "complete step/request costs and a session bound valid for tiny "
+        "consecutive requests. Its actual fast-reducer quotient and high "
+        "guard compute the canonical remainder from the generated cache. "
+        "Complete fast-reducer/verification/threshold-dispatch costs, "
+        "prime-selection and point-counter bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

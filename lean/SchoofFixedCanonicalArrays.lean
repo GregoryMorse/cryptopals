@@ -13,7 +13,7 @@ open SchoofNewtonInteger SchoofNewtonListBridge SchoofNewtonInverse
 
 abbrev cell (values : List Int) (index : Nat) : Int := SchoofPolynomialArithmeticWork.lookup values index
 
-noncomputable def denote (p : Nat) (values : List Int) : Polynomial (ZMod p) :=
+noncomputable def denote (p : Nat) [Fact (Nat.Prime p)] (values : List Int) : Polynomial (ZMod p) :=
   fromCoefficients (castCoefficients p values)
 
 def cells (p width : Nat) (value : Nat → Int) : List Int :=
@@ -31,7 +31,7 @@ theorem cells_canonical (p width : Nat) (positive : 0<p) (value : Nat → Int) :
 theorem cell_canonical (p : Nat) (positive : 0<p) (values : List Int) (index : Nat) (valid : Canonical p values) :
     Cell p (cell values index) := SchoofPolynomialArithmeticWork.lookup_cell p positive values index valid
 
-theorem coefficient_cell (p : Nat) (values : List Int) (index : Nat) :
+theorem coefficient_cell (p : Nat) [Fact (Nat.Prime p)] (values : List Int) (index : Nat) :
     (denote p values).coeff index = (cell values index : ZMod p) := by
   by_cases within : index < values.length
   · rw [denote,fromCoefficients_coeff_in_range _ index (by rw [castCoefficients_length]; exact within),castCoefficients_get p values index within]
@@ -39,7 +39,7 @@ theorem coefficient_cell (p : Nat) (values : List Int) (index : Nat) :
   · rw [denote,fromCoefficients_coeff_outside _ index (by rw [castCoefficients_length]; omega)]
     simp only [cell,SchoofPolynomialArithmeticWork.lookup,List.getElem?_eq_none (by omega : values.length ≤ index),Option.getD_none,Int.cast_zero]
 
-theorem cells_coefficients (p width index : Nat) (value : Nat → Int) :
+theorem cells_coefficients (p : Nat) [Fact (Nat.Prime p)] (width index : Nat) (value : Nat → Int) :
     (denote p (cells p width value)).coeff index = if index<width then (value index : ZMod p) else 0 := by
   rw [coefficient_cell]
   by_cases within : index<width
@@ -49,7 +49,7 @@ theorem cells_coefficients (p width index : Nat) (value : Nat → Int) :
   · have outside : (cells p width value)[index]? = none := List.getElem?_eq_none (by rw [cells_length]; omega)
     simp only [within,↓reduceIte,cell,SchoofPolynomialArithmeticWork.lookup,outside,Option.getD_none,Int.cast_zero]
 
-theorem fixed_width_unique (p : Nat) (positive : 0<p) (left right : List Int) (sameLength : left.length=right.length)
+theorem fixed_width_unique (p : Nat) [Fact (Nat.Prime p)] (positive : 0<p) (left right : List Int) (sameLength : left.length=right.length)
     (hl : Canonical p left) (hr : Canonical p right) (same : denote p left=denote p right) : left=right := by
   apply List.ext_getElem sameLength
   intro index leftRange rightRange
