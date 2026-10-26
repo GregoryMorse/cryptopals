@@ -36,14 +36,14 @@ A6d.1b.3b adds **58 endpoints** deriving nonmonic construction, eager/lazy
 prepared invariants, exact root acceptance and complete signed entry
 semantics/costs from the original modulus. This closes A6d.1b; see
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-**Two parent cost gates remain, with [seven ordered exits](SCHOOF_COUNTER_COST_GAPS.md).**
-The complete gate passes **5,212 exact endpoints** over **2,093 local
-modules**, with **2,100 main source pins** current and standard axioms only.
+**Two parent cost gates remain, with [six remaining ordered exits](SCHOOF_COUNTER_COST_GAPS.md).**
+The complete gate passes **5,291 exact endpoints** over **2,113 local
+modules**, with **2,120 main source pins** current and standard axioms only.
 
 The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
 limit during interpreter setup. The initial 52 cost endpoints moved into
 a separate 2 GiB family, preserving the exact endpoint set. That family
-now has 908 endpoints after A6d.1c.2b; its cap remains 2 GiB.
+now has 987 endpoints after A6d.2a; its cap remains 2 GiB.
 [The measured failure](benchmarks/schoof-work-audit-memory.json) and five
 passing configuration regressions record the reason and coverage checks.
 No source or query cap was raised for this component.
@@ -162,7 +162,7 @@ theorem, a standard-axiom audit and a source/proof map before closure.
 | A6c.2 | **Closed:** 70 endpoints prove the generated Euclid trace and nonincreasing opposite-remainder length potential, complete canonical gcd/inverse source results, exact unit/nonunit terminal behavior, general nonmonic final checks and all arithmetic costs including discarded terminal updates. See [the full map](SCHOOF_EUCLID_WORK.md). |
 | A6c.3 | **Closed:** 126 endpoints prove exact canonical native Newton policies, generated cache/session precision and complete engine work, hit/reset behavior, actual fast-reducer correctness without an assumed guard, every raw subtraction operand, complete fast-call/verifier work and actual degree-96 dispatch with equal canonical results and retained reciprocal cache state. See [the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md). |
 | A6d.1 | **Closed:** cached/reference/pair powers, Frobenius preparation and complete division-polynomial memo arithmetic now compose. The final 85 endpoints derive weighted evaluator/cache reports, every local operand, signed public guards, fresh/retained setup, computed inverses, eager free seeds/factor, final normalization and actual retained public sessions. Existing manual algorithms, Python/C# outputs and the classical polynomial meaning agree. See [the complete map](SCHOOF_WEIGHTED_DIVISION_WORK.md). |
-| A6d.2 | Five ordered exits compose pair/zero-test primitives, projective attempts, factor/sign retry, classical counter/CRT and SEA controller/fallback work. See [the exact gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| A6d.2 | **A6d.2a closed:** 79 endpoints compose pair primitives, generated norm inverses and retained zero/unit-query arithmetic; see [the proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md). Four exits remain for projective attempts, factor/sign retry, classical counter/CRT and SEA controller/fallback. See [the exact gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | A6e | Bound the actual auxiliary-prime search and selected degrees in the field bit size. State precisely which classical asymptotic follows; separate any heuristic SEA speed claim. |
 
 The parent execution queue remains **58 rows: 28 closed, 4 superseded,

@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **5,212 exact endpoints**
-across **2093 local source/audit modules**, with all **2100 pinned inputs**
+The current mathematics-first checkpoint passes **5,291 exact endpoints**
+across **2113 local source/audit modules**, with all **2120 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -62,7 +62,13 @@ complete local recurrence arithmetic, including checked cubic division and
 computed inverses. A6d.1c.2b now closes **85 endpoints** for weighted memo arithmetic,
 complete signed public entry and fresh/retained sessions; see
 [the complete memo cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). The parent
-A6d.1 preparation gate is closed. See [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+A6d.1 preparation gate is closed.
+
+A6d.2a now adds **79 endpoints** for full pair primitives,
+generated norm-inverse attempts, unique certified unit-cache entries and
+zero-query work/soundness for either ordinate sign. See
+[the exact source/proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).

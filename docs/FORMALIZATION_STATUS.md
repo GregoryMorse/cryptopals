@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,212 exact endpoints** across **2,093 local source/audit
-modules**, with all **2,100 main pins** matching and only the three standard
+audit passes **5,291 exact endpoints** across **2,113 local source/audit
+modules**, with all **2,120 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -74,12 +74,18 @@ complete local recurrence arithmetic, including checked cubic division and
 computed inverses. A6d.1c.2b now closes **85 endpoints** for weighted memo arithmetic,
 complete signed public entry and fresh/retained sessions; see
 [the complete memo cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). The parent
-A6d.1 preparation gate is closed. See [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+A6d.1 preparation gate is closed.
+
+A6d.2a now adds **79 endpoints** for full pair primitives,
+generated norm-inverse attempts, unique certified unit-cache entries and
+zero-query work/soundness for either ordinate sign. See
+[the exact source/proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Two remaining pure-mathematics cost rounds are subdivided in
-[seven concrete exits](SCHOOF_COUNTER_COST_GAPS.md) and
+[six remaining concrete exits](SCHOOF_COUNTER_COST_GAPS.md) and
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

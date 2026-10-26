@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Compose remaining pair/zero-test arithmetic, projective attempts, the complete factor/sign retry tree, classical CRT/counter and SEA controller/fallback. Five ordered exits A6d.2a-e are specified in [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | A6d.2a pair/zero-query arithmetic is closed in 79 endpoints. Four exits A6d.2b-e remain: complete projective attempts, factor/sign retry, classical counter/CRT and SEA controller/fallback. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -35,7 +35,7 @@ See [the complete 17-module proof map](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 This includes original signed inputs, rejected calls, computed preparation,
 all miss/hit work, fresh Python calls and actual retained C# public sessions.
 
-The two remaining parent cost gates have **seven concrete proof exits**.
+The two remaining parent cost gates have **six remaining concrete proof exits**.
 They are deterministic algebra, number theory and arithmetic complexity;
 no protocol or cryptographic distribution obligation is introduced.
 
@@ -82,13 +82,19 @@ complete local recurrence arithmetic, including checked cubic division and
 computed inverses. A6d.1c.2b now closes **85 endpoints** for weighted memo arithmetic,
 complete signed public entry and fresh/retained sessions; see
 [the complete memo cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). The parent
-A6d.1 preparation gate is closed. See [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+A6d.1 preparation gate is closed.
+
+A6d.2a now adds **79 endpoints** for full pair primitives,
+generated norm-inverse attempts, unique certified unit-cache entries and
+zero-query work/soundness for either ordinate sign. See
+[the exact source/proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Two ordered pure-mathematics cost gates remain:** A6d.2 full
 curve-counter/controller composition and A6e selected-prime/degree bounds.
-Follow [their seven concrete exits](SCHOOF_COUNTER_COST_GAPS.md) in order. See
+Follow [their six remaining concrete exits](SCHOOF_COUNTER_COST_GAPS.md) in order. See
 [the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 This is additional pure mathematics, with no protocol or distribution task.
 
@@ -432,8 +438,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **2093-local-module**
-freshness check and **5,212-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **2113-local-module**
+freshness check and **5,291-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -546,7 +552,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 2100 pinned input hashes match. Only `propext`,
+update/fold theorems. All 2120 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-26: pair primitives and retained zero/unit-query costs, 79 new endpoints
+
+Ten source/audit pairs close A6d.2a. Native add/negate/subtract, full-product
+scalar multiplication and the source-ordered norm have exact generated
+values, retained reducer/cubic state and complete elementary work bounds.
+All checked norm-inverse attempts are charged, including nonunit rejection.
+Successful inverse normalization, degree and Bezout certificates are derived.
+Unique bounded certified cache entries, immutable copying, exact result/cache
+erasure and zero-query soundness hold at either valid ordinate sign.
+
+Every new source directly compiles with zero diagnostics at **2048 MiB**.
+The combined gate passes **5,291 exact mathematical endpoints** over
+**2,113 local source/audit modules**, with **2,120 main source pins**
+current and standard axioms only. All 47 focused receipts agree with the
+current audit; their union has 2,219 verified source pins.
+
+Independent manual reports and original/instrumented Python/C# routes agree
+on **288 calls per language**, including 48 nonunit rejections, 41 cache hits,
+39 insertions and 16 C# snapshot-mutation probes. Source checkpoints:
+94b1af61 and ad716550. See [the exact map](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+
+Six deterministic mathematical exits remain: complete projective attempts,
+factor/sign retries, classical counter/CRT, SEA controller/fallback,
+actual auxiliary-prime/degree bounds and the composed asymptotic.
+[A6d.2b is next](SCHOOF_COUNTER_COST_GAPS.md). Full counter/SEA coefficient
+bit complexity remains open. This checkpoint changes no protocol or
+cryptographic-distribution obligation.
+
 ## 2026-10-24: complete checked LLL decisions and array replay, 87 new endpoints
 
 Eight source/audit pairs close M06.3b.1's general mathematical checker and
@@ -4013,7 +4041,7 @@ The Python and C# final odd-division guards now independently reconstruct
 compare it with the complete division polynomial. They still require an
 empty Euclidean remainder. `SEAElkiesProductFactorCertificate` proves that
 the reconstructed product equality alone certifies polynomial divisibility;
-its 2,093-job axiom audit passed. `SEAElkiesProductAcceptedTrace` composes
+its 2,113-job axiom audit passed. `SEAElkiesProductAcceptedTrace` composes
 that certificate with the source-shaped initial gcd guards and the checked
 accepted retry. Its trace theorem no longer needs a divider-remainder
 premise, and its 5,083-job audit passed with only standard foundational

@@ -1,8 +1,8 @@
 # Complete quotient construction and signed Frobenius entry
 
 **A6d.1b.3b closes 58 endpoints in four modules**, all directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **5,212
-exact endpoints** across **2,093 local modules**, with **2,100 main
+without diagnostics at **2,048 MiB**. The combined audit passes **5,291
+exact endpoints** across **2,113 local modules**, with **2,120 main
 source pins** current and standard axioms only. Together with the preceding
 47-endpoint call component, this closes the 105-endpoint actual
 initialization/Frobenius/projection gate. **A6d.1b is closed**; the remaining
@@ -199,5 +199,5 @@ answer is supplied.
 **A6d.1c and the parent A6d.1 preparation gate are subsequently closed**
 by [complete weighted memo arithmetic](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 A6d.2 full counter/controller costs and A6e actual auxiliary-prime/degree
-bounds remain open in [seven ordered exits](SCHOOF_COUNTER_COST_GAPS.md). No protocol, cryptographic distribution or recovery claim is
+bounds remain open in [six remaining ordered exits](SCHOOF_COUNTER_COST_GAPS.md). No protocol, cryptographic distribution or recovery claim is
 added by this deterministic arithmetic component.

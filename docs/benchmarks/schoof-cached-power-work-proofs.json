@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T17:33:43.626544+00:00",
+  "recordedAtUtc": "2026-10-26T19:01:18.612256+00:00",
   "passed": true,
   "status": "A6d.1a-cached-polynomial-power-complete-A6d.1b-c-preparation-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -51,8 +51,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5212,
-  "localDependencyModules": 2093,
+  "combinedMathematicalEndpoints": 5291,
+  "localDependencyModules": 2113,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -466,6 +466,16 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofUnitCacheInvariantWork",
+        "SchoofUnitCacheMeaning",
+        "SchoofCanonicalNegationWork",
+        "SchoofPairLinearWork",
+        "SchoofPairScaleWork",
+        "SchoofPairNormWork",
+        "SchoofNormInverseWork",
+        "SchoofPairPrimitiveMeaning",
+        "SchoofUnitCacheLookupWork",
+        "SchoofUnitCacheQueryWork",
         "SchoofMemoCacheQuery",
         "SchoofWeightedMemo",
         "SchoofWeightedMemoArithmetic",
@@ -559,10 +569,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 908,
+      "theorems": 987,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "8ed87b67c6084c9466c1c3a5fc23916231b2b7a2796aac319396393426ac41eb"
+      "querySourceSha256": "56b9dbe44b50cf7f9d291759ba82a4b78808dbea21ab5081adcb4a7a7567d3fc"
     },
     {
       "name": "NumericalLll",
@@ -3081,10 +3091,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "36f2a7dee39cd5529d6103775bba0110663edbe478b954b9f3c3a23d56b548cd",
+    "lean/lakefile.toml": "c5d4cd2400e074a660885011f90813167009e98103b1d8bb3b95a84dd9531475",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "c8b034375fa808b1fb0c380ae427a0405eb87225d3c1ab259b5e7418da62dcab",
+    "scripts/check_mathematical_proofs.py": "53de4f9bb74222e7bef56a18e7471693b9cd3554296d75372bfa30d4a441cd8a",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3217,7 +3227,27 @@
     "lean/SchoofDivisionWeightedPublicSession.lean": "e5af78fc989c406becd38f077902b2408ab84688ee2efa37e7f43ee165543c3f",
     "lean/AuditSchoofDivisionWeightedPublicSession.lean": "4251164befc7269333db6c3ddec422d4da1701ab56bd22d87fa407f296446fc2",
     "lean/SchoofDivisionWeightedAgreement.lean": "a0e4c63983dbba3ea420e7d82da9364b2b6d5ccb20de57ff9e03db8302f27ca5",
-    "lean/AuditSchoofDivisionWeightedAgreement.lean": "d97f95af51eb322258c6e17379353d80c6c2cc7a0e1a7b1498bbfc688e09371f"
+    "lean/AuditSchoofDivisionWeightedAgreement.lean": "d97f95af51eb322258c6e17379353d80c6c2cc7a0e1a7b1498bbfc688e09371f",
+    "lean/SchoofCanonicalNegationWork.lean": "b16bf1d74357bc0cdb61c743228cbc9cefcf47a14bdea47942f42cb3f534a89f",
+    "lean/SchoofPairNormWork.lean": "e8f196a46977b33f7f91e6a0e20fa3c1d47f9e9dc4917a9ed7326ed5713d2934",
+    "lean/SchoofNormInverseWork.lean": "a55aa2931b4fb1058c88d546e63de37a1e02163c041a8536fc2d098137d62db8",
+    "lean/SchoofPairLinearWork.lean": "755581191d01b10c10b98d82f3c5d8b702640a34b8e7acf6afb342b06ea1def3",
+    "lean/SchoofUnitCacheLookupWork.lean": "5f69c98036d5dc558f753c9fad313c051b88662909851f86db36328ef8ccb869",
+    "lean/SchoofPairScaleWork.lean": "6d893cee6ebce67ef3ce3ec046d5d2a1f8a9f0ebd6ad932f93f2a99ed61184ac",
+    "lean/SchoofPairPrimitiveMeaning.lean": "f4a641f56cda0854f0369d0a878f14bab0bf7e266b7f9374c12b6538525a5512",
+    "lean/SchoofUnitCacheQueryWork.lean": "d36ef05e652a3b01dd2f7b803992c6d6baeb25f0afc25b23e556e252d9027ebc",
+    "lean/SchoofUnitCacheInvariantWork.lean": "2ab916a8f1e19c66ad4dea9642faec0b6d571d266361a3936abfc7e7f86a1872",
+    "lean/AuditSchoofUnitCacheInvariantWork.lean": "2171ab4365640ae651d7b162173cc9a977db07d0efd209a95140156c4eb2975d",
+    "lean/SchoofUnitCacheMeaning.lean": "e7278a1494377c7f86f1eeef8edcf0d29e9be85d400d353d0732b5c641e9d782",
+    "lean/AuditSchoofUnitCacheMeaning.lean": "236df51fad01b4df55255466b1d21111738696e2487045eca9d9a037385072fa",
+    "lean/AuditSchoofCanonicalNegationWork.lean": "56c45e71e529042792176815c78a2b863b5d88a863840dc7f2b9bf1482279d35",
+    "lean/AuditSchoofPairLinearWork.lean": "6693fd334a0ed630a52cfdad16d8dcf39357d1a501ef44442cda4b6d0683ed85",
+    "lean/AuditSchoofPairScaleWork.lean": "f51c5eb532dac2b885fbd5f69550a65fcedf2652dee29fb9a0b1ec01949c3ad8",
+    "lean/AuditSchoofPairNormWork.lean": "55f01edbeceb778d787b0e92e0060dd51e8157b20c7401c9574d7c758a81580b",
+    "lean/AuditSchoofNormInverseWork.lean": "a952240cf5fc021861df5767754828bd4de73c04bdcd886d207c91ef8186c2c8",
+    "lean/AuditSchoofPairPrimitiveMeaning.lean": "ac789d6ee9a5998beaabc98c8e9f82eb7f7dffead6fbd597302ddf00b7a661e2",
+    "lean/AuditSchoofUnitCacheLookupWork.lean": "57fba7ce96e53831313379794bd023c47fe9944025e0e1bff6970d48496d7514",
+    "lean/AuditSchoofUnitCacheQueryWork.lean": "d447c7903df3aa75b5dfc0958d062b9706e970ef754d0a0a5b7fa6efaa2f00dc"
   },
   "arbitrarySignedInitialBases": true,
   "noInitialNormalizationPremise": true,
@@ -3259,13 +3289,13 @@
   "oneTimeModulusConstructionCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.2a",
+  "nextPureMathSubgate": "A6d.2b",
   "remainingPreparationSubgates": [],
   "remainingPureMathCostRounds": [
     "A6d.2",
     "A6e"
   ],
-  "scope": "Pure deterministic source polynomial multiplication and powers over prime fields. Signed coefficient height/width bounds replace a false canonical/reduced initial-base premise. Generalized complete Karatsuba and raw-product bit budgets compose with both literal native product policies and actual degree-96 reduction. Every modular-product output is normalized and at most modulus-degree wide. The power accumulator is normalized; every reported array has the proved width/height bounds, with the zero-exponent base retained literally. Every retained cache is positive, canonical, bounded and reciprocal. A generated state-threaded binary loop includes the final unused square, exact bit-length rounds, recursive ones-count multiplication visits, and explicit arbitrary-size exponent tests/parity/shifts. The full cached-polynomial-power arithmetic projection has a universal parameterized budget and erases exactly to the independent manual source binary loop. Quotient-ring correctness covers every monic degree; exact canonical polynomial remainders cover positive degree or positive exponent. Zero exponent literally returns [1] and unchanged cache, including modulo 1. Cached polynomial APIs reject negative exponents. Fresh/reset reciprocal certification is derived. Native source copies and independent models match every recorded exponent, product, cache and output, and an independent manual schoolbook route checks all accepted arrays. Standalone reference/pair APIs, Frobenius/projection, division-polynomial memoization, constructor and full counter/search costs remain explicitly open. No protocol, distribution, recovery, compiler, allocator or wall-time claim. A6d.1b.1-2 subsequently close 96 endpoints for nonmonic reference powers, exact modular sums, cubic lazy caching, pair powers, both valid signs and complete arithmetic costs. Original flags retain their component scope. Actual Frobenius/projection and division-polynomial memoization remain open. A6d.1b.3a subsequently closes 47 endpoints for actual Frobenius/projection calls, native property reads, complete work, all returned coordinate/state bounds and actual image semantics. Original flags retain their component scope. Initial monic-modulus/eager-value/root-validation construction and complete signed entry guards/costs remain open in A6d.1b.3b. A6d.1b.3b subsequently closes 58 endpoints deriving nonmonic construction, eager/lazy prepared values, exact optional-root acceptance and complete signed entry/rejection work from the original modulus. Its composed theorem has no supplied prepared-state premise. Original flags retain their component scope. A6d.1b is closed; A6d.1c division-polynomial memoization is next. A6d.1c.1 subsequently closes 85 endpoints for literal memo schedules, manual cache-reference work, retained sessions and derived cached-value degree/height bounds. Complete base/intermediate arithmetic remains A6d.1c.2. A6d.1c.2a subsequently closes 94 endpoints for all raw base prefixes, eager setup, recurrence temporary operands and complete local polynomial arithmetic including the checked even finish and computed inverses. Full entry/control and weighted memo arithmetic remain A6d.1c.2b. A6d.1c.2b subsequently closes 85 endpoints for the complete weighted memo evaluator, signed public entry, fresh/retained setup, final output work and actual retained public sessions. The parent A6d.1 preparation gate is closed. Full counter/controller composition and field-bit parameter bounds remain A6d.2 and A6e.",
+  "scope": "Pure deterministic source polynomial multiplication and powers over prime fields. Signed coefficient height/width bounds replace a false canonical/reduced initial-base premise. Generalized complete Karatsuba and raw-product bit budgets compose with both literal native product policies and actual degree-96 reduction. Every modular-product output is normalized and at most modulus-degree wide. The power accumulator is normalized; every reported array has the proved width/height bounds, with the zero-exponent base retained literally. Every retained cache is positive, canonical, bounded and reciprocal. A generated state-threaded binary loop includes the final unused square, exact bit-length rounds, recursive ones-count multiplication visits, and explicit arbitrary-size exponent tests/parity/shifts. The full cached-polynomial-power arithmetic projection has a universal parameterized budget and erases exactly to the independent manual source binary loop. Quotient-ring correctness covers every monic degree; exact canonical polynomial remainders cover positive degree or positive exponent. Zero exponent literally returns [1] and unchanged cache, including modulo 1. Cached polynomial APIs reject negative exponents. Fresh/reset reciprocal certification is derived. Native source copies and independent models match every recorded exponent, product, cache and output, and an independent manual schoolbook route checks all accepted arrays. Standalone reference/pair APIs, Frobenius/projection, division-polynomial memoization, constructor and full counter/search costs remain explicitly open. No protocol, distribution, recovery, compiler, allocator or wall-time claim. A6d.1b.1-2 subsequently close 96 endpoints for nonmonic reference powers, exact modular sums, cubic lazy caching, pair powers, both valid signs and complete arithmetic costs. Original flags retain their component scope. Actual Frobenius/projection and division-polynomial memoization remain open. A6d.1b.3a subsequently closes 47 endpoints for actual Frobenius/projection calls, native property reads, complete work, all returned coordinate/state bounds and actual image semantics. Original flags retain their component scope. Initial monic-modulus/eager-value/root-validation construction and complete signed entry guards/costs remain open in A6d.1b.3b. A6d.1b.3b subsequently closes 58 endpoints deriving nonmonic construction, eager/lazy prepared values, exact optional-root acceptance and complete signed entry/rejection work from the original modulus. Its composed theorem has no supplied prepared-state premise. Original flags retain their component scope. A6d.1b is closed; A6d.1c division-polynomial memoization is next. A6d.1c.1 subsequently closes 85 endpoints for literal memo schedules, manual cache-reference work, retained sessions and derived cached-value degree/height bounds. Complete base/intermediate arithmetic remains A6d.1c.2. A6d.1c.2a subsequently closes 94 endpoints for all raw base prefixes, eager setup, recurrence temporary operands and complete local polynomial arithmetic including the checked even finish and computed inverses. Full entry/control and weighted memo arithmetic remain A6d.1c.2b. A6d.1c.2b subsequently closes 85 endpoints for the complete weighted memo evaluator, signed public entry, fresh/retained setup, final output work and actual retained public sessions. The parent A6d.1 preparation gate is closed. Full counter/controller composition and field-bit parameter bounds remain A6d.2 and A6e. A6d.2a subsequently closes 79 endpoints for native pair arithmetic, source-ordered norm, complete generated inverse attempts and retained zero/unit-query costs, including nonunit rejection and both ordinate signs. A6d.2b complete projective-attempt arithmetic is next; full counter/controller and parameter costs remain open.",
   "hostPinRevalidation": {
     "reason": "Negative exponents now reject consistently in reference and pair arithmetic APIs. Native arithmetic checker was genuinely rerun against the modified sources.",
     "nativeReceipt": "schoof-cached-power-work-checks.json",
@@ -3288,5 +3318,7 @@
   "subsequentLocalDivisionPolynomialArithmeticClosed": true,
   "subsequentLocalDivisionPolynomialProofReceipt": "schoof-division-node-work-proofs.json",
   "subsequentCompleteMemoArithmeticClosed": true,
-  "subsequentCompleteMemoProofReceipt": "schoof-weighted-division-work-proofs.json"
+  "subsequentCompleteMemoProofReceipt": "schoof-weighted-division-work-proofs.json",
+  "subsequentPairPrimitiveCostClosed": true,
+  "subsequentPairPrimitiveProofReceipt": "schoof-pair-primitive-work-proofs.json"
 }

@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 5,212 exact endpoints covering eighteen closed mathematical tasks
+records 5,291 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -73,7 +73,13 @@ complete local recurrence arithmetic, including checked cubic division and
 computed inverses. A6d.1c.2b now closes **85 endpoints** for weighted memo arithmetic,
 complete signed public entry and fresh/retained sessions; see
 [the complete memo cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md). The parent
-A6d.1 preparation gate is closed. See [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+A6d.1 preparation gate is closed.
+
+A6d.2a now adds **79 endpoints** for full pair primitives,
+generated norm-inverse attempts, unique certified unit-cache entries and
+zero-query work/soundness for either ordinate sign. See
+[the exact source/proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).

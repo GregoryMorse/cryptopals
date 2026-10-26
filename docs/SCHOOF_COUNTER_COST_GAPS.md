@@ -15,7 +15,7 @@ supplement those universal proofs.
 
 | Order | Exit | Existing mathematical foundation | Missing theorem before closure |
 | --- | --- | --- | --- |
-| 1 | A6d.2a: remaining quadratic-pair primitives | [Pair product](../lean/SchoofPairProductWork.lean), [modular sums](../lean/SchoofModularSumWork.lean), [modular products](../lean/SchoofModularProductWork.lean), [Euclid work](../lean/SchoofPolynomialEuclidWork.lean) | Compose the exact pair add/negate/scale/norm and source zero/unit-test paths. Derive all returned coordinate and state bounds. Charge structural comparisons/cache search, the actual checked norm-inverse attempt on a fresh nonzero value (including failure and certificate checks), copied positive-unit insertions, cache hits and split requests. A semantic gcd-equivalence theorem alone does not bound the native inverse work. |
+| Closed | A6d.2a: remaining quadratic-pair primitives | [79-endpoint proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md) | Complete pair add/negate/subtract/scale/norm, generated inverse attempts including nonunit rejection, unique bounded certified entries, exact query/cache erasure and complete work/soundness for both ordinate signs. |
 | 2 | A6d.2b: complete projective attempt | [Integer projective algorithms](../lean/SchoofIntegerProjective.lean), [literal query program](../lean/SchoofTraceQueries.lean), [query budget](../lean/SchoofQueryBudget.lean), [constructed Frobenius](../lean/SchoofConstructedFrobeniusWork.lean) | Give reached double/add/equality/scalar/trace branches arithmetic reports with erasure to the existing algorithms. Compose actual coordinate costs and query costs with preparation. Include duplicated source expressions, the final scalar-loop square/double where executed, and the omitted final trace-scan addition where not executed. |
 | 3 | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | Charge squarefree/cubic-unit verification, polynomial factor/sign-root construction, exact quotient/inverse checks, child initialization and every aborted parent attempt. Derive child degree/height and reset/retained cache contracts. Compose the generated retry tree with the proved degree/sign weight bound; an assumed successful split cost is not an exit. |
 | 4 | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | Bound source CRT intermediate sizes, computed modular inverses, sign centering, integer square-root bound, the two-torsion residue branch, curve-input/discriminant guards and outer-loop arithmetic. Sum full preparation/retry work over the actual supplied auxiliary-prime list. Keep prime-search cost as an explicit later component until A6e. |
@@ -23,7 +23,8 @@ supplement those universal proofs.
 | 6 | A6e.1: actual search and degree parameters | [Exact trial-prime/search correctness](../lean/SchoofPrimeSearch.lean), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | Bound all tested integer candidates and trial divisions, final selected auxiliary prime, accumulated CRT-modulus size and selected polynomial degrees as functions of field bit size. Handle the skipped field characteristic and both stopping-bound policies. A finite fuel bound alone does not establish the usual polynomial-in-bit-size asymptotic. |
 | 7 | A6e.2: stated end-to-end asymptotic | Exits 1 through 6 and the documented literature audit | Substitute the actual prime/degree bounds into the complete counter budget. State precisely the proved classical bound and the SEA guarantee supported by its deterministic fallback. Keep any faster SEA expectation or prime-type heuristic explicit; do not turn it into an unconditional worst-case theorem. |
 
-The first three exits feed the classical counter; its proved complete
+The closed primitive exit feeds the projective attempt and retry exits;
+their complete cost supplies the classical counter. The counter's complete
 cost then supplies the controller's deterministic fallback. Parameter
 bounds are substituted last so that no intermediate arithmetic theorem
 silently assumes a favorable auxiliary-prime distribution.
@@ -50,7 +51,7 @@ silently assumes a favorable auxiliary-prime distribution.
 
 ## Scope and handoff
 
-These seven exits are deterministic algebra, number theory, arithmetic
+The six remaining exits are deterministic algebra, number theory, arithmetic
 complexity and finite algorithms. They can be completed in this workstream.
 Cryptographic output-distribution assumptions, attack/protocol execution
 and whole-challenge recovery probability accounting remain in the
@@ -65,3 +66,35 @@ For each exit, publish exact theorem names, source/algorithm correspondence,
 native mathematical cross-checks, standard-axiom output and a commit.
 A partial primitive bound must retain an open status for the complete
 counter until its remaining composition exits are proved.
+
+## Source details for the next projective-attempt proof
+
+A6d.2a is closed in [79 endpoints](SCHOOF_PAIR_PRIMITIVE_WORK.md).
+The following source inventory guides A6d.2b; these are proof obligations,
+not a completed point-cost theorem.
+
+The Python `_TorsionComponent.double` wrapper performs its certified zero
+queries and then calls the base doubling method, which repeats literal
+array-zero checks. Its general addition wrapper computes the two z squares
+and h, then delegates to the base addition on the nonzero-h branch. The
+base method recomputes those expressions. C# instead computes s1, s2 and r
+before its h query, even when that query requests a split. Those differences
+affect reached work and reducer/cache order despite identical field results.
+
+| Reached point branch | Explicit pair operations outside zero-query internals |
+| --- | --- |
+| General nonzero doubling | 10 pair multiplications, 5 full-product scalar calls, 1 pair addition and 3 pair subtractions; C# additionally reads/reduces `CurveA`, while Python reads its prepared value. |
+| General distinct-point C# addition | 16 pair multiplications, 1 scalar call and 6 pair subtractions, with 3 certified zero queries. |
+| General distinct-point Python component addition | 20 pair multiplications, 1 scalar call and 7 pair subtractions after wrapper/base recomputation, with 3 certified zero queries and the base method's literal array checks. |
+| Equality with nonzero z coordinates | The x test reaches 4 pair multiplications and 1 subtraction; reaching the y test adds 4 multiplications and 1 subtraction. Both initial z queries are executed before the infinity decision. |
+
+Each scalar call above expands to all five polynomial products and both
+sums already proved in A6d.2a. Each certified zero query can itself generate
+the three-product norm and the full inverse attempt. Abort prefixes and
+the equal/vertical addition branches must be modeled separately.
+
+The internal point-scalar loop is used on nonnegative `field % ell`;
+derive that domain at the caller and include its final unused doubling.
+The trace scan omits its final unused addition. Input tests, source
+property reads and these two different loop endings all need explicit cost
+and erasure statements in A6d.2b.
