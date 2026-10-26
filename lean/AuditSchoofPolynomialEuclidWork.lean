@@ -1,0 +1,12 @@
+import SchoofPolynomialEuclidWork
+
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.per_row_monotone
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.division_cost_uniform
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.stage_cost_bound
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.cost_bound
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.gcd_cost_le
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.gcd_cost_bound
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.one_canonical
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.initial_cost_bound
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.all_initial_sizes
+#print axioms Cryptopals.SchoofPolynomialEuclidWork.all_initial_canonical
