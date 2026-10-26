@@ -141,6 +141,12 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofReachedWork",
+    "SchoofPointRuntime",
+    "SchoofPointArithmetic",
+    "SchoofPointRegisters",
+    "SchoofPointSchedules",
+    "SchoofPointScheduleBounds",
     "SchoofUnitCacheInvariantWork",
     "SchoofUnitCacheMeaning",
     "SchoofCanonicalNegationWork",
@@ -1680,6 +1686,14 @@ def main() -> None:
         "ordinate sign. Rejected inverse attempts insert no unit entry, "
         "while their reducer/cubic state and reached work remain charged. "
         "This closes the remaining pair/zero-query primitive cost gate. "
+        "Another 61 endpoints compose reached-work reports, cache-independent "
+        "query erasure and generated register schedules for the source-order "
+        "double/add/equality arithmetic blocks. Every operand and cache bound "
+        "is derived along the schedule. Exact formula erasure, literal "
+        "operation counts and complete block work include CSharp curve-a "
+        "reads before the inner square, Python wrapper operand order, and "
+        "all work/state retained when the subsequent query splits. "
+        "This closes the straight-line portion A6d.2b.1 only. "
         "Projective attempts, complete retries/counters/controllers and "
         "prime-selection bit-cost composition remain open. "
         "These remain "

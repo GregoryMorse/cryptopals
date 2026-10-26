@@ -1,0 +1,17 @@
+import SchoofPointSchedules
+
+#print axioms Cryptopals.SchoofPointSchedules.double_counts
+#print axioms Cryptopals.SchoofPointSchedules.csharp_front_counts
+#print axioms Cryptopals.SchoofPointSchedules.distinct_tail_counts
+#print axioms Cryptopals.SchoofPointSchedules.python_h_counts
+#print axioms Cryptopals.SchoofPointSchedules.python_r_counts
+#print axioms Cryptopals.SchoofPointSchedules.same_x_counts
+#print axioms Cryptopals.SchoofPointSchedules.same_y_counts
+#print axioms Cryptopals.SchoofPointSchedules.double_reference
+#print axioms Cryptopals.SchoofPointSchedules.csharp_h_reference
+#print axioms Cryptopals.SchoofPointSchedules.csharp_r_reference
+#print axioms Cryptopals.SchoofPointSchedules.python_h_reference
+#print axioms Cryptopals.SchoofPointSchedules.python_r_reference
+#print axioms Cryptopals.SchoofPointSchedules.same_x_reference
+#print axioms Cryptopals.SchoofPointSchedules.same_y_reference
+#print axioms Cryptopals.SchoofPointSchedules.distinct_reference
