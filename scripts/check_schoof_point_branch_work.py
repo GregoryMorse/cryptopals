@@ -521,6 +521,8 @@ def cases():
             ("add", INFINITY, standard),
             ("add", standard, INFINITY),
             ("add", standard, standard),
+            ("add", y_bad, y_bad),
+            ("add", (ONE, ZERO, ONE), (ONE, ZERO, ONE)),
             ("add", standard, vertical),
             ("add", standard, other),
             ("add", standard, h_bad),
@@ -599,6 +601,7 @@ def main():
     operations = Counter()
     maximum_precision = Counter()
     preserved_second_zero_splits = 0
+    nested_y_splits = 0
     for row, responses in zip(rows, native, strict=True):
         p, a, b = int(row[0]), int(row[2]), int(row[3])
         modulus = tuple(map(int, row[1]))
@@ -660,11 +663,14 @@ def main():
                 maximum_precision[language] = max(
                     maximum_precision[language], len(model.machine.cache)
                 )
+            if kind == "add" and left == right and expected["kind"] == "split":
+                assert all(model.queries == 6 for model in models.values())
+                nested_y_splits += 1
             if kind == "same" and left == INFINITY and expected["kind"] == "split":
                 preserved_second_zero_splits += 1
         for language, model in models.items():
             branches[language].update(model.branches)
-    assert preserved_second_zero_splits > 0
+    assert preserved_second_zero_splits > 0 and nested_y_splits > 0
     assert all(value > 1 for value in maximum_precision.values())
     for counts in branches.values():
         for name in (
@@ -705,6 +711,7 @@ def main():
         projectedWork={name: str(value) for name, value in totals.items()},
         maximumCachePrecision=dict(maximum_precision),
         secondZeroQuerySplitsAfterInfinity=preserved_second_zero_splits,
+        nestedDoubleYQuerySplits=nested_y_splits,
         sourceSha256=pins,
         nativeSourceSha256=native_hash,
         fullPointBranchCost=True,
