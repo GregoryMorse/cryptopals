@@ -57,6 +57,8 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
         "Base": [],
         "IntegerCoefficientMass": ["Base"],
         "Cost": ["IntegerCoefficientMass"],
+        "SchoofPointExceptionValues": ["Base"],
+        "PointControl": ["SchoofPointExceptionValues", "Cost"],
         "GF128Polynomial": ["Base"],
         "Binary": ["GF128Polynomial"],
         "ConcreteLll62TableBlock000": ["Base"],
@@ -68,6 +70,8 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
         "Base",
         "IntegerCoefficientMass",
         "Cost",
+        "SchoofPointExceptionValues",
+        "PointControl",
         "Binary",
         "Numerical",
         "CurveAndCost",
@@ -75,7 +79,12 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
     batches = dict(mathematics_batches(list(dependencies), dependencies, modules))
     assert batches == {
         "SymbolicMathematics": ["Base"],
-        "IntegerPolynomialWork": ["IntegerCoefficientMass", "Cost"],
+        "IntegerPolynomialWork": [
+            "IntegerCoefficientMass",
+            "Cost",
+            "SchoofPointExceptionValues",
+            "PointControl",
+        ],
         "NumericalLll": ["Numerical"],
         "BinaryField": ["Binary"],
         "CurveCardinality": ["CurveAndCost"],

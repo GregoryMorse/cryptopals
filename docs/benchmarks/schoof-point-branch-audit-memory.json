@@ -1,0 +1,11 @@
+{
+  "observedQueryEndpoints": 3158,
+  "memoryCapMiB": 2048,
+  "querySourceSha256": "ac88ea7ed5370c73c966011da523764f3c1c2dc9eb3c01c36d5783f324a435b3",
+  "logSha256": "d5844a32031bc90992e80a3112c2e2506dfaf96292666e8c55dd132d715222bd",
+  "diagnostic": "c++abi: libc++abi: libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)\nlibc++abi: terminating due to u",
+  "priorConfigurationTestSha256": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8",
+  "movedModule": "SchoofPointExceptionValues",
+  "movedEndpoints": 9,
+  "resolution": "Place the generic exception adapter with the integer-polynomial/projective source group that already imports it. Restore the previously passing 3149-endpoint symbolic import closure; retain all 5417 endpoints and all 2048 MiB caps. Do not add fake proof dependencies or omit endpoints."
+}

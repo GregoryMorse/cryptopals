@@ -774,7 +774,7 @@ def mathematics_configuration(
 def mathematics_batches(closure, dependencies, modules):
     """Partition exact queries by their actual dependency graph.
 
-    The signed-polynomial source closure independently fits 2 GiB but its
+    The polynomial/projective source closure independently fits 2 GiB but its
     union with the large symbolic query exceeded that allocation cap.
     Preserve the per-query cap by separating it, without dropping names.
     """
@@ -785,7 +785,11 @@ def mathematics_batches(closure, dependencies, modules):
             "BinaryField": module == "GF128Polynomial",
             "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
             "CurveCardinality": module == "CurveCardinalityHasseBound",
-            "IntegerPolynomialWork": module == "IntegerCoefficientMass",
+            # The adapter imports the established projective value programs.
+            # Its inclusion in the symbolic query exceeded 2 GiB; the point
+            # source group already imports it, so query it there as well.
+            "IntegerPolynomialWork": module
+            in {"IntegerCoefficientMass", "SchoofPointExceptionValues"},
         }
         flags[module] = {
             label: owns or any(flags[name][label] for name in dependencies[module])
