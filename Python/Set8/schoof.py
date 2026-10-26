@@ -189,6 +189,8 @@ class _TorsionRing:
         return self.mul(value, constant)
 
     def power(self, value: _Element, exponent: int) -> _Element:
+        if exponent < 0:
+            raise ValueError("exponent must be nonnegative")
         result = self.one
         while exponent:
             if exponent & 1:

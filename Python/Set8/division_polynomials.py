@@ -138,6 +138,8 @@ def gcd(left: Polynomial, right: Polynomial, prime: int) -> Polynomial:
 def power_mod(
     base: Polynomial, exponent: int, modulus: Polynomial, prime: int
 ) -> Polynomial:
+    if exponent < 0:
+        raise ValueError("exponent must be nonnegative")
     result: Polynomial = (1,)
     while exponent:
         if exponent & 1:

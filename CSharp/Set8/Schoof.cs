@@ -119,6 +119,7 @@ internal sealed class PolynomialField(BigInteger prime)
     }
     internal BigInteger[] PowerMod(BigInteger[] value, BigInteger exponent, BigInteger[] modulus)
     {
+        if (exponent < 0) throw new ArgumentOutOfRangeException(nameof(exponent));
         BigInteger[] result = [1];
         while (exponent > 0)
         {
@@ -471,6 +472,7 @@ internal sealed class TorsionRing(BigInteger prime, BigInteger a, BigInteger b,
         Mul(value, new([_polys.Mod(scalar)], []));
     internal TorsionElement Power(TorsionElement value, BigInteger exponent)
     {
+        if (exponent < 0) throw new ArgumentOutOfRangeException(nameof(exponent));
         TorsionElement result = One;
         while (exponent > 0)
         {
