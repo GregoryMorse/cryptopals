@@ -1,0 +1,10 @@
+import SchoofKaratsubaRecurrence
+
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.quadratic_node
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.quadratic_leaf
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.quadratic_node_offset
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.balanced_budget_identity
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.balanced_budget_upper
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.balanced_budget_lower
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.equal_leaf
+#print axioms Cryptopals.SchoofKaratsubaRecurrence.balanced_node

@@ -1,0 +1,4 @@
+import SchoofKaratsubaNodeWork
+
+#print axioms Cryptopals.SchoofKaratsubaNodeWork.combine_cost_bound
+#print axioms Cryptopals.SchoofKaratsubaNodeWork.local_cost_bound

@@ -1,0 +1,8 @@
+import SchoofKaratsubaReachable
+
+#print axioms Cryptopals.SchoofKaratsubaReachable.reached_mass
+#print axioms Cryptopals.SchoofKaratsubaReachable.reached_length
+#print axioms Cryptopals.SchoofKaratsubaReachable.reached_result_mass
+#print axioms Cryptopals.SchoofKaratsubaReachable.reached_product_height
+#print axioms Cryptopals.SchoofKaratsubaReachable.root_factor_height
+#print axioms Cryptopals.SchoofKaratsubaReachable.reached_prefixes

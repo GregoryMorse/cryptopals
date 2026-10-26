@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofKaratsubaNodeWork",
+    "SchoofKaratsubaRecurrence",
+    "SchoofKaratsubaRecursiveWork",
+    "SchoofKaratsubaReachable",
+    "SchoofKaratsubaBitBudget",
     "SchoofKaratsubaShape",
     "SchoofSignedArrayWrites",
     "SchoofKaratsubaSource",
@@ -1461,8 +1466,13 @@ def main() -> None:
         "schoolbook updates, every partial row and completed-row prefix, "
         "both hosts' exact update counts, Python zero-row skipping and the "
         "complete normalized schoolbook arithmetic-core cost in input "
-        "lengths and coefficient/modulus bit sizes. Full Karatsuba, quotient, "
-        "prime-selection and point-counter bit-cost composition remain open. "
+        "lengths and coefficient/modulus bit sizes. The exact source Karatsuba "
+        "arrays now have derived lengths and write safety, signed bounds at "
+        "every reachable recursive call and every recombination prefix, "
+        "complete recursive/normalized arithmetic costs, a universal quadratic "
+        "bound including unbalanced fallbacks, and a sharper three-branch "
+        "bound for equal input lengths. Quotient, prime-selection and "
+        "point-counter bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

@@ -1,0 +1,6 @@
+import SchoofKaratsubaRecursiveWork
+
+#print axioms Cryptopals.SchoofKaratsubaRecursiveWork.node_cost_bound
+#print axioms Cryptopals.SchoofKaratsubaRecursiveWork.cost_quadratic
+#print axioms Cryptopals.SchoofKaratsubaRecursiveWork.cost_equal_length
+#print axioms Cryptopals.SchoofKaratsubaRecursiveWork.cost_equal_geometric

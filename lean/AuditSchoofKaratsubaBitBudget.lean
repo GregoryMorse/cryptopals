@@ -1,0 +1,10 @@
+import SchoofKaratsubaBitBudget
+
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.height_binary
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.source_envelope
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.source_depth
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.output_coefficient_bits
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.normalization_bound
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.complete_quadratic_budget
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.complete_equal_budget
+#print axioms Cryptopals.SchoofKaratsubaBitBudget.reachable_output_bits
