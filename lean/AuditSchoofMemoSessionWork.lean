@@ -1,0 +1,10 @@
+import SchoofMemoSessionWork
+
+#print axioms Cryptopals.SchoofMemoSessionWork.weight_cons
+#print axioms Cryptopals.SchoofMemoSessionWork.session_accounting
+#print axioms Cryptopals.SchoofMemoSessionWork.session_misses_bound
+#print axioms Cryptopals.SchoofMemoSessionWork.session_reads_bound
+#print axioms Cryptopals.SchoofMemoSessionWork.session_cache_bound
+#print axioms Cryptopals.SchoofMemoSessionWork.cost_bound
+#print axioms Cryptopals.SchoofMemoSessionWork.value_session_projection
+#print axioms Cryptopals.SchoofMemoSessionWork.value_session_bounds

@@ -1,0 +1,13 @@
+import SchoofDivisionFreeMemo
+
+#print axioms Cryptopals.SchoofDivisionFreeMemo.fuel_stable
+#print axioms Cryptopals.SchoofDivisionFreeMemo.exists_value
+#print axioms Cryptopals.SchoofDivisionFreeMemo.spec_returned
+#print axioms Cryptopals.SchoofDivisionFreeMemo.spec_base
+#print axioms Cryptopals.SchoofDivisionFreeMemo.odd_prepared_eq
+#print axioms Cryptopals.SchoofDivisionFreeMemo.assemble_spec
+#print axioms Cryptopals.SchoofDivisionFreeMemo.seeds_valid
+#print axioms Cryptopals.SchoofDivisionFreeMemo.seeds_keys
+#print axioms Cryptopals.SchoofDivisionFreeMemo.memo_projection
+#print axioms Cryptopals.SchoofDivisionFreeMemo.literal_seeded_entry
+#print axioms Cryptopals.SchoofDivisionFreeMemo.spec_meaning

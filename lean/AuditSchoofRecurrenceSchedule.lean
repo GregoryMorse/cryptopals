@@ -1,0 +1,14 @@
+import SchoofRecurrenceSchedule
+
+#print axioms Cryptopals.SchoofRecurrenceSchedule.base_children
+#print axioms Cryptopals.SchoofRecurrenceSchedule.odd_children
+#print axioms Cryptopals.SchoofRecurrenceSchedule.tagged_even_children
+#print axioms Cryptopals.SchoofRecurrenceSchedule.free_even_children
+#print axioms Cryptopals.SchoofRecurrenceSchedule.children_length
+#print axioms Cryptopals.SchoofRecurrenceSchedule.children_length_bound
+#print axioms Cryptopals.SchoofRecurrenceSchedule.child_window
+#print axioms Cryptopals.SchoofRecurrenceSchedule.child_descends
+#print axioms Cryptopals.SchoofRecurrenceSchedule.child_positive
+#print axioms Cryptopals.SchoofRecurrenceSchedule.routes_same_members
+#print axioms Cryptopals.SchoofRecurrenceSchedule.even_repeated_left
+#print axioms Cryptopals.SchoofRecurrenceSchedule.even_repeated_right

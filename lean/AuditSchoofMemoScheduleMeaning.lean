@@ -1,0 +1,9 @@
+import SchoofMemoScheduleMeaning
+
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.keys_insert
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.lookup_none_iff
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.children_projection
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.evaluator_projection
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.tagged_schedule
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.tagged_evaluator_projection
+#print axioms Cryptopals.SchoofMemoScheduleMeaning.tagged_retained_cache_bound

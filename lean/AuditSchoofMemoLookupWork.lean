@@ -1,0 +1,12 @@
+import SchoofMemoLookupWork
+
+#print axioms Cryptopals.SchoofMemoLookupWork.lookup_meaning
+#print axioms Cryptopals.SchoofMemoLookupWork.lookup_probes
+#print axioms Cryptopals.SchoofMemoLookupWork.probe_cost_bound
+#print axioms Cryptopals.SchoofMemoLookupWork.lookup_cost_bound
+#print axioms Cryptopals.SchoofMemoLookupWork.walk_retained
+#print axioms Cryptopals.SchoofMemoLookupWork.walk_cost_bound
+#print axioms Cryptopals.SchoofMemoLookupWork.cost_bound
+#print axioms Cryptopals.SchoofMemoLookupWork.logarithmic_cache_work
+#print axioms Cryptopals.SchoofMemoLookupWork.python_free_accesses_exact
+#print axioms Cryptopals.SchoofMemoLookupWork.python_free_accesses_bound

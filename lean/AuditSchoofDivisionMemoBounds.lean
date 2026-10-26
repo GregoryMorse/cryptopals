@@ -1,0 +1,14 @@
+import SchoofDivisionMemoBounds
+
+#print axioms Cryptopals.SchoofDivisionMemoBounds.canonical_length_bound
+#print axioms Cryptopals.SchoofDivisionMemoBounds.canonical_height_bound
+#print axioms Cryptopals.SchoofDivisionMemoBounds.classical_pre_degree
+#print axioms Cryptopals.SchoofDivisionMemoBounds.classical_tagged_degree
+#print axioms Cryptopals.SchoofDivisionMemoBounds.tagged_spec_degree
+#print axioms Cryptopals.SchoofDivisionMemoBounds.tagged_spec_bounded
+#print axioms Cryptopals.SchoofDivisionMemoBounds.free_base_canonical
+#print axioms Cryptopals.SchoofDivisionMemoBounds.free_returned_canonical
+#print axioms Cryptopals.SchoofDivisionMemoBounds.free_spec_degree
+#print axioms Cryptopals.SchoofDivisionMemoBounds.free_spec_bounded
+#print axioms Cryptopals.SchoofDivisionMemoBounds.tagged_selected_index_bound
+#print axioms Cryptopals.SchoofDivisionMemoBounds.free_selected_index_bound

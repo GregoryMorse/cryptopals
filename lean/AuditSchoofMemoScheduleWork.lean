@@ -1,0 +1,14 @@
+import SchoofMemoScheduleWork
+
+#print axioms Cryptopals.SchoofMemoScheduleWork.accounting_mono
+#print axioms Cryptopals.SchoofMemoScheduleWork.walk_accounting
+#print axioms Cryptopals.SchoofMemoScheduleWork.run_accounting
+#print axioms Cryptopals.SchoofMemoScheduleWork.walk_new_keys
+#print axioms Cryptopals.SchoofMemoScheduleWork.run_new_keys
+#print axioms Cryptopals.SchoofMemoScheduleWork.run_cache_bound
+#print axioms Cryptopals.SchoofMemoScheduleWork.misses_bound
+#print axioms Cryptopals.SchoofMemoScheduleWork.reads_bound
+#print axioms Cryptopals.SchoofMemoScheduleWork.final_cache_bound
+#print axioms Cryptopals.SchoofMemoScheduleWork.hits_and_misses
+#print axioms Cryptopals.SchoofMemoScheduleWork.cached_root_exact
+#print axioms Cryptopals.SchoofMemoScheduleWork.entry_fuel_sufficient

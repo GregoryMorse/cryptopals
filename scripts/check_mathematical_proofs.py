@@ -141,6 +141,14 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofRecurrenceSchedule",
+    "SchoofRecurrenceCover",
+    "SchoofMemoScheduleWork",
+    "SchoofMemoScheduleMeaning",
+    "SchoofMemoLookupWork",
+    "SchoofDivisionFreeMemo",
+    "SchoofDivisionMemoBounds",
+    "SchoofMemoSessionWork",
     "SchoofModulusConstructionWork",
     "SchoofPreparedInitializationWork",
     "SchoofSignedFrobeniusEntryWork",
@@ -1575,8 +1583,20 @@ def main() -> None:
         "entry covers even rejection and negative-odd X reads before inner "
         "rejection, preserving state and charging every reached operation. "
         "The complete construction-to-call cost and original-modulus image "
-        "theorems have no supplied prepared-state premise. Division-polynomial "
-        "memoization, prime-selection and full-counter "
+        "theorems have no supplied prepared-state premise. Literal tagged and "
+        "division-free memo schedules preserve repeated reads, distinct even "
+        "child orders, eager division-free seeds and a shared prepared fourth "
+        "power. A dependency-closed halving-band cover proves logarithmic "
+        "distinct-key, miss and read bounds. Both manual value evaluators "
+        "project to those schedules; persistent tagged sessions have bounds "
+        "over the actual supplied index list. A manual linear-cache reference "
+        "has complete key-comparison, lookup and insertion-work envelopes. "
+        "Python division-free membership plus hit retrieval is counted "
+        "separately. Every cached value has a derived quadratic degree and "
+        "canonical field-height bound, including characteristic-divisible "
+        "indices; eager seeds are retained even for roots below four. "
+        "Full division-polynomial base-expression and intermediate arithmetic, "
+        "prime-selection and full-counter "
         "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
