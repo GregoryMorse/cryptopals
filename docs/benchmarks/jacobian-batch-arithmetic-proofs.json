@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T21:25:53.588443+00:00",
+  "recordedAtUtc": "2026-10-26T22:21:12.943216+00:00",
   "passed": true,
   "status": "M15a-b-zero-aware-batch-inverse-and-decode-closed",
   "theorems": 46,
@@ -51,8 +51,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5417,
-  "localDependencyModules": 2146,
+  "combinedMathematicalEndpoints": 5450,
+  "localDependencyModules": 2154,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -181,6 +181,7 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofCandidateListWork",
         "SchoofReachedWork",
         "SchoofRecurrenceSchedule",
         "JacobianReductionModes",
@@ -459,14 +460,17 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 3149,
+      "theorems": 3156,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "5f4aeac522df0137bdf5d5d8e7072aaf41dee83a56bd4ecc4b78d7f25012cebb"
+      "querySourceSha256": "a2f9308f34f7ecf8b7658dcd134ee1474714f19f0de3134453848606f3b96a80"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPointScalarWork",
+        "SchoofPointScanWork",
+        "SchoofPointTraceWork",
         "SchoofPointAdditionWork",
         "SchoofPointPythonAdditionWork",
         "SchoofPointHostWork",
@@ -583,10 +587,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1104,
+      "theorems": 1130,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "95ced0a707e316ee10066b59d3cb1e4dc8714a8e094d8e379c853bbd2cbfc4f6"
+      "querySourceSha256": "bd75e35129a9f15f0bc5cca8eeb67da760a71a2ea6b1d092d84811c3489b4d72"
     },
     {
       "name": "NumericalLll",
@@ -2103,10 +2107,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "ddb2731b4c8033d888247f271bd65f8eb1e72dfe1fea35d1a0a94daa384090e1",
+    "lean/lakefile.toml": "d5be84d805368beb86e2a4f736908be56093e5522f28ea247c29c122b99ed0c8",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "074a340d8614025a5a5e083a14ef3070009daa0b4e95c13a1b68809a404dd1d5",
+    "scripts/check_mathematical_proofs.py": "40e4a86d4e382f7e41e9a8c2609e4d00184c3b342c736d2662a618ef63770137",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3222,7 +3226,15 @@
     "lean/AuditSchoofPointExceptionValues.lean": "04627b842138e337a1fe30679f806f97863f021577d6ea9d79c24f24c84c482b",
     "lean/AuditSchoofPointBranchRules.lean": "2abdd9d674edbe32e10a81b1d571bb42486ec2372fe90173a8db72d0a8e866fe",
     "lean/AuditSchoofPointDoubleWork.lean": "171441e6e00876819b513a0003121fbb7ff8e1325997913b66ad7ea719a61908",
-    "lean/AuditSchoofPointEqualityWork.lean": "493bc77c7b1faee1dfae727a2102f829fb5773917e6038d78847f4bdf08f98bb"
+    "lean/AuditSchoofPointEqualityWork.lean": "493bc77c7b1faee1dfae727a2102f829fb5773917e6038d78847f4bdf08f98bb",
+    "lean/SchoofCandidateListWork.lean": "ee52e174d69249e49877206f93ac91dad65131b893892b75a98c6fea080e1bc0",
+    "lean/AuditSchoofCandidateListWork.lean": "c2e5b2808c436abfb4a9bbfcbc6582a3cb9b62251ca8010313f576e2b792454c",
+    "lean/SchoofPointScalarWork.lean": "ca5006585e89c33af332be5768940e9500ba32913eda69a43bf7f9996d485ca3",
+    "lean/AuditSchoofPointScalarWork.lean": "b802eba0f9789b514dba1e7f97e7669160d4f2d3b0125608aa4d8f38a295134c",
+    "lean/SchoofPointScanWork.lean": "137467f3ce46ad762d7bd947f8563fb207863b06ea1decc072fce426ee7d00a6",
+    "lean/AuditSchoofPointScanWork.lean": "b58a444b00fc880fcf1e41a3e9fcf90c191951a99176d74678f7c624d63e11d8",
+    "lean/SchoofPointTraceWork.lean": "930058de2cbc64dcb15870d51fedeaff46b521395564a3213c44d8358c1e5119",
+    "lean/AuditSchoofPointTraceWork.lean": "35328cb18cf66919bf25041b8c1fd620168ba52edc17d6340bed867f422cb2b0"
   },
   "scope": "Pure deterministic mathematics. Actual zero-aware forward prefixes and reverse inverse updates compute the elementwise inverse list, retaining zeros and order. Every prefix and final product is nonzero with no supplied success certificate. Instrumented execution has two arithmetic-pass visits per entry, three field multiplications per nonzero entry and one inversion, including empty/all-zero batches. Reduced integer passes refine the field program on canonical denominators and their actual manual Euclidean inverse succeeds. Affine and shifted/scaled coordinate batch decoders compute the projective specification, preserve length/order/canonical output, and retain infinity without translating it. No curve-membership premise is required for coordinate decoding. M15c group-update/window composition is certified separately. These operation counts do not assert native timing, list allocation, reversal cost or inverse bit complexity. No AST/compiler/ABI, protocol, oracle, distribution or recovery claim."
 }

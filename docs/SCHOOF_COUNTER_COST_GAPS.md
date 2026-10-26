@@ -16,7 +16,7 @@ supplement those universal proofs.
 | Order | Exit | Existing mathematical foundation | Missing theorem before closure |
 | --- | --- | --- | --- |
 | Closed | A6d.2a: remaining quadratic-pair primitives | [79-endpoint proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md) | Complete pair add/negate/subtract/scale/norm, generated inverse attempts including nonunit rejection, unique bounded certified entries, exact query/cache erasure and complete work/soundness for both ordinate signs. |
-| 2 | A6d.2b: complete projective attempt; arithmetic blocks and full point branches A6d.2b.1-2 closed | [Integer projective algorithms](../lean/SchoofIntegerProjective.lean), [literal query program](../lean/SchoofTraceQueries.lean), [query budget](../lean/SchoofQueryBudget.lean), [constructed Frobenius](../lean/SchoofConstructedFrobeniusWork.lean) | Complete double/add/equality branches are closed in 65 endpoints. Compose the remaining scalar/trace loops and preparation with their source-value algorithms. Compose actual coordinate costs and query costs with preparation. Include duplicated source expressions, the final scalar-loop square/double where executed, and the omitted final trace-scan addition where not executed. |
+| 2 | A6d.2b: complete projective attempt; arithmetic blocks, point branches and loops A6d.2b.1-3 closed | [Integer projective algorithms](../lean/SchoofIntegerProjective.lean), [literal query program](../lean/SchoofTraceQueries.lean), [query budget](../lean/SchoofQueryBudget.lean), [constructed Frobenius](../lean/SchoofConstructedFrobeniusWork.lean) | Complete double/add/equality branches are closed in 65 endpoints. Scalar/candidate loops and trace composition are closed in 33 more endpoints. Derive actual prepared starting contracts and compose preparation with these reports. Compose actual coordinate costs and query costs with preparation. Include duplicated source expressions, the final scalar-loop square/double where executed, and the omitted final trace-scan addition where not executed. |
 | 3 | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | Charge squarefree/cubic-unit verification, polynomial factor/sign-root construction, exact quotient/inverse checks, child initialization and every aborted parent attempt. Derive child degree/height and reset/retained cache contracts. Compose the generated retry tree with the proved degree/sign weight bound; an assumed successful split cost is not an exit. |
 | 4 | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | Bound source CRT intermediate sizes, computed modular inverses, sign centering, integer square-root bound, the two-torsion residue branch, curve-input/discriminant guards and outer-loop arithmetic. Sum full preparation/retry work over the actual supplied auxiliary-prime list. Keep prime-search cost as an explicit later component until A6e. |
 | 5 | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
@@ -40,13 +40,13 @@ erasure and all work/state retained by a following split query.
 | Order | Remaining point exit | Required proof |
 | --- | --- | --- |
 | Closed | A6d.2b.2: complete branching point calls | [65-endpoint proof map](SCHOOF_POINT_BRANCH_WORK.md): full double/add/equality reports, all literal/short-circuit and equal/vertical branches, exact abort coordinates, Python recomputation, C# reads, returned bounds and derived manual arithmetic/query field laws. |
-| Next | A6d.2b.3: scalar and candidate loops | Derive nonnegative scalar inputs, every bit-test/shift cost, the final unused doubling, omitted final scan addition, candidate index/list work, unique-match extraction and ambiguity/rejection branches. Compose every reached call. |
-| Then | A6d.2b.4: complete prepared attempt | Derive actual initial point/register/runtime invariants from construction. Compose Frobenius/projection preparation, full point calls and the scan, including every abandoned attempt, into one exact-result and complete arithmetic-budget theorem. |
+| Closed | A6d.2b.3: scalar and candidate loops | [33-endpoint proof map](SCHOOF_POINT_LOOP_WORK.md): complete source scalar/scans, proved natural remainder domain, all tests/shifts and list work, final unused doubling, omitted final addition, exact ordered matches and unique/ambiguous selection. Earlier match work survives later splits. |
+| Next | A6d.2b.4: complete prepared attempt | Derive actual initial point/register/runtime invariants from construction. Charge the caller's remainder computation, initial point/property reads and local initialization. Compose Frobenius/projection preparation, full point calls and the scan, including every abandoned attempt, into one exact-result and complete arithmetic-budget theorem. |
 
 The six wider counter/parameter exits remain open at their parent scope;
-the first exit now has two remaining substeps, giving seven executable
-substeps in all. The complete point branches are closed; a complete
-prepared attempt still requires the loop and preparation compositions.
+the first exit now has one remaining substep, giving six executable
+substeps in all. A complete prepared attempt must still compose actual
+preparation and caller setup with the proved point and loop reports.
 
 ## Specific facts already proved
 
@@ -90,8 +90,9 @@ counter until its remaining composition exits are proved.
 
 A6d.2a is closed in [79 endpoints](SCHOOF_PAIR_PRIMITIVE_WORK.md).
 The following source inventory is discharged by [the complete point-branch
-proofs](SCHOOF_POINT_BRANCH_WORK.md). Scalar/scan control and whole-attempt
-composition remain the next obligations.
+proofs](SCHOOF_POINT_BRANCH_WORK.md). Scalar/scan control is also
+[closed](SCHOOF_POINT_LOOP_WORK.md). Whole-attempt preparation composition
+is the next obligation.
 
 The Python `_TorsionComponent.double` wrapper performs its certified zero
 queries and then calls the base doubling method, which repeats literal
@@ -110,12 +111,12 @@ affect reached work and reducer/cache order despite identical field results.
 
 Each scalar call above expands to all five polynomial products and both
 sums already proved in A6d.2a. Each certified zero query can itself generate
-the three-product norm and the full inverse attempt. Abort prefixes and
-the equal/vertical addition branches must be modeled separately.
+the three-product norm and the full inverse attempt. Separate proved
+reports cover abort prefixes and the equal/vertical addition branches.
 
 The internal point-scalar loop is used on nonnegative `field % ell`;
-derive that domain at the caller and include its final unused doubling.
-The trace scan omits its final unused addition. Input tests, source
-property reads and these two different loop endings all need explicit cost
-and erasure statements; point branches are closed, while the two loop endings
-remain in A6d.2b.3.
+the source remainder domain and final unused doubling are proved in
+[SchoofPointTraceWork](../lean/SchoofPointTraceWork.lean) and
+[SchoofPointScalarWork](../lean/SchoofPointScalarWork.lean). The candidate scan
+proves and charges its different ending, omitting its final unused addition.
+Actual preparation must now derive their starting contracts in A6d.2b.4.

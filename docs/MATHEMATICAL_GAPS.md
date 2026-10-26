@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | A6d.2a pair/zero-query arithmetic (79 endpoints) and A6d.2b.1 arithmetic blocks (61) are closed. A6d.2b.2 full point branches (65) are also closed. Next is A6d.2b.3: scalar/scan loops, then the complete prepared attempt. Factor/sign retries, counter/CRT and SEA controller/fallback follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | A6d.2a pair/zero-query arithmetic (79 endpoints) and A6d.2b.1 arithmetic blocks (61) are closed. A6d.2b.2 full point branches (65) are also closed. A6d.2b.3 scalar/candidate loops and trace composition (33) are closed. Next is A6d.2b.4: derive prepared starting contracts and compose the complete attempt. Factor/sign retries, counter/CRT and SEA controller/fallback follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -36,7 +36,7 @@ This includes original signed inputs, rejected calls, computed preparation,
 all miss/hit work, fresh Python calls and actual retained C# public sessions.
 
 The remaining cost work has **six proof exits**, divided into
-**seven executable substeps**.
+**six executable substeps**.
 They are deterministic algebra, number theory and arithmetic complexity;
 no protocol or cryptographic distribution obligation is introduced.
 
@@ -97,8 +97,12 @@ block/query-prefix work are closed. See [the exact map](SCHOOF_POINT_SCHEDULE_WO
 branches, returned bounds, exact split coordinates and full reached
 work are closed, with the manual field laws derived at either sign.
 See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
-Scalar/scan loops and preparation composition remain A6d.2b.3-4;
-the next exit is A6d.2b.3.
+**A6d.2b.3 adds 33 endpoints:** complete scalar/candidate loops, manual
+match accumulation/reversal, unique and rejected selection, and their
+composed trace report are closed. Every reached prefix is charged, including
+earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
+The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
+and compose the complete attempt.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
@@ -106,7 +110,7 @@ Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NO
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Two ordered pure-mathematics cost gates remain:** A6d.2 full
 curve-counter/controller composition and A6e selected-prime/degree bounds.
-Follow [their seven executable substeps](SCHOOF_COUNTER_COST_GAPS.md) in order. See
+Follow [their six executable substeps](SCHOOF_COUNTER_COST_GAPS.md) in order. See
 [the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 This is additional pure mathematics, with no protocol or distribution task.
 
@@ -450,8 +454,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **2146-local-module**
-freshness check and **5,417-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **2154-local-module**
+freshness check and **5,450-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -564,7 +568,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 2153 pinned input hashes match. Only `propext`,
+update/fold theorems. All 2161 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

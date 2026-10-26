@@ -6,8 +6,8 @@ every coefficient update including the terminal discarded coefficient,
 the plain gcd's final monic normalization, nonunit rejection, both final
 inverse guards and complete arithmetic budgets. All new modules and
 axiom audits use **2,048 MiB**.
-The combined current-source audit passes **5,417 exact endpoints** across
-**2,146 local modules**, with all **2,153 main pins** current and standard
+The combined current-source audit passes **5,450 exact endpoints** across
+**2,154 local modules**, with all **2,161 main pins** current and standard
 axioms only. The polynomial-work family now has 908 endpoints at 2 GiB after A6d.1c.2b.
 
 The domain is canonical low-first coefficient arrays over a prime field.
@@ -191,5 +191,5 @@ dispatch work; see [the final map](SCHOOF_FAST_REDUCTION_WORK.md).
 A6d.1 preparation is subsequently closed by
 [complete weighted memo composition](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 The remaining curve-counter/controller (A6d.2) and selected-prime/degree
-(A6e) gates have [seven remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md).
+(A6e) gates have [six remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md).
 The full remaining coefficient-bit complexity obligation stays explicit.

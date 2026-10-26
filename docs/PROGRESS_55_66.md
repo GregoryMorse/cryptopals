@@ -1,5 +1,29 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-26: complete scalar/candidate loops, 33 new endpoints
+
+Four source/audit pairs close A6d.2b.3. Complete nonnegative scalar loops,
+candidate scans, manual match accumulation/reversal and explicit unique or
+rejected selection compose with the target addition. All reached tests,
+shifts, point calls and list work retain their exact results, state and
+costs. The final unused scalar double is executed; the final unused scan
+addition is omitted. Earlier match work survives subsequent splits.
+The source's integer remainder has the proved natural scalar domain.
+
+All new sources compile without diagnostics at **2048 MiB**. The combined
+gate passes **5,450 exact endpoints** across **2,154 local source/audit
+modules**, with **2,161 main source pins** current and standard axioms only.
+All 50 focused receipts agree; their union has 2,263 current pins.
+Eight native sessions per language pass **504 calls** (224 scalar, 280 scan),
+including **121 split results** and **21 splits after an earlier match**.
+Zero, one and multiple match outcomes are all checked. Five configuration
+regressions pass. Source checkpoint: a50a4599.
+
+See [the exact scope and envelopes](SCHOOF_POINT_LOOP_WORK.md).
+Next is **A6d.2b.4**, deriving actual prepared starting points/runtime and
+composing the complete attempt. Six executable mathematical exits remain;
+whole Schoof/SEA bit complexity is not yet closed. This is pure mathematics.
+
 ## 2026-10-26: complete point branches and derived field laws, 65 new endpoints
 
 Eight source/audit pairs close A6d.2b.2. Manual arithmetic and partial

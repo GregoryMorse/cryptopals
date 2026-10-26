@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **5,417 exact endpoints**
-across **2146 local source/audit modules**, with all **2153 pinned inputs**
+The current mathematics-first checkpoint passes **5,450 exact endpoints**
+across **2154 local source/audit modules**, with all **2161 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -76,8 +76,12 @@ block/query-prefix work are closed. See [the exact map](SCHOOF_POINT_SCHEDULE_WO
 branches, returned bounds, exact split coordinates and full reached
 work are closed, with the manual field laws derived at either sign.
 See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
-Scalar/scan loops and preparation composition remain A6d.2b.3-4;
-the next exit is A6d.2b.3.
+**A6d.2b.3 adds 33 endpoints:** complete scalar/candidate loops, manual
+match accumulation/reversal, unique and rejected selection, and their
+composed trace report are closed. Every reached prefix is charged, including
+earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
+The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
+and compose the complete attempt.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See

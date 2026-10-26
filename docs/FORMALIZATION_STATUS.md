@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,417 exact endpoints** across **2,146 local source/audit
-modules**, with all **2,153 main pins** matching and only the three standard
+audit passes **5,450 exact endpoints** across **2,154 local source/audit
+modules**, with all **2,161 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -88,15 +88,19 @@ block/query-prefix work are closed. See [the exact map](SCHOOF_POINT_SCHEDULE_WO
 branches, returned bounds, exact split coordinates and full reached
 work are closed, with the manual field laws derived at either sign.
 See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
-Scalar/scan loops and preparation composition remain A6d.2b.3-4;
-the next exit is A6d.2b.3.
+**A6d.2b.3 adds 33 endpoints:** complete scalar/candidate loops, manual
+match accumulation/reversal, unique and rejected selection, and their
+composed trace report are closed. Every reached prefix is charged, including
+earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
+The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
+and compose the complete attempt.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Two remaining pure-mathematics cost rounds are subdivided in
-[seven remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
+[six remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,
