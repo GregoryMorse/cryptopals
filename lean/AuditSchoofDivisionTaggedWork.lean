@@ -1,0 +1,11 @@
+import SchoofDivisionTaggedWork
+
+#print axioms Cryptopals.SchoofDivisionTaggedWork.output_bounded
+#print axioms Cryptopals.SchoofDivisionTaggedWork.output_canonical
+#print axioms Cryptopals.SchoofDivisionTaggedWork.products_bounded
+#print axioms Cryptopals.SchoofDivisionTaggedWork.product_count_bound
+#print axioms Cryptopals.SchoofDivisionTaggedWork.cost_bound
+#print axioms Cryptopals.SchoofDivisionTaggedWork.cube_bounded
+#print axioms Cryptopals.SchoofDivisionTaggedWork.cube_products_bounded
+#print axioms Cryptopals.SchoofDivisionTaggedWork.cube_product_count
+#print axioms Cryptopals.SchoofDivisionTaggedWork.cube_cost_bound

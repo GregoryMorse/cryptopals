@@ -141,6 +141,14 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofDivisionBaseExpressions",
+    "SchoofDivisionPrimitiveWork",
+    "SchoofDivisionBaseWork",
+    "SchoofDivisionTaggedWork",
+    "SchoofDivisionOddWork",
+    "SchoofDivisionFreeWork",
+    "SchoofDivisionEvenWork",
+    "SchoofDivisionEvenFinishWork",
     "SchoofRecurrenceSchedule",
     "SchoofRecurrenceCover",
     "SchoofMemoScheduleWork",
@@ -1595,8 +1603,22 @@ def main() -> None:
         "separately. Every cached value has a derived quadratic degree and "
         "canonical field-height bound, including characteristic-divisible "
         "indices; eager seeds are retained even for roots below four. "
-        "Full division-polynomial base-expression and intermediate arithmetic, "
-        "prime-selection and full-counter "
+        "Raw division-polynomial bases now derive all signed temporary "
+        "heights, including the explicit two-product integer cube route and "
+        "its equality with integer power. Source-sized normalization, literal "
+        "base values and eager division-free setup have complete local "
+        "arithmetic budgets. Tagged multiplication/cubing retain every "
+        "conditional cubic product and C# cubic normalization. Both tagged "
+        "recurrences derive every ordinary-product operand bound, every "
+        "returned temporary and their full local arithmetic budgets. The "
+        "division-free route keeps one prepared factor, its exact seven/five "
+        "product lists, differences and local costs. The checked tagged even "
+        "finish derives quotient length/canonicality, proves the leading "
+        "inverse of one is computed, charges exact cubic division, C# inverse "
+        "of two and scaling, and preserves both rejection guards. Raw signed "
+        "a/b reduction work and computed inverse-of-two value/canonicality "
+        "are included. Complete public-entry/index-control and total memo "
+        "arithmetic composition, prime-selection and full-counter "
         "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "

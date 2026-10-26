@@ -1,0 +1,19 @@
+import SchoofDivisionFreeWork
+
+#print axioms Cryptopals.SchoofDivisionFreeWork.cube_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.cube_products_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_value_literal
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_factors_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_value_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_product_count
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_products_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_value_literal
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_factors_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_value_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_product_count
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_products_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.products_cost_bound
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_difference_inputs_bounded
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_difference_inputs_canonical
+#print axioms Cryptopals.SchoofDivisionFreeWork.odd_cost_bound
+#print axioms Cryptopals.SchoofDivisionFreeWork.even_cost_bound

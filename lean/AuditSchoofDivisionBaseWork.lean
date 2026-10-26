@@ -1,0 +1,15 @@
+import SchoofDivisionBaseWork
+
+#print axioms Cryptopals.SchoofDivisionBaseWork.three_literal
+#print axioms Cryptopals.SchoofDivisionBaseWork.four_literal
+#print axioms Cryptopals.SchoofDivisionBaseWork.scalar_bits
+#print axioms Cryptopals.SchoofDivisionBaseWork.core_bounded
+#print axioms Cryptopals.SchoofDivisionBaseWork.base_bounded
+#print axioms Cryptopals.SchoofDivisionBaseWork.base_canonical
+#print axioms Cryptopals.SchoofDivisionBaseWork.cost_bound
+#print axioms Cryptopals.SchoofDivisionBaseWork.cubic_bounded
+#print axioms Cryptopals.SchoofDivisionBaseWork.squared_bounded
+#print axioms Cryptopals.SchoofDivisionBaseWork.fourth_bounded
+#print axioms Cryptopals.SchoofDivisionBaseWork.cubic_literal
+#print axioms Cryptopals.SchoofDivisionBaseWork.fourth_literal
+#print axioms Cryptopals.SchoofDivisionBaseWork.preparation_cost_bound

@@ -1,0 +1,16 @@
+import SchoofDivisionBaseExpressions
+
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.mixed_product_bits
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.signed_sum_bits
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.signed_difference_bits
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.cube_manual_eq
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.cube_bits
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.three_prefix_bounds
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.four_prefix_bounds
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.three_raw_bounds
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.four_raw_bounds
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.three_operation_operands
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.four_operation_operands
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.operations_cost_bound
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.three_cost_bound
+#print axioms Cryptopals.SchoofDivisionBaseExpressions.four_cost_bound

@@ -1,0 +1,8 @@
+import SchoofDivisionOddWork
+
+#print axioms Cryptopals.SchoofDivisionOddWork.factors_bounded
+#print axioms Cryptopals.SchoofDivisionOddWork.products_bounded
+#print axioms Cryptopals.SchoofDivisionOddWork.product_count
+#print axioms Cryptopals.SchoofDivisionOddWork.difference_returned_bounded
+#print axioms Cryptopals.SchoofDivisionOddWork.returned_bounded
+#print axioms Cryptopals.SchoofDivisionOddWork.cost_bound

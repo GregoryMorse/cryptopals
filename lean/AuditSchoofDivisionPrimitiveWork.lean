@@ -1,0 +1,14 @@
+import SchoofDivisionPrimitiveWork
+
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.normalize_cost_bound
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.normalized_bounded
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.bounded_mono_width
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.native_product_eq
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.product_length
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.scalar_product_length
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.product_canonical
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.product_bounded
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.scalar_product_bounded
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.multiply_cost_bound
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.difference_bounded
+#print axioms Cryptopals.SchoofDivisionPrimitiveWork.difference_cost_bound

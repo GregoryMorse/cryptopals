@@ -1,0 +1,18 @@
+import SchoofDivisionEvenFinishWork
+
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.inverse_one_value
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.inverse_one_computed
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.two_nonzero
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.half_computed
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.half_canonical
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.half_law
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.quotient_canonical
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.quotient_length
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.divisor_canonical
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.finish_source
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.cost_bound
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.returned_bounded
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.literal_cubic_bounded
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.full_cost_bound
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.input_cost_bound
+#print axioms Cryptopals.SchoofDivisionEvenFinishWork.input_cells
