@@ -1,0 +1,6 @@
+import SchoofPolynomialGcdWork
+
+#print axioms Cryptopals.SchoofPolynomialGcdWork.normalization_cost_bound
+#print axioms Cryptopals.SchoofPolynomialGcdWork.core_exact
+#print axioms Cryptopals.SchoofPolynomialGcdWork.result_exact
+#print axioms Cryptopals.SchoofPolynomialGcdWork.cost_bound

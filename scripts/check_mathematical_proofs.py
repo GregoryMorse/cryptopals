@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofPolynomialInverseWork",
+    "SchoofPolynomialInverseExecution",
+    "SchoofPolynomialGcdWork",
     "SchoofPolynomialArrayBounds",
     "SchoofPolynomialArithmeticWork",
     "SchoofPolynomialEuclidExecution",
@@ -1483,8 +1486,18 @@ def main() -> None:
         "every reachable recursive call and every recombination prefix, "
         "complete recursive/normalized arithmetic costs, a universal quadratic "
         "bound including unbalanced fallbacks, and a sharper three-branch "
-        "bound for equal input lengths. Quotient, prime-selection and "
-        "point-counter bit-cost composition remain open. "
+        "bound for equal input lengths. Canonical schoolbook reduction and "
+        "nonmonic division now have exact operation/offset counts, p^2 "
+        "pre-modulo operand bounds, telescoping trim counts and complete "
+        "per-call budgets. Generated polynomial Euclid computes its own "
+        "trace and sharp coefficient/opposite-remainder length potential, "
+        "including the final discarded coefficient. Plain gcd and the full "
+        "inverse have source results and complete arithmetic budgets; the "
+        "nonunit terminal test is exact, and both final literal guards "
+        "accept every unit input with a canonical positive-degree modulus, "
+        "including nonmonic moduli. All scalar inverses use the proved "
+        "manual algorithm. Cached Newton, prime-selection and point-counter "
+        "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
