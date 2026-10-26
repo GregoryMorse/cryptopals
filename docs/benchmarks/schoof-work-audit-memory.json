@@ -1,0 +1,7 @@
+{
+  "observedQueryEndpoints": 3180,
+  "memoryCapMiB": 2048,
+  "querySourceSha256": "0c439221d092be69f228b2493d767a11cbaa56066a057840d1bffaf080c85ba8",
+  "diagnostic": "libc++abi: libc++abi: libc++abi: libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)libc++abi: \nterminating due to uncaught exception of",
+  "resolution": "Partition the 52 integer-polynomial-work endpoints into an independent 2048 MiB query; do not increase their cap or omit endpoints."
+}

@@ -7,9 +7,12 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from check_mathematical_proofs import mathematics_configuration  # noqa: E402
+from check_mathematical_proofs import (  # noqa: E402
+    mathematics_batches,
+    mathematics_configuration,
+)
 
-SOURCE = '''name = "mathematics"
+SOURCE = """name = "mathematics"
 defaultTargets = ["Other"]
 
 [[lean_lib]]
@@ -25,7 +28,7 @@ weakLeanArgs = ["-M", "2048"]
 
 [[lean_lib]]
 name = "Other"
-'''
+"""
 
 
 def test_exact_nested_owner_preserves_original_caps_and_dependencies():
@@ -47,3 +50,41 @@ def test_broad_namespace_glob_cannot_replace_the_pinned_module_owner():
 def test_omitted_explicit_dependency_prevents_a_focused_configuration():
     with pytest.raises(AssertionError):
         mathematics_configuration(SOURCE, ["Root"], ["Root"])
+
+
+def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
+    dependencies = {
+        "Base": [],
+        "IntegerCoefficientMass": ["Base"],
+        "Cost": ["IntegerCoefficientMass"],
+        "GF128Polynomial": ["Base"],
+        "Binary": ["GF128Polynomial"],
+        "ConcreteLll62TableBlock000": ["Base"],
+        "Numerical": ["ConcreteLll62TableBlock000"],
+        "CurveCardinalityHasseBound": ["Base"],
+        "CurveAndCost": ["CurveCardinalityHasseBound", "Cost"],
+    }
+    modules = [
+        "Base",
+        "IntegerCoefficientMass",
+        "Cost",
+        "Binary",
+        "Numerical",
+        "CurveAndCost",
+    ]
+    batches = dict(mathematics_batches(list(dependencies), dependencies, modules))
+    assert batches == {
+        "SymbolicMathematics": ["Base"],
+        "IntegerPolynomialWork": ["IntegerCoefficientMass", "Cost"],
+        "NumericalLll": ["Numerical"],
+        "BinaryField": ["Binary"],
+        "CurveCardinality": ["CurveAndCost"],
+    }
+    assert sorted(module for batch in batches.values() for module in batch) == sorted(
+        modules
+    )
+
+
+def test_repeated_query_module_is_rejected_before_partitioning():
+    with pytest.raises(AssertionError):
+        mathematics_batches(["Base"], {"Base": []}, ["Base", "Base"])

@@ -658,6 +658,57 @@ def mathematics_configuration(
     return result
 
 
+def mathematics_batches(closure, dependencies, modules):
+    """Partition exact queries by their actual dependency graph.
+
+    The signed-polynomial source closure independently fits 2 GiB but its
+    union with the large symbolic query exceeded that allocation cap.
+    Preserve the per-query cap by separating it, without dropping names.
+    """
+    flags = {}
+    for module in closure:
+        assert all(name in flags for name in dependencies[module])
+        direct = {
+            "BinaryField": module == "GF128Polynomial",
+            "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
+            "CurveCardinality": module == "CurveCardinalityHasseBound",
+            "IntegerPolynomialWork": module == "IntegerCoefficientMass",
+        }
+        flags[module] = {
+            label: owns or any(flags[name][label] for name in dependencies[module])
+            for label, owns in direct.items()
+        }
+    assert len(modules) == len(set(modules))
+    groups = {
+        label: []
+        for label in (
+            "SymbolicMathematics",
+            "IntegerPolynomialWork",
+            "NumericalLll",
+            "BinaryField",
+            "CurveCardinality",
+        )
+    }
+    for module in modules:
+        label = next(
+            (
+                label
+                for label in (
+                    "CurveCardinality",
+                    "NumericalLll",
+                    "BinaryField",
+                    "IntegerPolynomialWork",
+                )
+                if flags[module][label]
+            ),
+            "SymbolicMathematics",
+        )
+        groups[label].append(module)
+    assert sum(map(len, groups.values())) == len(modules)
+    assert {module for group in groups.values() for module in group} == set(modules)
+    return list(groups.items())
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true")
@@ -742,34 +793,7 @@ def main() -> None:
     # and binary-field arithmetic. Classification follows the actual pinned
     # dependency graph; the deep Hasse consumers use a separate 4 GiB batch.
     # All other exact endpoints retain their 2 GiB query cap.
-    binary_field, numerical_lll, curve_cardinality = {}, {}, {}
-    for module in closure:
-        assert all(name in binary_field for name in dependencies[module])
-        binary_field[module] = module == "GF128Polynomial" or any(
-            binary_field[name] for name in dependencies[module]
-        )
-        numerical_lll[module] = module.startswith("ConcreteLll62TableBlock") or any(
-            numerical_lll[name] for name in dependencies[module]
-        )
-        curve_cardinality[module] = module == "CurveCardinalityHasseBound" or any(
-            curve_cardinality[name] for name in dependencies[module]
-        )
-    assert not any(binary_field[m] and numerical_lll[m] for m in MODULES)
-    batches = [
-        (
-            "SymbolicMathematics",
-            [
-                m
-                for m in MODULES
-                if not binary_field[m]
-                and not numerical_lll[m]
-                and not curve_cardinality[m]
-            ],
-        ),
-        ("NumericalLll", [m for m in MODULES if numerical_lll[m]]),
-        ("BinaryField", [m for m in MODULES if binary_field[m]]),
-        ("CurveCardinality", [m for m in MODULES if curve_cardinality[m]]),
-    ]
+    batches = mathematics_batches(closure, dependencies, MODULES)
     queried, found, logs, query_receipts = [], [], [], []
     for label, modules in batches:
         if not modules:
@@ -1433,7 +1457,8 @@ def main() -> None:
         "both hosts' exact update counts, Python zero-row skipping and the "
         "complete normalized schoolbook arithmetic-core cost in input "
         "lengths and coefficient/modulus bit sizes. Full Karatsuba, quotient, "
-        "prime-selection and point-counter bit-cost composition remain open. These remain "
+        "prime-selection and point-counter bit-cost composition remain open. "
+        "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
         "The A2 arithmetic extension proves every canonical root occurs in "
