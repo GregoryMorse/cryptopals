@@ -1,0 +1,7 @@
+import SchoofPointDoubleWork
+
+#print axioms Cryptopals.SchoofPointDoubleWork.body_checked
+#print axioms Cryptopals.SchoofPointDoubleWork.base_double_checked
+#print axioms Cryptopals.SchoofPointDoubleWork.finite_double_checked
+#print axioms Cryptopals.SchoofPointDoubleWork.double_checked
+#print axioms Cryptopals.SchoofPointDoubleWork.double_split_query

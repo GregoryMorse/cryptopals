@@ -1,0 +1,6 @@
+import SchoofPointEqualityWork
+
+#print axioms Cryptopals.SchoofPointEqualityWork.coordinate_checked
+#print axioms Cryptopals.SchoofPointEqualityWork.coordinate_reference_source
+#print axioms Cryptopals.SchoofPointEqualityWork.same_checked
+#print axioms Cryptopals.SchoofPointEqualityWork.same_split_query
