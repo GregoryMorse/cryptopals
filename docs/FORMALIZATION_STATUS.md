@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **4,344 exact endpoints** across **1,886 local source/audit
-modules**, with all **1,893 main pins** matching and only the three standard
+audit passes **4,422 exact endpoints** across **1,906 local source/audit
+modules**, with all **1,913 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -35,8 +35,10 @@ A5 adds 57 endpoints for arbitrary-start Jacobian prefix APIs, exact
 cross-language coordinates, signed guards and outer-loop call counts;
 all seven modules use 2 GiB. See [the API map](JACOBIAN_SCALAR_API.md).
 A6a adds 52 endpoints for signed source schoolbook convolution and its
-complete normalized arithmetic-core bit-work bound at 2 GiB. Full fast
-polynomial/counter cost composition remains in
+complete normalized arithmetic-core bit-work bound at 2 GiB. A6b closes
+78 more for exact source Karatsuba, every reachable signed prefix and
+complete normalized cost, with universal quadratic and sharper equal-length
+bounds; see [the A6b map](SCHOOF_KARATSUBA_WORK.md). Remaining polynomial/counter cost composition stays in
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

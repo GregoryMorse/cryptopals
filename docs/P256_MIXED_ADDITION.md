@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-26. A3b.4 has **85 directly compiled endpoints in 16
 modules**, each checked with Lean 4.35.0-rc3 and `-M2048`, with no compiler
-diagnostics. The combined freshness/axiom audit passes **4,344 exact
-endpoints** across **1,886 local source/audit modules**, with all **1,893
+diagnostics. The combined freshness/axiom audit passes **4,422 exact
+endpoints** across **1,906 local source/audit modules**, with all **1,913
 main pins** current. Only `propext`, `Quot.sound` and `Classical.choice`
 occur; the original three family queries use `-M2048`. **A3b.4 is closed for its
 documented mathematical domains.** See the

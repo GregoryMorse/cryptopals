@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T00:27:13.775307+00:00",
+  "recordedAtUtc": "2026-10-26T01:17:58.691583+00:00",
   "passed": true,
   "status": "M13-signed-input-and-validation-work-closed",
   "theorems": 32,
@@ -31,8 +31,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4344,
-  "localDependencyModules": 1886,
+  "combinedMathematicalEndpoints": 4422,
+  "localDependencyModules": 1906,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -445,15 +445,25 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofKaratsubaNodeWork",
+        "SchoofKaratsubaRecurrence",
+        "SchoofKaratsubaRecursiveWork",
+        "SchoofKaratsubaReachable",
+        "SchoofKaratsubaBitBudget",
+        "SchoofKaratsubaShape",
+        "SchoofSignedArrayWrites",
+        "SchoofKaratsubaSource",
+        "SchoofKaratsubaEnvelope",
+        "SchoofSignedArrayWork",
         "IntegerCoefficientMass",
         "SchoofSchoolbookBounds",
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 52,
+      "theorems": 130,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "735f10a3f4729e12288a22b081b6674bb5cab9544f752121558df24bb23a1800"
+      "querySourceSha256": "bfb22a98c78deb08bd5153e0303df82abcff0f333de27c7ada7c52c4479254fd"
     },
     {
       "name": "NumericalLll",
@@ -1848,10 +1858,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "864527edad024cac5b04fe5dbf9dca44030c2ff8afc512a396694e89ff4e1513",
+    "lean/lakefile.toml": "7709e434a269b903d9778e632a5383db3690c390b4fe2c329391f1539ae6eeb0",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "910cef696332478a8aa3fad1021b3fb79fd56e85129bd287505bf001e0a3e8e1",
+    "scripts/check_mathematical_proofs.py": "0bb13a32205bfeb30d78c64c6d65bffe4249b9b28882e914f605db3152771ce9",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -2741,7 +2751,27 @@
     "lean/SchoofSchoolbookWork.lean": "02e26cd879334ea77820110fdbaeacba8bf138d50bae79b6f0c52523ca32a050",
     "lean/AuditSchoofSchoolbookWork.lean": "0f1329334e600ddc8f16857e701919f464e3df0ec262700738d54be33b609c11",
     "lean/SchoofCoefficientBitBudget.lean": "95859ab536896eb563338941589d17c44b7a4653f22981d5f6baadd0e9d57787",
-    "lean/AuditSchoofCoefficientBitBudget.lean": "da590937bfd8c71e554ffe5341c57acdfacb97a3a63a0bee268a76a64b5548c9"
+    "lean/AuditSchoofCoefficientBitBudget.lean": "da590937bfd8c71e554ffe5341c57acdfacb97a3a63a0bee268a76a64b5548c9",
+    "lean/SchoofKaratsubaShape.lean": "0d719290b88f23b3e81685b0c4a27faca2d5d7fdab46dc9dcdc72f362f9a9234",
+    "lean/SchoofSignedArrayWrites.lean": "d62fcfa8a5a8c696534a78b1e32aa52bd678ae1700ce251721340aee20211c28",
+    "lean/SchoofKaratsubaSource.lean": "da68c7d7b16134baaf9a258690b7cfa823def393ce0300a6e30dcb46cb389da6",
+    "lean/SchoofKaratsubaEnvelope.lean": "60b8052693075df7bbd9879cc7342c25bc85ab2123bc0ef657fc94ae7a73b401",
+    "lean/SchoofSignedArrayWork.lean": "a444683bac930e5ee9b681f9f46726dcf724b7b5d8d6c425e36fa689b2480ec3",
+    "lean/SchoofKaratsubaNodeWork.lean": "430b9a121625682e220d53e92ef25957ae023405056473b9e53aad9e659be3b8",
+    "lean/AuditSchoofKaratsubaNodeWork.lean": "a85fa1304c8efbff1ca7591b8208407f33aa784a5f5c08612425f6478e48df25",
+    "lean/SchoofKaratsubaRecurrence.lean": "66c49a4645fef2c85ed501f1d2c5de148a29e45c6898482f56f4b522b741b7b3",
+    "lean/AuditSchoofKaratsubaRecurrence.lean": "74f1be5a290165f732a426e1f496b33b8189cc30840ba495715f21a36ac894a3",
+    "lean/SchoofKaratsubaRecursiveWork.lean": "a43fd01c6ad595a2b516a9265afdcfa71f33467513aa6bcf7263ef76f752e486",
+    "lean/AuditSchoofKaratsubaRecursiveWork.lean": "1190b968dff32a4ad128b767e34d39aee63db3fc7a00f457a8aae73e5fdac2fb",
+    "lean/SchoofKaratsubaReachable.lean": "b252eb5d40b4e515666ea9d7b44eb05f9c593b824572497f02c052fe9b10ccdd",
+    "lean/AuditSchoofKaratsubaReachable.lean": "83f2728d1dfba2d43004d600c9f8ee277503e9aedab67300c94ab60b1f4e56d0",
+    "lean/SchoofKaratsubaBitBudget.lean": "9e9c6ca2d94aaeb06a3dbedfbee9028b704a8d535ab13237bf810cf56e78c158",
+    "lean/AuditSchoofKaratsubaBitBudget.lean": "ab5f226a4f990a98088ceea14c50ed851e94221a23831fa23294fc955bd6df5a",
+    "lean/AuditSchoofKaratsubaShape.lean": "79bfda36d40b4abcf17c696790c4cd4f2dac0045a1a9a282ecd166d21809e2ca",
+    "lean/AuditSchoofSignedArrayWrites.lean": "194347a769d2ec8db482d598e78ebf04d1e6465f41958b4c79be5923f197b80d",
+    "lean/AuditSchoofKaratsubaSource.lean": "beb1659c282d7a56a3431722f54c948cf530d7b07f885a39e6083b8ba9125807",
+    "lean/AuditSchoofKaratsubaEnvelope.lean": "95008be30d940dcc0bfe6b9253de8e539695d6de96b4f8b6e7de062cd52f3e98",
+    "lean/AuditSchoofSignedArrayWork.lean": "3d6fe7e4a2e6f6d8dc6f426b808ed6dc04ce384b8b243d28565cc700ae311bd8"
   },
   "scope": "Deterministic mathematical extension of M13. Signed Option(Int*Int) inputs are checked before conversion to natural canonical coordinates. Acceptance is equivalent to representation by a prime-field curve point on a nonsingular curve. Negative, oversized and off-curve inputs are rejected before both scalar signs and zero. Checked addition and signed scaling return the exact group result. Raw signed negation represents group negation; the source-shaped negative branch repeats membership and equals the checked program on every signed input. Membership work explicitly charges the polynomial operands, partial sums, normalized remainder and comparison, under both raw coefficient magnitude bounds. Arbitrarily large rejected coordinates retain their own input-width comparison charge; polynomial work is charged only after canonical range checks. Validated addition charges both input guards and the output guard. Validated scalar work includes the negative recursive guard and composes with the existing complete manual arithmetic-core projection. These are explicit elementary work charges, not native timing, allocation, bigint internals or AST/compiler/ABI equivalence. No protocol, oracle or distribution claim."
 }
