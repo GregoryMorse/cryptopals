@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,890 exact endpoints covering eighteen closed mathematical tasks
+records 4,948 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -56,17 +56,19 @@ A6d.1a closes 56 more endpoints for arbitrary signed cached modular
 products and polynomial powers: exact arrays and quotient-ring semantics,
 derived cache invariants, exact binary counts including the final unused
 square, and complete exponent/product/reduction work. The parent A6d.1
-stays open for initialization, signed entry and memoized division-
-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
+stays open for memoized division-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
 reference powers, exact modular sums, lazy cubic state, pair powers and
 both valid ordinate signs, with complete arithmetic costs. See
 [the reference/pair proof map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) and
 [the remaining preparation subgates](SCHOOF_CACHED_POWER_WORK.md). A6d.1b.3a
 adds **47 endpoints** for actual Frobenius/projection calls, exact native
 reads, complete work, every returned coordinate/state bound and actual
-first/second image semantics. The entry prepared-ring contract remains
-explicit; one-time initialization and complete signed rejection/costs
-are next in A6d.1b.3b. See [the exact Frobenius map](SCHOOF_FROBENIUS_WORK.md).
+first/second image semantics. A6d.1b.3b now adds **58 endpoints** deriving
+nonmonic construction and eager/lazy prepared invariants, with exact root
+acceptance, all signed entry/rejection costs and complete original-modulus
+image semantics. This closes A6d.1b; A6d.1c memoization is next. See
+[the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
+[the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Whole-counter and selected-prime bit complexity stay open in
 [the precisely divided A6 rounds](SCHOOF_COEFFICIENT_WORK.md). The closed
 Schoof/SEA correctness gate does not itself prove that cost claim.

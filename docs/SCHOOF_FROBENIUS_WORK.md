@@ -1,8 +1,8 @@
 # Actual Frobenius and projection calls: semantics and complete work
 
 **A6d.1b.3a closes 47 endpoints in four modules**, each directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **4,890
-exact endpoints** across **2,012 local modules**, with **2,019 main
+without diagnostics at **2,048 MiB**. The combined audit passes **4,948
+exact endpoints** across **2,020 local modules**, with **2,027 main
 source pins** current and standard axioms only. The source-shaped call composes all
 four polynomial powers, the extra product and both projections. It retains
 real native cache/property reads and proves both returned Frobenius images.
@@ -12,12 +12,12 @@ exact names, direct compilations and the combined standard-axiom audit.
 The [native receipt](benchmarks/schoof-frobenius-work-checks.json) records
 literal Python/C# bodies, source instrumentation and independent models.
 
-**A6d.1b.3b remains open:** one-time monic-modulus construction, eager
-X/F/a/root initialization, root-equation validation and complete signed
-entry rejection/cost composition. The completed call takes explicit
-prepared-ring invariants; those are not silently supplied by an assumed
-successful execution. Memoized division polynomials and whole-counter/
-selected-prime cost composition remain later gates.
+**A6d.1b.3b is now closed in a subsequent 58-endpoint component:**
+[complete construction and signed entry](SCHOOF_CONSTRUCTION_WORK.md)
+derive the prepared-ring invariants used here from the original nonmonic
+modulus, include eager X/F/a/root validation and compose all rejection
+costs. This original call component keeps its explicit entry contract;
+the later composition discharges it. Memoized division polynomials are next.
 
 | Module | Endpoints | Exact result |
 | --- | ---: | --- |
@@ -135,10 +135,10 @@ characteristic. The stored sign is arbitrary: the same theorem applies to its ne
 when the stored-root interpretation selects that sign. The half-factor
 identities are proved ring algebra. Manual reduction preserves evaluation
 at the quotient root by the proved remainder identity, so a reduction
-oracle is not a semantic premise. The complete signed entry API is still
-part of the initialization/rejection gate below.
+oracle is not a semantic premise. The subsequent [construction component](SCHOOF_CONSTRUCTION_WORK.md)
+now proves the complete signed entry API and discharges initialization.
 
-## Native evidence and remaining initialization
+## Native evidence and subsequent initialization closure
 
 [The checker](../scripts/check_schoof_frobenius_work.py) passes **135 calls
 across 27 components**: 81 accepted calls, 27 even rejections and 27
@@ -160,23 +160,17 @@ the original bodies, instrumented bodies and independent models.
 The native checker observes a real rejection distinction: even parameters
 reject before arithmetic in both hosts. For a negative odd parameter,
 C# first reduces X and then its inner power rejects; Python reads stored
-X and the inner power rejects. Those traces pass but are not promoted to
-a formal complete signed rejection/cost theorem.
+X and the inner power rejects. Those traces pass; the subsequent construction component now supplies
+the complete formal signed rejection/cost theorem.
 
-The next mathematical exit is **A6d.1b.3b**:
+The subsequent [58-endpoint construction proof](SCHOOF_CONSTRUCTION_WORK.md)
+closes all initialization, prepared-state and signed entry/rejection
+obligations, including the original nonmonic modulus and complete costs.
+It also proves Python root acceptance iff the actual polynomial congruence
+and preserves C#'s distinct raw-root constructor contract.
 
-1. Normalize the original possibly nonmonic modulus using the computed
-   manual scalar inverse, and derive the canonical monic modulus,
-   degree/root equivalence and complete source normalization work.
-2. Generate Python's eager X/F/a values and optional reduced root, include
-   root-square validation and all reached arithmetic, and derive the
-   prepared-state invariants used above. Account for C#'s distinct lazy
-   initialization and stored raw root.
-3. Compose the complete signed field-parameter guards, including the
-   negative-odd C# X read before inner rejection, with the accepted call.
-
-Then continue with A6d.1c memoized division polynomials, A6d.2 complete
-counter/controller costs and A6e auxiliary-prime/degree bounds. No parent
-challenge row closes from this component alone. This conservative
-arithmetic-work model makes no compiler, allocation, wall-time,
-protocol, cryptographic distribution or recovery claim.
+The next mathematical exit is **A6d.1c**, memoized division polynomials.
+A6d.2 complete counter/controller costs and A6e auxiliary-prime/degree
+bounds follow. No parent challenge row closes from this component alone.
+This conservative arithmetic-work model makes no compiler, allocation,
+wall-time, protocol, cryptographic distribution or recovery claim.

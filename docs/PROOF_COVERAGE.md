@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **4,890 exact endpoints**
-across **2012 local source/audit modules**, with all **2019 pinned inputs**
+The current mathematics-first checkpoint passes **4,948 exact endpoints**
+across **2020 local source/audit modules**, with all **2027 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -45,17 +45,19 @@ A6d.1a closes 56 more endpoints for arbitrary signed cached modular
 products and polynomial powers: exact arrays and quotient-ring semantics,
 derived cache invariants, exact binary counts including the final unused
 square, and complete exponent/product/reduction work. The parent A6d.1
-stays open for initialization, signed entry and memoized division-
-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
+stays open for memoized division-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
 reference powers, exact modular sums, lazy cubic state, pair powers and
 both valid ordinate signs, with complete arithmetic costs. See
 [the reference/pair proof map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) and
 [the remaining preparation subgates](SCHOOF_CACHED_POWER_WORK.md). A6d.1b.3a
 adds **47 endpoints** for actual Frobenius/projection calls, exact native
 reads, complete work, every returned coordinate/state bound and actual
-first/second image semantics. The entry prepared-ring contract remains
-explicit; one-time initialization and complete signed rejection/costs
-are next in A6d.1b.3b. See [the exact Frobenius map](SCHOOF_FROBENIUS_WORK.md).
+first/second image semantics. A6d.1b.3b now adds **58 endpoints** deriving
+nonmonic construction and eager/lazy prepared invariants, with exact root
+acceptance, all signed entry/rejection costs and complete original-modulus
+image semantics. This closes A6d.1b; A6d.1c memoization is next. See
+[the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
+[the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical

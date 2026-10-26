@@ -2,12 +2,13 @@
 
 A6d.1b.1 and A6d.1b.2 close **96 endpoints in eight modules**, all directly
 compiled without diagnostics at **2,048 MiB**. The combined audit passes
-**4,890 exact endpoints** across **2,012 local modules**, with all
-**2,019 main source pins** current and standard axioms only. These are deterministic
+**4,948 exact endpoints** across **2,020 local modules**, with all
+**2,027 main source pins** current and standard axioms only. These are deterministic
 arithmetic results. The subsequent [Frobenius-call component](SCHOOF_FROBENIUS_WORK.md)
 closes actual call/projection composition in 47 endpoints. The parent
-preparation gate stays open for initialization, signed entry and division-
-polynomial memoization.
+preparation gate stays open for division-polynomial memoization;
+[58 further construction endpoints](SCHOOF_CONSTRUCTION_WORK.md) close
+initialization and signed entry.
 
 The [proof receipt](benchmarks/schoof-reference-pair-power-work-proofs.json)
 records exact names, direct compilations and the combined standard-axiom
@@ -157,14 +158,15 @@ characteristic two, 127-bit fields, signed/unreduced components, empty
 arrays, high zeros, degrees 0/1/7/95/96/97, reused caches and 32-bit accepted
 exponents. These checks supplement the universal Lean theorems.
 
-The next ordered mathematical exits are:
+The preparation components and remaining mathematical exits are:
 
 1. **A6d.1b.3a closed:** 47 endpoints compose the actual Frobenius call,
    four powers, product, projections, native reads, complete costs and
    both returned image semantics. See [the exact map](SCHOOF_FROBENIUS_WORK.md).
-   **A6d.1b.3b remains:** derive one-time modulus/eager-value initialization
-   and complete signed entry rejection/costs, discharging the explicit
-   prepared-state entry contract.
+   **A6d.1b.3b closed:** 58 further endpoints derive one-time
+   modulus/eager-value initialization and complete signed entry
+   rejection/costs, discharging the prepared-state entry contract. See
+   [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 2. **A6d.1c:** both division-polynomial recurrences, operand heights,
    polynomial degrees, manual divisions/inverses, and every memo
    lookup/insert/hit/first evaluation over the selected indices.

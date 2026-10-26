@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **4,890 exact endpoints** across **2,012 local source/audit
-modules**, with all **2,019 main pins** matching and only the three standard
+audit passes **4,948 exact endpoints** across **2,020 local source/audit
+modules**, with all **2,027 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -57,17 +57,19 @@ A6d.1a closes 56 more endpoints for arbitrary signed cached modular
 products and polynomial powers: exact arrays and quotient-ring semantics,
 derived cache invariants, exact binary counts including the final unused
 square, and complete exponent/product/reduction work. The parent A6d.1
-stays open for initialization, signed entry and memoized division-
-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
+stays open for memoized division-polynomial costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
 reference powers, exact modular sums, lazy cubic state, pair powers and
 both valid ordinate signs, with complete arithmetic costs. See
 [the reference/pair proof map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) and
 [the remaining preparation subgates](SCHOOF_CACHED_POWER_WORK.md). A6d.1b.3a
 adds **47 endpoints** for actual Frobenius/projection calls, exact native
 reads, complete work, every returned coordinate/state bound and actual
-first/second image semantics. The entry prepared-ring contract remains
-explicit; one-time initialization and complete signed rejection/costs
-are next in A6d.1b.3b. See [the exact Frobenius map](SCHOOF_FROBENIUS_WORK.md).
+first/second image semantics. A6d.1b.3b now adds **58 endpoints** deriving
+nonmonic construction and eager/lazy prepared invariants, with exact root
+acceptance, all signed entry/rejection costs and complete original-modulus
+image semantics. This closes A6d.1b; A6d.1c memoization is next. See
+[the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
+[the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Three remaining pure-mathematics cost rounds stay in
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)

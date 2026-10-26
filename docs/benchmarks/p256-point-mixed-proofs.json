@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T08:33:31.015995+00:00",
+  "recordedAtUtc": "2026-10-26T12:31:31.803750+00:00",
   "passed": true,
   "status": "A3b.4-complete-historical-mixed-addition-signed-SIMD-output",
   "theorems": 85,
@@ -171,8 +171,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4890,
-  "localDependencyModules": 2012,
+  "combinedMathematicalEndpoints": 4948,
+  "localDependencyModules": 2020,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -585,6 +585,10 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofModulusConstructionWork",
+        "SchoofPreparedInitializationWork",
+        "SchoofSignedFrobeniusEntryWork",
+        "SchoofConstructedFrobeniusWork",
         "SchoofPreparationPrimitivesWork",
         "SchoofProjectionWork",
         "SchoofFrobeniusWork",
@@ -642,10 +646,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 598,
+      "theorems": 656,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "2171720838233a78948c0464c8b0b187b1e8e9bb8a8a5a97b168024bb75b3c9a"
+      "querySourceSha256": "3d322ea5e637afdbfb8af96149d6c09fac4dda20f589b63926deb41ec42c2ee9"
     },
     {
       "name": "NumericalLll",
@@ -2616,10 +2620,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "f21ebe45f5f2f244aaea6ea4bed5b91d3f783794116835f3281b5b004f8a7503",
+    "lean/lakefile.toml": "2758f8237f99e1b14ea867847c90853a1dfb137b7243b84ad33ce51bce171c04",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "ffde7dd59bd2b50310a67d1c9e059e6234c1e310f31ba466b04c32770b2a2ba3",
+    "scripts/check_mathematical_proofs.py": "ca208a495b8824b85f7646fcda4a020fc30f4393046e9349911eec2a3908e693",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3329,7 +3333,15 @@
     "lean/SchoofFrobeniusWork.lean": "1a39ed9de854cb4a445c0c9597327aedc7038dcc6bb490b4684e47153f77ff01",
     "lean/AuditSchoofFrobeniusWork.lean": "f7381b1f053764bcfdbdb3e09e6f59b2185a040febad115a249f7c34726e0dff",
     "lean/SchoofFrobeniusWorkMeaning.lean": "32a0a9ee21f0042f380008482e36dbd323d469f8774b30e51fdf510554ae463d",
-    "lean/AuditSchoofFrobeniusWorkMeaning.lean": "f3534090329ffbca1378fc5c47416e04c68e526b1512447a0f0e8ab649b84356"
+    "lean/AuditSchoofFrobeniusWorkMeaning.lean": "f3534090329ffbca1378fc5c47416e04c68e526b1512447a0f0e8ab649b84356",
+    "lean/SchoofModulusConstructionWork.lean": "499cfb4345af0197b573871a0ea7384c8e1d0f924fa52a03442cff176e15d4e5",
+    "lean/AuditSchoofModulusConstructionWork.lean": "f1eb0d510b59fdef4cbd75cdd13e050d1053fb9b1aed45d9f5af72947598586c",
+    "lean/SchoofPreparedInitializationWork.lean": "22ac2d57feefd2e5046eab53ac244cc5d4d04bd69388402b9f7e3f5837f0c668",
+    "lean/AuditSchoofPreparedInitializationWork.lean": "46de3e73bf88c7e59c65cfc113f43a7476d8626384db242bdfd4b2807d59c050",
+    "lean/SchoofSignedFrobeniusEntryWork.lean": "3176f62ed4479ae2ae587e639c4ff8d82edf80ebd6e52eaa7dbd7b4a57f10d7f",
+    "lean/AuditSchoofSignedFrobeniusEntryWork.lean": "cb6cd1cbb3bbf84a03d571901c0dc377da32f4422210ff124d35b77a9e0b6bb2",
+    "lean/SchoofConstructedFrobeniusWork.lean": "bf541f4668510a9394c3be0adaf5c333b993fc72424ad368d46c52dcdfdc36e0",
+    "lean/AuditSchoofConstructedFrobeniusWork.lean": "7c43b7ce37b09294612cb617ed6f6b0536b6cbb9a2afc76ccadbb55b4a38800c"
   },
   "sourceScheduleSteps": 48,
   "outputTailInstructions": 75,
