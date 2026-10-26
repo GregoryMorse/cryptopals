@@ -1,0 +1,14 @@
+import SchoofNewtonPrecisionWork
+
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.final_exact
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.hit_exact
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.widths_positive
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.rounds_by_difference
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.rounds_by_fuel
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.rounds_logarithmic
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.widths_sum_bound
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.many_final
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.many_nondecreasing
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.many_rounds_telescope
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.many_widths_bounded
+#print axioms Cryptopals.SchoofNewtonPrecisionWork.many_widths_sum

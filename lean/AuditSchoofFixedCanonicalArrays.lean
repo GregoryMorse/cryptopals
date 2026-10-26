@@ -1,0 +1,14 @@
+import SchoofFixedCanonicalArrays
+
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cells_length
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cells_canonical
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cell_canonical
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.coefficient_cell
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cells_coefficients
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.fixed_width_unique
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cells_truncate
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.cells_of_array
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.padded_canonical
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.padded_denotation
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.normalized_padding_eq_cells
+#print axioms Cryptopals.SchoofFixedCanonicalArrays.map_take_eq_cells

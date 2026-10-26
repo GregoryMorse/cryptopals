@@ -1,0 +1,15 @@
+import SchoofNewtonCanonicalStep
+
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.correction_length
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.correction_canonical
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.raw_growth_has_width
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.step_length
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.step_canonical
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.product_denotation
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.take_denotation
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.retain_denotation
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.correction_denotation
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.step_denotation
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.correction_policies_agree
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.step_policies_agree
+#print axioms Cryptopals.SchoofNewtonCanonicalStep.step_precision
