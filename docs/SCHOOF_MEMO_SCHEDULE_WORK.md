@@ -3,8 +3,8 @@
 **85 exact endpoints in eight modules** establish the deterministic memo
 scheduling and cached-value component of A6d.1c. Every module compiled
 without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The combined audit
-passes **5,291 exact endpoints** over **2,113 local modules**, with all
-**2,120 main source pins** current and standard axioms only. The
+passes **5,352 exact endpoints** over **2,125 local modules**, with all
+**2,132 main source pins** current and standard axioms only. The
 [proof receipt](benchmarks/schoof-memo-schedule-work-proofs.json) records the
 combined axiom audit; the [native receipt](benchmarks/schoof-memo-schedule-work-checks.json)
 records independent manual caches and the original Python/C# routes.

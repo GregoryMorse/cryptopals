@@ -1,8 +1,8 @@
 # Complete division-polynomial memo arithmetic
 
 A6d.1c.2b closes **85 mathematical endpoints** in 17 source modules.
-The combined audit passes **5,291 exact endpoints** across **2,113 local
-source/audit modules**, with **2,120 main source pins** current.
+The combined audit passes **5,352 exact endpoints** across **2,125 local
+source/audit modules**, with **2,132 main source pins** current.
 Together with the preceding 85 scheduling/value-bound and 94 local-arithmetic
 endpoints, this closes the division-polynomial preparation part of A6d.1.
 The complete curve-counter cost composition (A6d.2) and field-bit parameter

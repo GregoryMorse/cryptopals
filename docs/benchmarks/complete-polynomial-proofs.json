@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T19:01:18.612256+00:00",
+  "recordedAtUtc": "2026-10-26T19:54:42.241789+00:00",
   "passed": true,
   "status": "M07-all-mathematical-subgates-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -81,8 +81,8 @@
   },
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
-  "combinedMathematicalEndpoints": 5291,
-  "localDependencyModules": 2113,
+  "combinedMathematicalEndpoints": 5352,
+  "localDependencyModules": 2125,
   "axiomQueryStrategy": "dependency-family-batches",
   "axiomQueryBatches": [
     {
@@ -209,6 +209,7 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofReachedWork",
         "SchoofRecurrenceSchedule",
         "JacobianReductionModes",
         "JacobianPrefixGroup",
@@ -486,14 +487,19 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 3140,
+      "theorems": 3149,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "138797c5b096dbff3abbf6f8d0f7b9ec7c61c73ed758579b4142bd25d727a2ff"
+      "querySourceSha256": "5f4aeac522df0137bdf5d5d8e7072aaf41dee83a56bd4ecc4b78d7f25012cebb"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPointRuntime",
+        "SchoofPointArithmetic",
+        "SchoofPointRegisters",
+        "SchoofPointSchedules",
+        "SchoofPointScheduleBounds",
         "SchoofUnitCacheInvariantWork",
         "SchoofUnitCacheMeaning",
         "SchoofCanonicalNegationWork",
@@ -597,10 +603,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 987,
+      "theorems": 1039,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "56b9dbe44b50cf7f9d291759ba82a4b78808dbea21ab5081adcb4a7a7567d3fc"
+      "querySourceSha256": "3c1703d26c5ad4ca51e560e873b190e1628119e75f4877da6d580089e4d32946"
     },
     {
       "name": "NumericalLll",
@@ -3799,10 +3805,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "c5d4cd2400e074a660885011f90813167009e98103b1d8bb3b95a84dd9531475",
+    "lean/lakefile.toml": "557a6bc147367c9849c6400d735becadf5a6845974f860c3ac34f38e78e4eb9e",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "53de4f9bb74222e7bef56a18e7471693b9cd3554296d75372bfa30d4a441cd8a",
+    "scripts/check_mathematical_proofs.py": "14071df0771df41fc8205b2ea3463606f134f8e7d2ccda0fca957a60102ce93c",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -5152,7 +5158,19 @@
     "lean/AuditSchoofNormInverseWork.lean": "a952240cf5fc021861df5767754828bd4de73c04bdcd886d207c91ef8186c2c8",
     "lean/AuditSchoofPairPrimitiveMeaning.lean": "ac789d6ee9a5998beaabc98c8e9f82eb7f7dffead6fbd597302ddf00b7a661e2",
     "lean/AuditSchoofUnitCacheLookupWork.lean": "57fba7ce96e53831313379794bd023c47fe9944025e0e1bff6970d48496d7514",
-    "lean/AuditSchoofUnitCacheQueryWork.lean": "d447c7903df3aa75b5dfc0958d062b9706e970ef754d0a0a5b7fa6efaa2f00dc"
+    "lean/AuditSchoofUnitCacheQueryWork.lean": "d447c7903df3aa75b5dfc0958d062b9706e970ef754d0a0a5b7fa6efaa2f00dc",
+    "lean/SchoofReachedWork.lean": "49e68a35a524a1bde023c23450ef7ad835db3c816c28e60ec08ddafa42f0a53b",
+    "lean/AuditSchoofReachedWork.lean": "8a5e6e74da59de3f9ad91fe73d8af9eb868b0421210fb2d81b0f1834386e64fb",
+    "lean/SchoofPointRuntime.lean": "7d89bf368cbb26cfe8b0649cf07fbf6157b23dff748453fcfdd4f1010f0df782",
+    "lean/AuditSchoofPointRuntime.lean": "29654ebc02f1f9e587c24739aa76625298cf839697046da644d7d2ca0d72b215",
+    "lean/SchoofPointArithmetic.lean": "c6e9d30e082512d83cdaad143395151ab7d0f331090a63f6921082c5fc353ede",
+    "lean/AuditSchoofPointArithmetic.lean": "c3d0d48fd19afe2af1fbfaecb22a385f8a775e57a7c11ade9fd32de960ab5aa4",
+    "lean/SchoofPointRegisters.lean": "d88eb0e05cc58d36c091148c52f68dedef3037b44eb80a772ff6d3e1805104be",
+    "lean/AuditSchoofPointRegisters.lean": "d660732f85929e3410661d2fa6d226a9fa31926b57390b4b9fdb727758561cab",
+    "lean/SchoofPointSchedules.lean": "50f2fec16e8292f1c53c97abf760ca14e3057d7d616503b81b6466d50e67a17e",
+    "lean/AuditSchoofPointSchedules.lean": "98d2e1e35328d0d7d991bc308cbc2dc97623934ece10db2406694cc76e7ab9e8",
+    "lean/SchoofPointScheduleBounds.lean": "6e643920098f3c0c63754a52a8c11c0f21f02c1a3e591b907d67db9bc43f0fc4",
+    "lean/AuditSchoofPointScheduleBounds.lean": "17417c8057f8b60fe71e434732a03189f43cdd24a2ab648d5a9d284d1a5d3ff5"
   },
   "scope": "Complete mathematical source-shaped manual polynomial factorization on 128-bit coefficient words: canonical word semantics; optimized cached DDF; exact proper EDF children, manual modular powering and cubic identities; specialized linear and higher degree deterministic complete trace scans; well-founded source EDF; word Yun extraction; indexed square-root validation and inseparable recursion; stable multiplicity sorting; computed optimized stage composition; manual public monic/scalar normalization, zero rejection and constant branch; manual repeated schoolbook reconstruction; fixed-width radix and 32-digit lowercase hex ordinal/numeric order equivalence; stable final sort; exact algebraic multiplicities, power-divisibility characterization, no repeated factors and unique occurrence of every monic irreducible divisor. The source trial divisor loop returns exactly the degree prime divisors; cached Rabin screens and final reduced-list equality accept exactly irreducibles. A counted loop proves at most n Frobenius rounds, n gcds and 128*n squarings. The actual shrinking degree-budget, canonical/monic, Rabin and reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimming and the C# additional canonical-input guard are distinguished. The final checked program returns a certified factorization on every nonzero input and rejects exactly zero; no random splitter or successful-output premise is used. All prior DDF/EDF/Yun operation counts remain included. This closes M07 mathematics, not native runtime/library implementations, GHASH adapters or protocol recovery."
 }

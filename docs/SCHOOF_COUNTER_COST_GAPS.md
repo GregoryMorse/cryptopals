@@ -16,7 +16,7 @@ supplement those universal proofs.
 | Order | Exit | Existing mathematical foundation | Missing theorem before closure |
 | --- | --- | --- | --- |
 | Closed | A6d.2a: remaining quadratic-pair primitives | [79-endpoint proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md) | Complete pair add/negate/subtract/scale/norm, generated inverse attempts including nonunit rejection, unique bounded certified entries, exact query/cache erasure and complete work/soundness for both ordinate signs. |
-| 2 | A6d.2b: complete projective attempt | [Integer projective algorithms](../lean/SchoofIntegerProjective.lean), [literal query program](../lean/SchoofTraceQueries.lean), [query budget](../lean/SchoofQueryBudget.lean), [constructed Frobenius](../lean/SchoofConstructedFrobeniusWork.lean) | Give reached double/add/equality/scalar/trace branches arithmetic reports with erasure to the existing algorithms. Compose actual coordinate costs and query costs with preparation. Include duplicated source expressions, the final scalar-loop square/double where executed, and the omitted final trace-scan addition where not executed. |
+| 2 | A6d.2b: complete projective attempt; arithmetic blocks A6d.2b.1 closed | [Integer projective algorithms](../lean/SchoofIntegerProjective.lean), [literal query program](../lean/SchoofTraceQueries.lean), [query budget](../lean/SchoofQueryBudget.lean), [constructed Frobenius](../lean/SchoofConstructedFrobeniusWork.lean) | Give reached double/add/equality/scalar/trace branches arithmetic reports with erasure to the existing algorithms. Compose actual coordinate costs and query costs with preparation. Include duplicated source expressions, the final scalar-loop square/double where executed, and the omitted final trace-scan addition where not executed. |
 | 3 | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | Charge squarefree/cubic-unit verification, polynomial factor/sign-root construction, exact quotient/inverse checks, child initialization and every aborted parent attempt. Derive child degree/height and reset/retained cache contracts. Compose the generated retry tree with the proved degree/sign weight bound; an assumed successful split cost is not an exit. |
 | 4 | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | Bound source CRT intermediate sizes, computed modular inverses, sign centering, integer square-root bound, the two-torsion residue branch, curve-input/discriminant guards and outer-loop arithmetic. Sum full preparation/retry work over the actual supplied auxiliary-prime list. Keep prime-search cost as an explicit later component until A6e. |
 | 5 | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
@@ -28,6 +28,25 @@ their complete cost supplies the classical counter. The counter's complete
 cost then supplies the controller's deterministic fallback. Parameter
 bounds are substituted last so that no intermediate arithmetic theorem
 silently assumes a favorable auxiliary-prime distribution.
+
+## Next point-attempt substeps
+
+**A6d.2b.1 is closed in 61 endpoints.** The
+[source-order arithmetic proof map](SCHOOF_POINT_SCHEDULE_WORK.md) covers
+complete double/add/equality arithmetic blocks, host-specific coefficient
+reads, literal operation counts, derived register operands, exact formula
+erasure and all work/state retained by a following split query.
+
+| Order | Remaining point exit | Required proof |
+| --- | --- | --- |
+| Next | A6d.2b.2: complete branching point calls | Generate full double/add/equality reports and erase them to the existing value algorithms. Retain all literal/short-circuit guards, equal/vertical branches, abort positions, Python wrapper/base recomputation and C# reads. Derive complete returned point/runtime bounds and the actual manual arithmetic/query field laws at compatible roots. |
+| Then | A6d.2b.3: scalar and candidate loops | Derive nonnegative scalar inputs, every bit-test/shift cost, the final unused doubling, omitted final scan addition, candidate index/list work, unique-match extraction and ambiguity/rejection branches. Compose every reached call. |
+| Then | A6d.2b.4: complete prepared attempt | Derive actual initial point/register/runtime invariants from construction. Compose Frobenius/projection preparation, full point calls and the scan, including every abandoned attempt, into one exact-result and complete arithmetic-budget theorem. |
+
+The six wider counter/parameter exits remain open at their parent scope;
+the first exit now has three remaining substeps, giving eight executable
+substeps in all. Finishing one block does not close a full branch or a
+complete attempt.
 
 ## Specific facts already proved
 

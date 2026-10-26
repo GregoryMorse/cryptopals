@@ -1,5 +1,28 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-26: source-order projective arithmetic blocks, 61 new endpoints
+
+Six source/audit pairs close A6d.2b.1. Reached-work composition preserves
+exact results, cache invariants/growth and the cubic potential on exceptions.
+Generated register schedules derive every intermediate operand and match
+the established double/cross/distinct-addition formulas. Literal counts and
+complete work retain host-specific coefficient reads, Python wrapper operand
+order, C# eager r computation and every cost/state before a following split.
+
+All new sources compile with zero diagnostics at **2048 MiB**. The combined
+gate passes **5,352 exact mathematical endpoints** across **2,125 local
+source/audit modules**, with **2,132 main source pins** current and standard
+axioms only. All 48 focused receipts agree; their union has 2,232 source pins.
+The original/instrumented arithmetic slices and independent manual reports
+agree on **112 Python and 80 C#** retained-session block executions.
+Five audit-configuration regressions pass. Source checkpoint: da9e9289.
+
+See [the exact proof/native scope](SCHOOF_POINT_SCHEDULE_WORK.md).
+Full branching point calls, scalar/candidate loops and preparation-to-attempt
+composition remain A6d.2b.2-4. A6d.2b.2 is next. The six wider counter and
+parameter exits remain open; full Schoof/SEA bit complexity is not claimed.
+This checkpoint is purely mathematical.
+
 ## 2026-10-26: pair primitives and retained zero/unit-query costs, 79 new endpoints
 
 Ten source/audit pairs close A6d.2a. Native add/negate/subtract, full-product

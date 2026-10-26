@@ -3,8 +3,8 @@
 **94 exact endpoints in eight modules** close **A6d.1c.2a**, the raw-base,
 eager-setup and local recurrence-arithmetic component. Every module
 compiled without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The
-combined audit passes **5,291 exact endpoints** across **2,113 local
-modules**, with **2,120 main source pins** current and standard axioms only.
+combined audit passes **5,352 exact endpoints** across **2,125 local
+modules**, with **2,132 main source pins** current and standard axioms only.
 
 The [proof receipt](benchmarks/schoof-division-node-work-proofs.json) records
 the combined audit. The [native receipt](benchmarks/schoof-division-node-work-checks.json)
@@ -15,7 +15,7 @@ arithmetic references.
 [85 weighted memo/public-entry endpoints](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 The parent A6d.1 preparation gate is closed. This component retains its
 local 94-endpoint scope; full counter costs and field-bit parameter bounds
-remain in [six remaining ordered exits](SCHOOF_COUNTER_COST_GAPS.md).
+remain in [eight remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md).
 
 | Module | Endpoints | Result |
 | --- | ---: | --- |

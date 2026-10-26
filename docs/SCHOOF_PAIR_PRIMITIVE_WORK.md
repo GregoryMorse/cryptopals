@@ -4,8 +4,8 @@
 the actual pair add/negate/subtract/scale/norm arithmetic with the generated
 norm-inverse attempt and the retained positive-unit cache. Every new source
 directly compiles without diagnostics with Lean 4.35.0-rc3 at **2048 MiB**.
-The combined audit passes **5,291 exact endpoints** across **2,113 local
-source/audit modules**, with **2,120 main source pins** current.
+The combined audit passes **5,352 exact endpoints** across **2,125 local
+source/audit modules**, with **2,132 main source pins** current.
 
 This component is deterministic arithmetic. Complete projective attempts,
 factor/sign retries, classical counter/CRT and SEA-controller cost composition
@@ -159,7 +159,8 @@ Inner inverse arithmetic reuses the separately proved and checked
 
 ## Next mathematical exit
 
-Continue with **A6d.2b: complete projective attempts**, using these generated
+**A6d.2b.1 is now closed in 61 endpoints:** see [the source-order block map](SCHOOF_POINT_SCHEDULE_WORK.md).
+Continue with **A6d.2b.2: complete branching point calls**, using these generated
 primitive/cache reports and the established Frobenius construction.
 Its source-specific branches must charge arithmetic performed before a
 split, duplicated Python wrapper/base operations and C# property reads.

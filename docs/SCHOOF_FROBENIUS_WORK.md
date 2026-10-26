@@ -1,8 +1,8 @@
 # Actual Frobenius and projection calls: semantics and complete work
 
 **A6d.1b.3a closes 47 endpoints in four modules**, each directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **5,291
-exact endpoints** across **2,113 local modules**, with **2,120 main
+without diagnostics at **2,048 MiB**. The combined audit passes **5,352
+exact endpoints** across **2,125 local modules**, with **2,132 main
 source pins** current and standard axioms only. The source-shaped call composes all
 four polynomial powers, the extra product and both projections. It retains
 real native cache/property reads and proves both returned Frobenius images.
@@ -172,6 +172,6 @@ and preserves C#'s distinct raw-root constructor contract.
 A6d.1c is subsequently closed by
 [complete weighted memo arithmetic](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 A6d.2 complete counter/controller costs and A6e auxiliary-prime/degree
-bounds remain in [six remaining ordered exits](SCHOOF_COUNTER_COST_GAPS.md). No parent challenge row closes from this component alone.
+bounds remain in [eight remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md). No parent challenge row closes from this component alone.
 This conservative arithmetic-work model makes no compiler, allocation,
 wall-time, protocol, cryptographic distribution or recovery claim.
