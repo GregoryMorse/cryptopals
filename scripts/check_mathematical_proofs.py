@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofPreparationPrimitivesWork",
+    "SchoofProjectionWork",
+    "SchoofFrobeniusWork",
+    "SchoofFrobeniusWorkMeaning",
     "SchoofPairProductWork",
     "SchoofPairPowerWork",
     "SchoofPairPowerMeaning",
@@ -1549,8 +1553,16 @@ def main() -> None:
         "canonical results and every binary round/final square. Evaluation "
         "at every quotient-modulus root proves power semantics for either "
         "valid cubic-root sign. All corresponding signed-exponent APIs "
-        "reject negatives. Full Frobenius/projection composition and "
-        "division-polynomial preparation, prime-selection and full-counter "
+        "reject negatives. The actual Frobenius call now composes four "
+        "cached polynomial powers, the extra product and two complete "
+        "projections, with source-order X/F/root reads and one-time lazy "
+        "cubic potential. C# reduces X and the stored root afresh; Python "
+        "reads its eagerly prepared values. Complete work, all returned "
+        "coordinate/state bounds and exact binary counts compose. At "
+        "every quotient-modulus root, the actual images evaluate to the "
+        "first and second Frobenius powers for the stored ordinate sign. "
+        "Initial monic-modulus/eager-value construction, full signed entry "
+        "guards and division-polynomial preparation, prime-selection and full-counter "
         "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "

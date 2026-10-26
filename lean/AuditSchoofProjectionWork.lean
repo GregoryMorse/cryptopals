@@ -1,0 +1,13 @@
+import SchoofProjectionWork
+
+#print axioms Cryptopals.SchoofProjectionWork.root_read_closed
+#print axioms Cryptopals.SchoofProjectionWork.root_read_correct
+#print axioms Cryptopals.SchoofProjectionWork.execute_closed
+#print axioms Cryptopals.SchoofProjectionWork.execute_correct
+#print axioms Cryptopals.SchoofProjectionWork.execute_potential
+#print axioms Cryptopals.SchoofProjectionWork.execute_canonical
+#print axioms Cryptopals.SchoofProjectionWork.execute_length
+#print axioms Cryptopals.SchoofProjectionWork.manual_fixed
+#print axioms Cryptopals.SchoofProjectionWork.root_read_manual
+#print axioms Cryptopals.SchoofProjectionWork.execute_manual
+#print axioms Cryptopals.SchoofProjectionWork.manual_at

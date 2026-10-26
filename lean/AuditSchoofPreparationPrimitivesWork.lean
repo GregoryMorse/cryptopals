@@ -1,0 +1,18 @@
+import SchoofPreparationPrimitivesWork
+
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_bounded
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_canonical
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_length
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_correct
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_manual
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_cost_bound
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_closed
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.reduce_potential
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.short_preserves_cache
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_cubic
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_correct
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_closed
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_manual
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_canonical
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_length
+#print axioms Cryptopals.SchoofPreparationPrimitivesWork.power_potential

@@ -1,0 +1,9 @@
+import SchoofFrobeniusWorkMeaning
+
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.execute_manual
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.policies_agree
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.power_at
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.constant_at
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.times_y_at
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.manual_meaning
+#print axioms Cryptopals.SchoofFrobeniusWorkMeaning.execute_meaning
