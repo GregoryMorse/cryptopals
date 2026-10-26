@@ -4,7 +4,7 @@ Checkpoint: 2026-10-26. This quantitative extension of M13 adds **68 exact
 endpoints** in nine modules. It reuses the [83 functional affine
 endpoints](AFFINE_GROUP_ARITHMETIC.md). Every new source compiles without
 diagnostics on Lean 4.35.0-rc3 with `-M 2048`. The combined audit passes
-**4,565 exact endpoints** across **1937 local modules**; all **1,944 pinned
+**4,649 exact endpoints** across **1958 local modules**; all **1,965 pinned
 input hashes** match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new source/audit target
 and family query use `-M 2048`; retained dependency caps are unchanged.

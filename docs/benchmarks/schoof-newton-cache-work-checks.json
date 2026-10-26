@@ -1,0 +1,32 @@
+{
+  "recordedAtUtc": "2026-10-26T04:33:34.691932+00:00",
+  "passed": true,
+  "sourceSha256": {
+    "scripts/check_schoof_newton_cache_work.py": "5253f0169aecf65fd0acda8d8e8ffcecf771bd183eadd8ac87bc04670df399b2",
+    "scripts/check_schoof_euclid_work.py": "7bd9d8ebfa7d82b61903c041232f08da87ef6e36e11db3799810770a3d479af2",
+    "scripts/check_schoof_karatsuba_work.py": "8a56e24818d610cd926df3f93440a84b5b3af9564ab857afddae70d19d644ecf",
+    "scripts/check_schoof_quotient_work.py": "0dfb1526563eb466648e47f4f25fd1fc054c3c5cd3489adbfc0b497fd6862baf",
+    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "lean/SchoofNewtonPrecisionWork.lean": "913febe7e1697ffd78f275932620e88b8dc7fb58450cce14739c75d131d37604",
+    "lean/SchoofFixedCanonicalArrays.lean": "c83bb8eabc4dd629ec43f927c94eb7c21244d7e57ad337ee44d94c5a436b70c4",
+    "lean/SchoofNewtonCanonicalStep.lean": "c3b0c2693600b58a93865022cb2c98e4f5a2e1833a2f9c0822e9a1acf63a0944",
+    "lean/SchoofNewtonStepWork.lean": "4f48d31c889fa1b90c02594e3c467f7f7bc23f405a1f55be035bed1eef0ebd50",
+    "lean/SchoofNewtonCacheExecution.lean": "78a2bd8d07afd94531440057a7354e6f54d9771cabd3a0b7d3a8d7a9398772f0",
+    "lean/SchoofNewtonCacheLifecycle.lean": "874f8438fe6efdd5d494c00ab97627c494fe20aa4ab1f62ee28190f80abeeb4b",
+    "lean/SchoofNewtonFastExecution.lean": "4e64f13b38a359deaee75653b69049420a0ee5cbb35789174a1b1f131faef6bf"
+  },
+  "inputSha256": "ac76465af6ea85b5689e3cb600590ab4518afd1a613ad4ff25a6eba39778038e",
+  "nativeMethodsSourceSha256": "f580362922c57c1230fae4ca14dab74a70982e63a014108767537b54879af188",
+  "freshCaches": 90,
+  "requests": 2480,
+  "newtonUpdates": 1330,
+  "cacheHits": 1150,
+  "maximumRequestedWidth": 257,
+  "pythonProjectedCost": "58524743410",
+  "csharpProjectedCost": "58993135051",
+  "scope": "Pure deterministic reciprocal-cache arithmetic. Unchanged Python/C# source methods and source-instrumented copies agree with independent fixed-array models on every grown width, first product, correction vector, retained inverse, reply and persistent cache. Both raw Python and normalized/trimmed/padded C# products are checked, including zero high cells, characteristic two, requests of zero, shorter requests, repeated hits and tiny consecutive increases. Every reply satisfies its reciprocal polynomial congruence. Exact primitive cost projections obey the proved per-step/per-request and amortized session budgets. Each case starts with a fresh seed. The complete fast-reducer/verification/threshold-dispatch cost composition remains separate; this receipt makes no whole-counter, protocol, distribution, compiler, allocator or wall-time claim."
+}

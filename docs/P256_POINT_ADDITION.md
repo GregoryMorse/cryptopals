@@ -2,8 +2,8 @@
 
 A3b.3 contains **59 theorem endpoints in 10 new modules**. All directly
 compile with Lean 4.35.0-rc3, no diagnostics and a 2,048 MiB cap. The
-combined freshness/axiom audit passes **4,565 exact endpoints** across
-**1,937 local source/audit modules**, with all **1,944 main pins** current.
+combined freshness/axiom audit passes **4,649 exact endpoints** across
+**1,958 local source/audit modules**, with all **1,965 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur; every family
 query uses `-M 2048`. **A3b.3 is closed for its explicit raw/range/geometric
 domains.** See [the focused receipt](benchmarks/p256-point-add-proofs.json).
