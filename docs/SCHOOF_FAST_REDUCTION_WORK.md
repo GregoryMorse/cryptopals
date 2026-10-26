@@ -3,8 +3,8 @@
 **A6c.3b closes 42 exact endpoints in four modules** for raw subtraction
 operands, both native fast-call cost projections, the reciprocal verifier,
 and degree-96 dispatch. All four modules compile without diagnostics at
-**2,048 MiB**. The combined audit passes **4,691 exact endpoints** over
-**1,966 local modules**, with all **1,973 main pins** current and standard
+**2,048 MiB**. The combined audit passes **4,747 exact endpoints** over
+**1,975 local modules**, with all **1,982 main pins** current and standard
 axioms only. Together with the 84-endpoint
 [cache engine](SCHOOF_NEWTON_CACHE_WORK.md), this closes the **A6c.3
 per-call Newton/reduction cost gate**. One-time modulus construction and

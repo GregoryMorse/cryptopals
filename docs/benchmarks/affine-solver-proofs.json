@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T05:35:32.610174+00:00",
+  "recordedAtUtc": "2026-10-26T06:26:12.476545+00:00",
   "passed": true,
   "status": "M10-mathematical-endpoint-closed",
   "theorems": 115,
@@ -126,8 +126,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4691,
-  "localDependencyModules": 1966,
+  "combinedMathematicalEndpoints": 4747,
+  "localDependencyModules": 1975,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -540,6 +540,10 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofSignedProductWork",
+        "SchoofBinaryPowerWork",
+        "SchoofModularProductWork",
+        "SchoofCachedPowerWork",
         "SchoofFastCellWork",
         "SchoofFastReducerWork",
         "SchoofReverseInverseVerification",
@@ -581,10 +585,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 399,
+      "theorems": 455,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "7e8c6dd796fa00e70cbccbe077e4a8a59c0bfa132191902d4bb09a68762356f9"
+      "querySourceSha256": "eab610b38942f45c0ca63836013ff79361f023311cb08ff1bd07608aaf5483db"
     },
     {
       "name": "NumericalLll",
@@ -2385,10 +2389,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "394a25817385bf3ea5ee3e6e97667e80fb72f38ca2db70bd6a9513230189f836",
+    "lean/lakefile.toml": "993d315b1ae3beda6b32f22d09da15f41f015bf7107790736ff44c972e5bc133",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "edbd5d7ecff50505a357dffd44a7b895a4b2e6b43e02e74b3936fc6ff6d4b832",
+    "scripts/check_mathematical_proofs.py": "10a83c4f324cd3347cdb5471b3f14547c74108941fbe8903f2f97fc45a24a10b",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3456,7 +3460,16 @@
     "lean/SchoofReverseInverseVerification.lean": "2f8cb11aea5d877bafbebeefc1efcd2a41b107a4dd21449daca862c765d0c29e",
     "lean/AuditSchoofReverseInverseVerification.lean": "4293e3c35100d5032bc2aded00155cbbac82ee61afa623da2b01fb2d5616e53a",
     "lean/SchoofReductionDispatchWork.lean": "26ed6e080967a67ef2bf393cb7a6c353094178f4bb1a36feef33280208d31bc5",
-    "lean/AuditSchoofReductionDispatchWork.lean": "1c26e032301da046209827135313b53f5a7b76bc02685c798afcccd46f7ffb5d"
+    "lean/AuditSchoofReductionDispatchWork.lean": "1c26e032301da046209827135313b53f5a7b76bc02685c798afcccd46f7ffb5d",
+    "lean/SchoofSignedProductWork.lean": "e6cb04f632dcbb7a0e53dfa4d2076eb4b823657bf99332cd7d9c94564eda8457",
+    "lean/AuditSchoofSignedProductWork.lean": "9857850dc070ef8f67bbad104eaa828fefcff3a549362b243b90cbde29cd6846",
+    "lean/SchoofSourceBinaryPower.lean": "ee99079c254984edd009c586f807992df5f2af08a6b6dcda89a8f7f8f7ad5bd2",
+    "lean/SchoofBinaryPowerWork.lean": "b45fe2289cea8b73fe1090716778caaf7e71711ddc3ebb752c470102c6d190ed",
+    "lean/AuditSchoofBinaryPowerWork.lean": "14ebca4477bb36b1069dc44d1a8c4e5f1aef50e072a0d921e7af9a907c3b4510",
+    "lean/SchoofModularProductWork.lean": "383be60f211fcb524b65014c5d9972fce6eb88a3d9b8ed08fcdc1960cf8706a9",
+    "lean/AuditSchoofModularProductWork.lean": "51e7aa2d0735371b9b72527cddc7281d9f85c0e223f71d9933c67719c85d6d5f",
+    "lean/SchoofCachedPowerWork.lean": "af93d5f72709509934afacce20cc6fac1946226081be2ba0c0cf7cf3d90169f2",
+    "lean/AuditSchoofCachedPowerWork.lean": "bb90d244b80bbfa0944b2bf2249784b5370e5e51a671bafbec76d5d65a16ca0e"
   },
   "scope": "Complete pure mathematical affine solver on arbitrary unsigned finite-width inputs. The literal coefficient mask and parity/shift/OR augmentation preserve the original equations. Zero augmented rows are filtered exactly. The computed controller pivots only on coefficient coordinates, applies identical invertible operations to the RHS, and has the original rank. The terminal contradiction scan rejects iff no solution exists. On acceptance, the actual conditional pivot-bit OR fold produces a bounded particular solution. The actual free-column OR vectors are independent and span the original homogeneous kernel. Every bounded integer solution is exactly the particular XOR a subset of that extracted basis. Rank/nullity, exact row-major/pivot/free order, zero dimensions, empty equations and redundant/contradictory constants are covered. The complete loop-visit count is at most (2*columns+2)*rows+columns^2+3*columns; these are mathematical loop units, not native bit work. The complete 17-by-128 instance accepts every target and returns its unique bounded 2176-bit integer, using the existing Moore/full-rank theorem. Actual selected-bit decoding reconstructs the unique seventeen edit words exactly. Both manual byte-reversal block routes agree and decode back to those words. Actual old/new byte-length/chunk differences supply the computed affine target in both source variants. No successful solver output, rank, RREF, solution or accepted certificate is supplied. Array arities and nonnegative widths are explicit in the mathematical interface; raw-list parsing and native-runtime equivalence are not claimed. No packet/oracle/authentication decision, fallback, distribution or recovery claim is made."
 }

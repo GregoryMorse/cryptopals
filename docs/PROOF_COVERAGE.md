@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **4,691 exact endpoints**
-across **1966 local source/audit modules**, with all **1973 pinned inputs**
+The current mathematics-first checkpoint passes **4,747 exact endpoints**
+across **1975 local source/audit modules**, with all **1982 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -41,6 +41,12 @@ A6c.3b adds 42 endpoints closing raw subtraction bounds, complete fast-call
 and verification work, exact degree-96 dispatch and retained cache state.
 This completes the 126-endpoint A6c.3 gate; see
 [the complete composition map](SCHOOF_FAST_REDUCTION_WORK.md).
+A6d.1a closes 56 more endpoints for arbitrary signed cached modular
+products and polynomial powers: exact arrays and quotient-ring semantics,
+derived cache invariants, exact binary counts including the final unused
+square, and complete exponent/product/reduction work. The parent A6d.1
+stays open for reference/pair powers, Frobenius/projection and memoized
+division-polynomial costs. See [the precise subgates](SCHOOF_CACHED_POWER_WORK.md).
 The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical
