@@ -10,12 +10,17 @@ fixed-array Karatsuba source and its normalized arithmetic cost. The
 universal bound includes unbalanced schoolbook leaves; equal input lengths
 have a separate sharper three-branch bound. All new modules use 2 GiB.
 See [the full A6b source/cost map](SCHOOF_KARATSUBA_WORK.md).
-The complete gate passes **4,422 exact endpoints** over **1,906 local
-modules**, with **1,913 main source pins** current and standard axioms only.
+A6c.1 closes **73 endpoints in seven modules** for canonical schoolbook
+quotient reduction and nonmonic division, exact rows/offsets/trim counts,
+every pre-modulo operand and complete per-call arithmetic budgets. See
+[the full quotient map](SCHOOF_QUOTIENT_WORK.md). **Five ordered cost rounds remain.**
+The complete gate passes **4,495 exact endpoints** over **1,920 local
+modules**, with **1,927 main source pins** current and standard axioms only.
 
 The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
-limit during interpreter setup. The audit now queries the 52 cost
-endpoints in a separate 2 GiB family, preserving the exact endpoint set.
+limit during interpreter setup. The initial 52 cost endpoints moved into
+a separate 2 GiB family, preserving the exact endpoint set. That family
+now has 203 endpoints after A6b and A6c.1; its cap remains 2 GiB.
 [The measured failure](benchmarks/schoof-work-audit-memory.json) and five
 passing configuration regressions record the reason and coverage checks.
 No source or query cap was raised for this component.
@@ -130,7 +135,7 @@ theorem, a standard-axiom audit and a source/proof map before closure.
 | --- | --- |
 | A6a | **Closed:** the signed schoolbook loops, every prefix, exact host update counts and full normalized reference arithmetic budget above. |
 | A6b | **Closed:** 78 endpoints prove exact source arrays and write safety, every reachable signed intermediate/prefix, complete recursive and normalized arithmetic budgets, a universal quadratic bound including unbalanced leaves and a sharper equal-length three-branch bound. See [the full map](SCHOOF_KARATSUBA_WORK.md). |
-| A6c.1 | The source's canonical schoolbook quotient reduction and division loops have bounded unreduced subtract/multiply operands, exact row/trim counts and complete coefficient bit-work budgets. |
+| A6c.1 | **Closed:** 73 endpoints prove both preparation policies, every canonical multiply/subtract operand, exact row/update/offset/trim counts, the source quotient/remainder, and complete per-call reduction/division bit-work budgets including the manual scalar inverse. See [the full map](SCHOOF_QUOTIENT_WORK.md). |
 | A6c.2 | Compose polynomial Euclid, extended coefficients, manual field inverses and final certificate checks into a bounded source cost. Include nonunit rejection and all discarded intermediate states. |
 | A6c.3 | Prove actual cached Newton precision growth, convolution/truncation/verification costs and cache hit/miss/reset behavior; compose both reduction thresholds. |
 | A6d.1 | Compose binary modular powers, Frobenius preparation and memoized division-polynomial work over the selected auxiliary degrees. Include final squarings and cache administration. |

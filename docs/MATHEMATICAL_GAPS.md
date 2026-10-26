@@ -24,8 +24,14 @@ every source prefix, both hosts' update counts and complete normalized
 arithmetic-core work. A6b closes another 78 endpoints for exact Karatsuba
 arrays, every reachable signed prefix and complete recursive/normalized
 costs, with a universal quadratic and sharper equal-length bound; see
-[its proof map](SCHOOF_KARATSUBA_WORK.md). Quotient/Euclid/Newton,
-Frobenius, controller and prime-search cost composition remains. See
+[its proof map](SCHOOF_KARATSUBA_WORK.md). A6c.1 closes another 73 endpoints:
+both source reduction policies, nonmonic division, every reached operand,
+exact loop counts and complete per-call bit-work budgets including the
+manual scalar inverse. See [its proof map](SCHOOF_QUOTIENT_WORK.md).
+**Five ordered pure-mathematics cost rounds remain:** A6c.2 polynomial
+Euclid/extended coefficients and final checks; A6c.3 cached Newton;
+A6d.1 modular power/Frobenius/division-polynomial preparation; A6d.2 full
+curve-counter/controller composition; A6e selected-prime/degree bounds. See
 [the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 This is additional pure mathematics, with no protocol or distribution task.
 
@@ -369,8 +375,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1906-local-module**
-freshness check and **4,422-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **1920-local-module**
+freshness check and **4,495-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -483,7 +489,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1913 pinned input hashes match. Only `propext`,
+update/fold theorems. All 1927 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

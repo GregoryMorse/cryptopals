@@ -1,0 +1,32 @@
+{
+  "recordedAtUtc": "2026-10-26T02:07:55.883356+00:00",
+  "passed": true,
+  "sourceSha256": {
+    "scripts/check_schoof_quotient_work.py": "0dfb1526563eb466648e47f4f25fd1fc054c3c5cd3489adbfc0b497fd6862baf",
+    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
+    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "lean/EuclidInverseWork.lean": "065a66d302426147d7ee58bcef62d455bc16f35fb9156e45183909d490a5bc96",
+    "lean/SchoofIntBridge.lean": "94b54f63b9a176f3268dc1617cabbb18ca22014f5afa9d25f49b2c843b234e16",
+    "lean/SchoofTrimWork.lean": "69fea31e24c1c8d5ea42ff304863df2c3247a54bd6752d7f853fce833f04cf37",
+    "lean/SchoofCanonicalCoefficients.lean": "a9079cf0439bfd717ac1dd460d400e969c46c044e0b92d4eee42bc94fe41ebbb",
+    "lean/SchoofSubtractionRowWork.lean": "1d928a13974659100e2512a9675c2024e5c918781d43f119019c7f3e83c36159",
+    "lean/SchoofReductionSweepWork.lean": "57d0c812070fde898169eeee26f83edf78df67760437e305b6c0eb76b7adaa63",
+    "lean/SchoofDivisionLoopWork.lean": "33639df265105e1ca501dfec143f7e2214fd78f680a4de1855fefd8cfbb8176e",
+    "lean/SchoofDivisionWrapperWork.lean": "810af1c63e93ed82a45597454d36761c9b38e80440fd5cf14e10f14d7ec0d037",
+    "lean/SchoofReductionWrapperWork.lean": "044618103edd94b61e39e90bc484c6f9cba96a0e856b07f8080c3b93a861d8b8"
+  },
+  "inputSha256": "74ee7ae0d7a264075acf70e2415eb58ac6bb80ed4b28d7ed36aa3d58cfcd6267",
+  "nativeMethodsSourceSha256": "c2090a03d7ab96101cf74bfa82df137d503ee9f8097f5df3930d079dc6f15f2b",
+  "cases": 2176,
+  "pythonRows": 3954,
+  "csharpRows": 3954,
+  "pythonUpdates": 220276,
+  "csharpUpdates": 220276,
+  "divisionRows": 3954,
+  "divisionPops": 4530,
+  "differingPreparationVisits": 613,
+  "scope": "Literal original Python/C# schoolbook reductions and nonmonic divisions agree with source-instrumented copies and independent array models. Every reached multiply/subtract operand is canonical and below p^2 before modulo; exact rows, updates, offsets, pops and loop charges agree. Both preparation policies and zero rows are covered. Universal correctness, normalization/manual-inverse costs and complete bit-work budgets are Lean theorems; finite checks are supplementary. No protocol, compiler or native timing claim."
+}

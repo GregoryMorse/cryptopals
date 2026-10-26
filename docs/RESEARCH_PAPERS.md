@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,422 exact endpoints covering eighteen closed mathematical tasks
+records 4,495 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -36,8 +36,11 @@ core bit work at 2 GiB. A6b closes another 78 endpoints for exact source
 Karatsuba arrays, every reached signed intermediate and complete normalized
 costs. Its universal quadratic bound includes unbalanced fallback leaves;
 equal input lengths have a sharper three-branch bound. See
-[the full source/cost map](SCHOOF_KARATSUBA_WORK.md). Remaining quotient
-and whole-counter coefficient bit complexity stays open in
+[the full source/cost map](SCHOOF_KARATSUBA_WORK.md). A6c.1 adds 73 endpoints
+for the exact schoolbook quotient reduction and nonmonic division loops,
+every reached operand and complete per-call bit-work budgets including
+the manual scalar inverse. See [the quotient map](SCHOOF_QUOTIENT_WORK.md).
+Polynomial Euclid, Newton and whole-counter coefficient bit complexity stay open in
 [the precisely divided A6 rounds](SCHOOF_COEFFICIENT_WORK.md). The closed
 Schoof/SEA correctness gate does not itself prove that cost claim.
 These deterministic results add no cryptographic distribution law.
@@ -2904,8 +2907,14 @@ The additional [A6 cost audit](SCHOOF_COEFFICIENT_WORK.md) now proves
 the signed schoolbook convolution and final-normalization component.
 The additional A6b component proves the complete actual Karatsuba source,
 every reachable signed prefix and normalized arithmetic costs, retaining
-its unbalanced schoolbook fallback. Quotient/Euclid/Newton,
-Frobenius/controller composition and selected-prime costs remain separate
+its unbalanced schoolbook fallback. A6c.1 adds both actual schoolbook
+reduction preparation policies and nonmonic division, including precise
+pre-modulo bounds, exact row/update/offset counts, telescoping trim work
+and complete per-call wrapper budgets. The scalar inverse is computed
+by the already proved manual Euclidean algorithm; no successful inverse
+or external execution certificate is assumed for its work bound.
+See [the A6c.1 proof map](SCHOOF_QUOTIENT_WORK.md).
+Polynomial Euclid/Newton, Frobenius/controller composition and selected-prime costs remain separate
 mathematical rounds. See [the A6b proof map](SCHOOF_KARATSUBA_WORK.md).
 
 Verification boundaries:

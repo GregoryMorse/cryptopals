@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T01:17:58.691583+00:00",
+  "recordedAtUtc": "2026-10-26T02:18:23.477847+00:00",
   "passed": true,
   "status": "A6b-complete-exact-karatsuba-source-and-normalized-arithmetic-core-cost",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -111,8 +111,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4422,
-  "localDependencyModules": 1906,
+  "combinedMathematicalEndpoints": 4495,
+  "localDependencyModules": 1920,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -525,6 +525,13 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofReductionSweepWork",
+        "SchoofDivisionLoopWork",
+        "SchoofDivisionWrapperWork",
+        "SchoofReductionWrapperWork",
+        "SchoofTrimWork",
+        "SchoofCanonicalCoefficients",
+        "SchoofSubtractionRowWork",
         "SchoofKaratsubaNodeWork",
         "SchoofKaratsubaRecurrence",
         "SchoofKaratsubaRecursiveWork",
@@ -540,10 +547,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 130,
+      "theorems": 203,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "bfb22a98c78deb08bd5153e0303df82abcff0f333de27c7ada7c52c4479254fd"
+      "querySourceSha256": "af21142cc96cb6e698f6aa342ccdabf855eae619a98e7d61260867e5d41a9796"
     },
     {
       "name": "NumericalLll",
@@ -3110,17 +3117,31 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "7709e434a269b903d9778e632a5383db3690c390b4fe2c329391f1539ae6eeb0",
+    "lean/lakefile.toml": "2ff217f04a071275e0453d4ac53d1936f340e6d2de7f01d2432887ac8c5ff71a",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "0bb13a32205bfeb30d78c64c6d65bffe4249b9b28882e914f605db3152771ce9",
+    "scripts/check_mathematical_proofs.py": "576b7174f5cede97521bb9eeb5c5647c6e1d4a0b8f45a182795dcd8beca7fe77",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
     "scripts/check_schoof_karatsuba_work.py": "8a56e24818d610cd926df3f93440a84b5b3af9564ab857afddae70d19d644ecf",
     "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
     "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
-    "tests/test_mathematical_configuration.py": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8"
+    "tests/test_mathematical_configuration.py": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8",
+    "lean/SchoofTrimWork.lean": "69fea31e24c1c8d5ea42ff304863df2c3247a54bd6752d7f853fce833f04cf37",
+    "lean/SchoofCanonicalCoefficients.lean": "a9079cf0439bfd717ac1dd460d400e969c46c044e0b92d4eee42bc94fe41ebbb",
+    "lean/SchoofSubtractionRowWork.lean": "1d928a13974659100e2512a9675c2024e5c918781d43f119019c7f3e83c36159",
+    "lean/SchoofReductionSweepWork.lean": "57d0c812070fde898169eeee26f83edf78df67760437e305b6c0eb76b7adaa63",
+    "lean/AuditSchoofReductionSweepWork.lean": "1a638b66dee2580464e9776ffa8e632be7ee8f2d494c4bc4c5b8eda75f6eab3b",
+    "lean/SchoofDivisionLoopWork.lean": "33639df265105e1ca501dfec143f7e2214fd78f680a4de1855fefd8cfbb8176e",
+    "lean/AuditSchoofDivisionLoopWork.lean": "987fea4787d1f20aa2247cb6fee1c5216df3a3bd27d13876cd63983ed9cbbcaf",
+    "lean/SchoofDivisionWrapperWork.lean": "810af1c63e93ed82a45597454d36761c9b38e80440fd5cf14e10f14d7ec0d037",
+    "lean/AuditSchoofDivisionWrapperWork.lean": "06267c85977c359fe1c1a0475f2a4530f9390dca79d75648b75e94c468a3db0a",
+    "lean/SchoofReductionWrapperWork.lean": "044618103edd94b61e39e90bc484c6f9cba96a0e856b07f8080c3b93a861d8b8",
+    "lean/AuditSchoofReductionWrapperWork.lean": "c0e82ff3e243dc268af7a4e1decb328d90c07c4186369401eae38a4e86783de1",
+    "lean/AuditSchoofTrimWork.lean": "7c3b81706167e7ea370d83cfb65b3dd267de6a34fc7f73fa0fc86937f06aa400",
+    "lean/AuditSchoofCanonicalCoefficients.lean": "8b2c30d96b6793de9176ae29ba5c1dc61b77a5bd3b0105583d744417852d6751",
+    "lean/AuditSchoofSubtractionRowWork.lean": "4e3cae8d80a6057bca8edda23f050834981f44bbe3e65d84b37bea2a33a845ab"
   },
   "exactSourceArrayLengths": true,
   "allComputedWriteBoundsProved": true,
@@ -3138,5 +3159,7 @@
   "auditConfigurationTests": 5,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "scope": "Pure mathematics for the actual low-first integer-array Karatsuba recursion. Both native policies retain exact zero high cells; all subtraction and assembly bounds derive from computed splits and exact child lengths. The full source computes the integer polynomial product and normalizes to the manual reference. All reachable input/output arrays, raw scalar products and signed write prefixes have a uniform root envelope. Complete recursive arithmetic-core costs include both source leaf policies and final normalization. A universal quadratic bound includes unbalanced schoolbook leaves; equal input lengths have an exact sharper three-branch recurrence. Projected writes conservatively charge sign multiplication. Native allocation, compiler/ABI and full quotient/counter cost composition are outside this component. Original source functions, instrumented copies and independent cost models agree on the pinned finite matrix. No protocol, entropy or recovery claim."
+  "scope": "Pure mathematics for the actual low-first integer-array Karatsuba recursion. Both native policies retain exact zero high cells; all subtraction and assembly bounds derive from computed splits and exact child lengths. The full source computes the integer polynomial product and normalizes to the manual reference. All reachable input/output arrays, raw scalar products and signed write prefixes have a uniform root envelope. Complete recursive arithmetic-core costs include both source leaf policies and final normalization. A universal quadratic bound includes unbalanced schoolbook leaves; equal input lengths have an exact sharper three-branch recurrence. Projected writes conservatively charge sign multiplication. Native allocation, compiler/ABI and full quotient/counter cost composition are outside this component. Original source functions, instrumented copies and independent cost models agree on the pinned finite matrix. No protocol, entropy or recovery claim. A6c.1 subsequently closes the canonical schoolbook quotient reduction and ordinary nonmonic division per-call budgets in 73 endpoints; the component fields above retain their original narrower scope. Cached Newton, polynomial Euclid and whole-counter cost composition remain open.",
+  "subsequentSchoolbookQuotientComponentClosed": true,
+  "subsequentSchoolbookQuotientProofReceipt": "schoof-quotient-work-proofs.json"
 }
