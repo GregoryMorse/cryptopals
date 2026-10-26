@@ -1,0 +1,4 @@
+import SchoofBinaryPotentialWork
+
+#print axioms Cryptopals.SchoofBinaryPotentialWork.bounded_cost
+#print axioms Cryptopals.SchoofBinaryPotentialWork.uniform_cost

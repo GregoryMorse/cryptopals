@@ -1,10 +1,10 @@
 {
-  "recordedAtUtc": "2026-10-26T01:04:44.404237+00:00",
+  "recordedAtUtc": "2026-10-26T06:45:26.546817+00:00",
   "passed": true,
   "sourceSha256": {
     "scripts/check_schoof_karatsuba_work.py": "8a56e24818d610cd926df3f93440a84b5b3af9564ab857afddae70d19d644ecf",
-    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
-    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "lean/IntegerCoefficientMass.lean": "955aa0a138f06c8d0f691f5ae83bf762048a51b08e285d53823c23c7fd4ee3ab",
     "lean/SchoofSchoolbookBounds.lean": "9f497370beff8094fd74aaca4ab832e67a9c974ffccf14f5ac9dc2c47b6627b2",
     "lean/SchoofSchoolbookWork.lean": "02e26cd879334ea77820110fdbaeacba8bf138d50bae79b6f0c52523ca32a050",

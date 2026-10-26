@@ -1,0 +1,19 @@
+import SchoofCubicCacheWork
+
+#print axioms Cryptopals.SchoofCubicCacheWork.multiply_closed
+#print axioms Cryptopals.SchoofCubicCacheWork.add_closed
+#print axioms Cryptopals.SchoofCubicCacheWork.multiply_correct
+#print axioms Cryptopals.SchoofCubicCacheWork.add_correct
+#print axioms Cryptopals.SchoofCubicCacheWork.multiply_manual
+#print axioms Cryptopals.SchoofCubicCacheWork.add_manual
+#print axioms Cryptopals.SchoofCubicCacheWork.load_ready
+#print axioms Cryptopals.SchoofCubicCacheWork.load_bounded
+#print axioms Cryptopals.SchoofCubicCacheWork.load_canonical
+#print axioms Cryptopals.SchoofCubicCacheWork.load_polynomial
+#print axioms Cryptopals.SchoofCubicCacheWork.load_reciprocal
+#print axioms Cryptopals.SchoofCubicCacheWork.load_correct
+#print axioms Cryptopals.SchoofCubicCacheWork.load_manual
+#print axioms Cryptopals.SchoofCubicCacheWork.load_cost_bound
+#print axioms Cryptopals.SchoofCubicCacheWork.load_potential
+#print axioms Cryptopals.SchoofCubicCacheWork.multiply_potential
+#print axioms Cryptopals.SchoofCubicCacheWork.add_potential

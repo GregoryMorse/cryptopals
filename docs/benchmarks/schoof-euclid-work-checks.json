@@ -1,14 +1,14 @@
 {
-  "recordedAtUtc": "2026-10-26T03:08:34.431233+00:00",
+  "recordedAtUtc": "2026-10-26T06:46:03.667850+00:00",
   "passed": true,
   "sourceSha256": {
     "scripts/check_schoof_euclid_work.py": "7bd9d8ebfa7d82b61903c041232f08da87ef6e36e11db3799810770a3d479af2",
     "scripts/check_schoof_karatsuba_work.py": "8a56e24818d610cd926df3f93440a84b5b3af9564ab857afddae70d19d644ecf",
     "scripts/check_schoof_quotient_work.py": "0dfb1526563eb466648e47f4f25fd1fc054c3c5cd3489adbfc0b497fd6862baf",
-    "Python/Set8/division_polynomials.py": "13f051605ffa39615b46c32aabd25895638aaeec4c490c4426438b74bdc5d44c",
-    "Python/Set8/schoof.py": "f67046037a735c2613574f01099cb86867da56be2ca8deaa213e3c00d6869cd2",
+    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "Python/Set8/schoof.py": "ae4f71c804cf38ce0fa23db2ce3fe0313caef9f1f5337cccae7622996743f601",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
-    "CSharp/Set8/Schoof.cs": "c0e15eb4057b93974034ee8025deb266421f340c4f6f7bf316e241a2595cdf54",
+    "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
     "lean/SchoofInverseBridge.lean": "5f256b44b8fc7ac74eecf886f38b1ef1fedec1a807294e2741f48dc9cba379f1",
     "lean/SchoofDivisionWrapperWork.lean": "810af1c63e93ed82a45597454d36761c9b38e80440fd5cf14e10f14d7ec0d037",
