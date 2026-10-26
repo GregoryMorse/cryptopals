@@ -1,0 +1,9 @@
+import SchoofPairProductWork
+
+#print axioms Cryptopals.SchoofPairProductWork.trace_bounded
+#print axioms Cryptopals.SchoofPairProductWork.step_bounded
+#print axioms Cryptopals.SchoofPairProductWork.step_potential
+#print axioms Cryptopals.SchoofPairProductWork.step_closed
+#print axioms Cryptopals.SchoofPairProductWork.step_correct
+#print axioms Cryptopals.SchoofPairProductWork.value_manual
+#print axioms Cryptopals.SchoofPairProductWork.step_ready

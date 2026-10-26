@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofPairProductWork",
+    "SchoofPairPowerWork",
+    "SchoofPairPowerMeaning",
     "SchoofBinaryPotentialWork",
     "SchoofModularSumWork",
     "SchoofCubicCacheWork",
@@ -1537,7 +1540,16 @@ def main() -> None:
         "with source binary power after erasing the certified cache. "
         "A quotient-ring correctness theorem covers every monic degree; "
         "literal canonical remainders cover positive degree or exponent, "
-        "with the zero-exponent [1] edge stated separately. Frobenius and "
+        "with the zero-exponent [1] edge stated separately. Standalone "
+        "reference powers additionally cover general nonmonic divisors and "
+        "charge a computed manual scalar inverse on every product. Exact "
+        "five-product/two-sum pair multiplication loads the cubic in source "
+        "order. A state potential charges its lazy first fill only once "
+        "through pair powers, with exact arrays, signed input bounds, "
+        "canonical results and every binary round/final square. Evaluation "
+        "at every quotient-modulus root proves power semantics for either "
+        "valid cubic-root sign. All corresponding signed-exponent APIs "
+        "reject negatives. Full Frobenius/projection composition and "
         "division-polynomial preparation, prime-selection and full-counter "
         "bit-cost composition remain open. "
         "These remain "
