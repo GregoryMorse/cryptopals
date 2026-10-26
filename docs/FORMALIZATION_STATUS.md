@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,352 exact endpoints** across **2,125 local source/audit
-modules**, with all **2,132 main pins** matching and only the three standard
+audit passes **5,417 exact endpoints** across **2,146 local source/audit
+modules**, with all **2,153 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -84,15 +84,19 @@ zero-query work/soundness for either ordinate sign. See
 **A6d.2b.1 adds 61 endpoints:** reached-work composition, all source-order
 projective arithmetic blocks, exact point-formula erasure and complete
 block/query-prefix work are closed. See [the exact map](SCHOOF_POINT_SCHEDULE_WORK.md).
-Complete point branches, scalar/scan loops and preparation composition
-remain A6d.2b.2-4; the next exit is A6d.2b.2.
+**A6d.2b.2 adds 65 endpoints:** all complete source double/add/equality
+branches, returned bounds, exact split coordinates and full reached
+work are closed, with the manual field laws derived at either sign.
+See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
+Scalar/scan loops and preparation composition remain A6d.2b.3-4;
+the next exit is A6d.2b.3.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Two remaining pure-mathematics cost rounds are subdivided in
-[eight remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
+[seven remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

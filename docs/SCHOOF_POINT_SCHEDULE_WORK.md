@@ -3,11 +3,11 @@
 **A6d.2b.1 closes 61 endpoints in six source/audit pairs.** Each source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 The source checkpoint is da9e9289. The combined current-source audit passes
-**5,352 exact endpoints** across **2,125 local source/audit modules**, with
-**2,132 main source pins** current and standard axioms only.
+**5,417 exact endpoints** across **2,146 local source/audit modules**, with
+**2,153 main source pins** current and standard axioms only.
 These results cover the complete straight-line arithmetic blocks and their subsequent certified query.
-Full branching point operations and the complete projective attempt remain
-open under [A6d.2b.2–4](SCHOOF_COUNTER_COST_GAPS.md).
+Complete branching point operations are now closed in [65 endpoints](SCHOOF_POINT_BRANCH_WORK.md).
+Scalar/candidate loops and the prepared attempt remain [A6d.2b.3-4](SCHOOF_COUNTER_COST_GAPS.md).
 
 ## Exact proof map
 
@@ -109,20 +109,16 @@ policies are exercised.
 
 The slices are **arithmetic blocks delimited by guards and queries**.
 Their omitted guards/queries are not certified as whole point calls by
-this test. The full Python/C# methods remain unchanged. Complete branching
-point-call erasure, wrapper/base control, scalar/scan loops and preparation
-composition are the following proof obligations; passing these block tests
-does not close them.
+this test. Separate [complete point-branch proofs](SCHOOF_POINT_BRANCH_WORK.md)
+now cover those guards, queries and wrapper/base control. Scalar/scan loops
+and preparation composition remain open. The full Python/C# methods remain
+unchanged.
 
 ## Next mathematical obligations
 
-1. **A6d.2b.2:** Generate complete double/add/equality reports, preserve
-   every short-circuit and literal comparison, and erase them to the
-   existing source-value algorithms. Include the equal/vertical cases,
-   all abort positions, Python wrapper/base recomputation and C# reads.
-   Derive the manual arithmetic/query field laws at compatible roots from
-   the established primitive theorems; do not supply those laws as an
-   unproved interface assumption.
+1. **Closed A6d.2b.2:** [65 endpoints](SCHOOF_POINT_BRANCH_WORK.md) cover
+   all double/add/equality branches, exact split coordinates, returned bounds,
+   complete work and the field laws derived at compatible roots and either sign.
 2. **A6d.2b.3:** Compose the nonnegative scalar loop and candidate scan.
    Charge bit tests/shifts, the final unused doubling, omitted final scan
    addition, index/match accumulation and ambiguity/rejection paths.
@@ -131,5 +127,5 @@ does not close them.
    complete projective-attempt budget, including abandoned attempts.
 
 The wider six counter/parameter exits remain open at their parent scope;
-their remaining work is divided into eight executable substeps.
+their remaining work is divided into seven executable substeps.
 This checkpoint is deterministic arithmetic and complexity.

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T19:54:42.241789+00:00",
+  "recordedAtUtc": "2026-10-26T21:25:53.588443+00:00",
   "passed": true,
   "status": "A2-canonical-signs-manual-signed-CRT-and-computed-finite-completion-closed",
   "theorems": 91,
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5352,
-  "localDependencyModules": 2125,
+  "combinedMathematicalEndpoints": 5417,
+  "localDependencyModules": 2146,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -507,6 +507,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPointAdditionWork",
+        "SchoofPointPythonAdditionWork",
+        "SchoofPointHostWork",
+        "SchoofPointFieldLaws",
+        "SchoofPointExceptionValues",
+        "SchoofPointBranchRules",
+        "SchoofPointDoubleWork",
+        "SchoofPointEqualityWork",
         "SchoofPointRuntime",
         "SchoofPointArithmetic",
         "SchoofPointRegisters",
@@ -615,10 +623,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1039,
+      "theorems": 1104,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "3c1703d26c5ad4ca51e560e873b190e1628119e75f4877da6d580089e4d32946"
+      "querySourceSha256": "95ced0a707e316ee10066b59d3cb1e4dc8714a8e094d8e379c853bbd2cbfc4f6"
     },
     {
       "name": "NumericalLll",
@@ -2431,10 +2439,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "557a6bc147367c9849c6400d735becadf5a6845974f860c3ac34f38e78e4eb9e",
+    "lean/lakefile.toml": "ddb2731b4c8033d888247f271bd65f8eb1e72dfe1fea35d1a0a94daa384090e1",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "14071df0771df41fc8205b2ea3463606f134f8e7d2ccda0fca957a60102ce93c",
+    "scripts/check_mathematical_proofs.py": "074a340d8614025a5a5e083a14ef3070009daa0b4e95c13a1b68809a404dd1d5",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3476,7 +3484,28 @@
     "lean/SchoofPointSchedules.lean": "50f2fec16e8292f1c53c97abf760ca14e3057d7d616503b81b6466d50e67a17e",
     "lean/AuditSchoofPointSchedules.lean": "98d2e1e35328d0d7d991bc308cbc2dc97623934ece10db2406694cc76e7ab9e8",
     "lean/SchoofPointScheduleBounds.lean": "6e643920098f3c0c63754a52a8c11c0f21f02c1a3e591b907d67db9bc43f0fc4",
-    "lean/AuditSchoofPointScheduleBounds.lean": "17417c8057f8b60fe71e434732a03189f43cdd24a2ab648d5a9d284d1a5d3ff5"
+    "lean/AuditSchoofPointScheduleBounds.lean": "17417c8057f8b60fe71e434732a03189f43cdd24a2ab648d5a9d284d1a5d3ff5",
+    "lean/SchoofPointFieldLaws.lean": "abfd721cb35548d72422b70fe6fbd53379518a70592904adf174bff5ae24cba8",
+    "lean/SchoofIntegerOperations.lean": "3b1b4f19cdea9a9d98c89c90ee343e22892a2d5c463492160e51b515a43ed3c9",
+    "lean/SchoofIntegerScalar.lean": "5c3fa1fb6d29f3d1853d64a22cc083150b96461c6fc348946725fe11cac21c4a",
+    "lean/SchoofIntegerTraceScan.lean": "6656e560d8317c7f7b8d2ad5d2c06f37168e952436ef8e16e6e8e1a9369cefec",
+    "lean/SchoofIntegerTraceRecovery.lean": "f43c79df118849ed1c56190d3acd03ad7de12a55f9878e1d1c4ef9c749c2d3eb",
+    "lean/SchoofIntegerExceptions.lean": "e507c13df14fff6087d03c710bfef7104bf217c55a4474666730fe62c7776398",
+    "lean/SchoofPointExceptionValues.lean": "98ae9a4d0398cde609f51c012bb1ea941fd70af63abcdaf420b54d9e3de8e460",
+    "lean/SchoofPointBranchRules.lean": "94b2424774cfb83fde7563a00eaa564cea13dbb31116309561f905c0922243a1",
+    "lean/SchoofPointDoubleWork.lean": "564e96d70a31d0e99286d158cc25153642a432aba9e1c3f11b20084c36f9ad8d",
+    "lean/SchoofPointAdditionWork.lean": "3e661dd7583acc72d581da76c20c736b8e6786114e87b4ca2b1a86b81b852130",
+    "lean/AuditSchoofPointAdditionWork.lean": "b0e711dae109947425d731c27ecdcbf6983cbb8b98ad486f4a456165a8806f88",
+    "lean/SchoofPointPythonAdditionWork.lean": "5a364868ef8b4b2b46c5c00ba82b1e2801e4bf39f8e04c53249797034b75b339",
+    "lean/AuditSchoofPointPythonAdditionWork.lean": "27cc8723f1703fd896277265c522019fcb429452ed322bc374d0a9ca4b39f7f9",
+    "lean/SchoofPointEqualityWork.lean": "0201d402c1d9fac350175a03c6cc9df2e8558825143807b74f648c4568eb35b6",
+    "lean/SchoofPointHostWork.lean": "b90351dfab6d919f62026e34b86b853039598efdc81709e9927ab114bf040822",
+    "lean/AuditSchoofPointHostWork.lean": "c8f4a26d3aec9efd31573b050b7e24e9219f9e6eaaa4d85659d77c53bf58f3c6",
+    "lean/AuditSchoofPointFieldLaws.lean": "3ff129c35c5eddac05c5089a1784be9c9f0a665dbd0404af2c0c28da38471601",
+    "lean/AuditSchoofPointExceptionValues.lean": "04627b842138e337a1fe30679f806f97863f021577d6ea9d79c24f24c84c482b",
+    "lean/AuditSchoofPointBranchRules.lean": "2abdd9d674edbe32e10a81b1d571bb42486ec2372fe90173a8db72d0a8e866fe",
+    "lean/AuditSchoofPointDoubleWork.lean": "171441e6e00876819b513a0003121fbb7ff8e1325997913b66ad7ea719a61908",
+    "lean/AuditSchoofPointEqualityWork.lean": "493bc77c7b1faee1dfae727a2102f829fb5773917e6038d78847f4bdf08f98bb"
   },
   "scope": "Pure deterministic mathematics. Actual canonical manual roots and their normalized negatives enumerate every canonical root, with coincident zero entries. Computed point lifts and negations equal the complete finite-coordinate fiber on elliptic short curves. Manual signed-CRT branches share their computed LCM period; sorted deduplicated natural representatives describe exactly the signed congruence set, with the full power-of-two count bound. Inclusive quotient fibers and the zero/one shortcuts are exact. A complete computed group controller verifies optional bounded proposals and uses deterministic bounded-log fallback, without assuming optimizer success. Root/residue coverage gives a canonical scalar in the full public sign class; exact base order handles zero and complementary scalars. All positive scalars below the published base order are instantiated, including actual Montgomery-to-short conversion and exact source integer validator equivalence. At most four pair attempts for two canonical narrowed residues, or 256 for all mathematical seven-factor representatives. The maximum quotient is 785764257006 and bounded-search width 886434. Public relation, curve/period domain and mathematical signed-residue coverage are explicit; the published minimum-residue inputs discharge the latter internally. No tag/oracle distribution, transcript interpretation, native AST/compiler/ABI, physical resource or historical noncanonical point-propagation claim."
 }

@@ -3,8 +3,8 @@
 This is A3b.1 of the [mathematics queue](MATHEMATICAL_GAPS.md), within
 parent row 37. It contains **124 audited theorem endpoints in 16 modules**.
 All 16 modules directly compile with Lean 4.35.0-rc3, no diagnostics and a
-2,048 MiB cap. The combined audit passes **5,352 exact endpoints** across
-**2,125 local source/audit modules**, with all **2,132 main pins** current.
+2,048 MiB cap. The combined audit passes **5,417 exact endpoints** across
+**2,146 local source/audit modules**, with all **2,153 main pins** current.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Every family
 query uses `-M 2048`. A3b.1 and all later scoped point-formula/group gates
 are closed; see [the final composition map](P256_SCALAR_GROUP.md) and

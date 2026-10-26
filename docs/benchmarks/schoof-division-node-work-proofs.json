@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T19:54:42.241789+00:00",
+  "recordedAtUtc": "2026-10-26T21:25:53.588443+00:00",
   "passed": true,
   "status": "A6d.1c.2a-local-arithmetic-closed-A6d.1c.2b-weighted-memo-entry-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5352,
-  "localDependencyModules": 2125,
+  "combinedMathematicalEndpoints": 5417,
+  "localDependencyModules": 2146,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -507,6 +507,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPointAdditionWork",
+        "SchoofPointPythonAdditionWork",
+        "SchoofPointHostWork",
+        "SchoofPointFieldLaws",
+        "SchoofPointExceptionValues",
+        "SchoofPointBranchRules",
+        "SchoofPointDoubleWork",
+        "SchoofPointEqualityWork",
         "SchoofPointRuntime",
         "SchoofPointArithmetic",
         "SchoofPointRegisters",
@@ -615,10 +623,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1039,
+      "theorems": 1104,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "3c1703d26c5ad4ca51e560e873b190e1628119e75f4877da6d580089e4d32946"
+      "querySourceSha256": "95ced0a707e316ee10066b59d3cb1e4dc8714a8e094d8e379c853bbd2cbfc4f6"
     },
     {
       "name": "NumericalLll",
@@ -3449,10 +3457,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "557a6bc147367c9849c6400d735becadf5a6845974f860c3ac34f38e78e4eb9e",
+    "lean/lakefile.toml": "ddb2731b4c8033d888247f271bd65f8eb1e72dfe1fea35d1a0a94daa384090e1",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "14071df0771df41fc8205b2ea3463606f134f8e7d2ccda0fca957a60102ce93c",
+    "scripts/check_mathematical_proofs.py": "074a340d8614025a5a5e083a14ef3070009daa0b4e95c13a1b68809a404dd1d5",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3467,7 +3475,7 @@
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
-    "tests/test_mathematical_configuration.py": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8",
+    "tests/test_mathematical_configuration.py": "413e42c34c21c7e3ed3c7624fb8bc230e168a062f1f24357541bd6dd7395b6de",
     "lean/SchoofMemoCacheQuery.lean": "96c0d3008416d1e7ec07448c8a951ec20cf087ec1077988b01e00b008acbba5a",
     "lean/AuditSchoofMemoCacheQuery.lean": "e8f1ff942fe914e92ebf7d32129cd04ae5001fe216e02b04b7a3b04aa69255c8",
     "lean/SchoofWeightedMemo.lean": "996bfd8034b93da7369e39dd25a3e138950eb276195bfa38f91a989129381e2e",
@@ -3533,7 +3541,28 @@
     "lean/SchoofPointSchedules.lean": "50f2fec16e8292f1c53c97abf760ca14e3057d7d616503b81b6466d50e67a17e",
     "lean/AuditSchoofPointSchedules.lean": "98d2e1e35328d0d7d991bc308cbc2dc97623934ece10db2406694cc76e7ab9e8",
     "lean/SchoofPointScheduleBounds.lean": "6e643920098f3c0c63754a52a8c11c0f21f02c1a3e591b907d67db9bc43f0fc4",
-    "lean/AuditSchoofPointScheduleBounds.lean": "17417c8057f8b60fe71e434732a03189f43cdd24a2ab648d5a9d284d1a5d3ff5"
+    "lean/AuditSchoofPointScheduleBounds.lean": "17417c8057f8b60fe71e434732a03189f43cdd24a2ab648d5a9d284d1a5d3ff5",
+    "lean/SchoofPointFieldLaws.lean": "abfd721cb35548d72422b70fe6fbd53379518a70592904adf174bff5ae24cba8",
+    "lean/SchoofIntegerOperations.lean": "3b1b4f19cdea9a9d98c89c90ee343e22892a2d5c463492160e51b515a43ed3c9",
+    "lean/SchoofIntegerScalar.lean": "5c3fa1fb6d29f3d1853d64a22cc083150b96461c6fc348946725fe11cac21c4a",
+    "lean/SchoofIntegerTraceScan.lean": "6656e560d8317c7f7b8d2ad5d2c06f37168e952436ef8e16e6e8e1a9369cefec",
+    "lean/SchoofIntegerTraceRecovery.lean": "f43c79df118849ed1c56190d3acd03ad7de12a55f9878e1d1c4ef9c749c2d3eb",
+    "lean/SchoofIntegerExceptions.lean": "e507c13df14fff6087d03c710bfef7104bf217c55a4474666730fe62c7776398",
+    "lean/SchoofPointExceptionValues.lean": "98ae9a4d0398cde609f51c012bb1ea941fd70af63abcdaf420b54d9e3de8e460",
+    "lean/SchoofPointBranchRules.lean": "94b2424774cfb83fde7563a00eaa564cea13dbb31116309561f905c0922243a1",
+    "lean/SchoofPointDoubleWork.lean": "564e96d70a31d0e99286d158cc25153642a432aba9e1c3f11b20084c36f9ad8d",
+    "lean/SchoofPointAdditionWork.lean": "3e661dd7583acc72d581da76c20c736b8e6786114e87b4ca2b1a86b81b852130",
+    "lean/AuditSchoofPointAdditionWork.lean": "b0e711dae109947425d731c27ecdcbf6983cbb8b98ad486f4a456165a8806f88",
+    "lean/SchoofPointPythonAdditionWork.lean": "5a364868ef8b4b2b46c5c00ba82b1e2801e4bf39f8e04c53249797034b75b339",
+    "lean/AuditSchoofPointPythonAdditionWork.lean": "27cc8723f1703fd896277265c522019fcb429452ed322bc374d0a9ca4b39f7f9",
+    "lean/SchoofPointEqualityWork.lean": "0201d402c1d9fac350175a03c6cc9df2e8558825143807b74f648c4568eb35b6",
+    "lean/SchoofPointHostWork.lean": "b90351dfab6d919f62026e34b86b853039598efdc81709e9927ab114bf040822",
+    "lean/AuditSchoofPointHostWork.lean": "c8f4a26d3aec9efd31573b050b7e24e9219f9e6eaaa4d85659d77c53bf58f3c6",
+    "lean/AuditSchoofPointFieldLaws.lean": "3ff129c35c5eddac05c5089a1784be9c9f0a665dbd0404af2c0c28da38471601",
+    "lean/AuditSchoofPointExceptionValues.lean": "04627b842138e337a1fe30679f806f97863f021577d6ea9d79c24f24c84c482b",
+    "lean/AuditSchoofPointBranchRules.lean": "2abdd9d674edbe32e10a81b1d571bb42486ec2372fe90173a8db72d0a8e866fe",
+    "lean/AuditSchoofPointDoubleWork.lean": "171441e6e00876819b513a0003121fbb7ff8e1325997913b66ad7ea719a61908",
+    "lean/AuditSchoofPointEqualityWork.lean": "493bc77c7b1faee1dfae727a2102f829fb5773917e6038d78847f4bdf08f98bb"
   },
   "pureMathematicsOnly": true,
   "rawBasePrefixBoundsDerived": true,
@@ -3592,13 +3621,13 @@
   "completeMemoEntryAndSessionArithmeticCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.2b.2",
+  "nextPureMathSubgate": "A6d.2b.3",
   "remainingPreparationSubgates": [],
   "remainingPureMathCostRounds": [
     "A6d.2",
     "A6e"
   ],
-  "scope": "Pure deterministic local division-polynomial arithmetic. Every signed raw base prefix is derived from a/b height, including weighted products, ordinary cube via an explicit two-product route, and the signed subtraction before modulo. Literal tagged/free bases and eager free preparation retain both prepared-factor products and all five seeds, even for roots one/three. Complete source-sized normalization, normalized Karatsuba, negation and padded addition budgets are composed. Every ordinary-product operand and normalized temporary in both recurrences has derived field height and width at most 4*childWidth+12; final cancellation degree is not used as a temporary-width certificate. Actual conditional tagged cubic products and C# F normalization reads remain charged. Free recurrences have literal seven/five product lists and use one prepared fourth-power value. The tagged even finish preserves y/remainder rejection, proves the manual leading inverse of one is computed, derives quotient length/canonicality, charges all cubic division and C# inverse-of-two work and scaling, and composes with the reached numerator. Raw signed a/b reduction and computed inverse-of-two canonicality/law are proved. Native original/instrumented source outputs, primitive input/output traces, manual convolution/division/inverse routes and per-miss local budgets pass, including retained C# sessions. The elementary arithmetic model does not verify built-in integer-power implementation internals; the explicit manual cube route is proved equal and checked against both native base arrays. Complete public-entry/index control and total weighted memo-evaluator arithmetic, Python extra hit retrieval, fresh/retained entry setup and final normalization composition remain A6d.1c.2b. Full counter/controller and prime-selection bit bounds remain open. No protocol, cryptographic distribution/recovery, compiler/ABI, allocator or wall-time claim. A6d.1c.2b subsequently closes 85 endpoints for the complete weighted memo evaluator, signed public entry, fresh/retained setup, final output work and actual retained public sessions. The parent A6d.1 preparation gate is closed. Full counter/controller composition and field-bit parameter bounds remain A6d.2 and A6e. A6d.2a subsequently closes 79 endpoints for native pair arithmetic, source-ordered norm, complete generated inverse attempts and retained zero/unit-query costs, including nonunit rejection and both ordinate signs. A6d.2b complete projective-attempt arithmetic is next; full counter/controller and parameter costs remain open. A6d.2b.1 subsequently closes 61 endpoints for reached-work composition and source-order projective arithmetic blocks, exact formula erasure, derived operands and complete work including the following split query. Complete point branches, scalar/scan loops and full prepared attempt remain A6d.2b.2-4; next is A6d.2b.2.",
+  "scope": "Pure deterministic local division-polynomial arithmetic. Every signed raw base prefix is derived from a/b height, including weighted products, ordinary cube via an explicit two-product route, and the signed subtraction before modulo. Literal tagged/free bases and eager free preparation retain both prepared-factor products and all five seeds, even for roots one/three. Complete source-sized normalization, normalized Karatsuba, negation and padded addition budgets are composed. Every ordinary-product operand and normalized temporary in both recurrences has derived field height and width at most 4*childWidth+12; final cancellation degree is not used as a temporary-width certificate. Actual conditional tagged cubic products and C# F normalization reads remain charged. Free recurrences have literal seven/five product lists and use one prepared fourth-power value. The tagged even finish preserves y/remainder rejection, proves the manual leading inverse of one is computed, derives quotient length/canonicality, charges all cubic division and C# inverse-of-two work and scaling, and composes with the reached numerator. Raw signed a/b reduction and computed inverse-of-two canonicality/law are proved. Native original/instrumented source outputs, primitive input/output traces, manual convolution/division/inverse routes and per-miss local budgets pass, including retained C# sessions. The elementary arithmetic model does not verify built-in integer-power implementation internals; the explicit manual cube route is proved equal and checked against both native base arrays. Complete public-entry/index control and total weighted memo-evaluator arithmetic, Python extra hit retrieval, fresh/retained entry setup and final normalization composition remain A6d.1c.2b. Full counter/controller and prime-selection bit bounds remain open. No protocol, cryptographic distribution/recovery, compiler/ABI, allocator or wall-time claim. A6d.1c.2b subsequently closes 85 endpoints for the complete weighted memo evaluator, signed public entry, fresh/retained setup, final output work and actual retained public sessions. The parent A6d.1 preparation gate is closed. Full counter/controller composition and field-bit parameter bounds remain A6d.2 and A6e. A6d.2a subsequently closes 79 endpoints for native pair arithmetic, source-ordered norm, complete generated inverse attempts and retained zero/unit-query costs, including nonunit rejection and both ordinate signs. A6d.2b complete projective-attempt arithmetic is next; full counter/controller and parameter costs remain open. A6d.2b.1 subsequently closes 61 endpoints for reached-work composition and source-order projective arithmetic blocks, exact formula erasure, derived operands and complete work including the following split query. Complete point branches, scalar/scan loops and full prepared attempt remain A6d.2b.2-4; next is A6d.2b.2. A6d.2b.2 subsequently closes 65 endpoints for all complete source double/add/equality branches, derived manual field laws at roots and either sign, exact split coordinates, returned bounds and complete reached arithmetic/cache work. Native full methods pass 464 calls per language. Scalar/candidate loops and full prepared attempts remain A6d.2b.3-4; next is A6d.2b.3.",
   "subsequentCompleteMemoArithmeticClosed": true,
   "subsequentCompleteMemoProofReceipt": "schoof-weighted-division-work-proofs.json",
   "subsequentPairPrimitiveCostClosed": true,
@@ -3606,12 +3635,10 @@
   "subsequentPointScheduleCostClosed": true,
   "subsequentPointScheduleProofReceipt": "schoof-point-schedule-work-proofs.json",
   "remainingPointAttemptSubgates": [
-    "A6d.2b.2",
     "A6d.2b.3",
     "A6d.2b.4"
   ],
   "remainingExecutableMathSubsteps": [
-    "A6d.2b.2",
     "A6d.2b.3",
     "A6d.2b.4",
     "A6d.2c",
@@ -3620,5 +3647,7 @@
     "A6e.1",
     "A6e.2"
   ],
-  "executableMathSubstepsRemaining": 8
+  "executableMathSubstepsRemaining": 7,
+  "subsequentPointBranchCostClosed": true,
+  "subsequentPointBranchProofReceipt": "schoof-point-branch-work-proofs.json"
 }

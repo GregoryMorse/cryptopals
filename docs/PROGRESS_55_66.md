@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-26: complete point branches and derived field laws, 65 new endpoints
+
+Eight source/audit pairs close A6d.2b.2. Manual arithmetic and partial
+zero-query field laws are derived at compatible roots and either ordinate
+sign. Complete double/add/equality reports retain every reached guard,
+early return, arithmetic prefix, cache change and exact split coordinate.
+Every returned point has derived canonical bounds and its field-operation
+meaning. Python's repeated base front/literal guards are charged, and its
+unreachable h-zero branch is excluded by the actual prior reply and exact
+array erasure. Equality queries both z coordinates before deciding infinity.
+
+All new sources compile without diagnostics at **2048 MiB**. The combined
+gate passes **5,417 exact endpoints** across **2,146 local source/audit
+modules**, with **2,153 main source pins** current and standard axioms only.
+All 49 focused receipts agree; their union has 2,254 verified source pins.
+Original/instrumented Python and C# methods match independent manual reports
+over **464 full calls per language**, including **154 split requests**,
+14 second-z-query rejections after infinity and 14 sixth-query rejections
+in a nested double. Dense cases reach Newton cache precision 96.
+Five audit-configuration regressions pass.
+
+See [the exact proof/native scope](SCHOOF_POINT_BRANCH_WORK.md).
+Source checkpoints: aab6a4e1, 1010f834 and d05cf261.
+Next is A6d.2b.3's complete scalar/candidate control, then A6d.2b.4's prepared
+attempt composition. The six wider counter/parameter exits remain open,
+with seven executable substeps. Full Schoof/SEA bit complexity is not claimed.
+This checkpoint is purely mathematical.
+
 ## 2026-10-26: source-order projective arithmetic blocks, 61 new endpoints
 
 Six source/audit pairs close A6d.2b.1. Reached-work composition preserves
