@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofSignedProductWork",
+    "SchoofBinaryPowerWork",
+    "SchoofModularProductWork",
+    "SchoofCachedPowerWork",
     "SchoofFastCellWork",
     "SchoofFastReducerWork",
     "SchoofReverseInverseVerification",
@@ -1520,7 +1524,17 @@ def main() -> None:
         "cache and has a complete work bound, including its full product. "
         "Actual degree-96 dispatch retains the certified cache, returns equal "
         "canonical Python/C# arrays and selects the complete per-call budget. "
-        "Prime-selection and point-counter bit-cost composition remain open. "
+        "Cached polynomial powers now thread the actual generated cache, "
+        "accept arbitrary signed/unreduced bases with explicit height/width "
+        "bounds, derive every returned array/state bound and charge all "
+        "multiplications plus exponent tests/parity/shifts and the final "
+        "unused square. Exact rounds and popcount-style call counts agree "
+        "with source binary power after erasing the certified cache. "
+        "A quotient-ring correctness theorem covers every monic degree; "
+        "literal canonical remainders cover positive degree or exponent, "
+        "with the zero-exponent [1] edge stated separately. Frobenius and "
+        "division-polynomial preparation, prime-selection and full-counter "
+        "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

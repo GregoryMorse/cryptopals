@@ -1,0 +1,16 @@
+import SchoofModularProductWork
+
+#print axioms Cryptopals.SchoofModularProductWork.reducer_length
+#print axioms Cryptopals.SchoofModularProductWork.reducer_cache_limit
+#print axioms Cryptopals.SchoofModularProductWork.value_canonical
+#print axioms Cryptopals.SchoofModularProductWork.value_cells
+#print axioms Cryptopals.SchoofModularProductWork.value_length
+#print axioms Cryptopals.SchoofModularProductWork.value_bounded
+#print axioms Cryptopals.SchoofModularProductWork.state_canonical
+#print axioms Cryptopals.SchoofModularProductWork.state_limit
+#print axioms Cryptopals.SchoofModularProductWork.state_bounded
+#print axioms Cryptopals.SchoofModularProductWork.state_reciprocal
+#print axioms Cryptopals.SchoofModularProductWork.value_polynomial
+#print axioms Cryptopals.SchoofModularProductWork.value_eq_manual
+#print axioms Cryptopals.SchoofModularProductWork.cost_bound
+#print axioms Cryptopals.SchoofModularProductWork.step_closed

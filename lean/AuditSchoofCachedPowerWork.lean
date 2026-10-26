@@ -1,0 +1,25 @@
+import SchoofCachedPowerWork
+
+#print axioms Cryptopals.SchoofCachedPowerWork.allowed_iff
+#print axioms Cryptopals.SchoofCachedPowerWork.negative_rejected
+#print axioms Cryptopals.SchoofCachedPowerWork.zero_exact
+#print axioms Cryptopals.SchoofCachedPowerWork.rounds_exact
+#print axioms Cryptopals.SchoofCachedPowerWork.calls_exact
+#print axioms Cryptopals.SchoofCachedPowerWork.state_reciprocal
+#print axioms Cryptopals.SchoofCachedPowerWork.erases
+#print axioms Cryptopals.SchoofCachedPowerWork.manual_residue
+#print axioms Cryptopals.SchoofCachedPowerWork.residue_power
+#print axioms Cryptopals.SchoofCachedPowerWork.modulus_monic
+#print axioms Cryptopals.SchoofCachedPowerWork.polynomial_mod_power
+#print axioms Cryptopals.SchoofCachedPowerWork.one_normalized
+#print axioms Cryptopals.SchoofCachedPowerWork.value_normalized
+#print axioms Cryptopals.SchoofCachedPowerWork.value_length
+#print axioms Cryptopals.SchoofCachedPowerWork.small_fixed
+#print axioms Cryptopals.SchoofCachedPowerWork.canonical_remainder
+#print axioms Cryptopals.SchoofCachedPowerWork.seed_bounded
+#print axioms Cryptopals.SchoofCachedPowerWork.bounded_cost
+#print axioms Cryptopals.SchoofCachedPowerWork.cost_bound
+#print axioms Cryptopals.SchoofCachedPowerWork.fresh_reciprocal
+#print axioms Cryptopals.SchoofCachedPowerWork.fresh_bounded
+#print axioms Cryptopals.SchoofCachedPowerWork.value_length_positive
+#print axioms Cryptopals.SchoofCachedPowerWork.positive_canonical_remainder
