@@ -3,8 +3,8 @@
 **A6d.1a closes 56 exact endpoints in four modules** for native modular
 multiplication and cache-threaded polynomial powers. All four modules
 compile without diagnostics at **2,048 MiB**. The combined audit passes
-**5,033 exact endpoints** across **2,043 local modules**, with all
-**2,050 main source pins** current and standard axioms only. The source powers include
+**5,127 exact endpoints** across **2,059 local modules**, with all
+**2,066 main source pins** current and standard axioms only. The source powers include
 their final unused square; signed bases need no initial normalization.
 
 The [proof receipt](benchmarks/schoof-cached-power-work-proofs.json) records
@@ -198,10 +198,12 @@ The parent A6d.1 exit is now divided precisely:
    [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 5. **A6d.1c.1 closed, A6d.1c.2 open:** 85 endpoints prove literal tagged/free
    memo schedules, cached-output degree/height bounds, manual lookup-reference
-   work and retained selected-index sessions. The next exit derives all raw
-   base/temporary operand bounds and composes normalized products, differences,
-   exact cubic division, scalar inverses, setup/rejection work and the Python
-   free route’s extra hit retrieval. See [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md).
+   work and retained selected-index sessions. A6d.1c.2a closes another 94
+   endpoints for raw bases, eager setup, all recurrence temporaries and complete
+   local arithmetic including checked cubic division and computed inverses.
+   A6d.1c.2b must compose weighted memo arithmetic, public entry/control,
+   retained/fresh setup and final normalization. See [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md)
+   and [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md).
 
 The separate signed-domain inconsistency is fixed: both Python and C#
 standalone reference and pair-power APIs now reject negative exponents

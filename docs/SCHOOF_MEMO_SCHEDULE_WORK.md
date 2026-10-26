@@ -3,17 +3,19 @@
 **85 exact endpoints in eight modules** establish the deterministic memo
 scheduling and cached-value component of A6d.1c. Every module compiled
 without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The combined audit
-passes **5,033 exact endpoints** over **2,043 local modules**, with all
-**2,050 main source pins** current and standard axioms only. The
+passes **5,127 exact endpoints** over **2,059 local modules**, with all
+**2,066 main source pins** current and standard axioms only. The
 [proof receipt](benchmarks/schoof-memo-schedule-work-proofs.json) records the
 combined axiom audit; the [native receipt](benchmarks/schoof-memo-schedule-work-checks.json)
 records independent manual caches and the original Python/C# routes.
 
 This closes **A6d.1c.1: scheduling, lookup-reference work and cached outputs**.
-**A6d.1c remains open** for base-expression costs, bounds on temporary
-recurrence operands and composition of complete polynomial arithmetic.
-A cached output's degree bound does not bound every intermediate by that
-same degree. Complete Schoof/SEA bit complexity is not claimed.
+[A6d.1c.2a subsequently closes 94 endpoints](SCHOOF_DIVISION_NODE_WORK.md)
+for base expressions, all recurrence temporary operands and complete local
+polynomial arithmetic. **A6d.1c remains open** for full public-entry/control
+and weighted memo/session arithmetic composition, A6d.1c.2b. A cached
+output's degree bound alone does not bound every intermediate by that same
+degree. Complete Schoof/SEA bit complexity is not claimed.
 
 | Module | Endpoints | Result |
 | --- | ---: | --- |
@@ -158,7 +160,8 @@ A further **1,040 independent scheduler cases** include roots up to
 **4,096 bits**. Native polynomial calls use roots up to 31. Scheduler-only
 large-index cases do not claim to construct astronomically large polynomials.
 
-The next mathematical exit is **A6d.1c.2**:
+The original A6d.1c.2 inventory below is retained as a proof checklist.
+Its local arithmetic is now closed; see the subsequent closure below.
 
 1. Bound every raw base expression from normalized a/b, including the
    ordinary integer cube, weighted products and signed sums; charge eager
@@ -179,7 +182,15 @@ protocol implementation or cryptographic distribution assumption is part
 of this component.
 
 
-## Source inventory for A6d.1c.2 (not a closed theorem)
+## Subsequent local-arithmetic closure
+
+[A6d.1c.2a now closes 94 endpoints](SCHOOF_DIVISION_NODE_WORK.md) for every
+raw base prefix, eager free setup, derived recurrence temporary operands,
+normalized primitive costs and the complete checked tagged even finish.
+The stronger derived width is 4W+12. The next exit is A6d.1c.2b: weighted
+memo arithmetic and full public-entry/control/setup composition.
+
+## Original source inventory (superseded by the local-arithmetic closure)
 
 The following source counts guide the next proofs. They are an implementation
 inventory, not an audited arithmetic-cost closure.

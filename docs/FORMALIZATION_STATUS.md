@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,033 exact endpoints** across **2,043 local source/audit
-modules**, with all **2,050 main pins** matching and only the three standard
+audit passes **5,127 exact endpoints** across **2,059 local source/audit
+modules**, with all **2,066 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -69,8 +69,11 @@ nonmonic construction and eager/lazy prepared invariants, with exact root
 acceptance, all signed entry/rejection costs and complete original-modulus
 image semantics. This closes A6d.1b. A6d.1c.1 adds **85 endpoints** for literal memo
 schedules, retained sessions, manual lookup work and derived cached-output
-degree/height bounds. A6d.1c.2 base/intermediate arithmetic remains open;
-see [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
+degree/height bounds. A6d.1c.2a now adds **94 endpoints** for derived raw bases, eager setup and
+complete local recurrence arithmetic, including checked cubic division and
+computed inverses. A6d.1c.2b weighted memo/entry arithmetic remains open;
+see [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+[the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Three remaining pure-mathematics cost rounds stay in
@@ -6328,7 +6331,7 @@ proves product equality implies divisibility of the full odd division
 polynomial. `SEAElkiesProductAcceptedTrace` uses this certificate in the
 accepted-trace theorem, removing the formal divider-remainder premise from
 that endpoint. Its 5,083-job focused audit reports only standard
-foundational axioms; the factor certificate's separate audit passed 2,043
+foundational axioms; the factor certificate's separate audit passed 2,059
 jobs. The source-language schoolbook multiplication and checked-retry
 correspondence still need formal refinement.
 

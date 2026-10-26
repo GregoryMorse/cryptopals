@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T14:30:16.154325+00:00",
+  "recordedAtUtc": "2026-10-26T15:49:07.860561+00:00",
   "passed": true,
   "status": "A6d.1c.1-scheduling-cached-values-closed-A6d.1c.2-intermediate-arithmetic-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5033,
-  "localDependencyModules": 2043,
+  "combinedMathematicalEndpoints": 5127,
+  "localDependencyModules": 2059,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -506,6 +506,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofDivisionBaseExpressions",
+        "SchoofDivisionPrimitiveWork",
+        "SchoofDivisionBaseWork",
+        "SchoofDivisionTaggedWork",
+        "SchoofDivisionOddWork",
+        "SchoofDivisionFreeWork",
+        "SchoofDivisionEvenWork",
+        "SchoofDivisionEvenFinishWork",
         "SchoofRecurrenceCover",
         "SchoofMemoScheduleWork",
         "SchoofMemoScheduleMeaning",
@@ -574,10 +582,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 729,
+      "theorems": 823,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d5a58a80a48180bdc2ed761329de9c6b1f1e504e94ebbc5f69d77ee8fd6758ae"
+      "querySourceSha256": "0597aca72d5b10c158a2b1b0a36e650912a09a1c5523f342ea93fd00cd0ffc2e"
     },
     {
       "name": "NumericalLll",
@@ -3330,10 +3338,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "03476a10c50c2895577bb4b9822f39ffb1fecc72d460d2611e33ace49d26086b",
+    "lean/lakefile.toml": "a6c34f943b65bc6591b2cb792312a203d1e57eb2c97fb3a6e8dfb2fa2db7676d",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "26062971512d31601b8ef0275ab937927de44267813291d67adf5e9751040dae",
+    "scripts/check_mathematical_proofs.py": "65a28a6b320699cc3917615ca70e7e7d7dac0e389558bbd134dc259fd918634d",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3344,7 +3352,23 @@
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
-    "tests/test_mathematical_configuration.py": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8"
+    "tests/test_mathematical_configuration.py": "0ad320446826a2eb8072532e464e3eef967e704c2eae5ba8cc0e808bdaf779e8",
+    "lean/SchoofDivisionBaseExpressions.lean": "4d0f8b94864cf14ea1d39da71e0b5cac10f9ae13a4d90ee507762bc04c7f54f2",
+    "lean/AuditSchoofDivisionBaseExpressions.lean": "d2960c669c45bb9da7428161095d57221d92a238fefb22da0a5395c15a78b94e",
+    "lean/SchoofDivisionPrimitiveWork.lean": "96cce0424036f49406e4c95814549e36ca1a85c94864cc1d6cb870515fffd716",
+    "lean/AuditSchoofDivisionPrimitiveWork.lean": "bbba60f4f1567707d4d73fa7adadcf3bfd79f30d5b59308a0b0ba37117aa19c8",
+    "lean/SchoofDivisionBaseWork.lean": "079dccbbc6e9c801d36a10c4bf39f8bbb387665452050a6c8f2fae60e676a6d8",
+    "lean/AuditSchoofDivisionBaseWork.lean": "46af780511fc798ecfb7fdf1b38a812bd0e8bc20dd8daa234860dc7b3827d71e",
+    "lean/SchoofDivisionTaggedWork.lean": "c3adc9eb288a2fa6111ba3bc65912ecba1dbfd13a8e20294822594905edae99c",
+    "lean/AuditSchoofDivisionTaggedWork.lean": "579368ab7a47dcd7d76ebd38d61983b2b5ea83bd8bce3ce9b32a0ea3633325c3",
+    "lean/SchoofDivisionOddWork.lean": "4bef65d0ecac513e6da5f83892e1dae79d0341e4b5d41efde7e576c147b977aa",
+    "lean/AuditSchoofDivisionOddWork.lean": "8f07fe4ed37ec1f6eba88aa216ffe71804ac80321572383fa31da5e617e3a7a3",
+    "lean/SchoofDivisionFreeWork.lean": "6cfd1cfc702789595527af282cdce1d7bc6e64f6d05a790bd83a189ad2400b25",
+    "lean/AuditSchoofDivisionFreeWork.lean": "b479e624bff8776864cb5608f699a0e0d78639931139c55253a31b9972a2d938",
+    "lean/SchoofDivisionEvenWork.lean": "711b61d3647e11323a07add26c606f6ed9794866314ad6df5528b5750dc6c775",
+    "lean/AuditSchoofDivisionEvenWork.lean": "71a99d64311e1c2c293a6753d691ebdcc23bf961cbdf0fabbd78c4e195a0fd39",
+    "lean/SchoofDivisionEvenFinishWork.lean": "0dc100e050eee26a6560721f1ada7f0db5b30ef8bf42d05fc1fa308a933a6cc8",
+    "lean/AuditSchoofDivisionEvenFinishWork.lean": "d6432fef644998f776c9bc06b7e59a4de8b717f4cee673954e87f738133b31c2"
   },
   "literalTaggedAndFreeDependencyOrder": true,
   "repeatedReadsRetained": true,
@@ -3386,14 +3410,16 @@
   "completeDivisionPolynomialMemoCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.1c.2",
+  "nextPureMathSubgate": "A6d.1c.2b",
   "remainingPreparationSubgates": [
-    "A6d.1c.2"
+    "A6d.1c.2b"
   ],
   "remainingPureMathCostRounds": [
     "A6d.1",
     "A6d.2",
     "A6e"
   ],
-  "scope": "Pure deterministic memo scheduling and cached-output mathematics. Literal tagged/free child lists retain repeated even reads and their distinct ordering. A dependency-closed halving-band cover gives at most 9*(bit_length(n)+1) distinct new keys/misses/insertions and at most 63*(bit_length(n)+1)+1 logical reads, for arbitrary retained initial keys. Postorder insertion is fresh; exact cache cardinal growth and hit/miss decomposition are derived. The existing tagged manual value evaluator and a new literal free memo evaluator project to those schedules without an executable answer oracle. The free route retains all five eager seeds and one prepared fourth-power value. Root+1 fuel is sufficient under strict child descent; value assembly succeeds under its explicit algebraic domain. Both cached coefficient arrays are canonical with length at most n^2+1 and field-modulus coefficient height, including characteristic-divisible indices and zero outputs. Eager seed indices can exceed roots below four; their cost is not discarded. A complete manual linear-cache lookup/reference-work envelope charges comparison units and current cache lengths, with explicit insertion budget. Python free membership-plus-hit-retrieval is counted separately, not mislabeled as a single access. C# tagged retained sessions have cumulative bounds over the actual supplied index list and initial cache size. The efficient native dictionary/cache routes remain unchanged. Native manual-reference checks validate original/instrumented source bodies, read/insertion order, array equality, derived cached bounds and manual lookup units. Complete raw base-expression work, temporary recurrence operand/height bounds, polynomial arithmetic composition, signed public rejection costs and the two-access free-source total work remain A6d.1c.2. Full counter/controller and prime-selection cost bounds remain open. No protocol, cryptographic distribution, recovery, compiler, dictionary-internals, allocation or wall-time claim."
+  "scope": "Pure deterministic memo scheduling and cached-output mathematics. Literal tagged/free child lists retain repeated even reads and their distinct ordering. A dependency-closed halving-band cover gives at most 9*(bit_length(n)+1) distinct new keys/misses/insertions and at most 63*(bit_length(n)+1)+1 logical reads, for arbitrary retained initial keys. Postorder insertion is fresh; exact cache cardinal growth and hit/miss decomposition are derived. The existing tagged manual value evaluator and a new literal free memo evaluator project to those schedules without an executable answer oracle. The free route retains all five eager seeds and one prepared fourth-power value. Root+1 fuel is sufficient under strict child descent; value assembly succeeds under its explicit algebraic domain. Both cached coefficient arrays are canonical with length at most n^2+1 and field-modulus coefficient height, including characteristic-divisible indices and zero outputs. Eager seed indices can exceed roots below four; their cost is not discarded. A complete manual linear-cache lookup/reference-work envelope charges comparison units and current cache lengths, with explicit insertion budget. Python free membership-plus-hit-retrieval is counted separately, not mislabeled as a single access. C# tagged retained sessions have cumulative bounds over the actual supplied index list and initial cache size. The efficient native dictionary/cache routes remain unchanged. Native manual-reference checks validate original/instrumented source bodies, read/insertion order, array equality, derived cached bounds and manual lookup units. Complete raw base-expression work, temporary recurrence operand/height bounds, polynomial arithmetic composition, signed public rejection costs and the two-access free-source total work remain A6d.1c.2. Full counter/controller and prime-selection cost bounds remain open. No protocol, cryptographic distribution, recovery, compiler, dictionary-internals, allocation or wall-time claim. A6d.1c.2a subsequently closes 94 endpoints for all raw base prefixes, eager setup, recurrence temporary operands and complete local polynomial arithmetic including the checked even finish and computed inverses. Full entry/control and weighted memo arithmetic remain A6d.1c.2b.",
+  "subsequentLocalDivisionPolynomialArithmeticClosed": true,
+  "subsequentLocalDivisionPolynomialProofReceipt": "schoof-division-node-work-proofs.json"
 }

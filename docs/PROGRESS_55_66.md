@@ -4013,7 +4013,7 @@ The Python and C# final odd-division guards now independently reconstruct
 compare it with the complete division polynomial. They still require an
 empty Euclidean remainder. `SEAElkiesProductFactorCertificate` proves that
 the reconstructed product equality alone certifies polynomial divisibility;
-its 2,043-job axiom audit passed. `SEAElkiesProductAcceptedTrace` composes
+its 2,059-job axiom audit passed. `SEAElkiesProductAcceptedTrace` composes
 that certificate with the source-shaped initial gcd guards and the checked
 accepted retry. Its trace theorem no longer needs a divider-remainder
 premise, and its 5,083-job audit passed with only standard foundational

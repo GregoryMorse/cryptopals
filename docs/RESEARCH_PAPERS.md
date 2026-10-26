@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 5,033 exact endpoints covering eighteen closed mathematical tasks
+records 5,127 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -68,8 +68,11 @@ nonmonic construction and eager/lazy prepared invariants, with exact root
 acceptance, all signed entry/rejection costs and complete original-modulus
 image semantics. This closes A6d.1b. A6d.1c.1 adds **85 endpoints** for literal memo
 schedules, retained sessions, manual lookup work and derived cached-output
-degree/height bounds. A6d.1c.2 base/intermediate arithmetic remains open;
-see [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
+degree/height bounds. A6d.1c.2a now adds **94 endpoints** for derived raw bases, eager setup and
+complete local recurrence arithmetic, including checked cubic division and
+computed inverses. A6d.1c.2b weighted memo/entry arithmetic remains open;
+see [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
+[the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Whole-counter and selected-prime bit complexity stay open in

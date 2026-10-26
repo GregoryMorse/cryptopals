@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T14:30:16.154325+00:00",
+  "recordedAtUtc": "2026-10-26T15:49:07.860561+00:00",
   "passed": true,
   "status": "M15a-b-zero-aware-batch-inverse-and-decode-closed",
   "theorems": 46,
@@ -51,8 +51,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5033,
-  "localDependencyModules": 2043,
+  "combinedMathematicalEndpoints": 5127,
+  "localDependencyModules": 2059,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -466,6 +466,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofDivisionBaseExpressions",
+        "SchoofDivisionPrimitiveWork",
+        "SchoofDivisionBaseWork",
+        "SchoofDivisionTaggedWork",
+        "SchoofDivisionOddWork",
+        "SchoofDivisionFreeWork",
+        "SchoofDivisionEvenWork",
+        "SchoofDivisionEvenFinishWork",
         "SchoofRecurrenceCover",
         "SchoofMemoScheduleWork",
         "SchoofMemoScheduleMeaning",
@@ -534,10 +542,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 729,
+      "theorems": 823,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d5a58a80a48180bdc2ed761329de9c6b1f1e504e94ebbc5f69d77ee8fd6758ae"
+      "querySourceSha256": "0597aca72d5b10c158a2b1b0a36e650912a09a1c5523f342ea93fd00cd0ffc2e"
     },
     {
       "name": "NumericalLll",
@@ -2054,10 +2062,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "03476a10c50c2895577bb4b9822f39ffb1fecc72d460d2611e33ace49d26086b",
+    "lean/lakefile.toml": "a6c34f943b65bc6591b2cb792312a203d1e57eb2c97fb3a6e8dfb2fa2db7676d",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "26062971512d31601b8ef0275ab937927de44267813291d67adf5e9751040dae",
+    "scripts/check_mathematical_proofs.py": "65a28a6b320699cc3917615ca70e7e7d7dac0e389558bbd134dc259fd918634d",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3070,7 +3078,23 @@
     "lean/SchoofDivisionMemoBounds.lean": "ca5a0258148687971811b0b90d178a4812e55aad2cd61635f985873ad798141b",
     "lean/AuditSchoofDivisionMemoBounds.lean": "de8b5eb716c4bb8e6adf71bd2a2f6c18619bf8623495ed62b2de92316a6b241a",
     "lean/SchoofMemoSessionWork.lean": "4808e195b0903f2eeb71072f68021e15670c987d678897add4aff6afca9415d8",
-    "lean/AuditSchoofMemoSessionWork.lean": "4ed3c69d1386c2268c0dc55520e04a76bfdb4f54f89ee44650ce76401f90ba1a"
+    "lean/AuditSchoofMemoSessionWork.lean": "4ed3c69d1386c2268c0dc55520e04a76bfdb4f54f89ee44650ce76401f90ba1a",
+    "lean/SchoofDivisionBaseExpressions.lean": "4d0f8b94864cf14ea1d39da71e0b5cac10f9ae13a4d90ee507762bc04c7f54f2",
+    "lean/AuditSchoofDivisionBaseExpressions.lean": "d2960c669c45bb9da7428161095d57221d92a238fefb22da0a5395c15a78b94e",
+    "lean/SchoofDivisionPrimitiveWork.lean": "96cce0424036f49406e4c95814549e36ca1a85c94864cc1d6cb870515fffd716",
+    "lean/AuditSchoofDivisionPrimitiveWork.lean": "bbba60f4f1567707d4d73fa7adadcf3bfd79f30d5b59308a0b0ba37117aa19c8",
+    "lean/SchoofDivisionBaseWork.lean": "079dccbbc6e9c801d36a10c4bf39f8bbb387665452050a6c8f2fae60e676a6d8",
+    "lean/AuditSchoofDivisionBaseWork.lean": "46af780511fc798ecfb7fdf1b38a812bd0e8bc20dd8daa234860dc7b3827d71e",
+    "lean/SchoofDivisionTaggedWork.lean": "c3adc9eb288a2fa6111ba3bc65912ecba1dbfd13a8e20294822594905edae99c",
+    "lean/AuditSchoofDivisionTaggedWork.lean": "579368ab7a47dcd7d76ebd38d61983b2b5ea83bd8bce3ce9b32a0ea3633325c3",
+    "lean/SchoofDivisionOddWork.lean": "4bef65d0ecac513e6da5f83892e1dae79d0341e4b5d41efde7e576c147b977aa",
+    "lean/AuditSchoofDivisionOddWork.lean": "8f07fe4ed37ec1f6eba88aa216ffe71804ac80321572383fa31da5e617e3a7a3",
+    "lean/SchoofDivisionFreeWork.lean": "6cfd1cfc702789595527af282cdce1d7bc6e64f6d05a790bd83a189ad2400b25",
+    "lean/AuditSchoofDivisionFreeWork.lean": "b479e624bff8776864cb5608f699a0e0d78639931139c55253a31b9972a2d938",
+    "lean/SchoofDivisionEvenWork.lean": "711b61d3647e11323a07add26c606f6ed9794866314ad6df5528b5750dc6c775",
+    "lean/AuditSchoofDivisionEvenWork.lean": "71a99d64311e1c2c293a6753d691ebdcc23bf961cbdf0fabbd78c4e195a0fd39",
+    "lean/SchoofDivisionEvenFinishWork.lean": "0dc100e050eee26a6560721f1ada7f0db5b30ef8bf42d05fc1fa308a933a6cc8",
+    "lean/AuditSchoofDivisionEvenFinishWork.lean": "d6432fef644998f776c9bc06b7e59a4de8b717f4cee673954e87f738133b31c2"
   },
   "scope": "Pure deterministic mathematics. Actual zero-aware forward prefixes and reverse inverse updates compute the elementwise inverse list, retaining zeros and order. Every prefix and final product is nonzero with no supplied success certificate. Instrumented execution has two arithmetic-pass visits per entry, three field multiplications per nonzero entry and one inversion, including empty/all-zero batches. Reduced integer passes refine the field program on canonical denominators and their actual manual Euclidean inverse succeeds. Affine and shifted/scaled coordinate batch decoders compute the projective specification, preserve length/order/canonical output, and retain infinity without translating it. No curve-membership premise is required for coordinate decoding. M15c group-update/window composition is certified separately. These operation counts do not assert native timing, list allocation, reversal cost or inverse bit complexity. No AST/compiler/ABI, protocol, oracle, distribution or recovery claim."
 }
