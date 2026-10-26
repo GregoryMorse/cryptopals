@@ -17,6 +17,22 @@ This does not assert an unconditional result where a named distribution,
 separation or geometric-domain hypothesis remains explicit. The delegation
 list at the end identifies the remaining mixed parent obligations.
 
+## Current mathematical gaps, in execution order
+
+The next work is deterministic arithmetic and complexity. The completed
+reference/pair component is documented in
+[its exact 96-endpoint map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md).
+
+| Order | Gap | Concrete proof exit |
+| --- | --- | --- |
+| 1 | A6d.1b.3: Frobenius preparation and projection | Compose the four actual polynomial powers, additional product, two projections, both stored ordinate signs, initialization and Python/C# property reads with complete height/width/cache/cost bounds. |
+| 2 | A6d.1c: memoized division polynomials | Derive degrees and operand heights for both recurrences and charge every base expression, manual inverse/division, memo miss, hit, lookup and insertion over the actual selected indices. |
+| 3 | A6d.2: full counter arithmetic cost | Compose the curve operations, split/retry tree, CRT, controller and fallback lifecycles with the existing exact call counts. No uncharged discarded work. |
+| 4 | A6e: parameter bounds | Bound the actual auxiliary-prime search and selected polynomial degrees in field bit size; derive precisely the supported asymptotic and keep heuristic SEA speed claims explicit. |
+
+These are four component exits within the three remaining parent cost
+rounds. They add no protocol or cryptographic distribution obligation.
+
 **A6: complete coefficient bit complexity remains open.** The broader
 research audit explicitly excluded this from its Schoof coefficient-call
 budgets. A6a now closes 52 endpoints for signed schoolbook convolution,
@@ -43,8 +59,12 @@ A6d.1a closes 56 more endpoints for arbitrary signed cached modular
 products and polynomial powers: exact arrays and quotient-ring semantics,
 derived cache invariants, exact binary counts including the final unused
 square, and complete exponent/product/reduction work. The parent A6d.1
-stays open for reference/pair powers, Frobenius/projection and memoized
-division-polynomial costs. See [the precise subgates](SCHOOF_CACHED_POWER_WORK.md).
+stays open for Frobenius/projection and memoized division-polynomial
+costs. A6d.1b.1-2 close another **96 endpoints** for general nonmonic
+reference powers, exact modular sums, lazy cubic state, pair powers and
+both valid ordinate signs, with complete arithmetic costs. See
+[the reference/pair proof map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) and
+[the remaining preparation subgates](SCHOOF_CACHED_POWER_WORK.md).
 **Three ordered pure-mathematics cost rounds remain:** A6d.1 modular
 power/Frobenius/division-polynomial preparation; A6d.2 full
 curve-counter/controller composition; A6e selected-prime/degree bounds. See
@@ -391,8 +411,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **1975-local-module**
-freshness check and **4,747-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **2004-local-module**
+freshness check and **4,843-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -505,7 +525,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 1982 pinned input hashes match. Only `propext`,
+update/fold theorems. All 2011 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

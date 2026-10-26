@@ -3,8 +3,8 @@
 **A6d.1a closes 56 exact endpoints in four modules** for native modular
 multiplication and cache-threaded polynomial powers. All four modules
 compile without diagnostics at **2,048 MiB**. The combined audit passes
-**4,747 exact endpoints** across **1,975 local modules**, with all
-**1,982 main source pins** current and standard axioms only. The source powers include
+**4,843 exact endpoints** across **2,004 local modules**, with all
+**2,011 main source pins** current and standard axioms only. The source powers include
 their final unused square; signed bases need no initial normalization.
 
 The [proof receipt](benchmarks/schoof-cached-power-work-proofs.json) records
@@ -12,9 +12,11 @@ exact theorem names, source pins and the combined standard-axiom audit.
 The [native receipt](benchmarks/schoof-cached-power-work-checks.json)
 records independent source traces and complete cost projections.
 
-**The parent A6d.1 preparation gate remains open.** Reference/pair power
-routes, full Frobenius preparation/projection and division-polynomial
-memoization remain the next components. A6d.2 whole-counter composition
+**The parent A6d.1 preparation gate remains open.** A subsequent
+[96-endpoint component](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) closes the
+reference/pair power routes, modular sums and the lazy cubic cache. Full
+Frobenius preparation/projection and division-polynomial memoization
+remain the next components. A6d.2 whole-counter composition
 and A6e selected-prime/degree bounds remain later gates. This component
 adds deterministic arithmetic theorems and no distribution assumption.
 
@@ -181,21 +183,23 @@ The parent A6d.1 exit is now divided precisely:
 
 1. **A6d.1a closed:** signed cached multiplication and polynomial powers,
    exact semantics, counts, cache invariants and complete per-call work.
-2. **A6d.1b open:** the standalone reference and pair-ring power routes,
-   actual Frobenius preparation, y-root projection, lazy property/cache
-   reads and all corresponding arithmetic/domain checks. This component
-   does not certify those distinct APIs' signed-input behavior.
-3. **A6d.1c open:** tagged and division-free division-polynomial recurrence
+2. **A6d.1b.1 closed:** standalone reference powers over general nonmonic
+   divisors, computed manual inverses and complete costs (28 endpoints).
+3. **A6d.1b.2 closed:** modular sums, exact lazy cubic state/potential,
+   source-order pair multiplication and powers, canonical arrays, exact
+   counts, complete work and both ordinate signs (68 endpoints). See
+   [the full proof/source map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md).
+4. **A6d.1b.3 open:** actual Frobenius preparation, y-root projection,
+   constructor/property reads and complete preparation arithmetic costs.
+5. **A6d.1c open:** tagged and division-free division-polynomial recurrence
    work, all base-expression operand heights, coefficient-array degree
    bounds, manual inverse/division costs and complete memo lookup/insert/
    hit/first-evaluation accounting over the selected auxiliary indices.
 
-The signed-domain item is concrete: Python's standalone `power_mod` and
-pair-ring `power` currently shift negative exponents forever, while their
-C# counterparts skip the loop and return the identity. A6d.1b must give
-these separate mathematical APIs consistent rejection and prove their
-accepted-domain work. No negative call is executed by this checker or the
-published point-counting route.
+The separate signed-domain inconsistency is fixed: both Python and C#
+standalone reference and pair-power APIs now reject negative exponents
+before arithmetic. The source checkers test those guards, zero exponents
+and accepted powers; they do not claim full preparation closure.
 
 A6d.2 then composes complete curve/split/retry/controller/CRT lifecycles;
 A6e bounds auxiliary-prime search and selected degrees in field bit size.
