@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofPreparedStartContracts",
+    "SchoofPreparedAttemptWork",
+    "SchoofConstructedPointAttempt",
+    "SchoofPreparedAttemptMeaning",
+    "SchoofCompleteAttemptCorrectness",
     "SchoofPreparedPointReads",
     "SchoofPreparedFrobeniusFrame",
     "SchoofPreparedTraceBody",
@@ -1733,8 +1738,18 @@ def main() -> None:
         "later split. Runtime/coordinate invariants, exact source-value "
         "erasure, all prefix work and query growth compose without a "
         "successful attempt premise. Actual integer field-mod-ell inputs "
-        "have the proved natural scalar domain. Prepared starting-point "
-        "and runtime derivation remains A6d.2b.4. "
+        "have the proved natural scalar domain. A6d.2b.4 adds 38 endpoints "
+        "for complete fresh component attempts from original signed "
+        "coefficients. Computed monic normalization, eager/lazy initialization, "
+        "initial point getters, signed Frobenius, remainder arithmetic and "
+        "scan setup compose with every point/selection prefix. Actual "
+        "starting contexts, stored values, canonical points and certified-unit "
+        "runtime invariants are derived, without assuming initialization or "
+        "execution success. Exact split coordinates survive all layers. "
+        "The geometric theorem derives an exact trace or an exact split "
+        "on the established torsion/Frobenius domain; no wrong, missing or "
+        "ambiguous return is possible there. This closes A6d.2b; complete "
+        "factor/sign retry costs are next in A6d.2c. "
         "Projective attempts, complete retries/counters/controllers and "
         "prime-selection bit-cost composition remain open. "
         "These remain "

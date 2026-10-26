@@ -1,0 +1,8 @@
+import SchoofPreparedAttemptMeaning
+
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.after_failed_query
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.execute_failed_query
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.point_reference_at
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.initialized_root_at
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.constructed_root_iff
+#print axioms Cryptopals.SchoofPreparedAttemptMeaning.trace_reference_singleton

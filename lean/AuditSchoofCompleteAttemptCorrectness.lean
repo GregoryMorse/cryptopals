@@ -1,0 +1,4 @@
+import SchoofCompleteAttemptCorrectness
+
+#print axioms Cryptopals.SchoofCompleteAttemptCorrectness.reference_correct
+#print axioms Cryptopals.SchoofCompleteAttemptCorrectness.execute_correct

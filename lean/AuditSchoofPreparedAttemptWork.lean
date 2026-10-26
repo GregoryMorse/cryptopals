@@ -1,0 +1,7 @@
+import SchoofPreparedAttemptWork
+
+#print axioms Cryptopals.SchoofPreparedAttemptWork.read_checked
+#print axioms Cryptopals.SchoofPreparedAttemptWork.reference_some
+#print axioms Cryptopals.SchoofPreparedAttemptWork.after_checked
+#print axioms Cryptopals.SchoofPreparedAttemptWork.after_read_checked
+#print axioms Cryptopals.SchoofPreparedAttemptWork.execute_closed

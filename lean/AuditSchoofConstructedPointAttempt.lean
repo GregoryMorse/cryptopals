@@ -1,0 +1,6 @@
+import SchoofConstructedPointAttempt
+
+#print axioms Cryptopals.SchoofConstructedPointAttempt.constructed_closed
+#print axioms Cryptopals.SchoofConstructedPointAttempt.initialization_guard_iff
+#print axioms Cryptopals.SchoofConstructedPointAttempt.positive_query_bound
+#print axioms Cryptopals.SchoofConstructedPointAttempt.curve_closed

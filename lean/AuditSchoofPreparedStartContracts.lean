@@ -1,0 +1,7 @@
+import SchoofPreparedStartContracts
+
+#print axioms Cryptopals.SchoofPreparedStartContracts.context_encoding
+#print axioms Cryptopals.SchoofPreparedStartContracts.initialization_contracts
+#print axioms Cryptopals.SchoofPreparedStartContracts.initialization_work
+#print axioms Cryptopals.SchoofPreparedStartContracts.generated_point
+#print axioms Cryptopals.SchoofPreparedStartContracts.generated_point_reference
