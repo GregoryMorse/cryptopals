@@ -1,0 +1,12 @@
+import SchoofPointHostWork
+
+#print axioms Cryptopals.SchoofPointHostWork.add_checked
+#print axioms Cryptopals.SchoofPointHostWork.double_failed_query
+#print axioms Cryptopals.SchoofPointHostWork.same_failed_query
+#print axioms Cryptopals.SchoofPointHostWork.add_failed_query
+#print axioms Cryptopals.SchoofPointHostWork.double_reference_field
+#print axioms Cryptopals.SchoofPointHostWork.same_reference_field
+#print axioms Cryptopals.SchoofPointHostWork.add_reference_field
+#print axioms Cryptopals.SchoofPointHostWork.double_field
+#print axioms Cryptopals.SchoofPointHostWork.same_field
+#print axioms Cryptopals.SchoofPointHostWork.add_field

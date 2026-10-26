@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofPointAdditionWork",
+    "SchoofPointPythonAdditionWork",
+    "SchoofPointHostWork",
     "SchoofPointFieldLaws",
     "SchoofPointExceptionValues",
     "SchoofPointBranchRules",
@@ -1699,6 +1702,19 @@ def main() -> None:
         "reads before the inner square, Python wrapper operand order, and "
         "all work/state retained when the subsequent query splits. "
         "This closes the straight-line portion A6d.2b.1 only. "
+        "A6d.2b.2 now adds 65 endpoints for derived manual field laws at "
+        "compatible roots and both ordinate signs, exact split-coordinate "
+        "erasure, and complete source double/add/equality reports. Every "
+        "short-circuit, infinity, equal/vertical and failed-query branch "
+        "has complete arithmetic/cache work. Python retains its repeated "
+        "base arithmetic and literal guards; their unreachable h-zero "
+        "branch is excluded by the actual prior query reply and exact "
+        "array erasure. Equality queries both z coordinates before its "
+        "infinity decision. Public reports derive canonical returned "
+        "coordinates, field-operation meanings and each exact failed "
+        "query without assuming successful inverses or point attempts. "
+        "This closes complete point branches only; scalar/candidate "
+        "loops and full prepared attempts remain A6d.2b.3-4. "
         "Projective attempts, complete retries/counters/controllers and "
         "prime-selection bit-cost composition remain open. "
         "These remain "
