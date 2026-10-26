@@ -1,0 +1,14 @@
+import SchoofReductionDispatchWork
+
+#print axioms Cryptopals.SchoofReductionDispatchWork.fast_selected
+#print axioms Cryptopals.SchoofReductionDispatchWork.small_retains_cache
+#print axioms Cryptopals.SchoofReductionDispatchWork.unit_normalization
+#print axioms Cryptopals.SchoofReductionDispatchWork.schoolbook_correct
+#print axioms Cryptopals.SchoofReductionDispatchWork.result_correct
+#print axioms Cryptopals.SchoofReductionDispatchWork.result_canonical
+#print axioms Cryptopals.SchoofReductionDispatchWork.cache_reciprocal
+#print axioms Cryptopals.SchoofReductionDispatchWork.cache_length
+#print axioms Cryptopals.SchoofReductionDispatchWork.cache_positive
+#print axioms Cryptopals.SchoofReductionDispatchWork.cache_canonical
+#print axioms Cryptopals.SchoofReductionDispatchWork.policies_agree
+#print axioms Cryptopals.SchoofReductionDispatchWork.cost_bound

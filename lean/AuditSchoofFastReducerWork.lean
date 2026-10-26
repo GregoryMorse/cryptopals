@@ -1,0 +1,10 @@
+import SchoofFastReducerWork
+
+#print axioms Cryptopals.SchoofFastReducerWork.reverse_canonical
+#print axioms Cryptopals.SchoofFastReducerWork.modulus_canonical
+#print axioms Cryptopals.SchoofFastReducerWork.high_canonical
+#print axioms Cryptopals.SchoofFastReducerWork.raw_product_covers_input
+#print axioms Cryptopals.SchoofFastReducerWork.preparation_cost_bound
+#print axioms Cryptopals.SchoofFastReducerWork.short_cost_bound
+#print axioms Cryptopals.SchoofFastReducerWork.long_cost_bound
+#print axioms Cryptopals.SchoofFastReducerWork.cost_bound

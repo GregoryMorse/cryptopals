@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofFastCellWork",
+    "SchoofFastReducerWork",
+    "SchoofReverseInverseVerification",
+    "SchoofReductionDispatchWork",
     "SchoofNewtonStepWork",
     "SchoofNewtonCacheExecution",
     "SchoofNewtonCacheLifecycle",
@@ -1509,8 +1513,14 @@ def main() -> None:
         "complete step/request costs and a session bound valid for tiny "
         "consecutive requests. Its actual fast-reducer quotient and high "
         "guard compute the canonical remainder from the generated cache. "
-        "Complete fast-reducer/verification/threshold-dispatch costs, "
-        "prime-selection and point-counter bit-cost composition remain open. "
+        "Raw subtraction and every native finish operand have derived bit "
+        "bounds. Complete fast-call costs include normalization, cache access, "
+        "both products, high guards, low output, copies and administration. "
+        "The positive-width reciprocal verifier always accepts a certified "
+        "cache and has a complete work bound, including its full product. "
+        "Actual degree-96 dispatch retains the certified cache, returns equal "
+        "canonical Python/C# arrays and selects the complete per-call budget. "
+        "Prime-selection and point-counter bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
