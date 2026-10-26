@@ -4,8 +4,8 @@ Checkpoint: 2026-10-26. This is follow-on mathematical gate M13, extracted
 from mixed row 35's native curve-arithmetic boundary after the original
 twelve scoped mathematical tasks closed. It adds **83 exact endpoints**
 in nine modules. Every source compiles without diagnostics under Lean
-4.35.0-rc3 with `-M 2048`. The combined current-source audit passes **4,495 exact endpoints** across
-**1920 local modules**, with all **1927 pinned input hashes** matching.
+4.35.0-rc3 with `-M 2048`. The combined current-source audit passes **4,565 exact endpoints** across
+**1937 local modules**, with all **1944 pinned input hashes** matching.
 Only `propext`, `Quot.sound` and `Classical.choice` occur. Each new source
 and audit target and its relevant query family use `-M 2048`; retained dependency
 caps are unchanged. See [the exact M13 receipt](benchmarks/affine-group-arithmetic-proofs.json).

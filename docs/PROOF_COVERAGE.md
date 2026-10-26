@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **4,495 exact endpoints**
-across **1920 local source/audit modules**, with all **1927 pinned inputs**
+The current mathematics-first checkpoint passes **4,565 exact endpoints**
+across **1937 local source/audit modules**, with all **1944 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -30,6 +30,10 @@ A6c.1 adds 73 endpoints for canonical quotient reduction and nonmonic
 division: both native preparation policies, exact source arrays/counts,
 every reached operand, telescoping pops and complete per-call bit-work
 budgets including the manual inverse. See [the quotient map](SCHOOF_QUOTIENT_WORK.md).
+A6c.2 closes another 70 endpoints for the generated Euclid execution,
+all coefficient lengths including discarded updates, complete plain gcd
+and inverse budgets, exact nonunit rejection and both literal final
+checks. See [the Euclid map](SCHOOF_EUCLID_WORK.md).
 The original twelve tasks and the follow-on affine
 group-arithmetic gate and reduced projective M14 gate are closed. The M11/M12
 gates add 177 exact endpoints for configured bounded tables, canonical

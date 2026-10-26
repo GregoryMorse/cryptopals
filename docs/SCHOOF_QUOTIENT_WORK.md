@@ -5,9 +5,9 @@ cover the actual descending reduction loop and the dynamically trimmed
 nonmonic division loop, including their reached operands, exact counts
 and complete per-call arithmetic budgets. All seven modules and their
 axiom audits use the **2,048 MiB** cap.
-The combined current-source gate passes **4,495 exact endpoints** across
-**1,920 local modules**, with all **1,927 main pins** current and standard
-axioms only. The new arithmetic family contains 203 endpoints at 2 GiB.
+The combined current-source gate passes **4,565 exact endpoints** across
+**1,937 local modules**, with all **1,944 main pins** current and standard
+axioms only. The arithmetic family now contains 273 endpoints at 2 GiB after A6c.2.
 
 This is deterministic polynomial arithmetic. The scope is a positive
 modulus for coefficient/work bounds and a prime field for division and
@@ -157,8 +157,9 @@ python scripts/check_schoof_quotient_work.py
 python scripts/check_mathematical_proofs.py --refresh
 ```
 
-Five ordered pure-mathematics cost rounds remain: polynomial Euclid and
-extended coefficients (A6c.2), cached Newton reduction (A6c.3), modular
+A6c.2 subsequently closes polynomial Euclid and extended coefficients; see
+[its complete map](SCHOOF_EUCLID_WORK.md). Four ordered pure-mathematics cost
+rounds remain: cached Newton reduction (A6c.3), modular
 powers/Frobenius/division-polynomial preparation (A6d.1), full controller
 composition (A6d.2), and selected-prime/degree bounds (A6e). See the
 [precise exit gates](SCHOOF_COEFFICIENT_WORK.md). This component does not

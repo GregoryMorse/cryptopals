@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T02:18:23.477847+00:00",
+  "recordedAtUtc": "2026-10-26T03:27:56.949855+00:00",
   "passed": true,
   "status": "A3c.1b-complete-literal-table-lookup-word-windows-and-unsigned-recoding",
   "theorems": 86,
@@ -141,8 +141,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4495,
-  "localDependencyModules": 1920,
+  "combinedMathematicalEndpoints": 4565,
+  "localDependencyModules": 1937,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -555,6 +555,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPolynomialInverseWork",
+        "SchoofPolynomialInverseExecution",
+        "SchoofPolynomialGcdWork",
+        "SchoofPolynomialArrayBounds",
+        "SchoofPolynomialArithmeticWork",
+        "SchoofPolynomialEuclidExecution",
+        "SchoofPolynomialEuclidWork",
+        "SchoofPolynomialInverseCertificate",
         "SchoofReductionSweepWork",
         "SchoofDivisionLoopWork",
         "SchoofDivisionWrapperWork",
@@ -577,10 +585,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 203,
+      "theorems": 273,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "af21142cc96cb6e698f6aa342ccdabf855eae619a98e7d61260867e5d41a9796"
+      "querySourceSha256": "b9a0f7d39b5fbdfd39f48e521369259b4fd0ee041de7593cedc3099dea96b28e"
     },
     {
       "name": "NumericalLll",
@@ -2632,10 +2640,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "2ff217f04a071275e0453d4ac53d1936f340e6d2de7f01d2432887ac8c5ff71a",
+    "lean/lakefile.toml": "b54ca668e7a6019a5a5fe504dfbda68ad818cd87d1d387f77a78bc70a339f1f5",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "576b7174f5cede97521bb9eeb5c5647c6e1d4a0b8f45a182795dcd8beca7fe77",
+    "scripts/check_mathematical_proofs.py": "561bf7fa07bfca1cef4bcea2b80c2b1adc69b9b4ebcffe4efa535e1c1c54041c",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3207,7 +3215,24 @@
     "lean/AuditSchoofReductionWrapperWork.lean": "c0e82ff3e243dc268af7a4e1decb328d90c07c4186369401eae38a4e86783de1",
     "lean/AuditSchoofTrimWork.lean": "7c3b81706167e7ea370d83cfb65b3dd267de6a34fc7f73fa0fc86937f06aa400",
     "lean/AuditSchoofCanonicalCoefficients.lean": "8b2c30d96b6793de9176ae29ba5c1dc61b77a5bd3b0105583d744417852d6751",
-    "lean/AuditSchoofSubtractionRowWork.lean": "4e3cae8d80a6057bca8edda23f050834981f44bbe3e65d84b37bea2a33a845ab"
+    "lean/AuditSchoofSubtractionRowWork.lean": "4e3cae8d80a6057bca8edda23f050834981f44bbe3e65d84b37bea2a33a845ab",
+    "lean/SchoofInverseBridge.lean": "5f256b44b8fc7ac74eecf886f38b1ef1fedec1a807294e2741f48dc9cba379f1",
+    "lean/SchoofPolynomialArrayBounds.lean": "0469470ca1978feb8352aaa894411c50fc90acd4188818e46ba2b227e3731dba",
+    "lean/SchoofPolynomialArithmeticWork.lean": "4bb79d679b26dd393d2bc0dc212159953d64102824eb0561efb77e7721ab1d8a",
+    "lean/SchoofPolynomialEuclidExecution.lean": "e6ab11ff312b39a0715193e5ecb77951f72a72fd60dda9edfe05010613172bf4",
+    "lean/SchoofPolynomialEuclidWork.lean": "c5f7a9552e78578fb4cbe2b77b0ae565b0191593c9a759a3fb9f820b12d0d956",
+    "lean/SchoofPolynomialInverseCertificate.lean": "c42f52eea50a40ac56622d47f8254a9cb2c6f2431d7d838434f42a2b12ef2cc4",
+    "lean/SchoofPolynomialInverseWork.lean": "dc832c02e772f74c329a3b96901c8d93f23a3d376ef1ae0e037b466504926c0a",
+    "lean/AuditSchoofPolynomialInverseWork.lean": "8ae177630c39eb92b6fb4d6d4b0661742c3aef8b9ea5a03d146a9c657fb469a9",
+    "lean/SchoofPolynomialInverseExecution.lean": "6d6e58a3fed69e3de091549b7ff32767dce3c1089057c5502c7946d0fb0072e6",
+    "lean/AuditSchoofPolynomialInverseExecution.lean": "f714e5867a2e64dbdc8b2dc16dd84d6e567c1d0dbcc94f499606e3a7d02db862",
+    "lean/SchoofPolynomialGcdWork.lean": "f3b5fac70633cf28c84b849b870f46a4ba5682ac19efd0e017b74351953989a2",
+    "lean/AuditSchoofPolynomialGcdWork.lean": "b271cabafb095764ff252a96b61b74ab7b264590c2f1267f6536a31e97f5f7ab",
+    "lean/AuditSchoofPolynomialArrayBounds.lean": "099fcc7e205f4a7c3d0a3e493ec289b2b66a7286e52c569b66b7c2e72f4efe4a",
+    "lean/AuditSchoofPolynomialArithmeticWork.lean": "58e44cfdd68d3604f2c216ecaed05cdbe126ba9e5f8fbaac0ccfb09b8b00238d",
+    "lean/AuditSchoofPolynomialEuclidExecution.lean": "efa786c9ac3861e4c36586aa1ca6596d8d1490a6d21b2f9f44a4ab863d34b00a",
+    "lean/AuditSchoofPolynomialEuclidWork.lean": "f39502befaf12cf160fa05b8131525dbbda59f9ad86dbb75e5e8a8e34002a190",
+    "lean/AuditSchoofPolynomialInverseCertificate.lean": "ac72b371edd9935138a245108cdf36914728d12aeee0c37402f6a6b95187e8dd"
   },
   "sourceInstructions": 47,
   "executedInstructions": 407,

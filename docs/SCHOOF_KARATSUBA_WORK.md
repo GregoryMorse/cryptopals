@@ -4,8 +4,8 @@ Checkpoint: 2026-10-26. **A6b closes 78 endpoints in ten modules**.
 Each directly compiles without diagnostics at `-M 2048`. The
 [focused receipt](benchmarks/schoof-karatsuba-work-proofs.json) records
 the complete current-source mathematical audit.
-The combined gate passes **4,495 exact endpoints** across **1,920 local
-modules**, with **1,927 main source pins** current and standard axioms only.
+The combined gate passes **4,565 exact endpoints** across **1,937 local
+modules**, with **1,944 main source pins** current and standard axioms only.
 
 The existing Python/C# algorithm uses three recursive products only when
 both arrays have at least 64 cells and the longer length is at most twice

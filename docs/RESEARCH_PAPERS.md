@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 4,495 exact endpoints covering eighteen closed mathematical tasks
+records 4,565 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -40,7 +40,12 @@ equal input lengths have a sharper three-branch bound. See
 for the exact schoolbook quotient reduction and nonmonic division loops,
 every reached operand and complete per-call bit-work budgets including
 the manual scalar inverse. See [the quotient map](SCHOOF_QUOTIENT_WORK.md).
-Polynomial Euclid, Newton and whole-counter coefficient bit complexity stay open in
+A6c.2 closes another 70 endpoints for generated polynomial Euclid, sharp
+coefficient/opposite-remainder length potentials, complete plain gcd and
+inverse work, nonunit rejection and the two literal final checks for
+general canonical nonmonic positive-degree moduli. See
+[the Euclid map](SCHOOF_EUCLID_WORK.md).
+Newton and whole-counter coefficient bit complexity stay open in
 [the precisely divided A6 rounds](SCHOOF_COEFFICIENT_WORK.md). The closed
 Schoof/SEA correctness gate does not itself prove that cost claim.
 These deterministic results add no cryptographic distribution law.
@@ -2914,7 +2919,12 @@ and complete per-call wrapper budgets. The scalar inverse is computed
 by the already proved manual Euclidean algorithm; no successful inverse
 or external execution certificate is assumed for its work bound.
 See [the A6c.1 proof map](SCHOOF_QUOTIENT_WORK.md).
-Polynomial Euclid/Newton, Frobenius/controller composition and selected-prime costs remain separate
+A6c.2 subsequently closes polynomial Euclid and complete inverse work,
+including the terminal discarded update, exact nonunit rejection and both
+literal final guards. Its generated trace and sharp length potential
+require no supplied schedule or successful inverse certificate. See
+[the A6c.2 proof map](SCHOOF_EUCLID_WORK.md).
+Newton, Frobenius/controller composition and selected-prime costs remain separate
 mathematical rounds. See [the A6b proof map](SCHOOF_KARATSUBA_WORK.md).
 
 Verification boundaries:

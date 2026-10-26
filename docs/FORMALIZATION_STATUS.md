@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **4,495 exact endpoints** across **1,920 local source/audit
-modules**, with all **1,927 main pins** matching and only the three standard
+audit passes **4,565 exact endpoints** across **1,937 local source/audit
+modules**, with all **1,944 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -42,8 +42,11 @@ bounds; see [the A6b map](SCHOOF_KARATSUBA_WORK.md). A6c.1 adds 73 endpoints
 for the exact canonical schoolbook reduction/division loops, both host
 preparation policies, telescoping trim counts and complete per-call
 bit-work budgets including the manual scalar inverse. See
-[the quotient map](SCHOOF_QUOTIENT_WORK.md). Five remaining pure-mathematics
-cost rounds stay in
+[the quotient map](SCHOOF_QUOTIENT_WORK.md). A6c.2 closes another 70
+endpoints for generated polynomial Euclid, sharp coefficient lengths,
+complete gcd/inverse budgets, nonunit rejection and both literal final
+checks, including nonmonic moduli. See [the Euclid map](SCHOOF_EUCLID_WORK.md).
+Four remaining pure-mathematics cost rounds stay in
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,
