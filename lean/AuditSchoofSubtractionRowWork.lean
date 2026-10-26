@@ -1,0 +1,10 @@
+import SchoofSubtractionRowWork
+
+#print axioms Cryptopals.SchoofSubtractionRowWork.operation_count
+#print axioms Cryptopals.SchoofSubtractionRowWork.operations_canonical
+#print axioms Cryptopals.SchoofSubtractionRowWork.operation_indices
+#print axioms Cryptopals.SchoofSubtractionRowWork.charge_of_sizes
+#print axioms Cryptopals.SchoofSubtractionRowWork.operation_cost_bound
+#print axioms Cryptopals.SchoofSubtractionRowWork.sum_map_bound
+#print axioms Cryptopals.SchoofSubtractionRowWork.row_cost_bound
+#print axioms Cryptopals.SchoofSubtractionRowWork.factor_cost_bound
