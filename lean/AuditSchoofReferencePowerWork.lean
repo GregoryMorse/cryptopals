@@ -1,0 +1,15 @@
+import SchoofReferencePowerWork
+
+#print axioms Cryptopals.SchoofReferencePowerWork.zero_exact
+#print axioms Cryptopals.SchoofReferencePowerWork.rounds_exact
+#print axioms Cryptopals.SchoofReferencePowerWork.calls_exact
+#print axioms Cryptopals.SchoofReferencePowerWork.erases
+#print axioms Cryptopals.SchoofReferencePowerWork.policies_agree
+#print axioms Cryptopals.SchoofReferencePowerWork.residue_power
+#print axioms Cryptopals.SchoofReferencePowerWork.polynomial_mod_power
+#print axioms Cryptopals.SchoofReferencePowerWork.value_normalized
+#print axioms Cryptopals.SchoofReferencePowerWork.value_length
+#print axioms Cryptopals.SchoofReferencePowerWork.small_fixed
+#print axioms Cryptopals.SchoofReferencePowerWork.canonical_remainder
+#print axioms Cryptopals.SchoofReferencePowerWork.bounded_cost
+#print axioms Cryptopals.SchoofReferencePowerWork.cost_bound

@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofReferenceProductWork",
+    "SchoofReferencePowerWork",
     "SchoofSignedProductWork",
     "SchoofBinaryPowerWork",
     "SchoofModularProductWork",

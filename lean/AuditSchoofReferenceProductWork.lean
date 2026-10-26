@@ -1,0 +1,17 @@
+import SchoofReferenceProductWork
+
+#print axioms Cryptopals.SchoofReferenceProductWork.inverse_computed
+#print axioms Cryptopals.SchoofReferenceProductWork.inverse_law
+#print axioms Cryptopals.SchoofReferenceProductWork.inverse_canonical
+#print axioms Cryptopals.SchoofReferenceProductWork.division_source
+#print axioms Cryptopals.SchoofReferenceProductWork.remainder_canonical
+#print axioms Cryptopals.SchoofReferenceProductWork.remainder_length
+#print axioms Cryptopals.SchoofReferenceProductWork.remainder_polynomial
+#print axioms Cryptopals.SchoofReferenceProductWork.value_canonical
+#print axioms Cryptopals.SchoofReferenceProductWork.value_length
+#print axioms Cryptopals.SchoofReferenceProductWork.value_bounded
+#print axioms Cryptopals.SchoofReferenceProductWork.value_polynomial
+#print axioms Cryptopals.SchoofReferenceProductWork.division_budget_count_monotone
+#print axioms Cryptopals.SchoofReferenceProductWork.cost_bound
+#print axioms Cryptopals.SchoofReferenceProductWork.step_closed
+#print axioms Cryptopals.SchoofReferenceProductWork.step_residue
