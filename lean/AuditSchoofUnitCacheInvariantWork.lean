@@ -1,0 +1,12 @@
+import SchoofUnitCacheInvariantWork
+
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.empty
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.insert
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.reference_frame
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.reference_retains
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.reference_false_unit
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.reference_none_entries
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.run_frame
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.run_retains
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.run_false_unit
+#print axioms Cryptopals.SchoofUnitCacheInvariantWork.run_none_entries

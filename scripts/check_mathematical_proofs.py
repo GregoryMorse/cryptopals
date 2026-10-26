@@ -141,6 +141,8 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofUnitCacheInvariantWork",
+    "SchoofUnitCacheMeaning",
     "SchoofCanonicalNegationWork",
     "SchoofPairLinearWork",
     "SchoofPairScaleWork",
@@ -1659,8 +1661,27 @@ def main() -> None:
         "generated prime-field children succeed; grouping native primitive "
         "work by its active miss preserves additive costs despite native "
         "parent/child arithmetic interleaving. This closes division-polynomial "
-        "memo preparation. Prime-selection and full-counter bit-cost "
-        "composition remain open. "
+        "memo preparation. Source pair addition, native negation, subtraction, "
+        "full-product scalar multiplication and the three-product norm now "
+        "have complete generated-state arithmetic bounds and rootwise field "
+        "meaning for either valid ordinate sign. Python length-preserving "
+        "negation equals the normalized C# output on canonical arrays. "
+        "Scalar calls retain every one of the source pair product's five "
+        "products and two sums, including zero-coordinate work and cubic "
+        "reads. The norm preserves source order and charges lazy first fill "
+        "once through a state potential. Every checked norm-inverse attempt "
+        "has a complete bound, including nonunit rejection; successful "
+        "canonical output shape and degree are derived. A manual linear "
+        "unit-cache reference has full structural comparison and immutable "
+        "copy envelopes. Actual zero/unit queries retain every generated "
+        "norm/inverse cost on failure, preserve exact result/cache erasure, "
+        "derive unique bounded certified entries and cache growth, and "
+        "prove successful zero tests at every compatible root and either "
+        "ordinate sign. Rejected inverse attempts insert no unit entry, "
+        "while their reducer/cubic state and reached work remain charged. "
+        "This closes the remaining pair/zero-query primitive cost gate. "
+        "Projective attempts, complete retries/counters/controllers and "
+        "prime-selection bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
