@@ -152,7 +152,7 @@ theorem long_cost_bound (csharp : Bool) (p bits limit : Nat) (oneLt : 1<p) (with
     product_cell_bits csharp p bits limit fieldPositive within q (initial++[1]) qBound modulusLength qValid modulusValid
   have highWork := sweep_cost_bound true true p bits (convolutionBits bits limit) initial.length width fieldPositive within values multiplied valuesBits productBits
   have lowWork := sweep_cost_bound (!csharp) false p bits (convolutionBits bits limit) 0 initial.length fieldPositive within values multiplied valuesBits productBits
-  have rowScale : width*cellBudget bits (convolutionBits bits limit)+initial.length*cellBudget bits (convolutionBits bits limit) ≤ 
+  have rowScale : width*cellBudget bits (convolutionBits bits limit)+initial.length*cellBudget bits (convolutionBits bits limit) ≤
       limit*cellBudget bits (convolutionBits bits limit) := by
     rw [← Nat.add_mul]
     exact Nat.mul_le_mul_right _ (by dsimp only [width]; omega)
