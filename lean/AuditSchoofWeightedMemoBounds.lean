@@ -1,0 +1,6 @@
+import SchoofWeightedMemoBounds
+
+#print axioms Cryptopals.SchoofWeightedMemoBounds.checked_bound
+#print axioms Cryptopals.SchoofWeightedMemoBounds.evaluator_bound
+#print axioms Cryptopals.SchoofWeightedMemoBounds.session_checked
+#print axioms Cryptopals.SchoofWeightedMemoBounds.session_bound

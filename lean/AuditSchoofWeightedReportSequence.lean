@@ -1,0 +1,4 @@
+import SchoofWeightedReportSequence
+
+#print axioms Cryptopals.SchoofWeightedReportSequence.decorated_sequence
+#print axioms Cryptopals.SchoofWeightedReportSequence.decorated_total

@@ -1,0 +1,5 @@
+import SchoofDivisionWeightedPublicSession
+
+#print axioms Cryptopals.SchoofDivisionWeightedPublicSession.step_decoration
+#print axioms Cryptopals.SchoofDivisionWeightedPublicSession.run_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicSession.constructed_bound

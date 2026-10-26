@@ -1,0 +1,10 @@
+import SchoofMemoCacheQuery
+
+#print axioms Cryptopals.SchoofMemoCacheQuery.lookup_value
+#print axioms Cryptopals.SchoofMemoCacheQuery.lookup_cost
+#print axioms Cryptopals.SchoofMemoCacheQuery.lookup_cost_bound
+#print axioms Cryptopals.SchoofMemoCacheQuery.empty_invariant
+#print axioms Cryptopals.SchoofMemoCacheQuery.list_member_iff
+#print axioms Cryptopals.SchoofMemoCacheQuery.insert_invariant
+#print axioms Cryptopals.SchoofMemoCacheQuery.key_card_length
+#print axioms Cryptopals.SchoofMemoCacheQuery.lookup_key_cost_bound

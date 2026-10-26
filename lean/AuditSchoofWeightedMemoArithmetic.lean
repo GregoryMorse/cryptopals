@@ -1,0 +1,5 @@
+import SchoofWeightedMemoArithmetic
+
+#print axioms Cryptopals.SchoofWeightedMemoArithmetic.children_certified
+#print axioms Cryptopals.SchoofWeightedMemoArithmetic.evaluator_certified
+#print axioms Cryptopals.SchoofWeightedMemoArithmetic.logarithmic_arithmetic_bound

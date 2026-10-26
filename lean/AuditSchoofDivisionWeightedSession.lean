@@ -1,0 +1,4 @@
+import SchoofDivisionWeightedSession
+
+#print axioms Cryptopals.SchoofDivisionWeightedSession.step_erasure
+#print axioms Cryptopals.SchoofDivisionWeightedSession.bound

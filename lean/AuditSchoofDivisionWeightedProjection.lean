@@ -1,0 +1,10 @@
+import SchoofDivisionWeightedProjection
+
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.rejected_exact
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.accepted_exact
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.accepted_total
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.tagged_projection
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.normalization_projection
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.tagged_spec_no_y
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.tagged_spec_meaning
+#print axioms Cryptopals.SchoofDivisionWeightedProjection.free_spec_canonical

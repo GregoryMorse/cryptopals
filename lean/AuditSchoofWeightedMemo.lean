@@ -1,0 +1,7 @@
+import SchoofWeightedMemo
+
+#print axioms Cryptopals.SchoofWeightedMemo.factor_positive
+#print axioms Cryptopals.SchoofWeightedMemo.children_erasure
+#print axioms Cryptopals.SchoofWeightedMemo.evaluate_erasure
+#print axioms Cryptopals.SchoofWeightedMemo.children_none_prefix
+#print axioms Cryptopals.SchoofWeightedMemo.cache_hit_exact

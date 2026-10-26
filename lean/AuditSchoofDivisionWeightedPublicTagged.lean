@@ -1,0 +1,9 @@
+import SchoofDivisionWeightedPublicTagged
+
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.with_cost_total
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.python_accepted_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.python_rejected
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.python_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.csharp_rejected
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.csharp_accepted_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicTagged.csharp_constructed_bound

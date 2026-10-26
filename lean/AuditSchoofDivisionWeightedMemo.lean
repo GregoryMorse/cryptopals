@@ -1,0 +1,10 @@
+import SchoofDivisionWeightedMemo
+
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.tagged_erasure
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.tagged_bound
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.free_erasure
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.free_bound
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.seeds_invariant
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.limit_bits
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.key_bits_three
+#print axioms Cryptopals.SchoofDivisionWeightedMemo.prepared_factor

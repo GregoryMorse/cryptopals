@@ -1,0 +1,8 @@
+import SchoofDivisionWeightedPublicFree
+
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.python_accepted_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.python_rejected
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.python_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.csharp_rejected
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.csharp_bound
+#print axioms Cryptopals.SchoofDivisionWeightedPublicFree.csharp_constructed_bound

@@ -1,0 +1,4 @@
+import SchoofDivisionMemoAssemblyWork
+
+#print axioms Cryptopals.SchoofDivisionMemoAssemblyWork.tagged_local_bound
+#print axioms Cryptopals.SchoofDivisionMemoAssemblyWork.free_local_bound

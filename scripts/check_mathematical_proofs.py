@@ -141,6 +141,23 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofMemoCacheQuery",
+    "SchoofWeightedMemo",
+    "SchoofWeightedMemoArithmetic",
+    "SchoofWeightedMemoCache",
+    "SchoofWeightedMemoBounds",
+    "SchoofDivisionIndexWork",
+    "SchoofDivisionMemoAssemblyWork",
+    "SchoofDivisionPublicGuard",
+    "SchoofDivisionWeightedMemo",
+    "SchoofDivisionWeightedProjection",
+    "SchoofDivisionWeightedEntryCore",
+    "SchoofDivisionWeightedPublicTagged",
+    "SchoofDivisionWeightedPublicFree",
+    "SchoofWeightedReportSequence",
+    "SchoofDivisionWeightedSession",
+    "SchoofDivisionWeightedPublicSession",
+    "SchoofDivisionWeightedAgreement",
     "SchoofDivisionBaseExpressions",
     "SchoofDivisionPrimitiveWork",
     "SchoofDivisionBaseWork",
@@ -1617,9 +1634,25 @@ def main() -> None:
         "inverse of one is computed, charges exact cubic division, C# inverse "
         "of two and scaling, and preserves both rejection guards. Raw signed "
         "a/b reduction work and computed inverse-of-two value/canonicality "
-        "are included. Complete public-entry/index-control and total memo "
-        "arithmetic composition, prime-selection and full-counter "
-        "bit-cost composition remain open. "
+        "are included. A weighted value-computing memo evaluator now "
+        "erases exactly to the manual recurrence and derives all operand "
+        "and cache invariants. Actual miss arithmetic and manual cache "
+        "scans have complete source-shaped bounds, including the Python "
+        "division-free extra hit retrieval. Signed public guards preserve "
+        "short-circuit rejection and unchanged cache state. Fresh input "
+        "normalization, computed inverses, eager free setup, final output "
+        "normalization and retained tagged public sessions compose over "
+        "the actual supplied index list, including repetitions. Both "
+        "weighted public routes return the previously verified canonical "
+        "division-polynomial arrays; Python/C# outputs agree and have the "
+        "classical pre-psi meaning. Control charges are conservative "
+        "arithmetic envelopes, and cache work models a proved manual "
+        "linear reference rather than host hash-table internals. All "
+        "generated prime-field children succeed; grouping native primitive "
+        "work by its active miss preserves additive costs despite native "
+        "parent/child arithmetic interleaving. This closes division-polynomial "
+        "memo preparation. Prime-selection and full-counter bit-cost "
+        "composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

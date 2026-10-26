@@ -1,0 +1,10 @@
+import SchoofDivisionPublicGuard
+
+#print axioms Cryptopals.SchoofDivisionPublicGuard.remainder_bits
+#print axioms Cryptopals.SchoofDivisionPublicGuard.accepted_conditions
+#print axioms Cryptopals.SchoofDivisionPublicGuard.conditions_accepted
+#print axioms Cryptopals.SchoofDivisionPublicGuard.accepted_natural
+#print axioms Cryptopals.SchoofDivisionPublicGuard.natural_index_accepted
+#print axioms Cryptopals.SchoofDivisionPublicGuard.cost_bound
+#print axioms Cryptopals.SchoofDivisionPublicGuard.sign_reject_cost
+#print axioms Cryptopals.SchoofDivisionPublicGuard.parity_reject_cost

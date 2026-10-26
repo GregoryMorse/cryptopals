@@ -1,0 +1,4 @@
+import SchoofWeightedMemoCache
+
+#print axioms Cryptopals.SchoofWeightedMemoCache.children_checked
+#print axioms Cryptopals.SchoofWeightedMemoCache.evaluator_checked

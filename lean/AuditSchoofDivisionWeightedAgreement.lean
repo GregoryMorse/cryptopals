@@ -1,0 +1,11 @@
+import SchoofDivisionWeightedAgreement
+
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.guard_natural_iff
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.python_free_value
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.python_tagged_value
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.python_routes_equal
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.python_tagged_fresh_session_bound
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.python_free_fresh_session_bound
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.csharp_tagged_value
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.csharp_free_value
+#print axioms Cryptopals.SchoofDivisionWeightedAgreement.returned_classical_meaning

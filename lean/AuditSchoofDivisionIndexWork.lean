@@ -1,0 +1,7 @@
+import SchoofDivisionIndexWork
+
+#print axioms Cryptopals.SchoofDivisionIndexWork.signed_children_exact
+#print axioms Cryptopals.SchoofDivisionIndexWork.small_offset_bits
+#print axioms Cryptopals.SchoofDivisionIndexWork.operation_bounds
+#print axioms Cryptopals.SchoofDivisionIndexWork.signed_operation_result
+#print axioms Cryptopals.SchoofDivisionIndexWork.cost_bound

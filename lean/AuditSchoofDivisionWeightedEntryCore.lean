@@ -1,0 +1,5 @@
+import SchoofDivisionWeightedEntryCore
+
+#print axioms Cryptopals.SchoofDivisionWeightedEntryCore.tagged_bound
+#print axioms Cryptopals.SchoofDivisionWeightedEntryCore.free_total
+#print axioms Cryptopals.SchoofDivisionWeightedEntryCore.free_bound
