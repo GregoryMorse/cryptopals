@@ -1,0 +1,16 @@
+import SchoofPreparedInitializationWork
+
+#print axioms Cryptopals.SchoofPreparedInitializationWork.same_iff
+#print axioms Cryptopals.SchoofPreparedInitializationWork.comparison_cost_bound
+#print axioms Cryptopals.SchoofPreparedInitializationWork.fresh_correct
+#print axioms Cryptopals.SchoofPreparedInitializationWork.fresh_bounded
+#print axioms Cryptopals.SchoofPreparedInitializationWork.literal_bounds
+#print axioms Cryptopals.SchoofPreparedInitializationWork.eager_closed
+#print axioms Cryptopals.SchoofPreparedInitializationWork.eager_correct
+#print axioms Cryptopals.SchoofPreparedInitializationWork.execute_correct
+#print axioms Cryptopals.SchoofPreparedInitializationWork.execute_closed
+#print axioms Cryptopals.SchoofPreparedInitializationWork.stored_x_manual
+#print axioms Cryptopals.SchoofPreparedInitializationWork.stored_root_ready
+#print axioms Cryptopals.SchoofPreparedInitializationWork.eager_root_manual
+#print axioms Cryptopals.SchoofPreparedInitializationWork.eager_acceptance_iff
+#print axioms Cryptopals.SchoofPreparedInitializationWork.lazy_exact

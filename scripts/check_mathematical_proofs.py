@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofModulusConstructionWork",
+    "SchoofPreparedInitializationWork",
+    "SchoofSignedFrobeniusEntryWork",
+    "SchoofConstructedFrobeniusWork",
     "SchoofPreparationPrimitivesWork",
     "SchoofProjectionWork",
     "SchoofFrobeniusWork",
@@ -1561,8 +1565,18 @@ def main() -> None:
         "coordinate/state bounds and exact binary counts compose. At "
         "every quotient-modulus root, the actual images evaluate to the "
         "first and second Frobenius powers for the stored ordinate sign. "
-        "Initial monic-modulus/eager-value construction, full signed entry "
-        "guards and division-polynomial preparation, prime-selection and full-counter "
+        "One-time nonmonic modulus construction now computes the manual "
+        "leading inverse and proves both native normalization arrays equal, "
+        "with exact degree/root preservation and complete work for signed "
+        "input coefficients. Generated eager Python and lazy C# construction "
+        "derive the prepared-state contract. Python root acceptance is "
+        "exactly its polynomial square-root congruence; the C# constructor "
+        "stores the raw root without an invented check. Complete signed "
+        "entry covers even rejection and negative-odd X reads before inner "
+        "rejection, preserving state and charging every reached operation. "
+        "The complete construction-to-call cost and original-modulus image "
+        "theorems have no supplied prepared-state premise. Division-polynomial "
+        "memoization, prime-selection and full-counter "
         "bit-cost composition remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "

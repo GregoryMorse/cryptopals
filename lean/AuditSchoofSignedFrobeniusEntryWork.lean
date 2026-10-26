@@ -1,0 +1,13 @@
+import SchoofSignedFrobeniusEntryWork
+
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.even_exact
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.negative_odd_exact
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.accepted_exact
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.accepted_iff
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.x_read_state
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.rejected_state
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.natural_bits
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.rejected_cost_bound
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.cost_potential
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.state_correct
+#print axioms Cryptopals.SchoofSignedFrobeniusEntryWork.accepted_meaning
