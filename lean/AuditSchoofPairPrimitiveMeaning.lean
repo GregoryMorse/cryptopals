@@ -1,0 +1,10 @@
+import SchoofPairPrimitiveMeaning
+
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.negative_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.add_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.neg_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.sub_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.constant_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.scale_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.manual_norm_at
+#print axioms Cryptopals.SchoofPairPrimitiveMeaning.norm_at

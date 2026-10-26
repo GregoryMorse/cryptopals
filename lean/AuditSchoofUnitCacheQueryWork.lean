@@ -1,0 +1,7 @@
+import SchoofUnitCacheQueryWork
+
+#print axioms Cryptopals.SchoofUnitCacheQueryWork.zero_exact
+#print axioms Cryptopals.SchoofUnitCacheQueryWork.hit_exact
+#print axioms Cryptopals.SchoofUnitCacheQueryWork.erasure
+#print axioms Cryptopals.SchoofUnitCacheQueryWork.state_correct
+#print axioms Cryptopals.SchoofUnitCacheQueryWork.closed

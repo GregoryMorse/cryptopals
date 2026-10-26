@@ -1,0 +1,15 @@
+import SchoofCanonicalNegationWork
+
+#print axioms Cryptopals.SchoofCanonicalNegationWork.reduce_of_cells
+#print axioms Cryptopals.SchoofCanonicalNegationWork.normalize_of_cells
+#print axioms Cryptopals.SchoofCanonicalNegationWork.neg_zero_iff
+#print axioms Cryptopals.SchoofCanonicalNegationWork.python_trim
+#print axioms Cryptopals.SchoofCanonicalNegationWork.source_array
+#print axioms Cryptopals.SchoofCanonicalNegationWork.python_cells
+#print axioms Cryptopals.SchoofCanonicalNegationWork.python_eq_source
+#print axioms Cryptopals.SchoofCanonicalNegationWork.python_normalized
+#print axioms Cryptopals.SchoofCanonicalNegationWork.host_eq_source
+#print axioms Cryptopals.SchoofCanonicalNegationWork.host_length
+#print axioms Cryptopals.SchoofCanonicalNegationWork.host_normalized
+#print axioms Cryptopals.SchoofCanonicalNegationWork.host_bounded
+#print axioms Cryptopals.SchoofCanonicalNegationWork.cost_bound

@@ -1,0 +1,9 @@
+import SchoofUnitCacheLookupWork
+
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.equality_cost_bound
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.search_hit_iff
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.search_miss_iff
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.search_cost_bound
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.copy_cost_bound
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.zero_good
+#print axioms Cryptopals.SchoofUnitCacheLookupWork.zero_cost_bound

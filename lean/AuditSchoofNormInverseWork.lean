@@ -1,0 +1,9 @@
+import SchoofNormInverseWork
+
+#print axioms Cryptopals.SchoofNormInverseWork.generated_return_shape
+#print axioms Cryptopals.SchoofNormInverseWork.result_isSome_iff_unit
+#print axioms Cryptopals.SchoofNormInverseWork.result_none_iff
+#print axioms Cryptopals.SchoofNormInverseWork.returned_shape
+#print axioms Cryptopals.SchoofNormInverseWork.returned_bounded
+#print axioms Cryptopals.SchoofNormInverseWork.returned_certificate
+#print axioms Cryptopals.SchoofNormInverseWork.cost_bound
