@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofCandidateListWork",
+    "SchoofPointScalarWork",
+    "SchoofPointScanWork",
+    "SchoofPointTraceWork",
     "SchoofPointAdditionWork",
     "SchoofPointPythonAdditionWork",
     "SchoofPointHostWork",
@@ -1717,8 +1721,17 @@ def main() -> None:
         "infinity decision. Public reports derive canonical returned "
         "coordinates, field-operation meanings and each exact failed "
         "query without assuming successful inverses or point attempts. "
-        "This closes complete point branches only; scalar/candidate "
-        "loops and full prepared attempts remain A6d.2b.3-4. "
+        "A6d.2b.3 adds 33 endpoints for the complete nonnegative scalar "
+        "and candidate loops, manual match accumulation/reversal, exact "
+        "unique or ambiguous selection, and their composed trace report. "
+        "Tests, shifts and list work are charged in source order; the "
+        "scalar's final unused double is executed while the scan's last "
+        "unused addition is omitted. Earlier match work survives any "
+        "later split. Runtime/coordinate invariants, exact source-value "
+        "erasure, all prefix work and query growth compose without a "
+        "successful attempt premise. Actual integer field-mod-ell inputs "
+        "have the proved natural scalar domain. Prepared starting-point "
+        "and runtime derivation remains A6d.2b.4. "
         "Projective attempts, complete retries/counters/controllers and "
         "prime-selection bit-cost composition remain open. "
         "These remain "

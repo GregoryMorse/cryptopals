@@ -1,0 +1,10 @@
+import SchoofPointScalarWork
+
+#print axioms Cryptopals.SchoofPointScalarWork.charge_checked
+#print axioms Cryptopals.SchoofPointScalarWork.charge_report
+#print axioms Cryptopals.SchoofPointScalarWork.reference_step
+#print axioms Cryptopals.SchoofPointScalarWork.half_size
+#print axioms Cryptopals.SchoofPointScalarWork.budget_step
+#print axioms Cryptopals.SchoofPointScalarWork.loop_checked
+#print axioms Cryptopals.SchoofPointScalarWork.scale_checked
+#print axioms Cryptopals.SchoofPointScalarWork.scale_failed_query
