@@ -1,0 +1,8 @@
+import SchoofPreparedTraceBody
+
+#print axioms Cryptopals.SchoofPreparedTraceBody.remainder_fee_bound
+#print axioms Cryptopals.SchoofPreparedTraceBody.scan_checked
+#print axioms Cryptopals.SchoofPreparedTraceBody.body_checked
+#print axioms Cryptopals.SchoofPreparedTraceBody.budget_decomposition
+#print axioms Cryptopals.SchoofPreparedTraceBody.selected_unique_iff
+#print axioms Cryptopals.SchoofPreparedTraceBody.failed_query

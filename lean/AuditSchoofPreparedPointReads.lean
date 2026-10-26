@@ -1,0 +1,7 @@
+import SchoofPreparedPointReads
+
+#print axioms Cryptopals.SchoofPreparedPointReads.read_y_closed
+#print axioms Cryptopals.SchoofPreparedPointReads.read_y_potential
+#print axioms Cryptopals.SchoofPreparedPointReads.read_point_closed
+#print axioms Cryptopals.SchoofPreparedPointReads.read_point_potential
+#print axioms Cryptopals.SchoofPreparedPointReads.read_point_reference
