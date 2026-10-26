@@ -3,8 +3,8 @@
 **A6d.1a closes 56 exact endpoints in four modules** for native modular
 multiplication and cache-threaded polynomial powers. All four modules
 compile without diagnostics at **2,048 MiB**. The combined audit passes
-**4,843 exact endpoints** across **2,004 local modules**, with all
-**2,011 main source pins** current and standard axioms only. The source powers include
+**4,890 exact endpoints** across **2,012 local modules**, with all
+**2,019 main source pins** current and standard axioms only. The source powers include
 their final unused square; signed bases need no initial normalization.
 
 The [proof receipt](benchmarks/schoof-cached-power-work-proofs.json) records
@@ -14,9 +14,10 @@ records independent source traces and complete cost projections.
 
 **The parent A6d.1 preparation gate remains open.** A subsequent
 [96-endpoint component](SCHOOF_REFERENCE_PAIR_POWER_WORK.md) closes the
-reference/pair power routes, modular sums and the lazy cubic cache. Full
-Frobenius preparation/projection and division-polynomial memoization
-remain the next components. A6d.2 whole-counter composition
+reference/pair power routes, modular sums and the lazy cubic cache. The
+[47-endpoint Frobenius-call component](SCHOOF_FROBENIUS_WORK.md) now closes
+actual call/projection composition. One-time initialization, complete
+signed entry and division-polynomial memoization remain the next components. A6d.2 whole-counter composition
 and A6e selected-prime/degree bounds remain later gates. This component
 adds deterministic arithmetic theorems and no distribution assumption.
 
@@ -189,8 +190,10 @@ The parent A6d.1 exit is now divided precisely:
    source-order pair multiplication and powers, canonical arrays, exact
    counts, complete work and both ordinate signs (68 endpoints). See
    [the full proof/source map](SCHOOF_REFERENCE_PAIR_POWER_WORK.md).
-4. **A6d.1b.3 open:** actual Frobenius preparation, y-root projection,
-   constructor/property reads and complete preparation arithmetic costs.
+4. **A6d.1b.3a closed:** 47 endpoints for the actual Frobenius call,
+   projections, native reads, complete costs and actual image semantics.
+   **A6d.1b.3b open:** derive one-time modulus/eager-value initialization
+   and complete signed entry guards/costs; see [the exact map](SCHOOF_FROBENIUS_WORK.md).
 5. **A6d.1c open:** tagged and division-free division-polynomial recurrence
    work, all base-expression operand heights, coefficient-array degree
    bounds, manual inverse/division costs and complete memo lookup/insert/

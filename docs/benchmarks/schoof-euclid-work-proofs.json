@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T07:59:08.791619+00:00",
+  "recordedAtUtc": "2026-10-26T08:33:31.015995+00:00",
   "passed": true,
   "status": "A6c.2-complete-generated-polynomial-euclid-gcd-inverse-source-and-arithmetic-work",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4843,
-  "localDependencyModules": 2004,
+  "combinedMathematicalEndpoints": 4890,
+  "localDependencyModules": 2012,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -505,6 +505,10 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPreparationPrimitivesWork",
+        "SchoofProjectionWork",
+        "SchoofFrobeniusWork",
+        "SchoofFrobeniusWorkMeaning",
         "SchoofPairProductWork",
         "SchoofPairPowerWork",
         "SchoofPairPowerMeaning",
@@ -558,10 +562,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 551,
+      "theorems": 598,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "81ea7588278898597ebe0e4aabffa0ec9f37cd1bc9e88dd271a53143a10e75c5"
+      "querySourceSha256": "2171720838233a78948c0464c8b0b187b1e8e9bb8a8a5a97b168024bb75b3c9a"
     },
     {
       "name": "NumericalLll",
@@ -3131,10 +3135,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "74187258413d413948dc691a960fcad86539453f4295e86c6684e00aa1f05d5e",
+    "lean/lakefile.toml": "f21ebe45f5f2f244aaea6ea4bed5b91d3f783794116835f3281b5b004f8a7503",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "efa011d44335adc29fbf4b87a44cc2cdf3e7379665e373154dd09f88e4dba1fd",
+    "scripts/check_mathematical_proofs.py": "ffde7dd59bd2b50310a67d1c9e059e6234c1e310f31ba466b04c32770b2a2ba3",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3213,7 +3217,15 @@
     "lean/AuditSchoofModularSumWork.lean": "7f13c38933e4279fe408c3af3654ec18287a9bc144f7d46509d8174dbdf62025",
     "lean/AuditSchoofCubicCacheWork.lean": "28301085a66b8cf40246e2698645fc07515b2e174c3a32c32381b631c4207085",
     "lean/AuditSchoofReferenceProductWork.lean": "1d39ac3b502169647773feb5e08009ae70110f24b274e2222b6e727634201f9c",
-    "lean/AuditSchoofReferencePowerWork.lean": "a5ddbd90fe00aa70540a38550433337e8e84bd9dac1cc8179d1ef9d8b6621774"
+    "lean/AuditSchoofReferencePowerWork.lean": "a5ddbd90fe00aa70540a38550433337e8e84bd9dac1cc8179d1ef9d8b6621774",
+    "lean/SchoofPreparationPrimitivesWork.lean": "cb232ab7a826b34d95a25835f0fef3fbe6a919546369e32cd4ff3a0dbde62d29",
+    "lean/AuditSchoofPreparationPrimitivesWork.lean": "43037c5ccb185ab444818a0925c398cd1822cd1f1f3026f06e451a8138d9ccd3",
+    "lean/SchoofProjectionWork.lean": "cb616625a419dc40060b340165a631cb5fba525619a123692d3614624793bb98",
+    "lean/AuditSchoofProjectionWork.lean": "7c446865f431f63cf0d5b1af5d899656e0f443c4fc9998d96e8e703d54bc206e",
+    "lean/SchoofFrobeniusWork.lean": "1a39ed9de854cb4a445c0c9597327aedc7038dcc6bb490b4684e47153f77ff01",
+    "lean/AuditSchoofFrobeniusWork.lean": "f7381b1f053764bcfdbdb3e09e6f59b2185a040febad115a249f7c34726e0dff",
+    "lean/SchoofFrobeniusWorkMeaning.lean": "32a0a9ee21f0042f380008482e36dbd323d469f8774b30e51fdf510554ae463d",
+    "lean/AuditSchoofFrobeniusWorkMeaning.lean": "f3534090329ffbca1378fc5c47416e04c68e526b1512447a0f0e8ab649b84356"
   },
   "computedSourceTrace": true,
   "sharpNonincreasingOppositeRemainderLengthPotential": true,
@@ -3243,7 +3255,7 @@
     "A6d.2",
     "A6e"
   ],
-  "scope": "Pure deterministic polynomial arithmetic over prime fields with canonical low-first arrays. Plain gcd covers zero inputs; modular inverse uses a nonconstant canonical modulus, including nonmonic moduli, and any canonical value. A generated terminating execution computes each manual inverse, quotient, coefficient update and terminal state, then proves its source trace, exact gcd and sharp nonincreasing opposite-remainder coefficient potential. Every reached array and the final discarded coefficient have derived length/canonical bounds. Source negation, padded addition, guarded Karatsuba, divisions, manual scalar inverses and both final literal checks compose into complete state-dependent arithmetic costs and explicit uniform budgets. The generated singleton test is equivalent to a unit gcd; both guards pass on unit inputs, nonunits reject, and every returned array has a polynomial inverse certificate. The plain-gcd projection charges only its actual divisions and monic normalization and equals the existing source result. Comparison projection conservatively includes complete arrays. Original native functions and exact C# slices agree with instrumented copies and independent models on all recorded primitive calls and complete states. Built-in inverse occurs only as a finite reference check. These are conservative combined-bit arithmetic bounds, not compiler, allocation, wall-time or optimal whole-counter complexity claims. Cached Newton, preparation, controller and selected-prime cost composition remain. No protocol, distribution or recovery claim. A6c.3a subsequently closes the canonical native Newton cache engine, complete step/request/session work and actual fast-remainder correctness in 84 endpoints. The original component flags retain their scope; complete fast-wrapper, verification and dispatch cost composition remains A6c.3b. A6c.3b subsequently closes raw subtraction, complete fast-call/verifier costs and actual degree-96 dispatch in 42 endpoints, completing the 126-endpoint A6c.3 per-call gate. The original component flags retain their scope. Whole-counter and prime-selection costs remain open. A6d.1a subsequently closes signed cached modular products and polynomial powers, exact source/cache semantics, binary counts and complete exponent/product/reduction work in 56 endpoints. The original component flags retain their scope. A6d.1b-c reference/pair powers, Frobenius/projection and division-polynomial preparation, then whole-counter and prime-search costs, remain open. A6d.1b.1-2 subsequently close 96 endpoints for nonmonic reference powers, exact modular sums, cubic lazy caching, pair powers, both valid signs and complete arithmetic costs. Original flags retain their component scope. Actual Frobenius/projection and division-polynomial memoization remain open.",
+  "scope": "Pure deterministic polynomial arithmetic over prime fields with canonical low-first arrays. Plain gcd covers zero inputs; modular inverse uses a nonconstant canonical modulus, including nonmonic moduli, and any canonical value. A generated terminating execution computes each manual inverse, quotient, coefficient update and terminal state, then proves its source trace, exact gcd and sharp nonincreasing opposite-remainder coefficient potential. Every reached array and the final discarded coefficient have derived length/canonical bounds. Source negation, padded addition, guarded Karatsuba, divisions, manual scalar inverses and both final literal checks compose into complete state-dependent arithmetic costs and explicit uniform budgets. The generated singleton test is equivalent to a unit gcd; both guards pass on unit inputs, nonunits reject, and every returned array has a polynomial inverse certificate. The plain-gcd projection charges only its actual divisions and monic normalization and equals the existing source result. Comparison projection conservatively includes complete arrays. Original native functions and exact C# slices agree with instrumented copies and independent models on all recorded primitive calls and complete states. Built-in inverse occurs only as a finite reference check. These are conservative combined-bit arithmetic bounds, not compiler, allocation, wall-time or optimal whole-counter complexity claims. Cached Newton, preparation, controller and selected-prime cost composition remain. No protocol, distribution or recovery claim. A6c.3a subsequently closes the canonical native Newton cache engine, complete step/request/session work and actual fast-remainder correctness in 84 endpoints. The original component flags retain their scope; complete fast-wrapper, verification and dispatch cost composition remains A6c.3b. A6c.3b subsequently closes raw subtraction, complete fast-call/verifier costs and actual degree-96 dispatch in 42 endpoints, completing the 126-endpoint A6c.3 per-call gate. The original component flags retain their scope. Whole-counter and prime-selection costs remain open. A6d.1a subsequently closes signed cached modular products and polynomial powers, exact source/cache semantics, binary counts and complete exponent/product/reduction work in 56 endpoints. The original component flags retain their scope. A6d.1b-c reference/pair powers, Frobenius/projection and division-polynomial preparation, then whole-counter and prime-search costs, remain open. A6d.1b.1-2 subsequently close 96 endpoints for nonmonic reference powers, exact modular sums, cubic lazy caching, pair powers, both valid signs and complete arithmetic costs. Original flags retain their component scope. Actual Frobenius/projection and division-polynomial memoization remain open. A6d.1b.3a subsequently closes 47 endpoints for actual Frobenius/projection calls, native property reads, complete work, all returned coordinate/state bounds and actual image semantics. Original flags retain their component scope. Initial monic-modulus/eager-value/root-validation construction and complete signed entry guards/costs remain open in A6d.1b.3b.",
   "subsequentNewtonCacheEngineClosed": true,
   "subsequentNewtonCacheProofReceipt": "schoof-newton-cache-work-proofs.json",
   "subsequentFastReducerCompositionClosed": true,
@@ -3262,5 +3274,7 @@
     ]
   },
   "subsequentReferencePairPowerComponentClosed": true,
-  "subsequentReferencePairPowerProofReceipt": "schoof-reference-pair-power-work-proofs.json"
+  "subsequentReferencePairPowerProofReceipt": "schoof-reference-pair-power-work-proofs.json",
+  "subsequentActualFrobeniusCallComponentClosed": true,
+  "subsequentActualFrobeniusCallProofReceipt": "schoof-frobenius-work-proofs.json"
 }

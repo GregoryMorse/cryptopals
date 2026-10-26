@@ -2,10 +2,12 @@
 
 A6d.1b.1 and A6d.1b.2 close **96 endpoints in eight modules**, all directly
 compiled without diagnostics at **2,048 MiB**. The combined audit passes
-**4,843 exact endpoints** across **2,004 local modules**, with all
-**2,011 main source pins** current and standard axioms only. These are deterministic
-arithmetic results. The parent preparation gate stays open for actual
-Frobenius/projection composition and division-polynomial memoization.
+**4,890 exact endpoints** across **2,012 local modules**, with all
+**2,019 main source pins** current and standard axioms only. These are deterministic
+arithmetic results. The subsequent [Frobenius-call component](SCHOOF_FROBENIUS_WORK.md)
+closes actual call/projection composition in 47 endpoints. The parent
+preparation gate stays open for initialization, signed entry and division-
+polynomial memoization.
 
 The [proof receipt](benchmarks/schoof-reference-pair-power-work-proofs.json)
 records exact names, direct compilations and the combined standard-axiom
@@ -157,11 +159,12 @@ exponents. These checks supplement the universal Lean theorems.
 
 The next ordered mathematical exits are:
 
-1. **A6d.1b.3:** actual Frobenius preparation: four polynomial powers,
-   the additional product, both projections, stored y-sign handling,
-   Python's eager values and C#'s literal X/F/root property reads, and all
-   initialization/domain/arithmetic costs. Existing abstract semantic
-   proofs alone do not establish this complete cost composition.
+1. **A6d.1b.3a closed:** 47 endpoints compose the actual Frobenius call,
+   four powers, product, projections, native reads, complete costs and
+   both returned image semantics. See [the exact map](SCHOOF_FROBENIUS_WORK.md).
+   **A6d.1b.3b remains:** derive one-time modulus/eager-value initialization
+   and complete signed entry rejection/costs, discharging the explicit
+   prepared-state entry contract.
 2. **A6d.1c:** both division-polynomial recurrences, operand heights,
    polynomial degrees, manual divisions/inverses, and every memo
    lookup/insert/hit/first evaluation over the selected indices.

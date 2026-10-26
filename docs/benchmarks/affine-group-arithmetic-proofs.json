@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T07:59:08.791619+00:00",
+  "recordedAtUtc": "2026-10-26T08:33:31.015995+00:00",
   "passed": true,
   "status": "M13-mathematical-endpoint-closed",
   "theorems": 83,
@@ -101,8 +101,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 4843,
-  "localDependencyModules": 2004,
+  "combinedMathematicalEndpoints": 4890,
+  "localDependencyModules": 2012,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -515,6 +515,10 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPreparationPrimitivesWork",
+        "SchoofProjectionWork",
+        "SchoofFrobeniusWork",
+        "SchoofFrobeniusWorkMeaning",
         "SchoofPairProductWork",
         "SchoofPairPowerWork",
         "SchoofPairPowerMeaning",
@@ -568,10 +572,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 551,
+      "theorems": 598,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "81ea7588278898597ebe0e4aabffa0ec9f37cd1bc9e88dd271a53143a10e75c5"
+      "querySourceSha256": "2171720838233a78948c0464c8b0b187b1e8e9bb8a8a5a97b168024bb75b3c9a"
     },
     {
       "name": "NumericalLll",
@@ -2256,10 +2260,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "74187258413d413948dc691a960fcad86539453f4295e86c6684e00aa1f05d5e",
+    "lean/lakefile.toml": "f21ebe45f5f2f244aaea6ea4bed5b91d3f783794116835f3281b5b004f8a7503",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "efa011d44335adc29fbf4b87a44cc2cdf3e7379665e373154dd09f88e4dba1fd",
+    "scripts/check_mathematical_proofs.py": "ffde7dd59bd2b50310a67d1c9e059e6234c1e310f31ba466b04c32770b2a2ba3",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3289,7 +3293,15 @@
     "lean/AuditSchoofModularSumWork.lean": "7f13c38933e4279fe408c3af3654ec18287a9bc144f7d46509d8174dbdf62025",
     "lean/AuditSchoofCubicCacheWork.lean": "28301085a66b8cf40246e2698645fc07515b2e174c3a32c32381b631c4207085",
     "lean/AuditSchoofReferenceProductWork.lean": "1d39ac3b502169647773feb5e08009ae70110f24b274e2222b6e727634201f9c",
-    "lean/AuditSchoofReferencePowerWork.lean": "a5ddbd90fe00aa70540a38550433337e8e84bd9dac1cc8179d1ef9d8b6621774"
+    "lean/AuditSchoofReferencePowerWork.lean": "a5ddbd90fe00aa70540a38550433337e8e84bd9dac1cc8179d1ef9d8b6621774",
+    "lean/SchoofPreparationPrimitivesWork.lean": "cb232ab7a826b34d95a25835f0fef3fbe6a919546369e32cd4ff3a0dbde62d29",
+    "lean/AuditSchoofPreparationPrimitivesWork.lean": "43037c5ccb185ab444818a0925c398cd1822cd1f1f3026f06e451a8138d9ccd3",
+    "lean/SchoofProjectionWork.lean": "cb616625a419dc40060b340165a631cb5fba525619a123692d3614624793bb98",
+    "lean/AuditSchoofProjectionWork.lean": "7c446865f431f63cf0d5b1af5d899656e0f443c4fc9998d96e8e703d54bc206e",
+    "lean/SchoofFrobeniusWork.lean": "1a39ed9de854cb4a445c0c9597327aedc7038dcc6bb490b4684e47153f77ff01",
+    "lean/AuditSchoofFrobeniusWork.lean": "f7381b1f053764bcfdbdb3e09e6f59b2185a040febad115a249f7c34726e0dff",
+    "lean/SchoofFrobeniusWorkMeaning.lean": "32a0a9ee21f0042f380008482e36dbd323d469f8774b30e51fdf510554ae463d",
+    "lean/AuditSchoofFrobeniusWorkMeaning.lean": "f3534090329ffbca1378fc5c47416e04c68e526b1512447a0f0e8ab649b84356"
   },
   "scope": "Follow-on pure affine group arithmetic extracted from mixed row 35. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. Handwritten extended Euclid succeeds exactly on nonzero prime-field denominators and rejects zero; signed normalization and all branch denominator premises are proved. The complete manual addition returns the exact group sum, with closure and group laws. The unfuelled right-to-left binary scalar loop is exact on natural and signed scalars, zero and infinity, preserving valid reached accumulators/addends. Actual instrumented execution includes the final doubling, takes exactly scalar.size rounds and at most 2*scalar.size group-addition calls. Canonical integer coordinates are injective and explicit modular expressions, source keys and normalized C# remainder agree with field arithmetic. The actual canonical membership guard on a nonsingular prime-field curve supplies the necessary point without an extra success certificate. Complete addition and signed scalar programs return accepted canonical outputs for every accepted input. The operation model counts group calls, not Euclidean bit work, native wall time or allocation. Software library/compiler/ABI and literal AST verification, historical P-256 point formulas, SHA/fault predicates, protocols and distributions are not claimed."
 }
