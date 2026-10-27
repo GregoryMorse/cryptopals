@@ -172,9 +172,12 @@ and a partial-tree cost theorem are closed. **A6d.2c.3b closes another 75
 endpoints:** the actual recursive evaluator derives those local laws and
 its own finite execution tree, complete work over computed visited budgets,
 child domain/coverage preservation and exact trace/source-reference result.
-The remaining retry exit is the common arithmetic envelope, once-only
-first-entry composition and native full retry checks (**A6d.2c.3c**).
-See [the exact proof and next-step map](SCHOOF_GENERATED_RETRY_WORK.md).
+**A6d.2c.3c.1–2 close another 58 mathematical endpoints:** a derived common
+descendant envelope across reducer dispatch, both split kinds/signs and
+global inherited-root width; once-only prechecks, raw construction and
+initialization; exact first-entry trace correctness. See
+[the new proof map](SCHOOF_UNIFORM_RETRY_WORK.md). Full native arithmetic
+retry validation remains **A6d.2c.3c.3**. The parent retry gate stays open.
 No full retry/counter/controller cost closure is inferred from this substep.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and

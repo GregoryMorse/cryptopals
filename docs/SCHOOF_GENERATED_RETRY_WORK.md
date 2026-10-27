@@ -7,10 +7,10 @@ was an explicit premise of the earlier
 is bounded by the sum of its computed visited-node budgets, and its answer
 equals the established source retry result on the genuine geometric domain.
 
-**A6d.2c.3c remains open:** derive a common descendant arithmetic envelope,
-compose the once-only prechecks/first attempt without repeating them, and
-check full native retry traces. The full retry/counter/SEA bit-cost gates
-are not closed by this component.
+**Subsequent A6d.2c.3c.1–2 is closed in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md):**
+the common descendant envelope and once-only raw first-entry cost and exact
+trace correctness are derived. Full native arithmetic retry validation
+A6d.2c.3c.3 and the wider counter/SEA bit-cost gates remain open.
 
 | Source / audit | Endpoints | Derived result |
 | --- | ---: | --- |
@@ -89,7 +89,9 @@ reference-comparison theorem additionally retains the established
 reference's global cubic Bezout certificate. No cryptographic distribution
 or recovery-probability hypothesis is introduced here.
 
-## Remaining exit A6d.2c.3c
+## Original exit A6d.2c.3c and subsequent status
+
+Items 1–2 below are now closed by [the 58-endpoint composition](SCHOOF_UNIFORM_RETRY_WORK.md). Item 3 remains open.
 
 1. Bound every computed descendant budget by a justified common expression
    in the original height, global raw input width, original degree and

@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofRetryBudgetShape",
+    "SchoofFiniteBudgetCap",
+    "SchoofRetryUniformBudget",
+    "SchoofInitialRetryStep",
+    "SchoofRetryResumeWork",
+    "SchoofInitialRetryWork",
+    "SchoofInitializedRetryWork",
+    "SchoofRawRetryWork",
+    "SchoofInitialRetryCorrectness",
     "SchoofGeneratedRetryWork",
     "SchoofRetainedLeafCorrectness",
     "SchoofGeneratedRetryCorrectness",
@@ -1879,9 +1888,18 @@ def main() -> None:
         "agreement have explicit bit-length/control prices. Retained leaf "
         "geometry gives unique exact trace recovery; the actual recursive "
         "answer equals either established source backend under the stated "
-        "mathematical torsion/Frobenius premises. A6d.2c.3c remains open: "
-        "derive the common arithmetic envelope, compose once-only first "
-        "entry and validate complete native retries. No full retry, counter "
+        "mathematical torsion/Frobenius premises. A6d.2c.3c.1-2 add 58 "
+        "endpoints deriving a common arithmetic envelope across degree/host "
+        "shapes, including the degree-96 dispatch switch, both split kinds, "
+        "signs, constructors and inherited-root width. A finite maximum "
+        "introduces no extra degree factor and leaves no supplied descendant "
+        "cost bound. The once-only first checks/trace consume their exact "
+        "reached state and splice computed children into the source-order "
+        "controller. Raw normalization and initialization are paid once, "
+        "all stopped/abandoned state remains charged, and geometric exact "
+        "trace correctness extends through that initial entry. The remaining "
+        "retry gate A6d.2c.3c.3 is full native arithmetic retry validation. "
+        "No full retry, counter "
         "or SEA bit-cost closure is claimed. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "

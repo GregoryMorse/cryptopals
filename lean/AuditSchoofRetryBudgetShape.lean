@@ -1,0 +1,18 @@
+import SchoofRetryBudgetShape
+
+#print axioms Cryptopals.SchoofRetryBudgetShape.operation_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.schedule_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.double_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.csharp_add_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.python_add_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.host_add_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.equality_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.scalar_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.scan_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.body_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.read_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.visit_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.initialization_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.prefix_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.coefficient_congr
+#print axioms Cryptopals.SchoofRetryBudgetShape.signs_congr

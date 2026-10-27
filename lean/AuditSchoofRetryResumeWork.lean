@@ -1,0 +1,5 @@
+import SchoofRetryResumeWork
+
+#print axioms Cryptopals.SchoofRetryResumeWork.branch_work
+#print axioms Cryptopals.SchoofRetryResumeWork.answer_equation
+#print axioms Cryptopals.SchoofRetryResumeWork.complete_cost

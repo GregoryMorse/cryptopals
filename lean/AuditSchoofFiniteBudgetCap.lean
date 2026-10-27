@@ -1,0 +1,10 @@
+import SchoofFiniteBudgetCap
+
+#print axioms Cryptopals.SchoofFiniteBudgetCap.pricing_positive
+#print axioms Cryptopals.SchoofFiniteBudgetCap.pricing_bounded
+#print axioms Cryptopals.SchoofFiniteBudgetCap.pricing_exact
+#print axioms Cryptopals.SchoofFiniteBudgetCap.template_length
+#print axioms Cryptopals.SchoofFiniteBudgetCap.template_matches
+#print axioms Cryptopals.SchoofFiniteBudgetCap.member_bound
+#print axioms Cryptopals.SchoofFiniteBudgetCap.context_bound
+#print axioms Cryptopals.SchoofFiniteBudgetCap.cap_le
