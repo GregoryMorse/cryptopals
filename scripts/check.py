@@ -41,6 +41,7 @@ def main():
     run([python(), "scripts/check_timing32_blocks.py"], env=env)
     run([python(), "scripts/check_timing32_shuffle.py"], env=env)
     run([python(), "scripts/check_schoof_retry_work.py"], env=env)
+    run([python(), "scripts/check_schoof_integer_work.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

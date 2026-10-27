@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofCrtInverseWork",
+    "SchoofCrtStepWork",
+    "SchoofCrtLoopWork",
+    "SchoofCrtRecoveryWork",
+    "ManualSquareRootBitWork",
     "SchoofRetryBudgetShape",
     "SchoofFiniteBudgetCap",
     "SchoofRetryUniformBudget",
@@ -1900,7 +1905,16 @@ def main() -> None:
         "trace correctness extends through that initial entry. Complete native "
         "retry validation is recorded separately in "
         "schoof-retry-work-checks.json; this theorem-only audit does not "
-        "assert native compiler/ABI correctness. Whole classical counter, "
+        "assert native compiler/ABI correctness. A6d.2d.1 adds 43 endpoints "
+        "for arbitrary accumulated-input manual inverse costs, every CRT "
+        "temporary, generated residue-list success/rejection costs and "
+        "exact computed-inverse source erasure. Range-checked costs depend "
+        "only on the actual modulus list. Width rejection, signed centering "
+        "and final interval checks compose through exact recovery. Manual "
+        "integer Newton work is cubic in input bit size for both source "
+        "starts, including shifted initialization and the stopping round. "
+        "No externally supplied inverse or per-step cost is required. "
+        "Whole classical counter, "
         "SEA controller and parameter/asymptotic cost exits remain open. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "

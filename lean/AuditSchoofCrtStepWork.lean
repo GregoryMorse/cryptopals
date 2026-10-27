@@ -1,0 +1,12 @@
+import SchoofCrtStepWork
+
+#print axioms Cryptopals.SchoofCrtStepWork.charge_bound
+#print axioms Cryptopals.SchoofCrtStepWork.product_bits
+#print axioms Cryptopals.SchoofCrtStepWork.signed_product_bits
+#print axioms Cryptopals.SchoofCrtStepWork.natural_difference_bits
+#print axioms Cryptopals.SchoofCrtStepWork.canonical_bits
+#print axioms Cryptopals.SchoofCrtStepWork.quotient_canonical
+#print axioms Cryptopals.SchoofCrtStepWork.numerator_canonical
+#print axioms Cryptopals.SchoofCrtStepWork.step_eq_numerator
+#print axioms Cryptopals.SchoofCrtStepWork.intermediate_bounds
+#print axioms Cryptopals.SchoofCrtStepWork.arithmetic_cost_bound

@@ -1,10 +1,17 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-27).** The current-source
+**Previous aggregate mathematical checkpoint (2026-10-27).** The current-source
 audit passes **5,896 exact endpoints** across **2,281 local source/audit
 modules**, with all **2,288 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
+
+**A6d.2d.1 adds 43 checked integer endpoints.** Computed CRT success/
+rejection, arbitrary accumulated inverse inputs, signed recovery and both
+square-root starts now have complete local bit-work proofs. All five
+modules compile with zero diagnostics at 2048 MiB. The 703-case native
+integer matrix passes per host; the fresh aggregate audit is pending.
+[Exact scope and next mathematical obligations](SCHOOF_CRT_INTEGER_WORK.md).
 
 **Complete retry gate A6d.2c is closed.** The generated/uniform/first-entry
 Lean proofs now have [full source arithmetic validation](SCHOOF_RETRY_VALIDATION.md):

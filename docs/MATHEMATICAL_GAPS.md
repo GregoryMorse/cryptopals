@@ -35,6 +35,15 @@ See [the complete 17-module proof map](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 This includes original signed inputs, rejected calls, computed preparation,
 all miss/hit work, fresh Python calls and actual retained C# public sessions.
 
+**A6d.2d.1 integer postprocessing is closed in 43 endpoints.** The
+[computed CRT/root proof map](SCHOOF_CRT_INTEGER_WORK.md) covers arbitrary
+accumulated inverse inputs, all CRT temporaries, generated success/rejection
+costs, exact computed-inverse recovery and both manual square-root starts.
+The native integer matrix passes 703 cases per host. Next is A6d.2d.2
+two-torsion/input-check arithmetic, then A6d.2d.3 complete supplied-list
+preparation/residue and outer-loop composition. The parent counter gate
+remains open.
+
 The remaining cost work has **four proof exits**, each specified in
 [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They are deterministic algebra, number theory and arithmetic complexity;

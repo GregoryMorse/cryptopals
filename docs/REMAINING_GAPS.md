@@ -188,6 +188,10 @@ Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NO
 Four remaining arithmetic/complexity exits cover classical counter/CRT
 composition, SEA controller/fallback composition, actual prime/degree
 parameters and the supported asymptotic.
+A6d.2d.1 now closes 43 CRT/inverse/centering/root endpoints, with
+703 native integer cases per host. The parent counter gate remains open:
+next are A6d.2d.2 two-torsion/input guards and A6d.2d.3 complete supplied-list
+composition. See [the precise integer proof map](SCHOOF_CRT_INTEGER_WORK.md).
 Their exact gates are in [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They do not reopen the proved curve-cardinality correctness theorem.
 A3c.2b also closes the complete computed-domain scalar group theorem and

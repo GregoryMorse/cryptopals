@@ -1,0 +1,14 @@
+import ManualSquareRootBitWork
+
+#print axioms Cryptopals.ManualSquareRootBitWork.generated_operand_bounds
+#print axioms Cryptopals.ManualSquareRootBitWork.round_cost_bound
+#print axioms Cryptopals.ManualSquareRootBitWork.cost_by_iterations
+#print axioms Cryptopals.ManualSquareRootBitWork.logarithm_bits
+#print axioms Cryptopals.ManualSquareRootBitWork.iterate_bit_cost
+#print axioms Cryptopals.ManualSquareRootBitWork.shifted_start_bits
+#print axioms Cryptopals.ManualSquareRootBitWork.shifted_start_upper
+#print axioms Cryptopals.ManualSquareRootBitWork.shifted_exact
+#print axioms Cryptopals.ManualSquareRootBitWork.manual_entry_cost
+#print axioms Cryptopals.ManualSquareRootBitWork.shifted_entry_cost
+#print axioms Cryptopals.ManualSquareRootBitWork.division_charge_monotone
+#print axioms Cryptopals.ManualSquareRootBitWork.shifted_complete_entry_cost
