@@ -1127,6 +1127,26 @@ def coverage(rows):
     )
 
 
+def publish_receipt(destination, record):
+    """Keep unchanged evidence byte-stable across routine verification runs."""
+    if destination.exists():
+        previous = json.loads(destination.read_text(encoding="utf8"))
+        previous_data = {
+            key: value for key, value in previous.items() if key != "recordedAtUtc"
+        }
+        current_data = {
+            key: value for key, value in record.items() if key != "recordedAtUtc"
+        }
+        if previous_data == current_data:
+            return True
+    temporary = destination.with_suffix(".json.tmp")
+    temporary.write_text(
+        json.dumps(record, indent=2) + "\n", encoding="utf8", newline="\n"
+    )
+    temporary.replace(destination)
+    return False
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int)
@@ -1182,6 +1202,7 @@ def main():
         for name, pin in pins.items()
     )
     summary = {host: coverage(values) for host, values in rows.items() if values}
+    receipt_unchanged = False
     if not args.limit and not args.label and not args.python_only:
         for host, value in summary.items():
             assert value["calls"] == len(list(cases())) == 62
@@ -1231,11 +1252,18 @@ def main():
             workScope="Reused independent manual polynomial, point, scan and split reports start from actual retained state. Every local action and constructor satisfies the derived numeric envelope, all created/visited nodes satisfy the degree/sign bound, and total reached work plus every final/waiting/abandoned potential satisfies the once-only raw-entry bound. Global derivative checks and each constructor occur once. Prices are mathematical bit/control work, not compiler or wall-clock costs.",
             scope="Complete source-order deterministic mathematical retry composition, both hosts, original/instrumented equality and every arithmetic event/state checked against manual reports. Includes repeated splits, all three split branches, both ordinate signs, waiting siblings, stopped right branches, disagreeing answers, earlier matches before failure, fresh child unit caches, long inherited roots and degree-95/96/97 dispatch. Geometric finite-field cases additionally match independently enumerated curve cardinalities. The full A6d.2c retry gate is closed for the documented domain. Whole classical/SEA counter composition and parameter/asymptotic bounds remain open; no protocol or cryptographic distribution claim.",
         )
-        (ROOT / "docs/benchmarks/schoof-retry-work-checks.json").write_text(
-            json.dumps(record, indent=2) + "\n", encoding="utf8"
+        receipt_unchanged = publish_receipt(
+            ROOT / "docs/benchmarks/schoof-retry-work-checks.json", record
         )
     print(
-        json.dumps(dict(fixtures=len(fixtures), coverage=summary, native=len(native)))
+        json.dumps(
+            dict(
+                fixtures=len(fixtures),
+                coverage=summary,
+                native=len(native),
+                receiptUnchanged=receipt_unchanged,
+            )
+        )
     )
 
 
