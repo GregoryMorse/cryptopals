@@ -30,10 +30,15 @@ matrix passes 438 calls per host, with exact ordered arithmetic traces.
 **A6d.2e.1b now closes another 96 endpoints** for complete generated
 power/inverse loop costs, reached bounds, exact counts, guard rejection
 and formal power/two-sided inverse semantics. Its native matrix passes
-548 calls per host. Next is **A6d.2e.1c** division/validation, before eta
-extraction, Elkies, Atkin and full controller costs. See
-[the loop proof map](SEA_SERIES_LOOP_WORK.md).
-See [the exact series proof map](SEA_SERIES_ARITHMETIC_WORK.md).
+548 calls per host. **A6d.2e.1c now closes 73 further endpoints** for
+exact signed/manual modular division, actual unreduced intermediates,
+complete rejection work and eager modulus/denominator validation. Its
+native matrix passes 719 boundary calls per host. This closes the
+series-ring gate A6d.2e.1. Next is **A6d.2e.2** eta generation/extraction,
+then Elkies, Atkin and full controller costs. See
+[the division proof map](SEA_SERIES_DIVISION_WORK.md). The earlier
+[loop](SEA_SERIES_LOOP_WORK.md) and
+[series-arithmetic](SEA_SERIES_ARITHMETIC_WORK.md) maps describe its foundations.
 
 The
 [mathematical subtask and delegation map](MATHEMATICAL_GAPS.md) separates

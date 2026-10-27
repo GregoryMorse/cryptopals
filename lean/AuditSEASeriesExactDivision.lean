@@ -1,0 +1,13 @@
+import SEASeriesExactDivision
+
+#print axioms Cryptopals.SEASeriesExactDivision.remainder_zero_iff
+#print axioms Cryptopals.SEASeriesExactDivision.quotient_exact
+#print axioms Cryptopals.SEASeriesExactDivision.compute_eq_some_iff
+#print axioms Cryptopals.SEASeriesExactDivision.rejected_iff
+#print axioms Cryptopals.SEASeriesExactDivision.host_agreement
+#print axioms Cryptopals.SEASeriesExactDivision.returned_product
+#print axioms Cryptopals.SEASeriesExactDivision.quotient_bits
+#print axioms Cryptopals.SEASeriesExactDivision.remainder_bits
+#print axioms Cryptopals.SEASeriesExactDivision.returned_bits
+#print axioms Cryptopals.SEASeriesExactDivision.complete_cost
+#print axioms Cryptopals.SEASeriesExactDivision.zero_accepted

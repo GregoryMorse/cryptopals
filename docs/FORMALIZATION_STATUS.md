@@ -1,10 +1,20 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-27).** The current-source
+**Previous aggregate mathematical checkpoint (2026-10-27).** The full
 audit passes **6,289 exact endpoints** across **2,507 local source/audit
 modules**, with all **2,514 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
+
+**A6d.2e.1c adds 73 division/validation endpoints.** Seven modules
+compile at 2048 MiB with zero diagnostics. Exact signed division, both
+manual Euclidean starts, unreduced signed coefficients/products, complete
+accepted/rejected costs and eager signed-modulus/denominator validation
+compose. Integer/modular answers are compatible, including composite
+coefficient rings. The 719-call native matrix per host checks ordered
+states/operands and independent references. The series-ring gate A6d.2e.1
+is closed; next is A6d.2e.2 eta generation/extraction. The new aggregate
+audit is pending. See [the division proof map](SEA_SERIES_DIVISION_WORK.md).
 
 **A6d.2e.1b adds 96 loop endpoints.** Eight modules compile at 2048 MiB
 with zero diagnostics. Complete power/guarded-inverse costs, derived
@@ -12,7 +22,7 @@ reached states, exact counts and actual formal power/two-sided inverse
 semantics compose. The 548-call native matrix per host agrees on ordered
 operands, guard rejection and original-input budgets. Eleven audit-
 configuration tests and owned Python lint/format pass. The fresh aggregate
-axiom audit passes. Next is A6d.2e.1c division and validation. See
+axiom audit passes. The subsequent division/validation gate is now closed. See
 [the loop proof map](SEA_SERIES_LOOP_WORK.md).
 
 **A6d.2e.1a adds 71 series-arithmetic endpoints.** Four modules

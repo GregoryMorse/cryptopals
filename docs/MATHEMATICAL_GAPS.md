@@ -38,8 +38,15 @@ power/inverse loops, exact counts, derived reached states and actual
 formal power/two-sided inverse semantics. All eight modules compile at
 2048 MiB with zero diagnostics. The native matrix passes 548 calls per
 host. See [the exact loop scope](SEA_SERIES_LOOP_WORK.md).
-Next **A6d.2e.1c** covers division and denominator/series validation.
-The parent series/SEA coefficient-cost gates remain open.
+**A6d.2e.1c now closes 73 division/validation endpoints**. Exact signed
+division, both manual Euclidean starts, unreduced coefficients/products,
+unit/inexact rejection and every eager denominator attempt have derived
+correctness, heights and complete cost. All seven modules compile at
+2048 MiB with zero diagnostics; 719 native boundary calls per host pass.
+See [the division proof map](SEA_SERIES_DIVISION_WORK.md). This closes
+the series-ring gate **A6d.2e.1**. Next **A6d.2e.2** covers actual eta
+generation/extraction, including both Newton orders and integer heights.
+The parent complete SEA coefficient-cost gate remains open.
 
 **A6d.1 preparation is closed.** The earlier preparation components,
 85 memo scheduling/value-bound endpoints, 94 local arithmetic endpoints,

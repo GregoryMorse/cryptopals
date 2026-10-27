@@ -1,0 +1,14 @@
+import SEASeriesDenominatorValidation
+
+#print axioms Cryptopals.SEASeriesDenominatorValidation.accepted_iff
+#print axioms Cryptopals.SEASeriesDenominatorValidation.checks_bound
+#print axioms Cryptopals.SEASeriesDenominatorValidation.accepted_checks
+#print axioms Cryptopals.SEASeriesDenominatorValidation.complete_cost
+#print axioms Cryptopals.SEASeriesDenominatorValidation.first_failure
+#print axioms Cryptopals.SEASeriesDenominatorValidation.range_member
+#print axioms Cryptopals.SEASeriesDenominatorValidation.validation_accepted_iff
+#print axioms Cryptopals.SEASeriesDenominatorValidation.validation_complete_cost
+#print axioms Cryptopals.SEASeriesDenominatorValidation.validation_checks_bound
+#print axioms Cryptopals.SEASeriesDenominatorValidation.integer_validation
+#print axioms Cryptopals.SEASeriesDenominatorValidation.prime_validation
+#print axioms Cryptopals.SEASeriesDenominatorValidation.validation_failed_range

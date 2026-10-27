@@ -4,7 +4,8 @@
 actual binary-power and guarded unit-inverse loops now compose with the
 generated product/reduction reports. Their complete costs, reached states,
 operation counts and formal-series meanings are derived from original
-inputs. Denominator division remains the next series-ring obligation.
+inputs. [The subsequent division/validation work](SEA_SERIES_DIVISION_WORK.md)
+now closes the series-ring obligation; eta generation/extraction is next.
 
 The fresh aggregate audit passes **6,289 exact endpoints** across **2,507
 local source/audit modules**, with **2,514 main pins** current. All previous
@@ -109,9 +110,10 @@ The checker is integrated into `scripts/check.py` and runs offline.
 
 ## Remaining mathematical exits
 
-Next is **A6d.2e.1c**: integer exact division, both signed quotient/remainder
-routes, modular Euclid with the actual unreduced C# terminal coefficient,
-nonunit rejection and denominator/series validation. Eta generation and
-extraction, Elkies, Atkin and full SEA controller/fallback costs follow.
+**A6d.2e.1c is now closed** in [73 subsequent endpoints](SEA_SERIES_DIVISION_WORK.md):
+exact division, both signed quotient/remainder routes, actual unreduced
+modular Euclidean coefficients/products, nonunit rejection and all
+modulus/denominator validation. Next is **A6d.2e.2** eta generation and
+extraction, before Elkies, Atkin and full SEA controller/fallback costs.
 Actual prime/degree/modulus parameters and the supported asymptotic remain
 A6e.1–2. See [the ordered cost map](SCHOOF_COUNTER_COST_GAPS.md).

@@ -1,0 +1,12 @@
+import SEASeriesDivisionWork
+
+#print axioms Cryptopals.SEASeriesDivisionWork.integer_returned
+#print axioms Cryptopals.SEASeriesDivisionWork.modular_returned
+#print axioms Cryptopals.SEASeriesDivisionWork.complete_cost
+#print axioms Cryptopals.SEASeriesDivisionWork.output_bits
+#print axioms Cryptopals.SEASeriesDivisionWork.host_agreement
+#print axioms Cryptopals.SEASeriesDivisionWork.zero_accepted_iff
+#print axioms Cryptopals.SEASeriesDivisionWork.zero_rejected_iff
+#print axioms Cryptopals.SEASeriesDivisionWork.zero_no_other_value
+#print axioms Cryptopals.SEASeriesDivisionWork.budget_mono
+#print axioms Cryptopals.SEASeriesDivisionWork.integer_modular_compatible

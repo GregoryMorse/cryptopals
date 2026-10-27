@@ -1,0 +1,13 @@
+import SEASeriesEuclidStart
+
+#print axioms Cryptopals.SEASeriesEuclidStart.first_next_same
+#print axioms Cryptopals.SEASeriesEuclidStart.terminal_same
+#print axioms Cryptopals.SEASeriesEuclidStart.after_first_valid
+#print axioms Cryptopals.SEASeriesEuclidStart.reached_tail_valid
+#print axioms Cryptopals.SEASeriesEuclidStart.terminal_coefficient_bound
+#print axioms Cryptopals.SEASeriesEuclidStart.terminal_coefficient_bits
+#print axioms Cryptopals.SEASeriesEuclidStart.terminal_gcd
+#print axioms Cryptopals.SEASeriesEuclidStart.terminal_coefficient_law
+#print axioms Cryptopals.SEASeriesEuclidStart.first_step_cost
+#print axioms Cryptopals.SEASeriesEuclidStart.raw_complete_cost
+#print axioms Cryptopals.SEASeriesEuclidStart.raw_rounds_bound

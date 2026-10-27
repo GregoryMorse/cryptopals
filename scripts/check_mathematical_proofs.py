@@ -141,6 +141,13 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SEASeriesExactDivision",
+    "SEASeriesEuclidStart",
+    "SEASeriesModularDivision",
+    "SEASeriesModularWork",
+    "SEASeriesDivisionWork",
+    "SEASeriesDenominatorValidation",
+    "SEASeriesContextValidation",
     "SEASeriesPowerSchedule",
     "SEASeriesStreams",
     "SEASeriesPowerWork",
@@ -2009,8 +2016,16 @@ def main() -> None:
         "final square, clipped unskipped inverse products, guard rejection "
         "before initialization, complete generated work and formal "
         "power/two-sided inverse semantics compose. Budgets use only "
-        "original inputs. Denominator division cost composition remains "
-        "open, followed by eta extraction, "
+        "original inputs. A6d.2e.1c adds 73 endpoints for exact signed "
+        "division and complete manual modular division over prime or "
+        "composite moduli. Both Euclidean starts coincide after one step; "
+        "the raw CSharp entry, actual signed coefficient/product, Python "
+        "initial/final reductions and all unit/inexact rejection work are "
+        "bounded. Integer and modular answers commute under an accepted "
+        "exact division. The signed modulus guard and eager denominator "
+        "prelude derive validity, first failure and complete paid-attempt "
+        "bounds before series work. This closes the series-ring arithmetic "
+        "gate. Remaining coefficient composition starts with eta extraction, "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

@@ -1,0 +1,18 @@
+import SEASeriesModularDivision
+
+#print axioms Cryptopals.SEASeriesModularDivision.final_same
+#print axioms Cryptopals.SEASeriesModularDivision.unit_iff
+#print axioms Cryptopals.SEASeriesModularDivision.final_remainder_bound
+#print axioms Cryptopals.SEASeriesModularDivision.final_coefficient_bits
+#print axioms Cryptopals.SEASeriesModularDivision.coefficient_bits
+#print axioms Cryptopals.SEASeriesModularDivision.coefficient_mod
+#print axioms Cryptopals.SEASeriesModularDivision.coefficient_cast
+#print axioms Cryptopals.SEASeriesModularDivision.coefficient_inverse
+#print axioms Cryptopals.SEASeriesModularDivision.product_mod
+#print axioms Cryptopals.SEASeriesModularDivision.returned_iff
+#print axioms Cryptopals.SEASeriesModularDivision.rejected_iff
+#print axioms Cryptopals.SEASeriesModularDivision.returned_canonical
+#print axioms Cryptopals.SEASeriesModularDivision.returned_product
+#print axioms Cryptopals.SEASeriesModularDivision.host_agreement
+#print axioms Cryptopals.SEASeriesModularDivision.zero_accepted_iff
+#print axioms Cryptopals.SEASeriesModularDivision.output_bits

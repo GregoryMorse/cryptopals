@@ -1,0 +1,10 @@
+import SEASeriesContextValidation
+
+#print axioms Cryptopals.SEASeriesContextValidation.integer_accepted
+#print axioms Cryptopals.SEASeriesContextValidation.modulus_accepted
+#print axioms Cryptopals.SEASeriesContextValidation.modulus_rejected
+#print axioms Cryptopals.SEASeriesContextValidation.returned_modulus
+#print axioms Cryptopals.SEASeriesContextValidation.rejected_iff
+#print axioms Cryptopals.SEASeriesContextValidation.returned_bits
+#print axioms Cryptopals.SEASeriesContextValidation.complete_cost
+#print axioms Cryptopals.SEASeriesContextValidation.context_exists
