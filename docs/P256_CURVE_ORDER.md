@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-26. A4 contains **99 directly compiled endpoints in
 seven modules**, with no diagnostics. The combined current-source audit
-passes **5,488 exact endpoints** across **2,170 local modules**, with
-all **2,177 main source pins** matching and only the standard axioms.
+passes **5,538 exact endpoints** across **2,181 local modules**, with
+all **2,188 main source pins** matching and only the standard axioms.
 The three existing query families keep 2 GiB caps; the twelve-endpoint
 Hasse-consumer family uses 4 GiB. **A4 is closed for the stated
 mathematical domains.** See the

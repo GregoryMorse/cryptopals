@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoint: a50a4599.
 
-The combined current-source audit passes **5,488 exact endpoints** across
-**2,170 local source/audit modules**, with **2,177 main source pins** current
-and standard axioms only. All **51 focused receipts** are current.
+The combined current-source audit passes **5,538 exact endpoints** across
+**2,181 local source/audit modules**, with **2,188 main source pins** current
+and standard axioms only. All **52 focused receipts** are current.
 
 The complete scalar, target-add and candidate-scan reports compose the
 [point branches](SCHOOF_POINT_BRANCH_WORK.md). Every reached operation
@@ -110,6 +110,10 @@ The numerical evidence covers the isolated source scalar/scan loops; the
 universal Lean composition also covers the target addition and selection.
 Native allocator, ABI, hash-table implementation, diagnostic strings and
 wall-clock performance are outside the elementary mathematical work model.
+
+The subsequent [50-endpoint precheck component](SCHOOF_ODD_TORSION_CHECKS_WORK.md)
+also closes reached failure-operand bounds and once-only global checks.
+Computed children (A6d.2c.2) and full retry composition (A6d.2c.3) remain.
 
 ## Next mathematical gap
 

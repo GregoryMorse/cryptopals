@@ -1,8 +1,8 @@
 # Complete quotient construction and signed Frobenius entry
 
 **A6d.1b.3b closes 58 endpoints in four modules**, all directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **5,488
-exact endpoints** across **2,170 local modules**, with **2,177 main
+without diagnostics at **2,048 MiB**. The combined audit passes **5,538
+exact endpoints** across **2,181 local modules**, with **2,188 main
 source pins** current and standard axioms only. Together with the preceding
 47-endpoint call component, this closes the 105-endpoint actual
 initialization/Frobenius/projection gate. **A6d.1b is closed**; memoized

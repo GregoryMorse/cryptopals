@@ -1,5 +1,34 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: reached split operands and global prechecks, 50 new endpoints
+
+Four source/audit pairs close A6d.2c.1. Canonicality, modulus-degree and
+coefficient-height bounds propagate through the complete trace, including
+its actual failed query coordinate. The whole initial attempt exports these
+bounds plus nonzero/nonunit failure. Generated derivative products,
+normalization/trimming and both actual inverse checks have complete costs.
+Both rejection stages retain work and state, including lazy cubic filling.
+The actual checked state feeds the initial trace without reconstruction;
+child retries do not repeat these global checks. Squarefreeness and cubic
+coprimality derive acceptance and preserve the established result meaning.
+
+All four sources compile without diagnostics at **2048 MiB**. The combined
+gate passes **5,538 exact endpoints** over **2,181 local source/audit modules**,
+with **2,188 main source pins** current and standard axioms only. All 52
+focused receipts agree. Seven configuration checks pass. Source: 16d1c4a7.
+
+Original/instrumented Python/CSharp full initial paths match independent
+manual reports over **118 calls per language**. Each language exercises
+seven derivative and seven cubic rejections; CSharp fills its lazy cubic
+111 times. All six Python and seven CSharp split payloads are canonical,
+below component degree and bounded in coefficient bits. Both policies reach
+Newton precision 97. Existing invalid-root policies are preserved.
+
+See [the proof and source map](SCHOOF_ODD_TORSION_CHECKS_WORK.md). Next is
+**A6d.2c.2** computed children, followed by **A6d.2c.3** full retry work.
+Five wider mathematical exits remain; whole-counter bit complexity stays
+open. This checkpoint is pure mathematics.
+
 ## 2026-10-27: complete constructed component attempts, 38 new endpoints
 
 Eight source/audit pairs close A6d.2b.4 and its complete A6d.2b parent.

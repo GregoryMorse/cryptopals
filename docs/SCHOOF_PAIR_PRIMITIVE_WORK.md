@@ -4,8 +4,8 @@
 the actual pair add/negate/subtract/scale/norm arithmetic with the generated
 norm-inverse attempt and the retained positive-unit cache. Every new source
 directly compiles without diagnostics with Lean 4.35.0-rc3 at **2048 MiB**.
-The combined audit passes **5,488 exact endpoints** across **2,170 local
-source/audit modules**, with **2,177 main source pins** current.
+The combined audit passes **5,538 exact endpoints** across **2,181 local
+source/audit modules**, with **2,188 main source pins** current.
 
 This component is deterministic arithmetic. Complete projective attempts
 are now [closed](SCHOOF_PREPARED_ATTEMPT_WORK.md). Factor/sign retries,
@@ -157,6 +157,10 @@ zero scalars/coordinates, nonunits, repeated hits, and modulus degrees
 Euclid models check the arithmetic, inverse results and rejection paths.
 Inner inverse arithmetic reuses the separately proved and checked
 [Euclid source model](SCHOOF_EUCLID_WORK.md).
+
+The subsequent [50-endpoint precheck component](SCHOOF_ODD_TORSION_CHECKS_WORK.md)
+also closes reached failure-operand bounds and once-only global checks.
+Computed children (A6d.2c.2) and full retry composition (A6d.2c.3) remain.
 
 ## Next mathematical exit
 

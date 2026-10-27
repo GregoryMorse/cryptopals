@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T23:57:10.780777+00:00",
+  "recordedAtUtc": "2026-10-27T01:05:05.702751+00:00",
   "passed": true,
   "status": "A6d.1c.2a-local-arithmetic-closed-A6d.1c.2b-weighted-memo-entry-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,14 +91,14 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5488,
-  "localDependencyModules": 2170,
+  "combinedMathematicalEndpoints": 5538,
+  "localDependencyModules": 2181,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
-  "axiomQueryStrategy": "dependency-family-batches",
+  "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
-      "name": "SymbolicMathematics",
+      "name": "SymbolicMathematics01",
       "modules": [
         "SubgroupArithmetic57",
         "SubgroupCrt57",
@@ -215,7 +215,16 @@
         "LllIterationTrace62",
         "LllTraceVerification62",
         "LllComputedTrace62",
-        "LllTraceArrayBridge62",
+        "LllTraceArrayBridge62"
+      ],
+      "theorems": 996,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "ba6d580ae584ff079a107d01dca81e54d3eaea478ef7281e019e42c8f73b6edd"
+    },
+    {
+      "name": "SymbolicMathematics02",
+      "modules": [
         "ConcreteLll62DirectionObstruction",
         "LllTraceControls62",
         "ConcreteLll62DecisionTrace",
@@ -364,7 +373,16 @@
         "WordRegisterColumnLast",
         "WordRegisterProductColumn",
         "WordRegisterSixTransfer",
-        "WordRegisterWideContract",
+        "WordRegisterWideContract"
+      ],
+      "theorems": 997,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "cb19e8286fc7d2b10b736b3c7724b1e6df2f01f268e2d6ac9aff9cf9d97d8694"
+    },
+    {
+      "name": "SymbolicMathematics03",
+      "modules": [
         "P256PublicMulColumns",
         "P256PublicMulFolds",
         "P256PublicMulFrames",
@@ -480,7 +498,16 @@
         "CanonicalRootCompletion",
         "CanonicalRootSource",
         "CanonicalPointKey",
-        "CoordinateSourceScan",
+        "CoordinateSourceScan"
+      ],
+      "theorems": 994,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "3ce381ee0d396df803ebf79aea39e0ee5499d0c80a6ebc69c62046e2ed2f4e16"
+    },
+    {
+      "name": "SymbolicMathematics04",
+      "modules": [
         "ConfiguredGroupSearch",
         "ConfiguredCurveSearch",
         "ConfiguredSearchCounts",
@@ -500,14 +527,18 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 3156,
+      "theorems": 169,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "a2f9308f34f7ecf8b7658dcd134ee1474714f19f0de3134453848606f3b96a80"
+      "querySourceSha256": "ec1dfd872c626415b741d889d71bb24f2b99e0a9a6407f2a4160b4318f62d2af"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofReducedTraceOperands",
+        "SchoofDerivativeWork",
+        "SchoofOddTorsionChecksWork",
+        "SchoofVerifiedInitialAttemptWork",
         "SchoofPreparedStartContracts",
         "SchoofPreparedAttemptWork",
         "SchoofConstructedPointAttempt",
@@ -635,10 +666,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1168,
+      "theorems": 1218,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "528326888d133ab9f161ba4e896c4e780eac9b359088b23c1cec1a3c4a8fd917"
+      "querySourceSha256": "7ac60b0e9a67c29396838d9e78432dbe382278a51205a6d43e792aac8a77488b"
     },
     {
       "name": "NumericalLll",
@@ -3469,10 +3500,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "01d4aefe88a80a1b94dbbc49d966c9471fd17df6e40a9139cfea74152a353994",
+    "lean/lakefile.toml": "a96ef2b40f028318715a530a46aa15966456ee5f1cb9be0f6a3b87b32018d8da",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "528e5d87eb7941654e4b3aec9931c76e11b07ba948ad44e9427ea6d623851016",
+    "scripts/check_mathematical_proofs.py": "45582f29c68be3245962a6ed933090581ba9397cbdd436454a0905a1384b126b",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3487,7 +3518,7 @@
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
-    "tests/test_mathematical_configuration.py": "413e42c34c21c7e3ed3c7624fb8bc230e168a062f1f24357541bd6dd7395b6de",
+    "tests/test_mathematical_configuration.py": "f38ff795a33b8627c990d73efa89b5ce9b9b182fc76a586693c9da60eb41a6e1",
     "lean/SchoofMemoCacheQuery.lean": "96c0d3008416d1e7ec07448c8a951ec20cf087ec1077988b01e00b008acbba5a",
     "lean/AuditSchoofMemoCacheQuery.lean": "e8f1ff942fe914e92ebf7d32129cd04ae5001fe216e02b04b7a3b04aa69255c8",
     "lean/SchoofWeightedMemo.lean": "996bfd8034b93da7369e39dd25a3e138950eb276195bfa38f91a989129381e2e",
@@ -3598,7 +3629,18 @@
     "lean/AuditSchoofCompleteAttemptCorrectness.lean": "42efef06d4376eed5d21537b6e3b307311e3b3dde955d8276cfd3ce4a2f66373",
     "lean/AuditSchoofPreparedPointReads.lean": "34b8b6790bae501cb39e235af6b8a615c45a76c16ab9348d90c53e27e2810e71",
     "lean/AuditSchoofPreparedFrobeniusFrame.lean": "e4e8261a234110b7eca0e27df982d2c7134b4834b1f9a1035139e3769bf5395f",
-    "lean/AuditSchoofPreparedTraceBody.lean": "e6454922d7def2c8dc2ebce8c20ea009469e8458a4d89a5cf01f5d6f98549a29"
+    "lean/AuditSchoofPreparedTraceBody.lean": "e6454922d7def2c8dc2ebce8c20ea009469e8458a4d89a5cf01f5d6f98549a29",
+    "lean/SchoofIntegerValidity.lean": "06db157200db539a0f04f41ff1f6f0095429c512414b7965758d33bf5c9434a9",
+    "lean/SchoofReducedTraceOperands.lean": "aa94a65b0eefc4fa743eff94afec849bc1958b94b88c1818d965b4828b2ee84e",
+    "lean/AuditSchoofReducedTraceOperands.lean": "cd958140211afabcc502ef436c05f4f2c384576a9b0f1ea12b7f73bb65db683d",
+    "lean/SchoofOddCubicCheck.lean": "19a09eb5ad68fb0b9b28e8a3550823d1cc0c08f55516e2d546389d5ed966946e",
+    "lean/SchoofDerivativeCheck.lean": "1bcebb4caa2d98daf44154a3009cba47ffac50453af0ffd26976e905040c787a",
+    "lean/SchoofDerivativeWork.lean": "d1bf9c384beb735ea61557cbba893336fe337fb65a717869cb139b15aae30b44",
+    "lean/AuditSchoofDerivativeWork.lean": "e6444c4c01bbffa40a86734ef17923b5c3423a662c716686e1b3357d235db2cf",
+    "lean/SchoofOddTorsionChecksWork.lean": "e21638484dc7e66e7df8c6ee277ecd6020a0d79ab4fa0b8ea6736f13bd4d0041",
+    "lean/AuditSchoofOddTorsionChecksWork.lean": "7348dfd1fccc8a069c2738c74397de535a735a70437b61cf0c5bfd3448803525",
+    "lean/SchoofVerifiedInitialAttemptWork.lean": "b39197f5f4e9960ffcd7cb3c0ecd49d510926045872385872c803c9cf5aa5cc8",
+    "lean/AuditSchoofVerifiedInitialAttemptWork.lean": "3462193e8abc38b01720c044d6fc4b927412e8f63561c4b30b35217caabeb7b6"
   },
   "pureMathematicsOnly": true,
   "rawBasePrefixBoundsDerived": true,
@@ -3657,7 +3699,7 @@
   "completeMemoEntryAndSessionArithmeticCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.2c",
+  "nextPureMathSubgate": "A6d.2c.2",
   "remainingPreparationSubgates": [],
   "remainingPureMathCostRounds": [
     "A6d.2",
@@ -3685,5 +3727,12 @@
   "subsequentPointLoopProofReceipt": "schoof-point-loop-work-proofs.json",
   "subsequentPreparedAttemptCostClosed": true,
   "subsequentPreparedAttemptProofReceipt": "schoof-prepared-attempt-work-proofs.json",
-  "subsequentPointAttemptParentClosed": true
+  "subsequentPointAttemptParentClosed": true,
+  "subsequentOddTorsionPrechecksClosed": true,
+  "subsequentOddTorsionPrecheckProofReceipt": "schoof-odd-torsion-checks-work-proofs.json",
+  "subsequentFailedOperandBoundsDerived": true,
+  "remainingFactorSignMilestones": [
+    "A6d.2c.2",
+    "A6d.2c.3"
+  ]
 }

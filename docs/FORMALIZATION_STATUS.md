@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-27).** The current-source
-audit passes **5,488 exact endpoints** across **2,170 local source/audit
-modules**, with all **2,177 main pins** matching and only the three standard
+audit passes **5,538 exact endpoints** across **2,181 local source/audit
+modules**, with all **2,188 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -98,8 +98,14 @@ and runtime invariants. Normalization, initialization, initial getters, signed
 Frobenius, remainder and all point/selection prefixes have complete work.
 On the genuine geometric domain the result is the exact trace or an exact
 split. See [the prepared-attempt map](SCHOOF_PREPARED_ATTEMPT_WORK.md).
-The next exit is A6d.2c: full factor/sign retries, child construction and
-all abandoned parent work.
+**A6d.2c.1 closes another 50 endpoints:** the actual failed payload has
+derived canonicality, degree, coefficient bounds and nonunit failure.
+The once-only derivative/cubic checks and their rejection work compose
+with the first trace on their actual reached state. Acceptance follows
+from squarefreeness and cubic coprimality; see
+[the precheck proof map](SCHOOF_ODD_TORSION_CHECKS_WORK.md).
+Next is A6d.2c.2: computed factor/sign children and their bounds.
+A6d.2c.3 then composes complete retry-tree work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See

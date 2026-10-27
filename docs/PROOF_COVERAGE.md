@@ -13,8 +13,8 @@ The inventory recorded 189 repeated static listings. The generated gate
 grouped the 15,100 additional names into 115 batches to ask Lean for each theorem's
 transitive axiom dependencies.
 
-The current mathematics-first checkpoint passes **5,488 exact endpoints**
-across **2170 local source/audit modules**, with all **2177 pinned inputs**
+The current mathematics-first checkpoint passes **5,538 exact endpoints**
+across **2181 local source/audit modules**, with all **2188 pinned inputs**
 matching. A5 adds 57 endpoints for arbitrary-start Jacobian scalar APIs,
 exact raw Python/C# equality, guards and outer-loop call counts, all at
 2 GiB; see [the complete map](JACOBIAN_SCALAR_API.md).
@@ -86,8 +86,14 @@ and runtime invariants. Normalization, initialization, initial getters, signed
 Frobenius, remainder and all point/selection prefixes have complete work.
 On the genuine geometric domain the result is the exact trace or an exact
 split. See [the prepared-attempt map](SCHOOF_PREPARED_ATTEMPT_WORK.md).
-The next exit is A6d.2c: full factor/sign retries, child construction and
-all abandoned parent work.
+**A6d.2c.1 closes another 50 endpoints:** the actual failed payload has
+derived canonicality, degree, coefficient bounds and nonunit failure.
+The once-only derivative/cubic checks and their rejection work compose
+with the first trace on their actual reached state. Acceptance follows
+from squarefreeness and cubic coprimality; see
+[the precheck proof map](SCHOOF_ODD_TORSION_CHECKS_WORK.md).
+Next is A6d.2c.2: computed factor/sign children and their bounds.
+A6d.2c.3 then composes complete retry-tree work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See

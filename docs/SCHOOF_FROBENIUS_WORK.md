@@ -1,8 +1,8 @@
 # Actual Frobenius and projection calls: semantics and complete work
 
 **A6d.1b.3a closes 47 endpoints in four modules**, each directly compiled
-without diagnostics at **2,048 MiB**. The combined audit passes **5,488
-exact endpoints** across **2,170 local modules**, with **2,177 main
+without diagnostics at **2,048 MiB**. The combined audit passes **5,538
+exact endpoints** across **2,181 local modules**, with **2,188 main
 source pins** current and standard axioms only. The source-shaped call composes all
 four polynomial powers, the extra product and both projections. It retains
 real native cache/property reads and proves both returned Frobenius images.
