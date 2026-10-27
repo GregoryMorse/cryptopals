@@ -1,5 +1,39 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: computed proper factors and both children, 92 new endpoints
+
+Eight source/audit pairs close A6d.2c.2a. The actual reduced norm satisfies
+the full quotient-polynomial identity over reducible monic moduli. Every
+signed trace coordinate and actual failure has zero y coefficient;
+squarefreeness excludes its nilpotent branch. The generated norm/gcd
+prefix retains parent state and work. Computed proper factors supply their
+own manual inverse and quotient, both division certificates, literal product
+reconstruction and all guards. Both child degrees, coefficient bounds and
+inherited root laws are derived; actual eager initialization accepts.
+All factor checks and both normalization/initialization costs compose with
+parent and both child cubic potentials, preserving global raw-root width.
+
+The combined gate passes **5,630 exact endpoints** over **2,205 local
+source/audit modules**, with **2,212 main source pins** current and standard
+axioms only. The eight new pairs compile without diagnostics at **2048 MiB**.
+All **53 focused receipts** agree; seven configuration tests pass.
+Source checkpoint: daa144c8.
+
+Original/instrumented Python/CSharp arithmetic matches independent manual
+reports for **522 calls per language**: 260 proper splits, 126 unit
+rejections and 136 whole-norm prefixes. Both languages execute **520 child
+constructors**, including 36 with inherited roots wider than child degree.
+Cold/retained state, nonzero y coefficients, long original roots and
+degree-95/96/97 reducer boundaries are exercised. Reached cache precision
+is 96 cells. Scope: pure polynomial arithmetic and complexity only.
+
+Next is **A6d.2c.2b**, the whole-norm coefficient/sign branch. Then
+**A6d.2c.3** composes all actual retry work, followed by classical counter,
+SEA controller/fallback, actual prime/degree parameters and asymptotic
+substitution. The same five wider pure-math exits remain open. This does
+not claim complete retry, whole-counter or SEA bit complexity.
+See [the exact proof map](SCHOOF_PROPER_SPLIT_WORK.md).
+
 ## 2026-10-27: reached split operands and global prechecks, 50 new endpoints
 
 Four source/audit pairs close A6d.2c.1. Canonicality, modulus-degree and

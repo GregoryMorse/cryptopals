@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T01:05:05.702751+00:00",
+  "recordedAtUtc": "2026-10-27T02:26:19.312373+00:00",
   "passed": true,
   "status": "M12-mathematical-endpoint-closed",
   "theorems": 55,
@@ -61,8 +61,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5538,
-  "localDependencyModules": 2181,
+  "combinedMathematicalEndpoints": 5630,
+  "localDependencyModules": 2205,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -505,6 +505,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofNormQuotientModel",
+        "SchoofSignedTraceOperands",
+        "SchoofSplitGcdPrefix",
+        "SchoofSignedSplitRefinement",
+        "SchoofComputedFactor",
+        "SchoofFactorValidationWork",
+        "SchoofFactorChildConstruction",
+        "SchoofProperSplitWork",
         "SchoofReducedTraceOperands",
         "SchoofDerivativeWork",
         "SchoofOddTorsionChecksWork",
@@ -636,10 +644,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1218,
+      "theorems": 1310,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "7ac60b0e9a67c29396838d9e78432dbe382278a51205a6d43e792aac8a77488b"
+      "querySourceSha256": "14dde688098df457e0544b0872ec1b9acb4cc831fb675f8803e974c2ef1c977c"
     },
     {
       "name": "NumericalLll",
@@ -2113,10 +2121,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "a96ef2b40f028318715a530a46aa15966456ee5f1cb9be0f6a3b87b32018d8da",
+    "lean/lakefile.toml": "371e136f6105421ef1473aec689f290d6fd7032e1ebd5b231496ddc57c6fa136",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "45582f29c68be3245962a6ed933090581ba9397cbdd436454a0905a1384b126b",
+    "scripts/check_mathematical_proofs.py": "7d3ae7326e52e5079683806cd06061982f0d62137a3f15e917f53ab4388c4f46",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3341,7 +3349,31 @@
     "lean/SchoofOddTorsionChecksWork.lean": "e21638484dc7e66e7df8c6ee277ecd6020a0d79ab4fa0b8ea6736f13bd4d0041",
     "lean/AuditSchoofOddTorsionChecksWork.lean": "7348dfd1fccc8a069c2738c74397de535a735a70437b61cf0c5bfd3448803525",
     "lean/SchoofVerifiedInitialAttemptWork.lean": "b39197f5f4e9960ffcd7cb3c0ecd49d510926045872385872c803c9cf5aa5cc8",
-    "lean/AuditSchoofVerifiedInitialAttemptWork.lean": "3462193e8abc38b01720c044d6fc4b927412e8f63561c4b30b35217caabeb7b6"
+    "lean/AuditSchoofVerifiedInitialAttemptWork.lean": "3462193e8abc38b01720c044d6fc4b927412e8f63561c4b30b35217caabeb7b6",
+    "lean/SchoofSplitExtension.lean": "178cbebb50252d9a6e05d8386f107b000a7e2a8b349575b76ea4238ef99da4f3",
+    "lean/SchoofSplitTermination.lean": "4994ee060bb4f91bb24d119237e5eda9db94208a8b84d36e0d7fa23aa0f5a3a7",
+    "lean/SchoofRetryController.lean": "22feed60ba37901294f3fb16b4ce09d4ebefc23ffd5f523ed82c8cf2e3c669a4",
+    "lean/SchoofComponentInvariant.lean": "13f2577ae14ab409a9bcf3c1548f6c89a4b03a05aed7cb4985f17343fea74cd6",
+    "lean/SchoofSplitComplexity.lean": "7b08f45df7bdbc61590f58a32e5bb9009ebd7bf4171667725d7e1fb2c28e6faa",
+    "lean/SchoofSourceSplitInvariant.lean": "f5fbe77071987a2b1e4d9f1acac28e3e509a32593ea249374d78c29c676bc907",
+    "lean/SchoofIntegerSplitInvariant.lean": "ae469ce022c5ae7167e8dcc3b2e8008b0e67d1ce38377b7efb3a1d28cb2d340b",
+    "lean/SchoofSourceSplitSelection.lean": "c41369af5b5a2a3c87c6ca9285ae9afd3d42de55328e5398a371025bbdc5b7c2",
+    "lean/SchoofNormQuotientModel.lean": "4f2db35bd0ce22ac8a2190a0c38e852afea921d50a9d6773c07cd878c0212d5a",
+    "lean/AuditSchoofNormQuotientModel.lean": "cda64cf43038bd923eccea0c224acce42eb7a05963d4d3ba322de6ce9467fcf8",
+    "lean/SchoofSignedTraceOperands.lean": "39d64cbe49c0fc9be2793892c886a4baf1f3ec8152d291f93c1bb8c3e5eaf5ff",
+    "lean/AuditSchoofSignedTraceOperands.lean": "7f32b9867eeea09029d8982d026ff8efa596cea330b3386bfe43cf83189bd3b5",
+    "lean/SchoofSplitGcdPrefix.lean": "69ebc097516049d680de18ef02a99b4393252e293b7bfc815179fe7dfe6145ed",
+    "lean/AuditSchoofSplitGcdPrefix.lean": "27913450a2386dd40cb05d259dd78f3ff44994d70c86b831ee733655448db8be",
+    "lean/SchoofSignedSplitRefinement.lean": "5fd87b103015db7dc2bcd9e01504b0d8830528a55cd62f0a331ef19e93551aba",
+    "lean/AuditSchoofSignedSplitRefinement.lean": "326a2fce3e5bd17f2d4415eb13b51916feeb210d5a54392c347d7b3cf9fb2e3e",
+    "lean/SchoofComputedFactor.lean": "4249b0ef65e7ce2c17c8f18fa61a14f15c333306462281f92e91df1cd3448f55",
+    "lean/AuditSchoofComputedFactor.lean": "c04871da004d7191318d9b1ea6fb95073562575f826606ec14a5aebca1c5c459",
+    "lean/SchoofFactorValidationWork.lean": "2b708097be4950f4212adf1f089986d23058524605a08fbbe53603d91bc59115",
+    "lean/AuditSchoofFactorValidationWork.lean": "f9599148d6c5c9fc7b8a1744887eb0364f111727874d8614fc3e95a6313e4cf5",
+    "lean/SchoofFactorChildConstruction.lean": "b0a50669ee77c64e21747064ddf11f7b2ac726d6a3672a5ada94686e3eeaa19a",
+    "lean/AuditSchoofFactorChildConstruction.lean": "79c686aa3c76d421165427e3ffb45236a8ac3a1577632dc2b84e7d53b2f4afd9",
+    "lean/SchoofProperSplitWork.lean": "f27de1bd0ec6c49a84641bb1976b8420ed5cee7585706d1250c0c176b34be9bf",
+    "lean/AuditSchoofProperSplitWork.lean": "6a64461f77a1f300adc0f1ba91c0b4a5fb5bf52875681083dbf8248e33a5b65a"
   },
   "scope": "Complete deterministic mathematical bridge from literal signed Python masks and unsigned C# word wrapping/borrow tests/widened addition, through ordered carry loops and shift/mask split and indexed shift/sum join, to the existing four-word subtraction chain and its exact noncanonical interval. The generic word-pair walk covers empty and arbitrary-length inputs, records every flag and supplies it to the next step, with telescoping addition/subtraction identities and bounded flags. The specific two-stage four-word program performs exactly eight word visits. Computed prime words, both source variants and both selector routes agree. Signed infinite-two-complement masking is proved equal to Euclidean remainder for every integer, including negative words. For canonical operands below the published P-256 prime, all three output branches, equal operands and the exact threshold are proved; the output fits 256 bits and has the correct field residue. No successful trace or arithmetic certificate is supplied. Native compiler, ABI and guard execution, historical binary provenance, affected point formulas, observation classification, adaptive recovery and operational failure budgets remain delegated."
 }

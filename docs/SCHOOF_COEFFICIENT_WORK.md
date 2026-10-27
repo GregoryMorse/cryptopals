@@ -37,13 +37,13 @@ prepared invariants, exact root acceptance and complete signed entry
 semantics/costs from the original modulus. This closes A6d.1b; see
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Two parent cost gates remain, with [five remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md).**
-The complete gate passes **5,538 exact endpoints** over **2,181 local
-modules**, with **2,188 main source pins** current and standard axioms only.
+The complete gate passes **5,630 exact endpoints** over **2,205 local
+modules**, with **2,212 main source pins** current and standard axioms only.
 
 The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
 limit during interpreter setup. The initial 52 cost endpoints moved into
 a separate 2 GiB family, preserving the exact endpoint set. That family
-now has 1218 endpoints after A6d.2c.1; its cap remains 2 GiB.
+now has 1310 endpoints after A6d.2c.2a; its cap remains 2 GiB.
 [The measured failure](benchmarks/schoof-work-audit-memory.json) and five
 passing configuration regressions record the reason and coverage checks.
 No source or query cap was raised for this component.
@@ -150,7 +150,9 @@ python scripts/check_mathematical_proofs.py --refresh
 
 The subsequent [50-endpoint precheck component](SCHOOF_ODD_TORSION_CHECKS_WORK.md)
 also closes reached failure-operand bounds and once-only global checks.
-Computed children (A6d.2c.2) and full retry composition (A6d.2c.3) remain.
+The [92-endpoint proper-factor component](SCHOOF_PROPER_SPLIT_WORK.md)
+closes A6d.2c.2a. Whole-norm coefficient/sign children (A6d.2c.2b)
+and full retry composition (A6d.2c.3) remain.
 
 ## Remaining mathematical cost rounds
 

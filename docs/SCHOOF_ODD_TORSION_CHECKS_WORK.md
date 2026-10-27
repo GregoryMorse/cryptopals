@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoint: `16d1c4a7`.
 
-The combined current-source audit passes **5,538 exact endpoints** across
-**2,181 local source/audit modules**, with **2,188 main source pins** current
-and standard axioms only. All **52 focused receipts** are current.
+The combined current-source audit passes **5,630 exact endpoints** across
+**2,205 local source/audit modules**, with **2,212 main source pins** current
+and standard axioms only. All **53 focused receipts** are current.
 
 The actual failed coordinate now has derived canonicality, degree and
 coefficient-height bounds. The initial component's derivative and cubic
@@ -150,14 +150,13 @@ string formatting and wall-clock performance.
 
 ## Next mathematical milestones
 
-**A6d.2c.2:** execute the repeated norm, gcd, quotient/product/remainder
-certificates and sign-root construction. Derive both actual child objects'
-degree, height, root and cache contracts, respecting eager construction and
-the different root-check positions in Python and C#.
-Connect the computed norm to the split-selection model through its full
-quotient-polynomial remainder identity, including reducible moduli. Derive
-the vanishing `y` coefficient for every reached signed-component coordinate
-and failure, as required to exclude the signed nilpotent rejection branch.
+**A6d.2c.2a is closed in [92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md):**
+the complete quotient norm identity, signed trace/failure invariant,
+generated norm/gcd prefix, proper-factor validation and both actual child
+constructors have derived bounds, inherited root laws and full work.
+**A6d.2c.2b** must compose the whole-norm coefficient/sign branch, including
+the second gcd and possible proper factors, actual y inverse, both roots,
+distinctness and the different root-check positions in Python/CSharp.
 
 **A6d.2c.3:** compose every reached parent, constructed child and recursive
 continuation with the conserved degree/sign weight. Retain the second

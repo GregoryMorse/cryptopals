@@ -6,8 +6,8 @@ every coefficient update including the terminal discarded coefficient,
 the plain gcd's final monic normalization, nonunit rejection, both final
 inverse guards and complete arithmetic budgets. All new modules and
 axiom audits use **2,048 MiB**.
-The combined current-source audit passes **5,538 exact endpoints** across
-**2,181 local modules**, with all **2,188 main pins** current and standard
+The combined current-source audit passes **5,630 exact endpoints** across
+**2,205 local modules**, with all **2,212 main pins** current and standard
 axioms only. The polynomial-work family now has 908 endpoints at 2 GiB after A6d.1c.2b.
 
 The domain is canonical low-first coefficient arrays over a prime field.

@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 5,538 exact endpoints covering eighteen closed mathematical tasks
+records 5,630 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -103,7 +103,11 @@ The once-only derivative/cubic checks and their rejection work compose
 with the first trace on their actual reached state. Acceptance follows
 from squarefreeness and cubic coprimality; see
 [the precheck proof map](SCHOOF_ODD_TORSION_CHECKS_WORK.md).
-Next is A6d.2c.2: computed factor/sign children and their bounds.
+**A6d.2c.2a adds another 92 endpoints:** exact quotient-polynomial norms,
+zero-y signed trace invariants, the actual split prefix, computed proper
+factors and both child constructors have complete bounds and work. See
+[the proper-factor proof map](SCHOOF_PROPER_SPLIT_WORK.md).
+Next is A6d.2c.2b: the whole-norm coefficient/sign branch;
 A6d.2c.3 then composes complete retry-tree work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and

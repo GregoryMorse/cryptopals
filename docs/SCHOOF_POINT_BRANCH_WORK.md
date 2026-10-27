@@ -3,8 +3,8 @@
 **A6d.2b.2 closes 65 endpoints in eight source/audit pairs.** Every source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoints: aab6a4e1 and 1010f834. The combined current-source audit
-passes **5,538 exact endpoints** across **2,181 local source/audit modules**,
-with **2,188 main source pins** current and standard axioms only.
+passes **5,630 exact endpoints** across **2,205 local source/audit modules**,
+with **2,212 main source pins** current and standard axioms only.
 
 The expanded symbolic query hit its 2 GiB interpreter limit; see
 [the measured failure and resolution](benchmarks/schoof-point-branch-audit-memory.json).
@@ -157,7 +157,9 @@ elementary arithmetic model. Production Python/C# methods remain unchanged.
 
 The subsequent [50-endpoint precheck component](SCHOOF_ODD_TORSION_CHECKS_WORK.md)
 also closes reached failure-operand bounds and once-only global checks.
-Computed children (A6d.2c.2) and full retry composition (A6d.2c.3) remain.
+The [92-endpoint proper-factor component](SCHOOF_PROPER_SPLIT_WORK.md)
+closes A6d.2c.2a. Whole-norm coefficient/sign children (A6d.2c.2b)
+and full retry composition (A6d.2c.3) remain.
 
 ## Next ordered mathematical exit
 

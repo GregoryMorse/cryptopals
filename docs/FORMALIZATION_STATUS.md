@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-27).** The current-source
-audit passes **5,538 exact endpoints** across **2,181 local source/audit
-modules**, with all **2,188 main pins** matching and only the three standard
+audit passes **5,630 exact endpoints** across **2,205 local source/audit
+modules**, with all **2,212 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -104,7 +104,11 @@ The once-only derivative/cubic checks and their rejection work compose
 with the first trace on their actual reached state. Acceptance follows
 from squarefreeness and cubic coprimality; see
 [the precheck proof map](SCHOOF_ODD_TORSION_CHECKS_WORK.md).
-Next is A6d.2c.2: computed factor/sign children and their bounds.
+**A6d.2c.2a adds another 92 endpoints:** exact quotient-polynomial norms,
+zero-y signed trace invariants, the actual split prefix, computed proper
+factors and both child constructors have complete bounds and work. See
+[the proper-factor proof map](SCHOOF_PROPER_SPLIT_WORK.md).
+Next is A6d.2c.2b: the whole-norm coefficient/sign branch;
 A6d.2c.3 then composes complete retry-tree work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and

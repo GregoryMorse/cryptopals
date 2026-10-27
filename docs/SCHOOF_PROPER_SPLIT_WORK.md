@@ -93,7 +93,14 @@ constructor arithmetic and final parent/child states. Arithmetic budgets
 are checked on the fixtures. These finite checks supplement the universal
 Lean results; they do not replace them or prove the remaining branches.
 
-<!-- PROPER_SPLIT_COMBINED_AUDIT -->
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json)
+passes **5,630 exact endpoints** across **2,205 local source/audit modules**,
+with **2,212 main source pins** current and standard axioms only. The eight
+new source/audit pairs use **2048 MiB**. All **53 focused receipts** are
+current. Seven audit-configuration tests pass. The
+[focused proof receipt](benchmarks/schoof-proper-split-work-proofs.json)
+lists every new endpoint and its exact axiom dependencies.
+Source checkpoint: `daa144c8`.
 
 ## Remaining mathematics, in order
 
