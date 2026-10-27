@@ -1,0 +1,10 @@
+import SchoofProperSplitWork
+
+#print axioms Cryptopals.SchoofProperSplitWork.source_factor
+#print axioms Cryptopals.SchoofProperSplitWork.proper_details
+#print axioms Cryptopals.SchoofProperSplitWork.children_generated
+#print axioms Cryptopals.SchoofProperSplitWork.children_accept
+#print axioms Cryptopals.SchoofProperSplitWork.complete_cost
+#print axioms Cryptopals.SchoofProperSplitWork.parent_runtime_preserved
+#print axioms Cryptopals.SchoofProperSplitWork.children_fresh_units
+#print axioms Cryptopals.SchoofProperSplitWork.signed_failed_branch

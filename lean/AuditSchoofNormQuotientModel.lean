@@ -1,0 +1,13 @@
+import SchoofNormQuotientModel
+
+#print axioms Cryptopals.SchoofNormQuotientModel.modulus_monic
+#print axioms Cryptopals.SchoofNormQuotientModel.remainder_fixed
+#print axioms Cryptopals.SchoofNormQuotientModel.sum_polynomial
+#print axioms Cryptopals.SchoofNormQuotientModel.product_polynomial
+#print axioms Cryptopals.SchoofNormQuotientModel.negative_polynomial
+#print axioms Cryptopals.SchoofNormQuotientModel.norm_polynomial
+#print axioms Cryptopals.SchoofNormQuotientModel.norm_reduced
+#print axioms Cryptopals.SchoofNormQuotientModel.model_arrays_equal
+#print axioms Cryptopals.SchoofNormQuotientModel.norm_eq_python
+#print axioms Cryptopals.SchoofNormQuotientModel.norm_eq_csharp
+#print axioms Cryptopals.SchoofNormQuotientModel.reached_norm_polynomial

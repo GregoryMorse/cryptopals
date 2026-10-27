@@ -1,0 +1,15 @@
+import SchoofFactorChildConstruction
+
+#print axioms Cryptopals.SchoofFactorChildConstruction.input_nonempty
+#print axioms Cryptopals.SchoofFactorChildConstruction.input_encoding
+#print axioms Cryptopals.SchoofFactorChildConstruction.input_lead_nonzero
+#print axioms Cryptopals.SchoofFactorChildConstruction.child_degree
+#print axioms Cryptopals.SchoofFactorChildConstruction.normalized_polynomial
+#print axioms Cryptopals.SchoofFactorChildConstruction.child_divides_parent
+#print axioms Cryptopals.SchoofFactorChildConstruction.root_law_inherited
+#print axioms Cryptopals.SchoofFactorChildConstruction.prepared_generated
+#print axioms Cryptopals.SchoofFactorChildConstruction.prepared_acceptance
+#print axioms Cryptopals.SchoofFactorChildConstruction.complete_cost
+#print axioms Cryptopals.SchoofFactorChildConstruction.both_divide
+#print axioms Cryptopals.SchoofFactorChildConstruction.child_degrees
+#print axioms Cryptopals.SchoofFactorChildConstruction.both_construction_work

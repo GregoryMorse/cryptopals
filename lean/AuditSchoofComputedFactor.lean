@@ -1,0 +1,18 @@
+import SchoofComputedFactor
+
+#print axioms Cryptopals.SchoofComputedFactor.canonical
+#print axioms Cryptopals.SchoofComputedFactor.nonempty
+#print axioms Cryptopals.SchoofComputedFactor.encoding
+#print axioms Cryptopals.SchoofComputedFactor.leading_nonzero
+#print axioms Cryptopals.SchoofComputedFactor.inverse_computed
+#print axioms Cryptopals.SchoofComputedFactor.inverse_law
+#print axioms Cryptopals.SchoofComputedFactor.division_source
+#print axioms Cryptopals.SchoofComputedFactor.quotient_canonical
+#print axioms Cryptopals.SchoofComputedFactor.factor_long
+#print axioms Cryptopals.SchoofComputedFactor.factor_short
+#print axioms Cryptopals.SchoofComputedFactor.checks
+#print axioms Cryptopals.SchoofComputedFactor.quotient_nonempty
+#print axioms Cryptopals.SchoofComputedFactor.quotient_leading_nonzero
+#print axioms Cryptopals.SchoofComputedFactor.degree_conserved
+#print axioms Cryptopals.SchoofComputedFactor.quotient_short
+#print axioms Cryptopals.SchoofComputedFactor.leading_mod_nonzero
