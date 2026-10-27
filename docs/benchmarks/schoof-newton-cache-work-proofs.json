@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T12:24:00.975915+00:00",
+  "recordedAtUtc": "2026-10-27T14:29:30.932415+00:00",
   "passed": true,
   "status": "A6c.3a-engine-complete-A6c.3b-subsequently-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -81,8 +81,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5987,
-  "localDependencyModules": 2305,
+  "combinedMathematicalEndpoints": 6028,
+  "localDependencyModules": 2335,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -532,6 +532,8 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofFreshDivisionWork",
+        "SchoofFreshPrimeContext",
         "SchoofTwoCubicWork",
         "SchoofTwoResidueWork",
         "SchoofCurveGuardWork",
@@ -706,10 +708,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1608,
+      "theorems": 1630,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "5d92132ad4248782f47144e0c686bcec2c6dd4905b2e93bb35c26f8f2efc8595"
+      "querySourceSha256": "58772ccc450b887b8d679d3e0d1e6ac6680450d77d4f2fbdb641c87bbd451211"
     },
     {
       "name": "NumericalLll",
@@ -916,14 +918,16 @@
     {
       "name": "CurveCardinality",
       "modules": [
+        "SchoofFreshOddResidueWork",
+        "SchoofFreshResidueCollection",
         "CurveCardinalityHasseBound",
         "P256CurveCardinality",
         "P256PublicConcrete"
       ],
-      "theorems": 12,
+      "theorems": 31,
       "memoryCapMiB": 4096,
       "exitCode": 0,
-      "querySourceSha256": "c524b8bb3cf9aab0fae422a5af1b465ded1407463c17addfba42d16f3997d500"
+      "querySourceSha256": "f4b0e1b656975c1bbf45b09ff71f09eb3a8c90eaf1186af3090db9d72b407016"
     }
   ],
   "theoremNames": [
@@ -3373,10 +3377,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "722513f9d130433fa4d00bc1b13b95c8043130cdf4409d082ba411dc3fb7e596",
+    "lean/lakefile.toml": "c5cfe0c45d859a60fb4b387533a8b976895d6e0c742807987fb59014b503f847",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "29f4b864e8ddb7abb417b0e35edc3cc71cf4f2dc1142f12fb1b0a3a46e68c85a",
+    "scripts/check_mathematical_proofs.py": "20c415087a5e33d175a45fffee6d83bdb06f91f1082ad0abcd2c453136951079",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3389,7 +3393,7 @@
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
-    "tests/test_mathematical_configuration.py": "f38ff795a33b8627c990d73efa89b5ce9b9b182fc76a586693c9da60eb41a6e1",
+    "tests/test_mathematical_configuration.py": "f4914f25195de98b049dda0dd16d1ed8b416fa1e583d4ec3071dbe5a0006e0b4",
     "lean/SchoofFastCellWork.lean": "aaa4a2247e7d7e00c4a21f11365fbf94d7186b1628d1e4f3a8ccf88eab1dd252",
     "lean/AuditSchoofFastCellWork.lean": "ac1a5f952b22b1f54a5346b6469069ea723345f6773c48ee00d3af8fed89f526",
     "lean/SchoofFastReducerWork.lean": "19746ee14b14bc80b8f5af83528157c61f91bf6372fca5e622cfd13d733eec7a",
@@ -3736,7 +3740,37 @@
     "lean/SchoofCurveGuardWork.lean": "6e7063c3b0be4e7a69c5c721d0ff0dba43206552e27a62e716bd25c290d83831",
     "lean/AuditSchoofCurveGuardWork.lean": "2772811ee221790ea655b50215ac5c4b8d7c5827aef4ac0b5703862c0bc258c1",
     "lean/SchoofCheckedTwoWork.lean": "c7bed2a75becd36aa6615b82868d0e89980b0a7e11f54dc896739ddfb1a2bd08",
-    "lean/AuditSchoofCheckedTwoWork.lean": "85f867c0bbdd413a03b37ad8544b93fda1415a58a1fd862fbc2f4b676b4ff2c6"
+    "lean/AuditSchoofCheckedTwoWork.lean": "85f867c0bbdd413a03b37ad8544b93fda1415a58a1fd862fbc2f4b676b4ff2c6",
+    "lean/SchoofFreshDivisionWork.lean": "c73f3fb0b08787a80b163a732d8a6b97f3912c73d0c7fbf9dfede14c11af6cd7",
+    "lean/AuditSchoofFreshDivisionWork.lean": "c5b84b3f48eca79cb084f1cb21206e0d7bc146c0892feb6a28cb655e06de2f9d",
+    "lean/SchoofFreshPrimeContext.lean": "27cbd7b7c4a8148d6be147a6965ea682604cc140b74e2f16c8e60ffc3ebb3ba4",
+    "lean/AuditSchoofFreshPrimeContext.lean": "a7e8ec18f41d2092731545b824ebaeb2db48666b0b40ef63886d6e35cc4b8276",
+    "lean/SchoofQueryProgram.lean": "af6dec6578c84f5d7f2509d26afb870181d267f87f8221298ceda9a8d5c44738",
+    "lean/SchoofTraceQueries.lean": "2dbfafb36fc718982e2f57ba5e5755251721de11dc0b5594f15527f2c1b22397",
+    "lean/SchoofQueryBudget.lean": "5d4a6bf26ecc77a9fdb2d85dd93f8beca3bc36b9a0febf4ab2932acd6f72bedc",
+    "lean/SchoofStatefulUnitCache.lean": "901f93c64332074aeac40e674bd6257b1deada43d507f5545775ab28c2094286",
+    "lean/SchoofOddRootBridge.lean": "39117475cf49f190c466ec238faa140f793228c6280bd8760d69b4815c17436c",
+    "lean/SchoofCheckedDecision.lean": "595d1d65743a8a0a4e62b42e76af9ae4959c6f7785ef0738fcba845fa1f5c2c3",
+    "lean/SchoofRootCount.lean": "e859d7b9195e180f196517cad923819eb008625c063779c7fdb5f96741db894b",
+    "lean/SchoofPsi5Initial.lean": "15963c1e66b6c4360304039c4d228326ef89e433bd1673956940418c0883e2ca",
+    "lean/SchoofOddVertical.lean": "6e7c70167476eb7bd36d697876c9305a0736943477ab864e625501d6f0004fb4",
+    "lean/SchoofOddSourceRetry.lean": "47139a8f516ae7cae1e3463e24cba5f9669d50850ea31ee51d1dde85ebe4f284",
+    "lean/SchoofRetryQueryBudget.lean": "30d48ba4c9209bd828fe6334681e212f402cb09cdec191a6f2d6f324ea5e58bd",
+    "lean/SchoofModulusSource.lean": "4e867b1e72fdc5cf1015809e2699631df575cceb6995af7d47c61807661cfd98",
+    "lean/SchoofGeneratedRetry.lean": "7e286eda1d0c689bcc1e90d1e09129c9dfcb0087629a287abf81dadca450dbc9",
+    "lean/SchoofRawAttempt.lean": "9517f8b367ff98192df40cd3ed88cc2a006fd8ca891b3d93030160834cfaeb5e",
+    "lean/SchoofGeneralTorsion.lean": "46a0e2f44a21ee324f494cb556e6c4cb8ad1371347e293eb0fe3e412b048a3fa",
+    "lean/SchoofSourceGeometry.lean": "e20ccef4946692f857a166b914f39afc68828fefca532269b59f2955dc12efd0",
+    "lean/SchoofDivisionRoots.lean": "f136365c80e783d69b8cd1e7309d85de0ef246108382291294d2c1b8a34d9f68",
+    "lean/SchoofTraceReduction.lean": "5222c465f8e98f65a320b4ef4a4a59de13d8ff7ef95f3497bf5348d80fb40524",
+    "lean/SchoofFrobeniusTransport.lean": "ebed470f43edaf429135673147d286fb406a96ff23d6699b1aaee020ca71d812",
+    "lean/SchoofGeneralFrobenius.lean": "d0c0af3bc1e2624ccdb16338c6b322b9823de0adecb6ead0059b56be2922ee56",
+    "lean/SchoofPrimeResidue.lean": "f330919e7ed6581b7c4db01877842f3873230043214e2a0182d7392e519cb8ef",
+    "lean/SchoofFreshOddResidueWork.lean": "8310402b4561005941eeffddba4b89bf14967984e25db13fc595f0d6d6ddba37",
+    "lean/AuditSchoofFreshOddResidueWork.lean": "2133198b1882aa066e5ce5b0c828a00bd6f5b3092093d32b0b4496d7b03bd577",
+    "lean/SchoofGeneralSource.lean": "9b0d1071b0803d090f64b9f76472fd0dbd7f6c85eadf69d791388d89db4a421e",
+    "lean/SchoofFreshResidueCollection.lean": "bbb908b464eba2720d2ab3286a1629e5409b6a2204ecb133365c3763bcd460b7",
+    "lean/AuditSchoofFreshResidueCollection.lean": "a40cfe829f430c6712f86a9cd30bcf11c3fc00f94ca90d7d7258d27de8432439"
   },
   "exactFixedWidthNativeArrayEquality": true,
   "bothNativeProductNormalizationPolicies": true,
@@ -3760,7 +3794,7 @@
   "nativeNewtonUpdates": 1330,
   "nativeCacheHits": 1150,
   "maximumRequestedWidth": 257,
-  "auditConfigurationTests": 5,
+  "auditConfigurationTests": 8,
   "completeFastReducerCost": false,
   "completeVerificationHelperCost": false,
   "completeThresholdDispatchCost": false,

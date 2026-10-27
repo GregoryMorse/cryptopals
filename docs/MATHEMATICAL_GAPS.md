@@ -42,9 +42,9 @@ costs, exact computed-inverse recovery and both manual square-root starts.
 The native integer matrix passes 703 cases per host. **A6d.2d.2 now closes 48 further
 endpoints** for complete two-torsion/post-primality curve-guard work, with
 555 native cases per host, 478 independently checked parities and 93 zero
-differences. See [its exact proof map](SCHOOF_TWO_TORSION_WORK.md). Next is
-A6d.2d.3 complete supplied-list preparation/residue and outer-loop
-composition. The parent counter gate remains open.
+differences. See [its exact proof map](SCHOOF_TWO_TORSION_WORK.md).
+The follow-on A6d.2d.3 supplied-list and outer-loop gate is split below;
+the parent counter gate remains open.
 
 **A6d.2d.3a closes 41 further checked endpoints** for actual fresh
 preparation in both hosts, derived monic contexts and geometric domains,

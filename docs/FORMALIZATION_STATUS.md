@@ -1,10 +1,10 @@
 # End-to-end proof status
 
-**Previous aggregate mathematical checkpoint (2026-10-27).** The audited
-audit passes **5,987 exact endpoints** across **2,305 local source/audit
-modules**, with all **2,312 main pins** matching and only the three standard
-foundational axioms. The default compiler/query cap is 2 GiB; A4's
-documented Hasse exceptions use 4 GiB.
+**Current mathematical checkpoint (2026-10-27).** The current-source
+audit passes **6,028 exact endpoints** across **2,335 local source/audit
+modules**, with all **2,342 main pins** matching and only the three standard
+foundational axioms. The default compiler/query cap is 2 GiB. The
+documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
 **A6d.2d.3a adds 41 checked fresh-prime endpoints.** Actual fresh public
 preparation in both hosts now composes with derived monic contexts,
@@ -13,8 +13,8 @@ collection and moduli-only manual CRT recovery budgets. All four modules
 compile with zero diagnostics; preparation/context retain 2 GiB, while
 the measured cardinality/retry-cost union and its collection consumer use
 4 GiB. The native matrix passes 86 fresh factories and 172 manual routes
-per host. The aggregate audit is pending. Next is A6d.2d.3b outer control,
-root-call policies and final order work. See
+per host. The fresh aggregate axiom audit passes. Next is A6d.2d.3b outer
+control, root-call policies and final order work. See
 [the exact scope](SCHOOF_FRESH_RESIDUE_WORK.md).
 
 **A6d.2d.2 adds 48 checked two-torsion/guard endpoints.** The native-order

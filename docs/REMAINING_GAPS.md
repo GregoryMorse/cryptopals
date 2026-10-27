@@ -202,7 +202,8 @@ A6d.2d.1 now closes 43 CRT/inverse/centering/root endpoints, with
 703 native integer cases per host. The parent counter gate remains open:
 A6d.2d.2 also closes 48 two-torsion/post-primality guard endpoints, including
 zero differences, derived geometric domain and full native power/gcd traces.
-Next is A6d.2d.3 complete supplied-list composition. See
+A6d.2d.3a also closes supplied-list preparation/recovery/CRT in 41 endpoints;
+next is A6d.2d.3b outer control, root-call policies and final order work. See
 [the two-torsion map](SCHOOF_TWO_TORSION_WORK.md). See [the precise integer proof map](SCHOOF_CRT_INTEGER_WORK.md).
 Their exact gates are in [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They do not reopen the proved curve-cardinality correctness theorem.

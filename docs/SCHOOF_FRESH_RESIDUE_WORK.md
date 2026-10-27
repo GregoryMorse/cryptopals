@@ -59,9 +59,10 @@ The supplied-list program executes fresh recovery for each prime and
 collects its computed residue. It derives exact values and ranges, erases
 to the established source-value collection, and has a sum of the actual
 fresh per-prime allowances. Pairwise-coprime prefixes supply the manual
-CRT inverse domain. The complete recovery allowance uses only the
-selected moduli, input height and stopping/check interval widths; no
-unknown residue or actual trace is needed to evaluate that allowance.
+CRT inverse domain. The CRT portion of the recovery allowance uses only
+the selected moduli and stopping/check interval widths. The total adds
+the fresh per-prime allowances for the known field, curve and working
+height; no unknown residue or actual trace is an allowance input.
 The actual trace appears only in the correctness theorem and its interval
 hypotheses. Root construction and automatic prime selection are separate
 outer-counter components.
@@ -103,7 +104,7 @@ cardinality family. Earlier dependency target caps are preserved. This
 exception concerns the union of already established mathematics and is
 not a new runtime resource claim.
 
-<!-- FRESH_RESIDUE_AUDIT -->
+The fresh [aggregate mathematical audit](benchmarks/mathematics-first-proofs.json) passes **6,028 exact endpoints** across **2,335 local source/audit modules**, with all **2,342 main pins** current and standard axioms only. All **60 focused receipts** and **2,457 distinct focused pins** are current. Eight audit-configuration tests and lint/format pass. Native replay is byte-stable. The two new preparation/context families retain 2048 MiB; the measured cardinality/cost union and its collection consumer use 4096 MiB. Source checkpoint: `f5cda5fc`.
 
 ## Remaining mathematical exits, in order
 

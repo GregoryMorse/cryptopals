@@ -1,5 +1,42 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: actual fresh odd-prime recovery and supplied-list CRT
+
+**A6d.2d.3a closes 41 exact mathematical endpoints.** Both current
+counters create fresh factories at every odd prime; their complete fresh
+preparation now composes with computed monic construction, original raw
+signed a/b bounds, derived squarefreeness/cubic-unit/initial component
+domains, actual Frobenius geometry and every factor/sign retry. The
+computed answer is the actual trace residue, without an answer or
+geometry callback. Supplied-prefix collection derives every residue and
+range, erases to the established source-value collection and composes
+with manual CRT recovery. Its CRT allowance uses only selected moduli
+and interval widths; the total adds fresh per-prime allowances for the
+known curve/field and working height. No actual trace is an allowance
+input. Retained potentials remain charged.
+The division-free manual preparation alternative has the identical array.
+
+The native matrix passes **86 fresh factories** and **172 manual routes**
+per host, including repeated/out-of-order roots, exact arrays/degrees,
+raw signed coefficients up to 258 bits and actual nonmonic constructors.
+Preparation work and existing constructor/initialization models pass;
+replay preserves the receipt byte-for-byte. The prior full retry matrix
+continues to supply separate complete retry/state validation. Eight
+audit-configuration tests and lint/format pass. The fresh aggregate
+audit passes **6,028 exact endpoints**, **2,335 local modules**,
+**2,342 main pins**, standard axioms only; all 60 focused receipts and
+2,457 distinct focused pins are current. Preparation/context stay at
+2048 MiB; the measured cardinality/retry-cost union and its collection
+consumer use 4096 MiB, with existing dependency caps preserved. Source:
+`f5cda5fc`. See [the exact proof map](SCHOOF_FRESH_RESIDUE_WORK.md).
+
+Next is **A6d.2d.3b**, outer control/root-call/guard-once/final-order work.
+The parent classical counter remains open, followed by the SEA controller,
+actual prime/degree bounds and supported asymptotic. Field-validation and
+prime-search prices remain separate components. No reserved delegated
+file, protocol, cryptographic distribution or remote operation changed.
+
+
 ## 2026-10-27: complete two-torsion and post-primality curve guards
 
 **A6d.2d.2 is closed in 48 endpoints.** The total source gcd bridge

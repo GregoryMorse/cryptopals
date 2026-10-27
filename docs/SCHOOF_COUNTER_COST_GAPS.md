@@ -65,8 +65,9 @@ silently assumes a favorable auxiliary-prime distribution.
 preparation for each host, generated raw-to-monic contexts, derived
 squarefreeness/cubic-unit/initial component domain, complete odd-prime
 recovery with every retry, supplied-list collection and computed CRT
-recovery. The recovery allowance depends only on the selected prime
-list, input height and interval widths. The new native matrix passes 86
+recovery. The CRT allowance uses only the selected moduli and interval
+widths; the total adds fresh per-prime allowances for the known field,
+curve and working height. The new native matrix passes 86
 fresh factories and 172 manual routes per host. See
 [the exact proof map](SCHOOF_FRESH_RESIDUE_WORK.md).
 
