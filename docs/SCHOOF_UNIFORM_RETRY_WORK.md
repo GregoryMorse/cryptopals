@@ -1,9 +1,10 @@
 # Uniform retry bounds and once-only entry
 
 This mathematics-only component closes the common-envelope and first-entry
-proof obligations **A6d.2c.3c.1–2**. It does not close the remaining native
-full-retry validation **A6d.2c.3c.3**, the classical counter/CRT composition,
-SEA controller costs, or prime/degree/asymptotic bounds.
+proof obligations **A6d.2c.3c.1–2**. The subsequent
+[complete native validation](SCHOOF_RETRY_VALIDATION.md) closes
+**A6d.2c.3c.3** and the full retry gate. Classical counter/CRT composition,
+SEA controller costs and prime/degree/asymptotic bounds remain open.
 
 The proofs extend the [generated retry evaluator](SCHOOF_GENERATED_RETRY_WORK.md).
 They use its computed children and retained runtime, rather than supplying
@@ -135,19 +136,18 @@ The [combined current-source audit](benchmarks/mathematics-first-proofs.json) pa
 
 The new theorems compose the already audited manual arithmetic routes.
 Existing primitive/constructor native receipts remain evidence for those
-components. They are **not** represented as a new full native retry-tree
-check. That remaining check must compare complete Python/C# arithmetic
-traces and states, including repeated splits, both split kinds, degree-96
-dispatch, long inherited roots, and stopped prefixes.
+components. The subsequent [62-case full native matrix](SCHOOF_RETRY_VALIDATION.md)
+now validates complete Python/C# arithmetic streams and retained states,
+including repeated continuations, all three factor/sign branches,
+degree-96 dispatch, long inherited roots and stopped prefixes. This
+closes the remaining native gate.
 
-The ordered next exits are:
+The four ordered next exits are:
 
-1. **A6d.2c.3c.3:** complete native arithmetic retry validation; the parent
-   retry gate stays open until this passes.
-2. **A6d.2d:** whole classical counter and CRT bit-work composition.
-3. **A6d.2e:** whole SEA controller and deterministic fallback bit work.
-4. **A6e.1:** actual auxiliary-prime search and selected-degree bounds.
-5. **A6e.2:** the precise supported end-to-end asymptotic.
+1. **A6d.2d:** whole classical counter and CRT bit-work composition.
+2. **A6d.2e:** whole SEA controller and deterministic fallback bit work.
+3. **A6e.1:** actual auxiliary-prime search and selected-degree bounds.
+4. **A6e.2:** the precise supported end-to-end asymptotic.
 
 Protocol execution, distribution hypotheses and whole-challenge recovery
 probability accounting stay in the separate delegated workstream.

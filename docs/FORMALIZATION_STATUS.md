@@ -5,6 +5,12 @@ audit passes **5,896 exact endpoints** across **2,281 local source/audit
 modules**, with all **2,288 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
+
+**Complete retry gate A6d.2c is closed.** The generated/uniform/first-entry
+Lean proofs now have [full source arithmetic validation](SCHOOF_RETRY_VALIDATION.md):
+62 calls per language, complete retained state, 100 constructors and 91
+visited nodes per host. The next mathematical proof exit is classical
+counter/CRT bit-work composition A6d.2d; four cost/parameter exits remain.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
 all five A3a multiplication/square/decoder schedules are closed. A3b.1
 adds 124 endpoints closing all 107 additional point-primitive instructions

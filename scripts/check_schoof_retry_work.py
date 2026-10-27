@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import copy
 import inspect
 import json
 import textwrap
@@ -101,6 +102,20 @@ class PythonTree:
             _trace_on_component=self.visit, RecordingList=loops.RecordingList
         )
         tree = ast.parse(textwrap.dedent(inspect.getsource(schoof._trace_on_component)))
+        function = tree.body[0]
+        handler = next(
+            node for node in function.body if isinstance(node, ast.Try)
+        ).handlers[0]
+        assert (
+            isinstance(handler.type, ast.Name)
+            and handler.type.id == "_SplitTorsionComponent"
+        )
+        assert handler.name == "split"
+        resume = copy.deepcopy(function)
+        resume.name = "_resume"
+        resume.args.args.append(ast.arg("split"))
+        resume.body = copy.deepcopy(handler.body)
+        tree.body.append(resume)
         if observed:
             for node in ast.walk(tree):
                 if (
@@ -116,6 +131,7 @@ class PythonTree:
             self.namespace,
         )
         self.body = self.namespace["_trace_on_component"]
+        self.resume = self.namespace["_resume"]
         self.namespace["_trace_on_component"] = self.visit
 
     def create(self, p, a, b, raw, root, parent):
@@ -189,13 +205,9 @@ class PythonTree:
             if seed is None:
                 answer = self.body(ring, field, ell)
             else:
-                # The literal source catch-body's split, eager children,
-                # ordered recursive calls, distinctness and final selection.
-                children = ring.split(seed)
-                residues = {self.visit(child, field, ell) for child in children}
-                if len(residues) != 1:
-                    raise ArithmeticError("component trace disagreement")
-                answer = residues.pop()
+                answer = self.resume(
+                    ring, field, ell, schoof._SplitTorsionComponent(seed)
+                )
             node.update(outcome="selected", value=answer)
             return answer
         except ValueError:

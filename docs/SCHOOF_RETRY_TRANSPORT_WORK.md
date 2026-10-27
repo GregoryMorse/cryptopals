@@ -75,8 +75,9 @@ explicit.** The subsequent [75-endpoint generated-evaluator component](SCHOOF_GE
 now derives the local law from the actual recursive visits and computed
 splits, closing A6d.2c.3b. The subsequent [58-endpoint composition](SCHOOF_UNIFORM_RETRY_WORK.md)
 derives the common envelope and once-only raw first-entry cost and exact
-trace, closing A6d.2c.3c.1–2. Full native retry validation A6d.2c.3c.3,
-whole-counter/SEA cost and the asymptotic gates remain open.
+trace, closing A6d.2c.3c.1–2. [Complete native validation](SCHOOF_RETRY_VALIDATION.md)
+now closes A6d.2c.3c.3 and the complete retry gate. Whole-counter/SEA
+cost and parameter/asymptotic gates remain open.
 
 ## Retry composition status
 
@@ -90,12 +91,13 @@ whole-counter/SEA cost and the asymptotic gates remain open.
    kinds/signs and global inherited-root width. Raw normalization,
    initialization and the first checks/trace are composed once with exact
    retained state and total geometric trace correctness.
-3. **A6d.2c.3c.3 — full native arithmetic retry validation.** Compare full
-   Python/C# traces and states for repeated factor/sign splits, dispatch
-   thresholds, inherited roots and stopped prefixes.
+3. **A6d.2c.3c.3 — closed by complete native validation.** The
+   [62-case matrix](SCHOOF_RETRY_VALIDATION.md) checks both source streams,
+   all retained state, repeated continuations, all three factor/sign
+   branches, dispatch thresholds, inherited roots and stopped prefixes.
 
-The remaining exit precedes classical counter/CRT cost, SEA controller and
-fallback cost, auxiliary-prime parameter bounds and asymptotic substitution.
+The complete retry exit is closed. Next are classical counter/CRT cost,
+SEA controller/fallback cost, auxiliary-prime parameters and asymptotic substitution.
 All are deterministic mathematics. The independently delegated protocol
 and cryptographic distribution work is outside this checkpoint.
 

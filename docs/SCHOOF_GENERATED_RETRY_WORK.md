@@ -9,8 +9,9 @@ equals the established source retry result on the genuine geometric domain.
 
 **Subsequent A6d.2c.3c.1–2 is closed in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md):**
 the common descendant envelope and once-only raw first-entry cost and exact
-trace correctness are derived. Full native arithmetic retry validation
-A6d.2c.3c.3 and the wider counter/SEA bit-cost gates remain open.
+trace correctness are derived. [Full native arithmetic validation](SCHOOF_RETRY_VALIDATION.md)
+also closes A6d.2c.3c.3 and the complete retry gate. Whole counter/SEA
+bit-cost and parameter/asymptotic gates remain open.
 
 | Source / audit | Endpoints | Derived result |
 | --- | ---: | --- |
@@ -91,7 +92,8 @@ or recovery-probability hypothesis is introduced here.
 
 ## Original exit A6d.2c.3c and subsequent status
 
-Items 1–2 below are now closed by [the 58-endpoint composition](SCHOOF_UNIFORM_RETRY_WORK.md). Item 3 remains open.
+Items 1–2 below are closed by [the 58-endpoint composition](SCHOOF_UNIFORM_RETRY_WORK.md).
+Item 3 is closed by [the complete native validation](SCHOOF_RETRY_VALIDATION.md).
 
 1. Bound every computed descendant budget by a justified common expression
    in the original height, global raw input width, original degree and
@@ -115,5 +117,6 @@ The [combined current-source audit](benchmarks/mathematics-first-proofs.json) pa
 The [earlier proper-factor](benchmarks/schoof-proper-split-work-checks.json)
 and [whole-norm constructor](benchmarks/schoof-whole-norm-work-checks.json)
 receipts remain source-pinned evidence for those local native components.
-This checkpoint changes Lean proofs and audit/documentation only. It
-does not claim a new complete native retry-tree check.
+This earlier component changed Lean proofs and audit/documentation only.
+The subsequent [complete native check](SCHOOF_RETRY_VALIDATION.md) supplies
+the full retry-tree validation and closes the parent retry gate.

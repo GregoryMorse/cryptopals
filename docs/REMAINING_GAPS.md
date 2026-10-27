@@ -176,17 +176,18 @@ child domain/coverage preservation and exact trace/source-reference result.
 descendant envelope across reducer dispatch, both split kinds/signs and
 global inherited-root width; once-only prechecks, raw construction and
 initialization; exact first-entry trace correctness. See
-[the new proof map](SCHOOF_UNIFORM_RETRY_WORK.md). Full native arithmetic
-retry validation remains **A6d.2c.3c.3**. The parent retry gate stays open.
-No full retry/counter/controller cost closure is inferred from this substep.
+[the uniform proof map](SCHOOF_UNIFORM_RETRY_WORK.md). The subsequent
+[62-case native validation](SCHOOF_RETRY_VALIDATION.md) closes A6d.2c.3c.3
+and the complete A6d.2c retry-cost gate. Whole counter/controller cost
+closure is not inferred from this completed retry component.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-Five remaining arithmetic/complexity exits cover full native retry
-validation, classical counter/CRT composition, SEA controller/fallback
-composition, actual prime/degree parameters and the supported asymptotic.
+Four remaining arithmetic/complexity exits cover classical counter/CRT
+composition, SEA controller/fallback composition, actual prime/degree
+parameters and the supported asymptotic.
 Their exact gates are in [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They do not reopen the proved curve-cardinality correctness theorem.
 A3c.2b also closes the complete computed-domain scalar group theorem and

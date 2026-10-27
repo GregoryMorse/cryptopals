@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). A6d.2c.3c.3 remains: full native arithmetic retry traces. Classical counter/CRT and SEA controller/fallback costs follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. Next is A6d.2d classical counter/CRT cost, followed by SEA controller/fallback cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -35,7 +35,7 @@ See [the complete 17-module proof map](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 This includes original signed inputs, rejected calls, computed preparation,
 all miss/hit work, fresh Python calls and actual retained C# public sessions.
 
-The remaining cost work has **five proof exits**, each specified in
+The remaining cost work has **four proof exits**, each specified in
 [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They are deterministic algebra, number theory and arithmetic complexity;
 no protocol or cryptographic distribution obligation is introduced.
@@ -121,7 +121,7 @@ factors and both child constructors have complete bounds and work. See
 manual sign inverse, both quotient-ring roots, exact guards and both
 constructors have complete bounds, derived acceptance and composed work.
 See [the whole-norm proof map](SCHOOF_WHOLE_NORM_WORK.md).
-This closes A6d.2c.2. Next is A6d.2c.3: complete generated retry work.
+This closes A6d.2c.2. The generated retry composition and its native validation are also closed below.
 
 **A6d.2c.3a adds 53 endpoints:** retained recursive visits have complete
 state/query/payload/work contracts; actual eager/lazy child roots preserve
@@ -134,8 +134,10 @@ its own partial tree and local accounting law, complete work over computed
 visited budgets, both child domains/coverage, and exact trace correctness
 with equality to either source backend. See
 [the generated retry map](SCHOOF_GENERATED_RETRY_WORK.md).
-Next is **A6d.2c.3c**, the common arithmetic envelope, once-only first-entry
-composition and complete native retry traces. The full retry gate remains open.
+**A6d.2c.3c.1–2 close 58 further endpoints** for the common envelope and
+once-only raw first entry. [The complete 62-case native check](SCHOOF_RETRY_VALIDATION.md)
+now closes A6d.2c.3c.3 and the full A6d.2c retry-cost gate. Next is the
+classical counter/CRT arithmetic composition A6d.2d.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
