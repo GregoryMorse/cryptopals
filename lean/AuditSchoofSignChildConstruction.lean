@@ -1,0 +1,12 @@
+import SchoofSignChildConstruction
+
+#print axioms Cryptopals.SchoofSignChildConstruction.generated_room
+#print axioms Cryptopals.SchoofSignChildConstruction.child_room
+#print axioms Cryptopals.SchoofSignChildConstruction.same_initial
+#print axioms Cryptopals.SchoofSignChildConstruction.root_bounds
+#print axioms Cryptopals.SchoofSignChildConstruction.root_laws
+#print axioms Cryptopals.SchoofSignChildConstruction.both_generated
+#print axioms Cryptopals.SchoofSignChildConstruction.both_accept
+#print axioms Cryptopals.SchoofSignChildConstruction.complete_cost
+#print axioms Cryptopals.SchoofSignChildConstruction.child_geometric_valid
+#print axioms Cryptopals.SchoofSignChildConstruction.degree_sign_mass

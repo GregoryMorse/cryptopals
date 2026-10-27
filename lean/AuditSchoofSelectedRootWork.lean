@@ -1,0 +1,13 @@
+import SchoofSelectedRootWork
+
+#print axioms Cryptopals.SchoofSelectedRootWork.root_canonical
+#print axioms Cryptopals.SchoofSelectedRootWork.root_length
+#print axioms Cryptopals.SchoofSelectedRootWork.opposite_canonical
+#print axioms Cryptopals.SchoofSelectedRootWork.opposite_length
+#print axioms Cryptopals.SchoofSelectedRootWork.root_exact
+#print axioms Cryptopals.SchoofSelectedRootWork.opposite_exact
+#print axioms Cryptopals.SchoofSelectedRootWork.root_bounded
+#print axioms Cryptopals.SchoofSelectedRootWork.state_valid
+#print axioms Cryptopals.SchoofSelectedRootWork.units_preserved
+#print axioms Cryptopals.SchoofSelectedRootWork.potential_preserved
+#print axioms Cryptopals.SchoofSelectedRootWork.complete_cost

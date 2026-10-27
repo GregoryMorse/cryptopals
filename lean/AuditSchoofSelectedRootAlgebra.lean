@@ -1,0 +1,13 @@
+import SchoofSelectedRootAlgebra
+
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.selected_square
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.selected_zero
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.opposite_distinct
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.remainder_residue
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.selected_residue
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.inverse_residue
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.norm_residue
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.selected_curve
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.opposite_curve
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.two_residue_nonzero
+#print axioms Cryptopals.SchoofSelectedRootAlgebra.selected_distinct

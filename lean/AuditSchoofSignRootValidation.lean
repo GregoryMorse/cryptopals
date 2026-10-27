@@ -1,0 +1,11 @@
+import SchoofSignRootValidation
+
+#print axioms Cryptopals.SchoofSignRootValidation.square_valid
+#print axioms Cryptopals.SchoofSignRootValidation.square_units
+#print axioms Cryptopals.SchoofSignRootValidation.square_cost
+#print axioms Cryptopals.SchoofSignRootValidation.square_acceptance
+#print axioms Cryptopals.SchoofSignRootValidation.fields
+#print axioms Cryptopals.SchoofSignRootValidation.state_valid
+#print axioms Cryptopals.SchoofSignRootValidation.units_preserved
+#print axioms Cryptopals.SchoofSignRootValidation.complete_cost
+#print axioms Cryptopals.SchoofSignRootValidation.accepted_of_geometry

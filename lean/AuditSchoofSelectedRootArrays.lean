@@ -1,0 +1,11 @@
+import SchoofSelectedRootArrays
+
+#print axioms Cryptopals.SchoofSelectedRootArrays.root_reduced
+#print axioms Cryptopals.SchoofSelectedRootArrays.opposite_reduced
+#print axioms Cryptopals.SchoofSelectedRootArrays.roots_bounded
+#print axioms Cryptopals.SchoofSelectedRootArrays.root_meaning
+#print axioms Cryptopals.SchoofSelectedRootArrays.opposite_meaning
+#print axioms Cryptopals.SchoofSelectedRootArrays.norm_zero
+#print axioms Cryptopals.SchoofSelectedRootArrays.root_curve
+#print axioms Cryptopals.SchoofSelectedRootArrays.opposite_curve
+#print axioms Cryptopals.SchoofSelectedRootArrays.roots_distinct

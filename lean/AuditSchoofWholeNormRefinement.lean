@@ -1,0 +1,8 @@
+import SchoofWholeNormRefinement
+
+#print axioms Cryptopals.SchoofWholeNormRefinement.norm_empty
+#print axioms Cryptopals.SchoofWholeNormRefinement.root_none
+#print axioms Cryptopals.SchoofWholeNormRefinement.y_gcd_not_whole
+#print axioms Cryptopals.SchoofWholeNormRefinement.y_gcd_not_nilpotent
+#print axioms Cryptopals.SchoofWholeNormRefinement.coefficient_cases
+#print axioms Cryptopals.SchoofWholeNormRefinement.prefix_and_second_cost

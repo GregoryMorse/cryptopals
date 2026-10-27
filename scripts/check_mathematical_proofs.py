@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofCoefficientGcdWork",
+    "SchoofComputedSignInverse",
+    "SchoofSelectedRootAlgebra",
+    "SchoofWholeNormRefinement",
+    "SchoofSelectedRootArrays",
+    "SchoofSelectedRootWork",
+    "SchoofSignRootValidation",
+    "SchoofSignChildConstruction",
+    "SchoofWholeNormSplitWork",
     "SchoofNormQuotientModel",
     "SchoofSignedTraceOperands",
     "SchoofSplitGcdPrefix",
@@ -1824,8 +1833,19 @@ def main() -> None:
         "initialization acceptance and generated runtime contracts follow "
         "from computed arithmetic. Parent state, both children and lazy "
         "cubic potentials are charged without repeating a constructor. "
-        "Whole-norm coefficient/sign construction remains open in "
-        "A6d.2c.2b; complete retry-tree work remains open in A6d.2c.3. "
+        "A6d.2c.2b adds 80 endpoints for complete whole-norm coefficient/sign "
+        "construction. The actual second gcd excludes quadratic nilpotents "
+        "under squarefreeness and selects proper factors or a computed checked "
+        "inverse. Quotient-ring algebra derives both ordinate curve equations "
+        "and distinctness without irreducibility or algebraic closure. Exact "
+        "host negation/product arrays, all root validation and both constructor "
+        "costs retain actual state and cubic potentials. CSharp performs its "
+        "explicit square check; Python retains both eager child checks. "
+        "Same-modulus normalization and raw-width room are derived from "
+        "generated construction. Actual computed branch reports supply "
+        "accepted initialized children and complete local work, without a "
+        "proposed inverse, successful split or assumed branch cost. This "
+        "closes A6d.2c.2; complete retry-tree work remains open in A6d.2c.3. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

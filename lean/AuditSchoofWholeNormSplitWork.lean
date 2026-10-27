@@ -1,0 +1,11 @@
+import SchoofWholeNormSplitWork
+
+#print axioms Cryptopals.SchoofWholeNormSplitWork.after_valid
+#print axioms Cryptopals.SchoofWholeNormSplitWork.empty_norm
+#print axioms Cryptopals.SchoofWholeNormSplitWork.proper_y
+#print axioms Cryptopals.SchoofWholeNormSplitWork.prefix_cost
+#print axioms Cryptopals.SchoofWholeNormSplitWork.complete_cost
+#print axioms Cryptopals.SchoofWholeNormSplitWork.children_good
+#print axioms Cryptopals.SchoofWholeNormSplitWork.parent_valid
+#print axioms Cryptopals.SchoofWholeNormSplitWork.parent_units
+#print axioms Cryptopals.SchoofWholeNormSplitWork.actual_sign_guards_accept
