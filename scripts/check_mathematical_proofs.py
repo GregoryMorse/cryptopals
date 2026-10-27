@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofReducedTraceOperands",
+    "SchoofDerivativeWork",
+    "SchoofOddTorsionChecksWork",
+    "SchoofVerifiedInitialAttemptWork",
     "SchoofPreparedStartContracts",
     "SchoofPreparedAttemptWork",
     "SchoofConstructedPointAttempt",
@@ -1752,6 +1756,17 @@ def main() -> None:
         "factor/sign retry costs are next in A6d.2c. "
         "Complete component attempts are closed; full retries/counters/controllers "
         "and prime-selection bit-cost composition remain open. "
+        "A6d.2c.1 closes reached failure operands and the one-time odd-torsion "
+        "prechecks in 50 endpoints. Canonical shape, strict modulus-degree "
+        "bounds, coefficient heights and nonunit failure are derived for "
+        "the actual split payload. Derivative preparation and both computed "
+        "inverse checks have complete rejection and accepted work, including "
+        "the lazy cubic potential. Their reached state feeds the first trace "
+        "without repeating construction. Squarefreeness and cubic coprimality "
+        "derive global acceptance; under these geometric input laws the "
+        "new result equals the established full attempt's result. All failure "
+        "prefixes and unit-cache preservation are included. Actual split/child "
+        "construction and complete retry-tree work remain open in A6d.2c. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

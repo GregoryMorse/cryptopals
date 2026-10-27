@@ -1,0 +1,13 @@
+import SchoofOddTorsionChecksWork
+
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.derivative_reduced
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.loaded_reduced
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.loaded_valid
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.state_valid
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.units_preserved
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.rejected_squarefree_state
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.acceptance_some_iff
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.acceptance_iff
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.complete_cost
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.cubic_unit_of_coprime
+#print axioms Cryptopals.SchoofOddTorsionChecksWork.accepted_of_geometry
