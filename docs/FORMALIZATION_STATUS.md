@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Previous aggregate mathematical checkpoint (2026-10-27).** The full
-audit passes **6,289 exact endpoints** across **2,507 local source/audit
-modules**, with all **2,514 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-27).** The current-source
+audit passes **6,362 exact endpoints** across **2,521 local source/audit
+modules**, with all **2,528 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -13,8 +13,8 @@ accepted/rejected costs and eager signed-modulus/denominator validation
 compose. Integer/modular answers are compatible, including composite
 coefficient rings. The 719-call native matrix per host checks ordered
 states/operands and independent references. The series-ring gate A6d.2e.1
-is closed; next is A6d.2e.2 eta generation/extraction. The new aggregate
-audit is pending. See [the division proof map](SEA_SERIES_DIVISION_WORK.md).
+is closed; next is A6d.2e.2 eta generation/extraction. The fresh aggregate
+axiom audit passes. See [the division proof map](SEA_SERIES_DIVISION_WORK.md).
 
 **A6d.2e.1b adds 96 loop endpoints.** Eight modules compile at 2048 MiB
 with zero diagnostics. Complete power/guarded-inverse costs, derived
@@ -31,9 +31,10 @@ product/reduction work and geometric/linear-bit inverse-prefix envelopes
 are derived from original inputs. The 438-call native matrix per host
 checks exact ordered operands and outputs, full product allowances and
 integer inverse prefixes. Eleven audit-configuration tests and owned Python
-lint/format pass. The fresh aggregate axiom audit passes. Next is
-the now-closed A6d.2e.1b power/inverse loop cost, followed by the open
-division/validation and remaining SEA components. See [the proof map](SEA_SERIES_ARITHMETIC_WORK.md).
+lint/format pass. The fresh aggregate axiom audit passes. Both subsequent
+power/inverse-loop and division/validation composition are now closed;
+eta generation/extraction and the remaining SEA components follow.
+See [the proof map](SEA_SERIES_ARITHMETIC_WORK.md).
 
 **A6d.2d.3a adds 41 checked fresh-prime endpoints.** Actual fresh public
 preparation in both hosts now composes with derived monic contexts,

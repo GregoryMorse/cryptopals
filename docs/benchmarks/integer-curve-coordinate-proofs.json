@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T19:08:17.660716+00:00",
+  "recordedAtUtc": "2026-10-27T20:10:08.779737+00:00",
   "passed": true,
   "status": "M16-integer-character-cubic-lift-and-finite-scan-closed",
   "theorems": 39,
@@ -31,8 +31,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 6289,
-  "localDependencyModules": 2507,
+  "combinedMathematicalEndpoints": 6362,
+  "localDependencyModules": 2521,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -890,6 +890,13 @@
     {
       "name": "SeriesCoefficientWork",
       "modules": [
+        "SEASeriesExactDivision",
+        "SEASeriesEuclidStart",
+        "SEASeriesModularDivision",
+        "SEASeriesModularWork",
+        "SEASeriesDivisionWork",
+        "SEASeriesDenominatorValidation",
+        "SEASeriesContextValidation",
         "SEASeriesPowerSchedule",
         "SEASeriesStreams",
         "SEASeriesPowerWork",
@@ -903,10 +910,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 167,
+      "theorems": 240,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "25e455d6e0927bcc4ffd55aa5ba35a90037242dc3823f7345ed6cc88d5037e7d"
+      "querySourceSha256": "4c316bc94e9dc306b9a3215595d6f6e537bb14a74aa2db62a8cf35a3036f9d9b"
     }
   ],
   "theoremNames": [
@@ -2186,10 +2193,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "9b3aa4cad0638ca775b00e6c506ec493f27cd0ad24fadbcf6cd2c8aaf834c394",
+    "lean/lakefile.toml": "e1d0931200bd7ce23302ddddce53be0109608732f64cd1bcf1f55a9eed6f782e",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "9aaf0f93157ef1ee1306d0e651c2833219974aab096e5b2169f6c681f60c614c",
+    "scripts/check_mathematical_proofs.py": "34b72baa9118515bf418b409df3b7896091aa0255cf6b0c64f3090aa5ac6fe55",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3656,13 +3663,26 @@
     "lean/SEASeriesInverseLoop.lean": "bad7d1dba42c4cb09d088bf6aa8c3f4c35675c2d66d7b59b5c45495b3c12f7c4",
     "lean/AuditSEASeriesInverseLoop.lean": "dc0141f19797442bf05775efe60205ba8f429b276dd72f1ebe031c035cd204af",
     "lean/SEASeriesInverseWork.lean": "5c416bb9d469a8f5dcd7048d834b1a2df39a8f68b2d5107799531cdebdf2e1b2",
-    "lean/AuditSEASeriesInverseWork.lean": "ee1b73b6115b755edf85241ea6db3c9d49eda80751451f031de5dc1c0c81a20c"
+    "lean/AuditSEASeriesInverseWork.lean": "ee1b73b6115b755edf85241ea6db3c9d49eda80751451f031de5dc1c0c81a20c",
+    "lean/SEASeriesExactDivision.lean": "612e82ef6af13cf10cf20d743456f43c6265da80c9fa182ad1f17ac4654aebd1",
+    "lean/AuditSEASeriesExactDivision.lean": "de3f5077fe778a273daa4144fb1c74e2d3cb2c688f4d962040425d39306a9e36",
+    "lean/SEASeriesEuclidStart.lean": "ef0e097d5f517f4375055f0401d126cb759b66df3cd23b7204ae050ec6a62398",
+    "lean/AuditSEASeriesEuclidStart.lean": "c18a0a2e5e5797aee15bff20c210ea11e2278d23d145fe090dad08e64b07f2ee",
+    "lean/SEASeriesModularDivision.lean": "bb6734371b76cdacdb49061402af9e089ed3fa9d3a6d835cee784a0382c9500f",
+    "lean/AuditSEASeriesModularDivision.lean": "f6368b9aa5206f71b3750ad7adce6d745c726b0cf064b035cabc0b98eaeec216",
+    "lean/SEASeriesModularWork.lean": "5000730cde94bb5d7d2d394e79fdac81b3cac731bfe0a8e5f0a4e901a7d35775",
+    "lean/AuditSEASeriesModularWork.lean": "7a0d6aa3fdea4c3e5002cee4fe89b379d402a3a23c0dffa3641b8562e935464c",
+    "lean/SEASeriesDivisionWork.lean": "ba0e57ef0f7be71a13a50d98611a160a08abd8c1fca9ce1dad57accf63518fb8",
+    "lean/AuditSEASeriesDivisionWork.lean": "2a189867de9e56427703bd6623207a0991b0ebc99bead57766d6fb314ff7666d",
+    "lean/SEASeriesDenominatorValidation.lean": "0a9c33bbe9b5d7d632a563e333e22b5cc0095d6dc36370bd5211831b8ccb352b",
+    "lean/AuditSEASeriesDenominatorValidation.lean": "1ac38cc6f82ef9d83d8c0cd75e5ba54d2e6f73e9c3af12bd4c76129fdab8ad37",
+    "lean/SEASeriesContextValidation.lean": "314cd79622cdb0378ffc1f4e4b1b8675b2bc07e0c025dcca08f6d0042e8f7514",
+    "lean/AuditSEASeriesContextValidation.lean": "81c7bf1433187327d4201704e205d128b1335d9bfe3bd4a43217f0869be1d9d0"
   },
   "scope": "Pure deterministic mathematics over an explicitly prime odd field. The actual manual integer power yields Euler criterion; all decoder and checked-return branches, signed reduction and zero/square classification are exact. Raw and pre-normalized integer cubic evaluation agree with the field polynomial for arbitrary signed inputs and coefficients. Both short-Weierstrass and Montgomery coordinate predicates accept exactly field-square ordinates. The existing total manual canonical-root program supplies exact bounded lifts and minimum ordinates; absence iff the integer character rejects. Complete finite first-lift scans preserve canonical coordinates, return exact next cursor and first-success count, and exhaust iff every field coordinate rejects. Montgomery zero has lift (0,0), so its unfiltered full scan always succeeds. Scan cost counts root/predicate calls, not their internal bit work. No claim of exact order from zero x, filtered-candidate success, native compiler/AST, historical raw-word point propagation, protocol or cryptographic distribution.",
   "subsequentClassicalCounterBoundaryGateClosed": true,
   "subsequentCounterBoundaryReceipt": "schoof-counter-boundary-work-proofs.json",
   "currentMathRemainingExits": [
-    "A6d.2e.1c",
     "A6d.2e.2",
     "A6d.2e.3",
     "A6d.2e.4",
@@ -3673,5 +3693,7 @@
   "subsequentSeaSeriesArithmeticGateClosed": true,
   "subsequentSeaSeriesReceipt": "sea-series-arithmetic-work-proofs.json",
   "subsequentSeaSeriesLoopGateClosed": true,
-  "subsequentSeaSeriesLoopReceipt": "sea-series-loop-work-proofs.json"
+  "subsequentSeaSeriesLoopReceipt": "sea-series-loop-work-proofs.json",
+  "subsequentSeaSeriesDivisionGateClosed": true,
+  "subsequentSeaSeriesDivisionReceipt": "sea-series-division-work-proofs.json"
 }

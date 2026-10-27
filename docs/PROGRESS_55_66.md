@@ -1,5 +1,41 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: Complete exact/modular coefficient division and validation
+
+**A6d.2e.1c closes 73 endpoints across seven modules**, each compiled at
+2048 MiB with zero diagnostics. Exact signed division reconstructs the
+numerator and has identical host acceptance/rejection. Raw CSharp and
+reduced Python Euclidean starts coincide after one step; the full raw
+entry, generated states, signed coefficients/products, normalization and
+nonunit guard have complete original-input cost bounds. Accepted integer
+and modular answers commute, including composite coefficient rings.
+Signed modulus validation rejects before arithmetic. The eager denominator
+prelude retains every call, including zero numerators and its first
+nonunit failure, derives exact successful counts and complete costs, and
+accepts a certified prime characteristic exceeding the denominator range.
+
+The offline native matrix passes 719 boundary calls per host, including
+63 validation ranges, 1,016 attempted divisions, 368 validation checks,
+40 inexact rejections, 74 nonunit rejections, 20 failed ranges and eight
+invalid signed-modulus calls. All ordered states, quotients, coefficients,
+products and remainders match. CSharp uses 380 negative factors; actual
+raw products reach 769 bits. Independent library gcd/inverse references
+check results only; implementations and proof routes remain manual.
+Replay is byte-stable. Eleven configuration tests and owned Python
+lint/format pass. The aggregate audit passes 6,362 exact endpoints, 2,521
+local source/audit modules and 2,528 main pins, standard axioms only;
+all 64 focused receipts and 2,656 distinct focused pins are current.
+New compiler/query caps retain 2048 MiB; historical dependency ownership,
+build requirements and caps are preserved. Source: `673e43c1`.
+
+This closes the series-ring gate A6d.2e.1. Next is A6d.2e.2 actual eta
+generation/extraction and both Newton orders with derived integer heights.
+Elkies, Atkin, complete SEA controller/fallback costs, actual field-bit
+parameters and supported asymptotics remain open. See
+[the division proof map](SEA_SERIES_DIVISION_WORK.md). The six delegated
+files remain unchanged; the work is pure deterministic mathematics.
+
+
 ## 2026-10-27: Complete SEA series power and unit-inverse loops
 
 **A6d.2e.1b closes 96 endpoints across eight modules**, each compiled at

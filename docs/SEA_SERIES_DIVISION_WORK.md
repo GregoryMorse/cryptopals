@@ -7,7 +7,16 @@ denominator validation. Together with the preceding product and loop
 proofs, this closes the coefficient-series-ring gate A6d.2e.1. Eta
 generation/extraction is the next mathematical obligation.
 
-<!-- SEA_DIVISION_AUDIT -->
+The fresh aggregate audit passes **6,362 exact endpoints** across **2,521
+local source/audit modules**, with **2,528 main pins** current. All previous
+6,289 names and all 73 new names are retained. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. All 64 focused receipts and 2,656
+distinct focused pins are current. Eleven audit-configuration tests and
+owned Python lint/format pass. Native replay is byte-stable. Every new
+source/audit and the separate series axiom query retains 2048 MiB;
+existing dependency owners, build-order requirements and caps, including
+historical 2304 MiB SEA dependencies, are preserved. Source checkpoint:
+`673e43c1`.
 
 ## Exact proof map
 
