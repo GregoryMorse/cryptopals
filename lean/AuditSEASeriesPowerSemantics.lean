@@ -1,0 +1,9 @@
+import SEASeriesPowerSemantics
+
+#print axioms Cryptopals.SEASeriesPowerSemantics.update_stream
+#print axioms Cryptopals.SEASeriesPowerSemantics.run_stream
+#print axioms Cryptopals.SEASeriesPowerSemantics.entry_stream
+#print axioms Cryptopals.SEASeriesPowerSemantics.unit_agrees
+#print axioms Cryptopals.SEASeriesPowerSemantics.formal_power_coefficient
+#print axioms Cryptopals.SEASeriesPowerSemantics.integer_power_coefficient
+#print axioms Cryptopals.SEASeriesPowerSemantics.modular_power_coefficient

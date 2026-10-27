@@ -127,4 +127,14 @@ theorem modular_values (context : Context) (p : Nat) (mode : context.modulus=som
       SEAEtaPhase.collectInverseArray (fun i => (input.getD i 0 : ZMod p)) rounds :=
   initial_mapped (Int.castRingHom (ZMod p)) context (modular_normalization context p mode) input rounds
 
+theorem coefficient_exact (f : Int→+*R) (context : Context)
+    (preserves : ∀ value, f (normalize context value)=f value) (input : List Int) (rounds n : Nat)
+    (inside : n<rounds+1) :
+    stream f (run context input rounds [1]).values n=SEAEtaPhase.inverseUnitCoefficient (stream f input) n := by
+  have same := initial_mapped f context preserves input rounds
+  rw [SEAEtaPhase.inverse_array_matches_coefficients] at same
+  have cell := congrArg (fun values : List R => values.getD n 0) same
+  rw [mapped_getD,List.getD_eq_getElem _ (0 : R) (by rw [List.length_ofFn]; exact inside),List.getElem_ofFn] at cell
+  exact cell
+
 end Cryptopals.SEASeriesInverseLoop

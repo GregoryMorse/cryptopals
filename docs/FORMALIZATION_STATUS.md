@@ -1,10 +1,19 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-27).** The current-source
+**Previous aggregate mathematical checkpoint (2026-10-27).** The full
 audit passes **6,193 exact endpoints** across **2,491 local source/audit
 modules**, with all **2,498 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
+
+**A6d.2e.1b adds 96 loop endpoints.** Eight modules compile at 2048 MiB
+with zero diagnostics. Complete power/guarded-inverse costs, derived
+reached states, exact counts and actual formal power/two-sided inverse
+semantics compose. The 548-call native matrix per host agrees on ordered
+operands, guard rejection and original-input budgets. Eleven audit-
+configuration tests and owned Python lint/format pass. The new aggregate
+audit is pending. Next is A6d.2e.1c division and validation. See
+[the loop proof map](SEA_SERIES_LOOP_WORK.md).
 
 **A6d.2e.1a adds 71 series-arithmetic endpoints.** Four modules
 compile at 2048 MiB with zero diagnostics. Complete signed truncated
@@ -13,8 +22,8 @@ are derived from original inputs. The 438-call native matrix per host
 checks exact ordered operands and outputs, full product allowances and
 integer inverse prefixes. Eleven audit-configuration tests and owned Python
 lint/format pass. The fresh aggregate axiom audit passes. Next is
-A6d.2e.1b power/inverse loop cost, followed by division/validation and
-the remaining SEA components. See [the proof map](SEA_SERIES_ARITHMETIC_WORK.md).
+the now-closed A6d.2e.1b power/inverse loop cost, followed by the open
+division/validation and remaining SEA components. See [the proof map](SEA_SERIES_ARITHMETIC_WORK.md).
 
 **A6d.2d.3a adds 41 checked fresh-prime endpoints.** Actual fresh public
 preparation in both hosts now composes with derived monic contexts,

@@ -27,8 +27,12 @@ See [the precise new boundary](SCHOOF_COUNTER_BOUNDARY_WORK.md).
 **A6d.2e.1a adds 71 series-arithmetic endpoints** for complete product/
 reduction costs and input-derived inverse/prefix envelopes. The native
 matrix passes 438 calls per host, with exact ordered arithmetic traces.
-Next is **A6d.2e.1b** power/inverse loop composition, then **1c** division/
-validation, before eta extraction, Elkies, Atkin and full controller costs.
+**A6d.2e.1b now closes another 96 endpoints** for complete generated
+power/inverse loop costs, reached bounds, exact counts, guard rejection
+and formal power/two-sided inverse semantics. Its native matrix passes
+548 calls per host. Next is **A6d.2e.1c** division/validation, before eta
+extraction, Elkies, Atkin and full controller costs. See
+[the loop proof map](SEA_SERIES_LOOP_WORK.md).
 See [the exact series proof map](SEA_SERIES_ARITHMETIC_WORK.md).
 
 The

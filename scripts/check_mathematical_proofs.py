@@ -141,6 +141,14 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SEASeriesPowerSchedule",
+    "SEASeriesStreams",
+    "SEASeriesPowerWork",
+    "SEASeriesPowerSemantics",
+    "SEASeriesInverseStep",
+    "SEASeriesInverseState",
+    "SEASeriesInverseLoop",
+    "SEASeriesInverseWork",
     "SEASeriesDotWork",
     "SEASeriesReductionWork",
     "SEASeriesMultiplyWork",
@@ -1994,8 +2002,15 @@ def main() -> None:
         "precision are explicit. The integer inverse-series coefficients "
         "have a derived geometric majorant and linear-in-precision binary "
         "height, including all partial sums. No already-computed coefficient "
-        "bound is assumed. Full binary-power, inverse-loop and denominator "
-        "division cost composition remain open, followed by eta extraction, "
+        "bound is assumed. A6d.2e.1b adds 96 endpoints composing the actual "
+        "binary-power and guarded unit-inverse loops. Reached heights and "
+        "states are derived; integer power growth is linear in the exponent "
+        "while modular heights remain fixed. Exact halving depth, omitted "
+        "final square, clipped unskipped inverse products, guard rejection "
+        "before initialization, complete generated work and formal "
+        "power/two-sided inverse semantics compose. Budgets use only "
+        "original inputs. Denominator division cost composition remains "
+        "open, followed by eta extraction, "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

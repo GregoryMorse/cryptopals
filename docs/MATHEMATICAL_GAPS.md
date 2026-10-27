@@ -33,8 +33,13 @@ truncated products/reductions, every source partial accumulator, and
 derived geometric/linear-bit inverse-coefficient envelopes. All four
 modules compile at 2048 MiB with zero diagnostics. The native matrix
 passes 438 calls per host. See [the exact scope](SEA_SERIES_ARITHMETIC_WORK.md).
-Next **A6d.2e.1b** composes power/inverse loops; **1c** covers division
-and validation. The parent series/SEA coefficient-cost gates remain open.
+**A6d.2e.1b now closes 96 further endpoints** for complete generated
+power/inverse loops, exact counts, derived reached states and actual
+formal power/two-sided inverse semantics. All eight modules compile at
+2048 MiB with zero diagnostics. The native matrix passes 548 calls per
+host. See [the exact loop scope](SEA_SERIES_LOOP_WORK.md).
+Next **A6d.2e.1c** covers division and denominator/series validation.
+The parent series/SEA coefficient-cost gates remain open.
 
 **A6d.1 preparation is closed.** The earlier preparation components,
 85 memo scheduling/value-bound endpoints, 94 local arithmetic endpoints,

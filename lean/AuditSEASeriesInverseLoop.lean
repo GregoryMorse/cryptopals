@@ -1,0 +1,15 @@
+import SEASeriesInverseLoop
+
+#print axioms Cryptopals.SEASeriesInverseLoop.length_exact
+#print axioms Cryptopals.SEASeriesInverseLoop.valid_derived
+#print axioms Cryptopals.SEASeriesInverseLoop.complete_cost
+#print axioms Cryptopals.SEASeriesInverseLoop.output_bounds
+#print axioms Cryptopals.SEASeriesInverseLoop.steps_exact
+#print axioms Cryptopals.SEASeriesInverseLoop.products_exact
+#print axioms Cryptopals.SEASeriesInverseLoop.product_schedule_bound
+#print axioms Cryptopals.SEASeriesInverseLoop.products_bound
+#print axioms Cryptopals.SEASeriesInverseLoop.mapped_recurrence
+#print axioms Cryptopals.SEASeriesInverseLoop.initial_mapped
+#print axioms Cryptopals.SEASeriesInverseLoop.integer_values
+#print axioms Cryptopals.SEASeriesInverseLoop.modular_values
+#print axioms Cryptopals.SEASeriesInverseLoop.coefficient_exact

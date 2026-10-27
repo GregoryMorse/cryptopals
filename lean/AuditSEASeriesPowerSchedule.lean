@@ -1,0 +1,21 @@
+import SEASeriesPowerSchedule
+
+#print axioms Cryptopals.SEASeriesPowerSchedule.bounded_mono
+#print axioms Cryptopals.SEASeriesPowerSchedule.seed_bounds
+#print axioms Cryptopals.SEASeriesPowerSchedule.next_ge
+#print axioms Cryptopals.SEASeriesPowerSchedule.next_covers_output
+#print axioms Cryptopals.SEASeriesPowerSchedule.next_mono
+#print axioms Cryptopals.SEASeriesPowerSchedule.next_growth
+#print axioms Cryptopals.SEASeriesPowerSchedule.modular_next
+#print axioms Cryptopals.SEASeriesPowerSchedule.height_ge
+#print axioms Cryptopals.SEASeriesPowerSchedule.height_shift
+#print axioms Cryptopals.SEASeriesPowerSchedule.height_mono_rounds
+#print axioms Cryptopals.SEASeriesPowerSchedule.height_exponential_bound
+#print axioms Cryptopals.SEASeriesPowerSchedule.modular_height
+#print axioms Cryptopals.SEASeriesPowerSchedule.half_size
+#print axioms Cryptopals.SEASeriesPowerSchedule.binary_power_bound
+#print axioms Cryptopals.SEASeriesPowerSchedule.rounds_exact
+#print axioms Cryptopals.SEASeriesPowerSchedule.squares_exact
+#print axioms Cryptopals.SEASeriesPowerSchedule.updates_bound
+#print axioms Cryptopals.SEASeriesPowerSchedule.products_bound
+#print axioms Cryptopals.SEASeriesPowerSchedule.integer_height_linear

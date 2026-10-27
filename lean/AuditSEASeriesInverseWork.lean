@@ -1,0 +1,17 @@
+import SEASeriesInverseWork
+
+#print axioms Cryptopals.SEASeriesInverseWork.guard_cost
+#print axioms Cryptopals.SEASeriesInverseWork.rejected
+#print axioms Cryptopals.SEASeriesInverseWork.accepted_values
+#print axioms Cryptopals.SEASeriesInverseWork.returned_valid
+#print axioms Cryptopals.SEASeriesInverseWork.returned_values
+#print axioms Cryptopals.SEASeriesInverseWork.complete_cost
+#print axioms Cryptopals.SEASeriesInverseWork.output_length
+#print axioms Cryptopals.SEASeriesInverseWork.output_bounds
+#print axioms Cryptopals.SEASeriesInverseWork.steps_exact
+#print axioms Cryptopals.SEASeriesInverseWork.products_exact
+#print axioms Cryptopals.SEASeriesInverseWork.coefficient_exact
+#print axioms Cryptopals.SEASeriesInverseWork.integer_coefficient
+#print axioms Cryptopals.SEASeriesInverseWork.modular_coefficient
+#print axioms Cryptopals.SEASeriesInverseWork.inverse_left
+#print axioms Cryptopals.SEASeriesInverseWork.inverse_right

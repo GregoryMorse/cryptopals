@@ -88,7 +88,10 @@ theorem total_mapped (f : Int→+*R) (input filled : List Int) :
     f (SEASeriesDotWork.total (terms input filled))=
       ∑ i : Fin filled.length, stream f input (i+1)*stream f filled (filled.length-1-i) := by
   simp only [SEASeriesDotWork.total,terms,List.map_ofFn,List.sum_ofFn,map_sum,map_mul,Function.comp_apply,stream]
-  rw [Fin.sum_univ_eq_sum_range,Fin.sum_univ_eq_sum_range]
+  rw [Fin.sum_univ_eq_sum_range
+    (fun i => f (input.getD (i+1) 0)*f (filled.getD (filled.length-1-i) 0)) (min filled.length (input.length-1)),
+    Fin.sum_univ_eq_sum_range
+      (fun i => f (input.getD (i+1) 0)*f (filled.getD (filled.length-1-i) 0)) filled.length]
   apply Finset.sum_subset (Finset.range_mono (Nat.min_le_left _ _))
   intro i within absent
   have index : i<filled.length := Finset.mem_range.mp within
@@ -102,7 +105,12 @@ theorem step_mapped (f : Int→+*R) (context : Context)
   simp only [step,List.map_append,List.map_singleton,SEAEtaPhase.extendInverseArray,List.length_map]
   apply congrArg (fun value => filled.map f++[value])
   rw [preserves,map_neg,SEASeriesDotWork.full_value_erasure,zero_add,total_mapped]
-  simp only [mapped_get,List.length_map]
+  simp only [mapped_get]
+  rw [Fin.sum_univ_eq_sum_range
+    (fun i => stream f input (i+1)*stream f filled (filled.length-1-i)) filled.length,
+    Fin.sum_univ_eq_sum_range
+      (fun i => stream f input (i+1)*stream f filled (filled.length-1-i)) (filled.map f).length,
+    List.length_map]
 
 theorem integer_step (context : Context) (mode : context.modulus=none) (input filled : List Int) :
     (step context input filled).values=SEAEtaPhase.extendInverseArray (fun i => input.getD i 0) filled := by

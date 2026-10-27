@@ -3,8 +3,9 @@
 **A6d.2e.1a closes 71 mathematical endpoints in four modules.** They
 cover complete truncated product/reduction work and the integer
 inverse-series envelopes needed for the next loop-cost composition.
-This is a substep of the series-ring gate; power, inverse-loop and
-denominator-division cost composition remain open.
+This is a substep of the series-ring gate. Power/inverse-loop cost
+composition is now closed in [96 subsequent endpoints](SEA_SERIES_LOOP_WORK.md);
+denominator-division composition remains open.
 
 The fresh full audit passes **6,193 exact endpoints** across **2,491
 local source/audit modules**, with **2,498 main pins** current. All previous
@@ -102,10 +103,11 @@ offline. Native agreement supplements the universal Lean proofs.
 
 ## Remaining series-ring exits
 
-1. **A6d.2e.1b:** compose both actual binary-power and unit-inverse loops,
-   deriving their reached states and complete costs. Preserve the power
-   loop's omitted final square and the inverse loop's unskipped products.
-2. **A6d.2e.1c:** compose integer exact division, signed quotient/remainder
+1. **Closed A6d.2e.1b:** [96 subsequent endpoints](SEA_SERIES_LOOP_WORK.md)
+   compose both actual loops, derived states, exact counts and complete
+   costs, with formal power/two-sided inverse semantics. The omitted final
+   square and unskipped inverse products are retained.
+2. **Next A6d.2e.1c:** compose integer exact division, signed quotient/remainder
    checks, modular Euclid (including unreduced C# terminal coefficients),
    nonunit rejection and all series-ring validation/denominator calls.
 
