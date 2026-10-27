@@ -139,11 +139,11 @@ The fresh [aggregate mathematical audit](benchmarks/mathematics-first-proofs.jso
 
 ## Exact next mathematical obligations
 
-1. **A6d.2d.2:** compose the actual cubic/two-torsion power, subtraction,
-   gcd and parity branch. Include raw signed curve-input/discriminant
-   checks and rejection costs. Keep primality-search work explicitly
-   separate until A6e.
-2. **A6d.2d.3:** compose full preparation and generated retry costs over
+1. **Closed A6d.2d.2:** the [48-endpoint two-torsion/guard composition](SCHOOF_TWO_TORSION_WORK.md)
+   covers actual cubic/power/subtraction/gcd/parity work and raw signed
+   post-primality curve guards, including rejection and zero differences.
+   Primality-predicate/search prices remain explicit later components.
+2. **Next A6d.2d.3:** compose full preparation and generated retry costs over
    the actual auxiliary list, with fresh Python calls and retained C#
    memo sessions. Derive all width/height interfaces, add this CRT/root
    work and final order arithmetic. Charge source outer guards and both
@@ -160,7 +160,12 @@ The existing geometric/cardinality correctness proofs remain in force.
 No cryptographic distribution or recovery-probability assumption is
 introduced by this component.
 
-The next two-torsion proof must preserve these source details:
+The two-torsion and post-primality portions of the following original
+handoff checklist are discharged by [the new 48-endpoint proof](SCHOOF_TWO_TORSION_WORK.md).
+The field-validation predicate and auxiliary-search prices in the final
+item remain explicit outer-counter/parameter components.
+
+Original source details:
 
 - Python constructs `(b % p, a % p, 0, 1)` directly. C# normalizes the
   original signed `[b, a, 0, 1]`. Derive width four and canonical cells

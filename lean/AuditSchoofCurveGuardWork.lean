@@ -1,0 +1,12 @@
+import SchoofCurveGuardWork
+
+#print axioms Cryptopals.SchoofCurveGuardWork.discriminant_manual
+#print axioms Cryptopals.SchoofCurveGuardWork.raw_bounds
+#print axioms Cryptopals.SchoofCurveGuardWork.operation_bounds
+#print axioms Cryptopals.SchoofCurveGuardWork.discriminant_cost_bound
+#print axioms Cryptopals.SchoofCurveGuardWork.accepted_conditions
+#print axioms Cryptopals.SchoofCurveGuardWork.cost_bound
+#print axioms Cryptopals.SchoofCurveGuardWork.curve_discriminant
+#print axioms Cryptopals.SchoofCurveGuardWork.accepted_isElliptic
+#print axioms Cryptopals.SchoofCurveGuardWork.elliptic_accepted
+#print axioms Cryptopals.SchoofCurveGuardWork.acceptance_iff_elliptic

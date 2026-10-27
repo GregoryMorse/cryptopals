@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofGcdDegreeBridge",
+    "SchoofTwoCubicWork",
+    "SchoofTwoResidueWork",
+    "SchoofCurveGuardWork",
+    "SchoofCheckedTwoWork",
     "SchoofCrtInverseWork",
     "SchoofCrtStepWork",
     "SchoofCrtLoopWork",
@@ -1914,6 +1919,20 @@ def main() -> None:
         "integer Newton work is cubic in input bit size for both source "
         "starts, including shifted initialization and the stopping round. "
         "No externally supplied inverse or per-step cost is required. "
+        "A6d.2d.2 adds 48 endpoints for the total gcd degree/length bridge, "
+        "literal cubic construction and standalone Frobenius power, "
+        "ordinary normalized subtraction, native cubic-first plain gcd "
+        "and exact trace parity. Empty differences remain in domain. All "
+        "arrays and width/height bounds are generated, terminal monic "
+        "normalization and the final unused power square are charged, "
+        "and host arrays/results agree. Raw signed discriminant work "
+        "uses explicit repeated products; post-primality guard acceptance "
+        "is equivalent to the accepted field-size/ellipticity domain. "
+        "Accepted guards derive their ellipticity instance, rejected "
+        "guards skip polynomial work, and both outcomes have a composed "
+        "budget. Primality-predicate and search prices remain separate "
+        "outer-counter/parameter components; no platform power-library "
+        "implementation or probabilistic primality soundness is asserted. "
         "Whole classical counter, "
         "SEA controller and parameter/asymptotic cost exits remain open. "
         "These remain "

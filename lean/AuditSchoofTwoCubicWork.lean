@@ -1,0 +1,17 @@
+import SchoofTwoCubicWork
+
+#print axioms Cryptopals.SchoofTwoCubicWork.literal_normalization
+#print axioms Cryptopals.SchoofTwoCubicWork.literal_length
+#print axioms Cryptopals.SchoofTwoCubicWork.low_length
+#print axioms Cryptopals.SchoofTwoCubicWork.literal_canonical
+#print axioms Cryptopals.SchoofTwoCubicWork.literal_normalized
+#print axioms Cryptopals.SchoofTwoCubicWork.literal_polynomial
+#print axioms Cryptopals.SchoofTwoCubicWork.x_normalized
+#print axioms Cryptopals.SchoofTwoCubicWork.x_polynomial
+#print axioms Cryptopals.SchoofTwoCubicWork.input_cost_bound
+#print axioms Cryptopals.SchoofTwoCubicWork.power_canonical
+#print axioms Cryptopals.SchoofTwoCubicWork.power_length
+#print axioms Cryptopals.SchoofTwoCubicWork.power_bounded
+#print axioms Cryptopals.SchoofTwoCubicWork.power_polynomial
+#print axioms Cryptopals.SchoofTwoCubicWork.power_policies_agree
+#print axioms Cryptopals.SchoofTwoCubicWork.power_cost_bound

@@ -39,10 +39,12 @@ all miss/hit work, fresh Python calls and actual retained C# public sessions.
 [computed CRT/root proof map](SCHOOF_CRT_INTEGER_WORK.md) covers arbitrary
 accumulated inverse inputs, all CRT temporaries, generated success/rejection
 costs, exact computed-inverse recovery and both manual square-root starts.
-The native integer matrix passes 703 cases per host. Next is A6d.2d.2
-two-torsion/input-check arithmetic, then A6d.2d.3 complete supplied-list
-preparation/residue and outer-loop composition. The parent counter gate
-remains open.
+The native integer matrix passes 703 cases per host. **A6d.2d.2 now closes 48 further
+endpoints** for complete two-torsion/post-primality curve-guard work, with
+555 native cases per host, 478 independently checked parities and 93 zero
+differences. See [its exact proof map](SCHOOF_TWO_TORSION_WORK.md). Next is
+A6d.2d.3 complete supplied-list preparation/residue and outer-loop
+composition. The parent counter gate remains open.
 
 The remaining cost work has **four proof exits**, each specified in
 [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).

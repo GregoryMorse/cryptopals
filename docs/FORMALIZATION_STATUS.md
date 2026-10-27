@@ -1,10 +1,18 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-27).** The current-source
+**Previous aggregate mathematical checkpoint (2026-10-27).** The current-source
 audit passes **5,939 exact endpoints** across **2,293 local source/audit
 modules**, with all **2,300 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
+
+**A6d.2d.2 adds 48 checked two-torsion/guard endpoints.** The native-order
+gcd bridge includes zero inputs; complete generated power/subtraction/gcd
+work yields exact trace parity. Raw signed guard arithmetic derives the
+ellipticity domain and charges rejection. All five modules compile at
+2048 MiB with zero diagnostics. The native matrix passes 555 cases per
+host, 478 exact parities and 93 zero differences. The fresh aggregate
+audit is pending. [Exact scope](SCHOOF_TWO_TORSION_WORK.md).
 
 **A6d.2d.1 adds 43 checked integer endpoints.** Computed CRT success/
 rejection, arbitrary accumulated inverse inputs, signed recovery and both
