@@ -2,8 +2,8 @@
 
 A6d.1b.1 and A6d.1b.2 close **96 endpoints in eight modules**, all directly
 compiled without diagnostics at **2,048 MiB**. The combined audit passes
-**5,838 exact endpoints** across **2,263 local modules**, with all
-**2,270 main source pins** current and standard axioms only. These are deterministic
+**5,896 exact endpoints** across **2,281 local modules**, with all
+**2,288 main source pins** current and standard axioms only. These are deterministic
 arithmetic results. The subsequent [Frobenius-call component](SCHOOF_FROBENIUS_WORK.md)
 closes actual call/projection composition in 47 endpoints. The parent
 preparation gate stays open for division-polynomial memoization;

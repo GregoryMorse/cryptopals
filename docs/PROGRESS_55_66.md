@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: uniform retry envelope and once-only raw entry, 58 endpoints
+
+Nine source/audit pairs close A6d.2c.3c.1–2. Exact degree/host price
+congruences and a finite maximum derive a common descendant arithmetic
+envelope, preserving the degree-96 dispatch switch, both factor/sign
+branches, both constructors and global inherited-root width. No supplied
+descendant bound or cross-dispatch monotonicity premise remains. The
+first checks/trace consume their actual reached state and splice the
+computed children into the source-order controller once. Raw normalization
+and initialization are paid once; waiting siblings and abandoned parents
+remain charged. A separate first price plus at most `4*d-2` descendant
+prices bounds the complete unsigned raw entry. Reference erasure, derived
+child geometry and the established Frobenius trace theorem prove exact
+first-entry recovery on the stated mathematical domain.
+
+The current-source audit passes **5,896 exact endpoints**, **2,281 local
+source/audit modules**, **2,288 main pins**, standard axioms only. All nine
+new source/audit pairs use 2048 MiB; the existing Hasse import/query
+exception remains 4096 MiB. All 57 focused receipts, 2,394 distinct focused
+pins and seven configuration tests pass. Source checkpoint: `06a4d539`.
+See [the complete proof map](SCHOOF_UNIFORM_RETRY_WORK.md).
+
+A6d.2c.3c.3 remains full native arithmetic retry validation. The parent
+retry gate, classical/SEA counter costs and parameter/asymptotic exits
+remain open. The six reserved delegated files are unchanged; no protocol,
+attack implementation or cryptographic distribution work was performed.
+
+
 ## 2026-10-27: computed recursive retry and exact trace, 75 endpoints
 
 Nine source/audit pairs close A6d.2c.3b. Actual reached failures determine

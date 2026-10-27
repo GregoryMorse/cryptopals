@@ -110,7 +110,7 @@ and degree bounds, and asymptotic substitution follow this exit in order.
 
 ## Verification
 
-The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,838 exact endpoints** across **2,263 local source/audit modules**, with **2,270 main source pins** current. All nine new source/audit pairs use **2048 MiB** and only standard axioms. All **56 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-generated-retry-work-proofs.json) lists all 75 exact theorem names and dependencies. Source checkpoints: `22867401`, `0ff7407f`.
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,896 exact endpoints** across **2,281 local source/audit modules**, with **2,288 main source pins** current. All nine new source/audit pairs use **2048 MiB** and only standard axioms. All **57 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-generated-retry-work-proofs.json) lists all 75 exact theorem names and dependencies. Source checkpoints: `22867401`, `0ff7407f`.
 
 The [earlier proper-factor](benchmarks/schoof-proper-split-work-checks.json)
 and [whole-norm constructor](benchmarks/schoof-whole-norm-work-checks.json)

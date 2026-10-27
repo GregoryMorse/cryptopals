@@ -3,8 +3,8 @@
 **A6d.2b.1 closes 61 endpoints in six source/audit pairs.** Each source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 The source checkpoint is da9e9289. The combined current-source audit passes
-**5,838 exact endpoints** across **2,263 local source/audit modules**, with
-**2,270 main source pins** current and standard axioms only.
+**5,896 exact endpoints** across **2,281 local source/audit modules**, with
+**2,288 main source pins** current and standard axioms only.
 These results cover the complete straight-line arithmetic blocks and their subsequent certified query.
 Complete branching point operations are now closed in [65 endpoints](SCHOOF_POINT_BRANCH_WORK.md).
 Scalar/candidate loops are also [closed in 33 endpoints](SCHOOF_POINT_LOOP_WORK.md).

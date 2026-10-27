@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoint: `16d1c4a7`.
 
-The combined current-source audit passes **5,838 exact endpoints** across
-**2,263 local source/audit modules**, with **2,270 main source pins** current
-and standard axioms only. All **56 focused receipts** are current.
+The combined current-source audit passes **5,896 exact endpoints** across
+**2,281 local source/audit modules**, with **2,288 main source pins** current
+and standard axioms only. All **57 focused receipts** are current.
 
 The actual failed coordinate now has derived canonicality, degree and
 coefficient-height bounds. The initial component's derivative and cubic

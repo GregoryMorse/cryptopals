@@ -5,8 +5,8 @@ cover the actual descending reduction loop and the dynamically trimmed
 nonmonic division loop, including their reached operands, exact counts
 and complete per-call arithmetic budgets. All seven modules and their
 axiom audits use the **2,048 MiB** cap.
-The combined current-source gate passes **5,838 exact endpoints** across
-**2,263 local modules**, with all **2,270 main pins** current and standard
+The combined current-source gate passes **5,896 exact endpoints** across
+**2,281 local modules**, with all **2,288 main pins** current and standard
 axioms only. The arithmetic family now contains 908 endpoints at 2 GiB after A6d.1c.2b.
 
 This is deterministic polynomial arithmetic. The scope is a positive

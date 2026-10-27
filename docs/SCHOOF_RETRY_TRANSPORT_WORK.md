@@ -73,9 +73,10 @@ root gives `(4*d-1)*B + root input potential`.
 **The generic theorem keeps its local-law and common-envelope premises
 explicit.** The subsequent [75-endpoint generated-evaluator component](SCHOOF_GENERATED_RETRY_WORK.md)
 now derives the local law from the actual recursive visits and computed
-splits, closing A6d.2c.3b. The common envelope and first-entry composition
-remain A6d.2c.3c. Neither component closes A6d.2c, whole-counter cost, SEA
-cost or an asymptotic bound.
+splits, closing A6d.2c.3b. The subsequent [58-endpoint composition](SCHOOF_UNIFORM_RETRY_WORK.md)
+derives the common envelope and once-only raw first-entry cost and exact
+trace, closing A6d.2c.3c.1–2. Full native retry validation A6d.2c.3c.3,
+whole-counter/SEA cost and the asymptotic gates remain open.
 
 ## Retry composition status
 
@@ -84,13 +85,14 @@ cost or an asymptotic bound.
    both child domains, geometric coverage, source-order execution and its
    complete local accounting law. Both siblings and abandoned parents are
    retained; exact trace correctness and source-reference equality follow.
-2. **A6d.2c.3c — common envelope and first-entry composition.** Derive a
-   common arithmetic/query bound for every generated descendant, then
-   instantiate the partial-tree cost theorem. Keep the global raw-input
-   width and account for both reducer dispatch policies, including the
-   degree-96 switch. Compose with the already-paid once-only prechecks
-   and initial visit, and check complete native retry traces. Do not
-   repeat the initial attempt or a child's constructor.
+2. **A6d.2c.3c.1–2 — closed in 58 endpoints.** A finite degree/host maximum
+   derives the common envelope across the degree-96 switch, both split
+   kinds/signs and global inherited-root width. Raw normalization,
+   initialization and the first checks/trace are composed once with exact
+   retained state and total geometric trace correctness.
+3. **A6d.2c.3c.3 — full native arithmetic retry validation.** Compare full
+   Python/C# traces and states for repeated factor/sign splits, dispatch
+   thresholds, inherited roots and stopped prefixes.
 
 The remaining exit precedes classical counter/CRT cost, SEA controller and
 fallback cost, auxiliary-prime parameter bounds and asymptotic substitution.
@@ -99,7 +101,7 @@ and cryptographic distribution work is outside this checkpoint.
 
 ## Verification
 
-The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,838 exact endpoints** across **2,263 local source/audit modules**, with **2,270 main source pins** current. All five new source/audit pairs use **2048 MiB** and only standard axioms. All **56 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-retry-transport-work-proofs.json) lists the 53 exact theorem names and dependencies. Source checkpoint: `f75036a2`.
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,896 exact endpoints** across **2,281 local source/audit modules**, with **2,288 main source pins** current. All five new source/audit pairs use **2048 MiB** and only standard axioms. All **57 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-retry-transport-work-proofs.json) lists the 53 exact theorem names and dependencies. Source checkpoint: `f75036a2`.
 
 The existing [proper-factor checks](benchmarks/schoof-proper-split-work-checks.json)
 and [whole-norm checks](benchmarks/schoof-whole-norm-work-checks.json) retain

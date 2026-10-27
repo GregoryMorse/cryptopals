@@ -3,9 +3,9 @@
 **A6c.3a closes 84 exact endpoints in seven modules** for the native
 Newton cache engine and the fast reducer's actual quotient/guard/remainder
 correctness. All new modules and axiom audits use **2,048 MiB**.
-The complete current-source audit passes **5,838 exact endpoints** over
-**2,263 local modules**, with all **2,270 main source pins** matching
-and standard axioms only. Its polynomial-work family now has 1506 endpoints after A6d.2c.3b.
+The complete current-source audit passes **5,896 exact endpoints** over
+**2,281 local modules**, with all **2,288 main source pins** matching
+and standard axioms only. Its polynomial-work family now has 1564 endpoints after A6d.2c.3c.1–2.
 A6c.3b subsequently closes the complete fast-reducer, verification-helper
 and threshold-dispatch cost composition in another 42 endpoints. The
 126-endpoint **A6c.3 gate is now closed**; see

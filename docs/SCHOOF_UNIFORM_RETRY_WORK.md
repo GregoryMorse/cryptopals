@@ -131,7 +131,7 @@ claim is added.
 
 ## Validation and remaining exits
 
-<!-- UNIFORM_RETRY_COMBINED_AUDIT -->
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,896 exact endpoints** across **2,281 local source/audit modules**, with **2,288 main pins** current. All nine new source/audit pairs use **2048 MiB** and only standard axioms. All **57 focused receipts**, **2,394 distinct focused pins** and seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-uniform-retry-work-proofs.json) lists the 58 exact theorem names and dependencies. Source checkpoint: `06a4d539`.
 
 The new theorems compose the already audited manual arithmetic routes.
 Existing primitive/constructor native receipts remain evidence for those

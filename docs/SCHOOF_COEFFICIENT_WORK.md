@@ -37,13 +37,13 @@ prepared invariants, exact root acceptance and complete signed entry
 semantics/costs from the original modulus. This closes A6d.1b; see
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Two parent cost gates remain, with [five remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md).**
-The complete gate passes **5,838 exact endpoints** over **2,263 local
-modules**, with **2,270 main source pins** current and standard axioms only.
+The complete gate passes **5,896 exact endpoints** over **2,281 local
+modules**, with **2,288 main source pins** current and standard axioms only.
 
 The initial 3,180-endpoint symbolic union hit Lean's 2 GiB allocation
 limit during interpreter setup. The initial 52 cost endpoints moved into
 a separate 2 GiB family, preserving the exact endpoint set. That family
-now has 1506 endpoints after A6d.2c.3b; its cap remains 2 GiB.
+now has 1564 endpoints after A6d.2c.3c.1–2; its cap remains 2 GiB.
 [The measured failure](benchmarks/schoof-work-audit-memory.json) and five
 passing configuration regressions record the reason and coverage checks.
 No source or query cap was raised for this component.

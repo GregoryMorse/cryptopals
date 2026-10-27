@@ -3,8 +3,8 @@
 Checkpoint: 2026-10-26. **M16** extracts the remaining integer
 quadratic-character/lift mathematics from mixed parent rows 20–21 and 35.
 Its **39 exact endpoints** compile without diagnostics on Lean
-4.35.0-rc3 at `-M 2048`. The combined audit passes **5,838 exact endpoints** over **2,263 local
-modules**, with **2,270 current pinned inputs**. Only `propext`,
+4.35.0-rc3 at `-M 2048`. The combined audit passes **5,896 exact endpoints** over **2,281 local
+modules**, with **2,288 current pinned inputs**. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. Every new target and exact
 query uses `-M 2048`; retained dependency caps are unchanged. See
 [the exact M16 receipt](benchmarks/integer-curve-coordinate-proofs.json)
