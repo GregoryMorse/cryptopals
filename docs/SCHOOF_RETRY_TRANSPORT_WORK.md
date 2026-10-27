@@ -70,21 +70,20 @@ nodes. If every visited local budget is at most `B`, the complete sum is
 at most `(2*weight-1)*B + root input potential`; an unsigned degree-`d`
 root gives `(4*d-1)*B + root input potential`.
 
-**The local-law and common-envelope premises remain explicit.** The
-generic theorem does not establish them for the recursive source
-evaluator merely by naming that evaluator. The actual one-visit and
-computed-child theorems above are the inputs to the next composition.
-This checkpoint therefore does not close A6d.2c, whole-counter cost, SEA
+**The generic theorem keeps its local-law and common-envelope premises
+explicit.** The subsequent [75-endpoint generated-evaluator component](SCHOOF_GENERATED_RETRY_WORK.md)
+now derives the local law from the actual recursive visits and computed
+splits, closing A6d.2c.3b. The common envelope and first-entry composition
+remain A6d.2c.3c. Neither component closes A6d.2c, whole-counter cost, SEA
 cost or an asymptotic bound.
 
-## Ordered remaining retry exits
+## Retry composition status
 
-1. **A6d.2c.3b — generated evaluator and local-law instantiation.** Compose
-   the exact retained visit with the actual proper/whole split reports,
-   derive each child's full domain and geometric coverage, and construct
-   the reached tree in source order. Include both created siblings and
-   every stopped or abandoned parent. Connect its value result to the
-   established reference retry evaluator.
+1. **A6d.2c.3b — closed in 75 endpoints.** The
+   [computed recursive evaluator](SCHOOF_GENERATED_RETRY_WORK.md) derives
+   both child domains, geometric coverage, source-order execution and its
+   complete local accounting law. Both siblings and abandoned parents are
+   retained; exact trace correctness and source-reference equality follow.
 2. **A6d.2c.3c — common envelope and first-entry composition.** Derive a
    common arithmetic/query bound for every generated descendant, then
    instantiate the partial-tree cost theorem. Keep the global raw-input
@@ -93,7 +92,7 @@ cost or an asymptotic bound.
    and initial visit, and check complete native retry traces. Do not
    repeat the initial attempt or a child's constructor.
 
-These two exits precede classical counter/CRT cost, SEA controller and
+The remaining exit precedes classical counter/CRT cost, SEA controller and
 fallback cost, auxiliary-prime parameter bounds and asymptotic substitution.
 All are deterministic mathematics. The independently delegated protocol
 and cryptographic distribution work is outside this checkpoint.

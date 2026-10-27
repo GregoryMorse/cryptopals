@@ -1,0 +1,13 @@
+import SchoofGeneratedRetryWork
+
+#print axioms Cryptopals.SchoofGeneratedRetryWork.positive
+#print axioms Cryptopals.SchoofGeneratedRetryWork.finished_law
+#print axioms Cryptopals.SchoofGeneratedRetryWork.branched_law
+#print axioms Cryptopals.SchoofGeneratedRetryWork.answer_equation
+#print axioms Cryptopals.SchoofGeneratedRetryWork.generated_law
+#print axioms Cryptopals.SchoofGeneratedRetryWork.complete_cost
+#print axioms Cryptopals.SchoofGeneratedRetryWork.created_bound
+#print axioms Cryptopals.SchoofGeneratedRetryWork.visited_bound
+#print axioms Cryptopals.SchoofGeneratedRetryWork.splits_bound
+#print axioms Cryptopals.SchoofGeneratedRetryWork.returned_bound
+#print axioms Cryptopals.SchoofGeneratedRetryWork.uniform_complete_cost

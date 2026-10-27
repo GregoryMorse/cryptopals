@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. Next is A6d.2c.3 full generated retry work. Classical counter/CRT and SEA controller/fallback costs follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. Next is A6d.2c.3c: common envelope, once-only first entry and native full retries. Classical counter/CRT and SEA controller/fallback costs follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -128,10 +128,14 @@ state/query/payload/work contracts; actual eager/lazy child roots preserve
 geometric validity, weight and compatibility; computed children conserve
 weight and decrease rank. A partial-tree cost theorem retains unvisited
 siblings and abandoned parent potentials. See
-[the precise proof map](SCHOOF_RETRY_TRANSPORT_WORK.md). Its local-law and
-uniform-envelope premises still need to be instantiated by the actual
-recursive evaluator (**A6d.2c.3b**) and a derived common arithmetic envelope
-with first-entry composition (**A6d.2c.3c**). The full retry gate remains open.
+[the precise proof map](SCHOOF_RETRY_TRANSPORT_WORK.md). The subsequent
+**A6d.2c.3b closes 75 endpoints**: the actual recursive evaluator derives
+its own partial tree and local accounting law, complete work over computed
+visited budgets, both child domains/coverage, and exact trace correctness
+with equality to either source backend. See
+[the generated retry map](SCHOOF_GENERATED_RETRY_WORK.md).
+Next is **A6d.2c.3c**, the common arithmetic envelope, once-only first-entry
+composition and complete native retry traces. The full retry gate remains open.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See

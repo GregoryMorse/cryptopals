@@ -168,10 +168,13 @@ This closes A6d.2c.2. Next is A6d.2c.3: complete generated retry work.
 
 **A6d.2c.3a adds 53 endpoints:** retained recursive visits, derived failed
 payloads/work, eager/lazy root transport, actual child geometry/weight/rank,
-and a partial-tree cost theorem are closed. The actual recursive evaluator
-must still instantiate the local laws (**A6d.2c.3b**), followed by a derived
-common arithmetic envelope and first-entry composition (**A6d.2c.3c**).
-See [the exact proof and next-step map](SCHOOF_RETRY_TRANSPORT_WORK.md).
+and a partial-tree cost theorem are closed. **A6d.2c.3b closes another 75
+endpoints:** the actual recursive evaluator derives those local laws and
+its own finite execution tree, complete work over computed visited budgets,
+child domain/coverage preservation and exact trace/source-reference result.
+The remaining retry exit is the common arithmetic envelope, once-only
+first-entry composition and native full retry checks (**A6d.2c.3c**).
+See [the exact proof and next-step map](SCHOOF_GENERATED_RETRY_WORK.md).
 No full retry/counter/controller cost closure is inferred from this substep.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and

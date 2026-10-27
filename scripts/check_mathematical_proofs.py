@@ -141,6 +141,9 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofGeneratedRetryWork",
+    "SchoofRetainedLeafCorrectness",
+    "SchoofGeneratedRetryCorrectness",
     "SchoofConstructedProperReport",
     "SchoofConstructedCoverage",
     "SchoofRetryNodeDomain",
@@ -1864,9 +1867,22 @@ def main() -> None:
         "retry-tree theorem retains created but unvisited siblings and "
         "abandoned parent potentials, proves exact binary size and weight "
         "bounds, and telescopes complete reached work. Its local-law and "
-        "uniform-envelope premises remain explicit; their instantiation "
-        "for the actual recursive evaluator and first-entry composition "
-        "remain open as A6d.2c.3b-c. No complete retry-cost claim is made. "
+        "uniform-envelope premises are explicit in that generic theorem. "
+        "A6d.2c.3b adds 75 endpoints and instantiates its local laws with "
+        "the actual well-founded recursive evaluator. Reached failures "
+        "determine computed proper/whole reports; child domain, rank, weight "
+        "and extension-field coverage are derived. Retained visits and both "
+        "constructors compose without a supplied successful split or cost "
+        "callback. The generated partial tree includes waiting siblings and "
+        "abandoned parents; complete work is bounded by its actual computed "
+        "visited budgets. Source-order decoding, short circuit and scalar "
+        "agreement have explicit bit-length/control prices. Retained leaf "
+        "geometry gives unique exact trace recovery; the actual recursive "
+        "answer equals either established source backend under the stated "
+        "mathematical torsion/Frobenius premises. A6d.2c.3c remains open: "
+        "derive the common arithmetic envelope, compose once-only first "
+        "entry and validate complete native retries. No full retry, counter "
+        "or SEA bit-cost closure is claimed. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
