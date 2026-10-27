@@ -1,0 +1,12 @@
+import SchoofRetryResultWork
+
+#print axioms Cryptopals.SchoofRetryResultWork.decode_iff
+#print axioms Cryptopals.SchoofRetryResultWork.decode_bound
+#print axioms Cryptopals.SchoofRetryResultWork.merge_iff
+#print axioms Cryptopals.SchoofRetryResultWork.merge_none_left
+#print axioms Cryptopals.SchoofRetryResultWork.merge_none_right
+#print axioms Cryptopals.SchoofRetryResultWork.merge_agrees
+#print axioms Cryptopals.SchoofRetryResultWork.merge_bound
+#print axioms Cryptopals.SchoofRetryResultWork.finish_fee
+#print axioms Cryptopals.SchoofRetryResultWork.left_stop_fee
+#print axioms Cryptopals.SchoofRetryResultWork.tail_fee_bound

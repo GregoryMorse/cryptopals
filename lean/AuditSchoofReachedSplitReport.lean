@@ -1,0 +1,14 @@
+import SchoofReachedSplitReport
+
+#print axioms Cryptopals.SchoofReachedSplitReport.whole_domain
+#print axioms Cryptopals.SchoofReachedSplitReport.whole_unsigned
+#print axioms Cryptopals.SchoofReachedSplitReport.proper_domain
+#print axioms Cryptopals.SchoofReachedSplitReport.complete_cost
+#print axioms Cryptopals.SchoofReachedSplitReport.parent_valid
+#print axioms Cryptopals.SchoofReachedSplitReport.parent_units
+#print axioms Cryptopals.SchoofReachedSplitReport.children_good
+#print axioms Cryptopals.SchoofReachedSplitReport.weights_conserved
+#print axioms Cryptopals.SchoofReachedSplitReport.ranks_decrease
+#print axioms Cryptopals.SchoofReachedSplitReport.children_cubic
+#print axioms Cryptopals.SchoofReachedSplitReport.children_valid
+#print axioms Cryptopals.SchoofReachedSplitReport.covers

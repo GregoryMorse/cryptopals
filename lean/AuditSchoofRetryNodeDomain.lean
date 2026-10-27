@@ -1,0 +1,10 @@
+import SchoofRetryNodeDomain
+
+#print axioms Cryptopals.SchoofRetryNodeDomain.of_geometry
+#print axioms Cryptopals.SchoofRetryNodeDomain.self_geometry
+#print axioms Cryptopals.SchoofRetryNodeDomain.whole_squarefree
+#print axioms Cryptopals.SchoofRetryNodeDomain.whole_cubic_unit
+#print axioms Cryptopals.SchoofRetryNodeDomain.proper_cubic
+#print axioms Cryptopals.SchoofRetryNodeDomain.whole_cubic
+#print axioms Cryptopals.SchoofRetryNodeDomain.proper_children_good
+#print axioms Cryptopals.SchoofRetryNodeDomain.whole_children_good

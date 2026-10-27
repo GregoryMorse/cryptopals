@@ -1,0 +1,14 @@
+import SchoofConstructedProperReport
+
+#print axioms Cryptopals.SchoofConstructedProperReport.details
+#print axioms Cryptopals.SchoofConstructedProperReport.parent_valid
+#print axioms Cryptopals.SchoofConstructedProperReport.parent_units
+#print axioms Cryptopals.SchoofConstructedProperReport.children_generated
+#print axioms Cryptopals.SchoofConstructedProperReport.children_accept
+#print axioms Cryptopals.SchoofConstructedProperReport.children_room
+#print axioms Cryptopals.SchoofConstructedProperReport.complete_cost
+#print axioms Cryptopals.SchoofConstructedProperReport.weights_conserved
+#print axioms Cryptopals.SchoofConstructedProperReport.ranks_decrease
+#print axioms Cryptopals.SchoofConstructedProperReport.children_valid
+#print axioms Cryptopals.SchoofConstructedProperReport.children_squarefree
+#print axioms Cryptopals.SchoofConstructedProperReport.children_cubic_unit

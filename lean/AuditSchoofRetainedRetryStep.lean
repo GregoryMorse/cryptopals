@@ -1,0 +1,8 @@
+import SchoofRetainedRetryStep
+
+#print axioms Cryptopals.SchoofRetainedRetryStep.visit_paid
+#print axioms Cryptopals.SchoofRetainedRetryStep.failure
+#print axioms Cryptopals.SchoofRetainedRetryStep.returned_good
+#print axioms Cryptopals.SchoofRetainedRetryStep.complete_cost
+#print axioms Cryptopals.SchoofRetainedRetryStep.finished_result
+#print axioms Cryptopals.SchoofRetainedRetryStep.branched_fields
