@@ -2,8 +2,9 @@
 
 This pure-mathematics component closes **A6d.2c.2a**, in **92 endpoints**.
 It supplies the norm/gcd prefix and the complete proper-norm-factor branch
-of both source implementations. The whole-norm coefficient/sign branch
-remains **A6d.2c.2b**; the generated retry tree remains **A6d.2c.3**.
+of both source implementations. The [whole-norm coefficient/sign branch](SCHOOF_WHOLE_NORM_WORK.md)
+is also closed in 80 endpoints, completing **A6d.2c.2**. The generated
+retry tree remains **A6d.2c.3**.
 Those are parts of the existing five wider cost exits, not new parent rows.
 
 ## Universal proof map
@@ -94,8 +95,8 @@ are checked on the fixtures. These finite checks supplement the universal
 Lean results; they do not replace them or prove the remaining branches.
 
 The [combined current-source audit](benchmarks/mathematics-first-proofs.json)
-passes **5,630 exact endpoints** across **2,205 local source/audit modules**,
-with **2,212 main source pins** current and standard axioms only. The eight
+passes **5,710 exact endpoints** across **2,223 local source/audit modules**,
+with **2,230 main source pins** current and standard axioms only. The eight
 new source/audit pairs use **2048 MiB**. All **53 focused receipts** are
 current. Seven audit-configuration tests pass. The
 [focused proof receipt](benchmarks/schoof-proper-split-work-proofs.json)
@@ -104,19 +105,17 @@ Source checkpoint: `daa144c8`.
 
 ## Remaining mathematics, in order
 
-1. **A6d.2c.2b — whole-norm coefficient/sign children.** Compose the second
-   gcd, its proper-factor branch, computed y inverse, reduced selected root,
-   opposite root, distinctness, C#'s explicit root-square check and Python's
-   eager child checks. Reuse the proper-factor construction above, with the
-   original parent norm work retained and no duplicated global precheck.
-2. **A6d.2c.3 — complete retry work.** Continue on the already constructed
+The [80-endpoint whole-norm component](SCHOOF_WHOLE_NORM_WORK.md)
+closes A6d.2c.2b and the complete local split/child construction gate.
+
+1. **A6d.2c.3 — complete retry work.** Continue on the already constructed
    children, preserving abandoned parent work and constructed but unvisited
    siblings. Compose a generated partial tree with the degree/sign weight
    bound; a repeated component value must not identify different histories.
-3. **A6d.2d — classical counter and CRT arithmetic.**
-4. **A6d.2e — complete SEA controller and deterministic fallback arithmetic.**
-5. **A6e.1 — actual auxiliary-prime search and selected-degree bounds.**
-6. **A6e.2 — substitute those bounds into the supported end-to-end asymptotic.**
+2. **A6d.2d — classical counter and CRT arithmetic.**
+3. **A6d.2e — complete SEA controller and deterministic fallback arithmetic.**
+4. **A6e.1 — actual auxiliary-prime search and selected-degree bounds.**
+5. **A6e.2 — substitute those bounds into the supported end-to-end asymptotic.**
 
 The last four entries and the parent retry exit remain the existing five
 wider gaps in [the precise cost queue](SCHOOF_COUNTER_COST_GAPS.md).

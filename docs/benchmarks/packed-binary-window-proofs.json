@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T02:26:19.312373+00:00",
+  "recordedAtUtc": "2026-10-27T03:49:25.399135+00:00",
   "passed": true,
   "status": "M08-mathematical-selected-window-composition-closed",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -15,8 +15,8 @@
     "SelectedPackedWindow": 11,
     "SourceSelectedWindow64": 13
   },
-  "combinedMathematicalEndpoints": 5630,
-  "localDependencyModules": 2205,
+  "combinedMathematicalEndpoints": 5710,
+  "localDependencyModules": 2223,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -459,6 +459,15 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofCoefficientGcdWork",
+        "SchoofComputedSignInverse",
+        "SchoofSelectedRootAlgebra",
+        "SchoofWholeNormRefinement",
+        "SchoofSelectedRootArrays",
+        "SchoofSelectedRootWork",
+        "SchoofSignRootValidation",
+        "SchoofSignChildConstruction",
+        "SchoofWholeNormSplitWork",
         "SchoofNormQuotientModel",
         "SchoofSignedTraceOperands",
         "SchoofSplitGcdPrefix",
@@ -598,10 +607,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1310,
+      "theorems": 1390,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "14dde688098df457e0544b0872ec1b9acb4cc831fb675f8803e974c2ef1c977c"
+      "querySourceSha256": "e849b673fba478930cb28cd26bad703d9225c1deaece377c21231bd89038ebc3"
     },
     {
       "name": "NumericalLll",
@@ -1843,10 +1852,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "371e136f6105421ef1473aec689f290d6fd7032e1ebd5b231496ddc57c6fa136",
+    "lean/lakefile.toml": "5d3b1b8799f29d2d6c046048755767016b4551ba6885aaa9e6d6b044a6fb5ca4",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "7d3ae7326e52e5079683806cd06061982f0d62137a3f15e917f53ab4388c4f46",
+    "scripts/check_mathematical_proofs.py": "42fbad7d0fa4e465860cc9798a88ea2eb4a8bf8d087f478019876b5350aefc02",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3238,7 +3247,25 @@
     "lean/SchoofFactorChildConstruction.lean": "b0a50669ee77c64e21747064ddf11f7b2ac726d6a3672a5ada94686e3eeaa19a",
     "lean/AuditSchoofFactorChildConstruction.lean": "79c686aa3c76d421165427e3ffb45236a8ac3a1577632dc2b84e7d53b2f4afd9",
     "lean/SchoofProperSplitWork.lean": "f27de1bd0ec6c49a84641bb1976b8420ed5cee7585706d1250c0c176b34be9bf",
-    "lean/AuditSchoofProperSplitWork.lean": "6a64461f77a1f300adc0f1ba91c0b4a5fb5bf52875681083dbf8248e33a5b65a"
+    "lean/AuditSchoofProperSplitWork.lean": "6a64461f77a1f300adc0f1ba91c0b4a5fb5bf52875681083dbf8248e33a5b65a",
+    "lean/SchoofCoefficientGcdWork.lean": "f70fcc28af8508ceb57a36ded5a4fbc5ef8bbbecd62c70b63dee0e98dba3b4cb",
+    "lean/AuditSchoofCoefficientGcdWork.lean": "2a0046a67bf43f834ef5b08fc3ade37dd005f7269fd7f46c00b46e8613a58d85",
+    "lean/SchoofComputedSignInverse.lean": "a836be507e194fa4839a1789c2efc2f61aed763270c3bbc8bdf5250e61b66001",
+    "lean/AuditSchoofComputedSignInverse.lean": "cedffad6732cc283aaf35530c714e46419d5b78fa43f04c7f7e38fb1e8ebe66d",
+    "lean/SchoofSelectedRootAlgebra.lean": "1abcc553abd0a2e559568d7be5045d788cb305d32d467f3fcda70f306c190bd0",
+    "lean/AuditSchoofSelectedRootAlgebra.lean": "1c756a41085e103b24f7eb628d6d1b79811722a04df3063514e9581799ea829d",
+    "lean/SchoofWholeNormRefinement.lean": "3d03525a81d2ad4825c053552bab42cb3bcd0f37c4cbc2e09e68ef0a400deb08",
+    "lean/AuditSchoofWholeNormRefinement.lean": "844a4ee41f11d68666c92d77d44e46905d3e0f5caff39c61fb33056745803bff",
+    "lean/SchoofSelectedRootArrays.lean": "72850057a05369be48d159752d46a502a219016454f11ca19cca32df79c4c883",
+    "lean/AuditSchoofSelectedRootArrays.lean": "da9407fef3327f09bfc36695203144bf343be30583fc58c335ba61b3ecb16f4c",
+    "lean/SchoofSelectedRootWork.lean": "a2d1a64162b0058dce11c0804ed37cac4abf2f8812caf91f296e886a777f49a3",
+    "lean/AuditSchoofSelectedRootWork.lean": "5bffc60b34374bfd6cfddc0ef49ab0150ab715bb0e0931aa48f86a39588903c6",
+    "lean/SchoofSignRootValidation.lean": "1bc1b6dbf70d08c00e3813f42ba8903a2e6fdbcbfd6ffb0a108a91a1022c770b",
+    "lean/AuditSchoofSignRootValidation.lean": "08858145f07e6f8e0ecedb4e1e47b78ff8266e697be3a715ed1f7e13a97dadfa",
+    "lean/SchoofSignChildConstruction.lean": "d309a71d80d42a54ffec57c2b9206fc74626109aa60794f3ec4f827a02f086a7",
+    "lean/AuditSchoofSignChildConstruction.lean": "a3621d09c9e27b9f1e52f2cdcca68605fae9e7ffda3f8c8c6f24383b09ad25f6",
+    "lean/SchoofWholeNormSplitWork.lean": "a6b7bf79f7068b19628f04f783ec1d64472c85d9e560aa1f3ea1553c229236a5",
+    "lean/AuditSchoofWholeNormSplitWork.lean": "6e9984193c715f2b50e9846181561a70acef864a2dc9b370f04f1cd66332eb7c"
   },
   "scope": "Pure finite binary linear algebra: exact integer/bit-vector unpacking; selected XOR coefficient recovery from linear independence for arbitrary signature width; paired subset-XOR selector membership, retained signature pairing and indexed independence of its actual first seventeen outputs; injectivity of the exact integer-packed source row signature; arbitrary 16-bit linear constraint kernel coverage within 131071 positive Gray indices; the same returned list in the bounded running integer XOR accumulator. The existing complete kernel-basis certificate supplies the length guard. No public-signature identity minor, injectivity or successful scan is assumed by the composed theorem. This closes M08 mathematics; constructing the kernel certificate via the elimination loop is M09. Native runtime composition and protocol recovery/failure accounting are separate delegated work."
 }

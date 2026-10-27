@@ -108,7 +108,14 @@ gcd, inverse, polynomial and constructor calls, literal output arrays and
 parent/child state match independent manual reports. Fixture arithmetic
 budgets supplement the universal Lean work proofs.
 
-<!-- WHOLE_NORM_COMBINED_AUDIT -->
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json)
+passes **5,710 exact endpoints** across **2,223 local source/audit modules**,
+with **2,230 main source pins** current and standard axioms only. All nine
+new source/audit pairs use **2048 MiB**. All **54 focused receipts** are
+current; seven audit-configuration tests pass. The
+[focused proof receipt](benchmarks/schoof-whole-norm-work-proofs.json)
+lists every endpoint and its exact axiom dependencies.
+Source checkpoint: `a21818a1`.
 
 ## Next pure mathematics
 
@@ -116,7 +123,9 @@ budgets supplement the universal Lean work proofs.
 constructed children. Charge each abandoned parent, earlier sibling and
 constructed-but-unvisited child once; do not restart a constructor or
 global precheck. Compose a common operand/query envelope with conserved
-degree/sign weight and the established `4*d-1` bound.
+degree/sign weight and the established `4*d-1` bound. The common work
+envelope must cover reducer-dispatch thresholds and fresh child query
+caches as well as the retained global raw-root width.
 
 Then continue with complete classical counter/CRT arithmetic (A6d.2d),
 SEA controller/fallback arithmetic (A6d.2e), actual prime/degree parameters

@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoints: 9c734695 and 0be150ed.
 
-The combined current-source gate passes **5,630 exact endpoints** across
-**2,205 local source/audit modules**, with **2,212 main source pins** current
-and standard axioms only. All **53 focused receipts** are current.
+The combined current-source gate passes **5,710 exact endpoints** across
+**2,223 local source/audit modules**, with **2,230 main source pins** current
+and standard axioms only. All **54 focused receipts** are current.
 
 The complete fresh component attempt now composes actual normalization,
 initialization, initial point reads, signed Frobenius, remainder work,
@@ -162,7 +162,9 @@ compose with the initial trace on their actual reached state.
 **A6d.2c.2a is closed in [92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md):**
 computed norm/gcd prefixes and the complete proper-factor branch derive
 all validation, both constructors, inherited root laws and child bounds.
-**A6d.2c.2b** must compose the whole-norm coefficient/sign branch.
+**A6d.2c.2b is also closed in [80 endpoints](SCHOOF_WHOLE_NORM_WORK.md):**
+computed coefficient/sign construction, all guard acceptance, both child
+contracts and complete local work compose. A6d.2c.2 is closed.
 **A6d.2c.3** must compose every abandoned parent and constructed child
 with the conserved degree/sign retry weight.
 After that come classical counter costs, SEA controller/fallback costs,

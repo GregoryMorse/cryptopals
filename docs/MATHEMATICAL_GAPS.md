@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. Next is A6d.2c.2b whole-norm coefficient/sign children, followed by A6d.2c.3 full retry work. Classical counter/CRT and SEA controller/fallback costs follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. Next is A6d.2c.3 full generated retry work. Classical counter/CRT and SEA controller/fallback costs follow. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -117,8 +117,11 @@ from squarefreeness and cubic coprimality; see
 zero-y signed trace invariants, the actual split prefix, computed proper
 factors and both child constructors have complete bounds and work. See
 [the proper-factor proof map](SCHOOF_PROPER_SPLIT_WORK.md).
-Next is A6d.2c.2b: the whole-norm coefficient/sign branch;
-A6d.2c.3 then composes complete retry-tree work.
+**A6d.2c.2b closes another 80 endpoints:** the computed second gcd,
+manual sign inverse, both quotient-ring roots, exact guards and both
+constructors have complete bounds, derived acceptance and composed work.
+See [the whole-norm proof map](SCHOOF_WHOLE_NORM_WORK.md).
+This closes A6d.2c.2. Next is A6d.2c.3: complete generated retry work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
@@ -470,8 +473,8 @@ receipt composition. Eighteen kernel controls check malformed and valid
 schedules. An exact shorter lattice vector disproves the fixed target's
 first-vector direction gap. The full numerical schedule is now certified. Another **411** endpoints
 close bounded tables, initialization, numerical composition, prefix/saturation
-and actual finite-domain readout. The combined **2205-local-module**
-freshness check and **5,630-endpoint** axiom audit pass.
+and actual finite-domain readout. The combined **2223-local-module**
+freshness check and **5,710-endpoint** axiom audit pass.
 A further **382** close all M07 mathematical subgates, including the
 complete public checked polynomial factorizer. Another **34** close M08
 for the exact selected binary window and bounded integer Gray accumulator.
@@ -584,7 +587,7 @@ routes and the caller interpreter agree on 128 complete computations.
 Another **79** close the final A3c.2b computed-domain group composition
 and manual public byte reduction; see [the complete map](P256_SCALAR_GROUP.md).
 The other 22 endpoints are existing manual Euclid/inverse and CRT
-update/fold theorems. All 2212 pinned input hashes match. Only `propext`,
+update/fold theorems. All 2230 pinned input hashes match. Only `propext`,
 `Quot.sound` and `Classical.choice` occur. The default source/audit/query
 cap remains `-M 2048`; the A4 Hasse consumers and their separate query use
 `-M 4096` after verified memory exhaustion. Every endpoint is queried

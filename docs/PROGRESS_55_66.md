@@ -1,5 +1,41 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: whole-norm coefficient/sign construction, 80 new endpoints
+
+Nine source/audit pairs close A6d.2c.2b and the local computed split/child
+construction gate A6d.2c.2. The actual second gcd selects proper coefficient
+factors or the computed checked manual inverse; squarefreeness excludes
+the quadratic nilpotent branch. Quotient-ring algebra derives both ordinate
+curve equations and distinctness over reducible moduli, without algebraic
+closure. Exact integer arrays, all root work, CSharp's explicit square
+validation and Python's two eager child checks retain their actual positions
+and work. Generated width room, unchanged normalized modulus, both child
+contracts and acceptance are derived. Original prefix, second gcd, either
+branch and both constructors compose with parent/both-child potentials.
+
+The combined gate passes **5,710 exact endpoints** across **2,223 local
+source/audit modules**, with **2,230 main source pins** current and standard
+axioms only. The nine new pairs compile without diagnostics at **2048 MiB**.
+All **54 focused receipts** agree; seven configuration tests pass.
+Source checkpoint: a21818a1.
+
+Original/instrumented Python/CSharp arithmetic matches independent manual
+reports over **570 calls per language**, including 260 norm-factor splits,
+18 coefficient-factor splits, 30 sign splits and **616 child constructors**
+each. Both traverse 182 second gcds. CSharp performs 30 explicit square
+checks; Python retains eager child checks. All 42 whole-norm cases in the
+stated sufficient mathematical domain accept. Rejection fixtures cover
+unit, linear/quadratic nilpotent and repeated-root prefixes outside that
+domain. Actual calls, arrays and parent/child state agree; precision reaches
+96 cells. Only pure polynomial mathematics and complexity are changed.
+
+Next is **A6d.2c.3**, the full generated retry tree, including abandoned
+parents, both constructed siblings and continuations without reconstruction.
+Then come classical counter/CRT, SEA controller/fallback, actual prime/degree
+parameters and final asymptotic substitution. Five wider pure-math exits
+remain; no complete retry or whole-counter/SEA bit complexity is claimed.
+See [the exact proof map](SCHOOF_WHOLE_NORM_WORK.md).
+
 ## 2026-10-27: computed proper factors and both children, 92 new endpoints
 
 Eight source/audit pairs close A6d.2c.2a. The actual reduced norm satisfies

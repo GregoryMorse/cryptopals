@@ -17,7 +17,7 @@ supplement those universal proofs.
 | --- | --- | --- | --- |
 | Closed | A6d.2a: remaining quadratic-pair primitives | [79-endpoint proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md) | Complete pair add/negate/subtract/scale/norm, generated inverse attempts including nonunit rejection, unique bounded certified entries, exact query/cache erasure and complete work/soundness for both ordinate signs. |
 | Closed | A6d.2b: complete constructed projective attempt | [38-endpoint proof map](SCHOOF_PREPARED_ATTEMPT_WORK.md), with the earlier arithmetic/branch/loop maps | Context, starting points/images and runtime invariants are derived from actual construction. Computed normalization/initialization, initial getters before Frobenius, remainder and scan setup compose with every reached point/selection prefix. Complete result, query/cache growth and work retain all rejection/split prefixes. The genuine geometric domain implies exact trace or exact split. |
-| Next | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | [A6d.2c.1 is closed in 50 endpoints](SCHOOF_ODD_TORSION_CHECKS_WORK.md): reached error bounds, once-only squarefree/cubic-unit checks and initial-trace composition. [A6d.2c.2a is closed in 92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md): quotient norm meaning, signed-coordinate invariants, generated norm/gcd prefix, complete proper-factor checks and both child constructors. Next are the whole-norm coefficient/sign branch (A6d.2c.2b) and every abandoned parent/retry (A6d.2c.3). Derive child degree/height and reset/retained cache contracts. Compose the generated retry tree with the proved degree/sign weight bound; an assumed successful split cost is not an exit. |
+| Next | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | [A6d.2c.1 is closed in 50 endpoints](SCHOOF_ODD_TORSION_CHECKS_WORK.md): reached error bounds, once-only squarefree/cubic-unit checks and initial-trace composition. [A6d.2c.2a is closed in 92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md): quotient norm meaning, signed-coordinate invariants, generated norm/gcd prefix, complete proper-factor checks and both child constructors. [A6d.2c.2b is closed in 80 endpoints](SCHOOF_WHOLE_NORM_WORK.md): complete second-gcd/sign construction, derived root equations/guards and both child contracts/costs. A6d.2c.2 is closed. Next is every abandoned parent and constructed child in the generated retry tree (A6d.2c.3). Compose the generated retry tree with the proved degree/sign weight bound; an assumed successful split cost is not an exit. |
 | 2 | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | Bound source CRT intermediate sizes, computed modular inverses, sign centering, integer square-root bound, the two-torsion residue branch, curve-input/discriminant guards and outer-loop arithmetic. Sum full preparation/retry work over the actual supplied auxiliary-prime list. Keep prime-search cost as an explicit later component until A6e. |
 | 3 | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
 | 4 | A6e.1: actual search and degree parameters | [Exact trial-prime/search correctness](../lean/SchoofPrimeSearch.lean), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | Bound all tested integer candidates and trial divisions, final selected auxiliary prime, accumulated CRT-modulus size and selected polynomial degrees as functions of field bit size. Handle the skipped field characteristic and both stopping-bound policies. A finite fuel bound alone does not establish the usual polynomial-in-bit-size asymptotic. |
@@ -104,15 +104,21 @@ These are internal milestones of A6d.2c, in execution order:
    degrees, coefficient bounds, inherited root laws and accepted eager
    initialization. All validation and both constructor costs compose with
    the reached parent state and both child cubic potentials.
-   **Next A6d.2c.2b:** retain that prefix and compose the whole-norm
-   second gcd, its proper-factor branch, computed y inverse, both signed
-   roots and distinctness, CSharp root-square validation, Python child
-   root checks and both constructor/runtime contracts.
-3. **A6d.2c.3: complete retry composition.** Continue from the already
+   **Closed A6d.2c.2b:** [80 more endpoints](SCHOOF_WHOLE_NORM_WORK.md)
+   compose the whole-norm second gcd, proper coefficient factors,
+   computed inverse, both roots, quotient-ring curve equations and
+   distinctness, exact validation and both actual constructor contracts
+   and costs. CSharp explicit square validation and Python eager checks
+   retain their real positions. Generated raw-width room and unchanged
+   normalized moduli are derived. This closes A6d.2c.2.
+3. **Next A6d.2c.3: complete retry composition.** Continue from the already
    constructed child states without rerunning their constructors. Retain failed parent
    work, earlier siblings and the second child's construction even if the
    first continuation stops. Derive a common operand/query envelope and
    compose all reached work with the existing `4*d-1` attempt bound.
+   Preserve fresh child query caches and the global inherited-root width.
+   Prove an envelope across reducer-dispatch thresholds; within-branch
+   degree monotonicity alone does not justify a common counter budget.
 
 Each milestone must use generated arithmetic reports; a supplied successful
 split, prechecked child or assumed per-attempt cost does not discharge it.

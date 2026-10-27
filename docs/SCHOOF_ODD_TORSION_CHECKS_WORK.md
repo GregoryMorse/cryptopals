@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoint: `16d1c4a7`.
 
-The combined current-source audit passes **5,630 exact endpoints** across
-**2,205 local source/audit modules**, with **2,212 main source pins** current
-and standard axioms only. All **53 focused receipts** are current.
+The combined current-source audit passes **5,710 exact endpoints** across
+**2,223 local source/audit modules**, with **2,230 main source pins** current
+and standard axioms only. All **54 focused receipts** are current.
 
 The actual failed coordinate now has derived canonicality, degree and
 coefficient-height bounds. The initial component's derivative and cubic
@@ -154,9 +154,9 @@ string formatting and wall-clock performance.
 the complete quotient norm identity, signed trace/failure invariant,
 generated norm/gcd prefix, proper-factor validation and both actual child
 constructors have derived bounds, inherited root laws and full work.
-**A6d.2c.2b** must compose the whole-norm coefficient/sign branch, including
-the second gcd and possible proper factors, actual y inverse, both roots,
-distinctness and the different root-check positions in Python/CSharp.
+**A6d.2c.2b is also closed in [80 endpoints](SCHOOF_WHOLE_NORM_WORK.md).**
+Computed second-gcd/sign construction, both roots and exact guards,
+derived child contracts and full constructor work close A6d.2c.2.
 
 **A6d.2c.3:** compose every reached parent, constructed child and recursive
 continuation with the conserved degree/sign weight. Retain the second
