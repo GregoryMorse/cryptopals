@@ -100,6 +100,27 @@ def test_repeated_query_module_is_rejected_before_partitioning():
         mathematics_batches(["Base"], {"Base": []}, ["Base", "Base"])
 
 
+def test_fresh_residue_cardinality_and_cost_union_keeps_its_memory_family():
+    dependencies = {
+        "Base": [],
+        "IntegerCoefficientMass": ["Base"],
+        "SchoofFreshOddResidueWork": ["IntegerCoefficientMass"],
+        "SchoofFreshResidueCollection": ["SchoofFreshOddResidueWork"],
+    }
+    modules = list(dependencies)
+    batches = dict(mathematics_batches(modules, dependencies, modules))
+    assert batches == {
+        "SymbolicMathematics": ["Base"],
+        "IntegerPolynomialWork": ["IntegerCoefficientMass"],
+        "NumericalLll": [],
+        "BinaryField": [],
+        "CurveCardinality": [
+            "SchoofFreshOddResidueWork",
+            "SchoofFreshResidueCollection",
+        ],
+    }
+
+
 def test_large_symbolic_query_keeps_every_name_with_bounded_retention():
     batches = [
         ("SymbolicMathematics", ["A", "B", "C"]),

@@ -1,0 +1,12 @@
+import SchoofFreshDivisionWork
+
+#print axioms Cryptopals.SchoofFreshDivisionWork.complete_cost
+#print axioms Cryptopals.SchoofFreshDivisionWork.hosts_equal
+#print axioms Cryptopals.SchoofFreshDivisionWork.manual_alternative
+#print axioms Cryptopals.SchoofFreshDivisionWork.computed_coefficients
+#print axioms Cryptopals.SchoofFreshDivisionWork.coefficient_meaning
+#print axioms Cryptopals.SchoofFreshDivisionWork.coefficient_canonical
+#print axioms Cryptopals.SchoofFreshDivisionWork.coefficient_bounded
+#print axioms Cryptopals.SchoofFreshDivisionWork.coefficient_degree
+#print axioms Cryptopals.SchoofFreshDivisionWork.coefficient_length
+#print axioms Cryptopals.SchoofFreshDivisionWork.fresh_session_cost

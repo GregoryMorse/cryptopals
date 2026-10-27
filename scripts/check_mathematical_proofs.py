@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofFreshDivisionWork",
+    "SchoofFreshPrimeContext",
+    "SchoofFreshOddResidueWork",
+    "SchoofFreshResidueCollection",
     "SchoofGcdDegreeBridge",
     "SchoofTwoCubicWork",
     "SchoofTwoResidueWork",
@@ -850,7 +854,8 @@ def mathematics_batches(closure, dependencies, modules):
         direct = {
             "BinaryField": module == "GF128Polynomial",
             "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
-            "CurveCardinality": module == "CurveCardinalityHasseBound",
+            "CurveCardinality": module
+            in {"CurveCardinalityHasseBound", "SchoofFreshOddResidueWork"},
             # The adapter imports the established projective value programs.
             # Its inclusion in the symbolic query exceeded 2 GiB; the point
             # source group already imports it, so query it there as well.
@@ -1100,8 +1105,9 @@ def main() -> None:
         "defaultMemoryCapMiB": 2048,
         "memoryCapScope": "The default source/audit/query cap is 2048 MiB. "
         "P256CurveCardinality, P256PublicConcrete, their audits and the "
-        "Hasse bridge audit/query use 4096 MiB after verified 2048 MiB "
-        "memory exhaustion while importing the complete Hasse development; "
+        "Hasse bridge audit/query, fresh odd-residue composition and its "
+        "collection source/audits use 4096 MiB after verified 2048 MiB "
+        "memory exhaustion while combining cardinality and retry-cost theory; "
         "retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
@@ -1933,6 +1939,19 @@ def main() -> None:
         "budget. Primality-predicate and search prices remain separate "
         "outer-counter/parameter components; no platform power-library "
         "implementation or probabilistic primality soundness is asserted. "
+        "A6d.2d.3a adds 41 endpoints for the actual fresh-factory "
+        "preparation in both hosts, exact canonical coefficient arrays "
+        "and degree, computed monic construction and complete initial "
+        "domain. Smoothness and the actual prime derive squarefreeness, "
+        "cubic coprimality and Frobenius geometry. Every generated retry "
+        "composes with preparation and construction to return the actual "
+        "trace residue with complete arithmetic work. Supplied-prime "
+        "collection derives every residue/range and retains all paid "
+        "potentials; computed CRT recovery has a budget using only the "
+        "selected prime list, curve input height and interval widths. "
+        "The division-free alternative and source-result erasure agree. "
+        "Outer control, actual root-call policies and final order work "
+        "remain A6d.2d.3b; field/search prices remain later components. "
         "Whole classical counter, "
         "SEA controller and parameter/asymptotic cost exits remain open. "
         "These remain "

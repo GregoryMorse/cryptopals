@@ -11,6 +11,16 @@ The row count now includes five already-closed historical rows omitted from
 the previous header totals. Only RC4 rows 09–10 are newly closed here.
 
 **Current execution scope: mathematics first.** The
+fresh-prime composition A6d.2d.3a now adds 41 checked mathematical
+endpoints: actual fresh preparation, derived geometric domains, complete
+odd-prime recovery/retry cost and supplied-list collection/manual CRT.
+Its native matrix passes 86 fresh factories and 172 manual routes per
+host. The remaining classical-counter substep is **A6d.2d.3b**, outer
+control/root-call/guard-once/final-order work. SEA controller composition,
+actual prime/degree bounds and the supported asymptotic follow. See
+[the precise new boundary](SCHOOF_FRESH_RESIDUE_WORK.md).
+
+The
 [mathematical subtask and delegation map](MATHEMATICAL_GAPS.md) separates
 algebra, finite enumeration, lattices, polynomial and linear-algebra proofs
 from protocol/security-model refinements. Mixed parent rows remain open

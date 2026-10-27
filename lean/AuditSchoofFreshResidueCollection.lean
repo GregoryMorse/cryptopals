@@ -1,0 +1,10 @@
+import SchoofFreshResidueCollection
+
+#print axioms Cryptopals.SchoofFreshResidueCollection.complete_cost
+#print axioms Cryptopals.SchoofFreshResidueCollection.collected_values
+#print axioms Cryptopals.SchoofFreshResidueCollection.collected_moduli
+#print axioms Cryptopals.SchoofFreshResidueCollection.range_checked
+#print axioms Cryptopals.SchoofFreshResidueCollection.valid_residues
+#print axioms Cryptopals.SchoofFreshResidueCollection.source_erasure
+#print axioms Cryptopals.SchoofFreshResidueCollection.recovery_cost
+#print axioms Cryptopals.SchoofFreshResidueCollection.recovers_actual_trace

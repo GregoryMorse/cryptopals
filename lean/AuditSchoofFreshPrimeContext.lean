@@ -1,0 +1,14 @@
+import SchoofFreshPrimeContext
+
+#print axioms Cryptopals.SchoofFreshPrimeContext.auxiliary_large
+#print axioms Cryptopals.SchoofFreshPrimeContext.auxiliary_odd
+#print axioms Cryptopals.SchoofFreshPrimeContext.wide
+#print axioms Cryptopals.SchoofFreshPrimeContext.cubic_bounded
+#print axioms Cryptopals.SchoofFreshPrimeContext.degree_exact
+#print axioms Cryptopals.SchoofFreshPrimeContext.room
+#print axioms Cryptopals.SchoofFreshPrimeContext.raw_meaning
+#print axioms Cryptopals.SchoofFreshPrimeContext.modulus_meaning
+#print axioms Cryptopals.SchoofFreshPrimeContext.modulus_divides_original
+#print axioms Cryptopals.SchoofFreshPrimeContext.cubic_meaning
+#print axioms Cryptopals.SchoofFreshPrimeContext.preparation_cost
+#print axioms Cryptopals.SchoofFreshPrimeContext.normalization_cost

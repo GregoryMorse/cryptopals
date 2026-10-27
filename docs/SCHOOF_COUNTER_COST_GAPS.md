@@ -48,7 +48,7 @@ validation call.
 | Closed | A6d.2a: remaining quadratic-pair primitives | [79-endpoint proof map](SCHOOF_PAIR_PRIMITIVE_WORK.md) | Complete pair add/negate/subtract/scale/norm, generated inverse attempts including nonunit rejection, unique bounded certified entries, exact query/cache erasure and complete work/soundness for both ordinate signs. |
 | Closed | A6d.2b: complete constructed projective attempt | [38-endpoint proof map](SCHOOF_PREPARED_ATTEMPT_WORK.md), with the earlier arithmetic/branch/loop maps | Context, starting points/images and runtime invariants are derived from actual construction. Computed normalization/initialization, initial getters before Frobenius, remainder and scan setup compose with every reached point/selection prefix. Complete result, query/cache growth and work retain all rejection/split prefixes. The genuine geometric domain implies exact trace or exact split. |
 | Closed | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | [A6d.2c.1 is closed in 50 endpoints](SCHOOF_ODD_TORSION_CHECKS_WORK.md): reached error bounds, once-only squarefree/cubic-unit checks and initial-trace composition. [A6d.2c.2a is closed in 92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md): quotient norm meaning, signed-coordinate invariants, generated norm/gcd prefix, complete proper-factor checks and both child constructors. [A6d.2c.2b is closed in 80 endpoints](SCHOOF_WHOLE_NORM_WORK.md): complete second-gcd/sign construction, derived root equations/guards and both child contracts/costs. A6d.2c.2 is closed. A6d.2c.3a and [A6d.2c.3b](SCHOOF_GENERATED_RETRY_WORK.md) now close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [The complete native validation](SCHOOF_RETRY_VALIDATION.md) closes A6d.2c.3c.3 and the complete A6d.2c gate. |
-| Next | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | [A6d.2d.1 closes CRT/inverse/centering/root work in 43 endpoints](SCHOOF_CRT_INTEGER_WORK.md). [A6d.2d.2 closes two-torsion/post-primality guard composition in 48 endpoints](SCHOOF_TWO_TORSION_WORK.md), including zero differences and derived ellipticity. Next is A6d.2d.3. A6d.2d.3 must sum full preparation/retry work over the actual supplied auxiliary-prime list and add outer-loop/final-order arithmetic; include both CSharp non-elementary square-root calls. Keep prime-search cost as an explicit later component until A6e. |
+| Next | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | [A6d.2d.1 closes CRT/inverse/centering/root work in 43 endpoints](SCHOOF_CRT_INTEGER_WORK.md). [A6d.2d.2 closes two-torsion/post-primality guard composition in 48 endpoints](SCHOOF_TWO_TORSION_WORK.md), including zero differences and derived ellipticity. [A6d.2d.3a closes fresh supplied-list preparation, complete odd-prime recovery and manual CRT in 41 endpoints](SCHOOF_FRESH_RESIDUE_WORK.md). Next A6d.2d.3b composes outer controls, guard once, optional two-torsion, final order arithmetic and actual root-call policies, including both CSharp non-elementary calls. Keep prime-search cost as an explicit later component until A6e. |
 | 2 | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
 | 3 | A6e.1: actual search and degree parameters | [Exact trial-prime/search correctness](../lean/SchoofPrimeSearch.lean), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | Bound all tested integer candidates and trial divisions, final selected auxiliary prime, accumulated CRT-modulus size and selected polynomial degrees as functions of field bit size. Handle the skipped field characteristic and both stopping-bound policies. A finite fuel bound alone does not establish the usual polynomial-in-bit-size asymptotic. |
 | 4 | A6e.2: stated end-to-end asymptotic | The preceding exits and the documented literature audit | Substitute the actual prime/degree bounds into the complete counter budget. State precisely the proved classical bound and the SEA guarantee supported by its deterministic fallback. Keep any faster SEA expectation or prime-type heuristic explicit; do not turn it into an unconditional worst-case theorem. |
@@ -60,6 +60,22 @@ bounds are substituted last so that no intermediate arithmetic theorem
 silently assumes a favorable auxiliary-prime distribution.
 
 ## Closed point-attempt substeps
+
+**A6d.2d.3a is now closed in 41 checked endpoints:** actual fresh
+preparation for each host, generated raw-to-monic contexts, derived
+squarefreeness/cubic-unit/initial component domain, complete odd-prime
+recovery with every retry, supplied-list collection and computed CRT
+recovery. The recovery allowance depends only on the selected prime
+list, input height and interval widths. The new native matrix passes 86
+fresh factories and 172 manual routes per host. See
+[the exact proof map](SCHOOF_FRESH_RESIDUE_WORK.md).
+
+**Next is A6d.2d.3b:** actual outer controls/stopping, guard once, optional
+two-torsion entry, each source's root-call policy and final order
+arithmetic. Progress-callback counts and separate callback-work terms
+must remain explicit. Field-validation/search prices remain separate
+components until A6e. This is the remaining classical-counter substep;
+the SEA, prime-parameter and asymptotic exits follow in the table order.
 
 **A6d.2b.1 is closed in 61 endpoints.** The
 [source-order arithmetic proof map](SCHOOF_POINT_SCHEDULE_WORK.md) covers
@@ -74,8 +90,8 @@ erasure and all work/state retained by a following split query.
 | Closed | A6d.2b.4: complete prepared attempt | [38-endpoint proof map](SCHOOF_PREPARED_ATTEMPT_WORK.md): generated starting contracts, actual getter/cache order, computed normalization and initialization, signed Frobenius, remainder and scan setup, full work/query/result composition and exact trace-or-split correctness on the genuine geometric domain. |
 
 A6d.2b and A6d.2c are closed. Four wider counter/parameter exits remain,
-beginning with A6d.2d.3 complete residue/preparation and outer-loop
-composition. Both the 43-endpoint [integer postprocessing component](SCHOOF_CRT_INTEGER_WORK.md)
+beginning with A6d.2d.3b outer-control/root-call/final-order
+composition; supplied-list preparation/residue/CRT is closed as A6d.2d.3a. Both the 43-endpoint [integer postprocessing component](SCHOOF_CRT_INTEGER_WORK.md)
 and the 48-endpoint [two-torsion/post-primality guard component](SCHOOF_TWO_TORSION_WORK.md) are closed.
 
 ## Specific facts already proved

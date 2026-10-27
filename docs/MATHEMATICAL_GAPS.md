@@ -46,6 +46,16 @@ differences. See [its exact proof map](SCHOOF_TWO_TORSION_WORK.md). Next is
 A6d.2d.3 complete supplied-list preparation/residue and outer-loop
 composition. The parent counter gate remains open.
 
+**A6d.2d.3a closes 41 further checked endpoints** for actual fresh
+preparation in both hosts, derived monic contexts and geometric domains,
+complete odd-prime recovery/retry work, supplied-list collection and
+moduli-only manual CRT recovery budgets. The native matrix passes 86
+fresh factories and 172 manual routes per host. See
+[the exact proof map and remaining boundary](SCHOOF_FRESH_RESIDUE_WORK.md).
+Next is **A6d.2d.3b**, actual outer controls, source-specific root-call
+policies, guard-once composition and final order arithmetic. The full
+classical counter gate remains open.
+
 The remaining cost work has **four proof exits**, each specified in
 [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They are deterministic algebra, number theory and arithmetic complexity;
@@ -156,7 +166,7 @@ Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NO
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 **Two ordered pure-mathematics cost gates remain:** A6d.2 full
 curve-counter/controller composition and A6e selected-prime/degree bounds.
-Follow [their five executable substeps](SCHOOF_COUNTER_COST_GAPS.md) in order. See
+Follow [their four remaining exits](SCHOOF_COUNTER_COST_GAPS.md) in order. See
 [the exact completed component and ordered cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 This is additional pure mathematics, with no protocol or distribution task.
 

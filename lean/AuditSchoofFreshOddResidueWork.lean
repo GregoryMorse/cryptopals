@@ -1,0 +1,13 @@
+import SchoofFreshOddResidueWork
+
+#print axioms Cryptopals.SchoofFreshOddResidueWork.original_squarefree
+#print axioms Cryptopals.SchoofFreshOddResidueWork.original_coprime
+#print axioms Cryptopals.SchoofFreshOddResidueWork.modulus_squarefree
+#print axioms Cryptopals.SchoofFreshOddResidueWork.modulus_coprime
+#print axioms Cryptopals.SchoofFreshOddResidueWork.two_nonzero
+#print axioms Cryptopals.SchoofFreshOddResidueWork.no_root_bound
+#print axioms Cryptopals.SchoofFreshOddResidueWork.no_root_law
+#print axioms Cryptopals.SchoofFreshOddResidueWork.initial_valid
+#print axioms Cryptopals.SchoofFreshOddResidueWork.complete_cost
+#print axioms Cryptopals.SchoofFreshOddResidueWork.exact_residue
+#print axioms Cryptopals.SchoofFreshOddResidueWork.exact_with_cost
