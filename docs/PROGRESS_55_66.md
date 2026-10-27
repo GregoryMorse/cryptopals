@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: computed recursive retry and exact trace, 75 endpoints
+
+Nine source/audit pairs close A6d.2c.3b. Actual reached failures determine
+computed proper/whole reports and both normalized stored children; every
+child domain, weight/rank law and extension-field point coverage is derived.
+One retained visit and the actual split compose all failed-parent work,
+both constructors and cubic potentials without a supplied successful-split
+or cost callback. A well-founded source-order evaluator generates its own
+partial tree and local accounting law, retains waiting right siblings and
+abandoned parents, and proves created/visited/split bounds and complete
+work over its computed visited budgets. Scalar decoding/agreement and
+short circuit have explicit bit-length/control prices. The answer
+projection, retained geometric leaf theorem and recursion prove exact
+total trace recovery and equality to both established source backends.
+
+The current-source audit passes **5,838 exact endpoints**, **2,263 local
+source/audit modules**, **2,270 main pins**, standard axioms only. All nine
+new source/audit pairs use 2048 MiB; the existing cardinality import/query
+exception stays 4096 MiB. All 56 focused receipts, 2,376 distinct focused
+pins and seven configuration tests pass. Sources: `22867401`, `0ff7407f`.
+See [the complete proof map](SCHOOF_GENERATED_RETRY_WORK.md).
+
+A6d.2c.3c remains: common descendant envelope, once-only first-entry
+composition and full native retry traces. The full retry, classical/SEA
+counter work and parameter/asymptotic exits remain open; no delegated
+protocol or cryptographic distribution work changed.
+
+
 ## 2026-10-27: constructed-child transport and partial retry work, 53 endpoints
 
 Five source/audit pairs close A6d.2c.3a: retained visits consume constructed

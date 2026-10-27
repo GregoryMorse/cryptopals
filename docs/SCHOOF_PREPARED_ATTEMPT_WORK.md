@@ -4,9 +4,9 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoints: 9c734695 and 0be150ed.
 
-The combined current-source gate passes **5,763 exact endpoints** across
-**2,233 local source/audit modules**, with **2,240 main source pins** current
-and standard axioms only. All **55 focused receipts** are current.
+The combined current-source gate passes **5,838 exact endpoints** across
+**2,263 local source/audit modules**, with **2,270 main source pins** current
+and standard axioms only. All **56 focused receipts** are current.
 
 The complete fresh component attempt now composes actual normalization,
 initialization, initial point reads, signed Frobenius, remainder work,

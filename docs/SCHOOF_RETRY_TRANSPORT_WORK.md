@@ -99,7 +99,7 @@ and cryptographic distribution work is outside this checkpoint.
 
 ## Verification
 
-The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,763 exact endpoints** across **2,233 local source/audit modules**, with **2,240 main source pins** current. All five new source/audit pairs use **2048 MiB** and only standard axioms. All **55 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-retry-transport-work-proofs.json) lists the 53 exact theorem names and dependencies. Source checkpoint: `f75036a2`.
+The [combined current-source audit](benchmarks/mathematics-first-proofs.json) passes **5,838 exact endpoints** across **2,263 local source/audit modules**, with **2,270 main source pins** current. All five new source/audit pairs use **2048 MiB** and only standard axioms. All **56 focused receipts** are current; seven audit-configuration tests pass. The [focused receipt](benchmarks/schoof-retry-transport-work-proofs.json) lists the 53 exact theorem names and dependencies. Source checkpoint: `f75036a2`.
 
 The existing [proper-factor checks](benchmarks/schoof-proper-split-work-checks.json)
 and [whole-norm checks](benchmarks/schoof-whole-norm-work-checks.json) retain

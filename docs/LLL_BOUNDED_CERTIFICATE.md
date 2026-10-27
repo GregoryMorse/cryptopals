@@ -6,8 +6,8 @@ diagnostics on Lean 4.35.0-rc3 at `-M 2048`. It checks **9,966 rounds**,
 **106,380 decisions** and the exact **15,417-operation** receipt. The
 actual total source reducer returns the certified integer matrix, takes
 exactly 9,966 iterations, and has the specified target in **row 1**.
-The expanded gate passes **5,763 exact endpoints**, Lake freshness across
-**2233 local modules**, and all **2240 pinned input hashes**. Only
+The expanded gate passes **5,838 exact endpoints**, Lake freshness across
+**2263 local modules**, and all **2270 pinned input hashes**. Only
 `propext`, `Quot.sound` and `Classical.choice` occur. Every new source/
 audit target and its relevant dependency-family query use `-M 2048`; retained dependency
 caps are unchanged. See [the exact receipt](benchmarks/mathematics-first-proofs.json).

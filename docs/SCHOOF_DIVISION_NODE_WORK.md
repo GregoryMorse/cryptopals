@@ -3,8 +3,8 @@
 **94 exact endpoints in eight modules** close **A6d.1c.2a**, the raw-base,
 eager-setup and local recurrence-arithmetic component. Every module
 compiled without diagnostics with Lean 4.35.0-rc3 at **2,048 MiB**. The
-combined audit passes **5,763 exact endpoints** across **2,233 local
-modules**, with **2,240 main source pins** current and standard axioms only.
+combined audit passes **5,838 exact endpoints** across **2,263 local
+modules**, with **2,270 main source pins** current and standard axioms only.
 
 The [proof receipt](benchmarks/schoof-division-node-work-proofs.json) records
 the combined audit. The [native receipt](benchmarks/schoof-division-node-work-checks.json)

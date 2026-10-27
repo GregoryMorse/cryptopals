@@ -2,8 +2,8 @@
 
 Checkpoint: 2026-10-26. A3c.2b adds **79 exact endpoints in sixteen
 modules**, directly compiled with Lean 4.35.0-rc3 and `-M2048`, without
-diagnostics. The combined audit passes **5,763 exact endpoints** across
-**2,233 local source/audit modules**, with all **2,240 main pins**
+diagnostics. The combined audit passes **5,838 exact endpoints** across
+**2,263 local source/audit modules**, with all **2,270 main pins**
 matching. Only `propext`, `Quot.sound` and `Classical.choice` occur,
 and the original three family queries use `-M2048`. **A3c.2b is closed for
 the stated computed sufficient domain.** See the

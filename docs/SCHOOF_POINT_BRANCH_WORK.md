@@ -3,8 +3,8 @@
 **A6d.2b.2 closes 65 endpoints in eight source/audit pairs.** Every source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoints: aab6a4e1 and 1010f834. The combined current-source audit
-passes **5,763 exact endpoints** across **2,233 local source/audit modules**,
-with **2,240 main source pins** current and standard axioms only.
+passes **5,838 exact endpoints** across **2,263 local source/audit modules**,
+with **2,270 main source pins** current and standard axioms only.
 
 The expanded symbolic query hit its 2 GiB interpreter limit; see
 [the measured failure and resolution](benchmarks/schoof-point-branch-audit-memory.json).

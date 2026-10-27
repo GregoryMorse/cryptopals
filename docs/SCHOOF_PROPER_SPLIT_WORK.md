@@ -95,8 +95,8 @@ are checked on the fixtures. These finite checks supplement the universal
 Lean results; they do not replace them or prove the remaining branches.
 
 The [combined current-source audit](benchmarks/mathematics-first-proofs.json)
-passes **5,763 exact endpoints** across **2,233 local source/audit modules**,
-with **2,240 main source pins** current and standard axioms only. The eight
+passes **5,838 exact endpoints** across **2,263 local source/audit modules**,
+with **2,270 main source pins** current and standard axioms only. The eight
 new source/audit pairs use **2048 MiB**. All **53 focused receipts** are
 current. Seven audit-configuration tests pass. The
 [focused proof receipt](benchmarks/schoof-proper-split-work-proofs.json)
