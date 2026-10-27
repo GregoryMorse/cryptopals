@@ -1,5 +1,41 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: complete classical counter arithmetic and guard
+
+**A6d.2d.3b closes 94 exact mathematical endpoints in eight modules.**
+Actual stopping controls, characteristic skips, original prefix capacity,
+final unused prime advances, Python/CSharp root lifetimes, generated fresh
+two/odd calls, retained factor/sign retries, interleaved manual CRT,
+callbacks before inverse attempts, final trace checks and order arithmetic
+now compose. The once-only signed discriminant guard derives ellipticity.
+Rejected guards perform no roots or residue work. Accepted inputs on a
+certified distinct candidate stream with a sufficiently wide filtered
+product return the actual curve cardinality. No answer or correct-residue
+oracle is supplied. All core work and retained potential have a derived
+bound; field-predicate, prefix-preparation, search and arbitrary callback
+body fees remain explicit.
+
+The native matrix passes 124 cases per route: CSharp, Python reference
+root and Python manual replacement. Each has 112 accepted cases, 12 guard
+rejections, 358 generated residues, 179 callbacks, eight characteristic
+skips and twelve unused characteristic advances. Genuine torsion outputs
+agree with independently enumerated cardinalities, and manual CRT inputs
+and callback order match. Native replay is byte-stable. All eight source
+modules compile with zero diagnostics. Eight configuration tests and
+owned Python lint/format pass. The fresh full audit passes 6,122 exact
+endpoints, 2,351 local modules and 2,358 main pins, standard axioms only;
+all 61 focused receipts and 2,478 distinct focused pins are current.
+The default remains 2048 MiB; the inherited cardinality/cost union uses
+4096 MiB. Source checkpoint: `a060b860`.
+
+Three pure-mathematics exits remain, in order: A6d.2e SEA controller and
+fallback coefficient cost, A6e.1 actual prime/degree/modulus parameters,
+then A6e.2 supported asymptotic. See
+[the exact proof map](SCHOOF_COUNTER_BOUNDARY_WORK.md). All six delegated
+files remain untouched; no protocol, cryptographic distribution, remote
+operation or whole-challenge probability claim was added.
+
+
 ## 2026-10-27: actual fresh odd-prime recovery and supplied-list CRT
 
 **A6d.2d.3a closes 41 exact mathematical endpoints.** Both current

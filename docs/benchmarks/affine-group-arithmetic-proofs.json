@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T14:29:30.932415+00:00",
+  "recordedAtUtc": "2026-10-27T16:26:17.949326+00:00",
   "passed": true,
   "status": "M13-mathematical-endpoint-closed",
   "theorems": 83,
@@ -101,8 +101,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 6028,
-  "localDependencyModules": 2335,
+  "combinedMathematicalEndpoints": 6122,
+  "localDependencyModules": 2351,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -240,6 +240,9 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "PythonSquareRootPolicyWork",
+        "SchoofCounterRootPolicyWork",
+        "SchoofCounterSelectionWork",
         "SchoofGcdDegreeBridge",
         "SchoofCrtInverseWork",
         "SchoofCrtStepWork",
@@ -371,23 +374,23 @@
         "P256InlineLimb",
         "P256InlineCorrect",
         "P256RawSubtraction",
-        "P256RawSubtractionWords",
+        "P256RawSubtractionWords"
+      ],
+      "theorems": 991,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "868982a59393d3d3a9948ff894312eff87c33912063675f554d25b26dd4ff271"
+    },
+    {
+      "name": "SymbolicMathematics03",
+      "modules": [
         "P256HalfWords",
         "WordRegisterControl",
         "P256HalfProgram",
         "P256HalfLimb",
         "P256SubProgram",
         "P256NegProgram",
-        "P256SubLimb"
-      ],
-      "theorems": 993,
-      "memoryCapMiB": 2048,
-      "exitCode": 0,
-      "querySourceSha256": "fcdcdc369db1612a9c0fb0c6577608ab92d7fe6aa1d5aeca7332a60318337a6a"
-    },
-    {
-      "name": "SymbolicMathematics03",
-      "modules": [
+        "P256SubLimb",
         "P256NegLimb",
         "P256PointPrimitiveAPI",
         "WordInterleavedMontgomery",
@@ -503,21 +506,21 @@
         "AffineCoordinateValidation",
         "LimbWordArithmetic",
         "LimbArrayLoops",
-        "LimbSourceLayout",
-        "LimbSubtractionCompletion",
-        "SignedWordMask",
-        "BoundedTableWalk",
-        "BoundedGroupSearch",
-        "BoundedTableInsertion"
+        "LimbSourceLayout"
       ],
-      "theorems": 998,
+      "theorems": 987,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d2f23f54131e1bdb3fd3878dee825023c06e58ca3b24f96f8fc6335e44c3f1e4"
+      "querySourceSha256": "b8c2f948ae3eb07e67698fae33cb38dd6e554520ad138ada583df7a9313971c6"
     },
     {
       "name": "SymbolicMathematics04",
       "modules": [
+        "LimbSubtractionCompletion",
+        "SignedWordMask",
+        "BoundedTableWalk",
+        "BoundedGroupSearch",
+        "BoundedTableInsertion",
         "BoundedProbeCounts",
         "BoundedTableCapacity",
         "BoundedWalkCounts",
@@ -544,10 +547,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 228,
+      "theorems": 285,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "d7d11fd2be534e7bdc09881fc6dc3bf65fd43c5aaedb05af70bc762d5d9632ea"
+      "querySourceSha256": "2bfd2a98ed70a884fe0e6bc3f05827f32ddcd28c88df42762b34c228de2d9f3e"
     },
     {
       "name": "IntegerPolynomialWork",
@@ -938,16 +941,21 @@
     {
       "name": "CurveCardinality",
       "modules": [
+        "SchoofCounterResidueWork",
+        "SchoofCounterInterleavedWork",
+        "SchoofCounterSelectedWork",
+        "SchoofCounterBoundaryWork",
+        "SchoofCheckedCounterWork",
         "SchoofFreshOddResidueWork",
         "SchoofFreshResidueCollection",
         "CurveCardinalityHasseBound",
         "P256CurveCardinality",
         "P256PublicConcrete"
       ],
-      "theorems": 31,
+      "theorems": 81,
       "memoryCapMiB": 4096,
       "exitCode": 0,
-      "querySourceSha256": "f4b0e1b656975c1bbf45b09ff71f09eb3a8c90eaf1186af3090db9d72b407016"
+      "querySourceSha256": "8f4203894f707ef351de5bcc76e0c7bb7e6eff6a741a061dca5ccad4fd101833"
     }
   ],
   "theoremNames": [
@@ -2418,10 +2426,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "c5cfe0c45d859a60fb4b387533a8b976895d6e0c742807987fb59014b503f847",
+    "lean/lakefile.toml": "2962f74767c2017b067f1c50a3d4deca99abef1a306bcc5bff56d3950a8a8136",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "20c415087a5e33d175a45fffee6d83bdb06f91f1082ad0abcd2c453136951079",
+    "scripts/check_mathematical_proofs.py": "d7501af4e2a1200142bbef77a7294f99d7f8ad32768e989e329d6770862acb0b",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3782,7 +3790,30 @@
     "lean/AuditSchoofFreshOddResidueWork.lean": "2133198b1882aa066e5ce5b0c828a00bd6f5b3092093d32b0b4496d7b03bd577",
     "lean/SchoofGeneralSource.lean": "9b0d1071b0803d090f64b9f76472fd0dbd7f6c85eadf69d791388d89db4a421e",
     "lean/SchoofFreshResidueCollection.lean": "bbb908b464eba2720d2ab3286a1629e5409b6a2204ecb133365c3763bcd460b7",
-    "lean/AuditSchoofFreshResidueCollection.lean": "a40cfe829f430c6712f86a9cd30bcf11c3fc00f94ca90d7d7258d27de8432439"
+    "lean/AuditSchoofFreshResidueCollection.lean": "a40cfe829f430c6712f86a9cd30bcf11c3fc00f94ca90d7d7258d27de8432439",
+    "lean/PythonSquareRootPolicyWork.lean": "66d6f3202b702c3e922ffb59ec34218159358fef556dc85fafd3b570fc340c85",
+    "lean/AuditPythonSquareRootPolicyWork.lean": "33bc593f1662fe1cabaa8d3740e5c636e1b6731dc299ef1502703fbfaef43d6c",
+    "lean/SchoofCounterRootPolicyWork.lean": "425eb49079f879cc2415c3f942ba85a600cd7ca9cf099deb7bc7ee96cf5b6077",
+    "lean/AuditSchoofCounterRootPolicyWork.lean": "22d65d4cf492fc7f2b90d4f278f487aecf421808a2d46fd1b79b359b41b6982c",
+    "lean/SchoofCounterSelectionWork.lean": "a031327f47461a0b084d3bbd98b00d61193efc34fb226cc23e4a6fe871d0b7c2",
+    "lean/AuditSchoofCounterSelectionWork.lean": "f58ecd74c41dc10e596c06bacada8b1ac08922976c241d003b316a90824f295f",
+    "lean/SchoofCounterResidueWork.lean": "d321649095e32bdae69c4c775b05d6c76945e0ac9380fb5c989c25d2e72d0772",
+    "lean/AuditSchoofCounterResidueWork.lean": "cc1eeae8b95d58f400a98b748a582b32b71d6c8770a7d852f4b9fe90d4323baa",
+    "lean/SchoofCounterInterleavedWork.lean": "5f3e8233ed99cc861c09ad1a2d48aeee499c098cd54ed6a343819199da05f54c",
+    "lean/AuditSchoofCounterInterleavedWork.lean": "cd82ee984401c719b30aca9ecefae6c4d83b2532f29176396231169c921546cb",
+    "lean/SchoofCounterSelectedWork.lean": "c55fb22da5cf7487a15b77346ac8be8c317ec7fb2408ef88e93b2880d14e21c1",
+    "lean/AuditSchoofCounterSelectedWork.lean": "13569c9e05da65ade4c8b2fac4940667e9b9ded0ddd035d59e5ce042bdf0fd5b",
+    "lean/SchoofCounterBoundaryWork.lean": "de0d0d7338eaaee36ab25ad35cc979c72a325027e0d102d8ff448b2a0967efe8",
+    "lean/AuditSchoofCounterBoundaryWork.lean": "372323cb1567b1ea70b828f0b281c153c31e826da8eab2f6a16e731d9334c8d8",
+    "lean/SchoofCheckedCounterWork.lean": "7ec7c5410b087460755b1afcef7249c366cac4a5c945ce961a2a83617d6f98d7",
+    "lean/AuditSchoofCheckedCounterWork.lean": "d33aed61f03c2fc5a4e6331ab0ae6d70da9d45667fe9b1a138db1f1e3ea9038f"
   },
-  "scope": "Follow-on pure affine group arithmetic extracted from mixed row 35. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. Handwritten extended Euclid succeeds exactly on nonzero prime-field denominators and rejects zero; signed normalization and all branch denominator premises are proved. The complete manual addition returns the exact group sum, with closure and group laws. The unfuelled right-to-left binary scalar loop is exact on natural and signed scalars, zero and infinity, preserving valid reached accumulators/addends. Actual instrumented execution includes the final doubling, takes exactly scalar.size rounds and at most 2*scalar.size group-addition calls. Canonical integer coordinates are injective and explicit modular expressions, source keys and normalized C# remainder agree with field arithmetic. The actual canonical membership guard on a nonsingular prime-field curve supplies the necessary point without an extra success certificate. Complete addition and signed scalar programs return accepted canonical outputs for every accepted input. The operation model counts group calls, not Euclidean bit work, native wall time or allocation. Software library/compiler/ABI and literal AST verification, historical P-256 point formulas, SHA/fault predicates, protocols and distributions are not claimed."
+  "scope": "Follow-on pure affine group arithmetic extracted from mixed row 35. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. Handwritten extended Euclid succeeds exactly on nonzero prime-field denominators and rejects zero; signed normalization and all branch denominator premises are proved. The complete manual addition returns the exact group sum, with closure and group laws. The unfuelled right-to-left binary scalar loop is exact on natural and signed scalars, zero and infinity, preserving valid reached accumulators/addends. Actual instrumented execution includes the final doubling, takes exactly scalar.size rounds and at most 2*scalar.size group-addition calls. Canonical integer coordinates are injective and explicit modular expressions, source keys and normalized C# remainder agree with field arithmetic. The actual canonical membership guard on a nonsingular prime-field curve supplies the necessary point without an extra success certificate. Complete addition and signed scalar programs return accepted canonical outputs for every accepted input. The operation model counts group calls, not Euclidean bit work, native wall time or allocation. Software library/compiler/ABI and literal AST verification, historical P-256 point formulas, SHA/fault predicates, protocols and distributions are not claimed.",
+  "subsequentClassicalCounterBoundaryGateClosed": true,
+  "subsequentCounterBoundaryReceipt": "schoof-counter-boundary-work-proofs.json",
+  "currentMathRemainingExits": [
+    "A6d.2e",
+    "A6e.1",
+    "A6e.2"
+  ]
 }

@@ -61,6 +61,26 @@ silently assumes a favorable auxiliary-prime distribution.
 
 ## Closed point-attempt substeps
 
+### SEA coefficient-cost substeps, in execution order
+
+These subdivide the open A6d.2e exit; they add no parent challenge rows.
+Existing algebraic correctness theorems remain in force. Every exit needs
+generated work, derived coefficient bounds, source correspondence and
+native arithmetic evidence, including rejection work.
+
+| Substep | Source boundary | Required mathematical exit |
+| --- | --- | --- |
+| A6d.2e.1 | Python `eta_modular._SeriesRing` and C# `EtaModular.SeriesRing` | Truncated convolution, binary power with its actual final-square policy, unit-series inversion, reduction and integer/modular division: all reached array widths, signed coefficient heights and complete work. Handle zero-skipping and original input widths. |
+| A6d.2e.2 | `_eta_unit`, `_substitute`, `_j_unit`, `_extract_j_rows`, `eta_modular_relation`; corresponding C# methods | Pentagonal generation, divisor sums, selected `s`, `v`, expanded precision, weighted power sums, both series-first and polynomial-first Newton routes, all residual checks and trimming. Derive intermediate integer heights rather than assuming field reduction in the integer route. Compose with the established exact extraction/norm identities. |
+| A6d.2e.3 | `sea_elkies` and `SeaElkies`/`SeaRegular`/`SeaProposal` | Partial derivatives, target construction, Weierstrass coefficient/ODE recurrences, kernel extraction and validation, signed eigenvalue selection and every exceptional/failed branch. Reuse complete polynomial, inverse and torsion arithmetic, with derived input degrees/heights and exact reached source schedules. |
+| A6d.2e.4 | `sea_atkin` and `SeaAtkin` | Modular composition, Frobenius/gcd factor-degree loop and retained powers, prime-divisor enumeration, projective matrix order and candidate scan. Derive all matrix/polynomial sizes, cache costs, complete candidate-set bounds and unsuccessful exits. Preserve the proved source power/cache semantics. |
+| A6d.2e.5 | `sea.count_points_sea` and `SeaPointCount.Count` | Compose all preparation/observation attempts, certified corrections, balanced combinations, manual CRT/sign representatives, full-point collision buckets, bounded point search and matching, candidate validation and exact Schoof completion. Charge discarded work and all repeated `resolve` calls. Distinguish the default verified route from the unchecked research route's explicit geometric premises; no favorable prime type or successful matching is a cost assumption. |
+
+Prime-search and field-predicate body bounds feed A6e.1, and substitution
+into field-bit-size asymptotics is A6e.2. Those are separate from these
+coefficient-work exits. A finite matching budget or operation count alone
+does not close any missing operand-height or whole-controller composition.
+
 **A6d.2d.3a is now closed in 41 checked endpoints:** actual fresh
 preparation for each host, generated raw-to-monic contexts, derived
 squarefreeness/cubic-unit/initial component domain, complete odd-prime

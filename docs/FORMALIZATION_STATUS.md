@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-27).** The current-source
-audit passes **6,028 exact endpoints** across **2,335 local source/audit
-modules**, with all **2,342 main pins** matching and only the three standard
+audit passes **6,122 exact endpoints** across **2,351 local source/audit
+modules**, with all **2,358 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -16,7 +16,7 @@ the measured cardinality/retry-cost union and its collection consumer use
 per host. The fresh aggregate axiom audit passes. The subsequent
 A6d.2d.3b now adds 94 direct-compiled endpoints for complete classical
 counter arithmetic, root/guard lifetimes and actual final cardinality,
-with 124 native cases per route. Its aggregate audit is pending. Next is
+with 124 native cases per route. Its aggregate axiom audit passes. Next is
 SEA controller/fallback coefficient work. See
 [the counter proof map](SCHOOF_COUNTER_BOUNDARY_WORK.md). See
 [the exact scope](SCHOOF_FRESH_RESIDUE_WORK.md).

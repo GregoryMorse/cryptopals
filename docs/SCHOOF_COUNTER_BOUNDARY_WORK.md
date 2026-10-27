@@ -6,7 +6,15 @@ once-only curve guard. It uses the established fresh-preparation,
 two-torsion, odd-torsion and factor/sign-retry proofs. Prime-search body
 costs and their parameter bounds remain explicit follow-on components.
 
-<!-- COUNTER_BOUNDARY_AUDIT -->
+The fresh aggregate audit passes **6,122 exact endpoints** across
+**2,351 local source/audit modules**, with **2,358 main pins** current.
+All 94 new names and all previous 6,028 names are present; only
+`propext`, `Quot.sound` and `Classical.choice` occur. All 61 focused
+receipts and 2,478 distinct focused pins are current. Eight
+configuration tests and owned Python lint/format pass. The 124-case native
+receipt is byte-stable on replay. Root/selection modules retain 2048 MiB;
+the inherited cardinality/retry-cost union uses 4096 MiB. Existing caps
+are preserved. Source checkpoint: `a060b860`.
 
 ## Exact proof exits
 
