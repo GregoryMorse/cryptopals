@@ -123,6 +123,16 @@ constructors have complete bounds, derived acceptance and composed work.
 See [the whole-norm proof map](SCHOOF_WHOLE_NORM_WORK.md).
 This closes A6d.2c.2. Next is A6d.2c.3: complete generated retry work.
 
+**A6d.2c.3a adds 53 endpoints:** retained recursive visits have complete
+state/query/payload/work contracts; actual eager/lazy child roots preserve
+geometric validity, weight and compatibility; computed children conserve
+weight and decrease rank. A partial-tree cost theorem retains unvisited
+siblings and abandoned parent potentials. See
+[the precise proof map](SCHOOF_RETRY_TRANSPORT_WORK.md). Its local-law and
+uniform-envelope premises still need to be instantiated by the actual
+recursive evaluator (**A6d.2c.3b**) and a derived common arithmetic envelope
+with first-entry composition (**A6d.2c.3c**). The full retry gate remains open.
+
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and

@@ -1,0 +1,12 @@
+import SchoofConstructedChildMeasure
+
+#print axioms Cryptopals.SchoofConstructedChildMeasure.positive
+#print axioms Cryptopals.SchoofConstructedChildMeasure.component_rank
+#print axioms Cryptopals.SchoofConstructedChildMeasure.build_weight
+#print axioms Cryptopals.SchoofConstructedChildMeasure.build_rank
+#print axioms Cryptopals.SchoofConstructedChildMeasure.factor_conserved
+#print axioms Cryptopals.SchoofConstructedChildMeasure.factor_rank_decreases
+#print axioms Cryptopals.SchoofConstructedChildMeasure.sign_conserved
+#print axioms Cryptopals.SchoofConstructedChildMeasure.sign_rank_decreases
+#print axioms Cryptopals.SchoofConstructedChildMeasure.whole_conserved
+#print axioms Cryptopals.SchoofConstructedChildMeasure.whole_rank_decreases

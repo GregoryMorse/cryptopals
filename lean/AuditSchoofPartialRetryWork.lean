@@ -1,0 +1,14 @@
+import SchoofPartialRetryWork
+
+#print axioms Cryptopals.SchoofPartialRetryWork.created_positive
+#print axioms Cryptopals.SchoofPartialRetryWork.visited_le_created
+#print axioms Cryptopals.SchoofPartialRetryWork.created_eq_twice_splits_add_one
+#print axioms Cryptopals.SchoofPartialRetryWork.root_positive
+#print axioms Cryptopals.SchoofPartialRetryWork.created_bound
+#print axioms Cryptopals.SchoofPartialRetryWork.visited_bound
+#print axioms Cryptopals.SchoofPartialRetryWork.split_bound
+#print axioms Cryptopals.SchoofPartialRetryWork.complete_cost
+#print axioms Cryptopals.SchoofPartialRetryWork.allowance_bound
+#print axioms Cryptopals.SchoofPartialRetryWork.uniform_complete_cost
+#print axioms Cryptopals.SchoofPartialRetryWork.unsigned_complete_cost
+#print axioms Cryptopals.SchoofPartialRetryWork.unvisited_right_retained

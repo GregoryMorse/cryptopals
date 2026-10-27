@@ -1,0 +1,14 @@
+import SchoofRetainedAttemptWork
+
+#print axioms Cryptopals.SchoofRetainedAttemptWork.checked
+#print axioms Cryptopals.SchoofRetainedAttemptWork.erasure
+#print axioms Cryptopals.SchoofRetainedAttemptWork.state_valid
+#print axioms Cryptopals.SchoofRetainedAttemptWork.query_growth
+#print axioms Cryptopals.SchoofRetainedAttemptWork.returned_good
+#print axioms Cryptopals.SchoofRetainedAttemptWork.complete_cost
+#print axioms Cryptopals.SchoofRetainedAttemptWork.failed_reduced
+#print axioms Cryptopals.SchoofRetainedAttemptWork.failed_good
+#print axioms Cryptopals.SchoofRetainedAttemptWork.failed_query
+#print axioms Cryptopals.SchoofRetainedAttemptWork.failed_nonunit
+#print axioms Cryptopals.SchoofRetainedAttemptWork.signed_failed_constant
+#print axioms Cryptopals.SchoofRetainedAttemptWork.fresh_complete_cost

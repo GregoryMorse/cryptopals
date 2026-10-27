@@ -68,6 +68,16 @@ with complete factor/sign retries in A6d.2c.
 
 ## Scope and handoff
 
+The first retry substep, **A6d.2c.3a**, is now closed in 53 endpoints:
+retained-visit contracts, actual eager/lazy child-root transport, computed
+child weight/rank/domain inheritance, and a complete partial-tree
+potential theorem. See [the exact proof map](SCHOOF_RETRY_TRANSPORT_WORK.md).
+The generic tree theorem keeps its local-law and uniform-envelope premises
+explicit. The ordered remaining retry work is **A6d.2c.3b**, instantiating
+those laws in the actual source-order recursive evaluator, then
+**A6d.2c.3c**, deriving the common arithmetic envelope and composing first
+entry. Neither the full retry gate nor a wider cost exit is closed here.
+
 The five remaining exits are deterministic algebra, number theory, arithmetic
 complexity and finite algorithms. They can be completed in this workstream.
 Cryptographic output-distribution assumptions, attack/protocol execution

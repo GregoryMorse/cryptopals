@@ -1,0 +1,14 @@
+import SchoofPreparedRootTransport
+
+#print axioms Cryptopals.SchoofPreparedRootTransport.stored_root
+#print axioms Cryptopals.SchoofPreparedRootTransport.stored_none_iff
+#print axioms Cryptopals.SchoofPreparedRootTransport.stored_kind
+#print axioms Cryptopals.SchoofPreparedRootTransport.reduce_root_law
+#print axioms Cryptopals.SchoofPreparedRootTransport.stored_root_law
+#print axioms Cryptopals.SchoofPreparedRootTransport.modulus_degree
+#print axioms Cryptopals.SchoofPreparedRootTransport.component_valid
+#print axioms Cryptopals.SchoofPreparedRootTransport.prepared_valid
+#print axioms Cryptopals.SchoofPreparedRootTransport.component_weight
+#print axioms Cryptopals.SchoofPreparedRootTransport.prepared_weight
+#print axioms Cryptopals.SchoofPreparedRootTransport.weight_positive
+#print axioms Cryptopals.SchoofPreparedRootTransport.prepared_compatible

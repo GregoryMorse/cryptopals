@@ -141,6 +141,11 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SchoofRetainedAttemptWork",
+    "SchoofPreparedRootTransport",
+    "SchoofPartialRetryWork",
+    "SchoofConstructedChildMeasure",
+    "SchoofConstructedChildGeometry",
     "SchoofCoefficientGcdWork",
     "SchoofComputedSignInverse",
     "SchoofSelectedRootAlgebra",
@@ -1846,6 +1851,16 @@ def main() -> None:
         "accepted initialized children and complete local work, without a "
         "proposed inverse, successful split or assumed branch cost. This "
         "closes A6d.2c.2; complete retry-tree work remains open in A6d.2c.3. "
+        "A6d.2c.3a adds 53 endpoints for retained recursive-visit contracts, "
+        "derived failed payloads and work, exact eager/lazy stored-root "
+        "transport, geometric validity over extension fields, and actual "
+        "computed child weight conservation and rank decrease. A partial "
+        "retry-tree theorem retains created but unvisited siblings and "
+        "abandoned parent potentials, proves exact binary size and weight "
+        "bounds, and telescopes complete reached work. Its local-law and "
+        "uniform-envelope premises remain explicit; their instantiation "
+        "for the actual recursive evaluator and first-entry composition "
+        "remain open as A6d.2c.3b-c. No complete retry-cost claim is made. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

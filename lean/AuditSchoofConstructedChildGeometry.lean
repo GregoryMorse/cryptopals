@@ -1,0 +1,9 @@
+import SchoofConstructedChildGeometry
+
+#print axioms Cryptopals.SchoofConstructedChildGeometry.root_laws_of_valid
+#print axioms Cryptopals.SchoofConstructedChildGeometry.child_squarefree
+#print axioms Cryptopals.SchoofConstructedChildGeometry.child_cubic_unit
+#print axioms Cryptopals.SchoofConstructedChildGeometry.build_valid
+#print axioms Cryptopals.SchoofConstructedChildGeometry.factor_children_valid
+#print axioms Cryptopals.SchoofConstructedChildGeometry.sign_child_valid
+#print axioms Cryptopals.SchoofConstructedChildGeometry.whole_children_valid
