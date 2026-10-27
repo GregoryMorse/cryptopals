@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T11:16:35.286093+00:00",
+  "recordedAtUtc": "2026-10-27T12:24:00.975915+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -2601,10 +2601,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "4d32fffb2abf031c641a1e00d67334bdb8b5c86c51dcbcd0a88c5493a845a64e",
+    "lean/lakefile.toml": "722513f9d130433fa4d00bc1b13b95c8043130cdf4409d082ba411dc3fb7e596",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "1c125a23dfc49f3d87fc6f80b88cdd0431e470fcffd042d814ba6d89978de5a5",
+    "scripts/check_mathematical_proofs.py": "29f4b864e8ddb7abb417b0e35edc3cc71cf4f2dc1142f12fb1b0a3a46e68c85a",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -2615,10 +2615,22 @@
     "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "docs/benchmarks/schoof-integer-work-checks.json": "d68dc871bcab48380b5aff014bf43ef01e327d7db85e68d65e53d6933e6c5e76",
-    "scripts/check.py": "ff999f9cf6fe7bb5cb046b0437671172582cb89fbc14eb35e2470330d4c3e378"
+    "scripts/check.py": "962d6f64e71f26030578a00aadb8096d59bb100e00f07327bf82367f0d18bc74",
+    "lean/SchoofTorsionFibers.lean": "acc376b6fc5068a8eda5d7a0a0fee48e954250181d9e07ee89417907732f6e94",
+    "lean/SchoofTwoTorsion.lean": "e9d1e1fe51fd418095f3215af09f1cf589764d4f279c1df926303edf7dc512b8",
+    "lean/SchoofGcdDegreeBridge.lean": "42ef5a28e118308516ffa84cd43ed1d20835190c3f9a98bfe0cf121a2ac23446",
+    "lean/AuditSchoofGcdDegreeBridge.lean": "c1dea385166cc9590ccabc13fd9db1097b887fc2abe08885d2a40b2b636ae996",
+    "lean/SchoofTwoCubicWork.lean": "4b7d1b8a3127dafe795aa29725d452939a60e07497e7a86be915fc1481e0984c",
+    "lean/AuditSchoofTwoCubicWork.lean": "f71546c01fb95d8bb30bee957faa49717677d5e9403515833590a833849ecd28",
+    "lean/SchoofTwoResidueWork.lean": "64c83a73f7bf9af6024f25265b07244f770dd35c71010c025ae215c7cd7020ff",
+    "lean/AuditSchoofTwoResidueWork.lean": "a05f8e9200a83f381536306e01027dc56391125df4f128f34232066b8a63db56",
+    "lean/SchoofCurveGuardWork.lean": "6e7063c3b0be4e7a69c5c721d0ff0dba43206552e27a62e716bd25c290d83831",
+    "lean/AuditSchoofCurveGuardWork.lean": "2772811ee221790ea655b50215ac5c4b8d7c5827aef4ac0b5703862c0bc258c1",
+    "lean/SchoofCheckedTwoWork.lean": "c7bed2a75becd36aa6615b82868d0e89980b0a7e11f54dc896739ddfb1a2bd08",
+    "lean/AuditSchoofCheckedTwoWork.lean": "85f867c0bbdd413a03b37ad8544b93fda1415a58a1fd862fbc2f4b676b4ff2c6"
   },
-  "combinedMathematicalEndpoints": 5939,
-  "localDependencyModules": 2293,
+  "combinedMathematicalEndpoints": 5987,
+  "localDependencyModules": 2305,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -2754,6 +2766,7 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofGcdDegreeBridge",
         "SchoofCrtInverseWork",
         "SchoofCrtStepWork",
         "SchoofCrtLoopWork",
@@ -2891,17 +2904,17 @@
         "P256HalfLimb",
         "P256SubProgram",
         "P256NegProgram",
-        "P256SubLimb",
-        "P256NegLimb"
+        "P256SubLimb"
       ],
-      "theorems": 1000,
+      "theorems": 993,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "749d652344c4c6eb1447fc0d1b16038360cdd1ab7164aafffb8bba4645210d0c"
+      "querySourceSha256": "fcdcdc369db1612a9c0fb0c6577608ab92d7fe6aa1d5aeca7332a60318337a6a"
     },
     {
       "name": "SymbolicMathematics03",
       "modules": [
+        "P256NegLimb",
         "P256PointPrimitiveAPI",
         "WordInterleavedMontgomery",
         "WordFiveAddition",
@@ -3021,17 +3034,17 @@
         "SignedWordMask",
         "BoundedTableWalk",
         "BoundedGroupSearch",
-        "BoundedTableInsertion",
-        "BoundedProbeCounts"
+        "BoundedTableInsertion"
       ],
-      "theorems": 994,
+      "theorems": 998,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "dbb241f21f4c7319bfae20ba740ab9dbbccecaac4e1ff8decba229a9d2cf90c5"
+      "querySourceSha256": "d2f23f54131e1bdb3fd3878dee825023c06e58ca3b24f96f8fc6335e44c3f1e4"
     },
     {
       "name": "SymbolicMathematics04",
       "modules": [
+        "BoundedProbeCounts",
         "BoundedTableCapacity",
         "BoundedWalkCounts",
         "CanonicalRootCompletion",
@@ -3057,14 +3070,18 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 221,
+      "theorems": 228,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "3d5d8f630586a7cf3e97a6125f7a982a460b373ed1893fb0a5aa268c08d4f549"
+      "querySourceSha256": "d7d11fd2be534e7bdc09881fc6dc3bf65fd43c5aaedb05af70bc762d5d9632ea"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofTwoCubicWork",
+        "SchoofTwoResidueWork",
+        "SchoofCurveGuardWork",
+        "SchoofCheckedTwoWork",
         "SchoofRetryBudgetShape",
         "SchoofFiniteBudgetCap",
         "SchoofRetryUniformBudget",
@@ -3235,10 +3252,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1564,
+      "theorems": 1608,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "9fcba25d0b071994a68036fe6b9e3c2eb3f8d550a038e61984d9e13d4fd7d7ed"
+      "querySourceSha256": "5d92132ad4248782f47144e0c686bcec2c6dd4905b2e93bb35c26f8f2efc8595"
     },
     {
       "name": "NumericalLll",
@@ -3481,9 +3498,8 @@
   "closedPureMathSubgates": [
     "A6d.2d.1"
   ],
-  "nextPureMathSubgate": "A6d.2d.2",
+  "nextPureMathSubgate": "A6d.2d.3",
   "remainingCounterSubgates": [
-    "A6d.2d.2",
     "A6d.2d.3"
   ],
   "remainingPureMathExits": [
@@ -3492,5 +3508,7 @@
     "A6e.1",
     "A6e.2"
   ],
-  "scope": "Complete computed-inverse CRT and signed recovery costs over an actual supplied residue list, including all rejection prefixes, plus both handwritten integer Newton starts and shifted initialization. Standard mathematical integer arithmetic; no native compiler/ABI theorem. The two-torsion/input checks, complete preparation/residue/outer-loop composition, SEA controller costs and parameter/asymptotic gates remain open. No protocol or cryptographic distribution obligation is introduced."
+  "scope": "Complete computed-inverse CRT and signed recovery costs over an actual supplied residue list, including all rejection prefixes, plus both handwritten integer Newton starts and shifted initialization. Standard mathematical integer arithmetic; no native compiler/ABI theorem. The two-torsion/input checks, complete preparation/residue/outer-loop composition, SEA controller costs and parameter/asymptotic gates remain open. No protocol or cryptographic distribution obligation is introduced.",
+  "subsequentTwoTorsionGuardGateClosed": true,
+  "subsequentTwoTorsionReceipt": "schoof-two-work-checks.json"
 }

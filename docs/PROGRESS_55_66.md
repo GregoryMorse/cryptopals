@@ -1,5 +1,37 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: complete two-torsion and post-primality curve guards
+
+**A6d.2d.2 is closed in 48 endpoints.** The total source gcd bridge
+allows either input to be zero and preserves the native cubic-first
+order. Actual cubic construction, binary power, ordinary subtraction,
+plain gcd/terminal monic normalization and parity now compose with
+derived representations, every array bound and complete work. Host
+arrays and results agree; the final unused power square remains charged.
+Raw signed discriminant bounds use the explicit repeated-product route.
+Post-primality guard acceptance is equivalent to the accepted field-size
+and ellipticity domain; acceptance derives the domain, rejection skips
+polynomial work, and all outcomes have a composed budget.
+
+The native matrix passes **555 cases per host**, including **478**
+independently enumerated parities, **62** singular and **15** small-field
+rejections, **93** zero differences, up to **257-bit** input coefficients
+and full power/gcd trace agreement. All local/composed bounds hold.
+Repeated replay preserves the receipt byte-for-byte; the checker is in
+`scripts/check.py`. The fresh audit passes **5,987 exact endpoints**,
+**2,305 local modules**, **2,312 main pins**, standard axioms only. All
+59 focused receipts and 2,425 distinct focused pins are current; seven
+configuration tests and lint/format pass. New caps stay 2048 MiB. Source:
+`14b91fe5`. See [the exact proof map](SCHOOF_TWO_TORSION_WORK.md).
+
+Next is **A6d.2d.3**, full supplied-list preparation/residue/outer-loop
+composition. Field-validation/search prices remain explicit to compose
+there and bound in A6e; no platform power-library or probabilistic
+primality theorem is asserted. The parent classical counter and SEA
+cost/parameter/asymptotic exits remain open. No delegated file or
+protocol/cryptographic-distribution work changed.
+
+
 ## 2026-10-27: computed CRT and integer square-root work
 
 **A6d.2d.1 is closed in 43 endpoints.** The large accumulated CRT input

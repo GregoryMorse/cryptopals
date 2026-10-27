@@ -144,17 +144,22 @@ The checker is included in `python scripts/check.py`. Unchanged full
 replays preserve [its receipt](benchmarks/schoof-two-work-checks.json)
 byte-for-byte.
 
-<!-- TWO_TORSION_AUDIT -->
+The fresh [aggregate mathematical audit](benchmarks/mathematics-first-proofs.json) passes **5,987 exact endpoints** across **2,305 local source/audit modules**, with **2,312 main pins** current and standard axioms only. All **59 focused receipts** and **2,425 distinct focused pins** are current. Seven audit-configuration tests and lint/format checks pass. Every new family retains the 2048 MiB default; existing Hasse exceptions are unchanged. Native replay is byte-stable. Source checkpoint: `14b91fe5`.
 
 ## Remaining mathematics in order
 
 1. **A6d.2d.3:** compose preparation and complete generated retries over
-   the actual auxiliary list, preserving fresh Python calls and retained
-   C# memo sessions. Derive all interfaces, add this two-torsion/guard
+   the actual auxiliary list. The current Python and C# counter entries
+   both construct fresh division-polynomial factories at every odd prime;
+   charge each fresh constructor and memo computation. The retained C#
+   session theorem applies to the separate reusable-factory API, not to
+   these counter entries. Derive all interfaces, add this two-torsion/guard
    work, the completed CRT/root work, outer-loop/list/stop controls,
    field-validation/search prices and final order arithmetic. Include
    both C# non-elementary square-root calls and Python's distinct
-   fixed-degree integer-root initializer/operations.
+   fixed-degree integer-root initializer/operations. Python's elementary
+   route still computes its initial root. State source progress-callback
+   invocation counts and exclude or separately price caller callback work.
 2. **A6d.2e:** complete SEA controller and deterministic fallback costs.
 3. **A6e.1:** actual search, prime-product and selected-degree parameters.
 4. **A6e.2:** the supported end-to-end asymptotic, with any faster SEA

@@ -11,6 +11,36 @@ execution report to the existing value algorithm, derive its operand/state
 bounds, and charge successful and discarded work. Numerical native traces
 supplement those universal proofs.
 
+**Actual counter lifetime for A6d.2d.3:** the current `Count`,
+`CountElementary` and `CountOdd` entries pass `TraceModPrime` to
+`CountWithResidues`. That callback constructs `new DivisionPolynomials`
+inside every odd-prime call. Python likewise creates a fresh local memo
+inside each `division_polynomial` call. The full counter budget must
+therefore charge fresh constructor/preparation work per odd prime for
+both hosts. The proved retained C# session is an additional reusable API;
+its reuse allowance cannot replace the current counter's fresh costs.
+Retained state inside each individual factor/sign retry tree is still
+required and remains covered by the existing retry theorems.
+
+The root-call policies also differ: C# computes a root for the initial
+bound and again for the final check on its non-elementary route, and
+neither root on its elementary route. Python computes its root before
+selecting the stopping policy, so its elementary route still pays that
+call. Python's odd-prime route uses the separate fixed-degree
+`integer_root(field, 2)` helper; the other route uses the library reference
+`isqrt`. The whole-counter composition must identify the actual route and
+keep a manual proof route alongside any library reference. Arbitrary user
+progress-callback execution is outside the arithmetic-core budget; its
+invocation count and any separately supplied callback-work term must be
+stated explicitly.
+
+Counter-level field/curve guards run once before the residue loop. The
+internal callbacks are `TraceModPrime` / `_trace_mod_prime`, which do not
+repeat those public-entry guards. The standalone `TraceResidue` entry has
+its own validation. Use the separate guard and polynomial theorems in the
+counter sum; do not model every internal residue call as a new public
+validation call.
+
 ## Ordered proof exits
 
 | Order | Exit | Existing mathematical foundation | Missing theorem before closure |

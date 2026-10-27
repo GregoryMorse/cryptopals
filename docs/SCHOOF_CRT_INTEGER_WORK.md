@@ -135,7 +135,7 @@ replays preserve [the receipt](benchmarks/schoof-integer-work-checks.json)
 byte-for-byte. Only source fragments for integer mathematics execute;
 the check performs no protocol or recovery experiment.
 
-The fresh [aggregate mathematical audit](benchmarks/mathematics-first-proofs.json) passes **5,939 exact endpoints** across **2,293 local source/audit modules**, with **2,300 main pins** current and standard axioms only. All **58 focused receipts** and **2,411 distinct focused pins** are current. Seven audit-configuration tests and lint/format checks pass. Every new source/audit/query keeps the 2048 MiB default; the existing Hasse exception is unchanged. The native integer replay is byte-stable. Source checkpoint: `2bc4553c`.
+At the integer-component checkpoint, the [aggregate mathematical audit](benchmarks/mathematics-first-proofs.json) passed **5,939 exact endpoints** across **2,293 local source/audit modules**, with **2,300 main pins**, **58 focused receipts** and **2,411 distinct focused pins** current. The subsequent [two-torsion checkpoint](SCHOOF_TWO_TORSION_WORK.md) retains every endpoint and updates the current aggregate to **5,987 endpoints**, **2,305 local modules**, **2,312 main pins**, **59 focused receipts** and **2,425 distinct focused pins**, standard axioms only. Seven audit-configuration tests and lint/format checks pass. Every new source/audit/query keeps the 2048 MiB default; the existing Hasse exception is unchanged. The native integer replay is byte-stable. Source checkpoint: `2bc4553c`.
 
 ## Exact next mathematical obligations
 
@@ -144,8 +144,9 @@ The fresh [aggregate mathematical audit](benchmarks/mathematics-first-proofs.jso
    post-primality curve guards, including rejection and zero differences.
    Primality-predicate/search prices remain explicit later components.
 2. **Next A6d.2d.3:** compose full preparation and generated retry costs over
-   the actual auxiliary list, with fresh Python calls and retained C#
-   memo sessions. Derive all width/height interfaces, add this CRT/root
+   the actual auxiliary list. Both current counter entries use fresh
+   factories per odd prime; retained C# memo sessions are a separate API.
+   Charge the actual fresh entries. Derive all width/height interfaces, add this CRT/root
    work and final order arithmetic. Charge source outer guards and both
    C# square-root calls in its non-elementary route. Python's odd-prime
    counter uses `Set5.arithmetic.integer_root(field, 2)`, whose degree
