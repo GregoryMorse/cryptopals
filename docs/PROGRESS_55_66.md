@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: Exact eta seed arithmetic and j-unit composition
+
+**A6d.2e.2a closes 134 endpoints in nine modules**, each compiled at
+2048 MiB with zero diagnostics. Exact Euler stopping and every guard,
+distinct substitution schedules and final advances, all E4 prefixes with
+derived quartic bounds, raw host-specific operands and complete costs
+compose through the whole j-unit pipeline. Its raw-one inverse guard is
+derived. Actual outputs agree with formal quotient coefficients and both
+canonical host arrays, including composite coefficient rings. No computed
+output height is supplied.
+
+The offline native matrix passes 277 top-level cases per host against
+independent Euler products, divisor sums and dense power/inverse
+references. Ordered observations include 5,424 E4 updates, 12,162 inverse
+products and 171-bit coefficients. Replay is byte-stable. Eleven
+configuration tests and owned lint/format pass. The current-source audit
+passes 6,496 exact endpoints, 2,541 local source/audit modules and 2,548
+main pins, standard axioms only. All 65 focused receipts and 2,678
+distinct focused pins are current. Historical dependency ownership,
+build requirements and caps are preserved. Source: `b5ab614d`.
+
+The parent eta-generator gate remains open: next are **A6d.2e.2b**
+parameters and weighted sums, **2c** both Newton/extraction orders and
+**2d** whole-generator/rejection composition. Elkies, Atkin, controller
+costs, actual parameter bounds and supported asymptotics follow. See
+[the seed proof map](SEA_ETA_SEED_WORK.md) and
+[ordered exits](SCHOOF_COUNTER_COST_GAPS.md). All six delegated files
+remain unchanged. This work is pure deterministic mathematics.
+
+
 ## 2026-10-27: Complete exact/modular coefficient division and validation
 
 **A6d.2e.1c closes 73 endpoints across seven modules**, each compiled at

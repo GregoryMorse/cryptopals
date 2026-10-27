@@ -6,7 +6,15 @@ actual coefficients, every intermediate integer bound, complete arithmetic
 work and equality of canonical Python/C# results. The parent generator
 gate A6d.2e.2 remains open.
 
-<!-- SEA_ETA_AUDIT -->
+The fresh aggregate audit passes **6,496 exact endpoints** across **2,541
+local source/audit modules**, with **2,548 main pins** current. All previous
+6,362 names and all 134 new names are retained. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. All 65 focused receipts and 2,678
+distinct focused pins are current. Eleven configuration tests and owned
+Python lint/format pass; native replay is byte-stable. Every new compiler
+and the series axiom query retain 2048 MiB. Existing dependency owners,
+build requirements and historical memory exceptions are preserved.
+Source checkpoint: `b5ab614d`.
 
 ## Proof map
 
@@ -68,8 +76,8 @@ outside the arithmetic model.
 ## Native evidence
 
 The [offline checker](../scripts/check_sea_eta_seeds.py) passes **277 calls
-per host**, including 111 Euler, 102 E4, 130 substitution and 66 nested
-j-unit calls. All 277 boundary outputs per language are checked against
+per host**. Including nested seed invocations, the totals are 111 Euler,
+102 E4, 130 substitution and 66 j-unit calls. All 277 boundary outputs per language are checked against
 independent finite Euler products, direct divisor sums and dense
 repeated-power/inverse references. The literal implementation and proof
 routes remain manual.

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T20:10:08.779737+00:00",
+  "recordedAtUtc": "2026-10-27T22:12:28.626976+00:00",
   "passed": true,
   "status": "M10-mathematical-endpoint-closed",
   "theorems": 115,
@@ -126,8 +126,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 6362,
-  "localDependencyModules": 2521,
+  "combinedMathematicalEndpoints": 6496,
+  "localDependencyModules": 2541,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -985,6 +985,15 @@
     {
       "name": "SeriesCoefficientWork",
       "modules": [
+        "SEAEtaEulerBounds",
+        "SEAEtaEulerWork",
+        "SEAEtaSubstituteWork",
+        "SEASeriesUnitConstants",
+        "SEAEtaE4Schedule",
+        "SEAEtaE4Values",
+        "SEAEtaE4Work",
+        "SEAEtaJUnitWork",
+        "SEAEtaJUnitSemantics",
         "SEASeriesExactDivision",
         "SEASeriesEuclidStart",
         "SEASeriesModularDivision",
@@ -1005,10 +1014,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 240,
+      "theorems": 374,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "4c316bc94e9dc306b9a3215595d6f6e537bb14a74aa2db62a8cf35a3036f9d9b"
+      "querySourceSha256": "9924e2c5af80328b8e80af456aaece21397c9e7610a1e410735a3dfb86c6f751"
     }
   ],
   "theoremNames": [
@@ -2595,10 +2604,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "e1d0931200bd7ce23302ddddce53be0109608732f64cd1bcf1f55a9eed6f782e",
+    "lean/lakefile.toml": "ca95458f1e33f406ce259b747667ddea6e68cb18433336dd993ecaa9e0e5c137",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "34b72baa9118515bf418b409df3b7896091aa0255cf6b0c64f3090aa5ac6fe55",
+    "scripts/check_mathematical_proofs.py": "f4f89a6761aa788824876f39db022841e7ea3a7491df68a5d6f83636969e155c",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4221,13 +4230,35 @@
     "lean/SEASeriesDenominatorValidation.lean": "0a9c33bbe9b5d7d632a563e333e22b5cc0095d6dc36370bd5211831b8ccb352b",
     "lean/AuditSEASeriesDenominatorValidation.lean": "1ac38cc6f82ef9d83d8c0cd75e5ba54d2e6f73e9c3af12bd4c76129fdab8ad37",
     "lean/SEASeriesContextValidation.lean": "314cd79622cdb0378ffc1f4e4b1b8675b2bc07e0c025dcca08f6d0042e8f7514",
-    "lean/AuditSEASeriesContextValidation.lean": "81c7bf1433187327d4201704e205d128b1335d9bfe3bd4a43217f0869be1d9d0"
+    "lean/AuditSEASeriesContextValidation.lean": "81c7bf1433187327d4201704e205d128b1335d9bfe3bd4a43217f0869be1d9d0",
+    "lean/SEAEtaEulerBounds.lean": "f568396376816b7f5c293b338e754db2093674d4cd1252571ee988e39197e583",
+    "lean/AuditSEAEtaEulerBounds.lean": "0789bac3bc77a42725cf0deec189a4a92cece86b2fe53cb6c945e9dd920f698c",
+    "lean/SEAEtaEulerWork.lean": "9f1fda674a890ba8481980ca5464f2b897af66618e3c9ae383ae8a768b98980e",
+    "lean/AuditSEAEtaEulerWork.lean": "a3983068118b1f706e5dad71668fd43fe9c76c0c8796a642ecdd64bb4fecf64e",
+    "lean/SEAEtaSubstituteWork.lean": "2fd3ac5923384163f581ec0e752e115cd9a1aa9616ecc5740030fe363286e2c8",
+    "lean/AuditSEAEtaSubstituteWork.lean": "68d884cbb68b42df04f4c8aa028f25ad222ab895d2ce487d4766972cbda6dbd1",
+    "lean/SEASeriesUnitConstants.lean": "86fe4e6f1b37d861b66f438b68b773c386cea3d99a7a013ffc79484496991c12",
+    "lean/AuditSEASeriesUnitConstants.lean": "e9dc1466371c9cf730b94966540a4826ab3ad65d9ca918e1cb1ca344ade52060",
+    "lean/AuditSet8SEAEtaBinaryPower.lean": "1d010321bdbfc4f7ada19a567b522d2107531011782340843fe7cfc2ddcd7b7b",
+    "lean/SEAEtaJUnit.lean": "f451731d245d5edf5d1322420223da9e078e691e79c24508ced2154bba98622b",
+    "lean/SEAEtaE4Schedule.lean": "4b9c45d0c464c2344e1d2f2bb102db615c9c012583aa187b3b413780a79663f9",
+    "lean/AuditSEAEtaE4Schedule.lean": "8e13653141176d4af33aeeb53489e80d9d4300fc073fd6e7f2e5751555897b96",
+    "lean/SEAEtaE4Values.lean": "d71179bfe5d4567f23cc1ac3a2c95e4d48f84a9ad792ed5ee7eaac9e27a629f3",
+    "lean/AuditSEAEtaE4Values.lean": "ccfaddc2e28dfbe632aef5e1dbad9b41d50aa29ac295fe9d71566cdbe3199e2d",
+    "lean/SEAEtaE4Work.lean": "84cf0efa2346bef7b88b78d748b3cd95b7b509005f0df862d52bfef402e9b78a",
+    "lean/AuditSEAEtaE4Work.lean": "f1aa70aafe3b26e7d89fc7eb82d7d2f39076ae202bb24cccfcdfbe232d529054",
+    "lean/SEAEtaJUnitWork.lean": "873913a1e65411e57e8bee83670a1ee8d197d58ec213c97c920c83794b6d99cd",
+    "lean/AuditSEAEtaJUnitWork.lean": "bdae75e5463a08e14230b3a4b826bfdfcb58282b2a059c87cc7107086b645ee3",
+    "lean/SEAEtaJUnitSemantics.lean": "5f4c02e33aa2c81fa438d207af4f07fbabb76f42fd35486dddba2006fe392812",
+    "lean/AuditSEAEtaJUnitSemantics.lean": "d482570275d7e1523aafccb9d7f95c7b4653ee2ae97de4f3aaf2b21dc1dd1874"
   },
   "scope": "Complete pure mathematical affine solver on arbitrary unsigned finite-width inputs. The literal coefficient mask and parity/shift/OR augmentation preserve the original equations. Zero augmented rows are filtered exactly. The computed controller pivots only on coefficient coordinates, applies identical invertible operations to the RHS, and has the original rank. The terminal contradiction scan rejects iff no solution exists. On acceptance, the actual conditional pivot-bit OR fold produces a bounded particular solution. The actual free-column OR vectors are independent and span the original homogeneous kernel. Every bounded integer solution is exactly the particular XOR a subset of that extracted basis. Rank/nullity, exact row-major/pivot/free order, zero dimensions, empty equations and redundant/contradictory constants are covered. The complete loop-visit count is at most (2*columns+2)*rows+columns^2+3*columns; these are mathematical loop units, not native bit work. The complete 17-by-128 instance accepts every target and returns its unique bounded 2176-bit integer, using the existing Moore/full-rank theorem. Actual selected-bit decoding reconstructs the unique seventeen edit words exactly. Both manual byte-reversal block routes agree and decode back to those words. Actual old/new byte-length/chunk differences supply the computed affine target in both source variants. No successful solver output, rank, RREF, solution or accepted certificate is supplied. Array arities and nonnegative widths are explicit in the mathematical interface; raw-list parsing and native-runtime equivalence are not claimed. No packet/oracle/authentication decision, fallback, distribution or recovery claim is made.",
   "subsequentClassicalCounterBoundaryGateClosed": true,
   "subsequentCounterBoundaryReceipt": "schoof-counter-boundary-work-proofs.json",
   "currentMathRemainingExits": [
-    "A6d.2e.2",
+    "A6d.2e.2b",
+    "A6d.2e.2c",
+    "A6d.2e.2d",
     "A6d.2e.3",
     "A6d.2e.4",
     "A6d.2e.5",
@@ -4239,5 +4270,7 @@
   "subsequentSeaSeriesLoopGateClosed": true,
   "subsequentSeaSeriesLoopReceipt": "sea-series-loop-work-proofs.json",
   "subsequentSeaSeriesDivisionGateClosed": true,
-  "subsequentSeaSeriesDivisionReceipt": "sea-series-division-work-proofs.json"
+  "subsequentSeaSeriesDivisionReceipt": "sea-series-division-work-proofs.json",
+  "subsequentEtaSeedGateClosed": true,
+  "subsequentEtaSeedReceipt": "sea-eta-seed-work-proofs.json"
 }
