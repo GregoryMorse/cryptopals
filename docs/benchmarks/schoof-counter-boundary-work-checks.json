@@ -1,0 +1,59 @@
+{
+  "recordedAtUtc": "2026-10-27T16:00:40.813267+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "casesPerHost": 124,
+  "totals": {
+    "csharp": {
+      "characteristicSkips": 8,
+      "unusedLastCharacteristic": 12,
+      "accepted": 112,
+      "generatedResidues": 358,
+      "callbacks": 179,
+      "rejected": 12
+    },
+    "python": {
+      "characteristicSkips": 8,
+      "unusedLastCharacteristic": 12,
+      "accepted": 112,
+      "generatedResidues": 358,
+      "callbacks": 179,
+      "rejected": 12
+    },
+    "pythonManualRoot": {
+      "characteristicSkips": 8,
+      "unusedLastCharacteristic": 12,
+      "accepted": 112,
+      "generatedResidues": 358,
+      "callbacks": 179,
+      "rejected": 12
+    }
+  },
+  "sourceSha256": {
+    "scripts/check_schoof_counter_boundary_work.py": "81690e3c10979f0c84cd9c278de8d090953083637fa553546b3b971d1eac276d",
+    "scripts/check_schoof_integer_work.py": "0ecaa6039ae7bc9d744ecdb890bf2e488830d833052e57f5b4cee6cb0ed929c6",
+    "scripts/check_schoof_newton_cache_work.py": "5253f0169aecf65fd0acda8d8e8ffcecf771bd183eadd8ac87bc04670df399b2",
+    "Python/Set8/schoof.py": "ae4f71c804cf38ce0fa23db2ce3fe0313caef9f1f5337cccae7622996743f601",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
+    "docs/benchmarks/schoof-fresh-prime-work-checks.json": "b6f7c2edb53037d96e7b2a88ec5461e313f3ee520a0edf0f1b67ca2dff5e4c47",
+    "docs/benchmarks/schoof-two-work-checks.json": "5a8d945b601ec11e3d1edd03fe0ee4f09d7b6d241320f8a0b43883a18e8f10ae",
+    "docs/benchmarks/schoof-retry-work-checks.json": "4512ef87ee6357ffa01ae36b0ee71e3b3bcc78952fe92fff2855142e49724312",
+    "lean/PythonSquareRootPolicyWork.lean": "66d6f3202b702c3e922ffb59ec34218159358fef556dc85fafd3b570fc340c85",
+    "lean/SchoofCounterRootPolicyWork.lean": "425eb49079f879cc2415c3f942ba85a600cd7ca9cf099deb7bc7ee96cf5b6077",
+    "lean/SchoofCounterSelectionWork.lean": "a031327f47461a0b084d3bbd98b00d61193efc34fb226cc23e4a6fe871d0b7c2",
+    "lean/SchoofCounterResidueWork.lean": "d321649095e32bdae69c4c775b05d6c76945e0ac9380fb5c989c25d2e72d0772",
+    "lean/SchoofCounterInterleavedWork.lean": "5f3e8233ed99cc861c09ad1a2d48aeee499c098cd54ed6a343819199da05f54c",
+    "lean/SchoofCounterSelectedWork.lean": "c55fb22da5cf7487a15b77346ac8be8c317ec7fb2408ef88e93b2880d14e21c1",
+    "lean/SchoofCounterBoundaryWork.lean": "de0d0d7338eaaee36ab25ad35cc979c72a325027e0d102d8ff448b2a0967efe8",
+    "lean/SchoofCheckedCounterWork.lean": "7ec7c5410b087460755b1afcef7249c366cac4a5c945ce961a2a83617d6f98d7"
+  },
+  "replaySha256": "2d7c973b7545b2dd3468363363eb68baeeca3639d7193e0bf5ca5420accc994c",
+  "scope": "Actual fresh torsion residues, independent enumeration, source stopping/search events, source root-call policies, callbacks before manual CRT, rejected guards and computed final orders. Normal Python isqrt is a reference; its explicit manual replacement is checked. C# uses an exact trial reference at the external predicate boundary. Per-residue arithmetic costs use the separately pinned earlier fresh/two/retry evidence and universal Lean composition; this matrix does not trace every internal primitive. Prime-search and callback body costs, probabilistic predicate soundness and native compiler correctness are not claimed."
+}

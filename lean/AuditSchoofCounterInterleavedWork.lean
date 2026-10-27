@@ -1,0 +1,12 @@
+import SchoofCounterInterleavedWork
+
+#print axioms Cryptopals.SchoofCounterInterleavedWork.result_erasure
+#print axioms Cryptopals.SchoofCounterInterleavedWork.complete_cost
+#print axioms Cryptopals.SchoofCounterInterleavedWork.emitted_complete
+#print axioms Cryptopals.SchoofCounterInterleavedWork.output_bounds
+#print axioms Cryptopals.SchoofCounterInterleavedWork.output_modulus
+#print axioms Cryptopals.SchoofCounterInterleavedWork.callback_count
+#print axioms Cryptopals.SchoofCounterInterleavedWork.complete_callback_count
+#print axioms Cryptopals.SchoofCounterInterleavedWork.recover_erasure
+#print axioms Cryptopals.SchoofCounterInterleavedWork.recover_cost
+#print axioms Cryptopals.SchoofCounterInterleavedWork.recovers_actual

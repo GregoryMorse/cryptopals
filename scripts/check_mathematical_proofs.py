@@ -141,6 +141,14 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "PythonSquareRootPolicyWork",
+    "SchoofCounterRootPolicyWork",
+    "SchoofCounterSelectionWork",
+    "SchoofCounterResidueWork",
+    "SchoofCounterInterleavedWork",
+    "SchoofCounterSelectedWork",
+    "SchoofCounterBoundaryWork",
+    "SchoofCheckedCounterWork",
     "SchoofFreshDivisionWork",
     "SchoofFreshPrimeContext",
     "SchoofFreshOddResidueWork",
@@ -1950,10 +1958,21 @@ def main() -> None:
         "potentials; computed CRT recovery has a budget using only the "
         "selected prime list, curve input height and interval widths. "
         "The division-free alternative and source-result erasure agree. "
-        "Outer control, actual root-call policies and final order work "
-        "remain A6d.2d.3b; field/search prices remain later components. "
-        "Whole classical counter, "
-        "SEA controller and parameter/asymptotic cost exits remain open. "
+        "A6d.2d.3b composes actual stopping controls, characteristic skips, "
+        "fixed-capacity prefix reads, the last unused normal prime advance, "
+        "all source root-call policies, interleaved generated two/odd "
+        "residues and manual CRT, callbacks before inverse attempts, "
+        "final trace checks and order arithmetic. The once-only signed "
+        "curve guard derives its own ellipticity instance; rejected calls "
+        "skip roots and residues. The complete counter returns the actual "
+        "curve cardinality on a certified prime candidate stream with "
+        "a sufficiently wide product. Its core work and retained potential "
+        "have a derived bound with no supplied answer or residue. "
+        "Normal Python isqrt remains a library reference with a checked "
+        "manual replacement. Field-predicate, prefix-preparation, prime-search "
+        "and arbitrary callback bodies are explicit external fees. "
+        "Their parameter bounds, SEA controller/fallback composition "
+        "and the supported asymptotic remain separate open exits. "
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "

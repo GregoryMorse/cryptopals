@@ -1,0 +1,19 @@
+import SchoofCounterSelectionWork
+
+#print axioms Cryptopals.SchoofCounterSelectionWork.test_cost
+#print axioms Cryptopals.SchoofCounterSelectionWork.candidate_cost
+#print axioms Cryptopals.SchoofCounterSelectionWork.increment_cost
+#print axioms Cryptopals.SchoofCounterSelectionWork.complete_cost
+#print axioms Cryptopals.SchoofCounterSelectionWork.visited_prefix
+#print axioms Cryptopals.SchoofCounterSelectionWork.chosen_filter
+#print axioms Cryptopals.SchoofCounterSelectionWork.chosen_not_field
+#print axioms Cryptopals.SchoofCounterSelectionWork.chosen_member
+#print axioms Cryptopals.SchoofCounterSelectionWork.final_modulus
+#print axioms Cryptopals.SchoofCounterSelectionWork.final_count
+#print axioms Cryptopals.SchoofCounterSelectionWork.test_count
+#print axioms Cryptopals.SchoofCounterSelectionWork.done_iff
+#print axioms Cryptopals.SchoofCounterSelectionWork.sufficient
+#print axioms Cryptopals.SchoofCounterSelectionWork.normal_searches
+#print axioms Cryptopals.SchoofCounterSelectionWork.preselected_searches
+#print axioms Cryptopals.SchoofCounterSelectionWork.characteristic_free_chosen
+#print axioms Cryptopals.SchoofCounterSelectionWork.cursor_capacity

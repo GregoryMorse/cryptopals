@@ -25,7 +25,7 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. Next is A6d.2d classical counter/CRT cost, followed by SEA controller/fallback cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
 **A6d.1 preparation is closed.** The earlier preparation components,
@@ -52,11 +52,16 @@ complete odd-prime recovery/retry work, supplied-list collection and
 moduli-only manual CRT recovery budgets. The native matrix passes 86
 fresh factories and 172 manual routes per host. See
 [the exact proof map and remaining boundary](SCHOOF_FRESH_RESIDUE_WORK.md).
-Next is **A6d.2d.3b**, actual outer controls, source-specific root-call
-policies, guard-once composition and final order arithmetic. The full
-classical counter gate remains open.
+**A6d.2d.3b now adds 94 endpoints** composing those fresh calls with
+actual stopping controls, root policies, interleaved manual CRT, callback
+observations, final order arithmetic and the once-only signed guard.
+Accepted input derives its own geometric instance and returns the actual
+curve cardinality. The arithmetic core has a derived complete bound;
+field/search/preparation/callback body fees remain explicit. The native
+matrix passes 124 cases per route. See [the counter proof map](SCHOOF_COUNTER_BOUNDARY_WORK.md).
+The next exit is **A6d.2e SEA controller/fallback coefficient work**.
 
-The remaining cost work has **four proof exits**, each specified in
+The remaining cost work has **three proof exits**, each specified in
 [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They are deterministic algebra, number theory and arithmetic complexity;
 no protocol or cryptographic distribution obligation is introduced.

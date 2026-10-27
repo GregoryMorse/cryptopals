@@ -1,0 +1,14 @@
+import SchoofCounterRootPolicyWork
+
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.root_exact
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.root_cost
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.construction_cost
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.begin_bound
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.begin_calls
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.begin_cost
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.finish_bound
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.finish_calls
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.finish_cost
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.total_calls
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.begin_bits
+#print axioms Cryptopals.SchoofCounterRootPolicyWork.finish_bits

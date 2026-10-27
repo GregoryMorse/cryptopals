@@ -244,4 +244,36 @@ theorem preselected_searches (field bound : Nat) (inputs : List Nat) (modulus co
         · rename_i different
           simpa only [List.filter_cons,different,decide_false,Bool.false_eq_true,↓reduceIte] using ih (modulus*value) (count+1)
 
+theorem characteristic_free_chosen (field bound : Nat) (preselected : Bool) (inputs : List Nat)
+    (modulus count : Nat) (notField : field∉inputs) :
+    (select field bound preselected inputs modulus count).chosen=
+      (select field bound preselected inputs modulus count).visited := by
+  induction inputs generalizing modulus count with
+  | nil => unfold select; split <;> rfl
+  | cons value rest ih =>
+      have different : value≠field := by
+        intro same
+        apply notField
+        rw [← same]
+        exact List.mem_cons_self
+      have tail : field∉rest := fun member => notField (List.mem_cons_of_mem value member)
+      unfold select
+      dsimp only
+      split
+      · rfl
+      · exact congrArg (value::·) (ih _ _ tail)
+
+/-- With a valid preselected stream, cursor plus unconsumed length is
+the original prefix-array length. The read allowance therefore uses the
+actual fixed capacity, even on its last reached entry. -/
+theorem cursor_capacity (field bound : Nat) (preselected : Bool) (inputs : List Nat)
+    (modulus count : Nat) (notField : field∉inputs) :
+    (select field bound preselected inputs modulus count).count+
+      (select field bound preselected inputs modulus count).remaining.length=count+inputs.length := by
+  have joined := congrArg List.length (visited_prefix field bound preselected inputs modulus count)
+  have counted := final_count field bound preselected inputs modulus count
+  rw [characteristic_free_chosen field bound preselected inputs modulus count notField] at counted
+  simp only [List.length_append] at joined
+  omega
+
 end Cryptopals.SchoofCounterSelectionWork

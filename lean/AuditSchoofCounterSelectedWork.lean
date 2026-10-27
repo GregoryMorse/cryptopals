@@ -1,0 +1,13 @@
+import SchoofCounterSelectedWork
+
+#print axioms Cryptopals.SchoofCounterSelectedWork.converted_indices
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_indices
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_length
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_distinct
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_coprime
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_wide
+#print axioms Cryptopals.SchoofCounterSelectedWork.prefix_cursor
+#print axioms Cryptopals.SchoofCounterSelectedWork.normal_search_inputs
+#print axioms Cryptopals.SchoofCounterSelectedWork.preselected_search_inputs
+#print axioms Cryptopals.SchoofCounterSelectedWork.selected_prime_events
+#print axioms Cryptopals.SchoofCounterSelectedWork.selection_cost

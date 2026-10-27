@@ -106,17 +106,32 @@ def test_fresh_residue_cardinality_and_cost_union_keeps_its_memory_family():
         "IntegerCoefficientMass": ["Base"],
         "SchoofFreshOddResidueWork": ["IntegerCoefficientMass"],
         "SchoofFreshResidueCollection": ["SchoofFreshOddResidueWork"],
+        "PythonSquareRootPolicyWork": ["IntegerCoefficientMass"],
+        "SchoofCounterRootPolicyWork": ["PythonSquareRootPolicyWork"],
+        "SchoofCounterResidueWork": ["SchoofFreshResidueCollection"],
+        "SchoofCounterBoundaryWork": [
+            "SchoofCounterResidueWork",
+            "SchoofCounterRootPolicyWork",
+        ],
+        "SchoofCheckedCounterWork": ["SchoofCounterBoundaryWork"],
     }
     modules = list(dependencies)
     batches = dict(mathematics_batches(modules, dependencies, modules))
     assert batches == {
         "SymbolicMathematics": ["Base"],
-        "IntegerPolynomialWork": ["IntegerCoefficientMass"],
+        "IntegerPolynomialWork": [
+            "IntegerCoefficientMass",
+            "PythonSquareRootPolicyWork",
+            "SchoofCounterRootPolicyWork",
+        ],
         "NumericalLll": [],
         "BinaryField": [],
         "CurveCardinality": [
             "SchoofFreshOddResidueWork",
             "SchoofFreshResidueCollection",
+            "SchoofCounterResidueWork",
+            "SchoofCounterBoundaryWork",
+            "SchoofCheckedCounterWork",
         ],
     }
 

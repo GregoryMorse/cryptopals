@@ -13,8 +13,12 @@ collection and moduli-only manual CRT recovery budgets. All four modules
 compile with zero diagnostics; preparation/context retain 2 GiB, while
 the measured cardinality/retry-cost union and its collection consumer use
 4 GiB. The native matrix passes 86 fresh factories and 172 manual routes
-per host. The fresh aggregate axiom audit passes. Next is A6d.2d.3b outer
-control, root-call policies and final order work. See
+per host. The fresh aggregate axiom audit passes. The subsequent
+A6d.2d.3b now adds 94 direct-compiled endpoints for complete classical
+counter arithmetic, root/guard lifetimes and actual final cardinality,
+with 124 native cases per route. Its aggregate audit is pending. Next is
+SEA controller/fallback coefficient work. See
+[the counter proof map](SCHOOF_COUNTER_BOUNDARY_WORK.md). See
 [the exact scope](SCHOOF_FRESH_RESIDUE_WORK.md).
 
 **A6d.2d.2 adds 48 checked two-torsion/guard endpoints.** The native-order

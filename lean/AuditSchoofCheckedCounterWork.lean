@@ -1,0 +1,9 @@
+import SchoofCheckedCounterWork
+
+#print axioms Cryptopals.SchoofCheckedCounterWork.configuration_elliptic
+#print axioms Cryptopals.SchoofCheckedCounterWork.guard_cost
+#print axioms Cryptopals.SchoofCheckedCounterWork.complete_cost
+#print axioms Cryptopals.SchoofCheckedCounterWork.rejected
+#print axioms Cryptopals.SchoofCheckedCounterWork.accepted_report
+#print axioms Cryptopals.SchoofCheckedCounterWork.actual_order
+#print axioms Cryptopals.SchoofCheckedCounterWork.external_cost

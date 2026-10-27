@@ -15,10 +15,14 @@ fresh-prime composition A6d.2d.3a now adds 41 checked mathematical
 endpoints: actual fresh preparation, derived geometric domains, complete
 odd-prime recovery/retry cost and supplied-list collection/manual CRT.
 Its native matrix passes 86 fresh factories and 172 manual routes per
-host. The remaining classical-counter substep is **A6d.2d.3b**, outer
-control/root-call/guard-once/final-order work. SEA controller composition,
-actual prime/degree bounds and the supported asymptotic follow. See
-[the precise new boundary](SCHOOF_FRESH_RESIDUE_WORK.md).
+host. **A6d.2d.3b now adds 94 endpoints** for actual outer controls,
+root-call policies, interleaved generated residues/manual CRT, callbacks,
+final order arithmetic and once-only signed guard composition. The
+accepted counter returns the actual curve cardinality with a complete
+core-work bound and explicit external field/search/callback fees. Its
+native matrix passes 124 cases per route. Next are SEA controller/fallback
+coefficient work, actual prime/degree bounds and the supported asymptotic.
+See [the precise new boundary](SCHOOF_COUNTER_BOUNDARY_WORK.md).
 
 The
 [mathematical subtask and delegation map](MATHEMATICAL_GAPS.md) separates
@@ -195,15 +199,16 @@ Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NO
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-Four remaining arithmetic/complexity exits cover classical counter/CRT
-composition, SEA controller/fallback composition, actual prime/degree
-parameters and the supported asymptotic.
+Three remaining arithmetic/complexity exits cover SEA controller/fallback
+composition, actual prime/degree parameters and the supported asymptotic.
 A6d.2d.1 now closes 43 CRT/inverse/centering/root endpoints, with
-703 native integer cases per host. The parent counter gate remains open:
+703 native integer cases per host. Its subsequent composition is now closed:
 A6d.2d.2 also closes 48 two-torsion/post-primality guard endpoints, including
 zero differences, derived geometric domain and full native power/gcd traces.
 A6d.2d.3a also closes supplied-list preparation/recovery/CRT in 41 endpoints;
-next is A6d.2d.3b outer control, root-call policies and final order work. See
+A6d.2d.3b closes outer controls, root policies, guard once and final order in
+94 further endpoints; external body fees stay explicit. See
+[the complete counter map](SCHOOF_COUNTER_BOUNDARY_WORK.md). See
 [the two-torsion map](SCHOOF_TWO_TORSION_WORK.md). See [the precise integer proof map](SCHOOF_CRT_INTEGER_WORK.md).
 Their exact gates are in [the ordered cost-gap map](SCHOOF_COUNTER_COST_GAPS.md).
 They do not reopen the proved curve-cardinality correctness theorem.

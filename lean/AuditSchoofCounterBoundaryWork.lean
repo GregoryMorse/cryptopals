@@ -1,0 +1,15 @@
+import SchoofCounterBoundaryWork
+
+#print axioms Cryptopals.SchoofCounterBoundaryWork.field_bits
+#print axioms Cryptopals.SchoofCounterBoundaryWork.height_large
+#print axioms Cryptopals.SchoofCounterBoundaryWork.order_cost
+#print axioms Cryptopals.SchoofCounterBoundaryWork.finish_accepted
+#print axioms Cryptopals.SchoofCounterBoundaryWork.complete_cost
+#print axioms Cryptopals.SchoofCounterBoundaryWork.value_erasure
+#print axioms Cryptopals.SchoofCounterBoundaryWork.actual_interval
+#print axioms Cryptopals.SchoofCounterBoundaryWork.actual_order
+#print axioms Cryptopals.SchoofCounterBoundaryWork.emitted_erasure
+#print axioms Cryptopals.SchoofCounterBoundaryWork.source_observations
+#print axioms Cryptopals.SchoofCounterBoundaryWork.root_calls_completed
+#print axioms Cryptopals.SchoofCounterBoundaryWork.callback_count_completed
+#print axioms Cryptopals.SchoofCounterBoundaryWork.cost_with_external

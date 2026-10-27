@@ -1,0 +1,17 @@
+import PythonSquareRootPolicyWork
+
+#print axioms Cryptopals.PythonSquareRootPolicyWork.value_lt_binary_power
+#print axioms Cryptopals.PythonSquareRootPolicyWork.size_le_value
+#print axioms Cryptopals.PythonSquareRootPolicyWork.step_eq
+#print axioms Cryptopals.PythonSquareRootPolicyWork.extra_cost
+#print axioms Cryptopals.PythonSquareRootPolicyWork.run_erasure
+#print axioms Cryptopals.PythonSquareRootPolicyWork.run_cost
+#print axioms Cryptopals.PythonSquareRootPolicyWork.run_exact
+#print axioms Cryptopals.PythonSquareRootPolicyWork.run_rounds_bound
+#print axioms Cryptopals.PythonSquareRootPolicyWork.guard_cost
+#print axioms Cryptopals.PythonSquareRootPolicyWork.initialization_cost
+#print axioms Cryptopals.PythonSquareRootPolicyWork.bit_exit_exact
+#print axioms Cryptopals.PythonSquareRootPolicyWork.exact_root
+#print axioms Cryptopals.PythonSquareRootPolicyWork.complete_cost
+#print axioms Cryptopals.PythonSquareRootPolicyWork.root_bounds
+#print axioms Cryptopals.PythonSquareRootPolicyWork.field_rounds

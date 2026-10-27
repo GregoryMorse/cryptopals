@@ -52,7 +52,8 @@ theorem finish_accepted (state : Nat×Nat) (bound check : Nat) (trace : Int)
     (returned : SchoofCrtRecoveryWork.finish state bound check=some trace) : trace.natAbs≤check := by
   unfold SchoofCrtRecoveryWork.finish at returned
   split at returned
-  · split at returned
+  · dsimp only at returned
+    split at returned
     · rename_i accepted
       cases Option.some.inj returned
       exact accepted
@@ -126,12 +127,16 @@ theorem complete_cost (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q) 
         (SchoofCounterRootPolicyWork.finish (policy config) p (SchoofCounterRootPolicyWork.begin (policy config) p).storedRoot).checkBound with
       | none =>
           dsimp only
+          rw [accepted]
+          dsimp only
           unfold budget
           omega
       | some trace =>
           have absolute := finish_accepted state _ _ trace accepted
           have tb := (Nat.size_le_size absolute).trans endBits
           have final := order_cost p height trace field tb
+          dsimp only
+          rw [accepted]
           dsimp only
           unfold budget
           omega
@@ -146,6 +151,7 @@ theorem value_erasure (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q) 
   cases (SchoofCounterInterleavedWork.run config.curve (steps config inputs prime) 0 1).result with
   | none => rfl
   | some state =>
+      dsimp only
       cases SchoofCrtRecoveryWork.finish state (SchoofCounterRootPolicyWork.begin (policy config) p).bound
         (SchoofCounterRootPolicyWork.finish (policy config) p (SchoofCounterRootPolicyWork.begin (policy config) p).storedRoot).checkBound <;> rfl
 
@@ -160,15 +166,17 @@ theorem actual_interval :
       have hasse := actual_trace_hasse p config.curve.a config.curve.b
       have interval := SchoofTraceReduction.hasse_stopping_interval p (actualTrace p config.curve.a config.curve.b) hasse
       have accepted := SchoofTraceReduction.hasse_integer_sqrt_bound p (actualTrace p config.curve.a config.curve.b) hasse
-      simpa only [policy,e,Bool.false_eq_true,↓reduceIte] using And.intro interval.1 (And.intro interval.2 accepted)
+      simpa only [policy,e,Bool.false_eq_true,↓reduceIte,Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat] using And.intro interval.1 (And.intro interval.2 accepted)
   | true =>
-      have odd : ringChar (ZMod p)≠2 := by simpa using (show p≠2 by have := config.curve.large; omega)
+      have odd : ringChar (ZMod p)≠2 := by rw [ZMod.ringChar_zmod_n]; have := config.curve.large; omega
       have elementary := SchoofElementaryBound.shortCurve_elementary_trace_bounds
         (config.curve.a : ZMod p) (config.curve.b : ZMod p) odd
       have bounds : -(p : Int)≤actualTrace p config.curve.a config.curve.b ∧
           actualTrace p config.curve.a config.curve.b≤p := by
         simpa only [ZMod.card,actualTrace] using elementary
-      have accepted : (actualTrace p config.curve.a config.curve.b).natAbs≤p := Int.natAbs_le.mpr bounds
+      have accepted : (actualTrace p config.curve.a config.curve.b).natAbs≤p := by
+        obtain ⟨lower,upper⟩ := bounds
+        cases value : actualTrace p config.curve.a config.curve.b <;> simp only [value] at lower upper ⊢ <;> omega
       simpa only [policy,e,↓reduceIte] using And.intro bounds.1 (And.intro bounds.2 accepted)
 
 theorem actual_order (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q) (distinct : inputs.Nodup)
@@ -190,11 +198,47 @@ theorem emitted_erasure (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q
   cases (SchoofCounterInterleavedWork.run config.curve (steps config inputs prime) 0 1).result with
   | none => rfl
   | some state =>
+      dsimp only
       cases SchoofCrtRecoveryWork.finish state (SchoofCounterRootPolicyWork.begin (policy config) p).bound
         (SchoofCounterRootPolicyWork.finish (policy config) p (SchoofCounterRootPolicyWork.begin (policy config) p).storedRoot).checkBound <;> rfl
 
 def callbackEvents (enabled : Bool) (report : Report) : List SchoofSourceCRT.Residue :=
   if enabled then report.emitted else []
+
+theorem source_observations (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q) :
+    (count config inputs prime).chosen=(selection config inputs).chosen ∧
+      (count config inputs prime).searches=(selection config inputs).searches := by
+  unfold count
+  dsimp only
+  cases (SchoofCounterInterleavedWork.run config.curve (steps config inputs prime) 0 1).result with
+  | none => exact ⟨rfl,rfl⟩
+  | some state =>
+      dsimp only
+      cases SchoofCrtRecoveryWork.finish state (SchoofCounterRootPolicyWork.begin (policy config) p).bound
+        (SchoofCounterRootPolicyWork.finish (policy config) p (SchoofCounterRootPolicyWork.begin (policy config) p).storedRoot).checkBound <;> exact ⟨rfl,rfl⟩
+
+theorem root_calls_completed (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q) (state : Nat×Nat)
+    (returned : (SchoofCounterInterleavedWork.run config.curve (steps config inputs prime) 0 1).result=some state) :
+    (count config inputs prime).rootCalls=if config.curve.csharp then (if config.elementary then 0 else 2) else 1 := by
+  unfold count
+  dsimp only
+  rw [returned]
+  dsimp only
+  cases SchoofCrtRecoveryWork.finish state (SchoofCounterRootPolicyWork.begin (policy config) p).bound
+    (SchoofCounterRootPolicyWork.finish (policy config) p (SchoofCounterRootPolicyWork.begin (policy config) p).storedRoot).checkBound <;>
+    exact SchoofCounterRootPolicyWork.total_calls (policy config) p
+
+theorem callback_count_completed (inputs : List Nat) (prime : ∀ q∈inputs, Nat.Prime q)
+    (enabled : Bool) (state : Nat×Nat)
+    (returned : (SchoofCounterInterleavedWork.run config.curve (steps config inputs prime) 0 1).result=some state) :
+    (callbackEvents enabled (count config inputs prime)).length=
+      if enabled then (selection config inputs).chosen.length else 0 := by
+  have emitted := SchoofCounterInterleavedWork.emitted_complete config.curve (steps config inputs prime) 0 1 state returned
+  rw [callbackEvents]
+  split
+  · rw [emitted_erasure,emitted]
+    simpa only [SchoofCounterInterleavedWork.values,List.length_map] using selected_length config inputs prime
+  · rfl
 
 def externalWork (preselected enabled : Bool) (prefixPreparationWork : Nat) (nextPrimeWork : Nat→Nat)
     (callbackWork : SchoofSourceCRT.Residue→Nat) (report : Report) : Nat :=
