@@ -1,0 +1,25 @@
+import SEAEtaQuotientBounds
+
+#print axioms Cryptopals.SEAEtaQuotientBounds.eta_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.eta_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.substituted_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.substituted_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.eta_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.substituted_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.inverse_accepted
+#print axioms Cryptopals.SEAEtaQuotientBounds.inverse_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.inverse_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.inverse_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.quotient_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.quotient_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.quotient_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.unit_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.unit_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.unit_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.retained_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.retained_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.retained_one
+#print axioms Cryptopals.SEAEtaQuotientBounds.reciprocal_accepted
+#print axioms Cryptopals.SEAEtaQuotientBounds.reciprocal_bounds
+#print axioms Cryptopals.SEAEtaQuotientBounds.reciprocal_length
+#print axioms Cryptopals.SEAEtaQuotientBounds.reciprocal_one

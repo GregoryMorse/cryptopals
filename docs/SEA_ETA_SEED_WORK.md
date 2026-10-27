@@ -6,7 +6,7 @@ actual coefficients, every intermediate integer bound, complete arithmetic
 work and equality of canonical Python/C# results. The parent generator
 gate A6d.2e.2 remains open.
 
-The fresh aggregate audit passes **6,496 exact endpoints** across **2,541
+At the seed checkpoint, the aggregate audit passed **6,496 exact endpoints** across **2,541
 local source/audit modules**, with **2,548 main pins** current. All previous
 6,362 names and all 134 new names are retained. Only `propext`, `Quot.sound`
 and `Classical.choice` occur. All 65 focused receipts and 2,678
@@ -93,8 +93,9 @@ The checker is integrated into `scripts/check.py`.
 
 ## Remaining mathematical exits
 
-Next **A6d.2e.2b** derives selected parameters, quotient/unit/reciprocal
-heights and weighted power sums. **2c** covers both Newton orders and
+**A6d.2e.2b** now closes selected parameters, quotient/unit/reciprocal
+heights and weighted sums in [166 endpoints](SEA_ETA_POWER_SUM_WORK.md).
+Next **2c** covers both Newton orders and
 descending j-extraction, including every residual. **2d** composes the
 whole generator, validation, rejection and canonicalization costs.
 Elkies, Atkin, complete controller costs, actual prime/degree bounds and

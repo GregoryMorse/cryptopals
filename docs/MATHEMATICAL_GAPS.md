@@ -1,6 +1,6 @@
 # Mathematics-first work queue
 
-Checkpoint: 2026-10-27. This is a decomposition of the existing
+Checkpoint: 2026-10-28. This is a decomposition of the existing
 [remaining-gap queue](REMAINING_GAPS.md), not a new claim that every parent
 row is a missing mathematical theorem. Per the current instruction, this
 workstream handles pure mathematics and Lean proofs. Protocol execution,
@@ -54,10 +54,24 @@ distinct substitution schedules, every E4 prefix and unreduced operand,
 complete j-unit costs, raw-one inverse acceptance and formal/canonical
 host-array equality are derived. The native matrix passes 277 calls per
 host against independent references, reaching 171-bit coefficients. See
-[the seed proof map](SEA_ETA_SEED_WORK.md). Next **A6d.2e.2b** is selected
-parameters and weighted power sums; **2c** is both Newton/extraction
-orders, and **2d** is whole-generator/rejection composition. The parent
+[the seed proof map](SEA_ETA_SEED_WORK.md). **A6d.2e.2b** now closes selected parameters and weighted sums.
+Next **2c** is both Newton/extraction orders; **2d** is whole-generator/
+rejection composition. The parent
 eta and complete SEA coefficient-cost gates remain open.
+
+**A6d.2e.2b closes 166 mathematical endpoints** in fourteen modules,
+all compiled at 2048 MiB with zero diagnostics. Actual least-scale search,
+selected parameters/native domains, quotient/unit/reciprocal guards and
+complete costs compose with both retained sequential powers and every
+weighted row. Integer row heights are linear in stage; modular heights
+stay fixed. The priced matrix refines integral formal power-sum cells,
+and the actual host matrices agree. The native matrix passes 38 complete
+pre-Newton calls per language against independent differential-series
+references, including 652-bit scalar powers and 337-bit raw row values.
+See [the power-sum proof map](SEA_ETA_POWER_SUM_WORK.md).
+Next **A6d.2e.2c** covers both Newton/extraction routes and residuals;
+**2d** is whole-generator/rejection composition. The parent eta gate and
+complete SEA coefficient-cost gate remain open.
 
 **A6d.1 preparation is closed.** The earlier preparation components,
 85 memo scheduling/value-bound endpoints, 94 local arithmetic endpoints,

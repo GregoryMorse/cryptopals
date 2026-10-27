@@ -141,6 +141,20 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SEAEtaParameterBounds",
+    "SEAEtaParameterWork",
+    "SEAEtaQuotientBounds",
+    "SEAEtaQuotientWork",
+    "SEASeriesSequentialWork",
+    "SEASeriesSequentialSemantics",
+    "SEAEtaQuotientSemantics",
+    "SEAEtaWeightedBounds",
+    "SEAEtaWeightedIndices",
+    "SEAEtaWeightedWork",
+    "SEAEtaPowerSumsLoop",
+    "SEAEtaPowerSumsBounds",
+    "SEAEtaPowerSumsWork",
+    "SEAEtaPowerSumsSemantics",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2044,9 +2058,22 @@ def main() -> None:
         "all reached heights and costs, accepts its actual raw-one inverse "
         "guard, agrees with formal quotient coefficients and returns identical "
         "canonical host arrays, including composite moduli. No computed output "
-        "height is supplied. The parent eta-generator gate remains open for "
-        "parameters, weighted sums, both Newton/extraction orders and whole "
-        "generator composition. Remaining coefficient composition includes "
+        "height is supplied. A6d.2e.2b adds 166 endpoints for the actual "
+        "least-multiplier search and its complete paid guards, selected "
+        "parameters, weights and native index/exponent domains. Euler "
+        "quotient, unit, retained prefix and reciprocal guards, coefficients "
+        "and full arithmetic costs are derived. Both retained sequential "
+        "powers have exact stage counts and original-factor height/work "
+        "schedules. Every ordinary/exceptional product, signed exponent, "
+        "guard, index, unreduced row prefix and normalization is bounded "
+        "and charged. The full generated matrix has original-input uniform "
+        "bounds, linear-in-stage integer row heights and fixed modular "
+        "heights. Its priced source recurrence retains the actual preceding "
+        "arrays; it refines integral formal power-sum cells and both hosts "
+        "return identical weighted rows, including composite moduli. "
+        "The parent eta-generator gate remains open for both Newton/extraction "
+        "orders and whole-generator/rejection composition. Remaining "
+        "coefficient composition includes "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

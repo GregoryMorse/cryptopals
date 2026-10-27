@@ -49,6 +49,7 @@ def main():
     run([python(), "scripts/check_sea_series_loops.py"], env=env)
     run([python(), "scripts/check_sea_series_division.py"], env=env)
     run([python(), "scripts/check_sea_eta_seeds.py"], env=env)
+    run([python(), "scripts/check_sea_eta_power_sums.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

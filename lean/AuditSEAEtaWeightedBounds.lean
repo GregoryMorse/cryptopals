@@ -1,0 +1,20 @@
+import SEAEtaWeightedBounds
+
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_input_bounds
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_bounds
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_length
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_cost
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_linear_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.scalar_modular_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.signed_add_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.ordinary_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.exceptional_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.raw_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.every_prefix_bits
+#print axioms Cryptopals.SEAEtaWeightedBounds.output_length
+#print axioms Cryptopals.SEAEtaWeightedBounds.coefficient
+#print axioms Cryptopals.SEAEtaWeightedBounds.output_bounds
+#print axioms Cryptopals.SEAEtaWeightedBounds.integer_coefficient
+#print axioms Cryptopals.SEAEtaWeightedBounds.modular_coefficient
+#print axioms Cryptopals.SEAEtaWeightedBounds.exceptional_read_inside
+#print axioms Cryptopals.SEAEtaWeightedBounds.ordinary_read_inside

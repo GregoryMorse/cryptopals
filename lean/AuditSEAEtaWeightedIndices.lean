@@ -1,0 +1,11 @@
+import SEAEtaWeightedIndices
+
+#print axioms Cryptopals.SEAEtaWeightedIndices.natural_operands
+#print axioms Cryptopals.SEAEtaWeightedIndices.natural_bits
+#print axioms Cryptopals.SEAEtaWeightedIndices.exponent_bits
+#print axioms Cryptopals.SEAEtaWeightedIndices.pair_bounds
+#print axioms Cryptopals.SEAEtaWeightedIndices.list_cost
+#print axioms Cryptopals.SEAEtaWeightedIndices.index_cost
+#print axioms Cryptopals.SEAEtaWeightedIndices.branch_cost
+#print axioms Cryptopals.SEAEtaWeightedIndices.source_guard
+#print axioms Cryptopals.SEAEtaWeightedIndices.exceptional_index_cast

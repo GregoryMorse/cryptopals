@@ -1,0 +1,12 @@
+import SEAEtaPowerSumsBounds
+
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.scalar_height_mono
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.row_height_mono
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.zero_bounds
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.every_row_bounds
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.ordinary_read
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.exceptional_read
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.modular_raw_height
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.modular_row_height
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.integer_raw_linear
+#print axioms Cryptopals.SEAEtaPowerSumsBounds.integer_row_linear

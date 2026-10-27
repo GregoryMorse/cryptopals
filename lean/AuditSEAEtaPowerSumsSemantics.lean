@@ -1,0 +1,11 @@
+import SEAEtaPowerSumsSemantics
+
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.first_stream
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.second_stream
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.scalar_coefficient
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.row_source_coefficient
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.integer_row_coefficient
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.modular_row_coefficient
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.row_canonical
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.row_host_agreement
+#print axioms Cryptopals.SEAEtaPowerSumsSemantics.host_matrix_agreement

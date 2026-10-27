@@ -96,9 +96,10 @@ checker is integrated into `scripts/check.py` and runs offline.
 ## Remaining mathematical exits
 
 **A6d.2e.2a** now closes Euler, substitution, E4 and j-unit seeds in
-[134 endpoints](SEA_ETA_SEED_WORK.md). Next **A6d.2e.2b** covers selected
-parameters and weighted sums, followed by both Newton/extraction orders
-and whole-generator/rejection composition in **2c–2d**. Elkies, Atkin and complete
+[134 endpoints](SEA_ETA_SEED_WORK.md). **A6d.2e.2b** now closes selected
+parameters and weighted sums in [166 endpoints](SEA_ETA_POWER_SUM_WORK.md).
+Next **2c** covers both Newton/extraction orders; **2d** covers whole-
+generator/rejection composition. Elkies, Atkin and complete
 SEA controller/fallback costs follow. Actual prime/degree/modulus
 parameters and supported asymptotics remain A6e.1–2. See
 [the ordered cost map](SCHOOF_COUNTER_COST_GAPS.md).

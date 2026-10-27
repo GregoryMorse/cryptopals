@@ -1,0 +1,14 @@
+import SEAEtaQuotientSemantics
+
+#print axioms Cryptopals.SEAEtaQuotientSemantics.eta_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.substituted_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.inverse_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.quotient_source_coefficient
+#print axioms Cryptopals.SEAEtaQuotientSemantics.quotient_formal_coefficient
+#print axioms Cryptopals.SEAEtaQuotientSemantics.unit_agrees
+#print axioms Cryptopals.SEAEtaQuotientSemantics.unit_source_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.retained_coefficient
+#print axioms Cryptopals.SEAEtaQuotientSemantics.retained_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.reciprocal_stream
+#print axioms Cryptopals.SEAEtaQuotientSemantics.integer_unit_coefficient
+#print axioms Cryptopals.SEAEtaQuotientSemantics.modular_unit_coefficient

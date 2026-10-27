@@ -1,0 +1,14 @@
+import SEASeriesSequentialWork
+
+#print axioms Cryptopals.SEASeriesSequentialWork.initial_bits
+#print axioms Cryptopals.SEASeriesSequentialWork.bits_mono
+#print axioms Cryptopals.SEASeriesSequentialWork.next_bits
+#print axioms Cryptopals.SEASeriesSequentialWork.integer_height
+#print axioms Cryptopals.SEASeriesSequentialWork.modular_height
+#print axioms Cryptopals.SEASeriesSequentialWork.output_length
+#print axioms Cryptopals.SEASeriesSequentialWork.output_bounds
+#print axioms Cryptopals.SEASeriesSequentialWork.products_exact
+#print axioms Cryptopals.SEASeriesSequentialWork.budget_next
+#print axioms Cryptopals.SEASeriesSequentialWork.complete_cost
+#print axioms Cryptopals.SEASeriesSequentialWork.raw_prefix_bounds
+#print axioms Cryptopals.SEASeriesSequentialWork.constant_one
