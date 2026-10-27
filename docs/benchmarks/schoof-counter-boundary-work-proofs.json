@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T17:36:58.005439+00:00",
+  "recordedAtUtc": "2026-10-27T19:08:17.660716+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -2993,10 +2993,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "9e95de83eb094d97b5622e6ebef47515021093be5bb080a4c675f7852944f8ab",
+    "lean/lakefile.toml": "9b3aa4cad0638ca775b00e6c506ec493f27cd0ad24fadbcf6cd2c8aaf834c394",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "4c511de3e8adaf3e6ce27d9b773b408597058121f15683a3aca2e0a35cb42717",
+    "scripts/check_mathematical_proofs.py": "9aaf0f93157ef1ee1306d0e651c2833219974aab096e5b2169f6c681f60c614c",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3016,7 +3016,7 @@
     "docs/benchmarks/schoof-two-work-checks.json": "5a8d945b601ec11e3d1edd03fe0ee4f09d7b6d241320f8a0b43883a18e8f10ae",
     "docs/benchmarks/schoof-retry-work-checks.json": "4512ef87ee6357ffa01ae36b0ee71e3b3bcc78952fe92fff2855142e49724312",
     "docs/benchmarks/schoof-counter-boundary-work-checks.json": "cf8ac86c84c85f8c0102e1d08b6b75975ffe976662af427f6069ad6b1a451298",
-    "scripts/check.py": "f79aa51458ca8d103b39b3dcb15d2675153d64eb5eb5bdb638675897edecd3cd",
+    "scripts/check.py": "6ce7a3df6b92760cb0efef7e6caa409a1bb3c66070b6ca4755df68f0a02f4865",
     "tests/test_mathematical_configuration.py": "476c3d940bb0f82af197ecf8d441cd103bcaa8010faeb8c5afb1692b82b0e46d",
     "lean/SEASeriesDotWork.lean": "ffc2538447721da661480e6526dfe1316ac75c2dcda9a2ccd3ce807c0768d2e4",
     "lean/AuditSEASeriesDotWork.lean": "d0ac78b098c629cbd9cb696b6f3deb5a0daf3b7c55f7415ede31fdbe4fa33119",
@@ -3157,10 +3157,26 @@
     "lean/SEASeriesMultiplyWork.lean": "f7bca03e29b013f9308b4cf1cab7dc4c88c47bf8fa718567ade250c3eb7fe581",
     "lean/AuditSEASeriesMultiplyWork.lean": "07f038f5c01415c1355b0b464f06c6a61e98c88f7b0b7aeb3d84c216ed9a9649",
     "lean/SEASeriesInverseBounds.lean": "31c292f5d0b5e8812cc80f615c1d39e69adc0ec738e71fd9a1d1dee717486ecb",
-    "lean/AuditSEASeriesInverseBounds.lean": "0666dbe4e81a4c629573b186d065b32571fb3119912d2d3e038882b62e0e554a"
+    "lean/AuditSEASeriesInverseBounds.lean": "0666dbe4e81a4c629573b186d065b32571fb3119912d2d3e038882b62e0e554a",
+    "lean/SEASeriesPowerSchedule.lean": "649191c0653b6262bef5b00cf9fa8a11995d43e3b14efa0fe06f21b2fc74048e",
+    "lean/AuditSEASeriesPowerSchedule.lean": "a60f637c6eff863c8745eddf9942702275065d53652ebdccdab43f3589d1f90c",
+    "lean/SEASeriesStreams.lean": "2f2df729c3f3268077fac9b1791f61ac39f266d7d54a57bf5d22e4f91ec58198",
+    "lean/AuditSEASeriesStreams.lean": "06c2f565e4b17fe4a35fbeb099f10ac0ebdae4b337293b7dfaf606c2431f5a29",
+    "lean/SEASeriesPowerWork.lean": "b23bc66c043db189011153d0a80f4d2ad89eb64828169f5d5f01254474216639",
+    "lean/AuditSEASeriesPowerWork.lean": "0a72997346301539572cb408b5950086032ad9f679d3e5d93ab56201d252eff6",
+    "lean/SEASeriesPowerSemantics.lean": "598d0540226b2bbf30d2ba371718a47564115df07b90c1959ae632362a4fb409",
+    "lean/AuditSEASeriesPowerSemantics.lean": "36eea36ef4d8d25a3a05d630a7776301855509366a63ab1a3673b9b9362bc785",
+    "lean/SEASeriesInverseStep.lean": "0be9a407e48164c5321a3fcdd96e438a263584b7eaf27012875dd17e22e8625e",
+    "lean/AuditSEASeriesInverseStep.lean": "363d1bac07ffa84ca76122a351391f5c8174fe9d6738ce218a765dda70a82e11",
+    "lean/SEASeriesInverseState.lean": "3b8136aca97a3142a1099f43752a9580456cb7bb345888a4529702b14b6d8a64",
+    "lean/AuditSEASeriesInverseState.lean": "7734fd1fea98f52449fe390154c9b96891c7c5eed1dbcb31ea7bf7d8d1389f95",
+    "lean/SEASeriesInverseLoop.lean": "bad7d1dba42c4cb09d088bf6aa8c3f4c35675c2d66d7b59b5c45495b3c12f7c4",
+    "lean/AuditSEASeriesInverseLoop.lean": "dc0141f19797442bf05775efe60205ba8f429b276dd72f1ebe031c035cd204af",
+    "lean/SEASeriesInverseWork.lean": "5c416bb9d469a8f5dcd7048d834b1a2df39a8f68b2d5107799531cdebdf2e1b2",
+    "lean/AuditSEASeriesInverseWork.lean": "ee1b73b6115b755edf85241ea6db3c9d49eda80751451f031de5dc1c0c81a20c"
   },
-  "combinedMathematicalEndpoints": 6193,
-  "localDependencyModules": 2491,
+  "combinedMathematicalEndpoints": 6289,
+  "localDependencyModules": 2507,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -4016,15 +4032,23 @@
     {
       "name": "SeriesCoefficientWork",
       "modules": [
+        "SEASeriesPowerSchedule",
+        "SEASeriesStreams",
+        "SEASeriesPowerWork",
+        "SEASeriesPowerSemantics",
+        "SEASeriesInverseStep",
+        "SEASeriesInverseState",
+        "SEASeriesInverseLoop",
+        "SEASeriesInverseWork",
         "SEASeriesDotWork",
         "SEASeriesReductionWork",
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 71,
+      "theorems": 167,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "19bf973c3e3c25a058a784d858ff67d86e4c0352ad10416e8fb60aff086a6162"
+      "querySourceSha256": "25e455d6e0927bcc4ffd55aa5ba35a90037242dc3823f7345ed6cc88d5037e7d"
     }
   ],
   "sourceCheckpoint": "a060b860",
@@ -4059,7 +4083,6 @@
   "subsequentSeaSeriesArithmeticGateClosed": true,
   "subsequentSeaSeriesReceipt": "sea-series-arithmetic-work-proofs.json",
   "currentMathRemainingExits": [
-    "A6d.2e.1b",
     "A6d.2e.1c",
     "A6d.2e.2",
     "A6d.2e.3",
@@ -4067,5 +4090,7 @@
     "A6d.2e.5",
     "A6e.1",
     "A6e.2"
-  ]
+  ],
+  "subsequentSeaSeriesLoopGateClosed": true,
+  "subsequentSeaSeriesLoopReceipt": "sea-series-loop-work-proofs.json"
 }

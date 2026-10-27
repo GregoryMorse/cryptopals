@@ -6,7 +6,16 @@ generated product/reduction reports. Their complete costs, reached states,
 operation counts and formal-series meanings are derived from original
 inputs. Denominator division remains the next series-ring obligation.
 
-<!-- SEA_LOOPS_AUDIT -->
+The fresh aggregate audit passes **6,289 exact endpoints** across **2,507
+local source/audit modules**, with **2,514 main pins** current. All previous
+6,193 names and all 96 new names are retained. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. All 63 focused receipts and 2,640
+distinct focused pins are current. Eleven audit-configuration tests and
+owned Python lint/format pass. Native replay is byte-stable. Every new
+source/audit and the separate series axiom query retains 2048 MiB;
+existing dependency owners, build-order requirements and caps, including
+historical 2304 MiB SEA dependencies, are preserved. Source checkpoint:
+`99256b90`.
 
 ## Exact proof map
 

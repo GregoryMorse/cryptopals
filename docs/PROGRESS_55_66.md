@@ -1,5 +1,38 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: Complete SEA series power and unit-inverse loops
+
+**A6d.2e.1b closes 96 endpoints across eight modules**, each compiled at
+2048 MiB with zero diagnostics. Actual halving rounds, accumulator updates
+and omitted final squares compose with complete power costs. Reached
+coefficient heights are derived from original inputs; integer power
+heights grow linearly in the exponent. Guarded unit inversion derives its
+integer recurrence/modular canonical states and every partial-sum bound,
+retains clipped unconditional source products and rejects invalid raw
+heads before initialization. Complete guard/entry/loop costs and exact
+counts compose with actual formal powers and both inverse convolutions.
+Neither route assumes already-computed coefficients are safely bounded.
+
+The offline native matrix passes 548 calls per host, matching exact
+ordered operands and outputs: 404 power calls, 144 inverse calls, 1,666
+halving rounds, 898 accumulator products, 1,316 squares, 1,290 inverse
+products and 48 invalid-unit rejections. Independent repeated powers,
+binomial references and every retained inverse convolution pass. Replay
+is byte-stable. Eleven configuration tests and owned Python lint/format
+pass. The aggregate audit passes 6,289 exact endpoints, 2,507 local
+source/audit modules and 2,514 main pins, standard axioms only; all 63
+focused receipts and 2,640 distinct focused pins are current.
+Every new compiler/query retains 2048 MiB; historical caps and ownership
+requirements are preserved. Source checkpoint: `99256b90`.
+
+Next is A6d.2e.1c exact/modular denominator division and validation.
+Eta generation/extraction, Elkies, Atkin, full controller/fallback costs,
+actual field-bit parameters and supported asymptotics remain open. See
+[the exact proof map](SEA_SERIES_LOOP_WORK.md). The six delegated files
+remain unchanged. This work is purely arithmetic and formal-series
+mathematics.
+
+
 ## 2026-10-27: SEA truncated series arithmetic and inverse envelopes
 
 **A6d.2e.1a closes 71 exact endpoints in four modules**, each compiled
