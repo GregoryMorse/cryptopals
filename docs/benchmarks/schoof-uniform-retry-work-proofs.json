@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T07:54:16.545548+00:00",
+  "recordedAtUtc": "2026-10-27T09:22:41.327586+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -3537,11 +3537,36 @@
     "lean/lakefile.toml": "8db0c99d9d50683bc9e8fd625ad8e2fc47ed5e2b80b5fa24b779f6e94323cdd7",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "138a7f844a4f70cfdb2e3ff8930b491314893c25d665f95f607820ddb36fe05e",
+    "scripts/check_mathematical_proofs.py": "fad04f017802da1f8ecf0c9244459b293bf54d5446561eafcd58f95abc678c36",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "tests/test_mathematical_configuration.py": "f38ff795a33b8627c990d73efa89b5ce9b9b182fc76a586693c9da60eb41a6e1"
+    "tests/test_mathematical_configuration.py": "f38ff795a33b8627c990d73efa89b5ce9b9b182fc76a586693c9da60eb41a6e1",
+    "scripts/check_schoof_retry_work.py": "39ec32adc96f83e494778191e21953e40463df91f70f13f7dc6ce3a4857bb83c",
+    "scripts/check_schoof_odd_torsion_checks_work.py": "f97c03fc0ce3eb0e9c886943f5fd3321c16d485dba346bb1e6440bfa702cccab",
+    "scripts/check_schoof_prepared_attempt_work.py": "3ce63f53c9314b2957a9334d9c2e3da349a334f72f99564e24858b1788b6e90d",
+    "scripts/check_schoof_point_loop_work.py": "9b242669d4357def44a3d7dd3cc9eef4ae1d7e4f76b77e5b1e94843e5be7eea6",
+    "scripts/check_schoof_point_branch_work.py": "e2fdfcda1ba8bb399c8bba27c19131d6aad93e58726d5e9b3df39a2e0f97caf1",
+    "scripts/check_schoof_point_schedule_work.py": "81e0bcc7148181547a2a91aa373f03a190e559a1e18e208ec54af5ab39fefe87",
+    "scripts/check_schoof_pair_primitive_work.py": "3255b79934752125eeff88f3b4b7a9ec1c863f2244710903c3a53c492095ed12",
+    "scripts/check_schoof_pair_power_work.py": "ff4dda6e018baf8eb63ef8f2f16e57064887bcc0ece08ad092fcbdecdd86f1f8",
+    "scripts/check_schoof_cached_power_work.py": "cba1ee065f2b1eca55832cf45788f1a53749f022efe24568bfce35d83e859296",
+    "scripts/check_schoof_fast_reducer_work.py": "b34947c96f3f47af51a58ad8a447306500c43572449e1ec997dc2575cc9baa4d",
+    "scripts/check_schoof_newton_cache_work.py": "5253f0169aecf65fd0acda8d8e8ffcecf771bd183eadd8ac87bc04670df399b2",
+    "scripts/check_schoof_euclid_work.py": "7bd9d8ebfa7d82b61903c041232f08da87ef6e36e11db3799810770a3d479af2",
+    "scripts/check_schoof_karatsuba_work.py": "8a56e24818d610cd926df3f93440a84b5b3af9564ab857afddae70d19d644ecf",
+    "scripts/check_schoof_quotient_work.py": "0dfb1526563eb466648e47f4f25fd1fc054c3c5cd3489adbfc0b497fd6862baf",
+    "Python/Set8/schoof.py": "ae4f71c804cf38ce0fa23db2ce3fe0313caef9f1f5337cccae7622996743f601",
+    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "scripts/check_schoof_constructed_frobenius_work.py": "f54a34fef9acd43a0c2e5bae7d0fd8d5eb19a8d1a537c38f5c4a2fa111c7fc78",
+    "scripts/check_schoof_frobenius_work.py": "fec9b23298c389e145c14ab38540c389aa728ab6bf523a838e7ecdf4cabda469",
+    "scripts/check_schoof_whole_norm_work.py": "a1672fcb9ff1ed436b07927d176500fe3836121c18969c582a80be823c845f9d",
+    "scripts/check_schoof_proper_split_work.py": "b8bc6cbd6cff1156779f9be1afa934ec725169997ee9f48eaaef8348ff2bb123",
+    "docs/benchmarks/schoof-retry-work-checks.json": "4512ef87ee6357ffa01ae36b0ee71e3b3bcc78952fe92fff2855142e49724312",
+    "scripts/check.py": "e592fb4fd6bc6262a74a011e5e90d3f4880e795e711139ec7d5dae5302e5e83d"
   },
   "sourceCheckpoint": "06a4d539",
   "pureMathematicsOnly": true,
@@ -3575,32 +3600,45 @@
   "firstCheckReferenceErasure": true,
   "firstSplitGeometryPreserved": true,
   "exactTotalTraceOnGeometricDomain": true,
-  "newNativeRetryTreeCheck": false,
-  "parentA6d2cClosed": false,
-  "retryCostComplete": false,
+  "newNativeRetryTreeCheck": true,
+  "parentA6d2cClosed": true,
+  "retryCostComplete": true,
   "fullSchoofCost": false,
   "fullSEACost": false,
   "closedPureMathSubgates": [
     "A6d.2c.3c.1",
-    "A6d.2c.3c.2"
+    "A6d.2c.3c.2",
+    "A6d.2c.3c.3",
+    "A6d.2c"
   ],
-  "nextPureMathSubgate": "A6d.2c.3c.3",
-  "remainingRetryMilestones": [
-    "A6d.2c.3c.3"
-  ],
+  "nextPureMathSubgate": "A6d.2d",
+  "remainingRetryMilestones": [],
   "remainingPureMathExits": [
-    "A6d.2c",
     "A6d.2d",
     "A6d.2e",
     "A6e.1",
     "A6e.2"
   ],
-  "executableMathSubstepsRemaining": 5,
+  "executableMathSubstepsRemaining": 4,
   "auditConfigurationTests": 7,
   "existingNativeConstructorReceipts": [
     "schoof-proper-split-work-checks.json",
     "schoof-whole-norm-work-checks.json"
   ],
   "mathematicalDomain": "Prime field, nonzero two, bounded initialized accepted contexts, global raw-array room, squarefree modulus, cubic coprimality and stored-root congruence. Initial construction derives this domain from bounded raw roots and their root congruences. Exact answer additionally uses actual characteristic, oddness, elliptic curve, valid divisor/sign component, bounded trace and mathematical torsion-order/Frobenius geometry over an algebraically closed extension. No supplied factor, inverse, successful trace, split, local/descendant price or cryptographic distribution hypothesis.",
-  "scope": "Pure deterministic arithmetic/control work: exact degree/host price shapes and a finite maximum derive every generated descendant envelope, including the reducer switch and inherited-root width. The first derivative/cubic checks and trace use their actual reached state; the first action is consumed once and its stored children continue in source order. Raw normalization, initialization, both children, waiting siblings and abandoned parents are paid. The first entry has a separate once-only price, with at most 4*d-2 remaining descendant prices for an unsigned raw degree d. Geometric exact trace correctness extends through the first entry. A6d.2c.3c.1-2 are closed. Full native retry validation A6d.2c.3c.3, whole counter/SEA costs and parameter/asymptotic gates remain open. No compiler, ABI, wall-clock, memory-use, protocol or cryptographic distribution claim is made."
+  "scope": "Pure deterministic arithmetic/control work: exact degree/host price shapes and a finite maximum derive every generated descendant envelope, including the reducer switch and inherited-root width. The first derivative/cubic checks and trace use their actual reached state; the first action is consumed once and its stored children continue in source order. Raw normalization, initialization, both children, waiting siblings and abandoned parents are paid. The first entry has a separate once-only price, with at most 4*d-2 remaining descendant prices for an unsigned raw degree d. Geometric exact trace correctness extends through the first entry. A6d.2c.3c.1-2 are closed. Subsequent complete native arithmetic validation closes A6d.2c.3c.3 and the complete A6d.2c retry gate: 52 source-trace entries and 10 explicitly labelled nonunit continuations per language, exact arithmetic/state correspondence, all three split branches, repeated continuations, stopped/disagreeing results and local/total work checks. Whole classical/SEA counter costs and parameter/asymptotic gates remain open. No compiler, ABI, wall-clock, memory-use, protocol or cryptographic distribution claim is made.",
+  "subsequentCompleteRetryGateClosed": true,
+  "subsequentCompleteRetryReceipt": "schoof-retry-work-checks.json",
+  "nativeValidationReceipt": "schoof-retry-work-checks.json",
+  "nativeSourceCheckpoint": "fc88be71",
+  "nativeCallsPerLanguage": 62,
+  "nativeExplicitContinuationCalls": 10,
+  "nativeSourceTraceCalls": 52,
+  "nativeIntegratedIntoFullCheck": true,
+  "nativeReceiptStableReplayChecked": true,
+  "nativeSourceCheckpoints": [
+    "915b5ad8",
+    "4ea09d0f",
+    "fc88be71"
+  ]
 }

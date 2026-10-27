@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T07:54:16.545548+00:00",
+  "recordedAtUtc": "2026-10-27T09:22:41.327586+00:00",
   "passed": true,
   "status": "A2-canonical-signs-manual-signed-CRT-and-computed-finite-completion-closed",
   "theorems": 91,
@@ -2525,7 +2525,7 @@
     "lean/lakefile.toml": "8db0c99d9d50683bc9e8fd625ad8e2fc47ed5e2b80b5fa24b779f6e94323cdd7",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "138a7f844a4f70cfdb2e3ff8930b491314893c25d665f95f607820ddb36fe05e",
+    "scripts/check_mathematical_proofs.py": "fad04f017802da1f8ecf0c9244459b293bf54d5446561eafcd58f95abc678c36",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",

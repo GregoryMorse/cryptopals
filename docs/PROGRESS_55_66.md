@@ -1,5 +1,38 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: complete native factor/sign retries; A6d.2c closed
+
+The full deterministic arithmetic matrix passes **62 calls per language**:
+52 literal source-trace entries and ten separately labelled continuations
+from validated nonunit coordinates. Supplied continuation coordinates are
+not represented as naturally reached failures. Original/instrumented
+execution and independent manual reports agree on every result, retained
+tree state, cubic value, reciprocal cache and certified-unit set. The
+matrix covers 100 constructors, 91 visits, all three factor/sign branches,
+two levels of splitting, waiting siblings, stopped right branches,
+disagreeing results, an earlier match before a later split, fresh child
+caches, a 103-cell inherited root and degree-95/96/97 reducer dispatch.
+The manual reports check every constructor/local envelope, the generated
+degree/sign tree bound and total work plus all retained potentials. Forty
+geometric cases also match direct finite-field curve enumeration.
+
+This closes **A6d.2c.3c.3 and the full A6d.2c retry-cost gate** for the
+stated domain. The underlying general Lean proofs remain unchanged. The
+fresh audit passes **5,896 exact endpoints**, **2,281 local modules** and
+**2,288 main pins**, standard axioms only. All 57 focused receipts and
+2,397 distinct focused pins are current. The full `scripts/check.py`
+pipeline now includes the native arithmetic matrix. Seven configuration tests and
+lint/format checks pass; no RAM cap changed. A repeated full replay preserves
+the passing receipt byte-for-byte. Sources: `915b5ad8`, `4ea09d0f`, `fc88be71`.
+See [the complete validation map](SCHOOF_RETRY_VALIDATION.md).
+
+Four mathematical exits remain, in order: **A6d.2d** classical counter/CRT
+costs; **A6d.2e** SEA controller/fallback costs; **A6e.1** actual prime/degree
+parameters; **A6e.2** the supported asymptotic. The six delegated files
+remain unchanged and no protocol or cryptographic-distribution work was
+performed.
+
+
 ## 2026-10-27: uniform retry envelope and once-only raw entry, 58 endpoints
 
 Nine source/audit pairs close A6d.2c.3c.1–2. Exact degree/host price

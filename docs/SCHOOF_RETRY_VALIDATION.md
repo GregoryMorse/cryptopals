@@ -138,7 +138,7 @@ configuration with package sources cleared. No API key or network
 service is needed. Development selections `--limit`, `--label` and
 `--python-only` do not publish a full passing receipt.
 
-<!-- COMPLETE_RETRY_AUDIT -->
+The [current-source mathematical audit](benchmarks/mathematics-first-proofs.json) passes **5,896 exact endpoints** across **2,281 local source/audit modules**, with **2,288 main pins** current and standard axioms only. All **57 focused receipts** and **2,397 distinct focused pins** are current; seven configuration tests and lint/format checks pass. No Lean theorem or RAM cap changed in this validation step. The default remains 2048 MiB, with the existing documented 4096 MiB Hasse exceptions. Native source checkpoints: `915b5ad8`, `4ea09d0f`, `fc88be71`. The validator is also included in `python scripts/check.py` so the full repository check runs this arithmetic matrix. A repeated full successful run preserves the receipt byte-for-byte when its source inputs and results are unchanged; the checker publishes changed evidence atomically.
 
 The next four proof exits are **A6d.2d** classical counter/CRT costs,
 **A6d.2e** SEA controller/fallback costs, **A6e.1** prime/degree parameters
