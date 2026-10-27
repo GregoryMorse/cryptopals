@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Previous aggregate mathematical checkpoint (2026-10-27).** The audited
-audit passes **6,122 exact endpoints** across **2,351 local source/audit
-modules**, with all **2,358 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-27).** The current-source
+audit passes **6,193 exact endpoints** across **2,491 local source/audit
+modules**, with all **2,498 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -12,7 +12,7 @@ product/reduction work and geometric/linear-bit inverse-prefix envelopes
 are derived from original inputs. The 438-call native matrix per host
 checks exact ordered operands and outputs, full product allowances and
 integer inverse prefixes. Eleven audit-configuration tests and owned Python
-lint/format pass. The new aggregate audit is pending. Next is
+lint/format pass. The fresh aggregate axiom audit passes. Next is
 A6d.2e.1b power/inverse loop cost, followed by division/validation and
 the remaining SEA components. See [the proof map](SEA_SERIES_ARITHMETIC_WORK.md).
 

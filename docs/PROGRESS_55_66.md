@@ -1,5 +1,40 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: SEA truncated series arithmetic and inverse envelopes
+
+**A6d.2e.1a closes 71 exact endpoints in four modules**, each compiled
+at 2048 MiB with zero diagnostics. Generated zero-skipping and unconditional
+dot accumulators, every source partial sum, exact Python/CSharp signed
+normalization, clipped Cauchy products, retained precision and complete
+product/reduction arithmetic/control costs compose. Reached row pairs
+biject to ordered coefficient contributions. Original signed inputs and
+unreduced temporaries are bounded from input heights. The integer
+unit-inverse recurrence has a derived geometric coefficient majorant,
+linear binary height in precision and every unskipped partial-sum bound;
+no bound on an already-computed coefficient is assumed.
+
+The native matrix passes 438 calls per host, with identical literal-class
+outputs and ordered arithmetic traces: 288 multiplications, 906 product
+updates, 48 direct reductions, 552 inverse output cells, 159 integer inverse
+prefixes and 48 invalid-unit guard rejections. Raw widths reach 520 bits.
+Integers, prime/composite moduli, empty/clipped arrays, cancellation and
+internal/trailing zeros are covered. Replay is byte-stable. Eleven
+configuration tests and owned Python lint/format pass. The aggregate
+audit passes 6,193 exact endpoints, 2,491 local source/audit modules and
+2,498 main pins, standard axioms only; all 62 focused receipts and
+2,622 distinct focused pins are current. The separate series query
+uses 2048 MiB. Existing exact root/glob registrations, build requirements
+and historical SEA dependency caps are preserved. Source: `c90c4ff0`.
+
+Next is A6d.2e.1b actual power/inverse-loop cost composition, followed by
+1c signed exact/modular division and validation. Eta extraction, Elkies,
+Atkin, the full controller/fallback, actual prime/degree parameters and
+the supported asymptotic remain open. See
+[the exact proof map](SEA_SERIES_ARITHMETIC_WORK.md). The six delegated
+files remain untouched; no protocol, cryptographic distribution or remote
+operation changed.
+
+
 ## 2026-10-27: complete classical counter arithmetic and guard
 
 **A6d.2d.3b closes 94 exact mathematical endpoints in eight modules.**

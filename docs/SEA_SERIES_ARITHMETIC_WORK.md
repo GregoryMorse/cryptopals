@@ -6,7 +6,16 @@ inverse-series envelopes needed for the next loop-cost composition.
 This is a substep of the series-ring gate; power, inverse-loop and
 denominator-division cost composition remain open.
 
-<!-- SEA_SERIES_AUDIT -->
+The fresh full audit passes **6,193 exact endpoints** across **2,491
+local source/audit modules**, with **2,498 main pins** current. All previous
+6,122 names and all 71 new names are retained. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. All 62 focused receipts and 2,622
+distinct focused pins are current. Eleven audit-configuration tests and
+owned Python lint/format pass. Native replay is byte-stable. Every new
+source/audit and the separate series axiom query retains 2048 MiB;
+existing dependency owners, build-order requirements and caps, including
+historical 2304 MiB SEA dependencies, are preserved. Source checkpoint:
+`c90c4ff0`.
 
 ## Exact proof map
 
