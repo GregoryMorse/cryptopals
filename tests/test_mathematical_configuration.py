@@ -8,6 +8,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from check_mathematical_proofs import (  # noqa: E402
+    bounded_symbolic_batches,
     mathematics_batches,
     mathematics_configuration,
 )
@@ -97,3 +98,35 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
 def test_repeated_query_module_is_rejected_before_partitioning():
     with pytest.raises(AssertionError):
         mathematics_batches(["Base"], {"Base": []}, ["Base", "Base"])
+
+
+def test_large_symbolic_query_keeps_every_name_with_bounded_retention():
+    batches = [
+        ("SymbolicMathematics", ["A", "B", "C"]),
+        ("IntegerPolynomialWork", ["P"]),
+    ]
+    names = {
+        "A": list(range(900)),
+        "B": list(range(200)),
+        "C": list(range(100)),
+        "P": list(range(1200)),
+    }
+    split = bounded_symbolic_batches(batches, names)
+    assert split == [
+        ("SymbolicMathematics01", ["A"]),
+        ("SymbolicMathematics02", ["B", "C"]),
+        ("IntegerPolynomialWork", ["P"]),
+    ]
+    assert [module for _, group in split for module in group] == ["A", "B", "C", "P"]
+    assert all(
+        sum(len(names[module]) for module in group) <= 1000
+        for label, group in split
+        if label.startswith("Symbolic")
+    )
+
+
+def test_oversized_symbolic_module_cannot_silently_bypass_query_limit():
+    with pytest.raises(AssertionError, match="Symbolic module exceeds"):
+        bounded_symbolic_batches(
+            [("SymbolicMathematics", ["Large"])], {"Large": list(range(1001))}
+        )

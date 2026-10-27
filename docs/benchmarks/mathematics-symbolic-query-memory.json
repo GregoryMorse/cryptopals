@@ -1,0 +1,15 @@
+{
+  "recordedAtUtc": "2026-10-27",
+  "failedSourceCheckpoint": "16d1c4a7",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "failedQuery": "SymbolicMathematics",
+  "endpoints": 3156,
+  "memoryCapMiB": 2048,
+  "terminalExitCode": 1,
+  "diagnostic": "lean::memory_exception: excessive memory consumption detected at interpreter",
+  "failedQuerySourceSha256": "a2f9308f34f7ecf8b7658dcd134ee1474714f19f0de3134453848606f3b96a80",
+  "previousPublishedQuerySourceSha256": "a2f9308f34f7ecf8b7658dcd134ee1474714f19f0de3134453848606f3b96a80",
+  "sameQueryAsPreviousPassingCheckpoint": true,
+  "failureLogSha256": "a93d0eefedb2984e6faafcaf5cda6a15aa5bb5c4d3d92bcdce521e5c6b282d54",
+  "remediation": "Preserve whole modules and exact query order; bound each symbolic query to 1000 endpoints at 2048 MiB. Source caps and the established Hasse exception remain unchanged. The current main receipt determines whether the subsequent complete audit passed."
+}

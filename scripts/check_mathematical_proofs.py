@@ -842,6 +842,45 @@ def mathematics_batches(closure, dependencies, modules):
     return list(groups.items())
 
 
+SYMBOLIC_QUERY_ENDPOINT_LIMIT = 1000
+
+
+def bounded_symbolic_batches(
+    batches, module_names, limit=SYMBOLIC_QUERY_ENDPOINT_LIMIT
+):
+    """Bound symbolic query retention while preserving whole modules and order.
+
+    The 3156-endpoint union exhausted 2048 MiB during axiom interpretation.
+    Smaller symbolic queries retain that cap and the exact audited name set.
+    The independently isolated arithmetic/numerical families stay unchanged.
+    """
+    assert limit > 0
+    result = []
+    for label, modules in batches:
+        if label != "SymbolicMathematics":
+            result.append((label, modules))
+            continue
+        chunks, current, count = [], [], 0
+        for module in modules:
+            size = len(module_names[module])
+            assert size <= limit, "Symbolic module exceeds query endpoint limit"
+            if current and count + size > limit:
+                chunks.append(current)
+                current, count = [], 0
+            current.append(module)
+            count += size
+        if current:
+            chunks.append(current)
+        result.extend(
+            (label if len(chunks) == 1 else f"{label}{index:02d}", chunk)
+            for index, chunk in enumerate(chunks, 1)
+        )
+    assert [module for _, group in result for module in group] == [
+        module for _, group in batches for module in group
+    ]
+    return result
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true")
@@ -926,7 +965,9 @@ def main() -> None:
     # and binary-field arithmetic. Classification follows the actual pinned
     # dependency graph; the deep Hasse consumers use a separate 4 GiB batch.
     # All other exact endpoints retain their 2 GiB query cap.
-    batches = mathematics_batches(closure, dependencies, MODULES)
+    batches = bounded_symbolic_batches(
+        mathematics_batches(closure, dependencies, MODULES), module_names
+    )
     queried, found, logs, query_receipts = [], [], [], []
     for label, modules in batches:
         if not modules:
@@ -1018,7 +1059,8 @@ def main() -> None:
         "sourceSha256": pins,
         "theoremNames": expected,
         "axiomDependencies": used,
-        "axiomQueryStrategy": "dependency-family-batches",
+        "symbolicQueryEndpointLimit": SYMBOLIC_QUERY_ENDPOINT_LIMIT,
+        "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
         "axiomQueryBatches": query_receipts,
         "focusedConfigurationSha256": sha256(config.read_bytes()).hexdigest(),
         "scope": "Pure mathematical generalized CRT solution sets, signed integer "
