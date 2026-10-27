@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T03:49:25.399135+00:00",
+  "recordedAtUtc": "2026-10-27T04:49:51.253417+00:00",
   "passed": true,
   "status": "A6d.1c.2a-local-arithmetic-closed-A6d.1c.2b-weighted-memo-entry-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5710,
-  "localDependencyModules": 2223,
+  "combinedMathematicalEndpoints": 5763,
+  "localDependencyModules": 2233,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -230,6 +230,7 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofPartialRetryWork",
         "SchoofCandidateListWork",
         "SchoofReachedWork",
         "SchoofRecurrenceSchedule",
@@ -369,20 +370,20 @@
         "P256WideMontgomeryFold",
         "WordRegisterFiveViews",
         "WordProductColumn",
-        "WordRegisterWideFold",
-        "WordRegisterColumnLast",
-        "WordRegisterProductColumn",
-        "WordRegisterSixTransfer",
-        "WordRegisterWideContract"
+        "WordRegisterWideFold"
       ],
-      "theorems": 997,
+      "theorems": 998,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "cb19e8286fc7d2b10b736b3c7724b1e6df2f01f268e2d6ac9aff9cf9d97d8694"
+      "querySourceSha256": "466d8532c65b128006264bfd48ba2c80f668b352610b6e4ff5972b97125aa54f"
     },
     {
       "name": "SymbolicMathematics03",
       "modules": [
+        "WordRegisterColumnLast",
+        "WordRegisterProductColumn",
+        "WordRegisterSixTransfer",
+        "WordRegisterWideContract",
         "P256PublicMulColumns",
         "P256PublicMulFolds",
         "P256PublicMulFrames",
@@ -497,17 +498,17 @@
         "BoundedWalkCounts",
         "CanonicalRootCompletion",
         "CanonicalRootSource",
-        "CanonicalPointKey",
-        "CoordinateSourceScan"
+        "CanonicalPointKey"
       ],
-      "theorems": 994,
+      "theorems": 997,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "3ce381ee0d396df803ebf79aea39e0ee5499d0c80a6ebc69c62046e2ed2f4e16"
+      "querySourceSha256": "44e9890efb89dffb32c2c104d1284fa9bd9e9fbdbc0adac8157010bbba812aae"
     },
     {
       "name": "SymbolicMathematics04",
       "modules": [
+        "CoordinateSourceScan",
         "ConfiguredGroupSearch",
         "ConfiguredCurveSearch",
         "ConfiguredSearchCounts",
@@ -527,14 +528,18 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 169,
+      "theorems": 177,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "ec1dfd872c626415b741d889d71bb24f2b99e0a9a6407f2a4160b4318f62d2af"
+      "querySourceSha256": "534c8e63afb13b82a763fa75a58130384ef97d28bf8ccb8c46011b3a3d14ea5b"
     },
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofRetainedAttemptWork",
+        "SchoofPreparedRootTransport",
+        "SchoofConstructedChildMeasure",
+        "SchoofConstructedChildGeometry",
         "SchoofCoefficientGcdWork",
         "SchoofComputedSignInverse",
         "SchoofSelectedRootAlgebra",
@@ -683,10 +688,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1390,
+      "theorems": 1431,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "e849b673fba478930cb28cd26bad703d9225c1deaece377c21231bd89038ebc3"
+      "querySourceSha256": "8632d06c52596b78ee053df486258f2adfbd1ffaed6118bd479c64d5d402c6e6"
     },
     {
       "name": "NumericalLll",
@@ -3517,10 +3522,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "5d3b1b8799f29d2d6c046048755767016b4551ba6885aaa9e6d6b044a6fb5ca4",
+    "lean/lakefile.toml": "90afacd719206f8b8c43f65e2e0ede7353131aee9efbba49de264ad5e7129f25",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "42fbad7d0fa4e465860cc9798a88ea2eb4a8bf8d087f478019876b5350aefc02",
+    "scripts/check_mathematical_proofs.py": "2f5e43e1aa41f29d17c3e8573961f11e301867d2572abe15e5663c1cce862328",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3699,7 +3704,17 @@
     "lean/SchoofSignChildConstruction.lean": "d309a71d80d42a54ffec57c2b9206fc74626109aa60794f3ec4f827a02f086a7",
     "lean/AuditSchoofSignChildConstruction.lean": "a3621d09c9e27b9f1e52f2cdcca68605fae9e7ffda3f8c8c6f24383b09ad25f6",
     "lean/SchoofWholeNormSplitWork.lean": "a6b7bf79f7068b19628f04f783ec1d64472c85d9e560aa1f3ea1553c229236a5",
-    "lean/AuditSchoofWholeNormSplitWork.lean": "6e9984193c715f2b50e9846181561a70acef864a2dc9b370f04f1cd66332eb7c"
+    "lean/AuditSchoofWholeNormSplitWork.lean": "6e9984193c715f2b50e9846181561a70acef864a2dc9b370f04f1cd66332eb7c",
+    "lean/SchoofRetainedAttemptWork.lean": "ad1bf1cccfdc55d18c2811646d9223df5b3efd12926db534516fa2f2c5d53baf",
+    "lean/AuditSchoofRetainedAttemptWork.lean": "eef282d81756b9a6446ce2ba870b5ab5f40c0cdf39e5c633e23500eaf1e74d2b",
+    "lean/SchoofPreparedRootTransport.lean": "f4d4fa8e60172a5c6aa4127b59a7fd886e16eb9763016779dd313a7acb816aeb",
+    "lean/AuditSchoofPreparedRootTransport.lean": "30639791933c53882c6596572c6db181079f6bc944973407067f789cce8872a0",
+    "lean/SchoofPartialRetryWork.lean": "b6416facd1515c47a3a0981407cc70513723465a76d7c5ce9c9c948a82ed33ad",
+    "lean/AuditSchoofPartialRetryWork.lean": "2fca720314440b4b4b0e3eca3783fe8edac2cb4190d00e7cdc1dadcf7a966873",
+    "lean/SchoofConstructedChildMeasure.lean": "a620ae6b689980064689b5c4f731b993dc1d1d262e8b5d0b649331e272360c3b",
+    "lean/AuditSchoofConstructedChildMeasure.lean": "97d056281474dd78faa0789064752fbe5f82c14a6fb4bb18b9e5949246cb46df",
+    "lean/SchoofConstructedChildGeometry.lean": "eae6f3ed754d12ab8a6a39f8eff28443dbc68e6356df4100ec36ab74b5486647",
+    "lean/AuditSchoofConstructedChildGeometry.lean": "f2636bd0b8db769023a30d81c66892807de95bfa4788e9ce25a28f85f34fbd74"
   },
   "pureMathematicsOnly": true,
   "rawBasePrefixBoundsDerived": true,
@@ -3758,7 +3773,7 @@
   "completeMemoEntryAndSessionArithmeticCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.2c.3",
+  "nextPureMathSubgate": "A6d.2c.3b",
   "remainingPreparationSubgates": [],
   "remainingPureMathCostRounds": [
     "A6d.2",
@@ -3797,5 +3812,11 @@
   "subsequentProperNormFactorProofReceipt": "schoof-proper-split-work-proofs.json",
   "subsequentWholeNormConstructionClosed": true,
   "subsequentWholeNormProofReceipt": "schoof-whole-norm-work-proofs.json",
-  "subsequentFullComputedSplitConstructionClosed": true
+  "subsequentFullComputedSplitConstructionClosed": true,
+  "subsequentRetryTransportClosed": true,
+  "subsequentRetryTransportReceipt": "schoof-retry-transport-work-proofs.json",
+  "remainingRetryMilestones": [
+    "A6d.2c.3b",
+    "A6d.2c.3c"
+  ]
 }

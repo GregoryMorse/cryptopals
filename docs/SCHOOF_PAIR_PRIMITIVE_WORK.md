@@ -4,8 +4,8 @@
 the actual pair add/negate/subtract/scale/norm arithmetic with the generated
 norm-inverse attempt and the retained positive-unit cache. Every new source
 directly compiles without diagnostics with Lean 4.35.0-rc3 at **2048 MiB**.
-The combined audit passes **5,710 exact endpoints** across **2,223 local
-source/audit modules**, with **2,230 main source pins** current.
+The combined audit passes **5,763 exact endpoints** across **2,233 local
+source/audit modules**, with **2,240 main source pins** current.
 
 This component is deterministic arithmetic. Complete projective attempts
 are now [closed](SCHOOF_PREPARED_ATTEMPT_WORK.md). Factor/sign retries,

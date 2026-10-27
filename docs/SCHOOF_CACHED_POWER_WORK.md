@@ -3,8 +3,8 @@
 **A6d.1a closes 56 exact endpoints in four modules** for native modular
 multiplication and cache-threaded polynomial powers. All four modules
 compile without diagnostics at **2,048 MiB**. The combined audit passes
-**5,710 exact endpoints** across **2,223 local modules**, with all
-**2,230 main source pins** current and standard axioms only. The source powers include
+**5,763 exact endpoints** across **2,233 local modules**, with all
+**2,240 main source pins** current and standard axioms only. The source powers include
 their final unused square; signed bases need no initial normalization.
 
 The [proof receipt](benchmarks/schoof-cached-power-work-proofs.json) records

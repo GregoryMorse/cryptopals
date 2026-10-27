@@ -1,5 +1,27 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: constructed-child transport and partial retry work, 53 endpoints
+
+Five source/audit pairs close A6d.2c.3a: retained visits consume constructed
+states without repeating initialization; actual failed payloads and complete
+reached work are derived. Eager/lazy roots preserve quotient equations,
+sign kind, weight and compatibility over extension fields. Actual computed
+children conserve positive weight, decrease rank and inherit geometric
+validity, squarefreeness and cubic coprimality. Partial occurrence trees
+retain waiting siblings and abandoned parent potentials, prove exact binary
+size and degree/sign bounds, and telescope work. Local-law/common-envelope
+premises remain explicit. A6d.2c.3b recursive instantiation and A6d.2c.3c
+common-envelope/first-entry composition remain open, followed by the other
+four wider cost/parameter exits. No protocol or distribution work changed.
+
+The full current-source audit passes **5,763 exact endpoints**, **2,233
+local source/audit modules**, **2,240 main pins**, all standard axioms.
+All five new source/audit pairs use 2048 MiB; the existing cardinality import
+exception stays 4096 MiB. All 55 focused receipts and seven configuration
+tests pass. See [the proof map](SCHOOF_RETRY_TRANSPORT_WORK.md). Source
+checkpoint: `f75036a2`.
+
+
 ## 2026-10-27: whole-norm coefficient/sign construction, 80 new endpoints
 
 Nine source/audit pairs close A6d.2c.2b and the local computed split/child

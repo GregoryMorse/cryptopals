@@ -1,8 +1,8 @@
 # End-to-end proof status
 
 **Current mathematical checkpoint (2026-10-27).** The current-source
-audit passes **5,710 exact endpoints** across **2,223 local source/audit
-modules**, with all **2,230 main pins** matching and only the three standard
+audit passes **5,763 exact endpoints** across **2,233 local source/audit
+modules**, with all **2,240 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;

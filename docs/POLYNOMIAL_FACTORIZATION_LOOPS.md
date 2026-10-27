@@ -178,8 +178,8 @@ belong to the separate repository release/delegation gates.
 All **382** polynomial endpoints (59 DDF, 100 EDF, 96 Yun/core and
 127 public-boundary/order/Rabin/checker endpoints) pass source/audit
 builds with zero diagnostics and standard-only axiom queries. The combined
-gate passes **5,710 exact endpoints** over **2223 local modules**;
-all **2230** audit source pins match. Every new target and every
+gate passes **5,763 exact endpoints** over **2233 local modules**;
+all **2240** audit source pins match. Every new target and every
 axiom-query process use `-M 2048` on Lean 4.35.0-rc3.
 
 The [DDF receipt](benchmarks/ddf-cached-polynomial-proofs.json),

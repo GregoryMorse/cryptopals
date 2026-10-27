@@ -109,9 +109,9 @@ parent/child state match independent manual reports. Fixture arithmetic
 budgets supplement the universal Lean work proofs.
 
 The [combined current-source audit](benchmarks/mathematics-first-proofs.json)
-passes **5,710 exact endpoints** across **2,223 local source/audit modules**,
-with **2,230 main source pins** current and standard axioms only. All nine
-new source/audit pairs use **2048 MiB**. All **54 focused receipts** are
+passes **5,763 exact endpoints** across **2,233 local source/audit modules**,
+with **2,240 main source pins** current and standard axioms only. All nine
+new source/audit pairs use **2048 MiB**. All **55 focused receipts** are
 current; seven audit-configuration tests pass. The
 [focused proof receipt](benchmarks/schoof-whole-norm-work-proofs.json)
 lists every endpoint and its exact axiom dependencies.
