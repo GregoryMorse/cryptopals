@@ -1,0 +1,15 @@
+import SEASeriesUnitConstants
+
+#print axioms Cryptopals.SEASeriesUnitConstants.normalize_zero
+#print axioms Cryptopals.SEASeriesUnitConstants.normalize_one
+#print axioms Cryptopals.SEASeriesUnitConstants.product_constant
+#print axioms Cryptopals.SEASeriesUnitConstants.product_one
+#print axioms Cryptopals.SEASeriesUnitConstants.update_one
+#print axioms Cryptopals.SEASeriesUnitConstants.power_run_one
+#print axioms Cryptopals.SEASeriesUnitConstants.power_one
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_step_head
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_run_head
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_accepted
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_one
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_length
+#print axioms Cryptopals.SEASeriesUnitConstants.inverse_bounds

@@ -44,9 +44,20 @@ unit/inexact rejection and every eager denominator attempt have derived
 correctness, heights and complete cost. All seven modules compile at
 2048 MiB with zero diagnostics; 719 native boundary calls per host pass.
 See [the division proof map](SEA_SERIES_DIVISION_WORK.md). This closes
-the series-ring gate **A6d.2e.1**. Next **A6d.2e.2** covers actual eta
-generation/extraction, including both Newton orders and integer heights.
+the series-ring gate **A6d.2e.1**. The following **A6d.2e.2** eta
+generation/extraction gate is subdivided below; its seed foundation is closed.
 The parent complete SEA coefficient-cost gate remains open.
+
+**A6d.2e.2a closes 134 seed-generation endpoints** in nine modules,
+all compiled at 2048 MiB with zero diagnostics. Exact Euler stopping,
+distinct substitution schedules, every E4 prefix and unreduced operand,
+complete j-unit costs, raw-one inverse acceptance and formal/canonical
+host-array equality are derived. The native matrix passes 277 calls per
+host against independent references, reaching 171-bit coefficients. See
+[the seed proof map](SEA_ETA_SEED_WORK.md). Next **A6d.2e.2b** is selected
+parameters and weighted power sums; **2c** is both Newton/extraction
+orders, and **2d** is whole-generator/rejection composition. The parent
+eta and complete SEA coefficient-cost gates remain open.
 
 **A6d.1 preparation is closed.** The earlier preparation components,
 85 memo scheduling/value-bound endpoints, 94 local arithmetic endpoints,

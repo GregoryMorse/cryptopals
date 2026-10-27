@@ -141,6 +141,15 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SEAEtaEulerBounds",
+    "SEAEtaEulerWork",
+    "SEAEtaSubstituteWork",
+    "SEASeriesUnitConstants",
+    "SEAEtaE4Schedule",
+    "SEAEtaE4Values",
+    "SEAEtaE4Work",
+    "SEAEtaJUnitWork",
+    "SEAEtaJUnitSemantics",
     "SEASeriesExactDivision",
     "SEASeriesEuclidStart",
     "SEASeriesModularDivision",
@@ -2025,7 +2034,19 @@ def main() -> None:
         "exact division. The signed modulus guard and eager denominator "
         "prelude derive validity, first failure and complete paid-attempt "
         "bounds before series work. This closes the series-ring arithmetic "
-        "gate. Remaining coefficient composition starts with eta extraction, "
+        "gate. A6d.2e.2a adds 134 endpoints for exact pentagonal stopping, "
+        "every repeated lower-index evaluation and final guard, all Euler "
+        "prefix bounds and representable raw products. Distinct substitution "
+        "schedules include the unused final advance and derived index/read "
+        "bounds. Divisor-sum generation has a derived quartic coefficient "
+        "envelope for every prefix, host-specific unreduced cube operands "
+        "and complete generated work. The complete j-unit pipeline derives "
+        "all reached heights and costs, accepts its actual raw-one inverse "
+        "guard, agrees with formal quotient coefficients and returns identical "
+        "canonical host arrays, including composite moduli. No computed output "
+        "height is supplied. The parent eta-generator gate remains open for "
+        "parameters, weighted sums, both Newton/extraction orders and whole "
+        "generator composition. Remaining coefficient composition includes "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "

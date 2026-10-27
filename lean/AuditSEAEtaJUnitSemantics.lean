@@ -1,0 +1,16 @@
+import SEAEtaJUnitSemantics
+
+#print axioms Cryptopals.SEAEtaJUnitSemantics.map_integer
+#print axioms Cryptopals.SEAEtaJUnitSemantics.finite_one
+#print axioms Cryptopals.SEAEtaJUnitSemantics.euler_stream
+#print axioms Cryptopals.SEAEtaJUnitSemantics.map_e4
+#print axioms Cryptopals.SEAEtaJUnitSemantics.e4_stream
+#print axioms Cryptopals.SEAEtaJUnitSemantics.eta24_stream
+#print axioms Cryptopals.SEAEtaJUnitSemantics.cube_stream
+#print axioms Cryptopals.SEAEtaJUnitSemantics.inverse_stream
+#print axioms Cryptopals.SEAEtaJUnitSemantics.source_coefficient
+#print axioms Cryptopals.SEAEtaJUnitSemantics.formal_coefficient
+#print axioms Cryptopals.SEAEtaJUnitSemantics.integer_coefficient
+#print axioms Cryptopals.SEAEtaJUnitSemantics.modular_coefficient
+#print axioms Cryptopals.SEAEtaJUnitSemantics.canonical
+#print axioms Cryptopals.SEAEtaJUnitSemantics.host_agreement

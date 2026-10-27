@@ -1,0 +1,20 @@
+import SEAEtaSubstituteWork
+
+#print axioms Cryptopals.SEAEtaSubstituteWork.visit_bounds
+#print axioms Cryptopals.SEAEtaSubstituteWork.visits_bound
+#print axioms Cryptopals.SEAEtaSubstituteWork.index_visited
+#print axioms Cryptopals.SEAEtaSubstituteWork.quotient_visited
+#print axioms Cryptopals.SEAEtaSubstituteWork.read_inside
+#print axioms Cryptopals.SEAEtaSubstituteWork.output_length
+#print axioms Cryptopals.SEAEtaSubstituteWork.coefficient
+#print axioms Cryptopals.SEAEtaSubstituteWork.output_bounds
+#print axioms Cryptopals.SEAEtaSubstituteWork.partial_bounds
+#print axioms Cryptopals.SEAEtaSubstituteWork.partial_finished
+#print axioms Cryptopals.SEAEtaSubstituteWork.constant_preserved
+#print axioms Cryptopals.SEAEtaSubstituteWork.charge_le
+#print axioms Cryptopals.SEAEtaSubstituteWork.python_cell_cost
+#print axioms Cryptopals.SEAEtaSubstituteWork.csharp_cell_cost
+#print axioms Cryptopals.SEAEtaSubstituteWork.python_complete_cost
+#print axioms Cryptopals.SEAEtaSubstituteWork.csharp_complete_cost
+#print axioms Cryptopals.SEAEtaSubstituteWork.generator_final_advance
+#print axioms Cryptopals.SEAEtaSubstituteWork.source_eta_coefficient

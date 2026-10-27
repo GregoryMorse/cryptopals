@@ -1,10 +1,23 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-27).** The current-source
+**Previous aggregate mathematical checkpoint (2026-10-27).** The full
 audit passes **6,362 exact endpoints** across **2,521 local source/audit
 modules**, with all **2,528 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
+
+**A6d.2e.2a closes 134 seed-generation endpoints** in nine modules,
+all compiled at 2048 MiB with zero diagnostics. Exact Euler stopping,
+distinct substitution schedules, every E4 prefix and unreduced operand,
+complete j-unit costs, raw-one inverse acceptance and formal/canonical
+host-array equality are derived. The native matrix passes 277 calls per
+host against independent references, reaching 171-bit coefficients. See
+[the seed proof map](SEA_ETA_SEED_WORK.md). Next **A6d.2e.2b** is selected
+parameters and weighted power sums; **2c** is both Newton/extraction
+orders, and **2d** is whole-generator/rejection composition. The parent
+eta and complete SEA coefficient-cost gates remain open.
+
+The new aggregate audit is pending.
 
 **A6d.2e.1c adds 73 division/validation endpoints.** Seven modules
 compile at 2048 MiB with zero diagnostics. Exact signed division, both
@@ -13,7 +26,7 @@ accepted/rejected costs and eager signed-modulus/denominator validation
 compose. Integer/modular answers are compatible, including composite
 coefficient rings. The 719-call native matrix per host checks ordered
 states/operands and independent references. The series-ring gate A6d.2e.1
-is closed; next is A6d.2e.2 eta generation/extraction. The fresh aggregate
+is closed. A6d.2e.2a now closes its seed foundation; A6d.2e.2b is next. The prior aggregate
 axiom audit passes. See [the division proof map](SEA_SERIES_DIVISION_WORK.md).
 
 **A6d.2e.1b adds 96 loop endpoints.** Eight modules compile at 2048 MiB

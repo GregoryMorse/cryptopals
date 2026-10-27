@@ -5,7 +5,8 @@ integer division, both actual modular Euclidean starts, unreduced signed
 temporaries and complete accepted/rejected costs now compose with eager
 denominator validation. Together with the preceding product and loop
 proofs, this closes the coefficient-series-ring gate A6d.2e.1. Eta
-generation/extraction is the next mathematical obligation.
+generation/extraction is the following parent obligation; its
+[seed foundation](SEA_ETA_SEED_WORK.md) is now closed, with weighted sums next.
 
 The fresh aggregate audit passes **6,362 exact endpoints** across **2,521
 local source/audit modules**, with **2,528 main pins** current. All previous
@@ -94,9 +95,10 @@ checker is integrated into `scripts/check.py` and runs offline.
 
 ## Remaining mathematical exits
 
-Next **A6d.2e.2** composes Euler/pentagonal and divisor-sum generation,
-eta powers, weighted sums, both Newton/extraction orders, all residual
-checks and actual integer coefficient heights. Elkies, Atkin and complete
+**A6d.2e.2a** now closes Euler, substitution, E4 and j-unit seeds in
+[134 endpoints](SEA_ETA_SEED_WORK.md). Next **A6d.2e.2b** covers selected
+parameters and weighted sums, followed by both Newton/extraction orders
+and whole-generator/rejection composition in **2c–2d**. Elkies, Atkin and complete
 SEA controller/fallback costs follow. Actual prime/degree/modulus
 parameters and supported asymptotics remain A6e.1–2. See
 [the ordered cost map](SCHOOF_COUNTER_COST_GAPS.md).
