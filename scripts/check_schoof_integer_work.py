@@ -179,11 +179,21 @@ def python_crt():
         )
     ]
     assert len(updates) == 1
+    modulus_updates = [
+        node
+        for node in ast.walk(counter)
+        if isinstance(node, ast.AugAssign)
+        and isinstance(node.target, ast.Name)
+        and node.target.id == "modulus"
+    ]
+    assert len(modulus_updates) == 1
     namespace = {"inverse": inverse}
     code = (
         "def update(trace, modulus, prime, residue):\n    "
         + ast.unparse(updates[0])
-        + "\n    return trace\n"
+        + "\n    "
+        + ast.unparse(modulus_updates[0])
+        + "\n    return trace, modulus\n"
     )
     exec(compile(code, "<literal CRT update>", "exec"), namespace)
     return namespace["update"]
@@ -205,7 +215,9 @@ def write_harness(work):
     roots = (ROOT / "CSharp/Set8/OrderCertificate.cs").read_text(encoding="utf8")
     source = (ROOT / "CSharp/Set8/Schoof.cs").read_text(encoding="utf8")
     begin = source.index("            trace = NumberTheory.Mod(trace + modulus *")
-    end = source.index("            modulus *= prime;", begin)
+    end = source.index("            modulus *= prime;", begin) + len(
+        "            modulus *= prime;"
+    )
     update = source[begin:end]
     native = (
         "using System.Numerics;\nusing System.Text.Json;\nstatic class NumberTheory {\n"
@@ -222,7 +234,11 @@ def write_harness(work):
     ):
         native += method(roots, name) + "\n"
     native += "}\nstatic class Program {\nstatic BigInteger Update(BigInteger trace, BigInteger modulus, int prime, int residue) {\n"
-    native += update + "\nreturn trace;\n}\n"
+    native += "BigInteger expectedModulus = modulus * prime;\n"
+    native += (
+        update
+        + '\nif (modulus != expectedModulus) throw new InvalidOperationException("Wrong CRT modulus");\nreturn trace;\n}\n'
+    )
     native += """
 static void Main() {
   using var document = JsonDocument.Parse(Console.In.ReadToEnd());
@@ -335,11 +351,8 @@ def main():
         ):
             residue = actual % prime
             answer = crt_model(trace, modulus, prime, residue)
-            assert (
-                update(trace, modulus, prime, residue)
-                == answer
-                == actual % (modulus * prime)
-            )
+            assert update(trace, modulus, prime, residue) == (answer, modulus * prime)
+            assert answer == actual % (modulus * prime)
             add("crt", (trace, modulus, prime, residue), answer)
             trace, modulus = answer, modulus * prime
         for bound in (abs(actual), modulus // 2, modulus):
@@ -410,6 +423,7 @@ def main():
         passed=True,
         pureMathematicsOnly=True,
         fullCounterCost=False,
+        literalModulusUpdatesChecked=True,
         callsPerLanguage=len(requests),
         coverage=counts,
         finishingModelChecks=finishing_checks,

@@ -2,6 +2,7 @@
   "passed": true,
   "pureMathematicsOnly": true,
   "fullCounterCost": false,
+  "literalModulusUpdatesChecked": true,
   "callsPerLanguage": 703,
   "coverage": {
     "inverse": 224,
@@ -14,7 +15,7 @@
   "maximumRootBits": 2049,
   "matrixSha256": "f107905a66299b902f77d40c1ff6ae71f797e04ed7a9c5fce39e964fa9218695",
   "sourceSha256": {
-    "scripts/check_schoof_integer_work.py": "719f3608ae30e2b6b9a37d856f0dc937fb60d81d0491609bee1db09a20eb1662",
+    "scripts/check_schoof_integer_work.py": "0ecaa6039ae7bc9d744ecdb890bf2e488830d833052e57f5b4cee6cb0ed929c6",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "Python/Set8/schoof.py": "ae4f71c804cf38ce0fa23db2ce3fe0313caef9f1f5337cccae7622996743f601",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
@@ -28,7 +29,7 @@
     "lean/SchoofCrtRecoveryWork.lean": "22d04d610bc0187b9f851556c9913a00a6259c041001f10d0374a8725f349a77",
     "lean/ManualSquareRootBitWork.lean": "43e0185cface2140bef432f17b5e1655403293764755de0deb1f3f801083f3ab"
   },
-  "nativeSourceSha256": "c68591c6724a7ad1288de74cec091739ac01e298b279d63c6d49a8c6ebcc4c9b",
+  "nativeSourceSha256": "4a6db4c4eefc080617dd844d7514afe6636d4e1cefa79ead60ed6478a50a9a2c",
   "nativeRepliesSha256": "006c240c1758c56ac5365c3bd6d111cf5f0e2e17da422bd02e9807c0d9da6b56",
-  "recordedAtUtc": "2026-10-27T10:18:22.407539+00:00"
+  "recordedAtUtc": "2026-10-27T10:58:19.437959+00:00"
 }

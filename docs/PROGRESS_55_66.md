@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: computed CRT and integer square-root work
+
+**A6d.2d.1 is closed in 43 endpoints.** The large accumulated CRT input
+now has a separate initial-normalization cost, while all generated Euclid
+coefficients and temporaries stay within the new modulus. Exact computed
+inverse erasure, every CRT intermediate, supplied-list success/rejection,
+derived accumulated modulus sizes, width/absolute guards and signed
+recovery compose without supplied successful inverses or cost callbacks.
+Both handwritten Newton starts have complete cubic bit-work bounds,
+including the stopping round and shifted-estimate initialization.
+
+The isolated native integer matrix passes 703 cases per host, including
+105 nonunits and square-root inputs up to 2049 bits. Another 84 model
+checks cover final guards. Repeated successful replay preserves its
+receipt byte-for-byte. The checker is included in `scripts/check.py`.
+The fresh aggregate passes **5,939 exact endpoints**, **2,293 local
+modules**, **2,300 main pins**, standard axioms only. All 58 focused
+receipts and 2,411 distinct focused pins are current; seven configuration
+tests and lint/format pass. No cap changed. Source: `2bc4553c`.
+See [the exact integer proof map](SCHOOF_CRT_INTEGER_WORK.md).
+
+The parent classical counter cost gate remains open. Next are
+**A6d.2d.2** two-torsion/input checks, then **A6d.2d.3** full supplied-list
+preparation/residue/outer-loop composition. The four parent cost/parameter
+exits retain their order. No delegated file, protocol execution or
+cryptographic-distribution claim was changed.
+
+
 ## 2026-10-27: complete native factor/sign retries; A6d.2c closed
 
 The full deterministic arithmetic matrix passes **62 calls per language**:

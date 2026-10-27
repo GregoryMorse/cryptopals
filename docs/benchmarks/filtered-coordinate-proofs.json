@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-27T09:22:41.327586+00:00",
+  "recordedAtUtc": "2026-10-27T11:16:35.286093+00:00",
   "passed": true,
   "status": "A1-complete-integer-coordinate-filter-and-exact-published-scans-closed",
   "theorems": 47,
@@ -31,8 +31,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5896,
-  "localDependencyModules": 2281,
+  "combinedMathematicalEndpoints": 5939,
+  "localDependencyModules": 2293,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -170,6 +170,11 @@
         "ConcreteLll62DecisionTrace",
         "LllDecisionTables62",
         "LllTableSegments62",
+        "SchoofCrtInverseWork",
+        "SchoofCrtStepWork",
+        "SchoofCrtLoopWork",
+        "SchoofCrtRecoveryWork",
+        "ManualSquareRootBitWork",
         "SchoofPartialRetryWork",
         "SchoofCandidateListWork",
         "SchoofReachedWork",
@@ -303,23 +308,23 @@
         "P256SubProgram",
         "P256NegProgram",
         "P256SubLimb",
-        "P256NegLimb",
+        "P256NegLimb"
+      ],
+      "theorems": 1000,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "749d652344c4c6eb1447fc0d1b16038360cdd1ab7164aafffb8bba4645210d0c"
+    },
+    {
+      "name": "SymbolicMathematics03",
+      "modules": [
         "P256PointPrimitiveAPI",
         "WordInterleavedMontgomery",
         "WordFiveAddition",
         "P256WideMontgomeryFold",
         "WordRegisterFiveViews",
         "WordProductColumn",
-        "WordRegisterWideFold"
-      ],
-      "theorems": 998,
-      "memoryCapMiB": 2048,
-      "exitCode": 0,
-      "querySourceSha256": "466d8532c65b128006264bfd48ba2c80f668b352610b6e4ff5972b97125aa54f"
-    },
-    {
-      "name": "SymbolicMathematics03",
-      "modules": [
+        "WordRegisterWideFold",
         "WordRegisterColumnLast",
         "WordRegisterProductColumn",
         "WordRegisterSixTransfer",
@@ -433,21 +438,21 @@
         "BoundedTableWalk",
         "BoundedGroupSearch",
         "BoundedTableInsertion",
-        "BoundedProbeCounts",
-        "BoundedTableCapacity",
-        "BoundedWalkCounts",
-        "CanonicalRootCompletion",
-        "CanonicalRootSource",
-        "CanonicalPointKey"
+        "BoundedProbeCounts"
       ],
-      "theorems": 997,
+      "theorems": 994,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "44e9890efb89dffb32c2c104d1284fa9bd9e9fbdbc0adac8157010bbba812aae"
+      "querySourceSha256": "dbb241f21f4c7319bfae20ba740ab9dbbccecaac4e1ff8decba229a9d2cf90c5"
     },
     {
       "name": "SymbolicMathematics04",
       "modules": [
+        "BoundedTableCapacity",
+        "BoundedWalkCounts",
+        "CanonicalRootCompletion",
+        "CanonicalRootSource",
+        "CanonicalPointKey",
         "CoordinateSourceScan",
         "ConfiguredGroupSearch",
         "ConfiguredCurveSearch",
@@ -468,10 +473,10 @@
         "LllScaledBasisTables62",
         "ConcreteLll62InitialTables"
       ],
-      "theorems": 177,
+      "theorems": 221,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "534c8e63afb13b82a763fa75a58130384ef97d28bf8ccb8c46011b3a3d14ea5b"
+      "querySourceSha256": "3d5d8f630586a7cf3e97a6125f7a982a460b373ed1893fb0a5aa268c08d4f549"
     },
     {
       "name": "IntegerPolynomialWork",
@@ -2200,10 +2205,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "8db0c99d9d50683bc9e8fd625ad8e2fc47ed5e2b80b5fa24b779f6e94323cdd7",
+    "lean/lakefile.toml": "4d32fffb2abf031c641a1e00d67334bdb8b5c86c51dcbcd0a88c5493a845a64e",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "fad04f017802da1f8ecf0c9244459b293bf54d5446561eafcd58f95abc678c36",
+    "scripts/check_mathematical_proofs.py": "1c125a23dfc49f3d87fc6f80b88cdd0431e470fcffd042d814ba6d89978de5a5",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3419,7 +3424,19 @@
     "lean/SchoofRawRetryWork.lean": "eb662ded4fbb8dc92e4f08010f79a72a890c321e4fe6c870d4ae369f066dbe67",
     "lean/AuditSchoofRawRetryWork.lean": "929856814ce9e601108847a3721d1c2c40cfabc2876f7dbe16180576dff4bee9",
     "lean/SchoofInitialRetryCorrectness.lean": "7961ed435462d567a31a11efd407f8b184201b9e73dedf3d1f40fc0f7d044f5b",
-    "lean/AuditSchoofInitialRetryCorrectness.lean": "0483c63a4aa3b02212ff7c985164f79345f499a3e2379d3f881dd0772ba36385"
+    "lean/AuditSchoofInitialRetryCorrectness.lean": "0483c63a4aa3b02212ff7c985164f79345f499a3e2379d3f881dd0772ba36385",
+    "lean/SchoofCrtInverseWork.lean": "938f1a8e14935ee031337fc1cd93b4624ac26871d10fa686a0c4414df82a8984",
+    "lean/AuditSchoofCrtInverseWork.lean": "d65201af17df1e579d7e63580f6de03f7f5e7e74ec62619c260f767225148c5e",
+    "lean/SchoofCrtStepWork.lean": "4f05e7c65688dac91c850f2b1236fd5723729d2bd359e2df886b18f19a7e57a8",
+    "lean/AuditSchoofCrtStepWork.lean": "4cb801bd11f743eb92b9ed551d84a5f88aae644cf43652b4c0cc3b521731f536",
+    "lean/SchoofElementaryBound.lean": "739eb953fb21acf38e53e8586a4dc15398952143b7ba03b446aa4ea36f1deb5b",
+    "lean/SchoofSourceCRT.lean": "aba5879138cd4af8da70cf50da01fdefa3c5d9c2b807b2d020c278d235735115",
+    "lean/SchoofCrtLoopWork.lean": "5295cb5a9651b237af8a98d526f561edb84bc146da679d15fad87d9e3f12e6be",
+    "lean/AuditSchoofCrtLoopWork.lean": "bcbf673d2b9b1933b86f3c61e760d4c414adf37bbfc925bc89af701573630893",
+    "lean/SchoofCrtRecoveryWork.lean": "22d04d610bc0187b9f851556c9913a00a6259c041001f10d0374a8725f349a77",
+    "lean/AuditSchoofCrtRecoveryWork.lean": "239bcbbb17a29e7cf906e3b44020e86521a94a399da140fcd89df4d51427029f",
+    "lean/ManualSquareRootBitWork.lean": "43e0185cface2140bef432f17b5e1655403293764755de0deb1f3f801083f3ab",
+    "lean/AuditManualSquareRootBitWork.lean": "aa1969b72713cb0b5bf05e51f7f58760042dbd13d3b652b41ac8c31cab08ebbe"
   },
   "scope": "Pure deterministic arithmetic. Over an odd prime and canonical input, the complete integer Boolean filter equals the field predicate, including nonzero input, rejected base-curve lift, cofactor projection, nonzero output, period zero and every divisor test. Manual integer powers and complete projective folds are reused. Every returned projection is canonical and nonzero. First-success scans retain exact cursor and count; full exhaustion iff all canonical inputs reject. A certified witness bounds actual scan count by its offset plus one. Four explicit square certificates prove coordinates two through five reject before seed six. Published prime scans take exactly five tests and return their existing certified numeric seed-six projections; the combined scan takes exactly one test and returns 215088489666258238760691880172832029182. All starts have finite success from the existing witnesses. The width, cofactor, period and divisor-call domains discharge the fixed-width integer guard. No general exact-group-order conclusion is inferred from zero x alone. No protocol execution, tag law, native compiler/ABI, physical-time or historical raw-word point-propagation claim."
 }

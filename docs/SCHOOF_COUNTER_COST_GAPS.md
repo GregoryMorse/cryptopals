@@ -141,6 +141,22 @@ Each milestone must use generated arithmetic reports; a supplied successful
 split, prechecked child or assumed per-attempt cost does not discharge it.
 They introduce no probabilistic or protocol-model assumptions.
 
+## Available prime-size mathematics for A6e.1
+
+The pinned Mathlib already provides `Chebyshev.theta_eq_log_primorial`,
+`Chebyshev.theta_ge` and `Chebyshev.pi_ge` in
+`Mathlib/NumberTheory/Chebyshev.lean`. In particular, its exact natural
+argument lower bound is
+`n*log(2) - log(n+1) - 2*sqrt(n)*log(n) <= theta(n)`.
+This is an available foundation, **not** a discharged Cryptopals
+parameter theorem. The remaining composition must derive a sufficiently
+large prime-product bound, remove the excluded prime two and the skipped
+field characteristic, and connect that bound to the actual stopping
+prefix and every tested search candidate. Bertrand's existing finite
+fuel bound alone does not supply the usual polynomial-in-field-bit-size
+claim. No prime-number-theorem heuristic is required for a route through
+these explicit Chebyshev bounds.
+
 ## Source details of the closed projective attempt
 
 A6d.2a is closed in [79 endpoints](SCHOOF_PAIR_PRIMITIVE_WORK.md).

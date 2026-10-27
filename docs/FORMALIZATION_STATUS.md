@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Previous aggregate mathematical checkpoint (2026-10-27).** The current-source
-audit passes **5,896 exact endpoints** across **2,281 local source/audit
-modules**, with all **2,288 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-27).** The current-source
+audit passes **5,939 exact endpoints** across **2,293 local source/audit
+modules**, with all **2,300 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 
@@ -10,7 +10,7 @@ documented Hasse exceptions use 4 GiB.
 rejection, arbitrary accumulated inverse inputs, signed recovery and both
 square-root starts now have complete local bit-work proofs. All five
 modules compile with zero diagnostics at 2048 MiB. The 703-case native
-integer matrix passes per host; the fresh aggregate audit is pending.
+integer matrix passes per host; the fresh aggregate axiom audit passes.
 [Exact scope and next mathematical obligations](SCHOOF_CRT_INTEGER_WORK.md).
 
 **Complete retry gate A6d.2c is closed.** The generated/uniform/first-entry
