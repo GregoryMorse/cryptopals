@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-26).** The current-source
-audit passes **5,450 exact endpoints** across **2,154 local source/audit
-modules**, with all **2,161 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-27).** The current-source
+audit passes **5,488 exact endpoints** across **2,170 local source/audit
+modules**, with all **2,177 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB; A4's
 documented Hasse exceptions use 4 GiB.
 M01–M16 and A1–A2 are closed for their documented mathematical domains;
@@ -92,15 +92,21 @@ See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
 match accumulation/reversal, unique and rejected selection, and their
 composed trace report are closed. Every reached prefix is charged, including
 earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
-The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
-and compose the complete attempt.
+**A6d.2b.4 adds 38 endpoints and closes A6d.2b:** complete constructed
+component attempts now derive their actual starting contexts, points, images
+and runtime invariants. Normalization, initialization, initial getters, signed
+Frobenius, remainder and all point/selection prefixes have complete work.
+On the genuine geometric domain the result is the exact trace or an exact
+split. See [the prepared-attempt map](SCHOOF_PREPARED_ATTEMPT_WORK.md).
+The next exit is A6d.2c: full factor/sign retries, child construction and
+all abandoned parent work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
 Two remaining pure-mathematics cost rounds are subdivided in
-[six remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
+[five remaining executable substeps](SCHOOF_COUNTER_COST_GAPS.md) and
 [the ordered A6 cost rounds](SCHOOF_COEFFICIENT_WORK.md).
 See the authoritative [mathematics queue](MATHEMATICAL_GAPS.md)
 and [primitive proof map](P256_POINT_PRIMITIVES.md). Mixed parent rows,

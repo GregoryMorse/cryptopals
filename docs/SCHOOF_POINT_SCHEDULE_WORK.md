@@ -3,12 +3,12 @@
 **A6d.2b.1 closes 61 endpoints in six source/audit pairs.** Each source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 The source checkpoint is da9e9289. The combined current-source audit passes
-**5,450 exact endpoints** across **2,154 local source/audit modules**, with
-**2,161 main source pins** current and standard axioms only.
+**5,488 exact endpoints** across **2,170 local source/audit modules**, with
+**2,177 main source pins** current and standard axioms only.
 These results cover the complete straight-line arithmetic blocks and their subsequent certified query.
 Complete branching point operations are now closed in [65 endpoints](SCHOOF_POINT_BRANCH_WORK.md).
 Scalar/candidate loops are also [closed in 33 endpoints](SCHOOF_POINT_LOOP_WORK.md).
-The prepared attempt remains A6d.2b.4.
+The prepared attempt is also [closed in 38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md).
 
 ## Exact proof map
 
@@ -112,9 +112,9 @@ The slices are **arithmetic blocks delimited by guards and queries**.
 Their omitted guards/queries are not certified as whole point calls by
 this test. Separate [complete point-branch proofs](SCHOOF_POINT_BRANCH_WORK.md)
 now cover those guards, queries and wrapper/base control. Scalar/scan loops
-are also [closed](SCHOOF_POINT_LOOP_WORK.md). Preparation composition remains
-open. The full Python/C# methods remain
-unchanged.
+are also [closed](SCHOOF_POINT_LOOP_WORK.md), as is
+[preparation composition](SCHOOF_PREPARED_ATTEMPT_WORK.md). The full Python/C#
+methods remain unchanged.
 
 ## Next mathematical obligations
 
@@ -124,10 +124,11 @@ unchanged.
 2. **Closed A6d.2b.3:** [33 endpoints](SCHOOF_POINT_LOOP_WORK.md) compose
    complete scalar/candidate loops, source-order list work, exact ordered
    matches, unique/ambiguous selection and their complete trace reports.
-3. **Next A6d.2b.4:** Derive the actual prepared starting values/runtime and
-   combine Frobenius construction, point operations and the scan into one
-   complete projective-attempt budget, including abandoned attempts.
+3. **Closed A6d.2b.4:** [38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md) derive
+   actual constructed starting contracts and complete work for every reached
+   constructor/getter/Frobenius/point/scan/selection prefix.
+4. **Next A6d.2c:** compose complete factor/sign retries and every abandoned
+   parent prefix, including actual child construction and invariant bounds.
 
-The wider six counter/parameter exits remain open at their parent scope;
-their remaining work is divided into six executable substeps.
+Five counter/parameter exits remain open, beginning with A6d.2c.
 This checkpoint is deterministic arithmetic and complexity.

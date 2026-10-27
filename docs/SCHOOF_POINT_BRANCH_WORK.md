@@ -3,8 +3,8 @@
 **A6d.2b.2 closes 65 endpoints in eight source/audit pairs.** Every source
 directly compiles with zero diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoints: aab6a4e1 and 1010f834. The combined current-source audit
-passes **5,450 exact endpoints** across **2,154 local source/audit modules**,
-with **2,161 main source pins** current and standard axioms only.
+passes **5,488 exact endpoints** across **2,170 local source/audit modules**,
+with **2,177 main source pins** current and standard axioms only.
 
 The expanded symbolic query hit its 2 GiB interpreter limit; see
 [the measured failure and resolution](benchmarks/schoof-point-branch-audit-memory.json).
@@ -16,7 +16,7 @@ The reports cover the full source double, add and equality methods,
 including every reached guard, early return and split request. The full
 scalar/candidate loops and trace composition are also
 [closed in 33 endpoints](SCHOOF_POINT_LOOP_WORK.md). The complete prepared
-projective attempt remains A6d.2b.4.
+projective attempt is also [closed in 38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md).
 
 ## Exact proof map
 
@@ -161,8 +161,7 @@ elementary arithmetic model. Production Python/C# methods remain unchanged.
 Complete scalar/candidate control, manual match work and unique/ambiguous
 selection compose with these point reports.
 
-**Next is A6d.2b.4:** derive actual prepared starting points/runtime and
-compose preparation, caller remainder/setup work and the full point-loop
-reports into one complete attempt. The six wider counter/parameter exits
-remain open, with six executable substeps.
+**A6d.2b.4 is closed in [38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md).**
+The next exit is A6d.2c: compose full factor/sign retries and all abandoned
+parent work. Five counter/parameter exits remain.
 This checkpoint makes no protocol or cryptographic-distribution claim.

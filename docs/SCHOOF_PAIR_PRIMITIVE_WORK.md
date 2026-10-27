@@ -4,12 +4,13 @@
 the actual pair add/negate/subtract/scale/norm arithmetic with the generated
 norm-inverse attempt and the retained positive-unit cache. Every new source
 directly compiles without diagnostics with Lean 4.35.0-rc3 at **2048 MiB**.
-The combined audit passes **5,450 exact endpoints** across **2,154 local
-source/audit modules**, with **2,161 main source pins** current.
+The combined audit passes **5,488 exact endpoints** across **2,170 local
+source/audit modules**, with **2,177 main source pins** current.
 
-This component is deterministic arithmetic. Complete projective attempts,
-factor/sign retries, classical counter/CRT and SEA-controller cost composition
-remain later gates, followed by prime/degree and asymptotic bounds.
+This component is deterministic arithmetic. Complete projective attempts
+are now [closed](SCHOOF_PREPARED_ATTEMPT_WORK.md). Factor/sign retries,
+classical counter/CRT and SEA-controller cost composition remain open,
+followed by prime/degree and asymptotic bounds.
 
 ## Exact proof map
 
@@ -162,8 +163,10 @@ Inner inverse arithmetic reuses the separately proved and checked
 **A6d.2b.1 is now closed in 61 endpoints:** see [the source-order block map](SCHOOF_POINT_SCHEDULE_WORK.md).
 **A6d.2b.2 is also closed in 65 endpoints:** see [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
 **A6d.2b.3 is also closed in [33 endpoints](SCHOOF_POINT_LOOP_WORK.md).**
-Continue with **A6d.2b.4: complete prepared attempt**, using these generated
+**A6d.2b.4 is also closed in [38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md).**
+Continue with **A6d.2c: complete factor/sign retry**, using these generated
 primitive/cache reports and the established Frobenius construction.
-Its source-specific branches must charge arithmetic performed before a
-split, duplicated Python wrapper/base operations and C# property reads.
+Its source-specific branches must charge the repeated norm, gcd and factor
+certificates, sign-root construction and both eager child constructors.
+They must derive inherited-root bounds and each child's new cache state.
 See [the remaining counter cost map](SCHOOF_COUNTER_COST_GAPS.md).

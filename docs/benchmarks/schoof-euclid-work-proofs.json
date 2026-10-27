@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-26T22:21:12.943216+00:00",
+  "recordedAtUtc": "2026-10-26T23:57:10.780777+00:00",
   "passed": true,
   "status": "A6c.2-complete-generated-polynomial-euclid-gcd-inverse-source-and-arithmetic-work",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 5450,
-  "localDependencyModules": 2154,
+  "combinedMathematicalEndpoints": 5488,
+  "localDependencyModules": 2170,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-batches",
@@ -508,6 +508,14 @@
     {
       "name": "IntegerPolynomialWork",
       "modules": [
+        "SchoofPreparedStartContracts",
+        "SchoofPreparedAttemptWork",
+        "SchoofConstructedPointAttempt",
+        "SchoofPreparedAttemptMeaning",
+        "SchoofCompleteAttemptCorrectness",
+        "SchoofPreparedPointReads",
+        "SchoofPreparedFrobeniusFrame",
+        "SchoofPreparedTraceBody",
         "SchoofPointScalarWork",
         "SchoofPointScanWork",
         "SchoofPointTraceWork",
@@ -627,10 +635,10 @@
         "SchoofSchoolbookWork",
         "SchoofCoefficientBitBudget"
       ],
-      "theorems": 1130,
+      "theorems": 1168,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "bd75e35129a9f15f0bc5cca8eeb67da760a71a2ea6b1d092d84811c3489b4d72"
+      "querySourceSha256": "528326888d133ab9f161ba4e896c4e780eac9b359088b23c1cec1a3c4a8fd917"
     },
     {
       "name": "NumericalLll",
@@ -3200,10 +3208,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "d5be84d805368beb86e2a4f736908be56093e5522f28ea247c29c122b99ed0c8",
+    "lean/lakefile.toml": "01d4aefe88a80a1b94dbbc49d966c9471fd17df6e40a9139cfea74152a353994",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "40e4a86d4e382f7e41e9a8c2609e4d00184c3b342c736d2662a618ef63770137",
+    "scripts/check_mathematical_proofs.py": "528e5d87eb7941654e4b3aec9931c76e11b07ba948ad44e9427ea6d623851016",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3432,7 +3440,23 @@
     "lean/SchoofPointScanWork.lean": "137467f3ce46ad762d7bd947f8563fb207863b06ea1decc072fce426ee7d00a6",
     "lean/AuditSchoofPointScanWork.lean": "b58a444b00fc880fcf1e41a3e9fcf90c191951a99176d74678f7c624d63e11d8",
     "lean/SchoofPointTraceWork.lean": "930058de2cbc64dcb15870d51fedeaff46b521395564a3213c44d8358c1e5119",
-    "lean/AuditSchoofPointTraceWork.lean": "35328cb18cf66919bf25041b8c1fd620168ba52edc17d6340bed867f422cb2b0"
+    "lean/AuditSchoofPointTraceWork.lean": "35328cb18cf66919bf25041b8c1fd620168ba52edc17d6340bed867f422cb2b0",
+    "lean/SchoofPreparedPointReads.lean": "130973447f1cfaee1c43c147895e183c1fce41bac02795d5f2f8fee6fb138bc9",
+    "lean/SchoofPreparedFrobeniusFrame.lean": "e06ddd314f847d64b4f570bc344cf866e4fdca0344edff5fd7c4e0d17ddc59f1",
+    "lean/SchoofPreparedStartContracts.lean": "659d5741f04e2d41f88d2a1d235bb747914a22524afe70c721698222823871f4",
+    "lean/AuditSchoofPreparedStartContracts.lean": "7ab2c192acdbf40f604936649e2a0c5951914b8aef60613c281870db8c4ed3fe",
+    "lean/SchoofPreparedTraceBody.lean": "8bd3068555ad5690e7fc58c2f81a03e26f215d45c1f6841380c97dc0bffdba2f",
+    "lean/SchoofPreparedAttemptWork.lean": "b023d52933cc73abde8d72c33470ed73916652c74d73c8cc2f293f9039b09296",
+    "lean/AuditSchoofPreparedAttemptWork.lean": "0148d42d76df2b0aaf12354992617352cf8dcb2a775970d36f500ea1f332d49f",
+    "lean/SchoofConstructedPointAttempt.lean": "942f447a71a9dd3874d249ffb1cee69e67d780097af1527d7be3582deb9a207e",
+    "lean/AuditSchoofConstructedPointAttempt.lean": "af5e75392d85aeea4b4ec0d81c95eea0cedc3d3225f661b4a214a01f1e693956",
+    "lean/SchoofPreparedAttemptMeaning.lean": "3df5067ad571a140495da3d8440d97e53c9629ab5be8d4a0f72f7fb7d69138ac",
+    "lean/AuditSchoofPreparedAttemptMeaning.lean": "3e756316731c31fe69cfd20926f42ad412e3857576735ed92fb6e3205c5b3157",
+    "lean/SchoofCompleteAttemptCorrectness.lean": "9e08e56db447da9cce373d72e2d9cbe4597ea6e47850cb39cdfdd721f079470b",
+    "lean/AuditSchoofCompleteAttemptCorrectness.lean": "42efef06d4376eed5d21537b6e3b307311e3b3dde955d8276cfd3ce4a2f66373",
+    "lean/AuditSchoofPreparedPointReads.lean": "34b8b6790bae501cb39e235af6b8a615c45a76c16ab9348d90c53e27e2810e71",
+    "lean/AuditSchoofPreparedFrobeniusFrame.lean": "e4e8261a234110b7eca0e27df982d2c7134b4834b1f9a1035139e3769bf5395f",
+    "lean/AuditSchoofPreparedTraceBody.lean": "e6454922d7def2c8dc2ebce8c20ea009469e8458a4d89a5cf01f5d6f98549a29"
   },
   "computedSourceTrace": true,
   "sharpNonincreasingOppositeRemainderLengthPotential": true,
@@ -3495,20 +3519,20 @@
   "subsequentPairPrimitiveProofReceipt": "schoof-pair-primitive-work-proofs.json",
   "subsequentPointScheduleCostClosed": true,
   "subsequentPointScheduleProofReceipt": "schoof-point-schedule-work-proofs.json",
-  "remainingPointAttemptSubgates": [
-    "A6d.2b.4"
-  ],
+  "remainingPointAttemptSubgates": [],
   "remainingExecutableMathSubsteps": [
-    "A6d.2b.4",
     "A6d.2c",
     "A6d.2d",
     "A6d.2e",
     "A6e.1",
     "A6e.2"
   ],
-  "executableMathSubstepsRemaining": 6,
+  "executableMathSubstepsRemaining": 5,
   "subsequentPointBranchCostClosed": true,
   "subsequentPointBranchProofReceipt": "schoof-point-branch-work-proofs.json",
   "subsequentPointLoopCostClosed": true,
-  "subsequentPointLoopProofReceipt": "schoof-point-loop-work-proofs.json"
+  "subsequentPointLoopProofReceipt": "schoof-point-loop-work-proofs.json",
+  "subsequentPreparedAttemptCostClosed": true,
+  "subsequentPreparedAttemptProofReceipt": "schoof-prepared-attempt-work-proofs.json",
+  "subsequentPointAttemptParentClosed": true
 }

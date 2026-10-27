@@ -4,20 +4,16 @@
 sources compile without diagnostics on Lean 4.35.0-rc3 at **2048 MiB**.
 Source checkpoint: a50a4599.
 
-The combined current-source audit passes **5,450 exact endpoints** across
-**2,154 local source/audit modules**, with **2,161 main source pins** current
-and standard axioms only. All **50 focused receipts** are current.
+The combined current-source audit passes **5,488 exact endpoints** across
+**2,170 local source/audit modules**, with **2,177 main source pins** current
+and standard axioms only. All **51 focused receipts** are current.
 
 The complete scalar, target-add and candidate-scan reports compose the
 [point branches](SCHOOF_POINT_BRANCH_WORK.md). Every reached operation
 retains its arithmetic state, reciprocal/cubic cache, certified units and
-work, including a later split. The complete prepared attempt remains
-**A6d.2b.4**: its starting point, Frobenius projection and runtime contracts
-must still be derived from actual construction.
-
-The remainder's value and domain are proved here. Charging the caller's
-remainder computation, initial point/property reads and scan-local
-initialization belongs to that full prepared-attempt composition.
+work, including a later split. The complete prepared attempt is now
+[closed in 38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md), with its actual
+starting contracts, constructor/getter order, remainder and setup work.
 
 ## Exact proof map
 
@@ -117,12 +113,9 @@ wall-clock performance are outside the elementary mathematical work model.
 
 ## Next mathematical gap
 
-**A6d.2b.4:** derive actual prepared Context, Runtime and GoodPoint contracts
-from construction and signed Frobenius projection, then compose preparation
-with these reports into one complete attempt. Charge the caller's remainder
-computation, initial point/property reads, scan-local initialization and
-every abandoned prefix.
-After that come factor/sign retries, the classical counter, SEA controller,
-actual parameter bounds and the supported asymptotic. These are the six
-remaining executable exits in [the ordered queue](SCHOOF_COUNTER_COST_GAPS.md).
+**A6d.2b.4 is closed in [38 endpoints](SCHOOF_PREPARED_ATTEMPT_WORK.md).**
+Next is **A6d.2c**: complete factor/sign retries, child construction,
+degree/height/cache contracts and every abandoned parent prefix. Classical
+counter costs, SEA controller costs, parameter bounds and the asymptotic
+follow: five exits in [the ordered queue](SCHOOF_COUNTER_COST_GAPS.md).
 Whole Schoof/SEA bit complexity remains open.

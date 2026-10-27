@@ -2,8 +2,8 @@
 
 A6d.1b.1 and A6d.1b.2 close **96 endpoints in eight modules**, all directly
 compiled without diagnostics at **2,048 MiB**. The combined audit passes
-**5,450 exact endpoints** across **2,154 local modules**, with all
-**2,161 main source pins** current and standard axioms only. These are deterministic
+**5,488 exact endpoints** across **2,170 local modules**, with all
+**2,177 main source pins** current and standard axioms only. These are deterministic
 arithmetic results. The subsequent [Frobenius-call component](SCHOOF_FROBENIUS_WORK.md)
 closes actual call/projection composition in 47 endpoints. The parent
 preparation gate stays open for division-polynomial memoization;
@@ -167,9 +167,10 @@ The preparation components and remaining mathematical exits are:
    modulus/eager-value initialization and complete signed entry
    rejection/costs, discharging the prepared-state entry contract. See
    [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-2. **A6d.1c:** both division-polynomial recurrences, operand heights,
+2. **A6d.1c closed:** both division-polynomial recurrences, operand heights,
    polynomial degrees, manual divisions/inverses, and every memo
-   lookup/insert/hit/first evaluation over the selected indices.
+   lookup/insert/hit/first evaluation over the selected indices. See
+   [the complete weighted cost map](SCHOOF_WEIGHTED_DIVISION_WORK.md).
 3. **A6d.2:** complete curve-counter, split/retry, CRT and controller/fallback
    lifecycles, composing their proved operation counts and arithmetic costs.
 4. **A6e:** the actual auxiliary-prime search and selected-degree bounds in

@@ -1,6 +1,6 @@
 # Remaining work, in challenge order
 
-Checkpoint: 2026-10-26. This is the execution queue for the full Python/C#,
+Checkpoint: 2026-10-27. This is the execution queue for the full Python/C#,
 Lean 4.35.0-rc3, research, and `2^-128` objective. A **round** addresses one
 named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
 where feasible, and a `#print axioms` audit. An empirical fixture is evidence
@@ -144,8 +144,14 @@ See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
 match accumulation/reversal, unique and rejected selection, and their
 composed trace report are closed. Every reached prefix is charged, including
 earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
-The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
-and compose the complete attempt.
+**A6d.2b.4 adds 38 endpoints and closes A6d.2b:** complete constructed
+component attempts now derive their actual starting contexts, points, images
+and runtime invariants. Normalization, initialization, initial getters, signed
+Frobenius, remainder and all point/selection prefixes have complete work.
+On the genuine geometric domain the result is the exact trace or an exact
+split. See [the prepared-attempt map](SCHOOF_PREPARED_ATTEMPT_WORK.md).
+The next exit is A6d.2c: full factor/sign retries, child construction and
+all abandoned parent work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
@@ -244,7 +250,7 @@ missing theorem files. See [proof coverage](PROOF_COVERAGE.md).
 | 22 · 60 | Account for the capped kangaroo/BSGS table, MAC comparisons and memory/query resources; compose the conditional ideal-HMAC collision budget with the no-exhaustion mathematical route. |
 | 23 · 61 | **Mathematical subgates completed in source 2026-10-24:** finite affine selection, exact published modular/curve-point orders, complete projected-search/manual-CRT reconstruction and exact square-free helper widths/guards. See [M05's program map](FINITE_GROUP_SELECTION.md) for its audit status. Remaining: compose the actual host candidate scans and protocol adapters with these mathematical programs. |
 | 24 · 61 | Prove the complete host selection and public verification postconditions for both attacks, with finite scan bounds and Python/C# parity on independent domains as well as the official data. |
-| 25 · 62 | **Pure mathematical gate closed 2026-10-24.** Initialization, update invariants, total reduced output, representations, manual arithmetic, fresh checking, degree-eleven elementary bit work and quantitative basis quality are proved. The full 9,966-round source execution now passes bounded kernel certificates, with all 106,380 choices, exact 15,417-operation receipt, returned matrix and row-one target. The expanded mathematics gate passes 5,450 exact endpoints over 2154 local modules at 2 GiB. This is a mathematics-only closure; the mixed challenge handoff is not inferred from it. See [the proof map](LLL_BOUNDED_CERTIFICATE.md). |
+| 25 · 62 | **Pure mathematical gate closed 2026-10-24.** Initialization, update invariants, total reduced output, representations, manual arithmetic, fresh checking, degree-eleven elementary bit work and quantitative basis quality are proved. The full 9,966-round source execution now passes bounded kernel certificates, with all 106,380 choices, exact 15,417-operation receipt, returned matrix and row-one target. The expanded mathematics gate passes 5,488 exact endpoints over 2170 local modules at 2 GiB. This is a mathematics-only closure; the mixed challenge handoff is not inferred from it. See [the proof map](LLL_BOUNDED_CERTIFICATE.md). |
 | 26 · 62 | **Mathematical domains are precise and proved.** The official matrix has an unconditional exact source/row-one certificate. General first-row readout succeeds under a proved finite orthogonal separation certificate, with both signs and canonical modular output. Prefix isolation/saturation and integer axis shifts are proved. The fixed target does not satisfy the first-vector gap and does not use that premise. Remaining mixed work: compose actual host row selection, public validation and reject paths; any fresh-data recovery/failure claim must supply a justified exposure/sampling model. See [the precise domain](LLL_BOUNDED_CERTIFICATE.md). |
 | 27 · 63 | **Polynomial mathematics M07 closed 2026-10-24:** 382 audited endpoints prove the complete manual optimized square-free/DDF/EDF route, public normalization and zero/constant branches, exact irreducible multiplicities and cross-language final order, manual prime-degree/Rabin testing and the sound accepting postcondition checker. Every nonzero raw polynomial receives an exact certified result, with no randomized-splitter premise. Source GHASH byte/field packing and native host/runtime composition remain delegated; this does not automatically close the mixed parent row. See [the complete mathematical proof map](POLYNOMIAL_FACTORIZATION_LOOPS.md). |
 | 28 · 63 | Compose certified factors, authentic third-packet selection, key uniqueness for the chosen pair, final fresh forgery and a finite query/work budget in both hosts. The mathematical chosen-pair and forgery theorems already exist. |

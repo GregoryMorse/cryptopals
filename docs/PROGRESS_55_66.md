@@ -1,5 +1,34 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-27: complete constructed component attempts, 38 new endpoints
+
+Eight source/audit pairs close A6d.2b.4 and its complete A6d.2b parent.
+Computed normalization/leading inversion, initialization, initial point
+getters before Frobenius, signed Frobenius, remainder, point loops and
+scan/selection setup compose with every reached failure prefix. Actual
+contexts, stored values, canonical points/images, empty unit-cache and
+arithmetic/runtime invariants are derived. No successful initialization,
+inverse, image or attempt is supplied. On the established torsion/Frobenius
+domain, the result is the exact trace or an exact split; wrong, missing or
+ambiguous returns are excluded.
+
+All eight sources compile without diagnostics at **2048 MiB**. The combined
+gate passes **5,488 exact endpoints** over **2,170 local source/audit modules**,
+with **2,177 main pins** current and standard axioms only. All 51 focused
+receipts agree; their union has 2,280 current pins. Five configuration tests
+pass. Source checkpoints: 9c734695 and 0be150ed.
+
+Original/instrumented Python/CSharp source matches independent complete
+reports over **105 fresh attempts per language**, including real division
+polynomials, both signs, all three split stages, four splits after stored
+matches and four CSharp getter cache changes before Frobenius. Both policies
+reach Newton precision 97. Native invalid-root policies are preserved.
+
+See [the complete scope and envelopes](SCHOOF_PREPARED_ATTEMPT_WORK.md).
+Next is **A6d.2c**, full factor/sign retries and child/abandoned work. Five
+mathematical exits remain; whole Schoof/SEA bit complexity stays open.
+This checkpoint is pure mathematics.
+
 ## 2026-10-26: complete scalar/candidate loops, 33 new endpoints
 
 Four source/audit pairs close A6d.2b.3. Complete nonnegative scalar loops,

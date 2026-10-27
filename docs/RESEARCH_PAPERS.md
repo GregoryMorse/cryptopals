@@ -7,7 +7,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 5,450 exact endpoints covering eighteen closed mathematical tasks
+records 5,488 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
@@ -91,8 +91,14 @@ See [the complete point-branch map](SCHOOF_POINT_BRANCH_WORK.md).
 match accumulation/reversal, unique and rejected selection, and their
 composed trace report are closed. Every reached prefix is charged, including
 earlier matches before a split. See [the loop proof map](SCHOOF_POINT_LOOP_WORK.md).
-The next exit is A6d.2b.4: derive the actual prepared starting points/runtime
-and compose the complete attempt.
+**A6d.2b.4 adds 38 endpoints and closes A6d.2b:** complete constructed
+component attempts now derive their actual starting contexts, points, images
+and runtime invariants. Normalization, initialization, initial getters, signed
+Frobenius, remainder and all point/selection prefixes have complete work.
+On the genuine geometric domain the result is the exact trace or an exact
+split. See [the prepared-attempt map](SCHOOF_PREPARED_ATTEMPT_WORK.md).
+The next exit is A6d.2c: full factor/sign retries, child construction and
+all abandoned parent work.
 
 Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NODE_WORK.md) and
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
