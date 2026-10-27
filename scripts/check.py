@@ -45,6 +45,7 @@ def main():
     run([python(), "scripts/check_schoof_two_work.py"], env=env)
     run([python(), "scripts/check_schoof_fresh_prime_work.py"], env=env)
     run([python(), "scripts/check_schoof_counter_boundary_work.py"], env=env)
+    run([python(), "scripts/check_sea_series_arithmetic.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

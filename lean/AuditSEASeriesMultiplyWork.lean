@@ -1,0 +1,24 @@
+import SEASeriesMultiplyWork
+
+#print axioms Cryptopals.SEASeriesMultiplyWork.terms_length
+#print axioms Cryptopals.SEASeriesMultiplyWork.terms_bounds
+#print axioms Cryptopals.SEASeriesMultiplyWork.coefficient_exact
+#print axioms Cryptopals.SEASeriesMultiplyWork.row_pair_indices
+#print axioms Cryptopals.SEASeriesMultiplyWork.coefficient_pair_indices
+#print axioms Cryptopals.SEASeriesMultiplyWork.reached_term
+#print axioms Cryptopals.SEASeriesMultiplyWork.coefficient_envelope
+#print axioms Cryptopals.SEASeriesMultiplyWork.coefficient_bits
+#print axioms Cryptopals.SEASeriesMultiplyWork.partial_cell_bits
+#print axioms Cryptopals.SEASeriesMultiplyWork.coefficient_cost
+#print axioms Cryptopals.SEASeriesMultiplyWork.row_control_cost
+#print axioms Cryptopals.SEASeriesMultiplyWork.control_cost
+#print axioms Cryptopals.SEASeriesMultiplyWork.raw_length
+#print axioms Cryptopals.SEASeriesMultiplyWork.raw_bounds
+#print axioms Cryptopals.SEASeriesMultiplyWork.raw_cost
+#print axioms Cryptopals.SEASeriesMultiplyWork.values_erasure
+#print axioms Cryptopals.SEASeriesMultiplyWork.result_length
+#print axioms Cryptopals.SEASeriesMultiplyWork.result_bounds
+#print axioms Cryptopals.SEASeriesMultiplyWork.complete_cost
+#print axioms Cryptopals.SEASeriesMultiplyWork.result_coefficient
+#print axioms Cryptopals.SEASeriesMultiplyWork.integer_result
+#print axioms Cryptopals.SEASeriesMultiplyWork.modular_result

@@ -141,6 +141,10 @@ MODULES = (
     "ConcreteLll62DecisionTrace",
     "LllDecisionTables62",
     "LllTableSegments62",
+    "SEASeriesDotWork",
+    "SEASeriesReductionWork",
+    "SEASeriesMultiplyWork",
+    "SEASeriesInverseBounds",
     "PythonSquareRootPolicyWork",
     "SchoofCounterRootPolicyWork",
     "SchoofCounterSelectionWork",
@@ -811,9 +815,10 @@ def mathematics_configuration(
     assert all(set(entries[name].get("needs", [])) <= set(closure) for name in closure)
     for name in closure:
         entry = entries[name]
-        if "." in name:
+        if "." in name or "roots" in entry or "globs" in entry:
+            kind = "nested-module" if "." in name else "explicit root-module"
             assert entry.get("roots") == [] and entry.get("globs") == [name], (
-                f"Expected exact nested-module ownership for {name}"
+                f"Expected exact {kind} ownership for {name}"
             )
         else:
             assert "roots" not in entry and "globs" not in entry, (
@@ -864,6 +869,8 @@ def mathematics_batches(closure, dependencies, modules):
             "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
             "CurveCardinality": module
             in {"CurveCardinalityHasseBound", "SchoofFreshOddResidueWork"},
+            "SeriesCoefficientWork": module
+            in {"SEASeriesDotWork", "SEASeriesReductionWork"},
             # The adapter imports the established projective value programs.
             # Its inclusion in the symbolic query exceeded 2 GiB; the point
             # source group already imports it, so query it there as well.
@@ -883,6 +890,7 @@ def mathematics_batches(closure, dependencies, modules):
             "NumericalLll",
             "BinaryField",
             "CurveCardinality",
+            "SeriesCoefficientWork",
         )
     }
     for module in modules:
@@ -893,6 +901,7 @@ def mathematics_batches(closure, dependencies, modules):
                     "CurveCardinality",
                     "NumericalLll",
                     "BinaryField",
+                    "SeriesCoefficientWork",
                     "IntegerPolynomialWork",
                 )
                 if flags[module][label]
@@ -1976,6 +1985,18 @@ def main() -> None:
         "These remain "
         "pure arithmetic/group claims; native compiler/ABI, protocol and "
         "probabilistic recovery claims remain outside this scope. "
+        "A6d.2e.1a adds 71 endpoints for generated zero-skipping and "
+        "unskipped signed accumulators, every partial-sum envelope, exact "
+        "integer/composite-modulus coefficient reductions, truncated Cauchy "
+        "products and their complete derived arithmetic/control allowances. "
+        "Source row indices biject to the coefficient contributions; original "
+        "input widths, zero skips, clipped rows, normalization and retained "
+        "precision are explicit. The integer inverse-series coefficients "
+        "have a derived geometric majorant and linear-in-precision binary "
+        "height, including all partial sums. No already-computed coefficient "
+        "bound is assumed. Full binary-power, inverse-loop and denominator "
+        "division cost composition remain open, followed by eta extraction, "
+        "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
         "the computed canonical/negative pair, including coincident zero; "
         "all signed-CRT branches have the same computed LCM period and "

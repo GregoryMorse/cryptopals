@@ -1,0 +1,17 @@
+import SEASeriesReductionWork
+
+#print axioms Cryptopals.SEASeriesReductionWork.getD_bits
+#print axioms Cryptopals.SEASeriesReductionWork.integer_exact
+#print axioms Cryptopals.SEASeriesReductionWork.modular_exact
+#print axioms Cryptopals.SEASeriesReductionWork.canonical
+#print axioms Cryptopals.SEASeriesReductionWork.output_bits
+#print axioms Cryptopals.SEASeriesReductionWork.signed_remainder_bits
+#print axioms Cryptopals.SEASeriesReductionWork.shifted_remainder_bits
+#print axioms Cryptopals.SEASeriesReductionWork.complete_cost
+#print axioms Cryptopals.SEASeriesReductionWork.host_agreement
+#print axioms Cryptopals.SEASeriesReductionWork.array_erasure
+#print axioms Cryptopals.SEASeriesReductionWork.array_length
+#print axioms Cryptopals.SEASeriesReductionWork.array_cost
+#print axioms Cryptopals.SEASeriesReductionWork.array_bits
+#print axioms Cryptopals.SEASeriesReductionWork.integer_array
+#print axioms Cryptopals.SEASeriesReductionWork.modular_array

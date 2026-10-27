@@ -28,6 +28,14 @@ reference/pair component is documented in
 | 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
+**A6d.2e.1a now closes 71 series-arithmetic endpoints**: complete
+truncated products/reductions, every source partial accumulator, and
+derived geometric/linear-bit inverse-coefficient envelopes. All four
+modules compile at 2048 MiB with zero diagnostics. The native matrix
+passes 438 calls per host. See [the exact scope](SEA_SERIES_ARITHMETIC_WORK.md).
+Next **A6d.2e.1b** composes power/inverse loops; **1c** covers division
+and validation. The parent series/SEA coefficient-cost gates remain open.
+
 **A6d.1 preparation is closed.** The earlier preparation components,
 85 memo scheduling/value-bound endpoints, 94 local arithmetic endpoints,
 and **85 complete weighted memo/public-entry endpoints** now compose.

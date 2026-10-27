@@ -53,6 +53,23 @@ def test_omitted_explicit_dependency_prevents_a_focused_configuration():
         mathematics_configuration(SOURCE, ["Root"], ["Root"])
 
 
+def test_explicit_root_owner_keeps_exact_glob_weak_caps_and_needs():
+    source = SOURCE.replace("Tau.Exact", "ExactRoot")
+    selected = tomllib.loads(
+        mathematics_configuration(source, ["ExactRoot", "Root"], ["Root"])
+    )
+    assert selected["lean_lib"] == tomllib.loads(source)["lean_lib"][:2]
+    assert selected["defaultTargets"] == ["Root"]
+
+
+def test_explicit_root_cannot_expand_into_a_namespace_glob():
+    source = SOURCE.replace("Tau.Exact", "ExactRoot").replace(
+        'globs = ["ExactRoot"]', 'globs = ["ExactRoot.+"]'
+    )
+    with pytest.raises(AssertionError, match="exact explicit root-module ownership"):
+        mathematics_configuration(source, ["ExactRoot", "Root"], ["Root"])
+
+
 def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
     dependencies = {
         "Base": [],
@@ -89,6 +106,7 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
         "NumericalLll": ["Numerical"],
         "BinaryField": ["Binary"],
         "CurveCardinality": ["CurveAndCost"],
+        "SeriesCoefficientWork": [],
     }
     assert sorted(module for batch in batches.values() for module in batch) == sorted(
         modules
@@ -132,6 +150,35 @@ def test_fresh_residue_cardinality_and_cost_union_keeps_its_memory_family():
             "SchoofCounterResidueWork",
             "SchoofCounterBoundaryWork",
             "SchoofCheckedCounterWork",
+        ],
+        "SeriesCoefficientWork": [],
+    }
+
+
+def test_series_arithmetic_keeps_its_own_family_and_curve_union_priority():
+    dependencies = {
+        "Base": [],
+        "IntegerCoefficientMass": ["Base"],
+        "SEASeriesDotWork": ["IntegerCoefficientMass"],
+        "SEASeriesReductionWork": ["Base"],
+        "SEASeriesMultiplyWork": ["SEASeriesDotWork", "SEASeriesReductionWork"],
+        "SEASeriesInverseBounds": ["SEASeriesDotWork"],
+        "CurveCardinalityHasseBound": ["Base"],
+        "SeriesCurveUnion": ["CurveCardinalityHasseBound", "SEASeriesMultiplyWork"],
+    }
+    modules = list(dependencies)
+    batches = dict(mathematics_batches(modules, dependencies, modules))
+    assert batches == {
+        "SymbolicMathematics": ["Base"],
+        "IntegerPolynomialWork": ["IntegerCoefficientMass"],
+        "NumericalLll": [],
+        "BinaryField": [],
+        "CurveCardinality": ["CurveCardinalityHasseBound", "SeriesCurveUnion"],
+        "SeriesCoefficientWork": [
+            "SEASeriesDotWork",
+            "SEASeriesReductionWork",
+            "SEASeriesMultiplyWork",
+            "SEASeriesInverseBounds",
         ],
     }
 

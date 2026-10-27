@@ -76,7 +76,7 @@ theorem coefficient_bits (unit : Nat→Int) (inputBits n : Nat)
   have positive := Nat.two_pow_pos ((inputBits+1)*n)
   omega
 
-def terms (unit : Nat→Int) (n : Nat) : List (Int×Int) :=
+noncomputable def terms (unit : Nat→Int) (n : Nat) : List (Int×Int) :=
   List.ofFn (fun i : Fin n => (unit (i+1),inverseUnitCoefficient unit (n-1-i)))
 
 theorem terms_length (unit : Nat→Int) (n : Nat) : (terms unit n).length=n := List.length_ofFn
@@ -97,6 +97,7 @@ theorem terms_majorant (unit : Nat→Int) (majorant n : Nat)
       exact Nat.mul_le_mul (bounded (i+1)) (coefficient_majorant unit majorant bounded _))
   have geometric := reversed_geometric_total majorant n
   rw [← Fin.sum_univ_eq_sum_range (fun i => majorant*(majorant+1)^(n-1-i)) n] at geometric
+  dsimp only [Function.comp_apply] at *
   omega
 
 theorem terms_binary_bound (unit : Nat→Int) (inputBits n : Nat)
@@ -127,6 +128,12 @@ theorem finite_input_bounds (values : List Int) (inputBits count : Nat) (bounded
     Bounded (collectInverseArray (fun i => values.getD i 0) count) ((inputBits+1)*count+1) :=
   source_array_bounds _ inputBits count (fun i => getD_bits values inputBits i bounded)
 
-theorem source_read_indices (n i : Nat) (inside : i<n) : 1≤i+1 ∧ i+1≤n ∧ n-1-i<n := by omega
+theorem source_read_indices (n i : Nat) (inside : i<n) : 1 ≤ i+1 ∧ i+1≤n ∧ n-1-i<n := by omega
+
+theorem full_partial_bits (unit : Nat→Int) (inputBits n prefixCount : Nat)
+    (bounded : ∀ i, (unit i).natAbs.size≤ inputBits) :
+    (SEASeriesDotWork.full ((terms unit n).take prefixCount) 0).value.natAbs.size≤(inputBits+1)*n := by
+  apply SEASeriesDotWork.full_prefix_bits _ ((terms unit n).drop prefixCount) 0
+  simpa only [List.take_append_drop,Int.natAbs_zero,Nat.zero_add] using terms_binary_bound unit inputBits n bounded
 
 end Cryptopals.SEASeriesInverseBounds

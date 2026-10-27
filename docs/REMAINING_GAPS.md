@@ -24,6 +24,13 @@ native matrix passes 124 cases per route. Next are SEA controller/fallback
 coefficient work, actual prime/degree bounds and the supported asymptotic.
 See [the precise new boundary](SCHOOF_COUNTER_BOUNDARY_WORK.md).
 
+**A6d.2e.1a adds 71 series-arithmetic endpoints** for complete product/
+reduction costs and input-derived inverse/prefix envelopes. The native
+matrix passes 438 calls per host, with exact ordered arithmetic traces.
+Next is **A6d.2e.1b** power/inverse loop composition, then **1c** division/
+validation, before eta extraction, Elkies, Atkin and full controller costs.
+See [the exact series proof map](SEA_SERIES_ARITHMETIC_WORK.md).
+
 The
 [mathematical subtask and delegation map](MATHEMATICAL_GAPS.md) separates
 algebra, finite enumeration, lattices, polynomial and linear-algebra proofs
