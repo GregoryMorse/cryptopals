@@ -1,0 +1,12 @@
+import SEAElkiesMonomialWork
+
+#print axioms Cryptopals.SEAElkiesMonomialWork.core_field
+#print axioms Cryptopals.SEAElkiesMonomialWork.core_canonical
+#print axioms Cryptopals.SEAElkiesMonomialWork.core_bits
+#print axioms Cryptopals.SEAElkiesMonomialWork.core_complete_cost
+#print axioms Cryptopals.SEAElkiesMonomialWork.source_refinement
+#print axioms Cryptopals.SEAElkiesMonomialWork.source_exponents
+#print axioms Cryptopals.SEAElkiesMonomialWork.result_field
+#print axioms Cryptopals.SEAElkiesMonomialWork.result_canonical
+#print axioms Cryptopals.SEAElkiesMonomialWork.result_bits
+#print axioms Cryptopals.SEAElkiesMonomialWork.complete_cost

@@ -1,0 +1,14 @@
+import SEAElkiesPartialLayout
+
+#print axioms Cryptopals.SEAElkiesPartialLayout.row_length
+#print axioms Cryptopals.SEAElkiesPartialLayout.cells_length
+#print axioms Cryptopals.SEAElkiesPartialLayout.row_member
+#print axioms Cryptopals.SEAElkiesPartialLayout.cells_member
+#print axioms Cryptopals.SEAElkiesPartialLayout.original_bounds
+#print axioms Cryptopals.SEAElkiesPartialLayout.cell_count_bound
+#print axioms Cryptopals.SEAElkiesPartialLayout.active_count_bound
+#print axioms Cryptopals.SEAElkiesPartialLayout.row_append
+#print axioms Cryptopals.SEAElkiesPartialLayout.cells_append
+#print axioms Cryptopals.SEAElkiesPartialLayout.empty_row_preserves_index
+#print axioms Cryptopals.SEAElkiesPartialLayout.excessive_x_order
+#print axioms Cryptopals.SEAElkiesPartialLayout.excessive_y_order

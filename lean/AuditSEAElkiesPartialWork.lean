@@ -1,0 +1,14 @@
+import SEAElkiesPartialWork
+
+#print axioms Cryptopals.SEAElkiesPartialWork.initial_cost
+#print axioms Cryptopals.SEAElkiesPartialWork.finish_cost
+#print axioms Cryptopals.SEAElkiesPartialWork.complete_cost
+#print axioms Cryptopals.SEAElkiesPartialWork.result_canonical
+#print axioms Cryptopals.SEAElkiesPartialWork.result_bits
+#print axioms Cryptopals.SEAElkiesPartialWork.result_derivative
+#print axioms Cryptopals.SEAElkiesPartialWork.canonical_int_eq
+#print axioms Cryptopals.SEAElkiesPartialWork.complete_route_agreement
+#print axioms Cryptopals.SEAElkiesPartialWork.normalize_zero
+#print axioms Cryptopals.SEAElkiesPartialWork.skipped_result
+#print axioms Cryptopals.SEAElkiesPartialWork.excessive_x_result
+#print axioms Cryptopals.SEAElkiesPartialWork.excessive_y_result

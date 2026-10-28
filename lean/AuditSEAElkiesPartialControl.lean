@@ -1,0 +1,14 @@
+import SEAElkiesPartialControl
+
+#print axioms Cryptopals.SEAElkiesPartialControl.scalar_charge
+#print axioms Cryptopals.SEAElkiesPartialControl.natural_bits
+#print axioms Cryptopals.SEAElkiesPartialControl.one_bits
+#print axioms Cryptopals.SEAElkiesPartialControl.cell_cost_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.setup_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.row_terminal_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.row_loop_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.row_cost_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.outer_cost_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.rows_terminal_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.rows_loop_bound
+#print axioms Cryptopals.SEAElkiesPartialControl.complete_cost

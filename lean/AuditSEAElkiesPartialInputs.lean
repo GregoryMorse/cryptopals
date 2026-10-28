@@ -1,0 +1,7 @@
+import SEAElkiesPartialInputs
+
+#print axioms Cryptopals.SEAElkiesPartialInputs.normalized_bounds
+#print axioms Cryptopals.SEAElkiesPartialInputs.normalized_rows
+#print axioms Cryptopals.SEAElkiesPartialInputs.normalized_capacity
+#print axioms Cryptopals.SEAElkiesPartialInputs.normalized_partial_cost
+#print axioms Cryptopals.SEAElkiesPartialInputs.returned_partial_cost

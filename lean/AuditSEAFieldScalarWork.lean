@@ -1,0 +1,16 @@
+import SEAFieldScalarWork
+
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_exact
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_canonical
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_bits
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_field
+#print axioms Cryptopals.SEAFieldScalarWork.normalization_host_agreement
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_complete_cost
+#print axioms Cryptopals.SEAFieldScalarWork.normalize_budget_mono
+#print axioms Cryptopals.SEAFieldScalarWork.sum_bits
+#print axioms Cryptopals.SEAFieldScalarWork.raw_bits
+#print axioms Cryptopals.SEAFieldScalarWork.result_canonical
+#print axioms Cryptopals.SEAFieldScalarWork.result_bits
+#print axioms Cryptopals.SEAFieldScalarWork.result_field
+#print axioms Cryptopals.SEAFieldScalarWork.complete_cost
+#print axioms Cryptopals.SEAFieldScalarWork.operation_host_agreement

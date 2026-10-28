@@ -1,0 +1,15 @@
+import SEAElkiesFallingWork
+
+#print axioms Cryptopals.SEAElkiesFallingWork.product_desc_factorial
+#print axioms Cryptopals.SEAElkiesFallingWork.initial_product
+#print axioms Cryptopals.SEAElkiesFallingWork.beyond_degree_zero
+#print axioms Cryptopals.SEAElkiesFallingWork.source_factor
+#print axioms Cryptopals.SEAElkiesFallingWork.value_erasure
+#print axioms Cryptopals.SEAElkiesFallingWork.multiplications_exact
+#print axioms Cryptopals.SEAElkiesFallingWork.unit_budget_mono
+#print axioms Cryptopals.SEAElkiesFallingWork.reached_step_cost
+#print axioms Cryptopals.SEAElkiesFallingWork.run_bounds
+#print axioms Cryptopals.SEAElkiesFallingWork.compute_value
+#print axioms Cryptopals.SEAElkiesFallingWork.compute_bits
+#print axioms Cryptopals.SEAElkiesFallingWork.complete_cost
+#print axioms Cryptopals.SEAElkiesFallingWork.compute_counts

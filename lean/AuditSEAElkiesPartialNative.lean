@@ -1,0 +1,9 @@
+import SEAElkiesPartialNative
+
+#print axioms Cryptopals.SEAElkiesPartialNative.row_cursor
+#print axioms Cryptopals.SEAElkiesPartialNative.column_cursor
+#print axioms Cryptopals.SEAElkiesPartialNative.selected_parameters
+#print axioms Cryptopals.SEAElkiesPartialNative.falling_cursor
+#print axioms Cryptopals.SEAElkiesPartialNative.terminal_cursors
+#print axioms Cryptopals.SEAElkiesPartialNative.generated_domain
+#print axioms Cryptopals.SEAElkiesPartialNative.returned_domain

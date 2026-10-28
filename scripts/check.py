@@ -55,6 +55,7 @@ def main():
     run([python(), "scripts/check_sea_eta_newton_work.py"], env=env)
     run([python(), "scripts/check_sea_eta_newton_composition.py"], env=env)
     run([python(), "scripts/check_sea_eta_generator.py"], env=env)
+    run([python(), "scripts/check_sea_elkies_partials.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

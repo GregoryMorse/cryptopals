@@ -20,10 +20,11 @@ gates; they do not add challenge rows or close the full SEA cost gate.
 
 ## Current source checkpoint
 
-All **141 endpoints across twelve modules** compile directly with zero
-diagnostics at **2048 MiB** on Lean 4.35.0-rc3. The literal-source preflight
-passes for Python and CSharp; the full native comparison is in progress.
-Registered compilation and the combined freshness/axiom audit remain open.
+All **148 endpoints across thirteen modules** compile directly with zero
+diagnostics at **2048 MiB** on Lean 4.35.0-rc3. The full literal-source matrix
+passes 2,888 calls per host, including 896 genuine eta-input cases.
+Byte-stable replay, registered compilation and the combined audit are
+being checked.
 The published scope above is unchanged until those gates pass.
 
 The new contracts cover one-remainder conditional normalization, all four
@@ -36,7 +37,10 @@ orders and empty rows are covered. The polynomial identity holds for every
 order over every commutative ring, including positive characteristic.
 Actual returned eta data derives all caller dimensions and coefficient
 bounds from the original validated generator arguments; no measured output
-height or external primality certificate is supplied.
+height or external primality certificate is supplied. Native index bounds
+cover both terminal cursors, every increment and all selected falling-factor
+and exponent subtractions, including their derivation from original
+validated generator allocation bounds.
 
 | Module | Endpoints |
 | --- | ---: |
@@ -52,6 +56,7 @@ height or external primality certificate is supplied.
 | [SEAElkiesPartialSemantics](../lean/SEAElkiesPartialSemantics.lean) | 13 |
 | [SEAElkiesPartialWork](../lean/SEAElkiesPartialWork.lean) | 12 |
 | [SEAElkiesPartialInputs](../lean/SEAElkiesPartialInputs.lean) | 5 |
+| [SEAElkiesPartialNative](../lean/SEAElkiesPartialNative.lean) | 7 |
 
 The native matrix includes nonzero integer coefficients that reduce to
 zero, sparse/empty rows, orders beyond the degree, signed large inputs,

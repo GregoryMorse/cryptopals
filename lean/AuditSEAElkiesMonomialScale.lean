@@ -1,0 +1,14 @@
+import SEAElkiesMonomialScale
+
+#print axioms Cryptopals.SEAElkiesMonomialScale.value_erasure
+#print axioms Cryptopals.SEAElkiesMonomialScale.first_prefix_bits
+#print axioms Cryptopals.SEAElkiesMonomialScale.value_bits
+#print axioms Cryptopals.SEAElkiesMonomialScale.complete_cost
+#print axioms Cryptopals.SEAElkiesMonomialScale.multiplications_exact
+#print axioms Cryptopals.SEAElkiesMonomialScale.zero_coefficient
+#print axioms Cryptopals.SEAElkiesMonomialScale.x_order_too_large
+#print axioms Cryptopals.SEAElkiesMonomialScale.y_order_too_large
+#print axioms Cryptopals.SEAElkiesMonomialScale.zeroth_orders
+#print axioms Cryptopals.SEAElkiesMonomialScale.x_order_succ
+#print axioms Cryptopals.SEAElkiesMonomialScale.y_order_succ
+#print axioms Cryptopals.SEAElkiesMonomialScale.height_mono

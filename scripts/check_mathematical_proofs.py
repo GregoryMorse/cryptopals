@@ -206,6 +206,19 @@ MODULES = (
     "SEAEtaNormalizedCore",
     "SEAEtaGeneratorWork",
     "SEAEtaGeneratorResults",
+    "SEAFieldScalarWork",
+    "SEAFieldPowerWork",
+    "SEAElkiesFallingWork",
+    "SEAElkiesMonomialScale",
+    "SEAElkiesMonomialWork",
+    "SEAElkiesPartialStep",
+    "SEAElkiesPartialStream",
+    "SEAElkiesPartialLayout",
+    "SEAElkiesPartialControl",
+    "SEAElkiesPartialSemantics",
+    "SEAElkiesPartialWork",
+    "SEAElkiesPartialInputs",
+    "SEAElkiesPartialNative",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2156,6 +2169,21 @@ def main() -> None:
         "is proved, with exact host/order agreement. Native CSharp interpretation "
         "has an explicit original-input representability domain. The parent "
         "eta-generator correctness and cost gate is closed in 853 endpoints. "
+        "A6d.2e.3a adds 148 scalar-partial endpoints: the actual signed "
+        "one-remainder normalization, complete scalar square-and-multiply "
+        "including the unused final square, unreduced falling-factor prefixes, "
+        "both source monomial evaluation orders, actual sparse indices and "
+        "every accumulation/control prefix. Whole raw-integer and generic "
+        "scalar-field partials have original-input complete budgets, canonical "
+        "returns and exact host/route equality. Iterated partial semantics "
+        "holds over every commutative ring, including positive characteristic "
+        "and orders beyond the degree. Actual returned eta data derives "
+        "caller heights and dimensions from original validated parameters. "
+        "All native increments, terminal cursors and selected subtractions "
+        "fit explicit word bounds derived from original allocation inputs. "
+        "The scalar-partial gate is closed; quotient/tangent operation-body "
+        "prices, all target routes, kernel construction/validation, signed "
+        "selection and complete Elkies composition remain open. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "

@@ -35,6 +35,7 @@ MODULES = (
     "SEAElkiesPartialSemantics",
     "SEAElkiesPartialWork",
     "SEAElkiesPartialInputs",
+    "SEAElkiesPartialNative",
 )
 HOST_SOURCES = (
     "Python/Set8/number_theory.py",
