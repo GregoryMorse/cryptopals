@@ -8,8 +8,10 @@ complete Newton loops. The parent **2c.2**, actual-input composition
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit is pending.
-<!-- SEA_NEWTON_WORK_AUDIT_PENDING -->
+are registered; the combined current-source audit passes **6,868 exact
+endpoints**, retaining all preceding 6,809 names. Its **2,855 local
+source/audit modules**, **2,862 main pins** and all **69 focused receipts**
+are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |
 | --- | ---: | --- |
@@ -69,7 +71,8 @@ The raw bodies are invoked directly. Nonunit fixtures intentionally bypass
 the generator prelude so that the kernel's rejection contract is exercised;
 they do not assert that valid full-generator inputs reach a nonunit divide.
 These are mathematical refinement checks, not an actual eta-input or global
-modularity proof. Native replay is byte-stable; the receipt pins all source.
+modularity proof. Native replay is byte-stable; the [native receipt](benchmarks/sea-eta-newton-work-checks.json)
+pins all source. All 11 audit-configuration tests and owned lint/format pass.
 
 ## Remaining ordered obligations
 

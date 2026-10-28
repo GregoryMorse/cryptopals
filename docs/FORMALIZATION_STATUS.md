@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Published mathematical checkpoint (2026-10-28).** The published
-audit passed **6,809 exact endpoints** across **2,845 local source/audit
-modules**, with all **2,852 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-28).** The current-source
+audit passes **6,868 exact endpoints** across **2,855 local source/audit
+modules**, with all **2,862 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -27,7 +27,7 @@ coefficients, saved-pivot extraction prefixes and complete single-degree
 costs with linear integer height increments. All five sources compile
 cleanly at 2048 MiB; the 96-call native matrix per host checks every raw
 write and eager first failed residual. The endpoints and checker are
-registered; the combined current-source audit passes 6,713 exact endpoints
+registered; its combined checkpoint passed 6,713 exact endpoints
 with standard axioms only. See
 [the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
 The complete Newton/extraction gate remains open; the complete helper is
@@ -41,8 +41,8 @@ failure counts and paid rejecting cells. Every prefix refines triangular
 extraction; finite-polynomial recovery works over integers and composite
 rings. Actual computed basis dimensions/heights and one preparation are
 composed. The 147-call native matrix per host checks complete generated
-costs, unreduced pivots and discarded tails. The combined current-source
-audit passes 6,809 exact endpoints with standard axioms only.
+costs, unreduced pivots and discarded tails. The extraction checkpoint
+passed 6,809 exact endpoints with standard axioms only.
 See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
 Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
 inputs. The parent **2c** and complete SEA gates remain open.
@@ -54,11 +54,11 @@ exact first-failure/prefix costs, composite-ring unit acceptance, shifted
 source-order writes and complete prepared-product accumulation are proved.
 The 134-call native matrix per host checks both literal Newton bodies,
 4,219 writes, 1,378 divisions, 151 carry-one products and 76 rejections;
-raw totals reach 816 bits. The combined audit is pending.
+raw totals reach 816 bits. The combined current-source audit passes
+6,868 exact endpoints with standard axioms only.
 See [the exact kernel contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
 Next **2c.2b** composes both full Newton loops; **2c.3** instantiates actual
 eta inputs. The parent **2c.2**, **2c** and complete SEA gates remain open.
-<!-- SEA_NEWTON_WORK_AUDIT_PENDING -->
 
 
 

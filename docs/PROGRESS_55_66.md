@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: Newton source-order arithmetic and eager failure kernels
+
+**A6d.2e.2c.2a** is closed in 59 pure mathematical endpoints across five
+modules, all compiled cleanly at 2048 MiB. Literal zero-inclusive additions,
+linear input-derived stage heights, every raw prefix, eager ascending
+division, exact first-rejection/prefix costs and cross-host semantic
+agreement compose with shifted writes and full prepared-product accumulation.
+Composite rings are included. Product generation remains a caller component.
+
+The 134-call native matrix per host invokes both literal Newton bodies.
+It checks 468 stages, 1,338 products, 4,219 writes, 1,378 divisions, 151
+carry-one products, 469 zero additions and 76 inexact/nonunit rejections.
+Raw Newton totals reach 816 bits. Accumulation/division kernel costs satisfy
+original-input allowances; this is not yet a whole-loop cost claim.
+Stable replay, 11 audit-configuration tests and owned lint/format pass.
+
+The combined current-source audit passes 6,868 exact endpoints, retaining
+all preceding 6,809, with standard axioms only. It has 2,855 local modules,
+2,862 main pins and 69 current focused receipts. Source proof work was
+checkpointed before the registered build; all six delegated files are
+unchanged.
+
+Next **2c.2b** composes generated products, real stage/outer controls and
+both complete Newton loops, including integer acceptance from a valid norm
+recurrence. **2c.3** instantiates actual eta inputs and retained residuals.
+The parent Newton/extraction, whole-generator and SEA gates remain open;
+the seven coarse mathematical exits are unchanged. See
+[the exact contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
+
+
 ## 2026-10-28: complete descending eta extraction and computed preparation
 
 **A6d.2e.2c.1** is closed in 96 pure mathematical endpoints across nine

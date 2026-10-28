@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T04:49:48.799407+00:00",
+  "recordedAtUtc": "2026-10-28T06:22:52.246230+00:00",
   "passed": true,
   "status": "M13-quantitative-arithmetic-core-closed",
   "theorems": 68,
@@ -101,8 +101,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 6809,
-  "localDependencyModules": 2845,
+  "combinedMathematicalEndpoints": 6868,
+  "localDependencyModules": 2855,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -988,6 +988,11 @@
         "SEAEtaExtractionRowCorrectness",
         "SEAEtaExtractionRows",
         "SEAEtaExtractionPrepared",
+        "SEAEtaNewtonSum",
+        "SEAEtaNewtonHeights",
+        "SEAEtaNewtonDivision",
+        "SEAEtaNewtonWrite",
+        "SEAEtaNewtonProducts",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
         "SEAEtaSubstituteWork",
@@ -1017,10 +1022,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 687,
+      "theorems": 746,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "90a342c7b1f43cda16225655c79348ee110cc49d58b7917b255759a8732240fa"
+      "querySourceSha256": "6d540c0212886cece897609782d6e2078e0297209062c3edebabe2fc208f4649"
     }
   ],
   "theoremNames": [
@@ -2397,10 +2402,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "ea189449a6174610aa6ecd4dacb0ee8d6cc0fa7f92ef5dd41dd36f7f7375db15",
+    "lean/lakefile.toml": "bf6cfb60c560e0ce86044bc27e5f55503d1eb6ec8201cf0fe6fd7b4686023381",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "91ea795e88f8f1df2a647a7ac18e048be41e11fdf4fa5b7790319b7397cff533",
+    "scripts/check_mathematical_proofs.py": "661456d5a94056476dc41df0f5d640f85d0019ac742afe56794fa9fa616539ee",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4253,7 +4258,17 @@
     "lean/SEAEtaExtractionRows.lean": "e716884a500f7b200fc459471a3cf71364e421c3e3509a12435cb56f83583a46",
     "lean/AuditSEAEtaExtractionRows.lean": "3fa998f8951a19aeefb6ba9c85e96b2c7e4be1b03045e232d68b60adda1b3a2c",
     "lean/SEAEtaExtractionPrepared.lean": "3b58b8fcaf0a126b61ddf6c35fd0df1cd37c3832b58dbba3654670c8c220a08f",
-    "lean/AuditSEAEtaExtractionPrepared.lean": "8a827762591e80f6d70eac05fff793dcf6ae684084bbc50de47580deb35112be"
+    "lean/AuditSEAEtaExtractionPrepared.lean": "8a827762591e80f6d70eac05fff793dcf6ae684084bbc50de47580deb35112be",
+    "lean/SEAEtaNewtonSum.lean": "7d321b2feeb5bc9ea0daf366fa7ba337c1fa59c29f358b3fc1b65fd1724c4bec",
+    "lean/AuditSEAEtaNewtonSum.lean": "c0a24cc3ff3fcc1bffd3bcdc360e93360b352f528aa6834733aa4ea35497399d",
+    "lean/SEAEtaNewtonHeights.lean": "0d191d1f47e82c76ad197720d3cdc9470e530a879e173b925158e372c0ffe83b",
+    "lean/AuditSEAEtaNewtonHeights.lean": "9a6918e54c1b178a416161a91078ba1db9399a9d29082652050b421b1fdac13f",
+    "lean/SEAEtaNewtonDivision.lean": "cf58cd64135b0c7c9c3c46470f0bdb8f74ce974badc331c901b7e2bf0649a1e7",
+    "lean/AuditSEAEtaNewtonDivision.lean": "957e44623ff01e701ba21e998246a418f572f094bd194ab9a0eab40097af5fb0",
+    "lean/SEAEtaNewtonWrite.lean": "12676ed8ffc348b4000b50d17630ddb1d4ee08467426958def3fcb2a059aa4ee",
+    "lean/AuditSEAEtaNewtonWrite.lean": "f0ff164c2436807341c9fe73e84f029d47d44434de2cd5919a0354a4eebb3b01",
+    "lean/SEAEtaNewtonProducts.lean": "3059234ed3e8c3307110d3fbf2f5848caf28bd689c0d35f9b17705b8bf30a9a6",
+    "lean/AuditSEAEtaNewtonProducts.lean": "1c45d3e621e0e3e962485127a3f568d2d5d1061069674051d754e083698c089c"
   },
   "scope": "Quantitative pure-mathematics extension of M13. The actual extended-Euclid coefficient recurrence has opposite signs and a conserved weighted absolute value, bounding every reached coefficient and multiplication temporary by the modulus, without primality, coprimality or accepted-inverse assumptions. Its generated trace includes the terminal state and is logarithmically bounded. The quotient/product/subtract source execution returns the same gcd/coefficient and the exact projected bit-work charge. Explicit loop and normalization budgets are cubic in modulus width, with inverse-wrapper input at most the modulus; arbitrary larger inputs additionally incur their own initial normalization. The affine projection separately charges raw denominator reduction before supplying its canonical inverse input. The catalogue of actual unreduced affine inputs and partial expressions has magnitude at most 8*(p+1)^3 and bit width at most 3*fieldBits+4, for canonical coordinates and raw coefficient magnitude at most p. A conservative 22-operation catalogue charges both slope branches, the vertical addition and modular reduction, output normalization, manual Euclid and administration. The data-dependent actual-point projection feeds the signed scalar recurrence and has a bound O(scalarBits*fieldBits^3+scalarBits^2), including point negation, scalar sign handling and the final doubling. The actual published curve is transported by proved curve equality and instantiated at 128 field bits. These are defined elementary arithmetic charges, not CPU time, native allocation, bigint implementation complexity or literal compiler/ABI verification. The scalar arithmetic-core projection excludes the API point-membership checks; the curve-equation expression has a separately proved height bound. No protocol, oracle, historical noncanonical propagation or distribution claim is made.",
   "subsequentClassicalCounterBoundaryGateClosed": true,
@@ -4280,5 +4295,7 @@
   "subsequentEtaNewtonKernelFoundationClosed": true,
   "subsequentEtaNewtonKernelReceipt": "sea-eta-newton-kernel-proofs.json",
   "subsequentCompleteEtaExtractionHelperClosed": true,
-  "subsequentCompleteEtaExtractionReceipt": "sea-eta-extraction-work-proofs.json"
+  "subsequentCompleteEtaExtractionReceipt": "sea-eta-extraction-work-proofs.json",
+  "subsequentEtaNewtonArithmeticKernelsClosed": true,
+  "subsequentEtaNewtonArithmeticReceipt": "sea-eta-newton-work-proofs.json"
 }
