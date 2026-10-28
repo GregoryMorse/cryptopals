@@ -1,5 +1,30 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: complete generic quotient operations
+
+**A6d.2e.3b.2a closes 95 generic quotient-arithmetic endpoints** in ten
+modules. Constructor initialization, both actual reduction policies, signed
+constants, sums/subtraction, products, checked inverse/division and complete
+binary powers now have original-input work budgets, canonical result bounds
+and retained-cache invariants. Failed inverses and unused final squares are
+included. Exact inverse-array agreement is proved in the entire quotient
+ring, including repeated factors and zero divisors; field-root agreement is
+not substituted for polynomial equality. All ten direct/registered source
+modules and their queries pass at **2048 MiB**.
+The source-pinned native matrix passes **102 scenarios and 2,928 calls per
+host**, including **410 rejected calls**. Actual factory results and retained
+Python reciprocals agree with the compositional models and independent
+polynomial arithmetic. Inner schedule evidence is supplied by the pinned
+component receipts; mathematical work units are not native timings.
+Replay is byte-stable. The combined audit retains all 7,436 preceding names
+and passes **7,531 exact endpoints**, standard axioms only, **3,011 local
+source/audit modules**, **3,018 main pins** and **75 current focused receipts**.
+See [the quotient proof map](SEA_QUOTIENT_ARITHMETIC_WORK.md).
+Next **3b.2b** is complete sparse tangent/quotient partials, followed by
+**3b.2c** actual target-program composition. Parent target **3b**, full Elkies
+and SEA costs remain open; all five coarse mathematics gates remain.
+
+
 ## 2026-10-28: scalar inverse and tangent arithmetic
 
 **A6d.2e.3b.1 closes 73 scalar/tangent arithmetic endpoints** in seven

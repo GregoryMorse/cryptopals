@@ -4,9 +4,9 @@ The pure-mathematics **A6d.2e.3a scalar-partial gate is closed** in
 **148 endpoints across thirteen modules**. The complete Elkies gate **3**
 remains open. All new direct/registered source compilations and axiom queries
 pass at **2048 MiB** on Lean 4.35.0-rc3. The current combined audit passes
-**7,436 exact endpoints**, retaining every preceding name with standard
-axioms only, **2,991 local source/audit modules**, **2,998 main pins** and
-**74 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
+**7,531 exact endpoints**, retaining every preceding name with standard
+axioms only, **3,011 local source/audit modules**, **3,018 main pins** and
+**75 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
 
 **3b.1 also closes 73 scalar-inverse/division and literal tangent-body
 endpoints** in [seven modules](SEA_FIELD_TANGENT_WORK.md). All new proofs
@@ -14,15 +14,48 @@ and queries pass at 2048 MiB; 5,382 native calls per host agree with the
 ordered model and independent derivative reference. Quotient bodies and
 complete target composition remain **3b.2**; parent 3b stays open.
 
+**A6d.2e.3b.2a closes 95 generic quotient-arithmetic endpoints** in ten
+modules. Constructor initialization, both actual reduction policies, signed
+constants, sums/subtraction, products, checked inverse/division and complete
+binary powers now have original-input work budgets, canonical result bounds
+and retained-cache invariants. Failed inverses and unused final squares are
+included. Exact inverse-array agreement is proved in the entire quotient
+ring, including repeated factors and zero divisors; field-root agreement is
+not substituted for polynomial equality. All ten direct/registered source
+modules and their queries pass at **2048 MiB**.
+The source-pinned native matrix passes **102 scenarios and 2,928 calls per
+host**, including **410 rejected calls**. Actual factory results and retained
+Python reciprocals agree with the compositional models and independent
+polynomial arithmetic. Inner schedule evidence is supplied by the pinned
+component receipts; mathematical work units are not native timings.
+Replay is byte-stable. The combined audit retains all 7,436 preceding names
+and passes **7,531 exact endpoints**, standard axioms only, **3,011 local
+source/audit modules**, **3,018 main pins** and **75 current focused receipts**.
+See [the quotient proof map](SEA_QUOTIENT_ARITHMETIC_WORK.md).
+Next **3b.2b** is complete sparse tangent/quotient partials, followed by
+**3b.2c** actual target-program composition. Parent target **3b**, full Elkies
+and SEA costs remain open; all five coarse mathematics gates remain.
+
 ## Ordered proof exits
 
 | Subgate | Mathematical boundary | Required exit |
 | --- | --- | --- |
 | Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Tangent bodies close in 3b.1; quotient-polynomial bodies and complete partial composition remain in 3b.2. |
-| Open 3b; next 3b.2 | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
+| Open 3b; next 3b.2b | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
 | 3c | Coefficient recurrences and kernel construction | Both Weierstrass recurrences, their actual comparison, exponential coefficients, retained powers, descending kernel extraction and all rejection checks, from original precision/field inputs. |
 | 3d | Kernel validation and signed eigenvalue | Complete quotient construction, division-polynomial membership, Velu target checks, Frobenius coordinates and signed scalar scan, including point exceptions, split attempts and unsuccessful exits. Reuse existing geometric correctness. |
 | 3e | Complete Elkies attempt | Compose the actual helper's guard, root, target, kernel and validation schedules. Charge every attempted route, discarded root and prior failure; derive original-input complete bounds. Only this closes parent 3. |
+
+The ordered 3b exits are now explicit:
+
+1. **Closed 3b.2a:** generic quotient-operation bodies, initialization,
+   reciprocal invariants, inverse/division rejection and full power loops.
+2. **Next 3b.2b:** complete sparse partial evaluators over quotient values
+   and tangent pairs, including every intermediate bound, reciprocal state,
+   repeated operation and failed-division prefix.
+3. **Then 3b.2c:** instantiate classic regular/exceptional, generic quotient
+   and regular tangent target programs, including rejected candidates and
+   all repeated partial evaluations, from original validated inputs.
 
 These refine the first of the five remaining curve-order cost/parameter
 gates; they do not add challenge rows or close the full SEA cost gate.

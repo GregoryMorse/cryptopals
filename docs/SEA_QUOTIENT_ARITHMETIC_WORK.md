@@ -1,10 +1,13 @@
 # Generic quotient-adapter arithmetic
 
 This is the pure-mathematics continuation **A6d.2e.3b.2a** of
-[Elkies target construction](SEA_ELKIES_COST_WORK.md). It is in progress;
-these new modules are not yet included in the published 7,436-endpoint
-combined audit. The scalar-partial and scalar/tangent gates remain closed
-as documented in their existing receipts.
+[Elkies target construction](SEA_ELKIES_COST_WORK.md). This boundary is
+closed in **95 endpoints across ten modules**. The combined audit passes
+**7,531 exact endpoints**, standard axioms only, retaining every preceding
+name. All new source/audit/query modules pass at **2048 MiB**. There are
+**3,011 local source/audit modules**, **3,018 main pins** and **75 current
+focused receipts**. See [the proof receipt](benchmarks/sea-quotient-arithmetic-proofs.json).
+The scalar-partial and scalar/tangent gates remain closed.
 
 The new boundary is the actual generic quotient arithmetic. Python uses
 the monic quotient's schoolbook/degree-96 cached Newton dispatch. CSharp's
@@ -16,8 +19,8 @@ The ten modules cover reduction, signed convolution/product, padded
 sum, negate-then-add subtraction, constant embedding, monic construction,
 checked polynomial inverse, binary powers and inverse-then-product
 division. All ten have clean direct **2048 MiB** compilations, with
-**95 endpoints**. Registered builds and the combined audit are the
-publication gate; source compilation alone does not close this boundary.
+**95 endpoints**. Registered builds, combined freshness and axiom queries,
+all 12 audit-configuration tests and owned lint/format checks pass.
 
 | Module | Endpoints |
 | --- | ---: |
@@ -31,6 +34,13 @@ publication gate; source compilation alone does not close this boundary.
 | [Binary powers](../lean/SEAQuotientPowerWork.lean) | 13 |
 | [Division](../lean/SEAQuotientDivisionWork.lean) | 9 |
 | [Whole operation contract](../lean/SEAQuotientArithmeticWork.lean) | 8 |
+
+The universal operation contract assumes a prime field, a positive-degree
+monic modulus with canonical coefficients, and canonical operands of
+degree below that modulus. Constant arguments are arbitrary signed
+integers; power exponents are nonnegative. The constructor and preceding
+operations establish and preserve these domains. Cache correctness is
+derived from the original seed and preserved by each operation.
 
 The inverse uses the existing generated Euclidean algorithm and both
 literal final checks. All nonunit rejection work is retained. The loop
@@ -64,10 +74,19 @@ independent polynomial reference. Existing source-pinned component receipts
 check the internal arithmetic schedules. This distinction is explicit in
 the new receipt; a numerical replay is not a proof of the theorem.
 
-Before publication, finish all source modules, exact cross-language and
-independent numerical checks, registered builds, the combined freshness
-and axiom audit, then update all focused receipts and current gap maps.
-Complete sparse tangent/quotient partials and all classic, generic and
-regular target-program compositions remain the following 3b.2 tasks.
+The [native receipt](benchmarks/sea-quotient-arithmetic-checks.json) passes
+102 scenarios and 2,928 calls per host, including 410 rejected calls.
+Each host constructs 102 adapters and models 2,566 products, 1,302 power
+rounds, 1,140 inverse attempts and 9,824 Euclidean rows. Generated work is
+13,818,980,046 for Python and 13,165,973,141 for CSharp, below respective
+original-input allowances 2,916,888,356,801,652 and 1,051,037,132,438,280.
+These include constructor and failed-call costs; they use mathematical
+arithmetic/control units. Receipt bytes are stable on replay.
+The matrix covers characteristics 2/101/257, selected degrees from 1 to
+128 with explicit 63/64 and 95/96/97 boundaries, dense and repeated-factor
+inputs, positive 502-bit and negative 1001-bit constants, zero exponents,
+nonunits and post-failure reuse. The full checker now invokes this matrix.
+Complete sparse tangent/quotient partials are next **3b.2b**. All classic,
+generic and regular target-program compositions then form **3b.2c**.
 The whole target, Elkies and SEA gates remain open. This workstream makes
 no protocol or cryptographic-distribution claim.

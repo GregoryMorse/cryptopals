@@ -4,9 +4,9 @@ The pure-mathematics **A6d.2e.2d** gate is closed in **142 endpoints
 across thirteen modules**, completing parent **A6d.2e.2** (853 endpoints).
 All direct and registered compilations pass at **2048 MiB** with zero
 diagnostics on Lean 4.35.0-rc3. The combined current-source audit passes
-**7,436 exact endpoints**, retaining every preceding name with only standard
-axioms, **2,991 local source/audit modules**, **2,998 current main pins**
-and **74 current focused receipts**. See [the proof receipt](benchmarks/sea-eta-generator-proofs.json).
+**7,531 exact endpoints**, retaining every preceding name with only standard
+axioms, **3,011 local source/audit modules**, **3,018 current main pins**
+and **75 current focused receipts**. See [the proof receipt](benchmarks/sea-eta-generator-proofs.json).
 The complete SEA cost and asymptotic gates remain open.
 
 The preceding [actual-input composition](SEA_ETA_NEWTON_COMPOSITION.md)
