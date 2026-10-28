@@ -86,8 +86,8 @@ cells and 143 processed rows. There are 36 deliberate rejections and 36
 unvisited later rows. Raw arithmetic reaches 199 bits. Generated complete
 extractor work is 27,087,767 units for Python and 27,571,960 for C#, each
 below the original-input allowance 136,333,192,376,854. These are arithmetic
-model units, not wall-clock measurements. The costs include every accepted
-prefix and the actual rejected suffix of the final row.
+model units, not wall-clock measurements. The costs include every completed
+row and all work through the rejecting cell of the final row.
 
 The new checker and exact endpoints are being integrated into the standard
 application and mathematics checks. The last published combined checkpoint

@@ -28,6 +28,26 @@ reference/pair component is documented in
 | 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
+### Seven remaining mathematical gates
+
+These refine the two wider groups above. The first gate has two ordered
+subtasks after the complete extraction helper; no protocol work is required
+to proceed with these proofs.
+
+| Order | Gate | Concrete remaining exit |
+| --- | --- | --- |
+| 1 | A6d.2e.2c: Newton/extraction composition | **2c.2:** price both literal Newton loops, including every raw accumulation prefix, division and rejection; derive integer exactness and composite-ring unit handling. **2c.3:** instantiate with actual weighted sums and computed j basis, prove both recovery orders and all retained residuals. The complete extractor **2c.1** is closed. |
+| 2 | A6d.2e.2d: whole eta generator | Compose all accepted/rejected setup and generation work, trimming, reversal and metadata; derive caller domains and coefficient bounds from original inputs. |
+| 3 | A6d.2e.3: Elkies arithmetic | Derivatives, target and ODE recurrences, kernel construction/validation and signed eigenvalue selection, including exceptional branches, need complete coefficient bounds and costs. |
+| 4 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
+| 5 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
+| 6 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |
+| 7 | A6e.2: supported asymptotic | Substitute those proved parameter bounds into complete budgets. State the classical bound and deterministic SEA fallback guarantee precisely; retain any faster heuristic explicitly. |
+
+Existing correctness theorems remain in force for their stated domains.
+These are primarily missing complete cost compositions and parameter
+bounds, not permission to assume a successful run or favorable prime type.
+
 **A6d.2e.1a now closes 71 series-arithmetic endpoints**: complete
 truncated products/reductions, every source partial accumulator, and
 derived geometric/linear-bit inverse-coefficient envelopes. All four
