@@ -1,5 +1,40 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: Complete weighted eta power-sum mathematics
+
+**A6d.2e.2b closes 166 endpoints in fourteen modules**, each compiled at
+2048 MiB with zero diagnostics. Actual finite least-scale search, selected
+parameters and native domains, quotient/unit/reciprocal guards and full
+costs compose through the shared retained-power loop and every weighted
+row. Signed exponents, repeated index products, both ordinary/exceptional
+products, raw partial sums, normalization, outer controls and unused
+exceptional scalar powers are all bounded and charged. Integer row
+heights are linear in stage; modular heights stay fixed. Priced arrays
+equal the existing integral formal power-sum cells, and actual host
+matrices agree, including composite rings. Raw zeroth-row ell+1 is retained.
+
+The offline literal matrix passes 38 calls per host against independent
+logarithmic-derivative integer coefficients and modular reductions. Every
+retained array and stage agrees. Per host it covers 376 stages, 3,057
+series products, 414 binary powers, 76 inverses, 2,300 ordinary cells,
+370 exceptional cells and 478 negative exponents. Scalar powers reach
+652 bits and raw row temporaries 337 bits. One small-composite component
+stress call is explicitly outside the outer denominator prelude; the
+other 37 satisfy it. Replay is byte-stable. Eleven configuration tests
+and owned lint/format pass. The current-source audit passes 6,662 exact
+endpoints, 2,817 local source/audit modules and 2,824 main pins, standard
+axioms only. All 66 focused receipts and 2,956 distinct focused
+pins are current. Historical ownership, requirements and caps are
+preserved. Source: `6fcb1b09`.
+
+Next **A6d.2e.2c** is j-unit/basis preparation, both Newton/extraction
+orders and every residual; **2d** composes whole-generator/rejection
+work. Elkies, Atkin, controller costs, actual auxiliary-prime/degree bounds
+and supported asymptotics follow. The parent eta and complete SEA cost
+gates remain open. See [the exact proof map](SEA_ETA_POWER_SUM_WORK.md).
+The six delegated files are unchanged; the work is pure mathematics.
+
+
 ## 2026-10-27: Exact eta seed arithmetic and j-unit composition
 
 **A6d.2e.2a closes 134 endpoints in nine modules**, each compiled at

@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Previous aggregate mathematical checkpoint (2026-10-27).** The full
-audit passes **6,496 exact endpoints** across **2,541 local source/audit
-modules**, with all **2,548 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-28).** The current-source
+audit passes **6,662 exact endpoints** across **2,817 local source/audit
+modules**, with all **2,824 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -20,7 +20,7 @@ Next **A6d.2e.2c** covers both Newton/extraction routes and residuals;
 **2d** is whole-generator/rejection composition. The parent eta gate and
 complete SEA coefficient-cost gate remain open.
 
-The new aggregate audit is pending.
+The fresh aggregate axiom audit passes.
 
 **A6d.2e.2a closes 134 seed-generation endpoints** in nine modules,
 all compiled at 2048 MiB with zero diagnostics. Exact Euler stopping,

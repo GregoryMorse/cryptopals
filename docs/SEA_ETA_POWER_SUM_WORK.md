@@ -6,7 +6,15 @@ sequential powers and complete weighted matrix now have derived values,
 integer bounds and arithmetic costs. The parent eta-generator gate stays
 open for both Newton/extraction orders and whole-entry composition.
 
-<!-- SEA_POWER_SUMS_AUDIT -->
+The fresh aggregate audit passes **6,662 exact endpoints** across **2,817
+local source/audit modules**, with **2,824 main pins** current. All previous
+6,496 names and all 166 new names are retained. Only `propext`, `Quot.sound`
+and `Classical.choice` occur. All 66 focused receipts and 2,956
+distinct focused pins are current. Eleven configuration tests and owned
+Python lint/format pass; native replay is byte-stable. Every new compiler
+and the series axiom query retain 2048 MiB. Existing dependency owners,
+build requirements and historical memory exceptions are preserved.
+Source checkpoint: `6fcb1b09`.
 
 ## Exact proof map
 
