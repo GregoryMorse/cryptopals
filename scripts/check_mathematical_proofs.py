@@ -1004,28 +1004,40 @@ def mathematics_batches(closure, dependencies, modules):
 
 
 SYMBOLIC_QUERY_ENDPOINT_LIMIT = 1000
+SERIES_QUERY_ENDPOINT_LIMIT = 500
 
 
 def bounded_symbolic_batches(
-    batches, module_names, limit=SYMBOLIC_QUERY_ENDPOINT_LIMIT
+    batches,
+    module_names,
+    limit=SYMBOLIC_QUERY_ENDPOINT_LIMIT,
+    series_limit=SERIES_QUERY_ENDPOINT_LIMIT,
 ):
-    """Bound symbolic query retention while preserving whole modules and order.
+    """Bound query retention while preserving whole modules and exact order.
 
     The 3156-endpoint union exhausted 2048 MiB during axiom interpretation.
-    Smaller symbolic queries retain that cap and the exact audited name set.
-    The independently isolated arithmetic/numerical families stay unchanged.
+    The extended 1093-endpoint series/eta union also exhausted that cap.
+    Bound both families without dropping names or splitting a module. The
+    independently isolated arithmetic/numerical families stay unchanged.
     """
-    assert limit > 0
+    assert limit > 0 and series_limit > 0
+    limits = {
+        "SymbolicMathematics": (limit, "Symbolic"),
+        "SeriesCoefficientWork": (series_limit, "Series"),
+    }
     result = []
     for label, modules in batches:
-        if label != "SymbolicMathematics":
+        if label not in limits:
             result.append((label, modules))
             continue
+        endpoint_limit, family = limits[label]
         chunks, current, count = [], [], 0
         for module in modules:
             size = len(module_names[module])
-            assert size <= limit, "Symbolic module exceeds query endpoint limit"
-            if current and count + size > limit:
+            assert size <= endpoint_limit, (
+                f"{family} module exceeds query endpoint limit"
+            )
+            if current and count + size > endpoint_limit:
                 chunks.append(current)
                 current, count = [], 0
             current.append(module)
@@ -1222,6 +1234,7 @@ def main() -> None:
         "theoremNames": expected,
         "axiomDependencies": used,
         "symbolicQueryEndpointLimit": SYMBOLIC_QUERY_ENDPOINT_LIMIT,
+        "seriesQueryEndpointLimit": SERIES_QUERY_ENDPOINT_LIMIT,
         "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
         "axiomQueryBatches": query_receipts,
         "focusedConfigurationSha256": sha256(config.read_bytes()).hexdigest(),

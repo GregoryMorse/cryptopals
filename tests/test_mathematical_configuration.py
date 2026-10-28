@@ -213,3 +213,38 @@ def test_oversized_symbolic_module_cannot_silently_bypass_query_limit():
         bounded_symbolic_batches(
             [("SymbolicMathematics", ["Large"])], {"Large": list(range(1001))}
         )
+
+
+def test_series_query_partition_keeps_exact_names_order_and_other_families():
+    batches = [
+        ("SymbolicMathematics", ["S"]),
+        ("IntegerPolynomialWork", ["P"]),
+        ("SeriesCoefficientWork", ["A", "B", "C"]),
+    ]
+    names = {"S": ["s"], "P": ["p"] * 1200}
+    names.update(
+        {
+            m: [f"{m}{i}" for i in range(n)]
+            for m, n in (("A", 300), ("B", 250), ("C", 200))
+        }
+    )
+    result = bounded_symbolic_batches(batches, names)
+    assert result == [
+        ("SymbolicMathematics", ["S"]),
+        ("IntegerPolynomialWork", ["P"]),
+        ("SeriesCoefficientWork01", ["A"]),
+        ("SeriesCoefficientWork02", ["B", "C"]),
+    ]
+    assert [n for _, ms in result for m in ms for n in names[m]] == [
+        n for _, ms in batches for m in ms for n in names[m]
+    ]
+    assert all(
+        sum(len(names[m]) for m in ms) <= 500
+        for label, ms in result
+        if label.startswith("Series")
+    )
+    with pytest.raises(AssertionError, match="Series module exceeds"):
+        bounded_symbolic_batches(
+            [("SeriesCoefficientWork", ["Large"])],
+            {"Large": list(range(501))},
+        )

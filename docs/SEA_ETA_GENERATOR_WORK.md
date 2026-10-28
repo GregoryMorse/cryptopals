@@ -51,6 +51,10 @@ No published 7,073-endpoint scope included that initial WIP model.
 The first combined bounds/output file reached the 2048 MiB interpreter cap.
 Splitting bounds from returned-data proofs kept the full theorem scope and
 all final direct compilations at the same 2048 MiB cap.
+The initial 1,093-endpoint combined eta axiom query also exhausted 2048 MiB.
+The audit now uses three module-preserving queries of 496, 498 and 99
+endpoints, retaining every exact name at the same cap. A regression test
+checks name/order preservation and rejects an oversized module.
 
 ## Native interpretation
 
