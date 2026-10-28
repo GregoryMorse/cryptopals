@@ -1,0 +1,33 @@
+# Actual eta inputs and Newton/extraction composition
+
+This is the pure-mathematics **A6d.2e.2c.3** workstream. It remains open.
+The preceding complete Newton-loop checkpoint is published in
+[83 endpoints](SEA_ETA_NEWTON_LOOPS.md); the combined published audit has
+6,951 exact mathematical endpoints. This extension is not yet included.
+
+The exit is both actual eta recovery orders, original-input heights and
+complete costs, a single computed j-basis preparation, every retained
+positive residual, and the actual returned integer/composite-ring arrays.
+Norm identities must supply recurrence and extraction premises. A prior
+successful Newton execution or successful residual check is not a premise.
+Whole-generator validation, trim/reverse and metadata remain the next 2d gate.
+
+## Source checkpoint under validation
+
+| Module | Contract |
+| --- | --- |
+| `SEAEtaNewtonTotalBridge` | Source-order totals equal existing finite norm totals; retained-cell congruence, final-sum reindexing and ring maps. |
+| `SEAEtaNewtonSourceInputs` | Actual pre-Newton source rows, linear original-input heights, both layout domains and native/cache indices; complete Newton costs from those inputs. |
+| `SEAEtaNewtonHistoryBounds` | Public row-shape and height invariants for complete or rejected runs; derived uniform extraction inputs. |
+| `SEAEtaNewtonNormSource` | Actual generated weighted cells discharge the integral norm recurrence; integer and composite-unit recovery with no runtime-acceptance premise. |
+
+The first two modules compile directly with zero diagnostics at 2048 MiB:
+20 endpoints on Lean 4.35.0-rc3. The other sources are under validation.
+Remaining work includes actual extraction/return-order composition,
+polynomial-first cache coupling and tight source heights, native whole-core
+checks, registered compilation and the combined freshness/axiom audit.
+
+The source's proved `v < ell` gives `weight(j)+1 <= j` for positive j.
+That allows the extracted integer source slope `C+B+1`, where C is the
+weighted-row slope and B the computed common j-basis height. Basis
+preparation must be charged once, before either Newton order.
