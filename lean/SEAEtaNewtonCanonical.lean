@@ -92,6 +92,8 @@ theorem extraction_canonical (context : Context) (p : Nat) (mode : context.modul
   · change 0 ≤ (SEAEtaExtractionLoop.values (SEAEtaExtractionRowWork.core context input basis precision weight) weight).getD degree 0 ∧
       (SEAEtaExtractionLoop.values (SEAEtaExtractionRowWork.core context input basis precision weight) weight).getD degree 0 < (p : Int)
     rw [SEAEtaExtractionLoop.row_coefficient _ weight degree inside]
+    change 0 ≤ (SEAEtaExtractionRowWork.core context input basis precision weight).coeff (weight-degree) ∧
+      (SEAEtaExtractionRowWork.core context input basis precision weight).coeff (weight-degree) < (p : Int)
     by_cases top : weight-degree=0
     · rw [top,SEAEtaExtractionRowWork.core,SEAEtaExtractionBounds.first_coefficient_raw context _ basis precision weight (weight+1) (by omega)]
       exact incoming 0

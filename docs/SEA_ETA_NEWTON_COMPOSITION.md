@@ -23,9 +23,11 @@ Whole-generator validation, trim/reverse and metadata remain the next 2d gate.
 | `SEAEtaNewtonSourceExtraction` | Computed j basis, actual trace/norm representations, exact candidates, derived integer/composite acceptance and every retained residual. |
 | `SEAEtaNewtonPolynomialInputs` | Actual completed extraction cache, source-order access coupling, input-derived costs and tight positive-row height slope `C+B+1`. |
 | `SEAEtaNewtonCanonical` | Actual manual quotient/history canonicality, saved extraction pivots and exact integer-array equality from modular coefficient equality. |
+| `SEAEtaNewtonPolynomialSource` | Actual polynomial-cache cells, integral polynomial Newton identity, integer exactness and composite-unit recovery. |
+| `SEAEtaNewtonCoreWork` | Both guarded complete cores, one basis preparation, value-free original-parameter budgets and all accepted/rejected work. |
 
-The first five modules compile directly with zero diagnostics at 2048 MiB:
-57 endpoints on Lean 4.35.0-rc3. The other sources are under validation.
+The first seven modules compile directly with zero diagnostics at 2048 MiB:
+79 endpoints on Lean 4.35.0-rc3. The other sources are under validation.
 Remaining work includes actual extraction/return-order composition,
 polynomial-first cache coupling and tight source heights, native whole-core
 checks, registered compilation and the combined freshness/axiom audit.
