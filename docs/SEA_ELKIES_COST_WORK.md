@@ -4,16 +4,22 @@ The pure-mathematics **A6d.2e.3a scalar-partial gate is closed** in
 **148 endpoints across thirteen modules**. The complete Elkies gate **3**
 remains open. All new direct/registered source compilations and axiom queries
 pass at **2048 MiB** on Lean 4.35.0-rc3. The current combined audit passes
-**7,363 exact endpoints**, retaining every preceding name with standard
-axioms only, **2,976 local source/audit modules**, **2,983 main pins** and
-**73 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
+**7,436 exact endpoints**, retaining every preceding name with standard
+axioms only, **2,991 local source/audit modules**, **2,998 main pins** and
+**74 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
+
+**3b.1 also closes 73 scalar-inverse/division and literal tangent-body
+endpoints** in [seven modules](SEA_FIELD_TANGENT_WORK.md). All new proofs
+and queries pass at 2048 MiB; 5,382 native calls per host agree with the
+ordered model and independent derivative reference. Quotient bodies and
+complete target composition remain **3b.2**; parent 3b stays open.
 
 ## Ordered proof exits
 
 | Subgate | Mathematical boundary | Required exit |
 | --- | --- | --- |
-| Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Quotient and tangent operation-body prices are instantiated in 3b. |
-| Next 3b | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
+| Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Tangent bodies close in 3b.1; quotient-polynomial bodies and complete partial composition remain in 3b.2. |
+| Open 3b; next 3b.2 | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
 | 3c | Coefficient recurrences and kernel construction | Both Weierstrass recurrences, their actual comparison, exponential coefficients, retained powers, descending kernel extraction and all rejection checks, from original precision/field inputs. |
 | 3d | Kernel validation and signed eigenvalue | Complete quotient construction, division-polynomial membership, Velu target checks, Frobenius coordinates and signed scalar scan, including point exceptions, split attempts and unsuccessful exits. Reuse existing geometric correctness. |
 | 3e | Complete Elkies attempt | Compose the actual helper's guard, root, target, kernel and validation schedules. Charge every attempted route, discarded root and prior failure; derive original-input complete bounds. Only this closes parent 3. |
@@ -62,8 +68,8 @@ validated generator allocation bounds.
 
 The native matrix includes nonzero integer coefficients that reduce to
 zero, sparse/empty rows, orders beyond the degree, signed large inputs,
-exponent zero and both eta recovery orders. Quotient and tangent operation
-body prices and all later Elkies stages remain the ordered 3b-3e exits.
+exponent zero and both eta recovery orders. Scalar/tangent operation bodies are closed in 3b.1. Quotient-polynomial
+bodies, complete target construction and later stages remain 3b.2-3e.
 
 Prices are mathematical arithmetic/control/container units. They are not
 wall-clock measurements or a final asymptotic. Protocol execution and
@@ -98,7 +104,7 @@ native interpretation uses `Domain limit dx dy input`; take
 subtraction fits, including excessive-order terminal cursors. The actual
 validated eta entry derives that domain from its original allocation bound.
 Coordinates and coefficients are BigInteger values and need no word bound.
-Caller argument rejection, all target routes, quotient/tangent operation
+Caller argument rejection, all target routes, quotient-polynomial operation
 bodies, Weierstrass recurrences, kernel construction/validation, signed
 selection and complete Elkies composition remain the 3b-3e obligations.
 

@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: scalar inverse and tangent arithmetic
+
+**A6d.2e.3b.1 closes 73 scalar/tangent arithmetic endpoints** in seven
+modules. The signed manual inverse derives every Euclidean state and
+unreduced temporary from the original modulus, retains rejected calls and
+has a complete cubic allowance. Scalar division composes the actual inverse,
+unreduced product and conditional signed normalization. Literal tangent
+bodies pay every repeated division, manual power, zero-exponent branch and
+once-only control; all returned components have canonical bounds. Their
+algebra agrees with the formal field derivative calculus in every
+characteristic. The tangent quotient has exactly the original value-divisor
+unit domain, including composite moduli, with no extra tangent restriction.
+All seven direct/registered source modules and the 73 new endpoint queries
+pass at **2048 MiB**.
+The native replay passes **5,382 calls per host**, including 372 rejected
+calls, with all ordered base calls and 6,880 Euclidean states checked.
+An independent closed-form derivative reference agrees; complete work
+including conservative power allowances fits original-input budgets.
+Source hashes are stable during each run and the final replay is byte-stable.
+The combined audit retains all 7,363 preceding names and passes **7,436
+exact endpoints**, standard axioms only, **2,991 local
+source/audit modules**, **2,998 main pins** and **74 current
+focused receipts**. See [the scalar/tangent proof map](SEA_FIELD_TANGENT_WORK.md).
+The complete target gate **3b remains open**. Next **3b.2** covers
+quotient-polynomial bodies, sparse tangent/quotient partials and every
+actual target-program composition. All five coarse mathematics gates remain.
+
+
 ## 2026-10-28: complete scalar-partial mathematics
 
 **A6d.2e.3a closes 148 scalar-partial endpoints** in thirteen modules,

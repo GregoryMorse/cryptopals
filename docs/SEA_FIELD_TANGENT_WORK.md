@@ -3,9 +3,14 @@
 This is the pure-mathematics **A6d.2e.3b.1** component of the
 [Elkies target-construction gate](SEA_ELKIES_COST_WORK.md). Its **73 named
 theorems in seven modules** compile directly on Lean 4.35.0-rc3 at
-**2048 MiB**, with zero diagnostics. Registration and the combined audit
-are the publication gate for this checkpoint; the whole target gate 3b
-and whole Elkies gate 3 remain open.
+**2048 MiB**, with zero diagnostics. The registered build and combined
+audit pass **7,436 exact endpoints**,
+retaining all preceding names with standard axioms only. There are
+**2,991 local source/audit modules**, **2,998 main pins**
+and **74 current focused receipts**. All 12 audit-configuration tests and
+owned lint/format checks pass. Native replay is byte-stable. See the
+[proof receipt](benchmarks/sea-field-tangent-proofs.json).
+The whole target gate 3b and whole Elkies gate 3 remain open.
 
 | Module | Endpoints | Mathematical contract |
 | --- | ---: | --- |

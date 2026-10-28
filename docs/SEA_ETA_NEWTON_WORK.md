@@ -7,9 +7,9 @@ complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop en
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit passes **7,363 exact
-endpoints**, retaining all preceding 6,868 names. Its **2,976 local
-source/audit modules**, **2,983 main pins** and all **73 focused receipts**
+are registered; the combined current-source audit passes **7,436 exact
+endpoints**, retaining all preceding 6,868 names. Its **2,991 local
+source/audit modules**, **2,998 main pins** and all **74 focused receipts**
 are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |
@@ -83,6 +83,10 @@ pins all source. All 11 audit-configuration tests and owned lint/format pass.
 
 Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
 all raw/reduced scalar routes, complete original-input costs, general-ring
-iterated derivatives and actual eta caller/native bounds. Next is **3b**,
-all target-construction routes including quotient/tangent body costs.
-The complete Elkies and SEA cost gates remain open.
+iterated derivatives and actual eta caller/native bounds.
+The complete target, Elkies and SEA cost gates remain open.
+
+Scalar inverse/division and literal tangent operation bodies **3b.1** are
+now closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md). Quotient-polynomial
+bodies, complete sparse tangent/quotient partials and all target-program
+cost compositions remain the next **3b.2** boundary.

@@ -26,9 +26,9 @@ These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
 current-source axiom audit pass. The subsequent Newton-kernel extension
 retains all preceding 6,809 names
-and passes **7,363 exact endpoints** across **2,976 local source/audit
-modules**, with **2,983 matching main pins** and standard axioms only. All
-**73 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
+and passes **7,436 exact endpoints** across **2,991 local source/audit
+modules**, with **2,998 matching main pins** and standard axioms only. All
+**74 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -110,6 +110,10 @@ observed host and proof sources.
 
 Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
 all raw/reduced scalar routes, complete original-input costs, general-ring
-iterated derivatives and actual eta caller/native bounds. Next is **3b**,
-all target-construction routes including quotient/tangent body costs.
-The complete Elkies and SEA cost gates remain open.
+iterated derivatives and actual eta caller/native bounds.
+The complete target, Elkies and SEA cost gates remain open.
+
+Scalar inverse/division and literal tangent operation bodies **3b.1** are
+now closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md). Quotient-polynomial
+bodies, complete sparse tangent/quotient partials and all target-program
+cost compositions remain the next **3b.2** boundary.

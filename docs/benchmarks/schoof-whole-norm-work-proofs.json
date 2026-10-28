@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T18:52:55.619266+00:00",
+  "recordedAtUtc": "2026-10-28T20:24:49.554695+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -89,8 +89,8 @@
     }
   },
   "theorems": 80,
-  "combinedMathematicalEndpoints": 7363,
-  "localDependencyModules": 2976,
+  "combinedMathematicalEndpoints": 7436,
+  "localDependencyModules": 2991,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -1033,23 +1033,30 @@
         "SEAElkiesPartialWork",
         "SEAElkiesPartialInputs",
         "SEAElkiesPartialNative",
+        "SEAWorkResult",
+        "SEAFieldInverseWork",
+        "SEAFieldDivisionWork",
+        "SEATangentWork",
+        "SEATangentSemantics",
+        "SEAFieldTangentWork",
+        "SEAFieldTangentDomain",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
-        "SEAEtaSubstituteWork",
-        "SEASeriesUnitConstants",
-        "SEAEtaE4Schedule",
-        "SEAEtaE4Values",
-        "SEAEtaE4Work",
-        "SEAEtaJUnitWork"
+        "SEAEtaSubstituteWork"
       ],
-      "theorems": 491,
+      "theorems": 492,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "e8f271923f86668ae246a769dad46447a1a768ff1b7cb067dced0890c8aefad8"
+      "querySourceSha256": "32d81a34f1a2fbc474c23ae6ae34a83f959b1370e9d49c5998df1b00f975c814"
     },
     {
       "name": "SeriesCoefficientWork03",
       "modules": [
+        "SEASeriesUnitConstants",
+        "SEAEtaE4Schedule",
+        "SEAEtaE4Values",
+        "SEAEtaE4Work",
+        "SEAEtaJUnitWork",
         "SEAEtaJUnitSemantics",
         "SEASeriesExactDivision",
         "SEASeriesEuclidStart",
@@ -1071,10 +1078,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 254,
+      "theorems": 326,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "41553c93a1c57d36d4e4aeba57f684eebd7bb4d65f80e75921697e9ef6dfcc59"
+      "querySourceSha256": "382235bef838abe5d50e683254b1feee2a658de17c894fb0f345458136dadeb8"
     }
   ],
   "theoremNames": [
@@ -3781,10 +3788,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "76ef51afd7968a50ef468c661345e2d70e74b412af8c6f5e49e9f13ea8e542b3",
+    "lean/lakefile.toml": "aa90de04795c8b4b8f87ea4a62f4179cb0d5f40fd7abc39218b12e2ceb1df80f",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "1698fa43d5875678a32ad9e41798e2974453989924741fe2d1b8abf18b576091",
+    "scripts/check_mathematical_proofs.py": "9f6a75e73156a314aed7e478f07eca783f8b02a79ada169e499075912cfbb756",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4562,7 +4569,22 @@
     "lean/SEAElkiesPartialInputs.lean": "e94b2bcb54cc738622f57f453965d407b02e56c63eef1c7a9d9abb33bf5c46fc",
     "lean/AuditSEAElkiesPartialInputs.lean": "71c7d8892f240067ce80a440a80b5c373723cf64d7f4aecc615dabb26df233cb",
     "lean/SEAElkiesPartialNative.lean": "6a0ab71f18599d887363c64cd5a71215321d5722d52f72c501016e28dd187234",
-    "lean/AuditSEAElkiesPartialNative.lean": "5e965bcb635539fa94bec62e8311591c4375917818d08a57a4167385cd172332"
+    "lean/AuditSEAElkiesPartialNative.lean": "5e965bcb635539fa94bec62e8311591c4375917818d08a57a4167385cd172332",
+    "lean/SEAWorkResult.lean": "4cc37fa1b6dec6f6d55af4200b2c1bb6d66269d70e28194c138068e4252547f5",
+    "lean/AuditSEAWorkResult.lean": "14df00a865f0846ef4996ad0b87208fdeea44ab6ef2fd62c19c74309bcf423fc",
+    "lean/SEAFieldInverseWork.lean": "d3b3a822ec0c92c1af92d9200b50a69151feccfdd9b20de280fdb17df587a91d",
+    "lean/AuditSEAFieldInverseWork.lean": "4acc7122c364218b4fbd984bad9bb0847913a4c7dbfe2ae24f9658b83b93c1a7",
+    "lean/SEAFieldDivisionWork.lean": "f476344b0a292a8f0c5632bc2f3515ef138cb79b51b5845912b63ce454986854",
+    "lean/AuditSEAFieldDivisionWork.lean": "0b7c51eb7f41443085f5f7dafe8b350f9368d870bc6c3fdcbb9e642c9be47233",
+    "lean/SEATangentWork.lean": "b4c5d537d9fc93243d46aebc98166a103e6773bca76d151dcb602dd1b37bcb00",
+    "lean/AuditSEATangentWork.lean": "bff0e67259522619a722e446bdd1ec80edf7f650d8db170eb061be38d2914c34",
+    "lean/SEAFieldJet59.lean": "2030aad3b66fe72c9bb10e28541d9a834235afdaaf30906f3b596fe4232789b8",
+    "lean/SEATangentSemantics.lean": "d660fb9f38a250a3a7d43573a9c11d592b5185ee57aafba2ea21b90618d22991",
+    "lean/AuditSEATangentSemantics.lean": "394f6daf641ba6b56ef15b16b561238621152d3c94c6c298f4547e8098e25b5c",
+    "lean/SEAFieldTangentWork.lean": "295f48de770e386860b9c14db11b25840d8025e8c8ddf4fd295673a71ded3360",
+    "lean/AuditSEAFieldTangentWork.lean": "d621d6353ca4273abb38141e7212faf1d90b8ab0d4cfea40a915bf1e617a1e34",
+    "lean/SEAFieldTangentDomain.lean": "e28389b6ae8698d57b39db562ff748703c8ed107e6ecf96e0ae64b6def0e9fce",
+    "lean/AuditSEAFieldTangentDomain.lean": "83a1c89d9776e4330b1946701b9343e9ad45913796915d3fb23e68cb5f0536dc"
   },
   "sourceCheckpoint": "a21818a1",
   "pureMathematicsOnly": true,
@@ -4646,7 +4668,7 @@
   },
   "closedPureMathSubgate": "A6d.2c.2b",
   "closedParentConstructionSubgate": "A6d.2c.2",
-  "nextPureMathSubgate": "A6d.2e.3b complete target-construction routes",
+  "nextPureMathSubgate": "A6d.2e.3b.2 quotient-polynomial bodies and target composition",
   "remainingFactorSignMilestones": [
     "A6d.2c.3"
   ],
@@ -4714,5 +4736,7 @@
   "subsequentWholeEtaGeneratorClosed": true,
   "subsequentWholeEtaGeneratorReceipt": "sea-eta-generator-proofs.json",
   "subsequentElkiesScalarPartialsClosed": true,
-  "subsequentElkiesScalarPartialsReceipt": "sea-elkies-partial-proofs.json"
+  "subsequentElkiesScalarPartialsReceipt": "sea-elkies-partial-proofs.json",
+  "subsequentScalarTangentBodiesClosed": true,
+  "subsequentScalarTangentReceipt": "sea-field-tangent-proofs.json"
 }
