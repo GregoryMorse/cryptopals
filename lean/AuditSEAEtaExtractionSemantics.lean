@@ -1,0 +1,6 @@
+import SEAEtaExtractionSemantics
+
+#print axioms Cryptopals.SEAEtaExtractionSemantics.normalized_update
+#print axioms Cryptopals.SEAEtaExtractionSemantics.prefix_refinement
+#print axioms Cryptopals.SEAEtaExtractionSemantics.coefficient_refinement
+#print axioms Cryptopals.SEAEtaExtractionSemantics.retained_residual_refinement

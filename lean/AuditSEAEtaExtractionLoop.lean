@@ -1,0 +1,20 @@
+import SEAEtaExtractionLoop
+
+#print axioms Cryptopals.SEAEtaExtractionLoop.degree_cast
+#print axioms Cryptopals.SEAEtaExtractionLoop.source_shift
+#print axioms Cryptopals.SEAEtaExtractionLoop.degree_advance
+#print axioms Cryptopals.SEAEtaExtractionLoop.final_degree
+#print axioms Cryptopals.SEAEtaExtractionLoop.source_guard
+#print axioms Cryptopals.SEAEtaExtractionLoop.native_domain
+#print axioms Cryptopals.SEAEtaExtractionLoop.initial_residual
+#print axioms Cryptopals.SEAEtaExtractionLoop.new_pivot
+#print axioms Cryptopals.SEAEtaExtractionLoop.coeff_stable
+#print axioms Cryptopals.SEAEtaExtractionLoop.future_zero
+#print axioms Cryptopals.SEAEtaExtractionLoop.source_row_write
+#print axioms Cryptopals.SEAEtaExtractionLoop.row_length
+#print axioms Cryptopals.SEAEtaExtractionLoop.row_coefficient
+#print axioms Cryptopals.SEAEtaExtractionLoop.residual_length
+#print axioms Cryptopals.SEAEtaExtractionLoop.residual_coefficient
+#print axioms Cryptopals.SEAEtaExtractionLoop.updates_exact
+#print axioms Cryptopals.SEAEtaExtractionLoop.triangular_updates
+#print axioms Cryptopals.SEAEtaExtractionLoop.pole_cells_cleared

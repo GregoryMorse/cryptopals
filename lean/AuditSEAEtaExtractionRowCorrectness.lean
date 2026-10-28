@@ -1,0 +1,9 @@
+import SEAEtaExtractionRowCorrectness
+
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.polynomial_solution
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.recovered_coefficients
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.finite_certificate
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.accepted_integer
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.accepted_modular
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.integer_acceptance_iff
+#print axioms Cryptopals.SEAEtaExtractionRowCorrectness.modular_acceptance_iff

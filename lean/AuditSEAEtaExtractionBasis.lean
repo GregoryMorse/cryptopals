@@ -1,0 +1,11 @@
+import SEAEtaExtractionBasis
+
+#print axioms Cryptopals.SEAEtaExtractionBasis.entry
+#print axioms Cryptopals.SEAEtaExtractionBasis.allocated_row_length
+#print axioms Cryptopals.SEAEtaExtractionBasis.raw_leading_one
+#print axioms Cryptopals.SEAEtaExtractionBasis.original_input_bounds
+#print axioms Cryptopals.SEAEtaExtractionBasis.native_reads
+#print axioms Cryptopals.SEAEtaExtractionBasis.formal_unit
+#print axioms Cryptopals.SEAEtaExtractionBasis.formal_basis
+#print axioms Cryptopals.SEAEtaExtractionBasis.integer_basis
+#print axioms Cryptopals.SEAEtaExtractionBasis.modular_basis

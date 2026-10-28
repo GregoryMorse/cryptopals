@@ -1,0 +1,20 @@
+import SEAEtaExtractionRowWork
+
+#print axioms Cryptopals.SEAEtaExtractionRowWork.input_bounds
+#print axioms Cryptopals.SEAEtaExtractionRowWork.setup_cost
+#print axioms Cryptopals.SEAEtaExtractionRowWork.candidate_length
+#print axioms Cryptopals.SEAEtaExtractionRowWork.residual_length
+#print axioms Cryptopals.SEAEtaExtractionRowWork.candidate_bounds
+#print axioms Cryptopals.SEAEtaExtractionRowWork.residual_bounds
+#print axioms Cryptopals.SEAEtaExtractionRowWork.complete_cost
+#print axioms Cryptopals.SEAEtaExtractionRowWork.accepted_iff
+#print axioms Cryptopals.SEAEtaExtractionRowWork.checked_le_precision
+#print axioms Cryptopals.SEAEtaExtractionRowWork.accepted_checked
+#print axioms Cryptopals.SEAEtaExtractionRowWork.rejected_inside
+#print axioms Cryptopals.SEAEtaExtractionRowWork.rejected_checked
+#print axioms Cryptopals.SEAEtaExtractionRowWork.rejected_value
+#print axioms Cryptopals.SEAEtaExtractionRowWork.rejected_previous_zero
+#print axioms Cryptopals.SEAEtaExtractionRowWork.pole_cells_cleared
+#print axioms Cryptopals.SEAEtaExtractionRowWork.rejection_after_pole
+#print axioms Cryptopals.SEAEtaExtractionRowWork.highest_coefficient_raw
+#print axioms Cryptopals.SEAEtaExtractionRowWork.later_coefficients_canonical
