@@ -219,6 +219,13 @@ MODULES = (
     "SEAElkiesPartialWork",
     "SEAElkiesPartialInputs",
     "SEAElkiesPartialNative",
+    "SEAWorkResult",
+    "SEAFieldInverseWork",
+    "SEAFieldDivisionWork",
+    "SEATangentWork",
+    "SEATangentSemantics",
+    "SEAFieldTangentWork",
+    "SEAFieldTangentDomain",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2181,9 +2188,22 @@ def main() -> None:
         "caller heights and dimensions from original validated parameters. "
         "All native increments, terminal cursors and selected subtractions "
         "fit explicit word bounds derived from original allocation inputs. "
-        "The scalar-partial gate is closed; quotient/tangent operation-body "
-        "prices, all target routes, kernel construction/validation, signed "
-        "selection and complete Elkies composition remain open. "
+        "The scalar-partial gate is closed. A6d.2e.3b.1 adds 73 scalar "
+        "inverse/division and literal tangent-body endpoints. Every signed "
+        "manual Euclidean state and unreduced temporary is derived; both "
+        "modulus and nonunit rejection retain complete cubic inverse costs. "
+        "Once-only sequential composition retains failed work and shares "
+        "cached values without re-evaluation. All tangent bodies have "
+        "complete original-input budgets, with both actual quotient divisions "
+        "paid and zero/positive exponents separated. Their field meanings "
+        "match the existing formal derivative calculus in all characteristics. "
+        "The tangent quotient has exactly the original value-divisor unit "
+        "domain, even at composite moduli; no extra tangent restriction is "
+        "assumed. The scalar implementation instantiates every body contract. "
+        "Quotient-polynomial operation bodies and all target-program cost "
+        "compositions, kernel construction/validation, signed selection and "
+        "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
+        "open. No cryptographic distribution or protocol result is asserted. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "

@@ -1,0 +1,8 @@
+import SEAFieldTangentDomain
+
+#print axioms Cryptopals.SEAFieldTangentDomain.quotient_same_domain
+#print axioms Cryptopals.SEAFieldTangentDomain.quotient_success_iff
+#print axioms Cryptopals.SEAFieldTangentDomain.prime_quotient_domain
+#print axioms Cryptopals.SEAFieldTangentDomain.quotient_rejection
+#print axioms Cryptopals.SEAFieldTangentDomain.prime_quotient_derivative
+#print axioms Cryptopals.SEAFieldTangentDomain.prime_exponent_derivative

@@ -1,0 +1,12 @@
+import SEAFieldDivisionWork
+
+#print axioms Cryptopals.SEAFieldDivisionWork.complete_cost
+#print axioms Cryptopals.SEAFieldDivisionWork.succeeds_iff_inverse
+#print axioms Cryptopals.SEAFieldDivisionWork.success_iff
+#print axioms Cryptopals.SEAFieldDivisionWork.rejection_exact_cost
+#print axioms Cryptopals.SEAFieldDivisionWork.returned_product
+#print axioms Cryptopals.SEAFieldDivisionWork.returned_canonical
+#print axioms Cryptopals.SEAFieldDivisionWork.returned_bits
+#print axioms Cryptopals.SEAFieldDivisionWork.host_agreement
+#print axioms Cryptopals.SEAFieldDivisionWork.returned_field
+#print axioms Cryptopals.SEAFieldDivisionWork.prime_total

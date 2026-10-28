@@ -1,0 +1,12 @@
+import SEATangentSemantics
+
+#print axioms Cryptopals.SEATangentSemantics.constant_meaning
+#print axioms Cryptopals.SEATangentSemantics.componentwise_meaning
+#print axioms Cryptopals.SEATangentSemantics.add_meaning
+#print axioms Cryptopals.SEATangentSemantics.sub_meaning
+#print axioms Cryptopals.SEATangentSemantics.negative_meaning
+#print axioms Cryptopals.SEATangentSemantics.product_meaning
+#print axioms Cryptopals.SEATangentSemantics.quotient_cached_meaning
+#print axioms Cryptopals.SEATangentSemantics.cached_quotient_rule
+#print axioms Cryptopals.SEATangentSemantics.quotient_meaning
+#print axioms Cryptopals.SEATangentSemantics.exponent_meaning

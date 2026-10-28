@@ -1,0 +1,18 @@
+import SEAFieldInverseWork
+
+#print axioms Cryptopals.SEAFieldInverseWork.start_exact
+#print axioms Cryptopals.SEAFieldInverseWork.initial_valid
+#print axioms Cryptopals.SEAFieldInverseWork.all_state_bounds
+#print axioms Cryptopals.SEAFieldInverseWork.all_temporary_bounds
+#print axioms Cryptopals.SEAFieldInverseWork.complete_cost
+#print axioms Cryptopals.SEAFieldInverseWork.rejects_small_modulus
+#print axioms Cryptopals.SEAFieldInverseWork.finish_manual
+#print axioms Cryptopals.SEAFieldInverseWork.source_refinement
+#print axioms Cryptopals.SEAFieldInverseWork.host_agreement
+#print axioms Cryptopals.SEAFieldInverseWork.returned_canonical
+#print axioms Cryptopals.SEAFieldInverseWork.returned_bits
+#print axioms Cryptopals.SEAFieldInverseWork.finish_success_iff
+#print axioms Cryptopals.SEAFieldInverseWork.success_iff
+#print axioms Cryptopals.SEAFieldInverseWork.prime_success
+#print axioms Cryptopals.SEAFieldInverseWork.prime_zero_rejects
+#print axioms Cryptopals.SEAFieldInverseWork.returned_field_inverse
