@@ -1,7 +1,7 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-28).** The current-source
-audit passes **6,662 exact endpoints** across **2,817 local source/audit
+**Published mathematical checkpoint (2026-10-28).** The published
+audit passed **6,662 exact endpoints** across **2,817 local source/audit
 modules**, with all **2,824 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
@@ -19,6 +19,21 @@ See [the power-sum proof map](SEA_ETA_POWER_SUM_WORK.md).
 Next **A6d.2e.2c** covers both Newton/extraction routes and residuals;
 **2d** is whole-generator/rejection composition. The parent eta gate and
 complete SEA coefficient-cost gate remain open.
+
+
+**A6d.2e.2c kernel foundation: 51 endpoints** now prove exact floor
+carries/native domains, separate binary j-basis costs and formal
+coefficients, saved-pivot extraction prefixes and complete single-degree
+costs with linear integer height increments. All five sources compile
+cleanly at 2048 MiB; the 96-call native matrix per host checks every raw
+write and eager first failed residual. The endpoints and checker are
+registered; the combined current-source audit is pending. See
+[the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
+The complete Newton/extraction gate remains open: next is full descending
+row/outer extraction with the residual scan, then both priced Newton loops,
+then their composition with the computed eta inputs.
+<!-- SEA_NEWTON_KERNEL_AUDIT_PENDING -->
+
 
 The fresh aggregate axiom audit passes.
 

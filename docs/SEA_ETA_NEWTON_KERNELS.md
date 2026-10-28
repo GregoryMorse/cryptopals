@@ -1,0 +1,87 @@
+# Eta Newton and extraction kernels
+
+This checkpoint advances **A6d.2e.2c**, a pure-mathematics component of
+the existing SEA coefficient-cost gap. The parent Newton/extraction,
+eta-generator and SEA cost gates remain open.
+
+The preceding weighted power-sum gate is closed in
+[166 exact endpoints](SEA_ETA_POWER_SUM_WORK.md). Its combined audit has
+6,662 endpoints, retains all preceding 6,496 names, and passed with
+standard axioms only. That published aggregate does not yet include the
+new kernels described here.
+
+## Mathematical contracts
+
+| Module | Exact endpoints | Contract |
+| --- | ---: | --- |
+| `SEAEtaNewtonWeights` | 12 | The floor carry is zero or one; the literal signed subtractions are nonnegative; retained precision is positive; shifted writes and native temporaries stay in range. |
+| `SEAEtaJBasisWork` | 16 | Each degree is computed by a separate binary power, including degree zero. Complete basis setup cost, exact rounds/squares, update bounds, lengths, raw leading one, and input-derived integer/modular heights. |
+| `SEAEtaJBasisSemantics` | 4 | Every priced basis coefficient equals the coefficient of the corresponding power of the formal j unit. Identity and `ZMod` normalization preservation are discharged, including composite moduli. |
+| `SEAEtaExtractionPrefix` | 12 | Literal source-update equation with a saved incoming pivot; injective targets, untouched cells, raw product/subtraction bounds, once-per-degree integer height growth, pivot cancellation, and canonical completed zero-shift rows. |
+| `SEAEtaExtractionWork` | 7 | Complete single-degree arithmetic cost and exact updates, including unreduced products/subtractions, normalization, index/control fees and final loop test. Earlier cells and cleared pivots are proved directly. |
+
+These statements total **51 endpoints**. Verification status and exact
+source hashes will be published in the kernel proof receipt after the
+combined audit. The
+matrix heights and prices are functions of original parameters or bounded
+incoming operands; no bound on an already-computed answer is assumed.
+
+For weights `w(i) = floor(i*v/ell)`, Euclidean division gives
+
+```
+0 <= w(i) - w(j) - w(i-j) <= 1,    0 <= j <= i, ell > 0.
+```
+
+Consequently a source product retains either `P` or `P-1` cells. The
+integer extraction bound for one degree is `R+B+1` bits, where `R`
+bounds the incoming residual and `B` bounds that basis row. It does not
+multiply the height increase by the number of writes: different inner
+indices touch different residual cells.
+
+The saved pivot is essential. The first inner write clears its source
+cell; all later writes in that degree still multiply the original pivot.
+The source-step theorem states this explicitly rather than silently
+reading the cleared cell again.
+
+## Native mathematical checks
+
+Run `python scripts/check_sea_eta_newton_kernels.py`.
+
+The checker copies the original C# arithmetic methods into an isolated,
+offline project and inserts observations into the original Python methods.
+It compares every write and eager residual scan against a separate prefix
+model. Independent repeated products provide j-basis coefficients.
+
+The matrix contains **96 calls per language**: 36 basis calls and 60
+extraction calls, using integers and moduli 4, 9 and 101. It checks 88
+separate powers, 2,016 writes, 744 residual tests and 24 deliberately
+rejected cases. Raw extraction values reach 155 bits. Rejected cases also
+verify that rows after the first failure are never processed.
+
+The endpoints and component checker are registered in the standard build,
+mathematical audit and full application check command. All five source
+modules compiled cleanly at 2048 MiB, and an independent 51-name axiom
+query passed. The final combined freshness/axiom audit is pending. It will
+retain every preceding endpoint; the parent 2c gate remains open.
+
+## Remaining 2c obligations, in execution order
+
+1. Compose the degree kernel into complete descending row extraction and
+   its outer row loop. Derive residual heights from the computed basis,
+   charge copying/allocation/degree controls, and prove the eager scan's
+   complete success and first-failure work, including the rejecting cell.
+2. Implement priced source-order Newton recovery for both retained series
+   and extracted polynomials. Derive every unreduced total prefix and
+   integer division acceptance, and use unit denominators for composite
+   rings. Reindex only the final mathematical sum, preserving the actual
+   source order in intermediate states and prices.
+3. Instantiate those contracts with the computed weighted sums and j basis.
+   Prove both orders' complete costs and actual returned values, including
+   all positive retained residuals. Integrate the native matrix and exact
+   Lean endpoints into the aggregate audit before closing **2c**.
+
+After 2c, **2d** still owes whole-generator validation/rejection, trimming,
+reversal and metadata composition. Elkies, Atkin, SEA controller costs,
+auxiliary-prime/degree bounds and the supported final asymptotic remain
+the subsequent mathematical gates. Protocol execution and cryptographic
+distribution/failure accounting belong to the delegated workstream.

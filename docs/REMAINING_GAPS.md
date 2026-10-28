@@ -66,6 +66,21 @@ Next **A6d.2e.2c** covers both Newton/extraction routes and residuals;
 **2d** is whole-generator/rejection composition. The parent eta gate and
 complete SEA coefficient-cost gate remain open.
 
+
+**A6d.2e.2c kernel foundation: 51 endpoints** now prove exact floor
+carries/native domains, separate binary j-basis costs and formal
+coefficients, saved-pivot extraction prefixes and complete single-degree
+costs with linear integer height increments. All five sources compile
+cleanly at 2048 MiB; the 96-call native matrix per host checks every raw
+write and eager first failed residual. The endpoints and checker are
+registered; the combined current-source audit is pending. See
+[the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
+The complete Newton/extraction gate remains open: next is full descending
+row/outer extraction with the residual scan, then both priced Newton loops,
+then their composition with the computed eta inputs.
+<!-- SEA_NEWTON_KERNEL_AUDIT_PENDING -->
+
+
 The
 [mathematical subtask and delegation map](MATHEMATICAL_GAPS.md) separates
 algebra, finite enumeration, lattices, polynomial and linear-algebra proofs

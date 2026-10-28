@@ -155,6 +155,11 @@ MODULES = (
     "SEAEtaPowerSumsBounds",
     "SEAEtaPowerSumsWork",
     "SEAEtaPowerSumsSemantics",
+    "SEAEtaNewtonWeights",
+    "SEAEtaJBasisWork",
+    "SEAEtaJBasisSemantics",
+    "SEAEtaExtractionPrefix",
+    "SEAEtaExtractionWork",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2058,7 +2063,13 @@ def main() -> None:
         "all reached heights and costs, accepts its actual raw-one inverse "
         "guard, agrees with formal quotient coefficients and returns identical "
         "canonical host arrays, including composite moduli. No computed output "
-        "height is supplied. A6d.2e.2b adds 166 endpoints for the actual "
+        "height is supplied. A6d.2e.2c adds 51 kernel endpoints: exact floor "
+        "carries and native index safety, separately priced binary j-basis "
+        "powers and formal coefficients over integer/composite rings, and "
+        "saved-pivot extraction prefixes with complete single-degree costs "
+        "and linear integer height increments. Complete outer extraction, "
+        "both Newton recurrences and actual-input composition remain open. "
+        "A6d.2e.2b adds 166 endpoints for the actual "
         "least-multiplier search and its complete paid guards, selected "
         "parameters, weights and native index/exponent domains. Euler "
         "quotient, unit, retained prefix and reciprocal guards, coefficients "

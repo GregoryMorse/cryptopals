@@ -1,0 +1,6 @@
+import SEAEtaJBasisSemantics
+
+#print axioms Cryptopals.SEAEtaJBasisSemantics.formal_coefficient
+#print axioms Cryptopals.SEAEtaJBasisSemantics.integer_coefficient
+#print axioms Cryptopals.SEAEtaJBasisSemantics.modular_coefficient
+#print axioms Cryptopals.SEAEtaJBasisSemantics.matrix_coefficient

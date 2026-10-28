@@ -1,0 +1,14 @@
+import SEAEtaNewtonWeights
+
+#print axioms Cryptopals.SEAEtaNewtonWeights.split_product
+#print axioms Cryptopals.SEAEtaNewtonWeights.floor_carry
+#print axioms Cryptopals.SEAEtaNewtonWeights.carry_le_one
+#print axioms Cryptopals.SEAEtaNewtonWeights.carry_cases
+#print axioms Cryptopals.SEAEtaNewtonWeights.signed_shift
+#print axioms Cryptopals.SEAEtaNewtonWeights.first_subtraction
+#print axioms Cryptopals.SEAEtaNewtonWeights.remainder_identity
+#print axioms Cryptopals.SEAEtaNewtonWeights.carry_from_remainders
+#print axioms Cryptopals.SEAEtaNewtonWeights.retained_positive
+#print axioms Cryptopals.SEAEtaNewtonWeights.shifted_write
+#print axioms Cryptopals.SEAEtaNewtonWeights.previous_stage
+#print axioms Cryptopals.SEAEtaNewtonWeights.native_shift_domain
