@@ -85,7 +85,7 @@ allocation latency are outside the arithmetic model.
 ## Native evidence and independent mathematics
 
 The [offline checker](../scripts/check_sea_eta_power_sums.py) passes **38
-complete pre-Newton calls per language**. All selected parameters,
+calls to the complete weighted power-sum phase per language**. All selected parameters,
 component arrays, retained stage arrays and matrix rows agree. Ordered
 component-call inputs, signed guards, reads, raw products, partial sums
 and reductions match the generated reports and original-input budgets.
@@ -111,7 +111,11 @@ Inner report accumulators are checked without storing quadratic traces.
 
 ## Next mathematical exits
 
-Next **A6d.2e.2c** covers both Newton/extraction routes and every residual;
+This boundary ends before j-unit and basis preparation. The j-unit core
+was proved in 2a; composing it with the separately computed binary power
+for every basis degree belongs to the following exit.
+
+Next **A6d.2e.2c** covers that basis preparation, both Newton/extraction routes and every residual;
 **2d** composes the complete generator and accepted/rejected entry work.
 Elkies, Atkin, full controller costs, auxiliary-prime/degree bounds and
 supported asymptotics follow in [the ordered map](SCHOOF_COUNTER_COST_GAPS.md).
