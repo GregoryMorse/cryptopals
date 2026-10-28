@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Published mathematical checkpoint (2026-10-28).** The published
-audit passed **6,662 exact endpoints** across **2,817 local source/audit
-modules**, with all **2,824 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-28).** The current-source
+audit passes **6,713 exact endpoints** across **2,827 local source/audit
+modules**, with all **2,834 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -27,12 +27,12 @@ coefficients, saved-pivot extraction prefixes and complete single-degree
 costs with linear integer height increments. All five sources compile
 cleanly at 2048 MiB; the 96-call native matrix per host checks every raw
 write and eager first failed residual. The endpoints and checker are
-registered; the combined current-source audit is pending. See
+registered; the combined current-source audit passes 6,713 exact endpoints
+with standard axioms only. See
 [the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
 The complete Newton/extraction gate remains open: next is full descending
 row/outer extraction with the residual scan, then both priced Newton loops,
 then their composition with the computed eta inputs.
-<!-- SEA_NEWTON_KERNEL_AUDIT_PENDING -->
 
 
 The fresh aggregate axiom audit passes.

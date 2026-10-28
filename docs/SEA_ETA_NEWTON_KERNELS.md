@@ -5,10 +5,9 @@ the existing SEA coefficient-cost gap. The parent Newton/extraction,
 eta-generator and SEA cost gates remain open.
 
 The preceding weighted power-sum gate is closed in
-[166 exact endpoints](SEA_ETA_POWER_SUM_WORK.md). Its combined audit has
-6,662 endpoints, retains all preceding 6,496 names, and passed with
-standard axioms only. That published aggregate does not yet include the
-new kernels described here.
+[166 exact endpoints](SEA_ETA_POWER_SUM_WORK.md). The combined current-source audit now has
+6,713 endpoints, retains all preceding 6,662 names, and passes with
+standard axioms only. It includes every kernel described here.
 
 ## Mathematical contracts
 
@@ -21,8 +20,7 @@ new kernels described here.
 | `SEAEtaExtractionWork` | 7 | Complete single-degree arithmetic cost and exact updates, including unreduced products/subtractions, normalization, index/control fees and final loop test. Earlier cells and cleared pivots are proved directly. |
 
 These statements total **51 endpoints**. Verification status and exact
-source hashes will be published in the kernel proof receipt after the
-combined audit. The
+source hashes are recorded in [the exact proof receipt](benchmarks/sea-eta-newton-kernel-proofs.json). The
 matrix heights and prices are functions of original parameters or bounded
 incoming operands; no bound on an already-computed answer is assumed.
 
@@ -61,8 +59,9 @@ verify that rows after the first failure are never processed.
 The endpoints and component checker are registered in the standard build,
 mathematical audit and full application check command. All five source
 modules compiled cleanly at 2048 MiB, and an independent 51-name axiom
-query passed. The final combined freshness/axiom audit is pending. It will
-retain every preceding endpoint; the parent 2c gate remains open.
+query passed. The combined freshness/axiom audit passes 6,713 exact
+endpoints across 2,827 local source/audit modules with 2,834 matching main
+pins. All 67 focused receipts are current. The parent 2c gate remains open.
 
 ## Remaining 2c obligations, in execution order
 

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T00:37:30.828070+00:00",
+  "recordedAtUtc": "2026-10-28T02:18:29.514344+00:00",
   "passed": true,
   "status": "M12-mathematical-endpoint-closed",
   "theorems": 55,
@@ -61,8 +61,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 6662,
-  "localDependencyModules": 2817,
+  "combinedMathematicalEndpoints": 6713,
+  "localDependencyModules": 2827,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -934,6 +934,11 @@
         "SEAEtaPowerSumsBounds",
         "SEAEtaPowerSumsWork",
         "SEAEtaPowerSumsSemantics",
+        "SEAEtaNewtonWeights",
+        "SEAEtaJBasisWork",
+        "SEAEtaJBasisSemantics",
+        "SEAEtaExtractionPrefix",
+        "SEAEtaExtractionWork",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
         "SEAEtaSubstituteWork",
@@ -963,10 +968,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 540,
+      "theorems": 591,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "b16603e0d5c8a76185199236d435f0e9e2c278a85fe9e8eed38d4dd967f202d0"
+      "querySourceSha256": "6e2805b719579db40b56485d46b5a459d87dd93651d3ebf5aeaff173cd4ed3b9"
     }
   ],
   "theoremNames": [
@@ -2226,10 +2231,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "167a7772585ca804f143454611258690b7a1bdf2fdb723e35fa9034b7a58455c",
+    "lean/lakefile.toml": "e093016ef373f444eca60fbee191140f91c3804a3d0b0b25cf654c3f2c8ec216",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "c53e06a373bfd29c18a7290e7e6492c68bc2d80e797182f0b53d9da0c457a2cd",
+    "scripts/check_mathematical_proofs.py": "590e9f00913d4dbad277d967850b831c898761f5de84f4e9b10316e234b2587d",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4090,7 +4095,17 @@
     "lean/SEAEtaPowerSumsWork.lean": "8d6bc8a3432302de2cbd44e73c90e0d93cddca8d47505592e3163590bea867ab",
     "lean/AuditSEAEtaPowerSumsWork.lean": "140af89b1b39370a5b8f576c5439ecd0bf6444c68a0d74e5b8675f63d07b992f",
     "lean/SEAEtaPowerSumsSemantics.lean": "199dbbf5753c6f4b468b51271235875396ef686aee22b7e3aa351b57cd163c9b",
-    "lean/AuditSEAEtaPowerSumsSemantics.lean": "acd96b14d6ae6ad717fa0f68736ab19737515c575f53818625780e27a640b480"
+    "lean/AuditSEAEtaPowerSumsSemantics.lean": "acd96b14d6ae6ad717fa0f68736ab19737515c575f53818625780e27a640b480",
+    "lean/SEAEtaNewtonWeights.lean": "337647f98af18d75b1c0526f9371c261226fc41b2d9b43832c69a988e470f222",
+    "lean/AuditSEAEtaNewtonWeights.lean": "8076a144938d28598c2a962299751388885cd2ec32d38b7534500ba85563a8f3",
+    "lean/SEAEtaJBasisWork.lean": "358ab0459311411e53cfd246d4c2152f5030321e1c7426fe05e305b4bf2d30ba",
+    "lean/AuditSEAEtaJBasisWork.lean": "984930dfdb99491e9ffb40f275f39ced8959ae92fe11aab9423232f16a0290ce",
+    "lean/SEAEtaJBasisSemantics.lean": "986facf275921d7cbca10b7675a6eee031aa3dc06d831fa275d5e0e710461b52",
+    "lean/AuditSEAEtaJBasisSemantics.lean": "bf00646928c43c167197da614deda85faa61bd9d31655cd36fb79b114ea490b9",
+    "lean/SEAEtaExtractionPrefix.lean": "b5669ae769ce6ddf132f359aa8372dd8f4fd3613909701392490bd5e63f18322",
+    "lean/AuditSEAEtaExtractionPrefix.lean": "33424c38b238803bfbe67d4e20d3c0ce522186c0276b5ec319abd1ceb36bd7e4",
+    "lean/SEAEtaExtractionWork.lean": "dd24a9608df4c912fc80e719d7e25234c404fb3ed7e66b624061fa0ac76a09f0",
+    "lean/AuditSEAEtaExtractionWork.lean": "62f63264991043a70fc1495a878ffdb8527b04fb8d247100183886036163ad0e"
   },
   "scope": "Complete deterministic mathematical bridge from literal signed Python masks and unsigned C# word wrapping/borrow tests/widened addition, through ordered carry loops and shift/mask split and indexed shift/sum join, to the existing four-word subtraction chain and its exact noncanonical interval. The generic word-pair walk covers empty and arbitrary-length inputs, records every flag and supplies it to the next step, with telescoping addition/subtraction identities and bounded flags. The specific two-stage four-word program performs exactly eight word visits. Computed prime words, both source variants and both selector routes agree. Signed infinite-two-complement masking is proved equal to Euclidean remainder for every integer, including negative words. For canonical operands below the published P-256 prime, all three output branches, equal operands and the exact threshold are proved; the output fits 256 bits and has the correct field residue. No successful trace or arithmetic certificate is supplied. Native compiler, ABI and guard execution, historical binary provenance, affected point formulas, observation classification, adaptive recovery and operational failure budgets remain delegated.",
   "subsequentClassicalCounterBoundaryGateClosed": true,
@@ -4113,5 +4128,7 @@
   "subsequentEtaSeedGateClosed": true,
   "subsequentEtaSeedReceipt": "sea-eta-seed-work-proofs.json",
   "subsequentEtaPowerSumGateClosed": true,
-  "subsequentEtaPowerSumReceipt": "sea-eta-power-sum-work-proofs.json"
+  "subsequentEtaPowerSumReceipt": "sea-eta-power-sum-work-proofs.json",
+  "subsequentEtaNewtonKernelFoundationClosed": true,
+  "subsequentEtaNewtonKernelReceipt": "sea-eta-newton-kernel-proofs.json"
 }

@@ -1,5 +1,28 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: Newton carry, j-basis and saved-pivot extraction kernels
+
+The 51-endpoint foundation of **A6d.2e.2c** is verified and registered.
+All five sources compile cleanly at 2048 MiB. Exact floor carries and
+native indices, separate binary j-basis costs/counts/heights and formal
+coefficients, saved incoming pivots, injective updates and complete
+single-degree costs are proved. Integer residual heights increase once
+per degree. Composite coefficient rings are included.
+
+The 96-call native matrix per host checks 88 separate powers, 2,016 raw
+writes, 744 residual tests and 24 deliberate rejections, reaching 155-bit
+raw values. Stable replay, 11 configuration tests and owned lint/format
+pass. The combined audit passes 6,713 exact endpoints and retains all
+preceding 6,662 names, with standard axioms only; 2,827 local modules,
+2,834 main pins and all 67 focused receipts are current.
+
+The parent 2c gate stays open. Next: complete descending extraction and
+eager residual scans, both priced Newton loops, then composition with the
+computed eta inputs. Subsequent mathematical gates are unchanged.
+See [the exact scope and ordered exits](SEA_ETA_NEWTON_KERNELS.md).
+All work is pure mathematics; the six delegated paths are unchanged.
+
+
 ## 2026-10-28: Complete weighted eta power-sum mathematics
 
 **A6d.2e.2b closes 166 endpoints in fourteen modules**, each compiled at
