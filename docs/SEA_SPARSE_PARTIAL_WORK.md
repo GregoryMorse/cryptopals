@@ -11,11 +11,12 @@ loops, actual power/product/embedding order, immediate accumulation,
 host-specific loop guards and every reciprocal-cache update. No division
 occurs in a partial; the whole evaluator must be proved to return.
 
-`SEAStateResult` supplies once-only stateful composition, including failed
-work and retained state. It compiles cleanly at 2048 MiB. The source-order
-monomial core also compiles cleanly at 2048 MiB. The remaining sources
-cover whole streams, full formal-derivative semantics, quotient and
-tangent instances, and public-input composition; these remain under review.
+Six modules now compile cleanly at 2048 MiB: `SEAStateResult`, the
+source-order monomial core, whole sparse streams, general formal-derivative
+semantics, the quotient instance and the whole quotient API. The remaining
+tangent-instance, whole tangent API and public-input composition sources
+remain under review. The native preflight passes three scenarios and 75
+ordered arithmetic calls per host; the full matrix is not yet published.
 
 The algebraic target is the iterated mixed formal derivative over any
 commutative ring. The quotient instance is interpreted inside its entire

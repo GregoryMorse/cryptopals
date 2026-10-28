@@ -9,6 +9,7 @@ representatives turn it into exact cross-language array agreement. -/
 namespace Cryptopals.SEAQuotientPartialWork
 
 open Polynomial SchoofModularProductWork SchoofCanonicalCoefficients SEAQuotientPartialInstance
+open SchoofIntBridge SchoofFixedCanonicalArrays
 
 noncomputable def compute (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (initial : List Int)
     (x y : List Int) (dx dy : Nat) (input : List (List Int)) : SEAStateResult.Action (List Int) Cache :=
@@ -61,7 +62,7 @@ theorem canonical_decode_injective (p : Nat) [Fact (Nat.Prime p)] (initial first
   change denote p first % denote p (initial++[1])=denote p second % denote p (initial++[1]) at remainders
   rw [SchoofReferencePowerWork.small_fixed p initial first 1 (by simp) hf.2,
     SchoofReferencePowerWork.small_fixed p initial second 1 (by simp) hs.2] at remainders
-  have arrays := SchoofFixedCanonicalArrays.normalizeFieldArray_eq_of_polynomial_eq p first second remainders
+  have arrays := normalizeFieldArray_eq_of_polynomial_eq p first second remainders
   simpa only [hf.1,hs.1] using arrays
 
 theorem host_results_agree (p height : Nat) [Fact (Nat.Prime p)] (within : p < 2^height)
@@ -91,9 +92,21 @@ theorem from_input_closed (csharp : Bool) (p height : Nat) [Fact (Nat.Prime p)] 
   have initialized : Invariant p initial setup.cache := SEAQuotientArithmeticWork.initialized_cache csharp p initial positive
   obtain ⟨answer,returned⟩ := always_returns csharp p height within initial canonical positive x y hx hy dx dy columns bits input bounded setup.cache initialized
   have body := complete_bounded csharp p height within initial canonical positive x y hx hy dx dy columns bits input bounded
-  have setupCost := SEAQuotientConstructionWork.complete_cost csharp p height initial.length within initial canonical (Nat.le_refl _) positive
+  have setupCost := SEAQuotientConstructionWork.complete_cost csharp p height within initial canonical
   refine ⟨answer,returned,(body.2 _ initialized).2 answer returned,(body.2 _ initialized).1,?_⟩
   have cost := body.1 _ initialized
   exact Nat.add_le_add setupCost cost
+
+theorem host_options_agree (p height : Nat) [Fact (Nat.Prime p)] (within : p < 2^height)
+    (initial : List Int) (canonical : Canonical p initial) (positive : 0 < initial.length)
+    (x y : List Int) (hx : Valid p initial.length x) (hy : Valid p initial.length y)
+    (dx dy columns bits : Nat) (input : List (List Int))
+    (bounded : SEAElkiesPartialLayout.InputBounded input columns bits)
+    (left right : Cache) (hl : Invariant p initial left) (hr : Invariant p initial right) :
+    (compute false p initial x y dx dy input left).value=(compute true p initial x y dx dy input right).value := by
+  obtain ⟨first,hf⟩ := always_returns false p height within initial canonical positive x y hx hy dx dy columns bits input bounded left hl
+  obtain ⟨second,hs⟩ := always_returns true p height within initial canonical positive x y hx hy dx dy columns bits input bounded right hr
+  rw [hf,hs]
+  exact congrArg some (host_results_agree p height within initial canonical positive x y hx hy dx dy columns bits input bounded left right hl hr first second hf hs)
 
 end Cryptopals.SEAQuotientPartialWork

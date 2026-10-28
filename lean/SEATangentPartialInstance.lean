@@ -10,6 +10,7 @@ partial identity includes its forward derivative in positive characteristic. -/
 namespace Cryptopals.SEATangentPartialInstance
 
 open SEAStateResult
+open scoped RightActions
 
 abbrev Valid (p : Nat) := SEATangentWork.Valid (SEAFieldTangentWork.Canonical p)
 def Invariant (_ : Unit) : Prop := True
@@ -53,9 +54,10 @@ theorem exponent_budget_bound (p bits n : Nat) (within : n.size ≤ bits) :
   have control : SEATangentWork.exponentControlBudget n.size ≤ SEATangentWork.exponentControlBudget bits := by
     unfold SEATangentWork.exponentControlBudget
     gcongr
+  have zeroBits : (0 : Int).natAbs.size=0 := rfl
   unfold SEATangentWork.exponentBudget powerBudget
   dsimp only [SEAFieldTangentWork.prices]
-  simp only [Int.natAbs_natCast]
+  simp only [Int.natAbs_natCast,zeroBits]
   split <;> omega
 
 theorem constant_bounded (csharp : Bool) (p bits : Nat) (positive : 0 < p) (n : Int)
@@ -151,6 +153,6 @@ theorem meaning (csharp : Bool) (p constantBits exponentBits : Nat) [Fact (Nat.P
     apply ensures_strengthen _ _ _ ((safe csharp p constantBits exponentBits (Fact.out : Nat.Prime p).pos).power a n ha within).1.2
     intro state _ answer returned
     have mapped := congrArg translate (SEATangentSemantics.exponent_meaning _ _ (SEAFieldTangentWork.interprets csharp p) a answer n returned)
-    simpa only [translate_power,translate,SEATangentSemantics.decodeJet,decode] using mapped
+    exact mapped.trans (translate_power (⟨(a.1 : ZMod p),(a.2 : ZMod p)⟩ : SEAFieldJet59.Jet (ZMod p)) n)
 
 end Cryptopals.SEATangentPartialInstance

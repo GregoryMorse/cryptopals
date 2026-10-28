@@ -14,7 +14,7 @@ variable {T S : Type} {R : Type*} [CommRing R]
 
 structure Meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S → Prop)
     (decode : T → R) (constantBits exponentBits : Nat) : Prop where
-  constant : ∀ n, n.natAbs.size ≤ constantBits →
+  constant : ∀ (n : Int), n.natAbs.size ≤ constantBits →
     Ensures (fun value => valid value ∧ decode value=(n : R)) invariant (ops.constant n)
   add : ∀ a b, valid a → valid b →
     Ensures (fun value => valid value ∧ decode value=decode a+decode b) invariant (ops.add a b)
@@ -22,6 +22,39 @@ structure Meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S →
     Ensures (fun value => valid value ∧ decode value=decode a*decode b) invariant (ops.mul a b)
   power : ∀ a n, valid a → n.size ≤ exponentBits →
     Ensures (fun value => valid value ∧ decode value=decode a^n) invariant (ops.power a n)
+
+theorem map_meaning {R' : Type*} [CommRing R'] (ops : Arithmetic T S)
+    (valid : T → Prop) (invariant : S → Prop) (decode : T → R)
+    (constantBits exponentBits : Nat) (correct : Meaning ops valid invariant decode constantBits exponentBits)
+    (hom : R →+* R') : Meaning ops valid invariant (fun value => hom (decode value)) constantBits exponentBits where
+  constant := by
+    intro n cap state hs
+    have before := correct.constant n cap state hs
+    refine ⟨before.1,?_⟩
+    intro answer returned
+    have value := before.2 answer returned
+    exact ⟨value.1,by rw [value.2,map_intCast]⟩
+  add := by
+    intro a b ha hb state hs
+    have before := correct.add a b ha hb state hs
+    refine ⟨before.1,?_⟩
+    intro answer returned
+    have value := before.2 answer returned
+    exact ⟨value.1,by rw [value.2,map_add]⟩
+  mul := by
+    intro a b ha hb state hs
+    have before := correct.mul a b ha hb state hs
+    refine ⟨before.1,?_⟩
+    intro answer returned
+    have value := before.2 answer returned
+    exact ⟨value.1,by rw [value.2,map_mul]⟩
+  power := by
+    intro a n ha cap state hs
+    have before := correct.power a n ha cap state hs
+    refine ⟨before.1,?_⟩
+    intro answer returned
+    have value := before.2 answer returned
+    exact ⟨value.1,by rw [value.2,map_pow]⟩
 
 theorem weighted_meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S → Prop)
     (decode : T → R) (constantBits exponentBits : Nat)
@@ -57,7 +90,7 @@ theorem term_meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S 
   have caps := selected_caps cell rows columns coefficientBits dx dy bounded selected
   have body := weighted_meaning ops valid invariant decode _ _ correct x y hx hy (cell.i-dx) (cell.j-dy)
     (SEAElkiesMonomialScale.compute cell.coefficient cell.i cell.j dx dy).value caps.1 caps.2.1 caps.2.2
-  simpa only [term,pad,Ensures,SEAElkiesMonomialScale.value_erasure] using body
+  simpa only [SEASparsePartialCore.term,pad,Ensures,SEAElkiesMonomialScale.value_erasure] using body
 
 theorem run_meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S → Prop)
     (decode : T → R) (rows columns coefficientBits dx dy : Nat)
@@ -90,7 +123,7 @@ theorem run_meaning (ops : Arithmetic T S) (valid : T → Prop) (invariant : S �
         have result := (later state hs).2 answer returned
         refine ⟨result.1,?_⟩
         rw [result.2,hn.2,hm.2,SEAElkiesPartialSemantics.sumMeaning,ite_eq_left selected]
-        simp only [Int.coe_castRingHom]
+        simp only [Int.coe_castRingHom,selector]
         ring
       · simpa only [SEASparsePartialWork.run,SEAElkiesPartialSemantics.sumMeaning,ite_eq_right selected]
           using ih tail incoming good

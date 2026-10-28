@@ -9,6 +9,7 @@ evaluation at its field-valued roots, so nilpotents are preserved. -/
 namespace Cryptopals.SEAQuotientPartialInstance
 
 open Polynomial SchoofModularProductWork SchoofSignedProductWork SchoofCanonicalCoefficients
+open SchoofIntBridge SchoofFixedCanonicalArrays
 open SEAStateResult
 
 abbrev Valid := SEAQuotientArithmeticWork.ValueSafe
@@ -101,7 +102,7 @@ theorem safe (csharp : Bool) (p height constantBits exponentBits : Nat) [Fact (N
     fun _ _ => ⟨_,rfl⟩⟩
 
 noncomputable def decode (p : Nat) [Fact (Nat.Prime p)] (initial : List Int) (value : List Int) :
-    AdjoinRoot (SchoofModularProductWork.denote p (initial++[1])) := SchoofCachedPowerWork.residue p initial value
+    AdjoinRoot (denote p (initial++[1])) := SchoofCachedPowerWork.residue p initial value
 
 theorem project_remainder {K : Type*} [Field K] (modulus input : Polynomial K) :
     AdjoinRoot.mk modulus (input % modulus)=AdjoinRoot.mk modulus input := by
