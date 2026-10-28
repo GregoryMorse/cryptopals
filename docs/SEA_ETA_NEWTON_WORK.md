@@ -1,16 +1,15 @@
 # Newton source-order arithmetic work
 
 This is **A6d.2e.2c.2a**, a pure-mathematics kernel substep of the two
-complete Newton loops. The parent **2c.2**, actual-input composition
-**2c.3**, whole eta generator and complete SEA cost gates remain open.
+complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop endpoints](SEA_ETA_NEWTON_LOOPS.md). Actual-input composition **2c.3**, whole eta generation and complete SEA costs remain open.
 
 ## Exact proof contracts
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit passes **6,868 exact
-endpoints**, retaining all preceding 6,809 names. Its **2,855 local
-source/audit modules**, **2,862 main pins** and all **69 focused receipts**
+are registered; the combined current-source audit passes **6,951 exact
+endpoints**, retaining all preceding 6,868 names. Its **2,873 local
+source/audit modules**, **2,880 main pins** and all **70 focused receipts**
 are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |
@@ -76,10 +75,7 @@ pins all source. All 11 audit-configuration tests and owned lint/format pass.
 
 ## Remaining ordered obligations
 
-1. **2c.2b:** compose generated products, allocation, stage controls and
-   eager division into both complete Newton loops. Derive integer
-   acceptance from a valid norm recurrence rather than assuming a full
-   accepted transcript. Preserve the different actual array lengths.
+1. **2c.2b is closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md):** actual generated products, stage/outer controls, both complete loops, recurrence-derived integer/composite recovery and complete host agreement. The earlier kernel totals above retain their narrower scope; the extended native receipt also prices full loops.
 2. **2c.3:** instantiate with computed weighted sums and j basis; prove
    both returned orders and all retained positive residuals.
 3. **2d:** whole-generator validation/rejection, trimming, reversal and

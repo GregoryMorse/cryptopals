@@ -2,8 +2,7 @@
 
 **A6d.2e.2c.1** closes the complete extraction helper for its stated
 well-allocated input domain. The parent Newton/extraction, eta-generator
-and SEA cost gates remain open. Both priced Newton loops and their
-composition with actual eta inputs are next, in that order.
+and SEA cost gates remain open. Both priced Newton loops are closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md); composition with actual eta inputs is next.
 
 The reference is `Python/Set8/eta_modular.py::_extract_j_rows` and the C#
 `ExtractJRows` method, together with their actually computed j basis.
@@ -27,9 +26,9 @@ These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
 current-source axiom audit pass. The subsequent Newton-kernel extension
 retains all preceding 6,809 names
-and passes **6,868 exact endpoints** across **2,855 local source/audit
-modules**, with **2,862 matching main pins** and standard axioms only. All
-**69 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
+and passes **6,951 exact endpoints** across **2,873 local source/audit
+modules**, with **2,880 matching main pins** and standard axioms only. All
+**70 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -101,9 +100,7 @@ observed host and proof sources.
 ## Remaining ordered mathematics
 
 1. **A6d.2e.2c.2a kernels are closed in [59 endpoints](SEA_ETA_NEWTON_WORK.md).**
-   Next **2c.2b** composes generated products and both full source-order
-   Newton loops, with actual stage controls, integer acceptance and unit
-   denominators.
+   **2c.2b** is also closed in [83 complete-loop endpoints](SEA_ETA_NEWTON_LOOPS.md): generated products, stage/outer controls, integer acceptance and composite recovery from mathematical recurrences.
 2. **A6d.2e.2c.3:** actual-input composition with computed weighted sums,
    both recovery orders and all retained positive residuals.
 3. **2d:** whole-generator validation/rejection, trimming, reversal and

@@ -1,20 +1,25 @@
 # Complete Newton-loop composition
 
-This is the pure-mathematics **A6d.2e.2c.2b** workstream. It remains open.
-The arithmetic kernels are closed in [59 endpoints](SEA_ETA_NEWTON_WORK.md);
-the last published combined audit passes 6,868 endpoints. The extension
-here is being validated and is not yet registered in that published audit.
+The pure-mathematics **A6d.2e.2c.2b** gate is closed in **83 endpoints**
+across nine modules. All compile with zero diagnostics at 2048 MiB on
+Lean 4.35.0-rc3. The registered combined current-source audit passes
+**6,951 exact endpoints**, retaining all preceding 6,868 names, with
+standard axioms only. Its **2,873 local source/audit modules**, **2,880
+main pins** and all **70 focused receipts** are current.
+See [the proof receipt](benchmarks/sea-eta-newton-loop-proofs.json).
+The earlier [59 arithmetic-kernel endpoints](SEA_ETA_NEWTON_WORK.md)
+remain included. Actual eta-input instantiation is the next **2c.3** gate.
 
-The intended exit covers both actual array layouts, true multiplication
+The proved contract covers both actual array layouts, true multiplication
 fees, interleaved writes, stage controls, eager division and the outer loop,
 including first inexact/nonunit rejection and all preceding work. Bounds
-must come from the original source rows and derived reached coefficient
-heights. Mathematical norm recurrences must discharge acceptance without
+come from the original source rows and derived reached coefficient
+heights. Mathematical norm recurrences discharge acceptance without
 assuming an already-successful execution transcript.
 
-## Source checkpoint in progress
+## Verified contracts
 
-| Module | Intended contract |
+| Module | Verified contract |
 | --- | --- |
 | `SEAEtaNewtonLayout` | Retained precision and floor carries, polynomial stage precision, source domains, signed/native counter controls and stage height interfaces. |
 | `SEAEtaNewtonGeneration` | True source-row/previous-row multiplication, prepared products as a denotational view, exact coupling to the interleaved loop, actual counts and generated preparation costs. |
@@ -26,14 +31,45 @@ assuming an already-successful execution transcript.
 | `SEAEtaNewtonLoopRecovery` | Complete-loop recovery from norm recurrences and finite support, without assuming runtime acceptance. |
 | `SEAEtaNewtonHostAgreement` | C#/Python normalization/division conventions agree on values, failure position, prefix data and counters; costs stay separate. |
 
-The first four modules, the complete outer loop and exact-count,
-recurrence, recovery and host-agreement modules all compile directly with
-zero diagnostics at 2048 MiB: 83 endpoints on Lean 4.35.0-rc3. The extended native
-checker passes 134 calls per host, preserves all arithmetic-kernel
-coverage, and now prices generated multiplication, setup and outer controls
-and checks exact triangular product counts and first-failure divisions.
-Native source pins are refreshed; all 11 audit-configuration tests and
-owned lint/format pass. Registered compilation and the combined
-freshness/axiom audit are pending. Actual eta
-inputs and retained positive residuals remain the subsequent **2c.3** gate.
-The parent Newton/extraction, eta-generator and SEA gates stay open.
+## Mathematical boundary
+
+The recurrence is an independent commutative-ring Newton identity. Integer
+exact division follows from that identity and positive stage indices.
+Composite recovery uses the actual manual inverse and unit denominators,
+without a primality hypothesis. Target support is the finite zero-extended
+array contract. These generic premises are not a successful-execution
+certificate: the acceptance and output equalities are conclusions.
+
+Cost bounds apply to arbitrary bounded source rows, including the first
+inexact/nonunit rejection. Reached coefficient heights follow by induction;
+no product values, preparation fees or intermediate heights are supplied.
+Prepared products and the final matrix are denotational views of the
+interleaved computation and stored row history. C#/Python values, first
+failure, retained prefix and counters agree; arithmetic costs remain
+host-specific. Capacity-copy allowances avoid assuming constant-time append.
+
+## Native validation
+
+The [native receipt](benchmarks/sea-eta-newton-work-checks.json) pins all
+source. Both literal source bodies and their coefficient-ring methods
+pass **134 calls per host**, including integers and prime/composite moduli.
+The matrix retains **468 stages, 1,338 products, 4,219 writes, 1,378
+divisions, 151 carry-one products, 469 zero additions and 76 rejections**;
+raw totals reach **816 bits**. Independent column convolutions and
+constructed integral recurrences check the outputs. Exact event equality
+checks the first rejected cell and absence of later cells/stages.
+
+Full generated work is **1,674,171,272** units for Python and
+**1,675,286,985** for C#, below the input-derived allowance
+**24,000,499,783**. Every earlier accumulation/division budget still passes.
+Stable replay, all **11** audit-configuration tests and owned lint/format pass.
+
+## Next mathematics
+
+**2c.3:** instantiate with actual weighted eta sums and the already-computed
+j basis. Derive finite-support norm recurrences, both returned recovery
+orders and every retained positive residual. Charge basis preparation once.
+Then **2d** composes whole-generator rejection, trimming, reversal and
+metadata. Parent Newton/extraction, eta and SEA gates stay open; seven
+coarse mathematical gates remain. No protocol or cryptographic probability
+claim is made by this arithmetic result.

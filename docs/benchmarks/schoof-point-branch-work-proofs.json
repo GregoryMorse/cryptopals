@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T06:22:52.246230+00:00",
+  "recordedAtUtc": "2026-10-28T09:17:08.015824+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -80,8 +80,8 @@
     }
   },
   "theorems": 65,
-  "combinedMathematicalEndpoints": 6868,
-  "localDependencyModules": 2855,
+  "combinedMathematicalEndpoints": 6951,
+  "localDependencyModules": 2873,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -970,6 +970,15 @@
         "SEAEtaNewtonDivision",
         "SEAEtaNewtonWrite",
         "SEAEtaNewtonProducts",
+        "SEAEtaNewtonLayout",
+        "SEAEtaNewtonGeneration",
+        "SEAEtaNewtonStageBounds",
+        "SEAEtaNewtonStage",
+        "SEAEtaNewtonLoop",
+        "SEAEtaNewtonLoopCounts",
+        "SEAEtaNewtonSemantics",
+        "SEAEtaNewtonLoopRecovery",
+        "SEAEtaNewtonHostAgreement",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
         "SEAEtaSubstituteWork",
@@ -999,10 +1008,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 746,
+      "theorems": 829,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "6d540c0212886cece897609782d6e2078e0297209062c3edebabe2fc208f4649"
+      "querySourceSha256": "f0a246339361d44af18f88fd7244e8e0889410557d5fbba5c1d821265ecd8e7e"
     }
   ],
   "theoremNames": [
@@ -3510,10 +3519,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "bf6cfb60c560e0ce86044bc27e5f55503d1eb6ec8201cf0fe6fd7b4686023381",
+    "lean/lakefile.toml": "229a7494975623e7078c40605406d150a91f48c47a89667b5454bf2b66406f01",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "661456d5a94056476dc41df0f5d640f85d0019ac742afe56794fa9fa616539ee",
+    "scripts/check_mathematical_proofs.py": "c83a9a8e562558ccd74f03057e935b87fefed4a12b3d1c047a14af954d4a532f",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4241,7 +4250,25 @@
     "lean/SEAEtaNewtonWrite.lean": "12676ed8ffc348b4000b50d17630ddb1d4ee08467426958def3fcb2a059aa4ee",
     "lean/AuditSEAEtaNewtonWrite.lean": "f0ff164c2436807341c9fe73e84f029d47d44434de2cd5919a0354a4eebb3b01",
     "lean/SEAEtaNewtonProducts.lean": "3059234ed3e8c3307110d3fbf2f5848caf28bd689c0d35f9b17705b8bf30a9a6",
-    "lean/AuditSEAEtaNewtonProducts.lean": "1c45d3e621e0e3e962485127a3f568d2d5d1061069674051d754e083698c089c"
+    "lean/AuditSEAEtaNewtonProducts.lean": "1c45d3e621e0e3e962485127a3f568d2d5d1061069674051d754e083698c089c",
+    "lean/SEAEtaNewtonLayout.lean": "d446a9b07415d0c1440025deacabaa7d2683ff983af3d89ec00ccf25d39d9a82",
+    "lean/AuditSEAEtaNewtonLayout.lean": "7bfe501a517dd6f216143bc9130e8dbc5f49eac8c972b9286631b2f29995027f",
+    "lean/SEAEtaNewtonGeneration.lean": "ec7d6689e2ff78857d96c7c412e59e73457f2d33b59fe0c51397d092e3a7f237",
+    "lean/AuditSEAEtaNewtonGeneration.lean": "db321cb9bfb142a775d90c7c3ee162f9ff8e975c48892506462c0d04879d7445",
+    "lean/SEAEtaNewtonStageBounds.lean": "f93ce0e6ffcf4f59d00f1a16da7285873d5516c8db907e87277742c31a39e309",
+    "lean/AuditSEAEtaNewtonStageBounds.lean": "8c3a6ccd3b1e988d067d76c028eb6c59e31dba4d910c43ddc665b89bdacf1c8f",
+    "lean/SEAEtaNewtonStage.lean": "f19ceac5434a1774609d3d553dc543315e6886e3f1aeec3e6df8f549227b6c28",
+    "lean/AuditSEAEtaNewtonStage.lean": "9ba77a2864ae4cc87fb80a3de79f456820e517b31764cc9ac46b5990dd727d8c",
+    "lean/SEAEtaNewtonLoop.lean": "3465a18fb1831022d77fc20432fd0935188e4ace64ef6045e1fc880b8b4f2602",
+    "lean/AuditSEAEtaNewtonLoop.lean": "b3d73d43c1dc95b7aa80aa94fcf3cb9361a9bd587a19ebfe8ceca42a06144a08",
+    "lean/SEAEtaNewtonLoopCounts.lean": "a87931c7ea93360678b98b705e0ac517101a65d6a1a0ba34bf7d10ce2183a8e5",
+    "lean/AuditSEAEtaNewtonLoopCounts.lean": "0dce4846f0ed4bda117b1cdd453088353ab43dee814a3f432b5553eb66553ba8",
+    "lean/SEAEtaNewtonSemantics.lean": "1478d344a39e7ec33a855551906409fcb4fc3ffa821dd306702242d183a36473",
+    "lean/AuditSEAEtaNewtonSemantics.lean": "f591c0ff04672c36c3569f57716b69f232aa141f04ad1d0e93c81c1fd266fd4a",
+    "lean/SEAEtaNewtonLoopRecovery.lean": "41f34f013ef0c65fdbf435359b49d7b3ba20da94f13d47baa4c75835dd6debb6",
+    "lean/AuditSEAEtaNewtonLoopRecovery.lean": "298b2e2afc11abdf47975e76d78c1b702069545020b3eafdaa670191d75c5d76",
+    "lean/SEAEtaNewtonHostAgreement.lean": "c9d84dba2e8d2e367c2631ca63c9c0c36e2e4dfbf382307c9f05c87c6155e67a",
+    "lean/AuditSEAEtaNewtonHostAgreement.lean": "d85b1a381aa491c3f3038b43147cdba7bc63b9308ce1983dbd5da0bc1340c32e"
   },
   "pureMathematicsOnly": true,
   "allManualFieldLawsDerived": true,
@@ -4359,5 +4386,7 @@
   "subsequentCompleteEtaExtractionHelperClosed": true,
   "subsequentCompleteEtaExtractionReceipt": "sea-eta-extraction-work-proofs.json",
   "subsequentEtaNewtonArithmeticKernelsClosed": true,
-  "subsequentEtaNewtonArithmeticReceipt": "sea-eta-newton-work-proofs.json"
+  "subsequentEtaNewtonArithmeticReceipt": "sea-eta-newton-work-proofs.json",
+  "subsequentEtaCompleteNewtonLoopsClosed": true,
+  "subsequentEtaCompleteNewtonLoopsReceipt": "sea-eta-newton-loop-proofs.json"
 }

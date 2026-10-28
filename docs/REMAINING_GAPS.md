@@ -100,11 +100,27 @@ exact first-failure/prefix costs, composite-ring unit acceptance, shifted
 source-order writes and complete prepared-product accumulation are proved.
 The 134-call native matrix per host checks both literal Newton bodies,
 4,219 writes, 1,378 divisions, 151 carry-one products and 76 rejections;
-raw totals reach 816 bits. The combined current-source audit passes
+raw totals reach 816 bits. The kernel checkpoint passed
 6,868 exact endpoints with standard axioms only.
 See [the exact kernel contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
-Next **2c.2b** composes both full Newton loops; **2c.3** instantiates actual
-eta inputs. The parent **2c.2**, **2c** and complete SEA gates remain open.
+Complete Newton loops **2c.2b** are closed below; **2c.3** instantiates
+actual eta inputs. The parent **2c** and complete SEA gates remain open.
+
+**A6d.2e.2c.2b closes 83 complete Newton-loop endpoints** in nine
+modules, all compiled at 2048 MiB with zero diagnostics. Actual generated
+products and source-order writes compose with setup, eager division and
+outer controls. Original inputs bound all reached histories and raw totals,
+including failed stages. Exact triangular product counts and first-failure
+division prefixes, native/source indices, integer exactness and composite
+recovery from independent mathematical norm recurrences, and complete
+host value/failure/count agreement are proved. No accepted runtime
+transcript is assumed. The 134-call native matrix per host now prices full
+loops while retaining every previous kernel check. The combined audit
+passes 6,951 exact endpoints with standard axioms only.
+See [the complete loop contracts](SEA_ETA_NEWTON_LOOPS.md).
+Next **2c.3** instantiates actual eta inputs, both recovery orders and
+retained residuals. Parent Newton/extraction, eta and SEA gates stay open.
+
 
 
 
