@@ -72,7 +72,7 @@ theorem successful_counts (context : SEASeriesReductionWork.Context) (route : Ro
           have stageChecks := (SEAEtaNewtonStage.successful_counts context route config sums previous i first).1
           simp only [run,first,SEAEtaNewtonStage.product_calls,productCount,checkedCount,
             completed,attempted,products,checks,partialRow,stageChecks]
-          exact ⟨by omega,rfl,rfl,rfl,rfl⟩
+          omega
 
 theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route) (config : Config)
     (sums previous : Nat→List Int) (count i stage cell : Nat)
@@ -96,7 +96,7 @@ theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route
           subst cell
           obtain ⟨inside,checks,partialRow,products⟩ := SEAEtaNewtonStage.failure_counts context route config sums previous i k first
           simp only [run,first,Nat.sub_self,Nat.zero_add,productCount,checkedCount,checks,partialRow,products,Nat.add_zero]
-          exact ⟨Nat.le_refl _,by omega,inside,rfl,rfl,rfl,rfl,rfl⟩
+          omega
       | none =>
           have laterFailed : (run context route config sums count (i+1)
               (store previous i (SEAEtaNewtonStage.compute context route config sums previous i).values)).failure=some (stage,cell) := by
@@ -106,8 +106,8 @@ theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route
           have stageChecks := (SEAEtaNewtonStage.successful_counts context route config sums previous i first).1
           have difference : stage-i=(stage-(i+1))+1 := by omega
           simp only [run,first,SEAEtaNewtonStage.product_calls,completed,attempted,products,checks,partialRow,stageChecks]
-          refine ⟨by omega,by omega,inside,rfl,by omega,?_,?_,rfl⟩
-          · rw [difference,productCount]
+          refine ⟨by omega,by omega,inside,True.intro,by omega,?_,?_,True.intro⟩
+          · rw [difference]
           · rw [difference,checkedCount]
             omega
 

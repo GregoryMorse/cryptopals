@@ -36,7 +36,7 @@ theorem product_coefficient (f : Int→+*R) (context : Context)
   · have clipped : n-shift route config i j < retained route config i j := by dsimp only [retained]; omega
     change f (SEAEtaNewtonWrite.rowValue (SEASeriesMultiplyWork.multiply context (sums j) (previous (i-j))
       (retained route config i j)).values (shift route config i j) n)=_
-    rw [SEAEtaNewtonWrite.rowValue,if_pos reached,
+    rw [SEAEtaNewtonWrite.rowValue,ite_eq_left reached,
       SEASeriesMultiplyWork.result_coefficient context (sums j) (previous (i-j)) _ _ clipped,
       preserves,SEASeriesMultiplyWork.coefficient_exact]
     simp only [term,reached,↓reduceIte,SEAEtaPhase.convolutionCoefficient,stream,map_sum,map_mul]
@@ -157,6 +157,8 @@ theorem composite_stage (context : Context) (route : Route) (config : Config) (s
   rw [flat_coefficient made.state _ n inside] at returned
   have productLaw := SEASeriesModularDivision.returned_product context (-(made.state n)) i p _ mode
     (by simpa only [SEASeriesDivisionWork.compute,mode] using returned)
+  change ((SEAEtaNewtonStage.compute context route config sums previous i).values.getD n 0 : ZMod p)*(i : ZMod p)=
+    ((-(made.state n) : Int) : ZMod p) at productLaw
   have generated := source_total (Int.castRingHom (ZMod p)) context (modular_normalization context p mode)
     route config sums previous i i 1 n inside
   rw [total_history_congr route config _ _ targetValues i i 1 n (by omega) (by omega) earlier] at generated
@@ -164,7 +166,7 @@ theorem composite_stage (context : Context) (route : Route) (config : Config) (s
   have law : ((SEAEtaNewtonStage.compute context route config sums previous i).values.getD n 0 : ZMod p)*(i : ZMod p)=
       (i : ZMod p)*targetValues i n := by
     rw [productLaw]
-    simpa only [Int.cast_neg,← generated] using norm.symm
+    simpa only [Int.cast_neg,← generated,Int.coe_castRingHom,made] using norm.symm
   have positive : 0 < p := by have := context.valid p mode; omega
   let factor : ZMod p := (SEASeriesModularDivision.coefficient context.csharp i p : ZMod p)
   have inverse : factor*(i : ZMod p)=1 := SEASeriesModularDivision.coefficient_inverse context.csharp i p positive unit

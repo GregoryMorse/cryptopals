@@ -48,8 +48,11 @@ def run (context : Context) (route : Route) (config : Config) (sums : Nat→List
           controlCost config i+step.work+1⟩
       | none =>
           let later := run context route config sums count (i+1) (store previous i step.values)
-          { later with checked := step.checked+later.checked,products := step.products+later.products,
-            writes := step.writes+later.writes,attempted := later.attempted+1,
+          { later with
+            checked := step.checked+later.checked
+            products := step.products+later.products
+            writes := step.writes+later.writes
+            attempted := later.attempted+1
             work := controlCost config i+step.work+appendCost config i+later.work }
 
 def runBudget (context : Context) (route : Route) (config : Config) : Nat→Nat→Nat

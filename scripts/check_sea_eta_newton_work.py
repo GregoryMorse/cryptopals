@@ -1,9 +1,9 @@
-"""Literal Newton-loop states and input-derived accumulation/division budgets.
+"""Literal Newton-loop states and complete input-derived arithmetic budgets.
 
 The original loop bodies and coefficient-ring methods are copied verbatim,
 apart from observations. Independent column convolutions and constructed
-integral recurrences check the results. This does not close the complete
-Newton stage/controller or actual eta-input composition proofs.
+integral recurrences check the results. This includes generated products,
+complete stages and outer controls; actual eta inputs remain a separate gate.
 """
 
 from __future__ import annotations
@@ -35,12 +35,23 @@ MODULES = (
     "SEAEtaNewtonWrite",
     "SEAEtaNewtonProducts",
 )
+LOOP_MODULES = (
+    "SEAEtaNewtonLayout",
+    "SEAEtaNewtonGeneration",
+    "SEAEtaNewtonStageBounds",
+    "SEAEtaNewtonStage",
+    "SEAEtaNewtonLoop",
+    "SEAEtaNewtonLoopCounts",
+    "SEAEtaNewtonSemantics",
+    "SEAEtaNewtonLoopRecovery",
+    "SEAEtaNewtonHostAgreement",
+)
 SOURCES = tuple(
     dict.fromkeys(
         ("scripts/check_sea_eta_newton_work.py",)
         + kernels.SOURCES
         + division.SOURCES
-        + tuple(f"lean/{m}.lean" for m in MODULES)
+        + tuple(f"lean/{m}.lean" for m in MODULES + LOOP_MODULES)
     )
 )
 
@@ -254,6 +265,8 @@ def fixture(route, stages, v, precision, modulus, wide=False, bad=None):
         sums[i][n] += 1
     return dict(
         route=route,
+        ell=ell,
+        v=v,
         precision=precision,
         modulus=None if modulus is None else str(modulus),
         weights=weights,
@@ -275,12 +288,86 @@ def cases():
                         fixture(route, stages, v, precision, None, bad=(2, n))
                     )
         result.append(fixture(route, 5, 3, 12, None, wide=True))
-        result.append(fixture(route, 0, 0, 1, None))
+        result.append(fixture(route, 0, 0, 2, None))
     return result
 
 
 def size(value):
     return abs(value).bit_length()
+
+
+def multiplication_budget(left_bits, right_bits, precision, modulus):
+    """SEASeriesMultiplyWork.budget, from input envelopes rather than results."""
+    width = left_bits + right_bits + precision.bit_length()
+    dot_step = 4 * (2 * width + 1) ** 2 + 12
+    controls = (precision + 1) * (7 * precision + 8) + 10
+    reduction = (
+        1
+        if modulus is None
+        else 4 * (2 * (width + modulus.bit_length() + 2) + 1) ** 2 + 10
+    )
+    return (
+        precision * (precision * dot_step + 1)
+        + controls
+        + precision * (reduction + 2)
+        + 5
+    )
+
+
+def loop_budget(request, source_bits, modulus):
+    """The recursive full-loop allowance, evaluated before any stage runs."""
+    nstages, p = len(request["sums"]) - 1, request["precision"]
+    weights, route = request["weights"], request["route"]
+    ell, v = request["ell"], request["v"]
+    assert ell > 0 and p >= 2
+    assert weights == [i * v // ell for i in range(nstages + 1)]
+    assert all(w + 1 <= p for w in weights)
+    index_bits = (ell + v + p + nstages + 1).bit_length() + 1
+    quadratic = (2 * index_bits + 1) ** 2
+    slope = source_bits + p.bit_length() + nstages.bit_length() + 1
+    stages = []
+    for i in range(1, nstages + 1):
+        length = p if route == "series" else weights[i] + 1
+        total_bits = i * slope if modulus is None else size(modulus) + size(nstages)
+        preparation, cells = quadratic + 1, 0
+        for j in range(1, i + 1):
+            shift = weights[i] - weights[j] - weights[i - j] if route == "series" else 0
+            retained = length - shift
+            left = j * source_bits if modulus is None else size(modulus)
+            right = 1 + (i - j) * slope if modulus is None else size(modulus)
+            preparation += multiplication_budget(left, right, retained, modulus)
+            preparation += 5 * quadratic + 18
+            cells += retained
+        cell_controls = 3 * (2 * (size(length) + 1) + 1) ** 2 + 8
+        cell_step = (2 * total_bits + 1) ** 2 + 6
+        accumulation = (
+            cells * (cell_step + cell_controls)
+            + i * ((2 * (size(length) + 1) + 1) ** 2 + 9)
+            + 1
+            + 2 * length
+            + 4
+        )
+        divided = (
+            length
+            * (
+                total_bits
+                + 1
+                + division.division_budget(modulus, total_bits, size(nstages))
+                + length
+                + (2 * (size(length) + 1) + 1) ** 2
+                + 6
+            )
+            + 1
+            + 2 * length
+            + 4
+        )
+        stages.append(preparation + accumulation + 2 * quadratic + 12 + divided)
+    initial = 2 * (p if route == "series" else 1) + 8
+    budget = initial + quadratic + 1
+    budget += sum(
+        quadratic + 4 + stage + nstages + 1 + quadratic + 6 for stage in stages
+    )
+    return budget, stages
 
 
 def model(request, csharp, stats):
@@ -295,6 +382,28 @@ def model(request, csharp, stats):
     )
     slope = source_bits + p.bit_length() + nstages.bit_length() + 1
     rows = [[1] + [0] * (p - 1) if route == "series" else [1]]
+    full_allowance, stage_allowances = loop_budget(request, source_bits, modulus)
+    full_work = 2 * len(rows[0]) + 8
+    product_count, checked_count = 0, 0
+
+    def finish(stage, cell=None):
+        nonlocal full_work
+        if cell is None:
+            full_work += charge(nstages + 1, nstages) + 1
+            assert len(rows) == nstages + 1
+        else:
+            full_work += 1
+        attempted = nstages if cell is None else stage
+        assert 2 * product_count == attempted * (attempted + 1)
+        widths = [
+            p if route == "series" else weights[i] + 1 for i in range(1, attempted + 1)
+        ]
+        assert checked_count == (
+            sum(widths) if cell is None else sum(widths[:-1]) + cell + 1
+        )
+        assert full_work <= full_allowance
+        stats.update(loopGeneratedWork=full_work, loopBudgetAllowance=full_allowance)
+
     events = []
     for i in range(1, nstages + 1):
         length = p if route == "series" else weights[i] + 1
@@ -315,6 +424,7 @@ def model(request, csharp, stats):
         final = (2 * (length.bit_length() + 1) + 1) ** 2 + 1
         step = (2 * total_bits + 1) ** 2 + 6
         work, written = 1 + 2 * length + 4, 0
+        preparation_work = charge(i + 1, i) + 1
         for j in range(1, i + 1):
             shift = weights[i] - weights[j] - weights[i - j] if route == "series" else 0
             assert shift in (0, 1)
@@ -322,6 +432,20 @@ def model(request, csharp, stats):
             product = [convolution(sums[j], rows[i - j], n) for n in range(retained)]
             if modulus is not None:
                 product = [x % modulus for x in product]
+            multiplied, product_work, _, _, _ = arithmetic.products_model(
+                sums[j], rows[i - j], retained, modulus, csharp
+            )
+            assert multiplied == product
+            preparation_work += (
+                product_work + charge(j, i) + charge(j, 1) + charge(i, j) + 10
+            )
+            if route == "series":
+                preparation_work += (
+                    charge(weights[i], weights[j])
+                    + charge(weights[i] - weights[j], weights[i - j])
+                    + 8
+                )
+            product_count += 1
             assert all(size(x) <= product_bits for x in product)
             events.append(event("product", i, j, shift, retained))
             stats["products"] += 1
@@ -352,6 +476,10 @@ def model(request, csharp, stats):
         allowance = written * (step + control) + i * (final + 8) + 1 + 2 * length + 4
         assert work <= allowance
         stats.update(writes=written, generatedWork=work, budgetAllowance=allowance)
+        setup_work = charge(i, 1) + 8
+        if route == "polynomial":
+            setup_work += charge(weights[i], 1) + 4
+        stage_work = work + preparation_work + setup_work
         divided, work = [], 1 + 2 * length + 4
         cell_budget = (
             total_bits
@@ -366,6 +494,7 @@ def model(request, csharp, stats):
             answer, _, price, _ = division.model_divide(-value, i, modulus, csharp)
             work += size(value) + 1 + price + length + charge(k, 1) + 6
             stats["divisions"] += 1
+            checked_count += 1
             if answer is None:
                 assert work <= length * cell_budget + 1 + 2 * length + 4
                 stats.update(
@@ -373,6 +502,9 @@ def model(request, csharp, stats):
                     generatedWork=work,
                     budgetAllowance=length * cell_budget + 1 + 2 * length + 4,
                 )
+                assert stage_work + work <= stage_allowances[i - 1]
+                full_work += charge(i, nstages) + 4 + stage_work + work
+                finish(i, k)
                 return dict(data=dict(rows=None, rejected=True), events=events)
             assert size(answer) <= (
                 1 + i * slope if modulus is None else modulus.bit_length()
@@ -384,7 +516,11 @@ def model(request, csharp, stats):
             generatedWork=work,
             budgetAllowance=length * cell_budget + 1 + 2 * length + 4,
         )
+        assert stage_work + work <= stage_allowances[i - 1]
+        full_work += charge(i, nstages) + 4 + stage_work + work
+        full_work += nstages + 1 + charge(i, 1) + 6
         rows.append(divided)
+    finish(nstages)
     return dict(
         data=dict(rows=[list(map(str, row)) for row in rows], rejected=False),
         events=events,
@@ -461,10 +597,11 @@ def main():
             "inexact/nonunit rejection and unvisited later cells/stages. "
             "Independent column convolutions and constructed integral "
             "recurrences check results; composite moduli included. This "
-            "validates the accumulation/division kernels, not complete "
-            "generated-product/stage controls, full Newton-loop formal "
-            "refinement, actual eta-input composition, whole generator or "
-            "SEA cost."
+            "validates complete generated-product, accumulation/division, "
+            "stage/outer controls, exact triangular product counts and "
+            "first-failure division prefixes against the Lean cost model. "
+            "Actual eta-input composition, whole generator and SEA cost "
+            "remain separate obligations."
         ),
     )
     path = ROOT / "docs/benchmarks/sea-eta-newton-work-checks.json"

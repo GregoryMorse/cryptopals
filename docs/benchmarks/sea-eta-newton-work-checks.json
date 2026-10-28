@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T05:41:38.839154+00:00",
+  "recordedAtUtc": "2026-10-28T08:19:14.322371+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "callsPerHost": 134,
@@ -14,6 +14,8 @@
       "generatedWork": 312695074,
       "budgetAllowance": 1006816572,
       "divisions": 1378,
+      "loopGeneratedWork": 1674171272,
+      "loopBudgetAllowance": 24000499783,
       "rejections": 76
     },
     "csharp": {
@@ -26,11 +28,13 @@
       "generatedWork": 312718291,
       "budgetAllowance": 1006816572,
       "divisions": 1378,
+      "loopGeneratedWork": 1675286985,
+      "loopBudgetAllowance": 24000499783,
       "rejections": 76
     }
   },
   "sourceSha256": {
-    "scripts/check_sea_eta_newton_work.py": "d60a0a424a5d1b9e8891decf6e0378ee391d63a3c31534f116506bff6dc80de4",
+    "scripts/check_sea_eta_newton_work.py": "2739993463b7ee6c7da678ae9cdac87be058b45c3d82b4debb2b20ccffe4e833",
     "scripts/check_sea_eta_newton_kernels.py": "d767e4b3be32342f38b427ae98ef2508147cfb77e8b4a2f74838e9a6128131d9",
     "scripts/check_sea_eta_seeds.py": "0ddcb6f1914caf6643a9bbff97f2f2a492da895030ee07394b60d6cb946384b4",
     "scripts/check_sea_series_loops.py": "a8e703d821f2b18e13952e5a1f423872000141fc0cbcd776437ca63536ceabbb",
@@ -78,8 +82,17 @@
     "lean/SEAEtaNewtonHeights.lean": "0d191d1f47e82c76ad197720d3cdc9470e530a879e173b925158e372c0ffe83b",
     "lean/SEAEtaNewtonDivision.lean": "cf58cd64135b0c7c9c3c46470f0bdb8f74ce974badc331c901b7e2bf0649a1e7",
     "lean/SEAEtaNewtonWrite.lean": "12676ed8ffc348b4000b50d17630ddb1d4ee08467426958def3fcb2a059aa4ee",
-    "lean/SEAEtaNewtonProducts.lean": "3059234ed3e8c3307110d3fbf2f5848caf28bd689c0d35f9b17705b8bf30a9a6"
+    "lean/SEAEtaNewtonProducts.lean": "3059234ed3e8c3307110d3fbf2f5848caf28bd689c0d35f9b17705b8bf30a9a6",
+    "lean/SEAEtaNewtonLayout.lean": "d446a9b07415d0c1440025deacabaa7d2683ff983af3d89ec00ccf25d39d9a82",
+    "lean/SEAEtaNewtonGeneration.lean": "ec7d6689e2ff78857d96c7c412e59e73457f2d33b59fe0c51397d092e3a7f237",
+    "lean/SEAEtaNewtonStageBounds.lean": "f93ce0e6ffcf4f59d00f1a16da7285873d5516c8db907e87277742c31a39e309",
+    "lean/SEAEtaNewtonStage.lean": "f19ceac5434a1774609d3d553dc543315e6886e3f1aeec3e6df8f549227b6c28",
+    "lean/SEAEtaNewtonLoop.lean": "3465a18fb1831022d77fc20432fd0935188e4ace64ef6045e1fc880b8b4f2602",
+    "lean/SEAEtaNewtonLoopCounts.lean": "ddb9160679b52ca9a8bb68d3099ae9bbdb996615639469aafb539d1c4bfc0120",
+    "lean/SEAEtaNewtonSemantics.lean": "a9000fa816af329120515f61711e5912f3d55d36af9dac25d7c6acb61aa23439",
+    "lean/SEAEtaNewtonLoopRecovery.lean": "b159257b0f0bb46aff0ba338deee2bfb8d4df9134122e47e143ad78fae1c71a8",
+    "lean/SEAEtaNewtonHostAgreement.lean": "c9d84dba2e8d2e367c2631ca63c9c0c36e2e4dfbf382307c9f05c87c6155e67a"
   },
-  "replaySha256": "039a49e5042750989fbf650e0196fe4fd85896e9b65c93ca7fca91cef433fb18",
-  "scope": "Literal retained/polynomial Newton bodies and coefficient-ring methods; every ordered product/write/division and original-input kernel budget, including zero additions, floor carries, first inexact/nonunit rejection and unvisited later cells/stages. Independent column convolutions and constructed integral recurrences check results; composite moduli included. This validates the accumulation/division kernels, not complete generated-product/stage controls, full Newton-loop formal refinement, actual eta-input composition, whole generator or SEA cost."
+  "replaySha256": "a4e528e6a3f90934567215fec3925f0a02ace5c8adb09ff67d9c959f4743e546",
+  "scope": "Literal retained/polynomial Newton bodies and coefficient-ring methods; every ordered product/write/division and original-input kernel budget, including zero additions, floor carries, first inexact/nonunit rejection and unvisited later cells/stages. Independent column convolutions and constructed integral recurrences check results; composite moduli included. This validates complete generated-product, accumulation/division, stage/outer controls, exact triangular product counts and first-failure division prefixes against the Lean cost model. Actual eta-input composition, whole generator and SEA cost remain separate obligations."
 }
