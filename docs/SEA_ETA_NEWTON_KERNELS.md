@@ -5,7 +5,7 @@ the existing SEA coefficient-cost gap. The parent Newton/extraction,
 eta-generator and SEA cost gates remain open.
 
 The preceding weighted power-sum gate is closed in
-[166 exact endpoints](SEA_ETA_POWER_SUM_WORK.md). The combined current-source audit now has
+[166 exact endpoints](SEA_ETA_POWER_SUM_WORK.md). The published combined audit has
 6,713 endpoints, retains all preceding 6,662 names, and passes with
 standard axioms only. It includes every kernel described here.
 
@@ -65,10 +65,10 @@ pins. All 67 focused receipts are current. The parent 2c gate remains open.
 
 ## Remaining 2c obligations, in execution order
 
-1. Compose the degree kernel into complete descending row extraction and
-   its outer row loop. Derive residual heights from the computed basis,
-   charge copying/allocation/degree controls, and prove the eager scan's
-   complete success and first-failure work, including the rejecting cell.
+1. **Closed in [96 further endpoints](SEA_ETA_EXTRACTION_WORK.md):** complete
+   descending row/outer extraction, derived residual heights, all copies,
+   allocations and controls, and eager success/first-failure scanning. The
+   current-source combined audit for this extension is pending.
 2. Implement priced source-order Newton recovery for both retained series
    and extracted polynomials. Derive every unreduced total prefix and
    integer division acceptance, and use unit denominators for composite

@@ -106,12 +106,14 @@ theorem accepted_iff (context : Context) (input : List Int) (basis : Nat→Nat�
 
 theorem checked_le_precision (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight : Nat) :
     (compute context input basis precision weight).checked ≤ precision := by
+  change (SEAEtaResidualScan.run (residualValues (core context input basis precision weight) precision) 0).checked ≤ precision
   have checked := SEAEtaResidualScan.checked_le_length (residualValues (core context input basis precision weight) precision) 0
   simpa only [SEAEtaExtractionLoop.residual_length] using checked
 
 theorem accepted_checked (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight : Nat)
     (accepted : (compute context input basis precision weight).failure=none) :
     (compute context input basis precision weight).checked=precision := by
+  change (SEAEtaResidualScan.run (residualValues (core context input basis precision weight) precision) 0).checked=precision
   have all := (SEAEtaResidualScan.accepted_iff _ 0).mp accepted
   have checked := SEAEtaResidualScan.all_zero_checked _ 0 all
   simpa only [SEAEtaExtractionLoop.residual_length] using checked
@@ -124,6 +126,7 @@ theorem rejected_inside (context : Context) (input : List Int) (basis : Nat→Na
 theorem rejected_checked (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight index : Nat)
     (rejected : (compute context input basis precision weight).failure=some index) :
     (compute context input basis precision weight).checked=index+1 := by
+  change (SEAEtaResidualScan.run (residualValues (core context input basis precision weight) precision) 0).checked=index+1
   simpa only [Nat.sub_zero] using SEAEtaResidualScan.rejected_checked _ 0 index rejected
 
 theorem rejected_value (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight index : Nat)
@@ -148,13 +151,14 @@ theorem pole_cells_cleared (context : Context) (input : List Int) (basis : Nat�
 
 theorem rejection_after_pole (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight index : Nat)
     (enough : weight<precision) (heads : ∀ degree ≤ weight,basis degree 0=1)
-    (rejected : (compute context input basis precision weight).failure=some index) : weight<index := by
+    (rejected : (compute context input basis precision weight).failure=some index) : weight < index := by
   by_contra invalid
   exact rejected_value context input basis precision weight index rejected
     (pole_cells_cleared context input basis precision weight enough heads index (by omega))
 
 theorem highest_coefficient_raw (context : Context) (input : List Int) (basis : Nat→Nat→Int) (precision weight : Nat) :
     (compute context input basis precision weight).candidate.getD weight 0=input.getD 0 0 := by
+  change (values (core context input basis precision weight) weight).getD weight 0=input.getD 0 0
   rw [SEAEtaExtractionLoop.row_coefficient _ weight weight (le_refl _)]
   change (core context input basis precision weight).coeff (weight-weight)=_
   rw [Nat.sub_self]
@@ -165,7 +169,9 @@ theorem later_coefficients_canonical (context : Context) (input : List Int) (bas
     (mode : context.modulus=some p) :
     0 ≤ (compute context input basis precision weight).candidate.getD degree 0 ∧
       (compute context input basis precision weight).candidate.getD degree 0<(p : Int) := by
-  rw [SEAEtaExtractionLoop.row_coefficient _ weight degree (by omega)]
+  change 0 ≤ (values (core context input basis precision weight) weight).getD degree 0 ∧
+    (values (core context input basis precision weight) weight).getD degree 0 < (p : Int)
+  simp only [SEAEtaExtractionLoop.row_coefficient _ weight degree (by omega)]
   exact SEAEtaExtractionBounds.later_coefficients_canonical context _ basis precision weight (weight+1) p
     enough (le_refl _) mode (weight-degree) (by omega) (by omega)
 

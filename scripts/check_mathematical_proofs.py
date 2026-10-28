@@ -160,6 +160,15 @@ MODULES = (
     "SEAEtaJBasisSemantics",
     "SEAEtaExtractionPrefix",
     "SEAEtaExtractionWork",
+    "SEAEtaResidualScan",
+    "SEAEtaExtractionLoop",
+    "SEAEtaExtractionBounds",
+    "SEAEtaExtractionSemantics",
+    "SEAEtaExtractionBasis",
+    "SEAEtaExtractionRowWork",
+    "SEAEtaExtractionRowCorrectness",
+    "SEAEtaExtractionRows",
+    "SEAEtaExtractionPrepared",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2063,7 +2072,16 @@ def main() -> None:
         "all reached heights and costs, accepts its actual raw-one inverse "
         "guard, agrees with formal quotient coefficients and returns identical "
         "canonical host arrays, including composite moduli. No computed output "
-        "height is supplied. A6d.2e.2c adds 51 kernel endpoints: exact floor "
+        "height is supplied. A6d.2e.2c.1 adds 96 endpoints for complete "
+        "descending extraction: exact source degrees and update counts, "
+        "linear per-degree input-derived heights, raw highest and canonical "
+        "later pivots, every-prefix triangular refinement, finite-row "
+        "acceptance iff polynomial representability over integers and "
+        "composite rings, eager paid rejecting cells, all prior row work "
+        "and no subsequent row processing, plus actual computed basis "
+        "dimensions/heights and one-preparation complete cost. Both priced "
+        "Newton loops and actual eta-input composition remain open. "
+        "A6d.2e.2c adds 51 kernel endpoints: exact floor "
         "carries and native index safety, separately priced binary j-basis "
         "powers and formal coefficients over integer/composite rings, and "
         "saved-pivot extraction prefixes with complete single-degree costs "

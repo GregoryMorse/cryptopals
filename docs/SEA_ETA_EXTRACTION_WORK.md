@@ -1,34 +1,107 @@
 # Complete eta extraction work
 
-This is the in-progress first exit of **A6d.2e.2c**. The registered
-6,713-endpoint checkpoint remains the last published combined audit.
-New sources here are not yet registered in that aggregate. No parent
-Newton/extraction, eta-generator or SEA gate is closed by this checkpoint.
+**A6d.2e.2c.1** closes the complete extraction helper for its stated
+well-allocated input domain. The parent Newton/extraction, eta-generator
+and SEA cost gates remain open. Both priced Newton loops and their
+composition with actual eta inputs are next, in that order.
 
-The source is `Python/Set8/eta_modular.py::_extract_j_rows` and the C#
-`ExtractJRows` method. Work remains pure mathematics.
+The reference is `Python/Set8/eta_modular.py::_extract_j_rows` and the C#
+`ExtractJRows` method, together with their actually computed j basis.
+This work is pure mathematics.
 
-| Module | Public endpoints | Status |
+## Exact proof contracts
+
+| Module | Endpoints | Contract |
 | --- | ---: | --- |
-| `SEAEtaResidualScan` | 12 | Clean direct compile, 2048 MiB |
-| `SEAEtaExtractionLoop` | 18 | Clean direct compile, 2048 MiB |
-| `SEAEtaExtractionBounds` | 12 | Clean direct compile, 2048 MiB |
-| `SEAEtaExtractionSemantics` | 4 | Clean direct compile, 2048 MiB |
-| `SEAEtaExtractionBasis` | 9 | Clean direct compile, 2048 MiB |
-| `SEAEtaExtractionRowWork` | 18 | Verification pending |
-| `SEAEtaExtractionRowCorrectness` | 7 | Verification pending |
+| `SEAEtaResidualScan` | 12 | Eager accepted/rejected scans, exact first nonzero, rejecting-cell payment and skipped suffixes. |
+| `SEAEtaExtractionLoop` | 18 | Complete signed degree stream, exact writes, triangular count and cleared pole cells. |
+| `SEAEtaExtractionBounds` | 12 | Every reached input-derived residual/coefficient bound; raw highest pivot and canonical later pivots. |
+| `SEAEtaExtractionSemantics` | 4 | Every source prefix refines the existing triangular solve at all retained cells. |
+| `SEAEtaExtractionBasis` | 9 | Actually computed basis dimensions, raw leading ones, heights and integer/composite-ring formal coefficients. |
+| `SEAEtaExtractionRowWork` | 18 | Copy/allocation, every degree, final scan, complete costs and exact failure position. |
+| `SEAEtaExtractionRowCorrectness` | 7 | Acceptance iff retained polynomial representability; exact coefficient recovery and finite certificates. |
+| `SEAEtaExtractionRows` | 10 | Complete outer-loop cost and exact first-failure work, including all prior rows and no subsequent processing. |
+| `SEAEtaExtractionPrepared` | 6 | One basis preparation plus the complete extractor, with computed bounds, finite certificates and recovery. |
 
-Five source modules currently compile cleanly. They cover the full degree
-schedule, exact update counts, original-input heights, raw versus canonical
-pivots, eager first-failure scanning and every-prefix refinement to the
-existing triangular extraction. Adjacent audits are checkpointed; their
-registered builds and the combined axiom query are pending.
+These **96 endpoints** all compile directly with zero diagnostics at
+2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
+current-source axiom audit are pending.
+<!-- SEA_EXTRACTION_AUDIT_PENDING -->
 
-The whole row contracts, outer short-circuit row loop, and composition
-with the actually computed j basis are being completed. Native validation
-will check complete generated costs, including rejected calls and all
-previously accepted rows, against derived original-input allowances.
+## Bounds and source control
 
-This helper proves finite-series extraction. Acceptance alone is not a
-global modularity or isogeny certificate. Actual eta Newton inputs and both
-recovery orders remain subsequent A6d.2e.2c exits.
+For incoming integer height R and basis height B, the residual after k
+degrees has at most `R+k*(B+1)` bits. Distinct inner indices touch distinct
+cells, so height increases once per degree. For a modular context, the
+first degree canonicalizes every residual cell, but its saved pivot remains
+raw. The highest emitted coefficient equals the original first cell;
+later emitted coefficients are canonical. Composite rings require no field
+assumption for this unit-diagonal solve.
+
+After s degrees, the exact update count U satisfies
+
+```
+2*U + s*(s-1) = 2*s*P,       s <= P.
+```
+
+If the first failed residual is cell j of row i, exactly `i+1` rows have
+been processed and exactly `i*P+j+1` residual cells checked. Every preceding
+row remains paid, including its append. Appending allows copying all
+existing row references; the bound does not assume an amortized constant
+container operation. Copying, zero allocation, signed degree decrement,
+repeated inner indices, final failed guards, raw arithmetic and normalization
+are included. The rejected cell itself is paid, and later rows are not run.
+
+The basis bound is derived from original precision and maximum degree via
+`SEAEtaJBasisWork`. Its dimensions and raw leading one are proved from the
+actual computation. The complete prepared-call theorem charges that basis
+once and composes it with all extraction work. No computed answer, output
+height, successful residual test or coefficient table is a cost premise.
+
+## Finite-series meaning
+
+Every priced residual prefix maps to the existing `extractedPrefix`
+triangular recurrence. The completed integer and composite-ring helper
+accepts exactly when a degree-bounded polynomial represents all retained
+cells. When such a representation exists, it recovers its coefficients.
+Acceptance also constructs the finite representation from actual output.
+
+This is a finite-series result. A finite residual check alone does not prove
+global modularity or identify an isogeny kernel. The later actual-input
+composition must discharge representation from the established eta norm
+and Newton mathematics. That obligation is still open.
+
+## Native validation
+
+Run `python scripts/check_sea_eta_extraction.py`.
+
+The literal offline matrix passes **147 calls per language**: 99 complete
+extractor calls and 48 separate basis calls. Independent repeated products
+check computed basis coefficients. Tests cover integers, moduli 4, 9 and
+101, empty matrices, full-precision triangular interpolation, unreduced
+highest pivots and first/middle/last rejected rows.
+
+Per language it checks 172 separate powers, 3,029 writes, 1,026 residual
+cells and 143 processed rows. There are 36 deliberate rejections and 36
+unvisited later rows. Raw arithmetic reaches 199 bits. Generated complete
+extractor work is 27,087,767 units for Python and 27,571,960 for C#, each
+below the original-input allowance 136,333,192,376,854. These are arithmetic
+model units, not wall-clock measurements. The costs include every accepted
+prefix and the actual rejected suffix of the final row.
+
+The new checker and exact endpoints are being integrated into the standard
+application and mathematics checks. The last published combined checkpoint
+has 6,713 endpoints. Its successor must retain every preceding name before
+this audit is published.
+
+## Remaining ordered mathematics
+
+1. **A6d.2e.2c.2:** both priced source-order Newton loops, every raw total
+   prefix and division, derived integer acceptance and composite-ring unit
+   denominators.
+2. **A6d.2e.2c.3:** actual-input composition with computed weighted sums,
+   both recovery orders and all retained positive residuals.
+3. **2d:** whole-generator validation/rejection, trimming, reversal and
+   metadata composition.
+4. Elkies, Atkin and complete SEA controller/fallback costs, then actual
+   auxiliary-prime/degree bounds and the supported final asymptotic.

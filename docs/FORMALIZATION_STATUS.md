@@ -1,7 +1,7 @@
 # End-to-end proof status
 
-**Current mathematical checkpoint (2026-10-28).** The current-source
-audit passes **6,713 exact endpoints** across **2,827 local source/audit
+**Published mathematical checkpoint (2026-10-28).** The published
+audit passed **6,713 exact endpoints** across **2,827 local source/audit
 modules**, with all **2,834 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
@@ -30,9 +30,23 @@ write and eager first failed residual. The endpoints and checker are
 registered; the combined current-source audit passes 6,713 exact endpoints
 with standard axioms only. See
 [the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
-The complete Newton/extraction gate remains open: next is full descending
-row/outer extraction with the residual scan, then both priced Newton loops,
-then their composition with the computed eta inputs.
+The complete Newton/extraction gate remains open; the complete helper is
+now closed below, followed by both priced Newton loops and actual inputs.
+
+
+**A6d.2e.2c.1 closes 96 further extraction endpoints** in nine modules,
+all directly compiled at 2048 MiB with zero diagnostics. Complete degree,
+row and outer loops have derived costs, input-based heights, exact first
+failure counts and paid rejecting cells. Every prefix refines triangular
+extraction; finite-polynomial recovery works over integers and composite
+rings. Actual computed basis dimensions/heights and one preparation are
+composed. The 147-call native matrix per host checks complete generated
+costs, unreduced pivots and discarded tails. The combined audit is pending.
+See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
+Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
+inputs. The parent **2c** and complete SEA gates remain open.
+<!-- SEA_EXTRACTION_AUDIT_PENDING -->
+
 
 
 The fresh aggregate axiom audit passes.

@@ -31,6 +31,7 @@ theorem polynomial_solution (f : Int→+*R) (context : Context)
     · rw [extracted_future_zero unit _ weight (weight+1) n (by omega),future n (by omega)]
   have refined := prefix_refinement f context preserves unit (fun n => input.getD n 0) basis
     precision weight (weight+1) enough (le_refl _) agrees
+  dsimp only [SEAEtaExtractionRowWork.core]
   refine ⟨refined.1.trans recovered,?_⟩
   intro n inside
   rw [refined.2 n inside,recovered,representation n inside,sub_self]
@@ -45,6 +46,7 @@ theorem recovered_coefficients (f : Int→+*R) (context : Context)
     (inside : degree ≤ weight) :
     f ((SEAEtaExtractionRowWork.compute context input basis precision weight).candidate.getD degree 0)=
       coefficients (weight-degree) := by
+  change f ((SEAEtaExtractionLoop.values (SEAEtaExtractionRowWork.core context input basis precision weight) weight).getD degree 0)=_
   rw [SEAEtaExtractionLoop.row_coefficient _ weight degree inside]
   exact congrFun (polynomial_solution f context preserves unit input basis precision weight enough agrees head
     coefficients future representation).1 (weight-degree)
@@ -57,15 +59,18 @@ theorem finite_certificate (f : Int→+*R) (context : Context)
     (∀ n,weight < n → f ((SEAEtaExtractionRowWork.core context input basis precision weight).coeff n)=0) ∧
       ∀ n < precision,normalizedPolynomialCell unit
         (fun k => f ((SEAEtaExtractionRowWork.core context input basis precision weight).coeff k)) weight n=f (input.getD n 0) := by
+  dsimp only [SEAEtaExtractionRowWork.core]
   have refined := prefix_refinement f context preserves unit (fun n => input.getD n 0) basis
     precision weight (weight+1) enough (le_refl _) agrees
+  have zero := (SEAEtaExtractionRowWork.accepted_iff context input basis precision weight).mp accepted
+  dsimp only [SEAEtaExtractionRowWork.core] at zero
   constructor
   · intro n after
     rw [SEAEtaExtractionLoop.future_zero context _ basis precision weight (weight+1) n (by omega),map_zero]
   · intro n inside
     rw [refined.1]
     have value := refined.2 n inside
-    rw [(SEAEtaExtractionRowWork.accepted_iff context input basis precision weight).mp accepted n inside,map_zero] at value
+    rw [zero n inside,map_zero] at value
     exact (sub_eq_zero.mp value.symm).symm
 
 theorem accepted_integer (context : Context) (unit : Nat→Int) (input : List Int) (basis : Nat→Nat→Int)
@@ -88,10 +93,13 @@ theorem accepted_modular (context : Context) (p : Nat) (unit : Nat→ZMod p) (in
     unit input basis precision weight enough agrees head coefficients future representation
   apply (SEAEtaExtractionRowWork.accepted_iff context input basis precision weight).mpr
   intro n inside
-  have zero := solved.2 n inside
+  have zero : ((SEAEtaExtractionRowWork.core context input basis precision weight).residual n : ZMod p)=0 := solved.2 n inside
   have canonical := SEAEtaExtractionBounds.modular_residual_canonical context (fun k => input.getD k 0) basis
     precision weight (weight+1) p enough (by omega) (le_refl _) mode n inside
-  have equal := (ZMod.intCast_eq_intCast_iff' _ (0 : Int) p).mp zero
+  have equal := (ZMod.intCast_eq_intCast_iff'
+    ((SEAEtaExtractionRowWork.core context input basis precision weight).residual n) (0 : Int) p).mp
+      (by simpa only [Int.cast_zero] using zero)
+  dsimp only [SEAEtaExtractionRowWork.core] at equal
   rwa [Int.emod_eq_of_lt canonical.1 canonical.2,Int.zero_emod] at equal
 
 theorem integer_acceptance_iff (context : Context) (unit : Nat→Int) (input : List Int) (basis : Nat→Nat→Int)
