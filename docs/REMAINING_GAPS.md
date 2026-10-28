@@ -87,11 +87,11 @@ failure counts and paid rejecting cells. Every prefix refines triangular
 extraction; finite-polynomial recovery works over integers and composite
 rings. Actual computed basis dimensions/heights and one preparation are
 composed. The 147-call native matrix per host checks complete generated
-costs, unreduced pivots and discarded tails. The combined audit is pending.
+costs, unreduced pivots and discarded tails. The combined current-source
+audit passes 6,809 exact endpoints with standard axioms only.
 See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
 Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
 inputs. The parent **2c** and complete SEA gates remain open.
-<!-- SEA_EXTRACTION_AUDIT_PENDING -->
 
 
 

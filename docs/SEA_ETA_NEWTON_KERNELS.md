@@ -59,16 +59,18 @@ verify that rows after the first failure are never processed.
 The endpoints and component checker are registered in the standard build,
 mathematical audit and full application check command. All five source
 modules compiled cleanly at 2048 MiB, and an independent 51-name axiom
-query passed. The combined freshness/axiom audit passes 6,713 exact
-endpoints across 2,827 local source/audit modules with 2,834 matching main
-pins. All 67 focused receipts are current. The parent 2c gate remains open.
+query passed. The subsequent complete-extraction extension brings the
+current freshness/axiom audit to 6,809 exact endpoints across 2,845 local
+source/audit modules, with 2,852 matching main pins and all 68 focused
+receipts current. The parent 2c gate remains open.
 
 ## Remaining 2c obligations, in execution order
 
 1. **Closed in [96 further endpoints](SEA_ETA_EXTRACTION_WORK.md):** complete
    descending row/outer extraction, derived residual heights, all copies,
    allocations and controls, and eager success/first-failure scanning. The
-   current-source combined audit for this extension is pending.
+   current-source combined audit passes 6,809 exact endpoints and retains
+   all preceding names, with standard axioms only.
 2. Implement priced source-order Newton recovery for both retained series
    and extracted polynomials. Derive every unreduced total prefix and
    integer division acceptance, and use unit denominators for composite

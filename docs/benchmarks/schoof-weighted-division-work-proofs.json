@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T02:18:29.514344+00:00",
+  "recordedAtUtc": "2026-10-28T04:49:48.799407+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -161,8 +161,8 @@
     }
   },
   "theorems": 85,
-  "combinedMathematicalEndpoints": 6713,
-  "localDependencyModules": 2827,
+  "combinedMathematicalEndpoints": 6809,
+  "localDependencyModules": 2845,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -1037,6 +1037,15 @@
         "SEAEtaJBasisSemantics",
         "SEAEtaExtractionPrefix",
         "SEAEtaExtractionWork",
+        "SEAEtaResidualScan",
+        "SEAEtaExtractionLoop",
+        "SEAEtaExtractionBounds",
+        "SEAEtaExtractionSemantics",
+        "SEAEtaExtractionBasis",
+        "SEAEtaExtractionRowWork",
+        "SEAEtaExtractionRowCorrectness",
+        "SEAEtaExtractionRows",
+        "SEAEtaExtractionPrepared",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
         "SEAEtaSubstituteWork",
@@ -1066,10 +1075,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 591,
+      "theorems": 687,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "6e2805b719579db40b56485d46b5a459d87dd93651d3ebf5aeaff173cd4ed3b9"
+      "querySourceSha256": "90a342c7b1f43cda16225655c79348ee110cc49d58b7917b255759a8732240fa"
     }
   ],
   "theoremNames": [
@@ -3655,10 +3664,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "e093016ef373f444eca60fbee191140f91c3804a3d0b0b25cf654c3f2c8ec216",
+    "lean/lakefile.toml": "ea189449a6174610aa6ecd4dacb0ee8d6cc0fa7f92ef5dd41dd36f7f7375db15",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "590e9f00913d4dbad277d967850b831c898761f5de84f4e9b10316e234b2587d",
+    "scripts/check_mathematical_proofs.py": "91ea795e88f8f1df2a647a7ac18e048be41e11fdf4fa5b7790319b7397cff533",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4408,7 +4417,25 @@
     "lean/SEAEtaExtractionPrefix.lean": "b5669ae769ce6ddf132f359aa8372dd8f4fd3613909701392490bd5e63f18322",
     "lean/AuditSEAEtaExtractionPrefix.lean": "33424c38b238803bfbe67d4e20d3c0ce522186c0276b5ec319abd1ceb36bd7e4",
     "lean/SEAEtaExtractionWork.lean": "dd24a9608df4c912fc80e719d7e25234c404fb3ed7e66b624061fa0ac76a09f0",
-    "lean/AuditSEAEtaExtractionWork.lean": "62f63264991043a70fc1495a878ffdb8527b04fb8d247100183886036163ad0e"
+    "lean/AuditSEAEtaExtractionWork.lean": "62f63264991043a70fc1495a878ffdb8527b04fb8d247100183886036163ad0e",
+    "lean/SEAEtaResidualScan.lean": "36f6caa990eeba55e1e9b798e828cc955665d9b47c4b8f77e46c0cf4ac4410ab",
+    "lean/AuditSEAEtaResidualScan.lean": "123a892246bdefc1d876c2444807b31a62847d19ce7c633101a0dca7119f934f",
+    "lean/SEAEtaExtractionLoop.lean": "7acdde5c35a24e8f083cfa305340e441b84d31381f06442dcf3fd0757d9d2e93",
+    "lean/AuditSEAEtaExtractionLoop.lean": "d3889904abd45338dc67777745277bfdc5aa55adc2f90e9cbf73191a9771670c",
+    "lean/SEAEtaExtractionBounds.lean": "fc7bb0efb72b5d3ed9d252b1ffbbbf1fdea2c956890f1a005d618527e99dc051",
+    "lean/AuditSEAEtaExtractionBounds.lean": "565fc4f51588b2f23ea85ca05dcae691da580d99b32c2d713119dc2d2ebf41c2",
+    "lean/SEAEtaExtractionSemantics.lean": "3977c7e76e1611012460b3ce1f4a65af0417ee8d0cb27bee3cbcf20c1e81a23a",
+    "lean/AuditSEAEtaExtractionSemantics.lean": "61ce5f14abe196f99d761c94df6a4ec4f0b3c1fef0154cc2d0c4db91b336d528",
+    "lean/SEAEtaExtractionBasis.lean": "02b114fb8ff1d7b4651548f12cf49d83fd2caad0d06146a87f62b82f95a31717",
+    "lean/AuditSEAEtaExtractionBasis.lean": "370568f4ae28ce0fd93af6a08c357bf36d9654e4ee13a9b540eee2bfe302d968",
+    "lean/SEAEtaExtractionRowWork.lean": "0b1f578158fac61fe8ecbaa2438eb8d499f65ebbe2b5f45aa1de89358b8c87f1",
+    "lean/AuditSEAEtaExtractionRowWork.lean": "8ff8589333591737322130febd6a27358e63b48fe7d9b16c5ec50cce0cd7e98d",
+    "lean/SEAEtaExtractionRowCorrectness.lean": "cf4bea0b19cf2d85304d14db097462d13ccd315c38d7b182731aa5afbfe9f747",
+    "lean/AuditSEAEtaExtractionRowCorrectness.lean": "c8d125719b36e4770033073e721aac144ab90605a5991e2f9b957b4a7adc7542",
+    "lean/SEAEtaExtractionRows.lean": "e716884a500f7b200fc459471a3cf71364e421c3e3509a12435cb56f83583a46",
+    "lean/AuditSEAEtaExtractionRows.lean": "3fa998f8951a19aeefb6ba9c85e96b2c7e4be1b03045e232d68b60adda1b3a2c",
+    "lean/SEAEtaExtractionPrepared.lean": "3b58b8fcaf0a126b61ddf6c35fd0df1cd37c3832b58dbba3654670c8c220a08f",
+    "lean/AuditSEAEtaExtractionPrepared.lean": "8a827762591e80f6d70eac05fff793dcf6ae684084bbc50de47580deb35112be"
   },
   "pureMathematicsOnly": true,
   "generatedValueEvaluator": true,
@@ -4525,5 +4552,7 @@
   "subsequentEtaPowerSumGateClosed": true,
   "subsequentEtaPowerSumReceipt": "sea-eta-power-sum-work-proofs.json",
   "subsequentEtaNewtonKernelFoundationClosed": true,
-  "subsequentEtaNewtonKernelReceipt": "sea-eta-newton-kernel-proofs.json"
+  "subsequentEtaNewtonKernelReceipt": "sea-eta-newton-kernel-proofs.json",
+  "subsequentCompleteEtaExtractionHelperClosed": true,
+  "subsequentCompleteEtaExtractionReceipt": "sea-eta-extraction-work-proofs.json"
 }

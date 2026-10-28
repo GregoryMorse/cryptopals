@@ -1,5 +1,33 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: complete descending eta extraction and computed preparation
+
+**A6d.2e.2c.1** is closed in 96 pure mathematical endpoints across nine
+source modules, each compiled cleanly at 2048 MiB. Complete signed-degree
+and outer loops, input-derived residual heights, every-prefix refinement,
+integer/composite-ring finite representability, raw highest pivots, later
+canonical pivots and eager scans are proved. Rejection at row i, cell j
+has processed exactly i+1 rows and checked exactly i*P+j+1 cells; all prior
+work is retained and subsequent rows are untouched. The complete cost and
+correctness compose with one actually computed j-basis preparation.
+
+The native matrix passes 147 calls per host, including 36 rejections and
+36 skipped rows, with 3,029 writes, 1,026 residual tests and 199-bit raw
+values. Generated costs satisfy original-input budgets. Byte-stable replay,
+11 audit-configuration tests and owned lint/format pass. The combined
+current-source audit passes 6,809 exact endpoints, retaining all preceding
+6,713, with standard axioms only. It has 2,845 local modules, 2,852 main
+pins and 68 current focused receipts.
+
+The parent Newton/extraction, eta-generator and complete SEA gates remain
+open. Next are **2c.2** both priced Newton loops and **2c.3** actual eta-input
+composition, followed by whole-generator, Elkies, Atkin and controller costs,
+auxiliary-prime/degree bounds and the supported asymptotic. Finite retained
+coefficient certificates are not asserted to prove global modularity.
+See [the complete contracts and ordered exits](SEA_ETA_EXTRACTION_WORK.md).
+The six delegated files are unchanged.
+
+
 ## 2026-10-28: Newton carry, j-basis and saved-pivot extraction kernels
 
 The 51-endpoint foundation of **A6d.2e.2c** is verified and registered.

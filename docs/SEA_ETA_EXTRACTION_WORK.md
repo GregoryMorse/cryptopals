@@ -25,8 +25,10 @@ This work is pure mathematics.
 
 These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
-current-source axiom audit are pending.
-<!-- SEA_EXTRACTION_AUDIT_PENDING -->
+current-source axiom audit pass. The audit retains all preceding 6,713 names
+and passes **6,809 exact endpoints** across **2,845 local source/audit
+modules**, with **2,852 matching main pins** and standard axioms only. All
+**68 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -89,10 +91,11 @@ below the original-input allowance 136,333,192,376,854. These are arithmetic
 model units, not wall-clock measurements. The costs include every completed
 row and all work through the rejecting cell of the final row.
 
-The new checker and exact endpoints are being integrated into the standard
-application and mathematics checks. The last published combined checkpoint
-has 6,713 endpoints. Its successor must retain every preceding name before
-this audit is published.
+The checker and exact endpoints are integrated into the standard application
+and mathematics checks. Stable replay, all 11 audit-configuration tests and
+owned lint/format pass. The combined audit retains every preceding name.
+The [native receipt](benchmarks/sea-eta-extraction-checks.json) pins all
+observed host and proof sources.
 
 ## Remaining ordered mathematics
 

@@ -1,8 +1,8 @@
 # End-to-end proof status
 
-**Published mathematical checkpoint (2026-10-28).** The published
-audit passed **6,713 exact endpoints** across **2,827 local source/audit
-modules**, with all **2,834 main pins** matching and only the three standard
+**Current mathematical checkpoint (2026-10-28).** The current-source
+audit passes **6,809 exact endpoints** across **2,845 local source/audit
+modules**, with all **2,852 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -41,11 +41,11 @@ failure counts and paid rejecting cells. Every prefix refines triangular
 extraction; finite-polynomial recovery works over integers and composite
 rings. Actual computed basis dimensions/heights and one preparation are
 composed. The 147-call native matrix per host checks complete generated
-costs, unreduced pivots and discarded tails. The combined audit is pending.
+costs, unreduced pivots and discarded tails. The combined current-source
+audit passes 6,809 exact endpoints with standard axioms only.
 See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
 Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
 inputs. The parent **2c** and complete SEA gates remain open.
-<!-- SEA_EXTRACTION_AUDIT_PENDING -->
 
 
 
