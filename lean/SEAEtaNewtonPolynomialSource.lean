@@ -36,7 +36,7 @@ theorem trace_polynomial_cell (ell verification i n : Nat) :
   · rw [ite_eq_right inside]
     apply Polynomial.coeff_eq_zero_of_natDegree_lt
     exact (SEAEtaIntegerPolynomial59.trace_polynomial_degree ell verification i).trans_lt
-      (by change SEAEtaPolynomialSeries.sourceWeight ell i < n; omega)
+      (by change pole ell i < n; omega)
 
 theorem row_polynomial_cell (ell verification : Nat) [NeZero ell] (i n : Nat) :
     (SEAEtaIntegerPolynomial59.rowPolynomial ell verification i).coeff n=
@@ -54,7 +54,7 @@ theorem row_polynomial_cell (ell verification : Nat) [NeZero ell] (i n : Nat) :
   · rw [ite_eq_right inside]
     apply Polynomial.coeff_eq_zero_of_natDegree_lt
     exact (SEAEtaIntegerPolynomial59.row_polynomial_degree ell verification i).trans_lt
-      (by change SEAEtaPolynomialSeries.sourceWeight ell i < n; omega)
+      (by change pole ell i < n; omega)
 
 theorem source_cell (f : Int→+*R) (context : Context)
     (preserves : ∀ value,f (normalize context value)=f value)
@@ -66,7 +66,8 @@ theorem source_cell (f : Int→+*R) (context : Context)
   · rw [trace_candidates f context preserves ell verification i n stage inside,trace_polynomial_cell,ite_eq_left inside]
     exact (SEAEtaIntegralTrace59.trace_coefficient_map f ell verification i (pole ell i-n)).symm
   · rw [List.getD_eq_default (n := n) (traceRow context ell verification i).candidate 0
-      (by rw [SEAEtaExtractionRowWork.candidate_length]; omega),map_zero,
+      (by change (SEAEtaExtractionRowWork.compute context _ _ _ _).candidate.length ≤ n
+          rw [SEAEtaExtractionRowWork.candidate_length]; omega),map_zero,
       trace_polynomial_cell,ite_eq_right inside,map_zero]
 
 theorem polynomial_total (context : Context) (ell verification : Nat) [NeZero ell] (i n : Nat) :
@@ -75,7 +76,7 @@ theorem polynomial_total (context : Context) (ell verification : Nat) [NeZero el
       (fun j k => (SEAEtaIntegerPolynomial59.rowPolynomial ell verification j).coeff k) i i 1 n=
       SEAEtaIntegerPolynomial59.nativeTotal ell verification i n := by
   rw [total_range]
-  dsimp only [term,shift,Nat.zero_le,↓reduceIte,Nat.sub_zero,SEAEtaIntegerPolynomial59.nativeTotal]
+  simp only [term,shift,Nat.zero_le,↓reduceIte,Nat.sub_zero,SEAEtaIntegerPolynomial59.nativeTotal]
   apply Finset.sum_congr rfl
   intro j _
   rw [show 1+j=j+1 by omega]
@@ -128,6 +129,7 @@ theorem mapped_supported (f : Int→+*R) (context : Context) (ell verification :
       (fun i n => f ((SEAEtaIntegerPolynomial59.rowPolynomial ell verification i).coeff n)) := by
   intro i _ n outside
   have after : pole ell i < n := by change pole ell i+1 ≤ n at outside; omega
+  change f ((SEAEtaIntegerPolynomial59.rowPolynomial ell verification i).coeff n)=0
   rw [row_polynomial_cell,ite_eq_right (by omega),map_zero]
 
 theorem integer_complete (context : Context) (ell verification : Nat)
@@ -160,7 +162,7 @@ theorem integer_cells (context : Context) (ell verification i n : Nat)
   obtain ⟨accepted,recovered⟩ := integer_complete context ell verification mode
   have count := (SEAEtaNewtonLoopCounts.complete_success_counts context .polynomial _ _ accepted).1
   have before : i < (newton context ell verification).completed := by
-    change _=(ell+1)+1 at count
+    change (newton context ell verification).completed=(ell+1)+1 at count
     omega
   exact congrFun (recovered i before) n
 
@@ -172,7 +174,7 @@ theorem modular_cells (context : Context) (ell verification p i n : Nat)
   obtain ⟨accepted,recovered⟩ := modular_complete context ell verification p mode units
   have count := (SEAEtaNewtonLoopCounts.complete_success_counts context .polynomial _ _ accepted).1
   have before : i < (newton context ell verification).completed := by
-    change _=(ell+1)+1 at count
+    change (newton context ell verification).completed=(ell+1)+1 at count
     omega
   exact congrFun (recovered i before) n
 

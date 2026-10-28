@@ -25,12 +25,15 @@ Whole-generator validation, trim/reverse and metadata remain the next 2d gate.
 | `SEAEtaNewtonCanonical` | Actual manual quotient/history canonicality, saved extraction pivots and exact integer-array equality from modular coefficient equality. |
 | `SEAEtaNewtonPolynomialSource` | Actual polynomial-cache cells, integral polynomial Newton identity, integer exactness and composite-unit recovery. |
 | `SEAEtaNewtonCoreWork` | Both guarded complete cores, one basis preparation, value-free original-parameter budgets and all accepted/rejected work. |
+| `SEAEtaNewtonCoreResults` | Actual core returns, full row shapes and all coefficient cells, canonical output and exact cross-host/cross-order equality. |
 
-The first seven modules compile directly with zero diagnostics at 2048 MiB:
-79 endpoints on Lean 4.35.0-rc3. The other sources are under validation.
-Remaining work includes actual extraction/return-order composition,
-polynomial-first cache coupling and tight source heights, native whole-core
-checks, registered compilation and the combined freshness/axiom audit.
+All ten modules compile directly with zero diagnostics at 2048 MiB:
+122 endpoints on Lean 4.35.0-rc3. The executable core model explicitly
+passes the prepared source, basis and extracted caches between phases;
+the cost proof charges each preparation once. Both recovery orders return
+the integral norm rows, including their full allocated low-first windows.
+Remaining work is native whole-core replay on genuine eta inputs,
+registered compilation and the combined freshness/axiom audit.
 
 The source's proved `v < ell` gives `weight(j)+1 <= j` for positive j.
 That allows the extracted integer source slope `C+B+1`, where C is the

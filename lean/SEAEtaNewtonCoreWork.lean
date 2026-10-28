@@ -54,23 +54,55 @@ def prepareWork (context : Context) (ell verification : Nat) : Nat :=
     (SEAEtaJBasisWork.compute context (precision ell verification) (SEAEtaParameters.sourceV ell)).work
 
 def compute (context : Context) (route : Route) (ell verification : Nat) : Report :=
+  let prepared := SEAEtaPowerSumsWork.compute context ell verification
+  let jBasis := SEAEtaJBasisWork.compute context (precision ell verification) (SEAEtaParameters.sourceV ell)
+  let cachedSums : Nat→List Int := fun i => prepared.rows.getD i []
+  let cachedBasis : Nat→Nat→Int := fun d n => (jBasis.rows.getD d []).getD n 0
+  let paid := prepared.work+jBasis.work
   match route with
   | .series =>
-      let n := newton context ell verification
+      let n := SEAEtaNewtonLoop.compute context .series (config context ell verification) cachedSums
       match n.failure with
-      | some site => ⟨none,some (.newton,site),prepareWork context ell verification+n.work+1⟩
+      | some site => ⟨none,some (.newton,site),paid+n.work+1⟩
       | none =>
-          let e := seriesExtraction context ell verification
-          ⟨e.rows,e.failure.map (fun site => (.extraction,site)),prepareWork context ell verification+n.work+e.work+3⟩
+          let inputs := List.ofFn (fun i : Fin (ell+2) =>
+            SEAEtaExtractionRows.Input.mk (n.history i) (pole ell i))
+          let e := SEAEtaExtractionRows.compute context cachedBasis (precision ell verification) inputs
+          ⟨e.rows,e.failure.map (fun site => (.extraction,site)),paid+n.work+e.work+3⟩
   | .polynomial =>
-      let e := extraction context ell verification
+      let inputs := List.ofFn (fun i : Fin (ell+2) =>
+        SEAEtaExtractionRows.Input.mk (cachedSums i) (pole ell i))
+      let e := SEAEtaExtractionRows.compute context cachedBasis (precision ell verification) inputs
       match e.failure with
-      | some site => ⟨none,some (.extraction,site),prepareWork context ell verification+e.work+1⟩
+      | some site => ⟨none,some (.extraction,site),paid+e.work+1⟩
       | none =>
-          let n := polynomialNewton context ell verification
+          let rows := e.rows.getD []
+          let n := SEAEtaNewtonLoop.compute context .polynomial (polynomialConfig context ell verification)
+            (fun i => rows.getD i [])
           match n.failure with
-          | some site => ⟨none,some (.newton,site),prepareWork context ell verification+e.work+n.work+1⟩
-          | none => ⟨some (SEAEtaNewtonLoop.matrix n),none,prepareWork context ell verification+e.work+n.work+3⟩
+          | some site => ⟨none,some (.newton,site),paid+e.work+n.work+1⟩
+          | none => ⟨some (SEAEtaNewtonLoop.matrix n),none,paid+e.work+n.work+3⟩
+
+theorem series_core_view (context : Context) (ell verification : Nat) :
+    compute context .series ell verification=
+      match (newton context ell verification).failure with
+      | some site => ⟨none,some (.newton,site),prepareWork context ell verification+(newton context ell verification).work+1⟩
+      | none => ⟨(seriesExtraction context ell verification).rows,
+          (seriesExtraction context ell verification).failure.map (fun site => (.extraction,site)),
+          prepareWork context ell verification+(newton context ell verification).work+
+            (seriesExtraction context ell verification).work+3⟩ := rfl
+
+theorem polynomial_core_view (context : Context) (ell verification : Nat) :
+    compute context .polynomial ell verification=
+      match (extraction context ell verification).failure with
+      | some site => ⟨none,some (.extraction,site),prepareWork context ell verification+(extraction context ell verification).work+1⟩
+      | none =>
+          match (polynomialNewton context ell verification).failure with
+          | some site => ⟨none,some (.newton,site),prepareWork context ell verification+
+              (extraction context ell verification).work+(polynomialNewton context ell verification).work+1⟩
+          | none => ⟨some (SEAEtaNewtonLoop.matrix (polynomialNewton context ell verification)),none,
+              prepareWork context ell verification+(extraction context ell verification).work+
+                (polynomialNewton context ell verification).work+3⟩ := rfl
 
 def prepareBudget (context : Context) (ell verification : Nat) : Nat :=
   SEAEtaPowerSumsWork.budget context ell verification+
@@ -125,7 +157,9 @@ theorem series_inputs_bounded (context : Context) (ell verification : Nat) (posi
   intro input member
   obtain ⟨i,rfl⟩ := List.mem_ofFn.mp member
   have stage : (i : Nat) ≤ ell+1 := by omega
-  have before : (i : Nat) < (newton context ell verification).completed := by change _=(ell+1)+1 at count; omega
+  have before : (i : Nat) < (newton context ell verification).completed := by
+    change (newton context ell verification).completed=(ell+1)+1 at count
+    omega
   refine ⟨history.2 i before,selected_weights context ell verification i positive stage,?_⟩
   exact bounded_mono _ _ _ (history.1 i before)
     (SEAEtaNewtonHistoryBounds.coefficient_height_mono context (config context ell verification) i (ell+1) stage)
@@ -158,13 +192,13 @@ theorem series_cost (context : Context) (ell verification : Nat) (positive : 0 <
   change (newton context ell verification).work ≤ _ at priced
   cases failed : (newton context ell verification).failure with
   | some site =>
-      rw [compute,failed]
+      rw [series_core_view,failed]
       change prepareWork context ell verification+(newton context ell verification).work+1 ≤ _
       dsimp only [budget]
       omega
   | none =>
       have extracted := series_extraction_cost context ell verification positive failed
-      rw [compute,failed]
+      rw [series_core_view,failed]
       change prepareWork context ell verification+(newton context ell verification).work+
         (seriesExtraction context ell verification).work+3 ≤ _
       dsimp only [budget]
@@ -176,7 +210,7 @@ theorem polynomial_cost (context : Context) (ell verification : Nat) (positive :
   have extracted := polynomial_extraction_cost context ell verification positive
   cases rejected : (extraction context ell verification).failure with
   | some site =>
-      rw [compute,rejected]
+      rw [polynomial_core_view,rejected]
       change prepareWork context ell verification+(extraction context ell verification).work+1 ≤ _
       dsimp only [budget]
       omega
@@ -185,13 +219,13 @@ theorem polynomial_cost (context : Context) (ell verification : Nat) (positive :
       change (polynomialNewton context ell verification).work ≤ _ at priced
       cases failed : (polynomialNewton context ell verification).failure with
       | some site =>
-          rw [compute,rejected,failed]
+          rw [polynomial_core_view,rejected,failed]
           change prepareWork context ell verification+(extraction context ell verification).work+
             (polynomialNewton context ell verification).work+1 ≤ _
           dsimp only [budget]
           omega
       | none =>
-          rw [compute,rejected,failed]
+          rw [polynomial_core_view,rejected,failed]
           change prepareWork context ell verification+(extraction context ell verification).work+
             (polynomialNewton context ell verification).work+3 ≤ _
           dsimp only [budget]
