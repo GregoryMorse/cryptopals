@@ -1,0 +1,10 @@
+import SEAEtaNewtonSemantics
+
+#print axioms Cryptopals.SEAEtaNewtonSemantics.product_coefficient
+#print axioms Cryptopals.SEAEtaNewtonSemantics.prepared_total
+#print axioms Cryptopals.SEAEtaNewtonSemantics.source_total
+#print axioms Cryptopals.SEAEtaNewtonSemantics.total_history_congr
+#print axioms Cryptopals.SEAEtaNewtonSemantics.integer_cell
+#print axioms Cryptopals.SEAEtaNewtonSemantics.integer_stage
+#print axioms Cryptopals.SEAEtaNewtonSemantics.division_emitted_cell
+#print axioms Cryptopals.SEAEtaNewtonSemantics.composite_stage

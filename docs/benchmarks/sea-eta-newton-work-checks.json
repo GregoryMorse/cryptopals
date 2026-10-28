@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T08:19:14.322371+00:00",
+  "recordedAtUtc": "2026-10-28T08:44:27.652641+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "callsPerHost": 134,
@@ -88,9 +88,9 @@
     "lean/SEAEtaNewtonStageBounds.lean": "f93ce0e6ffcf4f59d00f1a16da7285873d5516c8db907e87277742c31a39e309",
     "lean/SEAEtaNewtonStage.lean": "f19ceac5434a1774609d3d553dc543315e6886e3f1aeec3e6df8f549227b6c28",
     "lean/SEAEtaNewtonLoop.lean": "3465a18fb1831022d77fc20432fd0935188e4ace64ef6045e1fc880b8b4f2602",
-    "lean/SEAEtaNewtonLoopCounts.lean": "ddb9160679b52ca9a8bb68d3099ae9bbdb996615639469aafb539d1c4bfc0120",
-    "lean/SEAEtaNewtonSemantics.lean": "a9000fa816af329120515f61711e5912f3d55d36af9dac25d7c6acb61aa23439",
-    "lean/SEAEtaNewtonLoopRecovery.lean": "b159257b0f0bb46aff0ba338deee2bfb8d4df9134122e47e143ad78fae1c71a8",
+    "lean/SEAEtaNewtonLoopCounts.lean": "a87931c7ea93360678b98b705e0ac517101a65d6a1a0ba34bf7d10ce2183a8e5",
+    "lean/SEAEtaNewtonSemantics.lean": "1478d344a39e7ec33a855551906409fcb4fc3ffa821dd306702242d183a36473",
+    "lean/SEAEtaNewtonLoopRecovery.lean": "41f34f013ef0c65fdbf435359b49d7b3ba20da94f13d47baa4c75835dd6debb6",
     "lean/SEAEtaNewtonHostAgreement.lean": "c9d84dba2e8d2e367c2631ca63c9c0c36e2e4dfbf382307c9f05c87c6155e67a"
   },
   "replaySha256": "a4e528e6a3f90934567215fec3925f0a02ace5c8adb09ff67d9c959f4743e546",

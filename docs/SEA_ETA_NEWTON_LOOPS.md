@@ -26,15 +26,14 @@ assuming an already-successful execution transcript.
 | `SEAEtaNewtonLoopRecovery` | Complete-loop recovery from norm recurrences and finite support, without assuming runtime acceptance. |
 | `SEAEtaNewtonHostAgreement` | C#/Python normalization/division conventions agree on values, failure position, prefix data and counters; costs stay separate. |
 
-The first four modules, the complete outer-loop cost module and the
-recurrence/acceptance module compile directly with zero diagnostics at
-2048 MiB: 60 endpoints on Lean 4.35.0-rc3. The exact-count, complete-recovery
-and host-agreement modules are under validation. The extended native
+The first four modules, the complete outer loop and exact-count,
+recurrence, recovery and host-agreement modules all compile directly with
+zero diagnostics at 2048 MiB: 83 endpoints on Lean 4.35.0-rc3. The extended native
 checker passes 134 calls per host, preserves all arithmetic-kernel
 coverage, and now prices generated multiplication, setup and outer controls
 and checks exact triangular product counts and first-failure divisions.
-Remaining work includes validating exact-count, complete-recovery and
-host-agreement proofs, refreshing native source pins,
-registered compilation and the combined freshness/axiom audit. Actual eta
+Native source pins are refreshed; all 11 audit-configuration tests and
+owned lint/format pass. Registered compilation and the combined
+freshness/axiom audit are pending. Actual eta
 inputs and retained positive residuals remain the subsequent **2c.3** gate.
 The parent Newton/extraction, eta-generator and SEA gates stay open.

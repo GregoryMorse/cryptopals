@@ -1,0 +1,12 @@
+import SEAEtaNewtonLoopCounts
+
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.product_count_twice
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.retained_checked_count
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.attempted_bound
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.successful_counts
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.failure_counts
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.complete_success_counts
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.complete_failure_counts
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.earlier_preserved
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.source_read_indices
+#print axioms Cryptopals.SEAEtaNewtonLoopCounts.native_indices

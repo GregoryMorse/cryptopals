@@ -1,0 +1,11 @@
+import SEAEtaNewtonStageBounds
+
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.one_domain
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.one_bounds
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.prepared_bounds
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.cells_bound
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.complete_source_cost
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.source_state_bits
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.flat_length
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.flat_coefficient
+#print axioms Cryptopals.SEAEtaNewtonStageBounds.flat_bounds

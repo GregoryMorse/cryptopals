@@ -26,7 +26,9 @@ theorem row_stream (f : Int→+*R) (values : List Int) (targetValues : Nat→R) 
   funext n
   by_cases reached : n < length
   · exact inside n reached
-  · simp only [stream,List.getD_eq_default _ _ (by omega),map_zero,outside n (by omega)]
+  · have absent : values.length ≤ n := by omega
+    change f (values.getD n 0)=targetValues n
+    rw [List.getD_eq_default values 0 absent,map_zero,outside n (by omega)]
 
 theorem correct_store (f : Int→+*R) (targetValues : Nat→Nat→R) (previous : Nat→List Int) (i : Nat) (row : List Int)
     (earlier : Correct f targetValues previous i) (current : stream f row=targetValues i) :

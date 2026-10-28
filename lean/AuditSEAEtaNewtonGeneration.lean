@@ -1,0 +1,11 @@
+import SEAEtaNewtonGeneration
+
+#print axioms Cryptopals.SEAEtaNewtonGeneration.prepared_length
+#print axioms Cryptopals.SEAEtaNewtonGeneration.prepared_cells
+#print axioms Cryptopals.SEAEtaNewtonGeneration.prepared_member
+#print axioms Cryptopals.SEAEtaNewtonGeneration.prepared_index
+#print axioms Cryptopals.SEAEtaNewtonGeneration.source_state_coupling
+#print axioms Cryptopals.SEAEtaNewtonGeneration.source_cost_coupling
+#print axioms Cryptopals.SEAEtaNewtonGeneration.source_products_exact
+#print axioms Cryptopals.SEAEtaNewtonGeneration.source_writes_exact
+#print axioms Cryptopals.SEAEtaNewtonGeneration.complete_preparation_cost

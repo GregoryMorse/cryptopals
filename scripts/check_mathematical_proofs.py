@@ -174,6 +174,15 @@ MODULES = (
     "SEAEtaNewtonDivision",
     "SEAEtaNewtonWrite",
     "SEAEtaNewtonProducts",
+    "SEAEtaNewtonLayout",
+    "SEAEtaNewtonGeneration",
+    "SEAEtaNewtonStageBounds",
+    "SEAEtaNewtonStage",
+    "SEAEtaNewtonLoop",
+    "SEAEtaNewtonLoopCounts",
+    "SEAEtaNewtonSemantics",
+    "SEAEtaNewtonLoopRecovery",
+    "SEAEtaNewtonHostAgreement",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2083,8 +2092,15 @@ def main() -> None:
         "division with exact first rejection/prefix costs and host agreement, "
         "composite-ring unit acceptance, every shifted source-order write "
         "and final index test, full prepared-product accumulation costs and "
-        "every complete/partial row prefix. Complete generated-product, "
-        "stage/outer-loop and actual eta-input composition remain open. "
+        "every complete/partial row prefix. A6d.2e.2c.2b adds 83 complete "
+        "Newton-loop endpoints: actual generated multiplication and source-order "
+        "writes, derived reached histories and raw heights, unconditional "
+        "stage/outer costs including eager rejection, exact triangular product "
+        "and checked-prefix counts, source/native index domains, independent "
+        "mathematical totals, integer divisibility and composite-unit recovery "
+        "from norm recurrences, and complete host value/failure/count agreement. "
+        "No successful runtime transcript is assumed. Actual eta-input and "
+        "Newton/extraction composition remain open. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "
@@ -2093,7 +2109,7 @@ def main() -> None:
         "composite rings, eager paid rejecting cells, all prior row work "
         "and no subsequent row processing, plus actual computed basis "
         "dimensions/heights and one-preparation complete cost. Both priced "
-        "Newton loops and actual eta-input composition remain open. "
+        "Newton loops are composed; actual eta-input composition remains open. "
         "A6d.2e.2c adds 51 kernel endpoints: exact floor "
         "carries and native index safety, separately priced binary j-basis "
         "powers and formal coefficients over integer/composite rings, and "

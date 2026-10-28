@@ -70,9 +70,10 @@ theorem successful_counts (context : SEASeriesReductionWork.Context) (route : Ro
           obtain ⟨completed,attempted,products,checks,partialRow⟩ := ih (i := i+1)
             (previous := store previous i (SEAEtaNewtonStage.compute context route config sums previous i).values) laterAccepted
           have stageChecks := (SEAEtaNewtonStage.successful_counts context route config sums previous i first).1
-          simp only [run,first,SEAEtaNewtonStage.product_calls,productCount,checkedCount,
-            completed,attempted,products,checks,partialRow,stageChecks]
-          omega
+          simp only [run,first]
+          refine ⟨by omega,by omega,?_,?_,partialRow⟩
+          · rw [SEAEtaNewtonStage.product_calls,products,productCount]
+          · rw [stageChecks,checks,checkedCount]
 
 theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route) (config : Config)
     (sums previous : Nat→List Int) (count i stage cell : Nat)
@@ -96,7 +97,7 @@ theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route
           subst cell
           obtain ⟨inside,checks,partialRow,products⟩ := SEAEtaNewtonStage.failure_counts context route config sums previous i k first
           simp only [run,first,Nat.sub_self,Nat.zero_add,productCount,checkedCount,checks,partialRow,products,Nat.add_zero]
-          omega
+          exact ⟨Nat.le_refl _,by omega,inside,True.intro,True.intro,True.intro,True.intro,True.intro⟩
       | none =>
           have laterFailed : (run context route config sums count (i+1)
               (store previous i (SEAEtaNewtonStage.compute context route config sums previous i).values)).failure=some (stage,cell) := by
@@ -108,6 +109,7 @@ theorem failure_counts (context : SEASeriesReductionWork.Context) (route : Route
           simp only [run,first,SEAEtaNewtonStage.product_calls,completed,attempted,products,checks,partialRow,stageChecks]
           refine ⟨by omega,by omega,inside,True.intro,by omega,?_,?_,True.intro⟩
           · rw [difference]
+            rfl
           · rw [difference,checkedCount]
             omega
 
