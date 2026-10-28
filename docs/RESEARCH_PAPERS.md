@@ -1,5 +1,14 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+**Current curve-order mathematics (2026-10-28).** The complete eta-generator
+correctness and cost gate **A6d.2e.2** is closed in 853 endpoints, including
+[142 final-entry endpoints](SEA_ETA_GENERATOR_WORK.md). The combined audit
+passes 7,215 exact endpoints with standard axioms only; all 72 focused
+receipts are current. Remaining curve-order cost gates are Elkies, Atkin,
+SEA controller/fallback, auxiliary-prime/degree bounds and the supported
+asymptotic, in that order. These are deterministic mathematics; the
+separate distribution/protocol obligations below keep their stated scope.
+
 **Current Challenge 57 source scope (2026-10-24): partial.** Full manual
 Python/C# protocol routes and three complete recovery cases pass. Thirty-two
 new endpoints formally connect byte equality, injective encoding,
@@ -7,7 +16,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 5,896 exact endpoints covering eighteen closed mathematical tasks
+records 7,215 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2

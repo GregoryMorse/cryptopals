@@ -1,5 +1,31 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: whole eta-generator mathematics
+
+**A6d.2e.2d closes 142 whole eta-generator endpoints** in thirteen
+modules, all compiled at 2048 MiB with zero diagnostics. Manual primality,
+ordered lazy signed validation and eager denominator checks derive all
+mathematical classes from original arguments, with no second prime scan.
+The cached actual core composes with final trim/copy/reversal; every
+low-first coefficient, canonical modular image, leading monic row and
+metadata field is correct. Success is equivalent to valid arguments and
+unit denominators. Original parameters bound complete accepted and rejected
+arithmetic/control/container work, including the final CSharp increment
+after a discovered factor. Native interpretation has an explicit
+representable-input domain; no measured output height or successful
+runtime transcript is assumed.
+The native replay checks 2,063 manual level prefixes and 458 public calls
+per host, including 318 guard and 72 denominator rejections, with 68 exact
+successful arrays; replay is byte-stable. The combined audit retains all
+7,073 preceding names and passes **7,215 exact endpoints**, standard axioms
+only, with **2,949 local source/audit modules**, **2,956 current main pins**
+and **72 current focused receipts**. See [the complete entry proof map](SEA_ETA_GENERATOR_WORK.md).
+This closes parent **A6d.2e.2** (853 endpoints); the separate series-ring
+foundation contributes 240 earlier endpoints. **Five mathematical gates
+remain**, starting with **A6d.2e.3 Elkies arithmetic costs**. The complete
+SEA cost and asymptotic gates remain open.
+
+
 ## 2026-10-28: actual eta Newton/extraction composition
 
 **A6d.2e.2c.3 closes 122 actual-input composition endpoints** in ten

@@ -2,18 +2,19 @@
 
 The pure-mathematics **A6d.2e.2c.3** gate is closed in **122 endpoints**
 across ten modules, completing parent **2c** (411 endpoints across its
-five layers). The registered combined current-source audit passes **7,073
+five layers). The registered combined current-source audit passes **7,215
 exact endpoints**, retains every prior name and uses only standard axioms.
-All **2,923 local source/audit modules**, **2,930 main pins** and **71 focused
+All **2,949 local source/audit modules**, **2,956 main pins** and **72 focused
 receipts** are current. See [the proof receipt](benchmarks/sea-eta-newton-composition-proofs.json).
-Whole eta generation **2d** and complete SEA cost remain open.
+Whole eta generation **2d** is closed in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md). Complete SEA cost remains open.
 
 The proved contract covers both actual eta recovery orders, original-input heights and
 complete costs, a single computed j-basis preparation, every retained
 positive residual, and the actual returned integer/composite-ring arrays.
 Norm identities supply recurrence and extraction premises. A prior
 successful Newton execution or successful residual check is not a premise.
-Whole-generator validation, trim/reverse and metadata remain the next 2d gate.
+Whole-generator validation, trim/reverse and metadata are closed in
+[142 further endpoints](SEA_ETA_GENERATOR_WORK.md).
 
 ## Verified contracts
 
@@ -105,16 +106,11 @@ be prime for the integral eta identities; coefficient moduli may be composite
 when every required denominator is a unit. All retained allocation widths,
 zero extensions and canonical representatives are part of the result.
 
-## Next pure mathematics
+## Subsequent whole-entry closure and next mathematics
 
-1. **A6d.2e.2d:** compose whole-generator guards and primality/denominator
-   validation, all phase work, final trimming, reversal and metadata.
-2. **A6d.2e.3:** complete Elkies coefficient heights and arithmetic costs.
-3. **A6d.2e.4:** complete Atkin coefficient/cache heights and arithmetic costs.
-4. **A6d.2e.5:** complete SEA controller and deterministic fallback costs.
-5. **A6e.1:** actual auxiliary-prime search and selected-degree bounds.
-6. **A6e.2:** substitute bounds and prove the supported final asymptotic.
-
-These closures concern deterministic mathematics. Protocol execution,
-cryptographic distribution hypotheses and operational failure accounting
-remain the separately delegated workstream.
+Whole eta generation **2d** is closed in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md),
+completing the parent eta gate in 853 endpoints. Five mathematical gates
+remain: Elkies costs, Atkin costs, SEA controller/fallback costs,
+auxiliary-prime/degree bounds and the supported asymptotic, in that order.
+Protocol execution, cryptographic distribution hypotheses and operational
+failure accounting remain the separately delegated workstream.

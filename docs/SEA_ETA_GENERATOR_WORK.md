@@ -1,10 +1,13 @@
 # Whole eta-generator mathematics
 
-The pure-mathematics **A6d.2e.2d** gate remains open pending native replay,
-registered compilation and the combined audit. **142 endpoints across
-13 modules** compile directly with zero diagnostics at **2048 MiB** on
-Lean 4.35.0-rc3. The published combined audit still has 7,073 endpoints;
-this extension is not yet registered in that published scope.
+The pure-mathematics **A6d.2e.2d** gate is closed in **142 endpoints
+across thirteen modules**, completing parent **A6d.2e.2** (853 endpoints).
+All direct and registered compilations pass at **2048 MiB** with zero
+diagnostics on Lean 4.35.0-rc3. The combined current-source audit passes
+**7,215 exact endpoints**, retaining every preceding name with only standard
+axioms, **2,949 local source/audit modules**, **2,956 current main pins**
+and **72 current focused receipts**. See [the proof receipt](benchmarks/sea-eta-generator-proofs.json).
+The complete SEA cost and asymptotic gates remain open.
 
 The preceding [actual-input composition](SEA_ETA_NEWTON_COMPOSITION.md)
 closed both complete eta cores. This extension composes the real public
@@ -66,22 +69,54 @@ The native division guard never requires its stopping square to fit a word.
 Mathematical correctness is over unbounded integers; its interpretation as
 native CSharp execution uses this explicit representable-input domain.
 
-The native checker is under validation. It covers literal public generators,
+The [source-pinned native checker](benchmarks/sea-eta-generator-checks.json)
+passes with byte-stable replay. It covers literal public generators,
 manual prime prefixes, conflicting invalid arguments, denominator rejection
 without preparation, both recovery orders and every trim/copy observation.
 Two native overflow probes are kept separate from supported-domain cases;
 Python must not allocate their enormous coefficient arrays. Prices are
 mathematical arithmetic/control/container units, not wall-clock or GC data.
 
-## Remaining exit work
+## Exact audit scope
 
-1. Finish native comparison and stable replay of its source-pinned receipt.
-2. Register all exact endpoints and audit targets, preserving old definitions.
-3. Pass the registered build and complete freshness/axiom audit; retain all
-   7,073 preceding names and refresh every focused receipt.
-4. Close **2d** and the parent eta gate only after those checks pass. Then
-   continue to Elkies, Atkin, SEA controller/fallback, auxiliary-prime/degree
-   bounds and the supported final asymptotic, in that order.
+| Module | Endpoints |
+| --- | ---: |
+| [SEAEtaLevelTrial](../lean/SEAEtaLevelTrial.lean) | 12 |
+| [SEAEtaLevelWork](../lean/SEAEtaLevelWork.lean) | 14 |
+| [SEAEtaLevelGuard](../lean/SEAEtaLevelGuard.lean) | 10 |
+| [SEAEtaTrim](../lean/SEAEtaTrim.lean) | 15 |
+| [SEAEtaTrimWork](../lean/SEAEtaTrimWork.lean) | 13 |
+| [SEAEtaNormalizeWork](../lean/SEAEtaNormalizeWork.lean) | 11 |
+| [SEAEtaEntryChecks](../lean/SEAEtaEntryChecks.lean) | 13 |
+| [SEAEtaEntryData](../lean/SEAEtaEntryData.lean) | 8 |
+| [SEAEtaEntryDomains](../lean/SEAEtaEntryDomains.lean) | 11 |
+| [SEAEtaNormalizedBounds](../lean/SEAEtaNormalizedBounds.lean) | 6 |
+| [SEAEtaNormalizedCore](../lean/SEAEtaNormalizedCore.lean) | 8 |
+| [SEAEtaGeneratorWork](../lean/SEAEtaGeneratorWork.lean) | 7 |
+| [SEAEtaGeneratorResults](../lean/SEAEtaGeneratorResults.lean) | 14 |
+
+Each companion `Audit` module names every public theorem explicitly.
+The combined audit retains all 7,073 earlier names. All 12 audit-configuration
+tests and owned lint/format checks pass. The native matrix has 2,063 level
+calls and 458 public calls per host: 318 ordered guard rejections, 72 eager
+denominator rejections and 68 successes. Successful arrays and metadata
+agree exactly across hosts and both recovery orders. It checks 1,044
+denominators, 936 trim guards, 140 trailing pops, 1,432 copied cells and 796
+reversed rows per host. The two native-only overflow probes are outside the
+proved representable-input domain and are reported separately.
+
+Generated full-entry work is 23,976,096,158 units for Python and
+24,006,385,110 for CSharp, below the common original-input allowance
+102,893,770,819,976,763. This is a deliberately loose proved model budget,
+not a wall-clock prediction or final asymptotic theorem.
+
+## Next mathematical gates
+
+1. **A6d.2e.3:** Elkies coefficient heights and complete arithmetic costs.
+2. **A6d.2e.4:** Atkin coefficient/cache heights and complete arithmetic costs.
+3. **A6d.2e.5:** SEA controller and deterministic fallback costs.
+4. **A6e.1:** actual auxiliary-prime search and selected-degree bounds.
+5. **A6e.2:** substitute bounds and prove the supported final asymptotic.
 
 This workstream remains deterministic mathematics. The separately delegated
 protocol files are preserved.

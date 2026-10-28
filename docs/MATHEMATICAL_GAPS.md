@@ -28,20 +28,20 @@ reference/pair component is documented in
 | 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
-### Six remaining mathematical gates
+### Five remaining mathematical gates
 
 These refine the two wider groups above. Newton/extraction composition
-**2c** is closed in [411 endpoints](SEA_ETA_NEWTON_COMPOSITION.md).
+**2c** is closed in [411 endpoints](SEA_ETA_NEWTON_COMPOSITION.md), and
+whole eta generation **2d** closes in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md).
 No protocol work is required to proceed with the following proofs.
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.2d: whole eta generator | Compose all accepted/rejected setup and generation work, trimming, reversal and metadata; derive caller domains and coefficient bounds from original inputs. |
-| 2 | A6d.2e.3: Elkies arithmetic | Derivatives, target and ODE recurrences, kernel construction/validation and signed eigenvalue selection, including exceptional branches, need complete coefficient bounds and costs. |
-| 3 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
-| 4 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
-| 5 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |
-| 6 | A6e.2: supported asymptotic | Substitute those proved parameter bounds into complete budgets. State the classical bound and deterministic SEA fallback guarantee precisely; retain any faster heuristic explicitly. |
+| 1 | A6d.2e.3: Elkies arithmetic | Derivatives, target and ODE recurrences, kernel construction/validation and signed eigenvalue selection, including exceptional branches, need complete coefficient bounds and costs. |
+| 2 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
+| 3 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
+| 4 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |
+| 5 | A6e.2: supported asymptotic | Substitute those proved parameter bounds into complete budgets. State the classical bound and deterministic SEA fallback guarantee precisely; retain any faster heuristic explicitly. |
 
 Existing correctness theorems remain in force for their stated domains.
 These are primarily missing complete cost compositions and parameter
@@ -74,9 +74,9 @@ complete j-unit costs, raw-one inverse acceptance and formal/canonical
 host-array equality are derived. The native matrix passes 277 calls per
 host against independent references, reaching 171-bit coefficients. See
 [the seed proof map](SEA_ETA_SEED_WORK.md). **A6d.2e.2b** now closes selected parameters and weighted sums.
-Next **2c** is both Newton/extraction orders; **2d** is whole-generator/
-rejection composition. The parent
-eta and complete SEA coefficient-cost gates remain open.
+Complete Newton/extraction **2c** and whole-generator **2d** are closed
+below, completing the parent eta gate. Complete SEA coefficient costs
+remain open.
 
 **A6d.2e.2b closes 166 mathematical endpoints** in fourteen modules,
 all compiled at 2048 MiB with zero diagnostics. Actual least-scale search,
@@ -89,8 +89,8 @@ pre-Newton calls per language against independent differential-series
 references, including 652-bit scalar powers and 337-bit raw row values.
 See [the power-sum proof map](SEA_ETA_POWER_SUM_WORK.md).
 **A6d.2e.2c** is closed below, including both Newton/extraction routes
-and residuals. Next **2d** is whole-generator/rejection composition. The
-parent eta and complete SEA coefficient-cost gates remain open.
+and residuals. Whole eta generation **2d** is also closed below. The
+complete SEA coefficient-cost gate remains open.
 
 
 **A6d.2e.2c kernel foundation: 51 endpoints** now prove exact floor
@@ -130,7 +130,8 @@ raw totals reach 816 bits. The kernel checkpoint passed
 6,868 exact endpoints with standard axioms only.
 See [the exact kernel contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
 Complete Newton loops **2c.2b** and actual eta inputs **2c.3** are
-closed below. Whole eta generation and complete SEA costs remain open.
+closed below. Whole eta generation is also closed below; complete SEA
+costs remain open.
 
 **A6d.2e.2c.2b closes 83 complete Newton-loop endpoints** in nine
 modules, all compiled at 2048 MiB with zero diagnostics. Actual generated
@@ -144,8 +145,8 @@ transcript is assumed. The 134-call native matrix per host now prices full
 loops while retaining every previous kernel check. The loop checkpoint
 passed 6,951 exact endpoints with standard axioms only.
 See [the complete loop contracts](SEA_ETA_NEWTON_LOOPS.md).
-Actual eta inputs **2c.3** are now closed below. Whole eta generation
-and complete SEA costs remain open.
+Actual eta inputs **2c.3** and whole eta generation **2d** are closed
+below. Complete SEA costs remain open.
 
 **A6d.2e.2c.3 closes 122 actual-input composition endpoints** in ten
 modules, all compiled at 2048 MiB with zero diagnostics. The actual weighted
@@ -158,13 +159,37 @@ thread their actual caches, charge basis preparation once and bound every
 accepted/rejected operation from original parameters, without using output
 values in the budget. No successful runtime transcript is assumed.
 The 140-case native matrix per host passes with byte-stable replay.
-The combined audit retains all 6,951 preceding names and passes **7,073
+That composition checkpoint retained all 6,951 preceding names and passed **7,073
 exact endpoints**, with standard axioms only, **2,923 local source/audit
 modules**, **2,930 current main pins** and **71 current focused receipts**.
 See [the actual-input proof map](SEA_ETA_NEWTON_COMPOSITION.md).
 This closes parent **2c** (411 endpoints across its five layers).
-Next is **2d**, whole eta generation. Six coarse mathematical gates remain;
-the eta and full SEA cost gates are still open.
+Whole eta generation **2d** is now closed below; complete SEA costs
+remain open.
+
+**A6d.2e.2d closes 142 whole eta-generator endpoints** in thirteen
+modules, all compiled at 2048 MiB with zero diagnostics. Manual primality,
+ordered lazy signed validation and eager denominator checks derive all
+mathematical classes from original arguments, with no second prime scan.
+The cached actual core composes with final trim/copy/reversal; every
+low-first coefficient, canonical modular image, leading monic row and
+metadata field is correct. Success is equivalent to valid arguments and
+unit denominators. Original parameters bound complete accepted and rejected
+arithmetic/control/container work, including the final CSharp increment
+after a discovered factor. Native interpretation has an explicit
+representable-input domain; no measured output height or successful
+runtime transcript is assumed.
+The native replay checks 2,063 manual level prefixes and 458 public calls
+per host, including 318 guard and 72 denominator rejections, with 68 exact
+successful arrays; replay is byte-stable. The combined audit retains all
+7,073 preceding names and passes **7,215 exact endpoints**, standard axioms
+only, with **2,949 local source/audit modules**, **2,956 current main pins**
+and **72 current focused receipts**. See [the complete entry proof map](SEA_ETA_GENERATOR_WORK.md).
+This closes parent **A6d.2e.2** (853 endpoints); the separate series-ring
+foundation contributes 240 earlier endpoints. **Five mathematical gates
+remain**, starting with **A6d.2e.3 Elkies arithmetic costs**. The complete
+SEA cost and asymptotic gates remain open.
+
 
 
 

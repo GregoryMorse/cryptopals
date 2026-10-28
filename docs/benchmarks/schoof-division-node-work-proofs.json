@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T12:08:31.392284+00:00",
+  "recordedAtUtc": "2026-10-28T16:14:01.480769+00:00",
   "passed": true,
   "status": "A6d.1c.2a-local-arithmetic-closed-A6d.1c.2b-weighted-memo-entry-open",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -91,8 +91,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 7073,
-  "localDependencyModules": 2923,
+  "combinedMathematicalEndpoints": 7215,
+  "localDependencyModules": 2949,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -948,7 +948,7 @@
       "querySourceSha256": "8f4203894f707ef351de5bcc76e0c7bb7e6eff6a741a061dca5ccad4fd101833"
     },
     {
-      "name": "SeriesCoefficientWork",
+      "name": "SeriesCoefficientWork01",
       "modules": [
         "SEAEtaParameterBounds",
         "SEAEtaParameterWork",
@@ -995,13 +995,35 @@
         "SEAEtaNewtonTotalBridge",
         "SEAEtaNewtonSourceInputs",
         "SEAEtaNewtonHistoryBounds",
-        "SEAEtaNewtonNormSource",
+        "SEAEtaNewtonNormSource"
+      ],
+      "theorems": 496,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "3b58b57571bb5693a1f33e371d7dae2a9e85144ccbfef6d4b856a1b53c128daf"
+    },
+    {
+      "name": "SeriesCoefficientWork02",
+      "modules": [
         "SEAEtaNewtonSourceExtraction",
         "SEAEtaNewtonPolynomialInputs",
         "SEAEtaNewtonCanonical",
         "SEAEtaNewtonPolynomialSource",
         "SEAEtaNewtonCoreWork",
         "SEAEtaNewtonCoreResults",
+        "SEAEtaLevelTrial",
+        "SEAEtaLevelWork",
+        "SEAEtaLevelGuard",
+        "SEAEtaTrim",
+        "SEAEtaTrimWork",
+        "SEAEtaNormalizeWork",
+        "SEAEtaEntryChecks",
+        "SEAEtaEntryData",
+        "SEAEtaEntryDomains",
+        "SEAEtaNormalizedBounds",
+        "SEAEtaNormalizedCore",
+        "SEAEtaGeneratorWork",
+        "SEAEtaGeneratorResults",
         "SEAEtaEulerBounds",
         "SEAEtaEulerWork",
         "SEAEtaSubstituteWork",
@@ -1023,7 +1045,16 @@
         "SEASeriesPowerWork",
         "SEASeriesPowerSemantics",
         "SEASeriesInverseStep",
-        "SEASeriesInverseState",
+        "SEASeriesInverseState"
+      ],
+      "theorems": 498,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "a9003d5f4ac92eadeedd1c5d6ec8ad61d0e6929f809c4dd89eff3e60c6a2c30c"
+    },
+    {
+      "name": "SeriesCoefficientWork03",
+      "modules": [
         "SEASeriesInverseLoop",
         "SEASeriesInverseWork",
         "SEASeriesDotWork",
@@ -1031,10 +1062,10 @@
         "SEASeriesMultiplyWork",
         "SEASeriesInverseBounds"
       ],
-      "theorems": 951,
+      "theorems": 99,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "5d3dea71577773f4b767f2f48b074721fa083414a1b0e7c5f57333c28c0bc456"
+      "querySourceSha256": "67180057dcb641ac21b5bc48c7b5f0b1d9aafde14f49b9a454d28a674fc12f2d"
     }
   ],
   "theoremNames": [
@@ -3651,10 +3682,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "c56bcace4dd8212b161e7d1e3e6976d1a208cec80e72a234eacecfbff8022075",
+    "lean/lakefile.toml": "81b6eb30cfc7559761c2c76316ac2d45da844276fa83da98ad56aa53a0e32b79",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "0a4ac47bb5bdee01d336fce0aec271ae2694c64144e701ab951590bb2583434a",
+    "scripts/check_mathematical_proofs.py": "e2204f14a7d6628a55f3ce22ac401302753ddf7757aee3d13a6b555bce967728",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -3669,7 +3700,7 @@
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
     "CSharp/Set8/Schoof.cs": "21625f01ca5b5cd098553ee5af67b28176a856c1f450797fc5a4d3fd4ec9dc86",
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
-    "tests/test_mathematical_configuration.py": "476c3d940bb0f82af197ecf8d441cd103bcaa8010faeb8c5afb1692b82b0e46d",
+    "tests/test_mathematical_configuration.py": "841c0ef50186c183d3bd73928dc4e88b99b25675496411b38837722253d04198",
     "lean/SchoofMemoCacheQuery.lean": "96c0d3008416d1e7ec07448c8a951ec20cf087ec1077988b01e00b008acbba5a",
     "lean/AuditSchoofMemoCacheQuery.lean": "e8f1ff942fe914e92ebf7d32129cd04ae5001fe216e02b04b7a3b04aa69255c8",
     "lean/SchoofWeightedMemo.lean": "996bfd8034b93da7369e39dd25a3e138950eb276195bfa38f91a989129381e2e",
@@ -4533,7 +4564,33 @@
     "lean/SEAEtaNewtonCoreWork.lean": "d862434e5ab4804c5975b454c9c6023ba7c1bb22a97f0ed54ab7c3d5d0884def",
     "lean/AuditSEAEtaNewtonCoreWork.lean": "1a5cad7f90fc5cf61594d0f183525b1c959bc8e9f64d06706a5891f62347ce2f",
     "lean/SEAEtaNewtonCoreResults.lean": "b041750333fe1550a724e09a3941f465b80e7250100633ca65421e4cd3464139",
-    "lean/AuditSEAEtaNewtonCoreResults.lean": "45272899e63bc8d38cdd59aa38c973bbfefebd0e15a4bc3058a0170a073bd3ce"
+    "lean/AuditSEAEtaNewtonCoreResults.lean": "45272899e63bc8d38cdd59aa38c973bbfefebd0e15a4bc3058a0170a073bd3ce",
+    "lean/SEAEtaLevelTrial.lean": "e049a5b938954ff5812acd9dd033e7013744371775471b21b9dba46f43347719",
+    "lean/AuditSEAEtaLevelTrial.lean": "20b377c9860d5640ece46ebaf7abd8e956f7755abdc314b55889084583c157d1",
+    "lean/SEAEtaLevelWork.lean": "a08742ba68e2fd0842e1b22ec813c688c106f557c11cb2242009ce4d3eea8a0c",
+    "lean/AuditSEAEtaLevelWork.lean": "e4eff2e070ba629c5d812e2c866e280001290e4ab347e8eda0d63da5b5bef4c3",
+    "lean/SEAEtaLevelGuard.lean": "3102b9d76a1043ca41e29c163277f4aa8654048f06f4dd3687c5973eb497f779",
+    "lean/AuditSEAEtaLevelGuard.lean": "70d9c66157a3dac3370755e8b1434ee2309856d843bfe99e55dabf5b056afb54",
+    "lean/SEAEtaTrim.lean": "d4fcf9c2b048c2e56f96b97ad9cb66afebf59866fc7ba02ab49b06e41e5853ed",
+    "lean/AuditSEAEtaTrim.lean": "44e32257f94a7cdd17686f2622c171d02c678dc57b9700d1b27b84b85bc20937",
+    "lean/SEAEtaTrimWork.lean": "10b7cfc4daaa442e5e60feaafa3644ce5b88f01272c10807a3698e3e9fc02268",
+    "lean/AuditSEAEtaTrimWork.lean": "552de07df1b6a91884ad237e27395e4e7b365f11e6d44de6e38b30093061b8ec",
+    "lean/SEAEtaNormalizeWork.lean": "c9578881b9e0c25329d40a501218ed8a63fc28da881081d877958d805406851d",
+    "lean/AuditSEAEtaNormalizeWork.lean": "bc04eef1d256929d3322bebfda9eff6274b508b3332c7f0090182ea8c16d485a",
+    "lean/SEAEtaEntryChecks.lean": "d480c0f80ff9f41f3f7d4f964858300859edc88f0f6f32f250c09721f5254909",
+    "lean/AuditSEAEtaEntryChecks.lean": "7af321f83d3738ea5fdc6bbba0ef5730bdf822c5d7c5281e7eefa1167a036365",
+    "lean/SEAEtaEntryData.lean": "025e3f6b8400ffc01be396a3adec8bef9a347260278dfbd6ca2232c06ffa0d83",
+    "lean/AuditSEAEtaEntryData.lean": "c652eb627c92d2575d28fa3ec27b83d82da9fbeffda5c05b7a4314f7c9e28bee",
+    "lean/SEAEtaEntryDomains.lean": "e7a9ca122be543aabf4dbdc89780e4e7bf748d00e1c971bbe260c204b4951f7f",
+    "lean/AuditSEAEtaEntryDomains.lean": "f029b72326e2c96d68a9b3ceb05770f6c9bbd41b12f319ffcba873af1292413f",
+    "lean/SEAEtaNormalizedBounds.lean": "5d732eb069aaa1afc2c553a31f86937f0531e6b693b8469207b56e1b8422182e",
+    "lean/AuditSEAEtaNormalizedBounds.lean": "d92bcce0bdaa3ebbfdd2b55441674014de18e3f145d954a1636ef3bff8450a8d",
+    "lean/SEAEtaNormalizedCore.lean": "11e6a81dc35ca51d315abdcecabca70c22b7446a1200468d5dbae7b30652adeb",
+    "lean/AuditSEAEtaNormalizedCore.lean": "607dc1a87f4f47a4cca96b49235d3575ac3ce8f987c3f1f17f77e057f4a4743c",
+    "lean/SEAEtaGeneratorWork.lean": "ba0413b0cabba940c1c1759fc5b0cd85f524e74f98582ef7f095a4d54f8d2fa5",
+    "lean/AuditSEAEtaGeneratorWork.lean": "8d5d4184c886dae312f1ca3d68f11608a2b7dbc40b70de92a2bd7374fb0222eb",
+    "lean/SEAEtaGeneratorResults.lean": "21198398a8e01da90107655db0b66aa0220755847bffe3cd9ec965f6e0fd9986",
+    "lean/AuditSEAEtaGeneratorResults.lean": "47032ee905da75ae3fa249a28a71cf95f94c072d549590820d4bad2cf4460aa3"
   },
   "pureMathematicsOnly": true,
   "rawBasePrefixBoundsDerived": true,
@@ -4592,7 +4649,7 @@
   "completeMemoEntryAndSessionArithmeticCost": false,
   "fullSchoofCost": false,
   "fullSEACost": false,
-  "nextPureMathSubgate": "A6d.2e.2d whole eta generator",
+  "nextPureMathSubgate": "A6d.2e.3 Elkies arithmetic costs",
   "remainingPreparationSubgates": [],
   "remainingPureMathCostRounds": [
     "A6d.2",
@@ -4643,7 +4700,7 @@
   "subsequentCompleteRetryReceipt": "schoof-retry-work-checks.json",
   "subsequentClassicalCounterBoundaryGateClosed": true,
   "subsequentCounterBoundaryReceipt": "schoof-counter-boundary-work-proofs.json",
-  "currentMathRemainingExits": 6,
+  "currentMathRemainingExits": 5,
   "subsequentSeaSeriesArithmeticGateClosed": true,
   "subsequentSeaSeriesReceipt": "sea-series-arithmetic-work-proofs.json",
   "subsequentSeaSeriesLoopGateClosed": true,
@@ -4663,5 +4720,7 @@
   "subsequentEtaCompleteNewtonLoopsClosed": true,
   "subsequentEtaCompleteNewtonLoopsReceipt": "sea-eta-newton-loop-proofs.json",
   "subsequentActualEtaInputCompositionClosed": true,
-  "subsequentActualEtaInputCompositionReceipt": "sea-eta-newton-composition-proofs.json"
+  "subsequentActualEtaInputCompositionReceipt": "sea-eta-newton-composition-proofs.json",
+  "subsequentWholeEtaGeneratorClosed": true,
+  "subsequentWholeEtaGeneratorReceipt": "sea-eta-generator-proofs.json"
 }

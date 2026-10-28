@@ -1,15 +1,15 @@
 # Newton source-order arithmetic work
 
 This is **A6d.2e.2c.2a**, a pure-mathematics kernel substep of the two
-complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop endpoints](SEA_ETA_NEWTON_LOOPS.md). Actual-input **2c.3** is closed in [122 further endpoints](SEA_ETA_NEWTON_COMPOSITION.md), completing parent **2c**. Whole eta generation and complete SEA costs remain open.
+complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop endpoints](SEA_ETA_NEWTON_LOOPS.md). Actual-input **2c.3** is closed in [122 further endpoints](SEA_ETA_NEWTON_COMPOSITION.md), completing parent **2c**. Whole eta generation is closed in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md); complete SEA costs remain open.
 
 ## Exact proof contracts
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit passes **7,073 exact
-endpoints**, retaining all preceding 6,868 names. Its **2,923 local
-source/audit modules**, **2,930 main pins** and all **71 focused receipts**
+are registered; the combined current-source audit passes **7,215 exact
+endpoints**, retaining all preceding 6,868 names. Its **2,949 local
+source/audit modules**, **2,956 main pins** and all **72 focused receipts**
 are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |
@@ -23,8 +23,8 @@ are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-
 The source boundary is the retained and polynomial Newton loops in
 `Python/Set8/eta_modular.py` and `CSharp/Set8/EtaModular.cs`. The generic
 division model is used for positive stage denominators; stage zero returns
-the initial unit without calling division. Both full-loop caller proofs
-remain open. No successful whole transcript is an input to a cost theorem.
+the initial unit without calling division. Both full-loop caller proofs are closed in the subsequent
+[83-endpoint composition](SEA_ETA_NEWTON_LOOPS.md). No successful whole transcript is an input to a cost theorem.
 
 If positive source row j has height at most j*C, let
 `K=C+precision.size+stages.size+1`. Previous coefficient row i has envelope
@@ -77,5 +77,4 @@ pins all source. All 11 audit-configuration tests and owned lint/format pass.
 
 1. **2c.2b is closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md):** actual generated products, stage/outer controls, both complete loops, recurrence-derived integer/composite recovery and complete host agreement. The earlier kernel totals above retain their narrower scope; the extended native receipt also prices full loops.
 2. **2c.3 is closed in [122 endpoints](SEA_ETA_NEWTON_COMPOSITION.md):** actual weighted sums and j basis, both complete recovery orders and costs, all retained residuals and exact returned arrays.
-3. **2d:** whole-generator validation/rejection, trimming, reversal and
-   metadata, then the remaining Elkies/Atkin/controller and asymptotic gates.
+3. **2d is closed in [142 endpoints](SEA_ETA_GENERATOR_WORK.md):** complete entry and rejection, final trim/copy/reversal and exact metadata. Elkies/Atkin/controller costs and asymptotic bounds remain open.
