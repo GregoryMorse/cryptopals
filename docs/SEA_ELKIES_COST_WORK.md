@@ -20,26 +20,43 @@ gates; they do not add challenge rows or close the full SEA cost gate.
 
 ## Current source checkpoint
 
-`SEAFieldScalarWork` and `SEAFieldPowerWork` compile directly with zero
-diagnostics at 2048 MiB on Lean 4.35.0-rc3. Normalization retains the actual
-CSharp one-remainder/conditional-add policy. All four scalar operations
-derive canonical outputs and uniform prices. Manual scalar powers include
-signed input reduction, initial guards, parity/shift/terminal controls,
-the actual square-and-multiply count and the unused final square. Their
-mathematical domain is every positive modulus, with no primality premise.
+All **141 endpoints across twelve modules** compile directly with zero
+diagnostics at **2048 MiB** on Lean 4.35.0-rc3. The literal-source preflight
+passes for Python and CSharp; the full native comparison is in progress.
+Registered compilation and the combined freshness/axiom audit remain open.
+The published scope above is unchanged until those gates pass.
 
-`SEAElkiesFallingWork` and `SEAElkiesMonomialScale` are in progress. The
-second coordinate's coefficient loop receives the first loop's actual
-returned value. Heights use the original coefficient size, derivative
-orders and row/column dimensions, without an output-height premise.
+The new contracts cover one-remainder conditional normalization, all four
+scalar operations, complete manual square-and-multiply, both unreduced
+falling-factor loops, both monomial routes and source evaluation order,
+every accumulation prefix, original array indices and all nested guard
+prices. The whole scalar partials have original-input budgets, canonical
+returns and exact equality across languages and raw/reduced routes. Large
+orders and empty rows are covered. The polynomial identity holds for every
+order over every commutative ring, including positive characteristic.
+Actual returned eta data derives all caller dimensions and coefficient
+bounds from the original validated generator arguments; no measured output
+height or external primality certificate is supplied.
 
-Remaining work in 3a is the complete term/row/table source fold, general
-iterated-partial semantics, actual eta-output input bounds, native
-comparison, registered compilation and combined current-source axiom audit.
-Both scalar partial routes must be checked, including nonzero integer
-coefficients that reduce to zero, sparse rows, out-of-range derivative
-orders, negative inputs and exponent zero. A typed coefficient that is zero
-must not cause an extra skip absent from the integer source.
+| Module | Endpoints |
+| --- | ---: |
+| [SEAFieldScalarWork](../lean/SEAFieldScalarWork.lean) | 14 |
+| [SEAFieldPowerWork](../lean/SEAFieldPowerWork.lean) | 16 |
+| [SEAElkiesFallingWork](../lean/SEAElkiesFallingWork.lean) | 13 |
+| [SEAElkiesMonomialScale](../lean/SEAElkiesMonomialScale.lean) | 12 |
+| [SEAElkiesMonomialWork](../lean/SEAElkiesMonomialWork.lean) | 10 |
+| [SEAElkiesPartialStep](../lean/SEAElkiesPartialStep.lean) | 10 |
+| [SEAElkiesPartialStream](../lean/SEAElkiesPartialStream.lean) | 12 |
+| [SEAElkiesPartialLayout](../lean/SEAElkiesPartialLayout.lean) | 12 |
+| [SEAElkiesPartialControl](../lean/SEAElkiesPartialControl.lean) | 12 |
+| [SEAElkiesPartialSemantics](../lean/SEAElkiesPartialSemantics.lean) | 13 |
+| [SEAElkiesPartialWork](../lean/SEAElkiesPartialWork.lean) | 12 |
+| [SEAElkiesPartialInputs](../lean/SEAElkiesPartialInputs.lean) | 5 |
+
+The native matrix includes nonzero integer coefficients that reduce to
+zero, sparse/empty rows, orders beyond the degree, signed large inputs,
+exponent zero and both eta recovery orders. Quotient and tangent operation
+body prices and all later Elkies stages remain the ordered 3b-3e exits.
 
 Prices are mathematical arithmetic/control/container units. They are not
 wall-clock measurements or a final asymptotic. Protocol execution and

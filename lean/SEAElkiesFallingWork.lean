@@ -154,6 +154,7 @@ theorem complete_cost (index count width inputBits : Nat) (value : Int)
   have body := (run_bounds index count 0 count width inputBits value hi hc (by omega) bounded).2
   have setup := SchoofSubtractionRowWork.charge_of_sizes count 0 width.size 0
     (by simpa only [Int.natAbs_natCast] using Nat.size_le_size hc) (by decide)
+  change charge count 0 ≤ (width.size+0+1)^2 at setup
   simp only [Nat.add_zero] at setup
   change charge count 0+2+(run index count count 0 value).work ≤ _
   unfold budget
