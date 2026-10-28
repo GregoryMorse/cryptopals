@@ -102,8 +102,10 @@ theorem residue_power (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)]
     SchoofSourceBinaryPower.loop_meaning (SchoofModularProductWork.manual p initial)
       (SchoofCachedPowerWork.residue p initial) (fun left right => SchoofCachedPowerWork.manual_residue p initial left right valid)]
   have one : SchoofCachedPowerWork.residue p initial [1]=1 := by
-    simp only [SchoofCachedPowerWork.residue,denote,castCoefficients,Int.cast_one,
-      fromCoefficients_cons,fromCoefficients_empty,mul_zero,add_zero,map_one]
+    unfold SchoofCachedPowerWork.residue denote
+    simp only [castCoefficients,Int.cast_one,fromCoefficients_cons,fromCoefficients_empty,
+      mul_zero,add_zero]
+    exact map_one (AdjoinRoot.mk _)
   rw [one,_root_.one_mul]
 
 theorem value_polynomial (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)]

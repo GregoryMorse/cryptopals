@@ -1,0 +1,10 @@
+import SEAQuotientArithmeticWork
+
+#print axioms Cryptopals.SEAQuotientArithmeticWork.original_bounds
+#print axioms Cryptopals.SEAQuotientArithmeticWork.initialized_cache
+#print axioms Cryptopals.SEAQuotientArithmeticWork.returned_value_safe
+#print axioms Cryptopals.SEAQuotientArithmeticWork.cache_preserved
+#print axioms Cryptopals.SEAQuotientArithmeticWork.complete_cost
+#print axioms Cryptopals.SEAQuotientArithmeticWork.whole_operation_closed
+#print axioms Cryptopals.SEAQuotientArithmeticWork.remainder_at_root
+#print axioms Cryptopals.SEAQuotientArithmeticWork.returned_at_root

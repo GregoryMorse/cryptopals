@@ -1,0 +1,14 @@
+import SEAQuotientReductionWork
+
+#print axioms Cryptopals.SEAQuotientReductionWork.csharp_retains_cache
+#print axioms Cryptopals.SEAQuotientReductionWork.python_dispatch
+#print axioms Cryptopals.SEAQuotientReductionWork.value_normalized
+#print axioms Cryptopals.SEAQuotientReductionWork.value_length
+#print axioms Cryptopals.SEAQuotientReductionWork.value_bounded
+#print axioms Cryptopals.SEAQuotientReductionWork.cache_bounded
+#print axioms Cryptopals.SEAQuotientReductionWork.reciprocal_preserved
+#print axioms Cryptopals.SEAQuotientReductionWork.modulus_monic
+#print axioms Cryptopals.SEAQuotientReductionWork.value_polynomial
+#print axioms Cryptopals.SEAQuotientReductionWork.host_values_agree
+#print axioms Cryptopals.SEAQuotientReductionWork.budget_count_mono
+#print axioms Cryptopals.SEAQuotientReductionWork.complete_cost

@@ -1,0 +1,11 @@
+import SEAQuotientDivisionWork
+
+#print axioms Cryptopals.SEAQuotientDivisionWork.success_iff_gcd_one
+#print axioms Cryptopals.SEAQuotientDivisionWork.rejection_exact
+#print axioms Cryptopals.SEAQuotientDivisionWork.returned_product
+#print axioms Cryptopals.SEAQuotientDivisionWork.returned_shape
+#print axioms Cryptopals.SEAQuotientDivisionWork.returned_bounded
+#print axioms Cryptopals.SEAQuotientDivisionWork.reciprocal_preserved
+#print axioms Cryptopals.SEAQuotientDivisionWork.cache_bounded
+#print axioms Cryptopals.SEAQuotientDivisionWork.complete_cost
+#print axioms Cryptopals.SEAQuotientDivisionWork.returned_at_root

@@ -32,7 +32,7 @@ theorem success_iff_gcd_one (cache : Cache) :
   have inverse := SEAQuotientInverseWork.success_iff_gcd_one csharp p initial right valid positive normalized cache
   unfold step
   dsimp only
-  split <;> simp_all only [Option.isSome_none,Option.isSome_some,Bool.false_eq_true]
+  split <;> simp_all only [Option.isSome_none,Option.isSome_some,Bool.false_eq_true,true_iff]
 
 theorem rejection_exact (cache : Cache)
     (failed : (SEAQuotientInverseWork.step csharp p initial right valid positive normalized cache).value=none) :
@@ -52,7 +52,7 @@ theorem returned_product (cache : Cache) (answer : List Int)
   · contradiction
   next inverse found =>
     refine ⟨inverse,found,Option.some.inj returned,?_⟩
-    simp only [found]
+    rfl
 
 theorem returned_shape (cache : Cache) (answer : List Int)
     (returned : (step csharp p initial left right valid positive normalized cache).value=some answer) :
@@ -103,7 +103,8 @@ theorem complete_cost (height width : Nat) (within : p < 2^height)
   unfold step
   dsimp only
   split
-  · unfold budget
+  · dsimp only
+    unfold budget
     omega
   next inverse found =>
     have inverseBound := SEAQuotientInverseWork.returned_bounded csharp p initial right valid positive normalized

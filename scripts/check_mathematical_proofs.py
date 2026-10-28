@@ -226,6 +226,16 @@ MODULES = (
     "SEATangentSemantics",
     "SEAFieldTangentWork",
     "SEAFieldTangentDomain",
+    "SEAQuotientReductionWork",
+    "SEAQuotientProductWork",
+    "SEAQuotientSumWork",
+    "SEAQuotientConstantWork",
+    "SEAQuotientConstructionWork",
+    "SEAQuotientInverseWork",
+    "SEAQuotientInverseAgreement",
+    "SEAQuotientPowerWork",
+    "SEAQuotientDivisionWork",
+    "SEAQuotientArithmeticWork",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2200,8 +2210,16 @@ def main() -> None:
         "The tangent quotient has exactly the original value-divisor unit "
         "domain, even at composite moduli; no extra tangent restriction is "
         "assumed. The scalar implementation instantiates every body contract. "
-        "Quotient-polynomial operation bodies and all target-program cost "
-        "compositions, kernel construction/validation, signed selection and "
+        "A6d.2e.3b.2a adds 95 generic quotient-adapter endpoints. Both "
+        "actual reducer policies, constructor seed, signed constants, "
+        "products, sums, subtraction, checked inverse/division and binary "
+        "powers have complete original-input budgets and retained cache "
+        "invariants, including rejection and unused final squares. Exact "
+        "inverse-array agreement is proved in the whole quotient ring, "
+        "including repeated factors and zero divisors. Operator meanings "
+        "and canonical output domains follow from original monic input. "
+        "Complete sparse tangent/quotient partials and all target-program "
+        "cost compositions, kernel construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "

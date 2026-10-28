@@ -1,0 +1,10 @@
+import SEAQuotientConstantWork
+
+#print axioms Cryptopals.SEAQuotientConstantWork.value_normalized
+#print axioms Cryptopals.SEAQuotientConstantWork.value_exact
+#print axioms Cryptopals.SEAQuotientConstantWork.value_constant
+#print axioms Cryptopals.SEAQuotientConstantWork.value_bounded
+#print axioms Cryptopals.SEAQuotientConstantWork.cache_bounded
+#print axioms Cryptopals.SEAQuotientConstantWork.reciprocal_preserved
+#print axioms Cryptopals.SEAQuotientConstantWork.host_values_agree
+#print axioms Cryptopals.SEAQuotientConstantWork.complete_cost

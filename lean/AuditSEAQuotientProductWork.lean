@@ -1,0 +1,12 @@
+import SEAQuotientProductWork
+
+#print axioms Cryptopals.SEAQuotientProductWork.value_normalized
+#print axioms Cryptopals.SEAQuotientProductWork.value_length
+#print axioms Cryptopals.SEAQuotientProductWork.csharp_state_fixed
+#print axioms Cryptopals.SEAQuotientProductWork.value_bounded
+#print axioms Cryptopals.SEAQuotientProductWork.cache_bounded
+#print axioms Cryptopals.SEAQuotientProductWork.reciprocal_preserved
+#print axioms Cryptopals.SEAQuotientProductWork.value_polynomial
+#print axioms Cryptopals.SEAQuotientProductWork.host_values_agree
+#print axioms Cryptopals.SEAQuotientProductWork.complete_cost
+#print axioms Cryptopals.SEAQuotientProductWork.step_closed
