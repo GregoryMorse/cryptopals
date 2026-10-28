@@ -1,5 +1,31 @@
 # Mathematics-first work queue
 
+**A6d.2e.3a closes 148 scalar-partial endpoints** in thirteen modules,
+all direct/registered sources and new queries at 2048 MiB. They prove
+conditional signed normalization, complete manual powers including unused
+final squares, unreduced falling-factor prefixes, both monomial evaluation
+orders, actual sparse indices and every accumulation/control prefix.
+Both raw and reduced scalar partials have original-input complete budgets,
+canonical returns and exact host/route equality. The iterated-partial
+identity holds over every commutative ring and every derivative order,
+including positive characteristic and orders beyond the degree.
+Actual returned eta data supplies caller bounds from original validated
+arguments. Native index safety covers increments, both terminal cursors,
+selected exponents and falling subtractions, from original allocation bounds.
+No measured output height or successful runtime transcript is assumed.
+The native replay passes 2,888 calls per host, including 896 genuine eta
+cases from both recovery orders; every ordered observation matches and
+replay is byte-stable. The combined audit retains all 7,215 preceding names
+and passes **7,363 exact endpoints**, standard axioms only, **2,976 local
+source/audit modules**, **2,983 current main pins** and **73 current focused
+receipts**. See [the Elkies proof map](SEA_ELKIES_COST_WORK.md).
+Five coarse curve-order mathematics gates remain. Within Elkies, **3b** is
+next: all target-construction routes, including quotient/tangent operation
+body costs. **3c** covers recurrences/kernel construction, **3d** validation
+and signed eigenvalues, and **3e** the complete attempt. Full Elkies and SEA
+cost and asymptotic gates remain open.
+
+
 Checkpoint: 2026-10-28. This is a decomposition of the existing
 [remaining-gap queue](REMAINING_GAPS.md), not a new claim that every parent
 row is a missing mathematical theorem. Per the current instruction, this
@@ -37,7 +63,7 @@ No protocol work is required to proceed with the following proofs.
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.3: Elkies arithmetic | Derivatives, target and ODE recurrences, kernel construction/validation and signed eigenvalue selection, including exceptional branches, need complete coefficient bounds and costs. |
+| 1 | A6d.2e.3: Elkies arithmetic | Scalar partials **3a are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**. Next **3b** is complete target construction, including quotient/tangent body prices; **3c** covers coefficient/ODE recurrences and kernel construction, **3d** validation and signed eigenvalues, **3e** the complete attempt. Include every exceptional/failed branch. |
 | 2 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
 | 3 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
 | 4 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |
@@ -181,8 +207,8 @@ representable-input domain; no measured output height or successful
 runtime transcript is assumed.
 The native replay checks 2,063 manual level prefixes and 458 public calls
 per host, including 318 guard and 72 denominator rejections, with 68 exact
-successful arrays; replay is byte-stable. The combined audit retains all
-7,073 preceding names and passes **7,215 exact endpoints**, standard axioms
+successful arrays; replay is byte-stable. That eta checkpoint retained all
+7,073 preceding names and passed **7,215 exact endpoints**, standard axioms
 only, with **2,949 local source/audit modules**, **2,956 current main pins**
 and **72 current focused receipts**. See [the complete entry proof map](SEA_ETA_GENERATOR_WORK.md).
 This closes parent **A6d.2e.2** (853 endpoints); the separate series-ring

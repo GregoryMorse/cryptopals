@@ -1,16 +1,19 @@
 # Elkies arithmetic costs
 
-This is the pure-mathematics **A6d.2e.3** workstream. The full gate remains
-open. The preceding [whole eta-generator gate](SEA_ETA_GENERATOR_WORK.md)
-is closed; the published combined mathematics audit has 7,215 exact
-endpoints. New work below is not yet part of that published scope.
+The pure-mathematics **A6d.2e.3a scalar-partial gate is closed** in
+**148 endpoints across thirteen modules**. The complete Elkies gate **3**
+remains open. All new direct/registered source compilations and axiom queries
+pass at **2048 MiB** on Lean 4.35.0-rc3. The current combined audit passes
+**7,363 exact endpoints**, retaining every preceding name with standard
+axioms only, **2,976 local source/audit modules**, **2,983 main pins** and
+**73 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
 
 ## Ordered proof exits
 
 | Subgate | Mathematical boundary | Required exit |
 | --- | --- | --- |
-| 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Quotient and tangent operation-body prices are instantiated in 3b. |
-| 3b | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
+| Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Quotient and tangent operation-body prices are instantiated in 3b. |
+| Next 3b | All target-construction routes | Compose the classic regular/exceptional target chain, generic field/whole-fiber quotient proposal and regular value/tangent route. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
 | 3c | Coefficient recurrences and kernel construction | Both Weierstrass recurrences, their actual comparison, exponential coefficients, retained powers, descending kernel extraction and all rejection checks, from original precision/field inputs. |
 | 3d | Kernel validation and signed eigenvalue | Complete quotient construction, division-polynomial membership, Velu target checks, Frobenius coordinates and signed scalar scan, including point exceptions, split attempts and unsuccessful exits. Reuse existing geometric correctness. |
 | 3e | Complete Elkies attempt | Compose the actual helper's guard, root, target, kernel and validation schedules. Charge every attempted route, discarded root and prior failure; derive original-input complete bounds. Only this closes parent 3. |
@@ -18,14 +21,13 @@ endpoints. New work below is not yet part of that published scope.
 These refine the first of the five remaining curve-order cost/parameter
 gates; they do not add challenge rows or close the full SEA cost gate.
 
-## Current source checkpoint
+## Verified mathematical contracts
 
-All **148 endpoints across thirteen modules** compile directly with zero
-diagnostics at **2048 MiB** on Lean 4.35.0-rc3. The full literal-source matrix
-passes 2,888 calls per host, including 896 genuine eta-input cases.
-Byte-stable replay, registered compilation and the combined audit are
-being checked.
-The published scope above is unchanged until those gates pass.
+All direct compilations have zero diagnostics. Registered builds, the
+combined freshness/axiom audit, all 12 audit-configuration tests and owned
+lint/format checks pass. The native replay is byte-stable. No new memory
+exception is required; existing cardinality queries retain their documented
+4 GiB allowance.
 
 The new contracts cover one-remainder conditional normalization, all four
 scalar operations, complete manual square-and-multiply, both unreduced
@@ -66,3 +68,40 @@ body prices and all later Elkies stages remain the ordered 3b-3e exits.
 Prices are mathematical arithmetic/control/container units. They are not
 wall-clock measurements or a final asymptotic. Protocol execution and
 cryptographic distribution claims remain outside this workstream.
+
+## Native evidence and interpretation
+
+The [source-pinned native receipt](benchmarks/sea-elkies-partial-checks.json)
+checks 2,888 calls per language: 1,800 small-grid cases, 192 large signed
+cases and 896 genuine eta-input cases. The latter use levels 3, 5, 7, 11,
+13, 17 and 19, verification 0/2, integer and modulo-101 generation and both
+recovery orders, with original generator-parameter coefficient bounds.
+An independent repeated polynomial derivative checks every result.
+All four language/raw/reduced routes agree, as do derivatives from both
+integer/modular generator contexts and both recovery orders.
+
+Per host the run checks 14,664 selected monomials, 23,546 unreduced falling
+products, 29,328 manual powers, 45,516 rounds, 29,812 accumulator updates,
+19,952 unused last squares, 61,544 normalizations, 14,664 raw products and
+14,664 partial-sum writes. Python inspects 16,282 rows and 23,976 cells;
+CSharp inspects 12,438 rows and 15,516 cells because it starts at the orders.
+All observed operands, results and prefixes agree with the source models.
+Complete generated work is 1,833,696,093 units for Python and 1,846,175,177
+for CSharp, below the common original-input allowance 120,617,337,894,321,815.
+These are deliberately conservative mathematical prices, not sharp
+complexity estimates or wall-clock predictions.
+
+The scalar helper domain is a positive modulus and nonnegative derivative
+orders. No primality hypothesis is needed for this arithmetic. CSharp's
+native interpretation uses `Domain limit dx dy input`; take
+`limit = 2^31-1` for its signed indices. Every reached increment and selected
+subtraction fits, including excessive-order terminal cursors. The actual
+validated eta entry derives that domain from its original allocation bound.
+Coordinates and coefficients are BigInteger values and need no word bound.
+Caller argument rejection, all target routes, quotient/tangent operation
+bodies, Weierstrass recurrences, kernel construction/validation, signed
+selection and complete Elkies composition remain the 3b-3e obligations.
+
+The polynomial derivative is the mathematical specification. The priced
+route performs the manual coefficient loops, binary powers and source-order
+accumulation; it does not execute a polynomial-library derivative.

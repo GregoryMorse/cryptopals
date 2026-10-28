@@ -4,9 +4,9 @@ The pure-mathematics **A6d.2e.2d** gate is closed in **142 endpoints
 across thirteen modules**, completing parent **A6d.2e.2** (853 endpoints).
 All direct and registered compilations pass at **2048 MiB** with zero
 diagnostics on Lean 4.35.0-rc3. The combined current-source audit passes
-**7,215 exact endpoints**, retaining every preceding name with only standard
-axioms, **2,949 local source/audit modules**, **2,956 current main pins**
-and **72 current focused receipts**. See [the proof receipt](benchmarks/sea-eta-generator-proofs.json).
+**7,363 exact endpoints**, retaining every preceding name with only standard
+axioms, **2,976 local source/audit modules**, **2,983 current main pins**
+and **73 current focused receipts**. See [the proof receipt](benchmarks/sea-eta-generator-proofs.json).
 The complete SEA cost and asymptotic gates remain open.
 
 The preceding [actual-input composition](SEA_ETA_NEWTON_COMPOSITION.md)
@@ -120,3 +120,11 @@ not a wall-clock prediction or final asymptotic theorem.
 
 This workstream remains deterministic mathematics. The separately delegated
 protocol files are preserved.
+
+## Current Elkies continuation
+
+Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
+all raw/reduced scalar routes, complete original-input costs, general-ring
+iterated derivatives and actual eta caller/native bounds. Next is **3b**,
+all target-construction routes including quotient/tangent body costs.
+The complete Elkies and SEA cost gates remain open.

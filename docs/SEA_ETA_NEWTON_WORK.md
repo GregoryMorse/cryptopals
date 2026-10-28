@@ -7,9 +7,9 @@ complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop en
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit passes **7,215 exact
-endpoints**, retaining all preceding 6,868 names. Its **2,949 local
-source/audit modules**, **2,956 main pins** and all **72 focused receipts**
+are registered; the combined current-source audit passes **7,363 exact
+endpoints**, retaining all preceding 6,868 names. Its **2,976 local
+source/audit modules**, **2,983 main pins** and all **73 focused receipts**
 are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |
@@ -78,3 +78,11 @@ pins all source. All 11 audit-configuration tests and owned lint/format pass.
 1. **2c.2b is closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md):** actual generated products, stage/outer controls, both complete loops, recurrence-derived integer/composite recovery and complete host agreement. The earlier kernel totals above retain their narrower scope; the extended native receipt also prices full loops.
 2. **2c.3 is closed in [122 endpoints](SEA_ETA_NEWTON_COMPOSITION.md):** actual weighted sums and j basis, both complete recovery orders and costs, all retained residuals and exact returned arrays.
 3. **2d is closed in [142 endpoints](SEA_ETA_GENERATOR_WORK.md):** complete entry and rejection, final trim/copy/reversal and exact metadata. Elkies/Atkin/controller costs and asymptotic bounds remain open.
+
+## Current Elkies continuation
+
+Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
+all raw/reduced scalar routes, complete original-input costs, general-ring
+iterated derivatives and actual eta caller/native bounds. Next is **3b**,
+all target-construction routes including quotient/tangent body costs.
+The complete Elkies and SEA cost gates remain open.

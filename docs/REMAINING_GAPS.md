@@ -1,5 +1,31 @@
 # Remaining work, in challenge order
 
+**A6d.2e.3a closes 148 scalar-partial endpoints** in thirteen modules,
+all direct/registered sources and new queries at 2048 MiB. They prove
+conditional signed normalization, complete manual powers including unused
+final squares, unreduced falling-factor prefixes, both monomial evaluation
+orders, actual sparse indices and every accumulation/control prefix.
+Both raw and reduced scalar partials have original-input complete budgets,
+canonical returns and exact host/route equality. The iterated-partial
+identity holds over every commutative ring and every derivative order,
+including positive characteristic and orders beyond the degree.
+Actual returned eta data supplies caller bounds from original validated
+arguments. Native index safety covers increments, both terminal cursors,
+selected exponents and falling subtractions, from original allocation bounds.
+No measured output height or successful runtime transcript is assumed.
+The native replay passes 2,888 calls per host, including 896 genuine eta
+cases from both recovery orders; every ordered observation matches and
+replay is byte-stable. The combined audit retains all 7,215 preceding names
+and passes **7,363 exact endpoints**, standard axioms only, **2,976 local
+source/audit modules**, **2,983 current main pins** and **73 current focused
+receipts**. See [the Elkies proof map](SEA_ELKIES_COST_WORK.md).
+Five coarse curve-order mathematics gates remain. Within Elkies, **3b** is
+next: all target-construction routes, including quotient/tangent operation
+body costs. **3c** covers recurrences/kernel construction, **3d** validation
+and signed eigenvalues, and **3e** the complete attempt. Full Elkies and SEA
+cost and asymptotic gates remain open.
+
+
 Checkpoint: 2026-10-28. This is the execution queue for the full Python/C#,
 Lean 4.35.0-rc3, research, and `2^-128` objective. A **round** addresses one
 named gap and ends with a commit, focused host checks, a `-M 2048` Lean build
@@ -155,8 +181,8 @@ representable-input domain; no measured output height or successful
 runtime transcript is assumed.
 The native replay checks 2,063 manual level prefixes and 458 public calls
 per host, including 318 guard and 72 denominator rejections, with 68 exact
-successful arrays; replay is byte-stable. The combined audit retains all
-7,073 preceding names and passes **7,215 exact endpoints**, standard axioms
+successful arrays; replay is byte-stable. That eta checkpoint retained all
+7,073 preceding names and passed **7,215 exact endpoints**, standard axioms
 only, with **2,949 local source/audit modules**, **2,956 current main pins**
 and **72 current focused receipts**. See [the complete entry proof map](SEA_ETA_GENERATOR_WORK.md).
 This closes parent **A6d.2e.2** (853 endpoints); the separate series-ring

@@ -26,9 +26,9 @@ These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
 current-source axiom audit pass. The subsequent Newton-kernel extension
 retains all preceding 6,809 names
-and passes **7,215 exact endpoints** across **2,949 local source/audit
-modules**, with **2,956 matching main pins** and standard axioms only. All
-**72 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
+and passes **7,363 exact endpoints** across **2,976 local source/audit
+modules**, with **2,983 matching main pins** and standard axioms only. All
+**73 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -105,3 +105,11 @@ observed host and proof sources.
 3. **2d is closed in [142 endpoints](SEA_ETA_GENERATOR_WORK.md):** whole-generator validation/rejection, final trimming, reversal and metadata.
 4. Elkies, Atkin and complete SEA controller/fallback costs, then actual
    auxiliary-prime/degree bounds and the supported final asymptotic.
+
+## Current Elkies continuation
+
+Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
+all raw/reduced scalar routes, complete original-input costs, general-ring
+iterated derivatives and actual eta caller/native bounds. Next is **3b**,
+all target-construction routes including quotient/tangent body costs.
+The complete Elkies and SEA cost gates remain open.

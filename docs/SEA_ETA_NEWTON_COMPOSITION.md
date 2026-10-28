@@ -2,9 +2,9 @@
 
 The pure-mathematics **A6d.2e.2c.3** gate is closed in **122 endpoints**
 across ten modules, completing parent **2c** (411 endpoints across its
-five layers). The registered combined current-source audit passes **7,215
+five layers). The registered combined current-source audit passes **7,363
 exact endpoints**, retains every prior name and uses only standard axioms.
-All **2,949 local source/audit modules**, **2,956 main pins** and **72 focused
+All **2,976 local source/audit modules**, **2,983 main pins** and **73 focused
 receipts** are current. See [the proof receipt](benchmarks/sea-eta-newton-composition-proofs.json).
 Whole eta generation **2d** is closed in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md). Complete SEA cost remains open.
 
@@ -114,3 +114,11 @@ remain: Elkies costs, Atkin costs, SEA controller/fallback costs,
 auxiliary-prime/degree bounds and the supported asymptotic, in that order.
 Protocol execution, cryptographic distribution hypotheses and operational
 failure accounting remain the separately delegated workstream.
+
+## Current Elkies continuation
+
+Scalar partials **A6d.2e.3a** are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md):
+all raw/reduced scalar routes, complete original-input costs, general-ring
+iterated derivatives and actual eta caller/native bounds. Next is **3b**,
+all target-construction routes including quotient/tangent body costs.
+The complete Elkies and SEA cost gates remain open.

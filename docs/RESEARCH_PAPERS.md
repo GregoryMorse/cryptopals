@@ -3,10 +3,14 @@
 **Current curve-order mathematics (2026-10-28).** The complete eta-generator
 correctness and cost gate **A6d.2e.2** is closed in 853 endpoints, including
 [142 final-entry endpoints](SEA_ETA_GENERATOR_WORK.md). The combined audit
-passes 7,215 exact endpoints with standard axioms only; all 72 focused
+passes 7,363 exact endpoints with standard axioms only; all 73 focused
 receipts are current. Remaining curve-order cost gates are Elkies, Atkin,
 SEA controller/fallback, auxiliary-prime/degree bounds and the supported
-asymptotic, in that order. These are deterministic mathematics; the
+asymptotic, in that order. Within Elkies, [148 scalar-partial endpoints](SEA_ELKIES_COST_WORK.md)
+close 3a: every-order commutative-ring derivatives, complete manual costs,
+source/host equality and actual eta/native caller bounds. Target routes
+3b, kernel construction 3c, validation/signs 3d and full composition 3e
+remain. These are deterministic mathematics; the
 separate distribution/protocol obligations below keep their stated scope.
 
 **Current Challenge 57 source scope (2026-10-24): partial.** Full manual
@@ -16,7 +20,7 @@ incremental scans, computed factor/seed selection and manual Euclid/inverse.
 The manual generalized CRT update/fold and full solution-set semantics are
 now mathematically certified. The protocol final-return and total probability
 composition remain open. The [mathematics-first audit](MATHEMATICAL_GAPS.md)
-records 7,215 exact endpoints covering eighteen closed mathematical tasks
+records 7,363 exact endpoints covering eighteen closed mathematical tasks
 (M01–M16 and A1–A2), the A3a.1 word core, the A3a.2 literal internal
 multiplier, both A3a.3 optimized squares and the complete A3a.4 public
 multiplier/decoder, all 124 A3b.1 point-primitive endpoints and 95 A3b.2
