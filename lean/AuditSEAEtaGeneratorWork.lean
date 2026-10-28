@@ -1,0 +1,9 @@
+import SEAEtaGeneratorWork
+
+#print axioms Cryptopals.SEAEtaGeneratorWork.body_denominator_rejected
+#print axioms Cryptopals.SEAEtaGeneratorWork.body_returns
+#print axioms Cryptopals.SEAEtaGeneratorWork.body_complete_cost
+#print axioms Cryptopals.SEAEtaGeneratorWork.guard_rejected
+#print axioms Cryptopals.SEAEtaGeneratorWork.returned_body
+#print axioms Cryptopals.SEAEtaGeneratorWork.complete_cost
+#print axioms Cryptopals.SEAEtaGeneratorWork.metadata_exact

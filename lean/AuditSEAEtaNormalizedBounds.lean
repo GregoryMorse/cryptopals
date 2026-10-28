@@ -1,0 +1,8 @@
+import SEAEtaNormalizedBounds
+
+#print axioms Cryptopals.SEAEtaNormalizedBounds.outputs_eq_norm
+#print axioms Cryptopals.SEAEtaNormalizedBounds.source_length
+#print axioms Cryptopals.SEAEtaNormalizedBounds.source_shape
+#print axioms Cryptopals.SEAEtaNormalizedBounds.norm_row_bounds
+#print axioms Cryptopals.SEAEtaNormalizedBounds.original_input_bounds
+#print axioms Cryptopals.SEAEtaNormalizedBounds.complete_normalization_cost

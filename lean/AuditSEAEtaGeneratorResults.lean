@@ -1,0 +1,16 @@
+import SEAEtaGeneratorResults
+
+#print axioms Cryptopals.SEAEtaGeneratorResults.ready_units
+#print axioms Cryptopals.SEAEtaGeneratorResults.ready_returned
+#print axioms Cryptopals.SEAEtaGeneratorResults.success
+#print axioms Cryptopals.SEAEtaGeneratorResults.success_iff
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_view
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_metadata
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_monic
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_integer
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_modular
+#print axioms Cryptopals.SEAEtaGeneratorResults.returned_canonical
+#print axioms Cryptopals.SEAEtaGeneratorResults.failure_none_iff_returned
+#print axioms Cryptopals.SEAEtaGeneratorResults.output_host_agreement
+#print axioms Cryptopals.SEAEtaGeneratorResults.successful_host_agreement
+#print axioms Cryptopals.SEAEtaGeneratorResults.complete_host_agreement

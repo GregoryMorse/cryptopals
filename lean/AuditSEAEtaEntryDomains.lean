@@ -1,0 +1,13 @@
+import SEAEtaEntryDomains
+
+#print axioms Cryptopals.SEAEtaEntryDomains.denominator_accepted_iff
+#print axioms Cryptopals.SEAEtaEntryDomains.denominator_complete_cost
+#print axioms Cryptopals.SEAEtaEntryDomains.rejected_denominator
+#print axioms Cryptopals.SEAEtaEntryDomains.integer_denominators
+#print axioms Cryptopals.SEAEtaEntryDomains.checked_terms
+#print axioms Cryptopals.SEAEtaEntryDomains.returned_allocation
+#print axioms Cryptopals.SEAEtaEntryDomains.native_parameters
+#print axioms Cryptopals.SEAEtaEntryDomains.native_search_prefix
+#print axioms Cryptopals.SEAEtaEntryDomains.native_stage
+#print axioms Cryptopals.SEAEtaEntryDomains.native_trial_iteration
+#print axioms Cryptopals.SEAEtaEntryDomains.native_metadata

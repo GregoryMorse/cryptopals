@@ -193,6 +193,19 @@ MODULES = (
     "SEAEtaNewtonPolynomialSource",
     "SEAEtaNewtonCoreWork",
     "SEAEtaNewtonCoreResults",
+    "SEAEtaLevelTrial",
+    "SEAEtaLevelWork",
+    "SEAEtaLevelGuard",
+    "SEAEtaTrim",
+    "SEAEtaTrimWork",
+    "SEAEtaNormalizeWork",
+    "SEAEtaEntryChecks",
+    "SEAEtaEntryData",
+    "SEAEtaEntryDomains",
+    "SEAEtaNormalizedBounds",
+    "SEAEtaNormalizedCore",
+    "SEAEtaGeneratorWork",
+    "SEAEtaGeneratorResults",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2118,8 +2131,18 @@ def main() -> None:
         "caches and pay one computed j-basis preparation; complete accepted "
         "and rejected work has value-free original-parameter budgets. Actual "
         "CSharp/Python and cross-order arrays agree. This closes the complete "
-        "Newton/extraction composition gate. Whole-generator validation, "
-        "trimming, reversal and metadata remain open. "
+        "Newton/extraction composition gate. A6d.2e.2d adds 142 whole-entry "
+        "endpoints: manual primality, ordered lazy signed argument checks, "
+        "eager denominator validation, cached core composition, exact final "
+        "trim/copy/reversal and metadata. Original inputs alone bound all "
+        "accepted and rejected arithmetic/control/container work. Validity "
+        "and coefficient-ring classes are derived from the actual checks, "
+        "without a second prime scan. Success is equivalent to valid arguments "
+        "and unit denominators. Every returned low-first coefficient, integer "
+        "norm or canonical composite-ring image, monicity and metadata field "
+        "is proved, with exact host/order agreement. Native CSharp interpretation "
+        "has an explicit original-input representability domain. The parent "
+        "eta-generator correctness and cost gate is closed in 853 endpoints. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "
@@ -2147,8 +2170,8 @@ def main() -> None:
         "heights. Its priced source recurrence retains the actual preceding "
         "arrays; it refines integral formal power-sum cells and both hosts "
         "return identical weighted rows, including composite moduli. "
-        "The parent eta-generator gate remains open for whole-generator and "
-        "rejection composition. Both Newton/extraction orders are closed. Remaining "
+        "The parent eta-generator gate is closed, including whole-generator "
+        "and rejected-prefix composition. Remaining "
         "coefficient composition includes "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "
