@@ -71,11 +71,12 @@ receipts current. The parent 2c gate remains open.
    allocations and controls, and eager success/first-failure scanning. The
    current-source combined audit passes 6,809 exact endpoints and retains
    all preceding names, with standard axioms only.
-2. Implement priced source-order Newton recovery for both retained series
-   and extracted polynomials. Derive every unreduced total prefix and
-   integer division acceptance, and use unit denominators for composite
-   rings. Reindex only the final mathematical sum, preserving the actual
-   source order in intermediate states and prices.
+2. [The 59-endpoint arithmetic kernels](SEA_ETA_NEWTON_WORK.md) close
+   **2c.2a**: every raw prefix, linear stage height, shifted write and eager
+   accepted/rejected division. **2c.2b** still composes generated products,
+   both complete loops, stage controls and actual recurrence acceptance.
+   Reindex only the final mathematical sum, preserving source order in
+   intermediate states and prices.
 3. Instantiate those contracts with the computed weighted sums and j basis.
    Prove both orders' complete costs and actual returned values, including
    all positive retained residuals. Integrate the native matrix and exact

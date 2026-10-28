@@ -169,6 +169,11 @@ MODULES = (
     "SEAEtaExtractionRowCorrectness",
     "SEAEtaExtractionRows",
     "SEAEtaExtractionPrepared",
+    "SEAEtaNewtonSum",
+    "SEAEtaNewtonHeights",
+    "SEAEtaNewtonDivision",
+    "SEAEtaNewtonWrite",
+    "SEAEtaNewtonProducts",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2072,7 +2077,15 @@ def main() -> None:
         "all reached heights and costs, accepts its actual raw-one inverse "
         "guard, agrees with formal quotient coefficients and returns identical "
         "canonical host arrays, including composite moduli. No computed output "
-        "height is supplied. A6d.2e.2c.1 adds 96 endpoints for complete "
+        "height is supplied. A6d.2e.2c.2a adds 59 Newton arithmetic "
+        "kernel endpoints: literal zero-inclusive additions, original-input "
+        "linear stage heights and raw prefix headroom, eager ascending "
+        "division with exact first rejection/prefix costs and host agreement, "
+        "composite-ring unit acceptance, every shifted source-order write "
+        "and final index test, full prepared-product accumulation costs and "
+        "every complete/partial row prefix. Complete generated-product, "
+        "stage/outer-loop and actual eta-input composition remain open. "
+        "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "
         "later pivots, every-prefix triangular refinement, finite-row "

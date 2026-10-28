@@ -1,0 +1,16 @@
+import SEAEtaNewtonDivision
+
+#print axioms Cryptopals.SEAEtaNewtonDivision.complete_cell_cost
+#print axioms Cryptopals.SEAEtaNewtonDivision.complete_run_cost
+#print axioms Cryptopals.SEAEtaNewtonDivision.complete_cost
+#print axioms Cryptopals.SEAEtaNewtonDivision.checked_bound
+#print axioms Cryptopals.SEAEtaNewtonDivision.checked_decomposition
+#print axioms Cryptopals.SEAEtaNewtonDivision.accepted_iff
+#print axioms Cryptopals.SEAEtaNewtonDivision.accepted_counts
+#print axioms Cryptopals.SEAEtaNewtonDivision.output_bounds
+#print axioms Cryptopals.SEAEtaNewtonDivision.specified_answers
+#print axioms Cryptopals.SEAEtaNewtonDivision.first_failure
+#print axioms Cryptopals.SEAEtaNewtonDivision.integer_acceptance
+#print axioms Cryptopals.SEAEtaNewtonDivision.composite_acceptance
+#print axioms Cryptopals.SEAEtaNewtonDivision.rejected_prefix_cost
+#print axioms Cryptopals.SEAEtaNewtonDivision.host_agreement

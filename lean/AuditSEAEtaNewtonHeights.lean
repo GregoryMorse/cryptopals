@@ -1,0 +1,13 @@
+import SEAEtaNewtonHeights
+
+#print axioms Cryptopals.SEAEtaNewtonHeights.base_coefficient
+#print axioms Cryptopals.SEAEtaNewtonHeights.coefficient_mono
+#print axioms Cryptopals.SEAEtaNewtonHeights.term_reserves_sum_bits
+#print axioms Cryptopals.SEAEtaNewtonHeights.term_height
+#print axioms Cryptopals.SEAEtaNewtonHeights.integer_product_bounds
+#print axioms Cryptopals.SEAEtaNewtonHeights.integer_total_prefix
+#print axioms Cryptopals.SEAEtaNewtonHeights.integer_total_cost
+#print axioms Cryptopals.SEAEtaNewtonHeights.modular_total_prefix
+#print axioms Cryptopals.SEAEtaNewtonHeights.modular_total_cost
+#print axioms Cryptopals.SEAEtaNewtonHeights.integer_quotient_bound
+#print axioms Cryptopals.SEAEtaNewtonHeights.modular_quotient_bound

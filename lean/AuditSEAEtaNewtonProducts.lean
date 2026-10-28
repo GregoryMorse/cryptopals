@@ -1,0 +1,13 @@
+import SEAEtaNewtonProducts
+
+#print axioms Cryptopals.SEAEtaNewtonProducts.mass_cons
+#print axioms Cryptopals.SEAEtaNewtonProducts.column_bounds
+#print axioms Cryptopals.SEAEtaNewtonProducts.uniform_envelope
+#print axioms Cryptopals.SEAEtaNewtonProducts.source_state
+#print axioms Cryptopals.SEAEtaNewtonProducts.source_order_append
+#print axioms Cryptopals.SEAEtaNewtonProducts.post_mass
+#print axioms Cryptopals.SEAEtaNewtonProducts.writes_exact
+#print axioms Cryptopals.SEAEtaNewtonProducts.complete_run_cost
+#print axioms Cryptopals.SEAEtaNewtonProducts.complete_cost
+#print axioms Cryptopals.SEAEtaNewtonProducts.complete_prefix_bits
+#print axioms Cryptopals.SEAEtaNewtonProducts.partial_row_bits

@@ -120,7 +120,9 @@ theorem complete_prefix_bits (products : List Product) (precision productBits st
     (fits : products.length ≤ stages) (bounded : InputsBounded products precision productBits) :
     ((run (products.take count) (fun _ => 0)).state n).natAbs.size ≤ productBits+stages.size := by
   have bound := post_mass (products.take count) (fun _ => 0) n
-  have clipped : (products.take count).length ≤ stages := (List.length_take_le _ _).trans fits
+  have clipped : (products.take count).length ≤ stages := by
+    rw [List.length_take]
+    exact (Nat.min_le_right count products.length).trans fits
   have envelope := uniform_envelope (products.take count) n productBits stages clipped
     (fun product member => (bounded product (List.mem_of_mem_take member)).2)
   simp only [Int.natAbs_zero,Nat.zero_add] at bound
@@ -140,7 +142,9 @@ theorem partial_row_bits (before : List Product) (current : Product) (precision 
       subst product
       have full := bounded current (List.mem_append_right _ (List.mem_singleton_self _))
       refine ⟨?_,?_⟩
-      · have clipped := List.length_take_le current.values count
+      · have clipped : (current.values.take count).length ≤ current.values.length := by
+          rw [List.length_take]
+          exact Nat.min_le_right count current.values.length
         dsimp only [clippedProduct]
         omega
       · intro value contains

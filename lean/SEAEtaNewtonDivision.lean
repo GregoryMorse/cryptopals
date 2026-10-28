@@ -213,7 +213,7 @@ theorem first_failure (context : Context) (values : List Int) (capacity divisor 
           refine ⟨value::before,bad,after,?_,?_,?_,?_,?_,rejected⟩
           · simpa only [List.cons_append] using congrArg (List.cons value) equal
           · simp only [List.length_cons]; omega
-          · simp only [run,result,List.length_cons,checks] <;> omega
+          · simp only [run,result,List.length_cons,checks]
           · simp only [run,result,List.length_cons,length]
           · intro x member
             rcases List.mem_cons.mp member with head | tail

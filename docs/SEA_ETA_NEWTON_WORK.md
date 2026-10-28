@@ -4,20 +4,26 @@ This is **A6d.2e.2c.2a**, a pure-mathematics kernel substep of the two
 complete Newton loops. The parent **2c.2**, actual-input composition
 **2c.3**, whole eta generator and complete SEA cost gates remain open.
 
-## Checkpoint in progress
+## Exact proof contracts
 
-`SEAEtaNewtonSum` and `SEAEtaNewtonHeights` compile directly with zero
-diagnostics at 2048 MiB on Lean 4.35.0-rc3. The eager division and two
-array-accumulation modules are still being validated. None of this
-extension is registered in the published 6,809-endpoint combined audit yet.
+All **59 endpoints** in the five modules compile directly with zero
+diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
+are registered; the combined current-source audit is pending.
+<!-- SEA_NEWTON_WORK_AUDIT_PENDING -->
 
-| Source | Intended contract |
-| --- | --- |
-| `SEAEtaNewtonSum` | Literal left-to-right additions, including zeros; every raw prefix, exact counts, append order and full scalar costs. |
-| `SEAEtaNewtonHeights` | Original-input linear coefficient heights, product headroom for all raw totals, precision clipping and integer/composite-modulus division output heights. |
-| `SEAEtaNewtonDivision` | Eager ascending divisions, actual accepted values, first failure, all prior work and no subsequent processing; integer exactness and composite-ring unit contracts. |
-| `SEAEtaNewtonWrite` | Every `total[k+shift] += value` in ascending k, native-index costs, final failed test and untouched cells. |
-| `SEAEtaNewtonProducts` | Increasing product order and increasing cell order, complete prepared-product accumulation costs and every complete/partial row prefix. Product generation remains a caller component. |
+| Source | Endpoints | Contract |
+| --- | ---: | --- |
+| `SEAEtaNewtonSum` | 12 | Literal left-to-right additions, including zeros; every raw prefix, exact counts, append order and full scalar costs. |
+| `SEAEtaNewtonHeights` | 11 | Original-input linear coefficient heights, product headroom for all raw totals, precision clipping and integer/composite-modulus division output heights. |
+| `SEAEtaNewtonDivision` | 14 | Eager ascending divisions, accepted prefix values, exact first failure and rejection-prefix cost, all prior work and no subsequent processing, output heights and host agreement; integer exactness and composite-ring unit contracts. |
+| `SEAEtaNewtonWrite` | 11 | Every `total[k+shift] += value` in ascending k, source-state refinement, exact writes, native-index costs and final failed test. |
+| `SEAEtaNewtonProducts` | 11 | Increasing product order and increasing cell order, complete prepared-product accumulation costs and every complete/partial row prefix. Product generation remains a caller component. |
+
+The source boundary is the retained and polynomial Newton loops in
+`Python/Set8/eta_modular.py` and `CSharp/Set8/EtaModular.cs`. The generic
+division model is used for positive stage denominators; stage zero returns
+the initial unit without calling division. Both full-loop caller proofs
+remain open. No successful whole transcript is an input to a cost theorem.
 
 If positive source row j has height at most j*C, let
 `K=C+precision.size+stages.size+1`. Previous coefficient row i has envelope
@@ -31,14 +37,47 @@ after every addition. The total envelope includes `modulus.size+stages.size`.
 Every coefficient division pays its actual manual inverse again. Its unit
 acceptance theorem supports composite rings and does not assume primality.
 
+Collection pays a conservative capacity-copy allowance for each visited
+cell. This covers growing-array collection without assuming constant
+amortized append or proving library internals. Prices use the existing
+arithmetic bit-work convention; they are not measured CPU cycles.
+
+## Literal native validation
+
+Run `python scripts/check_sea_eta_newton_work.py`.
+
+The matrix passes **134 calls per host**, invoking both original Newton
+loop bodies with observations added. Coefficient-ring methods are original
+source. Independent column convolutions and constructed integral weighted
+recurrences check returned rows, and every native event agrees across
+Python and C#. Integers, prime modulus 101 and composite moduli 4, 9 and
+121 are included. The unused zeroth power-sum row deliberately contains
+an unreduced 200-bit value; no positive-j loop reads it.
+
+Per host the matrix checks **468 stages**, **1,338 products**, **4,219
+writes**, **1,378 divisions**, **151 carry-one products** and **469 zero
+additions**. Raw Newton totals reach **816 bits**. There are **76 deliberate
+inexact/nonunit rejections**; exact event equality includes their first
+rejected division and the absence of later cells/stages.
+
+Accumulation and eager-division kernel work totals **312,695,074** units for
+Python and **312,718,291** for C#, each below the original-input allowance
+**1,006,816,572**. Product generation and full stage/outer controls remain
+separate caller costs; these totals are not a whole Newton-loop bound.
+
+The raw bodies are invoked directly. Nonunit fixtures intentionally bypass
+the generator prelude so that the kernel's rejection contract is exercised;
+they do not assert that valid full-generator inputs reach a nonunit divide.
+These are mathematical refinement checks, not an actual eta-input or global
+modularity proof. Native replay is byte-stable; the receipt pins all source.
+
 ## Remaining ordered obligations
 
-1. Finish and register the kernel proofs and literal native checks.
-2. **2c.2b:** compose generated products, allocation, stage controls and
+1. **2c.2b:** compose generated products, allocation, stage controls and
    eager division into both complete Newton loops. Derive integer
    acceptance from a valid norm recurrence rather than assuming a full
    accepted transcript. Preserve the different actual array lengths.
-3. **2c.3:** instantiate with computed weighted sums and j basis; prove
+2. **2c.3:** instantiate with computed weighted sums and j basis; prove
    both returned orders and all retained positive residuals.
-4. **2d:** whole-generator validation/rejection, trimming, reversal and
+3. **2d:** whole-generator validation/rejection, trimming, reversal and
    metadata, then the remaining Elkies/Atkin/controller and asymptotic gates.

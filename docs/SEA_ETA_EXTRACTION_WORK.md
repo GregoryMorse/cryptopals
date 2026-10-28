@@ -99,8 +99,9 @@ observed host and proof sources.
 
 ## Remaining ordered mathematics
 
-1. **A6d.2e.2c.2:** both priced source-order Newton loops, every raw total
-   prefix and division, derived integer acceptance and composite-ring unit
+1. **A6d.2e.2c.2a kernels are closed in [59 endpoints](SEA_ETA_NEWTON_WORK.md).**
+   Next **2c.2b** composes generated products and both full source-order
+   Newton loops, with actual stage controls, integer acceptance and unit
    denominators.
 2. **A6d.2e.2c.3:** actual-input composition with computed weighted sums,
    both recovery orders and all retained positive residuals.

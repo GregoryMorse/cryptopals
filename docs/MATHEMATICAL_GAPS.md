@@ -36,7 +36,7 @@ to proceed with these proofs.
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.2c: Newton/extraction composition | **2c.2:** price both literal Newton loops, including every raw accumulation prefix, division and rejection; derive integer exactness and composite-ring unit handling. **2c.3:** instantiate with actual weighted sums and computed j basis, prove both recovery orders and all retained residuals. The complete extractor **2c.1** is closed. |
+| 1 | A6d.2e.2c: Newton/extraction composition | **2c.2a:** arithmetic kernels are closed (59 endpoints). **2c.2b:** price both complete literal Newton loops, including every raw accumulation prefix, division and rejection; derive integer exactness and composite-ring unit handling. **2c.3:** instantiate with actual weighted sums and computed j basis, prove both recovery orders and all retained residuals. The complete extractor **2c.1** is closed. |
 | 2 | A6d.2e.2d: whole eta generator | Compose all accepted/rejected setup and generation work, trimming, reversal and metadata; derive caller domains and coefficient bounds from original inputs. |
 | 3 | A6d.2e.3: Elkies arithmetic | Derivatives, target and ODE recurrences, kernel construction/validation and signed eigenvalue selection, including exceptional branches, need complete coefficient bounds and costs. |
 | 4 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
@@ -119,6 +119,20 @@ audit passes 6,809 exact endpoints with standard axioms only.
 See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
 Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
 inputs. The parent **2c** and complete SEA gates remain open.
+
+**A6d.2e.2c.2a closes 59 Newton arithmetic endpoints** in five modules,
+all directly compiled at 2048 MiB with zero diagnostics. Literal additions,
+linear input-derived heights, every raw accumulation prefix, eager division,
+exact first-failure/prefix costs, composite-ring unit acceptance, shifted
+source-order writes and complete prepared-product accumulation are proved.
+The 134-call native matrix per host checks both literal Newton bodies,
+4,219 writes, 1,378 divisions, 151 carry-one products and 76 rejections;
+raw totals reach 816 bits. The combined audit is pending.
+See [the exact kernel contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
+Next **2c.2b** composes both full Newton loops; **2c.3** instantiates actual
+eta inputs. The parent **2c.2**, **2c** and complete SEA gates remain open.
+<!-- SEA_NEWTON_WORK_AUDIT_PENDING -->
+
 
 
 
