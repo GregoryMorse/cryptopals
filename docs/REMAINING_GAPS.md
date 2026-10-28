@@ -62,9 +62,9 @@ and the actual host matrices agree. The native matrix passes 38 complete
 pre-Newton calls per language against independent differential-series
 references, including 652-bit scalar powers and 337-bit raw row values.
 See [the power-sum proof map](SEA_ETA_POWER_SUM_WORK.md).
-Next **A6d.2e.2c** covers both Newton/extraction routes and residuals;
-**2d** is whole-generator/rejection composition. The parent eta gate and
-complete SEA coefficient-cost gate remain open.
+**A6d.2e.2c** is closed below, including both Newton/extraction routes
+and residuals. Next **2d** is whole-generator/rejection composition. The
+parent eta and complete SEA coefficient-cost gates remain open.
 
 
 **A6d.2e.2c kernel foundation: 51 endpoints** now prove exact floor
@@ -75,9 +75,9 @@ cleanly at 2048 MiB; the 96-call native matrix per host checks every raw
 write and eager first failed residual. The endpoints and checker are
 registered; its combined checkpoint passed 6,713 exact endpoints
 with standard axioms only. See
-[the kernel contracts and three ordered remaining exits](SEA_ETA_NEWTON_KERNELS.md).
-The complete Newton/extraction gate remains open; the complete helper is
-now closed below, followed by both priced Newton loops and actual inputs.
+[the kernel contracts and subsequent composition](SEA_ETA_NEWTON_KERNELS.md).
+The complete helper, both priced Newton loops and actual-input
+composition are closed below, completing the Newton/extraction gate.
 
 
 **A6d.2e.2c.1 closes 96 further extraction endpoints** in nine modules,
@@ -90,8 +90,8 @@ composed. The 147-call native matrix per host checks complete generated
 costs, unreduced pivots and discarded tails. The extraction checkpoint
 passed 6,809 exact endpoints with standard axioms only.
 See [the complete helper contracts](SEA_ETA_EXTRACTION_WORK.md).
-Next **2c.2** is both priced Newton loops; **2c.3** composes actual eta
-inputs. The parent **2c** and complete SEA gates remain open.
+Both priced Newton loops **2c.2** and actual eta inputs **2c.3** are
+closed below. The complete SEA cost gate remains open.
 
 **A6d.2e.2c.2a closes 59 Newton arithmetic endpoints** in five modules,
 all directly compiled at 2048 MiB with zero diagnostics. Literal additions,
@@ -103,8 +103,8 @@ The 134-call native matrix per host checks both literal Newton bodies,
 raw totals reach 816 bits. The kernel checkpoint passed
 6,868 exact endpoints with standard axioms only.
 See [the exact kernel contracts and remaining caller obligations](SEA_ETA_NEWTON_WORK.md).
-Complete Newton loops **2c.2b** are closed below; **2c.3** instantiates
-actual eta inputs. The parent **2c** and complete SEA gates remain open.
+Complete Newton loops **2c.2b** and actual eta inputs **2c.3** are
+closed below. Whole eta generation and complete SEA costs remain open.
 
 **A6d.2e.2c.2b closes 83 complete Newton-loop endpoints** in nine
 modules, all compiled at 2048 MiB with zero diagnostics. Actual generated
@@ -115,11 +115,31 @@ division prefixes, native/source indices, integer exactness and composite
 recovery from independent mathematical norm recurrences, and complete
 host value/failure/count agreement are proved. No accepted runtime
 transcript is assumed. The 134-call native matrix per host now prices full
-loops while retaining every previous kernel check. The combined audit
-passes 6,951 exact endpoints with standard axioms only.
+loops while retaining every previous kernel check. The loop checkpoint
+passed 6,951 exact endpoints with standard axioms only.
 See [the complete loop contracts](SEA_ETA_NEWTON_LOOPS.md).
-Next **2c.3** instantiates actual eta inputs, both recovery orders and
-retained residuals. Parent Newton/extraction, eta and SEA gates stay open.
+Actual eta inputs **2c.3** are now closed below. Whole eta generation
+and complete SEA costs remain open.
+
+**A6d.2e.2c.3 closes 122 actual-input composition endpoints** in ten
+modules, all compiled at 2048 MiB with zero diagnostics. The actual weighted
+eta sums and computed j basis discharge the integral norm and polynomial
+recurrences. Both complete recovery orders accept over the integers and
+admissible composite moduli, recover every allocated coefficient and have
+zero retained residuals. Canonical integer representatives upgrade modular
+equality to exact returned-array equality across hosts and orders. The priced cores
+thread their actual caches, charge basis preparation once and bound every
+accepted/rejected operation from original parameters, without using output
+values in the budget. No successful runtime transcript is assumed.
+The 140-case native matrix per host passes with byte-stable replay.
+The combined audit retains all 6,951 preceding names and passes **7,073
+exact endpoints**, with standard axioms only, **2,923 local source/audit
+modules**, **2,930 current main pins** and **71 current focused receipts**.
+See [the actual-input proof map](SEA_ETA_NEWTON_COMPOSITION.md).
+This closes parent **2c** (411 endpoints across its five layers).
+Next is **2d**, whole eta generation. Six coarse mathematical gates remain;
+the eta and full SEA cost gates are still open.
+
 
 
 

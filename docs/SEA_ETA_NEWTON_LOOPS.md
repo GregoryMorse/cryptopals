@@ -3,12 +3,13 @@
 The pure-mathematics **A6d.2e.2c.2b** gate is closed in **83 endpoints**
 across nine modules. All compile with zero diagnostics at 2048 MiB on
 Lean 4.35.0-rc3. The registered combined current-source audit passes
-**6,951 exact endpoints**, retaining all preceding 6,868 names, with
-standard axioms only. Its **2,873 local source/audit modules**, **2,880
-main pins** and all **70 focused receipts** are current.
+**7,073 exact endpoints**, retaining all preceding 6,951 names, with
+standard axioms only. Its **2,923 local source/audit modules**, **2,930
+main pins** and all **71 focused receipts** are current.
 See [the proof receipt](benchmarks/sea-eta-newton-loop-proofs.json).
 The earlier [59 arithmetic-kernel endpoints](SEA_ETA_NEWTON_WORK.md)
-remain included. Actual eta-input instantiation is the next **2c.3** gate.
+remain included. Actual eta-input **2c.3** is closed in [122 further
+endpoints](SEA_ETA_NEWTON_COMPOSITION.md); parent **2c** is complete.
 
 The proved contract covers both actual array layouts, true multiplication
 fees, interleaved writes, stage controls, eager division and the outer loop,
@@ -66,10 +67,10 @@ Stable replay, all **11** audit-configuration tests and owned lint/format pass.
 
 ## Next mathematics
 
-**2c.3:** instantiate with actual weighted eta sums and the already-computed
-j basis. Derive finite-support norm recurrences, both returned recovery
-orders and every retained positive residual. Charge basis preparation once.
-Then **2d** composes whole-generator rejection, trimming, reversal and
-metadata. Parent Newton/extraction, eta and SEA gates stay open; seven
-coarse mathematical gates remain. No protocol or cryptographic probability
-claim is made by this arithmetic result.
+Actual eta inputs **2c.3** are closed in [122 further endpoints](SEA_ETA_NEWTON_COMPOSITION.md):
+both complete priced recovery orders, one computed basis, integral and
+composite acceptance, every retained residual and exact host/order arrays.
+Parent **2c** is closed. Next **2d** composes whole-generator validation,
+rejection, trimming, reversal and metadata. Six coarse mathematical gates
+remain; the eta and full SEA cost gates remain open. No protocol or
+cryptographic probability claim is made by this arithmetic result.

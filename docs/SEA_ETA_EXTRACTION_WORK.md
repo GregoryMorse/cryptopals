@@ -2,7 +2,7 @@
 
 **A6d.2e.2c.1** closes the complete extraction helper for its stated
 well-allocated input domain. The parent Newton/extraction, eta-generator
-and SEA cost gates remain open. Both priced Newton loops are closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md); composition with actual eta inputs is next.
+and SEA cost gates remain open. Both priced Newton loops are closed in [83 endpoints](SEA_ETA_NEWTON_LOOPS.md); actual-input composition is closed in [122 further endpoints](SEA_ETA_NEWTON_COMPOSITION.md), completing parent **2c**.
 
 The reference is `Python/Set8/eta_modular.py::_extract_j_rows` and the C#
 `ExtractJRows` method, together with their actually computed j basis.
@@ -26,9 +26,9 @@ These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
 current-source axiom audit pass. The subsequent Newton-kernel extension
 retains all preceding 6,809 names
-and passes **6,951 exact endpoints** across **2,873 local source/audit
-modules**, with **2,880 matching main pins** and standard axioms only. All
-**70 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
+and passes **7,073 exact endpoints** across **2,923 local source/audit
+modules**, with **2,930 matching main pins** and standard axioms only. All
+**71 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -101,8 +101,7 @@ observed host and proof sources.
 
 1. **A6d.2e.2c.2a kernels are closed in [59 endpoints](SEA_ETA_NEWTON_WORK.md).**
    **2c.2b** is also closed in [83 complete-loop endpoints](SEA_ETA_NEWTON_LOOPS.md): generated products, stage/outer controls, integer acceptance and composite recovery from mathematical recurrences.
-2. **A6d.2e.2c.3:** actual-input composition with computed weighted sums,
-   both recovery orders and all retained positive residuals.
+2. **A6d.2e.2c.3 is closed in [122 endpoints](SEA_ETA_NEWTON_COMPOSITION.md):** actual weighted sums, computed basis, both recovery orders and complete costs, every retained residual and exact returned arrays.
 3. **2d:** whole-generator validation/rejection, trimming, reversal and
    metadata composition.
 4. Elkies, Atkin and complete SEA controller/fallback costs, then actual

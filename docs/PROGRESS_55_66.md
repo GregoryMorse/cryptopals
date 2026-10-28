@@ -1,5 +1,27 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-28: actual eta Newton/extraction composition
+
+**A6d.2e.2c.3 closes 122 actual-input composition endpoints** in ten
+modules, all compiled at 2048 MiB with zero diagnostics. The actual weighted
+eta sums and computed j basis discharge the integral norm and polynomial
+recurrences. Both complete recovery orders accept over the integers and
+admissible composite moduli, recover every allocated coefficient and have
+zero retained residuals. Canonical integer representatives upgrade modular
+equality to exact returned-array equality across hosts and orders. The priced cores
+thread their actual caches, charge basis preparation once and bound every
+accepted/rejected operation from original parameters, without using output
+values in the budget. No successful runtime transcript is assumed.
+The 140-case native matrix per host passes with byte-stable replay.
+The combined audit retains all 6,951 preceding names and passes **7,073
+exact endpoints**, with standard axioms only, **2,923 local source/audit
+modules**, **2,930 current main pins** and **71 current focused receipts**.
+See [the actual-input proof map](SEA_ETA_NEWTON_COMPOSITION.md).
+This closes parent **2c** (411 endpoints across its five layers).
+Next is **2d**, whole eta generation. Six coarse mathematical gates remain;
+the eta and full SEA cost gates are still open.
+
+
 ## 2026-10-28: complete Newton-loop mathematics
 
 **A6d.2e.2c.2b closes 83 complete Newton-loop endpoints** in nine
