@@ -1,0 +1,20 @@
+import SEAEtaNewtonCoreResults
+
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.rows_getD
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.none_admissible
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.series_newton_accepts
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.polynomial_newton_accepts
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.series_collection
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.core_returns
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.candidate_cell
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.integer_norm_row_cells
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.modular_norm_row_cells
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.norm_rows_spec
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.polynomial_rows_spec
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.integer_outputs
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.modular_outputs
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.modular_outputs_canonical
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.integer_rows_unique
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.modular_rows_unique
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.integer_host_order_agreement
+#print axioms Cryptopals.SEAEtaNewtonCoreResults.modular_host_order_agreement

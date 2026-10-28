@@ -1,0 +1,12 @@
+import SEAEtaNewtonTotalBridge
+
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.total_fin
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.total_range
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.series_host_total
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.polynomial_fin_total
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.convolution_map
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.term_map
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.total_map
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.convolution_prefix_congr
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.term_prefix_congr
+#print axioms Cryptopals.SEAEtaNewtonTotalBridge.total_prefix_congr

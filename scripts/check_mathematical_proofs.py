@@ -183,6 +183,16 @@ MODULES = (
     "SEAEtaNewtonSemantics",
     "SEAEtaNewtonLoopRecovery",
     "SEAEtaNewtonHostAgreement",
+    "SEAEtaNewtonTotalBridge",
+    "SEAEtaNewtonSourceInputs",
+    "SEAEtaNewtonHistoryBounds",
+    "SEAEtaNewtonNormSource",
+    "SEAEtaNewtonSourceExtraction",
+    "SEAEtaNewtonPolynomialInputs",
+    "SEAEtaNewtonCanonical",
+    "SEAEtaNewtonPolynomialSource",
+    "SEAEtaNewtonCoreWork",
+    "SEAEtaNewtonCoreResults",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2099,8 +2109,17 @@ def main() -> None:
         "and checked-prefix counts, source/native index domains, independent "
         "mathematical totals, integer divisibility and composite-unit recovery "
         "from norm recurrences, and complete host value/failure/count agreement. "
-        "No successful runtime transcript is assumed. Actual eta-input and "
-        "Newton/extraction composition remain open. "
+        "No successful runtime transcript is assumed. A6d.2e.2c.3 adds "
+        "122 actual eta-input composition endpoints: source-order norm totals, "
+        "actual weighted source and extracted caches, original-input heights, "
+        "integral norm and polynomial recurrences, every retained positive "
+        "residual, integer/composite-unit acceptance and exact canonical "
+        "returned arrays. Both guarded core orders thread their computed "
+        "caches and pay one computed j-basis preparation; complete accepted "
+        "and rejected work has value-free original-parameter budgets. Actual "
+        "CSharp/Python and cross-order arrays agree. This closes the complete "
+        "Newton/extraction composition gate. Whole-generator validation, "
+        "trimming, reversal and metadata remain open. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "
         "descending extraction: exact source degrees and update counts, "
         "linear per-degree input-derived heights, raw highest and canonical "
@@ -2109,7 +2128,7 @@ def main() -> None:
         "composite rings, eager paid rejecting cells, all prior row work "
         "and no subsequent row processing, plus actual computed basis "
         "dimensions/heights and one-preparation complete cost. Both priced "
-        "Newton loops are composed; actual eta-input composition remains open. "
+        "Newton loops and actual eta-input composition are closed. "
         "A6d.2e.2c adds 51 kernel endpoints: exact floor "
         "carries and native index safety, separately priced binary j-basis "
         "powers and formal coefficients over integer/composite rings, and "
@@ -2128,8 +2147,8 @@ def main() -> None:
         "heights. Its priced source recurrence retains the actual preceding "
         "arrays; it refines integral formal power-sum cells and both hosts "
         "return identical weighted rows, including composite moduli. "
-        "The parent eta-generator gate remains open for both Newton/extraction "
-        "orders and whole-generator/rejection composition. Remaining "
+        "The parent eta-generator gate remains open for whole-generator and "
+        "rejection composition. Both Newton/extraction orders are closed. Remaining "
         "coefficient composition includes "
         "Elkies, Atkin and controller/fallback cost. "
         "The A2 arithmetic extension proves every canonical root occurs in "

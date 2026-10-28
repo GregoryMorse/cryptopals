@@ -1,0 +1,15 @@
+import SEAEtaNewtonCoreWork
+
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.series_core_view
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.polynomial_core_view
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.budget_forgets_run_values
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.budget_forgets_values
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.series_weights
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.trace_weights
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.prepare_cost
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.series_inputs_bounded
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.series_extraction_cost
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.polynomial_extraction_cost
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.series_cost
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.polynomial_cost
+#print axioms Cryptopals.SEAEtaNewtonCoreWork.complete_cost

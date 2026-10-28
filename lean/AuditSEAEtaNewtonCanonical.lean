@@ -1,0 +1,12 @@
+import SEAEtaNewtonCanonical
+
+#print axioms Cryptopals.SEAEtaNewtonCanonical.zero_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.division_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.stage_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.initial_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.store_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.run_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.complete_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.extraction_canonical
+#print axioms Cryptopals.SEAEtaNewtonCanonical.canonical_value_eq
+#print axioms Cryptopals.SEAEtaNewtonCanonical.canonical_rows_eq

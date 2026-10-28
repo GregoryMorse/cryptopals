@@ -1,0 +1,14 @@
+import SEAEtaNewtonPolynomialSource
+
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.trace_polynomial_cell
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.row_polynomial_cell
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.source_cell
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.polynomial_total
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.integer_identity
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.mapped_recurrence
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.mapped_base
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.mapped_supported
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.integer_complete
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.modular_complete
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.integer_cells
+#print axioms Cryptopals.SEAEtaNewtonPolynomialSource.modular_cells

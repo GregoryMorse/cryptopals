@@ -1,0 +1,11 @@
+import SEAEtaNewtonHistoryBounds
+
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.store_shape
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.initial_shape
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.completed_bound
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.run_history
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.complete_history
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.complete_completed_bound
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.coefficient_height_mono
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.complete_uniform_rows
+#print axioms Cryptopals.SEAEtaNewtonHistoryBounds.complete_series_lengths

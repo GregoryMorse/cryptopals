@@ -1,0 +1,18 @@
+import SEAEtaNewtonSourceExtraction
+
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.actual_basis
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.trace_future
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.norm_future
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.trace_representation
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.norm_representation
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.trace_solution
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.integer_trace_accepted
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.modular_trace_accepted
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.trace_candidates
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.integer_norm_solution
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.modular_norm_solution
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.integer_norm_accepted
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.modular_norm_accepted
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.retained_residual_cell
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.integer_norm_residual
+#print axioms Cryptopals.SEAEtaNewtonSourceExtraction.modular_norm_residual

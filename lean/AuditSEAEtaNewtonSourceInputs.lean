@@ -1,0 +1,12 @@
+import SEAEtaNewtonSourceInputs
+
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.selected_domain
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.selected_weights
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.positive_weight_width
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.source_cache_length
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.positive_row
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.row_length
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.row_bits
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.sources_bounded
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.complete_newton_cost
+#print axioms Cryptopals.SEAEtaNewtonSourceInputs.original_native_domain

@@ -1,0 +1,14 @@
+import SEAEtaNewtonPolynomialInputs
+
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.input_count
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.selected_polynomial_domain
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.trace_inputs_bounded
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.complete_extraction_cost
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.cache_coupling
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.cache_length
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.cache_row
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.row_shape
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.positive_row_bits
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.polynomial_sources_bounded
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.complete_newton_cost_after_extraction
+#print axioms Cryptopals.SEAEtaNewtonPolynomialInputs.actual_extraction_accepted

@@ -1,0 +1,14 @@
+import SEAEtaNewtonNormSource
+
+#print axioms Cryptopals.SEAEtaNewtonNormSource.primitive_exists
+#print axioms Cryptopals.SEAEtaNewtonNormSource.norm_identity
+#print axioms Cryptopals.SEAEtaNewtonNormSource.finite_norm_base
+#print axioms Cryptopals.SEAEtaNewtonNormSource.mapped_norm_base
+#print axioms Cryptopals.SEAEtaNewtonNormSource.mapped_norm_supported
+#print axioms Cryptopals.SEAEtaNewtonNormSource.source_zero_cell
+#print axioms Cryptopals.SEAEtaNewtonNormSource.source_cell
+#print axioms Cryptopals.SEAEtaNewtonNormSource.mapped_recurrence
+#print axioms Cryptopals.SEAEtaNewtonNormSource.integer_complete
+#print axioms Cryptopals.SEAEtaNewtonNormSource.modular_complete
+#print axioms Cryptopals.SEAEtaNewtonNormSource.integer_cells
+#print axioms Cryptopals.SEAEtaNewtonNormSource.modular_cells
