@@ -12,10 +12,13 @@ open SchoofCrtStepWork SEAEtaLevelTrial
 def guardWork (csharp : Bool) (n d : Nat) : Nat :=
   if csharp then charge n d+3 else charge d d+charge (d*d : Nat) n+3
 
+def rejectedAdvance (csharp : Bool) (d : Nat) : Nat :=
+  if csharp then charge d 1+3 else 0
+
 def work (csharp : Bool) (n d : Nat) (two : 2 ≤ d) : Nat :=
   if entered : active csharp n d then
     guardWork csharp n d+charge n d+3+
-      (if n%d=0 then 0 else charge d 1+3+work csharp n (d+1) (by omega))
+      (if n%d=0 then rejectedAdvance csharp d else charge d 1+3+work csharp n (d+1) (by omega))
   else guardWork csharp n d
 termination_by n-d
 decreasing_by have := active_strict csharp n d two entered; omega
@@ -26,7 +29,7 @@ structure Priced where
 
 def compute (csharp : Bool) (n d : Nat) (two : 2 ≤ d) : Priced :=
   if entered : active csharp n d then
-    if n%d=0 then ⟨⟨false,some d,1,1⟩,guardWork csharp n d+charge n d+3⟩
+    if n%d=0 then ⟨⟨false,some d,1,1⟩,guardWork csharp n d+charge n d+3+rejectedAdvance csharp d⟩
     else
       let later := compute csharp n (d+1) (by omega)
       ⟨⟨later.value.accepted,later.value.failure,later.value.tests+1,later.value.checks+1⟩,
@@ -41,6 +44,12 @@ def trialWork (csharp : Bool) (n : Nat) : Nat :=
   charge n 2+3+(if 2 ≤ n then work csharp n 2 (by omega) else 0)
 
 def budget (n : Nat) : Nat := (n.sqrt+1)*stepBudget (n.size+2)
+
+theorem rejected_advance_bound (csharp : Bool) (d : Nat) : rejectedAdvance csharp d ≤ charge d 1+3 := by
+  cases csharp
+  · change 0 ≤ charge d 1+3
+    omega
+  · rfl
 
 theorem index_bits (n d : Nat) (inside : d ≤ n+2) : d.size ≤ n.size+2 := by
   apply Nat.size_le.mpr
@@ -99,8 +108,9 @@ theorem complete_loop_cost (csharp : Bool) (n d : Nat) (two : 2 ≤ d)
       have index : d ≤ n+2 := by have := Nat.sqrt_le_self n; omega
       have front := step_bound csharp n d index
       rw [work]
-      simp only [entered,dite_true,zero,ite_true,Nat.add_zero]
-      exact (by omega : guardWork csharp n d+charge n d+3 ≤ stepBudget (n.size+2)).trans
+      simp only [entered,dite_true,zero,ite_true]
+      have advance := rejected_advance_bound csharp d
+      exact (by omega : guardWork csharp n d+charge n d+3+rejectedAdvance csharp d ≤ stepBudget (n.size+2)).trans
         (Nat.le_mul_of_pos_left _ (by omega))
   | case2 d two entered nonzero later ih =>
       have root := (active_root csharp n d two).mp entered
@@ -171,7 +181,7 @@ theorem work_exact (csharp : Bool) (n d : Nat) (two : 2 ≤ d) :
   fun_induction compute csharp n d two with
   | case1 d two entered zero =>
       rw [work]
-      simp only [entered,dite_true,zero,ite_true,Nat.add_zero]
+      simp only [entered,dite_true,zero,ite_true]
   | case2 d two entered nonzero later ih =>
       rw [work]
       simp only [entered,dite_true,nonzero,ite_false]
