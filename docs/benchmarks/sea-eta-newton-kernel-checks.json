@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-28T01:20:40.740690+00:00",
+  "recordedAtUtc": "2026-10-28T01:47:12.726176+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "callsPerHost": 96,
@@ -48,7 +48,7 @@
     "lean/SEAEtaJBasisWork.lean": "358ab0459311411e53cfd246d4c2152f5030321e1c7426fe05e305b4bf2d30ba",
     "lean/SEAEtaJBasisSemantics.lean": "986facf275921d7cbca10b7675a6eee031aa3dc06d831fa275d5e0e710461b52",
     "lean/SEAEtaExtractionPrefix.lean": "b5669ae769ce6ddf132f359aa8372dd8f4fd3613909701392490bd5e63f18322",
-    "lean/SEAEtaExtractionWork.lean": "25da1727935a7ca0efdb75d824fe03cc3711fcf10f845ec6bf43d5a4a16de9b2"
+    "lean/SEAEtaExtractionWork.lean": "dd24a9608df4c912fc80e719d7e25234c404fb3ed7e66b624061fa0ac76a09f0"
   },
   "scope": "Separate binary j-basis powers and saved-pivot extraction kernels. Independent repeated products check integer and composite-ring basis coefficients. Every literal raw write, untouched cell, linear per-degree height bound, cleared pivot, eager residual scan and first rejected outer row agrees. This does not close both Newton recurrences, whole extraction work, or the parent eta/SEA gates."
 }

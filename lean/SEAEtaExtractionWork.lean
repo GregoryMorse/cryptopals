@@ -13,8 +13,11 @@ open SEASeriesReductionWork SEAEtaExtractionPrefix SchoofCrtStepWork
 def width (residualBits basisBits : Nat) : Nat := residualBits+basisBits+1
 
 def controls (precision shift k : Nat) : Nat :=
-  charge k shift+charge (k+shift : Nat) 1+charge k (precision-shift : Nat)+
+  2*charge k shift+charge k 1+charge k (precision-shift : Nat)+
     charge precision shift+8
+
+def finalControls (precision shift : Nat) : Nat :=
+  charge precision shift+charge (precision-shift : Nat) (precision-shift : Nat)+1
 
 def cellCost (context : Context) (residual basis : Nat→Int) (precision shift k : Nat) : Nat :=
   charge (residual shift) (basis k)+charge (residual (shift+k)) (residual shift*basis k)+
@@ -35,13 +38,13 @@ structure Report where
 def compute (context : Context) (residual basis : Nat→Int) (precision shift : Nat) : Report :=
   ⟨state context residual basis shift (precision-shift),
     (∑ k∈Finset.range (precision-shift),cellCost context residual basis precision shift k)+
-      charge (precision-shift : Nat) (precision-shift : Nat)+1,
+      finalControls precision shift,
     precision-shift⟩
 
 def budget (context : Context) (precision shift residualBits basisBits : Nat) : Nat :=
   (precision-shift)*arithmeticBudget context residualBits basisBits+
     (∑ k∈Finset.range (precision-shift),controls precision shift k)+
-    charge (precision-shift : Nat) (precision-shift : Nat)+1
+    finalControls precision shift
 
 theorem cell_cost (context : Context) (residual basis : Nat→Int)
     (precision shift k residualBits basisBits : Nat)
