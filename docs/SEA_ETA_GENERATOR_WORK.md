@@ -25,3 +25,19 @@ reached guard, remainder, increment and stopping check from the level.
 The final reversed outer row index is the low-first **X degree**, not the
 Newton stage: X degree `x` corresponds to stage `ell+1-x`. Inner rows stay
 low-first in Y. This distinction is part of the pending returned-data proof.
+
+The following eight sources now compile with zero diagnostics at 2048 MiB:
+`SEAEtaLevelTrial`, `SEAEtaLevelWork`, `SEAEtaLevelGuard`, `SEAEtaTrim`,
+`SEAEtaTrimWork`, `SEAEtaNormalizeWork`, `SEAEtaEntryChecks` and
+`SEAEtaEntryData`. They cover signed level acceptance and exact scan
+prefixes/costs, both literal trim strategies, every row/container/reversal
+price, lazy host-specific validation order and checked-data construction.
+Primality and coefficient-context validity are derived from the checks;
+the expensive level scan is computed once. Proof fields are erased.
+
+`SEAEtaNormalizedCore` is under validation. It derives postprocessing
+widths/heights from the actual eta norm and original parameters, relates
+the final low-first coefficients to every integral norm row, and proves
+the leading X row is exactly `[1]`. Whole-entry composition, native replay,
+registered compilation and the combined audit are still pending. **2d**
+and the parent eta-generator gate remain open.
