@@ -66,6 +66,23 @@ theorem mapped_norm_supported (f : Int→+*R) (context : Context) (ell verificat
     omega
   simp only [finiteNorm,finitePrefix,beyond,↓reduceIte,map_zero]
 
+theorem source_zero_cell (f : Int→+*R) (context : Context) (ell verification n : Nat) [NeZero ell] :
+    f ((sums context ell verification 0).getD n 0)=
+      SEAEtaFiniteHostLoop.finiteTargetCell (R := R) ell (SEAEtaParameters.sourceS ell)
+        (SEAEtaParameters.sourceV ell) 0 (SEAEtaParameterBounds.precision ell verification) n := by
+  rw [sums,SEAEtaPowerSumsWork.rows_erasure,SEAEtaPowerSumsLoop.rows,List.getD_cons_zero]
+  dsimp only [SEAEtaPowerSumsLoop.zeroRow]
+  cases n with
+  | zero =>
+      have hp := SEAEtaParameterBounds.precision_positive ell verification
+      have expanded := Nat.mul_pos (NeZero.pos ell) hp
+      simp [SEAEtaFiniteHostLoop.finiteTargetCell,SEAEtaPowerStreams.finite_power_stream_exact,
+        SEAEtaPowerStreams.powerStream,finitePrefix,SEAEtaPowerStreams.oneStream,sourceIndex,hp,expanded]
+  | succ n =>
+      have nonzero : ell*(n+1)≠0 := Nat.ne_of_gt (Nat.mul_pos (NeZero.pos ell) (by omega))
+      simp [SEAEtaFiniteHostLoop.finiteTargetCell,SEAEtaPowerStreams.finite_power_stream_exact,
+        SEAEtaPowerStreams.powerStream,finitePrefix,SEAEtaPowerStreams.oneStream,sourceIndex,nonzero]
+
 theorem source_cell (f : Int→+*R) (context : Context)
     (preserves : ∀ value,f (normalize context value)=f value)
     (ell verification i n : Nat) [NeZero ell] (positive : 0 < i) (stage : i ≤ ell+1)

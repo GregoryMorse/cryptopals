@@ -1,5 +1,6 @@
 import SEAEtaNewtonLoop
 import SEAEtaNewtonLoopCounts
+import SEASeriesPowerSchedule
 
 set_option autoImplicit false
 
