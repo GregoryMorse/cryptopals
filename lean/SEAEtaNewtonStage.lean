@@ -1,4 +1,5 @@
 import SEAEtaNewtonStageBounds
+import SEAEtaNewtonDivision
 
 set_option autoImplicit false
 

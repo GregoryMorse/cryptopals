@@ -20,9 +20,16 @@ assuming an already-successful execution transcript.
 | `SEAEtaNewtonGeneration` | True source-row/previous-row multiplication, prepared products as a denotational view, exact coupling to the interleaved loop, actual counts and generated preparation costs. |
 | `SEAEtaNewtonStageBounds` | Derive every prepared-product height and dimension; combine all computed multiplication and accumulation costs; bound raw totals from original inputs. |
 | `SEAEtaNewtonStage` | Complete allocation/setup/accumulation/division cost, accepted-prefix heights, exact success/failure counters and composite-unit acceptance. |
+| `SEAEtaNewtonLoop` | Full outer-loop cost from original source inputs, derived reached histories, eager stopping and finite array-history views. |
+| `SEAEtaNewtonLoopCounts` | Exact completed/failed prefixes, all products before failure, checked cells, retained rows and native/source-cache index domains. |
+| `SEAEtaNewtonSemantics` | Actual generated totals equal independent mathematical Newton totals; integer exactness and composite cancellation derive acceptance. |
+| `SEAEtaNewtonLoopRecovery` | Complete-loop recovery from norm recurrences and finite support, without assuming runtime acceptance. |
+| `SEAEtaNewtonHostAgreement` | C#/Python normalization/division conventions agree on values, failure position, prefix data and counters; costs stay separate. |
 
-These sources are under validation. Remaining work includes complete outer
-loops, recurrence-based value/acceptance proofs, native whole-loop prices,
+The first four modules compile directly with zero diagnostics at 2048 MiB:
+40 endpoints on Lean 4.35.0-rc3. The other five sources are under validation.
+Remaining work includes validating complete outer loops, recurrence-based
+value/acceptance proofs, native whole-loop prices,
 registered compilation and the combined freshness/axiom audit. Actual eta
 inputs and retained positive residuals remain the subsequent **2c.3** gate.
 The parent Newton/extraction, eta-generator and SEA gates stay open.

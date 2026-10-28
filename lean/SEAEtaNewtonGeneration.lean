@@ -73,8 +73,10 @@ theorem prepared_cells (context : Context) (route : Route) (config : Config)
   induction count generalizing start with
   | zero => rfl
   | succ count ih =>
+      have later := ih (start+1)
+      dsimp only [SEAEtaNewtonProducts.cells] at later
       simp only [prepare,SEAEtaNewtonProducts.cells,List.map_cons,List.sum_cons,one,
-        SEASeriesMultiplyWork.result_length,cellCount,ih]
+        SEASeriesMultiplyWork.result_length,cellCount,later]
 
 theorem prepared_member (context : Context) (route : Route) (config : Config)
     (sums previous : Nat→List Int) (i count start : Nat) (entry : Product)
