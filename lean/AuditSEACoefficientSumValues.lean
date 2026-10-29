@@ -1,0 +1,10 @@
+import SEACoefficientSumValues
+
+#print axioms Cryptopals.SEACoefficientSumValues.direct_value
+#print axioms Cryptopals.SEACoefficientSumValues.square_value
+#print axioms Cryptopals.SEACoefficientSumValues.cube_value
+#print axioms Cryptopals.SEACoefficientSumValues.exp_value
+#print axioms Cryptopals.SEACoefficientSumValues.direct_field
+#print axioms Cryptopals.SEACoefficientSumValues.square_field
+#print axioms Cryptopals.SEACoefficientSumValues.cube_field
+#print axioms Cryptopals.SEACoefficientSumValues.exp_field

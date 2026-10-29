@@ -987,6 +987,17 @@ MODULES = (
     "SEAClassicExecutionMeaning",
     "SEAClassicExceptionalProgram",
     "SEAClassicWholeMeaning",
+    "SEAUnreducedTripleWork",
+    "SEACoefficientIndices",
+    "SEAUnreducedQuotientWork",
+    "SEACoefficientSums",
+    "SEACoefficientSumValues",
+    "SEACoefficientDenominators",
+    "SEACoefficientRowPrograms",
+    "SEACoefficientRowsWork",
+    "SEACoefficientOdeLoopWork",
+    "SEACoefficientFieldCertificates",
+    "SEACoefficientRowsMeaning",
 )
 
 
@@ -1050,14 +1061,25 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "CoefficientPrograms": module
+            in {
+                "SEAUnreducedTripleWork",
+                "SEACoefficientIndices",
+                "SEAUnreducedQuotientWork",
+                "SEACoefficientRowPrograms",
+            },
             "ClassicPaperPrograms": module
             in {"SEAClassicExceptionalAlgebra", "SEAClassicFieldProgram"},
             "ClassicControlPrograms": module
             in {
-                "SEAOrderedPairWork", "SEAClassicBranchLayout",
-                "SEAHeightProgramPositions", "SEANativeRootCounterWork",
-                "SEAStateControlWork", "SEAHeightProgramTotal",
-                "SEAHeightProgramSemanticAppend", "SEAHeightProgramCertificate",
+                "SEAOrderedPairWork",
+                "SEAClassicBranchLayout",
+                "SEAHeightProgramPositions",
+                "SEANativeRootCounterWork",
+                "SEAStateControlWork",
+                "SEAHeightProgramTotal",
+                "SEAHeightProgramSemanticAppend",
+                "SEAHeightProgramCertificate",
             },
             "ModularRootPrograms": module
             in {"SEATonelliHalvingWork", "SEAModularRootPowerWork"},
@@ -1102,6 +1124,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "CoefficientPrograms",
         )
     }
     for module in modules:
@@ -1109,6 +1132,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "CoefficientPrograms",
                     "ClassicPaperPrograms",
                     "ClassicControlPrograms",
                     "ModularRootPrograms",
@@ -1139,6 +1163,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "CoefficientPrograms",
         }
         or group
     ]
@@ -1390,6 +1415,8 @@ def main() -> None:
         "after measured 2048 MiB exhaustion of the field-program proof. "
         "The other sixteen new classic control/algebra sources and audits "
         "and ClassicControlPrograms query retain 2048 MiB. "
+        "All eleven coefficient/ODE sources, audits and the isolated "
+        "CoefficientPrograms query retain 2048 MiB. "
         "Retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),

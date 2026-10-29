@@ -1,0 +1,10 @@
+import SEACoefficientOdeLoopWork
+
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.initial_within
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.update_within
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.step_bounded
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.complete_bounded
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.complete_cost
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.returned_within
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.failed_prefix_kept
+#print axioms Cryptopals.SEACoefficientOdeLoopWork.step_keeps_work

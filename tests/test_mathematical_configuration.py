@@ -361,3 +361,26 @@ def test_classic_control_and_paper_queries_follow_their_import_closures():
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("ClassicControlPrograms") == 2048
     assert mathematics_query_cap("ClassicPaperPrograms") == 3072
+
+
+def test_coefficient_query_owns_its_sources_without_moving_existing_names():
+    dependencies = {
+        "Base": [],
+        "SEAHeightProgram": ["Base"],
+        "SEAHeightProgramCertificate": ["SEAHeightProgram"],
+        "OldPaper": ["SEAHeightProgramCertificate"],
+        "SEAUnreducedTripleWork": ["Base"],
+        "SEACoefficientRowPrograms": ["SEAHeightProgram"],
+        "Rows": ["SEAUnreducedTripleWork", "SEACoefficientRowPrograms"],
+        "FieldRows": ["Rows", "SEAHeightProgramCertificate"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["CoefficientPrograms"] == modules[4:]
+    assert groups["ClassicScalarPrograms"] == ["SEAHeightProgram"]
+    assert groups["ClassicControlPrograms"] == [
+        "SEAHeightProgramCertificate",
+        "OldPaper",
+    ]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("CoefficientPrograms") == 2048

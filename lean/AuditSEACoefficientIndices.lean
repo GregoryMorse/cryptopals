@@ -1,0 +1,22 @@
+import SEACoefficientIndices
+
+#print axioms Cryptopals.SEACoefficientIndices.linear_length
+#print axioms Cryptopals.SEACoefficientIndices.square_length
+#print axioms Cryptopals.SEACoefficientIndices.linear_member
+#print axioms Cryptopals.SEACoefficientIndices.linear_operands
+#print axioms Cryptopals.SEACoefficientIndices.square_member
+#print axioms Cryptopals.SEACoefficientIndices.square_operands
+#print axioms Cryptopals.SEACoefficientIndices.cube_member
+#print axioms Cryptopals.SEACoefficientIndices.cube_operands
+#print axioms Cryptopals.SEACoefficientIndices.cube_unique
+#print axioms Cryptopals.SEACoefficientIndices.cube_length_sum
+#print axioms Cryptopals.SEACoefficientIndices.cube_length_exact
+#print axioms Cryptopals.SEACoefficientIndices.cube_capacity
+#print axioms Cryptopals.SEACoefficientIndices.cubic_visits_exact
+#print axioms Cryptopals.SEACoefficientIndices.cubic_visits_bound
+#print axioms Cryptopals.SEACoefficientIndices.degree_positive
+#print axioms Cryptopals.SEACoefficientIndices.degree_split
+#print axioms Cryptopals.SEACoefficientIndices.terms_length
+#print axioms Cryptopals.SEACoefficientIndices.native_array_lengths
+#print axioms Cryptopals.SEACoefficientIndices.native_direct_row
+#print axioms Cryptopals.SEACoefficientIndices.native_ode_row

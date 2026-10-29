@@ -2,6 +2,7 @@ import SEACoefficientRowPrograms
 import SEACoefficientSumValues
 
 set_option autoImplicit false
+set_option Elab.async false
 set_option maxHeartbeats 2000000
 
 /-! Original-input budgets for the complete coefficient rows. Raw a/b
@@ -89,14 +90,15 @@ def seed (csharp : Bool) (p denominator : Nat) (parameter : Int) : SEAWorkResult
 
 def direct (csharp : Bool) (p k : Nat) (cells : Nat → Int) : SEAWorkResult.Result SEAHeightProgram.Environment :=
   let sum := SEACoefficientSums.direct k cells
-  let done := SEACoefficientRowPrograms.compute csharp p .direct (directFrame k cells) ()
+  let done := SEACoefficientRowPrograms.compute csharp p .direct (frame sum.value 0 0 0 0 k) ()
   ⟨done.value,sum.work+done.cost+4⟩
 
 def ode (csharp : Bool) (p n : Nat) (a b : Int) (unit differential : Nat → Int) :
     SEAWorkResult.Result SEAHeightProgram.Environment :=
   let left := SEACoefficientSums.square n differential
   let right := SEACoefficientSums.cube n unit
-  let done := SEACoefficientRowPrograms.compute csharp p .ode (odeFrame a b n unit differential) ()
+  let done := SEACoefficientRowPrograms.compute csharp p .ode
+    (frame left.value right.value a (unit (n-2)) (if n=3 then b else 0) n) ()
   ⟨done.value,left.work+right.work+charge n 3+done.cost+8⟩
 
 def logarithm (csharp : Bool) (p ell k : Nat) (source target : Nat → Int) : SEAWorkResult.Result SEAHeightProgram.Environment :=
@@ -106,7 +108,7 @@ def logarithm (csharp : Bool) (p ell k : Nat) (source target : Nat → Int) : SE
 def exponential (csharp : Bool) (p n : Nat) (logarithm coefficients : Nat → Int) :
     SEAWorkResult.Result SEAHeightProgram.Environment :=
   let sum := SEACoefficientSums.exponential n logarithm coefficients
-  let done := SEACoefficientRowPrograms.compute csharp p .exponential (expFrame n logarithm coefficients) ()
+  let done := SEACoefficientRowPrograms.compute csharp p .exponential (frame sum.value 0 0 0 0 n) ()
   ⟨done.value,sum.work+done.cost+4⟩
 
 def pairBudget (p capacity : Nat) : Nat :=
@@ -139,6 +141,7 @@ theorem direct_complete_cost (csharp : Bool) (p parameterBits capacity k : Nat) 
   have frontCost := SEACoefficientSums.direct_cost k p.size capacity fits cells bounded
   have body := (SEACoefficientRowPrograms.complete_bounded csharp p _ positive .direct _
     (direct_frame_within p parameterBits capacity k fits cells bounded)).1 () True.intro
+  dsimp only [directFrame] at body
   change (SEACoefficientSums.direct k cells).work+_+4 ≤ _
   unfold directBudget pairBudget
   omega
@@ -158,6 +161,7 @@ theorem ode_complete_cost (csharp : Bool) (p parameterBits capacity n : Nat) (po
       omega)
   have body := (SEACoefficientRowPrograms.complete_bounded csharp p _ positive .ode _
     (ode_frame_within p parameterBits capacity n fits a b ha hb unit differential hu hd)).1 () True.intro
+  dsimp only [odeFrame] at body
   change (SEACoefficientSums.square n differential).work+(SEACoefficientSums.cube n unit).work+charge n 3+_+8 ≤ _
   unfold odeBudget pairBudget cubeBudget
   omega
@@ -177,8 +181,49 @@ theorem exp_complete_cost (csharp : Bool) (p parameterBits capacity n : Nat) (po
   have frontCost := SEACoefficientSums.exp_cost n p.size capacity fits logarithm coefficients hl hc
   have body := (SEACoefficientRowPrograms.complete_bounded csharp p _ positive .exponential _
     (exp_frame_within p parameterBits capacity n fits logarithm coefficients hl hc)).1 () True.intro
+  dsimp only [expFrame] at body
   change (SEACoefficientSums.exponential n logarithm coefficients).work+_+4 ≤ _
   unfold expBudget expSumBudget
   omega
+
+attribute [local irreducible] SEACoefficientRowPrograms.compute
+
+theorem direct_value (csharp : Bool) (p k : Nat) (cells : Nat → Int) :
+    (direct csharp p k cells).value =
+      (SEACoefficientRowPrograms.compute csharp p .direct (directFrame k cells) ()).value := by
+  unfold direct
+  change (SEACoefficientRowPrograms.compute csharp p .direct
+    (frame (SEACoefficientSums.direct k cells).value 0 0 0 0 k) ()).value = _
+  have inputs : frame (SEACoefficientSums.direct k cells).value 0 0 0 0 k = directFrame k cells := rfl
+  exact congrArg (fun input => (SEACoefficientRowPrograms.compute csharp p .direct input ()).value) inputs
+
+theorem ode_value (csharp : Bool) (p n : Nat) (a b : Int) (unit differential : Nat → Int) :
+    (ode csharp p n a b unit differential).value =
+      (SEACoefficientRowPrograms.compute csharp p .ode (odeFrame a b n unit differential) ()).value := by
+  unfold ode
+  change (SEACoefficientRowPrograms.compute csharp p .ode
+    (frame (SEACoefficientSums.square n differential).value (SEACoefficientSums.cube n unit).value
+      a (unit (n-2)) (if n=3 then b else 0) n) ()).value = _
+  have inputs : frame (SEACoefficientSums.square n differential).value (SEACoefficientSums.cube n unit).value
+      a (unit (n-2)) (if n=3 then b else 0) n = odeFrame a b n unit differential := rfl
+  exact congrArg (fun input => (SEACoefficientRowPrograms.compute csharp p .ode input ()).value) inputs
+
+theorem exp_value (csharp : Bool) (p n : Nat) (logarithm coefficients : Nat → Int) :
+    (exponential csharp p n logarithm coefficients).value =
+      (SEACoefficientRowPrograms.compute csharp p .exponential (expFrame n logarithm coefficients) ()).value := by
+  unfold exponential
+  change (SEACoefficientRowPrograms.compute csharp p .exponential
+    (frame (SEACoefficientSums.exponential n logarithm coefficients).value 0 0 0 0 n) ()).value = _
+  have inputs : frame (SEACoefficientSums.exponential n logarithm coefficients).value 0 0 0 0 n =
+      expFrame n logarithm coefficients := rfl
+  exact congrArg (fun input => (SEACoefficientRowPrograms.compute csharp p .exponential input ()).value) inputs
+
+theorem ode_output_canonical (csharp : Bool) (p n : Nat) (positive : 0<p) (a b : Int)
+    (unit differential : Nat → Int) (answer : SEAHeightProgram.Environment)
+    (returned : (ode csharp p n a b unit differential).value=some answer)
+    (register : Nat) (member : register ∈ SEACoefficientRowPrograms.outputs .ode) :
+    0 ≤ answer register ∧ answer register<p := by
+  exact SEACoefficientRowPrograms.returned_canonical csharp p positive .ode
+    (odeFrame a b n unit differential) answer ((ode_value csharp p n a b unit differential).symm.trans returned) register member
 
 end Cryptopals.SEACoefficientRowsWork

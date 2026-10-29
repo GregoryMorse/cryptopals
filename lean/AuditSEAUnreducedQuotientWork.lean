@@ -1,0 +1,14 @@
+import SEAUnreducedQuotientWork
+
+#print axioms Cryptopals.SEAUnreducedQuotientWork.inverse_failure
+#print axioms Cryptopals.SEAUnreducedQuotientWork.returned_inverse
+#print axioms Cryptopals.SEAUnreducedQuotientWork.complete_cost
+#print axioms Cryptopals.SEAUnreducedQuotientWork.returned_canonical
+#print axioms Cryptopals.SEAUnreducedQuotientWork.returned_bits
+#print axioms Cryptopals.SEAUnreducedQuotientWork.complete_bounded
+#print axioms Cryptopals.SEAUnreducedQuotientWork.success_iff
+#print axioms Cryptopals.SEAUnreducedQuotientWork.host_agreement
+#print axioms Cryptopals.SEAUnreducedQuotientWork.returned_field
+#print axioms Cryptopals.SEAUnreducedQuotientWork.prime_completion
+#print axioms Cryptopals.SEAUnreducedQuotientWork.zero_denominator_rejects
+#print axioms Cryptopals.SEAUnreducedQuotientWork.failed_inverse_work_retained
