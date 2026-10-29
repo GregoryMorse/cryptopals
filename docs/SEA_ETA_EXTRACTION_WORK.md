@@ -26,9 +26,9 @@ These **96 endpoints** all compile directly with zero diagnostics at
 2048 MiB. They use Lean 4.35.0-rc3. Registered compilation and the combined
 current-source axiom audit pass. The subsequent Newton-kernel extension
 retains all preceding 6,809 names
-and passes **7,598 exact endpoints** across **3,029 local source/audit
-modules**, with **3,036 matching main pins** and standard axioms only. All
-**76 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
+and passes **7,650 exact endpoints** across **3,105 local source/audit
+modules**, with **3,112 matching main pins** and standard axioms only. All
+**77 focused receipts** are current. See [the exact proof receipt](benchmarks/sea-eta-extraction-work-proofs.json).
 
 ## Bounds and source control
 
@@ -83,7 +83,7 @@ check computed basis coefficients. Tests cover integers, moduli 4, 9 and
 101, empty matrices, full-precision triangular interpolation, unreduced
 highest pivots and first/middle/last rejected rows.
 
-Per language it checks 172 separate powers, 3,029 writes, 1,026 residual
+Per language it checks 172 separate powers, 3,105 writes, 1,026 residual
 cells and 143 processed rows. There are 36 deliberate rejections and 36
 unvisited later rows. Raw arithmetic reaches 199 bits. Generated complete
 extractor work is 27,087,767 units for Python and 27,571,960 for C#, each

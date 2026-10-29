@@ -1,5 +1,27 @@
 # End-to-end proof status
 
+**A6d.2e.3b.2c.1 closes 52 generic target-program endpoints** in nine
+modules. The actual 122-call shared-register schedule has complete manual
+scalar and whole-fiber quotient costs from original inputs. Each primitive
+executes once; rejected division retains every paid prefix and the actual
+last cache. Proof-erased canonical/state carriers add no runtime guards or
+work. Its pure interpretation is definitionally equal to the established
+generic proposal. Checked division has whole-quotient meaning, preserving
+nilpotents. Fresh quotient initialization and eta-derived coefficient,
+dimension and positive-scale bounds are included. The native schedule
+matrix passes **164 scenarios and 12,627 calls per host**, including every
+one of the 122 synthetic rejecting prefixes, with byte-stable replay.
+The combined audit retains all 7,598 preceding names and passes **7,650 exact
+endpoints**, standard axioms only, **3,105 local source/audit modules**,
+**3,112 main pins** and **77 current focused receipts**. Six new source/audit
+modules fit 2048 MiB; three combined quotient/input modules and their
+isolated target query use **3072 MiB** after measured 2048 MiB exhaustion.
+Existing caps are unchanged. See [the target-program proof map](SEA_TARGET_PROGRAM_WORK.md).
+Next **3b.2c.2–3** cover regular scalar/tangent and classic regular/exceptional
+target costs. Parent target construction, Elkies/SEA costs and all five
+coarse mathematics gates remain open. No protocol or distribution claim.
+
+
 **A6d.2e.3b.2b closes 67 whole sparse-partial endpoints** in nine
 modules, all direct/registered source and query checks at **2048 MiB**.
 Once-only stateful composition retains actual cache transitions and failed
@@ -17,8 +39,8 @@ including 946 selected monomials and 1,118 unreduced falling products.
 Actual values and Python reciprocal caches agree with compositional models
 and independent repeated differentiation followed by Horner evaluation.
 Replay is byte-stable. The combined audit retains all 7,531 preceding names
-and passes **7,598 exact endpoints**, standard axioms only, **3,029 local
-source/audit modules**, **3,036 main pins** and **76 current focused receipts**.
+and passes **7,650 exact endpoints**, standard axioms only, **3,105 local
+source/audit modules**, **3,112 main pins** and **77 current focused receipts**.
 See [the complete partial proof map](SEA_SPARSE_PARTIAL_WORK.md).
 Next **3b.2c** is the complete actual target programs. Parent target **3b**,
 Elkies and SEA costs remain open; all five coarse mathematics gates remain.
@@ -39,8 +61,8 @@ Python reciprocals agree with the compositional models and independent
 polynomial arithmetic. Inner schedule evidence is supplied by the pinned
 component receipts; mathematical work units are not native timings.
 Replay is byte-stable. The combined audit retains all 7,436 preceding names
-and passes **7,598 exact endpoints**, standard axioms only, **3,029 local
-source/audit modules**, **3,036 main pins** and **76 current focused receipts**.
+and passes **7,650 exact endpoints**, standard axioms only, **3,105 local
+source/audit modules**, **3,112 main pins** and **77 current focused receipts**.
 See [the quotient proof map](SEA_QUOTIENT_ARITHMETIC_WORK.md).
 Next **3b.2b** is complete sparse tangent/quotient partials, followed by
 **3b.2c** actual target-program composition. Parent target **3b**, full Elkies
@@ -64,9 +86,9 @@ calls, with all ordered base calls and 6,880 Euclidean states checked.
 An independent closed-form derivative reference agrees; complete work
 including conservative power allowances fits original-input budgets.
 Source hashes are stable during each run and the final replay is byte-stable.
-The combined audit retains all 7,363 preceding names and passes **7,598
-exact endpoints**, standard axioms only, **3,029 local
-source/audit modules**, **3,036 main pins** and **76 current
+The combined audit retains all 7,363 preceding names and passes **7,650
+exact endpoints**, standard axioms only, **3,105 local
+source/audit modules**, **3,112 main pins** and **77 current
 focused receipts**. See [the scalar/tangent proof map](SEA_FIELD_TANGENT_WORK.md).
 The complete target gate **3b remains open**. Next **3b.2** covers
 quotient-polynomial bodies, sparse tangent/quotient partials and every
@@ -89,8 +111,8 @@ No measured output height or successful runtime transcript is assumed.
 The native replay passes 2,888 calls per host, including 896 genuine eta
 cases from both recovery orders; every ordered observation matches and
 replay is byte-stable. The combined audit retains all 7,215 preceding names
-and passes **7,598 exact endpoints**, standard axioms only, **3,029 local
-source/audit modules**, **3,036 current main pins** and **76 current focused
+and passes **7,650 exact endpoints**, standard axioms only, **3,105 local
+source/audit modules**, **3,112 current main pins** and **77 current focused
 receipts**. See [the Elkies proof map](SEA_ELKIES_COST_WORK.md).
 Five coarse curve-order mathematics gates remain. This 3a checkpoint
 is followed by the closed **3b.1** scalar/tangent bodies and open **3b.2**
@@ -100,8 +122,8 @@ cost and asymptotic gates remain open.
 
 
 **Current mathematical checkpoint (2026-10-28).** The current-source
-audit passes **7,598 exact endpoints** across **3,029 local source/audit
-modules**, with all **3,036 main pins** matching and only the three standard
+audit passes **7,650 exact endpoints** across **3,105 local source/audit
+modules**, with all **3,112 main pins** matching and only the three standard
 foundational axioms. The default compiler/query cap is 2 GiB. The
 documented Hasse and cardinality/cost-union exceptions use 4 GiB.
 
@@ -4472,7 +4494,7 @@ reciprocal updates, and unit-cache insertion still need to be packaged
 against the literal hosts. Do not discard those obligations or promote
 this result to an unconditional certificate of every host run.
 
-Validation for the host coefficient fix: 76 focused Python point-count/SEA
+Validation for the host coefficient fix: 77 focused Python point-count/SEA
 tests passed (8 optional full-size tests skipped), the C# build had no
 warnings/errors, and 14 independent zero-a Python/C# residues matched
 exhaustive point enumeration. Ruff passes on the touched Python module.

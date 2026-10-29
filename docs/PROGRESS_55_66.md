@@ -1,5 +1,29 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-29: complete generic eta target programs
+
+**A6d.2e.3b.2c.1 closes 52 generic target-program endpoints** in nine
+modules. The actual 122-call shared-register schedule has complete manual
+scalar and whole-fiber quotient costs from original inputs. Each primitive
+executes once; rejected division retains every paid prefix and the actual
+last cache. Proof-erased canonical/state carriers add no runtime guards or
+work. Its pure interpretation is definitionally equal to the established
+generic proposal. Checked division has whole-quotient meaning, preserving
+nilpotents. Fresh quotient initialization and eta-derived coefficient,
+dimension and positive-scale bounds are included. The native schedule
+matrix passes **164 scenarios and 12,627 calls per host**, including every
+one of the 122 synthetic rejecting prefixes, with byte-stable replay.
+The combined audit retains all 7,598 preceding names and passes **7,650 exact
+endpoints**, standard axioms only, **3,105 local source/audit modules**,
+**3,112 main pins** and **77 current focused receipts**. Six new source/audit
+modules fit 2048 MiB; three combined quotient/input modules and their
+isolated target query use **3072 MiB** after measured 2048 MiB exhaustion.
+Existing caps are unchanged. See [the target-program proof map](SEA_TARGET_PROGRAM_WORK.md).
+Next **3b.2c.2–3** cover regular scalar/tangent and classic regular/exceptional
+target costs. Parent target construction, Elkies/SEA costs and all five
+coarse mathematics gates remain open. No protocol or distribution claim.
+
+
 ## 2026-10-29: complete quotient and tangent sparse partials
 
 **A6d.2e.3b.2b closes 67 whole sparse-partial endpoints** in nine

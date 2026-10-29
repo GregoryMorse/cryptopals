@@ -1,8 +1,11 @@
 # Complete generic eta target programs
 
-This is the in-progress pure mathematics boundary **A6d.2e.3b.2c.1**:
-52 endpoints in nine modules. The published combined audit remains 7,598
-endpoints until registration, freshness and axiom queries have passed.
+The pure mathematics boundary **A6d.2e.3b.2c.1** is closed in **52
+endpoints across nine modules**. All direct/registered compilations and
+exact axiom queries pass. The combined audit retains every preceding name
+and passes **7,650 endpoints**, standard axioms only, **3,105 local
+source/audit modules**, **3,112 main pins** and **77 current focused receipts**.
+See [the proof receipt](benchmarks/sea-target-program-proofs.json).
 
 The generic scalar and whole-fiber quotient bodies now have complete
 original-input work bounds. The regular tangent and classic
@@ -109,3 +112,7 @@ sparse-partial component check.
 The other coarse gates are Atkin arithmetic, the SEA controller/fallback,
 auxiliary-prime/degree bounds and the supported asymptotic. These remain
 deterministic mathematics and complexity work.
+
+Registered builds, combined freshness/axiom checks, all 14 mathematical
+audit-configuration tests and owned lint/format checks pass. Native replay
+is byte-stable and integrated into the full checker.
