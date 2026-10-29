@@ -1,0 +1,5 @@
+import SEARegularTargetInputs
+
+#print axioms Cryptopals.SEARegularTargetInputs.returned_input_bounds
+#print axioms Cryptopals.SEARegularTargetInputs.returned_positive_scale
+#print axioms Cryptopals.SEARegularTargetInputs.returned_bounded

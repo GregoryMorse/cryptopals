@@ -1,0 +1,6 @@
+import SEARegularTargetPaper
+
+#print axioms Cryptopals.SEARegularTargetPaper.preparation_values
+#print axioms Cryptopals.SEARegularTargetPaper.finish_values
+#print axioms Cryptopals.SEARegularTargetPaper.formula_paper
+#print axioms Cryptopals.SEARegularTargetPaper.returned_paper

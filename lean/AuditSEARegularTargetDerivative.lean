@@ -1,0 +1,13 @@
+import SEARegularTargetDerivative
+
+#print axioms Cryptopals.SEARegularTargetDerivative.signed_value
+#print axioms Cryptopals.SEARegularTargetDerivative.signed_expression
+#print axioms Cryptopals.SEARegularTargetDerivative.value_preserves
+#print axioms Cryptopals.SEARegularTargetDerivative.expression_preserves
+#print axioms Cryptopals.SEARegularTargetDerivative.seed_polynomial
+#print axioms Cryptopals.SEARegularTargetDerivative.seed_first
+#print axioms Cryptopals.SEARegularTargetDerivative.seed_arguments
+#print axioms Cryptopals.SEARegularTargetDerivative.expression_first
+#print axioms Cryptopals.SEARegularTargetDerivative.seed_direction
+#print axioms Cryptopals.SEARegularTargetDerivative.difference_value
+#print axioms Cryptopals.SEARegularTargetDerivative.fourth_value_and_derivative

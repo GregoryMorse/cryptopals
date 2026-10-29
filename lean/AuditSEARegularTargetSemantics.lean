@@ -1,0 +1,6 @@
+import SEARegularTargetSemantics
+
+#print axioms Cryptopals.SEARegularTargetSemantics.prepare_decodes
+#print axioms Cryptopals.SEARegularTargetSemantics.fourth_decodes
+#print axioms Cryptopals.SEARegularTargetSemantics.finish_decodes
+#print axioms Cryptopals.SEARegularTargetSemantics.returned_formula

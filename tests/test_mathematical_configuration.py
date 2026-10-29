@@ -239,6 +239,24 @@ def test_large_symbolic_query_keeps_every_name_with_bounded_retention():
     )
 
 
+def test_regular_target_query_is_separate_from_generic_quotient_union():
+    dependencies = {
+        "Base": [],
+        "SEAGenericTargetProgram": ["Base"],
+        "SEARegularScalarInstance": ["SEAGenericTargetProgram"],
+        "SEARegularJetInstance": ["SEARegularScalarInstance"],
+        "RegularResult": ["SEARegularJetInstance"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["TargetPrograms"] == ["SEAGenericTargetProgram"]
+    assert groups["RegularTargetPrograms"] == modules[2:]
+    assert groups["SymbolicMathematics"] == ["Base"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("RegularTargetPrograms") == 3072
+    assert mathematics_query_cap("SymbolicMathematics") == 2048
+
+
 def test_oversized_symbolic_module_cannot_silently_bypass_query_limit():
     with pytest.raises(AssertionError, match="Symbolic module exceeds"):
         bounded_symbolic_batches(

@@ -71,7 +71,7 @@ theorem complete_bounded (csharp : Bool) (p : Nat) (positive : 0 < p) (bits colu
                   (SEARegularJetInstance.value four) (SEARegularJetInstance.tangent four))) _
               (run_bounded scalar _ scalarSafe _ _ _)
               (fun after _ => pure_bounded (fun _ => True) (fun _ => True) (target after) True.intro))))))
-  apply bounded_mono _ _ _ _ body
+  apply bounded_mono _ _ _ _ _ body
   dsimp only [budget,prepareBudget,fourthBudget,finishBudget]
   omega
 

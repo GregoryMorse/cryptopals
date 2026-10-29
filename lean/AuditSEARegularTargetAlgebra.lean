@@ -1,0 +1,12 @@
+import SEARegularTargetAlgebra
+
+#print axioms Cryptopals.SEARegularTargetAlgebra.matrix_partial
+#print axioms Cryptopals.SEARegularTargetAlgebra.source_scalar
+#print axioms Cryptopals.SEARegularTargetAlgebra.source_jet
+#print axioms Cryptopals.SEARegularTargetAlgebra.generic_scalar_arithmetic
+#print axioms Cryptopals.SEARegularTargetAlgebra.difference_map
+#print axioms Cryptopals.SEARegularTargetAlgebra.fourth_map
+#print axioms Cryptopals.SEARegularTargetAlgebra.signed_natural
+#print axioms Cryptopals.SEARegularTargetAlgebra.signed_negative
+#print axioms Cryptopals.SEARegularTargetAlgebra.difference_expression
+#print axioms Cryptopals.SEARegularTargetAlgebra.fourth_expression

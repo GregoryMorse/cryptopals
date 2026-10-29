@@ -14,6 +14,41 @@ open scoped RightActions
 
 variable {A R F : Type*} [CommRing A] [CommRing R] [Field F]
 
+theorem partials_commute (P : MvPolynomial (Fin 2) R) (i j : Fin 2) :
+    pderiv i (pderiv j P)=pderiv j (pderiv i P) := by
+  induction P using MvPolynomial.induction_on with
+  | C a => simp
+  | add P Q hp hq => simp [hp,hq]
+  | mul_X P n hp =>
+      simp only [pderiv_mul,map_add,pderiv_X,Pi.single_apply]
+      split_ifs <;> simp_all
+
+theorem mixed_order (P : MvPolynomial (Fin 2) R) (dx dy : Nat) :
+    SEAElkiesPartialSemantics.mixed dx dy P=(pderiv 0)^[dx] ((pderiv 1)^[dy] P) := by
+  have commute : Function.Commute (pderiv (R := R) (0 : Fin 2)) (pderiv (R := R) (1 : Fin 2)) :=
+    fun Q => partials_commute Q 0 1
+  exact ((commute.iterate_iterate dx dy) P).symm
+
+theorem map_iterate {S : Type*} [CommRing S] (f : R →+* S) (P : MvPolynomial (Fin 2) R)
+    (i : Fin 2) (n : Nat) : (pderiv i)^[n] (MvPolynomial.map f P)=MvPolynomial.map f ((pderiv i)^[n] P) := by
+  induction n with
+  | zero => rfl
+  | succ n ih => rw [Function.iterate_succ_apply',Function.iterate_succ_apply',ih,pderiv_map]
+
+theorem map_mixed {S : Type*} [CommRing S] (f : R →+* S) (P : MvPolynomial (Fin 2) R) (dx dy : Nat) :
+    SEAElkiesPartialSemantics.mixed dx dy (MvPolynomial.map f P)=MvPolynomial.map f (SEAElkiesPartialSemantics.mixed dx dy P) := by
+  unfold SEAElkiesPartialSemantics.mixed
+  rw [map_iterate,map_iterate]
+
+theorem map_sparse {S : Type*} [CommRing S] (f : R →+* S) (c : Int →+* R)
+    (cells : List SEAElkiesPartialStream.Cell) :
+    MvPolynomial.map f (SEAElkiesPartialSemantics.polynomial c cells)=SEAElkiesPartialSemantics.polynomial (f.comp c) cells := by
+  induction cells with
+  | nil => exact map_zero _
+  | cons cell rest ih =>
+      simp only [SEAElkiesPartialSemantics.polynomial,map_add,ih,SEAEtaSparsePartials59.term,
+        map_mul,map_pow,MvPolynomial.map_C,MvPolynomial.map_X,RingHom.comp_apply]
+
 def first : DualNumber F →+* F where
   toFun := TrivSqZeroExt.fst
   map_one' := rfl
@@ -33,17 +68,30 @@ theorem polynomial_dual (c : A →+* F) (P : MvPolynomial (Fin 2) A) (x dx y dy 
         MvPolynomial.eval₂ c (fun i => if i=0 then x else y) (MvPolynomial.pderiv 0 P)*dx+
           MvPolynomial.eval₂ c (fun i => if i=0 then x else y) (MvPolynomial.pderiv 1 P)*dy⟩ := by
   induction P using MvPolynomial.induction_on with
-  | C a => simp [polynomial,coefficients]
+  | C a =>
+      simp [polynomial,coefficients,TrivSqZeroExt.inl]
+      rfl
   | add P Q hp hq =>
       simp only [polynomial,MvPolynomial.eval₂_add] at hp hq ⊢
       rw [hp,hq]
-      apply TrivSqZeroExt.ext <;>
-        simp [MvPolynomial.pderiv_add,MvPolynomial.eval₂_add] <;> ring
+      apply TrivSqZeroExt.ext
+      · rfl
+      · change (_+_)+(_+_)=_
+        simp only [TrivSqZeroExt.snd_mk,map_add,MvPolynomial.eval₂_add]
+        ring
   | mul_X P i hp =>
-      simp only [polynomial,MvPolynomial.eval₂_mul] at hp ⊢
+      simp only [polynomial,MvPolynomial.eval₂_mul,MvPolynomial.eval₂_X] at hp ⊢
       rw [hp]
-      fin_cases i <;> apply TrivSqZeroExt.ext <;>
-        simp [MvPolynomial.pderiv_mul,MvPolynomial.pderiv_X,MvPolynomial.eval₂_add,MvPolynomial.eval₂_mul] <;> ring
+      fin_cases i
+      all_goals
+        apply TrivSqZeroExt.ext
+        · rfl
+        · simp only [TrivSqZeroExt.snd_mk,MvPolynomial.pderiv_mul,MvPolynomial.pderiv_X,Pi.single_apply,
+            MvPolynomial.eval₂_add,MvPolynomial.eval₂_mul,MvPolynomial.eval₂_X]
+          norm_num
+          change _*_+_*_=_
+          simp only [MulOpposite.unop_op]
+          ring
 
 def expression (f : R →+* DualNumber F) : Expression R → DualNumber F
   | .atom a => f a
@@ -65,7 +113,7 @@ theorem expression_jet (f : R →+* DualNumber F) (e : Expression R) :
 theorem expression_power (f : R →+* DualNumber F) (a : Expression R) (n : Nat) :
     expression f (SEAEtaRationalPolynomial59.power a n)=(expression f a)^n := by
   induction n with
-  | zero => exact map_one f
+  | zero => simp [SEAEtaRationalPolynomial59.power,expression]
   | succ n ih =>
       change expression f (SEAEtaRationalPolynomial59.power a n)*expression f a=(expression f a)^(n+1)
       rw [ih,pow_succ]
@@ -73,7 +121,7 @@ theorem expression_power (f : R →+* DualNumber F) (a : Expression R) (n : Nat)
 theorem expression_sum (f : R →+* DualNumber F) (terms : List (Expression R)) :
     expression f (SEAEtaRationalPolynomial59.listSum terms)=(terms.map (expression f)).sum := by
   induction terms with
-  | nil => exact map_zero f
+  | nil => simp [SEAEtaRationalPolynomial59.listSum,expression]
   | cons a rest ih =>
       change expression f a+expression f (SEAEtaRationalPolynomial59.listSum rest)=_
       rw [ih]

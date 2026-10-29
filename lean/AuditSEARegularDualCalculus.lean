@@ -1,0 +1,14 @@
+import SEARegularDualCalculus
+
+#print axioms Cryptopals.SEARegularDualCalculus.partials_commute
+#print axioms Cryptopals.SEARegularDualCalculus.mixed_order
+#print axioms Cryptopals.SEARegularDualCalculus.map_iterate
+#print axioms Cryptopals.SEARegularDualCalculus.map_mixed
+#print axioms Cryptopals.SEARegularDualCalculus.map_sparse
+#print axioms Cryptopals.SEARegularDualCalculus.polynomial_dual
+#print axioms Cryptopals.SEARegularDualCalculus.expression_jet
+#print axioms Cryptopals.SEARegularDualCalculus.expression_power
+#print axioms Cryptopals.SEARegularDualCalculus.expression_sum
+#print axioms Cryptopals.SEARegularDualCalculus.expression_polynomial
+#print axioms Cryptopals.SEARegularDualCalculus.expression_partial
+#print axioms Cryptopals.SEARegularDualCalculus.expression_tangent

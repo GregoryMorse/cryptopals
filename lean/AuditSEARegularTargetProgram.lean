@@ -1,0 +1,18 @@
+import SEARegularTargetProgram
+
+#print axioms Cryptopals.SEARegularTargetProgram.select_bounded
+#print axioms Cryptopals.SEARegularTargetProgram.select_decodes
+#print axioms Cryptopals.SEARegularTargetProgram.source_counts
+#print axioms Cryptopals.SEARegularTargetProgram.difference_scoped
+#print axioms Cryptopals.SEARegularTargetProgram.fourth_scoped
+#print axioms Cryptopals.SEARegularTargetProgram.prepare_scoped
+#print axioms Cryptopals.SEARegularTargetProgram.finish_scoped
+#print axioms Cryptopals.SEARegularTargetProgram.difference_formula
+#print axioms Cryptopals.SEARegularTargetProgram.fourth_formula
+#print axioms Cryptopals.SEARegularTargetProgram.prepare_formula
+#print axioms Cryptopals.SEARegularTargetProgram.finish_formula
+#print axioms Cryptopals.SEARegularTargetProgram.pair_input_map
+#print axioms Cryptopals.SEARegularTargetProgram.triple_input_map
+#print axioms Cryptopals.SEARegularTargetProgram.finish_input_map
+#print axioms Cryptopals.SEARegularTargetProgram.prepared_map
+#print axioms Cryptopals.SEARegularTargetProgram.target_map

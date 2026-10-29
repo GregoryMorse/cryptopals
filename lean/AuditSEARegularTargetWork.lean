@@ -1,0 +1,4 @@
+import SEARegularTargetWork
+
+#print axioms Cryptopals.SEARegularTargetWork.complete_bounded
+#print axioms Cryptopals.SEARegularTargetWork.returned_components

@@ -1,10 +1,11 @@
 # Complete regular eta target route
 
 This is the in-progress mathematics boundary **A6d.2e.3b.2c.2**. The
-published combined audit remains **7,650 endpoints**. The literal schedules
-and scalar instance currently compile cleanly at 2048 MiB. The combined
-jet import union exhausted a measured 2048 MiB allocation and is being
-checked at 3072 MiB. This checkpoint does not close the regular target gate.
+published combined audit remains **7,650 endpoints**. All **78 endpoints in
+ten modules** now compile without diagnostics. The schedules and scalar
+instance use 2048 MiB; the combined jet/derivative/input modules use
+3072 MiB after measured 2048 MiB exhaustion of the jet import union.
+Registration and the combined freshness/axiom audit remain pending.
 
 The literal source schedules contain 14 calls in `Difference`, 73 in
 `Fourth`, 37 in the scalar preparation and 34 in the scalar finish.
@@ -33,10 +34,11 @@ The work in this checkpoint comprises:
 - The corresponding whole-program decoder and a finite dual-number
   bridge to the established rational-expression derivative calculus.
 
-The remaining publication work is to finish the derivative/paper
-connection and original eta-input composition, check actual Python/C#
-source schedules and numerical traces, then run registration, combined
-freshness/axiom checks and refresh the proof receipts.
+The finite derivative/paper connection and original eta-input composition
+now pass. The complete source-pinned Python/C# arithmetic replay checks
+326 schedules, 125 numerical cases, every scalar call and 799 independent
+partial evaluations per host. Final publication still requires registered
+builds, combined freshness/axiom checks and refreshed proof receipts.
 
 The next target gate remains **3b.2c.3**, the classic raw-integer regular and
 exceptional routes: unreduced operand heights, all failed inverse attempts,

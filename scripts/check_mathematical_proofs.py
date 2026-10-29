@@ -254,6 +254,16 @@ MODULES = (
     "SEAQuotientTargetWork",
     "SEAQuotientTargetSemantics",
     "SEATargetInputs",
+    "SEARegularTargetProgram",
+    "SEARegularScalarInstance",
+    "SEARegularJetInstance",
+    "SEARegularTargetWork",
+    "SEARegularTargetSemantics",
+    "SEARegularDualCalculus",
+    "SEARegularTargetAlgebra",
+    "SEARegularTargetDerivative",
+    "SEARegularTargetPaper",
+    "SEARegularTargetInputs",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -1002,6 +1012,12 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "RegularTargetPrograms": module
+            in {
+                "SEARegularTargetProgram",
+                "SEARegularScalarInstance",
+                "SEARegularJetInstance",
+            },
             "TargetPrograms": module == "SEAGenericTargetProgram",
             "BinaryField": module == "GF128Polynomial",
             "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
@@ -1030,6 +1046,7 @@ def mathematics_batches(closure, dependencies, modules):
             "CurveCardinality",
             "SeriesCoefficientWork",
             "TargetPrograms",
+            "RegularTargetPrograms",
         )
     }
     for module in modules:
@@ -1037,6 +1054,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "RegularTargetPrograms",
                     "TargetPrograms",
                     "CurveCardinality",
                     "NumericalLll",
@@ -1054,7 +1072,7 @@ def mathematics_batches(closure, dependencies, modules):
     return [
         (label, group)
         for label, group in groups.items()
-        if label != "TargetPrograms" or group
+        if label not in {"TargetPrograms", "RegularTargetPrograms"} or group
     ]
 
 
@@ -1064,7 +1082,11 @@ SERIES_QUERY_ENDPOINT_LIMIT = 500
 
 def mathematics_query_cap(label):
     """Isolate the measured import unions needing more than the default cap."""
-    return {"CurveCardinality": 4096, "TargetPrograms": 3072}.get(label, 2048)
+    return {
+        "CurveCardinality": 4096,
+        "TargetPrograms": 3072,
+        "RegularTargetPrograms": 3072,
+    }.get(label, 2048)
 
 
 def bounded_symbolic_batches(
@@ -1291,7 +1313,10 @@ def main() -> None:
         "Complete quotient-target composition, its semantics/input modules "
         "and the isolated TargetPrograms query use 3072 MiB after measured "
         "2048 MiB exhaustion combining guarded rational theory with cached "
-        "quotient arithmetic. Retained dependency target caps are unchanged",
+        "quotient arithmetic. Regular scalar-jet, derivative/paper and input "
+        "compositions and the isolated RegularTargetPrograms query use 3072 "
+        "MiB after measured 2048 MiB exhaustion of the jet import union. "
+        "Retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
         "lakeFreshnessChecked": True,
@@ -2272,7 +2297,10 @@ def main() -> None:
         "definitionally equal to the established generic proposal formula. "
         "Checked inverses decode in the entire quotient ring, including "
         "nilpotents; fresh reciprocal initialization and eta-derived input "
-        "bounds are included. Regular tangent and classic regular/exceptional "
+        "bounds are included. A6d.2e.3b.2c.2 adds 78 regular target "
+        "endpoints: literal preparation, scalar jets, signed finish, exact "
+        "formal derivative and paper-result equality, retained failed work "
+        "and eta-derived complete input budgets. Classic regular/exceptional "
         "target costs, kernel construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "

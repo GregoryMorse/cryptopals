@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourcesStableDuringRun": true,
+  "sourceSha256": {
+    "scripts/check_sea_regular_targets.py": "838b61715ece568a3918bf442d34e01114e673cc1bdbf7374b59cdfebace0d26",
+    "scripts/sea_regular_harness.cs.txt": "64487dd7ab9b94243b99c056b0fecfbde65a532808859318d5ae308a1cfa45c3",
+    "scripts/check_sea_target_programs.py": "83bd74815ed0d81e9e793e76a6d04d22db4149a71f64fa1e6a0838a2a4b8a7f9",
+    "scripts/check_sea_elkies_partials.py": "8d32b68e482487ecc462b8f345d05b3dded6dab8ab7b0f2ac68250a944ace240",
+    "Python/Set8/sea_regular.py": "5016835bdf0bcc76e2189af8d4dfa0f164fa15692f8a6e77aa3055d475118c45",
+    "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "CSharp/Set8/SeaRegular.cs": "a310e91cd2bd7cae67b5f3b3f5f2d3c1a23215e3e7243ec1aa7bbfe8f720ab72",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "lean/SEARegularTargetProgram.lean": "b4f1a86e48676207fd44864b85e5025ebe91ac4023cf08ef981d0366e953c707",
+    "lean/SEARegularScalarInstance.lean": "edb61b48b4e15c2dfae12bad037a39fdd8b5c1c837bb7af7540a2972bea309ef",
+    "lean/SEARegularJetInstance.lean": "4d08dc1d9bdff288a99d74b258249f47f0840afb00a8cbe45b2e7fde0c1168bc",
+    "lean/SEARegularTargetWork.lean": "f8162f6729266d5bb40b04aadd2e6d38b7b030dc0423672598bdf79caf852343",
+    "lean/SEARegularTargetSemantics.lean": "02283e1c30a371a0914a37a37e969ad27157d87ed5036db9cb9825c28fe263d0",
+    "lean/SEARegularDualCalculus.lean": "6ddd55a3f1d488723752ce00e4616a9518ffe1dedc5e871c3128ce3a98ad0c3d",
+    "lean/SEARegularTargetAlgebra.lean": "c1e704fcf1805ebd47ac4b43418d960c5c35dfb411b21a1b9325151663e87de8",
+    "lean/SEARegularTargetDerivative.lean": "26f5ef886e803a1609e0a662db2948a43b63174f3a15f30776fbbf11471ed816",
+    "lean/SEARegularTargetPaper.lean": "00a1a309a50b1d971e7c0fb40f3890928f3e983b33875d39af058da5ba1ac1e7",
+    "lean/SEARegularTargetInputs.lean": "ccbc7c147395a648fb9328e8e95c4ea7a5c298d8a81f21d93b2c0693fd154587",
+    "docs/benchmarks/sea-field-tangent-checks.json": "d082d78c6cc0b49b2078566311c0361dbd527b1e73920d9ec8cf59de9b195439",
+    "docs/benchmarks/sea-elkies-partial-checks.json": "229ae88ffa08572c591e8652e2faef6c0b295ef1d61c1051577fceab100f4f37",
+    "docs/benchmarks/sea-sparse-partial-checks.json": "24ed546d786d51a232f60858050564c4e6bc55d936a59a7b3b4157bbae28fd9a",
+    "docs/benchmarks/sea-target-program-checks.json": "cd08e26d5b3a3071bf470a4714931919279923775942a87b07566705ebdd5641"
+  },
+  "scheduleScenarios": 326,
+  "scheduleCallsPerHost": 10740,
+  "syntheticRejectionPrefixes": 158,
+  "sourceCounts": {
+    "difference": 14,
+    "fourth": 73,
+    "prepare": 37,
+    "finish": 34
+  },
+  "numericScenarios": 125,
+  "accepted": 83,
+  "rejected": 42,
+  "numericScalarCalls": {
+    "python": 146526,
+    "csharp": 146901
+  },
+  "independentlyCheckedPartialsPerHost": 799,
+  "independentRepeatedDerivativeReference": true,
+  "allNumericalScalarCallsChecked": true,
+  "scope": "Literal regular eta preparation/Fourth/finish, including normalization, q guard, repeated partials and standalone inverse. Actual host numeric scalar traces agree with the Lean-schedule composition and an independent derivative reference. Mathematical work units are proved separately; no timing, protocol or distribution claim."
+}

@@ -1,0 +1,57 @@
+using System.Numerics;
+using System.Text.Json;
+string? line;
+while((line=Console.ReadLine())!=null) {
+ using var document=JsonDocument.Parse(line);var r=document.RootElement;
+ Probe.Events.Clear();Probe.Numeric=r.GetProperty("mode").GetString()=="numeric";
+ Probe.Fail=Probe.Numeric?0:r.GetProperty("fail").GetInt32();object? output=null;
+ int ell=r.GetProperty("ell").GetInt32(),s=r.GetProperty("s").GetInt32();
+ try {
+  if(Probe.Numeric) {
+   BigInteger Read(string key)=>BigInteger.Parse(r.GetProperty(key).GetString()!);
+   var rows=r.GetProperty("coefficients").EnumerateArray().Select(row=>row.EnumerateArray().Select(c=>BigInteger.Parse(c.GetString()!)).ToArray()).ToArray();
+   var value=SeaRegular.Proposal(Read("a"),Read("b"),Read("p"),new(ell,s,rows),Read("g"));
+   output=new string[]{value.A.ToString(),value.B.ToString(),value.Sum.ToString()};
+  } else {
+   string route=r.GetProperty("route").GetString()!;Probe.Start=route=="prepare"?3:route=="finish"?5:2;
+   var o=Probe.Schedule();BigInteger[] values=route switch {
+    "difference"=>[SeaRegular.Difference(o,s,BigInteger.Zero,BigInteger.One)],
+    "fourth"=>[SeaRegular.Fourth(o,ell,s,BigInteger.Zero,BigInteger.One)],
+    "prepare"=>SeaRegular.Prepare(o,ell,s,BigInteger.Zero,BigInteger.One,new BigInteger(2)),
+    "finish"=>SeaRegular.Finish(o,ell,s,BigInteger.Zero,BigInteger.One,new BigInteger(2),new BigInteger(3),new BigInteger(4)),
+    _=>throw new Exception("Unknown route")};
+   output=values.Select(value=>(int)value).ToArray();
+  }
+ } catch(ProbeStop) {} catch(DivideByZeroException) {} catch(ArgumentException) {}
+ Console.WriteLine(JsonSerializer.Serialize(new{events=Probe.Events,outputs=output}));
+}
+sealed class ProbeStop:Exception {}
+static class Probe {
+ internal static List<object[]> Events=new();internal static bool Numeric;internal static int Fail,Start;
+ internal static BigInteger Emit(params object[] step) {
+  Events.Add(step);if(Fail==Events.Count)throw new ProbeStop();return Start+Events.Count-1;
+ }
+ internal static BigInteger Attempt(string name,object[] args,Func<BigInteger> body) {
+  try {var value=body();Events.Add([name,..args,value.ToString()]);return value;}
+  catch(DivideByZeroException){Events.Add([name,..args,null!]);throw;}
+  catch(ArgumentException){Events.Add([name,..args,null!]);throw;}
+ }
+ internal static bool Guard(BigInteger value) {
+  if(!Numeric){Emit("guard",(int)value);return false;}
+  Events.Add(["guard",value.ToString(),value.IsZero?null!:value.ToString()]);return value.IsZero;
+ }
+ internal static BigInteger Inverse(BigInteger value,BigInteger p)=>Numeric?
+  Attempt("inverse",[value.ToString()],()=>NumberTheory.Inverse(value,p)):Emit("inverse",(int)value);
+ internal static SeaProposal.Arithmetic<BigInteger> Schedule()=>new([],n=>Emit("constant",n.ToString()),
+  (a,b)=>Emit("add",(int)a,(int)b),(a,b)=>Emit("sub",(int)a,(int)b),
+  (a,b)=>Emit("mul",(int)a,(int)b),(a,b)=>Emit("div",(int)a,(int)b),
+  a=>Emit("neg",(int)a),(a,n)=>Emit("power",(int)a,n),(a,b,dx,dy)=>Emit("partial",(int)a,(int)b,dx,dy));
+ internal static SeaProposal.Arithmetic<BigInteger> Wrap(SeaProposal.Arithmetic<BigInteger> o)=>o with {
+  Constant=n=>Attempt("constant",[n.ToString()],()=>o.Constant(n)),
+  Add=(a,b)=>Attempt("add",[a.ToString(),b.ToString()],()=>o.Add(a,b)),
+  Sub=(a,b)=>Attempt("sub",[a.ToString(),b.ToString()],()=>o.Sub(a,b)),
+  Mul=(a,b)=>Attempt("mul",[a.ToString(),b.ToString()],()=>o.Mul(a,b)),
+  Div=(a,b)=>Attempt("div",[a.ToString(),b.ToString()],()=>o.Div(a,b)),
+  Neg=a=>Attempt("neg",[a.ToString()],()=>o.Neg(a)),
+  Power=(a,n)=>Attempt("power",[a.ToString(),n],()=>o.Power(a,n))};
+}

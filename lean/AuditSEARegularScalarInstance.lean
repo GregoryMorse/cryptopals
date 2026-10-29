@@ -1,0 +1,12 @@
+import SEARegularScalarInstance
+
+#print axioms Cryptopals.SEARegularScalarInstance.guard_bounded
+#print axioms Cryptopals.SEARegularScalarInstance.guard_zero_rejects
+#print axioms Cryptopals.SEARegularScalarInstance.guard_returned
+#print axioms Cryptopals.SEARegularScalarInstance.raw_bounded
+#print axioms Cryptopals.SEARegularScalarInstance.safe
+#print axioms Cryptopals.SEARegularScalarInstance.raw_meaning
+#print axioms Cryptopals.SEARegularScalarInstance.meaning
+#print axioms Cryptopals.SEARegularScalarInstance.input_bounded
+#print axioms Cryptopals.SEARegularScalarInstance.input_closed
+#print axioms Cryptopals.SEARegularScalarInstance.input_field

@@ -125,10 +125,12 @@ theorem raw_meaning (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (bits columns
     | add => exact ((SEATangentPartialInstance.meaning csharp p 0 0).add a.val b.val a.property b.property state good).2 answer returned |>.2
     | mul => exact ((SEATangentPartialInstance.meaning csharp p 0 0).mul a.val b.val a.property b.property state good).2 answer returned |>.2
     | sub =>
-        have mapped := congrArg SEATangentPartialInstance.translate (SEATangentSemantics.sub_meaning _ _
-          (SEAFieldTangentWork.interprets csharp p) a.val b.val answer returned)
-        rw [SEATangentPartialInstance.translate_add,translate_neg] at mapped
-        simpa only [mathematical,sub_eq_add_neg] using mapped
+        have body := SEATangentSemantics.componentwise_meaning
+          (SEAFieldTangentWork.arithmetic csharp p).sub (fun v : Int => (v : ZMod p)) (fun x y => x-y)
+          (SEAFieldTangentWork.interprets csharp p).sub a.val b.val answer returned
+        apply TrivSqZeroExt.ext
+        · exact congrArg SEAFieldJet59.Jet.value body
+        · exact congrArg SEAFieldJet59.Jet.tangent body
     | div =>
         have mapped := congrArg SEATangentPartialInstance.translate (SEATangentSemantics.quotient_meaning _ _
           (SEAFieldTangentWork.interprets csharp p) a.val b.val answer returned)
