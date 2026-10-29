@@ -1,0 +1,6 @@
+import SEAQuotientTargetWork
+
+#print axioms Cryptopals.SEAQuotientTargetWork.base_bounded
+#print axioms Cryptopals.SEAQuotientTargetWork.raw_bounded
+#print axioms Cryptopals.SEAQuotientTargetWork.complete_bounded
+#print axioms Cryptopals.SEAQuotientTargetWork.from_original_input

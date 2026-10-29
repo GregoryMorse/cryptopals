@@ -1,0 +1,29 @@
+{
+  "scope": "Pure generic eta target outer arithmetic schedule; 122 shared instructions, all synthetic rejection prefixes. Primitive numerical bodies are checked separately.",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourcesStableDuringRun": true,
+  "allOrderedOuterCallsChecked": true,
+  "scenarios": 164,
+  "callsPerHost": 12627,
+  "completeSchedules": 42,
+  "syntheticRejectionPrefixes": 122,
+  "sourceSha256": {
+    "scripts/check_sea_target_programs.py": "83bd74815ed0d81e9e793e76a6d04d22db4149a71f64fa1e6a0838a2a4b8a7f9",
+    "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "lean/SEAProgramSeal.lean": "3912faf2f2bc7b50072f38fe09e2861a7ced9beac445f6618890eb2097ff9d4b",
+    "lean/SEAProgramWork.lean": "ead742e77ed5aef0bb2cc6cdbc217a9e1c583ed93da9003bc791a6c7ef7d302f",
+    "lean/SEAProgramSemantics.lean": "2c3144bcdb74ac7446b26d62950bfe8634d4e9670af5bc898728e1a151d579db",
+    "lean/SEAProgramDomain.lean": "c520aa1d41526958f1cb2a0985969134c085b03e1bdc39839589928887b5e577",
+    "lean/SEAGenericTargetProgram.lean": "164302d59e0a6a219721fff9bcf82254bc6af2e287bbae872dd639e0af2f32fd",
+    "lean/SEAScalarTargetWork.lean": "4e102b422318c4237194b09eabb98934db936c06216e8edb464de3169709fa5c",
+    "lean/SEAQuotientTargetWork.lean": "897a6f53bca25b0d3c75146a0f0b78d06742f47b2df4c47f6578891da4560557",
+    "lean/SEAQuotientTargetSemantics.lean": "0985ebd675cd736e7e27fd43e39785b062411e46a68c58db4965e97d4ff219cb",
+    "lean/SEATargetInputs.lean": "79aca2e6a843230a836c67a540db40750c1df260806648fe4ca118a5819d4d49",
+    "docs/benchmarks/sea-field-tangent-checks.json": "d082d78c6cc0b49b2078566311c0361dbd527b1e73920d9ec8cf59de9b195439",
+    "docs/benchmarks/sea-elkies-partial-checks.json": "229ae88ffa08572c591e8652e2faef6c0b295ef1d61c1051577fceab100f4f37",
+    "docs/benchmarks/sea-sparse-partial-checks.json": "24ed546d786d51a232f60858050564c4e6bc55d936a59a7b3b4157bbae28fd9a"
+  },
+  "formalScope": "Complete manual scalar/whole-quotient target costs and successful-result semantics, with original eta input bounds. Regular tangent and classic exceptional target routes remain open."
+}

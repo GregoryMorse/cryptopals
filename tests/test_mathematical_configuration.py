@@ -11,6 +11,7 @@ from check_mathematical_proofs import (  # noqa: E402
     bounded_symbolic_batches,
     mathematics_batches,
     mathematics_configuration,
+    mathematics_query_cap,
 )
 
 SOURCE = """name = "mathematics"
@@ -116,6 +117,36 @@ def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
 def test_repeated_query_module_is_rejected_before_partitioning():
     with pytest.raises(AssertionError):
         mathematics_batches(["Base"], {"Base": []}, ["Base", "Base"])
+
+
+def test_target_program_union_is_isolated_without_moving_existing_modules():
+    dependencies = {
+        "Base": [],
+        "SEASeriesDotWork": ["Base"],
+        "SEAGenericTargetProgram": ["Base"],
+        "SEAQuotientTargetWork": ["SEASeriesDotWork", "SEAGenericTargetProgram"],
+        "SEATargetInputs": ["SEAQuotientTargetWork"],
+    }
+    batches = dict(
+        mathematics_batches(list(dependencies), dependencies, list(dependencies))
+    )
+    assert batches["SymbolicMathematics"] == ["Base"]
+    assert batches["SeriesCoefficientWork"] == ["SEASeriesDotWork"]
+    assert batches["TargetPrograms"] == [
+        "SEAGenericTargetProgram",
+        "SEAQuotientTargetWork",
+        "SEATargetInputs",
+    ]
+    assert sorted(module for group in batches.values() for module in group) == sorted(
+        dependencies
+    )
+
+
+def test_measured_query_memory_exceptions_are_explicit_and_bounded():
+    assert mathematics_query_cap("TargetPrograms") == 3072
+    assert mathematics_query_cap("CurveCardinality") == 4096
+    assert mathematics_query_cap("SeriesCoefficientWork03") == 2048
+    assert mathematics_query_cap("SymbolicMathematics01") == 2048
 
 
 def test_fresh_residue_cardinality_and_cost_union_keeps_its_memory_family():

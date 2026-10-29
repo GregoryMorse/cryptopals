@@ -245,6 +245,15 @@ MODULES = (
     "SEATangentPartialInstance",
     "SEATangentPartialWork",
     "SEASparsePartialInputs",
+    "SEAProgramSeal",
+    "SEAProgramWork",
+    "SEAProgramSemantics",
+    "SEAProgramDomain",
+    "SEAGenericTargetProgram",
+    "SEAScalarTargetWork",
+    "SEAQuotientTargetWork",
+    "SEAQuotientTargetSemantics",
+    "SEATargetInputs",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -993,6 +1002,7 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "TargetPrograms": module == "SEAGenericTargetProgram",
             "BinaryField": module == "GF128Polynomial",
             "NumericalLll": module.startswith("ConcreteLll62TableBlock"),
             "CurveCardinality": module
@@ -1019,6 +1029,7 @@ def mathematics_batches(closure, dependencies, modules):
             "BinaryField",
             "CurveCardinality",
             "SeriesCoefficientWork",
+            "TargetPrograms",
         )
     }
     for module in modules:
@@ -1026,6 +1037,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "TargetPrograms",
                     "CurveCardinality",
                     "NumericalLll",
                     "BinaryField",
@@ -1039,11 +1051,20 @@ def mathematics_batches(closure, dependencies, modules):
         groups[label].append(module)
     assert sum(map(len, groups.values())) == len(modules)
     assert {module for group in groups.values() for module in group} == set(modules)
-    return list(groups.items())
+    return [
+        (label, group)
+        for label, group in groups.items()
+        if label != "TargetPrograms" or group
+    ]
 
 
 SYMBOLIC_QUERY_ENDPOINT_LIMIT = 1000
 SERIES_QUERY_ENDPOINT_LIMIT = 500
+
+
+def mathematics_query_cap(label):
+    """Isolate the measured import unions needing more than the default cap."""
+    return {"CurveCardinality": 4096, "TargetPrograms": 3072}.get(label, 2048)
 
 
 def bounded_symbolic_batches(
@@ -1176,6 +1197,8 @@ def main() -> None:
     # Keep large numerical certificates separate from symbolic mathematics
     # and binary-field arithmetic. Classification follows the actual pinned
     # dependency graph; the deep Hasse consumers use a separate 4 GiB batch.
+    # Complete target programs combine guarded rational theory with cached
+    # quotient arithmetic; this measured import union needs a 3 GiB batch.
     # All other exact endpoints retain their 2 GiB query cap.
     batches = bounded_symbolic_batches(
         mathematics_batches(closure, dependencies, MODULES), module_names
@@ -1202,7 +1225,7 @@ def main() -> None:
         batch_setup = dict(setup, name=source.stem, importArts=artifacts)
         setup_path = work / f"{source.stem}.setup.json"
         setup_path.write_text(json.dumps(batch_setup), encoding="utf-8")
-        memory_cap = 4096 if label == "CurveCardinality" else 2048
+        memory_cap = mathematics_query_cap(label)
         print(
             f"Querying {label}: {len(names)} exact endpoints at {memory_cap} MiB",
             flush=True,
@@ -1265,7 +1288,10 @@ def main() -> None:
         "Hasse bridge audit/query, fresh odd-residue composition and its "
         "collection source/audits use 4096 MiB after verified 2048 MiB "
         "memory exhaustion while combining cardinality and retry-cost theory; "
-        "retained dependency target caps are unchanged",
+        "Complete quotient-target composition, its semantics/input modules "
+        "and the isolated TargetPrograms query use 3072 MiB after measured "
+        "2048 MiB exhaustion combining guarded rational theory with cached "
+        "quotient arithmetic. Retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
         "lakeFreshnessChecked": True,
@@ -2238,8 +2264,16 @@ def main() -> None:
         "tangent instances are proved, in the whole quotient ring and "
         "dual-number ring, with exact canonical host-result agreement. "
         "Accepted eta-generator inputs supply all coefficient/dimension "
-        "bounds. All target-program cost compositions, kernel "
-        "construction/validation, signed selection and "
+        "bounds. A6d.2e.3b.2c.1 adds 52 generic target-program endpoints. "
+        "The literal 122-call shared-register program has complete scalar "
+        "and whole-quotient budgets from original inputs, retaining every "
+        "attempted state and failed-division prefix. Proof-erased canonical "
+        "carriers add no arithmetic or runtime guards. The pure program is "
+        "definitionally equal to the established generic proposal formula. "
+        "Checked inverses decode in the entire quotient ring, including "
+        "nilpotents; fresh reciprocal initialization and eta-derived input "
+        "bounds are included. Regular tangent and classic regular/exceptional "
+        "target costs, kernel construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "

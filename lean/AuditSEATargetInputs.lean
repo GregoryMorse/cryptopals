@@ -1,0 +1,5 @@
+import SEATargetInputs
+
+#print axioms Cryptopals.SEATargetInputs.returned_scale_positive
+#print axioms Cryptopals.SEATargetInputs.scalar_from_generator
+#print axioms Cryptopals.SEATargetInputs.quotient_from_generator

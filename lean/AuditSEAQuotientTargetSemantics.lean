@@ -1,0 +1,9 @@
+import SEAQuotientTargetSemantics
+
+#print axioms Cryptopals.SEAQuotientTargetSemantics.inverse_unique
+#print axioms Cryptopals.SEAQuotientTargetSemantics.inverse_decodes
+#print axioms Cryptopals.SEAQuotientTargetSemantics.division_decodes
+#print axioms Cryptopals.SEAQuotientTargetSemantics.negation_decodes
+#print axioms Cryptopals.SEAQuotientTargetSemantics.signed_constant
+#print axioms Cryptopals.SEAQuotientTargetSemantics.raw_meaning
+#print axioms Cryptopals.SEAQuotientTargetSemantics.returned_formula

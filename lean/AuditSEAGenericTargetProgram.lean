@@ -1,0 +1,9 @@
+import SEAGenericTargetProgram
+
+#print axioms Cryptopals.SEAGenericTargetProgram.instruction_count
+#print axioms Cryptopals.SEAGenericTargetProgram.outputs_in_scope
+#print axioms Cryptopals.SEAGenericTargetProgram.well_scoped
+#print axioms Cryptopals.SEAGenericTargetProgram.pure_outputs
+#print axioms Cryptopals.SEAGenericTargetProgram.complete_bounded
+#print axioms Cryptopals.SEAGenericTargetProgram.returned_arity
+#print axioms Cryptopals.SEAGenericTargetProgram.returned_formula

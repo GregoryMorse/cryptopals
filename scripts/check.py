@@ -59,6 +59,7 @@ def main():
     run([python(), "scripts/check_sea_field_tangents.py"], env=env)
     run([python(), "scripts/check_sea_quotient_arithmetic.py"], env=env)
     run([python(), "scripts/check_sea_sparse_partials.py"], env=env)
+    run([python(), "scripts/check_sea_target_programs.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],
