@@ -1,0 +1,5 @@
+import SEAClassicTargetInputs
+
+#print axioms Cryptopals.SEAClassicTargetInputs.returned_input_bounds
+#print axioms Cryptopals.SEAClassicTargetInputs.returned_positive_scale
+#print axioms Cryptopals.SEAClassicTargetInputs.returned_scalar_bounded

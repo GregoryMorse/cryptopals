@@ -1,0 +1,6 @@
+import SEAHeightProgramSemantics
+
+#print axioms Cryptopals.SEAHeightProgramSemantics.propagate_congr
+#print axioms Cryptopals.SEAHeightProgramSemantics.budget_congr
+#print axioms Cryptopals.SEAHeightProgramSemantics.update_decode
+#print axioms Cryptopals.SEAHeightProgramSemantics.run_decodes

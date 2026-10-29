@@ -1,0 +1,51 @@
+using System.Numerics;
+using System.Text.Json;
+using System.Globalization;
+
+foreach (string line in Lines()) {
+    JsonElement r=JsonDocument.Parse(line).RootElement;
+    Observe.Events.Clear(); Observe.InverseIndex=0;
+    Observe.FailInverse=r.TryGetProperty("failInverse",out var fi)?fi.GetInt32():0;
+    BigInteger p=BigInteger.Parse(r.GetProperty("p").GetString()!);
+    var relation=new EtaModular.Relation(r.GetProperty("ell").GetInt32(),r.GetProperty("s").GetInt32(),
+        r.GetProperty("coefficients").EnumerateArray().Select(row=>row.EnumerateArray().Select(c=>BigInteger.Parse(c.GetString()!)).ToArray()).ToArray());
+    try {
+        var values=OriginalMath.Run(BigInteger.Parse(r.GetProperty("a").GetString()!),BigInteger.Parse(r.GetProperty("b").GetString()!),
+            p,relation,BigInteger.Parse(r.GetProperty("g").GetString()!))
+            .Select(v=>new[]{Observe.F(v.A),Observe.F(v.B),Observe.F(v.Sum)}).ToArray();
+        Console.WriteLine(JsonSerializer.Serialize(new{status="ok",outputs=values,events=Observe.Events}));
+    } catch(Exception) {
+        Console.WriteLine(JsonSerializer.Serialize(new{status="error",outputs=(string[][]?)null,events=Observe.Events}));
+    }
+}
+static IEnumerable<string> Lines(){string? line;while((line=Console.ReadLine()) is not null)yield return line;}
+
+internal static class Observe {
+    internal static readonly List<object?[]> Events=[];
+    internal static int InverseIndex,FailInverse;
+    internal static string F(BigInteger v)=>v.ToString(CultureInfo.InvariantCulture);
+    internal static BigInteger Normal(BigInteger v,BigInteger p){var r=NumberTheory.Mod(v,p);Events.Add(["normalize",F(v),F(r)]);return r;}
+    internal static BigInteger Inverse(BigInteger v,BigInteger p){
+        try {if(++InverseIndex==FailInverse)throw new ArithmeticException("Synthetic inverse rejection");
+            var r=NumberTheory.Inverse(v,p);Events.Add(["inverse",F(v),F(r)]);return r;
+        }catch{Events.Add(["inverse",F(v),null]);throw;}
+    }
+    internal static BigInteger Power(BigInteger v,int n,BigInteger p){var r=NumberTheory.PowModManual(v,n,p);Events.Add(["power",F(v),n.ToString(CultureInfo.InvariantCulture),F(r)]);return r;}
+    internal static BigInteger? Root(BigInteger v,BigInteger p,int budget){
+        try{var r=PrimeField.SquareRootManual(v,p,budget);Events.Add(["root",F(v),budget,r is null?null:F(r.Value),false]);return r;}
+        catch{Events.Add(["root",F(v),budget,null,true]);throw;}
+    }
+}
+internal static class EtaModular {internal sealed record Relation(int Ell,int S,BigInteger[][] Coefficients);}
+internal static class NumberTheory {
+__NUMBER_METHODS__
+}
+__PRIME_FIELD__
+internal static class OriginalMath {
+__PARTIAL_CORE__
+    private static BigInteger Partial(EtaModular.Relation relation,BigInteger x,BigInteger y,BigInteger p,int dx,int dy){
+        var r=PartialCore(relation,x,y,p,dx,dy);Observe.Events.Add(["partial",Observe.F(x),Observe.F(y),dx,dy,Observe.F(r)]);return r;
+    }
+__ISOGENOUS__
+    internal static IEnumerable<(BigInteger A,BigInteger B,BigInteger Sum)> Run(BigInteger a,BigInteger b,BigInteger p,EtaModular.Relation relation,BigInteger g)=>IsogenousCurves(a,b,p,relation,g);
+}

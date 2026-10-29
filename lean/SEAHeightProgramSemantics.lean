@@ -50,6 +50,7 @@ theorem run_decodes {O S D : Type} (ops : Arithmetic O S) (math : O → D → D 
   | nil =>
       have same : env=answer := Option.some.inj returned
       rw [← same]
+      rfl
   | cons first rest ih =>
       obtain ⟨value,found,later⟩ := returned_bind _ _ state answer returned
       have primitive := meaning.returned first.operation (env first.left) (env first.right) state value found

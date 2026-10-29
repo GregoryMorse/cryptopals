@@ -43,13 +43,18 @@ root is zero. Constants, shared source variables and all normalization
 boundaries remain explicit. The source reader handles only these selected
 arithmetic methods; it does not migrate protocol or recovery code.
 
-Five modules now pass without diagnostics at 2048 MiB, including all
-sixteen literal source-count/scope endpoints (33 endpoints in total).
+All nine source modules now pass without diagnostics at 2048 MiB: 53
+endpoints across eight proof modules, plus a syntax support module.
+This includes all sixteen literal source-count/scope endpoints.
 The first literal-program check exhausted that allocation while importing
 the complete cost graph. Separating operation syntax from the cost proofs
 removed that memory failure: the unchanged schedules now compile at
-2048 MiB. Static-budget congruence and successful-value interpretation are
-being checked next. Composition checks, native replay, registration and
-the exact combined axiom audit remain in progress. Subsequent coefficient
+2048 MiB. Static-budget congruence, successful prime-field interpretation,
+complete scalar-stage/prefix costs and eta-derived input bounds pass.
+The byte-stable native replay passes 408 scenarios, 30 synthetic rejecting
+inverse prefixes, 13,335 ordered arithmetic boundaries and 1,852 independent
+partial evaluations per host. All 16 audit-configuration tests pass.
+Registered builds and the exact combined axiom audit remain in progress;
+the published combined snapshot remains 7,728 endpoints. Subsequent coefficient
 recurrences/kernel construction, validation/signed eigenvalues, complete
 Elkies/Atkin/controller costs and parameter/asymptotic gates remain open.

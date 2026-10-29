@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourcesStableDuringRun": true,
+  "sourceSha256": {
+    "lean/SEARawIntegerPowerWork.lean": "4f644cec051b2db1ffd2a311ccf89d5471182cbce8ac1b2729a479a6496c5c65",
+    "lean/SEAHeightProgram.lean": "6aa157ad84f595e9c27e77a41e267356d61164aa4e0c8e52543af1e04406a284",
+    "lean/SEAHeightProgramSemantics.lean": "83336a80155e8c5b3978be0c84503f26ed6241652eb48e5a3896973fc52ffaae",
+    "lean/SEAClassicRawWork.lean": "da5bdb42cca08816adee1daa013ce985fcbe140e693d231622b2ec0c6c628c1e",
+    "lean/SEAClassicRawSemantics.lean": "2c23e644a9b150c86dd058a00fbeed021b9eae0d24dbbfd2ab89aadecd777a03",
+    "lean/SEAClassicTargetProgram.lean": "f34b00c30258938a125deeee393de05f3de5456443f9210f5db783e4046a4eca",
+    "lean/SEAClassicTargetWork.lean": "583b86e3d92511c78e0948696b772e4d1af93655a78eadc79bafa9f11ae47f95",
+    "lean/SEAClassicTargetInputs.lean": "52db0a62e42ed2ea09947b6591ed2b6afc003cc2a06e42a8c238f9198f42a96d",
+    "lean/SEAClassicRawSyntax.lean": "edb557797a9f52180eb431beec09c49f938ddba5159330e30d198dfd33fd505a",
+    "Python/Set8/sea_elkies.py": "99cd1a30d852da466d3daf6300a11e1fa03b77258f2eac8e4b4857c736eca28f",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "CSharp/Set8/SeaElkies.cs": "2e5fecbc45d5f45657c3a83ebdc6d2a75add6c5bc6725428a6be8c48c187dffe",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "scripts/check_sea_classic_scalars.py": "4d6fe08aa6a9374ea9fb950c58baf3fd2733c46601e09d4fe8021f795d16da67",
+    "scripts/_sea_classic_source.py": "c45be9644cd50aa1330b9a59d5c38a817796056ca70e4b9b3f7acdcf4dc374a9",
+    "scripts/sea_classic_harness.cs.txt": "07581bfebe78b5e4c852861dfcf8872d82aca542d68aabf09cb4d2f89fe935ba",
+    "scripts/check_sea_target_programs.py": "83bd74815ed0d81e9e793e76a6d04d22db4149a71f64fa1e6a0838a2a4b8a7f9",
+    "scripts/check_sea_elkies_partials.py": "8d32b68e482487ecc462b8f345d05b3dded6dab8ab7b0f2ac68250a944ace240",
+    "docs/benchmarks/sea-elkies-partial-checks.json": "229ae88ffa08572c591e8652e2faef6c0b295ef1d61c1051577fceab100f4f37",
+    "docs/benchmarks/sea-field-tangent-checks.json": "d082d78c6cc0b49b2078566311c0361dbd527b1e73920d9ec8cf59de9b195439"
+  },
+  "scenarios": 408,
+  "syntheticRejectingInversePrefixes": 30,
+  "sourceCounts": {
+    "python": {
+      "prepare": 41,
+      "exceptional": 26,
+      "signs": 18,
+      "regular": 119
+    },
+    "csharp": {
+      "prepare": 43,
+      "exceptional": 27,
+      "signs": 18,
+      "regular": 120
+    }
+  },
+  "accepted": 173,
+  "rejected": 184,
+  "empty": 51,
+  "regular": 164,
+  "exceptional": 172,
+  "unreached": 72,
+  "rawRpnNodesChecked": {
+    "python": 35490,
+    "csharp": 36528
+  },
+  "independentPartialEvaluationsPerHost": 1852,
+  "orderedBoundariesPerHost": 13335,
+  "everyNormalizerInversePowerPartialRootBoundaryChecked": true,
+  "independentRepeatedDerivativeHornerReference": true,
+  "manualIntegerPowerAndSignPairCrossChecked": true,
+  "rootResultsChecked": true,
+  "rootBitWorkProved": false,
+  "fullClassicTargetCostClosed": false,
+  "scope": "Both original classic target bodies, all ordered arithmetic boundaries, literal unreduced expression nodes and original-input node heights. Manual inverse/modular powers and partials have independent references. Root results/control are checked; complete square-root bit work and whole classic target composition remain open. No timing, protocol or distribution claim."
+}

@@ -1,0 +1,12 @@
+import SEAClassicTargetWork
+
+#print axioms Cryptopals.SEAClassicTargetWork.initial_within
+#print axioms Cryptopals.SEAClassicTargetWork.budget_runtime_independent
+#print axioms Cryptopals.SEAClassicTargetWork.widths_runtime_independent
+#print axioms Cryptopals.SEAClassicTargetWork.complete_bounded
+#print axioms Cryptopals.SEAClassicTargetWork.every_prefix_bounded
+#print axioms Cryptopals.SEAClassicTargetWork.root_slot
+#print axioms Cryptopals.SEAClassicTargetWork.returned_argument_height
+#print axioms Cryptopals.SEAClassicTargetWork.signs_bounded
+#print axioms Cryptopals.SEAClassicTargetWork.returned_field_values
+#print axioms Cryptopals.SEAClassicTargetWork.returned_signs_values

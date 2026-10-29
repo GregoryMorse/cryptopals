@@ -264,6 +264,14 @@ MODULES = (
     "SEARegularTargetDerivative",
     "SEARegularTargetPaper",
     "SEARegularTargetInputs",
+    "SEARawIntegerPowerWork",
+    "SEAHeightProgram",
+    "SEAHeightProgramSemantics",
+    "SEAClassicRawWork",
+    "SEAClassicRawSemantics",
+    "SEAClassicTargetProgram",
+    "SEAClassicTargetWork",
+    "SEAClassicTargetInputs",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -1012,6 +1020,8 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "ClassicScalarPrograms": module
+            in {"SEARawIntegerPowerWork", "SEAHeightProgram", "SEAClassicRawSyntax"},
             "RegularTargetPrograms": module
             in {
                 "SEARegularTargetProgram",
@@ -1047,6 +1057,7 @@ def mathematics_batches(closure, dependencies, modules):
             "SeriesCoefficientWork",
             "TargetPrograms",
             "RegularTargetPrograms",
+            "ClassicScalarPrograms",
         )
     }
     for module in modules:
@@ -1054,6 +1065,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "ClassicScalarPrograms",
                     "RegularTargetPrograms",
                     "TargetPrograms",
                     "CurveCardinality",
@@ -1072,7 +1084,9 @@ def mathematics_batches(closure, dependencies, modules):
     return [
         (label, group)
         for label, group in groups.items()
-        if label not in {"TargetPrograms", "RegularTargetPrograms"} or group
+        if label
+        not in {"TargetPrograms", "RegularTargetPrograms", "ClassicScalarPrograms"}
+        or group
     ]
 
 
@@ -2300,8 +2314,15 @@ def main() -> None:
         "bounds are included. A6d.2e.3b.2c.2 adds 78 regular target "
         "endpoints: literal preparation, scalar jets, signed finish, exact "
         "formal derivative and paper-result equality, retained failed work "
-        "and eta-derived complete input budgets. Classic regular/exceptional "
-        "target costs, kernel construction/validation, signed selection and "
+        "and eta-derived complete input budgets. A6d.2e.3b.2c.3a adds 53 "
+        "classic raw-scalar endpoints: manual unreduced powers, static "
+        "per-register original-input heights/prices, failed-prefix retention, "
+        "both literal source schedules, complete regular and exceptional "
+        "scalar stages, prime-field interpretation and accepted-eta input "
+        "bounds. Syntax separation keeps all new source/audits and the "
+        "isolated ClassicScalarPrograms query at 2048 MiB. Modular square-root "
+        "bit work, whole classic branch/sign/control composition, kernel "
+        "construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "

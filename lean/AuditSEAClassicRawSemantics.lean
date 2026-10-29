@@ -1,0 +1,5 @@
+import SEAClassicRawSemantics
+
+#print axioms Cryptopals.SEAClassicRawSemantics.returned_value
+#print axioms Cryptopals.SEAClassicRawSemantics.meaning
+#print axioms Cryptopals.SEAClassicRawSemantics.host_values

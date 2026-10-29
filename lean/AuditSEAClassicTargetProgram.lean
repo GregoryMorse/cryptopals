@@ -1,0 +1,18 @@
+import SEAClassicTargetProgram
+
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonPrepare_count
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonPrepare_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonExceptional_count
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonExceptional_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonSigns_count
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonSigns_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonRegular_count
+#print axioms Cryptopals.SEAClassicTargetProgram.pythonRegular_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpPrepare_count
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpPrepare_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpExceptional_count
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpExceptional_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpSigns_count
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpSigns_scoped
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpRegular_count
+#print axioms Cryptopals.SEAClassicTargetProgram.csharpRegular_scoped

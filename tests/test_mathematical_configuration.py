@@ -257,6 +257,29 @@ def test_regular_target_query_is_separate_from_generic_quotient_union():
     assert mathematics_query_cap("SymbolicMathematics") == 2048
 
 
+def test_classic_scalar_query_keeps_its_complete_height_and_cost_closure():
+    dependencies = {
+        "Base": [],
+        "SEAGenericTargetProgram": ["Base"],
+        "SEARegularTargetProgram": ["SEAGenericTargetProgram"],
+        "SEARawIntegerPowerWork": ["Base"],
+        "SEAHeightProgram": ["Base"],
+        "SEAClassicRawSyntax": ["SEAHeightProgram"],
+        "ClassicResult": [
+            "SEARawIntegerPowerWork",
+            "SEAClassicRawSyntax",
+            "SEARegularTargetProgram",
+        ],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["ClassicScalarPrograms"] == modules[3:]
+    assert groups["TargetPrograms"] == ["SEAGenericTargetProgram"]
+    assert groups["RegularTargetPrograms"] == ["SEARegularTargetProgram"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("ClassicScalarPrograms") == 2048
+
+
 def test_oversized_symbolic_module_cannot_silently_bypass_query_limit():
     with pytest.raises(AssertionError, match="Symbolic module exceeds"):
         bounded_symbolic_batches(
