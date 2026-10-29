@@ -1,0 +1,9 @@
+import SEACoefficientScalarCompletion
+
+#print axioms Cryptopals.SEACoefficientScalarCompletion.seed_returns
+#print axioms Cryptopals.SEACoefficientScalarCompletion.direct_returns
+#print axioms Cryptopals.SEACoefficientScalarCompletion.ode_returns
+#print axioms Cryptopals.SEACoefficientScalarCompletion.log_returns
+#print axioms Cryptopals.SEACoefficientScalarCompletion.exp_returns
+#print axioms Cryptopals.SEACoefficientScalarCompletion.ode_returned_unit
+#print axioms Cryptopals.SEACoefficientScalarCompletion.ode_zero_rejects

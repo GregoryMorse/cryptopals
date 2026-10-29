@@ -1,0 +1,8 @@
+import SEACoefficientOdeCompletion
+
+#print axioms Cryptopals.SEACoefficientOdeCompletion.step_returns
+#print axioms Cryptopals.SEACoefficientOdeCompletion.run_returns_of_units
+#print axioms Cryptopals.SEACoefficientOdeCompletion.run_requires_units
+#print axioms Cryptopals.SEACoefficientOdeCompletion.run_return_iff_characteristic
+#print axioms Cryptopals.SEACoefficientOdeCompletion.run_returns
+#print axioms Cryptopals.SEACoefficientOdeCompletion.crossed_characteristic_rejects

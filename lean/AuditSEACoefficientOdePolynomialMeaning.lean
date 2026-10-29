@@ -1,0 +1,7 @@
+import SEACoefficientOdePolynomialMeaning
+
+#print axioms Cryptopals.SEACoefficientOdePolynomialMeaning.values_coefficient
+#print axioms Cryptopals.SEACoefficientOdePolynomialMeaning.returned_coefficient
+#print axioms Cryptopals.SEACoefficientOdePolynomialMeaning.returned_values_field
+#print axioms Cryptopals.SEACoefficientOdePolynomialMeaning.returned_actual_unit
+#print axioms Cryptopals.SEACoefficientOdePolynomialMeaning.returned_wp_unit

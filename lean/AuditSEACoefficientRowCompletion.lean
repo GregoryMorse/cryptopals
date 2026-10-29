@@ -1,0 +1,6 @@
+import SEACoefficientRowCompletion
+
+#print axioms Cryptopals.SEACoefficientRowCompletion.returns_of_unit
+#print axioms Cryptopals.SEACoefficientRowCompletion.returned_requires_unit
+#print axioms Cryptopals.SEACoefficientRowCompletion.return_iff_unit
+#print axioms Cryptopals.SEACoefficientRowCompletion.zero_rejects
