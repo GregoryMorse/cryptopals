@@ -1,26 +1,23 @@
 # Mathematics-first work queue
 
-**Coefficient/ODE mathematics: 129 endpoints in 11 modules.**
-Both inverse-domain characterizations are exact: over prime `p > 3`, all
-required divisions exist iff `2*T + 3 < p`, or `ell < p` at the auxiliary
-precision. The actual obstruction rejects even a zero numerator. Literal
-pair/triple sums include every zero term; the cubic loop has exact total
-count `6*V = T*(T^2 + 9*T + 26)`, with two products per visit. Original-input
-heights and prices cover seeds, direct/ODE rows, logarithm/exponential rows,
-manual inverse failure and once-only register interpretation. The complete
-ODE row loop has an original-input work bound retaining failed prefixes.
-Array allocation/output comparison, full loop-to-power-series composition,
-the direct loop and complete kernel construction remain **A6d.2e.3c**.
-All eleven sources/audits and their isolated query pass at **2048 MiB**;
-shared scalar certificates elaborate serially to keep the memory cap.
-The combined audit preserves all 7,984 prior names and axiom sets and passes
-**8,113 exact endpoints**, **3,230 local modules**,
-**3,237 main pins** and **82 current focused receipts**.
-All 19 audit-configuration tests and owned lint pass. Five coarse pure
-mathematical gates remain; full Elkies and SEA cost are not closed.
-No protocol work or distribution claim is included. See
-[the coefficient proof map](SEA_COEFFICIENT_WORK.md) and
-[the ordered mathematics queue](PURE_MATH_NEXT.md).
+**Coefficient-loop subgate closed: 142 additional endpoints in 20 modules.**
+The actual direct and ODE loops now have complete original-input budgets,
+exact completion/rejection at `2*T + 3 < p` (prime `p > 3`), and derived
+power-series/Weierstrass meanings. Canonical representatives prove literal
+integer-array equality. The complete direct → ODE → short-circuit comparison
+composition retains failed work; buffer slot events include both Python
+output copies. Native counters and copy ranges follow from the original
+odd auxiliary level. No successful transcript is a cost premise.
+All new sources, audits and the 271-endpoint coefficient query pass at
+**2048 MiB**, using Lean **4.35.0-rc3**, with standard axioms only.
+The combined audit passes **8,255 exact endpoints**, preserving all 8,113
+preceding names and exact axiom sets: **3,274 local modules**,
+**3,281 main pins**, **83 current focused receipts**, **20 configuration
+tests** and owned lint pass. Within **A6d.2e.3c**, complete kernel construction
+is next. Five coarse mathematical gates remain; full Elkies and SEA cost
+are open. See [the loop proof map](SEA_COEFFICIENT_LOOP_WORK.md) and
+[the ordered mathematics queue](PURE_MATH_NEXT.md). No protocol or new
+native-replay claim is included.
 
 **Complete classic target mathematics: 135 endpoints in 21 modules.**
 Complete once-only control has original-input budgets, accepted eta-input
@@ -46,8 +43,8 @@ native evidence is reused: **408 whole-source scenarios**, including manual
 sign-pair ordering and every root boundary, and **1,167 root scenarios**.
 No native source changed; this is cached evidence, not a fresh native run.
 This closes **A6d.2e.3b.2c.3c**, the classic target gate and parent target
-cost **3b**, for their stated domains. Next is **A6d.2e.3c**, coefficient/ODE
-recurrences and kernel construction. Five coarse mathematical gates remain.
+cost **3b**, for their stated domains. Within **A6d.2e.3c**, coefficient-loop composition is now closed;
+complete kernel construction is next. Five coarse mathematical gates remain.
 See [the exact boundary](SEA_CLASSIC_CONTROL_WORK.md) and
 [the concise pure-mathematics queue](PURE_MATH_NEXT.md).
 
@@ -291,7 +288,7 @@ No protocol work is required to proceed with the following proofs.
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.3: Elkies arithmetic | Scalar partials **3a are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**. Scalar inverse/division and literal tangent bodies **3b.1 are closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md)**. Generic quotient bodies **3b.2a are closed in [95 endpoints](SEA_QUOTIENT_ARITHMETIC_WORK.md)**. Complete sparse tangent/quotient partials **3b.2b are closed in [67 endpoints](SEA_SPARSE_PARTIAL_WORK.md)**. Generic scalar/whole-quotient targets **3b.2c.1 are closed in [52 endpoints](SEA_TARGET_PROGRAM_WORK.md)**. Regular scalar/tangent targets **3b.2c.2 are closed in [78 endpoints](SEA_REGULAR_TARGET_WORK.md)**. Classic raw scalar stages **3b.2c.3a close in [53 endpoints](SEA_CLASSIC_TARGET_WORK.md)**. Modular-root bit work **3b.2c.3b closes in [68 endpoints](SEA_MODULAR_ROOT_WORK.md)**. Classic branch/sign/control and paper-result composition **3b.2c.3c closes in [135 endpoints](SEA_CLASSIC_CONTROL_WORK.md)**, closing the classic target and parent target cost **3b**; **3c** covers coefficient/ODE recurrences and kernel construction, **3d** validation and signed eigenvalues, **3e** the complete attempt. Include every exceptional/failed branch. |
+| 1 | A6d.2e.3: Elkies arithmetic | Scalar partials **3a are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**. Scalar inverse/division and literal tangent bodies **3b.1 are closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md)**. Generic quotient bodies **3b.2a are closed in [95 endpoints](SEA_QUOTIENT_ARITHMETIC_WORK.md)**. Complete sparse tangent/quotient partials **3b.2b are closed in [67 endpoints](SEA_SPARSE_PARTIAL_WORK.md)**. Generic scalar/whole-quotient targets **3b.2c.1 are closed in [52 endpoints](SEA_TARGET_PROGRAM_WORK.md)**. Regular scalar/tangent targets **3b.2c.2 are closed in [78 endpoints](SEA_REGULAR_TARGET_WORK.md)**. Classic raw scalar stages **3b.2c.3a close in [53 endpoints](SEA_CLASSIC_TARGET_WORK.md)**. Modular-root bit work **3b.2c.3b closes in [68 endpoints](SEA_MODULAR_ROOT_WORK.md)**. Classic branch/sign/control and paper-result composition **3b.2c.3c closes in [135 endpoints](SEA_CLASSIC_CONTROL_WORK.md)**, closing the classic target and parent target cost **3b**; the coefficient-loop portion of **3c** is closed in [142 endpoints](SEA_COEFFICIENT_LOOP_WORK.md); complete kernel construction remains, **3d** validation and signed eigenvalues, **3e** the complete attempt. Include every exceptional/failed branch. |
 | 2 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
 | 3 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
 | 4 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |

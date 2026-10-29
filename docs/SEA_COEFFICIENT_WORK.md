@@ -42,12 +42,12 @@ third factor does not remove the work or height of the first product.
 | `SEACoefficientFieldCertificates` | 6 | Shared finite register certificates for every scalar recurrence output. |
 | `SEACoefficientRowsMeaning` | 9 | Exact seed, direct, ODE, differential, logarithm and exponential field recurrences. |
 
-These eleven sources have **129 public endpoints**, zero-diagnostic direct
-and registered compilations at **2048 MiB**, using Lean **4.35.0-rc3**.
-The combined freshness/axiom audit passes **8,113 exact endpoints**, retaining
-all 7,984 preceding names and exact axiom-dependency sets. All 19
-configuration tests and owned lint pass. The new isolated query contains
-exactly these 129 endpoints and uses the same 2048 MiB cap.
+These eleven sources retain their **129 public endpoints**. A further
+**142 endpoints in 20 modules** close the complete coefficient-loop subgate:
+see [the loop proof map](SEA_COEFFICIENT_LOOP_WORK.md). All 271 coefficient
+endpoints pass the isolated query at **2048 MiB**. The combined audit passes
+**8,255 exact endpoints**, preserving all prior names and axiom sets; 20
+configuration tests and owned lint pass.
 
 The scalar schedules cover seeds, the direct recurrence, both ODE outputs,
 the logarithm recurrence and the weighted exponential recurrence. Raw curve
@@ -57,20 +57,12 @@ or an observed intermediate height is never a cost premise.
 
 ## Ordered remaining exits
 
-The next correctness target is an exact invariant of the computed arrays:
-`unit[i]` maps to `hostRows(a, b, T)[i]`, and `differential[i]` maps to
-`(i - 1)*unit[i]` in the prime field. This must be derived from the actual
-loop, including its initialized and future cells. The direct output must
-then map to `directCoefficient(a, b, k)`. Canonical integer representatives
-turn the already proved field equality into equality of the two returned
-arrays, which discharges the actual host comparison. Completion must be
-proved from the characteristic bound rather than supplied as a premise.
-
-1. **Coefficient-loop composition:** finish both finite-array loops,
-   seed/allocation controls, differential relation,
-   actual output comparison and their connection to the already proved
-   power-series recurrence. Scalar rows, denominator theory and complete
-   ODE row-loop cost above are checked; this whole exit remains open.
+1. **Coefficient-loop composition: closed.** Both actual loops refine the
+   Weierstrass recurrence, including initialized/future cells and the
+   differential relation. Completion follows from the exact characteristic
+   bound. Canonical integers discharge the actual comparison. Complete
+   original-input costs include short-circuit rejection, buffer events and
+   copy bounds. See [the loop proof map](SEA_COEFFICIENT_LOOP_WORK.md).
 2. **Kernel construction:** compose the logarithm/exponential loops,
    retained truncated powers, descending extraction, residual/monic checks
    and every rejected branch. Existing algebraic correctness is reused;
