@@ -7,9 +7,9 @@ complete Newton loops. The parent **2c.2** is closed by the [83 complete-loop en
 
 All **59 endpoints** in the five modules compile directly with zero
 diagnostics at 2048 MiB on Lean 4.35.0-rc3. The endpoints and native checker
-are registered; the combined current-source audit passes **7,650 exact
-endpoints**, retaining all preceding 6,868 names. Its **3,105 local
-source/audit modules**, **3,112 main pins** and all **77 focused receipts**
+are registered; the combined current-source audit passes **7,728 exact
+endpoints**, retaining all preceding 6,868 names. Its **3,130 local
+source/audit modules**, **3,137 main pins** and all **78 focused receipts**
 are current. Standard axioms only. See [the exact proof receipt](benchmarks/sea-eta-newton-work-proofs.json).
 
 | Source | Endpoints | Contract |

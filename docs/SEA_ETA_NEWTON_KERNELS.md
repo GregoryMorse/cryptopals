@@ -60,8 +60,8 @@ The endpoints and component checker are registered in the standard build,
 mathematical audit and full application check command. All five source
 modules compiled cleanly at 2048 MiB, and an independent 51-name axiom
 query passed. The subsequent extraction and Newton-kernel extensions bring the
-current freshness/axiom audit to 7,650 exact endpoints across 3,105 local
-source/audit modules, with 3,112 matching main pins and all 77 focused
+current freshness/axiom audit to 7,728 exact endpoints across 3,130 local
+source/audit modules, with 3,137 matching main pins and all 78 focused
 receipts current. The parent **2c** gate is closed below.
 
 ## Completed 2c composition
@@ -69,7 +69,7 @@ receipts current. The parent **2c** gate is closed below.
 1. **Closed in [96 further endpoints](SEA_ETA_EXTRACTION_WORK.md):** complete
    descending row/outer extraction, derived residual heights, all copies,
    allocations and controls, and eager success/first-failure scanning. The
-   current-source combined audit passes 7,650 exact endpoints and retains
+   current-source combined audit passes 7,728 exact endpoints and retains
    all preceding names, with standard axioms only.
 2. [The 59-endpoint arithmetic kernels](SEA_ETA_NEWTON_WORK.md) close
    **2c.2a**: every raw prefix, linear stage height, shifted write and eager

@@ -1,5 +1,31 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-29: complete regular eta target mathematics
+
+**A6d.2e.3b.2c.2 closes 78 regular target endpoints** in ten modules.
+The literal 14-call Difference, 73-call Fourth, 37-call preparation and
+34-call finish compose with original signed-input normalization. Complete
+scalar/dual-number costs retain repeated partials, both divisions of each
+jet quotient, the zero-scale guard, failed prefixes and the final manual
+inverse. Finite polynomial substitution proves the chain rule in every
+characteristic; mixed-partial/coefficient-map naturality connects the actual
+matrix to the established paper expressions. The whole returned target has
+the exact fourth weight, formal derivative, signs and inverse coordinate
+scale. Accepted eta inputs derive every coefficient/dimension/scale bound.
+The native matrix passes **326 schedules, 10,740 outer calls per host and
+125 numerical scenarios** (83 accepted, 42 rejected); every scalar call and
+799 independent partial evaluations per host agree. Replay is byte-stable.
+The combined audit preserves all 7,650 preceding names and passes **7,728
+exact endpoints**, standard axioms only, **3,130 local source/audit modules**,
+**3,137 main pins** and **78 current focused receipts**. The default remains
+2048 MiB; combined regular jet/derivative/input modules and their isolated
+query use 3072 MiB after measured 2048 MiB exhaustion. See
+[the regular-target proof map](SEA_REGULAR_TARGET_WORK.md).
+Next **3b.2c.3** is classic raw regular/exceptional target cost. Later Elkies,
+Atkin, controller and parameter/asymptotic gates remain open: five coarse
+mathematical gates in total. No protocol or distribution claim.
+
+
 ## 2026-10-29: complete generic eta target programs
 
 **A6d.2e.3b.2c.1 closes 52 generic target-program endpoints** in nine

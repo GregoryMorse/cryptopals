@@ -3,8 +3,8 @@
 The mathematics boundary **A6d.2e.3b.2b** is closed in **67 endpoints**
 across nine modules. All new source/audit/query checks pass at **2048 MiB**.
 The combined freshness and axiom audit retains all preceding names and
-passes **7,650 exact endpoints**, standard axioms only, **3,105 local
-source/audit modules**, **3,112 main pins** and **77 current focused receipts**.
+passes **7,728 exact endpoints**, standard axioms only, **3,130 local
+source/audit modules**, **3,137 main pins** and **78 current focused receipts**.
 See [the proof receipt](benchmarks/sea-sparse-partial-proofs.json).
 
 This boundary covers the complete generic sparse evaluator over the

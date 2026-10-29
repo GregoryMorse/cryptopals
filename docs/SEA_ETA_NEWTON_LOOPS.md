@@ -3,9 +3,9 @@
 The pure-mathematics **A6d.2e.2c.2b** gate is closed in **83 endpoints**
 across nine modules. All compile with zero diagnostics at 2048 MiB on
 Lean 4.35.0-rc3. The registered combined current-source audit passes
-**7,650 exact endpoints**, retaining all preceding 7,215 names, with
-standard axioms only. Its **3,105 local source/audit modules**, **3,112
-main pins** and all **77 focused receipts** are current.
+**7,728 exact endpoints**, retaining all preceding 7,215 names, with
+standard axioms only. Its **3,130 local source/audit modules**, **3,137
+main pins** and all **78 focused receipts** are current.
 See [the proof receipt](benchmarks/sea-eta-newton-loop-proofs.json).
 The earlier [59 arithmetic-kernel endpoints](SEA_ETA_NEWTON_WORK.md)
 remain included. Actual eta-input **2c.3** is closed in [122 further

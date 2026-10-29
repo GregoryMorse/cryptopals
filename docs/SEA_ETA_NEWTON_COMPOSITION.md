@@ -2,9 +2,9 @@
 
 The pure-mathematics **A6d.2e.2c.3** gate is closed in **122 endpoints**
 across ten modules, completing parent **2c** (411 endpoints across its
-five layers). The registered combined current-source audit passes **7,650
+five layers). The registered combined current-source audit passes **7,728
 exact endpoints**, retains every prior name and uses only standard axioms.
-All **3,105 local source/audit modules**, **3,112 main pins** and **77 focused
+All **3,130 local source/audit modules**, **3,137 main pins** and **78 focused
 receipts** are current. See [the proof receipt](benchmarks/sea-eta-newton-composition-proofs.json).
 Whole eta generation **2d** is closed in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md). Complete SEA cost remains open.
 

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-29T02:34:49.778055+00:00",
+  "recordedAtUtc": "2026-10-29T05:27:50.177799+00:00",
   "passed": true,
   "status": "M11-mathematical-endpoint-closed",
   "theorems": 122,
@@ -141,8 +141,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 7650,
-  "localDependencyModules": 3105,
+  "combinedMathematicalEndpoints": 7728,
+  "localDependencyModules": 3130,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -1182,6 +1182,25 @@
       "memoryCapMiB": 3072,
       "exitCode": 0,
       "querySourceSha256": "35150e851d0234e6adf1b19b41a0b6b68740e0164c5e264db19a4c0c0e29aead"
+    },
+    {
+      "name": "RegularTargetPrograms",
+      "modules": [
+        "SEARegularTargetProgram",
+        "SEARegularScalarInstance",
+        "SEARegularJetInstance",
+        "SEARegularTargetWork",
+        "SEARegularTargetSemantics",
+        "SEARegularDualCalculus",
+        "SEARegularTargetAlgebra",
+        "SEARegularTargetDerivative",
+        "SEARegularTargetPaper",
+        "SEARegularTargetInputs"
+      ],
+      "theorems": 78,
+      "memoryCapMiB": 3072,
+      "exitCode": 0,
+      "querySourceSha256": "0dff0b3dd4770d8d39f016230730b0540c783408108f8667514b4f4af7fca161"
     }
   ],
   "theoremNames": [
@@ -2844,10 +2863,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "fc8dc7c798382463a5c8a3c31a8e8f96e0dc58f5a76b7f78e372f2ea75203181",
+    "lean/lakefile.toml": "f8aa946f00a485be6a9c7531c1f5e22b1a7d4f9c2b6806ed4b85dc4ec997215b",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "556e2ed9e59f445f805081794a7c7a20d2f101bd8e2efda6ba1fab83fb3bc70c",
+    "scripts/check_mathematical_proofs.py": "67261c7b19d2d36991f986d4bd7eff797da0ff4e9a9293ff06f33ade2f716215",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -4996,7 +5015,32 @@
     "lean/SEAQuotientTargetSemantics.lean": "0985ebd675cd736e7e27fd43e39785b062411e46a68c58db4965e97d4ff219cb",
     "lean/AuditSEAQuotientTargetSemantics.lean": "31eb683f58f405e1aeb64d2d152002701d380650c8f504233726ff851441fb92",
     "lean/SEATargetInputs.lean": "79aca2e6a843230a836c67a540db40750c1df260806648fe4ca118a5819d4d49",
-    "lean/AuditSEATargetInputs.lean": "bd74bf239a7c4360a98130525e09bb869e7df0ab686a8c423d560d49613a540d"
+    "lean/AuditSEATargetInputs.lean": "bd74bf239a7c4360a98130525e09bb869e7df0ab686a8c423d560d49613a540d",
+    "lean/SEARegularTargetProgram.lean": "b4f1a86e48676207fd44864b85e5025ebe91ac4023cf08ef981d0366e953c707",
+    "lean/AuditSEARegularTargetProgram.lean": "e13379ff2b48ed87be232a63523a70a67d85233d4543765567ad9905766c85cc",
+    "lean/SEARegularScalarInstance.lean": "edb61b48b4e15c2dfae12bad037a39fdd8b5c1c837bb7af7540a2972bea309ef",
+    "lean/AuditSEARegularScalarInstance.lean": "2dcd278c6544289da3ffabb9ea95ae36c0a08773dc9f6e431fef4be1895a5d4e",
+    "lean/SEARegularJetInstance.lean": "4d08dc1d9bdff288a99d74b258249f47f0840afb00a8cbe45b2e7fde0c1168bc",
+    "lean/AuditSEARegularJetInstance.lean": "aa67b62474a2f5d937fa6ef7d1c26372f8f9a31d89f995cf7da7aabbcf4a5e58",
+    "lean/SEARegularTargetWork.lean": "f8162f6729266d5bb40b04aadd2e6d38b7b030dc0423672598bdf79caf852343",
+    "lean/AuditSEARegularTargetWork.lean": "7c7b5c8a04d2b43f2f66932b045445abb017c5915745fe68caad191e77e860c3",
+    "lean/SEARegularTargetSemantics.lean": "02283e1c30a371a0914a37a37e969ad27157d87ed5036db9cb9825c28fe263d0",
+    "lean/AuditSEARegularTargetSemantics.lean": "f7fe23d1684023f53794dc52bf531f96b0c8635370a550ce54f4020161c17387",
+    "lean/SEARegularDualCalculus.lean": "6ddd55a3f1d488723752ce00e4616a9518ffe1dedc5e871c3128ce3a98ad0c3d",
+    "lean/AuditSEARegularDualCalculus.lean": "48861668840980ad1d5717f719940d509ea572f1aa147d2d394691469b24820d",
+    "lean/SEAFieldJetAnalytic59.lean": "2e2d771f1a1eddfac6f735e5ddbc56fc830772fa5c7d5456986d48ebd6d85e66",
+    "lean/SEAEtaBivariateNorm59.lean": "579b5d10257f6b997d05c9faad343eaa667b594f9719feca9ccff3a5e427321f",
+    "lean/SEAEtaRationalDirection59.lean": "122eff43849768b690efea7175eb5984486186f610736856f1e186c80774ce5a",
+    "lean/SEAEtaRegularFourth59.lean": "8c5a0ac6ec358500204301c3a2b0f0e64c435eb70d88a6f8c743ea32069c9e1e",
+    "lean/SEAEtaRegularProgram59.lean": "16b6e11cd82cccbc93f5c180f978c1991891573a894805751df49cadd44f1696",
+    "lean/SEARegularTargetAlgebra.lean": "c1e704fcf1805ebd47ac4b43418d960c5c35dfb411b21a1b9325151663e87de8",
+    "lean/AuditSEARegularTargetAlgebra.lean": "fef8b016229e82e64c45ce45a626e0fbe6519c4a3abaa882057e8f17a5150cf0",
+    "lean/SEARegularTargetDerivative.lean": "26f5ef886e803a1609e0a662db2948a43b63174f3a15f30776fbbf11471ed816",
+    "lean/AuditSEARegularTargetDerivative.lean": "6ef6538c09ddc5792811a5c59d446e7b5d8733174f30a92fe91b36e1652c5ab0",
+    "lean/SEARegularTargetPaper.lean": "00a1a309a50b1d971e7c0fb40f3890928f3e983b33875d39af058da5ba1ac1e7",
+    "lean/AuditSEARegularTargetPaper.lean": "b009eba65355506fa531eba54ed9dd3aa826471053005066c46b70fb071d9a04",
+    "lean/SEARegularTargetInputs.lean": "ccbc7c147395a648fb9328e8e95c4ea7a5c298d8a81f21d93b2c0693fd154587",
+    "lean/AuditSEARegularTargetInputs.lean": "19076ecf3b2a426ed19a939f37907cdf7e0ec0328b69b765ac76c08b28de5178"
   },
   "scope": "Complete deterministic mathematics of source-shaped repeated-point baby/giant walks, paired and split masked arrays, arbitrary hash collisions, first-insert duplicates, insertion nonexhaustion under the computed capacity, exact rejection/completeness and exact exponents below the base order. The actual doubling constructor returns the least adequate power of two; the manual integer square root and computed allocation sizes discharge all capacity premises. Canonical coordinate keys are injective and the two XOR hashes agree. The certified published base covers every 32-bit interval and arbitrary interval subtraction. Worst-case slot examinations are at most 2*width*capacity and less than 8*width^2, including terminal probes and collisions. The full 32-bit capacity is 131072 with at most seventeen doublings. The monotone coordinate cursor returns the first accepted payload and next cursor, counts exhaustion exactly and covers every canonical field coordinate. Nonresidue existence and a complete scan discharge totality of reused manual Tonelli updates; the numeric minimum root and constructed point lift equal their canonical specifications. The root theorem uses the full p-2 budget, not an unproved claim about shorter native budgets. No successful table, supplied capacity, root or nonresidue certificate is a premise. Native compiler/array/curve-arithmetic adapters, fault predicates, SHA-256 interpretation, oracle execution and physical/cryptographic distribution claims remain delegated.",
   "subsequentClassicalCounterBoundaryGateClosed": true,
@@ -5022,7 +5066,7 @@
   "subsequentEtaCompleteNewtonLoopsReceipt": "sea-eta-newton-loop-proofs.json",
   "subsequentActualEtaInputCompositionClosed": true,
   "subsequentActualEtaInputCompositionReceipt": "sea-eta-newton-composition-proofs.json",
-  "nextPureMathSubgate": "A6d.2e.3b.2c.2 regular scalar/tangent target-program costs",
+  "nextPureMathSubgate": "A6d.2e.3b.2c.3 classic raw regular/exceptional target costs",
   "subsequentWholeEtaGeneratorClosed": true,
   "subsequentWholeEtaGeneratorReceipt": "sea-eta-generator-proofs.json",
   "subsequentElkiesScalarPartialsClosed": true,
@@ -5034,5 +5078,7 @@
   "subsequentSparsePartialsClosed": true,
   "subsequentSparsePartialReceipt": "sea-sparse-partial-proofs.json",
   "subsequentGenericTargetsClosed": true,
-  "subsequentGenericTargetReceipt": "sea-target-program-proofs.json"
+  "subsequentGenericTargetReceipt": "sea-target-program-proofs.json",
+  "subsequentRegularTargetsClosed": true,
+  "subsequentRegularTargetReceipt": "sea-regular-target-proofs.json"
 }
