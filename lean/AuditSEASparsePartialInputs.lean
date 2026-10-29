@@ -1,0 +1,5 @@
+import SEASparsePartialInputs
+
+#print axioms Cryptopals.SEASparsePartialInputs.returned_input_bounds
+#print axioms Cryptopals.SEASparsePartialInputs.returned_quotient_bounded
+#print axioms Cryptopals.SEASparsePartialInputs.returned_tangent_bounded

@@ -1,0 +1,9 @@
+import SEAQuotientPartialWork
+
+#print axioms Cryptopals.SEAQuotientPartialWork.complete_bounded
+#print axioms Cryptopals.SEAQuotientPartialWork.always_returns
+#print axioms Cryptopals.SEAQuotientPartialWork.complete_derivative
+#print axioms Cryptopals.SEAQuotientPartialWork.canonical_decode_injective
+#print axioms Cryptopals.SEAQuotientPartialWork.host_results_agree
+#print axioms Cryptopals.SEAQuotientPartialWork.from_input_closed
+#print axioms Cryptopals.SEAQuotientPartialWork.host_options_agree

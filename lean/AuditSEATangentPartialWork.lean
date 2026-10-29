@@ -1,0 +1,10 @@
+import SEATangentPartialWork
+
+#print axioms Cryptopals.SEATangentPartialWork.complete_bounded
+#print axioms Cryptopals.SEATangentPartialWork.always_returns
+#print axioms Cryptopals.SEATangentPartialWork.complete_derivative
+#print axioms Cryptopals.SEATangentPartialWork.canonical_decode_injective
+#print axioms Cryptopals.SEATangentPartialWork.host_results_agree
+#print axioms Cryptopals.SEATangentPartialWork.value_derivative
+#print axioms Cryptopals.SEATangentPartialWork.host_options_agree
+#print axioms Cryptopals.SEATangentPartialWork.scalar_value_agrees

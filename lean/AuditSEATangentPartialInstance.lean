@@ -1,0 +1,16 @@
+import SEATangentPartialInstance
+
+#print axioms Cryptopals.SEATangentPartialInstance.normalization_budget_mono
+#print axioms Cryptopals.SEATangentPartialInstance.scalar_power_budget_mono
+#print axioms Cryptopals.SEATangentPartialInstance.exponent_budget_bound
+#print axioms Cryptopals.SEATangentPartialInstance.constant_bounded
+#print axioms Cryptopals.SEATangentPartialInstance.power_bounded
+#print axioms Cryptopals.SEATangentPartialInstance.constant_total
+#print axioms Cryptopals.SEATangentPartialInstance.add_total
+#print axioms Cryptopals.SEATangentPartialInstance.mul_total
+#print axioms Cryptopals.SEATangentPartialInstance.power_total
+#print axioms Cryptopals.SEATangentPartialInstance.safe
+#print axioms Cryptopals.SEATangentPartialInstance.translate_add
+#print axioms Cryptopals.SEATangentPartialInstance.translate_mul
+#print axioms Cryptopals.SEATangentPartialInstance.translate_power
+#print axioms Cryptopals.SEATangentPartialInstance.meaning

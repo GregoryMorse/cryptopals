@@ -1,6 +1,7 @@
 import SEASparsePartialSemantics
 import SEAFieldTangentWork
 import Mathlib.Algebra.DualNumber
+import Mathlib.Algebra.Module.Opposite
 
 set_option autoImplicit false
 
@@ -122,7 +123,9 @@ theorem translate_power {F : Type*} [Field F] (a : SEAFieldJet59.Jet F) (n : Nat
     translate (⟨a.value^n,(n : F)*a.value^(n-1)*a.tangent⟩ : SEAFieldJet59.Jet F)=translate a^n := by
   apply TrivSqZeroExt.ext
   · rfl
-  · simp only [translate,TrivSqZeroExt.snd_mk,TrivSqZeroExt.snd_pow,TrivSqZeroExt.fst_mk,
+  · change (n : F)*a.value^(n-1)*a.tangent=TrivSqZeroExt.snd ((translate a)^n)
+    rw [TrivSqZeroExt.snd_pow]
+    simp only [translate,TrivSqZeroExt.snd_mk,TrivSqZeroExt.fst_mk,
       Nat.pred_eq_sub_one,nsmul_eq_mul,smul_eq_mul]
     ring
 
@@ -135,19 +138,23 @@ theorem meaning (csharp : Bool) (p constantBits exponentBits : Nat) [Fact (Nat.P
     intro state _ answer returned
     have body := SEATangentSemantics.constant_meaning _ _ (SEAFieldTangentWork.interprets csharp p) n answer returned
     have mapped := congrArg translate body
-    simpa only [translate,SEATangentSemantics.decodeJet,decode] using mapped
+    exact mapped.trans (TrivSqZeroExt.inl_intCast (R := ZMod p) (M := ZMod p) n)
   add := by
     intro a b ha hb
     apply ensures_strengthen _ _ _ ((safe csharp p constantBits exponentBits (Fact.out : Nat.Prime p).pos).add a b ha hb).1.2
     intro state _ answer returned
     have mapped := congrArg translate (SEATangentSemantics.add_meaning _ _ (SEAFieldTangentWork.interprets csharp p) a b answer returned)
-    simpa only [translate_add,translate,SEATangentSemantics.decodeJet,decode] using mapped
+    exact mapped.trans (translate_add
+      (SEATangentSemantics.decodeJet (fun value : Int => (value : ZMod p)) a)
+      (SEATangentSemantics.decodeJet (fun value : Int => (value : ZMod p)) b))
   mul := by
     intro a b ha hb
     apply ensures_strengthen _ _ _ ((safe csharp p constantBits exponentBits (Fact.out : Nat.Prime p).pos).mul a b ha hb).1.2
     intro state _ answer returned
     have mapped := congrArg translate (SEATangentSemantics.product_meaning _ _ (SEAFieldTangentWork.interprets csharp p) a b answer returned)
-    simpa only [translate_mul,translate,SEATangentSemantics.decodeJet,decode] using mapped
+    exact mapped.trans (translate_mul
+      (SEATangentSemantics.decodeJet (fun value : Int => (value : ZMod p)) a)
+      (SEATangentSemantics.decodeJet (fun value : Int => (value : ZMod p)) b))
   power := by
     intro a n ha within
     apply ensures_strengthen _ _ _ ((safe csharp p constantBits exponentBits (Fact.out : Nat.Prime p).pos).power a n ha within).1.2

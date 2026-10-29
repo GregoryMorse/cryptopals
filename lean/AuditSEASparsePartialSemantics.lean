@@ -1,0 +1,7 @@
+import SEASparsePartialSemantics
+
+#print axioms Cryptopals.SEASparsePartialSemantics.map_meaning
+#print axioms Cryptopals.SEASparsePartialSemantics.weighted_meaning
+#print axioms Cryptopals.SEASparsePartialSemantics.term_meaning
+#print axioms Cryptopals.SEASparsePartialSemantics.run_meaning
+#print axioms Cryptopals.SEASparsePartialSemantics.complete_derivative

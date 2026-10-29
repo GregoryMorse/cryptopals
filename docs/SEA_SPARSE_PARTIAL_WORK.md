@@ -1,8 +1,9 @@
 # Stateful quotient and tangent partials
 
 This is the in-progress mathematics boundary **A6d.2e.3b.2b**. The
-published combined audit remains **7,531 endpoints**. These new modules
-are being compiled and are not yet registered or included in that audit.
+published combined audit remains **7,531 endpoints**. All nine new modules
+compile cleanly at **2048 MiB**, with **67 endpoints**. Registration and
+the combined freshness/axiom audit remain the publication gate.
 
 The next exit covers the complete generic sparse evaluator over the
 actual quotient operations and the regular route's scalar tangent pairs.
@@ -11,18 +12,57 @@ loops, actual power/product/embedding order, immediate accumulation,
 host-specific loop guards and every reciprocal-cache update. No division
 occurs in a partial; the whole evaluator must be proved to return.
 
-Six modules now compile cleanly at 2048 MiB: `SEAStateResult`, the
-source-order monomial core, whole sparse streams, general formal-derivative
-semantics, the quotient instance and the whole quotient API. The remaining
-tangent-instance, whole tangent API and public-input composition sources
-remain under review. The native preflight passes three scenarios and 75
-ordered arithmetic calls per host; the full matrix is not yet published.
+| Module | Endpoints |
+| --- | ---: |
+| [Stateful composition](../lean/SEAStateResult.lean) | 11 |
+| [Source-order monomials](../lean/SEASparsePartialCore.lean) | 5 |
+| [Whole sparse streams](../lean/SEASparsePartialWork.lean) | 6 |
+| [Formal derivative semantics](../lean/SEASparsePartialSemantics.lean) | 5 |
+| [Quotient instance](../lean/SEAQuotientPartialInstance.lean) | 8 |
+| [Whole quotient partial](../lean/SEAQuotientPartialWork.lean) | 7 |
+| [Tangent instance](../lean/SEATangentPartialInstance.lean) | 14 |
+| [Whole tangent partial](../lean/SEATangentPartialWork.lean) | 8 |
+| [Generator-input bridge](../lean/SEASparsePartialInputs.lean) | 3 |
 
 The algebraic target is the iterated mixed formal derivative over any
 commutative ring. The quotient instance is interpreted inside its entire
 quotient ring, preserving nilpotents. The tangent instance uses dual
 numbers in the original field. No irreducibility, squarefree or
 characteristic-zero premise is introduced.
+
+The original matrix dimensions and coefficient height give a cap
+`coefficientBits + dx * rows.size + dy * columns.size` for the unreduced
+scaled coefficient and `max rows.size columns.size` for exponent sizes.
+The eta-generator bridge derives matrix bounds from its original accepted
+inputs. An observed output height or successful partial transcript is not
+a premise. Empty/ragged rows retain their actual indices; excessive
+derivative orders still pay their host's terminal guards.
+
+Quotient inputs are canonical reduced arrays over a prime field, with a
+positive-degree monic modulus. The constructor derives the reciprocal seed;
+every selected operation preserves both its meaning and original degree
+bound. Exact array agreement follows from equality in the whole quotient,
+including nilpotents. Scalar tangent cost bounds hold at positive moduli;
+their dual-number interpretation and exact host agreement use prime fields.
+The value component also equals the ordinary scalar partial. All these
+partial evaluators are total on their stated domains.
+
+The native matrix passes **307 scenarios and 5,983 ordered arithmetic calls
+per host**, with 946 selected monomials and 1,118 unreduced falling products.
+Actual Python/CSharp delegates agree with the compositional model, and
+Python's reciprocal is checked after every outer call. Repeated formal
+differentiation followed by Horner evaluation supplies an independent ring
+reference. Cases include characteristics 2/3/5/101/257, empty/ragged/zero
+matrices, coefficient residues zero in the field, excessive orders,
+degree-63/64 convolution and degree-95/96/97 reduction boundaries,
+nilpotents, zero coordinates and nonzero tangent directions.
+
+Prices are arithmetic/control units. The native checker uses exact
+quotient component models and conservative proved tangent-body allowances,
+with the source-pinned component receipts supplying inner schedule evidence.
+It checks outer call order and values; it does not claim native timings or
+new inner-call instrumentation. Constructor cost is composed separately in
+the quotient's `from_input_closed` theorem.
 
 Publication requires all source compilations, actual Python/CSharp checks
 against independent references, registered builds, combined freshness and

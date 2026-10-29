@@ -236,6 +236,15 @@ MODULES = (
     "SEAQuotientPowerWork",
     "SEAQuotientDivisionWork",
     "SEAQuotientArithmeticWork",
+    "SEAStateResult",
+    "SEASparsePartialCore",
+    "SEASparsePartialWork",
+    "SEASparsePartialSemantics",
+    "SEAQuotientPartialInstance",
+    "SEAQuotientPartialWork",
+    "SEATangentPartialInstance",
+    "SEATangentPartialWork",
+    "SEASparsePartialInputs",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -2218,8 +2227,19 @@ def main() -> None:
         "inverse-array agreement is proved in the whole quotient ring, "
         "including repeated factors and zero divisors. Operator meanings "
         "and canonical output domains follow from original monic input. "
-        "Complete sparse tangent/quotient partials and all target-program "
-        "cost compositions, kernel construction/validation, signed selection and "
+        "A6d.2e.3b.2b adds 67 whole sparse-partial endpoints. Stateful "
+        "once-only composition retains actual cache transitions and failed "
+        "work. Every selected monomial pays both unreduced coefficient "
+        "loops, both powers, the first product, subsequent embedding and "
+        "immediate weighted accumulation in source order. Complete host "
+        "guard prices, every prefix bound and guaranteed return derive "
+        "from original inputs. The full mixed formal derivative identity "
+        "holds over every commutative ring. Actual quotient and scalar "
+        "tangent instances are proved, in the whole quotient ring and "
+        "dual-number ring, with exact canonical host-result agreement. "
+        "Accepted eta-generator inputs supply all coefficient/dimension "
+        "bounds. All target-program cost compositions, kernel "
+        "construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "
         "A6d.2e.2c.1 adds 96 endpoints for complete "

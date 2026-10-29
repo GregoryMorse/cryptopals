@@ -1,0 +1,10 @@
+import SEAQuotientPartialInstance
+
+#print axioms Cryptopals.SEAQuotientPartialInstance.empty_valid
+#print axioms Cryptopals.SEAQuotientPartialInstance.constant_bounded
+#print axioms Cryptopals.SEAQuotientPartialInstance.add_bounded
+#print axioms Cryptopals.SEAQuotientPartialInstance.mul_bounded
+#print axioms Cryptopals.SEAQuotientPartialInstance.power_bounded
+#print axioms Cryptopals.SEAQuotientPartialInstance.safe
+#print axioms Cryptopals.SEAQuotientPartialInstance.project_remainder
+#print axioms Cryptopals.SEAQuotientPartialInstance.meaning
