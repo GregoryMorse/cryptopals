@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-29T16:31:06.880470+00:00",
+  "recordedAtUtc": "2026-10-29T19:13:18.908960+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -89,8 +89,8 @@
     }
   },
   "theorems": 75,
-  "combinedMathematicalEndpoints": 7984,
-  "localDependencyModules": 3208,
+  "combinedMathematicalEndpoints": 8113,
+  "localDependencyModules": 3230,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -1221,6 +1221,26 @@
       "memoryCapMiB": 3072,
       "exitCode": 0,
       "querySourceSha256": "3e2fcaac63872e674d238bd8bd31ac1dd3dd3706ad29cbae6efbd9856d5df622"
+    },
+    {
+      "name": "CoefficientPrograms",
+      "modules": [
+        "SEAUnreducedTripleWork",
+        "SEACoefficientIndices",
+        "SEAUnreducedQuotientWork",
+        "SEACoefficientSums",
+        "SEACoefficientSumValues",
+        "SEACoefficientDenominators",
+        "SEACoefficientRowPrograms",
+        "SEACoefficientRowsWork",
+        "SEACoefficientOdeLoopWork",
+        "SEACoefficientFieldCertificates",
+        "SEACoefficientRowsMeaning"
+      ],
+      "theorems": 129,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "4a045c37fa3c2244b91bf4f645d34930969a7da852af323277acf2a305aa2046"
     }
   ],
   "theoremNames": [
@@ -3925,14 +3945,14 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "1ef3d83b8ae2b0ff8f4033a37c872fad4c80d2e2367a725fc453457569a3c956",
+    "lean/lakefile.toml": "2460f2e4d28bd0f8491f8c2cf41013b85a1bd24eb3936dbe7623971f7a4add7f",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "64c351c68cf41251b730534a938f86992c405810d22be0a20a6227c5d1279cf9",
+    "scripts/check_mathematical_proofs.py": "038cbc4b1fcc511e3019e3caba06bdca467f419f6690d8d73f064076e5d43497",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "tests/test_mathematical_configuration.py": "a1dd3c4a45a8b32286f3c157cba46e5e3aba167db431d9a4dd1becf4da638ef2",
+    "tests/test_mathematical_configuration.py": "9b019c96248b2b2ceb2d54e76b21e6eb3b43a842bb25fec592737402e500e2b9",
     "lean/SchoofRetryBudgetShape.lean": "6d1503e2d9d7c140bda00bc051e2825d02c3e5b501271042dea7ba3cc6e46e3e",
     "lean/AuditSchoofRetryBudgetShape.lean": "bd936c5b47e72fa2bfb26a81596663418f384f12c4d80390ceca7315eca1713d",
     "lean/SchoofFiniteBudgetCap.lean": "68e204a37d04ee0fbc4c345aa71fd32703e59f4b5d9dd75679e4a9deabc73847",
@@ -4877,7 +4897,29 @@
     "lean/SEAClassicExceptionalProgram.lean": "8e5118bfc4eb327701acc47dbf6ea4ad1088722ae2ab2665de937a1ed10ee6a7",
     "lean/AuditSEAClassicExceptionalProgram.lean": "79b19ad1ed38f713cec4bf62444414465bce23cf86db487a5d43c29b0dc82329",
     "lean/SEAClassicWholeMeaning.lean": "c40364a0bf175c13b9d215d5259d92efc62590d5b00c2f6acf665b5dcb180737",
-    "lean/AuditSEAClassicWholeMeaning.lean": "38410b84cf7f83c336e18a4f0b8974736694605cf2061863ba00c6045661f9bd"
+    "lean/AuditSEAClassicWholeMeaning.lean": "38410b84cf7f83c336e18a4f0b8974736694605cf2061863ba00c6045661f9bd",
+    "lean/SEAUnreducedTripleWork.lean": "50bccfc2aafec26dcefba1d265cad93ba6f257416e8f3c7673039536c75aea7e",
+    "lean/AuditSEAUnreducedTripleWork.lean": "cbf872a64929510b959caa96700877ad9f30cd2ecfa043143020cd43b0ef7c58",
+    "lean/SEACoefficientIndices.lean": "d279569cc38508eee8d93151032e08ea1bbc5fa7f5f0dcae6e09f573416f570c",
+    "lean/AuditSEACoefficientIndices.lean": "ce0b12ab89bc6d0bfcd1bb6fdc4e17990ee67c08b2f48e46546d4b7695be67db",
+    "lean/SEAUnreducedQuotientWork.lean": "b8cb3260cf8660ebdb6f15de4140dba8aa0281fdf27f3001730c572d0700676d",
+    "lean/AuditSEAUnreducedQuotientWork.lean": "33eb05e84832ae46dc56708606d9f403046f044105eecac87972b42ca11cfdcf",
+    "lean/SEACoefficientSums.lean": "3c9dd2f9ffec4a9dd642a9f933ce15bb824a24cf9318f5be80851276f0bc66c8",
+    "lean/AuditSEACoefficientSums.lean": "23ee5eb4b1517ede21ea6e6dddcc915660576d92aa3d9aef2b4c7c1758ea7f38",
+    "lean/SEACoefficientSumValues.lean": "4bbc6b4df020ea0cf6749ddf0305268442f726730788a057ae8c826f68ed72d1",
+    "lean/AuditSEACoefficientSumValues.lean": "5bbfde70d76ce5439eed71e5ebbed66f0b3e613d73c40cb3cad930a1b66f83e6",
+    "lean/SEACoefficientDenominators.lean": "218930cb1ac5770bccb3d7170ed0eb928e15e8ea180e2188fe36a03fdd91e976",
+    "lean/AuditSEACoefficientDenominators.lean": "b8bcc8ba23d36de1461bef6356fb729210694a08ee77860734a683b65fb3babe",
+    "lean/SEACoefficientRowPrograms.lean": "5da802374db8050e5e9a6ab9d6d5e6e951ae22727594d247f4656fb3d0961776",
+    "lean/AuditSEACoefficientRowPrograms.lean": "a6895a89e7973ba826b94e065b52cfb811e7ee69772a654f65b033500c3fd0db",
+    "lean/SEACoefficientRowsWork.lean": "f7b1bc2b6654670805eddc6f0c5a367c1124d5b04569b7bf427c766c29b8c1b9",
+    "lean/AuditSEACoefficientRowsWork.lean": "6d1be06494b63cd2096e15ba61257219f86589385f8d173f947e76123be703b7",
+    "lean/SEACoefficientOdeLoopWork.lean": "2944a0399c302517a3a963abfa56de9333b27629698920b821cf8a18ce6c770a",
+    "lean/AuditSEACoefficientOdeLoopWork.lean": "f5ade9050cab2e3fb3d532d2463b866bb655073307ea5260942805feddb1bd43",
+    "lean/SEACoefficientFieldCertificates.lean": "43c15a53cf3f59bd983ca64aaa0b4a84e11e64b6e356377375c85ae05084add6",
+    "lean/AuditSEACoefficientFieldCertificates.lean": "bbf624dbed0de62fe87a7f9ee9ec54173e6ccc2968da13e03c134dd0f23ddefa",
+    "lean/SEACoefficientRowsMeaning.lean": "ac9dbc4b8fec4516ae38619ea9e8ad7d607aa6d3c2a1d6598aee857b2c2c1cb1",
+    "lean/AuditSEACoefficientRowsMeaning.lean": "976b646dff2a1e52d94fc0660497f695b27f2146a2c4b891f6266b09a82f6519"
   },
   "sourceCheckpoint": "0ff7407f",
   "sourceCheckpoints": [
@@ -4918,7 +4960,7 @@
   "fullSchoofCost": false,
   "fullSEACost": false,
   "closedPureMathSubgate": "A6d.2c.3b",
-  "nextPureMathSubgate": "A6d.2e.3c coefficient/ODE recurrences and kernel construction",
+  "nextPureMathSubgate": "A6d.2e.3c coefficient-loop correctness/comparison and complete kernel construction",
   "remainingRetryMilestones": [],
   "remainingPureMathExits": [
     "A6d.2d",
@@ -4982,5 +5024,7 @@
   "subsequentClassicControlCostClosed": true,
   "subsequentClassicSourcePaperCorrespondenceClosed": true,
   "subsequentFullTargetConstructionCostClosed": true,
-  "subsequentClassicControlReceipt": "sea-classic-control-proofs.json"
+  "subsequentClassicControlReceipt": "sea-classic-control-proofs.json",
+  "subsequentCoefficientRowsAndOdeLoopCostProved": true,
+  "subsequentCoefficientReceipt": "sea-coefficient-proofs.json"
 }

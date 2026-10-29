@@ -37,12 +37,17 @@ third factor does not remove the work or height of the first product.
 | `SEACoefficientSumValues` | 8 | Integer finite sums and their exact prime-field interpretations. |
 | `SEACoefficientDenominators` | 10 | Necessary and sufficient characteristic bounds for both routes, and the actual rejected quotient. |
 | `SEACoefficientRowPrograms` | 7 | Literal once-only scalar schedules, failed-prefix budgets, output ranges and field-program interpretation. |
-| `SEACoefficientRowsWork` | 11 | Complete scalar-row costs from precision, field size and signed original curve-parameter heights. |
+| `SEACoefficientRowsWork` | 15 | Original-input row costs, cached-value refinements and canonical ODE outputs. |
+| `SEACoefficientOdeLoopWork` | 8 | Once-only ODE row loop, initial state heights, all failed prefixes and original-input work. |
+| `SEACoefficientFieldCertificates` | 6 | Shared finite register certificates for every scalar recurrence output. |
+| `SEACoefficientRowsMeaning` | 9 | Exact seed, direct, ODE, differential, logarithm and exponential field recurrences. |
 
-These eight sources have **102 public endpoints** and direct compilations
-with zero diagnostics at **2048 MiB**, using Lean **4.35.0-rc3**. This is
-a source checkpoint; the registered combined audit is updated separately.
-The published baseline remains 7,984 endpoints until that audit passes.
+These eleven sources have **129 public endpoints**, zero-diagnostic direct
+and registered compilations at **2048 MiB**, using Lean **4.35.0-rc3**.
+The combined freshness/axiom audit passes **8,113 exact endpoints**, retaining
+all 7,984 preceding names and exact axiom-dependency sets. All 19
+configuration tests and owned lint pass. The new isolated query contains
+exactly these 129 endpoints and uses the same 2048 MiB cap.
 
 The scalar schedules cover seeds, the direct recurrence, both ODE outputs,
 the logarithm recurrence and the weighted exponential recurrence. Raw curve
@@ -52,11 +57,20 @@ or an observed intermediate height is never a cost premise.
 
 ## Ordered remaining exits
 
+The next correctness target is an exact invariant of the computed arrays:
+`unit[i]` maps to `hostRows(a, b, T)[i]`, and `differential[i]` maps to
+`(i - 1)*unit[i]` in the prime field. This must be derived from the actual
+loop, including its initialized and future cells. The direct output must
+then map to `directCoefficient(a, b, k)`. Canonical integer representatives
+turn the already proved field equality into equality of the two returned
+arrays, which discharges the actual host comparison. Completion must be
+proved from the characteristic bound rather than supplied as a premise.
+
 1. **Coefficient-loop composition:** finish both finite-array loops,
-   seed/initial state, differential relation, failed-prefix preservation,
+   seed/allocation controls, differential relation,
    actual output comparison and their connection to the already proved
-   power-series recurrence. Scalar rows and denominator theory above are
-   checked; this whole exit remains open.
+   power-series recurrence. Scalar rows, denominator theory and complete
+   ODE row-loop cost above are checked; this whole exit remains open.
 2. **Kernel construction:** compose the logarithm/exponential loops,
    retained truncated powers, descending extraction, residual/monic checks
    and every rejected branch. Existing algebraic correctness is reused;
@@ -70,3 +84,12 @@ or an observed intermediate height is never a cost premise.
 The later coarse gates remain Atkin costs, controller/fallback costs,
 auxiliary-prime/degree bounds and the supported asymptotic. See
 [the ordered pure-mathematics queue](PURE_MATH_NEXT.md).
+
+The field-certificate file disables asynchronous theorem elaboration to
+keep the scalar certificates within 2 GiB. A canonical-output theorem
+keeps scalar cost certificates out of the loop kernel conversion. Static row budgets are kept
+opaque in the loop induction. The loop derives cell heights directly from
+canonical output ranges, independently of the larger scalar cost proof.
+These boundaries avoid expanding a price expression to prove a range or
+iteration-count fact. They add no mathematical hypothesis.
+No new native replay is claimed.

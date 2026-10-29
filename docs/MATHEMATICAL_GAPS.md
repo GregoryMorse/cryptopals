@@ -1,5 +1,27 @@
 # Mathematics-first work queue
 
+**Coefficient/ODE mathematics: 129 endpoints in 11 modules.**
+Both inverse-domain characterizations are exact: over prime `p > 3`, all
+required divisions exist iff `2*T + 3 < p`, or `ell < p` at the auxiliary
+precision. The actual obstruction rejects even a zero numerator. Literal
+pair/triple sums include every zero term; the cubic loop has exact total
+count `6*V = T*(T^2 + 9*T + 26)`, with two products per visit. Original-input
+heights and prices cover seeds, direct/ODE rows, logarithm/exponential rows,
+manual inverse failure and once-only register interpretation. The complete
+ODE row loop has an original-input work bound retaining failed prefixes.
+Array allocation/output comparison, full loop-to-power-series composition,
+the direct loop and complete kernel construction remain **A6d.2e.3c**.
+All eleven sources/audits and their isolated query pass at **2048 MiB**;
+shared scalar certificates elaborate serially to keep the memory cap.
+The combined audit preserves all 7,984 prior names and axiom sets and passes
+**8,113 exact endpoints**, **3,230 local modules**,
+**3,237 main pins** and **82 current focused receipts**.
+All 19 audit-configuration tests and owned lint pass. Five coarse pure
+mathematical gates remain; full Elkies and SEA cost are not closed.
+No protocol work or distribution claim is included. See
+[the coefficient proof map](SEA_COEFFICIENT_WORK.md) and
+[the ordered mathematics queue](PURE_MATH_NEXT.md).
+
 **Complete classic target mathematics: 135 endpoints in 21 modules.**
 Complete once-only control has original-input budgets, accepted eta-input
 bounds and exact returned-branch witnesses. Arithmetic failure, bounded
