@@ -1,12 +1,17 @@
 # Classic eta target arithmetic
 
-This is in-progress mathematics **A6d.2e.3b.2c.3**. The published combined
-audit remains **7,728 endpoints**. No complete classic target gate closes
-from this source checkpoint.
+The raw scalar-stage boundary **A6d.2e.3b.2c.3a** is closed in **53
+endpoints across eight proof modules and one syntax support module**.
+Direct and registered builds, exact freshness/axiom checks, 16 configuration
+tests and owned lint checks pass. The combined audit preserves every
+preceding name and passes **7,781 endpoints**, standard axioms only, with
+**3,147 local source/audit modules**, **3,154 main pins** and **79 focused
+receipts**. See [the proof receipt](benchmarks/sea-classic-scalar-proofs.json).
+The complete classic target gate 3b.2c.3 remains open.
 
 The next exits are explicit:
 
-1. **3b.2c.3a: raw scalar stages.** Original-input integer heights, manual
+1. **Closed 3b.2c.3a: raw scalar stages.** Original-input integer heights, manual
    inverse/modular-power/partial prices, the actual source schedules,
    regular and exceptional scalar-stage composition, and source-pinned
    arithmetic validation. Preserve all unreduced operands and failed work.
@@ -18,7 +23,7 @@ The next exits are explicit:
    this complete work bound.
 3. **3b.2c.3c: whole classic target composition.** Join the dj branch, square-root
    work, both precomputed sixth-weight signs, sorting/deduplication,
-   every discarded prefix and original eta-input bounds. This closes
+   every discarded prefix, paper-result correspondence and original eta-input bounds. This closes
    3b.2c.3 and then the parent target-body gate 3b.
 
 The current sources supply an explicit unreduced integer-power route,
@@ -43,18 +48,54 @@ root is zero. Constants, shared source variables and all normalization
 boundaries remain explicit. The source reader handles only these selected
 arithmetic methods; it does not migrate protocol or recovery code.
 
-All nine source modules now pass without diagnostics at 2048 MiB: 53
-endpoints across eight proof modules, plus a syntax support module.
-This includes all sixteen literal source-count/scope endpoints.
-The first literal-program check exhausted that allocation while importing
-the complete cost graph. Separating operation syntax from the cost proofs
-removed that memory failure: the unchanged schedules now compile at
-2048 MiB. Static-budget congruence, successful prime-field interpretation,
-complete scalar-stage/prefix costs and eta-derived input bounds pass.
-The byte-stable native replay passes 408 scenarios, 30 synthetic rejecting
-inverse prefixes, 13,335 ordered arithmetic boundaries and 1,852 independent
-partial evaluations per host. All 16 audit-configuration tests pass.
-Registered builds and the exact combined axiom audit remain in progress;
-the published combined snapshot remains 7,728 endpoints. Subsequent coefficient
-recurrences/kernel construction, validation/signed eigenvalues, complete
-Elkies/Atkin/controller costs and parameter/asymptotic gates remain open.
+All nine source modules, their registered audits and the isolated
+ClassicScalarPrograms query pass at **2048 MiB**. Syntax was separated
+from the cost graph after a measured 2048 MiB literal-program allocation
+failure; the unchanged schedules then passed at the default cap. Existing
+dependency caps are unchanged. The matrix-data-free budget engine is never
+executed: two congruence theorems prove that height/budget propagation uses
+only the static height/price functions. Executed actions retain the actual
+input matrix and manual arithmetic bodies.
+
+The complete regular route and exceptional root-argument stage have
+original signed-input budgets and every-prefix bounds, including failed
+inverse work. The post-root sign stage has a complete bound from the
+already derived frame and a root-width hypothesis. Existing root soundness
+supplies that hypothesis when a root is returned; the root's work and the
+whole control composition are the next two distinct gates. Successful
+scalar outputs have their exact field interpretation. Eta-generator
+returns derive all coefficient/dimension and positive-scale hypotheses.
+No measured intermediate or assumed successful target run is a cost premise.
+
+The [byte-stable native receipt](benchmarks/sea-classic-scalar-checks.json)
+checks 408 scenarios: 173 accepted, 184 rejected and 51 empty results,
+including 30 synthetic rejecting inverse prefixes. Both actual source
+bodies agree on every one of 13,335 ordered normalization/inverse/power/
+partial/root boundaries per host. The compositional models check 35,490
+Python and 36,528 C# raw expression nodes against their static envelopes.
+All 1,852 partials per host agree with repeated differentiation and nested
+Horner evaluation. Actual manual inverses/powers have independent library
+references; the source/proof route uses the manual algorithms. Fixed
+integer powers and the explicit two-element sign selection agree with
+the efficient host operations. Numerical root results/control are checked;
+this receipt explicitly does not assert a complete root bit-work theorem.
+The checker is integrated into scripts/check.py. Work units are mathematical
+bit/control costs, not native timings or software-library verification.
+
+| Module | Endpoints | Cap (MiB) |
+| --- | ---: | ---: |
+| `SEARawIntegerPowerWork` | 6 | 2048 |
+| `SEAHeightProgram` | 7 | 2048 |
+| `SEAHeightProgramSemantics` | 4 | 2048 |
+| `SEAClassicRawWork` | 4 | 2048 |
+| `SEAClassicRawSemantics` | 3 | 2048 |
+| `SEAClassicTargetProgram` | 16 | 2048 |
+| `SEAClassicTargetWork` | 10 | 2048 |
+| `SEAClassicTargetInputs` | 3 | 2048 |
+| `SEAClassicRawSyntax` | 0 | 2048 |
+
+The next mathematical task is **3b.2c.3b**, complete bounded modular-root
+bit work. Then **3b.2c.3c** composes the whole classic branch/sign/control
+and paper-result route. Coefficient recurrences/kernel construction,
+validation/signed eigenvalues, the complete Elkies attempt, Atkin,
+controller/fallback and parameter/asymptotic gates remain open.

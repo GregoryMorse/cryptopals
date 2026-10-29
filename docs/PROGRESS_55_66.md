@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-29: classic raw scalar stages
+
+**A6d.2e.3b.2c.3a closes 53 classic raw-scalar endpoints** across
+eight proof modules and one syntax support module. The two actual source
+schedules retain their distinct unreduced expression trees: preparation
+41/43, regular suffix 119/120, exceptional root argument 26/27 and both
+post-root signs 18/18 operations in Python/C#. Static per-register heights
+and prices derive from original inputs. Complete manual integer/modular
+powers, signed inverse, sparse partials, inline 12/s evaluation and every
+failed prefix are included. Whole scalar stages, prime-field interpretation
+and accepted-eta input composition pass. No successful trace or measured
+intermediate height is a cost premise.
+The byte-stable native replay passes **408 scenarios, 30 synthetic inverse
+rejections, 13,335 ordered boundaries and 1,852 independently differentiated
+partials per host**. All 35,490/36,528 raw expression nodes satisfy their
+original-input envelopes. Root values/control are checked; root bit work
+is explicitly unproved in this receipt.
+The combined audit preserves all 7,728 preceding names and passes **7,781
+exact endpoints**, standard axioms only, **3,147 local source/audit modules**,
+**3,154 main pins** and **79 current focused receipts**. Every new source,
+audit and isolated ClassicScalarPrograms query fits **2048 MiB**. Separating
+syntax from cost proofs removed a measured literal-program memory failure;
+existing dependency caps are unchanged. All 16 audit-configuration tests pass.
+See [the classic target map](SEA_CLASSIC_TARGET_WORK.md).
+Next **3b.2c.3b** is bounded modular square-root bit work, followed by **3b.2c.3c**
+whole classic branch/sign/control and paper-result composition. Parent
+classic target/3b, full Elkies/SEA cost and all five coarse mathematical
+gates remain open. No protocol or distribution claim.
+
+
 ## 2026-10-29: complete regular eta target mathematics
 
 **A6d.2e.3b.2c.2 closes 78 regular target endpoints** in ten modules.

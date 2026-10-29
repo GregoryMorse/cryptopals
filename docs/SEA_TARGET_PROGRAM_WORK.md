@@ -3,8 +3,8 @@
 The pure mathematics boundary **A6d.2e.3b.2c.1** is closed in **52
 endpoints across nine modules**. All direct/registered compilations and
 exact axiom queries pass. The combined audit retains every preceding name
-and passes **7,728 endpoints**, standard axioms only, **3,130 local
-source/audit modules**, **3,137 main pins** and **78 current focused receipts**.
+and passes **7,781 endpoints**, standard axioms only, **3,147 local
+source/audit modules**, **3,154 main pins** and **79 current focused receipts**.
 See [the proof receipt](benchmarks/sea-target-program-proofs.json).
 
 The generic scalar and whole-fiber quotient bodies now have complete

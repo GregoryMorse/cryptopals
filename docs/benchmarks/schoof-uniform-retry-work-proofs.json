@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-29T05:27:50.177799+00:00",
+  "recordedAtUtc": "2026-10-29T10:06:11.748832+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 2048,
@@ -89,8 +89,8 @@
     }
   },
   "theorems": 58,
-  "combinedMathematicalEndpoints": 7728,
-  "localDependencyModules": 3130,
+  "combinedMathematicalEndpoints": 7781,
+  "localDependencyModules": 3147,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
     {
@@ -1147,6 +1147,23 @@
       "memoryCapMiB": 3072,
       "exitCode": 0,
       "querySourceSha256": "0dff0b3dd4770d8d39f016230730b0540c783408108f8667514b4f4af7fca161"
+    },
+    {
+      "name": "ClassicScalarPrograms",
+      "modules": [
+        "SEARawIntegerPowerWork",
+        "SEAHeightProgram",
+        "SEAHeightProgramSemantics",
+        "SEAClassicRawWork",
+        "SEAClassicRawSemantics",
+        "SEAClassicTargetProgram",
+        "SEAClassicTargetWork",
+        "SEAClassicTargetInputs"
+      ],
+      "theorems": 53,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "c510ad710830d62a3fd75eee1ef7d1805ff63578f2d3b80aa73224f07a1c23a4"
     }
   ],
   "theoremNames": [
@@ -3761,14 +3778,14 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "f8aa946f00a485be6a9c7531c1f5e22b1a7d4f9c2b6806ed4b85dc4ec997215b",
+    "lean/lakefile.toml": "79f0807bbf437a1a78455536ef04ea67cb85ed1a923f62b035226b943d9ec04a",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "67261c7b19d2d36991f986d4bd7eff797da0ff4e9a9293ff06f33ade2f716215",
+    "scripts/check_mathematical_proofs.py": "2117c0ed2e5214c901a9b49fd82f0b38a8ed15c3cf271778f8a5efcdf5cea0a6",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "tests/test_mathematical_configuration.py": "5f56560635a8af59f5272803716ba136db8d30f36a5e244071cedb7d0420ee88",
+    "tests/test_mathematical_configuration.py": "7de21f7d88a97d2ef6740e66340e08a4a18fe4fd7d4d69487b33eb43b404ed2b",
     "scripts/check_schoof_retry_work.py": "39ec32adc96f83e494778191e21953e40463df91f70f13f7dc6ce3a4857bb83c",
     "scripts/check_schoof_odd_torsion_checks_work.py": "f97c03fc0ce3eb0e9c886943f5fd3321c16d485dba346bb1e6440bfa702cccab",
     "scripts/check_schoof_prepared_attempt_work.py": "3ce63f53c9314b2957a9334d9c2e3da349a334f72f99564e24858b1788b6e90d",
@@ -3793,7 +3810,7 @@
     "scripts/check_schoof_whole_norm_work.py": "a1672fcb9ff1ed436b07927d176500fe3836121c18969c582a80be823c845f9d",
     "scripts/check_schoof_proper_split_work.py": "b8bc6cbd6cff1156779f9be1afa934ec725169997ee9f48eaaef8348ff2bb123",
     "docs/benchmarks/schoof-retry-work-checks.json": "4512ef87ee6357ffa01ae36b0ee71e3b3bcc78952fe92fff2855142e49724312",
-    "scripts/check.py": "24315d33adb6f7813676de65f7bcae988f7b89cb1d34a7bdd766e9490a99b08a",
+    "scripts/check.py": "a4d71006b295fbdee8e7173b818fd91dc597f8b6e533fa9ad36fb8b61daf4714",
     "lean/SchoofCrtInverseWork.lean": "938f1a8e14935ee031337fc1cd93b4624ac26871d10fa686a0c4414df82a8984",
     "lean/AuditSchoofCrtInverseWork.lean": "d65201af17df1e579d7e63580f6de03f7f5e7e74ec62619c260f767225148c5e",
     "lean/SchoofCrtStepWork.lean": "4f05e7c65688dac91c850f2b1236fd5723729d2bd359e2df886b18f19a7e57a8",
@@ -4642,7 +4659,24 @@
     "lean/SEARegularTargetPaper.lean": "00a1a309a50b1d971e7c0fb40f3890928f3e983b33875d39af058da5ba1ac1e7",
     "lean/AuditSEARegularTargetPaper.lean": "b009eba65355506fa531eba54ed9dd3aa826471053005066c46b70fb071d9a04",
     "lean/SEARegularTargetInputs.lean": "ccbc7c147395a648fb9328e8e95c4ea7a5c298d8a81f21d93b2c0693fd154587",
-    "lean/AuditSEARegularTargetInputs.lean": "19076ecf3b2a426ed19a939f37907cdf7e0ec0328b69b765ac76c08b28de5178"
+    "lean/AuditSEARegularTargetInputs.lean": "19076ecf3b2a426ed19a939f37907cdf7e0ec0328b69b765ac76c08b28de5178",
+    "lean/SEARawIntegerPowerWork.lean": "4f644cec051b2db1ffd2a311ccf89d5471182cbce8ac1b2729a479a6496c5c65",
+    "lean/AuditSEARawIntegerPowerWork.lean": "0bdc45eaa6f7ad258eb0fbceb021fb0f76b0b5390aad479be9cb61349d05fdbc",
+    "lean/SEAHeightProgram.lean": "6aa157ad84f595e9c27e77a41e267356d61164aa4e0c8e52543af1e04406a284",
+    "lean/AuditSEAHeightProgram.lean": "81b424994b9fdbc2704c3f11d4ce3039a915526a982e8771a8d57972a39d680e",
+    "lean/SEAHeightProgramSemantics.lean": "83336a80155e8c5b3978be0c84503f26ed6241652eb48e5a3896973fc52ffaae",
+    "lean/AuditSEAHeightProgramSemantics.lean": "fc5ce3b2ea3d8cbeb7d21e75233654ed395a7c17dfe431c183fb9dbcca7f8dc0",
+    "lean/SEAClassicRawSyntax.lean": "edb557797a9f52180eb431beec09c49f938ddba5159330e30d198dfd33fd505a",
+    "lean/SEAClassicRawWork.lean": "da5bdb42cca08816adee1daa013ce985fcbe140e693d231622b2ec0c6c628c1e",
+    "lean/AuditSEAClassicRawWork.lean": "a1c37c181502b47e4497c511c5d71d59641ab26ec40bb1267d9cd5dabf37f928",
+    "lean/SEAClassicRawSemantics.lean": "2c23e644a9b150c86dd058a00fbeed021b9eae0d24dbbfd2ab89aadecd777a03",
+    "lean/AuditSEAClassicRawSemantics.lean": "19c7a0a6f41f778357b7da807e6cbd12e5d38bdbc0b99e4cd3561e8d0b3f9cb3",
+    "lean/SEAClassicTargetProgram.lean": "f34b00c30258938a125deeee393de05f3de5456443f9210f5db783e4046a4eca",
+    "lean/AuditSEAClassicTargetProgram.lean": "d03a6b130cb02afcd879ae0a4a94463e2c5b6760c8bddea7e660d66b3af3348a",
+    "lean/SEAClassicTargetWork.lean": "583b86e3d92511c78e0948696b772e4d1af93655a78eadc79bafa9f11ae47f95",
+    "lean/AuditSEAClassicTargetWork.lean": "990489f04863243089b53df9b93d0272145617b25369d34b74d98391bfa89e42",
+    "lean/SEAClassicTargetInputs.lean": "52db0a62e42ed2ea09947b6591ed2b6afc003cc2a06e42a8c238f9198f42a96d",
+    "lean/AuditSEAClassicTargetInputs.lean": "27bd55e0bbff2bcdbaa5d6f874319dc558763ffe572d939ff7b090d04cfff99d"
   },
   "sourceCheckpoint": "06a4d539",
   "pureMathematicsOnly": true,
@@ -4687,7 +4721,7 @@
     "A6d.2c.3c.3",
     "A6d.2c"
   ],
-  "nextPureMathSubgate": "A6d.2e.3b.2c.3 classic raw regular/exceptional target costs",
+  "nextPureMathSubgate": "A6d.2e.3b.2c.3b bounded modular square-root bit work",
   "remainingRetryMilestones": [],
   "remainingPureMathExits": [
     "A6d.2d",
@@ -4753,5 +4787,7 @@
   "subsequentGenericTargetsClosed": true,
   "subsequentGenericTargetReceipt": "sea-target-program-proofs.json",
   "subsequentRegularTargetsClosed": true,
-  "subsequentRegularTargetReceipt": "sea-regular-target-proofs.json"
+  "subsequentRegularTargetReceipt": "sea-regular-target-proofs.json",
+  "subsequentClassicScalarStagesClosed": true,
+  "subsequentClassicScalarReceipt": "sea-classic-scalar-proofs.json"
 }

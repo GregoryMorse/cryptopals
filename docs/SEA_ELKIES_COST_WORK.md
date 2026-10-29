@@ -4,9 +4,9 @@ The pure-mathematics **A6d.2e.3a scalar-partial gate is closed** in
 **148 endpoints across thirteen modules**. The complete Elkies gate **3**
 remains open. All new direct/registered source compilations and axiom queries
 pass at **2048 MiB** on Lean 4.35.0-rc3. The current combined audit passes
-**7,728 exact endpoints**, retaining every preceding name with standard
-axioms only, **3,130 local source/audit modules**, **3,137 main pins** and
-**78 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
+**7,781 exact endpoints**, retaining every preceding name with standard
+axioms only, **3,147 local source/audit modules**, **3,154 main pins** and
+**79 current focused receipts**. See [the proof receipt](benchmarks/sea-elkies-partial-proofs.json).
 
 **3b.1 also closes 73 scalar-inverse/division and literal tangent-body
 endpoints** in [seven modules](SEA_FIELD_TANGENT_WORK.md). All new proofs
@@ -30,8 +30,8 @@ Python reciprocals agree with the compositional models and independent
 polynomial arithmetic. Inner schedule evidence is supplied by the pinned
 component receipts; mathematical work units are not native timings.
 Replay is byte-stable. The combined audit retains all 7,436 preceding names
-and passes **7,728 exact endpoints**, standard axioms only, **3,130 local
-source/audit modules**, **3,137 main pins** and **78 current focused receipts**.
+and passes **7,781 exact endpoints**, standard axioms only, **3,147 local
+source/audit modules**, **3,154 main pins** and **79 current focused receipts**.
 See [the quotient proof map](SEA_QUOTIENT_ARITHMETIC_WORK.md).
 Next **3b.2b** is complete sparse tangent/quotient partials, followed by
 **3b.2c** actual target-program composition. Parent target **3b**, full Elkies
@@ -54,8 +54,8 @@ including 946 selected monomials and 1,118 unreduced falling products.
 Actual values and Python reciprocal caches agree with compositional models
 and independent repeated differentiation followed by Horner evaluation.
 Replay is byte-stable. The combined audit retains all 7,531 preceding names
-and passes **7,728 exact endpoints**, standard axioms only, **3,130 local
-source/audit modules**, **3,137 main pins** and **78 current focused receipts**.
+and passes **7,781 exact endpoints**, standard axioms only, **3,147 local
+source/audit modules**, **3,154 main pins** and **79 current focused receipts**.
 See [the complete partial proof map](SEA_SPARSE_PARTIAL_WORK.md).
 Next **3b.2c** is the complete actual target programs. Parent target **3b**,
 Elkies and SEA costs remain open; all five coarse mathematics gates remain.
@@ -71,9 +71,9 @@ nilpotents. Fresh quotient initialization and eta-derived coefficient,
 dimension and positive-scale bounds are included. The native schedule
 matrix passes **164 scenarios and 12,627 calls per host**, including every
 one of the 122 synthetic rejecting prefixes, with byte-stable replay.
-The combined audit retains all 7,598 preceding names and passes **7,728 exact
-endpoints**, standard axioms only, **3,130 local source/audit modules**,
-**3,137 main pins** and **78 current focused receipts**. Six new source/audit
+The combined audit retains all 7,598 preceding names and passes **7,781 exact
+endpoints**, standard axioms only, **3,147 local source/audit modules**,
+**3,154 main pins** and **79 current focused receipts**. Six new source/audit
 modules fit 2048 MiB; three combined quotient/input modules and their
 isolated target query use **3072 MiB** after measured 2048 MiB exhaustion.
 Existing caps are unchanged. See [the target-program proof map](SEA_TARGET_PROGRAM_WORK.md).
@@ -93,9 +93,9 @@ scale. Accepted eta inputs derive every coefficient/dimension/scale bound.
 The native matrix passes **326 schedules, 10,740 outer calls per host and
 125 numerical scenarios** (83 accepted, 42 rejected); every scalar call and
 799 independent partial evaluations per host agree. Replay is byte-stable.
-The combined audit preserves all 7,650 preceding names and passes **7,728
-exact endpoints**, standard axioms only, **3,130 local source/audit modules**,
-**3,137 main pins** and **78 current focused receipts**. The default remains
+The combined audit preserves all 7,650 preceding names and passes **7,781
+exact endpoints**, standard axioms only, **3,147 local source/audit modules**,
+**3,154 main pins** and **79 current focused receipts**. The default remains
 2048 MiB; combined regular jet/derivative/input modules and their isolated
 query use 3072 MiB after measured 2048 MiB exhaustion. See
 [the regular-target proof map](SEA_REGULAR_TARGET_WORK.md).
@@ -103,12 +103,39 @@ Next **3b.2c.3** is classic raw regular/exceptional target cost. Later Elkies,
 Atkin, controller and parameter/asymptotic gates remain open: five coarse
 mathematical gates in total. No protocol or distribution claim.
 
+**A6d.2e.3b.2c.3a closes 53 classic raw-scalar endpoints** across
+eight proof modules and one syntax support module. The two actual source
+schedules retain their distinct unreduced expression trees: preparation
+41/43, regular suffix 119/120, exceptional root argument 26/27 and both
+post-root signs 18/18 operations in Python/C#. Static per-register heights
+and prices derive from original inputs. Complete manual integer/modular
+powers, signed inverse, sparse partials, inline 12/s evaluation and every
+failed prefix are included. Whole scalar stages, prime-field interpretation
+and accepted-eta input composition pass. No successful trace or measured
+intermediate height is a cost premise.
+The byte-stable native replay passes **408 scenarios, 30 synthetic inverse
+rejections, 13,335 ordered boundaries and 1,852 independently differentiated
+partials per host**. All 35,490/36,528 raw expression nodes satisfy their
+original-input envelopes. Root values/control are checked; root bit work
+is explicitly unproved in this receipt.
+The combined audit preserves all 7,728 preceding names and passes **7,781
+exact endpoints**, standard axioms only, **3,147 local source/audit modules**,
+**3,154 main pins** and **79 current focused receipts**. Every new source,
+audit and isolated ClassicScalarPrograms query fits **2048 MiB**. Separating
+syntax from cost proofs removed a measured literal-program memory failure;
+existing dependency caps are unchanged. All 16 audit-configuration tests pass.
+See [the classic target map](SEA_CLASSIC_TARGET_WORK.md).
+Next **3b.2c.3b** is bounded modular square-root bit work, followed by **3b.2c.3c**
+whole classic branch/sign/control and paper-result composition. Parent
+classic target/3b, full Elkies/SEA cost and all five coarse mathematical
+gates remain open. No protocol or distribution claim.
+
 ## Ordered proof exits
 
 | Subgate | Mathematical boundary | Required exit |
 | --- | --- | --- |
 | Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Tangent bodies close in 3b.1; quotient bodies and complete partial composition close in 3b.2a-b. Full target programs remain 3b.2c. |
-| Open 3b; next 3b.2c.3 | Remaining classic target-construction routes | Generic scalar/whole-quotient and regular scalar/tangent bodies are closed. Compose the remaining classic raw regular/exceptional target chain. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
+| Open 3b; next 3b.2c.3b | Remaining classic target-construction routes | Generic, regular scalar/tangent and classic raw scalar stages are closed. Complete modular-root bit work, then the whole classic branch/sign/control and paper-result composition. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
 | 3c | Coefficient recurrences and kernel construction | Both Weierstrass recurrences, their actual comparison, exponential coefficients, retained powers, descending kernel extraction and all rejection checks, from original precision/field inputs. |
 | 3d | Kernel validation and signed eigenvalue | Complete quotient construction, division-polynomial membership, Velu target checks, Frobenius coordinates and signed scalar scan, including point exceptions, split attempts and unsuccessful exits. Reuse existing geometric correctness. |
 | 3e | Complete Elkies attempt | Compose the actual helper's guard, root, target, kernel and validation schedules. Charge every attempted route, discarded root and prior failure; derive original-input complete bounds. Only this closes parent 3. |
@@ -121,9 +148,9 @@ The ordered 3b exits are now explicit:
    and tangent pairs, including every intermediate bound, reciprocal state,
    repeated operation and failed-division prefix.
 3. **Closed 3b.2c.1 in [52 endpoints](SEA_TARGET_PROGRAM_WORK.md):** complete generic scalar/whole-quotient target bodies.
-4. **Next 3b.2c.3:** classic regular/exceptional
-   target bodies, including every failed inverse, repeated partial and
-   square-root/sign branch, from original validated inputs.
+4. **Closed 3b.2c.3a:** classic raw regular/exceptional scalar stages and their original-input bounds.
+5. **Next 3b.2c.3b:** complete bounded modular square-root bit work, including rejected/exhausted scans.
+6. **Then 3b.2c.3c:** whole classic target branch/sign/control and paper-result composition.
 
 These refine the first of the five remaining curve-order cost/parameter
 gates; they do not add challenge rows or close the full SEA cost gate.
