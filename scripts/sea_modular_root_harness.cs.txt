@@ -1,0 +1,27 @@
+using System.Numerics;
+using System.Text.Json;
+string? line;
+while ((line=Console.ReadLine()) is not null) {
+    var request=JsonDocument.Parse(line).RootElement;
+    BigInteger p=BigInteger.Parse(request.GetProperty("p").GetString()!);
+    BigInteger value=BigInteger.Parse(request.GetProperty("value").GetString()!);
+    int limit=request.GetProperty("limit").GetInt32();
+    Observe.Events.Clear();
+    string status; string? root=null;
+    try {
+        var result=PrimeField.SquareRootManual(value,p,limit);
+        status=result is null?"none":"root";root=result?.ToString();
+    } catch (SquareRootSearchExhausted) {status="exhausted";}
+    Console.WriteLine(JsonSerializer.Serialize(new {status,root,events=Observe.Events}));
+}
+static class Observe {
+    internal static readonly List<string[]> Events=[];
+    internal static BigInteger Power(BigInteger value,BigInteger exponent,BigInteger modulus) {
+        var result=NumberTheory.PowModManual(value,exponent,modulus);
+        Events.Add([value.ToString(),exponent.ToString(),result.ToString()]);return result;
+    }
+}
+static class NumberTheory {
+__NUMBER_METHODS__
+}
+__PRIME_FIELD__

@@ -1,0 +1,9 @@
+import SEAModularRootPowerWork
+
+#print axioms Cryptopals.SEAModularRootPowerWork.field_bits
+#print axioms Cryptopals.SEAModularRootPowerWork.modulus_bits
+#print axioms Cryptopals.SEAModularRootPowerWork.power_value
+#print axioms Cryptopals.SEAModularRootPowerWork.power_cost
+#print axioms Cryptopals.SEAModularRootPowerWork.euler_exponent_bits
+#print axioms Cryptopals.SEAModularRootPowerWork.legendre_controls_cost
+#print axioms Cryptopals.SEAModularRootPowerWork.legendre_complete_cost

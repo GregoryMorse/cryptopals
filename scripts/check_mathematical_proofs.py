@@ -272,6 +272,15 @@ MODULES = (
     "SEAClassicTargetProgram",
     "SEAClassicTargetWork",
     "SEAClassicTargetInputs",
+    "SEATonelliHalvingWork",
+    "SEAModularRootPowerWork",
+    "SEATonelliSearchWork",
+    "SEATonelliNonresidueWork",
+    "SEATonelliUpdateWork",
+    "SEATonelliOuterWork",
+    "SEAModularRootEntryWork",
+    "SEAModularRootCorrespondence",
+    "SEATonelliIntegerBridgeWork",
     "SEAEtaEulerBounds",
     "SEAEtaEulerWork",
     "SEAEtaSubstituteWork",
@@ -1020,6 +1029,8 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "ModularRootPrograms": module
+            in {"SEATonelliHalvingWork", "SEAModularRootPowerWork"},
             "ClassicScalarPrograms": module
             in {"SEARawIntegerPowerWork", "SEAHeightProgram", "SEAClassicRawSyntax"},
             "RegularTargetPrograms": module
@@ -1058,6 +1069,7 @@ def mathematics_batches(closure, dependencies, modules):
             "TargetPrograms",
             "RegularTargetPrograms",
             "ClassicScalarPrograms",
+            "ModularRootPrograms",
         )
     }
     for module in modules:
@@ -1065,6 +1077,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "ModularRootPrograms",
                     "ClassicScalarPrograms",
                     "RegularTargetPrograms",
                     "TargetPrograms",
@@ -1085,7 +1098,12 @@ def mathematics_batches(closure, dependencies, modules):
         (label, group)
         for label, group in groups.items()
         if label
-        not in {"TargetPrograms", "RegularTargetPrograms", "ClassicScalarPrograms"}
+        not in {
+            "TargetPrograms",
+            "RegularTargetPrograms",
+            "ClassicScalarPrograms",
+            "ModularRootPrograms",
+        }
         or group
     ]
 
@@ -2320,8 +2338,14 @@ def main() -> None:
         "both literal source schedules, complete regular and exceptional "
         "scalar stages, prime-field interpretation and accepted-eta input "
         "bounds. Syntax separation keeps all new source/audits and the "
-        "isolated ClassicScalarPrograms query at 2048 MiB. Modular square-root "
-        "bit work, whole classic branch/sign/control composition, kernel "
+        "isolated ClassicScalarPrograms query at 2048 MiB. A6d.2e.3b.2c.3b "
+        "adds 68 bounded modular-root endpoints: complete repeated halving, "
+        "manual powers, bounded nonresidue rejection/exhaustion, literal "
+        "squaring search, shifted-exponent and unreduced triple updates, "
+        "decreasing outer composition, original signed-input entry prices, "
+        "integer/field correspondence and verified canonical returns. "
+        "All new source/audits and the isolated ModularRootPrograms query "
+        "use 2048 MiB. Whole classic branch/sign/control composition, kernel "
         "construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "

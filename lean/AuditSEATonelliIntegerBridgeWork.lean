@@ -1,0 +1,12 @@
+import SEATonelliIntegerBridgeWork
+
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.canonical_representative
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.original_normalization
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.reduced_product
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.unreduced_triple
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.native_triple_remainder
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.shifted_one
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.manual_power_one_iff
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.manual_power_nonresidue_iff
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.final_verification_iff
+#print axioms Cryptopals.SEATonelliIntegerBridgeWork.update_integer_values

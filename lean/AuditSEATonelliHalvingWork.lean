@@ -1,0 +1,11 @@
+import SEATonelliHalvingWork
+
+#print axioms Cryptopals.SEATonelliHalvingWork.size_le_value
+#print axioms Cryptopals.SEATonelliHalvingWork.half_size_decreases
+#print axioms Cryptopals.SEATonelliHalvingWork.steps_eq_split
+#print axioms Cryptopals.SEATonelliHalvingWork.steps_bounded
+#print axioms Cryptopals.SEATonelliHalvingWork.split_exponent_bounded
+#print axioms Cryptopals.SEATonelliHalvingWork.split_odd_bounded
+#print axioms Cryptopals.SEATonelliHalvingWork.row_cost
+#print axioms Cryptopals.SEATonelliHalvingWork.complete_cost
+#print axioms Cryptopals.SEATonelliHalvingWork.initialization_cost

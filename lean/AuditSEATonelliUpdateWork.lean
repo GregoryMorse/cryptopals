@@ -1,0 +1,9 @@
+import SEATonelliUpdateWork
+
+#print axioms Cryptopals.SEATonelliUpdateWork.shifted_exponent_bits
+#print axioms Cryptopals.SEATonelliUpdateWork.shift_cost
+#print axioms Cryptopals.SEATonelliUpdateWork.triple_cost
+#print axioms Cryptopals.SEATonelliUpdateWork.update_exponent
+#print axioms Cryptopals.SEATonelliUpdateWork.update_erasure
+#print axioms Cryptopals.SEATonelliUpdateWork.adjustment_manual_value
+#print axioms Cryptopals.SEATonelliUpdateWork.complete_cost

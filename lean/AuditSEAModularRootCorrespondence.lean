@@ -1,0 +1,10 @@
+import SEAModularRootCorrespondence
+
+#print axioms Cryptopals.SEAModularRootCorrespondence.slow_value
+#print axioms Cryptopals.SEAModularRootCorrespondence.compute_erasure
+#print axioms Cryptopals.SEAModularRootCorrespondence.host_output_agreement
+#print axioms Cryptopals.SEAModularRootCorrespondence.returned_root_sound
+#print axioms Cryptopals.SEAModularRootCorrespondence.bounded_execution
+#print axioms Cryptopals.SEAModularRootCorrespondence.exhausted_iff
+#print axioms Cryptopals.SEAModularRootCorrespondence.none_iff_nonsquare
+#print axioms Cryptopals.SEAModularRootCorrespondence.bounded_square_completion

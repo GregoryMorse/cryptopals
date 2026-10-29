@@ -1,0 +1,9 @@
+import SEATonelliNonresidueWork
+
+#print axioms Cryptopals.SEATonelliNonresidueWork.scan_erasure
+#print axioms Cryptopals.SEATonelliNonresidueWork.attempts_bounded
+#print axioms Cryptopals.SEATonelliNonresidueWork.guard_cost
+#print axioms Cryptopals.SEATonelliNonresidueWork.complete_cost
+#print axioms Cryptopals.SEATonelliNonresidueWork.initial_scan_cost
+#print axioms Cryptopals.SEATonelliNonresidueWork.returned_nonresidue
+#print axioms Cryptopals.SEATonelliNonresidueWork.exhausted_iff_unavailable

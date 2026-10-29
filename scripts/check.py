@@ -62,6 +62,7 @@ def main():
     run([python(), "scripts/check_sea_target_programs.py"], env=env)
     run([python(), "scripts/check_sea_regular_targets.py"], env=env)
     run([python(), "scripts/check_sea_classic_scalars.py"], env=env)
+    run([python(), "scripts/check_sea_modular_roots.py"], env=env)
     run([python(), "scripts/check_proofs.py"], env=env)
     run(
         ["lake", "env", "lean", "--run", "Runner.lean", "--all"],

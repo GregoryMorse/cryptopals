@@ -320,3 +320,22 @@ def test_series_query_partition_keeps_exact_names_order_and_other_families():
             [("SeriesCoefficientWork", ["Large"])],
             {"Large": list(range(501))},
         )
+
+
+def test_modular_root_query_keeps_the_manual_cost_and_correctness_closure():
+    dependencies = {
+        "Base": [],
+        "SEASeriesReductionWork": ["Base"],
+        "SEAModularRootPowerWork": ["SEASeriesReductionWork"],
+        "SEATonelliHalvingWork": ["Base"],
+        "SEATonelliOuterWork": ["SEAModularRootPowerWork", "SEATonelliHalvingWork"],
+        "RootEntry": ["SEATonelliOuterWork"],
+        "SEAHeightProgram": ["Base"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["ModularRootPrograms"] == modules[2:6]
+    assert groups["ClassicScalarPrograms"] == ["SEAHeightProgram"]
+    assert groups["SeriesCoefficientWork"] == ["SEASeriesReductionWork"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("ModularRootPrograms") == 2048

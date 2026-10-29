@@ -1,0 +1,8 @@
+import SEAModularRootEntryWork
+
+#print axioms Cryptopals.SEAModularRootEntryWork.header_controls_cost
+#print axioms Cryptopals.SEAModularRootEntryWork.finish_cost
+#print axioms Cryptopals.SEAModularRootEntryWork.finish_value
+#print axioms Cryptopals.SEAModularRootEntryWork.initial_cost
+#print axioms Cryptopals.SEAModularRootEntryWork.slow_complete_cost
+#print axioms Cryptopals.SEAModularRootEntryWork.complete_cost

@@ -1,0 +1,9 @@
+import SEATonelliSearchWork
+
+#print axioms Cryptopals.SEATonelliSearchWork.search_erasure
+#print axioms Cryptopals.SEATonelliSearchWork.squarings_bounded
+#print axioms Cryptopals.SEATonelliSearchWork.guard_cost
+#print axioms Cryptopals.SEATonelliSearchWork.increment_cost
+#print axioms Cryptopals.SEATonelliSearchWork.complete_cost
+#print axioms Cryptopals.SEATonelliSearchWork.search_some_bounds
+#print axioms Cryptopals.SEATonelliSearchWork.initial_search_cost
