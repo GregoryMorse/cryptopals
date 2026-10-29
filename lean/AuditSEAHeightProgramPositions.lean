@@ -1,0 +1,5 @@
+import SEAHeightProgramPositions
+
+#print axioms Cryptopals.SEAHeightProgramPositions.propagate_old
+#print axioms Cryptopals.SEAHeightProgramPositions.selected_height
+#print axioms Cryptopals.SEAHeightProgramPositions.returned_selected

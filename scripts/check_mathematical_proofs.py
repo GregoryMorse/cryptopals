@@ -966,6 +966,22 @@ MODULES = (
     "ConcreteLll62TableBlock097",
     "ConcreteLll62TableBlock098",
     "ConcreteLll62TableBlock099",
+    "SEAOrderedPairWork",
+    "SEAClassicBranchLayout",
+    "SEAHeightProgramPositions",
+    "SEAClassicBranchFrames",
+    "SEANativeRootCounterWork",
+    "SEAClassicTargetValues",
+    "SEAStateControlWork",
+    "SEAClassicRootBoundary",
+    "SEAClassicControlWork",
+    "SEAClassicControlResults",
+    "SEAHeightProgramTotal",
+    "SEAClassicSignTotal",
+    "SEAClassicControlInputs",
+    "SEAHeightProgramSemanticAppend",
+    "SEAClassicExceptionalAlgebra",
+    "SEAHeightProgramCertificate",
 )
 
 
@@ -1029,6 +1045,15 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "ClassicPaperPrograms": module
+            in {"SEAClassicExceptionalAlgebra", "SEAClassicFieldProgram"},
+            "ClassicControlPrograms": module
+            in {
+                "SEAOrderedPairWork", "SEAClassicBranchLayout",
+                "SEAHeightProgramPositions", "SEANativeRootCounterWork",
+                "SEAStateControlWork", "SEAHeightProgramTotal",
+                "SEAHeightProgramSemanticAppend", "SEAHeightProgramCertificate",
+            },
             "ModularRootPrograms": module
             in {"SEATonelliHalvingWork", "SEAModularRootPowerWork"},
             "ClassicScalarPrograms": module
@@ -1070,6 +1095,8 @@ def mathematics_batches(closure, dependencies, modules):
             "RegularTargetPrograms",
             "ClassicScalarPrograms",
             "ModularRootPrograms",
+            "ClassicControlPrograms",
+            "ClassicPaperPrograms",
         )
     }
     for module in modules:
@@ -1077,6 +1104,8 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "ClassicPaperPrograms",
+                    "ClassicControlPrograms",
                     "ModularRootPrograms",
                     "ClassicScalarPrograms",
                     "RegularTargetPrograms",
@@ -1103,6 +1132,8 @@ def mathematics_batches(closure, dependencies, modules):
             "RegularTargetPrograms",
             "ClassicScalarPrograms",
             "ModularRootPrograms",
+            "ClassicControlPrograms",
+            "ClassicPaperPrograms",
         }
         or group
     ]
@@ -2345,7 +2376,15 @@ def main() -> None:
         "decreasing outer composition, original signed-input entry prices, "
         "integer/field correspondence and verified canonical returns. "
         "All new source/audits and the isolated ModularRootPrograms query "
-        "use 2048 MiB. Whole classic branch/sign/control composition, kernel "
+        "use 2048 MiB. A further 103 endpoints prove complete once-only "
+        "classic control cost, original eta-input bounds, exact returned "
+        "branch witnesses, manual pair ordering, checked bit-length "
+        "conversion, post-root totality, shared register certificates, "
+        "and exceptional discriminant/j/sign algebra. These source/audits "
+        "and the isolated ClassicControlPrograms/ClassicPaperPrograms "
+        "queries use 2048 MiB. Whole classic source/paper formula "
+        "correspondence remains pending; this does not close the full "
+        "classic target gate. Kernel "
         "construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "

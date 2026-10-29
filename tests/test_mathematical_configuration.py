@@ -339,3 +339,25 @@ def test_modular_root_query_keeps_the_manual_cost_and_correctness_closure():
     assert groups["SeriesCoefficientWork"] == ["SEASeriesReductionWork"]
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("ModularRootPrograms") == 2048
+
+
+def test_classic_control_and_paper_queries_follow_their_import_closures():
+    dependencies = {
+        "Base": [],
+        "SEATonelliHalvingWork": ["Base"],
+        "SEAClassicBranchLayout": ["Base"],
+        "Control": ["SEATonelliHalvingWork", "SEAClassicBranchLayout"],
+        "SEAClassicExceptionalAlgebra": ["Base"],
+        "PaperControl": ["Control", "SEAClassicExceptionalAlgebra"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["ModularRootPrograms"] == ["SEATonelliHalvingWork"]
+    assert groups["ClassicControlPrograms"] == ["SEAClassicBranchLayout", "Control"]
+    assert groups["ClassicPaperPrograms"] == [
+        "SEAClassicExceptionalAlgebra",
+        "PaperControl",
+    ]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("ClassicControlPrograms") == 2048
+    assert mathematics_query_cap("ClassicPaperPrograms") == 2048

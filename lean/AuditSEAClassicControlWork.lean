@@ -1,0 +1,13 @@
+import SEAClassicControlWork
+
+#print axioms Cryptopals.SEAClassicControlWork.regular_return_bounded
+#print axioms Cryptopals.SEAClassicControlWork.signs_return_bounded
+#print axioms Cryptopals.SEAClassicControlWork.regular_bounded
+#print axioms Cryptopals.SEAClassicControlWork.after_root_bounded
+#print axioms Cryptopals.SEAClassicControlWork.after_optional_bounded
+#print axioms Cryptopals.SEAClassicControlWork.call_root_bounded
+#print axioms Cryptopals.SEAClassicControlWork.after_raw_bounded
+#print axioms Cryptopals.SEAClassicControlWork.exceptional_bounded
+#print axioms Cryptopals.SEAClassicControlWork.guard_cost
+#print axioms Cryptopals.SEAClassicControlWork.complete_bounded
+#print axioms Cryptopals.SEAClassicControlWork.common_prefix_work_retained

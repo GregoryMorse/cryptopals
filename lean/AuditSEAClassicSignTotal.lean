@@ -1,0 +1,6 @@
+import SEAClassicSignTotal
+
+#print axioms Cryptopals.SEAClassicSignTotal.primitive_total
+#print axioms Cryptopals.SEAClassicSignTotal.source_sign_operations
+#print axioms Cryptopals.SEAClassicSignTotal.signs_total
+#print axioms Cryptopals.SEAClassicSignTotal.after_root_total

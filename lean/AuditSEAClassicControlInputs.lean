@@ -1,0 +1,6 @@
+import SEAClassicControlInputs
+
+#print axioms Cryptopals.SEAClassicControlInputs.returned_metadata
+#print axioms Cryptopals.SEAClassicControlInputs.returned_complete_bounded
+#print axioms Cryptopals.SEAClassicControlInputs.budget_coefficient_irrelevance
+#print axioms Cryptopals.SEAClassicControlInputs.returned_original_shape_budget

@@ -1,0 +1,8 @@
+import SEAClassicControlResults
+
+#print axioms Cryptopals.SEAClassicControlResults.unit_returned
+#print axioms Cryptopals.SEAClassicControlResults.regular_result
+#print axioms Cryptopals.SEAClassicControlResults.after_root_result
+#print axioms Cryptopals.SEAClassicControlResults.exceptional_result
+#print axioms Cryptopals.SEAClassicControlResults.whole_branch
+#print axioms Cryptopals.SEAClassicControlResults.returned_ordered_unique_pair

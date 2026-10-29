@@ -1,0 +1,13 @@
+import SEAClassicExceptionalAlgebra
+
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.fourth_scale
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.root_argument_exact
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.root_relation
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.discriminant_core
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.target_discriminant
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.target_nonsingular
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.target_j
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.root_signs_complete
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.weighted_signs_complete
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.signs_collide_iff
+#print axioms Cryptopals.SEAClassicExceptionalAlgebra.normalized_fourth_to_paper

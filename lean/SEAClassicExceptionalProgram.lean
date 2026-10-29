@@ -12,6 +12,8 @@ namespace Cryptopals.SEAClassicExceptionalProgram
 
 open SEAHeightProgram SEAHeightProgramSemantics SEAClassicFieldProgram
 
+attribute [local irreducible] evaluate
+
 variable {F : Type} [Field F]
 
 structure Data (F : Type) where
@@ -139,12 +141,209 @@ theorem compute_exact (partials : F → F → Nat → Nat → F) (csharp : Bool)
       | 69 => ((targetJ-(1728:F))*deltaL)
       | _ => 0
     have certificate : SEAHeightProgramCertificate.Certificate (operation partials) values (SEAClassicTargetProgram.pythonPrepareCode ell s++SEAClassicTargetProgram.pythonExceptionalCode ell s) 3 := by
-      simp only [SEAHeightProgramCertificate.Certificate,SEAClassicTargetProgram.pythonPrepareCode,SEAClassicTargetProgram.pythonExceptionalCode,List.cons_append,List.nil_append,
-        values,operation,Nat.reduceAdd,Nat.reduceLT,Int.cast_ofNat,
-        Int.cast_natCast,Int.cast_neg,Nat.cast_ofNat,squareForm,cubeForm,
-        coefficientSquare,neg_mul,v_four,v_six,v_delta,
-        v_j,v_dg,v_deltaL,v_jDot,v_differenceDot,
-        v_fourth,v_targetJ,and_self,true_and]
+      dsimp only [SEAClassicTargetProgram.pythonPrepareCode,SEAClassicTargetProgram.pythonExceptionalCode,List.cons_append,List.nil_append]
+      refine ⟨by change 0<3; decide,by change 0<3; decide,?_,?_⟩
+      · change (-a)=(-a)
+        first | rfl | ring
+      refine ⟨by change 0<4; decide,by change 0<4; decide,?_,?_⟩
+      · change ((3:Int):F)=(3:F)
+        first | rfl | norm_num
+      refine ⟨by change 4<5; decide,by change 0<5; decide,?_,?_⟩
+      · change ((3:F))⁻¹=((3:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 3<6; decide,by change 5<6; decide,?_,?_⟩
+      · change ((-a)*((3:F))⁻¹)=four
+        first | rfl | exact v_four | convert v_four using 1 <;> ring
+      refine ⟨by change 6<7; decide,by change 0<7; decide,?_,?_⟩
+      · change four=four
+        first | rfl | exact v_four | convert v_four using 1 <;> ring
+      refine ⟨by change 1<8; decide,by change 0<8; decide,?_,?_⟩
+      · change (-b)=(-b)
+        first | rfl | ring
+      refine ⟨by change 0<9; decide,by change 0<9; decide,?_,?_⟩
+      · change ((2:Int):F)=(2:F)
+        first | rfl | norm_num
+      refine ⟨by change 9<10; decide,by change 0<10; decide,?_,?_⟩
+      · change ((2:F))⁻¹=((2:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 8<11; decide,by change 10<11; decide,?_,?_⟩
+      · change ((-b)*((2:F))⁻¹)=six
+        first | rfl | exact v_six | convert v_six using 1 <;> ring
+      refine ⟨by change 11<12; decide,by change 0<12; decide,?_,?_⟩
+      · change six=six
+        first | rfl | exact v_six | convert v_six using 1 <;> ring
+      refine ⟨by change 7<13; decide,by change 0<13; decide,?_,?_⟩
+      · change (four)^(3)=(four)^(3)
+        first | rfl | ring
+      refine ⟨by change 12<14; decide,by change 0<14; decide,?_,?_⟩
+      · change (six)^(2)=(six)^(2)
+        first | rfl | ring
+      refine ⟨by change 13<15; decide,by change 14<15; decide,?_,?_⟩
+      · change ((four)^(3)-(six)^(2))=((four)^(3)-(six)^(2))
+        first | rfl | ring
+      refine ⟨by change 0<16; decide,by change 0<16; decide,?_,?_⟩
+      · change ((1728:Int):F)=(1728:F)
+        first | rfl | norm_num
+      refine ⟨by change 16<17; decide,by change 0<17; decide,?_,?_⟩
+      · change ((1728:F))⁻¹=((1728:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 15<18; decide,by change 17<18; decide,?_,?_⟩
+      · change (((four)^(3)-(six)^(2))*((1728:F))⁻¹)=delta
+        first | rfl | exact v_delta | convert v_delta using 1 <;> ring
+      refine ⟨by change 18<19; decide,by change 0<19; decide,?_,?_⟩
+      · change delta=delta
+        first | rfl | exact v_delta | convert v_delta using 1 <;> ring
+      refine ⟨by change 7<20; decide,by change 0<20; decide,?_,?_⟩
+      · change (four)^(3)=(four)^(3)
+        first | rfl | ring
+      refine ⟨by change 19<21; decide,by change 0<21; decide,?_,?_⟩
+      · change (delta)⁻¹=(delta)⁻¹
+        first | rfl | ring
+      refine ⟨by change 20<22; decide,by change 21<22; decide,?_,?_⟩
+      · change ((four)^(3)*(delta)⁻¹)=j
+        first | rfl | exact v_j | convert v_j using 1 <;> ring
+      refine ⟨by change 22<23; decide,by change 0<23; decide,?_,?_⟩
+      · change j=j
+        first | rfl | exact v_j | convert v_j using 1 <;> ring
+      refine ⟨by change 2<24; decide,by change 23<24; decide,?_,?_⟩
+      · change (partials g j 1 0)=(partials g j 1 0)
+        first | rfl | ring
+      refine ⟨by change 2<25; decide,by change 23<25; decide,?_,?_⟩
+      · change (partials g j 0 1)=(partials g j 0 1)
+        first | rfl | ring
+      refine ⟨by change 2<26; decide,by change 23<26; decide,?_,?_⟩
+      · change (partials g j 1 1)=(partials g j 1 1)
+        first | rfl | ring
+      refine ⟨by change 2<27; decide,by change 24<27; decide,?_,?_⟩
+      · change (g*(partials g j 1 0))=dg
+        first | rfl | exact v_dg | convert v_dg using 1 <;> ring
+      refine ⟨by change 27<28; decide,by change 0<28; decide,?_,?_⟩
+      · change dg=dg
+        first | rfl | exact v_dg | convert v_dg using 1 <;> ring
+      refine ⟨by change 23<29; decide,by change 25<29; decide,?_,?_⟩
+      · change (j*(partials g j 0 1))=(j*(partials g j 0 1))
+        first | rfl | ring
+      refine ⟨by change 29<30; decide,by change 0<30; decide,?_,?_⟩
+      · change (j*(partials g j 0 1))=(j*(partials g j 0 1))
+        first | rfl | ring
+      refine ⟨by change 2<31; decide,by change 0<31; decide,?_,?_⟩
+      · change (g)^(12/s)=(g)^(12/s)
+        first | rfl | ring
+      refine ⟨by change 19<32; decide,by change 31<32; decide,?_,?_⟩
+      · change (delta*(g)^(12/s))=(delta*(g)^(12/s))
+        first | rfl | ring
+      refine ⟨by change 0<33; decide,by change 0<33; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 33<34; decide,by change 0<34; decide,?_,?_⟩
+      · change ((ell:F))^(12)=((ell:F))^(12)
+        first | rfl | ring
+      refine ⟨by change 34<35; decide,by change 0<35; decide,?_,?_⟩
+      · change (((ell:F))^(12))⁻¹=(((ell:F))^(12))⁻¹
+        first | rfl | ring
+      refine ⟨by change 32<36; decide,by change 35<36; decide,?_,?_⟩
+      · change ((delta*(g)^(12/s))*(((ell:F))^(12))⁻¹)=deltaL
+        first | rfl | exact v_deltaL | convert v_deltaL using 1 <;> ring
+      refine ⟨by change 36<37; decide,by change 0<37; decide,?_,?_⟩
+      · change deltaL=deltaL
+        first | rfl | exact v_deltaL | convert v_deltaL using 1 <;> ring
+      refine ⟨by change 7<38; decide,by change 0<38; decide,?_,?_⟩
+      · change (-four)=(-four)
+        first | rfl | ring
+      refine ⟨by change 38<39; decide,by change 7<39; decide,?_,?_⟩
+      · change ((-four)*four)=(-(four)^(2))
+        first | rfl | ring
+      refine ⟨by change 39<40; decide,by change 12<40; decide,?_,?_⟩
+      · change ((-(four)^(2))*six)=((-(four)^(2))*six)
+        first | rfl | ring
+      refine ⟨by change 19<41; decide,by change 0<41; decide,?_,?_⟩
+      · change (delta)⁻¹=(delta)⁻¹
+        first | rfl | ring
+      refine ⟨by change 40<42; decide,by change 41<42; decide,?_,?_⟩
+      · change (((-(four)^(2))*six)*(delta)⁻¹)=jDot
+        first | rfl | exact v_jDot | convert v_jDot using 1 <;> ring
+      refine ⟨by change 42<43; decide,by change 0<43; decide,?_,?_⟩
+      · change jDot=jDot
+        first | rfl | exact v_jDot | convert v_jDot using 1 <;> ring
+      refine ⟨by change 0<44; decide,by change 0<44; decide,?_,?_⟩
+      · change ((12:Int):F)=(12:F)
+        first | rfl | norm_num
+      refine ⟨by change 2<45; decide,by change 23<45; decide,?_,?_⟩
+      · change (partials g j 0 2)=(partials g j 0 2)
+        first | rfl | ring
+      refine ⟨by change 44<46; decide,by change 45<46; decide,?_,?_⟩
+      · change ((12:F)*(partials g j 0 2))=((12:F)*(partials g j 0 2))
+        first | rfl | ring
+      refine ⟨by change 43<47; decide,by change 0<47; decide,?_,?_⟩
+      · change (jDot)^(2)=(jDot)^(2)
+        first | rfl | ring
+      refine ⟨by change 46<48; decide,by change 47<48; decide,?_,?_⟩
+      · change (((12:F)*(partials g j 0 2))*(jDot)^(2))=(((12:F)*(partials g j 0 2))*(jDot)^(2))
+        first | rfl | ring
+      refine ⟨by change 0<49; decide,by change 0<49; decide,?_,?_⟩
+      · change (((s : Int):Int):F)=(s:F)
+        first | rfl | norm_num
+      refine ⟨by change 49<50; decide,by change 28<50; decide,?_,?_⟩
+      · change ((s:F)*dg)=((s:F)*dg)
+        first | rfl | ring
+      refine ⟨by change 50<51; decide,by change 0<51; decide,?_,?_⟩
+      · change (((s:F)*dg))⁻¹=(((s:F)*dg))⁻¹
+        first | rfl | ring
+      refine ⟨by change 48<52; decide,by change 51<52; decide,?_,?_⟩
+      · change ((((12:F)*(partials g j 0 2))*(jDot)^(2))*(((s:F)*dg))⁻¹)=differenceDot
+        first | rfl | exact v_differenceDot | convert v_differenceDot using 1 <;> ring
+      refine ⟨by change 52<53; decide,by change 0<53; decide,?_,?_⟩
+      · change differenceDot=differenceDot
+        first | rfl | exact v_differenceDot | convert v_differenceDot using 1 <;> ring
+      refine ⟨by change 0<54; decide,by change 0<54; decide,?_,?_⟩
+      · change ((12:Int):F)=(12:F)
+        first | rfl | norm_num
+      refine ⟨by change 54<55; decide,by change 53<55; decide,?_,?_⟩
+      · change ((12:F)*differenceDot)=((12:F)*differenceDot)
+        first | rfl | ring
+      refine ⟨by change 7<56; decide,by change 55<56; decide,?_,?_⟩
+      · change (four+((12:F)*differenceDot))=(four+((12:F)*differenceDot))
+        first | rfl | ring
+      refine ⟨by change 0<57; decide,by change 0<57; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 0<58; decide,by change 0<58; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 57<59; decide,by change 58<59; decide,?_,?_⟩
+      · change ((ell:F)*(ell:F))=((ell:F))^(2)
+        first | rfl | ring
+      refine ⟨by change 59<60; decide,by change 0<60; decide,?_,?_⟩
+      · change (((ell:F))^(2))⁻¹=(((ell:F))^(2))⁻¹
+        first | rfl | ring
+      refine ⟨by change 56<61; decide,by change 60<61; decide,?_,?_⟩
+      · change ((four+((12:F)*differenceDot))*(((ell:F))^(2))⁻¹)=fourth
+        first | rfl | exact v_fourth | convert v_fourth using 1 <;> ring
+      refine ⟨by change 61<62; decide,by change 0<62; decide,?_,?_⟩
+      · change fourth=fourth
+        first | rfl | exact v_fourth | convert v_fourth using 1 <;> ring
+      refine ⟨by change 62<63; decide,by change 0<63; decide,?_,?_⟩
+      · change (fourth)^(3)=(fourth)^(3)
+        first | rfl | ring
+      refine ⟨by change 37<64; decide,by change 0<64; decide,?_,?_⟩
+      · change (deltaL)⁻¹=(deltaL)⁻¹
+        first | rfl | ring
+      refine ⟨by change 63<65; decide,by change 64<65; decide,?_,?_⟩
+      · change ((fourth)^(3)*(deltaL)⁻¹)=targetJ
+        first | rfl | exact v_targetJ | convert v_targetJ using 1 <;> ring
+      refine ⟨by change 65<66; decide,by change 0<66; decide,?_,?_⟩
+      · change targetJ=targetJ
+        first | rfl | exact v_targetJ | convert v_targetJ using 1 <;> ring
+      refine ⟨by change 0<67; decide,by change 0<67; decide,?_,?_⟩
+      · change ((1728:Int):F)=(1728:F)
+        first | rfl | norm_num
+      refine ⟨by change 66<68; decide,by change 67<68; decide,?_,?_⟩
+      · change (targetJ-(1728:F))=(targetJ-(1728:F))
+        first | rfl | ring
+      refine ⟨by change 68<69; decide,by change 37<69; decide,?_,?_⟩
+      · change ((targetJ-(1728:F))*deltaL)=((targetJ-(1728:F))*deltaL)
+        first | rfl | ring
+      trivial
     have meaning := SEAHeightProgramCertificate.evaluate_agrees (operation partials) values (SEAClassicTargetProgram.pythonPrepareCode ell s++SEAClassicTargetProgram.pythonExceptionalCode ell s) 3 certificate
       (initial a b g) (by intro i bound; interval_cases i <;> rfl)
     simp only [compute,project,fourthRegister,deltaRegister,jRegister,SEAClassicBranchLayout.rootRegister,
@@ -234,12 +433,218 @@ theorem compute_exact (partials : F → F → Nat → Nat → F) (csharp : Bool)
       | 72 => ((targetJ-(1728:F))*deltaL)
       | _ => 0
     have certificate : SEAHeightProgramCertificate.Certificate (operation partials) values (SEAClassicTargetProgram.csharpPrepareCode ell s++SEAClassicTargetProgram.csharpExceptionalCode ell s) 3 := by
-      simp only [SEAHeightProgramCertificate.Certificate,SEAClassicTargetProgram.csharpPrepareCode,SEAClassicTargetProgram.csharpExceptionalCode,List.cons_append,List.nil_append,
-        values,operation,Nat.reduceAdd,Nat.reduceLT,Int.cast_ofNat,
-        Int.cast_natCast,Int.cast_neg,Nat.cast_ofNat,squareForm,cubeForm,
-        coefficientSquare,neg_mul,v_four,v_six,v_delta,
-        v_j,v_dg,v_deltaL,v_jDot,v_differenceDot,
-        v_fourth,v_targetJ,and_self,true_and]
+      dsimp only [SEAClassicTargetProgram.csharpPrepareCode,SEAClassicTargetProgram.csharpExceptionalCode,List.cons_append,List.nil_append]
+      refine ⟨by change 0<3; decide,by change 0<3; decide,?_,?_⟩
+      · change (-a)=(-a)
+        first | rfl | ring
+      refine ⟨by change 0<4; decide,by change 0<4; decide,?_,?_⟩
+      · change ((3:Int):F)=(3:F)
+        first | rfl | norm_num
+      refine ⟨by change 4<5; decide,by change 0<5; decide,?_,?_⟩
+      · change ((3:F))⁻¹=((3:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 3<6; decide,by change 5<6; decide,?_,?_⟩
+      · change ((-a)*((3:F))⁻¹)=four
+        first | rfl | exact v_four | convert v_four using 1 <;> ring
+      refine ⟨by change 6<7; decide,by change 0<7; decide,?_,?_⟩
+      · change four=four
+        first | rfl | exact v_four | convert v_four using 1 <;> ring
+      refine ⟨by change 1<8; decide,by change 0<8; decide,?_,?_⟩
+      · change (-b)=(-b)
+        first | rfl | ring
+      refine ⟨by change 0<9; decide,by change 0<9; decide,?_,?_⟩
+      · change ((2:Int):F)=(2:F)
+        first | rfl | norm_num
+      refine ⟨by change 9<10; decide,by change 0<10; decide,?_,?_⟩
+      · change ((2:F))⁻¹=((2:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 8<11; decide,by change 10<11; decide,?_,?_⟩
+      · change ((-b)*((2:F))⁻¹)=six
+        first | rfl | exact v_six | convert v_six using 1 <;> ring
+      refine ⟨by change 11<12; decide,by change 0<12; decide,?_,?_⟩
+      · change six=six
+        first | rfl | exact v_six | convert v_six using 1 <;> ring
+      refine ⟨by change 7<13; decide,by change 7<13; decide,?_,?_⟩
+      · change (four*four)=(four)^(2)
+        first | rfl | ring
+      refine ⟨by change 13<14; decide,by change 7<14; decide,?_,?_⟩
+      · change ((four)^(2)*four)=(four)^(3)
+        first | rfl | ring
+      refine ⟨by change 12<15; decide,by change 12<15; decide,?_,?_⟩
+      · change (six*six)=(six)^(2)
+        first | rfl | ring
+      refine ⟨by change 14<16; decide,by change 15<16; decide,?_,?_⟩
+      · change ((four)^(3)-(six)^(2))=((four)^(3)-(six)^(2))
+        first | rfl | ring
+      refine ⟨by change 0<17; decide,by change 0<17; decide,?_,?_⟩
+      · change ((1728:Int):F)=(1728:F)
+        first | rfl | norm_num
+      refine ⟨by change 17<18; decide,by change 0<18; decide,?_,?_⟩
+      · change ((1728:F))⁻¹=((1728:F))⁻¹
+        first | rfl | ring
+      refine ⟨by change 16<19; decide,by change 18<19; decide,?_,?_⟩
+      · change (((four)^(3)-(six)^(2))*((1728:F))⁻¹)=delta
+        first | rfl | exact v_delta | convert v_delta using 1 <;> ring
+      refine ⟨by change 19<20; decide,by change 0<20; decide,?_,?_⟩
+      · change delta=delta
+        first | rfl | exact v_delta | convert v_delta using 1 <;> ring
+      refine ⟨by change 7<21; decide,by change 7<21; decide,?_,?_⟩
+      · change (four*four)=(four)^(2)
+        first | rfl | ring
+      refine ⟨by change 21<22; decide,by change 7<22; decide,?_,?_⟩
+      · change ((four)^(2)*four)=(four)^(3)
+        first | rfl | ring
+      refine ⟨by change 20<23; decide,by change 0<23; decide,?_,?_⟩
+      · change (delta)⁻¹=(delta)⁻¹
+        first | rfl | ring
+      refine ⟨by change 22<24; decide,by change 23<24; decide,?_,?_⟩
+      · change ((four)^(3)*(delta)⁻¹)=j
+        first | rfl | exact v_j | convert v_j using 1 <;> ring
+      refine ⟨by change 24<25; decide,by change 0<25; decide,?_,?_⟩
+      · change j=j
+        first | rfl | exact v_j | convert v_j using 1 <;> ring
+      refine ⟨by change 2<26; decide,by change 25<26; decide,?_,?_⟩
+      · change (partials g j 1 0)=(partials g j 1 0)
+        first | rfl | ring
+      refine ⟨by change 2<27; decide,by change 25<27; decide,?_,?_⟩
+      · change (partials g j 0 1)=(partials g j 0 1)
+        first | rfl | ring
+      refine ⟨by change 2<28; decide,by change 25<28; decide,?_,?_⟩
+      · change (partials g j 1 1)=(partials g j 1 1)
+        first | rfl | ring
+      refine ⟨by change 2<29; decide,by change 26<29; decide,?_,?_⟩
+      · change (g*(partials g j 1 0))=dg
+        first | rfl | exact v_dg | convert v_dg using 1 <;> ring
+      refine ⟨by change 29<30; decide,by change 0<30; decide,?_,?_⟩
+      · change dg=dg
+        first | rfl | exact v_dg | convert v_dg using 1 <;> ring
+      refine ⟨by change 25<31; decide,by change 27<31; decide,?_,?_⟩
+      · change (j*(partials g j 0 1))=(j*(partials g j 0 1))
+        first | rfl | ring
+      refine ⟨by change 31<32; decide,by change 0<32; decide,?_,?_⟩
+      · change (j*(partials g j 0 1))=(j*(partials g j 0 1))
+        first | rfl | ring
+      refine ⟨by change 2<33; decide,by change 0<33; decide,?_,?_⟩
+      · change (g)^(12/s)=(g)^(12/s)
+        first | rfl | ring
+      refine ⟨by change 20<34; decide,by change 33<34; decide,?_,?_⟩
+      · change (delta*(g)^(12/s))=(delta*(g)^(12/s))
+        first | rfl | ring
+      refine ⟨by change 0<35; decide,by change 0<35; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 35<36; decide,by change 0<36; decide,?_,?_⟩
+      · change ((ell:F))^(12)=((ell:F))^(12)
+        first | rfl | ring
+      refine ⟨by change 36<37; decide,by change 0<37; decide,?_,?_⟩
+      · change (((ell:F))^(12))⁻¹=(((ell:F))^(12))⁻¹
+        first | rfl | ring
+      refine ⟨by change 34<38; decide,by change 37<38; decide,?_,?_⟩
+      · change ((delta*(g)^(12/s))*(((ell:F))^(12))⁻¹)=deltaL
+        first | rfl | exact v_deltaL | convert v_deltaL using 1 <;> ring
+      refine ⟨by change 38<39; decide,by change 0<39; decide,?_,?_⟩
+      · change deltaL=deltaL
+        first | rfl | exact v_deltaL | convert v_deltaL using 1 <;> ring
+      refine ⟨by change 7<40; decide,by change 0<40; decide,?_,?_⟩
+      · change (-four)=(-four)
+        first | rfl | ring
+      refine ⟨by change 40<41; decide,by change 7<41; decide,?_,?_⟩
+      · change ((-four)*four)=(-(four)^(2))
+        first | rfl | ring
+      refine ⟨by change 41<42; decide,by change 12<42; decide,?_,?_⟩
+      · change ((-(four)^(2))*six)=((-(four)^(2))*six)
+        first | rfl | ring
+      refine ⟨by change 20<43; decide,by change 0<43; decide,?_,?_⟩
+      · change (delta)⁻¹=(delta)⁻¹
+        first | rfl | ring
+      refine ⟨by change 42<44; decide,by change 43<44; decide,?_,?_⟩
+      · change (((-(four)^(2))*six)*(delta)⁻¹)=jDot
+        first | rfl | exact v_jDot | convert v_jDot using 1 <;> ring
+      refine ⟨by change 44<45; decide,by change 0<45; decide,?_,?_⟩
+      · change jDot=jDot
+        first | rfl | exact v_jDot | convert v_jDot using 1 <;> ring
+      refine ⟨by change 0<46; decide,by change 0<46; decide,?_,?_⟩
+      · change ((12:Int):F)=(12:F)
+        first | rfl | norm_num
+      refine ⟨by change 2<47; decide,by change 25<47; decide,?_,?_⟩
+      · change (partials g j 0 2)=(partials g j 0 2)
+        first | rfl | ring
+      refine ⟨by change 46<48; decide,by change 47<48; decide,?_,?_⟩
+      · change ((12:F)*(partials g j 0 2))=((12:F)*(partials g j 0 2))
+        first | rfl | ring
+      refine ⟨by change 48<49; decide,by change 45<49; decide,?_,?_⟩
+      · change (((12:F)*(partials g j 0 2))*jDot)=(((12:F)*(partials g j 0 2))*jDot)
+        first | rfl | ring
+      refine ⟨by change 49<50; decide,by change 45<50; decide,?_,?_⟩
+      · change ((((12:F)*(partials g j 0 2))*jDot)*jDot)=(((12:F)*(partials g j 0 2))*(jDot)^(2))
+        first | rfl | ring
+      refine ⟨by change 0<51; decide,by change 0<51; decide,?_,?_⟩
+      · change (((s : Int):Int):F)=(s:F)
+        first | rfl | norm_num
+      refine ⟨by change 51<52; decide,by change 30<52; decide,?_,?_⟩
+      · change ((s:F)*dg)=((s:F)*dg)
+        first | rfl | ring
+      refine ⟨by change 52<53; decide,by change 0<53; decide,?_,?_⟩
+      · change (((s:F)*dg))⁻¹=(((s:F)*dg))⁻¹
+        first | rfl | ring
+      refine ⟨by change 50<54; decide,by change 53<54; decide,?_,?_⟩
+      · change ((((12:F)*(partials g j 0 2))*(jDot)^(2))*(((s:F)*dg))⁻¹)=differenceDot
+        first | rfl | exact v_differenceDot | convert v_differenceDot using 1 <;> ring
+      refine ⟨by change 54<55; decide,by change 0<55; decide,?_,?_⟩
+      · change differenceDot=differenceDot
+        first | rfl | exact v_differenceDot | convert v_differenceDot using 1 <;> ring
+      refine ⟨by change 0<56; decide,by change 0<56; decide,?_,?_⟩
+      · change ((12:Int):F)=(12:F)
+        first | rfl | norm_num
+      refine ⟨by change 56<57; decide,by change 55<57; decide,?_,?_⟩
+      · change ((12:F)*differenceDot)=((12:F)*differenceDot)
+        first | rfl | ring
+      refine ⟨by change 7<58; decide,by change 57<58; decide,?_,?_⟩
+      · change (four+((12:F)*differenceDot))=(four+((12:F)*differenceDot))
+        first | rfl | ring
+      refine ⟨by change 0<59; decide,by change 0<59; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 0<60; decide,by change 0<60; decide,?_,?_⟩
+      · change (((ell : Int):Int):F)=(ell:F)
+        first | rfl | norm_num
+      refine ⟨by change 59<61; decide,by change 60<61; decide,?_,?_⟩
+      · change ((ell:F)*(ell:F))=((ell:F))^(2)
+        first | rfl | ring
+      refine ⟨by change 61<62; decide,by change 0<62; decide,?_,?_⟩
+      · change (((ell:F))^(2))⁻¹=(((ell:F))^(2))⁻¹
+        first | rfl | ring
+      refine ⟨by change 58<63; decide,by change 62<63; decide,?_,?_⟩
+      · change ((four+((12:F)*differenceDot))*(((ell:F))^(2))⁻¹)=fourth
+        first | rfl | exact v_fourth | convert v_fourth using 1 <;> ring
+      refine ⟨by change 63<64; decide,by change 0<64; decide,?_,?_⟩
+      · change fourth=fourth
+        first | rfl | exact v_fourth | convert v_fourth using 1 <;> ring
+      refine ⟨by change 64<65; decide,by change 64<65; decide,?_,?_⟩
+      · change (fourth*fourth)=(fourth)^(2)
+        first | rfl | ring
+      refine ⟨by change 65<66; decide,by change 64<66; decide,?_,?_⟩
+      · change ((fourth)^(2)*fourth)=(fourth)^(3)
+        first | rfl | ring
+      refine ⟨by change 39<67; decide,by change 0<67; decide,?_,?_⟩
+      · change (deltaL)⁻¹=(deltaL)⁻¹
+        first | rfl | ring
+      refine ⟨by change 66<68; decide,by change 67<68; decide,?_,?_⟩
+      · change ((fourth)^(3)*(deltaL)⁻¹)=targetJ
+        first | rfl | exact v_targetJ | convert v_targetJ using 1 <;> ring
+      refine ⟨by change 68<69; decide,by change 0<69; decide,?_,?_⟩
+      · change targetJ=targetJ
+        first | rfl | exact v_targetJ | convert v_targetJ using 1 <;> ring
+      refine ⟨by change 0<70; decide,by change 0<70; decide,?_,?_⟩
+      · change ((1728:Int):F)=(1728:F)
+        first | rfl | norm_num
+      refine ⟨by change 69<71; decide,by change 70<71; decide,?_,?_⟩
+      · change (targetJ-(1728:F))=(targetJ-(1728:F))
+        first | rfl | ring
+      refine ⟨by change 71<72; decide,by change 39<72; decide,?_,?_⟩
+      · change ((targetJ-(1728:F))*deltaL)=((targetJ-(1728:F))*deltaL)
+        first | rfl | ring
+      trivial
     have meaning := SEAHeightProgramCertificate.evaluate_agrees (operation partials) values (SEAClassicTargetProgram.csharpPrepareCode ell s++SEAClassicTargetProgram.csharpExceptionalCode ell s) 3 certificate
       (initial a b g) (by intro i bound; interval_cases i <;> rfl)
     simp only [compute,project,fourthRegister,deltaRegister,jRegister,SEAClassicBranchLayout.rootRegister,

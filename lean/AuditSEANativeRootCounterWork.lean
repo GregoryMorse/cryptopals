@@ -1,0 +1,9 @@
+import SEANativeRootCounterWork
+
+#print axioms Cryptopals.SEANativeRootCounterWork.length_value
+#print axioms Cryptopals.SEANativeRootCounterWork.complete_length_cost
+#print axioms Cryptopals.SEANativeRootCounterWork.complete_cost
+#print axioms Cryptopals.SEANativeRootCounterWork.returned_iff
+#print axioms Cryptopals.SEANativeRootCounterWork.rejected_iff
+#print axioms Cryptopals.SEANativeRootCounterWork.accepted_native_ranges
+#print axioms Cryptopals.SEANativeRootCounterWork.maximum_boundary
