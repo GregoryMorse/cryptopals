@@ -97,43 +97,65 @@ theorem after_root_bounded (q : Parameters) (positive : 0<q.p) (bounded : InputB
   exact bind_bounded _ _ _ _ _ _ _ stronger
     (fun after safe => signs_return_bounded q positive after safe.2)
 
-def exceptional (q : Parameters) [Fact (Nat.Prime q.p)] (ready : Environment) : Action (List (Target Int)) Unit :=
-  bind (branch q false ready) fun raw =>
-    bind (SEAClassicRootBoundary.counter q) fun limit =>
-      bind (SEAClassicRootBoundary.root q raw limit) fun result =>
-        pay 2 (match result with
-          | none => pure []
-          | some value => afterRoot q raw value)
+def afterOptionalRoot (q : Parameters) (raw : Environment) (result : Option Int) : Action (List (Target Int)) Unit :=
+  pay 2 (match result with
+    | none => pure []
+    | some value => afterRoot q raw value)
 
-def exceptionalBudget (q : Parameters) : Nat := branchBudget q false+
-  SEANativeRootCounterWork.budget q.p+SEAClassicRootBoundary.rootBudget q+afterRootBudget q+5
+def afterOptionalBudget (q : Parameters) : Nat := afterRootBudget q+2
+
+def callRoot (q : Parameters) [Fact (Nat.Prime q.p)] (raw : Environment) (limit : Nat) : Action (List (Target Int)) Unit :=
+  bind (SEAClassicRootBoundary.root q raw limit) (afterOptionalRoot q raw)
+
+def callRootBudget (q : Parameters) : Nat := SEAClassicRootBoundary.rootBudget q+afterOptionalBudget q+1
+
+def afterRaw (q : Parameters) [Fact (Nat.Prime q.p)] (raw : Environment) : Action (List (Target Int)) Unit :=
+  bind (SEAClassicRootBoundary.counter q) (callRoot q raw)
+
+def afterRawBudget (q : Parameters) : Nat := SEANativeRootCounterWork.budget q.p+callRootBudget q+1
+
+def exceptional (q : Parameters) [Fact (Nat.Prime q.p)] (ready : Environment) : Action (List (Target Int)) Unit :=
+  bind (branch q false ready) (afterRaw q)
+
+def exceptionalBudget (q : Parameters) : Nat := branchBudget q false+afterRawBudget q+1
+
+attribute [local irreducible] SEAClassicBranchFrames.prepareBudget SEAClassicBranchFrames.branchBudget
+  SEAClassicBranchFrames.signsBudget SEAClassicBranchFrames.readyHeights SEAClassicBranchFrames.branchHeights
+  SEAClassicBranchFrames.signsHeights SEAClassicRootBoundary.rootBudget SEANativeRootCounterWork.budget
+  signsReturnBudget afterRootBudget regularBudget
+
+theorem after_optional_bounded (q : Parameters) (positive : 0<q.p) (bounded : InputBounded q)
+    (raw : Environment) (valid : Within (branchHeights q false) raw) (result : Option Int)
+    (rootSafe : SEAClassicRootBoundary.RootBounded q.p result) :
+    Bounded (OutputsValid q.p) (fun _ => True) (afterOptionalBudget q) (afterOptionalRoot q raw result) := by
+  cases result with
+  | none =>
+    have empty : OutputsValid q.p [] := by intro target member; cases member
+    have paid := pay_bounded (OutputsValid q.p) (fun _ : Unit => True) 2 2 0 _
+      (pure_bounded _ (fun _ : Unit => True) ([] : List (Target Int)) empty) (Nat.le_refl _)
+    exact bounded_mono _ _ _ _ _ paid (by unfold afterOptionalBudget; omega)
+  | some value =>
+    exact pay_bounded _ _ 2 2 (afterRootBudget q) _
+      (after_root_bounded q positive bounded raw valid value (rootSafe value rfl)) (Nat.le_refl _)
+
+theorem call_root_bounded (q : Parameters) [Fact (Nat.Prime q.p)] (bounded : InputBounded q)
+    (raw : Environment) (valid : Within (branchHeights q false) raw) (limit : Nat) (exactLimit : limit=q.p.size) :
+    Bounded (OutputsValid q.p) (fun _ => True) (callRootBudget q) (callRoot q raw limit) :=
+  bind_bounded _ _ _ _ _ _ _ (SEAClassicRootBoundary.root_bounded q raw valid limit exactLimit)
+    (fun result rootSafe => after_optional_bounded q (Fact.out : Nat.Prime q.p).pos bounded raw valid result rootSafe)
+
+theorem after_raw_bounded (q : Parameters) [Fact (Nat.Prime q.p)] (bounded : InputBounded q)
+    (raw : Environment) (valid : Within (branchHeights q false) raw) :
+    Bounded (OutputsValid q.p) (fun _ => True) (afterRawBudget q) (afterRaw q raw) :=
+  bind_bounded _ _ _ _ _ _ _ (SEAClassicRootBoundary.counter_bounded q)
+    (fun limit exactLimit => call_root_bounded q bounded raw valid limit exactLimit)
 
 theorem exceptional_bounded (q : Parameters) [Fact (Nat.Prime q.p)] (bounded : InputBounded q)
     (ready : Environment) (valid : Within (readyHeights q) ready) :
     Bounded (OutputsValid q.p) (fun _ => True) (exceptionalBudget q) (exceptional q ready) := by
-  have positive := (Fact.out : Nat.Prime q.p).pos
-  have body := bind_bounded _ (OutputsValid q.p) (fun _ => True) (branchBudget q false)
-    (SEANativeRootCounterWork.budget q.p+SEAClassicRootBoundary.rootBudget q+afterRootBudget q+4)
-    (branch q false ready) _ (branch_bounded q positive bounded false ready valid)
-    (fun raw safe => bind_bounded _ (OutputsValid q.p) (fun _ => True) (SEANativeRootCounterWork.budget q.p)
-      (SEAClassicRootBoundary.rootBudget q+afterRootBudget q+3) (SEAClassicRootBoundary.counter q) _
-      (SEAClassicRootBoundary.counter_bounded q)
-      (fun limit exactLimit => bind_bounded _ (OutputsValid q.p) (fun _ => True) (SEAClassicRootBoundary.rootBudget q)
-        (afterRootBudget q+2) (SEAClassicRootBoundary.root q raw limit) _
-        (SEAClassicRootBoundary.root_bounded q raw safe limit exactLimit)
-        (fun result rootSafe => by
-          cases result with
-          | none =>
-            have empty : OutputsValid q.p [] := by intro target member; cases member
-            have paid := pay_bounded (OutputsValid q.p) (fun _ => True) 2 2 0 _
-              (pure_bounded _ _ ([] : List (Target Int)) empty) (Nat.le_refl _)
-            exact bounded_mono _ _ _ _ _ paid (by omega)
-          | some value =>
-            exact pay_bounded _ _ 2 2 (afterRootBudget q) _
-              (after_root_bounded q positive bounded raw safe value (rootSafe value rfl)) (Nat.le_refl _))))
-  apply bounded_mono _ _ _ _ _ body
-  unfold exceptionalBudget
-  omega
+  exact bind_bounded _ _ _ _ _ _ _
+    (branch_bounded q (Fact.out : Nat.Prime q.p).pos bounded false ready valid)
+    (fun raw safe => after_raw_bounded q bounded raw safe)
 
 def guardCost (q : Parameters) (ready : Environment) : Nat :=
   SchoofCrtStepWork.charge (ready (SEAClassicBranchLayout.djRegister q.csharp)) 0+3

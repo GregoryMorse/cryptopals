@@ -1,5 +1,8 @@
 # Mathematics-first work queue
 
+For the concise current execution order and the distinction between
+published and directly checked work, see [Remaining pure mathematics](PURE_MATH_NEXT.md).
+
 **A6d.2e.3b.2c.3b closes 68 bounded modular-root endpoints** across
 nine proof modules, all direct/registered source, audit and isolated
 ModularRootPrograms queries at **2048 MiB**. Complete original signed-input

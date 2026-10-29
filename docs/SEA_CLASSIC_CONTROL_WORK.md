@@ -10,11 +10,13 @@ manual two-value ordering/deduplication route. Nonsquare returns an empty
 list; arithmetic, bounded-search and checked-conversion failure remain
 distinct from that empty result.
 
-Eight support modules pass direct Lean checks at **2048 MiB**, without
-diagnostics: `SEAOrderedPairWork`, `SEAClassicBranchLayout`,
-`SEAHeightProgramPositions`, `SEAClassicBranchFrames`,
-`SEANativeRootCounterWork`, `SEAClassicTargetValues`,
-`SEAStateControlWork` and `SEAClassicRootBoundary`.
+Sixteen modules now pass direct Lean checks at **2048 MiB**, without
+diagnostics: **103 public endpoints**. They include the eight original
+support modules, complete control, exact returned-branch witnesses,
+post-root totality, accepted eta-input bounds, semantic append, exceptional
+field algebra and a generic finite register-certificate theorem. The direct
+receipts pin each source hash and confirm it stayed unchanged during its
+compiler run. These endpoints are not yet in the published combined audit.
 
 They establish exact source positions, original-input frame/budget
 composition, selected canonical ranges, manual ordered sign coverage,
@@ -23,14 +25,26 @@ bounded root-call interface. The generic position lemmas avoid expanding
 an entire arithmetic expression to establish one selected register's
 range. No successful execution transcript supplies a work bound.
 
-`SEAClassicControlWork` composes the complete control and its original-input
-budget. `SEAClassicFieldProgram` connects both literal regular schedules
-with the established paper proposal. Their validation is in progress.
-The first whole-expression simplifier attempt reached its heartbeat limit;
-that failed result is not counted as a proved endpoint.
+`SEAClassicControlWork` now proves complete once-only control and its
+original-input budget. `SEAClassicControlInputs` derives the matrix and
+coefficient bounds from accepted generator parameters. These costs retain
+arithmetic failure, root-search exhaustion, checked-counter rejection,
+nonsquare empty returns, both sign computations and ordering work.
 
-The remaining exits are complete control validation, source/paper formula
-composition including the exceptional branch, returned eta-input bounds,
-source-pinned host replay, registered builds and the combined axiom audit.
+`SEAClassicExceptionalAlgebra` proves the discriminant and j-invariant
+identities, root/sign completeness, sign coincidence and the connection
+to the existing normalized fourth-weight formula on its stated domain.
+The general identities include the special j-values; the normalized
+formula keeps its necessary nonzero hypotheses.
+
+`SEAClassicFieldProgram` is still being checked against both literal
+regular schedules. Whole-expression simplification timed out, and bulk
+register-certificate simplification exceeded 2048 MiB. Neither failed
+attempt is counted as proved. The replacement checks finite witness
+equations sequentially. The generic certificate theorem itself passes.
+
+The remaining exits are source/paper formula composition including the
+exceptional branch, source-pinned host replay, registered builds and the
+combined axiom audit.
 Later coefficient/kernel, signed-validation, whole Elkies, Atkin,
 controller/fallback, parameter and asymptotic work remains open.
