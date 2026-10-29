@@ -1,5 +1,31 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-29: complete quotient and tangent sparse partials
+
+**A6d.2e.3b.2b closes 67 whole sparse-partial endpoints** in nine
+modules, all direct/registered source and query checks at **2048 MiB**.
+Once-only stateful composition retains actual cache transitions and failed
+work. Every selected term pays both unreduced coefficient loops, both
+powers, the first product, subsequent coefficient embedding and immediate
+weighted accumulation. Original-input budgets include every host guard,
+empty/ragged matrices and excessive orders. Both actual partial instances
+are proved to return. The full mixed formal-derivative identity holds over
+every commutative ring; the quotient instance is interpreted in the entire
+quotient ring and the scalar tangent instance in dual numbers. Exact
+canonical host-result agreement needs no supplied successful transcript.
+Accepted eta-generator inputs derive all coefficient/dimension bounds.
+The native matrix passes **307 scenarios and 5,983 ordered calls per host**,
+including 946 selected monomials and 1,118 unreduced falling products.
+Actual values and Python reciprocal caches agree with compositional models
+and independent repeated differentiation followed by Horner evaluation.
+Replay is byte-stable. The combined audit retains all 7,531 preceding names
+and passes **7,598 exact endpoints**, standard axioms only, **3,029 local
+source/audit modules**, **3,036 main pins** and **76 current focused receipts**.
+See [the complete partial proof map](SEA_SPARSE_PARTIAL_WORK.md).
+Next **3b.2c** is the complete actual target programs. Parent target **3b**,
+Elkies and SEA costs remain open; all five coarse mathematics gates remain.
+
+
 ## 2026-10-28: complete generic quotient operations
 
 **A6d.2e.3b.2a closes 95 generic quotient-arithmetic endpoints** in ten

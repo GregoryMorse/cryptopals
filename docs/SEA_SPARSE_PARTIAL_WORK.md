@@ -1,16 +1,18 @@
 # Stateful quotient and tangent partials
 
-This is the in-progress mathematics boundary **A6d.2e.3b.2b**. The
-published combined audit remains **7,531 endpoints**. All nine new modules
-compile cleanly at **2048 MiB**, with **67 endpoints**. Registration and
-the combined freshness/axiom audit remain the publication gate.
+The mathematics boundary **A6d.2e.3b.2b** is closed in **67 endpoints**
+across nine modules. All new source/audit/query checks pass at **2048 MiB**.
+The combined freshness and axiom audit retains all preceding names and
+passes **7,598 exact endpoints**, standard axioms only, **3,029 local
+source/audit modules**, **3,036 main pins** and **76 current focused receipts**.
+See [the proof receipt](benchmarks/sea-sparse-partial-proofs.json).
 
-The next exit covers the complete generic sparse evaluator over the
+This boundary covers the complete generic sparse evaluator over the
 actual quotient operations and the regular route's scalar tangent pairs.
 It retains original nested indices, both unreduced falling-coefficient
 loops, actual power/product/embedding order, immediate accumulation,
 host-specific loop guards and every reciprocal-cache update. No division
-occurs in a partial; the whole evaluator must be proved to return.
+occurs in a partial; the complete evaluator is proved to return.
 
 | Module | Endpoints |
 | --- | ---: |
@@ -24,7 +26,7 @@ occurs in a partial; the whole evaluator must be proved to return.
 | [Whole tangent partial](../lean/SEATangentPartialWork.lean) | 8 |
 | [Generator-input bridge](../lean/SEASparsePartialInputs.lean) | 3 |
 
-The algebraic target is the iterated mixed formal derivative over any
+The algebraic result is the iterated mixed formal derivative over any
 commutative ring. The quotient instance is interpreted inside its entire
 quotient ring, preserving nilpotents. The tangent instance uses dual
 numbers in the original field. No irreducibility, squarefree or
@@ -64,8 +66,8 @@ It checks outer call order and values; it does not claim native timings or
 new inner-call instrumentation. Constructor cost is composed separately in
 the quotient's `from_input_closed` theorem.
 
-Publication requires all source compilations, actual Python/CSharp checks
-against independent references, registered builds, combined freshness and
-axiom checks, and refreshed proof receipts. Complete target construction
-**3b.2c** follows this boundary. Parent target, Elkies and SEA cost gates
+Registered builds, combined freshness/axiom checks, all 12 audit-configuration
+tests and owned lint/format checks pass. The native matrix is byte-stable
+on replay and is integrated into the full checker. Complete target
+construction **3b.2c** follows this boundary. Parent target, Elkies and SEA cost gates
 remain open.

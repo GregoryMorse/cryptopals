@@ -3,9 +3,9 @@
 This is the pure-mathematics continuation **A6d.2e.3b.2a** of
 [Elkies target construction](SEA_ELKIES_COST_WORK.md). This boundary is
 closed in **95 endpoints across ten modules**. The combined audit passes
-**7,531 exact endpoints**, standard axioms only, retaining every preceding
+**7,598 exact endpoints**, standard axioms only, retaining every preceding
 name. All new source/audit/query modules pass at **2048 MiB**. There are
-**3,011 local source/audit modules**, **3,018 main pins** and **75 current
+**3,029 local source/audit modules**, **3,036 main pins** and **76 current
 focused receipts**. See [the proof receipt](benchmarks/sea-quotient-arithmetic-proofs.json).
 The scalar-partial and scalar/tangent gates remain closed.
 
@@ -86,7 +86,8 @@ The matrix covers characteristics 2/101/257, selected degrees from 1 to
 128 with explicit 63/64 and 95/96/97 boundaries, dense and repeated-factor
 inputs, positive 502-bit and negative 1001-bit constants, zero exponents,
 nonunits and post-failure reuse. The full checker now invokes this matrix.
-Complete sparse tangent/quotient partials are next **3b.2b**. All classic,
-generic and regular target-program compositions then form **3b.2c**.
+Complete sparse tangent/quotient partials **3b.2b** are now closed in
+[67 endpoints](SEA_SPARSE_PARTIAL_WORK.md). All classic, generic and regular
+target-program compositions are next **3b.2c**.
 The whole target, Elkies and SEA gates remain open. This workstream makes
 no protocol or cryptographic-distribution claim.
