@@ -4,8 +4,8 @@ The raw scalar-stage boundary **A6d.2e.3b.2c.3a** is closed in **53
 endpoints across eight proof modules and one syntax support module**.
 Direct and registered builds, exact freshness/axiom checks, 16 configuration
 tests and owned lint checks pass. The combined audit preserves every
-preceding name and passes **7,781 endpoints**, standard axioms only, with
-**3,147 local source/audit modules**, **3,154 main pins** and **79 focused
+preceding name and passes **7,849 endpoints**, standard axioms only, with
+**3,165 local source/audit modules**, **3,172 main pins** and **80 focused
 receipts**. See [the proof receipt](benchmarks/sea-classic-scalar-proofs.json).
 The complete classic target gate 3b.2c.3 remains open.
 
@@ -15,7 +15,7 @@ The next exits are explicit:
    inverse/modular-power/partial prices, the actual source schedules,
    regular and exceptional scalar-stage composition, and source-pinned
    arithmetic validation. Preserve all unreduced operands and failed work.
-2. **3b.2c.3b: bounded modular square-root bit work.** Compose initial reduction,
+2. **Closed 3b.2c.3b: bounded modular square-root bit work.** Compose initial reduction,
    Euler testing, split-twos initialization, the bounded nonresidue scan,
    literal repeated-squaring search, every Tonelli–Shanks update, final
    verification and canonical-root selection. Include rejection and search
@@ -99,3 +99,30 @@ bit work. Then **3b.2c.3c** composes the whole classic branch/sign/control
 and paper-result route. Coefficient recurrences/kernel construction,
 validation/signed eigenvalues, the complete Elkies attempt, Atkin,
 controller/fallback and parameter/asymptotic gates remain open.
+
+**A6d.2e.3b.2c.3b closes 68 bounded modular-root endpoints** across
+nine proof modules, all direct/registered source, audit and isolated
+ModularRootPrograms queries at **2048 MiB**. Complete original signed-input
+prices include normalization, header/Euler/shortcut controls, repeated
+halving, every failed nonresidue test and exhaustion, literal squaring
+search, shifted exponents, manual powers, unreduced triple updates,
+decreasing outer composition, final verification and canonical selection.
+Cost does not assume a successful search or the algebraic Tonelli invariant.
+The invariant supplies the separate recovery result; integer/field bridges
+identify the actual manual powers, remainders, guards and update values.
+The domain is a prime modulus and a nonnegative supplied search limit at
+most its bit length, as used by the classic caller. Exhaustion is retained
+explicitly; there is no claim that this limited scan always finds a nonresidue.
+The byte-stable native replay passes **1,167 scenarios** per host: **358
+roots, 525 nonsquare rejections and 284 exhausted searches**, with **2,731
+ordered manual powers, 2,436 halvings, 663 nonresidue attempts, 1,040 search
+squares and 283 updates**. Both host work models fit the formal allowances.
+The largest sampled unreduced triple has 762 bits under a 256-bit modulus.
+The combined audit retains all 7,781 preceding names and passes **7,849
+exact endpoints**, standard axioms only, **3,165 local source/audit modules**,
+**3,172 main pins** and **80 current focused receipts**. All 17 configuration
+tests pass; existing dependency caps remain unchanged.
+See [the modular-root proof map](SEA_MODULAR_ROOT_WORK.md).
+Next **3b.2c.3c** is whole classic branch/sign/control and paper-result
+composition. Parent classic target/3b, full Elkies/SEA cost and all five
+coarse mathematical gates remain open. No protocol or distribution claim.

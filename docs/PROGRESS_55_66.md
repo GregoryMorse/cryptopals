@@ -1,5 +1,35 @@
 # Challenges 55–66 execution ledger
 
+## 2026-10-29: complete bounded modular-root mathematics
+
+**A6d.2e.3b.2c.3b closes 68 bounded modular-root endpoints** across
+nine proof modules, all direct/registered source, audit and isolated
+ModularRootPrograms queries at **2048 MiB**. Complete original signed-input
+prices include normalization, header/Euler/shortcut controls, repeated
+halving, every failed nonresidue test and exhaustion, literal squaring
+search, shifted exponents, manual powers, unreduced triple updates,
+decreasing outer composition, final verification and canonical selection.
+Cost does not assume a successful search or the algebraic Tonelli invariant.
+The invariant supplies the separate recovery result; integer/field bridges
+identify the actual manual powers, remainders, guards and update values.
+The domain is a prime modulus and a nonnegative supplied search limit at
+most its bit length, as used by the classic caller. Exhaustion is retained
+explicitly; there is no claim that this limited scan always finds a nonresidue.
+The byte-stable native replay passes **1,167 scenarios** per host: **358
+roots, 525 nonsquare rejections and 284 exhausted searches**, with **2,731
+ordered manual powers, 2,436 halvings, 663 nonresidue attempts, 1,040 search
+squares and 283 updates**. Both host work models fit the formal allowances.
+The largest sampled unreduced triple has 762 bits under a 256-bit modulus.
+The combined audit retains all 7,781 preceding names and passes **7,849
+exact endpoints**, standard axioms only, **3,165 local source/audit modules**,
+**3,172 main pins** and **80 current focused receipts**. All 17 configuration
+tests pass; existing dependency caps remain unchanged.
+See [the modular-root proof map](SEA_MODULAR_ROOT_WORK.md).
+Next **3b.2c.3c** is whole classic branch/sign/control and paper-result
+composition. Parent classic target/3b, full Elkies/SEA cost and all five
+coarse mathematical gates remain open. No protocol or distribution claim.
+
+
 ## 2026-10-29: classic raw scalar stages
 
 **A6d.2e.3b.2c.3a closes 53 classic raw-scalar endpoints** across

@@ -3,9 +3,9 @@
 This is the pure-mathematics continuation **A6d.2e.3b.2a** of
 [Elkies target construction](SEA_ELKIES_COST_WORK.md). This boundary is
 closed in **95 endpoints across ten modules**. The combined audit passes
-**7,781 exact endpoints**, standard axioms only, retaining every preceding
+**7,849 exact endpoints**, standard axioms only, retaining every preceding
 name. All new source/audit/query modules pass at **2048 MiB**. There are
-**3,147 local source/audit modules**, **3,154 main pins** and **79 current
+**3,165 local source/audit modules**, **3,172 main pins** and **80 current
 focused receipts**. See [the proof receipt](benchmarks/sea-quotient-arithmetic-proofs.json).
 The scalar-partial and scalar/tangent gates remain closed.
 

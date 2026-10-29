@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-10-29T10:06:11.748832+00:00",
+  "recordedAtUtc": "2026-10-29T11:23:12.706471+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -989,8 +989,8 @@
       "propext"
     ]
   },
-  "combinedMathematicalEndpoints": 7781,
-  "localDependencyModules": 3147,
+  "combinedMathematicalEndpoints": 7849,
+  "localDependencyModules": 3165,
   "sourceCheckpoint": "c41e5521",
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
   "axiomQueryBatches": [
@@ -2065,6 +2065,24 @@
       "memoryCapMiB": 2048,
       "exitCode": 0,
       "querySourceSha256": "c510ad710830d62a3fd75eee1ef7d1805ff63578f2d3b80aa73224f07a1c23a4"
+    },
+    {
+      "name": "ModularRootPrograms",
+      "modules": [
+        "SEATonelliHalvingWork",
+        "SEAModularRootPowerWork",
+        "SEATonelliSearchWork",
+        "SEATonelliNonresidueWork",
+        "SEATonelliUpdateWork",
+        "SEATonelliOuterWork",
+        "SEAModularRootEntryWork",
+        "SEAModularRootCorrespondence",
+        "SEATonelliIntegerBridgeWork"
+      ],
+      "theorems": 68,
+      "memoryCapMiB": 2048,
+      "exitCode": 0,
+      "querySourceSha256": "b9e7c80c5c4498bfc8aa1f6be0d66a6306214644169496a0e1fa2e23b9de2dad"
     }
   ],
   "sourceSha256": {
@@ -5044,10 +5062,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "79f0807bbf437a1a78455536ef04ea67cb85ed1a923f62b035226b943d9ec04a",
+    "lean/lakefile.toml": "9d2302f81a238927457c4783381a9951ea07ec4c8e1826b4e8ed19f20162981d",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "2117c0ed2e5214c901a9b49fd82f0b38a8ed15c3cf271778f8a5efcdf5cea0a6",
+    "scripts/check_mathematical_proofs.py": "53e57e9979ba36ee3de71e49088decc6c6a357e240918480366a41158c37b2be",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -5073,7 +5091,7 @@
     "scripts/check_sea_eta_newton_work.py": "2739993463b7ee6c7da678ae9cdac87be058b45c3d82b4debb2b20ccffe4e833",
     "scripts/check_sea_series_division.py": "d054266cfc264d0b34c6b40010fcea499b6a87f3e3ff77466a651ebfa1588054",
     "docs/benchmarks/sea-elkies-partial-checks.json": "229ae88ffa08572c591e8652e2faef6c0b295ef1d61c1051577fceab100f4f37",
-    "scripts/check.py": "a4d71006b295fbdee8e7173b818fd91dc597f8b6e533fa9ad36fb8b61daf4714",
+    "scripts/check.py": "76750b504ff80767299d2fb5329a9a6b2666a159161b5c49edd234e10f75acc6",
     "lean/SEAWorkResult.lean": "4cc37fa1b6dec6f6d55af4200b2c1bb6d66269d70e28194c138068e4252547f5",
     "lean/AuditSEAWorkResult.lean": "14df00a865f0846ef4996ad0b87208fdeea44ab6ef2fd62c19c74309bcf423fc",
     "lean/SEAFieldInverseWork.lean": "d3b3a822ec0c92c1af92d9200b50a69151feccfdd9b20de280fdb17df587a91d",
@@ -5244,7 +5262,25 @@
     "lean/SEAClassicTargetWork.lean": "583b86e3d92511c78e0948696b772e4d1af93655a78eadc79bafa9f11ae47f95",
     "lean/AuditSEAClassicTargetWork.lean": "990489f04863243089b53df9b93d0272145617b25369d34b74d98391bfa89e42",
     "lean/SEAClassicTargetInputs.lean": "52db0a62e42ed2ea09947b6591ed2b6afc003cc2a06e42a8c238f9198f42a96d",
-    "lean/AuditSEAClassicTargetInputs.lean": "27bd55e0bbff2bcdbaa5d6f874319dc558763ffe572d939ff7b090d04cfff99d"
+    "lean/AuditSEAClassicTargetInputs.lean": "27bd55e0bbff2bcdbaa5d6f874319dc558763ffe572d939ff7b090d04cfff99d",
+    "lean/SEATonelliHalvingWork.lean": "2fccbfc445b22788b0582fd5a69546939debb8ab16c76c0303d73c1a38126d17",
+    "lean/AuditSEATonelliHalvingWork.lean": "618388b67f6dc71fb94e27c032b7e6018291b50b4f21ca24fd63c47f7573a837",
+    "lean/SEAModularRootPowerWork.lean": "9490fcb08eb54bafa5dddc8990ce2a553f2eb63d31b3f9a437a5f1c5e8b62dfa",
+    "lean/AuditSEAModularRootPowerWork.lean": "d2bd74d18c6aa9f6cb5f3805c09ec2c98e935ec9eac1678548b83a68296fc608",
+    "lean/SEATonelliSearchWork.lean": "b7a602280c610559921834075e8df7fcdecb45cf80db56c4a86a441cb8804167",
+    "lean/AuditSEATonelliSearchWork.lean": "532f4a8144b7b9242228ec936a8401c2615766d457a8ded0015fc8b3efaf5d45",
+    "lean/SEATonelliNonresidueWork.lean": "6ab9da494c5b9c21da37d3cdb71593c88e995b51dedec66031780fd34aa389f3",
+    "lean/AuditSEATonelliNonresidueWork.lean": "ec26dd43a59261c24f7e6c32b332c796b7ab39b7a0ca25227c23a05f24843c27",
+    "lean/SEATonelliUpdateWork.lean": "3a4404fe121e5fb8d55c599b769fa15cea350e469e9ae2109396e7506527397b",
+    "lean/AuditSEATonelliUpdateWork.lean": "7ccd2222b9d00c2b855daa0210d6c8234e217a6faddae4c557dbaff061f3fd00",
+    "lean/SEATonelliOuterWork.lean": "6a66f035e2f1dc017395a33daed98ff43ac36e145472a8fad2381499d82f9cb2",
+    "lean/AuditSEATonelliOuterWork.lean": "7af1608e3fe53f448cb16c544aa2a3fe000a5419639bda428706c784376ab934",
+    "lean/SEAModularRootEntryWork.lean": "9a9d385a33205bff954066f6f358d63e1e79565df57dddcf606921b8b973b3ae",
+    "lean/AuditSEAModularRootEntryWork.lean": "97e9092b24de8c3bc5d58a5cedc305573997bf7e3b411810bbb547aebeb0b44d",
+    "lean/SEAModularRootCorrespondence.lean": "1345eb278fea3e7a5a22478c56b82c80d9de33b07435f1a8502008bcb7d8217c",
+    "lean/AuditSEAModularRootCorrespondence.lean": "280c10587d262c2ca92527742c0003a7c88d0ceb5e7aad11718a862d5cb9d403",
+    "lean/SEATonelliIntegerBridgeWork.lean": "ec0ad65f8486a2253a5daac15142a5f9ce261152b20187eed081b20ac3031e43",
+    "lean/AuditSEATonelliIntegerBridgeWork.lean": "76038f963df5b2e890b48fb65c759dc73c867138b78a5ee280a76abc9a5ffc94"
   },
   "nativeReceipt": "sea-elkies-partial-checks.json",
   "nativeCallsPerHost": 2888,
@@ -5272,7 +5308,7 @@
   "fullElkiesCostClosed": false,
   "fullSEACostClosed": false,
   "currentMathRemainingExits": 5,
-  "nextPureMathSubgate": "A6d.2e.3b.2c.3b bounded modular square-root bit work",
+  "nextPureMathSubgate": "A6d.2e.3b.2c.3c whole classic branch/sign/control and paper-result composition",
   "scope": "148 pure mathematical scalar-partial endpoints. Actual conditional signed normalization, complete manual powers including their final unused squares, both unreduced falling loops, both monomial evaluation orders, actual sparse indices and all accumulation/control prefixes. Whole raw and reduced scalar partials have original-input complete budgets, canonical returns and exact route/host equality. Iterated derivatives hold over arbitrary commutative rings and all orders. Actual returned eta data supplies caller heights/dimensions and native index domains from original validated allocation arguments. All 7215 preceding endpoints retained. Quotient/tangent operation-body prices, target construction, coefficient/ODE/kernel construction, validation/signed eigenvalue and complete Elkies/SEA cost remain open. No cryptographic distribution or total security-failure claim.",
   "subsequentScalarTangentBodiesClosed": true,
   "subsequentScalarTangentReceipt": "sea-field-tangent-proofs.json",
@@ -5285,5 +5321,7 @@
   "subsequentRegularTargetsClosed": true,
   "subsequentRegularTargetReceipt": "sea-regular-target-proofs.json",
   "subsequentClassicScalarStagesClosed": true,
-  "subsequentClassicScalarReceipt": "sea-classic-scalar-proofs.json"
+  "subsequentClassicScalarReceipt": "sea-classic-scalar-proofs.json",
+  "subsequentBoundedModularRootWorkClosed": true,
+  "subsequentBoundedModularRootReceipt": "sea-modular-root-proofs.json"
 }
