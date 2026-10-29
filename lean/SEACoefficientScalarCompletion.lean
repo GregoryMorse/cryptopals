@@ -68,6 +68,20 @@ theorem exp_returns (csharp : Bool) (p n : Nat) [Fact (Nat.Prime p)] (logarithm 
     (by rw [exp_denominator]; exact unit)
   exact ⟨answer,(exp_value csharp p n logarithm coefficients).trans returned⟩
 
+theorem seed_returned_unit (csharp : Bool) (p denominator : Nat) [Fact (Nat.Prime p)] (parameter : Int)
+    (answer : SEAHeightProgram.Environment) (returned : (seed csharp p denominator parameter).value=some answer) :
+    (denominator : ZMod p)≠0 := by
+  have nonzero := SEACoefficientRowCompletion.returned_requires_unit csharp p (.seed denominator)
+    (seedFrame parameter) answer returned
+  rwa [seed_denominator] at nonzero
+
+theorem direct_returned_unit (csharp : Bool) (p k : Nat) [Fact (Nat.Prime p)] (large : 3 ≤ k) (cells : Nat → Int)
+    (answer : SEAHeightProgram.Environment) (returned : (direct csharp p k cells).value=some answer) :
+    (((k-2)*(2*k+3) : Nat) : ZMod p)≠0 := by
+  have nonzero := SEACoefficientRowCompletion.returned_requires_unit csharp p .direct (directFrame k cells)
+    answer ((direct_value csharp p k cells).symm.trans returned)
+  rwa [direct_denominator p k large cells] at nonzero
+
 theorem ode_returned_unit (csharp : Bool) (p n : Nat) [Fact (Nat.Prime p)] (a b : Int)
     (unit differential : Nat → Int) (answer : SEAHeightProgram.Environment)
     (returned : (ode csharp p n a b unit differential).value=some answer) : ((2*n+1 : Nat) : ZMod p)≠0 := by

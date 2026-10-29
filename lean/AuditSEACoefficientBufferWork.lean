@@ -1,0 +1,7 @@
+import SEACoefficientBufferWork
+
+#print axioms Cryptopals.SEACoefficientBufferWork.csharp_slots
+#print axioms Cryptopals.SEACoefficientBufferWork.python_slots
+#print axioms Cryptopals.SEACoefficientBufferWork.common_slots_bound
+#print axioms Cryptopals.SEACoefficientBufferWork.complete_cost
+#print axioms Cryptopals.SEACoefficientBufferWork.event_count

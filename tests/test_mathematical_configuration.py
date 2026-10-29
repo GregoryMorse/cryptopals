@@ -384,3 +384,22 @@ def test_coefficient_query_owns_its_sources_without_moving_existing_names():
     ]
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("CoefficientPrograms") == 2048
+
+
+def test_reached_program_lemmas_stay_in_coefficient_query():
+    dependencies = {
+        "Base": [],
+        "SEAHeightProgram": ["Base"],
+        "OldScalar": ["SEAHeightProgram"],
+        "SEAHeightProgramReachedMeaning": ["SEAHeightProgram"],
+        "SEAHeightProgramUnitValues": ["SEAHeightProgram"],
+        "NewRows": ["SEAHeightProgramReachedMeaning", "SEAHeightProgramUnitValues"],
+        "SEACoefficientCompareWork": ["Base"],
+        "SEACoefficientBufferWork": ["Base"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["CoefficientPrograms"] == modules[3:]
+    assert groups["ClassicScalarPrograms"] == modules[1:3]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("CoefficientPrograms") == 2048

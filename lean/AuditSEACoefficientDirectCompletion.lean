@@ -1,0 +1,12 @@
+import SEACoefficientDirectCompletion
+
+#print axioms Cryptopals.SEACoefficientDirectCompletion.seed_step_returns
+#print axioms Cryptopals.SEACoefficientDirectCompletion.guarded_seed_returns
+#print axioms Cryptopals.SEACoefficientDirectCompletion.prepare_returns
+#print axioms Cryptopals.SEACoefficientDirectCompletion.step_returns
+#print axioms Cryptopals.SEACoefficientDirectCompletion.rows_returns_of_units
+#print axioms Cryptopals.SEACoefficientDirectCompletion.prepare_requires_seeds
+#print axioms Cryptopals.SEACoefficientDirectCompletion.rows_requires_reached_units
+#print axioms Cryptopals.SEACoefficientDirectCompletion.compute_return_iff_characteristic
+#print axioms Cryptopals.SEACoefficientDirectCompletion.compute_returns
+#print axioms Cryptopals.SEACoefficientDirectCompletion.crossed_characteristic_rejects

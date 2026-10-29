@@ -1,0 +1,8 @@
+import SEACoefficientCompareWork
+
+#print axioms Cryptopals.SEACoefficientCompareWork.equal_iff
+#print axioms Cryptopals.SEACoefficientCompareWork.visited_bound
+#print axioms Cryptopals.SEACoefficientCompareWork.equal_visits
+#print axioms Cryptopals.SEACoefficientCompareWork.complete_cost
+#print axioms Cryptopals.SEACoefficientCompareWork.width_cost
+#print axioms Cryptopals.SEACoefficientCompareWork.mismatch_stops

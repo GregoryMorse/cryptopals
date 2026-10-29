@@ -998,6 +998,26 @@ MODULES = (
     "SEACoefficientOdeLoopWork",
     "SEACoefficientFieldCertificates",
     "SEACoefficientRowsMeaning",
+    "SEAHeightProgramReachedMeaning",
+    "SEAHeightProgramUnitValues",
+    "SEACoefficientRowLayout",
+    "SEACoefficientDenominatorCertificates",
+    "SEACoefficientRowCompletion",
+    "SEACoefficientOutputRanges",
+    "SEACoefficientDirectLoopWork",
+    "SEACoefficientScalarCompletion",
+    "SEACoefficientOdeStructure",
+    "SEACoefficientOdeCompletion",
+    "SEACoefficientOdeLoopMeaning",
+    "SEACoefficientOdePolynomialMeaning",
+    "SEACoefficientDirectStructure",
+    "SEACoefficientDirectCompletion",
+    "SEACoefficientDirectLoopMeaning",
+    "SEACoefficientArrayAgreement",
+    "SEACoefficientCompareWork",
+    "SEACoefficientBufferWork",
+    "SEACoefficientCheckedWork",
+    "SEACoefficientNativeBounds",
 )
 
 
@@ -1063,6 +1083,10 @@ def mathematics_batches(closure, dependencies, modules):
         direct = {
             "CoefficientPrograms": module
             in {
+                "SEAHeightProgramReachedMeaning",
+                "SEAHeightProgramUnitValues",
+                "SEACoefficientCompareWork",
+                "SEACoefficientBufferWork",
                 "SEAUnreducedTripleWork",
                 "SEACoefficientIndices",
                 "SEAUnreducedQuotientWork",
