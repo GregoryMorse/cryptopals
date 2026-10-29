@@ -10,8 +10,10 @@ manual two-value ordering/deduplication route. Nonsquare returns an empty
 list; arithmetic, bounded-search and checked-conversion failure remain
 distinct from that empty result.
 
-Sixteen modules now pass direct Lean checks at **2048 MiB**, without
-diagnostics: **103 public endpoints**. They include the eight original
+Twenty-one modules now pass direct Lean checks without diagnostics:
+**135 public endpoints**. Sixteen core modules use **2048 MiB**; five paper
+bridges use **3072 MiB** after measured field-program exhaustion at 2048 MiB.
+They include the eight original
 support modules, complete control, exact returned-branch witnesses,
 post-root totality, accepted eta-input bounds, semantic append, exceptional
 field algebra and a generic finite register-certificate theorem. The direct
@@ -37,14 +39,19 @@ to the existing normalized fourth-weight formula on its stated domain.
 The general identities include the special j-values; the normalized
 formula keeps its necessary nonzero hypotheses.
 
-`SEAClassicFieldProgram` is still being checked against both literal
-regular schedules. Whole-expression simplification timed out, and bulk
-register-certificate simplification exceeded 2048 MiB. Neither failed
-attempt is counted as proved. The replacement checks finite witness
-equations sequentially. The generic certificate theorem itself passes.
+`SEAClassicFieldProgram` now proves both complete regular schedules equal
+the paper proposal. `SEAClassicExceptionalProgram` proves the exceptional
+fourth weight, discriminant, j-value, root argument and both source signs.
+Sparse mixed derivatives agree with the paper convention. The whole
+returned API has the regular proposal or the exact nonsquare/root-and-sign
+cases, with returned-root soundness and exact coverage of both signs.
+Finite witness equations are checked sequentially and the interpreter
+remains shared. No failed compiler attempt is counted as proved.
 
-The remaining exits are source/paper formula composition including the
-exceptional branch, source-pinned host replay, registered builds and the
-combined axiom audit.
+The remaining publication exits are registered builds and the combined
+axiom audit. Existing source-pinned native evidence remains current:
+408 whole-source scenarios include manual sign ordering and all root
+boundaries; 1,167 root scenarios check the manual root route separately.
+No native source changed, so this evidence is reused without a fresh run.
 Later coefficient/kernel, signed-validation, whole Elkies, Atkin,
 controller/fallback, parameter and asymptotic work remains open.

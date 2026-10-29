@@ -1,0 +1,6 @@
+import SEAClassicFieldProgram
+
+#print axioms Cryptopals.SEAClassicFieldProgram.regular_exact
+#print axioms Cryptopals.SEAClassicFieldProgram.regular_a
+#print axioms Cryptopals.SEAClassicFieldProgram.regular_b
+#print axioms Cryptopals.SEAClassicFieldProgram.regular_sum

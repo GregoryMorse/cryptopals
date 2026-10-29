@@ -360,4 +360,4 @@ def test_classic_control_and_paper_queries_follow_their_import_closures():
     ]
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("ClassicControlPrograms") == 2048
-    assert mathematics_query_cap("ClassicPaperPrograms") == 2048
+    assert mathematics_query_cap("ClassicPaperPrograms") == 3072

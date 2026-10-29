@@ -84,9 +84,7 @@ theorem regular_paper_components (q : Parameters) [Fact (Nat.Prime q.p)] (ready 
       q.ell q.s (q.a : ZMod q.p) (q.b : ZMod q.p) (q.g : ZMod q.p)
     (source.a : ZMod q.p)=proposal.a ∧ (source.b : ZMod q.p)=proposal.b ∧ (source.sum : ZMod q.p)=proposal.coordinateSum := by
   have result := regular_paper_meaning q ready after prepared returned
-  change mapTarget _ _=let proposal := SEAElkiesProposalProgram59.genericProposal
-    (SEAClassicFieldProgram.paper (matrixPartial q.coefficients)) q.ell q.s
-      (q.a : ZMod q.p) (q.b : ZMod q.p) (q.g : ZMod q.p); ⟨proposal.a,proposal.b,proposal.coordinateSum⟩ at result
+  unfold SEAClassicFieldProgram.regularPaper at result
   rw [paper_arithmetic] at result
   exact ⟨congrArg Target.a result,congrArg Target.b result,congrArg Target.sum result⟩
 

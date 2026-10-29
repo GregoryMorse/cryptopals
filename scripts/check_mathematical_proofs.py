@@ -982,6 +982,11 @@ MODULES = (
     "SEAHeightProgramSemanticAppend",
     "SEAClassicExceptionalAlgebra",
     "SEAHeightProgramCertificate",
+    "SEAClassicFieldProgram",
+    "SEAClassicPolynomialBridge",
+    "SEAClassicExecutionMeaning",
+    "SEAClassicExceptionalProgram",
+    "SEAClassicWholeMeaning",
 )
 
 
@@ -1149,6 +1154,7 @@ def mathematics_query_cap(label):
         "CurveCardinality": 4096,
         "TargetPrograms": 3072,
         "RegularTargetPrograms": 3072,
+        "ClassicPaperPrograms": 3072,
     }.get(label, 2048)
 
 
@@ -1379,6 +1385,11 @@ def main() -> None:
         "quotient arithmetic. Regular scalar-jet, derivative/paper and input "
         "compositions and the isolated RegularTargetPrograms query use 3072 "
         "MiB after measured 2048 MiB exhaustion of the jet import union. "
+        "Classic field-program, polynomial/returned-value and whole-root/sign "
+        "bridges and the isolated ClassicPaperPrograms query use 3072 MiB "
+        "after measured 2048 MiB exhaustion of the field-program proof. "
+        "The other sixteen new classic control/algebra sources and audits "
+        "and ClassicControlPrograms query retain 2048 MiB. "
         "Retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
@@ -2376,15 +2387,20 @@ def main() -> None:
         "decreasing outer composition, original signed-input entry prices, "
         "integer/field correspondence and verified canonical returns. "
         "All new source/audits and the isolated ModularRootPrograms query "
-        "use 2048 MiB. A further 103 endpoints prove complete once-only "
-        "classic control cost, original eta-input bounds, exact returned "
-        "branch witnesses, manual pair ordering, checked bit-length "
-        "conversion, post-root totality, shared register certificates, "
-        "and exceptional discriminant/j/sign algebra. These source/audits "
-        "and the isolated ClassicControlPrograms/ClassicPaperPrograms "
-        "queries use 2048 MiB. Whole classic source/paper formula "
-        "correspondence remains pending; this does not close the full "
-        "classic target gate. Kernel "
+        "use 2048 MiB. A further 135 endpoints close complete classic "
+        "control cost and paper-formula correspondence. Once-only work, "
+        "accepted eta-input bounds, manual sign ordering, checked native "
+        "bit-length conversion, post-root totality and finite shared-register "
+        "certificates include every failed/exhausted prefix. Both literal "
+        "regular and exceptional schedules match their field formulas; "
+        "actual sparse mixed derivatives match the paper convention. The "
+        "whole returned API has the regular proposal or the exact nonsquare/ "
+        "root-and-both-sign cases, with discriminant/j/sign identities on "
+        "their stated domains. Sixteen core sources/audits and their control "
+        "query use 2048 MiB; five paper bridges/audits and their isolated "
+        "query use 3072 MiB after measured field-program exhaustion at "
+        "2048 MiB. This closes the classic target and parent target-cost "
+        "gates. Remaining Elkies work starts with coefficient/ODE/kernel "
         "construction/validation, signed selection and "
         "complete Elkies/SEA arithmetic and parameter/asymptotic gates remain "
         "open. No cryptographic distribution or protocol result is asserted. "

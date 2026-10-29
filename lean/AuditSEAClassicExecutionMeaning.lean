@@ -1,0 +1,9 @@
+import SEAClassicExecutionMeaning
+
+#print axioms Cryptopals.SEAClassicExecutionMeaning.map_regular
+#print axioms Cryptopals.SEAClassicExecutionMeaning.initial_field
+#print axioms Cryptopals.SEAClassicExecutionMeaning.preparation_meaning
+#print axioms Cryptopals.SEAClassicExecutionMeaning.suffix_meaning
+#print axioms Cryptopals.SEAClassicExecutionMeaning.joined_meaning
+#print axioms Cryptopals.SEAClassicExecutionMeaning.regular_paper_meaning
+#print axioms Cryptopals.SEAClassicExecutionMeaning.regular_paper_components

@@ -1,0 +1,15 @@
+import SEAClassicWholeMeaning
+
+#print axioms Cryptopals.SEAClassicWholeMeaning.exceptional_meaning
+#print axioms Cryptopals.SEAClassicWholeMeaning.fourth_meaning
+#print axioms Cryptopals.SEAClassicWholeMeaning.root_argument_meaning
+#print axioms Cryptopals.SEAClassicWholeMeaning.root_sound
+#print axioms Cryptopals.SEAClassicWholeMeaning.exceptional_root_sound
+#print axioms Cryptopals.SEAClassicWholeMeaning.nonsquare_iff
+#print axioms Cryptopals.SEAClassicWholeMeaning.sign_meaning
+#print axioms Cryptopals.SEAClassicWholeMeaning.sign_components
+#print axioms Cryptopals.SEAClassicWholeMeaning.exceptional_sign_components
+#print axioms Cryptopals.SEAClassicWholeMeaning.signed_coordinates
+#print axioms Cryptopals.SEAClassicWholeMeaning.signed_exact_b
+#print axioms Cryptopals.SEAClassicWholeMeaning.exceptional_signed_coverage
+#print axioms Cryptopals.SEAClassicWholeMeaning.compute_returned_cases
