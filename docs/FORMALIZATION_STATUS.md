@@ -1,5 +1,34 @@
 # End-to-end proof status
 
+**Complete classic target mathematics: 135 endpoints in 21 modules.**
+Complete once-only control has original-input budgets, accepted eta-input
+bounds and exact returned-branch witnesses. Arithmetic failure, bounded
+root-search exhaustion and checked-counter rejection remain distinct from
+the nonsquare empty result. Both sixth-power sign computations precede
+manual ordering/deduplication. Post-root totality, selected canonical
+ranges, manual bit-length work and the C# checked conversion are proved.
+Both literal regular/exceptional schedules equal the paper formulas.
+Actual sparse mixed derivatives use the paper convention. The complete
+returned API has the regular proposal or the exact nonsquare/root-and-sign
+cases. Returned-root soundness, exact coverage of both signs, discriminant,
+j-invariant and sign coincidence are proved. The normalized fourth formula
+retains its stated nonzero domain. Shared finite register certificates
+avoid duplicating interpreter expressions.
+Sixteen core sources/audits and their control query pass at **2048 MiB**;
+five paper bridges/audits and their isolated query use **3072 MiB** after
+measured field-program exhaustion at 2048 MiB. All axioms are standard.
+The combined audit retains all 7,849 previous names and passes **7,984
+endpoints**, **3,208 local modules**, **3,215 main pins** and **81 focused
+receipts**. All 18 configuration tests and owned lint pass. Current pinned
+native evidence is reused: **408 whole-source scenarios**, including manual
+sign-pair ordering and every root boundary, and **1,167 root scenarios**.
+No native source changed; this is cached evidence, not a fresh native run.
+This closes **A6d.2e.3b.2c.3c**, the classic target gate and parent target
+cost **3b**, for their stated domains. Next is **A6d.2e.3c**, coefficient/ODE
+recurrences and kernel construction. Five coarse mathematical gates remain.
+See [the exact boundary](SEA_CLASSIC_CONTROL_WORK.md) and
+[the concise pure-mathematics queue](PURE_MATH_NEXT.md).
+
 **A6d.2e.3b.2c.3b closes 68 bounded modular-root endpoints** across
 nine proof modules, all direct/registered source, audit and isolated
 ModularRootPrograms queries at **2048 MiB**. Complete original signed-input

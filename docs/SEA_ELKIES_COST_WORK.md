@@ -13,7 +13,7 @@ endpoints** in [seven modules](SEA_FIELD_TANGENT_WORK.md). All new proofs
 and queries pass at 2048 MiB; 5,382 native calls per host agree with the
 ordered model and independent derivative reference. Quotient bodies and
 complete sparse partials close in **3b.2a-b**; complete target composition
-remains **3b.2c** and parent 3b stays open.
+is closed through **3b**; next is **3c**.
 
 **A6d.2e.3b.2a closes 95 generic quotient-arithmetic endpoints** in ten
 modules. Constructor initialization, both actual reduction policies, signed
@@ -162,7 +162,7 @@ coarse mathematical gates remain open. No protocol or distribution claim.
 | Subgate | Mathematical boundary | Required exit |
 | --- | --- | --- |
 | Closed 3a | Sparse partial evaluation | Complete raw-integer and scalar-field evaluator prices, every unreduced falling-factor prefix, manual scalar powers including their unused last squares, original-input heights, source-order sparse visits, and the iterated-partial identity over general commutative rings. Tangent bodies close in 3b.1; quotient bodies and complete partial composition close in 3b.2a-b. Full target programs remain 3b.2c. |
-| Open 3b; next 3b.2c.3c | Remaining classic target-construction routes | Generic, regular scalar/tangent and classic raw scalar stages are closed. Modular-root work is closed. Complete the whole classic branch/sign/control and paper-result composition. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
+| Closed 3b; next 3c | Complete target-construction routes | Generic, regular scalar/tangent and classic raw scalar stages are closed. Modular-root work is closed. Whole classic branch/sign/control and paper-result composition close in 135 endpoints. Derive each reached operand/cache bound and pay all failed inverses, exceptional roots, discarded candidates and repeated partials. |
 | 3c | Coefficient recurrences and kernel construction | Both Weierstrass recurrences, their actual comparison, exponential coefficients, retained powers, descending kernel extraction and all rejection checks, from original precision/field inputs. |
 | 3d | Kernel validation and signed eigenvalue | Complete quotient construction, division-polynomial membership, Velu target checks, Frobenius coordinates and signed scalar scan, including point exceptions, split attempts and unsuccessful exits. Reuse existing geometric correctness. |
 | 3e | Complete Elkies attempt | Compose the actual helper's guard, root, target, kernel and validation schedules. Charge every attempted route, discarded root and prior failure; derive original-input complete bounds. Only this closes parent 3. |
@@ -177,7 +177,7 @@ The ordered 3b exits are now explicit:
 3. **Closed 3b.2c.1 in [52 endpoints](SEA_TARGET_PROGRAM_WORK.md):** complete generic scalar/whole-quotient target bodies.
 4. **Closed 3b.2c.3a:** classic raw regular/exceptional scalar stages and their original-input bounds.
 5. **Closed 3b.2c.3b:** complete bounded modular square-root bit work, including rejected/exhausted scans.
-6. **Next 3b.2c.3c:** whole classic target branch/sign/control and paper-result composition.
+6. **Closed 3b.2c.3c:** whole classic target branch/sign/control and paper-result composition.
 
 These refine the first of the five remaining curve-order cost/parameter
 gates; they do not add challenge rows or close the full SEA cost gate.
@@ -267,3 +267,32 @@ composition remain the 3b.2c.3–3e obligations.
 The polynomial derivative is the mathematical specification. The priced
 route performs the manual coefficient loops, binary powers and source-order
 accumulation; it does not execute a polynomial-library derivative.
+
+**Complete classic target mathematics: 135 endpoints in 21 modules.**
+Complete once-only control has original-input budgets, accepted eta-input
+bounds and exact returned-branch witnesses. Arithmetic failure, bounded
+root-search exhaustion and checked-counter rejection remain distinct from
+the nonsquare empty result. Both sixth-power sign computations precede
+manual ordering/deduplication. Post-root totality, selected canonical
+ranges, manual bit-length work and the C# checked conversion are proved.
+Both literal regular/exceptional schedules equal the paper formulas.
+Actual sparse mixed derivatives use the paper convention. The complete
+returned API has the regular proposal or the exact nonsquare/root-and-sign
+cases. Returned-root soundness, exact coverage of both signs, discriminant,
+j-invariant and sign coincidence are proved. The normalized fourth formula
+retains its stated nonzero domain. Shared finite register certificates
+avoid duplicating interpreter expressions.
+Sixteen core sources/audits and their control query pass at **2048 MiB**;
+five paper bridges/audits and their isolated query use **3072 MiB** after
+measured field-program exhaustion at 2048 MiB. All axioms are standard.
+The combined audit retains all 7,849 previous names and passes **7,984
+endpoints**, **3,208 local modules**, **3,215 main pins** and **81 focused
+receipts**. All 18 configuration tests and owned lint pass. Current pinned
+native evidence is reused: **408 whole-source scenarios**, including manual
+sign-pair ordering and every root boundary, and **1,167 root scenarios**.
+No native source changed; this is cached evidence, not a fresh native run.
+This closes **A6d.2e.3b.2c.3c**, the classic target gate and parent target
+cost **3b**, for their stated domains. Next is **A6d.2e.3c**, coefficient/ODE
+recurrences and kernel construction. Five coarse mathematical gates remain.
+See [the exact boundary](SEA_CLASSIC_CONTROL_WORK.md) and
+[the concise pure-mathematics queue](PURE_MATH_NEXT.md).
