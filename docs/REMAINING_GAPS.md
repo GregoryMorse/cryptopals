@@ -1,6 +1,25 @@
 # Remaining work, in challenge order
 
-## Checked-wrapper arithmetic source checkpoint ? 2026-11-04
+## Complete checked-wrapper trace source checkpoint — 2026-11-04
+
+Pure mathematics only: **26 endpoints across seven modules** now close
+**A6d.2e.3d.4b**, the complete signed eigenvalue/actual-trace bridge.
+[The proof map](SEA_ELKIES_CHECKED_TRACE_WORK.md) gives the derived
+constructor/cache provenance, actual compatible leaf, retained coordinate
+meaning and geometric point existence. Executed membership supplies exact
+prime order; the final theorem proves `lambda != 0` and the actual trace
+`lambda + p/lambda`, without a generator, point oracle or proposed trace.
+Seventeen core endpoints use 2 GiB; nine geometry endpoints use the
+existing 3 GiB allowance. Exact-name standard-axiom checks pass.
+
+Next publish the combined freshness/axiom audit **3d.4c**, then complete
+the parent Elkies attempt **3e**. Parent 3d is not yet published closed;
+the five coarse mathematical gates remain. The registered 8,691 endpoints
+and preceding source checkpoints remain current. All six delegated files
+were preserved. See the [ordered mathematics queue](PURE_MATH_NEXT.md).
+Earlier checkpoint entries below are historical progress records.
+
+## Checked-wrapper arithmetic source checkpoint — 2026-11-04
 
 Pure mathematics only: **47 endpoints across six modules** now close
 **A6d.2e.3d.4a**, the checked wrapper's complete arithmetic cost, derived

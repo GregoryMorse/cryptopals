@@ -1,0 +1,7 @@
+import SEAElkiesRetainedImageMeaning
+
+#print axioms Cryptopals.SEAElkiesRetainedImageMeaning.field_odd
+#print axioms Cryptopals.SEAElkiesRetainedImageMeaning.root_at
+#print axioms Cryptopals.SEAElkiesRetainedImageMeaning.x_at
+#print axioms Cryptopals.SEAElkiesRetainedImageMeaning.cubic_at
+#print axioms Cryptopals.SEAElkiesRetainedImageMeaning.frame_at

@@ -1,0 +1,5 @@
+import SEAElkiesCheckedGeometricPoint
+
+#print axioms Cryptopals.SEAElkiesCheckedGeometricPoint.monic_degree
+#print axioms Cryptopals.SEAElkiesCheckedGeometricPoint.extension_elliptic
+#print axioms Cryptopals.SEAElkiesCheckedGeometricPoint.exists_point

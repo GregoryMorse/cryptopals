@@ -5,14 +5,19 @@ Checkpoint: **2026-11-04**. This is the execution view of
 correctness claims remain closed for their stated domains. The active work
 is deterministic algebra and complete complexity bounds.
 
-**A6d.2e.3d.4a checked-wrapper arithmetic is source-closed:** 47 endpoints
-across six modules prove all-outcome original-input costs, the initial
-recursive domain and accepted exact prime-order membership. Twenty-four
-endpoints use 2 GiB; the composed tail/wrapper/membership group uses a
-measured 3 GiB exception. See the [proof map and precise next exit](SEA_ELKIES_CHECKED_WRAPPER_WORK.md).
-The next mathematics is **3d.4b**, the retained recursive leaf's constructor/cache
-provenance, field meaning, eigenvalue and actual-trace bridge. Parent 3d
-remains open; combined registration is pending. No protocol/recovery source
+**The checked-wrapper mathematics is source-closed:** arithmetic/domain
+**3d.4a** has 47 endpoints, and the complete signed eigenvalue/actual-trace
+bridge **3d.4b** now adds 26 endpoints across seven modules. See the
+[trace proof map](SEA_ELKIES_CHECKED_TRACE_WORK.md). Actual constructor/cache
+provenance reaches a computed compatible leaf; retained coordinates,
+executed membership and a derived geometric point prove `lambda != 0`
+and `actualTrace = lambda + p/lambda`. No generator, point/leaf selector
+or proposed trace is supplied. Seventeen new core endpoints use 2 GiB;
+nine geometry endpoints use the existing 3 GiB allowance.
+
+Next is **3d.4c**, combined freshness/axiom publication of the pending
+packages, then the next mathematics: **3e**, the complete parent Elkies
+attempt. Parent 3d is not yet published closed. No protocol/recovery source
 is part of this queue.
 
 **A6d.2e.3c kernel construction is closed:** 248 endpoints in 33 modules,
@@ -30,7 +35,7 @@ Lean 4.35.0-rc3.
 
 | Order | Remaining coarse mathematical gap | Required exit |
 | --- | --- | --- |
-| 1 | Elkies arithmetic, A6d.2e.3 | Kernel 3c and wrapper arithmetic/domain 3d.4a are source-closed. Next derive the retained leaf eigenvalue/trace bridge 3d.4b, publish combined registration, then close the complete attempt 3e. Include every failed branch, split and discarded root. Targets 3b and coefficient loops are already published closed. |
+| 1 | Elkies arithmetic, A6d.2e.3 | Kernel 3c, wrapper arithmetic/domain 3d.4a and complete eigenvalue/actual-trace bridge 3d.4b are source-closed. Next publish combined registration 3d.4c, then close the complete attempt 3e. Include every failed branch, split and discarded root. Targets 3b and coefficient loops are already published closed. |
 | 2 | Atkin arithmetic, A6d.2e.4 | Bound composition, Frobenius/gcd factor degrees, retained powers, divisor enumeration, projective matrix orders and candidate sets from original inputs. |
 | 3 | SEA controller and deterministic fallback, A6d.2e.5 | Compose observations, balanced CRT, signs, tables, point search/matching, retries and final Schoof completion. A successful transcript is not a cost premise. |
 | 4 | Auxiliary-prime and degree bounds, A6e.1 | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size. Include excluded primes, characteristic skips, both stopping policies and the actual kernel's strict `ell<p` domain. |
@@ -56,8 +61,9 @@ source-closed in 49 endpoints (nine source/control/preparation modules at
 combined registration. Eager recursive splits are now source-closed in
 76 endpoints across twelve modules, all at 2 GiB. The checked-wrapper
 arithmetic/domain package **3d.4a** now adds 47 source-checked endpoints.
-Next is **3d.4b**, its retained leaf eigenvalue/trace bridge; parent
-validation remains open.
+Its complete retained leaf eigenvalue/actual-trace bridge **3d.4b** is now
+source-closed in 26 endpoints. Next publish **3d.4c**, then complete the
+parent attempt **3e**.
 
 The first package has these smaller, ordered exits. Each is deterministic
 algebra or arithmetic complexity; none requires protocol execution.
@@ -74,7 +80,8 @@ After 3d.1e, one-image preparation 3d.2a and the homogeneous program
 3d.2b, the complete signed row 3d.2c and full half scan 3d.2d are
 now source-closed. The recursive split package 3d.3 is also source-closed
 in 76 endpoints at 2 GiB. Checked-wrapper costs/domains are source-closed
-in 47 endpoints. Continue with the retained leaf bridge **3d.4b** below.
+in 47 endpoints. The retained leaf bridge **3d.4b** is also source-closed
+in 26 endpoints. Continue with publication **3d.4c**, then mathematics **3e**.
 The wrapper runs membership **after** a returned eigenvalue. The parent
 calls the separate Vélu helper **before** that wrapper; these are distinct
 executions and must each be charged.
@@ -114,8 +121,8 @@ outside this queue.
 | 3d.1 | Validation primitives and target check | The Newton/Vélu helper and parent tuple comparison are published. Derivative/cubic preparation and ordered gcd screens are published closed. Both independent Bezout certificates are published closed in 50 endpoints. Fresh division-polynomial membership is source-closed in 26 endpoints. The signed scan is source-closed separately; batch their combined registration before publishing the complete wrapper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
 | 3d.2 | Frobenius and signed scalar scan | Source-closed in its preparation, kernel, row and complete-scan packages; combined registration pending. These proved source schedules price Python's separate polynomial powers/projection and C#'s two quotient-element powers, then every homogenized kernel check, both sign comparisons, match append and point advance. Derive exact signed eigenvalue/trace meaning from existing geometry. Include exceptional point/denominator cases and zero/multiple-match exits. |
 | 3d.3 | Recursive component splits | Source-closed in 76 endpoints across twelve modules, all source/axiom checks at 2 GiB; combined registration pending. See [eager recursive splits](SEA_ELKIES_EAGER_RETRY_WORK.md). Actual retained child scans derive the split-error domain; every manual split and both constructors are paid. Both children are always visited, including after failure/disagreement. Strict ranks, conserved weights, original-kernel retention and descendant degree/height/width/root domains are derived. An original-parameter finite budget cap covers all branches and the reducer switch, with at most 4d-1 visits for an unsigned degree-d root. Original-component validity and extension-field coverage lead to an actual accepted leaf. |
-| 3d.4a | Checked-wrapper arithmetic/domain | Source-closed in 47 endpoints across six modules. See [the proof map](SEA_ELKIES_CHECKED_WRAPPER_WORK.md). Public auxiliary/curve/raw-shape guards, exact raw-monic normalization, initial Good domain, ordered gcd/B?zout screens, once-only initialization, eager recursion and post-return fresh membership are composed. All failed prefixes and repeated membership validation are paid. Accepted results derive actual division-polynomial membership and exact prime order. 24 endpoints use 2 GiB; 23 use a measured 3 GiB composition exception. |
-| 3d.4b | Retained leaf eigenvalue/trace bridge | Preserve actual constructor provenance at the initial and both computed split children, including Python's present/correct prepared cubic. Combine generated x/root laws and compatible point coverage with the actual retained seed/image and successful leaf scan. Feed derived membership/order and these field meanings into the existing eigenvalue/actual-trace theorems. Runtime validity alone does not imply a present cubic. No reinitialization or favorable leaf selector is a premise. |
+| 3d.4a | Checked-wrapper arithmetic/domain | Source-closed in 47 endpoints across six modules. See [the proof map](SEA_ELKIES_CHECKED_WRAPPER_WORK.md). Public auxiliary/curve/raw-shape guards, exact raw-monic normalization, initial Good domain, ordered gcd/Bézout screens, once-only initialization, eager recursion and post-return fresh membership are composed. All failed prefixes and repeated membership validation are paid. Accepted results derive actual division-polynomial membership and exact prime order. 24 endpoints use 2 GiB; 23 use a measured 3 GiB composition exception. |
+| 3d.4b | Retained leaf eigenvalue/trace bridge | Source-closed in 26 endpoints across seven modules. See [the trace proof map](SEA_ELKIES_CHECKED_TRACE_WORK.md). Actual initial/both-child cubic presence, host/cubic preservation and enriched compatible leaf coverage derive the real retained seed/image. Executed membership supplies exact prime order; accepted monic degree supplies a geometric point without a generator/point oracle. The final wrapper theorem proves a nonzero eigenvalue and the actual curve trace. 17 core endpoints use 2 GiB; nine geometry endpoints use the existing 3 GiB allowance. |
 | 3d.4c | Combined publication | Batch exact-name freshness/axiom registration for the pending membership, image, kernel, row, half-scan, retry and wrapper packages, preserving all published endpoints. This is verification bookkeeping, not a substitute for 3d.4b's mathematical theorem. Only the bridge and publication together close parent 3d. |
 | 3e | Complete Elkies attempt | Compose the actual root/target/kernel schedule, separate Velu equality check, checked eigenvalue helper, final inverse modulo ell and trace return. Price all three eager target normalizations before the tuple comparison, every attempted route and discarded candidate. Derive the final original-input budget and returned trace meaning. Only this closes coarse gate 1. |
 

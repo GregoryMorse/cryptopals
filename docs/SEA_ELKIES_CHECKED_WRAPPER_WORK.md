@@ -9,9 +9,11 @@ compiler results. Combined registration is pending; the published
 
 This closes the complete checked-wrapper **arithmetic cost**, initial
 recursive domain and accepted membership consequences. The full recursive
-eigenvalue/trace bridge is **still open**, so parent 3d is not closed.
-The [ordered queue](PURE_MATH_NEXT.md) separates that bridge from the
-complete parent attempt and later SEA bounds.
+[eigenvalue/actual-trace bridge](SEA_ELKIES_CHECKED_TRACE_WORK.md) is now
+separately source-closed in 26 endpoints. Combined publication remains
+pending before parent 3d is declared published closed. The
+[ordered queue](PURE_MATH_NEXT.md) separates publication from the complete
+parent attempt and later SEA bounds.
 
 ## Executed guards and initial geometry
 
@@ -82,13 +84,15 @@ field, and the cubic is nonzero at every such root. These statements do
 not assume a separate favorable membership result or factor certificate.
 
 The returned scalar is bounded by ell. Interpreting that scalar as the
-actual global Frobenius eigenvalue still needs the constructor/cache
-provenance and retained-image meaning described below; exact prime order
-alone does not discharge that bridge.
+actual global Frobenius eigenvalue is now proved by the separate
+[source-closed bridge](SEA_ELKIES_CHECKED_TRACE_WORK.md), which derives
+constructor/cache provenance, retained-image meaning and a geometric point.
+It also proves the eigenvalue nonzero and the actual trace formula.
 
 ## Precise next mathematical exit
 
-**3d.4b** has three linked obligations:
+**3d.4b is now source-closed.** Its three linked obligations, completed in
+[the trace checkpoint](SEA_ELKIES_CHECKED_TRACE_WORK.md), were:
 
 1. Derive and preserve actual constructor provenance at the initial node
    and both computed split children. In particular, a Python prepared
@@ -102,7 +106,7 @@ alone does not discharge that bridge.
    meanings into the existing eigenvalue/actual-trace theorems. Derive the
    wrapper's returned trace meaning for its original component.
 
-After that bridge, batch combined freshness/axiom registration before
+Next, batch combined freshness/axiom registration **3d.4c** before
 publishing parent 3d closed. **3e** separately composes the parent
 root/target/kernel routes, its separate Vélu call, discarded candidates,
 final inverse and trace return. Atkin arithmetic, controller/fallback,

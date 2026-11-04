@@ -1,0 +1,4 @@
+import SEAElkiesCheckedPointMeaning
+
+#print axioms Cryptopals.SEAElkiesCheckedPointMeaning.initial_compatible
+#print axioms Cryptopals.SEAElkiesCheckedPointMeaning.eigenvalue_at
