@@ -1051,6 +1051,15 @@ MODULES = (
     "SEAKernelSeriesNaturality",
     "SEAKernelConstructionGeometry",
     "SEAKernelConstructionAgreement",
+    "SEAVeluRowPrograms",
+    "SEAVeluRowMeaning",
+    "SEAVeluHeadWork",
+    "SEAVeluPreparedWork",
+    "SEAVeluPreparedMeaning",
+    "SEAVeluHeaderWork",
+    "SEAVeluValidationWork",
+    "SEAVeluTargetNormalize",
+    "SEAVeluTargetCheck",
 )
 
 
@@ -1480,6 +1489,8 @@ def main() -> None:
         "and ClassicControlPrograms query retain 2048 MiB. "
         "All eleven coefficient/ODE sources, audits and the isolated "
         "CoefficientPrograms query retain 2048 MiB. "
+        "All nine complete Velu-helper and parent-comparison sources and "
+        "audits retain 2048 MiB. "
         "Twenty-nine kernel arithmetic/index sources and audits retain 2048 "
         "MiB. Four kernel program/geometry bridges and the isolated "
         "KernelGeometryPrograms query use 3072 MiB after import-only and "
@@ -2553,6 +2564,16 @@ def main() -> None:
         "attempts are needed for two narrowed residues, or 256 for all "
         "seven-factor signed representatives, with the exact quotient and "
         "886434-entry maximum bounded-search width. "
+        "A6d.2e.3d.1 adds 70 endpoints for the complete public division-free "
+        "Velu helper and its separate parent tuple check, including the 15 "
+        "preceding row endpoints. Actual field/length/normalized-monic guards, "
+        "conditional reads, derived original-input heights, rejected prefixes "
+        "and complete costs are covered. Canonical integer results equal the "
+        "Newton target literally in both hosts. The parent eagerly normalizes "
+        "all three proposed coordinates before short-circuit comparison; its "
+        "exact acceptance and field meaning are proved. Derivative/cubic gcds, "
+        "two independent Bezout certificates, membership, signed recursion "
+        "and complete Elkies/SEA costs remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(

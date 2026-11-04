@@ -28,9 +28,35 @@ geometry query has 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
 
 The [complete Newton/Vélu helper and parent tuple check](SEA_VELU_VALIDATION_WORK.md)
 have 70 checked endpoints at 2 GiB, including the preceding 15 row endpoints.
-They are not yet registered in the combined audit. Next in 3d.1: the
+Their registered source/audit build has passed; combined audit publication
+is in progress. Next in 3d.1: the
 derivative/cubic gcds, two independent Bézout certificates and fresh
 division-polynomial membership; the complete parent validation remains open.
+
+The first package has these smaller, ordered exits. Each is deterministic
+algebra or arithmetic complexity; none requires protocol execution.
+
+| Subgate | Status and precise exit |
+| --- | --- |
+| 3d.1a | Complete: public Newton/Vélu helper and the separate parent tuple check, including rejected prefixes and all three eager proposed-coordinate reductions. |
+| 3d.1b | Derivative and cubic preparation: prove the actual indexed products and reduction/trim schedule, derive coefficient heights from raw kernel inputs, and identify the results with the formal derivative and `X³+aX+b`. Derive all widths from the accepted original shape. |
+| 3d.1c | Ordered gcd screens: compose both actual monic-gcd computations and length comparisons, with the second skipped when the first fails. Derive square-freeness and coprimality with the cubic from acceptance; pay input normalization and final monic normalization according to each host's actual schedule. |
+| 3d.1d | Two separate Bézout checks: compute each polynomial inverse, then independently execute the schoolbook product, quotient/remainder, remainder-one test, reconstruction product, addition and equality test. Include inverse failures and short-circuit exits. Derive inverse/quotient widths and canonical heights, rather than assume a successful certificate. The inverse's own checks do not replace either external check. |
+| 3d.1e | Fresh membership helper: repeat the actual auxiliary-prime validation, build the full division polynomial with its own fresh recurrence/cache, divide by the kernel, then execute the independent schoolbook reconstruction and normalization/equality only on the reached branch. Derive the division-polynomial degree/height envelopes from `ell`, `p`, `a`, `b`; no precomputed successful membership transcript is a premise. |
+
+After 3d.1e, proceed to the signed scan, recursive splits and wrapper below.
+The wrapper runs membership **after** a returned eigenvalue. The parent
+calls the separate Vélu helper **before** that wrapper; these are distinct
+executions and must each be charged.
+
+For 3d.1c, the public monic check does **not** make every incoming kernel
+coefficient canonical. Both actual gcd loops pass the original left buffer
+to their first division; they do not eagerly normalize both gcd arguments.
+Use the first division's real normalization, then the established canonical
+remainder-chain bound. Include the empty-derivative route, where the gcd
+finishes directly by scaling/normalizing the original kernel. Do not assume
+`ell<p` in the public checked helper merely because its current parent
+constructor has that stricter domain.
 
 Each row is one substantial proof/composition round. Reuse established
 group, curve, quotient and scalar-loop correctness instead of re-proving

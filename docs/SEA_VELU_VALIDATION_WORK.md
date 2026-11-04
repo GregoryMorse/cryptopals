@@ -7,8 +7,9 @@ audit uses standard axioms only, **2048 MiB**, **Lean 4.35.0-rc3**. This
 includes the preceding 15 row-program endpoints. The
 [source receipt](benchmarks/sea-velu-validation-source-checkpoint.json)
 pins the sources, endpoint names, axiom sets and direct compiler results.
-Registration in the combined audit is the next publication step; the last
-published combined audit remains 8,503 endpoints.
+The registered source/audit build has passed. Combined freshness/axiom
+publication is in progress; the last published combined audit remains
+8,503 endpoints.
 
 The helper now includes the actual short-circuit field-size, length and
 normalized-leading-coefficient guards; rejected prefixes retain their work.
