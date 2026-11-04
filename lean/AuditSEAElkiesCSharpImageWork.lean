@@ -1,0 +1,7 @@
+import SEAElkiesCSharpImageWork
+
+#print axioms Cryptopals.SEAElkiesCSharpImageWork.execute_closed
+#print axioms Cryptopals.SEAElkiesCSharpImageWork.state_correct
+#print axioms Cryptopals.SEAElkiesCSharpImageWork.power_calls_exact
+#print axioms Cryptopals.SEAElkiesCSharpImageWork.cubic_ready
+#print axioms Cryptopals.SEAElkiesCSharpImageWork.output_canonical

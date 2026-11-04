@@ -1,5 +1,18 @@
 # Mathematics-first work queue
 
+## One-image core source checkpoint — 2026-11-04
+
+The actual Python/C# Frobenius image cores now have **27 source-checked
+endpoints across four modules at 2048 MiB**, with exact-name standard-axiom
+checking. See the [proof map](SEA_ELKIES_IMAGE_WORK.md). Both actual power
+schedules, optional-root reads, shared cache costs and arbitrary-extension
+field meanings are proved. Combined registration is pending.
+
+Next finish **3d.2a seed/constructor composition**, then the homogeneous
+kernel program and complete signed scan. The five coarse mathematical
+gates remain open; the published combined audit remains **8,691 endpoints**.
+Scope remains pure mathematics, and delegated files are preserved.
+
 ## Bézout publication — 2026-11-04
 
 **A6d.2e.3d.1d is published closed in 50 endpoints across thirteen modules
