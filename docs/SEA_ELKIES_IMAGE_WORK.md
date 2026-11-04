@@ -11,8 +11,9 @@ and the verified aggregate-query hash. Combined registration is pending.
 
 The registered combined audit remains **8,691 endpoints**. The full signed
 scan, recursive splits, checked wrapper and complete Elkies/SEA costs remain
-open. Next is **3d.2b**, the actual homogeneous-kernel program, in the
-[ordered mathematics queue](PURE_MATH_NEXT.md).
+open. The [complete homogeneous-kernel program](SEA_ELKIES_HOMOGENEOUS_WORK.md)
+is now separately source-closed in 40 audited endpoints at 2 GiB. Next is
+**3d.2c**, the complete signed row, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
 
 ## Actual source schedules
 
@@ -102,13 +103,13 @@ This local component budget does not close that global tree bound.
 | `SEAElkiesFreshImageRuntime` | 7 |
 | **Total** | **67** |
 
-Next execute and price **3d.2b**: one Z-square, leading scalar
-normalization and every descending coefficient row of the homogeneous
-kernel program. Bridge the original ascending coefficient array to that
-Horner traversal and reuse the established homogeneous identity. Recursive
-components continue to check the original full kernel, so its size remains
-in the bound. Then close both sign comparisons, the exact d-row/d−1-advance
-scan, eager splits, the wrapper and complete Elkies attempt.
+The complete homogeneous-kernel package **3d.2b** is now
+[source-closed in 40 audited endpoints](SEA_ELKIES_HOMOGENEOUS_WORK.md).
+It retains the original full kernel through every component, derives raw
+coefficient/counter bounds and proves the complete arithmetic and field
+meaning, with separate finite and zero-Z cases. Next compose the complete
+signed row **3d.2c**, then the exact d-row/d−1-advance scan, eager splits,
+checked wrapper and complete Elkies attempt.
 
 The five coarse mathematical gates remain Elkies, Atkin, the SEA
 controller/fallback, auxiliary-prime bounds and final complexity

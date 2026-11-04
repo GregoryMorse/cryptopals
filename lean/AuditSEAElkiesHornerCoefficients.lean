@@ -1,0 +1,10 @@
+import SEAElkiesHornerCoefficients
+
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.descending_ascending
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.eval2_arrays
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.cast_map_hom
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.source_polynomial_eval
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.ordinary_at
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.projective_value
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.zero_iff_root
+#print axioms Cryptopals.SEAElkiesHornerCoefficients.zero_denominator_value

@@ -1,0 +1,5 @@
+import SEAElkiesKernelLoopWork
+
+#print axioms Cryptopals.SEAElkiesKernelLoopWork.execute_closed
+#print axioms Cryptopals.SEAElkiesKernelLoopWork.state_correct
+#print axioms Cryptopals.SEAElkiesKernelLoopWork.erases

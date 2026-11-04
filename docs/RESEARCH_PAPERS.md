@@ -1,5 +1,28 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+## Complete homogeneous-kernel source checkpoint — 2026-11-04
+
+**A6d.2e.3d.2b is source-closed in 35 new program endpoints plus five
+freshly rebuilt generic Horner endpoints: 40 across seven modules at
+2048 MiB.** All sources have zero diagnostics; the full exact-name axiom
+inspection passes with standard axioms only. The generic theory was outside
+the preceding audit's pin set, so it and all six dependent modules were
+freshly checked. See the [proof map](SEA_ELKIES_HOMOGENEOUS_WORK.md).
+
+The complete Z-square, leading scale, descending loop and literal closure
+comparison retain every zero coefficient, raw signed scalar reduction,
+array/counter charge and cache state. Budgets use the original full kernel,
+independent of child-modulus degree. Manual-array erasure, canonical bounded
+results, unchanged unit cache/zero queries and extension-field polynomial
+meaning are proved. Affine-root extraction explicitly requires nonzero Z;
+the zero-Z value is proved separately.
+
+The preceding 67 preparation endpoints and registered 8,691-endpoint source
+pins remain current. Combined registration is pending. Next is **3d.2c**,
+the complete signed row, then the full scan, splits and wrapper. The five
+coarse mathematical gates remain open. Scope is pure mathematics; delegated
+files are preserved. Earlier entries below are historical.
+
 ## Complete one-image preparation source checkpoint — 2026-11-04
 
 **A6d.2e.3d.2a is source-closed in 67 endpoints across nine modules at

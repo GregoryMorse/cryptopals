@@ -1,0 +1,7 @@
+import SEAElkiesKernelPointWork
+
+#print axioms Cryptopals.SEAElkiesKernelPointWork.admin_cost_bound
+#print axioms Cryptopals.SEAElkiesKernelPointWork.execute_closed
+#print axioms Cryptopals.SEAElkiesKernelPointWork.state_correct
+#print axioms Cryptopals.SEAElkiesKernelPointWork.erases
+#print axioms Cryptopals.SEAElkiesKernelPointWork.execute_length
