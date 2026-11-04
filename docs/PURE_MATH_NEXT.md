@@ -53,6 +53,22 @@ The wrapper runs membership **after** a returned eigenvalue. The parent
 calls the separate Vélu helper **before** that wrapper; these are distinct
 executions and must each be charged.
 
+The signed-scan package **3d.2** has these concrete exits. Its Frobenius
+preparation computes one image; the older classical helper computes both
+the first and second images and is not its source schedule.
+
+| Subgate | Mathematical exit |
+| --- | --- |
+| 3d.2a | Exact one-image Frobenius preparation: Python's two ordinary polynomial powers and projection; C#'s two pair powers and repeated X/Y property reads. Include unused final power squares, optional linear-root reductions and shared reciprocal/lazy-cubic state. Derive bounds from the actual component constructor and original signed parameters. |
+| 3d.2b | Actual homogeneous-kernel program: one Z-square, leading scalar normalization and every descending coefficient row. Price raw signed scalar reduction, pair multiplication/addition and cache changes. Bridge the reversed source coefficients to the original ascending polynomial and reuse the established homogeneous Horner identity. |
+| 3d.2c | Complete signed row: closure rejection, both point comparisons, ordinate negation, both reached match appends and each split/exception prefix. Include successful-unit cache lookup/insertion and derive its size from reached calls. Both signs are tested even when the first matches. |
+| 3d.2d | Complete half scan and meaning: exactly d rows and d-1 point advances on completion, with no final advance. Derive zero/single/multiple-match behavior, signed residue ranges, prime-order uniqueness and returned eigenvalue/trace meaning from the newly proved membership/root-order theorem. Cost bounds cover unsuccessful prefixes; the wrapper executes membership after a returned scan result. |
+
+These refine 3d.2 without adding coarse mathematical gates. Primitive
+operation and cache bounds must come from the proved source bodies and
+constructor invariants, rather than supplied callback prices or a successful
+scan transcript.
+
 For 3d.1c, the public monic check does **not** make every incoming kernel
 coefficient canonical. Both actual gcd loops pass the original left buffer
 to their first division; they do not eagerly normalize both gcd arguments.
