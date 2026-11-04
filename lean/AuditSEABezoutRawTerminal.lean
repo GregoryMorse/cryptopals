@@ -1,0 +1,6 @@
+import SEABezoutRawTerminal
+
+#print axioms Cryptopals.SEABezoutRawTerminal.raw_unit_iff_singleton
+#print axioms Cryptopals.SEABezoutRawTerminal.generated_terminal_iff_unit
+#print axioms Cryptopals.SEABezoutRawTerminal.singleton_final_canonical
+#print axioms Cryptopals.SEABezoutRawTerminal.modulus_manual_route

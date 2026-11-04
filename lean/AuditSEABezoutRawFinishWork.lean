@@ -1,0 +1,4 @@
+import SEABezoutRawFinishWork
+
+#print axioms Cryptopals.SEABezoutRawFinishWork.uniform_division_cost
+#print axioms Cryptopals.SEABezoutRawFinishWork.complete_cost

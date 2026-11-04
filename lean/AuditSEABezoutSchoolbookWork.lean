@@ -1,0 +1,6 @@
+import SEABezoutSchoolbookWork
+
+#print axioms Cryptopals.SEABezoutSchoolbookWork.complete_cost
+#print axioms Cryptopals.SEABezoutSchoolbookWork.product_comm
+#print axioms Cryptopals.SEABezoutSchoolbookWork.external_checks
+#print axioms Cryptopals.SEABezoutSchoolbookWork.both_host_products

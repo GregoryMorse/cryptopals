@@ -1,34 +1,61 @@
 # Bézout validation mathematics
 
-Source checkpoint: **2026-11-04**. The raw-divisor division and raw-initial
-extended-Euclid foundations have **14 checked endpoints in four modules**,
-zero source diagnostics and exact-name standard-axiom checking at **2048 MiB**,
-**Lean 4.35.0-rc3**. The [source receipt](benchmarks/sea-bezout-raw-source-checkpoint.json)
-pins every name, axiom set, source/audit hash and direct compiler result.
-Combined registration is pending. This does not close the two external
-Bézout certificates or the full inverse/validation wrapper.
+Source checkpoint: **2026-11-04**. Both complete independent Bézout calls
+are source-proved in **50 endpoints across thirteen modules**, including
+the preceding fourteen division/extended-Euclid foundation endpoints.
+Every source has zero diagnostics and every exact name passes standard-axiom
+checking at **2048 MiB**, **Lean 4.35.0-rc3**. The
+[source receipt](benchmarks/sea-bezout-completion-source-checkpoint.json)
+pins all names, axiom sets, sources, audits and compiler results.
+**Combined registration is pending:** the published combined audit remains
+8,641 endpoints. Fresh membership, the full validation wrapper and complete
+Elkies/SEA costs remain open.
 
-Raw monic kernel interiors are allowed. For each actually reached division
-update, the quotient factor and old remainder cell are canonical, while
-the divisor coefficient has only its original signed bit bound. This derives
-the pre-modulo product/difference envelope and prices the same generated
-trace as the established divider. Every updated remainder cell stays
-canonical. The reached row/pop counts give a complete dynamic-loop bound.
+The original modulus is `low++[1]`, with arbitrary signed interior
+coefficients and positive degree. Reducing its coefficients preserves its
+polynomial and length. This establishes the positive-degree remainder-one
+argument without assuming canonical original coefficients. The value may
+be longer than the modulus, including a cubic against a degree-one or
+degree-two kernel.
 
-The monic division wrapper proves the manual leading inverse is one and
-includes initial dividend normalization, quotient allocation, all division
-rows, actual trim checks and final quotient normalization. Its output has
-the existing source quotient/remainder meaning and canonical short remainder.
-No canonical-divisor hypothesis is substituted for the original raw input.
+The source-shaped extended Euclidean algorithm computes every quotient and
+coefficient update, including the last discarded update. Raw initial
+coefficients have their original bit envelope; later remainder and
+coefficient buffers are canonical. The terminal length-one test is
+equivalent to a unit gcd. Empty values reject for a positive-degree monic
+kernel; a reached singleton is canonical. Both leading inverses are
+connected to the terminating manual scalar algorithm, with leading-one
+inverse proved exactly one.
 
-The extended-Euclid theorem prices every coefficient update, including the
-last discarded one. Canonical coefficients and the existing length potential
-are preserved without canonical original modulus coefficients. The actual
-entry state `modulus,value,[],[1]` has a bound derived from its original
-dimensions and raw coefficient heights. No successful inverse, supplied
-execution transcript, intermediate envelope or caller potential is required
-for that entry theorem. The value may be longer than the modulus degree,
-as happens with a cubic against a degree-one or degree-two kernel.
+The complete inverse includes nonunit rejection, terminal scalar inverse,
+coefficient scaling, reduction against the raw kernel, fast product,
+division and both internal literal reconstruction guards. Its successful
+result has a derived canonical degree bound and a polynomial identity;
+no successful inverse, trace or intermediate envelope is supplied by a caller.
+
+Each **external** call then independently executes its schoolbook product,
+raw-kernel division, remainder-one comparison, schoolbook reconstruction,
+addition and equality test. Schoolbook normalization and actual trailing-zero
+trim checks are charged. Python's skipped-zero rows and C#'s full rows have
+the same mathematical result and retain their respective costs. The
+inverse's internal fast checks do not replace either external execution.
+
+Both calls execute in the actual short-circuit order: a failed first call
+skips the second. Failure-prefix, call-count and accepted-uses-both theorems
+are proved. The complete prepared derivative/cubic checks have exactly the
+same field acceptance predicate as the preceding gcd screens. This still
+does not certify prime-order torsion; fresh division-polynomial membership
+is a separate remaining obligation.
+
+This stage prices the calls on arrays already prepared for the preceding
+gcd screens; that earlier stage retains their preparation cost.
+
+The final budget uses only the original kernel length, field size and raw
+coefficient bit bound. The prepared value bound is `max (length-1) 4` and
+the common Euclidean width is derived before execution. All final inverse,
+quotient and reconstruction widths are proved from that initial potential.
+No assumed callback cost, successful transcript or supplied intermediate
+size is a premise. Both failed and accepted paths are covered.
 
 | Module | Checked endpoints |
 | --- | ---: |
@@ -36,16 +63,24 @@ as happens with a cubic against a degree-one or degree-two kernel.
 | `SEABezoutRawDivisionLoop` | 3 |
 | `SEABezoutRawDivisionWork` | 4 |
 | `SEABezoutRawEuclidWork` | 4 |
+| `SEABezoutRawCertificate` | 3 |
+| `SEABezoutRawFinishWork` | 2 |
+| `SEABezoutRawTerminal` | 4 |
+| `SEABezoutRawInverseExecution` | 7 |
+| `SEABezoutSchoolbookWork` | 4 |
+| `SEABezoutExternalWork` | 3 |
+| `SEABezoutAttemptWork` | 4 |
+| `SEABezoutOrderedChecks` | 6 |
+| `SEABezoutUniformWork` | 3 |
 
-Next compose the inverse's terminal nonunit/unit guard, scalar normalization,
-raw-modulus reduction and its internal fast reconstruction checks. Then price
-and prove both independent **external** schoolbook certificates separately;
-the inverse's own checks do not replace them. Fresh division-polynomial
-membership and all later [ordered packages](PURE_MATH_NEXT.md) remain open.
+Next register this checked source package, then close fresh
+division-polynomial membership (**3d.1e**) before proceeding to the signed
+scan and the remaining [ordered packages](PURE_MATH_NEXT.md).
 
-The bit-work model treats signed normalized modulo as one arithmetic
-primitive, consistently with the reused divider. No literal AST/compiler,
-library, allocator, wall-clock or new native-execution verification is claimed.
-Permanent individual audits retain all 14 names; the temporary aggregate
-query was removed after its hash was checked, and its evidence is retained
-in the self-contained receipt.
+The scope is mathematical algorithm models and arithmetic bit work,
+including the stated loop/comparison/trim charges. No literal AST/compiler,
+library, native allocator or wall-clock verification is claimed. Permanent
+individual audits retain all fifty names. The temporary aggregate query
+was removed only after checking its exact hash; its query evidence is
+retained in the self-contained receipt. Earlier foundation evidence remains
+in [the fourteen-endpoint checkpoint](benchmarks/sea-bezout-raw-source-checkpoint.json).

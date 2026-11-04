@@ -1,0 +1,6 @@
+import SEABezoutAttemptWork
+
+#print axioms Cryptopals.SEABezoutAttemptWork.complete_cost
+#print axioms Cryptopals.SEABezoutAttemptWork.accepted_iff_unit
+#print axioms Cryptopals.SEABezoutAttemptWork.inverse_failure_prefix
+#print axioms Cryptopals.SEABezoutAttemptWork.reached_external_certificate

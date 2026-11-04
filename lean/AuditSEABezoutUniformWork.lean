@@ -1,0 +1,5 @@
+import SEABezoutUniformWork
+
+#print axioms Cryptopals.SEABezoutUniformWork.inverse_complete_cost
+#print axioms Cryptopals.SEABezoutUniformWork.attempt_complete_cost
+#print axioms Cryptopals.SEABezoutUniformWork.prepared_complete_cost

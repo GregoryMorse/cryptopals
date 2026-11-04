@@ -58,16 +58,13 @@ torsion; that comes from the later division-polynomial membership check.
 | `SEAKernelGcdMeaning` | 5 |
 | `SEAKernelGcdRejection` | 3 |
 
-Next: **3d.1d**, both independent Bézout checks. Their polynomial inverse
-already has internal certificate checks; the two external schoolbook
-certificates must still be executed and priced separately. Existing inverse
-work theorems require a canonical modulus. The
-[raw-divisor and extended-Euclid foundations](SEA_BEZOUT_VALIDATION_WORK.md)
-now have 14 source-checked/axiom-audited endpoints at 2 GiB, pending combined
-registration. Next compose inverse finishing/internal checks and both
-external certificates without assuming canonical kernel interiors. Then close the
-fresh membership helper (**3d.1e**) and the remaining
-[ordered mathematical packages](PURE_MATH_NEXT.md).
+Both independent Bézout checks (**3d.1d**) are now
+[source-closed in fifty endpoints](SEA_BEZOUT_VALIDATION_WORK.md), including
+the full raw-monic inverse, both internal fast guards, both separate external
+schoolbook executions, exact failure prefixes and original-input budgets.
+Combined registration of that source package is pending. Next is fresh
+division-polynomial membership (**3d.1e**) and the remaining
+[ordered mathematical packages](PURE_MATH_NEXT.md). Parent validation remains open.
 
 These are mathematical algorithm models. No literal AST/compiler/library,
 allocator, wall-clock or new native-execution verification is claimed. The

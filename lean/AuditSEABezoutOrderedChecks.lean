@@ -1,0 +1,8 @@
+import SEABezoutOrderedChecks
+
+#print axioms Cryptopals.SEABezoutOrderedChecks.complete_cost
+#print axioms Cryptopals.SEABezoutOrderedChecks.accepted_iff_units
+#print axioms Cryptopals.SEABezoutOrderedChecks.calls_count
+#print axioms Cryptopals.SEABezoutOrderedChecks.accepted_uses_both
+#print axioms Cryptopals.SEABezoutOrderedChecks.failed_first_prefix
+#print axioms Cryptopals.SEABezoutOrderedChecks.prepared_agrees_with_gcd_screens

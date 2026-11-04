@@ -1,0 +1,5 @@
+import SEABezoutExternalWork
+
+#print axioms Cryptopals.SEABezoutExternalWork.complete_cost
+#print axioms Cryptopals.SEABezoutExternalWork.accepted_iff
+#print axioms Cryptopals.SEABezoutExternalWork.accepts_certificate
