@@ -1,22 +1,28 @@
 # Remaining work, in challenge order
 
-## Bézout source completion — 2026-11-04
+## Bézout publication — 2026-11-04
 
-**A6d.2e.3d.1d is source-closed in 50 endpoints across thirteen modules at
-2048 MiB**, including the preceding fourteen foundation endpoints. The
-complete raw-monic inverse, nonunit rejection, both internal fast checks
-and both separate external schoolbook certificates are proved and priced.
-The ordered calls, skipped-second-call prefix, actual schoolbook trim checks
-and original-kernel degree/height budgets are included. Standard axioms
-only; no canonical original kernel or successful transcript is assumed.
+**A6d.2e.3d.1d is published closed in 50 endpoints across thirteen modules
+at 2048 MiB.** The complete raw-monic inverse, nonunit rejection, both
+internal fast checks and both separately executed external schoolbook
+certificates are proved and priced. Exact short-circuit prefixes, actual
+schoolbook trim checks and original-kernel degree/height budgets are included.
 
-The [source proof map](SEA_BEZOUT_VALIDATION_WORK.md) distinguishes checked
-sources from combined publication. Registration is pending; the published
-combined audit remains **8,641 endpoints**, with all its pins current.
-Next register this package, then close fresh membership **3d.1e**. The full
-validation wrapper and five coarse SEA cost/parameter gates remain open.
-Scope remains pure mathematics; delegated challenge files are preserved.
-Earlier entries below are historical checkpoints.
+The combined freshness/axiom audit passes **8,691 exact endpoints**, preserving
+all 8,641 preceding names and axiom sets: **3,524 local modules**, **3,531 main
+pins**, **87 current focused receipts**, **26 configuration tests** and owned
+lint. The separate 50-endpoint Bézout query remains at **2048 MiB**; all
+twenty-one prior query groups, counts and caps are unchanged. Standard
+axioms only, Lean 4.35.0-rc3.
+
+Fresh division-polynomial membership **3d.1e** is separately source-closed
+in 26 endpoints at 2 GiB, pending combined registration; see its
+[proof map](SEA_MEMBERSHIP_VALIDATION_WORK.md). Next register those sources
+and proceed to the signed scan **3d.2**.
+The full validation wrapper and five coarse SEA cost/parameter gates remain
+open. See [Bézout mathematics](SEA_BEZOUT_VALIDATION_WORK.md) and the
+[ordered pure-math queue](PURE_MATH_NEXT.md). Scope remains pure mathematics;
+delegated challenge files are preserved. Earlier entries below are historical.
 
 ## Kernel-validation publication — 2026-11-04
 

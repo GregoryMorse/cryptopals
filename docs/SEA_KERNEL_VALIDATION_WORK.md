@@ -9,9 +9,9 @@ names, axiom sets, compiler results and source/audit hashes. This includes
 the earlier 32 endpoints committed in `8b6d0755`.
 
 The [registered publication](benchmarks/sea-kernel-gcd-proofs.json) passes
-the combined **8,641-endpoint** freshness/axiom audit, preserving all 8,573
-preceding names and axiom sets: 3,498 local modules, 3,505 main pins, 86 current
-focused receipts, 23 configuration tests and owned lint. The separate
+the combined **8,691-endpoint** freshness/axiom audit, preserving all 8,573
+preceding names and axiom sets: 3,524 local modules, 3,531 main pins, 87 current
+focused receipts, 26 configuration tests and owned lint. The separate
 68-endpoint validation query stays at 2048 MiB; every prior query group,
 endpoint count and cap is unchanged. Full validation and Elkies/SEA costs
 remain open.
@@ -59,11 +59,12 @@ torsion; that comes from the later division-polynomial membership check.
 | `SEAKernelGcdRejection` | 3 |
 
 Both independent Bézout checks (**3d.1d**) are now
-[source-closed in fifty endpoints](SEA_BEZOUT_VALIDATION_WORK.md), including
+[published closed in fifty endpoints](SEA_BEZOUT_VALIDATION_WORK.md), including
 the full raw-monic inverse, both internal fast guards, both separate external
 schoolbook executions, exact failure prefixes and original-input budgets.
-Combined registration of that source package is pending. Next is fresh
-division-polynomial membership (**3d.1e**) and the remaining
+Its combined registration is published. Fresh membership (**3d.1e**) is
+separately [source-closed in 26 endpoints](SEA_MEMBERSHIP_VALIDATION_WORK.md),
+pending combined registration. Next register it and proceed to the remaining
 [ordered mathematical packages](PURE_MATH_NEXT.md). Parent validation remains open.
 
 These are mathematical algorithm models. No literal AST/compiler/library,

@@ -7,8 +7,12 @@ Every source has zero diagnostics and every exact name passes standard-axiom
 checking at **2048 MiB**, **Lean 4.35.0-rc3**. The
 [source receipt](benchmarks/sea-bezout-completion-source-checkpoint.json)
 pins all names, axiom sets, sources, audits and compiler results.
-**Combined registration is pending:** the published combined audit remains
-8,641 endpoints. Fresh membership, the full validation wrapper and complete
+The [registered publication](benchmarks/sea-bezout-proofs.json) passes the
+combined **8,691-endpoint** freshness/axiom audit, preserving all 8,641 preceding
+names and axiom sets: 3,524 local modules, 3,531 main pins, 87 current focused
+receipts, 26 configuration tests and owned lint. The separate fifty-endpoint
+query retains 2048 MiB; all twenty-one prior groups, counts and caps are
+unchanged. Fresh membership, the full validation wrapper and complete
 Elkies/SEA costs remain open.
 
 The original modulus is `low++[1]`, with arbitrary signed interior
@@ -73,8 +77,8 @@ size is a premise. Both failed and accepted paths are covered.
 | `SEABezoutOrderedChecks` | 6 |
 | `SEABezoutUniformWork` | 3 |
 
-Next register this checked source package, then close fresh
-division-polynomial membership (**3d.1e**) before proceeding to the signed
+Fresh membership (**3d.1e**) is separately [source-closed in 26 endpoints](SEA_MEMBERSHIP_VALIDATION_WORK.md),
+pending combined registration. Next register it and proceed to the signed
 scan and the remaining [ordered packages](PURE_MATH_NEXT.md).
 
 The scope is mathematical algorithm models and arithmetic bit work,

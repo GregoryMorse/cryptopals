@@ -176,5 +176,8 @@
   "fullElkiesCostClosed": false,
   "fullSEACostClosed": false,
   "nextPureMathSubgate": "A6d.2e.3d.1d compose bounded inverse finishing/internal checks and both separate external schoolbook certificates",
-  "scope": "Raw signed divisor-cell arithmetic bounds on the actual generated update trace, full reached/dynamic division-loop and monic-wrapper bounds including manual inverse one, canonical/short remainder meaning, full extended-Euclid coefficient-update work with a raw original left modulus, canonical final extended coefficients, and an original-input entry budget without a supplied potential or intermediate envelope. Does not assume canonical original kernel interiors or value length below modulus degree. Full inverse finishing/internal certificates and both independent external Bezout checks remain open. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim."
+  "scope": "Raw signed divisor-cell arithmetic bounds on the actual generated update trace, full reached/dynamic division-loop and monic-wrapper bounds including manual inverse one, canonical/short remainder meaning, full extended-Euclid coefficient-update work with a raw original left modulus, canonical final extended coefficients, and an original-input entry budget without a supplied potential or intermediate envelope. Does not assume canonical original kernel interiors or value length below modulus degree. Full inverse finishing/internal certificates and both independent external Bezout checks remain open. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-bezout-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8691
 }

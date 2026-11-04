@@ -514,5 +514,8 @@
   "fullElkiesCostClosed": false,
   "fullSEACostClosed": false,
   "nextPureMathSubgate": "A6d.2e.3d.1e fresh division-polynomial membership",
-  "scope": "Complete raw-monic inverse generation and both independent external Bezout calls for canonical derivative/cubic values and a positive-degree raw monic kernel. Includes original signed cell heights, every coefficient update, terminal nonunit rejection, computed manual scalar inverses, scaling/reduction, both internal fast checks, separately executed schoolbook products/divisions/remainder-one/reconstruction/equality, the skipped-second-call prefix, precise gcd equivalence and original kernel/field/input-height budgets. Source-only checkpoint; combined registration remains pending. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim."
+  "scope": "Complete raw-monic inverse generation and both independent external Bezout calls for canonical derivative/cubic values and a positive-degree raw monic kernel. Includes original signed cell heights, every coefficient update, terminal nonunit rejection, computed manual scalar inverses, scaling/reduction, both internal fast checks, separately executed schoolbook products/divisions/remainder-one/reconstruction/equality, the skipped-second-call prefix, precise gcd equivalence and original kernel/field/input-height budgets. Source-only checkpoint; combined registration remains pending. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-bezout-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8691
 }
