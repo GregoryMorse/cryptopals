@@ -5,20 +5,20 @@ Checkpoint: **2026-11-04**. This is the execution view of
 correctness claims remain closed for their stated domains. The active work
 is deterministic algebra and complete complexity bounds.
 
-**A6d.2e.3c kernel source proofs are complete:** 248 endpoints in 33 modules,
-zero-diagnostic source checks and a standard-axiom exact-name audit. The
-complete original-input budget retains failed work; actual returned arrays
-identify the geometric cyclic kernel over extension fields and agree
-literally between Python/C#. See the
-[proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) for the exact domains and
+**A6d.2e.3c kernel construction is closed:** 248 endpoints in 33 modules,
+with complete original-input costs, exact `ell<p` completion, literal host
+array equality and extension-field cyclic-kernel identification. The
+[proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) records the exact domains and
 measured 3 GiB geometry exceptions; 29 arithmetic/index modules remain at
-2 GiB. Combined registration and freshness must still be completed. The
-last published combined audit remains 8,255 endpoints; expected new total
-8,503. Do not report the latter as a passed combined audit yet.
+2 GiB. The combined freshness/axiom audit passes **8,503 exact endpoints**,
+preserving all 8,255 preceding names/axiom sets: 3,452 local modules,
+3,459 main pins, 84 current focused receipts, 22 configuration tests and
+owned lint. The coefficient query has 498 endpoints at 2 GiB; the isolated
+geometry query has 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
 
 | Order | Remaining coarse mathematical gap | Required exit |
 | --- | --- | --- |
-| 1 | Elkies arithmetic, A6d.2e.3 | After publishing K1–K4, close 3d validation/signed eigenvalues and 3e the complete attempt. Include every failed branch, split and discarded root. Targets 3b and coefficient loops are already published closed. |
+| 1 | Elkies arithmetic, A6d.2e.3 | Kernel 3c is closed. Next close 3d validation/signed eigenvalues and 3e the complete attempt. Include every failed branch, split and discarded root. Targets 3b and coefficient loops are already published closed. |
 | 2 | Atkin arithmetic, A6d.2e.4 | Bound composition, Frobenius/gcd factor degrees, retained powers, divisor enumeration, projective matrix orders and candidate sets from original inputs. |
 | 3 | SEA controller and deterministic fallback, A6d.2e.5 | Compose observations, balanced CRT, signs, tables, point search/matching, retries and final Schoof completion. A successful transcript is not a cost premise. |
 | 4 | Auxiliary-prime and degree bounds, A6e.1 | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size. Include excluded primes, characteristic skips, both stopping policies and the actual kernel's strict `ell<p` domain. |

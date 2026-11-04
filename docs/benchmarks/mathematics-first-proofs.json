@@ -1,12 +1,12 @@
 {
-  "recordedAtUtc": "2026-10-29T21:45:15.496797+00:00",
+  "recordedAtUtc": "2026-11-04T12:50:45.500686+00:00",
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "memoryCapMiB": 4096,
   "defaultMemoryCapMiB": 2048,
-  "memoryCapScope": "The default source/audit/query cap is 2048 MiB. P256CurveCardinality, P256PublicConcrete, their audits and the Hasse bridge audit/query, fresh odd-residue composition and its collection source/audits use 4096 MiB after verified 2048 MiB memory exhaustion while combining cardinality and retry-cost theory; Complete quotient-target composition, its semantics/input modules and the isolated TargetPrograms query use 3072 MiB after measured 2048 MiB exhaustion combining guarded rational theory with cached quotient arithmetic. Regular scalar-jet, derivative/paper and input compositions and the isolated RegularTargetPrograms query use 3072 MiB after measured 2048 MiB exhaustion of the jet import union. Classic field-program, polynomial/returned-value and whole-root/sign bridges and the isolated ClassicPaperPrograms query use 3072 MiB after measured 2048 MiB exhaustion of the field-program proof. The other sixteen new classic control/algebra sources and audits and ClassicControlPrograms query retain 2048 MiB. All eleven coefficient/ODE sources, audits and the isolated CoefficientPrograms query retain 2048 MiB. Retained dependency target caps are unchanged",
-  "theorems": 8255,
-  "localDependencyModules": 3274,
+  "memoryCapScope": "The default source/audit/query cap is 2048 MiB. P256CurveCardinality, P256PublicConcrete, their audits and the Hasse bridge audit/query, fresh odd-residue composition and its collection source/audits use 4096 MiB after verified 2048 MiB memory exhaustion while combining cardinality and retry-cost theory; Complete quotient-target composition, its semantics/input modules and the isolated TargetPrograms query use 3072 MiB after measured 2048 MiB exhaustion combining guarded rational theory with cached quotient arithmetic. Regular scalar-jet, derivative/paper and input compositions and the isolated RegularTargetPrograms query use 3072 MiB after measured 2048 MiB exhaustion of the jet import union. Classic field-program, polynomial/returned-value and whole-root/sign bridges and the isolated ClassicPaperPrograms query use 3072 MiB after measured 2048 MiB exhaustion of the field-program proof. The other sixteen new classic control/algebra sources and audits and ClassicControlPrograms query retain 2048 MiB. All eleven coefficient/ODE sources, audits and the isolated CoefficientPrograms query retain 2048 MiB. Twenty-nine kernel arithmetic/index sources and audits retain 2048 MiB. Four kernel program/geometry bridges and the isolated KernelGeometryPrograms query use 3072 MiB after import-only and naturality sources exceeded 2048 MiB. The existing SEAElkiesZKernelQuotient dependency uses 3072 MiB after registered compilation exceeded 2048 MiB and a direct 3072 MiB check passed. Other retained dependency target caps are unchanged",
+  "theorems": 8503,
+  "localDependencyModules": 3452,
   "lakeFreshnessChecked": true,
   "sourceSha256": {
     "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
@@ -3283,10 +3283,188 @@
     "lean/AuditSEACoefficientCheckedWork.lean": "3f31ac9abad8b88b5094dbf4f3cff5bf444079ed9b1c18e5e651e51ed19e0c10",
     "lean/SEACoefficientNativeBounds.lean": "3b699f9093033d9602d532f148e70b91147334cfc36c9991d2a1801fceb80cc7",
     "lean/AuditSEACoefficientNativeBounds.lean": "8539d9a8f6ff8042b63b7751f89b8ec594dc7902c4cbb079fa73fc557c272a02",
-    "lean/lakefile.toml": "ea6242898f38d9a7a9a2ec9132304fcf568be6da00f47e670df6b87f24905ea5",
+    "lean/SEAKernelSeriesPrograms.lean": "510024d2a6a81add8775d3603618f64817e709e8e4069d1a5cb8676ab2cf856f",
+    "lean/AuditSEAKernelSeriesPrograms.lean": "655a553fa5f69c648e35cb33143094893edbd9ae3a2c5aa31d431fedb2297611",
+    "lean/SEAKernelSeriesCost.lean": "c324e91e7de2523c14b9d92eb0dbd36271d796358bdcdcbb470bc1411e1a1ad5",
+    "lean/AuditSEAKernelSeriesCost.lean": "3976c1995a4d4ce45cbd6badbd3518444f05eb120957d3bd261d65acf78d560e",
+    "lean/SEAKernelSeriesStructure.lean": "635417e1702bcbc5c0e447935284bf75a0d45369600917784a6f66efa0ab876e",
+    "lean/AuditSEAKernelSeriesStructure.lean": "cbdde3daf5b889abca04c33cbc19e1bb416d0038ff94246b6d32ad61eb619dbd",
+    "lean/SEAKernelSeriesUnits.lean": "c5f4d53b0a7a3c3f3083758d59b653116bc7878fa1d9fa442fb62ba232528cee",
+    "lean/AuditSEAKernelSeriesUnits.lean": "efd7b8593a520cc19f852dfd81fce39ea296f9fbcff2fa74bf260f3164605718",
+    "lean/SEAKernelSeriesCompletion.lean": "356e3c14a71974531f27ee9e50462c96288a27e03eb80c403c5e6037fca053f0",
+    "lean/AuditSEAKernelSeriesCompletion.lean": "45b22615a2dfd6394097e30235c2980a413cefeb3a7811ece4e0cf248362a838",
+    "lean/SEAKernelSeriesMeaning.lean": "cea8fb7f1632c91a3662f6bf56e4b6acb249563a0d882e612124dbe7b75a999b",
+    "lean/AuditSEAKernelSeriesMeaning.lean": "6a54dc8dde7ecd73647eee395db0ffe8117ce93f95e264ed141a427443e52492",
+    "lean/SEAKernelSeriesVisits.lean": "1e7060aff0bf5c0f5ee2f10265fc3a7c999b7741807a4261d7a44306ea69321c",
+    "lean/AuditSEAKernelSeriesVisits.lean": "1b227350bfc35e995027d17c04db0506ab854cc6bf69ba5bfb3bcd8534fc5682",
+    "lean/SEAKernelSeriesCompose.lean": "b1daaf2c70b373a4de4eeb98a2b17e9854b76146044b5e8310c306224f2561e4",
+    "lean/AuditSEAKernelSeriesCompose.lean": "e82a8da58cb41d9c53c39f3bae4efa7eb0067083cc003070cfc0d0a2e1080591",
+    "lean/SEAKernelSeriesNativeBounds.lean": "903eb6f5013c5a06a160794c9bba90606dbaf5f1088803ee08db76930e461098",
+    "lean/AuditSEAKernelSeriesNativeBounds.lean": "8524ef9c0413b7657d197b0ede270f8abd2ca8c1897b8d36a8952481a78a21ac",
+    "lean/SEAKernelDenseProduct.lean": "195ce59afc61b74f77ebf1d07d97cb5cb398ee21beec04c1378ddb6b1bb0b221",
+    "lean/AuditSEAKernelDenseProduct.lean": "85c48d95ff2d1a89789a9b4f79a8bd140f274379e0b0d713b01bebf15897ec01",
+    "lean/SEAKernelNormalizeWork.lean": "10a2ee683fbbbceed770f99331393d5cfa69da4288c7215cbb1715367864cc6f",
+    "lean/AuditSEAKernelNormalizeWork.lean": "07ae14b74486c8e0ce221d1707d9d79c51b4c001da47d84ae3f8a0012ff966c6",
+    "lean/SEAKernelMultiplyWork.lean": "0f6ada9f4a8891349615ce64101dd46ba0ed582155b8a00c2333d9fe2e059905",
+    "lean/AuditSEAKernelMultiplyWork.lean": "1843be4ec8e6ee45adea34b82fb91642749e25a5bf19a8b6e5827e5ac7afadbc",
+    "lean/SEAKernelPowerBuffers.lean": "bb16e3909f9457f467d33de29da5221358b740c2d5cc36bd81bec46162ef20fc",
+    "lean/AuditSEAKernelPowerBuffers.lean": "2b51657f7d08284ceefa52896f0d8605acf6ff724a4ea0c7beb605c4bb230b76",
+    "lean/SEAKernelPowerPrograms.lean": "37db99706403a0a4d5ef097a6511249c01cf2ce30ff29eb4a06f4e032a4704a0",
+    "lean/AuditSEAKernelPowerPrograms.lean": "ab54d800f124e1af7c21fafe9edd0413a3cbf5f7bbc6f46a048849d8b078c09d",
+    "lean/SEAKernelPowerMeaning.lean": "890cbb88e26033e0fcdedccff7da02645ecf1a11955a264e9d59878f8c662014",
+    "lean/AuditSEAKernelPowerMeaning.lean": "855f447aa1e95d720156e4faf6b16d022ef9633de0b1c2ffd34c8d279f96d919",
+    "lean/SEAKernelPowerVisits.lean": "1a6042e58e29ffc1dff216a9946a7a6dc3afc559e88cafda9799d3412bcbea84",
+    "lean/AuditSEAKernelPowerVisits.lean": "6a5d09ac266575b8a60cf715b3fa79576248acea7b6a3b4989b7b923addf0270",
+    "lean/SEAKernelResidualRow.lean": "36ddd69212c8b3f3800428692f417e72a5602366dc467fe94c2b36eaedf53d78",
+    "lean/AuditSEAKernelResidualRow.lean": "f0098062eda181451c12b92ec12959db98e8cf799fdad2b28d3492baee314b0a",
+    "lean/SEAKernelResidualLoop.lean": "ca33c2229f7083baad0288bb43dcf3b09c839801f3373bd3d4e58ddf6755ba0f",
+    "lean/AuditSEAKernelResidualLoop.lean": "5247b417c71cfecc4f6457af3de750a356f8ad5cc6747b79bfe42675b2bcfb3d",
+    "lean/SEAKernelResidualMeaning.lean": "ba789249bf3538ffdbecb2acac01e3737103bc134653c2180422b50936e2839b",
+    "lean/AuditSEAKernelResidualMeaning.lean": "2ec3ab86188a42f71af6e6e574fc1dd481f512a7103cd6e8f30ad11007442611",
+    "lean/SEAKernelExtractionPrograms.lean": "45d706eb4eb0cee02d11ae0877fe6a905cec589e408a3b048aae9c5259dc29e5",
+    "lean/AuditSEAKernelExtractionPrograms.lean": "49c8153fe0980ff4d81d290913a9eba1ce28f46fd968fae27a3d07b85c909520",
+    "lean/SEAKernelExtractionMeaning.lean": "81734dd0078723e14f6051a5da0fc4ae8e819b637038e670418109ce1036c103",
+    "lean/AuditSEAKernelExtractionMeaning.lean": "8d1e20466fbbd4ba88b7925e126483ebf26105d6fea2e0b9642476980bd9b292",
+    "lean/SEAKernelZeroScan.lean": "147f80074557d96f4bf6ac23a8234efa4f7cf6aa133b951566a68e026ed6b261",
+    "lean/AuditSEAKernelZeroScan.lean": "3f5624019a2c189476577bbc711fd21276f63a24da63683932f9aefef3f5a547",
+    "lean/SEAKernelExtractionChecks.lean": "cc15fb9b9be2441629febb1e94d06b3bd4023b7de9e524c35f7ee058962dd872",
+    "lean/AuditSEAKernelExtractionChecks.lean": "1a3f4b553dcec0ee715f4406107b8aa9b6000314aea5cfe2567708c753a88e81",
+    "lean/SEAKernelHeaderWork.lean": "3e8ea9257e5b01495f377403c798eedde02c0f6c2efcfc2a19ed6d0dd9978d43",
+    "lean/AuditSEAKernelHeaderWork.lean": "7d8a0a92338b46c20451c950699577abce98554b39afcafa505ef0c35bdef609",
+    "lean/SEAKernelCoefficientInputs.lean": "f380f54f8e1849999c2f99a187d3e5687d8040e3ff9e930911efd04a7f684cc6",
+    "lean/AuditSEAKernelCoefficientInputs.lean": "9591d30d3f5ec5c51780f37d05b910845df5ebdae703de185cddad71026a53be",
+    "lean/SEAKernelConstructionPrograms.lean": "e533b48710afbec17c01dd51ecc7942c5b7945f4f43e81481796af3bbfce9007",
+    "lean/AuditSEAKernelConstructionPrograms.lean": "fff7528819abbbf581794ea55fc997b9cdbb7bf465fad318f606ca70ab927e68",
+    "lean/SEAKernelConstructionMeaning.lean": "94b8108789572059fba8103f8487209f441132d562d1c409fe46c841200a9fcb",
+    "lean/AuditSEAKernelConstructionMeaning.lean": "5466ab2ba4224c0aca4cd89516231a052a23823f8f5e27daa26de895c26d801b",
+    "lean/SEAKernelConstructionCompletion.lean": "78d37b1c97fa9983723775cca94a9e0ec460f07979d6422f1f32828c76f59360",
+    "lean/AuditSEAKernelConstructionCompletion.lean": "9db69163df2a9a1d7317d70f0374ba6be6845a8d5c6dbd3ab137c22f6b4ff7f7",
+    "lean/SEAKernelConstructionIndices.lean": "8beaec34a002ea5d6a99695559f4f0e83f5682e245a903870b413b9f9e9c96bf",
+    "lean/AuditSEAKernelConstructionIndices.lean": "5615769b4ff715c79fed93051f43dfda905affa502d3bba1d3cbecda1c519f1a",
+    "lean/SEAElkiesLaurentDerivative.lean": "7c929848d5fca681fc05feb68aabee2dd74144f65025bbed9726f2afddece4c1",
+    "lean/AuditSet8SEAElkiesLaurentDerivative.lean": "d764928bc08531e7c1568d31c6dec9d6549586287d68af488c3041a6dbe4133c",
+    "lean/SEAElkiesLaurentDerivation.lean": "064bd3b5f84117f5363a4b17cf6442190de05ac1e98822d4333ed4de034f7615",
+    "lean/SEAVeluLaurentPairDifferential.lean": "3610a88895d5e185e127ae26ffe804e3e02494b1e83b007dfe136b1b70f3228a",
+    "lean/AuditSet8SEAEtaTranslation.lean": "54c2813687c5deeb736c58f73d842d5620a1f3bbeb2da443ea93a9ed5a21b266",
+    "lean/SEAElkiesCyclicKernel.lean": "aae6159407216b488610c316290036c2fced4e3f37b0a33d84776bc00fc94546",
+    "lean/SEAElkiesKernelIdentification.lean": "a46e1fd9e6c7460fb154242c6b34c59ecde8cf2ff9c2afaf9509bb3fc47e076f",
+    "lean/SEAElkiesLaurentKernel.lean": "5d857e7e73b7613ad343850dc6689f77ae92bf84f83a3500e39ae379498b3b80",
+    "lean/AuditSet8SEAElkiesLaurentKernel.lean": "3482d776679616f5a1e7d24729740d9bde07d0a32e31cc5907466baf491a17ad",
+    "lean/SEAElkiesActualKernelUnit.lean": "9d7b9c59fe6e9fd10097588a10267b30577687b27305381cc210eed0ec2aa495",
+    "lean/SEAElkiesLaurentTranscendence.lean": "46bb6507fe0556ed30dc8054cd4b2b23a366136677587661fa33e4e120239358",
+    "lean/AuditSet8SEAElkiesLaurentTranscendence.lean": "1305745e40ab4decc8b466779d36cf5c49a73039a0f9afee28de6ee21556f239",
+    "lean/SEAElkiesEvenLaurent.lean": "f6cc429137025c602a162982c99b7a0944984d2a1b817a3e4f102159b8bb80e4",
+    "lean/AuditSet8SEAElkiesEvenLaurent.lean": "c93b422a4a7078b48d3ac101473d8e3e0a4852afce518371a94d93f28138247b",
+    "lean/SEAElkiesEvenLaurentSeries.lean": "9996c8aba57f08b32a34f50d173c549bd72c4e948e8491e7c4f1c087aa9cba3d",
+    "lean/SEAVeluGenericZTranscendence.lean": "7383fb3adb74733c75448a2a4e433ee427d4b244d54e00229575a2dd7a76df28",
+    "lean/SEAElkiesActualZCurve.lean": "e3ac3db722f36f270f732530251e057e0c485774da95783b18b02e8ed2766808",
+    "lean/SEAVeluGenericFunctionFieldLift.lean": "cfca338be7713ac6d90c3c0efb9123e44e0e3b9734b66bbe3a6db6071991ead7",
+    "lean/SEAElkiesKernelSeriesCorrectness.lean": "118c0d470bac1ba6d79afc9bf75e961c13eb9d3dcc0fe4199ff23e8208507a6f",
+    "lean/AuditSet8SEAElkiesKernelSeriesCorrectness.lean": "2a9d6341bccca65107cfdc0e244b5534b414efaef2e6ee525e9efaa705d54c37",
+    "lean/SEAElkiesVeluPair.lean": "d1415eafa8c9cce90ec0f4b06418a9e7033d40459222015a862487ebe10ced31",
+    "lean/SEAVeluPairYAlgebra.lean": "542e7e7fda76cfd2952f55badacb1e4fcfca999d0bead352abad0028cb8be0d2",
+    "lean/AuditSet8SEAVeluPairYAlgebra.lean": "39668f7581818aa25f2bf0eaef68ed6582c0d51ccf33b7b78c7a93f892f504b6",
+    "lean/AuditSet8SEAElkiesVeluPair.lean": "cea8b2f2754c7cb63876ded02c49ee652c518155f5e06e1708f16db7404ce08c",
+    "lean/SEAElkiesVeluYPair.lean": "0dc6cce6d0c8de43d55c59e1f0a3347ea7d281a24506fef1d5a8a40af71cdcf5",
+    "lean/SEAVeluGenericActualLift.lean": "022f4d6e87df02116d346bcd3b14995493d68ef7d12e9b590726b965211228ca",
+    "lean/SEAFieldVeluLaurentResidual59.lean": "dba537d31348b627c965bd413d2e1b5b6ca4532c47cd941ce7cea5401fe32fea",
+    "lean/SEAVeluYLocalRegular.lean": "33080bf0e708d2c5a7da05dfefe5fc65df2ab5be4822a349b3da8e0b4ac3c9d5",
+    "lean/SEAVeluYRegularSeries.lean": "fb4abcdacca88562504b76ecf9b829d0fb28c450daf5c202024ecaf6712c9c90",
+    "lean/SEAVeluLaurentRegularFactor.lean": "ab76f4050af85e6ca19008e28c36d322d24f7633f6fc132dae5170ce0a0927a3",
+    "lean/SEAElkiesActualYUnit.lean": "bd8a0056dc6fd097ab14fb04df9d199bf25e787abfd565ac79b53c2947aa7de3",
+    "lean/SEAFieldVeluRegularJacobian59.lean": "0371a78c72386134ee97c081e61e4e87c9adcf88bcb833d4cc97e231084a05e8",
+    "lean/AuditSet8SEAElkiesActualKernelUnit.lean": "825f95457d27a8a0f770c0b1903232874537cfb0f9614ec0970e00ad775795cf",
+    "lean/SEAElkiesActualSourceTranscendence.lean": "98219549086b7d9be1ec778f2720df711904664c8af2d95437ccb89effb266ac",
+    "lean/AuditSet8SEAElkiesActualSourceTranscendence.lean": "612ed0382369b873ddc8726fa3e26ff8e196e24add3750599167347b9511eb57",
+    "lean/SEAElkiesActualEvenTranscendence.lean": "4e27ff6332f49f8148302cd0840207daf3053006a5e43e59e28d5fc668f57000",
+    "lean/AuditSet8SEAElkiesActualEvenTranscendence.lean": "56274b93b9ca4ccee86b7c62c54e72a00438647af678c742f7530426eae6bc19",
+    "lean/AuditSet8SEAElkiesEvenLaurentSeries.lean": "4b16111f293c132a02b70efe9059fde1e5787abb375800773cc6ec2ee20fecee",
+    "lean/SEAElkiesActualZTranscendence.lean": "726c95d0c9f146041f6e43d59d10c2eb54fccb926efd4d36be9da28a6eac10da",
+    "lean/AuditSet8SEAElkiesActualZCurve.lean": "9c4035f0d8961c80ef0ad5fb694fdee2371a4a642545d59d7d23f2058cd394e5",
+    "lean/AuditSet8SEAElkiesActualZTranscendence.lean": "5bb5094f909e41c2d902f89710ba968f09e21a5ca1e6e450954b9bf8d0ee842b",
+    "lean/SEAElkiesActualFunctionFieldLift.lean": "7aa5db9ca1dfd107fd2cedbf5331bf582d5839ed149a80f4bf273f50cc2304c2",
+    "lean/AuditSet8SEAElkiesActualFunctionFieldLift.lean": "ab938d1ea794e97f8f11d16fddef0e590ff63f79829922dc086322c038905734",
+    "lean/SEAElkiesActualZDifferentialPrefix.lean": "785f08a9fef38f245e26d9e6d0a8e0959ebb84c3b63409e5846230237e6c4ba3",
+    "lean/SEAVeluDifferentialOrder.lean": "501de766570aa950c5986d6bcc3cd12ce6b8caf12399bfe438a57727099a9c4c",
+    "lean/SEAFieldVeluResidualOrder59.lean": "2f61109a6e0f5eba48d6ba119dcb314767b1dce4dc90cb717aba7db0cbb54a5e",
+    "lean/SEAVeluTargetLocalAlgebra.lean": "b152f9c0b09c168957f00ff274cb9c18142016d1284f68105a2e6fd5574d5124",
+    "lean/AuditSet8SEAVeluTargetLocalAlgebra.lean": "88e37a1e972f3d4184a68546a8461529c12e948387b6eabae8e2a574c9a1d039",
+    "lean/SEAVeluPairLocalExpansion.lean": "3222dd453c5df795f835bf157c58be89e83615e2dff6483458e05000ea079b23",
+    "lean/AuditSet8SEAVeluPairLocalExpansion.lean": "48e2765e3f1424fed1b5ab925a80571a673775f92184d5180677b729f7b429bd",
+    "lean/SEAVeluLaurentPairTransport.lean": "710ecc7f7291d9d909ef54b3bf51a96e48487603f574a12e2dadaa85c12c7c33",
+    "lean/AuditSet8SEAVeluLaurentPairTransport.lean": "8df1fff54adcdd29ce480ed0b3d5349ff536407ea6846fe8d6550129770d68e9",
+    "lean/SEAVeluEvenLocalTransport.lean": "8e80b87400dfc1269a047ef9dc375627b3cb47fa513b4a15504b88d421500a2b",
+    "lean/SEAVeluGenericActualLocalX.lean": "12bf7039ee4b378614653daf1606c07cc98247427e3e92d8df88fa87acd65463",
+    "lean/SEAVeluYCorrectionCells.lean": "d9b7847c38c2ef463db6f0ba136125563d254a560c4d53a76e23bb86f4fdf2ef",
+    "lean/SEAVeluGenericActualYPair.lean": "9175bc4dc4fd51292669a24270011aed4e2185c85ab8510e72a5caa33be80d98",
+    "lean/SEAElkiesActualYLow.lean": "82b300e31a561ebb55d543c67144eb2dae5dcf14fda3a74cbe6b924e449cccd0",
+    "lean/SEAVeluGenericActualYSum.lean": "2b783c7fd47aa1b85eb6ae10fe47ddc98289fc124f90306e0520b07d0e8777c3",
+    "lean/SEAVeluXLeading.lean": "ea7bc5c6345f58a14273f284aad1467371c6b6101b97ca810f6353d7967c6c4d",
+    "lean/SEAElkiesActualVeluXLow.lean": "4405e93f4fb048b20b8e04565a3157501a8e983433cb73bf1b86ad03e3c75a86",
+    "lean/SEAVeluNormalizeY.lean": "15a1e29536ef1f4b925595004bc2b23e0fb2e4ce5bf3f612e80d844e98c7a370",
+    "lean/SEAVeluGenericActualNormalizedUnits.lean": "53ed1e61e863bb392668ea999afce5ec8af0c099883d75a1db796d3877819dec",
+    "lean/SEAWeierstrassLowCoefficients.lean": "31ab76a3f147e4f8038d5a64f621e6acc28fa98bdc44d3db738e10fb109f281e",
+    "lean/SEAWeierstrassLaurentShort.lean": "db761335cb7f2adbf0a9b01d639f393a26f73ab2f86cda4ddcfb0bf40accac98",
+    "lean/SEAVeluGenericActualShort.lean": "39ba18ac8d7405a84419787d1e50c810b029da1b154c2d0c2cb8d5c776af0f86",
+    "lean/SEAElkiesQuotientOdeFromResidual.lean": "44308d0543f5743eab8d70b791e15b61a431dd1a4262169babc5ae84f2bbd80f",
+    "lean/SEAFieldVeluEvenOde59.lean": "fce23b48db72f3974bdda10489701a35da1cef7da1a458f1a93c3e16a2581f05",
+    "lean/SEAFieldHostOde59.lean": "b7067bbe9db2eb985f12fec140234e16d147528360f4a7298425cd222aacc5f0",
+    "lean/AuditSet8SEAElkiesLaurentDerivation.lean": "bd567b4da2894a58d94647b8bd1315b8179779f92f2cfe9d0d885671166e978c",
+    "lean/SEAElkiesLaurentPolynomialChain.lean": "5b14f0e3876e4eb48a40228992ede0bb5ea8fd094401fd067bb59436dffcf6b4",
+    "lean/AuditSet8SEAElkiesLaurentPolynomialChain.lean": "7568a4465e9409286eabc147552446b5b39a331a674be6560b96814b9954843f",
+    "lean/AuditSet8SEAElkiesActualZDifferentialPrefix.lean": "e52cd6e7a4380bc8dde1a36b545657bd9de6faadf382604ea0088a6291cfcfc2",
+    "lean/SEAElkiesNormalizedQuotient.lean": "e095ebefa2b070976f4ac321cae82770396886db868511f31f83e55d77ad8690",
+    "lean/SEAElkiesSignedKernel.lean": "07901105282980d22a6de1131175ccba00f1f6704683316883d5b84803de27a2",
+    "lean/AuditSet8SEAElkiesCyclicKernel.lean": "fd3c0a30311e4c023b6d4b76abb5e0ed8e53e0726a0339c86e82d72ab2153c41",
+    "lean/SEAElkiesActualKernelChain.lean": "8962700ced5ceea4201a2de13f66a5f8e3baacb1fdb597ce29f6d5c1db084e85",
+    "lean/SEAElkiesZPolynomialPoleClear.lean": "a781ae4cb02d04a447f526ae5ad6a90baedf7fa95bb0b1b24858239ef86b438f",
+    "lean/AuditSet8SEAElkiesActualKernelChain.lean": "37c8b9a6a4a4891d21f0afc990475275b2f52921aa02d4d9ab467e03b6bc52c7",
+    "lean/AuditSet8SEAElkiesZPolynomialPoleClear.lean": "96f3f09d9a620b02c94f54dae067b051046fb36eb51988b83afcceb051840f16",
+    "lean/SEAElkiesActualKernelRegularResidual.lean": "0c6d2d8e383c0f00ed166d86f6beb4989d7efad3d737bed9a51842c2601381c6",
+    "lean/AuditSet8SEAElkiesActualKernelRegularResidual.lean": "ade929e6fae562e452fba550a01ba9c6401e47c6dec355096c9ddd5b3383ee51",
+    "lean/SEAElkiesActualZKernelUnit.lean": "7da1e94b2c21355c4151174f48c76c61eedcfbb5a7bab58975edf5b1a213341a",
+    "lean/AuditSet8SEAElkiesActualZKernelUnit.lean": "0f47f807f31675216d7e400d7fa1f4fc57c38e95ceaff185fc1c8e65c2817bb6",
+    "lean/SEAElkiesZKernelQuotient.lean": "af8ba02132d92bdba0089b3f7545f7268ac80d1b2a037539d7feb2b7aae07b4e",
+    "lean/SEAElkiesZHighOrderDerivative.lean": "1571ad0ed58b6f9ad75f9b8d199ec6f92e3a978fed0c6df066f8b75d92340065",
+    "lean/SEAFieldKernelResidual59.lean": "c0589ae643bb393d220ccd1d93a4adb1156161841d2254157a17aa53b677a157",
+    "lean/SEAElkiesWeightedRecovery.lean": "c0b4c92f4b67efff061b4d1980346d02179f62e0eb2e89aaab0d3ca52e926e24",
+    "lean/AuditSet8SEAElkiesWeightedRecovery.lean": "8798b72aabf91ed1b664e492f838276d492d931e84a0174429a262e8e8654681",
+    "lean/SEAElkiesCanonicalQuotient.lean": "15ec9e478be52d1361b92b36c77cf3747159565e39c927874ec8a8c0096f80e5",
+    "lean/SEAElkiesFirstCoefficient.lean": "6b6a537d8110950f88719b854120b14316b0fbe8eb9bf49e20aeedac3256ae90",
+    "lean/AuditSet8SEAElkiesCanonicalQuotient.lean": "5c7c2d80d203e277a47b2b0b8bfd0fcf85e8157b9aa6d98a3283592bb5bbf92a",
+    "lean/AuditSet8SEAElkiesFirstCoefficient.lean": "37800f4ea59ec3c47cf4c02e25da58c3ab811d2e09e14eda3326b259e40b8ee1",
+    "lean/SEAElkiesCanonicalConstant.lean": "f065f77e9d6db596a3cc30c3151c6cfadf62905938734e91336e6789f30089fd",
+    "lean/SEAFieldKernelRecovery59.lean": "6b649baf86927bd062e8d29a303edb0435dfe3f247f3feaa80b914368d6d4ad4",
+    "lean/SEAElkiesEvenLaurentDerivative.lean": "f9b51d42023c0cd45f71278f65ddc23ee4145ff4aed34960ce16d78e12ccc059",
+    "lean/AuditSet8SEAElkiesEvenLaurentDerivative.lean": "1a6820a74e027524168614451d4c6fd94d1a4d9c12642c4d1a9dd24f9f0ec572",
+    "lean/SEAElkiesEvenHostSecond.lean": "c6ce42e9045a14b1e62644d2fb0a76a133416ad84aaddbefdc071cef1a1e9cff",
+    "lean/AuditSet8SEAElkiesEvenHostSecond.lean": "73f7b7838d126561aecde7638eec6292ee927494962e55f0fe12e496a724bbf8",
+    "lean/SEAElkiesEvenPoleLogBridge.lean": "2a9bfe6a80e7627280ce0cdc125cae0b23a55a3d588ab2545b3c06b0f9575c6a",
+    "lean/SEAElkiesLaurentPoleRule.lean": "182eef0adc015e2fbc1ad2435cd9c61ec56e05640d53732faf1469a58e5c45fd",
+    "lean/SEAFieldKernelLog59.lean": "0eab3d1f013f29cae60c7d25fd09c9812e97c7bc10def8b17fb3d0f76678a993",
+    "lean/SEAElkiesActualYResidual.lean": "fb2ee863d46d1ca6f5bdd9aece7861b705b55cb712ecf206b866511b47392ea8",
+    "lean/SEAElkiesVeluDerivativeResidual.lean": "96db85a3db12fbd64a29307740e6fa811d52eb56acb44a7dc113d77a168a7196",
+    "lean/AuditSet8SEAElkiesActualYResidual.lean": "461cf9550d847fe95a69a9ec2ea39b301d219f13f2765528559d9bffea564ba8",
+    "lean/AuditSet8SEAElkiesVeluDerivativeResidual.lean": "9c7bc63b941715d7236519be266153352e80994f3cffeb5afda7588b6c463786",
+    "lean/SEAElkiesLaurentVeluResidual.lean": "25169aaee9df68421ed690edb65c5f91382d61df1e7ddba2cec2947a2d3f33c4",
+    "lean/AuditSet8SEAElkiesActualYUnit.lean": "a5266545ba44d6caf5f7dcd6d3174526d9822b361c237a23e8b8cc46bbfd1f5b",
+    "lean/SEAElkiesVeluWeightOrder.lean": "2f175d50589ead30e70a1aa75da9ac4e610f57ff27f61578ee1571227a041690",
+    "lean/SEAFieldVeluError59.lean": "1d7912d04ec009631fdbbe67b636e07b0bdcd840c7b5bbed4eca33150a97b2cd",
+    "lean/SEAFieldVeluKernelCells59.lean": "bc044d69ec127f399be698a0a647293f798bfea79ab406df0307d591b270a839",
+    "lean/SEAFieldActualKernelRecovery59.lean": "d6e1e1ac163a946ac7833180e80b158921e433d9b175a96ae226e63ae51453ac",
+    "lean/SEAFieldHostKernel59.lean": "5865213c107ac53241a3cd815171b787fe20714b2af7c3d3b9abf17236dde193",
+    "lean/SEAKernelConstructionHost.lean": "758d3dd62aa49843892a0ce76aa812c77d49b7a37fec0a9f6541eabb3a720b44",
+    "lean/AuditSEAKernelConstructionHost.lean": "54a6ed38200c75a8d58fa680b395e6e446d3a18a85735062d5f8fdd2537d319e",
+    "lean/SEAKernelSeriesNaturality.lean": "f4cdffda6390704bbe410a4390181df4df3fd9f9f15c1c76b43bc5d80d225b1e",
+    "lean/AuditSEAKernelSeriesNaturality.lean": "697c0d4b34c50d705631484fcf10a8af3efc144527b597353898a6fc629b9f32",
+    "lean/SEAKernelConstructionGeometry.lean": "36d74cf2b70dafda4721a1c50f92d6f1331f26be2c410cf504a3b559f1dd4fd1",
+    "lean/AuditSEAKernelConstructionGeometry.lean": "f9e23a30120f26f93bde8884ec77e703a6b79b66c3612ec99a184b412e8a1c79",
+    "lean/SEAKernelConstructionAgreement.lean": "66470475c7b16a46bf575826cac3abdf30b20f05e42047533dd7930c7cc6da64",
+    "lean/AuditSEAKernelConstructionAgreement.lean": "e304ba5d5d918cc90f20b1bd4e0cd27b76295e80c194025c50d81dbe116b3391",
+    "lean/lakefile.toml": "d9546b87e00833b0f0cd59a2be348b8c23e5315a8ba452cec7b6a01de369a991",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "53b2764d84e28748a2afa7c13230c5f4c9cbbd8306ea3b009e4e88200741c672",
+    "scripts/check_mathematical_proofs.py": "18f7f3f0582a5b19dfa5eb86f7087ba5a97aa7fee1201d38f4dc9f8a456f8449",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
@@ -11546,7 +11724,255 @@
     "Cryptopals.SEACoefficientNativeBounds.output_copy_inside",
     "Cryptopals.SEACoefficientNativeBounds.output_shape",
     "Cryptopals.SEACoefficientNativeBounds.auxiliary_return_iff",
-    "Cryptopals.SEACoefficientNativeBounds.auxiliary_complete_cost"
+    "Cryptopals.SEACoefficientNativeBounds.auxiliary_complete_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.comparison_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.advance_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.control_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.log_initial_canonical",
+    "Cryptopals.SEAKernelSeriesPrograms.log_prepare_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.exp_initial_canonical",
+    "Cryptopals.SEAKernelSeriesPrograms.exp_container_work",
+    "Cryptopals.SEAKernelSeriesPrograms.exp_prepare_cost",
+    "Cryptopals.SEAKernelSeriesPrograms.log_failed_prefix_kept",
+    "Cryptopals.SEAKernelSeriesPrograms.exp_failed_prefix_kept",
+    "Cryptopals.SEAKernelSeriesCost.log_prepare_bounded",
+    "Cryptopals.SEAKernelSeriesCost.log_step_bounded",
+    "Cryptopals.SEAKernelSeriesCost.log_rows_bounded",
+    "Cryptopals.SEAKernelSeriesCost.logarithm_complete_bounded",
+    "Cryptopals.SEAKernelSeriesCost.logarithm_complete_cost",
+    "Cryptopals.SEAKernelSeriesCost.exp_prepare_bounded",
+    "Cryptopals.SEAKernelSeriesCost.exp_step_bounded",
+    "Cryptopals.SEAKernelSeriesCost.exp_rows_bounded",
+    "Cryptopals.SEAKernelSeriesCost.exponential_complete_bounded",
+    "Cryptopals.SEAKernelSeriesCost.exponential_complete_cost",
+    "Cryptopals.SEAKernelSeriesStructure.log_step_witness",
+    "Cryptopals.SEAKernelSeriesStructure.exp_step_witness",
+    "Cryptopals.SEAKernelSeriesStructure.log_step_untouched",
+    "Cryptopals.SEAKernelSeriesStructure.exp_step_untouched",
+    "Cryptopals.SEAKernelSeriesStructure.log_rows_initial",
+    "Cryptopals.SEAKernelSeriesStructure.exp_rows_initial",
+    "Cryptopals.SEAKernelSeriesStructure.log_rows_future_zero",
+    "Cryptopals.SEAKernelSeriesStructure.exp_rows_future_zero",
+    "Cryptopals.SEAKernelSeriesUnits.log_units_of_characteristic",
+    "Cryptopals.SEAKernelSeriesUnits.log_units_force_characteristic",
+    "Cryptopals.SEAKernelSeriesUnits.log_units_iff",
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_of_characteristic",
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_force_characteristic",
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_iff",
+    "Cryptopals.SEAKernelSeriesUnits.log_returned_unit",
+    "Cryptopals.SEAKernelSeriesUnits.exp_returned_unit",
+    "Cryptopals.SEAKernelSeriesCompletion.log_step_returns",
+    "Cryptopals.SEAKernelSeriesCompletion.exp_step_returns",
+    "Cryptopals.SEAKernelSeriesCompletion.log_rows_return_of_units",
+    "Cryptopals.SEAKernelSeriesCompletion.exp_rows_return_of_units",
+    "Cryptopals.SEAKernelSeriesCompletion.log_rows_require_reached_units",
+    "Cryptopals.SEAKernelSeriesCompletion.exp_rows_require_reached_units",
+    "Cryptopals.SEAKernelSeriesCompletion.logarithm_return_iff_characteristic",
+    "Cryptopals.SEAKernelSeriesCompletion.exponential_return_iff_characteristic",
+    "Cryptopals.SEAKernelSeriesCompletion.logarithm_crossed_rejects",
+    "Cryptopals.SEAKernelSeriesCompletion.exponential_crossed_rejects",
+    "Cryptopals.SEAKernelSeriesMeaning.log_initial_refines",
+    "Cryptopals.SEAKernelSeriesMeaning.log_row_field",
+    "Cryptopals.SEAKernelSeriesMeaning.log_rows_refine",
+    "Cryptopals.SEAKernelSeriesMeaning.logarithm_returned_coefficient",
+    "Cryptopals.SEAKernelSeriesMeaning.exp_initial_refines",
+    "Cryptopals.SEAKernelSeriesMeaning.exp_row_field",
+    "Cryptopals.SEAKernelSeriesMeaning.exp_rows_refine",
+    "Cryptopals.SEAKernelSeriesMeaning.exponential_returned_coefficient",
+    "Cryptopals.SEAKernelSeriesMeaning.logarithm_prefix_congr",
+    "Cryptopals.SEAKernelSeriesMeaning.exponential_prefix_congr",
+    "Cryptopals.SEAKernelSeriesVisits.planned_terms_succ",
+    "Cryptopals.SEAKernelSeriesVisits.planned_terms_exact",
+    "Cryptopals.SEAKernelSeriesVisits.evaluated_bounds",
+    "Cryptopals.SEAKernelSeriesVisits.failed_prefix_adds_no_visits",
+    "Cryptopals.SEAKernelSeriesVisits.reached_row_adds_all_terms",
+    "Cryptopals.SEAKernelSeriesVisits.returned_exact",
+    "Cryptopals.SEAKernelSeriesVisits.complete_visits",
+    "Cryptopals.SEAKernelSeriesVisits.complete_multiplications",
+    "Cryptopals.SEAKernelSeriesVisits.unconditional_multiplication_bound",
+    "Cryptopals.SEAKernelSeriesCompose.after_log_bounded",
+    "Cryptopals.SEAKernelSeriesCompose.complete_bounded",
+    "Cryptopals.SEAKernelSeriesCompose.complete_cost",
+    "Cryptopals.SEAKernelSeriesCompose.returned_witness",
+    "Cryptopals.SEAKernelSeriesCompose.return_iff_characteristic",
+    "Cryptopals.SEAKernelSeriesCompose.crossed_characteristic_rejects",
+    "Cryptopals.SEAKernelSeriesCompose.returned_logarithm",
+    "Cryptopals.SEAKernelSeriesCompose.returned_exponential",
+    "Cryptopals.SEAKernelSeriesNativeBounds.seed_inside",
+    "Cryptopals.SEAKernelSeriesNativeBounds.log_array_access",
+    "Cryptopals.SEAKernelSeriesNativeBounds.exp_array_access",
+    "Cryptopals.SEAKernelSeriesNativeBounds.log_native_controls",
+    "Cryptopals.SEAKernelSeriesNativeBounds.exp_native_controls",
+    "Cryptopals.SEAKernelSeriesNativeBounds.auxiliary_completion_boundary",
+    "Cryptopals.SEAKernelSeriesNativeBounds.coefficient_domain_implies_series_domain",
+    "Cryptopals.SEAKernelDenseProduct.fixed_precision_pairs",
+    "Cryptopals.SEAKernelDenseProduct.coefficient_value",
+    "Cryptopals.SEAKernelDenseProduct.coefficient_bits",
+    "Cryptopals.SEAKernelDenseProduct.coefficient_cost",
+    "Cryptopals.SEAKernelDenseProduct.csharp_products",
+    "Cryptopals.SEAKernelDenseProduct.python_products_bound",
+    "Cryptopals.SEAKernelDenseProduct.raw_length",
+    "Cryptopals.SEAKernelDenseProduct.raw_coefficient",
+    "Cryptopals.SEAKernelDenseProduct.raw_bounds",
+    "Cryptopals.SEAKernelDenseProduct.raw_cost",
+    "Cryptopals.SEAKernelDenseProduct.csharp_total_products",
+    "Cryptopals.SEAKernelDenseProduct.python_total_products_bound",
+    "Cryptopals.SEAKernelDenseProduct.host_raw_values_agree",
+    "Cryptopals.SEAKernelNormalizeWork.values_erasure",
+    "Cryptopals.SEAKernelNormalizeWork.result_length",
+    "Cryptopals.SEAKernelNormalizeWork.complete_cost",
+    "Cryptopals.SEAKernelNormalizeWork.result_canonical",
+    "Cryptopals.SEAKernelNormalizeWork.canonical_getD",
+    "Cryptopals.SEAKernelNormalizeWork.canonical_bits",
+    "Cryptopals.SEAKernelNormalizeWork.canonical_of_getD",
+    "Cryptopals.SEAKernelNormalizeWork.result_coefficient",
+    "Cryptopals.SEAKernelNormalizeWork.result_field",
+    "Cryptopals.SEAKernelNormalizeWork.host_values_agree",
+    "Cryptopals.SEAKernelMultiplyWork.result_length",
+    "Cryptopals.SEAKernelMultiplyWork.result_canonical",
+    "Cryptopals.SEAKernelMultiplyWork.result_bits",
+    "Cryptopals.SEAKernelMultiplyWork.complete_cost",
+    "Cryptopals.SEAKernelMultiplyWork.result_coefficient",
+    "Cryptopals.SEAKernelMultiplyWork.host_values_agree",
+    "Cryptopals.SEAKernelPowerBuffers.one_length",
+    "Cryptopals.SEAKernelPowerBuffers.one_coefficient",
+    "Cryptopals.SEAKernelPowerBuffers.one_canonical",
+    "Cryptopals.SEAKernelPowerBuffers.one_field",
+    "Cryptopals.SEAKernelPowerBuffers.unit_length",
+    "Cryptopals.SEAKernelPowerBuffers.unit_canonical",
+    "Cryptopals.SEAKernelPowerBuffers.unit_field",
+    "Cryptopals.SEAKernelPowerBuffers.unit_events_bound",
+    "Cryptopals.SEAKernelPowerBuffers.unit_events_exact",
+    "Cryptopals.SEAKernelPowerBuffers.unit_complete_cost",
+    "Cryptopals.SEAKernelPowerPrograms.current_length",
+    "Cryptopals.SEAKernelPowerPrograms.current_canonical",
+    "Cryptopals.SEAKernelPowerPrograms.current_bits",
+    "Cryptopals.SEAKernelPowerPrograms.complete_cost",
+    "Cryptopals.SEAKernelPowerPrograms.retained_last",
+    "Cryptopals.SEAKernelPowerPrograms.retained_previous",
+    "Cryptopals.SEAKernelPowerPrograms.retained_at",
+    "Cryptopals.SEAKernelPowerPrograms.retained_future",
+    "Cryptopals.SEAKernelPowerPrograms.retained_length",
+    "Cryptopals.SEAKernelPowerPrograms.retained_canonical",
+    "Cryptopals.SEAKernelPowerMeaning.current_field",
+    "Cryptopals.SEAKernelPowerMeaning.retained_field",
+    "Cryptopals.SEAKernelPowerMeaning.unit_retained_field",
+    "Cryptopals.SEAKernelPowerMeaning.retained_formal_power",
+    "Cryptopals.SEAKernelPowerMeaning.power_prefix_congr",
+    "Cryptopals.SEAKernelPowerMeaning.current_host_agreement",
+    "Cryptopals.SEAKernelPowerMeaning.retained_host_agreement",
+    "Cryptopals.SEAKernelPowerVisits.csharp_products_exact",
+    "Cryptopals.SEAKernelPowerVisits.python_products_bound",
+    "Cryptopals.SEAKernelPowerVisits.source_operand_lengths",
+    "Cryptopals.SEAKernelPowerVisits.source_pair_indices",
+    "Cryptopals.SEAKernelPowerVisits.complete_csharp_products",
+    "Cryptopals.SEAKernelResidualRow.raw_bits",
+    "Cryptopals.SEAKernelResidualRow.complete_cost",
+    "Cryptopals.SEAKernelResidualRow.result_canonical",
+    "Cryptopals.SEAKernelResidualRow.result_field",
+    "Cryptopals.SEAKernelResidualRow.host_values_agree",
+    "Cryptopals.SEAKernelResidualLoop.source_indices",
+    "Cryptopals.SEAKernelResidualLoop.run_canonical",
+    "Cryptopals.SEAKernelResidualLoop.complete_cost",
+    "Cryptopals.SEAKernelResidualLoop.untouched",
+    "Cryptopals.SEAKernelResidualLoop.next_cell_unmodified",
+    "Cryptopals.SEAKernelResidualMeaning.run_field",
+    "Cryptopals.SEAKernelResidualMeaning.complete_field",
+    "Cryptopals.SEAKernelExtractionPrograms.initial_cost",
+    "Cryptopals.SEAKernelExtractionPrograms.initial_valid",
+    "Cryptopals.SEAKernelExtractionPrograms.outer_control_cost",
+    "Cryptopals.SEAKernelExtractionPrograms.step_valid",
+    "Cryptopals.SEAKernelExtractionPrograms.step_cost",
+    "Cryptopals.SEAKernelExtractionPrograms.run_valid",
+    "Cryptopals.SEAKernelExtractionPrograms.complete_cost",
+    "Cryptopals.SEAKernelExtractionPrograms.written_kernel_cell",
+    "Cryptopals.SEAKernelExtractionPrograms.other_kernel_cell",
+    "Cryptopals.SEAKernelExtractionMeaning.initial_refines",
+    "Cryptopals.SEAKernelExtractionMeaning.step_refines",
+    "Cryptopals.SEAKernelExtractionMeaning.run_refines",
+    "Cryptopals.SEAKernelExtractionMeaning.complete_kernel_coefficient",
+    "Cryptopals.SEAKernelExtractionMeaning.complete_series_kernel",
+    "Cryptopals.SEAKernelExtractionMeaning.complete_residual_field_zero",
+    "Cryptopals.SEAKernelExtractionMeaning.complete_series_monic",
+    "Cryptopals.SEAKernelZeroScan.true_iff",
+    "Cryptopals.SEAKernelZeroScan.head_cost",
+    "Cryptopals.SEAKernelZeroScan.complete_cost",
+    "Cryptopals.SEAKernelZeroScan.checks_bound",
+    "Cryptopals.SEAKernelZeroScan.zero_checks_exact",
+    "Cryptopals.SEAKernelZeroScan.rejecting_head",
+    "Cryptopals.SEAKernelExtractionChecks.values_length",
+    "Cryptopals.SEAKernelExtractionChecks.values_bits",
+    "Cryptopals.SEAKernelExtractionChecks.zero_scan_iff",
+    "Cryptopals.SEAKernelExtractionChecks.copy_bound",
+    "Cryptopals.SEAKernelExtractionChecks.complete_cost",
+    "Cryptopals.SEAKernelExtractionChecks.returns_of_checks",
+    "Cryptopals.SEAKernelExtractionChecks.returned_value",
+    "Cryptopals.SEAKernelExtractionChecks.complete_residual_zero",
+    "Cryptopals.SEAKernelExtractionChecks.complete_monic",
+    "Cryptopals.SEAKernelHeaderWork.trial_value",
+    "Cryptopals.SEAKernelHeaderWork.trial_accepts_iff",
+    "Cryptopals.SEAKernelHeaderWork.trial_work",
+    "Cryptopals.SEAKernelHeaderWork.trial_cost",
+    "Cryptopals.SEAKernelHeaderWork.accepted_iff",
+    "Cryptopals.SEAKernelHeaderWork.complete_cost",
+    "Cryptopals.SEAKernelHeaderWork.accepts_valid",
+    "Cryptopals.SEAKernelHeaderWork.host_value_agreement",
+    "Cryptopals.SEAKernelCoefficientInputs.returned_length",
+    "Cryptopals.SEAKernelCoefficientInputs.returned_canonical",
+    "Cryptopals.SEAKernelCoefficientInputs.returned_cells_canonical",
+    "Cryptopals.SEAKernelCoefficientInputs.complete_bounded",
+    "Cryptopals.SEAKernelCoefficientInputs.returned_host_coefficient",
+    "Cryptopals.SEAKernelCoefficientInputs.return_iff_characteristic",
+    "Cryptopals.SEAKernelConstructionPrograms.degree_cost",
+    "Cryptopals.SEAKernelConstructionPrograms.header_bounded",
+    "Cryptopals.SEAKernelConstructionPrograms.after_series_bounded",
+    "Cryptopals.SEAKernelConstructionPrograms.after_coefficients_bounded",
+    "Cryptopals.SEAKernelConstructionPrograms.body_bounded",
+    "Cryptopals.SEAKernelConstructionPrograms.complete_bounded",
+    "Cryptopals.SEAKernelConstructionPrograms.complete_cost",
+    "Cryptopals.SEAKernelConstructionMeaning.power_table",
+    "Cryptopals.SEAKernelConstructionMeaning.after_series_returns",
+    "Cryptopals.SEAKernelConstructionMeaning.after_series_coefficient",
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_returns",
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_witness",
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_coefficient",
+    "Cryptopals.SEAKernelConstructionCompletion.body_witness",
+    "Cryptopals.SEAKernelConstructionCompletion.body_returns",
+    "Cryptopals.SEAKernelConstructionCompletion.body_return_iff_characteristic",
+    "Cryptopals.SEAKernelConstructionCompletion.header_returns",
+    "Cryptopals.SEAKernelConstructionCompletion.returned_body",
+    "Cryptopals.SEAKernelConstructionCompletion.return_iff_characteristic",
+    "Cryptopals.SEAKernelConstructionCompletion.crossed_characteristic_rejects",
+    "Cryptopals.SEAKernelConstructionIndices.power_array_access",
+    "Cryptopals.SEAKernelConstructionIndices.retained_table_access",
+    "Cryptopals.SEAKernelConstructionIndices.extraction_array_access",
+    "Cryptopals.SEAKernelConstructionIndices.extraction_direction",
+    "Cryptopals.SEAKernelConstructionIndices.source_unit_shape",
+    "Cryptopals.SEAKernelConstructionIndices.native_power_controls",
+    "Cryptopals.SEAKernelConstructionIndices.native_extraction_controls",
+    "Cryptopals.SEAKernelConstructionIndices.signed_reverse_counter",
+    "Cryptopals.SEAKernelConstructionIndices.signed_reverse_exit",
+    "Cryptopals.SEAKernelConstructionHost.polynomial_coefficient",
+    "Cryptopals.SEAKernelConstructionHost.body_answer",
+    "Cryptopals.SEAKernelConstructionHost.body_coefficient",
+    "Cryptopals.SEAKernelConstructionHost.body_polynomial",
+    "Cryptopals.SEAKernelConstructionHost.returned_answer",
+    "Cryptopals.SEAKernelConstructionHost.returned_polynomial",
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_next",
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_rows",
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_coefficient",
+    "Cryptopals.SEAKernelSeriesNaturality.map_unit",
+    "Cryptopals.SEAKernelSeriesNaturality.map_logarithm",
+    "Cryptopals.SEAKernelSeriesNaturality.map_exponential",
+    "Cryptopals.SEAKernelSeriesNaturality.map_power",
+    "Cryptopals.SEAKernelSeriesNaturality.map_normalized_cell",
+    "Cryptopals.SEAKernelSeriesNaturality.map_extracted_prefix",
+    "Cryptopals.SEAKernelSeriesNaturality.map_kernel_coefficient",
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_kernel",
+    "Cryptopals.SEAKernelConstructionGeometry.returned_actual_kernel_prime_extension",
+    "Cryptopals.SEAKernelConstructionAgreement.returned_arrays_equal",
+    "Cryptopals.SEAKernelConstructionAgreement.accepted_other_host",
+    "Cryptopals.SEAKernelConstructionAgreement.host_value_agreement"
   ],
   "axiomDependencies": {
     "Cryptopals.SubgroupArithmetic57.gcd_loop_correct": [
@@ -49183,6 +49609,1193 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.comparison_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.advance_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.control_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.log_initial_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.log_prepare_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.exp_initial_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.exp_container_work": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.exp_prepare_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.log_failed_prefix_kept": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesPrograms.exp_failed_prefix_kept": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.log_prepare_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.log_step_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.log_rows_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.logarithm_complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.logarithm_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.exp_prepare_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.exp_step_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.exp_rows_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.exponential_complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCost.exponential_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.log_step_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.exp_step_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.log_step_untouched": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.exp_step_untouched": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.log_rows_initial": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.exp_rows_initial": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.log_rows_future_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesStructure.exp_rows_future_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.log_units_of_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.log_units_force_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.log_units_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_of_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_force_characteristic": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.exp_units_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.log_returned_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesUnits.exp_returned_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.log_step_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.exp_step_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.log_rows_return_of_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.exp_rows_return_of_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.log_rows_require_reached_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.exp_rows_require_reached_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.logarithm_return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.exponential_return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.logarithm_crossed_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompletion.exponential_crossed_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.log_initial_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.log_row_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.log_rows_refine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.logarithm_returned_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.exp_initial_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.exp_row_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.exp_rows_refine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.exponential_returned_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.logarithm_prefix_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesMeaning.exponential_prefix_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.planned_terms_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.planned_terms_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.evaluated_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.failed_prefix_adds_no_visits": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.reached_row_adds_all_terms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.returned_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.complete_visits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.complete_multiplications": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesVisits.unconditional_multiplication_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.after_log_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.returned_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.crossed_characteristic_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.returned_logarithm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesCompose.returned_exponential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.seed_inside": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.log_array_access": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.exp_array_access": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.log_native_controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.exp_native_controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.auxiliary_completion_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNativeBounds.coefficient_domain_implies_series_domain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.fixed_precision_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.coefficient_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.coefficient_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.coefficient_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.csharp_products": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.python_products_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.raw_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.raw_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.raw_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.raw_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.csharp_total_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.python_total_products_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelDenseProduct.host_raw_values_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.values_erasure": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.result_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.result_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.canonical_getD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.canonical_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.canonical_of_getD": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.result_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.result_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelNormalizeWork.host_values_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.result_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.result_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.result_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.result_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelMultiplyWork.host_values_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.one_length": [
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.one_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.one_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.one_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_events_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_events_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerBuffers.unit_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.current_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.current_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.current_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_last": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_previous": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_at": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_future": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerPrograms.retained_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.current_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.retained_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.unit_retained_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.retained_formal_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.power_prefix_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.current_host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerMeaning.retained_host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerVisits.csharp_products_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerVisits.python_products_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerVisits.source_operand_lengths": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerVisits.source_pair_indices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelPowerVisits.complete_csharp_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualRow.raw_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualRow.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualRow.result_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualRow.result_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualRow.host_values_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualLoop.source_indices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualLoop.run_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualLoop.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualLoop.untouched": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualLoop.next_cell_unmodified": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualMeaning.run_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelResidualMeaning.complete_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.initial_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.initial_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.outer_control_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.step_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.step_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.run_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.written_kernel_cell": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionPrograms.other_kernel_cell": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.initial_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.step_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.run_refines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.complete_kernel_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.complete_series_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.complete_residual_field_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionMeaning.complete_series_monic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.true_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.head_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.checks_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.zero_checks_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelZeroScan.rejecting_head": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.values_length": [
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.values_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.zero_scan_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.copy_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.returns_of_checks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.returned_value": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.complete_residual_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelExtractionChecks.complete_monic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.trial_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.trial_accepts_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.trial_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.trial_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.accepted_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.accepts_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelHeaderWork.host_value_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.returned_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.returned_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.returned_cells_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.returned_host_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelCoefficientInputs.return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.degree_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.header_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.after_series_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.after_coefficients_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.body_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionPrograms.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.power_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.after_series_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.after_series_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionMeaning.after_coefficients_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.body_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.body_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.body_return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.header_returns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.returned_body": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.return_iff_characteristic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionCompletion.crossed_characteristic_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.power_array_access": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.retained_table_access": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.extraction_array_access": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.extraction_direction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.source_unit_shape": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.native_power_controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.native_extraction_controls": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.signed_reverse_counter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionIndices.signed_reverse_exit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.polynomial_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.body_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.body_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.body_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.returned_answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionHost.returned_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_unit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_logarithm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_exponential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_normalized_cell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_extracted_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_kernel_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelSeriesNaturality.map_host_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionGeometry.returned_actual_kernel_prime_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionAgreement.returned_arrays_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionAgreement.accepted_other_host": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAKernelConstructionAgreement.host_value_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "symbolicQueryEndpointLimit": 1000,
@@ -50319,6 +51932,19 @@
       "querySourceSha256": "3e2fcaac63872e674d238bd8bd31ac1dd3dd3706ad29cbae6efbd9856d5df622"
     },
     {
+      "name": "KernelGeometryPrograms",
+      "modules": [
+        "SEAKernelConstructionHost",
+        "SEAKernelSeriesNaturality",
+        "SEAKernelConstructionGeometry",
+        "SEAKernelConstructionAgreement"
+      ],
+      "theorems": 21,
+      "memoryCapMiB": 3072,
+      "exitCode": 0,
+      "querySourceSha256": "c329241d85f0a3f15d70d839f2b145a22ea0d0d3935a97839624b105d119516c"
+    },
+    {
       "name": "CoefficientPrograms",
       "modules": [
         "SEAUnreducedTripleWork",
@@ -50351,14 +51977,43 @@
         "SEACoefficientCompareWork",
         "SEACoefficientBufferWork",
         "SEACoefficientCheckedWork",
-        "SEACoefficientNativeBounds"
+        "SEACoefficientNativeBounds",
+        "SEAKernelSeriesPrograms",
+        "SEAKernelSeriesCost",
+        "SEAKernelSeriesStructure",
+        "SEAKernelSeriesUnits",
+        "SEAKernelSeriesCompletion",
+        "SEAKernelSeriesMeaning",
+        "SEAKernelSeriesVisits",
+        "SEAKernelSeriesCompose",
+        "SEAKernelSeriesNativeBounds",
+        "SEAKernelDenseProduct",
+        "SEAKernelNormalizeWork",
+        "SEAKernelMultiplyWork",
+        "SEAKernelPowerBuffers",
+        "SEAKernelPowerPrograms",
+        "SEAKernelPowerMeaning",
+        "SEAKernelPowerVisits",
+        "SEAKernelResidualRow",
+        "SEAKernelResidualLoop",
+        "SEAKernelResidualMeaning",
+        "SEAKernelExtractionPrograms",
+        "SEAKernelExtractionMeaning",
+        "SEAKernelZeroScan",
+        "SEAKernelExtractionChecks",
+        "SEAKernelHeaderWork",
+        "SEAKernelCoefficientInputs",
+        "SEAKernelConstructionPrograms",
+        "SEAKernelConstructionMeaning",
+        "SEAKernelConstructionCompletion",
+        "SEAKernelConstructionIndices"
       ],
-      "theorems": 271,
+      "theorems": 498,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "cf02c784f2b7306a2d26df5df328e4cca4cf45e80940d3ae75a2f71720f997e6"
+      "querySourceSha256": "c07f19b8131ba51ee9d67d626fa45bf10d22912ab3ec08652b8c7826dff2c9b1"
     }
   ],
-  "focusedConfigurationSha256": "8c2c41f3818f0597fb10dd1b6a0f122a09e91660d49ca31d241291962d95dc4c",
+  "focusedConfigurationSha256": "bb9d28c334d0aaf4cb44011c07be86b55c6dce7095059b01f5376f69e64e8279",
   "scope": "Pure mathematical generalized CRT solution sets, signed integer arithmetic, finite group search, first-insert tables, counted loop bounds, cyclic coordinate coverage, signed solution classes and integer lattice preservation; finite affine selection, exact factored orders and computed projected-power reconstruction. Exact ceiling-width square-free helper guards, nested-array lattice updates and the certified finite row receipt are included. The manual integer Newton loop has exact floor-root and logarithmic iteration-count theorems. Concrete curve-point orders are established without a module assumption on the full cofactor-bearing curve group. Manual rational normalization, signed nearest-integer rounding, finite dot/projection loops and local Gram-Schmidt size/swap identities are included. The scaled basis layout has a structural full-rank proof in every dimension, with the published host matrix identified as an instance. The complete finite Gram-Schmidt construction preserves prefix spans, orthogonality and positivity on independent input. Its used coefficient and norm tables reconstruct every input row, and independent nonempty input passes the actual zero-norm guard. The published host matrix instantiates this initialization without supplied orthogonal data. A global unit-triangular state invariant connects integer rows, orthogonal witnesses and the used source tables. Actual table initialization, integer and descending size reductions, complete adjacent swaps, finite instruction replay and the delta=99/100 outer iteration preserve that invariant and the integer lattice. The processed prefix is preserved across both source branches; reaching the end index gives the reduction inequalities. Every prefix Gram determinant equals its rational norm product; the global potential is a positive integer with the exact swap ratio. The complete source-shaped loop terminates and returns a valid reduced basis of the same integer lattice on independent input. Initial coefficient height gives an explicit polynomial potential-bit budget and swap/outer-iteration bound, instantiated on the published matrix. All reached outer states have uniform orthogonal-norm and integer-row bounds. Every internal descending frontier preserves those norms and has proved bounds on row coordinates, used coefficients, selected integer multipliers and raw integer coordinate arithmetic. Explicit polynomial binary exponents depend only on input dimensions/height; the published matrix instantiates the all-execution/frontier theorems. An integer Gram-adjugate numerator identifies every source prefix projection residual. Prefix spans and projection uniqueness give uniqueness of orthogonal witnesses, norms and used coefficients. Exact adjacent Gram-determinant ratios supply common denominators for stored coordinates/norms/coefficients; normalized numerator and denominator binary bounds follow throughout reached source frontiers and initialization projection prefixes. Guarded fresh Gram-Schmidt plus finite size/Lovasz scans accepts the total reducer's output on independent nonempty input at the source delta=99/100. Raw rational pair heights and nonincreasing normalization magnitudes cover both manual routes, including Python subtraction's extra negation/normalization and canonical agreement. The actual handwritten Euclidean recurrence has a two-step halving and quantitative iteration bound. An explicit elementary integer bit-cost model bounds source normalization, scalar operations, comparisons and signed rounding. All normalized finite dot-accumulator prefixes retain a common denominator with proved representation bounds; the literal source initialization dot and squared-norm prefixes instantiate these bounds, including the published matrix. This scalar model does not verify arbitrary-precision runtime internals or measured runtime. Canonical field bridges compose every manual normalized scalar operation. The literal dot recurrence has raw product/sum, gcd, per-step work and exact two-scalars-per-coordinate bounds. Input height supplies actual initialization dot and cached-norm projection-loop work bounds, including every reached residual prefix. Every source swap/size/Lovasz scalar expression node has derived representation bounds. Literal scalar call graphs bound both manual subtraction routes; reached used fields instantiate swap work including its zero-norm guard and all later-row updates. The published matrix instantiates these bounds without a supplied trace or temporary-size premise. The complete source initialization fold, constructors, norm guards, indexed-data charges, descending rounding/zero-skip/integer-row/coefficient/pivot loops and outer controller now have composed work bounds. A proved linear final-row height supplies fresh recomputation and size/Lovasz scan costs. Both host square expressions are identified. The whole default untraced independent-input reducer plus fresh checker is bounded by an explicit positive-coefficient degree-eleven polynomial in rows+columns+input-height+1. Ring checks every expanded coefficient. This is the stated elementary bit-cost model, not runtime/GC internals, optional arbitrary callbacks or a time prediction. Reducedness implies adjacent norm ratios, all-row bounds, first-vector approximation against every nonzero integer lattice vector, and prefix/full Gram-determinant product and Hermite bounds. A proved dimension argument handles independent competitors. Actual squared successive minima are attained, monotone, positive at positive rank and lattice-invariant. Integer Gram determinants bridge rational and real linear independence; the minima are least among all real squared radii for explicit Euclidean sums of squares. These quality theorems concern the actual computed output and original input lattice, minima and determinant. Full Gram volume is preserved. The published input instantiates quality together with program work. Relative basis primitivity gives both signs under an explicit direction gap excluding all integer multiples; a finite orthogonal certificate suffices for that gap. The stronger all-vector gap excluding only zero and the two signs is proved impossible from dimension six because of the doubled vector. Exact published branch-to-receipt composition is included; a justified wider extraction domain remains separate. A complete decision checker enforces every descending index and exact rounding choice, including zero decisions, actual Lovasz branches and forward transitions. Acceptance identifies a unique total source execution, final state, iteration count and exact integer/nested-array replay. The source computes an accepting complete trace without a supplied schedule. Sparse operation counts are at most rows times iterations; explicit published bounds follow. Eighteen kernel controls cover half signs, zeros, incorrect choices, incorrect branches, incomplete schedules and extra rounds. A single executable published-certificate guard composes with the already certified row receipt to identify row one. The full 9966-round published schedule passes this guard through bounded kernel checks and structural composition, identifying the actual source output, its exact iteration count and row one. The fixed lattice contains a shorter vector outside the specified witness's direction, proving even the meaningful first-vector direction gap false for this witness. Thus its actual certificate must preserve row-one correspondence. Canonical decision tables retain every used coefficient and norm while assigning zero to undefined unused cells. The original triangular identities prove size/swap/round projection exactly. A finite segment checker skips zero updates and composes checked cache endpoints; full accepted segments lift to the existing complete source checker. No numerical snapshot is trusted. A closed-form diagonal decomposition and uniqueness identify the actual scaled-basis initialization; its first numeric table is kernel checked. Prefix coordinates identify the actual integer sublattice and prove saturation. A finite orthogonal separation certificate isolates whole short prefixes of computed output, with an explicit reference-derived admissible radius. This does not assert that the fixed instance meets that geometric premise. Planar integer readout resolves both unit signs and arbitrary integer axis shifts modulo the positive modulus; suitable-row existence remains separate from this arithmetic implication. The actual total reducer's oriented readout is proved under a meaningful direction gap, derived from an explicit finite orthogonal reference certificate for the same integer lattice. Both signs and canonical representatives are covered; the fixed published target uses its separate exact row-one certificate. Canonical polynomial coefficient lists have unique field meaning; unit tests, division by one and congruent monic gcds are exact. A symbolic-width Frobenius cache law is instantiated at 128 bits. The actual cached DDF state derives its invariant across both unit-skipping and exact-division/modulus-reduction branches. The optimized early-stop loop terminates by decreasing list length minus degree index, preserves its product and emits classified nonunit buckets plus an irreducible terminal tail. Output degree labels are strictly increasing. Its derivative-gcd input guard accepts every valid square-free input and rejects exactly the nonsquare-free cases on the stated nonzero monic canonical domain. The actual cached gcd divides the current polynomial; the exact-quotient remainder guard always accepts the computed nonunit split. Any computed proper gcd constructs exact coprime EDF children with strictly smaller degrees. Manual binary polynomial modular powers have quotient/evaluation semantics and exponent-bit work bounds. Finite-component cardinality and the preliminary unit gcd derive the cubic identity; the exact eight mixed coefficient seeds and cubic component-selection gcd are identified. The separate linear path uses eight mixed seeds followed by only the 128 descending-bit multiples of X, with first-match completeness and at most 136 tests. The guarded cubic prefix uses at most 16 gcd tests and eight modular powers. Dimension checks, the degree base case, both prefixes, complete trace fallback and exact left-then-right recursion compose into irreducible output with product reconstruction, degree labels, exact leaf/split counts and a degree-quadratic bound on total gcd tests. No random splitter law is assigned to deterministic seeds. Yun's word-level unit guard, omitted unit layers, exact divisions and multiplicity increments refine its polynomial loop. Every source invariant is initialized and preserved. Terminal remaining is exactly one and its repeated polynomial passes the actual indexed odd-coefficient check. The indexed even-coefficient square-root list is exact, halves degree and initializes a smaller canonical monic input. Complete inseparable recursion, multiplicity doubling and manual stable sorting reconstruct the original polynomial with square-free pairwise-coprime positive layers. Equal-key subsequences and all multiplicities are preserved. Total Yun rounds are at most twice input degree; square-root depth is bounded by its bit length; output size, actual sort candidates and complete manual-sort work have degree bounds. The coefficient-count multiplicity budget is exactly polynomial degree. Computed square-free layers feed the actual cached DDF and source EDF loops, preserving source multiplicities, exact irreducible products and pairwise coprimality of all final factors. Each returned factor is traced to its computed multiplicity layer. Public manual monic normalization restores the original leading coefficient; exact word reconstruction, zero rejection and the explicit constant branch are proved for raw coefficient lists. A manual fixed-width radix renderer proves numeric coefficient tuple order equivalent to 32-digit lowercase hexadecimal ordinal order, including leading zeros. Manual stable final sorting preserves products, irreducibility, exponents and both host orders. Every returned exponent is the exact algebraic multiplicity; all monic irreducible divisors occur uniquely and factors do not repeat. The actual shrinking-remainder trial divisor loop returns exactly the degree's prime divisors. The cached Rabin loop's word gcd screens and final reduced-list equality accept exactly irreducible normalized inputs. Counted early stopping has at most n Frobenius rounds/gcds and 128*n squarings. The manual shrinking degree-budget/canonical/monic/Rabin/reconstruction postcondition checker is sound and accepts the computed sorted result. Python trimmed input and the C# additional canonical-input guard are covered. The complete checked mathematical pipeline rejects exactly zero and terminates successfully on every nonzero input. This closes M07 mathematics, not protocol execution or native runtime/library implementation verification. For M08, exact bit-vector/integer unpacking preserves binary coefficients, and independence implies injectivity of an arbitrary-width packed signature on the 17 selected directions. The actual paired subset-XOR selector's first 17 vectors retain their source signatures and independence. The existing kernel-basis certificate supplies the size guard. The same returned window, rather than an existential replacement, reaches a nonzero distinguishable vector annihilated by any 16-bit linear constraint within 131071 positive Gray indices, also for the exact bounded running integer XOR accumulator. No public-signature identity-minor or signature-injectivity premise is supplied to that composition. M09.1 composes dimension-parametric integer packing/truncation, manual shifted parity, transpose and exact nested row-major lists, including zero sizes, with the existing full-width source rows. M09.2 proves exact first qualifying pivot/minimum and empty-search conditions, counted search, computed swap and conditional XOR sweep, pivot-column clearing and preservation of prior zero-tail columns. The actual computed operation trace preserves row span, kernel and source provenance. Unsigned packed operations and the literal saved-pivot sweep refine this stage, retain width bounds, and have the same cleared/prior column bits. M09.3 proves the entire finite column controller: increasing pivots, global unit minor, leading zeros and unprocessed zero-tail invariant, including skipped columns and early full-row completion. The actual pivot count is the coefficient rank; column projection commutes with the computed trace, including an unpivoted affine right-hand side. The packed controller refines it and preserves bounds. Actual width masking and zero-row filtering preserve span, kernel and rank and retain original indices and one-bit provenance masks. The complete packed pipeline has the original rank, exact RREF columns/leading zeros, zero remaining rows and computed bounded original-row provenance. There are at most w visited columns, 2*w*r row-search/sweep visits and w*(r+1) emitted elementary operations, in the stated loop-unit model. Zero sizes and budgets are included. No preprocessing or RREF certificate is supplied. M09.4 computes exactly the ordered nonpivot coordinates and derives rank+nullity=width. The literal packed free-bit/pivot-bit OR loop equals the abstract free vector; the returned vectors are bounded, nonzero, independent and span the original kernel. Empty/full kernels and zero sizes are included. Original-row provenance replays as exact bounded integers and agrees with the low-bit XOR loop. The executable finite-array certificate core checks all bounds, distinctness, provenance, both minors and manual original equations; acceptance proves the complete kernel basis and exact claimed rank. Wrong counts/provenance reject. The generated certificate and its exported array shape/range guards accept for bounded unsigned input. Exact paired extraction, array prefixes and a quadratic extraction work bound are proved. Array arities and coordinates are explicit in the typed checker interface; no arbitrary malformed raw-list parser is claimed. No supplied rank, RREF, basis or accepted certificate is needed by the generated route. M09.5 proves the unfuelled highest-bit dictionary XOR loop total and equal to its counted reducer. Manual division bit length and 128-bit split leading-zero index arithmetic agree. Matching highest bits strictly decrease, so each input uses at most width XORs and the complete scan at most inputCount*width. The computed table preserves the input span and returns nonzero independent rows in strictly descending highest-bit order with exactly the original rank. The paired selector retains an ordered sublist of original labelled inputs whose original signatures are independent and span the reduced table; it returns exactly the requested count when the input rank suffices. Empty inputs, zero width and generic limits including 17 are covered. No successful reduction or selection trace is supplied. M10 identifies the literal coefficient mask, RHS parity/shift/OR and zero-augmented-row filter with exactly the original affine equations. The computed controller pivots only on coefficient coordinates, preserves every solution and has the original rank. The terminal contradiction scan rejects iff no solution exists; the actual conditional pivot-bit OR fold returns a bounded particular solution otherwise. The actual free-column vectors are independent and span the original homogeneous kernel; every bounded integer solution is exactly a subset XOR of these vectors with that particular solution. A whole-solver polynomial loop-visit bound and zero/empty/contradictory controls are checked. The 17-by-128 flattened system is computed successfully for every target, using the existing Moore/full-rank uniqueness theorem. The exact packed integer decodes to its unique seventeen edit words. Both manual source byte-reversal routes decode exactly, and the old/new byte-length loop difference supplies the actual affine target. No successful solver output or rank certificate is supplied. M11 connects the actual repeated-point baby and giant walks in paired and split masked arrays, including first-insert duplicates and arbitrary hash collisions. Every insertion has room under the computed half-full capacity. Counted insertion/lookup scans include terminal slots and exhaustion. The actual doubling constructor is total and returns the least adequate power of two with logarithmic growth. Manual integer square root and computed allocation sizes supply all capacity premises. Both configured variants equal boundedLog, return sound results, reject iff the interval is empty, and return the exact exponent below the base order. Actual coordinate keys are injective and their XOR hashes agree. Published prime-order curve instances cover every 32-bit interval, including zero and arbitrary interval subtraction. Capacity is at most 131072; worst-case slot probes are at most twice width times capacity, without average-case hashing. The monotone coordinate scan returns the first accepted payload and next cursor, counts exhaustion exactly and covers every canonical field coordinate. Reused manual Tonelli steps now have a complete nonresidue-existence and full-scan totality proof. Their numeric minimum root equals the canonical field root, and the resulting point lift equals the existing specification. No successful table, root, nonresidue or capacity certificate is supplied. Native curve arithmetic and runtime adapters are separate obligations. M12 proves the actual signed infinite-two-complement Python mask equals Euclidean word remainder, the C# unchecked wrap and borrow comparison match the arithmetic substep, and widened additions match the carry substep while fitting 128 bits. Generic ordered word-pair loops record every flag and supply it to the next word, with exact lengths, bounded flags, prefix composition and telescoping addition/subtraction equations. Literal indexed shift/mask splits and indexed shift/sum joins equal the existing four-word layout, including computed prime words and final flags. Both selectors and both complete source arithmetic routes compose to the proved subtraction interval for canonical operands. Equality, all three branches, the exact threshold, field residue, bounded raw output and exactly eight word visits are covered. No successful trace or arithmetic certificate is supplied. Native execution, historical binary provenance, point formulas and adaptive recovery are separate. M13 extracts the remaining pure affine group arithmetic from the native-adapter boundary. Explicit identity, vertical, tangent and secant formulas equal the actual short-Weierstrass group law. The handwritten Euclidean program succeeds on exactly nonzero prime-field denominators, including signed normalization; branch equations discharge all denominator premises. Complete manual addition preserves the curve and obeys the group law. The actual unfuelled right-to-left binary scalar loop is exact on both signs, zero and infinity; every reached operation is valid. Instrumented execution counts the final doubling, takes exactly scalar.size rounds and at most twice that many group additions. Canonical integer coordinates, literal signed modular arithmetic, injective keys and the source membership guard are connected to the group. On a nonsingular curve every accepted raw input supplies its point without a supplied success certificate; addition and signed scalar programs return accepted canonical outputs. This is algorithmic mathematics, not a native compiler/ABI or historical formula proof. M13's quantitative extension proves the actual extended-Euclid coefficients have opposite signs and a conserved weighted absolute value. Every reached coefficient and quotient/product temporary is bounded by the modulus, without primality or coprimality. The generated trace includes its terminal state and refines the actual quotient/product/subtract source loop. Its iteration count is logarithmic and its explicit elementary bit-work budget cubic in the modulus width, including signed normalization. Actual unreduced affine operands and partial expressions fit 3*fieldBits+4 bits when canonical coordinates and the raw coefficient magnitude are bounded by the modulus. Both slope branches are conservatively charged, with manual Euclid, vertical-test and denominator/output normalization and loop administration. The data-dependent signed scalar arithmetic-core projection is bounded by a polynomial cubic in field width and quadratic in scalar width, including negation and the last doubling. The published field is instantiated at 128 bits. These are explicit elementary arithmetic charges, not native timing. The signed-input extension checks raw integer coordinates before any canonical conversion. Acceptance is equivalent to representation by a curve point; negative, oversized and off-curve coordinates are rejected before both scalar signs and zero. The explicit negative branch rechecks the negated point and equals the checked signed program. A separate membership cost projection charges every curve-equation operand, reduction and comparison, and composes validated addition and signed scalar budgets. Arbitrarily large rejected coordinates retain their own input-width comparison charge; polynomial work is charged only after canonical range checks. Both raw coefficient heights are explicit. These extend the scalar-core projection to cover API membership checks in the same elementary work model. The projective integer ladder extension proves the actual reduced accumulator-style square-and-multiply program, its canonical output and logarithmic round/product counts. Every integer projective update and the complete fixed-width fold refine the field ladder, including the final manual Fermat power and degenerate states. The scalar guard accepts exactly the nonnegative values below 2^field.size. Composition with the existing base and twist geometry covers all accepted scalar values and arbitrary signed coordinates. M15a/b prove the actual zero-aware prefix and reverse batch-inverse passes, all stored prefixes and the final product nonzero, exact elementwise output including zeros, and instrumented counts of two arithmetic-pass visits per input, three products per nonzero input and one inversion. Reduced integer passes refine that field program on canonical denominators; the manual Euclidean inversion succeeds without a supplied success certificate. Complete affine and shifted/scaled coordinate batch decoders preserve lengths, order, canonical values and infinity markers. No geometric on-curve premise is needed for this coordinate decoding theorem. M15c connects the Jacobian formulas to the actual short-Weierstrass group, including equal, opposite, distinct and infinite points. Reduced integer mixed addition and doubling cover both host infinity encodings and fourth-power normalization variants. Reached coordinates remain canonical. The computed repeated-add window stores each current point before updating and returns the exact next cursor; chunk composition and complete affine and shifted/scaled decoded group progressions are proved. The group domain has characteristic other than two, stated explicitly. M16 connects the actual signed integer Euler decoder and its defensive branches to the field quadratic character. Normalized short-Weierstrass and Montgomery cubic tests accept exactly the coordinates with a square root, including zero. Complete manual canonical root lifting and the bounded first-success scan compose, with exact next cursor and exhaustion counts. Prime and odd-field domain premises are explicit; no accepted-run certificate is supplied. A1 proves the complete integer coordinate filter equals the existing field predicate, including every projected period and divisor test. The returned projection is canonical and nonzero; full scans reject iff all field inputs reject and first-success work is bounded by a witness offset. The seven published prime scans take exactly five tests and return their certified seed-six projections; the combined scan takes exactly one test and returns its certified seed-1000 projection. Every relevant fixed-width scalar call fits its guard. The word-arithmetic extension proves bounded MUL/ADD/ADC rows, exact manual schoolbook multiplication, all n0'=1 Montgomery folds and correction digits, raw and canonical bounds, low/high rearrangement, extended-word subtraction/restore, concrete four-fold P-256 reduction and the complete normalized manual product and decoder. A closed raw counterexample proves noncanonical output is possible. All 156 literal internal-multiplier instructions now refine that complete manual model, including every product row, rotating fold, preserved final carry, high-half ADC and fifth-word subtraction/restore. Every instruction prefix preserves word and carry/borrow bounds on checked operands; the complete program and all partitions are explicit checked data. Both literal optimized square programs now refine the complete manual square on every bounded input: six cross products, doubled carries, four diagonals, four folds, actual carry clearing, addition, selector and public word-array transfers. All 119 internal and 127 public instructions are retained, both results agree, and every instruction prefix preserves word/flag bounds. Raw residue, canonical-input output and the exact raw canonicality threshold compose. All 60 literal decoder instructions now equal the complete manual decoder on every bounded raw input, including actual zero destinations, the shortened selector, fixed transfers and every-prefix bounds. The general interleaved column/reduction recurrence equals full Montgomery reduction in every width. Every actual public product column, separate high carry update, sixth carry word, rotating five-word fold and cleared old low word is connected to that recurrence. All 162 public multiplication instructions equal the complete manual product on every bounded raw input; both literal multipliers agree. Raw/canonical contracts, the literal boundary counterexample and every prefix bound compose. All five word schedules and all 624 instructions have complete arithmetic refinement. The point-primitives extension proves both literal 19-instruction inline macros on every bounded raw input and the exact sum wrap threshold. Both manual subtraction loops have complete raw subtraction semantics and an exact residue iff. The literal 19-instruction subtraction and 28-instruction conditional ordinate negation derive the actual latched zero flag and all conditional moves. The complete 20-instruction halver preserves the 257th carry, original parity, four restores and cross-word shifts. All five point primitives retain their raw values and every instruction prefix has bounded words and flags. Halving preserves the field residue on all raw inputs, and canonical inputs give canonical halves. Conditional negation preserves noncanonical zero representations. Canonical-looking wrong residues from wrapped sums/differences are proved, not hidden by normalization. Total bounded-word APIs compose these contracts. The complete historical point-double dataflow now refines all nineteen raw arithmetic operations, including all 48 scheduled loads, stores, copies and calls. Unproved callee banks are killed; every read and every prefix succeeds from the supplied input. All reached words, integers, frame slots and outputs are bounded. Every call is linked to its complete literal arithmetic program and every instruction prefix; all four-word MOV schedules, flag preservation and frame-address disjointness are proved. The exact cost is 1310 primitive arithmetic instructions and 116 transfers. An unconditional theorem returns the exact raw final coordinates. Ten explicitly computed range gates suffice for the complete Montgomery field trace, Jacobian a=-3 double and actual group law, including infinity and vertical tangents. These gates are diagnostic mathematical hypotheses, not source-added guards. A nine-node recursive Lucas certificate proves the actual P-256 modulus prime and instantiates the result in its concrete ZMod field. Full point addition now refines all 23 raw operations and 66 dataflow steps, including overwritten temporaries and all known-bank bounds. Its 12 literal MOVOU output operations use bounded 128-bit vectors; both word halves reconstruct the original coordinates with every prefix bound. The exact cost is 2481 arithmetic instructions and 196 word transfers. Every bounded input pair returns exact raw coordinates. Seven computed range gates give the complete decoded field formula. An exact iff characterizes agreement with the complete geometric adder, covering both infinite inputs, distinct and opposite finite points, and coincident vertical tangents. Single-infinity and nonvertical coincident failures are proved, including different projective scales. Group composition and actual P-256 field instantiation use that exact domain; no missing branch is inserted into the source. Complete mixed addition now proves its 18 raw operations, 48 dataflow steps and 75 literal output instructions. Every internal multiplication instruction preserves the right bank, justifying the reused z coordinate. Exact SIMD lane comparisons, broadcasts, masks, both conditional choices and every output store compose on all bounded inputs. The full 64-bit input sign and low-32-bit selector/zero flags are distinguished, including noncanonical signed zero. The signed value computation takes exactly 1969 instructions in this model. Seven reached range gates suffice for the complete field trace; the exact mixed geometric-domain iff exposes infinity/equality failures. The actual group theorem includes both signs and every selection branch, and needs range/geometric premises only when that branch publishes the arithmetic result. The exact computed sixteen-point table now includes all 31 original caller steps, eight doubles, seven full additions and sixteen twelve-word stores. Every raw register, table and actual 192-word Array prefix is bounded. The array program refines the complete unknown-slot machine; all stores preserve other rows and their internal word prefixes. Literal-word and raw integer tables agree at all sixteen entries on arbitrary bounded inputs. All fifteen calls have computed range checks, totaling 129 primitive gates. The group theorem derives every full-add geometric condition from the input being identity or having order at least fifteen, including infinite order. The exact source array then represents P through 16P; its concrete field uses the existing Lucas prime certificate. The cost is 30147 expanded point-program instructions and 192 caller word copies in the stated model. The literal sixteen-row table lookup now includes all 47 source instructions and 407 executed instructions, with independent wrapping 32-bit lanes, every vector load/store, exact byte addresses, XOR accumulator invariant and tested AX loop. Indices one through sixteen select their actual rows; zero and other low-32-bit values return the exact zero point. High index bits do not affect selection, all twelve output words are written and outside words are preserved. The complete computed 192-word table and its group multiples compose with this literal scan. Four-word window extraction equals the integer quotient at every bit position below 256, retaining wrapping shifts/addition and Go's shift-by-64 zero. The manual C# route explicitly handles its different masked shift count. Literal unsigned boothW5 equals signed arithmetic recoding on every six-bit input; every actual top/loop/low source window and the omitted zero top sign compose. The actual standalone 24-instruction negation and 44-instruction conditional copy now compose with the entire raw scalar caller. Correction-free p-y has its exact raw result, full-width condition, in-place stores and sharp field-validity iff; a wrapped borrow contributes one Montgomery unit. The copy retains its fused PANDN memory operands, low-word condition, every store and outside preservation. The extracted ten-call point-register program derives every read from the known running point and equals the retained arithmetic DAG, including bypassed values. The complete computed-table, top-lookup, tested fifty-step loop and separate low-step route returns exact bounded raw values, with every caller and expanded callee prefix. The actual OR flag stays at most 31 and its zero history excludes the final low digit as in source. Accepted integer inputs derive successful return and invalid inputs reject exactly. Scalar zero returns the exact raw zero point, without assuming behavior of discarded double/add results. The source has 263 doubles and 58 full additions including table construction, 52 lookups, 51 negations and 102 copies. Work in the stated mixed point/control instruction model is exactly 557180, with 192 caller word copies separate. The complete source-order signed Horner identity and branch-sensitive computed raw-domain checks now imply the final scalar group result, through both literal word output and the accepted bounded integer API. Table geometry is checked from reached h/r residues, without an order premise. Zero scalars and all bounded infinity inputs bypass unneeded range gates. Manual byte reduction uses one subtraction per bit and composes with the public wrapper; unreduced scalar periodicity has an explicit point-annihilator premise. These are supplemented for the actual standard curve by a ten-node scalar-order Lucas proof, 32 exact generator blocks, Hasse/Lagrange cardinality and the proved annihilator of every curve point; its public theorem therefore needs no supplied order/period premise. The general reduced Jacobian prefix APIs now cover arbitrary starting group points, exact descending source bits, both fourth-power reduction choices, C# infinity normalization, signed-input rejection iff, exact cross-language raw coordinates and outer-loop double/add call counts. The coefficient bit-work extension proves signed l1 envelopes for the actual source schoolbook updates, every partial row and completed-row prefix, both hosts' exact update counts, Python zero-row skipping and the complete normalized schoolbook arithmetic-core cost in input lengths and coefficient/modulus bit sizes. The exact source Karatsuba arrays now have derived lengths and write safety, signed bounds at every reachable recursive call and every recombination prefix, complete recursive/normalized arithmetic costs, a universal quadratic bound including unbalanced fallbacks, and a sharper three-branch bound for equal input lengths. Canonical schoolbook reduction and nonmonic division now have exact operation/offset counts, p^2 pre-modulo operand bounds, telescoping trim counts and complete per-call budgets. Generated polynomial Euclid computes its own trace and sharp coefficient/opposite-remainder length potential, including the final discarded coefficient. Plain gcd and the full inverse have source results and complete arithmetic budgets; the nonunit terminal test is exact, and both final literal guards accept every unit input with a canonical positive-degree modulus, including nonmonic moduli. All scalar inverses use the proved manual algorithm. The canonical cached Newton engine has exact native width traces, identical raw-Python/normalized-C# results, every reached cache certificate, precise hit and reset behavior, complete step/request costs and a session bound valid for tiny consecutive requests. Its actual fast-reducer quotient and high guard compute the canonical remainder from the generated cache. Raw subtraction and every native finish operand have derived bit bounds. Complete fast-call costs include normalization, cache access, both products, high guards, low output, copies and administration. The positive-width reciprocal verifier always accepts a certified cache and has a complete work bound, including its full product. Actual degree-96 dispatch retains the certified cache, returns equal canonical Python/C# arrays and selects the complete per-call budget. Cached polynomial powers now thread the actual generated cache, accept arbitrary signed/unreduced bases with explicit height/width bounds, derive every returned array/state bound and charge all multiplications plus exponent tests/parity/shifts and the final unused square. Exact rounds and popcount-style call counts agree with source binary power after erasing the certified cache. A quotient-ring correctness theorem covers every monic degree; literal canonical remainders cover positive degree or exponent, with the zero-exponent [1] edge stated separately. Standalone reference powers additionally cover general nonmonic divisors and charge a computed manual scalar inverse on every product. Exact five-product/two-sum pair multiplication loads the cubic in source order. A state potential charges its lazy first fill only once through pair powers, with exact arrays, signed input bounds, canonical results and every binary round/final square. Evaluation at every quotient-modulus root proves power semantics for either valid cubic-root sign. All corresponding signed-exponent APIs reject negatives. The actual Frobenius call now composes four cached polynomial powers, the extra product and two complete projections, with source-order X/F/root reads and one-time lazy cubic potential. C# reduces X and the stored root afresh; Python reads its eagerly prepared values. Complete work, all returned coordinate/state bounds and exact binary counts compose. At every quotient-modulus root, the actual images evaluate to the first and second Frobenius powers for the stored ordinate sign. One-time nonmonic modulus construction now computes the manual leading inverse and proves both native normalization arrays equal, with exact degree/root preservation and complete work for signed input coefficients. Generated eager Python and lazy C# construction derive the prepared-state contract. Python root acceptance is exactly its polynomial square-root congruence; the C# constructor stores the raw root without an invented check. Complete signed entry covers even rejection and negative-odd X reads before inner rejection, preserving state and charging every reached operation. The complete construction-to-call cost and original-modulus image theorems have no supplied prepared-state premise. Literal tagged and division-free memo schedules preserve repeated reads, distinct even child orders, eager division-free seeds and a shared prepared fourth power. A dependency-closed halving-band cover proves logarithmic distinct-key, miss and read bounds. Both manual value evaluators project to those schedules; persistent tagged sessions have bounds over the actual supplied index list. A manual linear-cache reference has complete key-comparison, lookup and insertion-work envelopes. Python division-free membership plus hit retrieval is counted separately. Every cached value has a derived quadratic degree and canonical field-height bound, including characteristic-divisible indices; eager seeds are retained even for roots below four. Raw division-polynomial bases now derive all signed temporary heights, including the explicit two-product integer cube route and its equality with integer power. Source-sized normalization, literal base values and eager division-free setup have complete local arithmetic budgets. Tagged multiplication/cubing retain every conditional cubic product and C# cubic normalization. Both tagged recurrences derive every ordinary-product operand bound, every returned temporary and their full local arithmetic budgets. The division-free route keeps one prepared factor, its exact seven/five product lists, differences and local costs. The checked tagged even finish derives quotient length/canonicality, proves the leading inverse of one is computed, charges exact cubic division, C# inverse of two and scaling, and preserves both rejection guards. Raw signed a/b reduction work and computed inverse-of-two value/canonicality are included. A weighted value-computing memo evaluator now erases exactly to the manual recurrence and derives all operand and cache invariants. Actual miss arithmetic and manual cache scans have complete source-shaped bounds, including the Python division-free extra hit retrieval. Signed public guards preserve short-circuit rejection and unchanged cache state. Fresh input normalization, computed inverses, eager free setup, final output normalization and retained tagged public sessions compose over the actual supplied index list, including repetitions. Both weighted public routes return the previously verified canonical division-polynomial arrays; Python/C# outputs agree and have the classical pre-psi meaning. Control charges are conservative arithmetic envelopes, and cache work models a proved manual linear reference rather than host hash-table internals. All generated prime-field children succeed; grouping native primitive work by its active miss preserves additive costs despite native parent/child arithmetic interleaving. This closes division-polynomial memo preparation. Source pair addition, native negation, subtraction, full-product scalar multiplication and the three-product norm now have complete generated-state arithmetic bounds and rootwise field meaning for either valid ordinate sign. Python length-preserving negation equals the normalized C# output on canonical arrays. Scalar calls retain every one of the source pair product's five products and two sums, including zero-coordinate work and cubic reads. The norm preserves source order and charges lazy first fill once through a state potential. Every checked norm-inverse attempt has a complete bound, including nonunit rejection; successful canonical output shape and degree are derived. A manual linear unit-cache reference has full structural comparison and immutable copy envelopes. Actual zero/unit queries retain every generated norm/inverse cost on failure, preserve exact result/cache erasure, derive unique bounded certified entries and cache growth, and prove successful zero tests at every compatible root and either ordinate sign. Rejected inverse attempts insert no unit entry, while their reducer/cubic state and reached work remain charged. This closes the remaining pair/zero-query primitive cost gate. Another 61 endpoints compose reached-work reports, cache-independent query erasure and generated register schedules for the source-order double/add/equality arithmetic blocks. Every operand and cache bound is derived along the schedule. Exact formula erasure, literal operation counts and complete block work include CSharp curve-a reads before the inner square, Python wrapper operand order, and all work/state retained when the subsequent query splits. This closes the straight-line portion A6d.2b.1 only. A6d.2b.2 now adds 65 endpoints for derived manual field laws at compatible roots and both ordinate signs, exact split-coordinate erasure, and complete source double/add/equality reports. Every short-circuit, infinity, equal/vertical and failed-query branch has complete arithmetic/cache work. Python retains its repeated base arithmetic and literal guards; their unreachable h-zero branch is excluded by the actual prior query reply and exact array erasure. Equality queries both z coordinates before its infinity decision. Public reports derive canonical returned coordinates, field-operation meanings and each exact failed query without assuming successful inverses or point attempts. A6d.2b.3 adds 33 endpoints for the complete nonnegative scalar and candidate loops, manual match accumulation/reversal, exact unique or ambiguous selection, and their composed trace report. Tests, shifts and list work are charged in source order; the scalar's final unused double is executed while the scan's last unused addition is omitted. Earlier match work survives any later split. Runtime/coordinate invariants, exact source-value erasure, all prefix work and query growth compose without a successful attempt premise. Actual integer field-mod-ell inputs have the proved natural scalar domain. A6d.2b.4 adds 38 endpoints for complete fresh component attempts from original signed coefficients. Computed monic normalization, eager/lazy initialization, initial point getters, signed Frobenius, remainder arithmetic and scan setup compose with every point/selection prefix. Actual starting contexts, stored values, canonical points and certified-unit runtime invariants are derived, without assuming initialization or execution success. Exact split coordinates survive all layers. The geometric theorem derives an exact trace or an exact split on the established torsion/Frobenius domain; no wrong, missing or ambiguous return is possible there. This closes A6d.2b; complete factor/sign retry costs are next in A6d.2c. Complete component attempts are closed; full retries/counters/controllers and prime-selection bit-cost composition remain open. A6d.2c.1 closes reached failure operands and the one-time odd-torsion prechecks in 50 endpoints. Canonical shape, strict modulus-degree bounds, coefficient heights and nonunit failure are derived for the actual split payload. Derivative preparation and both computed inverse checks have complete rejection and accepted work, including the lazy cubic potential. Their reached state feeds the first trace without repeating construction. Squarefreeness and cubic coprimality derive global acceptance; under these geometric input laws the new result equals the established full attempt's result. All failure prefixes and unit-cache preservation are included. A6d.2c.2a adds 92 endpoints for the full quotient-polynomial norm identity, every signed trace coordinate, actual recomputed-norm/plain-gcd prefix, computed proper factors, both literal division/product checks and both child constructors. Squarefreeness excludes the signed nilpotent error branch. Child degree/height, inherited root laws, initialization acceptance and generated runtime contracts follow from computed arithmetic. Parent state, both children and lazy cubic potentials are charged without repeating a constructor. A6d.2c.2b adds 80 endpoints for complete whole-norm coefficient/sign construction. The actual second gcd excludes quadratic nilpotents under squarefreeness and selects proper factors or a computed checked inverse. Quotient-ring algebra derives both ordinate curve equations and distinctness without irreducibility or algebraic closure. Exact host negation/product arrays, all root validation and both constructor costs retain actual state and cubic potentials. CSharp performs its explicit square check; Python retains both eager child checks. Same-modulus normalization and raw-width room are derived from generated construction. Actual computed branch reports supply accepted initialized children and complete local work, without a proposed inverse, successful split or assumed branch cost. This closes A6d.2c.2; complete retry-tree work remains open in A6d.2c.3. A6d.2c.3a adds 53 endpoints for retained recursive-visit contracts, derived failed payloads and work, exact eager/lazy stored-root transport, geometric validity over extension fields, and actual computed child weight conservation and rank decrease. A partial retry-tree theorem retains created but unvisited siblings and abandoned parent potentials, proves exact binary size and weight bounds, and telescopes complete reached work. Its local-law and uniform-envelope premises are explicit in that generic theorem. A6d.2c.3b adds 75 endpoints and instantiates its local laws with the actual well-founded recursive evaluator. Reached failures determine computed proper/whole reports; child domain, rank, weight and extension-field coverage are derived. Retained visits and both constructors compose without a supplied successful split or cost callback. The generated partial tree includes waiting siblings and abandoned parents; complete work is bounded by its actual computed visited budgets. Source-order decoding, short circuit and scalar agreement have explicit bit-length/control prices. Retained leaf geometry gives unique exact trace recovery; the actual recursive answer equals either established source backend under the stated mathematical torsion/Frobenius premises. A6d.2c.3c.1-2 add 58 endpoints deriving a common arithmetic envelope across degree/host shapes, including the degree-96 dispatch switch, both split kinds, signs, constructors and inherited-root width. A finite maximum introduces no extra degree factor and leaves no supplied descendant cost bound. The once-only first checks/trace consume their exact reached state and splice computed children into the source-order controller. Raw normalization and initialization are paid once, all stopped/abandoned state remains charged, and geometric exact trace correctness extends through that initial entry. Complete native retry validation is recorded separately in schoof-retry-work-checks.json; this theorem-only audit does not assert native compiler/ABI correctness. A6d.2d.1 adds 43 endpoints for arbitrary accumulated-input manual inverse costs, every CRT temporary, generated residue-list success/rejection costs and exact computed-inverse source erasure. Range-checked costs depend only on the actual modulus list. Width rejection, signed centering and final interval checks compose through exact recovery. Manual integer Newton work is cubic in input bit size for both source starts, including shifted initialization and the stopping round. No externally supplied inverse or per-step cost is required. A6d.2d.2 adds 48 endpoints for the total gcd degree/length bridge, literal cubic construction and standalone Frobenius power, ordinary normalized subtraction, native cubic-first plain gcd and exact trace parity. Empty differences remain in domain. All arrays and width/height bounds are generated, terminal monic normalization and the final unused power square are charged, and host arrays/results agree. Raw signed discriminant work uses explicit repeated products; post-primality guard acceptance is equivalent to the accepted field-size/ellipticity domain. Accepted guards derive their ellipticity instance, rejected guards skip polynomial work, and both outcomes have a composed budget. Primality-predicate and search prices remain separate outer-counter/parameter components; no platform power-library implementation or probabilistic primality soundness is asserted. A6d.2d.3a adds 41 endpoints for the actual fresh-factory preparation in both hosts, exact canonical coefficient arrays and degree, computed monic construction and complete initial domain. Smoothness and the actual prime derive squarefreeness, cubic coprimality and Frobenius geometry. Every generated retry composes with preparation and construction to return the actual trace residue with complete arithmetic work. Supplied-prime collection derives every residue/range and retains all paid potentials; computed CRT recovery has a budget using only the selected prime list, curve input height and interval widths. The division-free alternative and source-result erasure agree. A6d.2d.3b composes actual stopping controls, characteristic skips, fixed-capacity prefix reads, the last unused normal prime advance, all source root-call policies, interleaved generated two/odd residues and manual CRT, callbacks before inverse attempts, final trace checks and order arithmetic. The once-only signed curve guard derives its own ellipticity instance; rejected calls skip roots and residues. The complete counter returns the actual curve cardinality on a certified prime candidate stream with a sufficiently wide product. Its core work and retained potential have a derived bound with no supplied answer or residue. Normal Python isqrt remains a library reference with a checked manual replacement. Field-predicate, prefix-preparation, prime-search and arbitrary callback bodies are explicit external fees. Their parameter bounds, SEA controller/fallback composition and the supported asymptotic remain separate open exits. These remain pure arithmetic/group claims; native compiler/ABI, protocol and probabilistic recovery claims remain outside this scope. A6d.2e.1a adds 71 endpoints for generated zero-skipping and unskipped signed accumulators, every partial-sum envelope, exact integer/composite-modulus coefficient reductions, truncated Cauchy products and their complete derived arithmetic/control allowances. Source row indices biject to the coefficient contributions; original input widths, zero skips, clipped rows, normalization and retained precision are explicit. The integer inverse-series coefficients have a derived geometric majorant and linear-in-precision binary height, including all partial sums. No already-computed coefficient bound is assumed. A6d.2e.1b adds 96 endpoints composing the actual binary-power and guarded unit-inverse loops. Reached heights and states are derived; integer power growth is linear in the exponent while modular heights remain fixed. Exact halving depth, omitted final square, clipped unskipped inverse products, guard rejection before initialization, complete generated work and formal power/two-sided inverse semantics compose. Budgets use only original inputs. A6d.2e.1c adds 73 endpoints for exact signed division and complete manual modular division over prime or composite moduli. Both Euclidean starts coincide after one step; the raw CSharp entry, actual signed coefficient/product, Python initial/final reductions and all unit/inexact rejection work are bounded. Integer and modular answers commute under an accepted exact division. The signed modulus guard and eager denominator prelude derive validity, first failure and complete paid-attempt bounds before series work. This closes the series-ring arithmetic gate. A6d.2e.2a adds 134 endpoints for exact pentagonal stopping, every repeated lower-index evaluation and final guard, all Euler prefix bounds and representable raw products. Distinct substitution schedules include the unused final advance and derived index/read bounds. Divisor-sum generation has a derived quartic coefficient envelope for every prefix, host-specific unreduced cube operands and complete generated work. The complete j-unit pipeline derives all reached heights and costs, accepts its actual raw-one inverse guard, agrees with formal quotient coefficients and returns identical canonical host arrays, including composite moduli. No computed output height is supplied. A6d.2e.2c.2a adds 59 Newton arithmetic kernel endpoints: literal zero-inclusive additions, original-input linear stage heights and raw prefix headroom, eager ascending division with exact first rejection/prefix costs and host agreement, composite-ring unit acceptance, every shifted source-order write and final index test, full prepared-product accumulation costs and every complete/partial row prefix. A6d.2e.2c.2b adds 83 complete Newton-loop endpoints: actual generated multiplication and source-order writes, derived reached histories and raw heights, unconditional stage/outer costs including eager rejection, exact triangular product and checked-prefix counts, source/native index domains, independent mathematical totals, integer divisibility and composite-unit recovery from norm recurrences, and complete host value/failure/count agreement. No successful runtime transcript is assumed. A6d.2e.2c.3 adds 122 actual eta-input composition endpoints: source-order norm totals, actual weighted source and extracted caches, original-input heights, integral norm and polynomial recurrences, every retained positive residual, integer/composite-unit acceptance and exact canonical returned arrays. Both guarded core orders thread their computed caches and pay one computed j-basis preparation; complete accepted and rejected work has value-free original-parameter budgets. Actual CSharp/Python and cross-order arrays agree. This closes the complete Newton/extraction composition gate. A6d.2e.2d adds 142 whole-entry endpoints: manual primality, ordered lazy signed argument checks, eager denominator validation, cached core composition, exact final trim/copy/reversal and metadata. Original inputs alone bound all accepted and rejected arithmetic/control/container work. Validity and coefficient-ring classes are derived from the actual checks, without a second prime scan. Success is equivalent to valid arguments and unit denominators. Every returned low-first coefficient, integer norm or canonical composite-ring image, monicity and metadata field is proved, with exact host/order agreement. Native CSharp interpretation has an explicit original-input representability domain. The parent eta-generator correctness and cost gate is closed in 853 endpoints. A6d.2e.3a adds 148 scalar-partial endpoints: the actual signed one-remainder normalization, complete scalar square-and-multiply including the unused final square, unreduced falling-factor prefixes, both source monomial evaluation orders, actual sparse indices and every accumulation/control prefix. Whole raw-integer and generic scalar-field partials have original-input complete budgets, canonical returns and exact host/route equality. Iterated partial semantics holds over every commutative ring, including positive characteristic and orders beyond the degree. Actual returned eta data derives caller heights and dimensions from original validated parameters. All native increments, terminal cursors and selected subtractions fit explicit word bounds derived from original allocation inputs. The scalar-partial gate is closed. A6d.2e.3b.1 adds 73 scalar inverse/division and literal tangent-body endpoints. Every signed manual Euclidean state and unreduced temporary is derived; both modulus and nonunit rejection retain complete cubic inverse costs. Once-only sequential composition retains failed work and shares cached values without re-evaluation. All tangent bodies have complete original-input budgets, with both actual quotient divisions paid and zero/positive exponents separated. Their field meanings match the existing formal derivative calculus in all characteristics. The tangent quotient has exactly the original value-divisor unit domain, even at composite moduli; no extra tangent restriction is assumed. The scalar implementation instantiates every body contract. A6d.2e.3b.2a adds 95 generic quotient-adapter endpoints. Both actual reducer policies, constructor seed, signed constants, products, sums, subtraction, checked inverse/division and binary powers have complete original-input budgets and retained cache invariants, including rejection and unused final squares. Exact inverse-array agreement is proved in the whole quotient ring, including repeated factors and zero divisors. Operator meanings and canonical output domains follow from original monic input. A6d.2e.3b.2b adds 67 whole sparse-partial endpoints. Stateful once-only composition retains actual cache transitions and failed work. Every selected monomial pays both unreduced coefficient loops, both powers, the first product, subsequent embedding and immediate weighted accumulation in source order. Complete host guard prices, every prefix bound and guaranteed return derive from original inputs. The full mixed formal derivative identity holds over every commutative ring. Actual quotient and scalar tangent instances are proved, in the whole quotient ring and dual-number ring, with exact canonical host-result agreement. Accepted eta-generator inputs supply all coefficient/dimension bounds. A6d.2e.3b.2c.1 adds 52 generic target-program endpoints. The literal 122-call shared-register program has complete scalar and whole-quotient budgets from original inputs, retaining every attempted state and failed-division prefix. Proof-erased canonical carriers add no arithmetic or runtime guards. The pure program is definitionally equal to the established generic proposal formula. Checked inverses decode in the entire quotient ring, including nilpotents; fresh reciprocal initialization and eta-derived input bounds are included. A6d.2e.3b.2c.2 adds 78 regular target endpoints: literal preparation, scalar jets, signed finish, exact formal derivative and paper-result equality, retained failed work and eta-derived complete input budgets. A6d.2e.3b.2c.3a adds 53 classic raw-scalar endpoints: manual unreduced powers, static per-register original-input heights/prices, failed-prefix retention, both literal source schedules, complete regular and exceptional scalar stages, prime-field interpretation and accepted-eta input bounds. Syntax separation keeps all new source/audits and the isolated ClassicScalarPrograms query at 2048 MiB. A6d.2e.3b.2c.3b adds 68 bounded modular-root endpoints: complete repeated halving, manual powers, bounded nonresidue rejection/exhaustion, literal squaring search, shifted-exponent and unreduced triple updates, decreasing outer composition, original signed-input entry prices, integer/field correspondence and verified canonical returns. All new source/audits and the isolated ModularRootPrograms query use 2048 MiB. A further 135 endpoints close complete classic control cost and paper-formula correspondence. Once-only work, accepted eta-input bounds, manual sign ordering, checked native bit-length conversion, post-root totality and finite shared-register certificates include every failed/exhausted prefix. Both literal regular and exceptional schedules match their field formulas; actual sparse mixed derivatives match the paper convention. The whole returned API has the regular proposal or the exact nonsquare/ root-and-both-sign cases, with discriminant/j/sign identities on their stated domains. Sixteen core sources/audits and their control query use 2048 MiB; five paper bridges/audits and their isolated query use 3072 MiB after measured field-program exhaustion at 2048 MiB. This closes the classic target and parent target-cost gates. Remaining Elkies work starts with coefficient/ODE/kernel construction/validation, signed selection and complete Elkies/SEA arithmetic and parameter/asymptotic gates remain open. No cryptographic distribution or protocol result is asserted. A6d.2e.2c.1 adds 96 endpoints for complete descending extraction: exact source degrees and update counts, linear per-degree input-derived heights, raw highest and canonical later pivots, every-prefix triangular refinement, finite-row acceptance iff polynomial representability over integers and composite rings, eager paid rejecting cells, all prior row work and no subsequent row processing, plus actual computed basis dimensions/heights and one-preparation complete cost. Both priced Newton loops and actual eta-input composition are closed. A6d.2e.2c adds 51 kernel endpoints: exact floor carries and native index safety, separately priced binary j-basis powers and formal coefficients over integer/composite rings, and saved-pivot extraction prefixes with complete single-degree costs and linear integer height increments. A6d.2e.2b adds 166 endpoints for the actual least-multiplier search and its complete paid guards, selected parameters, weights and native index/exponent domains. Euler quotient, unit, retained prefix and reciprocal guards, coefficients and full arithmetic costs are derived. Both retained sequential powers have exact stage counts and original-factor height/work schedules. Every ordinary/exceptional product, signed exponent, guard, index, unreduced row prefix and normalization is bounded and charged. The full generated matrix has original-input uniform bounds, linear-in-stage integer row heights and fixed modular heights. Its priced source recurrence retains the actual preceding arrays; it refines integral formal power-sum cells and both hosts return identical weighted rows, including composite moduli. The parent eta-generator gate is closed, including whole-generator and rejected-prefix composition. Remaining coefficient composition includes Elkies, Atkin and controller/fallback cost. The A2 arithmetic extension proves every canonical root occurs in the computed canonical/negative pair, including coincident zero; all signed-CRT branches have the same computed LCM period and sorted canonical natural representatives describe exactly the signed congruence set. Inclusive quotient intervals and their complete scalar fibers are exact. A computed finite group completion checks optional bounded proposals and uses the proved deterministic interval fallback without assuming optimizer success. Every release is canonical and satisfies its public observation; coverage of a lifted point and residue implies a return, with at most points.length times residues.length pair attempts. Canonical manual point lifts followed by actual negation equal the full finite coordinate fiber, without a supplied root-success certificate. Their computed composition with signed CRT returns the complete scalar sign class on exact-order bases. The full published scalar interval is instantiated, with the actual Montgomery-to-short conversion and both zero/positive public-check branches. Integer ladder validation and short-coordinate validation are equivalent on canonical candidate scalars. At most four pair attempts are needed for two narrowed residues, or 256 for all seven-factor signed representatives, with the exact quotient and 886434-entry maximum bounded-search width. No cryptographic distribution, protocol execution or physical resource claim."
 }

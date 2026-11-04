@@ -1,17 +1,19 @@
 # Complete kernel-construction mathematics
 
-Source checkpoint: **2026-11-04**. The **248 public endpoints in 33 modules**
+Registered proof checkpoint: **2026-11-04**. The **248 public endpoints in 33 modules**
 pass direct source checks with zero diagnostics and an exact-name axiom
 audit. Only `propext`, `Quot.sound` and `Classical.choice` occur transitively.
 This completes the source-theorem obligations K1–K4 of **A6d.2e.3c**.
 
-**Publication boundary:** these modules are not yet registered in the combined
-mathematics checker or default Lake targets. The last combined/freshness audit
-remains **8,255 endpoints**; registration should raise it to **8,503** while
-preserving all preceding names and axiom sets. The dedicated source
-[receipt](benchmarks/sea-kernel-construction-source-checkpoint.json) records all
-248 names, source/audit hashes, exact axiom dependencies and compilation caps.
-This checkpoint does not claim a new combined or registered build.
+The normal Lake targets and combined mathematics checker now include all
+33 source/audit pairs. The combined freshness/axiom audit passes **8,503 exact
+endpoints**, preserving every preceding name and axiom set: 3,452 local
+modules, 3,459 main pins, 84 current focused receipts, 22 configuration tests
+and owned lint. The coefficient query has 498 endpoints at 2048 MiB; the
+isolated geometric bridge has 21 at 3072 MiB. See the
+[registered receipt](benchmarks/sea-kernel-construction-proofs.json).
+The earlier [source receipt](benchmarks/sea-kernel-construction-source-checkpoint.json)
+retains its historical exact-name checkpoint evidence.
 
 ## Complete constructor and characteristic domain
 
@@ -105,8 +107,14 @@ joining the complete program and/or geometric theory use **3072 MiB**.
 Both an import-only probe and the independent naturality source exceeded
 2048 MiB; the exception is measured rather than assumed. The import probe
 source was removed after measurement. Its retained diagnostic receipt/log
-is local evidence, not a required repository deliverable. All checks use
-**Lean 4.35.0-rc3**, one compiler at a time.
+is local evidence, not a required repository deliverable. Direct source checks and axiom queries run sequentially with
+**Lean 4.35.0-rc3**. The registered build serializes the new source/audit
+pairs; Lake can overlap independent existing dependencies.
+
+The existing `SEAElkiesZKernelQuotient` dependency also requires
+3072 MiB: its registered 2048 MiB check exhausted memory, while an unchanged
+source check passed at 3072 MiB with zero diagnostics. No other existing
+dependency cap changes.
 
 | Module | Endpoints | Cap MiB |
 | --- | ---: | ---: |
@@ -144,8 +152,7 @@ is local evidence, not a required repository deliverable. All checks use
 | `SEAKernelConstructionAgreement` | 3 | 3072 |
 | `SEAKernelConstructionIndices` | 9 | 2048 |
 
-Next: register these sources/audits, run the combined freshness/axiom check,
-then **A6d.2e.3d** validation and signed eigenvalues, followed by **3e** whole
+Next: **A6d.2e.3d** validation and signed eigenvalues, followed by **3e** whole
 Elkies composition. Atkin, SEA controller/fallback, auxiliary-prime/degree
 bounds and the supported asymptotic remain open. Five coarse mathematical
 gates remain. See [the ordered pure-math queue](PURE_MATH_NEXT.md).

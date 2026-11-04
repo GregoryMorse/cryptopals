@@ -1912,5 +1912,8 @@
   "extensionFieldCyclicKernelIdentification": true,
   "nextPureMathSubgate": "A6d.2e.3d kernel validation and signed eigenvalue costs",
   "coarseMathGatesRemaining": 5,
-  "scope": "Deterministic arithmetic, cost and field/curve theory. Actual functional-array algorithms, not literal AST/compiler/library/allocator verification. No protocol, distributional, wall-clock or new native-replay claim. Combined registration/freshness remains a separate publication step."
+  "scope": "Deterministic arithmetic, cost and field/curve theory. Actual functional-array algorithms, not literal AST/compiler/library/allocator verification. No protocol, distributional, wall-clock or new native-replay claim. Combined registration/freshness remains a separate publication step.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-kernel-construction-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8503
 }

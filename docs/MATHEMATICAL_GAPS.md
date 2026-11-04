@@ -1,23 +1,27 @@
 # Mathematics-first work queue
 
-## Pure-mathematics source checkpoint — 2026-11-04
+## Pure-mathematics checkpoint — 2026-11-04
 
-**Kernel construction K1–K4 now has 248 checked endpoints in 33 modules.**
-The complete original-input cost, exact `ell<p` completion boundary,
-literal Python/C# integer-array agreement and extension-field cyclic-kernel
-identification are proved, including failed-prefix work and derived final
-check acceptance. Direct checks have zero diagnostics; the exact-name audit
-uses standard axioms only. Twenty-nine modules use 2048 MiB; four geometry
-bridges require a measured 3072 MiB exception. See the
-[complete kernel proof map](SEA_KERNEL_CONSTRUCTION_WORK.md).
+**A6d.2e.3c kernel construction is closed in 248 endpoints across 33 modules.**
+Actual original-input costs retain failed prefixes; completion is exactly
+`ell<p`; canonical representatives prove literal Python/C# array equality.
+Field-embedding naturality connects the returned polynomial to the actual
+cyclic kernel, including generators in extension fields. Residual and monic
+check acceptance are derived from the preceding computations.
 
-**Combined registration/freshness is pending.** The published combined audit
-below remains 8,255 endpoints; the expected registered total is 8,503.
-The next mathematical gate is **A6d.2e.3d**, validation and signed eigenvalue
-costs, then **3e**, the complete Elkies attempt. Five coarse mathematical gates
-remain; full Elkies and SEA costs are open. The earlier progress entries
-below describe their historical checkpoints. This work covers deterministic
-algebra and complexity. The active scope remains pure mathematics.
+The combined freshness/axiom audit passes **8,503 exact endpoints**, preserving
+all 8,255 preceding names and exact axiom sets: **3,452 local modules**,
+**3,459 main pins**, **84 current focused receipts**, **22 configuration tests**
+and owned lint. The coefficient query has 498 endpoints at 2048 MiB; the
+isolated geometric bridge has 21 endpoints at a measured 3072 MiB. Twenty-nine
+new arithmetic/index sources and audits remain at 2048 MiB; four geometric
+bridges use 3072 MiB. Standard axioms only, Lean 4.35.0-rc3.
+
+Next: **3d** validation and signed eigenvalues, then **3e** the complete Elkies
+attempt. Five coarse mathematical gates remain; full Elkies and SEA costs
+are open. See the [kernel proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) and
+[ordered pure-math queue](PURE_MATH_NEXT.md). Earlier entries below record
+historical checkpoints. The active work remains deterministic mathematics.
 
 **Coefficient-loop subgate closed: 142 additional endpoints in 20 modules.**
 The actual direct and ODE loops now have complete original-input budgets,
