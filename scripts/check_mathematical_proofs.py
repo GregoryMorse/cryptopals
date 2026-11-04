@@ -1275,6 +1275,7 @@ def mathematics_batches(closure, dependencies, modules):
 
 SYMBOLIC_QUERY_ENDPOINT_LIMIT = 1000
 SERIES_QUERY_ENDPOINT_LIMIT = 500
+SERIES_PHYSICAL_QUERY_ENDPOINT_LIMIT = 250
 
 
 def mathematics_query_cap(label):
@@ -1333,6 +1334,91 @@ def bounded_symbolic_batches(
         module for _, group in batches for module in group
     ]
     return result
+
+
+def mathematics_query_parts(
+    label, modules, module_names, series_limit=SERIES_PHYSICAL_QUERY_ENDPOINT_LIMIT
+):
+    """Keep published logical groups while bounding physical inspections.
+
+    The unchanged 496-endpoint third series query exhausted 2 GiB in the
+    interpreter. Whole-module physical parts preserve its exact logical
+    names, ordering and cap; the receipt records each executed part.
+    """
+    assert series_limit > 0
+    if not label.startswith("SeriesCoefficientWork"):
+        return [(label, modules)]
+    parts = bounded_symbolic_batches(
+        [("SeriesCoefficientWork", modules)], module_names, series_limit=series_limit
+    )
+    if len(parts) == 1:
+        return [(label, modules)]
+    return [
+        (f"{label}Part{index:02d}", part)
+        for index, (_, part) in enumerate(parts, 1)
+    ]
+
+
+def mathematics_query_source(modules, names):
+    return (
+        "".join(f"import {name}\n" for name in modules)
+        + "\n"
+        + "".join(f"#print axioms {name}\n" for name in names)
+    )
+
+
+def inspect_mathematics_query(
+    label, modules, module_names, memory_cap, lake, lean, work
+):
+    names = [name for module in modules for name in module_names[module]]
+    source = work / f"FocusedMathematicsAudit{label}.lean"
+    source.write_text(mathematics_query_source(modules, names), encoding="utf-8")
+    before = sha256(source.read_bytes()).hexdigest()
+    artifacts, setup = {}, None
+    for module in modules:
+        setup = json.loads(
+            (lean / f".lake/build/ir/Audit{module}.setup.json").read_text()
+        )
+        artifacts.update(setup["importArts"])
+    assert setup is not None
+    batch_setup = dict(setup, name=source.stem, importArts=artifacts)
+    setup_path = work / f"{source.stem}.setup.json"
+    setup_path.write_text(json.dumps(batch_setup), encoding="utf-8")
+    print(
+        f"Querying {label}: {len(names)} exact endpoints at {memory_cap} MiB",
+        flush=True,
+    )
+    result = subprocess.run(
+        [
+            str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
+            "-M",
+            str(memory_cap),
+            str(source),
+            "--setup",
+            str(setup_path),
+        ],
+        cwd=lean,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    log = result.stdout + result.stderr
+    (work / f"focused-axioms-{label}.log").write_text(log, encoding="utf-8")
+    if result.returncode:
+        raise RuntimeError(log[-4000:])
+    actual = DEPENDENCIES.findall(result.stdout)
+    assert [name for name, _ in actual] == names
+    assert sha256(source.read_bytes()).hexdigest() == before
+    receipt = {
+        "name": label,
+        "modules": modules,
+        "theorems": len(names),
+        "memoryCapMiB": memory_cap,
+        "exitCode": result.returncode,
+        "querySourceSha256": before,
+        "sourceStableDuringInspection": True,
+    }
+    return actual, receipt, log
 
 
 def main() -> None:
@@ -1430,61 +1516,33 @@ def main() -> None:
             continue
         names = [name for module in modules for name in module_names[module]]
         source = work / f"FocusedMathematicsAudit{label}.lean"
-        source.write_text(
-            "".join(f"import {name}\n" for name in modules)
-            + "\n"
-            + "".join(f"#print axioms {name}\n" for name in names),
-            encoding="utf-8",
-        )
-        artifacts, setup = {}, None
-        for module in modules:
-            setup = json.loads(
-                (lean / f".lake/build/ir/Audit{module}.setup.json").read_text()
-            )
-            artifacts.update(setup["importArts"])
-        assert setup is not None
-        batch_setup = dict(setup, name=source.stem, importArts=artifacts)
-        setup_path = work / f"{source.stem}.setup.json"
-        setup_path.write_text(json.dumps(batch_setup), encoding="utf-8")
+        source.write_text(mathematics_query_source(modules, names), encoding="utf-8")
         memory_cap = mathematics_query_cap(label)
-        print(
-            f"Querying {label}: {len(names)} exact endpoints at {memory_cap} MiB",
-            flush=True,
-        )
-        result = subprocess.run(
-            [
-                str(Path(lake).with_name("lean.exe" if os.name == "nt" else "lean")),
-                "-M",
-                str(memory_cap),
-                str(source),
-                "--setup",
-                str(setup_path),
-            ],
-            cwd=lean,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-        )
-        log = result.stdout + result.stderr
-        (work / f"focused-axioms-{label}.log").write_text(log, encoding="utf-8")
-        logs.append(f"== {label} ==\n{log}")
-        (work / "focused-axioms.log").write_text("\n".join(logs), encoding="utf-8")
-        if result.returncode:
-            raise RuntimeError(log[-4000:])
-        actual = DEPENDENCIES.findall(result.stdout)
+        parts, actual = [], []
+        for part_label, part_modules in mathematics_query_parts(
+            label, modules, module_names
+        ):
+            part_actual, part_receipt, log = inspect_mathematics_query(
+                part_label, part_modules, module_names, memory_cap, lake, lean, work
+            )
+            actual.extend(part_actual)
+            parts.append(part_receipt)
+            logs.append(f"== {part_label} ==\n{log}")
+            (work / "focused-axioms.log").write_text("\n".join(logs), encoding="utf-8")
         assert [name for name, _ in actual] == names
         queried.extend(names)
         found.extend(actual)
-        query_receipts.append(
-            {
-                "name": label,
-                "modules": modules,
-                "theorems": len(names),
-                "memoryCapMiB": memory_cap,
-                "exitCode": result.returncode,
-                "querySourceSha256": sha256(source.read_bytes()).hexdigest(),
-            }
-        )
+        receipt = {
+            "name": label,
+            "modules": modules,
+            "theorems": len(names),
+            "memoryCapMiB": memory_cap,
+            "exitCode": 0,
+            "querySourceSha256": sha256(source.read_bytes()).hexdigest(),
+        }
+        if len(parts) > 1:
+            receipt.update(queryExecutionStrategy="whole-module-parts", parts=parts)
+        query_receipts.append(receipt)
     assert len(queried) == len(set(queried)) == len(expected)
     assert set(queried) == set(expected)
     found_by_name = dict(found)
@@ -1529,6 +1587,11 @@ def main() -> None:
         "All thirteen raw-kernel inverse and independent Bezout sources, "
         "audits and the separate BezoutValidationPrograms query retain "
         "2048 MiB. "
+        "Series logical groups retain their published 500-endpoint limit; "
+        "their physical inspections use whole-module parts of at most 250 "
+        "endpoints at 2048 MiB after the unchanged 496-endpoint query "
+        "exhausted that interpreter limit. Exact coverage and axiom sets "
+        "are checked across all recorded parts. "
         "Twenty-nine kernel arithmetic/index sources and audits retain 2048 "
         "MiB. Four kernel program/geometry bridges and the isolated "
         "KernelGeometryPrograms query use 3072 MiB after import-only and "
@@ -1544,6 +1607,7 @@ def main() -> None:
         "axiomDependencies": used,
         "symbolicQueryEndpointLimit": SYMBOLIC_QUERY_ENDPOINT_LIMIT,
         "seriesQueryEndpointLimit": SERIES_QUERY_ENDPOINT_LIMIT,
+        "seriesPhysicalQueryEndpointLimit": SERIES_PHYSICAL_QUERY_ENDPOINT_LIMIT,
         "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
         "axiomQueryBatches": query_receipts,
         "focusedConfigurationSha256": sha256(config.read_bytes()).hexdigest(),

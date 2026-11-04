@@ -12,6 +12,7 @@ from check_mathematical_proofs import (  # noqa: E402
     mathematics_batches,
     mathematics_configuration,
     mathematics_query_cap,
+    mathematics_query_parts,
 )
 
 SOURCE = """name = "mathematics"
@@ -506,3 +507,42 @@ def test_bezout_family_preserves_old_groups_and_inherits_serial_dependencies():
     assert mathematics_query_cap("BezoutValidationPrograms") == 2048
     assert mathematics_query_cap("KernelValidationPrograms") == 2048
     assert mathematics_query_cap("KernelGeometryPrograms") == 3072
+
+
+def test_series_physical_parts_preserve_logical_coverage_and_order():
+    modules = ["A", "B", "C", "D"]
+    names = {
+        module: [f"{module}.theorem{index}" for index in range(count)]
+        for module, count in zip(modules, [120, 126, 140, 110], strict=True)
+    }
+    parts = mathematics_query_parts("SeriesCoefficientWork03", modules, names)
+    assert parts == [
+        ("SeriesCoefficientWork03Part01", ["A", "B"]),
+        ("SeriesCoefficientWork03Part02", ["C", "D"]),
+    ]
+    assert [module for _, group in parts for module in group] == modules
+    flattened = [
+        name for _, group in parts for module in group for name in names[module]
+    ]
+    assert len(flattened) == len(set(flattened)) == 496
+    assert flattened == [name for module in modules for name in names[module]]
+    assert all(sum(len(names[module]) for module in group) <= 250 for _, group in parts)
+    assert all(mathematics_query_cap(label) == 2048 for label, _ in parts)
+
+
+def test_physical_parts_leave_other_groups_and_small_series_unchanged():
+    modules, names = ["A"], {"A": ["A.result"]}
+    for label in (
+        "SymbolicMathematics01",
+        "BezoutValidationPrograms",
+        "SeriesCoefficientWork04",
+    ):
+        assert mathematics_query_parts(label, modules, names) == [(label, modules)]
+    with pytest.raises(AssertionError):
+        mathematics_query_parts(
+            "SeriesCoefficientWork03", modules, names, series_limit=0
+        )
+    with pytest.raises(AssertionError, match="Series module exceeds"):
+        mathematics_query_parts(
+            "SeriesCoefficientWork03", modules, {"A": list(range(251))}
+        )
