@@ -1484,7 +1484,9 @@ def main() -> None:
         "MiB. Four kernel program/geometry bridges and the isolated "
         "KernelGeometryPrograms query use 3072 MiB after import-only and "
         "naturality sources exceeded 2048 MiB. "
-        "Retained dependency target caps are unchanged",
+        "The existing SEAElkiesZKernelQuotient dependency uses 3072 MiB after "
+        "registered compilation exceeded 2048 MiB and a direct 3072 MiB "
+        "check passed. Other retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
         "lakeFreshnessChecked": True,

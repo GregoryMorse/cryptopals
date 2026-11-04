@@ -28007,7 +28007,7 @@ needs = ["SEAElkiesActualZKernelUnit"]
 name = "SEAElkiesZKernelQuotient"
 roots = []
 globs = ["SEAElkiesZKernelQuotient"]
-weakLeanArgs = ["-M", "2048"]
+weakLeanArgs = ["-M", "3072"]
 needs = ["AuditSet8SEAElkiesActualZKernelUnit"]
 
 [[lean_lib]]
