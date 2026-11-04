@@ -1,0 +1,5 @@
+import SEAElkiesInitializedRetry
+
+#print axioms Cryptopals.SEAElkiesInitializedRetry.complete_cost
+#print axioms Cryptopals.SEAElkiesInitializedRetry.returned_bound
+#print axioms Cryptopals.SEAElkiesInitializedRetry.visited_bound

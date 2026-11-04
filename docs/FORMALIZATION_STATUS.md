@@ -1,5 +1,23 @@
 # End-to-end proof status
 
+## Checked-wrapper arithmetic source checkpoint ? 2026-11-04
+
+Pure mathematics only: **47 endpoints across six modules** now close
+**A6d.2e.3d.4a**, the checked wrapper's complete arithmetic cost, derived
+initial recursive domain and accepted exact prime-order membership.
+[The proof map](SEA_ELKIES_CHECKED_WRAPPER_WORK.md) records the source order,
+raw-monic domain and exact remaining bridge. Source/axiom checks use 2 GiB
+for 24 endpoints and a measured 3 GiB composition exception for 23.
+
+Next is **3d.4b**: derive constructor/cache provenance through computed
+children and connect the actual retained successful leaf to the existing
+field/group eigenvalue and actual-trace theorems. Parent 3d, complete Elkies
+3e and the four later mathematical gates remain open: **five coarse gates**
+in total. Combined registration is pending; the registered 8,691-endpoint
+audit remains current. No protocol/recovery source was edited. See the
+[ordered mathematics queue](PURE_MATH_NEXT.md). Earlier checkpoint entries
+below record historical progress; they do not replace this current exit.
+
 ## Eager recursive split source checkpoint — 2026-11-04
 
 **A6d.2e.3d.3 is source-closed in 76 endpoints across twelve modules, all

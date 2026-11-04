@@ -1,0 +1,12 @@
+import SEAElkiesInitialDomain
+
+#print axioms Cryptopals.SEAElkiesInitialDomain.leading_nonzero
+#print axioms Cryptopals.SEAElkiesInitialDomain.normalized_polynomial
+#print axioms Cryptopals.SEAElkiesInitialDomain.degree_preserved
+#print axioms Cryptopals.SEAElkiesInitialDomain.cubic_polynomial
+#print axioms Cryptopals.SEAElkiesInitialDomain.unsigned
+#print axioms Cryptopals.SEAElkiesInitialDomain.accepted
+#print axioms Cryptopals.SEAElkiesInitialDomain.generated
+#print axioms Cryptopals.SEAElkiesInitialDomain.room
+#print axioms Cryptopals.SEAElkiesInitialDomain.good
+#print axioms Cryptopals.SEAElkiesInitialDomain.initialization_paid
