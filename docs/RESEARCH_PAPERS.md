@@ -1,5 +1,27 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+## Complete one-image preparation source checkpoint — 2026-11-04
+
+**A6d.2e.3d.2a is source-closed in 67 endpoints across nine modules at
+2048 MiB**, including 27 preceding core and 40 new composition endpoints.
+All sources have zero diagnostics; the complete exact-name axiom audit
+passes with standard axioms only and preserves all preceding 27 axiom sets.
+See the [complete preparation proof map](SEA_ELKIES_IMAGE_WORK.md).
+
+The original-input bound pays manual leading inversion/modulus
+normalization, fresh eager/lazy initialization, Python root rejection,
+seed reads and the actual two host image schedules. Prepared buffers,
+cache conditions, canonical bounded coordinates and the empty valid unit
+cache are derived. Meaning holds at every original modulus root over
+arbitrary field extensions. The unsplit entry assumes no selected-root
+certificate. Recursive child-size/tree bounds remain a later obligation.
+
+Combined registration is pending; the registered audit remains **8,691
+endpoints** with its source pins current. Next is **3d.2b**, the actual
+homogeneous-kernel program, followed by signed rows and the complete scan.
+The five coarse mathematical gates remain open. Scope is pure mathematics;
+delegated files are preserved. Earlier entries below are historical.
+
 ## Bézout publication — 2026-11-04
 
 **A6d.2e.3d.1d is published closed in 50 endpoints across thirteen modules

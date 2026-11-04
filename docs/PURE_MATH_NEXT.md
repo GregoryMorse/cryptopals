@@ -37,8 +37,10 @@ The [complete independent Bézout calls](SEA_BEZOUT_VALIDATION_WORK.md)
 now have 50 registered, freshness/axiom-checked endpoints at 2 GiB.
 [Fresh division-polynomial membership](SEA_MEMBERSHIP_VALIDATION_WORK.md)
 is separately source-closed in 26 endpoints at 2 GiB, pending combined
-registration. Next register it and proceed to the signed scan; parent
-validation remains open.
+registration. Complete one-image preparation is separately source-closed
+in 67 endpoints at 2 GiB. Batch their combined registration; the next
+mathematical package is **3d.2b**, the actual homogeneous-kernel program.
+Parent validation remains open.
 
 The first package has these smaller, ordered exits. Each is deterministic
 algebra or arithmetic complexity; none requires protocol execution.
@@ -51,7 +53,8 @@ algebra or arithmetic complexity; none requires protocol execution.
 | 3d.1d | Published closed in 50 endpoints across thirteen modules at 2 GiB. See [Bézout mathematics](SEA_BEZOUT_VALIDATION_WORK.md). Complete generated inverses, nonunit rejection, both internal fast checks and both independent external schoolbook certificates are proved and priced, with exact short-circuit order and derived original-kernel degree/height budgets. No canonical raw kernel or successful transcript is assumed. |
 | 3d.1e | Source-closed in 26 endpoints across four modules at 2 GiB; combined registration pending. See [fresh membership mathematics](SEA_MEMBERSHIP_VALIDATION_WORK.md). Fresh membership helper: repeat the actual auxiliary-prime validation, build the full division polynomial with its own fresh recurrence/cache, divide by the kernel, then execute the independent schoolbook reconstruction and normalization/equality only on the reached branch. Derive the division-polynomial degree/height envelopes from `ell`, `p`, `a`, `b`; no precomputed successful membership transcript is a premise. |
 
-After 3d.1e, proceed to the signed scan, recursive splits and wrapper below.
+After 3d.1e, one-image preparation 3d.2a is now source-closed. Continue
+with the homogeneous kernel program, signed scan, recursive splits and wrapper below.
 The wrapper runs membership **after** a returned eigenvalue. The parent
 calls the separate Vélu helper **before** that wrapper; these are distinct
 executions and must each be charged.
@@ -62,7 +65,7 @@ the first and second images and is not its source schedule.
 
 | Subgate | Mathematical exit |
 | --- | --- |
-| 3d.2a | The [one-image core](SEA_ELKIES_IMAGE_WORK.md) is source-closed in 27 endpoints across four modules at 2 GiB; combined registration and full seed/constructor composition remain pending. Exact one-image Frobenius preparation: Python's two ordinary polynomial powers and projection; C#'s two pair powers and repeated X/Y property reads. Include unused final power squares, optional linear-root reductions and shared reciprocal/lazy-cubic state. Derive bounds from the actual component constructor and original signed parameters. |
+| 3d.2a | Source-closed in 67 endpoints across nine modules at 2 GiB; combined registration pending. See [complete one-image preparation](SEA_ELKIES_IMAGE_WORK.md). Both actual host power schedules, manual modulus normalization, fresh initialization/rejection, seed reads, original component-input budgets, extension-field coordinate meaning and canonical bounded points with a valid empty unit cache are proved. |
 | 3d.2b | Actual homogeneous-kernel program: one Z-square, leading scalar normalization and every descending coefficient row. Price raw signed scalar reduction, pair multiplication/addition and cache changes. Bridge the reversed source coefficients to the original ascending polynomial and reuse the established homogeneous Horner identity. |
 | 3d.2c | Complete signed row: closure rejection, both point comparisons, ordinate negation, both reached match appends and each split/exception prefix. Include successful-unit cache lookup/insertion and derive its size from reached calls. Both signs are tested even when the first matches. |
 | 3d.2d | Complete half scan and meaning: exactly d rows and d-1 point advances on completion, with no final advance. Derive zero/single/multiple-match behavior, signed residue ranges, prime-order uniqueness and returned eigenvalue/trace meaning from the newly proved membership/root-order theorem. Cost bounds cover unsuccessful prefixes; the wrapper executes membership after a returned scan result. |

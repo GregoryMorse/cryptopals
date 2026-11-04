@@ -1,0 +1,9 @@
+import SEAElkiesFreshImageRuntime
+
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.seed_canonical
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.frame_canonical
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.returned_canonical
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.unit_cache_empty
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.runtime_valid
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.complete_cost
+#print axioms Cryptopals.SEAElkiesFreshImageRuntime.returned_frame

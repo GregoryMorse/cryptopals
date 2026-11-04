@@ -1,0 +1,13 @@
+import SEAElkiesSeedImageWork
+
+#print axioms Cryptopals.SEAElkiesSeedImageWork.image_closed
+#print axioms Cryptopals.SEAElkiesSeedImageWork.image_correct
+#print axioms Cryptopals.SEAElkiesSeedImageWork.image_canonical
+#print axioms Cryptopals.SEAElkiesSeedImageWork.seed_closed
+#print axioms Cryptopals.SEAElkiesSeedImageWork.seed_correct
+#print axioms Cryptopals.SEAElkiesSeedImageWork.seed_potential
+#print axioms Cryptopals.SEAElkiesSeedImageWork.execute_closed
+#print axioms Cryptopals.SEAElkiesSeedImageWork.execute_correct
+#print axioms Cryptopals.SEAElkiesSeedImageWork.seed_at
+#print axioms Cryptopals.SEAElkiesSeedImageWork.image_at
+#print axioms Cryptopals.SEAElkiesSeedImageWork.execute_at

@@ -1,0 +1,8 @@
+import SEAElkiesPreparedImageWork
+
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.cached_cubic_bounded
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.execute_closed
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.accepted_iff
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.rejected_prefix
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.cached_cubic_at
+#print axioms Cryptopals.SEAElkiesPreparedImageWork.execute_at
