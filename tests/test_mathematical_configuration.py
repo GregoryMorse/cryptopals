@@ -433,3 +433,42 @@ def test_kernel_geometry_import_union_has_priority_without_moving_old_names():
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("KernelGeometryPrograms") == 3072
     assert mathematics_query_cap("CoefficientPrograms") == 2048
+
+
+def test_kernel_validation_family_preserves_prior_queries_and_serial_dependencies():
+    dependencies = {
+        "Base": [],
+        "SEACoefficientRowPrograms": ["Base"],
+        "OldCoefficient": ["SEACoefficientRowPrograms"],
+        "SEAKernelConstructionHost": ["OldCoefficient"],
+        "OldGeometry": ["SEAKernelConstructionHost"],
+        "SEAKernelDerivativeWork": ["OldCoefficient"],
+        "AuditDerivative": ["SEAKernelDerivativeWork"],
+        "SEAKernelCubicWork": ["AuditDerivative"],
+        "SEAKernelGcdLoopWork": ["Base"],
+        "ValidationMeaning": [
+            "SEAKernelCubicWork",
+            "SEAKernelGcdLoopWork",
+            "OldGeometry",
+        ],
+    }
+    modules = [m for m in dependencies if m != "AuditDerivative"]
+    groups = dict(mathematics_batches(list(dependencies), dependencies, modules))
+    assert groups["KernelValidationPrograms"] == [
+        "SEAKernelDerivativeWork",
+        "SEAKernelCubicWork",
+        "SEAKernelGcdLoopWork",
+        "ValidationMeaning",
+    ]
+    assert groups["CoefficientPrograms"] == [
+        "SEACoefficientRowPrograms",
+        "OldCoefficient",
+    ]
+    assert groups["KernelGeometryPrograms"] == [
+        "SEAKernelConstructionHost",
+        "OldGeometry",
+    ]
+    assert groups["SymbolicMathematics"] == ["Base"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("KernelValidationPrograms") == 2048
+    assert mathematics_query_cap("KernelGeometryPrograms") == 3072

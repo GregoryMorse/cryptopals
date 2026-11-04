@@ -1060,6 +1060,16 @@ MODULES = (
     "SEAVeluValidationWork",
     "SEAVeluTargetNormalize",
     "SEAVeluTargetCheck",
+    "SEAKernelDerivativeWork",
+    "SEAKernelCubicWork",
+    "SEAKernelValidationInputs",
+    "SEAKernelGcdLoopWork",
+    "SEAKernelGcdRawFinish",
+    "SEAKernelGcdWork",
+    "SEAKernelGcdBudgets",
+    "SEAKernelGcdScreens",
+    "SEAKernelGcdMeaning",
+    "SEAKernelGcdRejection",
 )
 
 
@@ -1123,6 +1133,8 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "KernelValidationPrograms": module
+            in {"SEAKernelDerivativeWork", "SEAKernelGcdLoopWork"},
             "KernelGeometryPrograms": module
             in {"SEAKernelConstructionHost", "SEAKernelSeriesNaturality"},
             "CoefficientPrograms": module
@@ -1192,6 +1204,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "KernelValidationPrograms",
             "KernelGeometryPrograms",
             "CoefficientPrograms",
         )
@@ -1201,6 +1214,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "KernelValidationPrograms",
                     "KernelGeometryPrograms",
                     "CoefficientPrograms",
                     "ClassicPaperPrograms",
@@ -1233,6 +1247,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "KernelValidationPrograms",
             "KernelGeometryPrograms",
             "CoefficientPrograms",
         }
@@ -1491,6 +1506,8 @@ def main() -> None:
         "CoefficientPrograms query retain 2048 MiB. "
         "All nine complete Velu-helper and parent-comparison sources and "
         "audits retain 2048 MiB. "
+        "All ten derivative/cubic/gcd sources and audits and their separate "
+        "KernelValidationPrograms query retain 2048 MiB. "
         "Twenty-nine kernel arithmetic/index sources and audits retain 2048 "
         "MiB. Four kernel program/geometry bridges and the isolated "
         "KernelGeometryPrograms query use 3072 MiB after import-only and "
@@ -2574,6 +2591,15 @@ def main() -> None:
         "exact acceptance and field meaning are proved. Derivative/cubic gcds, "
         "two independent Bezout certificates, membership, signed recursion "
         "and complete Elkies/SEA costs remain open. "
+        "A6d.2e.3d.1b-c adds 68 endpoints for complete derivative/cubic "
+        "preparation and ordered monic-gcd screens, including raw signed "
+        "kernel interiors, terminal monic scaling, all original-input costs, "
+        "empty-derivative rejection and the exact skipped second-gcd prefix. "
+        "Acceptance is equivalent to a square-free kernel coprime to the "
+        "curve cubic; accepted roots have nonzero cubic value also in "
+        "extension fields. Both hosts have identical algebraic acceptance. "
+        "Both independent Bezout checks, fresh membership, signed recursion "
+        "and complete validation/Elkies/SEA costs remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
