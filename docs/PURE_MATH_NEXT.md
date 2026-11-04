@@ -10,11 +10,12 @@ with complete original-input costs, exact `ell<p` completion, literal host
 array equality and extension-field cyclic-kernel identification. The
 [proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) records the exact domains and
 measured 3 GiB geometry exceptions; 29 arithmetic/index modules remain at
-2 GiB. The combined freshness/axiom audit passes **8,503 exact endpoints**,
-preserving all 8,255 preceding names/axiom sets: 3,452 local modules,
-3,459 main pins, 84 current focused receipts, 22 configuration tests and
-owned lint. The coefficient query has 498 endpoints at 2 GiB; the isolated
-geometry query has 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
+2 GiB. The combined freshness/axiom audit, now including the complete
+Vélu helper and parent tuple check, passes **8,573 exact endpoints**,
+preserving all 8,503 preceding names/axiom sets: 3,473 local modules,
+3,480 main pins, 85 current focused receipts, 22 configuration tests and
+owned lint. The coefficient query has 568 endpoints at 2 GiB; the isolated
+geometry query retains 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
 
 | Order | Remaining coarse mathematical gap | Required exit |
 | --- | --- | --- |
@@ -27,9 +28,8 @@ geometry query has 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
 ## Ordered work packages for the next gate
 
 The [complete Newton/Vélu helper and parent tuple check](SEA_VELU_VALIDATION_WORK.md)
-have 70 checked endpoints at 2 GiB, including the preceding 15 row endpoints.
-Their registered source/audit build has passed; combined audit publication
-is in progress. Next in 3d.1: the
+have 70 registered endpoints at 2 GiB, including the preceding 15 row endpoints.
+Their combined freshness/axiom audit is published. Next in 3d.1: the
 derivative/cubic gcds, two independent Bézout certificates and fresh
 division-polynomial membership; the complete parent validation remains open.
 

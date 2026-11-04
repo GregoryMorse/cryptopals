@@ -7,9 +7,12 @@ audit uses standard axioms only, **2048 MiB**, **Lean 4.35.0-rc3**. This
 includes the preceding 15 row-program endpoints. The
 [source receipt](benchmarks/sea-velu-validation-source-checkpoint.json)
 pins the sources, endpoint names, axiom sets and direct compiler results.
-The registered source/audit build has passed. Combined freshness/axiom
-publication is in progress; the last published combined audit remains
-8,503 endpoints.
+The [registered publication](benchmarks/sea-velu-validation-proofs.json)
+passes the combined **8,573-endpoint** freshness/axiom audit, preserving all
+8,503 preceding names and axiom sets. It pins 3,473 local modules and 3,480
+main source/configuration files, refreshes all 85 focused receipts, and
+passes 22 configuration tests and owned lint. The 568-endpoint coefficient
+query stays at 2048 MiB; no new memory exception is needed.
 
 The helper now includes the actual short-circuit field-size, length and
 normalized-leading-coefficient guards; rejected prefixes retain their work.

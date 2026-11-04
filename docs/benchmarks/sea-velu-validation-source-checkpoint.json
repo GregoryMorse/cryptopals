@@ -555,5 +555,9 @@
   "eagerThreeTargetNormalizations": true,
   "literalCanonicalIntegerHostEquality": true,
   "nextPureMathSubgate": "A6d.2e.3d.1 derivative/cubic gcds, two independent Bezout certificates and fresh membership",
-  "scope": "Complete public Newton/Velu helper and separate parent tuple check, including actual field/length/monic guards, conditional coefficient reads, original-input heights and work, canonical integer and field target meaning, exact return criteria, failed prefixes and all three eager proposed-target normalizations. Mathematical algorithm models, not literal AST/compiler/library/allocator, native replay or wall-clock claims. The remaining gcd, Bezout, membership and signed-recursion packages are open."
+  "scope": "Complete public Newton/Velu helper and separate parent tuple check, including actual field/length/monic guards, conditional coefficient reads, original-input heights and work, canonical integer and field target meaning, exact return criteria, failed prefixes and all three eager proposed-target normalizations. Mathematical algorithm models, not literal AST/compiler/library/allocator, native replay or wall-clock claims. The remaining gcd, Bezout, membership and signed-recursion packages are open.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-velu-validation-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8573,
+  "combinedAuditPublicationPending": false
 }

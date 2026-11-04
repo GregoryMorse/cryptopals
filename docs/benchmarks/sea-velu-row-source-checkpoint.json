@@ -139,5 +139,9 @@
   "originalInputHeightBudget": true,
   "canonicalIntegerHostOutputEquality": true,
   "newNativeReplayClaimed": false,
-  "scope": "Division-free Newton/Velu row program, totality, canonical outputs, static original-input work envelope, every shared-register equation and exact targetFromHead meaning. Public guard, conditional coefficient reads, input-envelope derivation, helper composition and validation membership remain open. Algorithmic source models, not literal AST/compiler/library/allocator or runtime claims."
+  "scope": "Division-free Newton/Velu row program, totality, canonical outputs, static original-input work envelope, every shared-register equation and exact targetFromHead meaning. Public guard, conditional coefficient reads, input-envelope derivation, helper composition and validation membership remain open. Algorithmic source models, not literal AST/compiler/library/allocator or runtime claims.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-velu-validation-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8573,
+  "combinedAuditPublicationPending": false
 }

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-04T12:50:45.500686+00:00",
+  "recordedAtUtc": "2026-11-04T14:05:13.606532+00:00",
   "passed": true,
   "status": "A3a.4-complete-public-multiplier-decoder-and-all-literal-word-schedules-closed",
   "theorems": 128,
@@ -261,8 +261,8 @@
       "diagnosticLines": 0
     }
   },
-  "combinedMathematicalEndpoints": 8503,
-  "localDependencyModules": 3452,
+  "combinedMathematicalEndpoints": 8573,
+  "localDependencyModules": 3473,
   "lakeFreshnessChecked": true,
   "standardAxiomsOnly": true,
   "axiomQueryStrategy": "dependency-family-and-endpoint-batches",
@@ -1471,12 +1471,21 @@
         "SEAKernelConstructionPrograms",
         "SEAKernelConstructionMeaning",
         "SEAKernelConstructionCompletion",
-        "SEAKernelConstructionIndices"
+        "SEAKernelConstructionIndices",
+        "SEAVeluRowPrograms",
+        "SEAVeluRowMeaning",
+        "SEAVeluHeadWork",
+        "SEAVeluPreparedWork",
+        "SEAVeluPreparedMeaning",
+        "SEAVeluHeaderWork",
+        "SEAVeluValidationWork",
+        "SEAVeluTargetNormalize",
+        "SEAVeluTargetCheck"
       ],
-      "theorems": 498,
+      "theorems": 568,
       "memoryCapMiB": 2048,
       "exitCode": 0,
-      "querySourceSha256": "c07f19b8131ba51ee9d67d626fa45bf10d22912ab3ec08652b8c7826dff2c9b1"
+      "querySourceSha256": "bf44ee3e75e02afb8649c19341b5da95505a809337645e3d87c23ca942f7c75b"
     }
   ],
   "theoremNames": [
@@ -3385,10 +3394,10 @@
     "lean/AuditConcreteLll62TableBlock097.lean": "a80b08909fb3c86ec1c8ec16f074648638459f3535de2376e14bbd53a819581c",
     "lean/AuditConcreteLll62TableBlock098.lean": "c427ad8d16c43cd9bfdca1df7234d35bb303dbc9caea188df18efe74a60bc402",
     "lean/AuditConcreteLll62TableBlock099.lean": "b452109c156a21911fbf15bf1624ba4310172bc79f2d935bbf7159c6775d2cb0",
-    "lean/lakefile.toml": "d9546b87e00833b0f0cd59a2be348b8c23e5315a8ba452cec7b6a01de369a991",
+    "lean/lakefile.toml": "40f18ab369669ee4af5a09c99b42e9812bc79b665cc534672ce0ce91480619b1",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
     "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
-    "scripts/check_mathematical_proofs.py": "18f7f3f0582a5b19dfa5eb86f7087ba5a97aa7fee1201d38f4dc9f8a456f8449",
+    "scripts/check_mathematical_proofs.py": "362875f06fe80d270ecda0f8b1b7d63705b3e4b70fdc740fe6b616472d04e536",
     "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
     "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
@@ -5629,7 +5638,28 @@
     "lean/SEAKernelConstructionGeometry.lean": "36d74cf2b70dafda4721a1c50f92d6f1331f26be2c410cf504a3b559f1dd4fd1",
     "lean/AuditSEAKernelConstructionGeometry.lean": "f9e23a30120f26f93bde8884ec77e703a6b79b66c3612ec99a184b412e8a1c79",
     "lean/SEAKernelConstructionAgreement.lean": "66470475c7b16a46bf575826cac3abdf30b20f05e42047533dd7930c7cc6da64",
-    "lean/AuditSEAKernelConstructionAgreement.lean": "e304ba5d5d918cc90f20b1bd4e0cd27b76295e80c194025c50d81dbe116b3391"
+    "lean/AuditSEAKernelConstructionAgreement.lean": "e304ba5d5d918cc90f20b1bd4e0cd27b76295e80c194025c50d81dbe116b3391",
+    "lean/SEAVeluRowPrograms.lean": "e1514f85f844baff9326842400ec9147cd978ef5a9bf41491fce64679b46ff88",
+    "lean/AuditSEAVeluRowPrograms.lean": "dd98025e78813f0a15139d12e95c48bee198a7f8c18c00a9e88ecf58f0a71fe4",
+    "lean/SEAVeluNewtonThree.lean": "ddf57420cf098eaeda366b6a3ead20b619a141cd99fa1211e621631eaf35f115",
+    "lean/SEAVeluRowMeaning.lean": "904e326c4d4b56aca749ad60604cb65ce5a02bc969634dfd174ee1a5a75fccbf",
+    "lean/AuditSEAVeluRowMeaning.lean": "87b591057719475194b1063240406606025ab5278e8bac60f4baa9d1d1e4b801",
+    "lean/SEAVeluHeadWork.lean": "b94ee8461e01154c453258fae56711b190d7c88fc7f36b0f620d30a6f96b2037",
+    "lean/AuditSEAVeluHeadWork.lean": "7f4d43e677e65fff14da6de656d40ee9b46d61a1e84efb9c9d0535c371109632",
+    "lean/SEAVeluPreparedWork.lean": "b3175fc860c7dd5bec49bd9a5236b7f8e12f67b7b665a3c2eb6ec61eb3669cc3",
+    "lean/AuditSEAVeluPreparedWork.lean": "1abab2905e2d5983b41ea636336ff32471f96e3cf72b8046b292bae05d89ab62",
+    "lean/SEAVeluSourceArrayHead.lean": "f26ea05823a144de177e8228b6aa321d457bb2e49fb989ab7110c1d7209b61fd",
+    "lean/SEAVeluIntegerTargetBridge.lean": "cab827a129c2aed7fc421caca1e2dc5950dc92f2e037ababbc2098a61bff9780",
+    "lean/SEAVeluPreparedMeaning.lean": "feb6bedb7281723d7da559ed241cd6814395df8e68a8b2174c5aba0b288f6bb5",
+    "lean/AuditSEAVeluPreparedMeaning.lean": "1712bb70d999544ec5d712563bcd535d7ed8bbfaccefe7258adbeb5db936368b",
+    "lean/SEAVeluHeaderWork.lean": "6f83a19ffaf7ceb9498730ebc506c5525e4ac09d4dad5d0e23c3ce8b6b60e279",
+    "lean/AuditSEAVeluHeaderWork.lean": "db91739a9461458a3b3b1a13031e8c998a470990094833012678570075fb4f6e",
+    "lean/SEAVeluValidationWork.lean": "d3d616519ef9151259598b850d4e3bb0a763b791d2afa924b301133d8aa9aa32",
+    "lean/AuditSEAVeluValidationWork.lean": "19edde16ecc6f25a611791f859fbc9f77b38ff4c262f5db54084524f5bd30a13",
+    "lean/SEAVeluTargetNormalize.lean": "c12a6acfe56ce586a645374533b4ac47eb960184d8802a1dd31477dc1fb901b9",
+    "lean/AuditSEAVeluTargetNormalize.lean": "76d2e33434f049d58ac6a925f841f870938ca7fe8685920b4b2ebca3e77b5470",
+    "lean/SEAVeluTargetCheck.lean": "f046cf015e5c5e57b564d1686a616f66ced1f4418a60e7ce8a9512ba87699c41",
+    "lean/AuditSEAVeluTargetCheck.lean": "5c513ee7db7b74b32504e736afd61e3fb7ca2c0b921b339d62c2aea4420edf68"
   },
   "sourceInstructionCount": 222,
   "allWordSchedulesInstructions": 624,
@@ -5674,7 +5704,7 @@
   "subsequentEtaCompleteNewtonLoopsReceipt": "sea-eta-newton-loop-proofs.json",
   "subsequentActualEtaInputCompositionClosed": true,
   "subsequentActualEtaInputCompositionReceipt": "sea-eta-newton-composition-proofs.json",
-  "nextPureMathSubgate": "A6d.2e.3d validation and signed eigenvalue costs",
+  "nextPureMathSubgate": "A6d.2e.3d.1 derivative/cubic gcds, two independent Bezout certificates and fresh membership",
   "subsequentWholeEtaGeneratorClosed": true,
   "subsequentWholeEtaGeneratorReceipt": "sea-eta-generator-proofs.json",
   "subsequentElkiesScalarPartialsClosed": true,
@@ -5707,5 +5737,10 @@
   "currentFullSEACostClosed": false,
   "subsequentKernelConstructionProved": true,
   "subsequentKernelConstructionReceipt": "sea-kernel-construction-proofs.json",
-  "currentAuditConfigurationTests": 22
+  "currentAuditConfigurationTests": 22,
+  "subsequentCompleteVeluHelperProved": true,
+  "subsequentCompleteVeluHelperReceipt": "sea-velu-validation-proofs.json",
+  "currentFullVeluHelperClosed": true,
+  "currentParentVeluTupleCheckClosed": true,
+  "currentValidationPackageClosed": false
 }

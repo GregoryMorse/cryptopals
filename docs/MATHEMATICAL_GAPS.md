@@ -1,5 +1,29 @@
 # Mathematics-first work queue
 
+## Pure-mathematics Vélu checkpoint — 2026-11-04
+
+The complete public Newton/Vélu helper and separate parent tuple check are
+closed in **70 endpoints across nine modules**, including the preceding 15
+row endpoints. Actual guards, conditional reads, original-input height and
+cost bounds, rejected prefixes, literal Python/C# integer-triple agreement
+and field target meaning are proved. All three proposed target reductions
+are charged before the short-circuit tuple comparison.
+
+The combined freshness/axiom audit passes **8,573 exact endpoints**,
+preserving all 8,503 preceding names and exact axiom sets: **3,473 local
+modules**, **3,480 main pins**, **85 current focused receipts**, **22
+configuration tests** and owned lint. All nine new sources/audits and the
+568-endpoint coefficient query retain **2048 MiB**; existing measured
+exceptions are unchanged. Standard axioms only, Lean 4.35.0-rc3.
+
+**Next: 3d.1 derivative/cubic gcds, both independent Bézout certificates and
+fresh division-polynomial membership.** Then signed scans, eager component
+splits, checked eigenvalue composition and the whole Elkies attempt. Five
+coarse mathematical gates remain; complete validation, Elkies and SEA costs
+are still open. See the [Vélu proof map](SEA_VELU_VALIDATION_WORK.md) and
+[ordered pure-math queue](PURE_MATH_NEXT.md). Earlier entries below record
+historical checkpoints. Scope remains deterministic mathematics only.
+
 ## Pure-mathematics checkpoint — 2026-11-04
 
 **A6d.2e.3c kernel construction is closed in 248 endpoints across 33 modules.**
