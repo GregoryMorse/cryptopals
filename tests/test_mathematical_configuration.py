@@ -8,6 +8,9 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from check_mathematical_proofs import (  # noqa: E402
+    CHECKED_WRAPPER_QUERY_CAPS,
+    CHECKED_WRAPPER_QUERY_GROUPS,
+    MODULES,
     bounded_symbolic_batches,
     mathematics_batches,
     mathematics_configuration,
@@ -68,6 +71,12 @@ def test_explicit_root_cannot_expand_into_a_namespace_glob():
     source = SOURCE.replace("Tau.Exact", "ExactRoot").replace(
         'globs = ["ExactRoot"]', 'globs = ["ExactRoot.+"]'
     )
+    with pytest.raises(AssertionError, match="exact explicit root-module ownership"):
+        mathematics_configuration(source, ["ExactRoot", "Root"], ["Root"])
+
+
+def test_explicit_root_glob_requires_disabling_default_root_ownership():
+    source = SOURCE.replace("Tau.Exact", "ExactRoot").replace("roots = []\n", "")
     with pytest.raises(AssertionError, match="exact explicit root-module ownership"):
         mathematics_configuration(source, ["ExactRoot", "Root"], ["Root"])
 
@@ -546,3 +555,95 @@ def test_physical_parts_leave_other_groups_and_small_series_unchanged():
         mathematics_query_parts(
             "SeriesCoefficientWork03", modules, {"A": list(range(251))}
         )
+
+
+def test_checked_wrapper_families_cover_source_receipts_exactly():
+    import json
+
+    root = Path(__file__).resolve().parents[1]
+    receipts = [
+        "sea-fresh-membership-source-checkpoint.json",
+        "sea-elkies-preparation-source-checkpoint.json",
+        "sea-elkies-homogeneous-source-checkpoint.json",
+        "sea-elkies-signed-row-source-checkpoint.json",
+        "sea-elkies-half-scan-source-checkpoint.json",
+        "sea-elkies-eager-retry-source-checkpoint.json",
+        "sea-elkies-checked-wrapper-cost-source-checkpoint.json",
+        "sea-elkies-checked-trace-source-checkpoint.json",
+    ]
+    records = [
+        json.loads((root / "docs/benchmarks" / name).read_text(encoding="utf-8"))
+        for name in receipts
+    ]
+    selected = [
+        module for group in CHECKED_WRAPPER_QUERY_GROUPS.values() for module in group
+    ]
+    expected = [module for record in records for module in record["modules"]]
+    assert len(selected) == len(set(selected)) == 62
+    assert selected == expected
+    assert list(MODULES[-62:]) == selected
+    assert not set(selected) & set(MODULES[:-62])
+    assert sum(record["theorems"] for record in records) == 371
+
+
+def test_checked_wrapper_groups_override_shared_import_flags_without_moving_peers():
+    dependencies = {
+        "Base": [],
+        "SEABezoutRawRowWork": ["Base"],
+        "CurveCardinalityHasseBound": ["Base"],
+        "Peer": ["SEABezoutRawRowWork"],
+        "SEAFreshMembershipMeaning": ["CurveCardinalityHasseBound"],
+        "SEAElkiesCheckedTail": ["SEABezoutRawRowWork"],
+        "SEAElkiesCheckedTraceMeaning": ["CurveCardinalityHasseBound"],
+    }
+    batches = dict(
+        mathematics_batches(list(dependencies), dependencies, list(dependencies))
+    )
+    assert batches["BezoutValidationPrograms"] == ["SEABezoutRawRowWork", "Peer"]
+    assert batches["CurveCardinality"] == ["CurveCardinalityHasseBound"]
+    assert batches["MembershipPrograms"] == ["SEAFreshMembershipMeaning"]
+    assert batches["ElkiesWrapperPrograms"] == ["SEAElkiesCheckedTail"]
+    assert batches["ElkiesTracePrograms"] == ["SEAElkiesCheckedTraceMeaning"]
+    assert len([module for group in batches.values() for module in group]) == len(
+        dependencies
+    )
+
+
+def test_checked_wrapper_memory_exceptions_are_limited_to_recorded_compositions():
+    assert set(CHECKED_WRAPPER_QUERY_CAPS) == set(CHECKED_WRAPPER_QUERY_GROUPS)
+    assert {
+        label for label, cap in CHECKED_WRAPPER_QUERY_CAPS.items() if cap == 3072
+    } == {
+        "ElkiesScanGeometryPrograms",
+        "ElkiesWrapperPrograms",
+        "ElkiesTracePrograms",
+    }
+    assert set(CHECKED_WRAPPER_QUERY_CAPS.values()) == {2048, 3072}
+    for label, cap in CHECKED_WRAPPER_QUERY_CAPS.items():
+        assert mathematics_query_cap(label) == cap
+    assert mathematics_query_cap("CurveCardinality") == 4096
+    assert mathematics_query_cap("BezoutValidationPrograms") == 2048
+
+
+def test_checked_wrapper_registry_and_individual_audits_preserve_checked_caps():
+    root = Path(__file__).resolve().parents[1]
+    entries = {
+        entry["name"]: entry
+        for entry in tomllib.loads(
+            (root / "lean/lakefile.toml").read_text(encoding="utf-8")
+        )["lean_lib"]
+    }
+    for label, modules in CHECKED_WRAPPER_QUERY_GROUPS.items():
+        cap = str(CHECKED_WRAPPER_QUERY_CAPS[label])
+        for module in modules:
+            for name in (module, "Audit" + module):
+                entry = entries[name]
+                assert entry.get("moreLeanArgs", entry.get("weakLeanArgs")) == [
+                    "-M",
+                    cap,
+                ]
+                assert (root / "lean" / (name + ".lean")).is_file()
+            source = (root / "lean" / ("Audit" + module + ".lean")).read_text(
+                encoding="utf-8"
+            )
+            assert source.splitlines()[0] == "import " + module

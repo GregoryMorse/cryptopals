@@ -1086,6 +1086,116 @@ MODULES = (
 )
 
 
+# Exact source-checkpoint families preserve the verified import unions.
+CHECKED_WRAPPER_QUERY_GROUPS = {
+    "MembershipPrograms": (
+        "SEAMembershipHeaderWork",
+        "SEAMembershipPolynomialWork",
+        "SEAFreshMembershipWork",
+        "SEAFreshMembershipMeaning",
+    ),
+    "ElkiesImagePrograms": (
+        "SEAElkiesOrdinateRead",
+        "SEAElkiesPythonImageWork",
+        "SEAElkiesCSharpImageWork",
+        "SEAElkiesImageMeaning",
+        "SEAElkiesSeedImageWork",
+        "SEAElkiesPreparedImageWork",
+        "SEAElkiesOriginalImageInputs",
+        "SEAElkiesConstructedImageWork",
+        "SEAElkiesFreshImageRuntime",
+    ),
+    "ElkiesKernelPrograms": (
+        "SEAElkiesHomogeneousHorner",
+        "SEAElkiesHornerCoefficients",
+        "SEAElkiesKernelRowWork",
+        "SEAElkiesKernelLoopWork",
+        "SEAElkiesKernelPointWork",
+        "SEAElkiesKernelPointMeaning",
+        "SEAElkiesKernelRuntime",
+    ),
+    "ElkiesSignedRowPrograms": (
+        "SEAElkiesSignedMatchesWork",
+        "SEAElkiesSignedOppositeWork",
+        "SEAElkiesSignedNegativeWork",
+        "SEAElkiesSignedComparisonsWork",
+        "SEAElkiesSignedRowWork",
+        "SEAElkiesSignedRowMeaning",
+    ),
+    "ElkiesScanPrograms": (
+        "SEAElkiesScanControl",
+        "SEAElkiesScanProgram",
+        "SEAElkiesScanWork",
+        "SEAElkiesScanVisits",
+        "SEAElkiesScanBudget",
+        "SEAElkiesScanSelection",
+        "SEAElkiesScanFieldMeaning",
+        "SEAElkiesScanPrefixes",
+        "SEAElkiesPreparedScanWork",
+    ),
+    "ElkiesScanGeometryPrograms": (
+        "SEAElkiesScanGroupMeaning",
+        "SEAElkiesScanEigenvalue",
+    ),
+    "ElkiesRetrySafetyPrograms": (
+        "SEAElkiesScanSafety",
+        "SEAElkiesImageInvariants",
+        "SEAElkiesRetainedImageWork",
+        "SEAElkiesScanPayload",
+    ),
+    "ElkiesRetryPrograms": (
+        "SEAElkiesRetainedScanWork",
+        "SEAElkiesRetainedSplitDomain",
+        "SEAElkiesRetainedRetryStep",
+        "SEAElkiesEagerAgreementWork",
+        "SEAElkiesEagerTreeWork",
+        "SEAElkiesEagerRetryWork",
+        "SEAElkiesRetryUniformBudget",
+        "SEAElkiesRetryGeometry",
+    ),
+    "ElkiesWrapperGuardPrograms": (
+        "SEAElkiesCheckedGuards",
+        "SEAElkiesInitialDomain",
+        "SEAElkiesInitializedRetry",
+    ),
+    "ElkiesWrapperPrograms": (
+        "SEAElkiesCheckedTail",
+        "SEAElkiesCheckedWork",
+        "SEAElkiesCheckedMembership",
+    ),
+    "ElkiesTraceProvenancePrograms": (
+        "SEAElkiesConstructorProvenance",
+        "SEAElkiesReadyRetryGeometry",
+        "SEAElkiesRetainedImageMeaning",
+    ),
+    "ElkiesTracePrograms": (
+        "SEAElkiesLeafTraceMeaning",
+        "SEAElkiesCheckedGeometricPoint",
+        "SEAElkiesCheckedPointMeaning",
+        "SEAElkiesCheckedTraceMeaning",
+    ),
+}
+
+CHECKED_WRAPPER_QUERY_CAPS = {
+    "MembershipPrograms": 2048,
+    "ElkiesImagePrograms": 2048,
+    "ElkiesKernelPrograms": 2048,
+    "ElkiesSignedRowPrograms": 2048,
+    "ElkiesScanPrograms": 2048,
+    "ElkiesScanGeometryPrograms": 3072,
+    "ElkiesRetrySafetyPrograms": 2048,
+    "ElkiesRetryPrograms": 2048,
+    "ElkiesWrapperGuardPrograms": 2048,
+    "ElkiesWrapperPrograms": 3072,
+    "ElkiesTraceProvenancePrograms": 2048,
+    "ElkiesTracePrograms": 3072,
+}
+
+MODULES += tuple(
+    module for group in CHECKED_WRAPPER_QUERY_GROUPS.values() for module in group
+)
+
+
 def mathematics_configuration(
     source: str, closure: list[str], audits: list[str]
 ) -> str:
@@ -1225,8 +1335,14 @@ def mathematics_batches(closure, dependencies, modules):
             "CoefficientPrograms",
         )
     }
+    exact_families = {
+        module: label
+        for label, group in CHECKED_WRAPPER_QUERY_GROUPS.items()
+        for module in group
+    }
+    groups.update({label: [] for label in CHECKED_WRAPPER_QUERY_GROUPS})
     for module in modules:
-        label = next(
+        label = exact_families.get(module) or next(
             (
                 label
                 for label in (
@@ -1269,6 +1385,7 @@ def mathematics_batches(closure, dependencies, modules):
             "KernelGeometryPrograms",
             "CoefficientPrograms",
         }
+        and label not in CHECKED_WRAPPER_QUERY_GROUPS
         or group
     ]
 
@@ -1280,6 +1397,8 @@ SERIES_PHYSICAL_QUERY_ENDPOINT_LIMIT = 250
 
 def mathematics_query_cap(label):
     """Isolate the measured import unions needing more than the default cap."""
+    if label in CHECKED_WRAPPER_QUERY_CAPS:
+        return CHECKED_WRAPPER_QUERY_CAPS[label]
     return {
         "CurveCardinality": 4096,
         "TargetPrograms": 3072,
@@ -1587,6 +1706,12 @@ def main() -> None:
         "All thirteen raw-kernel inverse and independent Bezout sources, "
         "audits and the separate BezoutValidationPrograms query retain "
         "2048 MiB. "
+        "The checked-wrapper source families retain their recorded 2048 "
+        "MiB core and 3072 MiB geometry/composition allowances. Three new "
+        "queries use 3 GiB: ElkiesScanGeometryPrograms, ElkiesWrapperPrograms "
+        "and ElkiesTracePrograms; the other nine new families use 2048 MiB. "
+        "These families preserve verified source-checkpoint import unions, "
+        "including zero-endpoint program modules. "
         "Series logical groups retain their published 500-endpoint limit; "
         "their physical inspections use whole-module parts of at most 250 "
         "endpoints at 2048 MiB after the unchanged 496-endpoint query "
@@ -1599,6 +1724,12 @@ def main() -> None:
         "The existing SEAElkiesZKernelQuotient dependency uses 3072 MiB after "
         "registered compilation exceeded 2048 MiB and a direct 3072 MiB "
         "check passed. Other retained dependency target caps are unchanged",
+        "completeCheckedWrapperRegistered": True,
+        "completeElkiesAttemptClosed": False,
+        "fullSEACostClosed": False,
+        "nextPureMathSubgate": "A6d.2e.3e complete parent Elkies attempt",
+        "checkedWrapperQueryFamilies": CHECKED_WRAPPER_QUERY_GROUPS,
+        "checkedWrapperQueryCapsMiB": CHECKED_WRAPPER_QUERY_CAPS,
         "theorems": len(expected),
         "localDependencyModules": len(closure),
         "lakeFreshnessChecked": True,
@@ -2685,6 +2816,17 @@ def main() -> None:
         "extension fields. Both hosts have identical algebraic acceptance. "
         "Both independent Bezout checks, fresh membership, signed recursion "
         "and complete validation/Elkies/SEA costs remain open. "
+        "The complete checked-wrapper publication adds 371 endpoints "
+        "across 62 selected sources: fresh membership, one-image preparation, "
+        "full kernel and signed rows/scan, eager recursion, wrapper costs and "
+        "signed eigenvalue/actual-trace meaning. Actual guards, normalization, "
+        "constructor/cache domains, both-child execution and all rejected "
+        "work are derived and paid from original inputs. Geometric point "
+        "existence, executed membership and the retained scan prove a nonzero "
+        "eigenvalue and actual trace lambda+p/lambda, without a generator, "
+        "point/leaf selector, proposed trace or successful cost callback. "
+        "This closes A6d.2e.3d. Complete parent Elkies 3e, Atkin, SEA "
+        "controller/fallback, prime bounds and asymptotics remain open. "
         "No cryptographic distribution, protocol execution or physical resource claim.",
     }
     (ROOT / "docs/benchmarks/mathematics-first-proofs.json").write_text(
