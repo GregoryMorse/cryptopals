@@ -403,3 +403,25 @@ def test_reached_program_lemmas_stay_in_coefficient_query():
     assert groups["ClassicScalarPrograms"] == modules[1:3]
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("CoefficientPrograms") == 2048
+
+
+def test_kernel_geometry_import_union_has_priority_without_moving_old_names():
+    dependencies = {
+        "Base": [],
+        "SEACoefficientRowPrograms": ["Base"],
+        "KernelArithmetic": ["SEACoefficientRowPrograms"],
+        "OldGeometry": ["Base"],
+        "SEAKernelConstructionHost": ["KernelArithmetic", "OldGeometry"],
+        "SEAKernelSeriesNaturality": ["OldGeometry"],
+        "KernelGeometry": ["SEAKernelConstructionHost", "SEAKernelSeriesNaturality"],
+        "KernelAgreement": ["SEAKernelConstructionHost"],
+        "KernelIndices": ["KernelArithmetic"],
+    }
+    modules = list(dependencies)
+    groups = dict(mathematics_batches(modules, dependencies, modules))
+    assert groups["KernelGeometryPrograms"] == modules[4:8]
+    assert groups["CoefficientPrograms"] == modules[1:3] + ["KernelIndices"]
+    assert groups["SymbolicMathematics"] == ["Base", "OldGeometry"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("KernelGeometryPrograms") == 3072
+    assert mathematics_query_cap("CoefficientPrograms") == 2048

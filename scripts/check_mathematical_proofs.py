@@ -1018,6 +1018,39 @@ MODULES = (
     "SEACoefficientBufferWork",
     "SEACoefficientCheckedWork",
     "SEACoefficientNativeBounds",
+    "SEAKernelSeriesPrograms",
+    "SEAKernelSeriesCost",
+    "SEAKernelSeriesStructure",
+    "SEAKernelSeriesUnits",
+    "SEAKernelSeriesCompletion",
+    "SEAKernelSeriesMeaning",
+    "SEAKernelSeriesVisits",
+    "SEAKernelSeriesCompose",
+    "SEAKernelSeriesNativeBounds",
+    "SEAKernelDenseProduct",
+    "SEAKernelNormalizeWork",
+    "SEAKernelMultiplyWork",
+    "SEAKernelPowerBuffers",
+    "SEAKernelPowerPrograms",
+    "SEAKernelPowerMeaning",
+    "SEAKernelPowerVisits",
+    "SEAKernelResidualRow",
+    "SEAKernelResidualLoop",
+    "SEAKernelResidualMeaning",
+    "SEAKernelExtractionPrograms",
+    "SEAKernelExtractionMeaning",
+    "SEAKernelZeroScan",
+    "SEAKernelExtractionChecks",
+    "SEAKernelHeaderWork",
+    "SEAKernelCoefficientInputs",
+    "SEAKernelConstructionPrograms",
+    "SEAKernelConstructionMeaning",
+    "SEAKernelConstructionCompletion",
+    "SEAKernelConstructionIndices",
+    "SEAKernelConstructionHost",
+    "SEAKernelSeriesNaturality",
+    "SEAKernelConstructionGeometry",
+    "SEAKernelConstructionAgreement",
 )
 
 
@@ -1081,6 +1114,8 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "KernelGeometryPrograms": module
+            in {"SEAKernelConstructionHost", "SEAKernelSeriesNaturality"},
             "CoefficientPrograms": module
             in {
                 "SEAHeightProgramReachedMeaning",
@@ -1148,6 +1183,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "KernelGeometryPrograms",
             "CoefficientPrograms",
         )
     }
@@ -1156,6 +1192,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "KernelGeometryPrograms",
                     "CoefficientPrograms",
                     "ClassicPaperPrograms",
                     "ClassicControlPrograms",
@@ -1187,6 +1224,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "KernelGeometryPrograms",
             "CoefficientPrograms",
         }
         or group
@@ -1204,6 +1242,7 @@ def mathematics_query_cap(label):
         "TargetPrograms": 3072,
         "RegularTargetPrograms": 3072,
         "ClassicPaperPrograms": 3072,
+        "KernelGeometryPrograms": 3072,
     }.get(label, 2048)
 
 
@@ -1441,6 +1480,10 @@ def main() -> None:
         "and ClassicControlPrograms query retain 2048 MiB. "
         "All eleven coefficient/ODE sources, audits and the isolated "
         "CoefficientPrograms query retain 2048 MiB. "
+        "Twenty-nine kernel arithmetic/index sources and audits retain 2048 "
+        "MiB. Four kernel program/geometry bridges and the isolated "
+        "KernelGeometryPrograms query use 3072 MiB after import-only and "
+        "naturality sources exceeded 2048 MiB. "
         "Retained dependency target caps are unchanged",
         "theorems": len(expected),
         "localDependencyModules": len(closure),
