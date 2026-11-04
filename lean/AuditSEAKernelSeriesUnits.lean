@@ -1,0 +1,10 @@
+import SEAKernelSeriesUnits
+
+#print axioms Cryptopals.SEAKernelSeriesUnits.log_units_of_characteristic
+#print axioms Cryptopals.SEAKernelSeriesUnits.log_units_force_characteristic
+#print axioms Cryptopals.SEAKernelSeriesUnits.log_units_iff
+#print axioms Cryptopals.SEAKernelSeriesUnits.exp_units_of_characteristic
+#print axioms Cryptopals.SEAKernelSeriesUnits.exp_units_force_characteristic
+#print axioms Cryptopals.SEAKernelSeriesUnits.exp_units_iff
+#print axioms Cryptopals.SEAKernelSeriesUnits.log_returned_unit
+#print axioms Cryptopals.SEAKernelSeriesUnits.exp_returned_unit

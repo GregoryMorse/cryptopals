@@ -1,0 +1,10 @@
+import SEAKernelSeriesCompose
+
+#print axioms Cryptopals.SEAKernelSeriesCompose.after_log_bounded
+#print axioms Cryptopals.SEAKernelSeriesCompose.complete_bounded
+#print axioms Cryptopals.SEAKernelSeriesCompose.complete_cost
+#print axioms Cryptopals.SEAKernelSeriesCompose.returned_witness
+#print axioms Cryptopals.SEAKernelSeriesCompose.return_iff_characteristic
+#print axioms Cryptopals.SEAKernelSeriesCompose.crossed_characteristic_rejects
+#print axioms Cryptopals.SEAKernelSeriesCompose.returned_logarithm
+#print axioms Cryptopals.SEAKernelSeriesCompose.returned_exponential

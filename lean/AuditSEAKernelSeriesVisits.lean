@@ -1,0 +1,11 @@
+import SEAKernelSeriesVisits
+
+#print axioms Cryptopals.SEAKernelSeriesVisits.planned_terms_succ
+#print axioms Cryptopals.SEAKernelSeriesVisits.planned_terms_exact
+#print axioms Cryptopals.SEAKernelSeriesVisits.evaluated_bounds
+#print axioms Cryptopals.SEAKernelSeriesVisits.failed_prefix_adds_no_visits
+#print axioms Cryptopals.SEAKernelSeriesVisits.reached_row_adds_all_terms
+#print axioms Cryptopals.SEAKernelSeriesVisits.returned_exact
+#print axioms Cryptopals.SEAKernelSeriesVisits.complete_visits
+#print axioms Cryptopals.SEAKernelSeriesVisits.complete_multiplications
+#print axioms Cryptopals.SEAKernelSeriesVisits.unconditional_multiplication_bound

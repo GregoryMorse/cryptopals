@@ -1,0 +1,12 @@
+import SEAKernelSeriesPrograms
+
+#print axioms Cryptopals.SEAKernelSeriesPrograms.comparison_cost
+#print axioms Cryptopals.SEAKernelSeriesPrograms.advance_cost
+#print axioms Cryptopals.SEAKernelSeriesPrograms.control_cost
+#print axioms Cryptopals.SEAKernelSeriesPrograms.log_initial_canonical
+#print axioms Cryptopals.SEAKernelSeriesPrograms.log_prepare_cost
+#print axioms Cryptopals.SEAKernelSeriesPrograms.exp_initial_canonical
+#print axioms Cryptopals.SEAKernelSeriesPrograms.exp_container_work
+#print axioms Cryptopals.SEAKernelSeriesPrograms.exp_prepare_cost
+#print axioms Cryptopals.SEAKernelSeriesPrograms.log_failed_prefix_kept
+#print axioms Cryptopals.SEAKernelSeriesPrograms.exp_failed_prefix_kept

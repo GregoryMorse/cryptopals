@@ -1,0 +1,12 @@
+import SEAKernelSeriesCompletion
+
+#print axioms Cryptopals.SEAKernelSeriesCompletion.log_step_returns
+#print axioms Cryptopals.SEAKernelSeriesCompletion.exp_step_returns
+#print axioms Cryptopals.SEAKernelSeriesCompletion.log_rows_return_of_units
+#print axioms Cryptopals.SEAKernelSeriesCompletion.exp_rows_return_of_units
+#print axioms Cryptopals.SEAKernelSeriesCompletion.log_rows_require_reached_units
+#print axioms Cryptopals.SEAKernelSeriesCompletion.exp_rows_require_reached_units
+#print axioms Cryptopals.SEAKernelSeriesCompletion.logarithm_return_iff_characteristic
+#print axioms Cryptopals.SEAKernelSeriesCompletion.exponential_return_iff_characteristic
+#print axioms Cryptopals.SEAKernelSeriesCompletion.logarithm_crossed_rejects
+#print axioms Cryptopals.SEAKernelSeriesCompletion.exponential_crossed_rejects

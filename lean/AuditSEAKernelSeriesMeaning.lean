@@ -1,0 +1,12 @@
+import SEAKernelSeriesMeaning
+
+#print axioms Cryptopals.SEAKernelSeriesMeaning.log_initial_refines
+#print axioms Cryptopals.SEAKernelSeriesMeaning.log_row_field
+#print axioms Cryptopals.SEAKernelSeriesMeaning.log_rows_refine
+#print axioms Cryptopals.SEAKernelSeriesMeaning.logarithm_returned_coefficient
+#print axioms Cryptopals.SEAKernelSeriesMeaning.exp_initial_refines
+#print axioms Cryptopals.SEAKernelSeriesMeaning.exp_row_field
+#print axioms Cryptopals.SEAKernelSeriesMeaning.exp_rows_refine
+#print axioms Cryptopals.SEAKernelSeriesMeaning.exponential_returned_coefficient
+#print axioms Cryptopals.SEAKernelSeriesMeaning.logarithm_prefix_congr
+#print axioms Cryptopals.SEAKernelSeriesMeaning.exponential_prefix_congr
