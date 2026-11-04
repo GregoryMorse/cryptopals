@@ -1,0 +1,8 @@
+import SEAKernelGcdLoopWork
+
+#print axioms Cryptopals.SEAKernelGcdLoopWork.complete_division_cost
+#print axioms Cryptopals.SEAKernelGcdLoopWork.canonical_input_bits
+#print axioms Cryptopals.SEAKernelGcdLoopWork.complete_core_cost
+#print axioms Cryptopals.SEAKernelGcdLoopWork.final_width
+#print axioms Cryptopals.SEAKernelGcdLoopWork.final_canonical_nonempty
+#print axioms Cryptopals.SEAKernelGcdLoopWork.core_exact_nonempty

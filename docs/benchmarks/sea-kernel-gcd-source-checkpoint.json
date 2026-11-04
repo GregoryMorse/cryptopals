@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceCheckpointOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "SEAKernelDerivativeWork",
+    "SEAKernelCubicWork",
+    "SEAKernelValidationInputs",
+    "SEAKernelGcdLoopWork"
+  ],
+  "moduleTheorems": {
+    "SEAKernelDerivativeWork": 11,
+    "SEAKernelCubicWork": 7,
+    "SEAKernelValidationInputs": 8,
+    "SEAKernelGcdLoopWork": 6
+  },
+  "theorems": 32,
+  "theoremNames": [
+    "Cryptopals.SEAKernelDerivativeWork.control_index",
+    "Cryptopals.SEAKernelDerivativeWork.complete_row_cost",
+    "Cryptopals.SEAKernelDerivativeWork.raw_bounded",
+    "Cryptopals.SEAKernelDerivativeWork.reduced_length",
+    "Cryptopals.SEAKernelDerivativeWork.result_exact",
+    "Cryptopals.SEAKernelDerivativeWork.result_field",
+    "Cryptopals.SEAKernelDerivativeWork.result_width",
+    "Cryptopals.SEAKernelDerivativeWork.result_canonical",
+    "Cryptopals.SEAKernelDerivativeWork.result_bits",
+    "Cryptopals.SEAKernelDerivativeWork.complete_cost",
+    "Cryptopals.SEAKernelDerivativeWork.host_agreement",
+    "Cryptopals.SEAKernelCubicWork.result_length",
+    "Cryptopals.SEAKernelCubicWork.low_canonical",
+    "Cryptopals.SEAKernelCubicWork.result_canonical",
+    "Cryptopals.SEAKernelCubicWork.result_bits",
+    "Cryptopals.SEAKernelCubicWork.complete_cost",
+    "Cryptopals.SEAKernelCubicWork.result_field",
+    "Cryptopals.SEAKernelCubicWork.host_agreement",
+    "Cryptopals.SEAKernelValidationInputs.complete_cost",
+    "Cryptopals.SEAKernelValidationInputs.derivative_width",
+    "Cryptopals.SEAKernelValidationInputs.cubic_width",
+    "Cryptopals.SEAKernelValidationInputs.prepared_canonical",
+    "Cryptopals.SEAKernelValidationInputs.prepared_heights",
+    "Cryptopals.SEAKernelValidationInputs.field_inputs",
+    "Cryptopals.SEAKernelValidationInputs.shape_envelope",
+    "Cryptopals.SEAKernelValidationInputs.host_agreement",
+    "Cryptopals.SEAKernelGcdLoopWork.complete_division_cost",
+    "Cryptopals.SEAKernelGcdLoopWork.canonical_input_bits",
+    "Cryptopals.SEAKernelGcdLoopWork.complete_core_cost",
+    "Cryptopals.SEAKernelGcdLoopWork.final_width",
+    "Cryptopals.SEAKernelGcdLoopWork.final_canonical_nonempty",
+    "Cryptopals.SEAKernelGcdLoopWork.core_exact_nonempty"
+  ],
+  "memoryCapMiB": 2048,
+  "directCompilation": {
+    "SEAKernelDerivativeWork": {
+      "module": "SEAKernelDerivativeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 87.946,
+      "sourceSha256": "751ffa5434294979ead623e102936f1248f233321172501d0829e55e33654a35",
+      "diagnosticLines": 0
+    },
+    "SEAKernelCubicWork": {
+      "module": "SEAKernelCubicWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 50.361,
+      "sourceSha256": "d0d6c066d7af00345b9d492eaabb7dff02c1db5b689df097f0d818a71aeeab42",
+      "diagnosticLines": 0
+    },
+    "SEAKernelValidationInputs": {
+      "module": "SEAKernelValidationInputs",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 105.661,
+      "sourceSha256": "2424d62b797014fbe2f5143bd4d5707362d05251c7253c7b012019d1f953cd8d",
+      "diagnosticLines": 0
+    },
+    "SEAKernelGcdLoopWork": {
+      "module": "SEAKernelGcdLoopWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 26.19,
+      "sourceSha256": "495ae0cb7159a31f162505ea4ccc184860ca1bd73aba530476b55e25441af109",
+      "diagnosticLines": 0
+    }
+  },
+  "sourceSha256": {
+    "lean/SEAKernelDerivativeWork.lean": "751ffa5434294979ead623e102936f1248f233321172501d0829e55e33654a35",
+    "lean/AuditSEAKernelDerivativeWork.lean": "de959bab9fa5f1849f771d784ee60099fc040e1d7118c9f405b4b9340943a333",
+    "lean/SEAKernelCubicWork.lean": "d0d6c066d7af00345b9d492eaabb7dff02c1db5b689df097f0d818a71aeeab42",
+    "lean/AuditSEAKernelCubicWork.lean": "137d34c6699de133cb81207772891496841313b1df17155c9bd0c127771e4096",
+    "lean/SEAKernelValidationInputs.lean": "2424d62b797014fbe2f5143bd4d5707362d05251c7253c7b012019d1f953cd8d",
+    "lean/AuditSEAKernelValidationInputs.lean": "6366af6f169ac34f0ed50494ecf6125b004809a27916666f51cca6d632ad3617",
+    "lean/SEAKernelGcdLoopWork.lean": "495ae0cb7159a31f162505ea4ccc184860ca1bd73aba530476b55e25441af109",
+    "lean/AuditSEAKernelGcdLoopWork.lean": "7567cef22d73add36a60888dabee18a183f1819c3456a9557b0ca2f5a2993546"
+  },
+  "exactNameAxiomAuditPending": true,
+  "registeredInCombinedAudit": false,
+  "derivativeCubicPreparationSourceProved": true,
+  "noncanonicalLeftGcdLoopBoundSourceProved": true,
+  "fullGcdScreensSourceProved": false,
+  "parentValidationPackageClosed": false,
+  "scope": "Complete original-input derivative/cubic preparation, formal derivative and curve-cubic meaning, canonical outputs and host value agreement; complete projected plain-Euclid cost bound for a raw left input and canonical right input, derived final width and nonempty-right canonical/value meaning. Monic terminal scaling, full ordered screens and their exact-name axiom audit remain pending. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim."
+}
