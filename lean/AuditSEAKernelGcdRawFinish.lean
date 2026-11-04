@@ -1,0 +1,14 @@
+import SEAKernelGcdRawFinish
+
+#print axioms Cryptopals.SEAKernelGcdRawFinish.normalize_kernel
+#print axioms Cryptopals.SEAKernelGcdRawFinish.canonical_normalized
+#print axioms Cryptopals.SEAKernelGcdRawFinish.canonical_length
+#print axioms Cryptopals.SEAKernelGcdRawFinish.multiply_one_value
+#print axioms Cryptopals.SEAKernelGcdRawFinish.inverse_choice_one
+#print axioms Cryptopals.SEAKernelGcdRawFinish.manual_inverse_one
+#print axioms Cryptopals.SEAKernelGcdRawFinish.result_exact
+#print axioms Cryptopals.SEAKernelGcdRawFinish.native_fast_value
+#print axioms Cryptopals.SEAKernelGcdRawFinish.complete_cost
+#print axioms Cryptopals.SEAKernelGcdRawFinish.source_monic_eq_normalize
+#print axioms Cryptopals.SEAKernelGcdRawFinish.normalize_monic_fixed
+#print axioms Cryptopals.SEAKernelGcdRawFinish.source_empty_exact

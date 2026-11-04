@@ -1,0 +1,7 @@
+import SEAKernelGcdMeaning
+
+#print axioms Cryptopals.SEAKernelGcdMeaning.accepted_iff_coprime
+#print axioms Cryptopals.SEAKernelGcdMeaning.accepted_iff_squarefree
+#print axioms Cryptopals.SEAKernelGcdMeaning.accepted_separable
+#print axioms Cryptopals.SEAKernelGcdMeaning.root_has_nonzero_cubic
+#print axioms Cryptopals.SEAKernelGcdMeaning.host_agreement

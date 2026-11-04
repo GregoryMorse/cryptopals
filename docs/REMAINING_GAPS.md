@@ -1,5 +1,21 @@
 # Remaining work, in challenge order
 
+## Kernel-validation source checkpoint — 2026-11-04
+
+Derivative/cubic preparation and the complete ordered gcd screens are
+source-proved in **68 endpoints across ten modules**, with exact-name
+standard-axiom checking, zero source diagnostics and **2048 MiB** throughout.
+This includes raw signed kernel coefficients, terminal scaling, original-input
+costs, both host routes, exact rejection prefixes and square-freeness/cubic
+coprimality. Accepted roots have nonzero cubic value even in extension fields.
+
+Combined registration is pending; the published mathematical audit remains
+8,573 endpoints. Next: **3d.1d** both independent Bézout checks, then **3d.1e**
+fresh membership. Full validation and Elkies/SEA costs remain open; five
+coarse mathematical gates remain. See the [proof map](SEA_KERNEL_VALIDATION_WORK.md)
+and [ordered pure-math queue](PURE_MATH_NEXT.md). Earlier entries below are
+historical checkpoints.
+
 ## Pure-mathematics Vélu checkpoint — 2026-11-04
 
 The complete public Newton/Vélu helper and separate parent tuple check are

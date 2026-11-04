@@ -1,0 +1,6 @@
+import SEAKernelGcdBudgets
+
+#print axioms Cryptopals.SEAKernelGcdBudgets.multiplication_budget_mono
+#print axioms Cryptopals.SEAKernelGcdBudgets.division_budget_mono
+#print axioms Cryptopals.SEAKernelGcdBudgets.budget_mono_right
+#print axioms Cryptopals.SEAKernelGcdBudgets.complete_uniform_cost
