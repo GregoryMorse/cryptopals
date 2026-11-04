@@ -1,0 +1,8 @@
+import SEAMembershipPolynomialWork
+
+#print axioms Cryptopals.SEAMembershipPolynomialWork.empty_cost_bound
+#print axioms Cryptopals.SEAMembershipPolynomialWork.complete_cost
+#print axioms Cryptopals.SEAMembershipPolynomialWork.accepted_iff_literal
+#print axioms Cryptopals.SEAMembershipPolynomialWork.accepted_iff_factor
+#print axioms Cryptopals.SEAMembershipPolynomialWork.failed_remainder_prefix
+#print axioms Cryptopals.SEAMembershipPolynomialWork.host_value_agreement

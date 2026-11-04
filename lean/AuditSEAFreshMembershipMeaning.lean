@@ -1,0 +1,7 @@
+import SEAFreshMembershipMeaning
+
+#print axioms Cryptopals.SEAFreshMembershipMeaning.integer_root_iff_torsion
+#print axioms Cryptopals.SEAFreshMembershipMeaning.accepted_factor_after_map
+#print axioms Cryptopals.SEAFreshMembershipMeaning.accepted_root_vanishes
+#print axioms Cryptopals.SEAFreshMembershipMeaning.accepted_root_annihilated
+#print axioms Cryptopals.SEAFreshMembershipMeaning.accepted_root_exact_order
