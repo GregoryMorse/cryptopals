@@ -1,0 +1,13 @@
+import SEAVeluRowPrograms
+
+#print axioms Cryptopals.SEAVeluRowPrograms.code_length
+#print axioms Cryptopals.SEAVeluRowPrograms.code_allowed
+#print axioms Cryptopals.SEAVeluRowPrograms.outputs_normalized
+#print axioms Cryptopals.SEAVeluRowPrograms.output_heights
+#print axioms Cryptopals.SEAVeluRowPrograms.complete_bounded
+#print axioms Cryptopals.SEAVeluRowPrograms.execute_total
+#print axioms Cryptopals.SEAVeluRowPrograms.returns
+#print axioms Cryptopals.SEAVeluRowPrograms.returned_canonical
+#print axioms Cryptopals.SEAVeluRowPrograms.returned_bits
+#print axioms Cryptopals.SEAVeluRowPrograms.original_registers_preserved
+#print axioms Cryptopals.SEAVeluRowPrograms.returned_field_program

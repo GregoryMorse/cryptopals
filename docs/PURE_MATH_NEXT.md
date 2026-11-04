@@ -26,6 +26,10 @@ last published combined audit remains 8,255 endpoints; expected new total
 
 ## Ordered work packages for the next gate
 
+The [Newton/Vélu arithmetic source checkpoint](SEA_VELU_VALIDATION_WORK.md)
+adds 15 checked endpoints at 2 GiB. It is not yet registered in the combined
+audit; conditional reads, guards and full validation composition remain open.
+
 Each row is one substantial proof/composition round. Reuse established
 group, curve, quotient and scalar-loop correctness instead of re-proving
 those theories. Implementations in the protocol/recovery workstream are

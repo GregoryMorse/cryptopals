@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceCheckpointOnly": true,
+  "registeredInCombinedAudit": false,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theorems": 15,
+  "theoremNames": [
+    "Cryptopals.SEAVeluRowPrograms.code_length",
+    "Cryptopals.SEAVeluRowPrograms.code_allowed",
+    "Cryptopals.SEAVeluRowPrograms.outputs_normalized",
+    "Cryptopals.SEAVeluRowPrograms.output_heights",
+    "Cryptopals.SEAVeluRowPrograms.complete_bounded",
+    "Cryptopals.SEAVeluRowPrograms.execute_total",
+    "Cryptopals.SEAVeluRowPrograms.returns",
+    "Cryptopals.SEAVeluRowPrograms.returned_canonical",
+    "Cryptopals.SEAVeluRowPrograms.returned_bits",
+    "Cryptopals.SEAVeluRowPrograms.original_registers_preserved",
+    "Cryptopals.SEAVeluRowPrograms.returned_field_program",
+    "Cryptopals.SEAVeluRowMeaning.certificate",
+    "Cryptopals.SEAVeluRowMeaning.evaluated_target",
+    "Cryptopals.SEAVeluRowMeaning.returned_target",
+    "Cryptopals.SEAVeluRowMeaning.returned_targets_equal"
+  ],
+  "modules": [
+    "SEAVeluRowPrograms",
+    "SEAVeluRowMeaning"
+  ],
+  "memoryCapMiB": 2048,
+  "sourceSha256": {
+    "lean/SEAVeluRowPrograms.lean": "e1514f85f844baff9326842400ec9147cd978ef5a9bf41491fce64679b46ff88",
+    "lean/AuditSEAVeluRowPrograms.lean": "dd98025e78813f0a15139d12e95c48bee198a7f8c18c00a9e88ecf58f0a71fe4",
+    "lean/SEAVeluRowMeaning.lean": "904e326c4d4b56aca749ad60604cb65ce5a02bc969634dfd174ee1a5a75fccbf",
+    "lean/AuditSEAVeluRowMeaning.lean": "87b591057719475194b1063240406606025ab5278e8bac60f4baa9d1d1e4b801"
+  },
+  "directCompilation": {
+    "SEAVeluRowPrograms": {
+      "module": "SEAVeluRowPrograms",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 112.899,
+      "sourceSha256": "e1514f85f844baff9326842400ec9147cd978ef5a9bf41491fce64679b46ff88",
+      "diagnosticLines": 0
+    },
+    "SEAVeluRowMeaning": {
+      "module": "SEAVeluRowMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 88.999,
+      "sourceSha256": "904e326c4d4b56aca749ad60604cb65ce5a02bc969634dfd174ee1a5a75fccbf",
+      "diagnosticLines": 0
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.SEAVeluRowPrograms.code_length": [],
+    "Cryptopals.SEAVeluRowPrograms.code_allowed": [
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.outputs_normalized": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.output_heights": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.execute_total": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.original_registers_preserved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_field_program": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.evaluated_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.returned_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.returned_targets_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exactNameAxiomQuery": {
+    "module": "AuditSEAVeluRowCheckpoint",
+    "exitCode": 0,
+    "sourceStableDuringCompilation": true,
+    "memoryCapMiB": 2048,
+    "seconds": 52.827,
+    "sourceSha256": "6934d5d76a4aa816d45f7ea0a973a40ffcef7309eeac1b4b2a6579a43a39d249",
+    "diagnosticLines": 15
+  },
+  "queryLogSha256": "9a458f23aca4a9d8065f4f88c179aca79b9765e885495a9c4d38081574944da6",
+  "workPackage": "A6d.2e.3d.1",
+  "parentPackageClosed": false,
+  "fullVeluHelperClosed": false,
+  "executedInstructions": 39,
+  "normalizedRows": 5,
+  "sharedRegisters": 45,
+  "exactNewtonTargetMeaning": true,
+  "originalInputHeightBudget": true,
+  "canonicalIntegerHostOutputEquality": true,
+  "newNativeReplayClaimed": false,
+  "scope": "Division-free Newton/Velu row program, totality, canonical outputs, static original-input work envelope, every shared-register equation and exact targetFromHead meaning. Public guard, conditional coefficient reads, input-envelope derivation, helper composition and validation membership remain open. Algorithmic source models, not literal AST/compiler/library/allocator or runtime claims."
+}
