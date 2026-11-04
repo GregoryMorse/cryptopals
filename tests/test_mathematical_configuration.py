@@ -71,6 +71,14 @@ def test_explicit_root_cannot_expand_into_a_namespace_glob():
         mathematics_configuration(source, ["ExactRoot", "Root"], ["Root"])
 
 
+def test_explicit_owner_cannot_claim_an_independently_registered_peer():
+    source = SOURCE.replace("Tau.Exact", "ExactRoot").replace(
+        'globs = ["ExactRoot"]', 'globs = ["ExactRoot", "Other"]'
+    )
+    with pytest.raises(AssertionError, match="exact explicit root-module ownership"):
+        mathematics_configuration(source, ["ExactRoot", "Root", "Other"], ["Root"])
+
+
 def test_dependency_batches_keep_every_endpoint_and_isolate_polynomial_work():
     dependencies = {
         "Base": [],

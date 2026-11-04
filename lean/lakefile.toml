@@ -24283,7 +24283,7 @@ needs = ["AuditSet8SEAEtaFricke"]
 [[lean_lib]]
 name = "AuditSet8SEAEtaTranslation"
 roots = []
-globs = ["AuditSet8SEAEtaTranslation", "SEAEtaAnalyticExpansion", "AuditSet8SEAEtaAnalyticExpansion", "SEAEtaAnalyticPole", "AuditSet8SEAEtaAnalyticPole"]
+globs = ["AuditSet8SEAEtaTranslation"]
 weakLeanArgs = ["-M", "2048"]
 needs = ["SEAEtaTranslation"]
 
