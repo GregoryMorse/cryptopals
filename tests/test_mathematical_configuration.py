@@ -472,3 +472,37 @@ def test_kernel_validation_family_preserves_prior_queries_and_serial_dependencie
     assert sum(map(len, groups.values())) == len(modules)
     assert mathematics_query_cap("KernelValidationPrograms") == 2048
     assert mathematics_query_cap("KernelGeometryPrograms") == 3072
+
+
+def test_bezout_family_preserves_old_groups_and_inherits_serial_dependencies():
+    dependencies = {
+        "Base": [],
+        "SEACoefficientRowPrograms": ["Base"],
+        "SEAKernelConstructionHost": ["SEACoefficientRowPrograms"],
+        "SEAKernelDerivativeWork": ["SEAKernelConstructionHost"],
+        "OldValidation": ["SEAKernelDerivativeWork"],
+        "SEABezoutRawRowWork": ["OldValidation"],
+        "AuditRawRow": ["SEABezoutRawRowWork"],
+        "SEABezoutRawDivisionWork": ["AuditRawRow"],
+        "SEABezoutRawEuclidWork": ["Base"],
+        "BothChecks": ["SEABezoutRawDivisionWork", "SEABezoutRawEuclidWork"],
+    }
+    modules = [module for module in dependencies if module != "AuditRawRow"]
+    groups = dict(mathematics_batches(list(dependencies), dependencies, modules))
+    assert groups["BezoutValidationPrograms"] == [
+        "SEABezoutRawRowWork",
+        "SEABezoutRawDivisionWork",
+        "SEABezoutRawEuclidWork",
+        "BothChecks",
+    ]
+    assert groups["KernelValidationPrograms"] == [
+        "SEAKernelDerivativeWork",
+        "OldValidation",
+    ]
+    assert groups["KernelGeometryPrograms"] == ["SEAKernelConstructionHost"]
+    assert groups["CoefficientPrograms"] == ["SEACoefficientRowPrograms"]
+    assert groups["SymbolicMathematics"] == ["Base"]
+    assert sum(map(len, groups.values())) == len(modules)
+    assert mathematics_query_cap("BezoutValidationPrograms") == 2048
+    assert mathematics_query_cap("KernelValidationPrograms") == 2048
+    assert mathematics_query_cap("KernelGeometryPrograms") == 3072

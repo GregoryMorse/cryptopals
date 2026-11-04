@@ -1070,6 +1070,19 @@ MODULES = (
     "SEAKernelGcdScreens",
     "SEAKernelGcdMeaning",
     "SEAKernelGcdRejection",
+    "SEABezoutRawRowWork",
+    "SEABezoutRawDivisionLoop",
+    "SEABezoutRawDivisionWork",
+    "SEABezoutRawEuclidWork",
+    "SEABezoutRawCertificate",
+    "SEABezoutRawFinishWork",
+    "SEABezoutRawTerminal",
+    "SEABezoutRawInverseExecution",
+    "SEABezoutSchoolbookWork",
+    "SEABezoutExternalWork",
+    "SEABezoutAttemptWork",
+    "SEABezoutOrderedChecks",
+    "SEABezoutUniformWork",
 )
 
 
@@ -1133,6 +1146,8 @@ def mathematics_batches(closure, dependencies, modules):
     for module in closure:
         assert all(name in flags for name in dependencies[module])
         direct = {
+            "BezoutValidationPrograms": module
+            in {"SEABezoutRawRowWork", "SEABezoutRawEuclidWork"},
             "KernelValidationPrograms": module
             in {"SEAKernelDerivativeWork", "SEAKernelGcdLoopWork"},
             "KernelGeometryPrograms": module
@@ -1204,6 +1219,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "BezoutValidationPrograms",
             "KernelValidationPrograms",
             "KernelGeometryPrograms",
             "CoefficientPrograms",
@@ -1214,6 +1230,7 @@ def mathematics_batches(closure, dependencies, modules):
             (
                 label
                 for label in (
+                    "BezoutValidationPrograms",
                     "KernelValidationPrograms",
                     "KernelGeometryPrograms",
                     "CoefficientPrograms",
@@ -1247,6 +1264,7 @@ def mathematics_batches(closure, dependencies, modules):
             "ModularRootPrograms",
             "ClassicControlPrograms",
             "ClassicPaperPrograms",
+            "BezoutValidationPrograms",
             "KernelValidationPrograms",
             "KernelGeometryPrograms",
             "CoefficientPrograms",
@@ -1508,6 +1526,9 @@ def main() -> None:
         "audits retain 2048 MiB. "
         "All ten derivative/cubic/gcd sources and audits and their separate "
         "KernelValidationPrograms query retain 2048 MiB. "
+        "All thirteen raw-kernel inverse and independent Bezout sources, "
+        "audits and the separate BezoutValidationPrograms query retain "
+        "2048 MiB. "
         "Twenty-nine kernel arithmetic/index sources and audits retain 2048 "
         "MiB. Four kernel program/geometry bridges and the isolated "
         "KernelGeometryPrograms query use 3072 MiB after import-only and "
