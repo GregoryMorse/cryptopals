@@ -1,0 +1,10 @@
+import SEAVeluTargetNormalize
+
+#print axioms Cryptopals.SEAVeluTargetNormalize.coefficients_length
+#print axioms Cryptopals.SEAVeluTargetNormalize.coefficients_injective
+#print axioms Cryptopals.SEAVeluTargetNormalize.within_coefficients
+#print axioms Cryptopals.SEAVeluTargetNormalize.canonical_within
+#print axioms Cryptopals.SEAVeluTargetNormalize.normalized_canonical
+#print axioms Cryptopals.SEAVeluTargetNormalize.complete_cost
+#print axioms Cryptopals.SEAVeluTargetNormalize.host_agreement
+#print axioms Cryptopals.SEAVeluTargetNormalize.field_value

@@ -1,0 +1,10 @@
+import SEAVeluPreparedMeaning
+
+#print axioms Cryptopals.SEAVeluPreparedMeaning.first_field
+#print axioms Cryptopals.SEAVeluPreparedMeaning.guarded_field
+#print axioms Cryptopals.SEAVeluPreparedMeaning.head_matches
+#print axioms Cryptopals.SEAVeluPreparedMeaning.returned_field_target
+#print axioms Cryptopals.SEAVeluPreparedMeaning.integer_target_canonical
+#print axioms Cryptopals.SEAVeluPreparedMeaning.returned_integer_target
+#print axioms Cryptopals.SEAVeluPreparedMeaning.complete_value
+#print axioms Cryptopals.SEAVeluPreparedMeaning.host_agreement

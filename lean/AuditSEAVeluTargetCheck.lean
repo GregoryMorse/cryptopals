@@ -1,0 +1,10 @@
+import SEAVeluTargetCheck
+
+#print axioms Cryptopals.SEAVeluTargetCheck.comparison_true_iff
+#print axioms Cryptopals.SEAVeluTargetCheck.complete_comparison_cost
+#print axioms Cryptopals.SEAVeluTargetCheck.comparison_host_agreement
+#print axioms Cryptopals.SEAVeluTargetCheck.complete_bounded
+#print axioms Cryptopals.SEAVeluTargetCheck.accepted_iff
+#print axioms Cryptopals.SEAVeluTargetCheck.rejected_prefix
+#print axioms Cryptopals.SEAVeluTargetCheck.host_agreement
+#print axioms Cryptopals.SEAVeluTargetCheck.accepted_field_target

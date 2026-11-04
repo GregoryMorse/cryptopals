@@ -1,0 +1,559 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceCheckpointOnly": true,
+  "registeredInCombinedAudit": false,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "SEAVeluRowPrograms",
+    "SEAVeluRowMeaning",
+    "SEAVeluHeadWork",
+    "SEAVeluPreparedWork",
+    "SEAVeluPreparedMeaning",
+    "SEAVeluHeaderWork",
+    "SEAVeluValidationWork",
+    "SEAVeluTargetNormalize",
+    "SEAVeluTargetCheck"
+  ],
+  "moduleTheorems": {
+    "SEAVeluRowPrograms": 11,
+    "SEAVeluRowMeaning": 4,
+    "SEAVeluHeadWork": 8,
+    "SEAVeluPreparedWork": 7,
+    "SEAVeluPreparedMeaning": 8,
+    "SEAVeluHeaderWork": 6,
+    "SEAVeluValidationWork": 10,
+    "SEAVeluTargetNormalize": 8,
+    "SEAVeluTargetCheck": 8
+  },
+  "theorems": 70,
+  "theoremNames": [
+    "Cryptopals.SEAVeluRowPrograms.code_length",
+    "Cryptopals.SEAVeluRowPrograms.code_allowed",
+    "Cryptopals.SEAVeluRowPrograms.outputs_normalized",
+    "Cryptopals.SEAVeluRowPrograms.output_heights",
+    "Cryptopals.SEAVeluRowPrograms.complete_bounded",
+    "Cryptopals.SEAVeluRowPrograms.execute_total",
+    "Cryptopals.SEAVeluRowPrograms.returns",
+    "Cryptopals.SEAVeluRowPrograms.returned_canonical",
+    "Cryptopals.SEAVeluRowPrograms.returned_bits",
+    "Cryptopals.SEAVeluRowPrograms.original_registers_preserved",
+    "Cryptopals.SEAVeluRowPrograms.returned_field_program",
+    "Cryptopals.SEAVeluRowMeaning.certificate",
+    "Cryptopals.SEAVeluRowMeaning.evaluated_target",
+    "Cryptopals.SEAVeluRowMeaning.returned_target",
+    "Cryptopals.SEAVeluRowMeaning.returned_targets_equal",
+    "Cryptopals.SEAVeluHeadWork.lookup_bits",
+    "Cryptopals.SEAVeluHeadWork.guard_cost",
+    "Cryptopals.SEAVeluHeadWork.complete_cost",
+    "Cryptopals.SEAVeluHeadWork.canonical",
+    "Cryptopals.SEAVeluHeadWork.result_bits",
+    "Cryptopals.SEAVeluHeadWork.result_field",
+    "Cryptopals.SEAVeluHeadWork.host_agreement",
+    "Cryptopals.SEAVeluHeadWork.native_index",
+    "Cryptopals.SEAVeluPreparedWork.frame_within",
+    "Cryptopals.SEAVeluPreparedWork.prepared_within",
+    "Cryptopals.SEAVeluPreparedWork.preparation_cost",
+    "Cryptopals.SEAVeluPreparedWork.returned_witness",
+    "Cryptopals.SEAVeluPreparedWork.returns",
+    "Cryptopals.SEAVeluPreparedWork.returned_canonical",
+    "Cryptopals.SEAVeluPreparedWork.complete_bounded",
+    "Cryptopals.SEAVeluPreparedMeaning.first_field",
+    "Cryptopals.SEAVeluPreparedMeaning.guarded_field",
+    "Cryptopals.SEAVeluPreparedMeaning.head_matches",
+    "Cryptopals.SEAVeluPreparedMeaning.returned_field_target",
+    "Cryptopals.SEAVeluPreparedMeaning.integer_target_canonical",
+    "Cryptopals.SEAVeluPreparedMeaning.returned_integer_target",
+    "Cryptopals.SEAVeluPreparedMeaning.complete_value",
+    "Cryptopals.SEAVeluPreparedMeaning.host_agreement",
+    "Cryptopals.SEAVeluHeaderWork.returned_iff",
+    "Cryptopals.SEAVeluHeaderWork.complete_cost",
+    "Cryptopals.SEAVeluHeaderWork.complete_bounded",
+    "Cryptopals.SEAVeluHeaderWork.returned_iff_emod",
+    "Cryptopals.SEAVeluHeaderWork.host_agreement",
+    "Cryptopals.SEAVeluHeaderWork.last_index",
+    "Cryptopals.SEAVeluValidationWork.header_iff",
+    "Cryptopals.SEAVeluValidationWork.complete_bounded",
+    "Cryptopals.SEAVeluValidationWork.returned_header",
+    "Cryptopals.SEAVeluValidationWork.returns_iff",
+    "Cryptopals.SEAVeluValidationWork.rejected_prefix",
+    "Cryptopals.SEAVeluValidationWork.returned_canonical",
+    "Cryptopals.SEAVeluValidationWork.returned_integer_target",
+    "Cryptopals.SEAVeluValidationWork.complete_value",
+    "Cryptopals.SEAVeluValidationWork.host_agreement",
+    "Cryptopals.SEAVeluValidationWork.returned_field_target",
+    "Cryptopals.SEAVeluTargetNormalize.coefficients_length",
+    "Cryptopals.SEAVeluTargetNormalize.coefficients_injective",
+    "Cryptopals.SEAVeluTargetNormalize.within_coefficients",
+    "Cryptopals.SEAVeluTargetNormalize.canonical_within",
+    "Cryptopals.SEAVeluTargetNormalize.normalized_canonical",
+    "Cryptopals.SEAVeluTargetNormalize.complete_cost",
+    "Cryptopals.SEAVeluTargetNormalize.host_agreement",
+    "Cryptopals.SEAVeluTargetNormalize.field_value",
+    "Cryptopals.SEAVeluTargetCheck.comparison_true_iff",
+    "Cryptopals.SEAVeluTargetCheck.complete_comparison_cost",
+    "Cryptopals.SEAVeluTargetCheck.comparison_host_agreement",
+    "Cryptopals.SEAVeluTargetCheck.complete_bounded",
+    "Cryptopals.SEAVeluTargetCheck.accepted_iff",
+    "Cryptopals.SEAVeluTargetCheck.rejected_prefix",
+    "Cryptopals.SEAVeluTargetCheck.host_agreement",
+    "Cryptopals.SEAVeluTargetCheck.accepted_field_target"
+  ],
+  "memoryCapMiB": 2048,
+  "directCompilation": {
+    "SEAVeluRowPrograms": {
+      "module": "SEAVeluRowPrograms",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 112.899,
+      "sourceSha256": "e1514f85f844baff9326842400ec9147cd978ef5a9bf41491fce64679b46ff88",
+      "diagnosticLines": 0
+    },
+    "SEAVeluRowMeaning": {
+      "module": "SEAVeluRowMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 88.999,
+      "sourceSha256": "904e326c4d4b56aca749ad60604cb65ce5a02bc969634dfd174ee1a5a75fccbf",
+      "diagnosticLines": 0
+    },
+    "SEAVeluHeadWork": {
+      "module": "SEAVeluHeadWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.544,
+      "sourceSha256": "b94ee8461e01154c453258fae56711b190d7c88fc7f36b0f620d30a6f96b2037",
+      "diagnosticLines": 0
+    },
+    "SEAVeluPreparedWork": {
+      "module": "SEAVeluPreparedWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 32.585,
+      "sourceSha256": "b3175fc860c7dd5bec49bd9a5236b7f8e12f67b7b665a3c2eb6ec61eb3669cc3",
+      "diagnosticLines": 0
+    },
+    "SEAVeluPreparedMeaning": {
+      "module": "SEAVeluPreparedMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 28.431,
+      "sourceSha256": "feb6bedb7281723d7da559ed241cd6814395df8e68a8b2174c5aba0b288f6bb5",
+      "diagnosticLines": 0
+    },
+    "SEAVeluHeaderWork": {
+      "module": "SEAVeluHeaderWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 27.502,
+      "sourceSha256": "6f83a19ffaf7ceb9498730ebc506c5525e4ac09d4dad5d0e23c3ce8b6b60e279",
+      "diagnosticLines": 0
+    },
+    "SEAVeluValidationWork": {
+      "module": "SEAVeluValidationWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 56.875,
+      "sourceSha256": "d3d616519ef9151259598b850d4e3bb0a763b791d2afa924b301133d8aa9aa32",
+      "diagnosticLines": 0
+    },
+    "SEAVeluTargetNormalize": {
+      "module": "SEAVeluTargetNormalize",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 33.758,
+      "sourceSha256": "c12a6acfe56ce586a645374533b4ac47eb960184d8802a1dd31477dc1fb901b9",
+      "diagnosticLines": 0
+    },
+    "SEAVeluTargetCheck": {
+      "module": "SEAVeluTargetCheck",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 30.537,
+      "sourceSha256": "f046cf015e5c5e57b564d1686a616f66ced1f4418a60e7ce8a9512ba87699c41",
+      "diagnosticLines": 0
+    }
+  },
+  "sourceSha256": {
+    "lean/SEAVeluRowPrograms.lean": "e1514f85f844baff9326842400ec9147cd978ef5a9bf41491fce64679b46ff88",
+    "lean/AuditSEAVeluRowPrograms.lean": "dd98025e78813f0a15139d12e95c48bee198a7f8c18c00a9e88ecf58f0a71fe4",
+    "lean/SEAVeluRowMeaning.lean": "904e326c4d4b56aca749ad60604cb65ce5a02bc969634dfd174ee1a5a75fccbf",
+    "lean/AuditSEAVeluRowMeaning.lean": "87b591057719475194b1063240406606025ab5278e8bac60f4baa9d1d1e4b801",
+    "lean/SEAVeluHeadWork.lean": "b94ee8461e01154c453258fae56711b190d7c88fc7f36b0f620d30a6f96b2037",
+    "lean/AuditSEAVeluHeadWork.lean": "7f4d43e677e65fff14da6de656d40ee9b46d61a1e84efb9c9d0535c371109632",
+    "lean/SEAVeluPreparedWork.lean": "b3175fc860c7dd5bec49bd9a5236b7f8e12f67b7b665a3c2eb6ec61eb3669cc3",
+    "lean/AuditSEAVeluPreparedWork.lean": "1abab2905e2d5983b41ea636336ff32471f96e3cf72b8046b292bae05d89ab62",
+    "lean/SEAVeluPreparedMeaning.lean": "feb6bedb7281723d7da559ed241cd6814395df8e68a8b2174c5aba0b288f6bb5",
+    "lean/AuditSEAVeluPreparedMeaning.lean": "1712bb70d999544ec5d712563bcd535d7ed8bbfaccefe7258adbeb5db936368b",
+    "lean/SEAVeluHeaderWork.lean": "6f83a19ffaf7ceb9498730ebc506c5525e4ac09d4dad5d0e23c3ce8b6b60e279",
+    "lean/AuditSEAVeluHeaderWork.lean": "db91739a9461458a3b3b1a13031e8c998a470990094833012678570075fb4f6e",
+    "lean/SEAVeluValidationWork.lean": "d3d616519ef9151259598b850d4e3bb0a763b791d2afa924b301133d8aa9aa32",
+    "lean/AuditSEAVeluValidationWork.lean": "19edde16ecc6f25a611791f859fbc9f77b38ff4c262f5db54084524f5bd30a13",
+    "lean/SEAVeluTargetNormalize.lean": "c12a6acfe56ce586a645374533b4ac47eb960184d8802a1dd31477dc1fb901b9",
+    "lean/AuditSEAVeluTargetNormalize.lean": "76d2e33434f049d58ac6a925f841f870938ca7fe8685920b4b2ebca3e77b5470",
+    "lean/SEAVeluTargetCheck.lean": "f046cf015e5c5e57b564d1686a616f66ced1f4418a60e7ce8a9512ba87699c41",
+    "lean/AuditSEAVeluTargetCheck.lean": "5c513ee7db7b74b32504e736afd61e3fb7ca2c0b921b339d62c2aea4420edf68"
+  },
+  "axiomDependencies": {
+    "Cryptopals.SEAVeluRowPrograms.code_length": [],
+    "Cryptopals.SEAVeluRowPrograms.code_allowed": [
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.outputs_normalized": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.output_heights": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.execute_total": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.original_registers_preserved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowPrograms.returned_field_program": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.evaluated_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.returned_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluRowMeaning.returned_targets_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.lookup_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.guard_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.result_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.result_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeadWork.native_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.frame_within": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.prepared_within": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.preparation_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.returned_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.returns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.returned_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedWork.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.first_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.guarded_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.head_matches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.returned_field_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.integer_target_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.returned_integer_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.complete_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluPreparedMeaning.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.returned_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.returned_iff_emod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluHeaderWork.last_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.header_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.returned_header": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.returns_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.rejected_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.returned_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.returned_integer_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.complete_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluValidationWork.returned_field_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.coefficients_length": [],
+    "Cryptopals.SEAVeluTargetNormalize.coefficients_injective": [
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.within_coefficients": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.canonical_within": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.normalized_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetNormalize.field_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.comparison_true_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.complete_comparison_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.comparison_host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.complete_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.accepted_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.rejected_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.host_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEAVeluTargetCheck.accepted_field_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exactNameAxiomQuery": {
+    "module": "AuditSEAVeluValidationCheckpoint",
+    "exitCode": 0,
+    "sourceStableDuringCompilation": true,
+    "memoryCapMiB": 2048,
+    "seconds": 30.359,
+    "sourceSha256": "3aa35de0257450c145288ab82ff2e406c677ad5dc78052d51a107a406a4268e8",
+    "diagnosticLines": 70
+  },
+  "queryLogSha256": "403b4ac6bc1982d660923072a29eec3f92830cc804e65e7451ea6d1b8dd28d15",
+  "workPackage": "A6d.2e.3d.1",
+  "fullVeluHelperClosed": true,
+  "parentVeluTupleCheckClosed": true,
+  "parentValidationPackageClosed": false,
+  "fullElkiesCostClosed": false,
+  "fullSEACostClosed": false,
+  "originalInputBudgets": true,
+  "rejectedPrefixCostsRetained": true,
+  "derivedConditionalReadHeights": true,
+  "eagerThreeTargetNormalizations": true,
+  "literalCanonicalIntegerHostEquality": true,
+  "nextPureMathSubgate": "A6d.2e.3d.1 derivative/cubic gcds, two independent Bezout certificates and fresh membership",
+  "scope": "Complete public Newton/Velu helper and separate parent tuple check, including actual field/length/monic guards, conditional coefficient reads, original-input heights and work, canonical integer and field target meaning, exact return criteria, failed prefixes and all three eager proposed-target normalizations. Mathematical algorithm models, not literal AST/compiler/library/allocator, native replay or wall-clock claims. The remaining gcd, Bezout, membership and signed-recursion packages are open."
+}

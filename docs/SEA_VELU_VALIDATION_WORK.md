@@ -1,47 +1,58 @@
 # Vélu validation arithmetic
 
-Source checkpoint: **2026-11-04**. The first arithmetic portion of
-**A6d.2e.3d.1** has **15 checked endpoints in two modules**, with zero source
-diagnostics and an exact-name standard-axiom audit at **2048 MiB** on
-**Lean 4.35.0-rc3**. The
-[source receipt](benchmarks/sea-velu-row-source-checkpoint.json) pins all
-source/audit hashes, endpoint names, axiom sets and compiler results.
-These endpoints are not yet registered in the combined audit. This does
-not close the public Vélu helper or parent validation package.
+Source checkpoint: **2026-11-04**. The **complete public Vélu helper and
+separate parent target comparison are proved** in **70 endpoints across
+nine modules**. All sources have zero diagnostics; the exact-name axiom
+audit uses standard axioms only, **2048 MiB**, **Lean 4.35.0-rc3**. This
+includes the preceding 15 row-program endpoints. The
+[source receipt](benchmarks/sea-velu-validation-source-checkpoint.json)
+pins the sources, endpoint names, axiom sets and direct compiler results.
+Registration in the combined audit is the next publication step; the last
+published combined audit remains 8,503 endpoints.
 
-The actual division-free scalar schedule uses 39 fresh-register instructions
-and five reductions: `s1`, `s2`, `s3`, `targetA` and `targetB`. Slots 0–5 hold
-the selected coefficients `c1,c2,c3`, signed curve parameters `a,b` and
-degree `d`. Its complete budget follows statically from the original input
-bit envelope and modulus, with no measured intermediate or supplied cost.
-Every instruction is total on the mathematical arithmetic model; positive
-modulus gives canonical outputs. Public input guards are the next boundary.
+The helper now includes the actual short-circuit field-size, length and
+normalized-leading-coefficient guards; rejected prefixes retain their work.
+Its conditional top-three coefficient reads cover degrees one and two,
+derive safe indices and canonical values, and build the input frame from
+the original array. Signed curve parameters, coefficient bit bounds,
+modulus and array length determine the complete cost; neither successful
+execution nor a bound on an intermediate result is a caller premise.
 
-The returned triple is proved equal to the existing division-free Newton
-target `targetFromHead(a,b,d,Head(c1,c2,c3))`. Its root-sum interpretation
-reuses the established Newton identities. Canonical representatives upgrade
-that common field result to literal Python/C# integer-triple equality.
-These are mathematical models of the arithmetic schedules; no new native
-execution or literal AST/compiler verification is claimed.
+The 39-instruction arithmetic schedule has five reductions and 45 shared
+register values. A finite equation certificate preserves expression
+sharing. Its output is exactly the integer Newton/Vélu target, with
+canonical representatives and literal Python/C# integer-triple equality.
+Casting to the field gives the previously proved polynomial/Newton target.
+The existing root-sum and cyclic-kernel geometry supply its mathematical
+interpretation; no new hypothesis about a successful arithmetic run is used.
 
-All 45 shared register values satisfy a finite certificate checked against
-the actual instruction list. This preserves sharing instead of expanding
-the whole interpreter into a duplicated expression tree. The certificate
-proves every operand is already available and every computed equation is
-correct. It introduces no new assumption or unchecked numerical snapshot.
+The parent comparison first evaluates this helper, then eagerly reduces
+all three proposed coordinates, then compares the triples with early exit
+at a mismatch. The proof pays all three reductions even when the first
+coordinate differs. It proves the exact acceptance condition, host equality
+and equality to the field target on acceptance. A rejected helper never
+executes proposed-coordinate normalization.
 
 | Module | Checked endpoints |
 | --- | ---: |
 | `SEAVeluRowPrograms` | 11 |
 | `SEAVeluRowMeaning` | 4 |
+| `SEAVeluHeadWork` | 8 |
+| `SEAVeluPreparedWork` | 7 |
+| `SEAVeluPreparedMeaning` | 8 |
+| `SEAVeluHeaderWork` | 6 |
+| `SEAVeluValidationWork` | 10 |
+| `SEAVeluTargetNormalize` | 8 |
+| `SEAVeluTargetCheck` | 8 |
 
-Still open: derive the conditional coefficient reads and frame heights from
-the original kernel array; price the actual field/length/monic guard,
-including rejection; compose the complete helper and parent tuple comparison.
-Then finish the derivative/cubic gcds, both independent Bézout certificates,
-fresh division-polynomial membership and the remaining validation packages
-in [the ordered queue](PURE_MATH_NEXT.md).
+**Remaining in 3d.1:** derivative/cubic gcds, two independent Bézout
+certificates and fresh division-polynomial membership. Then close signed
+Frobenius/scalar scans, eager recursive component splits, the checked
+eigenvalue wrapper and the whole Elkies attempt in the
+[ordered queue](PURE_MATH_NEXT.md). Neither parent validation nor full
+Elkies/SEA costs are closed by this helper result.
 
-The temporary aggregate query source was removed after checking. Permanent
-individual audit files retain all 15 names. The aggregate log SHA-256 is
-`9a458f23aca4a9d8065f4f88c179aca79b9765e885495a9c4d38081574944da6`.
+These are mathematical algorithm models. No literal AST/compiler/library,
+allocator, wall-clock or new native-execution claim is made. All permanent
+individual audit files retain their exact names. The temporary aggregate
+query source was removed after checking; its log hash remains in the receipt.

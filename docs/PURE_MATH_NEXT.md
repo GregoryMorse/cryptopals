@@ -26,9 +26,11 @@ geometry query has 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
 
 ## Ordered work packages for the next gate
 
-The [Newton/Vélu arithmetic source checkpoint](SEA_VELU_VALIDATION_WORK.md)
-adds 15 checked endpoints at 2 GiB. It is not yet registered in the combined
-audit; conditional reads, guards and full validation composition remain open.
+The [complete Newton/Vélu helper and parent tuple check](SEA_VELU_VALIDATION_WORK.md)
+have 70 checked endpoints at 2 GiB, including the preceding 15 row endpoints.
+They are not yet registered in the combined audit. Next in 3d.1: the
+derivative/cubic gcds, two independent Bézout certificates and fresh
+division-polynomial membership; the complete parent validation remains open.
 
 Each row is one substantial proof/composition round. Reuse established
 group, curve, quotient and scalar-loop correctness instead of re-proving
@@ -37,7 +39,7 @@ outside this queue.
 
 | Order | Package | Concrete mathematical exit |
 | --- | --- | --- |
-| 3d.1 | Validation primitives and target check | Complete the separate Newton/Velu helper, derivative/cubic gcds, both independent Bezout certificates and fresh division-polynomial membership helper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
+| 3d.1 | Validation primitives and target check | The separate Newton/Vélu helper and parent tuple comparison are source-proved. Finish derivative/cubic gcds, both independent Bezout certificates and fresh division-polynomial membership helper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
 | 3d.2 | Frobenius and signed scalar scan | Price Python's separate polynomial powers/projection and C#'s two quotient-element powers, then every homogenized kernel check, both sign comparisons, match append and point advance. Derive exact signed eigenvalue/trace meaning from existing geometry. Include exceptional point/denominator cases and zero/multiple-match exits. |
 | 3d.3 | Recursive component splits | Both hosts eagerly evaluate every generated child before set/distinct agreement, including children after a failure or disagreement. Compose all children and abandoned parent work; derive degree/height envelopes from the original modulus without assuming a successful split trace. |
 | 3d.4 | Checked eigenvalue wrapper | Compose the actual order: auxiliary/curve guards → exact shape/monic checks → derivative/cubic gcds → both independent Bezout certificates → signed recursion → division-polynomial membership only after a returned eigenvalue. The membership helper repeats auxiliary validation; pay it again. Derive all intermediate domains and every short-circuit cost. This closes parent 3d. |
