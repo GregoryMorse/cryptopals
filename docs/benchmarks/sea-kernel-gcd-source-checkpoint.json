@@ -576,5 +576,8 @@
   "fullElkiesCostClosed": false,
   "fullSEACostClosed": false,
   "nextPureMathSubgate": "A6d.2e.3d.1d two independent Bezout checks, then 3d.1e fresh membership",
-  "scope": "Complete original-input derivative/cubic preparation and ordered monic gcd screens for raw signed monic kernel arrays. Both prepared arrays are computed before the first gcd; the second gcd is skipped after first rejection. Complete division/terminal-scaling and comparison bounds, exact source-array meaning, canonical outputs, host agreement, square-freeness/cubic-coprimality iff acceptance, extension-field root nonvanishing, and exact zero-derivative rejection/prefix are proved. A raw left kernel is not assumed canonical, and ell<p is not a premise. Mathematical algorithm models, not literal AST/compiler/library, allocator, wall-clock or native replay verification. Both external Bezout checks, membership, signed recursion and complete validation/Elkies/SEA costs remain open."
+  "scope": "Complete original-input derivative/cubic preparation and ordered monic gcd screens for raw signed monic kernel arrays. Both prepared arrays are computed before the first gcd; the second gcd is skipped after first rejection. Complete division/terminal-scaling and comparison bounds, exact source-array meaning, canonical outputs, host agreement, square-freeness/cubic-coprimality iff acceptance, extension-field root nonvanishing, and exact zero-derivative rejection/prefix are proved. A raw left kernel is not assumed canonical, and ell<p is not a premise. Mathematical algorithm models, not literal AST/compiler/library, allocator, wall-clock or native replay verification. Both external Bezout checks, membership, signed recursion and complete validation/Elkies/SEA costs remain open.",
+  "currentRegistrationProved": true,
+  "registeredPublicationReceipt": "sea-kernel-gcd-proofs.json",
+  "currentRegisteredCombinedEndpoints": 8641
 }

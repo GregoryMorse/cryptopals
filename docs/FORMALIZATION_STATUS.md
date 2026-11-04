@@ -1,5 +1,27 @@
 # End-to-end proof status
 
+## Kernel-validation publication — 2026-11-04
+
+**Derivative/cubic preparation and the complete ordered gcd screens are
+closed in 68 endpoints across ten modules.** The proofs allow raw signed
+kernel interiors and cover original-input costs, terminal monic scaling,
+the exact skipped-second-gcd prefix, both host routes and zero derivative.
+Acceptance is equivalent to a square-free kernel coprime to the curve cubic;
+accepted roots have nonzero cubic value also in extension fields.
+
+The combined freshness/axiom audit passes **8,641 exact endpoints**, preserving
+all 8,573 preceding names and exact axiom sets: **3,498 local modules**,
+**3,505 main pins**, **86 current focused receipts**, **23 configuration tests**
+and owned lint. All ten new sources/audits and their separate 68-endpoint
+validation query retain **2048 MiB**. All twenty prior query groups, counts
+and caps are preserved. Standard axioms only, Lean 4.35.0-rc3.
+
+Next: **3d.1d**, both independent Bézout checks, then fresh membership
+**3d.1e**. Full validation, Elkies and SEA costs remain open; five coarse
+mathematical gates remain. See the [validation proof map](SEA_KERNEL_VALIDATION_WORK.md)
+and [ordered pure-math queue](PURE_MATH_NEXT.md). Earlier entries below are
+historical checkpoints. Scope remains pure mathematics.
+
 ## Pure-mathematics Vélu checkpoint — 2026-11-04
 
 The complete public Newton/Vélu helper and separate parent tuple check are

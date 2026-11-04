@@ -8,10 +8,13 @@ at **2048 MiB**, **Lean 4.35.0-rc3**. Standard axioms only. The
 names, axiom sets, compiler results and source/audit hashes. This includes
 the earlier 32 endpoints committed in `8b6d0755`.
 
-These sources are not yet registered in the combined audit, which remains
-8,573 published endpoints. Neither the full validation wrapper nor complete
-Elkies/SEA costs are closed. The source checkpoints keep verified progress
-committed while the larger validation package is completed.
+The [registered publication](benchmarks/sea-kernel-gcd-proofs.json) passes
+the combined **8,641-endpoint** freshness/axiom audit, preserving all 8,573
+preceding names and axiom sets: 3,498 local modules, 3,505 main pins, 86 current
+focused receipts, 23 configuration tests and owned lint. The separate
+68-endpoint validation query stays at 2048 MiB; every prior query group,
+endpoint count and cap is unchanged. Full validation and Elkies/SEA costs
+remain open.
 
 The derivative executes the actual indexed products, each host's signed
 reduction policy, and final trim/copy; its field meaning is the formal
@@ -58,9 +61,11 @@ torsion; that comes from the later division-polynomial membership check.
 Next: **3d.1d**, both independent Bézout checks. Their polynomial inverse
 already has internal certificate checks; the two external schoolbook
 certificates must still be executed and priced separately. Existing inverse
-work theorems require a canonical modulus. Here a raw monic kernel is allowed,
-so derive bounds for the reached extended-Euclid and raw-divisor division
-steps rather than assume canonical interior coefficients. Then close the
+work theorems require a canonical modulus. The
+[raw-divisor and extended-Euclid foundations](SEA_BEZOUT_VALIDATION_WORK.md)
+now have 14 source-checked/axiom-audited endpoints at 2 GiB, pending combined
+registration. Next compose inverse finishing/internal checks and both
+external certificates without assuming canonical kernel interiors. Then close the
 fresh membership helper (**3d.1e**) and the remaining
 [ordered mathematical packages](PURE_MATH_NEXT.md).
 

@@ -10,12 +10,12 @@ with complete original-input costs, exact `ell<p` completion, literal host
 array equality and extension-field cyclic-kernel identification. The
 [proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) records the exact domains and
 measured 3 GiB geometry exceptions; 29 arithmetic/index modules remain at
-2 GiB. The combined freshness/axiom audit, now including the complete
-Vélu helper and parent tuple check, passes **8,573 exact endpoints**,
-preserving all 8,503 preceding names/axiom sets: 3,473 local modules,
-3,480 main pins, 85 current focused receipts, 22 configuration tests and
-owned lint. The coefficient query has 568 endpoints at 2 GiB; the isolated
-geometry query retains 21 at 3 GiB. Standard axioms only, Lean 4.35.0-rc3.
+2 GiB. Including the published Vélu helper and complete derivative/cubic/gcd
+screens, the combined freshness/axiom audit passes **8,641 exact endpoints**,
+preserving all 8,573 preceding names/axiom sets: 3,498 local modules, 3,505
+main pins, 86 current focused receipts, 23 configuration tests and owned lint.
+The new validation query has 68 endpoints at 2 GiB; all twenty prior query
+groups, counts and caps remain unchanged. Standard axioms only, Lean 4.35.0-rc3.
 
 | Order | Remaining coarse mathematical gap | Required exit |
 | --- | --- | --- |
@@ -31,8 +31,8 @@ The [complete Newton/Vélu helper and parent tuple check](SEA_VELU_VALIDATION_WO
 have 70 registered endpoints at 2 GiB, including the preceding 15 row endpoints.
 Their combined freshness/axiom audit is published. The
 [derivative/cubic and complete gcd screens](SEA_KERNEL_VALIDATION_WORK.md)
-now add 68 source-checked, exact-name axiom-audited endpoints at 2 GiB,
-pending combined registration. Next are both independent Bézout checks
+now add 68 registered, freshness/axiom-audited endpoints at 2 GiB.
+Next are both independent Bézout checks
 and fresh division-polynomial membership; parent validation remains open.
 
 The first package has these smaller, ordered exits. Each is deterministic
@@ -41,9 +41,9 @@ algebra or arithmetic complexity; none requires protocol execution.
 | Subgate | Status and precise exit |
 | --- | --- |
 | 3d.1a | Complete: public Newton/Vélu helper and the separate parent tuple check, including rejected prefixes and all three eager proposed-coordinate reductions. |
-| 3d.1b | Source-proved and exact-name axiom checked at 2 GiB (26 endpoints; combined registration pending). See [validation preparation](SEA_KERNEL_VALIDATION_WORK.md). Derivative and cubic preparation: prove the actual indexed products and reduction/trim schedule, derive coefficient heights from raw kernel inputs, and identify the results with the formal derivative and `X³+aX+b`. Derive all widths from the accepted original shape. |
-| 3d.1c | Source-proved and exact-name axiom checked at 2 GiB (42 endpoints; combined registration pending). Ordered gcd screens: compose both actual monic-gcd computations and length comparisons, with the second skipped when the first fails. Derive square-freeness and coprimality with the cubic from acceptance; pay input normalization and final monic normalization according to each host's actual schedule. |
-| 3d.1d | Two separate Bézout checks: compute each polynomial inverse, then independently execute the schoolbook product, quotient/remainder, remainder-one test, reconstruction product, addition and equality test. Include inverse failures and short-circuit exits. Derive inverse/quotient widths and canonical heights, rather than assume a successful certificate. The inverse's own checks do not replace either external check. |
+| 3d.1b | Published closed at 2 GiB (26 endpoints). See [validation preparation](SEA_KERNEL_VALIDATION_WORK.md). Derivative and cubic preparation: prove the actual indexed products and reduction/trim schedule, derive coefficient heights from raw kernel inputs, and identify the results with the formal derivative and `X³+aX+b`. Derive all widths from the accepted original shape. |
+| 3d.1c | Published closed at 2 GiB (42 endpoints). Ordered gcd screens: compose both actual monic-gcd computations and length comparisons, with the second skipped when the first fails. Derive square-freeness and coprimality with the cubic from acceptance; pay input normalization and final monic normalization according to each host's actual schedule. |
+| 3d.1d | Raw-divisor/extended-Euclid foundations source-proved and axiom checked in 14 endpoints at 2 GiB, pending combined registration; see [Bézout mathematics](SEA_BEZOUT_VALIDATION_WORK.md). Finish inverse terminal guards, scaling/reduction and internal checks, then both external certificates. Two separate Bézout checks: compute each polynomial inverse, then independently execute the schoolbook product, quotient/remainder, remainder-one test, reconstruction product, addition and equality test. Include inverse failures and short-circuit exits. Derive inverse/quotient widths and canonical heights, rather than assume a successful certificate. The inverse's own checks do not replace either external check. |
 | 3d.1e | Fresh membership helper: repeat the actual auxiliary-prime validation, build the full division polynomial with its own fresh recurrence/cache, divide by the kernel, then execute the independent schoolbook reconstruction and normalization/equality only on the reached branch. Derive the division-polynomial degree/height envelopes from `ell`, `p`, `a`, `b`; no precomputed successful membership transcript is a premise. |
 
 After 3d.1e, proceed to the signed scan, recursive splits and wrapper below.
@@ -67,7 +67,7 @@ outside this queue.
 
 | Order | Package | Concrete mathematical exit |
 | --- | --- | --- |
-| 3d.1 | Validation primitives and target check | The Newton/Vélu helper and parent tuple comparison are published. Derivative/cubic preparation and ordered gcd screens are source-proved and axiom checked. Finish both independent Bezout certificates and fresh division-polynomial membership helper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
+| 3d.1 | Validation primitives and target check | The Newton/Vélu helper and parent tuple comparison are published. Derivative/cubic preparation and ordered gcd screens are published closed. Finish both independent Bezout certificates and fresh division-polynomial membership helper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
 | 3d.2 | Frobenius and signed scalar scan | Price Python's separate polynomial powers/projection and C#'s two quotient-element powers, then every homogenized kernel check, both sign comparisons, match append and point advance. Derive exact signed eigenvalue/trace meaning from existing geometry. Include exceptional point/denominator cases and zero/multiple-match exits. |
 | 3d.3 | Recursive component splits | Both hosts eagerly evaluate every generated child before set/distinct agreement, including children after a failure or disagreement. Compose all children and abandoned parent work; derive degree/height envelopes from the original modulus without assuming a successful split trace. |
 | 3d.4 | Checked eigenvalue wrapper | Compose the actual order: auxiliary/curve guards → exact shape/monic checks → derivative/cubic gcds → both independent Bezout certificates → signed recursion → division-polynomial membership only after a returned eigenvalue. The membership helper repeats auxiliary validation; pay it again. Derive all intermediate domains and every short-circuit cost. This closes parent 3d. |
