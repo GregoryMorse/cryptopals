@@ -1,54 +1,46 @@
 # Remaining pure mathematics
 
-Checkpoint: 2026-10-29. This is the short execution view of
+Checkpoint: **2026-11-04**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Existing M01–M16 and A1–A5
-correctness results remain closed for their stated domains. The remaining
-work here is deterministic algebra and complete complexity bounds.
+correctness claims remain closed for their stated domains. The active work
+is deterministic algebra and complete complexity bounds.
 
-| Order | Mathematical gap | Required exit |
+**A6d.2e.3c kernel source proofs are complete:** 248 endpoints in 33 modules,
+zero-diagnostic source checks and a standard-axiom exact-name audit. The
+complete original-input budget retains failed work; actual returned arrays
+identify the geometric cyclic kernel over extension fields and agree
+literally between Python/C#. See the
+[proof map](SEA_KERNEL_CONSTRUCTION_WORK.md) for the exact domains and
+measured 3 GiB geometry exceptions; 29 arithmetic/index modules remain at
+2 GiB. Combined registration and freshness must still be completed. The
+last published combined audit remains 8,255 endpoints; expected new total
+8,503. Do not report the latter as a passed combined audit yet.
+
+| Order | Remaining coarse mathematical gap | Required exit |
 | --- | --- | --- |
-| 1 | Complete Elkies arithmetic, A6d.2e.3 | Classic target/sign mathematics and parent target cost 3b are closed. Coefficient-loop composition is closed. Next prove complete kernel construction (3c), then validation and signed eigenvalues (3d), then the complete attempt (3e). Include every rejected branch and discarded work. |
+| 1 | Elkies arithmetic, A6d.2e.3 | After publishing K1–K4, close 3d validation/signed eigenvalues and 3e the complete attempt. Include every failed branch, split and discarded root. Targets 3b and coefficient loops are already published closed. |
 | 2 | Atkin arithmetic, A6d.2e.4 | Bound composition, Frobenius/gcd factor degrees, retained powers, divisor enumeration, projective matrix orders and candidate sets from original inputs. |
-| 3 | SEA controller and deterministic fallback, A6d.2e.5 | Compose observation costs, balanced CRT, signs, tables, point search/matching, retries and final Schoof completion. A successful transcript is not a cost premise. |
-| 4 | Auxiliary-prime and degree bounds, A6e.1 | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size. Account for excluded primes, skipped characteristic and both stopping policies. |
-| 5 | Supported asymptotic, A6e.2 | Substitute proved parameter bounds into complete budgets. State the classical and deterministic-fallback bounds precisely, keeping any faster heuristic explicit. |
+| 3 | SEA controller and deterministic fallback, A6d.2e.5 | Compose observations, balanced CRT, signs, tables, point search/matching, retries and final Schoof completion. A successful transcript is not a cost premise. |
+| 4 | Auxiliary-prime and degree bounds, A6e.1 | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size. Include excluded primes, characteristic skips, both stopping policies and the actual kernel's strict `ell<p` domain. |
+| 5 | Supported asymptotic, A6e.2 | Substitute proved original-parameter bounds into complete budgets. State classical and deterministic-fallback bounds precisely; keep any faster heuristic explicit. |
 
-**Coefficient-loop subgate closed: 142 additional endpoints in 20 modules.**
-The actual direct and ODE loops now have complete original-input budgets,
-exact completion/rejection at `2*T + 3 < p` (prime `p > 3`), and derived
-power-series/Weierstrass meanings. Canonical representatives prove literal
-integer-array equality. The complete direct → ODE → short-circuit comparison
-composition retains failed work; buffer slot events include both Python
-output copies. Native counters and copy ranges follow from the original
-odd auxiliary level. No successful transcript is a cost premise.
-All new sources, audits and the 271-endpoint coefficient query pass at
-**2048 MiB**, using Lean **4.35.0-rc3**, with standard axioms only.
-The combined audit passes **8,255 exact endpoints**, preserving all 8,113
-preceding names and exact axiom sets: **3,274 local modules**,
-**3,281 main pins**, **83 current focused receipts**, **20 configuration
-tests** and owned lint pass. Within **A6d.2e.3c**, complete kernel construction
-is next. Five coarse mathematical gates remain; full Elkies and SEA cost
-are open. See [the loop proof map](SEA_COEFFICIENT_LOOP_WORK.md) and
-[the ordered mathematics queue](PURE_MATH_NEXT.md). No protocol or new
-native-replay claim is included.
+## Ordered work packages for the next gate
 
-The next concrete exit within **A6d.2e.3c** is kernel construction:
-logarithm/exponential loops, retained truncated powers, descending extraction
-and residual/monic rejection costs. Existing scalar-row contracts and
-algebraic correctness are reused. The coefficient-loop composition is closed.
+Each row is one substantial proof/composition round. Reuse established
+group, curve, quotient and scalar-loop correctness instead of re-proving
+those theories. Implementations in the protocol/recovery workstream are
+outside this queue.
 
-| Kernel order | Remaining mathematical obligation | Required exit |
+| Order | Package | Concrete mathematical exit |
 | --- | --- | --- |
-| K1 | Logarithm and exponential arrays | Derive every stored coefficient from the actual loops; compose the scalar contracts into original-input work bounds, including allocation, failed inverses and all weighted-sum visits. |
-| K2 | Retained truncated powers | Bound each literal convolution and the complete retained table from the original degree and field bit size. Prove the stored table is the required power stream; include allocation/copy work. |
-| K3 | Descending extraction | Derive each coefficient and residual update from the actual descending scan. Bound every multiply/subtract/normalize, every residual slot and the final residual/monic scan, including rejected outputs. |
-| K4 | Complete kernel constructor | Compose both coefficient calls and K1–K3, all guards and failed branches. Reuse the existing cyclic-kernel identification theorem with its explicit characteristic/unit domain. No observed successful run may be a cost premise. |
+| 3d.1 | Kernel validation and target check | Complete polynomial reduction, division-polynomial membership and Velu-coefficient reconstruction/check budgets from the supplied original kernel degree and field/input heights. Price rejected shape, membership and target comparisons. |
+| 3d.2 | Frobenius and signed scalar scan | Complete both Frobenius coordinates, homogenized kernel evaluation, scalar additions/doublings and both coordinate comparisons. Derive exact signed eigenvalue/trace meaning from existing geometry; no x-coordinate-only sign inference. Include failed point/denominator cases and no-match exits. |
+| 3d.3 | Recursive component splits | Compose every generated child, waiting sibling and abandoned parent. Derive degree/height envelopes from the original modulus, and account for disagreements/unsuccessful children without assuming a successful split trace. |
+| 3d.4 | Checked validation wrapper | Compose guard → membership → Velu → signed recursion → trace result, deriving all intermediate domains and charging every short-circuit path. This closes parent 3d. |
+| 3e | Complete Elkies attempt | Compose actual root/target/kernel/validation schedules, every attempted route and discarded candidate. Derive the final original-input budget and returned trace meaning. Only this closes coarse gate 1. |
 
-After K4, continue in order with validation/signed eigenvalues (3d),
-the complete Elkies attempt (3e), and coarse gates 2–5 above. Kernel
-correctness already established in the field/power-series theory is reused;
-it is the complete original-input cost and executed-array composition that
-remain here.
-
-No open row is discharged by a numerical example, a supplied successful
-run, an assumed cost callback or a favorable auxiliary-prime type.
+After 3e, split Atkin, controller/fallback and parameter substitution into
+similarly concrete packages before implementation. Do not jump ahead of
+an open package or treat a numerical example as its proof. No open row is
+discharged by an assumed callback bound, an observed successful run, or a
+favorable auxiliary-prime type.

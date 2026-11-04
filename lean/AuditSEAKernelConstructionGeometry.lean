@@ -1,0 +1,3 @@
+import SEAKernelConstructionGeometry
+
+#print axioms Cryptopals.SEAKernelConstructionGeometry.returned_actual_kernel_prime_extension

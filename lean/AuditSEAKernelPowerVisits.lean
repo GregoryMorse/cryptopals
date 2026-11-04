@@ -1,0 +1,7 @@
+import SEAKernelPowerVisits
+
+#print axioms Cryptopals.SEAKernelPowerVisits.csharp_products_exact
+#print axioms Cryptopals.SEAKernelPowerVisits.python_products_bound
+#print axioms Cryptopals.SEAKernelPowerVisits.source_operand_lengths
+#print axioms Cryptopals.SEAKernelPowerVisits.source_pair_indices
+#print axioms Cryptopals.SEAKernelPowerVisits.complete_csharp_products

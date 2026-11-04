@@ -1,0 +1,8 @@
+import SEAKernelConstructionMeaning
+
+#print axioms Cryptopals.SEAKernelConstructionMeaning.power_table
+#print axioms Cryptopals.SEAKernelConstructionMeaning.after_series_returns
+#print axioms Cryptopals.SEAKernelConstructionMeaning.after_series_coefficient
+#print axioms Cryptopals.SEAKernelConstructionMeaning.after_coefficients_returns
+#print axioms Cryptopals.SEAKernelConstructionMeaning.after_coefficients_witness
+#print axioms Cryptopals.SEAKernelConstructionMeaning.after_coefficients_coefficient

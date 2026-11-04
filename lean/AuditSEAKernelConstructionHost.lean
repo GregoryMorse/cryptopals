@@ -1,0 +1,8 @@
+import SEAKernelConstructionHost
+
+#print axioms Cryptopals.SEAKernelConstructionHost.polynomial_coefficient
+#print axioms Cryptopals.SEAKernelConstructionHost.body_answer
+#print axioms Cryptopals.SEAKernelConstructionHost.body_coefficient
+#print axioms Cryptopals.SEAKernelConstructionHost.body_polynomial
+#print axioms Cryptopals.SEAKernelConstructionHost.returned_answer
+#print axioms Cryptopals.SEAKernelConstructionHost.returned_polynomial

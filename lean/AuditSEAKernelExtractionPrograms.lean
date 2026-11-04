@@ -1,0 +1,11 @@
+import SEAKernelExtractionPrograms
+
+#print axioms Cryptopals.SEAKernelExtractionPrograms.initial_cost
+#print axioms Cryptopals.SEAKernelExtractionPrograms.initial_valid
+#print axioms Cryptopals.SEAKernelExtractionPrograms.outer_control_cost
+#print axioms Cryptopals.SEAKernelExtractionPrograms.step_valid
+#print axioms Cryptopals.SEAKernelExtractionPrograms.step_cost
+#print axioms Cryptopals.SEAKernelExtractionPrograms.run_valid
+#print axioms Cryptopals.SEAKernelExtractionPrograms.complete_cost
+#print axioms Cryptopals.SEAKernelExtractionPrograms.written_kernel_cell
+#print axioms Cryptopals.SEAKernelExtractionPrograms.other_kernel_cell

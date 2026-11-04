@@ -1,0 +1,8 @@
+import SEAKernelMultiplyWork
+
+#print axioms Cryptopals.SEAKernelMultiplyWork.result_length
+#print axioms Cryptopals.SEAKernelMultiplyWork.result_canonical
+#print axioms Cryptopals.SEAKernelMultiplyWork.result_bits
+#print axioms Cryptopals.SEAKernelMultiplyWork.complete_cost
+#print axioms Cryptopals.SEAKernelMultiplyWork.result_coefficient
+#print axioms Cryptopals.SEAKernelMultiplyWork.host_values_agree

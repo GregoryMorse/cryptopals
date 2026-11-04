@@ -1,0 +1,9 @@
+import SEAKernelPowerMeaning
+
+#print axioms Cryptopals.SEAKernelPowerMeaning.current_field
+#print axioms Cryptopals.SEAKernelPowerMeaning.retained_field
+#print axioms Cryptopals.SEAKernelPowerMeaning.unit_retained_field
+#print axioms Cryptopals.SEAKernelPowerMeaning.retained_formal_power
+#print axioms Cryptopals.SEAKernelPowerMeaning.power_prefix_congr
+#print axioms Cryptopals.SEAKernelPowerMeaning.current_host_agreement
+#print axioms Cryptopals.SEAKernelPowerMeaning.retained_host_agreement

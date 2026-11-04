@@ -1,0 +1,11 @@
+import SEAKernelConstructionIndices
+
+#print axioms Cryptopals.SEAKernelConstructionIndices.power_array_access
+#print axioms Cryptopals.SEAKernelConstructionIndices.retained_table_access
+#print axioms Cryptopals.SEAKernelConstructionIndices.extraction_array_access
+#print axioms Cryptopals.SEAKernelConstructionIndices.extraction_direction
+#print axioms Cryptopals.SEAKernelConstructionIndices.source_unit_shape
+#print axioms Cryptopals.SEAKernelConstructionIndices.native_power_controls
+#print axioms Cryptopals.SEAKernelConstructionIndices.native_extraction_controls
+#print axioms Cryptopals.SEAKernelConstructionIndices.signed_reverse_counter
+#print axioms Cryptopals.SEAKernelConstructionIndices.signed_reverse_exit

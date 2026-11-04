@@ -1,5 +1,24 @@
 # Mathematics-first work queue
 
+## Pure-mathematics source checkpoint — 2026-11-04
+
+**Kernel construction K1–K4 now has 248 checked endpoints in 33 modules.**
+The complete original-input cost, exact `ell<p` completion boundary,
+literal Python/C# integer-array agreement and extension-field cyclic-kernel
+identification are proved, including failed-prefix work and derived final
+check acceptance. Direct checks have zero diagnostics; the exact-name audit
+uses standard axioms only. Twenty-nine modules use 2048 MiB; four geometry
+bridges require a measured 3072 MiB exception. See the
+[complete kernel proof map](SEA_KERNEL_CONSTRUCTION_WORK.md).
+
+**Combined registration/freshness is pending.** The published combined audit
+below remains 8,255 endpoints; the expected registered total is 8,503.
+The next mathematical gate is **A6d.2e.3d**, validation and signed eigenvalue
+costs, then **3e**, the complete Elkies attempt. Five coarse mathematical gates
+remain; full Elkies and SEA costs are open. The earlier progress entries
+below describe their historical checkpoints. This work covers deterministic
+algebra and complexity. The active scope remains pure mathematics.
+
 **Coefficient-loop subgate closed: 142 additional endpoints in 20 modules.**
 The actual direct and ODE loops now have complete original-input budgets,
 exact completion/rejection at `2*T + 3 < p` (prime `p > 3`), and derived

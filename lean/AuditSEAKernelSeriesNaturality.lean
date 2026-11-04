@@ -1,0 +1,13 @@
+import SEAKernelSeriesNaturality
+
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_host_next
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_host_rows
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_host_coefficient
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_unit
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_logarithm
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_exponential
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_power
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_normalized_cell
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_extracted_prefix
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_kernel_coefficient
+#print axioms Cryptopals.SEAKernelSeriesNaturality.map_host_kernel

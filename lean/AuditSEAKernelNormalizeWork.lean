@@ -1,0 +1,12 @@
+import SEAKernelNormalizeWork
+
+#print axioms Cryptopals.SEAKernelNormalizeWork.values_erasure
+#print axioms Cryptopals.SEAKernelNormalizeWork.result_length
+#print axioms Cryptopals.SEAKernelNormalizeWork.complete_cost
+#print axioms Cryptopals.SEAKernelNormalizeWork.result_canonical
+#print axioms Cryptopals.SEAKernelNormalizeWork.canonical_getD
+#print axioms Cryptopals.SEAKernelNormalizeWork.canonical_bits
+#print axioms Cryptopals.SEAKernelNormalizeWork.canonical_of_getD
+#print axioms Cryptopals.SEAKernelNormalizeWork.result_coefficient
+#print axioms Cryptopals.SEAKernelNormalizeWork.result_field
+#print axioms Cryptopals.SEAKernelNormalizeWork.host_values_agree

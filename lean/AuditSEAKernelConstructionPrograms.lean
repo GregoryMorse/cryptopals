@@ -1,0 +1,9 @@
+import SEAKernelConstructionPrograms
+
+#print axioms Cryptopals.SEAKernelConstructionPrograms.degree_cost
+#print axioms Cryptopals.SEAKernelConstructionPrograms.header_bounded
+#print axioms Cryptopals.SEAKernelConstructionPrograms.after_series_bounded
+#print axioms Cryptopals.SEAKernelConstructionPrograms.after_coefficients_bounded
+#print axioms Cryptopals.SEAKernelConstructionPrograms.body_bounded
+#print axioms Cryptopals.SEAKernelConstructionPrograms.complete_bounded
+#print axioms Cryptopals.SEAKernelConstructionPrograms.complete_cost

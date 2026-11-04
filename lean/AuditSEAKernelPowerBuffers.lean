@@ -1,0 +1,12 @@
+import SEAKernelPowerBuffers
+
+#print axioms Cryptopals.SEAKernelPowerBuffers.one_length
+#print axioms Cryptopals.SEAKernelPowerBuffers.one_coefficient
+#print axioms Cryptopals.SEAKernelPowerBuffers.one_canonical
+#print axioms Cryptopals.SEAKernelPowerBuffers.one_field
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_length
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_canonical
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_field
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_events_bound
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_events_exact
+#print axioms Cryptopals.SEAKernelPowerBuffers.unit_complete_cost

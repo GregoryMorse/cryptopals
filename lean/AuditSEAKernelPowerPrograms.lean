@@ -1,0 +1,12 @@
+import SEAKernelPowerPrograms
+
+#print axioms Cryptopals.SEAKernelPowerPrograms.current_length
+#print axioms Cryptopals.SEAKernelPowerPrograms.current_canonical
+#print axioms Cryptopals.SEAKernelPowerPrograms.current_bits
+#print axioms Cryptopals.SEAKernelPowerPrograms.complete_cost
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_last
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_previous
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_at
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_future
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_length
+#print axioms Cryptopals.SEAKernelPowerPrograms.retained_canonical

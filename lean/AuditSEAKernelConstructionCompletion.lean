@@ -1,0 +1,9 @@
+import SEAKernelConstructionCompletion
+
+#print axioms Cryptopals.SEAKernelConstructionCompletion.body_witness
+#print axioms Cryptopals.SEAKernelConstructionCompletion.body_returns
+#print axioms Cryptopals.SEAKernelConstructionCompletion.body_return_iff_characteristic
+#print axioms Cryptopals.SEAKernelConstructionCompletion.header_returns
+#print axioms Cryptopals.SEAKernelConstructionCompletion.returned_body
+#print axioms Cryptopals.SEAKernelConstructionCompletion.return_iff_characteristic
+#print axioms Cryptopals.SEAKernelConstructionCompletion.crossed_characteristic_rejects

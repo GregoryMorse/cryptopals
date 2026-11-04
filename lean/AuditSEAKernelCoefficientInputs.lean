@@ -1,0 +1,8 @@
+import SEAKernelCoefficientInputs
+
+#print axioms Cryptopals.SEAKernelCoefficientInputs.returned_length
+#print axioms Cryptopals.SEAKernelCoefficientInputs.returned_canonical
+#print axioms Cryptopals.SEAKernelCoefficientInputs.returned_cells_canonical
+#print axioms Cryptopals.SEAKernelCoefficientInputs.complete_bounded
+#print axioms Cryptopals.SEAKernelCoefficientInputs.returned_host_coefficient
+#print axioms Cryptopals.SEAKernelCoefficientInputs.return_iff_characteristic

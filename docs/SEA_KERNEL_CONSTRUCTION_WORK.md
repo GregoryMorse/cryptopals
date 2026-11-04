@@ -1,82 +1,155 @@
-# Kernel-construction mathematics
+# Complete kernel-construction mathematics
 
-## K1 source checkpoint: 2026-11-04
+Source checkpoint: **2026-11-04**. The **248 public endpoints in 33 modules**
+pass direct source checks with zero diagnostics and an exact-name axiom
+audit. Only `propext`, `Quot.sound` and `Classical.choice` occur transitively.
+This completes the source-theorem obligations K1–K4 of **A6d.2e.3c**.
 
-**80 endpoints in nine modules** pass direct source checks and one exact-name
-axiom audit at **2048 MiB**, using Lean **4.35.0-rc3**. The axiom audit allows
-only `propext`, `Quot.sound` and `Classical.choice`. Permanent individual audit
-files list all 80 names. This checkpoint is committed before continuing K2–K4;
-the published combined audit remains **8,255 endpoints** until registration.
+**Publication boundary:** these modules are not yet registered in the combined
+mathematics checker or default Lake targets. The last combined/freshness audit
+remains **8,255 endpoints**; registration should raise it to **8,503** while
+preserving all preceding names and axiom sets. The dedicated source
+[receipt](benchmarks/sea-kernel-construction-source-checkpoint.json) records all
+248 names, source/audit hashes, exact axiom dependencies and compilation caps.
+This checkpoint does not claim a new combined or registered build.
 
-The actual logarithm loop over prime `p>2` returns exactly when `2*d<p`;
-the exponential loop returns exactly when `d<p`. Every inverse actually
-reached is necessary, even with a zero numerator. For native calls `d>=1`,
-the completed composition computes the literal Elkies logarithm and its
-exponential coefficients through degree `d`. Both language switches are
-independent. Initialized, written and future cells are accounted for.
+## Complete constructor and characteristic domain
 
-Complete costs use the original modulus, auxiliary level, degree and signed
-coordinate-sum height. Canonical input coefficient arrays supply the incoming
-operand envelope; K4 must derive these arrays from both actual coefficient
-calls. No measured intermediate, assumed recurrence, cost callback or successful
-transcript is a cost premise. Initialization, buffers, guards, increments,
-weighted sums and failed-prefix propagation are included.
+`SEAKernelConstructionPrograms.compute` models the complete source schedule:
+manual auxiliary-level validation, degree arithmetic, both checked coefficient
+calls, logarithm/exponential arrays, stored truncated powers, descending
+elimination and actual final residual/monic rejection. Each intermediate is
+computed once. Every failed prefix keeps its paid work.
 
-Every reached exponential row evaluates all its weighted terms before its
-inverse. After a failing row, later prefix dispatches add no terms. Through
-degree `d<p`, there are exactly `d*(d+1)/2` terms and `d*(d+1)` multiplication
-operations. Both counts have unconditional upper bounds allowing rejection.
+For prime `p>3`, prime `ell>=3` and `d=(ell-1)/2`, this actual constructor
+returns exactly when **`ell<p`**. Neither cancellation in a numerator nor a
+zero array entry removes an inverse request. The series suffix alone has
+the weaker boundary `ell<=p`; the earlier checked coefficient calls force
+the strict inequality. Future parameter/controller proofs must establish
+this domain for selected levels or account for rejection/fallback.
 
-Native counter/index bounds follow from the original odd auxiliary level.
-The series composition alone has boundary `ell<=p`; the earlier coefficient
-calls have the stronger boundary `ell<p`, which suffices for all series units.
-Denominator products and coefficient arithmetic remain arbitrary precision.
-The native interface always derives `d>=1` from `ell>=3`.
+The complete budget is expressed only in original `p`, `ell` and the bit
+heights of the five signed curve/target/sum inputs. It does not take a
+successful execution, an intermediate height, a cost callback or an accepted
+residual scan as a premise. It includes arithmetic, normalization, guard and
+index controls, initialization/copies and retained-table reference moves.
+Work units are mathematical arithmetic/container-slot prices, not allocator,
+literal AST, native compiler or wall-clock guarantees.
 
-| Module | Endpoints |
-| --- | ---: |
-| `SEAKernelSeriesPrograms` | 10 |
-| `SEAKernelSeriesCost` | 10 |
-| `SEAKernelSeriesStructure` | 8 |
-| `SEAKernelSeriesUnits` | 8 |
-| `SEAKernelSeriesCompletion` | 10 |
-| `SEAKernelSeriesMeaning` | 10 |
-| `SEAKernelSeriesVisits` | 9 |
-| `SEAKernelSeriesCompose` | 8 |
-| `SEAKernelSeriesNativeBounds` | 7 |
+## K1: logarithm and exponential arrays
 
-## Remaining ordered work in A6d.2e.3c
+The logarithm loop returns iff `2*d<p` over prime `p>2`; the exponential loop
+returns iff `d<p`. Their actual stored cells refine the formal Elkies
+logarithm and exponential through degree `d`. Initialization, future cells,
+failed inverses and weighted sums are covered. Every reached exponential row
+evaluates its weighted terms before inversion; later failed-prefix dispatches
+add no terms. At completion there are `d*(d+1)/2` weighted terms and
+`d*(d+1)` multiplications, with unconditional rejection-inclusive bounds.
 
-1. **K2 retained powers:** derive the complete stored table from the actual
-   multiplication loop, all allocation/reference-copy costs and original-input
-   height bounds. Python skips zero products; C#'s kernel multiplier does not.
-2. **K3 descending extraction:** derive each pivot/kernel/residual update;
-   account for every cell, normalization and final residual/monic check,
-   including rejected outputs.
-3. **K4 complete constructor:** compose both coefficient calls, K1–K3 and
-   guards/failures. Connect the executed arrays to the existing cyclic-kernel
-   identification theorem under its actual geometric and characteristic domain.
+## K2: retained truncated powers
 
-Validation/signed eigenvalues and the whole Elkies attempt follow, then the
-Atkin, controller/fallback, parameter-bound and asymptotic gates in
-[the ordered queue](PURE_MATH_NEXT.md). Full kernel construction and full SEA
-costs are still open. This is deterministic algebra and cost mathematics.
-No new native execution, allocator, literal AST or wall-clock claim is made.
+Every retained array is proved to be the corresponding formal power of
+`[1,0,*source[1:]]`. Actual array lengths establish that the native caller
+reads the retained precision, including all source index pairs.
 
-## Source evidence
+Python skips zero products; C#'s kernel multiplier evaluates all truncated
+pairs and reduces each output cell after its unreduced accumulation. These
+distinct programs return identical canonical integer arrays. C# has exactly
+`d*(d+1)*(d+2)/2` field-coefficient products in the complete power table;
+Python has no more. Raw partial-sum heights, the single normalization pass,
+all output slots and table-reference append/capacity moves have derived
+original-input budgets. No eta multiplier with a different reduction/skip
+policy is substituted for the kernel multiplier.
 
-The temporary aggregate query source is removed after checking. Its permanent
-individual audit files retain every queried name. The checked aggregate log
-has SHA-256 `3b3524000d1584e64da1f2c208c0db30acbbcba4eb86736802c0e99bd0b5371d`. Direct checks and the exact-name
-query completed with zero errors; direct sources had zero diagnostics.
-The following source hashes identify this checkpoint:
+## K3: descending elimination and final checks
 
-- `SEAKernelSeriesPrograms`: `510024d2a6a81add8775d3603618f64817e709e8e4069d1a5cb8676ab2cf856f`
-- `SEAKernelSeriesCost`: `c324e91e7de2523c14b9d92eb0dbd36271d796358bdcdcbb470bc1411e1a1ad5`
-- `SEAKernelSeriesStructure`: `635417e1702bcbc5c0e447935284bf75a0d45369600917784a6f66efa0ab876e`
-- `SEAKernelSeriesUnits`: `c5f4d53b0a7a3c3f3083758d59b653116bc7878fa1d9fa442fb62ba232528cee`
-- `SEAKernelSeriesCompletion`: `356e3c14a71974531f27ee9e50462c96288a27e03eb80c403c5e6037fca053f0`
-- `SEAKernelSeriesMeaning`: `cea8fb7f1632c91a3662f6bf56e4b6acb249563a0d882e612124dbe7b75a999b`
-- `SEAKernelSeriesVisits`: `1e7060aff0bf5c0f5ee2f10265fc3a7c999b7741807a4261d7a44306ea69321c`
-- `SEAKernelSeriesCompose`: `b1daaf2c70b373a4de4eeb98a2b17e9854b76146044b5e8310c306224f2561e4`
-- `SEAKernelSeriesNativeBounds`: `903eb6f5013c5a06a160794c9bba90606dbaf5f1088803ee08db76930e461098`
+Each row saves its pivot before updating the residual. Later cells keep that
+saved pivot even after its original slot becomes zero. The actual update is
+unreduced multiplication, subtraction, then one normalization. The outer
+descending scan refines the existing constructive triangular solve at every
+visited coefficient and every retained residual cell.
+
+The final residual scan stops at its first nonzero entry and pays that check;
+the monic check runs only after a zero residual. Theorems derive literal
+integer zero residuals and leading coefficient one from canonical
+representatives and the actual preceding series loops. Consequently the
+real final checks accept the derived input. Their budgets also cover
+rejected canonical inputs and the Python output copy.
+
+## K4: complete composition, host agreement and geometry
+
+Both actual checked coefficient calls supply their own length, canonical
+representatives and host Weierstrass coefficient meanings. Finite-prefix
+congruence identifies the complete returned polynomial with the existing
+`hostKernel`; an ideal coefficient array is not an input premise.
+
+Canonical representatives upgrade the common polynomial result to literal
+Python/C# integer-list equality, including agreement on rejection. All
+retained-power, elimination and copy indices follow from the original odd
+level and a native integer limit. The signed reverse-loop exit is `-1`.
+
+Field-homomorphism naturality is proved for the host recurrence, logarithm,
+exponential, power streams, triangular extraction and kernel polynomial.
+The returned polynomial therefore equals the actual cyclic x-kernel even
+when its generator lies in an extension field. The theorem retains the
+explicit mathematical inputs: an elliptic source curve, a point of order
+`ell`, and the prescribed Velu target and distinct-abscissa sum. These are
+the geometric reconstruction problem's data; they are not assumed successful
+computations or cost bounds. The established characteristic-domain theorem
+discharges the integration and ODE denominators.
+
+## Memory, audit and remaining work
+
+All 29 new arithmetic/index modules check at **2048 MiB**. The four modules
+joining the complete program and/or geometric theory use **3072 MiB**.
+Both an import-only probe and the independent naturality source exceeded
+2048 MiB; the exception is measured rather than assumed. The import probe
+source was removed after measurement. Its retained diagnostic receipt/log
+is local evidence, not a required repository deliverable. All checks use
+**Lean 4.35.0-rc3**, one compiler at a time.
+
+| Module | Endpoints | Cap MiB |
+| --- | ---: | ---: |
+| `SEAKernelSeriesPrograms` | 10 | 2048 |
+| `SEAKernelSeriesCost` | 10 | 2048 |
+| `SEAKernelSeriesStructure` | 8 | 2048 |
+| `SEAKernelSeriesUnits` | 8 | 2048 |
+| `SEAKernelSeriesCompletion` | 10 | 2048 |
+| `SEAKernelSeriesMeaning` | 10 | 2048 |
+| `SEAKernelSeriesVisits` | 9 | 2048 |
+| `SEAKernelSeriesCompose` | 8 | 2048 |
+| `SEAKernelSeriesNativeBounds` | 7 | 2048 |
+| `SEAKernelDenseProduct` | 13 | 2048 |
+| `SEAKernelNormalizeWork` | 10 | 2048 |
+| `SEAKernelMultiplyWork` | 6 | 2048 |
+| `SEAKernelPowerBuffers` | 10 | 2048 |
+| `SEAKernelPowerPrograms` | 10 | 2048 |
+| `SEAKernelPowerMeaning` | 7 | 2048 |
+| `SEAKernelPowerVisits` | 5 | 2048 |
+| `SEAKernelResidualRow` | 5 | 2048 |
+| `SEAKernelResidualLoop` | 5 | 2048 |
+| `SEAKernelResidualMeaning` | 2 | 2048 |
+| `SEAKernelExtractionPrograms` | 9 | 2048 |
+| `SEAKernelExtractionMeaning` | 7 | 2048 |
+| `SEAKernelZeroScan` | 6 | 2048 |
+| `SEAKernelExtractionChecks` | 9 | 2048 |
+| `SEAKernelHeaderWork` | 8 | 2048 |
+| `SEAKernelCoefficientInputs` | 6 | 2048 |
+| `SEAKernelConstructionPrograms` | 7 | 2048 |
+| `SEAKernelConstructionMeaning` | 6 | 2048 |
+| `SEAKernelConstructionCompletion` | 7 | 2048 |
+| `SEAKernelConstructionHost` | 6 | 3072 |
+| `SEAKernelSeriesNaturality` | 11 | 3072 |
+| `SEAKernelConstructionGeometry` | 1 | 3072 |
+| `SEAKernelConstructionAgreement` | 3 | 3072 |
+| `SEAKernelConstructionIndices` | 9 | 2048 |
+
+Next: register these sources/audits, run the combined freshness/axiom check,
+then **A6d.2e.3d** validation and signed eigenvalues, followed by **3e** whole
+Elkies composition. Atkin, SEA controller/fallback, auxiliary-prime/degree
+bounds and the supported asymptotic remain open. Five coarse mathematical
+gates remain. See [the ordered pure-math queue](PURE_MATH_NEXT.md).
+
+The temporary aggregate audit source is removed after checking; permanent
+individual audit files retain all queried names. The aggregate log SHA-256 is
+`612de68274515accdac05c57aeffcce1bbf409d7fdfb21b97e55b21bfd85b7b5`.
