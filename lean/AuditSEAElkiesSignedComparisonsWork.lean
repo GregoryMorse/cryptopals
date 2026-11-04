@@ -1,0 +1,10 @@
+import SEAElkiesSignedComparisonsWork
+
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.checked
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.returned_iff
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.error_iff
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.reference_error
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.returned_range
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.returned_length
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.positive_split_prefix
+#print axioms Cryptopals.SEAElkiesSignedComparisonsWork.negative_split_prefix

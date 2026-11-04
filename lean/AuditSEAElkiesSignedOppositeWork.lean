@@ -1,0 +1,6 @@
+import SEAElkiesSignedOppositeWork
+
+#print axioms Cryptopals.SEAElkiesSignedOppositeWork.checked
+#print axioms Cryptopals.SEAElkiesSignedOppositeWork.state_unchanged
+#print axioms Cryptopals.SEAElkiesSignedOppositeWork.returned
+#print axioms Cryptopals.SEAElkiesSignedOppositeWork.reference_at

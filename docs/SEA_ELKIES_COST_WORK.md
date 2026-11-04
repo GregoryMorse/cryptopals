@@ -1,5 +1,26 @@
 # Elkies arithmetic costs
 
+## Complete signed-row source checkpoint — 2026-11-04
+
+**A6d.2e.3d.2c is source-closed in 40 endpoints across six modules at
+2048 MiB.** All sources have zero diagnostics, and the exact-name axiom
+audit passes with standard axioms only. See the [proof map](SEA_ELKIES_SIGNED_ROW_WORK.md).
+
+The closure-gated row includes both comparisons even after a positive
+match, ordinate-only negation, ordered reached appends, conditional negative
+subtraction and exact failed prefixes. The full runtime remains valid;
+comparison queries derive an eight-entry cache-growth bound, while closure
+rejection leaves that cache unchanged. Label order/range/count, append-copy
+bounds and both projective comparison meanings over every field extension
+are proved. Affine-root inference keeps its explicit nonzero-Z condition.
+
+The preceding 67 preparation and 40 kernel endpoints and registered
+8,691-endpoint source pins remain current. Combined registration is pending.
+Next is **3d.2d**: exactly d rows and d−1 advances, unique-match selection,
+and eigenvalue/trace meaning, followed by splits and wrapper composition.
+The five coarse mathematical gates remain open. Scope is pure mathematics;
+delegated files are preserved. Earlier entries below are historical.
+
 ## Complete homogeneous-kernel source checkpoint — 2026-11-04
 
 **A6d.2e.3d.2b is source-closed in 35 new program endpoints plus five

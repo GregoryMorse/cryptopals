@@ -13,7 +13,9 @@ The registered combined audit remains **8,691 endpoints**. The full signed
 scan, recursive splits, checked wrapper and complete Elkies/SEA costs remain
 open. The [complete homogeneous-kernel program](SEA_ELKIES_HOMOGENEOUS_WORK.md)
 is now separately source-closed in 40 audited endpoints at 2 GiB. Next is
-**3d.2c**, the complete signed row, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
+**3d.2d**, the complete half scan, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
+The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now separately
+source-closed in 40 endpoints at 2 GiB.
 
 ## Actual source schedules
 
@@ -107,9 +109,10 @@ The complete homogeneous-kernel package **3d.2b** is now
 [source-closed in 40 audited endpoints](SEA_ELKIES_HOMOGENEOUS_WORK.md).
 It retains the original full kernel through every component, derives raw
 coefficient/counter bounds and proves the complete arithmetic and field
-meaning, with separate finite and zero-Z cases. Next compose the complete
-signed row **3d.2c**, then the exact d-row/d−1-advance scan, eager splits,
-checked wrapper and complete Elkies attempt.
+meaning, with separate finite and zero-Z cases. The [complete signed
+row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now source-closed in 40 endpoints.
+Next finish **3d.2d**, the exact d-row/d−1-advance scan and its meaning,
+then eager splits, the checked wrapper and complete Elkies attempt.
 
 The five coarse mathematical gates remain Elkies, Atkin, the SEA
 controller/fallback, auxiliary-prime bounds and final complexity

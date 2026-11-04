@@ -1,0 +1,8 @@
+import SEAElkiesSignedRowMeaning
+
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.ordered_output
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.reference_flags
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.actual_flags
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.actual_root
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.actual_split
+#print axioms Cryptopals.SEAElkiesSignedRowMeaning.actual_length

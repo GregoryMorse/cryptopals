@@ -12,9 +12,10 @@ was rebuilt before rechecking all six dependent modules.
 
 Combined registration is pending. The registered audit remains **8,691
 endpoints**, and all source pins for the preceding [67-endpoint preparation](SEA_ELKIES_IMAGE_WORK.md)
-remain current. The full signed row, scan, recursive splits, wrapper and
-Elkies/SEA costs remain open. Next is **3d.2c**, the complete signed row, in
-the [ordered mathematics queue](PURE_MATH_NEXT.md).
+remain current. The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md)
+is now source-closed in 40 endpoints at 2 GiB. The full scan, recursive
+splits, wrapper and Elkies/SEA costs remain open. Next is **3d.2d**, the
+complete half scan, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
 
 ## Exact arithmetic and traversal
 
@@ -109,11 +110,11 @@ reached input point is finite or that a closure test succeeds.
 | `SEAElkiesKernelRuntime` | 6 |
 | **Total** | **40** |
 
-Next compose the complete signed row: closure rejection, both point
-comparisons, ordinate negation, both reached match appends and every split
-prefix. The first sign matching does not skip the second comparison.
-After that, prove the exact d-row/d−1-advance scan, eager recursive splits,
-checked wrapper and complete Elkies attempt.
+The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now
+source-closed in 40 endpoints at 2 GiB, including both comparisons and
+every reached append and split prefix. Next prove the exact d-row/d−1-advance
+scan and its meaning, then eager recursive splits, the checked wrapper and
+complete Elkies attempt.
 
 The five coarse mathematical gates remain open. These are mathematical
 algorithm and bit-work proofs, with no literal AST/compiler, native
