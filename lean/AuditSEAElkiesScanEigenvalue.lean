@@ -1,0 +1,5 @@
+import SEAElkiesScanEigenvalue
+
+#print axioms Cryptopals.SEAElkiesScanEigenvalue.actual_eigenvalue
+#print axioms Cryptopals.SEAElkiesScanEigenvalue.membership_eigenvalue
+#print axioms Cryptopals.SEAElkiesScanEigenvalue.membership_trace

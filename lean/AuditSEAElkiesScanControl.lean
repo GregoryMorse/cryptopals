@@ -1,0 +1,13 @@
+import SEAElkiesScanControl
+
+#print axioms Cryptopals.SEAElkiesScanControl.indices_length
+#print axioms Cryptopals.SEAElkiesScanControl.indices_legal
+#print axioms Cryptopals.SEAElkiesScanControl.indices_nodup
+#print axioms Cryptopals.SEAElkiesScanControl.queries_zero
+#print axioms Cryptopals.SEAElkiesScanControl.queries_one
+#print axioms Cryptopals.SEAElkiesScanControl.queries_step
+#print axioms Cryptopals.SEAElkiesScanControl.queries_linear
+#print axioms Cryptopals.SEAElkiesScanControl.guard_fee_bound
+#print axioms Cryptopals.SEAElkiesScanControl.advance_fee_bound
+#print axioms Cryptopals.SEAElkiesScanControl.increment_fee_bound
+#print axioms Cryptopals.SEAElkiesScanControl.next_counter_bound

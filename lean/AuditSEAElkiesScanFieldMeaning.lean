@@ -1,0 +1,6 @@
+import SEAElkiesScanFieldMeaning
+
+#print axioms Cryptopals.SEAElkiesScanFieldMeaning.row_result
+#print axioms Cryptopals.SEAElkiesScanFieldMeaning.completed_field
+#print axioms Cryptopals.SEAElkiesScanFieldMeaning.actual_completed_field
+#print axioms Cryptopals.SEAElkiesScanFieldMeaning.actual_selected_field

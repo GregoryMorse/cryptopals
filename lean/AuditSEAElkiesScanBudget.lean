@@ -1,0 +1,7 @@
+import SEAElkiesScanBudget
+
+#print axioms Cryptopals.SEAElkiesScanBudget.row_budget_mono
+#print axioms Cryptopals.SEAElkiesScanBudget.budget_uniform
+#print axioms Cryptopals.SEAElkiesScanBudget.complete_checked
+#print axioms Cryptopals.SEAElkiesScanBudget.complete_cache_growth
+#print axioms Cryptopals.SEAElkiesScanBudget.complete_work

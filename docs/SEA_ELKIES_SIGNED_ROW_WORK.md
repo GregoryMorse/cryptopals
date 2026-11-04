@@ -9,10 +9,10 @@ The preceding 67 preparation and 40 kernel endpoints retain their source
 pins. Combined registration is pending; the registered combined audit
 remains **8,691 endpoints**.
 
-Next is **3d.2d**, the complete half scan and its meaning. The row is the
-closure/comparison/append body before the separately guarded point advance.
-Full iteration, uniqueness, eigenvalue/trace meaning, eager recursive
-splits, the checked wrapper and complete Elkies/SEA costs remain open.
+The [complete half scan](SEA_ELKIES_HALF_SCAN_WORK.md) is now separately
+source-closed in 49 endpoints, including full fresh-entry costs and signed
+eigenvalue/actual-trace meaning. Next is **3d.3**, eager recursive splits,
+followed by the checked wrapper and complete Elkies/SEA costs.
 
 ## Executed source order
 

@@ -1,0 +1,7 @@
+import SEAElkiesScanVisits
+
+#print axioms Cryptopals.SEAElkiesScanVisits.completed_counts
+#print axioms Cryptopals.SEAElkiesScanVisits.completed_returns
+#print axioms Cryptopals.SEAElkiesScanVisits.returned_completed
+#print axioms Cryptopals.SEAElkiesScanVisits.returned_range
+#print axioms Cryptopals.SEAElkiesScanVisits.reference_error

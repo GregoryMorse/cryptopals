@@ -1,0 +1,9 @@
+import SEAElkiesScanSelection
+
+#print axioms Cryptopals.SEAElkiesScanSelection.selected_iff
+#print axioms Cryptopals.SEAElkiesScanSelection.rejected_iff
+#print axioms Cryptopals.SEAElkiesScanSelection.selection_fee_bound
+#print axioms Cryptopals.SEAElkiesScanSelection.complete_checked
+#print axioms Cryptopals.SEAElkiesScanSelection.reference_selected_iff
+#print axioms Cryptopals.SEAElkiesScanSelection.actual_selected_counts
+#print axioms Cryptopals.SEAElkiesScanSelection.actual_selected_range

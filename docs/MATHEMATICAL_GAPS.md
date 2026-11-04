@@ -1,5 +1,30 @@
 # Mathematics-first work queue
 
+## Complete half-scan source checkpoint — 2026-11-04
+
+**A6d.2e.3d.2d is source-closed in 49 endpoints across eleven modules.**
+The exact-name axiom checks pass with standard axioms only. Nine
+source/control/preparation modules and their 41 endpoints use 2048 MiB;
+two group/eigenvalue bridges and eight endpoints use 3072 MiB after
+measured 2048 MiB exhaustion on the pinned group source. See the
+[proof map](SEA_ELKIES_HALF_SCAN_WORK.md) and self-contained receipt.
+
+The complete scan derives exactly d rows and d−1 advances on completion,
+terminal control work, zero/single/multiple selection, every reached failed
+prefix, cache growth and an original-input all-outcome arithmetic budget.
+Fresh manual component construction and actual seed/one-image preparation
+are composed with the whole scan; their point bounds and empty unit cache
+are derived. Whole field/group scan meanings, canonical scalar uniqueness
+and signed eigenvalue/actual-curve trace meaning use executed post-scan
+membership, with no membership success as a cost premise.
+
+All preceding source pins and the registered 8,691-endpoint audit remain
+current. Combined registration is pending. Next is **3d.3**, eager recursive
+component splits and child domains from original inputs, then the checked
+wrapper and complete Elkies attempt. The five coarse math gates remain
+open. Scope is pure mathematics; delegated files are preserved. Earlier
+entries below are historical.
+
 ## Complete signed-row source checkpoint — 2026-11-04
 
 **A6d.2e.3d.2c is source-closed in 40 endpoints across six modules at

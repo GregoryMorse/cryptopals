@@ -1,0 +1,6 @@
+import SEAElkiesPreparedScanWork
+
+#print axioms Cryptopals.SEAElkiesPreparedScanWork.point_good
+#print axioms Cryptopals.SEAElkiesPreparedScanWork.input_bound
+#print axioms Cryptopals.SEAElkiesPreparedScanWork.complete
+#print axioms Cryptopals.SEAElkiesPreparedScanWork.rejected_prefix
