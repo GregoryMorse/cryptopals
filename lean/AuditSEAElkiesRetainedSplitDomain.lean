@@ -1,0 +1,3 @@
+import SEAElkiesRetainedSplitDomain
+
+#print axioms Cryptopals.SEAElkiesRetainedSplitDomain.failure

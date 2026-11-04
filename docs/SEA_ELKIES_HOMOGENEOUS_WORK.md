@@ -15,8 +15,10 @@ endpoints**, and all source pins for the preceding [67-endpoint preparation](SEA
 remain current. The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md)
 is now source-closed in 40 endpoints at 2 GiB. The [complete half
 scan](SEA_ELKIES_HALF_SCAN_WORK.md) is now source-closed in 49 endpoints.
-Recursive splits, the wrapper and complete Elkies/SEA costs remain open.
-Next is **3d.3**, eager recursive splits, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
+The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md) is now
+source-closed in 76 endpoints at 2 GiB. The wrapper and complete Elkies/SEA
+costs remain open. Next is **3d.4**, the checked eigenvalue wrapper, in the
+[ordered mathematics queue](PURE_MATH_NEXT.md).
 
 ## Exact arithmetic and traversal
 
@@ -115,8 +117,9 @@ The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now
 source-closed in 40 endpoints at 2 GiB, including both comparisons and
 every reached append and split prefix. The [complete half scan](SEA_ELKIES_HALF_SCAN_WORK.md)
 is now source-closed in 49 endpoints, including whole fresh-entry costs and
-signed eigenvalue/trace meaning. Next prove eager recursive splits, the
-checked wrapper and complete Elkies attempt.
+signed eigenvalue/trace meaning. The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md)
+is now source-closed in 76 endpoints at 2 GiB. Next prove the checked
+wrapper and complete Elkies attempt.
 
 The five coarse mathematical gates remain open. These are mathematical
 algorithm and bit-work proofs, with no literal AST/compiler, native

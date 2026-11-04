@@ -1,0 +1,8 @@
+import SEAElkiesRetainedImageWork
+
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.bounded_frame
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.frame_good
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.runtime_valid
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.units_unchanged
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.reduced_frame
+#print axioms Cryptopals.SEAElkiesRetainedImageWork.signed_frame

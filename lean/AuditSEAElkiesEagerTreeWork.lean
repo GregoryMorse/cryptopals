@@ -1,0 +1,6 @@
+import SEAElkiesEagerTreeWork
+
+#print axioms Cryptopals.SEAElkiesEagerTreeWork.all_visited_count
+#print axioms Cryptopals.SEAElkiesEagerTreeWork.smaller_degree
+#print axioms Cryptopals.SEAElkiesEagerTreeWork.degree_mono
+#print axioms Cryptopals.SEAElkiesEagerTreeWork.positive

@@ -15,9 +15,10 @@ eight-endpoint query use **3072 MiB**. The pinned group source exhausted
 2048 MiB even with sequential elaboration; that failed attempt is retained
 in the receipt. This exception does not raise the other modules' caps.
 
-Next is **3d.3**, eager recursive component splits. The complete checked
-wrapper, Elkies attempt, Atkin/controller arithmetic and final parameter
-and asymptotic bounds remain open. There are still five coarse math gates.
+The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md) is now
+source-closed in 76 endpoints at 2 GiB. Next is **3d.4**, the checked
+eigenvalue wrapper. Complete Elkies/Atkin/controller arithmetic and final
+parameter/asymptotic bounds remain open: five coarse mathematical gates.
 
 ## The source program
 
@@ -105,9 +106,10 @@ the actual curve trace
 Curve nonsingularity, the compatible component/original-kernel root and
 prepared coordinate meanings are explicit domains of these mathematical
 statements. The preceding preparation and membership proofs supply their
-respective facts. Deriving every recursive child's domain from its
-original parent, composing the complete recursive call tree and enforcing
-the whole wrapper's order remain the following gates. Membership is
+respective facts. The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md)
+now derives every child domain, prices the complete call tree and proves
+original-point coverage to an accepted leaf. The whole wrapper's source
+order remains the next gate. Membership is
 executed after a returned signed scan; its success is used for meaning,
 never to discount scan work.
 

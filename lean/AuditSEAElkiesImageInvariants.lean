@@ -1,0 +1,10 @@
+import SEAElkiesImageInvariants
+
+#print axioms Cryptopals.SEAElkiesImageInvariants.seed_reduced
+#print axioms Cryptopals.SEAElkiesImageInvariants.image_reduced
+#print axioms Cryptopals.SEAElkiesImageInvariants.frame_reduced
+#print axioms Cryptopals.SEAElkiesImageInvariants.pair_power_constant
+#print axioms Cryptopals.SEAElkiesImageInvariants.ordinate_constant
+#print axioms Cryptopals.SEAElkiesImageInvariants.seed_constant
+#print axioms Cryptopals.SEAElkiesImageInvariants.image_constant
+#print axioms Cryptopals.SEAElkiesImageInvariants.frame_constant

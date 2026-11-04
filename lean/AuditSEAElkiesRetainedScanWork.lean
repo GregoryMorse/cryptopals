@@ -1,0 +1,5 @@
+import SEAElkiesRetainedScanWork
+
+#print axioms Cryptopals.SEAElkiesRetainedScanWork.result_erasure
+#print axioms Cryptopals.SEAElkiesRetainedScanWork.returned_range
+#print axioms Cryptopals.SEAElkiesRetainedScanWork.complete

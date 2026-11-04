@@ -1,0 +1,7 @@
+import SEAElkiesRetryGeometry
+
+#print axioms Cryptopals.SEAElkiesRetryGeometry.branched_cubic
+#print axioms Cryptopals.SEAElkiesRetryGeometry.branched_valid
+#print axioms Cryptopals.SEAElkiesRetryGeometry.branched_covers
+#print axioms Cryptopals.SEAElkiesRetryGeometry.returned_branched_iff
+#print axioms Cryptopals.SEAElkiesRetryGeometry.returned_geometric_leaf

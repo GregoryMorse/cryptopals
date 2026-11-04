@@ -1,5 +1,29 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+## Eager recursive split source checkpoint — 2026-11-04
+
+**A6d.2e.3d.3 is source-closed in 76 endpoints across twelve modules, all
+source and exact-name axiom checks at 2048 MiB**, with standard axioms only.
+See the [proof map](SEA_ELKIES_EAGER_RETRY_WORK.md) and self-contained receipt.
+
+Actual retained child scans derive reduced/signed failed-coordinate domains
+for the manual split dispatcher. Both constructors and all abandoned
+parent work are paid, with no child reconstruction on entry. Every created
+child is visited even after a failed/disagreeing left result; both results,
+including None, are collected before agreement. Derived ranks, weights,
+degree/height/width/root bounds and original-kernel retention support the
+whole-tree theorem. A finite original-parameter cap discharges all node-price
+premises and covers both host policies and the reducer switch, giving at
+most 4d−1 visits for an unsigned degree-d root. Actual split validity and
+extension-field coverage derive an accepted source leaf for every compatible
+accepted parent point; no trajectory or leaf selector is supplied.
+
+All preceding source pins and the registered 8,691-endpoint audit remain
+current. Combined registration is pending. Next is **3d.4**, the checked
+eigenvalue wrapper, then the complete Elkies attempt. The five coarse math
+gates remain open. Scope is pure mathematics; delegated files are preserved.
+Earlier entries below are historical.
+
 ## Complete half-scan source checkpoint — 2026-11-04
 
 **A6d.2e.3d.2d is source-closed in 49 endpoints across eleven modules.**

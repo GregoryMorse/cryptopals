@@ -1,0 +1,13 @@
+import SEAElkiesEagerRetryWork
+
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.finished_law
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.branched_law
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.answer_equation
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.complete_cost
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.created_bound
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.all_children_visited
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.visited_bound
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.splits_bound
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.degrees_bound
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.returned_bound
+#print axioms Cryptopals.SEAElkiesEagerRetryWork.uniform_complete_cost

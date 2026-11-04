@@ -11,8 +11,9 @@ remains **8,691 endpoints**.
 
 The [complete half scan](SEA_ELKIES_HALF_SCAN_WORK.md) is now separately
 source-closed in 49 endpoints, including full fresh-entry costs and signed
-eigenvalue/actual-trace meaning. Next is **3d.3**, eager recursive splits,
-followed by the checked wrapper and complete Elkies/SEA costs.
+eigenvalue/actual-trace meaning. The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md)
+is now source-closed in 76 endpoints at 2 GiB. Next is **3d.4**, the checked
+wrapper, followed by complete Elkies/SEA costs.
 
 ## Executed source order
 

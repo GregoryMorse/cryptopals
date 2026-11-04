@@ -9,10 +9,12 @@ preceding names and axiom sets are preserved. The [complete source receipt](benc
 pins the sources, permanent audits, compiler results, every name/axiom set
 and the verified aggregate-query hash. Combined registration is pending.
 
-The registered combined audit remains **8,691 endpoints**. Recursive
-splits, the checked wrapper and complete Elkies/SEA costs remain open. The [complete homogeneous-kernel program](SEA_ELKIES_HOMOGENEOUS_WORK.md)
+The registered combined audit remains **8,691 endpoints**. The checked
+wrapper and complete Elkies/SEA costs remain open. The [complete homogeneous-kernel program](SEA_ELKIES_HOMOGENEOUS_WORK.md)
 is now separately source-closed in 40 audited endpoints at 2 GiB. Next is
-**3d.3**, eager recursive splits, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
+**3d.4**, the checked eigenvalue wrapper, in the [ordered mathematics queue](PURE_MATH_NEXT.md).
+The [eager recursive split package](SEA_ELKIES_EAGER_RETRY_WORK.md) is now
+source-closed in 76 endpoints at 2 GiB.
 The [complete half scan](SEA_ELKIES_HALF_SCAN_WORK.md) and whole fresh-entry
 cost composition are now separately source-closed in 49 endpoints.
 The [complete signed row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now separately
@@ -113,8 +115,9 @@ coefficient/counter bounds and proves the complete arithmetic and field
 meaning, with separate finite and zero-Z cases. The [complete signed
 row](SEA_ELKIES_SIGNED_ROW_WORK.md) is now source-closed in 40 endpoints.
 The [complete half scan](SEA_ELKIES_HALF_SCAN_WORK.md) is now also
-source-closed in 49 endpoints. Next finish **3d.3**, eager recursive splits,
-then the checked wrapper and complete Elkies attempt.
+source-closed in 49 endpoints. Eager recursive splits are now [source-closed
+in 76 endpoints](SEA_ELKIES_EAGER_RETRY_WORK.md) at 2 GiB. Next finish
+**3d.4**, the checked wrapper, then the complete Elkies attempt.
 
 The five coarse mathematical gates remain Elkies, Atkin, the SEA
 controller/fallback, auxiliary-prime bounds and final complexity

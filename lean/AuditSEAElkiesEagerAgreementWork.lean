@@ -1,0 +1,10 @@
+import SEAElkiesEagerAgreementWork
+
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.agreement
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.selected_iff
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.both_collected
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.distinct_count
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.answer_bits
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.comparison_fee
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.both_fees_bound
+#print axioms Cryptopals.SEAElkiesEagerAgreementWork.finish_fee

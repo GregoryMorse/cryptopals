@@ -43,8 +43,9 @@ endpoints, at 2 GiB. The complete signed row is also source-closed in 40
 endpoints. The complete half scan and fresh-entry cost composition are now
 source-closed in 49 endpoints (nine source/control/preparation modules at
 2 GiB, two geometry bridges at a measured 3 GiB exception). Batch their
-combined registration. Next is **3d.3**, eager recursive component splits;
-parent validation remains open.
+combined registration. Eager recursive splits are now source-closed in
+76 endpoints across twelve modules, all at 2 GiB. Next is **3d.4**, the
+checked eigenvalue wrapper; parent validation remains open.
 
 The first package has these smaller, ordered exits. Each is deterministic
 algebra or arithmetic complexity; none requires protocol execution.
@@ -59,7 +60,8 @@ algebra or arithmetic complexity; none requires protocol execution.
 
 After 3d.1e, one-image preparation 3d.2a and the homogeneous program
 3d.2b, the complete signed row 3d.2c and full half scan 3d.2d are
-now source-closed. Continue with recursive splits and the wrapper below.
+now source-closed. The recursive split package 3d.3 is also source-closed
+in 76 endpoints at 2 GiB. Continue with the checked wrapper below.
 The wrapper runs membership **after** a returned eigenvalue. The parent
 calls the separate Vélu helper **before** that wrapper; these are distinct
 executions and must each be charged.
@@ -98,7 +100,7 @@ outside this queue.
 | --- | --- | --- |
 | 3d.1 | Validation primitives and target check | The Newton/Vélu helper and parent tuple comparison are published. Derivative/cubic preparation and ordered gcd screens are published closed. Both independent Bezout certificates are published closed in 50 endpoints. Fresh division-polynomial membership is source-closed in 26 endpoints. The signed scan is source-closed separately; batch their combined registration before publishing the complete wrapper. Derive budgets from original degree and field/input heights; include rejected shapes, inverses and comparisons. The parent attempt calls Velu separately before the checked eigenvalue helper. |
 | 3d.2 | Frobenius and signed scalar scan | Source-closed in its preparation, kernel, row and complete-scan packages; combined registration pending. These proved source schedules price Python's separate polynomial powers/projection and C#'s two quotient-element powers, then every homogenized kernel check, both sign comparisons, match append and point advance. Derive exact signed eigenvalue/trace meaning from existing geometry. Include exceptional point/denominator cases and zero/multiple-match exits. |
-| 3d.3 | Recursive component splits | Both hosts eagerly evaluate every generated child before set/distinct agreement, including children after a failure or disagreement. Compose all children and abandoned parent work; derive degree/height envelopes from the original modulus without assuming a successful split trace. |
+| 3d.3 | Recursive component splits | Source-closed in 76 endpoints across twelve modules, all source/axiom checks at 2 GiB; combined registration pending. See [eager recursive splits](SEA_ELKIES_EAGER_RETRY_WORK.md). Actual retained child scans derive the split-error domain; every manual split and both constructors are paid. Both children are always visited, including after failure/disagreement. Strict ranks, conserved weights, original-kernel retention and descendant degree/height/width/root domains are derived. An original-parameter finite budget cap covers all branches and the reducer switch, with at most 4d-1 visits for an unsigned degree-d root. Original-component validity and extension-field coverage lead to an actual accepted leaf. |
 | 3d.4 | Checked eigenvalue wrapper | Compose the actual order: auxiliary/curve guards → exact shape/monic checks → derivative/cubic gcds → both independent Bezout certificates → signed recursion → division-polynomial membership only after a returned eigenvalue. The membership helper repeats auxiliary validation; pay it again. Derive all intermediate domains and every short-circuit cost. This closes parent 3d. |
 | 3e | Complete Elkies attempt | Compose the actual root/target/kernel schedule, separate Velu equality check, checked eigenvalue helper, final inverse modulo ell and trace return. Price all three eager target normalizations before the tuple comparison, every attempted route and discarded candidate. Derive the final original-input budget and returned trace meaning. Only this closes coarse gate 1. |
 

@@ -1,0 +1,5 @@
+import SEAElkiesScanPayload
+
+#print axioms Cryptopals.SEAElkiesScanPayload.failed_query
+#print axioms Cryptopals.SEAElkiesScanPayload.failed_reduced
+#print axioms Cryptopals.SEAElkiesScanPayload.failed_constant
