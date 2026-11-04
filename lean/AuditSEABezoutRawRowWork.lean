@@ -1,0 +1,5 @@
+import SEABezoutRawRowWork
+
+#print axioms Cryptopals.SEABezoutRawRowWork.operations_bounded
+#print axioms Cryptopals.SEABezoutRawRowWork.operation_cost_bound
+#print axioms Cryptopals.SEABezoutRawRowWork.row_cost_bound

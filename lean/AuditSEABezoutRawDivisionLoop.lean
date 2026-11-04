@@ -1,0 +1,5 @@
+import SEABezoutRawDivisionLoop
+
+#print axioms Cryptopals.SEABezoutRawDivisionLoop.reached_cost_bound
+#print axioms Cryptopals.SEABezoutRawDivisionLoop.complete_cost
+#print axioms Cryptopals.SEABezoutRawDivisionLoop.per_row_mono

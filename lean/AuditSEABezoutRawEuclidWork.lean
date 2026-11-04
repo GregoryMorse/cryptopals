@@ -1,0 +1,6 @@
+import SEABezoutRawEuclidWork
+
+#print axioms Cryptopals.SEABezoutRawEuclidWork.stage_cost_bound
+#print axioms Cryptopals.SEABezoutRawEuclidWork.complete_cost
+#print axioms Cryptopals.SEABezoutRawEuclidWork.final_coefficient_canonical
+#print axioms Cryptopals.SEABezoutRawEuclidWork.complete_initial_cost

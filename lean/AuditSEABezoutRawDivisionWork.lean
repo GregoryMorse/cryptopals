@@ -1,0 +1,6 @@
+import SEABezoutRawDivisionWork
+
+#print axioms Cryptopals.SEABezoutRawDivisionWork.manual_route
+#print axioms Cryptopals.SEABezoutRawDivisionWork.complete_cost
+#print axioms Cryptopals.SEABezoutRawDivisionWork.returned_remainder_canonical
+#print axioms Cryptopals.SEABezoutRawDivisionWork.returned_remainder_short

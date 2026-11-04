@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "sourceCheckpointOnly": true,
+  "registeredInCombinedAudit": false,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theorems": 14,
+  "modules": [
+    "SEABezoutRawRowWork",
+    "SEABezoutRawDivisionLoop",
+    "SEABezoutRawDivisionWork",
+    "SEABezoutRawEuclidWork"
+  ],
+  "moduleTheorems": {
+    "SEABezoutRawRowWork": 3,
+    "SEABezoutRawDivisionLoop": 3,
+    "SEABezoutRawDivisionWork": 4,
+    "SEABezoutRawEuclidWork": 4
+  },
+  "theoremNames": [
+    "Cryptopals.SEABezoutRawRowWork.operations_bounded",
+    "Cryptopals.SEABezoutRawRowWork.operation_cost_bound",
+    "Cryptopals.SEABezoutRawRowWork.row_cost_bound",
+    "Cryptopals.SEABezoutRawDivisionLoop.reached_cost_bound",
+    "Cryptopals.SEABezoutRawDivisionLoop.complete_cost",
+    "Cryptopals.SEABezoutRawDivisionLoop.per_row_mono",
+    "Cryptopals.SEABezoutRawDivisionWork.manual_route",
+    "Cryptopals.SEABezoutRawDivisionWork.complete_cost",
+    "Cryptopals.SEABezoutRawDivisionWork.returned_remainder_canonical",
+    "Cryptopals.SEABezoutRawDivisionWork.returned_remainder_short",
+    "Cryptopals.SEABezoutRawEuclidWork.stage_cost_bound",
+    "Cryptopals.SEABezoutRawEuclidWork.complete_cost",
+    "Cryptopals.SEABezoutRawEuclidWork.final_coefficient_canonical",
+    "Cryptopals.SEABezoutRawEuclidWork.complete_initial_cost"
+  ],
+  "memoryCapMiB": 2048,
+  "directCompilation": {
+    "SEABezoutRawRowWork": {
+      "module": "SEABezoutRawRowWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 38.519,
+      "sourceSha256": "cca3090d1b4bd0b50dd81c1884b1b02499befff5a908fdf3b2756f282afe10e2",
+      "diagnosticLines": 0
+    },
+    "SEABezoutRawDivisionLoop": {
+      "module": "SEABezoutRawDivisionLoop",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.292,
+      "sourceSha256": "9c635c4b1a17cca4d384481c47462eebfd01c4c725902d7dd38d921bb6124be5",
+      "diagnosticLines": 0
+    },
+    "SEABezoutRawDivisionWork": {
+      "module": "SEABezoutRawDivisionWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 40.956,
+      "sourceSha256": "962853430ae0e3f482a230e67253d8c08e7010a6787cf4f7774b7baec8f6acf9",
+      "diagnosticLines": 0
+    },
+    "SEABezoutRawEuclidWork": {
+      "module": "SEABezoutRawEuclidWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 17.418,
+      "sourceSha256": "b4ee24b5241a3e6807cb9b45929c78e58fc2c7b3c44a97a68b6a0b1cb895a6ab",
+      "diagnosticLines": 0
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.SEABezoutRawRowWork.operations_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawRowWork.operation_cost_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawRowWork.row_cost_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionLoop.reached_cost_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionLoop.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionLoop.per_row_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionWork.manual_route": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionWork.returned_remainder_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawDivisionWork.returned_remainder_short": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawEuclidWork.stage_cost_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawEuclidWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawEuclidWork.final_coefficient_canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SEABezoutRawEuclidWork.complete_initial_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sourceSha256": {
+    "lean/SEABezoutRawRowWork.lean": "cca3090d1b4bd0b50dd81c1884b1b02499befff5a908fdf3b2756f282afe10e2",
+    "lean/AuditSEABezoutRawRowWork.lean": "155a5ec706f76820a51ca358cad8ba916ce1d082316aae9c312951a6abe01625",
+    "lean/SEABezoutRawDivisionLoop.lean": "9c635c4b1a17cca4d384481c47462eebfd01c4c725902d7dd38d921bb6124be5",
+    "lean/AuditSEABezoutRawDivisionLoop.lean": "5859798df0560144d804cd8961d9a30cf1cbc5a53712cc1b25f0e40828a1f24e",
+    "lean/SEABezoutRawDivisionWork.lean": "962853430ae0e3f482a230e67253d8c08e7010a6787cf4f7774b7baec8f6acf9",
+    "lean/AuditSEABezoutRawDivisionWork.lean": "c0ed4497fb6a28a09165c0e7abe899c3568904c0d546c3cd748fe15ad66f44ab",
+    "lean/SEABezoutRawEuclidWork.lean": "b4ee24b5241a3e6807cb9b45929c78e58fc2c7b3c44a97a68b6a0b1cb895a6ab",
+    "lean/AuditSEABezoutRawEuclidWork.lean": "591297c119ed4625b25c03fec0c76b17324da321f8c224ace985831940c119eb"
+  },
+  "exactNameAxiomQuery": {
+    "module": "AuditSEABezoutRawCheckpoint",
+    "exitCode": 0,
+    "sourceStableDuringCompilation": true,
+    "memoryCapMiB": 2048,
+    "seconds": 110.2,
+    "sourceSha256": "fa0b93a2a6b483ec4e89f106aafba618274d8b13d3300c89a050422d5eefe376",
+    "diagnosticLines": 20
+  },
+  "queryLogSha256": "ad11a9da79876f80592e3cb49a93e770d3d0b7f30ca87fc1c5f6a850fe8a575c",
+  "aggregateQueryRemovedAfterCheck": true,
+  "rawDivisorRowAndDivisionCostProved": true,
+  "rawInitialExtendedEuclidCostProved": true,
+  "canonicalOriginalModulusAssumed": false,
+  "derivedOriginalInputEntryBudget": true,
+  "canonicalExtendedCoefficientsProved": true,
+  "sourceDivisionValueAndShapeReused": true,
+  "fullInverseFinishClosed": false,
+  "independentExternalBezoutChecksClosed": false,
+  "parentValidationPackageClosed": false,
+  "fullElkiesCostClosed": false,
+  "fullSEACostClosed": false,
+  "nextPureMathSubgate": "A6d.2e.3d.1d compose bounded inverse finishing/internal checks and both separate external schoolbook certificates",
+  "scope": "Raw signed divisor-cell arithmetic bounds on the actual generated update trace, full reached/dynamic division-loop and monic-wrapper bounds including manual inverse one, canonical/short remainder meaning, full extended-Euclid coefficient-update work with a raw original left modulus, canonical final extended coefficients, and an original-input entry budget without a supplied potential or intermediate envelope. Does not assume canonical original kernel interiors or value length below modulus degree. Full inverse finishing/internal certificates and both independent external Bezout checks remain open. Mathematical algorithm models, no literal AST/compiler/library, allocator, wall-clock or native replay claim."
+}
