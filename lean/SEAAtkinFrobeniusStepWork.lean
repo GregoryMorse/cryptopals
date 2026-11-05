@@ -23,7 +23,8 @@ theorem read_cost (index count cap : Nat) (hi : index≤cap) (hc : count≤cap) 
 
 theorem last_bound (p width : Nat) (state : Runtime) (safe : BoundedRuntime p width state) :
     Bounded p.size width state.powers.getLast! := by
-  have nonempty : state.powers≠[] := by intro empty; simp only [empty,List.length_nil] at safe; omega
+  have positive := safe.1
+  have nonempty : state.powers≠[] := by intro empty; simp only [empty,List.length_nil] at positive; omega
   have member := List.getLast_mem nonempty
   have good := safe.2.1 _ member
   simpa only [List.getLast!_eq_getLast?_getD,List.getLast?_eq_some_getLast nonempty,Option.getD_some] using good

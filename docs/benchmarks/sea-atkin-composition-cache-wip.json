@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-05T05:52:12.918325+00:00",
+  "recordedAtUtc": "2026-11-05T06:11:46.981647+00:00",
   "workInProgress": true,
   "pureMathematicsOnly": true,
   "sourceModules": [
@@ -9,16 +9,34 @@
     "SEAAtkinComposeMeaning",
     "SEAAtkinFrobeniusSeedWork",
     "SEAAtkinFrobeniusSeedMeaning",
-    "SEAAtkinFrobeniusStepWork"
+    "SEAAtkinFrobeniusStepWork",
+    "SEAAtkinFrobeniusStepBounds",
+    "SEAAtkinFrobeniusScanWork",
+    "SEAAtkinFrobeniusScanBounds",
+    "SEAAtkinFrobeniusCallsWork",
+    "SEAAtkinFrobeniusWork",
+    "SEAAtkinFrobeniusStepMeaning",
+    "SEAAtkinFrobeniusScanMeaning",
+    "SEAAtkinFrobeniusCallsMeaning",
+    "SEAAtkinFrobeniusMeaning"
   ],
   "sourceSha256": {
     "lean/SEAAtkinComposeCellWork.lean": "fa8340fe4a15703bfd0a9ae82ac514bd7c0521113fa2ea83df9ce33fc0c483f0",
     "lean/SEAAtkinComposeCellMeaning.lean": "361565f0ca3a91f76cc7e00099011511422c81f55e03a210622bb5887dbbc4e3",
     "lean/SEAAtkinComposeWork.lean": "51b43503627077d476238bcfa2ea05e2efa2abb43d0551fdb2609213fbdf822d",
     "lean/SEAAtkinComposeMeaning.lean": "023da3a6d298921e10492d62faf34066718f8adb5a9c0b9437ccea77b25029e2",
-    "lean/SEAAtkinFrobeniusSeedWork.lean": "676e3dd082d433aeaf027418789b24bf00c2718d3982bed663747646b6962ff7",
-    "lean/SEAAtkinFrobeniusSeedMeaning.lean": "4dc538028cd01cfc287cd8064004dd61886056660beb24ca7ba568b7f8edbeee",
-    "lean/SEAAtkinFrobeniusStepWork.lean": "c4dc3f364b767b2ae61ba9f64b0efc7d22919c64b3613c84e3e1e247833cc7e7"
+    "lean/SEAAtkinFrobeniusSeedWork.lean": "e331aa77a37fcbe7393fc786d00039f0481ee05ee8c6d36b4d5c0a297357b0e3",
+    "lean/SEAAtkinFrobeniusSeedMeaning.lean": "154051ff714dc6f58f90914a7e93d2250f531a4a45534f53616dba4b3e552354",
+    "lean/SEAAtkinFrobeniusStepWork.lean": "6a5a063973aee586600682ad4bd3155188d7b6ef7c292bf2a027e8843c6b14a5",
+    "lean/SEAAtkinFrobeniusStepBounds.lean": "d42181a4d6af4411e97b8678083719df8591960cae9cca3aebdec972de3b5dd4",
+    "lean/SEAAtkinFrobeniusScanWork.lean": "379c29c008071216c2943ba97ce042a35e609fa1b88079b2945262951fdb7812",
+    "lean/SEAAtkinFrobeniusScanBounds.lean": "44211e71e0a1490c797fc9852bc3abdd82062c421e0620802838277eab9f130d",
+    "lean/SEAAtkinFrobeniusCallsWork.lean": "84c154be521bd0c94595e3fe06059f77215ca9998e0299080058589194163bc3",
+    "lean/SEAAtkinFrobeniusWork.lean": "64faa8174734cd610f92ae37cfd5b3bcec94cbb58d99214ffd5414f257a2a0d4",
+    "lean/SEAAtkinFrobeniusStepMeaning.lean": "5d7767aad0f8ec0c51ecb21d70403d7b79abcdd1f5cfc86f65af488f7f0c957f",
+    "lean/SEAAtkinFrobeniusScanMeaning.lean": "7dbc2cb2d68bb5dd59a5fbed48c9ae92cf6e6ce1bccd18175de1963e38b76398",
+    "lean/SEAAtkinFrobeniusCallsMeaning.lean": "8b1d562ca3aaff2bbf0e058712417370c45bd527149318261b25ab7e8855a768",
+    "lean/SEAAtkinFrobeniusMeaning.lean": "f2ab597b3cbb02613873f56176f66e11044e6a2c9a2e4b46c3b40b2b0c635d56"
   },
   "directSourceChecksPassed": {
     "SEAAtkinComposeCellWork": {
@@ -38,23 +56,111 @@
       "seconds": 76.795,
       "sourceSha256": "361565f0ca3a91f76cc7e00099011511422c81f55e03a210622bb5887dbbc4e3",
       "diagnosticLines": 0
+    },
+    "SEAAtkinComposeWork": {
+      "module": "SEAAtkinComposeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 146.72,
+      "sourceSha256": "51b43503627077d476238bcfa2ea05e2efa2abb43d0551fdb2609213fbdf822d",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinComposeMeaning": {
+      "module": "SEAAtkinComposeMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.128,
+      "sourceSha256": "023da3a6d298921e10492d62faf34066718f8adb5a9c0b9437ccea77b25029e2",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusSeedWork": {
+      "module": "SEAAtkinFrobeniusSeedWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 51.477,
+      "sourceSha256": "e331aa77a37fcbe7393fc786d00039f0481ee05ee8c6d36b4d5c0a297357b0e3",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusSeedMeaning": {
+      "module": "SEAAtkinFrobeniusSeedMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 27.738,
+      "sourceSha256": "154051ff714dc6f58f90914a7e93d2250f531a4a45534f53616dba4b3e552354",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusStepWork": {
+      "module": "SEAAtkinFrobeniusStepWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 29.048,
+      "sourceSha256": "6a5a063973aee586600682ad4bd3155188d7b6ef7c292bf2a027e8843c6b14a5",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusStepBounds": {
+      "module": "SEAAtkinFrobeniusStepBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 75.154,
+      "sourceSha256": "d42181a4d6af4411e97b8678083719df8591960cae9cca3aebdec972de3b5dd4",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusScanWork": {
+      "module": "SEAAtkinFrobeniusScanWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 27.806,
+      "sourceSha256": "379c29c008071216c2943ba97ce042a35e609fa1b88079b2945262951fdb7812",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusScanBounds": {
+      "module": "SEAAtkinFrobeniusScanBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 29.574,
+      "sourceSha256": "44211e71e0a1490c797fc9852bc3abdd82062c421e0620802838277eab9f130d",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusCallsWork": {
+      "module": "SEAAtkinFrobeniusCallsWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 28.733,
+      "sourceSha256": "84c154be521bd0c94595e3fe06059f77215ca9998e0299080058589194163bc3",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinFrobeniusWork": {
+      "module": "SEAAtkinFrobeniusWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 30.586,
+      "sourceSha256": "64faa8174734cd610f92ae37cfd5b3bcec94cbb58d99214ffd5414f257a2a0d4",
+      "diagnosticLines": 0
     }
   },
   "remainingSourceChecksPending": [
-    "SEAAtkinComposeWork",
-    "SEAAtkinComposeMeaning",
-    "SEAAtkinFrobeniusSeedWork",
-    "SEAAtkinFrobeniusSeedMeaning",
-    "SEAAtkinFrobeniusStepWork"
+    "SEAAtkinFrobeniusStepMeaning",
+    "SEAAtkinFrobeniusScanMeaning",
+    "SEAAtkinFrobeniusCallsMeaning",
+    "SEAAtkinFrobeniusMeaning"
   ],
   "remainingDraftWork": [
-    "Complete bit-step safe/cost closure",
-    "Actual integer bit scan and exact retained-cache counts",
-    "Multiple consecutive calls with global extension potential",
-    "Whole original-input cache cost and Frobenius root meaning"
+    "Finish current whole-cache and semantic source checks",
+    "Run exact-name standard-axiom audit",
+    "Publish source receipt and precise next equal-factor-degree gap"
   ],
   "exactAxiomAuditPending": true,
   "completeCompositionCacheClaim": false,
   "completeAtkinClaim": false,
-  "scope": "Save source-accurate C# normalized Mul/Add/Div and Python double-reduction Horner composition, fresh computed quotient seed and actual unconditional cache extension while source checks and remaining scan/call proofs continue. This WIP receipt is not a passed subgate."
+  "scope": "Save complete actual Horner, fresh seed, integer scan and consecutive retained-cache cost/meaning drafts before final source and axiom checks. WIP only; not a passed subgate."
 }

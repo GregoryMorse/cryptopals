@@ -14,7 +14,7 @@ open SchoofIntBridge SchoofCanonicalCoefficients SchoofSignedProductWork SchoofM
 structure Input (p : Nat) where
   initial : List Int
   canonical : Canonical p initial
-  large : 2≤initial.length
+  large : 2 ≤ initial.length
 
 structure Runtime where
   powers : List (List Int)

@@ -1,5 +1,6 @@
 import SEAAtkinFrobeniusSeedWork
 import SEAAtkinMutableCache
+import SEAAtkinFiberInput
 
 set_option autoImplicit false
 set_option Elab.async false
@@ -45,7 +46,7 @@ theorem power_source (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (initial : Lis
     exponent [1] x cache correct
   exact erased.trans (source_loop p initial exponent [1] x)
 
-theorem prefix (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Input p) :
+theorem seed_prefix (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Input p) :
     (compute host p input).state.powers=SEAAtkinMutableCache.towerPrefix p input.initial 1 := by
   have correct := (SEAQuotientConstructionWork.cache_from_input host p input.initial.length input.initial (by have := input.large; omega)).2
   have source := power_source host p input.initial p _ input.canonical correct
@@ -55,6 +56,6 @@ theorem prefix (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Input p) :
 
 theorem host_powers_agree (p : Nat) [Fact (Nat.Prime p)] (input : Input p) :
     (compute false p input).state.powers=(compute true p input).state.powers := by
-  rw [prefix,prefix]
+  rw [seed_prefix,seed_prefix]
 
 end Cryptopals.SEAAtkinFrobeniusSeedMeaning
