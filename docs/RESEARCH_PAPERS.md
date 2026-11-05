@@ -7,6 +7,12 @@ R6-R11 and 30 unfinished packets remain in the authoritative
 [detailed mathematics plan](PURE_MATH_ROUNDS.md). It assigns every
 currently identified local mathematical gap to an ordered packet, final
 theorem contract, dependency and evidence artifact. The current
+revision gives every packet ordered proof steps and explicit acceptance
+criteria. R10.4 must reconcile every scoped paper, including Wang/Naito,
+against exact theorem contracts and errata; conditional distribution laws
+remain separately visible. The partial R6
+[candidate-helper packet](SEA_MATCHING_WORK.md) does not close matching.
+The current
 [point/table proof map](SEA_POINT_TABLE_WORK.md) distinguishes passing
 components and the complete 95-name R5 exit.
 

@@ -3,6 +3,12 @@
 ## Current exit and next round - 2026-11-05
 
 **R0-R5 are source-closed. Next is R6: complete matching and scan budgets.**
+The current R6 helper packet supplies 15 source-checked endpoints for
+manual candidate sets and literal restriction checks; it does not close
+R6 or any complete packet. See [the matching proof map](SEA_MATCHING_WORK.md).
+The detailed plan now gives each of the 30 remaining packets its ordered
+proof work and explicit acceptance test, with six full-round exits.
+
 R5 passes in **95 exact-name endpoints across sixteen modules**, all at
 2048 MiB with zero source diagnostics. The fresh standard-axiom query
 and 1,409 unchanged prerequisite pins pass. See the

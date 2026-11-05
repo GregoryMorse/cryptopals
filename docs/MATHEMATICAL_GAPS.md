@@ -12,7 +12,10 @@ successful transcript. See the [proof map](SEA_POINT_TABLE_WORK.md) and
 [receipt](benchmarks/sea-point-table-source-checkpoint.json).
 
 Follow the [six remaining rounds R6-R11](PURE_MATH_ROUNDS.md), with
-30 unfinished packets. Three coarse source gates plus fresh combined
+30 unfinished packets, now each with ordered proof work and an explicit
+acceptance test. The 15-endpoint [R6 helper packet](SEA_MATCHING_WORK.md)
+is checked intermediate progress, not a completed matching packet or round.
+Three coarse source gates plus fresh combined
 publication remain. The combined baseline stays 8,691; whole SEA/1-66
 closure is pending. Older checkpoint notices are historical; delegated
 protocol/recovery/distribution files remain preserved.

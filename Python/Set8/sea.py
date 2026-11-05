@@ -33,6 +33,7 @@ from .sea_atkin import atkin_restriction
 from .sea_elkies import elkies_trace_residue
 from .sea_ordering import order_restrictions
 from .sea_buckets import PointBuckets
+from .sea_candidates import CandidateSet, accept_restrictions
 
 
 @dataclass(frozen=True)
@@ -167,7 +168,7 @@ def _two_list_matches(
     *,
     manual_ordering: bool = False,
     manual_tables: bool = False,
-) -> tuple[set[int] | None, int]:
+) -> tuple[CandidateSet | None, int]:
     """All matching signed CRT lifts in [-bound,bound], or no bounded attempt.
 
     Returning None after a budget limit discards the incomplete match set.
@@ -199,7 +200,7 @@ def _two_list_matches(
         image = curve.add(q, curve.negate(curve.scale(g1, r)))
         buckets.append(image, r)
         work += 1
-    matches = set()
+    matches = CandidateSet(manual=manual_tables)
     for right in r2:
         if work == budget:
             return None, work
@@ -211,9 +212,7 @@ def _two_list_matches(
             work += 1
             candidate = trace + modulus * (m2 * left + m1 * right)
             if -bound <= candidate <= bound:
-                if any(
-                    candidate % item.ell not in item.candidates for item in restrictions
-                ):
+                if not accept_restrictions(candidate, restrictions, manual=manual_tables):
                     raise ArithmeticError(
                         "signed CRT match violates its source restriction"
                     )
@@ -243,8 +242,9 @@ def count_points_sea(
     manual_ordering=True selects the proved manual stable ordering route.
     manual_group=True selects handwritten Euclidean inverses for all point
     additions and scalar multiplications; the default retains the reference.
-    manual_tables=True uses explicit full-point bucket scans beside the
-    reference hash table, preserving every colliding representative.
+    manual_tables=True uses explicit full-point bucket scans, stable
+    integer candidate deduplication and literal restriction comparisons
+    beside the efficient reference routes, preserving every collision.
 
     At most bitlength(p) x-coordinates are tried for matching points. The
     default two-list work budget is bitlength(p)^2. Exhausting either only
@@ -306,9 +306,9 @@ def count_points_sea(
             if len(matches) <= 1:
                 break
             tested = len(matches)
-            matches = {t for t in matches if curve.scale(point, field + 1 - t) is None}
+            matches.retain(lambda t: curve.scale(point, field + 1 - t) is None)
             work += tested
-        return next(iter(matches)) if len(matches) == 1 else None
+        return matches.single() if len(matches) == 1 else None
 
     def finish(trace):
         if abs(trace) > 2 * root + 1:

@@ -6,6 +6,9 @@ R0-R5 are source-closed. **R6 is next.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for the entire remaining local
 mathematical work: six ordered rounds R6-R11, with 30 unfinished packets,
 explicit theorem contracts, dependencies and final evidence artifacts.
+Every packet now has its ordered proof work and acceptance test. The
+15-endpoint R6 [candidate-helper checkpoint](SEA_MATCHING_WORK.md) is
+partial progress; it closes neither R6 nor a complete matching packet.
 CRT/signed and point/table preparation are closed. Finish matching and
 controller composition, then actual selector/size bounds, supported asymptotics/paper reconciliation
 and fresh combined publication. See the

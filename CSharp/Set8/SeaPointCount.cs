@@ -91,7 +91,7 @@ internal static class SeaPointCount
     private static (bool Infinity, BigInteger X, BigInteger Y) PointKey(EcPoint? point) =>
         point is null ? (true, 0, 0) : (false, point.Value.X, point.Value.Y);
 
-    private static (HashSet<BigInteger>? Matches, long Work) TwoListMatches(
+    internal static (SeaCandidateSet? Matches, long Work) TwoListMatches(
         WeierstrassCurve curve, EcPoint point, BigInteger trace, BigInteger modulus,
         List<SeaPrimeObservation> restrictions, BigInteger bound, int budget, bool manualOrdering = false,
         bool manualTables = false)
@@ -132,7 +132,7 @@ internal static class SeaPointCount
             buckets.Add(key, r);
             ++work;
         }
-        var matches = new HashSet<BigInteger>();
+        var matches = new SeaCandidateSet(manualTables);
         foreach (BigInteger right in r2)
         {
             if (work == budget) return (null, work);
@@ -144,7 +144,7 @@ internal static class SeaPointCount
                 ++work;
                 BigInteger candidate = trace + modulus * (m2 * left + m1 * right);
                 if (candidate < -bound || candidate > bound) continue;
-                if (restrictions.Any(item => !item.Candidates.Contains((int)NumberTheory.Mod(candidate, item.Ell))))
+                if (!SeaCandidateChecks.Accept(candidate, restrictions, manualTables))
                     throw new ArithmeticException("Signed CRT match violates its source restriction.");
                 matches.Add(candidate);
             }
