@@ -1,0 +1,12 @@
+import SEAAtkinParentRelationDomain
+
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.integer_admissible
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.admissible_iff
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.body_returned_admissible
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.returned_admissible
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.compute_returns
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.returned_exact
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.rejected
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.row_count
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.coefficient_bounds
+#print axioms Cryptopals.SEAAtkinParentRelationDomain.leading_row

@@ -1,0 +1,7 @@
+import SEAAtkinParentPreludeMeaning
+
+#print axioms Cryptopals.SEAAtkinParentPreludeMeaning.returned_field
+#print axioms Cryptopals.SEAAtkinParentPreludeMeaning.returned_domain
+#print axioms Cryptopals.SEAAtkinParentPreludeMeaning.returned_bits
+#print axioms Cryptopals.SEAAtkinParentPreludeMeaning.returned_elliptic
+#print axioms Cryptopals.SEAAtkinParentPreludeMeaning.returned_coefficients_nonzero

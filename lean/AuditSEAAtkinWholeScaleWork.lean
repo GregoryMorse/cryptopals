@@ -1,0 +1,8 @@
+import SEAAtkinWholeScaleWork
+
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.denominator_bits
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.complete_cost
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.returned_inverse
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.returned_canonical
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.returned_field
+#print axioms Cryptopals.SEAAtkinWholeScaleWork.nonzero_succeeds

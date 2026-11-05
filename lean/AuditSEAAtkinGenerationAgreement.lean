@@ -1,0 +1,8 @@
+import SEAAtkinGenerationAgreement
+
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.relation_ext
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.integer_rows
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.relation_agreement
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.expected_agreement
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.rejection
+#print axioms Cryptopals.SEAAtkinGenerationAgreement.generated_agreement

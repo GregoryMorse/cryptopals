@@ -1,0 +1,6 @@
+import SEAAtkinWholeInitial
+
+#print axioms Cryptopals.SEAAtkinWholeInitial.constant_decodes
+#print axioms Cryptopals.SEAAtkinWholeInitial.x_decodes
+#print axioms Cryptopals.SEAAtkinWholeInitial.scaled_a_field
+#print axioms Cryptopals.SEAAtkinWholeInitial.scaled_b_field

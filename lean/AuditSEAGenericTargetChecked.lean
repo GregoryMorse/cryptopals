@@ -1,0 +1,5 @@
+import SEAGenericTargetChecked
+
+#print axioms Cryptopals.SEAGenericTargetChecked.initial_checked
+#print axioms Cryptopals.SEAGenericTargetChecked.returned_checked
+#print axioms Cryptopals.SEAGenericTargetChecked.returned_branch_checked

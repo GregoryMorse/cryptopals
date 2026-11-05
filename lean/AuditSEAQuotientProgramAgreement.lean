@@ -1,0 +1,7 @@
+import SEAQuotientProgramAgreement
+
+#print axioms Cryptopals.SEAQuotientProgramAgreement.option_subtype_injective
+#print axioms Cryptopals.SEAQuotientProgramAgreement.sealed_agreement
+#print axioms Cryptopals.SEAQuotientProgramAgreement.execute_agreement
+#print axioms Cryptopals.SEAQuotientProgramAgreement.arithmetic_agreement
+#print axioms Cryptopals.SEAQuotientProgramAgreement.target_agreement

@@ -1,5 +1,21 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+## Complete Atkin parent source checkpoint - 2026-11-05
+
+Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155
+exact-name standard-axiom endpoints across 38 modules. Original-input
+all-outcome cost, executed whole-fiber unit/norm domain, original-curve
+trace retention, complete signed candidates and literal host/route output
+agreement pass. See [the proof map](SEA_ATKIN_PARENT_WORK.md) and
+[receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
+
+**Next: R3, actual observation collection and controller entry.** Follow
+the [nine remaining rounds R3-R11](PURE_MATH_ROUNDS.md). Three coarse
+mathematical source gates plus combined publication remain. The published
+combined baseline stays 8,691; complete SEA/whole-challenge closure is
+still pending. Older checkpoint notices below are historical. Delegated
+protocol/distribution sources were preserved.
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74

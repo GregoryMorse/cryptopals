@@ -1,0 +1,5 @@
+import SEAQuotientHostValues
+
+#print axioms Cryptopals.SEAQuotientHostValues.add_agreement
+#print axioms Cryptopals.SEAQuotientHostValues.sub_agreement
+#print axioms Cryptopals.SEAQuotientHostValues.division_agreement

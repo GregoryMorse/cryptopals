@@ -1,0 +1,5 @@
+import SEAProgramCheckedSemantics
+
+#print axioms Cryptopals.SEAProgramCheckedSemantics.instruction_checked
+#print axioms Cryptopals.SEAProgramCheckedSemantics.run_checked
+#print axioms Cryptopals.SEAProgramCheckedSemantics.finish_checked

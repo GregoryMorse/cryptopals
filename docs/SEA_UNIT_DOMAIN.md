@@ -66,3 +66,16 @@ This closes the guarded fast Atkin acceptance domain and return gate.
 Exceptional finite-field Elkies target identities and the complete
 counting-controller/cache/matching/CRT theorem remain separate obligations
 in [the queue](REMAINING_GAPS.md).
+
+## Complete executed parent source handoff
+
+The [R2 source checkpoint](SEA_ATKIN_PARENT_WORK.md) now derives the
+checked branch witness from the actual two constant embeddings, literal X
+and 122-instruction quotient interpreter. It proves the generated stored
+relation equals the integral/localized norm polynomial, identifies the
+actual second specialization's modulus with the universal fiber, and
+transfers executed success to the norm domain above. The original-input
+parent price and accepted-return theorem include this independently
+executed guard; a checked witness is not a public premise. All 155 new
+endpoints pass exact-name standard-axiom checks. Controller cost and
+combined publication remain separate.

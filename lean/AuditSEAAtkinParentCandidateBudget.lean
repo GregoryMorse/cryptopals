@@ -1,0 +1,10 @@
+import SEAAtkinParentCandidateBudget
+
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.scalar_bits_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.proper_unit_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.row_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.traversal_unit_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.divisor_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.header_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.candidate_mono
+#print axioms Cryptopals.SEAAtkinParentCandidateBudget.original_auxiliary_cost

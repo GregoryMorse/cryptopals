@@ -1,0 +1,6 @@
+import SEAAtkinWholeTargetWork
+
+#print axioms Cryptopals.SEAAtkinWholeTargetWork.x_safe
+#print axioms Cryptopals.SEAAtkinWholeTargetWork.constant_bounded
+#print axioms Cryptopals.SEAAtkinWholeTargetWork.run_bounded
+#print axioms Cryptopals.SEAAtkinWholeTargetWork.complete_cost

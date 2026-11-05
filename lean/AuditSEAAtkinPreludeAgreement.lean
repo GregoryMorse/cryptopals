@@ -1,0 +1,6 @@
+import SEAAtkinPreludeAgreement
+
+#print axioms Cryptopals.SEAAtkinPreludeAgreement.curve_agreement
+#print axioms Cryptopals.SEAAtkinPreludeAgreement.j_inverse_agreement
+#print axioms Cryptopals.SEAAtkinPreludeAgreement.prelude_agreement
+#print axioms Cryptopals.SEAAtkinPreludeAgreement.scale_agreement

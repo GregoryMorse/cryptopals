@@ -1,0 +1,7 @@
+import SEAAtkinTargetAgreement
+
+#print axioms Cryptopals.SEAAtkinTargetAgreement.bind_agreement
+#print axioms Cryptopals.SEAAtkinTargetAgreement.constrain_irrelevance
+#print axioms Cryptopals.SEAAtkinTargetAgreement.bounds_irrelevance
+#print axioms Cryptopals.SEAAtkinTargetAgreement.run_bounds_irrelevance
+#print axioms Cryptopals.SEAAtkinTargetAgreement.run_agreement

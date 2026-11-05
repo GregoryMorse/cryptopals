@@ -1,16 +1,18 @@
 # Mathematics-first work queue
 
-Current execution: **R2, complete Atkin parent, in progress**. The full
-original-input parent cost, executed norm-domain handoff, original-curve
-geometry and complete accepted-return theorem pass source checks. Final
-literal host composition and exact-name audit remain. Follow
-[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for
-the ten ordered remaining rounds R2–R11 and their exact exit contracts.
-The [live queue](PURE_MATH_NEXT.md) and
-[R2 proof map](SEA_ATKIN_PARENT_WORK.md) distinguish passing sources from
-unproved composition. Four coarse mathematical source gates plus combined
-publication remain. Older checkpoint sections below are historical;
-delegated protocol/distribution obligations are unchanged.
+Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155
+exact-name standard-axiom endpoints across 38 modules. Original-input
+all-outcome cost, executed whole-fiber unit/norm domain, original-curve
+trace retention, complete signed candidates and literal host/route output
+agreement pass. See [the proof map](SEA_ATKIN_PARENT_WORK.md) and
+[receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
+
+**Next: R3, actual observation collection and controller entry.** Follow
+the [nine remaining rounds R3-R11](PURE_MATH_ROUNDS.md). Three coarse
+mathematical source gates plus combined publication remain. The published
+combined baseline stays 8,691; complete SEA/whole-challenge closure is
+still pending. Older checkpoint notices below are historical. Delegated
+protocol/distribution sources were preserved.
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
@@ -765,20 +767,22 @@ reference/pair component is documented in
 | 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
-### Five remaining mathematical gates
+### Three remaining mathematical source gates
 
-These refine the two wider groups above. Newton/extraction composition
-**2c** is closed in [411 endpoints](SEA_ETA_NEWTON_COMPOSITION.md), and
-whole eta generation **2d** closes in [142 further endpoints](SEA_ETA_GENERATOR_WORK.md).
-No protocol work is required to proceed with the following proofs.
+The complete [Elkies parent](SEA_ELKIES_PARENT_ATTEMPT_WORK.md) and
+[Atkin parent](SEA_ATKIN_PARENT_WORK.md) source packages are closed for
+their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.3: Elkies arithmetic | Scalar partials **3a are closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**. Scalar inverse/division and literal tangent bodies **3b.1 are closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md)**. Generic quotient bodies **3b.2a are closed in [95 endpoints](SEA_QUOTIENT_ARITHMETIC_WORK.md)**. Complete sparse tangent/quotient partials **3b.2b are closed in [67 endpoints](SEA_SPARSE_PARTIAL_WORK.md)**. Generic scalar/whole-quotient targets **3b.2c.1 are closed in [52 endpoints](SEA_TARGET_PROGRAM_WORK.md)**. Regular scalar/tangent targets **3b.2c.2 are closed in [78 endpoints](SEA_REGULAR_TARGET_WORK.md)**. Classic raw scalar stages **3b.2c.3a close in [53 endpoints](SEA_CLASSIC_TARGET_WORK.md)**. Modular-root bit work **3b.2c.3b closes in [68 endpoints](SEA_MODULAR_ROOT_WORK.md)**. Classic branch/sign/control and paper-result composition **3b.2c.3c closes in [135 endpoints](SEA_CLASSIC_CONTROL_WORK.md)**, closing the classic target and parent target cost **3b**; the coefficient-loop portion of **3c** is closed in [142 endpoints](SEA_COEFFICIENT_LOOP_WORK.md); complete kernel construction remains, **3d** validation and signed eigenvalues, **3e** the complete attempt. Include every exceptional/failed branch. |
-| 2 | A6d.2e.4: Atkin arithmetic | Composition, Frobenius/gcd factor degrees and retained powers, divisor enumeration, projective matrix order and candidate sets need complete operand/cache bounds and rejected-exit costs. |
-| 3 | A6d.2e.5: SEA controller and deterministic fallback | Compose observations, balanced CRT combinations, signs, tables/buckets, point search/matching, every retry/resolve and final Schoof completion. Charge all discarded work. |
-| 4 | A6e.1: actual auxiliary-prime and degree bounds | Bound every tested candidate, division, selected prime, accumulated modulus and polynomial degree in field bit size; include skipped characteristic and both stopping policies. |
-| 5 | A6e.2: supported asymptotic | Substitute those proved parameter bounds into complete budgets. State the classical bound and deterministic SEA fallback guarantee precisely; retain any faster heuristic explicitly. |
+| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3-R7: actual observation collection, certification, singleton/balanced CRT, complete signed combinations, bounded points/group tables, all buckets/matches, ambiguity refinement and exact final completion. Price every rejected or abandoned prefix from original inputs. |
+| 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
+| 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
+
+R11 is the separate fresh combined publication gate. Follow
+[the detailed nine-round plan](PURE_MATH_ROUNDS.md); mathematical source
+publication alone does not close the separately delegated mixed parent
+challenge obligations.
 
 Existing correctness theorems remain in force for their stated domains.
 These are primarily missing complete cost compositions and parameter

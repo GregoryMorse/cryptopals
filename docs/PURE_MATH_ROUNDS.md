@@ -44,15 +44,15 @@ documentation and an isolated Git commit.
 
 This is the authoritative board for the remaining mathematics. Older
 checkpoint prose in the parent gap documents records history; it does not
-add rounds or reopen closed mathematics. The four remaining source gates
-are Atkin, controller/fallback, parameters and asymptotics. R11 is their
+add rounds or reopen closed mathematics. The three remaining source gates
+are controller/fallback, parameters and asymptotics. R11 is their
 combined publication gate. M01–M16 and A1–A5 are already closed for their
 documented mathematical contracts. Mixed protocol/distribution obligations
 stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 
 | State | Round | One reviewable final deliverable | Gate closed by that deliverable |
 | --- | --- | --- | --- |
-| In progress | R2 | Actual Atkin parent: all-outcome cost, accepted trace retention and literal host output agreement, with a source/axiom receipt | A6d.2e.4f and complete A6d.2e.4 |
+| Source-closed | R2 | Actual Atkin parent: all-outcome cost, accepted trace retention and literal host output agreement, with a source/axiom receipt | A6d.2e.4f and complete A6d.2e.4 |
 | Queued | R3 | Actual observation collector: every attempted fast/exact call, returned observations and complete cost | First controller package |
 | Queued | R4 | Actual balanced partition, singleton CRT and both complete signed combination lists, with complete cost | CRT/combinations package |
 | Queued | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
@@ -63,15 +63,15 @@ stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 | Queued | R10 | Formal supported classical/controller asymptotics and exact premises of faster claims | Complete A6e.2 |
 | Queued | R11 | Fresh combined source/axiom/name/hash audit and consistent handoff documents | Mathematical publication |
 
-There are **ten unfinished rounds, including the current R2**. A round
+R2 is source-closed in 155 endpoints across 38 modules. There are **nine unfinished rounds, R3-R11**. A round
 contains the complete package above, not one file, lemma or short compiler
 run. Work continuously on its ordered packets below; save intermediate
-progress without calling that a completed round. Do not start R3 while R2
-still has an unproved final contract.
+progress without calling that a completed round. R3 is now the first unfinished round.
 
 R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
 R1 is source-closed in [74 endpoints across 13 modules](SEA_ATKIN_CANDIDATES_WORK.md).
-There are **ten remaining planned rounds**, R2–R11, with two limited contingencies
+R2 is source-closed in [155 endpoints across 38 modules](SEA_ATKIN_PARENT_WORK.md).
+There are **nine remaining planned rounds**, R3-R11, with two limited contingencies
 described below. Execute the first unfinished round in order. Read-only
 preparation for later rounds is useful while a confirmed live build runs;
 it must not replace the current exit. No extra permission is needed to
@@ -81,7 +81,7 @@ continue authorized local pure mathematics.
 | --- | --- | --- | --- | --- |
 | R0 | Complete equal-factor-degree routine, all outcomes and computed cache | A6d.2e.4d | Closed matrix/divisor/cache packages | Source-closed; receipt linked above |
 | R1 | Complete signed Atkin candidate traversal and exact membership | A6d.2e.4e | R0, closed matrix/divisor work | Source-closed: 74 endpoints, 13 modules |
-| R2 | Complete Atkin parent from original curve inputs | A6d.2e.4f | R1, existing relation/root/domain proofs | 2–4 hours |
+| R2 | Complete Atkin parent from original curve inputs | A6d.2e.4f | R1, existing relation/root/domain proofs | Source-closed: 155 endpoints, 38 modules |
 | R3 | Complete observation collection and mathematical controller entry | A6d.2e.5, first part | R2 and closed Elkies/Schoof returns | 2–4 hours |
 | R4 | Balanced CRT partitions and full candidate-combination construction | A6d.2e.5, CRT part | R3 | 2–4 hours |
 | R5 | Actual point generation, group prechecks and table construction | A6d.2e.5, group/table part | R4, existing group correctness | 3–5 hours |
@@ -92,25 +92,19 @@ continue authorized local pure mathematics.
 | R10 | Supported classical/SEA/fallback asymptotics from proved budgets | A6e.2 | R9 | 2–4 hours |
 | R11 | Fresh combined registration, axiom audit and mathematical handoff | Separate publication gate | R10 and every source receipt | 2–4 hours |
 
-Initial remaining estimate after R0: **28–53 focused agent-hours**, plus
-build waits. After R1 the original allocations were **26–49 focused
-agent-hours**. R2's original 2–4-hour allocation has proved too small:
-the independently executed whole-fiber guard needs a second
-specialization/quotient execution, checked-interpreter transfer and exact
-integral/localized polynomial compatibility. Its complete cost and the
-norm identity now pass, but the final geometry and host composition do not
-yet pass. The working remaining allocation is **6–12 hours for R2** and
-the unchanged **24–45 hours for R3–R11**, hence **30–57 focused hours** in
-total, plus build waits. This is a provisional range to replace the stale
-forecast, not evidence that any unproved endpoint is nearly finished.
-This is an engineering forecast, not a calendar promise;
-import I/O and the prime-bound proof are the largest uncertainties.
-Re-estimate after R2 and R7 from actual exits, remaining source loops and
-compiler measurements. Report changed obligations explicitly rather than
-silently adding more rounds. Routine formalization can use medium
-reasoning; new number-theoretic bounds, difficult invariant design and
-whole-budget composition warrant stronger reasoning. No repeated broad
-reaudit of unrelated closed challenges is part of these estimates.
+R2 is complete in 155 endpoints across 38 modules, including the
+independent whole-fiber execution, exact integral/localized norm identity,
+executed checked-domain transfer, full parent price/meaning and literal
+host agreement. Its original 2-4-hour allocation was too optimistic.
+After this exit the remaining R3-R11 allocations total **24-45 focused
+agent-hours**, plus build waits. This is a working forecast, not a
+calendar promise. Quantitative prime-product bounds and complete source
+loop composition remain the largest uncertainties. Re-estimate after R7,
+or earlier if a precise newly evidenced obligation changes the scope.
+Routine formalization can use medium reasoning; new number-theoretic
+bounds and difficult invariant/budget composition warrant stronger
+reasoning. No repeated broad reaudit of unrelated closed challenges is
+part of these allocations.
 
 ## Minimal context packets for each round
 
@@ -171,25 +165,19 @@ rejection priced. No accepted order or favorable generator as cost input.
 
 ## R2 — complete Atkin parent
 
-Current checkpoint: the complete original-input parent cost theorem,
-entire independently executed all-roots guard cost, exact stored/integral/
-localized norm identity, executed unit-domain transfer, original-curve
-geometry and public accepted-return theorem pass source checks. Concrete
-quotient interpreter, prelude, complete generation and full parent host
-agreement also pass. All 38 modules have zero diagnostics (155 declared
-endpoints); exact-name axiom/dependency inspection is in progress. See
-[the current proof map](SEA_ATKIN_PARENT_WORK.md) and its
-hash-pinned WIP inventory. Exact-name axiom inspection is still pending;
-R2 is open.
+Current checkpoint: **R2 is source-closed**, with 155 exact-name
+standard-axiom endpoints across 38 zero-diagnostic modules and a complete
+pinned dependency closure. See [the proof map](SEA_ATKIN_PARENT_WORK.md)
+and [receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
 
-Finish these packets **in this order**, within R2:
+R2 closed these packets **in this order**:
 
 | Packet | Concrete obligation | Required evidence before moving to the next packet |
 | --- | --- | --- |
-| R2.1 — source-checked | Complete generated-polynomial compatibility and checked register/output transfer for the actual 122-instruction target. Establish the initial canonical-curve expressions and literal X, then derive the returned branch witness from executed success. | Passing `SEAAtkinWholeChecked`, `SEACanonicalCheckedInputs`, `SEAAtkinWholeInitial` and `SEAAtkinWholeBranch`; concrete quotient success implies checked `branchWitness`. Final exact-name audit remains R2.4. |
-| R2.2 — source-checked | Identify the actual second specialization's quotient modulus with the universal fiber. Transfer the executed witness to `SEAQuotientNormDomain59`; compose the accepted degree return with the original curve Frobenius trace and retain both signs. | `SEAAtkinWholeNorm`, `SEAAtkinParentGeometry` and `SEAAtkinParentMeaning` pass. An accepted original-input restriction contains the actual trace and its opposite with complete exact membership. No supplied successful witness or inferred ordinariness from squarefreeness. Final exact-name audit remains R2.4. |
-| R2.3 | Prove literal Python/C# value/None agreement through prelude, both coefficient routes, second specialization, quotient primitives, the actual register target, degree routine and complete signed candidates. | Same restriction/deferral/exception classification for both schedules, including integer generation with ell>=p before the late boundary. Equal final field formulas alone are insufficient. |
-| R2.4 | Audit every R2 endpoint and prerequisite, retain exact-source memory evidence, finalize the proof map/receipt and commit. | Zero-diagnostic source checks; exact names with standard axioms only; matching source/prerequisite hashes; all R2.1–3 contracts proved; no pending draft labeled complete. |
+| R2.1 — source-checked | Complete generated-polynomial compatibility and checked register/output transfer for the actual 122-instruction target. Establish the initial canonical-curve expressions and literal X, then derive the returned branch witness from executed success. | Passing `SEAAtkinWholeChecked`, `SEACanonicalCheckedInputs`, `SEAAtkinWholeInitial` and `SEAAtkinWholeBranch`; concrete quotient success implies checked `branchWitness`. Exact-name audit passed in R2.4. |
+| R2.2 — source-checked | Identify the actual second specialization's quotient modulus with the universal fiber. Transfer the executed witness to `SEAQuotientNormDomain59`; compose the accepted degree return with the original curve Frobenius trace and retain both signs. | `SEAAtkinWholeNorm`, `SEAAtkinParentGeometry` and `SEAAtkinParentMeaning` pass. An accepted original-input restriction contains the actual trace and its opposite with complete exact membership. No supplied successful witness or inferred ordinariness from squarefreeness. Exact-name audit passed in R2.4. |
+| R2.3 — source-checked | Prove literal Python/C# value/None agreement through prelude, both coefficient routes, second specialization, quotient primitives, the actual register target, degree routine and complete signed candidates. | Same restriction/deferral/exception classification for both schedules, including integer generation with ell>=p before the late boundary. Equal final field formulas alone are insufficient. |
+| R2.4 — passed | Audit every R2 endpoint and prerequisite, retain exact-source memory evidence, finalize the proof map/receipt and commit. | Zero-diagnostic source checks; exact names with standard axioms only; matching source/prerequisite hashes; all R2.1–3 contracts proved; no pending draft labeled complete. |
 
 Existing cost and norm results are reused rather than rebuilt. A failing
 mechanical wrapper does not reopen the research norm proof. Concrete

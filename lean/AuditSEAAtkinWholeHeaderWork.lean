@@ -1,0 +1,7 @@
+import SEAAtkinWholeHeaderWork
+
+#print axioms Cryptopals.SEAAtkinWholeHeaderWork.boundary_cost
+#print axioms Cryptopals.SEAAtkinWholeHeaderWork.accepted_iff
+#print axioms Cryptopals.SEAAtkinWholeHeaderWork.complete_cost
+#print axioms Cryptopals.SEAAtkinWholeHeaderWork.accepted_boundaries
+#print axioms Cryptopals.SEAAtkinWholeHeaderWork.host_agreement

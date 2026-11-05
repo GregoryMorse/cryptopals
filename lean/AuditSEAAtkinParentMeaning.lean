@@ -1,0 +1,3 @@
+import SEAAtkinParentMeaning
+
+#print axioms Cryptopals.SEAAtkinParentMeaning.returned_complete

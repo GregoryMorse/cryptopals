@@ -1,13 +1,18 @@
 # Remaining work, in challenge order
 
-Mathematics-only execution is **R2, complete Atkin parent, in progress**.
-The authoritative [round plan](PURE_MATH_ROUNDS.md) specifies the ten
-unfinished rounds R2–R11, exact mathematical contracts, dependencies,
-validation and commits. See the [live queue](PURE_MATH_NEXT.md) and
-[R2 proof map](SEA_ATKIN_PARENT_WORK.md) for the latest verified progress
-and unproved obligations. This progress does not close mixed parent rows
-or the separately delegated protocol/distribution work. Historical
-checkpoint notices follow.
+Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155
+exact-name standard-axiom endpoints across 38 modules. Original-input
+all-outcome cost, executed whole-fiber unit/norm domain, original-curve
+trace retention, complete signed candidates and literal host/route output
+agreement pass. See [the proof map](SEA_ATKIN_PARENT_WORK.md) and
+[receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
+
+**Next: R3, actual observation collection and controller entry.** Follow
+the [nine remaining rounds R3-R11](PURE_MATH_ROUNDS.md). Three coarse
+mathematical source gates plus combined publication remain. The published
+combined baseline stays 8,691; complete SEA/whole-challenge closure is
+still pending. Older checkpoint notices below are historical. Delegated
+protocol/distribution sources were preserved.
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 

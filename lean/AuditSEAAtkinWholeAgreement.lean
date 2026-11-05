@@ -1,0 +1,3 @@
+import SEAAtkinWholeAgreement
+
+#print axioms Cryptopals.SEAAtkinWholeAgreement.host_agreement

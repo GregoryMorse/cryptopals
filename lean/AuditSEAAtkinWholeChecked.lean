@@ -1,0 +1,5 @@
+import SEAAtkinWholeChecked
+
+#print axioms Cryptopals.SEAAtkinWholeChecked.generated_spec
+#print axioms Cryptopals.SEAAtkinWholeChecked.polynomial_compatibility
+#print axioms Cryptopals.SEAAtkinWholeChecked.checked_arithmetic

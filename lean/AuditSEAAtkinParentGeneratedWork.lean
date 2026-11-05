@@ -1,0 +1,9 @@
+import SEAAtkinParentGeneratedWork
+
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.complete_cost
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.compute_returns
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.returned_details
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.returned_allowed
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.returned_exact
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.returned_canonical
+#print axioms Cryptopals.SEAAtkinParentGeneratedWork.returned_length

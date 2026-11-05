@@ -1,0 +1,3 @@
+import SEAAtkinWholeBranch
+
+#print axioms Cryptopals.SEAAtkinWholeBranch.returned_checked

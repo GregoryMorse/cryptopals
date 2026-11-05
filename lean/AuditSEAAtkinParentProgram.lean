@@ -1,0 +1,3 @@
+import SEAAtkinParentProgram
+
+#print axioms Cryptopals.SEAAtkinParentProgram.finish_cost

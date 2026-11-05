@@ -1,0 +1,5 @@
+import SEAAtkinParentGeometry
+
+#print axioms Cryptopals.SEAAtkinParentGeometry.j_invariant
+#print axioms Cryptopals.SEAAtkinParentGeometry.generated_polynomial
+#print axioms Cryptopals.SEAAtkinParentGeometry.actual_trace_candidate

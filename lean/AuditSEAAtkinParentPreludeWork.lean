@@ -1,0 +1,7 @@
+import SEAAtkinParentPreludeWork
+
+#print axioms Cryptopals.SEAAtkinParentPreludeWork.denominator_canonical
+#print axioms Cryptopals.SEAAtkinParentPreludeWork.denominator_bits
+#print axioms Cryptopals.SEAAtkinParentPreludeWork.reached_inverse_exists
+#print axioms Cryptopals.SEAAtkinParentPreludeWork.complete_cost
+#print axioms Cryptopals.SEAAtkinParentPreludeWork.returned_inputs

@@ -1,9 +1,23 @@
-# Atkin parent: R2 work in progress
+# Atkin parent: complete R2 source checkpoint
 
-R2 / A6d.2e.4f remains open. This is a progress map, not a source-closure
-receipt. The complete scope and exit remain in
-[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). The closed R0 and R1 receipts
-remain prerequisites; the published combined baseline is still 8,691.
+**R2 / A6d.2e.4f is source-closed in 155 endpoints across 38 modules.**
+Every source has zero diagnostics. Six grouped exact-name axiom queries
+check every declared endpoint; only the standard `Classical.choice`,
+`Quot.sound` and `propext` principles occur. See the self-contained
+[receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
+
+The complete 891-module local dependency closure is pinned. This includes
+134 unchanged historical geometry/helper sources matched to the earlier
+clean Schoof/SEA build certificate; those checks are reused, not described
+as new source builds. Of the 38 new source checks, 25 use 2048 MiB and 13
+use 3072 MiB, with exact-source failed-cap evidence retained. The
+definition-only `SEAAtkinWholeProgram` is compiled and pinned without a
+dummy theorem. Temporary aggregate queries are removed only after their
+hashes and exact results are verified; per-module audit sources remain.
+
+This finishes the Atkin source gate A6d.2e.4. The closed R0/R1 receipts
+remain prerequisites. Combined publication is separate; its published
+baseline is still 8,691. No whole-SEA or whole-challenge closure follows.
 
 ## Actual entry and domain
 
@@ -116,16 +130,20 @@ cost must retain generation and degree work later discarded by this guard.
   pass with zero diagnostics: 155 declared theorem endpoints. The final
   two host wrappers use 3072 MiB; the target wrapper uses 2048 MiB.
 
-The [WIP inventory](benchmarks/sea-atkin-parent-wip.json) pins the current
-sources and records passing versus pending compilation explicitly. No
-axiom-audit or complete-parent claim follows from this progress snapshot.
+## Boundary and next work
 
-## Remaining work inside the same R2 round
+The final receipt supersedes the historical WIP inventory. The original-
+input parent price covers every reached exception, deferral, rejected
+modular denominator, failed degree/whole-fiber attempt and empty return.
+It does not assume an accepted order, supplied inverse certificate or
+successful transcript. Returned restrictions contain the original trace
+and its negative and have exact complete canonical field membership.
 
-1. Run exact-name standard-axiom inspection, repin dependencies, publish
-   the final proof map/receipt and commit R2. R3 remains queued.
-
-No protocol/recovery source is part of this work. Lean starts at 2048 MiB;
-larger passing caps are recorded per source after retained exact-source
-memory exits. Several full quotient/parent compositions require 3072 MiB;
-their mathematical scope has not been weakened to fit the preferred cap.
+The optional fast path need not be available. Its rejected work is a
+priced transition to the existing deterministic fallback. Complete
+controller/fallback arithmetic is R3-R7; original-field auxiliary/height/
+degree substitutions are R8-R9; supported asymptotics are R10; fresh
+combined registration/publication is R11. Follow
+[the detailed plan](PURE_MATH_ROUNDS.md). Three coarse mathematical source
+gates plus publication remain. No delegated protocol/recovery source was
+edited, compiled or run.
