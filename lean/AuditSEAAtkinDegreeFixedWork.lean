@@ -1,0 +1,8 @@
+import SEAAtkinDegreeFixedWork
+
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.value_exact
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.passed_iff
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.output_length
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.complete_cost
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.unit_gcd_iff
+#print axioms Cryptopals.SEAAtkinDegreeFixedWork.host_passed_agree

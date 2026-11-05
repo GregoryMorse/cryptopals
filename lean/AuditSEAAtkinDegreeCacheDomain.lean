@@ -1,0 +1,8 @@
+import SEAAtkinDegreeCacheDomain
+
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.x_canonical
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.x_normalized
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.step_normalized
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.scan_normalized
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.call_normalized
+#print axioms Cryptopals.SEAAtkinDegreeCacheDomain.call_canonical

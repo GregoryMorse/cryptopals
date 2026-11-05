@@ -1,0 +1,4 @@
+import SEAAtkinDegreePreludeMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreePreludeMeaning.correct
+#print axioms Cryptopals.SEAAtkinDegreePreludeMeaning.passed_iff

@@ -13,8 +13,8 @@ theorem accepted_factor_degree (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] 
     (order : Nat) (accepted : (SEAAtkinDegreeWork.compute host p ell input level).value=some order)
     (factor : (ZMod p)[X]) (irreducible : Irreducible factor)
     (divides : factor∣fromCoefficients (castCoefficients p input.cells)) : factor.natDegree=order := by
-  letI : Fact (Irreducible factor) := ⟨irreducible⟩
-  letI : NeZero factor.natDegree := NeZero.of_pos irreducible.natDegree_pos
+  let : Fact (Irreducible factor) := ⟨irreducible⟩
+  let : NeZero factor.natDegree := NeZero.of_pos irreducible.natDegree_pos
   let K := AdjoinRoot factor
   let root : K := AdjoinRoot.root factor
   have rootOfFactor : aeval root factor=0 := by aesop
@@ -22,7 +22,7 @@ theorem accepted_factor_degree (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] 
     (irreducible.dvd_iff_aeval_eq_zero (b:=root) rootOfFactor).mpr divides
   have actual := SEAAtkinDegreeMeaning.accepted_root_orbit host p ell input level order accepted K root rootOfFiber
   have periodic : Function.IsPeriodicPt (fun value : K => value^Nat.card (ZMod p)) order root :=
-    Function.isPeriodicPt_iff_minimalPeriod_dvd.mpr (by rw [actual])
+    Function.isPeriodicPt_iff_minimalPeriod_dvd.mpr (by simpa only [actual] using dvd_refl order)
   have fixed := (SEAAtkinFiberOrbit.frobenius_period_iff_power root order).mp periodic
   have factorPeriod : factor∣X^(Nat.card (ZMod p))^order-X :=
     (irreducible.dvd_iff_aeval_eq_zero (b:=root) rootOfFactor).mp

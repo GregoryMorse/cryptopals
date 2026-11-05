@@ -1,0 +1,7 @@
+import SEAAtkinDegreeMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreeMeaning.erases
+#print axioms Cryptopals.SEAAtkinDegreeMeaning.host_agreement
+#print axioms Cryptopals.SEAAtkinDegreeMeaning.accepted_conditions
+#print axioms Cryptopals.SEAAtkinDegreeMeaning.accepted_root_orbit
+#print axioms Cryptopals.SEAAtkinDegreeMeaning.accepted_separable

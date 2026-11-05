@@ -1,0 +1,3 @@
+import SEAAtkinDegreeFactorMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreeFactorMeaning.accepted_factor_degree

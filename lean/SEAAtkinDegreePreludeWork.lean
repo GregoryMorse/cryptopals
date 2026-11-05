@@ -36,7 +36,8 @@ theorem seed_bounded (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : S
     (level : 1≤ell) (shape : Shape p ell input) :
     BoundedRuntime p (ell+1) (compute host p ell input level shape).state := by
   have actual := SEAAtkinFrobeniusSeedWork.bounded host p (quotient p ell input level shape)
-  simpa only [quotient_length] using actual
+  rw [quotient_length] at actual
+  exact actual
 
 theorem seed_length (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
     (level : 1≤ell) (shape : Shape p ell input) : (compute host p ell input level shape).state.powers.length=1 :=

@@ -1,0 +1,7 @@
+import SEAAtkinDegreeSquarefreeWork
+
+#print axioms Cryptopals.SEAAtkinDegreeSquarefreeWork.value_exact
+#print axioms Cryptopals.SEAAtkinDegreeSquarefreeWork.passed_iff
+#print axioms Cryptopals.SEAAtkinDegreeSquarefreeWork.output_length
+#print axioms Cryptopals.SEAAtkinDegreeSquarefreeWork.complete_cost
+#print axioms Cryptopals.SEAAtkinDegreeSquarefreeWork.host_passed_agree

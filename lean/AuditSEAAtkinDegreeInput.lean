@@ -1,0 +1,9 @@
+import SEAAtkinDegreeInput
+
+#print axioms Cryptopals.SEAAtkinDegreeInput.decomposition
+#print axioms Cryptopals.SEAAtkinDegreeInput.initial_length
+#print axioms Cryptopals.SEAAtkinDegreeInput.initial_canonical
+#print axioms Cryptopals.SEAAtkinDegreeInput.normalized
+#print axioms Cryptopals.SEAAtkinDegreeInput.quotient_length
+#print axioms Cryptopals.SEAAtkinDegreeInput.coefficient_bits
+#print axioms Cryptopals.SEAAtkinDegreeInput.polynomial_domain

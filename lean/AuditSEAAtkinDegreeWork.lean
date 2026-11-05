@@ -1,0 +1,12 @@
+import SEAAtkinDegreeWork
+
+#print axioms Cryptopals.SEAAtkinDegreeWork.orders_length
+#print axioms Cryptopals.SEAAtkinDegreeWork.orders_domain
+#print axioms Cryptopals.SEAAtkinDegreeWork.scanned_closed
+#print axioms Cryptopals.SEAAtkinDegreeWork.complete_cost
+#print axioms Cryptopals.SEAAtkinDegreeWork.extensions_bound
+#print axioms Cryptopals.SEAAtkinDegreeWork.rounds_bound
+#print axioms Cryptopals.SEAAtkinDegreeWork.factorization_bound
+#print axioms Cryptopals.SEAAtkinDegreeWork.order_calls_bound
+#print axioms Cryptopals.SEAAtkinDegreeWork.proper_checks_bound
+#print axioms Cryptopals.SEAAtkinDegreeWork.total_calls_bound

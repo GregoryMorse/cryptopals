@@ -1,0 +1,3 @@
+import SEAAtkinDegreeProperMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreeProperMeaning.correct

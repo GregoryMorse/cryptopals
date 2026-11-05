@@ -1,0 +1,6 @@
+import SEAAtkinDegreeRejectMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreeRejectMeaning.squarefree_iff
+#print axioms Cryptopals.SEAAtkinDegreeRejectMeaning.failed_proper_witness
+#print axioms Cryptopals.SEAAtkinDegreeRejectMeaning.failed_initial_excludes_equal_degree
+#print axioms Cryptopals.SEAAtkinDegreeRejectMeaning.failed_proper_excludes_later_equal_degree

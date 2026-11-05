@@ -33,8 +33,11 @@ theorem complete_cost (p ell : Nat) [Fact (Nat.Prime p)] (input : Input p) :
       simpa only [List.getLast!_eq_getLast?_getD,List.getLast?_eq_some_getLast nonempty,Option.getD_some] using
         SchoofCrtStepWork.canonical_bits _ p p.size good (Nat.le_refl _)
     have one : (1 : Int).natAbs.size≤p.size := by
-      simpa only [Int.natAbs_one,Nat.size_one] using Nat.size_pos.mpr (Fact.out : Nat.Prime p).pos
-    have lead := SchoofCrtStepWork.charge_bound input.cells.getLast! 1 p.size bits one
+      have positive := Nat.size_pos.mpr (Fact.out : Nat.Prime p).pos
+      change 1≤p.size
+      omega
+    have lead : SchoofSchoolbookWork.charge input.cells.getLast! (1 : Int)≤(2*p.size+1)^2 :=
+      SchoofCrtStepWork.charge_bound input.cells.getLast! 1 p.size bits one
     omega
   · rw [ite_eq_right length]
     omega

@@ -1,0 +1,9 @@
+import SEAAtkinDegreePreludeWork
+
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.seed_bounded
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.seed_length
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.power_bounded
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.power_normalized
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.power_canonical
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.setup_cost
+#print axioms Cryptopals.SEAAtkinDegreePreludeWork.complete_cost

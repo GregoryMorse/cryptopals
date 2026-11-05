@@ -1,0 +1,8 @@
+import SEAAtkinDegreeCacheWork
+
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.cap_positive
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.length_exact
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.extensions_balance
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.normalized
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.canonical
+#print axioms Cryptopals.SEAAtkinDegreeCacheWork.closed

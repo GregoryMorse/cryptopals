@@ -1,0 +1,4 @@
+import SEAAtkinDegreeShapeWork
+
+#print axioms Cryptopals.SEAAtkinDegreeShapeWork.complete_cost
+#print axioms Cryptopals.SEAAtkinDegreeShapeWork.rejected_shape

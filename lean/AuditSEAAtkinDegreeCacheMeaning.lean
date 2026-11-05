@@ -1,0 +1,5 @@
+import SEAAtkinDegreeCacheMeaning
+
+#print axioms Cryptopals.SEAAtkinDegreeCacheMeaning.seed_correct
+#print axioms Cryptopals.SEAAtkinDegreeCacheMeaning.seed_value
+#print axioms Cryptopals.SEAAtkinDegreeCacheMeaning.call_correct

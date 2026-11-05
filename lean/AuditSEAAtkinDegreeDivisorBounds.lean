@@ -1,0 +1,10 @@
+import SEAAtkinDegreeDivisorBounds
+
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.size_le_value
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.unit_mono
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.strip_mono
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.outer_mono
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.budget_mono
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.factor_bound
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.factor_count
+#print axioms Cryptopals.SEAAtkinDegreeDivisorBounds.complete_cost

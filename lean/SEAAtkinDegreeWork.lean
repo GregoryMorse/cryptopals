@@ -55,7 +55,6 @@ theorem orders_length (ell : Nat) : (orders ell).length=ell := by simp only [ord
 theorem orders_domain (ell order : Nat) (member : order∈orders ell) : 2≤order ∧ order≤ell+1 := by
   obtain ⟨index,within,same⟩ := List.mem_map.mp member
   have inside := List.mem_range.mp within
-  dsimp only at same
   omega
 
 theorem scanned_closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
@@ -82,7 +81,11 @@ theorem scanned_closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input :
   have price : result.cost≤result.extensions*SEAAtkinDegreeCacheWork.growthBudget host p ell+
     ell*SEAAtkinDegreeOrdersWork.outerBudget host p ell+SEAAtkinDegreeOrdersWork.extraBudget host p ell+
       SEAAtkinDegreeOrdersWork.terminalBudget ell := by simpa only [orders_length] using closed.2.2
-  exact ⟨closed.1,closed.2.1,extensions,by omega⟩
+  refine ⟨closed.1,closed.2.1,extensions,?_⟩
+  change result.cost≤(SEAAtkinDegreeCacheWork.cap ell-1)*SEAAtkinDegreeCacheWork.growthBudget host p ell+
+    ell*SEAAtkinDegreeOrdersWork.outerBudget host p ell+SEAAtkinDegreeOrdersWork.extraBudget host p ell+
+      SEAAtkinDegreeOrdersWork.terminalBudget ell
+  omega
 
 theorem complete_cost (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
     (level : 1≤ell) : (compute host p ell input level).cost≤budget host p ell input.cells.length := by
@@ -94,19 +97,22 @@ theorem complete_cost (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : 
     dsimp only
     split
     · have prelude := SEAAtkinDegreePreludeWork.complete_cost host p ell input level shape
-      dsimp only
       split
       · have scanned := (scanned_closed host p ell input level shape).2.2.2
-        dsimp only
+        change SEAAtkinDegreeShapeWork.cost ell input.cells+(SEAAtkinDegreeSquarefreeWork.compute host p ell input shape).cost+
+          (SEAAtkinDegreePreludeWork.compute host p ell input level shape).cost+
+            (SEAAtkinDegreeOrdersWork.scan host p ell input level shape (orders ell)
+              (SEAAtkinDegreePreludeWork.compute host p ell input level shape).state).cost+6≤_
         unfold budget
         omega
-      · dsimp only
+      · change SEAAtkinDegreeShapeWork.cost ell input.cells+(SEAAtkinDegreeSquarefreeWork.compute host p ell input shape).cost+
+          (SEAAtkinDegreePreludeWork.compute host p ell input level shape).cost+4≤_
         unfold budget
         omega
-    · dsimp only
+    · change SEAAtkinDegreeShapeWork.cost ell input.cells+(SEAAtkinDegreeSquarefreeWork.compute host p ell input shape).cost+3≤_
       unfold budget
       omega
-  · dsimp only
+  · change SEAAtkinDegreeShapeWork.cost ell input.cells+2≤_
     unfold budget
     omega
 
@@ -117,8 +123,7 @@ theorem extensions_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input
   · rename_i shape
     dsimp only
     split
-    · dsimp only
-      split
+    · split
       · exact (scanned_closed host p ell input level shape).2.2.1
       · exact Nat.zero_le _
     · exact Nat.zero_le _
@@ -131,8 +136,7 @@ theorem rounds_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : S
   · rename_i shape
     dsimp only
     split
-    · dsimp only
-      split
+    · split
       · simpa only [orders_length] using SEAAtkinDegreeOrdersWork.rounds_bound host p ell input level shape (orders ell) _
       · exact Nat.zero_le _
     · exact Nat.zero_le _
@@ -145,8 +149,7 @@ theorem factorization_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (in
   · rename_i shape
     dsimp only
     split
-    · dsimp only
-      split
+    · split
       · exact SEAAtkinDegreeOrdersWork.factorization_bound host p ell input level shape (orders ell) _
       · exact Nat.zero_le _
     · exact Nat.zero_le _
@@ -159,8 +162,7 @@ theorem order_calls_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (inpu
   · rename_i shape
     dsimp only
     split
-    · dsimp only
-      split
+    · split
       · exact (SEAAtkinDegreeOrdersWork.order_calls_bound host p ell input level shape (orders ell) _).trans
           (by simpa only [orders_length] using SEAAtkinDegreeOrdersWork.rounds_bound host p ell input level shape (orders ell) _)
       · exact Nat.zero_le _
@@ -174,8 +176,7 @@ theorem proper_checks_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (in
   · rename_i shape
     dsimp only
     split
-    · dsimp only
-      split
+    · split
       · exact SEAAtkinDegreeOrdersWork.proper_checks_bound host p ell input level shape (orders ell) _
           (fun order member => (orders_domain ell order member).2)
       · exact Nat.zero_le _

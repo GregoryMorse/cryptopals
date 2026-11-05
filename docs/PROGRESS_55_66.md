@@ -1,5 +1,25 @@
 # Challenges 55–66 execution ledger
 
+## Complete Atkin equal-degree source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.4d is source-closed in 91 endpoints
+across 20 modules**. The whole original-input routine covers shape,
+derivative, squarefreeness rejection before cache construction, fresh seed,
+first fixed-root gcd, every order/skip, actual divisors and immediate
+proper-suborder rejection. Global cache extension, one-factorization and
+call-count bounds include every outcome. Both host returns refine the
+source controller; accepted output has exact root orbits and irreducible
+factor degrees. Source/axiom checks pass: 52 endpoints at 2048 MiB; 39 endpoints at 3072 MiB.
+See the [proof map](SEA_ATKIN_EQUAL_DEGREE_WORK.md) and
+[receipt](benchmarks/sea-atkin-equal-degree-source-checkpoint.json).
+
+**Next: R1 / 4e, complete signed candidates**, then R2 / 4f, the Atkin
+parent. The [detailed rounds plan](PURE_MATH_ROUNDS.md) covers the entire
+remaining mathematical work. Four coarse source gates and combined
+publication remain; complete Atkin/SEA and whole-challenge reliability
+are not claimed. Older entries are historical; delegated files remain
+unchanged. See the [ordered queue](PURE_MATH_NEXT.md).
+
 ## Atkin composition and retained-cache source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.4c is source-closed in 93 endpoints

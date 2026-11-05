@@ -20,12 +20,12 @@ theorem erases (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : Input p
   rw [SEAAtkinDegreeWork.compute]
   split
   · rename_i shape
+    have rawShape : input.cells.length=ell+2 ∧ input.cells.getLast?=some 1 := shape
     have square := SEAAtkinDegreeSquarefreeWork.passed_iff host p ell input shape
     dsimp only
     split
     · rename_i squarePassed
       have prelude := SEAAtkinDegreePreludeMeaning.passed_iff host p ell input level shape
-      dsimp only
       split
       · rename_i initialPassed
         have source := SEAAtkinDegreeOrdersMeaning.correct host p ell input level shape (SEAAtkinDegreeWork.orders ell)
@@ -36,18 +36,19 @@ theorem erases (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : Input p
           (SEAAtkinDegreePreludeWork.compute host p ell input level shape).state).value=_
         rw [source.2]
         simp only [SEAAtkinDegreeController.sourceDegreeModel,SEAAtkinDegreeController.degreeModel,
-          ite_eq_left shape,ite_eq_left (square.mp squarePassed),ite_eq_left (prelude.mp initialPassed)]
+          ite_eq_left rawShape,ite_eq_left (square.mp squarePassed),ite_eq_left (prelude.mp initialPassed)]
         rfl
       · rename_i initialFailed
         have failed := fun passed => initialFailed (prelude.mpr passed)
         simp only [SEAAtkinDegreeController.sourceDegreeModel,SEAAtkinDegreeController.degreeModel,
-          ite_eq_left shape,ite_eq_left (square.mp squarePassed),ite_eq_right failed]
+          ite_eq_left rawShape,ite_eq_left (square.mp squarePassed),ite_eq_right failed]
     · rename_i squareFailed
       have failed := fun passed => squareFailed (square.mpr passed)
       simp only [SEAAtkinDegreeController.sourceDegreeModel,SEAAtkinDegreeController.degreeModel,
-        ite_eq_left shape,ite_eq_right failed]
+        ite_eq_left rawShape,ite_eq_right failed]
   · rename_i badShape
-    simp only [SEAAtkinDegreeController.sourceDegreeModel,SEAAtkinDegreeController.degreeModel,ite_eq_right badShape]
+    have rawBadShape : ¬(input.cells.length=ell+2 ∧ input.cells.getLast?=some 1) := badShape
+    simp only [SEAAtkinDegreeController.sourceDegreeModel,SEAAtkinDegreeController.degreeModel,ite_eq_right rawBadShape]
 
 theorem host_agreement (p ell : Nat) [Fact (Nat.Prime p)] (input : Input p) (level : 1≤ell) :
     (SEAAtkinDegreeWork.compute false p ell input level).value=(SEAAtkinDegreeWork.compute true p ell input level).value := by

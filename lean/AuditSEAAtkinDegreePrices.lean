@@ -1,0 +1,6 @@
+import SEAAtkinDegreePrices
+
+#print axioms Cryptopals.SEAAtkinDegreePrices.nat_charge
+#print axioms Cryptopals.SEAAtkinDegreePrices.equal_cells_iff
+#print axioms Cryptopals.SEAAtkinDegreePrices.equality_cost
+#print axioms Cryptopals.SEAAtkinDegreePrices.comparison_cost

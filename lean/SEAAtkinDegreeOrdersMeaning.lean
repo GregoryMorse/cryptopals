@@ -49,7 +49,9 @@ theorem correct (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtk
             rfl
           refine ⟨checked.1,?_⟩
           change (if proper.passed then some order else none)=_
-          rw [SEAAtkinDegreeController.scanOrders,ite_eq_left ⟨divisible,comparison.mp matched⟩]
+          have candidate : (ell+1)%order=0 ∧ sourcePower p input.cells.dropLast order=[0,1] :=
+            ⟨divisible,comparison.mp matched⟩
+          conv_rhs => rw [SEAAtkinDegreeController.scanOrders,ite_eq_left candidate]
           by_cases accepted : proper.passed=true
           · rw [ite_eq_left accepted,ite_eq_left (guard.mp accepted)]
           · rw [ite_eq_right accepted,ite_eq_right (fun all => accepted (guard.mpr all))]
@@ -57,11 +59,17 @@ theorem correct (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtk
           have future := ih power.state restDomain first.1
           refine ⟨future.1,?_⟩
           change (SEAAtkinDegreeOrdersWork.scan host p ell input level shape rest power.state).value=_
-          rw [future.2,SEAAtkinDegreeController.scanOrders,ite_eq_right (fun candidate => unmatched (comparison.mpr candidate.2))]
+          have rejected : ¬((ell+1)%order=0 ∧ sourcePower p input.cells.dropLast order=[0,1]) :=
+            fun candidate => unmatched (comparison.mpr candidate.2)
+          conv_rhs => rw [SEAAtkinDegreeController.scanOrders,ite_eq_right rejected]
+          exact future.2
       · rename_i nondivisible
         have future := ih state restDomain valid
         refine ⟨future.1,?_⟩
         change (SEAAtkinDegreeOrdersWork.scan host p ell input level shape rest state).value=_
-        rw [future.2,SEAAtkinDegreeController.scanOrders,ite_eq_right (fun candidate => nondivisible candidate.1)]
+        have rejected : ¬((ell+1)%order=0 ∧ sourcePower p input.cells.dropLast order=[0,1]) :=
+          fun candidate => nondivisible candidate.1
+        conv_rhs => rw [SEAAtkinDegreeController.scanOrders,ite_eq_right rejected]
+        exact future.2
 
 end Cryptopals.SEAAtkinDegreeOrdersMeaning

@@ -1,23 +1,24 @@
 # Remaining pure mathematics
 
-## Atkin composition and retained-cache source checkpoint — 2026-11-05
+## Complete Atkin equal-degree source checkpoint — 2026-11-05
 
-Pure mathematics only: **A6d.2e.4c is source-closed in 93 endpoints
-across 16 modules**. Actual host Horner/reduction schedules, fresh
-computed quotient/initial power, integer parity/shift traversal, zero-bit
-extensions and every consecutive call have original-input operand and
-cost bounds. Retained-cache length and global extension counts are exact;
-literal host arrays and every extension-field root meaning are proved.
-All source and exact-name standard-axiom checks pass at 2048 MiB.
-See the [proof map](SEA_ATKIN_COMPOSITION_CACHE_WORK.md) and
-[receipt](benchmarks/sea-atkin-composition-cache-source-checkpoint.json).
+Pure mathematics only: **A6d.2e.4d is source-closed in 91 endpoints
+across 20 modules**. The whole original-input routine covers shape,
+derivative, squarefreeness rejection before cache construction, fresh seed,
+first fixed-root gcd, every order/skip, actual divisors and immediate
+proper-suborder rejection. Global cache extension, one-factorization and
+call-count bounds include every outcome. Both host returns refine the
+source controller; accepted output has exact root orbits and irreducible
+factor degrees. Source/axiom checks pass: 52 endpoints at 2048 MiB; 39 endpoints at 3072 MiB.
+See the [proof map](SEA_ATKIN_EQUAL_DEGREE_WORK.md) and
+[receipt](benchmarks/sea-atkin-equal-degree-source-checkpoint.json).
 
-**Next: 4d, complete equal-factor-degree routine**, including derivative,
-every gcd/rejection, and actual reached cache requests. Complete signed
-candidates and the Atkin parent remain 4e/4f. Four coarse mathematical
-source gates and separate combined publication remain. Complete Atkin/SEA
-and whole-challenge reliability are not claimed. Older entries are
-historical. Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
+**Next: R1 / 4e, complete signed candidates**, then R2 / 4f, the Atkin
+parent. The [detailed rounds plan](PURE_MATH_ROUNDS.md) covers the entire
+remaining mathematical work. Four coarse source gates and combined
+publication remain; complete Atkin/SEA and whole-challenge reliability
+are not claimed. Older entries are historical; delegated files remain
+unchanged. See the [ordered queue](PURE_MATH_NEXT.md).
 
 Current checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Pure mathematics only;
@@ -63,24 +64,22 @@ prove the missing actual operand/cache/loop composition.
 | --- | --- |
 | 4a | Source-closed in [64 endpoints](SEA_ATKIN_MATRIX_WORK.md): raw signed matrix multiplication, literal companion, actual host scalar guards, skipped-final-square binary loop, exact counts, noncommutative power law, original-input costs and actual-power transport of the PGL-order criterion. Divisor enumeration is closed in 4b; candidate traversal remains 4e. |
 | 4b | Source-closed in [65 endpoints](SEA_ATKIN_DIVISOR_WORK.md): actual shrinking loop, termination without fuel, derived primality/membership, strict order/no duplicates, literal host/reference equality, global division/output-bit bounds, square-root candidates and complete original-input cost, including both host guards and all copies. Actual-list PGL criterion is composed; traversal remains 4e. |
-| 4c | Source-closed in [93 endpoints](SEA_ATKIN_COMPOSITION_CACHE_WORK.md): both actual Horner/reduction schedules, fresh computed seed, integer parity/shift traversal and consecutive retained-cache calls; exact global extension/popcount/round counts, all original-input costs and extension-field meaning. Actual reached order/proper-suborder requests remain 4d. |
-| 4d | Complete equal-factor-degree routine: derivative, squarefreeness gcd, first linear-factor rejection, divisor-order search, all proper-suborder gcds, early rejection and exact output meaning. Retain the actual cache across calls. |
+| 4c | Source-closed in [93 endpoints](SEA_ATKIN_COMPOSITION_CACHE_WORK.md): both actual Horner/reduction schedules, fresh computed seed, integer parity/shift traversal and consecutive retained-cache calls; exact global extension/popcount/round counts, all original-input costs and extension-field meaning. Actual reached order/proper-suborder requests are composed in the closed 4d package. |
+| 4d | Source-closed in [91 endpoints](SEA_ATKIN_EQUAL_DEGREE_WORK.md): complete guarded original-input routine, derivative and every gcd, all orders/skips, immediate proper-suborder rejection and retained caches. One global extension potential and one factorization allowance; exact Some/None source refinement, accepted root orbits and every irreducible factor degree. |
 | 4e | Complete signed trace candidates: all ell traces, Legendre tests, companion powers, each proper-prime-divisor test, early rejection and output copies. Prove no omitted sign and exact membership; no heuristic generator search. |
 | 4f | Atkin parent: actual argument/curve/special-j guards, manual inverse, relation generation/specialization, complete factor-degree routine, all-roots guard and candidate generation. Derive original-input all-outcome budget. Keep the ordinary-reduction premise explicit in geometric interpretation; do not infer it from squarefreeness. |
 
-Next, **4d** must compose the actual equal-factor-degree routine from
-its original monic polynomial. Cover argument rejection, the derivative,
-squarefreeness gcd, fresh quotient/power seed, first fixed-root gcd and
-every order from 2 through ell+1. Charge remainder tests even when they
-skip an order; only dividing orders execute their Frobenius call.
+Next is **R1 / 4e**, the complete signed trace-candidate traversal.
+Compose the actual discriminant/Legendre tests, every trace 0..ell-1,
+the companion-matrix power/scalar checks, the actual prime-divisor list
+and every reached proper-order test. Prove exact candidate membership,
+both signs, complete outputs and original-input all-outcome costs.
+Then R2 closes the Atkin parent from original curve inputs.
 
-The same powers and reciprocal caches must persist through rejected order
-tests and every proper-suborder gcd. A failed proper-suborder test returns
-None immediately; it does not continue to the next order. Derive the actual
-requested sequence, every accepted/exhausted/rejected result, exact output
-meaning and a complete original-input cost. Reuse the closed 4b divisor
-and 4c retained-cache mathematics rather than supplying favorable calls
-or an accepted equal-degree certificate as cost premises.
+The [detailed round-by-round plan](PURE_MATH_ROUNDS.md) schedules all
+remaining mathematics as R1–R11, with concrete dependencies, deliverables,
+verification exits, estimates and limited contingencies. R0 is closed
+by this equal-degree source receipt. Follow that plan in order.
 
 Proceed down this table before the SEA controller. A package is closed
 only by source checks plus exact-name standard-axiom inspection with hashes.

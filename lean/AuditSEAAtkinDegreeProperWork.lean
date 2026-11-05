@@ -1,0 +1,6 @@
+import SEAAtkinDegreeProperWork
+
+#print axioms Cryptopals.SEAAtkinDegreeProperWork.control_cost
+#print axioms Cryptopals.SEAAtkinDegreeProperWork.checks_bound
+#print axioms Cryptopals.SEAAtkinDegreeProperWork.extensions_balance
+#print axioms Cryptopals.SEAAtkinDegreeProperWork.closed

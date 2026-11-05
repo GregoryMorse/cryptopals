@@ -1,0 +1,3 @@
+import SEAAtkinDegreeOrdersBounds
+
+#print axioms Cryptopals.SEAAtkinDegreeOrdersBounds.closed

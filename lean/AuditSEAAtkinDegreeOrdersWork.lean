@@ -1,0 +1,10 @@
+import SEAAtkinDegreeOrdersWork
+
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.guard_cost
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.advance_cost
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.terminal_cost
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.rounds_bound
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.order_calls_bound
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.factorization_bound
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.proper_checks_bound
+#print axioms Cryptopals.SEAAtkinDegreeOrdersWork.extensions_balance
