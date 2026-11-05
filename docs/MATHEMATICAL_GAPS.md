@@ -1,6 +1,6 @@
 # Mathematics-first work queue
 
-**R0-R4 are source-closed. Next is R5.** The complete CRT preparation
+**R0-R4 are source-closed. R5 is in progress.** The complete CRT preparation
 passes in **95 exact-name endpoints across ten modules**, all at 2048 MiB,
 with zero source diagnostics, a fresh standard-axiom audit and 1,132
 unchanged prerequisite pins. Computed singleton state, stable manual sort,
@@ -10,7 +10,7 @@ See the [CRT proof map](SEA_CRT_PREPARATION_WORK.md) and
 [receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
 
 Follow the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with
-35 unfinished packets. Every currently identified local mathematical gap
+33 unfinished packets. Every currently identified local mathematical gap
 has an ordered packet, theorem contract, dependency and final evidence
 artifact there. Three coarse source gates plus combined publication remain.
 The combined baseline stays 8,691; whole SEA/1-66 closure is pending.

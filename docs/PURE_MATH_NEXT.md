@@ -2,16 +2,23 @@
 
 ## Current exit and next round - 2026-11-05
 
-**R0-R4 are source-closed. Next is R5: bounded points, group prechecks
+**R0-R4 are source-closed. R5 is in progress: bounded points, group prechecks
 and actual table construction.** R4 passes in **95 exact-name endpoints
 across ten modules**, all at 2048 MiB with zero source diagnostics.
 The fresh standard-axiom query and 1,132 unchanged prerequisite pins pass.
 See the [CRT proof map](SEA_CRT_PREPARATION_WORK.md) and
 [complete receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
 
+**R5.1/R5.2 are now source-closed** in 56 audited component endpoints
+across ten modules, including seven generic point-key endpoints. All
+sources and the fresh query pass at 2048 MiB; 1,388 prerequisite pins
+match. Continue **R5.3**, actual manual buckets/table construction, then
+R5.4/R5.5. See the [current proof map](SEA_POINT_TABLE_WORK.md) and
+[component receipt](benchmarks/sea-point-core-source-checkpoint.json).
+
 Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) in order. It covers
 **all currently identified remaining local mathematics in seven rounds
-R5-R11**, with **35 unfinished packets**. Each round has ordered work,
+R5-R11**, with **33 unfinished packets**. Each round has ordered work,
 dependencies, a precise final theorem contract and concrete evidence
 artifacts. Continue its complete package without waiting for another
 instruction per file; a helper proof is progress within a round.
@@ -35,7 +42,7 @@ whole-file pins; historical receipts retain their original revision scope.
 
 | Order | Round | Exact remaining exit |
 | --- | --- | --- |
-| 1 | R5 | Actual bounded point search, group prechecks and constructed tables, including rejected coordinates, roots, infinity and abandoned attempts. |
+| 1 | R5 | R5.1/R5.2 are source-closed. Finish R5.3 actual buckets/tables, R5.4 original-input preparation price and R5.5 complete round audit. |
 | 2 | R6 | Full collision buckets, both signed match classes, emitted copies, Hasse filtering and complete/budget-aborted scans. |
 | 3 | R7 | Actual refinement/first-return schedule, deterministic exact completion and complete controller cost; actual cardinality and empty wrong-or-no-order event on the valid mathematical domain. Closes A6d.2e.5. |
 | 4 | R8 | Actual tested/selected auxiliaries and both stopping policies bounded in original field size, including excluded primes, characteristic skips and final overshoot. |

@@ -32,6 +32,7 @@ from .schoof_primes import select_odd_auxiliaries
 from .sea_atkin import atkin_restriction
 from .sea_elkies import elkies_trace_residue
 from .sea_ordering import order_restrictions
+from .sea_buckets import PointBuckets
 
 
 @dataclass(frozen=True)
@@ -165,6 +166,7 @@ def _two_list_matches(
     budget: int,
     *,
     manual_ordering: bool = False,
+    manual_tables: bool = False,
 ) -> tuple[set[int] | None, int]:
     """All matching signed CRT lifts in [-bound,bound], or no bounded attempt.
 
@@ -191,11 +193,11 @@ def _two_list_matches(
         r2.extend((r, r - m2))
     q = curve.scale(point, curve.prime + 1 - trace)
     g1, g2 = curve.scale(point, modulus * m2), curve.scale(point, modulus * m1)
-    buckets: dict[Point, list[int]] = {}
+    buckets = PointBuckets(manual=manual_tables)
     work = 0
     for r in r1:
         image = curve.add(q, curve.negate(curve.scale(g1, r)))
-        buckets.setdefault(image, []).append(r)
+        buckets.append(image, r)
         work += 1
     matches = set()
     for right in r2:
@@ -203,7 +205,7 @@ def _two_list_matches(
             return None, work
         work += 1
         image = curve.scale(g2, right)
-        for left in buckets.get(image, ()):
+        for left in buckets.get(image):
             if work == budget:
                 return None, work
             work += 1
@@ -229,6 +231,8 @@ def count_points_sea(
     progress: Callable[[PrimeObservation], None] | None = None,
     verify_observations: bool = True,
     manual_ordering: bool = False,
+    manual_group: bool = False,
+    manual_tables: bool = False,
 ) -> SeaCount:
     """Recover the cardinality, using both SEA branches and exact completion.
 
@@ -237,6 +241,10 @@ def count_points_sea(
     certified route; a disagreement is recorded and corrected. Set
     verify_observations=False explicitly to study the faster SEA branches.
     manual_ordering=True selects the proved manual stable ordering route.
+    manual_group=True selects handwritten Euclidean inverses for all point
+    additions and scalar multiplications; the default retains the reference.
+    manual_tables=True uses explicit full-point bucket scans beside the
+    reference hash table, preserving every colliding representative.
 
     At most bitlength(p) x-coordinates are tried for matching points. The
     default two-list work budget is bitlength(p)^2. Exhausting either only
@@ -254,7 +262,7 @@ def count_points_sea(
     root = integer_root(field, 2)
     bound = 2 * root + 2
     prefix = select_odd_auxiliaries(field, bound)
-    curve = WeierstrassCurve(field, a, b)
+    curve = WeierstrassCurve(field, a % field, b % field, manual=manual_group)
     observations = []
     cross_check_residues: dict[int, int] = {}
     ordinary = None
@@ -289,6 +297,7 @@ def count_points_sea(
         matches, spent = _two_list_matches(
             curve, points[0], trace, modulus, restrictions, bound, budget,
             manual_ordering=manual_ordering,
+            manual_tables=manual_tables,
         )
         work += spent
         if matches is None:

@@ -2,9 +2,9 @@
 
 ## Current mathematical queue - 2026-11-05
 
-R0-R4 are source-closed. **R5 is next.** Follow
+R0-R4 are source-closed. **R5 is in progress.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for the entire remaining local
-mathematical work: seven ordered rounds R5-R11, with 35 unfinished packets,
+mathematical work: seven ordered rounds R5-R11, with 33 unfinished packets,
 explicit theorem contracts, dependencies and final evidence artifacts.
 CRT/signed preparation is closed; finish points/tables, matching and
 complete fallback;

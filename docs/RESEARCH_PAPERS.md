@@ -2,8 +2,8 @@
 
 ## Current mathematical execution plan - 2026-11-05
 
-R0-R4 are source-closed. **R5 is next**; seven remaining rounds
-R5-R11 and 35 unfinished packets remain in the authoritative
+R0-R4 are source-closed. **R5 is in progress**; seven remaining rounds
+R5-R11 and 33 unfinished packets remain in the authoritative
 [detailed mathematics plan](PURE_MATH_ROUNDS.md). It assigns every
 currently identified local mathematical gap to an ordered packet, final
 theorem contract, dependency and evidence artifact. The current

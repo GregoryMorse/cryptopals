@@ -55,7 +55,7 @@ stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 | Source-closed | R2 | Actual Atkin parent: all-outcome cost, accepted trace retention and literal host output agreement, with a source/axiom receipt | A6d.2e.4f and complete A6d.2e.4 |
 | Source-closed | R3 | Original entry and actual observation collector: bounded field-test fee, every attempted fast/exact call, returned observations and complete cost | First controller package |
 | Source-closed | R4 | Actual balanced partition, singleton CRT and both complete signed combination lists, with complete cost | CRT/combinations package |
-| Next | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
+| In progress | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
 | Queued | R6 | Actual buckets, all signed matches and full/aborted scans, with complete cost | Matching package |
 | Queued | R7 | Actual refinement/first-return schedule, exact completion, full controller cost and cardinality | Complete A6d.2e.5 |
 | Queued | R8 | Actual tested/selected auxiliary primes and both stopping prefixes bounded by original field size | Prime part of A6e.1 |
@@ -77,7 +77,11 @@ original-input preparation price. All sources and the full standard-axiom
 query pass at 2048 MiB, with 1,132 unchanged prerequisite pins.
 The isolated native check passes 147 updates, 58 group cases and 48 full
 controller cases per host, including both ordering routes. The five R4
-packets are closed; 35 unfinished packets remain. Full controller cost,
+packets are closed. R5.1/R5.2 now pass in 56 component endpoints across
+ten modules, including seven generic key endpoints: all sources and the
+fresh standard-axiom query pass at 2048 MiB, with 1,388 prerequisite pins.
+See [the R5 proof map](SEA_POINT_TABLE_WORK.md). **33 unfinished packets**
+remain across seven unfinished rounds; R5.3 is the current packet. Full controller cost,
 parameters, asymptotics and combined publication remain R5-R11. See
 [SEA_CRT_PREPARATION_WORK.md](SEA_CRT_PREPARATION_WORK.md).
 
@@ -100,7 +104,8 @@ original entry and the entry/collector composition. All eight new sources
 have zero diagnostics; 72 arithmetic cases per host pass. The fresh full
 231-name standard-axiom query and 2,285 prerequisite pins pass. This closes
 **all five R3 packets**. R4 now closes its five packets too, leaving
-**35 unfinished packets within seven unfinished rounds**. See the
+35 packets at the R4 exit; R5.1/R5.2 now leave **33 unfinished packets
+within seven unfinished rounds**. See the
 [current R3 proof map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
@@ -168,8 +173,8 @@ Execute all packets of the current round without waiting for another
 instruction after each file. Save a source-checked packet when it is
 substantial; continue to the round's final exit. A packet is a recovery
 checkpoint, not a new numbered round. The tables below preserve the original
-**45 ordered packets across R3-R11**: ten R3/R4 packets are closed and
-**35 remain across seven rounds**. Their effort was included in the
+**45 ordered packets across R3-R11**: ten R3/R4 packets and the first two
+R5 packets are source-closed; **33 remain across seven rounds**. Their effort was included in the
 original 24-45-hour forecast, rather than additional work. Build waits may be used
 for independent documentation or the next packet's source inspection,
 with one owned Lean compiler and no edits to the compiling source.
@@ -235,7 +240,7 @@ This section is the dispatch contract for the aggressive push. It does not
 create another planning phase. Finish the first unfinished packet, continue
 the other packets of that round, and close the round's full mathematical
 exit. A saved packet does not require a new user instruction. There are
-**seven unfinished rounds**, not 35 additional rounds. The packet tables
+**seven unfinished rounds**, containing 33 unfinished packets. The packet tables
 below remain the detailed ordered task list.
 
 At each launch read this board, the current round's proof map and receipt,
@@ -249,7 +254,7 @@ final evidence gate together in the same round.
 | --- | --- | --- | --- |
 | R3, source-closed | All R3.1–R3.5 pass. Reuse their final receipt. | `SEAObservationEntryWork`, `SEAObservationEntryCollection` and the complete fast/certification/collector packages | Once-only bounded field-predicate/guard cost, generated collection and exact cache/witness/count meaning pass. Prime-field validity and the raw byte-provider length contract remain explicit; entropy laws stay delegated. |
 | R4, source-closed | All R4.1-R4.5 pass. Reuse the 95-name receipt. | Ten `SEACrt*` modules in the CRT proof map | Computed singleton state, actual stable order/greedy groups, exact canonical solution sets and signed source lists, full preparation/rejection price. Selector domain remains explicit until R8. |
-| R5, next | R5.1 point scan → R5.2 prechecks → R5.3 tables → R5.4 cost → R5.5 evidence | Bounded coordinate loop in `count_points_sea`, `_two_list_matches` scalar/group preparation; existing square-root, affine and scalar proofs | Actual bounded points and reached group/table entries, every exceptional/rejected branch and complete construction cost. No point-existence or cheap group-operation premise. |
+| R5, in progress | R5.1/R5.2 source-closed → R5.3 tables → R5.4 cost → R5.5 evidence | Passed point/group/key component receipt; actual manual buckets and `_two_list_matches` group preparation | Every computed table entry, duplicate key/value, scalar width and complete preparation cost. No point-existence or cheap group-operation premise. |
 | R6 | R6.1 buckets → R6.2 signs → R6.3 scans → R6.4 cost → R6.5 evidence | Actual bucket insertion/lookup, right representatives and budget checks in `_two_list_matches` | Every colliding entry and both signed classes survive a completed scan. Aborted scans return no completeness certificate; all visited work is paid. |
 | R7 | R7.1 resolve → R7.2 refinement → R7.3 exact completion → R7.4 full theorem → R7.5 evidence/reforecast | `count_points_sea.resolve`, `finish`, the observation loop, pending sort and final certification; matching C# control | Full first-return/fallback schedule, exact actual cardinality, termination and total controller arithmetic price. Prove unchecked fast-call domains or account for their actual errors; accepted-return soundness alone does not prove total completion. |
 | R8 | R8.1 primality loop → R8.2 traversal → R8.3 prefixes → R8.4 domains/cost → R8.5 evidence | `schoof_primes.py` / `SchoofPrimes.cs`, both source stopping policies and existing auxiliary-prefix proofs | Actual tested/rejected/emitted prime schedule and product coverage bounded in original input size, including characteristic skips and last overshoot. No supplied ideal prime stream. |
@@ -419,6 +424,13 @@ Exit: priced, complete, signed CRT inputs for the actual matching stage;
 neither a proposed trace nor an ideal balanced table is an input.
 
 ## R5 — points, group prechecks and actual tables
+
+R5.1/R5.2 are source-closed in the
+[56-name component receipt](SEA_POINT_TABLE_WORK.md), including seven
+generic full-point key endpoints. All ten sources and the query pass at
+2048 MiB. The native check covers 1,923 root cases, 5,952 group operations
+per route, 80 bucket-query checks per host across both routes and 120 C# /
+240 Python controller cases. R5.3-R5.5 remain before this round closes.
 
 | Packet | Concrete work and required result |
 | --- | --- |

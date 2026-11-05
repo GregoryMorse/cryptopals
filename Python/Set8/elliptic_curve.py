@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from .number_theory import pow_mod_manual
+from .number_theory import inverse, pow_mod_manual
 from .prime_field import legendre_manual, square_root_manual
 
 Point = tuple[int, int] | None
@@ -61,6 +61,7 @@ class WeierstrassCurve:
     prime: int
     a: int
     b: int
+    manual: bool = False
 
     def contains(self, point: Point) -> bool:
         if point is None:
@@ -89,12 +90,15 @@ class WeierstrassCurve:
         if left == right:
             if y1 == 0:
                 return None
-            # CPython's modular inverse is the same extended-Euclid operation as
-            # number_theory.inverse, executed in C for the millions of additions
-            # made by the full-size interval attacks.
-            slope = (3 * x1 * x1 + self.a) * pow(2 * y1, -1, self.prime)
+            numerator, denominator = 3 * x1 * x1 + self.a, 2 * y1
         else:
-            slope = (y2 - y1) * pow(x2 - x1, -1, self.prime)
+            numerator, denominator = y2 - y1, x2 - x1
+        reciprocal = (
+            inverse(denominator, self.prime)
+            if self.manual
+            else pow(denominator, -1, self.prime)
+        )
+        slope = numerator * reciprocal
         slope %= self.prime
         x3 = (slope * slope - x1 - x2) % self.prime
         result = (x3, (slope * (x1 - x3) - y1) % self.prime)
@@ -118,7 +122,7 @@ class WeierstrassCurve:
 
     def point_from_x(self, x: int, *, manual: bool = False) -> Point:
         x %= self.prime
-        square_root = square_root_manual if manual else tonelli_shanks
+        square_root = square_root_manual if manual or self.manual else tonelli_shanks
         root = square_root(x * x * x + self.a * x + self.b, self.prime)
         return None if root is None else (x, root)
 

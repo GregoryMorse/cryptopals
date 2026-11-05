@@ -93,7 +93,8 @@ internal static class SeaPointCount
 
     private static (HashSet<BigInteger>? Matches, long Work) TwoListMatches(
         WeierstrassCurve curve, EcPoint point, BigInteger trace, BigInteger modulus,
-        List<SeaPrimeObservation> restrictions, BigInteger bound, int budget, bool manualOrdering = false)
+        List<SeaPrimeObservation> restrictions, BigInteger bound, int budget, bool manualOrdering = false,
+        bool manualTables = false)
     {
         List<SeaPrimeObservation>[] groups = [[], []];
         BigInteger[] counts = [1, 1];
@@ -123,13 +124,12 @@ internal static class SeaPointCount
         }
         EcPoint? q = curve.Scale(point, curve.Prime + 1 - trace);
         EcPoint? g1 = curve.Scale(point, modulus * m2), g2 = curve.Scale(point, modulus * m1);
-        var buckets = new Dictionary<(bool Infinity, BigInteger X, BigInteger Y), List<BigInteger>>();
+        var buckets = new SeaPointBuckets(manualTables);
         long work = 0;
         foreach (BigInteger r in r1)
         {
             var key = PointKey(curve.Add(q, curve.Negate(curve.Scale(g1, r))));
-            if (!buckets.TryGetValue(key, out var bucket)) buckets[key] = bucket = [];
-            bucket.Add(r);
+            buckets.Add(key, r);
             ++work;
         }
         var matches = new HashSet<BigInteger>();
@@ -138,8 +138,7 @@ internal static class SeaPointCount
             if (work == budget) return (null, work);
             ++work;
             var key = PointKey(curve.Scale(g2, right));
-            if (!buckets.TryGetValue(key, out var bucket)) continue;
-            foreach (BigInteger left in bucket)
+            foreach (BigInteger left in buckets.Get(key))
             {
                 if (work == budget) return (null, work);
                 ++work;
@@ -155,7 +154,7 @@ internal static class SeaPointCount
 
     internal static SeaCountResult Count(BigInteger a, BigInteger b, BigInteger field,
         bool integerRelation = false, int? matchingBudget = null, Action<SeaPrimeObservation>? progress = null,
-        bool verifyObservations = true, bool manualOrdering = false)
+        bool verifyObservations = true, bool manualOrdering = false, bool manualTables = false)
     {
         if (field < 5 || NumberTheory.Mod(4 * a * a * a + 27 * b * b, field).IsZero)
             throw new ArgumentException("Expected a smooth curve over a prime field of at least five.");
@@ -166,7 +165,7 @@ internal static class SeaPointCount
         if (budget < 0) throw new ArgumentOutOfRangeException(nameof(matchingBudget));
         BigInteger root = OrderCertificates.IntegerSqrt(field), bound = 2 * root + 2;
         int[] prefix = SchoofPrimes.SelectOdd(field, bound);
-        var curve = new WeierstrassCurve(field, a, b);
+        var curve = new WeierstrassCurve(field, NumberTheory.Mod(a, field), NumberTheory.Mod(b, field));
         var observations = new List<SeaPrimeObservation>();
         var crossCheckResidues = new Dictionary<int, int>();
         (int Ell, int Residue)? ordinary = null;
@@ -191,7 +190,8 @@ internal static class SeaPointCount
             foreach (var item in restrictions) fullModulus *= item.Ell;
             if (modulus > 2 * bound) return trace <= bound ? trace : trace - modulus;
             if (fullModulus <= 2 * bound || points.Count == 0 || verifyObservations) return null;
-            var (matches, spent) = TwoListMatches(curve, points[0], trace, modulus, restrictions, bound, budget, manualOrdering);
+            var (matches, spent) = TwoListMatches(curve, points[0], trace, modulus, restrictions, bound, budget,
+                manualOrdering, manualTables);
             work += spent;
             if (matches is null) return null;
             foreach (EcPoint point in points.Skip(1))

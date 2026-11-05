@@ -10,8 +10,8 @@ lists and original-input preparation/rejection costs compose. See the
 [proof map](SEA_CRT_PREPARATION_WORK.md) and
 [receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
 
-**Next: R5, bounded points, group prechecks and actual tables.** Follow
-the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with 35 packets.
+**R5 is in progress: bounded points, group prechecks and actual tables.** Follow
+the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with 33 unfinished packets.
 Three coarse source gates plus fresh combined publication remain; the
 published combined baseline stays 8,691. The isolated CRT/order/controller
 check passes 147/58/48 cases per host. Complete SEA/whole-challenge closure
