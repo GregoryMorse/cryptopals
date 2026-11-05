@@ -10,6 +10,10 @@ namespace Cryptopals.SEAAtkinDegreeOrdersBounds
 
 open SEAAtkinDegreeInput SEAAtkinFrobeniusSeedWork SEAAtkinDegreePrices SEAAtkinDegreeOrdersWork
 
+attribute [local irreducible] SEAAtkinDegreeCacheWork.call SEAAtkinDegreeCacheWork.callBudget SEAAtkinDegreeCacheWork.growthBudget
+attribute [local irreducible] SEAAtkinDegreeProperWork.scan SEAAtkinDegreeProperWork.checkBudget
+attribute [local irreducible] SEAAtkinDivisorPrograms.compute SEAAtkinDivisorWork.budget
+
 theorem closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
     (level : 1≤ell) (shape : Shape p ell input) (orders : List Nat) (state : Runtime)
     (within : ∀ order∈orders,order≤ell+1) (safe : BoundedRuntime p (ell+1) state)
@@ -38,6 +42,7 @@ theorem closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtki
             SEAAtkinDegreeCacheWork.callBudget host p ell := first.2.2.2
         have compare : comparisonCost power.value x≤comparisonBudget p (ell+1) :=
           comparison_cost p (ell+1) power.value (by omega) first.1
+        dsimp only
         split
         · let factors := SEAAtkinDivisorPrograms.compute host order
           let proper := SEAAtkinDegreeProperWork.scan host p ell input level shape order factors.factors power.state

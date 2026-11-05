@@ -36,6 +36,9 @@ noncomputable def scan (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input :
 def checkBudget (host : Bool) (p ell : Nat) : Nat := SEAAtkinDegreeCacheWork.callBudget host p ell+
   SEAAtkinDegreeFixedWork.budget p ell+3*natUnit (ell+1)+10
 
+attribute [local irreducible] SEAAtkinDegreeCacheWork.call SEAAtkinDegreeCacheWork.callBudget SEAAtkinDegreeCacheWork.growthBudget
+attribute [local irreducible] SEAAtkinDegreeFixedWork.compute SEAAtkinDegreeFixedWork.budget
+
 theorem control_cost (ell order divisor remaining : Nat) (ho : order≤ell+1) (hd : divisor≤ell+1) (hr : remaining≤ell+1) :
     controlCost order divisor remaining≤3*natUnit (ell+1)+8 := by
   have a := nat_charge (ell+1) order divisor (by omega) (by omega)

@@ -58,10 +58,9 @@ theorem closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtki
   have exponentBound : iterations.size≤cap ell := Nat.size_le_size within
   have actual := SEAAtkinFrobeniusScanBounds.closed host p (cap ell) q 0 iterations x state (Nat.zero_le _) length
     (by simpa only [Nat.zero_add] using exponentBound) (x_bound p _ q.large) (by simpa only [qlength] using safe)
-  have valueBound : Bounded p.size (ell+1) (call host p ell input level shape iterations state).value := by
-    simpa only [qlength] using actual.1
-  have stateBound : BoundedRuntime p (ell+1) (call host p ell input level shape iterations state).state := by
-    simpa only [qlength] using actual.2.1
+  rw [qlength] at actual
+  have valueBound : Bounded p.size (ell+1) (call host p ell input level shape iterations state).value := actual.1
+  have stateBound : BoundedRuntime p (ell+1) (call host p ell input level shape iterations state).state := actual.2.1
   have finalLength : (call host p ell input level shape iterations state).state.powers.length≤cap ell := by
     rw [length_exact]
     exact max_le length exponentBound
@@ -69,8 +68,7 @@ theorem closed (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtki
   let result := call host p ell input level shape iterations state
   have price : result.cost≤result.extensions*growthBudget host p ell+
       result.selected*SEAAtkinFrobeniusStepWork.selectionBudget host p (ell+1) (cap ell)+
-        iterations.size*SEAAtkinFrobeniusScanBounds.roundBudget (cap ell)+1 := by
-    simpa only [qlength] using actual.2.2
+        iterations.size*SEAAtkinFrobeniusScanBounds.roundBudget (cap ell)+1 := actual.2.2
   have selected : result.selected≤cap ell :=
     (SEAAtkinFrobeniusScanWork.selected_exact host p q 0 iterations x state).le.trans
       ((SchoofBinaryPowerWork.ones_bound iterations).trans exponentBound)

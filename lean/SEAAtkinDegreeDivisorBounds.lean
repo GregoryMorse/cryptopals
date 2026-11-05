@@ -30,7 +30,7 @@ theorem strip_mono (left right : Nat) (le : left≤right) : stripUnit left≤str
   gcongr
 
 theorem outer_mono (left right : Nat) (le : left≤right) : outerUnit left≤outerUnit right := by
-  unfold outerUnit guardBudget checkBudget incrementBudget appendBudget stripUnit divideBudget finishBudget unit
+  simp only [outerUnit,guardBudget,checkBudget,incrementBudget,appendBudget,stripUnit,divideBudget,finishBudget,unit]
   gcongr
 
 theorem budget_mono (left right : Nat) (le : left≤right) : SEAAtkinDivisorWork.budget left≤SEAAtkinDivisorWork.budget right := by

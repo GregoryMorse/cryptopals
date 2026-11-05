@@ -15,7 +15,7 @@ def natUnit (degree : Nat) : Nat := (2*(degree+2).size+1)^2
 def cellUnit (bits : Nat) : Nat := (2*bits+1)^2+4
 
 theorem nat_charge (degree left right : Nat) (hl : left≤degree+2) (hr : right≤degree+2) :
-    charge left right≤natUnit degree :=
+    SchoofSchoolbookWork.charge (left : Int) (right : Int)≤natUnit degree :=
   charge_bound left right (degree+2).size
     (by simpa only [Int.natAbs_natCast] using Nat.size_le_size hl)
     (by simpa only [Int.natAbs_natCast] using Nat.size_le_size hr)

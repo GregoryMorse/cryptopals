@@ -50,7 +50,7 @@ theorem power_bounded (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : 
 
 theorem power_normalized (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
     (level : 1≤ell) (shape : Shape p ell input) :
-    normalizeFieldArray p (compute host p ell input level shape).state.powers[0]!=
+    normalizeFieldArray p (compute host p ell input level shape).state.powers[0]! =
       (compute host p ell input level shape).state.powers[0]! := by
   have within : 0<(compute host p ell input level shape).state.powers.length := by rw [seed_length]; omega
   have member := List.getElem_mem within

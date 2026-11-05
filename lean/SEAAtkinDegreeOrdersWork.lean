@@ -21,10 +21,10 @@ structure Report where
   properChecks : Nat
   factorizations : Nat
 
-def guardCost (ell order : Nat) : Nat := SchoofSchoolbookWork.charge order (ell+1)+
-  SchoofSchoolbookWork.charge (ell+1) order+SchoofSchoolbookWork.charge ((ell+1)%order) 0+6
-def advanceCost (order : Nat) : Nat := SchoofSchoolbookWork.charge order 1+SchoofSchoolbookWork.charge (order+1) 0+4
-def terminalCost (ell : Nat) : Nat := SchoofSchoolbookWork.charge (ell+2) (ell+1)+3
+def guardCost (ell order : Nat) : Nat := SchoofSchoolbookWork.charge (order : Int) ((ell+1 : Nat) : Int)+
+  SchoofSchoolbookWork.charge ((ell+1 : Nat) : Int) (order : Int)+SchoofSchoolbookWork.charge (((ell+1)%order : Nat) : Int) 0+6
+def advanceCost (order : Nat) : Nat := SchoofSchoolbookWork.charge (order : Int) 1+SchoofSchoolbookWork.charge ((order+1 : Nat) : Int) 0+4
+def terminalCost (ell : Nat) : Nat := SchoofSchoolbookWork.charge ((ell+2 : Nat) : Int) ((ell+1 : Nat) : Int)+3
 
 noncomputable def scan (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : SEAAtkinDegreeInput.Input p)
     (level : 1≤ell) (shape : Shape p ell input) : List Nat→Runtime→Report
@@ -54,18 +54,22 @@ def extraBudget (host : Bool) (p ell : Nat) : Nat := SEAAtkinDivisorWork.budget 
   (SEAAtkinDegreeCacheWork.cap ell-1)*SEAAtkinDegreeProperWork.checkBudget host p ell+1
 def terminalBudget (ell : Nat) : Nat := natUnit (ell+1)+3
 
+attribute [local irreducible] SEAAtkinDegreeCacheWork.call SEAAtkinDegreeCacheWork.callBudget SEAAtkinDegreeCacheWork.growthBudget
+attribute [local irreducible] SEAAtkinDegreeProperWork.scan SEAAtkinDegreeProperWork.checkBudget
+attribute [local irreducible] SEAAtkinDivisorPrograms.compute SEAAtkinDivisorWork.budget
+
 theorem guard_cost (ell order : Nat) (within : order≤ell+1) : guardCost ell order≤3*natUnit (ell+1)+6 := by
   have first := nat_charge (ell+1) order (ell+1) (by omega) (by omega)
   have second := nat_charge (ell+1) (ell+1) order (by omega) (by omega)
   have remBound := Nat.mod_le (ell+1) order
-  have third : SchoofSchoolbookWork.charge ((ell+1)%order) (0 : Int)≤natUnit (ell+1) :=
+  have third : SchoofSchoolbookWork.charge (((ell+1)%order : Nat) : Int) (0 : Int)≤natUnit (ell+1) :=
     nat_charge (ell+1) ((ell+1)%order) 0 (by omega) (by omega)
   unfold guardCost
   omega
 
 theorem advance_cost (ell order : Nat) (within : order≤ell+1) : advanceCost order≤2*natUnit (ell+1)+4 := by
   have first : SchoofSchoolbookWork.charge order (1 : Int)≤natUnit (ell+1) := nat_charge (ell+1) order 1 (by omega) (by omega)
-  have second : SchoofSchoolbookWork.charge (order+1) (0 : Int)≤natUnit (ell+1) := nat_charge (ell+1) (order+1) 0 (by omega) (by omega)
+  have second : SchoofSchoolbookWork.charge ((order+1 : Nat) : Int) (0 : Int)≤natUnit (ell+1) := nat_charge (ell+1) (order+1) 0 (by omega) (by omega)
   unfold advanceCost
   omega
 
@@ -80,7 +84,8 @@ theorem rounds_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (input : S
   | cons order rest ih =>
       rw [scan]
       split
-      · split
+      · dsimp only
+        split
         · simp only [List.length_cons]; omega
         · exact Nat.add_le_add_right (ih _) 1
       · exact Nat.add_le_add_right (ih _) 1
@@ -93,7 +98,8 @@ theorem order_calls_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (inpu
   | cons order rest ih =>
       rw [scan]
       split
-      · split
+      · dsimp only
+        split
         · exact Nat.le_refl _
         · exact Nat.add_le_add_right (ih _) 1
       · exact (ih _).trans (Nat.le_add_right _ _)
@@ -106,7 +112,8 @@ theorem factorization_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (in
   | cons order rest ih =>
       rw [scan]
       split
-      · split
+      · dsimp only
+        split
         · exact Nat.le_refl _
         · exact ih _
       · exact ih _
@@ -120,7 +127,8 @@ theorem proper_checks_bound (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (in
   | cons order rest ih =>
       rw [scan]
       split
-      · split
+      · dsimp only
+        split
         · exact (SEAAtkinDegreeProperWork.checks_bound host p ell input level shape order _ _).trans
             (SEAAtkinDegreeDivisorBounds.factor_count host ell order (within order List.mem_cons_self))
         · exact ih _ (fun n member => within n (List.mem_cons_of_mem order member))
@@ -141,10 +149,16 @@ theorem extensions_balance (host : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (inp
         (SEAAtkinDivisorPrograms.compute host order).factors power.state
       rw [scan]
       split
-      · split
-        · change _=state.powers.length+(power.extensions+_)
+      · dsimp only
+        split
+        · let checked := SEAAtkinDegreeProperWork.scan host p ell input level shape order
+            (SEAAtkinDivisorPrograms.compute host order).factors power.state
+          have checkedBalance : checked.state.powers.length=power.state.powers.length+checked.extensions := proper
+          change checked.state.powers.length=state.powers.length+(power.extensions+checked.extensions)
           omega
-        · change _=state.powers.length+(power.extensions+_)
+        · let tail := scan host p ell input level shape rest power.state
+          have tailBalance : tail.state.powers.length=power.state.powers.length+tail.extensions := later
+          change tail.state.powers.length=state.powers.length+(power.extensions+tail.extensions)
           omega
       · exact ih state
 
