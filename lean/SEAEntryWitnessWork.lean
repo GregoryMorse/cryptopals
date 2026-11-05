@@ -33,6 +33,38 @@ def chain (n : Nat) : Nat → Nat → Report
 def chainBits (n : Nat) : Nat := n.size + 4
 def chainUnit (n : Nat) : Nat := SEAFieldPowerWork.unitBudget n + 4 * (2 * chainBits n + 1)^2 + 13
 
+def normalizationCost (n value : Nat) : Nat :=
+  charge value n + charge ((value : Int).tmod n) n +
+    charge ((value : Int).tmod n + n) n + charge n 0 + 10
+
+def normalizationBudget (n : Nat) : Nat := 4 * (2 * (n.size + 1) + 1)^2 + 10
+
+theorem csharp_normalization_value (n value : Nat) (within : value < n) :
+    (((value : Int).tmod n + n).tmod n) = value := by
+  have nonnegative : (0 : Int) ≤ value := by omega
+  have canonical : (value : Int) % n = value := Int.emod_eq_of_lt nonnegative (by exact_mod_cast within)
+  have first : (value : Int).tmod n = value := by
+    rw [Int.tmod_eq_emod, ite_eq_left (Or.inl nonnegative)]
+    simp only [Int.natCast_zero, sub_zero, canonical]
+  rw [first, Int.tmod_eq_emod, ite_eq_left (Or.inl (by omega : (0 : Int) ≤ (value : Int) + n))]
+  simp [canonical]
+
+theorem csharp_normalization_cost (n value : Nat) (positive : 0 < n) (within : value < n) :
+    normalizationCost n value ≤ normalizationBudget n := by
+  have valueBits := Nat.size_le_size (Nat.le_of_lt within)
+  have remainder := SEASeriesReductionWork.signed_remainder_bits value n positive
+  have shifted := SEASeriesReductionWork.shifted_remainder_bits value n positive
+  have first := charge_bound value n (n.size + 1)
+    (by simp only [Int.natAbs_natCast]; omega) (by simp only [Int.natAbs_natCast]; omega)
+  have second := charge_bound ((value : Int).tmod n) n (n.size + 1)
+    (by omega) (by simp only [Int.natAbs_natCast]; omega)
+  have third := charge_bound ((value : Int).tmod n + n) n (n.size + 1)
+    shifted (by simp only [Int.natAbs_natCast]; omega)
+  have fourth := charge_bound n 0 (n.size + 1)
+    (by simp only [Int.natAbs_natCast]; omega) (by simp)
+  unfold normalizationCost normalizationBudget
+  omega
+
 theorem power_reference (csharp : Bool) (n basis exponent : Nat) (positive : 0 < n) :
     (SEAFieldPowerWork.compute csharp n basis exponent).value.toNat =
       ModularArithmetic.powMod basis exponent n := by
@@ -113,7 +145,8 @@ def compute (csharp : Bool) (n basis odd shifts : Nat) : Report :=
   if reduced == 0 then ⟨true, 0, initialFee + 1⟩ else
     let powered := SEAFieldPowerWork.compute csharp n reduced odd
     let value := powered.value.toNat
-    let paid := initialFee + powered.cost + decisionCost n value shifts
+    let paid := initialFee + powered.cost +
+      (if csharp then normalizationCost n reduced else 0) + decisionCost n value shifts
     if value == 1 || value == n - 1 then ⟨true, 0, paid + 1⟩ else
       let later := chain n value (shifts - 1)
       ⟨later.accepted, later.squares, paid + later.work + 2⟩
@@ -122,7 +155,7 @@ def bits (n inputBits : Nat) : Nat := n.size + inputBits + 4
 
 def budget (n inputBits : Nat) : Nat :=
   7 * (2 * bits n inputBits + 1)^2 + 16 +
-    SEAFieldPowerWork.budget n n.size n.size + n.size * chainUnit n
+    SEAFieldPowerWork.budget n n.size n.size + normalizationBudget n + n.size * chainUnit n
 
 theorem computed_acceptance (csharp : Bool) (n basis odd shifts : Nat) (positive : 0 < n) :
     (compute csharp n basis odd shifts).accepted =
@@ -160,6 +193,11 @@ theorem complete_cost (csharp : Bool) (n basis odd shifts inputBits : Nat) (posi
   have subtractFee := charge_bound n 1 (bits n inputBits)
     (by simp only [Int.natAbs_natCast]; unfold bits; omega)
     (by change 1 ≤ bits n inputBits; unfold bits; omega)
+  have normalized := csharp_normalization_cost n (basis % n) positive reducedBound
+  have normalizationFee : (if csharp then normalizationCost n (basis % n) else 0) ≤ normalizationBudget n := by
+    split
+    · exact normalized
+    · exact Nat.zero_le _
   have powered := SEAFieldPowerWork.complete_cost csharp n n.size n.size odd positive (basis % n : Nat)
     (by simpa only [Int.natAbs_natCast] using reducedBits) (Nat.size_le_size oddBound)
   have canonical := SEAFieldPowerWork.compute_canonical csharp n positive (basis % n : Nat) odd

@@ -1,0 +1,689 @@
+{
+  "recordedAtUtc": "2026-11-05T16:57:47.661156+00:00",
+  "passed": true,
+  "scope": "Manual/reference field-test arithmetic and exact bounded byte consumption; isolated three-source C# build. No probability or primality-from-Boolean claim.",
+  "sourceSha256": {
+    "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
+    "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "Python/entropy.py": "e710a08e8ff86ac3ed32c6255eb9d0c03ec70f4a3cddc13032539d7987e22329",
+    "Python/reliability.py": "134ea1de9089aa4289ec14f8e9373f4123bf97c5723f6d5a141ca97742cb36f5"
+  },
+  "scriptSha256": "5388a4f417dd38fbb8996207a3af6e904e10896c154f16b409984ed96b187436",
+  "casesPerHost": 72,
+  "records": [
+    {
+      "value": "0",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "0",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "0",
+      "mode": "reject",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "0",
+      "mode": "reject",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "0",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "0",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "reject",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "reject",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "1",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "reject",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "reject",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "2",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "reject",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "reject",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "37",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "reject",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "reject",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "41",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "reject",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "reject",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "73",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "reject",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "reject",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "341550071728321",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "reject",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "reject",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "3825123056546413051",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "reject",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "reject",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "18446744073709551557",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "zero",
+      "manual": false,
+      "status": "accept",
+      "calls": 80,
+      "bytes": 1280,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "zero",
+      "manual": true,
+      "status": "accept",
+      "calls": 80,
+      "bytes": 1280,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "reject",
+      "manual": false,
+      "status": "exhausted",
+      "calls": 256,
+      "bytes": 4096,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "reject",
+      "manual": true,
+      "status": "exhausted",
+      "calls": 256,
+      "bytes": 4096,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "last",
+      "manual": false,
+      "status": "accept",
+      "calls": 335,
+      "bytes": 5360,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105727",
+      "mode": "last",
+      "manual": true,
+      "status": "accept",
+      "calls": 335,
+      "bytes": 5360,
+      "widths": [
+        16
+      ]
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "reject",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "reject",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "170141183460469231731687303715884105729",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 0,
+      "bytes": 0,
+      "widths": []
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "zero",
+      "manual": false,
+      "status": "reject",
+      "calls": 1,
+      "bytes": 25,
+      "widths": [
+        25
+      ]
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "zero",
+      "manual": true,
+      "status": "reject",
+      "calls": 1,
+      "bytes": 25,
+      "widths": [
+        25
+      ]
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "reject",
+      "manual": false,
+      "status": "exhausted",
+      "calls": 256,
+      "bytes": 6400,
+      "widths": [
+        25
+      ]
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "reject",
+      "manual": true,
+      "status": "exhausted",
+      "calls": 256,
+      "bytes": 6400,
+      "widths": [
+        25
+      ]
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "last",
+      "manual": false,
+      "status": "reject",
+      "calls": 256,
+      "bytes": 6400,
+      "widths": [
+        25
+      ]
+    },
+    {
+      "value": "100433627766186892221372630609062766858404681029709092356097",
+      "mode": "last",
+      "manual": true,
+      "status": "reject",
+      "calls": 256,
+      "bytes": 6400,
+      "widths": [
+        25
+      ]
+    }
+  ]
+}

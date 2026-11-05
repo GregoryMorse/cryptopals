@@ -11,7 +11,7 @@ and aborted outcomes retain their full arithmetic price. Prime-field
 validity is an explicit mathematical domain, not a probable-prime inference. -/
 namespace Cryptopals.SEAObservationEntryCollection
 
-open SEAObservationStepContext
+open SEAObservationStepContext SchoofPrimeResidue
 
 variable {p : Nat} [Fact (Nat.Prime p)]
 
@@ -57,8 +57,7 @@ theorem rejected_no_collection (config : Configuration p) (raw : Option Int) (ro
       (run config raw rounds cap tables steps).work =
         (SEAObservationEntryWork.compute config.csharp p config.a config.b raw rounds cap tables).work + 1 ∧
       (run config raw rounds cap tables steps).retained = 0 := by
-  simp only [run, rejected, Bool.false_eq_true, ite_false]
-  exact ⟨rfl, rfl, rfl⟩
+  simp [run, rejected]
 
 theorem accepted_collection (config : Configuration p) (raw : Option Int) (rounds cap : Nat)
     (tables : SEAEntryPrimalityWork.Tables) (steps : List (Auxiliary p))

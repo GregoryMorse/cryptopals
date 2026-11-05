@@ -57,11 +57,11 @@ theorem accepted_iff (csharp : Bool) (p : Nat) (a b : Int) (raw : Option Int)
   split
   · rename_i curve
     cases tested : (SEAEntryPrimalityWork.compute csharp p rounds cap tables).value with
-    | none => simp only [tested, reduceCtorEq, Bool.false_eq_true, false_and, and_false]
+    | none => simp_all
     | some value =>
-        cases value <;>
-          simp only [tested, Bool.false_eq_true, reduceCtorEq, false_and, and_false,
-            curve, true_and, and_true] <;> split <;> simp_all only [ite_true, ite_false, Bool.false_eq_true]
+        cases value with
+        | false => simp_all
+        | true => by_cases allowed : 0 ≤ matchingValue p raw <;> simp [allowed, curve]
   · rename_i rejected
     simp only [Bool.false_eq_true, rejected, false_and]
 
@@ -74,8 +74,8 @@ theorem calls_exactly_once (csharp : Bool) (p : Nat) (a b : Int) (raw : Option I
   split
   · split
     · rfl
-    · split <;> rfl
     · rfl
+    · split <;> rfl
   · rfl
 
 theorem calls_le_one (csharp : Bool) (p : Nat) (a b : Int) (raw : Option Int)
@@ -90,8 +90,7 @@ theorem rejected_curve (csharp : Bool) (p : Nat) (a b : Int) (raw : Option Int)
     (compute csharp p a b raw rounds cap tables).failure = some .curve ∧
       (compute csharp p a b raw rounds cap tables).primalityCalls = 0 ∧
       (compute csharp p a b raw rounds cap tables).work = (SEAObservationCurveEntry.compute csharp p a b).work + 1 := by
-  simp only [compute, rejected, Bool.false_eq_true, ite_false]
-  exact ⟨rfl, rfl, rfl⟩
+  simp [compute, rejected]
 
 theorem accepted_curve (csharp : Bool) (p : Nat) (a b : Int) (raw : Option Int)
     (rounds cap : Nat) (tables : SEAEntryPrimalityWork.Tables)
@@ -108,11 +107,10 @@ theorem complete_cost (csharp : Bool) (p : Nat) (a b : Int) (raw : Option Int)
   unfold compute
   dsimp only
   split
-  · dsimp only
-    split
-    · dsimp only; unfold budget; omega
-    · split <;> dsimp only <;> unfold budget <;> omega
-    · dsimp only; unfold budget; omega
-  · dsimp only; unfold budget; omega
+  · split
+    · dsimp only [budget]; omega
+    · dsimp only [budget]; omega
+    · split <;> dsimp only [budget] <;> omega
+  · dsimp only [budget]; omega
 
 end Cryptopals.SEAObservationEntryWork

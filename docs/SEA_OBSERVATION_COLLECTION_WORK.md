@@ -213,36 +213,64 @@ callback needs its own state-preservation and actual-work contract. No
 arbitrary callback is assumed cheap or allowed to invalidate the model's
 state silently. R7 composes that incremental control with resolution.
 
-## Exact remaining R3 obligations
+## Original entry and bounded field-predicate arithmetic
 
-R3.1/R3.5 implementation WIP now has eight new sources: `SEAEntryByteWork`,
-`SEAEntrySamplerWork`, `SEAEntrySplitWork`, `SEAEntryWitnessWork`,
-`SEAEntryScreenWork`, `SEAEntryPrimalityWork`, `SEAObservationEntryWork`
-and `SEAObservationEntryCollection`. Byte decoding, full bounded rejection
-sampling and once-only power-of-two splitting pass source checks at
-2048 MiB with zero diagnostics. The remaining sources are being checked;
-no full entry or R3 round closure is claimed yet.
+The final R3.1/R3.5 package has **66 new endpoints across eight modules**.
+All eight sources pass with zero diagnostics: six at 2048 MiB and the two
+curve/collector wrappers at 3072 MiB. The complete 231-name R3 exact-name
+audit and round receipt remain pending; R3 is not yet closed.
 
-The intended complete fee includes the two short-circuit small-number
-passes, the shared split, all seven fixed bases or the configured sampled
-bases, every manual binary power/repeated square, every rejected byte word
-and bounded exhaustion, followed by the matching-budget guard. Raw byte
-tables are arbitrary well-formed byte-provider outputs, not successful
-sampling transcripts. Entropy-provider runtime and distribution remain
-explicitly outside the arithmetic contract; a probable-prime result is
-never used to establish the prime-field premise. The final composition
-pays the entire entry once and executes no collector after entry rejection.
+| Module | Endpoints | Mathematical contract |
+| --- | --- | --- |
+| [SEAEntryByteWork](../lean/SEAEntryByteWork.lean) | 8 | Actual manual big-endian byte fold; every unreduced accumulator, multiply/add and complete decode price is bounded by the original byte width. |
+| [SEAEntrySamplerWork](../lean/SEAEntrySamplerWork.lean) | 9 | Actual first-success masked sampler, bounded draw count, exact full draw count on exhaustion, returned range and complete work on arbitrary well-formed raw byte tables. |
+| [SEAEntrySplitWork](../lean/SEAEntrySplitWork.lean) | 8 | The once-only division-by-two loop refines the existing split, preserves the exact odd-times-power-of-two identity, and has derived shift/operand/work bounds. |
+| [SEAEntryWitnessWork](../lean/SEAEntryWitnessWork.lean) | 10 | Actual modular-power and repeated-square witness value, existing strong-witness source erasure, all-outcome price and the C# entry's unconditional two-remainder normalization fee/value. |
+| [SEAEntryScreenWork](../lean/SEAEntryScreenWork.lean) | 7 | Two separate short-circuit passes over the actual twelve small values: membership, then lower guard and trial remainders. Every reached comparison/remainder is priced. |
+| [SEAEntryPrimalityWork](../lean/SEAEntryPrimalityWork.lean) | 10 | Complete actual schedule: shared split, seven fixed bases below `2^64`, or the configured bounded sampled witnesses. Derives all loop fees, witness/sampler/draw bounds and at most one split without a successful-sampling premise. |
+| [SEAObservationEntryWork](../lean/SEAObservationEntryWork.lean) | 6 | Original curve guard, exactly one reached field predicate, its input/sampling abort or rejection, then the late explicit/default matching-budget guard. Complete entry price and exact acceptance condition. |
+| [SEAObservationEntryCollection](../lean/SEAObservationEntryCollection.lean) | 8 | Composes once-only entry and generated collection, skips the collector after entry rejection, preserves verified trace/cache/count meaning, and prices full or reached-prefix work plus retained retry potential. |
 
-1. **Rest of R3.1:** complete the once-only original entry and initial
-   primality-predicate fee accounting. The original curve guard and fresh
-   Schoof domain are proved above; redundant C# validation has now been
-   removed from the controller's exact-call loop. Keep the prime-field
-   mathematical domain explicit until the separately assigned
-   caller/primality work supplies it.
-2. **R3.5:** compose the once-only entry fee with the collector theorem,
-   complete the round's exact-name source/axiom/dependency
-   receipt and round commit. Selected-prefix size/domain remain explicitly
-   assigned to R8; interleaved resolution/first return remains R7.
+The field-test model exposes round and attempt parameters; the actual
+native entry instantiates **80 witnesses and 256 draws per witness** in
+the sampled branch. Its raw tables contain arbitrary potential byte draws,
+including complete rejection. The only byte-provider premise is the
+requested block length. Entropy-provider runtime, entropy/distribution laws
+and whole-challenge probability composition remain separately assigned.
+The arithmetic bound includes bounded-sampler exhaustion. The collector's
+actual prime-field premise remains explicit and is never inferred from a
+probable-prime Boolean.
 
-Saving this component does not close A6d.2e.5, complete SEA, the combined
-publication gate or any delegated whole-challenge probability obligation.
+C# `Set5.Arithmetic.Mod` always computes `(value % p + p) % p`, unlike the
+conditional normalization used by `Set8.NumberTheory.Mod`. The entry
+witness now explicitly pays the unconditional two-remainder arithmetic and
+its modulus guard; the canonical-input value equality is proved too. The
+common binary-power fee remains a conservative upper bound with this
+additional fee. No arithmetic operation is silently dropped by reusing the
+SEA scalar helper.
+
+[The isolated arithmetic check](../scripts/check_sea_entry_arithmetic.py)
+passes **72 cases per host**, comparing both native manual/reference
+routes with independently evaluated strong-witness equations. It includes
+small and fixed-base inputs, large composite rejection, and bounded
+sampling with immediate acceptance, complete exhaustion and acceptance on
+the final permitted draw. The 127-bit acceptance fixture consumes exactly
+80, 256 and 335 byte blocks respectively in those three modes. See the
+[native receipt](benchmarks/sea-entry-arithmetic-routes.json). It compiles
+only three shared arithmetic/entropy C# sources, preserving the delegated
+challenge 57 files.
+
+Three previously uncovered prerequisites were freshly source-checked at
+2048 MiB: `Reliability`, `Rsa39PrimeBudget` and `Rsa39MillerRabinSource`.
+Rebuilding the last changed its compiled artifact. All five dependent new
+sources were therefore rechecked afterward; old olean presence is not
+treated as source evidence. The round receipt distinguishes these checks,
+the reused earlier component checks and the fresh full R3 axiom query.
+
+The source arithmetic phases priced here are validation and observation
+collection. Root/selector/point preparation joins the whole controller in
+R5/R7/R8; the full selected-list size substitution remains R8/R9.
+Interleaved resolution, arbitrary progress-hook state/work contracts and
+unchecked total completion remain R7. These intervening phases are not
+assumed free, and this package does not close A6d.2e.5, complete SEA, R11
+combined publication or delegated whole-challenge probability obligations.

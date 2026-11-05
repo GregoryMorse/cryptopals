@@ -49,9 +49,16 @@ def sampled (csharp : Bool) (n odd shifts cap rounds : Nat) : Nat → Tables →
           let prefixWork := paid + charge 2 value + tested.work + 3
           if tested.accepted then
             let later := sampled csharp n odd shifts cap rounds fuel tables
-            {later with witnesses := later.witnesses + 1, samplers := later.samplers + 1,
-              draws := sample.draws + later.draws, work := prefixWork + later.work + 2}
-          else {value := some false, witnesses := 1, samplers := 1, draws := sample.draws,
+            {later with
+              witnesses := later.witnesses + 1
+              samplers := later.samplers + 1
+              draws := sample.draws + later.draws
+              work := prefixWork + later.work + 2}
+          else {
+            value := some false
+            witnesses := 1
+            samplers := 1
+            draws := sample.draws
             work := prefixWork + 2}
 
 def sampledRowBudget (n cap rounds : Nat) : Nat :=
@@ -111,6 +118,20 @@ theorem fixed_no_entropy (csharp : Bool) (n odd shifts : Nat) (bases : List Nat)
       · exact ih
       · exact ⟨rfl, rfl⟩
 
+theorem fixed_value (csharp : Bool) (n : Nat) (bases : List Nat) (positive : 0 < n) :
+    (fixed csharp n (SEAEntrySplitWork.compute (n - 1)).odd
+      (SEAEntrySplitWork.compute (n - 1)).shifts bases).value =
+        some (bases.all (Rsa39MillerRabinSource.witnessPass n)) := by
+  induction bases with
+  | nil => rfl
+  | cons basis rest ih =>
+      rw [fixed, SEAEntryWitnessWork.source_erasure csharp n basis positive]
+      by_cases passed : Rsa39MillerRabinSource.witnessPass n basis = true
+      · simp only [passed, ite_true, List.all_cons, Bool.true_and]
+        exact ih
+      · have rejected := Bool.eq_false_iff.mpr passed
+        simp only [rejected, Bool.false_eq_true, ite_false, List.all_cons, Bool.false_and]
+
 theorem fixed_complete_cost (csharp : Bool) (n odd shifts inputBits : Nat) (bases : List Nat)
     (positive : 0 < n) (oddBound : odd ≤ n) (shiftsBound : shifts ≤ n.size)
     (basisBits : ∀ basis ∈ bases, basis.size ≤ inputBits) :
@@ -129,7 +150,7 @@ theorem sampled_counts (csharp : Bool) (n odd shifts cap rounds fuel : Nat) (tab
       (sampled csharp n odd shifts cap rounds fuel tables).samplers ≤ fuel ∧
       (sampled csharp n odd shifts cap rounds fuel tables).draws ≤ fuel * cap := by
   induction fuel with
-  | zero => exact ⟨Nat.le_refl _, Nat.le_refl _, Nat.le_refl _⟩
+  | zero => simp [sampled]
   | succ fuel ih =>
       have sample := SEAEntrySamplerWork.compute_draws (n - 3) cap (tables (rounds - (fuel + 1)))
       rw [sampled]
@@ -138,8 +159,7 @@ theorem sampled_counts (csharp : Bool) (n odd shifts cap rounds fuel : Nat) (tab
       · dsimp only
         simp only [Nat.add_mul, Nat.one_mul]
         exact ⟨by omega, by omega, by omega⟩
-      · dsimp only
-        split <;> dsimp only <;> simp only [Nat.add_mul, Nat.one_mul] <;>
+      · split <;> dsimp only <;> simp only [Nat.add_mul, Nat.one_mul] <;>
           exact ⟨by omega, by omega, by omega⟩
 
 theorem sampled_complete_cost (csharp : Bool) (n odd shifts cap rounds fuel : Nat) (tables : Tables)
@@ -167,7 +187,6 @@ theorem sampled_complete_cost (csharp : Bool) (n odd shifts cap rounds fuel : Na
         have valueBits := Nat.size_le_size (Nat.le_of_lt (show value < n by omega))
         have addition := charge_bound 2 value (n.size + 2)
           (by change 2 ≤ n.size + 2; omega) (by simp only [Int.natAbs_natCast]; omega)
-        dsimp only
         split <;> dsimp only <;> simp only [Nat.add_mul, Nat.one_mul] <;>
           unfold sampledRowBudget at ih ⊢ <;> omega
 
@@ -206,6 +225,6 @@ theorem complete_cost (csharp : Bool) (n rounds cap : Nat) (tables : Tables)
         (fun basis member => (fixed_base_bits basis member).trans (by omega))
       have sampledCost := sampled_complete_cost csharp n _ _ cap rounds rounds tables (by omega) oddBound shiftsBound wordWidth
       dsimp only
-      split <;> dsimp only <;> unfold budget <;> omega
+      split <;> dsimp only [budget] <;> omega
 
 end Cryptopals.SEAEntryPrimalityWork

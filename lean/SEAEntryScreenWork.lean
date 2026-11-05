@@ -50,7 +50,7 @@ theorem test_cost (division : Bool) (n divisor : Nat) (within : divisor.size ≤
   have remainderBits := Nat.size_le_size (Nat.mod_le n divisor)
   have remainder := charge_bound (n % divisor : Nat) 0 (n.size + 6)
     (by simp only [Int.natAbs_natCast]; omega) (by simp)
-  cases division <;> unfold test unitBudget <;> dsimp only <;> omega
+  cases division <;> simp only [test, Bool.false_eq_true, ↓reduceIte] <;> unfold unitBudget <;> omega
 
 theorem scan_erasure (division : Bool) (n : Nat) (divisors : List Nat) :
     (scan division n divisors).found = divisors.any (fun divisor => (test division n divisor).found) := by
@@ -59,8 +59,7 @@ theorem scan_erasure (division : Bool) (n : Nat) (divisors : List Nat) :
   | cons divisor rest ih =>
       by_cases hit : (test division n divisor).found = true
       · simp only [scan, hit, ite_true, List.any_cons, Bool.true_or]
-      · have missed := Bool.eq_false_iff.mpr hit
-        simp only [scan, hit, ite_false, List.any_cons, missed, Bool.false_or]
+      · simp only [scan, hit, List.any_cons, Bool.false_or]
         exact ih
 
 theorem scan_tests (division : Bool) (n : Nat) (divisors : List Nat) :
@@ -109,11 +108,10 @@ theorem enters_domain (n : Nat) (entered : (compute n).verdict = none) : 2 ≤ n
 theorem complete_cost (n : Nat) : (compute n).work ≤ budget n := by
   have member := scan_complete_cost false n small small_bits
   have divided := scan_complete_cost true n small small_bits
-  unfold compute budget
+  unfold compute
   dsimp only
   split
-  · dsimp only; omega
-  · dsimp only
-    split <;> dsimp only <;> omega
+  · dsimp only [budget]; omega
+  · split <;> dsimp only [budget] <;> omega
 
 end Cryptopals.SEAEntryScreenWork
