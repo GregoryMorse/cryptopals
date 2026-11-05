@@ -215,6 +215,24 @@ state silently. R7 composes that incremental control with resolution.
 
 ## Exact remaining R3 obligations
 
+R3.1/R3.5 implementation WIP now has eight new sources: `SEAEntryByteWork`,
+`SEAEntrySamplerWork`, `SEAEntrySplitWork`, `SEAEntryWitnessWork`,
+`SEAEntryScreenWork`, `SEAEntryPrimalityWork`, `SEAObservationEntryWork`
+and `SEAObservationEntryCollection`. Byte decoding, full bounded rejection
+sampling and once-only power-of-two splitting pass source checks at
+2048 MiB with zero diagnostics. The remaining sources are being checked;
+no full entry or R3 round closure is claimed yet.
+
+The intended complete fee includes the two short-circuit small-number
+passes, the shared split, all seven fixed bases or the configured sampled
+bases, every manual binary power/repeated square, every rejected byte word
+and bounded exhaustion, followed by the matching-budget guard. Raw byte
+tables are arbitrary well-formed byte-provider outputs, not successful
+sampling transcripts. Entropy-provider runtime and distribution remain
+explicitly outside the arithmetic contract; a probable-prime result is
+never used to establish the prime-field premise. The final composition
+pays the entire entry once and executes no collector after entry rejection.
+
 1. **Rest of R3.1:** complete the once-only original entry and initial
    primality-predicate fee accounting. The original curve guard and fresh
    Schoof domain are proved above; redundant C# validation has now been
