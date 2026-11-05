@@ -1,0 +1,64 @@
+{
+  "recordedAtUtc": "2026-11-05T05:09:34.745241+00:00",
+  "workInProgress": true,
+  "pureMathematicsOnly": true,
+  "sourceModules": [
+    "SEAAtkinDivisorPrices",
+    "SEAAtkinDivisorStrip",
+    "SEAAtkinDivisorInvariant",
+    "SEAAtkinDivisorPrograms",
+    "SEAAtkinDivisorMeaning",
+    "SEAAtkinDivisorCounts",
+    "SEAAtkinDivisorBounds",
+    "SEAAtkinDivisorWork",
+    "SEAAtkinDivisorOrderBridge"
+  ],
+  "draftedTheorems": 65,
+  "moduleTheorems": {
+    "SEAAtkinDivisorPrices": 9,
+    "SEAAtkinDivisorStrip": 10,
+    "SEAAtkinDivisorInvariant": 7,
+    "SEAAtkinDivisorPrograms": 3,
+    "SEAAtkinDivisorMeaning": 12,
+    "SEAAtkinDivisorCounts": 11,
+    "SEAAtkinDivisorBounds": 5,
+    "SEAAtkinDivisorWork": 5,
+    "SEAAtkinDivisorOrderBridge": 3
+  },
+  "sourceSha256": {
+    "lean/SEAAtkinDivisorPrices.lean": "ed1a4fe1575e18273e0a97ea9f4951166748665ccd27211e2a455263c9463a30",
+    "lean/SEAAtkinDivisorStrip.lean": "2487820714bee576f310367e4130add80b132ac820cb8ad6d4fb6e79a6ae8984",
+    "lean/SEAAtkinDivisorInvariant.lean": "cd49228824943b6b7738ab78c3f5d4c4b2da94a0191575e877568807ff881d54",
+    "lean/SEAAtkinDivisorPrograms.lean": "52a986b0ace7e5bc0b7ed588e096efb03b55ef99c20e9bb962fc2a4669656e66",
+    "lean/SEAAtkinDivisorMeaning.lean": "c080771388f60996a0d6114e01cd3a6360fea2e55f4598787c9f0d56d7a5def3",
+    "lean/SEAAtkinDivisorCounts.lean": "648e6a959ed310fc9e18e2a65c59fd32f96a6dc57424179159ac65ac8617b458",
+    "lean/SEAAtkinDivisorBounds.lean": "7fedb2e2b49b6d52f9f488f250587a3feb081b1659f9137081e9ec6fd4463653",
+    "lean/SEAAtkinDivisorWork.lean": "650026680cda507c464259b946034f0a9efa52676af7de3e4e1057df55793953",
+    "lean/SEAAtkinDivisorOrderBridge.lean": "6c0d90cd5f142beb1476a386282f5beea38154b8db50cbea3c47ff60854ba4c5"
+  },
+  "directSourceChecksPassed": {
+    "SEAAtkinDivisorPrices": {
+      "module": "SEAAtkinDivisorPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 59.473,
+      "sourceSha256": "ed1a4fe1575e18273e0a97ea9f4951166748665ccd27211e2a455263c9463a30",
+      "diagnosticLines": 0
+    }
+  },
+  "remainingSourceChecksPending": [
+    "SEAAtkinDivisorStrip",
+    "SEAAtkinDivisorInvariant",
+    "SEAAtkinDivisorPrograms",
+    "SEAAtkinDivisorMeaning",
+    "SEAAtkinDivisorCounts",
+    "SEAAtkinDivisorBounds",
+    "SEAAtkinDivisorWork",
+    "SEAAtkinDivisorOrderBridge"
+  ],
+  "exactAxiomAuditPending": true,
+  "completeDivisorSubgateClaim": false,
+  "completeAtkinClaim": false,
+  "scope": "Protect drafted source-shaped shrinking trial division, its actual residual invariant, complete prime-factor list, global bit potential, square-root candidate bound, original-input cost and PGL-order list bridge while Lean source and exact-name axiom checks continue. This WIP receipt is not a passed mathematical gate."
+}
