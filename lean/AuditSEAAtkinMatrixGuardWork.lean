@@ -1,0 +1,10 @@
+import SEAAtkinMatrixGuardWork
+
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.scalar_iff
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.scalar_host_agreement
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.first_cost
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.scalar_complete_cost
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.companion_canonical
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.companion_bounded
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.companion_complete_cost
+#print axioms Cryptopals.SEAAtkinMatrixGuardWork.companion_host_agreement

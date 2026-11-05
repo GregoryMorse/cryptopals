@@ -1,5 +1,25 @@
 # Challenges 55–66 execution ledger
 
+## Atkin matrix/power source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.4a is source-closed in 64 endpoints
+across nine modules**. The actual raw matrix products, signed companion,
+distinct host scalar guards and binary loop that skips its final square
+have complete original-input costs and field meaning. Exact calls are
+bit length plus popcount minus one, including zero. The power law requires
+only a monoid; no matrix commutativity is assumed. Actual power/scalar
+Booleans transport the exact prime-divisor PGL-order criterion. All
+sources have zero diagnostics and exact-name standard-axiom checks pass.
+Memory: 64 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_MATRIX_WORK.md)
+and [receipt](benchmarks/sea-atkin-matrix-source-checkpoint.json).
+
+**Next: 4b, actual quotient-shrinking divisor enumeration.** The quantified
+order criterion does not close that loop or its finite-list traversal.
+Four coarse mathematical source gates and separate combined publication
+remain. Complete Atkin/SEA and whole-challenge reliability are not claimed.
+Older dated entries are historical. Delegated protocol/recovery files remain
+unchanged; the [ordered queue](PURE_MATH_NEXT.md) records the next exits.
+
 ## Complete parent Elkies source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.3–4 is source-closed in 105 endpoints

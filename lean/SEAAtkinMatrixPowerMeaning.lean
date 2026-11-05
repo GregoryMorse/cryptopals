@@ -9,7 +9,8 @@ set_option Elab.async false
 operand order. Canonical outputs give literal cross-host agreement. -/
 namespace Cryptopals.SEAAtkinMatrixPowerMeaning
 
-open SEAAtkinMatrixWork SEAAtkinMatrixPowerWork SEAAtkinMatrixMeaning
+open SEAAtkinMatrixWork (Value Canonical)
+open SEAAtkinMatrixPowerWork SEAAtkinMatrixMeaning
 
 theorem identity_field (p : Nat) : denote p identity=1 := by
   ext i j

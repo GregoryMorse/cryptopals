@@ -1,0 +1,5 @@
+import SEAAtkinScalarPowerWork
+
+#print axioms Cryptopals.SEAAtkinScalarPowerWork.complete_cost
+#print axioms Cryptopals.SEAAtkinScalarPowerWork.zero_is_scalar
+#print axioms Cryptopals.SEAAtkinScalarPowerWork.original_input_cost

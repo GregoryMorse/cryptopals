@@ -1,5 +1,25 @@
 # Remaining pure mathematics
 
+## Atkin matrix/power source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.4a is source-closed in 64 endpoints
+across nine modules**. The actual raw matrix products, signed companion,
+distinct host scalar guards and binary loop that skips its final square
+have complete original-input costs and field meaning. Exact calls are
+bit length plus popcount minus one, including zero. The power law requires
+only a monoid; no matrix commutativity is assumed. Actual power/scalar
+Booleans transport the exact prime-divisor PGL-order criterion. All
+sources have zero diagnostics and exact-name standard-axiom checks pass.
+Memory: 64 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_MATRIX_WORK.md)
+and [receipt](benchmarks/sea-atkin-matrix-source-checkpoint.json).
+
+**Next: 4b, actual quotient-shrinking divisor enumeration.** The quantified
+order criterion does not close that loop or its finite-list traversal.
+Four coarse mathematical source gates and separate combined publication
+remain. Complete Atkin/SEA and whole-challenge reliability are not claimed.
+Older dated entries are historical. Delegated protocol/recovery files remain
+unchanged; the [ordered queue](PURE_MATH_NEXT.md) records the next exits.
+
 Current checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Pure mathematics only;
 protocol/recovery implementations and cryptographic distribution laws
@@ -42,12 +62,26 @@ prove the missing actual operand/cache/loop composition.
 
 | Subgate | Concrete source and proof exit |
 | --- | --- |
-| 4a | Matrix multiplication and binary powering: raw signed products/sums, reduction, canonical cells, scalar test and all zero/final-bit branches. Prove the actual companion matrix's field power and exact projective-order test. |
+| 4a | Source-closed in [64 endpoints](SEA_ATKIN_MATRIX_WORK.md): raw signed matrix multiplication, literal companion, actual host scalar guards, skipped-final-square binary loop, exact counts, noncommutative power law, original-input costs and actual-power transport of the PGL-order criterion. Divisor enumeration/traversal remain 4b/4e. |
 | 4b | Actual quotient-shrinking prime-divisor enumeration: prove equivalence to the existing exhaustive prime-divisor specification, every candidate/square or quotient comparison, repeated exact division, distinctness and completeness. Include the final residual prime and complete cost. |
 | 4c | Quotient composition and retained Frobenius powers: every Horner partial accumulator and reduction, binary cache extension, every reused cache read and rejected order. Derive degree/cell bounds from the actual monic modulus. Preserve Python/C# operation-order differences. |
 | 4d | Complete equal-factor-degree routine: derivative, squarefreeness gcd, first linear-factor rejection, divisor-order search, all proper-suborder gcds, early rejection and exact output meaning. Retain the actual cache across calls. |
 | 4e | Complete signed trace candidates: all ell traces, Legendre tests, companion powers, each proper-prime-divisor test, early rejection and output copies. Prove no omitted sign and exact membership; no heuristic generator search. |
 | 4f | Atkin parent: actual argument/curve/special-j guards, manual inverse, relation generation/specialization, complete factor-degree routine, all-roots guard and candidate generation. Derive original-input all-outcome budget. Keep the ordinary-reduction premise explicit in geometric interpretation; do not infer it from squarefreeness. |
+
+Next, **4b** must preserve the actual shrinking residual. Prove the
+inner repeated-division loop terminates for divisor>=2 and removes exactly
+that divisor's power. Prove that the original prime factors equal the union
+of collected factors and residual prime factors. Maintain
+that no prime below the current tested divisor divides the residual;
+this proves that each newly appended divisor is prime. At the square/quotient
+stopping guard, prove the final residual is one or prime. Derive strict
+ordering, no duplicates and exact membership in the existing exhaustive
+specification for positive input, with the actual zero-input behavior
+stated separately. Price Python's raw-square guard and C#'s quotient guard,
+every failed candidate and every repeated division from original input.
+Bound collected length and quotient exponents for the later finite-list
+power scan. No supplied factorization or membership hypothesis closes 4b.
 
 Proceed down this table before the SEA controller. A package is closed
 only by source checks plus exact-name standard-axiom inspection with hashes.

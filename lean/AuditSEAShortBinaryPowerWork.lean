@@ -1,0 +1,13 @@
+import SEAShortBinaryPowerWork
+
+#print axioms Cryptopals.SEAShortBinaryPowerWork.bit_cost_bound
+#print axioms Cryptopals.SEAShortBinaryPowerWork.zero_exact
+#print axioms Cryptopals.SEAShortBinaryPowerWork.one_exact
+#print axioms Cryptopals.SEAShortBinaryPowerWork.rounds_exact
+#print axioms Cryptopals.SEAShortBinaryPowerWork.calls_exact
+#print axioms Cryptopals.SEAShortBinaryPowerWork.calls_bound
+#print axioms Cryptopals.SEAShortBinaryPowerWork.erases
+#print axioms Cryptopals.SEAShortBinaryPowerWork.bounded_cost
+#print axioms Cryptopals.SEAShortBinaryPowerWork.complete_cost
+#print axioms Cryptopals.SEAShortBinaryPowerWork.accumulator_property
+#print axioms Cryptopals.SEAShortBinaryPowerWork.positive_result_property

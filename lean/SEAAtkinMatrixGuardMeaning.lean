@@ -76,7 +76,15 @@ theorem prime_divisor_transport (csharp : Bool) (p order : Nat) (large : 1<p) (b
     ((SEAAtkinScalarPowerWork.compute csharp p base order).value=true ∧
       ∀ q : Nat,q.Prime→q∣order→(SEAAtkinScalarPowerWork.compute csharp p base (order/q)).value≠true) ↔
         SEAAtkinOrder.PrimeDivisorTest (denote p base) order := by
-  simp only [SEAAtkinOrder.PrimeDivisorTest,scalar_power_field csharp p _ large base]
+  constructor
+  · rintro ⟨whole,proper⟩
+    refine ⟨(scalar_power_field csharp p order large base).mp whole,?_⟩
+    intro q prime divides scalar
+    exact proper q prime divides ((scalar_power_field csharp p (order/q) large base).mpr scalar)
+  · rintro ⟨whole,proper⟩
+    refine ⟨(scalar_power_field csharp p order large base).mpr whole,?_⟩
+    intro q prime divides scalar
+    exact proper q prime divides ((scalar_power_field csharp p (order/q) large base).mp scalar)
 
 theorem projective_test_exact (csharp : Bool) (p order : Nat) [Fact (Nat.Prime p)]
     (positive : 0<order) (base : Value) (invertible : (denote p base).det≠0) :
@@ -96,5 +104,12 @@ theorem companion_projective_test_exact (csharp : Bool) (p order : Nat) [Fact (N
   have prime := (Fact.out : Nat.Prime p)
   rw [projective_test_exact csharp p order positive _ (by rw [companion_determinant csharp p prime.pos trace determinant]; exact nonzero),
     companion_field csharp p prime.pos trace determinant]
+
+theorem complete_correctness (csharp : Bool) (p exponent : Nat) (large : 1<p) (base : Value) :
+    (SEAAtkinScalarPowerWork.compute csharp p base exponent).work≤
+      SEAAtkinScalarPowerWork.budget p (SEAAtkinMatrixPowerWork.inputBits base) exponent.size ∧
+    ((SEAAtkinScalarPowerWork.compute csharp p base exponent).value=true ↔
+      ∃ scalar : ZMod p,scalar≠0 ∧ denote p base^exponent=scalar • 1) :=
+  ⟨SEAAtkinScalarPowerWork.original_input_cost csharp p exponent large base,scalar_power_field csharp p exponent large base⟩
 
 end Cryptopals.SEAAtkinMatrixGuardMeaning

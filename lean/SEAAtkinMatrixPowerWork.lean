@@ -15,6 +15,13 @@ def identity : Value := ⟨1,0,0,1⟩
 
 def height (p inputBits : Nat) : Nat := max inputBits (max p.size 1)
 
+def inputBits (base : Value) : Nat :=
+  max base.a.natAbs.size (max base.b.natAbs.size (max base.c.natAbs.size base.d.natAbs.size))
+
+theorem input_bounded (base : Value) : Bounded (inputBits base) base := by
+  unfold Bounded inputBits
+  omega
+
 def multiply (csharp : Bool) (p : Nat) (left right : Value) : SchoofBinaryPowerWork.Step Value Unit :=
   let result := SEAAtkinMatrixWork.compute csharp p left right
   ⟨result.value,(),result.work⟩
@@ -55,6 +62,10 @@ theorem exact_counts (csharp : Bool) (p exponent : Nat) (base : Value) :
       (compute csharp p base exponent).calls=exponent.size+SchoofBinaryPowerWork.ones exponent-1 :=
   ⟨SEAShortBinaryPowerWork.rounds_exact (multiply csharp p) exponent identity base,
    SEAShortBinaryPowerWork.calls_exact (multiply csharp p) exponent identity base⟩
+
+theorem original_input_cost (csharp : Bool) (p exponent : Nat) (positive : 0<p) (base : Value) :
+    (compute csharp p base exponent).cost≤budget p (inputBits base) exponent.size :=
+  complete_cost csharp p (inputBits base) exponent.size exponent positive base (input_bounded base) (Nat.le_refl _)
 
 theorem zero_exact (csharp : Bool) (p : Nat) (base : Value) :
     compute csharp p base 0=⟨identity,base,(),0,0,25⟩ := by

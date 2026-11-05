@@ -1,0 +1,11 @@
+import SEAAtkinMatrixGuardMeaning
+
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.scalar_field
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.scalar_power_field
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.scalar_power_host_agreement
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.companion_field
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.companion_determinant
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.prime_divisor_transport
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.projective_test_exact
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.companion_projective_test_exact
+#print axioms Cryptopals.SEAAtkinMatrixGuardMeaning.complete_correctness

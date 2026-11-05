@@ -1,0 +1,6 @@
+import SEAAtkinMatrixMeaning
+
+#print axioms Cryptopals.SEAAtkinMatrixMeaning.cell_field
+#print axioms Cryptopals.SEAAtkinMatrixMeaning.multiplication
+#print axioms Cryptopals.SEAAtkinMatrixMeaning.canonical_cast_injective
+#print axioms Cryptopals.SEAAtkinMatrixMeaning.canonical_injective

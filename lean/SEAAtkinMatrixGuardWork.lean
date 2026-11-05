@@ -39,7 +39,8 @@ def scalarBudget (bits : Nat) : Nat := 4*(2*bits+1)^2+12
 
 theorem scalar_iff (csharp : Bool) (value : Value) :
     scalarValue csharp value=true ↔ value.b=0 ∧ value.c=0 ∧ value.a=value.d ∧ value.a≠0 := by
-  cases csharp <;> simp [scalarValue,firstCheck] <;> omega
+  cases csharp <;> simp [scalarValue,firstCheck]
+  omega
 
 theorem scalar_host_agreement (value : Value) : scalarValue false value=scalarValue true value := by
   have left := scalar_iff false value
@@ -77,6 +78,7 @@ def companionBudget (p determinantBits traceBits : Nat) : Nat :=
 theorem companion_canonical (csharp : Bool) (p : Nat) (large : 1<p) (trace determinant : Int)
     (traceRange : 0≤trace ∧ trace<p) : Canonical p (companion csharp p trace determinant) := by
   have entry := normalize_canonical csharp p (by omega) (-determinant)
+  change (0≤(0 : Int) ∧ (0 : Int)<p) ∧ _ ∧ (0≤(1 : Int) ∧ (1 : Int)<p) ∧ _
   exact ⟨⟨by omega,by omega⟩,entry,⟨by omega,by omega⟩,traceRange⟩
 
 theorem companion_bounded (csharp : Bool) (p determinantBits traceBits : Nat) (positive : 0<p)

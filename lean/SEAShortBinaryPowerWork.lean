@@ -21,7 +21,8 @@ theorem bit_cost_bound (exponent bits : Nat) (bounded : exponent.size≤bits) :
     bitCost exponent≤bitBudget bits := by
   have first := SchoofBinaryPowerWork.bit_cost_bound exponent bits bounded
   have halfBits := (Nat.size_le_size (Nat.div_le_self exponent 2)).trans bounded
-  have last := SchoofSubtractionRowWork.charge_of_sizes ((exponent/2 : Nat) : Int) 0 bits 0 (by simpa using halfBits) (by decide)
+  have last := SchoofSubtractionRowWork.charge_of_sizes ((exponent/2 : Nat) : Int) 0 bits 0
+    (by simpa only [Int.natAbs_natCast] using halfBits) (by decide)
   simp only [Nat.add_zero] at last
   unfold bitCost bitBudget
   omega
@@ -99,8 +100,9 @@ theorem erases {R : Type} (multiply : R→R→Step R Unit) (manual : R→R→R)
         · have one : exponent=1 := by omega
           subst exponent
           rw [one_exact,SchoofSourceBinaryPower.loop]
-          change (multiply acc base).value=manual acc base
-          exact same acc base
+          norm_num only
+          rw [SchoofSourceBinaryPower.loop]
+          simpa only [↓reduceIte] using same acc base
         · rw [loop,ite_eq_right zero,ite_eq_right final]
           dsimp only
           rw [ih (exponent/2) (by omega),same]
@@ -131,6 +133,7 @@ theorem bounded_cost {R : Type} (multiply : R→R→Step R Unit) (bounded : R→
           simpa only [Nat.one_mul] using Nat.add_le_add_right (Nat.add_le_add firstProperties.2 bitWork) 1
         · let squared := multiply base base
           have squareProperties := closed base base hb hb
+          have squareCost : squared.cost≤unit := squareProperties.2
           have halfBits := (Nat.size_le_size (Nat.div_le_self exponent 2)).trans within
           have later := ih (exponent/2) (by omega) halfBits first.value squared.value firstProperties.1 squareProperties.1
           rw [loop,ite_eq_right zero,ite_eq_right final]

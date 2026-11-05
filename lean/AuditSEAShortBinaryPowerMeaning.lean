@@ -1,0 +1,4 @@
+import SEAShortBinaryPowerMeaning
+
+#print axioms Cryptopals.SEAShortBinaryPowerMeaning.source_monoid
+#print axioms Cryptopals.SEAShortBinaryPowerMeaning.loop_meaning

@@ -1,0 +1,6 @@
+import SEAAtkinMatrixPowerMeaning
+
+#print axioms Cryptopals.SEAAtkinMatrixPowerMeaning.identity_field
+#print axioms Cryptopals.SEAAtkinMatrixPowerMeaning.compute_field
+#print axioms Cryptopals.SEAAtkinMatrixPowerMeaning.host_agreement
+#print axioms Cryptopals.SEAAtkinMatrixPowerMeaning.canonical_power_unique

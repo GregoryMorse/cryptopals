@@ -32,8 +32,15 @@ theorem complete_cost (csharp : Bool) (p inputBits exponentBits exponent : Nat) 
 
 theorem zero_is_scalar (csharp : Bool) (p : Nat) (base : Value) :
     (compute csharp p base 0).value=true := by
+  unfold compute
+  dsimp only
+  rw [SEAAtkinMatrixPowerWork.zero_exact]
   change SEAAtkinMatrixGuardWork.scalarValue csharp SEAAtkinMatrixPowerWork.identity=true
   apply (SEAAtkinMatrixGuardWork.scalar_iff csharp _).mpr
   norm_num [SEAAtkinMatrixPowerWork.identity]
+
+theorem original_input_cost (csharp : Bool) (p exponent : Nat) (large : 1<p) (base : Value) :
+    (compute csharp p base exponent).work≤budget p (SEAAtkinMatrixPowerWork.inputBits base) exponent.size :=
+  complete_cost csharp p _ exponent.size exponent large base (SEAAtkinMatrixPowerWork.input_bounded base) (Nat.le_refl _)
 
 end Cryptopals.SEAAtkinScalarPowerWork
