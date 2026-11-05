@@ -1,0 +1,101 @@
+{
+  "recordedAtUtc": "2026-11-05T06:43:03.199663+00:00",
+  "workInProgress": true,
+  "pureMathematicsOnly": true,
+  "modules": [
+    "SEAAtkinDegreeInput",
+    "SEAAtkinDegreeCacheDomain",
+    "SEAAtkinDegreePrices",
+    "SEAAtkinDegreeSquarefreeWork",
+    "SEAAtkinDegreeFixedWork",
+    "SEAAtkinDegreeCacheWork",
+    "SEAAtkinDegreeProperWork",
+    "SEAAtkinDegreeDivisorBounds",
+    "SEAAtkinDegreeOrdersWork",
+    "SEAAtkinDegreeOrdersBounds",
+    "SEAAtkinDegreeCacheMeaning",
+    "SEAAtkinDegreeProperMeaning",
+    "SEAAtkinDegreePreludeWork",
+    "SEAAtkinDegreeShapeWork"
+  ],
+  "sourceSha256": {
+    "lean/SEAAtkinDegreeInput.lean": "8931925c857be5a82bfc290106be9826a2b2e09c0b825d9dd2f010c52b1c99d2",
+    "lean/SEAAtkinDegreeCacheDomain.lean": "a6b0035e107341c46403e7270be848e3d2d00f9a5da4f8696107584a0d3efceb",
+    "lean/SEAAtkinDegreePrices.lean": "5d3ae9f7e1f4d7c3b56f4d60e4a39eee9063fd229f053e5949205891e290e11d",
+    "lean/SEAAtkinDegreeSquarefreeWork.lean": "45ff1be01dd95d9669da102c8bec86694172544c21176c9a881b700b69419711",
+    "lean/SEAAtkinDegreeFixedWork.lean": "d17461a83a1a053e32168f5f6274d09f07ed206caefa1fb5b4072b8bd32a653e",
+    "lean/SEAAtkinDegreeCacheWork.lean": "175f8603b33194e47055b864d7886f0d6b812a15ad1dfb7b8768635f4996ea69",
+    "lean/SEAAtkinDegreeProperWork.lean": "a5a7cdd6512e816d3b1dc0d3b78145672776dbea5b46908e291172b4c00198d4",
+    "lean/SEAAtkinDegreeDivisorBounds.lean": "6bc71e47e5397bfc33049a462ff85ec0d7dd1a9f72414b2e70f85673c6a28efb",
+    "lean/SEAAtkinDegreeOrdersWork.lean": "fc5590b644ff32ad35b2116f5f1de2be7edff496cb647dd56129e412f18454e8",
+    "lean/SEAAtkinDegreeOrdersBounds.lean": "17df49a85d27d9e47565a70bedb967a2b0daa8a643451e310c7e642c939006d8",
+    "lean/SEAAtkinDegreeCacheMeaning.lean": "b5f7a9c4e409b5a6b54886644bbbc0667ca74406e7df55e3b1d17cd40c887ff4",
+    "lean/SEAAtkinDegreeProperMeaning.lean": "52c1186cf8730edd76bdad9c70c4594d6dc917554c8648647529a330194b77c6",
+    "lean/SEAAtkinDegreePreludeWork.lean": "a17ff4795c15341673da2c1c1bcedcb4cf8423652e723e0911e09381afea14a6",
+    "lean/SEAAtkinDegreeShapeWork.lean": "3e12bf2e24d8767f9448b744b130e7238fceb3113003562640ed68d97677ff1d"
+  },
+  "directSourceChecksPassed": {
+    "SEAAtkinDegreeInput": {
+      "module": "SEAAtkinDegreeInput",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 209.149,
+      "sourceSha256": "8931925c857be5a82bfc290106be9826a2b2e09c0b825d9dd2f010c52b1c99d2",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinDegreeCacheDomain": {
+      "module": "SEAAtkinDegreeCacheDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 40.48,
+      "sourceSha256": "a6b0035e107341c46403e7270be848e3d2d00f9a5da4f8696107584a0d3efceb",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinDegreePrices": {
+      "module": "SEAAtkinDegreePrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 42.968,
+      "sourceSha256": "5d3ae9f7e1f4d7c3b56f4d60e4a39eee9063fd229f053e5949205891e290e11d",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinDegreeSquarefreeWork": {
+      "module": "SEAAtkinDegreeSquarefreeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 35.425,
+      "sourceSha256": "45ff1be01dd95d9669da102c8bec86694172544c21176c9a881b700b69419711",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinDegreeFixedWork": {
+      "module": "SEAAtkinDegreeFixedWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 40.689,
+      "sourceSha256": "d17461a83a1a053e32168f5f6274d09f07ed206caefa1fb5b4072b8bd32a653e",
+      "diagnosticLines": 0
+    }
+  },
+  "remainingSourceChecksPending": [
+    "SEAAtkinDegreeCacheWork",
+    "SEAAtkinDegreeProperWork",
+    "SEAAtkinDegreeDivisorBounds",
+    "SEAAtkinDegreeOrdersWork",
+    "SEAAtkinDegreeOrdersBounds",
+    "SEAAtkinDegreeCacheMeaning",
+    "SEAAtkinDegreeProperMeaning",
+    "SEAAtkinDegreePreludeWork",
+    "SEAAtkinDegreeShapeWork"
+  ],
+  "completeEqualFactorDegreeClaim": false,
+  "remainingWork": [
+    "Complete public guarded composition and original-input cost",
+    "Complete source-controller and field/orbit meaning",
+    "Finish all source checks and exact-name axiom audit"
+  ]
+}
