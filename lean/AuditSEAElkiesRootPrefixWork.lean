@@ -1,0 +1,9 @@
+import SEAElkiesRootPrefixWork
+
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.argument_failure_prefix
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.ordinary_deferral_prefix
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.extraction_deferral_prefix
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.ready_result
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.returned_inputs
+#print axioms Cryptopals.SEAElkiesRootPrefixWork.returned_large

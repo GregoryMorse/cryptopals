@@ -1,0 +1,13 @@
+import SEAElkiesQuadraticRootMeaning
+
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.cast_coefficients_map
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_ordered
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_nodup
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_length
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_canonical
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_bits
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.returned_root_set
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.none_iff_square_unsuccessful
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.nonsquare_defers_without_inverse
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.bounded_square_completion
+#print axioms Cryptopals.SEAElkiesQuadraticRootMeaning.exhausted_iff_no_bounded_nonresidue

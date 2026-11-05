@@ -1,0 +1,12 @@
+import SEAElkiesRootCandidateWork
+
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.signed_root_bits
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.numerator_bits
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.prefix_cost
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.returned_inputs
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.returned_canonical
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.returned_field
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.two_nonzero
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.prime_succeeds
+#print axioms Cryptopals.SEAElkiesRootCandidateWork.host_agreement

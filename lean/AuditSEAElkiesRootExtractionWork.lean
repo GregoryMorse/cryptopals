@@ -1,0 +1,13 @@
+import SEAElkiesRootExtractionWork
+
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.linear_canonical
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.linear_field
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.linear_cost
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.linear_result
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.quadratic_result
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.unsupported_result
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.returned_cases
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.call_bounds
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.returned_quadratic_two_inverses
+#print axioms Cryptopals.SEAElkiesRootExtractionWork.host_agreement

@@ -1,0 +1,10 @@
+import SEAElkiesQuadraticRootWork
+
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.complete_cost
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.returned_inputs
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.inverse_calls_bound
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.returned_two_inverse_calls
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.rejected_square_prefix
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.exhausted_square_prefix
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.host_agreement
+#print axioms Cryptopals.SEAElkiesQuadraticRootWork.square_success_returns

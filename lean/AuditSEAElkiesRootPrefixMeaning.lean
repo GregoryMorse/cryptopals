@@ -1,0 +1,12 @@
+import SEAElkiesRootPrefixMeaning
+
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_fixed_root_set
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_root_set
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_original_curve_roots
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_canonical
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_ordered
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_length
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_bits
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_field_nodup
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.returned_root_count
+#print axioms Cryptopals.SEAElkiesRootPrefixMeaning.host_order_array_agreement

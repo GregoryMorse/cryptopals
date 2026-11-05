@@ -1,0 +1,6 @@
+import SEAElkiesRootDiscriminantWork
+
+#print axioms Cryptopals.SEAElkiesRootDiscriminantWork.product_bounds
+#print axioms Cryptopals.SEAElkiesRootDiscriminantWork.input_bits
+#print axioms Cryptopals.SEAElkiesRootDiscriminantWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRootDiscriminantWork.field_value

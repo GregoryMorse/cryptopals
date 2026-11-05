@@ -1,0 +1,11 @@
+import SEAElkiesRootExtractionMeaning
+
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_canonical
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_ordered
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_nodup
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_length
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_bits
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.eval_linear
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.eval_quadratic
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.returned_root_set
+#print axioms Cryptopals.SEAElkiesRootExtractionMeaning.canonical_cast_nodup

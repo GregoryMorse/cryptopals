@@ -1,5 +1,31 @@
 # Mathematics-first work queue
 
+## Complete root-extraction source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.2d is source-closed in 90 endpoints
+across ten modules**. The complete original-curve prefix includes raw
+discriminant arithmetic, the bounded manual square root, both signs and
+their two separate manual inverse-of-two calls, normalization, ordered
+deduplication, copying and every rejected/exhausted/unsupported branch.
+Returned canonical lists contain exactly all field roots of the universal
+eta fiber at the original curve j, without repeated field roots; their
+length equals the computed filter's degree. For an actual quadratic
+filter the discriminant is a nonzero square, nonsquare rejection cannot
+occur, and a returned list has exactly two distinct roots. In the slow
+case, deferral is characterized by bounded nonresidue unavailability; the 3 mod 4
+shortcut completes. All sources have zero diagnostics, and Lean 4.35.0-rc3
+exact-name audits use standard axioms only. Memory: 73 source endpoints at 2048 MiB; 17 source endpoints at 3072 MiB; 32 exact-name queries at 2048 MiB; 31 exact-name queries at 2048 MiB; 27 exact-name queries at 3072 MiB.
+See the [proof map](SEA_ELKIES_ROOT_EXTRACTION_WORK.md) and
+[source receipt](benchmarks/sea-elkies-root-extraction-source-checkpoint.json).
+
+**Next mathematics: 3e.3, each regular proposal and actual kernel,
+separate Vélu comparison, checked eigenvalue and final trace**, including
+all rejected candidates; then the complete parent loop 3e.4. Five coarse
+mathematical gates remain. Complete Elkies and SEA are still open. Combined
+publication remains pending; the published baseline is 8,691 endpoints.
+Older entries below are historical. Delegated protocol/recovery files
+remain unchanged.
+
 ## Complete fixed-root filter source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.2c is source-closed in 106 endpoints
