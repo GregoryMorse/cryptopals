@@ -1,14 +1,18 @@
-# SEA points and tables: R5 work in progress
+# SEA points and tables: complete R5 source checkpoint
 
-R0-R4 are source-closed. R5 is the current complete round in
-[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). Its first two packets now
-have 49 source-checked component endpoints; seven further endpoints
-prepare the generic full-point keys. All ten new modules pass at 2048 MiB
-with zero diagnostics. The fresh 56-name standard-axiom query and 1,388
-unchanged prerequisite pins pass; see the
-[component receipt](benchmarks/sea-point-core-source-checkpoint.json).
-**R5.1 and R5.2 are source-closed; R5 is not yet closed**: actual bucket/table construction,
-its original-input composition and the complete round evidence remain.
+**R5 is source-closed in 95 exact-name endpoints across sixteen modules.**
+Every source has zero diagnostics at 2048 MiB. The fresh 95-name
+standard-axiom query passes at the same cap, with 1,409 unchanged
+prerequisite source pins. See the
+[complete round receipt](benchmarks/sea-point-table-source-checkpoint.json).
+The earlier [56-name component receipt](benchmarks/sea-point-core-source-checkpoint.json)
+records the intermediate point/group checkpoint.
+
+All five R5 packets in [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) pass.
+**Next is R6**, actual complete/aborted matching scans. Six rounds R6-R11
+and 30 unfinished packets remain. The full controller, parameter bounds,
+supported asymptotics and combined publication retain their later gates;
+the published combined baseline remains 8,691 endpoints.
 
 ## Source map
 
@@ -24,6 +28,17 @@ its original-input composition and the complete round evidence remain.
 | `SEAGroupArithmeticWork` | 7 | Paid group addition/negation/scaling, actual visited signed binary loop and existing manual source semantics, with complete costs. |
 | `SEAPointPreparationEntry` | 5 | Canonical group entry and original-input point scan compose; every generated tuple supplies the normalized group's point domain. |
 | `SEAGroupPointKeyWork` | 7 | Generic Python/C# full-point key injectivity, infinity tagging, coordinate widths and explicit comparison/encoding prices. |
+| `SEAPointBucketWork` | 10 | Actual manual insertion/lookup, exact duplicate order, key uniqueness, counts and every visited comparison/copy fee. |
+| `SEAMatchingTableWork` | 11 | Actual paid left rows and complete collision buckets, exact lookup filters/counts, all constructed rows/copies and individual on-demand right images. |
+| `SEACrtMatchingWidths` | 4 | Signed widths of every computed left/right lift, including the modulus-one negative representative, derived from R4's returned products. |
+| `SEAMatchingSetupWork` | 4 | Actual raw scalar construction and the three paid q/g1/g2 calls, with original-input widths and exact group meaning. |
+| `SEAMatchingPreparationWork` | 6 | R4's actual returned lists, scalar setup and full bucket build compose with a public-limit budget; returned bindings contain every matching copy. |
+| `SEAMatchingGeneratedEntry` | 4 | Point decoded from the actual scan, original-input complete entry/table budget and paid empty-scan deferral, without a point-existence premise. |
+
+Final public contracts include `SEAMatchingPreparationWork.complete_cost`,
+`returned_buckets`, `returned_limits`, and
+`SEAMatchingGeneratedEntry.complete_cost` / `prepared_from_generated_point`.
+The receipt inventories every exact theorem name and source hash.
 
 The finite normalization catalogue conservatively pays both slope
 branches and raw signed denominator inversion. It augments the already
@@ -47,9 +62,9 @@ The new entry theorem pays these normalizations and proves curve equality.
 beside the existing efficient dictionary route. `manual_tables=True` /
 `manualTables: true` selects them. They retain every representative in
 insertion order, including repeated equal integers at one full-point key.
-The formal insertion/build proof is the next R5.3 task; tested native
-behavior alone does not close it. The later candidate-result set and
-complete/aborted right scan remain R6.
+The formal insertion/build proof passes: every lookup is exactly the
+original representative list filtered by its full-point collision equation.
+The later candidate-result set and complete/aborted right scan remain R6.
 
 [The isolated checker](../scripts/check_sea_point_routes.py) covers
 1,923 root cases per host, including 531 bounded exhaustions; 5,952 group
@@ -70,20 +85,30 @@ group instance were added. R4's Lean sources and its historical source
 receipt retain their exact original scope. Reserved delegated files remain
 unchanged.
 
-## Exact next work
+## Complete entry and next round
 
-1. R5.3: formalize the actual manual bucket insertion/lookup, preserving
-   every duplicate and binding order. Build left rows from the paid
-   scale/negate/add operations and prove their full-point keys. Right images
-   are computed on demand by the later scan; do not invent an eager giant
-   table that the source never constructs.
-2. R5.4: compose the paid source `q`, `g1`, `g2`, actual bucket build and
-   scalar widths from R4's computed signed lists and original parameters.
-   Keep prior allocations and public-budget rejection; no favorable table
-   or successful point-search transcript is an input.
-3. R5.5: complete source/name/axiom/hash audit, original-input theorem,
-   proof map and isolated commit for the entire point/table package.
-   Only then advance to R6.
+The final entry decodes the first actual generated tuple into its canonical
+curve group. Both its coordinates and that curve's domain are proved from
+the computed root and paid coefficient normalization. A scan that returns
+no point still pays every attempted coordinate/root and returns a fast
+deferral. No usable-point, nonresidue-availability, successful transcript,
+precomputed table or cheap group/inverse callback is an input premise.
+
+R4's computed representatives supply every scalar-width and table-length
+bound. Sorting/CRT work is paid before its public precheck can reject.
+After acceptance, the actual q/g1/g2 construction and every left insertion
+are paid. Right images remain individual calls for the later scan; the
+model does not construct an eager giant table absent from the source.
+R7 schedules the once-only point entry and every repeated/skipped matching
+attempt, so this package does not claim that every resolve call reaches
+table preparation or repeats the point scan.
+
+Continue all five R6 packets: instantiate paid lookups in the source scan;
+prove both signed match classes and all candidate/restriction/Hasse tests;
+preserve full versus budget-aborted results; compose every visited member,
+candidate copy and manual/reference result-set operation into the complete
+price; then source/name/axiom/hash evidence and the complete R6 commit.
+Reuse these table and lookup theorems rather than re-proving them.
 
 Prime characteristic and original smoothness remain explicit mathematical
 domains supplied by the R3 entry. Actual selector bounds are R8, final

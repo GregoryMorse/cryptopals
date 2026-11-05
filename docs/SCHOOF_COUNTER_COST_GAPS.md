@@ -1,21 +1,28 @@
 # Remaining curve-counter cost mathematics
 
-## Complete CRT preparation source checkpoint - 2026-11-05
+## Complete point/table source checkpoint - 2026-11-05
 
-**R4 is source-closed:** 95 exact-name endpoints across ten modules pass
-at 2048 MiB with zero source diagnostics, a fresh standard-axiom query and
-1,132 unchanged prerequisite pins. Actual singleton state, manual stable
-ordering, greedy partition, exact Cartesian solution sets, complete signed
-lists and original-input preparation/rejection costs compose. See the
-[proof map](SEA_CRT_PREPARATION_WORK.md) and
-[receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
+**R0-R5 are source-closed. Next is R6.** The complete point/table package
+passes in **95 exact-name endpoints across sixteen modules**, all at
+2048 MiB with zero diagnostics, a fresh standard-axiom query and 1,409
+unchanged prerequisite pins. Actual bounded scan, root sign, canonical
+group instance, paid affine operations, ordered collision buckets and
+original-input preparation cost compose without a supplied point or
+successful transcript. See the [proof map](SEA_POINT_TABLE_WORK.md) and
+[receipt](benchmarks/sea-point-table-source-checkpoint.json).
 
-**R5 is in progress: bounded points, group prechecks and actual tables.** Follow
-the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with 33 unfinished packets.
-Three coarse source gates plus fresh combined publication remain; the
-published combined baseline stays 8,691. The isolated CRT/order/controller
-check passes 147/58/48 cases per host. Complete SEA/whole-challenge closure
-is pending. Older notices are historical; delegated sources are preserved.
+Follow the [six remaining rounds R6-R11](PURE_MATH_ROUNDS.md), with
+30 unfinished packets. Three coarse source gates plus fresh combined
+publication remain. The combined baseline stays 8,691; whole SEA/1-66
+closure is pending. Older checkpoint notices are historical; delegated
+protocol/recovery/distribution files remain preserved.
+
+The isolated native check passes 1,923 roots per host, 5,952 group
+operations per route, 80 bucket queries per host across both routes and
+120 C# / 240 Python controller cases. The manual Python route forbids
+built-in inverse calls. R3/R4 and the intermediate 56-name point/group
+receipt keep their historical source scope; fresh R5 native evidence
+supersedes affected earlier whole-file pins.
 
 This is the next pure-mathematics work after
 [complete division-polynomial memo preparation](SCHOOF_WEIGHTED_DIVISION_WORK.md).

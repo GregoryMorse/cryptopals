@@ -2,17 +2,16 @@
 
 ## Current mathematical queue - 2026-11-05
 
-R0-R4 are source-closed. **R5 is in progress.** Follow
+R0-R5 are source-closed. **R6 is next.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for the entire remaining local
-mathematical work: seven ordered rounds R5-R11, with 33 unfinished packets,
+mathematical work: six ordered rounds R6-R11, with 30 unfinished packets,
 explicit theorem contracts, dependencies and final evidence artifacts.
-CRT/signed preparation is closed; finish points/tables, matching and
-complete fallback;
-then actual selector/size bounds, supported asymptotics/paper reconciliation
+CRT/signed and point/table preparation are closed. Finish matching and
+controller composition, then actual selector/size bounds, supported asymptotics/paper reconciliation
 and fresh combined publication. See the
-[live CRT proof map](SEA_CRT_PREPARATION_WORK.md).
+[live point/table proof map](SEA_POINT_TABLE_WORK.md).
 
-R4 now passes in 95 audited endpoints across ten modules. That closes
+R5 now passes in 95 audited endpoints across sixteen modules. That closes
 its complete round, while whole SEA and the 1-66 objective remain open.
 The combined baseline remains 8,691 endpoints. Delegated protocol/recovery/distribution work is
 preserved and remains outside this mathematics-only execution sequence.

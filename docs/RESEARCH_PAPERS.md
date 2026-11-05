@@ -2,13 +2,13 @@
 
 ## Current mathematical execution plan - 2026-11-05
 
-R0-R4 are source-closed. **R5 is in progress**; seven remaining rounds
-R5-R11 and 33 unfinished packets remain in the authoritative
+R0-R5 are source-closed. **R6 is next**; six remaining rounds
+R6-R11 and 30 unfinished packets remain in the authoritative
 [detailed mathematics plan](PURE_MATH_ROUNDS.md). It assigns every
 currently identified local mathematical gap to an ordered packet, final
 theorem contract, dependency and evidence artifact. The current
-[CRT proof map](SEA_CRT_PREPARATION_WORK.md) distinguishes passing
-components and the complete 95-name R4 exit.
+[point/table proof map](SEA_POINT_TABLE_WORK.md) distinguishes passing
+components and the complete 95-name R5 exit.
 
 R7 closes the full controller/cardinality/cost composition, R8-R9 discharge
 actual selector and size parameters, R10 reconciles every required paper

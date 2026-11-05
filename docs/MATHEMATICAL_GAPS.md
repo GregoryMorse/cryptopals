@@ -1,28 +1,28 @@
 # Mathematics-first work queue
 
-**R0-R4 are source-closed. R5 is in progress.** The complete CRT preparation
-passes in **95 exact-name endpoints across ten modules**, all at 2048 MiB,
-with zero source diagnostics, a fresh standard-axiom audit and 1,132
-unchanged prerequisite pins. Computed singleton state, stable manual sort,
-actual greedy partition, exact canonical solution sets, both signed lists,
-composite inverse domains and original-input preparation prices are proved.
-See the [CRT proof map](SEA_CRT_PREPARATION_WORK.md) and
-[receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
+## Complete point/table source checkpoint - 2026-11-05
 
-Follow the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with
-33 unfinished packets. Every currently identified local mathematical gap
-has an ordered packet, theorem contract, dependency and final evidence
-artifact there. Three coarse source gates plus combined publication remain.
-The combined baseline stays 8,691; whole SEA/1-66 closure is pending.
-Older checkpoint notices below are historical. Delegated protocol,
-recovery and distribution sources were preserved.
+**R0-R5 are source-closed. Next is R6.** The complete point/table package
+passes in **95 exact-name endpoints across sixteen modules**, all at
+2048 MiB with zero diagnostics, a fresh standard-axiom query and 1,409
+unchanged prerequisite pins. Actual bounded scan, root sign, canonical
+group instance, paid affine operations, ordered collision buckets and
+original-input preparation cost compose without a supplied point or
+successful transcript. See the [proof map](SEA_POINT_TABLE_WORK.md) and
+[receipt](benchmarks/sea-point-table-source-checkpoint.json).
 
-The isolated native check passes 147 CRT updates, 58 group cases and 48
-controller cases per host, including both ordering routes. R3's 231-name
-entry/collector receipt remains its own passed mathematical checkpoint.
-Actual selector/field domains and later controller phases keep their stated
-boundaries. Updated R4 native evidence supersedes affected R3 whole-file
-pins without rewriting the historical source receipts.
+Follow the [six remaining rounds R6-R11](PURE_MATH_ROUNDS.md), with
+30 unfinished packets. Three coarse source gates plus fresh combined
+publication remain. The combined baseline stays 8,691; whole SEA/1-66
+closure is pending. Older checkpoint notices are historical; delegated
+protocol/recovery/distribution files remain preserved.
+
+The isolated native check passes 1,923 roots per host, 5,952 group
+operations per route, 80 bucket queries per host across both routes and
+120 C# / 240 Python controller cases. The manual Python route forbids
+built-in inverse calls. R3/R4 and the intermediate 56-name point/group
+receipt keep their historical source scope; fresh R5 native evidence
+supersedes affected earlier whole-file pins.
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
@@ -785,7 +785,7 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3's entry/certification/collector and R4's complete CRT/signed preparation are source-closed. R5-R7 remain: bounded points/group tables, all buckets/matches, ambiguity refinement and exact final completion. Price every rejected or abandoned prefix from original inputs. |
+| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3's entry/certification/collector, R4's CRT/signed preparation and R5's actual point/table package are source-closed. R6-R7 remain: complete/aborted matching scans, ambiguity refinement and exact final completion. Price every rejected or abandoned prefix from original inputs. |
 | 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
 | 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 
