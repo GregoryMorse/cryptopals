@@ -97,11 +97,22 @@ cost must retain generation and degree work later discarded by this guard.
   geometry. It proves original-curve trace retention and uses the proved
   canonical/original twist-sign handoff. Source checks pass at 3072 MiB.
   No ordinary-reduction premise is inferred from squarefreeness.
-- `SEAAtkinParentMeaning` is the public original-input accepted-return
-  wrapper. `SEAQuotientHostValues` and `SEAQuotientProgramAgreement`
-  compose literal primitive and register-program value/None agreement
-  across independently retained correct caches. Their passing/pending
-  source states are recorded individually in the WIP inventory.
+- `SEAAtkinParentMeaning` is the source-checked public original-input
+  accepted-return wrapper at 3072 MiB. It derives auxiliary primality,
+  canonical ordered duplicate-free output, exact complete field candidate
+  membership, and membership of the original trace and its negative. It
+  has no supplied successful subcall transcript or inverse-domain premise.
+- `SEAQuotientHostValues` and `SEAQuotientProgramAgreement` compose
+  literal primitive and register-program value/None agreement across
+  independently retained correct caches. Both pass at 2048 MiB, including
+  rejected division and every sparse partial.
+- `SEAAtkinPreludeAgreement` and `SEAAtkinGenerationAgreement` pass at
+  2048 MiB. They include argument exceptions, special-j deferral, fresh
+  scalar preparation, both coefficient routes/Newton orders, modular
+  denominator rejection and integer generation without an early ell<p
+  premise. `SEAAtkinTargetAgreement`, `SEAAtkinWholeAgreement` and
+  `SEAAtkinParentAgreement` are the final host-composition wrappers;
+  their passing/pending checks are recorded individually in the inventory.
 
 The [WIP inventory](benchmarks/sea-atkin-parent-wip.json) pins the current
 sources and records passing versus pending compilation explicitly. No
@@ -109,14 +120,11 @@ axiom-audit or complete-parent claim follows from this progress snapshot.
 
 ## Remaining work inside the same R2 round
 
-1. Finish the public original-input accepted-return wrapper checks.
-   Its geometric handoff, executed unit-domain transfer and original
-   all-outcome cost are already source-checked.
-2. Finish concrete interpreter agreement, then compose literal complete
-   host agreement through prelude, both generation routes, independent
-   whole-fiber guard and final candidate return. Include integer generation
-   with ell>=p before the actual late boundary.
-3. Run exact-name standard-axiom inspection, repin dependencies, publish
+1. Finish the two-constant/target, independent whole-fiber and final
+   parent host-composition checks. The accepted-return, geometry,
+   executed unit-domain, original all-outcome price, concrete interpreter,
+   prelude and complete generation agreement already pass source checks.
+2. Run exact-name standard-axiom inspection, repin dependencies, publish
    the final proof map/receipt and commit R2. R3 remains queued.
 
 No protocol/recovery source is part of this work. Lean starts at 2048 MiB;

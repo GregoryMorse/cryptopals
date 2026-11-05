@@ -10,14 +10,20 @@ with different correct retained caches. Costs and cache contents may
 differ. Agreement includes failed inverse/division and sparse partials. -/
 namespace Cryptopals.SEAQuotientProgramAgreement
 
-open SchoofCanonicalCoefficients SchoofModularProductWork SchoofSignedProductWork SEAStateResult
+open SchoofIntBridge SchoofCanonicalCoefficients SchoofModularProductWork SchoofSignedProductWork SEAStateResult
 
 theorem option_subtype_injective {T : Type} (valid : T → Prop)
     (left right : Option {value : T // valid value})
     (same : left.map Subtype.val=right.map Subtype.val) : left=right := by
-  cases left <;> cases right <;>
-    simp_all only [Option.map_none,Option.map_some,Option.some.injEq,Option.none_ne_some,Option.some_ne_none]
-  exact Subtype.ext same
+  cases left with
+  | none =>
+      cases right with
+      | none => rfl
+      | some value => cases same
+  | some x =>
+      cases right with
+      | none => cases same
+      | some y => exact congrArg some (Subtype.ext (Option.some.inj same))
 
 theorem sealed_agreement {T S : Type} (valid : T → Prop) (invariant : S → Prop)
     (leftPrice rightPrice : Nat) (left right : Action T S)
@@ -56,18 +62,24 @@ theorem arithmetic_agreement (p height : Nat) [Fact (Nat.Prime p)] (within : p <
       (SEAQuotientTargetWork.arithmetic true p height within initial canonical positive bits columns rows bounded) where
   constant := by
     intro n ls rs
-    apply sealed_agreement
+    apply sealed_agreement _ _ _ _ _ _
+      ((SEAQuotientTargetWork.raw_bounded false p height within initial canonical positive bits columns rows bounded).constant n)
+      ((SEAQuotientTargetWork.raw_bounded true p height within initial canonical positive bits columns rows bounded).constant n) ls rs
     exact execute_agreement p initial canonical positive (.constant n) [] [] rfl rfl ls.val rs.val ls.property.2 rs.property.2
   unary := by
     intro operation x ls rs
-    apply sealed_agreement
+    apply sealed_agreement _ _ _ _ _ _
+      ((SEAQuotientTargetWork.raw_bounded false p height within initial canonical positive bits columns rows bounded).unary operation x)
+      ((SEAQuotientTargetWork.raw_bounded true p height within initial canonical positive bits columns rows bounded).unary operation x) ls rs
     cases operation with
     | neg => exact execute_agreement p initial canonical positive .neg x.val [] x.property.1 rfl ls.val rs.val ls.property.2 rs.property.2
     | power n => exact execute_agreement p initial canonical positive (.power n) x.val [] x.property.1 rfl ls.val rs.val ls.property.2 rs.property.2
     | inverse | guard => rfl
   binary := by
     intro operation x y ls rs
-    apply sealed_agreement
+    apply sealed_agreement _ _ _ _ _ _
+      ((SEAQuotientTargetWork.raw_bounded false p height within initial canonical positive bits columns rows bounded).binary operation x y)
+      ((SEAQuotientTargetWork.raw_bounded true p height within initial canonical positive bits columns rows bounded).binary operation x y) ls rs
     cases operation with
     | add => exact execute_agreement p initial canonical positive .add x.val y.val x.property.1 y.property.1 ls.val rs.val ls.property.2 rs.property.2
     | sub => exact execute_agreement p initial canonical positive .sub x.val y.val x.property.1 y.property.1 ls.val rs.val ls.property.2 rs.property.2

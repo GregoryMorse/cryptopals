@@ -173,8 +173,11 @@ rejection priced. No accepted order or favorable generator as cost input.
 
 Current checkpoint: the complete original-input parent cost theorem,
 entire independently executed all-roots guard cost, exact stored/integral/
-localized norm identity and concrete checked arithmetic pass source
-checks. See [the current proof map](SEA_ATKIN_PARENT_WORK.md) and its
+localized norm identity, executed unit-domain transfer, original-curve
+geometry and public accepted-return theorem pass source checks. Concrete
+quotient interpreter, prelude and complete generation agreement also pass;
+the final host-composition wrappers are being checked. See
+[the current proof map](SEA_ATKIN_PARENT_WORK.md) and its
 hash-pinned WIP inventory. Exact-name axiom inspection is still pending;
 R2 is open.
 
@@ -182,8 +185,8 @@ Finish these packets **in this order**, within R2:
 
 | Packet | Concrete obligation | Required evidence before moving to the next packet |
 | --- | --- | --- |
-| R2.1 | Complete generated-polynomial compatibility and checked register/output transfer for the actual 122-instruction target. Establish the initial canonical-curve expressions and literal X, then derive the returned branch witness from executed success. | Passing `SEAAtkinWholeChecked` and generic checked-target composition; concrete quotient success implies checked `branchWitness`. A totalized-inverse value formula alone is insufficient. |
-| R2.2 | Identify the actual second specialization's quotient modulus with the universal fiber. Transfer the executed witness to `SEAQuotientNormDomain59`; compose the accepted degree return with the original curve Frobenius trace and retain both signs. | An accepted actual restriction contains the actual trace. Derive the j/scale and canonical/original curve handoff; list every remaining geometric premise. No supplied successful witness or inferred ordinariness from squarefreeness. |
+| R2.1 — source-checked | Complete generated-polynomial compatibility and checked register/output transfer for the actual 122-instruction target. Establish the initial canonical-curve expressions and literal X, then derive the returned branch witness from executed success. | Passing `SEAAtkinWholeChecked`, `SEACanonicalCheckedInputs`, `SEAAtkinWholeInitial` and `SEAAtkinWholeBranch`; concrete quotient success implies checked `branchWitness`. Final exact-name audit remains R2.4. |
+| R2.2 — source-checked | Identify the actual second specialization's quotient modulus with the universal fiber. Transfer the executed witness to `SEAQuotientNormDomain59`; compose the accepted degree return with the original curve Frobenius trace and retain both signs. | `SEAAtkinWholeNorm`, `SEAAtkinParentGeometry` and `SEAAtkinParentMeaning` pass. An accepted original-input restriction contains the actual trace and its opposite with complete exact membership. No supplied successful witness or inferred ordinariness from squarefreeness. Final exact-name audit remains R2.4. |
 | R2.3 | Prove literal Python/C# value/None agreement through prelude, both coefficient routes, second specialization, quotient primitives, the actual register target, degree routine and complete signed candidates. | Same restriction/deferral/exception classification for both schedules, including integer generation with ell>=p before the late boundary. Equal final field formulas alone are insufficient. |
 | R2.4 | Audit every R2 endpoint and prerequisite, retain exact-source memory evidence, finalize the proof map/receipt and commit. | Zero-diagnostic source checks; exact names with standard axioms only; matching source/prerequisite hashes; all R2.1–3 contracts proved; no pending draft labeled complete. |
 

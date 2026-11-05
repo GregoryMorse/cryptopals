@@ -7,7 +7,7 @@ set_option Elab.async false
 across both host schedules and arbitrary correct retained caches. -/
 namespace Cryptopals.SEAQuotientHostValues
 
-open SchoofCanonicalCoefficients SchoofModularProductWork SchoofSignedProductWork SchoofFixedCanonicalArrays
+open SchoofIntBridge SchoofCanonicalCoefficients SchoofModularProductWork SchoofSignedProductWork SchoofFixedCanonicalArrays
 
 theorem add_agreement (p : Nat) [Fact (Nat.Prime p)] (initial x y : List Int) (left right : Cache)
     (canonical : Canonical p initial) (hl : Reciprocal p initial left) (hr : Reciprocal p initial right) :

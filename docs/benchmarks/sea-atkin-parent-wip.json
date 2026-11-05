@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-05T11:05:24.798503+00:00",
+  "recordedAtUtc": "2026-11-05T11:24:15.523669+00:00",
   "pureMathematicsOnly": true,
   "round": "R2",
   "completeAtkinSourceClosed": false,
@@ -601,31 +601,123 @@
       }
     },
     "SEAQuotientHostValues": {
-      "sourceSha256": "87b87f7bf6ca959e9a304eafa13fdc9a973f3c2c8946cf67643a3a3e1de8955d",
+      "sourceSha256": "07975c0a72cb4ba0a545fbfe2814a675274c458a06d7a7faf150b894cdc5ef1b",
       "theoremNames": [
         "Cryptopals.SEAQuotientHostValues.add_agreement",
         "Cryptopals.SEAQuotientHostValues.sub_agreement",
         "Cryptopals.SEAQuotientHostValues.division_agreement"
       ],
-      "compilationPending": true,
+      "compilationPending": false,
       "latestMatchingCompilation": {
         "module": "SEAQuotientHostValues",
-        "exitCode": 1,
+        "exitCode": 0,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 21.206,
-        "sourceSha256": "87b87f7bf6ca959e9a304eafa13fdc9a973f3c2c8946cf67643a3a3e1de8955d",
-        "diagnosticLines": 33
+        "seconds": 23.365,
+        "sourceSha256": "07975c0a72cb4ba0a545fbfe2814a675274c458a06d7a7faf150b894cdc5ef1b",
+        "diagnosticLines": 0
       }
     },
     "SEAQuotientProgramAgreement": {
-      "sourceSha256": "1fbb525718d42358e7d6b6e701991655a16edb7bac67bdd6293328ce7218b6a1",
+      "sourceSha256": "0636641195c7ee7f1dd401d425931dfaa666e560d68787083cafc137ac5ea159",
       "theoremNames": [
         "Cryptopals.SEAQuotientProgramAgreement.option_subtype_injective",
         "Cryptopals.SEAQuotientProgramAgreement.sealed_agreement",
         "Cryptopals.SEAQuotientProgramAgreement.execute_agreement",
         "Cryptopals.SEAQuotientProgramAgreement.arithmetic_agreement",
         "Cryptopals.SEAQuotientProgramAgreement.target_agreement"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAQuotientProgramAgreement",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 25.245,
+        "sourceSha256": "0636641195c7ee7f1dd401d425931dfaa666e560d68787083cafc137ac5ea159",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinPreludeAgreement": {
+      "sourceSha256": "c3ee0700983aae74202ae5ac302c12a0ea1f09a1e5fa30186bcc53ea1adef0b4",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinPreludeAgreement.curve_agreement",
+        "Cryptopals.SEAAtkinPreludeAgreement.j_inverse_agreement",
+        "Cryptopals.SEAAtkinPreludeAgreement.prelude_agreement",
+        "Cryptopals.SEAAtkinPreludeAgreement.scale_agreement"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinPreludeAgreement",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 24.388,
+        "sourceSha256": "c3ee0700983aae74202ae5ac302c12a0ea1f09a1e5fa30186bcc53ea1adef0b4",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinGenerationAgreement": {
+      "sourceSha256": "e57d275e8823bf7df37e1243b954eedd6dc5d16099c87f3bc07af2bf70a371c8",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinGenerationAgreement.relation_ext",
+        "Cryptopals.SEAAtkinGenerationAgreement.integer_rows",
+        "Cryptopals.SEAAtkinGenerationAgreement.relation_agreement",
+        "Cryptopals.SEAAtkinGenerationAgreement.expected_agreement",
+        "Cryptopals.SEAAtkinGenerationAgreement.rejection",
+        "Cryptopals.SEAAtkinGenerationAgreement.generated_agreement"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinGenerationAgreement",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 36.06,
+        "sourceSha256": "e57d275e8823bf7df37e1243b954eedd6dc5d16099c87f3bc07af2bf70a371c8",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinTargetAgreement": {
+      "sourceSha256": "677937023ca352ac53b580e7b0a17771c3e1abffab517e478a9d4e63b45c43a0",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinTargetAgreement.bind_agreement",
+        "Cryptopals.SEAAtkinTargetAgreement.constrain_irrelevance",
+        "Cryptopals.SEAAtkinTargetAgreement.bounds_irrelevance",
+        "Cryptopals.SEAAtkinTargetAgreement.run_bounds_irrelevance",
+        "Cryptopals.SEAAtkinTargetAgreement.run_agreement"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinTargetAgreement",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 23.225,
+        "sourceSha256": "677937023ca352ac53b580e7b0a17771c3e1abffab517e478a9d4e63b45c43a0",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinWholeAgreement": {
+      "sourceSha256": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinWholeAgreement.host_agreement"
+      ],
+      "compilationPending": true,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinWholeAgreement",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 3072,
+        "seconds": 23.056,
+        "sourceSha256": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
+        "diagnosticLines": 263
+      }
+    },
+    "SEAAtkinParentAgreement": {
+      "sourceSha256": "72227341646454b8a516c814e88fbf3d07eb9bda773dc9388aea1558ce71d981",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinParentAgreement.host_agreement"
       ],
       "compilationPending": true
     }
@@ -662,8 +754,13 @@
     "lean/SEAAtkinWholeNorm.lean": "39bfc022c25d0ed12e36d0bb04ba811bc11e8c589d87d7717d76577e9fa06ab3",
     "lean/SEAAtkinParentGeometry.lean": "5bd12a37de80caecbeaad82c8e7ac098243fca3a522a885904325ef65a35343e",
     "lean/SEAAtkinParentMeaning.lean": "3fd981149f2b789ad82c608de6263b92fe6c22840f883f599b7ec8cabc02b611",
-    "lean/SEAQuotientHostValues.lean": "87b87f7bf6ca959e9a304eafa13fdc9a973f3c2c8946cf67643a3a3e1de8955d",
-    "lean/SEAQuotientProgramAgreement.lean": "1fbb525718d42358e7d6b6e701991655a16edb7bac67bdd6293328ce7218b6a1"
+    "lean/SEAQuotientHostValues.lean": "07975c0a72cb4ba0a545fbfe2814a675274c458a06d7a7faf150b894cdc5ef1b",
+    "lean/SEAQuotientProgramAgreement.lean": "0636641195c7ee7f1dd401d425931dfaa666e560d68787083cafc137ac5ea159",
+    "lean/SEAAtkinPreludeAgreement.lean": "c3ee0700983aae74202ae5ac302c12a0ea1f09a1e5fa30186bcc53ea1adef0b4",
+    "lean/SEAAtkinGenerationAgreement.lean": "e57d275e8823bf7df37e1243b954eedd6dc5d16099c87f3bc07af2bf70a371c8",
+    "lean/SEAAtkinTargetAgreement.lean": "677937023ca352ac53b580e7b0a17771c3e1abffab517e478a9d4e63b45c43a0",
+    "lean/SEAAtkinWholeAgreement.lean": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
+    "lean/SEAAtkinParentAgreement.lean": "72227341646454b8a516c814e88fbf3d07eb9bda773dc9388aea1558ce71d981"
   },
   "protectedFilesUnchanged": 6,
   "scope": "Progress only. The inventory distinguishes the latest passing source hashes from drafts still awaiting checks. It covers the actual prelude, generator/specializer domain, entire second all-roots execution and all-outcome cost, concrete quotient checked-division semantics, exact stored layout, exact integral/localized norm identity, original-auxiliary candidate bound, complete parent model and complete original-input parent price. Executed canonical inputs, successful checked branch, universal-fiber norm domain and original-curve trace handoff now pass. The public accepted-return and concrete host-interpreter wrappers are recorded individually as passing or pending. Complete literal parent host agreement and the final exact-name axiom audit remain open in SEA_ATKIN_PARENT_WORK.md. No complete-parent source closure or new combined publication is claimed. No native protocol/recovery sources were changed or run."

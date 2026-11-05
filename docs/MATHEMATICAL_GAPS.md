@@ -1,9 +1,10 @@
 # Mathematics-first work queue
 
 Current execution: **R2, complete Atkin parent, in progress**. The full
-original-input parent cost and exact integral/localized norm identities
-pass; accepted trace retention, complete literal host agreement and the
-final audit remain. Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for
+original-input parent cost, executed norm-domain handoff, original-curve
+geometry and complete accepted-return theorem pass source checks. Final
+literal host composition and exact-name audit remain. Follow
+[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for
 the ten ordered remaining rounds R2–R11 and their exact exit contracts.
 The [live queue](PURE_MATH_NEXT.md) and
 [R2 proof map](SEA_ATKIN_PARENT_WORK.md) distinguish passing sources from

@@ -3,9 +3,10 @@
 ## Live board — 2026-11-05
 
 **R2 is in progress; R0 and R1 are source-closed.** The complete Atkin
-parent's original-input all-outcome cost, independent whole-fiber guard
-cost, exact integral/localized norm identity and generated compatibility
-pass source checks. The current WIP proof map and source hashes are in
+parent's original-input all-outcome cost, executed whole-fiber norm-domain
+handoff, original-curve geometry and complete accepted-return theorem pass
+source checks. Concrete interpreter, prelude and generation agreement also
+pass. The current WIP proof map and source hashes are in
 [SEA_ATKIN_PARENT_WORK.md](SEA_ATKIN_PARENT_WORK.md). This is progress,
 not complete Atkin source closure; its exact-name axiom audit is pending.
 
@@ -16,9 +17,9 @@ source interfaces, theorem contracts, scope of every final receipt and
 bounded contingencies. Follow the first unfinished round; do not count
 individual lemmas or compiler runs as rounds.
 
-The next R2 obligations are checked concrete initial values/universal
-fiber, accepted actual-trace retention, literal complete host agreement
-and final source/axiom/hash audit. Then proceed to observations, CRT,
+The next R2 obligations are the final literal host-composition wrappers
+and source/axiom/hash audit. R2.1 and R2.2 are source-checked; the round
+stays open until R2.3 and R2.4 close. Then proceed to observations, CRT,
 points/tables, matching, full controller/fallback, primes, parameter
 substitutions, asymptotics and combined publication. Four coarse source
 gates plus publication remain. Published combined baseline stays 8,691.
