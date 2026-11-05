@@ -759,7 +759,12 @@ internal static class Schoof
                 signs.Length == 2 && evaluations.Order().SequenceEqual(new[] { 0, 3 });
         }
     }
-    private static int TraceModPrime(BigInteger a, BigInteger b, BigInteger field, int ell)
+    /// <summary>
+    /// Manual residue core for a validated smooth prime-field curve and a
+    /// prime auxiliary distinct from the characteristic. Controller selectors
+    /// establish this domain once; TraceResidue validates standalone calls.
+    /// </summary>
+    internal static int TraceModPrime(BigInteger a, BigInteger b, BigInteger field, int ell)
     {
         if (ell == 2)
         {

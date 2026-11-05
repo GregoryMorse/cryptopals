@@ -1,0 +1,23 @@
+import SEAObservationFastProgram
+import SEAObservationFastWork
+import SEAObservationFastMeaning
+
+#print axioms Cryptopals.SEAObservationFastProgram.elkies_success_stops
+#print axioms Cryptopals.SEAObservationFastProgram.nonordinary_deferral
+#print axioms Cryptopals.SEAObservationFastProgram.boundary_deferral
+#print axioms Cryptopals.SEAObservationFastProgram.caught_accepts
+#print axioms Cryptopals.SEAObservationFastProgram.atkin_result_accepts
+#print axioms Cryptopals.SEAObservationFastProgram.returned_elkies_source
+#print axioms Cryptopals.SEAObservationFastProgram.returned_atkin_source
+#print axioms Cryptopals.SEAObservationFastProgram.verified_never_propagates
+#print axioms Cryptopals.SEAObservationFastWork.complete_cost
+#print axioms Cryptopals.SEAObservationFastWork.elkies_prefix_paid
+#print axioms Cryptopals.SEAObservationFastWork.exception_preserves_elkies_prefix
+#print axioms Cryptopals.SEAObservationFastWork.atkin_attempt_paid_prefix
+#print axioms Cryptopals.SEAObservationFastWork.catch_policy_preserves_work
+#print axioms Cryptopals.SEAObservationFastMeaning.elkies_observation
+#print axioms Cryptopals.SEAObservationFastMeaning.atkin_parent_complete
+#print axioms Cryptopals.SEAObservationFastMeaning.atkin_candidate_iff
+#print axioms Cryptopals.SEAObservationFastMeaning.atkin_original_curve
+#print axioms Cryptopals.SEAObservationFastMeaning.atkin_both_signs
+#print axioms Cryptopals.SEAObservationFastMeaning.returned_observation

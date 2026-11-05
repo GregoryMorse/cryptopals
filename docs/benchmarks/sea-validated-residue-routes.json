@@ -1,0 +1,532 @@
+{
+  "recordedAtUtc": "2026-11-05T14:12:27.857140+00:00",
+  "passed": true,
+  "scope": "Validated SEA core reuse; isolated mathematics-only C# build plus Python parity. No challenge 57 sources or global runner are compiled.",
+  "sourceSha256": {
+    "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
+    "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/Schoof.cs": "c7b1c464a2104c3cb7bf2adc6a8ceaf622165f405615b615a2c7c018449d3a81",
+    "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
+    "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
+    "CSharp/Set8/SeaElkies.cs": "2e5fecbc45d5f45657c3a83ebdc6d2a75add6c5bc6725428a6be8c48c187dffe",
+    "CSharp/Set8/SeaPointCount.cs": "35b6cb9e67ec110857cbeb4ab3ab7abaede4fa37009ec3cb8ee4dfa792375d5b",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "CSharp/Set8/SeaRegular.cs": "a310e91cd2bd7cae67b5f3b3f5f2d3c1a23215e3e7243ec1aa7bbfe8f720ab72",
+    "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f"
+  },
+  "scriptSha256": "cfa3ca13ba42d0883b3be8061ac3d2bc6dd7833cb51dd5cd427075efb5caa2e2",
+  "native": {
+    "residueChecks": 186,
+    "standaloneRejections": 5,
+    "records": [
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": false,
+        "order": 9,
+        "trace": -3,
+        "methods": [
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": true,
+        "order": 9,
+        "trace": -3,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": false,
+        "order": 9,
+        "trace": -3,
+        "methods": [
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": true,
+        "order": 9,
+        "trace": -3,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "order": 6,
+        "trace": 2,
+        "methods": [
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "order": 6,
+        "trace": 2,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "order": 6,
+        "trace": 2,
+        "methods": [
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "order": 6,
+        "trace": 2,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": false,
+        "order": 14,
+        "trace": -2,
+        "methods": [
+          "schoof",
+          "elkies",
+          "elkies"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": true,
+        "order": 14,
+        "trace": -2,
+        "methods": [
+          "schoof+schoof-checked",
+          "elkies+schoof-checked",
+          "elkies+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": false,
+        "order": 14,
+        "trace": -2,
+        "methods": [
+          "schoof",
+          "elkies",
+          "elkies"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": true,
+        "order": 14,
+        "trace": -2,
+        "methods": [
+          "schoof+schoof-checked",
+          "elkies+schoof-checked",
+          "elkies+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 0,
+        "b": 1,
+        "integerRelation": false,
+        "verified": false,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof",
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 0,
+        "b": 1,
+        "integerRelation": false,
+        "verified": true,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 0,
+        "b": 1,
+        "integerRelation": true,
+        "verified": false,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof",
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 0,
+        "b": 1,
+        "integerRelation": true,
+        "verified": true,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 0,
+        "integerRelation": false,
+        "verified": false,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof",
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 0,
+        "integerRelation": false,
+        "verified": true,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 0,
+        "integerRelation": true,
+        "verified": false,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof",
+          "schoof",
+          "schoof"
+        ]
+      },
+      {
+        "p": 11,
+        "a": 1,
+        "b": 0,
+        "integerRelation": true,
+        "verified": true,
+        "order": 12,
+        "trace": 0,
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ]
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": false,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": true,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": false,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": true,
+        "order": 18,
+        "trace": -4,
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "order": 96,
+        "trace": 6,
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ]
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "order": 96,
+        "trace": 6,
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "order": 96,
+        "trace": 6,
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ]
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "order": 96,
+        "trace": 6,
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "order": 1068,
+        "trace": -58,
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "order": 1068,
+        "trace": -58,
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "order": 1068,
+        "trace": -58,
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ]
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "order": 1068,
+        "trace": -58,
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ]
+      }
+    ]
+  },
+  "pythonControllerCases": 36,
+  "seconds": 10.55
+}

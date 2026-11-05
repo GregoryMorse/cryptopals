@@ -220,11 +220,11 @@ internal static class SeaPointCount
                 () => SeaElkies.TraceResidue(a, b, field, ell, integerRelation),
                 () => ordinary is not null && field > 7 && field > ell
                     ? SeaAtkin.TraceRestriction(a, b, field, ell, integerRelation) : null,
-                () => Schoof.TraceResidue(a, b, field, ell));
+                () => Schoof.TraceModPrime(a, b, field, ell));
             if (verifyObservations)
             {
                 int residue = usedSchoof ? item.Candidates[0]
-                    : Schoof.TraceResidue(a, b, field, ell);
+                    : Schoof.TraceModPrime(a, b, field, ell);
                 crossCheckResidues[ell] = residue;
                 ++crossChecks;
                 item = CertifyObservation(item, residue);
@@ -244,7 +244,7 @@ internal static class SeaPointCount
         {
             var previous = observations[index];
             int residue = verifyObservations ? crossCheckResidues[previous.Ell]
-                : Schoof.TraceResidue(a, b, field, previous.Ell);
+                : Schoof.TraceModPrime(a, b, field, previous.Ell);
             observations[index] = new(previous.Ell, "atkin+schoof", [residue],
                 previous.ProjectiveOrder, previous.Diagnostic);
             ++refinements;
@@ -282,7 +282,7 @@ internal static class SeaPointCount
         foreach (SeaPrimeObservation item in result.Observations)
         {
             modulus *= item.Ell;
-            int residue = Schoof.TraceResidue(a, b, field, item.Ell);
+            int residue = Schoof.TraceModPrime(a, b, field, item.Ell);
             if (NumberTheory.Mod(result.Trace, item.Ell) != residue ||
                 !item.Candidates.Contains(residue) ||
                 item.Candidates.Any(candidate => candidate < 0 || candidate >= item.Ell))

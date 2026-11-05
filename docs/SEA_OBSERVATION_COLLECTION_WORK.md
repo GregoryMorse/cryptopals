@@ -4,6 +4,46 @@ R2 is source-closed. **R3 is not closed.** Follow the five R3 packets in
 [the complete mathematics plan](PURE_MATH_ROUNDS.md#r3--controller-entry-and-observations).
 The complete plan contains nine remaining rounds and 45 ordered packets.
 
+## Fast schedule and validated controller route
+
+The current C# controller and certificate verifier use the existing manual
+`Schoof.TraceModPrime` core after their own field/curve entry validation and
+actual auxiliary selection, matching Python's direct `_trace_mod_prime`
+route. The standalone `Schoof.TraceResidue` wrapper keeps its full field,
+curve and auxiliary validation. Count and certificate verification each
+perform their own initial field validation once. Source selector correctness
+supplies prime/distinct auxiliaries; its size and search price remain R8.
+
+This removes redundant randomized field tests from the controller's exact
+residue loop. It does not infer primality from a probable-prime result:
+the mathematical prime-field domain remains explicit. The initial field
+predicate's actual fee and its separately assigned rejection/error law
+still have to be composed. The earlier R3.3 receipt records the prior
+native call sites; its mathematical core proofs remain unchanged.
+
+[The isolated route check](../scripts/check_sea_validated_residues.py)
+passes **186 core/standalone residue comparisons** on every smooth curve
+over fields 5 and 7, plus **36 controller cases per language** covering
+both coefficient routes and checked/unchecked modes. Cases include special
+j, small characteristics, signed coefficient representatives and larger
+ordinary curves. Standalone validation rejects five invalid argument
+fixtures; controller entry and certificate tamper rejection are checked.
+The [route receipt](benchmarks/sea-validated-residue-routes.json) pins the
+sixteen C# mathematics sources and test script. No challenge 57 source or
+global C# runner is compiled by this isolated build.
+
+The new fast-program package composes the actual closed Elkies and Atkin
+parents: first Elkies, then ordinary and host-specific boundary checks,
+then Atkin only on the reached deferral branch. Verified mode converts
+represented argument/arithmetic exceptions into exact fallback; unchecked
+mode propagates them. Its original-input work bound covers every rejected
+prefix and coefficient/Newton route, with no accepted-output premise.
+Accepted-parent provenance is extracted from the outer return. The
+original-curve ellipticity needed for the Atkin/cardinality trace equality
+is derived from the executed successful prelude. Complete signed Atkin
+candidate meaning is carried to the integer observation, including both
+trace signs and all candidates. Final source/axiom checking is in progress.
+
 ## Complete certifier and original-curve composition
 
 The complete manual certification pass is now source-checked, including
@@ -100,11 +140,12 @@ modules above now compose its complete second pass.
 
 ## Exact remaining R3 obligations
 
-1. **Rest of R3.1:** compose the original entry with C#'s repeated
-   field/curve/auxiliary validation and explicitly account for the actual
-   primality-predicate fees. The original curve guard and fresh Schoof
-   domain are proved above. Keep the prime-field mathematical domain
-   explicit until the separately assigned caller/primality work supplies it.
+1. **Rest of R3.1:** complete the once-only original entry and initial
+   primality-predicate fee accounting. The original curve guard and fresh
+   Schoof domain are proved above; redundant C# validation has now been
+   removed from the controller's exact-call loop. Keep the prime-field
+   mathematical domain explicit until the separately assigned
+   caller/primality work supplies it.
 2. **R3.2:** actual paid Elkies/Atkin attempt schedule, catches, deferrals
    and accepted trace-set meaning, composing the closed parent interfaces.
 3. **R3.4:** each reached collector prefix, exact cross-check cache,
