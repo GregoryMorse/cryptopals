@@ -31,6 +31,7 @@ from .schoof import _trace_mod_prime
 from .schoof_primes import select_odd_auxiliaries
 from .sea_atkin import atkin_restriction
 from .sea_elkies import elkies_trace_residue
+from .sea_ordering import order_restrictions
 
 
 @dataclass(frozen=True)
@@ -162,6 +163,8 @@ def _two_list_matches(
     restrictions: list[PrimeObservation],
     bound: int,
     budget: int,
+    *,
+    manual_ordering: bool = False,
 ) -> tuple[set[int] | None, int]:
     """All matching signed CRT lifts in [-bound,bound], or no bounded attempt.
 
@@ -170,7 +173,7 @@ def _two_list_matches(
     """
     groups: list[list[PrimeObservation]] = [[], []]
     counts = [1, 1]
-    for observation in sorted(restrictions, key=lambda item: -len(item.candidates)):
+    for observation in order_restrictions(restrictions, manual=manual_ordering):
         side = 0 if counts[0] <= counts[1] else 1
         groups[side].append(observation)
         counts[side] *= len(observation.candidates)
@@ -225,6 +228,7 @@ def count_points_sea(
     matching_budget: int | None = None,
     progress: Callable[[PrimeObservation], None] | None = None,
     verify_observations: bool = True,
+    manual_ordering: bool = False,
 ) -> SeaCount:
     """Recover the cardinality, using both SEA branches and exact completion.
 
@@ -232,6 +236,7 @@ def count_points_sea(
     the manual Schoof residue before reconstruction. This is a slower,
     certified route; a disagreement is recorded and corrected. Set
     verify_observations=False explicitly to study the faster SEA branches.
+    manual_ordering=True selects the proved manual stable ordering route.
 
     At most bitlength(p) x-coordinates are tried for matching points. The
     default two-list work budget is bitlength(p)^2. Exhausting either only
@@ -282,7 +287,8 @@ def count_points_sea(
         if full_modulus <= 2 * bound or not points or verify_observations:
             return None
         matches, spent = _two_list_matches(
-            curve, points[0], trace, modulus, restrictions, bound, budget
+            curve, points[0], trace, modulus, restrictions, bound, budget,
+            manual_ordering=manual_ordering,
         )
         work += spent
         if matches is None:

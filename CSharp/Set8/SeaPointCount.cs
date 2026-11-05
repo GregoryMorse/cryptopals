@@ -53,7 +53,7 @@ internal static class SeaPointCount
                     .Distinct().ToArray() }
             : item with { Method = item.Method + "+schoof-corrected", Candidates = [residue] };
 
-    private static (BigInteger Trace, BigInteger Modulus) Combine(
+    internal static (BigInteger Trace, BigInteger Modulus) Combine(
         BigInteger trace, BigInteger modulus, int residue, int ell)
     {
         BigInteger period = modulus * ell;
@@ -61,7 +61,7 @@ internal static class SeaPointCount
             (residue - trace) * NumberTheory.Inverse(modulus, ell), ell), period), period);
     }
 
-    private static (BigInteger Trace, BigInteger Modulus, List<SeaPrimeObservation> Atkin)
+    internal static (BigInteger Trace, BigInteger Modulus, List<SeaPrimeObservation> Atkin)
         SingleAndAtkin(IEnumerable<SeaPrimeObservation> observations)
     {
         BigInteger trace = 0, modulus = 1;
@@ -73,7 +73,7 @@ internal static class SeaPointCount
         return (trace, modulus, atkin);
     }
 
-    private static (BigInteger Modulus, BigInteger[] Values) Combinations(IEnumerable<SeaPrimeObservation> group)
+    internal static (BigInteger Modulus, BigInteger[] Values) Combinations(IEnumerable<SeaPrimeObservation> group)
     {
         BigInteger[] values = [0];
         BigInteger modulus = 1;
@@ -93,11 +93,11 @@ internal static class SeaPointCount
 
     private static (HashSet<BigInteger>? Matches, long Work) TwoListMatches(
         WeierstrassCurve curve, EcPoint point, BigInteger trace, BigInteger modulus,
-        List<SeaPrimeObservation> restrictions, BigInteger bound, int budget)
+        List<SeaPrimeObservation> restrictions, BigInteger bound, int budget, bool manualOrdering = false)
     {
         List<SeaPrimeObservation>[] groups = [[], []];
         BigInteger[] counts = [1, 1];
-        foreach (var item in restrictions.OrderByDescending(item => item.Candidates.Length))
+        foreach (var item in SeaObservationOrdering.Order(restrictions, manualOrdering))
         {
             int side = counts[0] <= counts[1] ? 0 : 1;
             groups[side].Add(item);
@@ -155,7 +155,7 @@ internal static class SeaPointCount
 
     internal static SeaCountResult Count(BigInteger a, BigInteger b, BigInteger field,
         bool integerRelation = false, int? matchingBudget = null, Action<SeaPrimeObservation>? progress = null,
-        bool verifyObservations = true)
+        bool verifyObservations = true, bool manualOrdering = false)
     {
         if (field < 5 || NumberTheory.Mod(4 * a * a * a + 27 * b * b, field).IsZero)
             throw new ArgumentException("Expected a smooth curve over a prime field of at least five.");
@@ -191,7 +191,7 @@ internal static class SeaPointCount
             foreach (var item in restrictions) fullModulus *= item.Ell;
             if (modulus > 2 * bound) return trace <= bound ? trace : trace - modulus;
             if (fullModulus <= 2 * bound || points.Count == 0 || verifyObservations) return null;
-            var (matches, spent) = TwoListMatches(curve, points[0], trace, modulus, restrictions, bound, budget);
+            var (matches, spent) = TwoListMatches(curve, points[0], trace, modulus, restrictions, bound, budget, manualOrdering);
             work += spent;
             if (matches is null) return null;
             foreach (EcPoint point in points.Skip(1))
