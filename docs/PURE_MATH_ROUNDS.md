@@ -53,7 +53,7 @@ stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 | State | Round | One reviewable final deliverable | Gate closed by that deliverable |
 | --- | --- | --- | --- |
 | Source-closed | R2 | Actual Atkin parent: all-outcome cost, accepted trace retention and literal host output agreement, with a source/axiom receipt | A6d.2e.4f and complete A6d.2e.4 |
-| Queued | R3 | Actual observation collector: every attempted fast/exact call, returned observations and complete cost | First controller package |
+| In progress | R3 | Actual observation collector: every attempted fast/exact call, returned observations and complete cost | First controller package |
 | Queued | R4 | Actual balanced partition, singleton CRT and both complete signed combination lists, with complete cost | CRT/combinations package |
 | Queued | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
 | Queued | R6 | Actual buckets, all signed matches and full/aborted scans, with complete cost | Matching package |
@@ -105,6 +105,45 @@ Routine formalization can use medium reasoning; new number-theoretic
 bounds and difficult invariant/budget composition warrant stronger
 reasoning. No repeated broad reaudit of unrelated closed challenges is
 part of these allocations.
+
+### Coverage of the entire remaining mathematics
+
+Reconciled against the current-gaps table and delegation boundary in
+`MATHEMATICAL_GAPS.md`, the coefficient/counter cost maps, and the paper
+register. The remaining local proof work is **R3-R10**, followed by the
+**R11 combined evidence gate**. This is a scope inventory, not a claim
+that every mixed parent challenge is closed.
+
+| Obligation family | Treatment in this plan |
+| --- | --- |
+| General CRT, complete signs, finite selection/search, lattice reduction, factorization, packed linear algebra, affine solver, roots/coordinates and historical integer arithmetic | Reuse closed M01-M16 and A1-A5 contracts. A concrete missing mathematical premise discovered while composing them becomes a named task in the affected round; do not restart a general audit. |
+| Classical Schoof, eta construction, Elkies parent, Atkin matrix/order/factor-degree/complete candidate/parent mathematics | Reuse their exact-source receipts. R3-R9 compose their domains and full costs into the actual controller; R10 derives the supported complexity claims. |
+| Actual SEA collector, CRT lists, points/tables, matching and fallback | R3-R7, in source execution order. Both host arithmetic schedules, coefficient routes, trace signs and fast-path failures are included. |
+| Original-input size and complexity of both order algorithms | R8-R10, including actual auxiliary selection, rejected candidates, final overshoot and every height/cache/degree substitution. |
+| Wang/Naito and the other covered research mathematics | Preserve the existing stated scope and proofs; R10 reconciles paper-by-paper required subsets and errata against exact final theorem contracts. Any uncovered **pure mathematical** obligation must be entered explicitly, with its premise and affected round, before claiming the register reconciled. |
+| RC4 distribution, oracle/protocol laws, recovery implementations, historical runtime behavior and whole-challenge probability composition | Remain in the delegated parent ledger. The accepted conditional RC4 result stays conditional. This workstream neither reopens it nor silently counts it as an unconditional theorem. |
+| All accumulated unpublished mathematical source packages | Register and freshly audit in R11; no old aggregate count is promoted to a new passing build. Global software/recovery acceptance remains separately assigned. |
+
+### Continuous execution and economical checkpoints
+
+Execute all packets of the current round without waiting for another
+instruction after each file. Save a source-checked packet when it is
+substantial; continue to the round's final exit. A packet is a recovery
+checkpoint, not a new numbered round. The tables below give **45 ordered
+packets across the nine rounds**; their effort is already included in the
+24-45-hour forecast, rather than additional work. Build waits may be used
+for independent documentation or the next packet's source inspection,
+with one owned Lean compiler and no edits to the compiling source.
+
+Reuse passing exact-source dependencies and thin theorem interfaces.
+Do focused changed-source checks and exact-name axiom queries during a
+round; reserve the fresh combined source build for R11 unless a real
+dependency regression requires it earlier. Never spend another round
+proving a kernel lemma already discharged by a pinned receipt. Update the
+forecast when actual packet work supplies evidence; retain the original
+estimate alongside the revision. If a packet is unexpectedly difficult,
+record the exact outstanding theorem and next proof step instead of
+replacing its gate with a weaker claim.
 
 ## Minimal context packets for each round
 
@@ -204,17 +243,13 @@ already certified eta norm, torsion-line geometry and guarded handoff.
 
 ## R3 — controller entry and observations
 
-1. Inventory the actual Python/C# mathematical controller schedule and
-   align it with `SEAFastObservation59`, `SEAControllerObservations59`,
-   `SEAControllerCertifiedObservations` and the complete native-count model.
-2. Prove the original curve/field domain at each call. Account for both
-   backend/coefficient choices, skipped characteristics and failed attempts.
-3. Compose every attempted Elkies/Atkin observation and exact Schoof
-   replacement, carrying the actual retained caches and previous work.
-4. Derive observation moduli, complete candidate lists and actual trace
-   retention, including the ordinary-domain handoff where needed.
-5. Bound the actual collection loop from its original selected-prime
-   list. Prime-list-size substitution into field bit size waits for R8.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R3.1 — original entry and exact call domains | Model the actual controller guards and derive the nonsingular original curve over a prime field. Build the fresh Schoof input from each actual selected auxiliary. Preserve Python's direct residue call and C#'s repeated field/curve/auxiliary guards; keep any external primality-predicate fee explicit. Check host-flag conventions at the old/new interface. |
+| R3.2 — actual fast attempt schedule | Execute the closed Elkies parent, then Atkin only on the actual deferral/ordinary/boundary branch. Distinguish argument exception, arithmetic exception, optional deferral and accepted output, with the source catch policy. Transfer accepted original-curve trace sets and sum every reached parent price, including an unsuccessful paid fast prefix. |
+| R3.3 — actual certification | Prove short-circuit membership with Python's once-normalized residue and C#'s per-candidate normalization, stable first-occurrence deduplication, corrected singleton and exact canonical membership. Price all visited comparisons, the successful second normalization pass and worst-case finite deduplication work. Do not assume uniform hashing. |
+| R3.4 — incremental collector | Compose the per-prime steps over any reached prefix. Show exactly one independent Schoof computation per verified observation: reuse a fallback residue or run the fresh cross-check. Derive the exact-residue cache, ordinary flag, observation moduli and retained actual trace. Carry all previous/retained work and give an incremental interface for R7's interleaved resolve calls. |
+| R3.5 — complete exit evidence | Bound all-outcome collection by original curve inputs and the actual selected prefix, not a supplied successful transcript. Audit all new sources/endpoints/axioms and dependency hashes, document the exact remaining R8 prefix premise and commit the complete package. |
 
 Exit: complete observation-collection theorem in original curve inputs
 and the actual prime prefix, with all deferrals and source call schedules
@@ -225,32 +260,26 @@ the final original-field-size budget.
 
 ## R4 — balanced CRT and candidate construction
 
-1. Preserve the source partitioning policy, including ties and empty or
-   singleton partitions; retain both signs and candidate order.
-2. Compose manual composite inverses and each CRT update. Bound every
-   unreduced product, representative, modulus and duplicate/copy operation.
-3. Prove complete left/right combination lists and exact lengths from
-   actual observation candidate counts; include normalization and repeats.
-4. Connect actual partitions/inverses to `SEAControllerPrimePartition59`,
-   `SEAControllerCompositeInverse59`, `SEAControllerCombinationList`,
-   `SEAControllerCombinationLengths` and `SEAControllerTwoList`.
-5. Produce a complete arithmetic budget for both lists and all setup.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R4.1 — singleton CRT | Compose literal singleton normalization and updates with manual composite inverses. Derive coprimality from R3's distinct auxiliary primes; cover modulus one and signed representatives. Bound raw products, inverse inputs and accumulated moduli. |
+| R4.2 — balanced partition | Model the actual ordering, tie rule and running group products. Prove no observations disappear or duplicate between singleton/left/right groups, with empty and singleton groups included. Derive the partition's CRT domain from its computed contents. |
+| R4.3 — complete combination lists | Execute each list extension in source order and prove exact lengths and full Cartesian-product/CRT meaning. Retain both signs, coincident representatives, repeated candidates and their actual order/copies. Reuse the complete-list interfaces named in the contract ledger. |
+| R4.4 — full arithmetic price | Sum normalization, inverses, partition comparisons and every constructed row/copy for both lists from the actual candidate counts and original parameters. Connect the computed result to the existing two-list specification. |
+| R4.5 — complete exit evidence | Check the empty/tie/modulus-one boundaries in the theorems; source/axiom/hash audit, proof map and isolated commit for the full CRT/combinations package. |
 
 Exit: priced, complete, signed CRT inputs for the actual matching stage;
 neither a proposed trace nor an ideal balanced table is an input.
 
 ## R5 — points, group prechecks and actual tables
 
-1. Derive every reached point-generation candidate, manual square root,
-   sign choice, rejection and retry from the original curve and finite
-   point/search parameters. Do not assume a point is found cheaply.
-2. Compose the actual group operations and prechecks, including infinity,
-   opposite points, exceptional denominators, rejected points and copies.
-3. Construct actual baby/giant or signed-group entries and their canonical
-   keys; preserve repeated keys and insertion/collision behavior.
-4. Derive table lengths and scalar sizes from R4's computed combinations,
-   retaining every abandoned attempt.
-5. Price the entire preparation, including empty/failed preparations.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R5.1 — bounded point generation | Model the actual coordinate limit, manual nonresidue/square-root budget, sign choice, nonsquare rejection and exhaustion. Derive each returned point's curve membership and price every reached coordinate, including finding no usable point. |
+| R5.2 — group prechecks | Instantiate the closed integer affine/group/scalar APIs for the original curve. Prove every reached infinity, equal/opposite-point and exceptional-denominator branch; retain rejected points and precheck work. |
+| R5.3 — actual table construction | Build each source baby/giant or signed table from R4's computed combinations. Prove keys and entries have their actual group meaning and retain duplicate-key insertion/collision behavior and emitted copies. |
+| R5.4 — preparation budget | Derive scalar sizes, table lengths and complete work from original curve/search parameters and computed combinations. Include empty tables, failed preparations and all abandoned attempts, without a cheap-point or unit-group-operation callback premise. |
+| R5.5 — complete exit evidence | Compose mathematical meaning and all-outcome cost; perform the source/axiom/hash audit, proof map and isolated commit for point/table preparation. |
 
 Exit: actual reached tables and prechecks with field/group meaning and
 original-input all-outcome costs. No generic cheap-point or unit-group-
@@ -258,66 +287,52 @@ operation callback is left as a public budget premise.
 
 ## R6 — complete matching and scan budgets
 
-1. Model actual key lookup/bucket construction and every left/right row,
-   repeated-key collision, sign, emitted representative and Hasse check.
-2. Price unsuccessful lookups, overfull buckets, duplicates, comparisons,
-   copied matches and budget-exhausted prefixes, not only true collisions.
-3. Connect to the existing complete-collision, signed-index and bounded
-   scan theorems; derive their arithmetic premises from R4/R5 outputs.
-4. Prove that a partial budget return cannot certify an incomplete trace
-   set and that the actual sufficient full budget enumerates every match.
-5. Bound actual bucket/scan work by original combination sizes and curve
-   parameters, rather than assuming uniform hashing or collision sparsity.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R6.1 — buckets and lookup | Model actual insertion and lookup with all repeated keys and every bucket member. Give a finite worst-case comparison/copy bound from computed table sizes; no uniform hashing or sparse-collision premise. |
+| R6.2 — complete signed matches | Derive both signed match classes and every emitted representative from R4/R5. Compose the existing complete-collision and signed-index results; prove all mathematically valid matches survive the actual Hasse test. |
+| R6.3 — exhausted scans | Model the actual budget counter and every aborted prefix, including unsuccessful lookups and overfull buckets. Prove partial enumeration cannot claim completeness; derive a sufficient full budget that visits every match. |
+| R6.4 — full matching price | Sum lookup, comparison, normalization, filtering, duplicate and emitted-copy work for both complete and aborted scans, from actual combination sizes and original curve parameters. |
+| R6.5 — complete exit evidence | Source/axiom/hash audit, complete/partial contract proof map and isolated commit for the full signed matching package. |
 
 Exit: exact complete-match meaning and full/partial arithmetic prices for
 the actual scan. No hash-uniformity or unique-collision assumption.
 
 ## R7 — refinement, fallback and whole controller
 
-1. Preserve the source ambiguity-resolution schedule, repeated points,
-   filtering passes, disagreements and all discarded work.
-2. Derive every retained ambiguity state and its finite decreasing measure;
-   reuse `SEAControllerRefinement59` and `SEAControllerResolve59`.
-3. Compose all exact Schoof fallback residues and the final CRT/Hasse
-   completion. Include a fast budget of zero and exhausted fast attempts.
-4. Sum R3–R6 and all retries into one original-input controller budget,
-   with no successful transcript or unpriced fallback premise.
-5. Prove actual cardinality and zero wrong-or-no-order events on the valid
-   mathematical domain; identify separately any external probabilistic
-   premises needed by the whole challenge.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R7.1 — interleaved resolution | Compose R3's reached prefixes with every actual resolve call, repeated point, filter and first return. Preserve the verified route's deferred certification-complete condition; include disagreement and discarded work. |
+| R7.2 — ambiguity refinement | Model actual pending-observation order under both modes and reuse of verified cached residues versus fresh unchecked residues. Prove trace retention and the finite decreasing measure using the closed refinement/resolve interfaces. |
+| R7.3 — exact completion | Compose every required fresh manual Schoof call with final singleton CRT, Hasse centering, finish guards and cardinality. Cover zero fast budget, no usable point and every exhausted fast prefix. |
+| R7.4 — whole controller theorem | Sum all R3-R6 attempts and R7 retries into one all-outcome original-input budget. Prove termination with the actual cardinality on the valid mathematical domain; the wrong-or-no-order event is empty there. Name the separate caller/primality/whole-challenge probability boundary. |
+| R7.5 — gate closure and reforecast | Audit all source/axiom/hash evidence, commit A6d.2e.5 closure and revise the R8-R11 forecast from measured work. No successful transcript, cheap fallback callback or omitted exhaustion event may remain in the public theorem. |
 
 Exit: **controller/fallback source gate A6d.2e.5 closed**, with full budget
 and result meaning from original inputs under both supported policies.
 
 ## R8 — auxiliary primes and stopping
 
-1. Model every tested prime candidate, trial/remainder division, excluded
-   prime and characteristic skip; retain both selection/stopping policies.
-2. Derive primality of each emitted auxiliary, strict order, distinctness
-   and termination, plus an original-field-bit bound for the largest
-   tested/emitted auxiliary and number of candidates/divisions.
-3. Prove accumulated product coverage for the actual Hasse/CRT threshold,
-   including the last overshoot and excluded/characteristic primes.
-4. Derive the kernel's strict ell<p domain where its divisions require it;
-   handle small-field boundary cases through the actual supported route.
-5. Use a proved quantitative prime-product estimate, reusing an applicable
-   theorem when available. A prime stream or an accepted prime certificate
-   cannot replace the actual selector's mathematical bound.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R8.1 — manual primality scan | Prove the actual trial/remainder-divisor loop, boundary cases and exact tested-candidate arithmetic cost. Derive emitted primality rather than assuming a certified prime stream. |
+| R8.2 — next-prime traversal | Compose the actual candidate increments and rejected tests; prove strict ordering, termination and bounds for tested candidates/divisions. Reuse a pinned quantitative Mathlib prime estimate when available. |
+| R8.3 — both stopping prefixes | Prove actual product coverage under both source stopping rules, including excluded two, characteristic skips and last overshoot. Bound prefix length and largest tested/emitted auxiliary in original field bit size. |
+| R8.4 — strict domains and selector price | Derive ell<p exactly where a fast kernel requires it; prove the actual small-field/late-rejection route elsewhere. Compose the entire selector price and discharge R3's prefix-domain assumptions. If an estimate is missing, state its exact inequality before activating C1. |
+| R8.5 — complete exit evidence | Source/axiom/hash audit, explicit threshold/constant proof map and isolated commit for both actual selector policies. |
 
 Exit: actual auxiliary schedules and their complete arithmetic/count
 bounds as functions of original field bit size, for both stopping policies.
 
 ## R9 — all remaining parameter substitutions
 
-1. Substitute R8 into all selected-prime prefix and per-prime budgets.
-2. Bound eta/kernel/quotient degrees, series precision, original raw
-   coefficient heights, relation sizes and both coefficient-route schedules.
-3. Bound retained reciprocal, Frobenius, coordinate and controller caches
-   and every unreduced CRT/table integer by original field bit size.
-4. Include the last selected prime, failed branches, rejected roots,
-   characteristic exclusions, copies and deterministic fallback parameters.
-5. Discharge every public intermediate-size/callback-price premise left
-   in the original-input whole-controller theorem.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R9.1 — substitute actual prefix bounds | Replace every selected-list length and per-prime size in R7 by R8's original-field bounds, including failed fast branches and the last selected prime. |
+| R9.2 — degrees, precision and heights | Derive eta/kernel/quotient degrees, exact required series precision, raw integer coefficient heights and relation sizes for both coefficient-generation and Newton schedules. Retain late rejected roots/characteristic branches. |
+| R9.3 — caches and unreduced integers | Bound all reciprocal/Frobenius/coordinate/controller cache extents, raw CRT products, representatives, scalar widths and table integers. Account for retained potential, copies and deterministic fallback from the original parameters. |
+| R9.4 — explicit finite budget | Substitute R9.1-3 into every public computation price. Eliminate observed-success sizes and intermediate callback-price premises; list any truly external runtime fee separately from mathematical arithmetic. Activate C2 only for a concrete missing bound. |
+| R9.5 — parameter gate closure | Source/axiom/hash audit, complete substitution proof map and isolated commit closing A6e.1 with explicit original-input finite bounds. |
 
 Exit: **parameter gate A6e.1 closed**. The resulting explicit finite
 budget depends only on declared original inputs and public engineering
@@ -325,19 +340,13 @@ parameters, not observed successful execution statistics.
 
 ## R10 — supported asymptotics
 
-1. Substitute the proved R9 bounds into complete manual arithmetic prices.
-   State the integer-operation model and actually used multiplication and
-   polynomial-reduction algorithms.
-2. Derive explicit eventual constants/thresholds and formal asymptotic
-   bounds for classical Schoof and the whole controller with its fallback.
-3. Audit the faster SEA/paper claims against actual proved prime-type,
-   root-availability, coefficient-height and point-search premises.
-4. Prove every supported bound and label any heuristic/conditional faster
-   claim by its exact premise. Do not promote average-case or heuristic
-   availability into an unconditional worst-case statement.
-5. Reconcile research-paper scope and errata with the final mathematical
-   statements. Do not invent an optimal exponent if the actual manual
-   implementation supports a larger proved one.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R10.1 — declared arithmetic model | Fix the actual signed integer multiplication, polynomial reduction and retained-work models. Substitute R9's finite bounds without switching to a faster unimplemented primitive. |
+| R10.2 — classical Schoof | Prove the supported asymptotic of the actual classical route with explicit eventual constants/thresholds and all selection, rejection and retry work included. |
+| R10.3 — controller and faster SEA | Derive the actual controller/fallback bound. For faster claims, identify and prove or explicitly retain each prime-type/density, root-availability, coefficient-height and point-search premise. Never infer worst-case availability from an accepted-return theorem. |
+| R10.4 — complete paper reconciliation | For every scoped paper entry, link the required subset to exact theorem/source evidence and errata. Distinguish unconditional mathematics, named hypotheses and delegated distribution/operational work; record any new pure mathematical gap explicitly rather than hiding it in prose. |
+| R10.5 — asymptotic gate closure | Source/axiom/hash audit, final complexity/paper proof map and isolated commit closing A6e.2. State supported exponents and limits without upgrading a heuristic claim. |
 
 Exit: **asymptotic gate A6e.2 closed**, with both precise supported claims
 and explicit limits. No silent replacement of the requested actual
@@ -345,22 +354,13 @@ algorithm by a friendlier ideal algorithm.
 
 ## R11 — combined publication and handoff
 
-1. Register every wrapper, Elkies-parent and Atkin/controller/parameter
-   module since the published 8,691-endpoint baseline. The earlier intended
-   9,062-endpoint wrapper aggregate is still a pending intermediate count.
-2. Generate the exact unique endpoint inventory and dependency closure;
-   check no missing imports, stale generated audits, duplicate names,
-   `sorry`, `admit` or new nonstandard axioms.
-3. Run a fresh combined mathematical source build and exact-name axiom
-   audit from pinned sources, not just existing olean artifacts. Preserve
-   failed-cap evidence and source/prerequisite/toolchain hashes.
-4. Validate mathematical configuration and completeness of all receipts,
-   remove only verified temporary query resources, and commit the release
-   evidence. Do not overwrite or compile unfinished delegated drafts.
-5. Update status/research/gap documents to one consistent current state,
-   with self-contained proof maps and the exact remaining delegated work.
-   Run existing GitHub checks after authorized publication; new remote
-   exports are not assumed authorized by older snapshot approvals.
+| Packet | Concrete work and required result |
+| --- | --- |
+| R11.1 — register accumulated sources | Register every wrapper, parent and R3-R10 module since the published 8,691-endpoint baseline. The earlier proposed 9,062 count remains only an intermediate inventory until actually verified. |
+| R11.2 — unique inventory and static checks | Generate exact endpoint names and complete source dependency closure; check imports, duplicate registrations, stale audits, `sorry`/`admit` and nonstandard axioms. Keep definition-only sources without dummy theorems. |
+| R11.3 — fresh combined build | Build from pinned sources and run exact-name standard-axiom queries, retaining toolchain/source/prerequisite hashes, caps, failure evidence and reused-evidence distinctions. Old olean presence alone is insufficient. |
+| R11.4 — mathematical release checks | Run mathematical configuration/completeness checks, verify all receipt boundaries and preserved delegated hashes, and remove only verified temporary query resources. Commit the complete evidence; do not compile unfinished delegated drafts or start a new remote export implicitly. |
+| R11.5 — consistent final handoff | Update the current gap, status, research and reliability documents to one evidence-backed mathematical state. List remaining delegated parent obligations precisely and distinguish mathematical closure from complete 1-66 acceptance. Use existing GitHub checks after authorized publication. |
 
 Exit: fresh combined mathematical publication with a reproducible module,
 endpoint, axiom and memory inventory. Full 1–66 completion still requires

@@ -16,6 +16,14 @@ progress within a round, not a completed round. The working remaining
 forecast is 24-45 focused agent-hours plus build waits, to be re-estimated
 after R7 or a concrete newly evidenced obligation.
 
+The plan now gives **45 concrete packets**, with dependencies, exact
+contracts and final evidence checks across the nine rounds. Continue all
+packets of a round without waiting for another instruction per file.
+R3 is in progress: its host-specific short-circuit membership component
+passes 11 exact-name source/standard-axiom endpoints at 2048 MiB; full
+certification and collection remain open. See
+[the R3 work map](SEA_OBSERVATION_COLLECTION_WORK.md).
+
 | Order | Round | Exact remaining exit |
 | --- | --- | --- |
 | 1 | R3 | Actual observation collection and certification: derive call domains and returned trace sets; price every attempted Elkies/Atkin/exact replacement and retained prefix. |
