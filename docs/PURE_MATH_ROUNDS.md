@@ -76,9 +76,13 @@ separately and a passing 73-name standard-axiom audit. The original curve
 guard and fresh Schoof-core linkage also pass. Both native controllers now
 reuse the validated exact core, with 186 residue comparisons and 36
 controller cases per host passing an isolated mathematics-only check.
-Once-only original entry/initial-primality-fee accounting and incremental
-collection remain open. This closes **two of the 45 packets**, leaving **43 unfinished
-packets within nine unfinished rounds**. See the
+**R3.4 is now source-closed in 73 endpoints across nine modules**: generated
+observation/cache/witness/counter state, exact lookup coverage, verified
+completion/call counts and all-outcome/reached-prefix price. Its exact-name
+standard-axiom audit and 2,292 unchanged prerequisite pins pass.
+Once-only original entry/initial-primality-fee accounting and final R3
+composition/evidence remain open. This closes **three of the 45 packets**,
+leaving **42 unfinished packets within nine unfinished rounds**. See the
 [current R3 proof map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
@@ -90,7 +94,7 @@ preparation for later rounds is useful while a confirmed live build runs;
 it must not replace the current exit. No extra permission is needed to
 continue authorized local pure mathematics.
 
-| Round | Mathematical exit | Existing gap | Main dependency | Initial focused-work estimate |
+| Round | Mathematical exit | Existing gap | Main dependency | Original focused-work estimate |
 | --- | --- | --- | --- | --- |
 | R0 | Complete equal-factor-degree routine, all outcomes and computed cache | A6d.2e.4d | Closed matrix/divisor/cache packages | Source-closed; receipt linked above |
 | R1 | Complete signed Atkin candidate traversal and exact membership | A6d.2e.4e | R0, closed matrix/divisor work | Source-closed: 74 endpoints, 13 modules |
@@ -109,10 +113,11 @@ R2 is complete in 155 endpoints across 38 modules, including the
 independent whole-fiber execution, exact integral/localized norm identity,
 executed checked-domain transfer, full parent price/meaning and literal
 host agreement. Its original 2-4-hour allocation was too optimistic.
-After this exit the remaining R3-R11 allocations total **24-45 focused
-agent-hours**, plus build waits. This is a working forecast, not a
-calendar promise. Quantitative prime-product bounds and complete source
-loop composition remain the largest uncertainties. Re-estimate after R7,
+After the R2 exit the original R3-R11 allocations totaled **24-45 focused
+agent-hours**, plus build waits. This historical forecast is not a measured
+current remaining-time estimate or calendar promise. Quantitative
+prime-product bounds and complete source loop composition remain the
+largest uncertainties. Track actual proof/build work and re-estimate after R7,
 or earlier if a precise newly evidenced obligation changes the scope.
 Routine formalization can use medium reasoning; new number-theoretic
 bounds and difficult invariant/budget composition warrant stronger
@@ -143,8 +148,8 @@ Execute all packets of the current round without waiting for another
 instruction after each file. Save a source-checked packet when it is
 substantial; continue to the round's final exit. A packet is a recovery
 checkpoint, not a new numbered round. The tables below give **45 ordered
-packets across the nine rounds**; their effort is already included in the
-24-45-hour forecast, rather than additional work. Build waits may be used
+packets across the nine rounds**; their effort was included in the
+original 24-45-hour forecast, rather than additional work. Build waits may be used
 for independent documentation or the next packet's source inspection,
 with one owned Lean compiler and no edits to the compiling source.
 
@@ -177,6 +182,76 @@ Keep a per-round handoff containing only: the current contract, proved
 endpoints and source hashes, unproved obligations, live process handle,
 exact failure diagnostic, and the next concrete action. Preserve existing
 mathematical modules instead of refactoring them merely for uniform names.
+
+## Instructions for executing the remaining rounds
+
+This section is the dispatch contract for the aggressive push. It does not
+create another planning phase. Finish the first unfinished packet, continue
+the other packets of that round, and close the round's full mathematical
+exit. A saved packet does not require a new user instruction. There are
+**nine unfinished rounds**, not 42 additional rounds. The packet tables
+below remain the detailed ordered task list.
+
+At each launch read this board, the current round's proof map and receipt,
+and the direct source entry points. Identify the precise public theorem
+still missing before writing more helpers. Reuse the closed source
+contracts; do not count a generic invariant as the actual algorithm's
+complete theorem. Keep source mathematics, all-outcome price, and the
+final evidence gate together in the same round.
+
+| Execution order | Remaining packet sequence | Start from | Deliver before advancing |
+| --- | --- | --- | --- |
+| R3, current | R3.1 entry fee → R3.5 composition/evidence. R3.2, R3.3 and R3.4 already pass. | `SEAObservationCurveEntry`, `SEAObservationCollectionProgram`, `SEAObservationCollectionMeaning`, `SEAObservationCollectionWork`; actual guards in `count_points_sea` and `SeaPointCount.Count` | Once-only guard/initial field-predicate work composed with the generated collector, including represented failures. Prime-field validity remains explicit, not inferred from a probable-prime Boolean. Exact-cache coverage, ordinary witness, retained work and one exact call per verified row must survive composition. |
+| R4 | R4.1 singleton CRT → R4.2 partition → R4.3 lists → R4.4 cost → R4.5 evidence | `_combine`, `_single_and_atkin`, `_combinations`, sorting/partition prefix of `_two_list_matches`; existing singleton/partition/composite-inverse/list interfaces | Actual returned groups and both ordered lists, complete CRT/sign meaning and all arithmetic/copy cost. Include sorting comparisons and tie order; derive inverses from distinct selected primes. |
+| R5 | R5.1 point scan → R5.2 prechecks → R5.3 tables → R5.4 cost → R5.5 evidence | Bounded coordinate loop in `count_points_sea`, `_two_list_matches` scalar/group preparation; existing square-root, affine and scalar proofs | Actual bounded points and reached group/table entries, every exceptional/rejected branch and complete construction cost. No point-existence or cheap group-operation premise. |
+| R6 | R6.1 buckets → R6.2 signs → R6.3 scans → R6.4 cost → R6.5 evidence | Actual bucket insertion/lookup, right representatives and budget checks in `_two_list_matches` | Every colliding entry and both signed classes survive a completed scan. Aborted scans return no completeness certificate; all visited work is paid. |
+| R7 | R7.1 resolve → R7.2 refinement → R7.3 exact completion → R7.4 full theorem → R7.5 evidence/reforecast | `count_points_sea.resolve`, `finish`, the observation loop, pending sort and final certification; matching C# control | Full first-return/fallback schedule, exact actual cardinality, termination and total controller arithmetic price. Prove unchecked fast-call domains or account for their actual errors; accepted-return soundness alone does not prove total completion. |
+| R8 | R8.1 primality loop → R8.2 traversal → R8.3 prefixes → R8.4 domains/cost → R8.5 evidence | `schoof_primes.py` / `SchoofPrimes.cs`, both source stopping policies and existing auxiliary-prefix proofs | Actual tested/rejected/emitted prime schedule and product coverage bounded in original input size, including characteristic skips and last overshoot. No supplied ideal prime stream. |
+| R9 | R9.1 prefix substitution → R9.2 degrees/heights → R9.3 caches/integers → R9.4 finite budget → R9.5 evidence | Passed R0–R8 budgets and actual coefficient/Newton/quotient schedules | Explicit finite bounds using only original field size, original signed coefficient heights and declared public settings. Remove intermediate successful-output and callback-price premises. |
+| R10 | R10.1 model → R10.2 Schoof → R10.3 controller/SEA → R10.4 papers → R10.5 evidence | R9 finite bounds, actual arithmetic primitives, `RESEARCH_PAPERS.md` and its linked exact receipts | Supported asymptotics with actual constants/thresholds or formal eventual witnesses. Every advertised faster claim has its availability/density/height premises visible. Every required pure mathematical paper subset is matched to a theorem or entered as a precise remaining obligation. |
+| R11 | R11.1 register → R11.2 inventory → R11.3 fresh build → R11.4 release checks → R11.5 handoff | All retained mathematical receipts, registration and mathematical verifier | Fresh combined exact-name/source/axiom/dependency evidence and one consistent mathematical release state. The 8,691 baseline changes only after this passes; delegated mixed challenge work stays separately visible. |
+
+Use the matching C# methods at every source composition above. The Python
+names identify arithmetic schedules, not permission to leave the C# route
+unconnected. Native tests corroborate mathematical route agreement; they
+do not replace Lean's general contracts. Reuse unchanged route-test receipts
+by exact source hash instead of rerunning them after documentation changes.
+
+### Forecast and scope control
+
+The original R3–R11 forecast was **24–45 focused agent-hours plus build
+waits**. Retain it as the original estimate, not a measured remaining-time
+promise: the number of source wrappers and cold geometry imports already
+made earlier short allocations optimistic. The defensible current count
+is nine unfinished round exits with the exact packet states on this board.
+Record elapsed proof work and build waits separately at each exit, then
+update the remaining range from that evidence. Do not infer a completion
+percentage from theorem counts or from closing three of 45 unequal packets.
+R7 remains the mandatory full reforecast point.
+
+R4–R6 primarily compose existing finite algebra, group and search results;
+R8's quantitative prime bounds and R9's raw heights have the greatest
+mathematical uncertainty. R10 may prove only the supported asymptotic with
+explicit hypotheses; it must not manufacture an unconditional fast-path
+availability result. The two named contingencies below require a precise
+missing inequality. They are the only pre-authorized additions to the round
+inventory, not reasons to keep expanding routine formalization indefinitely.
+
+### Required checkpoint after each substantial packet
+
+Save the exact public contract proved, current source hashes, source and
+axiom results, unresolved theorem statement, next proof step and any live
+compiler handle. Distinguish checked sources from drafts and reused
+prerequisites from a fresh combined build. Commit the owned proof progress;
+leave delegated files and their pins untouched. Continue the same round.
+
+Close a round only when its final contract and all five packet obligations
+pass, the exact-name standard-axiom query has no other diagnostics, source
+and prerequisite hashes match, and its proof map/receipt/isolated commit
+are saved. In the handoff report the next round and any changed estimate.
+Do not spend a round replanning closed algebra or waiting for routine
+permission. A genuine missing premise must be stated as mathematics,
+assigned to an affected packet and repaired before that gate is closed.
 
 ## R0 — completed equal-degree package
 
@@ -261,7 +336,7 @@ already certified eta norm, torsion-line geometry and guarded handoff.
 | R3.1 — original entry and exact call domains | Model the actual controller guards and derive the nonsingular original curve over a prime field. Build the fresh Schoof input from each actual selected auxiliary. Both controllers now reuse the validated manual core; the C# standalone validating wrapper is retained and independently checked. Account explicitly for the once-only initial primality-predicate fee and its separately delegated failure law. Check host-flag conventions at the old/new interface. |
 | R3.2 — source-closed fast attempt schedule | Executed the closed Elkies parent, then Atkin only on the actual deferral/ordinary/boundary branch. Represented argument/arithmetic exceptions, deferrals and accepted outputs obey the actual catch policy. Accepted original-curve trace sets and every reached parent price, including failed prefixes, are proved in 19 exact-name standard-axiom endpoints. See the linked R3 proof map/receipt. |
 | R3.3 — source-closed certification | Proved short-circuit membership with Python's once-normalized residue and C#'s per-candidate normalization, stable first-occurrence deduplication, corrected singleton and exact canonical membership. All visited comparisons, the successful second normalization pass and worst-case finite deduplication work are priced without a hash-distribution assumption. See the linked R3 proof map/receipt. |
-| R3.4 — incremental collector | Compose the per-prime steps over any reached prefix. Show exactly one independent Schoof computation per verified observation: reuse a fallback residue or run the fresh cross-check. Derive the exact-residue cache, ordinary flag, observation moduli and retained actual trace. Carry all previous/retained work and give an incremental interface for R7's interleaved resolve calls. |
+| R3.4 — source-closed incremental collector | Composed per-prime steps over every reached prefix. Verified observations reuse fallback or run one fresh independent exact cross-check. Generated state has actual-trace membership, defined exact cache lookup for every observation, sound first ordinary witness and exact observation/cross-check/call counts. Complete work-plus-retained bounds cover every outcome and prefix in the original selected-list budget. Nine zero-diagnostic sources, 73 standard-axiom names and all prerequisite pins pass; see the R3 proof map/receipt. |
 | R3.5 — complete exit evidence | Bound all-outcome collection by original curve inputs and the actual selected prefix, not a supplied successful transcript. Audit all new sources/endpoints/axioms and dependency hashes, document the exact remaining R8 prefix premise and commit the complete package. |
 
 Exit: complete observation-collection theorem in original curve inputs
@@ -427,7 +502,13 @@ law or the total probability of the mixed parent challenges.
   reduce mechanical proof retries without changing the algorithm.
 - Use Lean 4.35.0-rc3, one owned compiler at a time. Start at 2048 MiB.
   Keep exact source-hash memory-limit evidence before a justified 3072 MiB
-  retry. Keep imported computation/budget definitions opaque where it
+  retry. For a small proof-only repair with unchanged imports, definitions
+  and theorem statements, reuse the failed revision's cap evidence and
+  record both hashes and the exact change; do not pretend the final hash
+  had a separate 2048 MiB trial. An axiom query importing that checked heavy
+  closure may start at 3072 MiB with the reason recorded. This avoids
+  repeatedly spending minutes reproducing a known memory failure. Keep
+  imported computation/budget definitions opaque where it
   prevents irrelevant elaboration; do not change the mathematical model
   to fit the cap. Memory is an operational preference, not a correctness
   gate. Preserve unrelated processes and the delegated source hashes.

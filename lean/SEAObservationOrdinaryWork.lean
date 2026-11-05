@@ -58,7 +58,7 @@ theorem sound_preserved (actual : Int) (old : Option Witness) (ell : Nat) (candi
       | none => trivial
       | some witness =>
           obtain ⟨single, same, nonzero⟩ := first_witness ell candidates witness found
-          obtain ⟨candidate, equals⟩ := List.length_eq_one.mp single
+          obtain ⟨candidate, equals⟩ := List.length_eq_one_iff.mp single
           subst candidates
           have value := List.mem_singleton.mp retained
           rw [same]
@@ -76,7 +76,9 @@ theorem zero_trace_keeps_none (ell : Nat) (candidates : List Int) (prime : ell.P
   have good := sound_preserved 0 none ell candidates trivial prime (by simpa using retained)
   cases found : (compute none ell candidates).value with
   | none => rfl
-  | some witness => exact False.elim ((nonzero_trace 0 witness.1 witness.2 good) rfl)
+  | some witness =>
+      rw [found] at good
+      exact False.elim ((nonzero_trace 0 witness.1 witness.2 good) rfl)
 
 def budget (bits : Nat) : Nat := 2 * (2 * bits + 1)^2 + 7
 

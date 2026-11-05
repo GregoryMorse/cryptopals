@@ -154,25 +154,66 @@ comparisons, normalization and terminal/list-control work are included.
 This component prices membership only. The new canonical/certification
 modules above now compose its complete second pass.
 
-## Exact remaining R3 obligations
+## Incremental collector and complete prefix cost
 
-The incremental collector work is in progress in seven new modules:
-`SEAObservationStepContext`, `SEAObservationStepProgram`,
-`SEAObservationStepMeaning`, `SEAObservationStepWork`,
-`SEAObservationCacheWork`, `SEAObservationOrdinaryWork` and
-`SEAObservationCollectionProgram`. Their 49 endpoint statements cover
-the generated one-prime step, exact-call reuse/cache result, uniform step
-price, manual map update/lookup, first-witness policy and literal prefix
-control. Context and step-program source checks pass; the remaining
-sources are being checked. This is WIP, not a closed R3.4 packet or an
-axiom-audited checkpoint. Full state/lookup invariants and the complete
-collection price still require composition.
+**R3.4 is source-closed in 73 endpoints across nine zero-diagnostic
+sources.** All 73 exact names pass standard-axiom inspection, and 2,292
+unchanged local prerequisites match prior passed source receipts. See the
+[collector checkpoint receipt](benchmarks/sea-observation-collection-source-checkpoint.json).
+R3 as a whole remains open for R3.1 and R3.5. Prerequisites reuse existing
+arithmetic and historical geometry evidence; this is not a fresh combined
+source build. The published combined baseline remains 8,691 endpoints.
+
+| Module | Endpoints | Complete contract | Checked source cap |
+| --- | --- | --- | --- |
+| [SEAObservationStepContext](../lean/SEAObservationStepContext.lean) | 9 | Original accepted curve and actual auxiliary instantiate the closed fast/exact parents. Residue range, proposal meaning and candidate/count/bit budgets follow from their computed results. | 3072 MiB |
+| [SEAObservationStepProgram](../lean/SEAObservationStepProgram.lean) | 4 | Actual one-prime schedule reuses exact fallback output, or computes one independent exact cross-check of fast output. Verified mode makes exactly one exact call. | 3072 MiB |
+| [SEAObservationStepMeaning](../lean/SEAObservationStepMeaning.lean) | 11 | Returned observations are canonical, nonempty, distinct, bounded in length and contain the original actual trace. Cached values equal its exact residue; verified steps complete. | 3072 MiB |
+| [SEAObservationStepWork](../lean/SEAObservationStepWork.lean) | 6 | Every fast prefix, exact fallback/cross-check, certification pass and retained retry tree is bounded without a successful-return premise. | 3072 MiB |
+| [SEAObservationCacheWork](../lean/SEAObservationCacheWork.lean) | 7 | Manual comparison-map update preserves exact lookup, other keys, order, distinct keys and entry properties; all collisions and copies have a finite worst-case price. | 2048 MiB |
+| [SEAObservationOrdinaryWork](../lean/SEAObservationOrdinaryWork.lean) | 6 | The first singleton nonzero residue sets the actual ordinary witness; an existing witness is preserved. Zero trace never creates that witness. Complete update price is proved. | 2048 MiB |
+| [SEAObservationCollectionProgram](../lean/SEAObservationCollectionProgram.lean) | 6 | Literal generated state, append/cache/witness/counter updates, complete or aborted prefix control and exact-call counts. | 3072 MiB |
+| [SEAObservationCollectionMeaning](../lean/SEAObservationCollectionMeaning.lean) | 17 | From the empty entry, all observations and cache entries are sound. Every verified observation has a defined exact cache lookup. Ordered moduli are the selected list, and observations, cross-checks and exact calls each number exactly its length. | 3072 MiB |
+| [SEAObservationCollectionWork](../lean/SEAObservationCollectionWork.lean) | 7 | Generated cache sizes/keys and counters discharge helper price premises. Full collection and every reached prefix have a work-plus-retained bound in original curve/configuration and the original selected list. | 3072 MiB |
+
+The final `verified_complete` contract derives completion, actual-trace
+membership, the ordinary-witness invariant, exact cache lookup for **every**
+stored observation and all three counts from actual computation. Cache
+soundness on an optional successful lookup alone would be insufficient;
+`collect_verified_cached` proves coverage as well. No proposed successful
+observation or supplied exact-residue transcript is an input.
+
+`complete_cost` and `prefix_complete_cost` price every attempted child,
+cache comparison/copy, witness update, cross-check counter and observation
+append, including retained exact-retry work and the abort branch. The
+prefix theorem uses the full original selected list's budget, not a size
+bound chosen after observing success. The map route is deterministic and
+comparison based; it does not rely on uniform hashing. Cache lookup during
+later refinement is composed and priced in R7.
+
+The mathematical domain is the original accepted nonsingular curve over
+an actual prime field and a typed selected auxiliary list. Selector
+termination, distinctness and original-field size substitution remain
+R8/R9. Verified completion is proved. For unchecked mode, successful
+returns are sound and every outcome is priced; total completion additionally
+requires the actual fast-call domains, tracked in R7 rather than inferred
+from an accepted-return theorem.
+
+The memory record distinguishes exact-source 2048 MiB failures from the
+last cost proof repair: two proof-only normalizations preserve imports,
+definitions and theorem statements, so its 3072 MiB retry reuses the
+archived earlier revision's memory trial. The query uses the same heavy
+checked closure at 3072 MiB. Those final hashes are not described as having
+fresh 2048 MiB failures. No native mathematical source changed in this
+packet; its route check is reused by exact hash.
 
 The collector exposes one transition for R7's interleaved resolver.
 Progress callbacks are outside this mathematical core; an enabled host
 callback needs its own state-preservation and actual-work contract. No
 arbitrary callback is assumed cheap or allowed to invalidate the model's
-state silently.
+state silently. R7 composes that incremental control with resolution.
+
+## Exact remaining R3 obligations
 
 1. **Rest of R3.1:** complete the once-only original entry and initial
    primality-predicate fee accounting. The original curve guard and fresh
@@ -180,11 +221,8 @@ state silently.
    removed from the controller's exact-call loop. Keep the prime-field
    mathematical domain explicit until the separately assigned
    caller/primality work supplies it.
-2. **R3.4:** each reached collector prefix, exact cross-check cache,
-   ordinary flag, returned observations and accumulated/retained work.
-   Verified mode calls Schoof exactly once per observation: reuse fallback
-   output, or compute an independent fresh cross-check of fast output.
-3. **R3.5:** full collector theorem, exact-name source/axiom/dependency
+2. **R3.5:** compose the once-only entry fee with the collector theorem,
+   complete the round's exact-name source/axiom/dependency
    receipt and round commit. Selected-prefix size/domain remain explicitly
    assigned to R8; interleaved resolution/first return remains R7.
 

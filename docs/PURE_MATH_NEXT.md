@@ -13,8 +13,11 @@ Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) in order. There are
 **nine remaining substantial rounds R3-R11**, covering three source gates
 and a separate combined publication gate. One lemma/file/compiler run is
 progress within a round, not a completed round. The working remaining
-forecast is 24-45 focused agent-hours plus build waits, to be re-estimated
-after R7 or a concrete newly evidenced obligation.
+forecast was 24-45 focused agent-hours plus build waits. That is retained
+as the original estimate, not a measured current time remaining; source
+wrappers and cold imports made earlier short allocations optimistic.
+Record proof/build time separately and re-estimate after R7 or a concrete
+newly evidenced obligation.
 
 The plan now gives **45 concrete packets**, with dependencies, exact
 contracts and final evidence checks across the nine rounds. Continue all
@@ -28,14 +31,18 @@ Schoof-core linkage are proved too. **R3.2 is also source-closed** in
 trace and complete signed Atkin candidate meaning. The C# controller now
 reuses the validated residue core as Python does; 186 residue comparisons
 and 36 controller cases per host pass in an isolated mathematics-only
-check. Once-only entry/initial-primality-fee accounting and incremental
-collection remain open. There are 43 unfinished packets in nine
-unfinished rounds. See
+check. **R3.4 is source-closed in 73 endpoints across nine modules**:
+generated observations, exact cache coverage, first ordinary witness,
+verified completion/call counts and complete all-outcome/prefix cost.
+The 73-name standard-axiom query and 2,292 unchanged prerequisite pins pass.
+Once-only entry/initial-primality-fee accounting and final R3 composition
+remain open. There are **42 unfinished packets in nine unfinished rounds**.
+Continue R3.1, then R3.5, before R4. See
 [the R3 work map](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 | Order | Round | Exact remaining exit |
 | --- | --- | --- |
-| 1 | R3 | Actual observation collection and certification: derive call domains and returned trace sets; price every attempted Elkies/Atkin/exact replacement and retained prefix. |
+| 1 | R3 | Compose once-only entry/initial-primality-predicate cost with the source-closed generated collector, then finish the round's combined source/name/axiom/hash receipt. R3.2–R3.4 already pass. |
 | 2 | R4 | Actual singleton CRT, balanced partition and both complete signed combination lists; derive composite inverse domains and complete arithmetic prices. |
 | 3 | R5 | Actual bounded point search, group prechecks and constructed tables, including rejected points, roots, infinity and abandoned attempts. |
 | 4 | R6 | Full collision buckets, both signed match classes, emitted copies, Hasse filtering and complete/budget-aborted scans. |
@@ -71,6 +78,9 @@ it. An optional fast deferral is paid work before exact fallback, not an
 omitted failure event or an assumed successful optimization.
 
 Use Lean 4.35.0-rc3, one owned compiler at a time, starting at 2048 MiB.
-Record exact-source memory evidence before a justified larger cap. Preserve
+Record source-hash memory evidence before a justified larger cap. The
+round plan permits documented reuse for a small proof-only repair or an
+axiom query importing the checked heavy closure, without falsely claiming
+a fresh 2048 MiB trial of that final hash. Preserve
 verified progress with commits and short handoffs. Never restart a quiet
 live build merely because observation timed out.

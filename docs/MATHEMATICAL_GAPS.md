@@ -21,9 +21,14 @@ passes; original curve guards and fresh manual Schoof-core composition
 also pass. **R3.2 is now source-closed in 19 endpoints**, proving actual
 paid fast scheduling, catches and complete accepted trace/candidate meaning.
 The C# controller now reuses the validated core as Python does; 186
-residue comparisons and 36 controller cases per host pass. Once-only
-entry/initial-primality-fee accounting and incremental collection remain
-open. See the
+residue comparisons and 36 controller cases per host pass. **R3.4 is now
+source-closed in 73 endpoints across nine modules**, including complete
+generated state, exact cache coverage, ordinary witness, verified
+completion/call counts and all-outcome/prefix price. Source checks,
+73-name standard-axiom inspection and 2,292 unchanged prerequisite pins pass.
+Once-only entry/initial-primality-fee accounting and final round composition
+remain open: R3.1, then R3.5. There are 42 unfinished packets within nine
+unfinished rounds, not 42 additional rounds. See the
 [precise R3 work map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05

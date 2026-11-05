@@ -39,7 +39,7 @@ theorem with_exact_cost (config : Configuration p) (step : Auxiliary p)
   by_cases checked : config.verifyObservations = true
   · simp only [withExact, exact_result, natural, checked, ite_true]
     omega
-  · simp only [withExact, exact_result, natural, checked, ite_false]
+  · simp only [withExact, exact_result, natural, checked, Bool.false_eq_true, ite_false]
     omega
 
 theorem with_exact_prefix_paid (config : Configuration p) (step : Auxiliary p)
@@ -69,13 +69,14 @@ theorem complete_cost (config : Configuration p) (step : Auxiliary p) (ordinary 
   · dsimp only
     unfold budget
     omega
-  · have paid := with_exact_cost config step _ none (singleton_good config step)
+  · have paid := with_exact_cost config step (fast config step ordinary).work none (singleton_good config step)
     unfold budget
     omega
   · rename_i value accepted
     have proposed := fast_good config step ordinary value accepted
     split
-    · have paid := with_exact_cost config step _ (some _) proposed.2
+    · have paid := with_exact_cost config step (fast config step ordinary).work
+        (some (SEAObservationFastProgram.observation step.ell value).candidates) proposed.2
       unfold budget
       omega
     · dsimp only

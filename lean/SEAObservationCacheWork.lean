@@ -66,16 +66,25 @@ theorem keys_put (key : Nat) (value : Int) (cache : Cache) :
       by_cases same : old = key
       · subst old
         simp [keys, put]
-      · by_cases present : key ∈ keys rest
-        · simp [put, same, keys, ih, present, Ne.symm same]
-        · simp [put, same, keys, ih, present, Ne.symm same]
+      · simp only [put, same, ite_false]
+        change old :: keys (put key value rest).values =
+          if key ∈ old :: keys rest then old :: keys rest else (old :: keys rest) ++ [key]
+        rw [ih]
+        simp only [List.mem_cons, Ne.symm same, false_or, List.cons_append]
+        split_ifs <;> rfl
 
 theorem put_length (key : Nat) (value : Int) (cache : Cache) :
     (put key value cache).values.length ≤ cache.length + 1 := by
   have found := keys_put key value cache
-  have lengths := congrArg List.length found
-  simp only [keys, List.length_map] at lengths
-  split at lengths <;> simp only [List.length_append, List.length_singleton] at lengths <;> omega
+  by_cases present : key ∈ keys cache
+  · rw [ite_eq_left present] at found
+    have lengths := congrArg List.length found
+    simp only [keys, List.length_map] at lengths
+    omega
+  · rw [ite_eq_right present] at found
+    have lengths := congrArg List.length found
+    simp only [keys, List.length_map, List.length_append, List.length_singleton] at lengths
+    omega
 
 theorem keys_nodup (key : Nat) (value : Int) (cache : Cache) (distinct : (keys cache).Nodup) :
     (keys (put key value cache).values).Nodup := by
@@ -83,7 +92,9 @@ theorem keys_nodup (key : Nat) (value : Int) (cache : Cache) (distinct : (keys c
   split
   · exact distinct
   · rename_i absent
-    simp [List.nodup_append, distinct, absent]
+    simp [List.nodup_append, distinct]
+    intro old member same
+    exact absent (same ▸ member)
 
 theorem entries_put (predicate : Nat → Int → Prop) (key : Nat) (value : Int) (cache : Cache)
     (old : ∀ item ∈ cache, predicate item.1 item.2) (new : predicate key value) :
