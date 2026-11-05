@@ -81,8 +81,27 @@ cost must retain generation and degree work later discarded by this guard.
   checks pass at 3072 and 2048 MiB respectively. `SEAGenericTargetChecked`
   passes at 2048 MiB: it transfers every successful output of
   the actual 122-instruction program to checked expression evaluation and
-  extracts its returned b-expression. The concrete initial-curve values
-  and universal-fiber handoff remain to be composed.
+  extracts its returned b-expression.
+- `SEACanonicalCheckedInputs` proves checked canonical-curve expressions
+  in an arbitrary whole quotient, including repeated factors and
+  nilpotents. `SEAAtkinWholeInitial` decodes the two actual unreduced
+  constant embeddings and literal X from the fresh manual scalar inverse.
+  They pass at 3072 and 2048 MiB respectively.
+- `SEAAtkinWholeBranch` proves that successful actual execution supplies
+  a checked branch witness. `SEAAtkinWholeNorm` identifies the actual
+  second specialization's modulus with the universal fiber and derives
+  the research denominator-norm condition from the executed guard. Both
+  pass at 3072 MiB; a successful witness is not a public input.
+- `SEAAtkinParentGeometry` composes the actual prelude, generation,
+  accepted degree and executed whole-fiber guard with existing Frobenius
+  geometry. It proves original-curve trace retention and uses the proved
+  canonical/original twist-sign handoff. Source checks pass at 3072 MiB.
+  No ordinary-reduction premise is inferred from squarefreeness.
+- `SEAAtkinParentMeaning` is the public original-input accepted-return
+  wrapper. `SEAQuotientHostValues` and `SEAQuotientProgramAgreement`
+  compose literal primitive and register-program value/None agreement
+  across independently retained correct caches. Their passing/pending
+  source states are recorded individually in the WIP inventory.
 
 The [WIP inventory](benchmarks/sea-atkin-parent-wip.json) pins the current
 sources and records passing versus pending compilation explicitly. No
@@ -90,16 +109,15 @@ axiom-audit or complete-parent claim follows from this progress snapshot.
 
 ## Remaining work inside the same R2 round
 
-1. Connect success of the full concrete quotient program to the existing
-   whole-fiber inverse-domain theorem. The concrete primitive checked
-   contract and complete execution/cost are already composed; finish the
-   symbolic initial-value and returned-b-expression handoff.
-2. Connect the actual Frobenius trace and canonical/original curve sign
-   handoff. Preserve any geometric premise still required by the existing
-   mathematics; squarefreeness cannot stand in for ordinary reduction.
-3. Prove literal host output agreement and
-   accepted restriction meaning. Run exact-name standard-axiom inspection,
-   repin dependencies, publish the final proof map/receipt and commit R2.
+1. Finish the public original-input accepted-return wrapper checks.
+   Its geometric handoff, executed unit-domain transfer and original
+   all-outcome cost are already source-checked.
+2. Finish concrete interpreter agreement, then compose literal complete
+   host agreement through prelude, both generation routes, independent
+   whole-fiber guard and final candidate return. Include integer generation
+   with ell>=p before the actual late boundary.
+3. Run exact-name standard-axiom inspection, repin dependencies, publish
+   the final proof map/receipt and commit R2. R3 remains queued.
 
 No protocol/recovery source is part of this work. Lean starts at 2048 MiB;
 larger passing caps are recorded per source after retained exact-source
