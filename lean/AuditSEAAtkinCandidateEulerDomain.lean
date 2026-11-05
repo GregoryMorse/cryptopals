@@ -1,0 +1,6 @@
+import SEAAtkinCandidateEulerDomain
+
+#print axioms Cryptopals.SEAAtkinCandidateEulerDomain.odd_domain
+#print axioms Cryptopals.SEAAtkinCandidateEulerDomain.power_alphabet
+#print axioms Cryptopals.SEAAtkinCandidateEulerDomain.no_euler_error
+#print axioms Cryptopals.SEAAtkinCandidateEulerDomain.returned_alphabet

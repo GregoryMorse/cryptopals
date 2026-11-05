@@ -1,0 +1,14 @@
+import SEAAtkinCandidatePublicMeaning
+
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.valid_return
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.invalid_return
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.defined_iff
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_valid
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_output
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_membership
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_field_membership
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_both_signs
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_ordered
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.determinant_nonzero
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.returned_projective_order
+#print axioms Cryptopals.SEAAtkinCandidatePublicMeaning.host_agreement

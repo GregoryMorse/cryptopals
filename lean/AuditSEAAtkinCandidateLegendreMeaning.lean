@@ -1,0 +1,8 @@
+import SEAAtkinCandidateLegendreMeaning
+
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.power_value
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.negative_one_val
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.integer_euler_iff
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.field_euler_iff
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.nonsquare_exact
+#print axioms Cryptopals.SEAAtkinCandidateLegendreMeaning.discriminant_exact

@@ -1,0 +1,7 @@
+import SEAAtkinCandidateRowMeaning
+
+#print axioms Cryptopals.SEAAtkinCandidateRowMeaning.accepted_iff
+#print axioms Cryptopals.SEAAtkinCandidateRowMeaning.accepted_projective_order
+#print axioms Cryptopals.SEAAtkinCandidateRowMeaning.host_agreement
+#print axioms Cryptopals.SEAAtkinCandidateRowMeaning.original_call_bounds
+#print axioms Cryptopals.SEAAtkinCandidateRowMeaning.original_cost

@@ -1,0 +1,7 @@
+import SEAAtkinCandidateProperWork
+
+#print axioms Cryptopals.SEAAtkinCandidateProperWork.control_cost
+#print axioms Cryptopals.SEAAtkinCandidateProperWork.checks_bound
+#print axioms Cryptopals.SEAAtkinCandidateProperWork.passed_iff
+#print axioms Cryptopals.SEAAtkinCandidateProperWork.complete_cost
+#print axioms Cryptopals.SEAAtkinCandidateProperWork.original_count_cost

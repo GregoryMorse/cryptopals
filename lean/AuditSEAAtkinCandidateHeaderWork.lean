@@ -1,0 +1,8 @@
+import SEAAtkinCandidateHeaderWork
+
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.remainder_zero
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.remainder_bits
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.accepted_iff
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.complete_cost
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.host_agreement
+#print axioms Cryptopals.SEAAtkinCandidateHeaderWork.accepted_order_bound

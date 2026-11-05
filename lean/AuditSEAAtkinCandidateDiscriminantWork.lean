@@ -1,0 +1,6 @@
+import SEAAtkinCandidateDiscriminantWork
+
+#print axioms Cryptopals.SEAAtkinCandidateDiscriminantWork.raw_bits
+#print axioms Cryptopals.SEAAtkinCandidateDiscriminantWork.complete_cost
+#print axioms Cryptopals.SEAAtkinCandidateDiscriminantWork.field_value
+#print axioms Cryptopals.SEAAtkinCandidateDiscriminantWork.canonical_input_bits

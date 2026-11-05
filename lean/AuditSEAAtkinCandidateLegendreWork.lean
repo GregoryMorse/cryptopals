@@ -1,0 +1,7 @@
+import SEAAtkinCandidateLegendreWork
+
+#print axioms Cryptopals.SEAAtkinCandidateLegendreWork.power_canonical
+#print axioms Cryptopals.SEAAtkinCandidateLegendreWork.returned_bits
+#print axioms Cryptopals.SEAAtkinCandidateLegendreWork.complete_cost
+#print axioms Cryptopals.SEAAtkinCandidateLegendreWork.nonsquare_iff_negative
+#print axioms Cryptopals.SEAAtkinCandidateLegendreWork.host_values_agree
