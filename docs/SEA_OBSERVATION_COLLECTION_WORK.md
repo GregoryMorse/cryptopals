@@ -156,6 +156,24 @@ modules above now compose its complete second pass.
 
 ## Exact remaining R3 obligations
 
+The incremental collector work is in progress in seven new modules:
+`SEAObservationStepContext`, `SEAObservationStepProgram`,
+`SEAObservationStepMeaning`, `SEAObservationStepWork`,
+`SEAObservationCacheWork`, `SEAObservationOrdinaryWork` and
+`SEAObservationCollectionProgram`. Their 49 endpoint statements cover
+the generated one-prime step, exact-call reuse/cache result, uniform step
+price, manual map update/lookup, first-witness policy and literal prefix
+control. Context and step-program source checks pass; the remaining
+sources are being checked. This is WIP, not a closed R3.4 packet or an
+axiom-audited checkpoint. Full state/lookup invariants and the complete
+collection price still require composition.
+
+The collector exposes one transition for R7's interleaved resolver.
+Progress callbacks are outside this mathematical core; an enabled host
+callback needs its own state-preservation and actual-work contract. No
+arbitrary callback is assumed cheap or allowed to invalidate the model's
+state silently.
+
 1. **Rest of R3.1:** complete the once-only original entry and initial
    primality-predicate fee accounting. The original curve guard and fresh
    Schoof domain are proved above; redundant C# validation has now been
