@@ -1,8 +1,11 @@
-# SEA observation collection: R3 work in progress
+# SEA original entry and observation collection: source-closed R3
 
-R2 is source-closed. **R3 is not closed.** Follow the five R3 packets in
-[the complete mathematics plan](PURE_MATH_ROUNDS.md#r3--controller-entry-and-observations).
-The complete plan contains nine remaining rounds and 45 ordered packets.
+**R3 is source-closed:** 217 component endpoints plus 14 older support
+endpoints pass the fresh **231-name standard-axiom query across 28 modules**.
+See the [complete round receipt](benchmarks/sea-observation-round-source-checkpoint.json).
+All five R3 packets in [the mathematics plan](PURE_MATH_ROUNDS.md#r3--controller-entry-and-observations)
+are complete. Next is R4; eight substantial rounds and 40 packets remain.
+The published combined baseline stays 8,691 until R11's fresh combined gate.
 
 ## Fast schedule and validated controller route
 
@@ -17,8 +20,9 @@ supplies prime/distinct auxiliaries; its size and search price remain R8.
 This removes redundant randomized field tests from the controller's exact
 residue loop. It does not infer primality from a probable-prime result:
 the mathematical prime-field domain remains explicit. The initial field
-predicate's actual fee and its separately assigned rejection/error law
-still have to be composed. The earlier R3.3 receipt records the prior
+predicate's complete arithmetic fee is now composed by the final R3
+package below; its separately assigned rejection/error law remains
+explicit. The earlier R3.3 receipt records the prior
 native call sites; its mathematical core proofs remain unchanged.
 
 [The isolated route check](../scripts/check_sea_validated_residues.py)
@@ -69,7 +73,8 @@ endpoints across six modules**, comprising the earlier 11 membership
 endpoints and **48 new endpoints**. All 59 component endpoints and 14
 separately counted support endpoints pass the exact-name standard-axiom
 audit. See the [complete certification checkpoint receipt](benchmarks/sea-observation-certification-source-checkpoint.json).
-**R3.3 is source-closed; R3 as a whole remains open.**
+**R3.3 is source-closed.** This component receipt predates the final R3
+round closure below.
 
 | Module | Endpoints | Mathematical contract | Source cap |
 | --- | --- | --- | --- |
@@ -90,8 +95,10 @@ residue by manual Schoof; no supplied residue, successful transcript or
 soundness premise about the proposed fast candidates is used. Failed
 fresh retry work and retained tree potential are covered by the reused
 complete fresh-core theorem. This is a post-entry fresh-core composition:
-the caller pays the once-only entry, and the actual repeated native
-validation/fast-attempt/controller schedule still requires composition.
+the final R3 package now composes the once-only entry with the actual
+fast/certification/collector schedule. Interleaved controller resolution
+and refinement remain R7; the native core-reuse change above removes
+redundant per-residue field validation.
 
 Two older support modules lacked reusable source pins in the applicable
 receipts. They were freshly source-checked at 2048 MiB:
@@ -160,7 +167,7 @@ modules above now compose its complete second pass.
 sources.** All 73 exact names pass standard-axiom inspection, and 2,292
 unchanged local prerequisites match prior passed source receipts. See the
 [collector checkpoint receipt](benchmarks/sea-observation-collection-source-checkpoint.json).
-R3 as a whole remains open for R3.1 and R3.5. Prerequisites reuse existing
+This component receipt predates the final R3 round closure. Prerequisites reuse existing
 arithmetic and historical geometry evidence; this is not a fresh combined
 source build. The published combined baseline remains 8,691 endpoints.
 
@@ -217,8 +224,11 @@ state silently. R7 composes that incremental control with resolution.
 
 The final R3.1/R3.5 package has **66 new endpoints across eight modules**.
 All eight sources pass with zero diagnostics: six at 2048 MiB and the two
-curve/collector wrappers at 3072 MiB. The complete 231-name R3 exact-name
-audit and round receipt remain pending; R3 is not yet closed.
+curve/collector wrappers at 3072 MiB. The complete 231-name R3 standard-axiom
+query, source/dependency pins and round receipt pass. **R3.1 and R3.5 are
+source-closed.** The receipt pins 2,285 prerequisite sources, reuses earlier
+component/historical geometry evidence explicitly, and claims a fresh full
+R3 axiom query rather than a repository-wide source rebuild.
 
 | Module | Endpoints | Mathematical contract |
 | --- | --- | --- |
@@ -266,6 +276,10 @@ Rebuilding the last changed its compiled artifact. All five dependent new
 sources were therefore rechecked afterward; old olean presence is not
 treated as source evidence. The round receipt distinguishes these checks,
 the reused earlier component checks and the fresh full R3 axiom query.
+It also retains the two wrappers' 2048 MiB memory failures and the exact
+proof/namespace repairs used for their justified 3072 MiB checks, without
+claiming a fresh 2048 MiB trial of those final hashes. The axiom query
+imports that checked heavy closure at 3072 MiB.
 
 The source arithmetic phases priced here are validation and observation
 collection. Root/selector/point preparation joins the whole controller in
@@ -274,3 +288,12 @@ Interleaved resolution, arbitrary progress-hook state/work contracts and
 unchecked total completion remain R7. These intervening phases are not
 assumed free, and this package does not close A6d.2e.5, complete SEA, R11
 combined publication or delegated whole-challenge probability obligations.
+
+## Next: R4
+
+Compose the actual singleton CRT, stable balanced partition and both
+complete signed combination lists with the manual composite inverse.
+Derive inverse domains from distinct selected primes, retain empty/tie/
+modulus-one cases and every copy, and prove the full original-input price.
+Follow R4.1-R4.5 continuously in [the detailed plan](PURE_MATH_ROUNDS.md).
+No owned compiler remains live at the completed R3 checkpoint.

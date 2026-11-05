@@ -1,16 +1,20 @@
 # Remaining curve-counter cost mathematics
 
-## Complete Atkin parent source checkpoint - 2026-11-05
+## Complete entry/collector source checkpoint - 2026-11-05
 
-Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155
-exact-name standard-axiom endpoints across 38 modules. Original-input
-all-outcome cost, executed whole-fiber unit/norm domain, original-curve
-trace retention, complete signed candidates and literal host/route output
-agreement pass. See [the proof map](SEA_ATKIN_PARENT_WORK.md) and
-[receipt](benchmarks/sea-atkin-parent-source-checkpoint.json).
+**R3 is source-closed**: the once-only original entry and actual collector
+pass a fresh 231-name standard-axiom query across 28 modules. The final
+66 endpoints price manual decoding, every bounded draw/exhaustion, shared
+split, fixed/sampled witnesses and the C# unconditional two-remainder
+normalization. Generated observations, exact-cache coverage, ordinary
+witness, verified call counts and full/reached-prefix costs compose with
+that entry. Source checks and 2,285 prerequisite pins pass; 72 arithmetic
+cases per native host pass. See [the proof map](SEA_OBSERVATION_COLLECTION_WORK.md)
+and [round receipt](benchmarks/sea-observation-round-source-checkpoint.json).
 
-**Next: R3, actual observation collection and controller entry.** Follow
-the [nine remaining rounds R3-R11](PURE_MATH_ROUNDS.md). Three coarse
+**Next: R4, actual singleton/balanced CRT and complete signed lists.** Follow
+the [eight remaining rounds R4-R11](PURE_MATH_ROUNDS.md), with 40 packets.
+Three coarse
 mathematical source gates plus combined publication remain. The published
 combined baseline stays 8,691; complete SEA/whole-challenge closure is
 still pending. Older checkpoint notices below are historical. Delegated
@@ -95,9 +99,10 @@ native arithmetic evidence, including rejection work.
 | Closed A6d.2e.2d | Whole `eta_modular_relation` generator and C# entry | Compose validation, seed/power-sum/Newton/extraction costs, argument rejection, residual rejection, trimming, row reversal and canonical metadata. Derive caller domains instead of supplying already-computed output bounds. The [142-endpoint complete-entry proof](SEA_ETA_GENERATOR_WORK.md) closes this gate and parent A6d.2e.2 (853 endpoints), including manual primality, exact successful coefficient arrays and metadata, eager rejection and complete original-input costs. Native interpretation has an explicit representable-input domain. |
 | A6d.2e.3 | `sea_elkies` and `SeaElkies`/`SeaRegular`/`SeaProposal` | **3a is closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**: complete raw/scalar-field partials, every source guard and prefix, general-ring iterated derivatives and actual eta/native caller bounds. **3b.1 scalar/tangent bodies are closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md)**. **3b.2** quotient-polynomial bodies and target composition, **3c** coefficient/ODE/kernel construction, **3d** validation/signed eigenvalues and **3e** whole-attempt composition remain. Partial derivatives, target construction, Weierstrass coefficient/ODE recurrences, kernel extraction and validation, signed eigenvalue selection and every exceptional/failed branch. Reuse complete polynomial, inverse and torsion arithmetic, with derived input degrees/heights and exact reached source schedules. |
 | A6d.2e.4 | `sea_atkin` and `SeaAtkin` | Modular composition, Frobenius/gcd factor-degree loop and retained powers, prime-divisor enumeration, projective matrix order and candidate scan. Derive all matrix/polynomial sizes, cache costs, complete candidate-set bounds and unsuccessful exits. Preserve the proved source power/cache semantics. |
-| A6d.2e.5 | `sea.count_points_sea` and `SeaPointCount.Count` | Compose all preparation/observation attempts, certified corrections, balanced combinations, manual CRT/sign representatives, full-point collision buckets, bounded point search and matching, candidate validation and exact Schoof completion. Charge discarded work and all repeated `resolve` calls. Distinguish the default verified route from the unchecked research route's explicit geometric premises; no favorable prime type or successful matching is a cost assumption. |
+| A6d.2e.5 | `sea.count_points_sea` and `SeaPointCount.Count` | R3 original entry/field-predicate/observation/certification work is source-closed. Continue R4-R7: preparation, balanced combinations, manual CRT/sign representatives, full-point collision buckets, bounded point search and matching, candidate validation and exact Schoof completion. Charge discarded work and all repeated `resolve` calls. Distinguish the default verified route from the unchecked research route's explicit geometric premises; no favorable prime type or successful matching is a cost assumption. |
 
-Prime-search and field-predicate body bounds feed A6e.1, and substitution
+Prime-search bounds and the remaining original-input size substitutions
+for the now-priced field predicate feed A6e.1, and substitution
 into field-bit-size asymptotics is A6e.2. Those are separate from these
 coefficient-work exits. A finite matching budget or operation count alone
 does not close any missing operand-height or whole-controller composition.
