@@ -1,0 +1,7 @@
+import SEAElkiesFixedArrayMeaning
+
+#print axioms Cryptopals.SEAElkiesFixedArrayMeaning.output_nonempty
+#print axioms Cryptopals.SEAElkiesFixedArrayMeaning.output_degree_length
+#print axioms Cryptopals.SEAElkiesFixedArrayMeaning.output_top
+#print axioms Cryptopals.SEAElkiesFixedArrayMeaning.linear_shape
+#print axioms Cryptopals.SEAElkiesFixedArrayMeaning.quadratic_shape

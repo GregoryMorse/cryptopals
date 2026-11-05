@@ -1,0 +1,10 @@
+import SEAElkiesFixedDifferenceWork
+
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.complete_cost
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.output_normalized
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.output_canonical
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.output_length
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.sharp_output_length
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.output_bits
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.polynomial_value
+#print axioms Cryptopals.SEAElkiesFixedDifferenceWork.host_agreement

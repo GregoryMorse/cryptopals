@@ -1,5 +1,29 @@
 # Remaining work, in challenge order
 
+## Complete fixed-root filter source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.2c is source-closed in 106 endpoints
+across eleven modules**. The complete `X^p mod F`, separate negation of X,
+padded addition, Euclid chain and final monic scaling have original-input
+cost bounds. The returned filter is nonzero monic, squarefree and split
+over the prime field, with exactly the universal eta fiber's field roots.
+Its distinct-root count equals its degree and is at most `ell+1`.
+Canonicality derives literal linear/quadratic array shapes and exact
+returned-array agreement across both hosts, coefficient routes and
+Newton orders. The whole prefix covers original curve inputs, argument
+failure and deferral. All sources have zero diagnostics; Lean 4.35.0-rc3
+exact-name audits use standard axioms only. Memory: 100 source endpoints at 2048 MiB; 6 source endpoints at 3072 MiB;
+69 exact-name queries at 2048 MiB; 19 exact-name queries at 2048 MiB; 18 exact-name queries at 3072 MiB. See the
+[proof map](SEA_ELKIES_FIXED_ROOT_WORK.md) and
+[source receipt](benchmarks/sea-elkies-fixed-root-source-checkpoint.json).
+
+**Next mathematics: 3e.2d, complete linear/quadratic root extraction**,
+including bounded square-root rejection/exhaustion, both signs, repeated
+inverse-of-two calls and deduplication/sorting. Five coarse mathematical
+gates remain. This does not close the full parent or SEA. Combined
+publication is still pending; the published baseline is 8,691 endpoints.
+Older dated entries below are historical. Protocol/recovery files are unchanged.
+
 ## Parent relation and specialization source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.2a–b is source-closed in 85 endpoints

@@ -1,0 +1,9 @@
+import SEAElkiesFixedGcdWork
+
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.complete_cost
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.value_exact
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.output_normalized
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.output_canonical
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.normalization_length
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.output_length
+#print axioms Cryptopals.SEAElkiesFixedGcdWork.host_agreement

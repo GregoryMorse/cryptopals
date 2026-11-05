@@ -1,0 +1,10 @@
+import SEAElkiesFixedInput
+
+#print axioms Cryptopals.SEAElkiesFixedInput.initial_length
+#print axioms Cryptopals.SEAElkiesFixedInput.decomposition
+#print axioms Cryptopals.SEAElkiesFixedInput.modulus_canonical
+#print axioms Cryptopals.SEAElkiesFixedInput.reduce_fixed
+#print axioms Cryptopals.SEAElkiesFixedInput.normalized
+#print axioms Cryptopals.SEAElkiesFixedInput.coefficient_bits
+#print axioms Cryptopals.SEAElkiesFixedInput.polynomial_degree_monic
+#print axioms Cryptopals.SEAElkiesFixedInput.source_modulus

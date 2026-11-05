@@ -1,0 +1,8 @@
+import SEAElkiesFixedPrefixWork
+
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.complete_cost
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.erases_to_source
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.ready_result
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.returned_source
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.returned_fixed
+#print axioms Cryptopals.SEAElkiesFixedPrefixWork.input_polynomial

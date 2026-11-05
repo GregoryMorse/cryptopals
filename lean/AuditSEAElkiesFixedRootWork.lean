@@ -1,0 +1,9 @@
+import SEAElkiesFixedRootWork
+
+#print axioms Cryptopals.SEAElkiesFixedRootWork.complete_cost
+#print axioms Cryptopals.SEAElkiesFixedRootWork.value_exact
+#print axioms Cryptopals.SEAElkiesFixedRootWork.output_normalized
+#print axioms Cryptopals.SEAElkiesFixedRootWork.output_canonical
+#print axioms Cryptopals.SEAElkiesFixedRootWork.output_length
+#print axioms Cryptopals.SEAElkiesFixedRootWork.output_bits
+#print axioms Cryptopals.SEAElkiesFixedRootWork.host_agreement

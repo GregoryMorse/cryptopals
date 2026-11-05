@@ -1,5 +1,29 @@
 # Remaining pure mathematics
 
+## Complete fixed-root filter source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.2c is source-closed in 106 endpoints
+across eleven modules**. The complete `X^p mod F`, separate negation of X,
+padded addition, Euclid chain and final monic scaling have original-input
+cost bounds. The returned filter is nonzero monic, squarefree and split
+over the prime field, with exactly the universal eta fiber's field roots.
+Its distinct-root count equals its degree and is at most `ell+1`.
+Canonicality derives literal linear/quadratic array shapes and exact
+returned-array agreement across both hosts, coefficient routes and
+Newton orders. The whole prefix covers original curve inputs, argument
+failure and deferral. All sources have zero diagnostics; Lean 4.35.0-rc3
+exact-name audits use standard axioms only. Memory: 100 source endpoints at 2048 MiB; 6 source endpoints at 3072 MiB;
+69 exact-name queries at 2048 MiB; 19 exact-name queries at 2048 MiB; 18 exact-name queries at 3072 MiB. See the
+[proof map](SEA_ELKIES_FIXED_ROOT_WORK.md) and
+[source receipt](benchmarks/sea-elkies-fixed-root-source-checkpoint.json).
+
+**Next mathematics: 3e.2d, complete linear/quadratic root extraction**,
+including bounded square-root rejection/exhaustion, both signs, repeated
+inverse-of-two calls and deduplication/sorting. Five coarse mathematical
+gates remain. This does not close the full parent or SEA. Combined
+publication is still pending; the published baseline is 8,691 endpoints.
+Older dated entries below are historical. Protocol/recovery files are unchanged.
+
 ## Parent relation and specialization source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.2a–b is source-closed in 85 endpoints
@@ -35,7 +59,7 @@ domain, ellipticity and nonzero curve coefficients, with complete
 original-input costs. See the
 [prelude proof map](SEA_ELKIES_PARENT_PRELUDE_WORK.md).
 
-**Current mathematical subgate is 3e.2c, fixed-root power/gcd.** The
+**Current mathematical subgate is 3e.2d, complete root extraction.** The
 separate combined publication **3d.4c** remains pending: registration is
 committed in `c81d6fca`, but the 9,062-endpoint combined freshness/axiom run
 has not passed. Repeated dependency scanning was deferred at a verified
@@ -63,8 +87,8 @@ combined publication remain distinct evidence levels.
 | 3e.1 | Source-closed in 41 endpoints at 2 GiB: once-only auxiliary/curve/boundary guards, actual manual discriminant inverse, raw j arithmetic and both special-j comparisons. Derive the downstream elliptic/nonzero-coefficient domain. |
 | 3e.2a | Source-closed: actual integer/field relation generation, both Newton orders, derived prime/denominator domain, original-input budget, exact norm cells and complete output bounds. |
 | 3e.2b | Source-closed: all raw Horner rows, public guards, array growth/copying, complete original-curve prefix, universal norm fiber, exact monic degree and literal host/route/order array agreement. Together 2a–b have 85 source/axiom-checked endpoints; combined publication remains pending. |
-| 3e.2c | Next mathematics: fixed-root polynomial power, subtraction/addition and complete gcd, using the derived monic degree and coefficient bounds. |
-| 3e.2d | Complete linear/quadratic extraction, bounded manual square root, both signs, separate inverse-of-two executions, deduplication/sorting and every unsupported-degree, failure and exhaustion branch. |
+| 3e.2c | Source-closed in 106 endpoints: complete X^p power, separate negation/addition, full Euclid and final monic scaling; original-curve prefix cost; exact prime-field root set, squarefree/split output, distinct-root bounds, literal monic array shapes and host/route/order array equality. Combined publication remains pending. |
+| 3e.2d | Next mathematics: complete linear/quadratic extraction, bounded manual square root, both signs, separate inverse-of-two executions, deduplication/sorting and every unsupported-degree, failure and exhaustion branch. |
 | 3e.3 | Compose each actual regular proposal, constructed kernel, separate Vélu tuple comparison, checked eigenvalue and final inverse/trace. Price rejected candidates and derive returned actual-trace meaning. |
 | 3e.4 | Compose the complete root loop and exceptions/deferrals. Derive an all-outcome original-parameter budget and returned-trace theorem; publish combined freshness/axiom evidence. Only this closes coarse gate 1. |
 

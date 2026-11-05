@@ -1,0 +1,16 @@
+import SEAElkiesFixedRootMeaning
+
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.scaled_divides
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.source_divides
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_divides_inputs
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_monic
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_divides_frobenius
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.root_iff
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.frobenius_separable
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_separable
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_squarefree
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.frobenius_splits
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_splits
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.output_degree_bound
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.distinct_root_count
+#print axioms Cryptopals.SEAElkiesFixedRootMeaning.distinct_root_bound

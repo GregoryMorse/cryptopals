@@ -1,0 +1,14 @@
+import SEAElkiesFixedPrefixMeaning
+
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_root_iff
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_original_curve_roots
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_monic
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_squarefree
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_splits
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_degree_bound
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_distinct_root_count
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_array_bounds
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_linear_shape
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.returned_quadratic_shape
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.input_ext
+#print axioms Cryptopals.SEAElkiesFixedPrefixMeaning.host_order_array_agreement
