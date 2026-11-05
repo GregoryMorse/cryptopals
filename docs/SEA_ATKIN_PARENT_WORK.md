@@ -46,8 +46,43 @@ cost must retain generation and degree work later discarded by this guard.
   from a totalized inverse would not establish the guard domain. The
   concrete quotient primitives must discharge this checked contract.
 - `SEAUnitCheckedPolynomial` supplies the quotient-ring polynomial and
-  sparse-partial lemmas needed by that concrete discharge. Its current
-  compilation state is recorded in the WIP inventory.
+  sparse-partial lemmas needed by that concrete discharge.
+- `SEAPartialCommutation` proves both derivative-order commutation and
+  coefficient-map compatibility over arbitrary commutative rings.
+  `SEAProgramCheckedRing` and `SEAQuotientCheckedProgram` discharge the
+  interpreter's checked contract from actual quotient division/inverse
+  certificates and the concrete partial semantics. Generated compatibility
+  is discharged by `SEAAtkinWholeChecked` below.
+- `SEAAtkinWholeInput`, `SEAAtkinWholeFiberWork`, `SEAAtkinWholeTargetWork`,
+  `SEAAtkinWholeProgram` and `SEAAtkinWholeWork` compose the entire
+  independent all-roots guard and prove its original-parameter price for
+  every outcome. This includes the second specialization/shape test,
+  fresh quotient before the fresh scale inverse, two unreduced constant
+  embeddings, literal X, all 122 generic instructions, retained cache,
+  nonunit failures and discarded work.
+- `SEAStoredBivariate` identifies the exact nested coefficient layout with
+  the polynomial used by the sparse interpreter. `SEAStoredNorm` and
+  `SEALocalizedIntegralNorm` prove its exact connection to the integral and
+  localized research norm. This is coefficient-exact polynomial equality,
+  transferred through an injective complex embedding and genuine ring
+  maps; finite-field point samples do not substitute for that identity.
+- `SEAAtkinParentCandidateBudget` proves monotonicity through all divisor,
+  matrix-power and traversal prices. It removes the computed order from
+  the final candidate bound using the actual degree return's
+  `order <= ell+1` guarantee.
+- `SEAAtkinParentProgram` models the entire original parent, including
+  argument exceptions, deferrals, empty candidates and the final record.
+  `SEAAtkinParentWork` proves the complete original-input all-outcome price
+  without an accepted-result or successful-transcript premise.
+- `SEAAtkinWholeChecked` discharges generated polynomial compatibility
+  using the actual source specification and exact localized norm identity.
+  `SEAProgramValueAgreement` supplies the full value/None register-program
+  composition needed for literal host agreement. Their current compilation
+  checks pass at 3072 and 2048 MiB respectively. `SEAGenericTargetChecked`
+  passes at 2048 MiB: it transfers every successful output of
+  the actual 122-instruction program to checked expression evaluation and
+  extracts its returned b-expression. The concrete initial-curve values
+  and universal-fiber handoff remain to be composed.
 
 The [WIP inventory](benchmarks/sea-atkin-parent-wip.json) pins the current
 sources and records passing versus pending compilation explicitly. No
@@ -55,25 +90,18 @@ axiom-audit or complete-parent claim follows from this progress snapshot.
 
 ## Remaining work inside the same R2 round
 
-1. Construct the whole-fiber quotient from the second, actually executed
-   specialization and derive its canonical monic array and positive degree.
-2. Execute the scale, both raw constant embeddings, literal X and the
-   shared 122-instruction generic proposal with its actual retained cache.
-   Bound all attempted work, including nonunit rejection and copies.
-3. Discharge the checked-expression interpreter contract from concrete
-   quotient arithmetic and inverse certificates. Derive compatibility of
-   every actual relation partial with the compiled norm; connect accepted
-   output to the existing whole-fiber inverse-domain theorem.
-4. Compose the original parent through R0 degree, the independent all-roots
-   guard and R1 full signed candidates, preserving each exception, deferral
-   and empty-list branch. Bound the proposed order and every downstream
-   parameter from the actual returned metadata and original inputs.
-5. Connect the actual Frobenius trace and canonical/original curve sign
+1. Connect success of the full concrete quotient program to the existing
+   whole-fiber inverse-domain theorem. The concrete primitive checked
+   contract and complete execution/cost are already composed; finish the
+   symbolic initial-value and returned-b-expression handoff.
+2. Connect the actual Frobenius trace and canonical/original curve sign
    handoff. Preserve any geometric premise still required by the existing
    mathematics; squarefreeness cannot stand in for ordinary reduction.
-6. Prove literal host output agreement, complete original-input cost and
+3. Prove literal host output agreement and
    accepted restriction meaning. Run exact-name standard-axiom inspection,
    repin dependencies, publish the final proof map/receipt and commit R2.
 
 No protocol/recovery source is part of this work. Lean starts at 2048 MiB;
-any larger retry requires retained evidence of an exact-source memory exit.
+larger passing caps are recorded per source after retained exact-source
+memory exits. Several full quotient/parent compositions require 3072 MiB;
+their mathematical scope has not been weakened to fit the preferred cap.
