@@ -43,7 +43,7 @@ theorem output_at_root (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Inp
       by rw [SEAAtkinFrobeniusWork.output_length]; exact within)))=
         root^(Nat.card (ZMod p))^(requests[index]) := by
   have data := SEAAtkinFiberInput.appended_unit_fiber p input.initial
-  rw [values_exact,List.getElem_map]
+  simp only [values_exact,List.getElem_map]
   exact source_power_at_root p K (denote p (input.initial++[1])) input.initial data.1 data.2.1.symm data.2.2 rfl
     requests[index] root rootOfFiber
 

@@ -1,0 +1,7 @@
+import SEAAtkinComposeCellMeaning
+
+#print axioms Cryptopals.SEAAtkinComposeCellMeaning.singleton_denote
+#print axioms Cryptopals.SEAAtkinComposeCellMeaning.manual_polynomial
+#print axioms Cryptopals.SEAAtkinComposeCellMeaning.value_polynomial
+#print axioms Cryptopals.SEAAtkinComposeCellMeaning.erases
+#print axioms Cryptopals.SEAAtkinComposeCellMeaning.host_agreement

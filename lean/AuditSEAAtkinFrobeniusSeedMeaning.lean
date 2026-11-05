@@ -1,0 +1,7 @@
+import SEAAtkinFrobeniusSeedMeaning
+
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedMeaning.product_source
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedMeaning.source_loop
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedMeaning.power_source
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedMeaning.seed_prefix
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedMeaning.host_powers_agree

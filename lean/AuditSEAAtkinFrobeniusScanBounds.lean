@@ -1,0 +1,4 @@
+import SEAAtkinFrobeniusScanBounds
+
+#print axioms Cryptopals.SEAAtkinFrobeniusScanBounds.closed
+#print axioms Cryptopals.SEAAtkinFrobeniusScanBounds.complete_cost

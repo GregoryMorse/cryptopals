@@ -1,0 +1,10 @@
+import SEAAtkinFrobeniusCallsWork
+
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.total_ones_bound
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.output_length
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.rounds_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.selected_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.length_max
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.extensions_balance
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.reciprocal
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsWork.closed

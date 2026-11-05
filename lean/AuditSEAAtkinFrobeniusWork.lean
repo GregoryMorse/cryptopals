@@ -1,0 +1,10 @@
+import SEAAtkinFrobeniusWork
+
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.length_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.extensions_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.selected_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.rounds_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.output_length
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.bounded
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.reciprocal
+#print axioms Cryptopals.SEAAtkinFrobeniusWork.complete_cost

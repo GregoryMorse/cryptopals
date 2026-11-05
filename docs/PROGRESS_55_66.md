@@ -1,5 +1,24 @@
 # Challenges 55–66 execution ledger
 
+## Atkin composition and retained-cache source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.4c is source-closed in 93 endpoints
+across 16 modules**. Actual host Horner/reduction schedules, fresh
+computed quotient/initial power, integer parity/shift traversal, zero-bit
+extensions and every consecutive call have original-input operand and
+cost bounds. Retained-cache length and global extension counts are exact;
+literal host arrays and every extension-field root meaning are proved.
+All source and exact-name standard-axiom checks pass at 2048 MiB.
+See the [proof map](SEA_ATKIN_COMPOSITION_CACHE_WORK.md) and
+[receipt](benchmarks/sea-atkin-composition-cache-source-checkpoint.json).
+
+**Next: 4d, complete equal-factor-degree routine**, including derivative,
+every gcd/rejection, and actual reached cache requests. Complete signed
+candidates and the Atkin parent remain 4e/4f. Four coarse mathematical
+source gates and separate combined publication remain. Complete Atkin/SEA
+and whole-challenge reliability are not claimed. Older entries are
+historical. Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
+
 ## Actual Atkin divisor-loop source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.4b is source-closed in 65 endpoints

@@ -1,0 +1,8 @@
+import SEAAtkinFrobeniusScanWork
+
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.zero_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.rounds_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.selected_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.length_max
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.extensions_balance
+#print axioms Cryptopals.SEAAtkinFrobeniusScanWork.reciprocal

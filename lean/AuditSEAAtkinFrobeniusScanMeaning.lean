@@ -1,0 +1,6 @@
+import SEAAtkinFrobeniusScanMeaning
+
+#print axioms Cryptopals.SEAAtkinFrobeniusScanMeaning.bits_split
+#print axioms Cryptopals.SEAAtkinFrobeniusScanMeaning.erases
+#print axioms Cryptopals.SEAAtkinFrobeniusScanMeaning.from_prefix
+#print axioms Cryptopals.SEAAtkinFrobeniusScanMeaning.call_from_prefix

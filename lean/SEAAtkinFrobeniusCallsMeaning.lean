@@ -30,9 +30,13 @@ theorem from_prefix (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Input 
       have maxes : max (max count iterations.size) (largest rest)=max count (largest (iterations::rest)) := by
         simp only [largest]
         omega
+      have laterPowers : (calls host p input rest current.state).state.powers=
+          towerPrefix p input.initial (max (max count iterations.size) (largest rest)) := congrArg Prod.fst later
+      have laterValues : (calls host p input rest current.state).values=rest.map (sourcePower p input.initial) := congrArg Prod.snd later
+      have firstValue : current.value=sourcePower p input.initial iterations := congrArg Prod.snd first
       change ((calls host p input rest current.state).state.powers,
         current.value::(calls host p input rest current.state).values)=_
-      rw [congrArg Prod.fst later,congrArg Prod.snd later,congrArg Prod.snd first,maxes]
+      rw [laterPowers,laterValues,firstValue,maxes]
       rfl
 
 theorem values_exact (host : Bool) (p : Nat) [Fact (Nat.Prime p)] (input : Input p)

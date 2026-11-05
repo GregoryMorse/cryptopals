@@ -1,0 +1,4 @@
+import SEAAtkinFrobeniusCallsMeaning
+
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsMeaning.from_prefix
+#print axioms Cryptopals.SEAAtkinFrobeniusCallsMeaning.values_exact

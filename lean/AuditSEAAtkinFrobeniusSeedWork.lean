@@ -1,0 +1,8 @@
+import SEAAtkinFrobeniusSeedWork
+
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.x_bound
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.bounded
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.reciprocal
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.power_normalized
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.length_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusSeedWork.complete_cost

@@ -1,24 +1,23 @@
 # Remaining pure mathematics
 
-## Actual Atkin divisor-loop source checkpoint — 2026-11-05
+## Atkin composition and retained-cache source checkpoint — 2026-11-05
 
-Pure mathematics only: **A6d.2e.4b is source-closed in 65 endpoints
-across nine modules**. The actual shrinking loop derives prime factors,
-strict order, no duplicates and literal host/exhaustive-reference agreement.
-Its real termination measure has no fuel cutoff. Global division-bit
-potential and square-root candidate bounds price both host guards,
-repeated remainder/division tests, rejected candidates, final residual
-and once-only output copying from original input. Its actual list now
-discharges the quantified exact-PGL-order criterion. All sources have
-zero diagnostics and exact-name standard-axiom checks pass.
-Memory: 65 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_DIVISOR_WORK.md)
-and [receipt](benchmarks/sea-atkin-divisor-source-checkpoint.json).
+Pure mathematics only: **A6d.2e.4c is source-closed in 93 endpoints
+across 16 modules**. Actual host Horner/reduction schedules, fresh
+computed quotient/initial power, integer parity/shift traversal, zero-bit
+extensions and every consecutive call have original-input operand and
+cost bounds. Retained-cache length and global extension counts are exact;
+literal host arrays and every extension-field root meaning are proved.
+All source and exact-name standard-axiom checks pass at 2048 MiB.
+See the [proof map](SEA_ATKIN_COMPOSITION_CACHE_WORK.md) and
+[receipt](benchmarks/sea-atkin-composition-cache-source-checkpoint.json).
 
-**Next: 4c, quotient composition and retained binary Frobenius cache.**
-Full candidate traversal remains 4e. Four coarse mathematical source
-gates and separate combined publication remain; complete Atkin/SEA and
-whole-challenge reliability are not claimed. Older entries are historical.
-Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
+**Next: 4d, complete equal-factor-degree routine**, including derivative,
+every gcd/rejection, and actual reached cache requests. Complete signed
+candidates and the Atkin parent remain 4e/4f. Four coarse mathematical
+source gates and separate combined publication remain. Complete Atkin/SEA
+and whole-challenge reliability are not claimed. Older entries are
+historical. Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
 
 Current checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Pure mathematics only;
@@ -64,25 +63,24 @@ prove the missing actual operand/cache/loop composition.
 | --- | --- |
 | 4a | Source-closed in [64 endpoints](SEA_ATKIN_MATRIX_WORK.md): raw signed matrix multiplication, literal companion, actual host scalar guards, skipped-final-square binary loop, exact counts, noncommutative power law, original-input costs and actual-power transport of the PGL-order criterion. Divisor enumeration is closed in 4b; candidate traversal remains 4e. |
 | 4b | Source-closed in [65 endpoints](SEA_ATKIN_DIVISOR_WORK.md): actual shrinking loop, termination without fuel, derived primality/membership, strict order/no duplicates, literal host/reference equality, global division/output-bit bounds, square-root candidates and complete original-input cost, including both host guards and all copies. Actual-list PGL criterion is composed; traversal remains 4e. |
-| 4c | Quotient composition and retained Frobenius powers: every Horner partial accumulator and reduction, binary cache extension, every reused cache read and rejected order. Derive degree/cell bounds from the actual monic modulus. Preserve Python/C# operation-order differences. |
+| 4c | Source-closed in [93 endpoints](SEA_ATKIN_COMPOSITION_CACHE_WORK.md): both actual Horner/reduction schedules, fresh computed seed, integer parity/shift traversal and consecutive retained-cache calls; exact global extension/popcount/round counts, all original-input costs and extension-field meaning. Actual reached order/proper-suborder requests remain 4d. |
 | 4d | Complete equal-factor-degree routine: derivative, squarefreeness gcd, first linear-factor rejection, divisor-order search, all proper-suborder gcds, early rejection and exact output meaning. Retain the actual cache across calls. |
 | 4e | Complete signed trace candidates: all ell traces, Legendre tests, companion powers, each proper-prime-divisor test, early rejection and output copies. Prove no omitted sign and exact membership; no heuristic generator search. |
 | 4f | Atkin parent: actual argument/curve/special-j guards, manual inverse, relation generation/specialization, complete factor-degree routine, all-roots guard and candidate generation. Derive original-input all-outcome budget. Keep the ordinary-reduction premise explicit in geometric interpretation; do not infer it from squarefreeness. |
 
-Next, **4c** must preserve the actual monic-modulus arrays and mutable
-Frobenius cache. Price every raw Horner accumulator, multiplication,
-addition, quotient reduction and copy. Python reduces its product before
-adding the next coefficient; C# reduces after Mul/Add. Reuse the existing
-algebraic agreement proofs while retaining both source schedules.
+Next, **4d** must compose the actual equal-factor-degree routine from
+its original monic polynomial. Cover argument rejection, the derivative,
+squarefreeness gcd, fresh quotient/power seed, first fixed-root gcd and
+every order from 2 through ell+1. Charge remainder tests even when they
+skip an order; only dividing orders execute their Frobenius call.
 
-For each Frobenius call, start from the actual X array, consume the
-iteration bits and extend the shared cache only when the bit index reaches
-its length. An extension is executed even when that iteration bit is zero;
-set bits trigger a separate accumulator composition. Keep every retained
-power across all candidate-order and proper-suborder calls. Derive widths,
-cell heights and extension/call counts from actual reached states, then
-compose all rejected orders. No supplied ideal cache or successful factor-
-degree certificate is a cost premise.
+The same powers and reciprocal caches must persist through rejected order
+tests and every proper-suborder gcd. A failed proper-suborder test returns
+None immediately; it does not continue to the next order. Derive the actual
+requested sequence, every accepted/exhausted/rejected result, exact output
+meaning and a complete original-input cost. Reuse the closed 4b divisor
+and 4c retained-cache mathematics rather than supplying favorable calls
+or an accepted equal-degree certificate as cost premises.
 
 Proceed down this table before the SEA controller. A package is closed
 only by source checks plus exact-name standard-axiom inspection with hashes.

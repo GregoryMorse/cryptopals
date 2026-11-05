@@ -1,0 +1,5 @@
+import SEAAtkinFrobeniusStepMeaning
+
+#print axioms Cryptopals.SEAAtkinFrobeniusStepMeaning.grow_powers
+#print axioms Cryptopals.SEAAtkinFrobeniusStepMeaning.erases
+#print axioms Cryptopals.SEAAtkinFrobeniusStepMeaning.from_prefix

@@ -1,0 +1,9 @@
+import SEAAtkinFrobeniusMeaning
+
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.source_pair
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.values_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.powers_exact
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.host_values_agree
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.host_powers_agree
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.output_at_root
+#print axioms Cryptopals.SEAAtkinFrobeniusMeaning.cache_at_root

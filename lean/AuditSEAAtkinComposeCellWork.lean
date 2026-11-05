@@ -1,0 +1,12 @@
+import SEAAtkinComposeCellWork
+
+#print axioms Cryptopals.SEAAtkinComposeCellWork.constant_bound
+#print axioms Cryptopals.SEAAtkinComposeCellWork.csharp_product_bound
+#print axioms Cryptopals.SEAAtkinComposeCellWork.csharp_retains_cache
+#print axioms Cryptopals.SEAAtkinComposeCellWork.csharp_cost
+#print axioms Cryptopals.SEAAtkinComposeCellWork.python_closed
+#print axioms Cryptopals.SEAAtkinComposeCellWork.value_bounded
+#print axioms Cryptopals.SEAAtkinComposeCellWork.value_normalized
+#print axioms Cryptopals.SEAAtkinComposeCellWork.value_length
+#print axioms Cryptopals.SEAAtkinComposeCellWork.step_closed
+#print axioms Cryptopals.SEAAtkinComposeCellWork.reciprocal_preserved
