@@ -1,0 +1,6 @@
+import SEAElkiesAttemptInputs
+
+#print axioms Cryptopals.SEAElkiesAttemptInputs.domain
+#print axioms Cryptopals.SEAElkiesAttemptInputs.cached_relation
+#print axioms Cryptopals.SEAElkiesAttemptInputs.proposal_cost
+#print axioms Cryptopals.SEAElkiesAttemptInputs.proposal_canonical

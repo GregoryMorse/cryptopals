@@ -1,0 +1,7 @@
+import SEAElkiesCheckedAttemptWork
+
+#print axioms Cryptopals.SEAElkiesCheckedAttemptWork.finish_cost
+#print axioms Cryptopals.SEAElkiesCheckedAttemptWork.complete_cost
+#print axioms Cryptopals.SEAElkiesCheckedAttemptWork.finish_returned
+#print axioms Cryptopals.SEAElkiesCheckedAttemptWork.returned_inputs
+#print axioms Cryptopals.SEAElkiesCheckedAttemptWork.returned_trace_range

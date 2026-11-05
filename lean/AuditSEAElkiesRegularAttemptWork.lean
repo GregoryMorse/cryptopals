@@ -1,0 +1,5 @@
+import SEAElkiesRegularAttemptWork
+
+#print axioms Cryptopals.SEAElkiesRegularAttemptWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRegularAttemptWork.returned_witness
+#print axioms Cryptopals.SEAElkiesRegularAttemptWork.returned_root

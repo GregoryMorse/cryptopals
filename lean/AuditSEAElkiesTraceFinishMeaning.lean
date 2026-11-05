@@ -1,0 +1,6 @@
+import SEAElkiesTraceFinishMeaning
+
+#print axioms Cryptopals.SEAElkiesTraceFinishMeaning.complete_cost
+#print axioms Cryptopals.SEAElkiesTraceFinishMeaning.succeeds
+#print axioms Cryptopals.SEAElkiesTraceFinishMeaning.returned_actual_trace
+#print axioms Cryptopals.SEAElkiesTraceFinishMeaning.succeeds_with_actual_trace

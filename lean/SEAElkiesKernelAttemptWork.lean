@@ -50,7 +50,7 @@ theorem verify_cost (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : Int) (
     (built : (SEAKernelConstructionPrograms.compute csharp p ell a b target.1 target.2.1 target.2.2).value=some kernel) :
     (verify csharp p a b ell root target kernel).work≤verifyBudget csharp p a b ell := by
   have parameters := parameter_bounds p a b
-  have length := (SEAKernelConstructionHost.returned_answer csharp p ell a b target.1 target.2.1 target.2.2 kernel built).1
+  have length := (SEAElkiesConstructedKernelMeaning.returned_answer csharp p ell a b target.1 target.2.1 target.2.2 kernel built).1
   have velu := (SEAVeluTargetCheck.complete_bounded csharp p (parameterHeight p a b) p.size p.size
     a b parameters.2.1 parameters.2.2 kernel
     (SEAElkiesConstructedKernelMeaning.returned_bits csharp p ell a b target.1 target.2.1 target.2.2 kernel built)
@@ -87,7 +87,6 @@ theorem verify_returned (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : In
   dsimp only at returned
   split_ifs at returned with velu
   · exact ⟨velu,returned⟩
-  · cases returned
 
 theorem returned_witness (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : Int) (ell : Nat)
     (root : Int) (target : Int×Int×Int) (value : Value)

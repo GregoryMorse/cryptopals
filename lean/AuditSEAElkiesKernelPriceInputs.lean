@@ -1,0 +1,14 @@
+import SEAElkiesKernelPriceInputs
+
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.cell_bits_bound
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.one_bits
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.appended_bound
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.height_exact
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_length
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_bounded
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_positive
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_kernel_length
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_dropLast
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.pricing_input_bits
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.bounded_input_bits
+#print axioms Cryptopals.SEAElkiesKernelPriceInputs.equal_width

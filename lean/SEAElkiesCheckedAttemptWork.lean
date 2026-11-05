@@ -76,7 +76,7 @@ theorem finish_returned (csharp : Bool) (p ell : Nat) (root : Int) (target : Int
       rw [found] at returned
       have same := Option.some.inj returned
       subst value
-      exact ⟨found,rfl,rfl,rfl,rfl⟩
+      exact ⟨rfl,rfl,rfl,rfl,rfl⟩
 
 theorem returned_inputs (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : Int) (ell : Nat)
     (root : Int) (target : Int×Int×Int) (kernel : List Int) (value : Value)
@@ -95,7 +95,7 @@ theorem returned_inputs (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : In
           rw [checked] at returned
           have parts := finish_returned csharp p ell root target kernel eigenvalue value returned
           refine ⟨?_,?_,parts.2.1,parts.2.2.1,parts.2.2.2.1⟩
-          · simpa only [parts.2.2.2.2] using checked
+          · simp only [parts.2.2.2.2]
           · simpa only [parts.2.2.2.2] using parts.1
 
 theorem returned_trace_range (csharp : Bool) (p : Nat) [Fact (Nat.Prime p)] (a b : Int) (ell : Nat)

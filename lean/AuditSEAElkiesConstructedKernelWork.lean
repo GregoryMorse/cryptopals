@@ -1,0 +1,3 @@
+import SEAElkiesConstructedKernelWork
+
+#print axioms Cryptopals.SEAElkiesConstructedKernelWork.checked_complete_cost

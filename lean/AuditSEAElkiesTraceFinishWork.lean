@@ -1,0 +1,9 @@
+import SEAElkiesTraceFinishWork
+
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.complete_cost
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.returned_inputs
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.returned_range
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.returned_field
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.prime_nonzero_succeeds
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.zero_rejects
+#print axioms Cryptopals.SEAElkiesTraceFinishWork.host_agreement

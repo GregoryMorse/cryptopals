@@ -1,0 +1,11 @@
+import SEAElkiesConstructedKernelMeaning
+
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_header
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_answer
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.checked_top
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.after_series_top
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_top
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_bits
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_shape
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.returned_velu_domain
+#print axioms Cryptopals.SEAElkiesConstructedKernelMeaning.separate_velu_returns

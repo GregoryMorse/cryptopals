@@ -1,0 +1,4 @@
+import SEAElkiesKernelAttemptMeaning
+
+#print axioms Cryptopals.SEAElkiesKernelAttemptMeaning.returned_actual_trace
+#print axioms Cryptopals.SEAElkiesKernelAttemptMeaning.returned_trace_range

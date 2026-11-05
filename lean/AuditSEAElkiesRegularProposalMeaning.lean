@@ -1,0 +1,4 @@
+import SEAElkiesRegularProposalMeaning
+
+#print axioms Cryptopals.SEAElkiesRegularProposalMeaning.returned_paper
+#print axioms Cryptopals.SEAElkiesRegularProposalMeaning.returned_within

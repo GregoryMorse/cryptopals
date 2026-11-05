@@ -52,6 +52,24 @@ theorem returned_kernel_constructed (csharp : Bool) (p ell : Nat) [Fact (Nat.Pri
   obtain ⟨ready,before,root,_,accepted⟩ := returned_witness csharp p ell a b integerRelation verification route value returned
   exact SEAElkiesRegularAttemptMeaning.returned_built_kernel csharp p ell a b integerRelation verification route ready before root value accepted
 
+theorem returned_kernel_polynomial (csharp : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (a b : Int)
+    (integerRelation : Bool) (verification : Nat) (route : Route) (value : Value)
+    (returned : (compute csharp p ell a b integerRelation verification route).result=some (some value)) :
+    SEAKernelConstructionHost.polynomial p value.kernel=
+      SEAFieldHostKernel59.hostKernel (SEAKernelConstructionPrograms.degree ell) ell
+        (a : ZMod p) (b : ZMod p) (value.target.1 : ZMod p) (value.target.2.1 : ZMod p) (value.target.2.2 : ZMod p) := by
+  obtain ⟨ready,before,root,_,accepted⟩ := returned_witness csharp p ell a b integerRelation verification route value returned
+  exact SEAElkiesRegularAttemptMeaning.returned_kernel_polynomial csharp p ell a b integerRelation verification route ready before root value accepted
+
+theorem returned_paper (csharp : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (a b : Int)
+    (integerRelation : Bool) (verification : Nat) (route : Route) (value : Value)
+    (returned : (compute csharp p ell a b integerRelation verification route).result=some (some value)) :
+    ∃ ready, (SEAElkiesRootPrefixWork.compute csharp p ell a b integerRelation verification route).result=some (some ready) ∧
+      SEAVeluIntegerTargetBridge.castTarget p value.target=
+        SEAElkiesRegularProposalMeaning.paperTriple p ready.source.source.specialized.relation a b value.root := by
+  obtain ⟨ready,before,root,_,accepted⟩ := returned_witness csharp p ell a b integerRelation verification route value returned
+  exact ⟨ready,before,SEAElkiesRegularAttemptMeaning.returned_paper csharp p ell a b integerRelation verification route ready before root value accepted⟩
+
 theorem returned_trace_agreement (left right : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (a b : Int)
     (leftInteger rightInteger : Bool) (leftVerification rightVerification : Nat) (leftRoute rightRoute : Route) (leftValue rightValue : Value)
     (leftReturned : (compute left p ell a b leftInteger leftVerification leftRoute).result=some (some leftValue))
@@ -65,5 +83,15 @@ theorem returned_trace_agreement (left right : Bool) (p ell : Nat) [Fact (Nat.Pr
       (returned_actual_trace right p ell a b rightInteger rightVerification rightRoute rightValue rightReturned).symm
   have values := congrArg ZMod.val same
   simpa only [ZMod.val_natCast,Nat.mod_eq_of_lt leftBound,Nat.mod_eq_of_lt rightBound] using values
+
+theorem complete_correctness (csharp : Bool) (p ell : Nat) [Fact (Nat.Prime p)] (a b : Int)
+    (integerRelation : Bool) (verification : Nat) (route : Route) :
+    (compute csharp p ell a b integerRelation verification route).work≤budget csharp p ell a b integerRelation verification route ∧
+      ∀ value, (compute csharp p ell a b integerRelation verification route).result=some (some value) →
+        value.trace<ell ∧ (value.trace : ZMod ell)=(SchoofGeneralFrobenius.actualTrace p a b : ZMod ell) := by
+  refine ⟨complete_cost csharp p ell a b integerRelation verification route,?_⟩
+  intro value returned
+  exact ⟨returned_trace_range csharp p ell a b integerRelation verification route value returned,
+    returned_actual_trace csharp p ell a b integerRelation verification route value returned⟩
 
 end Cryptopals.SEAElkiesParentLoopMeaning

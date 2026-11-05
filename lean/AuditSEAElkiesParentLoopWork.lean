@@ -1,0 +1,8 @@
+import SEAElkiesParentLoopWork
+
+#print axioms Cryptopals.SEAElkiesParentLoopWork.loop_cost
+#print axioms Cryptopals.SEAElkiesParentLoopWork.first_success_stops
+#print axioms Cryptopals.SEAElkiesParentLoopWork.all_rejected_work
+#print axioms Cryptopals.SEAElkiesParentLoopWork.loop_returned_witness
+#print axioms Cryptopals.SEAElkiesParentLoopWork.complete_cost
+#print axioms Cryptopals.SEAElkiesParentLoopWork.returned_witness

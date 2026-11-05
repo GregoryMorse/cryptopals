@@ -1,0 +1,10 @@
+import SEAElkiesRegularProposalWork
+
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.input_bounds
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.input_rows
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.input_metadata
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.copy_cost
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.run_cost
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.returned_witness
+#print axioms Cryptopals.SEAElkiesRegularProposalWork.returned_canonical

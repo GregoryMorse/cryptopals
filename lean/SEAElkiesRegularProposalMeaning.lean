@@ -23,7 +23,7 @@ theorem returned_paper (csharp : Bool) (p ell : Nat) [Fact (Nat.Prime p)] [Fact 
     SEAVeluIntegerTargetBridge.castTarget p value=paperTriple p input.relation a b g := by
   obtain ⟨target,found,actual⟩ := returned_witness csharp p ell three strict integerRelation verification route input a b g value returned
   have metadata := input_metadata csharp p ell integerRelation verification route input
-  have positive : 0<input.relation.s := by
+  have positive : 0 < input.relation.s := by
     rw [metadata.2]
     exact SEAEtaParameters.source_s_positive ell
   have paper := SEARegularTargetPaper.returned_paper csharp p _ _ input.relation.coefficients

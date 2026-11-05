@@ -1,5 +1,30 @@
 # Mathematics-first work queue
 
+## Complete parent Elkies source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.3–4 is source-closed in 105 endpoints
+across nineteen modules**, completing the remaining parent Elkies source
+composition. The bound starts from original curve inputs and includes
+every rejected candidate, the actual regular proposal and series kernel,
+the separate Vélu call, complete checked eigenvalue/fresh membership,
+final manual inverse/trace and early-stopping root loop. Returned traces
+are canonical actual curve-trace residues and agree across hosts,
+coefficient modes, verification counts and Newton orders. Kernel/paper
+provenance is derived from the actual return. Sources have zero diagnostics;
+exact-name Lean 4.35.0-rc3 audits use standard axioms only.
+Memory: 56 endpoints at 2048 MiB; 49 endpoints at 3072 MiB. See the
+[proof map](SEA_ELKIES_PARENT_ATTEMPT_WORK.md) and
+[source receipt](benchmarks/sea-elkies-parent-attempt-source-checkpoint.json).
+
+**Next mathematics: Atkin arithmetic, A6d.2e.4.** Four mathematical source
+gates remain: Atkin; complete SEA controller/fallback; auxiliary-prime
+and degree bounds; supported asymptotics. Combined publication remains
+separate and pending, with an 8,691-endpoint published baseline. This
+does not close complete SEA or assert fast-path availability or whole-challenge
+reliability. Older dated entries are historical. Delegated protocol/recovery
+files remain unchanged. The [execution queue](PURE_MATH_NEXT.md) gives the
+current ordered mathematical exits.
+
 ## Complete root-extraction source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.2d is source-closed in 90 endpoints

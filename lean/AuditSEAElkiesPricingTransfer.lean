@@ -1,0 +1,13 @@
+import SEAElkiesPricingTransfer
+
+#print axioms Cryptopals.SEAElkiesPricingTransfer.cap_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.constructor_cap_congr
+#print axioms Cryptopals.SEAElkiesPricingTransfer.split_congr
+#print axioms Cryptopals.SEAElkiesPricingTransfer.kernel_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.row_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.selection_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.visit_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.parent_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.uniform_mono
+#print axioms Cryptopals.SEAElkiesPricingTransfer.initial_reindex_congr
+#print axioms Cryptopals.SEAElkiesPricingTransfer.uniform_reindex_mono

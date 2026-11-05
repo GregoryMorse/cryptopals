@@ -1,0 +1,9 @@
+import SEAElkiesRegularAttemptMeaning
+
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.kernel_completes
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_actual_trace
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_trace_range
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_paper
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_built_kernel
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_separate_velu
+#print axioms Cryptopals.SEAElkiesRegularAttemptMeaning.returned_kernel_polynomial
