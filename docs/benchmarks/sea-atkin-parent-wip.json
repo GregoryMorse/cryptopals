@@ -1,0 +1,192 @@
+{
+  "recordedAtUtc": "2026-11-05T09:16:40.301483+00:00",
+  "pureMathematicsOnly": true,
+  "round": "R2",
+  "completeAtkinSourceClosed": false,
+  "axiomAuditPending": true,
+  "combinedPublicationPending": true,
+  "modules": {
+    "SEAAtkinParentPreludeWork": {
+      "sourceSha256": "43115924239c5a78ae5a09762ea099904013685b71522ac004665f91688b4551",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinParentPreludeWork.denominator_canonical",
+        "Cryptopals.SEAAtkinParentPreludeWork.denominator_bits",
+        "Cryptopals.SEAAtkinParentPreludeWork.reached_inverse_exists",
+        "Cryptopals.SEAAtkinParentPreludeWork.complete_cost",
+        "Cryptopals.SEAAtkinParentPreludeWork.returned_inputs"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinParentPreludeWork",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 60.757,
+        "sourceSha256": "43115924239c5a78ae5a09762ea099904013685b71522ac004665f91688b4551",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinParentPreludeMeaning": {
+      "sourceSha256": "1ba0c4d0dfef3d60053282a732bb2a21da38c10c1c1fcfbfe1b2c3da40fb9a8a",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinParentPreludeMeaning.returned_field",
+        "Cryptopals.SEAAtkinParentPreludeMeaning.returned_domain",
+        "Cryptopals.SEAAtkinParentPreludeMeaning.returned_bits",
+        "Cryptopals.SEAAtkinParentPreludeMeaning.returned_elliptic",
+        "Cryptopals.SEAAtkinParentPreludeMeaning.returned_coefficients_nonzero"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinParentPreludeMeaning",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 34.131,
+        "sourceSha256": "1ba0c4d0dfef3d60053282a732bb2a21da38c10c1c1fcfbfe1b2c3da40fb9a8a",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinParentRelationDomain": {
+      "sourceSha256": "594f762ecf8f660cee7c16188392bd492804b6e95563c4e9f8dc12e4e4f720ad",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinParentRelationDomain.integer_admissible",
+        "Cryptopals.SEAAtkinParentRelationDomain.admissible_iff",
+        "Cryptopals.SEAAtkinParentRelationDomain.body_returned_admissible",
+        "Cryptopals.SEAAtkinParentRelationDomain.returned_admissible",
+        "Cryptopals.SEAAtkinParentRelationDomain.compute_returns",
+        "Cryptopals.SEAAtkinParentRelationDomain.returned_exact",
+        "Cryptopals.SEAAtkinParentRelationDomain.rejected",
+        "Cryptopals.SEAAtkinParentRelationDomain.row_count",
+        "Cryptopals.SEAAtkinParentRelationDomain.coefficient_bounds",
+        "Cryptopals.SEAAtkinParentRelationDomain.leading_row"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinParentRelationDomain",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 38.641,
+        "sourceSha256": "594f762ecf8f660cee7c16188392bd492804b6e95563c4e9f8dc12e4e4f720ad",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinParentGeneratedWork": {
+      "sourceSha256": "ff873ae00951db74cba457210b76d0bf8b314f26f40f786724d0a4ed902a636f",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinParentGeneratedWork.complete_cost",
+        "Cryptopals.SEAAtkinParentGeneratedWork.compute_returns",
+        "Cryptopals.SEAAtkinParentGeneratedWork.returned_details",
+        "Cryptopals.SEAAtkinParentGeneratedWork.returned_allowed",
+        "Cryptopals.SEAAtkinParentGeneratedWork.returned_exact",
+        "Cryptopals.SEAAtkinParentGeneratedWork.returned_canonical",
+        "Cryptopals.SEAAtkinParentGeneratedWork.returned_length"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinParentGeneratedWork",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 35.665,
+        "sourceSha256": "ff873ae00951db74cba457210b76d0bf8b314f26f40f786724d0a4ed902a636f",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinWholeHeaderWork": {
+      "sourceSha256": "ed8c38bffe1f47526314dc85ad6aff999aaa2ffcba4cd9765eeb4a51be9424e1",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinWholeHeaderWork.boundary_cost",
+        "Cryptopals.SEAAtkinWholeHeaderWork.accepted_iff",
+        "Cryptopals.SEAAtkinWholeHeaderWork.complete_cost",
+        "Cryptopals.SEAAtkinWholeHeaderWork.accepted_boundaries",
+        "Cryptopals.SEAAtkinWholeHeaderWork.host_agreement"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinWholeHeaderWork",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 35.851,
+        "sourceSha256": "ed8c38bffe1f47526314dc85ad6aff999aaa2ffcba4cd9765eeb4a51be9424e1",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAAtkinWholeScaleWork": {
+      "sourceSha256": "339537ce6f8b207cd1442f1ccbcdb826c0605b83f0f3e4a55964dff6edaace1f",
+      "theoremNames": [
+        "Cryptopals.SEAAtkinWholeScaleWork.denominator_bits",
+        "Cryptopals.SEAAtkinWholeScaleWork.complete_cost",
+        "Cryptopals.SEAAtkinWholeScaleWork.returned_inverse",
+        "Cryptopals.SEAAtkinWholeScaleWork.returned_canonical",
+        "Cryptopals.SEAAtkinWholeScaleWork.returned_field",
+        "Cryptopals.SEAAtkinWholeScaleWork.nonzero_succeeds"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinWholeScaleWork",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 22.387,
+        "sourceSha256": "339537ce6f8b207cd1442f1ccbcdb826c0605b83f0f3e4a55964dff6edaace1f",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAProgramCheckedSemantics": {
+      "sourceSha256": "f3099e30345f63fd1db5e4f0c3682bbb627af6c4a2c376e0d29070a311e3ee0e",
+      "theoremNames": [
+        "Cryptopals.SEAProgramCheckedSemantics.instruction_checked",
+        "Cryptopals.SEAProgramCheckedSemantics.run_checked",
+        "Cryptopals.SEAProgramCheckedSemantics.finish_checked"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAProgramCheckedSemantics",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 59.712,
+        "sourceSha256": "f3099e30345f63fd1db5e4f0c3682bbb627af6c4a2c376e0d29070a311e3ee0e",
+        "diagnosticLines": 0
+      }
+    },
+    "SEAUnitCheckedPolynomial": {
+      "sourceSha256": "578545aa6e812cf25bc002a3cd9b884ea2fdc534806dc08f014d7f74b95b6747",
+      "theoremNames": [
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_add",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_mul",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_neg",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_sub",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_div",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_power",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_sum_map",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_polynomial",
+        "Cryptopals.SEAUnitCheckedPolynomial.checked_partial"
+      ],
+      "compilationPending": false,
+      "latestMatchingCompilation": {
+        "module": "SEAUnitCheckedPolynomial",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 33.893,
+        "sourceSha256": "578545aa6e812cf25bc002a3cd9b884ea2fdc534806dc08f014d7f74b95b6747",
+        "diagnosticLines": 0
+      }
+    }
+  },
+  "sourceSha256": {
+    "lean/SEAAtkinParentPreludeWork.lean": "43115924239c5a78ae5a09762ea099904013685b71522ac004665f91688b4551",
+    "lean/SEAAtkinParentPreludeMeaning.lean": "1ba0c4d0dfef3d60053282a732bb2a21da38c10c1c1fcfbfe1b2c3da40fb9a8a",
+    "lean/SEAAtkinParentRelationDomain.lean": "594f762ecf8f660cee7c16188392bd492804b6e95563c4e9f8dc12e4e4f720ad",
+    "lean/SEAAtkinParentGeneratedWork.lean": "ff873ae00951db74cba457210b76d0bf8b314f26f40f786724d0a4ed902a636f",
+    "lean/SEAAtkinWholeHeaderWork.lean": "ed8c38bffe1f47526314dc85ad6aff999aaa2ffcba4cd9765eeb4a51be9424e1",
+    "lean/SEAAtkinWholeScaleWork.lean": "339537ce6f8b207cd1442f1ccbcdb826c0605b83f0f3e4a55964dff6edaace1f",
+    "lean/SEAProgramCheckedSemantics.lean": "f3099e30345f63fd1db5e4f0c3682bbb627af6c4a2c376e0d29070a311e3ee0e",
+    "lean/SEAUnitCheckedPolynomial.lean": "578545aa6e812cf25bc002a3cd9b884ea2fdc534806dc08f014d7f74b95b6747"
+  },
+  "protectedFilesUnchanged": 6,
+  "scope": "Progress only: actual prelude, generator admissibility and first specialization, independently reached all-roots boundary/scale and checked-expression interpreter mathematics. Concrete whole-quotient program, checked primitive discharge, full parent composition, output agreement, final all-outcome price and exact-name axiom audit remain open. See SEA_ATKIN_PARENT_WORK.md. No native protocol/recovery sources were changed or run."
+}
