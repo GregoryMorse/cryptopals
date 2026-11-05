@@ -1,0 +1,51 @@
+{
+  "recordedAtUtc": "2026-11-05T04:28:05.936011+00:00",
+  "workInProgress": true,
+  "pureMathematicsOnly": true,
+  "sourceModules": [
+    "SEAAtkinMatrixWork",
+    "SEAShortBinaryPowerWork",
+    "SEAAtkinMatrixMeaning",
+    "SEAShortBinaryPowerMeaning",
+    "SEAAtkinMatrixGuardWork",
+    "SEAAtkinMatrixPowerWork",
+    "SEAAtkinMatrixPowerMeaning",
+    "SEAAtkinScalarPowerWork",
+    "SEAAtkinMatrixGuardMeaning"
+  ],
+  "sourceSha256": {
+    "lean/SEAAtkinMatrixWork.lean": "d5a197895c69e08aef963f8c9eb1c27c7e7fe13c8429690437ca7239478a98bb",
+    "lean/SEAShortBinaryPowerWork.lean": "f9304d38311ebd7d0f228aee132f42a32164903f62e4a24ef9697404ab9ef717",
+    "lean/SEAAtkinMatrixMeaning.lean": "fff693379d5637afef6e5509b7a98a99eed9a09bd8997e3438ce3a8c1ae9ccdf",
+    "lean/SEAShortBinaryPowerMeaning.lean": "417a2085e024ccd5fc813ee4e24731a300bb5c18aa9664b9702cc0094387a5bc",
+    "lean/SEAAtkinMatrixGuardWork.lean": "2c8ed214fe96930fb937b1027755944f3e620745e8f37c4187962837f9d55813",
+    "lean/SEAAtkinMatrixPowerWork.lean": "529d11af694b0a8c839fdc67459d6774c75fc19d900937597e94157cef3ff6f8",
+    "lean/SEAAtkinMatrixPowerMeaning.lean": "f5862bfc3e007cbe09cc30fa240e81c4c443e50fda5f9629d9d8128c0da59fed",
+    "lean/SEAAtkinScalarPowerWork.lean": "5bb3230210a5cdcf48baa29ac5a6225cccdf00391c4c75b99e8f3e37a9d2e2a3",
+    "lean/SEAAtkinMatrixGuardMeaning.lean": "5be1edba2f2c31b3d18365225dd0217838b0f77ff5576dae1482f3c988cf9d55"
+  },
+  "directSourceChecksPassed": {
+    "SEAAtkinMatrixWork": {
+      "module": "SEAAtkinMatrixWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 69.659,
+      "sourceSha256": "d5a197895c69e08aef963f8c9eb1c27c7e7fe13c8429690437ca7239478a98bb",
+      "diagnosticLines": 0
+    }
+  },
+  "remainingSourceChecksPending": [
+    "SEAShortBinaryPowerWork",
+    "SEAAtkinMatrixMeaning",
+    "SEAShortBinaryPowerMeaning",
+    "SEAAtkinMatrixGuardWork",
+    "SEAAtkinMatrixPowerWork",
+    "SEAAtkinMatrixPowerMeaning",
+    "SEAAtkinScalarPowerWork",
+    "SEAAtkinMatrixGuardMeaning"
+  ],
+  "exactAxiomAuditPending": true,
+  "completeAtkinClaim": false,
+  "scope": "Protect drafted source-shaped raw matrix products, host scalar guards, companion construction and final-square-skipping noncommutative power proofs while compilation and exact-name axiom checks continue. This is not a passed final mathematical gate."
+}
