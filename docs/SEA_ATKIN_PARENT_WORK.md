@@ -111,8 +111,10 @@ cost must retain generation and degree work later discarded by this guard.
   scalar preparation, both coefficient routes/Newton orders, modular
   denominator rejection and integer generation without an early ell<p
   premise. `SEAAtkinTargetAgreement`, `SEAAtkinWholeAgreement` and
-  `SEAAtkinParentAgreement` are the final host-composition wrappers;
-  their passing/pending checks are recorded individually in the inventory.
+  `SEAAtkinParentAgreement` finish literal complete host agreement, including
+  both Newton routes and every exception/deferral. All 38 R2 modules now
+  pass with zero diagnostics: 155 declared theorem endpoints. The final
+  two host wrappers use 3072 MiB; the target wrapper uses 2048 MiB.
 
 The [WIP inventory](benchmarks/sea-atkin-parent-wip.json) pins the current
 sources and records passing versus pending compilation explicitly. No
@@ -120,11 +122,7 @@ axiom-audit or complete-parent claim follows from this progress snapshot.
 
 ## Remaining work inside the same R2 round
 
-1. Finish the two-constant/target, independent whole-fiber and final
-   parent host-composition checks. The accepted-return, geometry,
-   executed unit-domain, original all-outcome price, concrete interpreter,
-   prelude and complete generation agreement already pass source checks.
-2. Run exact-name standard-axiom inspection, repin dependencies, publish
+1. Run exact-name standard-axiom inspection, repin dependencies, publish
    the final proof map/receipt and commit R2. R3 remains queued.
 
 No protocol/recovery source is part of this work. Lean starts at 2048 MiB;

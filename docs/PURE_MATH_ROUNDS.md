@@ -175,8 +175,9 @@ Current checkpoint: the complete original-input parent cost theorem,
 entire independently executed all-roots guard cost, exact stored/integral/
 localized norm identity, executed unit-domain transfer, original-curve
 geometry and public accepted-return theorem pass source checks. Concrete
-quotient interpreter, prelude and complete generation agreement also pass;
-the final host-composition wrappers are being checked. See
+quotient interpreter, prelude, complete generation and full parent host
+agreement also pass. All 38 modules have zero diagnostics (155 declared
+endpoints); exact-name axiom/dependency inspection is in progress. See
 [the current proof map](SEA_ATKIN_PARENT_WORK.md) and its
 hash-pinned WIP inventory. Exact-name axiom inspection is still pending;
 R2 is open.

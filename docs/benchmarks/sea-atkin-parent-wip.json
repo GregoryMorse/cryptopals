@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-05T11:39:53.697857+00:00",
+  "recordedAtUtc": "2026-11-05T12:24:38.043049+00:00",
   "pureMathematicsOnly": true,
   "round": "R2",
   "completeAtkinSourceClosed": false,
@@ -715,19 +715,19 @@
       }
     },
     "SEAAtkinParentAgreement": {
-      "sourceSha256": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe",
+      "sourceSha256": "ffaa836346483b1f0d8729faca808f2b2fc5a44502e4c0a2cd8aa148ad94214f",
       "theoremNames": [
         "Cryptopals.SEAAtkinParentAgreement.host_agreement"
       ],
-      "compilationPending": true,
+      "compilationPending": false,
       "latestMatchingCompilation": {
         "module": "SEAAtkinParentAgreement",
-        "exitCode": 3221226505,
+        "exitCode": 0,
         "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 84.997,
-        "sourceSha256": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe",
-        "diagnosticLines": 1
+        "memoryCapMiB": 3072,
+        "seconds": 49.217,
+        "sourceSha256": "ffaa836346483b1f0d8729faca808f2b2fc5a44502e4c0a2cd8aa148ad94214f",
+        "diagnosticLines": 0
       }
     }
   },
@@ -769,7 +769,7 @@
     "lean/SEAAtkinGenerationAgreement.lean": "e57d275e8823bf7df37e1243b954eedd6dc5d16099c87f3bc07af2bf70a371c8",
     "lean/SEAAtkinTargetAgreement.lean": "677937023ca352ac53b580e7b0a17771c3e1abffab517e478a9d4e63b45c43a0",
     "lean/SEAAtkinWholeAgreement.lean": "35bbe8049b47b72a41d8a2060c39e198255b9d84a78ae28be8ab541ce7d12e57",
-    "lean/SEAAtkinParentAgreement.lean": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe"
+    "lean/SEAAtkinParentAgreement.lean": "ffaa836346483b1f0d8729faca808f2b2fc5a44502e4c0a2cd8aa148ad94214f"
   },
   "protectedFilesUnchanged": 6,
   "scope": "Progress only. The inventory distinguishes the latest passing source hashes from drafts still awaiting checks. It covers the actual prelude, generator/specializer domain, entire second all-roots execution and all-outcome cost, concrete quotient checked-division semantics, exact stored layout, exact integral/localized norm identity, original-auxiliary candidate bound, complete parent model and complete original-input parent price. Executed canonical inputs, successful checked branch, universal-fiber norm domain and original-curve trace handoff now pass. The public accepted-return and concrete host-interpreter wrappers are recorded individually as passing or pending. Complete literal parent host agreement and the final exact-name axiom audit remain open in SEA_ATKIN_PARENT_WORK.md. No complete-parent source closure or new combined publication is claimed. No native protocol/recovery sources were changed or run."
