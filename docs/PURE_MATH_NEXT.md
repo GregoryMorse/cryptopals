@@ -1,5 +1,36 @@
 # Remaining pure mathematics
 
+## Live board — 2026-11-05
+
+**R2 is in progress; R0 and R1 are source-closed.** The complete Atkin
+parent's original-input all-outcome cost, independent whole-fiber guard
+cost, exact integral/localized norm identity and generated compatibility
+pass source checks. The current WIP proof map and source hashes are in
+[SEA_ATKIN_PARENT_WORK.md](SEA_ATKIN_PARENT_WORK.md). This is progress,
+not complete Atkin source closure; its exact-name axiom audit is pending.
+
+The remaining work is the **ten ordered rounds R2–R11** in
+[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). That document is the
+authoritative detailed plan: a live execution board, ordered R2 packets,
+source interfaces, theorem contracts, scope of every final receipt and
+bounded contingencies. Follow the first unfinished round; do not count
+individual lemmas or compiler runs as rounds.
+
+The next R2 obligations are checked concrete initial values/universal
+fiber, accepted actual-trace retention, literal complete host agreement
+and final source/axiom/hash audit. Then proceed to observations, CRT,
+points/tables, matching, full controller/fallback, primes, parameter
+substitutions, asymptotics and combined publication. Four coarse source
+gates plus publication remain. Published combined baseline stays 8,691.
+
+The original R2 time allocation was too small. The plan records a working
+remaining forecast of **30–57 focused agent-hours plus build waits**,
+with re-estimates after R2 and R7. This is a forecast of the specified
+remaining exits, not a claim that unresolved mathematics is routine.
+
+Older checkpoint sections below are historical. Pure mathematics only;
+the separately delegated protocol/distribution work is preserved.
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74

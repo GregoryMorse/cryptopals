@@ -1,5 +1,14 @@
 # Remaining work, in challenge order
 
+Mathematics-only execution is **R2, complete Atkin parent, in progress**.
+The authoritative [round plan](PURE_MATH_ROUNDS.md) specifies the ten
+unfinished rounds R2–R11, exact mathematical contracts, dependencies,
+validation and commits. See the [live queue](PURE_MATH_NEXT.md) and
+[R2 proof map](SEA_ATKIN_PARENT_WORK.md) for the latest verified progress
+and unproved obligations. This progress does not close mixed parent rows
+or the separately delegated protocol/distribution work. Historical
+checkpoint notices follow.
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74

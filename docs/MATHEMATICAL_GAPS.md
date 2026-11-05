@@ -1,5 +1,16 @@
 # Mathematics-first work queue
 
+Current execution: **R2, complete Atkin parent, in progress**. The full
+original-input parent cost and exact integral/localized norm identities
+pass; accepted trace retention, complete literal host agreement and the
+final audit remain. Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for
+the ten ordered remaining rounds R2–R11 and their exact exit contracts.
+The [live queue](PURE_MATH_NEXT.md) and
+[R2 proof map](SEA_ATKIN_PARENT_WORK.md) distinguish passing sources from
+unproved composition. Four coarse mathematical source gates plus combined
+publication remain. Older checkpoint sections below are historical;
+delegated protocol/distribution obligations are unchanged.
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74
