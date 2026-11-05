@@ -40,8 +40,9 @@ documentation and an isolated Git commit.
 
 ## Schedule and dependencies
 
-R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md). There are
-**11 planned rounds**, R1–R11, with two specifically limited contingencies
+R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
+R1 is source-closed in [74 endpoints across 13 modules](SEA_ATKIN_CANDIDATES_WORK.md).
+There are **ten remaining planned rounds**, R2–R11, with two limited contingencies
 described below. Execute the first unfinished round in order. Read-only
 preparation for later rounds is useful while a confirmed live build runs;
 it must not replace the current exit. No extra permission is needed to
@@ -50,7 +51,7 @@ continue authorized local pure mathematics.
 | Round | Mathematical exit | Existing gap | Main dependency | Initial focused-work estimate |
 | --- | --- | --- | --- | --- |
 | R0 | Complete equal-factor-degree routine, all outcomes and computed cache | A6d.2e.4d | Closed matrix/divisor/cache packages | Source-closed; receipt linked above |
-| R1 | Complete signed Atkin candidate traversal and exact membership | A6d.2e.4e | R0, closed matrix/divisor work | 2–4 hours |
+| R1 | Complete signed Atkin candidate traversal and exact membership | A6d.2e.4e | R0, closed matrix/divisor work | Source-closed: 74 endpoints, 13 modules |
 | R2 | Complete Atkin parent from original curve inputs | A6d.2e.4f | R1, existing relation/root/domain proofs | 2–4 hours |
 | R3 | Complete observation collection and mathematical controller entry | A6d.2e.5, first part | R2 and closed Elkies/Schoof returns | 2–4 hours |
 | R4 | Balanced CRT partitions and full candidate-combination construction | A6d.2e.5, CRT part | R3 | 2–4 hours |
@@ -63,7 +64,10 @@ continue authorized local pure mathematics.
 | R11 | Fresh combined registration, axiom audit and mathematical handoff | Separate publication gate | R10 and every source receipt | 2–4 hours |
 
 Initial remaining estimate after R0: **28–53 focused agent-hours**, plus
-build waits. This is an engineering forecast, not a calendar promise;
+build waits. After R1, the remaining round allocations sum to **26–49
+focused agent-hours**, plus build waits. These are the original allocations
+for R2–R11; the planned evidence-based re-estimate is due after R2.
+This is an engineering forecast, not a calendar promise;
 import I/O and the prime-bound proof are the largest uncertainties.
 Re-estimate after R2 and R7 from actual exits, remaining source loops and
 compiler measurements. Report changed obligations explicitly rather than
@@ -112,7 +116,7 @@ rejection/exhaustion branch, without an accepted-result premise.
 Exit: complete source/axiom receipt, proof map, current-gap update and
 commit. Do not call this complete Atkin or complete SEA.
 
-## R1 — complete signed trace candidates
+## R1 — completed signed trace candidates
 
 1. Model the actual traversal of every trace 0..ell-1 and its discriminant
    and Legendre test, preserving the two arithmetic schedules.
@@ -348,5 +352,5 @@ mathematical publication alone is not the whole project goal.
   does not justify changing the objective or relabeling it complete.
 
 After each round report: what closed; tests/axioms/hashes/caps; commit;
-next round; 11-round checklist status; changed estimates or newly evidenced
+next round; R1–R11 checklist status; changed estimates or newly evidenced
 obligations. Continue in order without asking for routine permission.

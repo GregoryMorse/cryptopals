@@ -1,5 +1,24 @@
 # Mathematics-first work queue
 
+## Complete signed Atkin candidate source checkpoint — 2026-11-05
+
+Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74
+endpoints across 13 modules**. The complete guarded public scan
+derives its odd-prime/order domain, executes every raw discriminant/Euler
+row, whole/proper matrix test and once-only factorization/copy. Exact
+ordered finite-set equality, no duplicates, both signs, actual-trace
+retention, literal host outputs and original-input all-outcome costs are
+proved. Source/axiom checks pass: 74 endpoints at 2048 MiB. See the
+[proof map](SEA_ATKIN_CANDIDATES_WORK.md) and
+[receipt](benchmarks/sea-atkin-candidates-source-checkpoint.json).
+
+**Next: R2 / 4f, complete Atkin parent.** The
+[detailed plan](PURE_MATH_ROUNDS.md) has **ten remaining rounds R2–R11**,
+covering the parent, full controller/fallback, parameters, asymptotics and
+fresh combined publication. Four coarse source gates remain; published
+combined baseline stays 8,691. No complete SEA/whole-challenge closure is
+claimed. Older notices are historical; delegated files remain unchanged.
+
 ## Complete Atkin equal-degree source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.4d is source-closed in 91 endpoints

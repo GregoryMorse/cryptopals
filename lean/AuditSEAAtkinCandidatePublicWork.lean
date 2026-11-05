@@ -1,6 +1,5 @@
 import SEAAtkinCandidatePublicWork
 
-#print axioms Cryptopals.SEAAtkinCandidatePublicWork.needs
 #print axioms Cryptopals.SEAAtkinCandidatePublicWork.ready_values
 #print axioms Cryptopals.SEAAtkinCandidatePublicWork.terminal_cost
 #print axioms Cryptopals.SEAAtkinCandidatePublicWork.ready_cost

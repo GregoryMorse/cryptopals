@@ -1,24 +1,23 @@
 # Remaining pure mathematics
 
-## Complete Atkin equal-degree source checkpoint — 2026-11-05
+## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
-Pure mathematics only: **A6d.2e.4d is source-closed in 91 endpoints
-across 20 modules**. The whole original-input routine covers shape,
-derivative, squarefreeness rejection before cache construction, fresh seed,
-first fixed-root gcd, every order/skip, actual divisors and immediate
-proper-suborder rejection. Global cache extension, one-factorization and
-call-count bounds include every outcome. Both host returns refine the
-source controller; accepted output has exact root orbits and irreducible
-factor degrees. Source/axiom checks pass: 52 endpoints at 2048 MiB; 39 endpoints at 3072 MiB.
-See the [proof map](SEA_ATKIN_EQUAL_DEGREE_WORK.md) and
-[receipt](benchmarks/sea-atkin-equal-degree-source-checkpoint.json).
+Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74
+endpoints across 13 modules**. The complete guarded public scan
+derives its odd-prime/order domain, executes every raw discriminant/Euler
+row, whole/proper matrix test and once-only factorization/copy. Exact
+ordered finite-set equality, no duplicates, both signs, actual-trace
+retention, literal host outputs and original-input all-outcome costs are
+proved. Source/axiom checks pass: 74 endpoints at 2048 MiB. See the
+[proof map](SEA_ATKIN_CANDIDATES_WORK.md) and
+[receipt](benchmarks/sea-atkin-candidates-source-checkpoint.json).
 
-**Next: R1 / 4e, complete signed candidates**, then R2 / 4f, the Atkin
-parent. The [detailed rounds plan](PURE_MATH_ROUNDS.md) covers the entire
-remaining mathematical work. Four coarse source gates and combined
-publication remain; complete Atkin/SEA and whole-challenge reliability
-are not claimed. Older entries are historical; delegated files remain
-unchanged. See the [ordered queue](PURE_MATH_NEXT.md).
+**Next: R2 / 4f, complete Atkin parent.** The
+[detailed plan](PURE_MATH_ROUNDS.md) has **ten remaining rounds R2–R11**,
+covering the parent, full controller/fallback, parameters, asymptotics and
+fresh combined publication. Four coarse source gates remain; published
+combined baseline stays 8,691. No complete SEA/whole-challenge closure is
+claimed. Older notices are historical; delegated files remain unchanged.
 
 Current checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Pure mathematics only;
@@ -66,20 +65,20 @@ prove the missing actual operand/cache/loop composition.
 | 4b | Source-closed in [65 endpoints](SEA_ATKIN_DIVISOR_WORK.md): actual shrinking loop, termination without fuel, derived primality/membership, strict order/no duplicates, literal host/reference equality, global division/output-bit bounds, square-root candidates and complete original-input cost, including both host guards and all copies. Actual-list PGL criterion is composed; traversal remains 4e. |
 | 4c | Source-closed in [93 endpoints](SEA_ATKIN_COMPOSITION_CACHE_WORK.md): both actual Horner/reduction schedules, fresh computed seed, integer parity/shift traversal and consecutive retained-cache calls; exact global extension/popcount/round counts, all original-input costs and extension-field meaning. Actual reached order/proper-suborder requests are composed in the closed 4d package. |
 | 4d | Source-closed in [91 endpoints](SEA_ATKIN_EQUAL_DEGREE_WORK.md): complete guarded original-input routine, derivative and every gcd, all orders/skips, immediate proper-suborder rejection and retained caches. One global extension potential and one factorization allowance; exact Some/None source refinement, accepted root orbits and every irreducible factor degree. |
-| 4e | Complete signed trace candidates: all ell traces, Legendre tests, companion powers, each proper-prime-divisor test, early rejection and output copies. Prove no omitted sign and exact membership; no heuristic generator search. |
+| 4e | Source-closed in [74 endpoints](SEA_ATKIN_CANDIDATES_WORK.md): complete guarded public candidate routine, every raw discriminant/Euler row and whole/proper matrix test, actual once-only factorization/copy, all-outcome costs, exact ordered finite set, no duplicates, both signs and actual-trace retention. |
 | 4f | Atkin parent: actual argument/curve/special-j guards, manual inverse, relation generation/specialization, complete factor-degree routine, all-roots guard and candidate generation. Derive original-input all-outcome budget. Keep the ordinary-reduction premise explicit in geometric interpretation; do not infer it from squarefreeness. |
 
-Next is **R1 / 4e**, the complete signed trace-candidate traversal.
-Compose the actual discriminant/Legendre tests, every trace 0..ell-1,
-the companion-matrix power/scalar checks, the actual prime-divisor list
-and every reached proper-order test. Prove exact candidate membership,
-both signs, complete outputs and original-input all-outcome costs.
-Then R2 closes the Atkin parent from original curve inputs.
+Next is **R2 / 4f**, the complete Atkin parent from original curve
+inputs. Compose actual argument/curve/special-j guards and manual inverse,
+both relation/specialization routes, the closed R0 factor-degree routine,
+the independently executed all-roots guard and R1 complete signed scan.
+Prove every deferral/rejection and the original-input all-outcome price;
+retain explicit ordinary-reduction/geometric premises.
 
-The [detailed round-by-round plan](PURE_MATH_ROUNDS.md) schedules all
-remaining mathematics as R1–R11, with concrete dependencies, deliverables,
-verification exits, estimates and limited contingencies. R0 is closed
-by this equal-degree source receipt. Follow that plan in order.
+The [detailed round-by-round plan](PURE_MATH_ROUNDS.md) schedules the ten
+remaining rounds R2–R11. R0 and R1 are source-closed. Follow the plan in
+order, through full controller/fallback, parameters, supported asymptotics
+and combined publication.
 
 Proceed down this table before the SEA controller. A package is closed
 only by source checks plus exact-name standard-axiom inspection with hashes.

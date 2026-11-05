@@ -8,8 +8,8 @@ set_option Elab.async false
 /-! Complete public candidate routine. The raw signed determinant is
 validated before its separately executed normalization. The order is
 factored exactly once, every trace is traversed, and the output is copied
-once. None represents the source argument exception. The public cost
-theorem needs no supplied prime certificate, accepted order, factorization
+once. None represents the source argument exception. The public price bound
+needs no supplied prime certificate, accepted order, factorization
 or successful candidate; these are derived only in the reached branch. -/
 namespace Cryptopals.SEAAtkinCandidatePublicWork
 

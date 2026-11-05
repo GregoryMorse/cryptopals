@@ -1,7 +1,7 @@
 {
   "sourceCompilationPassed": true,
   "pureMathematicsOnly": true,
-  "theorems": 75,
+  "theorems": 74,
   "modules": [
     "SEAAtkinCandidateDiscriminantWork",
     "SEAAtkinCandidateLegendreWork",
@@ -4042,5 +4042,7 @@
   "registeredInCombinedAudit": false,
   "completeAtkinSourceClosed": false,
   "fullSEACostClosed": false,
-  "scope": "Saved complete R1 source proof bodies and individual audits. All thirteen sources pass with zero diagnostics at 2048 MiB. Exact-name aggregate axiom inspection, final receipt and documentation are still pending. This is a progress commit, not closure."
+  "scope": "Saved complete R1 source proof bodies and individual audits. All thirteen sources pass with zero diagnostics at 2048 MiB. Exact-name aggregate axiom inspection, final receipt and documentation are still pending. This is a progress commit, not closure.",
+  "draftTextInventoryEntries": 75,
+  "inventoryCorrection": "The draft regex included a block-comment line as a theorem declaration. There are 74 actual endpoints; the final receipt supersedes this axiom-pending snapshot. Historical source and individual-audit hashes below refer to progress commit 3b9e0575."
 }
