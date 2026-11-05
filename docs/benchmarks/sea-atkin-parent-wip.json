@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-05T11:24:15.523669+00:00",
+  "recordedAtUtc": "2026-11-05T11:39:53.697857+00:00",
   "pureMathematicsOnly": true,
   "round": "R2",
   "completeAtkinSourceClosed": false,
@@ -699,27 +699,36 @@
       }
     },
     "SEAAtkinWholeAgreement": {
-      "sourceSha256": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
+      "sourceSha256": "35bbe8049b47b72a41d8a2060c39e198255b9d84a78ae28be8ab541ce7d12e57",
       "theoremNames": [
         "Cryptopals.SEAAtkinWholeAgreement.host_agreement"
       ],
-      "compilationPending": true,
+      "compilationPending": false,
       "latestMatchingCompilation": {
         "module": "SEAAtkinWholeAgreement",
-        "exitCode": 1,
+        "exitCode": 0,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 3072,
-        "seconds": 23.056,
-        "sourceSha256": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
-        "diagnosticLines": 263
+        "seconds": 24.875,
+        "sourceSha256": "35bbe8049b47b72a41d8a2060c39e198255b9d84a78ae28be8ab541ce7d12e57",
+        "diagnosticLines": 0
       }
     },
     "SEAAtkinParentAgreement": {
-      "sourceSha256": "72227341646454b8a516c814e88fbf3d07eb9bda773dc9388aea1558ce71d981",
+      "sourceSha256": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe",
       "theoremNames": [
         "Cryptopals.SEAAtkinParentAgreement.host_agreement"
       ],
-      "compilationPending": true
+      "compilationPending": true,
+      "latestMatchingCompilation": {
+        "module": "SEAAtkinParentAgreement",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 84.997,
+        "sourceSha256": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe",
+        "diagnosticLines": 1
+      }
     }
   },
   "sourceSha256": {
@@ -759,8 +768,8 @@
     "lean/SEAAtkinPreludeAgreement.lean": "c3ee0700983aae74202ae5ac302c12a0ea1f09a1e5fa30186bcc53ea1adef0b4",
     "lean/SEAAtkinGenerationAgreement.lean": "e57d275e8823bf7df37e1243b954eedd6dc5d16099c87f3bc07af2bf70a371c8",
     "lean/SEAAtkinTargetAgreement.lean": "677937023ca352ac53b580e7b0a17771c3e1abffab517e478a9d4e63b45c43a0",
-    "lean/SEAAtkinWholeAgreement.lean": "7ceedc7979cc282d61ac91d4d3a6614d4e9d567df4bd4bc6869195f58b60a860",
-    "lean/SEAAtkinParentAgreement.lean": "72227341646454b8a516c814e88fbf3d07eb9bda773dc9388aea1558ce71d981"
+    "lean/SEAAtkinWholeAgreement.lean": "35bbe8049b47b72a41d8a2060c39e198255b9d84a78ae28be8ab541ce7d12e57",
+    "lean/SEAAtkinParentAgreement.lean": "91faba82681af49993680a68d142cd0aa60a674d2ff45513608a83d6e3225ebe"
   },
   "protectedFilesUnchanged": 6,
   "scope": "Progress only. The inventory distinguishes the latest passing source hashes from drafts still awaiting checks. It covers the actual prelude, generator/specializer domain, entire second all-roots execution and all-outcome cost, concrete quotient checked-division semantics, exact stored layout, exact integral/localized norm identity, original-auxiliary candidate bound, complete parent model and complete original-input parent price. Executed canonical inputs, successful checked branch, universal-fiber norm domain and original-curve trace handoff now pass. The public accepted-return and concrete host-interpreter wrappers are recorded individually as passing or pending. Complete literal parent host agreement and the final exact-name axiom audit remain open in SEA_ATKIN_PARENT_WORK.md. No complete-parent source closure or new combined publication is claimed. No native protocol/recovery sources were changed or run."

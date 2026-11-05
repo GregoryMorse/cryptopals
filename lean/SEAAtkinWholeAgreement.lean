@@ -24,7 +24,7 @@ theorem host_agreement (p ell : Nat) [Fact (Nat.Prime p)] [Fact (Nat.Prime ell)]
   rcases left with ⟨relation,leftActual⟩
   rcases right with ⟨other,rightActual⟩
   change relation=other at same
-  subst other
+  cases same
   let left : Input false p ell integerRelation verification leftRoute := ⟨relation,leftActual⟩
   let right : Input true p ell integerRelation verification rightRoute := ⟨relation,rightActual⟩
   have headers := SEAAtkinWholeHeaderWork.host_agreement p ell j
@@ -38,11 +38,9 @@ theorem host_agreement (p ell : Nat) [Fact (Nat.Prime p)] [Fact (Nat.Prime ell)]
       have scaled := SEAAtkinPreludeAgreement.scale_agreement p (Fact.out : Nat.Prime p).pos j
       unfold SEAAtkinWholeProgram.compute
       dsimp only
-      rw [dif_pos leftAccepted,dif_pos accepted]
-      dsimp only
-      rw [dif_pos shape,dif_pos (show SEAAtkinDegreeInput.Shape p ell
+      rw [dite_eq_left leftAccepted,dite_eq_left accepted]
+      rw [dite_eq_left shape,dite_eq_left (show SEAAtkinDegreeInput.Shape p ell
         (SEAAtkinWholeFiberWork.fiber true p ell integerRelation verification rightRoute right j) from sameFiber ▸ shape)]
-      dsimp only
       rw [scaled]
       cases found : (SEAAtkinWholeScaleWork.compute true p j).value with
       | none => rfl
@@ -52,13 +50,33 @@ theorem host_agreement (p ell : Nat) [Fact (Nat.Prime p)] [Fact (Nat.Prime ell)]
             relation.coefficients (coefficient_bounds false p ell three strict integerRelation verification leftRoute left)
             ell relation.s (-3*scale) (-2*scale)
             (SEAAtkinWholeTargetWork.initialState false p quotient) (SEAAtkinWholeTargetWork.initialState true p quotient)
+          change (SEAAtkinWholeTargetWork.run false p quotient
+            (SEAElkiesRelationWork.coefficientBits false p ell integerRelation verification) (SEAElkiesRelationWork.width ell)
+            relation.coefficients (coefficient_bounds false p ell three strict integerRelation verification leftRoute left)
+            ell relation.s (-3*scale) (-2*scale) (SEAAtkinWholeTargetWork.initialState false p quotient)).value.isSome=
+            (SEAAtkinWholeTargetWork.run true p quotient
+            (SEAElkiesRelationWork.coefficientBits true p ell integerRelation verification) (SEAElkiesRelationWork.width ell)
+            relation.coefficients (coefficient_bounds true p ell three strict integerRelation verification rightRoute right)
+            ell relation.s (-3*scale) (-2*scale) (SEAAtkinWholeTargetWork.initialState true p quotient)).value.isSome
+          rw [SEAAtkinTargetAgreement.run_bounds_irrelevance true p quotient
+            (SEAElkiesRelationWork.coefficientBits true p ell integerRelation verification) (SEAElkiesRelationWork.width ell)
+            (SEAElkiesRelationWork.coefficientBits false p ell integerRelation verification) (SEAElkiesRelationWork.width ell)
+            relation.coefficients (coefficient_bounds true p ell three strict integerRelation verification rightRoute right)
+            (coefficient_bounds false p ell three strict integerRelation verification leftRoute left)
+            ell relation.s (-3*scale) (-2*scale)]
           exact congrArg Option.isSome result
     · have otherShape : ¬SEAAtkinDegreeInput.Shape p ell
           (SEAAtkinWholeFiberWork.fiber true p ell integerRelation verification rightRoute right j) := sameFiber ▸ shape
-      simp only [SEAAtkinWholeProgram.compute,dif_pos leftAccepted,dif_pos accepted,dif_neg shape,dif_neg otherShape]
+      unfold SEAAtkinWholeProgram.compute
+      dsimp only
+      rw [dite_eq_left leftAccepted,dite_eq_left accepted]
+      split
+      · rename_i impossible
+        exact False.elim (shape impossible)
+      · rfl
   · have leftRejected : (SEAAtkinWholeHeaderWork.compute false p ell j).accepted≠true := by
       rw [headers]
       exact accepted
-    simp only [SEAAtkinWholeProgram.compute,dif_neg leftRejected,dif_neg accepted]
+    simp only [SEAAtkinWholeProgram.compute,dite_eq_right leftRejected,dite_eq_right accepted]
 
 end Cryptopals.SEAAtkinWholeAgreement

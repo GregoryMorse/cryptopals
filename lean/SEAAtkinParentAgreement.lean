@@ -22,81 +22,37 @@ theorem host_agreement (p ell : Nat) [Fact (Nat.Prime p)] (a b : Int)
     (integerRelation : Bool) (verification : Nat) (leftRoute rightRoute : Route) :
     (compute false p ell a b integerRelation verification leftRoute).result=
       (compute true p ell a b integerRelation verification rightRoute).result := by
-  have prelude := SEAAtkinPreludeAgreement.prelude_agreement p ell (Fact.out : Nat.Prime p).pos a b
-  unfold compute
-  dsimp only
-  split
-  · rename_i leftNone
-    split
-    · rfl
-    · rename_i rightNone
-      rw [leftNone,rightNone] at prelude
-      contradiction
-    · rename_i j rightReady
-      rw [leftNone,rightReady] at prelude
-      contradiction
-  · rename_i leftNone
-    split
-    · rename_i rightNone
-      rw [leftNone,rightNone] at prelude
-      contradiction
-    · rfl
-    · rename_i j rightReady
-      rw [leftNone,rightReady] at prelude
-      contradiction
-  · rename_i j leftReady
-    split
-    · rename_i rightNone
-      rw [leftReady,rightNone] at prelude
-      contradiction
-    · rename_i rightNone
-      rw [leftReady,rightNone] at prelude
-      contradiction
-    · rename_i k rightReady
-      rw [leftReady,rightReady] at prelude
-      have sameJ := Option.some.inj (Option.some.inj prelude)
-      subst k
+  cases leftReady : (SEAAtkinParentPreludeWork.compute false p ell a b).result with
+  | none =>
+      have rightReady := (SEAAtkinPreludeAgreement.prelude_agreement p ell (Fact.out : Nat.Prime p).pos a b).symm.trans leftReady
+      simp only [compute,leftReady,rightReady]
+  | some optionalJ =>
+    cases optionalJ with
+    | none =>
+        have rightReady := (SEAAtkinPreludeAgreement.prelude_agreement p ell (Fact.out : Nat.Prime p).pos a b).symm.trans leftReady
+        simp only [compute,leftReady,rightReady]
+    | some j =>
+      have rightReady := (SEAAtkinPreludeAgreement.prelude_agreement p ell (Fact.out : Nat.Prime p).pos a b).symm.trans leftReady
       have domain := SEAAtkinParentPreludeMeaning.returned_domain false p ell a b j leftReady
       let prime : Fact (Nat.Prime ell) := ⟨domain.1.2.2.1⟩
       have three : 3≤ell := domain.1.2.1
-      have generated := SEAAtkinGenerationAgreement.generated_agreement p ell three integerRelation verification leftRoute rightRoute j
-      split
-      · rename_i leftNone
-        split
-        · rfl
-        · rename_i value rightMade
-          rw [leftNone,rightMade] at generated
-          contradiction
-      · rename_i value leftMade
-        split
-        · rename_i rightNone
-          rw [leftMade,rightNone] at generated
-          contradiction
-        · rename_i other rightMade
-          rw [leftMade,rightMade] at generated
-          have sameValue := Option.some.inj generated
-          subst other
+      cases leftMade : (SEAElkiesGeneratedSpecializationWork.compute false p ell integerRelation verification leftRoute j).value with
+      | none =>
+          have rightMade := (SEAAtkinGenerationAgreement.generated_agreement p ell three integerRelation verification leftRoute rightRoute j).symm.trans leftMade
+          simp only [compute,leftReady,rightReady,leftMade,rightMade]
+      | some value =>
+          have rightMade := (SEAAtkinGenerationAgreement.generated_agreement p ell three integerRelation verification leftRoute rightRoute j).symm.trans leftMade
           let fiber := SEAAtkinParentGeneratedWork.degreeInput false p ell integerRelation verification leftRoute j value leftMade
-          have degree := SEAAtkinDegreeMeaning.host_agreement p ell fiber (by omega)
-          split
-          · rename_i leftNone
-            split
-            · rfl
-            · rename_i order rightFound
-              rw [leftNone,rightFound] at degree
-              contradiction
-          · rename_i order leftFound
-            split
-            · rename_i rightNone
-              rw [leftFound,rightNone] at degree
-              contradiction
-            · rename_i otherOrder rightFound
-              rw [leftFound,rightFound] at degree
-              have sameOrder := Option.some.inj degree
-              subst otherOrder
+          cases leftFound : (SEAAtkinDegreeWork.compute false p ell fiber (by omega)).value with
+          | none =>
+              have rightFound := (SEAAtkinDegreeMeaning.host_agreement p ell fiber (by omega)).symm.trans leftFound
+              simp only [compute,leftReady,rightReady,leftMade,rightMade,leftFound,rightFound]
+          | some order =>
+              have rightFound := (SEAAtkinDegreeMeaning.host_agreement p ell fiber (by omega)).symm.trans leftFound
               have whole := SEAAtkinWholeAgreement.host_agreement p ell three integerRelation verification leftRoute rightRoute
                 (SEAAtkinWholeInput.fromGenerated false p ell three integerRelation verification leftRoute j value leftMade)
                 (SEAAtkinWholeInput.fromGenerated true p ell three integerRelation verification rightRoute j value rightMade) rfl j
+              simp only [compute,leftReady,rightReady,leftMade,rightMade,leftFound,rightFound]
               rw [whole]
               split
               · rw [SEAAtkinCandidatePublicMeaning.host_agreement]
