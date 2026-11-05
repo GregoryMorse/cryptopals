@@ -23,8 +23,14 @@ R3 is in progress: **R3.3, complete manual certification, is source-closed**
 in 59 component endpoints across six modules, including 48 new endpoints.
 Fourteen older support endpoints were rechecked separately; the 73-name
 standard-axiom audit passes. Original curve guards and fresh manual
-Schoof-core linkage are proved too. Repeated native validation, the actual
-fast-attempt schedule and incremental collection remain open. See
+Schoof-core linkage are proved too. **R3.2 is also source-closed** in
+19 endpoints: actual paid fast schedule, catch policy, original-curve
+trace and complete signed Atkin candidate meaning. The C# controller now
+reuses the validated residue core as Python does; 186 residue comparisons
+and 36 controller cases per host pass in an isolated mathematics-only
+check. Once-only entry/initial-primality-fee accounting and incremental
+collection remain open. There are 43 unfinished packets in nine
+unfinished rounds. See
 [the R3 work map](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 | Order | Round | Exact remaining exit |

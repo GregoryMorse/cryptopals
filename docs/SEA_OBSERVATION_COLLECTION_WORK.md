@@ -42,7 +42,23 @@ Accepted-parent provenance is extracted from the outer return. The
 original-curve ellipticity needed for the Atkin/cardinality trace equality
 is derived from the executed successful prelude. Complete signed Atkin
 candidate meaning is carried to the integer observation, including both
-trace signs and all candidates. Final source/axiom checking is in progress.
+trace signs and all candidates. **R3.2 is source-closed:** all 19 exact-name
+endpoints pass source and standard-axiom inspection. See the
+[fast-observation checkpoint receipt](benchmarks/sea-observation-fast-source-checkpoint.json).
+
+| Module | Endpoints | Complete contract |
+| --- | --- | --- |
+| [SEAObservationFastProgram](../lean/SEAObservationFastProgram.lean) | 8 | Actual call order, first success/deferral stops, exception policy and extraction of accepted parent calls. Verified mode never propagates a represented fast error. |
+| [SEAObservationFastWork](../lean/SEAObservationFastWork.lean) | 5 | Original-input all-outcome price, preserved Elkies prefix and full paid Atkin prefix. Catch policy never erases executed arithmetic work. |
+| [SEAObservationFastMeaning](../lean/SEAObservationFastMeaning.lean) | 6 | Original actual-trace singleton, complete integer Atkin candidate iff, derived original-curve ellipticity, both signs and canonical/distinct/nonempty output observations. |
+
+All three sources and their 19-name query pass at 3072 MiB after
+matching-source 2048 MiB memory exceptions. The receipt distinguishes
+superseded draft failures and pins 2,257 unchanged local prerequisites
+against prior arithmetic and historical geometry receipts. Those are
+reused evidence, not a new combined rebuild. WIP commit `597f9c7b` already
+preserved the tested implementation and proof sources; the final receipt
+and plan close only this packet. No owned compiler remains live.
 
 ## Complete certifier and original-curve composition
 
@@ -146,13 +162,11 @@ modules above now compose its complete second pass.
    removed from the controller's exact-call loop. Keep the prime-field
    mathematical domain explicit until the separately assigned
    caller/primality work supplies it.
-2. **R3.2:** actual paid Elkies/Atkin attempt schedule, catches, deferrals
-   and accepted trace-set meaning, composing the closed parent interfaces.
-3. **R3.4:** each reached collector prefix, exact cross-check cache,
+2. **R3.4:** each reached collector prefix, exact cross-check cache,
    ordinary flag, returned observations and accumulated/retained work.
    Verified mode calls Schoof exactly once per observation: reuse fallback
    output, or compute an independent fresh cross-check of fast output.
-4. **R3.5:** full collector theorem, exact-name source/axiom/dependency
+3. **R3.5:** full collector theorem, exact-name source/axiom/dependency
    receipt and round commit. Selected-prefix size/domain remain explicitly
    assigned to R8; interleaved resolution/first return remains R7.
 

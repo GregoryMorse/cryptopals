@@ -18,8 +18,12 @@ R3 progress: **complete manual certification R3.3 is source-closed** in
 59 component endpoints (48 new) across six modules, plus 14 separately
 rechecked older support endpoints. The 73-name standard-axiom audit
 passes; original curve guards and fresh manual Schoof-core composition
-also pass. Repeated native validation, paid fast-attempt scheduling and
-incremental collection remain open. See the
+also pass. **R3.2 is now source-closed in 19 endpoints**, proving actual
+paid fast scheduling, catches and complete accepted trace/candidate meaning.
+The C# controller now reuses the validated core as Python does; 186
+residue comparisons and 36 controller cases per host pass. Once-only
+entry/initial-primality-fee accounting and incremental collection remain
+open. See the
 [precise R3 work map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05

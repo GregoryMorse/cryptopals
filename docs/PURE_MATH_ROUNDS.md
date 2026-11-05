@@ -68,12 +68,16 @@ contains the complete package above, not one file, lemma or short compiler
 run. Work continuously on its ordered packets below; save intermediate
 progress without calling that a completed round. R3 is now the first unfinished round.
 
-R3.3's complete manual certification is source-closed in 59 component
+R3.2's actual fast-attempt schedule, complete work and accepted original
+trace/signed candidate meaning are source-closed in 19 endpoints. R3.3's
+complete manual certification is source-closed in 59 component
 endpoints across six modules, with 14 older support endpoints rechecked
 separately and a passing 73-name standard-axiom audit. The original curve
-guard and fresh Schoof-core linkage also pass. Repeated native validation,
-the actual paid fast-attempt schedule and incremental collection remain
-open. This closes **one of the 45 packets**, leaving **44 unfinished
+guard and fresh Schoof-core linkage also pass. Both native controllers now
+reuse the validated exact core, with 186 residue comparisons and 36
+controller cases per host passing an isolated mathematics-only check.
+Once-only original entry/initial-primality-fee accounting and incremental
+collection remain open. This closes **two of the 45 packets**, leaving **43 unfinished
 packets within nine unfinished rounds**. See the
 [current R3 proof map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
@@ -255,7 +259,7 @@ already certified eta norm, torsion-line geometry and guarded handoff.
 | Packet | Concrete work and required result |
 | --- | --- |
 | R3.1 — original entry and exact call domains | Model the actual controller guards and derive the nonsingular original curve over a prime field. Build the fresh Schoof input from each actual selected auxiliary. Both controllers now reuse the validated manual core; the C# standalone validating wrapper is retained and independently checked. Account explicitly for the once-only initial primality-predicate fee and its separately delegated failure law. Check host-flag conventions at the old/new interface. |
-| R3.2 — actual fast attempt schedule | Execute the closed Elkies parent, then Atkin only on the actual deferral/ordinary/boundary branch. Distinguish argument exception, arithmetic exception, optional deferral and accepted output, with the source catch policy. Transfer accepted original-curve trace sets and sum every reached parent price, including an unsuccessful paid fast prefix. |
+| R3.2 — source-closed fast attempt schedule | Executed the closed Elkies parent, then Atkin only on the actual deferral/ordinary/boundary branch. Represented argument/arithmetic exceptions, deferrals and accepted outputs obey the actual catch policy. Accepted original-curve trace sets and every reached parent price, including failed prefixes, are proved in 19 exact-name standard-axiom endpoints. See the linked R3 proof map/receipt. |
 | R3.3 — source-closed certification | Proved short-circuit membership with Python's once-normalized residue and C#'s per-candidate normalization, stable first-occurrence deduplication, corrected singleton and exact canonical membership. All visited comparisons, the successful second normalization pass and worst-case finite deduplication work are priced without a hash-distribution assumption. See the linked R3 proof map/receipt. |
 | R3.4 — incremental collector | Compose the per-prime steps over any reached prefix. Show exactly one independent Schoof computation per verified observation: reuse a fallback residue or run the fresh cross-check. Derive the exact-residue cache, ordinary flag, observation moduli and retained actual trace. Carry all previous/retained work and give an incremental interface for R7's interleaved resolve calls. |
 | R3.5 — complete exit evidence | Bound all-outcome collection by original curve inputs and the actual selected prefix, not a supplied successful transcript. Audit all new sources/endpoints/axioms and dependency hashes, document the exact remaining R8 prefix premise and commit the complete package. |
