@@ -1,0 +1,60 @@
+{
+  "recordedAtUtc": "2026-11-05T05:52:12.918325+00:00",
+  "workInProgress": true,
+  "pureMathematicsOnly": true,
+  "sourceModules": [
+    "SEAAtkinComposeCellWork",
+    "SEAAtkinComposeCellMeaning",
+    "SEAAtkinComposeWork",
+    "SEAAtkinComposeMeaning",
+    "SEAAtkinFrobeniusSeedWork",
+    "SEAAtkinFrobeniusSeedMeaning",
+    "SEAAtkinFrobeniusStepWork"
+  ],
+  "sourceSha256": {
+    "lean/SEAAtkinComposeCellWork.lean": "fa8340fe4a15703bfd0a9ae82ac514bd7c0521113fa2ea83df9ce33fc0c483f0",
+    "lean/SEAAtkinComposeCellMeaning.lean": "361565f0ca3a91f76cc7e00099011511422c81f55e03a210622bb5887dbbc4e3",
+    "lean/SEAAtkinComposeWork.lean": "51b43503627077d476238bcfa2ea05e2efa2abb43d0551fdb2609213fbdf822d",
+    "lean/SEAAtkinComposeMeaning.lean": "023da3a6d298921e10492d62faf34066718f8adb5a9c0b9437ccea77b25029e2",
+    "lean/SEAAtkinFrobeniusSeedWork.lean": "676e3dd082d433aeaf027418789b24bf00c2718d3982bed663747646b6962ff7",
+    "lean/SEAAtkinFrobeniusSeedMeaning.lean": "4dc538028cd01cfc287cd8064004dd61886056660beb24ca7ba568b7f8edbeee",
+    "lean/SEAAtkinFrobeniusStepWork.lean": "c4dc3f364b767b2ae61ba9f64b0efc7d22919c64b3613c84e3e1e247833cc7e7"
+  },
+  "directSourceChecksPassed": {
+    "SEAAtkinComposeCellWork": {
+      "module": "SEAAtkinComposeCellWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 61.049,
+      "sourceSha256": "fa8340fe4a15703bfd0a9ae82ac514bd7c0521113fa2ea83df9ce33fc0c483f0",
+      "diagnosticLines": 0
+    },
+    "SEAAtkinComposeCellMeaning": {
+      "module": "SEAAtkinComposeCellMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 76.795,
+      "sourceSha256": "361565f0ca3a91f76cc7e00099011511422c81f55e03a210622bb5887dbbc4e3",
+      "diagnosticLines": 0
+    }
+  },
+  "remainingSourceChecksPending": [
+    "SEAAtkinComposeWork",
+    "SEAAtkinComposeMeaning",
+    "SEAAtkinFrobeniusSeedWork",
+    "SEAAtkinFrobeniusSeedMeaning",
+    "SEAAtkinFrobeniusStepWork"
+  ],
+  "remainingDraftWork": [
+    "Complete bit-step safe/cost closure",
+    "Actual integer bit scan and exact retained-cache counts",
+    "Multiple consecutive calls with global extension potential",
+    "Whole original-input cache cost and Frobenius root meaning"
+  ],
+  "exactAxiomAuditPending": true,
+  "completeCompositionCacheClaim": false,
+  "completeAtkinClaim": false,
+  "scope": "Save source-accurate C# normalized Mul/Add/Div and Python double-reduction Horner composition, fresh computed quotient seed and actual unconditional cache extension while source checks and remaining scan/call proofs continue. This WIP receipt is not a passed subgate."
+}
