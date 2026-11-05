@@ -1,0 +1,130 @@
+{
+  "recordedAtUtc": "2026-11-05T03:39:54.937775+00:00",
+  "workInProgress": true,
+  "pureMathematicsOnly": true,
+  "sourceModules": [
+    "SEAElkiesTraceFinishWork",
+    "SEAElkiesTraceFinishMeaning",
+    "SEAElkiesRegularProposalWork",
+    "SEAElkiesPricingTransfer",
+    "SEAElkiesKernelPriceInputs",
+    "SEAElkiesInitializedPriceTransfer",
+    "SEAElkiesCheckedKernelEnvelope",
+    "SEAElkiesConstructedKernelMeaning",
+    "SEAElkiesConstructedKernelWork",
+    "SEAElkiesAttemptInputs",
+    "SEAElkiesRegularProposalMeaning",
+    "SEAElkiesCheckedAttemptWork",
+    "SEAElkiesCheckedAttemptMeaning",
+    "SEAElkiesKernelAttemptWork",
+    "SEAElkiesKernelAttemptMeaning",
+    "SEAElkiesRegularAttemptWork",
+    "SEAElkiesRegularAttemptMeaning",
+    "SEAElkiesParentLoopWork",
+    "SEAElkiesParentLoopMeaning"
+  ],
+  "directSourceChecksPassed": {
+    "SEAElkiesTraceFinishWork": {
+      "module": "SEAElkiesTraceFinishWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 85.443,
+      "sourceSha256": "6887d52daaa927b405b2dc6d389d92d90f72286dcb43e9192ea5e79b4683f9bc",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesTraceFinishMeaning": {
+      "module": "SEAElkiesTraceFinishMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 347.642,
+      "sourceSha256": "395481fea5528d619c0e831dcf1127e3e0298a821d48684e8df406bdf9375893",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesRegularProposalWork": {
+      "module": "SEAElkiesRegularProposalWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 63.505,
+      "sourceSha256": "65b14758e14df3e428a5952e33f7eef1ad11b657e8b890cfdce714a74a51273a",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesPricingTransfer": {
+      "module": "SEAElkiesPricingTransfer",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 35.488,
+      "sourceSha256": "43651751c40b76d1937c47d65404924c42936ea705cce95b6978576cd7900bce",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesKernelPriceInputs": {
+      "module": "SEAElkiesKernelPriceInputs",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 26.583,
+      "sourceSha256": "2cc2c2b79eb9ec0cb59a95b51860dd6bf079a15d538069b91807ed73ba1043b6",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesInitializedPriceTransfer": {
+      "module": "SEAElkiesInitializedPriceTransfer",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 43.039,
+      "sourceSha256": "4fdf3f80d01c716a7f82dd9665d60da90247c6481c3fc149a968cdf85f3a5de2",
+      "diagnosticLines": 0
+    },
+    "SEAElkiesCheckedKernelEnvelope": {
+      "module": "SEAElkiesCheckedKernelEnvelope",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 30.822,
+      "sourceSha256": "744bb1ebecbcde68161dd9ebf9926fb3ea6365b55eedc896bc0a7e7ac896d333",
+      "diagnosticLines": 0
+    }
+  },
+  "remainingSourceChecksPending": [
+    "SEAElkiesConstructedKernelMeaning",
+    "SEAElkiesConstructedKernelWork",
+    "SEAElkiesAttemptInputs",
+    "SEAElkiesRegularProposalMeaning",
+    "SEAElkiesCheckedAttemptWork",
+    "SEAElkiesCheckedAttemptMeaning",
+    "SEAElkiesKernelAttemptWork",
+    "SEAElkiesKernelAttemptMeaning",
+    "SEAElkiesRegularAttemptWork",
+    "SEAElkiesRegularAttemptMeaning",
+    "SEAElkiesParentLoopWork",
+    "SEAElkiesParentLoopMeaning"
+  ],
+  "exactAxiomAuditPending": true,
+  "completeParentElkiesClaim": false,
+  "completeSEAClaim": false,
+  "sourceSha256": {
+    "lean/SEAElkiesTraceFinishWork.lean": "6887d52daaa927b405b2dc6d389d92d90f72286dcb43e9192ea5e79b4683f9bc",
+    "lean/SEAElkiesTraceFinishMeaning.lean": "395481fea5528d619c0e831dcf1127e3e0298a821d48684e8df406bdf9375893",
+    "lean/SEAElkiesRegularProposalWork.lean": "65b14758e14df3e428a5952e33f7eef1ad11b657e8b890cfdce714a74a51273a",
+    "lean/SEAElkiesPricingTransfer.lean": "43651751c40b76d1937c47d65404924c42936ea705cce95b6978576cd7900bce",
+    "lean/SEAElkiesKernelPriceInputs.lean": "2cc2c2b79eb9ec0cb59a95b51860dd6bf079a15d538069b91807ed73ba1043b6",
+    "lean/SEAElkiesInitializedPriceTransfer.lean": "4fdf3f80d01c716a7f82dd9665d60da90247c6481c3fc149a968cdf85f3a5de2",
+    "lean/SEAElkiesCheckedKernelEnvelope.lean": "744bb1ebecbcde68161dd9ebf9926fb3ea6365b55eedc896bc0a7e7ac896d333",
+    "lean/SEAElkiesConstructedKernelMeaning.lean": "90e9be7598b7587d478c078a5b96330c1277ceab7a3b4b03abc33d8afbf4d956",
+    "lean/SEAElkiesConstructedKernelWork.lean": "1b180a96d5a6cb55f44df6da73b41aa02f62ed1eb58d6a4befa60c335b823ca4",
+    "lean/SEAElkiesAttemptInputs.lean": "1b7004d2b821bb3af5f885bbf2940809e4769beac15989c7abecd88be3d78305",
+    "lean/SEAElkiesRegularProposalMeaning.lean": "60aa59f54123e1e1a69fa518b0480d32c29e06288e5f485404ea45940408d3f7",
+    "lean/SEAElkiesCheckedAttemptWork.lean": "aab69184c55492e955cdadceecb7bd548ac5fe8adda7919e424c6260fcb7a4ad",
+    "lean/SEAElkiesCheckedAttemptMeaning.lean": "b0d690dbaf0e87bed529ef09eaf2771a751426b864520cdf33d95e1b549fa4ff",
+    "lean/SEAElkiesKernelAttemptWork.lean": "35d7f2b0e0501eab12b224f8073a3cfb345e998f7cd04243a49eb25240a86b2d",
+    "lean/SEAElkiesKernelAttemptMeaning.lean": "f029dd9e6a533825a266d8b0f4a7dfe07f9142f3b411fef05771313d421f252e",
+    "lean/SEAElkiesRegularAttemptWork.lean": "729413654931bd57798d10d74ef67a9583d7cdf086eea92ac4a022cf1757aff2",
+    "lean/SEAElkiesRegularAttemptMeaning.lean": "bbf48f64ecd91180548a619257724816724844257c058d4cc1ff95c460ee23fb",
+    "lean/SEAElkiesParentLoopWork.lean": "54a8b3fbb581ab2ff5dce9678422287eea6b1ff067d4a51d5bdba91cf8ff3e68",
+    "lean/SEAElkiesParentLoopMeaning.lean": "042174f4c23257b225b9f237c961ecafdda6082ccbab94970080b9c49ee3d620"
+  },
+  "scope": "Protect all mathematical draft source in Git while complete original-input kernel/parent composition checks continue. Seven foundational modules have zero-diagnostic direct source checks. Remaining source and all new exact-name axiom checks are unfinished. This receipt is not a passed final proof gate."
+}
