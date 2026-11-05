@@ -1,5 +1,26 @@
 # End-to-end proof status
 
+## Parent Elkies prelude source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.1 is source-closed in 41 endpoints
+across five modules**, using Lean 4.35.0-rc3, a 2 GiB cap, zero source
+diagnostics and exact-name standard-axiom inspection. The actual guards
+and computed discriminant inverse yield the field j-invariant, strict
+`p>max(7,ell)` precision domain, ellipticity and nonzero curve coefficients.
+Complete original-input budgets include all rejected/deferral prefixes
+and both hosts' different evaluation schedules. See the
+[prelude proof map](SEA_ELKIES_PARENT_PRELUDE_WORK.md) and
+[source receipt](benchmarks/sea-elkies-parent-prelude-source-checkpoint.json).
+
+**Next mathematical subgate: 3e.2, relation and root selection.** Five
+coarse mathematical gates still remain. The checked-wrapper source proof
+is closed, but its separate combined registration/publication gate 3d.4c
+is still pending. Registration commit `c81d6fca` saves that work; its
+9,062-endpoint combined freshness/axiom audit has not passed yet. The
+preceding published baseline is 8,691 endpoints. This source checkpoint
+does not claim complete Elkies or SEA cost closure, or alter any
+protocol/recovery implementation. Older entries below are historical.
+
 ## Complete checked-wrapper trace source checkpoint — 2026-11-04
 
 Pure mathematics only: **26 endpoints across seven modules** now close

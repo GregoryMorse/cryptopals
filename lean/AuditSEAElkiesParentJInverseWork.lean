@@ -1,0 +1,7 @@
+import SEAElkiesParentJInverseWork
+
+#print axioms Cryptopals.SEAElkiesParentJInverseWork.complete_cost
+#print axioms Cryptopals.SEAElkiesParentJInverseWork.returned_inverse
+#print axioms Cryptopals.SEAElkiesParentJInverseWork.prime_nonzero_succeeds
+#print axioms Cryptopals.SEAElkiesParentJInverseWork.returned_canonical
+#print axioms Cryptopals.SEAElkiesParentJInverseWork.returned_field

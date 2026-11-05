@@ -1,0 +1,11 @@
+import SEAElkiesParentBoundaryWork
+
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.accepted_iff
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.host_value_agreement
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.csharp_small_characteristic_prefix
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.python_eager_max
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.complete_cost
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.kernel_characteristic_domain
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.local_precision_domain
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.local_denominator_nonzero
+#print axioms Cryptopals.SEAElkiesParentBoundaryWork.local_factor_products_nonzero

@@ -1,0 +1,9 @@
+import SEAElkiesParentSpecialJWork
+
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.literal_remainder_host_agreement
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.accepted_iff
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.host_value_agreement
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.csharp_zero_prefix
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.python_zero_prefix
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.complete_cost
+#print axioms Cryptopals.SEAElkiesParentSpecialJWork.accepted_field_iff
