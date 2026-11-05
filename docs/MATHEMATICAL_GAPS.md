@@ -14,6 +14,14 @@ combined baseline stays 8,691; complete SEA/whole-challenge closure is
 still pending. Older checkpoint notices below are historical. Delegated
 protocol/distribution sources were preserved.
 
+R3 progress: **complete manual certification R3.3 is source-closed** in
+59 component endpoints (48 new) across six modules, plus 14 separately
+rechecked older support endpoints. The 73-name standard-axiom audit
+passes; original curve guards and fresh manual Schoof-core composition
+also pass. Repeated native validation, paid fast-attempt scheduling and
+incremental collection remain open. See the
+[precise R3 work map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
+
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
 Pure mathematics only: **R1 / A6d.2e.4e is source-closed in 74

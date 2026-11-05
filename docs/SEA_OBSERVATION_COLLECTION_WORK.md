@@ -4,6 +4,54 @@ R2 is source-closed. **R3 is not closed.** Follow the five R3 packets in
 [the complete mathematics plan](PURE_MATH_ROUNDS.md#r3--controller-entry-and-observations).
 The complete plan contains nine remaining rounds and 45 ordered packets.
 
+## Complete certifier and original-curve composition
+
+The complete manual certification pass is now source-checked, including
+the successful branch's full second normalization/stable deduplication pass
+and the corrected singleton on a miss. The package has **59 component
+endpoints across six modules**, comprising the earlier 11 membership
+endpoints and **48 new endpoints**. All 59 component endpoints and 14
+separately counted support endpoints pass the exact-name standard-axiom
+audit. See the [complete certification checkpoint receipt](benchmarks/sea-observation-certification-source-checkpoint.json).
+**R3.3 is source-closed; R3 as a whole remains open.**
+
+| Module | Endpoints | Mathematical contract | Source cap |
+| --- | --- | --- | --- |
+| [SEAObservationMembershipWork](../lean/SEAObservationMembershipWork.lean) | 11 | Both host membership schedules, exact visited prefix and first hit, and all-outcome price. | 2048 MiB; unchanged earlier source check reused |
+| [SEAObservationDedupWork](../lean/SEAObservationDedupWork.lean) | 12 | Executed manual distinct-key scan, exact first-occurrence `eraseDups` order, complete membership, no duplicates, length and quadratic worst-case price. | 2048 MiB |
+| [SEAObservationCanonicalWork](../lean/SEAObservationCanonicalWork.lean) | 12 | Every candidate is normalized again; exact ordered canonical distinct output and full normalization/deduplication price. | 2048 MiB |
+| [SEAObservationCertificationWork](../lean/SEAObservationCertificationWork.lean) | 10 | Both mathematical source branches refine the existing certifier exactly; independent exact residues imply actual-trace membership; canonical/distinct outputs, length and complete price. | 2048 MiB |
+| [SEAObservationCurveEntry](../lean/SEAObservationCurveEntry.lean) | 6 | Original field-size/discriminant guard, all-outcome guard work, input heights and fresh Schoof curve/auxiliary domains; ellipticity follows on the prime-field domain. | 3072 MiB after matching-source 2048 MiB memory exception |
+| [SEAObservationExactCertificationWork](../lean/SEAObservationExactCertificationWork.lean) | 8 | Execute fresh manual Schoof on that original curve, then certify arbitrary proposed candidates. Derive actual canonical trace membership and host mathematical-output agreement, carrying work plus retained retry-tree potential. | 3072 MiB after matching-source 2048 MiB memory exception |
+
+The manual distinct-key scan gives the same ordered mathematical result
+as Python's `dict.fromkeys` and C#'s `Distinct`. Its price is a conservative
+comparison-based route without a favorable hash/collision assumption.
+Host container/runtime implementations are outside this arithmetic proof.
+
+The new `computed_result` and `actual_retained` theorems generate the exact
+residue by manual Schoof; no supplied residue, successful transcript or
+soundness premise about the proposed fast candidates is used. Failed
+fresh retry work and retained tree potential are covered by the reused
+complete fresh-core theorem. This is a post-entry fresh-core composition:
+the caller pays the once-only entry, and the actual repeated native
+validation/fast-attempt/controller schedule still requires composition.
+
+Two older support modules lacked reusable source pins in the applicable
+receipts. They were freshly source-checked at 2048 MiB:
+`SEAControllerCertifiedObservations` (10 endpoints) and
+`SEAElkiesProductFactorCertificate` (4). Their 14 endpoints are included
+in the 73-name audit and are counted separately from the 48 new endpoints.
+All other prerequisites are pinned against the existing arithmetic and
+historical clean-build receipts; those are reused evidence, not a fresh
+combined rebuild. Combined registration remains R11.
+
+The final 73-name query passed at 3072 MiB after a matching-source
+2048 MiB memory exception. The receipt retains all cap evidence and
+distinguishes superseded draft hashes from the final sources. All six
+delegated hashes are unchanged; the published combined baseline remains
+8,691. No owned compiler remains live at this checkpoint.
+
 ## Source-checked membership component
 
 [SEAObservationMembershipWork.lean](../lean/SEAObservationMembershipWork.lean)
@@ -47,24 +95,23 @@ original-curve parent results. R9 substitutes original-input bounds.
 
 The charge model is the existing signed schoolbook arithmetic model;
 comparisons, normalization and terminal/list-control work are included.
-This component prices membership only. It does not yet price the
-successful certification branch's second normalization/deduplication pass.
+This component prices membership only. The new canonical/certification
+modules above now compose its complete second pass.
 
 ## Exact remaining R3 obligations
 
-1. **R3.1:** original controller entry, fresh Schoof parameters, and C#'s
-   repeated field/curve/auxiliary guards. Keep primality-predicate costs
-   separate from the pure prime-field mathematical domain.
+1. **Rest of R3.1:** compose the original entry with C#'s repeated
+   field/curve/auxiliary validation and explicitly account for the actual
+   primality-predicate fees. The original curve guard and fresh Schoof
+   domain are proved above. Keep the prime-field mathematical domain
+   explicit until the separately assigned caller/primality work supplies it.
 2. **R3.2:** actual paid Elkies/Atkin attempt schedule, catches, deferrals
    and accepted trace-set meaning, composing the closed parent interfaces.
-3. **Rest of R3.3:** stable first-occurrence deduplication, the second
-   normalization pass, corrected singleton, canonical returned membership
-   and complete certification cost. Retain arbitrary-collision bounds.
-4. **R3.4:** each reached collector prefix, exact cross-check cache,
+3. **R3.4:** each reached collector prefix, exact cross-check cache,
    ordinary flag, returned observations and accumulated/retained work.
    Verified mode calls Schoof exactly once per observation: reuse fallback
    output, or compute an independent fresh cross-check of fast output.
-5. **R3.5:** full collector theorem, exact-name source/axiom/dependency
+4. **R3.5:** full collector theorem, exact-name source/axiom/dependency
    receipt and round commit. Selected-prefix size/domain remain explicitly
    assigned to R8; interleaved resolution/first return remains R7.
 

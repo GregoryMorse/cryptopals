@@ -68,6 +68,15 @@ contains the complete package above, not one file, lemma or short compiler
 run. Work continuously on its ordered packets below; save intermediate
 progress without calling that a completed round. R3 is now the first unfinished round.
 
+R3.3's complete manual certification is source-closed in 59 component
+endpoints across six modules, with 14 older support endpoints rechecked
+separately and a passing 73-name standard-axiom audit. The original curve
+guard and fresh Schoof-core linkage also pass. Repeated native validation,
+the actual paid fast-attempt schedule and incremental collection remain
+open. This closes **one of the 45 packets**, leaving **44 unfinished
+packets within nine unfinished rounds**. See the
+[current R3 proof map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
+
 R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
 R1 is source-closed in [74 endpoints across 13 modules](SEA_ATKIN_CANDIDATES_WORK.md).
 R2 is source-closed in [155 endpoints across 38 modules](SEA_ATKIN_PARENT_WORK.md).
@@ -247,7 +256,7 @@ already certified eta norm, torsion-line geometry and guarded handoff.
 | --- | --- |
 | R3.1 — original entry and exact call domains | Model the actual controller guards and derive the nonsingular original curve over a prime field. Build the fresh Schoof input from each actual selected auxiliary. Preserve Python's direct residue call and C#'s repeated field/curve/auxiliary guards; keep any external primality-predicate fee explicit. Check host-flag conventions at the old/new interface. |
 | R3.2 — actual fast attempt schedule | Execute the closed Elkies parent, then Atkin only on the actual deferral/ordinary/boundary branch. Distinguish argument exception, arithmetic exception, optional deferral and accepted output, with the source catch policy. Transfer accepted original-curve trace sets and sum every reached parent price, including an unsuccessful paid fast prefix. |
-| R3.3 — actual certification | Prove short-circuit membership with Python's once-normalized residue and C#'s per-candidate normalization, stable first-occurrence deduplication, corrected singleton and exact canonical membership. Price all visited comparisons, the successful second normalization pass and worst-case finite deduplication work. Do not assume uniform hashing. |
+| R3.3 — source-closed certification | Proved short-circuit membership with Python's once-normalized residue and C#'s per-candidate normalization, stable first-occurrence deduplication, corrected singleton and exact canonical membership. All visited comparisons, the successful second normalization pass and worst-case finite deduplication work are priced without a hash-distribution assumption. See the linked R3 proof map/receipt. |
 | R3.4 — incremental collector | Compose the per-prime steps over any reached prefix. Show exactly one independent Schoof computation per verified observation: reuse a fallback residue or run the fresh cross-check. Derive the exact-residue cache, ordinary flag, observation moduli and retained actual trace. Carry all previous/retained work and give an incremental interface for R7's interleaved resolve calls. |
 | R3.5 — complete exit evidence | Bound all-outcome collection by original curve inputs and the actual selected prefix, not a supplied successful transcript. Audit all new sources/endpoints/axioms and dependency hashes, document the exact remaining R8 prefix premise and commit the complete package. |
 
@@ -329,7 +338,7 @@ bounds as functions of original field bit size, for both stopping policies.
 | Packet | Concrete work and required result |
 | --- | --- |
 | R9.1 — substitute actual prefix bounds | Replace every selected-list length and per-prime size in R7 by R8's original-field bounds, including failed fast branches and the last selected prime. |
-| R9.2 — degrees, precision and heights | Derive eta/kernel/quotient degrees, exact required series precision, raw integer coefficient heights and relation sizes for both coefficient-generation and Newton schedules. Retain late rejected roots/characteristic branches. |
+| R9.2 — degrees, precision and heights | Derive eta/kernel/quotient degrees, exact required series precision, raw integer coefficient heights and relation sizes for both coefficient-generation and Newton schedules. Retain late rejected roots/characteristic branches. Preserve the original signed a/b input heights: a field-bit-only specialization must explicitly establish bounded/canonical input coefficients, since the source computes the raw discriminant before reducing it. |
 | R9.3 — caches and unreduced integers | Bound all reciprocal/Frobenius/coordinate/controller cache extents, raw CRT products, representatives, scalar widths and table integers. Account for retained potential, copies and deterministic fallback from the original parameters. |
 | R9.4 — explicit finite budget | Substitute R9.1-3 into every public computation price. Eliminate observed-success sizes and intermediate callback-price premises; list any truly external runtime fee separately from mathematical arithmetic. Activate C2 only for a concrete missing bound. |
 | R9.5 — parameter gate closure | Source/axiom/hash audit, complete substitution proof map and isolated commit closing A6e.1 with explicit original-input finite bounds. |

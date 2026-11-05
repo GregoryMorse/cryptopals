@@ -19,9 +19,12 @@ after R7 or a concrete newly evidenced obligation.
 The plan now gives **45 concrete packets**, with dependencies, exact
 contracts and final evidence checks across the nine rounds. Continue all
 packets of a round without waiting for another instruction per file.
-R3 is in progress: its host-specific short-circuit membership component
-passes 11 exact-name source/standard-axiom endpoints at 2048 MiB; full
-certification and collection remain open. See
+R3 is in progress: **R3.3, complete manual certification, is source-closed**
+in 59 component endpoints across six modules, including 48 new endpoints.
+Fourteen older support endpoints were rechecked separately; the 73-name
+standard-axiom audit passes. Original curve guards and fresh manual
+Schoof-core linkage are proved too. Repeated native validation, the actual
+fast-attempt schedule and incremental collection remain open. See
 [the R3 work map](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 | Order | Round | Exact remaining exit |
