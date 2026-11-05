@@ -1,0 +1,12 @@
+import SEAElkiesSpecializeWork
+
+#print axioms Cryptopals.SEAElkiesSpecializeWork.complete_cost
+#print axioms Cryptopals.SEAElkiesSpecializeWork.accepted_result
+#print axioms Cryptopals.SEAElkiesSpecializeWork.rejected_prefix
+#print axioms Cryptopals.SEAElkiesSpecializeWork.returned_details
+#print axioms Cryptopals.SEAElkiesSpecializeWork.returned_values
+#print axioms Cryptopals.SEAElkiesSpecializeWork.returned_length
+#print axioms Cryptopals.SEAElkiesSpecializeWork.returned_canonical
+#print axioms Cryptopals.SEAElkiesSpecializeWork.returned_bits
+#print axioms Cryptopals.SEAElkiesSpecializeWork.field_value
+#print axioms Cryptopals.SEAElkiesSpecializeWork.host_agreement

@@ -1,0 +1,12 @@
+import SEAElkiesSpecializationMeaning
+
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.coefficient_getD
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.cast_getD
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.row_polynomial
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.row_evaluation
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.expected_polynomial
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.specialize_getD
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.top_integer_coefficient
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.expected_degree_monic
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.returned_polynomial
+#print axioms Cryptopals.SEAElkiesSpecializationMeaning.returned_degree_monic

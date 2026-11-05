@@ -1,0 +1,8 @@
+import SEAElkiesRelationInput
+
+#print axioms Cryptopals.SEAElkiesRelationInput.prime_gap
+#print axioms Cryptopals.SEAElkiesRelationInput.newton_coprime
+#print axioms Cryptopals.SEAElkiesRelationInput.input_valid
+#print axioms Cryptopals.SEAElkiesRelationInput.ready_fields
+#print axioms Cryptopals.SEAElkiesRelationInput.entry_returns
+#print axioms Cryptopals.SEAElkiesRelationInput.admissible

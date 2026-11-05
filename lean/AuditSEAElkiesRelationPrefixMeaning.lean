@@ -1,0 +1,11 @@
+import SEAElkiesRelationPrefixMeaning
+
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_domain
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_j
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_special_j
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_fiber
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_shape
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_degree_monic
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.returned_canonical
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.host_order_field_agreement
+#print axioms Cryptopals.SEAElkiesRelationPrefixMeaning.host_order_array_agreement

@@ -1,5 +1,27 @@
 # Remaining pure mathematics
 
+## Parent relation and specialization source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.2a–b is source-closed in 85 endpoints
+across ten modules**. Both actual manual coefficient routes and Newton
+orders return the integral eta norm's field specialization. The computed
+array is canonical, monic of exact degree `ell+1`, and literally agrees
+across both hosts, coefficient routes and Newton orders. The complete
+prefix cost starts from original curve inputs and includes every guard,
+deferral, repeated generator validation, raw Horner operand and array copy.
+All sources have zero diagnostics; exact-name audits use standard axioms
+only, with Lean 4.35.0-rc3. Memory: 79 source endpoints at 2048 MiB; 6 source endpoints at 3072 MiB;
+70 exact-name queries at 2048 MiB; 15 exact-name queries at 3072 MiB. See the
+[proof map](SEA_ELKIES_RELATION_SPECIALIZATION_WORK.md) and
+[source receipt](benchmarks/sea-elkies-relation-specialization-source-checkpoint.json).
+
+**Next mathematics: 3e.2c, fixed-root polynomial power/gcd; then 3e.2d,
+complete root extraction.** Five coarse mathematical gates remain. This
+does not close the complete parent Elkies attempt or SEA. Combined
+registration/publication remains pending; the published baseline is 8,691
+endpoints. Older dated entries below are historical checkpoints. Protocol
+and recovery implementations are unchanged.
+
 Checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Existing M01–M16 and A1–A5
 claims remain closed for their stated domains. This queue contains
@@ -13,7 +35,7 @@ domain, ellipticity and nonzero curve coefficients, with complete
 original-input costs. See the
 [prelude proof map](SEA_ELKIES_PARENT_PRELUDE_WORK.md).
 
-**Next mathematical subgate is 3e.2, relation and root selection.** The
+**Current mathematical subgate is 3e.2c, fixed-root power/gcd.** The
 separate combined publication **3d.4c** remains pending: registration is
 committed in `c81d6fca`, but the 9,062-endpoint combined freshness/axiom run
 has not passed. Repeated dependency scanning was deferred at a verified
@@ -39,7 +61,10 @@ combined publication remain distinct evidence levels.
 | Subgate | Status and concrete exit |
 | --- | --- |
 | 3e.1 | Source-closed in 41 endpoints at 2 GiB: once-only auxiliary/curve/boundary guards, actual manual discriminant inverse, raw j arithmetic and both special-j comparisons. Derive the downstream elliptic/nonzero-coefficient domain. |
-| 3e.2 | Next mathematics: compose both relation routes, specialization and fixed-root power/gcd; price linear and bounded quadratic extraction, both signs, each inverse of two, deduplication/sorting and every failed branch from original inputs. |
+| 3e.2a | Source-closed: actual integer/field relation generation, both Newton orders, derived prime/denominator domain, original-input budget, exact norm cells and complete output bounds. |
+| 3e.2b | Source-closed: all raw Horner rows, public guards, array growth/copying, complete original-curve prefix, universal norm fiber, exact monic degree and literal host/route/order array agreement. Together 2a–b have 85 source/axiom-checked endpoints; combined publication remains pending. |
+| 3e.2c | Next mathematics: fixed-root polynomial power, subtraction/addition and complete gcd, using the derived monic degree and coefficient bounds. |
+| 3e.2d | Complete linear/quadratic extraction, bounded manual square root, both signs, separate inverse-of-two executions, deduplication/sorting and every unsupported-degree, failure and exhaustion branch. |
 | 3e.3 | Compose each actual regular proposal, constructed kernel, separate Vélu tuple comparison, checked eigenvalue and final inverse/trace. Price rejected candidates and derive returned actual-trace meaning. |
 | 3e.4 | Compose the complete root loop and exceptions/deferrals. Derive an all-outcome original-parameter budget and returned-trace theorem; publish combined freshness/axiom evidence. Only this closes coarse gate 1. |
 

@@ -1,0 +1,12 @@
+import SEAElkiesSpecializeRowsWork
+
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.collect_values
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.collect_length
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.collect_cost
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.finish_cost
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.complete_cost
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.values_exact
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.output_length
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.collect_canonical
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.output_canonical
+#print axioms Cryptopals.SEAElkiesSpecializeRowsWork.output_bits

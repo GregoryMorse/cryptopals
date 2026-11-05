@@ -1,0 +1,8 @@
+import SEAElkiesRelationPrefixWork
+
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.reached_domain
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.complete_cost
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.argument_failure_prefix
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.ordinary_deferral_prefix
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.ready_returns
+#print axioms Cryptopals.SEAElkiesRelationPrefixWork.returned_inputs

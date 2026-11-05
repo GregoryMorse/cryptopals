@@ -1,0 +1,6 @@
+import SEAElkiesSpecializeHeader
+
+#print axioms Cryptopals.SEAElkiesSpecializeHeader.accepted_iff
+#print axioms Cryptopals.SEAElkiesSpecializeHeader.small_prefix
+#print axioms Cryptopals.SEAElkiesSpecializeHeader.complete_cost
+#print axioms Cryptopals.SEAElkiesSpecializeHeader.generated_accepted

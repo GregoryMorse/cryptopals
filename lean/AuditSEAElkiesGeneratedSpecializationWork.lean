@@ -1,0 +1,9 @@
+import SEAElkiesGeneratedSpecializationWork
+
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.generated_metadata_bound
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.generated_header_accepted
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.generated_specializer_returns
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.compute_returns
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.complete_cost
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.returned_exact
+#print axioms Cryptopals.SEAElkiesGeneratedSpecializationWork.returned_bounds

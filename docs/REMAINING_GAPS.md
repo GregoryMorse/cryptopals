@@ -1,5 +1,27 @@
 # Remaining work, in challenge order
 
+## Parent relation and specialization source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.3e.2a–b is source-closed in 85 endpoints
+across ten modules**. Both actual manual coefficient routes and Newton
+orders return the integral eta norm's field specialization. The computed
+array is canonical, monic of exact degree `ell+1`, and literally agrees
+across both hosts, coefficient routes and Newton orders. The complete
+prefix cost starts from original curve inputs and includes every guard,
+deferral, repeated generator validation, raw Horner operand and array copy.
+All sources have zero diagnostics; exact-name audits use standard axioms
+only, with Lean 4.35.0-rc3. Memory: 79 source endpoints at 2048 MiB; 6 source endpoints at 3072 MiB;
+70 exact-name queries at 2048 MiB; 15 exact-name queries at 3072 MiB. See the
+[proof map](SEA_ELKIES_RELATION_SPECIALIZATION_WORK.md) and
+[source receipt](benchmarks/sea-elkies-relation-specialization-source-checkpoint.json).
+
+**Next mathematics: 3e.2c, fixed-root polynomial power/gcd; then 3e.2d,
+complete root extraction.** Five coarse mathematical gates remain. This
+does not close the complete parent Elkies attempt or SEA. Combined
+registration/publication remains pending; the published baseline is 8,691
+endpoints. Older dated entries below are historical checkpoints. Protocol
+and recovery implementations are unchanged.
+
 ## Parent Elkies prelude source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.3e.1 is source-closed in 41 endpoints
