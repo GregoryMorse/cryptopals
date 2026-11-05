@@ -54,8 +54,8 @@ stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 | --- | --- | --- | --- |
 | Source-closed | R2 | Actual Atkin parent: all-outcome cost, accepted trace retention and literal host output agreement, with a source/axiom receipt | A6d.2e.4f and complete A6d.2e.4 |
 | Source-closed | R3 | Original entry and actual observation collector: bounded field-test fee, every attempted fast/exact call, returned observations and complete cost | First controller package |
-| Next | R4 | Actual balanced partition, singleton CRT and both complete signed combination lists, with complete cost | CRT/combinations package |
-| Queued | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
+| Source-closed | R4 | Actual balanced partition, singleton CRT and both complete signed combination lists, with complete cost | CRT/combinations package |
+| Next | R5 | Actual bounded point scan, group prechecks and constructed matching tables, with complete cost | Point/table package |
 | Queued | R6 | Actual buckets, all signed matches and full/aborted scans, with complete cost | Matching package |
 | Queued | R7 | Actual refinement/first-return schedule, exact completion, full controller cost and cardinality | Complete A6d.2e.5 |
 | Queued | R8 | Actual tested/selected auxiliary primes and both stopping prefixes bounded by original field size | Prime part of A6e.1 |
@@ -65,10 +65,21 @@ stay in the delegation section of `MATHEMATICAL_GAPS.md`.
 
 R3 is source-closed in **231 exact-name endpoints across 28 modules**,
 including 217 component endpoints and 14 older support endpoints. There
-are **eight unfinished rounds, R4-R11**. A round
+are **seven unfinished rounds, R5-R11**. A round
 contains the complete package above, not one file, lemma or short compiler
 run. Work continuously on its ordered packets below; save intermediate
-progress without calling that a completed round. R4 is now the first unfinished round.
+progress without calling that a completed round. R5 is now the first unfinished round.
+
+R4 is source-closed in **95 exact-name endpoints across ten modules**:
+singleton/update, manual stable ordering, actual greedy partition, exact
+canonical Cartesian solution sets, both complete signed lists and their
+original-input preparation price. All sources and the full standard-axiom
+query pass at 2048 MiB, with 1,132 unchanged prerequisite pins.
+The isolated native check passes 147 updates, 58 group cases and 48 full
+controller cases per host, including both ordering routes. The five R4
+packets are closed; 35 unfinished packets remain. Full controller cost,
+parameters, asymptotics and combined publication remain R5-R11. See
+[SEA_CRT_PREPARATION_WORK.md](SEA_CRT_PREPARATION_WORK.md).
 
 R3.2's actual fast-attempt schedule, complete work and accepted original
 trace/signed candidate meaning are source-closed in 19 endpoints. R3.3's
@@ -88,15 +99,16 @@ witness scheduling, the C# unconditional two-remainder fee, once-only
 original entry and the entry/collector composition. All eight new sources
 have zero diagnostics; 72 arithmetic cases per host pass. The fresh full
 231-name standard-axiom query and 2,285 prerequisite pins pass. This closes
-**all five R3 packets**, leaving **40 unfinished packets within eight
-unfinished rounds**. See the
+**all five R3 packets**. R4 now closes its five packets too, leaving
+**35 unfinished packets within seven unfinished rounds**. See the
 [current R3 proof map and receipt](SEA_OBSERVATION_COLLECTION_WORK.md).
 
 R0 is source-closed in [91 endpoints across 20 modules](SEA_ATKIN_EQUAL_DEGREE_WORK.md).
 R1 is source-closed in [74 endpoints across 13 modules](SEA_ATKIN_CANDIDATES_WORK.md).
 R2 is source-closed in [155 endpoints across 38 modules](SEA_ATKIN_PARENT_WORK.md).
 R3 is source-closed in [231 exact-name endpoints across 28 modules](SEA_OBSERVATION_COLLECTION_WORK.md).
-There are **eight remaining planned rounds**, R4-R11, with two limited contingencies
+R4 is source-closed in [95 endpoints across ten modules](SEA_CRT_PREPARATION_WORK.md).
+There are **seven remaining planned rounds**, R5-R11, with two limited contingencies
 described below. Execute the first unfinished round in order. Read-only
 preparation for later rounds is useful while a confirmed live build runs;
 it must not replace the current exit. No extra permission is needed to
@@ -108,7 +120,7 @@ continue authorized local pure mathematics.
 | R1 | Complete signed Atkin candidate traversal and exact membership | A6d.2e.4e | R0, closed matrix/divisor work | Source-closed: 74 endpoints, 13 modules |
 | R2 | Complete Atkin parent from original curve inputs | A6d.2e.4f | R1, existing relation/root/domain proofs | Source-closed: 155 endpoints, 38 modules |
 | R3 | Complete observation collection and mathematical controller entry | A6d.2e.5, first part | R2 and closed Elkies/Schoof returns | Source-closed; original estimate was 2–4 hours |
-| R4 | Balanced CRT partitions and full candidate-combination construction | A6d.2e.5, CRT part | R3 | 2–4 hours |
+| R4 | Balanced CRT partitions and full candidate-combination construction | A6d.2e.5, CRT part | R3 | Source-closed; original estimate was 2–4 hours |
 | R5 | Actual point generation, group prechecks and table construction | A6d.2e.5, group/table part | R4, existing group correctness | 3–5 hours |
 | R6 | Complete signed matching, collision buckets and bounded scans | A6d.2e.5, matching part | R5 | 3–5 hours |
 | R7 | Ambiguity refinement, exact fallback and whole-controller cost | A6d.2e.5, final composition | R6, existing exact completion | 3–5 hours |
@@ -136,7 +148,7 @@ part of these allocations.
 
 Reconciled against the current-gaps table and delegation boundary in
 `MATHEMATICAL_GAPS.md`, the coefficient/counter cost maps, and the paper
-register. The remaining local proof work is **R4-R10**, followed by the
+register. The remaining local proof work is **R5-R10**, followed by the
 **R11 combined evidence gate**. This is a scope inventory, not a claim
 that every mixed parent challenge is closed.
 
@@ -144,7 +156,7 @@ that every mixed parent challenge is closed.
 | --- | --- |
 | General CRT, complete signs, finite selection/search, lattice reduction, factorization, packed linear algebra, affine solver, roots/coordinates and historical integer arithmetic | Reuse closed M01-M16 and A1-A5 contracts. A concrete missing mathematical premise discovered while composing them becomes a named task in the affected round; do not restart a general audit. |
 | Classical Schoof, eta construction, Elkies parent, Atkin matrix/order/factor-degree/complete candidate/parent mathematics | Reuse their exact-source receipts. R3-R9 compose their domains and full costs into the actual controller; R10 derives the supported complexity claims. |
-| Actual SEA collector, CRT lists, points/tables, matching and fallback | R3's original entry/collector is source-closed; continue R4-R7 in source execution order. Both host arithmetic schedules, coefficient routes, trace signs and fast-path failures are included. |
+| Actual SEA collector, CRT lists, points/tables, matching and fallback | R3's entry/collector and R4's complete CRT/signed preparation are source-closed; continue R5-R7 in source execution order. Both host arithmetic schedules, coefficient routes, trace signs and fast-path failures are included. |
 | Original-input size and complexity of both order algorithms | R8-R10, including actual auxiliary selection, rejected candidates, final overshoot and every height/cache/degree substitution. |
 | Wang/Naito and the other covered research mathematics | Preserve the existing stated scope and proofs; R10 reconciles paper-by-paper required subsets and errata against exact final theorem contracts. Any uncovered **pure mathematical** obligation must be entered explicitly, with its premise and affected round, before claiming the register reconciled. |
 | RC4 distribution, oracle/protocol laws, recovery implementations, historical runtime behavior and whole-challenge probability composition | Remain in the delegated parent ledger. The accepted conditional RC4 result stays conditional. This workstream neither reopens it nor silently counts it as an unconditional theorem. |
@@ -156,8 +168,8 @@ Execute all packets of the current round without waiting for another
 instruction after each file. Save a source-checked packet when it is
 substantial; continue to the round's final exit. A packet is a recovery
 checkpoint, not a new numbered round. The tables below preserve the original
-**45 ordered packets across R3-R11**: five R3 packets are closed and
-**40 remain across eight rounds**. Their effort was included in the
+**45 ordered packets across R3-R11**: ten R3/R4 packets are closed and
+**35 remain across seven rounds**. Their effort was included in the
 original 24-45-hour forecast, rather than additional work. Build waits may be used
 for independent documentation or the next packet's source inspection,
 with one owned Lean compiler and no edits to the compiling source.
@@ -171,6 +183,31 @@ forecast when actual packet work supplies evidence; retain the original
 estimate alongside the revision. If a packet is unexpectedly difficult,
 record the exact outstanding theorem and next proof step instead of
 replacing its gate with a weaker claim.
+
+### Concrete final artifacts for each remaining round
+
+Execute the packets within a row continuously. The receipt names below
+are the intended final artifacts; R4's receipt now passes, while R5-R11
+remain pending. Each receipt must contain the source/domain,
+complete theorem-name inventory, axiom result, prerequisite hashes and
+isolated native checks required by its exit. R11 supersedes the component
+receipts with the fresh combined evidence.
+
+| Round | Ordered work to finish before advancing | Final receipt / handoff artifact |
+| --- | --- | --- |
+| R4 | Singleton update → actual stable order and greedy partition → every Cartesian residue and both signed lists → original-input/all-prefix price → exact-source audit | `benchmarks/sea-crt-preparation-source-checkpoint.json`; `SEA_CRT_PREPARATION_WORK.md` |
+| R5 | Bounded coordinate/root scan → actual group prechecks → constructed tables and duplicate insertions → complete preparation price → audit | `benchmarks/sea-point-table-source-checkpoint.json`; point/table proof map |
+| R6 | Actual collision buckets → both signed match classes → complete and aborted scans → output/copy price → audit | `benchmarks/sea-matching-source-checkpoint.json`; matching proof map |
+| R7 | Interleaved resolve calls → ambiguity refinement → exact completion → original-input total/cardinality theorem → audit and measured reforecast | `benchmarks/sea-controller-source-checkpoint.json`; complete controller map |
+| R8 | Manual tested-candidate primality → next-prime traversal → both stopping prefixes → strict domains and whole selector price → audit | `benchmarks/curve-auxiliary-parameters-source-checkpoint.json`; selector map |
+| R9 | Actual prefix substitution → degrees/precision/heights → caches/raw integers → explicit original-input finite budget → audit | `benchmarks/curve-counter-parameters-source-checkpoint.json`; parameter map |
+| R10 | Declared implemented arithmetic model → classical bound → actual controller/conditional faster claims → paper/errata reconciliation → audit | `benchmarks/curve-counter-asymptotics-source-checkpoint.json`; `RESEARCH_PAPERS.md` |
+| R11 | Register accumulated modules → unique static inventory → fresh combined build/axiom audit → release checks → consistent final handoff | Fresh mathematical combined audit plus current gap/research/reliability ledgers |
+
+This is the finish sequence for **all currently identified remaining local
+mathematics**, reconciled with the scope inventory above. Closed
+M01-M16/A1-A5 work is reused; delegated protocol, recovery and distribution
+work is neither an extra hidden local round nor counted as completed.
 
 ## Minimal context packets for each round
 
@@ -198,7 +235,7 @@ This section is the dispatch contract for the aggressive push. It does not
 create another planning phase. Finish the first unfinished packet, continue
 the other packets of that round, and close the round's full mathematical
 exit. A saved packet does not require a new user instruction. There are
-**eight unfinished rounds**, not 40 additional rounds. The packet tables
+**seven unfinished rounds**, not 35 additional rounds. The packet tables
 below remain the detailed ordered task list.
 
 At each launch read this board, the current round's proof map and receipt,
@@ -211,8 +248,8 @@ final evidence gate together in the same round.
 | Execution order | Remaining packet sequence | Start from | Deliver before advancing |
 | --- | --- | --- | --- |
 | R3, source-closed | All R3.1–R3.5 pass. Reuse their final receipt. | `SEAObservationEntryWork`, `SEAObservationEntryCollection` and the complete fast/certification/collector packages | Once-only bounded field-predicate/guard cost, generated collection and exact cache/witness/count meaning pass. Prime-field validity and the raw byte-provider length contract remain explicit; entropy laws stay delegated. |
-| R4, next | R4.1 singleton CRT → R4.2 partition → R4.3 lists → R4.4 cost → R4.5 evidence | `_combine`, `_single_and_atkin`, `_combinations`, sorting/partition prefix of `_two_list_matches`; existing singleton/partition/composite-inverse/list interfaces | Actual returned groups and both ordered lists, complete CRT/sign meaning and all arithmetic/copy cost. Include sorting comparisons and tie order; derive inverses from distinct selected primes. |
-| R5 | R5.1 point scan → R5.2 prechecks → R5.3 tables → R5.4 cost → R5.5 evidence | Bounded coordinate loop in `count_points_sea`, `_two_list_matches` scalar/group preparation; existing square-root, affine and scalar proofs | Actual bounded points and reached group/table entries, every exceptional/rejected branch and complete construction cost. No point-existence or cheap group-operation premise. |
+| R4, source-closed | All R4.1-R4.5 pass. Reuse the 95-name receipt. | Ten `SEACrt*` modules in the CRT proof map | Computed singleton state, actual stable order/greedy groups, exact canonical solution sets and signed source lists, full preparation/rejection price. Selector domain remains explicit until R8. |
+| R5, next | R5.1 point scan → R5.2 prechecks → R5.3 tables → R5.4 cost → R5.5 evidence | Bounded coordinate loop in `count_points_sea`, `_two_list_matches` scalar/group preparation; existing square-root, affine and scalar proofs | Actual bounded points and reached group/table entries, every exceptional/rejected branch and complete construction cost. No point-existence or cheap group-operation premise. |
 | R6 | R6.1 buckets → R6.2 signs → R6.3 scans → R6.4 cost → R6.5 evidence | Actual bucket insertion/lookup, right representatives and budget checks in `_two_list_matches` | Every colliding entry and both signed classes survive a completed scan. Aborted scans return no completeness certificate; all visited work is paid. |
 | R7 | R7.1 resolve → R7.2 refinement → R7.3 exact completion → R7.4 full theorem → R7.5 evidence/reforecast | `count_points_sea.resolve`, `finish`, the observation loop, pending sort and final certification; matching C# control | Full first-return/fallback schedule, exact actual cardinality, termination and total controller arithmetic price. Prove unchecked fast-call domains or account for their actual errors; accepted-return soundness alone does not prove total completion. |
 | R8 | R8.1 primality loop → R8.2 traversal → R8.3 prefixes → R8.4 domains/cost → R8.5 evidence | `schoof_primes.py` / `SchoofPrimes.cs`, both source stopping policies and existing auxiliary-prefix proofs | Actual tested/rejected/emitted prime schedule and product coverage bounded in original input size, including characteristic skips and last overshoot. No supplied ideal prime stream. |
@@ -232,18 +269,22 @@ The original R3–R11 forecast was **24–45 focused agent-hours plus build
 waits**. Retain it as the original estimate, not a measured remaining-time
 promise: the number of source wrappers and cold geometry imports already
 made earlier short allocations optimistic. The defensible current count
-is eight unfinished round exits with the exact packet states on this board.
+is seven unfinished round exits with the exact packet states on this board.
 Record elapsed proof work and build waits separately at each exit, then
 update the remaining range from that evidence. Do not infer a completion
 percentage from theorem counts or from closing five of 45 unequal packets.
 R7 remains the mandatory full reforecast point.
 
-The remaining R4-R11 allocations in the original table sum to **22-41
+The remaining R5-R11 allocations in the original table sum to **20-37
 focused agent-hours plus build waits**. This is the unmeasured original
-allocation for that subset, not a revised promise. R3's complete source
-gate is now closed; do not reopen its fee primitives while composing R4.
+allocation for that subset, not a revised promise. R3/R4 are source-closed;
+do not reopen their fee primitives while composing R5. R4's final passing
+component checks total 825.313 compiler-seconds, plus 48.553 seconds for
+the fresh query. These are final-check wall durations from the serial
+compiler receipts, not total proof-development time: failed repairs and
+earlier attempts are not included, and no new calendar estimate is inferred.
 
-R4–R6 primarily compose existing finite algebra, group and search results;
+R5–R6 primarily compose existing finite algebra, group and search results;
 R8's quantitative prime bounds and R9's raw heights have the greatest
 mathematical uncertainty. R10 may prove only the supported asymptotic with
 explicit hypotheses; it must not manufacture an unconditional fast-path
@@ -361,6 +402,10 @@ derives them from the source selector; R9 removes those parameters from
 the final original-field-size budget.
 
 ## R4 — balanced CRT and candidate construction
+
+**Source-closed:** [95 endpoints, ten modules and the complete receipt](SEA_CRT_PREPARATION_WORK.md).
+All five packets below pass. R5 is next; these contracts remain here so
+later composition reuses the exact completed scope.
 
 | Packet | Concrete work and required result |
 | --- | --- |

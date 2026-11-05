@@ -1,24 +1,21 @@
 # Remaining curve-counter cost mathematics
 
-## Complete entry/collector source checkpoint - 2026-11-05
+## Complete CRT preparation source checkpoint - 2026-11-05
 
-**R3 is source-closed**: the once-only original entry and actual collector
-pass a fresh 231-name standard-axiom query across 28 modules. The final
-66 endpoints price manual decoding, every bounded draw/exhaustion, shared
-split, fixed/sampled witnesses and the C# unconditional two-remainder
-normalization. Generated observations, exact-cache coverage, ordinary
-witness, verified call counts and full/reached-prefix costs compose with
-that entry. Source checks and 2,285 prerequisite pins pass; 72 arithmetic
-cases per native host pass. See [the proof map](SEA_OBSERVATION_COLLECTION_WORK.md)
-and [round receipt](benchmarks/sea-observation-round-source-checkpoint.json).
+**R4 is source-closed:** 95 exact-name endpoints across ten modules pass
+at 2048 MiB with zero source diagnostics, a fresh standard-axiom query and
+1,132 unchanged prerequisite pins. Actual singleton state, manual stable
+ordering, greedy partition, exact Cartesian solution sets, complete signed
+lists and original-input preparation/rejection costs compose. See the
+[proof map](SEA_CRT_PREPARATION_WORK.md) and
+[receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
 
-**Next: R4, actual singleton/balanced CRT and complete signed lists.** Follow
-the [eight remaining rounds R4-R11](PURE_MATH_ROUNDS.md), with 40 packets.
-Three coarse
-mathematical source gates plus combined publication remain. The published
-combined baseline stays 8,691; complete SEA/whole-challenge closure is
-still pending. Older checkpoint notices below are historical. Delegated
-protocol/distribution sources were preserved.
+**Next: R5, bounded points, group prechecks and actual tables.** Follow
+the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with 35 packets.
+Three coarse source gates plus fresh combined publication remain; the
+published combined baseline stays 8,691. The isolated CRT/order/controller
+check passes 147/58/48 cases per host. Complete SEA/whole-challenge closure
+is pending. Older notices are historical; delegated sources are preserved.
 
 This is the next pure-mathematics work after
 [complete division-polynomial memo preparation](SCHOOF_WEIGHTED_DIVISION_WORK.md).

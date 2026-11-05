@@ -1,30 +1,28 @@
 # Mathematics-first work queue
 
-**R3 is source-closed:** the complete original entry and actual observation
-collector pass a fresh **231-name standard-axiom audit across 28 modules**
-(217 component endpoints plus 14 older support endpoints). The final
-66 endpoints include complete manual field-test work, bounded-sampler
-exhaustion, the C# unconditional two-remainder fee and once-only entry/
-collector composition. All eight new sources have zero diagnostics;
-2,285 prerequisite pins match and 72 native arithmetic cases per host pass.
-See [the proof map](SEA_OBSERVATION_COLLECTION_WORK.md) and
-[round receipt](benchmarks/sea-observation-round-source-checkpoint.json).
+**R0-R4 are source-closed. Next is R5.** The complete CRT preparation
+passes in **95 exact-name endpoints across ten modules**, all at 2048 MiB,
+with zero source diagnostics, a fresh standard-axiom audit and 1,132
+unchanged prerequisite pins. Computed singleton state, stable manual sort,
+actual greedy partition, exact canonical solution sets, both signed lists,
+composite inverse domains and original-input preparation prices are proved.
+See the [CRT proof map](SEA_CRT_PREPARATION_WORK.md) and
+[receipt](benchmarks/sea-crt-preparation-source-checkpoint.json).
 
-**Next: R4, singleton/balanced CRT and complete signed combinations.** Follow
-the [eight remaining rounds R4-R11](PURE_MATH_ROUNDS.md), with 40 packets.
-Three coarse
-mathematical source gates plus combined publication remain. The published
-combined baseline stays 8,691; complete SEA/whole-challenge closure is
-still pending. Older checkpoint notices below are historical. Delegated
-protocol/distribution sources were preserved.
+Follow the [seven remaining rounds R5-R11](PURE_MATH_ROUNDS.md), with
+35 unfinished packets. Every currently identified local mathematical gap
+has an ordered packet, theorem contract, dependency and final evidence
+artifact there. Three coarse source gates plus combined publication remain.
+The combined baseline stays 8,691; whole SEA/1-66 closure is pending.
+Older checkpoint notices below are historical. Delegated protocol,
+recovery and distribution sources were preserved.
 
-R0-R2 remain source-closed, including the complete Atkin parent in
-155 endpoints across 38 modules. R3 reuses the passed fast/certification/
-collector components and their exact-source evidence. Three uncovered
-arithmetic prerequisites were freshly compiled, and the affected new
-dependents were rechecked after a rebuilt artifact changed. Prime-field
-validity, entropy/distribution laws, selector bounds and the later controller
-phases remain explicit; the new receipt does not close their parent gates.
+The isolated native check passes 147 CRT updates, 58 group cases and 48
+controller cases per host, including both ordering routes. R3's 231-name
+entry/collector receipt remains its own passed mathematical checkpoint.
+Actual selector/field domains and later controller phases keep their stated
+boundaries. Updated R4 native evidence supersedes affected R3 whole-file
+pins without rewriting the historical source receipts.
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05
 
@@ -787,7 +785,7 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3's original entry, certification and observation collector are source-closed. R4-R7 remain: singleton/balanced CRT, complete signed combinations, bounded points/group tables, all buckets/matches, ambiguity refinement and exact final completion. Price every rejected or abandoned prefix from original inputs. |
+| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3's entry/certification/collector and R4's complete CRT/signed preparation are source-closed. R5-R7 remain: bounded points/group tables, all buckets/matches, ambiguity refinement and exact final completion. Price every rejected or abandoned prefix from original inputs. |
 | 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
 | 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 

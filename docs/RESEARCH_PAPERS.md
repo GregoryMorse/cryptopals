@@ -1,5 +1,24 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
+## Current mathematical execution plan - 2026-11-05
+
+R0-R4 are source-closed. **R5 is next**; seven remaining rounds
+R5-R11 and 35 unfinished packets remain in the authoritative
+[detailed mathematics plan](PURE_MATH_ROUNDS.md). It assigns every
+currently identified local mathematical gap to an ordered packet, final
+theorem contract, dependency and evidence artifact. The current
+[CRT proof map](SEA_CRT_PREPARATION_WORK.md) distinguishes passing
+components and the complete 95-name R4 exit.
+
+R7 closes the full controller/cardinality/cost composition, R8-R9 discharge
+actual selector and size parameters, R10 reconciles every required paper
+subset and erratum against the final complexity theorems, and R11 performs
+fresh combined publication. The conditional RC4/distribution and delegated
+protocol/recovery obligations retain their separate stated boundaries.
+The published combined baseline remains 8,691 endpoints. The dated
+checkpoint notices below are historical; their old "next" labels do not
+override the live plan.
+
 ## Complete Atkin parent source checkpoint - 2026-11-05
 
 Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155

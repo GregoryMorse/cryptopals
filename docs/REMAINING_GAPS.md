@@ -1,5 +1,25 @@
 # Remaining work, in challenge order
 
+## Current mathematical queue - 2026-11-05
+
+R0-R4 are source-closed. **R5 is next.** Follow
+[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for the entire remaining local
+mathematical work: seven ordered rounds R5-R11, with 35 unfinished packets,
+explicit theorem contracts, dependencies and final evidence artifacts.
+CRT/signed preparation is closed; finish points/tables, matching and
+complete fallback;
+then actual selector/size bounds, supported asymptotics/paper reconciliation
+and fresh combined publication. See the
+[live CRT proof map](SEA_CRT_PREPARATION_WORK.md).
+
+R4 now passes in 95 audited endpoints across ten modules. That closes
+its complete round, while whole SEA and the 1-66 objective remain open.
+The combined baseline remains 8,691 endpoints. Delegated protocol/recovery/distribution work is
+preserved and remains outside this mathematics-only execution sequence.
+All dated checkpoint "next" notices below record history.
+
+## Historical R2 checkpoint
+
 Complete Atkin parent **R2 / A6d.2e.4f is source-closed**: 155
 exact-name standard-axiom endpoints across 38 modules. Original-input
 all-outcome cost, executed whole-fiber unit/norm domain, original-curve

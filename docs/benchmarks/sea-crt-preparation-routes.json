@@ -1,0 +1,2859 @@
+{
+  "recordedAtUtc": "2026-11-05T19:10:11.926362+00:00",
+  "passed": true,
+  "scope": "Actual manual CRT, stable manual/reference ordering and both full mathematical controller routes; isolated C# sources exclude challenge solutions/global runner.",
+  "sourceSha256": {
+    "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
+    "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/Schoof.cs": "c7b1c464a2104c3cb7bf2adc6a8ceaf622165f405615b615a2c7c018449d3a81",
+    "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
+    "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
+    "CSharp/Set8/SeaElkies.cs": "2e5fecbc45d5f45657c3a83ebdc6d2a75add6c5bc6725428a6be8c48c187dffe",
+    "CSharp/Set8/SeaObservationOrdering.cs": "198bfe5c979ff1e1725bdf04e527def7e8f2dc225273a7975e319daf14707818",
+    "CSharp/Set8/SeaPointCount.cs": "fe9804b15039189b065268c5332ea7041425c0231929e8b03eb36534d98d55ac",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "CSharp/Set8/SeaRegular.cs": "a310e91cd2bd7cae67b5f3b3f5f2d3c1a23215e3e7243ec1aa7bbfe8f720ab72",
+    "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
+    "Python/__init__.py": "f19a60a1d045894f427165698a464e75c3e897671a0ae887c9d22bc19d2fad36",
+    "Python/Set8/__init__.py": "f330a714fb33e629ea2391b446f51c05b69f40885b8c830a716d4c425630dcd9",
+    "Python/Set5/__init__.py": "96271e687380edbcb5361d1effff9abb085023ad1a805fd1ef2e3dda11d62e3c",
+    "Python/reliability.py": "134ea1de9089aa4289ec14f8e9373f4123bf97c5723f6d5a141ca97742cb36f5",
+    "Python/entropy.py": "e710a08e8ff86ac3ed32c6255eb9d0c03ec70f4a3cddc13032539d7987e22329",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/elliptic_curve.py": "87b420393dd1fe50c94f9c21ad7ea46271b1a6171b24a5934118e0acd047e0ad",
+    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/schoof.py": "ae4f71c804cf38ce0fa23db2ce3fe0313caef9f1f5337cccae7622996743f601",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
+    "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
+    "Python/Set8/sea_regular.py": "5016835bdf0bcc76e2189af8d4dfa0f164fa15692f8a6e77aa3055d475118c45",
+    "Python/Set8/sea_elkies.py": "99cd1a30d852da466d3daf6300a11e1fa03b77258f2eac8e4b4857c736eca28f",
+    "Python/Set8/sea_ordering.py": "8327c03f40d3be6a9b1d549dae3955cc400fe3436c889befae44d18b7819df0f",
+    "Python/Set8/sea.py": "41ef92561dcc66988f785361c65176239e7a1702faadd27db45dadbb6cdba1ed"
+  },
+  "scriptSha256": "6453adf49eba89f870eb453a7f361f851ff920116a6e2166919e09e1c10e2ac5",
+  "stepCasesPerHost": 147,
+  "groupCasesPerHost": 58,
+  "controllerCasesPerHost": 48,
+  "pythonObservedOrderingCalls": {
+    "false": 8,
+    "true": 8
+  },
+  "native": {
+    "steps": [
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "2"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "2"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "2"
+      },
+      {
+        "status": "ok",
+        "trace": "1",
+        "modulus": "3"
+      },
+      {
+        "status": "ok",
+        "trace": "1",
+        "modulus": "3"
+      },
+      {
+        "status": "ok",
+        "trace": "1",
+        "modulus": "3"
+      },
+      {
+        "status": "ok",
+        "trace": "3",
+        "modulus": "5"
+      },
+      {
+        "status": "ok",
+        "trace": "3",
+        "modulus": "5"
+      },
+      {
+        "status": "ok",
+        "trace": "3",
+        "modulus": "5"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "7"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "7"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "7"
+      },
+      {
+        "status": "ok",
+        "trace": "9",
+        "modulus": "11"
+      },
+      {
+        "status": "ok",
+        "trace": "9",
+        "modulus": "11"
+      },
+      {
+        "status": "ok",
+        "trace": "9",
+        "modulus": "11"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "1",
+        "modulus": "6"
+      },
+      {
+        "status": "ok",
+        "trace": "4",
+        "modulus": "6"
+      },
+      {
+        "status": "ok",
+        "trace": "4",
+        "modulus": "6"
+      },
+      {
+        "status": "ok",
+        "trace": "3",
+        "modulus": "10"
+      },
+      {
+        "status": "ok",
+        "trace": "8",
+        "modulus": "10"
+      },
+      {
+        "status": "ok",
+        "trace": "8",
+        "modulus": "10"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "14"
+      },
+      {
+        "status": "ok",
+        "trace": "12",
+        "modulus": "14"
+      },
+      {
+        "status": "ok",
+        "trace": "12",
+        "modulus": "14"
+      },
+      {
+        "status": "ok",
+        "trace": "9",
+        "modulus": "22"
+      },
+      {
+        "status": "ok",
+        "trace": "20",
+        "modulus": "22"
+      },
+      {
+        "status": "ok",
+        "trace": "20",
+        "modulus": "22"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "2",
+        "modulus": "6"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "6"
+      },
+      {
+        "status": "ok",
+        "trace": "2",
+        "modulus": "6"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "8",
+        "modulus": "15"
+      },
+      {
+        "status": "ok",
+        "trace": "3",
+        "modulus": "15"
+      },
+      {
+        "status": "ok",
+        "trace": "8",
+        "modulus": "15"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "21"
+      },
+      {
+        "status": "ok",
+        "trace": "12",
+        "modulus": "21"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "21"
+      },
+      {
+        "status": "ok",
+        "trace": "20",
+        "modulus": "33"
+      },
+      {
+        "status": "ok",
+        "trace": "9",
+        "modulus": "33"
+      },
+      {
+        "status": "ok",
+        "trace": "20",
+        "modulus": "33"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "23",
+        "modulus": "30"
+      },
+      {
+        "status": "ok",
+        "trace": "18",
+        "modulus": "30"
+      },
+      {
+        "status": "ok",
+        "trace": "8",
+        "modulus": "30"
+      },
+      {
+        "status": "ok",
+        "trace": "5",
+        "modulus": "42"
+      },
+      {
+        "status": "ok",
+        "trace": "12",
+        "modulus": "42"
+      },
+      {
+        "status": "ok",
+        "trace": "26",
+        "modulus": "42"
+      },
+      {
+        "status": "ok",
+        "trace": "53",
+        "modulus": "66"
+      },
+      {
+        "status": "ok",
+        "trace": "42",
+        "modulus": "66"
+      },
+      {
+        "status": "ok",
+        "trace": "20",
+        "modulus": "66"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "14",
+        "modulus": "30"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "30"
+      },
+      {
+        "status": "ok",
+        "trace": "2",
+        "modulus": "30"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "89",
+        "modulus": "105"
+      },
+      {
+        "status": "ok",
+        "trace": "75",
+        "modulus": "105"
+      },
+      {
+        "status": "ok",
+        "trace": "47",
+        "modulus": "105"
+      },
+      {
+        "status": "ok",
+        "trace": "119",
+        "modulus": "165"
+      },
+      {
+        "status": "ok",
+        "trace": "75",
+        "modulus": "165"
+      },
+      {
+        "status": "ok",
+        "trace": "152",
+        "modulus": "165"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "34",
+        "modulus": "70"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "70"
+      },
+      {
+        "status": "ok",
+        "trace": "2",
+        "modulus": "70"
+      },
+      {
+        "status": "ok",
+        "trace": "34",
+        "modulus": "105"
+      },
+      {
+        "status": "ok",
+        "trace": "70",
+        "modulus": "105"
+      },
+      {
+        "status": "ok",
+        "trace": "37",
+        "modulus": "105"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "174",
+        "modulus": "385"
+      },
+      {
+        "status": "ok",
+        "trace": "350",
+        "modulus": "385"
+      },
+      {
+        "status": "ok",
+        "trace": "317",
+        "modulus": "385"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "1393796574908163946345982392040522594123778",
+        "modulus": "2787593149816327892691964784081045188247558"
+      },
+      {
+        "status": "ok",
+        "trace": "0",
+        "modulus": "2787593149816327892691964784081045188247558"
+      },
+      {
+        "status": "ok",
+        "trace": "2",
+        "modulus": "2787593149816327892691964784081045188247558"
+      },
+      {
+        "status": "ok",
+        "trace": "2787593149816327892691964784081045188247557",
+        "modulus": "4181389724724491839037947176121567782371337"
+      },
+      {
+        "status": "ok",
+        "trace": "1393796574908163946345982392040522594123779",
+        "modulus": "4181389724724491839037947176121567782371337"
+      },
+      {
+        "status": "ok",
+        "trace": "2787593149816327892691964784081045188247560",
+        "modulus": "4181389724724491839037947176121567782371337"
+      },
+      {
+        "status": "ok",
+        "trace": "1393796574908163946345982392040522594123778",
+        "modulus": "6968982874540819731729911960202612970618895"
+      },
+      {
+        "status": "ok",
+        "trace": "2787593149816327892691964784081045188247558",
+        "modulus": "6968982874540819731729911960202612970618895"
+      },
+      {
+        "status": "ok",
+        "trace": "5575186299632655785383929568162090376495118",
+        "modulus": "6968982874540819731729911960202612970618895"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "abort"
+      },
+      {
+        "status": "ok",
+        "trace": "11150372599265311570767859136324180752990231",
+        "modulus": "15331762323989803409805806312445748535361569"
+      },
+      {
+        "status": "ok",
+        "trace": "6968982874540819731729911960202612970618895",
+        "modulus": "15331762323989803409805806312445748535361569"
+      },
+      {
+        "status": "ok",
+        "trace": "13937965749081639463459823920405225941237792",
+        "modulus": "15331762323989803409805806312445748535361569"
+      }
+    ],
+    "groups": [
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "13",
+          "modulus": "105",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "105",
+          "values": [
+            "13"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "105",
+          "values": [
+            "51",
+            "6",
+            "93",
+            "48",
+            "86",
+            "41",
+            "23",
+            "83"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "15",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "1",
+          "modulus": "3",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "abort"
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "abort"
+        },
+        "combinations": {
+          "status": "abort"
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "3",
+          "modulus": "25",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "900",
+          "values": [
+            "603",
+            "103",
+            "153",
+            "553"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "abort"
+        },
+        "combinations": {
+          "status": "abort"
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "abort"
+        },
+        "combinations": {
+          "status": "abort"
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1001",
+          "values": [
+            "812",
+            "812",
+            "812",
+            "84",
+            "84",
+            "84",
+            "994",
+            "994",
+            "994",
+            "350",
+            "350",
+            "350",
+            "623",
+            "623",
+            "623",
+            "532",
+            "532",
+            "532",
+            "889",
+            "889",
+            "889",
+            "161",
+            "161",
+            "161",
+            "70",
+            "70",
+            "70"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "5",
+          "remaining": [
+            "item-1",
+            "item-2",
+            "item-3",
+            "item-4"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "36465",
+          "values": [
+            "7700",
+            "5555",
+            "32010",
+            "29865",
+            "27590",
+            "25445",
+            "15435",
+            "13290",
+            "7700",
+            "5555",
+            "32010",
+            "29865",
+            "35750",
+            "33605",
+            "23595",
+            "21450",
+            "19175",
+            "17030",
+            "7020",
+            "4875",
+            "35750",
+            "33605",
+            "23595",
+            "21450",
+            "30140",
+            "27995",
+            "17985",
+            "15840",
+            "13565",
+            "11420",
+            "1410",
+            "35730",
+            "30140",
+            "27995",
+            "17985",
+            "15840",
+            "30140",
+            "27995",
+            "17985",
+            "15840",
+            "13565",
+            "11420",
+            "1410",
+            "35730",
+            "30140",
+            "27995",
+            "17985",
+            "15840"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "4",
+          "modulus": "11",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "11",
+          "values": [
+            "4"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0",
+          "item-2",
+          "item-3"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1785",
+          "values": [
+            "622",
+            "622",
+            "1336",
+            "1336",
+            "27",
+            "27",
+            "741",
+            "741",
+            "1217",
+            "1217",
+            "146",
+            "146",
+            "727",
+            "727",
+            "1441",
+            "1441",
+            "132",
+            "132",
+            "846",
+            "846",
+            "1322",
+            "1322",
+            "251",
+            "251"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "51",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "55",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "51",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-3",
+          "item-0",
+          "item-2",
+          "item-4",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "20",
+          "modulus": "85",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "19635",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "1",
+          "modulus": "7",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "77",
+          "values": [
+            "36",
+            "64",
+            "36",
+            "29"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-2",
+          "item-3",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "5",
+          "modulus": "11",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "17017",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-2",
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "5",
+          "remaining": [
+            "item-0",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "385",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2",
+          "item-3"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "1",
+          "modulus": "17",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "3927",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "7",
+          "values": []
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "221",
+          "values": [
+            "183",
+            "157",
+            "144",
+            "13",
+            "208",
+            "195",
+            "115",
+            "89",
+            "76",
+            "47",
+            "21",
+            "8"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-2",
+          "item-3",
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "7293",
+          "values": []
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "273",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "12155",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "6",
+          "modulus": "17",
+          "remaining": [
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "51",
+          "values": []
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-2",
+          "item-0",
+          "item-3",
+          "item-4"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3",
+            "item-4"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "36465",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0",
+          "item-2",
+          "item-3"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "16",
+          "modulus": "17",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "7735",
+          "values": []
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "2431",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "34",
+          "modulus": "39",
+          "remaining": [
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "195",
+          "values": []
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-2",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1547",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-3",
+          "item-2",
+          "item-4",
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "6",
+          "modulus": "39",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "36465",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-3",
+          "item-0",
+          "item-2",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "7",
+          "remaining": [
+            "item-0",
+            "item-2",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1155",
+          "values": [
+            "833",
+            "1064",
+            "140",
+            "602",
+            "308",
+            "539",
+            "770",
+            "77",
+            "448",
+            "679",
+            "910",
+            "217",
+            "1078",
+            "154",
+            "385",
+            "847",
+            "448",
+            "679",
+            "910",
+            "217",
+            "1078",
+            "154",
+            "385",
+            "847"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "4",
+          "modulus": "11",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "2431",
+          "values": [
+            "2072",
+            "2072",
+            "70",
+            "70",
+            "928",
+            "928"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-3",
+          "item-1",
+          "item-0",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "5",
+          "remaining": [
+            "item-0",
+            "item-2",
+            "item-3"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "2145",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "13",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "13",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "4",
+          "modulus": "11",
+          "remaining": [
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "55",
+          "values": [
+            "37",
+            "4",
+            "15",
+            "15"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "143",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "7",
+          "values": [
+            "0",
+            "5",
+            "4"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-2",
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "7",
+          "modulus": "11",
+          "remaining": [
+            "item-0",
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1001",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "273",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-3",
+          "item-0",
+          "item-2",
+          "item-4",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3",
+            "item-4"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "23205",
+          "values": []
+        }
+      },
+      {
+        "order": [
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "11",
+          "values": [
+            "8",
+            "8",
+            "5"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "2",
+          "modulus": "5",
+          "remaining": [
+            "item-0"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "35",
+          "values": [
+            "2",
+            "12",
+            "7"
+          ]
+        }
+      },
+      {
+        "order": [],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": []
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "1",
+          "values": [
+            "0"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-1",
+          "item-0"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "5",
+          "modulus": "7",
+          "remaining": [
+            "item-1"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "119",
+          "values": [
+            "117",
+            "12"
+          ]
+        }
+      },
+      {
+        "order": [
+          "item-0",
+          "item-1",
+          "item-2",
+          "item-3",
+          "item-4",
+          "item-5"
+        ],
+        "single": {
+          "status": "ok",
+          "trace": "0",
+          "modulus": "1",
+          "remaining": [
+            "item-0",
+            "item-1",
+            "item-2",
+            "item-3",
+            "item-4",
+            "item-5"
+          ]
+        },
+        "combinations": {
+          "status": "ok",
+          "modulus": "255255",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    ],
+    "controllers": [
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 5,
+        "a": 1,
+        "b": 1,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "9",
+        "trace": "-3",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof",
+          "schoof"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "6",
+        "trace": "2",
+        "methods": [
+          "schoof+schoof-checked",
+          "schoof+schoof-checked"
+        ],
+        "work": 0,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies",
+          "elkies",
+          "atkin"
+        ],
+        "work": 10,
+        "refinements": 0
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 13,
+        "a": -11,
+        "b": 16,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "18",
+        "trace": "-4",
+        "methods": [
+          "elkies+schoof-checked",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ],
+        "work": 7,
+        "refinements": 0
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ],
+        "work": 7,
+        "refinements": 0
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ],
+        "work": 7,
+        "refinements": 0
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies",
+          "schoof",
+          "atkin"
+        ],
+        "work": 7,
+        "refinements": 0
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 101,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "96",
+        "trace": "6",
+        "methods": [
+          "elkies+schoof-checked",
+          "schoof+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 1
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ],
+        "work": 9,
+        "refinements": 0
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ],
+        "work": 9,
+        "refinements": 0
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 2
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": false,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 2
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": false,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ],
+        "work": 9,
+        "refinements": 0
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": false,
+        "manualOrdering": true,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies",
+          "atkin",
+          "elkies",
+          "atkin"
+        ],
+        "work": 9,
+        "refinements": 0
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": false,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 2
+      },
+      {
+        "p": 1009,
+        "a": 2,
+        "b": 3,
+        "integerRelation": true,
+        "verified": true,
+        "manualOrdering": true,
+        "order": "1068",
+        "trace": "-58",
+        "methods": [
+          "elkies+schoof-checked",
+          "atkin+schoof",
+          "elkies+schoof-checked",
+          "atkin+schoof"
+        ],
+        "work": 0,
+        "refinements": 2
+      }
+    ]
+  }
+}
