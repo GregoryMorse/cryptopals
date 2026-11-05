@@ -1,0 +1,5 @@
+import SEAAtkinDivisorOrderBridge
+
+#print axioms Cryptopals.SEAAtkinDivisorOrderBridge.member_domain
+#print axioms Cryptopals.SEAAtkinDivisorOrderBridge.exact_projective_order
+#print axioms Cryptopals.SEAAtkinDivisorOrderBridge.complete_correctness

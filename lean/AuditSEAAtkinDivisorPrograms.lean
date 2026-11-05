@@ -1,0 +1,5 @@
+import SEAAtkinDivisorPrograms
+
+#print axioms Cryptopals.SEAAtkinDivisorPrograms.step_decrease
+#print axioms Cryptopals.SEAAtkinDivisorPrograms.zero_exact
+#print axioms Cryptopals.SEAAtkinDivisorPrograms.one_exact

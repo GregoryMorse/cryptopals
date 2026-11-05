@@ -113,7 +113,7 @@ theorem complete_cost (divisor value bits : Nat) (lower : 2≤divisor) (positive
           intro k
           rw [Nat.add_mul,Nat.one_mul]
         rw [expand]
-        have local : checkCost value divisor+divideCost value divisor+2≤stripUnit bits := by
+        have localBound : checkCost value divisor+divideCost value divisor+2≤stripUnit bits := by
           unfold stripUnit
           omega
         omega

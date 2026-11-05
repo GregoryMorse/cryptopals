@@ -1,5 +1,25 @@
 # Elkies arithmetic costs
 
+## Actual Atkin divisor-loop source checkpoint — 2026-11-05
+
+Pure mathematics only: **A6d.2e.4b is source-closed in 65 endpoints
+across nine modules**. The actual shrinking loop derives prime factors,
+strict order, no duplicates and literal host/exhaustive-reference agreement.
+Its real termination measure has no fuel cutoff. Global division-bit
+potential and square-root candidate bounds price both host guards,
+repeated remainder/division tests, rejected candidates, final residual
+and once-only output copying from original input. Its actual list now
+discharges the quantified exact-PGL-order criterion. All sources have
+zero diagnostics and exact-name standard-axiom checks pass.
+Memory: 65 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_DIVISOR_WORK.md)
+and [receipt](benchmarks/sea-atkin-divisor-source-checkpoint.json).
+
+**Next: 4c, quotient composition and retained binary Frobenius cache.**
+Full candidate traversal remains 4e. Four coarse mathematical source
+gates and separate combined publication remain; complete Atkin/SEA and
+whole-challenge reliability are not claimed. Older entries are historical.
+Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
+
 ## Atkin matrix/power source checkpoint — 2026-11-05
 
 Pure mathematics only: **A6d.2e.4a is source-closed in 64 endpoints

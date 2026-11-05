@@ -1,24 +1,24 @@
 # Remaining pure mathematics
 
-## Atkin matrix/power source checkpoint — 2026-11-05
+## Actual Atkin divisor-loop source checkpoint — 2026-11-05
 
-Pure mathematics only: **A6d.2e.4a is source-closed in 64 endpoints
-across nine modules**. The actual raw matrix products, signed companion,
-distinct host scalar guards and binary loop that skips its final square
-have complete original-input costs and field meaning. Exact calls are
-bit length plus popcount minus one, including zero. The power law requires
-only a monoid; no matrix commutativity is assumed. Actual power/scalar
-Booleans transport the exact prime-divisor PGL-order criterion. All
-sources have zero diagnostics and exact-name standard-axiom checks pass.
-Memory: 64 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_MATRIX_WORK.md)
-and [receipt](benchmarks/sea-atkin-matrix-source-checkpoint.json).
+Pure mathematics only: **A6d.2e.4b is source-closed in 65 endpoints
+across nine modules**. The actual shrinking loop derives prime factors,
+strict order, no duplicates and literal host/exhaustive-reference agreement.
+Its real termination measure has no fuel cutoff. Global division-bit
+potential and square-root candidate bounds price both host guards,
+repeated remainder/division tests, rejected candidates, final residual
+and once-only output copying from original input. Its actual list now
+discharges the quantified exact-PGL-order criterion. All sources have
+zero diagnostics and exact-name standard-axiom checks pass.
+Memory: 65 endpoints at 2048 MiB. See the [proof map](SEA_ATKIN_DIVISOR_WORK.md)
+and [receipt](benchmarks/sea-atkin-divisor-source-checkpoint.json).
 
-**Next: 4b, actual quotient-shrinking divisor enumeration.** The quantified
-order criterion does not close that loop or its finite-list traversal.
-Four coarse mathematical source gates and separate combined publication
-remain. Complete Atkin/SEA and whole-challenge reliability are not claimed.
-Older dated entries are historical. Delegated protocol/recovery files remain
-unchanged; the [ordered queue](PURE_MATH_NEXT.md) records the next exits.
+**Next: 4c, quotient composition and retained binary Frobenius cache.**
+Full candidate traversal remains 4e. Four coarse mathematical source
+gates and separate combined publication remain; complete Atkin/SEA and
+whole-challenge reliability are not claimed. Older entries are historical.
+Delegated files remain unchanged; see the [ordered queue](PURE_MATH_NEXT.md).
 
 Current checkpoint: **2026-11-05**. This is the execution view of
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md). Pure mathematics only;
@@ -62,26 +62,27 @@ prove the missing actual operand/cache/loop composition.
 
 | Subgate | Concrete source and proof exit |
 | --- | --- |
-| 4a | Source-closed in [64 endpoints](SEA_ATKIN_MATRIX_WORK.md): raw signed matrix multiplication, literal companion, actual host scalar guards, skipped-final-square binary loop, exact counts, noncommutative power law, original-input costs and actual-power transport of the PGL-order criterion. Divisor enumeration/traversal remain 4b/4e. |
-| 4b | Actual quotient-shrinking prime-divisor enumeration: prove equivalence to the existing exhaustive prime-divisor specification, every candidate/square or quotient comparison, repeated exact division, distinctness and completeness. Include the final residual prime and complete cost. |
+| 4a | Source-closed in [64 endpoints](SEA_ATKIN_MATRIX_WORK.md): raw signed matrix multiplication, literal companion, actual host scalar guards, skipped-final-square binary loop, exact counts, noncommutative power law, original-input costs and actual-power transport of the PGL-order criterion. Divisor enumeration is closed in 4b; candidate traversal remains 4e. |
+| 4b | Source-closed in [65 endpoints](SEA_ATKIN_DIVISOR_WORK.md): actual shrinking loop, termination without fuel, derived primality/membership, strict order/no duplicates, literal host/reference equality, global division/output-bit bounds, square-root candidates and complete original-input cost, including both host guards and all copies. Actual-list PGL criterion is composed; traversal remains 4e. |
 | 4c | Quotient composition and retained Frobenius powers: every Horner partial accumulator and reduction, binary cache extension, every reused cache read and rejected order. Derive degree/cell bounds from the actual monic modulus. Preserve Python/C# operation-order differences. |
 | 4d | Complete equal-factor-degree routine: derivative, squarefreeness gcd, first linear-factor rejection, divisor-order search, all proper-suborder gcds, early rejection and exact output meaning. Retain the actual cache across calls. |
 | 4e | Complete signed trace candidates: all ell traces, Legendre tests, companion powers, each proper-prime-divisor test, early rejection and output copies. Prove no omitted sign and exact membership; no heuristic generator search. |
 | 4f | Atkin parent: actual argument/curve/special-j guards, manual inverse, relation generation/specialization, complete factor-degree routine, all-roots guard and candidate generation. Derive original-input all-outcome budget. Keep the ordinary-reduction premise explicit in geometric interpretation; do not infer it from squarefreeness. |
 
-Next, **4b** must preserve the actual shrinking residual. Prove the
-inner repeated-division loop terminates for divisor>=2 and removes exactly
-that divisor's power. Prove that the original prime factors equal the union
-of collected factors and residual prime factors. Maintain
-that no prime below the current tested divisor divides the residual;
-this proves that each newly appended divisor is prime. At the square/quotient
-stopping guard, prove the final residual is one or prime. Derive strict
-ordering, no duplicates and exact membership in the existing exhaustive
-specification for positive input, with the actual zero-input behavior
-stated separately. Price Python's raw-square guard and C#'s quotient guard,
-every failed candidate and every repeated division from original input.
-Bound collected length and quotient exponents for the later finite-list
-power scan. No supplied factorization or membership hypothesis closes 4b.
+Next, **4c** must preserve the actual monic-modulus arrays and mutable
+Frobenius cache. Price every raw Horner accumulator, multiplication,
+addition, quotient reduction and copy. Python reduces its product before
+adding the next coefficient; C# reduces after Mul/Add. Reuse the existing
+algebraic agreement proofs while retaining both source schedules.
+
+For each Frobenius call, start from the actual X array, consume the
+iteration bits and extend the shared cache only when the bit index reaches
+its length. An extension is executed even when that iteration bit is zero;
+set bits trigger a separate accumulator composition. Keep every retained
+power across all candidate-order and proper-suborder calls. Derive widths,
+cell heights and extension/call counts from actual reached states, then
+compose all rejected orders. No supplied ideal cache or successful factor-
+degree certificate is a cost premise.
 
 Proceed down this table before the SEA controller. A package is closed
 only by source checks plus exact-name standard-axiom inspection with hashes.
@@ -94,8 +95,8 @@ The current published combined baseline remains **8,691 endpoints**.
 The eight wrapper source checkpoints contain 371 distinct endpoints in
 62 modules; their registration is committed in c81d6fca, but the intended
 9,062-endpoint combined freshness/axiom run has not passed. The five
-subsequent parent source checkpoints, including this one, also await
-combined registration/publication. A source checkpoint is not a new
+parent source checkpoints and subsequent Atkin source checkpoints also
+await combined registration/publication. A source checkpoint is not a new
 published aggregate. This release check remains visible alongside the
 four mathematical source gates.
 

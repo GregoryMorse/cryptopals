@@ -88,11 +88,13 @@ theorem loop_correct (csharp : Bool) (value divisor : Nat) (lower : 2≤divisor)
         (loop_correct csharp value (divisor+1) (by omega) positive (advance_without divisor value rough nondivisor))
   · rename_i inactive
     have stopped : value<divisor*divisor := by
-      have equivalence := running_iff csharp value divisor (by omega : 0<divisor)
+      have nonSquare : ¬divisor*divisor≤value :=
+        fun within => inactive ((running_iff csharp value divisor (by omega : 0<divisor)).mpr within)
       omega
     exact terminal divisor value positive rough stopped
 termination_by value+2-divisor
 decreasing_by
+  all_goals have active : running csharp value divisor := by assumption
   · exact step_decrease csharp value divisor _ lower active
       (SEAAtkinDivisorStrip.basic divisor value lower (running_domain csharp value divisor lower active).1).1
   · exact step_decrease csharp value divisor value lower active (Nat.le_refl _)
@@ -131,7 +133,7 @@ theorem host_agreement (value : Nat) : (compute false value).factors=(compute tr
 theorem exhaustive_agreement (csharp : Bool) (value : Nat) (positive : 0<value) :
     (compute csharp value).factors=SEAAtkinManualDivisors.primeDivisors value := by
   apply List.Pairwise.eq_of_mem_iff (ordered csharp value)
-    ((List.pairwise_lt_range (value+1)).filter _)
+    ((List.pairwise_lt_range (n := value+1)).filter _)
   exact fun q => exhaustive_membership csharp value q positive
 
 theorem all_prime_divisors_iff (csharp : Bool) (value : Nat) (positive : 0<value) (guard : Nat→Prop) :

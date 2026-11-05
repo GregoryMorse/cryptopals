@@ -37,7 +37,7 @@ theorem loop_cost (csharp : Bool) (original value divisor : Nat) (lower : 2≤di
       have future : later.work≤(later.rounds+1)*outerUnit (height original)+later.divisions*stripUnit (height original) :=
         loop_cost csharp original stripped.residue (divisor+1) (by omega) (drop.trans valueBound) nextBound
       have appended := append_cost divisor (height original) hd
-      have local : guardCost csharp value divisor+checkCost value divisor+appendCost divisor+
+      have localBound : guardCost csharp value divisor+checkCost value divisor+appendCost divisor+
           incrementCost divisor+stripUnit (height original)+6≤outerUnit (height original) := by
         unfold outerUnit
         omega
@@ -49,7 +49,7 @@ theorem loop_cost (csharp : Bool) (original value divisor : Nat) (lower : 2≤di
     · let later := loop csharp value (divisor+1) (by omega)
       have future : later.work≤(later.rounds+1)*outerUnit (height original)+later.divisions*stripUnit (height original) :=
         loop_cost csharp original value (divisor+1) (by omega) valueBound nextBound
-      have local : guardCost csharp value divisor+checkCost value divisor+incrementCost divisor+4≤outerUnit (height original) := by
+      have localBound : guardCost csharp value divisor+checkCost value divisor+incrementCost divisor+4≤outerUnit (height original) := by
         unfold outerUnit
         omega
       change guardCost csharp value divisor+checkCost value divisor+incrementCost divisor+later.work+4≤
@@ -63,6 +63,7 @@ theorem loop_cost (csharp : Bool) (original value divisor : Nat) (lower : 2≤di
     omega
 termination_by value+2-divisor
 decreasing_by
+  all_goals have active : running csharp value divisor := by assumption
   · exact step_decrease csharp value divisor _ lower active
       (SEAAtkinDivisorStrip.basic divisor value lower (running_domain csharp value divisor lower active).1).1
   · exact step_decrease csharp value divisor value lower active (Nat.le_refl _)
@@ -107,7 +108,10 @@ theorem potential_cost (csharp : Bool) (value : Nat) :
       (value.size-1)*(unit value.size+2)+3+charge 2 0+8 := by
   have body := loop_cost csharp value value 2 (Nat.le_refl _) (Nat.le_refl _) (by omega)
   have copied := output_copy_cost csharp value
-  change (loop csharp value 2 (Nat.le_refl _)).work+copyCost (compute csharp value).factors+charge 2 0+8≤_
+  change (loop csharp value 2 (Nat.le_refl _)).work+copyCost (compute csharp value).factors+charge 2 0+8≤
+    ((loop csharp value 2 (Nat.le_refl _)).rounds+1)*outerUnit (height value)+
+      (loop csharp value 2 (Nat.le_refl _)).divisions*stripUnit (height value)+
+      (value.size-1)*(unit value.size+2)+3+charge 2 0+8
   omega
 
 end Cryptopals.SEAAtkinDivisorWork

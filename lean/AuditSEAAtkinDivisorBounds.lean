@@ -1,0 +1,7 @@
+import SEAAtkinDivisorBounds
+
+#print axioms Cryptopals.SEAAtkinDivisorBounds.height_positive
+#print axioms Cryptopals.SEAAtkinDivisorBounds.offset_bits
+#print axioms Cryptopals.SEAAtkinDivisorBounds.residual_bits
+#print axioms Cryptopals.SEAAtkinDivisorBounds.next_divisor
+#print axioms Cryptopals.SEAAtkinDivisorBounds.reached_square_bits

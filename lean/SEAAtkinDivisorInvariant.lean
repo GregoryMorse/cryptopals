@@ -53,7 +53,7 @@ theorem final_lower (divisor value : Nat) (rough : Rough divisor value) (prime :
 
 theorem first_division (divisor value : Nat) (lower : 2≤divisor) (positive : 0<value) (divides : divisor∣value) :
     1≤(SEAAtkinDivisorStrip.compute divisor value lower positive).divisions := by
-  rw [SEAAtkinDivisorStrip.compute,ite_eq_left (Nat.mod_eq_zero_of_dvd divides)]
+  rw [SEAAtkinDivisorStrip.compute,dite_eq_left (Nat.mod_eq_zero_of_dvd divides)]
   dsimp only
   omega
 

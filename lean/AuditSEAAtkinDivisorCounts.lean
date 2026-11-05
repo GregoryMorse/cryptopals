@@ -1,0 +1,13 @@
+import SEAAtkinDivisorCounts
+
+#print axioms Cryptopals.SEAAtkinDivisorCounts.loop_domain
+#print axioms Cryptopals.SEAAtkinDivisorCounts.loop_rounds
+#print axioms Cryptopals.SEAAtkinDivisorCounts.loop_division_potential
+#print axioms Cryptopals.SEAAtkinDivisorCounts.loop_length
+#print axioms Cryptopals.SEAAtkinDivisorCounts.loop_factor_bound
+#print axioms Cryptopals.SEAAtkinDivisorCounts.division_potential
+#print axioms Cryptopals.SEAAtkinDivisorCounts.division_bound
+#print axioms Cryptopals.SEAAtkinDivisorCounts.rounds_bound
+#print axioms Cryptopals.SEAAtkinDivisorCounts.output_bound
+#print axioms Cryptopals.SEAAtkinDivisorCounts.factor_bound
+#print axioms Cryptopals.SEAAtkinDivisorCounts.factor_bits

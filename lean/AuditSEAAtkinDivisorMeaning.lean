@@ -1,0 +1,14 @@
+import SEAAtkinDivisorMeaning
+
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.weaken
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.terminal
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.prepend
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.loop_correct
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.compute_correct
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.membership
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.ordered
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.exhaustive_membership
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.nodup
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.host_agreement
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.exhaustive_agreement
+#print axioms Cryptopals.SEAAtkinDivisorMeaning.all_prime_divisors_iff

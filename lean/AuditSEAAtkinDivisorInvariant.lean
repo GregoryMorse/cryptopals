@@ -1,0 +1,9 @@
+import SEAAtkinDivisorInvariant
+
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.initial
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.appended_prime
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.advance_without
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.advance_strip
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.final_prime
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.final_lower
+#print axioms Cryptopals.SEAAtkinDivisorInvariant.first_division
