@@ -167,7 +167,7 @@ internal static class SeaPointCount
         int[] prefix = SchoofPrimes.SelectOdd(field, bound);
         var curve = new WeierstrassCurve(field, NumberTheory.Mod(a, field), NumberTheory.Mod(b, field));
         var observations = new List<SeaPrimeObservation>();
-        var crossCheckResidues = new Dictionary<int, int>();
+        var crossCheckResidues = new SeaRefinement.ExactResidueCache(manualTables);
         (int Ell, int Residue)? ordinary = null;
         int refinements = 0, crossChecks = 0, attempted = 0;
         long work = 0;
@@ -225,7 +225,7 @@ internal static class SeaPointCount
             {
                 int residue = usedSchoof ? item.Candidates[0]
                     : Schoof.TraceModPrime(a, b, field, ell);
-                crossCheckResidues[ell] = residue;
+                crossCheckResidues.Put(ell, residue);
                 ++crossChecks;
                 item = CertifyObservation(item, residue);
             }
@@ -236,14 +236,11 @@ internal static class SeaPointCount
             BigInteger? result = Resolve();
             if (result is not null) return Finish(result.Value);
         }
-        int[] pending = Enumerable.Range(0, observations.Count)
-            .Where(i => observations[i].Candidates.Length > 1).ToArray();
-        if (!verifyObservations)
-            pending = pending.OrderByDescending(i => observations[i].Candidates.Length).ToArray();
+        int[] pending = SeaRefinement.PendingIndices(observations, verifyObservations, manualOrdering);
         foreach (int index in pending)
         {
             var previous = observations[index];
-            int residue = verifyObservations ? crossCheckResidues[previous.Ell]
+            int residue = verifyObservations ? crossCheckResidues.Get(previous.Ell)
                 : Schoof.TraceModPrime(a, b, field, previous.Ell);
             observations[index] = new(previous.Ell, "atkin+schoof", [residue],
                 previous.ProjectiveOrder, previous.Diagnostic);

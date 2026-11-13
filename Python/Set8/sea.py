@@ -34,6 +34,7 @@ from .sea_elkies import elkies_trace_residue
 from .sea_ordering import order_restrictions
 from .sea_buckets import PointBuckets
 from .sea_candidates import CandidateSet, accept_restrictions
+from .sea_refinement import ExactResidueCache, pending_indices
 
 
 @dataclass(frozen=True)
@@ -242,8 +243,8 @@ def count_points_sea(
     manual_ordering=True selects the proved manual stable ordering route.
     manual_group=True selects handwritten Euclidean inverses for all point
     additions and scalar multiplications; the default retains the reference.
-    manual_tables=True uses explicit full-point bucket scans, stable
-    integer candidate deduplication and literal restriction comparisons
+    manual_tables=True uses explicit full-point bucket scans, a manual
+    exact-residue map, stable integer candidate deduplication and literal restriction comparisons
     beside the efficient reference routes, preserving every collision.
 
     At most bitlength(p) x-coordinates are tried for matching points. The
@@ -264,7 +265,7 @@ def count_points_sea(
     prefix = select_odd_auxiliaries(field, bound)
     curve = WeierstrassCurve(field, a % field, b % field, manual=manual_group)
     observations = []
-    cross_check_residues: dict[int, int] = {}
+    cross_check_residues = ExactResidueCache(manual=manual_tables)
     ordinary = None
     refinements, cross_checks, work, attempted = 0, 0, 0, 0
     points = []
@@ -369,7 +370,7 @@ def count_points_sea(
                 if used_schoof
                 else (_trace_mod_prime(a, b, field, ell))
             )
-            cross_check_residues[ell] = residue
+            cross_check_residues.put(ell, residue)
             cross_checks += 1
             item = _certify_observation(item, residue)
         observations.append(item)
@@ -382,13 +383,11 @@ def count_points_sea(
             return finish(result)
     # The full exact prefix is wide enough. Resolve every remaining multivalued
     # Atkin restriction if bounded matching cannot establish a unique trace.
-    pending = [i for i, item in enumerate(observations) if len(item.candidates) > 1]
-    if not verify_observations:
-        pending.sort(key=lambda i: -len(observations[i].candidates))
+    pending = pending_indices(observations, verified=verify_observations, manual=manual_ordering)
     for index in pending:
         previous = observations[index]
         residue = (
-            cross_check_residues[previous.ell]
+            cross_check_residues.get(previous.ell)
             if verify_observations
             else (_trace_mod_prime(a, b, field, previous.ell))
         )
