@@ -1,0 +1,325 @@
+{
+  "recordedAtUtc": "2026-11-13T21:55:05.359697+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "SchoofTrialPrimeProgram",
+    "SchoofTrialPrimeMeaning",
+    "SchoofTrialPrimeWork",
+    "SchoofTrialPrimeHost"
+  ],
+  "theorems": 25,
+  "theoremNames": [
+    "Cryptopals.SchoofTrialPrimeProgram.active_iff",
+    "Cryptopals.SchoofTrialPrimeProgram.active_le_value",
+    "Cryptopals.SchoofTrialPrimeProgram.rejected_below_two",
+    "Cryptopals.SchoofTrialPrimeMeaning.loop_accept",
+    "Cryptopals.SchoofTrialPrimeMeaning.natural_correct",
+    "Cryptopals.SchoofTrialPrimeMeaning.raw_correct",
+    "Cryptopals.SchoofTrialPrimeMeaning.loop_counts",
+    "Cryptopals.SchoofTrialPrimeMeaning.cursor_bound",
+    "Cryptopals.SchoofTrialPrimeMeaning.first_factor",
+    "Cryptopals.SchoofTrialPrimeWork.fee_bound",
+    "Cryptopals.SchoofTrialPrimeWork.product_bits",
+    "Cryptopals.SchoofTrialPrimeWork.cursor_bits",
+    "Cryptopals.SchoofTrialPrimeWork.guard_complete_cost",
+    "Cryptopals.SchoofTrialPrimeWork.remainder_complete_cost",
+    "Cryptopals.SchoofTrialPrimeWork.increment_complete_cost",
+    "Cryptopals.SchoofTrialPrimeWork.loop_complete_cost",
+    "Cryptopals.SchoofTrialPrimeWork.complete_cost",
+    "Cryptopals.SchoofTrialPrimeHost.bool_truth",
+    "Cryptopals.SchoofTrialPrimeHost.policies_agree",
+    "Cryptopals.SchoofTrialPrimeHost.reference_agrees",
+    "Cryptopals.SchoofTrialPrimeHost.square_rejected",
+    "Cryptopals.SchoofTrialPrimeHost.even_rejected",
+    "Cryptopals.SchoofTrialPrimeHost.int32_loop_counters",
+    "Cryptopals.SchoofTrialPrimeHost.int32_reached_operands",
+    "Cryptopals.SchoofTrialPrimeHost.int32_raw_counters"
+  ],
+  "moduleTheorems": {
+    "SchoofTrialPrimeProgram": 3,
+    "SchoofTrialPrimeMeaning": 6,
+    "SchoofTrialPrimeWork": 8,
+    "SchoofTrialPrimeHost": 8
+  },
+  "sourceCheckpointCommit": "1d1df79b121f6a889b4fe0b4774690d4d8275888",
+  "sourceSha256": {
+    "lean/SchoofTrialPrimeProgram.lean": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+    "lean/SchoofTrialPrimeMeaning.lean": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+    "lean/SchoofTrialPrimeWork.lean": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+    "lean/SchoofTrialPrimeHost.lean": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472",
+    "lean/AuditSchoofTrialPrimeCheckpoint.lean": "3d146956f97bf49b4dc5c19b15892167e599c4427af4c42828d3f6ec31581fb9"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/SchoofPrimeSearch.lean": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "sourceCompilation": {
+    "SchoofTrialPrimeProgram": {
+      "module": "SchoofTrialPrimeProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 14.51,
+      "sourceSha256": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeMeaning": {
+      "module": "SchoofTrialPrimeMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.43,
+      "sourceSha256": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeWork": {
+      "module": "SchoofTrialPrimeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 26.758,
+      "sourceSha256": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeHost": {
+      "module": "SchoofTrialPrimeHost",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 16.799,
+      "sourceSha256": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472",
+      "diagnosticLines": 0
+    }
+  },
+  "exactNameAxiomQuery": {
+    "compiler": {
+      "module": "AuditSchoofTrialPrimeCheckpoint",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 16.078,
+      "sourceSha256": "3d146956f97bf49b4dc5c19b15892167e599c4427af4c42828d3f6ec31581fb9",
+      "diagnosticLines": 25
+    },
+    "exactNameOrderChecked": true,
+    "noOtherDiagnostics": true
+  },
+  "axiomDependencies": {
+    "Cryptopals.SchoofTrialPrimeProgram.active_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeProgram.active_le_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeProgram.rejected_below_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.loop_accept": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.natural_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.raw_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.loop_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.cursor_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeMeaning.first_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.fee_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.product_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.cursor_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.guard_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.remainder_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.increment_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.loop_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.bool_truth": [
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.policies_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.reference_agrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.square_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.even_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.int32_loop_counters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.int32_reached_operands": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofTrialPrimeHost.int32_raw_counters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "reusedPrerequisiteEvidence": [
+    {
+      "path": "docs/benchmarks/sea-controller-source-checkpoint.json",
+      "sha256": "64ce54922abc788344bdab50ee84a05523208935a6b81aa46ea99354e763cab7"
+    }
+  ],
+  "nativeEvidence": {
+    "path": "docs/benchmarks/schoof-trial-prime-routes.json",
+    "sha256": "af2f19e440cfd8faefbfa6e0201ed0cb9e843f475e5833581fec8da1b4ca4e29",
+    "csharpCases": 10250,
+    "pythonCases": 10250,
+    "independentSegmentedSieve": true,
+    "sourceAndCheckerClosureVerified": true
+  },
+  "finalSourceCompilerSeconds": 77.497,
+  "freshQueryCompilerSeconds": 16.078,
+  "activeDevelopmentSeconds": null,
+  "developmentCompilerSummaries": [
+    {
+      "module": "SchoofTrialPrimeProgram",
+      "sourceSha256": "665225958976d35d4300ca39b44226e7cb355c81ceb294411c6b9862783f2cdb",
+      "memoryCapMiB": 2048,
+      "seconds": 68.895,
+      "exitCode": 1,
+      "diagnosticLines": 1
+    },
+    {
+      "module": "SchoofTrialPrimeMeaning",
+      "sourceSha256": "46df3857ae49c086adbf81e4addae675661689a9ab97a143474fcb705d90846c",
+      "memoryCapMiB": 2048,
+      "seconds": 15.36,
+      "exitCode": 1,
+      "diagnosticLines": 177
+    },
+    {
+      "module": "SchoofTrialPrimeWork",
+      "sourceSha256": "fb3ff8c3099e5b58423b2b3ace8ac5586551549521b00683e81cc0f8823764b6",
+      "memoryCapMiB": 2048,
+      "seconds": 21.027,
+      "exitCode": 1,
+      "diagnosticLines": 41
+    },
+    {
+      "module": "SchoofTrialPrimeHost",
+      "sourceSha256": "674257c68e4f0ba6862c2621b6ad015b18983b485a604b99ef545c597046c60c",
+      "memoryCapMiB": 2048,
+      "seconds": 26.732,
+      "exitCode": 1,
+      "diagnosticLines": 10
+    }
+  ],
+  "timingScope": "All final source/query checks are fresh. Captured proof/layout-error summaries are separate; earlier failed logs were overwritten, not retained full diagnostic evidence. No memory retry was needed. Active development/setup/wait time is not inferred from compiler durations.",
+  "scope": "R8.1 actual signed-input manual trial-division while loop: distinct Python product and C# division guards; accepted iff prime, least rejected factor, every visited divisor/count/cursor; complete raw-input guard/remainder/increment/return cost; source-policy/manual-reference agreement and Int32 reached cursor/operand safety.",
+  "explicitPremises": [
+    "Natural loop cursor at least two; the public raw signed entry derives this itself and rejects raw inputs below two before conversion.",
+    "C# counter/operand corollaries use the actual Int32 upper input bound; negative raw inputs reject before natural arithmetic.",
+    "The elementary bit-operation charge is the existing squared combined-width model; sqrt appears only in the mathematical budget/proof, not as a library call in the source loop."
+  ],
+  "notAssumed": [
+    "Randomness, probable-prime law or external primality checker",
+    "Favorable first factor, successful transcript or supplied termination fuel"
+  ],
+  "outsideScope": [
+    "R8.2 next-prime traversal and skip; R8.3-4 prime-product/stopping/selector join.",
+    "R9 complete original-input substitutions, R10 asymptotics/papers, R11 fresh combined publication.",
+    "Native compiler/runtime correctness and delegated protocol/distribution/whole-challenge probability composition."
+  ],
+  "allSourcesAndQueryAt2048MiB": true,
+  "closedExecutionRound": "R8.1",
+  "remainingExecutionRounds": 25,
+  "remainingMilestones": 4,
+  "unfinishedCoarsePackets": 19,
+  "nextExecutionRound": "R8.2",
+  "completeR8": false,
+  "registeredInCombinedAudit": false,
+  "registeredCombinedEndpoints": 8691,
+  "completeGoal": false
+}

@@ -1,34 +1,33 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Complete controller milestone — 2026-11-13
+## Actual manual primality loop — 2026-11-13
 
-**R0–R7 / A6d.2e.5 are source-closed. Next: R8.1.**
-The [complete controller map](SEA_CONTROLLER_WORK.md) covers 358 distinct
-endpoints in 68 modules, with a fresh full exact-name standard-axiom query,
-2,511 matching prerequisite source pins and pinned root artifacts. The
-68 zero-diagnostic component source checks are reused by matching current
-sources/imports, not relabelled as a fresh source rebuild. See
-[the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
+**R0–R7 and R8.1 are source-closed. Next: R8.2.**
+The [actual trial-prime package](SCHOOF_TRIAL_PRIME_WORK.md) checks 25
+endpoints across four modules: both source guards, signed rejection,
+accepted iff prime, first factor/counts, complete original-input work and
+C# Int32 cursor/operand bounds. All sources and the fresh exact-name
+standard-axiom query pass at 2048 MiB. See
+[the source receipt](benchmarks/schoof-trial-prime-source-checkpoint.json).
 
-Actual first-return collection, computed pending refinement, exact final
-completion and complete work plus retained work now compose for both
-policies. Original entry/root/curve/point preparation is paid once. Selected
-readiness/width and selector cost remain R8; original-input substitutions
-remain R9. Outer entry completion still requires actual entry acceptance;
-sampler/field/protocol reliability remains delegated.
+The isolated two-leaf native check passes 10,250 cases per host against
+independent full/segmented sieves, including squares and the Int32 upper
+segment. No native arithmetic changed; no global challenge runner or
+delegated draft was imported. All six delegated hashes match.
 
-No native arithmetic changed: the complete source/checker closure matches
-432 C# / 864 Python cases, and all six delegated hashes match. Follow the
-[ordered execution plan](PURE_MATH_ROUNDS.md): **26 rounds remain in four
-milestones**, with per-round work cards and evidence gates. The revised
-provisional allowance is 24.25–53 focused hours plus build waits; exact
-past active development time is unavailable and is not inferred from
-compiler durations. All 43 paper entries/errata remain scheduled.
+The [complete R7 controller milestone](SEA_CONTROLLER_WORK.md) retains
+its 358-name audit and complete work-plus-retained/cardinality contract.
+R8.2–5 still supplies actual next-prime/skip/product/stopping/selector
+composition. R9 supplies all original-input size substitutions, R10 all
+supported complexity/paper subsets/errata and R11 fresh combined publication.
+Original-entry sampler/field/protocol reliability remains delegated.
 
-The published combined baseline stays 8,691 until R11's fresh combined
-source build. Two mathematical source gates remain: A6e.1 parameters and
-A6e.2 supported asymptotics/paper coverage. Whole SEA/1–66 acceptance is
-still open. Dated older notices below are historical.
+Follow the [detailed ordered plan](PURE_MATH_ROUNDS.md): **25 execution
+rounds remain in four milestones**. Current provisional allowances total
+23.25–51 focused hours plus build waits; the next measured reforecast is
+R8.5. All 43 paper entries remain included. The published combined baseline
+stays 8,691. Complete R8/SEA/1–66 acceptance is still open. Dated older
+notices below are historical.
 
 The paper reconciliation remains R10.4a P1–P15, R10.4b P16–P24,
 R10.4c P25–P36 plus P30a, R10.4d P37–P41 plus P40a, then R10.4e exact

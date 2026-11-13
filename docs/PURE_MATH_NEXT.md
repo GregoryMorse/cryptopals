@@ -2,63 +2,69 @@
 
 ## Current exit — 2026-11-13
 
-**R0–R7 / A6d.2e.5 are source-closed. Next: R8.1.**
-The [complete controller milestone](SEA_CONTROLLER_WORK.md) has 358 distinct
-endpoints in 68 modules, a fresh full exact-name standard-axiom query,
-2,511 prerequisite source pins and pinned artifacts. Its 68 zero-diagnostic
-source checks are reused by matching current complete source/import pins;
-R11 remains the fresh combined mathematical source build. See
-[the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
+**R0–R7 and R8.1 are source-closed. Next: R8.2.**
+The [actual manual-primality package](SCHOOF_TRIAL_PRIME_WORK.md) checks
+25 endpoints across four modules: signed rejection, equivalent host guards,
+accepted iff prime, least first factor and exact cursor/count bounds,
+complete original-input work, source/reference agreement and C# Int32 safety.
+All sources and the fresh exact-name standard-axiom query pass at 2048 MiB.
+See [the source receipt](benchmarks/schoof-trial-prime-source-checkpoint.json).
 
-Actual first returns, computed refinement, exact completion and complete
-work plus retained work compose for both policies. Original entry/root/
-curve/point preparation is paid once. Ready/wide selection and selector cost
-remain R8; original size substitution remains R9; supported complexity and
-paper scope remain R10. Original-entry completion additionally requires its
-actual acceptance; sampler/field/protocol reliability remains delegated.
+The isolated [native receipt](benchmarks/schoof-trial-prime-routes.json)
+passes 10,250 cases per host against independent full/segmented sieves,
+including the Int32 upper segment, negative rejection and squares. No native
+arithmetic changed; no global runner or delegated draft was imported.
+All six protected hashes match. Lean remains 4.35.0-rc3.
 
-The complete current source/checker closure matches 432 C# / 864 Python
-controller cases without a new native run. All six delegated hashes match.
-Lean is 4.35.0-rc3. The published combined baseline stays 8,691 until R11.
-Complete SEA/1–66 acceptance remains open.
+The [complete R7 controller milestone](SEA_CONTROLLER_WORK.md) retains its
+358-name audit and complete selected-prefix cardinality/work-plus-retained
+contract. R8.2–5 must still generate/pay selection and derive ready/wide;
+R9 substitutes all original sizes; R10 supplies supported complexity and
+every required subset of all 43 papers/errata; R11 performs the fresh
+combined source publication. Delegated entry/protocol/distribution/runtime
+and total challenge reliability remain open. Combined baseline: 8,691.
 
 ## Exact next execution round
 
-**R8.1: actual manual trial-prime loop and complete arithmetic cost.**
+**R8.2: actual bounded next-prime search and characteristic skip.**
 
-1. Follow `schoof_primes.trial_prime` and `SchoofPrimes.TrialPrime`,
-   including raw signed below-two rejection and every divisor increment.
-2. Prove Python's multiplication guard and C#'s division guard equivalent
-   on the reached positive-divisor domain. Derive accepted iff prime,
-   first rejection and complete cursor/visit counts.
-3. Bound all actual guard/remainder/increment/final-return work in original
-   input size. Prove reached C# divisor counters are representable.
-4. Run the exact-name/source/axiom/native/protected evidence gate and commit.
-   Continue R8.2 actual bounded next-prime search immediately.
+1. Model `next_prime(previous)` / `SchoofPrimes.NextPrime`: signed below-one
+   rejection, the interval `(previous,2*previous]`, every failed trial call,
+   first successful return and terminal guard/increment.
+2. Reuse R8.1's actual predicate, value and cost contracts; combine with
+   `SchoofPrimeSearch.next_prime_exists` (Bertrand) for existence, least
+   accepted prime and no terminal search error, including previous=1.
+3. Follow the actual one-time characteristic skip. Prove strict increase,
+   coprimality and the extra bounded search; pay both calls when reached.
+4. Derive C# checked doubling/increment representability on the supported
+   input domain. Export a complete cost with no ideal prime stream/free
+   callback, run the evidence gate, commit and continue R8.3a.
 
-R8 proof drafts are progress only until their checks and full round exit
-pass. Never edit a compiling source; poll its confirmed live handle.
+Reuse R8.1; do not rebuild trial-prime correctness or extend source testing
+without a changed route or concrete missing boundary. The generic reference
+prime existence is not yet the stronger quantitative primorial bound.
 
 ## Entire remaining schedule
 
-Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): **26 acceptance rounds
-in four milestones**, each with ordered steps, inputs and exact exit.
+Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): **25 acceptance rounds
+in four milestones**, each with ordered steps, inputs and an exact exit.
 
 | Milestone | Rounds left | Required final exit |
 | --- | ---: | --- |
-| R8 | 6 | Actual prime tests/selection/stopping and numeric domains from original inputs. |
+| R8 | 5 | Actual next-prime/selection/stopping and numeric domains from original inputs. |
 | R9 | 6 | Every degree/precision/raw-height/cache/modulus substitution and both complete finite budgets. |
-| R10 | 9 | Supported asymptotics, every required subset of all 43 papers, probability laws and errata. |
+| R10 | 9 | Supported asymptotics, all 43 required paper scopes, probability laws and errata. |
 | R11 | 5 | Fresh combined source/name/axiom/hash build and consistent publication/handoff. |
 
-The R7.5 reforecast sums to **24.25–53 focused hours plus build waits**.
-The plan records measured compiler time separately from unavailable past
-active development time. The next measured reforecast is R8.5. Prime-product
-and raw-height composition remain the principal mathematical uncertainties.
-C1/C2 require an exact missing statement and an explicit count revision.
+Current provisional allowances sum to **23.25–51 focused hours plus build
+waits**. The plan preserves the R7.5 forecast evidence and records R8.1's
+completed allowance separately. Compiler time is not active development
+time. Next measured reforecast: R8.5. Prime-product and raw-height
+composition remain the principal mathematical uncertainties.
 
 Pure mathematics only. Preserve conditional RC4 and delegated primality/
 protocol/distribution/host obligations. Whole-challenge 2^-128 budgets
 include wrong answers, no answer and exhaustion. One owned compiler,
-initially 2048 MiB, with evidence for larger-cap retries. No global challenge
-runner or new remote export. Commit checked progress and exact handoffs.
+initially 2048 MiB, with evidence for larger-cap retries. Never edit a
+compiling source or restart a quiet live build. No global challenge runner
+or new remote export. Commit checked progress and exact handoffs.
