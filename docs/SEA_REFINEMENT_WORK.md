@@ -37,11 +37,12 @@ when collection declines. Its domain, cache coverage and Hasse interval
 come from the computed collection/root entry, not a supplied observation
 transcript, successful cache read or exact-residue oracle.
 
-This closes the refinement phase's contract. **Final singleton/certification
-completion remains R7.3.** Uniform
-original-selected-prefix envelopes, complete total controller cost and
-termination composition remain R7.4; the complete-round audit/reforecast
-remains R7.5. Complete R7/SEA/1–66 closure is not claimed here.
+This closes the refinement phase's contract. The subsequent
+[R7.3 package](SEA_COMPLETION_WORK.md) now closes final singleton/certification
+completion and deterministic actual cardinality. Uniform
+original-selected-prefix envelopes and complete controller pricing remain
+R7.4a–c; the milestone audit/reforecast remains R7.5. Complete R7/SEA/1–66
+closure is not claimed here.
 
 ## Exact source contracts
 

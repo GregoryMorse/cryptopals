@@ -1,38 +1,39 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current mathematical execution plan — 2026-11-13
+## Exact controller completion checkpoint — 2026-11-13
 
-R0-R6, R7.1 and R7.2 are source-closed. **R7.3 is next**; five rounds R7-R11 and
-23 unfinished packets remain in the authoritative
-[detailed mathematics plan](PURE_MATH_ROUNDS.md). Every packet has ordered
-proof tasks, dependencies, acceptance criteria and a final evidence artifact.
-The full [matching map](SEA_MATCHING_WORK.md) and
-[81-name receipt](benchmarks/sea-matching-source-checkpoint.json) now close
-the complete signed set, all-outcome scan/attempt price, exhaustion and host
-agreement. All source/query checks pass at 2048 MiB, with 1,425 matching
-prerequisite pins and 6,456 C# / 12,912 Python native matching cases.
+**R0–R6 and R7.1–R7.3 are source-closed. Next: R7.4a.** The new
+[exact-completion package](SEA_COMPLETION_WORK.md) has 21 endpoints across
+five modules, a fresh standard-axiom query and 2,537 matching prerequisite
+pins. Both policies return the actual finite curve cardinality under the
+explicit ready/wide selected-prefix premises, including zero matching
+budget and an empty point scan. The unchecked empty-pending path is covered
+by actual last-resolve provenance; no fictitious final call is added.
+See [the receipt](benchmarks/sea-completion-source-checkpoint.json).
 
-The [earlier resolve component](SEA_RESOLVE_WORK.md) has 70 checked
-endpoints across thirteen modules. The new
-[collection package](SEA_COLLECTION_SCHEDULE_WORK.md) closes R7.1 in 63
-further endpoints across eleven modules, with a fresh standard-axiom query,
-2,513 prerequisite pins and unchanged 384 C# / 768 Python controller cases.
-The [actual refinement package](SEA_REFINEMENT_WORK.md) closes R7.2 in
-80 further endpoints across fifteen modules, with a fresh standard-axiom
-query and 2,523 prerequisite pins. Both hosts pass 78,124 ordering cases
-and 20,170 cache reads; current controller checks pass 432 C# / 864 Python
-cases, including two refinements. R7 has 213 checked component endpoints
-in 39 modules; final completion and the whole-controller price remain open.
+R7 has 234 checked component endpoints in 44 modules. Uniform
+original-selected-prefix envelopes and the complete controller price remain
+R7.4a–c; the R7.5 milestone audit/reforecast follows. Native arithmetic is
+unchanged: its full source/checker closure still matches the existing
+432 C# / 864 Python receipt. All six delegated hashes are preserved.
 
-R7 closes full controller/cardinality/cost composition. R8-R9 discharge
-actual selector and size parameters. R10.4 must reconcile **every** scoped
-paper, including Wang/Naito, linear algebra/lattices and both curve-order
-algorithms, against exact theorem contracts and errata. Conditional
-distribution laws and delegated recovery/protocol work remain separately
-visible; no empirical bound is silently upgraded to an unconditional theorem.
-R11 performs fresh combined publication. The published baseline remains
-8,691 endpoints; complete SEA/1-66 acceptance stays open. Dated checkpoint
-notices below are historical and do not override this execution plan.
+Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **30 bounded
+execution rounds in five milestones**, covering controller cost, actual
+prime selection, all parameter substitutions, supported complexity,
+all 43 paper entries/errata and fresh combined publication. Each round has
+its exact contract, dependencies, boundary cases and evidence gate. The
+published combined baseline remains 8,691; complete SEA/1–66 acceptance
+is not claimed. Dated older notices below are historical.
+
+The paper reconciliation has five explicit execution rounds:
+R10.4a P1–P15, R10.4b P16–P24, R10.4c P25–P36 plus P30a,
+R10.4d P37–P41 plus P40a, then R10.4e exact coverage, errata and
+reliability reconciliation. The partition covers exactly 43 current IDs.
+Every required subset must map to exact manual routes/theorems and a
+stated assumption boundary. Required missing pure mathematics is repaired
+before its row closes. Conditional RC4 laws and delegated protocol/recovery
+composition remain explicit; empirical evidence is not an unconditional
+population theorem. See the execution plan for complete contracts.
 
 ## Complete Atkin parent source checkpoint - 2026-11-05
 

@@ -1,34 +1,29 @@
 # Remaining curve-counter cost mathematics
 
-## Actual refinement source checkpoint — 2026-11-13
+## Exact controller completion checkpoint — 2026-11-13
 
-**R0-R6, R7.1 and R7.2 are source-closed; R7.3 is next.** The new
-[refinement package](SEA_REFINEMENT_WORK.md) has 80 endpoints in fifteen
-modules, a fresh standard-axiom query and 2,523 matching prerequisite pins.
-It closes actual pending order, cached/fresh residues, in-place updates,
-slot isolation, exact counters and reached-call prices. R7 has 213 checked
-component endpoints across 39 modules. Complete R7 remains open; see
-[the packet receipt](benchmarks/sea-refinement-source-checkpoint.json).
+**R0–R6 and R7.1–R7.3 are source-closed. Next: R7.4a.** The new
+[exact-completion package](SEA_COMPLETION_WORK.md) has 21 endpoints across
+five modules, a fresh standard-axiom query and 2,537 matching prerequisite
+pins. Both policies return the actual finite curve cardinality under the
+explicit ready/wide selected-prefix premises, including zero matching
+budget and an empty point scan. The unchecked empty-pending path is covered
+by actual last-resolve provenance; no fictitious final call is added.
+See [the receipt](benchmarks/sea-completion-source-checkpoint.json).
 
-The complete signed matching
-package passes in **81 exact-name endpoints across fifteen modules**, with
-zero source diagnostics, a fresh standard-axiom query and 1,425 matching
-prerequisite pins. All sources/query and the one additional older budget
-source check pass at 2048 MiB. Exact candidate sets, both signs, complete
-collision buckets, abort/completion counters, host agreement and the
-original-input all-outcome attempt price are proved. See
-[the matching map](SEA_MATCHING_WORK.md) and
-[complete receipt](benchmarks/sea-matching-source-checkpoint.json).
+R7 has 234 checked component endpoints in 44 modules. Uniform
+original-selected-prefix envelopes and the complete controller price remain
+R7.4a–c; the R7.5 milestone audit/reforecast follows. Native arithmetic is
+unchanged: its full source/checker closure still matches the existing
+432 C# / 864 Python receipt. All six delegated hashes are preserved.
 
-The expanded native check passes 6,456 C# / 12,912 Python matching cases,
-including empty/modulus-one groups, duplicates, two-torsion points and
-negative/zero/positive candidates. Every integer budget boundary is checked.
-Follow [the five remaining rounds R7-R11](PURE_MATH_ROUNDS.md), with
-23 unfinished packets and explicit acceptance tests. R7 closes actual
-controller/cardinality/cost composition; R8/R9 parameters, R10 supported
-complexity/papers and R11 combined publication follow. The combined
-baseline remains 8,691 endpoints; complete SEA/1-66 closure stays open.
-Delegated files are preserved. Dated older "next" notices below are history.
+Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **30 bounded
+execution rounds in five milestones**, covering controller cost, actual
+prime selection, all parameter substitutions, supported complexity,
+all 43 paper entries/errata and fresh combined publication. Each round has
+its exact contract, dependencies, boundary cases and evidence gate. The
+published combined baseline remains 8,691; complete SEA/1–66 acceptance
+is not claimed. Dated older notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 
