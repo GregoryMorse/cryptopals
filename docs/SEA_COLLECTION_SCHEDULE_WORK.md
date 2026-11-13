@@ -99,9 +99,9 @@ Whole SEA and complete 1–66 acceptance remain open.
 
 ## Next execution
 
-Continue **R7.2**: construct actual
-pending indices/order, price stable descending ambiguity sorting versus
-verified source order, perform in-place singleton updates and execute
-cached verified versus fresh manual Schoof refinement. Preserve original
-moduli/index identity and every reached resolve. Do not restart the closed
-root, point, collector, CRT, matching or finish mathematics.
+The subsequent [refinement package](SEA_REFINEMENT_WORK.md) now closes
+**R7.2**. Continue **R7.3** with its actual completed/declined traversal,
+slot isolation, exact counters and original-input entry. Prove final
+singleton/certification completion; do not restart the closed root, point,
+collector, CRT, matching, refinement or finish mathematics. The original
+receipt retains its historical packet counts and native snapshot.

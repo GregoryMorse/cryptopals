@@ -2,8 +2,8 @@
 
 ## Current mathematical execution plan — 2026-11-13
 
-R0-R6 and R7.1 are source-closed. **R7.2 is next**; five rounds R7-R11 and
-24 unfinished packets remain in the authoritative
+R0-R6, R7.1 and R7.2 are source-closed. **R7.3 is next**; five rounds R7-R11 and
+23 unfinished packets remain in the authoritative
 [detailed mathematics plan](PURE_MATH_ROUNDS.md). Every packet has ordered
 proof tasks, dependencies, acceptance criteria and a final evidence artifact.
 The full [matching map](SEA_MATCHING_WORK.md) and
@@ -17,8 +17,12 @@ endpoints across thirteen modules. The new
 [collection package](SEA_COLLECTION_SCHEDULE_WORK.md) closes R7.1 in 63
 further endpoints across eleven modules, with a fresh standard-axiom query,
 2,513 prerequisite pins and unchanged 384 C# / 768 Python controller cases.
-R7 has 133 checked component endpoints in 24 modules; actual refinement,
-final completion and the whole-controller price remain open.
+The [actual refinement package](SEA_REFINEMENT_WORK.md) closes R7.2 in
+80 further endpoints across fifteen modules, with a fresh standard-axiom
+query and 2,523 prerequisite pins. Both hosts pass 78,124 ordering cases
+and 20,170 cache reads; current controller checks pass 432 C# / 864 Python
+cases, including two refinements. R7 has 213 checked component endpoints
+in 39 modules; final completion and the whole-controller price remain open.
 
 R7 closes full controller/cardinality/cost composition. R8-R9 discharge
 actual selector and size parameters. R10.4 must reconcile **every** scoped

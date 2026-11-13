@@ -24,7 +24,7 @@ def main() -> None:
     from Python.Set8.sea import count_points_sea
 
     curves = [dict(p=p, a=str(a), b=str(b)) for p, a, b in
-              [(5,1,1), (7,2,3), (13,2,3), (17,2,3), (29,2,3), (97,2,3), (101,2,3),
+              [(5,1,1), (7,2,3), (13,2,3), (17,2,3), (29,2,3), (97,2,3), (101,2,3), (1009,7,11),
                (13,2+13*(1 << 90),3-13*(1 << 100))]]
     direct = {(row['p'], row['a'], row['b']): 1 + sum(
         (y*y-x*x*x-int(row['a'])*x-int(row['b'])) % row['p'] == 0
@@ -69,6 +69,7 @@ def main() -> None:
     assert decoded['primitives'] == primitives
     native = decoded['controllers']
     assert len(native) == len(curves)*2**4*3
+    assert max(row['refinements'] for row in native) >= 2
     for row in native:
         p, a, b = row['P'], int(row['A']), int(row['B'])
         assert int(row['order']) == direct[(p,row['A'],row['B'])]
@@ -97,6 +98,8 @@ def main() -> None:
         sourceSha256=pins, scriptSha256=sha256(Path(__file__).read_bytes()).hexdigest(),
         primitives=primitives, checkerDependenciesSha256={name: sha256((ROOT / name).read_bytes()).hexdigest() for name in ['scripts/check_sea_resolve_routes.py','scripts/_sea_refinement_fixture.py']},
         csharpControllerCases=len(native), pythonControllerCases=2*len(native), bothCoefficientRoutes=True,
+        maximumRefinements=max(row['refinements'] for row in native),
+        controllerCasesWithRefinement=sum(row['refinements'] > 0 for row in native),
         bothVerificationPolicies=True, bothOrderingAndTableRoutes=True, bothPythonGroupRoutes=True,
         independentExhaustiveCardinalities=True, exactProgressAndMetadataChecked=True,
         csharpTranscriptSha256=sha256(result.stdout.encode('utf8')).hexdigest(), curves=curves)

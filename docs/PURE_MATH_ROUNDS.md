@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-13 after the checked per-resolve component. This is the
+Updated 2026-11-13 after the complete R7.2 packet. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -9,15 +9,15 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 ## Current position and fixed order
 
 **Five rounds remain: R7 → R8 → R9 → R10 → R11, with five ordered packets
-per round. R7.1 is source-closed; 24 packet exits remain open.** The earlier
-70-endpoint resolve component and new 63-endpoint collection package are
-checked; R7.2 is the next packet. Complete R7 has not closed.
+per round. R7.1 and R7.2 are source-closed; 23 packet exits remain open.**
+The resolve, collection and refinement packages are checked; R7.3 is the
+next packet. Complete R7 has not closed.
 Finish each whole round without waiting for another user instruction.
 A helper file, compiler run or intermediate commit is not a new round.
 
 | Order | Round and final deliverable | Source gate | Current uncertainty |
 | --- | --- | --- | --- |
-| 1 | R7: actual first-return/refinement controller, deterministic cardinality and total arithmetic cost | A6d.2e.5 | In-place refinement, final completion and whole-prefix price |
+| 1 | R7: actual first-return/refinement controller, deterministic cardinality and total arithmetic cost | A6d.2e.5 | Final singleton/certification completion and whole-prefix price |
 | 2 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Quantitative prime-product estimate and small-field/native integer boundaries |
 | 3 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
 | 4 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
@@ -51,8 +51,11 @@ All current component sources/query pass at 2048 MiB. Source checkpoint:
 completion are checked. The [new 63-endpoint collection package](SEA_COLLECTION_SCHEDULE_WORK.md)
 closes R7.1: actual interleaving/first returns, generated domains, exact
 collector prefixes, manual-root/Hasse entry and reached-transition prices.
-The accumulated R7 inventory is 133 endpoints in 24 modules; complete
-refinement/completion and total controller price remain open.
+The [80-endpoint refinement package](SEA_REFINEMENT_WORK.md) now closes
+R7.2: actual pending indices/order, cached/fresh residues, slot isolation,
+generated traversal, exact counters and reached-transition prices. The
+accumulated R7 inventory is 213 endpoints in 39 modules. Final completion
+and total controller price remain open.
 
 Reuse closed M01–M16 and A1–A5 mathematics: CRT/sign completion, finite
 selection, linear algebra, lattice reduction, roots/coordinates and scalar
@@ -111,6 +114,10 @@ at entry; repeated/skipped resolves reuse its result. No successful
 transcript or supplied error-free callback is a premise.
 
 ### R7.2 — actual ambiguity-refinement loop
+
+**Source-closed:** [80 new endpoints, fifteen modules and packet receipt](SEA_REFINEMENT_WORK.md).
+Reuse this completed contract; continue R7.3. The tasks below record the
+proved packet scope, not new work to repeat.
 
 1. Construct pending indices from exactly the ambiguous observations.
    Preserve source order in verified mode and stable descending candidate

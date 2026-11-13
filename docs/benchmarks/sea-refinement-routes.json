@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-13T18:06:04.492804+00:00",
+  "recordedAtUtc": "2026-11-13T18:47:12.113502+00:00",
   "passed": true,
   "scope": "Finite exhaustive pending-order/map fixtures and isolated whole-controller arithmetic route/progress/counter checks; not a general Lean closure of R7.",
   "sourceSha256": {
@@ -47,7 +47,7 @@
     "Python/Set8/sea_refinement.py": "f9a5cdd6a7a4aa53613fad53007b178bbc7e56c9e1a5c57b127de8838787b147",
     "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d"
   },
-  "scriptSha256": "d54c5e6088d5c19c297b8d057cf34bef88e3bfca4d26a16e468fcb73ebd108c8",
+  "scriptSha256": "c16bf3bfe2de06e6c0e297fe066b0c890bf8b31a476b576b60d2ddae46dcaaf0",
   "primitives": {
     "pendingCases": 78124,
     "cacheReads": 20170,
@@ -58,15 +58,17 @@
     "scripts/check_sea_resolve_routes.py": "f92fde7b66f510ac1ddcabe10dd76595f4e733e1c86cde598e3ba25982f227ad",
     "scripts/_sea_refinement_fixture.py": "a545068b0ba11cf7c8d4a9718056ae55fdbf4aab23ee2f0ec354c4e698c5f04a"
   },
-  "csharpControllerCases": 384,
-  "pythonControllerCases": 768,
+  "csharpControllerCases": 432,
+  "pythonControllerCases": 864,
   "bothCoefficientRoutes": true,
+  "maximumRefinements": 2,
+  "controllerCasesWithRefinement": 184,
   "bothVerificationPolicies": true,
   "bothOrderingAndTableRoutes": true,
   "bothPythonGroupRoutes": true,
   "independentExhaustiveCardinalities": true,
   "exactProgressAndMetadataChecked": true,
-  "csharpTranscriptSha256": "7479cb32bbc1d4eb640dcad0ec540f8215fe3e8c843d48e9a7982c228fb26aa9",
+  "csharpTranscriptSha256": "05dfe4bac3113012e9217c4d1c9235d4b39ccaca89047396ebcdbdef21b25eab",
   "curves": [
     {
       "p": 5,
@@ -102,6 +104,11 @@
       "p": 101,
       "a": "2",
       "b": "3"
+    },
+    {
+      "p": 1009,
+      "a": "7",
+      "b": "11"
     },
     {
       "p": 13,

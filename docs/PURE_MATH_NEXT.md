@@ -5,22 +5,23 @@
 **R0-R6 are source-closed. R7 is in progress: actual refinement, first return,
 exact completion and full controller cost.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): five remaining rounds R7-R11,
-24 unfinished packets, each with its proof tasks and acceptance checks.
+23 unfinished packets, each with its proof tasks and acceptance checks.
 Execute a complete round without waiting for another instruction after
 each helper; intermediate commits preserve progress inside that round.
 
-**R7.1 is source-closed:** 63 new endpoints in eleven modules, a fresh
-standard-axiom query and 2,513 matching prerequisite pins. This closes the
-actual interleaved collection/resolve/finish schedule, unchecked fast-error
-exclusion, generated point/state domains, manual-root/Hasse entry, exact
-collector-prefix state, accepted cardinality and reached-transition prices.
-See [the collection proof map](SEA_COLLECTION_SCHEDULE_WORK.md) and
-[packet receipt](benchmarks/sea-collection-schedule-source-checkpoint.json).
-Ten endpoints pass at 2048 MiB; the other 53 and query pass at 3072 MiB with
-retained memory evidence. The unchanged native closure passes 384 C# /
-768 Python controller cases. Together with the earlier
-[70-endpoint resolve component](SEA_RESOLVE_WORK.md), R7 has 133 checked
-endpoints across 24 modules. Complete R7 remains open; next is **R7.2**.
+**R7.1 and R7.2 are source-closed.** The new refinement packet has 80
+endpoints across fifteen modules, a fresh standard-axiom query and 2,523
+matching prerequisite pins. It closes actual pending order, paid cached
+versus fresh manual residues, in-place slot preservation, first returns,
+exact counters and reached-transition prices. See
+[the refinement proof map](SEA_REFINEMENT_WORK.md) and
+[packet receipt](benchmarks/sea-refinement-source-checkpoint.json).
+Thirty-three endpoints pass at 2048 MiB; the other 47 and query pass at
+3072 MiB with retained memory evidence. Both hosts pass 78,124 ordering
+cases and 20,170 cache reads; the current controller matrix passes 432 C# /
+864 Python cases, including a two-refinement fixture. Together with the
+earlier resolve/collection packages, R7 has 213 checked endpoints across
+39 modules. Complete R7 remains open; next is **R7.3**.
 
 R6 closes all five packets in **81 exact-name endpoints across fifteen
 modules**. Source checks have zero diagnostics, the fresh 81-name query
@@ -52,18 +53,18 @@ sets are checked against independent bounded congruence/group enumeration.
 | 4 | R10 | Supported classical/controller asymptotics with explicit faster-SEA premises and complete paper/errata reconciliation. Closes A6e.2. |
 | 5 | R11 | Fresh combined source/name/axiom/hash build and consistent mathematical publication/handoff. |
 
-## Immediate R7.2 work
+## Immediate R7.3 work
 
-Start from `SEAControllerCollectionEntry.declined_state` and the exact
-full collector/cache/ordinary state. Construct actual pending indices;
-preserve verified source order and unchecked stable descending ambiguity
-order. Perform in-place singleton replacement, using the proved verified
-cache entry or the actual fresh manual Schoof call. Preserve index/modulus
-identity, trace membership and the finite decreasing measure. Price the
-pending preparation, sorting, cached reads/fresh calls, updates and every
-reached resolve. Reuse R7.1's generated domains, paid resolve and finish;
-the root/point entry is not run again. Full original-prefix envelopes and
-accumulation remain R7.4; exact final certification remains R7.3.
+Start from `SEARefinementUnvisited.none_visits_all`, actual pending-index
+completeness/uniqueness and the slot/update invariants. Prove that a final
+declined state is entirely singleton and retains the original complete
+modulus product. Execute the final verified `certifiedComplete=true`
+resolve, and handle the unchecked already-singleton/empty-pending boundary.
+Use the original selected-prefix width and existing exact-singleton/Hasse
+centering theorem to exclude the terminal source error for every matching
+budget and point-scan outcome. Reuse the actual refinement loop, its paid
+manual/cache routes and exact counts. Uniform original-prefix envelopes
+and total controller accumulation remain R7.4.
 
 R7 must prove deterministic termination with the actual cardinality on
 the valid mathematical domain, including zero fast budget, no usable
@@ -84,7 +85,7 @@ Complete SEA/1-66 acceptance is not claimed by this component exit.
 The old R7-R11 allocation was 14-27 focused hours plus build waits. Earlier
 composition work exceeded short allocations, so this historical allowance
 is retired as a current estimate. The defensible inventory is five round
-exits and 24 packet exits. Record development, failed checks and final
+exits and 23 packet exits. Record development, failed checks and final
 build waits separately; R7.5 is the mandatory measured reforecast point.
 
 Use one owned Lean compiler at a time, starting at 2048 MiB. Keep exact

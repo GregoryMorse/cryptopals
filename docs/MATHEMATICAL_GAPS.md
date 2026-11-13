@@ -1,14 +1,14 @@
 # Mathematics-first work queue
 
-## Complete matching source checkpoint — 2026-11-13
+## Actual refinement source checkpoint — 2026-11-13
 
-**R0-R6 and packet R7.1 are source-closed; R7.2 is next.** The new
-[collection package](SEA_COLLECTION_SCHEDULE_WORK.md) has 63 endpoints in
-eleven modules, a fresh standard-axiom query and 2,513 matching prerequisite
-pins. It closes actual first returns, generated domains and reached-call
-prices. Together with the earlier 70-name resolve component, R7 has 133
-checked endpoints across 24 modules. Complete R7 remains open; see
-[the packet receipt](benchmarks/sea-collection-schedule-source-checkpoint.json).
+**R0-R6, R7.1 and R7.2 are source-closed; R7.3 is next.** The new
+[refinement package](SEA_REFINEMENT_WORK.md) has 80 endpoints in fifteen
+modules, a fresh standard-axiom query and 2,523 matching prerequisite pins.
+It closes actual pending order, cached/fresh residues, in-place updates,
+slot isolation, exact counters and reached-call prices. R7 has 213 checked
+component endpoints across 39 modules. Complete R7 remains open; see
+[the packet receipt](benchmarks/sea-refinement-source-checkpoint.json).
 
 The complete signed matching
 package passes in **81 exact-name endpoints across fifteen modules**, with
@@ -24,7 +24,7 @@ The expanded native check passes 6,456 C# / 12,912 Python matching cases,
 including empty/modulus-one groups, duplicates, two-torsion points and
 negative/zero/positive candidates. Every integer budget boundary is checked.
 Follow [the five remaining rounds R7-R11](PURE_MATH_ROUNDS.md), with
-24 unfinished packets and explicit acceptance tests. R7 closes actual
+23 unfinished packets and explicit acceptance tests. R7 closes actual
 controller/cardinality/cost composition; R8/R9 parameters, R10 supported
 complexity/papers and R11 combined publication follow. The combined
 baseline remains 8,691 endpoints; complete SEA/1-66 closure stays open.
@@ -818,7 +818,7 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3's entry/certification/collector, R4's CRT/signed preparation, R5's actual point/table package and R6's full/aborted matching package are source-closed. R7 remains: actual interleaved resolve/filter/first-return schedule, ambiguity refinement and exact final completion, with the complete controller price. Reuse the [81-name R6 map](SEA_MATCHING_WORK.md); price every rejected or abandoned prefix from original inputs. |
+| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3-R6, R7.1 collection/first returns and R7.2 actual refinement are source-closed. Next R7.3 proves final singleton/certification completion; R7.4 supplies uniform original-prefix envelopes and total controller price; R7.5 audits the complete round and reforecasts. Reuse the closed source maps; price every rejected or abandoned prefix from original inputs. |
 | 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
 | 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 

@@ -9,8 +9,10 @@ prerequisite source pins match. See
 
 R0-R6 remain source-closed. This is the earlier per-call component boundary.
 The subsequent [collection package](SEA_COLLECTION_SCHEDULE_WORK.md) now
-closes R7.1 in 63 further endpoints. R7 remains the first unfinished round;
-R7.2 is next, with five remaining rounds and 24 unfinished packets in
+closes R7.1 in 63 further endpoints, and the
+[refinement package](SEA_REFINEMENT_WORK.md) closes R7.2 in another 80.
+R7 remains the first unfinished round; R7.3 is next, with five remaining
+rounds and 23 unfinished packets in
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). The earlier receipt's packet
 counts record its historical state. Full controller cost remains open.
 
