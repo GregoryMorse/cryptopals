@@ -1,34 +1,34 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Bounded prime search and characteristic skip — 2026-11-13
+## Unconditional quantitative prime product — 2026-11-13
 
-**R0–R7 and R8.1–2 are source-closed. Next: R8.3a.**
-The [actual bounded-search package](SCHOOF_NEXT_PRIME_WORK.md) checks
-36 endpoints in seven modules: least first prime, finite completion via
-Bertrand, complete rejected-candidate/entry cost, one-time characteristic
-skip, product coprimality and C# checked arithmetic domains. All sources
-and the fresh exact-name standard-axiom query pass at 2048 MiB. See
-[the source receipt](benchmarks/schoof-next-prime-source-checkpoint.json).
+**R0–R7, R8.1–2 and R8.3a are source-closed. Next: R8.3b.**
+The [quantitative product package](SCHOOF_PRIME_PRODUCT_WORK.md) checks
+19 endpoints in three modules, with fresh zero-diagnostic source checks
+and an exact-name standard-axiom query at 2048 MiB. For every `p >= 3`,
+the product of primes up to `65536+16*p.size`, excluding two and `p`,
+exceeds `8*p`, hence both source stopping targets. A generic scale theorem
+covers arbitrary selector targets. See
+[the source receipt](benchmarks/schoof-prime-product-source-checkpoint.json).
 
-Independent native sieve checks pass 2,118 next-prime cases per host and
-35 characteristic-skip selector cases per host, including invalid entry
-and checked C# overflow. No native arithmetic changed; all six delegated
-hashes match. R8 now has 61 checked component endpoints in eleven modules,
-not a fresh combined 61-name build.
+The proof derives an explicit Chebyshev lower bound and exact excluded-prime
+product comparison; it uses no empirical density law or numerical small-field
+sweep. C1 is retired without activation. The source selector is unchanged.
+R8.3b must still connect the actual generated prefix/stopping/fuel and all
+tested/emitted/skipped primes to this cutoff; R8.4 joins complete cost/domains.
 
-The [complete R7 controller milestone](SEA_CONTROLLER_WORK.md) retains
-its full 358-name audit. R8.3a–5 still supplies the quantitative prime
-product, actual stopping selector and complete domain/cost join. R9
-supplies raw-size substitutions, R10 supported complexity/all paper
-subsets/errata and R11 fresh combined publication. Entry/protocol/
-distribution/runtime reliability remains delegated.
+R8 has 80 checked component endpoints in fourteen modules, not a fresh
+combined 80-name build. Unchanged native source/checker closure matches
+2,118 next-prime and 35 skip-selector cases per host. All six delegated
+hashes match. R9 raw-size substitutions, R10 supported complexity/all
+paper subsets/errata, R11 fresh combined publication and delegated parent
+reliability remain open.
 
-Follow the [ordered execution plan](PURE_MATH_ROUNDS.md): **24 rounds
-remain in four milestones**, with per-round work cards/evidence gates.
-Current provisional allowances total 22.25–49 focused hours plus build
-waits; reforecast at R8.5. All 43 paper entries remain scheduled. The
-published combined baseline stays 8,691. Complete R8/SEA/1–66 acceptance
-is still open. Dated older notices below are historical.
+Follow the [ordered plan](PURE_MATH_ROUNDS.md): **23 execution rounds remain
+in four milestones**. Provisional allowances total 20.25–44 focused hours
+plus build waits, with the next reforecast at R8.5. All 43 paper entries
+remain scheduled. The published combined baseline stays 8,691. Whole
+R8/SEA/1–66 acceptance remains open. Dated older notices below are historical.
 
 The paper reconciliation remains R10.4a P1–P15, R10.4b P16–P24,
 R10.4c P25–P36 plus P30a, R10.4d P37–P41 plus P40a, then R10.4e exact

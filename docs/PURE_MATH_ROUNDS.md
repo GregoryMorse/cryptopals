@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-13 after the complete R8.2 bounded-search/skip round. This is the
+Updated 2026-11-13 after the complete R8.3a quantitative prime-product round. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -8,10 +8,10 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 
 ## Current position and fixed order
 
-**24 execution rounds remain, in four milestones: R8 → R9 → R10 → R11.**
-**R0–R7 / A6d.2e.5 and R8.1–2 are source-closed**; the next execution round is **R8.3a**.
+**23 execution rounds remain, in four milestones: R8 → R9 → R10 → R11.**
+**R0–R7 / A6d.2e.5, R8.1–2 and R8.3a are source-closed**; the next execution round is **R8.3b**.
 The earlier plan's 22 remaining coarse packets were expanded into
-30 bounded rounds; R7.4a–c, R7.5 and R8.1–2 are now checked. Total controller pricing, prime-product/stopping
+30 bounded rounds; R7.4a–c, R7.5, R8.1–2 and R8.3a are now checked. Total controller pricing, prime-product/stopping
 composition, raw-height substitution and the entire paper audit each
 receive explicit subdivisions. This is a scope breakdown, not new claims
 that previously closed mathematics is missing. Complete R7 is closed for its selected-prefix mathematical domain; R8–R11 and delegated parent obligations remain open.
@@ -26,18 +26,18 @@ may span turns, with committed checked progress and its exit still open.
 
 | Order | Milestone and final deliverable | Source gate | Current uncertainty |
 | --- | --- | --- | --- |
-| 1 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Quantitative prime-product estimate and small-field/native integer boundaries |
+| 1 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Actual generated stopping/cost join and small-field/native integer boundaries |
 | 2 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
 | 3 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
 | 4 | R11: fresh combined mathematical source/name/axiom/hash audit and consistent handoff | Mathematical publication | Build duration and registration consistency |
 
-The fixed base inventory was 30 acceptance exits, with 24 currently open,
+The fixed base inventory was 30 acceptance exits, with 23 currently open,
 not a promise that every
 uninspected paper subset is already proved. R10.4a–e must expose and repair
 any missing required pure mathematics. Additions require an exact missing
 statement and a count revision, never an unreported scope expansion.
 The old 14–27 hour allowance is retired. The current provisional planning
-allowance is **22.25–49 focused hours**, with a per-round breakdown below.
+allowance is **20.25–44 focused hours**, with a per-round breakdown below.
 The R7.5 reforecast below distinguishes measured compiler time from
 unknown past active development; future allowances remain judgment-based.
 Record development, failed checks and final build waits separately.
@@ -55,7 +55,6 @@ publication/reconciliation row, a checked manifest with no invented theorems.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R8.3a | Pinned `Chebyshev.theta_ge`, `theta_eq_log_primorial`, `SchoofElementaryBound`, `SEAElkiesPrimeBound`. Choose explicit conservative thresholds and settle the finite small range. | Quantitative prime-product inequality in original field bit size, excluding two and the field characteristic. Bertrand alone is insufficient. Activate C1 only for an exact missing inequality. |
 | R8.3b | R8.2–3a plus `SchoofAuxiliaryPrefix` and actual selector policies. Execute stopping guards/fuel and emitted/skipped primes. | Generated distinct coprime prefix with sufficient width, bounded length/largest tested prime/product overshoot, including a final unused next-prime call. Cover both stopping targets. |
 | R8.4 | Substitute R8.3b into classical entry, R3 collector and R7 controller. Follow the source guards for typed prime and strict kernel domains. | Selector premises discharged from original supported inputs and complete selector cost. Handle small fields through their actual branches; no unjustified universal `ell<p`. |
 | R8.5 | Exact-name/source/native boundary audit of R8.1–4; inspect representability and exceptional routes. | Auxiliary-parameter proof map/receipt and commit. No ideal prime stream, density assumption or missing rejected-test fee. |
@@ -90,13 +89,13 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **24 acceptance rounds, not 24 short agent turns**. Each must
+These are **23 acceptance rounds, not 23 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
 The current allowances cover hands-on proof/edit/audit work. They exclude
-unattended compiler/build waits, both inactive contingencies and newly
+unattended compiler/build waits, inactive C2 and newly
 evidenced required paper mathematics. They are provisional estimates from
 the inspected statement structure, not measured promises. Each subsequent
 milestone replaces them with a forecast using actual development,
@@ -105,7 +104,6 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R8.3a | 2–5 | Quantitative primorial constants and small range |
 | R8.3b | 1–3 | Actual stopping/skip/fuel and final unused search |
 | R8.4 | 1–2 | Small fields and selector join in both algorithms |
 | R8.5 | 0.5–1 | Selector signatures and boundary evidence |
@@ -129,10 +127,11 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **22.25–49 plus build waits** | Reforecast at R8.5; no unproved new research assumed |
+| **Total** | **20.25–44 plus build waits** | Reforecast at R8.5; no unproved new research assumed |
 
-R7.5 and R8.1–2 are complete; the next planning checkpoint is after R8.5.
-The main mathematical risk is R8.3a, followed by R9.2a–b. Paper rounds
+R7.5, R8.1–2 and R8.3a are complete; the next planning checkpoint is after R8.5.
+R8.3a has discharged the quantitative inequality. The next risks are
+R8.3b–4 actual selector/domain composition and R9.2a–b raw heights. Paper rounds
 are bounded coverage checks and short compositions of existing mathematics
 unless an exact omission is demonstrated. Record any such omission before
 revising the round count or forecast; do not silently turn an audit into
@@ -154,7 +153,7 @@ At the R7.5 exit its allowance was retired. Its then-remaining
 unattended build waits, inactive C1/C2 and any newly demonstrated required
 paper omission. This arithmetic precision describes the allowance sum,
 not forecast confidence to a quarter-hour. R8.1–2 were planned as structural transports
-over the inspected native loops; R8.3a still needs a quantitative bound
+over the inspected native loops; at that checkpoint R8.3a still needed a quantitative bound
 from the pinned `theta_ge` statement, and R9.2 still needs complete raw-height
 composition. Their broader ranges remain appropriate; no evidence justifies
 shrinking them because R7's final query passed. The next measured reforecast
@@ -174,10 +173,19 @@ R8.2 now closes actual bounded search and the characteristic skip:
 36 endpoints/seven modules, **216.516 successful source compiler seconds**,
 a fresh **16.015-second** query, 2,118 next-prime cases per host and
 35 skip-selector fixtures per host, all Lean checks at 2048 MiB. Removing
-its 1–2 hour allowance leaves the current **24 rounds / 22.25–49 focused
+its 1–2 hour allowance left the then-remaining **24 rounds / 22.25–49 focused
 hours**. Retained failed/warning runs are separate evidence; compiler
-durations do not replace active development time. R8.3a remains the main
-immediate mathematical uncertainty; no new contingency has been activated.
+durations do not replace active development time. At that checkpoint R8.3a
+was the main immediate uncertainty; the following exit discharges it.
+
+R8.3a now closes the formerly risky quantitative product: 19 endpoints
+in three modules, **270.043 successful source compiler seconds** and a fresh
+**17.251-second** query, all at 2048 MiB. Removing its 2–5 hour
+allowance leaves **23 rounds / 20.25–44 focused hours**. The exact padded
+linear bound and generic arbitrary-target corollary retire C1 without an
+extra round. No new native arithmetic changed; existing native evidence is
+reused only through matching source/checker pins. Other future allowances
+remain provisional; reforecast the selector/height work at R8.5.
 
 For an aggressive push, execute a complete acceptance row and immediately
 take the next dependency-ready row. Do not end a turn simply because one
@@ -323,7 +331,7 @@ bounded. Both hosts follow the same value/first-return semantics.
 **Source-closed:** [21 new endpoints, five modules and packet receipt](SEA_COMPLETION_WORK.md).
 The actual source-shaped controller terminates with the finite curve
 cardinality under the selected-prefix readiness/width premises. Reuse this
-contract together with the closed R7.4a–c interfaces and full R7 receipt; the current next round is R8.3a.
+contract together with the closed R7.4a–c interfaces and full R7 receipt; the current next round is R8.3b.
 The tasks below record the proved scope.
 
 1. Prove the exhausted refinement state is entirely singleton and retains
@@ -354,7 +362,7 @@ is a caller premise.
 **R7.4b is source-closed:** [65 endpoints, twelve modules and receipt](SEA_UNIFORM_PRICES_WORK.md).
 Actual pending/cache/slot/counter, scalar/inverse/CRT, restriction/finish,
 guarded preparation, complete/aborted matching, filtering and resolver/call
-prices now use original auxiliary/public envelopes. Their R7.4c sum and R7.5 milestone audit are checked; the current next round is **R8.3a**.
+prices now use original auxiliary/public envelopes. Their R7.4c sum and R7.5 milestone audit are checked; the current next round is **R8.3b**.
 
 **R7.4c is source-closed:** [19 endpoints, six modules and receipt](SEA_CONTROLLER_TOTAL_WORK.md).
 Actual weighted loop accumulation, complete selected-prefix cost/cardinality
@@ -390,7 +398,7 @@ callback, exact-residue oracle or successful-match premise remains.
 ### R7.5 — complete exit and mandatory reforecast
 
 **Source-closed:** [complete 358-endpoint/68-module controller map and receipt](SEA_CONTROLLER_WORK.md).
-The following records the completed exit. R8.1–2 are also closed; continue R8.3a.
+The following records the completed exit. R8.1–2 and R8.3a are also closed; continue R8.3b.
 
 1. Inventory the exact R7 roots/names from resolve, collection, refinement,
    completion, envelope, uniform-price and total-controller receipts.
@@ -419,7 +427,7 @@ classical policy and the odd-prefix policy where implemented.
 ### R8.1 — manual primality tests
 
 **Source-closed:** [25 endpoints/four modules, complete manual source semantics/work and native receipt](SCHOOF_TRIAL_PRIME_WORK.md).
-The following records its completed scope. R8.2 is also closed; continue R8.3a.
+The following records its completed scope. R8.2 and R8.3a are also closed; continue R8.3b.
 
 1. Read the two actual manual predicates and the closed
    `SchoofPrimeSearch.trial_prime_correct`. Model the hosts' actual
@@ -441,7 +449,7 @@ without randomness or an external primality library in the proof route.
 ### R8.2 — bounded next-prime traversal
 
 **Source-closed:** [36 endpoints/seven modules, least-prime/skip semantics and complete source cost](SCHOOF_NEXT_PRIME_WORK.md).
-The following records its completed scope. Continue R8.3a.
+The following records its completed scope. R8.3a is also closed; continue R8.3b.
 
 1. Read each actual next-prime loop. Transport R8.1 to every visited
    candidate; use `SchoofPrimeSearch.next_prime_exists` as the finite
@@ -460,6 +468,10 @@ The following records its completed scope. Continue R8.3a.
 the source's terminal search error is unreachable on the stated domain.
 
 ### R8.3a — quantitative prime product
+
+**Source-closed:** [19 endpoints/three modules and unconditional excluded-prime product receipt](SCHOOF_PRIME_PRODUCT_WORK.md).
+The padded linear cutoff covers both stopping targets and arbitrary generic targets. No small-range sweep or C1 activation was needed.
+The following records completed work. Continue R8.3b.
 
 1. Inspect the pinned library statements `Chebyshev.theta_ge` and
    `theta_eq_log_primorial`, the existing elementary/Hasse targets and
@@ -825,21 +837,21 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ## Bounded contingencies and scope changes
 
-**C1, after R8.3 if needed:** one additional round for the exact missing
-quantitative prime-product inequality and finite excluded-prime corollaries.
-State that inequality, existing library/theorem search result and intended
-proof before activating it. Bertrand's finite search bound alone must not
-be presented as the stronger field-size estimate required for an exponent.
+**C1 retired without activation at R8.3a:** the [quantitative product receipt](SCHOOF_PRIME_PRODUCT_WORK.md) supplies the exact formerly missing
+inequality and excluded-prime corollaries. Its original trigger was one
+additional round for a specifically missing quantitative inequality.
+The required field-size estimate is now proved; it was not inferred from
+Bertrand's weaker finite-search bound. A different new omission requires
+its own evidenced statement and explicit count/forecast revision.
 
 **C2, during R9/R10 if needed:** one additional round for a specifically
 missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **24 remain in four
-milestones** after R7.4a–c, R7.5 and R8.1–2. C1/C2 may add one precisely scoped execution round
-each, making 25 or 26 remaining if their
-recorded triggers occur; they are not already active. Any other new
+The initial base schedule was 30 execution rounds; **23 remain in four
+milestones** after R7.4a–c, R7.5, R8.1–2 and R8.3a. C1 is retired without activation. C2 may add one precisely scoped execution
+round, making 24 remaining only if its recorded trigger occurs; it is inactive. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit
 count/forecast revision. Do not hide an unbounded research project inside
