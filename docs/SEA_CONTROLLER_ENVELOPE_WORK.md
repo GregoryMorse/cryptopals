@@ -5,7 +5,8 @@ six modules**, with zero-diagnostic source checks, a fresh exact-name
 standard-axiom query and 2,543 matching prerequisite pins, with source/native
 pins checked too. See
 [the envelope receipt](benchmarks/sea-envelope-source-checkpoint.json).
-Next is **R7.4b**, substitution into uniform reached-call arithmetic prices.
+The subsequent [R7.4b uniform-price package](SEA_UNIFORM_PRICES_WORK.md) is
+now source-closed. Next is **R7.4c**, actual whole-controller accumulation.
 The full R7 milestone and complete 1–66 goal remain open.
 
 ## Original parameters and public contract
@@ -96,12 +97,12 @@ evidence; the general envelope is proved in Lean.
 The actual refinement/complete-controller envelope still requires the
 original skeleton's `PrimeReady` domain. R8 must derive the selected prefix
 from original supported input. Width sufficiency is needed by the prior
-cardinality theorem, not by these size bounds. R7.4b substitutes the new
-envelopes into paid reached-call prices; R7.4c sums all loops and once-only
+cardinality theorem, not by these size bounds. R7.4b has now substituted
+the envelopes into paid reached-call prices; R7.4c must sum all loops and once-only
 entry. R9 substitutes field/coefficient sizes; R10 establishes supported
 asymptotics and paper coverage; R11 performs fresh combined publication.
 
-R7 now has **274 checked component endpoints in 50 modules**. This is
+At the R7.4a checkpoint, R7 had **274 checked component endpoints in 50 modules**. This is
 an accumulated component inventory, not a fresh combined 274-name audit.
 The published combined baseline stays **8,691** until R11. Delegated
 protocol/distribution/host reliability and the whole-challenge 2^-128

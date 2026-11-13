@@ -41,8 +41,9 @@ This closes the refinement phase's contract. The subsequent
 [R7.3 package](SEA_COMPLETION_WORK.md) now closes final singleton/certification
 completion and deterministic actual cardinality. The uniform
 original-selected envelope is now source-closed in
-[R7.4a](SEA_CONTROLLER_ENVELOPE_WORK.md); uniform reached-call pricing and
-the whole-controller sum remain R7.4b–c. The milestone audit/reforecast
+[R7.4a](SEA_CONTROLLER_ENVELOPE_WORK.md), and
+[R7.4b](SEA_UNIFORM_PRICES_WORK.md) now closes uniform reached-call pricing.
+The whole-controller sum remains R7.4c. The milestone audit/reforecast
 remains R7.5. Complete R7/SEA/1–66
 closure is not claimed here.
 

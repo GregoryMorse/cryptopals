@@ -1,31 +1,30 @@
 # Remaining curve-counter cost mathematics
 
-## Uniform controller-state envelope — 2026-11-13
+## Uniform paid-call prices — 2026-11-13
 
-**R0–R6, R7.1–R7.3 and R7.4a are source-closed. Next: R7.4b.**
-The [new envelope package](SEA_CONTROLLER_ENVELOPE_WORK.md) has 40 endpoints
-across six modules, a fresh standard-axiom query and 2,543 matching
-prerequisite pins. Original-selected bounds cover every collection prefix,
-reached refinement, first return and final state: observations/cache/witness/
-pending storage and widths, modulus-product divisibility and all reached
-call/matching counters. No observed-state size or successful transcript is
-a premise. See [the receipt](benchmarks/sea-envelope-source-checkpoint.json).
+**R0–R6, R7.1–R7.3 and R7.4a–b are source-closed. Next: R7.4c.**
+The [new uniform-price package](SEA_UNIFORM_PRICES_WORK.md) has 65 endpoints
+across twelve modules, a fresh standard-axiom query and 2,550 matching
+prerequisite pins. Every actual pending/cache/slot/counter, scalar/inverse/
+CRT, literal finish, guarded preparation, complete/aborted collision scan,
+filtering and resolver/controller call now has an original-input price.
+The source precheck gates construction counts by the public limit; rejected
+products pay their actual prefix. See
+[the receipt](benchmarks/sea-uniform-prices-source-checkpoint.json).
 
-R7 now has 274 checked component endpoints in 50 modules. R7.4b substitutes
-the envelope into uniform paid-call prices; R7.4c sums the actual loops and
-once-only entry; R7.5 audits/reforecasts the complete milestone. Both policies'
-deterministic actual-cardinality theorem remains source-closed in R7.3 under
-the explicit ready/wide selector premises. No Python/C# arithmetic changed;
-the full source/checker closure matches the existing 432 C# / 864 Python
-receipt, and all six delegated source hashes match.
+R7 now has 339 checked component endpoints in 62 modules. R7.4c must sum
+the actual loops, all retained/discarded work and once-only entry; R7.5
+audits/reforecasts the complete milestone. Deterministic actual cardinality
+remains source-closed under the explicit ready/wide selected-prefix premises.
+Native arithmetic is unchanged; its full source/checker closure matches
+the 432 C# / 864 Python receipt, and all six delegated hashes match.
 
-Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **29 bounded
-execution rounds remain in five milestones**, including selector/parameter/
-complexity work, all 43 paper entries/errata and fresh combined publication.
-The original 30-round hour allowance is a historical planning baseline;
-R7.5 supplies the mandatory measured reforecast. The published combined
-baseline stays 8,691. Complete SEA/1–66 acceptance remains open. Dated older
-notices below are historical.
+Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **28 execution
+rounds remain in five milestones**, including selector/parameter/complexity
+work, all 43 paper entries/errata and fresh combined publication. The initial
+30-round hour allowance is historical; R7.5 supplies the measured reforecast.
+The published combined baseline stays 8,691. Complete R7/SEA/1–66 acceptance
+remains open. Dated older notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 
