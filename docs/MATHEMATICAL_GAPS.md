@@ -1,29 +1,31 @@
 # Mathematics-first work queue
 
-## Exact controller completion checkpoint — 2026-11-13
+## Uniform controller-state envelope — 2026-11-13
 
-**R0–R6 and R7.1–R7.3 are source-closed. Next: R7.4a.** The new
-[exact-completion package](SEA_COMPLETION_WORK.md) has 21 endpoints across
-five modules, a fresh standard-axiom query and 2,537 matching prerequisite
-pins. Both policies return the actual finite curve cardinality under the
-explicit ready/wide selected-prefix premises, including zero matching
-budget and an empty point scan. The unchecked empty-pending path is covered
-by actual last-resolve provenance; no fictitious final call is added.
-See [the receipt](benchmarks/sea-completion-source-checkpoint.json).
+**R0–R6, R7.1–R7.3 and R7.4a are source-closed. Next: R7.4b.**
+The [new envelope package](SEA_CONTROLLER_ENVELOPE_WORK.md) has 40 endpoints
+across six modules, a fresh standard-axiom query and 2,543 matching
+prerequisite pins. Original-selected bounds cover every collection prefix,
+reached refinement, first return and final state: observations/cache/witness/
+pending storage and widths, modulus-product divisibility and all reached
+call/matching counters. No observed-state size or successful transcript is
+a premise. See [the receipt](benchmarks/sea-envelope-source-checkpoint.json).
 
-R7 has 234 checked component endpoints in 44 modules. Uniform
-original-selected-prefix envelopes and the complete controller price remain
-R7.4a–c; the R7.5 milestone audit/reforecast follows. Native arithmetic is
-unchanged: its full source/checker closure still matches the existing
-432 C# / 864 Python receipt. All six delegated hashes are preserved.
+R7 now has 274 checked component endpoints in 50 modules. R7.4b substitutes
+the envelope into uniform paid-call prices; R7.4c sums the actual loops and
+once-only entry; R7.5 audits/reforecasts the complete milestone. Both policies'
+deterministic actual-cardinality theorem remains source-closed in R7.3 under
+the explicit ready/wide selector premises. No Python/C# arithmetic changed;
+the full source/checker closure matches the existing 432 C# / 864 Python
+receipt, and all six delegated source hashes match.
 
-Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **30 bounded
-execution rounds in five milestones**, covering controller cost, actual
-prime selection, all parameter substitutions, supported complexity,
-all 43 paper entries/errata and fresh combined publication. Each round has
-its exact contract, dependencies, boundary cases and evidence gate. The
-published combined baseline remains 8,691; complete SEA/1–66 acceptance
-is not claimed. Dated older notices below are historical.
+Follow the [detailed execution plan](PURE_MATH_ROUNDS.md): **29 bounded
+execution rounds remain in five milestones**, including selector/parameter/
+complexity work, all 43 paper entries/errata and fresh combined publication.
+The original 30-round hour allowance is a historical planning baseline;
+R7.5 supplies the mandatory measured reforecast. The published combined
+baseline stays 8,691. Complete SEA/1–66 acceptance remains open. Dated older
+notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 
@@ -813,7 +815,7 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3–R6 and R7.1–R7.3 are source-closed, including deterministic actual cardinality and final completion. Next R7.4a–c supplies uniform original-prefix envelopes and total controller price; R7.5 audits the complete milestone and reforecasts. Reuse the closed source maps; price every rejected or abandoned prefix from original inputs. |
+| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3–R6 and R7.1–R7.3 are source-closed, including deterministic actual cardinality and final completion. R7.4a now supplies the uniform original-selected envelope and counters. Next R7.4b–c supplies uniform paid-call prices and their whole-controller sum; R7.5 audits/reforecasts the complete milestone. Reuse the closed source maps; price every rejected or abandoned prefix from original inputs. |
 | 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
 | 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 

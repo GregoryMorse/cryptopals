@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-13 after the complete R7.3 packet. This is the
+Updated 2026-11-13 after the complete R7.4a execution round. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -8,10 +8,10 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 
 ## Current position and fixed order
 
-**30 execution rounds remain, in five milestones: R7 → R8 → R9 → R10 → R11.**
-R7.1–R7.3 are source-closed; the next execution round is **R7.4a**.
-The earlier plan's 22 remaining coarse packets are expanded below into
-30 bounded rounds: total controller pricing, prime-product/stopping
+**29 execution rounds remain, in five milestones: R7 → R8 → R9 → R10 → R11.**
+R7.1–R7.3 and R7.4a are source-closed; the next execution round is **R7.4b**.
+The earlier plan's 22 remaining coarse packets were expanded into
+30 bounded rounds; R7.4a is now checked. Total controller pricing, prime-product/stopping
 composition, raw-height substitution and the entire paper audit each
 receive explicit subdivisions. This is a scope breakdown, not new claims
 that previously closed mathematics is missing. Complete R7 remains open.
@@ -32,7 +32,8 @@ may span turns, with committed checked progress and its exit still open.
 | 4 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
 | 5 | R11: fresh combined mathematical source/name/axiom/hash audit and consistent handoff | Mathematical publication | Build duration and registration consistency |
 
-The fixed base inventory is 30 acceptance exits, not a promise that every
+The fixed base inventory was 30 acceptance exits, with 29 currently open,
+not a promise that every
 uninspected paper subset is already proved. R10.4a–e must expose and repair
 any missing required pure mathematics. Additions require an exact missing
 statement and a count revision, never an unreported scope expansion.
@@ -41,7 +42,7 @@ reforecast point; use the planning allowances below only for prioritization.
 Record development, failed checks and final build waits separately.
 Theorem counts and unequal round counts are not percentages complete.
 
-## Exact ordered execution rounds
+## Exact remaining execution rounds
 
 Each row is one independently closable mathematical or publication exit.
 Its dependencies are the closed receipts and all earlier rows unless a
@@ -53,7 +54,6 @@ publication/reconciliation row, a checked manifest with no invented theorems.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R7.4a | `SEAControllerCompletionMeaning`, R3 collector and R7 refinement domains. Derive uniform bounds for every reached observation/cache/pending slot from the original selected list, including all retained candidate lengths, moduli, canonical residues and counters. | A generated-state envelope, valid after each early return, declined prefix and refinement. No observed-state size is a premise. |
 | R7.4b | Substitute R7.4a into `SEAControllerCollectionCallWork`, `SEARefinementStepWork`, `SEAResolveCompleteWork`, pending/index prices and `SEAControllerExactTail.complete_cost`. | One uniform reached-call budget for every collector/resolve/refinement/final-finish branch. Include increment, copy, sorting, repeated validation, discarded matching and retained-work fees. |
 | R7.4c | Sum R7.4b along the actual first-return loops and join the already paid root/curve/point entry. Reuse R7.3 cardinality. | A full finite controller budget from original curve inputs, selected auxiliaries and public limits, with termination/cardinality for both policies. Entry once; cached values not charged as fresh; zero budget and empty point list included. |
 | R7.5 | Fresh R7 name/source/axiom/dependency check, current native closure and protected pins; inspect every remaining premise in the complete theorem. | Close A6d.2e.5, save controller map/receipt, commit and reforecast R8–R11 using actual statement complexity and measured work. No selector or size premise silently discharged. |
@@ -94,12 +94,15 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are initial **focused-work allowances**, excluding unattended build
+The table retains the **initial 30-round baseline**, before R7.4a closed.
+There are now 29 remaining exits. Its hour ranges are not a measured current
+remaining-time estimate. R7.5 replaces them with a measured forecast.
+These initial focused-work allowances exclude unattended build
 waits, unexpected new paper mathematics and both contingencies. They are
 planning ranges, not measured completion promises. The concrete inventory
 is firmer than the hour ranges; R7.5 replaces these with measured forecasts.
 
-| Milestone | Execution rounds left | Initial allowance | Main uncertainty |
+| Milestone | Rounds at baseline | Initial allowance | Main uncertainty |
 | --- | ---: | ---: | --- |
 | R7 | 4 | 6–12 hours | Uniform budgets and one-time/retained accounting composition |
 | R8 | 6 | 6–14 hours | Explicit prime-product thresholds and finite small cases |
@@ -161,9 +164,11 @@ The [80-endpoint refinement package](SEA_REFINEMENT_WORK.md) now closes
 R7.2: actual pending indices/order, cached/fresh residues, slot isolation,
 generated traversal, exact counters and reached-transition prices. The
 R7.3 now closes exact completion in [21 further endpoints and five modules](SEA_COMPLETION_WORK.md).
-The accumulated R7 component inventory is 234 endpoints in 44 modules.
-Total controller pricing remains open. These are component receipts, not
-a newly built combined 234-name audit.
+R7.4a now closes the uniform generated-state envelope in
+[40 further endpoints across six modules](SEA_CONTROLLER_ENVELOPE_WORK.md).
+The accumulated R7 component inventory is 274 endpoints in 50 modules.
+Uniform reached-call pricing and total controller accumulation remain open.
+These are component receipts, not a newly built combined 274-name audit.
 
 Reuse closed M01–M16 and A1–A5 mathematics: CRT/sign completion, finite
 selection, linear algebra, lattice reduction, roots/coordinates and scalar
@@ -265,6 +270,12 @@ unreachable on the valid domain with a sufficient selected prefix.
 Execute three acceptance rounds: **R7.4a generated-state envelope →
 R7.4b uniform reached-call budgets → R7.4c whole-controller sum**.
 Do not count a local transition estimate as the whole controller price.
+
+**R7.4a is source-closed:** [40 endpoints, six modules and receipt](SEA_CONTROLLER_ENVELOPE_WORK.md).
+It derives original-selected bounds for every actual prefix/refinement/final
+state, candidate/cache/witness/pending storage and widths, modulus-product
+divisibility and all reached call/matching counters. Reuse this invariant;
+continue **R7.4b**, then R7.4c. No observed-state size is a caller premise.
 
 1. Compose once-only R3/R5 entry, every collector prefix, repeated resolve,
    pending preparation, exact refinement and final finish.
@@ -542,8 +553,9 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The base schedule is **30 execution rounds in five milestones**. C1/C2
-may add one precisely scoped execution round each, making 31 or 32 if their
+The initial base schedule was 30 execution rounds; **29 remain in five
+milestones** after R7.4a. C1/C2 may add one precisely scoped execution round
+each, making 30 or 31 remaining if their
 recorded triggers occur; they are not already active. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit

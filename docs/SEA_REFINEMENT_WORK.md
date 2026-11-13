@@ -39,9 +39,11 @@ transcript, successful cache read or exact-residue oracle.
 
 This closes the refinement phase's contract. The subsequent
 [R7.3 package](SEA_COMPLETION_WORK.md) now closes final singleton/certification
-completion and deterministic actual cardinality. Uniform
-original-selected-prefix envelopes and complete controller pricing remain
-R7.4a–c; the milestone audit/reforecast remains R7.5. Complete R7/SEA/1–66
+completion and deterministic actual cardinality. The uniform
+original-selected envelope is now source-closed in
+[R7.4a](SEA_CONTROLLER_ENVELOPE_WORK.md); uniform reached-call pricing and
+the whole-controller sum remain R7.4b–c. The milestone audit/reforecast
+remains R7.5. Complete R7/SEA/1–66
 closure is not claimed here.
 
 ## Exact source contracts

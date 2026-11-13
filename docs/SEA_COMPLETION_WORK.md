@@ -6,8 +6,9 @@ checks have zero diagnostics, the fresh 21-name query uses only standard
 axioms, and all 2,537 prerequisite pins match. See the
 [completion receipt](benchmarks/sea-completion-source-checkpoint.json).
 
-The complete R7 milestone remains open: next is **R7.4a**, the first of
-three total-price composition rounds in the
+The subsequent [R7.4a envelope package](SEA_CONTROLLER_ENVELOPE_WORK.md)
+is now source-closed. The complete R7 milestone remains open: next is
+**R7.4b**, uniform reached-call pricing, then R7.4c total accumulation in the
 [remaining mathematics plan](PURE_MATH_ROUNDS.md). This package adds
 deterministic completion; it does not claim the whole controller's
 original-input arithmetic budget or the full 1–66 reliability goal.
@@ -75,8 +76,8 @@ proves that error unreachable on the stated domain.
 
 The final-tail budget includes resolve, literal finish checks, fresh
 modulus construction and order arithmetic. It still uses generated state
-sizes and the actual trace: R7.4a–c must replace these by uniform
-original-selected-prefix envelopes and sum all source work. R9 then
+sizes and the actual trace: R7.4a supplies uniform original-selected-prefix
+envelopes; R7.4b–c must substitute them and sum all source work. R9 then
 substitutes sizes from the original field and signed coefficients.
 
 ## Verification and reuse
