@@ -1,5 +1,12 @@
 # SEA refinement: actual indices, exact residues and in-place updates
 
+Current milestone: **R7 / A6d.2e.5 is source-closed** in the
+[complete controller map](SEA_CONTROLLER_WORK.md), with a fresh full
+358-name standard-axiom audit. Continue R8.1 in
+[the ordered plan](PURE_MATH_ROUNDS.md). The component details below
+record their earlier checkpoint; selection, parameters, complexity and
+whole-challenge reliability retain their explicit boundaries.
+
 Checkpoint: 2026-11-13. **R7.2 is source-closed in 80 new endpoints across
 fifteen modules**, with zero-diagnostic source checks, a fresh 80-name
 standard-axiom query and 2,523 matching prerequisite pins. See

@@ -1,5 +1,12 @@
 # SEA resolve: current proof map
 
+Current milestone: **R7 / A6d.2e.5 is source-closed** in the
+[complete controller map](SEA_CONTROLLER_WORK.md), with a fresh full
+358-name standard-axiom audit. Continue R8.1 in
+[the ordered plan](PURE_MATH_ROUNDS.md). The component details below
+record their earlier checkpoint; selection, parameters, complexity and
+whole-challenge reliability retain their explicit boundaries.
+
 Checkpoint: 2026-11-13. This is **partial R7 work**, not complete controller
 closure. The per-call resolve component has **70 endpoints across thirteen
 modules**, with zero-diagnostic source checks and a fresh exact-name

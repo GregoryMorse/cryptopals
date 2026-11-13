@@ -1,31 +1,34 @@
 # Mathematics-first work queue
 
-## Whole-controller accumulation — 2026-11-13
+## Complete controller milestone — 2026-11-13
 
-**R0–R6, R7.1–R7.3 and R7.4a–c are source-closed. Next: R7.5.**
-The [new complete-controller package](SEA_CONTROLLER_TOTAL_WORK.md) has
-19 endpoints across six modules, zero-diagnostic source checks, a fresh
-standard-axiom query and 2,573 matching prerequisite pins. It sums actual
-first-return collection and uniquely indexed refinement, all retained work,
-once-only original entry and the final certified tail. See
-[the receipt](benchmarks/sea-controller-total-source-checkpoint.json).
+**R0–R7 / A6d.2e.5 are source-closed. Next: R8.1.**
+The [complete controller map](SEA_CONTROLLER_WORK.md) covers 358 distinct
+endpoints in 68 modules, with a fresh full exact-name standard-axiom query,
+2,511 matching prerequisite source pins and pinned root artifacts. The
+68 zero-diagnostic component source checks are reused by matching current
+sources/imports, not relabelled as a fresh source rebuild. See
+[the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 
-R7 now has 358 checked component endpoints in 68 modules. R7.5 still audits
-and reforecasts the complete milestone. The selected-prefix core returns
-actual cardinality with the complete finite budget under explicit ready/wide
-premises; the original entry wrapper additionally requires entry acceptance.
-Selector cost/readiness/width, raw-size substitution and delegated sampler/
-field-validation reliability remain explicit boundaries.
+Actual first-return collection, computed pending refinement, exact final
+completion and complete work plus retained work now compose for both
+policies. Original entry/root/curve/point preparation is paid once. Selected
+readiness/width and selector cost remain R8; original-input substitutions
+remain R9. Outer entry completion still requires actual entry acceptance;
+sampler/field/protocol reliability remains delegated.
 
-Native arithmetic is unchanged: its complete source/checker closure matches
+No native arithmetic changed: the complete source/checker closure matches
 432 C# / 864 Python cases, and all six delegated hashes match. Follow the
-[detailed execution plan](PURE_MATH_ROUNDS.md): **27 execution rounds remain
-in five milestones**, with ordered work cards, exact exits, dependencies and
-per-round planning allowances. The provisional allowance is 25–55 focused
-hours plus build waits; R7.5 supplies the mandatory measured reforecast.
-All 43 paper entries/errata and fresh combined publication are included.
-The published combined baseline stays 8,691. Complete R7/SEA/1–66 acceptance
-remains open. Dated older notices below are historical.
+[ordered execution plan](PURE_MATH_ROUNDS.md): **26 rounds remain in four
+milestones**, with per-round work cards and evidence gates. The revised
+provisional allowance is 24.25–53 focused hours plus build waits; exact
+past active development time is unavailable and is not inferred from
+compiler durations. All 43 paper entries/errata remain scheduled.
+
+The published combined baseline stays 8,691 until R11's fresh combined
+source build. Two mathematical source gates remain: A6e.1 parameters and
+A6e.2 supported asymptotics/paper coverage. Whole SEA/1–66 acceptance is
+still open. Dated older notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 
@@ -804,10 +807,10 @@ reference/pair component is documented in
 
 | Order | Gap | Concrete proof exit |
 | --- | --- | --- |
-| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical counter arithmetic is now closed in the boundary map below; next is SEA controller/fallback coefficient cost. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
+| 1 | A6d.2: full counter arithmetic cost | Pair/zero-query arithmetic (79 endpoints), point arithmetic blocks (61), full point branches (65), scalar/candidate loops (33) and complete constructed attempts (38) are closed. This closes A6d.2a and A6d.2b. A6d.2c.1 reached operands/global checks (50) are also closed. A6d.2c.2a proper-factor construction (92 endpoints) is closed. A6d.2c.2b whole-norm coefficient/sign construction (80 endpoints) is also closed, completing A6d.2c.2. A6d.2c.3a/b close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [Full native validation](SCHOOF_RETRY_VALIDATION.md) now closes A6d.2c.3c.3 and the complete A6d.2c retry gate. A6d.2d classical and A6d.2e.5 SEA controller arithmetic are source-closed; next are original-input selector/size parameters and supported asymptotics. See [the cost-gap map](SCHOOF_COUNTER_COST_GAPS.md). |
 | 2 | A6e: parameter bounds | Bound actual auxiliary-prime search and selected polynomial degrees in field bit size, then derive the precise supported asymptotic. Two ordered exits A6e.1-2 are specified in [the same map](SCHOOF_COUNTER_COST_GAPS.md). |
 
-### Three remaining mathematical source gates
+### Two remaining mathematical source gates
 
 The complete [Elkies parent](SEA_ELKIES_PARENT_ATTEMPT_WORK.md) and
 [Atkin parent](SEA_ATKIN_PARENT_WORK.md) source packages are closed for
@@ -815,12 +818,11 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6d.2e.5: complete controller/fallback arithmetic | R3–R6 and R7.1–R7.3 are source-closed, including deterministic actual cardinality and final completion. R7.4a–b now supply the uniform original-selected envelope/counters and complete paid-call prices. R7.4c now supplies their actual whole-controller sum and once-only entry; R7.5 audits/reforecasts the complete milestone. Reuse the closed source maps; price every rejected or abandoned prefix from original inputs. |
-| 2 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
-| 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
+| 1 | A6e.1: actual parameter bounds | R8-R9: all tested/emitted auxiliaries, both stopping policies, excluded/characteristic primes, last overshoot and every degree/precision/raw height/cache/modulus substitution in original field size. |
+| 2 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 
 R11 is the separate fresh combined publication gate. Follow
-[the five-remaining-round plan](PURE_MATH_ROUNDS.md); mathematical source
+[the 26-round execution plan](PURE_MATH_ROUNDS.md); mathematical source
 publication alone does not close the separately delegated mixed parent
 challenge obligations.
 

@@ -1,5 +1,12 @@
 # SEA: complete selected-prefix controller cost
 
+Current milestone: **R7 / A6d.2e.5 is source-closed** in the
+[complete controller map](SEA_CONTROLLER_WORK.md), with a fresh full
+358-name standard-axiom audit. Continue R8.1 in
+[the ordered plan](PURE_MATH_ROUNDS.md). The component details below
+record their earlier checkpoint; selection, parameters, complexity and
+whole-challenge reliability retain their explicit boundaries.
+
 Checkpoint: 2026-11-13. **R7.4c is source-closed in 19 endpoints across six
 modules.** All sources have zero diagnostics; a fresh exact-name query
 checks standard axioms only. The receipt pins 2,573 prerequisite sources:

@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-13 after the complete R7.4c execution round. This is the
+Updated 2026-11-13 after the complete R7.5 milestone audit. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -8,13 +8,13 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 
 ## Current position and fixed order
 
-**27 execution rounds remain, in five milestones: R7 → R8 → R9 → R10 → R11.**
-R7.1–R7.3 and R7.4a–c are source-closed; the next execution round is **R7.5**.
+**26 execution rounds remain, in four milestones: R8 → R9 → R10 → R11.**
+**R0–R7 / A6d.2e.5 are source-closed**; the next execution round is **R8.1**.
 The earlier plan's 22 remaining coarse packets were expanded into
-30 bounded rounds; R7.4a–c are now checked. Total controller pricing, prime-product/stopping
+30 bounded rounds; R7.4a–c and R7.5 are now checked. Total controller pricing, prime-product/stopping
 composition, raw-height substitution and the entire paper audit each
 receive explicit subdivisions. This is a scope breakdown, not new claims
-that previously closed mathematics is missing. Complete R7 remains open.
+that previously closed mathematics is missing. Complete R7 is closed for its selected-prefix mathematical domain; R8–R11 and delegated parent obligations remain open.
 
 Use the existing IDs, rather than restarting a second numbering scheme.
 R7–R11 name milestones; IDs such as R7.4a name execution rounds. The older
@@ -26,21 +26,20 @@ may span turns, with committed checked progress and its exit still open.
 
 | Order | Milestone and final deliverable | Source gate | Current uncertainty |
 | --- | --- | --- | --- |
-| 1 | R7: actual first-return/refinement controller, deterministic cardinality and total arithmetic cost | A6d.2e.5 | Complete milestone premise/evidence audit and reforecast; the total price now passes |
-| 2 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Quantitative prime-product estimate and small-field/native integer boundaries |
-| 3 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
-| 4 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
-| 5 | R11: fresh combined mathematical source/name/axiom/hash audit and consistent handoff | Mathematical publication | Build duration and registration consistency |
+| 1 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Quantitative prime-product estimate and small-field/native integer boundaries |
+| 2 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
+| 3 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
+| 4 | R11: fresh combined mathematical source/name/axiom/hash audit and consistent handoff | Mathematical publication | Build duration and registration consistency |
 
-The fixed base inventory was 30 acceptance exits, with 27 currently open,
+The fixed base inventory was 30 acceptance exits, with 26 currently open,
 not a promise that every
 uninspected paper subset is already proved. R10.4a–e must expose and repair
 any missing required pure mathematics. Additions require an exact missing
 statement and a count revision, never an unreported scope expansion.
 The old 14–27 hour allowance is retired. The current provisional planning
-allowance is **25–55 focused hours**, with a per-round breakdown below.
-R7.5 is the mandatory measured reforecast point; these are judgment-based
-allowances, not time inferred from final successful compiler durations.
+allowance is **24.25–53 focused hours**, with a per-round breakdown below.
+The R7.5 reforecast below distinguishes measured compiler time from
+unknown past active development; future allowances remain judgment-based.
 Record development, failed checks and final build waits separately.
 Theorem counts and unequal round counts are not percentages complete.
 
@@ -56,7 +55,6 @@ publication/reconciliation row, a checked manifest with no invented theorems.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R7.5 | Fresh R7 name/source/axiom/dependency check, current native closure and protected pins; inspect every remaining premise in the complete theorem. | Close A6d.2e.5, save controller map/receipt, commit and reforecast R8–R11 using actual statement complexity and measured work. No selector or size premise silently discharged. |
 | R8.1 | `SchoofPrimeSearch`, actual `schoof_primes.py` / `SchoofPrimes.cs` guards. Model visited divisors and first rejection. | Manual trial division accepts iff prime and has a complete raw-input cost, including <2, squares, even rejection and both guard arithmetic schedules. |
 | R8.2 | R8.1 plus Bertrand / existing `next_prime_exists`. Model the actual first-success candidate loop. | Least accepted prime, finite rejected-candidate cost, characteristic skip and source counter representability. Include previous=1 and exact doubling/increment boundaries. |
 | R8.3a | Pinned `Chebyshev.theta_ge`, `theta_eq_log_primorial`, `SchoofElementaryBound`, `SEAElkiesPrimeBound`. Choose explicit conservative thresholds and settle the finite small range. | Quantitative prime-product inequality in original field bit size, excluding two and the field characteristic. Bertrand alone is insufficient. Activate C1 only for an exact missing inequality. |
@@ -94,7 +92,7 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **27 acceptance rounds, not 27 short agent turns**. Each must
+These are **26 acceptance rounds, not 26 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
@@ -102,14 +100,13 @@ its ID and unfinished exit across sessions. A helper lemma alone is progress.
 The current allowances cover hands-on proof/edit/audit work. They exclude
 unattended compiler/build waits, both inactive contingencies and newly
 evidenced required paper mathematics. They are provisional estimates from
-the inspected statement structure, not measured promises. R7.5 and each
-later milestone replace them with a forecast using actual development,
+the inspected statement structure, not measured promises. Each subsequent
+milestone replaces them with a forecast using actual development,
 failures and build time recorded separately. No extra exhaustive RC4 or
 large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R7.5 | 0.75–2 | Complete accumulated R7 premise/evidence audit |
 | R8.1 | 1–2 | Actual host divisor progression versus reference scan |
 | R8.2 | 1–2 | First-success traversal and checked integer boundaries |
 | R8.3a | 2–5 | Quantitative primorial constants and small range |
@@ -136,15 +133,37 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **25–55 plus build waits** | Reforecast at R7.5; no unproved new research assumed |
+| **Total** | **24.25–53 plus build waits** | Reforecast at R8.5; no unproved new research assumed |
 
-The first planning checkpoint is after R7.5; the next is after R8.5.
+R7.5 is complete; the next planning checkpoint is after R8.5.
 The main mathematical risk is R8.3a, followed by R9.2a–b. Paper rounds
 are bounded coverage checks and short compositions of existing mathematics
 unless an exact omission is demonstrated. Record any such omission before
 revising the round count or forecast; do not silently turn an audit into
 a new research project. This keeps the work measurable without promising
 that an uninspected claim is already proved.
+
+### R7.5 reforecast evidence
+
+The seven current component receipts contain 68 successful source checks
+totalling **1,849.016 compiler seconds**, and previous exact-name queries
+totalling **418.245 seconds**. The new full 358-name query took
+**328.859 seconds** at the configured 3072 MiB cap. R7.5 hash-matches those
+prior sources and pins artifacts before/after the fresh query; it does not
+claim a fresh 68-module source rebuild. Past active development timing is
+incomplete, and source-check durations are not used as a substitute.
+
+The original R7.5 allowance is retired after its exit. The remaining
+26 per-round allowances sum to **24.25–53 focused hours**, excluding
+unattended build waits, inactive C1/C2 and any newly demonstrated required
+paper omission. This arithmetic precision describes the allowance sum,
+not forecast confidence to a quarter-hour. R8.1–2 are structural transports
+over the inspected native loops; R8.3a still needs a quantitative bound
+from the pinned `theta_ge` statement, and R9.2 still needs complete raw-height
+composition. Their broader ranges remain appropriate; no evidence justifies
+shrinking them because R7's final query passed. The next measured reforecast
+is R8.5. R11's full build duration is estimated only after its actual
+registration/preflight inventory is known.
 
 For an aggressive push, execute a complete acceptance row and immediately
 take the next dependency-ready row. Do not end a turn simply because one
@@ -162,8 +181,8 @@ failed checks, successful compiler time and external wait separately;
 public theorem signatures and remaining premises; exact source/dependency
 and native pins; zero-diagnostic check; standard-axiom query; commit; and
 the next ID. Do not reconstruct unavailable past development timings from
-the final successful compiler's duration. R7.5 and every later milestone
-recompute remaining rounds and allowance from this record.
+the final successful compiler's duration. Every later milestone
+recomputes remaining rounds and allowance from this record.
 
 The whole 2^-128 requirement remains per challenge and includes wrong
 answers, no answer, budget exhaustion and false calibration/rejection
@@ -245,7 +264,7 @@ matching C# `SeaPointCount` branches. Do not restart CRT or group geometry.
 ### R7.1 — interleaved collection and first return
 
 **Source-closed:** [63 new endpoints, eleven modules and packet receipt](SEA_COLLECTION_SCHEDULE_WORK.md).
-Reuse this completed contract at the current R7.5 audit. The tasks below record the
+Reuse this completed contract in the closed R7 milestone and R8 selector join. The tasks below record the
 proved packet scope, not new work to repeat.
 
 1. Finish root resolve counter/host agreement and the exact cheap
@@ -268,7 +287,7 @@ transcript or supplied error-free callback is a premise.
 ### R7.2 — actual ambiguity-refinement loop
 
 **Source-closed:** [80 new endpoints, fifteen modules and packet receipt](SEA_REFINEMENT_WORK.md).
-Reuse this completed contract at R7.5. The tasks below record the
+Reuse this completed contract in the closed R7 milestone and R8 selector join. The tasks below record the
 proved packet scope, not new work to repeat.
 
 1. Construct pending indices from exactly the ambiguous observations.
@@ -290,7 +309,7 @@ bounded. Both hosts follow the same value/first-return semantics.
 **Source-closed:** [21 new endpoints, five modules and packet receipt](SEA_COMPLETION_WORK.md).
 The actual source-shaped controller terminates with the finite curve
 cardinality under the selected-prefix readiness/width premises. Reuse this
-contract together with the closed R7.4a–c interfaces; proceed to R7.5.
+contract together with the closed R7.4a–c interfaces and full R7 receipt; proceed to R8.1.
 The tasks below record the proved scope.
 
 1. Prove the exhausted refinement state is entirely singleton and retains
@@ -315,13 +334,13 @@ Do not count a local transition estimate as the whole controller price.
 It derives original-selected bounds for every actual prefix/refinement/final
 state, candidate/cache/witness/pending storage and widths, modulus-product
 divisibility and all reached call/matching counters. Reuse this invariant;
-reuse its composition with the closed R7.4b–c proofs at **R7.5**. No observed-state size
+reuse its composition in the closed **R7.5** milestone. No observed-state size
 is a caller premise.
 
 **R7.4b is source-closed:** [65 endpoints, twelve modules and receipt](SEA_UNIFORM_PRICES_WORK.md).
 Actual pending/cache/slot/counter, scalar/inverse/CRT, restriction/finish,
 guarded preparation, complete/aborted matching, filtering and resolver/call
-prices now use original auxiliary/public envelopes. Their R7.4c sum is checked; continue **R7.5**.
+prices now use original auxiliary/public envelopes. Their R7.4c sum and R7.5 milestone audit are checked; continue **R8.1**.
 
 **R7.4c is source-closed:** [19 endpoints, six modules and receipt](SEA_CONTROLLER_TOTAL_WORK.md).
 Actual weighted loop accumulation, complete selected-prefix cost/cardinality
@@ -355,6 +374,9 @@ controller; no point availability, prime-type frequency, cheap group
 callback, exact-residue oracle or successful-match premise remains.
 
 ### R7.5 — complete exit and mandatory reforecast
+
+**Source-closed:** [complete 358-endpoint/68-module controller map and receipt](SEA_CONTROLLER_WORK.md).
+The following records the completed exit. Continue R8.1.
 
 1. Inventory the exact R7 roots/names from resolve, collection, refinement,
    completion, envelope, uniform-price and total-controller receipts.
@@ -794,9 +816,9 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **27 remain in five
-milestones** after R7.4a–c. C1/C2 may add one precisely scoped execution round
-each, making 28 or 29 remaining if their
+The initial base schedule was 30 execution rounds; **26 remain in four
+milestones** after R7.4a–c and R7.5. C1/C2 may add one precisely scoped execution round
+each, making 27 or 28 remaining if their
 recorded triggers occur; they are not already active. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit

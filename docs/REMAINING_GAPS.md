@@ -1,31 +1,34 @@
 # Remaining work, in challenge order
 
-## Whole-controller accumulation — 2026-11-13
+## Complete controller milestone — 2026-11-13
 
-**R0–R6, R7.1–R7.3 and R7.4a–c are source-closed. Next: R7.5.**
-The [new complete-controller package](SEA_CONTROLLER_TOTAL_WORK.md) has
-19 endpoints across six modules, zero-diagnostic source checks, a fresh
-standard-axiom query and 2,573 matching prerequisite pins. It sums actual
-first-return collection and uniquely indexed refinement, all retained work,
-once-only original entry and the final certified tail. See
-[the receipt](benchmarks/sea-controller-total-source-checkpoint.json).
+**R0–R7 / A6d.2e.5 are source-closed. Next: R8.1.**
+The [complete controller map](SEA_CONTROLLER_WORK.md) covers 358 distinct
+endpoints in 68 modules, with a fresh full exact-name standard-axiom query,
+2,511 matching prerequisite source pins and pinned root artifacts. The
+68 zero-diagnostic component source checks are reused by matching current
+sources/imports, not relabelled as a fresh source rebuild. See
+[the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 
-R7 now has 358 checked component endpoints in 68 modules. R7.5 still audits
-and reforecasts the complete milestone. The selected-prefix core returns
-actual cardinality with the complete finite budget under explicit ready/wide
-premises; the original entry wrapper additionally requires entry acceptance.
-Selector cost/readiness/width, raw-size substitution and delegated sampler/
-field-validation reliability remain explicit boundaries.
+Actual first-return collection, computed pending refinement, exact final
+completion and complete work plus retained work now compose for both
+policies. Original entry/root/curve/point preparation is paid once. Selected
+readiness/width and selector cost remain R8; original-input substitutions
+remain R9. Outer entry completion still requires actual entry acceptance;
+sampler/field/protocol reliability remains delegated.
 
-Native arithmetic is unchanged: its complete source/checker closure matches
+No native arithmetic changed: the complete source/checker closure matches
 432 C# / 864 Python cases, and all six delegated hashes match. Follow the
-[detailed execution plan](PURE_MATH_ROUNDS.md): **27 execution rounds remain
-in five milestones**, with ordered work cards, exact exits, dependencies and
-per-round planning allowances. The provisional allowance is 25–55 focused
-hours plus build waits; R7.5 supplies the mandatory measured reforecast.
-All 43 paper entries/errata and fresh combined publication are included.
-The published combined baseline stays 8,691. Complete R7/SEA/1–66 acceptance
-remains open. Dated older notices below are historical.
+[ordered execution plan](PURE_MATH_ROUNDS.md): **26 rounds remain in four
+milestones**, with per-round work cards and evidence gates. The revised
+provisional allowance is 24.25–53 focused hours plus build waits; exact
+past active development time is unavailable and is not inferred from
+compiler durations. All 43 paper entries/errata remain scheduled.
+
+The published combined baseline stays 8,691 until R11's fresh combined
+source build. Two mathematical source gates remain: A6e.1 parameters and
+A6e.2 supported asymptotics/paper coverage. Whole SEA/1–66 acceptance is
+still open. Dated older notices below are historical.
 
 ## Historical R2 checkpoint
 
@@ -1110,8 +1113,9 @@ Earlier preparation details are in [the local arithmetic map](SCHOOF_DIVISION_NO
 [the memo proof map](SCHOOF_MEMO_SCHEDULE_WORK.md). See
 [the Frobenius map](SCHOOF_FROBENIUS_WORK.md) and
 [the complete construction map](SCHOOF_CONSTRUCTION_WORK.md).
-Three remaining arithmetic/complexity exits cover SEA controller/fallback
-composition, actual prime/degree parameters and the supported asymptotic.
+The complete SEA controller/fallback arithmetic exit is source-closed in
+[the R7 milestone](SEA_CONTROLLER_WORK.md). Two source gates remain: actual
+prime/degree/raw-size parameters and supported asymptotics/paper coverage.
 A6d.2d.1 now closes 43 CRT/inverse/centering/root endpoints, with
 703 native integer cases per host. Its subsequent composition is now closed:
 A6d.2d.2 also closes 48 two-torsion/post-primality guard endpoints, including
