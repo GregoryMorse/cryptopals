@@ -1,0 +1,51 @@
+import SchoofSelectorPrimeProducts
+import SchoofOddSelectorProgram
+import SchoofOddSelectorDomain
+import SchoofOddSelectorMeaning
+import SchoofSelectorUniformPrices
+import SchoofOddSelectorWork
+import SchoofOddSelectorPublic
+import SchoofSelectorSearchPotential
+import SchoofOddSelectorCounters
+import SchoofSelectorPrefixFacts
+
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.product_two
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.product_mono
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.next_set
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.next_product
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.narrow_cursor
+#print axioms Cryptopals.SchoofSelectorPrimeProducts.narrow_next
+#print axioms Cryptopals.SchoofOddSelectorProgram.invalid_field
+#print axioms Cryptopals.SchoofOddSelectorProgram.checked_fuel_overflow
+#print axioms Cryptopals.SchoofOddSelectorDomain.initial
+#print axioms Cryptopals.SchoofOddSelectorDomain.positive
+#print axioms Cryptopals.SchoofOddSelectorDomain.narrow_previous
+#print axioms Cryptopals.SchoofOddSelectorDomain.advance
+#print axioms Cryptopals.SchoofOddSelectorMeaning.loop_complete
+#print axioms Cryptopals.SchoofOddSelectorMeaning.compute_complete
+#print axioms Cryptopals.SchoofSelectorUniformPrices.fee_mono
+#print axioms Cryptopals.SchoofSelectorUniformPrices.auxiliary_budget_mono
+#print axioms Cryptopals.SchoofSelectorUniformPrices.auxiliary_call
+#print axioms Cryptopals.SchoofSelectorUniformPrices.checked_cost
+#print axioms Cryptopals.SchoofSelectorUniformPrices.append_cost
+#print axioms Cryptopals.SchoofSelectorUniformPrices.increment_cost
+#print axioms Cryptopals.SchoofSelectorUniformPrices.product_cost
+#print axioms Cryptopals.SchoofSelectorUniformPrices.terminal_cost
+#print axioms Cryptopals.SchoofSelectorUniformPrices.step_cost
+#print axioms Cryptopals.SchoofOddSelectorWork.loop_complete_cost
+#print axioms Cryptopals.SchoofOddSelectorWork.complete_cost
+#print axioms Cryptopals.SchoofOddSelectorPublic.fuel_bits
+#print axioms Cryptopals.SchoofOddSelectorPublic.generic_fuel_fits
+#print axioms Cryptopals.SchoofOddSelectorPublic.curve_fuel_fits
+#print axioms Cryptopals.SchoofOddSelectorPublic.generic_complete
+#print axioms Cryptopals.SchoofOddSelectorPublic.curve_complete
+#print axioms Cryptopals.SchoofOddSelectorPublic.curve_complete_bits
+#print axioms Cryptopals.SchoofSelectorSearchPotential.advance
+#print axioms Cryptopals.SchoofOddSelectorCounters.searches_potential
+#print axioms Cryptopals.SchoofOddSelectorCounters.tests_bound
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.all_after
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.increasing
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.unique
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.prime_and_distinct
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.compute_searches
+#print axioms Cryptopals.SchoofSelectorPrefixFacts.compute_tests
