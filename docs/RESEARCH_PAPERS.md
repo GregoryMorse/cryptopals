@@ -1,42 +1,35 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Unconditional quantitative prime product — 2026-11-13
+## Checked odd-selector component and complete remaining plan — 2026-11-14
 
-**R0–R7, R8.1–2 and R8.3a are source-closed. Next: R8.3b.**
-The [quantitative product package](SCHOOF_PRIME_PRODUCT_WORK.md) checks
-19 endpoints in three modules, with fresh zero-diagnostic source checks
-and an exact-name standard-axiom query at 2048 MiB. For every `p >= 3`,
-the product of primes up to `65536+16*p.size`, excluding two and `p`,
-exceeds `8*p`, hence both source stopping targets. A generic scale theorem
-covers arbitrary selector targets. See
-[the source receipt](benchmarks/schoof-prime-product-source-checkpoint.json).
+**R0–R7, R8.1–2 and R8.3a remain source-closed. R8.3b is in progress.**
+Its [odd-selector component](SCHOOF_ODD_SELECTOR_WORK.md) now has 40 checked
+endpoints in ten modules, committed in `55372a86`, with zero-diagnostic
+source checks and a fresh exact-name standard-axiom query at 2048 MiB.
+See [the receipt](benchmarks/schoof-odd-selector-source-checkpoint.json).
+Actual bounded searches generate the prefix; completion, post-fuel width,
+overshoot, full arithmetic fee and global search/test counts are proved.
 
-The proof derives an explicit Chebyshev lower bound and exact excluded-prime
-product comparison; it uses no empirical density law or numerical small-field
-sweep. C1 is retired without activation. The source selector is unchanged.
-R8.3b must still connect the actual generated prefix/stopping/fuel and all
-tested/emitted/skipped primes to this cutoff; R8.4 joins complete cost/domains.
+R8.3b still needs the classical leading-two/final-unused-search model,
+typed-prefix readiness bridge and complete maximum-tested-prime interface.
+R8.4 must join both counters and expose explicit manual-search/manual-root
+original-entry routes, preserving the current probable-prime references.
+R8 now has 120 checked component endpoints in 24 modules; this is not a
+fresh combined 120-name audit. Whole R8/SEA/1–66 acceptance remains open.
 
-R8 has 80 checked component endpoints in fourteen modules, not a fresh
-combined 80-name build. Unchanged native source/checker closure matches
-2,118 next-prime and 35 skip-selector cases per host. All six delegated
-hashes match. R9 raw-size substitutions, R10 supported complexity/all
-paper subsets/errata, R11 fresh combined publication and delegated parent
-reliability remain open.
+The [complete detailed plan](PURE_MATH_ROUNDS.md) has **23 remaining
+execution rounds in four milestones**. Every round has dependencies,
+deliverables, ordered steps, validation and a next-round instruction.
+R8 has three exits left, R9 six, R10 nine and R11 five. Remaining-work
+allowances are 22.25–47 focused hours plus build waits, with reforecast at
+R8.5. All 43 paper IDs and mathematical probability/errata obligations
+are assigned. No round was closed for this partial checkpoint.
 
-Follow the [ordered plan](PURE_MATH_ROUNDS.md): **23 execution rounds remain
-in four milestones**. Provisional allowances total 20.25–44 focused hours
-plus build waits, with the next reforecast at R8.5. All 43 paper entries
-remain scheduled. The published combined baseline stays 8,691. Whole
-R8/SEA/1–66 acceptance remains open. Dated older notices below are historical.
-
-The paper reconciliation remains R10.4a P1–P15, R10.4b P16–P24,
-R10.4c P25–P36 plus P30a, R10.4d P37–P41 plus P40a, then R10.4e exact
-coverage/errata/reliability reconciliation: exactly 43 IDs. Every required
-subset needs exact manual-route/theorem mappings and explicit assumptions.
-Required missing pure mathematics is repaired before closure. Conditional
-RC4 laws and delegated protocol/recovery composition remain explicit;
-empirical support is not an unconditional population theorem.
+Unchanged native leaf source/checker closure matches 2,118 next-prime
+and 35 skip-selector cases per host; no whole-selector native run is claimed.
+All six delegated hashes match. Conditional RC4 and delegated parent
+protocol/distribution/recovery obligations remain explicit. The published
+combined baseline stays 8,691 until R11. Older dated notices are historical.
 
 ## Complete Atkin parent source checkpoint - 2026-11-05
 

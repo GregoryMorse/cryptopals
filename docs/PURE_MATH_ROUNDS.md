@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-13 after the complete R8.3a quantitative prime-product round. This is the
+Updated 2026-11-14 after the checked R8.3b odd-selector component. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -10,6 +10,11 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 
 **23 execution rounds remain, in four milestones: R8 → R9 → R10 → R11.**
 **R0–R7 / A6d.2e.5, R8.1–2 and R8.3a are source-closed**; the next execution round is **R8.3b**.
+R8.3b has [40 checked component endpoints in ten modules](SCHOOF_ODD_SELECTOR_WORK.md),
+committed in `55372a86`: odd-selector completion, full cost and global
+search/test counts. The classical policy and typed bridge remain open.
+R8 has 120 checked component endpoints in 24 modules; no fresh combined
+120-name audit or whole-R8 closure is claimed.
 The earlier plan's 22 remaining coarse packets were expanded into
 30 bounded rounds; R7.4a–c, R7.5, R8.1–2 and R8.3a are now checked. Total controller pricing, prime-product/stopping
 composition, raw-height substitution and the entire paper audit each
@@ -37,7 +42,7 @@ uninspected paper subset is already proved. R10.4a–e must expose and repair
 any missing required pure mathematics. Additions require an exact missing
 statement and a count revision, never an unreported scope expansion.
 The old 14–27 hour allowance is retired. The current provisional planning
-allowance is **20.25–44 focused hours**, with a per-round breakdown below.
+allowance is **22.25–47 focused hours**, with a per-round breakdown below.
 The R7.5 reforecast below distinguishes measured compiler time from
 unknown past active development; future allowances remain judgment-based.
 Record development, failed checks and final build waits separately.
@@ -53,10 +58,40 @@ the mathematical contracts below, rather than guessed filenames, define
 the deliverables. Each row gets an exact-name receipt or, for a pure
 publication/reconciliation row, a checked manifest with no invented theorems.
 
+### Coverage of the entire remaining mathematical ledger
+
+The current gap ledger has two open source gates, A6e.1 and A6e.2, followed
+by publication. The older M01–M16/A1–A5 component exits remain closed on
+their stated domains. Reuse their receipts; reopen a component only when
+an exact counterexample, missing required premise or paper result is found.
+
+| Remaining obligation | Rounds that must discharge it | Closure evidence |
+| --- | --- | --- |
+| Actual generated primes, stopping, skips, tested/emitted values and selector fees | R8.3b–R8.5 | Actual two-policy reports; typed readiness/width; original-entry manual routes; boundary receipt. |
+| All original-input parameters: auxiliary, degree, precision, raw height, cache, CRT, table and storage | R9.1–R9.5 | Complete parameter-producer graph and both full budgets in original inputs. This closes A6e.1. |
+| Implemented arithmetic model and both supported asymptotic bounds | R10.1–R10.3 | Exact size variables, cost conversions and complete classical/controller theorems. |
+| Every required research-paper subset, mathematical probability amplification and paper/challenge errata | R10.4a–R10.5 | Exactly 43 paper IDs, result mappings, explicit laws/events and repaired required omissions. Together with asymptotics this closes A6e.2. |
+| Fresh combined source/name/axiom/hash verification and consistent publication | R11.1–R11.5 | Deduplicated registration, fresh combined build, release receipt and exact delegated handoff. |
+
+Protocol/oracle interpretation, cryptographic distribution hypotheses,
+native compiler/runtime behavior and mixed parent recovery guarantees stay
+in the delegated ledger. Their reusable algebra, finite counting and
+amplification mathematics are checked in the paper rounds. Conditional
+premises remain visible; this boundary cannot close an open mixed challenge.
+
+R8.3b has [40 checked odd-selector endpoints](SCHOOF_ODD_SELECTOR_WORK.md).
+Its classical leading-two/final-unused-search model, typed-prefix bridge
+and complete maximum-tested-prime interface still have to pass. **No
+execution round was removed for this partial checkpoint.** All following
+cards have a dependency, concrete deliverable, ordered steps and validation
+gate. “Next” means continue immediately after that gate.
+
+### Ordered acceptance register
+
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
 | R8.3b | R8.2–3a plus `SchoofAuxiliaryPrefix` and actual selector policies. Execute stopping guards/fuel and emitted/skipped primes. | Generated distinct coprime prefix with sufficient width, bounded length/largest tested prime/product overshoot, including a final unused next-prime call. Cover both stopping targets. |
-| R8.4 | Substitute R8.3b into classical entry, R3 collector and R7 controller. Follow the source guards for typed prime and strict kernel domains. | Selector premises discharged from original supported inputs and complete selector cost. Handle small fields through their actual branches; no unjustified universal `ell<p`. |
+| R8.4 | Substitute R8.3b into classical entry, R3 collector and R7 controller. Add explicit manual-search/manual-root entry routes while retaining references; follow typed-prime/strict-kernel guards. | Original-input selector premises and complete cost. Check both hosts' manual/reference routes and small fields; no unjustified universal `ell<p`. |
 | R8.5 | Exact-name/source/native boundary audit of R8.1–4; inspect representability and exceptional routes. | Auxiliary-parameter proof map/receipt and commit. No ideal prime stream, density assumption or missing rejected-test fee. |
 | R9.1 | R8 generated counts/widths and current classical/SEA per-component budgets. Prove needed budget monotonicity. | Substitute auxiliary length/width/test/skip/overshoot parameters in both order algorithms; no externally supplied favorable prime counts. |
 | R9.2a | Closed eta seed/power-sum/Newton/extraction/generator receipts and `SEAEtaNewtonHeights`. Compose their actual integer and modular generation routes. | Original-input series precision, degrees and every unreduced integer coefficient/partial-sum height used by the actual eta schedules. Canonical output size does not bound raw temporaries. |
@@ -104,8 +139,8 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R8.3b | 1–3 | Actual stopping/skip/fuel and final unused search |
-| R8.4 | 1–2 | Small fields and selector join in both algorithms |
+| R8.3b | 2–4 | Remaining classical policy/final unused search, typed bridge and maximum-tested interface |
+| R8.4 | 2–4 | Explicit manual original-entry routes, small fields and selector/core join |
 | R8.5 | 0.5–1 | Selector signatures and boundary evidence |
 | R9.1 | 1–2 | Price monotonicity and auxiliary substitutions |
 | R9.2a | 2–4 | Raw integer eta/Newton partial-sum heights |
@@ -127,7 +162,7 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **20.25–44 plus build waits** | Reforecast at R8.5; no unproved new research assumed |
+| **Total** | **22.25–47 plus build waits** | Reforecast at R8.5; no unproved new research assumed |
 
 R7.5, R8.1–2 and R8.3a are complete; the next planning checkpoint is after R8.5.
 R8.3a has discharged the quantitative inequality. The next risks are
@@ -137,6 +172,15 @@ unless an exact omission is demonstrated. Record any such omission before
 revising the round count or forecast; do not silently turn an audit into
 a new research project. This keeps the work measurable without promising
 that an uninspected claim is already proved.
+
+The 2026-11-14 revision raises only the immediate R8.3b/R8.4 allowances:
+the odd-selector component is checked, but the classical policy is still
+unmodeled here, and the native classical helper is a probable-prime
+reference requiring an explicit manual entry route. Other allowances are
+unchanged. These are remaining-work estimates, not elapsed measurements
+or a completion-date promise. Decimal precision comes from the short audit
+rows. Record active work from now on; keep unknown historical time unknown
+rather than replacing it with compiler seconds.
 
 ### R7.5 reforecast evidence
 
@@ -492,6 +536,14 @@ usable by the actual selector in original field bit size.
 
 ### R8.3b — actual generated stopping prefix
 
+**Dependency:** Closed R8.1–R8.3a and the checked odd-selector component.
+
+**Deliverable:** Actual odd/classical selection contracts: generated lists, strict product width, finite work and original-input count/size bounds.
+
+**Validation:** Charge the classical final raw next-prime call before the width recheck, even when its unused result is the characteristic. Convert the actual list to typed auxiliaries and derive readiness; no supplied candidate stream or free search callback remains.
+
+**Next:** R8.4.
+
 1. Follow the actual odd-prefix fuel/product guards and the classical
    leading-two policy. Carry ordered distinct primes, characteristic
    exclusion, exact accumulated product and the next-prime cursor.
@@ -510,9 +562,21 @@ favorable primes, a density assumption or an unpriced ideal prime stream.
 
 ### R8.4 — domains and complete selector cost
 
+**Dependency:** Complete R8.3b, R3 collection and R7 controller receipts.
+
+**Deliverable:** Original-entry completion/cost contracts for both curve counters using explicit manual-search/manual-root proof routes in both hosts.
+
+**Validation:** Original inputs discharge selection readiness/width and accepted-kernel domains. Isolated manual/reference comparisons cover both targets, small fields, characteristic skips and checked overflow. Refresh changed native source/checker pins.
+
+**Next:** R8.5.
+
 1. Instantiate the classical and SEA original-entry reports with R8.3b's
    actual generated prefix. Discharge their ready/wide/coprime premises;
    join selection between the source's actual root and point phases.
+   The classical `_next_prime`/`NextPrime` helpers currently use the retained
+   probable-prime reference. Add explicit bounded manual-search/manual-root
+   entry routes without removing efficient references. Model and check the
+   route each entry actually exposes; R8.2 does not prove the old helper.
 2. Derive strict kernel domains at their actual accepted guards, reusing
    `SEAElkiesPrimeBound`. Do not assert every selected `ell` is below `p`.
 3. Follow small-field and late-rejection paths to the already proved
@@ -526,6 +590,14 @@ favorable primes, a density assumption or an unpriced ideal prime stream.
 from original inputs; no valid small-field case is removed for convenience.
 
 ### R8.5 — complete selector exit
+
+**Dependency:** All R8.1–R8.4 exits, including manual native entry routes.
+
+**Deliverable:** `CURVE_AUXILIARY_PARAMETERS_WORK.md`, its exact-name source receipt and numerical-domain table; closed R8 milestone.
+
+**Validation:** Every selected/tested/count/cost premise has a generated producer, native changes have fresh isolated evidence, and all six delegated hashes match. Reforecast the remaining rows.
+
+**Next:** R9.1.
 
 1. Audit R8.1–4's public signatures against the actual native entry points,
    numeric domains, small-field paths and both stopping policies.
@@ -546,6 +618,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R9.1 — auxiliary substitutions
 
+**Dependency:** Closed R8 and the complete classical/controller prices.
+
+**Deliverable:** Parameter map and checked substitutions for length, largest tested/emitted prime, bit widths, skips and modulus overshoot in both prices, using original field/target settings.
+
+**Validation:** Inspect every selected-list/maximum/count argument. No observed favorable count, supplied prime list or omitted search fee remains. Preserve cardinality semantics.
+
+**Next:** R9.2a.
+
 1. Inventory every auxiliary parameter in `SchoofCounterSelectedWork`,
    the classical complete price, R7's budget and the component receipts:
    selected length, maximum/index width, tested count and product width.
@@ -559,6 +639,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    R9.2–4. Do not change the already closed cardinality semantics.
 
 ### R9.2a — eta/Newton degrees, precision and raw heights
+
+**Dependency:** R9.1 and closed seed/power-sum/Newton/extraction/generator receipts.
+
+**Deliverable:** Degree/precision/allocation and unreduced-height bounds for both coefficient routes and both Newton schedules, with complete generator prices in original inputs.
+
+**Validation:** Enumerate every raw accumulator before reduction or exact division, including rejected attempts. Each price argument has a producer; a canonical output cannot certify raw temporaries.
+
+**Next:** R9.2b.
 
 1. Read the closed eta seed/power-sum/Newton/extraction/generator maps and
    `SEAEtaNewtonHeights`. List every degree, precision and coefficient-width
@@ -575,6 +663,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R9.2b — kernel, quotient, torsion and fallback heights
 
+**Dependency:** R9.2a and closed Elkies/Atkin/classical component contracts.
+
+**Deliverable:** Original-input degree/height and complete attempt/residue budgets for root, ODE/kernel, quotient/Frobenius, signs and recursive retries.
+
+**Validation:** Cover rejected roots/kernels, all retry children and exact fallback. Inspect characteristic guards and retained/rebuilt objects; no successful fast-path premise supplies the bound.
+
+**Next:** R9.3.
+
 1. Enumerate remaining size premises in the closed Elkies parent,
    Atkin parent, quotient/Frobenius and classical torsion/retry receipts.
 2. Instantiate them with R9.2a's generated relation bounds. Derive root,
@@ -588,6 +684,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    raw height merely from the final reduced coefficient size.
 
 ### R9.3 — retained state, tables and unreduced integers
+
+**Dependency:** R9.1–R9.2b and retained-state potentials from component receipts.
+
+**Deliverable:** Global cache-extension/storage, table/combination, CRT, signed-lift and scalar-operand envelopes in original `p,a,b` and public limits.
+
+**Validation:** Charge caches across their actual lifetime, fresh local objects and discarded attempts. Retain raw signed height and the matching precheck before constructed-list bounds.
+
+**Next:** R9.4.
 
 1. Connect reciprocal/Frobenius/coordinate cache extents to their actual
    retained-state potentials and all requests made by the controller.
@@ -603,6 +707,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R9.4 — public finite budgets for both algorithms
 
+**Dependency:** Complete R9.1–R9.3 substitution graph and actual counter reports.
+
+**Deliverable:** Both actual-cardinality/completion theorems paired with explicit finite arithmetic budgets in original `p,a,b` and public settings; general-signed and justified canonical corollaries.
+
+**Validation:** Audit every public premise and price argument: no transcript, observed size, successful match, free callback or unpaid selector. State the arithmetic/representability domain.
+
+**Next:** R9.5.
+
 1. Start from the actual complete classical and R7/R8 SEA reports.
    Substitute R9.1–3 at every remaining price argument.
 2. Publish explicit finite arithmetic budgets in original `p,a,b` and
@@ -616,6 +728,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    are separate from this mathematical arithmetic-core price.
 
 ### R9.5 — complete parameter exit
+
+**Dependency:** R9.4 and all producer contracts used by its two budgets.
+
+**Deliverable:** `CURVE_COUNTER_PARAMETERS_WORK.md`, its source receipt, closed A6e.1 and a complexity/publication reforecast.
+
+**Validation:** Check the entire producer-to-consumer graph, not isolated size lemmas; pass the common evidence gate and reconcile current ledgers.
+
+**Next:** R10.1.
 
 1. Trace every public price parameter backwards to original input and
    its checked producer. Check both general signed-input and justified
@@ -633,6 +753,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.1 — fixed implemented cost model
 
+**Dependency:** Complete R9 finite formulas and actual primitive schedules.
+
+**Deliverable:** Declared bit-operation model, size variables, comparison/monotonicity lemmas and asymptotic conversions for every primitive family.
+
+**Validation:** Each conversion has a domain and explicit threshold/constants or a formal eventual witness. Separate schoolbook and faster reference models; no unsupported exponent.
+
+**Next:** R10.2.
+
 1. Enumerate the primitive integer/polynomial/retained-work schedules
    actually used by R9's two complete formulas.
 2. Fix size variables and a declared mathematical bit-operation model;
@@ -644,6 +772,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.2 — classical Schoof complexity
 
+**Dependency:** R9 classical completion/budget and R10.1 conversions.
+
+**Deliverable:** Complete classical asymptotic theorem paired with actual cardinality, signed-height dependence and a canonical-input specialization.
+
+**Validation:** Sum selection, torsion, signs, discarded recursive work and CRT in the same model; match the precise supported paper claim. A finite formula alone is insufficient.
+
+**Next:** R10.3.
+
 1. Substitute R10.1 into the complete classical budget, including actual
    selection, all torsion/sign/component tests, retries/guards and final CRT.
 2. Prove one end-to-end asymptotic with its size variable, signed-height
@@ -654,6 +790,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    A finite termination formula alone does not close this asymptotic exit.
 
 ### R10.3 — controller and faster SEA claims
+
+**Dependency:** R9 controller completion/budget and R10.1 conversions.
+
+**Deliverable:** Unconditional deterministic bound on the stated valid mathematical domain, plus a separate premise-by-premise table for faster SEA claims.
+
+**Validation:** Price all rejected fast work and exact fallback. Availability/density/root/point-search assumptions belong only to explicitly conditional faster claims.
+
+**Next:** R10.4a.
 
 1. Convert R7–R9's complete controller/fallback price using R10.1, including
    every abandoned fast attempt and all exact work in both policies.
@@ -667,6 +811,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.4a — papers P1–P15
 
+**Dependency:** R10.1–R10.3 and closed arithmetic/probability receipts.
+
+**Deliverable:** Fifteen result-level mappings with paper version/section, manual routes, exact theorem/receipt, domain, assumptions and errata status.
+
+**Validation:** Exactly P1–P15. Inspect each required subset and probability event; repair pure-math omissions and label delegated interpretations. Titles or unsupported coverage flags do not close entries.
+
+**Next:** R10.4b.
+
 1. Inspect the exact required subsets in [RESEARCH_PAPERS.md](RESEARCH_PAPERS.md),
    then the pinned primary papers/results where verification is needed.
    Include all fifteen IDs, rather than mapping titles only.
@@ -679,6 +831,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    pure-math result. A documented unproved required result is not closure.
 
 ### R10.4b — papers P16–P24, Wang/Naito and RC4
+
+**Dependency:** R10.4a and existing MD4/collision/RC4 proof and evidence receipts.
+
+**Deliverable:** Nine result-level mappings including MD4 condition/modification paths and complete amplification/error-event contracts under named trial laws.
+
+**Validation:** Exactly P16–P24. Check true-candidate rejection, wrong/no output and exhaustion against the total allocation. Preserve accepted RC4 hypotheses/cached evidence without new exhaustive runs.
+
+**Next:** R10.4c.
 
 1. Map all nine IDs, including multicollision/expandable/herding mathematics
    and the exact MD4 conditions/modification paths required by Wang/Naito.
@@ -694,6 +854,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.4c — papers P25–P36 plus P30a
 
+**Dependency:** R10.4b, closed M01–M16/A1–A5 and complete curve-order receipts.
+
+**Deliverable:** Thirteen result-level mappings for orders, eta modularity, finite search, ladders/twists/signs and lattice quality/readout.
+
+**Validation:** Exactly P25–P36 plus P30a. Inspect signs, rank/separation, finite search and prime-type domains. Repair required mathematical omissions; do not relabel them as host work.
+
+**Next:** R10.4d.
+
 1. Map all thirteen IDs against closed M01–M16/A1–A5 and the complete
    Schoof/SEA receipts: finite search, both order algorithms, eta modularity,
    ladders/twists/signs, lattices and required readout theory.
@@ -707,6 +875,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.4d — papers P37–P41 plus P40a
 
+**Dependency:** R10.4c and closed finite-field/factorization/packed/fault mathematics.
+
+**Deliverable:** Six result-level mappings covering multiplicity/irreducibility, rank, zero/inseparable cases and finite/probabilistic completion laws.
+
+**Validation:** Exactly P37–P41 plus P40a. Check fallback and every bad-result event. Separate proved arithmetic from delegated oracle/fault interpretation and classify corrections by evidence.
+
+**Next:** R10.4e.
+
 1. Map the six IDs covering the required GCM/finite-field, polynomial
    factorization/irreducibility and fault-arithmetic subsets.
 2. Reuse complete packed/binary/affine maps and factorization receipts.
@@ -719,6 +895,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    with evidence and their effect on the checked mathematics.
 
 ### R10.4e — all-paper, errata and reliability reconciliation
+
+**Dependency:** All four checked subset manifests and challenge/paper errata ledgers.
+
+**Deliverable:** Exact 43-ID result matrix and probability ledger: event, law, constants, trial cap, union split and conditional/delegated status.
+
+**Validation:** Mechanically reject missing/duplicate IDs or required-result mappings. Derive each closed mathematical probability claim’s allocated bound, counting no-result/rejection/exhaustion where applicable.
+
+**Next:** R10.5.
 
 1. Mechanically compare the preceding manifests with exactly P1–P41,
    P30a and P40a: 43 unique IDs, no missing or duplicated entry.
@@ -736,6 +920,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R10.5 — complete complexity/paper exit
 
+**Dependency:** R10.1–R10.4e and all identified required mathematical repairs.
+
+**Deliverable:** `CURVE_COUNTER_ASYMPTOTICS_WORK.md`, its receipt, closed A6e.2, consistent research/errata/reliability maps and final-build forecast.
+
+**Validation:** Both complexity witnesses and all 43 required paper scopes are evidenced. Recorded missing proofs stay open until checked; reconciliation cannot replace them.
+
+**Next:** R11.1.
+
 1. Audit every complexity witness, public premise and required paper
    subset against the complete finite-budget theorem and 43-ID manifests.
 2. Run the common evidence gate; save `CURVE_COUNTER_ASYMPTOTICS_WORK.md`
@@ -749,6 +941,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R11.1 — register accumulated mathematical sources
 
+**Dependency:** All mathematical exits through R10.5 and unpublished component receipts.
+
+**Deliverable:** Exact root/name/dependency manifest, including definition-only sources and all checked additions since baseline 8,691.
+
+**Validation:** Deduplicate names, retain every required closed component and exclude protected drafts. Proposed counts are inventory, not fresh-build results.
+
+**Next:** R11.2.
+
 1. Take the union of all unpublished mathematical component receipts since
    the 8,691-endpoint published baseline, including packages older than R7.
    Separate endpoint roots, definition-only roots and import dependencies.
@@ -761,6 +961,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R11.2 — unique inventory and complete proof boundary
 
+**Dependency:** R11.1 fixed registration and premise/axiom registries.
+
+**Deliverable:** Pinned source/configuration/import graph, explicit assumption manifest and serial build/audit schedule with expected roots/names.
+
+**Validation:** No duplicate/missing names, placeholders or custom axioms. Hashes and allowed hypotheses agree before launching the expensive build.
+
+**Next:** R11.3.
+
 1. Check exact name uniqueness, import closure and every reused receipt's
    source/configuration pins against R11.1's inventory.
 2. Audit placeholders/custom axioms and all conditional theorem signatures.
@@ -772,6 +980,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    If source changes later, invalidate the affected closure explicitly.
 
 ### R11.3 — fresh complete mathematical source audit
+
+**Dependency:** Exact preflighted R11.2 source state; no concurrent source edits.
+
+**Deliverable:** Fresh complete mathematical compilation and literal combined exact-name standard-axiom receipt, retaining timings/caps/retries.
+
+**Validation:** Every scheduled source/name passes against the pinned state. Match before/after hashes; prior component checks do not replace this fresh combined build.
+
+**Next:** R11.4.
 
 1. Build the pinned mathematical closure in dependency order with one owned
    compiler. Start at the preferred memory cap; retain exact failure and
@@ -786,6 +1002,14 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R11.4 — release checks and reproducible evidence
 
+**Dependency:** Successful R11.3 and current native arithmetic/checker source closure.
+
+**Deliverable:** Reproducible release manifest, changed-route checks or explicitly hash-matched reused native receipts, protected hashes and commit.
+
+**Validation:** Configuration/completeness checks agree with the built manifest. No protected draft is imported/staged or global challenge runner used. Label fresh and reused evidence separately.
+
+**Next:** R11.5.
+
 1. Run mathematical configuration/completeness checks against the exact
    R11.3 manifest and resulting artifacts.
 2. Run isolated native arithmetic checks only for affected routes; reuse
@@ -797,6 +1021,14 @@ canonical-input premise. Reuse all passed per-component budgets.
    which native results were rerun versus reused unchanged.
 
 ### R11.5 — consistent final mathematical handoff
+
+**Dependency:** R11.4 release receipt and all current status/paper/reliability ledgers.
+
+**Deliverable:** One consistent mathematical publication and exact delegated-parent table of missing premises, reusable results, routes and evidence.
+
+**Validation:** Current notices cite the same receipt/count and separate unconditional, conditional and delegated claims. Finish this mathematical workstream; keep the full goal active if parent obligations remain.
+
+**Next:** the explicitly listed delegated parent work; no hidden mathematics queue.
 
 1. Reconcile `PURE_MATH_NEXT`, this plan, `MATHEMATICAL_GAPS`,
    `SCHOOF_COUNTER_COST_GAPS`, `REMAINING_GAPS`, `RESEARCH_PAPERS` and
@@ -810,6 +1042,10 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ## Common evidence gate and economical execution
 
+- Run the [standalone plan checker](../scripts/check_pure_math_round_plan.py)
+  after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
+  It checks round order, detailed cards, 43 paper IDs, allowance sums and
+  local links; it does not certify mathematical proofs or close a round.
 - Use Lean **4.35.0-rc3**, one owned compiler at a time, initially 2048 MiB.
   Memory is a soft preference. Retain exact-hash failure evidence and the
   reason before a larger-cap retry; report the cap actually used.

@@ -1,0 +1,57 @@
+"""Check the remaining mathematics plan without importing challenge code."""
+from __future__ import annotations
+
+from decimal import Decimal
+from pathlib import Path
+import json
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check() -> dict:
+    plan = (ROOT / 'docs/PURE_MATH_ROUNDS.md').read_text(encoding='utf8')
+    papers = (ROOT / 'docs/RESEARCH_PAPERS.md').read_text(encoding='utf8')
+    remaining = int(re.search(r'\*\*(\d+) execution rounds remain', plan).group(1))
+    register = plan.split('## Exact remaining execution rounds', 1)[1].split('The paper coverage partition', 1)[0]
+    ids = re.findall(r'^\| (R[0-9][^ |]*) \|', register, re.M)
+    assert len(ids) == len(set(ids)) == remaining, 'Remaining-round count or duplicate IDs'
+
+    forecast = plan.split('## Forecast, execution intensity and change control', 1)[1].split('| **Total** |', 1)[0]
+    assert ids == re.findall(r'^\| (R[0-9][^ |]*) \|', forecast, re.M), 'Forecast order'
+    allowances = re.findall(r'^\| R[^ |]* \| ([0-9.]+)–([0-9.]+)(?: plus build)? \|', forecast, re.M)
+    assert len(allowances) == remaining, 'Missing per-round allowance'
+    totals = [sum(Decimal(row[column]) for row in allowances) for column in range(2)]
+    stated = re.search(r'^\| \*\*Total\*\* \| \*\*([0-9.]+)–([0-9.]+) plus build waits\*\*', plan, re.M)
+    assert totals == [Decimal(value) for value in stated.groups()], 'Allowance sum'
+
+    for index, round_id in enumerate(ids):
+        matches = list(re.finditer(r'^### ' + re.escape(round_id) + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S))
+        assert len(matches) == 1, (round_id, 'Missing or duplicate work card')
+        card = matches[0].group(1)
+        for field in ['Dependency', 'Deliverable', 'Validation', 'Next']:
+            assert len(re.findall(r'^\*\*' + field + r':\*\* .+', card, re.M)) == 1, (round_id, field)
+        for step in range(1, 5):
+            assert re.search(r'^' + str(step) + r'\. ', card, re.M), (round_id, step)
+        if index + 1 < remaining:
+            assert '**Next:** ' + ids[index + 1] + '.' in card, (round_id, 'Next order')
+
+    paper_ids = re.findall(r'^### (P\d+a?) ', papers, re.M)
+    required = {'P' + str(index) for index in range(1, 42)} | {'P30a', 'P40a'}
+    assert len(paper_ids) == len(set(paper_ids)) == 43 and set(paper_ids) == required, 'Paper inventory'
+    assert '**15 + 9 + 13 + 6 = 43**' in plan, 'Paper partition'
+    for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK']:
+        path = ROOT / 'docs' / (name + '.md')
+        for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):
+            if not re.match(r'https?://', link) and not link.startswith('#'):
+                assert (path.parent / link.split('#')[0]).exists(), (name, link)
+
+    return dict(passed=True, remainingExecutionRounds=remaining,
+                detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
+                paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
+                localLinksValid=True,
+                scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
+
+
+if __name__ == '__main__':
+    print(json.dumps(check(), indent=2))

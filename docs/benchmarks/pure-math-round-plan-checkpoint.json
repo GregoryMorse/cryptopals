@@ -1,0 +1,34 @@
+{
+  "recordedAtUtc": "2026-11-13T23:27:27.979177+00:00",
+  "passed": true,
+  "remainingExecutionRounds": 23,
+  "detailedWorkCards": 23,
+  "orderedStepsAndNextMatch": true,
+  "paperInventoryIds": 43,
+  "focusedHours": [
+    22.25,
+    47.0
+  ],
+  "localLinksValid": true,
+  "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
+  "plan": "docs/PURE_MATH_ROUNDS.md",
+  "nextExecutionRound": "R8.3b",
+  "milestoneRemainingExecutionRounds": {
+    "R8": 3,
+    "R9": 6,
+    "R10": 9,
+    "R11": 5
+  },
+  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-odd-selector-source-checkpoint.json",
+  "sourceCheckpointCommit": "55372a861b5e0a6dd96077d9466c5dd10761ad91",
+  "sourceSha256": {
+    "docs/PURE_MATH_ROUNDS.md": "fbc82d55b8a0f659a2c416eb82f992250d835dff8ac9ac5f28b16f2c40e38c1c",
+    "docs/PURE_MATH_NEXT.md": "e91697459dae2ed42a07fab5a63d86eb4ee048b4b258ef1974bd7241004b2c52",
+    "docs/SCHOOF_ODD_SELECTOR_WORK.md": "dc826c938ee77f2db61bc8e9ea55ff64ab69066c26f5a168d89692af079710f0",
+    "docs/RESEARCH_PAPERS.md": "054ac092065d380014ba6c7d28dbf95e930ceeb3f3b3cb9dd9985a4bf457fe7e",
+    "scripts/check_pure_math_round_plan.py": "861eafbe84e4798acdcc22a842055e44708015e4903c6f66b3c43faff74286b8"
+  },
+  "completeR83b": false,
+  "completeMathematics": false,
+  "completeGoal": false
+}

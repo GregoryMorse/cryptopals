@@ -11,7 +11,9 @@ Checkpoint: 2026-11-13. **R7.4c is source-closed in 19 endpoints across six
 modules.** All sources have zero diagnostics; a fresh exact-name query
 checks standard axioms only. The receipt pins 2,573 prerequisite sources:
 [controller-total checkpoint](benchmarks/sea-controller-total-source-checkpoint.json).
-The full R7 milestone audit/reforecast is **R7.5**, still open.
+The full R7 milestone audit/reforecast **R7.5 is now closed**; its
+358-name receipt supersedes that earlier component boundary.
+Continue R8.3b in [the detailed plan](PURE_MATH_ROUNDS.md).
 
 ## What is now composed
 

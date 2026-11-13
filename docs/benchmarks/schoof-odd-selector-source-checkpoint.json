@@ -1,0 +1,603 @@
+{
+  "recordedAtUtc": "2026-11-13T23:21:46.234352+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "SchoofSelectorPrimeProducts",
+    "SchoofOddSelectorProgram",
+    "SchoofOddSelectorDomain",
+    "SchoofOddSelectorMeaning",
+    "SchoofSelectorUniformPrices",
+    "SchoofOddSelectorWork",
+    "SchoofOddSelectorPublic",
+    "SchoofSelectorSearchPotential",
+    "SchoofOddSelectorCounters",
+    "SchoofSelectorPrefixFacts"
+  ],
+  "theorems": 40,
+  "theoremNames": [
+    "Cryptopals.SchoofSelectorPrimeProducts.product_two",
+    "Cryptopals.SchoofSelectorPrimeProducts.product_mono",
+    "Cryptopals.SchoofSelectorPrimeProducts.next_set",
+    "Cryptopals.SchoofSelectorPrimeProducts.next_product",
+    "Cryptopals.SchoofSelectorPrimeProducts.narrow_cursor",
+    "Cryptopals.SchoofSelectorPrimeProducts.narrow_next",
+    "Cryptopals.SchoofOddSelectorProgram.invalid_field",
+    "Cryptopals.SchoofOddSelectorProgram.checked_fuel_overflow",
+    "Cryptopals.SchoofOddSelectorDomain.initial",
+    "Cryptopals.SchoofOddSelectorDomain.positive",
+    "Cryptopals.SchoofOddSelectorDomain.narrow_previous",
+    "Cryptopals.SchoofOddSelectorDomain.advance",
+    "Cryptopals.SchoofOddSelectorMeaning.loop_complete",
+    "Cryptopals.SchoofOddSelectorMeaning.compute_complete",
+    "Cryptopals.SchoofSelectorUniformPrices.fee_mono",
+    "Cryptopals.SchoofSelectorUniformPrices.auxiliary_budget_mono",
+    "Cryptopals.SchoofSelectorUniformPrices.auxiliary_call",
+    "Cryptopals.SchoofSelectorUniformPrices.checked_cost",
+    "Cryptopals.SchoofSelectorUniformPrices.append_cost",
+    "Cryptopals.SchoofSelectorUniformPrices.increment_cost",
+    "Cryptopals.SchoofSelectorUniformPrices.product_cost",
+    "Cryptopals.SchoofSelectorUniformPrices.terminal_cost",
+    "Cryptopals.SchoofSelectorUniformPrices.step_cost",
+    "Cryptopals.SchoofOddSelectorWork.loop_complete_cost",
+    "Cryptopals.SchoofOddSelectorWork.complete_cost",
+    "Cryptopals.SchoofOddSelectorPublic.fuel_bits",
+    "Cryptopals.SchoofOddSelectorPublic.generic_fuel_fits",
+    "Cryptopals.SchoofOddSelectorPublic.curve_fuel_fits",
+    "Cryptopals.SchoofOddSelectorPublic.generic_complete",
+    "Cryptopals.SchoofOddSelectorPublic.curve_complete",
+    "Cryptopals.SchoofOddSelectorPublic.curve_complete_bits",
+    "Cryptopals.SchoofSelectorSearchPotential.advance",
+    "Cryptopals.SchoofOddSelectorCounters.searches_potential",
+    "Cryptopals.SchoofOddSelectorCounters.tests_bound",
+    "Cryptopals.SchoofSelectorPrefixFacts.all_after",
+    "Cryptopals.SchoofSelectorPrefixFacts.increasing",
+    "Cryptopals.SchoofSelectorPrefixFacts.unique",
+    "Cryptopals.SchoofSelectorPrefixFacts.prime_and_distinct",
+    "Cryptopals.SchoofSelectorPrefixFacts.compute_searches",
+    "Cryptopals.SchoofSelectorPrefixFacts.compute_tests"
+  ],
+  "moduleTheorems": {
+    "SchoofSelectorPrimeProducts": 6,
+    "SchoofOddSelectorProgram": 2,
+    "SchoofOddSelectorDomain": 4,
+    "SchoofOddSelectorMeaning": 2,
+    "SchoofSelectorUniformPrices": 9,
+    "SchoofOddSelectorWork": 2,
+    "SchoofOddSelectorPublic": 6,
+    "SchoofSelectorSearchPotential": 1,
+    "SchoofOddSelectorCounters": 2,
+    "SchoofSelectorPrefixFacts": 6
+  },
+  "sourceCheckpointCommit": "55372a861b5e0a6dd96077d9466c5dd10761ad91",
+  "sourceSha256": {
+    "lean/SchoofSelectorPrimeProducts.lean": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+    "lean/SchoofOddSelectorProgram.lean": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+    "lean/SchoofOddSelectorDomain.lean": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+    "lean/SchoofOddSelectorMeaning.lean": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+    "lean/SchoofSelectorUniformPrices.lean": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+    "lean/SchoofOddSelectorWork.lean": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+    "lean/SchoofOddSelectorPublic.lean": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+    "lean/SchoofSelectorSearchPotential.lean": "83bbb302db78a18034b637742bcbca5234d8e7d348ad85767c2962496a0a4500",
+    "lean/SchoofOddSelectorCounters.lean": "2c2d9cc137d7cba3fec634766df59ba3a68602aaa16d6774619906464c60cc2c",
+    "lean/SchoofSelectorPrefixFacts.lean": "5cfac95a10d69d185c7537db0b3086cffb6a35198e0633e5488df35d9126fc85",
+    "lean/AuditSchoofOddSelectorCheckpoint.lean": "d924070976a67ad7a1c679200c96ccd7e14a54dda8c0212c7429776f0446c960"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/SchoofPrimeProductAnalytic.lean": "6b7cc260dfe4608fcdfc7bb3b117b1b91ba2c07ba988093bcb1714b6b13cbc7d",
+    "lean/SchoofPrimeProductFinite.lean": "71c5216dd1d577693728f2b427e1ffbf0bbea959b1bb3c8941ba38edf8b7838d",
+    "lean/SchoofPrimeProductBound.lean": "ac5c58313289ff7b6efec9a115dc8e5144dcbf91ddf9183a6a3a810f4bb083a4",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/SchoofTrialPrimeProgram.lean": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+    "lean/SchoofTrialPrimeMeaning.lean": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+    "lean/SchoofTrialPrimeWork.lean": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+    "lean/SchoofPrimeSearch.lean": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32",
+    "lean/SchoofTrialPrimeHost.lean": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472",
+    "lean/SchoofNextPrimeProgram.lean": "8e1cdd3168c19ff9aad93809f71daa7e74f122c34abaa0ea81defd662a57d3ba",
+    "lean/SchoofNextPrimeMeaning.lean": "7a24b35a7f15d6eb81884c8014bb3507acb4d02eeaef27ff73dc41db0e135678",
+    "lean/SchoofNextPrimeWork.lean": "0f005e41fbf5783c2eb4959e98890764d4ad32c51a89c6b43cf9052ff78e2189",
+    "lean/SchoofNextAuxiliaryProgram.lean": "ea636933ece0aae86aab2a5a2ecb360eab6a32fbc9860ae5e92b68a30afc2c28",
+    "lean/SchoofNextAuxiliaryMeaning.lean": "711d0828a7ed3a2f3116ab516feb84a3ef4d388f0714cca2a5bbae8fce09c99d",
+    "lean/SchoofNextAuxiliaryWork.lean": "21c1e2084fb346c4fb0d23e0cd40b97c523fbebc9aa723c9b3c84dc13dad6156",
+    "lean/SchoofNextPrimeHost.lean": "e96e557b45a5e8a4649db6da0abf510c4770494214632a549eecd3484a1e0954"
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/schoof-next-prime-source-checkpoint.json": "9b2f8313adb4278912f5a6311ab4f8517c9f651c2859da10d1dd5d3e7205bf6f",
+    "docs/benchmarks/schoof-prime-product-source-checkpoint.json": "241b3dfdf3a85fbee005507bafc7479bb84860317659878304307ba86974f3cc"
+  },
+  "externalKeySourceSha256": {
+    "lean/.lake/packages/mathlib/Mathlib/NumberTheory/Chebyshev.lean": "cd49495ce6112375930086b343d33c2bfbc0faa94ee25b9d64adc077cf1b2fe4",
+    "lean/.lake/packages/mathlib/Mathlib/NumberTheory/Primorial.lean": "6c9a50cc14e51354fa65e4384f1bdf6bde2eabafcb8349667db5cc1794138ba2",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean": "aa0d69834ab806e1e35cade2672c983ff35320a7ed8811562fb5fe1c2b892a41",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "5c3ecb5112d5d46df46d3dff3efa1548095356259633b34885db8ab4275340a2",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean": "f4e96c735ead60a8983bcf8eb6e38dfd05d8102c3f741094f73639858605bb6a"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "queryImportArtifactSha256": {
+    "lean/.lake/build/lib/lean/SchoofPrimeProductAnalytic.olean": "71d0b84938c9d6a90494cb00402540136296e8b7cb21eaa1f1f328cc14e74c01",
+    "lean/.lake/build/lib/lean/SchoofPrimeProductFinite.olean": "3582106d37b8485cd794ada447fb435cfaec953485b6ed84eb09a25e097096d3",
+    "lean/.lake/build/lib/lean/SchoofPrimeProductBound.olean": "05ec7edc4cff426a283c07bed0c5045fe28ed59bd03cc6c00a8a1d9be04a5fd2",
+    "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+    "lean/.lake/build/lib/lean/EuclideanWorkBound.olean": "419458dca4fa3af6ebcde271f1ff1f0f6df89259bf83dda7c2f240380c2127e0",
+    "lean/.lake/build/lib/lean/SchoofTrialPrimeProgram.olean": "c1b2bb6f12a3cf9e795f78e57d84ee3c24baa20f2eba1f73e054337bcd114ae5",
+    "lean/.lake/build/lib/lean/SchoofTrialPrimeMeaning.olean": "aba06916f65ce9fdc91d1a7806182eea81d125081fe72e6222e2ce1e87340381",
+    "lean/.lake/build/lib/lean/SchoofTrialPrimeWork.olean": "702c48f2eb245b021b17813ae3bca5d9b441d40c2fad31f106fc04684610fe3c",
+    "lean/.lake/build/lib/lean/SchoofPrimeSearch.olean": "a129a4967d81feeb9ebf90b0b95d0301db37b32041e7f77c44932ab0d167f2c8",
+    "lean/.lake/build/lib/lean/SchoofPrimeSearch.olean.private": "248b4d5894c4b318c553567e05eb4e5335b861c7d8e8816cce16687337b2ab3f",
+    "lean/.lake/build/lib/lean/SchoofPrimeSearch.olean.server": "b6996d13c1813f1255498567c4ad3c4524428dffa56aa1f998e7a1cbbd5d3882",
+    "lean/.lake/build/lib/lean/SchoofTrialPrimeHost.olean": "0396be4d0937b26c017cb8c3525737f5b6f697d3623389650f46280932c46f4a",
+    "lean/.lake/build/lib/lean/SchoofNextPrimeProgram.olean": "d9e6b370328e92c39b9feb0808cf093e093ce290989da8aed17cc6769fff2982",
+    "lean/.lake/build/lib/lean/SchoofNextPrimeMeaning.olean": "3ebe148d646c0ff47f6d6c4135e0919f97e7ec9ca95f55ce3840eb2650f5acd1",
+    "lean/.lake/build/lib/lean/SchoofNextPrimeWork.olean": "b03b8cd2d1e085d22a1202b00d4fd2160be0d8b7594acf84e772acf1c2d0d90d",
+    "lean/.lake/build/lib/lean/SchoofNextAuxiliaryProgram.olean": "d2c11c3c5496fd123832e99bd308977ea8eba7b492f3b7c525e6e1fd5f53a45d",
+    "lean/.lake/build/lib/lean/SchoofNextAuxiliaryMeaning.olean": "cd8c26e804976b4858cde98552e3fb7ccd77b72cfcb3e477bc584a137f49cf32",
+    "lean/.lake/build/lib/lean/SchoofNextAuxiliaryWork.olean": "02ec8ee9578dfb57d4dec3b94828e396d2a8e0210abafc21814bc51d1eb771fa",
+    "lean/.lake/build/lib/lean/SchoofNextPrimeHost.olean": "125d08f28ccb0cab49f2bf8dac4f32839255febe3b98b4710e586e6e8e6758d4",
+    "lean/.lake/build/lib/lean/SchoofSelectorPrimeProducts.olean": "ce76c1162562e90a0831334fb7aee7117e5ac4ba0d7187610a6722abd25f6efb",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorProgram.olean": "9b59f84a95d9266b04d6ff8ab8dfe1c9fde8b60827b6b8313b95e1632fd8aa76",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorDomain.olean": "5644b3f004a44a3b3a231724a0a43c49c16a772a846716c55d0bce9e194d3c32",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorMeaning.olean": "3c9c6bef4fd8e95b92b59d479ae5087532b8bd80d88c01bdf4338f8333ceb7ed",
+    "lean/.lake/build/lib/lean/SchoofSelectorUniformPrices.olean": "222e3e5e4f6b21a1a28737967037a4f0f4990d2394d5e59a4adf08d690e69f68",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorWork.olean": "20033fc95832cb6e55bc48c498275790e865eb212f56a24895a9c39e5073b78c",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorPublic.olean": "2accf4bd2df86102cf2c8595920a2fea00ed6da466757a4d09fcb171f7a48ba3",
+    "lean/.lake/build/lib/lean/SchoofSelectorSearchPotential.olean": "e196c9b96dae01cc584c587272f291c97fb52fd9d8be4f3cd260790bb12adb1a",
+    "lean/.lake/build/lib/lean/SchoofOddSelectorCounters.olean": "7d2a928f930999828a065a61c033f4f8e044a0cbb40132fdacc264f73d0eb766",
+    "lean/.lake/build/lib/lean/SchoofSelectorPrefixFacts.olean": "acc282c0d50a989f7bc97d6be20184d442c8aa70473398457e070970869a4541"
+  },
+  "sourceCompilation": {
+    "SchoofSelectorPrimeProducts": {
+      "module": "SchoofSelectorPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 107.993,
+      "sourceSha256": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorProgram": {
+      "module": "SchoofOddSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 113.863,
+      "sourceSha256": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorDomain": {
+      "module": "SchoofOddSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 70.827,
+      "sourceSha256": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorMeaning": {
+      "module": "SchoofOddSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 25.823,
+      "sourceSha256": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorUniformPrices": {
+      "module": "SchoofSelectorUniformPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 201.237,
+      "sourceSha256": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorWork": {
+      "module": "SchoofOddSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 33.214,
+      "sourceSha256": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorPublic": {
+      "module": "SchoofOddSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.643,
+      "sourceSha256": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchPotential": {
+      "module": "SchoofSelectorSearchPotential",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.221,
+      "sourceSha256": "83bbb302db78a18034b637742bcbca5234d8e7d348ad85767c2962496a0a4500",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorCounters": {
+      "module": "SchoofOddSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.678,
+      "sourceSha256": "2c2d9cc137d7cba3fec634766df59ba3a68602aaa16d6774619906464c60cc2c",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorPrefixFacts": {
+      "module": "SchoofSelectorPrefixFacts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.287,
+      "sourceSha256": "5cfac95a10d69d185c7537db0b3086cffb6a35198e0633e5488df35d9126fc85",
+      "diagnosticLines": 0
+    }
+  },
+  "exactNameAxiomQuery": {
+    "compiler": {
+      "module": "AuditSchoofOddSelectorCheckpoint",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 81.216,
+      "sourceSha256": "d924070976a67ad7a1c679200c96ccd7e14a54dda8c0212c7429776f0446c960",
+      "diagnosticLines": 42
+    },
+    "exactNameOrderChecked": true,
+    "noOtherDiagnostics": true
+  },
+  "axiomDependencies": {
+    "Cryptopals.SchoofSelectorPrimeProducts.product_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrimeProducts.product_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrimeProducts.next_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrimeProducts.next_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrimeProducts.narrow_cursor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrimeProducts.narrow_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorProgram.invalid_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorProgram.checked_fuel_overflow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorDomain.initial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorDomain.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorDomain.narrow_previous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorDomain.advance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorMeaning.loop_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorMeaning.compute_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.fee_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.auxiliary_budget_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.auxiliary_call": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.checked_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.append_cost": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.increment_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.product_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.terminal_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorUniformPrices.step_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorWork.loop_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.fuel_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.generic_fuel_fits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.curve_fuel_fits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.generic_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.curve_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorPublic.curve_complete_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorSearchPotential.advance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorCounters.searches_potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofOddSelectorCounters.tests_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.all_after": [
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.increasing": [
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.unique": [
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.prime_and_distinct": [
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.compute_searches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofSelectorPrefixFacts.compute_tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "nativeEvidence": {
+    "path": "docs/benchmarks/schoof-next-prime-routes.json",
+    "sha256": "5b4f0d5215db1c1783d3179b6a4aa079148a11a33065f5e66414aaa2c2d11515",
+    "reusedUnchangedSourceClosure": true,
+    "sourceAndCheckerClosureVerified": true,
+    "nextCasesPerHost": 2118,
+    "selectorSkipCasesPerHost": 35,
+    "noNewNativeArithmetic": true,
+    "boundary": "Unchanged leaf next-prime/skip fixtures, not a new whole-selector or classical-entry run."
+  },
+  "finalSourceCompilerSeconds": 591.786,
+  "freshQueryCompilerSeconds": 81.216,
+  "activeDevelopmentSeconds": null,
+  "developmentChecks": [
+    {
+      "record": {
+        "module": "SchoofSelectorPrimeProducts",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 239.276,
+        "sourceSha256": "f6aa0acc15249777f490afa511364be668f89623ab50de6d3452129e9bef7dc9",
+        "diagnosticLines": 18
+      },
+      "recordPath": "outputs/research/mathematics/selector-products-f6aa0acc1524-development.json",
+      "recordSha256": "bf90c71f5b402a6dbb0ce191e286c2172c1bd03f07deb3450dfae29f4a949c02",
+      "logPath": "outputs/research/mathematics/selector-products-f6aa0acc1524-development.log",
+      "logSha256": "4c625fffd43244e75384acbb3a30df363b60c7a16db61d3464b8e9802817490f"
+    },
+    {
+      "record": {
+        "module": "SchoofOddSelectorProgram",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 75.26,
+        "sourceSha256": "4e486d20731b0cfb37bc5e252c060d35db579f14d12014c9a07003a859ca4294",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/selector-program-4e486d20731b-development.json",
+      "recordSha256": "0d014d98e9fa2a577ba216eab3a2ad40c90e2ba152364d433908b3d05fc7f164",
+      "logPath": "outputs/research/mathematics/selector-program-4e486d20731b-development.log",
+      "logSha256": "3dbce46479ef44213bec515e625deec4d9deee350779caf87321eb754cd4ce57"
+    },
+    {
+      "record": {
+        "module": "SchoofOddSelectorWork",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 1.315,
+        "sourceSha256": "e2cf5dedd135e9f229d29f2442efc277012e72f8ca967b0fe5edd9ca2b72ed5d",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/selector-work-e2cf5dedd135-development.json",
+      "recordSha256": "7e19e47b78cda9a24d8696ca9004615620235b7ff018e31657c27320877549a7",
+      "logPath": "outputs/research/mathematics/selector-work-e2cf5dedd135-development.log",
+      "logSha256": "7d9140636689046512b781fc00550de80b9d69a19912933fbab970ec40bc6725"
+    },
+    {
+      "record": {
+        "module": "SchoofOddSelectorWork",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 22.202,
+        "sourceSha256": "e669e4dbb8514b0cc52986a3d26f3015b4151c7e435d37011b99b8002b6500ac",
+        "diagnosticLines": 35
+      },
+      "recordPath": "outputs/research/mathematics/selector-work-e669e4dbb851-development.json",
+      "recordSha256": "70ad116f8487662d7ba38b655ba70aea97d741b2dacf297df3a2410691932d32",
+      "logPath": "outputs/research/mathematics/selector-work-e669e4dbb851-development.log",
+      "logSha256": "6f9f6e4ea4c386366cdcc702a4f1bda5d3b3fd29d877ba51dcc34e91383a9ea1"
+    },
+    {
+      "record": {
+        "module": "SchoofOddSelectorWork",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 287.504,
+        "sourceSha256": "ec48da6290ce944d00eff3fb7063bd6cfdcdc1a3af20667ce5e08ebccb0896a5",
+        "diagnosticLines": 7
+      },
+      "recordPath": "outputs/research/mathematics/selector-work-ec48da6290ce-development.json",
+      "recordSha256": "949e6a5ff37df88a8f49037f2cf5988760f13f0a160a22445198260df1724fab",
+      "logPath": "outputs/research/mathematics/selector-work-ec48da6290ce-development.log",
+      "logSha256": "3eac61d53e1ea15e382afe0c9330c6fe77062f2f0ac04923643508098128651b"
+    },
+    {
+      "record": {
+        "module": "SchoofOddSelectorCounters",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 9.78,
+        "sourceSha256": "33a63f2ee5f9b69a63555812d55075c35610ee5201c0351b71167357fc1a814e",
+        "diagnosticLines": 4
+      },
+      "recordPath": "outputs/research/mathematics/selector-counters-33a63f2ee5f9-development.json",
+      "recordSha256": "2b70588169e4040ecc6de33a3348fc6ba7c220dd752b832c7bfd33dbf0b522ce",
+      "logPath": "outputs/research/mathematics/selector-counters-33a63f2ee5f9-development.log",
+      "logSha256": "f5784b6297519471caa4aa8fddfe9eaa49c3dc3625af4389dfbd2f24800c1d2b"
+    },
+    {
+      "record": {
+        "module": "SchoofSelectorPrefixFacts",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 9.767,
+        "sourceSha256": "316935993ff769d8d9a74ef0cca559a4470c8c6b0d30938e87b0209a6303d273",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/selector-prefix-316935993ff7-development.json",
+      "recordSha256": "7b4d2c6fd1658d4b246524a42a3d34183d16674245e4a8e9cae70c9244cdabd4",
+      "logPath": "outputs/research/mathematics/selector-prefix-316935993ff7-development.log",
+      "logSha256": "476f19c34275698313fe50974ebdd9b9f815f14be180c77434858825555d3e35"
+    }
+  ],
+  "timingScope": "Fresh ten-module source checks and literal forty-name query; prior prerequisites hash-matched, not rebuilt. Compiler durations do not measure active development.",
+  "scope": "R8.3b checked odd-selector component: actual bounded least-prime/characteristic-skip calls, fuel/post-fuel guard, exact prefix product/coprimality, stopping and overshoot, original-input fixed/generic cutoffs and full cost, ordered unique emitted list and global search/test counts.",
+  "explicitPremises": [
+    "Natural field >=5 for successful odd selection; no prime-field hypothesis needed for this selector component.",
+    "C# four-times-cutoff representability; original-target bit-size corollary supplies it for field.size<=33550335.",
+    "Fixed curve-target corollaries use target<=4*field; arbitrary natural targets use genericCutoff(field,target)."
+  ],
+  "outsideScope": [
+    "Classical leading-two selection and its final unused raw next-prime call remain R8.3b obligations.",
+    "Typed Auxiliary/PrimeReady conversion and the full emitted/tested maximum-prime interface remain R8.3b obligations.",
+    "Original native entry manual-search/root routes and selector/core join remain R8.4 obligations; retained probable-prime helpers are reference routes.",
+    "R9 substitutions, R10 complexity/papers, R11 combined publication and delegated parent reliability."
+  ],
+  "allSourcesAndQueryAt2048MiB": true,
+  "componentOfExecutionRound": "R8.3b",
+  "completeR83b": false,
+  "completeR8": false,
+  "completeGoal": false,
+  "remainingExecutionRounds": 23,
+  "nextExecutionRound": "R8.3b",
+  "accumulatedR8SourceCheckedEndpoints": 120,
+  "accumulatedR8SourceCheckedModules": 24,
+  "registeredInCombinedAudit": false,
+  "registeredCombinedEndpoints": 8691
+}
