@@ -1,24 +1,26 @@
 # Remaining work, in challenge order
 
-## Current mathematical queue - 2026-11-05
+## Complete matching source checkpoint — 2026-11-13
 
-R0-R5 are source-closed. **R6 is next.** Follow
-[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for the entire remaining local
-mathematical work: six ordered rounds R6-R11, with 30 unfinished packets,
-explicit theorem contracts, dependencies and final evidence artifacts.
-Every packet now has its ordered proof work and acceptance test. The
-15-endpoint R6 [candidate-helper checkpoint](SEA_MATCHING_WORK.md) is
-partial progress; it closes neither R6 nor a complete matching packet.
-CRT/signed and point/table preparation are closed. Finish matching and
-controller composition, then actual selector/size bounds, supported asymptotics/paper reconciliation
-and fresh combined publication. See the
-[live point/table proof map](SEA_POINT_TABLE_WORK.md).
+**R0-R6 are source-closed. R7 is next.** The complete signed matching
+package passes in **81 exact-name endpoints across fifteen modules**, with
+zero source diagnostics, a fresh standard-axiom query and 1,425 matching
+prerequisite pins. All sources/query and the one additional older budget
+source check pass at 2048 MiB. Exact candidate sets, both signs, complete
+collision buckets, abort/completion counters, host agreement and the
+original-input all-outcome attempt price are proved. See
+[the matching map](SEA_MATCHING_WORK.md) and
+[complete receipt](benchmarks/sea-matching-source-checkpoint.json).
 
-R5 now passes in 95 audited endpoints across sixteen modules. That closes
-its complete round, while whole SEA and the 1-66 objective remain open.
-The combined baseline remains 8,691 endpoints. Delegated protocol/recovery/distribution work is
-preserved and remains outside this mathematics-only execution sequence.
-All dated checkpoint "next" notices below record history.
+The expanded native check passes 6,456 C# / 12,912 Python matching cases,
+including empty/modulus-one groups, duplicates, two-torsion points and
+negative/zero/positive candidates. Every integer budget boundary is checked.
+Follow [the five remaining rounds R7-R11](PURE_MATH_ROUNDS.md), with
+25 unfinished packets and explicit acceptance tests. R7 closes actual
+controller/cardinality/cost composition; R8/R9 parameters, R10 supported
+complexity/papers and R11 combined publication follow. The combined
+baseline remains 8,691 endpoints; complete SEA/1-66 closure stays open.
+Delegated files are preserved. Dated older "next" notices below are history.
 
 ## Historical R2 checkpoint
 

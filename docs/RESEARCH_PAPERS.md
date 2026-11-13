@@ -1,29 +1,26 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current mathematical execution plan - 2026-11-05
+## Current mathematical execution plan — 2026-11-13
 
-R0-R5 are source-closed. **R6 is next**; six remaining rounds
-R6-R11 and 30 unfinished packets remain in the authoritative
-[detailed mathematics plan](PURE_MATH_ROUNDS.md). It assigns every
-currently identified local mathematical gap to an ordered packet, final
-theorem contract, dependency and evidence artifact. The current
-revision gives every packet ordered proof steps and explicit acceptance
-criteria. R10.4 must reconcile every scoped paper, including Wang/Naito,
-against exact theorem contracts and errata; conditional distribution laws
-remain separately visible. The partial R6
-[candidate-helper packet](SEA_MATCHING_WORK.md) does not close matching.
-The current
-[point/table proof map](SEA_POINT_TABLE_WORK.md) distinguishes passing
-components and the complete 95-name R5 exit.
+R0-R6 are source-closed. **R7 is next**; five rounds R7-R11 and
+25 unfinished packets remain in the authoritative
+[detailed mathematics plan](PURE_MATH_ROUNDS.md). Every packet has ordered
+proof tasks, dependencies, acceptance criteria and a final evidence artifact.
+The full [matching map](SEA_MATCHING_WORK.md) and
+[81-name receipt](benchmarks/sea-matching-source-checkpoint.json) now close
+the complete signed set, all-outcome scan/attempt price, exhaustion and host
+agreement. All source/query checks pass at 2048 MiB, with 1,425 matching
+prerequisite pins and 6,456 C# / 12,912 Python native matching cases.
 
-R7 closes the full controller/cardinality/cost composition, R8-R9 discharge
-actual selector and size parameters, R10 reconciles every required paper
-subset and erratum against the final complexity theorems, and R11 performs
-fresh combined publication. The conditional RC4/distribution and delegated
-protocol/recovery obligations retain their separate stated boundaries.
-The published combined baseline remains 8,691 endpoints. The dated
-checkpoint notices below are historical; their old "next" labels do not
-override the live plan.
+R7 closes full controller/cardinality/cost composition. R8-R9 discharge
+actual selector and size parameters. R10.4 must reconcile **every** scoped
+paper, including Wang/Naito, linear algebra/lattices and both curve-order
+algorithms, against exact theorem contracts and errata. Conditional
+distribution laws and delegated recovery/protocol work remain separately
+visible; no empirical bound is silently upgraded to an unconditional theorem.
+R11 performs fresh combined publication. The published baseline remains
+8,691 endpoints; complete SEA/1-66 acceptance stays open. Dated checkpoint
+notices below are historical and do not override this execution plan.
 
 ## Complete Atkin parent source checkpoint - 2026-11-05
 

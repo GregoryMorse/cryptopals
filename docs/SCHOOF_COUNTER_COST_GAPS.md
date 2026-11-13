@@ -1,6 +1,28 @@
 # Remaining curve-counter cost mathematics
 
-## Complete point/table source checkpoint - 2026-11-05
+## Complete matching source checkpoint — 2026-11-13
+
+**R0-R6 are source-closed. R7 is next.** The complete signed matching
+package passes in **81 exact-name endpoints across fifteen modules**, with
+zero source diagnostics, a fresh standard-axiom query and 1,425 matching
+prerequisite pins. All sources/query and the one additional older budget
+source check pass at 2048 MiB. Exact candidate sets, both signs, complete
+collision buckets, abort/completion counters, host agreement and the
+original-input all-outcome attempt price are proved. See
+[the matching map](SEA_MATCHING_WORK.md) and
+[complete receipt](benchmarks/sea-matching-source-checkpoint.json).
+
+The expanded native check passes 6,456 C# / 12,912 Python matching cases,
+including empty/modulus-one groups, duplicates, two-torsion points and
+negative/zero/positive candidates. Every integer budget boundary is checked.
+Follow [the five remaining rounds R7-R11](PURE_MATH_ROUNDS.md), with
+25 unfinished packets and explicit acceptance tests. R7 closes actual
+controller/cardinality/cost composition; R8/R9 parameters, R10 supported
+complexity/papers and R11 combined publication follow. The combined
+baseline remains 8,691 endpoints; complete SEA/1-66 closure stays open.
+Delegated files are preserved. Dated older "next" notices below are history.
+
+## Historical R5 point/table checkpoint - 2026-11-05
 
 **R0-R5 are source-closed. Next is R6.** The complete point/table package
 passes in **95 exact-name endpoints across sixteen modules**, all at
@@ -106,7 +128,7 @@ native arithmetic evidence, including rejection work.
 | Closed A6d.2e.2d | Whole `eta_modular_relation` generator and C# entry | Compose validation, seed/power-sum/Newton/extraction costs, argument rejection, residual rejection, trimming, row reversal and canonical metadata. Derive caller domains instead of supplying already-computed output bounds. The [142-endpoint complete-entry proof](SEA_ETA_GENERATOR_WORK.md) closes this gate and parent A6d.2e.2 (853 endpoints), including manual primality, exact successful coefficient arrays and metadata, eager rejection and complete original-input costs. Native interpretation has an explicit representable-input domain. |
 | A6d.2e.3 | `sea_elkies` and `SeaElkies`/`SeaRegular`/`SeaProposal` | **3a is closed in [148 endpoints](SEA_ELKIES_COST_WORK.md)**: complete raw/scalar-field partials, every source guard and prefix, general-ring iterated derivatives and actual eta/native caller bounds. **3b.1 scalar/tangent bodies are closed in [73 endpoints](SEA_FIELD_TANGENT_WORK.md)**. **3b.2** quotient-polynomial bodies and target composition, **3c** coefficient/ODE/kernel construction, **3d** validation/signed eigenvalues and **3e** whole-attempt composition remain. Partial derivatives, target construction, Weierstrass coefficient/ODE recurrences, kernel extraction and validation, signed eigenvalue selection and every exceptional/failed branch. Reuse complete polynomial, inverse and torsion arithmetic, with derived input degrees/heights and exact reached source schedules. |
 | A6d.2e.4 | `sea_atkin` and `SeaAtkin` | Modular composition, Frobenius/gcd factor-degree loop and retained powers, prime-divisor enumeration, projective matrix order and candidate scan. Derive all matrix/polynomial sizes, cache costs, complete candidate-set bounds and unsuccessful exits. Preserve the proved source power/cache semantics. |
-| A6d.2e.5 | `sea.count_points_sea` and `SeaPointCount.Count` | R3 original entry/field-predicate/observation/certification work is source-closed. Continue R4-R7: preparation, balanced combinations, manual CRT/sign representatives, full-point collision buckets, bounded point search and matching, candidate validation and exact Schoof completion. Charge discarded work and all repeated `resolve` calls. Distinguish the default verified route from the unchecked research route's explicit geometric premises; no favorable prime type or successful matching is a cost assumption. |
+| A6d.2e.5 | `sea.count_points_sea` and `SeaPointCount.Count` | R3 original entry/field-predicate/observation/certification, R4 balanced CRT/signed combinations, R5 actual point/table work and R6 complete/aborted matching are source-closed. Continue R7: actual interleaved resolve, additional-point filters, first return, ambiguity refinement and exact Schoof completion. Charge once-only entry, discarded work and every repeated/skipped `resolve` call. Distinguish the default verified route from the unchecked route's derived geometric domain; no favorable prime type or successful matching is a cost assumption. Reuse [the complete 81-name matching map](SEA_MATCHING_WORK.md). |
 
 Prime-search bounds and the remaining original-input size substitutions
 for the now-priced field predicate feed A6e.1, and substitution
