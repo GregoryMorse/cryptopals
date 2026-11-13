@@ -1,33 +1,34 @@
 # Remaining work, in challenge order
 
-## Actual manual primality loop — 2026-11-13
+## Bounded prime search and characteristic skip — 2026-11-13
 
-**R0–R7 and R8.1 are source-closed. Next: R8.2.**
-The [actual trial-prime package](SCHOOF_TRIAL_PRIME_WORK.md) checks 25
-endpoints across four modules: both source guards, signed rejection,
-accepted iff prime, first factor/counts, complete original-input work and
-C# Int32 cursor/operand bounds. All sources and the fresh exact-name
-standard-axiom query pass at 2048 MiB. See
-[the source receipt](benchmarks/schoof-trial-prime-source-checkpoint.json).
+**R0–R7 and R8.1–2 are source-closed. Next: R8.3a.**
+The [actual bounded-search package](SCHOOF_NEXT_PRIME_WORK.md) checks
+36 endpoints in seven modules: least first prime, finite completion via
+Bertrand, complete rejected-candidate/entry cost, one-time characteristic
+skip, product coprimality and C# checked arithmetic domains. All sources
+and the fresh exact-name standard-axiom query pass at 2048 MiB. See
+[the source receipt](benchmarks/schoof-next-prime-source-checkpoint.json).
 
-The isolated two-leaf native check passes 10,250 cases per host against
-independent full/segmented sieves, including squares and the Int32 upper
-segment. No native arithmetic changed; no global challenge runner or
-delegated draft was imported. All six delegated hashes match.
+Independent native sieve checks pass 2,118 next-prime cases per host and
+35 characteristic-skip selector cases per host, including invalid entry
+and checked C# overflow. No native arithmetic changed; all six delegated
+hashes match. R8 now has 61 checked component endpoints in eleven modules,
+not a fresh combined 61-name build.
 
 The [complete R7 controller milestone](SEA_CONTROLLER_WORK.md) retains
-its 358-name audit and complete work-plus-retained/cardinality contract.
-R8.2–5 still supplies actual next-prime/skip/product/stopping/selector
-composition. R9 supplies all original-input size substitutions, R10 all
-supported complexity/paper subsets/errata and R11 fresh combined publication.
-Original-entry sampler/field/protocol reliability remains delegated.
+its full 358-name audit. R8.3a–5 still supplies the quantitative prime
+product, actual stopping selector and complete domain/cost join. R9
+supplies raw-size substitutions, R10 supported complexity/all paper
+subsets/errata and R11 fresh combined publication. Entry/protocol/
+distribution/runtime reliability remains delegated.
 
-Follow the [detailed ordered plan](PURE_MATH_ROUNDS.md): **25 execution
-rounds remain in four milestones**. Current provisional allowances total
-23.25–51 focused hours plus build waits; the next measured reforecast is
-R8.5. All 43 paper entries remain included. The published combined baseline
-stays 8,691. Complete R8/SEA/1–66 acceptance is still open. Dated older
-notices below are historical.
+Follow the [ordered execution plan](PURE_MATH_ROUNDS.md): **24 rounds
+remain in four milestones**, with per-round work cards/evidence gates.
+Current provisional allowances total 22.25–49 focused hours plus build
+waits; reforecast at R8.5. All 43 paper entries remain scheduled. The
+published combined baseline stays 8,691. Complete R8/SEA/1–66 acceptance
+is still open. Dated older notices below are historical.
 
 ## Historical R2 checkpoint
 

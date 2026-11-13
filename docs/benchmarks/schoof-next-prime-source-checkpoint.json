@@ -1,0 +1,477 @@
+{
+  "recordedAtUtc": "2026-11-13T22:17:55.275103+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "SchoofNextPrimeProgram",
+    "SchoofNextPrimeMeaning",
+    "SchoofNextPrimeWork",
+    "SchoofNextAuxiliaryProgram",
+    "SchoofNextAuxiliaryMeaning",
+    "SchoofNextAuxiliaryWork",
+    "SchoofNextPrimeHost"
+  ],
+  "theorems": 36,
+  "theoremNames": [
+    "Cryptopals.SchoofNextPrimeProgram.rejected_previous",
+    "Cryptopals.SchoofNextPrimeProgram.checked_overflow",
+    "Cryptopals.SchoofNextPrimeMeaning.scan_return_iff",
+    "Cryptopals.SchoofNextPrimeMeaning.scan_exists",
+    "Cryptopals.SchoofNextPrimeMeaning.scan_bounds",
+    "Cryptopals.SchoofNextPrimeMeaning.scan_last_cursor",
+    "Cryptopals.SchoofNextPrimeMeaning.available_interval",
+    "Cryptopals.SchoofNextPrimeMeaning.compute_completes",
+    "Cryptopals.SchoofNextPrimeMeaning.compute_counts",
+    "Cryptopals.SchoofNextPrimeMeaning.returned_properties",
+    "Cryptopals.SchoofNextPrimeWork.trial_unit_mono",
+    "Cryptopals.SchoofNextPrimeWork.trial_budget_mono",
+    "Cryptopals.SchoofNextPrimeWork.trial_complete_cost",
+    "Cryptopals.SchoofNextPrimeWork.guard_complete_cost",
+    "Cryptopals.SchoofNextPrimeWork.increment_complete_cost",
+    "Cryptopals.SchoofNextPrimeWork.scan_complete_cost",
+    "Cryptopals.SchoofNextPrimeWork.complete_cost",
+    "Cryptopals.SchoofNextPrimeWork.step_budget_mono",
+    "Cryptopals.SchoofNextPrimeWork.budget_mono",
+    "Cryptopals.SchoofNextAuxiliaryProgram.first_error",
+    "Cryptopals.SchoofNextAuxiliaryProgram.skipped_exactly",
+    "Cryptopals.SchoofNextAuxiliaryProgram.searches_bound",
+    "Cryptopals.SchoofNextAuxiliaryMeaning.completes",
+    "Cryptopals.SchoofNextAuxiliaryMeaning.returned_properties",
+    "Cryptopals.SchoofNextAuxiliaryMeaning.coprime_and_factors",
+    "Cryptopals.SchoofNextAuxiliaryMeaning.least_unique",
+    "Cryptopals.SchoofNextAuxiliaryWork.comparison_complete_cost",
+    "Cryptopals.SchoofNextAuxiliaryWork.complete_cost",
+    "Cryptopals.SchoofNextAuxiliaryWork.candidate_count_bound",
+    "Cryptopals.SchoofNextPrimeHost.least_unique",
+    "Cryptopals.SchoofNextPrimeHost.policies_agree",
+    "Cryptopals.SchoofNextPrimeHost.auxiliary_policies_agree",
+    "Cryptopals.SchoofNextPrimeHost.int32_setup",
+    "Cryptopals.SchoofNextPrimeHost.int32_scan_operands",
+    "Cryptopals.SchoofNextPrimeHost.int32_entry_counters",
+    "Cryptopals.SchoofNextPrimeHost.int32_skip_searches"
+  ],
+  "moduleTheorems": {
+    "SchoofNextPrimeProgram": 2,
+    "SchoofNextPrimeMeaning": 8,
+    "SchoofNextPrimeWork": 9,
+    "SchoofNextAuxiliaryProgram": 3,
+    "SchoofNextAuxiliaryMeaning": 4,
+    "SchoofNextAuxiliaryWork": 3,
+    "SchoofNextPrimeHost": 7
+  },
+  "sourceCheckpointCommit": "25d3e7771cff8a1fdbaad4407ca863f7f5ad0ab5",
+  "sourceSha256": {
+    "lean/SchoofNextPrimeProgram.lean": "8e1cdd3168c19ff9aad93809f71daa7e74f122c34abaa0ea81defd662a57d3ba",
+    "lean/SchoofNextPrimeMeaning.lean": "7a24b35a7f15d6eb81884c8014bb3507acb4d02eeaef27ff73dc41db0e135678",
+    "lean/SchoofNextPrimeWork.lean": "0f005e41fbf5783c2eb4959e98890764d4ad32c51a89c6b43cf9052ff78e2189",
+    "lean/SchoofNextAuxiliaryProgram.lean": "ea636933ece0aae86aab2a5a2ecb360eab6a32fbc9860ae5e92b68a30afc2c28",
+    "lean/SchoofNextAuxiliaryMeaning.lean": "711d0828a7ed3a2f3116ab516feb84a3ef4d388f0714cca2a5bbae8fce09c99d",
+    "lean/SchoofNextAuxiliaryWork.lean": "21c1e2084fb346c4fb0d23e0cd40b97c523fbebc9aa723c9b3c84dc13dad6156",
+    "lean/SchoofNextPrimeHost.lean": "e96e557b45a5e8a4649db6da0abf510c4770494214632a549eecd3484a1e0954",
+    "lean/AuditSchoofNextPrimeCheckpoint.lean": "50b0d613453cbbf63017e916b74b4a6433a07fa77f7be6b1c8383a1fce01de7b"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/SchoofTrialPrimeProgram.lean": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+    "lean/SchoofTrialPrimeMeaning.lean": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+    "lean/SchoofTrialPrimeWork.lean": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+    "lean/SchoofPrimeSearch.lean": "697c1cb038e793b30a5dd4be8f841b231a8a9f1ba715a0bb2f8517159bff6f32",
+    "lean/SchoofTrialPrimeHost.lean": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "sourceCompilation": {
+    "SchoofNextPrimeProgram": {
+      "module": "SchoofNextPrimeProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 97.651,
+      "sourceSha256": "8e1cdd3168c19ff9aad93809f71daa7e74f122c34abaa0ea81defd662a57d3ba",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeMeaning": {
+      "module": "SchoofNextPrimeMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.745,
+      "sourceSha256": "7a24b35a7f15d6eb81884c8014bb3507acb4d02eeaef27ff73dc41db0e135678",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeWork": {
+      "module": "SchoofNextPrimeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.877,
+      "sourceSha256": "0f005e41fbf5783c2eb4959e98890764d4ad32c51a89c6b43cf9052ff78e2189",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryProgram": {
+      "module": "SchoofNextAuxiliaryProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.147,
+      "sourceSha256": "ea636933ece0aae86aab2a5a2ecb360eab6a32fbc9860ae5e92b68a30afc2c28",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryMeaning": {
+      "module": "SchoofNextAuxiliaryMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.281,
+      "sourceSha256": "711d0828a7ed3a2f3116ab516feb84a3ef4d388f0714cca2a5bbae8fce09c99d",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryWork": {
+      "module": "SchoofNextAuxiliaryWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.151,
+      "sourceSha256": "21c1e2084fb346c4fb0d23e0cd40b97c523fbebc9aa723c9b3c84dc13dad6156",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeHost": {
+      "module": "SchoofNextPrimeHost",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.664,
+      "sourceSha256": "e96e557b45a5e8a4649db6da0abf510c4770494214632a549eecd3484a1e0954",
+      "diagnosticLines": 0
+    }
+  },
+  "exactNameAxiomQuery": {
+    "compiler": {
+      "module": "AuditSchoofNextPrimeCheckpoint",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 16.015,
+      "sourceSha256": "50b0d613453cbbf63017e916b74b4a6433a07fa77f7be6b1c8383a1fce01de7b",
+      "diagnosticLines": 36
+    },
+    "exactNameOrderChecked": true,
+    "noOtherDiagnostics": true
+  },
+  "axiomDependencies": {
+    "Cryptopals.SchoofNextPrimeProgram.rejected_previous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeProgram.checked_overflow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.scan_return_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.scan_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.scan_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.scan_last_cursor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.available_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.compute_completes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.compute_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeMeaning.returned_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.trial_unit_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.trial_budget_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.trial_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.guard_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.increment_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.scan_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.step_budget_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeWork.budget_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryProgram.first_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryProgram.skipped_exactly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryProgram.searches_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryMeaning.completes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryMeaning.returned_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryMeaning.coprime_and_factors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryMeaning.least_unique": [
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryWork.comparison_complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryWork.complete_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextAuxiliaryWork.candidate_count_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.least_unique": [
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.policies_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.auxiliary_policies_agree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.int32_setup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.int32_scan_operands": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.int32_entry_counters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SchoofNextPrimeHost.int32_skip_searches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "reusedPrerequisiteEvidence": [
+    {
+      "path": "docs/benchmarks/schoof-trial-prime-source-checkpoint.json",
+      "sha256": "bf45f71b593697357753fe925488ce9ff94a4616f74cdde45358ce3b8ef8bc95"
+    }
+  ],
+  "nativeEvidence": {
+    "path": "docs/benchmarks/schoof-next-prime-routes.json",
+    "sha256": "5b4f0d5215db1c1783d3179b6a4aa079148a11a33065f5e66414aaa2c2d11515",
+    "nextCasesPerHost": 2118,
+    "selectorSkipCasesPerHost": 35,
+    "checkedOverflowCases": 3,
+    "invalidPreviousCases": 3,
+    "independentSegmentedSieve": true,
+    "sourceAndCheckerClosureVerified": true
+  },
+  "finalSourceCompilerSeconds": 216.516,
+  "freshQueryCompilerSeconds": 16.015,
+  "activeDevelopmentSeconds": null,
+  "developmentChecks": [
+    {
+      "record": {
+        "module": "SchoofNextPrimeMeaning",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 18.841,
+        "sourceSha256": "1a37cfdb4e28081302ac52b69c1c4cc4732a191c0a7e17494b7e682b2b1f525b",
+        "diagnosticLines": 83
+      },
+      "recordPath": "outputs/research/mathematics/next-prime-meaning-1a37cfdb4e28-development.json",
+      "recordSha256": "dc98fce6652d4e5c62916bf8c7a6c405674dce760ba970f772b5f85148ed7767",
+      "logPath": "outputs/research/mathematics/next-prime-meaning-1a37cfdb4e28-development.log",
+      "logSha256": "9f56bac2c1f492b16f7840d3827fef35f948985b534dcc4fe090401b8da8ef3e"
+    },
+    {
+      "record": {
+        "module": "SchoofNextPrimeMeaning",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 18.959,
+        "sourceSha256": "3e0786f52ee5e0b8f6adcdb3eb8d503e61d2482b299a1282de3da6b353b276cc",
+        "diagnosticLines": 40
+      },
+      "recordPath": "outputs/research/mathematics/next-prime-meaning-3e0786f52ee5-development.json",
+      "recordSha256": "a5522bc7aea9304b3deafae69fa1de104ad19d3fbf5fed5e1d8276aff234d580",
+      "logPath": "outputs/research/mathematics/next-prime-meaning-3e0786f52ee5-development.log",
+      "logSha256": "318fadbc173bfd6c43a1d0e35815f167ff6571d12bcdbcba53f15f1ef7706cec"
+    },
+    {
+      "record": {
+        "module": "SchoofNextPrimeMeaning",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 17.938,
+        "sourceSha256": "855a46bf17baa34277c4b24e5133dcfddb701904fa0154ef56d2799f71054bb3",
+        "diagnosticLines": 12
+      },
+      "recordPath": "outputs/research/mathematics/next-prime-meaning-855a46bf17ba-development.json",
+      "recordSha256": "fb2cd359822f56cdaea116832cb7cbfe10a6aa98add976daab297f30c1addf37",
+      "logPath": "outputs/research/mathematics/next-prime-meaning-855a46bf17ba-development.log",
+      "logSha256": "8e51fdb15327a086b70bcf3bbed369fe84f6642a187be980b00de7d75e07315c"
+    },
+    {
+      "record": {
+        "module": "SchoofNextPrimeHost",
+        "exitCode": 0,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 17.44,
+        "sourceSha256": "b763f9acfff433bc4b6f2ce9e98a34a0154f35becf3fa1f7a90cb8477ea21b20",
+        "diagnosticLines": 6
+      },
+      "recordPath": "outputs/research/mathematics/next-prime-host-b763f9acfff4-development.json",
+      "recordSha256": "e4c6f076d4bda1e440ec8445f0ec6ce5c1a817159a036bec9d647fbbf09edf45",
+      "logPath": "outputs/research/mathematics/next-prime-host-b763f9acfff4-development.log",
+      "logSha256": "82ae735db9f2ff1ed9328f325f4a1ee1db422b55f7e28779287226cffd5de0b0"
+    },
+    {
+      "record": {
+        "module": "SchoofNextAuxiliaryWork",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 16.296,
+        "sourceSha256": "3c12ab4f345f95be41236b95ea1ed4ee3c9443f5513ce2f7e63d2d9a556970ff",
+        "diagnosticLines": 18
+      },
+      "recordPath": "outputs/research/mathematics/next-auxiliary-work-3c12ab4f345f-development.json",
+      "recordSha256": "d5cf4e36f262a06d1477e51a0a1c6db40b7c5b8ac0d538ad040b2c6c8ad8abb6",
+      "logPath": "outputs/research/mathematics/next-auxiliary-work-3c12ab4f345f-development.log",
+      "logSha256": "6a07e97566b6aad74d4b27cdbb8522c70c0794cc5f4087fb7d0475bc86a6920a"
+    }
+  ],
+  "timingScope": "All final source/query checks are fresh at 2048 MiB. Retained failed/warning development records/logs are separately hashed. A zero-exit warning run was not accepted as clean. No memory retry needed. Compiler durations do not represent active development/setup/waits.",
+  "scope": "R8.2 actual bounded next-prime and one-time characteristic skip: signed invalid entry, checked C# doubling before cursor setup, Python exclusive endpoint, all first-success/rejected-candidate guards/trial calls/increments, least prime/excluded-characteristic prime, no exhausted valid search via Bertrand, exact reached counters, original-input complete all-outcome cost and source-policy agreement.",
+  "explicitPremises": [
+    "Completion requires previous>=1; all-outcome cost also covers signed invalid and C# overflow entry.",
+    "C# one-search completion uses 2*previous.toNat<=Int32.MaxValue; the branch-independent two-search skip guarantee uses 4*previous.toNat<=Int32.MaxValue. Python has no fixed-width bound.",
+    "Product coprimality uses the selector invariant FactorsBelow of the original accumulated modulus. R8.3b derives it along actual selection.",
+    "Bertrand supplies finite existence. It is not the quantitative primorial/field-bit bound still required in R8.3a."
+  ],
+  "notAssumed": [
+    "Ideal prime stream, free next-prime callback or favorable prime gap",
+    "Successful transcript, random primality or density law",
+    "Unpriced rejected/overflowed call"
+  ],
+  "outsideScope": [
+    "R8.3a quantitative prime-product estimate, R8.3b actual stopping selector and R8.4 complete join/numeric domain.",
+    "R9 original-input substitutions, R10 asymptotics/papers, R11 fresh combined publication and delegated parent reliability."
+  ],
+  "allSourcesAndQueryAt2048MiB": true,
+  "closedExecutionRound": "R8.2",
+  "remainingExecutionRounds": 24,
+  "remainingMilestones": 4,
+  "unfinishedCoarsePackets": 18,
+  "nextExecutionRound": "R8.3a",
+  "completeR8": false,
+  "accumulatedR8SourceCheckedEndpoints": 61,
+  "accumulatedR8SourceCheckedModules": 11,
+  "registeredInCombinedAudit": false,
+  "registeredCombinedEndpoints": 8691,
+  "completeGoal": false
+}
