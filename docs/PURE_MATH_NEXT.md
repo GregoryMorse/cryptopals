@@ -2,7 +2,7 @@
 
 ## Current exit and next round — 2026-11-13
 
-**R0-R6 are source-closed. Next is R7: actual refinement, first return,
+**R0-R6 are source-closed. R7 is in progress: actual refinement, first return,
 exact completion and full controller cost.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): five remaining rounds R7-R11,
 25 ordered packets, each with its proof tasks and acceptance checks.
@@ -53,7 +53,8 @@ sets are checked against independent bounded congruence/group enumeration.
 Reuse the checked per-call `SEAResolveProgramWork`,
 `SEAResolveCompleteWork` and `SEAResolveMeaning` contracts and the R6
 matching/point invariants. Do not re-prove raw scalar/filter, singleton or
-guard arithmetic. Continue with reached collector prefixes, pending-observation order,
+guard arithmetic. First derive root counter/host agreement and the cheap
+verified deferral. Continue with reached collector prefixes, pending-observation order,
 cached/fresh exact refinement and finish. Preserve the verified mode's
 certification-complete gate. Derive every generated point/state domain
 from the R3/R5 entry. Charge the bounded point scan once at entry; repeated
@@ -76,10 +77,11 @@ in composition. The published combined baseline remains **8,691
 endpoints** until R11 registration and a fresh combined audit.
 Complete SEA/1-66 acceptance is not claimed by this component exit.
 
-The original remaining R7-R11 allocations sum to 14-27 focused hours plus
-build waits. This is an unmeasured historical planning allowance, not a
-new finish-time promise. Record proof work and build waits separately;
-R7 is the mandatory reforecast point.
+The old R7-R11 allocation was 14-27 focused hours plus build waits. Earlier
+composition work exceeded short allocations, so this historical allowance
+is retired as a current estimate. The defensible inventory is five round
+exits and 25 packet exits. Record development, failed checks and final
+build waits separately; R7.5 is the mandatory measured reforecast point.
 
 Use one owned Lean compiler at a time, starting at 2048 MiB. Keep exact
 source-hash evidence for a justified larger-cap retry; memory is a soft

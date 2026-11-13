@@ -2,7 +2,7 @@
 
 ## Current mathematical execution plan — 2026-11-13
 
-R0-R6 are source-closed. **R7 is next**; five rounds R7-R11 and
+R0-R6 are source-closed. **R7 is in progress**; five rounds R7-R11 and
 25 unfinished packets remain in the authoritative
 [detailed mathematics plan](PURE_MATH_ROUNDS.md). Every packet has ordered
 proof tasks, dependencies, acceptance criteria and a final evidence artifact.
@@ -11,6 +11,11 @@ The full [matching map](SEA_MATCHING_WORK.md) and
 the complete signed set, all-outcome scan/attempt price, exhaustion and host
 agreement. All source/query checks pass at 2048 MiB, with 1,425 matching
 prerequisite pins and 6,456 C# / 12,912 Python native matching cases.
+
+The [partial resolve checkpoint](SEA_RESOLVE_WORK.md) adds 70 checked
+endpoints across thirteen modules, 1,441 prerequisite pins and 384 C# /
+768 Python controller checks at 2048 MiB. It does not close a whole R7
+packet; interleaving, refinement and the full controller budget remain open.
 
 R7 closes full controller/cardinality/cost composition. R8-R9 discharge
 actual selector and size parameters. R10.4 must reconcile **every** scoped

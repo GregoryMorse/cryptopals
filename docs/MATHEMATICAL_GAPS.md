@@ -2,7 +2,14 @@
 
 ## Complete matching source checkpoint — 2026-11-13
 
-**R0-R6 are source-closed. R7 is next.** The complete signed matching
+**R0-R6 are source-closed. R7 is in progress.** Its checked per-resolve
+component has 70 endpoints across thirteen modules, with 1,441 prerequisite
+pins and 384 C# / 768 Python controller checks. Source/axiom checks pass at
+2048 MiB; see [the resolve map](SEA_RESOLVE_WORK.md) and
+[partial receipt](benchmarks/sea-resolve-source-checkpoint.json).
+No complete R7 packet or whole-controller closure is claimed.
+
+The complete signed matching
 package passes in **81 exact-name endpoints across fifteen modules**, with
 zero source diagnostics, a fresh standard-axiom query and 1,425 matching
 prerequisite pins. All sources/query and the one additional older budget
@@ -815,7 +822,7 @@ their stated mathematical domains. The exact remaining exits are:
 | 3 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 
 R11 is the separate fresh combined publication gate. Follow
-[the detailed nine-round plan](PURE_MATH_ROUNDS.md); mathematical source
+[the five-remaining-round plan](PURE_MATH_ROUNDS.md); mathematical source
 publication alone does not close the separately delegated mixed parent
 challenge obligations.
 
