@@ -1,0 +1,24 @@
+{
+  "recordedAtUtc": "2026-11-13T22:11:11.898858+00:00",
+  "passed": true,
+  "scope": "Actual bounded next-prime routes against independent segmented sieve/ordered prime lists; characteristic skips exercised through isolated public odd selector. This is not a proof of the still-open complete selector milestone.",
+  "sourceSha256": {
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80"
+  },
+  "scriptSha256": "1199d08b52c40551fae90fa1a6cbd9afd249bdbd9a65540a2b6dd5a246c03f20",
+  "checkerDependenciesSha256": {
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
+    "scripts/check_schoof_trial_prime_routes.py": "40ae5eb5c9fb88dfe3d13e5007f20be1f330d2f4cd5173e96f4586b124ce971f"
+  },
+  "csharpNextCases": 2118,
+  "pythonNextCases": 2118,
+  "selectorSkipCasesPerHost": 35,
+  "checkedOverflowCases": 3,
+  "invalidPreviousCases": 3,
+  "fixturesSha256": "2531b0e2a9128d4ebab315dbe363cfbeaa93c3f5cc8cc1fcf61ee116274eaafc",
+  "harnessSha256": "80f17cba7584367a3085f46f3db1c19f8a58f393cec1166ed0a23e3ff37f40c9",
+  "resultSha256": "a89529fb49961ef39d0a43aef74d3e37d9cbdcd2cb68191770d50e18d97196f2",
+  "protectedDraftsImported": false,
+  "globalChallengeRunnerUsed": false
+}
