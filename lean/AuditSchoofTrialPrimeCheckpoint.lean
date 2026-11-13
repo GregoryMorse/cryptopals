@@ -1,0 +1,30 @@
+import SchoofTrialPrimeProgram
+import SchoofTrialPrimeMeaning
+import SchoofTrialPrimeWork
+import SchoofTrialPrimeHost
+
+#print axioms Cryptopals.SchoofTrialPrimeProgram.active_iff
+#print axioms Cryptopals.SchoofTrialPrimeProgram.active_le_value
+#print axioms Cryptopals.SchoofTrialPrimeProgram.rejected_below_two
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.loop_accept
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.natural_correct
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.raw_correct
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.loop_counts
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.cursor_bound
+#print axioms Cryptopals.SchoofTrialPrimeMeaning.first_factor
+#print axioms Cryptopals.SchoofTrialPrimeWork.fee_bound
+#print axioms Cryptopals.SchoofTrialPrimeWork.product_bits
+#print axioms Cryptopals.SchoofTrialPrimeWork.cursor_bits
+#print axioms Cryptopals.SchoofTrialPrimeWork.guard_complete_cost
+#print axioms Cryptopals.SchoofTrialPrimeWork.remainder_complete_cost
+#print axioms Cryptopals.SchoofTrialPrimeWork.increment_complete_cost
+#print axioms Cryptopals.SchoofTrialPrimeWork.loop_complete_cost
+#print axioms Cryptopals.SchoofTrialPrimeWork.complete_cost
+#print axioms Cryptopals.SchoofTrialPrimeHost.bool_truth
+#print axioms Cryptopals.SchoofTrialPrimeHost.policies_agree
+#print axioms Cryptopals.SchoofTrialPrimeHost.reference_agrees
+#print axioms Cryptopals.SchoofTrialPrimeHost.square_rejected
+#print axioms Cryptopals.SchoofTrialPrimeHost.even_rejected
+#print axioms Cryptopals.SchoofTrialPrimeHost.int32_loop_counters
+#print axioms Cryptopals.SchoofTrialPrimeHost.int32_reached_operands
+#print axioms Cryptopals.SchoofTrialPrimeHost.int32_raw_counters

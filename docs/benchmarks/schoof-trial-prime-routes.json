@@ -1,0 +1,27 @@
+{
+  "recordedAtUtc": "2026-11-13T21:50:08.844108+00:00",
+  "passed": true,
+  "scope": "Isolated actual manual trial-prime routes; independent full/segmented sieve fixtures, signed rejection, squares and Int32 upper-bound segment. Not a general proof or protocol run.",
+  "sourceSha256": {
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80"
+  },
+  "scriptSha256": "40ae5eb5c9fb88dfe3d13e5007f20be1f330d2f4cd5173e96f4586b124ce971f",
+  "checkerDependenciesSha256": {
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358"
+  },
+  "csharpCases": 10250,
+  "pythonCases": 10250,
+  "ordinaryRange": [
+    0,
+    8192
+  ],
+  "int32UpperSegment": [
+    2147481600,
+    2147483647
+  ],
+  "fixturesSha256": "e4b171c4109bb4a5eb1d4494e008ce7e12f5f84f993eb7756b8d3cdc234e3d07",
+  "resultSha256": "3907dd65eabbbd171089623822fa6cef170a5aecb096e3b72d1e2c4b5d10ecc4",
+  "protectedDraftsImported": false,
+  "globalChallengeRunnerUsed": false
+}
