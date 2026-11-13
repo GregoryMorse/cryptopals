@@ -7,11 +7,12 @@ standard-axiom query at 2048 MiB under Lean 4.35.0-rc3. All 1,441
 prerequisite source pins match. See
 [the component receipt](benchmarks/sea-resolve-source-checkpoint.json).
 
-R0-R6 remain source-closed. R7 is the first unfinished round; all five R7
-packets retain their full acceptance criteria in
-[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). There are still five remaining
-rounds and 25 unfinished packets. A passing per-call component does not
-prove the actual interleaved controller schedule or its full cost.
+R0-R6 remain source-closed. This is the earlier per-call component boundary.
+The subsequent [collection package](SEA_COLLECTION_SCHEDULE_WORK.md) now
+closes R7.1 in 63 further endpoints. R7 remains the first unfinished round;
+R7.2 is next, with five remaining rounds and 24 unfinished packets in
+[PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md). The earlier receipt's packet
+counts record its historical state. Full controller cost remains open.
 
 ## Checked source contracts
 
@@ -64,7 +65,7 @@ proofs and do not replace the pending general whole-controller theorem.
 
 ## Remaining R7 work, in order
 
-1. Execute collector `advance` → actual resolve → optional finish at each
+1. **R7.1 is now closed by the collection package.** Execute collector `advance` → actual resolve → optional finish at each
    reached prefix, retaining the generated observation/cache/ordinary state
    and all fees. The bounded point entry runs once and is reused. Derive
    the configuration/curve transport and prime-ready reached-state domain;

@@ -9,14 +9,15 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 ## Current position and fixed order
 
 **Five rounds remain: R7 → R8 → R9 → R10 → R11, with five ordered packets
-per round. All 25 packet exits remain open.** The current 70-endpoint
-component supplies parts of R7; it does not close an entire packet.
+per round. R7.1 is source-closed; 24 packet exits remain open.** The earlier
+70-endpoint resolve component and new 63-endpoint collection package are
+checked; R7.2 is the next packet. Complete R7 has not closed.
 Finish each whole round without waiting for another user instruction.
 A helper file, compiler run or intermediate commit is not a new round.
 
 | Order | Round and final deliverable | Source gate | Current uncertainty |
 | --- | --- | --- | --- |
-| 1 | R7: actual first-return/refinement controller, deterministic cardinality and total arithmetic cost | A6d.2e.5 | Reached-state composition and unchecked error policy |
+| 1 | R7: actual first-return/refinement controller, deterministic cardinality and total arithmetic cost | A6d.2e.5 | In-place refinement, final completion and whole-prefix price |
 | 2 | R8: actual auxiliary-prime tests, selection and stopping bounds | Prime portion of A6e.1 | Quantitative prime-product estimate and small-field/native integer boundaries |
 | 3 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
 | 4 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
@@ -47,7 +48,11 @@ in thirteen modules, zero-diagnostic source checks, a fresh standard-axiom
 query, 1,441 prerequisite pins and 384 C# / 768 Python controller checks.
 All current component sources/query pass at 2048 MiB. Source checkpoint:
 `64a69f98`. Per-call price, accepted actual trace and enabled exact-singleton
-completion are checked; full scheduling and total controller cost are not.
+completion are checked. The [new 63-endpoint collection package](SEA_COLLECTION_SCHEDULE_WORK.md)
+closes R7.1: actual interleaving/first returns, generated domains, exact
+collector prefixes, manual-root/Hasse entry and reached-transition prices.
+The accumulated R7 inventory is 133 endpoints in 24 modules; complete
+refinement/completion and total controller price remain open.
 
 Reuse closed M01–M16 and A1–A5 mathematics: CRT/sign completion, finite
 selection, linear algebra, lattice reduction, roots/coordinates and scalar
@@ -83,6 +88,10 @@ Follow `count_points_sea` in [sea.py](../Python/Set8/sea.py) and the
 matching C# `SeaPointCount` branches. Do not restart CRT or group geometry.
 
 ### R7.1 — interleaved collection and first return
+
+**Source-closed:** [63 new endpoints, eleven modules and packet receipt](SEA_COLLECTION_SCHEDULE_WORK.md).
+Reuse this completed contract; continue R7.2. The tasks below record the
+proved packet scope, not new work to repeat.
 
 1. Finish root resolve counter/host agreement and the exact cheap
    verified-mode deferral, reusing the checked per-call contracts.

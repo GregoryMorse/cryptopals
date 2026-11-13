@@ -5,18 +5,22 @@
 **R0-R6 are source-closed. R7 is in progress: actual refinement, first return,
 exact completion and full controller cost.** Follow
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): five remaining rounds R7-R11,
-25 ordered packets, each with its proof tasks and acceptance checks.
+24 unfinished packets, each with its proof tasks and acceptance checks.
 Execute a complete round without waiting for another instruction after
 each helper; intermediate commits preserve progress inside that round.
 
-R7 has an intermediate **70-endpoint, thirteen-module per-resolve
-checkpoint**: paid additional-point filtering/selection, singleton split
-and modulus product, actual guards, complete per-call cost, accepted trace
-and exact singleton completion. Its source/axiom checks pass at 2048 MiB,
-with 1,441 matching prerequisite pins and 384 C# / 768 Python native
-controller checks. See [the current resolve map](SEA_RESOLVE_WORK.md).
-This does not close R7 or any complete packet; next is the interleaved
-collector/resolve/finish schedule and actual refinement execution.
+**R7.1 is source-closed:** 63 new endpoints in eleven modules, a fresh
+standard-axiom query and 2,513 matching prerequisite pins. This closes the
+actual interleaved collection/resolve/finish schedule, unchecked fast-error
+exclusion, generated point/state domains, manual-root/Hasse entry, exact
+collector-prefix state, accepted cardinality and reached-transition prices.
+See [the collection proof map](SEA_COLLECTION_SCHEDULE_WORK.md) and
+[packet receipt](benchmarks/sea-collection-schedule-source-checkpoint.json).
+Ten endpoints pass at 2048 MiB; the other 53 and query pass at 3072 MiB with
+retained memory evidence. The unchanged native closure passes 384 C# /
+768 Python controller cases. Together with the earlier
+[70-endpoint resolve component](SEA_RESOLVE_WORK.md), R7 has 133 checked
+endpoints across 24 modules. Complete R7 remains open; next is **R7.2**.
 
 R6 closes all five packets in **81 exact-name endpoints across fifteen
 modules**. Source checks have zero diagnostics, the fresh 81-name query
@@ -48,18 +52,18 @@ sets are checked against independent bounded congruence/group enumeration.
 | 4 | R10 | Supported classical/controller asymptotics with explicit faster-SEA premises and complete paper/errata reconciliation. Closes A6e.2. |
 | 5 | R11 | Fresh combined source/name/axiom/hash build and consistent mathematical publication/handoff. |
 
-## Immediate R7.1 work
+## Immediate R7.2 work
 
-Reuse the checked per-call `SEAResolveProgramWork`,
-`SEAResolveCompleteWork` and `SEAResolveMeaning` contracts and the R6
-matching/point invariants. Do not re-prove raw scalar/filter, singleton or
-guard arithmetic. First derive root counter/host agreement and the cheap
-verified deferral. Continue with reached collector prefixes, pending-observation order,
-cached/fresh exact refinement and finish. Preserve the verified mode's
-certification-complete gate. Derive every generated point/state domain
-from the R3/R5 entry. Charge the bounded point scan once at entry; repeated
-and skipped resolve calls reuse its result. Include all discarded and
-deferred work. No supplied successful transcript or unpriced exact callback.
+Start from `SEAControllerCollectionEntry.declined_state` and the exact
+full collector/cache/ordinary state. Construct actual pending indices;
+preserve verified source order and unchecked stable descending ambiguity
+order. Perform in-place singleton replacement, using the proved verified
+cache entry or the actual fresh manual Schoof call. Preserve index/modulus
+identity, trace membership and the finite decreasing measure. Price the
+pending preparation, sorting, cached reads/fresh calls, updates and every
+reached resolve. Reuse R7.1's generated domains, paid resolve and finish;
+the root/point entry is not run again. Full original-prefix envelopes and
+accumulation remain R7.4; exact final certification remains R7.3.
 
 R7 must prove deterministic termination with the actual cardinality on
 the valid mathematical domain, including zero fast budget, no usable
@@ -80,7 +84,7 @@ Complete SEA/1-66 acceptance is not claimed by this component exit.
 The old R7-R11 allocation was 14-27 focused hours plus build waits. Earlier
 composition work exceeded short allocations, so this historical allowance
 is retired as a current estimate. The defensible inventory is five round
-exits and 25 packet exits. Record development, failed checks and final
+exits and 24 packet exits. Record development, failed checks and final
 build waits separately; R7.5 is the mandatory measured reforecast point.
 
 Use one owned Lean compiler at a time, starting at 2048 MiB. Keep exact
