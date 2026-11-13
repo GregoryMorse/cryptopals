@@ -520,6 +520,14 @@ the actual scan. No hash-uniformity or unique-collision assumption.
 
 ## R7 — refinement, fallback and whole controller
 
+Intermediate progress: [70 endpoints across thirteen resolve modules](SEA_RESOLVE_WORK.md)
+have source/axiom checks at 2048 MiB, 1,441 matching prerequisite pins and
+384 C# / 768 Python whole-controller route checks. Per-call resolve price,
+actual trace soundness and enabled exact-singleton completion are checked.
+Interleaved first return, actual refinement, final finish/cardinality and
+the whole-controller budget remain open. None of the five R7 packet exits
+is claimed complete by this intermediate receipt.
+
 Reuse `SEAControllerRefinement59`, `SEAControllerResolve59`,
 `SEAFastCount59` and `SEAFastReliability59`; compose their meaning with
 the actual R3-R6 computations rather than restarting CRT or geometry.

@@ -9,6 +9,15 @@ exact completion and full controller cost.** Follow
 Execute a complete round without waiting for another instruction after
 each helper; intermediate commits preserve progress inside that round.
 
+R7 has an intermediate **70-endpoint, thirteen-module per-resolve
+checkpoint**: paid additional-point filtering/selection, singleton split
+and modulus product, actual guards, complete per-call cost, accepted trace
+and exact singleton completion. Its source/axiom checks pass at 2048 MiB,
+with 1,441 matching prerequisite pins and 384 C# / 768 Python native
+controller checks. See [the current resolve map](SEA_RESOLVE_WORK.md).
+This does not close R7 or any complete packet; next is the interleaved
+collector/resolve/finish schedule and actual refinement execution.
+
 R6 closes all five packets in **81 exact-name endpoints across fifteen
 modules**. Source checks have zero diagnostics, the fresh 81-name query
 uses only standard axioms, and all 1,425 prerequisite pins match. All
@@ -41,16 +50,10 @@ sets are checked against independent bounded congruence/group enumeration.
 
 ## Immediate R7.1 work
 
-Start with the actual additional-point candidate filter and singleton
-selection in `sea.py` / `SeaPointCount.cs`. Reuse the R6 complete list,
-uniqueness, range and price theorems plus the existing
-`SEAControllerResolve59` retention/centering results. Price raw
-`p+1-candidate` construction, every reached group scalar call, list copy,
-count/uniqueness guard and early break. Both manual and reference routes
-remain available; the manual route supplies the proved algorithm.
-
-Then compose the singleton/CRT guards and actual matching attempt into
-resolve, followed by reached collector prefixes, pending-observation order,
+Reuse the checked per-call `SEAResolveProgramWork`,
+`SEAResolveCompleteWork` and `SEAResolveMeaning` contracts and the R6
+matching/point invariants. Do not re-prove raw scalar/filter, singleton or
+guard arithmetic. Continue with reached collector prefixes, pending-observation order,
 cached/fresh exact refinement and finish. Preserve the verified mode's
 certification-complete gate. Derive every generated point/state domain
 from the R3/R5 entry. Charge the bounded point scan once at entry; repeated
