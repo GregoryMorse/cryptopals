@@ -1,0 +1,26 @@
+import SEAControllerWeightedIndices
+import SEAControllerCollectionDomain
+import SEAControllerCollectionTotalWork
+import SEAControllerRefinementTotalWork
+import SEAControllerTotalWork
+import SEAControllerOriginalEntry
+
+#print axioms Cryptopals.SEAControllerWeightedIndices.range_sum
+#print axioms Cryptopals.SEAControllerWeightedIndices.unique_sum
+#print axioms Cryptopals.SEAControllerWeightedIndices.selected_sum
+#print axioms Cryptopals.SEAControllerWeightedIndices.at_found
+#print axioms Cryptopals.SEAControllerCollectionDomain.initial_domain
+#print axioms Cryptopals.SEAControllerCollectionDomain.length_eq
+#print axioms Cryptopals.SEAControllerCollectionDomain.advance_domain
+#print axioms Cryptopals.SEAControllerCollectionTotalWork.loop_complete_cost
+#print axioms Cryptopals.SEAControllerCollectionTotalWork.entry_complete_cost
+#print axioms Cryptopals.SEAControllerRefinementTotalWork.loop_complete_cost
+#print axioms Cryptopals.SEAControllerRefinementTotalWork.start_complete_cost
+#print axioms Cryptopals.SEAControllerRefinementTotalWork.original_complete_cost
+#print axioms Cryptopals.SEAControllerTotalWork.complete_cost
+#print axioms Cryptopals.SEAControllerTotalWork.completes_with_budget
+#print axioms Cryptopals.SEAControllerOriginalEntry.entry_exact
+#print axioms Cryptopals.SEAControllerOriginalEntry.primality_once
+#print axioms Cryptopals.SEAControllerOriginalEntry.rejected_no_core
+#print axioms Cryptopals.SEAControllerOriginalEntry.complete_cost
+#print axioms Cryptopals.SEAControllerOriginalEntry.accepted_completes
