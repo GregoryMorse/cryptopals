@@ -98,7 +98,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-counter-parameters-source-checkpoint.json",
-  "sourceCheckpointCommit": "c75b35936cd3f9065691164fa62dd6a7ea8b3591",
+  "sourceCheckpointCommit": "c297af79aa3be02f6aafd8f510ffeabcfef074fb",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
   "checkedModules": [
