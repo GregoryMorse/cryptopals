@@ -48,6 +48,8 @@ def check() -> dict:
             assert '**Next:** ' + ids[index + 1] + '.' in card, (round_id, 'Next order')
 
     paper_ids = re.findall(r'^### (P\d+a?) ', papers, re.M)
+    batches = plan.split('#### R10.1 implementation batches and exact stopping points', 1)[1].split('### R10.2', 1)[0]
+    assert re.findall(r'^\| ([A-F]) \|', batches, re.M) == list('ABCDEF'), 'R10.1 ordered batches'
     required = {'P' + str(index) for index in range(1, 42)} | {'P30a', 'P40a'}
     assert len(paper_ids) == len(set(paper_ids)) == 43 and set(paper_ids) == required, 'Paper inventory'
     assert '**15 + 9 + 13 + 6 = 43**' in plan, 'Paper partition'
@@ -75,6 +77,7 @@ def check() -> dict:
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),
+                currentArithmeticImplementationBatches=6,
                 roundContracts=cards,
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')

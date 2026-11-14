@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeriesModel.lean:44:63: error: unsolved goals
+case h₁
+left right precision size : ℕ
+hl : left ≤ size
+hr : right ≤ size
+hp : precision ≤ size
+width : SEASeriesMultiplyWork.width left right precision ≤ 3 * size
+dot : SEASeriesDotWork.stepBudget (SEASeriesMultiplyWork.width left right precision) ≤ 156 * (size + 1) ^ 2
+⊢ precision * (precision * SEASeriesDotWork.stepBudget (SEASeriesMultiplyWork.width left right precision) + 1) ≤
+    size * (size * (156 * (size + 1) ^ 2) + 1) + (size + 1) * (7 * size + 8)
+
+case h₂
+left right precision size : ℕ
+hl : left ≤ size
+hr : right ≤ size
+hp : precision ≤ size
+width : SEASeriesMultiplyWork.width left right precision ≤ 3 * size
+dot : SEASeriesDotWork.stepBudget (SEASeriesMultiplyWork.width left right precision) ≤ 156 * (size + 1) ^ 2
+⊢ (precision + 1) * (7 * precision + 8) + 10 ≤ 10

@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticReducerModel.lean:108:2: error: linarith failed to find a contradiction
+bits input count width size : ℕ
+field : bits ≤ size
+raw : input ≤ size
+rows : count ≤ size
+length : width ≤ size
+prepare : SchoofFastReducerWork.preparationBudget bits input count ≤ 12 * (size + 1) ^ 3
+short : Bounded (SchoofFastReducerWork.shortBudget bits width) size 131072 5
+long : SchoofFastReducerWork.longBudget bits width ≤ 131072 * (size + 1) ^ 5
+branches :
+  max (SchoofFastReducerWork.shortBudget bits width) (SchoofFastReducerWork.longBudget bits width) ≤ price size 131072 5
+a✝ :
+  262144 * (size + 1) ^ 5 <
+    SchoofFastReducerWork.preparationBudget bits input count +
+      max (SchoofFastReducerWork.shortBudget bits width) (SchoofFastReducerWork.longBudget bits width)
+⊢ False
+failed

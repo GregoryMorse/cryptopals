@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticPowerModel.lean:117:45: error: Application type mismatch: The argument
+  Nat.cast_nonneg ?m.70
+has type
+  @OfNat.ofNat ?m.66 0 (@Zero.toOfNat0 ?m.66 instMulZeroClassOfSemiring.toZero) ≤ ↑?m.70
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.64
+in the application
+  abs_of_nonneg (Nat.cast_nonneg ?m.70)
+D:\Source\Repos\cryptopals\lean\CurveArithmeticPowerModel.lean:117:79: error: Application type mismatch: The argument
+  pow_nonneg ?m.77 ?m.78
+has type
+  @OfNat.ofNat ?m.66 0 (@Zero.toOfNat0 ?m.66 MonoidWithZero.toMulZeroOneClass.toMulZeroClass.toZero) ≤ ?m.69 ^ ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.64
+in the application
+  abs_of_nonneg (pow_nonneg ?m.77 ?m.78)
+D:\Source\Repos\cryptopals\lean\CurveArithmeticPowerModel.lean:117:2: error: Type mismatch: After simplification, term
+  cast
+ has type
+  ↑(cost size) ≤ ↑coefficient * ↑(size + 1) ^ degree
+but is expected to have type
+  |↑(cost size)| ≤ ↑coefficient * |↑(size + 1) ^ degree|

@@ -1,0 +1,97 @@
+import CurveArithmeticPowerModel
+import CurveArithmeticScalarModel
+import CurveArithmeticPolynomialModel
+import CurveArithmeticPowerPrimitives
+import CurveArithmeticSubstitutionModel
+import CurveArithmeticSeriesModel
+import CurveArithmeticGroupModel
+import CurveArithmeticReducerModel
+
+#print axioms Cryptopals.CurveArithmeticPowerModel.base_positive
+#print axioms Cryptopals.CurveArithmeticPowerModel.power_degree_mono
+#print axioms Cryptopals.CurveArithmeticPowerModel.price_mono
+#print axioms Cryptopals.CurveArithmeticPowerModel.constant_bound
+#print axioms Cryptopals.CurveArithmeticPowerModel.size_bound
+#print axioms Cryptopals.CurveArithmeticPowerModel.weaken
+#print axioms Cryptopals.CurveArithmeticPowerModel.add
+#print axioms Cryptopals.CurveArithmeticPowerModel.multiply
+#print axioms Cryptopals.CurveArithmeticPowerModel.power
+#print axioms Cryptopals.CurveArithmeticPowerModel.subtract
+#print axioms Cryptopals.CurveArithmeticPowerModel.divide
+#print axioms Cryptopals.CurveArithmeticPowerModel.bit_size
+#print axioms Cryptopals.CurveArithmeticPowerModel.choose
+#print axioms Cryptopals.CurveArithmeticPowerModel.sum_bound
+#print axioms Cryptopals.CurveArithmeticPowerModel.loop_bound
+#print axioms Cryptopals.CurveArithmeticPowerModel.unshifted_bound
+#print axioms Cryptopals.CurveArithmeticPowerModel.isBigO
+#print axioms Cryptopals.CurveArithmeticScalarModel.common_charge
+#print axioms Cryptopals.CurveArithmeticScalarModel.charge_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.normalization_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.euclid_round_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.euclid_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.inverse_wrapper_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.crt_inverse_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.signed_inverse_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.field_operation_bound
+#print axioms Cryptopals.CurveArithmeticScalarModel.normalized_actual_cost
+#print axioms Cryptopals.CurveArithmeticScalarModel.inverse_actual_cost
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.size_le_value
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.normalization_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.negation_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.addition_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.difference_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.convolution_bits
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.karatsuba_unit_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.multiplication_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.normalized_multiply_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.subtraction_row_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.factor_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.division_row_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.division_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.gcd_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.binary_control_bound
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.actual_signed_product
+#print axioms Cryptopals.CurveArithmeticPolynomialModel.actual_normalization
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.scalar_preparation_bound
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.polynomial_product_bound
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.polynomial_power_bound
+#print axioms Cryptopals.CurveArithmeticPowerPrimitives.scalar_actual_cost
+#print axioms Cryptopals.CurveArithmeticSubstitutionModel.one_le_power
+#print axioms Cryptopals.CurveArithmeticSubstitutionModel.rebase
+#print axioms Cryptopals.CurveArithmeticSubstitutionModel.maximum
+#print axioms Cryptopals.CurveArithmeticSubstitutionModel.composed_isBigO
+#print axioms Cryptopals.CurveArithmeticSeriesModel.reduction_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.dot_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.multiply_width
+#print axioms Cryptopals.CurveArithmeticSeriesModel.raw_multiply_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.multiplication_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.inverse_width
+#print axioms Cryptopals.CurveArithmeticSeriesModel.inverse_row_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.inverse_bound
+#print axioms Cryptopals.CurveArithmeticSeriesModel.power_height
+#print axioms Cryptopals.CurveArithmeticSeriesModel.power_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.membership_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.affine_addition_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.affine_negation_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.natural_scalar_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.signed_scalar_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.validated_scalar_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.validated_addition_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.catalogue_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.normalized_addition_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.normalized_membership_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.normalized_negation_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.group_addition_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.group_negation_bound
+#print axioms Cryptopals.CurveArithmeticGroupModel.group_scalar_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.correction_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.retain_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.cell_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.finish_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.preparation_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.short_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.newton_step_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.long_bound
+#print axioms Cryptopals.CurveArithmeticReducerModel.reduction_bound

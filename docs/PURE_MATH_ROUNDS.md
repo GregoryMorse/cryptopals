@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R9 / A6e.1 exit. This is the authoritative
+Updated 2026-11-14 during R10.1, after the complete R9 / A6e.1 exit. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -37,9 +37,12 @@ rounds retain their unfinished gate across context boundaries.
 The fixed base inventory was 30 acceptance exits; 14 are open. A required
 new omission needs an exact missing statement, dependency, affected gate
 and explicit count/forecast revision. C2 remains inactive. The provisional
-remaining allowance is **10.25-22 focused hours plus build waits** after
-retiring R9.5's completed 0.5-1-hour allowance. Other allowances are unchanged;
-this is not a reset or measured historical work. Review the exposed-formula forecast after R10.3 and R10.5.
+remaining allowance is **12.25-26 focused hours plus build waits**. The
+R10.1 inspection exposed a larger control-cost frontier than the earlier
+1-2-hour allowance represented; its remaining allowance is now 3-6 hours.
+Other allowances are unchanged. This is an estimate of remaining work,
+not measured historical work or a completion-date promise. Review after
+the R10.1 coverage gate, R10.3 and R10.5.
 Theorem counts and unequal round counts are not percentages complete.
 
 ## Exact remaining execution rounds
@@ -127,7 +130,7 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.1 | 1–2 | Exact cost model and asymptotic conversions |
+| R10.1 | 3–6 | Remaining control costs, producer laws, size profile and full model coverage |
 | R10.2 | 1–2 | Complete classical asymptotic composition |
 | R10.3 | 1–2 | Deterministic controller bound versus conditional faster claims |
 | R10.4a | 0.75–1.5 | Fifteen scoped paper mappings |
@@ -141,7 +144,7 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **10.25–22 plus build waits** | R9.5 exit; review after R10.3/R10.5 |
+| **Total** | **12.25–26 plus build waits** | R10.1 frontier revision; review at R10.1/R10.3/R10.5 exits |
 
 ### Latest completed exit and remaining forecast
 
@@ -153,12 +156,16 @@ source checks are reused by exact hash: 270 endpoints at 2048 MiB, 434 at
 seven unchanged native receipt/source/checker closures. Active development
 time was not measured; no combined fresh source rebuild is claimed here.
 
-Retire only the completed R9.5 allowance of 0.5-1 focused hours. **14 rounds /
-10.25-22 provisional focused hours plus build waits** remain: nine R10 and
-five R11. The closed formulas remove the former parameter uncertainty.
-Retain the per-card allowances; review actual cost conversions after R10.3
-and required paper mappings after R10.5. These are provisional allowances,
-not measured elapsed time or a completion-date promise.
+The earlier R9.5 forecast was 10.25-22 hours. The current R10.1 inspection
+finds 991 reachable compiled definitions, 698 with cost-related names and
+143 candidate leaf costs after lexical model stops. These counts are
+planning evidence, not proof coverage or a count of missing theorems.
+They include aliases, accessors and operator dictionaries. Replacing
+R10.1's premature 1-2-hour allowance with **3-6 remaining hours** gives
+**14 rounds / 12.25-26 provisional focused hours plus build waits**: nine
+R10 and five R11. Other per-card allowances remain unchanged. Reforecast
+when the frontier is classified and covered; the paper rounds may expose
+required repairs, which must be estimated explicitly rather than hidden.
 
 The exposed variables are field bits n, raw signed coefficient height H,
 verification terms, effective matching limit, raw matching-input width,
@@ -270,6 +277,41 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    for converting each finite budget to its supported asymptotic form.
 4. Record which literature bounds require faster arithmetic than the
    implementation. Do not advertise an FFT exponent for schoolbook work.
+
+#### R10.1 implementation batches and exact stopping points
+
+These batches subdivide the current acceptance round; they do not add
+acceptance rounds, and a compiler invocation is not a completed batch.
+Finish coherent batches across context boundaries. The exact candidate
+names live in the retained `arithmetic-primitive-frontier.json` planning
+inventory; that inventory must never be presented as a coverage proof.
+
+| Order | Work batch | Concrete completion test |
+| --- | --- | --- |
+| A | Uniform majorant algebra; scalar/inverse, polynomial/Karatsuba/division/gcd, powering, series, group and prepared-reducer conversions. | Check the current eight source modules and all 88 literal theorem names; save a partial component receipt. This does not accept R10.1. |
+| B | Elementary classical/selector/entry/controller costs: comparisons, copies, counters, guards, integer-square-root policy, cache and CRT administration. Initial inventory: 64 candidates. | Every candidate in this family has an exact conversion theorem or an evidenced alias/producer mapping. Bound operands by bit size when their values are unbounded; do not replace `p.size <= size` with `p <= size`. |
+| C | Remaining generator, series, Elkies, Atkin and kernel control costs. Initial inventory: 73 candidates. | Classify every remaining elementary candidate and prove its conversion. Reuse A and B for subcalls; keep generated widths/heights and both host schedules explicit. |
+| D | Non-elementary producers: context validation/reduction, raw integer powers, report accessors and concrete arithmetic-program dictionaries. Six special leaf/alias candidates plus their actual producer laws. | A producer theorem justifies each consumed fee/height. No arbitrary dictionary fee, returned report cost or successful intermediate state is assumed small. Already covered aliases are mapped to the existing theorem instead of reproved. |
+| E | Original-input size profile and complete primitive coverage. | Define the multivariate envelope from `n,H,verification,matching,raw matching width,admission rounds,sampler cap`; map every reachable primitive in all four public prices to A-D. Treat structural/composition nodes separately and reject every unclassified primitive. Preserve numeric-exponent versus exponent-bit-length distinctions. |
+| F | Full R10.1 acceptance and commit. | Fresh exact-name standard-axiom query for the complete model, source/dependency/configuration pins, explicit thresholds/constants, branch/all-outcome and native-domain review; publish the full model map/receipt only now. Continue R10.2 immediately. |
+
+For B-C, a kernel-checked arithmetic tactic is permitted for routine
+polynomial inequalities. It must emit ordinary checked proof terms with
+closed, input-independent constants/exponents; unsupported operations
+must fail rather than become assumptions. Do not build an open-ended
+automation framework when a coherent direct proof batch is cheaper.
+
+The full model receipt must distinguish proved arithmetic conversion,
+complete primitive coverage and the later end-to-end R10.2/R10.3 theorem.
+A count of definitions, a syntactic traversal or a finite test cannot
+replace any of these. All current candidate names must receive a recorded
+disposition even if the final semantic primitive frontier is smaller.
+
+**Current checked component:** [batch A](CURVE_ARITHMETIC_PRIMITIVES_WORK.md)
+passes all 88 literal names/eight source modules and a fresh standard-axiom
+query at 2048 MiB. This closes batch A only. Next B's exact 64 candidate
+names are retained with C's 73 and D's six in the
+[frontier manifest](../outputs/research/mathematics/arithmetic-primitive-frontier.json).
 
 ### R10.2 — classical Schoof complexity
 
@@ -455,11 +497,11 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`, `docs/MD4_ERRATA.md`, `scripts/check_pure_math_round_plan.py`.
 
-**Deliverable:** Exact 43-ID result matrix and probability ledger: event, law, constants, trial cap, union split and conditional/delegated status.
+**Deliverable:** Exact 43-ID result matrix, challenge 1-66 mathematical-obligation crosswalk and probability ledger: event, law, constants, trial cap, union split and conditional/delegated status.
 
 **Validation:** Mechanically reject missing/duplicate IDs or required-result mappings. Derive each closed mathematical probability claim’s allocated bound, counting no-result/rejection/exhaustion where applicable.
 
-**Exit check:** The union is exactly the 43 required IDs with complete result mappings, plus a separate shared-specification/dependency check. Each probability row has event, law, constants, trial cap, union allocation and theorem status; each erratum has evidence and effect.
+**Exit check:** The union is exactly the 43 required IDs with complete result mappings, plus a separate shared-specification/dependency check. All 66 challenges have a mathematical disposition, including routes without an external paper. Each probability row has event, law, constants, trial cap, union allocation and theorem status; each erratum has evidence and effect.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-all-43.json`. These are planned outputs,
@@ -473,7 +515,10 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 2. For every required subset record version/section/result, manual routes,
    exact theorem/receipt, domain, assumption and proof/conditional/delegated
    status. Check paper and Cryptopals errata separately, including evidence,
-   correction and confirmed versus suspected classification.
+   correction and confirmed versus suspected classification. Cross-check
+   every challenge 1-66, including mathematical guarantees without an
+   external paper; give each an exact closed receipt or named remaining
+   obligation. Do not infer challenge coverage from the 43 paper titles.
 3. For each probability claim record its event, law, constants, complete
    trial budget and union split. Verify no-result/exhaustion/rejection events
    were dropped and no empirical population law became an unconditional proof.

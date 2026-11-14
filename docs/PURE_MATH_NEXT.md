@@ -22,6 +22,16 @@ combined mathematical source build.
 
 ## Exact next work: R10.1
 
+Batch A is source-closed as a [partial primitive component](CURVE_ARITHMETIC_PRIMITIVES_WORK.md):
+88 exact theorem names in eight modules, fresh standard-axiom query at
+2048 MiB in 108.658 seconds. Source endpoints: 72 at 2048 MiB, 16 at
+3072 MiB after retained exact-source failures. The definition-only inventory
+also compiles; it is a planning aid, not a primitive-coverage certificate.
+No compiler is live. **Next: batch B**, the 64 classical/entry/controller
+candidates in the [exact frontier](../outputs/research/mathematics/arithmetic-primitive-frontier.json).
+Then C (73 candidates), D (six special candidates plus producer laws), E
+(size profile/coverage) and F (full model acceptance). R10.1 remains open.
+
 1. Start at CurveOriginalFinitePrices, CurveOriginalSignedInputs and
    CurveCanonicalSeaPrices. Enumerate the integer/polynomial/retained-work
    schedules occurring in both complete finite formulas. Reuse the closed
@@ -42,13 +52,23 @@ combined mathematical source build.
 | R10 | 9 | Implemented cost model, both supported asymptotics, all 43 paper scopes, probability and errata |
 | R11 | 5 | Registration, preflight, fresh combined source build, release and handoff |
 
-Provisional remaining allowance: **10.25-22 focused hours plus build
-waits**, retiring only completed R9.5's 0.5-1-hour allowance. The formulas
-now expose all parameters; retain the per-card allowances and review after
-R10.3 and R10.5. Active historical development time is unknown. C2 is inactive.
+R10.1 now has six ordered implementation batches A-F in its detailed card:
+primitive conversions, two coherent control-cost batches, non-elementary
+producer laws, original-input profile/coverage, then full acceptance.
+The inventory has 991 definitions, 698 cost-labelled definitions and 143
+candidate leaves; these are planning counts, not missing-proof counts.
+Accessors, aliases and operator dictionaries need explicit dispositions.
+
+Provisional remaining allowance: **12.25-26 focused hours plus build
+waits**. R10.1's remaining allowance is revised from 1-2 to 3-6 hours after
+inspecting its control-cost frontier; other cards are unchanged. Review
+after R10.1, R10.3 and R10.5. Active historical development time is unknown.
+The paper audit can expose required repairs, which need named statements
+and explicit forecast/count changes. C2 is inactive.
 
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_counter_parameters.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_primitives.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

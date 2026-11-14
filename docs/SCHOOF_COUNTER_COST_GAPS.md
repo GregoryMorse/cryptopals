@@ -26,10 +26,13 @@ R10 must prove the supported cost model/asymptotics, every required subset
 of all 43 papers, probability composition and errata. R11 registers and
 freshly builds the combined mathematics, then publishes an exact handoff.
 
-Retire only R9.5's completed 0.5-1-hour allowance: **10.25-22 provisional
-focused hours plus build waits** remain. The explicit formulas remove the
-parameter uncertainty; retain per-card allowances and review after R10.3
-and R10.5. C2 is inactive. A6e.2, mixed host/protocol/distribution and
+The current [R10.1 batches](PURE_MATH_ROUNDS.md#r101-implementation-batches-and-exact-stopping-points)
+cover primitive conversions, elementary controls, non-elementary producers
+and complete original-input model coverage before full acceptance.
+**12.25-26 provisional focused hours plus build waits** remain. R10.1's
+remaining allowance is revised to 3-6 hours after inspecting the 143
+candidate cost leaves; this is a planning inventory, not 143 missing proofs.
+Review after R10.1, R10.3 and R10.5. C2 is inactive. A6e.2, mixed host/protocol/distribution and
 whole 1-66 acceptance remain open. Mathematical entry/selector and listed
 generator domains do not certify a physical allocator/runtime. Older
 dated notices below are historical.

@@ -817,3 +817,24 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    A6e.1 only after that graph and both algorithms' prices pass.
 4. Commit, reconcile current ledgers and reforecast the complexity/paper
    rounds from the actual formulas. Continue R10.1.
+
+## R10.1 implementation-plan revision - 2026-11-14
+
+The 14 acceptance rounds are unchanged. R10.1 now has six ordered batches:
+A primitive conversions; B 64 classical/entry/controller candidates;
+C 73 generator/Elkies/Atkin/kernel candidates; D six special candidates
+plus context/raw-power/concrete-dictionary producer laws; E original-input
+profile and complete primitive coverage; F full model acceptance/commit.
+The 143 candidates are a lexical planning frontier, not missing-proof
+counts. Accessors, aliases and structural/composition nodes need explicit
+dispositions. The source inventory contains 991 definitions, 698 with
+cost-related names. The current primitive component has 88 literal names;
+it does not close the full model or either end-to-end asymptotic.
+
+R10.1's earlier 1-2-hour allowance was premature for this frontier. Replace
+it with 3-6 provisional remaining focused hours. Other allowances are
+unchanged: 12.25-26 focused hours plus build waits remain. Reforecast at
+R10.1, R10.3 and R10.5 exits. Required paper omissions need exact statements
+and explicit additional repair/count/forecast changes, never an unbounded
+task inside a mapping row. R10.4e additionally requires an explicit 1-66
+mathematical-obligation crosswalk, including challenges without a paper.

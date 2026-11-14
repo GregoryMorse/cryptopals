@@ -1,0 +1,126 @@
+'Cryptopals.CurveArithmeticPowerModel.base_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.power_degree_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.price_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.constant_bound' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticPowerModel.size_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.multiply' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.power' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticPowerModel.subtract' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticPowerModel.divide' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticPowerModel.bit_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.choose' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticPowerModel.sum_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.loop_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.unshifted_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticPowerModel.isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.common_charge' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.normalization_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.euclid_round_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.euclid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.inverse_wrapper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.crt_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.signed_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.field_operation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.normalized_actual_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticScalarModel.inverse_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.size_le_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.normalization_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.negation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.addition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.convolution_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.karatsuba_unit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.multiplication_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.normalized_multiply_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.subtraction_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.division_row_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.division_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.gcd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.binary_control_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.actual_signed_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPolynomialModel.actual_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.scalar_preparation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.polynomial_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.polynomial_power_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticPowerPrimitives.scalar_actual_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticSubstitutionModel.one_le_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSubstitutionModel.rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSubstitutionModel.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSubstitutionModel.composed_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.reduction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.dot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.multiply_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.raw_multiply_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.multiplication_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.inverse_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.inverse_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.power_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSeriesModel.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.membership_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.affine_addition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.affine_negation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.natural_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.signed_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.validated_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.validated_addition_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.catalogue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.normalized_addition_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.normalized_membership_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.normalized_negation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.group_addition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.group_negation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticGroupModel.group_scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.retain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.finish_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.preparation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.short_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.newton_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.long_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticReducerModel.reduction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

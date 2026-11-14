@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticScalarModel.lean:70:54: error: unsolved goals
+case h₂
+p bits size : ℕ
+field : p.size ≤ size
+raw : bits ≤ size
+⊢ 3 * (2 * (2 * bits + 1 + p.size + 1) + 1) ^ 2 + 5 ≤ 3 * (2 * (2 * size + 1 + size + 1) + 1) ^ 2
+
+case h₂
+p bits size : ℕ
+field : p.size ≤ size
+raw : bits ≤ size
+⊢ 3 ≤ 8

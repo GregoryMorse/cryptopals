@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticPolynomialModel.lean:54:71: error: unsolved goals
+case h₁
+bits size : ℕ
+within : bits ≤ size
+⊢ 2 * (2 * bits + 1) ^ 2 + 5 ≤ 2 * (2 * size + 1) ^ 2
+
+case h₂
+bits size : ℕ
+within : bits ≤ size
+⊢ 1 ≤ 6
+D:\Source\Repos\cryptopals\lean\CurveArithmeticPolynomialModel.lean:82:2: error: linarith failed to find a contradiction
+height width size : ℕ
+field : height ≤ size
+length : width ≤ size
+product : SchoofPolynomialArithmeticWork.multiplicationBudget height width ≤ 30000 * (size + 1) ^ 4
+a✝ : 30002 * (size + 1) ^ 4 < SchoofPolynomialArithmeticWork.multiplicationBudget height width + 2
+⊢ False
+failed
