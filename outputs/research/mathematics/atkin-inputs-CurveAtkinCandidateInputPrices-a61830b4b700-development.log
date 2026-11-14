@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\CurveAtkinCandidateInputPrices.lean:48:118: error: unsolved goals
+case h₂
+p bits exponent modulusCap bitsCap exponentCap : ℕ
+modulus : p ≤ modulusCap
+height : bits ≤ bitsCap
+steps : exponent ≤ exponentCap
+envelope : SEAAtkinMatrixPowerWork.height p bits ≤ SEAAtkinMatrixPowerWork.height modulusCap bitsCap
+multiplied :
+  SEAAtkinMatrixWork.budget p (SEAAtkinMatrixPowerWork.height p bits) ≤
+    SEAAtkinMatrixWork.budget modulusCap (SEAAtkinMatrixPowerWork.height modulusCap bitsCap)
+control : SchoofBinaryPowerWork.bitBudget exponent ≤ SchoofBinaryPowerWork.bitBudget exponentCap
+⊢ SEAShortBinaryPowerWork.bitBudget exponent ≤ SEAShortBinaryPowerWork.bitBudget exponentCap

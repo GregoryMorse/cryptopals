@@ -1,0 +1,49 @@
+import CurveAtkinQuotientInputPrices
+import CurveAtkinDegreeInputPrices
+import CurveAtkinCandidateInputPrices
+
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.reduction_bound
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.product_bound
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.power_bound
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.sum_prepare_mono
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.cell_bound
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.compose_bound
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.construction_mono
+#print axioms Cryptopals.CurveAtkinQuotientInputPrices.seed_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.nat_unit_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.comparison_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.shape_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.squarefree_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.fixed_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.control_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.round_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.cap_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.compose_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.growth_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.call_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.divisor_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.proper_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.outer_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.extra_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.terminal_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.setup_mono
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.prelude_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.budget_bound
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.complete_cost
+#print axioms Cryptopals.CurveAtkinDegreeInputPrices.parent_degree_bound
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.normalize_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.field_power_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.discriminant_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.legendre_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.matrix_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.matrix_power_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.scalar_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.companion_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.proper_control_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.proper_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.row_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.unit_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.header_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.ready_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.budget_mono
+#print axioms Cryptopals.CurveAtkinCandidateInputPrices.complete_cost

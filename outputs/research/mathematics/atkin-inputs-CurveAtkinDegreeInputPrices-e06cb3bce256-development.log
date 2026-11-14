@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CurveAtkinDegreeInputPrices.lean:96:69: error: unsolved goals
+case h₂
+n cap : ℕ
+within : n ≤ cap
+indices : n.size ≤ cap.size
+roots : n.sqrt ≤ cap.sqrt
+⊢ SEAAtkinDivisorPrices.appendBudget (n.size + 2) ≤ SEAAtkinDivisorPrices.appendBudget (cap.size + 2)

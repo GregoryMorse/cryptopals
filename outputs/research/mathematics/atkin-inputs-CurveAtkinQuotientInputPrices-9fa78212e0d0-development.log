@@ -1,0 +1,57 @@
+D:\Source\Repos\cryptopals\lean\CurveAtkinQuotientInputPrices.lean:27:112: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  m ≥ 0
+  l ≥ 0
+  l - m ≤ -1
+  k ≥ 0
+  k - l ≤ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  i - l ≤ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  e - g ≥ 0
+  2*e - h ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑bitsCap
+ b := ↑bits
+ c := ↑inputCap
+ d := ↑input
+ e := ↑widthCap
+ f := ↑count
+ g := ↑degree
+ h := ↑limit
+ i := ↑(SEAKernelGcdLoopWork.divisionBudget bitsCap inputCap widthCap)
+ j := ↑(SchoofDivisionWrapperWork.budget bits input count degree)
+ k := ↑(SchoofReductionDispatchWork.budget bits input count degree limit)
+ l := if
+    ↑(SEAKernelGcdLoopWork.divisionBudget bitsCap inputCap widthCap) ≤
+      ↑(CurveReductionInputPrices.dispatchPrice bitsCap inputCap widthCap widthCap (2 * widthCap)) then
+  ↑(CurveReductionInputPrices.dispatchPrice bitsCap inputCap widthCap widthCap (2 * widthCap))
+else ↑(SEAKernelGcdLoopWork.divisionBudget bitsCap inputCap widthCap)
+ m := ↑(if false = true then SchoofDivisionWrapperWork.budget bits input count degree
+  else SchoofReductionDispatchWork.budget bits input count degree limit)
+D:\Source\Repos\cryptopals\lean\CurveAtkinQuotientInputPrices.lean:27:61: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAQuotientReductionWork.budget, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveAtkinQuotientInputPrices.lean:79:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAAtkinComposeCellWork.budget]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
