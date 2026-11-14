@@ -98,7 +98,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
-  "sourceCheckpointCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
+  "sourceCheckpointCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_ARITHMETIC_CONTROLS_WORK.md",
   "checkedModules": [
@@ -141,571 +141,90 @@
   },
   "finalRetainedSourceCompilerSeconds": 288.151,
   "freshAxiomQuerySeconds": 23.639,
-  "capturedDevelopmentCompilerSeconds": 364.687,
-  "retainedMemoryFailureCompilerSeconds": 673.995,
+  "capturedDevelopmentCompilerSeconds": null,
+  "retainedMemoryFailureCompilerSeconds": null,
   "activeDevelopmentSeconds": null,
-  "timingScope": "Reused final source checks total 2530.948 compiler seconds; fresh full R9 query 30.474 seconds at 3072 MiB after retained 358.999-second 2048 MiB failure. Historical active development unknown; not inferred from compiler times.",
-  "sourceMemoryRetryEvidence": {
-    "CurveAuxiliaryGeneratedBounds": {
+  "timingScope": "Current retained source pass/query timings describe the 161-endpoint controls/producer component. Development and lower-cap evidence is pinned separately in its receipt; active work time was not measured. Older per-round fields below are historical.",
+  "sourceMemoryRetryEvidence": [
+    {
       "record": {
-        "module": "CurveAuxiliaryGeneratedBounds",
+        "module": "CurveArithmeticClassicalControls",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 8.827,
-        "sourceSha256": "cfc91063eb7cb102bad83de507b950ded8a5c50cbd9393ef434ee5423a423732",
+        "seconds": 379.464,
+        "sourceSha256": "421acfa1d06097770276c7b6348b11065d5f0b541b9bf4d43b151bb87d58df87",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryGeneratedBounds-cfc91063eb7c-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryGeneratedBounds-cfc91063eb7c-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticClassicalControls-421acfa1d060-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticClassicalControls-421acfa1d060-2048-attempt.log"
     },
-    "CurveAuxiliaryScalarPrices": {
+    {
       "record": {
-        "module": "CurveAuxiliaryScalarPrices",
+        "module": "CurveArithmeticControllerControls",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 9.41,
-        "sourceSha256": "4ae8b04ce9b18f9419277887323227fa663dd4274bb40448c710111d63442d4e",
+        "seconds": 9.167,
+        "sourceSha256": "30323cf819ed37fe192cb91d37bfda47903d40c5cc9aaf906bb671308fc0defd",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryScalarPrices-4ae8b04ce9b1-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryScalarPrices-4ae8b04ce9b1-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticControllerControls-30323cf819ed-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticControllerControls-30323cf819ed-2048-attempt.log"
     },
-    "CurveAuxiliaryResolvePrices": {
+    {
       "record": {
-        "module": "CurveAuxiliaryResolvePrices",
+        "module": "CurveArithmeticAtkinControls",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 9.188,
-        "sourceSha256": "a4c08b34fadd10739d950eb0ad94e1de4326719d77cd2c4dd527563cc9af0c3d",
+        "seconds": 63.775,
+        "sourceSha256": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryResolvePrices-a4c08b34fadd-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryResolvePrices-a4c08b34fadd-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticAtkinControls-f8f2a766cbef-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticAtkinControls-f8f2a766cbef-2048-attempt.log"
     },
-    "CurveAuxiliaryAdministrationPrice": {
+    {
       "record": {
-        "module": "CurveAuxiliaryAdministrationPrice",
+        "module": "CurveArithmeticElkiesControls",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 13.083,
-        "sourceSha256": "403e307095a2470cc8daf19361627b2c3eca7c0b3a50867b5a7c476ba2b06d28",
+        "seconds": 22.703,
+        "sourceSha256": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryAdministrationPrice-403e307095a2-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryAdministrationPrice-403e307095a2-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticElkiesControls-26aa24c3bd7d-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticElkiesControls-26aa24c3bd7d-2048-attempt.log"
     },
-    "CurveAuxiliaryClassicalPrice": {
+    {
       "record": {
-        "module": "CurveAuxiliaryClassicalPrice",
+        "module": "CurveArithmeticProgramDependency",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 9.878,
-        "sourceSha256": "597ad2401a06c6b0d4332093df50fcc820a4ee98430ffac2280b0868107b0f6a",
+        "seconds": 9.292,
+        "sourceSha256": "f16d784eeb4abe2a9c892a49a9aa2819f42b2f694cd5a9474a01351b3419b2cb",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryClassicalPrice-597ad2401a06-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryClassicalPrice-597ad2401a06-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticProgramDependency-f16d784eeb4a-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticProgramDependency-f16d784eeb4a-2048-attempt.log"
     },
-    "CurveAuxiliarySeaPrice": {
+    {
       "record": {
-        "module": "CurveAuxiliarySeaPrice",
+        "module": "CurveArithmeticContextModel",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 10.127,
-        "sourceSha256": "7d411cadd52ebe06163a363103ea28c5f143cf984fa5405df3a07cedea80b2ab",
+        "seconds": 16.727,
+        "sourceSha256": "dc6b7cf0423bd74e6793d33c4eb755c852699a201323722969e9551c4773a2fd",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliarySeaPrice-7d411cadd52e-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliarySeaPrice-7d411cadd52e-2048-attempt.log"
-    },
-    "CurveAuxiliaryOriginalPrices": {
-      "record": {
-        "module": "CurveAuxiliaryOriginalPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 122.867,
-        "sourceSha256": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliaryOriginalPrices-7bf6427c90b2-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliaryOriginalPrices-7bf6427c90b2-2048-attempt.log"
-    },
-    "CurveGeneratorGeneratedJoin": {
-      "record": {
-        "module": "CurveGeneratorGeneratedJoin",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 17.425,
-        "sourceSha256": "91876fead2d2f2a986b509689dd64f8fedb4b068bb9bfabfc3a9503890efe90d",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveGeneratorGeneratedJoin-91876fead2d2-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveGeneratorGeneratedJoin-91876fead2d2-2048-attempt.log"
-    },
-    "CurveAuxiliarySharpSelectors": {
-      "record": {
-        "module": "CurveAuxiliarySharpSelectors",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 155.5,
-        "sourceSha256": "7e2340bba6d55b0ca33c486e45df1d2ad539e72740c4c450a8870d54ef5b045a",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliarySharpSelectors-7e2340bba6d5-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliarySharpSelectors-7e2340bba6d5-2048-attempt.log"
-    },
-    "CurveAuxiliarySharpGenerated": {
-      "record": {
-        "module": "CurveAuxiliarySharpGenerated",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 12.076,
-        "sourceSha256": "c20a46fee48efc3117d46bf888ed306804a6f8e3830bd79feb2499de91b75582",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAuxiliarySharpGenerated-c20a46fee48e-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAuxiliarySharpGenerated-c20a46fee48e-2048-attempt.log"
-    },
-    "CurveRootPrefixInputPrices": {
-      "record": {
-        "module": "CurveRootPrefixInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 21.949,
-        "sourceSha256": "7ff0d01ace9c95db39362cde812b1ef2cd7923f9d61d3723075b5ff5b95b9d82",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveRootPrefixInputPrices-7ff0d01ace9c-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveRootPrefixInputPrices-7ff0d01ace9c-2048-attempt.log"
-    },
-    "CurveKernelOriginalInputBounds": {
-      "record": {
-        "module": "CurveKernelOriginalInputBounds",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 129.455,
-        "sourceSha256": "6fa383083aef7dd1c7626d41dbe68c3783b61d03d761d8729b62bab94dab8d72",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveKernelOriginalInputBounds-6fa383083aef-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveKernelOriginalInputBounds-6fa383083aef-2048-attempt.log"
-    },
-    "CurveVeluInputPrices": {
-      "record": {
-        "module": "CurveVeluInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 139.966,
-        "sourceSha256": "ae80059ea8bc60c703816e491268ce07a75a51ca92d501a41f22a8e97181d196",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveVeluInputPrices-ae80059ea8bc-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveVeluInputPrices-ae80059ea8bc-2048-attempt.log"
-    },
-    "CurveRegularProposalInputPrices": {
-      "record": {
-        "module": "CurveRegularProposalInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 111.515,
-        "sourceSha256": "39a5cae786c080adccecfb3714e9052288ab771cbdf846724c22060f1d6c7ce8",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.log"
-    },
-    "CurvePreparedInputPrices": {
-      "record": {
-        "module": "CurvePreparedInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 17.741,
-        "sourceSha256": "3928be28929c2bc4af89d3d2f86275508a7e2e7125009cc1fa558a457754a809",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurvePreparedInputPrices-3928be28929c-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurvePreparedInputPrices-3928be28929c-2048-attempt.log"
-    },
-    "CurveQuotientQueryInputPrices": {
-      "record": {
-        "module": "CurveQuotientQueryInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 95.568,
-        "sourceSha256": "eb780e57eb6c8fd021df644db6b7ba15157f32680ea1d76e75519b3889c04efd",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveQuotientQueryInputPrices-eb780e57eb6c-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveQuotientQueryInputPrices-eb780e57eb6c-2048-attempt.log"
-    },
-    "CurveFrobeniusInputPrices": {
-      "record": {
-        "module": "CurveFrobeniusInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 54.086,
-        "sourceSha256": "868f883f1ec12e50acfd5e387e46b4a4020541766b7ce00b85ee7e1a71cb3499",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveFrobeniusInputPrices-868f883f1ec1-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveFrobeniusInputPrices-868f883f1ec1-2048-attempt.log"
-    },
-    "CurveRetrySplitInputPrices": {
-      "record": {
-        "module": "CurveRetrySplitInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 58.896,
-        "sourceSha256": "04b3c3d31f2283eb619095d26474f15186122dce38aef8bc84773f1b1f09500f",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-04b3c3d31f22-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-04b3c3d31f22-2048-attempt.log"
-    },
-    "CurvePointInputPrices": {
-      "record": {
-        "module": "CurvePointInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 73.449,
-        "sourceSha256": "758c8d0e67bfd79f55b7d57db3579ea8ddb4d97621394efd091b8fd2fe1d78f8",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurvePointInputPrices-758c8d0e67bf-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurvePointInputPrices-758c8d0e67bf-2048-attempt.log"
-    },
-    "CurveElkiesScanInputPrices": {
-      "record": {
-        "module": "CurveElkiesScanInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 17.421,
-        "sourceSha256": "b3c270124d06c3e3a00ff9f0fe22b96ceaf29e40b476bde70944682bfc0b98fa",
-        "diagnosticLines": 2
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveElkiesScanInputPrices-b3c270124d06-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveElkiesScanInputPrices-b3c270124d06-2048-attempt.log"
-    },
-    "CurveElkiesRetryInputPrices": {
-      "record": {
-        "module": "CurveElkiesRetryInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 28.391,
-        "sourceSha256": "495cddffe49d4aa71929ffeb7d440b51fd20cd4e1ea0ef908c2657214cff9bdf",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveElkiesRetryInputPrices-495cddffe49d-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveElkiesRetryInputPrices-495cddffe49d-2048-attempt.log"
-    },
-    "CurveKernelScreenInputPrices": {
-      "record": {
-        "module": "CurveKernelScreenInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 27.08,
-        "sourceSha256": "233756d81433ed00061d282e88d7f62818db421e4f643305c7e16c82a8a6e8a0",
-        "diagnosticLines": 2
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveKernelScreenInputPrices-233756d81433-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveKernelScreenInputPrices-233756d81433-2048-attempt.log"
-    },
-    "CurveBezoutInputPrices": {
-      "record": {
-        "module": "CurveBezoutInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 17.603,
-        "sourceSha256": "0b9bbcc110e63a1b44f2343aa0d68bfb00cc7d0c54dddef281611331ef4c392d",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveBezoutInputPrices-0b9bbcc110e6-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveBezoutInputPrices-0b9bbcc110e6-2048-attempt.log"
-    },
-    "CurveDivisionInputPrices": {
-      "record": {
-        "module": "CurveDivisionInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 17.014,
-        "sourceSha256": "21d32452f0bc2ef085eed59e69c3d3eaea4044fe7a702033112327e76e357180",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveDivisionInputPrices-21d32452f0bc-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveDivisionInputPrices-21d32452f0bc-2048-attempt.log"
-    },
-    "CurveMembershipTailInputPrices": {
-      "record": {
-        "module": "CurveMembershipTailInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 16.438,
-        "sourceSha256": "7d98496985d17e5334a07eba08d47c827418418c1cebcb1266f6de90abffd3be",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveMembershipTailInputPrices-7d98496985d1-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveMembershipTailInputPrices-7d98496985d1-2048-attempt.log"
-    },
-    "CurveCheckedAttemptInputPrices": {
-      "record": {
-        "module": "CurveCheckedAttemptInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.371,
-        "sourceSha256": "158cd30331c54e5fc36bd85fe412633cab0362bd26a7b0116e2ed4025eb9c8e1",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveCheckedAttemptInputPrices-158cd30331c5-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveCheckedAttemptInputPrices-158cd30331c5-2048-attempt.log"
-    },
-    "CurveElkiesParentInputPrices": {
-      "record": {
-        "module": "CurveElkiesParentInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.935,
-        "sourceSha256": "3d8aec241774cc3bf32b31993d68f2a45741461e323df88231a26f3ca5a49629",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveElkiesParentInputPrices-3d8aec241774-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveElkiesParentInputPrices-3d8aec241774-2048-attempt.log"
-    },
-    "CurveAtkinQuotientInputPrices": {
-      "record": {
-        "module": "CurveAtkinQuotientInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.764,
-        "sourceSha256": "26e5436524a716ae0244c90670dd704b61030d11df2aa4767addfb56c181506a",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAtkinQuotientInputPrices-26e5436524a7-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAtkinQuotientInputPrices-26e5436524a7-2048-attempt.log"
-    },
-    "CurveAtkinDegreeInputPrices": {
-      "record": {
-        "module": "CurveAtkinDegreeInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 7.986,
-        "sourceSha256": "58e0ab962635bb8526ccf2f9ae1b0dfbf64ecfbd93c9d9258c2d1fa12ac31900",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAtkinDegreeInputPrices-58e0ab962635-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAtkinDegreeInputPrices-58e0ab962635-2048-attempt.log"
-    },
-    "CurveAtkinCandidateInputPrices": {
-      "record": {
-        "module": "CurveAtkinCandidateInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.327,
-        "sourceSha256": "a044928f2a7048e15f07393931ffbcd15f29b0fdd6e2f2e412fb412c5a8855c0",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAtkinCandidateInputPrices-a044928f2a70-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAtkinCandidateInputPrices-a044928f2a70-2048-attempt.log"
-    },
-    "CurveQuotientTargetInputPrices": {
-      "record": {
-        "module": "CurveQuotientTargetInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.632,
-        "sourceSha256": "fd788803c67705ab0c09ad6a296741363451feffdd378216549fc72220bd399c",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveQuotientTargetInputPrices-fd788803c677-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveQuotientTargetInputPrices-fd788803c677-2048-attempt.log"
-    },
-    "CurveAtkinParentInputPrices": {
-      "record": {
-        "module": "CurveAtkinParentInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.414,
-        "sourceSha256": "f9320a6b72ae5caa0837849e0901d099432d5df82e99576b8f23842058b9e957",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveAtkinParentInputPrices-f9320a6b72ae-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveAtkinParentInputPrices-f9320a6b72ae-2048-attempt.log"
-    },
-    "CurveClassicalTraceInputPrices": {
-      "record": {
-        "module": "CurveClassicalTraceInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 22.162,
-        "sourceSha256": "c590c4b4f18cf9ea71cc84f2dd5fc13044931ea874c532dbd8d1d084c20d6752",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveClassicalTraceInputPrices-c590c4b4f18c-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveClassicalTraceInputPrices-c590c4b4f18c-2048-attempt.log"
-    },
-    "CurveClassicalRetryInputPrices": {
-      "record": {
-        "module": "CurveClassicalRetryInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.299,
-        "sourceSha256": "aab43df42441fc5c9ef2661d5d6a21ad8d694710dbe19d5e7be5260531211bdf",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveClassicalRetryInputPrices-aab43df42441-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveClassicalRetryInputPrices-aab43df42441-2048-attempt.log"
-    },
-    "CurveObservationInputPrices": {
-      "record": {
-        "module": "CurveObservationInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.405,
-        "sourceSha256": "dfb126c64482f0e2a44e2b52997867676976a07f8df010e29bd92a396ee6a883",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveObservationInputPrices-dfb126c64482-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveObservationInputPrices-dfb126c64482-2048-attempt.log"
-    },
-    "CurveGlobalStateInputBounds": {
-      "record": {
-        "module": "CurveGlobalStateInputBounds",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.886,
-        "sourceSha256": "1e6a56d76698e93ead3cef6909f48235f3daf75189514f41e0d88b9a04654234",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveGlobalStateInputBounds-1e6a56d76698-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveGlobalStateInputBounds-1e6a56d76698-2048-attempt.log"
-    },
-    "CurveGlobalLeafInputPrices": {
-      "record": {
-        "module": "CurveGlobalLeafInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.826,
-        "sourceSha256": "1e581f06566434b465428aef9593b095cb748b236c0538a2ebea08cd58b22cc5",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveGlobalLeafInputPrices-1e581f065664-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveGlobalLeafInputPrices-1e581f065664-2048-attempt.log"
-    },
-    "CurveGlobalControllerInputPrices": {
-      "record": {
-        "module": "CurveGlobalControllerInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 9.287,
-        "sourceSha256": "d09e1918482f107c41671de60c1545d96c04847352879d9dd79a1af3826095a3",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveGlobalControllerInputPrices-d09e1918482f-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveGlobalControllerInputPrices-d09e1918482f-2048-attempt.log"
-    },
-    "CurveGlobalTransientInputBounds": {
-      "record": {
-        "module": "CurveGlobalTransientInputBounds",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.988,
-        "sourceSha256": "a192540b73e5e04ebb0965d919e6c54d9fba412f1ef9e895b0fb3636b5ffae3e",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveGlobalTransientInputBounds-a192540b73e5-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveGlobalTransientInputBounds-a192540b73e5-2048-attempt.log"
-    },
-    "CurveOriginalFinitePrices": {
-      "record": {
-        "module": "CurveOriginalFinitePrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 58.837,
-        "sourceSha256": "99efc3ae2a952ff257b240a8137394617b4fa939182c2a50e2bf7456a14b471d",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveOriginalFinitePrices-99efc3ae2a95-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveOriginalFinitePrices-99efc3ae2a95-2048-attempt.log"
-    },
-    "CurveOriginalSignedInputs": {
-      "record": {
-        "module": "CurveOriginalSignedInputs",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 8.454,
-        "sourceSha256": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveOriginalSignedInputs-4ce574c99d22-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveOriginalSignedInputs-4ce574c99d22-2048-attempt.log"
-    },
-    "CurveCanonicalSeaPrices": {
-      "record": {
-        "module": "CurveCanonicalSeaPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 41.752,
-        "sourceSha256": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveCanonicalSeaPrices-b58cee141d49-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveCanonicalSeaPrices-b58cee141d49-2048-attempt.log"
-    },
-    "CurveOriginalFiniteDomains": {
-      "record": {
-        "module": "CurveOriginalFiniteDomains",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 162.52,
-        "sourceSha256": "b2ebae56f7953b0c993e7d6ed1172ff076bcc3931fc6e6a560a76f87e37be91c",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveOriginalFiniteDomains-b2ebae56f795-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveOriginalFiniteDomains-b2ebae56f795-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveArithmeticContextModel-dc6b7cf0423b-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveArithmeticContextModel-dc6b7cf0423b-2048-attempt.log"
     }
-  },
+  ],
   "developmentCompilerSummaries": [
     {
       "module": "SchoofTrialPrimeProgram",
@@ -2000,17 +1519,7 @@
       "logPath": "outputs/research/mathematics/finite-inputs-CurveOriginalFinitePrices-99efc3ae2a95-3072-attempt.log"
     }
   ],
-  "currentR10Drafts": [
-    "CurveArithmeticPowerModel",
-    "CurveArithmeticScalarModel",
-    "CurveArithmeticPolynomialModel",
-    "CurveArithmeticPowerPrimitives",
-    "CurveArithmeticSubstitutionModel",
-    "CurveArithmeticSeriesModel",
-    "CurveArithmeticGroupModel",
-    "CurveArithmeticReducerModel",
-    "CurveArithmeticPriceInventory"
-  ],
+  "currentR10Drafts": [],
   "currentR10CheckedPendingCheckpoint": [],
   "currentR10ImplementationBatch": "E: original-input size profile and complete primitive coverage. B/C sources and all six special candidate dispositions pass the 161-name component gate.",
   "pendingR101PrimitiveAudit": null,
@@ -2025,23 +1534,12 @@
     "freshExactNameAxiomQuery": true
   },
   "arithmeticPrimitiveSourceCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
-  "currentR10ControlDrafts": [
-    "CurveArithmeticClassicalControls",
-    "CurveArithmeticEntryControls",
-    "CurveArithmeticControllerControls",
-    "CurveArithmeticGeneratorControls",
-    "CurveArithmeticAtkinControls",
-    "CurveArithmeticElkiesControls"
-  ],
+  "currentR10ControlDrafts": [],
   "currentR10ControlCheckedPendingCheckpoint": [],
-  "currentR10ControlFailure": {
-    "module": "CurveArithmeticGeneratorControls",
-    "sourceSha256": "7f2eb02fa5246a7d5d43ba19082a478b3476a2edac9ca073fc3b5ab9eb1cb65a",
-    "kind": "1500000 heartbeat timeout at large-numeral RHS elaboration; do not retry by raising limit again"
-  },
-  "currentR10ProgramDependencyDraft": "CurveArithmeticProgramDependency: static budgets ignore execution fields; seven source statements drafted, not yet compiled",
+  "currentR10ControlFailure": null,
+  "currentR10ProgramDependencyDraft": null,
   "currentR10ContextDrafts": [],
-  "currentR10ControlFailureStrategy": "E4 isolated proof passed; generator normalization now restricted to coefficient/degree arithmetic nodes, removing all no-op leaf tactics without disabling linters. Fresh C zero-diagnostic checks running.",
+  "currentR10ControlFailureStrategy": "Resolved. Default-heartbeat source checks and fresh exact-name audit passed; all failed, warning and diagnostic checks remain pinned in the component receipt.",
   "currentR10BridgeFix": "Use explicit first/second arithmetic records so rfl cannot solve a metavariable by identifying the distinct execution records. Statement unchanged; exact failed source/log retained.",
   "pendingR101ControlAudit": null,
   "currentR10ControlComponent": {
@@ -2060,5 +1558,6 @@
     "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
     "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json"
   ],
-  "freshComponentAxiomEndpoints": 161
+  "freshComponentAxiomEndpoints": 161,
+  "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25"
 }
