@@ -1,0 +1,25 @@
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:30:5: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:30:13: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:33:43: error: unexpected token '|'; expected ':'
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:41:22: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:44:26: error: unexpected token 'theorem'; expected ':'
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:54:12: error: Tactic `split` failed: Specifying multiple targets (the goal and hypothesis`stopped`) is not supported
+
+Hint: Specify a single target to split, or use `split at *` to split the first target that can be automatically split
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:85:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 255
+  0 ≤ c ≤ 2
+  b ≥ 3
+  b ≤ 255
+  a ≥ 0
+  a + d ≥ 0
+where
+ a := ↑index
+ b := ↑(extendFrom input start index 3 (min 255 (input.length - index) - 3))
+ c := ↑(extendFrom input start index 3 (matchLimit input index - 3))
+ d := ↑(input.length - index)
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:90:2: error(lean.unknownIdentifier): Unknown identifier `extend_preserves_prefix`
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:95:5: error: unexpected token 'prefix'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:95:13: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:102:24: error: unexpected token '_'; expected ':'

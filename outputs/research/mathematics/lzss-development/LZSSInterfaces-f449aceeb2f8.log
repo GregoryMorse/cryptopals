@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:42:49: error(lean.invalidField): Invalid field `injEq`: The environment does not contain `List.injEq`, so it is not possible to project the field `injEq` from an expression
+  []
+of type `List ?m.4`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:61:44: error(lean.unknownIdentifier): Unknown constant `Cryptopals.LZSS.Token.literal`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:62:13: error(lean.unknownIdentifier): Unknown constant `Cryptopals.LZSS.Token.backref`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:73:47: error(lean.unknownIdentifier): Unknown constant `Cryptopals.LZSS.Token.literal`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:74:17: error(lean.unknownIdentifier): Unknown constant `Cryptopals.LZSS.Token.backref`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:85:0: warning: unused termination hints, function is not recursive
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:95:62: error: unsolved goals
+output : List Byte
+length distance : Byte
+rest : List Byte
+nonliteral : BitVec.toNat length ≠ 0
+invalid : BitVec.toNat length < 3 ∨ BitVec.toNat distance = 0 ∨ output.length < BitVec.toNat distance
+rejected : decodeToken output (CompressionOracle.Token.backref (BitVec.toNat length) (BitVec.toNat distance)) = none
+⊢ ((decodeToken output sorry).bind fun next => decodePairs next rest) = none
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:97:49: warning: This simp argument is unused:
+  rejected
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodePairs, nonliteral, ite_false, Option.bind_none]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:97:59: warning: This simp argument is unused:
+  Option.bind_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodePairs, nonliteral, ite_false, rejected]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:97:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\LZSSInterfaces.lean:97:13: warning: declaration uses `sorry`

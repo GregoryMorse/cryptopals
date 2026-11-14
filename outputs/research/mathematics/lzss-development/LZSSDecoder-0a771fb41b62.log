@@ -1,0 +1,52 @@
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:66:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:66:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then ?m.38 else ?m.39
+in the target expression
+  (match CompressionOracle.Token.backref length distance with
+      | CompressionOracle.Token.literal value => some (output ++ [value])
+      | CompressionOracle.Token.backref length distance =>
+        if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then some (copyBack output distance length) else none) =
+      none ↔
+    length < 3 ∨ distance = 0 ∨ output.length < distance
+
+case pos
+output : List Byte
+length distance : Nat
+valid : 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length
+⊢ (match CompressionOracle.Token.backref length distance with
+      | CompressionOracle.Token.literal value => some (output ++ [value])
+      | CompressionOracle.Token.backref length distance =>
+        if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then some (copyBack output distance length) else none) =
+      none ↔
+    length < 3 ∨ distance = 0 ∨ output.length < distance
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:73:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:73:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then ?m.43 else ?m.44
+in the target expression
+  (match CompressionOracle.Token.backref length distance with
+      | CompressionOracle.Token.literal value => some (output ++ [value])
+      | CompressionOracle.Token.backref length distance =>
+        if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then some (copyBack output distance length) else none) =
+      none ↔
+    length < 3 ∨ distance = 0 ∨ output.length < distance
+
+case neg
+output : List Byte
+length distance : Nat
+valid : ¬(3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length)
+⊢ (match CompressionOracle.Token.backref length distance with
+      | CompressionOracle.Token.literal value => some (output ++ [value])
+      | CompressionOracle.Token.backref length distance =>
+        if 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length then some (copyBack output distance length) else none) =
+      none ↔
+    length < 3 ∨ distance = 0 ∨ output.length < distance
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:97:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲

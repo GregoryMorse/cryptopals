@@ -5,7 +5,7 @@ fresh full exact-name standard-axiom query. See the
 [source receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json).
 This is a completed component of R9.2b, now closed in the complete R9
 receipt. R10.1-R10.3 are also closed. The [current execution plan](PURE_MATH_ROUNDS.md)
-has 13 acceptance rounds; R10.4a1 is next. The component evidence below
+has 12 acceptance rounds; R10.4a2 is next. The component evidence below
 retains its original scope.
 
 The earlier padded cutoff `65536+16*p.size` is a valid arithmetic envelope

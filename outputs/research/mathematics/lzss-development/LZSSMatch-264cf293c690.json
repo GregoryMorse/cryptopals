@@ -1,0 +1,17 @@
+{
+  "module": "LZSSMatch",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.307,
+  "sourceSha256": "264cf293c6904f957c905c85b055ca2ffe30e22b7c34ac4f38c5696dd01b08b5",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 25,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c"
+  }
+}

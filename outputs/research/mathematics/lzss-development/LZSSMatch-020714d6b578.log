@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\LZSSMatch.lean:57:8: error: Type mismatch: After simplification, term
+  equal
+ has type
+  ¬False
+but is expected to have type
+  byteAt input (start + offset) ≠ byteAt input (index + offset)

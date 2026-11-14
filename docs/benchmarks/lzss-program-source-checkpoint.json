@@ -1,0 +1,746 @@
+{
+  "recordedAtUtc": "2026-11-14T18:32:24.403137+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "LZSSCache",
+    "LZSSMatch",
+    "LZSSSelection",
+    "LZSSProgram",
+    "LZSSDecoder",
+    "LZSSWire",
+    "LZSSInterfaces"
+  ],
+  "theorems": 70,
+  "theoremNames": [
+    "Cryptopals.LZSS.empty_cache_exact",
+    "Cryptopals.LZSS.positions_before_succ",
+    "Cryptopals.LZSS.cache_one_exact",
+    "Cryptopals.LZSS.cache_range_exact",
+    "Cryptopals.LZSS.mem_positions_before",
+    "Cryptopals.LZSS.cache_complete",
+    "Cryptopals.LZSS.positions_before_nodup",
+    "Cryptopals.LZSS.positions_before_sublist",
+    "Cryptopals.LZSS.extend_bounds",
+    "Cryptopals.LZSS.extend_preserves_prefix",
+    "Cryptopals.LZSS.extend_first_mismatch",
+    "Cryptopals.LZSS.triple_prefix",
+    "Cryptopals.LZSS.match_length_bounds",
+    "Cryptopals.LZSS.match_length_prefix",
+    "Cryptopals.LZSS.match_length_maximal",
+    "Cryptopals.LZSS.match_at_valid",
+    "Cryptopals.LZSS.choose_origin",
+    "Cryptopals.LZSS.choose_not_shorter",
+    "Cryptopals.LZSS.choose_dominates",
+    "Cryptopals.LZSS.choose_retains_ties",
+    "Cryptopals.LZSS.choose_append",
+    "Cryptopals.LZSS.choose_strict_ceiling",
+    "Cryptopals.LZSS.choose_first_maximum",
+    "Cryptopals.LZSS.scan_eq_choose",
+    "Cryptopals.LZSS.candidate_origin",
+    "Cryptopals.LZSS.cached_candidate_valid",
+    "Cryptopals.LZSS.best_valid_or_zero",
+    "Cryptopals.LZSS.full_enumeration_scan",
+    "Cryptopals.LZSS.matched_triple",
+    "Cryptopals.LZSS.best_longest_match",
+    "Cryptopals.LZSS.best_first_maximum",
+    "Cryptopals.LZSS.consumed_positive",
+    "Cryptopals.LZSS.emitted_count",
+    "Cryptopals.LZSS.selected_step_valid",
+    "Cryptopals.LZSS.loop_consumes_remaining",
+    "Cryptopals.LZSS.complete_input_consumption",
+    "Cryptopals.LZSS.loop_token_count",
+    "Cryptopals.LZSS.actual_compressed_length",
+    "Cryptopals.LZSS.actual_compressed_length_bound",
+    "Cryptopals.LZSS.byte_at_take",
+    "Cryptopals.LZSS.take_append_byte",
+    "Cryptopals.LZSS.copy_back_length",
+    "Cryptopals.LZSS.copy_back_prefix",
+    "Cryptopals.LZSS.decode_match_rejected_iff",
+    "Cryptopals.LZSS.decode_token_prefix",
+    "Cryptopals.LZSS.decode_loop_complete",
+    "Cryptopals.LZSS.generated_tokens_lossless",
+    "Cryptopals.LZSS.valid_token_fields",
+    "Cryptopals.LZSS.loop_fields",
+    "Cryptopals.LZSS.generated_fields",
+    "Cryptopals.LZSS.parse_encoded_token",
+    "Cryptopals.LZSS.parse_encoded_tokens",
+    "Cryptopals.LZSS.odd_stream_rejected",
+    "Cryptopals.LZSS.invalid_packet_rejected",
+    "Cryptopals.LZSS.decompress_compress",
+    "Cryptopals.LZSS.actual_otp_length",
+    "Cryptopals.LZSS.actual_cbc_padding_length",
+    "Cryptopals.LZSS.shifted_key_eq_packed",
+    "Cryptopals.LZSS.packed_key_range",
+    "Cryptopals.LZSS.packed_key_injective",
+    "Cryptopals.LZSS.key_bytes_injective",
+    "Cryptopals.LZSS.shifted_key_injective",
+    "Cryptopals.LZSS.triple_bytes_slice",
+    "Cryptopals.LZSS.short_suffix_literal",
+    "Cryptopals.LZSS.cache_oldest_first",
+    "Cryptopals.LZSS.parsed_decode_eq_pairs",
+    "Cryptopals.LZSS.decompress_native_loop",
+    "Cryptopals.LZSS.invalid_pair_stops",
+    "Cryptopals.LZSS.native_compress_roundtrip",
+    "Cryptopals.LZSS.loop_fuel_independent"
+  ],
+  "sourceSha256": {
+    "lean/LZSSCache.lean": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+    "lean/LZSSMatch.lean": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+    "lean/LZSSSelection.lean": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+    "lean/LZSSProgram.lean": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+    "lean/LZSSDecoder.lean": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+    "lean/LZSSWire.lean": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+    "lean/LZSSInterfaces.lean": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+    "lean/AuditLZSSProgram.lean": "df97930f3b4895b85bb7433a238d64cc5d2c3160e93b58342b18bdeb608273c1"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/Solution7_51.lean": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/LZSSLength.lean": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSCache.json": "b9bb7f9155b1645b1bf53b86b9ad629d24ae2bb635336b7b190568ec15290f04",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSCache.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSMatch.json": "981fab8511eb13a801dac6a60c1847c06aeec222be8c83c4de7e1d8c3e30dbaf",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSMatch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSSelection.json": "14f07581364fbc43e2c5194c0166e074f71f3ec3867ea77681eb2c61b2145f81",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSSelection.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSProgram.json": "359e18e7d487eaa98543c0f18aaf179bd9cfd4ec37b2477dc9c7b7b2620d43e4",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSProgram.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSDecoder.json": "f3457d782d37cd2cd5b96d3ca1819aa6281183422e83fe7578c5da9fdbf3a015",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSDecoder.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSWire.json": "1ef47107b758756c81f2907b828b62391e75ef7d22671d81cc81640d12aca9ce",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSWire.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSInterfaces.json": "c4ece3f19c8c83d591dac372088b678fa796fef287694a4021e838e59e77f868",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSInterfaces.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "nativeSourceSha256": {
+    "Python/Set7/lzss_manual.py": "a453b3b67080589e68c54cd4d2e631c945b03429d25435c881ce06592c31a1b4",
+    "CSharp/Set7/LzssManual.cs": "a899bf6e0cd764df7847384ff6b967a102719539e0a23371b14e3753fb994066"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/lzss-development/LZSSCache-2d17f523bf3a.json": "60662eab2657518625332b2f98dfc0d9c5bcffae6846d338b6ac2e587ce0c9bf",
+    "outputs/research/mathematics/lzss-development/LZSSCache-2d17f523bf3a.log": "82ecf28a6b738fddbc73b5b792aaaa667818b026771fb115a85df9959ffb81fb",
+    "outputs/research/mathematics/lzss-development/LZSSDecoder-0a771fb41b62.json": "b855ca4559f211906731a0e951352b29cbe77304f754f60fd9adb5b9216b7651",
+    "outputs/research/mathematics/lzss-development/LZSSDecoder-0a771fb41b62.log": "4855dd878b21f3a90c1a672223061ab3f1140d93cadef82ca02b5e0c8528a48b",
+    "outputs/research/mathematics/lzss-development/LZSSDecoder-da219e79092d.json": "6a47bff462e06988fc13dc9f6c60fdcdb0304bee1ab4ee72459fe09ac7b4ee0b",
+    "outputs/research/mathematics/lzss-development/LZSSDecoder-da219e79092d.log": "6a9d552c3edf17f39ac28375d599b0904b7bdd8cf613373519272e290999e760",
+    "outputs/research/mathematics/lzss-development/LZSSInterfaces-66c266f564ef.json": "227442a3cbf38f126c25534c1d26f011b0829a5285485ad31cbabf200a66c658",
+    "outputs/research/mathematics/lzss-development/LZSSInterfaces-66c266f564ef.log": "4d6927cb7b6a7bcc3894c7b1ba32974cb8697e06157c631618806a28251ae260",
+    "outputs/research/mathematics/lzss-development/LZSSInterfaces-f449aceeb2f8.json": "f17e0c124f585e9783f179dbede70d982c551f06822d1b035a9d29c975314537",
+    "outputs/research/mathematics/lzss-development/LZSSInterfaces-f449aceeb2f8.log": "934c08a4ccf40e73a11761699ce3ff1cf0f670c42e292db6d44c42dea60e87b5",
+    "outputs/research/mathematics/lzss-development/LZSSMatch-020714d6b578.json": "e4cfc1993474340310bf638ee9dbbba92a78b353c172165ff7fc161f329aba16",
+    "outputs/research/mathematics/lzss-development/LZSSMatch-020714d6b578.log": "78d7eaec4bbeef889270e0ccd6ff0b7c2a35b93062e8480154a460e4ed8b47fc",
+    "outputs/research/mathematics/lzss-development/LZSSMatch-264cf293c690.json": "b9926a7302abf78c36969744b8bfaee3b9f2e2320360b1893f9cc94d6a21b826",
+    "outputs/research/mathematics/lzss-development/LZSSMatch-264cf293c690.log": "1d688c57cae76cf06a2976d76289cc3e8104dc34d1de57c2abd5c2fc7aa0dbf5",
+    "outputs/research/mathematics/lzss-development/LZSSProgram-aa8baef491c4.json": "03924183ad163d6e4888862df9cf37f3e34c50c8d985bfbfa92a87f1983f151f",
+    "outputs/research/mathematics/lzss-development/LZSSProgram-aa8baef491c4.log": "d9433c0f1765f4681e451efa83aa35f8425f87d1b7b6a538d599f579ef28ba35",
+    "outputs/research/mathematics/lzss-development/LZSSSelection-11da86a7640b.json": "f9603ad29f50746ff5a104334d1ff2f07ad0dee6f02eacaca363ecbbd58043c2",
+    "outputs/research/mathematics/lzss-development/LZSSSelection-11da86a7640b.log": "759c5dfc26884c28219d8de4e35b3be1df9dcf65a5fcbccfac00e3d008e67403"
+  },
+  "checkpointScriptSha256": {
+    "outputs/research/mathematics/run_lzss_source.py": "b55b54da83ccfbf6c58e3a3c006ee7e30b2a010788991e525183733e31fc5c78",
+    "outputs/research/mathematics/checkpoint_lzss_program.py": "4997efe3695f2719a3d6270f081b46639e434c1cb3c2cffd01ec4aeacbcf1c33"
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/foundational-paper-source-checkpoint.json": "a1c42c02f791dc593e884bb01214c4cdae799c2506ee150a7cb29ba85178de16"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "axiomDependencies": {
+    "Cryptopals.LZSS.empty_cache_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.positions_before_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.cache_one_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.cache_range_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.mem_positions_before": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.cache_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.positions_before_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.positions_before_sublist": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.extend_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.extend_preserves_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.extend_first_mismatch": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.triple_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.match_length_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.match_length_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.match_length_maximal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.match_at_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_origin": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_not_shorter": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_dominates": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_retains_ties": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_append": [],
+    "Cryptopals.LZSS.choose_strict_ceiling": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.choose_first_maximum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.scan_eq_choose": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.candidate_origin": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.cached_candidate_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.best_valid_or_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.full_enumeration_scan": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.matched_triple": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.best_longest_match": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.best_first_maximum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.consumed_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.emitted_count": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.selected_step_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.loop_consumes_remaining": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.complete_input_consumption": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.loop_token_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.actual_compressed_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.actual_compressed_length_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.byte_at_take": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.take_append_byte": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.copy_back_length": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.copy_back_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.decode_match_rejected_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.decode_token_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.decode_loop_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.generated_tokens_lossless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.valid_token_fields": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.loop_fields": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.generated_fields": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.parse_encoded_token": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.parse_encoded_tokens": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.odd_stream_rejected": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.invalid_packet_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.decompress_compress": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.actual_otp_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.actual_cbc_padding_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.shifted_key_eq_packed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.packed_key_range": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.packed_key_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.key_bytes_injective": [
+      "propext"
+    ],
+    "Cryptopals.LZSS.shifted_key_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.triple_bytes_slice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.short_suffix_literal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.cache_oldest_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.parsed_decode_eq_pairs": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.decompress_native_loop": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.invalid_pair_stops": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.native_compress_roundtrip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.LZSS.loop_fuel_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exactNameAxiomQuery": {
+    "module": "AuditLZSSProgram",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 1.075,
+    "sourceSha256": "df97930f3b4895b85bb7433a238d64cc5d2c3160e93b58342b18bdeb608273c1",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 70,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+      "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+      "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+      "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+      "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+      "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+      "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+      "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+      "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+      "LZSSDecoder": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+      "LZSSWire": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+      "LZSSInterfaces": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1"
+    }
+  },
+  "sourceCompilation": {
+    "LZSSCache": {
+      "module": "LZSSCache",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.13,
+      "sourceSha256": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {}
+    },
+    "LZSSMatch": {
+      "module": "LZSSMatch",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.351,
+      "sourceSha256": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c"
+      }
+    },
+    "LZSSSelection": {
+      "module": "LZSSSelection",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.188,
+      "sourceSha256": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+        "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3"
+      }
+    },
+    "LZSSProgram": {
+      "module": "LZSSProgram",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.361,
+      "sourceSha256": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+        "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+        "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+        "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+        "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782"
+      }
+    },
+    "LZSSDecoder": {
+      "module": "LZSSDecoder",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.358,
+      "sourceSha256": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+        "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+        "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+        "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+        "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+        "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc"
+      }
+    },
+    "LZSSWire": {
+      "module": "LZSSWire",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.24,
+      "sourceSha256": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+        "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+        "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+        "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+        "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+        "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+        "LZSSDecoder": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c"
+      }
+    },
+    "LZSSInterfaces": {
+      "module": "LZSSInterfaces",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.445,
+      "sourceSha256": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+        "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+        "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+        "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+        "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+        "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+        "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+        "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+        "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+        "LZSSDecoder": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+        "LZSSWire": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4"
+      }
+    }
+  },
+  "sourceCompilerSeconds": 9.073,
+  "queryEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/AuditLZSSProgram.json": "c9a4fd62654bead9984dcb397ca766978069b9378802d33b7c4a35477af398fc",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditLZSSProgram.log": "9cbdeceb6a9dad64c8fd90cc94c71e74061db875bbfb27dc006dddea6a58eaa6"
+  },
+  "projectImportGraph": {
+    "LZSSCache": [],
+    "LZSSMatch": [
+      "LZSSCache"
+    ],
+    "LZSSSelection": [
+      "LZSSMatch"
+    ],
+    "Solution7_51": [],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "Solution2_10": [
+      "Solution1_7"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution2_9": [
+      "Solution1_3"
+    ],
+    "LZSSLength": [
+      "Solution7_51",
+      "Solution2_10",
+      "Solution2_9"
+    ],
+    "LZSSProgram": [
+      "LZSSSelection",
+      "LZSSLength"
+    ],
+    "LZSSDecoder": [
+      "LZSSProgram"
+    ],
+    "LZSSWire": [
+      "LZSSDecoder"
+    ],
+    "LZSSInterfaces": [
+      "LZSSWire"
+    ]
+  },
+  "freshCombinedExactNameQuery": true,
+  "freshComponentSourceBuild": true,
+  "freshCombinedSourceBuild": false,
+  "prerequisiteSourceChecksReusedByExactHash": true,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nativeCorrespondence": "Algorithmic handwritten-codec correspondence; exact key encodings and pair decoder proved. Native runtime/AST/physical resource semantics are not asserted.",
+  "mathematicalDomain": "All finite byte lists; exact natural indices and counts; every byte value. Empty inputs and overlapping references included.",
+  "nativeRepresentationDomain": "Native indices, additions and allocation within their supported non-overflowing domains; not a physical memory bound.",
+  "recoveryFailure": "Empty event for codec roundtrip on the full mathematical input domain; this is not the challenge-51 secret-selection guarantee.",
+  "completeR104a1": true,
+  "completeR104a": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "next": "R10.4a2: exact first-eight beam selection and checked recovery certificate domain",
+  "sourceCheckpointCommit": "209bc9680c2f18c1cbe07757f5a4b19587e60bc2"
+}

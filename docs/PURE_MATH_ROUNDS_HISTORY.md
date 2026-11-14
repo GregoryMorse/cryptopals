@@ -4,7 +4,7 @@ Archived through R10.3 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 13-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 12-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -1073,3 +1073,54 @@ eleven base exits and their allowances remain; these two cards add
 build waits. Review after R10.4a2 and R10.5. Historical active time unknown.
 See FOUNDATIONAL_PAPER_WORK.md and the current detailed cards for exact
 contracts. No new scope closure or unconditional identifiability is claimed.
+
+
+## R10.4a1 exit - 2026-11-14
+
+Actual handwritten LZSS program: 70 exact names/seven modules, eleven
+unchanged prerequisites, fresh standard-axiom query, all at 2048 MiB.
+Retire 2-4 hours: 12 rounds / 8.75-19 provisional focused hours plus
+build waits remain. The following card and allowance are historical.
+
+### R10.4a1 — actual manual LZSS program
+
+**Dependency:** Existing P15 length/alignment lemmas and the inspected manual codec source; no new paper distribution theorem.
+
+**Input anchors:** `lean/LZSSLength.lean`, `lean/Solution7_51.lean`, `Python/Set7/lzss_manual.py`, `CSharp/Set7/LzssManual.cs`.
+
+**Deliverable:** A source-matching mathematical compressor/decompressor and proofs of progress, exact cache contents, selected match semantics, lossless overlapping decode and emitted length.
+
+**Validation:** All input lengths and byte values, including fewer than three remaining bytes, distance 1, distance 255, length 255, skipped consumed positions, stale cache entries, equal longest matches and malformed decoder inputs.
+
+**Exit check:** The actual greedy program has a proved cache invariant, complete ordered match scan, valid progress, lossless decode and exact two-byte token accounting. The existing free-token theorem is composed with the program rather than substituted for it.
+
+**Evidence:** Retain planned `docs/LZSS_PROGRAM_WORK.md` and `docs/benchmarks/lzss-program-source-checkpoint.json`; exact names, source/import hashes, serial compiler logs and axiom results. Do not create a passing receipt until all stated endpoints pass.
+
+**Next:** R10.4a2.
+
+1. Formalize the two handwritten programs at algorithm level: 255-byte
+   window, triple-key ordered position lists, minimum match 3, maximum 255,
+   strict improvement and oldest tie, and caching every consumed position.
+   Prove the cache equals exactly earlier eligible positions for each key;
+   reduce the optimized scan to a complete bounded source-position scan.
+2. Prove match extension returns the maximal bounded common prefix. Prove
+   the strict-best fold selects the longest available match with the first
+   source position on a tie. Show every emitted match has representable
+   fields and consumes between 3 and the remaining input length; literals
+   consume exactly one. Derive termination and full input consumption.
+3. Prove overlapping copies reconstruct the input prefix, including
+   distance smaller than match length. Derive `decode(encode(input))=input`
+   for the actual compressor. Characterize rejection for malformed odd
+   streams, forbidden lengths and unavailable distances separately; an
+   invalid-stream theorem must not assume a compressor-generated stream.
+4. Derive exact encoded length from the generated tokens and connect the
+   actual compressor length to existing OTP/CBC padding laws. Run thin
+   source checks and the literal-name/standard-axiom audit, commit the
+   package, and hand its exact functions/invariants to the next round.
+   Read native routes for correspondence; do not execute the protocol.
+
+The omission is evidenced by `LZSSLength.encodeTokens`, which accepts an
+arbitrary token list, while both codecs construct that list through the
+dictionary and greedy match loop. This round repairs that missing pure
+algorithmic mathematics. It is not a request to formalize zlib or prove
+Python/C# AST semantics. The zlib reference remains a distinct route.

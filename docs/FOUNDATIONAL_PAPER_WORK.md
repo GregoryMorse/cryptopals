@@ -1,5 +1,9 @@
 # Foundational paper source checkpoint
 
+Subsequent progress: [R10.4a1 now closes the actual manual codec](LZSS_PROGRAM_WORK.md).
+The two-repair/13-round figures below describe this earlier checkpoint.
+The [current plan](PURE_MATH_ROUNDS.md) starts R10.4a2 with 12 rounds remaining.
+
 The fresh isolated build passes **113 project sources in 36 root closures**
 on Lean **4.35.0-rc3**, with **2048 MiB** per compiler and zero source
 diagnostics. The new padding-oracle module has **11 exact named endpoints**

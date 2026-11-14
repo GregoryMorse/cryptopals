@@ -1,15 +1,15 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 13,
-  "detailedWorkCards": 13,
+  "remainingExecutionRounds": 12,
+  "detailedWorkCards": 12,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    10.75,
-    23.0
+    8.75,
+    19.0
   ],
-  "inputAnchorFiles": 27,
-  "explicitExitChecks": 13,
+  "inputAnchorFiles": 25,
+  "explicitExitChecks": 12,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
@@ -20,6 +20,10 @@
     "R10.4a1",
     "R10.4a2"
   ],
+  "remainingP15RepairRounds": [
+    "R10.4a2"
+  ],
+  "closedR104a1": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -143,17 +147,6 @@
     66
   ],
   "roundContracts": [
-    {
-      "round": "R10.4a1",
-      "inputAnchors": [
-        "lean/LZSSLength.lean",
-        "lean/Solution7_51.lean",
-        "Python/Set7/lzss_manual.py",
-        "CSharp/Set7/LzssManual.cs"
-      ],
-      "exitCheck": "The actual greedy program has a proved cache invariant, complete ordered match scan, valid progress, lossless decode and exact two-byte token accounting. The existing free-token theorem is composed with the program rather than substituted for it.",
-      "paperIds": []
-    },
     {
       "round": "R10.4a2",
       "inputAnchors": [
@@ -344,15 +337,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T18:10:20.239019+00:00",
+  "recordedAtUtc": "2026-11-14T18:35:44.556332+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.4a1",
+  "nextExecutionRound": "R10.4a2",
   "statePlanningProjection": {
-    "planSha256": "b7fa8c57acf3f7488cb2082fb79b7c635919ae1d001906159bd5ef0bd54c4ced",
-    "nextExecutionRound": "R10.4a1",
-    "remainingExecutionRounds": 13,
+    "planSha256": "3617c3aa4a78c788c8279b03e9d13918e1b75ae8c03f774610424642e11e42f9",
+    "nextExecutionRound": "R10.4a2",
+    "remainingExecutionRounds": 12,
     "executionRoundIds": [
-      "R10.4a1",
       "R10.4a2",
       "R10.4a",
       "R10.4b",
@@ -367,8 +359,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      10.75,
-      23
+      8.75,
+      19
     ],
     "paperInventoryIds": [
       "P1",
@@ -429,33 +421,35 @@
     "completedR10ExecutionRounds": [
       "R10.1",
       "R10.2",
-      "R10.3"
-    ]
+      "R10.3",
+      "R10.4a1"
+    ],
+    "completeR104a1": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "b7fa8c57acf3f7488cb2082fb79b7c635919ae1d001906159bd5ef0bd54c4ced",
-    "docs/PURE_MATH_NEXT.md": "4e0797e201876d9f6f4b446394bc1cbf391630919cd9d1d66118f4558c101e7d",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "5ada984e7ec2647ca6f534459da33938ce4a1e9f63c8193d1b09fe17a825d227",
-    "docs/MATHEMATICAL_GAPS.md": "d45165372c5bd3d0310727bd0035977a1e72155f606021dcdb3708cabdb352fe",
-    "docs/REMAINING_GAPS.md": "e6f79ba45cf2c4a0734d25ae654cf0484315dcd418725cd100846af556d075d6",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "40bfb312ef95ebce25f1114bfc9a4e3a8df0ad23512ddab869eac24612dcafd9",
-    "docs/RESEARCH_PAPERS.md": "e722c46bc27e12776a026f5cb2361dfdfdc7302ef6b1a472bead351b9a78cb18",
-    "docs/SEA_CONTROLLER_WORK.md": "ab5b73dc2aa8def4f69fd82b2c11400b6b9255eb6e35a71d417fa13efd2db35f",
-    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "6c928791e36958eecc4235b62c7873b2ef1f62faa8e0b938ff1b36218d750594",
+    "docs/PURE_MATH_ROUNDS.md": "3617c3aa4a78c788c8279b03e9d13918e1b75ae8c03f774610424642e11e42f9",
+    "docs/PURE_MATH_NEXT.md": "687ddb162007ca6e6b74dd8b0fcc9733474e9ad59d182ce6323a9686b0abe09e",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "326756a4366b1e6f2f56252828f898b1bcf40f53e82358ffe76a57a44fdc5059",
+    "docs/MATHEMATICAL_GAPS.md": "b44a9328181305ca6e806223a9ffacb7efce7e3c3d82df732f3b7b1b2b229374",
+    "docs/REMAINING_GAPS.md": "826cb55c8b0dab62c2171dddcb83555f76c27b4a914ec32d3ef6bcb3f743117d",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "32b3f68427452cc2796ff8ac3e8d43540081a4e9421fa3484b1cdd459e3d4d43",
+    "docs/RESEARCH_PAPERS.md": "a6ab14ae7f63cad6ff369953b71ce750b3cd8be529985ba880c0675eb382ece7",
+    "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
+    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "c31b88a5a248eebc53ccb448d91c62b62215989e5ead0ccb25e88b71917a6f97",
-    "outputs/research/mathematics/snapshot_round_plan.py": "986114f864890d2cf3009d2de119c92a4b2b3f7dab297746af6babe8398a86f1",
-    "docs/benchmarks/foundational-paper-source-checkpoint.json": "a1c42c02f791dc593e884bb01214c4cdae799c2506ee150a7cb29ba85178de16",
-    "docs/FOUNDATIONAL_PAPER_WORK.md": "78b477ca1cb7196856b26d9cad34cc921f2b3370e9570418b95b70d803ea08fd"
+    "scripts/check_pure_math_round_plan.py": "8d13a74835160bf7f805e4286f0eda00c88221143b8f5dccd5e934f8d8c4bdbc",
+    "outputs/research/mathematics/snapshot_round_plan.py": "ac92356f92a73768553b3720f1e0ef6f4478adf7763c3676f08faf6ef6fb9bc1",
+    "docs/benchmarks/lzss-program-source-checkpoint.json": "cb2ca9c9bbbc6f31ebfc6233663d82c97d1acc2e879cc80763bc69bedb5c7ed2",
+    "docs/LZSS_PROGRAM_WORK.md": "98575593151f4fcec716041bdab87992621ccc339dee77373b5b6c01edc624ff"
   },
-  "sourceCheckpointCommit": "35511e216c0752415ec30b457fea41dac8bb7326",
+  "sourceCheckpointCommit": "209bc9680c2f18c1cbe07757f5a4b19587e60bc2",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 8,
+    "R10": 7,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/foundational-paper-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/FOUNDATIONAL_PAPER_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/lzss-program-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/LZSS_PROGRAM_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

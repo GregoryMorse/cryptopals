@@ -1,6 +1,27 @@
 # Lean proof coverage
 
-## Current foundational-paper checkpoint and remaining plan - 2026-11-14
+## Current manual-codec exit and mathematics plan - 2026-11-14
+
+**R10.4a1 is source-closed** in the [manual LZSS package](LZSS_PROGRAM_WORK.md):
+70 exact names/seven modules, zero source diagnostics and a fresh full
+standard-axiom query, all at 2048 MiB. The actual cache, maximal/oldest-tie
+selection, full consumption, overlapping decode, byte serialization and
+all-finite-input round trip are proved. Both key encodings, invalid-pair
+rejection and generated OTP/CBC length laws are included. Eleven unchanged
+prerequisites reuse the fresh foundational source checks. No native code
+changed or ran; protected hashes match and no owned compiler is live.
+
+**12 acceptance rounds remain: seven R10 and five R11. Next: R10.4a2.**
+The [detailed plan](PURE_MATH_ROUNDS.md) retires the checked codec card's
+2-4-hour allowance: **8.75-19 provisional focused hours plus builds** remain.
+The exact first-eight beam/certificate proof is still open; a lossless codec
+does not prove the secret survives tie truncation. R10.4a, A6e.2 and the full
+goal remain open. R0-R9 / A6e.1 and R10.1-R10.3 stay closed on their stated
+domains. Published combined baseline remains 8,691; R11 owns the fresh
+combined publication. Pure mathematics only. Earlier dated notices below
+are historical; no unproved population law is converted into a theorem.
+
+## Historical foundational-paper checkpoint and plan - 2026-11-14
 
 The [fresh foundational checkpoint](FOUNDATIONAL_PAPER_WORK.md) passes 113
 project sources across 36 roots at 2048 MiB with zero source diagnostics.

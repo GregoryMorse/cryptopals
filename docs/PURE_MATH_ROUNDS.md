@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the foundational-paper source checks and the P15 omission review. This is the authoritative
+Updated 2026-11-14 after the complete R10.4a1 manual-codec exit. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -8,10 +8,10 @@ The complete 1-66 goal remains active, including separate delegated work.
 
 ## Current position and fixed order
 
-**13 execution rounds remain, in two milestones: R10 -> R11.**
-**R0-R9 and R10.1-R10.3 are source-closed. Next: R10.4a1.** R10.4a's
-paper audit remains open; its two newly identified P15 mathematical repairs
-are explicit prerequisite rounds, not a reset of the inspected P1-P14 work. The
+**12 execution rounds remain, in two milestones: R10 -> R11.**
+**R0-R9 and R10.1-R10.3 are source-closed. Next: R10.4a2.** R10.4a's
+paper audit remains open; its actual-codec repair is now checked and the
+bounded-beam repair remains. Preserve the inspected P1-P14 work. The
 [complete R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) closes
 **A6e.1 on the stated mathematical domains**, with a fresh full literal-name
 standard-axiom query of **711 endpoints in 70 modules** and 2,630 unchanged
@@ -37,12 +37,12 @@ rounds retain their unfinished gate across context boundaries.
 | 1 | R10: supported complexity, every scoped paper, probability composition and errata | A6e.2 and all 43 paper scopes | P15 codec/beam repairs and any precisely evidenced required paper omissions; both supported complexity witnesses are checked |
 | 2 | R11: fresh combined source/name/axiom/hash audit and handoff | Mathematical publication | Final inventory, registration and build duration |
 
-The fixed base inventory was 30 acceptance exits; 11 base exits and two
-new P15 repair exits are open. A required
+The fixed base inventory was 30 acceptance exits; 11 base exits and one
+P15 beam-repair exit are open. A required
 new omission needs an exact missing statement, dependency, affected gate
-and explicit count/forecast revision. C2 remains inactive. The provisional remaining allowance is **10.75-23 focused hours plus build
-waits**. The P15 review adds 3.5-7 hours for the two evidenced repairs;
-the eleven existing card allowances are retained. This is remaining work,
+and explicit count/forecast revision. C2 remains inactive. The provisional remaining allowance is **8.75-19 focused hours plus build
+waits**. R10.4a1 retires its 2-4-hour allowance; the beam repair and the
+eleven existing card allowances are retained. This is remaining work,
 not measured historical work or a completion-date promise. Review after
 R10.4a2 and again after R10.5; new evidence may change the estimate.
 Theorem counts and unequal round counts are not percentages complete.
@@ -93,14 +93,13 @@ The latter joins original selectors, generated layouts, all per-auxiliary
 work, global state/lifetimes and both actual original-entry finite budgets.
 It includes both general signed and canonical corollaries. The supported
 cost model and both complete complexity witnesses are also checked in
-R10.1-R10.3. The current gate is the two P15 repairs and every required
+R10.1-R10.3. The current gate is the remaining P15 beam repair and every required
 paper subset, followed by the final combined publication.
 
 ### Ordered acceptance register
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.4a1 | P15, `LZSSLength.lean`, and the two handwritten LZSS codecs. | Actual greedy 255-byte codec: complete ordered triple cache, longest-match/oldest-tie scan, overlapping decode and encoded-length theorem. A free token list is insufficient. |
 | R10.4a2 | R10.4a1, the two challenge-51 selectors and existing OTP/CBC length lemmas. | Exact first-eight minimum-score selection, tie-overflow counterexample, bounded beam invariant and complete recovery under a checked input certificate. No arbitrary-input separation claim or silent deletion of failure cases. |
 | R10.4a | P1–P15 in `RESEARCH_PAPERS.md` and existing mathematics receipts. Inspect their required challenge-specific subsets only. | Fifteen explicit mappings: exact result/section, implemented manual route, theorem/receipt, domain, status and erratum. Reuse closed algebra/probability lemmas; route oracle/protocol/host gaps to the delegated ledger. |
 | R10.4b | P16–P24, including Wang P19, Naito P20 and the accepted conditional RC4 treatment. | Nine mappings, with MD4 conditions/modification paths, claimed trial laws and amplification event splits explicit. Bound wrong-or-none including exhaustion under stated laws. Empirical RC4 laws remain named hypotheses; do not restart exhaustive RC4 or invent a uniform-key theorem. |
@@ -124,14 +123,14 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **13 acceptance rounds, not 13 short agent turns**. Each must
+These are **12 acceptance rounds, not 12 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
-**Execution priority:** R10.1-R10.3 are checked. Retain the completed
-foundational source checks and the inspected P1-P14 evidence. Complete
-R10.4a1 then R10.4a2, return to the R10.4a fifteen-ID worklist, and map
+**Execution priority:** R10.1-R10.3 and R10.4a1 are checked. Retain the
+foundational source checks and inspected P1-P14 evidence. Complete
+R10.4a2, return to the R10.4a fifteen-ID worklist, and map
 each required mathematical result to its exact checked endpoint/domain.
 Complete the full gate rather than stopping
 after each helper or compiler invocation. Proceed in register order without
@@ -150,7 +149,6 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4a1 | 2–4 | Actual greedy codec, ordered cache and overlapping backreferences |
 | R10.4a2 | 1.5–3 | Exact tie cap, beam invariant and input certificate |
 | R10.4a | 0.75–1.5 | Fifteen scoped paper mappings |
 | R10.4b | 1–2.5 | Nine mappings, MD4 conditions and probability events |
@@ -163,7 +161,7 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **10.75–23 plus build waits** | Two evidenced P15 repairs add 3.5–7 hours; next review at R10.4a2 |
+| **Total** | **8.75–19 plus build waits** | Closed codec repair retires 2–4 hours; next review at R10.4a2 |
 
 ### Latest completed exit and remaining forecast
 
@@ -191,9 +189,10 @@ not measured hands-on work or a fresh combined source rebuild.
 The R10.3 forecast review left eleven base rounds at 7.25-16 provisional
 focused hours. The P15 review finds that `LZSSLength.lean` prices supplied
 tokens, but does not construct the greedy codec or justify the eight-way
-beam's survival. Add exactly R10.4a1 and R10.4a2, making **13 rounds /
-10.75-23 provisional focused hours plus build waits**: eight R10 and five
-R11. This is a scope correction supported by exact missing statements,
+beam's survival. The two added cards corrected that scope. R10.4a1 now passes its full
+70-name source gate, retiring 2-4 hours and leaving **12 rounds /
+8.75-19 provisional focused hours plus build waits**: seven R10 and five
+R11. This scope correction and exit have exact checked statements,
 not evidence of a failed compiler. Both repairs affect P15, R10.4a and
 A6e.2. Retain the other per-card allowances; review at R10.4a2 and R10.5.
 Historical active development time is unknown. A newly evidenced omission
@@ -330,48 +329,25 @@ in 24.286 seconds. Prerequisite/native evidence is reused by exact hash;
 R11 remains the fresh combined source build. The complete work card is
 in the planning history. Next is R10.4a.
 
-### R10.4a1 — actual manual LZSS program
+## Closed R10.4a1: actual manual LZSS program
 
-**Dependency:** Existing P15 length/alignment lemmas and the inspected manual codec source; no new paper distribution theorem.
+The [manual-codec package](LZSS_PROGRAM_WORK.md) passes 70 exact names in
+seven modules, zero-diagnostic sources and a fresh standard-axiom query,
+all at 2048 MiB. Eleven unchanged project prerequisites reuse the fresh
+foundational build. Complete ordered cache contents, bounded maximal
+matches, oldest ties, valid emission, full consumption, overlapping decode,
+both key encodings, actual byte round trip, malformed-pair rejection and
+generated OTP/CBC length laws are proved for all finite byte lists.
 
-**Input anchors:** `lean/LZSSLength.lean`, `lean/Solution7_51.lean`, `Python/Set7/lzss_manual.py`, `CSharp/Set7/LzssManual.cs`.
-
-**Deliverable:** A source-matching mathematical compressor/decompressor and proofs of progress, exact cache contents, selected match semantics, lossless overlapping decode and emitted length.
-
-**Validation:** All input lengths and byte values, including fewer than three remaining bytes, distance 1, distance 255, length 255, skipped consumed positions, stale cache entries, equal longest matches and malformed decoder inputs.
-
-**Exit check:** The actual greedy program has a proved cache invariant, complete ordered match scan, valid progress, lossless decode and exact two-byte token accounting. The existing free-token theorem is composed with the program rather than substituted for it.
-
-**Evidence:** Retain planned `docs/LZSS_PROGRAM_WORK.md` and `docs/benchmarks/lzss-program-source-checkpoint.json`; exact names, source/import hashes, serial compiler logs and axiom results. Do not create a passing receipt until all stated endpoints pass.
-
-**Next:** R10.4a2.
-
-1. Formalize the two handwritten programs at algorithm level: 255-byte
-   window, triple-key ordered position lists, minimum match 3, maximum 255,
-   strict improvement and oldest tie, and caching every consumed position.
-   Prove the cache equals exactly earlier eligible positions for each key;
-   reduce the optimized scan to a complete bounded source-position scan.
-2. Prove match extension returns the maximal bounded common prefix. Prove
-   the strict-best fold selects the longest available match with the first
-   source position on a tie. Show every emitted match has representable
-   fields and consumes between 3 and the remaining input length; literals
-   consume exactly one. Derive termination and full input consumption.
-3. Prove overlapping copies reconstruct the input prefix, including
-   distance smaller than match length. Derive `decode(encode(input))=input`
-   for the actual compressor. Characterize rejection for malformed odd
-   streams, forbidden lengths and unavailable distances separately; an
-   invalid-stream theorem must not assume a compressor-generated stream.
-4. Derive exact encoded length from the generated tokens and connect the
-   actual compressor length to existing OTP/CBC padding laws. Run thin
-   source checks and the literal-name/standard-axiom audit, commit the
-   package, and hand its exact functions/invariants to the next round.
-   Read native routes for correspondence; do not execute the protocol.
-
-The omission is evidenced by `LZSSLength.encodeTokens`, which accepts an
-arbitrary token list, while both codecs construct that list through the
-dictionary and greedy match loop. This round repairs that missing pure
-algorithmic mathematics. It is not a request to formalize zlib or prove
-Python/C# AST semantics. The zlib reference remains a distinct route.
+This is algorithm-level source correspondence on explicit mathematical
+and native representation domains, not native AST/runtime verification.
+The codec's wrong-or-no-result event is empty on its mathematical domain;
+the challenge-51 secret-selection guarantee remains R10.4a2. Final sources
+total 9.073 compiler seconds and the full query takes 1.075 seconds. These
+are not measured hands-on time. Retire this card's 2-4-hour allowance;
+12 rounds / 8.75-19 provisional focused hours plus builds remain. Published
+combined baseline remains 8,691; R11 remains the fresh combined audit.
+The complete closed card is in the planning history. Next: R10.4a2.
 
 ### R10.4a2 — bounded beam selection and complete recovery domain
 
@@ -938,11 +914,11 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **13 remain in two
+The initial base schedule was 30 execution rounds; **12 remain in two
 milestones** after R7.4a-c, R7.5, the complete R8 milestone, R9.1, R9.2a,
-the complete R9 milestone and R10.1-R10.3, including two added P15 repairs.
+the complete R9 milestone and R10.1-R10.3, including the remaining one of two added P15 repairs.
 C1 is retired without activation. C2 is inactive; it adds one
-precisely scoped round, making 14 remaining, only if its recorded trigger
+precisely scoped round, making 13 remaining, only if its recorded trigger
 occurs. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit

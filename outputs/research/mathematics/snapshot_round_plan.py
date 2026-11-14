@@ -16,6 +16,7 @@ PROJECTION = [
     'planSha256', 'nextExecutionRound', 'remainingExecutionRounds',
     'executionRoundIds', 'provisionalFocusedHours', 'paperInventoryIds',
     'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completeR103', 'completedR10ExecutionRounds',
+    'completeR104a1',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',

@@ -1,0 +1,16 @@
+D:\Source\Repos\cryptopals\lean\LZSSSelection.lean:70:26: error: Type mismatch: After simplification, term
+  ih
+ has type
+  ∀ (best : Match), choose best (rest ++ after) = choose (choose best rest) after
+but is expected to have type
+  choose (if best.length < first.length then first else best) (rest ++ after) =
+    choose (choose (if best.length < first.length then first else best) rest) after
+D:\Source\Repos\cryptopals\lean\LZSSSelection.lean:71:9: error: unexpected token '('; expected command
+D:\Source\Repos\cryptopals\lean\LZSSSelection.lean:131:34: error: Application type mismatch: The argument
+  member
+has type
+  start = first ∨ start ∈ rest
+but is expected to have type
+  ?m.127 ∈ ?m.125 :: ?m.126
+in the application
+  List.mem_cons.mp member

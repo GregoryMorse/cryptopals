@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\LZSSProgram.lean:102:23: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.32 = ?m.32
+but is expected to have type
+  True
+in the application
+  ⟨remaining, rfl⟩

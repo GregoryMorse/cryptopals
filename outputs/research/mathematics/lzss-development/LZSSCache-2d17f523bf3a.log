@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\LZSSCache.lean:80:48: error: Function expected at
+  List.nodup_range
+but this term has type
+  (List.range ?m.9).Nodup
+
+Note: Expected a function because this term is being applied to the argument
+  index

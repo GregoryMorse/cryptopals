@@ -107,13 +107,18 @@ def check() -> dict:
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
     repairs = ['R10.4a1', 'R10.4a2']
-    assert ids[:2] == repairs and ids[2] == 'R10.4a', 'P15 repair dependency order'
+    remaining_repairs = [round_id for round_id in repairs if round_id in ids]
+    assert ids[:len(remaining_repairs) + 1] == remaining_repairs + ['R10.4a'], 'P15 repair dependency order'
     for round_id, required_terms in [
         ('R10.4a1', ['cache invariant', 'overlapping', 'lossless', 'oldest tie']),
         ('R10.4a2', ['ninth-tied-candidate', 'certificate', 'final uniqueness', 'first-eight']),
     ]:
-        card = re.search(r'^### ' + round_id + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S).group(1)
+        context = plan if round_id in ids else history
+        card = re.search(r'^### ' + round_id + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', context, re.M | re.S).group(1)
         assert all(term in card for term in required_terms), (round_id, 'Missing repair contract')
+    if 'R10.4a1' not in ids:
+        codec = json.loads((ROOT / 'docs/benchmarks/lzss-program-source-checkpoint.json').read_text(encoding='utf8'))
+        assert codec['passed'] and codec['completeR104a1'] and not codec['completeGoal']
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
@@ -145,6 +150,8 @@ def check() -> dict:
                 closedR102='R10.2' not in ids,
                 closedR103='R10.3' not in ids,
                 requiredP15RepairRounds=repairs,
+                remainingP15RepairRounds=remaining_repairs,
+                closedR104a1='R10.4a1' not in ids,
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

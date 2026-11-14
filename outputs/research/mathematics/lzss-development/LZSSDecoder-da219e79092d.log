@@ -1,0 +1,97 @@
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:37:18: error: unsolved goals
+case succ
+distance count : Nat
+ih : ∀ (output : List Byte), (copyBack output distance count).length = output.length + count
+output : List Byte
+⊢ 1 + count = count + 1
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:67:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 1
+  b - c ≤ 0
+  a ≥ 3
+where
+ a := ↑length
+ b := ↑distance
+ c := ↑output.length
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:73:6: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+case neg.mpr
+output : List Byte
+length distance : Nat
+valid : ¬(3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ output.length)
+a✝ : length < 3 ∨ distance = 0 ∨ output.length < distance
+⊢ True
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:66:22: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valid, Option.some_ne_none, false_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:66:32: warning: This simp argument is unused:
+  Option.some_ne_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valid, ite_true, false_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:66:53: warning: This simp argument is unused:
+  false_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [valid, ite_true, Option.some_ne_none]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:85:56: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - e ≤ 0
+  c + d - e ≥ 1
+  1 ≤ b ≤ 255
+  b - c ≤ 0
+  3 ≤ a ≤ 255
+  a + c - e ≤ 0
+where
+ a := ↑{ length := length, distance := distance }.length
+ b := ↑{ length := length, distance := distance }.distance
+ c := ↑index
+ d := ↑length
+ e := ↑input.length
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:82:28: error: unsolved goals
+case backref
+input : List Byte
+index length distance : Nat
+long : 3 ≤ { length := length, distance := distance }.length
+left✝¹ : { length := length, distance := distance }.length ≤ 255
+lengthBound : { length := length, distance := distance }.length ≤ input.length - index
+positive : 1 ≤ { length := length, distance := distance }.distance
+left✝ : { length := length, distance := distance }.distance ≤ 255
+available : { length := length, distance := distance }.distance ≤ index
+matched :
+  PrefixMatch input (index - { length := length, distance := distance }.distance) index
+    { length := length, distance := distance }.length
+within : index + length ≤ input.length
+indexBound : index ≤ input.length
+readable : distance ≤ (List.take index input).length
+⊢ (if True ∧ True ∧ True then some (List.take (index + length) input) else none) =
+    some (List.take (index + length) input)
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:90:78: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeToken, tokenCount,
+    show 3 ≤ length ∧ 1 ≤ distance ∧ distance ≤ (input.take index).length from ⟨long, positive, readable⟩]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\LZSSDecoder.lean:114:28: warning: This simp argument is unused:
+  remaining
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compressLoop, decodeTokens, endIndex]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
