@@ -1,5 +1,9 @@
 # Actual odd-selector completion and work
 
+Current status: **R8.3b is now source-closed** in the
+[complete selector package](SCHOOF_SELECTORS_WORK.md). The dated component
+boundary below is historical; its forty endpoints are reused unchanged.
+
 Checkpoint: 2026-11-14. **Forty new endpoints in ten modules are checked**
 with zero-diagnostic source checks and a fresh literal exact-name
 standard-axiom query at **2048 MiB**. Sources are committed in `55372a86`.

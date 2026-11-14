@@ -1,35 +1,39 @@
 # Remaining work, in challenge order
 
-## Checked odd-selector component and complete remaining plan — 2026-11-14
+## Complete generated-selector mathematics — 2026-11-14
 
-**R0–R7, R8.1–2 and R8.3a remain source-closed. R8.3b is in progress.**
-Its [odd-selector component](SCHOOF_ODD_SELECTOR_WORK.md) now has 40 checked
-endpoints in ten modules, committed in `55372a86`, with zero-diagnostic
-source checks and a fresh exact-name standard-axiom query at 2048 MiB.
-See [the receipt](benchmarks/schoof-odd-selector-source-checkpoint.json).
-Actual bounded searches generate the prefix; completion, post-fuel width,
-overshoot, full arithmetic fee and global search/test counts are proved.
+**R0–R7 and R8.1–R8.3b are source-closed. Next: R8.4.**
+The [complete selector round](SCHOOF_SELECTORS_WORK.md) has 97 checked
+endpoints in 22 modules, including 57 new endpoints committed in `0b181395`.
+Both generated policies, strict stopping/overshoot, full control/search
+cost, actual tested intervals/counts and typed controller readiness pass.
+The final unused classical search is explicitly retained. Both elementary
+and Hasse targets have one combined public contract. See
+[the receipt](benchmarks/schoof-selectors-source-checkpoint.json).
 
-R8.3b still needs the classical leading-two/final-unused-search model,
-typed-prefix readiness bridge and complete maximum-tested-prime interface.
-R8.4 must join both counters and expose explicit manual-search/manual-root
-original-entry routes, preserving the current probable-prime references.
-R8 now has 120 checked component endpoints in 24 modules; this is not a
-fresh combined 120-name audit. Whole R8/SEA/1–66 acceptance remains open.
+Source checks cover 89 endpoints at 2048 MiB and eight at 3072 MiB. The
+fresh full 97-name standard-axiom query passes at 3072 MiB. Exact 2048 MiB
+memory failures are retained for the larger-cap checks. The 2,452 prior
+source prerequisites are hash-matched, not freshly rebuilt. R8 now has
+177 checked component endpoints/36 modules, not a fresh combined 177-name
+build. Whole R8/SEA/1–66 acceptance remains open.
 
-The [complete detailed plan](PURE_MATH_ROUNDS.md) has **23 remaining
-execution rounds in four milestones**. Every round has dependencies,
-deliverables, ordered steps, validation and a next-round instruction.
-R8 has three exits left, R9 six, R10 nine and R11 five. Remaining-work
-allowances are 22.25–47 focused hours plus build waits, with reforecast at
-R8.5. All 43 paper IDs and mathematical probability/errata obligations
-are assigned. No round was closed for this partial checkpoint.
+R8.4 must expose manual-search/manual-root original native entry routes,
+preserve efficient references, join both complete counters and discharge
+supported kernel/small-field/numeric domains. The old classical probable-
+prime helpers remain references, outside the new bounded-search proof.
 
-Unchanged native leaf source/checker closure matches 2,118 next-prime
-and 35 skip-selector cases per host; no whole-selector native run is claimed.
-All six delegated hashes match. Conditional RC4 and delegated parent
-protocol/distribution/recovery obligations remain explicit. The published
-combined baseline stays 8,691 until R11. Older dated notices are historical.
+The [detailed plan](PURE_MATH_ROUNDS.md) has **22 remaining execution
+rounds in four milestones**: R8 two, R9 six, R10 nine, R11 five.
+Remaining-work allowances total 20.25–43 focused hours plus build waits;
+reforecast at R8.5. All 43 required paper IDs, mathematical probability
+amplification and errata remain assigned. Conditional RC4 and delegated
+mixed parent recovery/distribution/host obligations remain explicit.
+
+No native arithmetic changed; current source/checker hashes match 2,118
+next-prime and 35 skip leaf cases per host. No fresh full-entry run is
+claimed. All six delegated hashes match. Published combined baseline
+stays 8,691 until R11. Older dated notices are historical.
 
 ## Historical R2 checkpoint
 

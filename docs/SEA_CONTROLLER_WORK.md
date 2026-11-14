@@ -4,10 +4,9 @@ Checkpoint: 2026-11-13. **R7 / A6d.2e.5 is source-closed.** The full
 milestone has **358 distinct endpoints in 68 modules**, a fresh exact-name
 standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
-R8.1–2 and R8.3a are also source-closed. Continue **R8.3b** in
-[the detailed remaining plan](PURE_MATH_ROUNDS.md); its checked
-[odd-selector component](SCHOOF_ODD_SELECTOR_WORK.md) leaves the
-classical policy and original-entry join open.
+R8.1–R8.3b are also source-closed. Continue **R8.4** in
+[the detailed remaining plan](PURE_MATH_ROUNDS.md); the [complete selector package](SCHOOF_SELECTORS_WORK.md) closes
+both generated policies and typed readiness; the original-entry join remains open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,

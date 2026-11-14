@@ -1,34 +1,36 @@
 {
-  "recordedAtUtc": "2026-11-13T23:27:27.979177+00:00",
+  "recordedAtUtc": "2026-11-14T00:10:42.548635+00:00",
   "passed": true,
-  "remainingExecutionRounds": 23,
-  "detailedWorkCards": 23,
+  "remainingExecutionRounds": 22,
+  "detailedWorkCards": 22,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    22.25,
-    47.0
+    20.25,
+    43.0
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R8.3b",
+  "nextExecutionRound": "R8.4",
+  "closedExecutionRound": "R8.3b",
   "milestoneRemainingExecutionRounds": {
-    "R8": 3,
+    "R8": 2,
     "R9": 6,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-odd-selector-source-checkpoint.json",
-  "sourceCheckpointCommit": "55372a861b5e0a6dd96077d9466c5dd10761ad91",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-selectors-source-checkpoint.json",
+  "sourceCheckpointCommit": "0b181395dfe68fca33e97908c3ddc4bd84090686",
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "fbc82d55b8a0f659a2c416eb82f992250d835dff8ac9ac5f28b16f2c40e38c1c",
-    "docs/PURE_MATH_NEXT.md": "e91697459dae2ed42a07fab5a63d86eb4ee048b4b258ef1974bd7241004b2c52",
-    "docs/SCHOOF_ODD_SELECTOR_WORK.md": "dc826c938ee77f2db61bc8e9ea55ff64ab69066c26f5a168d89692af079710f0",
-    "docs/RESEARCH_PAPERS.md": "054ac092065d380014ba6c7d28dbf95e930ceeb3f3b3cb9dd9985a4bf457fe7e",
-    "scripts/check_pure_math_round_plan.py": "861eafbe84e4798acdcc22a842055e44708015e4903c6f66b3c43faff74286b8"
+    "docs/PURE_MATH_ROUNDS.md": "f6f02ce27b966e30a4b933c4fac181a92e5d2ddc688fb6696352b7bdeca802bd",
+    "docs/PURE_MATH_NEXT.md": "60d1f0b82b2013b407a587850b57b0ba712ab1cb2f0bf62f7da5efef5499ce29",
+    "docs/SCHOOF_SELECTORS_WORK.md": "eb8bae429003030a6bf84aaee12048e574b31d3e725c7717846014a8d6ed9b5f",
+    "docs/SCHOOF_ODD_SELECTOR_WORK.md": "46bd10ed7b7cb5c2637d6744906e99f699d91f59c2ceda0c00087ae2f5c0a527",
+    "docs/RESEARCH_PAPERS.md": "2dac581311567f3482574a5c6b6144ec745ccfa8f364ce9c0dc9ff25b5fb0200",
+    "scripts/check_pure_math_round_plan.py": "066eda218eebe0e91254a91516c0d2cbf8defec4399d3cec8dfda6f3cfdebd24"
   },
-  "completeR83b": false,
+  "completeR83b": true,
   "completeMathematics": false,
   "completeGoal": false
 }

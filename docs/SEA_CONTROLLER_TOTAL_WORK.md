@@ -13,7 +13,7 @@ checks standard axioms only. The receipt pins 2,573 prerequisite sources:
 [controller-total checkpoint](benchmarks/sea-controller-total-source-checkpoint.json).
 The full R7 milestone audit/reforecast **R7.5 is now closed**; its
 358-name receipt supersedes that earlier component boundary.
-Continue R8.3b in [the detailed plan](PURE_MATH_ROUNDS.md).
+Continue R8.4 in [the detailed plan](PURE_MATH_ROUNDS.md).
 
 ## What is now composed
 

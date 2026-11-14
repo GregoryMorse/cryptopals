@@ -1,35 +1,39 @@
 # Remaining curve-counter cost mathematics
 
-## Checked odd-selector component and complete remaining plan — 2026-11-14
+## Complete generated-selector mathematics — 2026-11-14
 
-**R0–R7, R8.1–2 and R8.3a remain source-closed. R8.3b is in progress.**
-Its [odd-selector component](SCHOOF_ODD_SELECTOR_WORK.md) now has 40 checked
-endpoints in ten modules, committed in `55372a86`, with zero-diagnostic
-source checks and a fresh exact-name standard-axiom query at 2048 MiB.
-See [the receipt](benchmarks/schoof-odd-selector-source-checkpoint.json).
-Actual bounded searches generate the prefix; completion, post-fuel width,
-overshoot, full arithmetic fee and global search/test counts are proved.
+**R0–R7 and R8.1–R8.3b are source-closed. Next: R8.4.**
+The [complete selector round](SCHOOF_SELECTORS_WORK.md) has 97 checked
+endpoints in 22 modules, including 57 new endpoints committed in `0b181395`.
+Both generated policies, strict stopping/overshoot, full control/search
+cost, actual tested intervals/counts and typed controller readiness pass.
+The final unused classical search is explicitly retained. Both elementary
+and Hasse targets have one combined public contract. See
+[the receipt](benchmarks/schoof-selectors-source-checkpoint.json).
 
-R8.3b still needs the classical leading-two/final-unused-search model,
-typed-prefix readiness bridge and complete maximum-tested-prime interface.
-R8.4 must join both counters and expose explicit manual-search/manual-root
-original-entry routes, preserving the current probable-prime references.
-R8 now has 120 checked component endpoints in 24 modules; this is not a
-fresh combined 120-name audit. Whole R8/SEA/1–66 acceptance remains open.
+Source checks cover 89 endpoints at 2048 MiB and eight at 3072 MiB. The
+fresh full 97-name standard-axiom query passes at 3072 MiB. Exact 2048 MiB
+memory failures are retained for the larger-cap checks. The 2,452 prior
+source prerequisites are hash-matched, not freshly rebuilt. R8 now has
+177 checked component endpoints/36 modules, not a fresh combined 177-name
+build. Whole R8/SEA/1–66 acceptance remains open.
 
-The [complete detailed plan](PURE_MATH_ROUNDS.md) has **23 remaining
-execution rounds in four milestones**. Every round has dependencies,
-deliverables, ordered steps, validation and a next-round instruction.
-R8 has three exits left, R9 six, R10 nine and R11 five. Remaining-work
-allowances are 22.25–47 focused hours plus build waits, with reforecast at
-R8.5. All 43 paper IDs and mathematical probability/errata obligations
-are assigned. No round was closed for this partial checkpoint.
+R8.4 must expose manual-search/manual-root original native entry routes,
+preserve efficient references, join both complete counters and discharge
+supported kernel/small-field/numeric domains. The old classical probable-
+prime helpers remain references, outside the new bounded-search proof.
 
-Unchanged native leaf source/checker closure matches 2,118 next-prime
-and 35 skip-selector cases per host; no whole-selector native run is claimed.
-All six delegated hashes match. Conditional RC4 and delegated parent
-protocol/distribution/recovery obligations remain explicit. The published
-combined baseline stays 8,691 until R11. Older dated notices are historical.
+The [detailed plan](PURE_MATH_ROUNDS.md) has **22 remaining execution
+rounds in four milestones**: R8 two, R9 six, R10 nine, R11 five.
+Remaining-work allowances total 20.25–43 focused hours plus build waits;
+reforecast at R8.5. All 43 required paper IDs, mathematical probability
+amplification and errata remain assigned. Conditional RC4 and delegated
+mixed parent recovery/distribution/host obligations remain explicit.
+
+No native arithmetic changed; current source/checker hashes match 2,118
+next-prime and 35 skip leaf cases per host. No fresh full-entry run is
+claimed. All six delegated hashes match. Published combined baseline
+stays 8,691 until R11. Older dated notices are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 
@@ -108,7 +112,7 @@ validation call.
 | Closed | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | [A6d.2c.1 is closed in 50 endpoints](SCHOOF_ODD_TORSION_CHECKS_WORK.md): reached error bounds, once-only squarefree/cubic-unit checks and initial-trace composition. [A6d.2c.2a is closed in 92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md): quotient norm meaning, signed-coordinate invariants, generated norm/gcd prefix, complete proper-factor checks and both child constructors. [A6d.2c.2b is closed in 80 endpoints](SCHOOF_WHOLE_NORM_WORK.md): complete second-gcd/sign construction, derived root equations/guards and both child contracts/costs. A6d.2c.2 is closed. A6d.2c.3a and [A6d.2c.3b](SCHOOF_GENERATED_RETRY_WORK.md) now close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [The complete native validation](SCHOOF_RETRY_VALIDATION.md) closes A6d.2c.3c.3 and the complete A6d.2c gate. |
 | Closed | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | [A6d.2d.1 closes CRT/inverse/centering/root work in 43 endpoints](SCHOOF_CRT_INTEGER_WORK.md). [A6d.2d.2 closes two-torsion/post-primality guard composition in 48 endpoints](SCHOOF_TWO_TORSION_WORK.md), including zero differences and derived ellipticity. [A6d.2d.3a closes fresh supplied-list preparation, complete odd-prime recovery and manual CRT in 41 endpoints](SCHOOF_FRESH_RESIDUE_WORK.md). [A6d.2d.3b closes 94 endpoints](SCHOOF_COUNTER_BOUNDARY_WORK.md) composing actual stopping controls, optional two-torsion, interleaved fresh residues/manual CRT, callback observations, both CSharp non-elementary roots, final order arithmetic and once-only signed guard composition. Keep prime-search cost as an explicit later component until A6e. |
 | Next | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
-| 2 | A6e.1: actual search and degree parameters | [Exact trial-prime/search correctness](../lean/SchoofPrimeSearch.lean), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | Bound all tested integer candidates and trial divisions, final selected auxiliary prime, accumulated CRT-modulus size and selected polynomial degrees as functions of field bit size. Handle the skipped field characteristic and both stopping-bound policies. A finite fuel bound alone does not establish the usual polynomial-in-bit-size asymptotic. |
+| 2 | A6e.1: actual search and degree parameters | [Complete generated selectors](SCHOOF_SELECTORS_WORK.md), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | R8.1–R8.3b close manual search, quantitative product, both actual selector policies, tested/emitted bounds, coprimality/width/overshoot, full selector cost and typed readiness. Remaining R8.4–R9: original native manual-entry/core/domain joins, then every degree/precision/raw-height/cache/modulus substitution. Finite source correctness alone does not close the supported asymptotic gate. |
 | 3 | A6e.2: stated end-to-end asymptotic | The preceding exits and the documented literature audit | Substitute the actual prime/degree bounds into the complete counter budget. State precisely the proved classical bound and the SEA guarantee supported by its deterministic fallback. Keep any faster SEA expectation or prime-type heuristic explicit; do not turn it into an unconditional worst-case theorem. |
 
 The closed primitive exit feeds the projective attempt and retry exits;
@@ -277,21 +281,21 @@ Each milestone must use generated arithmetic reports; a supplied successful
 split, prechecked child or assumed per-attempt cost does not discharge it.
 They introduce no probabilistic or protocol-model assumptions.
 
-## Available prime-size mathematics for A6e.1
+## Closed prime-size mathematics for A6e.1
 
 The pinned Mathlib already provides `Chebyshev.theta_eq_log_primorial`,
 `Chebyshev.theta_ge` and `Chebyshev.pi_ge` in
 `Mathlib/NumberTheory/Chebyshev.lean`. In particular, its exact natural
 argument lower bound is
 `n*log(2) - log(n+1) - 2*sqrt(n)*log(n) <= theta(n)`.
-This is an available foundation, **not** a discharged Cryptopals
-parameter theorem. The remaining composition must derive a sufficiently
-large prime-product bound, remove the excluded prime two and the skipped
-field characteristic, and connect that bound to the actual stopping
-prefix and every tested search candidate. Bertrand's existing finite
-fuel bound alone does not supply the usual polynomial-in-field-bit-size
-claim. No prime-number-theorem heuristic is required for a route through
-these explicit Chebyshev bounds.
+R8.3a derives the unconditional padded linear-bit prime-product bound and
+removes two/the characteristic in [the checked product package](SCHOOF_PRIME_PRODUCT_WORK.md).
+R8.3b connects it to actual generated stopping prefixes and every tested
+candidate in [the complete selector package](SCHOOF_SELECTORS_WORK.md).
+No prime-number-theorem heuristic is used. Bertrand's finite-search bound
+alone would not supply this quantitative estimate. The remaining R8.4–R9
+work joins original native entries and substitutes all downstream size
+parameters; the prime-product mathematics itself is closed.
 
 ## Source details of the closed projective attempt
 
