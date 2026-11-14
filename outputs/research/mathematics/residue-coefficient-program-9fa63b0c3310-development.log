@@ -1,0 +1,32 @@
+D:\Source\Repos\cryptopals\lean\CurveCoefficientProgramPrices.lean:54:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  c - d - g + h ≤ -1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(ops.height instruction.operation (caps instruction.left) (caps instruction.right))
+ b := ↑(ops.height instruction.operation (widths instruction.left) (widths instruction.right))
+ c := ↑(ops.price instruction.operation (caps instruction.left) (caps instruction.right))
+ d := ↑(ops.price instruction.operation (widths instruction.left) (widths instruction.right))
+ e := ↑(budget ops rest (next + 1)
+    (Function.update caps next (ops.height instruction.operation (caps instruction.left) (caps instruction.right))))
+ f := ↑(budget ops rest (next + 1)
+    (Function.update widths next
+      (ops.height instruction.operation (widths instruction.left) (widths instruction.right))))
+ g := ↑(budget ops rest (next + 1) (Function.update widths next (instructionHeight ops widths instruction)))
+ h := ↑(budget ops rest (next + 1) (Function.update caps next (instructionHeight ops caps instruction)))
+D:\Source\Repos\cryptopals\lean\CurveCoefficientProgramPrices.lean:74:107: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\CurveCoefficientProgramPrices.lean:96:23: error(lean.unknownIdentifier): Unknown identifier `scalar_price`

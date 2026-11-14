@@ -1,0 +1,76 @@
+import CurveCoefficientProgramPrices
+import CurveCoefficientInputPrices
+import CurveKernelSeriesInputPrices
+import CurveKernelOriginalInputBounds
+import CurveVeluInputPrices
+
+#print axioms Cryptopals.CurveCoefficientProgramPrices.update_mono
+#print axioms Cryptopals.CurveCoefficientProgramPrices.program_heights
+#print axioms Cryptopals.CurveCoefficientProgramPrices.program_budget
+#print axioms Cryptopals.CurveCoefficientProgramPrices.scalar_height
+#print axioms Cryptopals.CurveCoefficientProgramPrices.inverse_input_mono
+#print axioms Cryptopals.CurveCoefficientProgramPrices.scalar_price
+#print axioms Cryptopals.CurveCoefficientProgramPrices.literal_scalar_operations
+#print axioms Cryptopals.CurveCoefficientProgramPrices.row_heights_mono
+#print axioms Cryptopals.CurveCoefficientProgramPrices.row_budget_mono
+#print axioms Cryptopals.CurveCoefficientProgramPrices.input_bits_mono
+#print axioms Cryptopals.CurveCoefficientProgramPrices.exp_input_bits_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.pair_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.cube_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.exp_sum_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.seed_row_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.direct_row_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.ode_row_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.log_row_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.exp_row_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.allocation_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.seed_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.prepare_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.direct_rows_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.direct_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.ode_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.buffer_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.compare_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.checked_ode_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.checked_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.counter_mono
+#print axioms Cryptopals.CurveCoefficientInputPrices.kernel_coefficients_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.log_prepare_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.log_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.exp_prepare_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.exp_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.compose_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.multiply_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.power_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.unit_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.residual_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.extraction_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.checks_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.degree_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.header_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.after_series_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.after_coefficients_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.body_mono
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.budget_bound
+#print axioms Cryptopals.CurveKernelSeriesInputPrices.complete_cost
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.original_parameters
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.target_parameters
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.budget_bound
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.complete_cost
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.returned_operands
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.proposal_supplies_cost
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.selected_budget
+#print axioms Cryptopals.CurveKernelOriginalInputBounds.selected_complete_cost
+#print axioms Cryptopals.CurveVeluInputPrices.literal_scalar_operations
+#print axioms Cryptopals.CurveVeluInputPrices.row_heights_mono
+#print axioms Cryptopals.CurveVeluInputPrices.row_budget_mono
+#print axioms Cryptopals.CurveVeluInputPrices.head_mono
+#print axioms Cryptopals.CurveVeluInputPrices.frame_mono
+#print axioms Cryptopals.CurveVeluInputPrices.preparation_mono
+#print axioms Cryptopals.CurveVeluInputPrices.prepared_mono
+#print axioms Cryptopals.CurveVeluInputPrices.header_mono
+#print axioms Cryptopals.CurveVeluInputPrices.validation_mono
+#print axioms Cryptopals.CurveVeluInputPrices.comparison_mono
+#print axioms Cryptopals.CurveVeluInputPrices.budget_mono
+#print axioms Cryptopals.CurveVeluInputPrices.original_budget_bound
+#print axioms Cryptopals.CurveVeluInputPrices.constructed_complete_cost
