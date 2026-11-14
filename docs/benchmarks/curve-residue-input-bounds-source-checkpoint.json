@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T08:43:09.516579+00:00",
+  "recordedAtUtc": "2026-11-14T08:54:19.848205+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -453,7 +453,7 @@
     "Cryptopals.CurveObservationInputPrices.step_complete_cost",
     "Cryptopals.CurveObservationInputPrices.selected_step_bound"
   ],
-  "sourceCheckpointCommit": "9dddf9e25a1c744dd05c2e3ce49de0582e48bea0",
+  "sourceCheckpointCommit": "d259fdc020fafbf6ba485c93a35794e27a34a579",
   "sourceSha256": {
     "lean/CurveAuxiliarySharpAnalytic.lean": "b99d01ca08736f1f2afe0f3636c267ab8895eed7780d1bffdebb476d624efea5",
     "lean/CurveAuxiliarySharpProduct.lean": "adf749ca2b32c68ddc19445f396c41846202ed8109a46c3e5591fcad2ba9f352",

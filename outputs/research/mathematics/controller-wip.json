@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T08:49:28.343089+00:00",
+  "recordedAtUtc": "2026-11-14T08:54:14.934086+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.3",
   "nextExecutionRound": "R9.3",
@@ -100,7 +100,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json",
-  "sourceCheckpointCommit": "f1ed7b40",
+  "sourceCheckpointCommit": "d259fdc020fafbf6ba485c93a35794e27a34a579",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_RESIDUE_INPUT_BOUNDS_WORK.md",
   "checkedModules": [
