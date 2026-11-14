@@ -1,30 +1,29 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current complete compression exit and remaining plan - 2026-11-14
+## Current P1-P15 mathematics exit and remaining plan - 2026-11-14
 
-**R10.4a2 is source-closed:** the [full compression work map](COMPRESSION_BEAM_WORK.md)
-and [receipt](benchmarks/compression-beam-source-checkpoint.json) check 267 exact
-names in 134 modules, all 44 suffix stages and 2,860 structural conditions.
-The actual manual compressor implies full scores, all prefixes, accepted
-certificate and both-channel recovery on the stated certified domain.
-Cached profile lengths and assumed prefix survival are not premises.
-The deterministic wrong-or-none event is empty there. Generic ambiguity,
-rejection and native tie-order interpretation remain explicit.
+**R10.4a is accepted:** the [work map](PAPER_SCOPE_P1_P15_WORK.md) and
+[manifest](benchmarks/paper-scope-p1-p15.json) cover all fifteen scoped
+papers, 62 result bundles and 187 exact checked names. The audit pins
+61 selected mathematical sources, their 245-source closure and 59 native
+source references. Fresh partitioned standard-axiom queries total 89.634
+compiler seconds; recorded smaller-cap failures justify the larger caps.
+No native source was changed or executed; protected paths remain untouched.
 
-**11 acceptance rounds / 35 ordered work units remain. Next: R10.4a.1.**
-The [authoritative plan](PURE_MATH_ROUNDS.md) provides ordered tasks, input
-anchors, exact exit checks, resume/commit rules and the 43 paper-result
-worklist. The remaining provisional allowance is **7.25-16 focused hours
-plus build waits**; this retires only the closed repair's 2-4-hour allowance.
-Forecast the fresh combined build from its deduplicated graph at R10.5/R11.1.
-Required new omissions get exact contracts and explicit count revisions.
+**10 acceptance rounds / 32 ordered work units remain. Next: R10.4b.1.**
+The [authoritative plan](PURE_MATH_ROUNDS.md) supplies exact tasks, inputs,
+dependencies, exit evidence and resume/commit boundaries for every round.
+The provisional remaining allowance is **6.5-14.5 focused hours plus builds**,
+retiring only this accepted card's 0.75-1.5-hour allowance. Newly found
+required mathematics gets an explicit contract/count/forecast amendment.
 
-Reuse the checked [MT observation bridge](MT_CLONE_OBSERVATION_WORK.md) and
-[actual integer-Newton roots](INTEGER_NEWTON_ROOT_WORK.md) for P3/P10/P11.
-The fifteen-ID paper manifest, other paper/probability/errata rounds, A6e.2
-and R11 publication remain open. Published combined baseline stays 8,691.
-Pure mathematics only; all six delegated paths are untouched. Earlier
-notices below are historical, and the full 1-66 goal remains active.
+The timing and tag laws remain conditional. Language/seed/dictionary
+identifiability and generic finite-execution premises remain visible;
+the two padding-oracle completion budgets are fixture-specific. Kelsey's
+source link and Vaudenay's zero-exponent qualification are documented.
+R10.4b-e, A6e.2, final publication and the whole 1-66 goal remain open.
+Published combined baseline stays 8,691. Pure mathematics only. Earlier
+notices below are historical.
 
 ## Historical manual-codec exit and mathematics plan - 2026-11-14
 
@@ -2140,7 +2139,8 @@ algorithm. No proof of a third-party crypto library is required.
 
 Serge Vaudenay, *Security Flaws Induced by CBC Padding—Applications to
 SSL, IPSEC, WTLS…*, EUROCRYPT 2002.
-[Publisher DOI](https://doi.org/10.1007/3-540-46035-7_35).
+[Publisher DOI](https://doi.org/10.1007/3-540-46035-7_35),
+[publisher PDF](https://link.springer.com/content/pdf/10.1007/3-540-46035-7_35.pdf).
 
 **Core, 17:** bytewise CBC recovery from the challenge's Boolean padding
 oracle, chosen preceding-block changes, padding ambiguity and an explicit
@@ -2155,7 +2155,8 @@ accidental longer padding is unlikely. Existing entry point:
 
 Claude E. Shannon, *Communication Theory of Secrecy Systems*, Bell
 System Technical Journal 28 (1949), 656–715.
-[Primary article DOI](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x).
+[Primary article DOI](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x),
+[article copy](https://pages.cs.wisc.edu/~rist/642-spring-2014/shannon-secrecy.pdf).
 
 **Context, 5–6, 19–20:** XOR cancellation when a keystream is reused and
 the distinction between perfect secrecy and plaintext redundancy. The
@@ -2170,7 +2171,8 @@ Makoto Matsumoto and Takuji Nishimura, *Mersenne Twister: A
 623-Dimensionally Equidistributed Uniform Pseudo-Random Number Generator*,
 ACM TOMACS 8 (1998), 3–30.
 [Authors' paper](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/ARTICLES/mt.pdf),
-[authors' updated initialization sources](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/VERSIONS/C-LANG/c-lang.html).
+[authors' updated initialization sources](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/VERSIONS/C-LANG/c-lang.html),
+[implemented 2002 scalar revision](https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/CODES/mt19937ar.c).
 
 **Core, 21–24:** the 32-bit recurrence, masks, tempering, exact inverse
 tempering, cloning and seed/token scans. Record which initialization
@@ -2215,7 +2217,7 @@ timing exploit are outside this implementation scope. Evidence:
 
 Whitfield Diffie and Martin E. Hellman, *New Directions in Cryptography*,
 IEEE TIT 22 (1976), 644–654.
-[Paper](https://cr.yp.to/bib/1976/diffie.pdf).
+[Author's paper](https://ee.stanford.edu/~hellman/publications/24.pdf).
 
 **Core, 33–35; dependency, 57–60:** modular group exponentiation and
 agreement, followed by the exact malicious-public-value and generator
@@ -2227,7 +2229,8 @@ that discrete logarithms are hard. Reference: [Set 5](SET5.md).
 
 Chae Hoon Lim and Pil Joong Lee, *A Key Recovery Attack on Discrete
 Log-Based Schemes Using a Prime Order Subgroup*, CRYPTO 1997, 249–263.
-[Publisher DOI](https://doi.org/10.1007/BFb0052240).
+[Publisher DOI](https://doi.org/10.1007/BFb0052240),
+[publisher PDF](https://link.springer.com/content/pdf/10.1007/BFb0052240.pdf).
 
 **Core, 57; dependency, 34–35, 58–60:** exact-order malicious elements,
 observable shared-secret tests, residue recovery and CRT; identify the
@@ -2242,7 +2245,8 @@ actual HMAC pseudorandomness. See [Set 8](SET8.md),
 ### P8 — Wu: SRP
 
 Thomas Wu, *The Secure Remote Password Protocol*, NDSS 1998.
-[Primary paper and event record](https://www.ndss-symposium.org/ndss1998/secure-remote-password-protocol/).
+[Primary paper and event record](https://www.ndss-symposium.org/ndss1998/secure-remote-password-protocol/),
+[conference PDF](https://www.ndss-symposium.org/wp-content/uploads/2017/09/The-Secure-Remote-Password-Protocol.pdf).
 
 **Core, 36–38, with S7:** registration, honest shared-secret algebra,
 zero-key validation failure and the deliberately simplified dictionary
@@ -2270,7 +2274,8 @@ identity with an adequate padding-oracle search budget. Evidence:
 
 Johan Håstad, *On Using RSA with Low Exponent in a Public Key Network*,
 CRYPTO 1985, 403–408.
-[Publisher DOI](https://doi.org/10.1007/3-540-39799-X_29).
+[Publisher DOI](https://doi.org/10.1007/3-540-39799-X_29),
+[publisher PDF](https://link.springer.com/content/pdf/10.1007/3-540-39799-X_29.pdf).
 
 **Core, 40:** same-message, exponent-3 broadcast, pairwise CRT and exact
 integer cube recovery. The paper's broader related-message/generalized
@@ -2297,7 +2302,7 @@ Existing concrete evidence: [SignatureForgeryConcrete.lean](../lean/SignatureFor
 ### P12 — Vaudenay: DSA/ECDSA parameter validation
 
 Serge Vaudenay, *The Security of DSA and ECDSA*, PKC 2003, 309–323.
-[Primary paper](https://iacr.org/archive/pkc2003/25670309/25670309.pdf).
+[Primary paper](https://link.springer.com/content/pdf/10.1007/3-540-36288-6_23.pdf).
 
 **Core, 45:** the bad-generator examples in §3.3 and the validation
 preconditions they violate. S9 supplies nonce-recovery algebra for 43–44.
@@ -2305,6 +2310,11 @@ Do not undertake the whole paper's unrelated security analyses as part
 of challenge 45. Include the `0^0` exception for `g=0` and all inverse/range
 requirements for the magic signature. Evidence: [DSAConcrete45.lean](../lean/DSAConcrete45.lean),
 [challenge errata](CRYPTOPALS_ERRATA.md).
+
+The published §3.3 sentence about `g=0` needs the same zero-exponent
+qualification as challenge 45. The proved counterexample concerns the
+mathematical verifier at exponent zero; it does not claim a found SHA-1
+preimage for a prescribed hash. Strict validation rejects `r=0` earlier.
 
 ### P13 — Bleichenbacher 1998: complete PKCS#1 oracle
 
@@ -2342,7 +2352,7 @@ extra credit are part of our solution. Evidence: [CBCMACFull.lean](../lean/CBCMA
 
 John Kelsey, *Compression and Information Leakage of Plaintext*,
 FSE 2002, 263–276.
-[Primary paper](https://www.iacr.org/cryptodb/archive/2002/FSE/3091/3091.pdf).
+[Primary paper](https://link.springer.com/content/pdf/10.1007/3-540-45661-9_21.pdf).
 Juliano Rizzo and Thai Duong's CRIME presentation (2012) is deployment
 context; [challenge 51](https://cryptopals.com/sets/7/challenges/51)
 defines the actual local oracle.

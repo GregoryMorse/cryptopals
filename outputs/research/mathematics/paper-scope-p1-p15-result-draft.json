@@ -1,17 +1,18 @@
 {
-  "recordedAtUtc": "2026-11-14T22:18:47.141269+00:00",
+  "recordedAtUtc": "2026-11-14T22:54:13.285123+00:00",
   "draftOnly": true,
   "sourceDeclarationsMatchedToFreshComponentPins": true,
   "paperCoverageAccepted": false,
-  "preparationWhile": "Fixed R10.4a2 suffix admissions run serially; R10.4a acceptance remains gated.",
+  "preparationWhile": "R10.4a2 is closed; review the full P1-P15 result, route, domain and primary-source correspondence.",
   "rows": [
     {
       "paperId": "P1",
       "resultToAudit": "Complete finite CBC byte/block/message search with disambiguation and conservative worst-case query accounting.",
       "domainAndBoundary": "Stable exact PKCS#7 validity predicate, known IV, complete byte scan and recovered-suffix invariant. No accidental-padding likelihood assumption.",
-      "scopeTextSha256": "66131a25cf363e1df6b49c35e25b3518f5fe7c04509abcbce1a1438d02a0e07a",
+      "scopeTextSha256": "d7bac2a00857ad2dad646d82d0000d7ec9024b1c5fb52a795d0b80d2ef27dd92",
       "primaryUrls": [
-        "https://doi.org/10.1007/3-540-46035-7_35"
+        "https://doi.org/10.1007/3-540-46035-7_35",
+        "https://link.springer.com/content/pdf/10.1007/3-540-46035-7_35.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -50,9 +51,10 @@
       "paperId": "P2",
       "resultToAudit": "Reused stream cancellation, crib transport, transposition and optimal exhaustive byte scoring.",
       "domainAndBoundary": "Arbitrary bytes satisfy cancellation. Recovery by language scoring additionally requires the displayed unique-best/candidate specification; no universal plaintext identifiability.",
-      "scopeTextSha256": "f25a85e5d62109a8044c979743f5ede22999c54d35646885c5cda84e63b084af",
+      "scopeTextSha256": "ba8adabdadd415113faa06700fa238a7c0df53437441326fc0859cb32ff07567",
       "primaryUrls": [
-        "https://doi.org/10.1002/j.1538-7305.1949.tb00928.x"
+        "https://doi.org/10.1002/j.1538-7305.1949.tb00928.x",
+        "https://pages.cs.wisc.edu/~rist/642-spring-2014/shannon-secrecy.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -105,10 +107,11 @@
       "paperId": "P3",
       "resultToAudit": "Actual 32-bit recurrence, initialization, inverse tempering, clone prediction and complete finite seed/token scans.",
       "domainAndBoundary": "The displayed MT window/initialization revision and seed bounds are explicit. Colliding seeds are retained. Period/equidistribution is not advertised by these endpoints.",
-      "scopeTextSha256": "4149f0e34a52b8fd3a2a7179cc81b9a6ceeffadb7461893922f2d7e3384917e2",
+      "scopeTextSha256": "b061154d8694922a38f071d5da0371c39deef89083ff0050f156f918cc43aa83",
       "primaryUrls": [
         "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/ARTICLES/mt.pdf",
-        "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/VERSIONS/C-LANG/c-lang.html"
+        "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/VERSIONS/C-LANG/c-lang.html",
+        "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/CODES/mt19937ar.c"
       ],
       "candidateEndpoints": [
         {
@@ -321,6 +324,20 @@
           "declarationSha256": "fff627a59aaee027e1e38ffcc44639e04837065203abee6d637f67087f1a1ba0"
         },
         {
+          "name": "Cryptopals.SHA1Extension.successful_guess_included",
+          "source": "lean/Solution4_29.lean",
+          "sourceSha256": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+          "exactDeclaration": "theorem successful_guess_included (verify : Nat \u2192 Bool) (candidates : List Nat) (guess : Nat)\n    (inside : guess \u2208 candidates) (accepted : verify guess = true) :\n    guess \u2208 matchingGuesses verify candidates",
+          "declarationSha256": "5350f6a1facc22bddfb391ec75c67b093b29464e8955b098a4750287b27d5d7f"
+        },
+        {
+          "name": "Cryptopals.SHA1Extension.returned_forgery_accepted",
+          "source": "lean/Solution4_29.lean",
+          "sourceSha256": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+          "exactDeclaration": "theorem returned_forgery_accepted (verify : Nat \u2192 Bool) (candidates : List Nat) (guess : Nat)\n    (found : (matchingGuesses verify candidates).head? = some guess) : verify guess = true",
+          "declarationSha256": "f4f2e806afc6f0044a6db7409f4aab2365a9eed344e8239b646afae1eb4261f8"
+        },
+        {
           "name": "Cryptopals.MD4.actual_prefix_mac_extension",
           "source": "lean/Solution4_30.lean",
           "sourceSha256": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
@@ -425,9 +442,9 @@
       "paperId": "P6",
       "resultToAudit": "Modular exponentiation agreement and all selected malicious public-value/generator parity cases.",
       "domainAndBoundary": "Modulus and exponent preconditions remain visible, including positive exponent for a zero shared secret. No discrete-log hardness theorem is inferred.",
-      "scopeTextSha256": "bafa64502979e110c8d410ad6c523d4b7c49a10130a876ad1974b8b4a5f771d4",
+      "scopeTextSha256": "1d2f2ee876aef2220f039abd4d18d74e6fcea3e6a786c260765d82c1de2f227c",
       "primaryUrls": [
-        "https://cr.yp.to/bib/1976/diffie.pdf"
+        "https://ee.stanford.edu/~hellman/publications/24.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -508,9 +525,10 @@
       "paperId": "P7",
       "resultToAudit": "Exact-order elements, complete residue scan, generalized CRT and bounded-secret recovery.",
       "domainAndBoundary": "The actual tag-separation or ideal-tag law is explicit. HMAC pseudorandomness and protected host interpretation remain delegated. Mathematical generalized-CRT compatibility and positive modulus are required.",
-      "scopeTextSha256": "e034c81854a176c4f45c2a220ca5b5041dc11b579e537cd79bf03bf3c79cac0f",
+      "scopeTextSha256": "774bd4ac1bcd73b2e5ee1344bfa68689a147822fb5e4836e217aca933afc85ac",
       "primaryUrls": [
-        "https://doi.org/10.1007/BFb0052240"
+        "https://doi.org/10.1007/BFb0052240",
+        "https://link.springer.com/content/pdf/10.1007/BFb0052240.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -533,6 +551,20 @@
           "sourceSha256": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
           "exactDeclaration": "theorem uniform_tag_collision_budget :\n    Cryptopals.Reliability.MeetsUnionBound 268057 1 (2 ^ 256) 1 128",
           "declarationSha256": "77c35d3aefa1da3a00c5e129f7b805b47365908e2308f8f93fdd85db94976690"
+        },
+        {
+          "name": "Cryptopals.SubgroupConfinement.forced_element_is_invalid",
+          "source": "lean/Solution8_57.lean",
+          "sourceSha256": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+          "exactDeclaration": "theorem forced_element_is_invalid {G : Type*} [Group G]\n    (g h : G) (q r exponent : Nat)\n    (generatorPeriod : g ^ q = 1)\n    (forcedOrder : orderOf h = r) (notDivisor : \u00acr \u2223 q) :\n    h \u2260 g ^ exponent",
+          "declarationSha256": "59cfbd1f0f96c99b08acf6c020041a27ea7d2978ba72ef916932510b1f478b4a"
+        },
+        {
+          "name": "Cryptopals.SubgroupConfinement.accepted_prime_order_candidate",
+          "source": "lean/Solution8_57.lean",
+          "sourceSha256": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+          "exactDeclaration": "theorem accepted_prime_order_candidate {G : Type*} [Group G]\n    (h : G) (r : Nat) (prime : r.Prime)\n    (period : h ^ r = 1) (nonidentity : h \u2260 1) :\n    orderOf h = r",
+          "declarationSha256": "311053214ce1e644736a1c25fed52ff6ab65f8d27815485e060a12e315d7643d"
         },
         {
           "name": "Cryptopals.SubgroupArithmetic57.inverse_correct",
@@ -605,9 +637,10 @@
       "paperId": "P8",
       "resultToAudit": "SRP honest agreement, exact integer encoding, zero-key algebra and complete dictionary inclusion/matching.",
       "domainAndBoundary": "Exact challenge encoding, positive exponent and dictionary inclusion remain explicit. Transcript collisions are retained; these results are not a full PAKE security proof.",
-      "scopeTextSha256": "e10b3cdc7b8a5b8ef184313b46d03d0b93ad093b4a7fa28aebf803d406ed790b",
+      "scopeTextSha256": "cef82de37ecc839dc6fe21d0438f2234a849502b11c2cf36c96371235c5a5d1d",
       "primaryUrls": [
-        "https://www.ndss-symposium.org/ndss1998/secure-remote-password-protocol/"
+        "https://www.ndss-symposium.org/ndss1998/secure-remote-password-protocol/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2017/09/The-Secure-Remote-Password-Protocol.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -720,6 +753,34 @@
           "sourceSha256": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
           "exactDeclaration": "theorem encode_fixed_length (length value : Nat)\n    (fits : (SRP.encodeInteger value).length \u2264 length) :\n    (encodeFixed length value).length = length",
           "declarationSha256": "a111e5b3cd338a7290f55c45b912e867a7325b2a91fa3452eb7ecc65505e9ed2"
+        },
+        {
+          "name": "Cryptopals.ModularArithmetic.product_power",
+          "source": "lean/ModularArithmetic.lean",
+          "sourceSha256": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+          "exactDeclaration": "theorem product_power (left right exponent modulus : Nat) :\n    powMod (left * right) exponent modulus =\n      powMod left exponent modulus * powMod right exponent modulus % modulus",
+          "declarationSha256": "96632c38207311b66bdc4ef4999c76bf50c916dd913b429d819c31792c636cff"
+        },
+        {
+          "name": "Cryptopals.RSABlinding.blinded_decryption",
+          "source": "lean/Solution6_41.lean",
+          "sourceSha256": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+          "exactDeclaration": "theorem blinded_decryption (ciphertext multiplier exponent privateExponent modulus message : Nat)\n    (original : powMod ciphertext privateExponent modulus = message)\n    (roundtrip : powMod (powMod multiplier exponent modulus) privateExponent modulus = multiplier) :\n    powMod (blind ciphertext multiplier exponent modulus) privateExponent modulus =\n      message * multiplier % modulus",
+          "declarationSha256": "a9e3da207d93ddf84bc79663470783784bb798c422e61370b03a7ef01425cfd2"
+        },
+        {
+          "name": "Cryptopals.RSABlinding.inverse_unblinds",
+          "source": "lean/Solution6_41.lean",
+          "sourceSha256": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+          "exactDeclaration": "theorem inverse_unblinds (message multiplier inverse modulus : Nat)\n    (unit : multiplier * inverse % modulus = 1) :\n    (message * multiplier % modulus) * inverse % modulus = message % modulus",
+          "declarationSha256": "cd4cdfdf0973c930fff914cc21c32c8adaf3232964b4c361897b70c3cecda923"
+        },
+        {
+          "name": "Cryptopals.RSABlinding.recover",
+          "source": "lean/Solution6_41.lean",
+          "sourceSha256": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+          "exactDeclaration": "theorem recover (ciphertext multiplier exponent privateExponent modulus message : Nat)\n    (inside : message < modulus) (large : 1 < modulus)\n    (unit : Nat.Coprime multiplier modulus)\n    (original : powMod ciphertext privateExponent modulus = message)\n    (roundtrip : powMod (powMod multiplier exponent modulus) privateExponent modulus = multiplier) :\n    powMod (blind ciphertext multiplier exponent modulus) privateExponent modulus *\n      inverseNat multiplier modulus % modulus = message",
+          "declarationSha256": "e77cbc93d1139774b13dfa2e75fee9e86ae6881a0beaaaf35547b9b04c6875ba"
         }
       ],
       "paperCoverageAccepted": false,
@@ -729,9 +790,10 @@
       "paperId": "P10",
       "resultToAudit": "Pairwise CRT residues/uniqueness, bounded exact cube and exponent-three broadcast recovery.",
       "domainAndBoundary": "Pairwise coprimality, message bound and reduction modulo the product precede the integer root. Broader Coppersmith/related-message algorithms are not credited.",
-      "scopeTextSha256": "9862e7779c5bcc0b4a08010e084042739b01d4605c19d25e120715c1a97504df",
+      "scopeTextSha256": "a2364c5b17e5305c37a49999dbf399c426e6a722817a7b62a3da887d1f0ad1f1",
       "primaryUrls": [
-        "https://doi.org/10.1007/3-540-39799-X_29"
+        "https://doi.org/10.1007/3-540-39799-X_29",
+        "https://link.springer.com/content/pdf/10.1007/3-540-39799-X_29.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -930,9 +992,9 @@
       "paperId": "P12",
       "resultToAudit": "Bad-generator and magic-signature identities, inverse/exponent conditions and the zero-exponent exception.",
       "domainAndBoundary": "Include g=0, g=p+1, valid exponent ranges and modular inverse conditions. The zero-generator signature is not universal when its first exponent is zero.",
-      "scopeTextSha256": "9b2b4a4f7406a7c1e2878e51e9152312dade2d27e35e91ea1ad3766d5d3abae5",
+      "scopeTextSha256": "63ba0c91324faf81dd1a4a24172a7e28b58aa663b5e7dc010b9f69d6d7efa74d",
       "primaryUrls": [
-        "https://iacr.org/archive/pkc2003/25670309/25670309.pdf"
+        "https://link.springer.com/content/pdf/10.1007/3-540-36288-6_23.pdf"
       ],
       "candidateEndpoints": [
         {
@@ -962,6 +1024,27 @@
           "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
           "exactDeclaration": "theorem zero_exponent_exception (p : Nat) (large : 1 < p) : powMod 0 0 p = 1",
           "declarationSha256": "a689b5843ea20381d5282f26dd8feb3425d34dad6dcab68907990aecbe7dbb9a"
+        },
+        {
+          "name": "Cryptopals.DSAParameterTampering.zero_rejected",
+          "source": "lean/Solution6_45.lean",
+          "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+          "exactDeclaration": "theorem zero_rejected (p : Nat) : \u00ac ValidGenerator p 0",
+          "declarationSha256": "569009098ea00aea26c0ff21f511a9f987bf29b8126a691303c86b4bd21b6303"
+        },
+        {
+          "name": "Cryptopals.DSAParameterTampering.one_rejected",
+          "source": "lean/Solution6_45.lean",
+          "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+          "exactDeclaration": "theorem one_rejected (p : Nat) : \u00ac ValidGenerator p 1",
+          "declarationSha256": "040f82dd6975e26c1ec0c944f2652d37ad8a2c8c04fad960d44fde8a115fb380"
+        },
+        {
+          "name": "Cryptopals.DSAParameterTampering.p_plus_one_rejected",
+          "source": "lean/Solution6_45.lean",
+          "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+          "exactDeclaration": "theorem p_plus_one_rejected (p : Nat) : \u00ac ValidGenerator p (p + 1)",
+          "declarationSha256": "9c4b1d48a769d524bebffb8709d35afbcc8a91c4d0846281f931d759da8afeb5"
         },
         {
           "name": "Cryptopals.DSAParameterTampering.zero_hello_accepted",
@@ -998,7 +1081,7 @@
     {
       "paperId": "P13",
       "resultToAudit": "Inclusive interval/ceiling algebra, all source search/refinement/merge phases, exact query accounting and certified concrete RSA completion.",
-      "domainAndBoundary": "Generic source execution/certificate premises remain visible; concrete completion is labelled fixture-specific. Audit blinding/unblinding and bounded-search/exhaustion separately before accepting the full advertised domain.",
+      "domainAndBoundary": "Generic finite source-execution/certificate premises remain visible. Concrete completion is fixture-specific; no universal 2,000,000-query completion law is inferred. Initial blinding and inverse unblinding use explicit unit conditions.",
       "scopeTextSha256": "88872b9b3e36c87465b85a3337f7b9e7b1ad65f3201334e9f9377e9b7e665876",
       "primaryUrls": [
         "https://yurichev.org/Bleich1/bleichenbacher98.pdf",
@@ -1088,6 +1171,55 @@
           "sourceSha256": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
           "exactDeclaration": "theorem fixture_attack_completes_certified :\n    SourceExecution (fun multiplier => CrtOracle multiplier.toNat)\n      concreteN concreteB final initial steps \u2227\n    final.intervals = [((concreteConforming : Int), (concreteConforming : Int))] \u2227\n    concreteConforming * inverseNat 3 concreteN % concreteN = concretePlaintext \u2227\n    final.queries = 124074 \u2227 final.queries < 2000000 \u2227\n    steps.length = 737 \u2227 final.maximum = 3",
           "declarationSha256": "b3c018ea54889b42634430d032538cbd66363b900efe3a1372cec18cffa6469d"
+        },
+        {
+          "name": "Cryptopals.PaddingOracleRsa48.fixture_unblinds",
+          "source": "lean/PaddingOracleRsa48.lean",
+          "sourceSha256": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+          "exactDeclaration": "theorem fixture_unblinds :\n    concreteConforming * inverseNat 3 concreteN % concreteN = concretePlaintext",
+          "declarationSha256": "0d836a29f7243fffff9ecf1ad5ab2cf2e8b99a9f3d3798f53f3727a04d5e956b"
+        },
+        {
+          "name": "Cryptopals.SimplePaddingOracle.conforming_initial_interval",
+          "source": "lean/Solution6_47.lean",
+          "sourceSha256": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+          "exactDeclaration": "theorem conforming_initial_interval (message modulus b : Int)\n    (range : 0 \u2264 message \u2227 message < modulus) (accepted : PrefixAccepted message modulus b) :\n    Contains (2 * b, 3 * b - 1) message",
+          "declarationSha256": "a4dffae3d52ed4a90af45f112ac5492d0ee2227fe46e4cd3c4a64fd461e59da5"
+        },
+        {
+          "name": "Cryptopals.CompletePaddingOracle.remove_initial_blinding",
+          "source": "lean/Solution6_48.lean",
+          "sourceSha256": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+          "exactDeclaration": "theorem remove_initial_blinding (message multiplier inverse modulus : Nat)\n    (inside : message < modulus) (unit : multiplier * inverse % modulus = 1) :\n    (message * multiplier % modulus) * inverse % modulus = message",
+          "declarationSha256": "10d3d3251e7a10d37dc3710499d25b277a63f34fdf2f530bbddee38063932d57"
+        },
+        {
+          "name": "Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate",
+          "source": "lean/Solution6_48.lean",
+          "sourceSha256": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+          "exactDeclaration": "theorem convex_hull_includes_false_candidate :\n    Contains ((0 : Int), 2) 1 \u2227 \u00ac ContainsAny [(0, 0), (2, 2)] 1",
+          "declarationSha256": "a9301b01a805b7b5e9cc01bc6ea913c6dec3a7cebcf8c59890d83f8b71cd9ed5"
+        },
+        {
+          "name": "Cryptopals.PaddingOracleHistory.initial_represents",
+          "source": "lean/PaddingOracleHistory.lean",
+          "sourceSha256": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+          "exactDeclaration": "theorem initial_represents (modulus b : Int) :\n    Represents [(2 * b, 3 * b - 1)] [] modulus b",
+          "declarationSha256": "7f8572f49e8061eab9654b33f2e9ed67d26dfd73b577328f647c951b28494668"
+        },
+        {
+          "name": "Cryptopals.PaddingOracleHistory.advance_represents",
+          "source": "lean/PaddingOracleHistory.lean",
+          "sourceSha256": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+          "exactDeclaration": "theorem advance_represents (oldIntervals newIntervals : List Interval)\n    (multipliers : List Int) (multiplier modulus b : Int)\n    (positiveMultiplier : 0 < multiplier) (positiveModulus : 0 < modulus)\n    (positiveB : 0 < b) (threeB : 3 * b \u2264 modulus)\n    (old : Represents oldIntervals multipliers modulus b)\n    (exactRefinement : \u2200 message, ContainsAny newIntervals message \u2194\n      CandidateAfter oldIntervals multiplier modulus b message) :\n    Represents newIntervals (multiplier :: multipliers) modulus b",
+          "declarationSha256": "7a22d06b496630d7d33d5e62f5c0e6c92d4be4231b15d3e2d2df6eb8c0a2814e"
+        },
+        {
+          "name": "Cryptopals.PaddingOracleHistory.singleton_representation_recovers",
+          "source": "lean/PaddingOracleHistory.lean",
+          "sourceSha256": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+          "exactDeclaration": "theorem singleton_representation_recovers (value message modulus b : Int)\n    (multipliers : List Int) (range : 0 \u2264 message \u2227 message < modulus)\n    (represented : Represents [(value, value)] multipliers modulus b)\n    (accepted : PrefixAccepted message modulus b)\n    (history : Matches multipliers message modulus b) : message = value",
+          "declarationSha256": "79d206c610f2921b3fa97ae721e08b1c8b1838e01dc6a0fd3f0766cc5c029e63"
         }
       ],
       "paperCoverageAccepted": false,
@@ -1175,6 +1307,251 @@
       ],
       "paperCoverageAccepted": false,
       "completeChallenge": false
+    },
+    {
+      "paperId": "P15",
+      "resultToAudit": "The actual greedy manual LZSS program, overlapping decode, full score/ordered beam semantics and certified both-channel recovery.",
+      "domainAndBoundary": "General codec and certificate results keep their parameters. Unconditional concrete recovery uses the exact 44-byte teaching domain, request, alphabet, alignment bytes and cap eight; arbitrary inputs may tie or reject. zlib remains a separate reference compressor.",
+      "scopeTextSha256": "f5bc958c8ba853cef77012111f28d064de1af50058d9eb453b3e5c5e0058aea6",
+      "primaryUrls": [
+        "https://link.springer.com/content/pdf/10.1007/3-540-45661-9_21.pdf",
+        "https://cryptopals.com/sets/7/challenges/51"
+      ],
+      "candidateEndpoints": [
+        {
+          "name": "Cryptopals.LZSS.cache_range_exact",
+          "source": "lean/LZSSCache.lean",
+          "sourceSha256": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "exactDeclaration": "theorem cache_range_exact (input : List Byte) (index count : Nat) (cache : Cache)\n    (exactCache : CacheExact input index cache) :\n    CacheExact input (index + count) (cacheRange input cache index count)",
+          "declarationSha256": "4e644851d97af06ea1f42290eebe69e81322165033b66d4daea712d15e2c0f45"
+        },
+        {
+          "name": "Cryptopals.LZSS.cache_complete",
+          "source": "lean/LZSSCache.lean",
+          "sourceSha256": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "exactDeclaration": "theorem cache_complete (input : List Byte) (index start : Nat) (cache : Cache)\n    (exactCache : CacheExact input index cache) :\n    start \u2208 cache (triple input index) \u2194\n      start < index \u2227 start + 3 \u2264 input.length \u2227 triple input start = triple input index",
+          "declarationSha256": "a003b7f1bb9a983c2ed26eb1f2b9ee0d2efa1b1f8dfee362ee651e4e30f9d491"
+        },
+        {
+          "name": "Cryptopals.LZSS.match_length_maximal",
+          "source": "lean/LZSSMatch.lean",
+          "sourceSha256": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "exactDeclaration": "theorem match_length_maximal (input : List Byte) (start index length : Nat)\n    (room : index + 3 \u2264 input.length) (within : length \u2264 matchLimit input index)\n    (matched : PrefixMatch input start index length) : length \u2264 matchLength input start index",
+          "declarationSha256": "5a0be38c11fa6b13c47027f8d73e08ec42f1cba8c4028fd5a598cb2f129615f2"
+        },
+        {
+          "name": "Cryptopals.LZSS.best_longest_match",
+          "source": "lean/LZSSProgram.lean",
+          "sourceSha256": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "exactDeclaration": "theorem best_longest_match (input : List Byte) (index start length : Nat) (cache : Cache)\n    (exactCache : CacheExact input index cache) (earlier : start < index)\n    (near : index - start \u2264 255) (long : 3 \u2264 length)\n    (bounded : length \u2264 matchLimit input index) (matched : PrefixMatch input start index length) :\n    length \u2264 (bestMatch input index cache).length",
+          "declarationSha256": "cc8a0ee2b36dbb2387ac8976132a65bd976a6a70d2730ab2ea366f9097da175b"
+        },
+        {
+          "name": "Cryptopals.LZSS.best_first_maximum",
+          "source": "lean/LZSSProgram.lean",
+          "sourceSha256": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "exactDeclaration": "theorem best_first_maximum (input : List Byte) (index : Nat) (cache : Cache)\n    (winner : Match) (before after : List Match) (room : index + 3 \u2264 input.length)\n    (ordered : candidates input index (cache (triple input index)) = before ++ winner :: after)\n    (positive : 0 < winner.length)\n    (earlier : \u2200 candidate \u2208 before, candidate.length < winner.length)\n    (later : \u2200 candidate \u2208 after, candidate.length \u2264 winner.length) :\n    bestMatch input index cache = winner",
+          "declarationSha256": "d7827d812b500877ba4634f7ab82c05aca8caed2526f858326f641f8b725012e"
+        },
+        {
+          "name": "Cryptopals.LZSS.complete_input_consumption",
+          "source": "lean/LZSSProgram.lean",
+          "sourceSha256": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "exactDeclaration": "theorem complete_input_consumption (input : List Byte) :\n    ((tokens input).map tokenCount).sum = input.length",
+          "declarationSha256": "b571e2879703f0326aab7283427090662e760736a9258e498aef39253176f683"
+        },
+        {
+          "name": "Cryptopals.LZSS.actual_compressed_length",
+          "source": "lean/LZSSProgram.lean",
+          "sourceSha256": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "exactDeclaration": "theorem actual_compressed_length (input : List Byte) :\n    (compress input).length = 2 * (tokens input).length",
+          "declarationSha256": "bab68cc89938c7e23b49d12fdf9e86c8150774d37b8b5d4257a0ef7a05cf11a0"
+        },
+        {
+          "name": "Cryptopals.LZSS.copy_back_prefix",
+          "source": "lean/LZSSDecoder.lean",
+          "sourceSha256": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+          "exactDeclaration": "theorem copy_back_prefix (input : List Byte) (index distance count : Nat)\n    (positive : 1 \u2264 distance) (available : distance \u2264 index)\n    (within : index + count \u2264 input.length)\n    (matched : PrefixMatch input (index - distance) index count) :\n    copyBack (input.take index) distance count = input.take (index + count)",
+          "declarationSha256": "31c10992a4657fac432219a27ffa714dccb2163d14a42f554f1529f1528cffa7"
+        },
+        {
+          "name": "Cryptopals.LZSS.decode_match_rejected_iff",
+          "source": "lean/LZSSDecoder.lean",
+          "sourceSha256": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+          "exactDeclaration": "theorem decode_match_rejected_iff (output : List Byte) (length distance : Nat) :\n    decodeToken output (.backref length distance) = none \u2194\n      length < 3 \u2228 distance = 0 \u2228 output.length < distance",
+          "declarationSha256": "f97164f38780ea9e175c9381b10ca0cb1cc4c53f81df7a571a5866f37b66d0ca"
+        },
+        {
+          "name": "Cryptopals.LZSS.generated_tokens_lossless",
+          "source": "lean/LZSSDecoder.lean",
+          "sourceSha256": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+          "exactDeclaration": "theorem generated_tokens_lossless (input : List Byte) :\n    decodeTokens [] (tokens input) = some input",
+          "declarationSha256": "cd3ba702c874bd59dba6181e6fb388ec971fb4fc6c11d9bd00495f39a30f00cb"
+        },
+        {
+          "name": "Cryptopals.LZSS.decompress_compress",
+          "source": "lean/LZSSWire.lean",
+          "sourceSha256": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+          "exactDeclaration": "theorem decompress_compress (input : List Byte) : decompress (compress input) = some input",
+          "declarationSha256": "d2c08f00a9daa446705daf937a7239ac2acfbdc31a2d82748051b649e6f5c5c2"
+        },
+        {
+          "name": "Cryptopals.LZSS.odd_stream_rejected",
+          "source": "lean/LZSSWire.lean",
+          "sourceSha256": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+          "exactDeclaration": "theorem odd_stream_rejected (encoded : List Byte) (odd : encoded.length % 2 \u2260 0) :\n    decompress encoded = none",
+          "declarationSha256": "97c67a680651ad0ea137cef79609bd57cd7066ef074dac7f53224d2ecbb64378"
+        },
+        {
+          "name": "Cryptopals.LZSS.native_compress_roundtrip",
+          "source": "lean/LZSSInterfaces.lean",
+          "sourceSha256": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+          "exactDeclaration": "theorem native_compress_roundtrip (input : List Byte) : decodePairs [] (compress input) = some input",
+          "declarationSha256": "b3fd7fb9fa06873d44b1a20fbe0b77157b1faf56558a664e9085e33bb9517679"
+        },
+        {
+          "name": "Cryptopals.LZSS.shifted_key_eq_packed",
+          "source": "lean/LZSSInterfaces.lean",
+          "sourceSha256": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+          "exactDeclaration": "theorem shifted_key_eq_packed (key : Triple) : shiftedKey key = packedKey key",
+          "declarationSha256": "1ea40c8817dc6c4e8db8de0ca3a912561df97fc20408e9d21e7c11d85cd1eb65"
+        },
+        {
+          "name": "Cryptopals.LZSS.cache_oldest_first",
+          "source": "lean/LZSSInterfaces.lean",
+          "sourceSha256": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+          "exactDeclaration": "theorem cache_oldest_first (input : List Byte) (index : Nat) (cache : Cache)\n    (exactCache : CacheExact input index cache) (key : Triple) :\n    (cache key).Pairwise (\u00b7 < \u00b7)",
+          "declarationSha256": "2a4a9720049703e5fe70fe0fbf7f6ef271751b3da7ea091572d2684a2134760a"
+        },
+        {
+          "name": "Cryptopals.CompressionMinima.collector_matches_reference",
+          "source": "lean/CompressionMinima.lean",
+          "sourceSha256": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031",
+          "exactDeclaration": "theorem collector_matches_reference (score : \u03b1 \u2192 \u03c3) (cap : Nat) (positive : 0 < cap) (items : List \u03b1) :\n    (collect score cap items).winners = reference score cap items",
+          "declarationSha256": "a09dac0e6b601488ad432b57a1e105f6875aacec1075b0b6e02f0436b2a70e0d"
+        },
+        {
+          "name": "Cryptopals.CompressionMinima.reference_membership_at_first",
+          "source": "lean/CompressionRank.lean",
+          "sourceSha256": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+          "exactDeclaration": "theorem reference_membership_at_first (score : \u03b1 \u2192 \u03c3) (before after : List \u03b1)\n    (item : \u03b1) (cap : Nat) (notEarlier : item \u2209 before) :\n    item \u2208 reference score cap (before ++ item :: after) \u2194\n      (\u2200 candidate \u2208 before ++ item :: after, score item \u2264 score candidate) \u2227\n      (atScore score (score item) before).length < cap",
+          "declarationSha256": "3be7a0d3de5e12757b05117557e0e7e6d1d3dedcc4ce366d3e37504a7acd6e67"
+        },
+        {
+          "name": "Cryptopals.CompressionMinima.ninth_tied_candidate_lost",
+          "source": "lean/CompressionRank.lean",
+          "sourceSha256": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+          "exactDeclaration": "theorem ninth_tied_candidate_lost :\n    8 \u2209 reference (fun _ : Nat => (0 : Nat)) 8 (List.range 9) \u2227\n      (\u2200 item \u2208 List.range 9, (0 : Nat) \u2264 0)",
+          "declarationSha256": "c6935bc2a32465e60eba481aa6d0e3c6dc17a69fe1fefb44cf5381cdef41b747"
+        },
+        {
+          "name": "Cryptopals.CompressionMinima.first_eight_tied_candidates",
+          "source": "lean/CompressionRank.lean",
+          "sourceSha256": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+          "exactDeclaration": "theorem first_eight_tied_candidates :\n    reference (fun _ : Nat => (0 : Nat)) 8 (List.range 9) = List.range 8",
+          "declarationSha256": "6aac17bfd13a5e6d503ebf9f57c055b1147ec196dad78ec444bc8c9fe20e4e7e"
+        },
+        {
+          "name": "Cryptopals.CompressionScore.score_routes_agree",
+          "source": "lean/CompressionScore.lean",
+          "sourceSha256": "afd993de4acd7a6f5a9b08a33162ac795e5d8dcfa810957d7955ab8a399e825a",
+          "exactDeclaration": "theorem score_routes_agree (lengths : List Nat) : manualScore lengths = referenceScore lengths",
+          "declarationSha256": "6013af262098a0adbb28460e24b1e52be5ae5c46b4b75f8b6f885c0763f2a44f"
+        },
+        {
+          "name": "Cryptopals.CompressionScore.score_width",
+          "source": "lean/CompressionScore.lean",
+          "sourceSha256": "afd993de4acd7a6f5a9b08a33162ac795e5d8dcfa810957d7955ab8a399e825a",
+          "exactDeclaration": "theorem score_width (lengths : List Nat) (count : lengths.length = 65) :\n    (manualScore lengths).length = 67",
+          "declarationSha256": "b8c317dee6d82aceb01ced5e79f22af2b1092c7607c51862c637b6c7f7a6b926"
+        },
+        {
+          "name": "Cryptopals.CompressionBeam.recover_rejects_empty",
+          "source": "lean/CompressionBeam.lean",
+          "sourceSha256": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+          "exactDeclaration": "theorem recover_rejects_empty (score : Word \u2192 \u03c3) (cap : Nat) (alphabet : List Byte) (length : Nat)\n    (empty : run score cap alphabet length = []) : recover score cap alphabet length = none",
+          "declarationSha256": "4b16ba45aff7e643b65a8d13abeded750762251cfc3671687a994911a72338b3"
+        },
+        {
+          "name": "Cryptopals.CompressionBeam.recover_rejects_tie",
+          "source": "lean/CompressionBeam.lean",
+          "sourceSha256": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+          "exactDeclaration": "theorem recover_rejects_tie (score : Word \u2192 \u03c3) (cap : Nat) (alphabet : List Byte) (length : Nat)\n    (first second : Word) (later : List Word)\n    (tie : run score cap alphabet length = first :: second :: later) :\n    recover score cap alphabet length = none",
+          "declarationSha256": "201b23668e2b1add6d20275a19740fff7a351d90cab1b7e8aa5147402f6c065d"
+        },
+        {
+          "name": "Cryptopals.CompressionBeam.checked_trace_prefixes",
+          "source": "lean/CompressionBeam.lean",
+          "sourceSha256": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+          "exactDeclaration": "theorem checked_trace_prefixes (score : Word \u2192 \u03c3) (cap : Nat) (alphabet : List Byte) (target : Word)\n    (depth : Nat) (beam : List Word) (certificates : List (StageCertificate \u03c3))\n    (current : target.take depth \u2208 beam)\n    (accepted : checkTrace score cap alphabet target depth beam certificates = true) :\n    \u2200 index \u2264 certificates.length,\n      target.take (depth + index) \u2208 runFrom score cap alphabet index beam",
+          "declarationSha256": "e397e9ce3f25808f6f745f84468ba3d5c5040c4f79fea981a7e2bf9e2ef331af"
+        },
+        {
+          "name": "Cryptopals.CompressionBeam.certificate_recovers",
+          "source": "lean/CompressionBeam.lean",
+          "sourceSha256": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+          "exactDeclaration": "theorem certificate_recovers (score : Word \u2192 \u03c3) (cap : Nat) (alphabet : List Byte)\n    (target : Word) (certificates : List (StageCertificate \u03c3))\n    (accepted : checkCertificate score cap alphabet target certificates = true) :\n    recover score cap alphabet target.length = some target",
+          "declarationSha256": "b992b55a2515129be009d2dcee3304b4f66aa28730c1af0e2cb73e91d7f0da69"
+        },
+        {
+          "name": "Cryptopals.CompressionLengthModel.actual_cbc_length",
+          "source": "lean/CompressionLengthModel.lean",
+          "sourceSha256": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+          "exactDeclaration": "theorem actual_cbc_length (input : Word) :\n    (Cryptopals.PKCS7.padded 16 (LZSS.compress input)).length =\n      CompressionOracle.paddedLength (LZSS.compress input).length",
+          "declarationSha256": "9547e7a66719a3d555d0809f062e2ac5cdbb0c69151652cf193efa6576fff30c"
+        },
+        {
+          "name": "Cryptopals.CompressionLengthModel.actual_stream_length",
+          "source": "lean/CompressionLengthModel.lean",
+          "sourceSha256": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+          "exactDeclaration": "theorem actual_stream_length (input pad : Word) (same : pad.length = (LZSS.compress input).length) :\n    (CompressionOracle.otpEncrypt (LZSS.compress input) pad).length = (LZSS.compress input).length",
+          "declarationSha256": "f0ac502ff14a149b81b4f5bb0e59f227cd5061ee30704c5216a8994d4fec79b7"
+        },
+        {
+          "name": "Cryptopals.CompressionLengthModel.actual_query_cap",
+          "source": "lean/CompressionLengthModel.lean",
+          "sourceSha256": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+          "exactDeclaration": "theorem actual_query_cap (cbc : Bool) (alignments : List Word) (request : Word \u2192 Word)\n    (marker alphabet : Word) (letters : alphabet.length = 65) (count : Nat) :\n    queryCost (manualCandidateScore cbc alignments request marker) 8 alphabet 65 count [[]] \u2264 count * 33800",
+          "declarationSha256": "808acb1e9ae6d301a91a162e80f2ba382a8755bddb05ea3f7fe00a9573f11007"
+        },
+        {
+          "name": "Cryptopals.CompressionFinalRecovery.every_prefix",
+          "source": "lean/CompressionFinalRecovery.lean",
+          "sourceSha256": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+          "exactDeclaration": "theorem every_prefix (cbc : Bool) (depth : Nat) (within : depth \u2264 44) :\n    run (actualScore cbc) 8 alphabet depth = [secret.take depth]",
+          "declarationSha256": "33e59a2b199e31c1b2a570bd5fbe5714139d1da2afeea6c329e1c8f31f37e0c2"
+        },
+        {
+          "name": "Cryptopals.CompressionFinalRecovery.complete_certificate_accepted",
+          "source": "lean/CompressionFinalRecovery.lean",
+          "sourceSha256": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+          "exactDeclaration": "theorem complete_certificate_accepted (cbc : Bool) :\n    checkCertificate (actualScore cbc) 8 alphabet secret\n      (CompressionUniqueRecovery.certificatesFrom (actualScore cbc) alphabet secret 0 secret.length) = true",
+          "declarationSha256": "aa0bbc2a9f65cdb43a856a90a6e1ce6197419ee20054f3859c4d6366c5d2ac9c"
+        },
+        {
+          "name": "Cryptopals.CompressionFinalRecovery.both_length_channels_recover",
+          "source": "lean/CompressionFinalRecovery.lean",
+          "sourceSha256": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+          "exactDeclaration": "theorem both_length_channels_recover (cbc : Bool) :\n    recover (actualScore cbc) 8 alphabet secret.length = some secret",
+          "declarationSha256": "301f24a8dae1673a5da4688c7c2759fb02d63b396eb26554c27d82a3e0330189"
+        },
+        {
+          "name": "Cryptopals.CompressionFinalRecovery.reference_scores_recover",
+          "source": "lean/CompressionFinalRecovery.lean",
+          "sourceSha256": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+          "exactDeclaration": "theorem reference_scores_recover (cbc : Bool) :\n    recover (CompressionLengthModel.referenceCandidateScore cbc alignments\n      CompressionRequestProfiles.request marker) 8 alphabet secret.length = some secret",
+          "declarationSha256": "d64603f7091cd5187242c3092bdc648c3d97a4a07a50977600f1ac5bc7ae642e"
+        },
+        {
+          "name": "Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible",
+          "source": "lean/CompressionFinalRecovery.lean",
+          "sourceSha256": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+          "exactDeclaration": "theorem wrong_or_none_impossible (cbc : Bool) :\n    \u00ac(recover (actualScore cbc) 8 alphabet secret.length \u2260 some secret)",
+          "declarationSha256": "1d12b7d8d7f2dc97d7a70c66819d41076c2ea168e4e839dd081d1585efdcc7e5"
+        }
+      ],
+      "paperCoverageAccepted": false,
+      "completeChallenge": false
     }
   ],
   "paperIds": [
@@ -1191,7 +1568,8 @@
     "P11",
     "P12",
     "P13",
-    "P14"
+    "P14",
+    "P15"
   ],
   "candidateTheoremNames": [
     "Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact",
@@ -1227,6 +1605,8 @@
     "Cryptopals.MerkleDamgard.blocks_append_aligned",
     "Cryptopals.MerkleDamgard.forged_bytes_continue",
     "Cryptopals.SHA1Extension.actual_prefix_mac_extension",
+    "Cryptopals.SHA1Extension.successful_guess_included",
+    "Cryptopals.SHA1Extension.returned_forgery_accepted",
     "Cryptopals.MD4.actual_prefix_mac_extension",
     "Cryptopals.MD4.abc_known_answer",
     "Cryptopals.HMACTiming.full_prefix_iff_equal",
@@ -1252,6 +1632,8 @@
     "Cryptopals.SubgroupConfinement.host_element_exact_order",
     "Cryptopals.SubgroupConfinement.complete_recovery",
     "Cryptopals.SubgroupConfinement.uniform_tag_collision_budget",
+    "Cryptopals.SubgroupConfinement.forced_element_is_invalid",
+    "Cryptopals.SubgroupConfinement.accepted_prime_order_candidate",
     "Cryptopals.SubgroupArithmetic57.inverse_correct",
     "Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime",
     "Cryptopals.SubgroupCrt57.step_rejects_conflict",
@@ -1275,6 +1657,10 @@
     "Cryptopals.RSA.computed_rsa_roundtrip",
     "Cryptopals.RSA.encode_fixed_value",
     "Cryptopals.RSA.encode_fixed_length",
+    "Cryptopals.ModularArithmetic.product_power",
+    "Cryptopals.RSABlinding.blinded_decryption",
+    "Cryptopals.RSABlinding.inverse_unblinds",
+    "Cryptopals.RSABlinding.recover",
     "Cryptopals.RSABroadcast.crt_residues",
     "Cryptopals.RSABroadcast.crt_bounded",
     "Cryptopals.RSABroadcast.reconstruct",
@@ -1304,6 +1690,9 @@
     "Cryptopals.DSAParameterTampering.magic_signature_equation",
     "Cryptopals.DSAParameterTampering.magic_verification_exponent",
     "Cryptopals.DSAParameterTampering.zero_exponent_exception",
+    "Cryptopals.DSAParameterTampering.zero_rejected",
+    "Cryptopals.DSAParameterTampering.one_rejected",
+    "Cryptopals.DSAParameterTampering.p_plus_one_rejected",
     "Cryptopals.DSAParameterTampering.zero_hello_accepted",
     "Cryptopals.DSAParameterTampering.zero_goodbye_accepted",
     "Cryptopals.DSAParameterTampering.zero_not_universal",
@@ -1320,6 +1709,13 @@
     "Cryptopals.PaddingOracleSourceTrace.completed_trace_recovers",
     "Cryptopals.PaddingOracleRsa47.fixture_attack_completes",
     "Cryptopals.PaddingOracleRsa48.fixture_attack_completes_certified",
+    "Cryptopals.PaddingOracleRsa48.fixture_unblinds",
+    "Cryptopals.SimplePaddingOracle.conforming_initial_interval",
+    "Cryptopals.CompletePaddingOracle.remove_initial_blinding",
+    "Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate",
+    "Cryptopals.PaddingOracleHistory.initial_represents",
+    "Cryptopals.PaddingOracleHistory.advance_represents",
+    "Cryptopals.PaddingOracleHistory.singleton_representation_recovers",
     "Cryptopals.CBCMACForgery.foldMac_append",
     "Cryptopals.CBCMACForgery.length_extension_reuses_tag",
     "Cryptopals.CBCMACForgery.variable_iv_full_forgery",
@@ -1329,7 +1725,40 @@
     "Cryptopals.CBCMACJavaScript.official_tag",
     "Cryptopals.CBCMACJavaScript.chosen_prefix_tag",
     "Cryptopals.CBCMACJavaScript.bridge_bytes",
-    "Cryptopals.CBCMACJavaScript.forged_tag"
+    "Cryptopals.CBCMACJavaScript.forged_tag",
+    "Cryptopals.LZSS.cache_range_exact",
+    "Cryptopals.LZSS.cache_complete",
+    "Cryptopals.LZSS.match_length_maximal",
+    "Cryptopals.LZSS.best_longest_match",
+    "Cryptopals.LZSS.best_first_maximum",
+    "Cryptopals.LZSS.complete_input_consumption",
+    "Cryptopals.LZSS.actual_compressed_length",
+    "Cryptopals.LZSS.copy_back_prefix",
+    "Cryptopals.LZSS.decode_match_rejected_iff",
+    "Cryptopals.LZSS.generated_tokens_lossless",
+    "Cryptopals.LZSS.decompress_compress",
+    "Cryptopals.LZSS.odd_stream_rejected",
+    "Cryptopals.LZSS.native_compress_roundtrip",
+    "Cryptopals.LZSS.shifted_key_eq_packed",
+    "Cryptopals.LZSS.cache_oldest_first",
+    "Cryptopals.CompressionMinima.collector_matches_reference",
+    "Cryptopals.CompressionMinima.reference_membership_at_first",
+    "Cryptopals.CompressionMinima.ninth_tied_candidate_lost",
+    "Cryptopals.CompressionMinima.first_eight_tied_candidates",
+    "Cryptopals.CompressionScore.score_routes_agree",
+    "Cryptopals.CompressionScore.score_width",
+    "Cryptopals.CompressionBeam.recover_rejects_empty",
+    "Cryptopals.CompressionBeam.recover_rejects_tie",
+    "Cryptopals.CompressionBeam.checked_trace_prefixes",
+    "Cryptopals.CompressionBeam.certificate_recovers",
+    "Cryptopals.CompressionLengthModel.actual_cbc_length",
+    "Cryptopals.CompressionLengthModel.actual_stream_length",
+    "Cryptopals.CompressionLengthModel.actual_query_cap",
+    "Cryptopals.CompressionFinalRecovery.every_prefix",
+    "Cryptopals.CompressionFinalRecovery.complete_certificate_accepted",
+    "Cryptopals.CompressionFinalRecovery.both_length_channels_recover",
+    "Cryptopals.CompressionFinalRecovery.reference_scores_recover",
+    "Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible"
   ],
   "sourceSha256": {
     "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c",
@@ -1359,6 +1788,8 @@
     "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
     "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
     "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Solution6_41.lean": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
     "lean/Solution5_40.lean": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
     "lean/IntegerNewtonRoot.lean": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
     "lean/IntegerNewtonBroadcast.lean": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
@@ -1373,11 +1804,26 @@
     "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
     "lean/PaddingOracleRsa47.lean": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
     "lean/PaddingOracleRsa48.lean": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/Solution6_48.lean": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "lean/PaddingOracleHistory.lean": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
     "lean/Solution7_49.lean": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
     "lean/CBCMACFull.lean": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
-    "lean/CBCMACConcrete50.lean": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304"
+    "lean/CBCMACConcrete50.lean": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+    "lean/LZSSCache.lean": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+    "lean/LZSSMatch.lean": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+    "lean/LZSSProgram.lean": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+    "lean/LZSSDecoder.lean": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+    "lean/LZSSWire.lean": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+    "lean/LZSSInterfaces.lean": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1",
+    "lean/CompressionMinima.lean": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031",
+    "lean/CompressionRank.lean": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+    "lean/CompressionScore.lean": "afd993de4acd7a6f5a9b08a33162ac795e5d8dcfa810957d7955ab8a399e825a",
+    "lean/CompressionBeam.lean": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+    "lean/CompressionLengthModel.lean": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+    "lean/CompressionFinalRecovery.lean": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276"
   },
-  "pendingPaper": "P15: link the complete R10.4a2 receipt only after its finite admissions/final join pass.",
+  "pendingPaper": null,
   "remainingAcceptanceChecks": [
     "Primary-result and manual-route correspondence review",
     "Every required result/domain and erratum disposition",

@@ -1,0 +1,14 @@
+import Solution6_45
+import DSAConcrete45
+
+#print axioms Cryptopals.DSAParameterTampering.zero_generator_verifier
+#print axioms Cryptopals.DSAParameterTampering.magic_signature_equation
+#print axioms Cryptopals.DSAParameterTampering.magic_verification_exponent
+#print axioms Cryptopals.DSAParameterTampering.zero_exponent_exception
+#print axioms Cryptopals.DSAParameterTampering.zero_rejected
+#print axioms Cryptopals.DSAParameterTampering.one_rejected
+#print axioms Cryptopals.DSAParameterTampering.p_plus_one_rejected
+#print axioms Cryptopals.DSAParameterTampering.zero_hello_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_goodbye_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_not_universal
+#print axioms Cryptopals.DSAParameterTampering.magic_any_hash

@@ -1,0 +1,20 @@
+import Solution8_57
+import SubgroupArithmetic57
+import SubgroupCrt57
+import SubgroupSource57
+import SubgroupPlan57
+
+#print axioms Cryptopals.SubgroupConfinement.host_element_exact_order
+#print axioms Cryptopals.SubgroupConfinement.complete_recovery
+#print axioms Cryptopals.SubgroupConfinement.uniform_tag_collision_budget
+#print axioms Cryptopals.SubgroupConfinement.forced_element_is_invalid
+#print axioms Cryptopals.SubgroupConfinement.accepted_prime_order_candidate
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_correct
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime
+#print axioms Cryptopals.SubgroupCrt57.step_rejects_conflict
+#print axioms Cryptopals.SubgroupCrt57.step_none_iff_conflict
+#print axioms Cryptopals.SubgroupCrt57.run_recovers_actual
+#print axioms Cryptopals.SubgroupSource57.scan_eq_model
+#print axioms Cryptopals.SubgroupSource57.scan_completes_with_cost
+#print axioms Cryptopals.SubgroupPlan57.computed_seed_exact_order
+#print axioms Cryptopals.SubgroupPlan57.official_plan_comparison_budget

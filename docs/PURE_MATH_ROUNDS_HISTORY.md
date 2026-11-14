@@ -1237,3 +1237,55 @@ compressor is sufficient. Cached numeric inequalities alone are insufficient.
 The final certificate's acceptance must be proved, with no supplied or
 hypothesized surviving-prefix condition. Preserve the C# reference tie-order
 handoff and the proved permutation-safe unique-minimum case.
+
+## Closed P1-P15 audit - 2026-11-14
+
+The original card below now passes in the 62-bundle / 187-name
+[accepted scope manifest](benchmarks/paper-scope-p1-p15.json).
+All statements retain their exact domains and explicit probability laws.
+
+### R10.4a — papers P1–P15
+
+**Dependency:** R10.1–R10.3, R10.4a1–R10.4a2 and closed arithmetic/probability receipts.
+
+**Input anchors:** `docs/MT_CLONE_OBSERVATION_WORK.md`, `docs/INTEGER_NEWTON_ROOT_WORK.md`, `docs/COMPRESSION_BEAM_WORK.md`, `docs/benchmarks/compression-beam-source-checkpoint.json`, `outputs/research/mathematics/paper-scope-p1-p15-result-draft.json`, `docs/RESEARCH_PAPERS.md`, `docs/FOUNDATIONAL_PAPER_WORK.md`, `docs/benchmarks/foundational-paper-source-checkpoint.json`, `docs/RELIABILITY.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CRYPTOPALS_ERRATA.md`.
+
+**Deliverable:** Fifteen result-level mappings with paper version/section, manual routes, exact theorem/receipt, domain, assumptions and errata status.
+
+**Validation:** Exactly P1–P15. Inspect each required subset and probability event; repair pure-math omissions and label delegated interpretations. Titles or unsupported coverage flags do not close entries.
+
+**Exit check:** A fifteen-ID manifest maps every required result to exact checked endpoints or an explicitly delegated non-mathematical interpretation. Required missing mathematics keeps its paper row and this round open.
+
+**Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
+`docs/benchmarks/paper-scope-p1-p15.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R10.4b.
+
+**Coverage IDs:** P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15
+
+1. Inspect the exact required subsets in [RESEARCH_PAPERS.md](RESEARCH_PAPERS.md),
+   then the pinned primary papers/results where verification is needed.
+   Include all fifteen IDs, rather than mapping titles only.
+2. Map each required mathematical result to its manual Python/C# route,
+   exact Lean theorem/receipt, proven domain and explicit premises.
+3. Inspect probability/complexity claims and existing errata. Reuse closed
+   algebra/amplification results; put oracle/protocol/host gaps in the
+   delegated ledger instead of implementing them here.
+4. Save a checked fifteen-ID subset manifest with no missing required
+   pure-math result. A documented unproved required result is not closure.
+
+#### Ordered execution worksheet
+
+**Work units:** 3. Complete these within the acceptance round; they are not separate short turns.
+
+| Task | Bounded action | Required stop evidence |
+| --- | --- | --- |
+| R10.4a.1 | Finish the retained P1-P8 result mappings. | Reuse the 113-source foundational receipt and inspected evidence; map exact search/disambiguation, XOR, MT, hash continuation, timing-model, group and SRP results with their domains. |
+| R10.4a.2 | Finish P9-P15, including the repaired P15 route. | Map RSA/CRT/root/verifier/DSA/interval/MAC results and the completed compressor/beam receipts. Check nonunits, inclusive endpoints, failure cases and manual/reference model boundaries. |
+| R10.4a.3 | Validate and commit the fifteen-ID manifest. | Every required subset has exact endpoint/receipt, domain, explicit law and disposition; no required mathematics is merely marked missing. Save paper-scope-p1-p15.json. |
+
+**Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
+
+**Commit boundary:** Commit a coherent verified component promptly, and the complete acceptance receipt at the round exit. Label prepared unchecked files separately; exclude delegated changes.

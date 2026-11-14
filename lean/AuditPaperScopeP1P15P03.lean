@@ -1,0 +1,24 @@
+import Solution3_21
+import Solution3_23
+import MTCloneObservation
+import Solution3_22
+import Solution3_24
+
+#print axioms Cryptopals.MersenneTwister.seeded_recurrence
+#print axioms Cryptopals.MersenneTwister.advance_retains_history
+#print axioms Cryptopals.MersenneTwister.next_output
+#print axioms Cryptopals.MersenneTwister.reference_first
+#print axioms Cryptopals.MTClone.untemper_temper
+#print axioms Cryptopals.MTClone.clone_capture
+#print axioms Cryptopals.MTClone.clone_predicts_future
+#print axioms Cryptopals.MTCloneObservation.observations_are_capture
+#print axioms Cryptopals.MTCloneObservation.clone_actual_observations
+#print axioms Cryptopals.MTCloneObservation.clone_predicts_after_observation
+#print axioms Cryptopals.TimestampSeed.recovered_seed_iff
+#print axioms Cryptopals.TimestampSeed.timestamp_search_complete
+#print axioms Cryptopals.TimestampSeed.colliding_seeds_both_reported
+#print axioms Cryptopals.MTStream.every_16bit_seed_searched
+#print axioms Cryptopals.MTStream.known_suffix_search_complete
+#print axioms Cryptopals.MTStream.recovered_seed_iff_suffix_matches
+#print axioms Cryptopals.MTStream.recent_token_detected
+#print axioms Cryptopals.MTStream.token_detection_sound

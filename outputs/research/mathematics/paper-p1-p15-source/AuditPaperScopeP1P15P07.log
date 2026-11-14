@@ -1,0 +1,16 @@
+'Cryptopals.SubgroupConfinement.host_element_exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupConfinement.complete_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupConfinement.uniform_tag_collision_budget' depends on axioms: [propext]
+'Cryptopals.SubgroupConfinement.forced_element_is_invalid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupConfinement.accepted_prime_order_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SubgroupArithmetic57.inverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SubgroupCrt57.step_rejects_conflict' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SubgroupCrt57.step_none_iff_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupCrt57.run_recovers_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupSource57.scan_eq_model' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SubgroupSource57.scan_completes_with_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupPlan57.computed_seed_exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SubgroupPlan57.official_plan_comparison_budget' depends on axioms: [propext]

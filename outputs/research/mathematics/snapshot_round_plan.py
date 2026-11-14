@@ -16,7 +16,7 @@ PROJECTION = [
     'planSha256', 'nextExecutionRound', 'remainingExecutionRounds',
     'executionRoundIds', 'provisionalFocusedHours', 'paperInventoryIds',
     'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completeR103', 'completedR10ExecutionRounds',
-    'completeR104a1', 'completeR104a2',
+    'completeR104a1', 'completeR104a2', 'completeR104a',
     'remainingExecutionWorkUnits', 'executionWorkUnitsByRound', 'nextExecutionTask',
 ]
 PIN_PATHS = [
@@ -86,6 +86,7 @@ def main() -> None:
             completeR103=state.get('completeR103', False),
             completeR104a1=state.get('completeR104a1', False),
             completeR104a2=state.get('completeR104a2', False),
+            completeR104a=state.get('completeR104a', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
@@ -110,6 +111,7 @@ def main() -> None:
         assert snapshot['completeR103'] == state.get('completeR103', False)
         assert snapshot['completeR104a1'] == state.get('completeR104a1', False)
         assert snapshot['completeR104a2'] == state.get('completeR104a2', False)
+        assert snapshot['completeR104a'] == state.get('completeR104a', False)
         assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',

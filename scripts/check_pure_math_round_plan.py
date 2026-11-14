@@ -64,6 +64,19 @@ def check() -> dict:
         if index + 1 < remaining:
             assert '**Next:** ' + ids[index + 1] + '.' in card, (round_id, 'Next order')
 
+    # Closed paper rounds retain their original cards in history and their
+    # exact ID partitions in checked manifests. Remaining cards alone are
+    # not the complete paper inventory.
+    paper_rounds = ['R10.4a', 'R10.4b', 'R10.4c', 'R10.4d']
+    manifest_by_round = {'R10.4a': 'paper-scope-p1-p15.json'}
+    for round_id in paper_rounds:
+        if round_id not in ids:
+            assert round_id in manifest_by_round, ('Missing closed paper receipt', round_id)
+            receipt = json.loads((ROOT / 'docs/benchmarks' / manifest_by_round[round_id]).read_text(encoding='utf8'))
+            assert receipt['passed'] and receipt['completeR104a'] and not receipt['completeGoal']
+            assert all(row['mathematicalScopeAccepted'] for row in receipt['rows'])
+            paper_partition[round_id] = receipt['paperIds']
+    paper_partition = {round_id: paper_partition[round_id] for round_id in paper_rounds}
     paper_ids = re.findall(r'^### (P\d+a?) ', papers, re.M)
     arithmetic_open = 'R10.1' in ids
     history = (ROOT / 'docs/PURE_MATH_ROUNDS_HISTORY.md').read_text(encoding='utf8')
@@ -111,7 +124,7 @@ def check() -> dict:
             classical = json.loads((ROOT / 'docs/benchmarks/schoof-complexity-source-checkpoint.json').read_text(encoding='utf8'))
             assert classical['passed'] and classical['completeR102'] and not classical['completeGoal']
             if ids[0] != 'R10.3':
-                assert ids[0] in ('R10.4a1', 'R10.4a2', 'R10.4a') and '## Closed R10.3' in plan
+                assert '## Closed R10.3' in plan
                 sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
@@ -120,7 +133,10 @@ def check() -> dict:
     assert stated_rounds == remaining
     repairs = ['R10.4a1', 'R10.4a2']
     remaining_repairs = [round_id for round_id in repairs if round_id in ids]
-    assert ids[:len(remaining_repairs) + 1] == remaining_repairs + ['R10.4a'], 'P15 repair dependency order'
+    if 'R10.4a' in ids:
+        assert ids[:len(remaining_repairs) + 1] == remaining_repairs + ['R10.4a'], 'P15 repair dependency order'
+    else:
+        assert not remaining_repairs, 'Closed paper audit has an unfinished required repair'
     for round_id, required_terms in [
         ('R10.4a1', ['cache invariant', 'overlapping', 'lossless', 'oldest tie']),
         ('R10.4a2', ['ninth-tied-candidate', 'certificate', 'final uniqueness', 'first-eight']),
@@ -171,6 +187,7 @@ def check() -> dict:
                 remainingP15RepairRounds=remaining_repairs,
                 closedR104a1='R10.4a1' not in ids,
                 closedR104a2='R10.4a2' not in ids,
+                closedR104a='R10.4a' not in ids,
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

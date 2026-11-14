@@ -1,0 +1,27 @@
+{
+  "module": "AuditPaperScopeP1P15P14",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.053,
+  "sourceSha256": "c3f78025b7b9af24048c76493c6b71b10135a02e38293f2c9fb6fadebfc3254c",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 10,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "Solution7_49": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+    "CBCMACFull": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "CBCMACConcrete50": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304"
+  }
+}

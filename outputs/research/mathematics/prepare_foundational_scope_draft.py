@@ -12,7 +12,7 @@ known = {}
 receipts = ['foundational-paper-source-checkpoint', 'lzss-program-source-checkpoint',
             'compression-beam-component-source-checkpoint', 'compression-suffix-source-checkpoint',
             'compression-recovery-component-source-checkpoint', 'mt-clone-observation-source-checkpoint',
-            'integer-newton-source-checkpoint']
+            'integer-newton-source-checkpoint', 'compression-beam-source-checkpoint']
 for name in receipts:
     record = json.loads((ROOT / 'docs/benchmarks' / (name + '.json')).read_text(encoding='utf8'))
     assert record['passed'] and not record['completeGoal']
@@ -37,7 +37,7 @@ ROWS = [
     ('P4', 'Iterated compression, strengthening bytes, alignment and actual SHA-1/MD4 prefix-MAC continuation.',
      'Explicit byte encodings, processed prefix length and alignment. A continuation identity proves neither collision resistance nor MAC unforgeability.',
      {'MerkleDamgard': ['padded_length_aligned', 'continue_blocks', 'blocks_append_aligned', 'forged_bytes_continue'],
-      'Solution4_29': ['actual_prefix_mac_extension'], 'Solution4_30': ['actual_prefix_mac_extension', 'abc_known_answer']}),
+      'Solution4_29': ['actual_prefix_mac_extension', 'successful_guess_included', 'returned_forgery_accepted'], 'Solution4_30': ['actual_prefix_mac_extension', 'abc_known_answer']}),
     ('P5', 'Early-exit comparator, exact medians, complete adaptive prefix recovery and mathematical noise/failure accounting.',
      'Ideal comparator laws are deterministic. Statistical claims retain their precise source-distribution/noise and coupling premises; they are not universal HTTP scheduling claims. No literal multi-day SHA transcript is required.',
      {'Solution4_31': ['full_prefix_iff_equal', 'ideal_recovery_verified', 'sha1_tag_ideal_query_cap'],
@@ -50,7 +50,7 @@ ROWS = [
       'Solution5_35': ['minus_one_even', 'minus_one_odd', 'negotiated_one', 'negotiated_modulus', 'all_parity_cases']}),
     ('P7', 'Exact-order elements, complete residue scan, generalized CRT and bounded-secret recovery.',
      'The actual tag-separation or ideal-tag law is explicit. HMAC pseudorandomness and protected host interpretation remain delegated. Mathematical generalized-CRT compatibility and positive modulus are required.',
-     {'Solution8_57': ['host_element_exact_order', 'complete_recovery', 'uniform_tag_collision_budget'],
+     {'Solution8_57': ['host_element_exact_order', 'complete_recovery', 'uniform_tag_collision_budget', 'forced_element_is_invalid', 'accepted_prime_order_candidate'],
       'SubgroupArithmetic57': ['inverse_correct', 'inverse_rejects_non_coprime'],
       'SubgroupCrt57': ['step_rejects_conflict', 'step_none_iff_conflict', 'run_recovers_actual'],
       'SubgroupSource57': ['scan_eq_model', 'scan_completes_with_cost'],
@@ -62,7 +62,8 @@ ROWS = [
       'Solution5_38': ['correct_guess_reconstructs', 'concrete_password_found', 'concrete_returned_matches', 'collisions_retained']}),
     ('P9', 'Two-prime RSA correctness for all residues, computed exponent inverse and fixed-width byte encodings.',
      'Distinct prime factors and invertibility/exponent conditions are mathematical premises. Nonunit messages are included. Native probable-prime budgets need separate whole-challenge allocation.',
-     {'RSAProductPrime': ['rsa_all_residues', 'computed_inverse_relation', 'computed_rsa_roundtrip', 'encode_fixed_value', 'encode_fixed_length']}),
+     {'RSAProductPrime': ['rsa_all_residues', 'computed_inverse_relation', 'computed_rsa_roundtrip', 'encode_fixed_value', 'encode_fixed_length'],
+      'ModularArithmetic': ['product_power'], 'Solution6_41': ['blinded_decryption', 'inverse_unblinds', 'recover']}),
     ('P10', 'Pairwise CRT residues/uniqueness, bounded exact cube and exponent-three broadcast recovery.',
      'Pairwise coprimality, message bound and reduction modulo the product precede the integer root. Broader Coppersmith/related-message algorithms are not credited.',
      {'Solution5_40': ['crt_residues', 'crt_bounded', 'reconstruct', 'message_cube_bounded', 'recover_broadcast', 'official_reduction_erratum'],
@@ -76,19 +77,36 @@ ROWS = [
       'SignatureCubeConstruction': ['computed_candidate', 'computed_candidate_in_range', 'constructed_prefix_accepted', 'constructed_strict_rejected']}),
     ('P12', 'Bad-generator and magic-signature identities, inverse/exponent conditions and the zero-exponent exception.',
      'Include g=0, g=p+1, valid exponent ranges and modular inverse conditions. The zero-generator signature is not universal when its first exponent is zero.',
-     {'Solution6_45': ['zero_generator_verifier', 'magic_signature_equation', 'magic_verification_exponent', 'zero_exponent_exception'],
+     {'Solution6_45': ['zero_generator_verifier', 'magic_signature_equation', 'magic_verification_exponent', 'zero_exponent_exception', 'zero_rejected', 'one_rejected', 'p_plus_one_rejected'],
       'DSAConcrete45': ['zero_hello_accepted', 'zero_goodbye_accepted', 'zero_not_universal', 'magic_any_hash']}),
     ('P13', 'Inclusive interval/ceiling algebra, all source search/refinement/merge phases, exact query accounting and certified concrete RSA completion.',
-     'Generic source execution/certificate premises remain visible; concrete completion is labelled fixture-specific. Audit blinding/unblinding and bounded-search/exhaustion separately before accepting the full advertised domain.',
+     'Generic finite source-execution/certificate premises remain visible. Concrete completion is fixture-specific; no universal 2,000,000-query completion law is inferred. Initial blinding and inverse unblinding use explicit unit conditions.',
      {'PaddingIntervals': ['ceiling_division', 'refinement_exact', 'quotient_bounds', 'bounded_multiplier_search'],
       'PaddingOracleHostRefine': ['rawRefine_exact'], 'PaddingOracleHostMerge': ['refine_exact', 'refine_represents'],
       'PaddingOracleSourceTrace': ['source_execution_recovers', 'trace_query_accounting', 'completed_trace_recovers'],
-      'PaddingOracleRsa47': ['fixture_attack_completes'], 'PaddingOracleRsa48': ['fixture_attack_completes_certified']}),
+      'PaddingOracleRsa47': ['fixture_attack_completes'], 'PaddingOracleRsa48': ['fixture_attack_completes_certified', 'fixture_unblinds'],
+      'Solution6_47': ['conforming_initial_interval'],
+      'Solution6_48': ['remove_initial_blinding', 'convex_hull_includes_false_candidate'],
+      'PaddingOracleHistory': ['initial_represents', 'advance_represents', 'singleton_representation_recovers']}),
     ('P14', 'Full actual-AES CBC-MAC chaining, variable-IV compensation, fixed-IV splice and chosen-state bridge.',
      'Explicit message/IV domains; concrete tag/bridge bytes are fixture evidence. Parser/browser acceptance remains a separate interpretation and no fixed-length PRF theorem is contradicted.',
      {'Solution7_49': ['foldMac_append', 'length_extension_reuses_tag'],
       'CBCMACFull': ['variable_iv_full_forgery', 'fixed_zero_iv_forgery', 'chosen_prefix_collision'],
       'CBCMACConcrete50': ['original_source_bytes', 'official_tag', 'chosen_prefix_tag', 'bridge_bytes', 'forged_tag']}),
+    ('P15', 'The actual greedy manual LZSS program, overlapping decode, full score/ordered beam semantics and certified both-channel recovery.',
+     'General codec and certificate results keep their parameters. Unconditional concrete recovery uses the exact 44-byte teaching domain, request, alphabet, alignment bytes and cap eight; arbitrary inputs may tie or reject. zlib remains a separate reference compressor.',
+     {'LZSSCache': ['cache_range_exact', 'cache_complete'],
+      'LZSSMatch': ['match_length_maximal'],
+      'LZSSProgram': ['best_longest_match', 'best_first_maximum', 'complete_input_consumption', 'actual_compressed_length'],
+      'LZSSDecoder': ['copy_back_prefix', 'decode_match_rejected_iff', 'generated_tokens_lossless'],
+      'LZSSWire': ['decompress_compress', 'odd_stream_rejected'],
+      'LZSSInterfaces': ['native_compress_roundtrip', 'shifted_key_eq_packed', 'cache_oldest_first'],
+      'CompressionMinima': ['collector_matches_reference'],
+      'CompressionRank': ['reference_membership_at_first', 'ninth_tied_candidate_lost', 'first_eight_tied_candidates'],
+      'CompressionScore': ['score_routes_agree', 'score_width'],
+      'CompressionBeam': ['recover_rejects_empty', 'recover_rejects_tie', 'checked_trace_prefixes', 'certificate_recovers'],
+      'CompressionLengthModel': ['actual_cbc_length', 'actual_stream_length', 'actual_query_cap'],
+      'CompressionFinalRecovery': ['every_prefix', 'complete_certificate_accepted', 'both_length_channels_recover', 'reference_scores_recover', 'wrong_or_none_impossible']}),
 ]
 papers = PAPERS.read_text(encoding='utf8')
 rows, pins, all_names = [], {}, []
@@ -141,13 +159,13 @@ for paper_id, claim, domain, modules in ROWS:
             requiredDomain='Scalar 32-bit initialization and integer output. Array seeding, floating output and period/equidistribution proofs are outside this scoped result.',
             mathematicalObservationBridgeReceipt='docs/benchmarks/mt-clone-observation-source-checkpoint.json',
             nativeImplementationRevisionAuditAccepted=False)
-assert len(rows) == 14 and len(all_names) == len(set(all_names))
+assert len(rows) == 15 and len(all_names) == len(set(all_names))
 target = WORK / 'paper-scope-p1-p15-result-draft.json'
 target.write_text(json.dumps(dict(recordedAtUtc=datetime.now(UTC).isoformat(), draftOnly=True,
     sourceDeclarationsMatchedToFreshComponentPins=True, paperCoverageAccepted=False,
-    preparationWhile='Fixed R10.4a2 suffix admissions run serially; R10.4a acceptance remains gated.',
+    preparationWhile='R10.4a2 is closed; review the full P1-P15 result, route, domain and primary-source correspondence.',
     rows=rows, paperIds=[row['paperId'] for row in rows], candidateTheoremNames=all_names,
-    sourceSha256=pins, pendingPaper='P15: link the complete R10.4a2 receipt only after its finite admissions/final join pass.',
+    sourceSha256=pins, pendingPaper=None,
     remainingAcceptanceChecks=['Primary-result and manual-route correspondence review',
         'Every required result/domain and erratum disposition', 'Exact-name standard-axiom query',
         'Complete P15 receipt', 'Validated fifteen-ID manifest'],

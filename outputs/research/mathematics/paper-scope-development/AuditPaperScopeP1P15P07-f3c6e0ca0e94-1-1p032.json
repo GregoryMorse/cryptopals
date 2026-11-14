@@ -1,0 +1,30 @@
+{
+  "module": "AuditPaperScopeP1P15P07",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.032,
+  "sourceSha256": "f3c6e0ca0e9447319c33c5f4ef08f85c09dc3117bd9d0807dc5f964aca573441",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 1,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "Solution8_57": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "SubgroupArithmetic57": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "SubgroupCrt57": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "SubgroupSource57": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "SubgroupPlan57": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf"
+  }
+}

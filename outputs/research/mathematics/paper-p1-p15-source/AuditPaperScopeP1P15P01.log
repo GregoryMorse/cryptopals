@@ -1,0 +1,10 @@
+'Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.PaddingOracleQueryBound.collected_intermediate_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingOracleQueryBound.complete_block_queries_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.PaddingOracleQueryBound.cbc_recovery_with_queries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,9 +1,10 @@
-# Foundational result-domain review: preparation for R10.4a
+# Historical foundational result-domain review
 
-This is an **unaccepted audit draft**. The machine-readable companion is
-`paper-scope-p1-p15-result-draft.json`: exact source declarations and hashes
-for P1-P14, including the checked MT observation repair. R10.4a2 remains the
-active acceptance gate, and P15's complete receipt is still pending.
+The retained table below is preparation evidence, superseded by the accepted
+[187-name P1-P15 manifest](../../../docs/benchmarks/paper-scope-p1-p15.json)
+and [current work map](../../../docs/PAPER_SCOPE_P1_P15_WORK.md).
+References below to pending checks describe that earlier draft, not the
+current execution state. R10.4a is now closed and R10.4b is next.
 
 | Paper | Mathematical distinction to preserve in the final manifest | Required remaining acceptance check |
 | --- | --- | --- |

@@ -1,0 +1,41 @@
+'Cryptopals.LZSS.cache_range_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.cache_complete' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.match_length_maximal' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.best_longest_match' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.best_first_maximum' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.complete_input_consumption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LZSS.actual_compressed_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.copy_back_prefix' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.decode_match_rejected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LZSS.generated_tokens_lossless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LZSS.decompress_compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LZSS.odd_stream_rejected' depends on axioms: [propext]
+'Cryptopals.LZSS.native_compress_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.LZSS.shifted_key_eq_packed' depends on axioms: [propext, Quot.sound]
+'Cryptopals.LZSS.cache_oldest_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionMinima.collector_matches_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionMinima.reference_membership_at_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionMinima.ninth_tied_candidate_lost' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionMinima.first_eight_tied_candidates' does not depend on any axioms
+'Cryptopals.CompressionScore.score_routes_agree' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionScore.score_width' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionBeam.recover_rejects_empty' depends on axioms: [propext]
+'Cryptopals.CompressionBeam.recover_rejects_tie' depends on axioms: [propext]
+'Cryptopals.CompressionBeam.checked_trace_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionBeam.certificate_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionLengthModel.actual_cbc_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionLengthModel.actual_stream_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionLengthModel.actual_query_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionFinalRecovery.every_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionFinalRecovery.complete_certificate_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.both_length_channels_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.reference_scores_recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

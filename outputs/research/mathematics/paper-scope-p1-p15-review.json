@@ -1,0 +1,4615 @@
+{
+  "recordedAtUtc": "2026-11-14T22:54:13.655821+00:00",
+  "rows": [
+    {
+      "paperId": "P1",
+      "reviewedSections": "EUROCRYPT 2002, sections 3.1-3.3",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/3-540-46035-7_35.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P1.1",
+          "mathematicalSource": "lean/PaddingOracleQueryBound.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact",
+            "Cryptopals.PaddingOracleQueryBound.collected_intermediate_exact",
+            "Cryptopals.PaddingOracleQueryBound.complete_block_queries_bound",
+            "Cryptopals.PaddingOracleQueryBound.cbc_recovery_with_queries"
+          ]
+        }
+      ],
+      "manualRouteReview": "The two collectors enumerate all 256 bytes, confirm last-byte padding by changing byte 14, require a singleton and XOR the preceding block. The formal confirmed filter and 4352-query bound cover that schedule.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set3/Solution3_17.py",
+          "sha256": "08874142aa30acd244ae59a42bc5fb2800d77405cc744b83703bebaa0561fdff",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "SealedMessage",
+              "line": 36
+            },
+            {
+              "symbol": "PaddingOracleService",
+              "line": 41
+            },
+            {
+              "symbol": "PaddingOracleAttacker",
+              "line": 86
+            },
+            {
+              "symbol": "solve",
+              "line": 132
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 137
+            },
+            {
+              "symbol": "challenge17",
+              "line": 146
+            },
+            {
+              "symbol": "main",
+              "line": 152
+            },
+            {
+              "symbol": "__init__",
+              "line": 44
+            },
+            {
+              "symbol": "issue",
+              "line": 59
+            },
+            {
+              "symbol": "issue_manual",
+              "line": 64
+            },
+            {
+              "symbol": "valid",
+              "line": 71
+            },
+            {
+              "symbol": "valid_manual",
+              "line": 78
+            },
+            {
+              "symbol": "__init__",
+              "line": 87
+            },
+            {
+              "symbol": "recover",
+              "line": 91
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_17.cs",
+          "sha256": "2430a480b01d2d70b1de0264994b423b44e7a7bd029b045bf25c99b07e8aaed8",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 5,
+              "declaration": "public sealed record SealedMessage(byte[] IV, byte[] Ciphertext);"
+            },
+            {
+              "line": 13,
+              "declaration": "public PaddingOracleService("
+            },
+            {
+              "line": 23,
+              "declaration": "public SealedMessage Issue()"
+            },
+            {
+              "line": 30,
+              "declaration": "public SealedMessage IssueManual()"
+            },
+            {
+              "line": 38,
+              "declaration": "public bool Valid(byte[] ciphertext, byte[] iv)"
+            },
+            {
+              "line": 48,
+              "declaration": "public bool ValidManual(byte[] ciphertext, byte[] iv)"
+            },
+            {
+              "line": 59,
+              "declaration": "public sealed class PaddingOracleAttacker(Func<byte[], byte[], bool> valid)"
+            },
+            {
+              "line": 61,
+              "declaration": "public byte[] Recover(SealedMessage message)"
+            },
+            {
+              "line": 127,
+              "declaration": "public static byte[] Solve()"
+            },
+            {
+              "line": 133,
+              "declaration": "public static byte[] SolveManual()"
+            },
+            {
+              "line": 141,
+              "declaration": "public static bool Challenge17()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Known IV and stable exact PKCS#7 oracle. Deterministic mathematical recovery; no accidental-padding probability premise.",
+      "errataDisposition": "Challenge 17 ambiguity correction; the conservative full-scan bound differs from the paper average, without being a paper erratum.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P2",
+      "reviewedSections": "1949 article: Vernam example and redundancy/perfect-secrecy distinction; XOR reuse is rederived directly",
+      "verifiedPrimarySources": [
+        "https://pages.cs.wisc.edu/~rist/642-spring-2014/shannon-secrecy.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P2.1",
+          "mathematicalSource": "lean/Solution3_19.lean",
+          "theoremNames": [
+            "Cryptopals.CTRSubstitution.reused_stream_cancels",
+            "Cryptopals.CTRSubstitution.crib_decrypts_other_record_list",
+            "Cryptopals.CTRSubstitution.estimate_recovers_unique"
+          ]
+        },
+        {
+          "id": "P2.2",
+          "mathematicalSource": "lean/Solution3_20.lean",
+          "theoremNames": [
+            "Cryptopals.CTRStatistics.transpose_reduces_to_single_byte",
+            "Cryptopals.CTRStatistics.recover_common_column_if_unique",
+            "Cryptopals.CTRStatistics.ciphertext_truncation"
+          ]
+        }
+      ],
+      "manualRouteReview": "Both column scorers use the same byte/capitalization scores and enumerate keys in ascending order. Strict improvement preserves the first maximum. Transposition/truncation and crib cancellation have separate endpoints.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set3/Solution3_19.py",
+          "sha256": "9b4d58b9fe720f1f4a8e3442d11b525ef463d451329bb74db31fa6b41561f0df",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "FixedNonceCtrService",
+              "line": 14
+            },
+            {
+              "symbol": "ColumnGuess",
+              "line": 33
+            },
+            {
+              "symbol": "CtrRecovery",
+              "line": 41
+            },
+            {
+              "symbol": "column_score",
+              "line": 48
+            },
+            {
+              "symbol": "column_score_manual",
+              "line": 59
+            },
+            {
+              "symbol": "estimate_columns",
+              "line": 72
+            },
+            {
+              "symbol": "estimate_columns_manual",
+              "line": 92
+            },
+            {
+              "symbol": "decrypt_rows",
+              "line": 115
+            },
+            {
+              "symbol": "decrypt_rows_manual",
+              "line": 122
+            },
+            {
+              "symbol": "SubstitutionAttacker",
+              "line": 134
+            },
+            {
+              "symbol": "solve",
+              "line": 177
+            },
+            {
+              "symbol": "read_base64_lines_manual",
+              "line": 186
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 193
+            },
+            {
+              "symbol": "challenge19",
+              "line": 202
+            },
+            {
+              "symbol": "main",
+              "line": 209
+            },
+            {
+              "symbol": "__init__",
+              "line": 15
+            },
+            {
+              "symbol": "encrypt_many",
+              "line": 21
+            },
+            {
+              "symbol": "encrypt_many_manual",
+              "line": 26
+            },
+            {
+              "symbol": "__init__",
+              "line": 135
+            },
+            {
+              "symbol": "add_crib",
+              "line": 142
+            },
+            {
+              "symbol": "recover",
+              "line": 159
+            }
+          ]
+        },
+        {
+          "path": "Python/Set3/Solution3_20.py",
+          "sha256": "abf13900846ff5a18396fad65bd3e24d72bea8aeabec834b6006bb01f4be5260",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "recover_common",
+              "line": 17
+            },
+            {
+              "symbol": "recover_common_manual",
+              "line": 27
+            },
+            {
+              "symbol": "solve",
+              "line": 36
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 41
+            },
+            {
+              "symbol": "challenge20",
+              "line": 48
+            },
+            {
+              "symbol": "main",
+              "line": 57
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_19.cs",
+          "sha256": "070a1334dc21c538340a16d91be19a98ea19a85bcf63828fcab2122d8cec6d9d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 10,
+              "declaration": "public FixedNonceCtrService(byte[]? key = null, ulong nonce = 0)"
+            },
+            {
+              "line": 18,
+              "declaration": "public byte[][] EncryptMany(IEnumerable<byte[]> messages) =>"
+            },
+            {
+              "line": 21,
+              "declaration": "public byte[][] EncryptManyManual(IEnumerable<byte[]> messages)"
+            },
+            {
+              "line": 30,
+              "declaration": "public sealed record ColumnGuess(int Position, byte Key, int Samples, long Margin);"
+            },
+            {
+              "line": 31,
+              "declaration": "public sealed record CtrRecovery("
+            },
+            {
+              "line": 40,
+              "declaration": "public SubstitutionAttacker(IEnumerable<byte[]> ciphertexts, bool manual = false)"
+            },
+            {
+              "line": 48,
+              "declaration": "public void AddCrib(int line, int offset, byte[] plaintext)"
+            },
+            {
+              "line": 68,
+              "declaration": "public CtrRecovery Recover()"
+            },
+            {
+              "line": 86,
+              "declaration": "public static readonly (int Line, int Offset, byte[] Text)[] DefaultCribs ="
+            },
+            {
+              "line": 89,
+              "declaration": "public static long ColumnScore(byte[] column, byte key, bool first = false)"
+            },
+            {
+              "line": 103,
+              "declaration": "public static ColumnGuess[] EstimateColumns(byte[][] ciphertexts, int width)"
+            },
+            {
+              "line": 122,
+              "declaration": "public static ColumnGuess[] EstimateColumnsManual(byte[][] ciphertexts, int width)"
+            },
+            {
+              "line": 158,
+              "declaration": "public static byte[][] DecryptRows(byte[][] ciphertexts, byte[] stream) =>"
+            },
+            {
+              "line": 162,
+              "declaration": "public static byte[][] DecryptRowsManual(byte[][] ciphertexts, byte[] stream)"
+            },
+            {
+              "line": 175,
+              "declaration": "public static byte[][] ReadBase64LinesManual(string path)"
+            },
+            {
+              "line": 184,
+              "declaration": "public static CtrRecovery Solve(string? path = null)"
+            },
+            {
+              "line": 194,
+              "declaration": "public static CtrRecovery SolveManual(string? path = null)"
+            },
+            {
+              "line": 205,
+              "declaration": "public static bool Challenge19()"
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_20.cs",
+          "sha256": "f986e3a72ddbb6d8623d84a0e0006d58a6fb109dcbcc58e2cc923de19de0fe11",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 5,
+              "declaration": "public static CtrRecovery RecoverCommon(byte[][] ciphertexts)"
+            },
+            {
+              "line": 16,
+              "declaration": "public static CtrRecovery RecoverCommonManual(byte[][] ciphertexts)"
+            },
+            {
+              "line": 28,
+              "declaration": "public static CtrRecovery Solve(string? path = null)"
+            },
+            {
+              "line": 35,
+              "declaration": "public static CtrRecovery SolveManual(string? path = null)"
+            },
+            {
+              "line": 43,
+              "declaration": "public static bool Challenge20()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Cancellation is unconditional algebra. Language recovery requires the displayed unique-best specification; no universal identifiability or arbitrary-language failure law is asserted.",
+      "errataDisposition": "No new paper erratum. Keep corpus evidence separate from a distribution-free guarantee.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P3",
+      "reviewedSections": "1998 recurrence/tempering; author scalar initialization revision 2002-01-26",
+      "verifiedPrimarySources": [
+        "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/emt19937ar.html",
+        "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/CODES/mt19937ar.c"
+      ],
+      "resultBundles": [
+        {
+          "id": "P3.1",
+          "mathematicalSource": "lean/Solution3_21.lean",
+          "theoremNames": [
+            "Cryptopals.MersenneTwister.seeded_recurrence",
+            "Cryptopals.MersenneTwister.advance_retains_history",
+            "Cryptopals.MersenneTwister.next_output",
+            "Cryptopals.MersenneTwister.reference_first"
+          ]
+        },
+        {
+          "id": "P3.2",
+          "mathematicalSource": "lean/Solution3_23.lean",
+          "theoremNames": [
+            "Cryptopals.MTClone.untemper_temper",
+            "Cryptopals.MTClone.clone_capture",
+            "Cryptopals.MTClone.clone_predicts_future"
+          ]
+        },
+        {
+          "id": "P3.3",
+          "mathematicalSource": "lean/MTCloneObservation.lean",
+          "theoremNames": [
+            "Cryptopals.MTCloneObservation.observations_are_capture",
+            "Cryptopals.MTCloneObservation.clone_actual_observations",
+            "Cryptopals.MTCloneObservation.clone_predicts_after_observation"
+          ]
+        },
+        {
+          "id": "P3.4",
+          "mathematicalSource": "lean/Solution3_22.lean",
+          "theoremNames": [
+            "Cryptopals.TimestampSeed.recovered_seed_iff",
+            "Cryptopals.TimestampSeed.timestamp_search_complete",
+            "Cryptopals.TimestampSeed.colliding_seeds_both_reported"
+          ]
+        },
+        {
+          "id": "P3.5",
+          "mathematicalSource": "lean/Solution3_24.lean",
+          "theoremNames": [
+            "Cryptopals.MTStream.every_16bit_seed_searched",
+            "Cryptopals.MTStream.known_suffix_search_complete",
+            "Cryptopals.MTStream.recovered_seed_iff_suffix_matches",
+            "Cryptopals.MTStream.recent_token_detected",
+            "Cryptopals.MTStream.token_detection_sound"
+          ]
+        }
+      ],
+      "manualRouteReview": "Python masks scalar initialization to 32 bits; C# uses unchecked uint arithmetic. Both use 624/397, the published masks and tempering, advancing the in-place twist one word at a time. Manual cloning inverts exactly 624 actual observations; scans retain all matching seeds.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set3/Solution3_21.py",
+          "sha256": "b24b60b6e56f2ab5bd4224e86abdda3ccc6ed47d20e7fea26583ce7051f86813",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "temper",
+              "line": 22
+            },
+            {
+              "symbol": "MT19937",
+              "line": 31
+            },
+            {
+              "symbol": "solve",
+              "line": 86
+            },
+            {
+              "symbol": "challenge21",
+              "line": 91
+            },
+            {
+              "symbol": "main",
+              "line": 97
+            },
+            {
+              "symbol": "__init__",
+              "line": 34
+            },
+            {
+              "symbol": "from_state",
+              "line": 46
+            },
+            {
+              "symbol": "next_uint32",
+              "line": 54
+            },
+            {
+              "symbol": "bytes",
+              "line": 66
+            },
+            {
+              "symbol": "bytes_manual",
+              "line": 74
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_21.cs",
+          "sha256": "a24fc42c55934082d95de589267a59f7cbe2663037da1b439c7d04833e2e4ea0",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 10,
+              "declaration": "public MT19937(uint seed)"
+            },
+            {
+              "line": 21,
+              "declaration": "private MT19937(uint[] state) => _state = state;"
+            },
+            {
+              "line": 23,
+              "declaration": "public static MT19937 FromState(IEnumerable<uint> words)"
+            },
+            {
+              "line": 31,
+              "declaration": "public static uint Temper(uint word)"
+            },
+            {
+              "line": 39,
+              "declaration": "public uint NextUInt32()"
+            },
+            {
+              "line": 52,
+              "declaration": "public byte[] Bytes(int count)"
+            },
+            {
+              "line": 76,
+              "declaration": "public static uint[] Solve()"
+            },
+            {
+              "line": 82,
+              "declaration": "public static bool Challenge21() => Solve().SequenceEqual(ReferenceFirst);"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set3/Solution3_22.py",
+          "sha256": "188fb1b69656c4f3c3174351294c3a6e74f9fb7ab0283ddaa00dad240c0119ef",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "SimulatedClock",
+              "line": 10
+            },
+            {
+              "symbol": "TimestampOracle",
+              "line": 23
+            },
+            {
+              "symbol": "recent_seeds",
+              "line": 34
+            },
+            {
+              "symbol": "solve",
+              "line": 44
+            },
+            {
+              "symbol": "challenge22",
+              "line": 51
+            },
+            {
+              "symbol": "main",
+              "line": 59
+            },
+            {
+              "symbol": "__post_init__",
+              "line": 13
+            },
+            {
+              "symbol": "advance",
+              "line": 17
+            },
+            {
+              "symbol": "__init__",
+              "line": 24
+            },
+            {
+              "symbol": "issue",
+              "line": 27
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_22.cs",
+          "sha256": "a9db577ac630d8767432e4c80b1a7d1bbcb63759842f0d58777d62de2cc66df9",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 3,
+              "declaration": "public sealed class SimulatedClock(uint now)"
+            },
+            {
+              "line": 7,
+              "declaration": "public void Advance(int seconds)"
+            },
+            {
+              "line": 15,
+              "declaration": "public sealed class TimestampOracle(SimulatedClock clock, IEntropy? entropy = null)"
+            },
+            {
+              "line": 18,
+              "declaration": "private readonly IEntropy _entropy = entropy ?? new SecureEntropy();"
+            },
+            {
+              "line": 20,
+              "declaration": "public uint Issue()"
+            },
+            {
+              "line": 31,
+              "declaration": "public static uint[] RecentSeeds(uint output, uint now, int window = 2000)"
+            },
+            {
+              "line": 43,
+              "declaration": "public static uint[] Solve()"
+            },
+            {
+              "line": 51,
+              "declaration": "public static bool Challenge22()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set3/Solution3_23.py",
+          "sha256": "0ec9a49001c57790dcc39d20355862ff9254794670753b67fdb26ff38521c3c8",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "undo_right",
+              "line": 8
+            },
+            {
+              "symbol": "undo_left",
+              "line": 17
+            },
+            {
+              "symbol": "untemper",
+              "line": 26
+            },
+            {
+              "symbol": "clone",
+              "line": 33
+            },
+            {
+              "symbol": "clone_manual",
+              "line": 40
+            },
+            {
+              "symbol": "solve",
+              "line": 50
+            },
+            {
+              "symbol": "challenge23",
+              "line": 60
+            },
+            {
+              "symbol": "main",
+              "line": 70
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_23.cs",
+          "sha256": "f2e130ccf80bb555d9c106ab6de6482c8c218c77fc7e6bbfc4c4ae385aad6722",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 5,
+              "declaration": "public static uint UndoRight(uint value, int shift)"
+            },
+            {
+              "line": 15,
+              "declaration": "public static uint UndoLeft(uint value, int shift, uint mask)"
+            },
+            {
+              "line": 25,
+              "declaration": "public static uint Untemper(uint value)"
+            },
+            {
+              "line": 33,
+              "declaration": "public static MT19937 Clone(IEnumerable<uint> outputs)"
+            },
+            {
+              "line": 41,
+              "declaration": "public static MT19937 CloneManual(IEnumerable<uint> outputs)"
+            },
+            {
+              "line": 52,
+              "declaration": "public static uint[] Solve()"
+            },
+            {
+              "line": 62,
+              "declaration": "public static bool Challenge23()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set3/Solution3_24.py",
+          "sha256": "795be140bc7193622200b017abfa3b65b6b4829ece7cd3198c104c22ca286deb",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "mt_stream",
+              "line": 12
+            },
+            {
+              "symbol": "mt_stream_manual",
+              "line": 19
+            },
+            {
+              "symbol": "MTStreamService",
+              "line": 30
+            },
+            {
+              "symbol": "recover_seed",
+              "line": 42
+            },
+            {
+              "symbol": "recover_seeds_manual",
+              "line": 67
+            },
+            {
+              "symbol": "reset_token",
+              "line": 92
+            },
+            {
+              "symbol": "reset_token_manual",
+              "line": 98
+            },
+            {
+              "symbol": "ResetTokenService",
+              "line": 104
+            },
+            {
+              "symbol": "token_seeds",
+              "line": 117
+            },
+            {
+              "symbol": "token_seeds_manual",
+              "line": 129
+            },
+            {
+              "symbol": "solve",
+              "line": 143
+            },
+            {
+              "symbol": "challenge24",
+              "line": 154
+            },
+            {
+              "symbol": "main",
+              "line": 166
+            },
+            {
+              "symbol": "__init__",
+              "line": 31
+            },
+            {
+              "symbol": "encrypt",
+              "line": 37
+            },
+            {
+              "symbol": "__init__",
+              "line": 107
+            },
+            {
+              "symbol": "issue",
+              "line": 113
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set3/Solution3_24.cs",
+          "sha256": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public MTStreamService(ushort? seed = null, IEntropy? entropy = null)"
+            },
+            {
+              "line": 14,
+              "declaration": "public byte[] Encrypt(byte[] data)"
+            },
+            {
+              "line": 27,
+              "declaration": "public ResetTokenService(Func<uint>? clock = null, int length = 16)"
+            },
+            {
+              "line": 35,
+              "declaration": "public byte[] Issue() => Solution3_24.ResetToken(_clock(), _length);"
+            },
+            {
+              "line": 40,
+              "declaration": "public static byte[] KnownSuffix => Enumerable.Repeat((byte)'A', 14).ToArray();"
+            },
+            {
+              "line": 42,
+              "declaration": "public static byte[] Crypt(byte[] data, ushort seed)"
+            },
+            {
+              "line": 48,
+              "declaration": "public static byte[] CryptManual(byte[] data, ushort seed)"
+            },
+            {
+              "line": 57,
+              "declaration": "public static ushort? RecoverSeed("
+            },
+            {
+              "line": 71,
+              "declaration": "public static ushort[] RecoverSeedsManual("
+            },
+            {
+              "line": 88,
+              "declaration": "public static byte[] ResetToken(uint timestamp, int length = 16)"
+            },
+            {
+              "line": 95,
+              "declaration": "public static byte[] ResetTokenManual(uint timestamp, int length = 16)"
+            },
+            {
+              "line": 102,
+              "declaration": "public static uint[] TokenSeeds(byte[] token, uint now, int window = 2000)"
+            },
+            {
+              "line": 114,
+              "declaration": "public static uint[] TokenSeedsManual(byte[] token, uint now, int window = 2000)"
+            },
+            {
+              "line": 126,
+              "declaration": "public static (ushort Seed, uint[] TokenSeeds) Solve()"
+            },
+            {
+              "line": 137,
+              "declaration": "public static bool Challenge24()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "The recurrence and clone prediction are deterministic for all modeled windows. Bounded seed inclusion is not unique seed identification. Array initialization, real outputs, primitivity and equidistribution are outside this scoped claim.",
+      "errataDisposition": "The 2002 initializer is an author-published improvement, not a newly discovered paper error. The original PDF timed out; the actual implemented scalar revision and constants were checked against author source.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P4",
+      "reviewedSections": "Merkle meta-method; Damgard section 3 serial construction; actual SHA-1/MD4 strengthening conventions",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/0-387-34805-0_40.pdf",
+        "https://link.springer.com/content/pdf/10.1007/0-387-34805-0_39.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P4.1",
+          "mathematicalSource": "lean/MerkleDamgard.lean",
+          "theoremNames": [
+            "Cryptopals.MerkleDamgard.padded_length_aligned",
+            "Cryptopals.MerkleDamgard.continue_blocks",
+            "Cryptopals.MerkleDamgard.blocks_append_aligned",
+            "Cryptopals.MerkleDamgard.forged_bytes_continue"
+          ]
+        },
+        {
+          "id": "P4.2",
+          "mathematicalSource": "lean/Solution4_29.lean",
+          "theoremNames": [
+            "Cryptopals.SHA1Extension.actual_prefix_mac_extension",
+            "Cryptopals.SHA1Extension.successful_guess_included",
+            "Cryptopals.SHA1Extension.returned_forgery_accepted"
+          ]
+        },
+        {
+          "id": "P4.3",
+          "mathematicalSource": "lean/Solution4_30.lean",
+          "theoremNames": [
+            "Cryptopals.MD4.actual_prefix_mac_extension",
+            "Cryptopals.MD4.abc_known_answer"
+          ]
+        }
+      ],
+      "manualRouteReview": "Manual extension uses explicit glue bytes, the guessed processed count and the appropriate public-state decoder/resume routine. SHA-1 length words are big endian; MD4 words and length are little endian. The generic continuation theorem also supplies later equal-prefix/suffix compositions.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set4/extension.py",
+          "sha256": "41df995dc75de49b1dcf213c9d2afb594820bfd245c2d52ccf7889f793dd71d9",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "Forgery",
+              "line": 18
+            },
+            {
+              "symbol": "forge_extension_manual",
+              "line": 24
+            },
+            {
+              "symbol": "forge_extension",
+              "line": 48
+            }
+          ]
+        },
+        {
+          "path": "Python/Set4/hashes.py",
+          "sha256": "ac6ec25332ea8f402b69cee1a138a4294497e9ae3a3701d9d396808921378eb9",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "rol",
+              "line": 14
+            },
+            {
+              "symbol": "glue_padding",
+              "line": 18
+            },
+            {
+              "symbol": "sha1_compress",
+              "line": 24
+            },
+            {
+              "symbol": "_read_big_word_manual",
+              "line": 54
+            },
+            {
+              "symbol": "_write_big_word_manual",
+              "line": 61
+            },
+            {
+              "symbol": "glue_padding_manual",
+              "line": 65
+            },
+            {
+              "symbol": "sha1_compress_manual",
+              "line": 76
+            },
+            {
+              "symbol": "sha1_digest_manual",
+              "line": 111
+            },
+            {
+              "symbol": "sha1_resume_manual",
+              "line": 119
+            },
+            {
+              "symbol": "md4_compress",
+              "line": 131
+            },
+            {
+              "symbol": "_read_little_word_manual",
+              "line": 164
+            },
+            {
+              "symbol": "_write_little_word_manual",
+              "line": 171
+            },
+            {
+              "symbol": "md4_compress_manual",
+              "line": 175
+            },
+            {
+              "symbol": "md4_digest_manual",
+              "line": 209
+            },
+            {
+              "symbol": "md4_resume_manual",
+              "line": 217
+            },
+            {
+              "symbol": "HashSpec",
+              "line": 232
+            },
+            {
+              "symbol": "HashContext",
+              "line": 260
+            },
+            {
+              "symbol": "digest_size",
+              "line": 239
+            },
+            {
+              "symbol": "new",
+              "line": 242
+            },
+            {
+              "symbol": "digest",
+              "line": 247
+            },
+            {
+              "symbol": "resume",
+              "line": 250
+            },
+            {
+              "symbol": "__init__",
+              "line": 261
+            },
+            {
+              "symbol": "copy",
+              "line": 281
+            },
+            {
+              "symbol": "update",
+              "line": 286
+            },
+            {
+              "symbol": "digest",
+              "line": 297
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set4/Extension.cs",
+          "sha256": "3da371a88fe7b5c28de13c6eb5d5a84b2c744426605ef519ed4f33475607ed15",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 3,
+              "declaration": "public sealed record Forgery(byte[] Message, byte[] Signature, int GuessedKeyLength);"
+            },
+            {
+              "line": 7,
+              "declaration": "public static Forgery ForgeManual("
+            },
+            {
+              "line": 28,
+              "declaration": "public static Forgery Forge("
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set4/Hashes.cs",
+          "sha256": "6a92836c36d968237eb2bfdf657b8137bb81c7dfac2fa71dc53ec0f95bb90526",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 19,
+              "declaration": "public HashContext New(uint[]? state = null, ulong processed = 0) =>"
+            },
+            {
+              "line": 21,
+              "declaration": "public byte[] Digest(byte[] data) => New().Update(data).Digest();"
+            },
+            {
+              "line": 22,
+              "declaration": "public byte[] Resume(byte[] suffix, byte[] digest, ulong processed)"
+            },
+            {
+              "line": 44,
+              "declaration": "public HashContext Copy() => new(_spec, _state, _processed) { _buffer = (byte[])_buffer.Clone() };"
+            },
+            {
+              "line": 45,
+              "declaration": "public HashContext Update(byte[] data)"
+            },
+            {
+              "line": 57,
+              "declaration": "public byte[] Digest()"
+            },
+            {
+              "line": 74,
+              "declaration": "public static readonly HashSpec Sha1 = new(\"SHA-1\","
+            },
+            {
+              "line": 76,
+              "declaration": "public static readonly HashSpec Md4 = new(\"MD4\","
+            },
+            {
+              "line": 79,
+              "declaration": "public static byte[] GluePadding(ulong length, bool bigEndian)"
+            },
+            {
+              "line": 90,
+              "declaration": "public static uint[] Sha1Compress(uint[] state, byte[] block)"
+            },
+            {
+              "line": 116,
+              "declaration": "private static uint RotateLeftManual(uint word, int count) =>"
+            },
+            {
+              "line": 119,
+              "declaration": "public static byte[] GluePaddingManual(ulong length, bool bigEndian)"
+            },
+            {
+              "line": 134,
+              "declaration": "public static uint[] Sha1CompressManual(uint[] state, byte[] block)"
+            },
+            {
+              "line": 167,
+              "declaration": "public static byte[] Sha1DigestManual(byte[] message)"
+            },
+            {
+              "line": 183,
+              "declaration": "public static byte[] Sha1ResumeManual(byte[] suffix, byte[] digest, ulong processed)"
+            },
+            {
+              "line": 209,
+              "declaration": "public static uint[] Md4CompressManual(uint[] state, byte[] block)"
+            },
+            {
+              "line": 247,
+              "declaration": "public static byte[] Md4DigestManual(byte[] message)"
+            },
+            {
+              "line": 263,
+              "declaration": "public static byte[] Md4ResumeManual(byte[] suffix, byte[] digest, ulong processed)"
+            },
+            {
+              "line": 289,
+              "declaration": "public static uint[] Md4Compress(uint[] state, byte[] block)"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Finite candidate-list inclusion of the true key length gives an accepted extension. A successful extension need not uniquely identify the key length. Fixed-width native lengths require representability; no hash collision-resistance reduction is credited.",
+      "errataDisposition": "Challenge 28 tamper-check limitation is documented. No new Merkle/Damgard paper erratum.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P5",
+      "reviewedSections": "Kocher sections 1-3 as timing-channel context; challenge early-exit comparator/median model is the implemented object",
+      "verifiedPrimarySources": [
+        "https://paulkocher.com/doc/TimingAttacks.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P5.1",
+          "mathematicalSource": "lean/Solution4_31.lean",
+          "theoremNames": [
+            "Cryptopals.HMACTiming.full_prefix_iff_equal",
+            "Cryptopals.HMACTiming.ideal_recovery_verified",
+            "Cryptopals.HMACTiming.sha1_tag_ideal_query_cap"
+          ]
+        },
+        {
+          "id": "P5.2",
+          "mathematicalSource": "lean/Solution4_32.lean",
+          "theoremNames": [
+            "Cryptopals.NoisyTiming.median_sort_routes_agree",
+            "Cryptopals.NoisyTiming.bounded_medians_recover",
+            "Cryptopals.NoisyTiming.one_attempt_total_under_gap"
+          ]
+        },
+        {
+          "id": "P5.3",
+          "mathematicalSource": "lean/Timing32SourceWideBudget.lean",
+          "theoremNames": [
+            "Cryptopals.NoisyTimingBudget.source_wide_score_or_rejection_lt_2pow_128",
+            "Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128"
+          ]
+        },
+        {
+          "id": "P5.4",
+          "mathematicalSource": "lean/Timing32SourceHost.lean",
+          "theoremNames": [
+            "Cryptopals.NoisyTimingBudget.source_host_good_decision",
+            "Cryptopals.NoisyTimingBudget.source_host_failure_lt_2pow_128"
+          ]
+        }
+      ],
+      "manualRouteReview": "Comparator prefix work, complete candidate scans, manual sorting/median and adaptive prefix transport are mapped separately from the probability proof. The finite wide-word sampler and candidate unions include sampler rejection and every bad decision.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set4/timing.py",
+          "sha256": "bb89abb750302e10c4d499240ed0d5019b7c398271841746300cb4e87ccddcf1",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "hmac_sha1",
+              "line": 13
+            },
+            {
+              "symbol": "hmac_sha1_manual",
+              "line": 21
+            },
+            {
+              "symbol": "insecure_compare",
+              "line": 34
+            },
+            {
+              "symbol": "HmacTimingService",
+              "line": 48
+            },
+            {
+              "symbol": "TimingMeasurement",
+              "line": 99
+            },
+            {
+              "symbol": "FixtureNoise",
+              "line": 104
+            },
+            {
+              "symbol": "VirtualTimingTransport",
+              "line": 127
+            },
+            {
+              "symbol": "recover_signature",
+              "line": 153
+            },
+            {
+              "symbol": "recover_signature_manual",
+              "line": 211
+            },
+            {
+              "symbol": "median_manual",
+              "line": 233
+            },
+            {
+              "symbol": "recover_signature_noisy_manual",
+              "line": 247
+            },
+            {
+              "symbol": "sleep_us",
+              "line": 301
+            },
+            {
+              "symbol": "__init__",
+              "line": 51
+            },
+            {
+              "symbol": "_tag",
+              "line": 67
+            },
+            {
+              "symbol": "_tag_manual",
+              "line": 72
+            },
+            {
+              "symbol": "verify_manual",
+              "line": 77
+            },
+            {
+              "symbol": "secure_verify_manual",
+              "line": 82
+            },
+            {
+              "symbol": "verify",
+              "line": 91
+            },
+            {
+              "symbol": "secure_verify",
+              "line": 94
+            },
+            {
+              "symbol": "__init__",
+              "line": 107
+            },
+            {
+              "symbol": "__call__",
+              "line": 120
+            },
+            {
+              "symbol": "__init__",
+              "line": 128
+            },
+            {
+              "symbol": "__call__",
+              "line": 140
+            },
+            {
+              "symbol": "wait",
+              "line": 143
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set4/Timing.cs",
+          "sha256": "cc299b950e8c913035d8b3c29c7a9aa5460c4b4464445144f99f22caab3f51b2",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 9,
+              "declaration": "public static byte[] Sha1(byte[] key, byte[] message)"
+            },
+            {
+              "line": 18,
+              "declaration": "public static byte[] Sha1Manual(byte[] key, byte[] message)"
+            },
+            {
+              "line": 33,
+              "declaration": "public static bool InsecureCompare(byte[] expected, byte[] signature, int delayUs, Action<int> wait)"
+            },
+            {
+              "line": 49,
+              "declaration": "private readonly ConcurrentDictionary<string, byte[]> _tags = new();"
+            },
+            {
+              "line": 50,
+              "declaration": "private readonly ConcurrentDictionary<string, byte[]> _manualTags = new();"
+            },
+            {
+              "line": 52,
+              "declaration": "public HmacTimingService(byte[]? key = null, int delayUs = 50_000, IEntropy? entropy = null)"
+            },
+            {
+              "line": 58,
+              "declaration": "private byte[] Tag(string file) => _tags.GetOrAdd(file, value => Hmac.Sha1(_key, Encoding.UTF8.GetBytes(value)));"
+            },
+            {
+              "line": 59,
+              "declaration": "private byte[] TagManual(string file) =>"
+            },
+            {
+              "line": 61,
+              "declaration": "public bool VerifyManual(string file, byte[] signature, Action<int> wait) =>"
+            },
+            {
+              "line": 63,
+              "declaration": "public bool SecureVerifyManual(string file, byte[] signature)"
+            },
+            {
+              "line": 72,
+              "declaration": "public bool Verify(string file, byte[] signature, Action<int> wait) =>"
+            },
+            {
+              "line": 74,
+              "declaration": "public bool SecureVerify(string file, byte[] signature) =>"
+            },
+            {
+              "line": 89,
+              "declaration": "public readonly record struct TimingMeasurement(bool Accepted, long ElapsedUs);"
+            },
+            {
+              "line": 96,
+              "declaration": "public FixtureNoise(byte[] seed, int jitterUs = 4000, int outlierUs = 40_000,"
+            },
+            {
+              "line": 104,
+              "declaration": "public long Next()"
+            },
+            {
+              "line": 120,
+              "declaration": "public VirtualTimingTransport(HmacTimingService service, string file = \"foo\", Func<long>? noise = null, bool manual = false)"
+            },
+            {
+              "line": 122,
+              "declaration": "public TimingMeasurement Measure(byte[] signature)"
+            },
+            {
+              "line": 135,
+              "declaration": "public static byte[] RecoverSignatureManual(Func<byte[], TimingMeasurement> measure)"
+            },
+            {
+              "line": 159,
+              "declaration": "public static long MedianManual(List<long> values)"
+            },
+            {
+              "line": 177,
+              "declaration": "public static byte[] RecoverSignatureNoisyManual("
+            },
+            {
+              "line": 245,
+              "declaration": "public static byte[] RecoverSignature("
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Under the displayed measurable IID uniform 192-bit source-word law and model-to-failure inclusion, score error is below 2^-129 and sampler rejection below 2^-129, hence wrong-or-none is below 2^-128. Fixed-seed SHA-256 fixture output is not proved IID; arbitrary HTTP noise is not covered.",
+      "errataDisposition": "No Kocher erratum is asserted from OCR or by using a different comparator model. The paper supplies no universal remote-noise tail bound.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P6",
+      "reviewedSections": "1976 section III public key distribution, followed by challenge-specific malicious value/generator cases",
+      "verifiedPrimarySources": [
+        "https://ee.stanford.edu/~hellman/publications/24.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P6.1",
+          "mathematicalSource": "lean/Solution5_33.lean",
+          "theoremNames": [
+            "Cryptopals.DiffieHellman.agreement",
+            "Cryptopals.DiffieHellman.shared_exponent"
+          ]
+        },
+        {
+          "id": "P6.2",
+          "mathematicalSource": "lean/Solution5_34.lean",
+          "theoremNames": [
+            "Cryptopals.PublicKeyMITM.both_participants_zero",
+            "Cryptopals.PublicKeyMITM.validation_rejects_modulus",
+            "Cryptopals.PublicKeyMITM.positive_exponent_is_necessary"
+          ]
+        },
+        {
+          "id": "P6.3",
+          "mathematicalSource": "lean/Solution5_35.lean",
+          "theoremNames": [
+            "Cryptopals.GeneratorMITM.minus_one_even",
+            "Cryptopals.GeneratorMITM.minus_one_odd",
+            "Cryptopals.GeneratorMITM.negotiated_one",
+            "Cryptopals.GeneratorMITM.negotiated_modulus",
+            "Cryptopals.GeneratorMITM.all_parity_cases"
+          ]
+        }
+      ],
+      "manualRouteReview": "Both arithmetic routes use explicit square-and-multiply and the same reduction identities. Shared exponents, zero/modulus public values and generators 1, p and p-1 map to separate algebraic cases and validation checks.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set5/Solution5_33.py",
+          "sha256": "7e527def571a0e214ce388de0ce26a1720b8dbbfe1c93f87fe1ce6b93407cfed",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "DhGroup",
+              "line": 40
+            },
+            {
+              "symbol": "Packet",
+              "line": 57
+            },
+            {
+              "symbol": "session_key",
+              "line": 62
+            },
+            {
+              "symbol": "session_key_manual",
+              "line": 66
+            },
+            {
+              "symbol": "seal_packet_manual",
+              "line": 70
+            },
+            {
+              "symbol": "open_packet_manual",
+              "line": 76
+            },
+            {
+              "symbol": "seal_packet",
+              "line": 84
+            },
+            {
+              "symbol": "open_packet",
+              "line": 89
+            },
+            {
+              "symbol": "DhParticipant",
+              "line": 96
+            },
+            {
+              "symbol": "shared_secret",
+              "line": 149
+            },
+            {
+              "symbol": "solve",
+              "line": 162
+            },
+            {
+              "symbol": "challenge33",
+              "line": 168
+            },
+            {
+              "symbol": "main",
+              "line": 177
+            },
+            {
+              "symbol": "__post_init__",
+              "line": 44
+            },
+            {
+              "symbol": "validate",
+              "line": 48
+            },
+            {
+              "symbol": "__init__",
+              "line": 99
+            },
+            {
+              "symbol": "accept_peer",
+              "line": 128
+            },
+            {
+              "symbol": "seal",
+              "line": 136
+            },
+            {
+              "symbol": "open",
+              "line": 142
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_33.cs",
+          "sha256": "836e2128658fa0735cf603aa52404e6928d7becb4415b1470a6b575eabf70f1d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 11,
+              "declaration": "public DhGroup(BigInteger modulus, BigInteger generator)"
+            },
+            {
+              "line": 18,
+              "declaration": "public void Validate()"
+            },
+            {
+              "line": 25,
+              "declaration": "public sealed record Packet(byte[] IV, byte[] Ciphertext);"
+            },
+            {
+              "line": 37,
+              "declaration": "public DhParticipant(DhGroup? group = null, BigInteger? privateExponent = null, IEntropy? entropy = null, bool hardened = false, bool manual = false)"
+            },
+            {
+              "line": 52,
+              "declaration": "public void AcceptPeer(BigInteger value)"
+            },
+            {
+              "line": 56,
+              "declaration": "throw new ArgumentException(\"Rejected peer public value.\");"
+            },
+            {
+              "line": 61,
+              "declaration": "public Packet Seal(byte[] message)"
+            },
+            {
+              "line": 67,
+              "declaration": "public byte[] Open(Packet packet)"
+            },
+            {
+              "line": 77,
+              "declaration": "public static readonly BigInteger P = Arithmetic.DecodeInteger(Convert.FromHexString("
+            },
+            {
+              "line": 86,
+              "declaration": "public static readonly BigInteger LargeA = Arithmetic.DecodeInteger(Convert.FromHexString(\"123456789abcdef123456789abcdef\"));"
+            },
+            {
+              "line": 87,
+              "declaration": "public static readonly BigInteger LargeB = Arithmetic.DecodeInteger(Convert.FromHexString(\"0fedcba9876543210fedcba987654321\"));"
+            },
+            {
+              "line": 88,
+              "declaration": "public static readonly DhGroup DefaultGroup = new(P, 2);"
+            },
+            {
+              "line": 89,
+              "declaration": "private static byte[] Frame => \"Cryptopals echo\\0\"u8.ToArray();"
+            },
+            {
+              "line": 91,
+              "declaration": "public static byte[] SessionKey(BigInteger secret) => Hashes.Sha1.Digest(Arithmetic.EncodeInteger(secret))[..16];"
+            },
+            {
+              "line": 93,
+              "declaration": "public static byte[] SessionKeyManual(BigInteger secret) =>"
+            },
+            {
+              "line": 96,
+              "declaration": "public static Packet SealPacketManual(byte[] message, byte[] key, IEntropy entropy)"
+            },
+            {
+              "line": 103,
+              "declaration": "public static byte[] OpenPacketManual(Packet packet, byte[] key)"
+            },
+            {
+              "line": 108,
+              "declaration": "throw new ArgumentException(\"Invalid public echo-protocol frame.\");"
+            },
+            {
+              "line": 112,
+              "declaration": "public static Packet SealPacket(byte[] message, byte[] key, IEntropy entropy)"
+            },
+            {
+              "line": 118,
+              "declaration": "public static byte[] OpenPacket(Packet packet, byte[] key)"
+            },
+            {
+              "line": 122,
+              "declaration": "throw new ArgumentException(\"Invalid public echo-protocol frame.\");"
+            },
+            {
+              "line": 126,
+              "declaration": "public static (BigInteger Alice, BigInteger Bob, BigInteger Secret) SharedSecret(DhGroup group, BigInteger a, BigInteger b)"
+            },
+            {
+              "line": 136,
+              "declaration": "public static (BigInteger Small, BigInteger Large) Solve() =>"
+            },
+            {
+              "line": 138,
+              "declaration": "public static bool Challenge33()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/Solution5_34.py",
+          "sha256": "a9e8ea940699a2995d8d874a2176a254e661cb56be21babaa1a894960ea0972e",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "DhRelay",
+              "line": 21
+            },
+            {
+              "symbol": "PublicKeyMitm",
+              "line": 30
+            },
+            {
+              "symbol": "EchoExchange",
+              "line": 60
+            },
+            {
+              "symbol": "exchange",
+              "line": 68
+            },
+            {
+              "symbol": "fixture_exchange",
+              "line": 107
+            },
+            {
+              "symbol": "solve",
+              "line": 130
+            },
+            {
+              "symbol": "challenge34",
+              "line": 134
+            },
+            {
+              "symbol": "main",
+              "line": 147
+            },
+            {
+              "symbol": "intercepted",
+              "line": 23
+            },
+            {
+              "symbol": "negotiate",
+              "line": 24
+            },
+            {
+              "symbol": "to_bob",
+              "line": 25
+            },
+            {
+              "symbol": "to_alice",
+              "line": 26
+            },
+            {
+              "symbol": "relay",
+              "line": 27
+            },
+            {
+              "symbol": "__init__",
+              "line": 31
+            },
+            {
+              "symbol": "intercepted",
+              "line": 37
+            },
+            {
+              "symbol": "negotiate",
+              "line": 40
+            },
+            {
+              "symbol": "to_bob",
+              "line": 44
+            },
+            {
+              "symbol": "to_alice",
+              "line": 49
+            },
+            {
+              "symbol": "relay",
+              "line": 52
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_34.cs",
+          "sha256": "4cf5d7fd7573864b33bf7d4947c290cfce8d7e733354e7de756e876e0213fc03",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 18,
+              "declaration": "public PublicKeyMitm(bool manual = false) => _manual = manual;"
+            },
+            {
+              "line": 20,
+              "declaration": "public byte[][] Intercepted => _intercepted.Select(data => (byte[])data.Clone()).ToArray();"
+            },
+            {
+              "line": 21,
+              "declaration": "public DhGroup Negotiate(DhGroup group) { _modulus = group.Modulus; return group; }"
+            },
+            {
+              "line": 22,
+              "declaration": "public BigInteger ToBob(BigInteger value) =>"
+            },
+            {
+              "line": 23,
+              "declaration": "_modulus ?? throw new ArgumentException(\"Observe the group before replacing public values.\");"
+            },
+            {
+              "line": 24,
+              "declaration": "public BigInteger ToAlice(BigInteger value) => ToBob(value);"
+            },
+            {
+              "line": 25,
+              "declaration": "public Packet Relay(Packet packet, bool fromAlice)"
+            },
+            {
+              "line": 34,
+              "declaration": "public sealed record EchoExchange(Packet Request, Packet Reply, byte[] BobReceived, byte[] Echoed, byte[][] Intercepted);"
+            },
+            {
+              "line": 38,
+              "declaration": "public static byte[] Message => \"Meet me at the public Cryptopals classroom.\"u8.ToArray();"
+            },
+            {
+              "line": 40,
+              "declaration": "public static EchoExchange Exchange("
+            },
+            {
+              "line": 58,
+              "declaration": "public static EchoExchange FixtureExchange("
+            },
+            {
+              "line": 65,
+              "declaration": "public static EchoExchange Solve() => FixtureExchange(new PublicKeyMitm());"
+            },
+            {
+              "line": 66,
+              "declaration": "public static bool Challenge34()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/Solution5_35.py",
+          "sha256": "391af40b9afeacf28d0f0c9b6c68b11bccc0b6fc82f89ab1dc0a22624bd3ee8d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "GeneratorMitm",
+              "line": 18
+            },
+            {
+              "symbol": "solve",
+              "line": 92
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 105
+            },
+            {
+              "symbol": "challenge35",
+              "line": 121
+            },
+            {
+              "symbol": "main",
+              "line": 131
+            },
+            {
+              "symbol": "__init__",
+              "line": 21
+            },
+            {
+              "symbol": "intercepted",
+              "line": 33
+            },
+            {
+              "symbol": "negotiate",
+              "line": 36
+            },
+            {
+              "symbol": "to_bob",
+              "line": 44
+            },
+            {
+              "symbol": "to_alice",
+              "line": 51
+            },
+            {
+              "symbol": "relay",
+              "line": 54
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_35.cs",
+          "sha256": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 13,
+              "declaration": "public byte[][] Intercepted => _intercepted.Select(data => (byte[])data.Clone()).ToArray();"
+            },
+            {
+              "line": 15,
+              "declaration": "public GeneratorMitm(BigInteger generator, IEntropy? entropy = null, bool manual = false)"
+            },
+            {
+              "line": 18,
+              "declaration": "public DhGroup Negotiate(DhGroup group)"
+            },
+            {
+              "line": 27,
+              "declaration": "public BigInteger ToBob(BigInteger value)"
+            },
+            {
+              "line": 29,
+              "declaration": "if (_modulus is null) throw new ArgumentException(\"Observe negotiation before replacing Alice's public value.\");"
+            },
+            {
+              "line": 32,
+              "declaration": "public BigInteger ToAlice(BigInteger value) => value;"
+            },
+            {
+              "line": 34,
+              "declaration": "public Packet Relay(Packet packet, bool fromAlice)"
+            },
+            {
+              "line": 37,
+              "declaration": "throw new ArgumentException(\"Complete the public handshake first.\");"
+            },
+            {
+              "line": 71,
+              "declaration": "public static EchoExchange[] Solve() =>"
+            },
+            {
+              "line": 78,
+              "declaration": "public static EchoExchange[] SolveManual() =>"
+            },
+            {
+              "line": 86,
+              "declaration": "public static bool Challenge35()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Agreement is deterministic modular algebra. Zero-base conclusions require positive exponents; minus-one conclusions retain parity. No discrete-log hardness theorem follows.",
+      "errataDisposition": "No new paper erratum; degenerate parameter validation is explicit.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P7",
+      "reviewedSections": "CRYPTO 1997 sections 2.1-2.2 and subgroup-membership countermeasure in the conclusion",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/BFb0052240.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P7.1",
+          "mathematicalSource": "lean/Solution8_57.lean",
+          "theoremNames": [
+            "Cryptopals.SubgroupConfinement.host_element_exact_order",
+            "Cryptopals.SubgroupConfinement.complete_recovery",
+            "Cryptopals.SubgroupConfinement.uniform_tag_collision_budget",
+            "Cryptopals.SubgroupConfinement.forced_element_is_invalid",
+            "Cryptopals.SubgroupConfinement.accepted_prime_order_candidate"
+          ]
+        },
+        {
+          "id": "P7.2",
+          "mathematicalSource": "lean/SubgroupArithmetic57.lean",
+          "theoremNames": [
+            "Cryptopals.SubgroupArithmetic57.inverse_correct",
+            "Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime"
+          ]
+        },
+        {
+          "id": "P7.3",
+          "mathematicalSource": "lean/SubgroupCrt57.lean",
+          "theoremNames": [
+            "Cryptopals.SubgroupCrt57.step_rejects_conflict",
+            "Cryptopals.SubgroupCrt57.step_none_iff_conflict",
+            "Cryptopals.SubgroupCrt57.run_recovers_actual"
+          ]
+        },
+        {
+          "id": "P7.4",
+          "mathematicalSource": "lean/SubgroupSource57.lean",
+          "theoremNames": [
+            "Cryptopals.SubgroupSource57.scan_eq_model",
+            "Cryptopals.SubgroupSource57.scan_completes_with_cost"
+          ]
+        },
+        {
+          "id": "P7.5",
+          "mathematicalSource": "lean/SubgroupPlan57.lean",
+          "theoremNames": [
+            "Cryptopals.SubgroupPlan57.computed_seed_exact_order",
+            "Cryptopals.SubgroupPlan57.official_plan_comparison_budget"
+          ]
+        }
+      ],
+      "manualRouteReview": "Exact-order construction, complete finite residue scan, Euclidean inverse and compatible generalized CRT are checked mathematical programs. The protected native challenge-57 files are excluded from inspection/import/execution and remain a named handoff.",
+      "manualRoutes": [],
+      "probabilityAndDomainReview": "Deterministic completion requires the stated order, secret range and tag separation. The 268057-comparison ideal-256-bit-tag union budget is conditional on that tag law; actual HMAC pseudorandomness is not proved.",
+      "errataDisposition": "No new paper erratum. Missing public subgroup validation is modeled; tag responses are not treated as injective by definition.",
+      "protectedNativeInterpretationDelegated": true,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P8",
+      "reviewedSections": "NDSS 1998 sections 3.2.1-3.2.4, especially the simplified-B dictionary issue",
+      "verifiedPrimarySources": [
+        "https://www.ndss-symposium.org/wp-content/uploads/2017/09/The-Secure-Remote-Password-Protocol.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P8.1",
+          "mathematicalSource": "lean/Solution5_36.lean",
+          "theoremNames": [
+            "Cryptopals.SRP.agreement",
+            "Cryptopals.SRP.decode_encode_integer",
+            "Cryptopals.SRP.concrete_proof_agreement"
+          ]
+        },
+        {
+          "id": "P8.2",
+          "mathematicalSource": "lean/Solution5_37.lean",
+          "theoremNames": [
+            "Cryptopals.ZeroKeySRP.concrete_password_free_proof",
+            "Cryptopals.ZeroKeySRP.hardened_rejects_multiples"
+          ]
+        },
+        {
+          "id": "P8.3",
+          "mathematicalSource": "lean/Solution5_38.lean",
+          "theoremNames": [
+            "Cryptopals.DictionarySRP.correct_guess_reconstructs",
+            "Cryptopals.DictionarySRP.concrete_password_found",
+            "Cryptopals.DictionarySRP.concrete_returned_matches",
+            "Cryptopals.DictionarySRP.collisions_retained"
+          ]
+        }
+      ],
+      "manualRouteReview": "Both challenge routes use the explicit integer/field encodings and manual SHA-256/HMAC route. Honest shared-secret equality transports to the exact proof bytes. The simplified dictionary server computes a proof for every distinct supplied word and retains all matches.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set5/Solution5_36.py",
+          "sha256": "314c09bb16d536967e1807904103041203855ec8cdff3c6b173bf26ec9d1e9cf",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "password_exponent",
+              "line": 29
+            },
+            {
+              "symbol": "scrambling",
+              "line": 33
+            },
+            {
+              "symbol": "proof_for",
+              "line": 37
+            },
+            {
+              "symbol": "password_exponent_manual",
+              "line": 42
+            },
+            {
+              "symbol": "scrambling_manual",
+              "line": 46
+            },
+            {
+              "symbol": "proof_for_manual",
+              "line": 52
+            },
+            {
+              "symbol": "_equal_manual",
+              "line": 57
+            },
+            {
+              "symbol": "SrpRegistration",
+              "line": 67
+            },
+            {
+              "symbol": "register",
+              "line": 73
+            },
+            {
+              "symbol": "SrpHello",
+              "line": 91
+            },
+            {
+              "symbol": "SrpChallenge",
+              "line": 97
+            },
+            {
+              "symbol": "SrpSession",
+              "line": 102
+            },
+            {
+              "symbol": "SrpServer",
+              "line": 120
+            },
+            {
+              "symbol": "SrpClient",
+              "line": 164
+            },
+            {
+              "symbol": "AuthenticationResult",
+              "line": 200
+            },
+            {
+              "symbol": "fixture_server",
+              "line": 206
+            },
+            {
+              "symbol": "solve",
+              "line": 214
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 228
+            },
+            {
+              "symbol": "challenge36",
+              "line": 242
+            },
+            {
+              "symbol": "main",
+              "line": 251
+            },
+            {
+              "symbol": "__init__",
+              "line": 103
+            },
+            {
+              "symbol": "verify",
+              "line": 109
+            },
+            {
+              "symbol": "__init__",
+              "line": 123
+            },
+            {
+              "symbol": "begin",
+              "line": 139
+            },
+            {
+              "symbol": "__init__",
+              "line": 165
+            },
+            {
+              "symbol": "respond",
+              "line": 182
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_36.cs",
+          "sha256": "e0fe3b8dfe877d3a9d9aa792c0395512e805a2e7d45f4c18471a9e2abf505c1c",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 7,
+              "declaration": "public sealed record SrpRegistration(string Identity, byte[] Salt, BigInteger Verifier);"
+            },
+            {
+              "line": 8,
+              "declaration": "public sealed record SrpHello(string Identity, BigInteger Public);"
+            },
+            {
+              "line": 9,
+              "declaration": "public sealed record SrpChallenge(byte[] Salt, BigInteger Public);"
+            },
+            {
+              "line": 10,
+              "declaration": "public sealed record AuthenticationResult(bool Accepted, bool WrongPasswordRejected, byte[] Proof);"
+            },
+            {
+              "line": 18,
+              "declaration": "public SrpSession(SrpChallenge challenge, byte[] expected, bool manual = false)"
+            },
+            {
+              "line": 24,
+              "declaration": "public bool Verify(byte[] proof)"
+            },
+            {
+              "line": 45,
+              "declaration": "public SrpServer(SrpRegistration registration, IEntropy? entropy = null, BigInteger? privateExponent = null, bool hardened = false, bool manual = false)"
+            },
+            {
+              "line": 58,
+              "declaration": "public SrpSession Begin(SrpHello hello)"
+            },
+            {
+              "line": 62,
+              "declaration": "throw new ArgumentException(\"Unknown identity or invalid public value.\");"
+            },
+            {
+              "line": 64,
+              "declaration": "throw new ArgumentException(\"Rejected zero or noncanonical SRP public value.\");"
+            },
+            {
+              "line": 88,
+              "declaration": "public SrpClient(string identity, string password, BigInteger? privateExponent = null, IEntropy? entropy = null, bool manual = false)"
+            },
+            {
+              "line": 101,
+              "declaration": "public byte[] Respond(SrpChallenge challenge)"
+            },
+            {
+              "line": 126,
+              "declaration": "public static BigInteger PasswordExponent(byte[] salt, string password) =>"
+            },
+            {
+              "line": 128,
+              "declaration": "public static BigInteger Scrambling(BigInteger value, BigInteger serverValue) =>"
+            },
+            {
+              "line": 130,
+              "declaration": "public static byte[] ProofFor(BigInteger secret, byte[] salt) =>"
+            },
+            {
+              "line": 133,
+              "declaration": "public static BigInteger PasswordExponentManual(byte[] salt, string password) =>"
+            },
+            {
+              "line": 135,
+              "declaration": "public static BigInteger ScramblingManual(BigInteger value, BigInteger serverValue) =>"
+            },
+            {
+              "line": 138,
+              "declaration": "public static byte[] ProofForManual(BigInteger secret, byte[] salt)"
+            },
+            {
+              "line": 144,
+              "declaration": "public static SrpRegistration Register(string identity, string password, byte[]? salt = null, IEntropy? entropy = null, bool manual = false)"
+            },
+            {
+              "line": 153,
+              "declaration": "public static SrpServer FixtureServer(bool hardened = false, bool manual = false) =>"
+            },
+            {
+              "line": 157,
+              "declaration": "public static AuthenticationResult Solve()"
+            },
+            {
+              "line": 167,
+              "declaration": "public static AuthenticationResult SolveManual()"
+            },
+            {
+              "line": 178,
+              "declaration": "public static bool Challenge36()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/Solution5_37.py",
+          "sha256": "d069a213d820707b19bad1560124a24f5e0f37968ccfdc5795a98e2180bf0171",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "authenticate_without_password",
+              "line": 16
+            },
+            {
+              "symbol": "solve",
+              "line": 25
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 33
+            },
+            {
+              "symbol": "challenge37",
+              "line": 43
+            },
+            {
+              "symbol": "main",
+              "line": 48
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_37.cs",
+          "sha256": "c65059fb69dfada11f3018f0b14bf8ec0c0777bb284230e485f8166ae4cd89b6",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 7,
+              "declaration": "public static bool AuthenticateWithoutPassword(Func<SrpHello, SrpSession> begin, string identity, BigInteger value, bool manual = false)"
+            },
+            {
+              "line": 14,
+              "declaration": "public static bool[] Solve()"
+            },
+            {
+              "line": 20,
+              "declaration": "public static bool[] SolveManual()"
+            },
+            {
+              "line": 27,
+              "declaration": "public static bool Challenge37()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/Solution5_38.py",
+          "sha256": "ce409497df1e1de036b54b9b8007aa4c5135367b0617167e59db75d66af198ce",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "SimpleChallenge",
+              "line": 28
+            },
+            {
+              "symbol": "SimpleSrpClient",
+              "line": 34
+            },
+            {
+              "symbol": "SimpleSrpSession",
+              "line": 52
+            },
+            {
+              "symbol": "SimpleSrpServer",
+              "line": 75
+            },
+            {
+              "symbol": "DictionaryCapture",
+              "line": 117
+            },
+            {
+              "symbol": "DictionaryServer",
+              "line": 123
+            },
+            {
+              "symbol": "solve",
+              "line": 178
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 191
+            },
+            {
+              "symbol": "challenge38",
+              "line": 208
+            },
+            {
+              "symbol": "main",
+              "line": 213
+            },
+            {
+              "symbol": "respond",
+              "line": 35
+            },
+            {
+              "symbol": "__init__",
+              "line": 53
+            },
+            {
+              "symbol": "verify",
+              "line": 61
+            },
+            {
+              "symbol": "__init__",
+              "line": 76
+            },
+            {
+              "symbol": "begin",
+              "line": 94
+            },
+            {
+              "symbol": "__init__",
+              "line": 126
+            },
+            {
+              "symbol": "capture",
+              "line": 135
+            },
+            {
+              "symbol": "recover",
+              "line": 141
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_38.cs",
+          "sha256": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 6,
+              "declaration": "public sealed record SimpleChallenge(byte[] Salt, BigInteger Public, BigInteger Scrambling);"
+            },
+            {
+              "line": 7,
+              "declaration": "public sealed record DictionaryCapture(SrpHello Hello, SimpleChallenge Challenge, byte[] Proof);"
+            },
+            {
+              "line": 11,
+              "declaration": "public SimpleSrpClient(string identity, string password, BigInteger? privateExponent = null, IEntropy? entropy = null, bool manual = false)"
+            },
+            {
+              "line": 14,
+              "declaration": "public byte[] Respond(SimpleChallenge challenge)"
+            },
+            {
+              "line": 35,
+              "declaration": "public SimpleSrpSession(SimpleChallenge challenge, byte[] expected, bool manual = false)"
+            },
+            {
+              "line": 41,
+              "declaration": "public bool Verify(byte[] proof)"
+            },
+            {
+              "line": 61,
+              "declaration": "public SimpleSrpServer(SrpRegistration registration, IEntropy? entropy = null,"
+            },
+            {
+              "line": 76,
+              "declaration": "public SimpleSrpSession Begin(SrpHello hello)"
+            },
+            {
+              "line": 99,
+              "declaration": "public DictionaryServer(BigInteger? privateExponent = null, BigInteger? scrambling = null, byte[]? salt = null, bool manual = false)"
+            },
+            {
+              "line": 109,
+              "declaration": "public DictionaryCapture Capture(SimpleSrpClient client) =>"
+            },
+            {
+              "line": 112,
+              "declaration": "public string[] Recover(DictionaryCapture capture, IEnumerable<string> words)"
+            },
+            {
+              "line": 160,
+              "declaration": "public static (bool Accepted, string[] Candidates) Solve()"
+            },
+            {
+              "line": 172,
+              "declaration": "public static (bool Accepted, string[] Candidates) SolveManual()"
+            },
+            {
+              "line": 186,
+              "declaration": "public static bool Challenge38()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Correct password inclusion is a premise for finite dictionary completeness. Transcript collisions remain possible. The challenge multiplier/scrambling/encoding conventions are explicit, rather than advertised as the 1998 protocol or SRP-6a verbatim.",
+      "errataDisposition": "No new Wu erratum; zero-key acceptance is the deliberately weakened challenge validation case.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P9",
+      "reviewedSections": "1978 section V algorithm and section VI correctness; multiplicativity is separately derived",
+      "verifiedPrimarySources": [
+        "https://people.csail.mit.edu/rivest/Rsapaper.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P9.1",
+          "mathematicalSource": "lean/RSAProductPrime.lean",
+          "theoremNames": [
+            "Cryptopals.RSA.rsa_all_residues",
+            "Cryptopals.RSA.computed_inverse_relation",
+            "Cryptopals.RSA.computed_rsa_roundtrip",
+            "Cryptopals.RSA.encode_fixed_value",
+            "Cryptopals.RSA.encode_fixed_length"
+          ]
+        },
+        {
+          "id": "P9.2",
+          "mathematicalSource": "lean/ModularArithmetic.lean",
+          "theoremNames": [
+            "Cryptopals.ModularArithmetic.product_power"
+          ]
+        },
+        {
+          "id": "P9.3",
+          "mathematicalSource": "lean/Solution6_41.lean",
+          "theoremNames": [
+            "Cryptopals.RSABlinding.blinded_decryption",
+            "Cryptopals.RSABlinding.inverse_unblinds",
+            "Cryptopals.RSABlinding.recover"
+          ]
+        }
+      ],
+      "manualRouteReview": "The handwritten modular power, extended Euclidean inverse and fixed-width byte routes correspond to the checked arithmetic. The two-prime proof covers every residue, including values divisible by either prime. Product powers and inverse unblinding supply later challenge algebra.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set5/Solution5_39.py",
+          "sha256": "4d47ef2b854ec1a268fd5eeaa4fba4c628f9c644934c98c08f1d86633ef079a3",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "RsaCiphertext",
+              "line": 26
+            },
+            {
+              "symbol": "RsaPublicKey",
+              "line": 32
+            },
+            {
+              "symbol": "RsaPrivateKey",
+              "line": 60
+            },
+            {
+              "symbol": "fixture_key",
+              "line": 141
+            },
+            {
+              "symbol": "fixture_key_manual",
+              "line": 153
+            },
+            {
+              "symbol": "solve",
+              "line": 165
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 172
+            },
+            {
+              "symbol": "challenge39",
+              "line": 179
+            },
+            {
+              "symbol": "main",
+              "line": 183
+            },
+            {
+              "symbol": "__post_init__",
+              "line": 36
+            },
+            {
+              "symbol": "encrypt_int",
+              "line": 40
+            },
+            {
+              "symbol": "encrypt_bytes",
+              "line": 45
+            },
+            {
+              "symbol": "encrypt_bytes_manual",
+              "line": 52
+            },
+            {
+              "symbol": "__init__",
+              "line": 61
+            },
+            {
+              "symbol": "from_primes",
+              "line": 67
+            },
+            {
+              "symbol": "generate",
+              "line": 93
+            },
+            {
+              "symbol": "decrypt_int",
+              "line": 113
+            },
+            {
+              "symbol": "decrypt_bytes",
+              "line": 118
+            },
+            {
+              "symbol": "decrypt_bytes_manual",
+              "line": 126
+            },
+            {
+              "symbol": "prime_check",
+              "line": 74
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_39.cs",
+          "sha256": "373ec28dacf129f308c6379f8c2096835ee6e6fb6698f4eeca0c4cacb54d7287",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 7,
+              "declaration": "public sealed record RsaCiphertext(int Length, BigInteger Value);"
+            },
+            {
+              "line": 13,
+              "declaration": "public RsaPublicKey(BigInteger modulus, BigInteger? exponent = null)"
+            },
+            {
+              "line": 16,
+              "declaration": "if (modulus <= 1 || e < 3 || e.IsEven) throw new ArgumentException(\"Invalid RSA public key.\");"
+            },
+            {
+              "line": 20,
+              "declaration": "public BigInteger EncryptInt(BigInteger message)"
+            },
+            {
+              "line": 25,
+              "declaration": "public RsaCiphertext EncryptBytesManual(byte[] message)"
+            },
+            {
+              "line": 31,
+              "declaration": "public RsaCiphertext EncryptBytes(byte[] message)"
+            },
+            {
+              "line": 43,
+              "declaration": "public RsaPrivateKey(BigInteger modulus, BigInteger exponent, BigInteger privateExponent)"
+            },
+            {
+              "line": 45,
+              "declaration": "if (modulus <= 1 || privateExponent <= 0) throw new ArgumentException(\"Invalid RSA private parameters.\");"
+            },
+            {
+              "line": 49,
+              "declaration": "public static RsaPrivateKey FromPrimes(BigInteger p, BigInteger q, int exponent = 3,"
+            },
+            {
+              "line": 66,
+              "declaration": "public static RsaPrivateKey Generate(int bits = 2048, int exponent = 3,"
+            },
+            {
+              "line": 81,
+              "declaration": "public BigInteger DecryptInt(BigInteger ciphertext)"
+            },
+            {
+              "line": 87,
+              "declaration": "public byte[] DecryptBytesManual(RsaCiphertext ciphertext)"
+            },
+            {
+              "line": 102,
+              "declaration": "public byte[] DecryptBytes(RsaCiphertext ciphertext)"
+            },
+            {
+              "line": 121,
+              "declaration": "private static readonly ConcurrentDictionary<int, RsaPrivateKey> Fixtures = new();"
+            },
+            {
+              "line": 122,
+              "declaration": "private static readonly ConcurrentDictionary<int, RsaPrivateKey> ManualFixtures = new();"
+            },
+            {
+              "line": 123,
+              "declaration": "public static byte[] Message => \"Cryptopals: textbook RSA\"u8.ToArray();"
+            },
+            {
+              "line": 124,
+              "declaration": "public static RsaPrivateKey FixtureKey(int index = 0) => Fixtures.GetOrAdd(index, number =>"
+            },
+            {
+              "line": 134,
+              "declaration": "public static RsaPrivateKey FixtureKeyManual(int index = 0) => ManualFixtures.GetOrAdd(index, number =>"
+            },
+            {
+              "line": 146,
+              "declaration": "public static (BigInteger Integer, byte[] Message) Solve()"
+            },
+            {
+              "line": 151,
+              "declaration": "public static (BigInteger Integer, byte[] Message) SolveManual()"
+            },
+            {
+              "line": 157,
+              "declaration": "public static bool Challenge39()"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/arithmetic.py",
+          "sha256": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "encode_integer",
+              "line": 13
+            },
+            {
+              "symbol": "encode_integer_manual",
+              "line": 20
+            },
+            {
+              "symbol": "decode_integer_manual",
+              "line": 33
+            },
+            {
+              "symbol": "encode_fields",
+              "line": 40
+            },
+            {
+              "symbol": "encode_utf8_manual",
+              "line": 46
+            },
+            {
+              "symbol": "encode_fields_manual",
+              "line": 69
+            },
+            {
+              "symbol": "random_below",
+              "line": 81
+            },
+            {
+              "symbol": "random_below_manual",
+              "line": 93
+            },
+            {
+              "symbol": "modexp",
+              "line": 105
+            },
+            {
+              "symbol": "extended_gcd",
+              "line": 118
+            },
+            {
+              "symbol": "invmod",
+              "line": 129
+            },
+            {
+              "symbol": "integer_root",
+              "line": 138
+            },
+            {
+              "symbol": "is_probable_prime",
+              "line": 156
+            },
+            {
+              "symbol": "generate_prime",
+              "line": 194
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Arithmetic.cs",
+          "sha256": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public static BigInteger Mod(BigInteger value, BigInteger modulus)"
+            },
+            {
+              "line": 14,
+              "declaration": "public static byte[] EncodeInteger(BigInteger value)"
+            },
+            {
+              "line": 20,
+              "declaration": "public static BigInteger DecodeInteger(byte[] data) => new(data, isUnsigned: true, isBigEndian: true);"
+            },
+            {
+              "line": 22,
+              "declaration": "public static byte[] EncodeIntegerManual(BigInteger value)"
+            },
+            {
+              "line": 36,
+              "declaration": "public static BigInteger DecodeIntegerManual(ReadOnlySpan<byte> data)"
+            },
+            {
+              "line": 44,
+              "declaration": "public static byte[] EncodeFields(params BigInteger[] values)"
+            },
+            {
+              "line": 57,
+              "declaration": "public static byte[] EncodeUtf8Manual(string text)"
+            },
+            {
+              "line": 94,
+              "declaration": "public static byte[] EncodeFieldsManual(params BigInteger[] values)"
+            },
+            {
+              "line": 108,
+              "declaration": "public static BigInteger RandomBelow(BigInteger bound, IEntropy entropy)"
+            },
+            {
+              "line": 121,
+              "declaration": "public static BigInteger RandomBelowManual(BigInteger bound, IEntropy entropy)"
+            },
+            {
+              "line": 134,
+              "declaration": "public static BigInteger ModExp(BigInteger value, BigInteger exponent, BigInteger modulus)"
+            },
+            {
+              "line": 149,
+              "declaration": "public static (BigInteger Gcd, BigInteger X, BigInteger Y) ExtendedGcd(BigInteger a, BigInteger b)"
+            },
+            {
+              "line": 163,
+              "declaration": "public static BigInteger InvMod(BigInteger value, BigInteger modulus)"
+            },
+            {
+              "line": 171,
+              "declaration": "public static BigInteger IntegerRoot(BigInteger value, int degree = 3)"
+            },
+            {
+              "line": 186,
+              "declaration": "public static bool IsProbablePrime(BigInteger value, int rounds = Reliability.PrimalityRounds,"
+            },
+            {
+              "line": 218,
+              "declaration": "public static BigInteger GeneratePrime(int bits, int exponent = 3, IEntropy? entropy = null,"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Distinct primes, canonical representatives and exponent coprimality remain mathematical preconditions. Key-generation primality/rejection probabilities require their separate whole-challenge allocation.",
+      "errataDisposition": "No new RSA paper erratum; a prime-product modulus is not assumed prime.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P10",
+      "reviewedSections": "CRYPTO 1985 introduction, exponent-three same-message/three-recipient special case",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/3-540-39799-X_29.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P10.1",
+          "mathematicalSource": "lean/Solution5_40.lean",
+          "theoremNames": [
+            "Cryptopals.RSABroadcast.crt_residues",
+            "Cryptopals.RSABroadcast.crt_bounded",
+            "Cryptopals.RSABroadcast.reconstruct",
+            "Cryptopals.RSABroadcast.message_cube_bounded",
+            "Cryptopals.RSABroadcast.recover_broadcast",
+            "Cryptopals.RSABroadcast.official_reduction_erratum"
+          ]
+        },
+        {
+          "id": "P10.2",
+          "mathematicalSource": "lean/IntegerNewtonRoot.lean",
+          "theoremNames": [
+            "Cryptopals.IntegerNewtonRoot.compute_bounds",
+            "Cryptopals.IntegerNewtonRoot.cube_route_agrees"
+          ]
+        },
+        {
+          "id": "P10.3",
+          "mathematicalSource": "lean/IntegerNewtonBroadcast.lean",
+          "theoremNames": [
+            "Cryptopals.IntegerNewtonBroadcast.recover_broadcast_newton"
+          ]
+        }
+      ],
+      "manualRouteReview": "Both manual CRT routes reduce the assembled sum modulo the modulus product before the actual integer-Newton root. General Newton floor bounds and termination compose with the bounded cube/CRT theorem.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set5/Solution5_40.py",
+          "sha256": "7240b1b4de020404f9573c50feede6b40d07d2da37376cffba96971434d05818",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "Broadcast",
+              "line": 23
+            },
+            {
+              "symbol": "chinese_remainder",
+              "line": 28
+            },
+            {
+              "symbol": "chinese_remainder_manual",
+              "line": 47
+            },
+            {
+              "symbol": "recover_broadcast",
+              "line": 65
+            },
+            {
+              "symbol": "recover_broadcast_manual",
+              "line": 80
+            },
+            {
+              "symbol": "fixture_broadcast",
+              "line": 100
+            },
+            {
+              "symbol": "solve",
+              "line": 110
+            },
+            {
+              "symbol": "fixture_broadcast_manual",
+              "line": 115
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 124
+            },
+            {
+              "symbol": "challenge40",
+              "line": 135
+            },
+            {
+              "symbol": "main",
+              "line": 139
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Solution5_40.cs",
+          "sha256": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 5,
+              "declaration": "public sealed record Broadcast(RsaPublicKey Public, BigInteger Ciphertext);"
+            },
+            {
+              "line": 9,
+              "declaration": "public static byte[] Message => \"Same plaintext, three RSA recipients.\"u8.ToArray();"
+            },
+            {
+              "line": 11,
+              "declaration": "public static BigInteger ChineseRemainder(IReadOnlyList<BigInteger> residues, IReadOnlyList<BigInteger> moduli)"
+            },
+            {
+              "line": 34,
+              "declaration": "public static BigInteger ChineseRemainderManual("
+            },
+            {
+              "line": 59,
+              "declaration": "public static BigInteger RecoverBroadcast(IReadOnlyList<Broadcast> records)"
+            },
+            {
+              "line": 62,
+              "declaration": "throw new ArgumentException(\"This attack needs three e=3 public ciphertexts.\");"
+            },
+            {
+              "line": 71,
+              "declaration": "public static BigInteger RecoverBroadcastManual(IReadOnlyList<Broadcast> records)"
+            },
+            {
+              "line": 74,
+              "declaration": "throw new ArgumentException(\"This attack needs three e=3 public ciphertexts.\");"
+            },
+            {
+              "line": 80,
+              "declaration": "throw new ArgumentException(\"This attack needs three e=3 public ciphertexts.\");"
+            },
+            {
+              "line": 94,
+              "declaration": "public static Broadcast[] FixtureBroadcast(byte[]? message = null)"
+            },
+            {
+              "line": 103,
+              "declaration": "public static byte[] Solve()"
+            },
+            {
+              "line": 110,
+              "declaration": "public static Broadcast[] FixtureBroadcastManual(byte[]? message = null)"
+            },
+            {
+              "line": 121,
+              "declaration": "public static byte[] SolveManual()"
+            },
+            {
+              "line": 134,
+              "declaration": "public static bool Challenge40() => Solve().SequenceEqual(Message)"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set5/arithmetic.py",
+          "sha256": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "encode_integer",
+              "line": 13
+            },
+            {
+              "symbol": "encode_integer_manual",
+              "line": 20
+            },
+            {
+              "symbol": "decode_integer_manual",
+              "line": 33
+            },
+            {
+              "symbol": "encode_fields",
+              "line": 40
+            },
+            {
+              "symbol": "encode_utf8_manual",
+              "line": 46
+            },
+            {
+              "symbol": "encode_fields_manual",
+              "line": 69
+            },
+            {
+              "symbol": "random_below",
+              "line": 81
+            },
+            {
+              "symbol": "random_below_manual",
+              "line": 93
+            },
+            {
+              "symbol": "modexp",
+              "line": 105
+            },
+            {
+              "symbol": "extended_gcd",
+              "line": 118
+            },
+            {
+              "symbol": "invmod",
+              "line": 129
+            },
+            {
+              "symbol": "integer_root",
+              "line": 138
+            },
+            {
+              "symbol": "is_probable_prime",
+              "line": 156
+            },
+            {
+              "symbol": "generate_prime",
+              "line": 194
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set5/Arithmetic.cs",
+          "sha256": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public static BigInteger Mod(BigInteger value, BigInteger modulus)"
+            },
+            {
+              "line": 14,
+              "declaration": "public static byte[] EncodeInteger(BigInteger value)"
+            },
+            {
+              "line": 20,
+              "declaration": "public static BigInteger DecodeInteger(byte[] data) => new(data, isUnsigned: true, isBigEndian: true);"
+            },
+            {
+              "line": 22,
+              "declaration": "public static byte[] EncodeIntegerManual(BigInteger value)"
+            },
+            {
+              "line": 36,
+              "declaration": "public static BigInteger DecodeIntegerManual(ReadOnlySpan<byte> data)"
+            },
+            {
+              "line": 44,
+              "declaration": "public static byte[] EncodeFields(params BigInteger[] values)"
+            },
+            {
+              "line": 57,
+              "declaration": "public static byte[] EncodeUtf8Manual(string text)"
+            },
+            {
+              "line": 94,
+              "declaration": "public static byte[] EncodeFieldsManual(params BigInteger[] values)"
+            },
+            {
+              "line": 108,
+              "declaration": "public static BigInteger RandomBelow(BigInteger bound, IEntropy entropy)"
+            },
+            {
+              "line": 121,
+              "declaration": "public static BigInteger RandomBelowManual(BigInteger bound, IEntropy entropy)"
+            },
+            {
+              "line": 134,
+              "declaration": "public static BigInteger ModExp(BigInteger value, BigInteger exponent, BigInteger modulus)"
+            },
+            {
+              "line": 149,
+              "declaration": "public static (BigInteger Gcd, BigInteger X, BigInteger Y) ExtendedGcd(BigInteger a, BigInteger b)"
+            },
+            {
+              "line": 163,
+              "declaration": "public static BigInteger InvMod(BigInteger value, BigInteger modulus)"
+            },
+            {
+              "line": 171,
+              "declaration": "public static BigInteger IntegerRoot(BigInteger value, int degree = 3)"
+            },
+            {
+              "line": 186,
+              "declaration": "public static bool IsProbablePrime(BigInteger value, int rounds = Reliability.PrimalityRounds,"
+            },
+            {
+              "line": 218,
+              "declaration": "public static BigInteger GeneratePrime(int bits, int exponent = 3, IEntropy? entropy = null,"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Pairwise coprimality and the message bound give deterministic exact recovery. Related-message polynomials, Coppersmith and an optimal Newton iteration rate are not claimed.",
+      "errataDisposition": "Challenge 40 unreduced-CRT instruction is disproved by the retained counterexample.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P11",
+      "reviewedSections": "Hal Finney firsthand report, 28 August 2006; trailing-garbage/DigestInfo cube geometry",
+      "verifiedPrimarySources": [
+        "https://mailarchive.ietf.org/arch/msg/openpgp/5rnE9ZRN1AokBVj3VqblGlP63QE/"
+      ],
+      "resultBundles": [
+        {
+          "id": "P11.1",
+          "mathematicalSource": "lean/Solution6_42.lean",
+          "theoremNames": [
+            "Cryptopals.SignatureForgery.strict_rejects_garbage",
+            "Cryptopals.SignatureForgery.ceiling_cube_above",
+            "Cryptopals.SignatureForgery.cube_forgery_window"
+          ]
+        },
+        {
+          "id": "P11.2",
+          "mathematicalSource": "lean/SignatureForgeryConcrete.lean",
+          "theoremNames": [
+            "Cryptopals.SignatureForgery.hi_mom_sha1",
+            "Cryptopals.SignatureForgery.header_from_sha1",
+            "Cryptopals.SignatureForgery.strict_from_sha1",
+            "Cryptopals.SignatureForgery.candidate_geometry",
+            "Cryptopals.SignatureForgery.concrete_prefix_accepted",
+            "Cryptopals.SignatureForgery.concrete_strict_rejected"
+          ]
+        },
+        {
+          "id": "P11.3",
+          "mathematicalSource": "lean/IntegerNewtonRoot.lean",
+          "theoremNames": [
+            "Cryptopals.IntegerNewtonRoot.ceiling_bounds",
+            "Cryptopals.IntegerNewtonRoot.ceiling_le_iff",
+            "Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds"
+          ]
+        },
+        {
+          "id": "P11.4",
+          "mathematicalSource": "lean/SignatureCubeConstruction.lean",
+          "theoremNames": [
+            "Cryptopals.SignatureCubeConstruction.computed_candidate",
+            "Cryptopals.SignatureCubeConstruction.computed_candidate_in_range",
+            "Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted",
+            "Cryptopals.SignatureCubeConstruction.constructed_strict_rejected"
+          ]
+        }
+      ],
+      "manualRouteReview": "Manual encoding fixes block width, DigestInfo and actual message digest. The computed Newton ceiling is linked to its certified integer candidate and general cube window, then lax prefix acceptance and strict full-block rejection.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set6/Solution6_42.py",
+          "sha256": "f71e4e92272b6381f5c49ec1b5544642a418d6a4ecbcae43a82dabdbee135c84",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "encoded_message",
+              "line": 15
+            },
+            {
+              "symbol": "encoded_message_manual",
+              "line": 23
+            },
+            {
+              "symbol": "sign",
+              "line": 37
+            },
+            {
+              "symbol": "sign_manual",
+              "line": 43
+            },
+            {
+              "symbol": "strict_verify",
+              "line": 49
+            },
+            {
+              "symbol": "vulnerable_verify",
+              "line": 61
+            },
+            {
+              "symbol": "strict_verify_manual",
+              "line": 78
+            },
+            {
+              "symbol": "vulnerable_verify_manual",
+              "line": 92
+            },
+            {
+              "symbol": "forge",
+              "line": 120
+            },
+            {
+              "symbol": "forge_manual",
+              "line": 136
+            },
+            {
+              "symbol": "solve",
+              "line": 157
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 162
+            },
+            {
+              "symbol": "challenge42",
+              "line": 166
+            },
+            {
+              "symbol": "main",
+              "line": 179
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Solution6_42.cs",
+          "sha256": "91666a270f2dfc7d73da40fb4faa6d0d4ef0d7ea8b5a208485893dc725ead36e",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 9,
+              "declaration": "public static byte[] Message => \"hi mom\"u8.ToArray();"
+            },
+            {
+              "line": 10,
+              "declaration": "public static byte[] Sha1DigestInfo => Convert.FromHexString(\"3021300906052b0e03021a05000414\");"
+            },
+            {
+              "line": 11,
+              "declaration": "public static byte[] EncodedMessage(byte[] message, int width)"
+            },
+            {
+              "line": 18,
+              "declaration": "public static byte[] EncodedMessageManual(byte[] message, int width)"
+            },
+            {
+              "line": 32,
+              "declaration": "public static BigInteger SignManual(byte[] message, RsaKeyPair key) =>"
+            },
+            {
+              "line": 34,
+              "declaration": "public static BigInteger Sign(byte[] message, RsaKeyPair key) => key.PrivateTransform(Arithmetic.DecodeInteger(EncodedMessage(message, key.Width)));"
+            },
+            {
+              "line": 35,
+              "declaration": "public static bool StrictVerify(byte[] message, BigInteger signature, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 42,
+              "declaration": "public static bool VulnerableVerify(byte[] message, BigInteger signature, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 53,
+              "declaration": "public static bool StrictVerifyManual(byte[] message, BigInteger signature, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 62,
+              "declaration": "public static bool VulnerableVerifyManual(byte[] message, BigInteger signature, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 83,
+              "declaration": "public static BigInteger Forge(byte[] message, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 95,
+              "declaration": "public static BigInteger ForgeManual(byte[] message, RsaPublicKey publicKey)"
+            },
+            {
+              "line": 116,
+              "declaration": "public static BigInteger SolveManual() => ForgeManual(Message, RsaEncoding.FixtureKeyManual(1024).Public);"
+            },
+            {
+              "line": 117,
+              "declaration": "public static BigInteger Solve() => Forge(Message, RsaEncoding.FixtureKey(1024).Public);"
+            },
+            {
+              "line": 118,
+              "declaration": "public static bool Challenge42()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "The general interval theorem and concrete published message have distinct domains. Claims concern the displayed verifier predicates, not every ASN.1 parser.",
+      "errataDisposition": "This is a firsthand rump-session report, not a peer-reviewed standalone paper; no new erratum is asserted.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P12",
+      "reviewedSections": "PKC 2003 section 3.3, replacing g by 0 or 1; g=p+1 is the challenge representative of 1 modulo p",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/3-540-36288-6_23.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P12.1",
+          "mathematicalSource": "lean/Solution6_45.lean",
+          "theoremNames": [
+            "Cryptopals.DSAParameterTampering.zero_generator_verifier",
+            "Cryptopals.DSAParameterTampering.magic_signature_equation",
+            "Cryptopals.DSAParameterTampering.magic_verification_exponent",
+            "Cryptopals.DSAParameterTampering.zero_exponent_exception",
+            "Cryptopals.DSAParameterTampering.zero_rejected",
+            "Cryptopals.DSAParameterTampering.one_rejected",
+            "Cryptopals.DSAParameterTampering.p_plus_one_rejected"
+          ]
+        },
+        {
+          "id": "P12.2",
+          "mathematicalSource": "lean/DSAConcrete45.lean",
+          "theoremNames": [
+            "Cryptopals.DSAParameterTampering.zero_hello_accepted",
+            "Cryptopals.DSAParameterTampering.zero_goodbye_accepted",
+            "Cryptopals.DSAParameterTampering.zero_not_universal",
+            "Cryptopals.DSAParameterTampering.magic_any_hash"
+          ]
+        }
+      ],
+      "manualRouteReview": "The zero-generator verifier requires a positive first exponent; concrete Hello/Goodbye hashes and inverses are certified. The magic r/s construction carries both inverse congruences and range conditions. Invalid generators are explicitly rejected.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set6/Solution6_45.py",
+          "sha256": "a04ae51a95436e5d376c86d54e8261453a8fc76f6fb0ea18723310e8f874a94d",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "magic_signature",
+              "line": 21
+            },
+            {
+              "symbol": "solve",
+              "line": 28
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 43
+            },
+            {
+              "symbol": "challenge45",
+              "line": 58
+            },
+            {
+              "symbol": "main",
+              "line": 62
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Solution6_45.cs",
+          "sha256": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public static byte[] Hello => \"Hello, world\"u8.ToArray();"
+            },
+            {
+              "line": 9,
+              "declaration": "public static byte[] Goodbye => \"Goodbye, world\"u8.ToArray();"
+            },
+            {
+              "line": 10,
+              "declaration": "public static BigInteger Private => RsaEncoding.HexInteger(\"499e6554da7afd18096df79f123e6bd17328fb15\");"
+            },
+            {
+              "line": 11,
+              "declaration": "public static DsaSignature MagicSignature(BigInteger publicKey, DsaParameters parameters, BigInteger z)"
+            },
+            {
+              "line": 17,
+              "declaration": "public static bool[] Solve()"
+            },
+            {
+              "line": 27,
+              "declaration": "public static bool[] SolveManual()"
+            },
+            {
+              "line": 39,
+              "declaration": "public static bool Challenge45() => Solve().SequenceEqual(SolveManual()) && SolveManual().All(value => value);"
+            }
+          ]
+        },
+        {
+          "path": "Python/Set6/dsa.py",
+          "sha256": "99e219d1c6fea01d37119100a5adde81c522b18b59d86e74f75d827aa62f4bdd",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "DsaParameters",
+              "line": 23
+            },
+            {
+              "symbol": "DsaSignature",
+              "line": 36
+            },
+            {
+              "symbol": "challenge_vectors",
+              "line": 42
+            },
+            {
+              "symbol": "standard_parameters",
+              "line": 47
+            },
+            {
+              "symbol": "hash_integer",
+              "line": 56
+            },
+            {
+              "symbol": "public_key",
+              "line": 60
+            },
+            {
+              "symbol": "sign",
+              "line": 66
+            },
+            {
+              "symbol": "verify",
+              "line": 97
+            },
+            {
+              "symbol": "recover_private_from_nonce",
+              "line": 132
+            },
+            {
+              "symbol": "hash_integer_manual",
+              "line": 138
+            },
+            {
+              "symbol": "sign_manual",
+              "line": 142
+            },
+            {
+              "symbol": "verify_manual",
+              "line": 170
+            },
+            {
+              "symbol": "hex_integer_manual",
+              "line": 196
+            },
+            {
+              "symbol": "standard_parameters_manual",
+              "line": 203
+            },
+            {
+              "symbol": "validate",
+              "line": 28
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Dsa.cs",
+          "sha256": "290625d54176e462bef552cdbe6b7f7e73fb62d82c8a74fc8bd685faed408e27",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public sealed record DsaParameters(BigInteger P, BigInteger Q, BigInteger G)"
+            },
+            {
+              "line": 10,
+              "declaration": "public void Validate()"
+            },
+            {
+              "line": 16,
+              "declaration": "public sealed record DsaSignature(BigInteger R, BigInteger S);"
+            },
+            {
+              "line": 20,
+              "declaration": "private static readonly Lazy<JsonElement> Data = new(() =>"
+            },
+            {
+              "line": 26,
+              "declaration": "public static DsaParameters Standard => new(RsaEncoding.HexInteger(Vectors.GetProperty(\"p_hex\").GetString()!),"
+            },
+            {
+              "line": 28,
+              "declaration": "public static BigInteger HashInteger(byte[] message) => Arithmetic.DecodeInteger(SHA1.HashData(message));"
+            },
+            {
+              "line": 29,
+              "declaration": "public static BigInteger PublicKey(DsaParameters parameters, BigInteger privateKey)"
+            },
+            {
+              "line": 31,
+              "declaration": "if (privateKey <= 0 || privateKey >= parameters.Q) throw new ArgumentException(\"DSA private key must be in 1..q-1.\");"
+            },
+            {
+              "line": 34,
+              "declaration": "public static DsaSignature Sign(byte[] message, DsaParameters parameters, BigInteger privateKey,"
+            },
+            {
+              "line": 38,
+              "declaration": "if (privateKey <= 0 || privateKey >= parameters.Q) throw new ArgumentException(\"Invalid DSA private key.\");"
+            },
+            {
+              "line": 51,
+              "declaration": "public static bool Verify(byte[] message, DsaSignature signature, DsaParameters parameters, BigInteger publicKey, bool strict = true)"
+            },
+            {
+              "line": 68,
+              "declaration": "public static DsaParameters StandardManual => new("
+            },
+            {
+              "line": 72,
+              "declaration": "public static BigInteger HashIntegerManual(byte[] message) =>"
+            },
+            {
+              "line": 74,
+              "declaration": "public static DsaSignature SignManual(byte[] message, DsaParameters parameters, BigInteger privateKey,"
+            },
+            {
+              "line": 78,
+              "declaration": "if (privateKey <= 0 || privateKey >= parameters.Q) throw new ArgumentException(\"Invalid DSA private key.\");"
+            },
+            {
+              "line": 92,
+              "declaration": "public static bool VerifyManual(byte[] message, DsaSignature signature, DsaParameters parameters, BigInteger publicKey, bool strict = true)"
+            },
+            {
+              "line": 111,
+              "declaration": "public static BigInteger RecoverPrivateFromNonce(BigInteger hash, DsaSignature signature, BigInteger nonce, BigInteger q) =>"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "The displayed g=0 universal-acceptance wording omits the 0^0 exception, and strict DSA validation rejects r=0 anyway. Magic signatures retain unit/nonzero conditions. Other known-discrete-log replacements and unrelated curve-certification analysis are outside the two challenge cases.",
+      "errataDisposition": "The already-proved challenge 45 zero-exponent correction also qualifies the unqualified g=0 sentence in paper section 3.3; it is not inferred from OCR.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P13",
+      "reviewedSections": "CRYPTO 1998 section 3.1 Steps 1, 2a/2b/2c, 3 and 4; section 3.2 heuristic performance qualification",
+      "verifiedPrimarySources": [
+        "https://yurichev.org/Bleich1/bleichenbacher98.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P13.1",
+          "mathematicalSource": "lean/PaddingIntervals.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingIntervals.ceiling_division",
+            "Cryptopals.PaddingIntervals.refinement_exact",
+            "Cryptopals.PaddingIntervals.quotient_bounds",
+            "Cryptopals.PaddingIntervals.bounded_multiplier_search"
+          ]
+        },
+        {
+          "id": "P13.2",
+          "mathematicalSource": "lean/PaddingOracleHostRefine.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleHostRefine.rawRefine_exact"
+          ]
+        },
+        {
+          "id": "P13.3",
+          "mathematicalSource": "lean/PaddingOracleHostMerge.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleHostMerge.refine_exact",
+            "Cryptopals.PaddingOracleHostMerge.refine_represents"
+          ]
+        },
+        {
+          "id": "P13.4",
+          "mathematicalSource": "lean/PaddingOracleSourceTrace.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleSourceTrace.source_execution_recovers",
+            "Cryptopals.PaddingOracleSourceTrace.trace_query_accounting",
+            "Cryptopals.PaddingOracleSourceTrace.completed_trace_recovers"
+          ]
+        },
+        {
+          "id": "P13.5",
+          "mathematicalSource": "lean/PaddingOracleRsa47.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleRsa47.fixture_attack_completes"
+          ]
+        },
+        {
+          "id": "P13.6",
+          "mathematicalSource": "lean/PaddingOracleRsa48.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleRsa48.fixture_attack_completes_certified",
+            "Cryptopals.PaddingOracleRsa48.fixture_unblinds"
+          ]
+        },
+        {
+          "id": "P13.7",
+          "mathematicalSource": "lean/Solution6_47.lean",
+          "theoremNames": [
+            "Cryptopals.SimplePaddingOracle.conforming_initial_interval"
+          ]
+        },
+        {
+          "id": "P13.8",
+          "mathematicalSource": "lean/Solution6_48.lean",
+          "theoremNames": [
+            "Cryptopals.CompletePaddingOracle.remove_initial_blinding",
+            "Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate"
+          ]
+        },
+        {
+          "id": "P13.9",
+          "mathematicalSource": "lean/PaddingOracleHistory.lean",
+          "theoremNames": [
+            "Cryptopals.PaddingOracleHistory.initial_represents",
+            "Cryptopals.PaddingOracleHistory.advance_represents",
+            "Cryptopals.PaddingOracleHistory.singleton_representation_recovers"
+          ]
+        }
+      ],
+      "manualRouteReview": "Both routes explicitly blind with a unit, scan the first/multiple/single interval phases, use inclusive quotient and interval endpoints, preserve disjoint unions and unblind the singleton. Generic source traces check rejected bands, first-success stopping, empty 2c windows, quotient increments and exact query totals. Concrete 47/48 traces include actual RSA and initial/final blinding.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set6/bleichenbacher.py",
+          "sha256": "3d944f1c684f2aa95db9f95b644b873956de4b59536ad5090a833b15e1a7df30",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "Pkcs1PrefixOracle",
+              "line": 14
+            },
+            {
+              "symbol": "BleichenbacherResult",
+              "line": 37
+            },
+            {
+              "symbol": "SearchBand",
+              "line": 46
+            },
+            {
+              "symbol": "RefinementStep",
+              "line": 55
+            },
+            {
+              "symbol": "BleichenbacherTrace",
+              "line": 63
+            },
+            {
+              "symbol": "merge_intervals",
+              "line": 72
+            },
+            {
+              "symbol": "merge_intervals_manual",
+              "line": 89
+            },
+            {
+              "symbol": "_search",
+              "line": 108
+            },
+            {
+              "symbol": "_refine",
+              "line": 127
+            },
+            {
+              "symbol": "recover_plaintext",
+              "line": 145
+            },
+            {
+              "symbol": "recover_plaintext_manual",
+              "line": 252
+            },
+            {
+              "symbol": "__init__",
+              "line": 17
+            },
+            {
+              "symbol": "is_conforming",
+              "line": 23
+            },
+            {
+              "symbol": "ask",
+              "line": 175
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Bleichenbacher.cs",
+          "sha256": "52f51e0b383bcdbea4b9d6bcef15bc8c75a2374dced4e523140d75ae52282f97",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 6,
+              "declaration": "public sealed class Pkcs1PrefixOracle(RsaKeyPair key, bool manual = false)"
+            },
+            {
+              "line": 10,
+              "declaration": "public bool IsConforming(BigInteger ciphertext)"
+            },
+            {
+              "line": 20,
+              "declaration": "public sealed record Interval(BigInteger Lower, BigInteger Upper);"
+            },
+            {
+              "line": 21,
+              "declaration": "public sealed record BleichenbacherResult(BigInteger Plaintext, int Queries, int Rounds, int MaximumIntervals, BigInteger BlindingFactor);"
+            },
+            {
+              "line": 26,
+              "declaration": "public static Interval[] MergeIntervals(IEnumerable<Interval> intervals)"
+            },
+            {
+              "line": 38,
+              "declaration": "public static Interval[] MergeIntervalsManual(IEnumerable<Interval> intervals)"
+            },
+            {
+              "line": 59,
+              "declaration": "public static Interval[] Refine(Interval[] intervals, BigInteger multiplier, BigInteger modulus, BigInteger b, bool manual = false)"
+            },
+            {
+              "line": 75,
+              "declaration": "private static BigInteger Search(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> oracle,"
+            },
+            {
+              "line": 85,
+              "declaration": "public static BleichenbacherResult RecoverPlaintext(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> isConforming,"
+            },
+            {
+              "line": 171,
+              "declaration": "public static BleichenbacherResult RecoverPlaintextManual("
+            }
+          ]
+        },
+        {
+          "path": "Python/Set6/Solution6_47.py",
+          "sha256": "cd5eb5fc35524a87e5236b520ee685edff94f5060a1289bc68bdee8e53ccd309",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "solve",
+              "line": 24
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 39
+            },
+            {
+              "symbol": "challenge47",
+              "line": 54
+            },
+            {
+              "symbol": "main",
+              "line": 59
+            }
+          ]
+        },
+        {
+          "path": "Python/Set6/Solution6_48.py",
+          "sha256": "40232a3271ee7194ddffb96462e4c0ecafc7366805a43e9c11e90cbc9ea39d0c",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "solve",
+              "line": 24
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 48
+            },
+            {
+              "symbol": "challenge48",
+              "line": 68
+            },
+            {
+              "symbol": "main",
+              "line": 79
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Solution6_47.cs",
+          "sha256": "6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 7,
+              "declaration": "public static byte[] Message => \"kick it, CC\"u8.ToArray();"
+            },
+            {
+              "line": 8,
+              "declaration": "private static readonly Lazy<(byte[] Message, int Queries, int MaximumIntervals)> Fixture = new(RecoverFixture);"
+            },
+            {
+              "line": 9,
+              "declaration": "public static (byte[] Message, int Queries, int MaximumIntervals) Solve()"
+            },
+            {
+              "line": 14,
+              "declaration": "private static (byte[] Message, int Queries, int MaximumIntervals) RecoverFixture()"
+            },
+            {
+              "line": 23,
+              "declaration": "private static readonly Lazy<(byte[] Message, int Queries, int MaximumIntervals)> ManualFixture = new(RecoverFixtureManual);"
+            },
+            {
+              "line": 24,
+              "declaration": "public static (byte[] Message, int Queries, int MaximumIntervals) SolveManual()"
+            },
+            {
+              "line": 29,
+              "declaration": "private static (byte[] Message, int Queries, int MaximumIntervals) RecoverFixtureManual()"
+            },
+            {
+              "line": 41,
+              "declaration": "public static bool Challenge47()"
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set6/Solution6_48.cs",
+          "sha256": "27cd998af1ee251e0e6546498261026922a71b17a1d2827e82e6523aae06a63a",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public static byte[] Message => \"Complete interval recovery keeps every surviving range.\"u8.ToArray();"
+            },
+            {
+              "line": 9,
+              "declaration": "private static readonly Lazy<(byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor)> Fixture = new(RecoverFixture);"
+            },
+            {
+              "line": 10,
+              "declaration": "public static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) Solve()"
+            },
+            {
+              "line": 15,
+              "declaration": "private static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) RecoverFixture()"
+            },
+            {
+              "line": 26,
+              "declaration": "private static readonly Lazy<(byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor)> ManualFixture = new(RecoverFixtureManual);"
+            },
+            {
+              "line": 27,
+              "declaration": "public static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) SolveManual()"
+            },
+            {
+              "line": 32,
+              "declaration": "private static (byte[] Message, int Queries, int MaximumIntervals, BigInteger BlindingFactor) RecoverFixtureManual()"
+            },
+            {
+              "line": 45,
+              "declaration": "public static bool Challenge48()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "General finite-execution soundness retains its execution premise. The 81474/124074-query completions are fixture-specific, under the prefix-only 00 02 oracle; there is no general 2000000-query completion theorem. The paper explicitly labels its query analysis heuristic. Any broader parent reliability claim must name and budget its search law, not infer it from those estimates.",
+      "errataDisposition": "No paper erratum is asserted for using a weaker prefix oracle. Blinding requires an invertible multiplier, as already documented for challenge 41.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P14",
+      "reviewedSections": "JCSS 2000 section 1.1 chaining definition and fixed-length domain; challenge-specific variable-IV/length consequences",
+      "verifiedPrimarySources": [
+        "https://cseweb.ucsd.edu/~mihir/papers/cbc.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P14.1",
+          "mathematicalSource": "lean/Solution7_49.lean",
+          "theoremNames": [
+            "Cryptopals.CBCMACForgery.foldMac_append",
+            "Cryptopals.CBCMACForgery.length_extension_reuses_tag"
+          ]
+        },
+        {
+          "id": "P14.2",
+          "mathematicalSource": "lean/CBCMACFull.lean",
+          "theoremNames": [
+            "Cryptopals.CBCMACForgery.variable_iv_full_forgery",
+            "Cryptopals.CBCMACForgery.fixed_zero_iv_forgery",
+            "Cryptopals.CBCMACForgery.chosen_prefix_collision"
+          ]
+        },
+        {
+          "id": "P14.3",
+          "mathematicalSource": "lean/CBCMACConcrete50.lean",
+          "theoremNames": [
+            "Cryptopals.CBCMACJavaScript.original_source_bytes",
+            "Cryptopals.CBCMACJavaScript.official_tag",
+            "Cryptopals.CBCMACJavaScript.chosen_prefix_tag",
+            "Cryptopals.CBCMACJavaScript.bridge_bytes",
+            "Cryptopals.CBCMACJavaScript.forged_tag"
+          ]
+        }
+      ],
+      "manualRouteReview": "Actual-AES fold/append and CBC invertibility yield IV compensation, fixed-IV splice and chosen-state bridge. Concrete JavaScript source bytes, bridge and tags are separately certified. Manual parser/browser interpretation is retained in its native handoff.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set7/Solution7_49.py",
+          "sha256": "261de75d3d20b1aec255b2bdfd037188af3f65586cab34bbbe9cd3d87b39d2b0",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "PacketV1",
+              "line": 17
+            },
+            {
+              "symbol": "PacketV2",
+              "line": 24
+            },
+            {
+              "symbol": "_transaction_chars_manual",
+              "line": 29
+            },
+            {
+              "symbol": "_decimal",
+              "line": 38
+            },
+            {
+              "symbol": "_literal",
+              "line": 48
+            },
+            {
+              "symbol": "_parse_single_manual",
+              "line": 56
+            },
+            {
+              "symbol": "_parse_batch_manual",
+              "line": 63
+            },
+            {
+              "symbol": "BankServer",
+              "line": 82
+            },
+            {
+              "symbol": "BankClient",
+              "line": 130
+            },
+            {
+              "symbol": "CbcMacAttacker",
+              "line": 153
+            },
+            {
+              "symbol": "ForgeryResult",
+              "line": 187
+            },
+            {
+              "symbol": "_solve",
+              "line": 194
+            },
+            {
+              "symbol": "solve",
+              "line": 222
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 226
+            },
+            {
+              "symbol": "challenge49",
+              "line": 230
+            },
+            {
+              "symbol": "main",
+              "line": 242
+            },
+            {
+              "symbol": "__init__",
+              "line": 85
+            },
+            {
+              "symbol": "_tag",
+              "line": 90
+            },
+            {
+              "symbol": "execute_v1",
+              "line": 94
+            },
+            {
+              "symbol": "execute_v2",
+              "line": 110
+            },
+            {
+              "symbol": "__init__",
+              "line": 133
+            },
+            {
+              "symbol": "transfer",
+              "line": 136
+            },
+            {
+              "symbol": "batch",
+              "line": 142
+            },
+            {
+              "symbol": "replace_first_block",
+              "line": 155
+            },
+            {
+              "symbol": "replace_first_block_manual",
+              "line": 163
+            },
+            {
+              "symbol": "length_extend_manual",
+              "line": 171
+            },
+            {
+              "symbol": "length_extend",
+              "line": 179
+            }
+          ]
+        },
+        {
+          "path": "Python/Set7/Solution7_50.py",
+          "sha256": "9d1161c6335650a9727f8d989ac021540511e248cd94c8c9497672e40d2eb8b3",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "Collision",
+              "line": 17
+            },
+            {
+              "symbol": "javascript_mac",
+              "line": 24
+            },
+            {
+              "symbol": "javascript_mac_manual",
+              "line": 28
+            },
+            {
+              "symbol": "_bridge_is_single_line",
+              "line": 32
+            },
+            {
+              "symbol": "_forge",
+              "line": 37
+            },
+            {
+              "symbol": "forge",
+              "line": 63
+            },
+            {
+              "symbol": "forge_manual",
+              "line": 67
+            },
+            {
+              "symbol": "challenge50",
+              "line": 71
+            },
+            {
+              "symbol": "main",
+              "line": 82
+            }
+          ]
+        },
+        {
+          "path": "Python/Set7/cbc_mac.py",
+          "sha256": "a46e7a45e12e61f797693a1a1152894498a55ac575912e7ed6c9c36bccd1daf0",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "cbc_mac",
+              "line": 9
+            },
+            {
+              "symbol": "cbc_mac_manual",
+              "line": 15
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set7/Solution7_49.cs",
+          "sha256": "983d78d2070958f7b18001ae3edc2d0c5e1b7e12707fc1111fdbc82752c3d25b",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 8,
+              "declaration": "public sealed record PacketV1(byte[] Message, byte[] Iv, byte[] Tag);"
+            },
+            {
+              "line": 9,
+              "declaration": "public sealed record PacketV2(byte[] Message, byte[] Tag);"
+            },
+            {
+              "line": 10,
+              "declaration": "public sealed record Transfer(int Source, int Destination, int Amount);"
+            },
+            {
+              "line": 11,
+              "declaration": "public sealed record ForgeryResult(bool VariableIvAccepted, bool LengthExtensionAccepted,"
+            },
+            {
+              "line": 17,
+              "declaration": "private static readonly Regex Single = new(@\"from=(\\d+)&to=(\\d+)&amount=(\\d+)\", RegexOptions.CultureInvariant);"
+            },
+            {
+              "line": 18,
+              "declaration": "private static readonly Regex Owner = new(@\"from=(\\d+)&tx_list=\", RegexOptions.CultureInvariant);"
+            },
+            {
+              "line": 19,
+              "declaration": "private static readonly Regex Item = new(@\"(\\d+):(\\d+)\", RegexOptions.CultureInvariant);"
+            },
+            {
+              "line": 24,
+              "declaration": "public BankServer(byte[]? key = null, bool manual = false)"
+            },
+            {
+              "line": 29,
+              "declaration": "private byte[] Tag(byte[] message, byte[] iv) =>"
+            },
+            {
+              "line": 32,
+              "declaration": "public bool Execute(PacketV1 packet)"
+            },
+            {
+              "line": 47,
+              "declaration": "public bool Execute(PacketV2 packet)"
+            },
+            {
+              "line": 70,
+              "declaration": "private static int Expect(ReadOnlySpan<byte> data, int offset, ReadOnlySpan<byte> literal)"
+            },
+            {
+              "line": 81,
+              "declaration": "private static int Decimal(ReadOnlySpan<byte> data, ref int offset)"
+            },
+            {
+              "line": 96,
+              "declaration": "private static Transfer ParseSingleManual(ReadOnlySpan<byte> message)"
+            },
+            {
+              "line": 107,
+              "declaration": "private static (int Source, List<(int Destination, int Amount)> Transfers) ParseBatchManual("
+            },
+            {
+              "line": 134,
+              "declaration": "private static int Parse(Match match, int group) =>"
+            },
+            {
+              "line": 139,
+              "declaration": "public sealed class BankClient(int account, byte[]? key = null, bool manual = false)"
+            },
+            {
+              "line": 141,
+              "declaration": "private readonly byte[] _key = key is null ? Solution7_49.Key.ToArray() : (byte[])key.Clone();"
+            },
+            {
+              "line": 143,
+              "declaration": "public PacketV1 Transfer(int destination, int amount, byte[] iv)"
+            },
+            {
+              "line": 151,
+              "declaration": "private static bool ValidTransactionChars(string transactions)"
+            },
+            {
+              "line": 159,
+              "declaration": "public PacketV2 Batch(string transactions)"
+            },
+            {
+              "line": 174,
+              "declaration": "public static PacketV1 ReplaceFirstBlock(PacketV1 packet, byte[] replacement)"
+            },
+            {
+              "line": 183,
+              "declaration": "public static PacketV1 ReplaceFirstBlockManual(PacketV1 packet, byte[] replacement)"
+            },
+            {
+              "line": 193,
+              "declaration": "public static PacketV2 LengthExtendManual(PacketV2 victim, PacketV2 controlled)"
+            },
+            {
+              "line": 201,
+              "declaration": "public static PacketV2 LengthExtend(PacketV2 victim, PacketV2 controlled)"
+            },
+            {
+              "line": 210,
+              "declaration": "public static readonly byte[] Key = \"YELLOW SUBMARINE\"u8.ToArray();"
+            },
+            {
+              "line": 215,
+              "declaration": "private static readonly Lazy<ForgeryResult> Cached = new(Compute);"
+            },
+            {
+              "line": 216,
+              "declaration": "public static ForgeryResult Solve() => Cached.Value;"
+            },
+            {
+              "line": 218,
+              "declaration": "private static readonly Lazy<ForgeryResult> CachedManual = new(() => Compute(manual: true));"
+            },
+            {
+              "line": 219,
+              "declaration": "public static ForgeryResult SolveManual() => CachedManual.Value;"
+            },
+            {
+              "line": 221,
+              "declaration": "private static ForgeryResult Compute() => Compute(manual: false);"
+            },
+            {
+              "line": 222,
+              "declaration": "private static ForgeryResult Compute(bool manual)"
+            },
+            {
+              "line": 242,
+              "declaration": "public static bool Challenge49()"
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set7/Solution7_50.cs",
+          "sha256": "1edae33ca976e4328f927702fb34a89a111c25ba6286b10cb3fd75bb1c7fa34e",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 6,
+              "declaration": "public sealed record JavaScriptCollision(byte[] Original, byte[] Forged, byte[] Tag, byte[] Bridge);"
+            },
+            {
+              "line": 10,
+              "declaration": "public static readonly byte[] Original = \"alert('MZA who was that?');\\n\"u8.ToArray();"
+            },
+            {
+              "line": 11,
+              "declaration": "public static readonly byte[] ExpectedTag = Convert.FromHexString(\"296b8d7cb78a243dda4d0a61d33bbdd1\");"
+            },
+            {
+              "line": 12,
+              "declaration": "public static readonly byte[] Payload = \"alert('Ayo, the Wu is back!');\"u8.ToArray();"
+            },
+            {
+              "line": 13,
+              "declaration": "private static readonly Lazy<JavaScriptCollision> Cached = new(Compute);"
+            },
+            {
+              "line": 15,
+              "declaration": "public static byte[] JavaScriptMac(byte[] source) =>"
+            },
+            {
+              "line": 18,
+              "declaration": "public static byte[] JavaScriptMacManual(byte[] source) =>"
+            },
+            {
+              "line": 21,
+              "declaration": "private static readonly Lazy<JavaScriptCollision> CachedManual = new(() => Compute(manual: true));"
+            },
+            {
+              "line": 22,
+              "declaration": "public static JavaScriptCollision Solve() => Cached.Value;"
+            },
+            {
+              "line": 23,
+              "declaration": "public static JavaScriptCollision SolveManual() => CachedManual.Value;"
+            },
+            {
+              "line": 25,
+              "declaration": "private static JavaScriptCollision Compute() => Compute(manual: false);"
+            },
+            {
+              "line": 27,
+              "declaration": "private static bool BridgeIsSingleLine(byte[] bridge)"
+            },
+            {
+              "line": 35,
+              "declaration": "private static JavaScriptCollision Compute(bool manual)"
+            },
+            {
+              "line": 78,
+              "declaration": "public static bool Challenge50()"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Message/IV/alignment premises are explicit. The variable-length demonstrations do not refute the fixed-length PRF theorem, which is outside the required proof subset. Parser/browser acceptance is not an algebraic consequence.",
+      "errataDisposition": "No new Bellare/Kilian/Rogaway erratum; preserve fixed-length and fixed-IV qualifications.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    },
+    {
+      "paperId": "P15",
+      "reviewedSections": "FSE 2002 sections 1-3 for leakage/model and section 6.1 adaptive chosen input; CRIME deployment is context",
+      "verifiedPrimarySources": [
+        "https://link.springer.com/content/pdf/10.1007/3-540-45661-9_21.pdf"
+      ],
+      "resultBundles": [
+        {
+          "id": "P15.1",
+          "mathematicalSource": "lean/LZSSCache.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.cache_range_exact",
+            "Cryptopals.LZSS.cache_complete"
+          ]
+        },
+        {
+          "id": "P15.2",
+          "mathematicalSource": "lean/LZSSMatch.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.match_length_maximal"
+          ]
+        },
+        {
+          "id": "P15.3",
+          "mathematicalSource": "lean/LZSSProgram.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.best_longest_match",
+            "Cryptopals.LZSS.best_first_maximum",
+            "Cryptopals.LZSS.complete_input_consumption",
+            "Cryptopals.LZSS.actual_compressed_length"
+          ]
+        },
+        {
+          "id": "P15.4",
+          "mathematicalSource": "lean/LZSSDecoder.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.copy_back_prefix",
+            "Cryptopals.LZSS.decode_match_rejected_iff",
+            "Cryptopals.LZSS.generated_tokens_lossless"
+          ]
+        },
+        {
+          "id": "P15.5",
+          "mathematicalSource": "lean/LZSSWire.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.decompress_compress",
+            "Cryptopals.LZSS.odd_stream_rejected"
+          ]
+        },
+        {
+          "id": "P15.6",
+          "mathematicalSource": "lean/LZSSInterfaces.lean",
+          "theoremNames": [
+            "Cryptopals.LZSS.native_compress_roundtrip",
+            "Cryptopals.LZSS.shifted_key_eq_packed",
+            "Cryptopals.LZSS.cache_oldest_first"
+          ]
+        },
+        {
+          "id": "P15.7",
+          "mathematicalSource": "lean/CompressionMinima.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionMinima.collector_matches_reference"
+          ]
+        },
+        {
+          "id": "P15.8",
+          "mathematicalSource": "lean/CompressionRank.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionMinima.reference_membership_at_first",
+            "Cryptopals.CompressionMinima.ninth_tied_candidate_lost",
+            "Cryptopals.CompressionMinima.first_eight_tied_candidates"
+          ]
+        },
+        {
+          "id": "P15.9",
+          "mathematicalSource": "lean/CompressionScore.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionScore.score_routes_agree",
+            "Cryptopals.CompressionScore.score_width"
+          ]
+        },
+        {
+          "id": "P15.10",
+          "mathematicalSource": "lean/CompressionBeam.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionBeam.recover_rejects_empty",
+            "Cryptopals.CompressionBeam.recover_rejects_tie",
+            "Cryptopals.CompressionBeam.checked_trace_prefixes",
+            "Cryptopals.CompressionBeam.certificate_recovers"
+          ]
+        },
+        {
+          "id": "P15.11",
+          "mathematicalSource": "lean/CompressionLengthModel.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionLengthModel.actual_cbc_length",
+            "Cryptopals.CompressionLengthModel.actual_stream_length",
+            "Cryptopals.CompressionLengthModel.actual_query_cap"
+          ]
+        },
+        {
+          "id": "P15.12",
+          "mathematicalSource": "lean/CompressionFinalRecovery.lean",
+          "theoremNames": [
+            "Cryptopals.CompressionFinalRecovery.every_prefix",
+            "Cryptopals.CompressionFinalRecovery.complete_certificate_accepted",
+            "Cryptopals.CompressionFinalRecovery.both_length_channels_recover",
+            "Cryptopals.CompressionFinalRecovery.reference_scores_recover",
+            "Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible"
+          ]
+        }
+      ],
+      "manualRouteReview": "The complete manual codec proof covers cache order, maximal/oldest matching, overlapping decode and serialization. Full score and ordered-first-eight semantics include tie loss and rejection. All source-derived structural checks discharge the concrete certificate, every prefix and both-channel recovery.",
+      "manualRoutes": [
+        {
+          "path": "Python/Set7/Solution7_51.py",
+          "sha256": "c8e6874e1f8f5bc981dfbb2ef05a42792f23f80c19c821e42abb3fdd0cc56e69",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "_decimal_manual",
+              "line": 18
+            },
+            {
+              "symbol": "CompressionOracle",
+              "line": 31
+            },
+            {
+              "symbol": "_alignment_prefix",
+              "line": 85
+            },
+            {
+              "symbol": "_alignment_prefix_manual",
+              "line": 98
+            },
+            {
+              "symbol": "_candidate_score",
+              "line": 109
+            },
+            {
+              "symbol": "_candidate_score_manual",
+              "line": 117
+            },
+            {
+              "symbol": "recover_cookie_manual",
+              "line": 136
+            },
+            {
+              "symbol": "recover_cookie",
+              "line": 162
+            },
+            {
+              "symbol": "Recovery",
+              "line": 187
+            },
+            {
+              "symbol": "solve",
+              "line": 195
+            },
+            {
+              "symbol": "solve_manual",
+              "line": 206
+            },
+            {
+              "symbol": "challenge51",
+              "line": 216
+            },
+            {
+              "symbol": "main",
+              "line": 224
+            },
+            {
+              "symbol": "__init__",
+              "line": 34
+            },
+            {
+              "symbol": "_request",
+              "line": 43
+            },
+            {
+              "symbol": "_compress",
+              "line": 56
+            },
+            {
+              "symbol": "encrypt_sample",
+              "line": 63
+            },
+            {
+              "symbol": "length",
+              "line": 77
+            }
+          ]
+        },
+        {
+          "path": "Python/Set7/lzss_manual.py",
+          "sha256": "a453b3b67080589e68c54cd4d2e631c945b03429d25435c881ce06592c31a1b4",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "symbol": "compress",
+              "line": 9
+            },
+            {
+              "symbol": "decompress",
+              "line": 40
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set7/Solution7_51.cs",
+          "sha256": "87858c2b39ca17b1b37abbc88affaa71d587b0aa3a5889a41762c7fc10b700aa",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 9,
+              "declaration": "public sealed record CompressionRecovery(byte[] Stream, byte[] Cbc, int StreamQueries, int CbcQueries);"
+            },
+            {
+              "line": 11,
+              "declaration": "public sealed class CompressionOracle(bool cbc, byte[]? secret = null, bool manual = false,"
+            },
+            {
+              "line": 14,
+              "declaration": "private readonly byte[] _secret = secret is null ? Solution7_51.Cookie.ToArray() : (byte[])secret.Clone();"
+            },
+            {
+              "line": 15,
+              "declaration": "private readonly IEntropy _entropy = entropy ?? new SecureEntropy();"
+            },
+            {
+              "line": 18,
+              "declaration": "private static byte[] DecimalManual(int value)"
+            },
+            {
+              "line": 34,
+              "declaration": "private byte[] Request(byte[] payload) => ["
+            },
+            {
+              "line": 43,
+              "declaration": "private byte[] Compress(byte[] payload)"
+            },
+            {
+              "line": 53,
+              "declaration": "public byte[] EncryptSample(byte[] payload, IEntropy? entropy = null)"
+            },
+            {
+              "line": 71,
+              "declaration": "public int Length(byte[] payload)"
+            },
+            {
+              "line": 82,
+              "declaration": "public static readonly byte[] Cookie = \"TmV2ZXIgcmV2ZWFsIHRoZSBXdS1UYW5nIFNlY3JldCE=\"u8.ToArray();"
+            },
+            {
+              "line": 83,
+              "declaration": "public static readonly byte[] Alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=\"u8.ToArray();"
+            },
+            {
+              "line": 84,
+              "declaration": "private static readonly byte[][] Alignments = Enumerable.Range(0, 65).Select(AlignmentPrefix).ToArray();"
+            },
+            {
+              "line": 85,
+              "declaration": "private static readonly byte[][] ManualAlignments = Enumerable.Range(0, 65).Select(AlignmentPrefixManual).ToArray();"
+            },
+            {
+              "line": 86,
+              "declaration": "private static readonly Lazy<CompressionRecovery> Cached = new(Compute);"
+            },
+            {
+              "line": 88,
+              "declaration": "private static byte[] AlignmentPrefix(int count)"
+            },
+            {
+              "line": 103,
+              "declaration": "private static byte[] AlignmentPrefixManual(int count)"
+            },
+            {
+              "line": 118,
+              "declaration": "private static int[] ScoreManual(CompressionOracle oracle, byte[] candidate)"
+            },
+            {
+              "line": 135,
+              "declaration": "private static int[] Score(CompressionOracle oracle, byte[] candidate)"
+            },
+            {
+              "line": 143,
+              "declaration": "private static int CompareScore(int[] left, int[] right)"
+            },
+            {
+              "line": 153,
+              "declaration": "public static byte[] RecoverCookie(CompressionOracle oracle, int? length = null)"
+            },
+            {
+              "line": 175,
+              "declaration": "public static byte[] RecoverCookieManual(CompressionOracle oracle, int? length = null)"
+            },
+            {
+              "line": 206,
+              "declaration": "private static readonly Lazy<CompressionRecovery> CachedManual = new(ComputeManual);"
+            },
+            {
+              "line": 207,
+              "declaration": "public static CompressionRecovery SolveManual() => CachedManual.Value;"
+            },
+            {
+              "line": 209,
+              "declaration": "private static CompressionRecovery ComputeManual()"
+            },
+            {
+              "line": 220,
+              "declaration": "public static CompressionRecovery Solve() => Cached.Value;"
+            },
+            {
+              "line": 222,
+              "declaration": "private static CompressionRecovery Compute()"
+            },
+            {
+              "line": 233,
+              "declaration": "public static bool Challenge51()"
+            }
+          ]
+        },
+        {
+          "path": "CSharp/Set7/LzssManual.cs",
+          "sha256": "a899bf6e0cd764df7847384ff6b967a102719539e0a23371b14e3753fb994066",
+          "sourceOnly": true,
+          "symbols": [
+            {
+              "line": 6,
+              "declaration": "private static int Triple(ReadOnlySpan<byte> input, int index) =>"
+            },
+            {
+              "line": 9,
+              "declaration": "public static byte[] Compress(ReadOnlySpan<byte> input)"
+            },
+            {
+              "line": 52,
+              "declaration": "public static byte[] Decompress(ReadOnlySpan<byte> encoded)"
+            }
+          ]
+        }
+      ],
+      "probabilityAndDomainReview": "Lossless compression is proved for all finite byte lists. Concrete recovery is deterministic only on its explicit 44-byte teaching domain. Generic certificate soundness retains its checker premise. zlib is a distinct reference model, and C# reference tie sorting remains delegated; unique-minimum permutation safety covers the certified trace.",
+      "errataDisposition": "Replace the broken IACR PDF URL with the verified publisher copy. No universal compression-bias theorem or paper erratum is invented.",
+      "protectedNativeInterpretationDelegated": false,
+      "nativeCodeExecuted": false,
+      "mathematicalScopeReviewCompleted": true,
+      "completeChallenge": false
+    }
+  ],
+  "nativeSourceSha256": {
+    "Python/Set3/Solution3_17.py": "08874142aa30acd244ae59a42bc5fb2800d77405cc744b83703bebaa0561fdff",
+    "CSharp/Set3/Solution3_17.cs": "2430a480b01d2d70b1de0264994b423b44e7a7bd029b045bf25c99b07e8aaed8",
+    "Python/Set3/Solution3_19.py": "9b4d58b9fe720f1f4a8e3442d11b525ef463d451329bb74db31fa6b41561f0df",
+    "Python/Set3/Solution3_20.py": "abf13900846ff5a18396fad65bd3e24d72bea8aeabec834b6006bb01f4be5260",
+    "CSharp/Set3/Solution3_19.cs": "070a1334dc21c538340a16d91be19a98ea19a85bcf63828fcab2122d8cec6d9d",
+    "CSharp/Set3/Solution3_20.cs": "f986e3a72ddbb6d8623d84a0e0006d58a6fb109dcbcc58e2cc923de19de0fe11",
+    "Python/Set3/Solution3_21.py": "b24b60b6e56f2ab5bd4224e86abdda3ccc6ed47d20e7fea26583ce7051f86813",
+    "CSharp/Set3/Solution3_21.cs": "a24fc42c55934082d95de589267a59f7cbe2663037da1b439c7d04833e2e4ea0",
+    "Python/Set3/Solution3_22.py": "188fb1b69656c4f3c3174351294c3a6e74f9fb7ab0283ddaa00dad240c0119ef",
+    "CSharp/Set3/Solution3_22.cs": "a9db577ac630d8767432e4c80b1a7d1bbcb63759842f0d58777d62de2cc66df9",
+    "Python/Set3/Solution3_23.py": "0ec9a49001c57790dcc39d20355862ff9254794670753b67fdb26ff38521c3c8",
+    "CSharp/Set3/Solution3_23.cs": "f2e130ccf80bb555d9c106ab6de6482c8c218c77fc7e6bbfc4c4ae385aad6722",
+    "Python/Set3/Solution3_24.py": "795be140bc7193622200b017abfa3b65b6b4829ece7cd3198c104c22ca286deb",
+    "CSharp/Set3/Solution3_24.cs": "ba45035f7692802eaec5a359f307fa3b7b0603a23ad97d209962b65fd720cca5",
+    "Python/Set4/extension.py": "41df995dc75de49b1dcf213c9d2afb594820bfd245c2d52ccf7889f793dd71d9",
+    "Python/Set4/hashes.py": "ac6ec25332ea8f402b69cee1a138a4294497e9ae3a3701d9d396808921378eb9",
+    "CSharp/Set4/Extension.cs": "3da371a88fe7b5c28de13c6eb5d5a84b2c744426605ef519ed4f33475607ed15",
+    "CSharp/Set4/Hashes.cs": "6a92836c36d968237eb2bfdf657b8137bb81c7dfac2fa71dc53ec0f95bb90526",
+    "Python/Set4/timing.py": "bb89abb750302e10c4d499240ed0d5019b7c398271841746300cb4e87ccddcf1",
+    "CSharp/Set4/Timing.cs": "cc299b950e8c913035d8b3c29c7a9aa5460c4b4464445144f99f22caab3f51b2",
+    "Python/Set5/Solution5_33.py": "7e527def571a0e214ce388de0ce26a1720b8dbbfe1c93f87fe1ce6b93407cfed",
+    "CSharp/Set5/Solution5_33.cs": "836e2128658fa0735cf603aa52404e6928d7becb4415b1470a6b575eabf70f1d",
+    "Python/Set5/Solution5_34.py": "a9e8ea940699a2995d8d874a2176a254e661cb56be21babaa1a894960ea0972e",
+    "CSharp/Set5/Solution5_34.cs": "4cf5d7fd7573864b33bf7d4947c290cfce8d7e733354e7de756e876e0213fc03",
+    "Python/Set5/Solution5_35.py": "391af40b9afeacf28d0f0c9b6c68b11bccc0b6fc82f89ab1dc0a22624bd3ee8d",
+    "CSharp/Set5/Solution5_35.cs": "b59f0a87ce6938ddf1195aaef40d949cd4ead2dc92634c2c27553e25395eb061",
+    "Python/Set5/Solution5_36.py": "314c09bb16d536967e1807904103041203855ec8cdff3c6b173bf26ec9d1e9cf",
+    "CSharp/Set5/Solution5_36.cs": "e0fe3b8dfe877d3a9d9aa792c0395512e805a2e7d45f4c18471a9e2abf505c1c",
+    "Python/Set5/Solution5_37.py": "d069a213d820707b19bad1560124a24f5e0f37968ccfdc5795a98e2180bf0171",
+    "CSharp/Set5/Solution5_37.cs": "c65059fb69dfada11f3018f0b14bf8ec0c0777bb284230e485f8166ae4cd89b6",
+    "Python/Set5/Solution5_38.py": "ce409497df1e1de036b54b9b8007aa4c5135367b0617167e59db75d66af198ce",
+    "CSharp/Set5/Solution5_38.cs": "703c29c945a98f6235260268fc2d4c8ff8e4e5f6aee70d026d01dc4505dfafee",
+    "Python/Set5/Solution5_39.py": "4d47ef2b854ec1a268fd5eeaa4fba4c628f9c644934c98c08f1d86633ef079a3",
+    "CSharp/Set5/Solution5_39.cs": "373ec28dacf129f308c6379f8c2096835ee6e6fb6698f4eeca0c4cacb54d7287",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "Python/Set5/Solution5_40.py": "7240b1b4de020404f9573c50feede6b40d07d2da37376cffba96971434d05818",
+    "CSharp/Set5/Solution5_40.cs": "3975c95e182b3748fe18fce9436ec352d36d854501904c6bd096390186e29d20",
+    "Python/Set6/Solution6_42.py": "f71e4e92272b6381f5c49ec1b5544642a418d6a4ecbcae43a82dabdbee135c84",
+    "CSharp/Set6/Solution6_42.cs": "91666a270f2dfc7d73da40fb4faa6d0d4ef0d7ea8b5a208485893dc725ead36e",
+    "Python/Set6/Solution6_45.py": "a04ae51a95436e5d376c86d54e8261453a8fc76f6fb0ea18723310e8f874a94d",
+    "CSharp/Set6/Solution6_45.cs": "df5030731766078b890def47563a6f573437198db1130ad60fcae60c1e30e86f",
+    "Python/Set6/dsa.py": "99e219d1c6fea01d37119100a5adde81c522b18b59d86e74f75d827aa62f4bdd",
+    "CSharp/Set6/Dsa.cs": "290625d54176e462bef552cdbe6b7f7e73fb62d82c8a74fc8bd685faed408e27",
+    "Python/Set6/bleichenbacher.py": "3d944f1c684f2aa95db9f95b644b873956de4b59536ad5090a833b15e1a7df30",
+    "CSharp/Set6/Bleichenbacher.cs": "52f51e0b383bcdbea4b9d6bcef15bc8c75a2374dced4e523140d75ae52282f97",
+    "Python/Set6/Solution6_47.py": "cd5eb5fc35524a87e5236b520ee685edff94f5060a1289bc68bdee8e53ccd309",
+    "Python/Set6/Solution6_48.py": "40232a3271ee7194ddffb96462e4c0ecafc7366805a43e9c11e90cbc9ea39d0c",
+    "CSharp/Set6/Solution6_47.cs": "6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404",
+    "CSharp/Set6/Solution6_48.cs": "27cd998af1ee251e0e6546498261026922a71b17a1d2827e82e6523aae06a63a",
+    "Python/Set7/Solution7_49.py": "261de75d3d20b1aec255b2bdfd037188af3f65586cab34bbbe9cd3d87b39d2b0",
+    "Python/Set7/Solution7_50.py": "9d1161c6335650a9727f8d989ac021540511e248cd94c8c9497672e40d2eb8b3",
+    "Python/Set7/cbc_mac.py": "a46e7a45e12e61f797693a1a1152894498a55ac575912e7ed6c9c36bccd1daf0",
+    "CSharp/Set7/Solution7_49.cs": "983d78d2070958f7b18001ae3edc2d0c5e1b7e12707fc1111fdbc82752c3d25b",
+    "CSharp/Set7/Solution7_50.cs": "1edae33ca976e4328f927702fb34a89a111c25ba6286b10cb3fd75bb1c7fa34e",
+    "Python/Set7/Solution7_51.py": "c8e6874e1f8f5bc981dfbb2ef05a42792f23f80c19c821e42abb3fdd0cc56e69",
+    "Python/Set7/lzss_manual.py": "a453b3b67080589e68c54cd4d2e631c945b03429d25435c881ce06592c31a1b4",
+    "CSharp/Set7/Solution7_51.cs": "87858c2b39ca17b1b37abbc88affaa71d587b0aa3a5889a41762c7fc10b700aa",
+    "CSharp/Set7/LzssManual.cs": "a899bf6e0cd764df7847384ff6b967a102719539e0a23371b14e3753fb994066"
+  },
+  "protectedSourcesExcluded": true,
+  "auditGateStillRequired": true,
+  "completeR104a": false,
+  "completeGoal": false
+}

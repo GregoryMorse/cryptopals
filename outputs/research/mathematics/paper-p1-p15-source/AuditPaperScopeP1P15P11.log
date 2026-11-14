@@ -1,0 +1,22 @@
+'Cryptopals.SignatureForgery.strict_rejects_garbage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SignatureForgery.ceiling_cube_above' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SignatureForgery.cube_forgery_window' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SignatureForgery.hi_mom_sha1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureForgery.header_from_sha1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureForgery.strict_from_sha1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureForgery.candidate_geometry' does not depend on any axioms
+'Cryptopals.SignatureForgery.concrete_prefix_accepted' depends on axioms: [propext]
+'Cryptopals.SignatureForgery.concrete_strict_rejected' depends on axioms: [propext]
+'Cryptopals.IntegerNewtonRoot.ceiling_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureCubeConstruction.computed_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureCubeConstruction.computed_candidate_in_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SignatureCubeConstruction.constructed_strict_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

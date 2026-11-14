@@ -1,0 +1,21 @@
+import Solution6_42
+import SignatureForgeryConcrete
+import IntegerNewtonRoot
+import SignatureCubeConstruction
+
+#print axioms Cryptopals.SignatureForgery.strict_rejects_garbage
+#print axioms Cryptopals.SignatureForgery.ceiling_cube_above
+#print axioms Cryptopals.SignatureForgery.cube_forgery_window
+#print axioms Cryptopals.SignatureForgery.hi_mom_sha1
+#print axioms Cryptopals.SignatureForgery.header_from_sha1
+#print axioms Cryptopals.SignatureForgery.strict_from_sha1
+#print axioms Cryptopals.SignatureForgery.candidate_geometry
+#print axioms Cryptopals.SignatureForgery.concrete_prefix_accepted
+#print axioms Cryptopals.SignatureForgery.concrete_strict_rejected
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_bounds
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_le_iff
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds
+#print axioms Cryptopals.SignatureCubeConstruction.computed_candidate
+#print axioms Cryptopals.SignatureCubeConstruction.computed_candidate_in_range
+#print axioms Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted
+#print axioms Cryptopals.SignatureCubeConstruction.constructed_strict_rejected

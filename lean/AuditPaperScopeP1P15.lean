@@ -1,0 +1,249 @@
+import PaddingOracleQueryBound
+import Solution3_19
+import Solution3_20
+import Solution3_21
+import Solution3_23
+import MTCloneObservation
+import Solution3_22
+import Solution3_24
+import MerkleDamgard
+import Solution4_29
+import Solution4_30
+import Solution4_31
+import Solution4_32
+import Timing32SourceWideBudget
+import Timing32SourceHost
+import Solution5_33
+import Solution5_34
+import Solution5_35
+import Solution8_57
+import SubgroupArithmetic57
+import SubgroupCrt57
+import SubgroupSource57
+import SubgroupPlan57
+import Solution5_36
+import Solution5_37
+import Solution5_38
+import RSAProductPrime
+import ModularArithmetic
+import Solution6_41
+import Solution5_40
+import IntegerNewtonRoot
+import IntegerNewtonBroadcast
+import Solution6_42
+import SignatureForgeryConcrete
+import SignatureCubeConstruction
+import Solution6_45
+import DSAConcrete45
+import PaddingIntervals
+import PaddingOracleHostRefine
+import PaddingOracleHostMerge
+import PaddingOracleSourceTrace
+import PaddingOracleRsa47
+import PaddingOracleRsa48
+import Solution6_47
+import Solution6_48
+import PaddingOracleHistory
+import Solution7_49
+import CBCMACFull
+import CBCMACConcrete50
+import LZSSCache
+import LZSSMatch
+import LZSSProgram
+import LZSSDecoder
+import LZSSWire
+import LZSSInterfaces
+import CompressionMinima
+import CompressionRank
+import CompressionScore
+import CompressionBeam
+import CompressionLengthModel
+import CompressionFinalRecovery
+
+#print axioms Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact
+#print axioms Cryptopals.PaddingOracleQueryBound.collected_intermediate_exact
+#print axioms Cryptopals.PaddingOracleQueryBound.complete_block_queries_bound
+#print axioms Cryptopals.PaddingOracleQueryBound.cbc_recovery_with_queries
+#print axioms Cryptopals.CTRSubstitution.reused_stream_cancels
+#print axioms Cryptopals.CTRSubstitution.crib_decrypts_other_record_list
+#print axioms Cryptopals.CTRSubstitution.estimate_recovers_unique
+#print axioms Cryptopals.CTRStatistics.transpose_reduces_to_single_byte
+#print axioms Cryptopals.CTRStatistics.recover_common_column_if_unique
+#print axioms Cryptopals.CTRStatistics.ciphertext_truncation
+#print axioms Cryptopals.MersenneTwister.seeded_recurrence
+#print axioms Cryptopals.MersenneTwister.advance_retains_history
+#print axioms Cryptopals.MersenneTwister.next_output
+#print axioms Cryptopals.MersenneTwister.reference_first
+#print axioms Cryptopals.MTClone.untemper_temper
+#print axioms Cryptopals.MTClone.clone_capture
+#print axioms Cryptopals.MTClone.clone_predicts_future
+#print axioms Cryptopals.MTCloneObservation.observations_are_capture
+#print axioms Cryptopals.MTCloneObservation.clone_actual_observations
+#print axioms Cryptopals.MTCloneObservation.clone_predicts_after_observation
+#print axioms Cryptopals.TimestampSeed.recovered_seed_iff
+#print axioms Cryptopals.TimestampSeed.timestamp_search_complete
+#print axioms Cryptopals.TimestampSeed.colliding_seeds_both_reported
+#print axioms Cryptopals.MTStream.every_16bit_seed_searched
+#print axioms Cryptopals.MTStream.known_suffix_search_complete
+#print axioms Cryptopals.MTStream.recovered_seed_iff_suffix_matches
+#print axioms Cryptopals.MTStream.recent_token_detected
+#print axioms Cryptopals.MTStream.token_detection_sound
+#print axioms Cryptopals.MerkleDamgard.padded_length_aligned
+#print axioms Cryptopals.MerkleDamgard.continue_blocks
+#print axioms Cryptopals.MerkleDamgard.blocks_append_aligned
+#print axioms Cryptopals.MerkleDamgard.forged_bytes_continue
+#print axioms Cryptopals.SHA1Extension.actual_prefix_mac_extension
+#print axioms Cryptopals.SHA1Extension.successful_guess_included
+#print axioms Cryptopals.SHA1Extension.returned_forgery_accepted
+#print axioms Cryptopals.MD4.actual_prefix_mac_extension
+#print axioms Cryptopals.MD4.abc_known_answer
+#print axioms Cryptopals.HMACTiming.full_prefix_iff_equal
+#print axioms Cryptopals.HMACTiming.ideal_recovery_verified
+#print axioms Cryptopals.HMACTiming.sha1_tag_ideal_query_cap
+#print axioms Cryptopals.NoisyTiming.median_sort_routes_agree
+#print axioms Cryptopals.NoisyTiming.bounded_medians_recover
+#print axioms Cryptopals.NoisyTiming.one_attempt_total_under_gap
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_score_or_rejection_lt_2pow_128
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128
+#print axioms Cryptopals.NoisyTimingBudget.source_host_good_decision
+#print axioms Cryptopals.NoisyTimingBudget.source_host_failure_lt_2pow_128
+#print axioms Cryptopals.DiffieHellman.agreement
+#print axioms Cryptopals.DiffieHellman.shared_exponent
+#print axioms Cryptopals.PublicKeyMITM.both_participants_zero
+#print axioms Cryptopals.PublicKeyMITM.validation_rejects_modulus
+#print axioms Cryptopals.PublicKeyMITM.positive_exponent_is_necessary
+#print axioms Cryptopals.GeneratorMITM.minus_one_even
+#print axioms Cryptopals.GeneratorMITM.minus_one_odd
+#print axioms Cryptopals.GeneratorMITM.negotiated_one
+#print axioms Cryptopals.GeneratorMITM.negotiated_modulus
+#print axioms Cryptopals.GeneratorMITM.all_parity_cases
+#print axioms Cryptopals.SubgroupConfinement.host_element_exact_order
+#print axioms Cryptopals.SubgroupConfinement.complete_recovery
+#print axioms Cryptopals.SubgroupConfinement.uniform_tag_collision_budget
+#print axioms Cryptopals.SubgroupConfinement.forced_element_is_invalid
+#print axioms Cryptopals.SubgroupConfinement.accepted_prime_order_candidate
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_correct
+#print axioms Cryptopals.SubgroupArithmetic57.inverse_rejects_non_coprime
+#print axioms Cryptopals.SubgroupCrt57.step_rejects_conflict
+#print axioms Cryptopals.SubgroupCrt57.step_none_iff_conflict
+#print axioms Cryptopals.SubgroupCrt57.run_recovers_actual
+#print axioms Cryptopals.SubgroupSource57.scan_eq_model
+#print axioms Cryptopals.SubgroupSource57.scan_completes_with_cost
+#print axioms Cryptopals.SubgroupPlan57.computed_seed_exact_order
+#print axioms Cryptopals.SubgroupPlan57.official_plan_comparison_budget
+#print axioms Cryptopals.SRP.agreement
+#print axioms Cryptopals.SRP.decode_encode_integer
+#print axioms Cryptopals.SRP.concrete_proof_agreement
+#print axioms Cryptopals.ZeroKeySRP.concrete_password_free_proof
+#print axioms Cryptopals.ZeroKeySRP.hardened_rejects_multiples
+#print axioms Cryptopals.DictionarySRP.correct_guess_reconstructs
+#print axioms Cryptopals.DictionarySRP.concrete_password_found
+#print axioms Cryptopals.DictionarySRP.concrete_returned_matches
+#print axioms Cryptopals.DictionarySRP.collisions_retained
+#print axioms Cryptopals.RSA.rsa_all_residues
+#print axioms Cryptopals.RSA.computed_inverse_relation
+#print axioms Cryptopals.RSA.computed_rsa_roundtrip
+#print axioms Cryptopals.RSA.encode_fixed_value
+#print axioms Cryptopals.RSA.encode_fixed_length
+#print axioms Cryptopals.ModularArithmetic.product_power
+#print axioms Cryptopals.RSABlinding.blinded_decryption
+#print axioms Cryptopals.RSABlinding.inverse_unblinds
+#print axioms Cryptopals.RSABlinding.recover
+#print axioms Cryptopals.RSABroadcast.crt_residues
+#print axioms Cryptopals.RSABroadcast.crt_bounded
+#print axioms Cryptopals.RSABroadcast.reconstruct
+#print axioms Cryptopals.RSABroadcast.message_cube_bounded
+#print axioms Cryptopals.RSABroadcast.recover_broadcast
+#print axioms Cryptopals.RSABroadcast.official_reduction_erratum
+#print axioms Cryptopals.IntegerNewtonRoot.compute_bounds
+#print axioms Cryptopals.IntegerNewtonRoot.cube_route_agrees
+#print axioms Cryptopals.IntegerNewtonBroadcast.recover_broadcast_newton
+#print axioms Cryptopals.SignatureForgery.strict_rejects_garbage
+#print axioms Cryptopals.SignatureForgery.ceiling_cube_above
+#print axioms Cryptopals.SignatureForgery.cube_forgery_window
+#print axioms Cryptopals.SignatureForgery.hi_mom_sha1
+#print axioms Cryptopals.SignatureForgery.header_from_sha1
+#print axioms Cryptopals.SignatureForgery.strict_from_sha1
+#print axioms Cryptopals.SignatureForgery.candidate_geometry
+#print axioms Cryptopals.SignatureForgery.concrete_prefix_accepted
+#print axioms Cryptopals.SignatureForgery.concrete_strict_rejected
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_bounds
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_le_iff
+#print axioms Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds
+#print axioms Cryptopals.SignatureCubeConstruction.computed_candidate
+#print axioms Cryptopals.SignatureCubeConstruction.computed_candidate_in_range
+#print axioms Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted
+#print axioms Cryptopals.SignatureCubeConstruction.constructed_strict_rejected
+#print axioms Cryptopals.DSAParameterTampering.zero_generator_verifier
+#print axioms Cryptopals.DSAParameterTampering.magic_signature_equation
+#print axioms Cryptopals.DSAParameterTampering.magic_verification_exponent
+#print axioms Cryptopals.DSAParameterTampering.zero_exponent_exception
+#print axioms Cryptopals.DSAParameterTampering.zero_rejected
+#print axioms Cryptopals.DSAParameterTampering.one_rejected
+#print axioms Cryptopals.DSAParameterTampering.p_plus_one_rejected
+#print axioms Cryptopals.DSAParameterTampering.zero_hello_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_goodbye_accepted
+#print axioms Cryptopals.DSAParameterTampering.zero_not_universal
+#print axioms Cryptopals.DSAParameterTampering.magic_any_hash
+#print axioms Cryptopals.PaddingIntervals.ceiling_division
+#print axioms Cryptopals.PaddingIntervals.refinement_exact
+#print axioms Cryptopals.PaddingIntervals.quotient_bounds
+#print axioms Cryptopals.PaddingIntervals.bounded_multiplier_search
+#print axioms Cryptopals.PaddingOracleHostRefine.rawRefine_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.refine_exact
+#print axioms Cryptopals.PaddingOracleHostMerge.refine_represents
+#print axioms Cryptopals.PaddingOracleSourceTrace.source_execution_recovers
+#print axioms Cryptopals.PaddingOracleSourceTrace.trace_query_accounting
+#print axioms Cryptopals.PaddingOracleSourceTrace.completed_trace_recovers
+#print axioms Cryptopals.PaddingOracleRsa47.fixture_attack_completes
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_attack_completes_certified
+#print axioms Cryptopals.PaddingOracleRsa48.fixture_unblinds
+#print axioms Cryptopals.SimplePaddingOracle.conforming_initial_interval
+#print axioms Cryptopals.CompletePaddingOracle.remove_initial_blinding
+#print axioms Cryptopals.CompletePaddingOracle.convex_hull_includes_false_candidate
+#print axioms Cryptopals.PaddingOracleHistory.initial_represents
+#print axioms Cryptopals.PaddingOracleHistory.advance_represents
+#print axioms Cryptopals.PaddingOracleHistory.singleton_representation_recovers
+#print axioms Cryptopals.CBCMACForgery.foldMac_append
+#print axioms Cryptopals.CBCMACForgery.length_extension_reuses_tag
+#print axioms Cryptopals.CBCMACForgery.variable_iv_full_forgery
+#print axioms Cryptopals.CBCMACForgery.fixed_zero_iv_forgery
+#print axioms Cryptopals.CBCMACForgery.chosen_prefix_collision
+#print axioms Cryptopals.CBCMACJavaScript.original_source_bytes
+#print axioms Cryptopals.CBCMACJavaScript.official_tag
+#print axioms Cryptopals.CBCMACJavaScript.chosen_prefix_tag
+#print axioms Cryptopals.CBCMACJavaScript.bridge_bytes
+#print axioms Cryptopals.CBCMACJavaScript.forged_tag
+#print axioms Cryptopals.LZSS.cache_range_exact
+#print axioms Cryptopals.LZSS.cache_complete
+#print axioms Cryptopals.LZSS.match_length_maximal
+#print axioms Cryptopals.LZSS.best_longest_match
+#print axioms Cryptopals.LZSS.best_first_maximum
+#print axioms Cryptopals.LZSS.complete_input_consumption
+#print axioms Cryptopals.LZSS.actual_compressed_length
+#print axioms Cryptopals.LZSS.copy_back_prefix
+#print axioms Cryptopals.LZSS.decode_match_rejected_iff
+#print axioms Cryptopals.LZSS.generated_tokens_lossless
+#print axioms Cryptopals.LZSS.decompress_compress
+#print axioms Cryptopals.LZSS.odd_stream_rejected
+#print axioms Cryptopals.LZSS.native_compress_roundtrip
+#print axioms Cryptopals.LZSS.shifted_key_eq_packed
+#print axioms Cryptopals.LZSS.cache_oldest_first
+#print axioms Cryptopals.CompressionMinima.collector_matches_reference
+#print axioms Cryptopals.CompressionMinima.reference_membership_at_first
+#print axioms Cryptopals.CompressionMinima.ninth_tied_candidate_lost
+#print axioms Cryptopals.CompressionMinima.first_eight_tied_candidates
+#print axioms Cryptopals.CompressionScore.score_routes_agree
+#print axioms Cryptopals.CompressionScore.score_width
+#print axioms Cryptopals.CompressionBeam.recover_rejects_empty
+#print axioms Cryptopals.CompressionBeam.recover_rejects_tie
+#print axioms Cryptopals.CompressionBeam.checked_trace_prefixes
+#print axioms Cryptopals.CompressionBeam.certificate_recovers
+#print axioms Cryptopals.CompressionLengthModel.actual_cbc_length
+#print axioms Cryptopals.CompressionLengthModel.actual_stream_length
+#print axioms Cryptopals.CompressionLengthModel.actual_query_cap
+#print axioms Cryptopals.CompressionFinalRecovery.every_prefix
+#print axioms Cryptopals.CompressionFinalRecovery.complete_certificate_accepted
+#print axioms Cryptopals.CompressionFinalRecovery.both_length_channels_recover
+#print axioms Cryptopals.CompressionFinalRecovery.reference_scores_recover
+#print axioms Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible

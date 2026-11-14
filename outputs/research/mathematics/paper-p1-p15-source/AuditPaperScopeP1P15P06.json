@@ -1,0 +1,20 @@
+{
+  "module": "AuditPaperScopeP1P15P06",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.029,
+  "sourceSha256": "091e2fda985a355c3e764e46fd4de66d1b404d1b6c19ca4f607db0d176ec32e9",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 10,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Solution5_33": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "Solution5_34": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "Solution5_35": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5"
+  }
+}

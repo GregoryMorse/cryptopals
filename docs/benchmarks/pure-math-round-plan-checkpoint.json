@@ -1,15 +1,15 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 11,
-  "detailedWorkCards": 11,
+  "remainingExecutionRounds": 10,
+  "detailedWorkCards": 10,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    7.25,
-    16.0
+    6.5,
+    14.5
   ],
-  "inputAnchorFiles": 28,
-  "explicitExitChecks": 11,
+  "inputAnchorFiles": 21,
+  "explicitExitChecks": 10,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
@@ -23,6 +23,7 @@
   "remainingP15RepairRounds": [],
   "closedR104a1": true,
   "closedR104a2": true,
+  "closedR104a": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -146,45 +147,6 @@
     66
   ],
   "roundContracts": [
-    {
-      "round": "R10.4a",
-      "inputAnchors": [
-        "docs/MT_CLONE_OBSERVATION_WORK.md",
-        "docs/INTEGER_NEWTON_ROOT_WORK.md",
-        "docs/COMPRESSION_BEAM_WORK.md",
-        "docs/benchmarks/compression-beam-source-checkpoint.json",
-        "outputs/research/mathematics/paper-scope-p1-p15-result-draft.json",
-        "docs/RESEARCH_PAPERS.md",
-        "docs/FOUNDATIONAL_PAPER_WORK.md",
-        "docs/benchmarks/foundational-paper-source-checkpoint.json",
-        "docs/RELIABILITY.md",
-        "docs/MATHEMATICAL_GAPS.md",
-        "docs/CRYPTOPALS_ERRATA.md"
-      ],
-      "exitCheck": "A fifteen-ID manifest maps every required result to exact checked endpoints or an explicitly delegated non-mathematical interpretation. Required missing mathematics keeps its paper row and this round open.",
-      "paperIds": [
-        "P1",
-        "P2",
-        "P3",
-        "P4",
-        "P5",
-        "P6",
-        "P7",
-        "P8",
-        "P9",
-        "P10",
-        "P11",
-        "P12",
-        "P13",
-        "P14",
-        "P15"
-      ],
-      "workUnitIds": [
-        "R10.4a.1",
-        "R10.4a.2",
-        "R10.4a.3"
-      ]
-    },
     {
       "round": "R10.4b",
       "inputAnchors": [
@@ -388,24 +350,6 @@
   ],
   "orderedWorkUnits": [
     {
-      "task": "R10.4a.1",
-      "round": "R10.4a",
-      "action": "Finish the retained P1-P8 result mappings.",
-      "requiredEvidence": "Reuse the 113-source foundational receipt and inspected evidence; map exact search/disambiguation, XOR, MT, hash continuation, timing-model, group and SRP results with their domains."
-    },
-    {
-      "task": "R10.4a.2",
-      "round": "R10.4a",
-      "action": "Finish P9-P15, including the repaired P15 route.",
-      "requiredEvidence": "Map RSA/CRT/root/verifier/DSA/interval/MAC results and the completed compressor/beam receipts. Check nonunits, inclusive endpoints, failure cases and manual/reference model boundaries."
-    },
-    {
-      "task": "R10.4a.3",
-      "round": "R10.4a",
-      "action": "Validate and commit the fifteen-ID manifest.",
-      "requiredEvidence": "Every required subset has exact endpoint/receipt, domain, explicit law and disposition; no required mathematics is merely marked missing. Save paper-scope-p1-p15.json."
-    },
-    {
       "task": "R10.4b.1",
       "round": "R10.4b",
       "action": "Audit P16-P18 collision constructions.",
@@ -598,18 +542,17 @@
       "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains."
     }
   ],
-  "remainingExecutionWorkUnits": 35,
+  "remainingExecutionWorkUnits": 32,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T22:39:40.698307+00:00",
+  "recordedAtUtc": "2026-11-14T22:58:53.896963+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.4a",
+  "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "e0689631b414f2f7a44729336a5da450fcfa7239bd210b2bd2dc6827421d7180",
-    "nextExecutionRound": "R10.4a",
-    "remainingExecutionRounds": 11,
+    "planSha256": "5cd8d159b7ae342a3ffff76b95bda1a1a304b227fcacac21926bbee938221c46",
+    "nextExecutionRound": "R10.4b",
+    "remainingExecutionRounds": 10,
     "executionRoundIds": [
-      "R10.4a",
       "R10.4b",
       "R10.4c",
       "R10.4d",
@@ -622,8 +565,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      7.25,
-      16
+      6.5,
+      14.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -686,13 +629,14 @@
       "R10.2",
       "R10.3",
       "R10.4a1",
-      "R10.4a2"
+      "R10.4a2",
+      "R10.4a"
     ],
     "completeR104a1": true,
     "completeR104a2": true,
-    "remainingExecutionWorkUnits": 35,
+    "completeR104a": true,
+    "remainingExecutionWorkUnits": 32,
     "executionWorkUnitsByRound": {
-      "R10.4a": 3,
       "R10.4b": 4,
       "R10.4c": 4,
       "R10.4d": 3,
@@ -704,32 +648,32 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4a.1"
+    "nextExecutionTask": "R10.4b.1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "e0689631b414f2f7a44729336a5da450fcfa7239bd210b2bd2dc6827421d7180",
-    "docs/PURE_MATH_NEXT.md": "48374447cea0e085b62194955b04acdde49baaf82b9adf3e7ae6e84c40af4114",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "81ea34d8cdc05c9cae6e6b240dec1bd9414d84aff5b91e973e188aaf900862fa",
-    "docs/MATHEMATICAL_GAPS.md": "090a331b451eeaf8e6ff8fb6aac4e846ae12baf56a7e3b24c3d67643e466302e",
-    "docs/REMAINING_GAPS.md": "38ecf6cc6d96c6c4b6310489e3896e95a0a0aa93507775028e6d8b85f4f12aa1",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "49484070a57f96d2b83a75f343231d20493e3595ae321135f18cf5cc0092295c",
-    "docs/RESEARCH_PAPERS.md": "4837e6804f8f3d49fce85ac576b2ebd26a594a6e0f067fbd4cf55dacf5b66294",
+    "docs/PURE_MATH_ROUNDS.md": "5cd8d159b7ae342a3ffff76b95bda1a1a304b227fcacac21926bbee938221c46",
+    "docs/PURE_MATH_NEXT.md": "76096ac6f403a0c4d8c7499af82e22a023ae51a15fea3f0dabe97ba04f3d36a2",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
+    "docs/MATHEMATICAL_GAPS.md": "05fc5a19e75c586935fa720c0bbec96e51fdb9e082ef8b15017906225d1fd812",
+    "docs/REMAINING_GAPS.md": "b61597f494c01766f9c46f3ec6664c0b7bd98b375751db99d9a27c6a87dc7b08",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "9905a8a7b2da388228c843a3b67c82522a1df551a3ea0c6499f48d15a0d855ec",
+    "docs/RESEARCH_PAPERS.md": "2683c0d1885c354064047c5d14a1b26df02ce9467bd643f9b6ffb3bd6a9326ff",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "fbe18c9a8db54ec7a419e74dbaf92c7987e2af89cd8b175353ea21438a383c20",
-    "outputs/research/mathematics/snapshot_round_plan.py": "bd3a2567cad3f9780741b9b85c4b4f9e47e67ed594e701a7b8c29b0a1f36e743",
-    "docs/benchmarks/compression-beam-source-checkpoint.json": "778021f7a8ce600920033b16d08dc7c3355e23d5e84e0acf4ca68c7d23a3949c",
-    "docs/COMPRESSION_BEAM_WORK.md": "e71b6ff73731d2e047337dbc2885eb0ce828ccd1ecba6f56fe83ed1f9bc64e4a"
+    "scripts/check_pure_math_round_plan.py": "71c260bd00e87e371a863944d5a8c952f5e1b9f1c7b3a3ccf7ec40a785a8a22c",
+    "outputs/research/mathematics/snapshot_round_plan.py": "0de310fe428f470c273faecab2bba1450a4523e1e2e06a96a94165186d381f7c",
+    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
+    "docs/PAPER_SCOPE_P1_P15_WORK.md": "5578564e27021570d8176af41117700200f48b4dcfda6342ee7408b360399458"
   },
-  "sourceCheckpointCommit": "c88cdaeef1afa87ac461387f6e980ac66ccefc5f",
+  "sourceCheckpointCommit": "10b6d9e25fa97532949a9a02e1dd9c1b7211d1f2",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 6,
+    "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-beam-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COMPRESSION_BEAM_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p1-p15.json",
+  "currentMathematicalProofMap": "docs/PAPER_SCOPE_P1_P15_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -751,6 +695,7 @@
   "completeR103": true,
   "completeR104a1": true,
   "completeR104a2": true,
+  "completeR104a": true,
   "completeMathematics": false,
   "completeGoal": false
 }

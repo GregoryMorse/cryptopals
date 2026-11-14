@@ -1,0 +1,6 @@
+'Cryptopals.CTRSubstitution.reused_stream_cancels' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CTRSubstitution.crib_decrypts_other_record_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CTRSubstitution.estimate_recovers_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CTRStatistics.transpose_reduces_to_single_byte' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CTRStatistics.recover_common_column_if_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CTRStatistics.ciphertext_truncation' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,15 @@
+import Solution4_31
+import Solution4_32
+import Timing32SourceWideBudget
+import Timing32SourceHost
+
+#print axioms Cryptopals.HMACTiming.full_prefix_iff_equal
+#print axioms Cryptopals.HMACTiming.ideal_recovery_verified
+#print axioms Cryptopals.HMACTiming.sha1_tag_ideal_query_cap
+#print axioms Cryptopals.NoisyTiming.median_sort_routes_agree
+#print axioms Cryptopals.NoisyTiming.bounded_medians_recover
+#print axioms Cryptopals.NoisyTiming.one_attempt_total_under_gap
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_score_or_rejection_lt_2pow_128
+#print axioms Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128
+#print axioms Cryptopals.NoisyTimingBudget.source_host_good_decision
+#print axioms Cryptopals.NoisyTimingBudget.source_host_failure_lt_2pow_128

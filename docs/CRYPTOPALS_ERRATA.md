@@ -67,7 +67,10 @@ calculation. The `g=p+1` magic-signature result requires an invertible `z`
 and a nonzero, invertible `s`; those hold for the published fixture.
 
 Official text: <https://cryptopals.com/sets/6/challenges/45>  
-Research source: [Vaudenay, §3.3](https://iacr.org/archive/pkc2003/25670309/25670309.pdf).
+Research source: [Vaudenay, §3.3](https://link.springer.com/content/pdf/10.1007/3-540-36288-6_23.pdf).
+The same qualification applies to that paper's unqualified `g=0` sentence.
+The counterexample is in the mathematical verifier model; no prescribed-hash
+SHA-1 preimage is claimed.
 
 ### Challenge 46: an RSA modulus is not prime
 

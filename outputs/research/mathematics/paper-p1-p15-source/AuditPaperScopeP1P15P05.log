@@ -1,0 +1,16 @@
+'Cryptopals.HMACTiming.full_prefix_iff_equal' depends on axioms: [propext, Quot.sound]
+'Cryptopals.HMACTiming.ideal_recovery_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.HMACTiming.sha1_tag_ideal_query_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.NoisyTiming.median_sort_routes_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTiming.bounded_medians_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTiming.one_attempt_total_under_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_score_or_rejection_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_wide_operational_failure_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_good_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.NoisyTimingBudget.source_host_failure_lt_2pow_128' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

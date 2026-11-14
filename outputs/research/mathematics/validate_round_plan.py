@@ -27,7 +27,7 @@ allowances=re.findall(r'^\| R[^ |]* \| ([0-9.]+)–([0-9.]+)(?: plus build)? \|'
 assert len(allowances)==len(ids)
 totals=[sum(Decimal(row[column]) for row in allowances) for column in range(2)]
 assert list(map(float,totals))==state['provisionalFocusedHours']
-assert '| **Total** | **'+str(totals[0])+'–'+str(totals[1]).rstrip('0').rstrip('.')+' plus build waits**' in plan
+assert '| **Total** | **'+format(totals[0].normalize(),'f')+'–'+format(totals[1].normalize(),'f')+' plus build waits**' in plan
 papers=re.findall(r'^### (P\d+a?) ',(root/'docs/RESEARCH_PAPERS.md').read_text(encoding='utf8'),re.M)
 assert len(papers)==len(set(papers))==43 and set(papers)==set(state['paperInventoryIds'])
 assert sha256((root/'docs/PURE_MATH_ROUNDS.md').read_bytes()).hexdigest()==state['planSha256']

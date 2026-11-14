@@ -1,0 +1,9 @@
+import Solution3_19
+import Solution3_20
+
+#print axioms Cryptopals.CTRSubstitution.reused_stream_cancels
+#print axioms Cryptopals.CTRSubstitution.crib_decrypts_other_record_list
+#print axioms Cryptopals.CTRSubstitution.estimate_recovers_unique
+#print axioms Cryptopals.CTRStatistics.transpose_reduces_to_single_byte
+#print axioms Cryptopals.CTRStatistics.recover_common_column_if_unique
+#print axioms Cryptopals.CTRStatistics.ciphertext_truncation
