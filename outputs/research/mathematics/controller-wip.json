@@ -1,14 +1,13 @@
 {
-  "recordedAtUtc": "2026-11-14T14:58:12.478219+00:00",
+  "recordedAtUtc": "2026-11-14T16:05:03.554139+00:00",
   "currentRound": "R10",
-  "nextPacket": "R10.1",
-  "nextExecutionRound": "R10.1",
+  "nextPacket": "R10.2",
+  "nextExecutionRound": "R10.2",
   "remainingRounds": 2,
   "remainingMilestones": 2,
-  "unfinishedPackets": 10,
-  "remainingExecutionRounds": 14,
+  "unfinishedPackets": 9,
+  "remainingExecutionRounds": 13,
   "executionRoundIds": [
-    "R10.1",
     "R10.2",
     "R10.3",
     "R10.4a",
@@ -70,7 +69,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "89d755c5fc6e12ab5b6f3ce3418cd52ee0aef3bc256467cb703ba231354636a6",
+  "planSha256": "83b75d588d0a3a2bcbd6a3aa1fafd1da5def81438ea0e3dbe394977f55d509d9",
   "completedRounds": [
     "R0",
     "R1",
@@ -97,10 +96,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
   "sourceCheckpointCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_ARITHMETIC_PROFILE_WORK.md",
+  "currentProofMap": "docs/CURVE_ARITHMETIC_MODEL_WORK.md",
   "checkedModules": [
     "CurveArithmeticClassicalControls",
     "CurveArithmeticEntryControls",
@@ -492,8 +491,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    11.25,
-    24
+    9.25,
+    20
   ],
   "forecastScope": "Remaining provisional focused work after the partial R10.1 primitive component. R10.1 revised from 1-2 to 3-6 remaining hours after the inspected control-cost frontier; other allowances unchanged. Build waits and separately evidenced new required paper repairs excluded. Review at R10.1/R10.3/R10.5 exits.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1456,12 +1455,12 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: E1-E2 pass 47 exact theorem names/six modules plus the definition-only engine. The new linear bridge repairs the recursion failure; the complete classical/signed uniform bound has a checked closed 69-digit coefficient and degree 14. SEA remains an excluded draft after precise heartbeat/operand-normalization failures. E3-E4/F remain within R10.1; 14 acceptance rounds and 11.25-24 provisional focused hours plus build waits remain.",
+  "planRevision": "2026-11-14: Complete R10.1 model passes 304 exact names in 25 mathematical modules, two definition-only modules and 2698 prerequisite pins. All four original-input price bounds and all 143 candidate dispositions pass; classical degree 14 and SEA degree 29 have checked closed witnesses. Source caps 147/153/4 endpoints at 2048/3072/4096 MiB. Next R10.2; 13 acceptance rounds and 9.25-20 provisional focused hours plus builds remain. A6e.2 and whole goal remain open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 3,
-  "thisGoalTurnNewModules": 2,
+  "thisGoalTurnNewEndpoints": 8,
+  "thisGoalTurnNewModules": 3,
   "freshRoundAxiomEndpoints": 711,
   "r9CountingAuditReceipts": [
     "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
@@ -1521,9 +1520,9 @@
   ],
   "currentR10Drafts": [],
   "currentR10CheckedPendingCheckpoint": [],
-  "currentR10ImplementationBatch": "E3: default/supplied full SEA envelope. E1-E2 checked in a fresh 47-name query; complete classical/signed bound has closed degree 14.",
+  "currentR10ImplementationBatch": "R10.1 source-closed. Next R10.2 actual classical asymptotic/cardinality composition.",
   "pendingR101PrimitiveAudit": null,
-  "completeR101": false,
+  "completeR101": true,
   "currentR10PrimitiveComponent": {
     "receipt": "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
     "completeBatchA": true,
@@ -1557,34 +1556,29 @@
   "currentR10ComponentReceipts": [
     "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
     "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
-    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json"
+    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
+    "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json"
   ],
-  "freshComponentAxiomEndpoints": 47,
+  "freshComponentAxiomEndpoints": 304,
   "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
-  "currentR10ProfileDrafts": [
-    "CurveArithmeticSeaEnvelope"
-  ],
+  "currentR10ProfileDrafts": [],
   "currentR10InitialMemoryPolicy": "Unchanged full-curve import baseline exhausted 2048 MiB; new import closure is a superset. RAM preference is soft. This is baseline reuse, not an exact-target 2048 MiB attempt.",
   "currentR10ProfileSourceCheckedPendingCheckpoint": [],
   "currentR10DefinitionOnlyCheckedPendingCheckpoint": [],
-  "currentR10EnvelopeFailure": "SEA default proof exhausted 4000000 heartbeats; supplied case needs Int.toNat operand normalization. Next: preserve both invocation traces, normalize known operands, remove redundant weakening and recheck.",
+  "currentR10EnvelopeFailure": null,
   "currentR10ProfileComponent": {
     "receipt": "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
-    "endpoints": 47,
-    "modules": 6,
+    "endpoints": 48,
+    "modules": 7,
     "definitionOnlyModules": 1,
     "completeOriginalSizeProfile": true,
     "completeClassicalPriceBound": true,
     "completePrimitiveCoverage": false,
     "completeR101": false
   },
-  "currentR10OrderedTasks": [
-    "E3",
-    "E4",
-    "F"
-  ],
-  "currentR10DraftEvidence": "outputs/research/mathematics/arithmetic-sea-envelope-development-checkpoint.json",
-  "currentR10ProfileHistoricalArchive": "outputs/research/mathematics/arithmetic-profile-e1-2fa1e0c4",
+  "currentR10OrderedTasks": [],
+  "currentR10DraftEvidence": null,
+  "currentR10ProfileHistoricalArchive": "outputs/research/mathematics/arithmetic-e2-a86eefc7",
   "pendingR101ProfileAudit": null,
   "currentR10ClassicalSourcePass": {
     "module": "CurveArithmeticClassicalEnvelope",
@@ -1593,7 +1587,33 @@
     "exactNameQueryPending": false
   },
   "completedR10ImplementationTasks": [
+    "A",
+    "B",
+    "C",
+    "D",
     "E1",
-    "E2"
-  ]
+    "E2",
+    "E3",
+    "E4",
+    "F"
+  ],
+  "currentR10SourceImplementedTasks": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "completedR10ExecutionRounds": [
+    "R10.1"
+  ],
+  "currentR10FullModelComponent": {
+    "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
+    "endpoints": 304,
+    "modules": 25,
+    "definitionOnlyModules": 2,
+    "completeR101": true,
+    "freshCombinedExactNameQuery": true,
+    "freshCombinedSourceBuild": false
+  },
+  "publicationByteTransportNote": "R11.2 must verify Git checkout byte transport against all pins; current receipts certify checked working-tree bytes. Retained LF/CRLF warnings are not a completed reproducible release."
 }

@@ -1,6 +1,40 @@
 # Mathematics-first work queue
 
-## Complete R9 parameter graph and remaining plan - 2026-11-14
+
+## Complete R10.1 arithmetic model and remaining plan - 2026-11-14
+
+**R0-R9 / A6e.1 and R10.1 are source-closed on their stated mathematical domains.**
+The [full arithmetic model](CURVE_ARITHMETIC_MODEL_WORK.md) passes a fresh
+**304-name standard-axiom query in 25 mathematical modules**, plus two
+definition-only modules and 2,698 unchanged prerequisites. All four public
+original-input prices have uniform bounds with checked closed witnesses:
+classical degree 14, SEA degree 29. The complete map covers the original
+143 candidates and their actual producers; no observed fee supplies a bound.
+
+Source endpoints: 147 at 2048 MiB, 153 at 3072 MiB, four at 4096 MiB. The
+SEA source passes at 4096 MiB after the retained exact-source 3072 MiB
+memory failure. The full fresh query passes at 3072 MiB in 11.132 seconds.
+Source checks and unchanged R9 native receipts are reused by exact hash;
+this is not R11's fresh combined source build. No native code changed or
+ran, all six delegated hashes match and no owned compiler is live.
+Published combined baseline stays 8,691.
+
+**13 acceptance rounds remain: eight R10 and five R11. Next: R10.2.**
+The [detailed plan](PURE_MATH_ROUNDS.md) gives every round existing inputs,
+ordered work, deliverables, exact checks, evidence and its next ID.
+R10.2-R10.3 export the actual asymptotic/cardinality compositions and the
+precise implementation-versus-literature comparison. R10.4-R10.5 audit all
+43 required paper scopes, probability events and errata. R11 registers,
+freshly builds and publishes the combined mathematics and delegated handoff.
+
+The remaining allowance is **9.25-20 provisional focused hours plus builds**;
+closing R10.1 retires its last 2-4 hours. Review at R10.3 and R10.5. C2 is
+inactive. A6e.2, publication and the whole 1-66 goal remain open. Conditional
+distribution laws and mixed host/protocol recovery claims remain explicit;
+mathematical arithmetic bounds do not certify a physical allocator/runtime.
+Older dated notices below retain their historical scope.
+
+## Historical complete R9 parameter graph and remaining plan - 2026-11-14
 
 **R0-R9 / A6e.1 are source-closed on their stated mathematical domains.**
 The [complete parameter graph](CURVE_COUNTER_PARAMETERS_WORK.md) passes

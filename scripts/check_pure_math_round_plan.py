@@ -56,7 +56,10 @@ def check() -> dict:
             assert '**Next:** ' + ids[index + 1] + '.' in card, (round_id, 'Next order')
 
     paper_ids = re.findall(r'^### (P\d+a?) ', papers, re.M)
-    batches = plan.split('#### R10.1 implementation batches and exact stopping points', 1)[1].split('### R10.2', 1)[0]
+    arithmetic_open = 'R10.1' in ids
+    history = (ROOT / 'docs/PURE_MATH_ROUNDS_HISTORY.md').read_text(encoding='utf8')
+    arithmetic_plan = plan if arithmetic_open else history
+    batches = arithmetic_plan.split('#### R10.1 implementation batches and exact stopping points', 1)[1].split('### R10.2', 1)[0]
     batch_table = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[0]
     assert re.findall(r'^\| ([A-F]) \|', batch_table, re.M) == list('ABCDEF'), 'R10.1 ordered batches'
     required = {'P' + str(index) for index in range(1, 42)} | {'P30a', 'P40a'}
@@ -79,7 +82,12 @@ def check() -> dict:
     task_allowances = re.findall(r'^\| (?:E[3-4]|F) \|.*?\| ([0-9.]+)–([0-9.]+) \|$', tasks, re.M)
     assert len(task_allowances) == 3
     task_totals = [sum(Decimal(row[column]) for row in task_allowances) for column in range(2)]
-    assert task_totals == [Decimal(value) for value in allowances[ids.index('R10.1')]]
+    if arithmetic_open:
+        assert task_totals == [Decimal(value) for value in allowances[ids.index('R10.1')]]
+    else:
+        assert ids[0] == 'R10.2' and '## Closed R10.1' in plan
+        model = json.loads((ROOT / 'docs/benchmarks/curve-arithmetic-model-source-checkpoint.json').read_text(encoding='utf8'))
+        assert model['passed'] and model['completeR101'] and not model['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
@@ -105,9 +113,10 @@ def check() -> dict:
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),
-                currentArithmeticImplementationBatches=6,
-                currentArithmeticOrderedTasks=task_ids,
-                remainingArithmeticOrderedTasks=['E3', 'E4', 'F'],
+                currentArithmeticImplementationBatches=6 if arithmetic_open else 0,
+                currentArithmeticOrderedTasks=task_ids if arithmetic_open else [],
+                remainingArithmeticOrderedTasks=['E3', 'E4', 'F'] if arithmetic_open else [],
+                closedR101=not arithmetic_open,
                 exactPaperPartition=paper_partition,
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:27:4: error: Unsupported external arithmetic expression: match
+  match CurveAuxiliarySharpProduct.bound p with
+  | 0 => 0
+  | m.succ => Int.negSucc m with
+| Int.ofNat m => m
+| Int.negSucc m => m.succ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:23:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:40:4: error: Unsupported external arithmetic expression: match
+  match CurveAuxiliarySharpProduct.bound p with
+  | 0 => 0
+  | m.succ => Int.negSucc m with
+| Int.ofNat m => m
+| Int.negSucc m => m.succ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:36:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ

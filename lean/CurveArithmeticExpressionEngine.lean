@@ -1,5 +1,6 @@
 import CurveArithmeticBitRelations
 import CurveArithmeticLinearBridge
+import CurveArithmeticRegisterModel
 import Lean.Elab.Tactic
 import Lean.Meta.LitValues
 
@@ -30,6 +31,12 @@ private def inequality? (e : Expr) := pair? e [``LE.le, ``Nat.le]
 private def addExpr (a b : Expr) := mkApp2 (mkConst ``Nat.add) a b
 private def mulExpr (a b : Expr) := mkApp2 (mkConst ``Nat.mul) a b
 private def bitsExpr (a : Expr) := mkApp (mkConst ``Nat.size) a
+private def signedBitsExpr (a : Expr) := bitsExpr (mkApp (mkConst ``Int.natAbs) a)
+
+private def structuralStep? (value : Expr) : MetaM (Option Expr) := do
+  if let some field ← reduceProj? value.getAppFn then
+    return some ((mkAppN field value.getAppArgs).headBeta)
+  reduceRecMatcher? value
 private def numeralLe (a b : Nat) : MetaM Expr := do
   if a == b then return ← mkAppM ``Nat.le_refl #[mkNatLit a]
   return mkAppN (mkConst ``Nat.le_of_ble_eq_true) #[mkNatLit a,mkNatLit b,← mkEqRefl (mkConst ``Bool.true)]
@@ -62,6 +69,11 @@ private structure Rule where
   coefficient : Nat
   degree : Nat
 
+private def closedNumeral? (value : Expr) : MetaM (Option Nat) := do
+  if let some literal ← getNatValue? value then return some literal
+  if value.hasFVar || value.hasMVar then return none
+  getNatValue? (← whnf value)
+
 private def rules : MetaM (Array Rule) := do
   (← getEnv).constants.foldM (init := #[]) fun found name info => do
     unless name.toString.startsWith "Cryptopals.CurveArithmetic" do return found
@@ -69,8 +81,8 @@ private def rules : MetaM (Array Rule) := do
     unless info.levelParams.isEmpty do return found
     forallTelescopeReducing info.type fun args body => do
       let some bound ← boundType? body | return found
-      let some coefficient ← getNatValue? bound.coefficient | return found
-      let some degree ← getNatValue? bound.degree | return found
+      let some coefficient ← closedNumeral? bound.coefficient | return found
+      let some degree ← closedNumeral? bound.degree | return found
       let .const head _ := bound.cost.getAppFn | return found
       unless head.toString.startsWith "Cryptopals." do return found
       let mut index := none
@@ -124,6 +136,7 @@ private def pack (size cost : Expr) (coefficient degree : Nat) (proof : Expr) : 
 private def weaken (size : Expr) (bound : Growth) (coefficient degree : Nat) : MetaM Growth := do
   unless bound.coefficient ≤ coefficient && bound.degree ≤ degree do
     throwError "Requested constant/degree is too small"
+  if bound.coefficient == coefficient && bound.degree == degree then return bound
   let proof ← mkAppM ``CurveArithmeticPowerModel.weaken #[bound.cost,size,
     mkNatLit bound.coefficient,mkNatLit bound.degree,mkNatLit coefficient,mkNatLit degree,bound.proof,
     ← numeralLe bound.coefficient coefficient,
@@ -151,8 +164,15 @@ private def upperProof (size cost upper : Expr) (bound : Growth) (proof : Expr) 
     mkNatLit bound.coefficient,mkNatLit bound.degree,proof,bound.proof]
   return ⟨cost,bound.coefficient,bound.degree,result⟩
 
+private def equalProof (size cost : Expr) (bound : Growth) (equality : Expr) : MetaM Growth := do
+  let proof ← withLocalDeclD `value (mkConst ``Nat) fun value => do
+    let predicate ← mkLambdaFVars #[value] (mkAppN (mkConst ``CurveArithmeticPowerModel.Bounded)
+      #[value,size,mkNatLit bound.coefficient,mkNatLit bound.degree])
+    mkEqMPR (← mkCongrArg predicate equality) bound.proof
+  return ⟨cost,bound.coefficient,bound.degree,proof⟩
+
 private partial def derive (size : Expr) (conversions : Array Rule) (cost : Expr) (depth : Nat) : BuildM Growth := do
-  if depth > 384 then throwError "Arithmetic expression depth exceeded: {cost}"
+  if depth > 1024 then throwError "Arithmetic expression depth exceeded: {cost}"
   let cost := (← instantiateMVars cost).consumeMData
   if let some bound := (← get).cache[cost]? then return bound
   if (← get).visiting.contains cost then throwError "Cyclic arithmetic expression: {cost}"
@@ -173,8 +193,56 @@ private partial def derive (size : Expr) (conversions : Array Rule) (cost : Expr
 where
   deriveCore (size : Expr) (conversions : Array Rule) (cost : Expr) (depth : Nat) : BuildM Growth := do
     if let some result ← localBound? size cost then return result
+    if let .letE _ _ value body _ := cost then
+      return ← derive size conversions (body.instantiate1 value) (depth+1)
+    let beta := cost.headBeta
+    if beta != cost then return ← derive size conversions beta (depth+1)
+    if let some reduced ← structuralStep? cost then
+      if reduced != cost then return ← derive size conversions reduced (depth+1)
+    if cost.getAppFn.isConstOf ``List.length then
+      let values := cost.getAppArgs.back!
+      let mut equality := none
+      if values.getAppFn.isConstOf ``List.replicate then
+        let args := values.getAppArgs
+        equality := some (← mkAppOptM ``List.length_replicate #[none,some args[args.size-2]!,some args.back!])
+      else if let some (left,right) := pair? values [``List.append,``HAppend.hAppend] then
+        equality := some (← mkAppOptM ``List.length_append #[none,some left,some right])
+      else if values.getAppFn.isConstOf ``List.map then
+        let args := values.getAppArgs
+        equality := some (← mkAppOptM ``List.length_map #[none,none,some args.back!,some args[args.size-2]!])
+      else if values.getAppFn.isConstOf ``List.range then
+        equality := some (← mkAppOptM ``List.length_range #[some values.getAppArgs.back!])
+      if let some equation := equality then
+        let rhs := (← inferType equation).getAppArgs.back!
+        return ← equalProof size cost (← derive size conversions rhs (depth+1)) equation
+      if let .letE _ _ value body _ := values then
+        let expanded ← mkAppM ``List.length #[body.instantiate1 value]
+        return ← derive size conversions expanded (depth+1)
+      let beta := values.headBeta
+      if beta != values then return ← derive size conversions (← mkAppM ``List.length #[beta]) (depth+1)
+      if let some expanded ← unfoldDefinition? values then
+        return ← derive size conversions (← mkAppM ``List.length #[expanded]) (depth+1)
+    if cost.getAppFn.isConstOf ``Function.update then
+      let args := cost.getAppArgs
+      let registers := args[args.size-4]!
+      let write := args[args.size-3]!
+      let value := args[args.size-2]!
+      let read := args[args.size-1]!
+      let first ← derive size conversions value (depth+1)
+      let second ← derive size conversions (mkApp registers read) (depth+1)
+      let c := max first.coefficient second.coefficient
+      let d := max first.degree second.degree
+      let first ← weaken size first c d
+      let second ← weaken size second c d
+      let proof ← mkAppM ``CurveArithmeticRegisterModel.update_bound #[registers,write,value,read,size,
+        mkNatLit c,mkNatLit d,first.proof,second.proof]
+      return ⟨cost,c,d,proof⟩
     if let some value ← getNatValue? cost then
       return ⟨cost,value,0,← mkAppM ``CurveArithmeticPowerModel.constant_bound #[size,mkNatLit value]⟩
+    if cost.getAppFn.isConstOf ``Int.toNat then
+      let integer ← whnf cost.getAppArgs.back!
+      let normalized := mkApp (mkConst ``Int.toNat) integer
+      if normalized != cost then return ← derive size conversions normalized (depth+1)
     let head := cost.getAppFn.constName?
     for rule in conversions do
       if head == some rule.head then
@@ -314,10 +382,13 @@ where
       phase ("model instantiate "++rule.name.toString)
       let proof ← normalizeLinear (← instantiateMVars (mkAppN (mkConst rule.name) args))
       if proof.hasMVar then throwError "Unresolved model premise"
+      phase ("model envelope "++rule.name.toString)
       let result ← if allDirect then pack size cost rule.coefficient rule.degree proof else do
         let radiusProof ← mkAppM ``Nat.le_refl #[chosen]
+        phase ("model rebase "++rule.name.toString)
         let rebased ← mkAppM ``CurveArithmeticSubstitutionModel.rebase #[cost,chosen,size,
           mkNatLit rule.coefficient,mkNatLit c,mkNatLit rule.degree,mkNatLit d,proof,radiusProof]
+        phase ("model pack "++rule.name.toString)
         pack size cost (rule.coefficient*(c+1)^rule.degree) (d*rule.degree) rebased
       modify fun state => {state with usedRules := state.usedRules.push rule.name}
       return some result
@@ -329,9 +400,28 @@ where
       return none
 
   deriveBits (size : Expr) (conversions : Array Rule) (cost value : Expr) (depth : Nat) : BuildM Growth := do
+    if let .letE _ _ bound body _ := value then
+      return ← derive size conversions (bitsExpr (body.instantiate1 bound)) (depth+1)
+    let beta := value.headBeta
+    if beta != value then return ← derive size conversions (bitsExpr beta) (depth+1)
+    if let some reduced ← structuralStep? value then
+      if reduced != value then return ← derive size conversions (bitsExpr reduced) (depth+1)
+    if value.getAppFn.isConstOf ``List.length || value.getAppFn.isConstOf ``Function.update then
+      let bounded ← derive size conversions value (depth+1)
+      let proof ← mkAppM ``CurveArithmeticPowerModel.bit_size #[value,size,
+        mkNatLit bounded.coefficient,mkNatLit bounded.degree,bounded.proof]
+      return ⟨cost,bounded.coefficient,bounded.degree,proof⟩
     if let some literal ← getNatValue? value then
       let width := literal.size
       return ⟨cost,width,0,← mkAppM ``CurveArithmeticPowerModel.constant_bound #[size,mkNatLit width]⟩
+    if value.getAppFn.isConstOf ``Int.toNat then
+      let integer ← whnf value.getAppArgs.back!
+      let normalized := mkApp (mkConst ``Int.toNat) integer
+      if normalized != value then return ← derive size conversions (bitsExpr normalized) (depth+1)
+      let bounded ← derive size conversions value (depth+1)
+      let proof ← mkAppM ``CurveArithmeticPowerModel.bit_size #[value,size,
+        mkNatLit bounded.coefficient,mkNatLit bounded.degree,bounded.proof]
+      return ⟨cost,bounded.coefficient,bounded.degree,proof⟩
     if value.getAppFn.isConstOf ``ite then
       let args := value.getAppArgs
       let first ← derive size conversions (bitsExpr args[3]!) (depth+1)
@@ -378,6 +468,20 @@ where
       return ← upperProof size cost expression (← derive size conversions expression (depth+1)) proof
     if value.getAppFn.isConstOf ``Int.natAbs then
       let integer := value.getAppArgs.back!
+      if integer.getAppFn.isConstOf ``Neg.neg || integer.getAppFn.isConstOf ``Int.neg then
+        let original := integer.getAppArgs.back!
+        let magnitude := signedBitsExpr original
+        let proof ← mkAppM ``CurveArithmeticBitRelations.signed_negation_bits #[original]
+        return ← upperProof size cost magnitude (← derive size conversions magnitude (depth+1)) proof
+      for (operands,conversion,extra) in [
+          (multiplication? integer,``CurveArithmeticBitRelations.signed_product_bits,false),
+          (addition? integer,``CurveArithmeticBitRelations.signed_sum_bits,true),
+          (subtraction? integer,``CurveArithmeticBitRelations.signed_difference_bits,true)] do
+        if let some (left,right) := operands then
+          let total := addExpr (signedBitsExpr left) (signedBitsExpr right)
+          let magnitude := if extra then addExpr total (mkNatLit 1) else total
+          let proof ← mkAppM conversion #[left,right]
+          return ← upperProof size cost magnitude (← derive size conversions magnitude (depth+1)) proof
       let integer ← whnf integer
       if integer.getAppFn.isConstOf ``Int.ofNat then
         return ← derive size conversions (bitsExpr integer.getAppArgs.back!) (depth+1)
@@ -403,8 +507,7 @@ where
 
 elab "arithmetic_bound" tag:ident : tactic => do
   liftMetaTactic fun goal => goal.withContext do
-    IO.FS.writeFile "../outputs/research/mathematics/expression-recursion-frames.log" ""
-    IO.FS.writeFile "../outputs/research/mathematics/expression-construction-phases.log" ""
+    phase ("BEGIN "++tag.getId.toString)
     phase "goal type"
     let type ← instantiateMVars (← goal.getType)
     unless type.getAppFn.isConstOf ``CurveArithmeticPowerModel.Bounded do

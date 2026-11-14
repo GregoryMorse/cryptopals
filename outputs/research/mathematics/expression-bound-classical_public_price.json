@@ -84,11 +84,13 @@
   "Cryptopals.CurvePointInputPrices.csharpAddPrice",
   "Cryptopals.CurvePointInputPrices.programPrice",
   "Cryptopals.CurvePointInputPrices.operationPrice",
+  "Cryptopals.CurveFrobeniusInputPrices.pairProductPrice",
+  "Cryptopals.CurvePointInputPrices.subPrice",
   "Cryptopals.CurvePointInputPrices.negPrice",
   "Cryptopals.SchoofCanonicalNegationWork.budget",
   "Cryptopals.CurvePointInputPrices.addPrice",
   "Cryptopals.CurvePointInputPrices.tailPrice",
-  "Cryptopals.CurveFrobeniusInputPrices.pairProductPrice",
+  "Cryptopals.CurvePointInputPrices.scalePrice",
   "Cryptopals.CurvePointInputPrices.doublePrice",
   "Cryptopals.SchoofUnitCacheLookupWork.equalityBudget",
   "Cryptopals.CurvePointInputPrices.pythonAddPrice",
@@ -201,9 +203,9 @@
   "Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound",
   "Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound",
   "Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound"],
- "nodes": 1339,
+ "nodes": 1326,
  "interpretation":
  "Proof-construction trace only; acceptance requires the source/name/kernel audit. Constants are closed numerals and all unsupported operations fail.",
  "degree": 14,
  "coefficient":
- "141833868333170326800098147188923752733806530155655391726689408899472"}
+ "141833868333170326800595796773813542387041339749024956467548253125936"}

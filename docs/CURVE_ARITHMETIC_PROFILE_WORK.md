@@ -1,7 +1,7 @@
 # Original-input arithmetic profiles and classical bound: partial R10.1 checkpoint
 
 The [receipt](benchmarks/curve-arithmetic-profile-source-checkpoint.json)
-passes **47 exact theorem names in six modules**, with a fresh
+passes **48 exact theorem names in seven modules**, with a fresh
 standard-axiom query. The definition-only expression engine also passes
 source compilation. This completes the size-profile checkpoint E1, not
 complete four-price coverage, R10.1 or A6e.2. The complete uniform classical
@@ -14,6 +14,7 @@ and signed-entry price bounds now pass; the SEA-price application remains open.
 | `CurveArithmeticBitRelations` | Minimum/maximum/successor/predecessor and conditional widths; signed negation, product, sum and difference widths. |
 | `CurveArithmeticOriginalSizeProfile` | Identities with the actual original-entry height, matching value and effective limit; original-entry and canonical profile bounds. |
 | `CurveArithmeticLinearBridge` | Explicit propositional transport of a linear source bound into the degree-one majorant. `Nat.pow_one` must not be assumed definitional. |
+| `CurveArithmeticRegisterModel` | Uniform old/written register-width envelope for every pair of lookup indices. |
 | `CurveArithmeticClassicalEnvelope` | Uniform complete classical price for every host/elementary/odd policy, and its actual original signed-input price wrapper. |
 
 The radius retains field bits, signed coefficient height, verification
@@ -29,12 +30,12 @@ width `n`, with default matching, the radius is exactly
 configuration variables; they do not hide arbitrary growing limits in an
 asymptotic claim depending on `n` alone.
 
-All seven retained source compilations have zero diagnostics. They total
-778.785 compiler seconds: 38 theorem endpoints and the definition-only
+All eight retained source compilations have zero diagnostics. They total
+405.231 compiler seconds: 39 theorem endpoints and the definition-only
 engine at 2048 MiB; nine endpoints at 3072 MiB. The original-entry bridge
 has its retained exact-source 2048 MiB memory failure. The complete classical
 source uses the pinned failed import baseline for its larger initial cap.
-The fresh 47-name query passes at 3072 MiB in 77.732 seconds with standard axioms only.
+The fresh 48-name query passes at 3072 MiB in 11.043 seconds with standard axioms only.
 Active development time was not measured. The query starts above 2048
 using the pinned unchanged import baseline and closure-containment
 evidence; this is **baseline reuse**, not an exact-target 2048 MiB attempt.
@@ -44,23 +45,21 @@ receipts. No fresh combined source rebuild is claimed.
 The expression engine emits ordinary kernel-checked proof terms with
 closed numeral majorant constants. The classical certificate has degree
 14 and coefficient
-`141833868333170326800098147188923752733806530155655391726689408899472`.
+`141833868333170326800595796773813542387041339749024956467548253125936`.
 Both values are checked by `rfl` examples in the fresh audit source, in
 addition to querying the two exported bound theorems. They are chosen
 before all input quantifiers and are independent of observed executions.
-The proof-construction trace records 1,339 nodes, 54 existing conversion
-rules and 147 unfolded source definitions; those counts corroborate the
+The proof-construction trace records 1,326 nodes, 54 existing conversion
+rules and 149 unfolded source definitions; those counts corroborate the
 checked theorem and do not replace it.
 
-E1-E2 are checked components. The earlier classical recursion failure was
-resolved by the explicit degree-one bridge, without changing a coefficient,
-exponent or cost-model premise. Its development logs remain retained.
-`CurveArithmeticSeaEnvelope` is an excluded draft: its default proof hit
-the heartbeat budget, and the supplied-limit proof needs normalization
-before matching the original `Int.toNat` bound. It contributes no accepted
-names. E3 must finish both SEA cases; E4 the full semantic primitive/producer
-mapping. F then audits the complete R10.1 model. See the
-[ordered work cards](PURE_MATH_ROUNDS.md).
+This remains the E1-E2 component receipt. The [complete R10.1 model](CURVE_ARITHMETIC_MODEL_WORK.md)
+now supersedes its unfinished-round notice: all four original-input prices,
+full semantic coverage and a fresh 304-name query pass. The earlier SEA
+heartbeat, signed/structural reduction and depth-limit failures are resolved;
+its complete source passes at 4096 MiB after the retained 3072 MiB memory
+failure. The full model receipt, rather than this partial component, closes
+R10.1. End-to-end asymptotic/cardinality exports remain R10.2-R10.3.
 
 No Python/C# source changed or native challenge code ran. The six delegated
 file hashes remain pinned and unchanged. The published combined baseline

@@ -1,0 +1,59 @@
+'Cryptopals.CurveArithmeticExpressionRules.of_le_radius' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.of_upper' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticExpressionRules.canonical_constants' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticExpressionRules.remainder' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticExpressionRules.minimum_left' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticExpressionRules.minimum_right' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticExpressionRules.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.product_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.sum_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.power_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.subtraction_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.division_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.remainder_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.sqrt_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.binary_power_bits' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticExpressionRules.choose_dependent' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticSizeProfile.radius_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.fields_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.original_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.coefficient_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.raw_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.default_matching' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.supplied_matching' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.signed_height_canonical' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.canonical_default_radius' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.canonical_default_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticSizeProfile.classical_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.minimum_bits_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.minimum_bits_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.maximum_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.predecessor_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.successor_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.conditional_bits' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.signed_negation_bits' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.signed_product_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.signed_sum_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticBitRelations.signed_difference_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.source_height' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.source_matching_value' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.source_effective_matching' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.entry_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.source_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.canonical_source_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveArithmeticLinearBridge.of_linear' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticClassicalEnvelope.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

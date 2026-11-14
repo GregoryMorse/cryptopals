@@ -10,14 +10,15 @@ total-failure theorem is conditional on the explicit, empirically supported
 `H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
 are not claimed as proved.
 
-The curve-order mathematical parameter gate A6e.1 is now
-[source-closed](CURVE_COUNTER_PARAMETERS_WORK.md). Both actual original
-entries have finite work bounds, including rejection/sampler abort, and
-correct cardinality after admission on the explicit prime-field domain.
-This does not bound admission rejection/exhaustion or infer primality from
-the predicate Boolean. R10 still owns supported complexity and the scoped
-mathematical probability/paper audit; mixed host/distribution/whole-challenge
-reliability remains delegated. The full 2^-128 objective stays open.
+The curve-order parameter gate A6e.1 and the [fixed arithmetic model
+R10.1](CURVE_ARITHMETIC_MODEL_WORK.md) are source-closed. Both original
+entries have complete finite prices and uniform original-input majorants,
+including rejection/sampler abort, and correct cardinality after admission
+on the explicit prime-field domain. This does not bound admission rejection/
+exhaustion or infer primality from a Boolean. R10.2-R10.3 still export the
+actual asymptotic/cardinality compositions; R10.4 audits every scoped
+probability law, event and total allocation. The [remaining plan](PURE_MATH_ROUNDS.md)
+has 13 acceptance rounds and retains every conditional/delegated boundary.
 
 Challenge 56's actual manual host release now has its complete algorithmic
 bridge in `RC4HostResult56.conditional_finish_failure_128`. It includes

@@ -2,16 +2,16 @@
 
 ## Current mathematical checkpoint - 2026-11-14
 
-**R0-R9 / A6e.1 are source-closed on their stated domains.** The
-[full R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) passes a
-fresh literal-name standard-axiom query of 711 endpoints in 70 modules.
-Both original entries have complete general signed/canonical finite
-prices. Component source checks are reused by exact hash; this is not
-the fresh combined source build. Published combined baseline stays 8,691.
-The [remaining plan](PURE_MATH_ROUNDS.md) has 14 acceptance rounds: nine
-complexity/paper rounds and five registration/build/publication rounds.
-A6e.2 and whole 1-66 acceptance remain open. Older checkpoint counts and
-notices below retain their historical scope.
+**R0-R9 / A6e.1 and R10.1 are source-closed on their stated domains.**
+The [complete arithmetic model](CURVE_ARITHMETIC_MODEL_WORK.md) passes
+304 exact names in 25 mathematical modules and a fresh full standard-axiom
+query. All four original-input price bounds have checked uniform witnesses;
+classical degree 14 and SEA degree 29. Source checks are reused by exact
+hash; this is not R11's fresh combined source build. The published combined
+baseline stays 8,691. The [remaining plan](PURE_MATH_ROUNDS.md) has 13
+acceptance rounds: eight complexity/paper and five publication rounds.
+Next is R10.2. A6e.2 and whole 1-66 acceptance remain open. Older checkpoint
+counts and notices below retain their historical scope.
 
 
 ## Complete signed Atkin candidate source checkpoint — 2026-11-05

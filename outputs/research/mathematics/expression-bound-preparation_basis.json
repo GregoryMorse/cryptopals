@@ -1,0 +1,18 @@
+{"unfolded":
+ ["Cryptopals.CurveGeneratorPreparationPrices.basisPrice",
+  "Cryptopals.CurveGeneratorLayoutBounds.precisionCap",
+  "Cryptopals.CurveGeneratorSeedBounds.jSeed",
+  "Cryptopals.CurveGeneratorSeedBounds.cubeSeed",
+  "Cryptopals.SEAEtaE4Values.cap",
+  "Cryptopals.CurveGeneratorSeedBounds.inverseCap",
+  "Cryptopals.CurveGeneratorSeedBounds.etaSeed"],
+ "rules":
+ ["Cryptopals.CurveArithmeticPreparationModel.j_unit_bound",
+  "Cryptopals.CurveArithmeticSeriesModel.power_height",
+  "Cryptopals.CurveArithmeticSeriesModel.power_bound",
+  "Cryptopals.CurveArithmeticGeneratorControls.generator_preparation_prices_basis_control_price_bound"],
+ "nodes": 60,
+ "interpretation":
+ "Proof-construction trace only; acceptance requires the source/name/kernel audit. Constants are closed numerals and all unsupported operations fail.",
+ "degree": 28,
+ "coefficient": "8292184011889663212381152582560172069080477798"}

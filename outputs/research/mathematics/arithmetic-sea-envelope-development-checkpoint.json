@@ -11,18 +11,21 @@
     "diagnosticLines": 29
   },
   "sourceAndEvidenceSha256": {
-    "lean/CurveArithmeticSeaEnvelope.lean": "57c1c473f48df50c1483b0edef0f6ddfbfea8b672158c0f3987525ff77ec2df6",
-    "lean/CurveArithmeticExpressionEngine.lean": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
-    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "8734fee28ed503f286439507a420164356f15b221a842793e3764982583ee22a",
-    "outputs/research/mathematics/sea-envelope-initial-memory-basis.json": "321d9e14f8204968a42a7ceef5874d0c97383123dc77c70efd35b130909c4ba0",
     "outputs/research/mathematics/arithmetic-sea-development-57c1c473f48d-5805a31ec72c.json": "0e9d1a7917eec8b5f0c59b6b83661cc2cbb443eec9c26e76244a094fb7160401",
     "outputs/research/mathematics/arithmetic-sea-development-57c1c473f48d-5805a31ec72c.log": "6e4c677a511cb549b0227a1ddad63bae5cc1479c1f51d680b0e55ebcb46472bc",
     "outputs/research/mathematics/arithmetic-sea-development-57c1c473f48d-5805a31ec72c-expression-construction-phases.log": "b03436c4f8476dbade252db1fc2136acf3545dc7f5008f1d7ef704e8234b1b49",
-    "outputs/research/mathematics/arithmetic-sea-development-57c1c473f48d-5805a31ec72c-expression-recursion-frames.log": "112629389c81e7c8fe545c986965f824204edc000c5dd77caf84e15f4c0b8a6a"
+    "outputs/research/mathematics/arithmetic-sea-development-57c1c473f48d-5805a31ec72c-expression-recursion-frames.log": "112629389c81e7c8fe545c986965f824204edc000c5dd77caf84e15f4c0b8a6a",
+    "outputs/research/mathematics/arithmetic-e2-a86eefc7/lean/CurveArithmeticSeaEnvelope.lean": "57c1c473f48df50c1483b0edef0f6ddfbfea8b672158c0f3987525ff77ec2df6",
+    "outputs/research/mathematics/arithmetic-e2-a86eefc7/lean/CurveArithmeticExpressionEngine.lean": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
+    "outputs/research/mathematics/arithmetic-e2-a86eefc7/docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "8734fee28ed503f286439507a420164356f15b221a842793e3764982583ee22a",
+    "outputs/research/mathematics/arithmetic-e2-a86eefc7/outputs/research/mathematics/sea-envelope-initial-memory-basis.json": "321d9e14f8204968a42a7ceef5874d0c97383123dc77c70efd35b130909c4ba0"
   },
   "acceptedTheoremNames": [],
   "reason": "Default certificate reached 4000000 heartbeats; supplied certificate needs Int.toNat operand normalization before matching its known size. Later unknown/sorry diagnostics are consequences of the failed definitions and are not accepted.",
   "next": "Normalize Int.toNat operands before unfolding, skip unchanged-majorant weakening, preserve per-invocation diagnostics, then recheck the actual default proof cost. Both Option cases and signed raw width remain required.",
   "completeR101": false,
-  "completeGoal": false
+  "completeGoal": false,
+  "historical": true,
+  "currentSeaBoundPassed": true,
+  "supersededBy": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json"
 }

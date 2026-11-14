@@ -1,1 +1,1 @@
-{"module": "AuditCurveArithmeticProfileCheckpoint", "exitCode": 0, "sourceStableDuringCompilation": true, "memoryCapMiB": 3072, "seconds": 77.732, "sourceSha256": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd", "diagnosticLines": 59}
+{"module": "AuditCurveArithmeticProfileCheckpoint", "exitCode": 0, "sourceStableDuringCompilation": true, "memoryCapMiB": 3072, "seconds": 11.043, "sourceSha256": "dca3aac14b3aeabf72be46e3248c3457eb05056f71b6402e01e6a5929ec2d2ab", "diagnosticLines": 60}

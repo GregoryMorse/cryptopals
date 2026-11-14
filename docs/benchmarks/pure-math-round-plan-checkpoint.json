@@ -1,28 +1,19 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 14,
-  "detailedWorkCards": 14,
+  "remainingExecutionRounds": 13,
+  "detailedWorkCards": 13,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    11.25,
-    24.0
+    9.25,
+    20.0
   ],
-  "inputAnchorFiles": 37,
-  "explicitExitChecks": 14,
-  "currentArithmeticImplementationBatches": 6,
-  "currentArithmeticOrderedTasks": [
-    "E1",
-    "E2",
-    "E3",
-    "E4",
-    "F"
-  ],
-  "remainingArithmeticOrderedTasks": [
-    "E3",
-    "E4",
-    "F"
-  ],
+  "inputAnchorFiles": 31,
+  "explicitExitChecks": 13,
+  "currentArithmeticImplementationBatches": 0,
+  "currentArithmeticOrderedTasks": [],
+  "remainingArithmeticOrderedTasks": [],
+  "closedR101": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -145,22 +136,6 @@
     66
   ],
   "roundContracts": [
-    {
-      "round": "R10.1",
-      "inputAnchors": [
-        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
-        "lean/CurveOriginalFinitePrices.lean",
-        "lean/CurveCanonicalSeaPrices.lean",
-        "lean/CurveGlobalControllerInputPrices.lean",
-        "lean/SchoofSignedProductWork.lean",
-        "lean/CurveGeneratorSeriesPrices.lean",
-        "lean/SchoofFreshOddResidueWork.lean",
-        "lean/CurveAuxiliaryOriginalPrices.lean",
-        "docs/RESEARCH_PAPERS.md"
-      ],
-      "exitCheck": "Each primitive family occurring in either R9 formula has a proved conversion in the same declared model. Record unbounded mathematical/Python arithmetic separately from the finite native representability domain.",
-      "paperIds": []
-    },
     {
       "round": "R10.2",
       "inputAnchors": [
@@ -367,15 +342,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T14:56:23.202905+00:00",
+  "recordedAtUtc": "2026-11-14T16:07:34.743065+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.1",
+  "nextExecutionRound": "R10.2",
   "statePlanningProjection": {
-    "planSha256": "89d755c5fc6e12ab5b6f3ce3418cd52ee0aef3bc256467cb703ba231354636a6",
-    "nextExecutionRound": "R10.1",
-    "remainingExecutionRounds": 14,
+    "planSha256": "83b75d588d0a3a2bcbd6a3aa1fafd1da5def81438ea0e3dbe394977f55d509d9",
+    "nextExecutionRound": "R10.2",
+    "remainingExecutionRounds": 13,
     "executionRoundIds": [
-      "R10.1",
       "R10.2",
       "R10.3",
       "R10.4a",
@@ -391,8 +365,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      11.25,
-      24
+      9.25,
+      20
     ],
     "paperInventoryIds": [
       "P1",
@@ -446,31 +420,36 @@
       "R9.3",
       "R9.4",
       "R9.5"
+    ],
+    "completeR101": true,
+    "completedR10ExecutionRounds": [
+      "R10.1"
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "89d755c5fc6e12ab5b6f3ce3418cd52ee0aef3bc256467cb703ba231354636a6",
-    "docs/PURE_MATH_NEXT.md": "76bbf253f2cee65117211c2f6741ea46c1ea95e681fef549317f8aad18012040",
-    "docs/MATHEMATICAL_GAPS.md": "55eb36175b52ad351a8a2e5b0320b6d95515f1f1a6eef18aa50ddcee9bcf6f85",
-    "docs/REMAINING_GAPS.md": "a802756ead666c6a9c274a78f91604dbc705f0c7212690124e88be22ae8ced71",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "2458ee06e4dfbbedc2159eea2186f5d2f1114b8f0e1c7095087354f66a17c6de",
-    "docs/RESEARCH_PAPERS.md": "043a5998417e8f2a5eff1b621f560c21c70b2ff33f70b7a2179e5dffca52ed61",
-    "docs/SEA_CONTROLLER_WORK.md": "6127035e9b164e41bef8cd3279d28bbe2366176fa3fa4e765c68c5ddef30991f",
+    "docs/PURE_MATH_ROUNDS.md": "83b75d588d0a3a2bcbd6a3aa1fafd1da5def81438ea0e3dbe394977f55d509d9",
+    "docs/PURE_MATH_NEXT.md": "c77a74ce93860b526031018f241b8e03ea971ed8f69ea7622a5e1eeafcdaaa31",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "2948dd1cd97977bdf2d739ea5b155cae94f5cfa559ba63df7bf351dd4e31ff00",
+    "docs/MATHEMATICAL_GAPS.md": "26b90ce58a2ddc817b61df12ed35078938e91db3296d807eb8e955b620901425",
+    "docs/REMAINING_GAPS.md": "e5dd13fc88bab5c840abf3cd77b7388861bafa8593c9163c6fde988348a0db58",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "34ab9e44bbe58318bb9ee6d676777ac0fcef8b3456e7115d02a3c4d781c6be6c",
+    "docs/RESEARCH_PAPERS.md": "ced4f8fe0cd8af8e0600b7aeedb9bf099c2aa0935baa8bc57ab8aef31959c0df",
+    "docs/SEA_CONTROLLER_WORK.md": "48874f78686f391071ddce9876d6a9218db985fe11deb62ad9250ebcefc7e7bc",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "0f1dd69fdc3b0a397757fd628918388e60e8f67db334828a689bb428cbb9eca6",
-    "outputs/research/mathematics/snapshot_round_plan.py": "25abb8c84c0706548131f27aaa0964610996806bca692f1dbbdf943f793ecfcf",
-    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "8734fee28ed503f286439507a420164356f15b221a842793e3764982583ee22a",
-    "docs/CURVE_ARITHMETIC_PROFILE_WORK.md": "91699b7f65226998ef28d9720b545efc4d0b87d2a78f75019359c5db992f1d60"
+    "scripts/check_pure_math_round_plan.py": "02944a5baa7ce21a7c10ca76368025faa4adc635354854fd585a8dc2f65913d0",
+    "outputs/research/mathematics/snapshot_round_plan.py": "9d6920dd4da4546205c92ddd5d5d262233447c7e9a69735f9d34c7a555c2a8fb",
+    "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json": "eb97bde12cfeebbce5e6165a4c677959d8dfc41ea3a62f748cdee0357646afb4",
+    "docs/CURVE_ARITHMETIC_MODEL_WORK.md": "1a9eeb022af4376e22413b891c53b5428a4118d45977f2c96d9445a7f5d0961c"
   },
-  "sourceCheckpointCommit": "2fa1e0c43f0fd4e8a66c914eb97cbe0ab9f8fc9a",
+  "sourceCheckpointCommit": "a86eefc7884c1902fb22d61c92abbb2ac49903ef",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 9,
+    "R10": 8,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_ARITHMETIC_PROFILE_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_ARITHMETIC_MODEL_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -487,6 +466,7 @@
   "completeR94": true,
   "completeR95": true,
   "completeR9": true,
+  "completeR101": true,
   "completeMathematics": false,
   "completeGoal": false
 }

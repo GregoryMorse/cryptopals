@@ -53,6 +53,7 @@
  Classical.choice,
  Quot.sound]
 'Cryptopals.CurveArithmeticLinearBridge.of_linear' depends on axioms: [propext]
+'Cryptopals.CurveArithmeticRegisterModel.update_bound' depends on axioms: [propext]
 'Cryptopals.CurveArithmeticClassicalEnvelope.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound' depends on axioms: [propext,
  Classical.choice,

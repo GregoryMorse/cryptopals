@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R9.5 on 2026-11-14. These are completed work cards and
+Archived through R10.1 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 14-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 13-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -838,3 +838,117 @@ R10.1, R10.3 and R10.5 exits. Required paper omissions need exact statements
 and explicit additional repair/count/forecast changes, never an unbounded
 task inside a mapping row. R10.4e additionally requires an explicit 1-66
 mathematical-obligation crosswalk, including challenges without a paper.
+
+## Closed R10.1 arithmetic model - 2026-11-14
+
+The full [model receipt](benchmarks/curve-arithmetic-model-source-checkpoint.json) passes 304 exact names in 25 mathematical modules, two definition-only modules and 2,698 unchanged prerequisites. Fresh full standard-axiom query: 11.132 seconds at 3072 MiB. Source endpoints: 147 at 2048 MiB, 153 at 3072 MiB, four at 4096 MiB, with memory evidence retained. All four original-input prices and the complete semantic model map pass. Source checks are reused by exact hash; R11 remains the fresh combined build.
+
+The following work card is archived from the development plan. Its intermediate failure descriptions and pending fields are historical; all A-F gates now pass. Retiring its 2-4-hour remaining allowance leaves 13 acceptance rounds and 9.25-20 provisional focused hours plus builds. Active historical development time was not measured.
+
+### R10.1 — fixed implemented cost model
+
+**Dependency:** Complete R9 finite formulas and actual primitive schedules.
+
+**Input anchors:** `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `lean/CurveOriginalFinitePrices.lean`, `lean/CurveCanonicalSeaPrices.lean`, `lean/CurveGlobalControllerInputPrices.lean`, `lean/SchoofSignedProductWork.lean`, `lean/CurveGeneratorSeriesPrices.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/CurveAuxiliaryOriginalPrices.lean`, `docs/RESEARCH_PAPERS.md`.
+
+**Deliverable:** Declared bit-operation model, size variables, comparison/monotonicity lemmas and asymptotic conversions for every primitive family.
+
+**Validation:** Each conversion has a domain and explicit threshold/constants or a formal eventual witness. Separate schoolbook and faster reference models; no unsupported exponent.
+
+**Exit check:** Each primitive family occurring in either R9 formula has a proved conversion in the same declared model. Record unbounded mathematical/Python arithmetic separately from the finite native representability domain.
+
+**Evidence:** Retain `docs/CURVE_ARITHMETIC_MODEL_WORK.md` and
+`docs/benchmarks/curve-arithmetic-model-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R10.2.
+
+1. Enumerate the primitive integer/polynomial/retained-work schedules
+   actually used by R9's two complete formulas.
+2. Fix n=field bits, signed height H, verification terms, effective
+   matching limit, raw matching-input width, admission rounds and sampler
+   cap in the declared model. Prove comparison/monotonicity conversions;
+   specialize canonical/default settings only with explicit bounds.
+3. Supply explicit thresholds/constants or formal eventual witnesses
+   for converting each finite budget to its supported asymptotic form.
+4. Record which literature bounds require faster arithmetic than the
+   implementation. Do not advertise an FFT exponent for schoolbook work.
+
+#### R10.1 implementation batches and exact stopping points
+
+These batches subdivide the current acceptance round; they do not add
+acceptance rounds, and a compiler invocation is not a completed batch.
+Finish coherent batches across context boundaries. The exact candidate
+names live in the retained `arithmetic-primitive-frontier.json` planning
+inventory; that inventory must never be presented as a coverage proof.
+
+| Order | Work batch | Concrete completion test |
+| --- | --- | --- |
+| A | Uniform majorant algebra; scalar/inverse, polynomial/Karatsuba/division/gcd, powering, series, group and prepared-reducer conversions. | Check the current eight source modules and all 88 literal theorem names; save a partial component receipt. This does not accept R10.1. |
+| B | Elementary classical/selector/entry/controller costs: comparisons, copies, counters, guards, integer-square-root policy, cache and CRT administration. Initial inventory: 64 candidates. | Every candidate in this family has an exact conversion theorem or an evidenced alias/producer mapping. Bound operands by bit size when their values are unbounded; do not replace `p.size <= size` with `p <= size`. |
+| C | Remaining generator, series, Elkies, Atkin and kernel control costs. Initial inventory: 73 candidates. | Classify every remaining elementary candidate and prove its conversion. Reuse A and B for subcalls; keep generated widths/heights and both host schedules explicit. |
+| D | Non-elementary producers: context validation/reduction, raw integer powers, report accessors and concrete arithmetic-program dictionaries. Six special leaf/alias candidates plus their actual producer laws. | A producer theorem justifies each consumed fee/height. No arbitrary dictionary fee, returned report cost or successful intermediate state is assumed small. Already covered aliases are mapped to the existing theorem instead of reproved. |
+| E | Original-input size profile and complete primitive coverage. | Define the multivariate envelope from `n,H,verification,matching,raw matching width,admission rounds,sampler cap`; map every reachable primitive in all four public prices to A-D. Treat structural/composition nodes separately and reject every unclassified primitive. Preserve numeric-exponent versus exponent-bit-length distinctions. |
+| F | Full R10.1 acceptance and commit. | Fresh exact-name standard-axiom query for the complete model, source/dependency/configuration pins, explicit thresholds/constants, branch/all-outcome and native-domain review; publish the full model map/receipt only now. Continue R10.2 immediately. |
+
+For B-C, a kernel-checked arithmetic tactic is permitted for routine
+polynomial inequalities. It must emit ordinary checked proof terms with
+closed, input-independent constants/exponents; unsupported operations
+must fail rather than become assumptions. Do not build an open-ended
+automation framework when a coherent direct proof batch is cheaper.
+
+The full model receipt must distinguish proved arithmetic conversion,
+complete primitive coverage and the later end-to-end R10.2/R10.3 theorem.
+A count of definitions, a syntactic traversal or a finite test cannot
+replace any of these. All current candidate names must receive a recorded
+disposition even if the final semantic primitive frontier is smaller.
+
+**Current checked component:** [batch A](CURVE_ARITHMETIC_PRIMITIVES_WORK.md)
+passes all 88 literal names/eight source modules and a fresh standard-axiom
+query at 2048 MiB. The [control/producer component](CURVE_ARITHMETIC_CONTROLS_WORK.md)
+passes 161 further literal names/eight modules, covering all 64 B and 73 C
+targets, 24 related producer/dependency contracts and all six special
+candidate dispositions. Both component receipts remain partial R10.1
+evidence. Next E must derive the original-input size profile and complete
+semantic primitive mapping; F must then accept the whole model. A disposal
+of the initial lexical frontier alone cannot close either gate.
+
+#### R10.1 E-F: ordered remaining proof tasks
+
+These are work packages within R10.1, **not extra acceptance rounds**.
+E1-E2 are checked. Complete E3 through F consecutively; a short compiler
+run is not a package. The partial receipt cannot stand in for E3-E4.
+
+| Task | Exact input and required result | Exit and next task | Remaining focused hours |
+| --- | --- | --- | ---: |
+| E1 | `CurveArithmeticSizeProfile`, `CurveArithmeticOriginalSizeProfile`, expression/bit rules, the explicit linear bridge and the definition-only engine. Retain all seven original size coordinates and the actual source-height/effective-limit identities. | Passed source checks and the combined E1-E2 literal 47-name standard-axiom query; retained `CURVE_ARITHMETIC_PROFILE_WORK.md` and its partial receipt. The unfinished SEA envelope is excluded. Then E2. | Checked; excluded from remaining allowance |
+| E2 | `CurveOriginalFinitePrices.classicalPrice` and `CurveOriginalSignedInputs.price`. Uniform bound `C*(S+1)^D` for all host/elementary/odd policies, with `p.size,H,rounds,cap <= S`, followed by signed-entry substitution. | Passed source/kernel and exact-name checks; closed C and D=14 checked by `rfl` in the audit. No observed fee assumed. Then E3. | Checked; excluded from remaining allowance |
+| E3 | `CurveOriginalFinitePrices.seaPrice` and `CurveCanonicalSeaPrices.price`. Cover both raw-limit cases (`none`, `some z`), raw signed widths, verification terms, both policies, rejected work and exact fallback. | Uniform constants for both cases, joined by proved weakening; original signed and canonical wrappers. Keep prime-field assumptions explicit and public limits in the multivariate radius. Then E4. | 1.25–2.5 |
+| E4 | The four public root definitions, E2-E3 proof terms/traces, A-D conversions and the retained candidate inventory. | Every consumed primitive has an exact checked conversion and original-input producer; every alias/structural node has a disposition. Reconcile all 143 initial candidates without treating lexical reachability as proof. Then F. | 0.25–0.5 |
+| F | Union of all R10.1 checked components, source/configuration/dependency pins, native representability and branch-domain review. | Fresh complete exact-name standard-axiom query and full model receipt; close R10.1, commit, reforecast and start R10.2. Source checks reused by hash must be labelled as reused. | 0.5–1 |
+| **Remaining R10.1** | **E3-E4 and F** | **All four public prices covered before acceptance** | **2–4** |
+
+**Closed E2 and current E3 failure.** The classical recursion failure was
+isolated at a linear convolution-width bound. An explicit `Nat.pow_one`
+bridge fixes the conversion without changing its mathematical bound. Both
+complete classical wrappers now pass source and exact-name checks.
+`CurveArithmeticSeaEnvelope.lean` remains excluded: the default proof hit
+4,000,000 heartbeats; the supplied proof needs the `Int.toNat` operand
+normalized before matching its original-input bound. Preserve both cases,
+the raw signed width and effective-limit coordinates. Normalize the known
+operand before unfolding the recursor, remove redundant same-majorant
+weakening, then recheck the actual failure. Retain phase diagnostics for
+each invocation rather than letting the second case overwrite the first.
+Any larger heartbeat budget must cite the observed larger proof graph.
+Direct named intermediate bounds remain an option if cheaper than the
+constructor. The E3 mathematical contract cannot be weakened.
+
+For E2-E3, create coefficient/degree witnesses **before** quantifying over
+inputs, and require closed numeral assignments. A coefficient equal to a
+particular observed run cost is not a uniform complexity theorem. Preserve
+large field values through width laws, bound `min` from its genuinely small
+side, and distinguish raw integer powering from modular exponent-bit work.
+Do not silently drop the signed `some z < 0` validation branch or replace
+an arbitrary public limit by its default. A successful proof-construction
+trace alone is not acceptance; audit the exported kernel theorems.

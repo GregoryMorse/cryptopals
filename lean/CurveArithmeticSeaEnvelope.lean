@@ -1,4 +1,5 @@
 import CurveArithmeticClassicalEnvelope
+import CurveArithmeticPreparationModel
 
 set_option autoImplicit false
 set_option Elab.async false

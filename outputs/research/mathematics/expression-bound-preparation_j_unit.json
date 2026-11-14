@@ -1,0 +1,28 @@
+{"unfolded":
+ ["Cryptopals.CurveGeneratorPreparationPrices.jUnitPrice",
+  "Cryptopals.SEAEtaE4Work.budget",
+  "Cryptopals.CurveGeneratorLayoutBounds.precisionCap",
+  "Cryptopals.SEAEtaE4Work.bodyBudget",
+  "Cryptopals.SEAEtaE4Work.bits",
+  "Cryptopals.SEAEtaE4Values.cap",
+  "Cryptopals.SEAEtaE4Work.scalarBits",
+  "Cryptopals.SEAEtaE4Work.indexBits",
+  "Cryptopals.SEAEtaE4Work.rowBudget",
+  "Cryptopals.CurveGeneratorPreparationPrices.eulerPrice",
+  "Cryptopals.SEAEtaEulerWork.visitBudget",
+  "Cryptopals.SEAEtaEulerBounds.bits",
+  "Cryptopals.CurveGeneratorSeedBounds.etaSeed",
+  "Cryptopals.CurveGeneratorSeedBounds.cubeSeed",
+  "Cryptopals.CurveGeneratorSeedBounds.inverseCap"],
+ "rules":
+ ["Cryptopals.CurveArithmeticGeneratorControls.eta_e4_unit_bound",
+  "Cryptopals.CurveArithmeticGeneratorControls.eta_euler_unit_bound",
+  "Cryptopals.CurveArithmeticSeriesModel.power_bound",
+  "Cryptopals.CurveArithmeticSeriesModel.power_height",
+  "Cryptopals.CurveArithmeticSeriesModel.inverse_bound",
+  "Cryptopals.CurveArithmeticSeriesModel.multiplication_bound"],
+ "nodes": 107,
+ "interpretation":
+ "Proof-construction trace only; acceptance requires the source/name/kernel audit. Constants are closed numerals and all unsupported operations fail.",
+ "degree": 12,
+ "coefficient": "11409151965172069080477655"}

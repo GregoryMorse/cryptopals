@@ -1,0 +1,22 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:27:4: error: Arithmetic expression depth exceeded: (CurveQuotientTargetInputPrices.prices p.size
+      (CurveAuxiliarySharpProduct.bound p + 1)
+      (CurveGeneratorCoreInputs.outputCap p.size (CurveAuxiliarySharpProduct.bound p) verification)
+      (CurveAuxiliarySharpProduct.bound p + 2) (CurveAuxiliarySharpProduct.bound p + 1)).unary
+  (SEAProgramWork.Unary.power 6)
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:23:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:40:4: error: Arithmetic expression depth exceeded: (CurveQuotientTargetInputPrices.prices p.size
+      (CurveAuxiliarySharpProduct.bound p + 1)
+      (CurveGeneratorCoreInputs.outputCap p.size (CurveAuxiliarySharpProduct.bound p) verification)
+      (CurveAuxiliarySharpProduct.bound p + 2) (CurveAuxiliarySharpProduct.bound p + 1)).unary
+  (SEAProgramWork.Unary.power 6)
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:36:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ

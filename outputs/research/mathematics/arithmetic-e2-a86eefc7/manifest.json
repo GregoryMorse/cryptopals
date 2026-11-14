@@ -1,0 +1,39 @@
+{
+  "historicalAcceptedCheckpoint": true,
+  "sourceCommit": "a86eefc7",
+  "theorems": 47,
+  "files": {
+    "lean/CurveArithmeticExpressionEngine.lean": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/lean/CurveArithmeticExpressionEngine.lean",
+      "sha256": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79"
+    },
+    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
+      "sha256": "8734fee28ed503f286439507a420164356f15b221a842793e3764982583ee22a"
+    },
+    "lean/AuditCurveArithmeticProfileCheckpoint.lean": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/lean/AuditCurveArithmeticProfileCheckpoint.lean",
+      "sha256": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd"
+    },
+    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.json": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.json",
+      "sha256": "d9c1897ee5eb3841941dae3ce0c2b0269d157401e66e984605f53e59a2450841"
+    },
+    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.log": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.log",
+      "sha256": "37cbdaa6517cbef71b17527063a211d358a3524a916a35f8f5b8cfeffaa6c999"
+    },
+    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/outputs/research/subgroup57/CurveArithmeticExpressionEngine.json",
+      "sha256": "e4b63ecce4aca3708d832756a7efd08d970251e56bea2ab3f9da8e98383bce40"
+    },
+    "lean/CurveArithmeticSeaEnvelope.lean": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/lean/CurveArithmeticSeaEnvelope.lean",
+      "sha256": "57c1c473f48df50c1483b0edef0f6ddfbfea8b672158c0f3987525ff77ec2df6"
+    },
+    "outputs/research/mathematics/sea-envelope-initial-memory-basis.json": {
+      "archive": "outputs/research/mathematics/arithmetic-e2-a86eefc7/outputs/research/mathematics/sea-envelope-initial-memory-basis.json",
+      "sha256": "321d9e14f8204968a42a7ceef5874d0c97383123dc77c70efd35b130909c4ba0"
+    }
+  }
+}

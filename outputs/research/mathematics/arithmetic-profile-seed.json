@@ -5,9 +5,10 @@
     "lean/CurveArithmeticBitRelations.lean": "7f89a2d6f164491821146539f111791ec50ffe8099abc1e9c86285a80dbaa5bc",
     "lean/CurveArithmeticOriginalSizeProfile.lean": "5cb785bf47a43fe09b864f812a7f1681f2eceebc6eb86ea0c11c1de04a58cfe0",
     "lean/CurveArithmeticLinearBridge.lean": "9e5d48f15c42725d21e9de50c6c6fd2372972b5a0d420e89d3445f1718889fe6",
+    "lean/CurveArithmeticRegisterModel.lean": "811c78eede0d07e5c79f5845b00da70ad1b1443bdc068befdfd885f0d20534ac",
     "lean/CurveArithmeticClassicalEnvelope.lean": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
-    "lean/CurveArithmeticExpressionEngine.lean": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
-    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd"
+    "lean/CurveArithmeticExpressionEngine.lean": "98d6f659f534d7786403cac1f88ee473a06ec88eb9627bbc7d5cf2f7308dba00",
+    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "dca3aac14b3aeabf72be46e3248c3457eb05056f71b6402e01e6a5929ec2d2ab"
   },
   "prerequisiteSourceSha256": {
     "lean/CurveArithmeticPowerModel.lean": "b8de65743291b45d68637a3df250e614eca94d63e4d8bfb063395aa65e6f1020",
@@ -2756,14 +2757,16 @@
     "outputs/research/mathematics/observation-CurveArithmeticOriginalSizeProfile-5cb785bf47a4-2048-attempt.log": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113",
     "outputs/research/subgroup57/CurveArithmeticLinearBridge.json": "87e66f9986fa7eda581809ebd8744bcf2f2de157c6abcab3aa233a24cb43b139",
     "outputs/research/subgroup57/CurveArithmeticLinearBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.json": "4f5be5c6ad467c7352866ff328022537cdf1b8ee148e37af88de9d4b16a6c3ec",
+    "outputs/research/subgroup57/CurveArithmeticRegisterModel.json": "da21e00a3da8b6d897b630f8f3fb0bece0f24e2b02c53ae0aa7a472b90f973d1",
+    "outputs/research/subgroup57/CurveArithmeticRegisterModel.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.json": "d86b5e5858aee1880e52bb2817f554cc6f047c3da28cac1410759b866d7bf23d",
     "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "e4b63ecce4aca3708d832756a7efd08d970251e56bea2ab3f9da8e98383bce40",
+    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "6614cc3fc0a989ae252d4699b9d9650c8f9939d1c21b5bff11a2a75b81bdd013",
     "outputs/research/subgroup57/CurveArithmeticExpressionEngine.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "profileEvidenceSha256": {
     "outputs/research/mathematics/classical-envelope-initial-memory-basis.json": "81f0cae2bcac9a0edc05169489e11f3d9fe913c06408b18ee5b50837e1518ca6",
-    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "2abf4470f610b7906ab59eb3c66572de49cf4e68d3cf81c65b6f87df272594a3",
-    "outputs/research/mathematics/expression-bound-classical_public_price.json": "f60a2d3ba04b3000905737b6f2d6b7e3f99a1580c824c02a5672dc7846848967"
+    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "2bd660e743a2257094b801478fff3bec5f72cf7af564cad147e8a3b70fb9b488",
+    "outputs/research/mathematics/expression-bound-classical_public_price.json": "a0bae56f3b0102b8bd347b38aa4714b681172d99403baa7246b312e17f1c293c"
   }
 }

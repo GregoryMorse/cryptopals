@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:27:4: error: Unsupported external arithmetic expression: (List.replicate (max 4 (CurveAuxiliarySharpProduct.bound p + 1)) 0).length
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:23:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:40:4: error: Unsupported external arithmetic expression: (List.replicate (max 4 (CurveAuxiliarySharpProduct.bound p + 1)) 0).length
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:36:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
