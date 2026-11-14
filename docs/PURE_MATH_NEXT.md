@@ -1,61 +1,68 @@
 # Remaining pure mathematics
 
 **Current round: R10.4a2. 12 acceptance rounds remain.** Follow the
-[ordered cards](PURE_MATH_ROUNDS.md) without routine confirmation.
-R10.4a1 now closes; the P1-P15 scope audit remains open until its beam
-repair and complete result manifest pass. Preserve the P1-P14 inspection
-and fresh foundational build instead of restarting unrelated proofs.
+[ordered cards](PURE_MATH_ROUNDS.md). The full R10.4a2 gate remains open;
+do not mistake its checked component for completed concrete admission.
 
-## Latest checked exit
+## Latest checked component
 
-The [manual LZSS package](LZSS_PROGRAM_WORK.md) has 70 exact names in seven
-modules and eleven unchanged project prerequisites. All sources pass at
-2048 MiB with zero diagnostics; their compiler time totals 9.073 seconds.
-The fresh full standard-axiom query passes at 2048 MiB in 1.075 seconds.
-Theorems cover the actual ordered cache, maximal/oldest-tie scan, complete
-consumption, valid emission, overlapping decode, both native key encodings,
-exact byte-pair rejection and all-finite-input byte round trip. Generated
-compressed length and OTP/CBC length laws are composed. No native code
-changed or ran; protected hashes match and no owned compiler is live.
+The [compression-beam component](COMPRESSION_BEAM_WORK.md) passes **80 exact
+names in 18 modules**, a fresh full standard-axiom query and 17 unchanged
+project prerequisites. All sources/query use 2048 MiB; source diagnostics
+are zero. Final source checks total 225.53 compiler seconds and the query
+takes 12.402 seconds. Development failures are retained separately.
 
-R0-R9 / A6e.1 and R10.1-R10.3 remain closed on their stated domains.
-Published combined baseline stays 8,691; R11 owns the fresh combined audit.
+Proved: complete 67-field scoring, ordered minima/collector equivalence,
+exact earlier-minimum rank, ninth-tie loss, all intermediate prefixes,
+finite beam/rejection/query behavior, executable certificate soundness,
+and its instantiation with the actual manual LZSS and stream/CBC lengths.
+Eleven kernel chunks check every measured profile's shape and both
+channels' strict numerical separation: 44 rows, 2,860 profiles, 185,900
+raw lengths. The static teaching computation passes all 44 unique minima
+in both channels. It loads no challenge/protocol runner or encryption.
 
-## Next actions: R10.4a2
+The kernel table checks **do not prove the cached values' origin in the
+computed actual compressor**. That exact admission/transport remains
+open. No unproved population law or assumed surviving prefix was inserted.
+The C# reference List.Sort may reorder ties; the mathematical counterexample,
+unique-minimum safe case and required stable-selection native handoff are
+recorded. No native source changed; all six delegated hashes match.
+No owned compiler or data computation is live.
 
-1. Read the exact selectors in `Python/Set7/Solution7_51.py` and
-   `CSharp/Set7/Solution7_51.cs`. Formalize the complete lexicographic score,
-   65-alignment sweep, ordered alphabet expansion and first-eight minima.
-2. Prove equivalence of the manual one-pass collector and reference
-   minimum/filter/take; prove exact membership by earlier-minimum rank,
-   bounds and a ninth-tied-candidate counterexample.
-3. Prove the full beam/prefix invariant and empty/non-singleton rejection
-   cases. Define a finite checkable exact-score/rank certificate and prove
-   acceptance implies recovery. Justify any advertised mathematical input
-   domain; a hypothesized surviving prefix or successful host run is not
-   the required proof. Reuse the checked actual manual codec.
-4. Compose the actual length channel and certificate result, pass the
-   full source/name/axiom gate, commit, and return to the complete P1-P15
-   result manifest. Continue the remaining paper rounds and release in order.
+## Next: complete R10.4a2 admission
+
+1. Reuse every current proof and the 44-row data; do not re-run the whole
+   foundational source build. Instantiate exact target/alphabet/row layout
+   and assemble the full trace certificate from the retained positions.
+2. Prove the layout and certificate/score-table transport, then close its
+   admission against the computed manual request/compressor profile.
+   The accepted algorithmic proof route avoids enormous literal replays;
+   it still needs a proved program/representation bridge and an honest
+   distinction between finite computation evidence and kernel facts.
+3. Pass only the changed source checks and final full query; create the
+   planned full `compression-beam-source-checkpoint.json` only after this
+   complete exit passes. Until then retain `completeR104a2=false`.
+4. Then return to the complete P1-P15 result manifest, preserving the
+   inspected P1-P14 work, and continue the remaining paper rounds/release.
 
 | Milestone | Remaining rounds | Required exit |
 | --- | ---: | --- |
-| R10 | 7 | Beam repair, four paper audits, reconciliation and A6e.2 |
+| R10 | 7 | Complete beam admission, four paper audits, reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and handoff |
 
-The remaining allowance is **8.75-19 provisional focused hours plus builds**.
-R10.4a1 retires its 2-4 hours. Review at R10.4a2 and R10.5. Compiler time
-is separate from unmeasured historical active development time. Additional
-required omissions need evidence, a bounded card and count/forecast revision.
+The provisional remaining allowance stays **8.75-19 focused hours plus
+builds**. No card closes or allowance retires here; review at the full
+R10.4a2 exit. Historical active work was not measured. R0-R9 / A6e.1,
+R10.1-R10.3 and R10.4a1 remain closed on their stated domains. Published
+combined baseline remains 8,691; R11 owns the fresh combined publication.
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_lzss_program.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_compression_beam.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
 
-Pure mathematics only. No protected imports/execution, global challenge
-runner, exhaustive RC4 or new remote export. One owned compiler at a time;
-thin closures initially 2048 MiB. Never edit a compiling/queued source.
-Population laws remain explicit hypotheses. C2 is inactive. R10.4a,
-A6e.2, publication and the full 1-66 goal remain open.
+Pure mathematics only; no protected imports/execution, global challenge
+runner, exhaustive RC4 or new export. One owned compiler at a time, thin
+closures initially 2048 MiB. Never edit queued/compiling sources. R10.4a2,
+R10.4a, A6e.2, publication and the complete 1-66 goal remain open.

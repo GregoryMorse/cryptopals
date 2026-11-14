@@ -1,0 +1,198 @@
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:19:11: error: Tactic `rfl` failed: The left-hand side
+  minimum score [] = none
+is not definitionally equal to the right-hand side
+  [] = []
+
+case nil
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+⊢ minimum score [] = none ↔ [] = []
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:20:20: error: unsolved goals
+case cons.none
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+first : α
+rest : List α
+⊢ ¬(match minimum score rest with
+      | none => some (score first)
+      | some best => some (min (score first) best)) =
+      none
+
+case cons.some
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+first : α
+rest : List α
+val✝ : σ
+⊢ ¬(match minimum score rest with
+      | none => some (score first)
+      | some best => some (min (score first) best)) =
+      none
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:56:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [empty] at attained
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:147:9: error: unsolved goals
+case none
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+state : State α σ
+item : α
+bestState : state.best = minimum score []
+winnersState : state.winners = reference score cap []
+computed : minimum score [] = none
+stateBest : state.best = none
+⊢ [item] = List.take cap [item]
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:158:6: error: unsolved goals
+case pos
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : score item < best
+minValue : min best (score item) = score item
+empty : atScore score (score item) items = []
+⊢ [item] = List.take cap [item]
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:167:12: error: Tactic `rfl` failed: The left-hand side
+  (if best < best then { best := some best, winners := [item] }
+    else { best := some best, winners := appendCapped cap state.winners item }).best
+is not definitionally equal to the right-hand side
+  some (min best best)
+
+case pos.left
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : ¬score item < best
+same : score item = best
+minValue : min best (score item) = best
+⊢ (if best < best then { best := some best, winners := [item] }
+      else { best := some best, winners := appendCapped cap state.winners item }).best =
+    some (min best best)
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:168:10: error: unsolved goals
+case pos.right
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : ¬score item < best
+same : score item = best
+minValue : min best (score item) = best
+⊢ (if best < best then { best := some best, winners := [item] }
+      else { best := some best, winners := appendCapped cap (List.take cap (atScore score best items)) item }).winners =
+    List.take cap (atScore score (min best best) items ++ if best = min best best then [item] else [])
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:174:12: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+case neg.left
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : ¬score item < best
+same : ¬score item = best
+minValue : min best (score item) = best
+⊢ True
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:151:68: warning: This simp argument is unused:
+  positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Expected, push, stateBest, minimum, reference, atScore]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:161:32: warning: This simp argument is unused:
+  positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Expected, push, stateBest, improved, next, minValue, reference, at_score_snoc, empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:164:48: warning: This simp argument is unused:
+  improved
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Expected, push, stateBest, ite_false, same, ite_true, reference, next, minValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:164:58: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Expected, push, stateBest, improved, same, ite_true, reference, next, minValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:165:29: warning: This simp argument is unused:
+  minValue
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Expected, push, stateBest, improved, ite_false, same, ite_true, reference, next]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:169:29: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [same, stateWinners, take_snoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:169:53: warning: This simp argument is unused:
+  take_snoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [same, ite_true, stateWinners]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

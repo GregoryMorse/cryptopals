@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\CompressionBeam.lean:67:12: error: Tactic `rfl` failed: The left-hand side
+  runFrom score cap alphabet (0 + second) beam
+is not definitionally equal to the right-hand side
+  runFrom score cap alphabet second (runFrom score cap alphabet 0 beam)
+
+case zero
+σ : Type
+inst✝ : LinearOrder σ
+score : Word → σ
+cap : ℕ
+alphabet : List Byte
+second : ℕ
+beam : List Word
+⊢ runFrom score cap alphabet (0 + second) beam = runFrom score cap alphabet second (runFrom score cap alphabet 0 beam)
+D:\Source\Repos\cryptopals\lean\CompressionBeam.lean:115:12: error: unsolved goals
+case pos.cons.nil
+σ : Type
+inst✝ : LinearOrder σ
+score : Word → σ
+cap : ℕ
+alphabet : List Byte
+length : ℕ
+word : Word
+positive : 0 < length
+first : Word
+computed : run score cap alphabet length = [first]
+⊢ word = first → 0 < length
+D:\Source\Repos\cryptopals\lean\CompressionBeam.lean:204:73: error(lean.unknownIdentifier): Unknown constant `Bool.and_eq_true.mp`

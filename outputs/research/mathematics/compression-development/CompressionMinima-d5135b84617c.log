@@ -1,0 +1,75 @@
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:183:37: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  atScore ?score ?best (?items ++ [?item])
+in the target expression
+  appendCapped cap state.winners item =
+    match some best with
+    | none => []
+    | some best => List.take cap (atScore score best (items ++ [item]))
+
+case pos.right
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+singleFits : [item].length ≤ cap
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : ¬score item < best
+same : score item = best
+minValue : min best (score item) = best
+nextBest : minimum score (items ++ [item]) = some best
+pushEq : push score cap state item = { best := some best, winners := appendCapped cap state.winners item }
+⊢ appendCapped cap state.winners item =
+    match some best with
+    | none => []
+    | some best => List.take cap (atScore score best (items ++ [item]))
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:192:37: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  atScore ?score ?best (?items ++ [?item])
+in the target expression
+  state.winners =
+    match some best with
+    | none => []
+    | some best => List.take cap (atScore score best (items ++ [item]))
+
+case neg.right
+α σ : Type
+inst✝ : LinearOrder σ
+score : α → σ
+cap : ℕ
+positive : 0 < cap
+items : List α
+state : State α σ
+item : α
+bestState : state.best = minimum score items
+winnersState : state.winners = reference score cap items
+singleFits : [item].length ≤ cap
+best : σ
+computed : minimum score items = some best
+stateBest : state.best = some best
+stateWinners : state.winners = List.take cap (atScore score best items)
+next : minimum score (items ++ [item]) = some (min best (score item))
+improved : ¬score item < best
+same : ¬score item = best
+minValue : min best (score item) = best
+nextBest : minimum score (items ++ [item]) = some best
+pushEq : push score cap state item = state
+⊢ state.winners =
+    match some best with
+    | none => []
+    | some best => List.take cap (atScore score best (items ++ [item]))
+D:\Source\Repos\cryptopals\lean\CompressionMinima.lean:210:56: warning: This simp argument is unused:
+  Nat.min_le_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.length_take]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

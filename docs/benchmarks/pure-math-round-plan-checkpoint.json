@@ -337,11 +337,11 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T18:35:44.556332+00:00",
+  "recordedAtUtc": "2026-11-14T19:21:05.174238+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4a2",
   "statePlanningProjection": {
-    "planSha256": "3617c3aa4a78c788c8279b03e9d13918e1b75ae8c03f774610424642e11e42f9",
+    "planSha256": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
     "nextExecutionRound": "R10.4a2",
     "remainingExecutionRounds": 12,
     "executionRoundIds": [
@@ -427,8 +427,8 @@
     "completeR104a1": true
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "3617c3aa4a78c788c8279b03e9d13918e1b75ae8c03f774610424642e11e42f9",
-    "docs/PURE_MATH_NEXT.md": "687ddb162007ca6e6b74dd8b0fcc9733474e9ad59d182ce6323a9686b0abe09e",
+    "docs/PURE_MATH_ROUNDS.md": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
+    "docs/PURE_MATH_NEXT.md": "9189115cb4fd402fdc40d8c59220267596557a42b53693ee0f5fcead0981275e",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "326756a4366b1e6f2f56252828f898b1bcf40f53e82358ffe76a57a44fdc5059",
     "docs/MATHEMATICAL_GAPS.md": "b44a9328181305ca6e806223a9ffacb7efce7e3c3d82df732f3b7b1b2b229374",
     "docs/REMAINING_GAPS.md": "826cb55c8b0dab62c2171dddcb83555f76c27b4a914ec32d3ef6bcb3f743117d",
@@ -439,17 +439,17 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "8d13a74835160bf7f805e4286f0eda00c88221143b8f5dccd5e934f8d8c4bdbc",
     "outputs/research/mathematics/snapshot_round_plan.py": "ac92356f92a73768553b3720f1e0ef6f4478adf7763c3676f08faf6ef6fb9bc1",
-    "docs/benchmarks/lzss-program-source-checkpoint.json": "cb2ca9c9bbbc6f31ebfc6233663d82c97d1acc2e879cc80763bc69bedb5c7ed2",
-    "docs/LZSS_PROGRAM_WORK.md": "98575593151f4fcec716041bdab87992621ccc339dee77373b5b6c01edc624ff"
+    "docs/benchmarks/compression-beam-component-source-checkpoint.json": "892a1f1079d440b170f6922a151a4ba88d3ff548a9be1f322622ec532e698382",
+    "docs/COMPRESSION_BEAM_WORK.md": "6e79b0d12af8336dc0d273c730fee0942cc545f0cb74394df67e27ade848f382"
   },
-  "sourceCheckpointCommit": "209bc9680c2f18c1cbe07757f5a4b19587e60bc2",
+  "sourceCheckpointCommit": "6a3986eab0c54289ca16ebe389faff066157ad9d",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 7,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/lzss-program-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/LZSS_PROGRAM_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-beam-component-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COMPRESSION_BEAM_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

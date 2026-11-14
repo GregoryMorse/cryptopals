@@ -1,0 +1,21 @@
+{
+  "dataSha256": "d402b64975e1b6a8486c23402efeb9a4b669e2161db21ac51521cf70954c80ad",
+  "rows": 44,
+  "profiles": 2860,
+  "rawLengthValues": 185900,
+  "modules": [
+    "CompressionFixtureChunk00",
+    "CompressionFixtureChunk01",
+    "CompressionFixtureChunk02",
+    "CompressionFixtureChunk03",
+    "CompressionFixtureChunk04",
+    "CompressionFixtureChunk05",
+    "CompressionFixtureChunk06",
+    "CompressionFixtureChunk07",
+    "CompressionFixtureChunk08",
+    "CompressionFixtureChunk09",
+    "CompressionFixtureChunk10"
+  ],
+  "exactProfileOriginProved": false,
+  "meaning": "Kernel-check every measured profile shape and strict total-score separation in both channels; source-compressor origin remains separate."
+}

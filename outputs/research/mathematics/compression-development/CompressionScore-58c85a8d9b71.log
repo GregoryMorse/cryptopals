@@ -1,0 +1,38 @@
+D:\Source\Repos\cryptopals\lean\CompressionScore.lean:23:46: error: Application type mismatch: The argument
+  List.Perm.swap first value rest
+has type
+  (value :: first :: rest).Perm (first :: value :: rest)
+but is expected to have type
+  (first :: value :: rest).Perm (value :: first :: rest)
+in the application
+  List.Perm.trans (List.Perm.cons first ih) (List.Perm.swap first value rest)
+D:\Source\Repos\cryptopals\lean\CompressionScore.lean:24:6: error: unsolved goals
+case neg
+value first : ℕ
+rest : List ℕ
+ih : (insertOrdered value rest).Perm (value :: rest)
+earlier : ¬first ≤ value
+⊢ (value :: first :: rest).Perm (value :: first :: rest)
+D:\Source\Repos\cryptopals\lean\CompressionScore.lean:101:11: error: Tactic `rfl` failed: The left-hand side
+  (summary []).total = [].sum
+is not definitionally equal to the right-hand side
+  (summary []).maximum = List.foldl max 0 [] ∧ (summary []).ordered = manualSort []
+
+case nil
+⊢ (summary []).total = [].sum ∧ (summary []).maximum = List.foldl max 0 [] ∧ (summary []).ordered = manualSort []
+D:\Source\Repos\cryptopals\lean\CompressionScore.lean:109:13: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.56 = ?m.56
+but is expected to have type
+  True
+in the application
+  And.intro rfl
+D:\Source\Repos\cryptopals\lean\CompressionScore.lean:109:18: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.60 = ?m.60
+but is expected to have type
+  True
+in the application
+  And.intro rfl

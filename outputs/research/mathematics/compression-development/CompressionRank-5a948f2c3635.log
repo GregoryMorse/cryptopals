@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\CompressionRank.lean:33:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CompressionMinima.minima_middle`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CompressionRank.lean:61:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CompressionMinima.reference_empty_iff`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CompressionRank.lean:81:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CompressionMinima.retains_all_if_fits`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,17 @@
+{
+  "module": "CompressionRank",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 7.674,
+  "sourceSha256": "5a948f2c36351e9508a4a5deadf8ad0f8e02d3d28d66a1d3a7eb6e21aa0b8aec",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 18,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "CompressionMinima": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031"
+  }
+}

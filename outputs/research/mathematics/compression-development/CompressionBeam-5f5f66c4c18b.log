@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CompressionBeam.lean:231:89: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CompressionBeam.lean:231:8: error: unsolved goals
+case nil
+σ : Type
+inst✝ : LinearOrder σ
+score : Word → σ
+cap : ℕ
+alphabet : List Byte
+target : Word
+depth : ℕ
+beam : List Word
+current : List.take depth target ∈ beam
+accepted : checkTrace score cap alphabet target depth beam [] = true
+index : ℕ
+within : index ≤ [].length
+zero : index = 0
+⊢ List.take (depth + index) target ∈ runFrom score cap alphabet index beam

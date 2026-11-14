@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T18:34:57.865395+00:00",
+  "recordedAtUtc": "2026-11-14T19:20:58.484529+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4a2",
   "nextExecutionRound": "R10.4a2",
@@ -68,7 +68,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "3617c3aa4a78c788c8279b03e9d13918e1b75ae8c03f774610424642e11e42f9",
+  "planSha256": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
   "completedRounds": [
     "R0",
     "R1",
@@ -95,18 +95,29 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/lzss-program-source-checkpoint.json",
-  "sourceCheckpointCommit": "209bc9680c2f18c1cbe07757f5a4b19587e60bc2",
+  "currentReceipt": "docs/benchmarks/compression-beam-component-source-checkpoint.json",
+  "sourceCheckpointCommit": "6a3986eab0c54289ca16ebe389faff066157ad9d",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/LZSS_PROGRAM_WORK.md",
+  "currentProofMap": "docs/COMPRESSION_BEAM_WORK.md",
   "checkedModules": [
-    "LZSSCache",
-    "LZSSMatch",
-    "LZSSSelection",
-    "LZSSProgram",
-    "LZSSDecoder",
-    "LZSSWire",
-    "LZSSInterfaces"
+    "CompressionMinima",
+    "CompressionRank",
+    "CompressionScore",
+    "CompressionBeam",
+    "CompressionLengthModel",
+    "CompressionFixtureChecks",
+    "CompressionFixtureChunk00",
+    "CompressionFixtureChunk01",
+    "CompressionFixtureChunk02",
+    "CompressionFixtureChunk03",
+    "CompressionFixtureChunk04",
+    "CompressionFixtureChunk05",
+    "CompressionFixtureChunk06",
+    "CompressionFixtureChunk07",
+    "CompressionFixtureChunk08",
+    "CompressionFixtureChunk09",
+    "CompressionFixtureChunk10",
+    "CompressionSeparation"
   ],
   "newlyCheckedEndpoints": 161,
   "accumulatedR7CheckedEndpoints": 358,
@@ -459,7 +470,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.4a2: exact first-eight minimum-score beam, collector/filter equivalence, tie-overflow/final-ambiguity cases and finite score/rank certificate recovery domain. Reuse the checked actual LZSS program.",
+  "nextConcreteAction": "Finish R10.4a2: instantiate exact target/alphabet/row layout and full trace certificate; prove certificate/score-table transport and actual computed-profile admission. Reuse all 80 checked endpoints and numeric kernel chunks. No round closes on numeric-table origin evidence alone.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1557,9 +1568,10 @@
     "docs/benchmarks/schoof-complexity-source-checkpoint.json",
     "docs/benchmarks/sea-complexity-source-checkpoint.json",
     "docs/benchmarks/foundational-paper-source-checkpoint.json",
-    "docs/benchmarks/lzss-program-source-checkpoint.json"
+    "docs/benchmarks/lzss-program-source-checkpoint.json",
+    "docs/benchmarks/compression-beam-component-source-checkpoint.json"
   ],
-  "freshComponentAxiomEndpoints": 70,
+  "freshComponentAxiomEndpoints": 80,
   "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentR10ProfileDrafts": [],
   "currentR10InitialMemoryPolicy": "Unchanged full-curve import baseline exhausted 2048 MiB; new import closure is a superset. RAM preference is soft. This is baseline reuse, not an exact-target 2048 MiB attempt.",
@@ -1661,7 +1673,7 @@
   "currentR104aProgress": {
     "P1": "Eleven new complete-scan cost/collection endpoints checked at 2048 MiB; fresh exact-name standard-axiom audit passes.",
     "P1-P14": "Inspected source mathematics; full result manifest not yet accepted.",
-    "P15": "Actual manual LZSS/cache/overlap round R10.4a1 closed; first-eight beam and checked score/rank certificate domain remain R10.4a2.",
+    "P15": "Actual codec closed in R10.4a1; 80-name R10.4a2 component passes including scoring/minima/rank/beam/certificate proofs and all 44 numeric profile rows. Concrete full certificate/actual profile admission remains open.",
     "foundationalSourceCheckpoint": "docs/benchmarks/foundational-paper-source-checkpoint.json",
     "roundClosed": false,
     "newAcceptanceRounds": 2,
@@ -1719,5 +1731,74 @@
     "sourceMemoryCapMiB": 2048,
     "sourceCompilerSeconds": 9.073,
     "querySeconds": 1.075
-  }
+  },
+  "currentR104a2LastSourceCheck": {
+    "module": "AuditCompressionBeamComponent",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 12.402,
+    "sourceSha256": "50cd3403aa7dca7ba480c9ac5f155cb99d7d7ba359d3bc202067d18dea89eb1c",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 86,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "CompressionMinima": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031",
+      "CompressionRank": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+      "CompressionScore": "afd993de4acd7a6f5a9b08a33162ac795e5d8dcfa810957d7955ab8a399e825a",
+      "CompressionBeam": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+      "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+      "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+      "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+      "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+      "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+      "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+      "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+      "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+      "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+      "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+      "LZSSDecoder": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+      "LZSSWire": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+      "CompressionLengthModel": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+      "CompressionFixtureChecks": "97e1a1e3422abe3220dcecb4aa9347f1159832609bf344f39393c8a59b31dede",
+      "CompressionFixtureChunk00": "51abefeb2fb0c63288ae54b8efa91b2407e889b76c3e9bc41eda4a3e9d210eff",
+      "CompressionFixtureChunk01": "683c13aec5275b92a32c46a388847a81e6fe8f79fc230a8ffcb23bb97e0f35a7",
+      "CompressionFixtureChunk02": "771ca0266ba33e6772e8fd4a81b4ed4ab7e4c13582646f2cc3dcfad2f84fc5c4",
+      "CompressionFixtureChunk03": "d7e446da2a483b53f2630a90c334e854d3eb34f21048003773aca09fb87782df",
+      "CompressionFixtureChunk04": "27743279d8c5e04010a3834a04ad78db9e3bf861a42a9c03d2358bcc5effdca5",
+      "CompressionFixtureChunk05": "0e1bea3cca80c7fa35346acf4371e241f866b467194a3e282c75ca10454c73e0",
+      "CompressionFixtureChunk06": "ce174ceb18d10d875844b85edede81f753ca7f8976e22e70547aac1a6da182b2",
+      "CompressionFixtureChunk07": "2308b72bce8e05530023e2793677b1db7aca273ee4997006cb6f27af289933dd",
+      "CompressionFixtureChunk08": "a1ab598ac654df66be455e08dd98071dd875283a3bce6f623002386338ba4f23",
+      "CompressionFixtureChunk09": "aed6375a261a7de5a0481b0b5914d2f257a1bd1e9ef0bf1398123bab2c558cc6",
+      "CompressionFixtureChunk10": "79526f0004c3a5156518fa763e8a4616925f201fa44170930b712770af24f0bc",
+      "CompressionSeparation": "5c1a04a568c750c73a5ed269f4d9c9a3163307982c25b16d8d1679580e9aac5c"
+    }
+  },
+  "activeCompressionChunkController": null,
+  "completeR104a2": false,
+  "currentR104a2Drafts": [],
+  "currentR104a2Component": {
+    "receipt": "docs/benchmarks/compression-beam-component-source-checkpoint.json",
+    "endpoints": 80,
+    "modules": 18,
+    "componentOnly": true,
+    "completeR104a2": false,
+    "numericProfileSeparationKernelChecked": true,
+    "exactFixtureProfileOriginProved": false,
+    "sourceCompilerSeconds": 225.53,
+    "querySeconds": 12.402
+  },
+  "currentR104a2RemainingGateIds": [
+    "D1-concrete-layout-and-trace",
+    "D2-actual-profile-admission-transport"
+  ]
 }

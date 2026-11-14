@@ -1,0 +1,17 @@
+{
+  "module": "CompressionFixtureChunk01",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 12.517,
+  "sourceSha256": "683c13aec5275b92a32c46a388847a81e6fe8f79fc230a8ffcb23bb97e0f35a7",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "CompressionFixtureChecks": "97e1a1e3422abe3220dcecb4aa9347f1159832609bf344f39393c8a59b31dede"
+  }
+}

@@ -395,6 +395,26 @@ Required compressor/beam mathematics cannot be moved into that delegated
 row. The paper supplies the length-leak principle; it does not prove our
 particular eight-candidate cap or a universal score-separation law.
 
+#### R10.4a2 checked component and exact remaining exit
+
+The [80-name component](COMPRESSION_BEAM_WORK.md) now passes all source
+checks and a fresh full standard-axiom query at 2048 MiB. Exact scoring,
+collector/reference equivalence, rank loss, full prefix/beam checking,
+rejection, actual manual-length instantiation and query accounting are
+proved. Eleven kernel chunks check all 185,900 stored raw profile values'
+shape and strict numerical separation in both channels for the 44-row
+teaching table. Seventeen unchanged project prerequisites are pinned.
+
+The full card remains open: instantiate the concrete layout/full trace
+certificate and close its admission/transport to the computed actual
+request/compressor profile. The numeric table and successful Python
+computation are separate evidence; they do not by themselves prove that
+origin claim. Reuse the checked programs and accepted algorithmic proof
+route; do not restart the source closure or invent a population-bias
+assumption. The C# reference's unstable tie-order boundary is recorded
+with proved counterexample/unique-minimum cases and a native handoff.
+No round or allowance is retired: twelve rounds remain.
+
 ### R10.4a — papers P1–P15
 
 **Dependency:** R10.1–R10.3, R10.4a1–R10.4a2 and closed arithmetic/probability receipts.

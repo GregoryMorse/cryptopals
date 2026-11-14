@@ -1,0 +1,18 @@
+{
+  "module": "CompressionBeam",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 7.531,
+  "sourceSha256": "bf42195d1bb5884b6dfd2d0795556aad17f74be6a43ae0b62704d4072166a0cb",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 28,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "CompressionMinima": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031",
+    "CompressionRank": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41"
+  }
+}

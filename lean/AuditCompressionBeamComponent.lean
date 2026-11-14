@@ -1,0 +1,99 @@
+import CompressionMinima
+import CompressionRank
+import CompressionScore
+import CompressionBeam
+import CompressionLengthModel
+import CompressionFixtureChecks
+import CompressionFixtureChunk00
+import CompressionFixtureChunk01
+import CompressionFixtureChunk02
+import CompressionFixtureChunk03
+import CompressionFixtureChunk04
+import CompressionFixtureChunk05
+import CompressionFixtureChunk06
+import CompressionFixtureChunk07
+import CompressionFixtureChunk08
+import CompressionFixtureChunk09
+import CompressionFixtureChunk10
+import CompressionSeparation
+
+#print axioms Cryptopals.CompressionMinima.minimum_none
+#print axioms Cryptopals.CompressionMinima.minimum_spec
+#print axioms Cryptopals.CompressionMinima.minimum_of_spec
+#print axioms Cryptopals.CompressionMinima.minimum_snoc
+#print axioms Cryptopals.CompressionMinima.take_snoc
+#print axioms Cryptopals.CompressionMinima.at_score_snoc
+#print axioms Cryptopals.CompressionMinima.improved_erases_previous
+#print axioms Cryptopals.CompressionMinima.push_expected
+#print axioms Cryptopals.CompressionMinima.collect_expected
+#print axioms Cryptopals.CompressionMinima.collector_matches_reference
+#print axioms Cryptopals.CompressionMinima.reference_length
+#print axioms Cryptopals.CompressionMinima.reference_minimum
+#print axioms Cryptopals.CompressionMinima.middle_mem_take
+#print axioms Cryptopals.CompressionMinima.minima_middle
+#print axioms Cryptopals.CompressionMinima.reference_membership_at_first
+#print axioms Cryptopals.CompressionMinima.reference_empty_iff
+#print axioms Cryptopals.CompressionMinima.retains_all_if_fits
+#print axioms Cryptopals.CompressionMinima.every_minimum_retained_if_fits
+#print axioms Cryptopals.CompressionMinima.ninth_tied_candidate_lost
+#print axioms Cryptopals.CompressionMinima.first_eight_tied_candidates
+#print axioms Cryptopals.CompressionScore.insert_perm_cons
+#print axioms Cryptopals.CompressionScore.insert_perm
+#print axioms Cryptopals.CompressionScore.insert_sorted
+#print axioms Cryptopals.CompressionScore.sort_acc
+#print axioms Cryptopals.CompressionScore.manual_sort_perm
+#print axioms Cryptopals.CompressionScore.manual_sort_sorted
+#print axioms Cryptopals.CompressionScore.manual_sort_routes_agree
+#print axioms Cryptopals.CompressionScore.maximum_step_eq
+#print axioms Cryptopals.CompressionScore.summary_fields
+#print axioms Cryptopals.CompressionScore.score_routes_agree
+#print axioms Cryptopals.CompressionScore.score_width
+#print axioms Cryptopals.CompressionScore.full_alignment_profile
+#print axioms Cryptopals.CompressionBeam.extension_membership
+#print axioms Cryptopals.CompressionBeam.extension_length
+#print axioms Cryptopals.CompressionBeam.extension_width
+#print axioms Cryptopals.CompressionBeam.extension_nonempty
+#print axioms Cryptopals.CompressionBeam.run_from_add
+#print axioms Cryptopals.CompressionBeam.run_succ
+#print axioms Cryptopals.CompressionBeam.run_width
+#print axioms Cryptopals.CompressionBeam.step_bound
+#print axioms Cryptopals.CompressionBeam.run_bound
+#print axioms Cryptopals.CompressionBeam.step_nonempty
+#print axioms Cryptopals.CompressionBeam.run_nonempty
+#print axioms Cryptopals.CompressionBeam.query_cost_bound
+#print axioms Cryptopals.CompressionBeam.source_query_cap
+#print axioms Cryptopals.CompressionBeam.recover_success_iff
+#print axioms Cryptopals.CompressionBeam.recover_rejects_empty
+#print axioms Cryptopals.CompressionBeam.recover_rejects_tie
+#print axioms Cryptopals.CompressionBeam.checked_stage_sound
+#print axioms Cryptopals.CompressionBeam.singleton_of_member
+#print axioms Cryptopals.CompressionBeam.checked_trace_sound
+#print axioms Cryptopals.CompressionBeam.checked_trace_prefixes
+#print axioms Cryptopals.CompressionBeam.certificate_recovers
+#print axioms Cryptopals.CompressionLengthModel.candidate_score_routes_agree
+#print axioms Cryptopals.CompressionLengthModel.profile_count
+#print axioms Cryptopals.CompressionLengthModel.complete_score_width
+#print axioms Cryptopals.CompressionLengthModel.actual_cbc_length
+#print axioms Cryptopals.CompressionLengthModel.actual_stream_length
+#print axioms Cryptopals.CompressionLengthModel.actual_manual_certificate_recovers
+#print axioms Cryptopals.CompressionLengthModel.reference_score_certificate_recovers
+#print axioms Cryptopals.CompressionLengthModel.actual_query_cap
+#print axioms Cryptopals.CompressionFixtureChecks.checked_row_sound
+#print axioms Cryptopals.CompressionFixtureChecks.checked_rows_sound
+#print axioms Cryptopals.CompressionFixtureChunk00.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk01.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk02.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk03.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk04.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk05.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk06.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk07.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk08.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk09.exact_profiles_pass
+#print axioms Cryptopals.CompressionFixtureChunk10.exact_profiles_pass
+#print axioms Cryptopals.CompressionSeparation.total_strict_implies_score_strict
+#print axioms Cryptopals.CompressionSeparation.checked_profile_score_strict
+#print axioms Cryptopals.CompressionSeparation.filter_unique
+#print axioms Cryptopals.CompressionSeparation.unique_best_reference
+#print axioms Cryptopals.CompressionSeparation.unique_best_permutation
+#print axioms Cryptopals.CompressionSeparation.tied_reordering_changes_cutoff

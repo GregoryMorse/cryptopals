@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "modules": [
+    "CompressionFixtureChunk00",
+    "CompressionFixtureChunk01",
+    "CompressionFixtureChunk02",
+    "CompressionFixtureChunk03",
+    "CompressionFixtureChunk04",
+    "CompressionFixtureChunk05",
+    "CompressionFixtureChunk06",
+    "CompressionFixtureChunk07",
+    "CompressionFixtureChunk08",
+    "CompressionFixtureChunk09",
+    "CompressionFixtureChunk10"
+  ],
+  "sourceSha256": {
+    "CompressionFixtureChecks": "97e1a1e3422abe3220dcecb4aa9347f1159832609bf344f39393c8a59b31dede",
+    "CompressionFixtureChunk00": "51abefeb2fb0c63288ae54b8efa91b2407e889b76c3e9bc41eda4a3e9d210eff",
+    "CompressionFixtureChunk01": "683c13aec5275b92a32c46a388847a81e6fe8f79fc230a8ffcb23bb97e0f35a7",
+    "CompressionFixtureChunk02": "771ca0266ba33e6772e8fd4a81b4ed4ab7e4c13582646f2cc3dcfad2f84fc5c4",
+    "CompressionFixtureChunk03": "d7e446da2a483b53f2630a90c334e854d3eb34f21048003773aca09fb87782df",
+    "CompressionFixtureChunk04": "27743279d8c5e04010a3834a04ad78db9e3bf861a42a9c03d2358bcc5effdca5",
+    "CompressionFixtureChunk05": "0e1bea3cca80c7fa35346acf4371e241f866b467194a3e282c75ca10454c73e0",
+    "CompressionFixtureChunk06": "ce174ceb18d10d875844b85edede81f753ca7f8976e22e70547aac1a6da182b2",
+    "CompressionFixtureChunk07": "2308b72bce8e05530023e2793677b1db7aca273ee4997006cb6f27af289933dd",
+    "CompressionFixtureChunk08": "a1ab598ac654df66be455e08dd98071dd875283a3bce6f623002386338ba4f23",
+    "CompressionFixtureChunk09": "aed6375a261a7de5a0481b0b5914d2f257a1bd1e9ef0bf1398123bab2c558cc6",
+    "CompressionFixtureChunk10": "79526f0004c3a5156518fa763e8a4616925f201fa44170930b712770af24f0bc"
+  },
+  "memoryCapMiB": 2048,
+  "kernelDecide": true,
+  "exactProfileOriginProved": false
+}

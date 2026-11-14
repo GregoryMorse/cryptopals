@@ -1,0 +1,15 @@
+{
+  "module": "CompressionFixtureChecks",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 2.872,
+  "sourceSha256": "97e1a1e3422abe3220dcecb4aa9347f1159832609bf344f39393c8a59b31dede",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

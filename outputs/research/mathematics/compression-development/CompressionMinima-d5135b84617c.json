@@ -1,0 +1,15 @@
+{
+  "module": "CompressionMinima",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 7.947,
+  "sourceSha256": "d5135b84617c44982096a737b4fddb8e2296a9f9af7ddcd3fb908eebf86e81ba",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 75,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}
