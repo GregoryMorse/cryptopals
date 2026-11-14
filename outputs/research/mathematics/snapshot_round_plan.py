@@ -17,6 +17,7 @@ PROJECTION = [
     'executionRoundIds', 'provisionalFocusedHours', 'paperInventoryIds',
     'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completeR103', 'completedR10ExecutionRounds',
     'completeR104a1',
+    'remainingExecutionWorkUnits', 'executionWorkUnitsByRound', 'nextExecutionTask',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -47,6 +48,9 @@ def main() -> None:
     assert state['remainingExecutionRounds'] == report['remainingExecutionRounds']
     assert state['executionRoundIds'] == [row['round'] for row in report['roundContracts']]
     assert state['provisionalFocusedHours'] == report['focusedHours']
+    assert state['remainingExecutionWorkUnits'] == report['remainingExecutionWorkUnits']
+    assert state['executionWorkUnitsByRound'] == {row['round']: len(row['workUnitIds']) for row in report['roundContracts']}
+    assert state['nextExecutionTask'] in report['roundContracts'][0]['workUnitIds']
     projection = {key: state[key] for key in PROJECTION}
     snapshot = load(TARGET) if mode == 'verify' else None
     component_path = state['currentReceipt'] if snapshot is None else snapshot['currentMathematicalComponentReceipt']

@@ -5,10 +5,10 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    8.75,
-    19.0
+    9.25,
+    20.0
   ],
-  "inputAnchorFiles": 25,
+  "inputAnchorFiles": 31,
   "explicitExitChecks": 12,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -150,19 +150,32 @@
     {
       "round": "R10.4a2",
       "inputAnchors": [
+        "docs/COMPRESSION_SUFFIX_WORK.md",
+        "docs/benchmarks/compression-suffix-source-checkpoint.json",
+        "lean/CompressionConcreteCBC.lean",
+        "lean/CompressionSuffixAdmission02.lean",
+        "lean/CompressionLengthModel.lean",
+        "lean/CompressionBeam.lean",
         "Python/Set7/Solution7_51.py",
         "CSharp/Set7/Solution7_51.cs",
-        "lean/LZSSLength.lean",
-        "lean/Solution7_51.lean",
         "docs/RELIABILITY.md"
       ],
       "exitCheck": "Every algorithmic selection and failure case is proved. Recovery is derived from a finite checked score/rank certificate on the advertised mathematical input domain; a hypothesized surviving prefix or one successful host fixture does not close the required composition.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R10.4a2.1",
+        "R10.4a2.2",
+        "R10.4a2.3",
+        "R10.4a2.4",
+        "R10.4a2.5"
+      ]
     },
     {
       "round": "R10.4a",
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
+        "docs/FOUNDATIONAL_PAPER_WORK.md",
+        "docs/benchmarks/foundational-paper-source-checkpoint.json",
         "docs/RELIABILITY.md",
         "docs/MATHEMATICAL_GAPS.md",
         "docs/CRYPTOPALS_ERRATA.md"
@@ -184,6 +197,11 @@
         "P13",
         "P14",
         "P15"
+      ],
+      "workUnitIds": [
+        "R10.4a.1",
+        "R10.4a.2",
+        "R10.4a.3"
       ]
     },
     {
@@ -206,6 +224,12 @@
         "P22",
         "P23",
         "P24"
+      ],
+      "workUnitIds": [
+        "R10.4b.1",
+        "R10.4b.2",
+        "R10.4b.3",
+        "R10.4b.4"
       ]
     },
     {
@@ -232,6 +256,12 @@
         "P34",
         "P35",
         "P36"
+      ],
+      "workUnitIds": [
+        "R10.4c.1",
+        "R10.4c.2",
+        "R10.4c.3",
+        "R10.4c.4"
       ]
     },
     {
@@ -250,6 +280,11 @@
         "P40",
         "P40a",
         "P41"
+      ],
+      "workUnitIds": [
+        "R10.4d.1",
+        "R10.4d.2",
+        "R10.4d.3"
       ]
     },
     {
@@ -262,7 +297,12 @@
         "scripts/check_pure_math_round_plan.py"
       ],
       "exitCheck": "The union is exactly the 43 required IDs with complete result mappings, plus a separate shared-specification/dependency check. All 66 challenges have a mathematical disposition, including routes without an external paper. Each probability row has event, law, constants, trial cap, union allocation and theorem status; each erratum has evidence and effect.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R10.4e.1",
+        "R10.4e.2",
+        "R10.4e.3"
+      ]
     },
     {
       "round": "R10.5",
@@ -273,7 +313,12 @@
         "docs/RELIABILITY.md"
       ],
       "exitCheck": "A6e.2 closes only after both complete asymptotics, every required paper result and the reliability/errata reconciliation pass. The release inventory is then finite and ready for R11.1.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R10.5.1",
+        "R10.5.2",
+        "R10.5.3"
+      ]
     },
     {
       "round": "R11.1",
@@ -285,7 +330,12 @@
         "docs/FORMALIZATION_STATUS.md"
       ],
       "exitCheck": "The manifest includes all receipt roots since the baseline, all exact names once, definition-only files and their dependency closure; none of the six delegated drafts is imported.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R11.1.1",
+        "R11.1.2",
+        "R11.1.3"
+      ]
     },
     {
       "round": "R11.2",
@@ -297,7 +347,12 @@
         "lean/lakefile.toml"
       ],
       "exitCheck": "Every source/configuration/name pin and explicit assumption is consistent with the exact frozen dependency graph. The expensive build starts only after this preflight passes.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R11.2.1",
+        "R11.2.2",
+        "R11.2.3"
+      ]
     },
     {
       "round": "R11.3",
@@ -308,7 +363,12 @@
         "outputs/research/mathematics/run_observation_sources.py"
       ],
       "exitCheck": "Every pinned scheduled source compiles fresh and every literal expected theorem name passes the standard-axiom query, with no unexpected diagnostics and retained timing/cap/failure records.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R11.3.1",
+        "R11.3.2",
+        "R11.3.3"
+      ]
     },
     {
       "round": "R11.4",
@@ -319,7 +379,12 @@
         "outputs/research/mathematics/controller-wip.json"
       ],
       "exitCheck": "A single reproducible release manifest pins the fresh build, targeted fresh or hash-matched reused native evidence and all protected hashes, and is committed without delegated changes.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R11.4.1",
+        "R11.4.2",
+        "R11.4.3"
+      ]
     },
     {
       "round": "R11.5",
@@ -332,16 +397,264 @@
         "docs/FORMALIZATION_STATUS.md"
       ],
       "exitCheck": "No hidden pure-mathematics queue remains. Every current ledger agrees with the checked release, and each remaining delegated parent has an exact missing premise/event and reusable theorem handoff.",
-      "paperIds": []
+      "paperIds": [],
+      "workUnitIds": [
+        "R11.5.1",
+        "R11.5.2",
+        "R11.5.3"
+      ]
     }
   ],
+  "orderedWorkUnits": [
+    {
+      "task": "R10.4a2.1",
+      "round": "R10.4a2",
+      "action": "Admit actual suffix structure at every depth.",
+      "requiredEvidence": "Check prepared stages 02-44, reusing checked stage 01; assemble all 44 x 65 checks. Verify source hashes, kernel proofs and memory records. No cached output-length assumption."
+    },
+    {
+      "task": "R10.4a2.2",
+      "round": "R10.4a2",
+      "action": "Derive the actual complete score inequalities.",
+      "requiredEvidence": "Transport inputFor to rawProfile; derive raw sum gap 130 and strict CBC sum from alignments 4/12, then strict complete 67-field scores for every wrong next letter."
+    },
+    {
+      "task": "R10.4a2.3",
+      "round": "R10.4a2",
+      "action": "Prove exact singleton beam evolution.",
+      "requiredEvidence": "Show the true letter is in the duplicate-free alphabet, ordered extension contains the true prefix exactly once, and every stage selects precisely that prefix at cap eight."
+    },
+    {
+      "task": "R10.4a2.4",
+      "round": "R10.4a2",
+      "action": "Construct and admit the full recovery certificate.",
+      "requiredEvidence": "Build all 44 StageCertificate values; prove checkCertificate=true from source-derived score laws, every intermediate prefix and final actual stream/CBC recovery. No surviving-prefix premise."
+    },
+    {
+      "task": "R10.4a2.5",
+      "round": "R10.4a2",
+      "action": "Check and commit the whole round.",
+      "requiredEvidence": "Fresh changed-source checks and complete literal-name axiom query; full compression-beam-source-checkpoint.json; deterministic empty failure event, explicit native tie-order handoff and updated forecast."
+    },
+    {
+      "task": "R10.4a.1",
+      "round": "R10.4a",
+      "action": "Finish the retained P1-P8 result mappings.",
+      "requiredEvidence": "Reuse the 113-source foundational receipt and inspected evidence; map exact search/disambiguation, XOR, MT, hash continuation, timing-model, group and SRP results with their domains."
+    },
+    {
+      "task": "R10.4a.2",
+      "round": "R10.4a",
+      "action": "Finish P9-P15, including the repaired P15 route.",
+      "requiredEvidence": "Map RSA/CRT/root/verifier/DSA/interval/MAC results and the completed compressor/beam receipts. Check nonunits, inclusive endpoints, failure cases and manual/reference model boundaries."
+    },
+    {
+      "task": "R10.4a.3",
+      "round": "R10.4a",
+      "action": "Validate and commit the fifteen-ID manifest.",
+      "requiredEvidence": "Every required subset has exact endpoint/receipt, domain, explicit law and disposition; no required mathematics is merely marked missing. Save paper-scope-p1-p15.json."
+    },
+    {
+      "task": "R10.4b.1",
+      "round": "R10.4b",
+      "action": "Audit P16-P18 collision constructions.",
+      "requiredEvidence": "Map multicollision, expandable-message and herding counting/composition results; state trial laws, verification, bounded completion and all exhaustion events."
+    },
+    {
+      "task": "R10.4b.2",
+      "round": "R10.4b",
+      "action": "Audit P19-P20 Wang and Naito modifications.",
+      "requiredEvidence": "Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata."
+    },
+    {
+      "task": "R10.4b.3",
+      "round": "R10.4b",
+      "action": "Audit P21-P24 and conditional RC4 probability.",
+      "requiredEvidence": "Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence."
+    },
+    {
+      "task": "R10.4b.4",
+      "round": "R10.4b",
+      "action": "Validate and commit the nine-ID manifest.",
+      "requiredEvidence": "All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job."
+    },
+    {
+      "task": "R10.4c.1",
+      "round": "R10.4c",
+      "action": "Audit P25-P27 and P31 finite search and curve coordinates.",
+      "requiredEvidence": "Map walk/collision laws, complete BSGS/prime-power/CRT, exact group orders, ladder/twist conversions and both signs; retain infinity, denominator and finite search boundaries."
+    },
+    {
+      "task": "R10.4c.2",
+      "round": "R10.4c",
+      "action": "Audit P28-P30 plus P30a order algorithms and eta.",
+      "requiredEvidence": "Reuse closed Schoof/SEA/eta receipts, actual original-input budgets and R10.2-R10.3 complexity comparisons. Check required paper sections, congruences, character, precision and deterministic fallback."
+    },
+    {
+      "task": "R10.4c.3",
+      "round": "R10.4c",
+      "action": "Audit P32-P36 changed domains and lattice mathematics.",
+      "requiredEvidence": "Match group-order/inverse/CRT premises, hidden-number embedding, secret-vector signs, readout/separation, Gram-Schmidt, unimodular updates, LLL termination and quality. Do not infer readout from quality alone."
+    },
+    {
+      "task": "R10.4c.4",
+      "round": "R10.4c",
+      "action": "Validate and commit the thirteen-ID manifest.",
+      "requiredEvidence": "All required subsets, signs, ranks, exact domains and supported complexity laws map to checked endpoints; save paper-scope-p25-p36.json. A required missing lemma retains this gate."
+    },
+    {
+      "task": "R10.4d.1",
+      "round": "R10.4d",
+      "action": "Audit P37-P39 finite-field and linear-map mathematics.",
+      "requiredEvidence": "Check AES/GHASH conventions, polynomial candidate completeness, mask cancellation, linearized differences, packed maps, forced rows, accumulated rank and challenge-65 affine extension."
+    },
+    {
+      "task": "R10.4d.2",
+      "round": "R10.4d",
+      "action": "Audit P40, P40a and P41 completion and exceptional cases.",
+      "requiredEvidence": "Check square-free/distinct/equal-degree reconstruction, trace, multiplicities, zero/inseparable inputs, both directions of irreducibility and mathematical fault/coefficient traces. Keep oracle interpretation separate."
+    },
+    {
+      "task": "R10.4d.3",
+      "round": "R10.4d",
+      "action": "Validate and commit the six-ID manifest.",
+      "requiredEvidence": "Every splitter/fallback has finite completion or a complete probability allocation; save paper-scope-p37-p41.json with exact endpoints and domain/errata evidence."
+    },
+    {
+      "task": "R10.4e.1",
+      "round": "R10.4e",
+      "action": "Check the exact union of all paper results.",
+      "requiredEvidence": "Mechanically require P1-P41 plus P30a/P40a exactly once, while retaining multiple required-result subrows per paper and exact source/receipt pins."
+    },
+    {
+      "task": "R10.4e.2",
+      "round": "R10.4e",
+      "action": "Check all 66 challenge dispositions and failure budgets.",
+      "requiredEvidence": "Exactly challenges 1-66: manual route, claim/domain, checked receipt, reference route and paper IDs. Every randomized row links event/law/constants/cap/union data; account for wrong, none, rejection and exhaustion."
+    },
+    {
+      "task": "R10.4e.3",
+      "round": "R10.4e",
+      "action": "Reconcile errata and commit the all-scope ledger.",
+      "requiredEvidence": "Confirm versus suspect with source evidence and proof consequences; publish paper-scope-all-43.json. Pure mathematics closes only with its proof; protocol/population interpretation remains a named handoff."
+    },
+    {
+      "task": "R10.5.1",
+      "round": "R10.5",
+      "action": "Compose complete complexity and paper acceptance.",
+      "requiredEvidence": "Join both original-entry finite/asymptotic results with all four manifests and the all-scope reliability/errata crosswalk; inspect actual theorem premises."
+    },
+    {
+      "task": "R10.5.2",
+      "round": "R10.5",
+      "action": "Close A6e.2 only after every required mathematical gate passes.",
+      "requiredEvidence": "Create CURVE_COUNTER_COMPLEXITY_WORK.md and curve-counter-complexity-source-checkpoint.json; no unproved required result or unsupported tighter paper claim is counted as closed."
+    },
+    {
+      "task": "R10.5.3",
+      "round": "R10.5",
+      "action": "Commit and forecast the finite release build.",
+      "requiredEvidence": "Reconcile ledgers; enumerate the unpublished root/dependency inventory and predict serial build cost from retained exact-source records, with unknown costs separately listed. Advance to R11.1."
+    },
+    {
+      "task": "R11.1.1",
+      "round": "R11.1",
+      "action": "Union all receipts since baseline 8691.",
+      "requiredEvidence": "Include additions predating R7, exact named roots, definition-only roots and shared prerequisites. Inventory by set union, not addition of overlapping receipt counts."
+    },
+    {
+      "task": "R11.1.2",
+      "round": "R11.1",
+      "action": "Register the complete mathematical dependency closure.",
+      "requiredEvidence": "Each expected name appears once, every required source is reachable, all six delegated drafts remain excluded, and source/configuration hashes are pinned."
+    },
+    {
+      "task": "R11.1.3",
+      "round": "R11.1",
+      "action": "Publish and commit the candidate registration.",
+      "requiredEvidence": "Save mathematics-release-registration.json and its map with a deterministic serial build order. Candidate inventory is explicitly not a fresh-build theorem count."
+    },
+    {
+      "task": "R11.2.1",
+      "round": "R11.2",
+      "action": "Resolve hash and Git checkout transport before building.",
+      "requiredEvidence": "Check receipt pins and imports; fix LF/CRLF normalization where needed and regenerate affected pins. Verify a reproducible checkout state rather than only local working-tree bytes."
+    },
+    {
+      "task": "R11.2.2",
+      "round": "R11.2",
+      "action": "Audit the exact assumption and axiom boundary.",
+      "requiredEvidence": "No missing/duplicate names, sorry/admit/custom axioms or hidden producer; every conditional distribution/domain hypothesis is listed. Check protected hashes."
+    },
+    {
+      "task": "R11.2.3",
+      "round": "R11.2",
+      "action": "Freeze and commit the complete build preflight.",
+      "requiredEvidence": "Save mathematics-release-preflight.json with source/config/import/name pins, serial schedule, memory strategy and expected audit outputs. Any later edit invalidates its affected closure."
+    },
+    {
+      "task": "R11.3.1",
+      "round": "R11.3",
+      "action": "Build the entire frozen mathematical closure fresh.",
+      "requiredEvidence": "One owned local compiler; OS-enforced budget on Windows. Reuse justified cap baselines only as documented. Resume the same process and retain before/after source hashes."
+    },
+    {
+      "task": "R11.3.2",
+      "round": "R11.3",
+      "action": "Repair actual build failures and audit every literal name.",
+      "requiredEvidence": "Retain failed logs/caps before a source-specific repair or justified retry; rebuild affected dependents. Run the complete expected-name standard-axiom query, including empty-axiom reports."
+    },
+    {
+      "task": "R11.3.3",
+      "round": "R11.3",
+      "action": "Publish and commit the complete fresh build receipt.",
+      "requiredEvidence": "All scheduled sources and names pass; timings, caps, retries and hashes retained in mathematics-release-source-checkpoint.json. This alone establishes the new deduplicated checked count."
+    },
+    {
+      "task": "R11.4.1",
+      "round": "R11.4",
+      "action": "Check release completeness against the fresh build.",
+      "requiredEvidence": "Registries, configuration, definitions, name lists, assumptions and paper/challenge crosswalk all match the frozen built manifest."
+    },
+    {
+      "task": "R11.4.2",
+      "round": "R11.4",
+      "action": "Verify isolated native arithmetic evidence.",
+      "requiredEvidence": "Hash-match the full source/checker closure for unchanged receipts; run only targeted changed pure-arithmetic routes if needed. Never compile/import protected drafts or a global challenge runner."
+    },
+    {
+      "task": "R11.4.3",
+      "round": "R11.4",
+      "action": "Publish and commit the reproducible release manifest.",
+      "requiredEvidence": "Save mathematics-release-manifest.json, protected hashes and fresh-versus-reused evidence labels. Recheck clean checkout transport; make no unsupported whole-challenge claim."
+    },
+    {
+      "task": "R11.5.1",
+      "round": "R11.5",
+      "action": "Reconcile every current mathematical/status ledger.",
+      "requiredEvidence": "The same release receipt/count/domain appears in the plan, gap/cost/paper/errata/reliability/formalization ledgers; historical notices remain explicitly historical."
+    },
+    {
+      "task": "R11.5.2",
+      "round": "R11.5",
+      "action": "Produce exact delegated-parent handoffs.",
+      "requiredEvidence": "For each parent name the missing premise/event, reusable exact theorem, manual/native route and evidence. No remaining pure-math obligation is silently moved into host work."
+    },
+    {
+      "task": "R11.5.3",
+      "round": "R11.5",
+      "action": "Commit and finish only the mathematical workstream.",
+      "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains."
+    }
+  ],
+  "remainingExecutionWorkUnits": 40,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T20:30:12.757056+00:00",
+  "recordedAtUtc": "2026-11-14T20:36:40.956896+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4a2",
   "statePlanningProjection": {
-    "planSha256": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
+    "planSha256": "8a94e9753aea0b1009bb1b235b43cb4b616b8aa3b1c6f13ab2daa02957dcba4d",
     "nextExecutionRound": "R10.4a2",
     "remainingExecutionRounds": 12,
     "executionRoundIds": [
@@ -359,8 +672,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      8.75,
-      19
+      9.25,
+      20
     ],
     "paperInventoryIds": [
       "P1",
@@ -424,25 +737,41 @@
       "R10.3",
       "R10.4a1"
     ],
-    "completeR104a1": true
+    "completeR104a1": true,
+    "remainingExecutionWorkUnits": 40,
+    "executionWorkUnitsByRound": {
+      "R10.4a2": 5,
+      "R10.4a": 3,
+      "R10.4b": 4,
+      "R10.4c": 4,
+      "R10.4d": 3,
+      "R10.4e": 3,
+      "R10.5": 3,
+      "R11.1": 3,
+      "R11.2": 3,
+      "R11.3": 3,
+      "R11.4": 3,
+      "R11.5": 3
+    },
+    "nextExecutionTask": "R10.4a2.1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
-    "docs/PURE_MATH_NEXT.md": "b6eb7214ad669ab6337503b0ae88bb6026430aed5f57a8ece19a6f057a34d040",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "326756a4366b1e6f2f56252828f898b1bcf40f53e82358ffe76a57a44fdc5059",
-    "docs/MATHEMATICAL_GAPS.md": "b44a9328181305ca6e806223a9ffacb7efce7e3c3d82df732f3b7b1b2b229374",
-    "docs/REMAINING_GAPS.md": "826cb55c8b0dab62c2171dddcb83555f76c27b4a914ec32d3ef6bcb3f743117d",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "32b3f68427452cc2796ff8ac3e8d43540081a4e9421fa3484b1cdd459e3d4d43",
+    "docs/PURE_MATH_ROUNDS.md": "8a94e9753aea0b1009bb1b235b43cb4b616b8aa3b1c6f13ab2daa02957dcba4d",
+    "docs/PURE_MATH_NEXT.md": "5106116662ac92b58a84f9c606e38f280f27e84319b389ace3ce84271e436a85",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "b0dee76b2efbd736de00ccda42a6d4c722f09826dacd78f90a15ff7d0040fbcb",
+    "docs/MATHEMATICAL_GAPS.md": "2f43a137b8320bbc95fc8bfa80213ec7a7031c85cbdd8e22800ef8fd2b78d0cd",
+    "docs/REMAINING_GAPS.md": "7c3482deca4c8361d63525ebb41617a60d8a162ab1250d99c577582ce9b7ab92",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "af93530e543c52e66a91f9e0f23a73a0676b51d055d4f8f8c9d08e3ca716b29f",
     "docs/RESEARCH_PAPERS.md": "a6ab14ae7f63cad6ff369953b71ce750b3cd8be529985ba880c0675eb382ece7",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "8d13a74835160bf7f805e4286f0eda00c88221143b8f5dccd5e934f8d8c4bdbc",
-    "outputs/research/mathematics/snapshot_round_plan.py": "ac92356f92a73768553b3720f1e0ef6f4478adf7763c3676f08faf6ef6fb9bc1",
+    "scripts/check_pure_math_round_plan.py": "eebfce09287cbc8edd873cb54a7253d2d5f362dfc41ccaac51188391721e6c03",
+    "outputs/research/mathematics/snapshot_round_plan.py": "569a9d3f945a677de452bd94ec2c46ca594a10c21e044550f1f43682b1792826",
     "docs/benchmarks/compression-suffix-source-checkpoint.json": "f2d5352b425a891eaf00d6d6590243178dd301e76f5d60a49a7c5bd17e35320e",
     "docs/COMPRESSION_SUFFIX_WORK.md": "a2c8aa1ce9ca1d4fad17f8d4cd0a13e0e075c36f3aaaf20dca2df6ae473c2121"
   },
-  "sourceCheckpointCommit": "3e4e4c3d7dd960865b4053dd83eedcff80902587",
+  "sourceCheckpointCommit": "f71c4f8e3c7e32b01daa35e82ebeb1ca361dd81c",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 7,

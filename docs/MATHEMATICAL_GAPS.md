@@ -1,6 +1,33 @@
 # Mathematics-first work queue
 
-## Current manual-codec exit and mathematics plan - 2026-11-14
+## Current detailed remaining-work plan - 2026-11-14
+
+**12 acceptance rounds remain, containing 40 ordered work units.** The
+[authoritative plan](PURE_MATH_ROUNDS.md) gives every round its exact inputs,
+ordered actions, required stop evidence, resume/commit boundary and exit.
+The current task is **R10.4a2.1**: finish suffix-admission stages 02-44,
+then derive actual scores, singleton evolution and the full recovery
+certificate before closing that round. Its [110-name source-derived
+checkpoint](COMPRESSION_SUFFIX_WORK.md) is checked; the 43 prepared stages
+are explicitly unchecked. This planning update closes no proof gate.
+
+The remaining provisional allowance is **9.25-20 focused hours plus build
+waits**. It replaces the previous 8.75-19-hour estimate by repricing only
+the current composition at 2-4 remaining hours. The 43-stage equal-cost
+serial projection is about 99 minutes, based on one measured stage;
+depth-dependent costs and final combined-build duration remain unmeasured.
+Reforecast after three further stage completions, R10.4a2 and R10.5.
+Required newly found mathematics gets a named bounded repair and revised
+count/forecast. Existing closed mathematics is reused by exact receipt.
+
+R0-R9/A6e.1, R10.1-R10.3 and R10.4a1 remain closed on their stated domains.
+R10.4a2, the 43-paper/66-challenge reconciliation, A6e.2, final publication
+and the full 1-66 goal remain open. Pure mathematics only; preserve the
+six delegated drafts and explicit conditional probability laws. Published
+combined baseline stays 8,691 until R11's fresh combined audit. Earlier
+notices below are historical.
+
+## Historical manual-codec exit and mathematics plan - 2026-11-14
 
 **R10.4a1 is source-closed** in the [manual LZSS package](LZSS_PROGRAM_WORK.md):
 70 exact names/seven modules, zero source diagnostics and a fresh full

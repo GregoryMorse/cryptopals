@@ -1,6 +1,6 @@
 # Remaining pure mathematics
 
-**Current round: R10.4a2. Twelve acceptance rounds remain.** Use the
+**Current round: R10.4a2. Next task: R10.4a2.1. Twelve acceptance rounds and 40 ordered work units remain.** Use the
 [ordered cards](PURE_MATH_ROUNDS.md); a component check does not close this round.
 
 ## Latest checked checkpoint
@@ -44,9 +44,11 @@ match. No owned local compiler is live at this checkpoint.
 | R10 | 7 | Full beam admission, four paper audits, reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and handoff |
 
-The previous provisional allowance was **8.75-19 focused hours plus builds**.
-The user's requested detailed plan review is next; distinguish proof work
-from serial/parallel certificate waits. No round closes or allowance retires
+The revised provisional allowance is **9.25-20 focused hours plus builds**.
+Every round has an ordered execution worksheet with required stop evidence
+and resume/commit rules. The 43-stage equal-cost serial projection is about
+99 minutes; actual depth-dependent and final combined-build costs remain
+unmeasured. See the plan for forecast assumptions and review points. No round closes or allowance retires
 at this component checkpoint. Historical active work was not measured.
 R0-R9/A6e.1, R10.1-R10.3 and R10.4a1 remain closed on their stated domains.
 Published combined baseline stays 8,691; R11 owns its update.

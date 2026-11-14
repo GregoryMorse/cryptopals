@@ -28,12 +28,21 @@ def check() -> dict:
     input_anchors = set()
     cards = []
     paper_partition = {}
+    work_units = []
     for index, round_id in enumerate(ids):
         matches = list(re.finditer(r'^### ' + re.escape(round_id) + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S))
         assert len(matches) == 1, (round_id, 'Missing or duplicate work card')
         card = matches[0].group(1)
         for field in ['Dependency', 'Input anchors', 'Deliverable', 'Validation', 'Exit check', 'Evidence', 'Next']:
             assert len(re.findall(r'^\*\*' + field + r':\*\* .+', card, re.M)) == 1, (round_id, field)
+        for field in ['Resume boundary', 'Commit boundary']:
+            assert len(re.findall(r'^\*\*' + field + r':\*\* .+', card, re.M)) == 1, (round_id, field)
+        units = re.findall(r'^\| (' + re.escape(round_id) + r'\.[1-9][0-9]*) \| ([^|\n]+) \| ([^|\n]+) \|$', card, re.M)
+        unit_count, = re.findall(r'^\*\*Work units:\*\* ([0-9]+)\.', card, re.M)
+        assert len(units) == int(unit_count) >= 3, (round_id, 'Work-unit count')
+        assert [unit[0] for unit in units] == [round_id + '.' + str(i) for i in range(1, len(units) + 1)], (round_id, 'Work-unit order')
+        assert all(len(action.strip()) >= 30 and len(stop.strip()) >= 80 for _, action, stop in units), (round_id, 'Unbounded or underspecified work unit')
+        work_units.extend(dict(task=task, round=round_id, action=action.strip(), requiredEvidence=stop.strip()) for task, action, stop in units)
         anchor_line = re.search(r'^\*\*Input anchors:\*\* (.+)', card, re.M).group(1)
         anchors = re.findall(r'`([^`]+)`', anchor_line)
         assert anchors, (round_id, 'No existing input files')
@@ -49,7 +58,7 @@ def check() -> dict:
             assert not coverage, (round_id, 'Unexpected paper partition')
         cards.append(dict(round=round_id, inputAnchors=anchors,
                           exitCheck=re.search(r'^\*\*Exit check:\*\* (.+)', card, re.M).group(1),
-                          paperIds=paper_partition.get(round_id, [])))
+                          paperIds=paper_partition.get(round_id, []), workUnitIds=[unit[0] for unit in units]))
         for step in range(1, 5):
             assert re.search(r'^' + str(step) + r'\. ', card, re.M), (round_id, step)
         if index + 1 < remaining:
@@ -106,6 +115,9 @@ def check() -> dict:
                 sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
+    stated_units, stated_rounds = map(int, re.search(r'\*\*(\d+) ordered work units inside (\d+) acceptance rounds\*\*', plan).groups())
+    assert len(work_units) == len({unit['task'] for unit in work_units}) == stated_units
+    assert stated_rounds == remaining
     repairs = ['R10.4a1', 'R10.4a2']
     remaining_repairs = [round_id for round_id in repairs if round_id in ids]
     assert ids[:len(remaining_repairs) + 1] == remaining_repairs + ['R10.4a'], 'P15 repair dependency order'
@@ -155,6 +167,7 @@ def check() -> dict:
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,
+                orderedWorkUnits=work_units, remainingExecutionWorkUnits=len(work_units),
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
 

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T20:30:12.351552+00:00",
+  "recordedAtUtc": "2026-11-14T20:35:34.668027+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4a2",
   "nextExecutionRound": "R10.4a2",
@@ -68,7 +68,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
+  "planSha256": "8a94e9753aea0b1009bb1b235b43cb4b616b8aa3b1c6f13ab2daa02957dcba4d",
   "completedRounds": [
     "R0",
     "R1",
@@ -498,8 +498,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    8.75,
-    19
+    9.25,
+    20
   ],
   "forecastScope": "R10.4a1 complete: retire 2-4-hour allowance. Remaining twelve cards total 8.75-19 provisional focused hours plus build waits. Review at R10.4a2 and R10.5; historical active time unknown.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1959,5 +1959,36 @@
     "completeR104a2": false,
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
+  },
+  "remainingExecutionWorkUnits": 40,
+  "executionWorkUnitsByRound": {
+    "R10.4a2": 5,
+    "R10.4a": 3,
+    "R10.4b": 4,
+    "R10.4c": 4,
+    "R10.4d": 3,
+    "R10.4e": 3,
+    "R10.5": 3,
+    "R11.1": 3,
+    "R11.2": 3,
+    "R11.3": 3,
+    "R11.4": 3,
+    "R11.5": 3
+  },
+  "nextExecutionTask": "R10.4a2.1",
+  "forecastReview": {
+    "reason": "Remaining source admission and full score/trace composition repriced after the checked 110-name component.",
+    "previousFocusedHours": [
+      8.75,
+      19
+    ],
+    "currentFocusedHours": [
+      9.25,
+      20
+    ],
+    "buildWaitsIncluded": false,
+    "roundsClosedByPlanReview": 0,
+    "currentAdmissionSerialProjectionSeconds": 5956.36,
+    "projectionIsMeasuredTotal": false
   }
 }

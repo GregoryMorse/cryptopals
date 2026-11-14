@@ -1,5 +1,29 @@
 # Completed mathematics rounds: planning history
 
+## Remaining-work review after the source-derived compression checkpoint - 2026-11-14
+
+Commit `f71c4f8e` preserves the 110-name/67-module checked source-derived
+compression component and separately pins 43 unchecked admission stages.
+It closes no acceptance round. The current schedule remains 12 rounds,
+now expanded into 40 ordered work units with stop evidence and resume/commit
+boundaries. Every paper-result worklist and the 66-challenge crosswalk
+remain required.
+
+Only R10.4a2 is repriced: 1.5-3 becomes 2-4 remaining focused hours for
+admissions, actual score transport, singleton evolution, full certificate
+and final gate. The other eleven allowances are unchanged. Therefore the
+previous 8.75-19-hour provisional total becomes 9.25-20, excluding build
+waits and newly evidenced required mathematics. One measured stage takes
+138.520 seconds; the equal-cost projection for 43 remaining stages is
+5,956.36 seconds (about 99 minutes), not a measured total or upper bound.
+Refresh after three further stages. Final combined-build duration is
+forecast from the deduplicated graph at R10.5/R11.1.
+
+The optional new source export remains pending specific authorization.
+No remote upload is claimed. Local mathematics continues independently.
+This review implements the user's request for a detailed complete plan;
+future routine turns execute it instead of rewriting the schedule.
+
 Archived through R10.3 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
