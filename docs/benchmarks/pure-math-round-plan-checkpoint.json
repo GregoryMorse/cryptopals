@@ -173,7 +173,7 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T11:31:14.126259+00:00",
+  "recordedAtUtc": "2026-11-14T11:33:32.024601+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.1",
   "statePlanningProjection": {
@@ -269,7 +269,7 @@
     "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json": "bac91e499da2cfd729edf632fc711fee38d7767ea013c9ffa427789ce95ce1a5",
     "docs/CURVE_ARITHMETIC_PRIMITIVES_WORK.md": "9914cc52ff80f2aa02b2daa64831dd20111860771e98708846535390e9e32b22"
   },
-  "sourceCheckpointCommit": "acee858e203fd95dadea5e299a47db85b6533039",
+  "sourceCheckpointCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 9,

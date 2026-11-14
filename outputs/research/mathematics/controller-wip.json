@@ -98,7 +98,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
-  "sourceCheckpointCommit": "c297af79aa3be02f6aafd8f510ffeabcfef074fb",
+  "sourceCheckpointCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_ARITHMETIC_PRIMITIVES_WORK.md",
   "checkedModules": [
@@ -2033,5 +2033,6 @@
     "modules": 8,
     "definitionOnlyModules": 1,
     "freshExactNameAxiomQuery": true
-  }
+  },
+  "arithmeticPrimitiveSourceCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c"
 }
