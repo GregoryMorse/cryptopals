@@ -1,0 +1,30 @@
+D:\Source\Repos\cryptopals\lean\CurveCanonicalSeaPrices.lean:16:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveCanonicalSeaPrices.kernel_height`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurveCanonicalSeaPrices.lean:22:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveCanonicalSeaPrices.entry_height`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurveCanonicalSeaPrices.lean:27:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveCanonicalSeaPrices.prelude_bound`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurveCanonicalSeaPrices.lean:41:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveCanonicalSeaPrices.proposal_bound`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\CurveCanonicalSeaPrices.lean:95:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CurveCanonicalSeaPrices.rhs_bound`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

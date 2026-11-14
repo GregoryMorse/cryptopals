@@ -73,6 +73,9 @@ def main() -> None:
             completeR8=True, completeR91=True, completeR92a=True,
             completeR92b=state.get('completeR92b', False),
             completeR93=state.get('completeR93', False),
+            completeR94=state.get('completeR94', False),
+            completeR95=state.get('completeR95', False),
+            completeR9=state.get('completeR9', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
@@ -89,6 +92,9 @@ def main() -> None:
         assert snapshot['nextExecutionRound'] == state['nextExecutionRound']
         assert snapshot['completeR92b'] == state.get('completeR92b', False)
         assert snapshot['completeR93'] == state.get('completeR93', False)
+        assert snapshot['completeR94'] == state.get('completeR94', False)
+        assert snapshot['completeR95'] == state.get('completeR95', False)
+        assert snapshot['completeR9'] == state.get('completeR9', False)
         assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',

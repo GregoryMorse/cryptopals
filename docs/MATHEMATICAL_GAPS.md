@@ -1,39 +1,34 @@
 # Mathematics-first work queue
 
-## Global state round exit and remaining plan - 2026-11-14
+## Original-entry finite-budget exit and remaining plan - 2026-11-14
 
-**16 acceptance rounds remain: two R9, nine R10 and five R11.**
-The [authoritative plan](PURE_MATH_ROUNDS.md) has an existing-input anchor,
-four ordered steps, deliverable, exact acceptance check and evidence path
-for every remaining round. R0-R8 and R9.1-R9.3 are source-closed.
+**15 acceptance rounds remain: one R9, nine R10 and five R11.**
+The [authoritative plan](PURE_MATH_ROUNDS.md) has existing input anchors,
+four ordered steps, exact deliverables/checks and retained evidence for
+each round. R0-R8 and R9.1-R9.4 are source-closed.
 
-The [R9.3 global state receipt](CURVE_STATE_INPUT_BOUNDS_WORK.md) passes
-**41 endpoints in four modules**, with a fresh literal-name standard-axiom
-query and 2,691 unchanged prerequisites. Actual state/cache/CRT widths,
-guarded signed lists, matching preparation and both complete core prices
-are bounded from original inputs. Final source checks have zero diagnostics
-at 3072 MiB after retained exact-source 2048 MiB failures; the full query
-passed in 23.040 seconds. No compiler is live. R9.2b's complete 407-endpoint
-per-auxiliary receipt remains pinned and unchanged.
+[R9.4](CURVE_COUNTER_FINITE_BUDGETS_WORK.md) passes **37 endpoints in four
+modules**, with a fresh full literal-name standard-axiom query and 2,695
+unchanged prerequisites. Both actual original entries now have complete
+finite prices with general signed and canonical corollaries. Admission,
+rejection, finite sampler abort and selector work are paid; original
+field validity and representability domains remain explicit. Thirty source
+endpoints passed at 3072 MiB and seven at 4096 MiB after retained lower-cap
+failures. The full query passed at 3072 MiB in 20.506 seconds.
 
-The four non-overlapping R9 audit sets total 674 endpoints in 66 modules
-(90+136+407+41); no fresh combined 674-name query is claimed. Published
-combined baseline stays 8,691. R11 owns the fresh combined source build.
+The five disjoint R9 audit sets total 711 endpoints in 70 modules; no
+fresh combined 711-name query is claimed yet. Published baseline stays
+8,691. No compiler is live. **Next: R9.5**, the complete producer-graph
+acceptance and full-round audit before A6e.1 closes. R10 covers supported
+complexity, all 43 paper scopes, probability composition and errata;
+R11 covers the fresh combined source build/publication and delegated handoff.
 
-**Next: R9.4.** Join original admission and selector costs to the checked
-complete controller/classical prices, preserving general signed input,
-canonical specializations and explicit representability domains. R9.5
-must accept the complete producer graph before A6e.1 closes. R10 covers
-supported complexity, all 43 paper scopes, probability composition and
-errata; R11 covers publication and the exact delegated handoff.
-
-Retire only R9.3's completed 1-3-hour allowance: **11.75-25 provisional
-focused hours plus build waits** remain. Other allowances are unchanged;
-reforecast at R9.5. The selected-generator allocation theorem is not a
-proof of every native allocation. Prime-field validity remains a premise;
-mixed host/protocol/distribution obligations remain delegated. A6e.1/A6e.2,
-whole SEA/1-66 and the goal remain open. C2 is inactive. All six delegated
-files remain unchanged and unexecuted. Older notices below are historical.
+Retire only R9.4's completed 1-2-hour allowance: **10.75-23 provisional
+focused hours plus build waits** remain; reforecast at R9.5. Native
+counter/selected-generator arithmetic domains are explicit; a physical
+allocator/runtime theorem is not inferred. A6e.1/A6e.2, whole SEA/1-66
+and the goal remain open. C2 is inactive. All six delegated files remain
+unchanged and unexecuted. Older notices below are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 
@@ -886,7 +881,7 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6e.1: actual parameter bounds | R8/R9.1 close actual selectors, original entries and auxiliary complete-price substitution. R9.2a closes generator/raw-height prices in 136 endpoints; R9.2b closes all original-input per-auxiliary prices in [407 endpoints across 38 modules](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md), including both full fast parents and fresh classical residues. R9.3 closes global state/lifetime and complete core prices in [41 endpoints/four modules](CURVE_STATE_INPUT_BOUNDS_WORK.md). Remaining R9.4-5: actual original-entry finite budgets, explicit representability domains and complete graph acceptance. A6e.1 remains open. |
+| 1 | A6e.1: actual parameter bounds | R8/R9.1 close actual selectors, original entries and auxiliary complete-price substitution. R9.2a closes generator/raw-height prices in 136 endpoints; R9.2b closes all original-input per-auxiliary prices in [407 endpoints across 38 modules](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md), including both full fast parents and fresh classical residues. R9.3 closes global state/lifetime and complete core prices in [41 endpoints/four modules](CURVE_STATE_INPUT_BOUNDS_WORK.md). R9.4 closes both actual original-entry finite budgets, canonical specializations and explicit domains in [37 endpoints/four modules](CURVE_COUNTER_FINITE_BUDGETS_WORK.md). Remaining R9.5: complete graph acceptance and full-round audit before A6e.1 closes. |
 | 2 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 
 R11 is the separate fresh combined publication gate. Follow

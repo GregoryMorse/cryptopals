@@ -10,11 +10,12 @@ selection and original admission. R9.1 is [source-closed](CURVE_AUXILIARY_SUBSTI
 [R9.2a generator prices](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) and
 [R9.2b complete per-auxiliary prices](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md).
 The latter has 407 endpoints in 38 modules. [R9.3 global state/core prices](CURVE_STATE_INPUT_BOUNDS_WORK.md)
-now closes 41 more endpoints in four modules, with a fresh full exact-name
-standard-axiom query. Continue **R9.4** in the
-[detailed remaining plan](PURE_MATH_ROUNDS.md): 16 acceptance rounds remain.
-Both actual original-entry finite budgets and complete graph acceptance
-still belong to R9; A6e.1/A6e.2 and whole SEA/1-66 acceptance remain open.
+closes 41 endpoints in four modules. [R9.4 original-entry budgets](CURVE_COUNTER_FINITE_BUDGETS_WORK.md)
+closes 37 more endpoints in four modules, both signed/canonical finite
+prices and explicit domains. Continue **R9.5** in the
+[detailed remaining plan](PURE_MATH_ROUNDS.md): 15 acceptance rounds remain.
+The full producer-graph acceptance still belongs to R9; A6e.1/A6e.2 and
+whole SEA/1-66 acceptance remain open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,

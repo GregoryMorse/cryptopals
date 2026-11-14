@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:29:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:38:81: warning: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [CurveAuxiliaryOriginalPrices.classicalBudget, classicalPrice, valid, ↓reduceDIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

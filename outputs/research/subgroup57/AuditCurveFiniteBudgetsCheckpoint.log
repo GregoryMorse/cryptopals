@@ -1,0 +1,51 @@
+'Cryptopals.CurveOriginalFinitePrices.classical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.classical_complete_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.classical_order_with_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.sea_generated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.sea_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.sea_complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFinitePrices.sea_order_with_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.canonical_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.canonical_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.canonical_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.order_with_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.canonical_complete_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalSignedInputs.rejected_no_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.kernel_height' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.entry_height' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.prelude_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.proposal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.regular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.root_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.fast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.leaves_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.rhs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.point_preparation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.controller_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.original_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCanonicalSeaPrices.order_with_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.classical_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.sea_supported' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.default_supported' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.entry_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.accepted_matching_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.selected_generator_domain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveOriginalFiniteDomains.selected_generator_temporaries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

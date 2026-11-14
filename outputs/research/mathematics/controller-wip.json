@@ -1,14 +1,13 @@
 {
-  "recordedAtUtc": "2026-11-14T09:21:53.529547+00:00",
+  "recordedAtUtc": "2026-11-14T09:52:45.677558+00:00",
   "currentRound": "R9",
-  "nextPacket": "R9.4",
-  "nextExecutionRound": "R9.4",
+  "nextPacket": "R9.5",
+  "nextExecutionRound": "R9.5",
   "remainingRounds": 3,
   "remainingMilestones": 3,
-  "unfinishedPackets": 12,
-  "remainingExecutionRounds": 16,
+  "unfinishedPackets": 11,
+  "remainingExecutionRounds": 15,
   "executionRoundIds": [
-    "R9.4",
     "R9.5",
     "R10.1",
     "R10.2",
@@ -72,7 +71,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "ae1e4ba7cd8c9d1b6499c2254650c7bf4107fa16a3b73136c03ae4cdcf8e4c3d",
+  "planSha256": "746ec5c902063a441a925333084b0f39cd3420aa10a47284c7ac18e04db6cabf",
   "completedRounds": [
     "R0",
     "R1",
@@ -98,25 +97,25 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
   "sourceCheckpointCommit": "e664df8aa634b277da39d73374ecc5722e07d314",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md",
+  "currentProofMap": "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md",
   "checkedModules": [
-    "CurveGlobalStateInputBounds",
-    "CurveGlobalLeafInputPrices",
-    "CurveGlobalControllerInputPrices",
-    "CurveGlobalTransientInputBounds"
+    "CurveOriginalFinitePrices",
+    "CurveOriginalSignedInputs",
+    "CurveCanonicalSeaPrices",
+    "CurveOriginalFiniteDomains"
   ],
-  "newlyCheckedEndpoints": 41,
+  "newlyCheckedEndpoints": 37,
   "accumulatedR7CheckedEndpoints": 358,
   "accumulatedR7CheckedModules": 68,
   "sourceSha256": {
-    "lean/CurveGlobalStateInputBounds.lean": "1e6a56d76698e93ead3cef6909f48235f3daf75189514f41e0d88b9a04654234",
-    "lean/CurveGlobalLeafInputPrices.lean": "1e581f06566434b465428aef9593b095cb748b236c0538a2ebea08cd58b22cc5",
-    "lean/CurveGlobalControllerInputPrices.lean": "d09e1918482f107c41671de60c1545d96c04847352879d9dd79a1af3826095a3",
-    "lean/CurveGlobalTransientInputBounds.lean": "a192540b73e5e04ebb0965d919e6c54d9fba412f1ef9e895b0fb3636b5ffae3e",
-    "lean/AuditCurveStateInputsCheckpoint.lean": "2595a2686e1ec04cd92e1fbd22300ffa0087121e492ff49ee690f94fc7f6bb15"
+    "lean/CurveOriginalFinitePrices.lean": "99efc3ae2a952ff257b240a8137394617b4fa939182c2a50e2bf7456a14b471d",
+    "lean/CurveOriginalSignedInputs.lean": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc",
+    "lean/CurveCanonicalSeaPrices.lean": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55",
+    "lean/CurveOriginalFiniteDomains.lean": "b2ebae56f7953b0c993e7d6ed1172ff076bcc3931fc6e6a560a76f87e37be91c",
+    "lean/AuditCurveFiniteBudgetsCheckpoint.lean": "58405be468242d9e7c63b385f27ee69facfa6b222a8abf75684afd24dc6b2957"
   },
   "protectedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -126,17 +125,18 @@
     "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
-  "prerequisitePins": 2691,
+  "prerequisitePins": 2695,
   "standardAxiomAuditPassed": true,
   "sourceEndpointsByMemoryCapMiB": {
-    "3072": 41
+    "4096": 7,
+    "3072": 30
   },
-  "finalRetainedSourceCompilerSeconds": 102.737,
-  "freshAxiomQuerySeconds": 23.04,
+  "finalRetainedSourceCompilerSeconds": 103.143,
+  "freshAxiomQuerySeconds": 20.506,
   "capturedDevelopmentCompilerSeconds": 364.687,
   "retainedMemoryFailureCompilerSeconds": 673.995,
   "activeDevelopmentSeconds": null,
-  "timingScope": "R9.3 final exact-hash source passes total 102.737 compiler seconds; fresh full query 23.040 seconds at 3072 MiB. Development failures and 2048 MiB memory failures retained separately; active development time unknown.",
+  "timingScope": "Final R9.4 source checks total 103.143 compiler seconds; fresh query 20.506 seconds at 3072 MiB. Lower-cap/development attempts separate; active development unknown.",
   "sourceMemoryRetryEvidence": {
     "CurveGlobalStateInputBounds": {
       "record": {
@@ -262,12 +262,11 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.4: join original admission/selector reports to CurveGlobalControllerInputPrices.controllerPrice/classicalPrice; export actual-entry finite costs and accepted cardinality with explicit signed/canonical and representability domains.",
+  "nextConcreteAction": "R9.5: complete original-input producer graph and all general/canonical original-entry signatures; fresh full R9 exact-name audit; close A6e.1 only after that acceptance gate.",
   "plannedProofOrder": [
-    "R9.4: both actual original-entry finite budgets and declared domains.",
     "R9.5: complete producer graph and A6e.1 acceptance.",
-    "R10.1-5: fixed cost model/asymptotics, all 43 paper scopes, complete probability events and errata.",
-    "R11.1-5: complete registration/preflight, fresh combined source build, release and delegated handoff."
+    "R10.1-5: fixed implemented cost model/asymptotics, all 43 paper scopes, probability events and errata.",
+    "R11.1-5: registration/preflight, fresh combined mathematical source build, release and delegated handoff."
   ],
   "proofPerformanceDiscipline": "Keep huge already proved affine budgets locally opaque while transporting monotonicity. Normalize report projections/parameter wrappers explicitly on both goal and evidence before omega. A quiet process is live until its handle is terminal; do not restart on observation timeout.",
   "exactOpenObligations": [
@@ -276,19 +275,19 @@
     "R11 fresh combined mathematical publication.",
     "Delegated host/protocol/distribution and whole 1\u201366 probability composition."
   ],
-  "finishingHelperDiscipline": "checkpoint_state_inputs.py verify is current. Earlier component receipts retain historical scope; do not rerun their finish helpers after advancing.",
+  "finishingHelperDiscipline": "checkpoint_finite_budgets.py verify is current. Older receipts retain historical scope; do not rerun their finish helpers after advancing.",
   "noReopeningClosedMathematicsWithoutEvidence": true,
   "pureMathematicsOnly": true,
   "registeredCombinedEndpoints": 8691,
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    11.75,
-    25
+    10.75,
+    23
   ],
-  "forecastScope": "R9.3 completed allowance of 1-3 focused hours retired; 16 rounds / 11.75-25 provisional focused hours plus build waits. Other allowances unchanged; full reforecast R9.5.",
+  "forecastScope": "Retire only completed R9.4 allowance of 1-2 focused hours; other allowances unchanged. Reforecast at R9.5.",
   "priorComponentAxiomQuerySeconds": 418.245,
-  "sourceCheckScope": "Four zero-diagnostic exact-source checks and fresh full 41-name standard-axiom audit. Global retained state/guarded temporaries, actual leaf sums and complete core prices; original-entry joins remain R9.4.",
+  "sourceCheckScope": "Four zero-diagnostic original-entry/canonical/domain source checks and fresh full 37-name axiom audit; seven endpoints need 4096 MiB after exact-source 3072 MiB failure, thirty use 3072 MiB.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
   "currentR8CheckedEndpoints": 236,
   "currentR8CheckedModules": 46,
@@ -1022,8 +1021,8 @@
   "currentR9Drafts": [],
   "r91PendingObligations": [],
   "r91ProducerMap": "outputs/research/mathematics/r91-producer-map.json",
-  "currentR9CheckedEndpoints": 674,
-  "currentR9CheckedModules": 66,
+  "currentR9CheckedEndpoints": 711,
+  "currentR9CheckedModules": 70,
   "completeR91": true,
   "completeR9": false,
   "priorR8ComponentSourceCompilation": {
@@ -1444,14 +1443,14 @@
   },
   "r91AdditionalSourceCheckedPendingNameAudit": {},
   "r9RemainingComputedLeaves": [
-    "R9.4: actual original-entry admission/selector/core joins and signed/canonical finite budgets with explicit domains.",
-    "R9.5: complete producer graph acceptance; no isolated core proof closes A6e.1."
+    "R9.5 complete graph and full-round acceptance; original-entry mathematical finite prices are now checked."
   ],
   "completedR9ExecutionRounds": [
     "R9.1",
     "R9.2a",
     "R9.2b",
-    "R9.3"
+    "R9.3",
+    "R9.4"
   ],
   "planHistory": "docs/PURE_MATH_ROUNDS_HISTORY.md",
   "r92aCheckedPendingNameAudit": {},
@@ -1514,20 +1513,22 @@
     "docs/benchmarks/curve-atkin-scan-prices-source-checkpoint.json",
     "docs/benchmarks/curve-atkin-parent-prices-source-checkpoint.json",
     "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json",
-    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json"
+    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
+    "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: R9.3 source-closed in 41 endpoints/four modules; 16 ordered acceptance rounds remain, each with existing input anchors, four steps, deliverable, validation, exact gate, evidence and next ID. Retire only completed R9.3 allowance; 11.75-25 provisional focused hours plus build waits.",
+  "planRevision": "2026-11-14: R9.4 source-closed, 37 endpoints/four modules; 15 acceptance rounds / 10.75-23 provisional focused hours plus build waits. Next complete R9 parameter graph acceptance.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
-  "r9CohortCountingNote": "674 distinct endpoints/66 modules across four non-overlapping full round audits (90+136+407+41). Prior R9.2b components overlap its final 407-name audit and are not added again. No fresh combined 674-name query. Published baseline stays 8691.",
+  "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint full round audits (90+136+407+41+37); no fresh combined 711-name query yet. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 41,
+  "thisGoalTurnNewEndpoints": 37,
   "thisGoalTurnNewModules": 4,
-  "freshRoundAxiomEndpoints": 41,
+  "freshRoundAxiomEndpoints": 37,
   "r9CountingAuditReceipts": [
     "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
     "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
     "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json",
-    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json"
+    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
+    "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json"
   ],
   "completeR92b": true,
   "r92bProducerMap": "outputs/research/mathematics/r92b-producer-map.json",
@@ -1537,6 +1538,15 @@
   "currentR93Component": {
     "completeR93": true,
     "endpoints": 41,
+    "modules": 4,
+    "freshCombinedQuery": true
+  },
+  "pendingR94Audit": null,
+  "completeR94": true,
+  "r94ProducerMap": "outputs/research/mathematics/r94-producer-map.json",
+  "currentR94Component": {
+    "completeR94": true,
+    "endpoints": 37,
     "modules": 4,
     "freshCombinedQuery": true
   }

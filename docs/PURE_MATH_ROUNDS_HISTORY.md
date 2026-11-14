@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R9.3 on 2026-11-14. These are completed work cards and
+Archived through R9.4 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 16-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 15-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -731,3 +731,45 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    per-prime objects from genuinely retained caches.
 4. Export the global operand/storage bounds used by R9.4, with each
    parameter linked to a checked producer rather than an observed array.
+
+## R9.4 completed exit - 2026-11-14
+
+The full round passes 37 endpoints/four modules and a fresh exact-name
+standard-axiom query, with 2,695 pinned prerequisites. Thirty endpoints
+pass at 3072 MiB and seven at 4096 MiB, after retained exact-source lower-cap
+failures. Final source checks total 103.143 compiler seconds; query
+20.506 seconds. Active development was not measured. See
+[the proof map](CURVE_COUNTER_FINITE_BUDGETS_WORK.md). Retire only the
+completed 1-2-hour allowance: 15 acceptance rounds / 10.75-23 provisional
+focused hours plus build waits remain. The original work card follows.
+
+### R9.4 — public finite budgets for both algorithms
+
+**Dependency:** Complete R9.1–R9.3 substitution graph and actual counter reports.
+
+**Input anchors:** `lean/CurveGlobalControllerInputPrices.lean`, `lean/CurveGlobalTransientInputBounds.lean`, `docs/CURVE_STATE_INPUT_BOUNDS_WORK.md`, `lean/CurveAuxiliaryOriginalPrices.lean`, `lean/SchoofOriginalGeneratedEntry.lean`, `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/CurveAuxiliarySeaPrice.lean`.
+
+**Deliverable:** Both actual-cardinality/completion theorems paired with explicit finite arithmetic budgets in original `p,a,b` and public settings; general-signed and justified canonical corollaries.
+
+**Validation:** Audit every public premise and price argument: no transcript, observed size, successful match, free callback or unpaid selector. State the arithmetic/representability domain.
+
+**Exit check:** Two actual-entry theorems pair cardinality/completion with fully substituted finite prices. Every argument of each price is an original input or a declared public setting; no computed leaf remains.
+
+**Evidence:** Retain `docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md` and
+`docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R9.5.
+
+1. Start from the actual complete classical and R7/R8 SEA reports.
+   Substitute R9.1–3 at every remaining price argument.
+2. Publish explicit finite arithmetic budgets in original `p,a,b` and
+   declared public settings/limits. Preserve raw signed height dependence;
+   derive a separate canonical-input specialization where justified.
+3. Export actual-cardinality completion together with those budgets;
+   audit all public premises for observed state/output sizes, supplied
+   successful transcripts, free callbacks or omitted selection work.
+4. State the arithmetic and host representability domains. Native ABI,
+   CPU time, arbitrary progress callbacks and probabilistic field validation
+   are separate from this mathematical arithmetic-core price.

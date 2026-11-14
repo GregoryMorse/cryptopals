@@ -1,0 +1,42 @@
+import CurveOriginalFinitePrices
+import CurveOriginalSignedInputs
+import CurveCanonicalSeaPrices
+import CurveOriginalFiniteDomains
+
+#print axioms Cryptopals.CurveOriginalFinitePrices.classical_bound
+#print axioms Cryptopals.CurveOriginalFinitePrices.classical_complete_cost
+#print axioms Cryptopals.CurveOriginalFinitePrices.classical_order_with_price
+#print axioms Cryptopals.CurveOriginalFinitePrices.sea_generated_bound
+#print axioms Cryptopals.CurveOriginalFinitePrices.sea_bound
+#print axioms Cryptopals.CurveOriginalFinitePrices.sea_complete_cost
+#print axioms Cryptopals.CurveOriginalFinitePrices.sea_order_with_price
+#print axioms Cryptopals.CurveOriginalSignedInputs.canonical_bits
+#print axioms Cryptopals.CurveOriginalSignedInputs.canonical_height
+#print axioms Cryptopals.CurveOriginalSignedInputs.canonical_price
+#print axioms Cryptopals.CurveOriginalSignedInputs.complete_cost
+#print axioms Cryptopals.CurveOriginalSignedInputs.order_with_price
+#print axioms Cryptopals.CurveOriginalSignedInputs.canonical_complete_cost
+#print axioms Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price
+#print axioms Cryptopals.CurveOriginalSignedInputs.rejected_no_core
+#print axioms Cryptopals.CurveCanonicalSeaPrices.kernel_height
+#print axioms Cryptopals.CurveCanonicalSeaPrices.entry_height
+#print axioms Cryptopals.CurveCanonicalSeaPrices.prelude_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.proposal_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.regular_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.root_prefix_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.fast_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.step_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.leaves_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.rhs_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.point_preparation_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.controller_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.original_bound
+#print axioms Cryptopals.CurveCanonicalSeaPrices.complete_cost
+#print axioms Cryptopals.CurveCanonicalSeaPrices.order_with_price
+#print axioms Cryptopals.CurveOriginalFiniteDomains.classical_supported
+#print axioms Cryptopals.CurveOriginalFiniteDomains.sea_supported
+#print axioms Cryptopals.CurveOriginalFiniteDomains.default_supported
+#print axioms Cryptopals.CurveOriginalFiniteDomains.entry_bounds
+#print axioms Cryptopals.CurveOriginalFiniteDomains.accepted_matching_bounds
+#print axioms Cryptopals.CurveOriginalFiniteDomains.selected_generator_domain
+#print axioms Cryptopals.CurveOriginalFiniteDomains.selected_generator_temporaries

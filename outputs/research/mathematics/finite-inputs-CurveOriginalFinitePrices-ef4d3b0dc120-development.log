@@ -1,0 +1,37 @@
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:40:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 4
+  a ≥ 0
+where
+ a := ↑(SchoofClassicalAdmissionWork.budget height p rounds cap)
+ b := ↑(if h : false = true then
+    CurveAuxiliaryClassicalPrice.budget (SchoofCheckedCounterWork.configuration input ⋯) ⋯ + 3
+  else 1)
+ c := ↑(CurveGlobalControllerInputPrices.classicalPrice input.csharp input.elementary input.oddOnly p height)
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:26:8: error: (kernel) excessive memory consumption detected
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:39:81: warning: This simp argument is unused:
+  ↓reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [CurveAuxiliaryOriginalPrices.classicalBudget, classicalPrice, valid]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveOriginalFinitePrices.lean:82:4: error: Type mismatch: After simplification, term
+  bound
+ has type
+  CurveAuxiliaryOriginalPrices.seaGeneratedBudget
+      { csharp := input.csharp, a := input.a, b := input.b, accepted := valid, integerRelation := input.integerRelation,
+        verification := input.verification, route := input.route, verifyObservations := input.verifyObservations }
+      raw rounds cap ≤
+    seaPrice input.csharp input.verifyObservations p input.a input.b raw input.verification rounds cap
+but is expected to have type
+  (if valid : SEAOriginalGeneratedEntry.Valid input then
+      CurveAuxiliaryOriginalPrices.seaGeneratedBudget
+        { csharp := input.csharp, a := input.a, b := input.b, accepted := valid,
+          integerRelation := input.integerRelation, verification := input.verification, route := input.route,
+          verifyObservations := input.verifyObservations }
+        raw rounds cap
+    else SEAObservationEntryWork.budget p input.a input.b raw rounds cap + 1) ≤
+    seaPrice input.csharp input.verifyObservations p input.a input.b raw input.verification rounds cap
