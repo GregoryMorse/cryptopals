@@ -1,0 +1,35 @@
+{
+  "paths": [
+    "docs/CURVE_PREPARED_INPUT_PRICES_WORK.md",
+    "docs/benchmarks/curve-prepared-input-prices-source-checkpoint.json",
+    "lean/AuditCurvePreparedInputPricesCheckpoint.lean",
+    "lean/CurvePreparedInputPrices.lean",
+    "lean/CurveReductionInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_prepared_inputs.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-AuditCurvePreparedInputPricesCheckpoint-65e4453da0e5-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurvePreparedInputPricesCheckpoint-65e4453da0e5-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurvePreparedInputPrices-188a0237acee-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurvePreparedInputPrices-188a0237acee-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurvePreparedInputPrices-3928be28929c-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurvePreparedInputPrices-3928be28929c-2048-attempt.log",
+    "outputs/research/mathematics/prepared-input-188a0237acee-development.json",
+    "outputs/research/mathematics/prepared-input-188a0237acee-development.log",
+    "outputs/research/mathematics/prepared-input-prices-seed.json",
+    "outputs/research/subgroup57/AuditCurvePreparedInputPricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurvePreparedInputPricesCheckpoint.log",
+    "outputs/research/subgroup57/CurvePreparedInputPrices.json",
+    "outputs/research/subgroup57/CurvePreparedInputPrices.log",
+    "outputs/research/subgroup57/CurveReductionInputPrices.json",
+    "outputs/research/subgroup57/CurveReductionInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Checked complete reduction/preparation/constructor-cap component; R9.2b remains open."
+}
