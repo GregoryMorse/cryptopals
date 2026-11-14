@@ -8,7 +8,7 @@
     14.75,
     32.0
   ],
-  "inputAnchorFiles": 49,
+  "inputAnchorFiles": 53,
   "explicitExitChecks": 18,
   "roundContracts": [
     {
@@ -16,8 +16,12 @@
       "inputAnchors": [
         "lean/CurveAuxiliarySharpGenerated.lean",
         "lean/CurveGeneratorOriginalBounds.lean",
-        "lean/SEAElkiesGeneratedSpecializationWork.lean",
-        "lean/SEAElkiesRegularAttemptWork.lean",
+        "lean/CurveSpecializationInputPrices.lean",
+        "lean/CurveRootPrefixInputPrices.lean",
+        "lean/CurveKernelOriginalInputBounds.lean",
+        "lean/CurveVeluInputPrices.lean",
+        "lean/SEAElkiesRegularProposalWork.lean",
+        "lean/SEAElkiesCheckedAttemptWork.lean",
         "lean/SEAAtkinParentProgram.lean",
         "lean/SchoofFreshOddResidueWork.lean",
         "lean/SchoofDivisionMemoBounds.lean",
@@ -213,11 +217,11 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T04:58:06.266326+00:00",
+  "recordedAtUtc": "2026-11-14T05:39:35.753868+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R9.2b",
   "statePlanningProjection": {
-    "planSha256": "5c552550a8691b2fb420fb96a484123262c6b780582dfa4ab1cd335c02515774",
+    "planSha256": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
     "nextExecutionRound": "R9.2b",
     "remainingExecutionRounds": 18,
     "executionRoundIds": [
@@ -295,8 +299,8 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "5c552550a8691b2fb420fb96a484123262c6b780582dfa4ab1cd335c02515774",
-    "docs/PURE_MATH_NEXT.md": "dd5459f4f7928f8e9c29f02a4bb2c3d956c521bf9ac29eaf96af3e65b4acdc38",
+    "docs/PURE_MATH_ROUNDS.md": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
+    "docs/PURE_MATH_NEXT.md": "d6ee985d40a4a830f6e9ef5b02bd78c4fc340a6c57cff15de56bc823134a423f",
     "docs/MATHEMATICAL_GAPS.md": "bff5650b48bdfc9d2738ae95ae74c2c2aef76be7281d5bb20d748407390983ba",
     "docs/REMAINING_GAPS.md": "3d52b21288a48cb147887fc446e8cee032422206554aa1672f6087cdd5d40250",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "175103d21fe90f1d069cfb2520f1fcfd9db15b649ced8735339dca07fd3a9018",
@@ -304,16 +308,19 @@
     "docs/SEA_CONTROLLER_WORK.md": "e64b59a391380656f3afd27075db0d35180c04ca04127f80ad151e9a6c69beff",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "a2ebe2651b26c1a7ed045e9e8b8b3fddda60335cfd502d7f09094e82f25874a2",
-    "outputs/research/mathematics/snapshot_round_plan.py": "cd72fe802a6c7769342e4538e5cd8d821a9819558ac071936f5f527deb4a7a52"
+    "scripts/check_pure_math_round_plan.py": "d9897d6541e0021d1740f442d807f6ddc4da8a9f53e8c53a7018fcb73a1e48ac",
+    "outputs/research/mathematics/snapshot_round_plan.py": "32275f3429766ffd27a4091f92d2d7f36b857a3249f468d02dcb13c71dbe8f67",
+    "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json": "47e6ea7d35b1af00feb8a9dddbf859769188c513619a643af4c8258b9445228c",
+    "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md": "6bfee2a2aa229e67ed0491d69c5063f4f7b52f616ff3241dc6ec099ae50c0138"
   },
-  "sourceCheckpointCommit": "2f45a797d36e4f8af3e2c7a78bb6364e2e02ae52",
+  "sourceCheckpointCommit": "6fc3458627ec893ffd727a9ba149d560d87a5889",
   "milestoneRemainingExecutionRounds": {
     "R9": 4,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

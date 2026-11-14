@@ -47,11 +47,12 @@ def main() -> None:
     assert state['executionRoundIds'] == [row['round'] for row in report['roundContracts']]
     assert state['provisionalFocusedHours'] == report['focusedHours']
     projection = {key: state[key] for key in PROJECTION}
-    pins = {path: digest(path) for path in PIN_PATHS}
-    component_path = 'docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json'
+    snapshot = load(TARGET) if mode == 'verify' else None
+    component_path = state['currentReceipt'] if snapshot is None else snapshot['currentMathematicalComponentReceipt']
+    proof_map = state['currentProofMap'] if snapshot is None else snapshot['currentMathematicalProofMap']
+    pins = {path: digest(path) for path in [*PIN_PATHS, component_path, proof_map]}
     component = load(ROOT / component_path)
-    assert component['passed'] and component['completeSharpAuxiliary']
-    assert not component['completeR92b'] and not component['completeGoal']
+    assert component['passed'] and not component['completeGoal']
     for path, expected in component['reservedSourceSha256'].items():
         assert digest(path) == expected, path
     if mode == 'write':
@@ -67,13 +68,14 @@ def main() -> None:
                 for milestone in ['R9', 'R10', 'R11']
             },
             currentMathematicalComponentReceipt=component_path,
+            currentMathematicalProofMap=proof_map,
             reservedSourceSha256=component['reservedSourceSha256'],
-            completeR8=True, completeR91=True, completeR92a=True, completeR92b=False,
+            completeR8=True, completeR91=True, completeR92a=True,
+            completeR92b=state.get('completeR92b', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
     else:
-        snapshot = load(TARGET)
         for key, value in report.items():
             assert snapshot[key] == value, ('plan report', key)
         assert snapshot['statePlanningProjection'] == projection
@@ -84,7 +86,8 @@ def main() -> None:
             for milestone in ['R9', 'R10', 'R11']
         }
         assert snapshot['nextExecutionRound'] == state['nextExecutionRound']
-        assert not snapshot['completeR92b'] and not snapshot['completeMathematics'] and not snapshot['completeGoal']
+        assert snapshot['completeR92b'] == state.get('completeR92b', False)
+        assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',
         rounds=report['remainingExecutionRounds'], inputAnchorFiles=report['inputAnchorFiles'],

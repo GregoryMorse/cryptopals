@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T05:34:43.905886+00:00",
+  "recordedAtUtc": "2026-11-14T05:38:00.065825+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.2b",
   "nextExecutionRound": "R9.2b",
@@ -74,7 +74,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "5c552550a8691b2fb420fb96a484123262c6b780582dfa4ab1cd335c02515774",
+  "planSha256": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
   "completedRounds": [
     "R0",
     "R1",
@@ -101,7 +101,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json",
-  "sourceCheckpointCommit": "b8a7ac0f0ce7f880ec340d20307fd964f48bc315",
+  "sourceCheckpointCommit": "6fc34586",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md",
   "checkedModules": [
@@ -1127,9 +1127,9 @@
   },
   "r91AdditionalSourceCheckedPendingNameAudit": {},
   "r9RemainingComputedLeaves": [
-    "Classical: actual generated residueSum, with degree/height/complete residue substitution assigned to R9.2b.",
-    "SEA: actual generated StepWork.budget plus unverified exact refinement leaf sum; relation/kernel/height substitutions assigned to R9.2a-b.",
-    "Raw signed coefficient, cache/storage and final all-input price substitutions remain R9.3-5."
+    "R9.2b: regular scalar/jet target and partial-derivative prices; remaining quotient/Frobenius/sign/exact certification and classical division-polynomial/retry operands; actual complete per-auxiliary sums.",
+    "R9.3: global retained cache/state/table/CRT/scalar envelopes and lifetimes.",
+    "R9.4-5: fully substitute all leaves into both original-input complete prices and close A6e.1."
   ],
   "completedR9ExecutionRounds": [
     "R9.1",
@@ -1169,7 +1169,7 @@
     "docs/benchmarks/curve-root-input-prices-source-checkpoint.json",
     "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: exact starting files and exit checks for all 18 rounds; six-contract R9.2b execution table and economical session instructions.",
+  "planRevision": "2026-11-14: reuse the checked 35-name root-prefix and 70-name kernel/ODE/Velu components; finish regular target, quotient/sign/retry and per-auxiliary composition in R9.2b. All 18 acceptance exits remain open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "355 distinct endpoints/36 modules in five separately queried receipts (90+136+24+35+70); no fresh combined 355-name query. Published baseline stays 8691."
 }

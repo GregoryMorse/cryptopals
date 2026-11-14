@@ -1,0 +1,27 @@
+{
+  "paths": [
+    "docs/PURE_MATH_NEXT.md",
+    "docs/PURE_MATH_ROUNDS.md",
+    "docs/benchmarks/pure-math-round-plan-checkpoint.json",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/snapshot_round_plan.py",
+    "scripts/check_pure_math_round_plan.py"
+  ],
+  "sha256": {
+    "docs/PURE_MATH_NEXT.md": "d6ee985d40a4a830f6e9ef5b02bd78c4fc340a6c57cff15de56bc823134a423f",
+    "docs/PURE_MATH_ROUNDS.md": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
+    "docs/benchmarks/pure-math-round-plan-checkpoint.json": "63cc055a1d87d7d1f6e597caaa1017698836d8fa6aead0cf348d2b281b23e621",
+    "outputs/research/mathematics/controller-wip.json": "ecf9590093eb2a027d9a31c04a876c99d0a67b1c20e14c8a084357b6a5813ab8",
+    "outputs/research/mathematics/snapshot_round_plan.py": "32275f3429766ffd27a4091f92d2d7f36b857a3249f468d02dcb13c71dbe8f67",
+    "scripts/check_pure_math_round_plan.py": "d9897d6541e0021d1740f442d807f6ddc4da8a9f53e8c53a7018fcb73a1e48ac"
+  },
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Current R9.2b exact next-work handoff and plan verification; 35+70 new endpoints checked in separate receipts, no acceptance round closed."
+}

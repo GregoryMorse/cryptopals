@@ -1,73 +1,80 @@
 # Remaining pure mathematics
 
-## Detailed remaining plan and sharper-bound checkpoint - 2026-11-14
+**Current round: R9.2b. 18 acceptance rounds remain.** R0-R8, R9.1
+and R9.2a remain source-closed. Continue the [authoritative work cards](PURE_MATH_ROUNDS.md)
+in their existing order; the full 1-66 goal remains active.
 
-**18 acceptance rounds remain, in fixed order: four R9, nine R10 and
-five R11.** The [authoritative plan](PURE_MATH_ROUNDS.md) now gives every
-round existing input anchors, ordered tasks, explicit rejection cases,
-public deliverables, an exit check, evidence paths and the next round.
-The provisional allowance remains **14.75-32 focused hours plus build
-waits**; reforecast at the R9.2b and R9.5 exits. A short turn or helper
-file does not close a round. Continue consecutive work without waiting
-for another instruction.
+## Latest checked progress - 2026-11-14
 
-R0-R8, R9.1 and R9.2a remain source-closed. The new
-[sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md) passes **24
-endpoints in four modules**, including a fresh exact-name standard-axiom
-query. It proves `B=16384+16*p.size` for the same actual selectors and a
-sufficient selected-generator native allocation domain at `p.size<=384`,
-`verification<=512`. See its [receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json)
-and commit `2f45a797`. This is checked progress within **R9.2b, which
-remains open**; it is not whole-controller allocation or cost closure.
+- [Complete generated specialization/root prefix](CURVE_ROOT_INPUT_PRICES_WORK.md):
+  35 endpoints in three modules, fresh full exact-name standard-axiom query,
+  commit `b8a7ac0f`.
+- [Complete coefficient/kernel/ODE and separate Velu prices](CURVE_KERNEL_INPUT_PRICES_WORK.md):
+  70 endpoints in five modules, fresh full exact-name standard-axiom query,
+  commit `6fc34586`.
+- The [earlier sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
+  has 24 endpoints in four modules and its own full query. Its selected
+  generator allocation theorem retains its explicit domain.
 
-Next, finish the kernel/root/ODE/quotient/Frobenius/sign/retry per-auxiliary
-prices in R9.2b. R9.3 owns retained global state; R9.4-5 finish both full
-original-input budgets and A6e.1. R10 covers supported complexity, all
-43 paper scopes, complete probability event splits and paper/challenge
-errata. R11 is the fresh combined mathematical build/publication.
-Published baseline stays 8,691. Whole SEA/1-66 and delegated
-host/protocol/distribution obligations remain open. Pure mathematics only;
-no new exhaustive RC4 or global challenge run. Older dated notices below
-are historical.
+The 105 new endpoints have zero-diagnostic source checks: 73 at 2048 MiB
+and 32 at 3072 MiB, with exact-source 2048 MiB memory failures retained
+for each larger-cap source. Queries and reused prerequisite/native
+receipts are identified separately. These are component exits within
+**R9.2b, which stays open**, not a combined 129-name audit or a completed
+mathematical milestone. Published combined baseline stays 8,691.
 
 ## Exact next work: finish R9.2b
 
-1. Reuse the checked sharper auxiliary bound and generator native-domain
-   joins; do not redo the analytic estimate. Read the six-contract table
-   in R9.2b of `PURE_MATH_ROUNDS.md` and continue at generated specialization
-   and root extraction.
-2. Consume `CurveGeneratorOriginalBounds.generatorPrice` and bound all
-   root/kernel/ODE, quotient/Frobenius/sign and recursive retry operands.
-   Keep raw signed `a,b`, original characteristic guards, actual call
-   counts, rejected attempts, fresh construction and every exact fallback.
-3. Substitute those producers into the actual complete
-   `SEAObservationStepWork.budget` and `SchoofCounterResidueWork.budget`.
-   Export only a named list of global state leaves to R9.3; observed sizes
-   or successful fast-path witnesses cannot supply a public price bound.
-4. Pass the complete per-auxiliary source/name/axiom exit, commit and
-   continue R9.3. A component checkpoint leaves this round open.
+1. Finish `SEAElkiesRegularProposalWork.budget`: bound the actual scalar
+   and jet partial-derivative/primitive prices and literal prepare/fourth/
+   finish schedules from original coefficient/row/column inputs. Reuse
+   `CurveSpecializationInputPrices` and the actual `s<=12` producer;
+   do not assume eta-scale monotonicity.
+2. Bound `SEAElkiesCheckedAttemptWork.budget`, the remaining
+   `SEAAtkinParentProgram.budget` and exact certification costs: quotient,
+   Frobenius, coordinate, sign and recursive retry work, including rejected
+   fast attempts. Reuse the checked kernel and separate Velu prices.
+3. Bound `SchoofFreshOddResidueWork.budget` inside the actual
+   `SchoofCounterResidueWork.budget`. Use the proved division-polynomial
+   degree/length/height suppliers and existing shape-based finite caps;
+   pay every proper-factor child, reducer policy and abandoned parent.
+4. Compose complete original-input `SEAObservationStepWork.budget` and
+   classical-residue envelopes. Cover actual call multiplicities and
+   all exact fallbacks. Export only named global state leaves to R9.3;
+   no observed size, successful root/kernel or free callback may supply
+   a public price bound. Pass the full R9.2b evidence gate, commit and
+   continue R9.3.
 
-## Session instructions
+Reuse `CurveRootPrefixInputPrices.rootPrefixPrice`,
+`CurveKernelOriginalInputBounds.price` and `CurveVeluInputPrices.price`.
+Preserve raw signed `a,b`, the original characteristic guards and valid
+small-field/large-auxiliary fallback cases. R9.3 owns global cache/state
+lifetime; the final R9.4-5 prices must consume every producer.
 
-Follow the [18 detailed work cards](PURE_MATH_ROUNDS.md), consecutively.
-The remaining milestones are:
+## Remaining acceptance milestones
 
 | Milestone | Rounds | Acceptance result |
 | --- | ---: | --- |
-| R9 | 4 | Every remaining original-input substitution and both complete finite budgets; A6e.1 closed. |
+| R9 | 4 | Remaining operand/global-state substitutions and both full finite budgets; A6e.1 closed. |
 | R10 | 9 | Implemented cost model, both supported asymptotics, all 43 paper scopes, probability compositions and errata; A6e.2 closed. |
-| R11 | 5 | Registered and freshly built combined mathematics, checked release and exact delegated handoff. |
+| R11 | 5 | Registration/preflight, fresh combined mathematical source build, release and exact delegated handoff. |
 
-Verify the current component with:
+The provisional allowance remains 14.75-32 focused hours plus build
+waits; it has not been reset or represented as measured historical work.
+Reforecast from the actual remaining formulas at the R9.2b and R9.5 exits.
+
+## Session checks and boundaries
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_sharp_auxiliaries.py verify
-python -X utf8 scripts/check_pure_math_round_plan.py
+python -X utf8 outputs/research/mathematics/checkpoint_kernel_inputs.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_root_inputs.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 ```
 
-Preserve all six delegated hashes. Use one owned compiler, initially
-2048 MiB, retaining exact-source memory failures before larger retries.
-Never edit compiling sources or restart a quiet live process. No compiler
-is live at this checkpoint; a future session must recover any subsequently
-recorded live handle. There is no new remote export or global challenge run.
+Preserve all six delegated hashes. Pure mathematics only; no protected
+source imports/compilation, global challenge runner or new remote export.
+Use one owned compiler, initially 2048 MiB, retaining exact-source memory
+failures before larger retries. No compiler is live at this checkpoint;
+recover any subsequently recorded live handle and never restart a quiet
+process. Continue the current work card across context/turn boundaries;
+a helper file or short turn is not a round exit.

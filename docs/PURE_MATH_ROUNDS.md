@@ -1,7 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R9.2a exit and the checked sharper-bound
-component of R9.2b. This is the
+Updated 2026-11-14 after the complete R9.2a exit and the checked sharper-bound,
+root-prefix and kernel/ODE/Vélu components of R9.2b. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -15,8 +15,14 @@ The current [24-endpoint sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
 is committed as `2f45a797`. It proves the smaller actual-selector envelope
 `B=16384+16*p.size` and a sufficient generator allocation domain
 `p.size<=384`, `verification<=512`. It closes a component, not R9.2b.
-No compiler is left running at this checkpoint. The next proof work is
-the kernel/quotient/torsion/retry substitution table in R9.2b below.
+The complete [35-endpoint root-prefix component](CURVE_ROOT_INPUT_PRICES_WORK.md)
+is committed as `b8a7ac0f`, and the
+[70-endpoint kernel/ODE/Vélu component](CURVE_KERNEL_INPUT_PRICES_WORK.md)
+as `6fc34586`. Both have fresh full exact-name standard-axiom queries.
+These are three separately queried R9.2b components, not a combined
+129-name audit or a completed round. No compiler remains live. Next are
+regular scalar/jet target, quotient/Frobenius/sign and classical torsion/
+retry prices, then complete per-auxiliary composition in R9.2b below.
 The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) has
 236 distinct endpoints in 46 modules, a fresh full standard-axiom query,
 2,587 unchanged prerequisites and reconciled current native evidence.
@@ -93,7 +99,9 @@ premises remain visible; this boundary cannot close an open mixed challenge.
 **R8 and R9.1 are closed** in their [auxiliary/entry](CURVE_AUXILIARY_PARAMETERS_WORK.md)
 and [complete-price substitution](CURVE_AUXILIARY_SUBSTITUTION_WORK.md) receipts.
 R9.2a also closes [generated relation/raw-height/full-price substitution](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md).
-Next is R9.2b, the kernel/quotient/torsion/retry and remaining residue prices. All remaining cards have dependencies, deliverables, ordered steps
+Within R9.2b the root-prefix and kernel/ODE/Vélu components are now checked.
+Next are regular target, quotient/Frobenius/sign, classical torsion/retry
+and complete per-auxiliary prices. All remaining cards have dependencies, deliverables, ordered steps
 and validation. “Next” means continue immediately after that gate.
 
 ### Ordered acceptance register
@@ -206,13 +214,17 @@ this domain through the complete controller and bound its other arrays.
 Do not claim that one generator-domain theorem certifies every allocation,
 or discard valid small-field/fallback cases. C2 remains inactive.
 
-Start R9.2b from `SEAElkiesGeneratedSpecializationWork.budget`,
-`SEAElkiesRegularAttemptWork.budget`, `SEAAtkinParentProgram.budget` and
-`SchoofCounterResidueWork.budget`. Consume the checked
-`CurveGeneratorOriginalBounds.generatorPrice`; bound every remaining
-root/kernel/ODE/quotient/Frobenius/sign/rejected-attempt/retry argument.
-Retain raw `a,b` height and every exact fallback branch. R9.3 owns global
-cache/state lifetime; R9.4-5 wire all leaves into the two final prices.
+Continue R9.2b at `SEAElkiesRegularProposalWork.budget`,
+`SEAElkiesCheckedAttemptWork.budget`, `SEAAtkinParentProgram.budget` and
+`SchoofCounterResidueWork.budget`. Reuse the checked generator,
+`CurveSpecializationInputPrices.generatedPrice`,
+`CurveRootPrefixInputPrices.rootPrefixPrice`,
+`CurveKernelOriginalInputBounds.price` and `CurveVeluInputPrices.price`.
+Bound the remaining scalar/jet partial-derivative and guarded quotient/
+Frobenius/sign/retry arguments; keep the actual `s<=12` producer rather
+than assuming eta-scale monotonicity. Retain raw `a,b`, every rejected
+attempt and exact fallback. R9.3 owns global cache/state lifetime;
+R9.4-5 wire every leaf into both final prices.
 
 ## Evidence already available: reuse it
 
@@ -290,7 +302,7 @@ Their completed work cards and older R7/R8 cards are retained in the
 
 **Dependency:** R9.2a and closed Elkies/Atkin/classical component contracts.
 
-**Input anchors:** `lean/CurveAuxiliarySharpGenerated.lean`, `lean/CurveGeneratorOriginalBounds.lean`, `lean/SEAElkiesGeneratedSpecializationWork.lean`, `lean/SEAElkiesRegularAttemptWork.lean`, `lean/SEAAtkinParentProgram.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/SchoofDivisionMemoBounds.lean`, `lean/SchoofRetryUniformBudget.lean`.
+**Input anchors:** `lean/CurveAuxiliarySharpGenerated.lean`, `lean/CurveGeneratorOriginalBounds.lean`, `lean/CurveSpecializationInputPrices.lean`, `lean/CurveRootPrefixInputPrices.lean`, `lean/CurveKernelOriginalInputBounds.lean`, `lean/CurveVeluInputPrices.lean`, `lean/SEAElkiesRegularProposalWork.lean`, `lean/SEAElkiesCheckedAttemptWork.lean`, `lean/SEAAtkinParentProgram.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/SchoofDivisionMemoBounds.lean`, `lean/SchoofRetryUniformBudget.lean`.
 
 **Deliverable:** Original-input degree/height and complete attempt/residue budgets for root, ODE/kernel, quotient/Frobenius, signs and recursive retries.
 
@@ -307,9 +319,9 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 1. Enumerate remaining size premises in the closed Elkies parent,
    Atkin parent, quotient/Frobenius and classical torsion/retry receipts.
-   Reuse the now-checked sharper actual-level/allocation component; do not
-   redo the analytic estimate. Carry its exact domain and R9.2a's original
-   generator price forward, preserving valid fallback cases.
+   Reuse the checked sharper allocation, complete root-prefix and kernel/
+   ODE/Vélu components; do not redo their proofs. Carry their exact domains
+   and original-input prices forward, preserving valid fallback cases.
 2. Instantiate them with R9.2a's generated relation bounds. Derive root,
    ODE/kernel, quotient, sign-test and rejected-kernel operand widths
    at the actual guards; preserve the accepted characteristic domain.
@@ -327,8 +339,8 @@ to stop after a helper file.
 | Contract, in execution order | Required substitution and consumer | Boundary that must remain covered |
 | --- | --- | --- |
 | Sharper auxiliaries and generator allocation — checked | Reuse `B=16384+16*n`, actual selected `ell<=B`, last unused classical search `<=2*B`, `generatorPrice` and actual native-domain joins. | Mathematical and native domains remain separate; the sufficient 384/512 range does not exclude valid arithmetic fallback cases. |
-| Generated specialization and root extraction | Replace relation coefficient bits, X/Y widths, specialization/derivative/Horner operands and root-prefix degrees with R9.2a producers at `B`. | Empty/no-root/nonunit returns, both relation contexts, repeated actual generation calls and `ell>=p` rejection/fallback. |
-| Regular target, ODE/kernel and Vélu | Bound raw target parameters, series counters, `(ell-1)/2` coefficients, kernel Newton/power/extraction buffers and target-check operands. | Raw signed `a,b`, characteristic/denominator guards, saved pre-reduction values and rejected kernels. |
+| Generated specialization and root extraction — checked | Reuse the 35-endpoint root-prefix receipt: relation coefficient/Horner/row producers, original prelude, complete field-power/gcd/extraction prices and returned fixed operands. | Empty/no-root/nonunit returns, both relation contexts and `ell>=p` rejection/fallback remain covered. Actual call multiplicities still belong to final composition. |
+| Regular target, ODE/kernel and Vélu — partial | The 70-endpoint receipt closes complete direct/ODE/log/exp/kernel construction, actual selected joins and separate Vélu prices. Finish the regular scalar/jet target's partial-derivative and primitive price substitutions at the same original `B`/height caps. | Raw signed `a,b`, characteristic/denominator guards, actual eta-scale bound `s<=12`, saved pre-reduction registers and rejected target/kernel attempts. |
 | Quotient/Frobenius and both signs | Instantiate closed modular multiplication/division, reduction, exponent, coordinate and sign-test prices using the actual produced degrees and heights. | Zero/nonunit divisors, both sign tests, all rejected fast attempts and exact certification. Global cache lifetime is exported to R9.3. |
 | Classical division polynomials and retries | Use the proved `degree(psi_ell)<=ell^2`, canonical-length/height suppliers, actual modulus degree and retry-tree potential to bound the complete fresh residue price. | Prime-to-characteristic guards, reducer switch, every proper-factor child and abandoned parent work. Derive bounds on the existing shape-based `SchoofFiniteBudgetCap`; do not replace execution by a new maximum over whole runs. |
 | Complete per-auxiliary composition | Substitute the preceding results into actual regular/Elkies/Atkin/exact-certification and classical-residue sums. Export only named global state leaves to R9.3. | All fallback branches and actual call multiplicities paid; no free successful root, kernel, trace, callback or uncharged reconstruction. |
