@@ -1,0 +1,120 @@
+{
+  "recordedAtUtc": "2026-11-14T02:12:23.590919+00:00",
+  "passed": true,
+  "scope": "Finite exhaustive pending-order/map fixtures and isolated whole-controller arithmetic route/progress/counter checks; not a general Lean closure of R7.",
+  "sourceSha256": {
+    "CSharp/Shared/Entropy.cs": "d260cbb3009c061600990933e7b95e5f5160fec2607f631dac6677cfc5f0c6f8",
+    "CSharp/Shared/Reliability.cs": "f3c19565a8c4493a54707d0c4461796a712e03bbab41e2f6d4de080fe9e78b64",
+    "CSharp/Set5/Arithmetic.cs": "2a0acc0809e1c29b00e11db9bc67100a9fd830b93b198966cbf58e772db7ec88",
+    "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
+    "CSharp/Set8/EllipticCurve.cs": "e6ef352681e5ba6b5e1b1f61b040e63935c2059e61a92b68e50601722a705faa",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
+    "CSharp/Set8/PrimeField.cs": "2f3d009e97dd2bd836cabfaf4d75141dc3ff3d26dc3759b47d9c88b84bb90659",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "CSharp/Set8/Schoof.cs": "4e922dcb65f8d910730f6cc4978c68d038741a73e05c230ed44c5f5c9e0dc00d",
+    "CSharp/Set8/EtaModular.cs": "526d11ca2400c912464f16af26b979efc7d299e50c01dcf851eac551191d16cd",
+    "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
+    "CSharp/Set8/SeaCandidateChecks.cs": "97953c7ffefbc96d7eab874d8c5dcb25ae778921d1f7ff303f749ead2924e2e1",
+    "CSharp/Set8/SeaCandidateSet.cs": "85a4dd811a1d433da5cacf04ddc7e34d227b7c4b460a625deb47e44b28238e24",
+    "CSharp/Set8/SeaElkies.cs": "2e5fecbc45d5f45657c3a83ebdc6d2a75add6c5bc6725428a6be8c48c187dffe",
+    "CSharp/Set8/SeaObservationOrdering.cs": "198bfe5c979ff1e1725bdf04e527def7e8f2dc225273a7975e319daf14707818",
+    "CSharp/Set8/SeaPointBuckets.cs": "770d9773aecf7a6c845c66750f2a767b13be1a3653c3a3c10a036c8658655185",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
+    "CSharp/Set8/SeaProposal.cs": "c665b8e6bbc2301c1b907d3409d609d82aa793726b86a3e517a27d44ed838b8e",
+    "CSharp/Set8/SeaRefinement.cs": "3d35b951f6909464b60562f163dc80b02e6fab8d42b76d151837aca94dbae81c",
+    "CSharp/Set8/SeaRegular.cs": "a310e91cd2bd7cae67b5f3b3f5f2d3c1a23215e3e7243ec1aa7bbfe8f720ab72",
+    "CSharp/Set8/SeaSmallPrime.cs": "8f06bc980a579b5ae40baee679dcb063771ee8cb5de47820a079fb49e6ce066f",
+    "Python/__init__.py": "f19a60a1d045894f427165698a464e75c3e897671a0ae887c9d22bc19d2fad36",
+    "Python/Set8/__init__.py": "f330a714fb33e629ea2391b446f51c05b69f40885b8c830a716d4c425630dcd9",
+    "Python/Set5/__init__.py": "96271e687380edbcb5361d1effff9abb085023ad1a805fd1ef2e3dda11d62e3c",
+    "Python/reliability.py": "134ea1de9089aa4289ec14f8e9373f4123bf97c5723f6d5a141ca97742cb36f5",
+    "Python/entropy.py": "e710a08e8ff86ac3ed32c6255eb9d0c03ec70f4a3cddc13032539d7987e22329",
+    "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
+    "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
+    "Python/Set8/prime_field.py": "ea8fcc6cf21480a01ecb7395607efbf8af191f756bddfc2235cde04876f89a95",
+    "Python/Set8/elliptic_curve.py": "01d4597439dd4d69a52d6a0eca1981a47654c147b218239f4f8ce5458295cf22",
+    "Python/Set8/division_polynomials.py": "b866b7a79ea599a88fa7284c63b8732d71a482fe095a5c117a560ad5c4640682",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/schoof.py": "80f81b4bb5ee95c67a1a48cbe5364ccd9c739bd044bec542aaed698c5c2d1861",
+    "Python/Set8/eta_modular.py": "b3dd24863b2fde564bc7ac4d7b6133d925a18112d862a6754b504ea509564d8f",
+    "Python/Set8/sea_proposal.py": "23f8923a7e436063ffda066d10e8e33562b008cc1c2ec6748f5f0ce5961e1912",
+    "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
+    "Python/Set8/sea_regular.py": "5016835bdf0bcc76e2189af8d4dfa0f164fa15692f8a6e77aa3055d475118c45",
+    "Python/Set8/sea_elkies.py": "99cd1a30d852da466d3daf6300a11e1fa03b77258f2eac8e4b4857c736eca28f",
+    "Python/Set8/sea_ordering.py": "8327c03f40d3be6a9b1d549dae3955cc400fe3436c889befae44d18b7819df0f",
+    "Python/Set8/sea_buckets.py": "faf414d3de024b245c9c753d177bc56362c1d4f8c6d5603f7d181c603bcc21d0",
+    "Python/Set8/sea_candidates.py": "bd57a331793847a5405a75ea7a40b3f0fd467aa8e08ceb8128e2145aede91429",
+    "Python/Set8/sea_refinement.py": "f9a5cdd6a7a4aa53613fad53007b178bbc7e56c9e1a5c57b127de8838787b147",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d"
+  },
+  "scriptSha256": "83b9a88b5dfd54e06155c62c371fd3e4bda6fb684f516212c7d6fef0f580191b",
+  "primitives": {
+    "pendingCases": 78124,
+    "cacheReads": 20170,
+    "pendingSha256": "7c69bf24bb5c7600c028a14a3474de171d12ea0b10c2740ba0bdea5756c35ad2",
+    "cacheSha256": "4d48d6a557d12ac1de3caa46f25d9f857b981000a6905ebfe47701a8bfaba5e0"
+  },
+  "checkerDependenciesSha256": {
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
+    "scripts/check_sea_resolve_routes.py": "f92fde7b66f510ac1ddcabe10dd76595f4e733e1c86cde598e3ba25982f227ad",
+    "scripts/_sea_refinement_fixture.py": "a545068b0ba11cf7c8d4a9718056ae55fdbf4aab23ee2f0ec354c4e698c5f04a"
+  },
+  "csharpControllerCases": 432,
+  "pythonControllerCases": 864,
+  "bothCoefficientRoutes": true,
+  "maximumRefinements": 2,
+  "controllerCasesWithRefinement": 184,
+  "bothVerificationPolicies": true,
+  "bothOrderingAndTableRoutes": true,
+  "bothPythonGroupRoutes": true,
+  "independentExhaustiveCardinalities": true,
+  "exactProgressAndMetadataChecked": true,
+  "csharpTranscriptSha256": "05dfe4bac3113012e9217c4d1c9235d4b39ccaca89047396ebcdbdef21b25eab",
+  "curves": [
+    {
+      "p": 5,
+      "a": "1",
+      "b": "1"
+    },
+    {
+      "p": 7,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 13,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 17,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 29,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 97,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 101,
+      "a": "2",
+      "b": "3"
+    },
+    {
+      "p": 1009,
+      "a": "7",
+      "b": "11"
+    },
+    {
+      "p": 13,
+      "a": "16093220510709943573688614914",
+      "b": "-16479457802966982219457141669885"
+    }
+  ]
+}

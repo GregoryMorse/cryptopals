@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 from datetime import UTC, datetime
 from hashlib import sha256
 import json
@@ -20,6 +21,17 @@ CSHARP = extend_csharp(CONTROLLER_CSHARP)
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--receipt', type=Path, default=Path('docs/benchmarks/sea-refinement-routes.json'))
+    parser.add_argument('--work-dir', type=Path, default=Path('outputs/research/sea-refinement-routes'))
+    options = parser.parse_args()
+    target = (ROOT / options.receipt).resolve()
+    folder = (ROOT / options.work_dir).resolve()
+    if not target.is_relative_to(ROOT) or not folder.is_relative_to(ROOT):
+        raise ValueError('Receipt and work directory must be within the repository')
+    script_hash = sha256(Path(__file__).read_bytes()).hexdigest()
+    dependencies = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in
+        ['scripts/_common.py', 'scripts/check_sea_resolve_routes.py', 'scripts/_sea_refinement_fixture.py']}
     sys.path.insert(0, str(ROOT))
     from Python.Set8.sea import count_points_sea
 
@@ -29,7 +41,6 @@ def main() -> None:
     direct = {(row['p'], row['a'], row['b']): 1 + sum(
         (y*y-x*x*x-int(row['a'])*x-int(row['b'])) % row['p'] == 0
         for x in range(row['p']) for y in range(row['p'])) for row in curves}
-    folder = ROOT / 'outputs/research/sea-refinement-routes'
     folder.mkdir(parents=True, exist_ok=True)
     fixture_path = folder / 'fixtures.json'
     fixture_path.write_text(json.dumps(curves), encoding='utf8')
@@ -39,6 +50,13 @@ def main() -> None:
     sources += sorted((ROOT / 'CSharp/Set8').glob('Sea*.cs'))
     assert all('Solution' not in path.name for path in sources)
     pins = {path.relative_to(ROOT).as_posix(): sha256(path.read_bytes()).hexdigest() for path in sources}
+    for module in tuple(sys.modules.values()):
+        filename = getattr(module, '__file__', None)
+        if filename is not None:
+            path = Path(filename).resolve()
+            if path.is_relative_to(ROOT / 'Python') and path.suffix == '.py':
+                assert 'Solution' not in path.name
+                pins[path.relative_to(ROOT).as_posix()] = sha256(path.read_bytes()).hexdigest()
     project = ET.Element('Project', Sdk='Microsoft.NET.Sdk')
     properties = ET.SubElement(project, 'PropertyGroup')
     for key, value in dict(OutputType='Exe', TargetFramework='net10.0', ImplicitUsings='enable', Nullable='enable',
@@ -91,19 +109,22 @@ def main() -> None:
             path = Path(filename).resolve()
             if path.is_relative_to(ROOT / 'Python') and path.suffix == '.py':
                 assert 'Solution' not in path.name
-                pins[path.relative_to(ROOT).as_posix()] = sha256(path.read_bytes()).hexdigest()
+                pins.setdefault(path.relative_to(ROOT).as_posix(), sha256(path.read_bytes()).hexdigest())
     assert all(sha256((ROOT / path).read_bytes()).hexdigest() == expected for path, expected in pins.items())
+    assert sha256(Path(__file__).read_bytes()).hexdigest() == script_hash
+    assert all(sha256((ROOT / path).read_bytes()).hexdigest() == expected for path, expected in dependencies.items())
     receipt = dict(recordedAtUtc=datetime.now(UTC).isoformat(), passed=True,
         scope='Finite exhaustive pending-order/map fixtures and isolated whole-controller arithmetic route/progress/counter checks; not a general Lean closure of R7.',
-        sourceSha256=pins, scriptSha256=sha256(Path(__file__).read_bytes()).hexdigest(),
-        primitives=primitives, checkerDependenciesSha256={name: sha256((ROOT / name).read_bytes()).hexdigest() for name in ['scripts/check_sea_resolve_routes.py','scripts/_sea_refinement_fixture.py']},
+        sourceSha256=pins, scriptSha256=script_hash,
+        primitives=primitives, checkerDependenciesSha256=dependencies,
         csharpControllerCases=len(native), pythonControllerCases=2*len(native), bothCoefficientRoutes=True,
         maximumRefinements=max(row['refinements'] for row in native),
         controllerCasesWithRefinement=sum(row['refinements'] > 0 for row in native),
         bothVerificationPolicies=True, bothOrderingAndTableRoutes=True, bothPythonGroupRoutes=True,
         independentExhaustiveCardinalities=True, exactProgressAndMetadataChecked=True,
         csharpTranscriptSha256=sha256(result.stdout.encode('utf8')).hexdigest(), curves=curves)
-    (ROOT / 'docs/benchmarks/sea-refinement-routes.json').write_text(json.dumps(receipt, indent=2)+'\n', encoding='utf8')
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(receipt, indent=2)+'\n', encoding='utf8')
     print(json.dumps({key: value for key, value in receipt.items() if key not in ['sourceSha256','scriptSha256','recordedAtUtc','scope','curves','csharpTranscriptSha256']}))
 
 

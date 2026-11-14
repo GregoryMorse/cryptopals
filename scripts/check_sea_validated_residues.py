@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 from datetime import UTC, datetime
 from hashlib import sha256
 import json
@@ -81,8 +82,17 @@ Console.WriteLine(JsonSerializer.Serialize(new { residueChecks, standaloneReject
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--receipt', type=Path, default=Path('docs/benchmarks/sea-validated-residue-routes.json'))
+    parser.add_argument('--work-dir', type=Path, default=Path('outputs/research/sea-observation-validated-residues'))
+    options = parser.parse_args()
+    target = (ROOT / options.receipt).resolve()
+    folder = (ROOT / options.work_dir).resolve()
+    if not target.is_relative_to(ROOT) or not folder.is_relative_to(ROOT):
+        raise ValueError('Receipt and work directory must be within the repository')
+    script_hash = sha256(Path(__file__).read_bytes()).hexdigest()
+    dependencies = {'scripts/_common.py': sha256((ROOT / 'scripts/_common.py').read_bytes()).hexdigest()}
     started = time.monotonic()
-    folder = ROOT / "outputs/research/sea-observation-validated-residues"
     folder.mkdir(parents=True, exist_ok=True)
     sources = [ROOT / p for p in (
         "CSharp/Shared/Entropy.cs", "CSharp/Shared/Reliability.cs", "CSharp/Set5/Arithmetic.cs",
@@ -130,6 +140,13 @@ def main() -> None:
     sys.path.insert(0, str(ROOT))
     from Python.Set8.sea import count_points_sea, verify_certified_count
 
+    for module in tuple(sys.modules.values()):
+        filename = getattr(module, '__file__', None)
+        if filename is not None:
+            path = Path(filename).resolve()
+            if path.is_relative_to(ROOT / 'Python') and path.suffix == '.py':
+                assert 'Solution' not in path.name
+                hashes[path.relative_to(ROOT).as_posix()] = sha256(path.read_bytes()).hexdigest()
     for row in native["records"]:
         result = count_points_sea(row["a"], row["b"], row["p"],
                                   integer_relation=row["integerRelation"],
@@ -139,15 +156,17 @@ def main() -> None:
         if row["verified"]:
             assert verify_certified_count(result)
     assert all(sha256((ROOT / p).read_bytes()).hexdigest() == h for p, h in hashes.items())
+    assert sha256(Path(__file__).read_bytes()).hexdigest() == script_hash
+    assert all(sha256((ROOT / p).read_bytes()).hexdigest() == h for p, h in dependencies.items())
     receipt = {
         "recordedAtUtc": datetime.now(UTC).isoformat(), "passed": True,
         "scope": "Validated SEA core reuse; isolated mathematics-only C# build plus Python parity. No challenge 57 sources or global runner are compiled.",
         "sourceSha256": hashes,
-        "scriptSha256": sha256(Path(__file__).read_bytes()).hexdigest(),
+        "scriptSha256": script_hash, "checkerDependenciesSha256": dependencies,
         "native": native, "pythonControllerCases": len(native["records"]),
         "seconds": round(time.monotonic() - started, 3),
     }
-    target = ROOT / "docs/benchmarks/sea-validated-residue-routes.json"
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf8")
     print(json.dumps({"passed": True, "residueChecks": native["residueChecks"],
                       "controllerCasesPerHost": len(native["records"]),
