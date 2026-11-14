@@ -131,6 +131,12 @@ def check() -> dict:
     if 'R10.4a1' not in ids:
         codec = json.loads((ROOT / 'docs/benchmarks/lzss-program-source-checkpoint.json').read_text(encoding='utf8'))
         assert codec['passed'] and codec['completeR104a1'] and not codec['completeGoal']
+    if 'R10.4a2' not in ids:
+        beam = json.loads((ROOT / 'docs/benchmarks/compression-beam-source-checkpoint.json').read_text(encoding='utf8'))
+        assert beam['passed'] and beam['completeR104a2'] and not beam['completeGoal']
+        assert beam['suffixStages'] == 44 and beam['alignmentConditions'] == 2860
+        assert beam['everyPrefixAndBothChannelsRecover']
+        assert not beam['remainingScoreOrSurvivalPremise']
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
@@ -164,6 +170,7 @@ def check() -> dict:
                 requiredP15RepairRounds=repairs,
                 remainingP15RepairRounds=remaining_repairs,
                 closedR104a1='R10.4a1' not in ids,
+                closedR104a2='R10.4a2' not in ids,
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

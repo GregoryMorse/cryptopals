@@ -1148,3 +1148,92 @@ arbitrary token list, while both codecs construct that list through the
 dictionary and greedy match loop. This round repairs that missing pure
 algorithmic mathematics. It is not a request to formalize zlib or prove
 Python/C# AST semantics. The zlib reference remains a distinct route.
+
+## Closed compression-beam repair - 2026-11-14
+
+The following card is retained as its original acceptance contract. Its
+component/remaining-work notes are historical. The complete round now
+passes the 267-name, 134-module full receipt; all 44 admission stages
+and 2,860 structural conditions are kernel checked. See the current
+[work map](COMPRESSION_BEAM_WORK.md) and full receipt for exact scope.
+
+### R10.4a2 — bounded beam selection and complete recovery domain
+
+**Dependency:** R10.4a1 and existing exact OTP/CBC length/alignment lemmas.
+
+**Input anchors:** `docs/COMPRESSION_SUFFIX_WORK.md`, `docs/benchmarks/compression-suffix-source-checkpoint.json`, `lean/CompressionConcreteCBC.lean`, `lean/CompressionSuffixAdmission02.lean`, `lean/CompressionLengthModel.lean`, `lean/CompressionBeam.lean`, `Python/Set7/Solution7_51.py`, `CSharp/Set7/Solution7_51.cs`, `docs/RELIABILITY.md`.
+
+**Deliverable:** Exact score/ordered-first-eight selection semantics, equivalent collector/filter forms, a complete beam invariant and recovery/failure theorems on an explicit input domain with a checkable certificate.
+
+**Validation:** Full score tuple, all 65 alignments, ties before and after the eighth candidate, candidate order, secret-alphabet inclusion, empty candidates, absent secret, ambiguous final beam and both length channels.
+
+**Exit check:** Every algorithmic selection and failure case is proved. Recovery is derived from a finite checked score/rank certificate on the advertised mathematical input domain; a hypothesized surviving prefix or one successful host fixture does not close the required composition.
+
+**Evidence:** Retain planned `docs/COMPRESSION_BEAM_WORK.md` and `docs/benchmarks/compression-beam-source-checkpoint.json`, including certificate schema/checker correctness, exact domains, theorem names, hashes and fresh compiler/axiom records.
+
+**Next:** R10.4a.
+
+1. Define the actual lexicographic score `(sum(lengths), max(lengths),
+   sorted(lengths))`, ordered alphabet extension, minimum selection and
+   first-eight tie truncation. Prove the one-pass collector and reference
+   filter/minimum/take return the same ordered list, including score ties.
+2. Prove minimum-score soundness, bounded length and exact membership:
+   a candidate survives precisely when it is a minimum and its earlier
+   minimum rank is below eight. Include an explicit ninth-tied-candidate
+   counterexample. Arbitrary byte strings do not enjoy universal secret
+   identifiability; the actual decoder must retain its explicit failures.
+3. Prove the full finite beam/prefix invariant by induction over the target
+   length, and characterize empty/non-singleton final outputs. Define an
+   independently checkable finite certificate of the exact score/rank and
+   final uniqueness conditions. Prove checker acceptance implies recovery;
+   construct/validate that certificate for any advertised teaching domain
+   before claiming that domain's completion. If the domain fails, retain
+   the counterexample and repair the mathematical selection specification
+   in this round rather than silently assuming success.
+4. Compose the actual compressor, encrypted-length laws and selection
+   theorem. Record deterministic empty failure event on the certified
+   domain and explicit conditional/ambiguous cases elsewhere. No stochastic
+   `2^-128` claim follows from unchanged encrypted lengths. Pass fresh
+   exact-name and standard-axiom checks, commit, update the estimate from
+   observed proof work, and resume the P1-P15 paper manifest.
+
+This round proves the manual mathematical route. A host adapter supplying
+the same score sequence remains an explicit delegated interpretation.
+Required compressor/beam mathematics cannot be moved into that delegated
+row. The paper supplies the length-leak principle; it does not prove our
+particular eight-candidate cap or a universal score-separation law.
+
+#### Ordered execution worksheet
+
+**Work units:** 5. Complete these within the acceptance round; they are not separate short turns.
+
+| Task | Bounded action | Required stop evidence |
+| --- | --- | --- |
+| R10.4a2.1 | Admit actual suffix structure at every depth. | Check prepared stages 02-44, reusing checked stage 01; assemble all 44 x 65 checks. Verify source hashes, kernel proofs and memory records. No cached output-length assumption. |
+| R10.4a2.2 | Derive the actual complete score inequalities. | Transport inputFor to rawProfile; derive raw sum gap 130 and strict CBC sum from alignments 4/12, then strict complete 67-field scores for every wrong next letter. |
+| R10.4a2.3 | Prove exact singleton beam evolution. | Show the true letter is in the duplicate-free alphabet, ordered extension contains the true prefix exactly once, and every stage selects precisely that prefix at cap eight. |
+| R10.4a2.4 | Construct and admit the full recovery certificate. | Build all 44 StageCertificate values; prove checkCertificate=true from source-derived score laws, every intermediate prefix and final actual stream/CBC recovery. No surviving-prefix premise. |
+| R10.4a2.5 | Check and commit the whole round. | Fresh changed-source checks and complete literal-name axiom query; full compression-beam-source-checkpoint.json; deterministic empty failure event, explicit native tie-order handoff and updated forecast. |
+
+**Resume boundary:** Save the first unchecked task ID, exact missing statement, pinned checked receipt and any live process handle. A context boundary does not reset completed work.
+
+**Commit boundary:** Commit a coherent verified component promptly, and the complete acceptance receipt at the round exit. Label prepared unchecked files separately; exclude delegated changes.
+
+
+#### R10.4a2 checked components and exact remaining exit
+
+The [80-name beam component](COMPRESSION_BEAM_WORK.md) and the
+[110-name source-derived package](COMPRESSION_SUFFIX_WORK.md) are checked.
+The latter proves the actual two-byte replacement gap, all 52 needed header
+lengths, all 88 header/alignment conditions and the first suffix stage.
+Both source/query receipts use 2048 MiB. The 43 remaining stage sources are
+prepared and hash-pinned **unchecked work**; no full round exit is claimed.
+
+The worksheet above specifies actual source admission, strict
+score transport, singleton selection and full certificate/recovery. Exact
+equality with every cached absolute profile length is not the recovery
+target: a direct theorem deriving the required inequalities from the actual
+compressor is sufficient. Cached numeric inequalities alone are insufficient.
+The final certificate's acceptance must be proved, with no supplied or
+hypothesized surviving-prefix condition. Preserve the C# reference tie-order
+handoff and the proved permutation-safe unique-minimum case.

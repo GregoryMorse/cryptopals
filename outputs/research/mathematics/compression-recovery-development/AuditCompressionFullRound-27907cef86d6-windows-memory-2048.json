@@ -1,0 +1,7 @@
+{
+  "module": "AuditCompressionFullRound",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 2051.242,
+  "peakProcessMemoryMiB": 1997.707
+}

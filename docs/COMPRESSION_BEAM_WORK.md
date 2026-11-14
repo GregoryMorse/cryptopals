@@ -1,17 +1,62 @@
 # Compression scoring, bounded beam and finite certificates
 
-R10.4a2 has a checked **80-name component in 18 modules**, including eleven
-kernel-checked profile chunks. **The complete round remains open.** The
-remaining exit is concrete full-certificate admission/transport to the
-actual computed request/compressor profile, as described below. No round
-count or estimate is retired by this component.
+**R10.4a2 is source-closed.** The [full acceptance receipt](benchmarks/compression-beam-source-checkpoint.json)
+checks **267 distinct public names in 134 mathematical modules**, with 18
+unchanged prerequisites. All 44 suffix stages / 2,860 structural alignment
+conditions are kernel checked. The actual manual compressor yields strict
+complete scores, every singleton prefix, accepted full certificate and
+recovery for both stream and CBC length channels on the stated teaching
+domain. Cached absolute profile lengths and prefix survival are not premises.
 
-The [component receipt](benchmarks/compression-beam-component-source-checkpoint.json)
-pins exact names, source/import hashes, all compiler records, raw data,
-generators, kernel chunks and protected hashes. All new sources and the
-full axiom query use **2048 MiB**. Sources have zero diagnostics; the query
-must contain only the expected standard-axiom reports. Seventeen unchanged
-project prerequisites reuse the checked codec/foundational sources.
+Retained exact-hash source checks total **5,960.171 compiler seconds**;
+the fresh complete literal-name standard-axiom query takes **7.895 seconds**.
+The 44 suffix checks total 5,470.007 seconds and pass an OS-enforced 2048 MiB
+budget, peaking at 1,156.879 MiB. The final recovery and combined query each
+retain an actual failed 2048 MiB attempt before a 3072 MiB retry. Their
+successful peaks are 2,288.684 and 2,348.570 MiB. Lean's separate internal
+flag remains 2048 MiB. All source checks have zero diagnostics; the query
+contains precisely the expected standard-axiom reports. No custom axioms,
+placeholder proofs, native execution or protected-source changes are used.
+
+This full query reuses exact-hash component source checks; it is not R11's
+fresh combined mathematical source build. The published baseline remains
+8,691. Eleven acceptance rounds / 35 work units remain, beginning at
+R10.4a.1. The provisional remaining allowance is 7.25-16 focused hours plus
+build waits. A6e.2, all-paper acceptance and the full goal remain open.
+
+## Full actual-source recovery composition
+
+| Layer | Checked result and scope |
+| --- | --- |
+| [Manual LZSS](LZSS_PROGRAM_WORK.md) | The actual cache, greedy maximal/oldest-tie matching, overlapping decode, byte encoding and all-finite-input round trip; 70-name prerequisite package. |
+| [Source-derived suffix/header theory](COMPRESSION_SUFFIX_WORK.md) | Two-byte replacement gap, all 52 required header lengths, 88 header conditions, layout/score transport and stage admission; 110-name checkpoint. |
+| [Actual-score/certificate composition](COMPRESSION_RECOVERY_WORK.md) | Strict full 67-field scores, raw and CBC length-channel transport, singleton beam induction and full certificate construction; 30-name checkpoint. |
+| `CompressionSuffixAdmission01` through `44` | All 44 x 65 finite structural conditions, proved using kernel reduction, assembled by `CompressionSuffixAdmissionAll.exact_all`. |
+| [Final recovery](../lean/CompressionFinalRecovery.lean) | `every_prefix`, `complete_certificate_accepted`, `both_length_channels_recover`, `reference_scores_recover`, and `wrong_or_none_impossible`, with the finite admission premise discharged. |
+
+The accepted teaching domain uses the explicitly defined request, alignment
+bytes, alphabet, 44-byte secret and cap eight. General selection, certificate
+soundness and compressor results retain their displayed parameters. This
+specific input domain has a strict unique minimum at every position; the
+proof does not assert universal identifiability of arbitrary secrets or
+inputs. On the certified domain the deterministic wrong-or-none event is
+empty, hence satisfies every nonnegative failure tolerance. Outside it,
+missing candidates, empty beams, tied truncation and unresolved final beams
+retain their explicit rejection/counterexample statements.
+
+The manual mathematical route includes the actual request/compressor
+program; no host oracle or runtime behavior is inferred. The C# reference
+`List.Sort` tie-order handoff below remains explicit. Unique-minimum
+permutation safety applies to this certified trace.
+
+## Earlier 80-name component: retained evidence
+
+The original [component receipt](benchmarks/compression-beam-component-source-checkpoint.json)
+checks 80 names in 18 modules, including eleven numerical profile chunks.
+Its source checks and full query use 2048 MiB. It was a partial checkpoint;
+the source-derived layers above now close its former parent obligation.
+The cached-data discussion below retains the exact limits of those earlier
+numerical checks. They are additional evidence, not premises of final recovery.
 
 ## General mathematical results
 
@@ -93,27 +138,16 @@ generic native-reference behavior. No native source was changed here;
 the required native handoff is stable minimum filtering or an explicitly
 equivalent stable selection route.
 
-## Exact remaining R10.4a2 exit
-
-1. Instantiate the exact request/alignment layout and assemble the full
-   44-stage certificate from the retained row positions and profiles.
-   Prove its layout and certificate/score-table transport, reusing all
-   current general minima/beam/checker results.
-2. Close the admission/transport to the **computed actual manual profile**.
-   `actual_manual_certificate_recovers` still takes its computable acceptance
-   premise. A theorem about the cached numeric table cannot silently replace
-   that premise. The accepted algorithmic proof route avoids huge literal
-   replay where appropriate; it still needs a proved program/representation
-   transport and accurately labeled concrete computation evidence.
-3. Re-run only changed proofs and the complete final component query,
-   reconcile the domain and native-reference handoff, then create the full
-   planned `compression-beam-source-checkpoint.json`. Until then keep
-   `completeR104a2=false`, twelve rounds remaining and A6e.2 open.
+## Verification and next acceptance round
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_compression_full_round.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_compression_recovery.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_compression_suffix.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_compression_beam.py verify
 ```
 
-This work changes the mathematical state substantially but does not close
-the full recovery gate. The [round plan](PURE_MATH_ROUNDS.md) remains the
-authority; no hidden new acceptance round has been added.
+All four receipts remain valid; only the full receipt closes this round.
+Next is the P1-P15 result-level audit, R10.4a, using the actual-source P15
+result above and the checked MT-observation and integer-Newton repairs.
+The [round plan](PURE_MATH_ROUNDS.md) retains every remaining task and exit.

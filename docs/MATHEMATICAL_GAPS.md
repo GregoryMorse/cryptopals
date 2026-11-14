@@ -1,6 +1,32 @@
 # Mathematics-first work queue
 
-## Current detailed remaining-work plan - 2026-11-14
+## Current complete compression exit and remaining plan - 2026-11-14
+
+**R10.4a2 is source-closed:** the [full compression work map](COMPRESSION_BEAM_WORK.md)
+and [receipt](benchmarks/compression-beam-source-checkpoint.json) check 267 exact
+names in 134 modules, all 44 suffix stages and 2,860 structural conditions.
+The actual manual compressor implies full scores, all prefixes, accepted
+certificate and both-channel recovery on the stated certified domain.
+Cached profile lengths and assumed prefix survival are not premises.
+The deterministic wrong-or-none event is empty there. Generic ambiguity,
+rejection and native tie-order interpretation remain explicit.
+
+**11 acceptance rounds / 35 ordered work units remain. Next: R10.4a.1.**
+The [authoritative plan](PURE_MATH_ROUNDS.md) provides ordered tasks, input
+anchors, exact exit checks, resume/commit rules and the 43 paper-result
+worklist. The remaining provisional allowance is **7.25-16 focused hours
+plus build waits**; this retires only the closed repair's 2-4-hour allowance.
+Forecast the fresh combined build from its deduplicated graph at R10.5/R11.1.
+Required new omissions get exact contracts and explicit count revisions.
+
+Reuse the checked [MT observation bridge](MT_CLONE_OBSERVATION_WORK.md) and
+[actual integer-Newton roots](INTEGER_NEWTON_ROOT_WORK.md) for P3/P10/P11.
+The fifteen-ID paper manifest, other paper/probability/errata rounds, A6e.2
+and R11 publication remain open. Published combined baseline stays 8,691.
+Pure mathematics only; all six delegated paths are untouched. Earlier
+notices below are historical, and the full 1-66 goal remains active.
+
+## Historical detailed remaining-work plan - 2026-11-14
 
 **12 acceptance rounds remain, containing 40 ordered work units.** The
 [authoritative plan](PURE_MATH_ROUNDS.md) gives every round its exact inputs,
@@ -1045,7 +1071,7 @@ This does not assert an unconditional result where a named distribution,
 separation or geometric-domain hypothesis remains explicit. The delegation
 list at the end identifies the remaining mixed parent obligations.
 
-## Current mathematical gaps, in execution order
+## Historical mathematical gaps, in execution order
 
 The next work is deterministic arithmetic and complexity. The completed
 reference/pair component is documented in

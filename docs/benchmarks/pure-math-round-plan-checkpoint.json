@@ -1,15 +1,15 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 12,
-  "detailedWorkCards": 12,
+  "remainingExecutionRounds": 11,
+  "detailedWorkCards": 11,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    9.25,
-    20.0
+    7.25,
+    16.0
   ],
-  "inputAnchorFiles": 31,
-  "explicitExitChecks": 12,
+  "inputAnchorFiles": 28,
+  "explicitExitChecks": 11,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
@@ -20,10 +20,9 @@
     "R10.4a1",
     "R10.4a2"
   ],
-  "remainingP15RepairRounds": [
-    "R10.4a2"
-  ],
+  "remainingP15RepairRounds": [],
   "closedR104a1": true,
+  "closedR104a2": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -148,31 +147,13 @@
   ],
   "roundContracts": [
     {
-      "round": "R10.4a2",
-      "inputAnchors": [
-        "docs/COMPRESSION_SUFFIX_WORK.md",
-        "docs/benchmarks/compression-suffix-source-checkpoint.json",
-        "lean/CompressionConcreteCBC.lean",
-        "lean/CompressionSuffixAdmission02.lean",
-        "lean/CompressionLengthModel.lean",
-        "lean/CompressionBeam.lean",
-        "Python/Set7/Solution7_51.py",
-        "CSharp/Set7/Solution7_51.cs",
-        "docs/RELIABILITY.md"
-      ],
-      "exitCheck": "Every algorithmic selection and failure case is proved. Recovery is derived from a finite checked score/rank certificate on the advertised mathematical input domain; a hypothesized surviving prefix or one successful host fixture does not close the required composition.",
-      "paperIds": [],
-      "workUnitIds": [
-        "R10.4a2.1",
-        "R10.4a2.2",
-        "R10.4a2.3",
-        "R10.4a2.4",
-        "R10.4a2.5"
-      ]
-    },
-    {
       "round": "R10.4a",
       "inputAnchors": [
+        "docs/MT_CLONE_OBSERVATION_WORK.md",
+        "docs/INTEGER_NEWTON_ROOT_WORK.md",
+        "docs/COMPRESSION_BEAM_WORK.md",
+        "docs/benchmarks/compression-beam-source-checkpoint.json",
+        "outputs/research/mathematics/paper-scope-p1-p15-result-draft.json",
         "docs/RESEARCH_PAPERS.md",
         "docs/FOUNDATIONAL_PAPER_WORK.md",
         "docs/benchmarks/foundational-paper-source-checkpoint.json",
@@ -407,36 +388,6 @@
   ],
   "orderedWorkUnits": [
     {
-      "task": "R10.4a2.1",
-      "round": "R10.4a2",
-      "action": "Admit actual suffix structure at every depth.",
-      "requiredEvidence": "Check prepared stages 02-44, reusing checked stage 01; assemble all 44 x 65 checks. Verify source hashes, kernel proofs and memory records. No cached output-length assumption."
-    },
-    {
-      "task": "R10.4a2.2",
-      "round": "R10.4a2",
-      "action": "Derive the actual complete score inequalities.",
-      "requiredEvidence": "Transport inputFor to rawProfile; derive raw sum gap 130 and strict CBC sum from alignments 4/12, then strict complete 67-field scores for every wrong next letter."
-    },
-    {
-      "task": "R10.4a2.3",
-      "round": "R10.4a2",
-      "action": "Prove exact singleton beam evolution.",
-      "requiredEvidence": "Show the true letter is in the duplicate-free alphabet, ordered extension contains the true prefix exactly once, and every stage selects precisely that prefix at cap eight."
-    },
-    {
-      "task": "R10.4a2.4",
-      "round": "R10.4a2",
-      "action": "Construct and admit the full recovery certificate.",
-      "requiredEvidence": "Build all 44 StageCertificate values; prove checkCertificate=true from source-derived score laws, every intermediate prefix and final actual stream/CBC recovery. No surviving-prefix premise."
-    },
-    {
-      "task": "R10.4a2.5",
-      "round": "R10.4a2",
-      "action": "Check and commit the whole round.",
-      "requiredEvidence": "Fresh changed-source checks and complete literal-name axiom query; full compression-beam-source-checkpoint.json; deterministic empty failure event, explicit native tie-order handoff and updated forecast."
-    },
-    {
       "task": "R10.4a.1",
       "round": "R10.4a",
       "action": "Finish the retained P1-P8 result mappings.",
@@ -647,18 +598,17 @@
       "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains."
     }
   ],
-  "remainingExecutionWorkUnits": 40,
+  "remainingExecutionWorkUnits": 35,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T20:59:20.422694+00:00",
+  "recordedAtUtc": "2026-11-14T22:39:40.698307+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.4a2",
+  "nextExecutionRound": "R10.4a",
   "statePlanningProjection": {
-    "planSha256": "8a94e9753aea0b1009bb1b235b43cb4b616b8aa3b1c6f13ab2daa02957dcba4d",
-    "nextExecutionRound": "R10.4a2",
-    "remainingExecutionRounds": 12,
+    "planSha256": "e0689631b414f2f7a44729336a5da450fcfa7239bd210b2bd2dc6827421d7180",
+    "nextExecutionRound": "R10.4a",
+    "remainingExecutionRounds": 11,
     "executionRoundIds": [
-      "R10.4a2",
       "R10.4a",
       "R10.4b",
       "R10.4c",
@@ -672,8 +622,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      9.25,
-      20
+      7.25,
+      16
     ],
     "paperInventoryIds": [
       "P1",
@@ -735,12 +685,13 @@
       "R10.1",
       "R10.2",
       "R10.3",
-      "R10.4a1"
+      "R10.4a1",
+      "R10.4a2"
     ],
     "completeR104a1": true,
-    "remainingExecutionWorkUnits": 40,
+    "completeR104a2": true,
+    "remainingExecutionWorkUnits": 35,
     "executionWorkUnitsByRound": {
-      "R10.4a2": 5,
       "R10.4a": 3,
       "R10.4b": 4,
       "R10.4c": 4,
@@ -753,32 +704,32 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4a2.1"
+    "nextExecutionTask": "R10.4a.1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "8a94e9753aea0b1009bb1b235b43cb4b616b8aa3b1c6f13ab2daa02957dcba4d",
-    "docs/PURE_MATH_NEXT.md": "66aa91aa0dab581d62ce13305cd3fb2cf37dafc18cb22724a25ec9adf00fc7c3",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "b0dee76b2efbd736de00ccda42a6d4c722f09826dacd78f90a15ff7d0040fbcb",
-    "docs/MATHEMATICAL_GAPS.md": "2f43a137b8320bbc95fc8bfa80213ec7a7031c85cbdd8e22800ef8fd2b78d0cd",
-    "docs/REMAINING_GAPS.md": "7c3482deca4c8361d63525ebb41617a60d8a162ab1250d99c577582ce9b7ab92",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "af93530e543c52e66a91f9e0f23a73a0676b51d055d4f8f8c9d08e3ca716b29f",
-    "docs/RESEARCH_PAPERS.md": "a6ab14ae7f63cad6ff369953b71ce750b3cd8be529985ba880c0675eb382ece7",
+    "docs/PURE_MATH_ROUNDS.md": "e0689631b414f2f7a44729336a5da450fcfa7239bd210b2bd2dc6827421d7180",
+    "docs/PURE_MATH_NEXT.md": "48374447cea0e085b62194955b04acdde49baaf82b9adf3e7ae6e84c40af4114",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "81ea34d8cdc05c9cae6e6b240dec1bd9414d84aff5b91e973e188aaf900862fa",
+    "docs/MATHEMATICAL_GAPS.md": "090a331b451eeaf8e6ff8fb6aac4e846ae12baf56a7e3b24c3d67643e466302e",
+    "docs/REMAINING_GAPS.md": "38ecf6cc6d96c6c4b6310489e3896e95a0a0aa93507775028e6d8b85f4f12aa1",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "49484070a57f96d2b83a75f343231d20493e3595ae321135f18cf5cc0092295c",
+    "docs/RESEARCH_PAPERS.md": "4837e6804f8f3d49fce85ac576b2ebd26a594a6e0f067fbd4cf55dacf5b66294",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "eebfce09287cbc8edd873cb54a7253d2d5f362dfc41ccaac51188391721e6c03",
-    "outputs/research/mathematics/snapshot_round_plan.py": "569a9d3f945a677de452bd94ec2c46ca594a10c21e044550f1f43682b1792826",
-    "docs/benchmarks/compression-recovery-component-source-checkpoint.json": "9ba2a4b26284ccd9b10a79e6489fbdb1ffb31f751d70d196768c291bc5d296cb",
-    "docs/COMPRESSION_RECOVERY_WORK.md": "22134c0857057a3bc9fa4eebc0ca849576726332b8eb396d4f607ca86b32fe8b"
+    "scripts/check_pure_math_round_plan.py": "fbe18c9a8db54ec7a419e74dbaf92c7987e2af89cd8b175353ea21438a383c20",
+    "outputs/research/mathematics/snapshot_round_plan.py": "bd3a2567cad3f9780741b9b85c4b4f9e47e67ed594e701a7b8c29b0a1f36e743",
+    "docs/benchmarks/compression-beam-source-checkpoint.json": "778021f7a8ce600920033b16d08dc7c3355e23d5e84e0acf4ca68c7d23a3949c",
+    "docs/COMPRESSION_BEAM_WORK.md": "e71b6ff73731d2e047337dbc2885eb0ce828ccd1ecba6f56fe83ed1f9bc64e4a"
   },
-  "sourceCheckpointCommit": "519b1ca6e4e68304ec32fae9e733de25b941d2b4",
+  "sourceCheckpointCommit": "c88cdaeef1afa87ac461387f6e980ac66ccefc5f",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 7,
+    "R10": 6,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-recovery-component-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COMPRESSION_RECOVERY_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-beam-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COMPRESSION_BEAM_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -798,6 +749,8 @@
   "completeR101": true,
   "completeR102": true,
   "completeR103": true,
+  "completeR104a1": true,
+  "completeR104a2": true,
   "completeMathematics": false,
   "completeGoal": false
 }
