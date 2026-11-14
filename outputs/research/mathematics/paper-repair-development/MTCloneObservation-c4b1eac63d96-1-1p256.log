@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:51:13: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => (states state 624)[index] = (states state (index + 1))[_a]
+Error: Application type mismatch: The argument
+  a✝
+has type
+  ¬_a < 624
+but is expected to have type
+  ¬index + (623 - index) < 624
+in the application
+  captured_state_at._proof_1 index within a✝
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+state : Window
+index : Nat
+within : index < 624
+shifted : (states state 624)[index] = (states state (index + 1))[index + (623 - index)]
+total : index + 1 + (623 - index) = 624
+last : index + (623 - index) = 623
+⊢ (states state 624)[index] = recurrence (states state index)
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:73:12: error: Tactic `rfl` failed: The left-hand side
+  outputs state (0 + second)
+is not definitionally equal to the right-hand side
+  outputs state 0 ++ outputs (states state 0) second
+
+case zero
+second : Nat
+state : Window
+⊢ outputs state (0 + second) = outputs state 0 ++ outputs (states state 0) second
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:78:91: error: unsolved goals
+state : Window
+count : Nat
+⊢ outputs (states state 624) count = List.drop 624 (outputs state 624) ++ outputs (states state 624) count
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:80:61: warning: This simp argument is unused:
+  List.drop_length
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.drop_append, outputs_length, Nat.sub_self, List.drop_zero, List.nil_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:81:20: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.drop_append, outputs_length, Nat.sub_self, List.drop_length, List.drop_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

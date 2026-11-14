@@ -1,0 +1,195 @@
+{
+  "recordedAtUtc": "2026-11-14T21:19:22.283045+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "componentOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "MTCloneObservation"
+  ],
+  "theorems": 8,
+  "theoremNames": [
+    "Cryptopals.MTCloneObservation.states_advance",
+    "Cryptopals.MTCloneObservation.output_at",
+    "Cryptopals.MTCloneObservation.retained_history",
+    "Cryptopals.MTCloneObservation.captured_state_at",
+    "Cryptopals.MTCloneObservation.observations_are_capture",
+    "Cryptopals.MTCloneObservation.clone_actual_observations",
+    "Cryptopals.MTCloneObservation.outputs_split",
+    "Cryptopals.MTCloneObservation.clone_predicts_after_observation"
+  ],
+  "sourceSha256": {
+    "lean/MTCloneObservation.lean": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+    "lean/AuditMTCloneObservation.lean": "a16fd70b510deed0889e901b758e385f542ebdd27ca49ce6cfdc7cce6cfffe0d"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a"
+  },
+  "sourceCompilation": {
+    "module": "MTCloneObservation",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 1.174,
+    "sourceSha256": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 0,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+      "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a"
+    }
+  },
+  "exactNameAxiomQuery": {
+    "module": "AuditMTCloneObservation",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 1.014,
+    "sourceSha256": "a16fd70b510deed0889e901b758e385f542ebdd27ca49ce6cfdc7cce6cfffe0d",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 10,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+      "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+      "MTCloneObservation": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e"
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.MTCloneObservation.states_advance": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.output_at": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.retained_history": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.captured_state_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.observations_are_capture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.clone_actual_observations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.outputs_split": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MTCloneObservation.clone_predicts_after_observation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "windowsMemoryEvidence": {
+    "MTCloneObservation": {
+      "module": "MTCloneObservation",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 862.277,
+      "peakProcessMemoryMiB": 809.125
+    },
+    "AuditMTCloneObservation": {
+      "module": "AuditMTCloneObservation",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 851.859,
+      "peakProcessMemoryMiB": 798.129
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MTCloneObservation.json": "00c25bd1b8268883a8fdc6bce42f07b535ebcdac9cb87f0aadb8f5a79048f08c",
+    "outputs/research/mathematics/paper-p1-p15-source/MTCloneObservation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MTCloneObservation-windows-memory-2048.json": "4586da4c77ec27bf4122cfb1b9f6431afa9832e06c2aa38d94d58296774244b9",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMTCloneObservation.json": "8d1b1465ff414776d32ba0767d488469cf991a1f9478c358e01d36da6b6d9cf3",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMTCloneObservation.log": "a8a0f9fcda1ff70c5846eefa8bc774bb7fd7ef2069484feef035e571a0548422",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMTCloneObservation-windows-memory-2048.json": "09525dfcdcc8864f5bd9ff264455646bd88bb502b37653e3f30bcffbfa5c932f"
+  },
+  "retainedHelperSha256": {
+    "outputs/research/mathematics/checkpoint_mt_clone_observation.py": "e277c7cadf40d7eba8eba0811fc751897a7464136d13b59cf8622c7dc42ca238",
+    "outputs/research/mathematics/run_paper_repair_source.py": "67d3b186f97fa44a00d851723bee6eb56a5e472b960b6468735e88446785f7b9",
+    "outputs/research/mathematics/run_paper_repair_with_os_cap.py": "d47826a59f20ba66dea7ad09fb814e21d0cec993ab298fe37c9d9cd89adcdcbd"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c4b1eac63d96-1-1p256.json": "26ed67d7384c08fae88184a459c88d0138510546808f08788bb528f314f0233b",
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c4b1eac63d96-1-1p256.log": "07ff1de66b39abc4967bbca89461868819c17c1aea57f4d36ff6543f86766e39",
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c4b1eac63d96-windows-memory-2048.json": "fc7d89ae3d01137703e5ce5d0f2d9890c8325aaf3da73f0b1a3308526d0019e2",
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c78120ae74a6-1-1p168.json": "20e8970cb27c36eef19fc96c7d8a25ffe90bba0797f5b8d05199d9b1a8027777",
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c78120ae74a6-1-1p168.log": "920da7d2846cf3b54574edba0b25452362a83eafc86721ff04e3140cc0a04f28",
+    "outputs/research/mathematics/paper-repair-development/MTCloneObservation-c78120ae74a6-windows-memory-2048.json": "a4b3a1c1f78f7eca05cad2e8689d3ef2a774ba992b2ffa2a365a5aae921598f7"
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/foundational-paper-source-checkpoint.json": "a1c42c02f791dc593e884bb01214c4cdae799c2506ee150a7cb29ba85178de16"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "projectImportGraph": {
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "Solution3_21": [
+      "Solution1_2"
+    ],
+    "Solution3_23": [
+      "Solution3_21"
+    ],
+    "MTCloneObservation": [
+      "Solution3_23"
+    ]
+  },
+  "actual624GeneratedOutputs": true,
+  "allRollingStatesAndFutureCounts": true,
+  "assumedCapturedStatePremise": false,
+  "sourceCompilerSeconds": 1.174,
+  "repairsExistingPaperId": "P3",
+  "repairsExistingWorkUnit": "R10.4a.1",
+  "additionalRemainingRounds": 0,
+  "repairComplete": true,
+  "completeR104a": false,
+  "completeR104a2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "freshCombinedSourceBuild": false,
+  "sourceCheckpointCommit": "32fdd14655f82ce2fba747852c33eff77d06ffd5"
+}

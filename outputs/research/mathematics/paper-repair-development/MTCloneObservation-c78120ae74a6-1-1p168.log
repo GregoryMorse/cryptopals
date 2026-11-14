@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\MTCloneObservation.lean:81:38: error: Function expected at
+  List.drop_length
+but this term has type
+  List.drop (List.length ?m.23) ?m.23 = []
+
+Note: Expected a function because this term is being applied to the argument
+  (outputs state 624)

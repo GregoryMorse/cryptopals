@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T21:04:03.528017+00:00",
+  "recordedAtUtc": "2026-11-14T21:23:34.372824+00:00",
   "draftOnly": true,
   "sourceDeclarationsMatchedToFreshComponentPins": true,
   "paperCoverageAccepted": false,
@@ -159,6 +159,27 @@
           "sourceSha256": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
           "exactDeclaration": "theorem clone_predicts_future (history : Window) (count : Nat) :\n    outputs (clone (capture history)) count = outputs history count",
           "declarationSha256": "87545e4a2e4ec40f73e31544cc20274b94c87ff9b26f09de777bb24c6b81ef55"
+        },
+        {
+          "name": "Cryptopals.MTCloneObservation.observations_are_capture",
+          "source": "lean/MTCloneObservation.lean",
+          "sourceSha256": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+          "exactDeclaration": "theorem observations_are_capture (state : Window) :\n    observations state = capture (states state 624)",
+          "declarationSha256": "80851cae23d07f33c932c7e657898654ff4ca14be5d5301c85c772f14679e981"
+        },
+        {
+          "name": "Cryptopals.MTCloneObservation.clone_actual_observations",
+          "source": "lean/MTCloneObservation.lean",
+          "sourceSha256": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+          "exactDeclaration": "theorem clone_actual_observations (state : Window) :\n    clone (observations state) = states state 624",
+          "declarationSha256": "998e181f45bfac0e0b59ae110afcbe5c0e8e17efd1166c0184f228b624fe7ecc"
+        },
+        {
+          "name": "Cryptopals.MTCloneObservation.clone_predicts_after_observation",
+          "source": "lean/MTCloneObservation.lean",
+          "sourceSha256": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
+          "exactDeclaration": "theorem clone_predicts_after_observation (state : Window) (count : Nat) :\n    outputs (clone (observations state)) count = (outputs state (624 + count)).drop 624",
+          "declarationSha256": "e5d806621062da8e1d76d3757649cb486e4bfa04c327d89e0488b52f56c7cd42"
         },
         {
           "name": "Cryptopals.TimestampSeed.recovered_seed_iff",
@@ -1086,6 +1107,9 @@
     "Cryptopals.MTClone.untemper_temper",
     "Cryptopals.MTClone.clone_capture",
     "Cryptopals.MTClone.clone_predicts_future",
+    "Cryptopals.MTCloneObservation.observations_are_capture",
+    "Cryptopals.MTCloneObservation.clone_actual_observations",
+    "Cryptopals.MTCloneObservation.clone_predicts_after_observation",
     "Cryptopals.TimestampSeed.recovered_seed_iff",
     "Cryptopals.TimestampSeed.timestamp_search_complete",
     "Cryptopals.TimestampSeed.colliding_seeds_both_reported",
@@ -1199,6 +1223,7 @@
     "lean/Solution3_20.lean": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
     "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
     "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "lean/MTCloneObservation.lean": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e",
     "lean/Solution3_22.lean": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
     "lean/Solution3_24.lean": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
     "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",

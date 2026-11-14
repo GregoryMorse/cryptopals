@@ -1,0 +1,21 @@
+{
+  "module": "AuditMTCloneObservation",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.014,
+  "sourceSha256": "a16fd70b510deed0889e901b758e385f542ebdd27ca49ce6cfdc7cce6cfffe0d",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 10,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "MTCloneObservation": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e"
+  }
+}

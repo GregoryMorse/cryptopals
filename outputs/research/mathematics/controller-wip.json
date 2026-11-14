@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T21:09:12.938900+00:00",
+  "recordedAtUtc": "2026-11-14T21:23:13.503033+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4a2",
   "nextExecutionRound": "R10.4a2",
@@ -96,9 +96,9 @@
   ],
   "liveOwnedProcess": {
     "kind": "new compression-selection source check",
-    "module": "CompressionSuffixAdmission10",
+    "module": "CompressionSuffixAdmission16",
     "journal": "outputs/research/mathematics/paper-p1-p15-source/live.json",
-    "sourceSha256": "7de644334ee253f6748ff0e97f406f66bdca35c1050e6adf9173c3a4c32fe12e",
+    "sourceSha256": "8c0afab73135403cd8bced12aec7f047531b3f007b5256c9494ed658a3cd6c2c",
     "capMiB": 2048
   },
   "currentReceipt": "docs/benchmarks/compression-recovery-component-source-checkpoint.json",
@@ -1800,11 +1800,11 @@
     "nextAction": "Use a Windows Job Object memory cap and individual literal header cases."
   },
   "currentR104a2SuffixLastSourceCheck": {
-    "module": "CompressionSuffixAdmission09",
+    "module": "CompressionSuffixAdmission15",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 113.967,
-    "sourceSha256": "4a9fb26470bb16416046bd365eb8a6c94e52771812b1b0f23f840ed6ec69b8f0",
+    "seconds": 89.793,
+    "sourceSha256": "c1eaaf4c045c00c284ee862328bed1aa797323b97e914b24d9514f4c79a8fcd8",
     "sourceStableDuringCompilation": true,
     "diagnosticLines": 0,
     "extraCompilerArguments": [
@@ -2120,14 +2120,44 @@
     }
   },
   "activeCompressionAdmissionSweep": {
-    "toolSessionId": 97296,
-    "controllerPid": 53228,
+    "toolSessionId": 70124,
+    "controllerPid": 30292,
     "journal": "outputs/research/mathematics/compression-admissions-local-live.json",
-    "lastObservedAtUtc": "2026-11-14T21:09:25.581095+00:00",
+    "lastObservedAtUtc": "2026-11-14T21:23:34.680197+00:00",
     "lastObservedState": "compiling",
-    "lastObservedCheckedStages": 9,
+    "lastObservedCheckedStages": 15,
     "checkpointCommit": "7fdedf69f1d6926dce8420d411beff7b04ef0bdf",
     "note": "Poll this exact live session; do not start another controller. Pause requests act only between stages.",
-    "lastSourceProgressReceipt": "outputs/research/mathematics/compression-admissions-progress-08.json"
+    "lastSourceProgressReceipt": "outputs/research/mathematics/compression-admissions-progress-12.json",
+    "previousTerminalSessionId": 97296
+  },
+  "currentPaperRepairLastSourceCheck": {
+    "module": "AuditMTCloneObservation",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 1.014,
+    "sourceSha256": "a16fd70b510deed0889e901b758e385f542ebdd27ca49ce6cfdc7cce6cfffe0d",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 10,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+      "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+      "MTCloneObservation": "196b2b8aeaa289dc37386381dc1e1f2a90f6dea5aae72438d7c021ea8e2fa26e"
+    }
+  },
+  "precheckedP3ObservationRepair": {
+    "passed": true,
+    "receipt": "docs/benchmarks/mt-clone-observation-source-checkpoint.json",
+    "theorems": 8,
+    "existingWorkUnit": "R10.4a.1",
+    "addsRemainingRounds": 0,
+    "completePaperAudit": false
   }
 }

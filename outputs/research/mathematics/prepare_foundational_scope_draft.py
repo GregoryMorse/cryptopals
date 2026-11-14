@@ -11,7 +11,7 @@ PAPERS = ROOT / 'docs/RESEARCH_PAPERS.md'
 known = {}
 receipts = ['foundational-paper-source-checkpoint', 'lzss-program-source-checkpoint',
             'compression-beam-component-source-checkpoint', 'compression-suffix-source-checkpoint',
-            'compression-recovery-component-source-checkpoint']
+            'compression-recovery-component-source-checkpoint', 'mt-clone-observation-source-checkpoint']
 for name in receipts:
     record = json.loads((ROOT / 'docs/benchmarks' / (name + '.json')).read_text(encoding='utf8'))
     assert record['passed'] and not record['completeGoal']
@@ -30,6 +30,7 @@ ROWS = [
      'The displayed MT window/initialization revision and seed bounds are explicit. Colliding seeds are retained. Period/equidistribution is not advertised by these endpoints.',
      {'Solution3_21': ['seeded_recurrence', 'advance_retains_history', 'next_output', 'reference_first'],
       'Solution3_23': ['untemper_temper', 'clone_capture', 'clone_predicts_future'],
+      'MTCloneObservation': ['observations_are_capture', 'clone_actual_observations', 'clone_predicts_after_observation'],
       'Solution3_22': ['recovered_seed_iff', 'timestamp_search_complete', 'colliding_seeds_both_reported'],
       'Solution3_24': ['every_16bit_seed_searched', 'known_suffix_search_complete', 'recovered_seed_iff_suffix_matches', 'recent_token_detected', 'token_detection_sound']}),
     ('P4', 'Iterated compression, strengthening bytes, alignment and actual SHA-1/MD4 prefix-MAC continuation.',

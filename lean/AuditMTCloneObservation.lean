@@ -1,0 +1,10 @@
+import MTCloneObservation
+
+#print axioms Cryptopals.MTCloneObservation.states_advance
+#print axioms Cryptopals.MTCloneObservation.output_at
+#print axioms Cryptopals.MTCloneObservation.retained_history
+#print axioms Cryptopals.MTCloneObservation.captured_state_at
+#print axioms Cryptopals.MTCloneObservation.observations_are_capture
+#print axioms Cryptopals.MTCloneObservation.clone_actual_observations
+#print axioms Cryptopals.MTCloneObservation.outputs_split
+#print axioms Cryptopals.MTCloneObservation.clone_predicts_after_observation
