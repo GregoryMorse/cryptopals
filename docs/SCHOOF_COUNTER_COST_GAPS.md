@@ -1,39 +1,37 @@
 # Remaining curve-counter cost mathematics
 
-## Generated original-entry component — 2026-11-14
+## Complete original-entry/domain mathematics — 2026-11-14
 
-**R0–R7 and R8.1–R8.3b are source-closed. R8.4 remains in progress.**
-The [generated-entry component](CURVE_GENERATED_ENTRY_WORK.md) adds
-35 checked endpoints in six modules, committed in `6a028286`. Both
-generated classical cores, original SEA admission/selection/controller
-completion and cost, raw search fees and entry integer-domain lemmas pass.
-See [the receipt](benchmarks/curve-generated-entry-source-checkpoint.json).
+**R0–R7 and R8.1–R8.4 are source-closed. Next: R8.5.**
+The [original-entry/domain package](CURVE_ORIGINAL_ENTRIES_WORK.md) has
+59 checked endpoints in ten modules, including 24 new admission/entry/
+boundary results. Actual classical predicate/guard cost, raw-input SEA,
+generated selector domains and actual small-field/large-auxiliary exact
+fallback pass a fresh full 59-name standard-axiom query. See the
+[receipt](benchmarks/curve-original-entries-source-checkpoint.json).
 
-Four endpoints passed at 2048 MiB, 31 at 3072 MiB. The fresh 35-name
-standard-axiom query passed at 3072 MiB after its retained exact-source
-2048 MiB memory failure. The 2,619 unchanged prerequisite sources are
-hash-matched, not freshly rebuilt. R8 has 212 checked component endpoints
-in 42 modules, not a fresh combined 212-name build. Whole R8/SEA/1–66
-acceptance remains open; published combined baseline stays 8,691 until R11.
+Ten endpoints passed at 2048 MiB and 49 at 3072 MiB; exact-source memory
+failures are retained before larger-cap checks. Four new sources were
+checked for this exit, six unchanged component sources reused by hash;
+the prerequisites were not freshly rebuilt. R8 has 236 checked component
+endpoints in 46 modules, without the fresh combined milestone audit yet.
+Published combined baseline stays 8,691 until R11. Whole R8/SEA/1–66
+acceptance and delegated probability obligations remain open.
 
-Native commits `cbc39ab1`/`cd78ae8a` expose manual original entries and
-explicit discriminant/division-polynomial cube multiplications while
-retaining references. Fresh isolated evidence passes 124 boundary and
-188 public-route cases per host, plus 50 polynomial comparisons per host.
-C# field admission is isolated as an exact trial predicate; no full
-primality/runtime or protected-source/global-runner claim is made.
-Historical whole-native-file pins will be reconciled at R8.5.
+Fresh isolated admission prefixes pass 630 cases per host: accepted,
+rejected and sampler-abort outcomes, signed inputs, source order and
+matching guards. Current-source 124/188-case counter/manual-reference
+evidence is reused. Predicate outcomes in the prefix check are injected;
+no primality-distribution/runtime/global-runner claim is made. All six
+delegated hashes match. No owned compiler is live at this checkpoint.
 
-Next: finish the original classical signed-guard/actual manual-primality
-admission/sampler-abort composition; wire original integer domains and
-audit strict kernel/small-field/fallback guards; then the full R8.4 query.
-The [detailed plan](PURE_MATH_ROUNDS.md) retains **22 execution rounds in
-four milestones**: R8 two, R9 six, R10 nine, R11 five. Its provisional
-20.25–43 focused-hour allowance excludes build waits and is reforecast
-at R8.5. All 43 paper scopes, mathematical probability amplification and
-errata have assigned rounds. Conditional RC4 and delegated mixed-parent
-distribution/recovery/host obligations remain explicit. No owned compiler
-is live; all six delegated hashes match. Older notices are historical.
+Next: R8.5 full selector/source/native-pin audit and measured reforecast.
+The [detailed plan](PURE_MATH_ROUNDS.md) has **21 execution rounds in four
+milestones**: R8 one, R9 six, R10 nine, R11 five. Provisional allowance:
+18.25–39 focused hours plus build waits. All 43 paper scopes, probability
+amplification and errata have assigned rounds. Conditional RC4 and mixed
+parent distribution/recovery/host obligations remain delegated. Older
+notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 

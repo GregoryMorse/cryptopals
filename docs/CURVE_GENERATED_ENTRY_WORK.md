@@ -1,5 +1,7 @@
 # Generated curve-counter entries: R8.4 component
 
+Historical component: the [full R8.4 exit](CURVE_ORIGINAL_ENTRIES_WORK.md) now closes the remaining items recorded below. Continue R8.5.
+
 Checkpoint: 2026-11-14. **35 theorem endpoints in six modules are source-checked
 and committed in `6a028286`. R8.4 remains open.** The fresh exact-name query
 passes with standard axioms only. See the

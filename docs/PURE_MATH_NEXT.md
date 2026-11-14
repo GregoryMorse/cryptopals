@@ -1,81 +1,57 @@
 # Remaining pure mathematics
 
-## Current checkpoint — 2026-11-14
+## Complete original-entry/domain mathematics — 2026-11-14
 
-**R0–R7 and R8.1–R8.3b are source-closed. R8.4 is in progress.**
-The [generated-entry component](CURVE_GENERATED_ENTRY_WORK.md) adds
-35 checked endpoints in six modules, committed in `6a028286`. Both
-generated classical cores, original SEA admission/selection/controller
-completion and cost, raw search fees and integer-domain lemmas pass.
-See [the receipt](benchmarks/curve-generated-entry-source-checkpoint.json).
+**R0–R7 and R8.1–R8.4 are source-closed. Next: R8.5.**
+The [original-entry/domain package](CURVE_ORIGINAL_ENTRIES_WORK.md) has
+59 checked endpoints in ten modules, including 24 new admission/entry/
+boundary results. Actual classical predicate/guard cost, raw-input SEA,
+generated selector domains and actual small-field/large-auxiliary exact
+fallback pass a fresh full 59-name standard-axiom query. See the
+[receipt](benchmarks/curve-original-entries-source-checkpoint.json).
 
-Four endpoints passed at 2048 MiB, 31 at 3072 MiB; the fresh 35-name
-standard-axiom query passed at 3072 MiB. Exact-source 2048 MiB memory
-failures are retained. The 2,619 unchanged prerequisites are hash-matched,
-not freshly rebuilt. No owned compiler is live; all six delegated hashes match.
+Ten endpoints passed at 2048 MiB and 49 at 3072 MiB; exact-source memory
+failures are retained before larger-cap checks. Four new sources were
+checked for this exit, six unchanged component sources reused by hash;
+the prerequisites were not freshly rebuilt. R8 has 236 checked component
+endpoints in 46 modules, without the fresh combined milestone audit yet.
+Published combined baseline stays 8,691 until R11. Whole R8/SEA/1–66
+acceptance and delegated probability obligations remain open.
 
-Native manual original entries and explicit discriminant/polynomial
-multiplications are committed in `cbc39ab1` and `cd78ae8a`. Fresh isolated
-checks pass 124 boundary and 188 public-route cases per host, plus 50
-polynomial power comparisons per host. C# field admission is an isolated
-exact trial predicate; this is not full primality/runtime verification.
+Fresh isolated admission prefixes pass 630 cases per host: accepted,
+rejected and sampler-abort outcomes, signed inputs, source order and
+matching guards. Current-source 124/188-case counter/manual-reference
+evidence is reused. Predicate outcomes in the prefix check are injected;
+no primality-distribution/runtime/global-runner claim is made. All six
+delegated hashes match. No owned compiler is live at this checkpoint.
 
-R8 has 212 checked component endpoints/42 modules, not a fresh combined
-212-name audit. R7 retains its complete 358-name controller audit. The
-published combined baseline remains 8,691 pending R11.
+Next: R8.5 full selector/source/native-pin audit and measured reforecast.
+The [detailed plan](PURE_MATH_ROUNDS.md) has **21 execution rounds in four
+milestones**: R8 one, R9 six, R10 nine, R11 five. Provisional allowance:
+18.25–39 focused hours plus build waits. All 43 paper scopes, probability
+amplification and errata have assigned rounds. Conditional RC4 and mixed
+parent distribution/recovery/host obligations remain delegated. Older
+notices below are historical.
 
-## Exact next work: R8.4
+## Exact next work: R8.5
 
-1. Compose the original classical signed guards and actual manual
-   primality-admission/sampler-abort report with `SchoofCounterGeneratedCore`.
-   Reuse `SchoofCheckedCounterWork` configuration/curve facts and
-   `SEAEntryPrimalityWork`'s concrete report. Price the actual predicate;
-   rejected or aborted admission executes no selector/core. Do not leave
-   a free `fieldPredicateWork` parameter in the public completion/cost exit.
-2. Wire `CurveCounterEntryDomains.Supported` into original-entry public
-   corollaries. Retain sampler-width and actual-acceptance premises without
-   claiming an unproved distribution or treating a Boolean as primality.
-3. Audit accepted strict kernel guards and small-field/rejection/fallback
-   routes, reusing `SEAElkiesPrimeBound` and complete per-component contracts.
-   Do not assume every selected ell<p. Retain explicit signed/counter/index
-   representability and every valid small field.
-4. Run the full R8.4 exact-name/source audit, including once-only selection,
-   conversion, original admission and core costs. Commit the completed exit.
-   Continue R8.5 for full selector milestone/native-pin reconciliation and
-   the first measured reforecast. Full raw-height/allocation substitutions
-   remain R9, rather than hidden premises of an R8 claim.
+1. Audit R8.1–R8.4 public signatures against both actual native entries:
+   both targets/policies, generated tested counts, unused final search,
+   original numeric domains, kernel guards and exceptional/fallback paths.
+2. Reconcile changed whole-native-file pins. Reuse unchanged Lean receipts
+   and the fresh admission/manual-route checks; refresh any affected native
+   harness whose earlier whole-source closure changed. No global runner.
+3. Build the complete deduplicated R8 source/name milestone inventory and
+   full standard-axiom query; publish `CURVE_AUXILIARY_PARAMETERS_WORK.md`
+   and `benchmarks/curve-auxiliary-parameters-source-checkpoint.json` with
+   exact current pins, numeric-domain table and explicit inequalities.
+4. Commit the complete R8 milestone, update all current ledgers and give
+   the measured reforecast for R9–R11. Continue R9.1 immediately.
 
-The odd raw report tests exactly finalPrevious-2 candidates, at most L-2.
-Classical visits are at most N+1 and emitted+1; actually tested values and
-the unused final candidate are at most 2L. Total tests are at most L*(N+1),
-where L=65536+16*p.size and N=(2*target).size.
-Both moduli exceed 2*target and are at most 1+2*target*L. These checked
-interfaces are reusable; do not restart prime products or controller geometry.
-
-## Entire remaining schedule
-
-Follow [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md): **22 acceptance rounds
-in four milestones**. Every card has dependencies, deliverables, four
-ordered steps, validation and the next ID.
-
-| Milestone | Exits left | Final exit |
-| --- | ---: | --- |
-| R8 | 2 | Original-entry manual routes, complete core/domain/cost join and selector milestone audit. |
-| R9 | 6 | All original-input degree/precision/raw-height/cache/modulus substitutions and both finite budgets; A6e.1. |
-| R10 | 9 | Supported asymptotics, all 43 required paper scopes, probability amplification and errata; A6e.2. |
-| R11 | 5 | Fresh combined source/name/axiom/hash build, release evidence and consistent handoff. |
-
-Remaining-work allowances total **20.25–43 focused hours plus build waits**.
-They are provisional, not elapsed measurements. Reforecast at R8.5 and
-each milestone. C1 is retired; C2 is inactive unless an exact missing
-height/cost inequality is demonstrated. Required paper omissions receive
-named repair/count revisions rather than an invisible queue.
-
-Pure mathematics only. Preserve conditional RC4 and delegated primality/
-protocol/distribution/host obligations. Whole-challenge 2^-128 budgets
-include wrong answers, no answer and exhaustion. One owned compiler,
-initially 2048 MiB; retain exact failures before larger-cap retries.
-Never edit compiling sources or restart a quiet live process. No global
-challenge runner or new remote export. `checkpoint_generated_counter.py verify`
-checks the current component. Never rerun older finish/handoff generators
-after advancing. R8.4 remains open; the remaining-round count stays 22.
+Use [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) for every remaining card.
+Pure mathematics only. One owned compiler, 2048 MiB first; retain exact
+memory failures before larger-cap retries. Never edit compiling sources
+or restart a quiet live process. Preserve the six delegated hashes and
+conditional probability premises. No new remote export or global runner.
+`checkpoint_original_entries.py verify` checks this exit. Never rerun
+older finish/handoff generators after advancing.

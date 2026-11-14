@@ -41,7 +41,8 @@ def check() -> dict:
     assert len(paper_ids) == len(set(paper_ids)) == 43 and set(paper_ids) == required, 'Paper inventory'
     assert '**15 + 9 + 13 + 6 = 43**' in plan, 'Paper partition'
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
-                 'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK']:
+                 'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
+                 'CURVE_ORIGINAL_ENTRIES_WORK']:
         path = ROOT / 'docs' / (name + '.md')
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):
             if not re.match(r'https?://', link) and not link.startswith('#'):
