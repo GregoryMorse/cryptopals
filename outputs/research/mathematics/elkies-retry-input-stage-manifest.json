@@ -1,0 +1,42 @@
+{
+  "paths": [
+    "docs/CURVE_ELKIES_RETRY_INPUT_PRICES_WORK.md",
+    "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json",
+    "lean/AuditCurveElkiesRetryPricesCheckpoint.lean",
+    "lean/CurveElkiesRetryInputPrices.lean",
+    "lean/CurveElkiesScanInputPrices.lean",
+    "lean/CurvePointInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_elkies_retry_inputs.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/elkies-retry-prices-seed.json",
+    "outputs/research/mathematics/elkies-visits-point-b8872bc4d9ae-development.json",
+    "outputs/research/mathematics/elkies-visits-point-b8872bc4d9ae-development.log",
+    "outputs/research/mathematics/observation-AuditCurveElkiesRetryPricesCheckpoint-b79d9cbc4ee0-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurveElkiesRetryPricesCheckpoint-b79d9cbc4ee0-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveElkiesRetryInputPrices-495cddffe49d-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveElkiesRetryInputPrices-495cddffe49d-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveElkiesScanInputPrices-b3c270124d06-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveElkiesScanInputPrices-b3c270124d06-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurvePointInputPrices-758c8d0e67bf-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurvePointInputPrices-758c8d0e67bf-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurvePointInputPrices-b8872bc4d9ae-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurvePointInputPrices-b8872bc4d9ae-2048-attempt.log",
+    "outputs/research/subgroup57/AuditCurveElkiesRetryPricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveElkiesRetryPricesCheckpoint.log",
+    "outputs/research/subgroup57/CurveElkiesRetryInputPrices.json",
+    "outputs/research/subgroup57/CurveElkiesRetryInputPrices.log",
+    "outputs/research/subgroup57/CurveElkiesScanInputPrices.json",
+    "outputs/research/subgroup57/CurveElkiesScanInputPrices.log",
+    "outputs/research/subgroup57/CurvePointInputPrices.json",
+    "outputs/research/subgroup57/CurvePointInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Checked full source point/signed scan and initialized retry prices; R9.2b remains open."
+}

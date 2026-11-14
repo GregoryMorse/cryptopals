@@ -1,0 +1,86 @@
+D:\Source\Repos\cryptopals\lean\CurvePointInputPrices.lean:113:81: error: unsolved goals
+case h₁
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+⊢ budget ctx csharpFront + max (budget ctx distinctTail + 18) (SchoofPointDoubleWork.doubleBudget ctx + 1) ≤
+    programPrice heightCap widthCap csharpFront
+
+case h₂
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+⊢ 2 ≤ max (programPrice heightCap widthCap distinctTail + 18) (doublePrice heightCap widthCap + 1)
+
+case h₂
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+⊢ 2 ≤ 4
+D:\Source\Repos\cryptopals\lean\CurvePointInputPrices.lean:123:87: error: unsolved goals
+case h₁
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+same :
+  SchoofUnitCacheLookupWork.equalityBudget height width ≤ SchoofUnitCacheLookupWork.equalityBudget heightCap widthCap
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+rBlock : budget ctx pythonR ≤ programPrice heightCap widthCap pythonR
+hBlock : budget ctx pythonH ≤ programPrice heightCap widthCap pythonH
+base : SchoofPointPythonAdditionWork.baseBudget ctx ≤ pythonBasePrice heightCap widthCap
+rBudget : SchoofPointPythonAdditionWork.rBudget ctx ≤ pythonRPrice heightCap widthCap
+⊢ budget ctx pythonH + max (SchoofPointPythonAdditionWork.baseBudget ctx) (SchoofPointPythonAdditionWork.rBudget ctx) ≤
+    programPrice heightCap widthCap pythonH
+
+case h₂
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+same :
+  SchoofUnitCacheLookupWork.equalityBudget height width ≤ SchoofUnitCacheLookupWork.equalityBudget heightCap widthCap
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+rBlock : budget ctx pythonR ≤ programPrice heightCap widthCap pythonR
+hBlock : budget ctx pythonH ≤ programPrice heightCap widthCap pythonH
+base : SchoofPointPythonAdditionWork.baseBudget ctx ≤ pythonBasePrice heightCap widthCap
+rBudget : SchoofPointPythonAdditionWork.rBudget ctx ≤ pythonRPrice heightCap widthCap
+⊢ 2 ≤ max (pythonBasePrice heightCap widthCap) (pythonRPrice heightCap widthCap)
+
+case h₂
+p height width : ℕ
+ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+front : budget ctx csharpFront ≤ programPrice heightCap widthCap csharpFront
+tail : budget ctx distinctTail ≤ programPrice heightCap widthCap distinctTail
+same :
+  SchoofUnitCacheLookupWork.equalityBudget height width ≤ SchoofUnitCacheLookupWork.equalityBudget heightCap widthCap
+doubled : SchoofPointDoubleWork.doubleBudget ctx ≤ doublePrice heightCap widthCap
+rBlock : budget ctx pythonR ≤ programPrice heightCap widthCap pythonR
+hBlock : budget ctx pythonH ≤ programPrice heightCap widthCap pythonH
+base : SchoofPointPythonAdditionWork.baseBudget ctx ≤ pythonBasePrice heightCap widthCap
+rBudget : SchoofPointPythonAdditionWork.rBudget ctx ≤ pythonRPrice heightCap widthCap
+⊢ 2 ≤ 4

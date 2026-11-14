@@ -1,0 +1,36 @@
+import CurvePointInputPrices
+import CurveElkiesScanInputPrices
+import CurveElkiesRetryInputPrices
+
+#print axioms Cryptopals.CurvePointInputPrices.add_bound
+#print axioms Cryptopals.CurvePointInputPrices.neg_bound
+#print axioms Cryptopals.CurvePointInputPrices.sub_bound
+#print axioms Cryptopals.CurvePointInputPrices.scale_bound
+#print axioms Cryptopals.CurvePointInputPrices.operation_bound
+#print axioms Cryptopals.CurvePointInputPrices.program_bound
+#print axioms Cryptopals.CurvePointInputPrices.double_bound
+#print axioms Cryptopals.CurvePointInputPrices.csharp_add_bound
+#print axioms Cryptopals.CurvePointInputPrices.python_add_bound
+#print axioms Cryptopals.CurvePointInputPrices.host_add_bound
+#print axioms Cryptopals.CurvePointInputPrices.equality_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.counter_mono
+#print axioms Cryptopals.CurveElkiesScanInputPrices.admin_mono
+#print axioms Cryptopals.CurveElkiesScanInputPrices.append_mono
+#print axioms Cryptopals.CurveElkiesScanInputPrices.control_mono
+#print axioms Cryptopals.CurveElkiesScanInputPrices.row_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.loop_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.kernel_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.negative_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.comparisons_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.signed_row_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.uniform_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.complete_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.retained_bound
+#print axioms Cryptopals.CurveElkiesScanInputPrices.queries_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.agreement_mono
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.visit_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.parent_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.uniform_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.original_uniform_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.initialized_bound
+#print axioms Cryptopals.CurveElkiesRetryInputPrices.complete_cost
