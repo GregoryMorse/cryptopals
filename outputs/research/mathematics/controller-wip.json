@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T08:16:25.590533+00:00",
+  "recordedAtUtc": "2026-11-14T08:21:09.047861+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.2b",
   "nextExecutionRound": "R9.2b",
@@ -99,27 +99,16 @@
     "R7.4c",
     "R7.5"
   ],
-  "liveOwnedProcess": {
-    "sessionId": 59322,
-    "command": "python -X utf8 outputs/research/mathematics/run_observation_sources.py CurveQuotientTargetInputPrices CurveAtkinParentInputPrices",
-    "modules": [
-      "CurveQuotientTargetInputPrices",
-      "CurveAtkinParentInputPrices"
-    ],
-    "threads": 2,
-    "initialCapMiB": 2048,
-    "retryCapMiB": 3072
-  },
-  "currentReceipt": "docs/benchmarks/curve-atkin-scan-prices-source-checkpoint.json",
+  "liveOwnedProcess": null,
+  "currentReceipt": "docs/benchmarks/curve-atkin-parent-prices-source-checkpoint.json",
   "sourceCheckpointCommit": "f1ed7b40",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_ATKIN_SCAN_INPUT_PRICES_WORK.md",
+  "currentProofMap": "docs/CURVE_ATKIN_PARENT_INPUT_PRICES_WORK.md",
   "checkedModules": [
-    "CurveAtkinQuotientInputPrices",
-    "CurveAtkinDegreeInputPrices",
-    "CurveAtkinCandidateInputPrices"
+    "CurveQuotientTargetInputPrices",
+    "CurveAtkinParentInputPrices"
   ],
-  "newlyCheckedEndpoints": 45,
+  "newlyCheckedEndpoints": 22,
   "accumulatedR7CheckedEndpoints": 358,
   "accumulatedR7CheckedModules": 68,
   "sourceSha256": {
@@ -259,7 +248,7 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.2b: finish whole-quotient generic target and actual Atkin-parent/fast-prefix joins, then fresh exact/classical residue inputs and full per-auxiliary composition. The complete Elkies parent and Atkin degree/candidate scans are checked.",
+  "nextConcreteAction": "R9.2b: fresh classical signed-Frobenius/point-trace/retry prices and original-context joins; then fresh exact certification and complete per-auxiliary composition. Actual complete Elkies/Atkin parents and fast-observation prefix are now bounded from original inputs.",
   "plannedProofOrder": [
     "R9.2b: finish regular scalar/jet target, quotient/Frobenius/sign, classical torsion/retry and complete per-auxiliary composition; reuse the checked sharper/root/kernel/ODE/Velu components.",
     "R9.3: global retained cache/state/table/CRT/scalar producers.",
@@ -627,31 +616,22 @@
   "r84NativeSourceCommit": "cd78ae8a",
   "r84PendingObligations": [],
   "sourceCompilation": {
-    "CurveAtkinQuotientInputPrices": {
-      "module": "CurveAtkinQuotientInputPrices",
+    "CurveQuotientTargetInputPrices": {
+      "module": "CurveQuotientTargetInputPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 20.168,
-      "sourceSha256": "26e5436524a716ae0244c90670dd704b61030d11df2aa4767addfb56c181506a",
+      "seconds": 23.196,
+      "sourceSha256": "fd788803c67705ab0c09ad6a296741363451feffdd378216549fc72220bd399c",
       "diagnosticLines": 0
     },
-    "CurveAtkinDegreeInputPrices": {
-      "module": "CurveAtkinDegreeInputPrices",
+    "CurveAtkinParentInputPrices": {
+      "module": "CurveAtkinParentInputPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 21.107,
-      "sourceSha256": "58e0ab962635bb8526ccf2f9ae1b0dfbf64ecfbd93c9d9258c2d1fa12ac31900",
-      "diagnosticLines": 0
-    },
-    "CurveAtkinCandidateInputPrices": {
-      "module": "CurveAtkinCandidateInputPrices",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 21.787,
-      "sourceSha256": "a044928f2a7048e15f07393931ffbcd15f29b0fdd6e2f2e412fb412c5a8855c0",
+      "seconds": 20.033,
+      "sourceSha256": "f9320a6b72ae5caa0837849e0901d099432d5df82e99576b8f23842058b9e957",
       "diagnosticLines": 0
     }
   },
@@ -702,14 +682,11 @@
   ],
   "historicalDevelopmentTimingScope": "See individual component receipts. R8.5 reuses source records; fresh audit timing is separate. Historical active development is unknown.",
   "r85FullMilestoneSourceClosed": true,
-  "currentR9Drafts": [
-    "CurveQuotientTargetInputPrices",
-    "CurveAtkinParentInputPrices"
-  ],
+  "currentR9Drafts": [],
   "r91PendingObligations": [],
   "r91ProducerMap": "outputs/research/mathematics/r91-producer-map.json",
-  "currentR9CheckedEndpoints": 585,
-  "currentR9CheckedModules": 57,
+  "currentR9CheckedEndpoints": 607,
+  "currentR9CheckedModules": 59,
   "completeR91": true,
   "completeR9": false,
   "priorR8ComponentSourceCompilation": {
@@ -1130,8 +1107,7 @@
   },
   "r91AdditionalSourceCheckedPendingNameAudit": {},
   "r9RemainingComputedLeaves": [
-    "R9.2b: outer gcd screens, raw Bezout, fresh membership, checked guards/kernel envelope and trace finish; complete regular/Elkies parent joins using the checked initialized retry price.",
-    "R9.2b: remaining Atkin parent and fresh exact/classical residue inputs, followed by actual complete SEAObservationStepWork/SchoofCounterResidueWork per-auxiliary sums.",
+    "R9.2b: fresh classical point/trace/signed-Frobenius/retry envelopes and original fresh residue interface; exact certification and actual complete SEAObservationStepWork/SchoofCounterResidueWork per-auxiliary sums.",
     "R9.3: global retained cache/state/table/CRT/scalar envelopes and lifetimes.",
     "R9.4-5: fully substitute all leaves into both original-input complete prices and close A6e.1."
   ],
@@ -1162,8 +1138,8 @@
     "completeRetrySplitPrices": true,
     "completeElkiesRetryPrices": true,
     "completeR92b": false,
-    "endpoints": 359,
-    "modules": 33,
+    "endpoints": 381,
+    "modules": 35,
     "freshCombinedQuery": false,
     "componentCounts": [
       24,
@@ -1175,10 +1151,12 @@
       9,
       32,
       60,
-      45
+      45,
+      22
     ],
     "completeCheckedAttemptInputPrices": true,
-    "completeAtkinScanInputPrices": true
+    "completeAtkinScanInputPrices": true,
+    "completeAtkinParentInputPrices": true
   },
   "currentR9CheckedComponents": [
     "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
@@ -1192,9 +1170,10 @@
     "docs/benchmarks/curve-retry-split-prices-source-checkpoint.json",
     "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json",
     "docs/benchmarks/curve-checked-attempt-prices-source-checkpoint.json",
-    "docs/benchmarks/curve-atkin-scan-prices-source-checkpoint.json"
+    "docs/benchmarks/curve-atkin-scan-prices-source-checkpoint.json",
+    "docs/benchmarks/curve-atkin-parent-prices-source-checkpoint.json"
   ],
   "planRevision": "2026-11-14: retain 18 explicit acceptance exits; five newly committed components add 125 endpoints/12 modules. R9.2b resumes at outer gcd/Bezout/membership and checked-wrapper joins, then Atkin, exact/classical residue and complete per-auxiliary composition. No completed component is rescheduled.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
-  "r9CohortCountingNote": "585 distinct endpoints/57 modules in twelve separately queried receipts (90+136+24+35+70+38+20+26+9+32+60+45); no fresh combined 585-name query. Published baseline stays 8691."
+  "r9CohortCountingNote": "607 distinct endpoints/59 modules in thirteen separately queried receipts (90+136+24+35+70+38+20+26+9+32+60+45+22); no fresh combined 607-name query. Published baseline stays 8691."
 }

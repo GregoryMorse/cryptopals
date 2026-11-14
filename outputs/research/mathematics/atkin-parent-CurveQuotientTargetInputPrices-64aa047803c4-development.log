@@ -1,0 +1,10 @@
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:168:24: error: Application type mismatch: The argument
+  Finset.single_le_sum (fun x x_1 => Nat.zero_le (?m.47 x)) included
+has type
+  ?m.47 scale ≤ ∑ x ∈ Finset.range (12 + 1), ?m.47 x
+but is expected to have type
+  budget (prices height width bits rows columns) (SEAGenericTargetProgram.code level scale) ≤
+    ∑ scale ∈ Finset.range (12 + 1),
+      budget (prices height width bits rows columns) (SEAGenericTargetProgram.code level scale)
+in the application
+  LE.le.trans sameScale (Finset.single_le_sum (fun x x_1 => Nat.zero_le (?m.47 x)) included)

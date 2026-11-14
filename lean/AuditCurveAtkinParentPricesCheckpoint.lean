@@ -1,0 +1,25 @@
+import CurveQuotientTargetInputPrices
+import CurveAtkinParentInputPrices
+
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.reduction_input_mono
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.constant_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.constant_mono
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.add_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.sub_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.division_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.partial_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.unary_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.binary_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.program_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.level_code_mono
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.layout_bound
+#print axioms Cryptopals.CurveQuotientTargetInputPrices.target_bound
+#print axioms Cryptopals.CurveAtkinParentInputPrices.prelude_mono
+#print axioms Cryptopals.CurveAtkinParentInputPrices.header_mono
+#print axioms Cryptopals.CurveAtkinParentInputPrices.whole_bound
+#print axioms Cryptopals.CurveAtkinParentInputPrices.finish_mono
+#print axioms Cryptopals.CurveAtkinParentInputPrices.budget_bound
+#print axioms Cryptopals.CurveAtkinParentInputPrices.complete_cost
+#print axioms Cryptopals.CurveAtkinParentInputPrices.fast_bound
+#print axioms Cryptopals.CurveAtkinParentInputPrices.fast_complete_cost
+#print axioms Cryptopals.CurveAtkinParentInputPrices.selected_fast_bound

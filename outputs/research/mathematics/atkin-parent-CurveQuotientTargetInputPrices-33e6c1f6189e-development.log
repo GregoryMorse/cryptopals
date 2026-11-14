@@ -1,0 +1,28 @@
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:122:15: error: Type mismatch
+  CurveAtkinQuotientInputPrices.power_bound host height degree degree n.size height width n.size
+has type
+  height ≤ height →
+    degree ≤ width →
+      degree ≤ width →
+        n.size ≤ n.size →
+          SEAQuotientPowerWork.budget host height degree degree n.size ≤
+            CurveAtkinQuotientInputPrices.powerPrice height width n.size
+but is expected to have type
+  (SEAQuotientTargetWork.prices host height degree bits rows columns).unary (Unary.power n) ≤
+    (prices height width bitsCap rowCap columnCap).unary (Unary.power n)
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:120:2: error: Alternative `inverse` has not been provided
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:120:2: error: Alternative `guard` has not been provided
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:123:6: error: unexpected token '('; expected command
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:151:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\CurveQuotientTargetInputPrices.lean:165:24: error: Application type mismatch: The argument
+  Finset.single_le_sum (fun x x_1 => Nat.zero_le (?m.46 x)) included
+has type
+  ?m.46 scale ≤ ∑ x ∈ Finset.range (12 + 1), ?m.46 x
+but is expected to have type
+  budget (prices height width bits rows columns) (SEAGenericTargetProgram.code level scale) ≤
+    layoutPrice height width bits rows columns level
+in the application
+  LE.le.trans sameScale (Finset.single_le_sum (fun x x_1 => Nat.zero_le (?m.46 x)) included)
