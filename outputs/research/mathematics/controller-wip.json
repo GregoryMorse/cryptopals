@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T04:22:01.793783+00:00",
+  "recordedAtUtc": "2026-11-14T04:50:06.427959+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.2b",
   "nextExecutionRound": "R9.2b",
@@ -100,10 +100,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
   "sourceCheckpointCommit": "e07673fc1819ace68a0be56ae6fccbe454edc400",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md",
+  "currentProofMap": "docs/CURVE_AUXILIARY_SHARP_WORK.md",
   "checkedModules": [
     "CurveGeneratorLayoutBounds",
     "CurveGeneratorSeedBounds",
@@ -385,7 +385,7 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.2b: consume the uniform complete generator price in actual generated-specialization/regular-attempt/Atkin/classical residue budgets; derive root/kernel/ODE/quotient/Frobenius/sign/retry operand bounds and a sharper actual auxiliary/native-allocation inequality. Preserve raw signed coefficients and exact fallback.",
+  "nextConcreteAction": "Refine all 18 remaining mathematics work cards, then continue R9.2b kernel/quotient/torsion/retry original-input price substitutions.",
   "plannedProofOrder": [
     "R9.2b kernel/root/ODE/quotient/Frobenius/sign/retry and sharper allocation bounds.",
     "R9.3 global state/cache/table/CRT heights.",
@@ -1373,11 +1373,24 @@
   "r92aNativeFinding": {
     "statement": "For the padded L >= 65536, L*(L+verification+2) exceeds 2147483647 for every verification >= 0. It is an arithmetic-price envelope, not a 32-bit allocation proof.",
     "existingExit": "NativeDomain at the actual original generator ell/verification, derived from its original expanded-precision inequality.",
-    "nextScheduledWork": "R9.2b-4: a sharper actual auxiliary bound or exact supported-domain argument for whole-controller allocations; preserve all valid fallback cases.",
+    "nextScheduledWork": "Sharper cutoff and actual selected generator native domain now checked in the 24-endpoint partial R9.2b component. Whole-controller other allocation and cost substitutions remain R9.2b-4.",
     "contingencyC2Activated": false
   },
   "r92aFinalSourceCheckedEndpoints": 136,
   "r92aFinalSourceCheckedModules": 15,
   "r92aPendingFullNameQuery": false,
-  "completeR92a": true
+  "completeR92a": true,
+  "currentR9CheckedPendingCheckpoint": [],
+  "currentR92bComponent": {
+    "completeSharpAuxiliary": true,
+    "completeR92b": false,
+    "endpoints": 24,
+    "modules": 4,
+    "nativeAllocationDomain": "field.size <= 384 and verification <= 512; general sufficient inequality remains explicit."
+  },
+  "currentR9CheckedComponents": [
+    "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
+    "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
+    "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json"
+  ]
 }

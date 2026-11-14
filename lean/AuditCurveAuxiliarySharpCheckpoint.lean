@@ -1,0 +1,29 @@
+import CurveAuxiliarySharpAnalytic
+import CurveAuxiliarySharpProduct
+import CurveAuxiliarySharpSelectors
+import CurveAuxiliarySharpGenerated
+
+#print axioms Cryptopals.CurveAuxiliarySharpAnalytic.log_base
+#print axioms Cryptopals.CurveAuxiliarySharpAnalytic.log_sqrt_bound
+#print axioms Cryptopals.CurveAuxiliarySharpAnalytic.log_succ_bound
+#print axioms Cryptopals.CurveAuxiliarySharpAnalytic.theta_linear
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.threshold
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.below_padded
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.product_wide_at
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.product_wide
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.target_wide
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.search_room
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.allocation_supported
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.allocation_price
+#print axioms Cryptopals.CurveAuxiliarySharpProduct.native_precision
+#print axioms Cryptopals.CurveAuxiliarySharpSelectors.room
+#print axioms Cryptopals.CurveAuxiliarySharpSelectors.odd_complete
+#print axioms Cryptopals.CurveAuxiliarySharpSelectors.classical_complete
+#print axioms Cryptopals.CurveAuxiliarySharpSelectors.typed_complete
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.sea_generated
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.sea_bound
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.classical_inputs
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.classical_chosen
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.classical_steps
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.generator_cost
+#print axioms Cryptopals.CurveAuxiliarySharpGenerated.generator_native

@@ -1,0 +1,41 @@
+{
+  "paths": [
+    "docs/CURVE_AUXILIARY_SHARP_WORK.md",
+    "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
+    "lean/AuditCurveAuxiliarySharpCheckpoint.lean",
+    "lean/CurveAuxiliarySharpAnalytic.lean",
+    "lean/CurveAuxiliarySharpGenerated.lean",
+    "lean/CurveAuxiliarySharpProduct.lean",
+    "lean/CurveAuxiliarySharpSelectors.lean",
+    "outputs/research/mathematics/auxiliary-sharp-seed.json",
+    "outputs/research/mathematics/checkpoint_sharp_auxiliaries.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-AuditCurveAuxiliarySharpCheckpoint-8583015c348e-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurveAuxiliarySharpCheckpoint-8583015c348e-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveAuxiliarySharpGenerated-c20a46fee48e-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveAuxiliarySharpGenerated-c20a46fee48e-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveAuxiliarySharpSelectors-7e2340bba6d5-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveAuxiliarySharpSelectors-7e2340bba6d5-2048-attempt.log",
+    "outputs/research/mathematics/sharp-selectors-3084ec70d1eb-development.json",
+    "outputs/research/mathematics/sharp-selectors-3084ec70d1eb-development.log",
+    "outputs/research/subgroup57/AuditCurveAuxiliarySharpCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveAuxiliarySharpCheckpoint.log",
+    "outputs/research/subgroup57/CurveAuxiliarySharpAnalytic.json",
+    "outputs/research/subgroup57/CurveAuxiliarySharpAnalytic.log",
+    "outputs/research/subgroup57/CurveAuxiliarySharpGenerated.json",
+    "outputs/research/subgroup57/CurveAuxiliarySharpGenerated.log",
+    "outputs/research/subgroup57/CurveAuxiliarySharpProduct.json",
+    "outputs/research/subgroup57/CurveAuxiliarySharpProduct.log",
+    "outputs/research/subgroup57/CurveAuxiliarySharpSelectors.json",
+    "outputs/research/subgroup57/CurveAuxiliarySharpSelectors.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Only the completed sharper-bound component of R9.2b; full round remains open."
+}

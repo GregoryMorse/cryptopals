@@ -1,0 +1,2 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliarySharpSelectors.lean:23:21: error: Tactic `unfold` failed to unfold `SchoofPrimeProductBound.bound` in
+  8 * CurveAuxiliarySharpProduct.bound field ≤ 2147483647
