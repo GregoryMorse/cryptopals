@@ -669,6 +669,10 @@ canonical-input premise. Reuse all passed per-component budgets.
 
 ### R9.1 — auxiliary substitutions
 
+**Checked intermediate component:** [eight cumulative CRT-price endpoints](CURVE_AUXILIARY_SUBSTITUTION_WORK.md),
+including a fresh standard-axiom query at 2048 MiB. The actual generated-list
+and complete-price substitutions below remain open; this is not a round exit.
+
 **Dependency:** Closed R8 and the complete classical/controller prices.
 
 **Deliverable:** Parameter map and checked substitutions for length, largest tested/emitted prime, bit widths, skips and modulus overshoot in both prices, using original field/target settings.

@@ -1,0 +1,161 @@
+{
+  "recordedAtUtc": "2026-11-14T02:37:30.896755+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theorems": 8,
+  "modules": [
+    "CurveAuxiliaryCrtPrice"
+  ],
+  "theoremNames": [
+    "Cryptopals.CurveAuxiliaryCrtPrice.inverse_mono",
+    "Cryptopals.CurveAuxiliaryCrtPrice.arithmetic_mono",
+    "Cryptopals.CurveAuxiliaryCrtPrice.row_mono",
+    "Cryptopals.CurveAuxiliaryCrtPrice.size_sum_le",
+    "Cryptopals.CurveAuxiliaryCrtPrice.moduli_at_cap",
+    "Cryptopals.CurveAuxiliaryCrtPrice.uniform_mono",
+    "Cryptopals.CurveAuxiliaryCrtPrice.uniform_moduli_budget",
+    "Cryptopals.CurveAuxiliaryCrtPrice.bounded_count_budget"
+  ],
+  "sourceCheckpointCommit": "1d33188202ed894dd8aef36e6dfac702923ecdd8",
+  "sourceSha256": {
+    "lean/CurveAuxiliaryCrtPrice.lean": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
+    "lean/AuditCurveAuxiliaryCrtCheckpoint.lean": "ff1e7d320ee0abb8860ffc63d8dcc4bbd19145678bd00d6c9bbd18dfd37896c9"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/EuclidCoefficientInvariant.lean": "c92a46898caa5b449e5c3ed71638927939b06708d2e6126751d60bf2e67aa6c5",
+    "lean/EuclidInverseTrace.lean": "9e18325ec3697c0c5763d74c4c8acc0c523fb9295e479a001d2c165d57fd3b6c",
+    "lean/EuclidInverseWork.lean": "065a66d302426147d7ee58bcef62d455bc16f35fb9156e45183909d490a5bc96",
+    "lean/SchoofTorsionRing.lean": "eeb8e7e9ae2dca64fe8c51480316a29979eaaa771aa2f3ab802c3fd7c14ec005",
+    "lean/SchoofIntBridge.lean": "94b54f63b9a176f3268dc1617cabbb18ca22014f5afa9d25f49b2c843b234e16",
+    "lean/SchoofCrtInverseWork.lean": "938f1a8e14935ee031337fc1cd93b4624ac26871d10fa686a0c4414df82a8984",
+    "lean/SchoofTraceCRT.lean": "5266f5c97dda71f6bbecf1106c04726b920ea35a668e749bca1aca6a54daad21",
+    "lean/SchoofCrtStepWork.lean": "4f05e7c65688dac91c850f2b1236fd5723729d2bd359e2df886b18f19a7e57a8",
+    "lean/CurvePointCount.lean": "ee8393ba4905e8b55c2aaf69561f175e0ddcd26affc994fd4f3ed674cca1fa7e",
+    "lean/QuadraticTwistCount.lean": "756bfc086d27fb461075020c302c385dec21808d402f1f625ac26d5f6b494c3f",
+    "lean/SchoofElementaryBound.lean": "739eb953fb21acf38e53e8586a4dc15398952143b7ba03b446aa4ea36f1deb5b",
+    "lean/SchoofSourceCRT.lean": "aba5879138cd4af8da70cf50da01fdefa3c5d9c2b807b2d020c278d235735115",
+    "lean/SchoofCrtLoopWork.lean": "5295cb5a9651b237af8a98d526f561edb84bc146da679d15fad87d9e3f12e6be"
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json": "f0099afec1dda6c7547ca521261e74ba27e01098f96082ee766c5ee428fcafa0"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "queryRootArtifactSha256": {
+    "lean/.lake/build/lib/lean/CurveAuxiliaryCrtPrice.olean": "b0ea35e674a376f7c93913938bfd8e15fb23a2465917ac69ce11ee652dac5631"
+  },
+  "sourceCompilation": {
+    "CurveAuxiliaryCrtPrice": {
+      "module": "CurveAuxiliaryCrtPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.024,
+      "sourceSha256": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
+      "diagnosticLines": 0
+    }
+  },
+  "exactNameAxiomQuery": {
+    "compiler": {
+      "module": "AuditCurveAuxiliaryCrtCheckpoint",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 21.221,
+      "sourceSha256": "ff1e7d320ee0abb8860ffc63d8dcc4bbd19145678bd00d6c9bbd18dfd37896c9",
+      "diagnosticLines": 8
+    },
+    "exactNameOrderChecked": true,
+    "noOtherDiagnostics": true
+  },
+  "axiomDependencies": {
+    "Cryptopals.CurveAuxiliaryCrtPrice.inverse_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.arithmetic_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.row_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.size_sum_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.moduli_at_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.uniform_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.uniform_moduli_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveAuxiliaryCrtPrice.bounded_count_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentChecks": [
+    {
+      "record": {
+        "module": "CurveAuxiliaryCrtPrice",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 364.687,
+        "sourceSha256": "2660d1bfe74594fa7f030387add25a0d7a11c3524b63bf02f70fc7ad7ad45ced",
+        "diagnosticLines": 31
+      },
+      "recordPath": "outputs/research/mathematics/auxiliary-crt-price-2660d1bfe745-development.json",
+      "recordSha256": "d97a1f53bae883578cb2b650e483edc9a8520d508bd447ed4014111c743606fd",
+      "logPath": "outputs/research/mathematics/auxiliary-crt-price-2660d1bfe745-development.log",
+      "logSha256": "ce4b28eccd75cf4844ac3837b239f7afc2d674c69aac06d07da387c570860d6e"
+    }
+  ],
+  "activeDevelopmentSeconds": null,
+  "scope": "Monotonicity of actual manual inverse/arithmetic row prices, accumulated auxiliary size sum, arbitrary-list CRT cap transport and count/width-only uniform moduli price. No prime/success/distribution premise.",
+  "sourceCostModel": "The existing range-checked CRT moduli budget, including guard, manual inverse, arithmetic, loop administration and terminal fee. Width grows at every actual source step.",
+  "remaining": [
+    "Derive actual generated classical/SEA count/maximum/width/modulus envelopes from original inputs.",
+    "Substitute those producers and the needed administration/resolve/finish/cache monotonicity in both actual complete prices.",
+    "Full R9.1 exit audit and producer map; R9.2\u20135/R10/R11 and delegated parent obligations."
+  ],
+  "componentOfExecutionRound": "R9.1",
+  "completeR91": false,
+  "completeR9": false,
+  "completeGoal": false,
+  "remainingExecutionRounds": 20,
+  "nextExecutionRound": "R9.1",
+  "accumulatedR9SourceCheckedEndpoints": 8,
+  "accumulatedR9SourceCheckedModules": 1,
+  "registeredInCombinedAudit": false,
+  "registeredCombinedEndpoints": 8691
+}

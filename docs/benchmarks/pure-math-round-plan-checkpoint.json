@@ -10,7 +10,7 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T02:18:58.186329+00:00",
+  "recordedAtUtc": "2026-11-14T02:39:54.558947+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R9.1",
   "closedExecutionRound": "R8.5",
@@ -20,11 +20,11 @@
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json",
-  "sourceCheckpointCommit": "8a71be4da8ec1a917ab9c604167df433d574c726",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-auxiliary-crt-source-checkpoint.json",
+  "sourceCheckpointCommit": "1d33188202ed894dd8aef36e6dfac702923ecdd8",
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "623a8363c444ec49ce26968fd8794dc8eda66e9c8f40b4efce61876f270b9c31",
-    "docs/PURE_MATH_NEXT.md": "a8298e5d4c2238674de298fa4671be0338191f6f3677802f6c4c780c83ac1490",
+    "docs/PURE_MATH_ROUNDS.md": "41ae4dac3d790df6818fb18b78ed016b3c2e028550f191b8f57fb58c2dfbe0ef",
+    "docs/PURE_MATH_NEXT.md": "50da93f916171aaa0dde1131c77b0f20c71d937ce089641166c148097db0b831",
     "docs/CURVE_AUXILIARY_PARAMETERS_WORK.md": "0c563c08311d2ef7b4b656854e3a19c1c9752da9b0efe960f7de6687a404bd65",
     "docs/CURVE_ORIGINAL_ENTRIES_WORK.md": "26457e787558bb55481550747fbe86e2a6578acbd3e8d10b2cf15e9b657bd870",
     "docs/CURVE_GENERATED_ENTRY_WORK.md": "c76341d6ee175af302b5d6fc8c2b48a4854564030e9760d1ecbe0251d3da15dc",
@@ -35,10 +35,15 @@
     "docs/REMAINING_GAPS.md": "8ca5df81ede5d2fc5542a4023b3b042c7b17d7a92f8fc7caf3779cb6aa6bd8a2",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "7b2db5a5df916d1fa45f74586a2dccace5a40467817a0a78ed198aa90faad1da",
     "docs/SEA_CONTROLLER_WORK.md": "abcc9a8871e534529a734bafede57676d71ed4155b688b6deb78cc5fc92848fc",
-    "scripts/check_pure_math_round_plan.py": "69eb47e76f9c4d93e2ddf4e5787a0e613fbb5f01089873a20eed10d4608b64c6",
-    "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json": "f0099afec1dda6c7547ca521261e74ba27e01098f96082ee766c5ee428fcafa0"
+    "scripts/check_pure_math_round_plan.py": "88ea4f7c05a5df2a847d15ffdec48584a4a19c22d7fe1e298c7168389ac1bf7e",
+    "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json": "f0099afec1dda6c7547ca521261e74ba27e01098f96082ee766c5ee428fcafa0",
+    "docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md": "10efef9fbf299b0a0f9bac01fc4dd2768433099034589017ba30ff5543117d57",
+    "docs/benchmarks/curve-auxiliary-crt-source-checkpoint.json": "ba9038094ec61b8ab5a90b55ebddf3dc232a922e9910a6a6be57b25dfdc7e496"
   },
   "completeR8": true,
   "completeMathematics": false,
-  "completeGoal": false
+  "completeGoal": false,
+  "currentMilestoneReceipt": "docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json",
+  "partialExecutionRound": "R9.1",
+  "completeR91": false
 }

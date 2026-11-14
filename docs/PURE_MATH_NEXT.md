@@ -36,6 +36,11 @@ Older dated notices below are historical.
 
 ## Exact next work: R9.1
 
+The [first CRT-price component](CURVE_AUXILIARY_SUBSTITUTION_WORK.md) is
+checked in eight endpoints at 2048 MiB, including its fresh axiom query.
+R9.1 remains open: the generated-list producers and both complete-price
+substitutions below are still required. The round count stays 20.
+
 1. Inventory every auxiliary count, length, maximum, width, skip/test and
    product argument in the classical and SEA complete budgets. Use the
    actual generated lists from R8, keeping the final unused classical
@@ -54,5 +59,6 @@ Pure mathematics only. One owned compiler, initially 2048 MiB; retain
 memory failures before justified larger-cap checks. Never edit compiling
 sources or restart a quiet live process. No new remote export or global
 challenge runner. Preserve conditional laws and all six delegated hashes.
-`checkpoint_curve_auxiliary.py verify` checks the current R8 exit.
+`checkpoint_auxiliary_crt.py verify` checks the current R9.1 component;
+`checkpoint_curve_auxiliary.py verify` checks the complete R8 milestone.
 Never rerun older finish/handoff generators after advancing.
