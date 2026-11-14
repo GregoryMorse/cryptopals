@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T21:23:34.372824+00:00",
+  "recordedAtUtc": "2026-11-14T21:36:08.569839+00:00",
   "draftOnly": true,
   "sourceDeclarationsMatchedToFreshComponentPins": true,
   "paperCoverageAccepted": false,
@@ -239,7 +239,41 @@
         }
       ],
       "paperCoverageAccepted": false,
-      "completeChallenge": false
+      "completeChallenge": false,
+      "primaryVersionReview": {
+        "reviewedOn": "2026-11-14",
+        "scalarInitializationRevision": "2002-01-26",
+        "authorAnnouncement": "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/emt19937ar.html",
+        "authorReferenceSource": "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/CODES/mt19937ar.c",
+        "referenceLocations": [
+          "init_genrand, lines 49-62",
+          "genrand_int32, lines 92-125"
+        ],
+        "matchedMathematicalParameters": {
+          "wordBits": 32,
+          "stateWords": 624,
+          "offset": 397,
+          "initializationMultiplier": 1812433253,
+          "initializationShift": 30,
+          "twistConstant": "0x9908b0df",
+          "upperMask": "0x80000000",
+          "lowerMask": "0x7fffffff",
+          "temperingShifts": [
+            11,
+            7,
+            15,
+            18
+          ],
+          "temperingMasks": [
+            "0x9d2c5680",
+            "0xefc60000"
+          ]
+        },
+        "revisionClassification": "Author-published initialization improvement, distinct from the 1998 paper; not a newly established paper erratum.",
+        "requiredDomain": "Scalar 32-bit initialization and integer output. Array seeding, floating output and period/equidistribution proofs are outside this scoped result.",
+        "mathematicalObservationBridgeReceipt": "docs/benchmarks/mt-clone-observation-source-checkpoint.json",
+        "nativeImplementationRevisionAuditAccepted": false
+      }
     },
     {
       "paperId": "P4",
@@ -324,8 +358,8 @@
           "name": "Cryptopals.HMACTiming.ideal_recovery_verified",
           "source": "lean/Solution4_31.lean",
           "sourceSha256": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
-          "exactDeclaration": "theorem ideal_recovery_verified (expected : List Byte)\n    (baseline delay : Nat) (positive : 0 < delay) :\n    let candidate",
-          "declarationSha256": "72f434b2086d92eb8bc093662372aa7aa88e7f1c5028de073675cb09343ec826"
+          "exactDeclaration": "theorem ideal_recovery_verified (expected : List Byte)\n    (baseline delay : Nat) (positive : 0 < delay) :\n    let candidate := recoverIdeal expected baseline delay [] expected\n    candidate = expected \u2227\n      prefixLength expected candidate = expected.length",
+          "declarationSha256": "4ad03cafe26d655066beafa796475113811717eebdcced261e377c14521326b8"
         },
         {
           "name": "Cryptopals.HMACTiming.sha1_tag_ideal_query_cap",
@@ -594,8 +628,8 @@
           "name": "Cryptopals.SRP.concrete_proof_agreement",
           "source": "lean/Solution5_36.lean",
           "sourceSha256": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
-          "exactDeclaration": "theorem concrete_proof_agreement\n    (modulus generator multiplier alice bob : Nat)\n    (salt passwordBytes : List Cryptopals.FixedXor.Byte) (positive : 0 < modulus) :\n    let x",
-          "declarationSha256": "d5bd8a8369f73eafc9c2b4e0ca129358a2eb573d2ce2bf68023d3f30bdd65937"
+          "exactDeclaration": "theorem concrete_proof_agreement\n    (modulus generator multiplier alice bob : Nat)\n    (salt passwordBytes : List Cryptopals.FixedXor.Byte) (positive : 0 < modulus) :\n    let x := passwordExponent salt passwordBytes\n    let verifier := powMod generator x modulus\n    let clientPublic := powMod generator alice modulus\n    let serverValue := serverPublic modulus generator multiplier verifier bob\n    let u := scrambling clientPublic serverValue\n    proofFor (clientSecret modulus generator multiplier serverValue alice u x) salt =\n      proofFor (serverSecret modulus clientPublic verifier u bob) salt",
+          "declarationSha256": "7b35d3caa622027bb4c8140c4fc43939a6741d320748383257a27bdd3be25973"
         },
         {
           "name": "Cryptopals.ZeroKeySRP.concrete_password_free_proof",

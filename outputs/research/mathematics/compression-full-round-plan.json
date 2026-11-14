@@ -1,0 +1,1141 @@
+{
+  "preparedOnly": true,
+  "completeR104a2": false,
+  "modules": [
+    "CompressionMinima",
+    "CompressionRank",
+    "CompressionScore",
+    "CompressionBeam",
+    "CompressionLengthModel",
+    "CompressionFixtureChecks",
+    "CompressionFixtureChunk00",
+    "CompressionFixtureChunk01",
+    "CompressionFixtureChunk02",
+    "CompressionFixtureChunk03",
+    "CompressionFixtureChunk04",
+    "CompressionFixtureChunk05",
+    "CompressionFixtureChunk06",
+    "CompressionFixtureChunk07",
+    "CompressionFixtureChunk08",
+    "CompressionFixtureChunk09",
+    "CompressionFixtureChunk10",
+    "CompressionSeparation",
+    "CompressionPrefixBarrier",
+    "CompressionPrefixTransport",
+    "CompressionTerminalSuffix",
+    "CompressionSuffixGap",
+    "CompressionSuffixLayout",
+    "CompressionHeaderProbe",
+    "CompressionHeaderLiteral15",
+    "CompressionHeaderLiteral16",
+    "CompressionHeaderLiteral17",
+    "CompressionHeaderLiteral18",
+    "CompressionHeaderLiteral19",
+    "CompressionHeaderLiteral20",
+    "CompressionHeaderLiteral21",
+    "CompressionHeaderLiteral22",
+    "CompressionHeaderLiteral23",
+    "CompressionHeaderLiteral24",
+    "CompressionHeaderLiteral25",
+    "CompressionHeaderLiteral26",
+    "CompressionHeaderLiteral27",
+    "CompressionHeaderLiteral28",
+    "CompressionHeaderLiteral29",
+    "CompressionHeaderLiteral30",
+    "CompressionHeaderLiteral31",
+    "CompressionHeaderLiteral32",
+    "CompressionHeaderLiteral33",
+    "CompressionHeaderLiteral34",
+    "CompressionHeaderLiteral35",
+    "CompressionHeaderLiteral36",
+    "CompressionHeaderLiteral37",
+    "CompressionHeaderLiteral38",
+    "CompressionHeaderLiteral39",
+    "CompressionHeaderLiteral40",
+    "CompressionHeaderLiteral41",
+    "CompressionHeaderLiteral42",
+    "CompressionHeaderLiteral43",
+    "CompressionHeaderLiteral44",
+    "CompressionHeaderLiteral45",
+    "CompressionHeaderLiteral46",
+    "CompressionHeaderLiteral47",
+    "CompressionHeaderLiteral48",
+    "CompressionHeaderLiteral49",
+    "CompressionHeaderLiteral50",
+    "CompressionHeaderLiteral51",
+    "CompressionHeaderLiteral52",
+    "CompressionHeaderLiteral53",
+    "CompressionHeaderLiteral54",
+    "CompressionHeaderLiteral55",
+    "CompressionHeaderLiteral56",
+    "CompressionHeaderLiteral57",
+    "CompressionHeaderLiteral58",
+    "CompressionHeaderLiteral59",
+    "CompressionHeaderLiteral60",
+    "CompressionHeaderLiteral61",
+    "CompressionHeaderLiteral62",
+    "CompressionHeaderLiteral63",
+    "CompressionHeaderLiteral64",
+    "CompressionHeaderLiteral65",
+    "CompressionHeaderLiteral66",
+    "CompressionHeaderFormula",
+    "CompressionSuffixReplacement",
+    "CompressionConcreteSuffix",
+    "CompressionSuffixCellProbe",
+    "CompressionSuffixAdmission01",
+    "CompressionPrefixEnd",
+    "CompressionLiteralAlignment",
+    "CompressionConcreteCBC",
+    "CompressionHeaderAdmission",
+    "CompressionRequestProfiles",
+    "CompressionConcreteScores",
+    "CompressionUniqueRecovery",
+    "CompressionConcreteRecovery",
+    "CompressionSuffixAdmission02",
+    "CompressionSuffixAdmission03",
+    "CompressionSuffixAdmission04",
+    "CompressionSuffixAdmission05",
+    "CompressionSuffixAdmission06",
+    "CompressionSuffixAdmission07",
+    "CompressionSuffixAdmission08",
+    "CompressionSuffixAdmission09",
+    "CompressionSuffixAdmission10",
+    "CompressionSuffixAdmission11",
+    "CompressionSuffixAdmission12",
+    "CompressionSuffixAdmission13",
+    "CompressionSuffixAdmission14",
+    "CompressionSuffixAdmission15",
+    "CompressionSuffixAdmission16",
+    "CompressionSuffixAdmission17",
+    "CompressionSuffixAdmission18",
+    "CompressionSuffixAdmission19",
+    "CompressionSuffixAdmission20",
+    "CompressionSuffixAdmission21",
+    "CompressionSuffixAdmission22",
+    "CompressionSuffixAdmission23",
+    "CompressionSuffixAdmission24",
+    "CompressionSuffixAdmission25",
+    "CompressionSuffixAdmission26",
+    "CompressionSuffixAdmission27",
+    "CompressionSuffixAdmission28",
+    "CompressionSuffixAdmission29",
+    "CompressionSuffixAdmission30",
+    "CompressionSuffixAdmission31",
+    "CompressionSuffixAdmission32",
+    "CompressionSuffixAdmission33",
+    "CompressionSuffixAdmission34",
+    "CompressionSuffixAdmission35",
+    "CompressionSuffixAdmission36",
+    "CompressionSuffixAdmission37",
+    "CompressionSuffixAdmission38",
+    "CompressionSuffixAdmission39",
+    "CompressionSuffixAdmission40",
+    "CompressionSuffixAdmission41",
+    "CompressionSuffixAdmission42",
+    "CompressionSuffixAdmission43",
+    "CompressionSuffixAdmission44",
+    "CompressionSuffixAdmissionAll",
+    "CompressionFinalRecovery"
+  ],
+  "theoremNames": [
+    "Cryptopals.CompressionMinima.minimum_none",
+    "Cryptopals.CompressionMinima.minimum_spec",
+    "Cryptopals.CompressionMinima.minimum_of_spec",
+    "Cryptopals.CompressionMinima.minimum_snoc",
+    "Cryptopals.CompressionMinima.take_snoc",
+    "Cryptopals.CompressionMinima.at_score_snoc",
+    "Cryptopals.CompressionMinima.improved_erases_previous",
+    "Cryptopals.CompressionMinima.push_expected",
+    "Cryptopals.CompressionMinima.collect_expected",
+    "Cryptopals.CompressionMinima.collector_matches_reference",
+    "Cryptopals.CompressionMinima.reference_length",
+    "Cryptopals.CompressionMinima.reference_minimum",
+    "Cryptopals.CompressionMinima.middle_mem_take",
+    "Cryptopals.CompressionMinima.minima_middle",
+    "Cryptopals.CompressionMinima.reference_membership_at_first",
+    "Cryptopals.CompressionMinima.reference_empty_iff",
+    "Cryptopals.CompressionMinima.retains_all_if_fits",
+    "Cryptopals.CompressionMinima.every_minimum_retained_if_fits",
+    "Cryptopals.CompressionMinima.ninth_tied_candidate_lost",
+    "Cryptopals.CompressionMinima.first_eight_tied_candidates",
+    "Cryptopals.CompressionScore.insert_perm_cons",
+    "Cryptopals.CompressionScore.insert_perm",
+    "Cryptopals.CompressionScore.insert_sorted",
+    "Cryptopals.CompressionScore.sort_acc",
+    "Cryptopals.CompressionScore.manual_sort_perm",
+    "Cryptopals.CompressionScore.manual_sort_sorted",
+    "Cryptopals.CompressionScore.manual_sort_routes_agree",
+    "Cryptopals.CompressionScore.maximum_step_eq",
+    "Cryptopals.CompressionScore.summary_fields",
+    "Cryptopals.CompressionScore.score_routes_agree",
+    "Cryptopals.CompressionScore.score_width",
+    "Cryptopals.CompressionScore.full_alignment_profile",
+    "Cryptopals.CompressionBeam.extension_membership",
+    "Cryptopals.CompressionBeam.extension_length",
+    "Cryptopals.CompressionBeam.extension_width",
+    "Cryptopals.CompressionBeam.extension_nonempty",
+    "Cryptopals.CompressionBeam.run_from_add",
+    "Cryptopals.CompressionBeam.run_succ",
+    "Cryptopals.CompressionBeam.run_width",
+    "Cryptopals.CompressionBeam.step_bound",
+    "Cryptopals.CompressionBeam.run_bound",
+    "Cryptopals.CompressionBeam.step_nonempty",
+    "Cryptopals.CompressionBeam.run_nonempty",
+    "Cryptopals.CompressionBeam.query_cost_bound",
+    "Cryptopals.CompressionBeam.source_query_cap",
+    "Cryptopals.CompressionBeam.recover_success_iff",
+    "Cryptopals.CompressionBeam.recover_rejects_empty",
+    "Cryptopals.CompressionBeam.recover_rejects_tie",
+    "Cryptopals.CompressionBeam.checked_stage_sound",
+    "Cryptopals.CompressionBeam.singleton_of_member",
+    "Cryptopals.CompressionBeam.checked_trace_sound",
+    "Cryptopals.CompressionBeam.checked_trace_prefixes",
+    "Cryptopals.CompressionBeam.certificate_recovers",
+    "Cryptopals.CompressionLengthModel.candidate_score_routes_agree",
+    "Cryptopals.CompressionLengthModel.profile_count",
+    "Cryptopals.CompressionLengthModel.complete_score_width",
+    "Cryptopals.CompressionLengthModel.actual_cbc_length",
+    "Cryptopals.CompressionLengthModel.actual_stream_length",
+    "Cryptopals.CompressionLengthModel.actual_manual_certificate_recovers",
+    "Cryptopals.CompressionLengthModel.reference_score_certificate_recovers",
+    "Cryptopals.CompressionLengthModel.actual_query_cap",
+    "Cryptopals.CompressionFixtureChecks.checked_row_sound",
+    "Cryptopals.CompressionFixtureChecks.checked_rows_sound",
+    "Cryptopals.CompressionFixtureChunk00.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk01.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk02.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk03.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk04.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk05.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk06.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk07.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk08.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk09.exact_profiles_pass",
+    "Cryptopals.CompressionFixtureChunk10.exact_profiles_pass",
+    "Cryptopals.CompressionSeparation.total_strict_implies_score_strict",
+    "Cryptopals.CompressionSeparation.checked_profile_score_strict",
+    "Cryptopals.CompressionSeparation.filter_unique",
+    "Cryptopals.CompressionSeparation.unique_best_reference",
+    "Cryptopals.CompressionSeparation.unique_best_permutation",
+    "Cryptopals.CompressionSeparation.tied_reordering_changes_cutoff",
+    "Cryptopals.CompressionPrefixBarrier.triple_same",
+    "Cryptopals.CompressionPrefixBarrier.match_cannot_cross",
+    "Cryptopals.CompressionPrefixBarrier.consumed_cannot_cross",
+    "Cryptopals.CompressionPrefixBarrier.prefix_match_transport",
+    "Cryptopals.CompressionPrefixBarrier.match_length_same",
+    "Cryptopals.CompressionPrefixBarrier.lookup_same",
+    "Cryptopals.CompressionPrefixBarrier.candidates_same",
+    "Cryptopals.CompressionPrefixBarrier.best_before_barrier_same",
+    "Cryptopals.CompressionPrefixTransport.lift_tail_count",
+    "Cryptopals.CompressionPrefixTransport.original_token_count",
+    "Cryptopals.CompressionPrefixTransport.original_byte_count",
+    "Cryptopals.CompressionTerminalSuffix.loop_at_end",
+    "Cryptopals.CompressionTerminalSuffix.loop_one_remaining",
+    "Cryptopals.CompressionTerminalSuffix.singleton_source_best",
+    "Cryptopals.CompressionTerminalSuffix.full_match_length",
+    "Cryptopals.CompressionTerminalSuffix.mismatch_last_length",
+    "Cryptopals.CompressionTerminalSuffix.full_tail_token_count",
+    "Cryptopals.CompressionTerminalSuffix.wrong_tail_token_count",
+    "Cryptopals.CompressionSuffixGap.two_byte_gap",
+    "Cryptopals.CompressionSuffixGap.padded_monotone",
+    "Cryptopals.CompressionSuffixGap.padded_two_byte_boundary",
+    "Cryptopals.CompressionSuffixGap.sum_pointwise_le",
+    "Cryptopals.CompressionSuffixGap.sum_pointwise_strict",
+    "Cryptopals.CompressionSuffixGap.raw_sum_gap",
+    "Cryptopals.CompressionSuffixGap.padded_sum_strict",
+    "Cryptopals.CompressionSuffixLayout.exact_layout",
+    "Cryptopals.CompressionHeaderProbe.exact_header_15",
+    "Cryptopals.CompressionHeaderLiteral15.exact_header",
+    "Cryptopals.CompressionHeaderLiteral16.exact_header",
+    "Cryptopals.CompressionHeaderLiteral17.exact_header",
+    "Cryptopals.CompressionHeaderLiteral18.exact_header",
+    "Cryptopals.CompressionHeaderLiteral19.exact_header",
+    "Cryptopals.CompressionHeaderLiteral20.exact_header",
+    "Cryptopals.CompressionHeaderLiteral21.exact_header",
+    "Cryptopals.CompressionHeaderLiteral22.exact_header",
+    "Cryptopals.CompressionHeaderLiteral23.exact_header",
+    "Cryptopals.CompressionHeaderLiteral24.exact_header",
+    "Cryptopals.CompressionHeaderLiteral25.exact_header",
+    "Cryptopals.CompressionHeaderLiteral26.exact_header",
+    "Cryptopals.CompressionHeaderLiteral27.exact_header",
+    "Cryptopals.CompressionHeaderLiteral28.exact_header",
+    "Cryptopals.CompressionHeaderLiteral29.exact_header",
+    "Cryptopals.CompressionHeaderLiteral30.exact_header",
+    "Cryptopals.CompressionHeaderLiteral31.exact_header",
+    "Cryptopals.CompressionHeaderLiteral32.exact_header",
+    "Cryptopals.CompressionHeaderLiteral33.exact_header",
+    "Cryptopals.CompressionHeaderLiteral34.exact_header",
+    "Cryptopals.CompressionHeaderLiteral35.exact_header",
+    "Cryptopals.CompressionHeaderLiteral36.exact_header",
+    "Cryptopals.CompressionHeaderLiteral37.exact_header",
+    "Cryptopals.CompressionHeaderLiteral38.exact_header",
+    "Cryptopals.CompressionHeaderLiteral39.exact_header",
+    "Cryptopals.CompressionHeaderLiteral40.exact_header",
+    "Cryptopals.CompressionHeaderLiteral41.exact_header",
+    "Cryptopals.CompressionHeaderLiteral42.exact_header",
+    "Cryptopals.CompressionHeaderLiteral43.exact_header",
+    "Cryptopals.CompressionHeaderLiteral44.exact_header",
+    "Cryptopals.CompressionHeaderLiteral45.exact_header",
+    "Cryptopals.CompressionHeaderLiteral46.exact_header",
+    "Cryptopals.CompressionHeaderLiteral47.exact_header",
+    "Cryptopals.CompressionHeaderLiteral48.exact_header",
+    "Cryptopals.CompressionHeaderLiteral49.exact_header",
+    "Cryptopals.CompressionHeaderLiteral50.exact_header",
+    "Cryptopals.CompressionHeaderLiteral51.exact_header",
+    "Cryptopals.CompressionHeaderLiteral52.exact_header",
+    "Cryptopals.CompressionHeaderLiteral53.exact_header",
+    "Cryptopals.CompressionHeaderLiteral54.exact_header",
+    "Cryptopals.CompressionHeaderLiteral55.exact_header",
+    "Cryptopals.CompressionHeaderLiteral56.exact_header",
+    "Cryptopals.CompressionHeaderLiteral57.exact_header",
+    "Cryptopals.CompressionHeaderLiteral58.exact_header",
+    "Cryptopals.CompressionHeaderLiteral59.exact_header",
+    "Cryptopals.CompressionHeaderLiteral60.exact_header",
+    "Cryptopals.CompressionHeaderLiteral61.exact_header",
+    "Cryptopals.CompressionHeaderLiteral62.exact_header",
+    "Cryptopals.CompressionHeaderLiteral63.exact_header",
+    "Cryptopals.CompressionHeaderLiteral64.exact_header",
+    "Cryptopals.CompressionHeaderLiteral65.exact_header",
+    "Cryptopals.CompressionHeaderLiteral66.exact_header",
+    "Cryptopals.CompressionHeaderFormula.exact_header",
+    "Cryptopals.CompressionSuffixReplacement.checked_admitted",
+    "Cryptopals.CompressionSuffixReplacement.fresh_triple_transport",
+    "Cryptopals.CompressionSuffixReplacement.barrier_transport",
+    "Cryptopals.CompressionSuffixReplacement.byte_at_append_prefix",
+    "Cryptopals.CompressionSuffixReplacement.byte_at_append_last",
+    "Cryptopals.CompressionSuffixReplacement.replacement_same_before",
+    "Cryptopals.CompressionSuffixReplacement.replacement_two_byte_gap",
+    "Cryptopals.CompressionSuffixReplacement.checked_replacement_two_byte_gap",
+    "Cryptopals.CompressionConcreteSuffix.input_is_replacement",
+    "Cryptopals.CompressionConcreteSuffix.checked_cell_gap",
+    "Cryptopals.CompressionSuffixCellProbe.exact_first_cell",
+    "Cryptopals.CompressionSuffixAdmission01.exact_stage",
+    "Cryptopals.CompressionPrefixEnd.match_length_to_end",
+    "Cryptopals.CompressionPrefixEnd.lookup_before_end",
+    "Cryptopals.CompressionPrefixEnd.best_before_end_same",
+    "Cryptopals.CompressionPrefixEnd.cache_exact_unique",
+    "Cryptopals.CompressionPrefixEnd.factor_loop_count",
+    "Cryptopals.CompressionPrefixEnd.factor_original_count",
+    "Cryptopals.CompressionLiteralAlignment.empty_lookup_no_match",
+    "Cryptopals.CompressionLiteralAlignment.literal_run_tail_count",
+    "Cryptopals.CompressionLiteralAlignment.header_and_literals_length",
+    "Cryptopals.CompressionLiteralAlignment.checked_header_admitted",
+    "Cryptopals.CompressionConcreteCBC.header_is_prefix",
+    "Cryptopals.CompressionConcreteCBC.checked_header_cell_length",
+    "Cryptopals.CompressionConcreteCBC.alignment_four_length",
+    "Cryptopals.CompressionConcreteCBC.alignment_twelve_length",
+    "Cryptopals.CompressionConcreteCBC.header_four_formula",
+    "Cryptopals.CompressionConcreteCBC.header_twelve_formula",
+    "Cryptopals.CompressionConcreteCBC.four_or_twelve_crosses",
+    "Cryptopals.CompressionHeaderAdmission.exact_headers",
+    "Cryptopals.CompressionRequestProfiles.alignment_enumeration",
+    "Cryptopals.CompressionRequestProfiles.candidate_length",
+    "Cryptopals.CompressionRequestProfiles.request_input",
+    "Cryptopals.CompressionRequestProfiles.profile_transport",
+    "Cryptopals.CompressionRequestProfiles.raw_profile_gap",
+    "Cryptopals.CompressionRequestProfiles.padded_profile_strict",
+    "Cryptopals.CompressionRequestProfiles.profile_strict",
+    "Cryptopals.CompressionConcreteScores.correct_candidate",
+    "Cryptopals.CompressionConcreteScores.candidate_injective",
+    "Cryptopals.CompressionConcreteScores.score_transport",
+    "Cryptopals.CompressionConcreteScores.actual_score_strict",
+    "Cryptopals.CompressionUniqueRecovery.target_next",
+    "Cryptopals.CompressionUniqueRecovery.next_letter_present",
+    "Cryptopals.CompressionUniqueRecovery.extension_singleton",
+    "Cryptopals.CompressionUniqueRecovery.singleton_step",
+    "Cryptopals.CompressionUniqueRecovery.every_singleton_prefix",
+    "Cryptopals.CompressionUniqueRecovery.unique_recovers",
+    "Cryptopals.CompressionUniqueRecovery.checked_unique_stage",
+    "Cryptopals.CompressionUniqueRecovery.checked_unique_trace",
+    "Cryptopals.CompressionUniqueRecovery.concrete_certificate_accepted",
+    "Cryptopals.CompressionConcreteRecovery.exact_secret_alphabet",
+    "Cryptopals.CompressionConcreteRecovery.secret_included",
+    "Cryptopals.CompressionConcreteRecovery.exact_unique_next",
+    "Cryptopals.CompressionConcreteRecovery.actual_prefixes",
+    "Cryptopals.CompressionConcreteRecovery.full_certificate_accepted",
+    "Cryptopals.CompressionConcreteRecovery.actual_recovers",
+    "Cryptopals.CompressionConcreteRecovery.reference_score_recovers",
+    "Cryptopals.CompressionSuffixAdmission02.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission03.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission04.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission05.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission06.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission07.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission08.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission09.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission10.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission11.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission12.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission13.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission14.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission15.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission16.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission17.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission18.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission19.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission20.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission21.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission22.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission23.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission24.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission25.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission26.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission27.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission28.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission29.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission30.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission31.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission32.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission33.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission34.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission35.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission36.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission37.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission38.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission39.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission40.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission41.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission42.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission43.exact_stage",
+    "Cryptopals.CompressionSuffixAdmission44.exact_stage",
+    "Cryptopals.CompressionSuffixAdmissionAll.exact_all",
+    "Cryptopals.CompressionFinalRecovery.all_suffixes_admitted",
+    "Cryptopals.CompressionFinalRecovery.every_prefix",
+    "Cryptopals.CompressionFinalRecovery.complete_certificate_accepted",
+    "Cryptopals.CompressionFinalRecovery.both_length_channels_recover",
+    "Cryptopals.CompressionFinalRecovery.reference_scores_recover",
+    "Cryptopals.CompressionFinalRecovery.wrong_or_none_impossible"
+  ],
+  "sourceSha256": {
+    "lean/CompressionMinima.lean": "4f2287e12d9a498bebc756f7c189ddb01c26feff31d1af3615233cd03087c031",
+    "lean/CompressionRank.lean": "b1e6dafd519727ec1b585a2562d925f267a3374a8e31ff54af0148d67ab82f41",
+    "lean/CompressionScore.lean": "afd993de4acd7a6f5a9b08a33162ac795e5d8dcfa810957d7955ab8a399e825a",
+    "lean/CompressionBeam.lean": "58bc832bce7906ae0a9066078a7bb4494ef9cfd45a8927985907a25b8e901982",
+    "lean/CompressionLengthModel.lean": "c305872620ea8b20f224a7cea232f729112f6e32b17c0108be8bb47d1049f5e6",
+    "lean/CompressionFixtureChecks.lean": "97e1a1e3422abe3220dcecb4aa9347f1159832609bf344f39393c8a59b31dede",
+    "lean/CompressionFixtureChunk00.lean": "51abefeb2fb0c63288ae54b8efa91b2407e889b76c3e9bc41eda4a3e9d210eff",
+    "lean/CompressionFixtureChunk01.lean": "683c13aec5275b92a32c46a388847a81e6fe8f79fc230a8ffcb23bb97e0f35a7",
+    "lean/CompressionFixtureChunk02.lean": "771ca0266ba33e6772e8fd4a81b4ed4ab7e4c13582646f2cc3dcfad2f84fc5c4",
+    "lean/CompressionFixtureChunk03.lean": "d7e446da2a483b53f2630a90c334e854d3eb34f21048003773aca09fb87782df",
+    "lean/CompressionFixtureChunk04.lean": "27743279d8c5e04010a3834a04ad78db9e3bf861a42a9c03d2358bcc5effdca5",
+    "lean/CompressionFixtureChunk05.lean": "0e1bea3cca80c7fa35346acf4371e241f866b467194a3e282c75ca10454c73e0",
+    "lean/CompressionFixtureChunk06.lean": "ce174ceb18d10d875844b85edede81f753ca7f8976e22e70547aac1a6da182b2",
+    "lean/CompressionFixtureChunk07.lean": "2308b72bce8e05530023e2793677b1db7aca273ee4997006cb6f27af289933dd",
+    "lean/CompressionFixtureChunk08.lean": "a1ab598ac654df66be455e08dd98071dd875283a3bce6f623002386338ba4f23",
+    "lean/CompressionFixtureChunk09.lean": "aed6375a261a7de5a0481b0b5914d2f257a1bd1e9ef0bf1398123bab2c558cc6",
+    "lean/CompressionFixtureChunk10.lean": "79526f0004c3a5156518fa763e8a4616925f201fa44170930b712770af24f0bc",
+    "lean/CompressionSeparation.lean": "5c1a04a568c750c73a5ed269f4d9c9a3163307982c25b16d8d1679580e9aac5c",
+    "lean/CompressionPrefixBarrier.lean": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+    "lean/CompressionPrefixTransport.lean": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+    "lean/CompressionTerminalSuffix.lean": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+    "lean/CompressionSuffixGap.lean": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+    "lean/CompressionSuffixLayout.lean": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+    "lean/CompressionHeaderProbe.lean": "df5d9099a08a4b053e7864c35625a11952db8a9080d96412d3d57c278453e86f",
+    "lean/CompressionHeaderLiteral15.lean": "2f0bef397e9c59149712048a18ca56716af27037ea0e51fb90354ded975a4287",
+    "lean/CompressionHeaderLiteral16.lean": "272b425a904161e46a1ba4f166028cd6c6b324a1e288d22d373d510c1f657297",
+    "lean/CompressionHeaderLiteral17.lean": "d6ebe14524cad90eb4f7ac05e9d7c39d67fa5c08e104084c65f9ad006d3b6f62",
+    "lean/CompressionHeaderLiteral18.lean": "989a3556338b2edc1a2932df4f7a72746fa6487c823d8a62246d83443525b557",
+    "lean/CompressionHeaderLiteral19.lean": "5cf9d3c32fb6bb36bc4805ee9a15f5217889acb48d52cc8e22d7593680e67b7d",
+    "lean/CompressionHeaderLiteral20.lean": "dea1bf8125bc5c171112787e6275ff69222f1880fa0f9e7c7a0e871035d470f7",
+    "lean/CompressionHeaderLiteral21.lean": "12380909641d55443b1ee6f344f5647ba46047f4cc335a5758685ce5091f9921",
+    "lean/CompressionHeaderLiteral22.lean": "a945a15e4313d5994966b31f156faf4f3f824199653ef15ac37ce9e33ced9796",
+    "lean/CompressionHeaderLiteral23.lean": "ca626b3d2e603a4e6d83867b801e4ebe1499608dedc0bcc9933eb4c2e36c05f6",
+    "lean/CompressionHeaderLiteral24.lean": "6fad2030a97cfa8812b6af68f52125b2806b48d9be8027f2dc671b44cf4349d0",
+    "lean/CompressionHeaderLiteral25.lean": "f48be143fb93ddc601649d496a1e51deabf75aa7e459094eea24506d410b72ad",
+    "lean/CompressionHeaderLiteral26.lean": "8ca770a56aa55e4d3e68e26cd73fdc95089e8c6c7fc1d4250d6869e52cc40369",
+    "lean/CompressionHeaderLiteral27.lean": "c534bc232d0f9d2d7af3779d122fb272c3dfa80a2058be2f7414e30fe9ee4ccd",
+    "lean/CompressionHeaderLiteral28.lean": "e02998e1ffd2f3fd2cdb5651d21888cba0241ed31f065c9f431add884c38e4c5",
+    "lean/CompressionHeaderLiteral29.lean": "53e733c1804a778c7c0268d5090cf45923b6887b1e6b0bcd74819b290d14b5e1",
+    "lean/CompressionHeaderLiteral30.lean": "62d33f0e138f34ad67542ae0455699878a98d22e5ed89b0f7a7e0d3c6bad92cf",
+    "lean/CompressionHeaderLiteral31.lean": "d3627bf6a5c4dc48212d4b61056147f598f26a702eab33bfacf9213ef59b790f",
+    "lean/CompressionHeaderLiteral32.lean": "4b2cba6c0cd78e645252d2506a66c57372071a66244dcb59e92c8fb2dc53ef40",
+    "lean/CompressionHeaderLiteral33.lean": "41b8b27eb31e7cb574b652e0b59f1de359ede8e82fa0f6c3d42d120c4cfde3bf",
+    "lean/CompressionHeaderLiteral34.lean": "a9240261c1e4c5dac561132202e836aec942f64c773c80819be8afa7a5f4a915",
+    "lean/CompressionHeaderLiteral35.lean": "54ebb30f6e30617a5a8e3e04843a00ac825d36c93c212067ae48169e6e916351",
+    "lean/CompressionHeaderLiteral36.lean": "1126dcaabbbef5cc526dde371c218f5aaa7189fae4fb56339d388e21a3e356f4",
+    "lean/CompressionHeaderLiteral37.lean": "a183468368cf7b37e7efef8e1fe0a26ad6f631006daf8c76eaa8d843ab9e09d8",
+    "lean/CompressionHeaderLiteral38.lean": "95522245fd117cc600d92e87538202401d75a6686b8d8547329dbc36e4c4102d",
+    "lean/CompressionHeaderLiteral39.lean": "29b5836fb08b2927b07c1166ccff6bf650289536b7c0de9f0ef2471252a2cd38",
+    "lean/CompressionHeaderLiteral40.lean": "40af4c0e53b333ef635c63e1a34a25823dc64591a8e18dcb2d9d2787493df7ed",
+    "lean/CompressionHeaderLiteral41.lean": "6b8e08188a5fab064d98df19d9fdb3251d77d3f8eab887b64b41afbe111c1638",
+    "lean/CompressionHeaderLiteral42.lean": "a4552ed143f4571a8426264a362cb31fc6b666e862da03145b973bb6f92a9c1e",
+    "lean/CompressionHeaderLiteral43.lean": "6b089d144dfff6e8c9806763e4b3e544443bd35d3014b2d05856392004a9a6dd",
+    "lean/CompressionHeaderLiteral44.lean": "8f4f4547fd3c6333ffbecc1c3448a27ffe9f4fd421f10200c33cc507e0e8f2e0",
+    "lean/CompressionHeaderLiteral45.lean": "f1beaf547df6a9e0fd35b9f9a7c729cc27c8ddbc85371a131e2c938f52b65ce7",
+    "lean/CompressionHeaderLiteral46.lean": "6d99a4c5f92b9e956acbdf214bc32101f7753f539e30e903381c48bc0ed1d252",
+    "lean/CompressionHeaderLiteral47.lean": "1badee5ed81a962b9ac82425b9f4017fe87589bb47ffa7b9eb7e7357eef4caf7",
+    "lean/CompressionHeaderLiteral48.lean": "6dce113ed83dbfe66cd9c473f3516198fbe1be49d9182103735cbece7864a386",
+    "lean/CompressionHeaderLiteral49.lean": "500935e11a3abdce79f0a0df3d6dfe9a04fe02be708c4507f82a69ced75f8502",
+    "lean/CompressionHeaderLiteral50.lean": "f2b8cc869ef084d9d9db5f0cd363d27514bd0a934d196890fc4e593e96a8f83a",
+    "lean/CompressionHeaderLiteral51.lean": "c7f26d305e1a11f0061dba01f7607fd741721961285d7fe94f9f2aea68f50bb8",
+    "lean/CompressionHeaderLiteral52.lean": "cf7d28ac569ba102bd0093d6039a7e1010bea4dd6283fcd73ce78c7ed29ace97",
+    "lean/CompressionHeaderLiteral53.lean": "39d3e43a9b1fa2dea6002edceccef15396a0d5f5c38b140dba6234a3049f8282",
+    "lean/CompressionHeaderLiteral54.lean": "1409cce501cd02e1839020a3685b1b2ed8e144cf6fcdf0e94e0cac689737c2c6",
+    "lean/CompressionHeaderLiteral55.lean": "663f1928d777c0df41947abef8f2705b0d65c9153fd0a451d08c3fca86d03db5",
+    "lean/CompressionHeaderLiteral56.lean": "4e62380ba3fa8b04ea9a3c3207fd4c469cea7874ff9ce4f4ed1e079d1814ea24",
+    "lean/CompressionHeaderLiteral57.lean": "7552ab8a84b414652f63701ec1c6f1b7c38a29e1c2b3df74783504036ae00005",
+    "lean/CompressionHeaderLiteral58.lean": "185045639ea9f13368e9f31f326024c3db236715f0dd91e403eebcfd9374e782",
+    "lean/CompressionHeaderLiteral59.lean": "210d9ab298111679bbd40d0c324cc723abf0e70ef6f9fce8ce3cab1df8270627",
+    "lean/CompressionHeaderLiteral60.lean": "3ef9fefe5be8fead2088683734539ef8adcdbbc3aa5ab5e320151e43f78d9dac",
+    "lean/CompressionHeaderLiteral61.lean": "847f0fa31a24525f1ea139d42a1123066f23000001e9087f9c3beccca50072bb",
+    "lean/CompressionHeaderLiteral62.lean": "840dac83c37216f0cc3564300de3f0b825c02f0cfb393f54de4dbc6f16a1739b",
+    "lean/CompressionHeaderLiteral63.lean": "1b7d03f0dcc93e0f5621051506bc11f072fa54123a67ee81219f2b81ea2fd240",
+    "lean/CompressionHeaderLiteral64.lean": "aaa188fed3e077a9461c53ab640a9128553ca631678610e7f9bf070878eb9ab9",
+    "lean/CompressionHeaderLiteral65.lean": "19719eb93175203fe67c3723d54a3e585e2f13a665a0ad614ba3f2cc84252f7c",
+    "lean/CompressionHeaderLiteral66.lean": "8d02072542b778079ec2d5a302dab8a8f2d5e942a5776cae339996e9f9b8e271",
+    "lean/CompressionHeaderFormula.lean": "05d10158e524ca92cca0eef3b20a77bea6003519228f279109d494548d861c87",
+    "lean/CompressionSuffixReplacement.lean": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+    "lean/CompressionConcreteSuffix.lean": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923",
+    "lean/CompressionSuffixCellProbe.lean": "1a6e41de4a16699d4972bca4a0f8f1772a2d48135d4d500b3b9ac3fb0b00b3f9",
+    "lean/CompressionSuffixAdmission01.lean": "b3257ca699867b93fdfe283b8620f1fa30ad358853441d8fb31460692007f25c",
+    "lean/CompressionPrefixEnd.lean": "8870510c583de33ff810f8be50ecb9554ba2af3b716ca3ce021b2dae97580746",
+    "lean/CompressionLiteralAlignment.lean": "b9f6a34242f3a3a86f1e6434ce90f26e2b2c5b4779fb43c92adce13762c3bd3e",
+    "lean/CompressionConcreteCBC.lean": "9f5e3d649581450764c4114c109eb2c8a78764bc64be833ef953e0c43f0ae1f1",
+    "lean/CompressionHeaderAdmission.lean": "3c2823ce24acdfc9a1a33363c16eecfb63fba4a65e0755f2978b9edb68fe0111",
+    "lean/CompressionRequestProfiles.lean": "dfa1dfb8c7ce0986c7f2f5637e23a4f14971e6c838f04b6e68ea7c53d3d88973",
+    "lean/CompressionConcreteScores.lean": "b2ece7387acd3d6298de7b5e0ac65075a0e7cd3808fba0cd5e76cca66a7cebe4",
+    "lean/CompressionUniqueRecovery.lean": "5b0ae17ca4fe722e964f719ee37a430a27371f6261176f71d50285b669cecb39",
+    "lean/CompressionConcreteRecovery.lean": "1405f8679bf0d76ec5fc7a3112deb6a5f4e235c506f29473495e522426593d1e",
+    "lean/CompressionSuffixAdmission02.lean": "855e54571995d0e9fb32b1eee781c8d428ae4191dad552117429aeba0893135a",
+    "lean/CompressionSuffixAdmission03.lean": "e9f24a26b52c2007cb55e24644503db2f1cf32c4a802b1276c9850b8d7f41e99",
+    "lean/CompressionSuffixAdmission04.lean": "40dc17922498021a1d0402e2cb01ee758c88cfc175f90c348fd5869e6c5861a3",
+    "lean/CompressionSuffixAdmission05.lean": "bdbfbd6f45d751c0f4ea28e9d7549f3113ec8cd8c47307b38d07e5785d8aca90",
+    "lean/CompressionSuffixAdmission06.lean": "e66c9b36b618e3b0bf9f79b658b28366fc5f7d9e9253543f7fcdacb1971a9032",
+    "lean/CompressionSuffixAdmission07.lean": "0be006ab3872ac55bbc3f5dd74c0cc29e8349ce2b169735b67b4323aa895ff58",
+    "lean/CompressionSuffixAdmission08.lean": "24ce4e3095f8f28321137b6c84133a0b89cc6cce0412077dbf655fffd8cc42e0",
+    "lean/CompressionSuffixAdmission09.lean": "4a9fb26470bb16416046bd365eb8a6c94e52771812b1b0f23f840ed6ec69b8f0",
+    "lean/CompressionSuffixAdmission10.lean": "7de644334ee253f6748ff0e97f406f66bdca35c1050e6adf9173c3a4c32fe12e",
+    "lean/CompressionSuffixAdmission11.lean": "4ad1515f41f01c93abef6daa32ae6afb27bce3228b81b8234923c186059a7ad7",
+    "lean/CompressionSuffixAdmission12.lean": "6096cee19adb8d5d778a78f44eb7b7bd32145d6f5962133de1e04c82d93428ca",
+    "lean/CompressionSuffixAdmission13.lean": "18c2b5fd19acd8b2f19898d8f434e009bcb8dc61f318d42f20c5d912204d9667",
+    "lean/CompressionSuffixAdmission14.lean": "5ab16df769338f516dddb4b77b9909df4a9f012d8f616b7d5b70c84fb8d8a5a5",
+    "lean/CompressionSuffixAdmission15.lean": "c1eaaf4c045c00c284ee862328bed1aa797323b97e914b24d9514f4c79a8fcd8",
+    "lean/CompressionSuffixAdmission16.lean": "8c0afab73135403cd8bced12aec7f047531b3f007b5256c9494ed658a3cd6c2c",
+    "lean/CompressionSuffixAdmission17.lean": "2d60403e60de86b2b4bd9c3c537efe70a4dc835776f97f2407565fabbdca26e4",
+    "lean/CompressionSuffixAdmission18.lean": "404d332bd6078fac08aa33ce4475d9f3d96efec8ccd4d0ec8034b5667e17e267",
+    "lean/CompressionSuffixAdmission19.lean": "d601ac59e62594e2fe8c1391d35d49eaf5d8327d78cd30e208328e5913d7263b",
+    "lean/CompressionSuffixAdmission20.lean": "6bd3d997e13a1a48ed8f3881e4321b9acbb64895f92fa758af2a251858ed1607",
+    "lean/CompressionSuffixAdmission21.lean": "34e6d243fb2539dcf38072b968cd95ebc25d0a538ffa19eb9ed6de94313de371",
+    "lean/CompressionSuffixAdmission22.lean": "c6c5cd8e68590a5b434b425f73833b24a344f416b933b84193a12af86e8e158c",
+    "lean/CompressionSuffixAdmission23.lean": "bb5f6a223179ae10d5f73efe5c13c99af379580a4e109dc28040f9d4cd38a0b6",
+    "lean/CompressionSuffixAdmission24.lean": "99affc89c0dedc4c2127fc14d1ad1e8f193e6be5ebee8ce683103ad963e0272d",
+    "lean/CompressionSuffixAdmission25.lean": "37119573ee332cd3f899e28f2540837e4fa989efab34b698741fdce8b2d91c12",
+    "lean/CompressionSuffixAdmission26.lean": "dc3dff8bfd14fa2775ac28b4f30d491bf877e7a9f2b58de9a3b19d90551e0179",
+    "lean/CompressionSuffixAdmission27.lean": "f13c81489d99758e8dbfcf87df729a589ba195df102778f6ed27a4543246266a",
+    "lean/CompressionSuffixAdmission28.lean": "3da70091abfee8ebadbf69b1eaf87fa41e92fc7a0b0f6491c563374cbb1d17d9",
+    "lean/CompressionSuffixAdmission29.lean": "49360daf4ba226ec78f65f59ca38ae7f8695c923cf483e562b8068e35865d913",
+    "lean/CompressionSuffixAdmission30.lean": "1937063b3dac1adcf09761bd1506c40555fa8c285ba272514ee2b21bcd16a531",
+    "lean/CompressionSuffixAdmission31.lean": "8fa724d7c12766955c581f83bafca3ef85d76647c8b40088c974d9151d4eca40",
+    "lean/CompressionSuffixAdmission32.lean": "fe655c1f399b447bfae1eadce9010c7c155bad45a6578272693290dceff56c65",
+    "lean/CompressionSuffixAdmission33.lean": "8e5eb130d10e7465c48fdb2893bc64b1db5855bcc2a13b7433d4a0bcc1db9dbb",
+    "lean/CompressionSuffixAdmission34.lean": "b177a944bd878f90dbd4bfa7e03d21ad71934dfb79a2c95f6d4fb1d2eb927286",
+    "lean/CompressionSuffixAdmission35.lean": "de4609448cdc9e7ff9764a0d9ae8d2323edc6ced3d9c59f4ef3bdf856fa6a4da",
+    "lean/CompressionSuffixAdmission36.lean": "a03d7d96283e690a713f6df9c8a2fc56f72c7854b433f164b0a257aa5960fb02",
+    "lean/CompressionSuffixAdmission37.lean": "3baae426ff652775b15f75d076af1dd86548b0661aecfa5d80d0e66a91632996",
+    "lean/CompressionSuffixAdmission38.lean": "3726405701e4cb690459329430c9275797ed8ec08a0ae5e7a378aee0ee749247",
+    "lean/CompressionSuffixAdmission39.lean": "0227b14e1b72636b4f94dfa9d43c145be75137b32b6989be39eb0728759fa8ce",
+    "lean/CompressionSuffixAdmission40.lean": "61f96e42a8c1a6d72f3ab607fae86975a4dea4abeeb87534d24e3fb47438c4b9",
+    "lean/CompressionSuffixAdmission41.lean": "81be56579a6249ed4a2c808d01bf645ca6365623ab3d5a7e886965ae60dc648e",
+    "lean/CompressionSuffixAdmission42.lean": "5234921241a3c3be8914082967f7659b0aadf662b82ad019ca45e9d0af91668a",
+    "lean/CompressionSuffixAdmission43.lean": "a8a9a723fcc8c9c7f7de99c4972cac902010d88559055e96a4e1bda31d749042",
+    "lean/CompressionSuffixAdmission44.lean": "e971b28a0505b4e867ed690b92c2019e0ee4efc6e5734d468f9581c6e6af4456",
+    "lean/CompressionSuffixAdmissionAll.lean": "d2b6f91b2b8a4c1532f1300bd04676abeb9ae4b8dc69617ee8349a9def86ba50",
+    "lean/CompressionFinalRecovery.lean": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276",
+    "lean/AuditCompressionFullRound.lean": "27907cef86d6c51b6c128422fba420b69268f985644d3f159ed4180056804f6b"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/LZSSCache.lean": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+    "lean/LZSSMatch.lean": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+    "lean/LZSSSelection.lean": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+    "lean/Solution7_51.lean": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/LZSSLength.lean": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+    "lean/LZSSProgram.lean": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+    "lean/LZSSDecoder.lean": "b8e2cf14a3a562106fb9a55a3d9e0073f5a0bfa9de65e399bf9cda9dad21155c",
+    "lean/LZSSWire.lean": "1b342fb86bbc4f27cb39011448417e33c8a10b4b3b6f86781a9fbb9f51e57cd4",
+    "lean/LZSSInterfaces.lean": "fa07f09faf5327898e688cc79b4ce6dbf77b30b34006c2593d0ba58ad24d8ca1"
+  },
+  "projectImportGraph": {
+    "CompressionMinima": [],
+    "CompressionRank": [
+      "CompressionMinima"
+    ],
+    "CompressionScore": [
+      "CompressionMinima"
+    ],
+    "CompressionBeam": [
+      "CompressionRank"
+    ],
+    "LZSSCache": [],
+    "LZSSMatch": [
+      "LZSSCache"
+    ],
+    "LZSSSelection": [
+      "LZSSMatch"
+    ],
+    "Solution7_51": [],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "Solution2_10": [
+      "Solution1_7"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution2_9": [
+      "Solution1_3"
+    ],
+    "LZSSLength": [
+      "Solution7_51",
+      "Solution2_10",
+      "Solution2_9"
+    ],
+    "LZSSProgram": [
+      "LZSSSelection",
+      "LZSSLength"
+    ],
+    "LZSSDecoder": [
+      "LZSSProgram"
+    ],
+    "LZSSWire": [
+      "LZSSDecoder"
+    ],
+    "CompressionLengthModel": [
+      "CompressionBeam",
+      "CompressionScore",
+      "LZSSWire"
+    ],
+    "CompressionFixtureChecks": [],
+    "CompressionFixtureChunk00": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk01": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk02": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk03": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk04": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk05": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk06": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk07": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk08": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk09": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionFixtureChunk10": [
+      "CompressionFixtureChecks"
+    ],
+    "CompressionSeparation": [
+      "CompressionLengthModel",
+      "CompressionFixtureChecks"
+    ],
+    "CompressionPrefixBarrier": [
+      "LZSSProgram"
+    ],
+    "CompressionPrefixTransport": [
+      "CompressionPrefixBarrier"
+    ],
+    "CompressionTerminalSuffix": [
+      "CompressionPrefixTransport"
+    ],
+    "CompressionSuffixGap": [
+      "CompressionTerminalSuffix"
+    ],
+    "CompressionSuffixLayout": [
+      "LZSSProgram"
+    ],
+    "CompressionHeaderProbe": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral15": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral16": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral17": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral18": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral19": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral20": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral21": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral22": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral23": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral24": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral25": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral26": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral27": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral28": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral29": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral30": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral31": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral32": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral33": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral34": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral35": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral36": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral37": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral38": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral39": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral40": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral41": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral42": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral43": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral44": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral45": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral46": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral47": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral48": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral49": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral50": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral51": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral52": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral53": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral54": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral55": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral56": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral57": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral58": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral59": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral60": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral61": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral62": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral63": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral64": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral65": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderLiteral66": [
+      "CompressionSuffixLayout"
+    ],
+    "CompressionHeaderFormula": [
+      "CompressionHeaderLiteral15",
+      "CompressionHeaderLiteral16",
+      "CompressionHeaderLiteral17",
+      "CompressionHeaderLiteral18",
+      "CompressionHeaderLiteral19",
+      "CompressionHeaderLiteral20",
+      "CompressionHeaderLiteral21",
+      "CompressionHeaderLiteral22",
+      "CompressionHeaderLiteral23",
+      "CompressionHeaderLiteral24",
+      "CompressionHeaderLiteral25",
+      "CompressionHeaderLiteral26",
+      "CompressionHeaderLiteral27",
+      "CompressionHeaderLiteral28",
+      "CompressionHeaderLiteral29",
+      "CompressionHeaderLiteral30",
+      "CompressionHeaderLiteral31",
+      "CompressionHeaderLiteral32",
+      "CompressionHeaderLiteral33",
+      "CompressionHeaderLiteral34",
+      "CompressionHeaderLiteral35",
+      "CompressionHeaderLiteral36",
+      "CompressionHeaderLiteral37",
+      "CompressionHeaderLiteral38",
+      "CompressionHeaderLiteral39",
+      "CompressionHeaderLiteral40",
+      "CompressionHeaderLiteral41",
+      "CompressionHeaderLiteral42",
+      "CompressionHeaderLiteral43",
+      "CompressionHeaderLiteral44",
+      "CompressionHeaderLiteral45",
+      "CompressionHeaderLiteral46",
+      "CompressionHeaderLiteral47",
+      "CompressionHeaderLiteral48",
+      "CompressionHeaderLiteral49",
+      "CompressionHeaderLiteral50",
+      "CompressionHeaderLiteral51",
+      "CompressionHeaderLiteral52",
+      "CompressionHeaderLiteral53",
+      "CompressionHeaderLiteral54",
+      "CompressionHeaderLiteral55",
+      "CompressionHeaderLiteral56",
+      "CompressionHeaderLiteral57",
+      "CompressionHeaderLiteral58",
+      "CompressionHeaderLiteral59",
+      "CompressionHeaderLiteral60",
+      "CompressionHeaderLiteral61",
+      "CompressionHeaderLiteral62",
+      "CompressionHeaderLiteral63",
+      "CompressionHeaderLiteral64",
+      "CompressionHeaderLiteral65",
+      "CompressionHeaderLiteral66"
+    ],
+    "CompressionSuffixReplacement": [
+      "CompressionSuffixGap"
+    ],
+    "CompressionConcreteSuffix": [
+      "CompressionSuffixReplacement",
+      "CompressionSuffixLayout"
+    ],
+    "CompressionSuffixCellProbe": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission01": [
+      "CompressionConcreteSuffix"
+    ],
+    "LZSSInterfaces": [
+      "LZSSWire"
+    ],
+    "CompressionPrefixEnd": [
+      "CompressionPrefixBarrier",
+      "CompressionTerminalSuffix",
+      "LZSSInterfaces"
+    ],
+    "CompressionLiteralAlignment": [
+      "CompressionPrefixEnd",
+      "CompressionSuffixReplacement"
+    ],
+    "CompressionConcreteCBC": [
+      "CompressionConcreteSuffix",
+      "CompressionLiteralAlignment",
+      "CompressionHeaderFormula"
+    ],
+    "CompressionHeaderAdmission": [
+      "CompressionConcreteCBC"
+    ],
+    "CompressionRequestProfiles": [
+      "CompressionConcreteCBC",
+      "CompressionHeaderAdmission"
+    ],
+    "CompressionConcreteScores": [
+      "CompressionRequestProfiles",
+      "CompressionSeparation"
+    ],
+    "CompressionUniqueRecovery": [
+      "CompressionSeparation"
+    ],
+    "CompressionConcreteRecovery": [
+      "CompressionConcreteScores",
+      "CompressionUniqueRecovery"
+    ],
+    "CompressionSuffixAdmission02": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission03": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission04": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission05": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission06": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission07": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission08": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission09": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission10": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission11": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission12": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission13": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission14": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission15": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission16": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission17": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission18": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission19": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission20": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission21": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission22": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission23": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission24": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission25": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission26": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission27": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission28": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission29": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission30": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission31": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission32": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission33": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission34": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission35": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission36": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission37": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission38": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission39": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission40": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission41": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission42": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission43": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmission44": [
+      "CompressionConcreteSuffix"
+    ],
+    "CompressionSuffixAdmissionAll": [
+      "CompressionSuffixAdmission01",
+      "CompressionSuffixAdmission02",
+      "CompressionSuffixAdmission03",
+      "CompressionSuffixAdmission04",
+      "CompressionSuffixAdmission05",
+      "CompressionSuffixAdmission06",
+      "CompressionSuffixAdmission07",
+      "CompressionSuffixAdmission08",
+      "CompressionSuffixAdmission09",
+      "CompressionSuffixAdmission10",
+      "CompressionSuffixAdmission11",
+      "CompressionSuffixAdmission12",
+      "CompressionSuffixAdmission13",
+      "CompressionSuffixAdmission14",
+      "CompressionSuffixAdmission15",
+      "CompressionSuffixAdmission16",
+      "CompressionSuffixAdmission17",
+      "CompressionSuffixAdmission18",
+      "CompressionSuffixAdmission19",
+      "CompressionSuffixAdmission20",
+      "CompressionSuffixAdmission21",
+      "CompressionSuffixAdmission22",
+      "CompressionSuffixAdmission23",
+      "CompressionSuffixAdmission24",
+      "CompressionSuffixAdmission25",
+      "CompressionSuffixAdmission26",
+      "CompressionSuffixAdmission27",
+      "CompressionSuffixAdmission28",
+      "CompressionSuffixAdmission29",
+      "CompressionSuffixAdmission30",
+      "CompressionSuffixAdmission31",
+      "CompressionSuffixAdmission32",
+      "CompressionSuffixAdmission33",
+      "CompressionSuffixAdmission34",
+      "CompressionSuffixAdmission35",
+      "CompressionSuffixAdmission36",
+      "CompressionSuffixAdmission37",
+      "CompressionSuffixAdmission38",
+      "CompressionSuffixAdmission39",
+      "CompressionSuffixAdmission40",
+      "CompressionSuffixAdmission41",
+      "CompressionSuffixAdmission42",
+      "CompressionSuffixAdmission43",
+      "CompressionSuffixAdmission44"
+    ],
+    "CompressionFinalRecovery": [
+      "CompressionSuffixAdmissionAll",
+      "CompressionConcreteRecovery"
+    ]
+  },
+  "priorReceiptSha256": {
+    "docs/benchmarks/compression-beam-component-source-checkpoint.json": "892a1f1079d440b170f6922a151a4ba88d3ff548a9be1f322622ec532e698382",
+    "docs/benchmarks/compression-suffix-source-checkpoint.json": "f2d5352b425a891eaf00d6d6590243178dd301e76f5d60a49a7c5bd17e35320e",
+    "docs/benchmarks/compression-recovery-component-source-checkpoint.json": "9ba2a4b26284ccd9b10a79e6489fbdb1ffb31f751d70d196768c291bc5d296cb"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  }
+}

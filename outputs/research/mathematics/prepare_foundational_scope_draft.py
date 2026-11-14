@@ -87,6 +87,22 @@ ROWS = [
 ]
 papers = PAPERS.read_text(encoding='utf8')
 rows, pins, all_names = [], {}, []
+
+
+def declaration(source, endpoint):
+    start, = re.finditer(r'^theorem ' + re.escape(endpoint) + r'\b', source, re.M)
+    body = source[start.start():]
+    for assignment in re.finditer(r':=', body):
+        line_start = body.rfind('\n', 0, assignment.start()) + 1
+        line_prefix = body[line_start:assignment.start()]
+        if re.match(r'\s*let\b', line_prefix):
+            continue
+        statement = body[:assignment.start()].rstrip()
+        assert not re.search(r'\blet\s+\w+\s*$', statement), endpoint
+        return statement
+    raise AssertionError(('No outer proof assignment', endpoint))
+
+
 for paper_id, claim, domain, modules in ROWS:
     scope, = re.findall(r'^### ' + paper_id + r' [^\n]*\n.*?(?=^### |^## |\Z)', papers, re.M | re.S)
     anchors = []
@@ -98,7 +114,7 @@ for paper_id, claim, domain, modules in ROWS:
         pins[path] = actual
         namespace, = re.findall(r'^namespace (\S+)', source, re.M)
         for endpoint in endpoints:
-            statement, = re.findall(r'^theorem ' + re.escape(endpoint) + r'\b.*?(?=\s:=)', source, re.M | re.S)
+            statement = declaration(source, endpoint)
             name = namespace + '.' + endpoint
             all_names.append(name)
             anchors.append(dict(name=name, source=path, sourceSha256=actual,
@@ -106,6 +122,20 @@ for paper_id, claim, domain, modules in ROWS:
     rows.append(dict(paperId=paper_id, resultToAudit=claim, domainAndBoundary=domain,
         scopeTextSha256=sha256(scope.encode('utf8')).hexdigest(), primaryUrls=re.findall(r'https?://[^\s)]+',scope),
         candidateEndpoints=anchors, paperCoverageAccepted=False, completeChallenge=False))
+    if paper_id == 'P3':
+        rows[-1]['primaryVersionReview'] = dict(
+            reviewedOn='2026-11-14', scalarInitializationRevision='2002-01-26',
+            authorAnnouncement='https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/emt19937ar.html',
+            authorReferenceSource='https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/MT2002/CODES/mt19937ar.c',
+            referenceLocations=['init_genrand, lines 49-62', 'genrand_int32, lines 92-125'],
+            matchedMathematicalParameters=dict(wordBits=32, stateWords=624, offset=397,
+                initializationMultiplier=1812433253, initializationShift=30,
+                twistConstant='0x9908b0df', upperMask='0x80000000', lowerMask='0x7fffffff',
+                temperingShifts=[11,7,15,18], temperingMasks=['0x9d2c5680','0xefc60000']),
+            revisionClassification='Author-published initialization improvement, distinct from the 1998 paper; not a newly established paper erratum.',
+            requiredDomain='Scalar 32-bit initialization and integer output. Array seeding, floating output and period/equidistribution proofs are outside this scoped result.',
+            mathematicalObservationBridgeReceipt='docs/benchmarks/mt-clone-observation-source-checkpoint.json',
+            nativeImplementationRevisionAuditAccepted=False)
 assert len(rows) == 14 and len(all_names) == len(set(all_names))
 target = WORK / 'paper-scope-p1-p15-result-draft.json'
 target.write_text(json.dumps(dict(recordedAtUtc=datetime.now(UTC).isoformat(), draftOnly=True,
