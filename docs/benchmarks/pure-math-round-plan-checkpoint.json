@@ -189,7 +189,7 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T09:24:01.121534+00:00",
+  "recordedAtUtc": "2026-11-14T09:25:38.556377+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R9.4",
   "statePlanningProjection": {
@@ -282,10 +282,10 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "d6612cfdb554d02caba35f44653373707dc81ecd8d056907411e3552761b8697",
     "outputs/research/mathematics/snapshot_round_plan.py": "f679213e6285074fe5d8bc6cc9cce25a2870f6683b000c7d8a9e94c1aca1b237",
-    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json": "b1833d50c1c51ac5b182d6747bda033a3e92dff33742ab57d42c9322cea285b3",
+    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json": "20d890080ff5d3db2e7c24c01046aefe392d9449a7e6c95c395060da11dc478e",
     "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md": "fd3526cc78e0a438feae52c68fbdd3c83ac7ed40a90efe214c9c3165e682d98c"
   },
-  "sourceCheckpointCommit": "d320863efba6539c7a5c954a39a5099508013553",
+  "sourceCheckpointCommit": "e664df8aa634b277da39d73374ecc5722e07d314",
   "milestoneRemainingExecutionRounds": {
     "R9": 2,
     "R10": 9,

@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T09:18:45.270051+00:00",
+  "recordedAtUtc": "2026-11-14T09:25:37.387266+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -53,7 +53,7 @@
     "Cryptopals.CurveGlobalTransientInputBounds.accepted_signed_lists",
     "Cryptopals.CurveGlobalTransientInputBounds.singleton_matching_cost"
   ],
-  "sourceCheckpointCommit": "d320863efba6539c7a5c954a39a5099508013553",
+  "sourceCheckpointCommit": "e664df8aa634b277da39d73374ecc5722e07d314",
   "sourceSha256": {
     "lean/CurveGlobalStateInputBounds.lean": "1e6a56d76698e93ead3cef6909f48235f3daf75189514f41e0d88b9a04654234",
     "lean/CurveGlobalLeafInputPrices.lean": "1e581f06566434b465428aef9593b095cb748b236c0538a2ebea08cd58b22cc5",

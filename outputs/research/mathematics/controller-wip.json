@@ -99,7 +99,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
-  "sourceCheckpointCommit": "d259fdc020fafbf6ba485c93a35794e27a34a579",
+  "sourceCheckpointCommit": "e664df8aa634b277da39d73374ecc5722e07d314",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md",
   "checkedModules": [
