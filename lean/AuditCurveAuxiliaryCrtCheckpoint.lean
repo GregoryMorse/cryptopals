@@ -1,0 +1,10 @@
+import CurveAuxiliaryCrtPrice
+
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.inverse_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.arithmetic_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.row_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.size_sum_le
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.moduli_at_cap
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.uniform_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.uniform_moduli_budget
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.bounded_count_budget
