@@ -1,0 +1,126 @@
+{
+  "scope": "R10.3 comparison of the complete implemented arithmetic model with scoped primary-paper performance claims; no additional distribution theorem is assumed by the deterministic bound.",
+  "papers": {
+    "S95": {
+      "title": "Schoof, Counting Points on Elliptic Curves over Finite Fields, JTNB 7 (1995), 219-254",
+      "url": "https://www.mat.uniroma2.it/~schoof/ctg.pdf",
+      "verifiedSections": [
+        "5, printed 235",
+        "6, printed 235-242",
+        "7, printed 243",
+        "8, printed 249-253"
+      ]
+    },
+    "E97": {
+      "title": "Elkies, Elliptic and modular curves over finite fields and related computational issues, March 1997 manuscript",
+      "url": "https://people.math.harvard.edu/~elkies/modular.pdf",
+      "verifiedSections": [
+        "1, printed 3 and 6-7",
+        "3, printed 17-18"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "S95-classical",
+      "source": "S95 section 5, printed 235",
+      "claim": "O((log p)^8) complete classical torsion calculation",
+      "arithmeticModel": "Quadratic multiplication; ring operands of size ell^2 log p",
+      "additionalPremises": [
+        "Complete auxiliary product with ell=O(log p)",
+        "The paper's distinct per-step accounting"
+      ],
+      "implementedStatus": "Auxiliary sufficiency is checked. R10.2 certifies a conservative complete degree-14 price, not this tight exponent.",
+      "bothObservationPolicies": "Not an SEA-policy claim; the deterministic fallback's complete costs are paid in both policies."
+    },
+    {
+      "id": "S95-eigenvalue",
+      "source": "S95 section 7, printed 243",
+      "claim": "O(ell^2 log^3 p + ell^3 log^2 p) for the stated eigenvalue calculation",
+      "arithmeticModel": "Ordinary arithmetic modulo a degree-(ell-1)/2 kernel polynomial",
+      "additionalPremises": [
+        "A valid Frobenius-stable kernel is already available",
+        "Ordinary nonspecial-j regime and required invertible denominators",
+        "ell=O(log p) before simplifying to O(log^5 p)"
+      ],
+      "implementedStatus": "Local correctness/guards have checked component receipts; this tighter local cost is not an exported source-price theorem.",
+      "bothObservationPolicies": "Neither policy assumes this kernel exists; rejected/exceptional attempts and exact fallback remain priced."
+    },
+    {
+      "id": "E97-expected-fast",
+      "source": "E97 section 1, printed 6-7",
+      "claim": "Expected log^(4+o(1)) q trace computation",
+      "arithmeticModel": "Fast arithmetic; modular equations available.",
+      "additionalPremises": [
+        "Useful small-prime supply",
+        "Efficient root/kernel construction"
+      ],
+      "implementedStatus": "No uniform useful-prime supply theorem or this tight source-cost theorem is claimed here.",
+      "bothObservationPolicies": "Unproved as a complete performance guarantee for both; correctness and deterministic fallback do not need it."
+    },
+    {
+      "id": "E97-modular-equations",
+      "source": "E97 section 3, printed 17-18",
+      "claim": "ell^(3+o(1)) arithmetic operations; ell^(4+o(1)) bit time, ell^(3+o(1)) storage.",
+      "arithmeticModel": "Fast convolution/Newton; integer coefficient heights.",
+      "additionalPremises": [
+        "Specified arithmetic and heights",
+        "Precomputation charged or amortized"
+      ],
+      "implementedStatus": "R9 and R10.1 price actual relation/height generation for both layouts and kernel routes. They do not assert these tighter exponents for the implementation.",
+      "bothObservationPolicies": "Generation cost is included for both, independent of observation verification."
+    },
+    {
+      "id": "E97-recompute",
+      "source": "E97 section 3, printed 18",
+      "claim": "Recomputing equations gives log^(5+o(1)) q time in the described route.",
+      "arithmeticModel": "Fresh construction over the field.",
+      "additionalPremises": [
+        "Same fast-route premises",
+        "Specified construction schedule"
+      ],
+      "implementedStatus": "A separate literature accounting case; not a complete source-cost theorem for our eta layouts.",
+      "bothObservationPolicies": "Unproved tight exponent for both; actual construction and failed attempts are paid."
+    },
+    {
+      "id": "atkin-candidate-completion",
+      "source": "S95 section 6 plus the checked R0-R7 implementation contracts",
+      "claim": "Candidate restrictions alone do not certify inexpensive integer reconstruction",
+      "arithmeticModel": "Actual signed Cartesian products, CRT preparation, complete collision buckets and bounded matching",
+      "additionalPremises": [
+        "Candidate products fit the selected limits if a fast matching return is claimed",
+        "All signs and collisions are retained",
+        "Point/key/domain and separation checks succeed"
+      ],
+      "implementedStatus": "No favorable candidate-count law is assumed. R4-R7 bound attempts and fall back to exact residues/completion when needed.",
+      "bothObservationPolicies": "Complete fallback is proved for both; universal fast matching success is not claimed."
+    },
+    {
+      "id": "point-and-root-availability",
+      "source": "E97 section 1 footnote 5; checked R5/R7 point and root contracts",
+      "claim": "Random-point estimates do not certify a fixed bounded scan.",
+      "arithmeticModel": "Implemented bounded coordinate/root attempts followed by deferral",
+      "additionalPremises": [
+        "Matching sampling law",
+        "Successful point/root search within limits"
+      ],
+      "implementedStatus": "The deterministic theorem needs neither a useful point nor nonresidue availability. Empty scans defer and remain fully charged.",
+      "bothObservationPolicies": "Both retain the same bounded-scan/deferral contract; no random-point success law is silently transferred."
+    }
+  ],
+  "implementedGuarantee": {
+    "allPolicies": "csharp, integerRelation, verifyObservations Booleans and series/polynomial kernel routes",
+    "radiusDegree": 29,
+    "canonicalDefaultFieldBitDegree": 58,
+    "canonicalSuppliedFieldBitDegree": "29*d under the explicit magnitude/raw-width/public-settings growth premises",
+    "fastSuccessPremises": [],
+    "cardinalityPremises": [
+      "prime field",
+      "actual admission acceptance",
+      "sampler word shape",
+      "native supported-input domain"
+    ],
+    "nativeRuntimeOrAllocatorCertified": false
+  },
+  "transferNote": "Implementation statuses and transfer requirements are our comparison with checked source contracts; they are not quotations or additional theorems of the papers."
+}

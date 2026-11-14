@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R10.2 on 2026-11-14. These are completed work cards and
+Archived through R10.3 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 12-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 11-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -996,3 +996,63 @@ coefficient/configuration restrictions. Export the resulting `IsBigO`
 witness and its concrete C,D (or explicit eventual threshold), not merely
 an existential fee assumption on a primitive. If the supported exponent is
 looser than the paper's, state that difference and its arithmetic cause.
+
+
+## R10.3 exit - 2026-11-14
+
+Closed in SEA_COMPLEXITY_WORK.md: 24 exact names/three modules, 2725
+prerequisite pins and a fresh standard-axiom query. Retire its 1-2-hour
+allowance: 11 rounds / 7.25-16 provisional focused hours plus builds
+remain. The following card and its forecast are historical.
+
+### R10.3 — controller and faster SEA claims
+
+**Dependency:** R9 controller completion/budget and R10.1 conversions.
+
+**Input anchors:** `lean/CurveOriginalFinitePrices.lean`, `lean/CurveCanonicalSeaPrices.lean`, `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/SEAResolveCompleteWork.lean`, `lean/CurveArithmeticSeaEnvelope.lean`, `lean/CurveArithmeticSizeProfile.lean`, `lean/CurveArithmeticSizeAsymptotics.lean`, `docs/SEA_CONTROLLER_WORK.md`, `docs/RESEARCH_PAPERS.md`.
+
+**Deliverable:** Unconditional deterministic bound on the stated valid mathematical domain, plus a separate premise-by-premise table for faster SEA claims.
+
+**Validation:** Price all rejected fast work and exact fallback. Availability/density/root/point-search assumptions belong only to explicitly conditional faster claims.
+
+**Exit check:** The actual deterministic controller has a supported worst-case bound, including its point-search/table limits and fallback. Each stronger literature claim has its own exact additional premises and proved/conditional status.
+
+**Evidence:** Retain `docs/SEA_COMPLEXITY_WORK.md` and
+`docs/benchmarks/sea-complexity-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R10.4a.
+
+1. Convert R7–R9's complete controller/fallback price using R10.1, including
+   every abandoned fast attempt and all exact work in both policies.
+2. Export the supported deterministic asymptotic and actual-cardinality
+   theorem on its exact domain; no fast-path success premise may enter it.
+3. List faster SEA literature claims separately with exact auxiliary-type/
+   density, root/nonresidue, height and point-search premises. Discharge
+   only premises actually proved for this implementation.
+4. Explain implementation-versus-literature exponents in the complexity map.
+   Empirical speed or a successful fast return is not a worst-case theorem.
+
+The deterministic theorem must cover all failed fast paths before exact
+completion. Its multivariate bound retains verification, matching and
+admission/sampler settings; the canonical/default specialization supplies
+their explicit growth restrictions. The separate faster-claim table needs
+one row per claimed bound: source/version/result, arithmetic model,
+additional premise, exact endpoint or unproved-hypothesis status, and
+whether that premise holds for each implemented policy. Listing a
+literature exponent without this chain does not close R10.3.
+
+Concrete proof order for this round: (a) fix the checked degree-29 full
+radius certificate; (b) join `sea_complete_cost` and `sea_order_with_price`
+to that certificate for the same `SEAOriginalGeneratedEntry.compute`
+report; (c) export signed-input `IsBigO`; (d) specialize the default and
+supplied matching limits separately; (e) add the faster-claim table and
+pass the source/name gate. Reuse R10.2's thin width-asymptotic helper.
+For default matching the radius contains `p.size^2`: the existing
+`canonical_default_polynomial` gives a quadratic rebase, so degree 58 is
+the immediate conservative field-bit candidate, not degree 29. Establish
+the exact settings restrictions and coefficient in Lean before publishing
+it. A supplied limit retains both its numeric effective value and raw
+signed width, including rejected negative inputs. Do not hide either in
+a field-bit-only claim or assume a fast path succeeds.

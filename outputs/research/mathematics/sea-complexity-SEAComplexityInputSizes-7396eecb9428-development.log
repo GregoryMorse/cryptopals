@@ -1,0 +1,2 @@
+D:\Source\Repos\cryptopals\lean\SEAComplexityInputSizes.lean:36:5: error: unexpected token 'public'; expected '_' or identifier
+D:\Source\Repos\cryptopals\lean\SEAComplexityInputSizes.lean:36:11: error: unexpected token ':'; expected 'lemma'

@@ -4,8 +4,8 @@ Checkpoint: 2026-11-14. **24 endpoints in four modules pass**, including a
 fresh full exact-name standard-axiom query. See the
 [source receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json).
 This is a completed component of R9.2b, now closed in the complete R9
-receipt. R10.1-R10.2 are also closed. The [current execution plan](PURE_MATH_ROUNDS.md)
-has 12 acceptance rounds; R10.3 is next. The component evidence below
+receipt. R10.1-R10.3 are also closed. The [current execution plan](PURE_MATH_ROUNDS.md)
+has 11 acceptance rounds; R10.4a is next. The component evidence below
 retains its original scope.
 
 The earlier padded cutoff `65536+16*p.size` is a valid arithmetic envelope

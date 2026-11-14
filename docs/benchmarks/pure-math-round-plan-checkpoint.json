@@ -1,20 +1,21 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 12,
-  "detailedWorkCards": 12,
+  "remainingExecutionRounds": 11,
+  "detailedWorkCards": 11,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    8.25,
-    18.0
+    7.25,
+    16.0
   ],
-  "inputAnchorFiles": 30,
-  "explicitExitChecks": 12,
+  "inputAnchorFiles": 21,
+  "explicitExitChecks": 11,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
   "closedR101": true,
   "closedR102": true,
+  "closedR103": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -138,23 +139,6 @@
     66
   ],
   "roundContracts": [
-    {
-      "round": "R10.3",
-      "inputAnchors": [
-        "lean/CurveOriginalFinitePrices.lean",
-        "lean/CurveCanonicalSeaPrices.lean",
-        "lean/SEAOriginalGeneratedEntry.lean",
-        "lean/CurveAuxiliarySeaPrice.lean",
-        "lean/SEAResolveCompleteWork.lean",
-        "lean/CurveArithmeticSeaEnvelope.lean",
-        "lean/CurveArithmeticSizeProfile.lean",
-        "lean/CurveArithmeticSizeAsymptotics.lean",
-        "docs/SEA_CONTROLLER_WORK.md",
-        "docs/RESEARCH_PAPERS.md"
-      ],
-      "exitCheck": "The actual deterministic controller has a supported worst-case bound, including its point-search/table limits and fallback. Each stronger literature claim has its own exact additional premises and proved/conditional status.",
-      "paperIds": []
-    },
     {
       "round": "R10.4a",
       "inputAnchors": [
@@ -333,15 +317,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T16:52:35.315409+00:00",
+  "recordedAtUtc": "2026-11-14T17:16:04.944448+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.3",
+  "nextExecutionRound": "R10.4a",
   "statePlanningProjection": {
-    "planSha256": "99e4376edd4250458ea55ef5d10ba7e7daeea78ee7dbf1e67d915023048de76e",
-    "nextExecutionRound": "R10.3",
-    "remainingExecutionRounds": 12,
+    "planSha256": "3667741e48da56cc2c1d2d1baeebddb3ba22d96178b125b1c51a5ce79446cbf8",
+    "nextExecutionRound": "R10.4a",
+    "remainingExecutionRounds": 11,
     "executionRoundIds": [
-      "R10.3",
       "R10.4a",
       "R10.4b",
       "R10.4c",
@@ -355,8 +338,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      8.25,
-      18
+      7.25,
+      16
     ],
     "paperInventoryIds": [
       "P1",
@@ -413,35 +396,37 @@
     ],
     "completeR101": true,
     "completeR102": true,
+    "completeR103": true,
     "completedR10ExecutionRounds": [
       "R10.1",
-      "R10.2"
+      "R10.2",
+      "R10.3"
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "99e4376edd4250458ea55ef5d10ba7e7daeea78ee7dbf1e67d915023048de76e",
-    "docs/PURE_MATH_NEXT.md": "02cf618a220be0b57c346d0772167b2de61b93e34b8813343b81b9193dad9387",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "9047e5daef25493f56ae1c92a022f06d88c9271e92636002e434c06a37f88746",
-    "docs/MATHEMATICAL_GAPS.md": "8b55b687d8fe4aa2533938dc89d4a6cdeeb95cd4c58d356481ec455638bec37a",
-    "docs/REMAINING_GAPS.md": "e16b29aace0aa3ef9f78d27d1c05631b836a4eb14cb23799207811fd88f28b85",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "43eff316ddbc5d8be575a7766334b4ec689897d0edf392bedd3f22929c76f377",
-    "docs/RESEARCH_PAPERS.md": "2f69af29047c82a2722c1259b047abda012472b789bc635664641b447a6a55ae",
-    "docs/SEA_CONTROLLER_WORK.md": "71ade86c59222d6bf60990ef2df2fba7e43cefe93c6a359896b73bb3a5ce4d82",
-    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "bb555474e3f26642a5b3ca4bb6833efe8f75f8af7e23b19a57a06088bbb967f2",
+    "docs/PURE_MATH_ROUNDS.md": "3667741e48da56cc2c1d2d1baeebddb3ba22d96178b125b1c51a5ce79446cbf8",
+    "docs/PURE_MATH_NEXT.md": "c6021d81d83634c353d50e55a23c423bfb2e11fd61e57e40c060b0801ebd35ac",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "03fcd8b6cf6b8141a92cdbdb203604eef6748a4b701aa0ab324f03270d651baa",
+    "docs/MATHEMATICAL_GAPS.md": "e99ffead37edc61d1fb325e486b13d04cdddddb5f87454b5ba34c0ffe850fd46",
+    "docs/REMAINING_GAPS.md": "a24f8aceb6b304ed94995001c9dceda932678a3eb8c711a93c017ec16fc21ce2",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "228eec59294fc2bced584c3e8b18813c7f57733936ab7706219a2fbdaa707e59",
+    "docs/RESEARCH_PAPERS.md": "ed1ee8916875dd625861b4d969db901e49cf088c17fdb9a884ec3e997534e3a7",
+    "docs/SEA_CONTROLLER_WORK.md": "68f52f53155bd7a091ae79a4c5f0676348e11559096cb2c4dee471c304c4af17",
+    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "7c15520889d0add661cc2a01fc8345414e8fe96b6c83bc02a3d5c65a1987b367",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "e10bacea09eaa62c835d47d33f09f4dc912ad5c4d9d550be4c8a40aaaf81c146",
-    "outputs/research/mathematics/snapshot_round_plan.py": "70bacc0ec88df74050f2d75e41540c598ddee56f317ca17a72c9ac3535704828",
-    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
-    "docs/SCHOOF_COMPLEXITY_WORK.md": "7434b9bb670f25645e5a9654f7efd71da958eeb2eb45835ccff37f643dea26ab"
+    "scripts/check_pure_math_round_plan.py": "b6a830f8c384e619505e70727310af4cf059d1181aeb7ea45c7d7c532869f311",
+    "outputs/research/mathematics/snapshot_round_plan.py": "986114f864890d2cf3009d2de119c92a4b2b3f7dab297746af6babe8398a86f1",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
+    "docs/SEA_COMPLEXITY_WORK.md": "645e019d843b84939deb72c9c0a10db07940667858e5cbfbd2f5affeeeb976ed"
   },
-  "sourceCheckpointCommit": "d9356f2b1aa26b272ee7a178e018bf1680598b8b",
+  "sourceCheckpointCommit": "d75a5c51e2366a6d6df55a51f93656a4d8a91c5e",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 7,
+    "R10": 6,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-complexity-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/SCHOOF_COMPLEXITY_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/sea-complexity-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/SEA_COMPLEXITY_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -460,6 +445,7 @@
   "completeR9": true,
   "completeR101": true,
   "completeR102": true,
+  "completeR103": true,
   "completeMathematics": false,
   "completeGoal": false
 }

@@ -1,0 +1,46 @@
+'Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SEAComplexityInputSizes.canonical_default_radius_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalComplexity.degree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAOriginalComplexity.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAOriginalComplexity.unshifted_price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAOriginalComplexity.work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAOriginalComplexity.order_and_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAOriginalComplexity.canonical_default_price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalComplexity.canonical_supplied_price_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalComplexity.canonical_default_work_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAOriginalComplexity.canonical_supplied_work_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityFamilies.work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.order_and_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.signed_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.signed_order_and_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityFamilies.original_growth_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.field_width_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_default_work_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_default_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_default_order_and_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_supplied_work_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_supplied_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SEAComplexityFamilies.canonical_supplied_order_and_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

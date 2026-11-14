@@ -1,6 +1,35 @@
 # End-to-end proof status
 
-## Current classical-complexity exit and mathematical plan - 2026-11-14
+## Current SEA-complexity exit and mathematics plan - 2026-11-14
+
+**R0-R9 / A6e.1 and R10.1-R10.3 are source-closed on their stated domains.**
+The [SEA package](SEA_COMPLEXITY_WORK.md) passes **24 exact names in three
+modules**, a fresh standard-axiom query and 2,725 unchanged prerequisites.
+The actual report's complete work has degree 29 in the full original radius,
+degree 58 for bounded canonical/default inputs, and degree `29*d` under
+explicit supplied-limit growth bounds. Its cardinality premise retains
+prime-field, actual admission, sampler-shape and native domains. All policies,
+layouts and kernel routes are covered; no successful fast path is assumed.
+The separate seven-row primary-paper table labels every tighter claim's
+arithmetic/precomputation/availability boundary. Source diagnostics are zero:
+three endpoints at 2048 MiB, 21 at 3072 MiB by pinned import-baseline reuse.
+The fresh query takes 24.286 seconds at 3072 MiB.
+
+**11 acceptance rounds remain: six R10 and five R11. Next: R10.4a.**
+The [plan](PURE_MATH_ROUNDS.md) gives every round exact inputs, ordered tasks,
+acceptance checks and evidence, including 43 paper-result worklist rows and
+the required 66-challenge crosswalk. Both complexity packages now pass.
+The R10.3 forecast review retires only its 1-2-hour allowance, leaving
+**7.25-16 provisional focused hours plus builds**; review again at R10.5.
+Required new mathematics needs an exact repair and explicit count/forecast
+revision. C2 stays inactive. Published combined baseline remains 8,691;
+R11 owns the fresh combined source build and reproducible checkout check.
+Source/native evidence is reused by exact hash. No native code changed or
+ran; all six delegated hashes match and no owned compiler is live. Pure
+mathematics only: host/protocol/distribution interpretation stays delegated.
+A6e.2 and the full goal remain open. Older dated notices below are historical.
+
+## Historical classical-complexity exit and plan - 2026-11-14
 
 **R0-R9 / A6e.1 and R10.1-R10.2 are source-closed on their stated domains.**
 The [new classical package](SCHOOF_COMPLEXITY_WORK.md) passes **28 exact

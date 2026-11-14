@@ -1,14 +1,13 @@
 {
-  "recordedAtUtc": "2026-11-14T16:49:29.744215+00:00",
+  "recordedAtUtc": "2026-11-14T17:14:16.930473+00:00",
   "currentRound": "R10",
-  "nextPacket": "R10.3",
-  "nextExecutionRound": "R10.3",
+  "nextPacket": "R10.4a",
+  "nextExecutionRound": "R10.4a",
   "remainingRounds": 2,
   "remainingMilestones": 2,
-  "unfinishedPackets": 12,
-  "remainingExecutionRounds": 12,
+  "unfinishedPackets": 11,
+  "remainingExecutionRounds": 11,
   "executionRoundIds": [
-    "R10.3",
     "R10.4a",
     "R10.4b",
     "R10.4c",
@@ -68,7 +67,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "99e4376edd4250458ea55ef5d10ba7e7daeea78ee7dbf1e67d915023048de76e",
+  "planSha256": "3667741e48da56cc2c1d2d1baeebddb3ba22d96178b125b1c51a5ce79446cbf8",
   "completedRounds": [
     "R0",
     "R1",
@@ -95,10 +94,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/schoof-complexity-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/sea-complexity-source-checkpoint.json",
   "sourceCheckpointCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/SCHOOF_COMPLEXITY_WORK.md",
+  "currentProofMap": "docs/SEA_COMPLEXITY_WORK.md",
   "checkedModules": [
     "CurveArithmeticClassicalControls",
     "CurveArithmeticEntryControls",
@@ -460,9 +459,8 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.3: join the checked degree-29 SEA radius price to the same actual entry report and cardinality. Export signed IsBigO, then canonical default/supplied limits with explicit settings bounds; default matching gives a quadratic rebase (candidate degree 58). Audit the separately conditional faster literature claims; full source/name gate before R10.4a.",
+  "nextConcreteAction": "R10.4a: follow P1-P15 worklist order; inspect each exact required paper subset and map manual routes, checked endpoints/receipt, domain, assumptions, probability events and errata. Reuse closed mathematics, repair required pure-math omissions, leave host/protocol interpretations delegated. Save the complete 15-ID result manifest before R10.4b.",
   "plannedProofOrder": [
-    "R10.3",
     "R10.4a",
     "R10.4b",
     "R10.4c",
@@ -488,10 +486,10 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    8.25,
-    18
+    7.25,
+    16
   ],
-  "forecastScope": "Remaining provisional focused work after complete R10.2. Retire only its 1-2-hour allowance. Build waits and newly evidenced required paper repairs excluded. Review at R10.3/R10.5; historical active time remains unknown.",
+  "forecastScope": "After complete R10.3 review: both complexity packages checked. Retire only its 1-2-hour allowance; retain paper/publication allowances, review at R10.5. Build waits and newly evidenced required paper repairs excluded; historical active time unknown.",
   "priorComponentAxiomQuerySeconds": 418.245,
   "sourceCheckScope": "Partial R10.1 control/producer component: 137 source-specific conversions and 24 dependency/context/raw-power/width bridge endpoints, all in a fresh 161-name standard-axiom query. Eight source modules checked without diagnostics. Prior 88-name component/prerequisites reused by exact hash; no full R10.1 or combined release source build.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
@@ -1452,7 +1450,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: R10.2 passes 28 exact names/three modules and a fresh standard-axiom query, 2722 prerequisite pins. 12 acceptance rounds / 8.25-18 provisional focused hours plus builds remain. Added all 43 result/boundary worklist rows. Next R10.3. A6e.2 and whole goal remain open.",
+  "planRevision": "2026-11-14: R10.3 passes 24 exact names/three modules, fresh standard-axiom query and 2725 prerequisites. Full-radius degree 29/default degree 58/supplied degree 29*d; seven-row faster-claim table. Next R10.4a; 11 rounds / 7.25-16 provisional focused hours plus builds. A6e.2 and whole goal open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -1555,9 +1553,10 @@
     "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
     "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
     "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
-    "docs/benchmarks/schoof-complexity-source-checkpoint.json"
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json"
   ],
-  "freshComponentAxiomEndpoints": 28,
+  "freshComponentAxiomEndpoints": 24,
   "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentR10ProfileDrafts": [],
   "currentR10InitialMemoryPolicy": "Unchanged full-curve import baseline exhausted 2048 MiB; new import closure is a superset. RAM preference is soft. This is baseline reuse, not an exact-target 2048 MiB attempt.",
@@ -1603,7 +1602,8 @@
   ],
   "completedR10ExecutionRounds": [
     "R10.1",
-    "R10.2"
+    "R10.2",
+    "R10.3"
   ],
   "currentR10FullModelComponent": {
     "receipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
@@ -1630,5 +1630,27 @@
     "completeR102": true,
     "freshCombinedExactNameQuery": true,
     "freshCombinedSourceBuild": false
+  },
+  "currentR103Drafts": [],
+  "pendingR103Audit": null,
+  "completeR103": true,
+  "currentR103Component": {
+    "receipt": "docs/benchmarks/sea-complexity-source-checkpoint.json",
+    "endpoints": 24,
+    "modules": 3,
+    "completeR103": true,
+    "freshCombinedExactNameQuery": true,
+    "freshCombinedSourceBuild": false
+  },
+  "r103ForecastReview": {
+    "finalSourceCompilerSeconds": 356.816,
+    "querySeconds": 24.286,
+    "historicalActiveTimeMeasured": false,
+    "otherAllowancesRetained": true,
+    "remainingFocusedHours": [
+      7.25,
+      16
+    ],
+    "nextReview": "R10.5"
   }
 }

@@ -15,7 +15,7 @@ STATE_PATH = ROOT / 'outputs/research/mathematics/controller-wip.json'
 PROJECTION = [
     'planSha256', 'nextExecutionRound', 'remainingExecutionRounds',
     'executionRoundIds', 'provisionalFocusedHours', 'paperInventoryIds',
-    'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completedR10ExecutionRounds',
+    'completedR9ExecutionRounds', 'completeR101', 'completeR102', 'completeR103', 'completedR10ExecutionRounds',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -78,6 +78,7 @@ def main() -> None:
             completeR9=state.get('completeR9', False),
             completeR101=state.get('completeR101', False),
             completeR102=state.get('completeR102', False),
+            completeR103=state.get('completeR103', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
@@ -99,6 +100,7 @@ def main() -> None:
         assert snapshot['completeR9'] == state.get('completeR9', False)
         assert snapshot['completeR101'] == state.get('completeR101', False)
         assert snapshot['completeR102'] == state.get('completeR102', False)
+        assert snapshot['completeR103'] == state.get('completeR103', False)
         assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',

@@ -98,9 +98,13 @@ def check() -> dict:
         model = json.loads((ROOT / 'docs/benchmarks/curve-arithmetic-model-source-checkpoint.json').read_text(encoding='utf8'))
         assert model['passed'] and model['completeR101'] and not model['completeGoal']
         if ids[0] != 'R10.2':
-            assert ids[0] == 'R10.3' and '## Closed R10.2' in plan
+            assert '## Closed R10.2' in plan
             classical = json.loads((ROOT / 'docs/benchmarks/schoof-complexity-source-checkpoint.json').read_text(encoding='utf8'))
             assert classical['passed'] and classical['completeR102'] and not classical['completeGoal']
+            if ids[0] != 'R10.3':
+                assert ids[0] == 'R10.4a' and '## Closed R10.3' in plan
+                sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
+                assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
@@ -131,6 +135,7 @@ def check() -> dict:
                 remainingArithmeticOrderedTasks=['E3', 'E4', 'F'] if arithmetic_open else [],
                 closedR101=not arithmetic_open,
                 closedR102='R10.2' not in ids,
+                closedR103='R10.3' not in ids,
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,
