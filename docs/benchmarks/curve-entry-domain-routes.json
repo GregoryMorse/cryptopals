@@ -1,0 +1,26 @@
+{
+  "recordedAtUtc": "2026-11-14T01:27:50.545731+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "casesPerHost": 630,
+  "outcomesPerHost": {
+    "accepted": 54,
+    "rejected": 501,
+    "sampling": 75
+  },
+  "sourceSha256": {
+    "Python/Set8/schoof.py": "80f81b4bb5ee95c67a1a48cbe5364ccd9c739bd044bec542aaed698c5c2d1861",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
+    "CSharp/Set8/Schoof.cs": "4e922dcb65f8d910730f6cc4978c68d038741a73e05c230ed44c5f5c9e0dc00d",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
+    "scripts/check_curve_entry_domains.py": "48227c7f3e8970d68115ee143326fae838164b942c9cc6e004851d7d0b32ee80",
+    "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
+    "scripts/check_schoof_integer_work.py": "0ecaa6039ae7bc9d744ecdb890bf2e488830d833052e57f5b4cee6cb0ed929c6"
+  },
+  "fixturesSha256": "2db9055d46506b6509d5e380be83b7c7d65e9d39d9be689bea1c0f9f34434387",
+  "replaySha256": "836d30e62de6ebeec2c7cea5c6b211392e30d539096ecd0df982814978810c5c",
+  "harnessSha256": "836da03adc606862e9cd5833953e0d725049d5748f34261706614ad21dee18dd",
+  "scope": "Literal original classical/SEA admission prefixes, signed inputs, source order, predicate false/true/abort, discriminant reachability, configured/default matching budgets and manual/reference field-predicate selection. Field predicate outcomes are injected; this is control/arithmetic correspondence, not a primality distribution or compiler/runtime proof.",
+  "protectedDraftsImported": false,
+  "globalChallengeRunnerUsed": false
+}
