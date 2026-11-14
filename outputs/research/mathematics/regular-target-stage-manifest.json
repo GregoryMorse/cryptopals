@@ -1,0 +1,39 @@
+{
+  "paths": [
+    "docs/CURVE_REGULAR_TARGET_PRICES_WORK.md",
+    "docs/benchmarks/curve-regular-target-prices-source-checkpoint.json",
+    "lean/AuditCurveRegularTargetPricesCheckpoint.lean",
+    "lean/CurveJetPartialInputPrices.lean",
+    "lean/CurvePartialInputPrices.lean",
+    "lean/CurveRegularProgramPrices.lean",
+    "lean/CurveRegularProposalInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_regular_target.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-AuditCurveRegularTargetPricesCheckpoint-02ddad7ae0a9-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurveRegularTargetPricesCheckpoint-02ddad7ae0a9-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.log",
+    "outputs/research/mathematics/regular-partial-95015c4cebbc-development.json",
+    "outputs/research/mathematics/regular-partial-95015c4cebbc-development.log",
+    "outputs/research/mathematics/regular-target-prices-seed.json",
+    "outputs/research/subgroup57/AuditCurveRegularTargetPricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveRegularTargetPricesCheckpoint.log",
+    "outputs/research/subgroup57/CurveJetPartialInputPrices.json",
+    "outputs/research/subgroup57/CurveJetPartialInputPrices.log",
+    "outputs/research/subgroup57/CurvePartialInputPrices.json",
+    "outputs/research/subgroup57/CurvePartialInputPrices.log",
+    "outputs/research/subgroup57/CurveRegularProgramPrices.json",
+    "outputs/research/subgroup57/CurveRegularProgramPrices.log",
+    "outputs/research/subgroup57/CurveRegularProposalInputPrices.json",
+    "outputs/research/subgroup57/CurveRegularProposalInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Checked complete regular scalar/jet target component only; R9.2b remains open."
+}

@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CurvePartialInputPrices.lean:47:2: error: `gcongr` did not make progress.
+
+bits rows columns bitsCap rowCap columnCap dx dy : ℕ
+height : bits ≤ bitsCap
+r : rows ≤ rowCap
+c : columns ≤ columnCap
+indices : (rows + columns + dx + dy + 2).size ≤ (rowCap + columnCap + dx + dy + 2).size
+⊢ (have q := (2 * ((rows + columns + dx + dy + 2).size + bits + 2) + 1) ^ 2;
+    rows * (columns * (3 * q + 6) + 2 * q + 5 + 2 * q + 4) + 2 * q + 5) ≤
+    have q := (2 * ((rowCap + columnCap + dx + dy + 2).size + bitsCap + 2) + 1) ^ 2;
+    rowCap * (columnCap * (3 * q + 6) + 2 * q + 5 + 2 * q + 4) + 2 * q + 5

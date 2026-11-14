@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T05:38:00.065825+00:00",
+  "recordedAtUtc": "2026-11-14T05:41:14.379349+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.2b",
   "nextExecutionRound": "R9.2b",
@@ -99,28 +99,32 @@
     "R7.4c",
     "R7.5"
   ],
-  "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json",
+  "liveOwnedProcess": {
+    "execSessionId": 55337,
+    "modules": [
+      "CurvePreparedInputPrices"
+    ],
+    "retryPolicy": "2048 MiB first; retain exact-source memory failure before 3072 MiB retry."
+  },
+  "currentReceipt": "docs/benchmarks/curve-regular-target-prices-source-checkpoint.json",
   "sourceCheckpointCommit": "6fc34586",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md",
+  "currentProofMap": "docs/CURVE_REGULAR_TARGET_PRICES_WORK.md",
   "checkedModules": [
-    "CurveCoefficientProgramPrices",
-    "CurveCoefficientInputPrices",
-    "CurveKernelSeriesInputPrices",
-    "CurveKernelOriginalInputBounds",
-    "CurveVeluInputPrices"
+    "CurvePartialInputPrices",
+    "CurveJetPartialInputPrices",
+    "CurveRegularProgramPrices",
+    "CurveRegularProposalInputPrices"
   ],
-  "newlyCheckedEndpoints": 70,
+  "newlyCheckedEndpoints": 38,
   "accumulatedR7CheckedEndpoints": 358,
   "accumulatedR7CheckedModules": 68,
   "sourceSha256": {
-    "lean/CurveCoefficientProgramPrices.lean": "71bf81d0d28842f52ce4733d77d24839d11a03fca2bb3612f35459748e4f50ff",
-    "lean/CurveCoefficientInputPrices.lean": "5eb18fbc77bdc020ab54dbd78df8ef6f1d846535c2862dd8c06ee5b1ec7b0a0b",
-    "lean/CurveKernelSeriesInputPrices.lean": "dd7cc31ac0e0f5915d58d56f1ad25e34a79359ec8b44d6796266a1da7768b961",
-    "lean/CurveKernelOriginalInputBounds.lean": "6fa383083aef7dd1c7626d41dbe68c3783b61d03d761d8729b62bab94dab8d72",
-    "lean/CurveVeluInputPrices.lean": "ae80059ea8bc60c703816e491268ce07a75a51ca92d501a41f22a8e97181d196",
-    "lean/AuditCurveKernelInputPricesCheckpoint.lean": "7c3f4d4111450a4219abec7d7ea8f6a6d1d3b650ed8a35a1b47c320dac4f36fa"
+    "lean/CurvePartialInputPrices.lean": "75aaf07192c959227fa1871fdf244a8922f2af11e3845a101a7835ce72500934",
+    "lean/CurveJetPartialInputPrices.lean": "bd7e20c29e44100708e6b26c6e75c6fa6b4a292774a2868e396f2536e2db3f9e",
+    "lean/CurveRegularProgramPrices.lean": "d9d818ec5137ee0c1c511c4d609eaa9a71bfdf0565c89c238080919fd3643cb2",
+    "lean/CurveRegularProposalInputPrices.lean": "39a5cae786c080adccecfb3714e9052288ab771cbdf846724c22060f1d6c7ce8",
+    "lean/AuditCurveRegularTargetPricesCheckpoint.lean": "02ddad7ae0a95c3f7c5ac7df1de5284dc60a47afba061249e1e4863c07135b36"
   },
   "protectedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -133,41 +137,28 @@
   "prerequisitePins": 2626,
   "standardAxiomAuditPassed": true,
   "sourceEndpointsByMemoryCapMiB": {
-    "2048": 49,
-    "3072": 21
+    "2048": 32,
+    "3072": 6
   },
-  "finalRetainedSourceCompilerSeconds": 147.429,
+  "finalRetainedSourceCompilerSeconds": 136.179,
   "freshAxiomQuerySeconds": 50.085,
   "capturedDevelopmentCompilerSeconds": 364.687,
   "retainedMemoryFailureCompilerSeconds": 673.995,
   "activeDevelopmentSeconds": null,
   "timingScope": "R9.2a retained final source checks: 829.605 compiler seconds, query 50.085 at 3072 MiB. Failed/development/superseded records distinct; historical active development unknown.",
   "sourceMemoryRetryEvidence": {
-    "CurveKernelOriginalInputBounds": {
+    "CurveRegularProposalInputPrices": {
       "record": {
-        "module": "CurveKernelOriginalInputBounds",
+        "module": "CurveRegularProposalInputPrices",
         "exitCode": 3221226505,
         "sourceStableDuringCompilation": true,
         "memoryCapMiB": 2048,
-        "seconds": 129.455,
-        "sourceSha256": "6fa383083aef7dd1c7626d41dbe68c3783b61d03d761d8729b62bab94dab8d72",
+        "seconds": 111.515,
+        "sourceSha256": "39a5cae786c080adccecfb3714e9052288ab771cbdf846724c22060f1d6c7ce8",
         "diagnosticLines": 1
       },
-      "recordPath": "outputs/research/mathematics/observation-CurveKernelOriginalInputBounds-6fa383083aef-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveKernelOriginalInputBounds-6fa383083aef-2048-attempt.log"
-    },
-    "CurveVeluInputPrices": {
-      "record": {
-        "module": "CurveVeluInputPrices",
-        "exitCode": 3221226505,
-        "sourceStableDuringCompilation": true,
-        "memoryCapMiB": 2048,
-        "seconds": 139.966,
-        "sourceSha256": "ae80059ea8bc60c703816e491268ce07a75a51ca92d501a41f22a8e97181d196",
-        "diagnosticLines": 1
-      },
-      "recordPath": "outputs/research/mathematics/observation-CurveVeluInputPrices-ae80059ea8bc-2048-attempt.json",
-      "logPath": "outputs/research/mathematics/observation-CurveVeluInputPrices-ae80059ea8bc-2048-attempt.log"
+      "recordPath": "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.json",
+      "logPath": "outputs/research/mathematics/observation-CurveRegularProposalInputPrices-39a5cae786c0-2048-attempt.log"
     }
   },
   "developmentCompilerSummaries": [
@@ -241,7 +232,7 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.2b: regular scalar/jet target prices (actual partial derivative/Horner/primitive prices, s<=12); then checked quotient/Frobenius/sign/retry and all complete per-auxiliary attempt/residue sums. Reuse checked root-prefix/kernel/ODE/Velu prices.",
+  "nextConcreteAction": "Finish degree-96 fast/long reduction and actual prepared-constructor cap envelopes; continue checked quotient/Frobenius/sign/retry, remaining Atkin/exact/classical residue and full per-auxiliary composition.",
   "plannedProofOrder": [
     "R9.2b: finish regular scalar/jet target, quotient/Frobenius/sign, classical torsion/retry and complete per-auxiliary composition; reuse the checked sharper/root/kernel/ODE/Velu components.",
     "R9.3: global retained cache/state/table/CRT/scalar producers.",
@@ -268,7 +259,7 @@
   ],
   "forecastScope": "R9.2a retired at its full 136-name exit. 18 rounds / 14.75-32 provisional focused hours plus build waits. Revisit R9.2b allowance after the sharper allocation-bound inspection; full reforecast R9.5.",
   "priorComponentAxiomQuerySeconds": 418.245,
-  "sourceCheckScope": "Five exact-hash source checks and a fresh full 70-name standard-axiom query; complete kernel/ODE/Velu component only. R9.2b remains open; not R11 combined publication.",
+  "sourceCheckScope": "Four exact-hash checks and fresh full 38-name standard-axiom query; complete regular scalar/jet target prices. The source-defined checked-quotient remainder and complete per-auxiliary composition remain open.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
   "currentR8CheckedEndpoints": 236,
   "currentR8CheckedModules": 46,
@@ -609,49 +600,40 @@
   "r84NativeSourceCommit": "cd78ae8a",
   "r84PendingObligations": [],
   "sourceCompilation": {
-    "CurveCoefficientProgramPrices": {
-      "module": "CurveCoefficientProgramPrices",
+    "CurvePartialInputPrices": {
+      "module": "CurvePartialInputPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 49.455,
-      "sourceSha256": "71bf81d0d28842f52ce4733d77d24839d11a03fca2bb3612f35459748e4f50ff",
+      "seconds": 45.862,
+      "sourceSha256": "75aaf07192c959227fa1871fdf244a8922f2af11e3845a101a7835ce72500934",
       "diagnosticLines": 0
     },
-    "CurveCoefficientInputPrices": {
-      "module": "CurveCoefficientInputPrices",
+    "CurveJetPartialInputPrices": {
+      "module": "CurveJetPartialInputPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 24.187,
-      "sourceSha256": "5eb18fbc77bdc020ab54dbd78df8ef6f1d846535c2862dd8c06ee5b1ec7b0a0b",
+      "seconds": 31.15,
+      "sourceSha256": "bd7e20c29e44100708e6b26c6e75c6fa6b4a292774a2868e396f2536e2db3f9e",
       "diagnosticLines": 0
     },
-    "CurveKernelSeriesInputPrices": {
-      "module": "CurveKernelSeriesInputPrices",
+    "CurveRegularProgramPrices": {
+      "module": "CurveRegularProgramPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 24.272,
-      "sourceSha256": "dd7cc31ac0e0f5915d58d56f1ad25e34a79359ec8b44d6796266a1da7768b961",
+      "seconds": 31.729,
+      "sourceSha256": "d9d818ec5137ee0c1c511c4d609eaa9a71bfdf0565c89c238080919fd3643cb2",
       "diagnosticLines": 0
     },
-    "CurveKernelOriginalInputBounds": {
-      "module": "CurveKernelOriginalInputBounds",
+    "CurveRegularProposalInputPrices": {
+      "module": "CurveRegularProposalInputPrices",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 25.373,
-      "sourceSha256": "6fa383083aef7dd1c7626d41dbe68c3783b61d03d761d8729b62bab94dab8d72",
-      "diagnosticLines": 0
-    },
-    "CurveVeluInputPrices": {
-      "module": "CurveVeluInputPrices",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 24.142,
-      "sourceSha256": "ae80059ea8bc60c703816e491268ce07a75a51ca92d501a41f22a8e97181d196",
+      "seconds": 27.438,
+      "sourceSha256": "39a5cae786c080adccecfb3714e9052288ab771cbdf846724c22060f1d6c7ce8",
       "diagnosticLines": 0
     }
   },
@@ -702,11 +684,13 @@
   ],
   "historicalDevelopmentTimingScope": "See individual component receipts. R8.5 reuses source records; fresh audit timing is separate. Historical active development is unknown.",
   "r85FullMilestoneSourceClosed": true,
-  "currentR9Drafts": [],
+  "currentR9Drafts": [
+    "CurvePreparedInputPrices"
+  ],
   "r91PendingObligations": [],
   "r91ProducerMap": "outputs/research/mathematics/r91-producer-map.json",
-  "currentR9CheckedEndpoints": 355,
-  "currentR9CheckedModules": 36,
+  "currentR9CheckedEndpoints": 393,
+  "currentR9CheckedModules": 40,
   "completeR91": true,
   "completeR9": false,
   "priorR8ComponentSourceCompilation": {
@@ -1147,7 +1131,9 @@
   "r92aFinalSourceCheckedModules": 15,
   "r92aPendingFullNameQuery": false,
   "completeR92a": true,
-  "currentR9CheckedPendingCheckpoint": [],
+  "currentR9CheckedPendingCheckpoint": [
+    "CurveReductionInputPrices"
+  ],
   "currentR92bComponent": {
     "completeSharpAuxiliary": true,
     "completeRootPrefixPrices": true,
@@ -1167,9 +1153,10 @@
     "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json",
     "docs/benchmarks/curve-root-input-prices-source-checkpoint.json",
-    "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json"
+    "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json",
+    "docs/benchmarks/curve-regular-target-prices-source-checkpoint.json"
   ],
   "planRevision": "2026-11-14: reuse the checked 35-name root-prefix and 70-name kernel/ODE/Velu components; finish regular target, quotient/sign/retry and per-auxiliary composition in R9.2b. All 18 acceptance exits remain open.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
-  "r9CohortCountingNote": "355 distinct endpoints/36 modules in five separately queried receipts (90+136+24+35+70); no fresh combined 355-name query. Published baseline stays 8691."
+  "r9CohortCountingNote": "393 distinct endpoints/40 modules in six separately queried receipts (90+136+24+35+70+38); no fresh combined 393-name query. Published baseline stays 8691."
 }

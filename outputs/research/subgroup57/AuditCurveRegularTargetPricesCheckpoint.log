@@ -1,0 +1,46 @@
+'Cryptopals.CurvePartialInputPrices.field_power_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.falling_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.scale_height_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.scale_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.control_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.monomial_core_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.monomial_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.partial_height_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.addition_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurvePartialInputPrices.budget_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.term_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.sparse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.constant_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.power_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.exponent_bits_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveJetPartialInputPrices.budget_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.program_mono' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.scalar_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.jet_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.scalar_unary' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.jet_unary' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.scalar_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.jet_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.scalar_same_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.jet_same_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.prepare_code_mono' depends on axioms: [propext]
+'Cryptopals.CurveRegularProgramPrices.fourth_code_mono' depends on axioms: [propext]
+'Cryptopals.CurveRegularProgramPrices.finish_code_mono' depends on axioms: [propext]
+'Cryptopals.CurveRegularProgramPrices.prepare_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.fourth_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProgramPrices.finish_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.body_budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.attempt_budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.selected_proposal_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveRegularProposalInputPrices.selected_attempt_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

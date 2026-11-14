@@ -1,0 +1,43 @@
+import CurvePartialInputPrices
+import CurveJetPartialInputPrices
+import CurveRegularProgramPrices
+import CurveRegularProposalInputPrices
+
+#print axioms Cryptopals.CurvePartialInputPrices.field_power_mono
+#print axioms Cryptopals.CurvePartialInputPrices.falling_mono
+#print axioms Cryptopals.CurvePartialInputPrices.scale_height_mono
+#print axioms Cryptopals.CurvePartialInputPrices.scale_mono
+#print axioms Cryptopals.CurvePartialInputPrices.control_mono
+#print axioms Cryptopals.CurvePartialInputPrices.monomial_core_mono
+#print axioms Cryptopals.CurvePartialInputPrices.monomial_mono
+#print axioms Cryptopals.CurvePartialInputPrices.partial_height_mono
+#print axioms Cryptopals.CurvePartialInputPrices.addition_mono
+#print axioms Cryptopals.CurvePartialInputPrices.finish_mono
+#print axioms Cryptopals.CurvePartialInputPrices.budget_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.term_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.sparse_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.constant_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.power_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.exponent_bits_mono
+#print axioms Cryptopals.CurveJetPartialInputPrices.budget_mono
+#print axioms Cryptopals.CurveRegularProgramPrices.program_mono
+#print axioms Cryptopals.CurveRegularProgramPrices.scalar_constant
+#print axioms Cryptopals.CurveRegularProgramPrices.jet_constant
+#print axioms Cryptopals.CurveRegularProgramPrices.scalar_unary
+#print axioms Cryptopals.CurveRegularProgramPrices.jet_unary
+#print axioms Cryptopals.CurveRegularProgramPrices.scalar_binary
+#print axioms Cryptopals.CurveRegularProgramPrices.jet_binary
+#print axioms Cryptopals.CurveRegularProgramPrices.scalar_same_code
+#print axioms Cryptopals.CurveRegularProgramPrices.jet_same_code
+#print axioms Cryptopals.CurveRegularProgramPrices.prepare_code_mono
+#print axioms Cryptopals.CurveRegularProgramPrices.fourth_code_mono
+#print axioms Cryptopals.CurveRegularProgramPrices.finish_code_mono
+#print axioms Cryptopals.CurveRegularProgramPrices.prepare_budget_bound
+#print axioms Cryptopals.CurveRegularProgramPrices.fourth_budget_bound
+#print axioms Cryptopals.CurveRegularProgramPrices.finish_budget_bound
+#print axioms Cryptopals.CurveRegularProposalInputPrices.body_budget_bound
+#print axioms Cryptopals.CurveRegularProposalInputPrices.budget_bound
+#print axioms Cryptopals.CurveRegularProposalInputPrices.complete_cost
+#print axioms Cryptopals.CurveRegularProposalInputPrices.attempt_budget_bound
+#print axioms Cryptopals.CurveRegularProposalInputPrices.selected_proposal_budget
+#print axioms Cryptopals.CurveRegularProposalInputPrices.selected_attempt_budget
