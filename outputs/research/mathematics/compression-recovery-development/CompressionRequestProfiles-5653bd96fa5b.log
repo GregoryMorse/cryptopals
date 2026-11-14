@@ -1,0 +1,16 @@
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:85:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 65
+  b ≥ 0
+  1 ≤ a ≤ 44
+where
+ a := ↑depth
+ b := ↑(compress (inputFor depth alignment (correctByte depth))).length / 16
+ c := ↑alignment
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:84:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons] at present
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

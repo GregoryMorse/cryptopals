@@ -1,0 +1,38 @@
+import CompressionRequestProfiles
+import CompressionConcreteScores
+import CompressionUniqueRecovery
+import CompressionConcreteRecovery
+import CompressionSuffixAdmission02
+import CompressionSuffixAdmission03
+import CompressionSuffixAdmission04
+
+#print axioms Cryptopals.CompressionRequestProfiles.alignment_enumeration
+#print axioms Cryptopals.CompressionRequestProfiles.candidate_length
+#print axioms Cryptopals.CompressionRequestProfiles.request_input
+#print axioms Cryptopals.CompressionRequestProfiles.profile_transport
+#print axioms Cryptopals.CompressionRequestProfiles.raw_profile_gap
+#print axioms Cryptopals.CompressionRequestProfiles.padded_profile_strict
+#print axioms Cryptopals.CompressionRequestProfiles.profile_strict
+#print axioms Cryptopals.CompressionConcreteScores.correct_candidate
+#print axioms Cryptopals.CompressionConcreteScores.candidate_injective
+#print axioms Cryptopals.CompressionConcreteScores.score_transport
+#print axioms Cryptopals.CompressionConcreteScores.actual_score_strict
+#print axioms Cryptopals.CompressionUniqueRecovery.target_next
+#print axioms Cryptopals.CompressionUniqueRecovery.next_letter_present
+#print axioms Cryptopals.CompressionUniqueRecovery.extension_singleton
+#print axioms Cryptopals.CompressionUniqueRecovery.singleton_step
+#print axioms Cryptopals.CompressionUniqueRecovery.every_singleton_prefix
+#print axioms Cryptopals.CompressionUniqueRecovery.unique_recovers
+#print axioms Cryptopals.CompressionUniqueRecovery.checked_unique_stage
+#print axioms Cryptopals.CompressionUniqueRecovery.checked_unique_trace
+#print axioms Cryptopals.CompressionUniqueRecovery.concrete_certificate_accepted
+#print axioms Cryptopals.CompressionConcreteRecovery.exact_secret_alphabet
+#print axioms Cryptopals.CompressionConcreteRecovery.secret_included
+#print axioms Cryptopals.CompressionConcreteRecovery.exact_unique_next
+#print axioms Cryptopals.CompressionConcreteRecovery.actual_prefixes
+#print axioms Cryptopals.CompressionConcreteRecovery.full_certificate_accepted
+#print axioms Cryptopals.CompressionConcreteRecovery.actual_recovers
+#print axioms Cryptopals.CompressionConcreteRecovery.reference_score_recovers
+#print axioms Cryptopals.CompressionSuffixAdmission02.exact_stage
+#print axioms Cryptopals.CompressionSuffixAdmission03.exact_stage
+#print axioms Cryptopals.CompressionSuffixAdmission04.exact_stage

@@ -1,0 +1,7 @@
+{
+  "module": "CompressionRequestProfiles",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 868.109,
+  "peakProcessMemoryMiB": 814.41
+}

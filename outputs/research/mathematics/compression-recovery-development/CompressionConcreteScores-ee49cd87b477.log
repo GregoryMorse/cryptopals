@@ -1,0 +1,21 @@
+D:\Source\Repos\cryptopals\lean\CompressionConcreteScores.lean:31:2: error: Type mismatch: After simplification, term
+  transport
+ has type
+  @Eq (List ℕ)
+    (CompressionScore.manualScore
+      (List.map
+        (fun alignment =>
+          if cbc = true then
+            CompressionOracle.paddedLength
+              (compress (request (alignment ++ marker ++ candidateFor depth candidate))).length
+          else (compress (request (alignment ++ marker ++ candidateFor depth candidate))).length)
+        alignments))
+    (CompressionScore.manualScore (indexedProfile cbc depth candidate))
+but is expected to have type
+  @Eq (List ℕ)
+    (CompressionScore.manualScore
+      (List.map
+        ((fun length => if cbc = true then CompressionOracle.paddedLength length else length) ∘ fun alignment =>
+          (compress (request (alignment ++ marker ++ candidateFor depth candidate))).length)
+        alignments))
+    (CompressionScore.manualScore (indexedProfile cbc depth candidate))

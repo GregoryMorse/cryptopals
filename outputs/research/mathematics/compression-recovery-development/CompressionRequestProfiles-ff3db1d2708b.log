@@ -1,0 +1,29 @@
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:42:44: error: unsolved goals
+depth alignment : Nat
+candidate : Byte
+lower : 1 ≤ depth
+upper : depth ≤ 44
+count : (candidateFor depth candidate).length = depth
+⊢ headerFor
+        ((alignments[alignment]?.getD []).length +
+          (marker.length + ((List.take (depth - 1) secret).length + [candidate].length))) ++
+      (alignments[alignment]?.getD [] ++ (marker ++ (List.take (depth - 1) secret ++ [candidate]))) =
+    headerFor ((alignments[alignment]?.getD []).length + marker.length + depth) ++
+      (alignments[alignment]?.getD [] ++ (marker ++ (List.take (depth - 1) secret ++ [candidate])))
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:44:42: warning: This simp argument is unused:
+  count
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [request, List.length_append, candidateFor, inputFor, List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:56:4: warning: This simp argument is unused:
+  indexedProfile
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp_apply, request_input depth alignment candidate lower upper, rawAt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionRequestProfiles.lean:76:29: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information

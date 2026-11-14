@@ -5,35 +5,37 @@
 
 ## Latest checked checkpoint
 
-The [source-derived compression package](COMPRESSION_SUFFIX_WORK.md) passes
-**110 names in 67 modules**, zero source diagnostics and a fresh standard-axiom
-query. Eighteen unchanged prerequisites are pinned. Source checks total
-366.363 compiler seconds; the query takes 0.960 seconds. All use Lean's
-2048 MiB budget. Checks after the initial three diagnostic sources also
-retain OS-enforced Windows memory evidence.
+The [actual-score/certificate composition](COMPRESSION_RECOVERY_WORK.md)
+passes **30 names in seven modules**, zero source diagnostics and a fresh
+standard-axiom query. Eighty-nine unchanged prerequisites are pinned.
+Source checks total 292.769 compiler seconds; the query takes 9.101 seconds.
+The actual score/profile transport, strict complete scores, singleton
+selection, every prefix and explicit full accepted certificate are proved
+under only the exact finite structural-admission obligation.
 
-The actual compressor's structural two-byte gap is proved for any differing
-terminal byte under checked boundary/source conditions. All 52 needed header
-lengths and all 88 header/alignment conditions pass in the kernel. The first
-suffix stage passes all 65 alignments. The remaining **43 prepared suffix
-stages are unchecked** and pinned separately from the checked names.
+Suffix stages 01-04 pass all 65 alignments each. **40 stages, 05-44, remain
+unchecked.** The final admission/recovery joins are prepared and separately
+pinned unchecked work. Cached profile lengths and assumed prefix survival
+are not proof premises. No owned compiler is live at this checkpoint.
 
-The prior [80-name beam component](COMPRESSION_BEAM_WORK.md) remains valid.
-Cached numeric profiles are separate computation evidence; their values
-are not premises of the source-derived separation theorem. Generic C#
-reference tie ordering remains a native handoff. All six reserved hashes
-match. No owned local compiler is live at this checkpoint.
+All sources keep Lean's internal 2048 MiB flag. The thin profile and
+admission checks pass a 2048 MiB OS cap. Scoring/recovery imports exceed
+that limit; retained failures justify the 3072 MiB OS retries. Successful
+composition peaks near 2108 MiB, and the audit peaks at 2151.930 MiB.
+Prior 110-name structural and 80-name beam checkpoints remain verified.
+All six reserved hashes match; no native source changed or ran.
 
 ## Next steps, in order
 
-1. Complete suffix admissions 02-44 using the checked literal-proof template
+1. Complete suffix admissions 05-44 using the fixed resumable serial sweep
    and OS memory wrapper. A prepared source-only remote snapshot is awaiting
    specific export approval; no upload has occurred. Continue independent
    local mathematics. Never start a duplicate stage or compiler.
-2. Assemble the full structural checks, prove strict actual stream/CBC scores
-   and transport the layout to the existing profile representation.
-3. Construct the full trace certificate, prove every prefix and final recovery,
-   then pass the complete source/name/axiom gate. Only then publish the full
+2. Compile the prepared admission aggregation and final recovery corollaries
+   after every queued stage passes. The general source/score/certificate
+   composition now passes; discharge its exact finite checker premise.
+3. Pass the complete round source/name/axiom gate with the unconditional
+   full trace certificate, every prefix and actual recovery. Only then publish the full
    `compression-beam-source-checkpoint.json` and close R10.4a2. Until then
    retain `completeR104a2=false`.
 4. Resume inspected P1-P14 evidence and complete the fifteen-ID R10.4a manifest,
@@ -46,14 +48,15 @@ match. No owned local compiler is live at this checkpoint.
 
 The revised provisional allowance is **9.25-20 focused hours plus builds**.
 Every round has an ordered execution worksheet with required stop evidence
-and resume/commit rules. The 43-stage equal-cost serial projection is about
-99 minutes; actual depth-dependent and final combined-build costs remain
-unmeasured. See the plan for forecast assumptions and review points. No round closes or allowance retires
+and resume/commit rules. Stages 02-04 average 89.655 seconds; the 40-stage equal-cost serial
+projection is about 60 minutes. Later-depth costs and the final combined-build
+duration remain unmeasured. This is not an upper bound. See the plan for forecast assumptions and review points. No round closes or allowance retires
 at this component checkpoint. Historical active work was not measured.
 R0-R9/A6e.1, R10.1-R10.3 and R10.4a1 remain closed on their stated domains.
 Published combined baseline stays 8,691; R11 owns its update.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_compression_recovery.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_compression_suffix.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_compression_beam.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify

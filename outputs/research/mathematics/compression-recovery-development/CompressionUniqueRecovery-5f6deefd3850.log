@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\CompressionUniqueRecovery.lean:93:56: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  List.take (depth + 1) target
+in the target expression
+  next ∈ List.map (fun letter => List.take depth target ++ [letter]) alphabet
+
+σ : Type
+inst✝ : LinearOrder σ
+score : Word → σ
+cap : ℕ
+alphabet target : Word
+depth : ℕ
+positive : 0 < cap
+included : ∀ (letter : Byte), letter ∈ target → letter ∈ alphabet
+within : depth < List.length target
+unique : UniqueNext score alphabet target
+items : List Word := extend alphabet [List.take depth target]
+next : List Byte := List.take (depth + 1) target
+⊢ next ∈ List.map (fun letter => List.take depth target ++ [letter]) alphabet

@@ -1,0 +1,36 @@
+'Cryptopals.CompressionRequestProfiles.alignment_enumeration' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.candidate_length' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.request_input' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.profile_transport' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.raw_profile_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.padded_profile_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionRequestProfiles.profile_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionConcreteScores.correct_candidate' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionConcreteScores.candidate_injective' depends on axioms: [propext]
+'Cryptopals.CompressionConcreteScores.score_transport' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionConcreteScores.actual_score_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.target_next' depends on axioms: [propext]
+'Cryptopals.CompressionUniqueRecovery.next_letter_present' depends on axioms: [propext]
+'Cryptopals.CompressionUniqueRecovery.extension_singleton' depends on axioms: [propext]
+'Cryptopals.CompressionUniqueRecovery.singleton_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.every_singleton_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.unique_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.checked_unique_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.checked_unique_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionUniqueRecovery.concrete_certificate_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.exact_secret_alphabet' depends on axioms: [propext]
+'Cryptopals.CompressionConcreteRecovery.secret_included' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.exact_unique_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.actual_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.full_certificate_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.actual_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionConcreteRecovery.reference_score_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompressionSuffixAdmission02.exact_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionSuffixAdmission03.exact_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompressionSuffixAdmission04.exact_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
