@@ -1,0 +1,29 @@
+import CurveQuotientQueryInputPrices
+import CurveFrobeniusInputPrices
+
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.sum_bound
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.negation_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.norm_bound
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.difference_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.euclid_division_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.euclid_round_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.inverse_comparison_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.inverse_finish_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.norm_inverse_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.equality_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.search_mono
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.query_bound
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.context_query_bound
+#print axioms Cryptopals.CurveQuotientQueryInputPrices.original_query_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.pair_product_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.scalar_power_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.pair_power_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.projection_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.csharp_image_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.scalar_control_mono
+#print axioms Cryptopals.CurveFrobeniusInputPrices.python_image_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.image_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.seed_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.seed_image_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.retained_image_bound
+#print axioms Cryptopals.CurveFrobeniusInputPrices.original_retained_image_bound

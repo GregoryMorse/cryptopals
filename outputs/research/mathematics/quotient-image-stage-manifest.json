@@ -1,0 +1,33 @@
+{
+  "paths": [
+    "docs/CURVE_QUOTIENT_IMAGE_PRICES_WORK.md",
+    "docs/benchmarks/curve-quotient-image-prices-source-checkpoint.json",
+    "lean/AuditCurveQuotientImagePricesCheckpoint.lean",
+    "lean/CurveFrobeniusInputPrices.lean",
+    "lean/CurveQuotientQueryInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_quotient_images.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-AuditCurveQuotientImagePricesCheckpoint-3d164ccb3ba0-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurveQuotientImagePricesCheckpoint-3d164ccb3ba0-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveFrobeniusInputPrices-868f883f1ec1-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveFrobeniusInputPrices-868f883f1ec1-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveQuotientQueryInputPrices-eb780e57eb6c-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveQuotientQueryInputPrices-eb780e57eb6c-2048-attempt.log",
+    "outputs/research/mathematics/quotient-image-prices-seed.json",
+    "outputs/research/subgroup57/AuditCurveQuotientImagePricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveQuotientImagePricesCheckpoint.log",
+    "outputs/research/subgroup57/CurveFrobeniusInputPrices.json",
+    "outputs/research/subgroup57/CurveFrobeniusInputPrices.log",
+    "outputs/research/subgroup57/CurveQuotientQueryInputPrices.json",
+    "outputs/research/subgroup57/CurveQuotientQueryInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Checked complete quotient unit-query and Frobenius image component; R9.2b remains open."
+}

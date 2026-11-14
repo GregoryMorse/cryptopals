@@ -1,0 +1,38 @@
+'Cryptopals.CurveQuotientQueryInputPrices.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.negation_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.difference_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.euclid_division_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.euclid_round_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.inverse_comparison_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.inverse_finish_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.norm_inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.equality_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.search_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.context_query_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveQuotientQueryInputPrices.original_query_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.pair_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.scalar_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.pair_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.csharp_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.scalar_control_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.python_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.seed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.seed_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.retained_image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveFrobeniusInputPrices.original_retained_image_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
