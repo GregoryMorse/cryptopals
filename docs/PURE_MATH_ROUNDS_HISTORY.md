@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R10.1 on 2026-11-14. These are completed work cards and
+Archived through R10.2 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 13-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 12-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -952,3 +952,47 @@ side, and distinguish raw integer powering from modular exponent-bit work.
 Do not silently drop the signed `some z < 0` validation branch or replace
 an arbitrary public limit by its default. A successful proof-construction
 trace alone is not acceptance; audit the exported kernel theorems.
+
+
+## R10.2 exit - 2026-11-14
+
+Closed in SCHOOF_COMPLEXITY_WORK.md: 28 exact names/three modules and a fresh
+standard-axiom query. Retire the 1-2-hour allowance; 12 rounds / 8.25-18
+provisional focused hours plus builds remain. The card below is historical.
+
+### R10.2 — classical Schoof complexity
+
+**Dependency:** R9 classical completion/budget and R10.1 conversions.
+
+**Input anchors:** `lean/CurveOriginalFinitePrices.lean`, `lean/CurveOriginalSignedInputs.lean`, `lean/SchoofOriginalGeneratedEntry.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/CurveAuxiliarySelectionPrice.lean`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RESEARCH_PAPERS.md`.
+
+**Deliverable:** Complete classical asymptotic theorem paired with actual cardinality, signed-height dependence and a canonical-input specialization.
+
+**Validation:** Sum selection, torsion, signs, discarded recursive work and CRT in the same model; match the precise supported paper claim. A finite formula alone is insufficient.
+
+**Exit check:** A general signed-input asymptotic and a justified canonical-input specialization follow from the complete actual-entry price, with explicit size variables and constants/eventual witnesses.
+
+**Evidence:** Retain `docs/SCHOOF_COMPLEXITY_WORK.md` and
+`docs/benchmarks/schoof-complexity-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R10.3.
+
+1. Substitute R10.1 into the complete classical budget, including actual
+   selection, all torsion/sign/component tests, retries/guards and final CRT.
+2. Prove one end-to-end asymptotic with its size variable, signed-height
+   dependence, constants/thresholds or eventual witness explicit.
+3. Pair that bound with the existing actual-cardinality result and
+   distinguish general signed input from canonical-coefficient specialization.
+4. Compare with the precise Schoof paper claim supported by this arithmetic.
+   A finite termination formula alone does not close this asymptotic exit.
+
+The exported pair must bind the **same actual entry**: its report has the
+correct cardinality on the stated valid domain, and its complete paid work
+is bounded by the derived majorant. Give the general signed-height theorem
+first. Specialize to a field-bit-only bound only after proving the
+coefficient/configuration restrictions. Export the resulting `IsBigO`
+witness and its concrete C,D (or explicit eventual threshold), not merely
+an existential fee assumption on a primitive. If the supported exponent is
+looser than the paper's, state that difference and its arithmetic cause.

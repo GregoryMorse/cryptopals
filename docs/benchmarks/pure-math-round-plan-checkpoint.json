@@ -1,19 +1,20 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 13,
-  "detailedWorkCards": 13,
+  "remainingExecutionRounds": 12,
+  "detailedWorkCards": 12,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    9.25,
-    20.0
+    8.25,
+    18.0
   ],
-  "inputAnchorFiles": 31,
-  "explicitExitChecks": 13,
+  "inputAnchorFiles": 30,
+  "explicitExitChecks": 12,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
   "closedR101": true,
+  "closedR102": true,
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -67,6 +68,7 @@
       "P41"
     ]
   },
+  "paperResultWorklistRows": 43,
   "requiredChallengeCrosswalk": [
     1,
     2,
@@ -137,20 +139,6 @@
   ],
   "roundContracts": [
     {
-      "round": "R10.2",
-      "inputAnchors": [
-        "lean/CurveOriginalFinitePrices.lean",
-        "lean/CurveOriginalSignedInputs.lean",
-        "lean/SchoofOriginalGeneratedEntry.lean",
-        "lean/CurveAuxiliaryClassicalPrice.lean",
-        "lean/CurveAuxiliarySelectionPrice.lean",
-        "docs/SCHOOF_COUNTER_COST_GAPS.md",
-        "docs/RESEARCH_PAPERS.md"
-      ],
-      "exitCheck": "A general signed-input asymptotic and a justified canonical-input specialization follow from the complete actual-entry price, with explicit size variables and constants/eventual witnesses.",
-      "paperIds": []
-    },
-    {
       "round": "R10.3",
       "inputAnchors": [
         "lean/CurveOriginalFinitePrices.lean",
@@ -158,6 +146,9 @@
         "lean/SEAOriginalGeneratedEntry.lean",
         "lean/CurveAuxiliarySeaPrice.lean",
         "lean/SEAResolveCompleteWork.lean",
+        "lean/CurveArithmeticSeaEnvelope.lean",
+        "lean/CurveArithmeticSizeProfile.lean",
+        "lean/CurveArithmeticSizeAsymptotics.lean",
         "docs/SEA_CONTROLLER_WORK.md",
         "docs/RESEARCH_PAPERS.md"
       ],
@@ -342,15 +333,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T16:07:34.743065+00:00",
+  "recordedAtUtc": "2026-11-14T16:52:35.315409+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.2",
+  "nextExecutionRound": "R10.3",
   "statePlanningProjection": {
-    "planSha256": "83b75d588d0a3a2bcbd6a3aa1fafd1da5def81438ea0e3dbe394977f55d509d9",
-    "nextExecutionRound": "R10.2",
-    "remainingExecutionRounds": 13,
+    "planSha256": "99e4376edd4250458ea55ef5d10ba7e7daeea78ee7dbf1e67d915023048de76e",
+    "nextExecutionRound": "R10.3",
+    "remainingExecutionRounds": 12,
     "executionRoundIds": [
-      "R10.2",
       "R10.3",
       "R10.4a",
       "R10.4b",
@@ -365,8 +355,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      9.25,
-      20
+      8.25,
+      18
     ],
     "paperInventoryIds": [
       "P1",
@@ -422,34 +412,36 @@
       "R9.5"
     ],
     "completeR101": true,
+    "completeR102": true,
     "completedR10ExecutionRounds": [
-      "R10.1"
+      "R10.1",
+      "R10.2"
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "83b75d588d0a3a2bcbd6a3aa1fafd1da5def81438ea0e3dbe394977f55d509d9",
-    "docs/PURE_MATH_NEXT.md": "c77a74ce93860b526031018f241b8e03ea971ed8f69ea7622a5e1eeafcdaaa31",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "2948dd1cd97977bdf2d739ea5b155cae94f5cfa559ba63df7bf351dd4e31ff00",
-    "docs/MATHEMATICAL_GAPS.md": "26b90ce58a2ddc817b61df12ed35078938e91db3296d807eb8e955b620901425",
-    "docs/REMAINING_GAPS.md": "e5dd13fc88bab5c840abf3cd77b7388861bafa8593c9163c6fde988348a0db58",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "34ab9e44bbe58318bb9ee6d676777ac0fcef8b3456e7115d02a3c4d781c6be6c",
-    "docs/RESEARCH_PAPERS.md": "ced4f8fe0cd8af8e0600b7aeedb9bf099c2aa0935baa8bc57ab8aef31959c0df",
-    "docs/SEA_CONTROLLER_WORK.md": "48874f78686f391071ddce9876d6a9218db985fe11deb62ad9250ebcefc7e7bc",
-    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
+    "docs/PURE_MATH_ROUNDS.md": "99e4376edd4250458ea55ef5d10ba7e7daeea78ee7dbf1e67d915023048de76e",
+    "docs/PURE_MATH_NEXT.md": "02cf618a220be0b57c346d0772167b2de61b93e34b8813343b81b9193dad9387",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "9047e5daef25493f56ae1c92a022f06d88c9271e92636002e434c06a37f88746",
+    "docs/MATHEMATICAL_GAPS.md": "8b55b687d8fe4aa2533938dc89d4a6cdeeb95cd4c58d356481ec455638bec37a",
+    "docs/REMAINING_GAPS.md": "e16b29aace0aa3ef9f78d27d1c05631b836a4eb14cb23799207811fd88f28b85",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "43eff316ddbc5d8be575a7766334b4ec689897d0edf392bedd3f22929c76f377",
+    "docs/RESEARCH_PAPERS.md": "2f69af29047c82a2722c1259b047abda012472b789bc635664641b447a6a55ae",
+    "docs/SEA_CONTROLLER_WORK.md": "71ade86c59222d6bf60990ef2df2fba7e43cefe93c6a359896b73bb3a5ce4d82",
+    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "bb555474e3f26642a5b3ca4bb6833efe8f75f8af7e23b19a57a06088bbb967f2",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "02944a5baa7ce21a7c10ca76368025faa4adc635354854fd585a8dc2f65913d0",
-    "outputs/research/mathematics/snapshot_round_plan.py": "9d6920dd4da4546205c92ddd5d5d262233447c7e9a69735f9d34c7a555c2a8fb",
-    "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json": "eb97bde12cfeebbce5e6165a4c677959d8dfc41ea3a62f748cdee0357646afb4",
-    "docs/CURVE_ARITHMETIC_MODEL_WORK.md": "1a9eeb022af4376e22413b891c53b5428a4118d45977f2c96d9445a7f5d0961c"
+    "scripts/check_pure_math_round_plan.py": "e10bacea09eaa62c835d47d33f09f4dc912ad5c4d9d550be4c8a40aaaf81c146",
+    "outputs/research/mathematics/snapshot_round_plan.py": "70bacc0ec88df74050f2d75e41540c598ddee56f317ca17a72c9ac3535704828",
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "89b2d4003b2583fd0834f6808f738387534d9a98d12f10ddff68cbf8cd7790eb",
+    "docs/SCHOOF_COMPLEXITY_WORK.md": "7434b9bb670f25645e5a9654f7efd71da958eeb2eb45835ccff37f643dea26ab"
   },
-  "sourceCheckpointCommit": "a86eefc7884c1902fb22d61c92abbb2ac49903ef",
+  "sourceCheckpointCommit": "d9356f2b1aa26b272ee7a178e018bf1680598b8b",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 8,
+    "R10": 7,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_ARITHMETIC_MODEL_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-complexity-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/SCHOOF_COMPLEXITY_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -467,6 +459,7 @@
   "completeR95": true,
   "completeR9": true,
   "completeR101": true,
+  "completeR102": true,
   "completeMathematics": false,
   "completeGoal": false
 }

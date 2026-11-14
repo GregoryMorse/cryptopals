@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R10.1 arithmetic-model exit. This is the authoritative
+Updated 2026-11-14 after the complete R10.2 classical-complexity exit. This is the authoritative
 execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
@@ -8,8 +8,8 @@ The complete 1-66 goal remains active, including separate delegated work.
 
 ## Current position and fixed order
 
-**13 execution rounds remain, in two milestones: R10 -> R11.**
-**R0-R9 and R10.1 are source-closed. Next: R10.2.** The
+**12 execution rounds remain, in two milestones: R10 -> R11.**
+**R0-R9 and R10.1-R10.2 are source-closed. Next: R10.3.** The
 [complete R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) closes
 **A6e.1 on the stated mathematical domains**, with a fresh full literal-name
 standard-axiom query of **711 endpoints in 70 modules** and 2,630 unchanged
@@ -35,10 +35,10 @@ rounds retain their unfinished gate across context boundaries.
 | 1 | R10: supported complexity, every scoped paper, probability composition and errata | A6e.2 and all 43 paper scopes | Actual supported exponents and precisely evidenced required omissions |
 | 2 | R11: fresh combined source/name/axiom/hash audit and handoff | Mathematical publication | Final inventory, registration and build duration |
 
-The fixed base inventory was 30 acceptance exits; 13 are open. A required
+The fixed base inventory was 30 acceptance exits; 12 are open. A required
 new omission needs an exact missing statement, dependency, affected gate
-and explicit count/forecast revision. C2 remains inactive. The provisional remaining allowance is **9.25-20 focused hours plus build
-waits**. Closing R10.1 retires its last 2-4-hour allowance. Other allowances
+and explicit count/forecast revision. C2 remains inactive. The provisional remaining allowance is **8.25-18 focused hours plus build
+waits**. Closing R10.2 retires its 1-2-hour allowance. Other allowances
 are unchanged. This is remaining work, not measured historical work or a
 completion-date promise. Review after R10.3 and R10.5.
 Theorem counts and unequal round counts are not percentages complete.
@@ -46,8 +46,9 @@ Theorem counts and unequal round counts are not percentages complete.
 The complete [R10.1 arithmetic checkpoint](CURVE_ARITHMETIC_MODEL_WORK.md)
 now passes all four source-price bounds, original-input producers and
 semantic coverage. Its fresh 304-name standard-axiom query closes the
-model gate. R10.2-R10.3 still export the actual asymptotic/cardinality
-compositions and compare implemented arithmetic with the paper claims.
+model gate. R10.2 now exports the complete classical asymptotic/cardinality
+composition. R10.3 must do the same for the SEA controller and compare
+implemented arithmetic with the paper claims.
 
 ## Exact remaining execution rounds
 
@@ -72,7 +73,7 @@ an exact counterexample, missing required premise or paper result is found.
 
 | Remaining obligation | Rounds that must discharge it | Closure evidence |
 | --- | --- | --- |
-| Both supported asymptotic bounds; reuse closed R10.1 | R10.2–R10.3 | Actual-entry asymptotic/cardinality exports and arithmetic-model comparison. |
+| Remaining SEA asymptotic; reuse closed R10.1-R10.2 | R10.3 | Actual-controller asymptotic/cardinality export and arithmetic-model comparison. |
 | Every required research-paper subset, mathematical probability amplification and paper/challenge errata | R10.4a–R10.5 | Exactly 43 paper IDs, result mappings, explicit laws/events and repaired required omissions. Together with asymptotics this closes A6e.2. |
 | Fresh combined source/name/axiom/hash verification and consistent publication | R11.1–R11.5 | Deduplicated registration, fresh combined build, release receipt and exact delegated handoff. |
 
@@ -94,7 +95,6 @@ required paper subset and final publication.
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R10.2 | Full classical selector/torsion/retry/sign/CRT budget plus R10.1. | End-to-end classical Schoof asymptotic in the declared size variable; preserve its actual cardinality theorem. Finite work alone is insufficient. |
 | R10.3 | R7–R9 actual controller and deterministic fallback. | Supported deterministic SEA-controller bound and a separate table of faster claims, each with its precise unproved availability/density/root/height premise. No fast-path success assumed in the deterministic bound. |
 | R10.4a | P1–P15 in `RESEARCH_PAPERS.md` and existing mathematics receipts. Inspect their required challenge-specific subsets only. | Fifteen explicit mappings: exact result/section, implemented manual route, theorem/receipt, domain, status and erratum. Reuse closed algebra/probability lemmas; route oracle/protocol/host gaps to the delegated ledger. |
 | R10.4b | P16–P24, including Wang P19, Naito P20 and the accepted conditional RC4 treatment. | Nine mappings, with MD4 conditions/modification paths, claimed trial laws and amplification event splits explicit. Bound wrong-or-none including exhaustion under stated laws. Empirical RC4 laws remain named hypotheses; do not restart exhaustive RC4 or invent a uniform-key theorem. |
@@ -118,14 +118,14 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **13 acceptance rounds, not 13 short agent turns**. Each must
+These are **12 acceptance rounds, not 12 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
-**Execution priority:** R10.1 is checked. Finish R10.2's complete classical
-asymptotic/cardinality package, then R10.3's deterministic controller bound
-and separate faster-claim table. Complete the full gate rather than stopping
+**Execution priority:** R10.1-R10.2 are checked. Finish R10.3's complete
+deterministic controller asymptotic/cardinality package and the separate
+faster-claim table. Complete the full gate rather than stopping
 after each helper or compiler invocation. Proceed in register order without
 routine confirmation. Keep one active mathematical frontier, use compiler
 waits for independent next-contract inspection and commit coherent verified
@@ -142,7 +142,6 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.2 | 1–2 | Complete classical asymptotic composition |
 | R10.3 | 1–2 | Deterministic controller bound versus conditional faster claims |
 | R10.4a | 0.75–1.5 | Fifteen scoped paper mappings |
 | R10.4b | 1–2.5 | Nine mappings, MD4 conditions and probability events |
@@ -155,7 +154,7 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **9.25–20 plus build waits** | Closed R10.1 retires 2–4 hours; review at R10.3/R10.5 exits |
+| **Total** | **8.25–18 plus build waits** | Closed R10.2 retires 1–2 hours; review at R10.3/R10.5 exits |
 
 ### Latest completed exit and remaining forecast
 
@@ -174,12 +173,14 @@ The complete model map supplies all original-input producers and four price
 witnesses. Exact memory failures and the larger initial-cap baseline are
 retained; R11 remains the fresh combined mathematical source build.
 
-The previous 11.25-24-hour allowance included 2-4 hours for unfinished
-R10.1. Retiring that completed gate leaves **13 rounds / 9.25-20 provisional
-focused hours plus build waits**: eight R10 and five R11. This is an
-estimate, not elapsed measurements. Review at R10.3 and R10.5. Any newly
-identified required paper mathematics needs an exact statement and explicit
-repair/forecast revision; no hidden research project is scheduled.
+R10.2 now passes 28 exact names in three modules with a fresh full
+standard-axiom query. The actual signed/canonical cardinality and complete
+work bounds are paired; source caps and development evidence are retained.
+Retiring only its completed 1-2-hour allowance from 9.25-20 leaves **12
+rounds / 8.25-18 provisional focused hours plus build waits**: seven R10
+and five R11. No measured historical active time or combined fresh source
+rebuild is claimed. Review at R10.3 and R10.5. Required new mathematics
+needs an exact statement and an explicit repair/count/forecast revision.
 
 Keep field bits, raw signed height, verification terms, effective matching
 limit, raw matching-input width, admission rounds and sampler cap explicit.
@@ -268,50 +269,32 @@ modules, all four original-input price conversions and a fresh full
 standard-axiom query. Classical degree 14 and SEA degree 29 have checked
 closed witnesses. Source checks are reused by exact hash; this is not R11.
 The complete work card is retained in the [planning history](PURE_MATH_ROUNDS_HISTORY.md).
-Next is R10.2, with all subsequent contracts below unchanged.
+R10.2 is also closed below; next is R10.3.
 
-### R10.2 — classical Schoof complexity
+## Closed R10.2: classical asymptotic and cardinality
 
-**Dependency:** R9 classical completion/budget and R10.1 conversions.
+The [complete package](SCHOOF_COMPLEXITY_WORK.md) and
+[receipt](benchmarks/schoof-complexity-source-checkpoint.json) pass **28 exact
+names in three modules**, with a fresh standard-axiom query and 2,722
+unchanged prerequisite pins. The actual original report's complete work
+has a degree-14 bound in its full signed-input radius, and a field-width
+specialization only under canonical coefficient widths and bounded public
+settings. The same report's cardinality theorem retains actual admission,
+prime-field, sampler-shape and native-domain premises.
 
-**Input anchors:** `lean/CurveOriginalFinitePrices.lean`, `lean/CurveOriginalSignedInputs.lean`, `lean/SchoofOriginalGeneratedEntry.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/CurveAuxiliarySelectionPrice.lean`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RESEARCH_PAPERS.md`.
-
-**Deliverable:** Complete classical asymptotic theorem paired with actual cardinality, signed-height dependence and a canonical-input specialization.
-
-**Validation:** Sum selection, torsion, signs, discarded recursive work and CRT in the same model; match the precise supported paper claim. A finite formula alone is insufficient.
-
-**Exit check:** A general signed-input asymptotic and a justified canonical-input specialization follow from the complete actual-entry price, with explicit size variables and constants/eventual witnesses.
-
-**Evidence:** Retain `docs/SCHOOF_COMPLEXITY_WORK.md` and
-`docs/benchmarks/schoof-complexity-source-checkpoint.json`. These are planned outputs,
-created only when the full work card passes; use exact theorem names and source hashes
-for proof rounds, checked manifests for reconciliation-only rounds.
-
-**Next:** R10.3.
-
-1. Substitute R10.1 into the complete classical budget, including actual
-   selection, all torsion/sign/component tests, retries/guards and final CRT.
-2. Prove one end-to-end asymptotic with its size variable, signed-height
-   dependence, constants/thresholds or eventual witness explicit.
-3. Pair that bound with the existing actual-cardinality result and
-   distinguish general signed input from canonical-coefficient specialization.
-4. Compare with the precise Schoof paper claim supported by this arithmetic.
-   A finite termination formula alone does not close this asymptotic exit.
-
-The exported pair must bind the **same actual entry**: its report has the
-correct cardinality on the stated valid domain, and its complete paid work
-is bounded by the derived majorant. Give the general signed-height theorem
-first. Specialize to a field-bit-only bound only after proving the
-coefficient/configuration restrictions. Export the resulting `IsBigO`
-witness and its concrete C,D (or explicit eventual threshold), not merely
-an existential fee assumption on a primitive. If the supported exponent is
-looser than the paper's, state that difference and its arithmetic cause.
+Source checks have zero diagnostics: two endpoints at 2048 MiB and 26 at
+3072 MiB. The full name query passes at 3072 MiB in 40.218 seconds. Larger
+initial full-curve caps reuse the pinned unchanged import baseline; exact
+development failures/warnings are retained. The degree-14 majorant is
+conservative; it does not certify Schoof's ninth-power paper bound. No
+native code changed or ran; R11 remains the fresh combined source build.
+The full work card is retained in the planning history. Next is R10.3.
 
 ### R10.3 — controller and faster SEA claims
 
 **Dependency:** R9 controller completion/budget and R10.1 conversions.
 
-**Input anchors:** `lean/CurveOriginalFinitePrices.lean`, `lean/CurveCanonicalSeaPrices.lean`, `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/SEAResolveCompleteWork.lean`, `docs/SEA_CONTROLLER_WORK.md`, `docs/RESEARCH_PAPERS.md`.
+**Input anchors:** `lean/CurveOriginalFinitePrices.lean`, `lean/CurveCanonicalSeaPrices.lean`, `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/SEAResolveCompleteWork.lean`, `lean/CurveArithmeticSeaEnvelope.lean`, `lean/CurveArithmeticSizeProfile.lean`, `lean/CurveArithmeticSizeAsymptotics.lean`, `docs/SEA_CONTROLLER_WORK.md`, `docs/RESEARCH_PAPERS.md`.
 
 **Deliverable:** Unconditional deterministic bound on the stated valid mathematical domain, plus a separate premise-by-premise table for faster SEA claims.
 
@@ -344,6 +327,20 @@ one row per claimed bound: source/version/result, arithmetic model,
 additional premise, exact endpoint or unproved-hypothesis status, and
 whether that premise holds for each implemented policy. Listing a
 literature exponent without this chain does not close R10.3.
+
+Concrete proof order for this round: (a) fix the checked degree-29 full
+radius certificate; (b) join `sea_complete_cost` and `sea_order_with_price`
+to that certificate for the same `SEAOriginalGeneratedEntry.compute`
+report; (c) export signed-input `IsBigO`; (d) specialize the default and
+supplied matching limits separately; (e) add the faster-claim table and
+pass the source/name gate. Reuse R10.2's thin width-asymptotic helper.
+For default matching the radius contains `p.size^2`: the existing
+`canonical_default_polynomial` gives a quadratic rebase, so degree 58 is
+the immediate conservative field-bit candidate, not degree 29. Establish
+the exact settings restrictions and coefficient in Lean before publishing
+it. A supplied limit retains both its numeric effective value and raw
+signed width, including rejected negative inputs. Do not hide either in
+a field-bit-only claim or assume a fast path succeeds.
 
 ### R10.4a — papers P1–P15
 
@@ -551,6 +548,89 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    required mathematics passes; a list of missing proofs does not close it.
 4. Commit, count the exact unpublished mathematical inventory and forecast
    the final build separately from hands-on publication work. Continue R11.1.
+
+## Result worklists for the four paper rounds
+
+These are ordered substeps inside R10.4a-d, not extra acceptance rounds.
+For each row, take its exact required scope from `RESEARCH_PAPERS.md`,
+check the pinned source result, then record the manual routes, exact Lean
+endpoints/receipt, domain and status. Reuse checked results. A paper title,
+one concrete successful fixture or a bibliography entry cannot close a
+general mathematical claim. The last column identifies a specific check,
+not permission to silently weaken the required scope.
+
+#### R10.4a result worklist
+
+| ID | Mathematics to map and check | Boundary or failure case to retain |
+| --- | --- | --- |
+| P1 | Finite CBC byte search, padding disambiguation and query bound. | Accidental longer padding; deterministic disambiguation rather than an unbudgeted likelihood claim. |
+| P2 | XOR cancellation, reuse and candidate/scoring specification. | Plaintext redundancy is not arbitrary-plaintext identifiability. |
+| P3 | MT recurrence, tempering inverse, cloning and finite seed scans. | Initialization revision and all matching seeds; period claims only if separately proved. |
+| P4 | MD4/SHA-1 iteration, strengthening and equal-length continuation. | Actual encoded lengths, suffixes and ordinary final padding. |
+| P5 | Early-exit comparison and estimator under the declared noise model. | No universal scheduling-noise tail theorem; reuse the algorithmic proof route rather than the enormous literal transcript. |
+| P6 | Modular exponentiation, agreement and special public values. | Algebraic agreement does not establish a hardness conjecture. |
+| P7 | Exact orders, subgroup residues and CRT. | Tag separation stays explicit; protected host drafts remain excluded. |
+| P8 | SRP shared-secret and zero-key algebra, finite dictionary inclusion. | Encodings, missing dictionary entries and multiple matches. |
+| P9 | RSA exponent inverses, nonunit messages and multiplicativity. | Primality law and its allocation; do not prove only the unit case. |
+| P10 | Broadcast CRT, integer cube interval and exact root. | Pairwise coprimality and reduction before extracting the integer root. |
+| P11 | Cube interval and actual lax/strict encoded-block predicates. | A specific verifier predicate, not every ASN.1 parser. |
+| P12 | DSA bad parameters and magic-signature algebra. | `0^0`, range checks and modular inverse conditions. |
+| P13 | Blinding, all three search phases, interval intersection/merge, unblinding. | Inclusive endpoints, ceilings, oracle definition and exhaustion. |
+| P14 | CBC-MAC chain identities, IV compensation, splice and state bridge. | Input-domain/IV assumptions; parser/protocol acceptance stays delegated. |
+| P15 | Manual LZSS length discrimination and byte/block boundaries. | Ambiguous guesses; distinct zlib reference and manual models. |
+
+#### R10.4b result worklist
+
+| ID | Mathematics to map and check | Boundary or failure case to retain |
+| --- | --- | --- |
+| P16 | Distinct equal-length multicollision chain and concatenated-hash construction. | Final padding and complete search/trial-law work, not just birthday expectation. |
+| P17 | Every expandable length, bridge index, suffix and target padding. | All valid lengths and exact work/space; concrete compression law remains explicit. |
+| P18 | Commit-first diamond, prefix bridge, path and final length. | Precomputation/online split and both collision/bridge exhaustion events. |
+| P19 | Wang MD4 conditions, differential path, single-/multistep modification. | Distinct blocks and ordinary padded digest collision; primitive versus step-equivalent work. |
+| P20 | Both Naito versions: repaired conditions, interference and later-round construction. | Detailed Table 7 correction, worked examples and exact trial-law status. |
+| P21 | RC4 fixed-reference scoring and finite sample arithmetic. | Accepted `H_RC4` premise, true-candidate rejection and wrong-or-none event split. |
+| P22 | Key-length-bias theorem and its actual internal correlations. | Approximation/uniform-complement premise is not an exact population gap. |
+| P23 | Extended-bias derivation and stated conditional correlations. | Retain the specific z16/z32 law actually needed; no unsupported independence. |
+| P24 | Broadcast-bias calculation and amplification under its stated law. | Distinguish empirical support, theorem premise and unconditional mathematics. |
+
+For P19-P24, calculate the complete allocated failure probability from the
+actual trial law and budget, counting rejection and exhaustion. Do not
+restart RC4 population research or an exhaustive keyspace run. A missing
+pure probability-composition lemma is repaired here; a new exact RC4
+distribution theorem is outside the adopted conditional contract.
+
+#### R10.4c result worklist
+
+| ID | Mathematics to map and check | Boundary or failure case to retain |
+| --- | --- | --- |
+| P25 | Interval walks, distances, collisions and candidate verification. | Finite bounded completion or the exact walk law and exhaustion allocation. |
+| P26 | Complete BSGS tables, prime-power digits and CRT. | Colliding representatives, prime-power coverage and the correct exponent modulus. |
+| P27 | Curve-group identities, exact orders, membership and CRT reconstruction. | Identity/point-search termination; the curve-order bonus uses algorithms, not constants. |
+| P28 | Full classical torsion/Frobenius/exceptional/residue/CRT route. | Original-input selector sufficiency and the precise R10.2 paper comparison. |
+| P29 | Hasse; Sections 5-8, specified propositions and kernel-series theorem. | Deterministic completion versus conditional faster claims; no unrelated endomorphism-ring route. |
+| P30 | Selected modular-polynomial and isogeny identities. | Actual eta/kernel implementation and Atkin provenance; no invented omnibus SEA paper. |
+| P30a | Eta multiplier/congruence invariance and source-selected exponent. | Both congruences, character and cusp/precision conventions from the checked specialization. |
+| P31 | Ladder invariant, differential formulas, conversion and twist relation. | Infinity, zero denominators, bit-width convention and both coordinate signs. |
+| P32 | ECDSA changed domain and RSA changed key with corresponding secret key. | Point order, inverses, smooth logs and generalized-CRT compatibility. |
+| P33 | The actual hidden-number equation/embedding reduction. | Background theorem's distribution/oracle does not automatically match this experiment. |
+| P34 | Scaled lattice embedding, secret vector and checked sign/readout candidates. | Separation/gap premise or finite fallback; fixture evidence is labelled as such. |
+| P35 | Input distribution, approximation and explicit success constants if transferred. | A different asymptotic algorithm does not certify our twenty-signature LLL route. |
+| P36 | Exact Gram-Schmidt, unimodular updates, rounding, swaps and Lovasz invariant. | Termination/quality for `1/4 < delta < 1`; quality alone does not guarantee key readout. |
+
+#### R10.4d result worklist
+
+| ID | Mathematics to map and check | Boundary or failure case to retain |
+| --- | --- | --- |
+| P37 | Manual AES/GHASH arithmetic and the actual counter/polynomial encoding. | Standard byte/length conventions and nonce assumptions; no implicit ideal-cipher reduction. |
+| P38 | Tag-mask cancellation, polynomial candidates and accepted new-message identity. | Candidate completeness; authentication subkey recovery is not AES-key recovery. |
+| P39 | Linearized differences, forced rows and accumulated equations. | Packed-map ranks, nullspaces and complete failure budget; challenge 65 affine extension is derived separately. |
+| P40 | Square-free, distinct/equal-degree factorization, trace and reconstruction. | Zero, inseparability and multiplicity; deterministic fallback or bounded splitter exhaustion. |
+| P40a | Both directions of Rabin irreducibility and the source loops. | All prime divisors, cached remainders and zero/constant rejection. |
+| P41 | Fault arithmetic/coefficient trace, negative observations and prefix candidates. | Mathematical historical limb/flag obligations remain distinct from delegated fault-oracle/host interpretation. |
+
+R10.4e then checks this exact 43-ID union, all required result subrows and
+the separate 66-challenge crosswalk. It does not repeat the four audits.
+R10.5 composes their accepted evidence and the two complexity packages.
 
 ## R11 — fresh combined publication and handoff
 
@@ -781,10 +861,10 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **13 remain in two
+The initial base schedule was 30 execution rounds; **12 remain in two
 milestones** after R7.4a-c, R7.5, the complete R8 milestone, R9.1, R9.2a,
-the complete R9 milestone and R10.1. C1 is retired without activation. C2 is inactive; it adds one
-precisely scoped round, making 14 remaining, only if its recorded trigger
+the complete R9 milestone and R10.1-R10.2. C1 is retired without activation. C2 is inactive; it adds one
+precisely scoped round, making 13 remaining, only if its recorded trigger
 occurs. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit

@@ -1,0 +1,40 @@
+'Cryptopals.CurveArithmeticSizeAsymptotics.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveArithmeticSizeAsymptotics.unshifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.degree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.radius_positive' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.unshifted_price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_radius' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.price_family_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.unshifted_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.order_and_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_order_and_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofOriginalComplexity.canonical_residue_order_and_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.order_and_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.signed_shifted_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.signed_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.signed_order_and_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.original_growth_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.canonical_coefficient_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.canonical_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.field_width_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.canonical_shifted_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.canonical_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SchoofComplexityFamilies.canonical_order_and_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -76,6 +76,15 @@ def check() -> dict:
         'R10.4d': {'P' + str(i) for i in range(37, 42)} | {'P40a'},
     }
     assert {key: set(value) for key, value in paper_partition.items()} == expected_partition
+    result_worklists = plan.split('## Result worklists for the four paper rounds', 1)[1].split('## R11 ', 1)[0]
+    result_rows = []
+    for round_id, required_ids in paper_partition.items():
+        section = result_worklists.split('#### ' + round_id + ' result worklist', 1)[1].split('#### ', 1)[0]
+        rows = re.findall(r'^\| (P\d+a?) \| ([^|\n]+) \| ([^|\n]+) \|$', section, re.M)
+        assert [row[0] for row in rows] == required_ids, (round_id, 'Result worklist order/coverage')
+        assert all(len(claim.strip()) >= 30 and len(boundary.strip()) >= 30 for _, claim, boundary in rows)
+        result_rows.extend(rows)
+    assert len(result_rows) == 43
     tasks = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[1]
     task_ids = re.findall(r'^\| (E[1-4]|F) \|', tasks, re.M)
     assert task_ids == ['E1', 'E2', 'E3', 'E4', 'F'], 'Current bottleneck work order'
@@ -85,9 +94,13 @@ def check() -> dict:
     if arithmetic_open:
         assert task_totals == [Decimal(value) for value in allowances[ids.index('R10.1')]]
     else:
-        assert ids[0] == 'R10.2' and '## Closed R10.1' in plan
+        assert '## Closed R10.1' in plan
         model = json.loads((ROOT / 'docs/benchmarks/curve-arithmetic-model-source-checkpoint.json').read_text(encoding='utf8'))
         assert model['passed'] and model['completeR101'] and not model['completeGoal']
+        if ids[0] != 'R10.2':
+            assert ids[0] == 'R10.3' and '## Closed R10.2' in plan
+            classical = json.loads((ROOT / 'docs/benchmarks/schoof-complexity-source-checkpoint.json').read_text(encoding='utf8'))
+            assert classical['passed'] and classical['completeR102'] and not classical['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
@@ -117,7 +130,8 @@ def check() -> dict:
                 currentArithmeticOrderedTasks=task_ids if arithmetic_open else [],
                 remainingArithmeticOrderedTasks=['E3', 'E4', 'F'] if arithmetic_open else [],
                 closedR101=not arithmetic_open,
-                exactPaperPartition=paper_partition,
+                closedR102='R10.2' not in ids,
+                exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,
                 localLinksValid=True,

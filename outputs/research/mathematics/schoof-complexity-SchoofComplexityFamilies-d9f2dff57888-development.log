@@ -1,0 +1,87 @@
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:22:26: error: Type mismatch
+  true
+has type
+  Bool
+but is expected to have type
+  ?m.4 n → ℕ → Bool
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:26:35: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:33:33: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:36:21: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:40:40: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:45:23: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:49:29: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:51:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:56:33: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:59:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:64:40: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:69:32: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:75:46: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:81:41: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:96:39: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:101:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:105:7: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:107:39: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:110:43: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:119:35: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:125:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:129:49: error(lean.unknownIdentifier): Unknown identifier `Family`
+
+Note: It is not possible to treat `Family` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\SchoofComplexityFamilies.lean:138:4: error(lean.unknownIdentifier): Unknown identifier `canonical_isBigO`

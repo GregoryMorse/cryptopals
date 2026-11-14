@@ -1,7 +1,38 @@
 # Mathematics-first work queue
 
+## Current classical-complexity exit and mathematical plan - 2026-11-14
 
-## Complete R10.1 arithmetic model and remaining plan - 2026-11-14
+**R0-R9 / A6e.1 and R10.1-R10.2 are source-closed on their stated domains.**
+The [new classical package](SCHOOF_COMPLEXITY_WORK.md) passes **28 exact
+names in three modules**, a fresh standard-axiom query and 2,722 unchanged
+prerequisite pins. The same actual report has its cardinality result and
+a complete degree-14 signed-input work bound; the canonical field-width
+specialization requires bounded public settings. Primality, actual
+admission, sampler shape and native-domain premises remain explicit.
+The conservative degree-14 majorant does not certify the paper's
+ninth-power bound. Source checks have zero diagnostics; the thin helper
+uses 2048 MiB, the full-curve modules/query 3072 MiB by pinned import-baseline
+reuse. The query takes 40.218 seconds. Prior sources/native evidence are
+reused by exact hash; no native code changed or ran. All six delegated
+hashes match. No owned compiler is live. Published combined baseline
+remains 8,691; R11 owns the fresh combined source build.
+
+**12 acceptance rounds remain: seven R10 and five R11. Next: R10.3.**
+The [detailed plan](PURE_MATH_ROUNDS.md) covers every remaining mathematical
+obligation, existing inputs, ordered tasks, exact exits and evidence.
+It now includes 43 individual paper-result/boundary worklist rows. Finish
+SEA's deterministic controller bound and separate conditional faster claims,
+then the four scoped paper audits, complete 66-challenge probability/errata
+reconciliation, A6e.2 and final combined publication/handoff.
+
+Retiring only R10.2's 1-2-hour allowance leaves **8.25-18 provisional focused
+hours plus builds**. Reforecast at R10.3/R10.5; new required mathematics
+needs an exact repair and explicit count/forecast revision. C2 is inactive.
+Pure mathematics only; protected host/protocol work stays delegated.
+Conditional laws remain theorem premises. A6e.2 and the whole 1-66 goal
+remain open. Older dated notices below retain their historical scope.
+
+## Historical complete R10.1 arithmetic model and plan - 2026-11-14
 
 **R0-R9 / A6e.1 and R10.1 are source-closed on their stated mathematical domains.**
 The [full arithmetic model](CURVE_ARITHMETIC_MODEL_WORK.md) passes a fresh

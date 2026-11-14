@@ -10,8 +10,9 @@ fresh full 711-name standard-axiom query across 70 modules. Both original
 entries have complete finite arithmetic prices and general signed/canonical
 cardinality results. **A6e.1 is closed** on the stated mathematical domains.
 The [complete R10.1 model](CURVE_ARITHMETIC_MODEL_WORK.md) now passes 304
-exact names and all four original-input price bounds. Continue **R10.2**
-in the [detailed plan](PURE_MATH_ROUNDS.md): 13 acceptance rounds remain.
+exact names and all four original-input price bounds. The [R10.2 classical package](SCHOOF_COMPLEXITY_WORK.md) also passes 28
+exact names. Continue **R10.3** in the [detailed plan](PURE_MATH_ROUNDS.md):
+12 acceptance rounds remain.
 A6e.2 and whole SEA/1-66 acceptance remain open.
 
 This closes the actual selected-prefix controller's value and complete
