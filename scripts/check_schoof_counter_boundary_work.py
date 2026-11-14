@@ -87,7 +87,7 @@ def harness(work):
     native += "}\nstatic class NativeCounter {\n"
     for signature in (
         "    private static int NextPrime(",
-        "    private static int TraceModPrime(",
+        "    internal static int TraceModPrime(",
         "    private static int TraceOnComponent(",
         "    private static int TraceOnComponentWithoutSplit(",
         "    private static SchoofCount CountWithResidues(",
@@ -117,7 +117,7 @@ static class Observe {
   internal static void Add(string kind,params BigInteger[] values)=>Events.Add(new{kind,values=values.Select(x=>x.ToString()).ToArray()});
 }
 static class Arithmetic {
-  internal static bool IsProbablePrime(BigInteger value) {
+  internal static bool IsProbablePrime(BigInteger value, bool manual=false) {
     // Explicit exact reference predicate at the priced external boundary.
     Observe.Add("predicate",value);
     if(value<2)return false;

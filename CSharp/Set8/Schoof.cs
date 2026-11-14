@@ -864,21 +864,24 @@ internal static class Schoof
     private static SchoofCount CountWithResidues(BigInteger a, BigInteger b, BigInteger field,
         Func<BigInteger, BigInteger, BigInteger, int, int> traceResidue,
         Action<int, int>? progress = null, bool elementaryBound = false,
-        bool oddPrimesOnly = false)
+        bool oddPrimesOnly = false, bool manualArithmetic = false)
     {
-        if (field < 5 || !Arithmetic.IsProbablePrime(field))
+        if (field < 5 || !(manualArithmetic
+                ? Arithmetic.IsProbablePrime(field, manual: true)
+                : Arithmetic.IsProbablePrime(field)))
             throw new ArgumentException("Field must be prime and at least five.");
         if (NumberTheory.Mod(4 * BigInteger.Pow(a, 3) + 27 * BigInteger.Pow(b, 2), field) == 0)
             throw new ArgumentException("Curve must be nonsingular.");
         BigInteger bound = elementaryBound ? field : 2 * OrderCertificates.IntegerSqrt(field) + 2;
         int[]? prefix = oddPrimesOnly ? SchoofPrimes.SelectOdd(field, bound) : null;
+        Func<int, int> findNextPrime = manualArithmetic ? SchoofPrimes.NextPrime : NextPrime;
         BigInteger modulus = 1, trace = 0;
         int prime = 2;
         List<(int Prime, int Residue)> residues = [];
         while (modulus <= 2 * bound)
         {
             if (prefix is not null) prime = prefix[residues.Count];
-            if (prime == field) { prime = NextPrime(prime); continue; }
+            if (prime == field) { prime = findNextPrime(prime); continue; }
             int residue = traceResidue(a, b, field, prime);
             if (residue < 0 || residue >= prime)
                 throw new ArithmeticException(
@@ -889,7 +892,7 @@ internal static class Schoof
                 NumberTheory.Mod((residue - trace) * NumberTheory.Inverse(modulus, prime), prime),
                 modulus * prime);
             modulus *= prime;
-            if (prefix is null) prime = NextPrime(prime);
+            if (prefix is null) prime = findNextPrime(prime);
         }
         if (trace > bound) trace -= modulus;
         if (BigInteger.Abs(trace) > (elementaryBound
@@ -899,16 +902,18 @@ internal static class Schoof
     }
 
     internal static SchoofCount Count(BigInteger a, BigInteger b, BigInteger field,
-        Action<int, int>? progress = null) =>
-        CountWithResidues(a, b, field, TraceModPrime, progress);
+        Action<int, int>? progress = null, bool manual = false) =>
+        CountWithResidues(a, b, field, TraceModPrime, progress, manualArithmetic: manual);
 
     internal static SchoofCount CountElementary(BigInteger a, BigInteger b, BigInteger field,
-        Action<int, int>? progress = null) =>
-        CountWithResidues(a, b, field, TraceModPrime, progress, elementaryBound: true);
+        Action<int, int>? progress = null, bool manual = false) =>
+        CountWithResidues(a, b, field, TraceModPrime, progress, elementaryBound: true,
+            manualArithmetic: manual);
 
     internal static SchoofCount CountOdd(BigInteger a, BigInteger b, BigInteger field,
-        Action<int, int>? progress = null) =>
-        CountWithResidues(a, b, field, TraceModPrime, progress, oddPrimesOnly: true);
+        Action<int, int>? progress = null, bool manual = false) =>
+        CountWithResidues(a, b, field, TraceModPrime, progress, oddPrimesOnly: true,
+            manualArithmetic: manual);
 
     internal static SchoofCount CountWithLevelThreeElkies(
         BigInteger a, BigInteger b, BigInteger field) =>

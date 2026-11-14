@@ -24,7 +24,8 @@ from Python.Set8.division_polynomials import (
     normalize,
     power_mod,
 )
-from Python.Set8.number_theory import inverse
+from Python.Set8.number_theory import integer_sqrt_manual, inverse
+from Python.Set8.schoof_primes import next_prime as next_prime_manual
 from Python.Set8.schoof_primes import select_odd_auxiliaries
 
 
@@ -548,15 +549,24 @@ def _count_points_with_residues(
     progress: Callable[[int, int], None] | None = None,
     elementary_bound: bool = False,
     odd_primes_only: bool = False,
+    manual_arithmetic: bool = False,
 ) -> PointCountCertificate:
     """CRT recovery with either the Hasse or elementary trace interval."""
-    if field < 5 or not is_probable_prime(field):
+    if field < 5 or not (
+        is_probable_prime(field, manual=True)
+        if manual_arithmetic
+        else is_probable_prime(field)
+    ):
         raise ValueError("field must be a prime of at least 5")
     if (4 * a**3 + 27 * b**2) % field == 0:
         raise ValueError("singular curve")
-    root = integer_root(field, 2) if odd_primes_only else isqrt(field)
+    if odd_primes_only:
+        root = integer_root(field, 2)
+    else:
+        root = integer_sqrt_manual(field) if manual_arithmetic else isqrt(field)
     bound = field if elementary_bound else 2 * root + 2
     prefix = select_odd_auxiliaries(field, bound) if odd_primes_only else None
+    find_next_prime = next_prime_manual if manual_arithmetic else _next_prime
     modulus = 1
     trace = 0
     prime = 2
@@ -565,7 +575,7 @@ def _count_points_with_residues(
         if prefix is not None:
             prime = prefix[len(residues)]
         if prime == field:
-            prime = _next_prime(prime)
+            prime = find_next_prime(prime)
             continue
         residue = trace_residue(a, b, field, prime)
         if not 0 <= residue < prime:
@@ -578,7 +588,7 @@ def _count_points_with_residues(
         ) % (modulus * prime)
         modulus *= prime
         if prefix is None:
-            prime = _next_prime(prime)
+            prime = find_next_prime(prime)
     # A modulus wider than twice the selected interval gives one trace.
     if trace > bound:
         trace -= modulus
@@ -594,9 +604,13 @@ def count_points_schoof(
     b: int,
     field: int,
     progress: Callable[[int, int], None] | None = None,
+    *,
+    manual: bool = False,
 ) -> PointCountCertificate:
-    """Recover #E(F_p) from Schoof residues and the Hasse bound."""
-    return _count_points_with_residues(a, b, field, _trace_mod_prime, progress)
+    """Recover #E(F_p); manual=True uses proved root and bounded prime loops."""
+    return _count_points_with_residues(
+        a, b, field, _trace_mod_prime, progress, manual_arithmetic=manual
+    )
 
 
 def count_points_schoof_elementary(
@@ -604,10 +618,13 @@ def count_points_schoof_elementary(
     b: int,
     field: int,
     progress: Callable[[int, int], None] | None = None,
+    *,
+    manual: bool = False,
 ) -> PointCountCertificate:
     """Use the Lean-proved elementary interval [-p, p] for CRT stopping."""
     return _count_points_with_residues(
-        a, b, field, _trace_mod_prime, progress, elementary_bound=True
+        a, b, field, _trace_mod_prime, progress, elementary_bound=True,
+        manual_arithmetic=manual,
     )
 
 
@@ -616,8 +633,11 @@ def count_points_schoof_odd(
     b: int,
     field: int,
     progress: Callable[[int, int], None] | None = None,
+    *,
+    manual: bool = False,
 ) -> PointCountCertificate:
     """Use the manual square root and exact odd-prime prefix of the Lean model."""
     return _count_points_with_residues(
-        a, b, field, _trace_mod_prime, progress, odd_primes_only=True
+        a, b, field, _trace_mod_prime, progress, odd_primes_only=True,
+        manual_arithmetic=manual,
     )
