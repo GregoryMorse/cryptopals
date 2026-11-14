@@ -62,6 +62,7 @@ def check() -> dict:
                  'CURVE_ELKIES_RETRY_INPUT_PRICES_WORK',
                  'CURVE_CHECKED_ATTEMPT_INPUT_PRICES_WORK', 'CURVE_ATKIN_SCAN_INPUT_PRICES_WORK',
                  'CURVE_ATKIN_PARENT_INPUT_PRICES_WORK', 'CURVE_RESIDUE_INPUT_BOUNDS_WORK',
+                 'CURVE_STATE_INPUT_BOUNDS_WORK',
                  'PURE_MATH_ROUNDS_HISTORY']:
         path = ROOT / 'docs' / (name + '.md')
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):

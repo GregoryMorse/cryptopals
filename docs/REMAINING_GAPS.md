@@ -1,40 +1,39 @@
 # Remaining work, in challenge order
 
-## Full per-auxiliary round exit and remaining plan - 2026-11-14
+## Global state round exit and remaining plan - 2026-11-14
 
-**17 acceptance rounds remain: three R9, nine R10 and five R11.**
-The [authoritative plan](PURE_MATH_ROUNDS.md) gives each round existing
-input anchors, ordered tasks, deliverables, validation and an exact exit.
-R0-R8, R9.1, R9.2a and now **R9.2b are source-closed**.
+**16 acceptance rounds remain: two R9, nine R10 and five R11.**
+The [authoritative plan](PURE_MATH_ROUNDS.md) has an existing-input anchor,
+four ordered steps, deliverable, exact acceptance check and evidence path
+for every remaining round. R0-R8 and R9.1-R9.3 are source-closed.
 
-The [full per-auxiliary receipt](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md)
-passes **407 distinct endpoints in 38 modules**, with a fresh full
-exact-name standard-axiom query and 2,641 unchanged prerequisite pins.
-It covers complete original-input root/kernel/regular/quotient/Frobenius/
-retry prices, both full fast parents, fresh classical residues, exact
-certification and the actual complete per-auxiliary step/counter budgets.
-The last four components add 153 endpoints in fourteen modules. Source
-checks have zero diagnostics; the full query passed at 3072 MiB after its
-retained exact-source 2048 MiB failure. This is a full round query, not
-R11's fresh combined mathematical source build; published baseline stays
-8,691. The three non-overlapping R9 audit sets total 633 endpoints in 62
-modules, without a fresh combined 633-name query.
+The [R9.3 global state receipt](CURVE_STATE_INPUT_BOUNDS_WORK.md) passes
+**41 endpoints in four modules**, with a fresh literal-name standard-axiom
+query and 2,691 unchanged prerequisites. Actual state/cache/CRT widths,
+guarded signed lists, matching preparation and both complete core prices
+are bounded from original inputs. Final source checks have zero diagnostics
+at 3072 MiB after retained exact-source 2048 MiB failures; the full query
+passed in 23.040 seconds. No compiler is live. R9.2b's complete 407-endpoint
+per-auxiliary receipt remains pinned and unchanged.
 
-**Next: R9.3.** Consume the checked per-call prices at the actual global
-leaf sums; finish retained cache/CRT/table/scalar/resolve lifetime joins.
-R9.4-5 still owe both complete original-input finite budgets and A6e.1.
-R10 still owes supported complexity, every one of 43 paper scopes, complete
-probability event splits and errata; R11 owns combined publication.
-The remaining provisional allowance is **12.75-28 focused hours plus build
-waits**, retiring only the completed R9.2b allowance. It is not a reset or
-measured historical time; reforecast at R9.5. C2 was not activated.
+The four non-overlapping R9 audit sets total 674 endpoints in 66 modules
+(90+136+407+41); no fresh combined 674-name query is claimed. Published
+combined baseline stays 8,691. R11 owns the fresh combined source build.
 
-The selected-generator allocation theorem keeps its explicit domain;
-other whole-controller native bounds remain scheduled. Prime-field
-validity remains a mathematical premise; mixed host/protocol/distribution
-obligations remain delegated. A6e.1/A6e.2, whole SEA/1-66 and the full goal
-stay open. Pure mathematics only; all six delegated files remain unchanged
-and unexecuted. No compiler is live. Older dated notices below are historical.
+**Next: R9.4.** Join original admission and selector costs to the checked
+complete controller/classical prices, preserving general signed input,
+canonical specializations and explicit representability domains. R9.5
+must accept the complete producer graph before A6e.1 closes. R10 covers
+supported complexity, all 43 paper scopes, probability composition and
+errata; R11 covers publication and the exact delegated handoff.
+
+Retire only R9.3's completed 1-3-hour allowance: **11.75-25 provisional
+focused hours plus build waits** remain. Other allowances are unchanged;
+reforecast at R9.5. The selected-generator allocation theorem is not a
+proof of every native allocation. Prime-field validity remains a premise;
+mixed host/protocol/distribution obligations remain delegated. A6e.1/A6e.2,
+whole SEA/1-66 and the goal remain open. C2 is inactive. All six delegated
+files remain unchanged and unexecuted. Older notices below are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 

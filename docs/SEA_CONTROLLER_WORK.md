@@ -9,11 +9,12 @@ milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
 selection and original admission. R9.1 is [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md), as are
 [R9.2a generator prices](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) and
 [R9.2b complete per-auxiliary prices](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md).
-The latter has 407 endpoints in 38 modules and a fresh full exact-name
-standard-axiom query. Continue **R9.3** in the
-[detailed remaining plan](PURE_MATH_ROUNDS.md): 17 acceptance rounds remain.
-Global state/lifetime substitution and both complete finite budgets still
-belong to R9; A6e.1/A6e.2 and whole SEA/1-66 acceptance remain open.
+The latter has 407 endpoints in 38 modules. [R9.3 global state/core prices](CURVE_STATE_INPUT_BOUNDS_WORK.md)
+now closes 41 more endpoints in four modules, with a fresh full exact-name
+standard-axiom query. Continue **R9.4** in the
+[detailed remaining plan](PURE_MATH_ROUNDS.md): 16 acceptance rounds remain.
+Both actual original-entry finite budgets and complete graph acceptance
+still belong to R9; A6e.1/A6e.2 and whole SEA/1-66 acceptance remain open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,

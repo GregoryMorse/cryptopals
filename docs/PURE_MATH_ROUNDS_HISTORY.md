@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R9.2b on 2026-11-14. These are completed work cards and
+Archived through R9.3 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 17-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 16-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -686,3 +686,48 @@ to stop after a helper file.
 | Atkin parent | Bound each actual summand of `SEAAtkinParentProgram.budget`: prelude, generated specialization, degree work, whole program, public candidates and finish. Reuse closed Atkin algebra and the R9.2a generator price. | Rejecting degree/factorization paths, complete signed candidates, retained work and any exact fallback remain covered; no observed factorization or successful candidate supplies an input bound. |
 | Classical division polynomials and retries | Use the proved `degree(psi_ell)<=ell^2`, canonical-length/height suppliers, actual modulus degree and retry-tree potential to bound the complete fresh residue price. | Prime-to-characteristic guards, reducer switch, every proper-factor child and abandoned parent work. Derive bounds on the existing shape-based `SchoofFiniteBudgetCap`; do not replace execution by a new maximum over whole runs. |
 | Exact certification and complete per-auxiliary composition | Bound `SEAObservationExactCertificationWork.freshBudget` using the complete classical residue envelope. Substitute the preceding results into actual `SEAObservationStepWork.budget` and `SchoofCounterResidueWork.budget`. Export only named global state leaves to R9.3. | All fallback branches and actual call multiplicities paid; no free successful root, kernel, trace, callback or uncharged reconstruction. |
+
+## R9.3 completed exit - 2026-11-14
+
+The full round passes 41 endpoints/four modules and a fresh literal-name
+standard-axiom query, with 2,691 pinned prerequisites. Final source
+checks use 3072 MiB after exact-source 2048 MiB failures. The final source
+passes total 102.737 compiler seconds; query 23.040 seconds. Active
+development was not measured. See [the proof map](CURVE_STATE_INPUT_BOUNDS_WORK.md).
+Retire only the completed 1-3-hour allowance: the current queue is
+16 acceptance rounds / 11.75-25 provisional focused hours plus build waits.
+The following is the completed card, preserving its original exit and Next.
+
+### R9.3 — retained state, tables and unreduced integers
+
+**Dependency:** R9.1–R9.2b and retained-state potentials from component receipts.
+
+**Input anchors:** `lean/CurveObservationInputPrices.lean`, `lean/CurveClassicalRetryInputPrices.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/SEAObservationCacheWork.lean`, `lean/SEAAtkinDegreeCacheWork.lean`, `lean/SEACrtCombinationWork.lean`, `lean/SEAMatchingTableWork.lean`, `lean/CurveAuxiliaryCrtPrice.lean`, `lean/CurveAuxiliaryResolvePrices.lean`, `lean/CurveAuxiliaryScalarPrices.lean`.
+
+**Deliverable:** Global cache-extension/storage, table/combination, CRT, signed-lift and scalar-operand envelopes in original `p,a,b` and public limits.
+
+**Validation:** Charge caches across their actual lifetime, fresh local objects and discarded attempts. Retain raw signed height and the matching precheck before constructed-list bounds.
+
+**Exit check:** Every global state leaf exported by R9.2b has a producer theorem in original inputs and a named consumer in the complete controller/classical prices. No retained extension is charged twice or omitted.
+
+**Evidence:** Retain `docs/CURVE_STATE_INPUT_BOUNDS_WORK.md` and
+`docs/benchmarks/curve-state-input-bounds-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R9.4.
+
+1. Start at `CurveAuxiliarySeaPrice.leafSum` and
+   `CurveAuxiliaryClassicalPrice.residueSum`. Consume R9.2b's complete
+   step/counter/fresh-residue prices using actual selected-count bounds;
+   preserve the conditional exact-refinement fee. Join global cache
+   extents to retained-state potentials and actual requests. Local Atkin
+   growth and local retry parents are already fully priced.
+2. Substitute generated relation/observation widths into CRT products,
+   signed lifts, scalar operands, combination counts, tables and copies.
+   Retain the actual matching precheck before bounding constructed lists.
+3. Track unreduced signed input heights `h`, abandoned fast attempts,
+   exact fallback and every retained temporary; separate fresh local
+   per-prime objects from genuinely retained caches.
+4. Export the global operand/storage bounds used by R9.4, with each
+   parameter linked to a checked producer rather than an observed array.

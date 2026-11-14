@@ -1,0 +1,73 @@
+'Cryptopals.CurveGlobalStateInputBounds.rows_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.selected_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.counts_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.cache_entry_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.stored_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.retained_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.product_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.candidate_count_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.singleton_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.pending_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.cache_read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.original_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalStateInputBounds.completed_state_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalLeafInputPrices.refinement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalLeafInputPrices.sea_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalLeafInputPrices.classical_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalLeafInputPrices.verified_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalLeafInputPrices.unverified_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.prelude_exact' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.resolve_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.finish_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.transition_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.refinement_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.controller_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.classical_target_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.classical_extra_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.classical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.complete_classical_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalControllerInputPrices.classical_order_with_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.ordinary_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.pending_row_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.pending_operand_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.residue_operand_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.group_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.group_modulus_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.guarded_preparation_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.accepted_signed_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveGlobalTransientInputBounds.singleton_matching_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

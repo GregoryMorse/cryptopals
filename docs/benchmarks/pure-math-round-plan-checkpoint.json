@@ -1,36 +1,22 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 17,
-  "detailedWorkCards": 17,
+  "remainingExecutionRounds": 16,
+  "detailedWorkCards": 16,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    12.75,
-    28.0
+    11.75,
+    25.0
   ],
-  "inputAnchorFiles": 44,
-  "explicitExitChecks": 17,
+  "inputAnchorFiles": 38,
+  "explicitExitChecks": 16,
   "roundContracts": [
-    {
-      "round": "R9.3",
-      "inputAnchors": [
-        "lean/CurveObservationInputPrices.lean",
-        "lean/CurveClassicalRetryInputPrices.lean",
-        "lean/CurveAuxiliarySeaPrice.lean",
-        "lean/CurveAuxiliaryClassicalPrice.lean",
-        "lean/SEAObservationCacheWork.lean",
-        "lean/SEAAtkinDegreeCacheWork.lean",
-        "lean/SEACrtCombinationWork.lean",
-        "lean/SEAMatchingTableWork.lean",
-        "lean/CurveAuxiliaryCrtPrice.lean",
-        "lean/CurveAuxiliaryResolvePrices.lean",
-        "lean/CurveAuxiliaryScalarPrices.lean"
-      ],
-      "exitCheck": "Every global state leaf exported by R9.2b has a producer theorem in original inputs and a named consumer in the complete controller/classical prices. No retained extension is charged twice or omitted."
-    },
     {
       "round": "R9.4",
       "inputAnchors": [
+        "lean/CurveGlobalControllerInputPrices.lean",
+        "lean/CurveGlobalTransientInputBounds.lean",
+        "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md",
         "lean/CurveAuxiliaryOriginalPrices.lean",
         "lean/SchoofOriginalGeneratedEntry.lean",
         "lean/SEAOriginalGeneratedEntry.lean",
@@ -203,15 +189,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T08:54:22.956858+00:00",
+  "recordedAtUtc": "2026-11-14T09:24:01.121534+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R9.3",
+  "nextExecutionRound": "R9.4",
   "statePlanningProjection": {
-    "planSha256": "54c3f72de2e2c429a33318f20584bcc5a52876a0e2c87400b6f47498c896e1b3",
-    "nextExecutionRound": "R9.3",
-    "remainingExecutionRounds": 17,
+    "planSha256": "ae1e4ba7cd8c9d1b6499c2254650c7bf4107fa16a3b73136c03ae4cdcf8e4c3d",
+    "nextExecutionRound": "R9.4",
+    "remainingExecutionRounds": 16,
     "executionRoundIds": [
-      "R9.3",
       "R9.4",
       "R9.5",
       "R10.1",
@@ -230,8 +215,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      12.75,
-      28
+      11.75,
+      25
     ],
     "paperInventoryIds": [
       "P1",
@@ -281,32 +266,33 @@
     "completedR9ExecutionRounds": [
       "R9.1",
       "R9.2a",
-      "R9.2b"
+      "R9.2b",
+      "R9.3"
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "54c3f72de2e2c429a33318f20584bcc5a52876a0e2c87400b6f47498c896e1b3",
-    "docs/PURE_MATH_NEXT.md": "35fe19a212d1e2e4a082b3cb9ef916144d6d6d97b0fbc68639d7177bd3f31c6b",
-    "docs/MATHEMATICAL_GAPS.md": "c1060478e982e29679d90498b7a8309f7f846213ce9cf3c59faf1fa11e9b45fc",
-    "docs/REMAINING_GAPS.md": "1dba7512d6fb48a439a0942cfbed5f952ab205b90263795a47b8ecb9872481b4",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "4c00a6f266ea76e47f57088ab0be313a26e195241584ba338df9f7ba8cafe67e",
+    "docs/PURE_MATH_ROUNDS.md": "ae1e4ba7cd8c9d1b6499c2254650c7bf4107fa16a3b73136c03ae4cdcf8e4c3d",
+    "docs/PURE_MATH_NEXT.md": "a5a42c5485936d780341ad4370b8a5c4fb4b12ad885d88772e59cf4c60e86252",
+    "docs/MATHEMATICAL_GAPS.md": "bec36ec86632756403bda055bb3e21b76d2ad74aac1de73a671660f8203811fc",
+    "docs/REMAINING_GAPS.md": "5a9392c822a8132b0f3cd161683bfe3490dbb82cdb50b5a140234ccfa92ac257",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "a6858f6a0f794cef09ee652f847154cfed35d53651bc5c861c1a42c2ee93f29c",
     "docs/RESEARCH_PAPERS.md": "ea838d1d7a67cb2e5fe13e7d9f98f3177ce170b76c005c8298a152f03d8d7e7d",
-    "docs/SEA_CONTROLLER_WORK.md": "3f6fc31e174f02e6bbfb8a3a0b1e96ffa4021df39f1eca4a52cfc719edf72cf9",
+    "docs/SEA_CONTROLLER_WORK.md": "ecfa2a3887bec356c26eebe180da8464f109be9199ad630ff9c75e42b3e6c281",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "f952f2b84269c4f8006a733a19b14c4121257e9edcd10c3ec330192aebbeb8ed",
-    "outputs/research/mathematics/snapshot_round_plan.py": "32275f3429766ffd27a4091f92d2d7f36b857a3249f468d02dcb13c71dbe8f67",
-    "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json": "375f586709062b0829275da4c9e8f6714291bca727864a5a0fcca53cd0b70d6d",
-    "docs/CURVE_RESIDUE_INPUT_BOUNDS_WORK.md": "698317ad5d37176d8c787baf55ee74d4bf07bfa3d015cc8d88a2ce145bb59978"
+    "scripts/check_pure_math_round_plan.py": "d6612cfdb554d02caba35f44653373707dc81ecd8d056907411e3552761b8697",
+    "outputs/research/mathematics/snapshot_round_plan.py": "f679213e6285074fe5d8bc6cc9cce25a2870f6683b000c7d8a9e94c1aca1b237",
+    "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json": "b1833d50c1c51ac5b182d6747bda033a3e92dff33742ab57d42c9322cea285b3",
+    "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md": "fd3526cc78e0a438feae52c68fbdd3c83ac7ed40a90efe214c9c3165e682d98c"
   },
-  "sourceCheckpointCommit": "d259fdc020fafbf6ba485c93a35794e27a34a579",
+  "sourceCheckpointCommit": "d320863efba6539c7a5c954a39a5099508013553",
   "milestoneRemainingExecutionRounds": {
-    "R9": 3,
+    "R9": 2,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_RESIDUE_INPUT_BOUNDS_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_STATE_INPUT_BOUNDS_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -319,6 +305,7 @@
   "completeR91": true,
   "completeR92a": true,
   "completeR92b": true,
+  "completeR93": true,
   "completeMathematics": false,
   "completeGoal": false
 }

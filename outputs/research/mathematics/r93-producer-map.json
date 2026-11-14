@@ -1,0 +1,188 @@
+{
+  "round": "R9.3",
+  "originalInputs": [
+    "p",
+    "signed a,b",
+    "declared classical field/coefficient height",
+    "host policy",
+    "elementary/odd-only policy",
+    "matching limit",
+    "verification limit",
+    "verifyObservations"
+  ],
+  "parameters": {
+    "N": "p.size+6",
+    "B": "16384+16*p.size",
+    "M": "SchoofOddSelectorPublic.curveCutoff p",
+    "W": "1+N*B.size",
+    "H": "max(p.size,max(abs(a).size,abs(b).size))+4",
+    "Wglobal": "1+N*M.size; complete prices reuse the already proved R9.1 envelope, which is also an original-field function."
+  },
+  "globalFamilies": [
+    {
+      "source": "lean/SEAObservationCacheWork.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalStateInputBounds.counts_bound",
+        "Cryptopals.CurveGlobalStateInputBounds.cache_entry_bounds",
+        "Cryptopals.CurveGlobalStateInputBounds.cache_read_bound",
+        "Cryptopals.CurveGlobalStateInputBounds.retained_cells",
+        "Cryptopals.CurveGlobalTransientInputBounds.ordinary_widths",
+        "Cryptopals.CurveGlobalLeafInputPrices.sea_sum_bound"
+      ],
+      "reusedSources": [
+        "lean/SEAObservationCacheWork.lean",
+        "lean/SEAControllerCollectionTotalWork.lean",
+        "lean/SEAControllerRefinementTotalWork.lean",
+        "lean/CurveAuxiliarySeaPrice.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "controllerPrice -> N*(transitionPrice+refinementPrice), plus actual complete leaf sums",
+      "lifetime": "Actual R7 prefix/refinement schedules; verified exact observations avoid a second fresh refinement fee. Global cache writes and local per-prime factories are distinct; local Atkin extension/retry work is already in R9.2b."
+    },
+    {
+      "source": "lean/SEACrtCombinationWork.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalStateInputBounds.rows_bound",
+        "Cryptopals.CurveGlobalStateInputBounds.product_bits",
+        "Cryptopals.CurveGlobalStateInputBounds.candidate_count_bits",
+        "Cryptopals.CurveGlobalStateInputBounds.singleton_parameters",
+        "Cryptopals.CurveGlobalTransientInputBounds.group_bounds",
+        "Cryptopals.CurveGlobalTransientInputBounds.group_modulus_bits",
+        "Cryptopals.CurveGlobalTransientInputBounds.guarded_preparation_cost",
+        "Cryptopals.CurveGlobalTransientInputBounds.accepted_signed_lists"
+      ],
+      "reusedSources": [
+        "lean/SEACrtCombinationWork.lean",
+        "lean/SEAUniformCrtPreparation.lean",
+        "lean/SEACrtPreparationProgram.lean",
+        "lean/CurveAuxiliaryScalarPrices.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "controllerPrice -> resolvePrice -> SEAUniformResolvePrices.price -> guarded preparation",
+      "lifetime": "Ordering/partition/precheck are paid for every reached call. Construction occurs only after the actual guard; returned lists have total length <= public limit. Product bit bounds do not assume favorable candidate counts."
+    },
+    {
+      "source": "lean/SEAMatchingTableWork.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalTransientInputBounds.accepted_signed_lists",
+        "Cryptopals.CurveGlobalTransientInputBounds.singleton_matching_cost"
+      ],
+      "reusedSources": [
+        "lean/SEAMatchingTableWork.lean",
+        "lean/SEAUniformMatchingPreparation.lean",
+        "lean/SEAUniformGroupPrices.lean",
+        "lean/CurveAuxiliaryResolvePrices.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "controllerPrice -> resolvePrice -> actual three scalar setup calls + ordered full-point table + complete scan",
+      "lifetime": "The guarded returned list bounds table capacity; buildBudget pays insertion/lookup/list administration. Fresh preparation and copied lists are paid in each actual call, not treated as a shared retained table."
+    },
+    {
+      "source": "lean/CurveAuxiliaryResolvePrices.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalStateInputBounds.original_root",
+        "Cryptopals.CurveGlobalControllerInputPrices.resolve_exact",
+        "Cryptopals.CurveGlobalControllerInputPrices.finish_exact",
+        "Cryptopals.CurveGlobalControllerInputPrices.transition_exact",
+        "Cryptopals.CurveGlobalControllerInputPrices.refinement_exact"
+      ],
+      "reusedSources": [
+        "lean/CurveAuxiliaryResolvePrices.lean",
+        "lean/SEAUniformResolvePrices.lean",
+        "lean/SEAUniformFinishPrices.lean",
+        "lean/CurveAuxiliarySeaPrice.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "resolvePrice(p,limit), finishPrice(p); root.value is replaced by p.sqrt",
+      "lifetime": "The complete R7/R9.1 schedule counts every interleaved resolve, optional refinement and exact tail. No successful match or observed point count supplies the price."
+    },
+    {
+      "source": "lean/CurveAuxiliaryScalarPrices.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalStateInputBounds.stored_widths",
+        "Cryptopals.CurveGlobalTransientInputBounds.pending_row_bits",
+        "Cryptopals.CurveGlobalTransientInputBounds.pending_operand_bits",
+        "Cryptopals.CurveGlobalTransientInputBounds.residue_operand_bits",
+        "Cryptopals.CurveGlobalTransientInputBounds.group_modulus_bits",
+        "Cryptopals.CurveGlobalTransientInputBounds.accepted_signed_lists",
+        "Cryptopals.CurveGlobalTransientInputBounds.singleton_matching_cost"
+      ],
+      "reusedSources": [
+        "lean/CurveAuxiliaryScalarPrices.lean",
+        "lean/SEAUniformScalarPrices.lean",
+        "lean/SEAUniformCrtPreparation.lean",
+        "lean/SEAUniformGroupPrices.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "controllerPrice -> resolve/finish and transition/refinement -> signed/inverse/scalar source prices",
+      "lifetime": "Raw signed CRT/scalar operands are bounded from original N,B; raw coefficient H remains in per-auxiliary prices. Pending row ell fields are indices, so their width uses N, not a prime-modulus claim."
+    },
+    {
+      "source": "lean/CurveAuxiliaryCrtPrice.lean",
+      "producerTheorems": [
+        "Cryptopals.CurveGlobalStateInputBounds.product_bits",
+        "Cryptopals.CurveGlobalLeafInputPrices.classical_sum_bound",
+        "Cryptopals.CurveGlobalControllerInputPrices.classical_target_exact",
+        "Cryptopals.CurveGlobalControllerInputPrices.classical_extra_exact",
+        "Cryptopals.CurveGlobalControllerInputPrices.classical_bound",
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_classical_cost"
+      ],
+      "reusedSources": [
+        "lean/CurveAuxiliaryCrtPrice.lean",
+        "lean/CurveAuxiliaryClassicalPrice.lean",
+        "lean/SchoofCounterGeneratedCore.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price"
+      ],
+      "pricePath": "classicalPrice -> actual residue sum + uniform CRT + CRT recovery + selector + root/order finishing",
+      "lifetime": "Actual generated classical prefix; fresh per-prime residue factories and retries are paid once per emitted auxiliary. The last unused selector search is paid as search and is not invented as an extra residue call."
+    }
+  ],
+  "publicConsumers": [
+    {
+      "theorem": "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+      "price": "controllerPrice(host,verified,p,a,b,limit,verification)",
+      "report": "actual SEAControllerCompletionProgram work+retained"
+    },
+    {
+      "theorem": "Cryptopals.CurveGlobalControllerInputPrices.controller_order_with_price",
+      "price": "same controller price",
+      "report": "actual completion/cardinality and cost"
+    },
+    {
+      "theorem": "Cryptopals.CurveGlobalControllerInputPrices.complete_classical_cost",
+      "price": "classicalPrice(host,elementary,oddOnly,p,declaredHeight)",
+      "report": "actual SchoofCounterGeneratedCore work+retained"
+    },
+    {
+      "theorem": "Cryptopals.CurveGlobalControllerInputPrices.classical_order_with_price",
+      "price": "same classical price",
+      "report": "actual core cardinality and cost"
+    }
+  ],
+  "boundaries": [
+    "Prime field and valid nonsingular curve remain explicit mathematical input domains.",
+    "Canonical coordinates are explicit internal point/table premises. Raw signed coefficient height is preserved in original per-auxiliary inputs.",
+    "The sharper B envelopes export state/temporary storage contracts. Complete fees retain the independent R9.1 M=curveCutoff(p) envelopes; both are original-input producers. No B<=M premise is assumed.",
+    "Mathematical integer/list-cell prices are not physical allocator/runtime guarantees; R9.4 must state original-entry and representability domains.",
+    "R9.4 original-entry joins and R9.5 complete producer audit remain open; this does not close A6e.1, asymptotics, delegated parents or the whole goal."
+  ],
+  "status": "checked: full R9.3 source/name/axiom gate passed"
+}

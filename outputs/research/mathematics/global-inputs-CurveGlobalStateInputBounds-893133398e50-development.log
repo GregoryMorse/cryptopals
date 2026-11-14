@@ -1,0 +1,48 @@
+D:\Source\Repos\cryptopals\lean\CurveGlobalStateInputBounds.lean:126:59: error: Function expected at
+  count
+but this term has type
+  List.length state.cache ≤ CurveGlobalStateInputBounds.count p
+
+Note: Expected a function because this term is being applied to the argument
+  p
+D:\Source\Repos\cryptopals\lean\CurveGlobalStateInputBounds.lean:126:69: error: Function expected at
+  count
+but this term has type
+  List.length state.cache ≤ CurveGlobalStateInputBounds.count p
+
+Note: Expected a function because this term is being applied to the argument
+  p
+D:\Source\Repos\cryptopals\lean\CurveGlobalStateInputBounds.lean:126:81: error: unsolved goals
+case h₁
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : Configuration p
+state : State
+step : Auxiliary p
+invariant : SEAControllerStateEnvelope.Invariant config (SEAControllerGeneratedEntry.selected config) state
+member : step ∈ SEAControllerGeneratedEntry.selected config
+room : config.csharp = true → 4 * SchoofOddSelectorPublic.curveCutoff p ≤ 2147483647
+key : step.ell.size ≤ (CurveAuxiliarySharpProduct.bound p).size
+raw :
+  (SEAObservationCacheReadWork.run step.ell (List.length state.cache) state.cache).work ≤
+    SEAObservationCacheReadWork.budget (maximum p).size (List.length state.cache) (List.length state.cache)
+count : List.length state.cache ≤ CurveGlobalStateInputBounds.count p
+indices : (List.length state.cache).size ≤ (CurveGlobalStateInputBounds.count p).size
+⊢ List.length state.cache ≤ sorry
+
+case h₁
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : Configuration p
+state : State
+step : Auxiliary p
+invariant : SEAControllerStateEnvelope.Invariant config (SEAControllerGeneratedEntry.selected config) state
+member : step ∈ SEAControllerGeneratedEntry.selected config
+room : config.csharp = true → 4 * SchoofOddSelectorPublic.curveCutoff p ≤ 2147483647
+key : step.ell.size ≤ (CurveAuxiliarySharpProduct.bound p).size
+raw :
+  (SEAObservationCacheReadWork.run step.ell (List.length state.cache) state.cache).work ≤
+    SEAObservationCacheReadWork.budget (maximum p).size (List.length state.cache) (List.length state.cache)
+count : List.length state.cache ≤ CurveGlobalStateInputBounds.count p
+indices : (List.length state.cache).size ≤ (CurveGlobalStateInputBounds.count p).size
+⊢ (List.length state.cache).size ≤ sorry.size

@@ -1,0 +1,109 @@
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:22:62: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:22:77: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:21:80: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+state : State
+entry : SEAObservationOrdinaryWork.Witness
+found : state.ordinary = some entry
+⊢ entry.1.size ≤ (maximum p).size ∧ entry.2.natAbs.size ≤ (maximum p).size
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:30:61: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:30:85: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:29:72: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+state : State
+verified : Bool
+row : SEAControllerFallback.Observation
+member : row ∈ (SEAPendingIndexProgram.compute verified state.observations).rows
+⊢ row.ell.natAbs.size ≤ (count p).size ∧
+    row.candidates.length ≤ maximum p ∧ ∀ value ∈ row.candidates, value.natAbs.size ≤ (maximum p).size
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:37:56: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:37:71: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:36:87: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+state : State
+⊢ SEAPendingIndexWork.bits state.observations ≤ (count p).size + 2 + (maximum p).size
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:45:76: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:46:40: error(lean.unknownIdentifier): Unknown identifier `room`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:54:50: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:54:63: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:54:73: error(lean.unknownIdentifier): Unknown identifier `room`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:59:51: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:60:52: error(lean.unknownIdentifier): Unknown identifier `config`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:67:51: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:67:61: error(lean.unknownIdentifier): Unknown identifier `room`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:70:85: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:66:94: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : Configuration p
+state : State
+limit : ℕ
+ready : SEAControllerExactCompletion.PrimeReady state.observations 1
+widths :
+  (SEAControllerSingletonState59.singleState state.observations).1.natAbs.size ≤ crtWidth p ∧
+    (SEAControllerSingletonState59.singleState state.observations).2.size ≤ crtWidth p ∧
+      SEAUniformRows.Bounded (count p) (maximum p) (SEAControllerSingletonState59.restrictions state.observations)
+remaining :
+  SEAControllerExactCompletion.PrimeReady (SEAControllerSingletonState59.restrictions state.observations)
+    (SEAControllerSingletonState59.singleState state.observations).2
+⊢ let singles := SEAControllerSingletonState59.singleState state.observations;
+  let rows := SEAControllerSingletonState59.restrictions state.observations;
+  (SEACrtPreparationProgram.compute config.csharp singles.1 singles.2 rows limit).work ≤
+    SEAUniformCrtPreparation.price (count p) (maximum p) (crtWidth p) (crtWidth p) limit
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:81:36: error: Application type mismatch: The argument
+  config
+has type
+  Configuration p
+but is expected to have type
+  State
+in the application
+  group_modulus_bits config
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:78:69: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : Configuration p
+state : State
+trace : ℤ
+base limit : ℕ
+ready : SEAControllerExactCompletion.PrimeReady state.observations base
+prepared : SEACrtPreparationProgram.State
+returned : (SEACrtPreparationProgram.compute config.csharp trace base state.observations limit).result = some prepared
+leftMod :
+  prepared.leftMod = SEAControllerPrimePartition59.product (SEACrtPreparationProgram.groups state.observations).left
+rightMod :
+  prepared.rightMod = SEAControllerPrimePartition59.product (SEACrtPreparationProgram.groups state.observations).right
+leftValues : ∀ value ∈ prepared.lefts, value.natAbs.size ≤ prepared.leftMod.size
+rightValues : ∀ value ∈ prepared.rights, value.natAbs.size ≤ prepared.rightMod.size
+⊢ prepared.lefts.length + prepared.rights.length ≤ limit ∧
+    prepared.leftMod.size ≤ crtWidth p ∧
+      prepared.rightMod.size ≤ crtWidth p ∧
+        (∀ value ∈ prepared.lefts, value.natAbs.size ≤ crtWidth p) ∧
+          ∀ value ∈ prepared.rights, value.natAbs.size ≤ crtWidth p
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:95:51: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:95:61: error(lean.unknownIdentifier): Unknown identifier `room`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:99:85: error(lean.unknownIdentifier): Unknown identifier `invariant`
+D:\Source\Repos\cryptopals\lean\CurveGlobalTransientInputBounds.lean:94:101: error: unsolved goals
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : Configuration p
+state : State
+limit : ℕ
+ready : SEAControllerExactCompletion.PrimeReady state.observations 1
+a b : ℤ
+aCanonical : 0 ≤ a ∧ a < ↑p
+bCanonical : 0 ≤ b ∧ b < ↑p
+point : (AffinePointArithmetic.curve ↑a ↑b).Point
+widths :
+  (SEAControllerSingletonState59.singleState state.observations).1.natAbs.size ≤ crtWidth p ∧
+    (SEAControllerSingletonState59.singleState state.observations).2.size ≤ crtWidth p ∧
+      SEAUniformRows.Bounded (count p) (maximum p) (SEAControllerSingletonState59.restrictions state.observations)
+remaining :
+  SEAControllerExactCompletion.PrimeReady (SEAControllerSingletonState59.restrictions state.observations)
+    (SEAControllerSingletonState59.singleState state.observations).2
+⊢ let singles := SEAControllerSingletonState59.singleState state.observations;
+  let rows := SEAControllerSingletonState59.restrictions state.observations;
+  (SEAMatchingPreparationWork.compute config.csharp p a b point singles.1 singles.2 rows limit).work ≤
+    SEAUniformMatchingPreparation.price p (count p) (maximum p) (crtWidth p) (crtWidth p) limit

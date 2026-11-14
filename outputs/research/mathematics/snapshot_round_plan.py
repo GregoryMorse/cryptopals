@@ -72,6 +72,7 @@ def main() -> None:
             reservedSourceSha256=component['reservedSourceSha256'],
             completeR8=True, completeR91=True, completeR92a=True,
             completeR92b=state.get('completeR92b', False),
+            completeR93=state.get('completeR93', False),
             completeMathematics=False, completeGoal=False,
         )
         TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
@@ -87,6 +88,7 @@ def main() -> None:
         }
         assert snapshot['nextExecutionRound'] == state['nextExecutionRound']
         assert snapshot['completeR92b'] == state.get('completeR92b', False)
+        assert snapshot['completeR93'] == state.get('completeR93', False)
         assert not snapshot['completeMathematics'] and not snapshot['completeGoal']
     print(json.dumps(dict(
         verified=mode == 'verify', written=mode == 'write',
