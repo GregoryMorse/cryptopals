@@ -1,0 +1,26 @@
+D:\Source\Repos\cryptopals\lean\CurveCheckedAttemptInputPrices.lean:100:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  h - i ≥ 0
+  g ≥ 0
+  f ≥ 0
+  f - g ≥ 0
+  f + h - i - j ≤ -1
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  c - e ≥ -1
+where
+ c := ↑level
+ d := ↑ell
+ e := ↑(SEAElkiesKernelPriceInputs.pricingKernel p (SEAKernelConstructionPrograms.degree ell)).length
+ f := ↑(checkedPrice p a b level)
+ g := ↑(SEAElkiesCheckedWork.budget csharp p a b ell
+    (SEAElkiesKernelPriceInputs.pricingLow p (SEAKernelConstructionPrograms.degree ell) ++ [1]))
+ h := ↑(SEAElkiesTraceFinishWork.budget p level)
+ i := ↑(SEAElkiesTraceFinishWork.budget p ell)
+ j := ↑(SEAElkiesCheckedWork.budget csharp p a b ell
+    (SEAElkiesKernelPriceInputs.pricingKernel p (SEAKernelConstructionPrograms.degree ell)))

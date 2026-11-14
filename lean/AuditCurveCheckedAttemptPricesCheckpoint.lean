@@ -1,0 +1,67 @@
+import CurveKernelScreenInputPrices
+import CurveBezoutInputPrices
+import CurveDivisionInputPrices
+import CurveMembershipTailInputPrices
+import CurveCheckedAttemptInputPrices
+import CurveElkiesParentInputPrices
+
+#print axioms Cryptopals.CurveKernelScreenInputPrices.normalize_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.derivative_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.validation_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.raw_finish_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.gcd_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.comparison_mono
+#print axioms Cryptopals.CurveKernelScreenInputPrices.screen_bound
+#print axioms Cryptopals.CurveKernelScreenInputPrices.original_screen_bound
+#print axioms Cryptopals.CurveBezoutInputPrices.raw_row_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.raw_division_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.add_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.finish_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.schoolbook_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.external_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.round_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.inverse_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.attempt_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.budget_mono
+#print axioms Cryptopals.CurveBezoutInputPrices.original_bound
+#print axioms Cryptopals.CurveBezoutInputPrices.complete_cost
+#print axioms Cryptopals.CurveDivisionInputPrices.normalize_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.multiply_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.difference_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.base_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.tagged_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.odd_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.even_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.inverse_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.fixed_division_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.even_finish_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.even_full_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.index_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.assembly_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.memo_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.entry_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.keys_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.input_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.guard_mono
+#print axioms Cryptopals.CurveDivisionInputPrices.fresh_bound
+#print axioms Cryptopals.CurveDivisionInputPrices.complete_cost
+#print axioms Cryptopals.CurveMembershipTailInputPrices.header_mono
+#print axioms Cryptopals.CurveMembershipTailInputPrices.polynomial_mono
+#print axioms Cryptopals.CurveMembershipTailInputPrices.membership_bound
+#print axioms Cryptopals.CurveMembershipTailInputPrices.original_membership_bound
+#print axioms Cryptopals.CurveMembershipTailInputPrices.tail_bound
+#print axioms Cryptopals.CurveMembershipTailInputPrices.complete_cost
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.curve_mono
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.shape_mono
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.tail_bound
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.checked_bound
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.checked_complete_cost
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.field_inverse_mono
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.trace_mono
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.attempt_bound
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.attempt_complete_cost
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.regular_bound
+#print axioms Cryptopals.CurveCheckedAttemptInputPrices.selected_regular_bound
+#print axioms Cryptopals.CurveElkiesParentInputPrices.budget_bound
+#print axioms Cryptopals.CurveElkiesParentInputPrices.complete_cost
+#print axioms Cryptopals.CurveElkiesParentInputPrices.selected_parent_bound

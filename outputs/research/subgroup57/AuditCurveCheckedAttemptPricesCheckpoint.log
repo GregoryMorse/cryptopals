@@ -1,0 +1,74 @@
+'Cryptopals.CurveKernelScreenInputPrices.normalize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.derivative_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.validation_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.raw_finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.gcd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.comparison_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.screen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveKernelScreenInputPrices.original_screen_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.raw_row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.raw_division_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.add_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.schoolbook_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.external_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.round_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.attempt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.budget_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.original_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveBezoutInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.normalize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.multiply_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.difference_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.base_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.tagged_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.odd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.even_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.fixed_division_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.even_finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.even_full_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.index_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.assembly_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.memo_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.entry_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.keys_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.input_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.guard_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.fresh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveDivisionInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.header_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.polynomial_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.membership_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.original_membership_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveMembershipTailInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.curve_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.shape_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.checked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.checked_complete_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.field_inverse_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.trace_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.attempt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.attempt_complete_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.regular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveCheckedAttemptInputPrices.selected_regular_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveElkiesParentInputPrices.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveElkiesParentInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveElkiesParentInputPrices.selected_parent_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
