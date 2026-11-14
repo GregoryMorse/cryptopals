@@ -149,7 +149,13 @@ def power_mod(
     return result
 
 
-def division_polynomial(index: int, a: int, b: int, prime: int) -> Polynomial:
+def _scalar_cube(value: int, reference: bool) -> int:
+    return value**3 if reference else (value * value) * value
+
+
+def division_polynomial(
+    index: int, a: int, b: int, prime: int, *, reference_powers: bool = False
+) -> Polynomial:
     """Return psi_index(x) for odd index; even indices retain one y factor."""
     if index < 1 or index % 2 == 0 or prime <= 3:
         raise ValueError("expected an odd positive index and odd characteristic > 3")
@@ -169,7 +175,8 @@ def division_polynomial(index: int, a: int, b: int, prime: int) -> Polynomial:
             return normalize((-a * a, 12 * b, 6 * a, 0, 3), prime), 0
         if n == 4:
             core = normalize(
-                (-8 * b * b - a**3, -4 * a * b, -5 * a * a, 20 * b, 5 * a, 0, 1),
+                (-8 * b * b - _scalar_cube(a, reference_powers), -4 * a * b,
+                 -5 * a * a, 20 * b, 5 * a, 0, 1),
                 prime,
             )
             return multiply((4,), core, prime), 1
@@ -221,7 +228,7 @@ def division_polynomial(index: int, a: int, b: int, prime: int) -> Polynomial:
 
 
 def division_polynomial_division_free(
-    index: int, a: int, b: int, prime: int
+    index: int, a: int, b: int, prime: int, *, reference_powers: bool = False
 ) -> Polynomial:
     """Odd psi via pre-psi recurrence, without inverses or cubic divisions.
 
@@ -243,7 +250,8 @@ def division_polynomial_division_free(
         4: multiply(
             (2,),
             normalize(
-                (-8 * b * b - a**3, -4 * a * b, -5 * a * a, 20 * b, 5 * a, 0, 1),
+                (-8 * b * b - _scalar_cube(a, reference_powers), -4 * a * b,
+                 -5 * a * a, 20 * b, 5 * a, 0, 1),
                 prime,
             ),
             prime,

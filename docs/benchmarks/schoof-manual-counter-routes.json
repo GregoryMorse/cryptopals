@@ -1,9 +1,11 @@
 {
-  "recordedAtUtc": "2026-11-14T00:26:25.709771+00:00",
+  "recordedAtUtc": "2026-11-14T01:02:46.505177+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "casesPerHost": 188,
   "manualCasesPerHost": 94,
+  "csharpPolynomialPowerComparisons": 50,
+  "pythonPolynomialPowerComparisons": 50,
   "totals": {
     "csharp": {
       "characteristicSkips": 16,
@@ -25,12 +27,12 @@
   "sourceSha256": {
     "CSharp/Set8/NumberTheory.cs": "eecbdd7b1f8e65e003c345104d58928a241f66bfb9afa422099a9af541e24ce7",
     "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
-    "CSharp/Set8/Schoof.cs": "e9bbaa4ecd181f01968ae38bfc3d5280403c1ca0d9698e37506d318a2f4a23b4",
+    "CSharp/Set8/Schoof.cs": "4e922dcb65f8d910730f6cc4978c68d038741a73e05c230ed44c5f5c9e0dc00d",
     "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
     "Python/Set5/arithmetic.py": "0a90ada86985aa029f6bc93411fae272bd6d706f94d59d08212701a865b4535d",
-    "Python/Set8/division_polynomials.py": "a894428a1f7e7eaabee5804d1cc46f7dcc8540b891d2f55aea2d1066188112fb",
+    "Python/Set8/division_polynomials.py": "b866b7a79ea599a88fa7284c63b8732d71a482fe095a5c117a560ad5c4640682",
     "Python/Set8/number_theory.py": "f7f3e1835b51f8be7049263f28bb7148368298435c51db4d2c3a0c286e1f50ee",
-    "Python/Set8/schoof.py": "5ec709e64f3760247dfbedcf5a641294e1c1e6dddcd6e4fa73744573dd0cbb13",
+    "Python/Set8/schoof.py": "80f81b4bb5ee95c67a1a48cbe5364ccd9c739bd044bec542aaed698c5c2d1861",
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "docs/benchmarks/schoof-fresh-prime-work-checks.json": "b6f7c2edb53037d96e7b2a88ec5461e313f3ee520a0edf0f1b67ca2dff5e4c47",
     "docs/benchmarks/schoof-retry-work-checks.json": "4512ef87ee6357ffa01ae36b0ee71e3b3bcc78952fe92fff2855142e49724312",
@@ -44,15 +46,15 @@
     "lean/SchoofCounterSelectedWork.lean": "c55fb22da5cf7487a15b77346ac8be8c317ec7fb2408ef88e93b2880d14e21c1",
     "lean/SchoofCounterSelectionWork.lean": "a031327f47461a0b084d3bbd98b00d61193efc34fb226cc23e4a6fe871d0b7c2",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "scripts/check_schoof_counter_boundary_work.py": "6d63dbf75f600140166f38df7435dbf76c36f07e1d1effad6fec904886bcc93d",
+    "scripts/check_schoof_counter_boundary_work.py": "7d818e988a766147689fae206264f50d71f965435d3760701e21d6233ef69d7d",
     "scripts/check_schoof_integer_work.py": "0ecaa6039ae7bc9d744ecdb890bf2e488830d833052e57f5b4cee6cb0ed929c6",
-    "scripts/check_schoof_manual_counter_routes.py": "b45b766904df2a9b05304e4b19f0799aab96e83682694dc4ec1c0ef7e6116b1b",
+    "scripts/check_schoof_manual_counter_routes.py": "8c14798a31bdfecaad611ee93e30fca867f82ff06f2a212d13a3cde3771277ac",
     "scripts/check_schoof_newton_cache_work.py": "5253f0169aecf65fd0acda8d8e8ffcecf771bd183eadd8ac87bc04670df399b2"
   },
   "replaySha256": "3fdd41a035880e4fe648bbc1d0d0838b489ceded5082b7e3b9b98e68f9020aea",
   "fixturesSha256": "17646176d49370819ecbc6cf0b82f482b5fe0d1843e8535ab49b865c53fe30cb",
-  "harnessSha256": "9986b5f5d610a74f53da3f6a762074cfe71c1bab00ca57c54aa16b6295fe994f",
-  "scope": "Actual original public manual/reference wrappers, actual torsion residues, independent small-curve enumeration, both bounds, leading-two/odd policies, characteristic skips/final unused search, exact contiguous candidate tests, root lifetimes and callbacks. Manual Python isqrt/reference search and manual C# reference search are forbidden in the isolated run. C# field admission remains an explicitly isolated exact trial predicate; field-primality distribution/ABI and full-size performance are not certified.",
+  "harnessSha256": "e85c70182bddfc89fbf49e038c179d2f635810ee16b57a93849e2064ed66592f",
+  "scope": "Actual original public manual/reference wrappers, actual torsion residues, independent small-curve enumeration, both bounds, leading-two/odd policies, characteristic skips/final unused search, exact contiguous candidate tests, root lifetimes and callbacks. Manual Python isqrt/reference search and manual C# reference search/BigInteger.Pow are forbidden in the isolated run. C# field admission remains an explicitly isolated exact trial predicate; field-primality distribution/ABI and full-size performance are not certified.",
   "protectedDraftsImported": false,
   "globalChallengeRunnerUsed": false
 }

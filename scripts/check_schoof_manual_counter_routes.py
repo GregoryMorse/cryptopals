@@ -12,6 +12,7 @@ import check_schoof_counter_boundary_work as boundary
 from check_schoof_integer_work import method
 from check_schoof_newton_cache_work import command
 from Python.Set8 import schoof, schoof_primes
+from Python.Set8.division_polynomials import division_polynomial, division_polynomial_division_free
 
 
 def harness(work):
@@ -56,6 +57,27 @@ internal static SchoofCount Run(BigInteger a,BigInteger b,BigInteger p,bool elem
     needle = 'row[3].GetBoolean(),row[4].GetBoolean(),row[5].GetBoolean());'
     assert text.count(needle) == 1
     text = text.replace(needle, 'row[3].GetBoolean(),row[4].GetBoolean(),row[5].GetBoolean(),row[6].GetBoolean());')
+    text = text.replace('BigInteger.Pow(', 'ReferencePower.Pow(')
+    needle = '    var replies=new List<object>();'
+    assert text.count(needle) == 1
+    text = text.replace(needle, '''    Observe.Manual=false;
+    foreach(int p in new[]{5,7,17,59,101})
+      foreach(int q in new[]{1,3,5,7,11}) {
+        var manualPolys=new DivisionPolynomials(p,-17,23);
+        var referencePolys=new DivisionPolynomials(p,-17,23,referencePowers:true);
+        if(!manualPolys.Odd(q).SequenceEqual(referencePolys.Odd(q)) ||
+           !manualPolys.OddDivisionFree(q).SequenceEqual(referencePolys.OddDivisionFree(q)))
+          throw new ArithmeticException("Manual/reference fixed-power polynomial mismatch.");
+      }
+''' + needle)
+    text += '''
+static class ReferencePower {
+    internal static BigInteger Pow(BigInteger value,int exponent) {
+        if(Observe.Manual) throw new ArithmeticException("Manual route called library power.");
+        return BigInteger.Pow(value,exponent);
+    }
+}
+'''
     path.write_text(text, encoding='utf8')
     return project, config
 
@@ -134,6 +156,10 @@ def python_run(row):
 def main():
     sources = sorted(set(boundary.SOURCES) | {'scripts/check_schoof_manual_counter_routes.py', 'scripts/_common.py'})
     pins = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in sources}
+    for field in (5, 7, 17, 59, 101):
+        for index in (1, 3, 5, 7, 11):
+            for function in (division_polynomial, division_polynomial_division_free):
+                assert function(index, -17, 23, field) == function(index, -17, 23, field, reference_powers=True)
     rows = [row + [manual] for row in boundary.matrix() if not (row[3] and row[4]) for manual in (False, True)]
     work = ROOT / 'outputs/research/schoof-manual-counter-routes'
     work.mkdir(parents=True, exist_ok=True)
@@ -171,10 +197,11 @@ def main():
         replay.append([row, cs, py])
     assert pins == {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in sources}
     receipt = dict(recordedAtUtc=datetime.now(UTC).isoformat(), passed=True, pureMathematicsOnly=True,
-        casesPerHost=len(rows), manualCasesPerHost=sum(row[6] for row in rows), totals=totals, sourceSha256=pins,
+        casesPerHost=len(rows), manualCasesPerHost=sum(row[6] for row in rows),
+        csharpPolynomialPowerComparisons=50, pythonPolynomialPowerComparisons=50, totals=totals, sourceSha256=pins,
         replaySha256=sha256(json.dumps(replay, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
         fixturesSha256=sha256(input_path.read_bytes()).hexdigest(), harnessSha256=sha256((work / 'Program.cs').read_bytes()).hexdigest(),
-        scope='Actual original public manual/reference wrappers, actual torsion residues, independent small-curve enumeration, both bounds, leading-two/odd policies, characteristic skips/final unused search, exact contiguous candidate tests, root lifetimes and callbacks. Manual Python isqrt/reference search and manual C# reference search are forbidden in the isolated run. C# field admission remains an explicitly isolated exact trial predicate; field-primality distribution/ABI and full-size performance are not certified.',
+        scope='Actual original public manual/reference wrappers, actual torsion residues, independent small-curve enumeration, both bounds, leading-two/odd policies, characteristic skips/final unused search, exact contiguous candidate tests, root lifetimes and callbacks. Manual Python isqrt/reference search and manual C# reference search/BigInteger.Pow are forbidden in the isolated run. C# field admission remains an explicitly isolated exact trial predicate; field-primality distribution/ABI and full-size performance are not certified.',
         protectedDraftsImported=False, globalChallengeRunnerUsed=False)
     (ROOT / 'docs/benchmarks/schoof-manual-counter-routes.json').write_text(json.dumps(receipt, indent=2) + '\n', encoding='utf8')
     print(json.dumps(dict(passed=True, casesPerHost=len(rows), manualCasesPerHost=receipt['manualCasesPerHost'])))

@@ -132,10 +132,12 @@ internal sealed class PolynomialField(BigInteger prime)
 }
 
 /// <summary>Odd division polynomials; even intermediate expressions retain one y.</summary>
-internal sealed class DivisionPolynomials(BigInteger prime, BigInteger a, BigInteger b)
+internal sealed class DivisionPolynomials(BigInteger prime, BigInteger a, BigInteger b,
+    bool referencePowers = false)
 {
     private readonly PolynomialField _ring = new(prime);
     private readonly BigInteger _a = NumberTheory.Mod(a, prime), _b = NumberTheory.Mod(b, prime);
+    private BigInteger CurveACube => referencePowers ? BigInteger.Pow(_a, 3) : (_a * _a) * _a;
     private readonly Dictionary<int, (BigInteger[] Coefficients, int YParity)> _cache = [];
     private BigInteger[] F => _ring.Normalize([_b, _a, 0, 1]);
     private (BigInteger[] Coefficients, int YParity) Product(
@@ -166,7 +168,7 @@ internal sealed class DivisionPolynomials(BigInteger prime, BigInteger a, BigInt
             2 => ([2], 1),
             3 => (_ring.Normalize([-_a * _a, 12 * _b, 6 * _a, 0, 3]), 0),
             4 => (_ring.Mul([4], _ring.Normalize([
-                -8 * _b * _b - BigInteger.Pow(_a, 3), -4 * _a * _b,
+                -8 * _b * _b - CurveACube, -4 * _a * _b,
                 -5 * _a * _a, 20 * _b, 5 * _a, 0, 1])), 1),
             _ => Recurrence(index)
         };
@@ -214,7 +216,7 @@ internal sealed class DivisionPolynomials(BigInteger prime, BigInteger a, BigInt
             [0] = [], [1] = [1], [2] = [1],
             [3] = _ring.Normalize([-_a * _a, 12 * _b, 6 * _a, 0, 3]),
             [4] = _ring.Mul([2], _ring.Normalize([
-                -8 * _b * _b - BigInteger.Pow(_a, 3), -4 * _a * _b,
+                -8 * _b * _b - CurveACube, -4 * _a * _b,
                 -5 * _a * _a, 20 * _b, 5 * _a, 0, 1]))
         };
         BigInteger[] Cube(BigInteger[] value) => _ring.Mul(_ring.Mul(value, value), value);
@@ -870,7 +872,10 @@ internal static class Schoof
                 ? Arithmetic.IsProbablePrime(field, manual: true)
                 : Arithmetic.IsProbablePrime(field)))
             throw new ArgumentException("Field must be prime and at least five.");
-        if (NumberTheory.Mod(4 * BigInteger.Pow(a, 3) + 27 * BigInteger.Pow(b, 2), field) == 0)
+        BigInteger rawDiscriminant = manualArithmetic
+            ? 4 * ((a * a) * a) + 27 * (b * b)
+            : 4 * BigInteger.Pow(a, 3) + 27 * BigInteger.Pow(b, 2);
+        if (NumberTheory.Mod(rawDiscriminant, field) == 0)
             throw new ArgumentException("Curve must be nonsingular.");
         BigInteger bound = elementaryBound ? field : 2 * OrderCertificates.IntegerSqrt(field) + 2;
         int[]? prefix = oddPrimesOnly ? SchoofPrimes.SelectOdd(field, bound) : null;

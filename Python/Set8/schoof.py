@@ -558,7 +558,12 @@ def _count_points_with_residues(
         else is_probable_prime(field)
     ):
         raise ValueError("field must be a prime of at least 5")
-    if (4 * a**3 + 27 * b**2) % field == 0:
+    discriminant = (
+        4 * ((a * a) * a) + 27 * (b * b)
+        if manual_arithmetic
+        else 4 * a**3 + 27 * b**2
+    )
+    if discriminant % field == 0:
         raise ValueError("singular curve")
     if odd_primes_only:
         root = integer_root(field, 2)

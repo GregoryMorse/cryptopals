@@ -99,7 +99,7 @@ def harness(work):
                 'Observe.Add("search",value,candidate); return candidate;',
             )
         if "CountWithResidues(" in signature:
-            needle = "        if (NumberTheory.Mod(4 * BigInteger.Pow(a, 3)"
+            needle = "        BigInteger rawDiscriminant ="
             assert body.count(needle) == 1
             body = body.replace(needle, '        Observe.Add("guard");\n' + needle)
         native += body + "\n"
