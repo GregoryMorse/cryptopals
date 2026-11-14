@@ -337,7 +337,7 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T19:21:05.174238+00:00",
+  "recordedAtUtc": "2026-11-14T20:30:12.757056+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4a2",
   "statePlanningProjection": {
@@ -428,7 +428,7 @@
   },
   "sourceSha256": {
     "docs/PURE_MATH_ROUNDS.md": "ed39b87c688cf6e5ee08184db9d91f5ea497864d4cccbc0b4b1a223b57e519f5",
-    "docs/PURE_MATH_NEXT.md": "9189115cb4fd402fdc40d8c59220267596557a42b53693ee0f5fcead0981275e",
+    "docs/PURE_MATH_NEXT.md": "b6eb7214ad669ab6337503b0ae88bb6026430aed5f57a8ece19a6f057a34d040",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "326756a4366b1e6f2f56252828f898b1bcf40f53e82358ffe76a57a44fdc5059",
     "docs/MATHEMATICAL_GAPS.md": "b44a9328181305ca6e806223a9ffacb7efce7e3c3d82df732f3b7b1b2b229374",
     "docs/REMAINING_GAPS.md": "826cb55c8b0dab62c2171dddcb83555f76c27b4a914ec32d3ef6bcb3f743117d",
@@ -439,17 +439,17 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "8d13a74835160bf7f805e4286f0eda00c88221143b8f5dccd5e934f8d8c4bdbc",
     "outputs/research/mathematics/snapshot_round_plan.py": "ac92356f92a73768553b3720f1e0ef6f4478adf7763c3676f08faf6ef6fb9bc1",
-    "docs/benchmarks/compression-beam-component-source-checkpoint.json": "892a1f1079d440b170f6922a151a4ba88d3ff548a9be1f322622ec532e698382",
-    "docs/COMPRESSION_BEAM_WORK.md": "6e79b0d12af8336dc0d273c730fee0942cc545f0cb74394df67e27ade848f382"
+    "docs/benchmarks/compression-suffix-source-checkpoint.json": "f2d5352b425a891eaf00d6d6590243178dd301e76f5d60a49a7c5bd17e35320e",
+    "docs/COMPRESSION_SUFFIX_WORK.md": "a2c8aa1ce9ca1d4fad17f8d4cd0a13e0e075c36f3aaaf20dca2df6ae473c2121"
   },
-  "sourceCheckpointCommit": "6a3986eab0c54289ca16ebe389faff066157ad9d",
+  "sourceCheckpointCommit": "3e4e4c3d7dd960865b4053dd83eedcff80902587",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 7,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-beam-component-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/COMPRESSION_BEAM_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/compression-suffix-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COMPRESSION_SUFFIX_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

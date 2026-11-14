@@ -1,0 +1,14 @@
+{
+  "name": "compression-admission-20261114T201235Z",
+  "directory": "outputs/research/mathematics/remote/compression-admission-20261114T201235Z",
+  "archive": "outputs/research/mathematics/remote/compression-admission-20261114T201235Z.zip",
+  "archiveSha256": "70aaaa74795e721dde3ae95c71304ab8133783b81f8a30cef8885287b27ebef8",
+  "sourceFiles": 66,
+  "files": 71,
+  "bytes": 107044,
+  "requestedServer": "157.181.172.111",
+  "requestedDirectory": "/home/morse/compression-admission-20261114T201235Z",
+  "requestedMaximumCompilers": 32,
+  "uploaded": false,
+  "approved": false
+}

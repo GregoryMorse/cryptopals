@@ -1,0 +1,7 @@
+{
+  "module": "CompressionHeaderLiteral32",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 1081.641,
+  "peakProcessMemoryMiB": 1027.367
+}

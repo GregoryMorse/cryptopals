@@ -1,0 +1,13 @@
+{
+  "recordedAtUtc": "2026-11-14T19:43:02.032540+00:00",
+  "module": "CompressionHeaderCase00",
+  "sourceSha256": "54eaaab054c558c979d498453ebedb02ec40e3d11f1e6a1e846a2eace4f8c2d4",
+  "sessionId": 21262,
+  "ownedLeanPid": 46648,
+  "ownedParentPid": 25220,
+  "observedWorkingSetMiB": 14962.2,
+  "leanMemoryArgumentMiB": 2048,
+  "reason": "Grouped kernel evaluation exceeded preferred memory; Windows paging exhaustion prevented starting both PowerShell and taskkill. Ctrl-C on the known exec session terminated the owned process group. Both PIDs were confirmed absent afterward.",
+  "passed": false,
+  "terminated": true
+}

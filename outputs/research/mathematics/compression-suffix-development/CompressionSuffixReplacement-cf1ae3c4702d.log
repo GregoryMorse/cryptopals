@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CompressionSuffixReplacement.lean:68:16: warning: This simp argument is unused:
+  List.getElem?_append_right (Nat.le_refl prefixBytes.length)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [byteAt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

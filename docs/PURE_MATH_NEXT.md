@@ -1,68 +1,65 @@
 # Remaining pure mathematics
 
-**Current round: R10.4a2. 12 acceptance rounds remain.** Follow the
-[ordered cards](PURE_MATH_ROUNDS.md). The full R10.4a2 gate remains open;
-do not mistake its checked component for completed concrete admission.
+**Current round: R10.4a2. Twelve acceptance rounds remain.** Use the
+[ordered cards](PURE_MATH_ROUNDS.md); a component check does not close this round.
 
-## Latest checked component
+## Latest checked checkpoint
 
-The [compression-beam component](COMPRESSION_BEAM_WORK.md) passes **80 exact
-names in 18 modules**, a fresh full standard-axiom query and 17 unchanged
-project prerequisites. All sources/query use 2048 MiB; source diagnostics
-are zero. Final source checks total 225.53 compiler seconds and the query
-takes 12.402 seconds. Development failures are retained separately.
+The [source-derived compression package](COMPRESSION_SUFFIX_WORK.md) passes
+**110 names in 67 modules**, zero source diagnostics and a fresh standard-axiom
+query. Eighteen unchanged prerequisites are pinned. Source checks total
+366.363 compiler seconds; the query takes 0.960 seconds. All use Lean's
+2048 MiB budget. Checks after the initial three diagnostic sources also
+retain OS-enforced Windows memory evidence.
 
-Proved: complete 67-field scoring, ordered minima/collector equivalence,
-exact earlier-minimum rank, ninth-tie loss, all intermediate prefixes,
-finite beam/rejection/query behavior, executable certificate soundness,
-and its instantiation with the actual manual LZSS and stream/CBC lengths.
-Eleven kernel chunks check every measured profile's shape and both
-channels' strict numerical separation: 44 rows, 2,860 profiles, 185,900
-raw lengths. The static teaching computation passes all 44 unique minima
-in both channels. It loads no challenge/protocol runner or encryption.
+The actual compressor's structural two-byte gap is proved for any differing
+terminal byte under checked boundary/source conditions. All 52 needed header
+lengths and all 88 header/alignment conditions pass in the kernel. The first
+suffix stage passes all 65 alignments. The remaining **43 prepared suffix
+stages are unchecked** and pinned separately from the checked names.
 
-The kernel table checks **do not prove the cached values' origin in the
-computed actual compressor**. That exact admission/transport remains
-open. No unproved population law or assumed surviving prefix was inserted.
-The C# reference List.Sort may reorder ties; the mathematical counterexample,
-unique-minimum safe case and required stable-selection native handoff are
-recorded. No native source changed; all six delegated hashes match.
-No owned compiler or data computation is live.
+The prior [80-name beam component](COMPRESSION_BEAM_WORK.md) remains valid.
+Cached numeric profiles are separate computation evidence; their values
+are not premises of the source-derived separation theorem. Generic C#
+reference tie ordering remains a native handoff. All six reserved hashes
+match. No owned local compiler is live at this checkpoint.
 
-## Next: complete R10.4a2 admission
+## Next steps, in order
 
-1. Reuse every current proof and the 44-row data; do not re-run the whole
-   foundational source build. Instantiate exact target/alphabet/row layout
-   and assemble the full trace certificate from the retained positions.
-2. Prove the layout and certificate/score-table transport, then close its
-   admission against the computed manual request/compressor profile.
-   The accepted algorithmic proof route avoids enormous literal replays;
-   it still needs a proved program/representation bridge and an honest
-   distinction between finite computation evidence and kernel facts.
-3. Pass only the changed source checks and final full query; create the
-   planned full `compression-beam-source-checkpoint.json` only after this
-   complete exit passes. Until then retain `completeR104a2=false`.
-4. Then return to the complete P1-P15 result manifest, preserving the
-   inspected P1-P14 work, and continue the remaining paper rounds/release.
+1. Complete suffix admissions 02-44 using the checked literal-proof template
+   and OS memory wrapper. A prepared source-only remote snapshot is awaiting
+   specific export approval; no upload has occurred. Continue independent
+   local mathematics. Never start a duplicate stage or compiler.
+2. Assemble the full structural checks, prove strict actual stream/CBC scores
+   and transport the layout to the existing profile representation.
+3. Construct the full trace certificate, prove every prefix and final recovery,
+   then pass the complete source/name/axiom gate. Only then publish the full
+   `compression-beam-source-checkpoint.json` and close R10.4a2. Until then
+   retain `completeR104a2=false`.
+4. Resume inspected P1-P14 evidence and complete the fifteen-ID R10.4a manifest,
+   then the remaining paper, probability and publication rounds.
 
 | Milestone | Remaining rounds | Required exit |
 | --- | ---: | --- |
-| R10 | 7 | Complete beam admission, four paper audits, reconciliation and A6e.2 |
+| R10 | 7 | Full beam admission, four paper audits, reconciliation and A6e.2 |
 | R11 | 5 | Registration, preflight, fresh build, release and handoff |
 
-The provisional remaining allowance stays **8.75-19 focused hours plus
-builds**. No card closes or allowance retires here; review at the full
-R10.4a2 exit. Historical active work was not measured. R0-R9 / A6e.1,
-R10.1-R10.3 and R10.4a1 remain closed on their stated domains. Published
-combined baseline remains 8,691; R11 owns the fresh combined publication.
+The previous provisional allowance was **8.75-19 focused hours plus builds**.
+The user's requested detailed plan review is next; distinguish proof work
+from serial/parallel certificate waits. No round closes or allowance retires
+at this component checkpoint. Historical active work was not measured.
+R0-R9/A6e.1, R10.1-R10.3 and R10.4a1 remain closed on their stated domains.
+Published combined baseline stays 8,691; R11 owns its update.
 
 ```text
+python -X utf8 outputs/research/mathematics/checkpoint_compression_suffix.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_compression_beam.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
 
-Pure mathematics only; no protected imports/execution, global challenge
-runner, exhaustive RC4 or new export. One owned compiler at a time, thin
-closures initially 2048 MiB. Never edit queued/compiling sources. R10.4a2,
-R10.4a, A6e.2, publication and the complete 1-66 goal remain open.
+Pure mathematics only. No protected imports/execution, global challenge
+runner, exhaustive RC4 or unapproved export. One owned local compiler,
+thin closures initially 2048 MiB with an OS-enforced budget. Never edit
+queued/compiling sources. Preserve exact failures and justified retries.
+R10.4a2, R10.4a, A6e.2, publication and the complete goal remain open.

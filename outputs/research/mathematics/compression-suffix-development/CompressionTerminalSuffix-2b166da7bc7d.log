@@ -1,0 +1,47 @@
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:30:96: error: unsolved goals
+input : List Byte
+source index : Nat
+cache : Cache
+room : index + 3 ≤ input.length
+exactCache : CacheExact input index cache
+single : positionsBefore input index (triple input index) = [source]
+near : index - source ≤ 255
+long : 3 ≤ matchLength input source index
+positive : 0 < matchLength input source index
+⊢ scanStarts input index { length := 0, distance := 0 } (cache (triple input index)) =
+    { length := matchLength input source index, distance := index - source }
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:33:40: warning: This simp argument is unused:
+  exactCache
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bestMatch, room, ite_true, single, scanStarts, near, noMatch, matchAt, positive]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:33:52: warning: This simp argument is unused:
+  single
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bestMatch, room, ite_true, exactCache, scanStarts, near, noMatch, matchAt, positive]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:33:60: warning: This simp argument is unused:
+  scanStarts
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bestMatch, room, ite_true, exactCache, single, near, noMatch, matchAt, positive]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:33:72: warning: This simp argument is unused:
+  near
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bestMatch, room, ite_true, exactCache, single, scanStarts, noMatch, matchAt, positive]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CompressionTerminalSuffix.lean:34:22: warning: This simp argument is unused:
+  positive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bestMatch, room, ite_true, exactCache, single, scanStarts, near, noMatch, matchAt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

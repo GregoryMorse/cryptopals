@@ -1,0 +1,7 @@
+{
+  "module": "CompressionConcreteCBC",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 865.262,
+  "peakProcessMemoryMiB": 811.336
+}

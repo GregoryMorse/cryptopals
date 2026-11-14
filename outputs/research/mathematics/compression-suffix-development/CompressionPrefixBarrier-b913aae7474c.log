@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CompressionPrefixBarrier.lean:59:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+  a - b - c ≤ -1
+where
+ a := ↑boundary
+ b := ↑index
+ c := ↑(if 3 ≤ 0 then 0 else 1)

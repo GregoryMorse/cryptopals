@@ -1,0 +1,7 @@
+{
+  "module": "CompressionPrefixTransport",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 873.008,
+  "peakProcessMemoryMiB": 818.891
+}

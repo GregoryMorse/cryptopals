@@ -1,0 +1,9 @@
+D:\Source\Repos\cryptopals\lean\CompressionConcreteCBC.lean:27:2: error: Type mismatch
+  byte_at_append_prefix (headerFor payloadLength)
+    (prefixBytes ++ marker ++ List.take (depth - 1) secret ++ [correctByte depth]) index within
+has type
+  byteAt (headerFor payloadLength ++ (prefixBytes ++ marker ++ List.take (depth - 1) secret ++ [correctByte depth]))
+      index =
+    byteAt (headerFor payloadLength) index
+but is expected to have type
+  byteAt (inputFor depth alignment (correctByte depth)) index = byteAt (headerForCell depth alignment) index

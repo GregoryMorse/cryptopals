@@ -1,0 +1,8 @@
+D:\Source\Repos\cryptopals\lean\CompressionHeaderFormula.lean:62:14: error: unexpected token '∨'; expected term
+D:\Source\Repos\cryptopals\lean\CompressionHeaderFormula.lean:62:7: error: Missing cases:
+D:\Source\Repos\cryptopals\lean\CompressionHeaderFormula.lean:61:46: error: unsolved goals
+length : Nat
+lower : 15 ≤ length
+upper : length ≤ 66
+cases : sorry
+⊢ (LZSS.compress (CompressionSuffixLayout.headerFor length)).length = if length % 10 = 1 then 224 else 228
