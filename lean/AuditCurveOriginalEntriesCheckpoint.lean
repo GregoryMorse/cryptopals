@@ -1,0 +1,70 @@
+import SchoofCounterGeneratedCandidates
+import SchoofGeneratedSearchPrice
+import SchoofCounterGeneratedOddInputs
+import SchoofCounterGeneratedCore
+import SEAControllerGeneratedEntry
+import CurveCounterEntryDomains
+import SchoofClassicalAdmissionWork
+import SchoofOriginalGeneratedEntry
+import SEAOriginalGeneratedEntry
+import CurveCounterBoundaryCases
+
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.large
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.target_bound
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.completed
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.prime
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.increasing
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.distinct
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.wide
+#print axioms Cryptopals.SchoofCounterGeneratedCandidates.agreement
+#print axioms Cryptopals.SchoofGeneratedSearchPrice.loop_sum
+#print axioms Cryptopals.SchoofGeneratedSearchPrice.compute_sum
+#print axioms Cryptopals.SchoofGeneratedSearchPrice.list_cost
+#print axioms Cryptopals.SchoofGeneratedSearchPrice.generated_cost
+#print axioms Cryptopals.SchoofCounterGeneratedOddInputs.completed
+#print axioms Cryptopals.SchoofCounterGeneratedOddInputs.prime
+#print axioms Cryptopals.SchoofCounterGeneratedOddInputs.characteristic_absent
+#print axioms Cryptopals.SchoofCounterGeneratedOddInputs.distinct
+#print axioms Cryptopals.SchoofCounterGeneratedOddInputs.wide
+#print axioms Cryptopals.SchoofCounterGeneratedCore.prime
+#print axioms Cryptopals.SchoofCounterGeneratedCore.distinct
+#print axioms Cryptopals.SchoofCounterGeneratedCore.wide
+#print axioms Cryptopals.SchoofCounterGeneratedCore.extra_cost
+#print axioms Cryptopals.SchoofCounterGeneratedCore.complete_cost
+#print axioms Cryptopals.SchoofCounterGeneratedCore.actual_order
+#print axioms Cryptopals.SEAControllerGeneratedEntry.target_bound
+#print axioms Cryptopals.SEAControllerGeneratedEntry.generated
+#print axioms Cryptopals.SEAControllerGeneratedEntry.ready_wide
+#print axioms Cryptopals.SEAControllerGeneratedEntry.rejected_no_selection
+#print axioms Cryptopals.SEAControllerGeneratedEntry.complete_cost
+#print axioms Cryptopals.SEAControllerGeneratedEntry.accepted_completes
+#print axioms Cryptopals.CurveCounterEntryDomains.default_matching_fits
+#print axioms Cryptopals.CurveCounterEntryDomains.selector_and_root_fit
+#print axioms Cryptopals.CurveCounterEntryDomains.fuel_and_allowance_fit
+#print axioms Cryptopals.CurveCounterEntryDomains.matching_value_fits
+#print axioms Cryptopals.CurveCounterEntryDomains.selector_room
+#print axioms Cryptopals.CurveCounterEntryDomains.accepted_matching_domain
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.accepted_iff
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.accepted_curve
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.primality_calls
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.discriminant_calls
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.sampling_rejected
+#print axioms Cryptopals.SchoofClassicalAdmissionWork.complete_cost
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.selector_room
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.entry_exact
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.rejected_no_core
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.sampling_no_core
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.complete_cost
+#print axioms Cryptopals.SchoofOriginalGeneratedEntry.accepted_order
+#print axioms Cryptopals.SEAOriginalGeneratedEntry.invalid_no_selection
+#print axioms Cryptopals.SEAOriginalGeneratedEntry.rejected_no_selection
+#print axioms Cryptopals.SEAOriginalGeneratedEntry.complete_cost
+#print axioms Cryptopals.SEAOriginalGeneratedEntry.accepted_completes
+#print axioms Cryptopals.SEAOriginalGeneratedEntry.accepted_matching_domain
+#print axioms Cryptopals.CurveCounterBoundaryCases.small_kernel_rejected
+#print axioms Cryptopals.CurveCounterBoundaryCases.large_auxiliary_rejected
+#print axioms Cryptopals.CurveCounterBoundaryCases.accepted_kernel_domain
+#print axioms Cryptopals.CurveCounterBoundaryCases.boundary_fast_defers
+#print axioms Cryptopals.CurveCounterBoundaryCases.boundary_exact_completion
+#print axioms Cryptopals.CurveCounterBoundaryCases.small_field_completion
+#print axioms Cryptopals.CurveCounterBoundaryCases.at_or_above_completion
