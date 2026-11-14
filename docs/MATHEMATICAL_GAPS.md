@@ -1,37 +1,38 @@
 # Mathematics-first work queue
 
-## Complete original-entry/domain mathematics — 2026-11-14
+## Complete auxiliary-prime/original-entry milestone — 2026-11-14
 
-**R0–R7 and R8.1–R8.4 are source-closed. Next: R8.5.**
-The [original-entry/domain package](CURVE_ORIGINAL_ENTRIES_WORK.md) has
-59 checked endpoints in ten modules, including 24 new admission/entry/
-boundary results. Actual classical predicate/guard cost, raw-input SEA,
-generated selector domains and actual small-field/large-auxiliary exact
-fallback pass a fresh full 59-name standard-axiom query. See the
-[receipt](benchmarks/curve-original-entries-source-checkpoint.json).
+**R0–R8 are source-closed. Next: R9.1.** The
+[complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) has 236
+distinct endpoints in 46 modules, a fresh full standard-axiom query and
+2,587 unchanged prerequisite source pins. Both actual selectors, original
+entries, complete selection/admission/core work and strict-kernel/
+small-field/large-auxiliary fallback domains are joined. See the
+[receipt](benchmarks/curve-auxiliary-parameters-source-checkpoint.json).
 
-Ten endpoints passed at 2048 MiB and 49 at 3072 MiB; exact-source memory
-failures are retained before larger-cap checks. Four new sources were
-checked for this exit, six unchanged component sources reused by hash;
-the prerequisites were not freshly rebuilt. R8 has 236 checked component
-endpoints in 46 modules, without the fresh combined milestone audit yet.
-Published combined baseline stays 8,691 until R11. Whole R8/SEA/1–66
-acceptance and delegated probability obligations remain open.
+Component source records cover 179 endpoints at 2048 MiB and 57 at
+3072 MiB. The fresh 236-name query passed at 3072 MiB after its retained
+exact-source 2048 MiB memory failure. This reuses checked source records;
+R11 remains the fresh combined source build. Published baseline stays
+8,691. All six delegated hashes match; no owned compiler is live.
 
-Fresh isolated admission prefixes pass 630 cases per host: accepted,
-rejected and sampler-abort outcomes, signed inputs, source order and
-matching guards. Current-source 124/188-case counter/manual-reference
-evidence is reused. Predicate outcomes in the prefix check are injected;
-no primality-distribution/runtime/global-runner claim is made. All six
-delegated hashes match. No owned compiler is live at this checkpoint.
+Historical native receipts remain intact. Separate current-source checks
+pass 432 C# / 864 Python controller cases, 186 residue comparisons,
+36 further controller cases per host and five standalone rejections.
+They cover both coefficient/verification/ordering/table/group routes,
+exact progress/counters and independent exhaustive small-curve orders.
+Earlier current-source trial/search/manual/admission evidence is reused.
+No protected source or global challenge runner was compiled/imported.
 
-Next: R8.5 full selector/source/native-pin audit and measured reforecast.
-The [detailed plan](PURE_MATH_ROUNDS.md) has **21 execution rounds in four
-milestones**: R8 one, R9 six, R10 nine, R11 five. Provisional allowance:
-18.25–39 focused hours plus build waits. All 43 paper scopes, probability
-amplification and errata have assigned rounds. Conditional RC4 and mixed
-parent distribution/recovery/host obligations remain delegated. Older
-notices below are historical.
+R8 does not close A6e.1: R9 must derive every original-input degree,
+precision, raw height, retained state and both complete finite budgets.
+The [detailed plan](PURE_MATH_ROUNDS.md) has **20 execution rounds in
+three milestones**: R9 six, R10 nine, R11 five. The R8.5 reforecast gives
+18.75–40 provisional focused hours plus build waits, reviewed after
+R9.1 and R9.5. All 43 paper scopes, probability amplification and errata
+remain assigned. Conditional RC4 and mixed-parent distribution/recovery/
+host obligations remain delegated; whole SEA/1–66 acceptance stays open.
+Older dated notices below are historical.
 
 ## Historical R5 point/table checkpoint - 2026-11-05
 

@@ -4,12 +4,11 @@ Checkpoint: 2026-11-13. **R7 / A6d.2e.5 is source-closed.** The full
 milestone has **358 distinct endpoints in 68 modules**, a fresh exact-name
 standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
-R8.1–R8.4 are also source-closed. Continue **R8.5** in
-[the detailed remaining plan](PURE_MATH_ROUNDS.md); the [complete selector package](SCHOOF_SELECTORS_WORK.md) closes
-both generated policies and typed readiness. The
-[35-endpoint R8.4 component](CURVE_GENERATED_ENTRY_WORK.md) now checks the
-original SEA admission/generated-selector/controller join and its cost.
-The [complete R8.4 original-entry/domain exit](CURVE_ORIGINAL_ENTRIES_WORK.md) now closes classical admission and the source-domain/kernel/small-field join. R8.5 remains the complete milestone/native-pin audit.
+R8 is also source-closed: the [complete 236-endpoint auxiliary/entry
+milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
+selection and original admission. Continue **R9.1** in
+[the detailed remaining plan](PURE_MATH_ROUNDS.md). Full original-input
+degree/raw-height/state substitution and both finite budgets remain R9.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,
