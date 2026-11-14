@@ -1,0 +1,243 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPowerSumPrices.lean:138:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  k ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  i - k ≥ 0
+  i - l ≥ 0
+  i - m ≥ 0
+  4*i - j - k - l - n ≤ -1
+  0 ≤ h ≤ 12
+  g ≥ 0
+  f ≥ 0
+  f - g ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - e ≤ 0
+  b ≥ 0
+  b - d ≥ 0
+  a ≥ 1
+  a - b ≤ 0
+  a - c ≥ -1
+where
+ a := ↑ell
+ b := ↑level
+ c := ↑stage
+ d := ↑(SEAEtaParameters.sourceV ell)
+ e := ↑(stagesCap level)
+ f := ↑(stagesCap level) * ↑level
+ g := ↑stage * ↑(SEAEtaParameters.sourceV ell)
+ h := ↑(SEAEtaParameters.sourceS ell)
+ i := ↑((2 * (setupCap level).size + 1) ^ 2)
+ j := ↑(SchoofCrtStepWork.charge ↑stage ↑(SEAEtaParameters.sourceV ell))
+ k := ↑(SchoofCrtStepWork.charge ↑(stage * SEAEtaParameters.sourceV ell) ↑ell)
+ l := ↑(SchoofCrtStepWork.charge ↑(SEAEtaParameters.sourceS ell) ↑stage)
+ m := ↑(SchoofCrtStepWork.charge ↑stage ↑0)
+ n := ↑(SchoofCrtStepWork.charge (↑stage) 0)
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPowerSumPrices.lean:184:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  d - f ≥ 0
+  d - g ≥ 0
+  3*d - e - h - i ≤ -1
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ -1
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑level
+ b := ↑ell
+ c := ↑stage
+ d := ↑((2 * (stagesCap level).size + 1) ^ 2)
+ e := ↑(SchoofCrtStepWork.charge ↑stage ↑(ell + 1))
+ f := ↑(SchoofCrtStepWork.charge ↑stage ↑1)
+ g := ↑(SchoofCrtStepWork.charge ↑ell ↑1)
+ h := ↑(SchoofCrtStepWork.charge (↑stage) 1)
+ i := ↑(SchoofCrtStepWork.charge (↑ell) 1)
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPowerSumPrices.lean:225:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d_1 ≥ 0
+  c_1 ≥ 0
+  b_1 ≥ 0
+  a_1 ≥ 0
+  z ≥ 0
+  y ≥ 0
+  y - z ≥ 0
+  y - a_1 ≥ 0
+  y - b_1 ≥ 0
+  6*y - b_1 - 4*c_1 - d_1 ≤ -1
+  x ≥ 0
+  w ≥ 0
+  w - x ≥ 0
+  v ≥ 0
+  u ≥ 0
+  u - v ≥ 0
+  t ≥ 0
+  s ≥ 0
+  s - t ≥ 0
+  r ≥ 0
+  q ≥ 0
+  q - r ≥ 0
+  p ≥ 0
+  o ≥ 0
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  60*l - n ≥ -102
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d + l + o - p ≥ -8
+  c ≥ 1
+  c - d ≤ 0
+  c - i ≤ -1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification)
+ f := ↑(SEAEtaParameterBounds.precision ell verification)
+ g := ↑(expandedCap level verification)
+ h := ↑(SEAEtaParameterBounds.expanded ell verification)
+ i := ↑(stagesCap level)
+ j := ↑(parameterCap level verification).size
+ k := ↑(SEAEtaParameterWork.cap ell verification).size
+ l := ↑(parameterUnit level verification)
+ m := ↑(SEAEtaParameterWork.unit ell verification)
+ n := ↑(SEAEtaParameterWork.searchBudget ell verification)
+ o := ↑(level + 2) * ↑(4 * parameterUnit level verification + (parameterCap level verification).size + 6)
+ p := ↑(SEAEtaParameterWork.weightsBudget ell verification)
+ q := ↑(quotientPrice field level verification)
+ r := ↑(SEAEtaQuotientWork.budget context ell (SEAEtaParameters.sourceS ell)
+    (SEAEtaParameterBounds.precision ell verification))
+ s := ↑(sequentialPrice field (expandedCap level verification) (unitSeed field level verification) (stagesCap level))
+ t := ↑(SEASeriesSequentialWork.budget context (SEAEtaParameterBounds.expanded ell verification)
+    (SEAEtaPowerSumsWork.unitBits context ell verification) (ell + 1))
+ u := ↑(sequentialPrice field (precisionCap level verification) (reciprocalSeed field level verification)
+    (stagesCap level))
+ v := ↑(SEASeriesSequentialWork.budget context (SEAEtaParameterBounds.precision ell verification)
+    (SEAEtaPowerSumsWork.reciprocalBits context ell verification) (ell + 1))
+ w := ↑(stagesCap level) * ↑(weightedPrice field level verification + outerPrice level)
+ x := ↑(∑ i ∈ Finset.range (ell + 1),
+    (SEAEtaWeightedWork.budget context ell (SEAEtaParameters.sourceS ell) (SEAEtaParameters.sourceV ell) (i + 1)
+        (SEAEtaParameterBounds.precision ell verification)
+        (SEAEtaPowerSumsLoop.firstBits context ell (SEAEtaParameterBounds.precision ell verification)
+          (SEAEtaPowerSumsWork.unitBits context ell verification) (i + 1))
+        (SEAEtaPowerSumsLoop.secondBits context (SEAEtaParameterBounds.precision ell verification)
+          (SEAEtaPowerSumsWork.reciprocalBits context ell verification) (i + 1)) +
+      SEAEtaPowerSumsLoop.outerCost ell (i + 1)))
+ y := ↑((2 * (level + 2).size + 1) ^ 2)
+ z := ↑(SchoofCrtStepWork.charge ↑ell ↑1)
+ a_1 := ↑(SchoofCrtStepWork.charge ↑ell ↑2)
+ b_1 := ↑(SchoofCrtStepWork.charge ↑(ell + 2) ↑(ell + 1))
+ c_1 := ↑(SchoofCrtStepWork.charge (↑ell) 1)
+ d_1 := ↑(SchoofCrtStepWork.charge (↑ell) 2)
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPowerSumPrices.lean:228:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a_1 ≥ 0
+  z ≥ 0
+  y ≥ 0
+  6*y - z ≥ -8
+  x ≥ 0
+  w ≥ 0
+  w - x ≥ 0
+  v ≥ 0
+  u ≥ 0
+  u - v ≥ 0
+  t ≥ 0
+  s ≥ 0
+  s - t ≥ 0
+  r ≥ 0
+  q ≥ 0
+  q - r ≥ 0
+  p ≥ 0
+  o ≥ 0
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  60*l - n ≥ -102
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d + l + o - p ≥ -8
+  d + e - f + 67*l - 6*m - n + o - p + q - r + s + u - v + w - x + 6*y - z - a_1 ≤ -119
+  c ≥ 1
+  c - d ≤ 0
+  c - i ≤ -1
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification)
+ f := ↑(SEAEtaParameterBounds.precision ell verification)
+ g := ↑(expandedCap level verification)
+ h := ↑(SEAEtaParameterBounds.expanded ell verification)
+ i := ↑(stagesCap level)
+ j := ↑(parameterCap level verification).size
+ k := ↑(SEAEtaParameterWork.cap ell verification).size
+ l := ↑(parameterUnit level verification)
+ m := ↑(SEAEtaParameterWork.unit ell verification)
+ n := ↑(SEAEtaParameterWork.searchBudget ell verification)
+ o := ↑(level + 2) * ↑(4 * parameterUnit level verification + (parameterCap level verification).size + 6)
+ p := ↑(SEAEtaParameterWork.weightsBudget ell verification)
+ q := ↑(quotientPrice field level verification)
+ r := ↑(SEAEtaQuotientWork.budget context ell (SEAEtaParameters.sourceS ell)
+    (SEAEtaParameterBounds.precision ell verification))
+ s := ↑(sequentialPrice field (expandedCap level verification) (unitSeed field level verification) (stagesCap level))
+ t := ↑(SEASeriesSequentialWork.budget context (SEAEtaParameterBounds.expanded ell verification)
+    (SEAEtaPowerSumsWork.unitBits context ell verification) (ell + 1))
+ u := ↑(sequentialPrice field (precisionCap level verification) (reciprocalSeed field level verification)
+    (stagesCap level))
+ v := ↑(SEASeriesSequentialWork.budget context (SEAEtaParameterBounds.precision ell verification)
+    (SEAEtaPowerSumsWork.reciprocalBits context ell verification) (ell + 1))
+ w := ↑(stagesCap level) * ↑(weightedPrice field level verification + outerPrice level)
+ x := ↑(∑ i ∈ Finset.range (ell + 1),
+    (SEAEtaWeightedWork.budget context ell (SEAEtaParameters.sourceS ell) (SEAEtaParameters.sourceV ell) (i + 1)
+        (SEAEtaParameterBounds.precision ell verification)
+        (SEAEtaPowerSumsLoop.firstBits context ell (SEAEtaParameterBounds.precision ell verification)
+          (SEAEtaPowerSumsWork.unitBits context ell verification) (i + 1))
+        (SEAEtaPowerSumsLoop.secondBits context (SEAEtaParameterBounds.precision ell verification)
+          (SEAEtaPowerSumsWork.reciprocalBits context ell verification) (i + 1)) +
+      SEAEtaPowerSumsLoop.outerCost ell (i + 1)))
+ y := ↑((2 * (level + 2).size + 1) ^ 2)
+ z := ↑(SEAEtaPowerSumsWork.finalControls ell)
+ a_1 := ↑(SEASeriesSequentialWork.budget context (ell * SEAEtaParameterBounds.precision ell verification)
+    (SEAEtaPowerSumsWork.unitBits context ell verification) (ell + 1))

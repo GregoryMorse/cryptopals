@@ -1,0 +1,238 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:71:86: error: don't know how to synthesize placeholder for argument `n`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+expanded : ell * SEAEtaParameterBounds.precision ell verification ≤ expandedCap level verification
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.expanded ell verification) ≤ eulerPrice (expandedCap level verification)
+substitute :
+  SEAEtaSubstituteWork.budget ell (ell * SEAEtaParameterBounds.precision ell verification) 1 ≤
+    SEAEtaSubstituteWork.budget level (expandedCap level verification) 1
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:71:61: error: don't know how to synthesize placeholder for argument `I`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+expanded : ell * SEAEtaParameterBounds.precision ell verification ≤ expandedCap level verification
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.expanded ell verification) ≤ eulerPrice (expandedCap level verification)
+substitute :
+  SEAEtaSubstituteWork.budget ell (ell * SEAEtaParameterBounds.precision ell verification) 1 ≤
+    SEAEtaSubstituteWork.budget level (expandedCap level verification) 1
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:71:57: error: don't know how to synthesize placeholder for argument `input`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+expanded : ell * SEAEtaParameterBounds.precision ell verification ≤ expandedCap level verification
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.expanded ell verification) ≤ eulerPrice (expandedCap level verification)
+substitute :
+  SEAEtaSubstituteWork.budget ell (ell * SEAEtaParameterBounds.precision ell verification) 1 ≤
+    SEAEtaSubstituteWork.budget level (expandedCap level verification) 1
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:71:7: error: failed to infer `have` declaration type
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:65:48: error: unsolved goals
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+expanded : ell * SEAEtaParameterBounds.precision ell verification ≤ expandedCap level verification
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.expanded ell verification) ≤ eulerPrice (expandedCap level verification)
+substitute :
+  SEAEtaSubstituteWork.budget ell (ell * SEAEtaParameterBounds.precision ell verification) 1 ≤
+    SEAEtaSubstituteWork.budget level (expandedCap level verification) 1
+⊢ SEAEtaQuotientWork.budget context ell (SEAEtaParameters.sourceS ell)
+      (SEAEtaParameterBounds.precision ell verification) ≤
+    quotientPrice field level verification
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:105: error: don't know how to synthesize placeholder for argument `n`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:89: error: don't know how to synthesize placeholder for argument `n`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:56: error: don't know how to synthesize placeholder for argument `E`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:54: error: don't know how to synthesize placeholder for argument `I`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:50: error: don't know how to synthesize placeholder for argument `exponent`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:48: error: don't know how to synthesize placeholder for argument `input`
+context:
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:96:7: error: failed to infer `have` declaration type
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:92:127: error: unsolved goals
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+precision : SEAEtaParameterBounds.precision ell verification ≤ precisionCap level verification
+e4 :
+  SEAEtaE4Work.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    SEAEtaE4Work.budget (precisionCap level verification)
+euler :
+  SEAEtaEulerWork.budget (SEAEtaParameterBounds.precision ell verification) ≤
+    eulerPrice (precisionCap level verification)
+⊢ SEAEtaJUnitWork.budget context (SEAEtaParameterBounds.precision ell verification) ≤
+    jUnitPrice field level verification
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:122:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  d - f ≥ 0
+  2*d - f - g ≤ -1
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+  a - c ≤ 0
+where
+ a := ↑maxDegree
+ b := ↑degree
+ c := ↑level
+ d := ↑((2 * (level + 1).size + 1) ^ 2)
+ e := ↑(SchoofCrtStepWork.charge ↑degree ↑1)
+ f := ↑(SchoofCrtStepWork.charge ↑degree ↑(maxDegree + 1))
+ g := ↑(SchoofCrtStepWork.charge (↑degree) 1)
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:146:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  h - i ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d - g ≥ 0
+  d - g + h - i - k + l - m + n ≤ -1
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification)
+ f := ↑(SEAEtaParameterBounds.precision ell verification)
+ g := ↑(SEAEtaParameters.sourceV ell)
+ h := ↑(jUnitPrice field level verification)
+ i := ↑(SEAEtaJUnitWork.budget context (SEAEtaParameterBounds.precision ell verification))
+ j := ↑(level + 1) *
+  ↑(powerPrice field (precisionCap level verification) (jSeed field level verification) level +
+        2 * basisControlPrice level +
+      4)
+ k := ↑(∑ i ∈ Finset.range (SEAEtaParameters.sourceV ell + 1),
+    (SEASeriesPowerWork.entryBudget context (SEAEtaParameterBounds.precision ell verification) i
+        (SEAEtaJUnitWork.outputBits context (SEAEtaParameterBounds.precision ell verification)) +
+      SEAEtaJBasisWork.degreeControls i (SEAEtaParameters.sourceV ell)))
+ l := ↑((2 * (level + 1).size + 1) ^ 2)
+ m := ↑(SchoofCrtStepWork.charge ↑(SEAEtaParameters.sourceV ell + 1) ↑(SEAEtaParameters.sourceV ell + 1))
+ n := ↑(level + 1) *
+  ↑(powerPrice field (precisionCap level verification) (jSeed field level verification) level +
+        2 * (2 * (level + 1).size + 1) ^ 2 +
+      4)

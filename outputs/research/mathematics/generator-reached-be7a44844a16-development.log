@@ -1,0 +1,17 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorReachedBounds.lean:25:38: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+  b ≥ 0
+  b - c ≥ 0
+  a ≥ 1
+where
+ a := ↑ell
+ b := ↑(report context route ell verification).completed
+ c := ↑index
+ d := ↑i
+ e := ↑(SEAEtaNewtonLoop.compute context route (newtonConfig context route ell verification)
+      (newtonSources context route ell verification)).completed

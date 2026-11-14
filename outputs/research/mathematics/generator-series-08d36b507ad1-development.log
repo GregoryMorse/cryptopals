@@ -1,0 +1,46 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeriesPrices.lean:25:11: error: unsolved goals
+case h₂
+context : Context
+field input bound : ℕ
+within : input ≤ bound
+p : ℕ
+mode : context.modulus = some p
+modulus : p.size ≤ field
+⊢ 10 ≤ 11
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeriesPrices.lean:39:78: error: unsolved goals
+case h₂
+context : Context
+field a b p A B P : ℕ
+modulus : modulusBits context ≤ field
+ha : a ≤ A
+hb : b ≤ B
+hp : p ≤ P
+raw : SEASeriesMultiplyWork.rawBudget a b p ≤ SEASeriesMultiplyWork.rawBudget A B P
+precisionBits : p.size ≤ P.size
+width : SEASeriesMultiplyWork.width a b p ≤ SEASeriesMultiplyWork.width A B P
+reduction :
+  budget context (SEASeriesMultiplyWork.width a b p) ≤ reductionPrice field (SEASeriesMultiplyWork.width A B P)
+⊢ p * (budget context (SEASeriesMultiplyWork.width a b p) + 2) + 1 ≤
+    P * (reductionPrice field (SEASeriesMultiplyWork.width A B P) + 2)
+
+case h₂
+context : Context
+field a b p A B P : ℕ
+modulus : modulusBits context ≤ field
+ha : a ≤ A
+hb : b ≤ B
+hp : p ≤ P
+raw : SEASeriesMultiplyWork.rawBudget a b p ≤ SEASeriesMultiplyWork.rawBudget A B P
+precisionBits : p.size ≤ P.size
+width : SEASeriesMultiplyWork.width a b p ≤ SEASeriesMultiplyWork.width A B P
+reduction :
+  budget context (SEASeriesMultiplyWork.width a b p) ≤ reductionPrice field (SEASeriesMultiplyWork.width A B P)
+⊢ 4 ≤ 5
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeriesPrices.lean:123:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeriesPrices.lean:134:42: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲

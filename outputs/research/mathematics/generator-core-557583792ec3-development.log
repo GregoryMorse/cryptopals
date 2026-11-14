@@ -1,0 +1,100 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorCorePrices.lean:51:14: error: Type mismatch
+  CurveGeneratorExtractionPrices.rows_bound context field (SEAEtaParameterBounds.precision ell verification) ?m.77 ?m.78
+    (precisionCap level verification) ?m.80 ?m.81 ?m.82 ?m.83 ?m.84 modulus precision
+has type
+  ?m.77 ≤ ?m.81 →
+    ?m.78 ≤ ?m.82 →
+      List.length ?m.84 ≤ ?m.83 →
+        (∀ item ∈ ?m.84, item.weight ≤ ?m.80 ∧ item.weight < SEAEtaParameterBounds.precision ell verification) →
+          SEAEtaExtractionRows.entryBudget context (SEAEtaParameterBounds.precision ell verification) ?m.77 ?m.78
+              ?m.84 ≤
+            CurveGeneratorExtractionPrices.rowsPrice field (precisionCap level verification) ?m.80 ?m.81 ?m.82 ?m.83
+but is expected to have type
+  (match Route.series with
+    | Route.series => SEAEtaNewtonCoreWork.seriesExtractionBudget context ell verification
+    | Route.polynomial => SEAEtaNewtonCoreWork.polynomialExtractionBudget context ell verification) ≤
+    CurveGeneratorExtractionPrices.rowsPrice field (precisionCap level verification) level
+      (extractionInputCap field level verification) (basisSeed field level verification) (level + 2)
+D:\Source\Repos\cryptopals\lean\CurveGeneratorCorePrices.lean:50:2: error: Alternative `polynomial` has not been provided
+D:\Source\Repos\cryptopals\lean\CurveGeneratorCorePrices.lean:52:6: error: unexpected token '('; expected command
+D:\Source\Repos\cryptopals\lean\CurveGeneratorCorePrices.lean:64:71: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  m ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  e - f + g + i - j + k - l - m ≤ -1
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(powerSumPrice field level verification)
+ f := ↑(SEAEtaPowerSumsWork.budget context ell verification)
+ g := ↑(basisPrice field level verification)
+ h := ↑(SEAEtaJBasisWork.budget context (SEAEtaParameterBounds.precision ell verification)
+    (SEAEtaParameters.sourceV ell))
+ i := ↑(CurveGeneratorNewtonPrices.loopPrice field level (precisionCap level verification) (stagesCap level)
+    (polynomialSlopeCap field level verification))
+ j := ↑(SEAEtaNewtonLoop.budget context Route.series (SEAEtaNewtonSourceInputs.config context ell verification))
+ k := ↑(CurveGeneratorExtractionPrices.rowsPrice field (precisionCap level verification) level
+    (extractionInputCap field level verification) (basisSeed field level verification) (level + 2))
+ l := ↑(SEAEtaNewtonCoreWork.seriesExtractionBudget context ell verification)
+ m := ↑(SEAEtaJBasisWork.budget context (SEAEtaNewtonSourceExtraction.precision ell verification)
+    (SEAEtaParameters.sourceV ell))
+D:\Source\Repos\cryptopals\lean\CurveGeneratorCorePrices.lean:64:71: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  m ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  e - f + g + i - j + k - l - m ≤ -1
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(powerSumPrice field level verification)
+ f := ↑(SEAEtaPowerSumsWork.budget context ell verification)
+ g := ↑(basisPrice field level verification)
+ h := ↑(SEAEtaJBasisWork.budget context (SEAEtaParameterBounds.precision ell verification)
+    (SEAEtaParameters.sourceV ell))
+ i := ↑(CurveGeneratorNewtonPrices.loopPrice field level (precisionCap level verification) (stagesCap level)
+    (polynomialSlopeCap field level verification))
+ j := ↑(SEAEtaNewtonLoop.budget context Route.polynomial
+    (SEAEtaNewtonPolynomialInputs.polynomialConfig context ell verification))
+ k := ↑(CurveGeneratorExtractionPrices.rowsPrice field (precisionCap level verification) level
+    (extractionInputCap field level verification) (basisSeed field level verification) (level + 2))
+ l := ↑(SEAEtaNewtonCoreWork.polynomialExtractionBudget context ell verification)
+ m := ↑(SEAEtaJBasisWork.budget context (SEAEtaNewtonSourceExtraction.precision ell verification)
+    (SEAEtaParameters.sourceV ell))

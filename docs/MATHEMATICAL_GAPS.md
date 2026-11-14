@@ -1,6 +1,38 @@
 # Mathematics-first work queue
 
-## Complete auxiliary-price substitution exit - 2026-11-14
+## Complete generator input/price exit - 2026-11-14
+
+**R0-R8, R9.1 and R9.2a are source-closed. Next: R9.2b.** The
+[generator proof map](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) has **136
+endpoints across fifteen modules**, both complete eta-core prices, the
+original generator entry and actual selected-auxiliary joins. Its fresh
+full exact-name standard-axiom query passes. See the
+[receipt](benchmarks/curve-generator-input-bounds-source-checkpoint.json).
+126 endpoints pass at 2048 MiB; ten at 3072 MiB after a retained exact-source
+2048 MiB memory failure. The full query used 3072 MiB after its own
+retained 2048 MiB failure. Earlier prerequisites/native evidence are reused
+by hash; no native algorithm or delegated source changed.
+
+The [detailed remaining plan](PURE_MATH_ROUNDS.md) has **18 execution
+rounds**: four R9, nine R10 and five R11, provisionally **14.75-32 focused
+hours plus build waits**. Every card has dependencies, ordered tasks,
+validation, evidence outputs and a next ID. R9.2b must consume the checked
+generator price and bound the remaining root/kernel/ODE/quotient/Frobenius/
+sign/retry/residue work. It must also resolve the sharper actual-level
+allocation inequality: the padded arithmetic cutoff is proved too loose
+for a C# 32-bit allocation. The original generator's separate native
+input-domain theorem remains meaningful. Preserve valid fallback cases.
+
+R9.3 handles global state/cache lifetimes; R9.4-5 finish both fully
+substituted finite budgets and A6e.1. R10 covers supported complexity,
+all 43 paper scopes, probability laws/event splits and errata. R11 is
+the fresh combined source build. Published baseline stays 8,691. Whole
+SEA/1-66 acceptance and delegated host/protocol/distribution obligations
+remain open. Pure mathematics only; no new exhaustive RC4 or global run.
+
+Older dated checkpoint notices below are historical.
+
+## Historical auxiliary-price substitution exit - 2026-11-14
 
 **R0-R8 and R9.1 are source-closed. Next: R9.2a.** The
 [complete substitution map](CURVE_AUXILIARY_SUBSTITUTION_WORK.md) has
@@ -851,11 +883,11 @@ their stated mathematical domains. The exact remaining exits are:
 
 | Order | Gate | Concrete remaining exit |
 | --- | --- | --- |
-| 1 | A6e.1: actual parameter bounds | R8.1 closes the manual trial-prime loop in [25 endpoints](SCHOOF_TRIAL_PRIME_WORK.md); R8.2 closes bounded next-prime/skip in [36](SCHOOF_NEXT_PRIME_WORK.md); R8.3a closes the unconditional linear-bit product in [19](SCHOOF_PRIME_PRODUCT_WORK.md). R8.3b closes both generated selectors, all tested/emitted/skip/overshoot bounds, full selector cost and typed readiness in [97 endpoints](SCHOOF_SELECTORS_WORK.md). R8.4-5 and R9.1 now close the original manual-route/domain joins and generated count/width/complete-price substitutions. Remaining R9.2a-5: every degree/precision/raw-height/cache/modulus leaf substitution and both explicit finite budgets in original inputs. |
+| 1 | A6e.1: actual parameter bounds | R8.1 closes the manual trial-prime loop in [25 endpoints](SCHOOF_TRIAL_PRIME_WORK.md); R8.2 closes bounded next-prime/skip in [36](SCHOOF_NEXT_PRIME_WORK.md); R8.3a closes the unconditional linear-bit product in [19](SCHOOF_PRIME_PRODUCT_WORK.md). R8.3b closes both generated selectors, all tested/emitted/skip/overshoot bounds, full selector cost and typed readiness in [97 endpoints](SCHOOF_SELECTORS_WORK.md). R8.4-5 and R9.1 now close the original manual-route/domain joins and generated count/width/complete-price substitutions. R9.2a closes actual eta generator precision/degree/raw-height/full-price substitution in 136 endpoints. Remaining R9.2b-5: kernel/residue/retry operands, sharper actual-level allocation, retained global state and both explicit finite budgets in original inputs. |
 | 2 | A6e.2: supported asymptotic | R10: substitute the proved finite budgets into the declared arithmetic model; keep faster-SEA availability/density premises explicit and reconcile paper scope/errata. |
 
 R11 is the separate fresh combined publication gate. Follow
-[the 19-round execution plan](PURE_MATH_ROUNDS.md); mathematical source
+[the 18-round execution plan](PURE_MATH_ROUNDS.md); mathematical source
 publication alone does not close the separately delegated mixed parent
 challenge obligations.
 

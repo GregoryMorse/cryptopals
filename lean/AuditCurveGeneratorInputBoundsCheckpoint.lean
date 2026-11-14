@@ -1,0 +1,152 @@
+import CurveGeneratorLayoutBounds
+import CurveGeneratorSeedBounds
+import CurveGeneratorSeriesPrices
+import CurveGeneratorPreparationPrices
+import CurveGeneratorPowerSumPrices
+import CurveGeneratorDivisionPrices
+import CurveGeneratorNewtonBounds
+import CurveGeneratorNewtonPrices
+import CurveGeneratorExtractionPrices
+import CurveGeneratorCoreInputs
+import CurveGeneratorCorePrices
+import CurveGeneratorOriginalBounds
+import CurveGeneratorReachedBounds
+import CurveGeneratorNativeInputs
+import CurveGeneratorGeneratedJoin
+
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.scale_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.pole_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.precision_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.expanded_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.stages_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.rows_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.weight_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.exponent_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.stage_product_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.source_index_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.exceptional_index_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.layout_precision
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.layout_stages
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.target_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.retained_bound
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.polynomial_layout
+#print axioms Cryptopals.CurveGeneratorLayoutBounds.native_temporaries
+#print axioms Cryptopals.CurveGeneratorSeedBounds.output_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.inverse_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.power_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.power_cap_mono
+#print axioms Cryptopals.CurveGeneratorSeedBounds.inverse_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.quotient_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.unit_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.reciprocal_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.source_slope_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.eta_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.cube_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.j_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.basis_seed_bound
+#print axioms Cryptopals.CurveGeneratorSeedBounds.polynomial_slope_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.reduction_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.raw_multiply_mono
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.multiply_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.multiply_price_mono
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.inverse_row_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.inverse_price_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.power_control_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.power_run_bound
+#print axioms Cryptopals.CurveGeneratorSeriesPrices.power_entry_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.charge_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.sum_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.euler_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.e4_mono
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.substitution_mono
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.quotient_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.j_unit_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.basis_control_bound
+#print axioms Cryptopals.CurveGeneratorPreparationPrices.basis_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.sequential_height_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.sequential_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.first_height_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.second_height_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.scalar_height_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.raw_height_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.weighted_cell_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.weighted_setup_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.weighted_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.parameter_cap_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.outer_bound
+#print axioms Cryptopals.CurveGeneratorPowerSumPrices.power_sum_bound
+#print axioms Cryptopals.CurveGeneratorDivisionPrices.euclidean_entry_mono
+#print axioms Cryptopals.CurveGeneratorDivisionPrices.modular_bound
+#print axioms Cryptopals.CurveGeneratorDivisionPrices.division_bound
+#print axioms Cryptopals.CurveGeneratorDivisionPrices.newton_bound
+#print axioms Cryptopals.CurveGeneratorDivisionPrices.denominator_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.index_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.source_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.slope_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.coefficient_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.total_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.multiplication_width_bound
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.raw_multiplication_prefix
+#print axioms Cryptopals.CurveGeneratorNewtonBounds.raw_total_prefix
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.controls_bound
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.generation_bound
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.accumulation_bound
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.stage_bound
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.loop_controls
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.run_bound
+#print axioms Cryptopals.CurveGeneratorNewtonPrices.loop_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.height_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.inner_control_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.inner_final_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.arithmetic_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.inner_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.degree_control_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.loop_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.row_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.guard_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.advance_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.rows_run_bound
+#print axioms Cryptopals.CurveGeneratorExtractionPrices.rows_bound
+#print axioms Cryptopals.CurveGeneratorCoreInputs.sized
+#print axioms Cryptopals.CurveGeneratorCoreInputs.domain
+#print axioms Cryptopals.CurveGeneratorCoreInputs.series_input_bound
+#print axioms Cryptopals.CurveGeneratorCoreInputs.matrix_bound
+#print axioms Cryptopals.CurveGeneratorCoreInputs.matrix_input_bound
+#print axioms Cryptopals.CurveGeneratorCoreInputs.output_height_bound
+#print axioms Cryptopals.CurveGeneratorCoreInputs.sources_bounded
+#print axioms Cryptopals.CurveGeneratorCoreInputs.actual_history_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.newton_budget_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.weights_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.extraction_budget_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.core_budget_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.core_complete_cost
+#print axioms Cryptopals.CurveGeneratorCorePrices.normalization_mono
+#print axioms Cryptopals.CurveGeneratorCorePrices.normalization_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.metadata_bound
+#print axioms Cryptopals.CurveGeneratorCorePrices.body_budget_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.trial_mono
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.level_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.context_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.entry_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.relation_budget_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.complete_cost
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.coefficients_bound
+#print axioms Cryptopals.CurveGeneratorOriginalBounds.rows_bound
+#print axioms Cryptopals.CurveGeneratorReachedBounds.history_before
+#print axioms Cryptopals.CurveGeneratorReachedBounds.multiplication_prefix
+#print axioms Cryptopals.CurveGeneratorReachedBounds.total_prefix
+#print axioms Cryptopals.CurveGeneratorReachedBounds.stage_output
+#print axioms Cryptopals.CurveGeneratorNativeInputs.original_domain
+#print axioms Cryptopals.CurveGeneratorNativeInputs.parameter_temporaries
+#print axioms Cryptopals.CurveGeneratorNativeInputs.level_three_allocation
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.auxiliary_three
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.layout
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.generated_cost
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.generated_coefficients
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.generated_rows
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.list_sum_bound
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.generated_sum_cost
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.actual_history
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.native_domain
+#print axioms Cryptopals.CurveGeneratorGeneratedJoin.padded_cutoff_not_32bit

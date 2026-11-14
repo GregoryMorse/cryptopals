@@ -43,7 +43,8 @@ def check() -> dict:
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
-                 'CURVE_AUXILIARY_SUBSTITUTION_WORK']:
+                 'CURVE_AUXILIARY_SUBSTITUTION_WORK', 'CURVE_GENERATOR_INPUT_BOUNDS_WORK',
+                 'PURE_MATH_ROUNDS_HISTORY']:
         path = ROOT / 'docs' / (name + '.md')
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):
             if not re.match(r'https?://', link) and not link.startswith('#'):

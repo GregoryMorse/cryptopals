@@ -1,0 +1,136 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeedBounds.lean:37:9: error: unsolved goals
+case h₁
+context : Context
+field capacity input C I : ℕ
+modulus : modulusBits context ≤ field
+hc : capacity ≤ C
+hi : input ≤ I
+mode : context.modulus = none
+⊢ (input + 1) * capacity ≤ (I + 1) * C + 1
+
+case h₂
+context : Context
+field capacity input C I : ℕ
+modulus : modulusBits context ≤ field
+hc : capacity ≤ C
+hi : input ≤ I
+mode : context.modulus = none
+⊢ 1 ≤ field
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeedBounds.lean:96:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  e - f + g - i ≤ -1
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(inverseSeed field level verification)
+ f := ↑(SEAEtaQuotientBounds.inverseBits context ell (SEAEtaParameterBounds.precision ell verification))
+ g := ↑(expandedCap level verification).size
+ h := ↑(SEAEtaParameterBounds.expanded ell verification).size
+ i := ↑(ell * SEAEtaParameterBounds.precision ell verification).size
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeedBounds.lean:114:111: error: unsolved goals
+case h₂
+context : Context
+field ell level verification : ℕ
+modulus : modulusBits context ≤ field
+positive : 0 < ell
+within : ell ≤ level
+unit : SEAEtaPowerSumsWork.unitBits context ell verification ≤ unitSeed field level verification
+reciprocal : SEAEtaPowerSumsWork.reciprocalBits context ell verification ≤ reciprocalSeed field level verification
+levelBits : ell.size ≤ level.size
+expandedBits : (SEAEtaParameterBounds.expanded ell verification).size ≤ (expandedCap level verification).size
+precisionBits : (SEAEtaParameterBounds.precision ell verification).size ≤ (precisionCap level verification).size
+seed : seedHeight context ell.size ≤ seedCap field level.size
+scale : 2 * SEAEtaParameters.sourceS ell ≤ 24
+⊢ (ell * SEAEtaParameterBounds.precision ell verification).size ≤ (expandedCap level verification).size
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeedBounds.lean:181:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  h - i ≥ 0
+  h + j - l ≤ -1
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d - g ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification).size
+ f := ↑(SEAEtaParameterBounds.precision ell verification).size
+ g := ↑(SEAEtaParameters.sourceV ell)
+ h := ↑(seedCap field (jSeed field level verification))
+ i := ↑(SEAEtaJBasisWork.seedBits context (SEAEtaParameterBounds.precision ell verification))
+ j := ↑(2 * level) * ↑(seedCap field (jSeed field level verification) + (precisionCap level verification).size)
+ k := ↑(2 * SEAEtaParameters.sourceV ell) *
+  ↑(SEAEtaJBasisWork.seedBits context (SEAEtaParameterBounds.precision ell verification) +
+      (SEAEtaParameterBounds.precision ell verification).size)
+ l := ↑(2 * SEAEtaParameters.sourceV ell) *
+  ↑(SEAEtaJBasisWork.seedBits context (SEAEtaNewtonSourceExtraction.precision ell verification) +
+      (SEAEtaNewtonSourceExtraction.precision ell verification).size)
+ m := ↑(SEAEtaJBasisWork.seedBits context (SEAEtaNewtonSourceExtraction.precision ell verification))
+D:\Source\Repos\cryptopals\lean\CurveGeneratorSeedBounds.lean:181:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  h - i ≥ 0
+  h + j - l ≤ -1
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  d - g ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification).size
+ f := ↑(SEAEtaParameterBounds.precision ell verification).size
+ g := ↑(SEAEtaParameters.sourceV ell)
+ h := ↑(seedCap field (jSeed field level verification))
+ i := ↑(SEAEtaJBasisWork.seedBits context (SEAEtaParameterBounds.precision ell verification))
+ j := ↑(2 * level) * ↑(seedCap field (jSeed field level verification) + (precisionCap level verification).size)
+ k := ↑(2 * SEAEtaParameters.sourceV ell) *
+  ↑(SEAEtaJBasisWork.seedBits context (SEAEtaParameterBounds.precision ell verification) +
+      (SEAEtaParameterBounds.precision ell verification).size)
+ l := ↑(SEAEtaJBasisWork.seedBits context (SEAEtaNewtonSourceExtraction.precision ell verification))

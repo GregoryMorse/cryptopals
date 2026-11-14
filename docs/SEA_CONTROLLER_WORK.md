@@ -6,7 +6,7 @@ standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 R8 is also source-closed: the [complete 236-endpoint auxiliary/entry
 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
-selection and original admission. R9.1 is also [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md). Continue **R9.2a** in
+selection and original admission. R9.1 is also [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md). R9.2a is also [source-closed](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md). Continue **R9.2b** in
 [the detailed remaining plan](PURE_MATH_ROUNDS.md). Full original-input
 degree/raw-height/state substitution and both finite budgets remain R9.
 

@@ -1,0 +1,2 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorDivisionPrices.lean:71:4: error(lean.unknownIdentifier): Unknown identifier `SEASeriesDenominatorValidation.budget`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorDivisionPrices.lean:73:9: error(lean.unknownIdentifier): Unknown identifier `SEASeriesDenominatorValidation.budget`

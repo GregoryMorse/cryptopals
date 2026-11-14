@@ -4,7 +4,7 @@ Checkpoint: 2026-11-14. **R9.1 is source-closed in 90 endpoints across
 nine modules**, with a fresh full exact-name standard-axiom query. See the
 [receipt](benchmarks/curve-auxiliary-substitution-source-checkpoint.json).
 The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) remains
-closed. **Next: R9.2a**, in the [remaining plan](PURE_MATH_ROUNDS.md).
+closed. **R9.2a is also [source-closed](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md). Next: R9.2b**, in the [remaining plan](PURE_MATH_ROUNDS.md).
 
 ## Checked producer-to-consumer chain
 

@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived after R9.1 on 2026-11-14. These are completed work cards and
+Archived through R9.2a on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 19-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 18-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -475,4 +475,67 @@ Degree/raw-height leaf sums remain explicitly assigned to R9.2a–b.
    selected-size and favorable prime-type count premises.
 4. Export named original-field bounds and a parameter-to-theorem map for
    R9.2–4. Do not change the already closed cardinality semantics.
+
+
+
+### R9.1 reforecast and execution rule
+
+R9.1 is closed in 90 endpoints/nine modules, including both complete
+prices and both original entries. Its source map lists the remaining
+computed per-auxiliary residue/generation leaves explicitly. They are
+R9.2 inputs, not a hidden claim that all original-input prices are closed.
+The retained source and fresh query times are in the receipt; historical
+active development is unknown and is not reconstructed from compiler time.
+
+Retire R9.1's 2–4 focused-hour allowance. The remaining **19 rounds /
+16.75–36 focused hours plus build waits** keep their prior provisional
+allowances: five R9, nine R10 and five R11. This is a planning estimate,
+not a completion-date promise. Raw heights and precise paper omissions
+remain the risks; a newly evidenced obligation needs its exact statement,
+affected gate and revised count before it expands this schedule.
+
+Work consecutively through the cards below. Each card has four ordered
+steps, a public deliverable, a hostile validation boundary, retained output
+paths and a next ID. Finish several cards in a sustained session when they
+are mechanical. A compiler run, helper lemma or short response is never an
+acceptance round. Commit substantial checked progress while a hard card
+stays open; do not move its acceptance boundary to make the counter fall.
+
+The immediate R9.2a entry is `CurveAuxiliarySeaPrice.leafSum`, then
+`SEAObservationStepWork.budget`: connect actual generated relation layout
+to `SEAEtaNewtonLayout` and `SEAEtaNewtonHeights`. Inspect integer/modular
+contexts and series/polynomial schedules separately. R9.2b must similarly
+replace `CurveAuxiliaryClassicalPrice.residueSum` and unverified SEA exact
+refinement leaves. R9.3 bounds retained global state, then R9.4 joins all
+leaf substitutions and R9.5 audits the whole producer graph.
+
+
+
+### R9.2a — eta/Newton degrees, precision and raw heights
+
+**Dependency:** R9.1 and closed seed/power-sum/Newton/extraction/generator receipts.
+
+**Deliverable:** Degree/precision/allocation and unreduced-height bounds for both coefficient routes and both Newton schedules, with complete generator prices in original inputs.
+
+**Validation:** Enumerate every raw accumulator before reduction or exact division, including rejected attempts. Each price argument has a producer; a canonical output cannot certify raw temporaries.
+
+**Evidence:** Retain `docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md` and
+`docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R9.2b.
+
+1. Read the closed eta seed/power-sum/Newton/extraction/generator maps and
+   `SEAEtaNewtonHeights`. List every degree, precision and coefficient-width
+   parameter consumed by their complete prices.
+2. Derive the actual source precision/layout from the generated auxiliary,
+   for integer and modular generation, retained-series and polynomial
+   recovery, and both implemented Newton schedules.
+3. Compose bounds for every unreduced integer coefficient, product and
+   total prefix before division/reduction, including rejected unit/exactness
+   guards. A canonical modular result is not a raw-temporary bound.
+4. Export original-input generator budgets and raw-height corollaries for
+   R9.2b/R9.3. Invoke C2 only for a recorded missing recurrence/inequality;
+   do not rebuild the closed modularity or formal-series theory.
 

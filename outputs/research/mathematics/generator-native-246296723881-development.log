@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNativeInputs.lean:36:51: error: Tactic `decide` failed to reduce
+  @decide (SEAEtaParameters.sourceV 3 = 1) (instDecidableEqNat (SEAEtaParameters.sourceV 3) 1)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqNat` and `Nat.decEq`, reduction got stuck at
+  (SEAEtaParameters.sourceV 3).beq 1

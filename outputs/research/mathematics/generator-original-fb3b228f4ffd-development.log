@@ -1,0 +1,100 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:38:86: error: unsolved goals
+case false
+csharp : Bool
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+⊢ (Option.map Nat.size (if false = true then none else some p)).getD 0 ≤ p.size
+
+case true
+csharp : Bool
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+⊢ (Option.map Nat.size (if True then none else some p)).getD 0 ≤ p.size
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:82: warning: This simp argument is unused:
+  Option.map_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_none, Option.getD_some, Option.getD_none,
+    Nat.zero_le, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:98: warning: This simp argument is unused:
+  Option.map_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_some, Option.getD_some, Option.getD_none,
+    Nat.zero_le, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:114: warning: This simp argument is unused:
+  Option.getD_some
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_some, Option.map_none, Option.getD_none,
+    Nat.zero_le, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:131: warning: This simp argument is unused:
+  Option.getD_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_some, Option.map_none, Option.getD_some,
+    Nat.zero_le, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:148: warning: This simp argument is unused:
+  Nat.zero_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_some, Option.map_none, Option.getD_some,
+    Option.getD_none, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:39:160: warning: This simp argument is unused:
+  le_refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAElkiesRelationInput.context, modulusBits, Option.map_some, Option.map_none, Option.getD_some,
+    Option.getD_none, Nat.zero_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:46:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f - g ≥ 1
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑level
+ b := ↑ell
+ c := ↑(levelPrice level)
+ d := ↑(SEAEtaLevelGuard.budget ↑ell)
+ e := ↑(SEASeriesContextValidation.cost (if false = true then none else some ↑p))
+ f := ↑(SEASeriesContextValidation.cost none)
+ g := ↑(SEASeriesContextValidation.cost (some ↑p))
+D:\Source\Repos\cryptopals\lean\CurveGeneratorOriginalBounds.lean:46:75: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f - g ≥ 1
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑level
+ b := ↑ell
+ c := ↑(levelPrice level)
+ d := ↑(SEAEtaLevelGuard.budget ↑ell)
+ e := ↑(SEASeriesContextValidation.cost (if True then none else some ↑p))
+ f := ↑(SEASeriesContextValidation.cost none)
+ g := ↑(SEASeriesContextValidation.cost (some ↑p))

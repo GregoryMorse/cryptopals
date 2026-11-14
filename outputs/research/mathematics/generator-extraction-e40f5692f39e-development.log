@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorExtractionPrices.lean:75:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  r ≥ 0
+  q ≥ 0
+  p ≥ 0
+  2*p - q ≥ -1
+  o ≥ 0
+  n ≥ 0
+  n - o ≥ 0
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ 0
+  i ≥ 0
+  h ≥ 0
+  h - i ≥ 0
+  g ≥ 0
+  f ≥ 0
+  f - g ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  8*c - m - o + 2*p - q + r ≤ -2
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑P
+ d := ↑precision
+ e := ↑shift
+ f := ↑R
+ g := ↑residual
+ h := ↑B
+ i := ↑basis
+ j := ↑(arithmeticPrice field R B)
+ k := ↑(SEAEtaExtractionWork.arithmeticBudget context residual basis)
+ l := ↑P * ↑(arithmeticPrice field R B)
+ m := ↑(precision - shift) * ↑(SEAEtaExtractionWork.arithmeticBudget context residual basis)
+ n := ↑P * ↑(5 * controlUnit P Y + 8)
+ o := ↑(∑ i ∈ Finset.range (precision - shift), SEAEtaExtractionWork.controls precision shift i)
+ p := ↑(controlUnit P Y)
+ q := ↑(SEAEtaExtractionWork.finalControls precision shift)
+ r := ↑P * ↑(arithmeticPrice field R B + 5 * controlUnit P Y)

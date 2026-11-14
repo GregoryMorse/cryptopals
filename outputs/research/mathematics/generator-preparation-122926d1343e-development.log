@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorPreparationPrices.lean:75:122: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  r ≥ 25
+  0 ≤ q ≤ 12
+  p ≥ 0
+  o ≥ 0
+  o - p ≥ 0
+  n ≥ 0
+  m ≥ 0
+  m - n ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 1
+  c - d ≤ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑field
+ b := ↑(modulusBits context)
+ c := ↑ell
+ d := ↑level
+ e := ↑(precisionCap level verification)
+ f := ↑(SEAEtaParameterBounds.precision ell verification)
+ g := ↑(expandedCap level verification)
+ h := ↑ell * ↑(SEAEtaParameterBounds.precision ell verification)
+ i := ↑(eulerPrice (expandedCap level verification))
+ j := ↑(SEAEtaEulerWork.budget (SEAEtaParameterBounds.expanded ell verification))
+ k := ↑(SEAEtaSubstituteWork.budget level (expandedCap level verification) 1)
+ l := ↑(SEAEtaSubstituteWork.budget ell (ell * SEAEtaParameterBounds.precision ell verification) 1)
+ m := ↑(inversePrice field 1 (expandedCap level verification))
+ n := ↑(SEASeriesInverseWork.budget context 1 (ell * SEAEtaParameterBounds.precision ell verification))
+ o := ↑(multiplyPrice field 1 (inverseSeed field level verification) (expandedCap level verification))
+ p := ↑(SEASeriesMultiplyWork.budget context 1
+    (SEAEtaQuotientBounds.inverseBits context ell (SEAEtaParameterBounds.precision ell verification))
+    (ell * SEAEtaParameterBounds.precision ell verification))
+ q := ↑(SEAEtaParameters.sourceS ell)
+ r := ↑?m.65

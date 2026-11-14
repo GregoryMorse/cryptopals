@@ -1,14 +1,13 @@
 {
-  "recordedAtUtc": "2026-11-14T03:24:08.476508+00:00",
+  "recordedAtUtc": "2026-11-14T04:22:01.793783+00:00",
   "currentRound": "R9",
-  "nextPacket": "R9.2a",
-  "nextExecutionRound": "R9.2a",
+  "nextPacket": "R9.2b",
+  "nextExecutionRound": "R9.2b",
   "remainingRounds": 3,
   "remainingMilestones": 3,
   "unfinishedPackets": 14,
-  "remainingExecutionRounds": 19,
+  "remainingExecutionRounds": 18,
   "executionRoundIds": [
-    "R9.2a",
     "R9.2b",
     "R9.3",
     "R9.4",
@@ -75,7 +74,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "6784c6f2e81ca46f7d79b2761f53cd23ef81633cbdeccb377acfc6e848b60b8f",
+  "planSha256": "6df282edcaa487fb861cd2383d98b2d6200b60badda4fd3811bed8c0b0bef927",
   "completedRounds": [
     "R0",
     "R1",
@@ -101,35 +100,47 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
-  "sourceCheckpointCommit": "e986998d11e455a56c9330000316de8a2a94dc65",
+  "currentReceipt": "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
+  "sourceCheckpointCommit": "e07673fc1819ace68a0be56ae6fccbe454edc400",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md",
+  "currentProofMap": "docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md",
   "checkedModules": [
-    "CurveAuxiliaryCrtPrice",
-    "CurveAuxiliaryGeneratedBounds",
-    "CurveAuxiliaryScalarPrices",
-    "CurveAuxiliaryResolvePrices",
-    "CurveAuxiliaryAdministrationPrice",
-    "CurveAuxiliarySelectionPrice",
-    "CurveAuxiliaryClassicalPrice",
-    "CurveAuxiliarySeaPrice",
-    "CurveAuxiliaryOriginalPrices"
+    "CurveGeneratorLayoutBounds",
+    "CurveGeneratorSeedBounds",
+    "CurveGeneratorSeriesPrices",
+    "CurveGeneratorPreparationPrices",
+    "CurveGeneratorPowerSumPrices",
+    "CurveGeneratorDivisionPrices",
+    "CurveGeneratorNewtonBounds",
+    "CurveGeneratorNewtonPrices",
+    "CurveGeneratorExtractionPrices",
+    "CurveGeneratorCoreInputs",
+    "CurveGeneratorCorePrices",
+    "CurveGeneratorOriginalBounds",
+    "CurveGeneratorReachedBounds",
+    "CurveGeneratorNativeInputs",
+    "CurveGeneratorGeneratedJoin"
   ],
-  "newlyCheckedEndpoints": 90,
+  "newlyCheckedEndpoints": 136,
   "accumulatedR7CheckedEndpoints": 358,
   "accumulatedR7CheckedModules": 68,
   "sourceSha256": {
-    "lean/CurveAuxiliaryCrtPrice.lean": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
-    "lean/CurveAuxiliaryGeneratedBounds.lean": "cfc91063eb7cb102bad83de507b950ded8a5c50cbd9393ef434ee5423a423732",
-    "lean/CurveAuxiliaryScalarPrices.lean": "4ae8b04ce9b18f9419277887323227fa663dd4274bb40448c710111d63442d4e",
-    "lean/CurveAuxiliaryResolvePrices.lean": "a4c08b34fadd10739d950eb0ad94e1de4326719d77cd2c4dd527563cc9af0c3d",
-    "lean/CurveAuxiliaryAdministrationPrice.lean": "403e307095a2470cc8daf19361627b2c3eca7c0b3a50867b5a7c476ba2b06d28",
-    "lean/CurveAuxiliarySelectionPrice.lean": "1201291d063c8b28848222648c81f593b29cebfbdc0b04c8577905491df94f44",
-    "lean/CurveAuxiliaryClassicalPrice.lean": "597ad2401a06c6b0d4332093df50fcc820a4ee98430ffac2280b0868107b0f6a",
-    "lean/CurveAuxiliarySeaPrice.lean": "7d411cadd52ebe06163a363103ea28c5f143cf984fa5405df3a07cedea80b2ab",
-    "lean/CurveAuxiliaryOriginalPrices.lean": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
-    "lean/AuditCurveAuxiliarySubstitutionCheckpoint.lean": "032011536386381f0ab8921e10d69526ccafcfeeb0d96b51154e4966086ca40b"
+    "lean/CurveGeneratorLayoutBounds.lean": "433bbdfa448adaa799aef585af8e355f6f3a2d39e95784275c502cebfa02f61b",
+    "lean/CurveGeneratorSeedBounds.lean": "ed5acdc227e73fef68d96e67fbe980a1836a8f2d273bed42107751a23c74dda5",
+    "lean/CurveGeneratorSeriesPrices.lean": "1d3a8720b6c2b8b5a7d0acd2f899ca154809ac12afb02617d9f915c7c520ad24",
+    "lean/CurveGeneratorPreparationPrices.lean": "f0ea8617997f8806ac394466c9acabdaad26670e4771dbdee0e668b6d1c5f5ae",
+    "lean/CurveGeneratorPowerSumPrices.lean": "186a267aefe67b733152b22e707368e6f2cbf76e23349b81e688d29c388be03a",
+    "lean/CurveGeneratorDivisionPrices.lean": "f15f722463d634289ccdd190dbb5afb3a944fd471e3d7b854b0bb59ef1c131cc",
+    "lean/CurveGeneratorNewtonBounds.lean": "1144146c8902656fd91207cb399a6605162809b70ecf61c93ab8e54aba48428d",
+    "lean/CurveGeneratorNewtonPrices.lean": "b8e95c16ce92df9ec4606aa08341ba0ac3cec7c26ca8a5e4f4b225f29bbd1e3b",
+    "lean/CurveGeneratorExtractionPrices.lean": "b074b2ae016fad5c3e5db3a30c66c88170a9213e013416e6f6ab49f90cef6258",
+    "lean/CurveGeneratorCoreInputs.lean": "92e61de7367b6e67bbfbb1901743d3368804bcdf14b9bb3d25bc87b48ec1d15b",
+    "lean/CurveGeneratorCorePrices.lean": "bb11be61bbbeeb1b19915a0bd3510fc2ce5ccd2a397db9aa393a8f715eed17d0",
+    "lean/CurveGeneratorOriginalBounds.lean": "25190ef000e68b759bf977aed93b55fe14031e05caebc7c6c9450068062c3850",
+    "lean/CurveGeneratorReachedBounds.lean": "b3e1002f3fdf5183adac1a8c6d4cfbe944063f51cf9c4e5192034759fa2ce672",
+    "lean/CurveGeneratorNativeInputs.lean": "0c7c32d0ed3070d1aa4b0765d4d9cb62e75e0dac8052f84e55c894eaf0a8b03c",
+    "lean/CurveGeneratorGeneratedJoin.lean": "91876fead2d2f2a986b509689dd64f8fedb4b068bb9bfabfc3a9503890efe90d",
+    "lean/AuditCurveGeneratorInputBoundsCheckpoint.lean": "5e75f7442b28d92645cad11f0c8bd0afbd826bed03df4bd186a25a01e5d68552"
   },
   "protectedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -139,18 +150,18 @@
     "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
     "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
   },
-  "prerequisitePins": 2630,
+  "prerequisitePins": 2626,
   "standardAxiomAuditPassed": true,
   "sourceEndpointsByMemoryCapMiB": {
-    "2048": 15,
-    "3072": 75
+    "2048": 126,
+    "3072": 10
   },
-  "finalRetainedSourceCompilerSeconds": 201.736,
-  "freshAxiomQuerySeconds": 21.524,
+  "finalRetainedSourceCompilerSeconds": 829.605,
+  "freshAxiomQuerySeconds": 50.085,
   "capturedDevelopmentCompilerSeconds": 364.687,
   "retainedMemoryFailureCompilerSeconds": 673.995,
   "activeDevelopmentSeconds": null,
-  "timingScope": "R9.1 retained source/query records. Historical active development is unknown; no compiler-time-to-development conversion.",
+  "timingScope": "R9.2a retained final source checks: 829.605 compiler seconds, query 50.085 at 3072 MiB. Failed/development/superseded records distinct; historical active development unknown.",
   "sourceMemoryRetryEvidence": {
     "SchoofCounterGeneratedCandidates": {
       "record": {
@@ -374,11 +385,12 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.2a: derive actual generated relation layout, precision, degree and every unreduced integer/prefix height from original auxiliary/field inputs; substitute in StepWork generation leaves, preserving both contexts and schedules.",
+  "nextConcreteAction": "R9.2b: consume the uniform complete generator price in actual generated-specialization/regular-attempt/Atkin/classical residue budgets; derive root/kernel/ODE/quotient/Frobenius/sign/retry operand bounds and a sharper actual auxiliary/native-allocation inequality. Preserve raw signed coefficients and exact fallback.",
   "plannedProofOrder": [
-    "R9.2a eta/Newton raw heights and generator prices.",
-    "R9.2b kernel/quotient/torsion/retry leaves.",
-    "Follow all remaining R9-R11 work cards in order."
+    "R9.2b kernel/root/ODE/quotient/Frobenius/sign/retry and sharper allocation bounds.",
+    "R9.3 global state/cache/table/CRT heights.",
+    "R9.4-5 final all-input price substitution and graph audit.",
+    "Continue remaining R10-R11 work cards in order."
   ],
   "proofPerformanceDiscipline": "Keep huge already proved affine budgets locally opaque while transporting monotonicity. Normalize report projections/parameter wrappers explicitly on both goal and evidence before omega. A quiet process is live until its handle is terminal; do not restart on observation timeout.",
   "exactOpenObligations": [
@@ -387,19 +399,19 @@
     "R11 fresh combined mathematical publication.",
     "Delegated host/protocol/distribution and whole 1\u201366 probability composition."
   ],
-  "finishingHelperDiscipline": "checkpoint_auxiliary_substitution.py verify is current. Do not rerun publish helpers after advancing.",
+  "finishingHelperDiscipline": "checkpoint_generator_inputs.py verify is current. Earlier receipts keep historical scope. Do not rerun prior publication/finish helpers after advancing.",
   "noReopeningClosedMathematicsWithoutEvidence": true,
   "pureMathematicsOnly": true,
   "registeredCombinedEndpoints": 8691,
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    16.75,
-    36
+    14.75,
+    32
   ],
-  "forecastScope": "R9.1 retired at its full exit; 19 rounds / 16.75-36 provisional focused hours plus build waits. Five R9, nine R10, five R11. Reforecast at R9.5 or a precisely evidenced required omission.",
+  "forecastScope": "R9.2a retired at its full 136-name exit. 18 rounds / 14.75-32 provisional focused hours plus build waits. Revisit R9.2b allowance after the sharper allocation-bound inspection; full reforecast R9.5.",
   "priorComponentAxiomQuerySeconds": 418.245,
-  "sourceCheckScope": "Nine exact-hash source checks and a fresh full 90-name standard-axiom query. Prerequisites and unchanged native evidence reused by hash; not the R11 fresh combined source build.",
+  "sourceCheckScope": "Fifteen exact-hash source checks and a fresh full 136-name standard-axiom query. Prerequisites and unchanged native evidence reused by hash; not R11 combined source publication.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
   "currentR8CheckedEndpoints": 236,
   "currentR8CheckedModules": 46,
@@ -740,85 +752,139 @@
   "r84NativeSourceCommit": "cd78ae8a",
   "r84PendingObligations": [],
   "sourceCompilation": {
-    "CurveAuxiliaryCrtPrice": {
-      "module": "CurveAuxiliaryCrtPrice",
+    "CurveGeneratorLayoutBounds": {
+      "module": "CurveGeneratorLayoutBounds",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 19.024,
-      "sourceSha256": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
+      "seconds": 291.118,
+      "sourceSha256": "433bbdfa448adaa799aef585af8e355f6f3a2d39e95784275c502cebfa02f61b",
       "diagnosticLines": 0
     },
-    "CurveAuxiliaryGeneratedBounds": {
-      "module": "CurveAuxiliaryGeneratedBounds",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 21.206,
-      "sourceSha256": "cfc91063eb7cb102bad83de507b950ded8a5c50cbd9393ef434ee5423a423732",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliaryScalarPrices": {
-      "module": "CurveAuxiliaryScalarPrices",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 27.605,
-      "sourceSha256": "4ae8b04ce9b18f9419277887323227fa663dd4274bb40448c710111d63442d4e",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliaryResolvePrices": {
-      "module": "CurveAuxiliaryResolvePrices",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 27.807,
-      "sourceSha256": "a4c08b34fadd10739d950eb0ad94e1de4326719d77cd2c4dd527563cc9af0c3d",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliaryAdministrationPrice": {
-      "module": "CurveAuxiliaryAdministrationPrice",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 25.564,
-      "sourceSha256": "403e307095a2470cc8daf19361627b2c3eca7c0b3a50867b5a7c476ba2b06d28",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliarySelectionPrice": {
-      "module": "CurveAuxiliarySelectionPrice",
+    "CurveGeneratorSeedBounds": {
+      "module": "CurveGeneratorSeedBounds",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 18.742,
-      "sourceSha256": "1201291d063c8b28848222648c81f593b29cebfbdc0b04c8577905491df94f44",
+      "seconds": 22.607,
+      "sourceSha256": "ed5acdc227e73fef68d96e67fbe980a1836a8f2d273bed42107751a23c74dda5",
       "diagnosticLines": 0
     },
-    "CurveAuxiliaryClassicalPrice": {
-      "module": "CurveAuxiliaryClassicalPrice",
+    "CurveGeneratorSeriesPrices": {
+      "module": "CurveGeneratorSeriesPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.361,
+      "sourceSha256": "1d3a8720b6c2b8b5a7d0acd2f899ca154809ac12afb02617d9f915c7c520ad24",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorPreparationPrices": {
+      "module": "CurveGeneratorPreparationPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.696,
+      "sourceSha256": "f0ea8617997f8806ac394466c9acabdaad26670e4771dbdee0e668b6d1c5f5ae",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorPowerSumPrices": {
+      "module": "CurveGeneratorPowerSumPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 269.609,
+      "sourceSha256": "186a267aefe67b733152b22e707368e6f2cbf76e23349b81e688d29c388be03a",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorDivisionPrices": {
+      "module": "CurveGeneratorDivisionPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.428,
+      "sourceSha256": "f15f722463d634289ccdd190dbb5afb3a944fd471e3d7b854b0bb59ef1c131cc",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorNewtonBounds": {
+      "module": "CurveGeneratorNewtonBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.931,
+      "sourceSha256": "1144146c8902656fd91207cb399a6605162809b70ecf61c93ab8e54aba48428d",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorNewtonPrices": {
+      "module": "CurveGeneratorNewtonPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.314,
+      "sourceSha256": "b8e95c16ce92df9ec4606aa08341ba0ac3cec7c26ca8a5e4f4b225f29bbd1e3b",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorExtractionPrices": {
+      "module": "CurveGeneratorExtractionPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.923,
+      "sourceSha256": "b074b2ae016fad5c3e5db3a30c66c88170a9213e013416e6f6ab49f90cef6258",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorCoreInputs": {
+      "module": "CurveGeneratorCoreInputs",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.133,
+      "sourceSha256": "92e61de7367b6e67bbfbb1901743d3368804bcdf14b9bb3d25bc87b48ec1d15b",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorCorePrices": {
+      "module": "CurveGeneratorCorePrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.602,
+      "sourceSha256": "bb11be61bbbeeb1b19915a0bd3510fc2ce5ccd2a397db9aa393a8f715eed17d0",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorOriginalBounds": {
+      "module": "CurveGeneratorOriginalBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.805,
+      "sourceSha256": "25190ef000e68b759bf977aed93b55fe14031e05caebc7c6c9450068062c3850",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorReachedBounds": {
+      "module": "CurveGeneratorReachedBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.821,
+      "sourceSha256": "b3e1002f3fdf5183adac1a8c6d4cfbe944063f51cf9c4e5192034759fa2ce672",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorNativeInputs": {
+      "module": "CurveGeneratorNativeInputs",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.873,
+      "sourceSha256": "0c7c32d0ed3070d1aa4b0765d4d9cb62e75e0dac8052f84e55c894eaf0a8b03c",
+      "diagnosticLines": 0
+    },
+    "CurveGeneratorGeneratedJoin": {
+      "module": "CurveGeneratorGeneratedJoin",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 23.263,
-      "sourceSha256": "597ad2401a06c6b0d4332093df50fcc820a4ee98430ffac2280b0868107b0f6a",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliarySeaPrice": {
-      "module": "CurveAuxiliarySeaPrice",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 23.936,
-      "sourceSha256": "7d411cadd52ebe06163a363103ea28c5f143cf984fa5405df3a07cedea80b2ab",
-      "diagnosticLines": 0
-    },
-    "CurveAuxiliaryOriginalPrices": {
-      "module": "CurveAuxiliaryOriginalPrices",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 3072,
-      "seconds": 14.589,
-      "sourceSha256": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
+      "seconds": 23.384,
+      "sourceSha256": "91876fead2d2f2a986b509689dd64f8fedb4b068bb9bfabfc3a9503890efe90d",
       "diagnosticLines": 0
     }
   },
@@ -872,8 +938,8 @@
   "currentR9Drafts": [],
   "r91PendingObligations": [],
   "r91ProducerMap": "outputs/research/mathematics/r91-producer-map.json",
-  "currentR9CheckedEndpoints": 90,
-  "currentR9CheckedModules": 9,
+  "currentR9CheckedEndpoints": 226,
+  "currentR9CheckedModules": 24,
   "completeR91": true,
   "completeR9": false,
   "priorR8ComponentSourceCompilation": {
@@ -1299,7 +1365,19 @@
     "Raw signed coefficient, cache/storage and final all-input price substitutions remain R9.3-5."
   ],
   "completedR9ExecutionRounds": [
-    "R9.1"
+    "R9.1",
+    "R9.2a"
   ],
-  "planHistory": "docs/PURE_MATH_ROUNDS_HISTORY.md"
+  "planHistory": "docs/PURE_MATH_ROUNDS_HISTORY.md",
+  "r92aCheckedPendingNameAudit": {},
+  "r92aNativeFinding": {
+    "statement": "For the padded L >= 65536, L*(L+verification+2) exceeds 2147483647 for every verification >= 0. It is an arithmetic-price envelope, not a 32-bit allocation proof.",
+    "existingExit": "NativeDomain at the actual original generator ell/verification, derived from its original expanded-precision inequality.",
+    "nextScheduledWork": "R9.2b-4: a sharper actual auxiliary bound or exact supported-domain argument for whole-controller allocations; preserve all valid fallback cases.",
+    "contingencyC2Activated": false
+  },
+  "r92aFinalSourceCheckedEndpoints": 136,
+  "r92aFinalSourceCheckedModules": 15,
+  "r92aPendingFullNameQuery": false,
+  "completeR92a": true
 }

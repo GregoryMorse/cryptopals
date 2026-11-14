@@ -1,0 +1,59 @@
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:16:20: error: Type mismatch
+  level
+has type
+  config.ell ≤ level✝
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type`
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:31:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:45:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:46:71: error: unsolved goals
+context : Context
+config : Config
+field level precision stages source index : ℕ
+sized : sorry
+within : index ≤ config.stages
+⊢ sourceBits context config index ≤ sourceCap field stages source
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:59:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:60:120: error: unsolved goals
+context : Context
+config : Config
+field level precision stages source : ℕ
+sized : sorry
+⊢ SEAEtaNewtonHeights.slope config.sourceBits config.precision config.stages ≤ source + precision.size + stages.size + 1
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:68:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:69:91: error: unsolved goals
+context : Context
+config : Config
+field level precision stages source index : ℕ
+sized : sorry
+within : index ≤ config.stages
+⊢ coefficientBits context config index ≤ coefficientCap field precision stages source
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:81:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:82:79: error: unsolved goals
+context : Context
+config : Config
+field level precision stages source index : ℕ
+sized : sorry
+within : index ≤ config.stages
+⊢ totalBits context config index ≤ totalCap field precision stages source
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:96:13: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:108:56: error: unexpected token 'prefix'; expected ')'
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:108:65: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:114:109: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:117:129: error: unexpected token '('; expected ':'
+D:\Source\Repos\cryptopals\lean\CurveGeneratorNewtonBounds.lean:123:38: error(lean.unknownIdentifier): Unknown identifier `Sized`
+
+Note: It is not possible to treat `Sized` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
