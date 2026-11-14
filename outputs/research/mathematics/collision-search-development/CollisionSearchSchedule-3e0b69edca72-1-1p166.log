@@ -1,0 +1,18 @@
+D:\Source\Repos\cryptopals\lean\CollisionSearchSchedule.lean:31:80: error: unsolved goals
+first rounds : Nat
+total : (budgets (2 * first) (rounds + 1)).sum + 2 * first = 2 * first * 2 ^ (rounds + 1)
+⊢ first * (2 * (2 * 2 ^ rounds)) = first * (2 ^ rounds * 4)
+D:\Source\Repos\cryptopals\lean\CollisionSearchSchedule.lean:44:47: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  all_batches_within_four_final first rounds
+of type
+  (completeBatchCap first (rounds + 1)).le (4 * (first * 2 ^ rounds))
+D:\Source\Repos\cryptopals\lean\CollisionSearchSchedule.lean:58:12: error: Type mismatch: After simplification, term
+  bounded (index + 1) (Eq.mpr (id Nat.add_lt_add_iff_right._simp_1) inside)
+ has type
+  @LE.le Nat instLENat (value :: rest)[index + 1] caps[index]
+but is expected to have type
+  @LE.le Nat instLENat rest[index] caps[index]
+D:\Source\Repos\cryptopals\lean\CollisionSearchSchedule.lean:66:42: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Nat.le.trans`, so it is not possible to project the field `trans` from an expression
+  Nat.mul_le_mul_left first power
+of type
+  (first * 2 ^ index).le (first * 2 ^ rounds)

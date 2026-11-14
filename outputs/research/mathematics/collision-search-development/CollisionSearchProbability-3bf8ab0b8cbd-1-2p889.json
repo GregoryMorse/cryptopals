@@ -1,0 +1,15 @@
+{
+  "module": "CollisionSearchProbability",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 2.889,
+  "sourceSha256": "3bf8ab0b8cbd406dfd86bd9e2830d62590f97d86584c5e19365630be4e825f7f",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 1,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

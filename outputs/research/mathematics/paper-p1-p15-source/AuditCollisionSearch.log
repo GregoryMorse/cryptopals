@@ -1,0 +1,63 @@
+'Cryptopals.FiniteCollisionSearch.prior_match_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.prior_match_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.scan_calls_bound' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.scan_failure_calls' depends on axioms: [propext]
+'Cryptopals.FiniteCollisionSearch.scan_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.failed_avoids_cache' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.failed_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.complete_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.map_nodup_of_injective' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCollisionSearch.pigeonhole_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.FiniteCrossSearch.lookup_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.lookup_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.scan_calls_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.scan_failure_calls' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.scan_sound' depends on axioms: [propext]
+'Cryptopals.FiniteCrossSearch.scan_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_calls_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.search_completes_on_intersection' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.bridge_failure_iff' depends on axioms: [propext, Quot.sound]
+'Cryptopals.FiniteCrossSearch.disjoint_images_can_exhaust' does not depend on any axioms
+'Cryptopals.CollisionSearchSchedule.budgets_succ' depends on axioms: [propext]
+'Cryptopals.CollisionSearchSchedule.exact_geometric_sum' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.exact_all_batch_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.all_batches_within_four_final' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.all_batches_within_four_maximum' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.sum_pointwise_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchSchedule.cache_slots_bound' does not depend on any axioms
+'Cryptopals.CollisionSearchSchedule.final_batch_telemetry_can_undercount' does not depend on any axioms
+'Cryptopals.CollisionConstructionCosts.sum_uniform_cap' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_cross_work_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.cascade_all_levels_score_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_cascade_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.cascade_materialized_blocks' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_expandable_dummy_work' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.expandable_all_stage_storage' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.complete_expandable_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_diamond_pair_count' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.exact_sparse_diamond_edges' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.dense_diamond_storage' depends on axioms: [propext]
+'Cryptopals.CollisionConstructionCosts.complete_herding_program_bound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionConstructionCosts.aligned_toy_padding' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CollisionSearchProbability.uniform_path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSearchProbability.adaptive_failure_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.no_success_exhausts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CollisionSearchProbability.population_block_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.amplified_union_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.adaptive_union_failure_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.engineering_128_trial_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CollisionSearchProbability.engineering_128_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

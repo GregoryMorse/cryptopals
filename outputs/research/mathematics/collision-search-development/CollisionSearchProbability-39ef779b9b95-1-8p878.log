@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:24:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fintype (Fin trials → Fin population)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:24:72: error: unsolved goals
+population trials : ℕ
+⊢ sorry () = population ^ trials
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:42:16: error(lean.unknownIdentifier): Unknown constant `Finset.sum_le_sum`
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:43:16: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:49:16: error(lean.unknownIdentifier): Unknown constant `Finset.sum_ite`
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:49:10: error: `simp` made no progress

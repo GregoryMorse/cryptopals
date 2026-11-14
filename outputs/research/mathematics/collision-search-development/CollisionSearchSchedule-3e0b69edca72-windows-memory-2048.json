@@ -1,0 +1,7 @@
+{
+  "module": "CollisionSearchSchedule",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 849.633,
+  "peakProcessMemoryMiB": 796.328
+}

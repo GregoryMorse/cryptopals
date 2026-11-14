@@ -1,0 +1,15 @@
+{
+  "module": "FiniteCrossSearch",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.262,
+  "sourceSha256": "300dd693d21f028663a354a499abfa882b47d0f173bb40c210e3fe6251e423c9",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 11,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}

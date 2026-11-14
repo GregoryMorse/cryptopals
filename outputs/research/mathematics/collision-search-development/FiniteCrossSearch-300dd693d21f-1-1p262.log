@@ -1,0 +1,11 @@
+D:\Source\Repos\cryptopals\lean\FiniteCrossSearch.lean:57:11: error: Tactic `rfl` failed: No `[refl]` lemma registered for relation
+  LE.le
+
+Hint: Add the `[refl]` attribute to reflexivity lemmas for `LE.le` to use this tactic
+
+case nil
+Left Right Output : Type
+inst✝ : DecidableEq Output
+rightMap : Right → Output
+cache : List (Left × Output)
+⊢ (scan rightMap cache []).calls ≤ (scan rightMap cache []).calls

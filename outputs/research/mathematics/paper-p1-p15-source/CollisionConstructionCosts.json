@@ -1,0 +1,18 @@
+{
+  "module": "CollisionConstructionCosts",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.238,
+  "sourceSha256": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+    "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6"
+  }
+}

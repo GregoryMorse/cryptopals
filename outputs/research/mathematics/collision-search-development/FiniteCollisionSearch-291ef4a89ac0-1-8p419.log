@@ -1,0 +1,78 @@
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:25:14: error: unexpected token 'matches'; expected term
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:23:23: error: unsolved goals
+case pos
+Input Output : Type
+inst✝¹ : DecidableEq Input
+inst✝ : DecidableEq Output
+current : Input
+output : Output
+earlier : Input
+rest : List (Input × Output)
+ih : priorMatch current output rest = some earlier → earlier ≠ current ∧ (earlier, output) ∈ rest
+value : Input
+saved : Output
+found : priorMatch current output ((value, saved) :: rest) = some earlier
+h✝ : sorry
+⊢ earlier ≠ current ∧ (earlier, output) ∈ (value, saved) :: rest
+
+case neg
+Input Output : Type
+inst✝¹ : DecidableEq Input
+inst✝ : DecidableEq Output
+current : Input
+output : Output
+earlier : Input
+rest : List (Input × Output)
+ih : priorMatch current output rest = some earlier → earlier ≠ current ∧ (earlier, output) ∈ rest
+value : Input
+saved : Output
+found : priorMatch current output ((value, saved) :: rest) = some earlier
+h✝ : ¬sorry
+⊢ earlier ≠ current ∧ (earlier, output) ∈ (value, saved) :: rest
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:41:14: error: unexpected token 'matches'; expected term
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:39:23: error: unsolved goals
+case pos
+Input Output : Type
+inst✝¹ : DecidableEq Input
+inst✝ : DecidableEq Output
+current : Input
+output : Output
+rest : List (Input × Output)
+ih : priorMatch current output rest = none ↔ ∀ entry ∈ rest, entry.1 ≠ current → entry.2 ≠ output
+value : Input
+saved : Output
+h✝ : sorry
+⊢ priorMatch current output ((value, saved) :: rest) = none ↔
+    ∀ entry ∈ (value, saved) :: rest, entry.1 ≠ current → entry.2 ≠ output
+
+case neg
+Input Output : Type
+inst✝¹ : DecidableEq Input
+inst✝ : DecidableEq Output
+current : Input
+output : Output
+rest : List (Input × Output)
+ih : priorMatch current output rest = none ↔ ∀ entry ∈ rest, entry.1 ≠ current → entry.2 ≠ output
+value : Input
+saved : Output
+h✝ : ¬sorry
+⊢ priorMatch current output ((value, saved) :: rest) = none ↔
+    ∀ entry ∈ (value, saved) :: rest, entry.1 ≠ current → entry.2 ≠ output
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:103:90: error(lean.unknownIdentifier): Unknown identifier `left`
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:138:36: error(lean.unknownIdentifier): Unknown identifier `current`
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:138:54: error(lean.unknownIdentifier): Unknown identifier `current`
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:182:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.FiniteCollisionSearch.map_nodup_of_injective`:
+  [DecidableEq Input]
+  [DecidableEq Output]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Input] [DecidableEq Output] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:206:30: error: Application type mismatch: The argument
+  found
+has type
+  (scan compress [] candidates).collision = some pair
+but is expected to have type
+  some pair = some pair
+in the application
+  And.intro found

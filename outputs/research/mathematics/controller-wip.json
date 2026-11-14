@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T22:57:45.789916+00:00",
+  "recordedAtUtc": "2026-11-14T23:26:16.969457+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "5cd8d159b7ae342a3ffff76b95bda1a1a304b227fcacac21926bbee938221c46",
+  "planSha256": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
   "completedRounds": [
     "R0",
     "R1",
@@ -93,10 +93,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/paper-scope-p1-p15.json",
+  "currentReceipt": "docs/benchmarks/collision-search-source-checkpoint.json",
   "sourceCheckpointCommit": "519b1ca6e4e68304ec32fae9e733de25b941d2b4",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/PAPER_SCOPE_P1_P15_WORK.md",
+  "currentProofMap": "docs/COLLISION_SEARCH_WORK.md",
   "checkedModules": [
     "CompressionMinima",
     "CompressionRank",
@@ -496,8 +496,8 @@
   "completeR7": true,
   "completeGoal": false,
   "provisionalFocusedHours": [
-    6.5,
-    14.5
+    8.5,
+    18.5
   ],
   "forecastScope": "R10.4a1 complete: retire 2-4-hour allowance. Remaining twelve cards total 8.75-19 provisional focused hours plus build waits. Review at R10.4a2 and R10.5; historical active time unknown.",
   "priorComponentAxiomQuerySeconds": 418.245,
@@ -1897,9 +1897,9 @@
     "remoteUploadAuthorized": false,
     "remoteUploaded": false
   },
-  "remainingExecutionWorkUnits": 32,
+  "remainingExecutionWorkUnits": 34,
   "executionWorkUnitsByRound": {
-    "R10.4b": 4,
+    "R10.4b": 6,
     "R10.4c": 4,
     "R10.4d": 3,
     "R10.4e": 3,
@@ -2402,6 +2402,41 @@
       "CompressionUniqueRecovery": "5b0ae17ca4fe722e964f719ee37a430a27371f6261176f71d50285b669cecb39",
       "CompressionConcreteRecovery": "1405f8679bf0d76ec5fc7a3112deb6a5f4e235c506f29473495e522426593d1e",
       "CompressionFinalRecovery": "183f3cf006780dc8a3d173a78c444deaa279ff51385e4be536ee409552f2e276"
+    }
+  },
+  "p16p18RequiredRepair": {
+    "contract": "docs/COLLISION_SEARCH_WORK.md",
+    "newAcceptanceRounds": 0,
+    "additionalWorkUnits": 2,
+    "additionalFocusedHours": [
+      2,
+      4
+    ],
+    "closed": false,
+    "checkedTheorems": 51,
+    "checkedModules": 5,
+    "componentReceipt": "docs/benchmarks/collision-search-source-checkpoint.json",
+    "remaining": "Counter-byte/cache correspondence, then full construction/event composition and paper audit"
+  },
+  "currentCollisionSearchLastSourceCheck": {
+    "module": "AuditCollisionSearch",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 9.155,
+    "sourceSha256": "8dd9afe2c16777f7ed1d77244cfaedd697a1a45996f2c5481b4ef202ab2f42be",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 63,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true,
+    "projectDependencySha256": {
+      "FiniteCollisionSearch": "0a512148887dfd82d1c9f1abc4c244efd9a059ed1d058b56d955e4f3d9218673",
+      "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85",
+      "CollisionSearchSchedule": "0871ed377efbdba21e418b0f5b55b33d0b551a367b96c0b1979d3b75649371d6",
+      "CollisionConstructionCosts": "a3201d1017992777b36ed522fbf9bd22712354eb431ecf83db95f970817644e3",
+      "CollisionSearchProbability": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b"
     }
   }
 }

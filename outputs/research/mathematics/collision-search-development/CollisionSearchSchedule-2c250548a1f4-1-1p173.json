@@ -1,0 +1,17 @@
+{
+  "module": "CollisionSearchSchedule",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 1.173,
+  "sourceSha256": "2c250548a1f4843a10c61983b770cd510541d435936c5069f54d4dea56e59451",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 19,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "FiniteCrossSearch": "0beb1bcd04859156a51534aece9e15078a65eb87425fa698b312362a20a58b85"
+  }
+}

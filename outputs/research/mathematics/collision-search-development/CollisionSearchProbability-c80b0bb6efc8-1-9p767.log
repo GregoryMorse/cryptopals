@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:141:48: error: failed to prove strict positivity, but it would be possible to prove nonnegativity if desired
+D:\Source\Repos\cryptopals\lean\CollisionSearchProbability.lean:143:2: error: mod_cast has type
+  events * failureCount population continues (population * (128 + events.size)) [] * 2 ^ 128 ≤
+    population ^ (population * (128 + events.size))
+but is expected to have type
+  events * failureCount population continues (population * (128 + events.size)) [] * 2 ^ 128 ≤
+    1 * population ^ (population * (128 + events.size))

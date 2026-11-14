@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\CollisionSearchSchedule.lean:60:33: error: failed to prove index is valid, possible solutions:
+  - Use `have`-expressions to prove the index is valid
+  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid
+  - Use `a[i]?` notation instead, result is an `Option` type
+  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid
+value : Nat
+rest : List Nat
+ih :
+  ∀ (caps : List Nat) (same : rest.length = caps.length),
+    (∀ (index : Nat) (inside : index < rest.length), rest[index] ≤ caps[index]) → rest.sum ≤ caps.sum
+cap : Nat
+caps : List Nat
+same : (value :: rest).length = (cap :: caps).length
+bounded : ∀ (index : Nat) (inside : index < (value :: rest).length), (value :: rest)[index] ≤ (cap :: caps)[index]
+head : (value :: rest)[0] ≤ (cap :: caps)[0]
+index : Nat
+inside : index < rest.length
+hit : (value :: rest)[index + 1] ≤ (cap :: caps)[index + 1]
+⊢ index < caps.length

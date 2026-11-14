@@ -5,10 +5,10 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    6.5,
-    14.5
+    8.5,
+    18.5
   ],
-  "inputAnchorFiles": 21,
+  "inputAnchorFiles": 26,
   "explicitExitChecks": 10,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -150,6 +150,11 @@
     {
       "round": "R10.4b",
       "inputAnchors": [
+        "docs/COLLISION_SEARCH_WORK.md",
+        "docs/benchmarks/collision-search-source-checkpoint.json",
+        "lean/FiniteCollisionSearch.lean",
+        "lean/FiniteCrossSearch.lean",
+        "lean/CollisionConstructionCosts.lean",
         "docs/RESEARCH_PAPERS.md",
         "docs/MD4_ERRATA.md",
         "docs/RC4_BIAS_AUDIT.md",
@@ -172,7 +177,9 @@
         "R10.4b.1",
         "R10.4b.2",
         "R10.4b.3",
-        "R10.4b.4"
+        "R10.4b.4",
+        "R10.4b.5",
+        "R10.4b.6"
       ]
     },
     {
@@ -352,23 +359,35 @@
     {
       "task": "R10.4b.1",
       "round": "R10.4b",
-      "action": "Audit P16-P18 collision constructions.",
-      "requiredEvidence": "Map multicollision, expandable-message and herding counting/composition results; state trial laws, verification, bounded completion and all exhaustion events."
+      "action": "Prove source-shaped finite collision and bridge search.",
+      "requiredEvidence": "Model cached observations and first-hit stopping; prove soundness, exact rejection and same-state pigeonhole completion. Cross-image and bridge success must have an actual intersection or explicit sampling law."
     },
     {
       "task": "R10.4b.2",
+      "round": "R10.4b",
+      "action": "Prove complete work and storage accounting.",
+      "requiredEvidence": "Count every doubling batch, dummy prefix, target preprocessing, materialization/verification pass and diamond merge. Distinguish final-batch telemetry from total primitive calls and compare the implemented tradeoff with the paper."
+    },
+    {
+      "task": "R10.4b.3",
+      "round": "R10.4b",
+      "action": "Complete P16-P18 mathematical acceptance.",
+      "requiredEvidence": "Compose construction invariants with the search/cost theorems; enumerate wrong/no-result, missing intersection, duplicate-parent and bridge exhaustion. Record exact laws or deterministic certified domains, rather than assigning random-function guarantees to truncated AES."
+    },
+    {
+      "task": "R10.4b.4",
       "round": "R10.4b",
       "action": "Audit P19-P20 Wang and Naito modifications.",
       "requiredEvidence": "Match each required differential condition and modification path to exact Lean endpoints; distinguish corrected formulas, proved conditions and assumed success laws. Update evidence-backed MD4 errata."
     },
     {
-      "task": "R10.4b.3",
+      "task": "R10.4b.5",
       "round": "R10.4b",
       "action": "Audit P21-P24 and conditional RC4 probability.",
       "requiredEvidence": "Keep the accepted RC4 population hypothesis explicit; verify true-candidate rejection, wrong survival and wrong-or-none union allocation, including calibration rejection where applicable. Reuse cached evidence."
     },
     {
-      "task": "R10.4b.4",
+      "task": "R10.4b.6",
       "round": "R10.4b",
       "action": "Validate and commit the nine-ID manifest.",
       "requiredEvidence": "All nine scopes and probability compositions pass; save paper-scope-p16-p24.json with confirmed/suspected errata and no new exhaustive RC4 job."
@@ -542,14 +561,14 @@
       "requiredEvidence": "Save mathematics-release-handoff.json; no hidden mathematics queue remains. Keep the full 1-66 goal active while any delegated parent requirement remains."
     }
   ],
-  "remainingExecutionWorkUnits": 32,
+  "remainingExecutionWorkUnits": 34,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T22:58:53.896963+00:00",
+  "recordedAtUtc": "2026-11-14T23:29:27.020594+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4b",
   "statePlanningProjection": {
-    "planSha256": "5cd8d159b7ae342a3ffff76b95bda1a1a304b227fcacac21926bbee938221c46",
+    "planSha256": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
     "nextExecutionRound": "R10.4b",
     "remainingExecutionRounds": 10,
     "executionRoundIds": [
@@ -565,8 +584,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      6.5,
-      14.5
+      8.5,
+      18.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -635,9 +654,9 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 32,
+    "remainingExecutionWorkUnits": 34,
     "executionWorkUnitsByRound": {
-      "R10.4b": 4,
+      "R10.4b": 6,
       "R10.4c": 4,
       "R10.4d": 3,
       "R10.4e": 3,
@@ -651,29 +670,29 @@
     "nextExecutionTask": "R10.4b.1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "5cd8d159b7ae342a3ffff76b95bda1a1a304b227fcacac21926bbee938221c46",
-    "docs/PURE_MATH_NEXT.md": "76096ac6f403a0c4d8c7499af82e22a023ae51a15fea3f0dabe97ba04f3d36a2",
+    "docs/PURE_MATH_ROUNDS.md": "d82d80efc0e1880256ef8e2baba085cfbcf094c7ddfb3bf2392e02b51ffbda48",
+    "docs/PURE_MATH_NEXT.md": "0192b0d07e5acb66269ab8ecc4538dec934c79a54439fd621706e26b9c69293f",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/MATHEMATICAL_GAPS.md": "05fc5a19e75c586935fa720c0bbec96e51fdb9e082ef8b15017906225d1fd812",
-    "docs/REMAINING_GAPS.md": "b61597f494c01766f9c46f3ec6664c0b7bd98b375751db99d9a27c6a87dc7b08",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "9905a8a7b2da388228c843a3b67c82522a1df551a3ea0c6499f48d15a0d855ec",
-    "docs/RESEARCH_PAPERS.md": "2683c0d1885c354064047c5d14a1b26df02ce9467bd643f9b6ffb3bd6a9326ff",
+    "docs/MATHEMATICAL_GAPS.md": "621ce63272a0a68c206dec2492ee7bcd5e18e89997476db6b43c44a9b3d820d7",
+    "docs/REMAINING_GAPS.md": "4946ebfa2e1885f096853c771640ac628a13ecc33a03d1c0499946520520160c",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "a4204e2aa603197bd2a80f3dc5423b9635c5638910bdc265e123a0f3e92a36d7",
+    "docs/RESEARCH_PAPERS.md": "e71569b865a28566117fe6187c41e7952b6800b39b8bbf676676c314e6bf4fc2",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "71c260bd00e87e371a863944d5a8c952f5e1b9f1c7b3a3ccf7ec40a785a8a22c",
     "outputs/research/mathematics/snapshot_round_plan.py": "0de310fe428f470c273faecab2bba1450a4523e1e2e06a96a94165186d381f7c",
-    "docs/benchmarks/paper-scope-p1-p15.json": "2e35201f134ee62465b474d9554bb6fe66dc5bb1a21468388a6f6316773678c8",
-    "docs/PAPER_SCOPE_P1_P15_WORK.md": "5578564e27021570d8176af41117700200f48b4dcfda6342ee7408b360399458"
+    "docs/benchmarks/collision-search-source-checkpoint.json": "99e3cf8ca9d03eb30a098c99ec3372c42f6d9ad3d6ac37a0cdf27eab653315f3",
+    "docs/COLLISION_SEARCH_WORK.md": "d50a31acfabea46462d6de8aef12a805e0f09c7ab974f107abfa452b1c014bd6"
   },
-  "sourceCheckpointCommit": "10b6d9e25fa97532949a9a02e1dd9c1b7211d1f2",
+  "sourceCheckpointCommit": "0bf1b371e15e2dc70c0ffed2444b042bc1da2b75",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 5,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p1-p15.json",
-  "currentMathematicalProofMap": "docs/PAPER_SCOPE_P1_P15_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/collision-search-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/COLLISION_SEARCH_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

@@ -1,0 +1,26 @@
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:26:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:29:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:43:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:42:35: warning: This simp argument is unused:
+  isMatch.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [priorMatch, isMatch, isMatch.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\FiniteCollisionSearch.lean:42:46: warning: This simp argument is unused:
+  isMatch.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [priorMatch, isMatch, isMatch.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

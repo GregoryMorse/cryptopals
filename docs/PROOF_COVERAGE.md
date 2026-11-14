@@ -1,29 +1,31 @@
 # Lean proof coverage
 
-## Current P1-P15 mathematics exit and remaining plan - 2026-11-14
+## Current finite-search mathematics checkpoint - 2026-11-15
 
-**R10.4a is accepted:** the [work map](PAPER_SCOPE_P1_P15_WORK.md) and
-[manifest](benchmarks/paper-scope-p1-p15.json) cover all fifteen scoped
-papers, 62 result bundles and 187 exact checked names. The audit pins
-61 selected mathematical sources, their 245-source closure and 59 native
-source references. Fresh partitioned standard-axiom queries total 89.634
-compiler seconds; recorded smaller-cap failures justify the larger caps.
-No native source was changed or executed; protected paths remain untouched.
+The [finite-search work map](COLLISION_SEARCH_WORK.md) and
+[checked component](benchmarks/collision-search-source-checkpoint.json)
+add **51 exact Lean names in five modules**, with zero source diagnostics
+and a fresh full standard-axiom query. The component proves cached search,
+exact rejection and pigeonhole completion, complete retry/construction/
+verification/storage caps and an adaptive finite-uniform 128-bit allocation.
+It also proves a source-shaped abstract counterexample to final-batch-only
+telemetry. Source checks take 22.240 compiler seconds; the query takes 9.155.
+Four sources fit 2048 MiB OS caps; probability/query imports need justified
+3072 MiB retries after retained lower-cap failures. No native code ran.
 
-**10 acceptance rounds / 32 ordered work units remain. Next: R10.4b.1.**
-The [authoritative plan](PURE_MATH_ROUNDS.md) supplies exact tasks, inputs,
-dependencies, exit evidence and resume/commit boundaries for every round.
-The provisional remaining allowance is **6.5-14.5 focused hours plus builds**,
-retiring only this accepted card's 0.75-1.5-hour allowance. Newly found
-required mathematics gets an explicit contract/count/forecast amendment.
+**R10.4b remains open at R10.4b.1.** Finish counter-byte/cache correspondence,
+then full construction and failure-event composition before accepting
+P16-P18. Actual deterministic AES counters have not been assigned the
+uniform-branch law. Native counter/interface changes remain a handoff.
+The accepted [P1-P15 manifest](PAPER_SCOPE_P1_P15_WORK.md) stays valid.
 
-The timing and tag laws remain conditional. Language/seed/dictionary
-identifiability and generic finite-execution premises remain visible;
-the two padding-oracle completion budgets are fixture-specific. Kelsey's
-source link and Vaudenay's zero-exponent qualification are documented.
-R10.4b-e, A6e.2, final publication and the whole 1-66 goal remain open.
-Published combined baseline stays 8,691. Pure mathematics only. Earlier
-notices below are historical.
+**10 acceptance rounds / 34 work units remain**, including the evidenced
+two-unit search/cost repair. The revised provisional allowance is
+**8.5-18.5 focused hours plus builds**, adding 2-4 hours for that omission;
+no round or allowance is retired by this component. The
+[ordered plan](PURE_MATH_ROUNDS.md) preserves every task and exit.
+The full goal and A6e.2 remain active, all six protected hashes match,
+and published combined baseline stays 8,691. Earlier notices are historical.
 
 ## Historical manual-codec exit and mathematics plan - 2026-11-14
 

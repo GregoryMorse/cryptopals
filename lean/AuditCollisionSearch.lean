@@ -1,0 +1,57 @@
+import FiniteCollisionSearch
+import FiniteCrossSearch
+import CollisionSearchSchedule
+import CollisionConstructionCosts
+import CollisionSearchProbability
+
+#print axioms Cryptopals.FiniteCollisionSearch.prior_match_sound
+#print axioms Cryptopals.FiniteCollisionSearch.prior_match_none
+#print axioms Cryptopals.FiniteCollisionSearch.scan_calls_bound
+#print axioms Cryptopals.FiniteCollisionSearch.scan_failure_calls
+#print axioms Cryptopals.FiniteCollisionSearch.scan_sound
+#print axioms Cryptopals.FiniteCollisionSearch.failed_avoids_cache
+#print axioms Cryptopals.FiniteCollisionSearch.failed_injective
+#print axioms Cryptopals.FiniteCollisionSearch.complete_failure_iff
+#print axioms Cryptopals.FiniteCollisionSearch.map_nodup_of_injective
+#print axioms Cryptopals.FiniteCollisionSearch.pigeonhole_completion
+#print axioms Cryptopals.FiniteCrossSearch.lookup_sound
+#print axioms Cryptopals.FiniteCrossSearch.lookup_none
+#print axioms Cryptopals.FiniteCrossSearch.scan_calls_bound
+#print axioms Cryptopals.FiniteCrossSearch.scan_failure_calls
+#print axioms Cryptopals.FiniteCrossSearch.scan_sound
+#print axioms Cryptopals.FiniteCrossSearch.scan_failure_iff
+#print axioms Cryptopals.FiniteCrossSearch.search_calls_bound
+#print axioms Cryptopals.FiniteCrossSearch.search_sound
+#print axioms Cryptopals.FiniteCrossSearch.search_failure_iff
+#print axioms Cryptopals.FiniteCrossSearch.search_completes_on_intersection
+#print axioms Cryptopals.FiniteCrossSearch.bridge_failure_iff
+#print axioms Cryptopals.FiniteCrossSearch.disjoint_images_can_exhaust
+#print axioms Cryptopals.CollisionSearchSchedule.budgets_succ
+#print axioms Cryptopals.CollisionSearchSchedule.exact_geometric_sum
+#print axioms Cryptopals.CollisionSearchSchedule.exact_all_batch_cap
+#print axioms Cryptopals.CollisionSearchSchedule.all_batches_within_four_final
+#print axioms Cryptopals.CollisionSearchSchedule.all_batches_within_four_maximum
+#print axioms Cryptopals.CollisionSearchSchedule.sum_pointwise_bound
+#print axioms Cryptopals.CollisionSearchSchedule.cache_slots_bound
+#print axioms Cryptopals.CollisionSearchSchedule.final_batch_telemetry_can_undercount
+#print axioms Cryptopals.CollisionConstructionCosts.sum_uniform_cap
+#print axioms Cryptopals.CollisionConstructionCosts.complete_cross_work_bound
+#print axioms Cryptopals.CollisionConstructionCosts.cascade_all_levels_score_bound
+#print axioms Cryptopals.CollisionConstructionCosts.complete_cascade_program_bound
+#print axioms Cryptopals.CollisionConstructionCosts.cascade_materialized_blocks
+#print axioms Cryptopals.CollisionConstructionCosts.exact_expandable_dummy_work
+#print axioms Cryptopals.CollisionConstructionCosts.expandable_all_stage_storage
+#print axioms Cryptopals.CollisionConstructionCosts.complete_expandable_program_bound
+#print axioms Cryptopals.CollisionConstructionCosts.exact_diamond_pair_count
+#print axioms Cryptopals.CollisionConstructionCosts.exact_sparse_diamond_edges
+#print axioms Cryptopals.CollisionConstructionCosts.dense_diamond_storage
+#print axioms Cryptopals.CollisionConstructionCosts.complete_herding_program_bound
+#print axioms Cryptopals.CollisionConstructionCosts.aligned_toy_padding
+#print axioms Cryptopals.CollisionSearchProbability.uniform_path_count
+#print axioms Cryptopals.CollisionSearchProbability.adaptive_failure_count_bound
+#print axioms Cryptopals.CollisionSearchProbability.no_success_exhausts
+#print axioms Cryptopals.CollisionSearchProbability.population_block_halves
+#print axioms Cryptopals.CollisionSearchProbability.amplified_union_budget
+#print axioms Cryptopals.CollisionSearchProbability.adaptive_union_failure_budget
+#print axioms Cryptopals.CollisionSearchProbability.engineering_128_trial_budget
+#print axioms Cryptopals.CollisionSearchProbability.engineering_128_probability

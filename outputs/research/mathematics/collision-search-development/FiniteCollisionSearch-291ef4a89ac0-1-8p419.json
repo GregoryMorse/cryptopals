@@ -1,0 +1,15 @@
+{
+  "module": "FiniteCollisionSearch",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 8.419,
+  "sourceSha256": "291ef4a89ac04e11dd3c210ee43fdf2103c49efc8fa1c8c0e6c9b8c6a0279b23",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 78,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {}
+}
