@@ -98,7 +98,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
-  "sourceCheckpointCommit": "e664df8aa634b277da39d73374ecc5722e07d314",
+  "sourceCheckpointCommit": "c75b35936cd3f9065691164fa62dd6a7ea8b3591",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md",
   "checkedModules": [

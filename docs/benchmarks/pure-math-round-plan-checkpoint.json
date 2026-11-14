@@ -180,7 +180,7 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T09:53:22.559657+00:00",
+  "recordedAtUtc": "2026-11-14T09:54:14.033117+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R9.5",
   "statePlanningProjection": {
@@ -273,10 +273,10 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "1fee198ddb303444760c0d0c06164284765ccb3aa40ab2f131ce4fe2348831b0",
     "outputs/research/mathematics/snapshot_round_plan.py": "25abb8c84c0706548131f27aaa0964610996806bca692f1dbbdf943f793ecfcf",
-    "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json": "253a0e5a0a030b7fbcb04f0f90913e0ba1775b46e9507f892ca9c32d44d6faf0",
+    "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json": "b1d5de29936f0cb55dfd48bee23d0ae1786eb2fe64708ebda3fe3214a011494c",
     "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md": "9c0d11cae47e0744a422f257bf74e0aa6310ee599e1f6d20dcea0f669ee43f4b"
   },
-  "sourceCheckpointCommit": "c360c82d7ecc766fb40ffc0536ebf699fdfc34d0",
+  "sourceCheckpointCommit": "c75b35936cd3f9065691164fa62dd6a7ea8b3591",
   "milestoneRemainingExecutionRounds": {
     "R9": 1,
     "R10": 9,

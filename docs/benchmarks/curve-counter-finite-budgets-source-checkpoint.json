@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T09:49:42.979936+00:00",
+  "recordedAtUtc": "2026-11-14T09:54:12.972027+00:00",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -49,7 +49,7 @@
     "Cryptopals.CurveOriginalFiniteDomains.selected_generator_domain",
     "Cryptopals.CurveOriginalFiniteDomains.selected_generator_temporaries"
   ],
-  "sourceCheckpointCommit": "c360c82d7ecc766fb40ffc0536ebf699fdfc34d0",
+  "sourceCheckpointCommit": "c75b35936cd3f9065691164fa62dd6a7ea8b3591",
   "sourceSha256": {
     "lean/CurveOriginalFinitePrices.lean": "99efc3ae2a952ff257b240a8137394617b4fa939182c2a50e2bf7456a14b471d",
     "lean/CurveOriginalSignedInputs.lean": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc",
