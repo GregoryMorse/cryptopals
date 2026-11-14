@@ -1,0 +1,1099 @@
+goal type
+rules
+derive
+node depth=0 head=(some Cryptopals.CurveOriginalFinitePrices.seaPrice) steps=1
+node depth=1 head=(some HAdd.hAdd) steps=2
+node depth=2 head=(some HAdd.hAdd) steps=3
+node depth=3 head=(some HAdd.hAdd) steps=4
+node depth=4 head=(some Cryptopals.SEAObservationEntryWork.budget) steps=5
+node depth=5 head=(some HAdd.hAdd) steps=6
+node depth=6 head=(some HAdd.hAdd) steps=7
+node depth=7 head=(some HAdd.hAdd) steps=8
+node depth=8 head=(some Cryptopals.SEAObservationCurveEntry.budget) steps=9
+node depth=9 head=(some HAdd.hAdd) steps=10
+node depth=10 head=(some HAdd.hAdd) steps=11
+node depth=11 head=(some HPow.hPow) steps=12
+node depth=12 head=(some HAdd.hAdd) steps=13
+node depth=13 head=(some HMul.hMul) steps=14
+node depth=14 head=(some OfNat.ofNat) steps=15
+instantiate depth=14
+node depth=14 head=(some HAdd.hAdd) steps=16
+node depth=15 head=(some Nat.size) steps=17
+instantiate depth=15
+node depth=15 head=(some OfNat.ofNat) steps=18
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+node depth=13 head=(some OfNat.ofNat) steps=19
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+node depth=11 head=(some Cryptopals.SEAElkiesCheckedGuards.curveBudget) steps=20
+node depth=12 head=(some HAdd.hAdd) steps=21
+node depth=13 head=(some HAdd.hAdd) steps=22
+node depth=14 head=(some HAdd.hAdd) steps=23
+node depth=15 head=(some HMul.hMul) steps=24
+node depth=16 head=(some OfNat.ofNat) steps=25
+instantiate depth=16
+node depth=16 head=(some HPow.hPow) steps=26
+node depth=17 head=(some HAdd.hAdd) steps=27
+node depth=18 head=(some HMul.hMul) steps=28
+node depth=19 head=(some HAdd.hAdd) steps=29
+node depth=20 head=(some HMul.hMul) steps=30
+node depth=21 head=(some Cryptopals.SEAObservationCurveEntry.height) steps=31
+node depth=22 head=(some HAdd.hAdd) steps=32
+node depth=23 head=(some Max.max) steps=33
+node depth=24 head=(some Max.max) steps=34
+node depth=25 head=(some Nat.size) steps=35
+instantiate depth=25
+node depth=25 head=(some Nat.size) steps=36
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+node depth=23 head=(some OfNat.ofNat) steps=37
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+node depth=15 head=(some Cryptopals.SEAFieldScalarWork.normalizeBudget) steps=38
+model telescope Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model unify Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.normalization_bound
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some HPow.hPow) steps=39
+node depth=15 head=(some HAdd.hAdd) steps=40
+node depth=16 head=(some HMul.hMul) steps=41
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+node depth=13 head=(some OfNat.ofNat) steps=42
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+node depth=10 head=(some OfNat.ofNat) steps=43
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+node depth=8 head=(some Cryptopals.SEAEntryPrimalityWork.budget) steps=44
+node depth=9 head=(some HAdd.hAdd) steps=45
+node depth=10 head=(some HAdd.hAdd) steps=46
+node depth=11 head=(some HAdd.hAdd) steps=47
+node depth=12 head=(some HAdd.hAdd) steps=48
+node depth=13 head=(some HAdd.hAdd) steps=49
+node depth=14 head=(some HAdd.hAdd) steps=50
+node depth=15 head=(some Cryptopals.SEAEntryScreenWork.budget) steps=51
+node depth=16 head=(some HAdd.hAdd) steps=52
+node depth=17 head=(some HAdd.hAdd) steps=53
+node depth=18 head=(some HMul.hMul) steps=54
+node depth=19 head=(some HAdd.hAdd) steps=55
+node depth=20 head=(some HMul.hMul) steps=56
+node depth=21 head=(some List.length) steps=57
+node depth=22 head=none steps=58
+instantiate depth=22
+instantiate depth=21
+node depth=21 head=(some Cryptopals.SEAEntryScreenWork.unitBudget) steps=59
+model telescope Cryptopals.CurveArithmeticEntryControls.entry_screen_unit_budget_bound
+model unify Cryptopals.CurveArithmeticEntryControls.entry_screen_unit_budget_bound
+model instantiate Cryptopals.CurveArithmeticEntryControls.entry_screen_unit_budget_bound
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+node depth=18 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=60
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=19 head=(some Nat.size) steps=61
+instantiate depth=19
+node depth=19 head=(some Nat.size) steps=62
+node depth=20 head=(some Nat.size) steps=63
+instantiate depth=20
+instantiate depth=19
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+node depth=15 head=(some Cryptopals.SEAEntrySplitWork.budget) steps=64
+node depth=16 head=(some HMul.hMul) steps=65
+node depth=17 head=(some HAdd.hAdd) steps=66
+node depth=18 head=(some Nat.size) steps=67
+instantiate depth=18
+instantiate depth=17
+node depth=17 head=(some Cryptopals.SEAEntrySplitWork.unitBudget) steps=68
+model telescope Cryptopals.CurveArithmeticEntryControls.entry_split_unit_budget_bound
+model unify Cryptopals.CurveArithmeticEntryControls.entry_split_unit_budget_bound
+model instantiate Cryptopals.CurveArithmeticEntryControls.entry_split_unit_budget_bound
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some Cryptopals.SEAEntryPrimalityWork.preparation) steps=69
+node depth=15 head=(some HAdd.hAdd) steps=70
+node depth=16 head=(some HAdd.hAdd) steps=71
+node depth=17 head=(some HAdd.hAdd) steps=72
+node depth=18 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=73
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=19 head=(some Nat.size) steps=74
+node depth=20 head=(some Nat.size) steps=75
+node depth=21 head=none steps=76
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+node depth=19 head=(some Nat.size) steps=77
+node depth=20 head=(some Nat.size) steps=78
+instantiate depth=20
+instantiate depth=19
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=18
+node depth=18 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=79
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=18
+instantiate depth=17
+node depth=17 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=80
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=18 head=(some Nat.size) steps=81
+node depth=19 head=(some Nat.size) steps=82
+node depth=20 head=(some Nat.add) steps=83
+node depth=21 head=(some Nat.mul) steps=84
+node depth=22 head=(some OfNat.ofNat) steps=85
+instantiate depth=22
+node depth=22 head=(some Nat.size) steps=86
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=17
+instantiate depth=16
+node depth=16 head=(some OfNat.ofNat) steps=87
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+node depth=13 head=(some HMul.hMul) steps=88
+node depth=14 head=(some List.length) steps=89
+node depth=15 head=none steps=90
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some HAdd.hAdd) steps=91
+node depth=15 head=(some Cryptopals.SEAEntryWitnessWork.budget) steps=92
+node depth=16 head=(some HAdd.hAdd) steps=93
+node depth=17 head=(some HAdd.hAdd) steps=94
+node depth=18 head=(some HAdd.hAdd) steps=95
+node depth=19 head=(some HAdd.hAdd) steps=96
+node depth=20 head=(some HMul.hMul) steps=97
+node depth=21 head=(some OfNat.ofNat) steps=98
+instantiate depth=21
+node depth=21 head=(some HPow.hPow) steps=99
+node depth=22 head=(some HAdd.hAdd) steps=100
+node depth=23 head=(some HMul.hMul) steps=101
+node depth=24 head=(some Cryptopals.SEAEntryWitnessWork.bits) steps=102
+node depth=25 head=(some HAdd.hAdd) steps=103
+node depth=26 head=(some HAdd.hAdd) steps=104
+node depth=27 head=(some HAdd.hAdd) steps=105
+node depth=28 head=(some OfNat.ofNat) steps=106
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+node depth=20 head=(some OfNat.ofNat) steps=107
+instantiate depth=20
+instantiate depth=19
+node depth=19 head=(some Cryptopals.SEAFieldPowerWork.budget) steps=108
+model telescope Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound
+model unify Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound
+model instantiate Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound
+instantiate depth=19
+instantiate depth=18
+node depth=18 head=(some Cryptopals.SEAEntryWitnessWork.normalizationBudget) steps=109
+model telescope Cryptopals.CurveArithmeticEntryControls.entry_witness_normalization_budget_bound
+model unify Cryptopals.CurveArithmeticEntryControls.entry_witness_normalization_budget_bound
+model instantiate Cryptopals.CurveArithmeticEntryControls.entry_witness_normalization_budget_bound
+instantiate depth=18
+instantiate depth=17
+node depth=17 head=(some HMul.hMul) steps=110
+node depth=18 head=(some Cryptopals.SEAEntryWitnessWork.chainUnit) steps=111
+node depth=19 head=(some HAdd.hAdd) steps=112
+node depth=20 head=(some HAdd.hAdd) steps=113
+node depth=21 head=(some Cryptopals.SEAFieldPowerWork.unitBudget) steps=114
+model telescope Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound
+model unify Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound
+model instantiate Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound
+instantiate depth=21
+node depth=21 head=(some HMul.hMul) steps=115
+node depth=22 head=(some HPow.hPow) steps=116
+node depth=23 head=(some HAdd.hAdd) steps=117
+node depth=24 head=(some HMul.hMul) steps=118
+node depth=25 head=(some Cryptopals.SEAEntryWitnessWork.chainBits) steps=119
+node depth=26 head=(some HAdd.hAdd) steps=120
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+node depth=20 head=(some OfNat.ofNat) steps=121
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+node depth=11 head=(some HMul.hMul) steps=122
+node depth=12 head=(some Cryptopals.SEAEntryPrimalityWork.sampledRowBudget) steps=123
+node depth=13 head=(some HAdd.hAdd) steps=124
+node depth=14 head=(some HAdd.hAdd) steps=125
+node depth=15 head=(some HAdd.hAdd) steps=126
+node depth=16 head=(some HAdd.hAdd) steps=127
+node depth=17 head=(some Cryptopals.SEAEntrySamplerWork.budget) steps=128
+node depth=18 head=(some HAdd.hAdd) steps=129
+node depth=19 head=(some HAdd.hAdd) steps=130
+node depth=20 head=(some HAdd.hAdd) steps=131
+node depth=21 head=(some HAdd.hAdd) steps=132
+node depth=22 head=(some HMul.hMul) steps=133
+node depth=23 head=none steps=134
+instantiate depth=23
+node depth=23 head=(some Cryptopals.SEAEntrySamplerWork.rowBudget) steps=135
+node depth=24 head=(some HAdd.hAdd) steps=136
+node depth=25 head=(some HAdd.hAdd) steps=137
+node depth=26 head=(some Cryptopals.SEAEntryByteWork.budget) steps=138
+node depth=27 head=(some HAdd.hAdd) steps=139
+node depth=28 head=(some HMul.hMul) steps=140
+node depth=29 head=(some Cryptopals.SEAEntrySamplerWork.width) steps=141
+node depth=30 head=(some HDiv.hDiv) steps=142
+node depth=31 head=(some HAdd.hAdd) steps=143
+node depth=32 head=(some Nat.size) steps=144
+instantiate depth=32
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+node depth=29 head=(some Cryptopals.SEAEntryByteWork.unitBudget) steps=145
+model telescope Cryptopals.CurveArithmeticEntryControls.entry_byte_unit_budget_bound
+model unify Cryptopals.CurveArithmeticEntryControls.entry_byte_unit_budget_bound
+node depth=30 head=(some HMul.hMul) steps=146
+node depth=31 head=(some OfNat.ofNat) steps=147
+instantiate depth=31
+instantiate depth=30
+model instantiate Cryptopals.CurveArithmeticEntryControls.entry_byte_unit_budget_bound
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+node depth=26 head=(some HMul.hMul) steps=148
+node depth=27 head=(some HPow.hPow) steps=149
+node depth=28 head=(some HAdd.hAdd) steps=150
+node depth=29 head=(some HMul.hMul) steps=151
+node depth=30 head=(some Cryptopals.SEAEntrySamplerWork.bits) steps=152
+node depth=31 head=(some HAdd.hAdd) steps=153
+node depth=32 head=(some HAdd.hAdd) steps=154
+node depth=33 head=(some HAdd.hAdd) steps=155
+node depth=34 head=(some HAdd.hAdd) steps=156
+node depth=35 head=(some Nat.size) steps=157
+node depth=36 head=(some Nat.size) steps=158
+node depth=37 head=(some Nat.add) steps=159
+node depth=38 head=(some Nat.mul) steps=160
+instantiate depth=38
+instantiate depth=37
+instantiate depth=36
+instantiate depth=35
+instantiate depth=34
+instantiate depth=33
+node depth=33 head=(some Nat.size) steps=161
+instantiate depth=33
+instantiate depth=32
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+node depth=25 head=(some OfNat.ofNat) steps=162
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+node depth=21 head=(some Cryptopals.SEAEntrySamplerWork.prepareCost) steps=163
+node depth=22 head=(some HAdd.hAdd) steps=164
+node depth=23 head=(some HAdd.hAdd) steps=165
+node depth=24 head=(some HAdd.hAdd) steps=166
+node depth=25 head=(some HAdd.hAdd) steps=167
+node depth=26 head=(some HAdd.hAdd) steps=168
+node depth=27 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=169
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=28 head=(some Nat.size) steps=170
+instantiate depth=28
+node depth=28 head=(some Nat.size) steps=171
+node depth=29 head=(some Nat.size) steps=172
+instantiate depth=29
+instantiate depth=28
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=27
+node depth=27 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=173
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=28 head=(some Nat.size) steps=174
+node depth=29 head=(some Nat.size) steps=175
+instantiate depth=29
+instantiate depth=28
+node depth=28 head=(some Nat.size) steps=176
+node depth=29 head=(some Nat.size) steps=177
+instantiate depth=29
+instantiate depth=28
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=27
+instantiate depth=26
+node depth=26 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=178
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=27 head=(some Nat.size) steps=179
+node depth=28 head=(some Nat.size) steps=180
+node depth=29 head=(some Nat.add) steps=181
+node depth=30 head=(some Nat.add) steps=182
+node depth=31 head=(some Nat.size) steps=183
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+node depth=27 head=(some Nat.size) steps=184
+node depth=28 head=(some Nat.size) steps=185
+instantiate depth=28
+instantiate depth=27
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=26
+instantiate depth=25
+node depth=25 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=186
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=25
+instantiate depth=24
+node depth=24 head=(some HPow.hPow) steps=187
+node depth=25 head=(some HAdd.hAdd) steps=188
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+node depth=17 head=(some Cryptopals.SEAEntryPrimalityWork.control) steps=189
+node depth=18 head=(some HAdd.hAdd) steps=190
+node depth=19 head=(some HMul.hMul) steps=191
+node depth=20 head=(some HPow.hPow) steps=192
+node depth=21 head=(some HAdd.hAdd) steps=193
+node depth=22 head=(some HMul.hMul) steps=194
+node depth=23 head=(some HAdd.hAdd) steps=195
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+node depth=16 head=(some HPow.hPow) steps=196
+node depth=17 head=(some HAdd.hAdd) steps=197
+node depth=18 head=(some HMul.hMul) steps=198
+node depth=19 head=(some HAdd.hAdd) steps=199
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+instantiate depth=7
+node depth=7 head=(some Cryptopals.SEAObservationEntryWork.matchingCost) steps=200
+node depth=8 head=(some HAdd.hAdd) steps=201
+node depth=9 head=(some HAdd.hAdd) steps=202
+node depth=10 head=(some HAdd.hAdd) steps=203
+node depth=11 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=204
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=11
+node depth=11 head=(some ite) steps=205
+node depth=12 head=(some HAdd.hAdd) steps=206
+node depth=13 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=207
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=14 head=(some Nat.size) steps=208
+node depth=15 head=(some Nat.size) steps=209
+instantiate depth=15
+instantiate depth=14
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+node depth=10 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=210
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=11 head=(some Nat.size) steps=211
+node depth=12 head=(some Nat.size) steps=212
+instantiate depth=12
+instantiate depth=11
+model instantiate Cryptopals.CurveArithmeticScalarModel.charge_bound
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+instantiate depth=7
+instantiate depth=6
+instantiate depth=5
+instantiate depth=4
+node depth=4 head=(some Cryptopals.SchoofOddSelectorWork.budget) steps=213
+node depth=5 head=(some HAdd.hAdd) steps=214
+node depth=6 head=(some HAdd.hAdd) steps=215
+node depth=7 head=(some HAdd.hAdd) steps=216
+node depth=8 head=(some HAdd.hAdd) steps=217
+node depth=9 head=(some HAdd.hAdd) steps=218
+node depth=10 head=(some Cryptopals.SchoofOddSelectorProgram.fieldGuardCost) steps=219
+node depth=11 head=(some HAdd.hAdd) steps=220
+node depth=12 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=221
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=13 head=(some Nat.size) steps=222
+instantiate depth=13
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+node depth=10 head=(some Cryptopals.SchoofOddSelectorProgram.targetGuardCost) steps=223
+node depth=11 head=(some HAdd.hAdd) steps=224
+node depth=12 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=225
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=13 head=(some Nat.size) steps=226
+node depth=14 head=(some Nat.add) steps=227
+node depth=15 head=(some Nat.add) steps=228
+node depth=16 head=(some Nat.size) steps=229
+node depth=17 head=(some Nat.add) steps=230
+node depth=18 head=(some Nat.size) steps=231
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+node depth=13 head=(some Nat.size) steps=232
+instantiate depth=13
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+instantiate depth=9
+node depth=9 head=(some Cryptopals.SchoofOddSelectorProgram.setupCost) steps=233
+node depth=10 head=(some HAdd.hAdd) steps=234
+node depth=11 head=(some HAdd.hAdd) steps=235
+node depth=12 head=(some HAdd.hAdd) steps=236
+node depth=13 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=237
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=13
+node depth=13 head=(some Nat.size) steps=238
+node depth=14 head=(some Nat.add) steps=239
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+node depth=12 head=(some ite) steps=240
+node depth=13 head=(some HAdd.hAdd) steps=241
+node depth=14 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=242
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=15 head=(some Nat.size) steps=243
+node depth=16 head=(some Nat.size) steps=244
+instantiate depth=16
+instantiate depth=15
+node depth=15 head=(some Nat.size) steps=245
+instantiate depth=15
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+node depth=8 head=(some HMul.hMul) steps=246
+node depth=9 head=(some Cryptopals.SchoofOddSelectorProgram.fuel) steps=247
+instantiate depth=9
+node depth=9 head=(some Cryptopals.SchoofSelectorUniformPrices.stepPrice) steps=248
+node depth=10 head=(some HAdd.hAdd) steps=249
+node depth=11 head=(some HAdd.hAdd) steps=250
+node depth=12 head=(some HAdd.hAdd) steps=251
+node depth=13 head=(some HAdd.hAdd) steps=252
+node depth=14 head=(some HAdd.hAdd) steps=253
+node depth=15 head=(some Cryptopals.SchoofSelectorUniformPrices.checkedPrice) steps=254
+node depth=16 head=(some HAdd.hAdd) steps=255
+node depth=17 head=(some Cryptopals.SchoofOddSelectorProgram.testCost) steps=256
+node depth=18 head=(some HAdd.hAdd) steps=257
+node depth=19 head=(some HAdd.hAdd) steps=258
+node depth=20 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=259
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=21 head=(some Nat.size) steps=260
+node depth=22 head=(some Nat.size) steps=261
+node depth=23 head=(some Nat.add) steps=262
+node depth=24 head=(some Nat.add) steps=263
+node depth=25 head=(some Nat.size) steps=264
+instantiate depth=25
+node depth=25 head=(some Nat.size) steps=265
+node depth=26 head=(some Nat.add) steps=266
+node depth=27 head=(some Nat.size) steps=267
+node depth=28 head=(some Nat.size) steps=268
+node depth=29 head=(some Nat.size) steps=269
+node depth=30 head=(some Nat.add) steps=270
+node depth=31 head=(some Nat.add) steps=271
+node depth=32 head=(some Nat.size) steps=272
+instantiate depth=32
+node depth=32 head=(some Nat.size) steps=273
+node depth=33 head=(some Nat.add) steps=274
+node depth=34 head=(some Nat.size) steps=275
+instantiate depth=34
+instantiate depth=33
+instantiate depth=32
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+node depth=17 head=(some Cryptopals.SchoofOddSelectorProgram.counterCost) steps=276
+node depth=18 head=(some HAdd.hAdd) steps=277
+node depth=19 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=278
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+node depth=15 head=(some Cryptopals.SchoofSelectorUniformPrices.auxiliaryPrice) steps=279
+node depth=16 head=(some Cryptopals.SchoofNextAuxiliaryWork.budget) steps=280
+node depth=17 head=(some HAdd.hAdd) steps=281
+node depth=18 head=(some HAdd.hAdd) steps=282
+node depth=19 head=(some HAdd.hAdd) steps=283
+node depth=20 head=(some Cryptopals.SchoofNextPrimeWork.budget) steps=284
+node depth=21 head=(some HAdd.hAdd) steps=285
+node depth=22 head=(some HAdd.hAdd) steps=286
+node depth=23 head=(some HAdd.hAdd) steps=287
+node depth=24 head=(some HAdd.hAdd) steps=288
+node depth=25 head=(some Cryptopals.SchoofNextPrimeProgram.rawGuardCost) steps=289
+model telescope Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+node depth=26 head=(some Nat.size) steps=290
+instantiate depth=26
+model instantiate Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+instantiate depth=25
+node depth=25 head=(some Cryptopals.SchoofNextPrimeProgram.doublingCost) steps=291
+node depth=26 head=(some HAdd.hAdd) steps=292
+node depth=27 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=293
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=28 head=(some Nat.size) steps=294
+node depth=29 head=(some Nat.size) steps=295
+instantiate depth=29
+instantiate depth=28
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+node depth=24 head=(some Cryptopals.SchoofNextPrimeProgram.setupCost) steps=296
+node depth=25 head=(some HAdd.hAdd) steps=297
+node depth=26 head=(some HAdd.hAdd) steps=298
+node depth=27 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=299
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=27
+node depth=27 head=(some ite) steps=300
+node depth=28 head=(some OfNat.ofNat) steps=301
+instantiate depth=28
+node depth=28 head=(some HAdd.hAdd) steps=302
+node depth=29 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=303
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=30 head=(some Nat.size) steps=304
+node depth=31 head=(some Nat.add) steps=305
+instantiate depth=31
+instantiate depth=30
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+node depth=23 head=(some HMul.hMul) steps=306
+node depth=24 head=(some HAdd.hAdd) steps=307
+node depth=25 head=(some Int.toNat) steps=308
+node depth=26 head=(some Nat.add) steps=309
+node depth=27 head=(some OfNat.ofNat) steps=310
+instantiate depth=27
+node depth=27 head=(some HMul.hMul) steps=311
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+node depth=24 head=(some Cryptopals.SchoofNextPrimeWork.stepBudget) steps=312
+node depth=25 head=(some HAdd.hAdd) steps=313
+node depth=26 head=(some HAdd.hAdd) steps=314
+node depth=27 head=(some HAdd.hAdd) steps=315
+node depth=28 head=(some Cryptopals.SchoofNextPrimeWork.trialPrice) steps=316
+node depth=29 head=(some Cryptopals.SchoofTrialPrimeWork.budget) steps=317
+node depth=30 head=(some HAdd.hAdd) steps=318
+node depth=31 head=(some HAdd.hAdd) steps=319
+node depth=32 head=(some Cryptopals.SchoofTrialPrimeProgram.rawGuardCost) steps=320
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+node depth=33 head=(some Nat.size) steps=321
+instantiate depth=33
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+instantiate depth=32
+node depth=32 head=(some HMul.hMul) steps=322
+node depth=33 head=(some HAdd.hAdd) steps=323
+node depth=34 head=(some Nat.sqrt) steps=324
+node depth=35 head=(some Int.toNat) steps=325
+node depth=36 head=(some Nat.mul) steps=326
+instantiate depth=36
+instantiate depth=35
+instantiate depth=34
+instantiate depth=33
+node depth=33 head=(some Cryptopals.SchoofTrialPrimeWork.unitBudget) steps=327
+node depth=34 head=(some HAdd.hAdd) steps=328
+node depth=35 head=(some HAdd.hAdd) steps=329
+node depth=36 head=(some HAdd.hAdd) steps=330
+node depth=37 head=(some Cryptopals.SchoofTrialPrimeWork.guardBudget) steps=331
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+node depth=38 head=(some Nat.size) steps=332
+node depth=39 head=(some Nat.size) steps=333
+instantiate depth=39
+instantiate depth=38
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+instantiate depth=37
+node depth=37 head=(some Cryptopals.SchoofTrialPrimeWork.remainderBudget) steps=334
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+instantiate depth=37
+instantiate depth=36
+node depth=36 head=(some Cryptopals.SchoofTrialPrimeWork.incrementBudget) steps=335
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+instantiate depth=36
+instantiate depth=35
+instantiate depth=34
+instantiate depth=33
+instantiate depth=32
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+node depth=28 head=(some HPow.hPow) steps=336
+node depth=29 head=(some HAdd.hAdd) steps=337
+node depth=30 head=(some HMul.hMul) steps=338
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+node depth=27 head=(some HPow.hPow) steps=339
+node depth=28 head=(some HAdd.hAdd) steps=340
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+node depth=26 head=(some OfNat.ofNat) steps=341
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+node depth=20 head=(some Cryptopals.SchoofNextAuxiliaryWork.comparisonBudget) steps=342
+model telescope Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound
+instantiate depth=20
+instantiate depth=19
+node depth=19 head=(some Cryptopals.SchoofNextPrimeWork.budget) steps=343
+node depth=20 head=(some HAdd.hAdd) steps=344
+node depth=21 head=(some HAdd.hAdd) steps=345
+node depth=22 head=(some HAdd.hAdd) steps=346
+node depth=23 head=(some HAdd.hAdd) steps=347
+node depth=24 head=(some Cryptopals.SchoofNextPrimeProgram.rawGuardCost) steps=348
+model telescope Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound
+instantiate depth=24
+node depth=24 head=(some Cryptopals.SchoofNextPrimeProgram.doublingCost) steps=349
+node depth=25 head=(some HAdd.hAdd) steps=350
+node depth=26 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=351
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+node depth=23 head=(some Cryptopals.SchoofNextPrimeProgram.setupCost) steps=352
+node depth=24 head=(some HAdd.hAdd) steps=353
+node depth=25 head=(some HAdd.hAdd) steps=354
+node depth=26 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=355
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=26
+node depth=26 head=(some ite) steps=356
+node depth=27 head=(some HAdd.hAdd) steps=357
+node depth=28 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=358
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=29 head=(some Nat.size) steps=359
+node depth=30 head=(some Nat.add) steps=360
+instantiate depth=30
+instantiate depth=29
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+node depth=22 head=(some HMul.hMul) steps=361
+node depth=23 head=(some HAdd.hAdd) steps=362
+instantiate depth=23
+node depth=23 head=(some Cryptopals.SchoofNextPrimeWork.stepBudget) steps=363
+node depth=24 head=(some HAdd.hAdd) steps=364
+node depth=25 head=(some HAdd.hAdd) steps=365
+node depth=26 head=(some HAdd.hAdd) steps=366
+node depth=27 head=(some Cryptopals.SchoofNextPrimeWork.trialPrice) steps=367
+node depth=28 head=(some Cryptopals.SchoofTrialPrimeWork.budget) steps=368
+node depth=29 head=(some HAdd.hAdd) steps=369
+node depth=30 head=(some HAdd.hAdd) steps=370
+node depth=31 head=(some Cryptopals.SchoofTrialPrimeProgram.rawGuardCost) steps=371
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+node depth=32 head=(some Nat.size) steps=372
+instantiate depth=32
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound
+instantiate depth=31
+node depth=31 head=(some HMul.hMul) steps=373
+node depth=32 head=(some HAdd.hAdd) steps=374
+node depth=33 head=(some Nat.sqrt) steps=375
+node depth=34 head=(some Int.toNat) steps=376
+node depth=35 head=(some Nat.mul) steps=377
+instantiate depth=35
+instantiate depth=34
+instantiate depth=33
+instantiate depth=32
+node depth=32 head=(some Cryptopals.SchoofTrialPrimeWork.unitBudget) steps=378
+node depth=33 head=(some HAdd.hAdd) steps=379
+node depth=34 head=(some HAdd.hAdd) steps=380
+node depth=35 head=(some HAdd.hAdd) steps=381
+node depth=36 head=(some Cryptopals.SchoofTrialPrimeWork.guardBudget) steps=382
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+node depth=37 head=(some Nat.size) steps=383
+node depth=38 head=(some Nat.size) steps=384
+instantiate depth=38
+instantiate depth=37
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound
+instantiate depth=36
+node depth=36 head=(some Cryptopals.SchoofTrialPrimeWork.remainderBudget) steps=385
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound
+instantiate depth=36
+instantiate depth=35
+node depth=35 head=(some Cryptopals.SchoofTrialPrimeWork.incrementBudget) steps=386
+model telescope Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound
+instantiate depth=35
+instantiate depth=34
+instantiate depth=33
+instantiate depth=32
+instantiate depth=31
+instantiate depth=30
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+node depth=27 head=(some HPow.hPow) steps=387
+node depth=28 head=(some HAdd.hAdd) steps=388
+node depth=29 head=(some HMul.hMul) steps=389
+instantiate depth=29
+instantiate depth=28
+instantiate depth=27
+instantiate depth=26
+node depth=26 head=(some HPow.hPow) steps=390
+node depth=27 head=(some HAdd.hAdd) steps=391
+instantiate depth=27
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some Cryptopals.SchoofOddSelectorProgram.appendCost) steps=392
+model telescope Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound
+instantiate depth=14
+instantiate depth=13
+node depth=13 head=(some Cryptopals.SchoofOddSelectorProgram.productCost) steps=393
+node depth=14 head=(some HAdd.hAdd) steps=394
+node depth=15 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=395
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=15
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+node depth=12 head=(some Cryptopals.SchoofOddSelectorProgram.incrementCost) steps=396
+node depth=13 head=(some HAdd.hAdd) steps=397
+node depth=14 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=398
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+instantiate depth=7
+node depth=7 head=(some Cryptopals.SchoofSelectorUniformPrices.terminalPrice) steps=399
+node depth=8 head=(some HAdd.hAdd) steps=400
+node depth=9 head=(some HAdd.hAdd) steps=401
+node depth=10 head=(some Cryptopals.SchoofOddSelectorProgram.copyCost) steps=402
+model telescope Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound
+instantiate depth=10
+instantiate depth=9
+instantiate depth=8
+instantiate depth=7
+instantiate depth=6
+instantiate depth=5
+instantiate depth=4
+instantiate depth=3
+node depth=3 head=(some Cryptopals.CurveGlobalControllerInputPrices.controllerPrice) steps=403
+node depth=4 head=(some HAdd.hAdd) steps=404
+node depth=5 head=(some HAdd.hAdd) steps=405
+node depth=6 head=(some HAdd.hAdd) steps=406
+node depth=7 head=(some HAdd.hAdd) steps=407
+node depth=8 head=(some HAdd.hAdd) steps=408
+node depth=9 head=(some HAdd.hAdd) steps=409
+node depth=10 head=(some HAdd.hAdd) steps=410
+node depth=11 head=(some Cryptopals.CurveGlobalControllerInputPrices.preludePrice) steps=411
+node depth=12 head=(some HAdd.hAdd) steps=412
+node depth=13 head=(some HAdd.hAdd) steps=413
+node depth=14 head=(some Cryptopals.SchoofCounterRootPolicyWork.rootBudget) steps=414
+node depth=15 head=(some ite) steps=415
+node depth=16 head=(some Cryptopals.ManualSquareRootBitWork.shiftedEntryBudget) steps=416
+node depth=17 head=(some HAdd.hAdd) steps=417
+node depth=18 head=(some HAdd.hAdd) steps=418
+node depth=19 head=(some HAdd.hAdd) steps=419
+node depth=20 head=(some HAdd.hAdd) steps=420
+node depth=21 head=(some Cryptopals.ManualSquareRootBitWork.entryBudget) steps=421
+node depth=22 head=(some HAdd.hAdd) steps=422
+node depth=23 head=(some HAdd.hAdd) steps=423
+node depth=24 head=(some HPow.hPow) steps=424
+node depth=25 head=(some HAdd.hAdd) steps=425
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+node depth=23 head=(some HMul.hMul) steps=426
+node depth=24 head=(some HAdd.hAdd) steps=427
+instantiate depth=24
+node depth=24 head=(some Cryptopals.ManualSquareRootBitWork.roundBudget) steps=428
+model telescope Cryptopals.CurveArithmeticClassicalControls.manual_square_root_bit_round_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.manual_square_root_bit_round_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.manual_square_root_bit_round_budget_bound
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+node depth=20 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=429
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=21 head=(some Nat.size) steps=430
+node depth=22 head=(some Nat.add) steps=431
+node depth=23 head=(some Nat.add) steps=432
+node depth=24 head=(some Nat.size) steps=433
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=20
+instantiate depth=19
+node depth=19 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=434
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+node depth=20 head=(some Nat.size) steps=435
+node depth=21 head=(some Nat.add) steps=436
+node depth=22 head=(some Nat.add) steps=437
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=19
+instantiate depth=18
+node depth=18 head=(some OfNat.ofNat) steps=438
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+node depth=16 head=(some ite) steps=439
+node depth=17 head=(some Cryptopals.PythonSquareRootPolicyWork.budget) steps=440
+node depth=18 head=(some HAdd.hAdd) steps=441
+node depth=19 head=(some HAdd.hAdd) steps=442
+node depth=20 head=(some Cryptopals.PythonSquareRootPolicyWork.guardBudget) steps=443
+model telescope Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_guard_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_guard_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_guard_budget_bound
+instantiate depth=20
+node depth=20 head=(some Cryptopals.PythonSquareRootPolicyWork.initializationBudget) steps=444
+model telescope Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_initialization_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_initialization_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_initialization_budget_bound
+instantiate depth=20
+instantiate depth=19
+node depth=19 head=(some HMul.hMul) steps=445
+node depth=20 head=(some Cryptopals.PythonSquareRootPolicyWork.roundAllowance) steps=446
+node depth=21 head=(some HAdd.hAdd) steps=447
+node depth=22 head=(some Cryptopals.PythonSquareRootPolicyWork.extraBudget) steps=448
+node depth=23 head=(some HAdd.hAdd) steps=449
+node depth=24 head=(some HAdd.hAdd) steps=450
+node depth=25 head=(some HAdd.hAdd) steps=451
+node depth=26 head=(some HMul.hMul) steps=452
+node depth=27 head=(some Cryptopals.EuclideanWorkBound.divisionCharge) steps=453
+model telescope Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound
+instantiate depth=27
+instantiate depth=26
+node depth=26 head=(some HPow.hPow) steps=454
+instantiate depth=26
+instantiate depth=25
+instantiate depth=24
+instantiate depth=23
+instantiate depth=22
+instantiate depth=21
+instantiate depth=20
+instantiate depth=19
+instantiate depth=18
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some Cryptopals.SchoofCounterRootPolicyWork.constructionBudget) steps=455
+model telescope Cryptopals.CurveArithmeticClassicalControls.counter_root_policy_construction_budget_bound
+model unify Cryptopals.CurveArithmeticClassicalControls.counter_root_policy_construction_budget_bound
+model instantiate Cryptopals.CurveArithmeticClassicalControls.counter_root_policy_construction_budget_bound
+instantiate depth=14
+instantiate depth=13
+instantiate depth=12
+instantiate depth=11
+node depth=11 head=(some Cryptopals.SEAPointPreparationEntry.budget) steps=456
+node depth=12 head=(some HAdd.hAdd) steps=457
+node depth=13 head=(some HAdd.hAdd) steps=458
+node depth=14 head=(some Cryptopals.SEAGroupEntryWork.budget) steps=459
+node depth=15 head=(some HAdd.hAdd) steps=460
+node depth=16 head=(some HAdd.hAdd) steps=461
+node depth=17 head=(some Cryptopals.SEAFieldScalarWork.normalizeBudget) steps=462
+model telescope Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model unify Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.normalization_bound
+instantiate depth=17
+node depth=17 head=(some Cryptopals.SEAFieldScalarWork.normalizeBudget) steps=463
+model telescope Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model unify Cryptopals.CurveArithmeticScalarModel.normalization_bound
+model instantiate Cryptopals.CurveArithmeticScalarModel.normalization_bound
+instantiate depth=17
+instantiate depth=16
+instantiate depth=15
+instantiate depth=14
+node depth=14 head=(some Cryptopals.SEAPointScanWork.budget) steps=464
+node depth=15 head=(some HAdd.hAdd) steps=465
+node depth=16 head=(some HAdd.hAdd) steps=466
+node depth=17 head=(some Cryptopals.SEAPointScanProgram.headerCost) steps=467
+node depth=18 head=(some HAdd.hAdd) steps=468
+node depth=19 head=(some HAdd.hAdd) steps=469
+node depth=20 head=(some Cryptopals.SchoofCrtStepWork.charge) steps=470
+model telescope Cryptopals.CurveArithmeticScalarModel.charge_bound
+model unify Cryptopals.CurveArithmeticScalarModel.charge_bound
+node depth=21 head=(some Nat.size) steps=471
+node depth=22 head=(some Nat.size) steps=472
+node depth=23 head=(some Nat.size) steps=473
+node depth=24 head=(some Nat.size) steps=474
+node depth=25 head=(some Int.toNat.match_1) steps=475
+node depth=21 head=(some HPow.hPow) steps=471
+node depth=22 head=(some HAdd.hAdd) steps=472
+node depth=23 head=(some HAdd.hAdd) steps=473
+node depth=24 head=(some Nat.size) steps=474
+node depth=25 head=(some Nat.size) steps=475
+node depth=26 head=(some Nat.size) steps=476
+node depth=27 head=(some Nat.size) steps=477
+node depth=28 head=(some Int.toNat.match_1) steps=478

@@ -1,0 +1,29 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:26:4: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:22:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:16:4: error: (deterministic) timeout at `«abstract nested proofs»`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:39:4: error: Unsupported external arithmetic expression: match SEAObservationEntryWork.matchingValue p (some value) with
+| Int.ofNat n => n
+| Int.negSucc a => 0
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:35:36: error: unsolved goals
+case coefficient
+⊢ ℕ
+
+case degree
+⊢ ℕ
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:41:29: error(lean.unknownIdentifier): Unknown identifier `defaultCertificate.coefficient`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:42:24: error(lean.unknownIdentifier): Unknown identifier `defaultCertificate.degree`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:51:22: error(lean.unknownIdentifier): Unknown identifier `defaultCertificate.bound`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticSeaEnvelope.lean:54:8: warning: declaration uses `sorry`

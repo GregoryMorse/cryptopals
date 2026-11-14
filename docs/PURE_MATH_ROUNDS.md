@@ -38,21 +38,21 @@ rounds retain their unfinished gate across context boundaries.
 The fixed base inventory was 30 acceptance exits; 14 are open. A required
 new omission needs an exact missing statement, dependency, affected gate
 and explicit count/forecast revision. C2 remains inactive. The provisional
-remaining allowance is **12.25-26 focused hours plus build waits**. The
+remaining allowance is **11.25-24 focused hours plus build waits**. The
 R10.1 inspection exposed a larger control-cost frontier than the earlier
-1-2-hour allowance represented; its remaining allowance is now 3-6 hours.
+1-2-hour allowance represented; E2 is now checked, reducing the remaining allowance from 3-6 to 2-4 hours.
 Other allowances are unchanged. This is an estimate of remaining work,
 not measured historical work or a completion-date promise. Review after
 the R10.1 coverage gate, R10.3 and R10.5.
 Theorem counts and unequal round counts are not percentages complete.
 
 The current arithmetic checkpoint is deliberately narrower than the round:
-A-D are checked components; E's original size profile and width laws pass
-a fresh 44-name standard-axiom query in their [partial checkpoint](CURVE_ARITHMETIC_PROFILE_WORK.md).
-The complete classical-price application is
-still a draft after a recursion-limit failure, and the complete SEA-price
-application is not accepted. The next task is that exact classical bound,
-not another repository-wide audit. See the E1-E4 work sequence below.
+A-D and E1-E2 are checked components. A fresh 47-name standard-axiom query
+in the [partial checkpoint](CURVE_ARITHMETIC_PROFILE_WORK.md) covers the
+size/width/linear laws and both complete classical-price wrappers. The
+classical majorant has a checked closed coefficient and degree 14. The
+complete SEA-price application is not accepted. Next is E3's exact default/
+supplied SEA bound, then semantic coverage and full model acceptance.
 
 ## Exact remaining execution rounds
 
@@ -129,8 +129,8 @@ complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
 
-**Execution priority:** spend the next sustained session on E2's complete
-classical bound, then E3's complete SEA bound; finish the gate rather than
+**Execution priority:** E2's complete classical bound is checked. Spend
+the next sustained session on E3's complete SEA bound; finish the gate rather than
 stopping after each helper or compiler invocation. Once those pass, proceed
 in the register's order without asking for routine confirmation. Keep one
 active mathematical frontier and commit each coherent verified package.
@@ -149,7 +149,7 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.1 | 3–6 | Remaining control costs, producer laws, size profile and full model coverage |
+| R10.1 | 2–4 | Complete SEA price, semantic coverage and full model acceptance |
 | R10.2 | 1–2 | Complete classical asymptotic composition |
 | R10.3 | 1–2 | Deterministic controller bound versus conditional faster claims |
 | R10.4a | 0.75–1.5 | Fifteen scoped paper mappings |
@@ -163,7 +163,7 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **12.25–26 plus build waits** | R10.1 frontier revision; review at R10.1/R10.3/R10.5 exits |
+| **Total** | **11.25–24 plus build waits** | Checked E2 removes 1–2 hours; review at R10.1/R10.3/R10.5 exits |
 
 ### Latest completed exit and remaining forecast
 
@@ -179,9 +179,9 @@ The earlier R9.5 forecast was 10.25-22 hours. The current R10.1 inspection
 finds 991 reachable compiled definitions, 698 with cost-related names and
 143 candidate leaf costs after lexical model stops. These counts are
 planning evidence, not proof coverage or a count of missing theorems.
-They include aliases, accessors and operator dictionaries. Replacing
-R10.1's premature 1-2-hour allowance with **3-6 remaining hours** gives
-**14 rounds / 12.25-26 provisional focused hours plus build waits**: nine
+They include aliases, accessors and operator dictionaries. The frontier revision originally allowed 3-6 hours. E2's checked complete
+classical bound now removes its 1-2-hour allowance, leaving **2-4 remaining
+R10.1 hours** and **14 rounds / 11.25-24 provisional focused hours plus build waits**: nine
 R10 and five R11. Other per-card allowances remain unchanged. Reforecast
 when the frontier is classified and covered; the paper rounds may expose
 required repairs, which must be estimated explicitly rather than hidden.
@@ -339,28 +339,32 @@ of the initial lexical frontier alone cannot close either gate.
 #### R10.1 E-F: ordered remaining proof tasks
 
 These are work packages within R10.1, **not extra acceptance rounds**.
-Complete E2 through F consecutively; a short compiler run is not a package.
-E1's receipt is a partial checkpoint and cannot stand in for E2-E4.
+E1-E2 are checked. Complete E3 through F consecutively; a short compiler
+run is not a package. The partial receipt cannot stand in for E3-E4.
 
 | Task | Exact input and required result | Exit and next task | Remaining focused hours |
 | --- | --- | --- | ---: |
-| E1 | `CurveArithmeticSizeProfile`, `CurveArithmeticOriginalSizeProfile`, expression/bit rules and the definition-only engine. Retain all seven original size coordinates and the actual source-height/effective-limit identities. | Passed source checks plus the literal 44-name standard-axiom query; retained `CURVE_ARITHMETIC_PROFILE_WORK.md` and its partial receipt. The unfinished classical envelope is excluded. Then E2. | Checked; excluded from remaining allowance |
-| E2 | `CurveOriginalFinitePrices.classicalPrice` and `CurveOriginalSignedInputs.price`. Prove one uniform bound `C*(S+1)^D` for all host/elementary/odd policies, with `p.size,H,rounds,cap <= S`. Obtain the signed-entry bound by substitution. | Closed, input-independent natural C,D; kernel/source check, both exact public wrapper names and a recorded producer/conversion map. No assumption about an observed report fee. Then E3. | 1–2 |
+| E1 | `CurveArithmeticSizeProfile`, `CurveArithmeticOriginalSizeProfile`, expression/bit rules, the explicit linear bridge and the definition-only engine. Retain all seven original size coordinates and the actual source-height/effective-limit identities. | Passed source checks and the combined E1-E2 literal 47-name standard-axiom query; retained `CURVE_ARITHMETIC_PROFILE_WORK.md` and its partial receipt. The unfinished SEA envelope is excluded. Then E2. | Checked; excluded from remaining allowance |
+| E2 | `CurveOriginalFinitePrices.classicalPrice` and `CurveOriginalSignedInputs.price`. Uniform bound `C*(S+1)^D` for all host/elementary/odd policies, with `p.size,H,rounds,cap <= S`, followed by signed-entry substitution. | Passed source/kernel and exact-name checks; closed C and D=14 checked by `rfl` in the audit. No observed fee assumed. Then E3. | Checked; excluded from remaining allowance |
 | E3 | `CurveOriginalFinitePrices.seaPrice` and `CurveCanonicalSeaPrices.price`. Cover both raw-limit cases (`none`, `some z`), raw signed widths, verification terms, both policies, rejected work and exact fallback. | Uniform constants for both cases, joined by proved weakening; original signed and canonical wrappers. Keep prime-field assumptions explicit and public limits in the multivariate radius. Then E4. | 1.25–2.5 |
 | E4 | The four public root definitions, E2-E3 proof terms/traces, A-D conversions and the retained candidate inventory. | Every consumed primitive has an exact checked conversion and original-input producer; every alias/structural node has a disposition. Reconcile all 143 initial candidates without treating lexical reachability as proof. Then F. | 0.25–0.5 |
 | F | Union of all R10.1 checked components, source/configuration/dependency pins, native representability and branch-domain review. | Fresh complete exact-name standard-axiom query and full model receipt; close R10.1, commit, reforecast and start R10.2. Source checks reused by hash must be labelled as reused. | 0.5–1 |
-| **Remaining R10.1** | **E2-E4 and F** | **All four public prices covered before acceptance** | **3–6** |
+| **Remaining R10.1** | **E3-E4 and F** | **All four public prices covered before acceptance** | **2–4** |
 
-**Current E2 failure and first actions.** The source
-`CurveArithmeticClassicalEnvelope.lean` is an excluded draft. Its latest
-3072 MiB compile reached Lean's recursion limit with `maxRecDepth 20000`;
-it did not prove either public bound. Retain the exact failed source/import
-hashes and log. Instrument the failing constructor operation with a small
-head/rule/depth breadcrumb, identify the specific failure, and repair it.
-Do not keep raising global limits without that diagnosis. If direct
-composition of admission, selection, residue and CRT bounds is cheaper,
-use those named intermediate bounds instead of extending a general engine.
-The implementation method can change; the E2 contract cannot.
+**Closed E2 and current E3 failure.** The classical recursion failure was
+isolated at a linear convolution-width bound. An explicit `Nat.pow_one`
+bridge fixes the conversion without changing its mathematical bound. Both
+complete classical wrappers now pass source and exact-name checks.
+`CurveArithmeticSeaEnvelope.lean` remains excluded: the default proof hit
+4,000,000 heartbeats; the supplied proof needs the `Int.toNat` operand
+normalized before matching its original-input bound. Preserve both cases,
+the raw signed width and effective-limit coordinates. Normalize the known
+operand before unfolding the recursor, remove redundant same-majorant
+weakening, then recheck the actual failure. Retain phase diagnostics for
+each invocation rather than letting the second case overwrite the first.
+Any larger heartbeat budget must cite the observed larger proof graph.
+Direct named intermediate bounds remain an option if cheaper than the
+constructor. The E3 mathematical contract cannot be weakened.
 
 For E2-E3, create coefficient/degree witnesses **before** quantifying over
 inputs, and require closed numeral assignments. A coefficient equal to a

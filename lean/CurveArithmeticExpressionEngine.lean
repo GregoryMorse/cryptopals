@@ -1,4 +1,5 @@
 import CurveArithmeticBitRelations
+import CurveArithmeticLinearBridge
 import Lean.Elab.Tactic
 import Lean.Meta.LitValues
 
@@ -93,8 +94,26 @@ private structure BuildState where
 
 private abbrev BuildM := StateT BuildState MetaM
 
+private def normalizeLinear (proof : Expr) : MetaM Expr := do
+  let type ← inferType proof
+  let some (cost,upper) := inequality? type | return proof
+  let some (coefficient,base) := multiplication? upper | return proof
+  if (power? base).isSome then return proof
+  let some (size,one) := addition? base | return proof
+  unless (← getNatValue? one) == some 1 do return proof
+  return ← mkAppM ``CurveArithmeticLinearBridge.of_linear #[cost,size,coefficient,proof]
+
+private def phase (label : String) : MetaM Unit := do
+  IO.FS.withFile "../outputs/research/mathematics/expression-construction-phases.log" IO.FS.Mode.append fun file =>
+    file.putStrLn label
+
+private def recursionFrame (label : String) (failure : Exception) : MetaM Unit := do
+  let kind := match failure with | .error .. => "error" | .internal .. => "internal"
+  IO.FS.withFile "../outputs/research/mathematics/expression-recursion-frames.log" IO.FS.Mode.append fun file =>
+    file.putStrLn (label++" "++kind)
+
 private def pack (size cost : Expr) (coefficient degree : Nat) (proof : Expr) : MetaM Growth := do
-  let proof ← instantiateMVars proof
+  let proof ← normalizeLinear (← instantiateMVars proof)
   let some original ← boundType? (← inferType proof) | throwError "Not a polynomial-bound proof"
   unless ← isDefEq original.size size do throwError "Conversion changed its size variable"
   let canonicalProof ← mkAppM ``CurveArithmeticExpressionRules.canonical_constants #[
@@ -139,7 +158,13 @@ private partial def derive (size : Expr) (conversions : Array Rule) (cost : Expr
   if (← get).visiting.contains cost then throwError "Cyclic arithmetic expression: {cost}"
   if (← get).steps > 20000 then throwError "Arithmetic expression node budget exceeded"
   modify fun state => {state with visiting := state.visiting.insert cost, steps := state.steps+1}
-  let result ← deriveCore size conversions cost depth
+  phase ("node depth="++toString depth++" head="++toString cost.getAppFn.constName?++
+    " steps="++toString (← get).steps)
+  let result ← try deriveCore size conversions cost depth catch failure =>
+    recursionFrame ("derive depth="++toString depth++" head="++toString cost.getAppFn.constName?++
+      " steps="++toString (← get).steps) failure
+    throw failure
+  phase ("instantiate depth="++toString depth)
   let proof ← instantiateMVars result.proof
   let result := {result with cost, proof}
   modify fun state => {state with visiting := state.visiting.erase cost, cache := state.cache.insert cost result}
@@ -248,8 +273,10 @@ where
     let before ← get
     try
       let info ← getConstInfo rule.name
+      phase ("model telescope "++rule.name.toString)
       let (args,_,type) ← forallMetaTelescopeReducing info.type
       let some bound ← boundType? type | throwError "Not a model bound"
+      phase ("model unify "++rule.name.toString)
       unless ← isDefEq bound.cost cost do throwError "Different model input"
       let radius ← instantiateMVars args[rule.sizeIndex]!
       unless radius.isMVar do throwError "Model size was not independent"
@@ -284,7 +311,8 @@ where
       else
         for (goal,metric) in metrics do
           goal.assign (← weaken size metric c d).proof
-      let proof ← instantiateMVars (mkAppN (mkConst rule.name) args)
+      phase ("model instantiate "++rule.name.toString)
+      let proof ← normalizeLinear (← instantiateMVars (mkAppN (mkConst rule.name) args))
       if proof.hasMVar then throwError "Unresolved model premise"
       let result ← if allDirect then pack size cost rule.coefficient rule.degree proof else do
         let radiusProof ← mkAppM ``Nat.le_refl #[chosen]
@@ -293,9 +321,11 @@ where
         pack size cost (rule.coefficient*(c+1)^rule.degree) (d*rule.degree) rebased
       modify fun state => {state with usedRules := state.usedRules.push rule.name}
       return some result
-    catch _ =>
+    catch failure =>
+      recursionFrame ("model "++rule.name.toString++" depth="++toString depth) failure
       saved.restore
       set before
+      if failure.isMaxRecDepth then throw failure
       return none
 
   deriveBits (size : Expr) (conversions : Array Rule) (cost value : Expr) (depth : Nat) : BuildM Growth := do
@@ -373,20 +403,29 @@ where
 
 elab "arithmetic_bound" tag:ident : tactic => do
   liftMetaTactic fun goal => goal.withContext do
+    IO.FS.writeFile "../outputs/research/mathematics/expression-recursion-frames.log" ""
+    IO.FS.writeFile "../outputs/research/mathematics/expression-construction-phases.log" ""
+    phase "goal type"
     let type ← instantiateMVars (← goal.getType)
     unless type.getAppFn.isConstOf ``CurveArithmeticPowerModel.Bounded do
       throwError "arithmetic_bound expects the declared Bounded predicate"
     let args := type.getAppArgs
+    phase "rules"
     let conversions ← rules
+    phase "derive"
     let (result,state) ← (derive args[1]! conversions args[0]! 0).run {}
+    phase "constants"
     let mut targets := #[]
     for (expression,value) in [(args[2]!,result.coefficient),(args[3]!,result.degree)] do
       let expression ← instantiateMVars expression
       if expression.isMVar then expression.mvarId!.assign (mkNatLit value)
       let some target ← getNatValue? (← instantiateMVars expression) | throwError "Majorant constant must be a closed numeral"
       targets := targets.push target
+    phase "weaken"
     let result ← weaken args[1]! result targets[0]! targets[1]!
+    phase "assign"
     goal.assign result.proof
+    phase "report"
     let report := Json.mkObj [
       ("coefficient",toJson (toString result.coefficient)),("degree",toJson result.degree),
       ("nodes",toJson state.steps),("rules",toJson (state.usedRules.toList.eraseDups.map Name.toString)),

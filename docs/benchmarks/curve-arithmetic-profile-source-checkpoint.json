@@ -1,6 +1,6 @@
 {
-  "recordedAtUtc": "2026-11-14T14:06:43.343378+00:00",
-  "sourceCheckpointCommit": "d2337f996b3fbd603d92589f9d2f9188a1e621ba",
+  "recordedAtUtc": "2026-11-14T14:52:55.176825+00:00",
+  "sourceCheckpointCommit": "2fa1e0c43f0fd4e8a66c914eb97cbe0ab9f8fc9a",
   "passed": true,
   "pureMathematicsOnly": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
@@ -8,12 +8,14 @@
     "CurveArithmeticExpressionRules",
     "CurveArithmeticSizeProfile",
     "CurveArithmeticBitRelations",
-    "CurveArithmeticOriginalSizeProfile"
+    "CurveArithmeticOriginalSizeProfile",
+    "CurveArithmeticLinearBridge",
+    "CurveArithmeticClassicalEnvelope"
   ],
   "definitionOnlyModules": [
     "CurveArithmeticExpressionEngine"
   ],
-  "theorems": 44,
+  "theorems": 47,
   "theoremNames": [
     "Cryptopals.CurveArithmeticExpressionRules.of_le_radius",
     "Cryptopals.CurveArithmeticExpressionRules.of_upper",
@@ -58,15 +60,20 @@
     "Cryptopals.CurveArithmeticOriginalSizeProfile.entry_bounds",
     "Cryptopals.CurveArithmeticOriginalSizeProfile.source_coefficients",
     "Cryptopals.CurveArithmeticOriginalSizeProfile.canonical_source_profile",
-    "Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile"
+    "Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile",
+    "Cryptopals.CurveArithmeticLinearBridge.of_linear",
+    "Cryptopals.CurveArithmeticClassicalEnvelope.price_bound",
+    "Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound"
   ],
   "sourceSha256": {
     "lean/CurveArithmeticExpressionRules.lean": "0d5279781b2f06f90811365ae6e117e4e4f345aa02446a75bd5aafa574686852",
     "lean/CurveArithmeticSizeProfile.lean": "db7b70dc385f842779fce3dcf36b9bd8d7196f4fa0c7dfbd6e9ae99d6b25740b",
     "lean/CurveArithmeticBitRelations.lean": "7f89a2d6f164491821146539f111791ec50ffe8099abc1e9c86285a80dbaa5bc",
     "lean/CurveArithmeticOriginalSizeProfile.lean": "5cb785bf47a43fe09b864f812a7f1681f2eceebc6eb86ea0c11c1de04a58cfe0",
-    "lean/CurveArithmeticExpressionEngine.lean": "e027f9f4eb6549db572b40cc618907b919d069e0c7607d2c0a330d304b8fec81",
-    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "bf89a381dc50d1d79fb97da1e82d3e0b02ec3b3e9f9bb577f437257aaa9cf47b"
+    "lean/CurveArithmeticLinearBridge.lean": "9e5d48f15c42725d21e9de50c6c6fd2372972b5a0d420e89d3445f1718889fe6",
+    "lean/CurveArithmeticClassicalEnvelope.lean": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
+    "lean/CurveArithmeticExpressionEngine.lean": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
+    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd"
   },
   "prerequisiteSourceSha256": {
     "lean/CurveArithmeticPowerModel.lean": "b8de65743291b45d68637a3df250e614eca94d63e4d8bfb063395aa65e6f1020",
@@ -2768,11 +2775,26 @@
     "lean/CurveAuxiliaryOriginalPrices.lean": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
     "lean/CurveOriginalFinitePrices.lean": "99efc3ae2a952ff257b240a8137394617b4fa939182c2a50e2bf7456a14b471d",
     "lean/CurveOriginalSignedInputs.lean": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc",
-    "lean/CurveCanonicalSeaPrices.lean": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55"
+    "lean/CurveCanonicalSeaPrices.lean": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55",
+    "lean/CurveArithmeticScalarModel.lean": "df499dec821315c1e97f0e76be4f23ff8c43bdbe6d9984230f9befb9cf1b191b",
+    "lean/CurveArithmeticPolynomialModel.lean": "44842651263118cc54ac60aeddbf7147fd85fed2d81cdf9e88a679bdfafb5be7",
+    "lean/CurveArithmeticPowerPrimitives.lean": "70db859cb402cc353fa8bdc253facee49e37e26b03b3b835197873681645f9e1",
+    "lean/CurveArithmeticSeriesModel.lean": "cf4cf5548779a4aa5073fe15a9d31167d7a11324ff35ab5729f4166b1722730f",
+    "lean/CurveArithmeticGroupModel.lean": "fb259efd08f522fb7056cd82f4d392c4075bce211d037e694316a8ae8ff50af7",
+    "lean/CurveArithmeticReducerModel.lean": "791fe0a0efdeacbc66d8171f634d378f5e90b326acecc527fae0d6f571036867",
+    "lean/CurveArithmeticClassicalControls.lean": "421acfa1d06097770276c7b6348b11065d5f0b541b9bf4d43b151bb87d58df87",
+    "lean/CurveArithmeticEntryControls.lean": "85e228da37ccda90bd67dba3d5aa0b6215bd3307494ca25b9fa3dcc1d92f27cd",
+    "lean/CurveArithmeticControllerControls.lean": "30323cf819ed37fe192cb91d37bfda47903d40c5cc9aaf906bb671308fc0defd",
+    "lean/CurveArithmeticGeneratorControls.lean": "f93b427adb1fc6c674f64d0c42f77dd5e86f1c1859ddcc9ff02cd468a43e34d3",
+    "lean/CurveArithmeticAtkinControls.lean": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
+    "lean/CurveArithmeticElkiesControls.lean": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7",
+    "lean/CurveArithmeticProgramDependency.lean": "f16d784eeb4abe2a9c892a49a9aa2819f42b2f694cd5a9474a01351b3419b2cb",
+    "lean/CurveArithmeticContextModel.lean": "dc6b7cf0423bd74e6793d33c4eb755c852699a201323722969e9551c4773a2fd"
   },
   "priorReceiptSha256": {
     "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json": "01bd769f392096c3ca132178518c1465daab5b80e94be60859af416bdf31778e",
-    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1"
+    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+    "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json": "bac91e499da2cfd729edf632fc711fee38d7767ea013c9ffa427789ce95ce1a5"
   },
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -2798,12 +2820,17 @@
     "outputs/research/subgroup57/CurveArithmeticOriginalSizeProfile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "outputs/research/mathematics/observation-CurveArithmeticOriginalSizeProfile-5cb785bf47a4-2048-attempt.json": "776f287e1fb7327c091e89fb514019dd9276c16ea2324cf4cc19bcccfccd0db1",
     "outputs/research/mathematics/observation-CurveArithmeticOriginalSizeProfile-5cb785bf47a4-2048-attempt.log": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113",
-    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "2c9dc3379b5d8b7021f7f0d12002952451fd604d59be07320f7df0885430c79c",
+    "outputs/research/subgroup57/CurveArithmeticLinearBridge.json": "87e66f9986fa7eda581809ebd8744bcf2f2de157c6abcab3aa233a24cb43b139",
+    "outputs/research/subgroup57/CurveArithmeticLinearBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.json": "4f5be5c6ad467c7352866ff328022537cdf1b8ee148e37af88de9d4b16a6c3ec",
+    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "e4b63ecce4aca3708d832756a7efd08d970251e56bea2ab3f9da8e98383bce40",
     "outputs/research/subgroup57/CurveArithmeticExpressionEngine.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "profileEvidenceSha256": {
     "outputs/research/mathematics/classical-envelope-initial-memory-basis.json": "81f0cae2bcac9a0edc05169489e11f3d9fe913c06408b18ee5b50837e1518ca6",
-    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "7bbabca4c7ae6933a996f04d6a08941aa65285465f97f75b6b454f0e77fa563d"
+    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "2abf4470f610b7906ab59eb3c66572de49cf4e68d3cf81c65b6f87df272594a3",
+    "outputs/research/mathematics/expression-bound-classical_public_price.json": "f60a2d3ba04b3000905737b6f2d6b7e3f99a1580c824c02a5672dc7846848967"
   },
   "sourceCompilation": {
     "CurveArithmeticExpressionRules": {
@@ -2842,13 +2869,31 @@
       "sourceSha256": "5cb785bf47a43fe09b864f812a7f1681f2eceebc6eb86ea0c11c1de04a58cfe0",
       "diagnosticLines": 0
     },
+    "CurveArithmeticLinearBridge": {
+      "module": "CurveArithmeticLinearBridge",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 143.614,
+      "sourceSha256": "9e5d48f15c42725d21e9de50c6c6fd2372972b5a0d420e89d3445f1718889fe6",
+      "diagnosticLines": 0
+    },
+    "CurveArithmeticClassicalEnvelope": {
+      "module": "CurveArithmeticClassicalEnvelope",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 503.256,
+      "sourceSha256": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
+      "diagnosticLines": 0
+    },
     "CurveArithmeticExpressionEngine": {
       "module": "CurveArithmeticExpressionEngine",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 16.863,
-      "sourceSha256": "e027f9f4eb6549db572b40cc618907b919d069e0c7607d2c0a330d304b8fec81",
+      "seconds": 62.982,
+      "sourceSha256": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
       "diagnosticLines": 0
     }
   },
@@ -2872,13 +2917,13 @@
     "exitCode": 0,
     "sourceStableDuringCompilation": true,
     "memoryCapMiB": 3072,
-    "seconds": 95.284,
-    "sourceSha256": "bf89a381dc50d1d79fb97da1e82d3e0b02ec3b3e9f9bb577f437257aaa9cf47b",
-    "diagnosticLines": 54
+    "seconds": 77.732,
+    "sourceSha256": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd",
+    "diagnosticLines": 59
   },
   "queryEvidenceSha256": {
-    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.json": "3cf51a3264a64140466fca02d2bf7a176ba22beabea2a26df5f536f4d926d5e4",
-    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.log": "214a29b32f6bb0c045faea31e88bd2accc3e985006f735d3dbc23c6d1e3223e6"
+    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.json": "d9c1897ee5eb3841941dae3ce0c2b0269d157401e66e984605f53e59a2450841",
+    "outputs/research/subgroup57/AuditCurveArithmeticProfileCheckpoint.log": "37cbdaa6517cbef71b17527063a211d358a3524a916a35f8f5b8cfeffaa6c999"
   },
   "queryInitialMemoryBasis": "outputs/research/mathematics/classical-envelope-initial-memory-basis.json",
   "queryMemoryPolicy": "3072 MiB from a pinned unchanged 2048-failed import baseline; not an exact-target 2048 MiB attempt.",
@@ -3078,11 +3123,27 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "Cryptopals.CurveArithmeticLinearBridge.of_linear": [
+      "propext"
+    ],
+    "Cryptopals.CurveArithmeticClassicalEnvelope.price_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
-  "finalRetainedSourceCompilerSeconds": 85.796,
+  "finalRetainedSourceCompilerSeconds": 778.785,
   "activeDevelopmentSeconds": null,
   "completeOriginalSizeProfile": true,
+  "completeClassicalPriceBound": true,
+  "classicalCoefficient": "141833868333170326800098147188923752733806530155655391726689408899472",
+  "classicalDegree": 14,
   "completePrimitiveCoverage": false,
   "completeBatchE": false,
   "completeR101": false,
@@ -3090,7 +3151,7 @@
   "completeGoal": false,
   "registeredCombinedEndpoints": 8691,
   "excludedDraftModules": [
-    "CurveArithmeticClassicalEnvelope"
+    "CurveArithmeticSeaEnvelope"
   ],
-  "scope": "Original multivariate input sizes, actual entry-height/matching joins and elementary width laws only. The definition-only engine compiles but its unfinished complete-price application is excluded. Uniform full classical/SEA bounds, semantic primitive coverage, R10.1 acceptance and end-to-end asymptotics remain open."
+  "scope": "Original multivariate input sizes, actual entry-height/matching joins, elementary width laws, explicit linear transport and complete uniform classical/signed price bounds. Classical witnesses are checked closed numerals with degree 14. The complete SEA application remains an excluded draft. Full four-price semantic primitive coverage, R10.1 acceptance and end-to-end asymptotic/cardinality composition remain open."
 }

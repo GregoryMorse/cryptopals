@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    12.25,
-    26.0
+    11.25,
+    24.0
   ],
   "inputAnchorFiles": 37,
   "explicitExitChecks": 14,
@@ -14,6 +14,11 @@
   "currentArithmeticOrderedTasks": [
     "E1",
     "E2",
+    "E3",
+    "E4",
+    "F"
+  ],
+  "remainingArithmeticOrderedTasks": [
     "E3",
     "E4",
     "F"
@@ -362,11 +367,11 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T14:12:32.457421+00:00",
+  "recordedAtUtc": "2026-11-14T14:56:23.202905+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.1",
   "statePlanningProjection": {
-    "planSha256": "9263832c8f4f01613e402175de3bf70f9c9c131d001f382babee3f2cc58564c8",
+    "planSha256": "89d755c5fc6e12ab5b6f3ce3418cd52ee0aef3bc256467cb703ba231354636a6",
     "nextExecutionRound": "R10.1",
     "remainingExecutionRounds": 14,
     "executionRoundIds": [
@@ -386,8 +391,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      12.25,
-      26.0
+      11.25,
+      24
     ],
     "paperInventoryIds": [
       "P1",
@@ -444,21 +449,21 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "9263832c8f4f01613e402175de3bf70f9c9c131d001f382babee3f2cc58564c8",
-    "docs/PURE_MATH_NEXT.md": "7d16fb95346c100c36a7cdf6ead075ac98e5d028d04f65641b61de33b8a4ec08",
-    "docs/MATHEMATICAL_GAPS.md": "86230efe3a2d64c6081e6bc89556ca78b846e5b578e312bc8ecaba6cfcff00b3",
-    "docs/REMAINING_GAPS.md": "0c0ed55e60cf75fa7310fb0b78da3eb3ca32a76665bbb2ee34e9e4e91a811db8",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "6a1c3936e5bd14d10831f9ed1603ef2e84a738a5a8c2abe26a5ca9b9e8d58101",
+    "docs/PURE_MATH_ROUNDS.md": "89d755c5fc6e12ab5b6f3ce3418cd52ee0aef3bc256467cb703ba231354636a6",
+    "docs/PURE_MATH_NEXT.md": "76bbf253f2cee65117211c2f6741ea46c1ea95e681fef549317f8aad18012040",
+    "docs/MATHEMATICAL_GAPS.md": "55eb36175b52ad351a8a2e5b0320b6d95515f1f1a6eef18aa50ddcee9bcf6f85",
+    "docs/REMAINING_GAPS.md": "a802756ead666c6a9c274a78f91604dbc705f0c7212690124e88be22ae8ced71",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "2458ee06e4dfbbedc2159eea2186f5d2f1114b8f0e1c7095087354f66a17c6de",
     "docs/RESEARCH_PAPERS.md": "043a5998417e8f2a5eff1b621f560c21c70b2ff33f70b7a2179e5dffca52ed61",
     "docs/SEA_CONTROLLER_WORK.md": "6127035e9b164e41bef8cd3279d28bbe2366176fa3fa4e765c68c5ddef30991f",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "8814e7cae7784bc85eb32d36fee2ce42f3dc0d1350f99c3a0c1a401bfdbcd3f1",
+    "scripts/check_pure_math_round_plan.py": "0f1dd69fdc3b0a397757fd628918388e60e8f67db334828a689bb428cbb9eca6",
     "outputs/research/mathematics/snapshot_round_plan.py": "25abb8c84c0706548131f27aaa0964610996806bca692f1dbbdf943f793ecfcf",
-    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "9d6a9e12ec790eee2662b7bbc603c7cfcbbf23dbd18fe3235ca5855181f858c4",
-    "docs/CURVE_ARITHMETIC_PROFILE_WORK.md": "82d75d5e7e6afa49ed3b688b77102dffac5771dbd808b55b9f1848328d15bb85"
+    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "8734fee28ed503f286439507a420164356f15b221a842793e3764982583ee22a",
+    "docs/CURVE_ARITHMETIC_PROFILE_WORK.md": "91699b7f65226998ef28d9720b545efc4d0b87d2a78f75019359c5db992f1d60"
   },
-  "sourceCheckpointCommit": "d2337f996b3fbd603d92589f9d2f9188a1e621ba",
+  "sourceCheckpointCommit": "2fa1e0c43f0fd4e8a66c914eb97cbe0ab9f8fc9a",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 9,

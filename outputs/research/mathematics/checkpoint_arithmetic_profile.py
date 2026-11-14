@@ -13,11 +13,13 @@ from build_lean_serial import dependency_order
 from check_proof_coverage import ALLOWED_AXIOMS, DEPENDENCIES
 
 MODULES = ['CurveArithmeticExpressionRules', 'CurveArithmeticSizeProfile',
-           'CurveArithmeticBitRelations', 'CurveArithmeticOriginalSizeProfile']
+           'CurveArithmeticBitRelations', 'CurveArithmeticOriginalSizeProfile',
+           'CurveArithmeticLinearBridge', 'CurveArithmeticClassicalEnvelope']
 DEFINITION_ONLY = ['CurveArithmeticExpressionEngine']
 AUDIT = 'AuditCurveArithmeticProfileCheckpoint'
 PRIOR = 'docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json'
 R9 = 'docs/benchmarks/curve-counter-parameters-source-checkpoint.json'
+PRIMITIVES = 'docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json'
 RECEIPT = 'docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json'
 WORK = 'outputs/research/mathematics/'
 BASE = 'outputs/research/subgroup57/'
@@ -63,7 +65,7 @@ def main():
         assert record['sourceStableDuringCompilation'] and record['sourceSha256'] == sources[path], module
         for suffix in ('.json', '.log'):
             checks[BASE + module + suffix] = digest(BASE + module + suffix)
-        if record['memoryCapMiB'] > 2048:
+        if record['memoryCapMiB'] > 2048 and module != 'CurveArithmeticClassicalEnvelope':
             prefix = WORK + 'observation-' + module + '-' + sources[path][:12] + '-2048-attempt'
             failure = read(prefix + '.json')
             assert failure['exitCode'] and failure['memoryCapMiB'] == 2048
@@ -75,6 +77,13 @@ def main():
     assert len(names) == len(set(names))
     audit_source = ''.join('import ' + module + '\n' for module in MODULES + DEFINITION_ONLY)
     audit_source += '\n' + ''.join('#print axioms ' + name + '\n' for name in names)
+    trace_path = WORK + 'expression-bound-classical_public_price.json'
+    trace = read(trace_path)
+    assert trace['degree'] == 14 and trace['coefficient'].isdigit()
+    assert len(trace['coefficient']) == 69 and trace['nodes'] == 1339
+    audit_source += ('\nexample : Cryptopals.CurveArithmeticClassicalEnvelope.certificate.degree = 14 := rfl\n'
+                     'example : Cryptopals.CurveArithmeticClassicalEnvelope.certificate.coefficient = ' +
+                     trace['coefficient'] + ' := rfl\n')
     audit_path = ROOT / 'lean' / (AUDIT + '.lean')
     if mode == 'prepare':
         audit_path.write_text(audit_source, encoding='utf8')
@@ -82,11 +91,14 @@ def main():
         assert audit_path.read_text(encoding='utf8') == audit_source
     sources[audit_path.relative_to(ROOT).as_posix()] = digest(audit_path.relative_to(ROOT).as_posix())
     closure, _ = dependency_order(MODULES + DEFINITION_ONLY)
-    assert 'SubgroupHost57' not in closure and 'CurveArithmeticClassicalEnvelope' not in closure
+    assert 'SubgroupHost57' not in closure and 'CurveArithmeticSeaEnvelope' not in closure
     r9 = read(R9)
     assert r9['passed'] and r9['completeR9']
+    primitives = read(PRIMITIVES)
+    assert primitives['passed'] and not primitives['completeR101']
     known = (prior['sourceSha256'] | prior['prerequisiteSourceSha256'] |
-             r9['sourceSha256'] | r9['prerequisiteSourceSha256'])
+             r9['sourceSha256'] | r9['prerequisiteSourceSha256'] |
+             primitives['sourceSha256'] | primitives['prerequisiteSourceSha256'])
     prerequisites = {}
     for module in closure:
         if module in MODULES + DEFINITION_ONLY:
@@ -99,9 +111,11 @@ def main():
     verify(basis['sourceAndEvidenceSha256'])
     assert set(basis['baselineClosure']) <= set(closure)
     assert basis['initialCapMiB'] == 3072
-    evidence = {basis_path: digest(basis_path), __file_path(): digest(__file_path())}
+    assert records['CurveArithmeticClassicalEnvelope']['memoryCapMiB'] == basis['initialCapMiB']
+    evidence = {basis_path: digest(basis_path), __file_path(): digest(__file_path()),
+                trace_path: digest(trace_path)}
     seed = dict(sourceSha256=sources, prerequisiteSourceSha256=prerequisites,
-                priorReceiptSha256={PRIOR: digest(PRIOR), R9: digest(R9)},
+                priorReceiptSha256={PRIOR: digest(PRIOR), R9: digest(R9), PRIMITIVES: digest(PRIMITIVES)},
                 reservedSourceSha256=prior['reservedSourceSha256'],
                 toolchainConfigurationSha256=prior['toolchainConfigurationSha256'],
                 sourceCheckEvidenceSha256=checks, profileEvidenceSha256=evidence)
@@ -132,10 +146,11 @@ def main():
                 axiomDependencies=axioms,
                 finalRetainedSourceCompilerSeconds=round(sum(row['seconds'] for row in records.values()), 3),
                 activeDevelopmentSeconds=None, completeOriginalSizeProfile=True,
+                completeClassicalPriceBound=True, classicalCoefficient=trace['coefficient'], classicalDegree=14,
                 completePrimitiveCoverage=False, completeBatchE=False, completeR101=False,
                 completeA6e2=False, completeGoal=False, registeredCombinedEndpoints=8691,
-                excludedDraftModules=['CurveArithmeticClassicalEnvelope'],
-                scope='Original multivariate input sizes, actual entry-height/matching joins and elementary width laws only. The definition-only engine compiles but its unfinished complete-price application is excluded. Uniform full classical/SEA bounds, semantic primitive coverage, R10.1 acceptance and end-to-end asymptotics remain open.')
+                excludedDraftModules=['CurveArithmeticSeaEnvelope'],
+                scope='Original multivariate input sizes, actual entry-height/matching joins, elementary width laws, explicit linear transport and complete uniform classical/signed price bounds. Classical witnesses are checked closed numerals with degree 14. The complete SEA application remains an excluded draft. Full four-price semantic primitive coverage, R10.1 acceptance and end-to-end asymptotic/cardinality composition remain open.')
     if mode == 'finish':
         write(RECEIPT, dict(recordedAtUtc=datetime.now(UTC).isoformat(),
               sourceCheckpointCommit=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(), **core))

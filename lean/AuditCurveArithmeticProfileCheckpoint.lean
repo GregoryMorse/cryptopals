@@ -2,6 +2,8 @@ import CurveArithmeticExpressionRules
 import CurveArithmeticSizeProfile
 import CurveArithmeticBitRelations
 import CurveArithmeticOriginalSizeProfile
+import CurveArithmeticLinearBridge
+import CurveArithmeticClassicalEnvelope
 import CurveArithmeticExpressionEngine
 
 #print axioms Cryptopals.CurveArithmeticExpressionRules.of_le_radius
@@ -48,3 +50,9 @@ import CurveArithmeticExpressionEngine
 #print axioms Cryptopals.CurveArithmeticOriginalSizeProfile.source_coefficients
 #print axioms Cryptopals.CurveArithmeticOriginalSizeProfile.canonical_source_profile
 #print axioms Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile
+#print axioms Cryptopals.CurveArithmeticLinearBridge.of_linear
+#print axioms Cryptopals.CurveArithmeticClassicalEnvelope.price_bound
+#print axioms Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound
+
+example : Cryptopals.CurveArithmeticClassicalEnvelope.certificate.degree = 14 := rfl
+example : Cryptopals.CurveArithmeticClassicalEnvelope.certificate.coefficient = 141833868333170326800098147188923752733806530155655391726689408899472 := rfl

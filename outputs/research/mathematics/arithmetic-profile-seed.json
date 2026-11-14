@@ -4,8 +4,10 @@
     "lean/CurveArithmeticSizeProfile.lean": "db7b70dc385f842779fce3dcf36b9bd8d7196f4fa0c7dfbd6e9ae99d6b25740b",
     "lean/CurveArithmeticBitRelations.lean": "7f89a2d6f164491821146539f111791ec50ffe8099abc1e9c86285a80dbaa5bc",
     "lean/CurveArithmeticOriginalSizeProfile.lean": "5cb785bf47a43fe09b864f812a7f1681f2eceebc6eb86ea0c11c1de04a58cfe0",
-    "lean/CurveArithmeticExpressionEngine.lean": "e027f9f4eb6549db572b40cc618907b919d069e0c7607d2c0a330d304b8fec81",
-    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "bf89a381dc50d1d79fb97da1e82d3e0b02ec3b3e9f9bb577f437257aaa9cf47b"
+    "lean/CurveArithmeticLinearBridge.lean": "9e5d48f15c42725d21e9de50c6c6fd2372972b5a0d420e89d3445f1718889fe6",
+    "lean/CurveArithmeticClassicalEnvelope.lean": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
+    "lean/CurveArithmeticExpressionEngine.lean": "5805a31ec72c7eaa25806e1401d2fdcc50800be93b04d46e9fa98020d6aa7f79",
+    "lean/AuditCurveArithmeticProfileCheckpoint.lean": "436a048230d2e59aed74414a3507897604f8fd2a16fd833afecbb3b5b89642fd"
   },
   "prerequisiteSourceSha256": {
     "lean/CurveArithmeticPowerModel.lean": "b8de65743291b45d68637a3df250e614eca94d63e4d8bfb063395aa65e6f1020",
@@ -2707,11 +2709,26 @@
     "lean/CurveAuxiliaryOriginalPrices.lean": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
     "lean/CurveOriginalFinitePrices.lean": "99efc3ae2a952ff257b240a8137394617b4fa939182c2a50e2bf7456a14b471d",
     "lean/CurveOriginalSignedInputs.lean": "4ce574c99d22cfabb1202da1a610d17648d9a6403992184c41fc5a55acb6acdc",
-    "lean/CurveCanonicalSeaPrices.lean": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55"
+    "lean/CurveCanonicalSeaPrices.lean": "b58cee141d49d67af28d849b1b7d22a51dcfd1015432fd805cdd2ddc6b3def55",
+    "lean/CurveArithmeticScalarModel.lean": "df499dec821315c1e97f0e76be4f23ff8c43bdbe6d9984230f9befb9cf1b191b",
+    "lean/CurveArithmeticPolynomialModel.lean": "44842651263118cc54ac60aeddbf7147fd85fed2d81cdf9e88a679bdfafb5be7",
+    "lean/CurveArithmeticPowerPrimitives.lean": "70db859cb402cc353fa8bdc253facee49e37e26b03b3b835197873681645f9e1",
+    "lean/CurveArithmeticSeriesModel.lean": "cf4cf5548779a4aa5073fe15a9d31167d7a11324ff35ab5729f4166b1722730f",
+    "lean/CurveArithmeticGroupModel.lean": "fb259efd08f522fb7056cd82f4d392c4075bce211d037e694316a8ae8ff50af7",
+    "lean/CurveArithmeticReducerModel.lean": "791fe0a0efdeacbc66d8171f634d378f5e90b326acecc527fae0d6f571036867",
+    "lean/CurveArithmeticClassicalControls.lean": "421acfa1d06097770276c7b6348b11065d5f0b541b9bf4d43b151bb87d58df87",
+    "lean/CurveArithmeticEntryControls.lean": "85e228da37ccda90bd67dba3d5aa0b6215bd3307494ca25b9fa3dcc1d92f27cd",
+    "lean/CurveArithmeticControllerControls.lean": "30323cf819ed37fe192cb91d37bfda47903d40c5cc9aaf906bb671308fc0defd",
+    "lean/CurveArithmeticGeneratorControls.lean": "f93b427adb1fc6c674f64d0c42f77dd5e86f1c1859ddcc9ff02cd468a43e34d3",
+    "lean/CurveArithmeticAtkinControls.lean": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
+    "lean/CurveArithmeticElkiesControls.lean": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7",
+    "lean/CurveArithmeticProgramDependency.lean": "f16d784eeb4abe2a9c892a49a9aa2819f42b2f694cd5a9474a01351b3419b2cb",
+    "lean/CurveArithmeticContextModel.lean": "dc6b7cf0423bd74e6793d33c4eb755c852699a201323722969e9551c4773a2fd"
   },
   "priorReceiptSha256": {
     "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json": "01bd769f392096c3ca132178518c1465daab5b80e94be60859af416bdf31778e",
-    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1"
+    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+    "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json": "bac91e499da2cfd729edf632fc711fee38d7767ea013c9ffa427789ce95ce1a5"
   },
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -2737,11 +2754,16 @@
     "outputs/research/subgroup57/CurveArithmeticOriginalSizeProfile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "outputs/research/mathematics/observation-CurveArithmeticOriginalSizeProfile-5cb785bf47a4-2048-attempt.json": "776f287e1fb7327c091e89fb514019dd9276c16ea2324cf4cc19bcccfccd0db1",
     "outputs/research/mathematics/observation-CurveArithmeticOriginalSizeProfile-5cb785bf47a4-2048-attempt.log": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113",
-    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "2c9dc3379b5d8b7021f7f0d12002952451fd604d59be07320f7df0885430c79c",
+    "outputs/research/subgroup57/CurveArithmeticLinearBridge.json": "87e66f9986fa7eda581809ebd8744bcf2f2de157c6abcab3aa233a24cb43b139",
+    "outputs/research/subgroup57/CurveArithmeticLinearBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.json": "4f5be5c6ad467c7352866ff328022537cdf1b8ee148e37af88de9d4b16a6c3ec",
+    "outputs/research/subgroup57/CurveArithmeticClassicalEnvelope.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/subgroup57/CurveArithmeticExpressionEngine.json": "e4b63ecce4aca3708d832756a7efd08d970251e56bea2ab3f9da8e98383bce40",
     "outputs/research/subgroup57/CurveArithmeticExpressionEngine.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "profileEvidenceSha256": {
     "outputs/research/mathematics/classical-envelope-initial-memory-basis.json": "81f0cae2bcac9a0edc05169489e11f3d9fe913c06408b18ee5b50837e1518ca6",
-    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "7bbabca4c7ae6933a996f04d6a08941aa65285465f97f75b6b454f0e77fa563d"
+    "outputs/research/mathematics/checkpoint_arithmetic_profile.py": "2abf4470f610b7906ab59eb3c66572de49cf4e68d3cf81c65b6f87df272594a3",
+    "outputs/research/mathematics/expression-bound-classical_public_price.json": "f60a2d3ba04b3000905737b6f2d6b7e3f99a1580c824c02a5672dc7846848967"
   }
 }

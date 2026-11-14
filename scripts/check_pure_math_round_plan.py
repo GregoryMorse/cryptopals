@@ -76,8 +76,8 @@ def check() -> dict:
     tasks = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[1]
     task_ids = re.findall(r'^\| (E[1-4]|F) \|', tasks, re.M)
     assert task_ids == ['E1', 'E2', 'E3', 'E4', 'F'], 'Current bottleneck work order'
-    task_allowances = re.findall(r'^\| (?:E[2-4]|F) \|.*?\| ([0-9.]+)–([0-9.]+) \|$', tasks, re.M)
-    assert len(task_allowances) == 4
+    task_allowances = re.findall(r'^\| (?:E[3-4]|F) \|.*?\| ([0-9.]+)–([0-9.]+) \|$', tasks, re.M)
+    assert len(task_allowances) == 3
     task_totals = [sum(Decimal(row[column]) for row in task_allowances) for column in range(2)]
     assert task_totals == [Decimal(value) for value in allowances[ids.index('R10.1')]]
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
@@ -107,6 +107,7 @@ def check() -> dict:
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),
                 currentArithmeticImplementationBatches=6,
                 currentArithmeticOrderedTasks=task_ids,
+                remainingArithmeticOrderedTasks=['E3', 'E4', 'F'],
                 exactPaperPartition=paper_partition,
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

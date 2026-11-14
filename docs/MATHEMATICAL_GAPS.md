@@ -29,21 +29,22 @@ freshly builds the combined mathematics, then publishes an exact handoff.
 The current [R10.1 batches](PURE_MATH_ROUNDS.md#r101-implementation-batches-and-exact-stopping-points)
 cover primitive conversions, elementary controls, non-elementary producers
 and complete original-input model coverage before full acceptance.
-**12.25-26 provisional focused hours plus build waits** remain. R10.1's
-remaining allowance is revised to 3-6 hours after inspecting the 143
-candidate cost leaves; this is a planning inventory, not 143 missing proofs.
+**11.25-24 provisional focused hours plus build waits** remain. R10.1's
+remaining allowance is now 2-4 hours after the checked complete
+classical bound; the initial 143 leaves were a planning inventory, not
+143 missing proofs.
 Review after R10.1, R10.3 and R10.5. C2 is inactive. A6e.2, mixed host/protocol/distribution and
 whole 1-66 acceptance remain open. Mathematical entry/selector and listed
 generator domains do not certify a physical allocator/runtime. Older
 dated notices below are historical.
 
-R10.1 E1 now has a [44-name checked size-profile component](CURVE_ARITHMETIC_PROFILE_WORK.md).
-The [detailed remaining tasks](PURE_MATH_ROUNDS.md#r101-e-f-ordered-remaining-proof-tasks)
-are E2 complete classical price, E3 complete SEA price, E4 semantic
-coverage, then F full model acceptance. The classical envelope is still
-an excluded draft after a recursion-limit failure; it is not a closed
-asymptotic result. The schedule still has 14 acceptance rounds, with
-explicit paper-ID partitions and a required 66-challenge crosswalk.
+R10.1 E1-E2 now have a [47-name checked profile/classical component](CURVE_ARITHMETIC_PROFILE_WORK.md).
+The complete uniform classical/signed bound has a checked closed coefficient
+and degree 14. The [remaining tasks](PURE_MATH_ROUNDS.md#r101-e-f-ordered-remaining-proof-tasks)
+are E3 complete SEA price, E4 semantic coverage, then F full model acceptance.
+The SEA application is an excluded draft; classical asymptotic/cardinality
+composition remains R10.2. The schedule still has 14 acceptance rounds,
+exact paper-ID partitions and a mandatory 66-challenge crosswalk.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 
