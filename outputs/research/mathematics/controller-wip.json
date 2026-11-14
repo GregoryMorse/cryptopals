@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T11:31:13.543059+00:00",
+  "recordedAtUtc": "2026-11-14T12:28:33.658529+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.1",
   "nextExecutionRound": "R10.1",
@@ -70,7 +70,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "facf9b155d5b72ca9a4eea4cf08b690f66f06b5a0b19690befce35228a1773e6",
+  "planSha256": "10750992f17fb9dc5d41184012ce621d0ce8b4689ed9630cfd736f80e8985efa",
   "completedRounds": [
     "R0",
     "R1",
@@ -97,34 +97,33 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
   "sourceCheckpointCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_ARITHMETIC_PRIMITIVES_WORK.md",
+  "currentProofMap": "docs/CURVE_ARITHMETIC_CONTROLS_WORK.md",
   "checkedModules": [
-    "CurveArithmeticPowerModel",
-    "CurveArithmeticScalarModel",
-    "CurveArithmeticPolynomialModel",
-    "CurveArithmeticPowerPrimitives",
-    "CurveArithmeticSubstitutionModel",
-    "CurveArithmeticSeriesModel",
-    "CurveArithmeticGroupModel",
-    "CurveArithmeticReducerModel"
+    "CurveArithmeticClassicalControls",
+    "CurveArithmeticEntryControls",
+    "CurveArithmeticControllerControls",
+    "CurveArithmeticGeneratorControls",
+    "CurveArithmeticAtkinControls",
+    "CurveArithmeticElkiesControls",
+    "CurveArithmeticProgramDependency",
+    "CurveArithmeticContextModel"
   ],
-  "newlyCheckedEndpoints": 88,
+  "newlyCheckedEndpoints": 161,
   "accumulatedR7CheckedEndpoints": 358,
   "accumulatedR7CheckedModules": 68,
   "sourceSha256": {
-    "lean/CurveArithmeticPowerModel.lean": "b8de65743291b45d68637a3df250e614eca94d63e4d8bfb063395aa65e6f1020",
-    "lean/CurveArithmeticScalarModel.lean": "df499dec821315c1e97f0e76be4f23ff8c43bdbe6d9984230f9befb9cf1b191b",
-    "lean/CurveArithmeticPolynomialModel.lean": "44842651263118cc54ac60aeddbf7147fd85fed2d81cdf9e88a679bdfafb5be7",
-    "lean/CurveArithmeticPowerPrimitives.lean": "70db859cb402cc353fa8bdc253facee49e37e26b03b3b835197873681645f9e1",
-    "lean/CurveArithmeticSubstitutionModel.lean": "8cb64d1e12d405283168cfca312629876ba0bd9681ba1faf7a7450fb69962e62",
-    "lean/CurveArithmeticSeriesModel.lean": "cf4cf5548779a4aa5073fe15a9d31167d7a11324ff35ab5729f4166b1722730f",
-    "lean/CurveArithmeticGroupModel.lean": "fb259efd08f522fb7056cd82f4d392c4075bce211d037e694316a8ae8ff50af7",
-    "lean/CurveArithmeticReducerModel.lean": "791fe0a0efdeacbc66d8171f634d378f5e90b326acecc527fae0d6f571036867",
-    "lean/CurveArithmeticPriceInventory.lean": "eec1d5eb799cb395ca4070a3c2b0f35291ab61cee515820020358461f1261533",
-    "lean/AuditCurveArithmeticPrimitivesCheckpoint.lean": "277104e9805b6ce5542823c0904bd1e73ab8747c6bf03ecbab862e7cfd490647"
+    "lean/CurveArithmeticClassicalControls.lean": "421acfa1d06097770276c7b6348b11065d5f0b541b9bf4d43b151bb87d58df87",
+    "lean/CurveArithmeticEntryControls.lean": "85e228da37ccda90bd67dba3d5aa0b6215bd3307494ca25b9fa3dcc1d92f27cd",
+    "lean/CurveArithmeticControllerControls.lean": "30323cf819ed37fe192cb91d37bfda47903d40c5cc9aaf906bb671308fc0defd",
+    "lean/CurveArithmeticGeneratorControls.lean": "f93b427adb1fc6c674f64d0c42f77dd5e86f1c1859ddcc9ff02cd468a43e34d3",
+    "lean/CurveArithmeticAtkinControls.lean": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
+    "lean/CurveArithmeticElkiesControls.lean": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7",
+    "lean/CurveArithmeticProgramDependency.lean": "f16d784eeb4abe2a9c892a49a9aa2819f42b2f694cd5a9474a01351b3419b2cb",
+    "lean/CurveArithmeticContextModel.lean": "dc6b7cf0423bd74e6793d33c4eb755c852699a201323722969e9551c4773a2fd",
+    "lean/AuditCurveArithmeticControlsCheckpoint.lean": "65beb02caa005d938c3e0b3f39d005bc5e2197086c9d480533d0ed69336161e5"
   },
   "protectedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
@@ -137,11 +136,11 @@
   "prerequisitePins": 2630,
   "standardAxiomAuditPassed": true,
   "sourceEndpointsByMemoryCapMiB": {
-    "2048": 72,
-    "3072": 16
+    "3072": 125,
+    "2048": 36
   },
-  "finalRetainedSourceCompilerSeconds": 554.896,
-  "freshAxiomQuerySeconds": 108.658,
+  "finalRetainedSourceCompilerSeconds": 288.151,
+  "freshAxiomQuerySeconds": 23.639,
   "capturedDevelopmentCompilerSeconds": 364.687,
   "retainedMemoryFailureCompilerSeconds": 673.995,
   "activeDevelopmentSeconds": null,
@@ -944,7 +943,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "R10.1 batch B: classify and prove the 64 exact classical/entry/controller candidate costs in arithmetic-primitive-frontier.json. Then C (73), D (six special candidates plus actual producer laws), E size profile/coverage and F full model acceptance. Do not reopen closed component geometry.",
+  "nextConcreteAction": "R10.1 E: define the multivariate original-input radius from field bits, raw signed coefficient height, verification terms, effective matching limit, raw matching-input width, admission rounds and sampler cap. Use the closed R9 parameter graph plus A-C conversions and the checked six special producer dispositions. Classify the complete remaining semantic graph, not only the 143 lexical candidates; derive every model operand premise from original inputs. No field-value <= field-bit-length assumption or arbitrary callback-price premise. Then F full-model audit before R10.2.",
   "plannedProofOrder": [
     "R10.1",
     "R10.2",
@@ -979,7 +978,7 @@
   ],
   "forecastScope": "Remaining provisional focused work after the partial R10.1 primitive component. R10.1 revised from 1-2 to 3-6 remaining hours after the inspected control-cost frontier; other allowances unchanged. Build waits and separately evidenced new required paper repairs excluded. Review at R10.1/R10.3/R10.5 exits.",
   "priorComponentAxiomQuerySeconds": 418.245,
-  "sourceCheckScope": "Partial R10.1 arithmetic primitive component. Eight freshly checked source modules; full 88-name fresh standard-axiom query. R9 prerequisites reused by exact hash; R11 combined fresh build remains open.",
+  "sourceCheckScope": "Partial R10.1 control/producer component: 137 source-specific conversions and 24 dependency/context/raw-power/width bridge endpoints, all in a fresh 161-name standard-axiom query. Eight source modules checked without diagnostics. Prior 88-name component/prerequisites reused by exact hash; no full R10.1 or combined release source build.",
   "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
   "currentR8CheckedEndpoints": 236,
   "currentR8CheckedModules": 46,
@@ -1320,85 +1319,76 @@
   "r84NativeSourceCommit": "cd78ae8a",
   "r84PendingObligations": [],
   "sourceCompilation": {
-    "CurveArithmeticPowerModel": {
-      "module": "CurveArithmeticPowerModel",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 2048,
-      "seconds": 11.092,
-      "sourceSha256": "b8de65743291b45d68637a3df250e614eca94d63e4d8bfb063395aa65e6f1020",
-      "diagnosticLines": 0
-    },
-    "CurveArithmeticScalarModel": {
-      "module": "CurveArithmeticScalarModel",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 2048,
-      "seconds": 22.349,
-      "sourceSha256": "df499dec821315c1e97f0e76be4f23ff8c43bdbe6d9984230f9befb9cf1b191b",
-      "diagnosticLines": 0
-    },
-    "CurveArithmeticPolynomialModel": {
-      "module": "CurveArithmeticPolynomialModel",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 2048,
-      "seconds": 85.161,
-      "sourceSha256": "44842651263118cc54ac60aeddbf7147fd85fed2d81cdf9e88a679bdfafb5be7",
-      "diagnosticLines": 0
-    },
-    "CurveArithmeticPowerPrimitives": {
-      "module": "CurveArithmeticPowerPrimitives",
+    "CurveArithmeticClassicalControls": {
+      "module": "CurveArithmeticClassicalControls",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 23.971,
-      "sourceSha256": "70db859cb402cc353fa8bdc253facee49e37e26b03b3b835197873681645f9e1",
+      "seconds": 28.836,
+      "sourceSha256": "421acfa1d06097770276c7b6348b11065d5f0b541b9bf4d43b151bb87d58df87",
       "diagnosticLines": 0
     },
-    "CurveArithmeticSubstitutionModel": {
-      "module": "CurveArithmeticSubstitutionModel",
+    "CurveArithmeticEntryControls": {
+      "module": "CurveArithmeticEntryControls",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 10.709,
-      "sourceSha256": "8cb64d1e12d405283168cfca312629876ba0bd9681ba1faf7a7450fb69962e62",
+      "seconds": 17.784,
+      "sourceSha256": "85e228da37ccda90bd67dba3d5aa0b6215bd3307494ca25b9fa3dcc1d92f27cd",
       "diagnosticLines": 0
     },
-    "CurveArithmeticSeriesModel": {
-      "module": "CurveArithmeticSeriesModel",
+    "CurveArithmeticControllerControls": {
+      "module": "CurveArithmeticControllerControls",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 36.998,
-      "sourceSha256": "cf4cf5548779a4aa5073fe15a9d31167d7a11324ff35ab5729f4166b1722730f",
+      "seconds": 28.752,
+      "sourceSha256": "30323cf819ed37fe192cb91d37bfda47903d40c5cc9aaf906bb671308fc0defd",
       "diagnosticLines": 0
     },
-    "CurveArithmeticGroupModel": {
-      "module": "CurveArithmeticGroupModel",
+    "CurveArithmeticGeneratorControls": {
+      "module": "CurveArithmeticGeneratorControls",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 2048,
-      "seconds": 28.088,
-      "sourceSha256": "fb259efd08f522fb7056cd82f4d392c4075bce211d037e694316a8ae8ff50af7",
+      "seconds": 125.402,
+      "sourceSha256": "f93b427adb1fc6c674f64d0c42f77dd5e86f1c1859ddcc9ff02cd468a43e34d3",
       "diagnosticLines": 0
     },
-    "CurveArithmeticReducerModel": {
-      "module": "CurveArithmeticReducerModel",
-      "exitCode": 0,
-      "sourceStableDuringCompilation": true,
-      "memoryCapMiB": 2048,
-      "seconds": 336.528,
-      "sourceSha256": "791fe0a0efdeacbc66d8171f634d378f5e90b326acecc527fae0d6f571036867",
-      "diagnosticLines": 0
-    },
-    "CurveArithmeticPriceInventory": {
-      "module": "CurveArithmeticPriceInventory",
+    "CurveArithmeticAtkinControls": {
+      "module": "CurveArithmeticAtkinControls",
       "exitCode": 0,
       "sourceStableDuringCompilation": true,
       "memoryCapMiB": 3072,
-      "seconds": 24.341,
-      "sourceSha256": "eec1d5eb799cb395ca4070a3c2b0f35291ab61cee515820020358461f1261533",
+      "seconds": 22.126,
+      "sourceSha256": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
+      "diagnosticLines": 0
+    },
+    "CurveArithmeticElkiesControls": {
+      "module": "CurveArithmeticElkiesControls",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 23.58,
+      "sourceSha256": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7",
+      "diagnosticLines": 0
+    },
+    "CurveArithmeticProgramDependency": {
+      "module": "CurveArithmeticProgramDependency",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 20.939,
+      "sourceSha256": "f16d784eeb4abe2a9c892a49a9aa2819f42b2f694cd5a9474a01351b3419b2cb",
+      "diagnosticLines": 0
+    },
+    "CurveArithmeticContextModel": {
+      "module": "CurveArithmeticContextModel",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 20.732,
+      "sourceSha256": "dc6b7cf0423bd74e6793d33c4eb755c852699a201323722969e9551c4773a2fd",
       "diagnosticLines": 0
     }
   },
@@ -1947,11 +1937,11 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: batch A source-closed in 88 exact names/eight modules. 14 acceptance rounds retained with six ordered R10.1 implementation batches. Next B with 64 exact candidates. Frontier is planning evidence, not a missing-proof count. Forecast 12.25-26 focused hours plus build waits.",
+  "planRevision": "2026-11-14: R10.1 A and the B/C control + six special-producer component source-closed on their explicit premises. New component 161 names/eight modules; two component inventories sum to 249 names/16 modules, not a combined source build. Next E original-input size profile/complete primitive coverage, then F full-model acceptance. 14 acceptance rounds and 12.25-26 provisional focused hours plus build waits retained until the R10.1 reforecast.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 88,
+  "thisGoalTurnNewEndpoints": 161,
   "thisGoalTurnNewModules": 8,
   "freshRoundAxiomEndpoints": 711,
   "r9CountingAuditReceipts": [
@@ -2022,7 +2012,7 @@
     "CurveArithmeticPriceInventory"
   ],
   "currentR10CheckedPendingCheckpoint": [],
-  "currentR10ImplementationBatch": "A source-closed; next B: 64 classical/entry/controller candidates",
+  "currentR10ImplementationBatch": "E: original-input size profile and complete primitive coverage. B/C sources and all six special candidate dispositions pass the 161-name component gate.",
   "pendingR101PrimitiveAudit": null,
   "completeR101": false,
   "currentR10PrimitiveComponent": {
@@ -2034,5 +2024,41 @@
     "definitionOnlyModules": 1,
     "freshExactNameAxiomQuery": true
   },
-  "arithmeticPrimitiveSourceCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c"
+  "arithmeticPrimitiveSourceCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
+  "currentR10ControlDrafts": [
+    "CurveArithmeticClassicalControls",
+    "CurveArithmeticEntryControls",
+    "CurveArithmeticControllerControls",
+    "CurveArithmeticGeneratorControls",
+    "CurveArithmeticAtkinControls",
+    "CurveArithmeticElkiesControls"
+  ],
+  "currentR10ControlCheckedPendingCheckpoint": [],
+  "currentR10ControlFailure": {
+    "module": "CurveArithmeticGeneratorControls",
+    "sourceSha256": "7f2eb02fa5246a7d5d43ba19082a478b3476a2edac9ca073fc3b5ab9eb1cb65a",
+    "kind": "1500000 heartbeat timeout at large-numeral RHS elaboration; do not retry by raising limit again"
+  },
+  "currentR10ProgramDependencyDraft": "CurveArithmeticProgramDependency: static budgets ignore execution fields; seven source statements drafted, not yet compiled",
+  "currentR10ContextDrafts": [],
+  "currentR10ControlFailureStrategy": "E4 isolated proof passed; generator normalization now restricted to coefficient/degree arithmetic nodes, removing all no-op leaf tactics without disabling linters. Fresh C zero-diagnostic checks running.",
+  "currentR10BridgeFix": "Use explicit first/second arithmetic records so rfl cannot solve a metavariable by identifying the distinct execution records. Statement unchanged; exact failed source/log retained.",
+  "pendingR101ControlAudit": null,
+  "currentR10ControlComponent": {
+    "receipt": "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
+    "completeBatchB": true,
+    "completeBatchC": true,
+    "completeSpecialCandidateDispositions": true,
+    "completeR101": false,
+    "endpoints": 161,
+    "modules": 8,
+    "freshExactNameAxiomQuery": true,
+    "initialCandidateTargets": 137,
+    "producerBridgeEndpoints": 24
+  },
+  "currentR10ComponentReceipts": [
+    "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
+    "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json"
+  ],
+  "freshComponentAxiomEndpoints": 161
 }

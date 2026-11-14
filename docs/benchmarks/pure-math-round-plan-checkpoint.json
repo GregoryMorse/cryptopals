@@ -173,11 +173,11 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T11:33:32.024601+00:00",
+  "recordedAtUtc": "2026-11-14T12:28:34.418020+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.1",
   "statePlanningProjection": {
-    "planSha256": "facf9b155d5b72ca9a4eea4cf08b690f66f06b5a0b19690befce35228a1773e6",
+    "planSha256": "10750992f17fb9dc5d41184012ce621d0ce8b4689ed9630cfd736f80e8985efa",
     "nextExecutionRound": "R10.1",
     "remainingExecutionRounds": 14,
     "executionRoundIds": [
@@ -255,8 +255,8 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "facf9b155d5b72ca9a4eea4cf08b690f66f06b5a0b19690befce35228a1773e6",
-    "docs/PURE_MATH_NEXT.md": "113850c2c2f23b4b279fec148cb235942a65239d892dcaf54b50f1aa7dd2c8c6",
+    "docs/PURE_MATH_ROUNDS.md": "10750992f17fb9dc5d41184012ce621d0ce8b4689ed9630cfd736f80e8985efa",
+    "docs/PURE_MATH_NEXT.md": "c0933c52809da5548b7e99c568a8f4ec2b760e8137be8f6830ea4b0fb1e17635",
     "docs/MATHEMATICAL_GAPS.md": "11fe21cad64dd267f1f87c38adc010349721d6d78b476f4ff3a0622a7f6f8a78",
     "docs/REMAINING_GAPS.md": "a038b947d595835f220e38a1c7c86a2bc73f214471158e66147d43ce104514e7",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "dbd6d2b2425381f67b4181df308962e02f6e459289aa8f2e166fb52a087c5b9c",
@@ -266,17 +266,17 @@
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
     "scripts/check_pure_math_round_plan.py": "cf96632edf10a4d5e80e4b8e4b88bd520dcc230c128cb765d54f3b7600ac8a4d",
     "outputs/research/mathematics/snapshot_round_plan.py": "25abb8c84c0706548131f27aaa0964610996806bca692f1dbbdf943f793ecfcf",
-    "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json": "bac91e499da2cfd729edf632fc711fee38d7767ea013c9ffa427789ce95ce1a5",
-    "docs/CURVE_ARITHMETIC_PRIMITIVES_WORK.md": "9914cc52ff80f2aa02b2daa64831dd20111860771e98708846535390e9e32b22"
+    "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json": "01bd769f392096c3ca132178518c1465daab5b80e94be60859af416bdf31778e",
+    "docs/CURVE_ARITHMETIC_CONTROLS_WORK.md": "a45ad005780a4df884d3236b2c2a1319d2585dc81cfd2b3640190bc544833283"
   },
-  "sourceCheckpointCommit": "de87b7451ad0424c6782ff50aac4a972d3c63b5c",
+  "sourceCheckpointCommit": "d6aac76e252b76401ff450ab6418da1ff92ced84",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_ARITHMETIC_PRIMITIVES_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_ARITHMETIC_CONTROLS_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

@@ -1,0 +1,922 @@
+{
+  "targetBatch": "C",
+  "targets": 73,
+  "mappings": [
+    {
+      "target": "Cryptopals.CurveGeneratorCorePrices.metadataPrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_core_prices_metadata_price_bound",
+      "coefficient": 178,
+      "degree": 2,
+      "operandBounds": [
+        "level",
+        "verification"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level verification : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorExtractionPrices.controlUnit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_control_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "precision",
+        "weight"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision weight : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorExtractionPrices.rowAdvancePrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_advance_price_bound",
+      "coefficient": 30,
+      "degree": 2,
+      "operandBounds": [
+        "count"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(count : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorExtractionPrices.rowGuardPrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_guard_price_bound",
+      "coefficient": 31,
+      "degree": 2,
+      "operandBounds": [
+        "count"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(count : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorNewtonPrices.indexUnit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_newton_prices_index_unit_bound",
+      "coefficient": 169,
+      "degree": 2,
+      "operandBounds": [
+        "level",
+        "precision",
+        "stages"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level precision stages : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorPowerSumPrices.outerPrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_outer_price_bound",
+      "coefficient": 81,
+      "degree": 2,
+      "operandBounds": [
+        "level"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorPowerSumPrices.parameterUnit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_parameter_unit_bound",
+      "coefficient": 8649,
+      "degree": 4,
+      "operandBounds": [
+        "level",
+        "verification"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level verification : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorPowerSumPrices.setupPrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_setup_price_bound",
+      "coefficient": 5483,
+      "degree": 4,
+      "operandBounds": [
+        "level"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorPreparationPrices.basisControlPrice",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_preparation_prices_basis_control_price_bound",
+      "coefficient": 25,
+      "degree": 2,
+      "operandBounds": [
+        "level"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(level : Nat)"
+    },
+    {
+      "target": "Cryptopals.CurveGeneratorSeedBounds.unitSeed",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.generator_seed_bounds_unit_seed_bound",
+      "coefficient": 1074,
+      "degree": 2,
+      "operandBounds": [
+        "field",
+        "level",
+        "verification"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(field level verification : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinCandidateDiscriminantWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_discriminant_budget_bound",
+      "coefficient": 512,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinCandidateProperWork.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_proper_control_budget_bound",
+      "coefficient": 515,
+      "degree": 2,
+      "operandBounds": [
+        "((order).size).size",
+        "order"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(order : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinCandidateTraversalWork.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_traversal_control_budget_bound",
+      "coefficient": 85,
+      "degree": 2,
+      "operandBounds": [
+        "ell"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinDegreePrices.cellUnit",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_cell_unit_bound",
+      "coefficient": 13,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinDegreePrices.natUnit",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_nat_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "degree"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(degree : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinDivisorPrices.unit",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_divisor_prices_unit_bound",
+      "coefficient": 9,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinFrobeniusStepWork.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_frobenius_step_control_budget_bound",
+      "coefficient": 13,
+      "degree": 2,
+      "operandBounds": [
+        "cap"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(cap : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinMatrixGuardWork.scalarBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_matrix_guard_scalar_budget_bound",
+      "coefficient": 48,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinParentProgram.finishBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_parent_finish_budget_bound",
+      "coefficient": 157,
+      "degree": 2,
+      "operandBounds": [
+        "ell"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinWholeHeaderWork.boundaryBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_header_boundary_budget_bound",
+      "coefficient": 346,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size",
+        "ell"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(p ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAAtkinWholeInput.constantBudget",
+      "theorem": "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_input_constant_budget_bound",
+      "coefficient": 170,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticAtkinControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEABezoutRawRowWork.updateBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.bezout_raw_row_update_budget_bound",
+      "coefficient": 250,
+      "degree": 2,
+      "operandBounds": [
+        "coefficientBits",
+        "fieldBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(fieldBits coefficientBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEACoefficientBufferWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.coefficient_buffer_budget_bound",
+      "coefficient": 244,
+      "degree": 2,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEACoefficientCompareWork.unitBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.coefficient_compare_unit_budget_bound",
+      "coefficient": 13,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesCheckedGuards.shapeBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_checked_guards_shape_budget_bound",
+      "coefficient": 3189,
+      "degree": 2,
+      "operandBounds": [
+        "coefficientBits",
+        "ell",
+        "length"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(ell coefficientBits length : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesEagerAgreementWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_eager_agreement_budget_bound",
+      "coefficient": 79,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesFallingWork.terminalBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_terminal_budget_bound",
+      "coefficient": 10,
+      "degree": 2,
+      "operandBounds": [
+        "widthBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(widthBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesFallingWork.unitBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_unit_budget_bound",
+      "coefficient": 330,
+      "degree": 2,
+      "operandBounds": [
+        "valueBits",
+        "widthBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(widthBits valueBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesFixedAddWork.indexUnit",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_fixed_add_index_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "width"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(width : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesKernelPointWork.adminBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_point_admin_budget_bound",
+      "coefficient": 38,
+      "degree": 2,
+      "operandBounds": [
+        "count",
+        "counterBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(counterBits count : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesKernelRowWork.counterBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_row_counter_budget_bound",
+      "coefficient": 21,
+      "degree": 2,
+      "operandBounds": [
+        "counterBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(counterBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesParentBoundaryWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_boundary_budget_bound",
+      "coefficient": 682,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size",
+        "ell"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesParentSpecialJWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_special_j_budget_bound",
+      "coefficient": 2531,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size",
+        "inputBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p inputBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesPartialControl.price",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_price_bound",
+      "coefficient": 361,
+      "degree": 2,
+      "operandBounds": [
+        "bits",
+        "columns",
+        "dx",
+        "dy",
+        "rows"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(rows columns dx dy bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesPartialControl.rowBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_row_budget_bound",
+      "coefficient": 16,
+      "degree": 2,
+      "operandBounds": [
+        "columns",
+        "q"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(columns q : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesPythonImageWork.scalarBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_python_image_scalar_budget_bound",
+      "coefficient": 33,
+      "degree": 2,
+      "operandBounds": [
+        "exponentBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(exponentBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesRegularProposalWork.copyBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_regular_proposal_copy_budget_bound",
+      "coefficient": 35,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesRootDiscriminantWork.unitBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_root_discriminant_unit_budget_bound",
+      "coefficient": 169,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesRootExtractionWork.headerBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_root_extraction_header_budget_bound",
+      "coefficient": 102,
+      "degree": 2,
+      "operandBounds": [
+        "width"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(width : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesRootPairWork.budget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_root_pair_budget_bound",
+      "coefficient": 66,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesScanControl.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_control_control_budget_bound",
+      "coefficient": 162,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesScanSelection.selectionBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_selection_selection_budget_bound",
+      "coefficient": 18,
+      "degree": 2,
+      "operandBounds": [
+        "ell"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesSignedMatchesWork.appendBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_signed_matches_append_budget_bound",
+      "coefficient": 22,
+      "degree": 2,
+      "operandBounds": [
+        "bits",
+        "count",
+        "counterBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits count counterBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesSpecializeHeader.budget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_header_budget_bound",
+      "coefficient": 249,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size",
+        "metadataBits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p metadataBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesSpecializeRowWork.indexUnit",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_row_index_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "width"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(width : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAElkiesTraceFinishWork.unitBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.elkies_trace_finish_unit_budget_bound",
+      "coefficient": 81,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size",
+        "ell"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p ell : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaE4Work.unit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_e4_unit_bound",
+      "coefficient": 950625,
+      "degree": 8,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaEulerWork.unit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_euler_unit_bound",
+      "coefficient": 529,
+      "degree": 2,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaLevelWork.stepBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_level_step_budget_bound",
+      "coefficient": 145,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaNewtonSum.stepBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_sum_step_budget_bound",
+      "coefficient": 15,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaNewtonWrite.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_control_budget_bound",
+      "coefficient": 83,
+      "degree": 2,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaNewtonWrite.finalBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_final_budget_bound",
+      "coefficient": 26,
+      "degree": 2,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaNormalizeWork.indexUnit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_normalize_index_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "count"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(count : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaResidualScan.cellBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_residual_scan_cell_budget_bound",
+      "coefficient": 15,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaSubstituteWork.unit",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_substitute_unit_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "degree",
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision degree : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAEtaTrimWork.unitBound",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.eta_trim_unit_bound_bound",
+      "coefficient": 81,
+      "degree": 2,
+      "operandBounds": [
+        "bits",
+        "indexBits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(bits indexBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAKernelDerivativeWork.rowBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.kernel_derivative_row_budget_bound",
+      "coefficient": 1034,
+      "degree": 3,
+      "operandBounds": [
+        "coefficientBits",
+        "count",
+        "length"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(coefficientBits length count : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAKernelGcdScreens.comparisonBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.kernel_gcd_screens_comparison_budget_bound",
+      "coefficient": 225,
+      "degree": 2,
+      "operandBounds": [
+        "length"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(length : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAKernelSeriesPrograms.counterBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.kernel_series_programs_counter_budget_bound",
+      "coefficient": 49,
+      "degree": 2,
+      "operandBounds": [
+        "capacity"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(capacity : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAKernelZeroScan.stepBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.kernel_zero_scan_step_budget_bound",
+      "coefficient": 12,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAMembershipPolynomialWork.emptyBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.membership_polynomial_empty_budget_bound",
+      "coefficient": 6,
+      "degree": 2,
+      "operandBounds": [
+        "width"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(width : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAModularRootEntryWork.headerUnit",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.modular_root_entry_header_unit_bound",
+      "coefficient": 25,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAModularRootPowerWork.controlUnit",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.modular_root_power_control_unit_bound",
+      "coefficient": 9,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEARawIntegerPowerWork.roundBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.raw_integer_power_round_budget_bound",
+      "coefficient": 82,
+      "degree": 4,
+      "operandBounds": [
+        "bits",
+        "exponent"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits exponent : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEARegularScalarInstance.guardBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.regular_scalar_instance_guard_budget_bound",
+      "coefficient": 12,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEARestrictionProductWork.rowsBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.restriction_product_rows_budget_bound",
+      "coefficient": 14,
+      "degree": 3,
+      "operandBounds": [
+        "bits",
+        "count"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits count : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEASeriesExactDivision.budget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.series_exact_division_budget_bound",
+      "coefficient": 85,
+      "degree": 2,
+      "operandBounds": [
+        "divisorBits",
+        "inputBits"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(inputBits divisorBits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEASeriesMultiplyWork.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticGeneratorControls.series_multiply_control_budget_bound",
+      "coefficient": 40,
+      "degree": 2,
+      "operandBounds": [
+        "precision"
+      ],
+      "module": "CurveArithmeticGeneratorControls",
+      "sourceDefinitionHeader": "(precision : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEATangentWork.exponentControlBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.tangent_exponent_control_budget_bound",
+      "coefficient": 53,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEATonelliHalvingWork.rowBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.tonelli_halving_row_budget_bound",
+      "coefficient": 51,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEATonelliUpdateWork.tripleBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.tonelli_update_triple_budget_bound",
+      "coefficient": 54,
+      "degree": 2,
+      "operandBounds": [
+        "(p).size"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(p : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAUnreducedTripleWork.stepBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.unreduced_triple_step_budget_bound",
+      "coefficient": 36,
+      "degree": 2,
+      "operandBounds": [
+        "bits"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(bits : Nat)"
+    },
+    {
+      "target": "Cryptopals.SEAVeluHeadWork.controlBudget",
+      "theorem": "Cryptopals.CurveArithmeticElkiesControls.velu_head_control_budget_bound",
+      "coefficient": 169,
+      "degree": 2,
+      "operandBounds": [
+        "length"
+      ],
+      "module": "CurveArithmeticElkiesControls",
+      "sourceDefinitionHeader": "(length : Nat)"
+    }
+  ],
+  "sourceSha256": {
+    "lean/CurveArithmeticGeneratorControls.lean": "f93b427adb1fc6c674f64d0c42f77dd5e86f1c1859ddcc9ff02cd468a43e34d3",
+    "lean/CurveArithmeticAtkinControls.lean": "f8f2a766cbef22854086c203d5e11ac4afe978d80dbfe9b0587ceeb573e37bbf",
+    "lean/CurveArithmeticElkiesControls.lean": "26aa24c3bd7d5a5c5b3cf3d26a6e34096301228a73c5c26c1ba65c07b435cdb7"
+  },
+  "expandedDefinitionSourceSha256": {
+    "lean/CurveGeneratorCorePrices.lean": "bb11be61bbbeeb1b19915a0bd3510fc2ce5ccd2a397db9aa393a8f715eed17d0",
+    "lean/CurveGeneratorLayoutBounds.lean": "433bbdfa448adaa799aef585af8e355f6f3a2d39e95784275c502cebfa02f61b",
+    "lean/CurveGeneratorExtractionPrices.lean": "b074b2ae016fad5c3e5db3a30c66c88170a9213e013416e6f6ab49f90cef6258",
+    "lean/CurveGeneratorNewtonPrices.lean": "b8e95c16ce92df9ec4606aa08341ba0ac3cec7c26ca8a5e4f4b225f29bbd1e3b",
+    "lean/CurveGeneratorNewtonBounds.lean": "1144146c8902656fd91207cb399a6605162809b70ecf61c93ab8e54aba48428d",
+    "lean/CurveGeneratorPowerSumPrices.lean": "186a267aefe67b733152b22e707368e6f2cbf76e23349b81e688d29c388be03a",
+    "lean/CurveGeneratorPreparationPrices.lean": "f0ea8617997f8806ac394466c9acabdaad26670e4771dbdee0e668b6d1c5f5ae",
+    "lean/CurveGeneratorSeedBounds.lean": "ed5acdc227e73fef68d96e67fbe980a1836a8f2d273bed42107751a23c74dda5",
+    "lean/SEAAtkinCandidateDiscriminantWork.lean": "333fb6b89d4984912371f2c6fc1eb8357bb6e27493ce0f038990cccdce43a01f",
+    "lean/SEAAtkinCandidateProperWork.lean": "0bdcc297739831182aaa2ea3361f9550f86b459196fab8fbd3e7c379fcef9def",
+    "lean/SEAAtkinCandidateTraversalWork.lean": "24f68921c104bbf57c664c0b52b8e159976e197b474d1c7704d264e1657aad39",
+    "lean/SEAAtkinDegreePrices.lean": "84d9926771ccb0df9423d6715ec5276e18a721c71e854fde4f0262589a82bf23",
+    "lean/SEAAtkinDivisorPrices.lean": "ed1a4fe1575e18273e0a97ea9f4951166748665ccd27211e2a455263c9463a30",
+    "lean/SEAAtkinFrobeniusStepWork.lean": "6a5a063973aee586600682ad4bd3155188d7b6ef7c292bf2a027e8843c6b14a5",
+    "lean/SEAAtkinMatrixGuardWork.lean": "823b368d149bb4050bff748781e17b3419ae7cd8a184220bdfbfb601919e78dd",
+    "lean/SEAAtkinParentProgram.lean": "14314342711d20fe34b9fb6e71f31d3473bb146cbcef7aff6b12fbce2a59c1bb",
+    "lean/SEAAtkinWholeHeaderWork.lean": "ed8c38bffe1f47526314dc85ad6aff999aaa2ffcba4cd9765eeb4a51be9424e1",
+    "lean/SEAAtkinWholeInput.lean": "d87a9108f5021efda449ff751a5e93a4b0d57ef591ad2f67c3cf2443a16fd366",
+    "lean/SEABezoutRawRowWork.lean": "cca3090d1b4bd0b50dd81c1884b1b02499befff5a908fdf3b2756f282afe10e2",
+    "lean/SEACoefficientBufferWork.lean": "5a122a0295ed33a7472c14ed3df2d58ef136bef36b747a207726d501e0b72723",
+    "lean/SEACoefficientCompareWork.lean": "428b72e94a1a04712faa41ab09da8a0e7f8804de78b18547e6f6abe482ba92f4",
+    "lean/SEAElkiesCheckedGuards.lean": "08873bd0e9b185ca149afcb8b7594fc12d7e0f96e6c98c261524d41f071ba15c",
+    "lean/SEAElkiesEagerAgreementWork.lean": "d11d89f1bec540135c5a07607c83593e0005f8c3fe8b10c6558f9d2b32ca74cd",
+    "lean/SEAElkiesFallingWork.lean": "a58654b071c33d2467f6f893e1221a883c3770591c0bc85ccbd96d1096d1e4b2",
+    "lean/SEAElkiesFixedAddWork.lean": "a1978592de87941a18907cdeb7bdd1d3a1b6482b97c4aa77cef8a070e962a834",
+    "lean/SEAElkiesKernelPointWork.lean": "29e3c7b38ef67ba6003f417dc0cdb2e5e4ccacfe866c1133a5bffd970bf43e42",
+    "lean/SEAElkiesKernelRowWork.lean": "00eeee99254e3b9ae460af563e6701e3d4f1d0b41de44b40257a5f5529b6344a",
+    "lean/SEAElkiesParentBoundaryWork.lean": "1a49e7848de892ea46e9f0c298589c9f083e8477ca9848e84ca6e9ef5a125bd2",
+    "lean/SEAElkiesParentSpecialJWork.lean": "1dbe6e3911ce042c88db48ae27c334d17a36b9db1becd623a79c4c799c06428d",
+    "lean/SEAElkiesPartialControl.lean": "908f971919d8d7db63b7b870e4e5fc25e7157fca79a98ca5899f98f4b5ad6324",
+    "lean/SEAElkiesPythonImageWork.lean": "23b2d584e197448648911d49dd261dcc049a20edcd24c05ad4459557ebc0f9c4",
+    "lean/SEAElkiesRegularProposalWork.lean": "65b14758e14df3e428a5952e33f7eef1ad11b657e8b890cfdce714a74a51273a",
+    "lean/SEAElkiesRootDiscriminantWork.lean": "77f843184510dea66cdf3d9090181b53d4f893774bfcabd40254009097d466d8",
+    "lean/SEAElkiesRootExtractionWork.lean": "25666cc3a28d4d8044ad280a2f0846dfd12d9a5152d5523f3f6ad23cc7f8bf76",
+    "lean/SEAElkiesRootPairWork.lean": "69ac994f25da43d91d3d006306037bec8abd6dd1c9cdacccedfecae2c21e8214",
+    "lean/SEAElkiesScanControl.lean": "345719276ff8522406d28ada784567d331500a339d2219d4853dc058850b74c8",
+    "lean/SEAElkiesScanSelection.lean": "d2deece807b18161ede99915bd8f157289f04907ae9be86e63a0443f7b1d0be7",
+    "lean/SEAElkiesSignedMatchesWork.lean": "72417007a6bd941bcdc740d881ca0b4a8d2c9c392714202b15f65989cedab30a",
+    "lean/SEAElkiesSpecializeHeader.lean": "a592dbf469ab0c87d66e1dbf6e48606597bea43ee4ae86c2c690d715bf57d55a",
+    "lean/SEAElkiesSpecializeRowWork.lean": "6fecd53e3c383f797ec2d5c017a32ac953f177c2e62bbb2778596a26cdeafa5b",
+    "lean/SEAElkiesTraceFinishWork.lean": "6887d52daaa927b405b2dc6d389d92d90f72286dcb43e9192ea5e79b4683f9bc",
+    "lean/SEAEtaE4Work.lean": "84cf0efa2346bef7b88b78d748b3cd95b7b509005f0df862d52bfef402e9b78a",
+    "lean/SEAEtaE4Values.lean": "d71179bfe5d4567f23cc1ac3a2c95e4d48f84a9ad792ed5ee7eaac9e27a629f3",
+    "lean/SEAEtaEulerWork.lean": "9f1fda674a890ba8481980ca5464f2b897af66618e3c9ae383ae8a768b98980e",
+    "lean/SEAEtaEulerBounds.lean": "f568396376816b7f5c293b338e754db2093674d4cd1252571ee988e39197e583",
+    "lean/SEAEtaLevelWork.lean": "a08742ba68e2fd0842e1b22ec813c688c106f557c11cb2242009ce4d3eea8a0c",
+    "lean/SEAEtaNewtonSum.lean": "7d321b2feeb5bc9ea0daf366fa7ba337c1fa59c29f358b3fc1b65fd1724c4bec",
+    "lean/SEAEtaNewtonWrite.lean": "12676ed8ffc348b4000b50d17630ddb1d4ee08467426958def3fcb2a059aa4ee",
+    "lean/SEAEtaNormalizeWork.lean": "c9578881b9e0c25329d40a501218ed8a63fc28da881081d877958d805406851d",
+    "lean/SEAEtaResidualScan.lean": "36f6caa990eeba55e1e9b798e828cc955665d9b47c4b8f77e46c0cf4ac4410ab",
+    "lean/SEAEtaSubstituteWork.lean": "2fd3ac5923384163f581ec0e752e115cd9a1aa9616ecc5740030fe363286e2c8",
+    "lean/SEAEtaTrimWork.lean": "10b7cfc4daaa442e5e60feaafa3644ce5b88f01272c10807a3698e3e9fc02268",
+    "lean/SEAKernelDerivativeWork.lean": "751ffa5434294979ead623e102936f1248f233321172501d0829e55e33654a35",
+    "lean/SEAKernelGcdScreens.lean": "068926d37274a7ffa3791f6ec408973b9983d1530a9dfa6fa8147d7b9cbf42e4",
+    "lean/SEAKernelSeriesPrograms.lean": "510024d2a6a81add8775d3603618f64817e709e8e4069d1a5cb8676ab2cf856f",
+    "lean/SEAKernelZeroScan.lean": "147f80074557d96f4bf6ac23a8234efa4f7cf6aa133b951566a68e026ed6b261",
+    "lean/SEAMembershipPolynomialWork.lean": "ce19af326eab764ba9bfc0ccdbedd83bc3b276ebe8e92cd1a740659288316eb6",
+    "lean/SEAModularRootEntryWork.lean": "9a9d385a33205bff954066f6f358d63e1e79565df57dddcf606921b8b973b3ae",
+    "lean/SEAModularRootPowerWork.lean": "9490fcb08eb54bafa5dddc8990ce2a553f2eb63d31b3f9a437a5f1c5e8b62dfa",
+    "lean/SEARawIntegerPowerWork.lean": "4f644cec051b2db1ffd2a311ccf89d5471182cbce8ac1b2729a479a6496c5c65",
+    "lean/SEARegularScalarInstance.lean": "edb61b48b4e15c2dfae12bad037a39fdd8b5c1c837bb7af7540a2972bea309ef",
+    "lean/SEARestrictionProductWork.lean": "0069b64ef4a0fee8cf195d7c10049da25edea85f88b3490fffb4491e16074329",
+    "lean/SEASeriesExactDivision.lean": "612e82ef6af13cf10cf20d743456f43c6265da80c9fa182ad1f17ac4654aebd1",
+    "lean/SEASeriesMultiplyWork.lean": "f7bca03e29b013f9308b4cf1cab7dc4c88c47bf8fa718567ade250c3eb7fe581",
+    "lean/SEATangentWork.lean": "b4c5d537d9fc93243d46aebc98166a103e6773bca76d151dcb602dd1b37bcb00",
+    "lean/SEATonelliHalvingWork.lean": "2fccbfc445b22788b0582fd5a69546939debb8ab16c76c0303d73c1a38126d17",
+    "lean/SEATonelliUpdateWork.lean": "3a4404fe121e5fb8d55c599b769fa15cea350e469e9ae2109396e7506527397b",
+    "lean/SEAUnreducedTripleWork.lean": "50bccfc2aafec26dcefba1d265cad93ba6f257416e8f3c7673039536c75aea7e",
+    "lean/SEAVeluHeadWork.lean": "b94ee8461e01154c453258fae56711b190d7c88fc7f36b0f620d30a6f96b2037"
+  },
+  "generatorSha256": {
+    "generate_arithmetic_control_c.py": "c9db5aa7d7d9d29d6c1c75bb03b6dab90f8010650e52e4c4d429da10fd87bd98",
+    "generate_arithmetic_control_b.py": "855c452bbc96535e43cc767aefc772e4a0fe38ed49417e4a7ef8b95938b88387"
+  },
+  "interpretation": "Generated source manifest, not proof acceptance. Every exact theorem must compile and pass the literal-name standard-axiom audit. All constants/degrees are input-independent literals. Field p is measured by its bit length, while levels, dimensions and the full numeric exponent retain value bounds; the later original-input size profile must discharge these premises."
+}

@@ -1,0 +1,396 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:35:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:37:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:39:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:45:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:49:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:57:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound11` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:66:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:68:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:70:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:74:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:78:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:91:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:93:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:95:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:99:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:109:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound9` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:118:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:120:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:122:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:126:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:134:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:138:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:147:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:149:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:153:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:157:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:161:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:165:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound9` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:180:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:182:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:184:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:186:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:190:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:200:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:209:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:211:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:213:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:215:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:221:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:235:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound13` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:239:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound15` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:252:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:254:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:256:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:258:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:268:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:272:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:282:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound15` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:291:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:293:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:295:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:299:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:312:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:314:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:318:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:322:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:324:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:336:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound12` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:342:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound15` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:363:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:365:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:369:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:373:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:375:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:377:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:383:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:393:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound15` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:402:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:404:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:408:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:414:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:423:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:425:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:427:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:433:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:437:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:439:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:441:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound9` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:443:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:455:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound16` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:470:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:472:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:474:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:478:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:482:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:495:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:497:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:499:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:503:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:511:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:520:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:522:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:526:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:532:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:541:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:543:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:545:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:547:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:549:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:561:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:570:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:572:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:574:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:576:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:593:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:595:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:597:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:603:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:614:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:616:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:620:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:628:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:637:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:639:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:641:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:645:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound4` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:649:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:662:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:664:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:666:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:674:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:685:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:687:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:689:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:691:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:697:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound6` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:705:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:714:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:716:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:720:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound3` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:724:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\CurveArithmeticGeneratorControls.lean:730:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

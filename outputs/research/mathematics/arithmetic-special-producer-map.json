@@ -1,0 +1,79 @@
+{
+  "candidateDispositions": {
+    "Cryptopals.SEAHeightProgram.Arithmetic.price": {
+      "kind": "concrete projection",
+      "theorems": [
+        "Cryptopals.CurveArithmeticProgramDependency.classic_height_projection",
+        "Cryptopals.CurveArithmeticProgramDependency.classic_price_projection",
+        "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent",
+        "Cryptopals.CurveArithmeticProgramDependency.height_budget_congr"
+      ]
+    },
+    "Cryptopals.SEAProgramWork.price": {
+      "kind": "concrete instruction dispatch/composition",
+      "theorems": [
+        "Cryptopals.CurveArithmeticProgramDependency.scalar_instruction_price",
+        "Cryptopals.CurveArithmeticProgramDependency.regular_scalar_instruction_price",
+        "Cryptopals.CurveArithmeticProgramDependency.regular_jet_instruction_price",
+        "Cryptopals.CurveArithmeticProgramDependency.quotient_instruction_price",
+        "Cryptopals.CurveArithmeticProgramDependency.program_budget_eq_sum",
+        "Cryptopals.CurveArithmeticProgramDependency.program_polynomial_bound"
+      ]
+    },
+    "Cryptopals.SEASeriesReductionWork.budget": {
+      "kind": "context primitive",
+      "theorems": [
+        "Cryptopals.CurveArithmeticContextModel.series_reduction_budget",
+        "Cryptopals.CurveArithmeticContextModel.series_reduction_cost"
+      ]
+    },
+    "Cryptopals.SchoofSchoolbookWork.charge": {
+      "kind": "bounded source alias",
+      "theorems": [
+        "Cryptopals.CurveArithmeticContextModel.schoolbook_charge_bound"
+      ]
+    },
+    "Cryptopals.SchoofBinaryPowerWork.Report.cost": {
+      "kind": "getter below irrelevant execution field",
+      "theorems": [
+        "Cryptopals.CurveArithmeticProgramDependency.height_execute_irrelevant",
+        "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent"
+      ],
+      "reachableAfterCheckedFieldCut": false,
+      "actualExecutionBoundary": "Static-price dependency only. The existing R9 execution-to-budget laws and CurveArithmeticPowerPrimitives.scalar_actual_cost still price actual executed binary powers; no arbitrary report or multiplier fee is assumed small."
+    },
+    "Cryptopals.SchoofBinaryPowerWork.Step.cost": {
+      "kind": "getter below irrelevant execution field",
+      "theorems": [
+        "Cryptopals.CurveArithmeticProgramDependency.height_execute_irrelevant",
+        "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent"
+      ],
+      "reachableAfterCheckedFieldCut": false,
+      "actualExecutionBoundary": "Static-price dependency only. The existing R9 execution-to-budget laws and CurveArithmeticPowerPrimitives.scalar_actual_cost still price actual executed binary powers; no arbitrary report or multiplier fee is assumed small."
+    }
+  },
+  "concreteDictionaryProviders": [
+    "Cryptopals.CurveQuotientTargetInputPrices.prices",
+    "Cryptopals.SEAClassicRawWork.arithmetic",
+    "Cryptopals.SEARegularJetInstance.prices",
+    "Cryptopals.SEARegularScalarInstance.prices",
+    "Cryptopals.SEAScalarTargetWork.prices"
+  ],
+  "ignoredRecordFieldEdge": [
+    "Cryptopals.SEAClassicRawWork.arithmetic",
+    "Cryptopals.SEAClassicRawWork.execute"
+  ],
+  "sourceFieldDependencyTheorem": "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent",
+  "overapproximateReachableDefinitionsAfterCut": 894,
+  "sourceInventorySha256": "6dc79834b5f8615d52214aba7d158d9a4df9c6b5ecb6caf691fcaef25a76642e",
+  "relatedProducerTheorems": [
+    "Cryptopals.CurveArithmeticContextModel.context_validation_budget",
+    "Cryptopals.CurveArithmeticContextModel.context_validation_cost",
+    "Cryptopals.CurveArithmeticContextModel.raw_power_budget",
+    "Cryptopals.CurveArithmeticContextModel.raw_power_cost",
+    "Cryptopals.CurveArithmeticContextModel.raw_power_height",
+    "Cryptopals.CurveArithmeticContextModel.doubled_bit_width",
+    "Cryptopals.CurveArithmeticContextModel.nested_count_bit_width"
+  ],
+  "scope": "All six special frontier candidates have checked primitive/projection/dispatch dispositions. Graph traversal corroborates the kernel-checked static-budget field-invariance theorem; traversal alone is not semantic proof. This does not establish every original-input producer or whole-price asymptotic: R10.1 E-F and R10.2-R10.3 remain open."
+}

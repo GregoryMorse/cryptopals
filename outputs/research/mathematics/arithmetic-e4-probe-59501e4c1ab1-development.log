@@ -1,0 +1,73 @@
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 94, num: 5):
+    [reduction] Lean.Elab.TermElabM ↦ 94
+    [reduction] Lean.MetaM ↦ 76
+    [reduction] Lean.Elab.Tactic.TacticM ↦ 71
+    [reduction] Lean.CoreM ↦ 36
+    [reduction] semiOutParam ↦ 26
+  [def_eq] heuristic for solving `f a =?= f b` (max: 24, num: 1):
+    [def_eq] StateRefT' ↦ 24
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+simp only [Cryptopals.SEAEtaE4Work.unit, Cryptopal
+have bound0
+have bound1
+have bound2
+have bound3
+have bound4
+have bound5
+have bound6
+have bound7
+have bound8
+have bound9
+have bound10
+have bound11
+have bound12
+have bound13
+have bound14
+have bound15
+have bound16
+have bound17
+have bound18
+have bound19
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 360892, num: 14):
+    [reduction] Nat.rec ↦ 360892
+    [reduction] HAdd.hAdd ↦ 199053
+    [reduction] Add.add ↦ 199052
+    [reduction] Nat.beq ↦ 64495
+    [reduction] Bool.rec ↦ 60684
+    [reduction] HMul.hMul ↦ 34508
+    [reduction] Mul.mul ↦ 34508
+    [reduction] Nat.binaryRec ↦ 24569
+    [reduction] Nat.size ↦ 24569
+    [reduction] Nat.ble ↦ 11520
+    [reduction] Nat.log2 ↦ 7681
+    [reduction] OfNat.ofNat ↦ 573
+    [reduction] LE.le ↦ 298
+    [reduction] Bounded ↦ 287
+  [reduction] unfolded reducible declarations (max: 593651, num: 4):
+    [reduction] Nat.casesOn ↦ 593651
+    [reduction] Bool.casesOn ↦ 188117
+    [reduction] Nat.decEq ↦ 147411
+    [reduction] outParam ↦ 961
+  [type_class] used instances (max: 548, num: 6):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 548
+    [type_class] OrderDual.instPow_1 ↦ 101
+    [type_class] instHPow ↦ 90
+    [type_class] Vector.instHMul ↦ 85
+    [type_class] Aesop.instHAddSlotIndexNat ↦ 75
+    [type_class] instCoeT ↦ 32
+  [def_eq] heuristic for solving `f a =?= f b` (max: 1779, num: 9):
+    [def_eq] HAdd.hAdd ↦ 1779
+    [def_eq] Add.add ↦ 1776
+    [def_eq] Nat.add ↦ 1776
+    [def_eq] Bounded ↦ 169
+    [def_eq] OfNat.ofNat ↦ 108
+    [def_eq] LE.le ↦ 88
+    [def_eq] HMul.hMul ↦ 79
+    [def_eq] Mul.mul ↦ 72
+    [def_eq] Nat.mul ↦ 72
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:13:55: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.

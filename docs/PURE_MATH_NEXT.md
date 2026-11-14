@@ -27,10 +27,21 @@ Batch A is source-closed as a [partial primitive component](CURVE_ARITHMETIC_PRI
 2048 MiB in 108.658 seconds. Source endpoints: 72 at 2048 MiB, 16 at
 3072 MiB after retained exact-source failures. The definition-only inventory
 also compiles; it is a planning aid, not a primitive-coverage certificate.
-No compiler is live. **Next: batch B**, the 64 classical/entry/controller
-candidates in the [exact frontier](../outputs/research/mathematics/arithmetic-primitive-frontier.json).
-Then C (73 candidates), D (six special candidates plus producer laws), E
-(size profile/coverage) and F (full model acceptance). R10.1 remains open.
+The [control/producer component](CURVE_ARITHMETIC_CONTROLS_WORK.md) now passes
+**161 further exact names in eight modules**: all 64 B and 73 C candidates,
+plus 24 context/raw-power/width/program-dependency contracts and all six
+special-candidate dispositions. Source caps: 36 endpoints at 2048 MiB,
+125 at 3072 MiB; fresh query 23.639 seconds at 3072 MiB with lower-cap
+failures retained. The [exact producer map](../outputs/research/mathematics/arithmetic-special-producer-map.json)
+explains why the two report/step getters are below an unused execution
+field in the static-price inventory. No arbitrary callback fee is assumed.
+
+No compiler is live. **Next: E**, original-input size profile and complete
+primitive coverage, then F full model acceptance. R10.1 remains open.
+The initial 143-name lexical frontier is fully disposed on its explicit
+premises; it is not proof of coverage of every primitive in all four prices.
+The two checked components have 249 names in 16 distinct modules; this is
+an inventory sum, not a new combined source build or full R10.1 exit.
 
 1. Start at CurveOriginalFinitePrices, CurveOriginalSignedInputs and
    CurveCanonicalSeaPrices. Enumerate the integer/polynomial/retained-work
@@ -69,6 +80,7 @@ and explicit forecast/count changes. C2 is inactive.
 ```text
 python -X utf8 outputs/research/mathematics/checkpoint_counter_parameters.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_primitives.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_controls.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

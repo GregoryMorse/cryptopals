@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\CurveArithmeticProgramDependency.lean:63:2: error: Type mismatch
+  height_budget_congr ops ops rfl rfl code next widths
+has type
+  SEAHeightProgram.budget ops code next widths = SEAHeightProgram.budget ops code next widths
+but is expected to have type
+  SEAHeightProgram.budget { execute := execute, height := ops.height, price := ops.price } code next widths =
+    SEAHeightProgram.budget ops code next widths
+D:\Source\Repos\cryptopals\lean\CurveArithmeticProgramDependency.lean:77:2: error: Type mismatch
+  height_budget_congr ?m.8 ?m.8 rfl rfl code next widths
+has type
+  SEAHeightProgram.budget ?m.8 code next widths = SEAHeightProgram.budget ?m.8 code next widths
+but is expected to have type
+  SEAHeightProgram.budget (SEAClassicRawWork.arithmetic firstHost p bits rows columns firstInput) code next widths =
+    SEAHeightProgram.budget (SEAClassicRawWork.arithmetic secondHost p bits rows columns secondInput) code next widths

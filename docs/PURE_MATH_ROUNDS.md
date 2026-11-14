@@ -309,9 +309,13 @@ disposition even if the final semantic primitive frontier is smaller.
 
 **Current checked component:** [batch A](CURVE_ARITHMETIC_PRIMITIVES_WORK.md)
 passes all 88 literal names/eight source modules and a fresh standard-axiom
-query at 2048 MiB. This closes batch A only. Next B's exact 64 candidate
-names are retained with C's 73 and D's six in the
-[frontier manifest](../outputs/research/mathematics/arithmetic-primitive-frontier.json).
+query at 2048 MiB. The [control/producer component](CURVE_ARITHMETIC_CONTROLS_WORK.md)
+passes 161 further literal names/eight modules, covering all 64 B and 73 C
+targets, 24 related producer/dependency contracts and all six special
+candidate dispositions. Both component receipts remain partial R10.1
+evidence. Next E must derive the original-input size profile and complete
+semantic primitive mapping; F must then accept the whole model. A disposal
+of the initial lexical frontier alone cannot close either gate.
 
 ### R10.2 — classical Schoof complexity
 

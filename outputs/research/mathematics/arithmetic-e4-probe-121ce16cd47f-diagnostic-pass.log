@@ -1,0 +1,176 @@
+[diag] Diagnostics
+  [reduction] unfolded reducible declarations (max: 94, num: 5):
+    [reduction] Lean.Elab.TermElabM ↦ 94
+    [reduction] Lean.MetaM ↦ 76
+    [reduction] Lean.Elab.Tactic.TacticM ↦ 71
+    [reduction] Lean.CoreM ↦ 36
+    [reduction] semiOutParam ↦ 26
+  [def_eq] heuristic for solving `f a =?= f b` (max: 24, num: 1):
+    [def_eq] StateRefT' ↦ 24
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+simp only [Cryptopals.SEAEtaE4Work.unit, Cryptopal
+have bound0
+have bound1
+have bound2
+have bound3
+have bound4
+have bound5
+have bound6
+have bound7
+have bound8
+have bound9
+have bound10
+have bound11
+have bound12
+have bound13
+have bound14
+have bound15
+have bound16
+have bound17
+have bound18
+have bound19
+have bound20
+exact bound20
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 316955, num: 14):
+    [reduction] Nat.rec ↦ 316955
+    [reduction] HAdd.hAdd ↦ 173978
+    [reduction] Add.add ↦ 173977
+    [reduction] Nat.beq ↦ 56424
+    [reduction] Bool.rec ↦ 52972
+    [reduction] HMul.hMul ↦ 30776
+    [reduction] Mul.mul ↦ 30776
+    [reduction] Nat.binaryRec ↦ 21253
+    [reduction] Nat.size ↦ 21253
+    [reduction] Nat.ble ↦ 10440
+    [reduction] Nat.log2 ↦ 6961
+    [reduction] LE.le ↦ 223
+    [reduction] Bounded ↦ 195
+    [reduction] OfNat.ofNat ↦ 58
+  [reduction] unfolded reducible declarations (max: 518943, num: 4):
+    [reduction] Nat.casesOn ↦ 518943
+    [reduction] Bool.casesOn ↦ 162890
+    [reduction] Nat.decEq ↦ 127521
+    [reduction] outParam ↦ 584
+  [type_class] used instances (max: 329, num: 7):
+    [type_class] Lean.Grind.CommRing.OfCommSemiring.instOfNatQ ↦ 329
+    [type_class] OrderDual.instPow_1 ↦ 57
+    [type_class] instHPow ↦ 53
+    [type_class] Vector.instHMul ↦ 50
+    [type_class] Aesop.instHAddSlotIndexNat ↦ 44
+    [type_class] instOfNatNat ↦ 22
+    [type_class] instCoeT ↦ 21
+  [def_eq] heuristic for solving `f a =?= f b` (max: 1539, num: 9):
+    [def_eq] HAdd.hAdd ↦ 1539
+    [def_eq] Add.add ↦ 1536
+    [def_eq] Nat.add ↦ 1536
+    [def_eq] OfNat.ofNat ↦ 192
+    [def_eq] Bounded ↦ 106
+    [def_eq] HMul.hMul ↦ 75
+    [def_eq] Mul.mul ↦ 69
+    [def_eq] Nat.mul ↦ 69
+    [def_eq] LE.le ↦ 51
+  [kernel] unfolded declarations (max: 38, num: 6):
+    [kernel] OfNat.ofNat ↦ 38
+    [kernel] Add.add ↦ 37
+    [kernel] HAdd.hAdd ↦ 37
+    [kernel] HMul.hMul ↦ 30
+    [kernel] Mul.mul ↦ 30
+    [kernel] LE.le ↦ 24
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:14:2: warning: Unused tactic linter: `checkpoint "simp only [Cryptopals.SEAEtaE4Work.unit, Cryptopal"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:16:2: warning: Unused tactic linter: `checkpoint "have bound0"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:18:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:19:2: warning: Unused tactic linter: `checkpoint "have bound1"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:21:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:22:2: warning: Unused tactic linter: `checkpoint "have bound2"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:24:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:25:2: warning: Unused tactic linter: `checkpoint "have bound3"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:28:2: warning: Unused tactic linter: `checkpoint "have bound4"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:31:2: warning: Unused tactic linter: `checkpoint "have bound5"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:33:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound5` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:34:2: warning: Unused tactic linter: `checkpoint "have bound6"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:37:2: warning: Unused tactic linter: `checkpoint "have bound7"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:39:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound7` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:40:2: warning: Unused tactic linter: `checkpoint "have bound8"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:42:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound8` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:43:2: warning: Unused tactic linter: `checkpoint "have bound9"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:45:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound9` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:46:2: warning: Unused tactic linter: `checkpoint "have bound10"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:48:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound10` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:49:2: warning: Unused tactic linter: `checkpoint "have bound11"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:52:2: warning: Unused tactic linter: `checkpoint "have bound12"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:55:2: warning: Unused tactic linter: `checkpoint "have bound13"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:58:2: warning: Unused tactic linter: `checkpoint "have bound14"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:61:2: warning: Unused tactic linter: `checkpoint "have bound15"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:64:2: warning: Unused tactic linter: `checkpoint "have bound16"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:66:2: warning: Unused tactic linter: `norm_num only [Nat.max_def] at bound16` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:67:2: warning: Unused tactic linter: `checkpoint "have bound17"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:70:2: warning: Unused tactic linter: `checkpoint "have bound18"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:73:2: warning: Unused tactic linter: `checkpoint "have bound19"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:76:2: warning: Unused tactic linter: `checkpoint "have bound20"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Source\Repos\cryptopals\lean\ArithmeticE4Probe.lean:79:2: warning: Unused tactic linter: `checkpoint "exact bound20"` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
