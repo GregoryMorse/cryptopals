@@ -1,0 +1,135 @@
+{
+  "recordedAtUtc": "2026-11-14T08:35:18.148910+00:00",
+  "round": "R9.2b",
+  "scope": "Original-input per-auxiliary producers and actual budget consumers; global state/lifetimes remain R9.3.",
+  "inputs": [
+    "p",
+    "raw signed a,b",
+    "host policy",
+    "public verification/route settings",
+    "public auxiliary level cap L",
+    "declared original curve-height bound for the classical typed interface"
+  ],
+  "derived": [
+    {
+      "parameter": "selected auxiliaries",
+      "producer": "CurveAuxiliarySharpGenerated.sea_bound",
+      "formula": "ell <= B=16384+16*p.size",
+      "domain": "Retains the actual selector representability premise; classical selected searches are bounded by the corresponding sharp classical theorems."
+    },
+    {
+      "parameter": "relation coefficients/rows/columns",
+      "producer": "CurveSpecializationInputPrices.relation_bits / relation_width",
+      "formula": "outputCap(p.size,L,verification), L+2 rows, L+1 columns"
+    },
+    {
+      "parameter": "raw Elkies operand height",
+      "producer": "SEAElkiesKernelPriceInputs.height_exact",
+      "formula": "max(p.size,max(abs(a).size,abs(b).size))+1"
+    },
+    {
+      "parameter": "original independent classical height",
+      "producer": "SEAObservationCurveEntry.height_bounds",
+      "formula": "max(p.size,max(abs(a).size,abs(b).size))+4"
+    },
+    {
+      "parameter": "Elkies prepared widths and retry/query counts",
+      "producer": "CurveElkiesRetryInputPrices.initialized_bound",
+      "formula": "max(4,L+1), at most 14*L queries per scan and (4*L-1) complete parent slots"
+    },
+    {
+      "parameter": "generic eta scale",
+      "producer": "CurveGeneratorLayoutBounds.scale_bound / CurveQuotientTargetInputPrices.layout_bound",
+      "formula": "s<=12; fixed source-layout sum s=0,...,12 retains the true exponent 12/s; no scale-monotonicity premise"
+    },
+    {
+      "parameter": "Atkin equal-degree cache",
+      "producer": "CurveAtkinDegreeInputPrices.budget_bound",
+      "formula": "cap <= (L+1).size, once-only growth <= cap-1; all orders and proper-order/divisor work paid"
+    },
+    {
+      "parameter": "Atkin candidate order/determinant",
+      "producer": "CurveAtkinCandidateInputPrices.budget_mono",
+      "formula": "order <= L+1; determinant is unchanged original p"
+    },
+    {
+      "parameter": "classical division/context widths",
+      "producer": "SchoofFreshPrimeContext.width / CurveClassicalRetryInputPrices.residue_bound",
+      "formula": "ell^2+1 <= L^2+1; existing proved division-polynomial degree and canonical coefficient suppliers"
+    },
+    {
+      "parameter": "classical trace queries",
+      "producer": "CurveClassicalTraceInputPrices.queries_bound",
+      "formula": "at most 8*H+6+10*L from original field-bit envelope H"
+    },
+    {
+      "parameter": "classical first and subsequent retry parents",
+      "producer": "CurveClassicalRetryInputPrices.first_bound / uniform_bound",
+      "formula": "First includes once-only torsion checks; later source tree multiplier is bounded by 4*L^2; both constructors, proper factors, both signs and retained work are included"
+    },
+    {
+      "parameter": "exact certification candidates",
+      "producer": "CurveObservationInputPrices.certification_mono",
+      "formula": "The actual step uses inputBits <= L.size and count <= L; the generic exact-certifier also retains explicit public caps."
+    }
+  ],
+  "publicConsumers": [
+    {
+      "theorem": "Cryptopals.CurveElkiesParentInputPrices.selected_parent_bound",
+      "budget": "actual SEAElkiesParentLoopWork.budget",
+      "publicPrice": "parentPrice(host,p,a,b,B,verification)"
+    },
+    {
+      "theorem": "Cryptopals.CurveAtkinParentInputPrices.selected_fast_bound",
+      "budget": "actual SEAObservationStepContext.fastBudget",
+      "publicPrice": "fastPrice(host,p,a,b,B,verification)"
+    },
+    {
+      "theorem": "Cryptopals.CurveClassicalRetryInputPrices.original_fresh_complete_cost",
+      "budget": "actual fresh independent residue work plus retained retry state",
+      "publicPrice": "residuePrice(SEAObservationCurveEntry.height(p,a,b),L)"
+    },
+    {
+      "theorem": "Cryptopals.CurveObservationInputPrices.counter_bound",
+      "budget": "actual SchoofCounterResidueWork.budget, both two/odd cases",
+      "publicPrice": "counterPrice(H,L), with H an original declared coefficient/field-height envelope"
+    },
+    {
+      "theorem": "Cryptopals.CurveObservationInputPrices.selected_step_bound",
+      "budget": "actual complete SEAObservationStepWork.budget",
+      "publicPrice": "stepPrice(host,p,a,b,B,verification)"
+    }
+  ],
+  "exportedToR93": [
+    {
+      "source": "lean/SEAObservationCacheWork.lean",
+      "leaf": "Global lookup lengths, exact-residue cache contents/lifetime, and complete paid-call multiplicities from the actual controller schedule."
+    },
+    {
+      "source": "lean/SEACrtCombinationWork.lean",
+      "leaf": "Accumulating raw CRT integer heights, observation/candidate counts and constructed combinations under the actual public limits."
+    },
+    {
+      "source": "lean/SEAMatchingTableWork.lean",
+      "leaf": "Scalar bit bounds, point-key/table capacities and retained copies, after the actual matching precheck."
+    },
+    {
+      "source": "lean/CurveAuxiliaryResolvePrices.lean",
+      "leaf": "Wire existing selector/point/resolve count producers and complete per-call prices into the global original-input resolve envelope."
+    },
+    {
+      "source": "lean/CurveAuxiliaryScalarPrices.lean",
+      "leaf": "Scalar operands, signed lifts and raw intermediate integers across complete controller state transitions."
+    },
+    {
+      "source": "lean/CurveAuxiliaryCrtPrice.lean",
+      "leaf": "Join original auxiliary count/bit-width bounds to the global CRT sum; preserve once-only versus fresh local work."
+    }
+  ],
+  "boundaries": [
+    "Prime-field validity remains an explicit mathematical premise; delegated primality/recovery probability interpretation is not closed here.",
+    "Native/whole-controller representability and final finite-budget composition remain R9.3-R9.5; the generator allocation domain is not a proof of every allocation.",
+    "Every fixed source-template cap is distinct from a maximum over complete runtime executions. No observed array, successful root/kernel/match or free callback supplies a public price."
+  ],
+  "status": "checked: full 407-name R9.2b source/name/axiom gate passed"
+}

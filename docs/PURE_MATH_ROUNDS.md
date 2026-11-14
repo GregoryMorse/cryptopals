@@ -1,73 +1,47 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R9.2a exit and the checked R9.2b
-components through full signed scans and initialized retry prices. This is the
-authoritative execution plan for the **pure mathematics** workstream.
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
-[MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
-The complete 1–66 goal remains active and has separate delegated obligations.
+Updated 2026-11-14 after the full R9.2b exit. This is the authoritative
+execution plan for the **pure mathematics** workstream.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is the short dispatch;
+[MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains original gap IDs.
+The complete 1-66 goal remains active, including separate delegated work.
 
 ## Current position and fixed order
 
-**18 execution rounds remain, in three milestones: R9 → R10 → R11.**
-**R0–R8, R9.1 and R9.2a are source-closed**; next is **R9.2b**.
-The current [24-endpoint sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
-is committed as `2f45a797`. It proves the smaller actual-selector envelope
-`B=16384+16*p.size` and a sufficient generator allocation domain
-`p.size<=384`, `verification<=512`. It closes a component, not R9.2b.
-The complete [35-endpoint root-prefix component](CURVE_ROOT_INPUT_PRICES_WORK.md)
-is committed as `b8a7ac0f`, and the
-[70-endpoint kernel/ODE/Vélu component](CURVE_KERNEL_INPUT_PRICES_WORK.md)
-as `6fc34586`. Both have fresh full exact-name standard-axiom queries.
-Five further checked components add **125 endpoints in twelve modules**:
-[regular scalar/jet targets](CURVE_REGULAR_TARGET_PRICES_WORK.md) (38),
-[reduction/prepared contexts](CURVE_PREPARED_INPUT_PRICES_WORK.md) (20),
-[norm queries/Frobenius](CURVE_QUOTIENT_IMAGE_PRICES_WORK.md) (26),
-[complete split envelopes](CURVE_RETRY_SPLIT_PRICES_WORK.md) (9), and
-[full signed scan/initialized retry](CURVE_ELKIES_RETRY_INPUT_PRICES_WORK.md) (32).
-Each has its own fresh full exact-name standard-axiom query. The eight
-R9.2b components total 254 endpoints in 24 modules, separately queried;
-there is no fresh combined 254-name query or completed round. No compiler
-remains live. Next are outer gcd/Bézout/membership and trace-finish joins,
-remaining Atkin/exact/classical residue prices, then complete per-auxiliary
-composition in R9.2b below.
-The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) has
-236 distinct endpoints in 46 modules, a fresh full standard-axiom query,
-2,587 unchanged prerequisites and reconciled current native evidence.
-Both actual selection policies and original entries are joined with strict
-kernel/small-field fallback domains and complete arithmetic work. R8 does
-not yet close A6e.1: R9 must substitute all original-input parameters in
-both complete budgets. Whole SEA/1–66 acceptance remains open.
-The earlier plan's 22 remaining coarse packets were expanded into
-30 bounded rounds; R7.4a–c, R7.5, R8.1–R8.5, R9.1 and R9.2a are now checked. Total controller pricing, prime-product/stopping
-composition, raw-height substitution and the entire paper audit each
-receive explicit subdivisions. This is a scope breakdown, not new claims
-that previously closed mathematics is missing. Complete R7 and R8 are closed on their stated mathematical domains; R9–R11 and delegated parent obligations remain open.
+**17 execution rounds remain, in three milestones: R9 -> R10 -> R11.**
+**R0-R8, R9.1, R9.2a and R9.2b are source-closed. Next: R9.3.**
+The [full R9.2b receipt](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md) covers **407
+endpoints in 38 modules**, a fresh full exact-name standard-axiom query,
+2,641 unchanged prerequisite source pins and a checked parameter-producer
+map. Both full fast parents, fresh classical residues, exact certification
+and complete per-auxiliary step/counter interfaces are priced. No compiler
+is live. Published combined baseline stays 8,691; this round query does
+not replace R11's fresh combined source build.
 
-Use the existing IDs, rather than restarting a second numbering scheme.
-R7–R11 name milestones; IDs such as R7.4a name execution rounds. The [planning history](PURE_MATH_ROUNDS_HISTORY.md) retains closed cards
-and their coarse packet IDs for ledger compatibility.
-Finish consecutive rounds without waiting for another user instruction.
-A helper file, compiler invocation or short conversation turn is not a
-round exit. A turn may close several consecutive rounds; a difficult round
-may span turns, with committed checked progress and its exit still open.
+The R9 cohort is 633 distinct endpoints in 62 modules across the three
+non-overlapping R9.1/R9.2a/R9.2b audit sets (90+136+407), with no fresh
+combined 633-name query. Reuse the [R9.1 auxiliary](CURVE_AUXILIARY_SUBSTITUTION_WORK.md),
+[R9.2a generator](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) and full R9.2b
+receipts. Reopen closed mathematics only for an exact counterexample,
+missing required premise or changed source.
 
-| Order | Milestone and final deliverable | Source gate | Current uncertainty |
+Use existing IDs and the [planning history](PURE_MATH_ROUNDS_HISTORY.md).
+Finish consecutive rounds without waiting for another instruction. A
+helper, compiler invocation or short turn is not a round exit; difficult
+rounds retain their unfinished gate across context boundaries.
+
+| Order | Milestone and final deliverable | Source gate | Remaining uncertainty |
 | --- | --- | --- | --- |
-| 1 | R9: every original-input size substitution and one explicit finite budget | Complete A6e.1 | Raw coefficient heights and retained-state accounting |
-| 2 | R10: supported complexity theorems and every scoped paper/erratum reconciled | A6e.2 and paper coverage | Which faster bounds the actual arithmetic supports; any precisely evidenced paper omission |
-| 3 | R11: fresh combined mathematical source/name/axiom/hash audit and consistent handoff | Mathematical publication | Build duration and registration consistency |
+| 1 | R9: global state/lifetime substitution and both complete original-input finite budgets | Complete A6e.1 | Cache/CRT/table/raw-integer joins and final native domain |
+| 2 | R10: supported complexity, every scoped paper, probability composition and errata | A6e.2 and all 43 paper scopes | Actual supported exponents and precisely evidenced required omissions |
+| 3 | R11: fresh combined source/name/axiom/hash audit and handoff | Mathematical publication | Final inventory, registration and build duration |
 
-The fixed base inventory was 30 acceptance exits, with 18 currently open,
-not a promise that every
-uninspected paper subset is already proved. R10.4a–e must expose and repair
-any missing required pure mathematics. Additions require an exact missing
-statement and a count revision, never an unreported scope expansion.
-The old 14–27 hour allowance is retired. The current provisional planning
-allowance is **14.75–32 focused hours**, with a per-round breakdown below.
-The [planning history](PURE_MATH_ROUNDS_HISTORY.md) preserves earlier compiler
-timings and forecasts; future allowances remain judgment-based.
-Record development, failed checks and final build waits separately.
+The fixed base inventory was 30 acceptance exits; 17 are open. A required
+new omission needs an exact missing statement, dependency, affected gate
+and explicit count/forecast revision. C2 remains inactive. The provisional
+remaining allowance is **12.75-28 focused hours plus build waits** after
+retiring R9.2b's completed 2-4-hour allowance. Other allowances are unchanged;
+this is not a reset or measured historical work. Reforecast at R9.5.
 Theorem counts and unequal round counts are not percentages complete.
 
 ## Exact remaining execution rounds
@@ -93,7 +67,7 @@ an exact counterexample, missing required premise or paper result is found.
 
 | Remaining obligation | Rounds that must discharge it | Closure evidence |
 | --- | --- | --- |
-| Remaining original-input degree, precision, raw height, cache, CRT, table and storage leaves; R9.1 auxiliary and R9.2a generator prices are checked | R9.2b–R9.5 | Complete parameter-producer graph and both full budgets in original inputs. This closes A6e.1. |
+| Remaining original-input degree, precision, raw height, cache, CRT, table and storage leaves; R9.1 auxiliary, R9.2a generator and R9.2b per-auxiliary prices are checked | R9.3–R9.5 | Complete parameter-producer graph and both full budgets in original inputs. This closes A6e.1. |
 | Implemented arithmetic model and both supported asymptotic bounds | R10.1–R10.3 | Exact size variables, cost conversions and complete classical/controller theorems. |
 | Every required research-paper subset, mathematical probability amplification and paper/challenge errata | R10.4a–R10.5 | Exactly 43 paper IDs, result mappings, explicit laws/events and repaired required omissions. Together with asymptotics this closes A6e.2. |
 | Fresh combined source/name/axiom/hash verification and consistent publication | R11.1–R11.5 | Deduplicated registration, fresh combined build, release receipt and exact delegated handoff. |
@@ -107,17 +81,15 @@ premises remain visible; this boundary cannot close an open mixed challenge.
 **R8 and R9.1 are closed** in their [auxiliary/entry](CURVE_AUXILIARY_PARAMETERS_WORK.md)
 and [complete-price substitution](CURVE_AUXILIARY_SUBSTITUTION_WORK.md) receipts.
 R9.2a also closes [generated relation/raw-height/full-price substitution](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md).
-Within R9.2b the root, kernel/target, reducer, norm/image, split and complete
-initialized-retry components are checked. Next are outer gcd/Bézout/
-membership/trace joins, remaining Atkin/exact/classical residue and complete
-per-auxiliary prices. All remaining cards have dependencies, deliverables, ordered steps
-and validation. “Next” means continue immediately after that gate.
+R9.2b is now [source-closed](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md), including
+both actual fast parents, fresh classical residues, exact certification
+and complete per-auxiliary consumers. Next is R9.3 global state/lifetime
+composition. Follow the ordered cards and continue after each gate.
 
 ### Ordered acceptance register
 
 | Round | Inputs to reuse; bounded work | Required public exit / hostile boundary |
 | --- | --- | --- |
-| R9.2b | Closed Elkies/Atkin/quotient and classical torsion/retry receipts; R9.2a generated relation bounds. | Original-input kernel/ODE/quotient/Frobenius/sign-test/retry operand bounds, including rejected roots, kernels and fallback. Activate C2 only for a named missing recurrence or inequality. |
 | R9.3 | R9.1–2 and retained-state potentials from all component receipts. | Global cache/extension, CRT, signed-lift, scalar, combination/table and intermediate-integer bounds. Raw signed `a,b` heights and abandoned work included; reused caches paid once. |
 | R9.4 | R7.4c, R8 complete selector and all R9 substitutions. | Explicit finite budgets for both algorithms in `p,a,b` and public settings. Eliminate output/transcript/observed-size premises and free callbacks; state the arithmetic and representability domain. |
 | R9.5 | Audit the complete substitution graph and general/canonical-input specializations. | Close A6e.1, parameter map/receipt and commit. Isolated size lemmas do not close this exit until wired into the actual complete budgets. |
@@ -146,7 +118,7 @@ new distribution theorem is not silently included in a mechanical round.
 
 ## Forecast, execution intensity and change control
 
-These are **18 acceptance rounds, not 18 short agent turns**. Each must
+These are **17 acceptance rounds, not 17 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
@@ -161,7 +133,6 @@ large literal-fixture certificate is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R9.2b | 2–4 | Kernel/quotient/torsion/retry height composition |
 | R9.3 | 1–3 | Cache lifetime, raw moduli and retained work |
 | R9.4 | 1–2 | Both complete original-input finite budgets |
 | R9.5 | 0.5–1 | Entire substitution graph, rather than isolated lemmas |
@@ -179,61 +150,38 @@ large literal-fixture certificate is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **14.75–32 plus build waits** | R9.2a reforecast; review at R9.2b/R9.5 |
+| **Total** | **12.75–28 plus build waits** | R9.2b exit; review at R9.5 |
 
-R9.2a is checked. R9.2b's sharper-auxiliary/native-allocation component is
-also checked without activating C2. Its 2–4-hour allowance now covers the
-remaining contracts in the table below; it is still provisional. The
-estimate is not a reset or a measurement of time already spent. Reforecast
-from the actual remaining formulas at R9.2b and again at R9.5.
-R8.3a has discharged the quantitative inequality. The next risks are
-R9.2b raw kernel/residue heights, carrying the checked allocation domain
-through the remaining prices, and complete-price substitution. Paper rounds
-are bounded coverage checks and short compositions of existing mathematics
-unless an exact omission is demonstrated. Record any such omission before
-revising the round count or forecast; do not silently turn an audit into
-a new research project. This keeps the work measurable without promising
-that an uninspected claim is already proved.
+### Latest completed exit and remaining forecast
 
-### R9.2a reforecast and exact next work
+R9.2b closes 407 endpoints in 38 modules with a fresh full exact-name
+standard-axiom query and 2,641 unchanged prerequisite source pins. The
+last four components add 153 endpoints in fourteen modules. All source
+checks have zero diagnostics: 129 endpoints at 2048 MiB and 278 at
+3072 MiB, with retained exact-source 2048 MiB failures. The fresh query
+passed at 3072 MiB in 25.644 seconds after a 288.286-second 2048 MiB
+memory failure. Reused final source passes total 1,293.727 compiler
+seconds; these are build times, not measured active development.
 
-R9.2a closes 136 endpoints in fifteen modules, with both complete eta-core
-prices, original generator entry and actual generated-auxiliary joins.
-Retained final source checks total 829.605 compiler seconds; the fresh
-full 136-name query used 50.085 seconds at 3072 MiB after its retained
-exact-source 2048 MiB memory failure. These are compiler waits, not an
-invented measurement of historical active development. Source caps are
-126 endpoints at 2048 MiB and ten at 3072 MiB.
+Retire only the completed R9.2b allowance of 2-4 focused hours. **17 rounds /
+12.75-28 provisional focused hours plus build waits** remain: three R9,
+nine R10 and five R11. Other allowances retain their prior meaning and
+are not reset. Reforecast again at R9.5 from the complete formulas.
 
-Retire R9.2a's 2-4 focused-hour allowance. **18 rounds / 14.75-32 focused
-hours plus build waits** remain: four R9, nine R10 and five R11. The other
-allowances remain provisional. The sharper inequality requested at the
-R9.2a exit is now checked. R9.2b's remaining 2-4-hour allowance must be
-reviewed against the actual kernel/residue/retry composition rather than
-treating that completed inequality as future work.
+Start R9.3 at `CurveAuxiliarySeaPrice.leafSum` and
+`CurveAuxiliaryClassicalPrice.residueSum`. Consume the checked
+`CurveObservationInputPrices.stepPrice` and `counterPrice`, and
+`CurveClassicalRetryInputPrices.residuePrice`, using the actual R7 schedule
+and existing selected-count/width producers. Keep the conditional
+exact-refinement fee, once-only cache growth and actual matching precheck.
+Do not rebuild closed local point/quotient/retry mathematics.
 
-The checked padded-cutoff theorem proves that the earlier global arithmetic
-allowance `L*(L+verification+2)` cannot fit a 32-bit allocation, for any
-nonnegative verification. The original generator has a separate meaningful
-native-domain theorem in its original level/verification. The new
-`CurveAuxiliarySharpGenerated.generator_native` supplies that domain at
-actual selected levels from `4*B*(B+verification+2)<=2147483647`; the
-sufficient 384/512 range is proved, not sampled. R9.2b-4 must still carry
-this domain through the complete controller and bound its other arrays.
-Do not claim that one generator-domain theorem certifies every allocation,
-or discard valid small-field/fallback cases. C2 remains inactive.
-
-Continue R9.2b at `SEAElkiesCheckedTail.budget`: substitute the remaining
-`SEAKernelGcdScreens`, `SEABezoutUniformWork` and `SEAFreshMembershipWork`
-prices, consume `CurveElkiesRetryInputPrices.initializedPrice`, then join
-the outer checked guards/envelope/trace finish and complete regular/Elkies
-parents. Reuse the checked proposal, root, kernel and separate Vélu prices;
-do not reprove their primitive or recursive scan bounds. Then finish
-`SEAAtkinParentProgram.budget`, fresh exact/classical residue inputs and
-the actual `SEAObservationStepWork.budget` composition. Retain raw signed
-`a,b`, the actual `s<=12` producer, all rejected work and exact fallback.
-R9.3 owns global cache/state lifetime; R9.4-5 wire every leaf into both
-final prices. The required outer wrappers remain a real open gate.
+The [round producer map](../outputs/research/mathematics/r92b-producer-map.json)
+exports six global cache/state/CRT/table/scalar/resolver families. R9.3
+must bound their actual lifetimes; R9.4-5 must consume every producer in
+both final prices and preserve the native representability domain. The
+selected-generator allocation theorem does not certify every allocation.
+C2 remains inactive. A6e.1/A6e.2 and the full goal remain open.
 
 ## Evidence already available: reuse it
 
@@ -307,61 +255,11 @@ and R9.2a in the [generator-input map](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md).
 Their completed work cards and older R7/R8 cards are retained in the
 [planning history](PURE_MATH_ROUNDS_HISTORY.md). The remaining cards follow.
 
-### R9.2b — kernel, quotient, torsion and fallback heights
-
-**Dependency:** R9.2a and closed Elkies/Atkin/classical component contracts.
-
-**Input anchors:** `lean/CurveAuxiliarySharpGenerated.lean`, `lean/CurveRootPrefixInputPrices.lean`, `lean/CurveKernelOriginalInputBounds.lean`, `lean/CurveVeluInputPrices.lean`, `lean/CurveRegularProposalInputPrices.lean`, `lean/CurveElkiesRetryInputPrices.lean`, `lean/SEAElkiesCheckedTail.lean`, `lean/SEAKernelGcdScreens.lean`, `lean/SEABezoutUniformWork.lean`, `lean/SEAFreshMembershipWork.lean`, `lean/SEAElkiesCheckedAttemptWork.lean`, `lean/SEAAtkinParentProgram.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/SchoofDivisionMemoBounds.lean`, `lean/SchoofRetryUniformBudget.lean`.
-
-**Deliverable:** Original-input degree/height and complete attempt/residue budgets for root, ODE/kernel, quotient/Frobenius, signs and recursive retries.
-
-**Validation:** Cover rejected roots/kernels, all retry children and exact fallback. Inspect characteristic guards and retained/rebuilt objects; no successful fast-path premise supplies the bound.
-
-**Exit check:** The actual `SEAObservationStepWork.budget` and `SchoofCounterResidueWork.budget` have proved original-input per-auxiliary envelopes, with every non-global leaf consumed. The table below is complete; no bound is supplied by an observed output.
-
-**Evidence:** Retain `docs/CURVE_RESIDUE_INPUT_BOUNDS_WORK.md` and
-`docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json`. These are planned outputs,
-created only when the full work card passes; use exact theorem names and source hashes
-for proof rounds, checked manifests for reconciliation-only rounds.
-
-**Next:** R9.3.
-
-1. Enumerate remaining size premises in the closed Elkies parent,
-   Atkin parent, quotient/Frobenius and classical torsion/retry receipts.
-   Reuse the checked sharper allocation, root/kernel/regular target,
-   reducer/norm/image, full split and initialized-retry components; do not
-   redo their proofs. Carry their exact domains and original-input prices
-   forward, preserving valid fallback cases.
-2. Instantiate them with R9.2a's generated relation bounds. Derive root,
-   ODE/kernel, quotient, sign-test and rejected-kernel operand widths
-   at the actual guards; preserve the accepted characteristic domain.
-3. Compose unreduced raw coefficient/discriminant and exact retry-tree
-   bounds for every discarded fast attempt and manual fallback. Include
-   fresh per-prime construction where the host actually reconstructs it.
-4. Export original-input attempt/residue budgets and a complete list of
-   remaining global cache/CRT/table parameters for R9.3. Do not infer a
-   raw height merely from the final reduced coefficient size.
-
-Work through these contracts consecutively within this round. They are
-proof checkpoints, not additional acceptance rounds or reasons
-to stop after a helper file.
-
-| Contract, in execution order | Required substitution and consumer | Boundary that must remain covered |
-| --- | --- | --- |
-| Sharper auxiliaries and generator allocation — checked | Reuse `B=16384+16*n`, actual selected `ell<=B`, last unused classical search `<=2*B`, `generatorPrice` and actual native-domain joins. | Mathematical and native domains remain separate; the sufficient 384/512 range does not exclude valid arithmetic fallback cases. |
-| Generated specialization and root extraction — checked | Reuse the 35-endpoint root-prefix receipt: relation coefficient/Horner/row producers, original prelude, complete field-power/gcd/extraction prices and returned fixed operands. | Empty/no-root/nonunit returns, both relation contexts and `ell>=p` rejection/fallback remain covered. Actual call multiplicities still belong to final composition. |
-| Regular target, ODE/kernel and Vélu — checked | Reuse the 70-endpoint constructor/Vélu and 38-endpoint scalar/jet target receipts, including complete original/selected proposal prices and the explicit remaining checked-wrapper budget. | Raw signed `a,b`, characteristic guards, actual `s<=12`, all repeated partials and rejected target/kernel work remain covered. |
-| Quotient/Frobenius, both signs and initialized recursion — checked | Reuse the 20/26/9/32-endpoint receipts: both reducer branches, prepared contexts, norm/unit queries, source seed/images, full split envelopes and complete signed scan/initialized recursion. Consume `CurveElkiesRetryInputPrices.initializedPrice`. | The derived query cap is `14*level`; the initialized price includes `(4*level-1)` finite parent prices. Keep both host policies and the original context-producer premises. |
-| Outer checked tail and complete Elkies parent — next | Bound `SEAKernelGcdScreens`, `SEABezoutUniformWork`, `SEAFreshMembershipWork` and `SEAElkiesCheckedTail`; then checked guards/kernel envelope, `SEAElkiesTraceFinishWork` and `SEAElkiesCheckedAttemptWork`. Substitute into the actual regular/Elkies parents, consuming checked proposal/root/kernel/Vélu prices. | Raw Euclid/Bézout temporaries, header/shape/curve guards, both host policies and failed validation remain paid. Fresh membership must use a proved division-polynomial supplier. Do not hide it in an unconstrained callback. |
-| Atkin parent | Bound each actual summand of `SEAAtkinParentProgram.budget`: prelude, generated specialization, degree work, whole program, public candidates and finish. Reuse closed Atkin algebra and the R9.2a generator price. | Rejecting degree/factorization paths, complete signed candidates, retained work and any exact fallback remain covered; no observed factorization or successful candidate supplies an input bound. |
-| Classical division polynomials and retries | Use the proved `degree(psi_ell)<=ell^2`, canonical-length/height suppliers, actual modulus degree and retry-tree potential to bound the complete fresh residue price. | Prime-to-characteristic guards, reducer switch, every proper-factor child and abandoned parent work. Derive bounds on the existing shape-based `SchoofFiniteBudgetCap`; do not replace execution by a new maximum over whole runs. |
-| Exact certification and complete per-auxiliary composition | Bound `SEAObservationExactCertificationWork.freshBudget` using the complete classical residue envelope. Substitute the preceding results into actual `SEAObservationStepWork.budget` and `SchoofCounterResidueWork.budget`. Export only named global state leaves to R9.3. | All fallback branches and actual call multiplicities paid; no free successful root, kernel, trace, callback or uncharged reconstruction. |
-
 ### R9.3 — retained state, tables and unreduced integers
 
 **Dependency:** R9.1–R9.2b and retained-state potentials from component receipts.
 
-**Input anchors:** `lean/SEAObservationCacheWork.lean`, `lean/SEAAtkinDegreeCacheWork.lean`, `lean/SEACrtCombinationWork.lean`, `lean/SEAMatchingTableWork.lean`, `lean/CurveAuxiliaryCrtPrice.lean`, `lean/CurveAuxiliaryResolvePrices.lean`, `lean/CurveAuxiliaryScalarPrices.lean`.
+**Input anchors:** `lean/CurveObservationInputPrices.lean`, `lean/CurveClassicalRetryInputPrices.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/SEAObservationCacheWork.lean`, `lean/SEAAtkinDegreeCacheWork.lean`, `lean/SEACrtCombinationWork.lean`, `lean/SEAMatchingTableWork.lean`, `lean/CurveAuxiliaryCrtPrice.lean`, `lean/CurveAuxiliaryResolvePrices.lean`, `lean/CurveAuxiliaryScalarPrices.lean`.
 
 **Deliverable:** Global cache-extension/storage, table/combination, CRT, signed-lift and scalar-operand envelopes in original `p,a,b` and public limits.
 
@@ -376,9 +274,12 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Next:** R9.4.
 
-1. Connect reciprocal/Frobenius/coordinate cache extents to their actual
-   retained-state potentials and all requests made by the controller.
-   Bound global extensions, not a fictional fresh rebuild per lookup.
+1. Start at `CurveAuxiliarySeaPrice.leafSum` and
+   `CurveAuxiliaryClassicalPrice.residueSum`. Consume R9.2b's complete
+   step/counter/fresh-residue prices using actual selected-count bounds;
+   preserve the conditional exact-refinement fee. Join global cache
+   extents to retained-state potentials and actual requests. Local Atkin
+   growth and local retry parents are already fully priced.
 2. Substitute generated relation/observation widths into CRT products,
    signed lifts, scalar operands, combination counts, tables and copies.
    Retain the actual matching precheck before bounding constructed lists.
@@ -940,9 +841,11 @@ missing raw-height/source-cost inequality or identified pure-arithmetic
 correction needed by the claimed complexity. State its recurrence/domain,
 affected source and final consequence; do not reopen unrelated geometry.
 
-The initial base schedule was 30 execution rounds; **18 remain in three
-milestones** after R7.4a–c, R7.5, the complete R8 milestone, R9.1 and R9.2a. C1 is retired without activation. C2 may add one precisely scoped execution
-round, making 19 remaining only if its recorded trigger occurs; it is inactive. Any other new
+The initial base schedule was 30 execution rounds; **17 remain in three
+milestones** after R7.4a-c, R7.5, the complete R8 milestone, R9.1, R9.2a
+and R9.2b. C1 is retired without activation. C2 is inactive; it adds one
+precisely scoped round, making 18 remaining, only if its recorded trigger
+occurs. Any other new
 obligation, including a required paper-mathematics omission, needs concrete
 evidence, a named statement, its dependency/affected gate and an explicit
 count/forecast revision. Do not hide an unbounded research project inside

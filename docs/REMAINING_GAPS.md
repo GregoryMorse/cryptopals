@@ -1,34 +1,40 @@
 # Remaining work, in challenge order
 
-## Detailed remaining plan and sharper-bound checkpoint - 2026-11-14
+## Full per-auxiliary round exit and remaining plan - 2026-11-14
 
-**18 acceptance rounds remain, in fixed order: four R9, nine R10 and
-five R11.** The [authoritative plan](PURE_MATH_ROUNDS.md) now gives every
-round existing input anchors, ordered tasks, explicit rejection cases,
-public deliverables, an exit check, evidence paths and the next round.
-The provisional allowance remains **14.75-32 focused hours plus build
-waits**; reforecast at the R9.2b and R9.5 exits. A short turn or helper
-file does not close a round. Continue consecutive work without waiting
-for another instruction.
+**17 acceptance rounds remain: three R9, nine R10 and five R11.**
+The [authoritative plan](PURE_MATH_ROUNDS.md) gives each round existing
+input anchors, ordered tasks, deliverables, validation and an exact exit.
+R0-R8, R9.1, R9.2a and now **R9.2b are source-closed**.
 
-R0-R8, R9.1 and R9.2a remain source-closed. The new
-[sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md) passes **24
-endpoints in four modules**, including a fresh exact-name standard-axiom
-query. It proves `B=16384+16*p.size` for the same actual selectors and a
-sufficient selected-generator native allocation domain at `p.size<=384`,
-`verification<=512`. See its [receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json)
-and commit `2f45a797`. This is checked progress within **R9.2b, which
-remains open**; it is not whole-controller allocation or cost closure.
+The [full per-auxiliary receipt](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md)
+passes **407 distinct endpoints in 38 modules**, with a fresh full
+exact-name standard-axiom query and 2,641 unchanged prerequisite pins.
+It covers complete original-input root/kernel/regular/quotient/Frobenius/
+retry prices, both full fast parents, fresh classical residues, exact
+certification and the actual complete per-auxiliary step/counter budgets.
+The last four components add 153 endpoints in fourteen modules. Source
+checks have zero diagnostics; the full query passed at 3072 MiB after its
+retained exact-source 2048 MiB failure. This is a full round query, not
+R11's fresh combined mathematical source build; published baseline stays
+8,691. The three non-overlapping R9 audit sets total 633 endpoints in 62
+modules, without a fresh combined 633-name query.
 
-Next, finish the kernel/root/ODE/quotient/Frobenius/sign/retry per-auxiliary
-prices in R9.2b. R9.3 owns retained global state; R9.4-5 finish both full
-original-input budgets and A6e.1. R10 covers supported complexity, all
-43 paper scopes, complete probability event splits and paper/challenge
-errata. R11 is the fresh combined mathematical build/publication.
-Published baseline stays 8,691. Whole SEA/1-66 and delegated
-host/protocol/distribution obligations remain open. Pure mathematics only;
-no new exhaustive RC4 or global challenge run. Older dated notices below
-are historical.
+**Next: R9.3.** Consume the checked per-call prices at the actual global
+leaf sums; finish retained cache/CRT/table/scalar/resolve lifetime joins.
+R9.4-5 still owe both complete original-input finite budgets and A6e.1.
+R10 still owes supported complexity, every one of 43 paper scopes, complete
+probability event splits and errata; R11 owns combined publication.
+The remaining provisional allowance is **12.75-28 focused hours plus build
+waits**, retiring only the completed R9.2b allowance. It is not a reset or
+measured historical time; reforecast at R9.5. C2 was not activated.
+
+The selected-generator allocation theorem keeps its explicit domain;
+other whole-controller native bounds remain scheduled. Prime-field
+validity remains a mathematical premise; mixed host/protocol/distribution
+obligations remain delegated. A6e.1/A6e.2, whole SEA/1-66 and the full goal
+stay open. Pure mathematics only; all six delegated files remain unchanged
+and unexecuted. No compiler is live. Older dated notices below are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 

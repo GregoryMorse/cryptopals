@@ -6,12 +6,14 @@ standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 R8 is also source-closed: the [complete 236-endpoint auxiliary/entry
 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
-selection and original admission. R9.1 is also [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md). R9.2a is also [source-closed](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md). Continue **R9.2b** in
-[the detailed remaining plan](PURE_MATH_ROUNDS.md). Its checked
-[24-endpoint sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
-leaves R9.2b open. All 18 remaining cards identify existing input files,
-ordered tasks and explicit acceptance checks. Full original-input
-degree/raw-height/state substitution and both finite budgets remain R9.
+selection and original admission. R9.1 is [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md), as are
+[R9.2a generator prices](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) and
+[R9.2b complete per-auxiliary prices](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md).
+The latter has 407 endpoints in 38 modules and a fresh full exact-name
+standard-axiom query. Continue **R9.3** in the
+[detailed remaining plan](PURE_MATH_ROUNDS.md): 17 acceptance rounds remain.
+Global state/lifetime substitution and both complete finite budgets still
+belong to R9; A6e.1/A6e.2 and whole SEA/1-66 acceptance remain open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,

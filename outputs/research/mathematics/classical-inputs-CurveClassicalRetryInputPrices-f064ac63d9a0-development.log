@@ -1,0 +1,41 @@
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:48:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Fact (Nat.Prime p)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:52:97: error: unsolved goals
+p height width : ℕ
+origin : Context p height width
+input : SchoofRetainedAttemptWork.Inputs origin
+node : sorry
+heightCap widthCap level : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+selected : input.ell ≤ level
+fieldHeight : input.field.toNat.size ≤ heightCap
+fieldOperand : input.fieldBits ≤ heightCap
+indexOperand : input.indexBits ≤ level.size
+inst✝ : Fact (Nat.Prime p)
+⊢ SchoofInitialRetryWork.firstPrice origin input sorry ≤ firstPrice heightCap widthCap level
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:98:82: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:75:8: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:77:29: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:77:54: warning: Variable name `selected` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _selected
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:108:6: error(lean.unknownIdentifier): Unknown identifier `SchoofGeneratedRetryWork.retained`
+D:\Source\Repos\cryptopals\lean\CurveClassicalRetryInputPrices.lean:118:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

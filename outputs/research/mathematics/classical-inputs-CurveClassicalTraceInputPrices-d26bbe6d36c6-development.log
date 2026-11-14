@@ -1,0 +1,26 @@
+D:\Source\Repos\cryptopals\lean\CurveClassicalTraceInputPrices.lean:65:93: error: unsolved goals
+case h₁
+p height width : ℕ
+ctx : Context p height width
+ell remaining heightCap widthCap level : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+selected : ell ≤ level
+rows : remaining ≤ level
+added : SchoofPointHostWork.addBudget ctx ≤ CurvePointInputPrices.hostAddPrice heightCap widthCap
+compared : SchoofPointEqualityWork.sameBudget ctx ≤ CurvePointInputPrices.samePrice heightCap widthCap
+indices : ell.size ≤ level.size
+⊢ ell.size + 2 ≤ SchoofPointScanWork.loopFee level
+
+case h₂
+p height width : ℕ
+ctx : Context p height width
+ell remaining heightCap widthCap level : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+selected : ell ≤ level
+rows : remaining ≤ level
+added : SchoofPointHostWork.addBudget ctx ≤ CurvePointInputPrices.hostAddPrice heightCap widthCap
+compared : SchoofPointEqualityWork.sameBudget ctx ≤ CurvePointInputPrices.samePrice heightCap widthCap
+indices : ell.size ≤ level.size
+⊢ 2 + ell * (ell.size + 4) ≤ SchoofPointScanWork.finishBudget level
