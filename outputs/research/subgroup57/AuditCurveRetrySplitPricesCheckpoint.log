@@ -1,0 +1,13 @@
+'Cryptopals.CurveRetrySplitInputPrices.gcd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.factor_validation_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.gcd_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.coefficient_gcd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.selected_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.sign_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.split_envelope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRetrySplitInputPrices.original_split_envelope_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

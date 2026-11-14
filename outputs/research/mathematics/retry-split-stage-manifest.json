@@ -1,0 +1,32 @@
+{
+  "paths": [
+    "docs/CURVE_RETRY_SPLIT_PRICES_WORK.md",
+    "docs/benchmarks/curve-retry-split-prices-source-checkpoint.json",
+    "lean/AuditCurveRetrySplitPricesCheckpoint.lean",
+    "lean/CurveRetrySplitInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_retry_splits.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-AuditCurveRetrySplitPricesCheckpoint-e524af8ef577-2048-attempt.json",
+    "outputs/research/mathematics/observation-AuditCurveRetrySplitPricesCheckpoint-e524af8ef577-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-04b3c3d31f22-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-04b3c3d31f22-2048-attempt.log",
+    "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-62e0eaaf1c39-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveRetrySplitInputPrices-62e0eaaf1c39-2048-attempt.log",
+    "outputs/research/mathematics/retry-split-62e0eaaf1c39-development.json",
+    "outputs/research/mathematics/retry-split-62e0eaaf1c39-development.log",
+    "outputs/research/mathematics/retry-split-prices-seed.json",
+    "outputs/research/subgroup57/AuditCurveRetrySplitPricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveRetrySplitPricesCheckpoint.log",
+    "outputs/research/subgroup57/CurveRetrySplitInputPrices.json",
+    "outputs/research/subgroup57/CurveRetrySplitInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Checked complete actual retry split-envelope component; R9.2b remains open."
+}

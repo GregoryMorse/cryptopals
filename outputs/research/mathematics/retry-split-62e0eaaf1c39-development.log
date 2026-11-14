@@ -1,0 +1,19 @@
+D:\Source\Repos\cryptopals\lean\CurveRetrySplitInputPrices.lean:98:89: error: unsolved goals
+case this
+p height width : ℕ
+inst✝ : Fact (Nat.Prime p)
+origin ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+⊢ ?m.12
+
+p height width : ℕ
+inst✝ : Fact (Nat.Prime p)
+origin ctx : Context p height width
+heightCap widthCap : ℕ
+h : height ≤ heightCap
+w : width ≤ widthCap
+this : ?m.12
+⊢ SchoofRetryUniformBudget.splitEnvelope origin ctx ≤ splitPrice heightCap widthCap
+D:\Source\Repos\cryptopals\lean\CurveRetrySplitInputPrices.lean:99:13: error: unexpected token ':='; expected ':'
