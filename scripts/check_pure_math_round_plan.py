@@ -57,6 +57,9 @@ def check() -> dict:
                  'CURVE_AUXILIARY_SUBSTITUTION_WORK', 'CURVE_GENERATOR_INPUT_BOUNDS_WORK',
                  'CURVE_AUXILIARY_SHARP_WORK',
                  'CURVE_ROOT_INPUT_PRICES_WORK', 'CURVE_KERNEL_INPUT_PRICES_WORK',
+                 'CURVE_REGULAR_TARGET_PRICES_WORK', 'CURVE_PREPARED_INPUT_PRICES_WORK',
+                 'CURVE_QUOTIENT_IMAGE_PRICES_WORK', 'CURVE_RETRY_SPLIT_PRICES_WORK',
+                 'CURVE_ELKIES_RETRY_INPUT_PRICES_WORK',
                  'PURE_MATH_ROUNDS_HISTORY']:
         path = ROOT / 'docs' / (name + '.md')
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):

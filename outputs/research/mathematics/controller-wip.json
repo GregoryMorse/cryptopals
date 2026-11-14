@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T07:24:09.590959+00:00",
+  "recordedAtUtc": "2026-11-14T07:32:28.705495+00:00",
   "currentRound": "R9",
   "nextPacket": "R9.2b",
   "nextExecutionRound": "R9.2b",
@@ -74,7 +74,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
+  "planSha256": "6065b8e51cb015a988022690f4951cd664c6eaa96e78763ce0d425b3c07e7735",
   "completedRounds": [
     "R0",
     "R1",
@@ -101,7 +101,7 @@
   ],
   "liveOwnedProcess": null,
   "currentReceipt": "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json",
-  "sourceCheckpointCommit": "6fc34586",
+  "sourceCheckpointCommit": "f1ed7b40",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
   "currentProofMap": "docs/CURVE_ELKIES_RETRY_INPUT_PRICES_WORK.md",
   "checkedModules": [
@@ -249,7 +249,7 @@
       "freshlyRunThisExit": true
     }
   },
-  "nextConcreteAction": "R9.2b: bound outer SEAKernelGcdScreens/SEABezoutUniformWork/SEAFreshMembershipWork and trace-finish/checked-wrapper joins; then remaining Atkin/exact/classical residue envelopes and full per-auxiliary composition. Reuse complete initialized retry price.",
+  "nextConcreteAction": "R9.2b: start SEAElkiesCheckedTail.budget with outer SEAKernelGcdScreens/SEABezoutUniformWork/SEAFreshMembershipWork bounds; consume CurveElkiesRetryInputPrices.initializedPrice; join checked guards/envelope/trace finish and full regular/Elkies parents. Then Atkin/exact/classical residues and complete per-auxiliary composition.",
   "plannedProofOrder": [
     "R9.2b: finish regular scalar/jet target, quotient/Frobenius/sign, classical torsion/retry and complete per-auxiliary composition; reuse the checked sharper/root/kernel/ODE/Velu components.",
     "R9.3: global retained cache/state/table/CRT/scalar producers.",
@@ -1117,7 +1117,8 @@
   },
   "r91AdditionalSourceCheckedPendingNameAudit": {},
   "r9RemainingComputedLeaves": [
-    "R9.2b: regular scalar/jet target and partial-derivative prices; remaining quotient/Frobenius/sign/exact certification and classical division-polynomial/retry operands; actual complete per-auxiliary sums.",
+    "R9.2b: outer gcd screens, raw Bezout, fresh membership, checked guards/kernel envelope and trace finish; complete regular/Elkies parent joins using the checked initialized retry price.",
+    "R9.2b: remaining Atkin parent and fresh exact/classical residue inputs, followed by actual complete SEAObservationStepWork/SchoofCounterResidueWork per-auxiliary sums.",
     "R9.3: global retained cache/state/table/CRT/scalar envelopes and lifetimes.",
     "R9.4-5: fully substitute all leaves into both original-input complete prices and close A6e.1."
   ],
@@ -1174,7 +1175,7 @@
     "docs/benchmarks/curve-retry-split-prices-source-checkpoint.json",
     "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: reuse the checked 35-name root-prefix and 70-name kernel/ODE/Velu components; finish regular target, quotient/sign/retry and per-auxiliary composition in R9.2b. All 18 acceptance exits remain open.",
+  "planRevision": "2026-11-14: retain 18 explicit acceptance exits; five newly committed components add 125 endpoints/12 modules. R9.2b resumes at outer gcd/Bezout/membership and checked-wrapper joins, then Atkin, exact/classical residue and complete per-auxiliary composition. No completed component is rescheduled.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "480 distinct endpoints/48 modules in ten separately queried receipts (90+136+24+35+70+38+20+26+9+32); no fresh combined 480-name query. Published baseline stays 8691."
 }

@@ -8,19 +8,22 @@
     14.75,
     32.0
   ],
-  "inputAnchorFiles": 53,
+  "inputAnchorFiles": 56,
   "explicitExitChecks": 18,
   "roundContracts": [
     {
       "round": "R9.2b",
       "inputAnchors": [
         "lean/CurveAuxiliarySharpGenerated.lean",
-        "lean/CurveGeneratorOriginalBounds.lean",
-        "lean/CurveSpecializationInputPrices.lean",
         "lean/CurveRootPrefixInputPrices.lean",
         "lean/CurveKernelOriginalInputBounds.lean",
         "lean/CurveVeluInputPrices.lean",
-        "lean/SEAElkiesRegularProposalWork.lean",
+        "lean/CurveRegularProposalInputPrices.lean",
+        "lean/CurveElkiesRetryInputPrices.lean",
+        "lean/SEAElkiesCheckedTail.lean",
+        "lean/SEAKernelGcdScreens.lean",
+        "lean/SEABezoutUniformWork.lean",
+        "lean/SEAFreshMembershipWork.lean",
         "lean/SEAElkiesCheckedAttemptWork.lean",
         "lean/SEAAtkinParentProgram.lean",
         "lean/SchoofFreshOddResidueWork.lean",
@@ -217,11 +220,11 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T05:39:35.753868+00:00",
+  "recordedAtUtc": "2026-11-14T07:32:53.896682+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R9.2b",
   "statePlanningProjection": {
-    "planSha256": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
+    "planSha256": "6065b8e51cb015a988022690f4951cd664c6eaa96e78763ce0d425b3c07e7735",
     "nextExecutionRound": "R9.2b",
     "remainingExecutionRounds": 18,
     "executionRoundIds": [
@@ -299,8 +302,8 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "a8b8cf4df0752356428b4511fdee6b73c311b357025d4f0d25290cf5d3f26c9d",
-    "docs/PURE_MATH_NEXT.md": "d6ee985d40a4a830f6e9ef5b02bd78c4fc340a6c57cff15de56bc823134a423f",
+    "docs/PURE_MATH_ROUNDS.md": "6065b8e51cb015a988022690f4951cd664c6eaa96e78763ce0d425b3c07e7735",
+    "docs/PURE_MATH_NEXT.md": "618c984d02fbc9e30c455d6fd6bd9eae31b4f6590a514ab4971ab35433d534f4",
     "docs/MATHEMATICAL_GAPS.md": "bff5650b48bdfc9d2738ae95ae74c2c2aef76be7281d5bb20d748407390983ba",
     "docs/REMAINING_GAPS.md": "3d52b21288a48cb147887fc446e8cee032422206554aa1672f6087cdd5d40250",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "175103d21fe90f1d069cfb2520f1fcfd9db15b649ced8735339dca07fd3a9018",
@@ -308,19 +311,19 @@
     "docs/SEA_CONTROLLER_WORK.md": "e64b59a391380656f3afd27075db0d35180c04ca04127f80ad151e9a6c69beff",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "d9897d6541e0021d1740f442d807f6ddc4da8a9f53e8c53a7018fcb73a1e48ac",
+    "scripts/check_pure_math_round_plan.py": "7fab859130f074ff64a4260c1c0328cb9dab75eeeb2055e17c5f89d4732494dd",
     "outputs/research/mathematics/snapshot_round_plan.py": "32275f3429766ffd27a4091f92d2d7f36b857a3249f468d02dcb13c71dbe8f67",
-    "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json": "47e6ea7d35b1af00feb8a9dddbf859769188c513619a643af4c8258b9445228c",
-    "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md": "6bfee2a2aa229e67ed0491d69c5063f4f7b52f616ff3241dc6ec099ae50c0138"
+    "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json": "70ee3b89c428ba11fd5cbd569b080c30068a33fd604ca0d5661e8716f9c57561",
+    "docs/CURVE_ELKIES_RETRY_INPUT_PRICES_WORK.md": "c53a81a29b3a3245fe612e03f7211cfd677bceeee1661a399f10113976a5ed9f"
   },
-  "sourceCheckpointCommit": "6fc3458627ec893ffd727a9ba149d560d87a5889",
+  "sourceCheckpointCommit": "f1ed7b405df90fbd1c73d15d25659a885684454c",
   "milestoneRemainingExecutionRounds": {
     "R9": 4,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-kernel-input-prices-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_KERNEL_INPUT_PRICES_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-elkies-retry-prices-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_ELKIES_RETRY_INPUT_PRICES_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
