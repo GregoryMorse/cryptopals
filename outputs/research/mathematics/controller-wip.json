@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T21:05:24.677436+00:00",
+  "recordedAtUtc": "2026-11-14T21:09:12.938900+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4a2",
   "nextExecutionRound": "R10.4a2",
@@ -96,9 +96,9 @@
   ],
   "liveOwnedProcess": {
     "kind": "new compression-selection source check",
-    "module": "CompressionSuffixAdmission08",
+    "module": "CompressionSuffixAdmission10",
     "journal": "outputs/research/mathematics/paper-p1-p15-source/live.json",
-    "sourceSha256": "24ce4e3095f8f28321137b6c84133a0b89cc6cce0412077dbf655fffd8cc42e0",
+    "sourceSha256": "7de644334ee253f6748ff0e97f406f66bdca35c1050e6adf9173c3a4c32fe12e",
     "capMiB": 2048
   },
   "currentReceipt": "docs/benchmarks/compression-recovery-component-source-checkpoint.json",
@@ -1800,11 +1800,11 @@
     "nextAction": "Use a Windows Job Object memory cap and individual literal header cases."
   },
   "currentR104a2SuffixLastSourceCheck": {
-    "module": "CompressionSuffixAdmission07",
+    "module": "CompressionSuffixAdmission09",
     "exitCode": 0,
     "memoryCapMiB": 2048,
-    "seconds": 113.053,
-    "sourceSha256": "0be006ab3872ac55bbc3f5dd74c0cc29e8349ce2b169735b67b4323aa895ff58",
+    "seconds": 113.967,
+    "sourceSha256": "4a9fb26470bb16416046bd365eb8a6c94e52771812b1b0f23f840ed6ec69b8f0",
     "sourceStableDuringCompilation": true,
     "diagnosticLines": 0,
     "extraCompilerArguments": [
@@ -2123,10 +2123,11 @@
     "toolSessionId": 97296,
     "controllerPid": 53228,
     "journal": "outputs/research/mathematics/compression-admissions-local-live.json",
-    "lastObservedAtUtc": "2026-11-14T21:04:29.319376+00:00",
+    "lastObservedAtUtc": "2026-11-14T21:09:25.581095+00:00",
     "lastObservedState": "compiling",
-    "lastObservedCheckedStages": 6,
+    "lastObservedCheckedStages": 9,
     "checkpointCommit": "7fdedf69f1d6926dce8420d411beff7b04ef0bdf",
-    "note": "Poll this exact live session; do not start another controller. Pause requests act only between stages."
+    "note": "Poll this exact live session; do not start another controller. Pause requests act only between stages.",
+    "lastSourceProgressReceipt": "outputs/research/mathematics/compression-admissions-progress-08.json"
   }
 }
