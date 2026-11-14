@@ -1,5 +1,4 @@
 {
-  "recordedAtUtc": "2026-11-14T00:10:42.548635+00:00",
   "passed": true,
   "remainingExecutionRounds": 22,
   "detailedWorkCards": 22,
@@ -11,26 +10,35 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
+  "recordedAtUtc": "2026-11-14T01:13:18.783692+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R8.4",
   "closedExecutionRound": "R8.3b",
+  "partialExecutionRound": "R8.4",
   "milestoneRemainingExecutionRounds": {
     "R8": 2,
     "R9": 6,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/schoof-selectors-source-checkpoint.json",
-  "sourceCheckpointCommit": "0b181395dfe68fca33e97908c3ddc4bd84090686",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-generated-entry-source-checkpoint.json",
+  "sourceCheckpointCommit": "6a028286566838ca8e1392dff2e1b851e9d1d9a8",
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "f6f02ce27b966e30a4b933c4fac181a92e5d2ddc688fb6696352b7bdeca802bd",
-    "docs/PURE_MATH_NEXT.md": "60d1f0b82b2013b407a587850b57b0ba712ab1cb2f0bf62f7da5efef5499ce29",
+    "docs/PURE_MATH_ROUNDS.md": "6a267024522d50199fbd949740530096e3c07db315238df58d0fd704bfebea72",
+    "docs/PURE_MATH_NEXT.md": "8bf782353a8d9932ffaffd130fd4124e844f15e65280c3858d038132b8bc078b",
+    "docs/CURVE_GENERATED_ENTRY_WORK.md": "74d7cb60b702ede6bf65b9b423a145428bd3586b4c2aacec1aa8ad648e998816",
     "docs/SCHOOF_SELECTORS_WORK.md": "eb8bae429003030a6bf84aaee12048e574b31d3e725c7717846014a8d6ed9b5f",
     "docs/SCHOOF_ODD_SELECTOR_WORK.md": "46bd10ed7b7cb5c2637d6744906e99f699d91f59c2ceda0c00087ae2f5c0a527",
-    "docs/RESEARCH_PAPERS.md": "2dac581311567f3482574a5c6b6144ec745ccfa8f364ce9c0dc9ff25b5fb0200",
-    "scripts/check_pure_math_round_plan.py": "066eda218eebe0e91254a91516c0d2cbf8defec4399d3cec8dfda6f3cfdebd24"
+    "docs/RESEARCH_PAPERS.md": "2cb654b2c6c0e1e98cdacf69ac63e8c0811561ed8785b20769db58c5047ccf3e",
+    "docs/MATHEMATICAL_GAPS.md": "3659d5ac9f4238fa03b3d82c549750f124c1cec4e392c5daab70f5c9f98b3b6c",
+    "docs/REMAINING_GAPS.md": "cffde936f90573e0d69fbfb8b983206a9247226405c507688601dbbc9d17de1c",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "8569a0a2ccddfd7172118cc1dcac098f03e3b90c2935e2cd2cc43a6aa256eebd",
+    "docs/SEA_CONTROLLER_WORK.md": "1c597aa2f609fc07dba998446f1d7c060238b1da7a97d349bbaae3db6d23c1de",
+    "scripts/check_pure_math_round_plan.py": "2317412f74e1a79eafa4591df6f84b072025c429dcc178bb954a6f17772d427a",
+    "docs/benchmarks/curve-generated-entry-source-checkpoint.json": "f1aaf631684e2787c4714f03b5100225a00592421101ebed7943c03d6e4ac2af"
   },
   "completeR83b": true,
+  "completeR84": false,
   "completeMathematics": false,
   "completeGoal": false
 }

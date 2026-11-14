@@ -1,6 +1,6 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R8.3b selector round. This is the
+Updated 2026-11-14 after the checked R8.4 generated-entry component. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -14,8 +14,14 @@ R8.3b has [97 checked endpoints in 22 modules](SCHOOF_SELECTORS_WORK.md),
 including 57 new endpoints committed in `0b181395`. Both generated policies,
 full selector/search cost, tested/count/overshoot bounds, typed controller
 readiness and both stopping targets pass the fresh full 97-name axiom query.
-R8 has 177 checked component endpoints in 36 modules; this is not a fresh
-combined 177-name audit. Original-entry joins and whole-R8 closure remain open.
+R8.4 adds [35 checked endpoints in six modules](CURVE_GENERATED_ENTRY_WORK.md),
+committed in `6a028286`: both generated classical cores, the original SEA
+admission/selector/controller and entry-domain lemmas. The fresh 35-name query
+passes. Native manual entries and explicit scalar multiplications are committed
+in `cbc39ab1`/`cd78ae8a`; isolated 124/188-case matrices and 50 polynomial
+comparisons per host pass. R8 has 212 checked component endpoints in 42 modules;
+this is not a fresh combined 212-name audit. R8.4 remains open for original
+classical admission and final source-domain/kernel/small-field composition.
 The earlier plan's 22 remaining coarse packets were expanded into
 30 bounded rounds; R7.4a–c, R7.5, R8.1–2 and R8.3a–b are now checked. Total controller pricing, prime-product/stopping
 composition, raw-height substitution and the entire paper audit each
@@ -574,6 +580,11 @@ favorable primes, a density assumption or an unpriced ideal prime stream.
 
 ### R8.4 — domains and complete selector cost
 
+**Current checked component:** [35 endpoints/six modules](CURVE_GENERATED_ENTRY_WORK.md),
+with manual native entry routes and fresh isolated evidence. R8.4 remains open;
+do not count this component as an acceptance exit. Classical actual-admission
+composition and the final source-domain/kernel/small-field audit below remain.
+
 **Dependency:** Complete R8.3b, R3 collection and R7 controller receipts.
 
 **Deliverable:** Original-entry completion/cost contracts for both curve counters using explicit manual-search/manual-root proof routes in both hosts.
@@ -585,15 +596,19 @@ favorable primes, a density assumption or an unpriced ideal prime stream.
 1. Instantiate the classical and SEA original-entry reports with R8.3b's
    actual generated prefix. Discharge their ready/wide/coprime premises;
    join selection between the source's actual root and point phases.
-   The classical `_next_prime`/`NextPrime` helpers currently use the retained
-   probable-prime reference. Add explicit bounded manual-search/manual-root
-   entry routes without removing efficient references. Model and check the
-   route each entry actually exposes; R8.2 does not prove the old helper.
+   Manual-search/manual-root native entry routes and generated classical
+   cores/SEA entry are now checked. Preserve their efficient references.
+   Finish original classical signed-guard/actual manual-primality admission
+   and sampler-abort composition: rejection executes no selector/core, and
+   actual predicate work is paid without a free callback budget. The retained
+   probable-prime reference helpers are not covered by R8.2's search proof.
 2. Derive strict kernel domains at their actual accepted guards, reusing
    `SEAElkiesPrimeBound`. Do not assert every selected `ell` is below `p`.
 3. Follow small-field and late-rejection paths to the already proved
    exact fallback. Retain explicit host counter representability;
    do not remove valid small fields merely to simplify a fast-path proof.
+   Wire `CurveCounterEntryDomains.Supported` into the public original-entry
+   corollaries. Polynomial allocation/raw-height substitution remains R9.
 4. Sum next-prime, skip, append, product, conversion and stop fees once.
    Preserve the original curve/field/root/point costs from R3/R7; selection
    must neither be free nor counted twice.

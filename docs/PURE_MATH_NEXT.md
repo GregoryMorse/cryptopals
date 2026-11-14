@@ -1,45 +1,49 @@
 # Remaining pure mathematics
 
-## Current exit — 2026-11-14
+## Current checkpoint — 2026-11-14
 
-**R0–R7 and R8.1–R8.3b are source-closed. Next: R8.4.**
-The [complete selector package](SCHOOF_SELECTORS_WORK.md) has 97 checked
-endpoints/22 modules, including 57 new endpoints committed in `0b181395`.
-Both actual policies, full control/search cost, final unused classical
-call, exact odd tested count, tested/emitted bounds, overshoot and typed
-controller readiness pass for both original stopping targets.
-See [the receipt](benchmarks/schoof-selectors-source-checkpoint.json).
+**R0–R7 and R8.1–R8.3b are source-closed. R8.4 is in progress.**
+The [generated-entry component](CURVE_GENERATED_ENTRY_WORK.md) adds
+35 checked endpoints in six modules, committed in `6a028286`. Both
+generated classical cores, original SEA admission/selection/controller
+completion and cost, raw search fees and integer-domain lemmas pass.
+See [the receipt](benchmarks/curve-generated-entry-source-checkpoint.json).
 
-Source checks: 89 endpoints at 2048 MiB, eight at 3072 MiB. The fresh full
-97-name standard-axiom query passes at 3072 MiB after its retained 2048 MiB
-memory failure. All 2,452 source prerequisites match earlier checked
-receipts; they were not freshly rebuilt. No owned compiler is live at
-this handoff. All six delegated hashes match.
+Four endpoints passed at 2048 MiB, 31 at 3072 MiB; the fresh 35-name
+standard-axiom query passed at 3072 MiB. Exact-source 2048 MiB memory
+failures are retained. The 2,619 unchanged prerequisites are hash-matched,
+not freshly rebuilt. No owned compiler is live; all six delegated hashes match.
 
-R8 has 177 checked component endpoints/36 modules, not a fresh combined
-177-name audit. R7 retains its complete 358-name controller audit. The
+Native manual original entries and explicit discriminant/polynomial
+multiplications are committed in `cbc39ab1` and `cd78ae8a`. Fresh isolated
+checks pass 124 boundary and 188 public-route cases per host, plus 50
+polynomial power comparisons per host. C# field admission is an isolated
+exact trial predicate; this is not full primality/runtime verification.
+
+R8 has 212 checked component endpoints/42 modules, not a fresh combined
+212-name audit. R7 retains its complete 358-name controller audit. The
 published combined baseline remains 8,691 pending R11.
 
 ## Exact next work: R8.4
 
-1. Inspect both native original entries, retained helpers and the closed
-   R3/R7/classical counter reports. Expose explicit bounded manual-search/
-   manual-root routes for classical counting in Python and C#, preserving
-   efficient references. The current `_next_prime`/`NextPrime` probable-prime
-   helpers are reference routes; do not claim the bounded proof covers them.
-2. Insert R8.3b's generated selectors between the actual root and point/core
-   phases. Use `SchoofSelectorCurveTargets.both_policies`, the exact classical
-   `Agreement` and typed `ReadyPrefix`; discharge ready/wide/coprime premises
-   from original supported inputs without free streams or callbacks.
-3. Follow accepted strict kernel guards and small-field/rejection/fallback
+1. Compose the original classical signed guards and actual manual
+   primality-admission/sampler-abort report with `SchoofCounterGeneratedCore`.
+   Reuse `SchoofCheckedCounterWork` configuration/curve facts and
+   `SEAEntryPrimalityWork`'s concrete report. Price the actual predicate;
+   rejected or aborted admission executes no selector/core. Do not leave
+   a free `fieldPredicateWork` parameter in the public completion/cost exit.
+2. Wire `CurveCounterEntryDomains.Supported` into original-entry public
+   corollaries. Retain sampler-width and actual-acceptance premises without
+   claiming an unproved distribution or treating a Boolean as primality.
+3. Audit accepted strict kernel guards and small-field/rejection/fallback
    routes, reusing `SEAElkiesPrimeBound` and complete per-component contracts.
    Do not assume every selected ell<p. Retain explicit signed/counter/index
    representability and every valid small field.
-4. Sum selection, conversion and original entry/core costs once. Classical
-   selector work is old selection administration plus actual search work;
-   CRT already owns residue/append/product work. Refresh isolated native
-   manual/reference boundary checks and changed source/checker pins, audit
-   exact names and commit. Then continue R8.5, the full selector milestone.
+4. Run the full R8.4 exact-name/source audit, including once-only selection,
+   conversion, original admission and core costs. Commit the completed exit.
+   Continue R8.5 for full selector milestone/native-pin reconciliation and
+   the first measured reforecast. Full raw-height/allocation substitutions
+   remain R9, rather than hidden premises of an R8 claim.
 
 The odd raw report tests exactly finalPrevious-2 candidates, at most L-2.
 Classical visits are at most N+1 and emitted+1; actually tested values and
@@ -72,5 +76,6 @@ protocol/distribution/host obligations. Whole-challenge 2^-128 budgets
 include wrong answers, no answer and exhaustion. One owned compiler,
 initially 2048 MiB; retain exact failures before larger-cap retries.
 Never edit compiling sources or restart a quiet live process. No global
-challenge runner or new remote export. `checkpoint_selectors.py verify`
-checks this exit. Never rerun older finish/handoff generators after advancing.
+challenge runner or new remote export. `checkpoint_generated_counter.py verify`
+checks the current component. Never rerun older finish/handoff generators
+after advancing. R8.4 remains open; the remaining-round count stays 22.

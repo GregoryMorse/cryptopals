@@ -6,7 +6,10 @@ standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 R8.1–R8.3b are also source-closed. Continue **R8.4** in
 [the detailed remaining plan](PURE_MATH_ROUNDS.md); the [complete selector package](SCHOOF_SELECTORS_WORK.md) closes
-both generated policies and typed readiness; the original-entry join remains open.
+both generated policies and typed readiness. The
+[35-endpoint R8.4 component](CURVE_GENERATED_ENTRY_WORK.md) now checks the
+original SEA admission/generated-selector/controller join and its cost.
+Original classical admission and the final source-domain audit remain open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,
@@ -36,7 +39,7 @@ The read-only source audit follows
 | --- | --- |
 | Original curve/field/default-budget guards | R3 original entry and `SEAControllerOriginalEntry`: guards paid once, no core on rejection/abort. |
 | Manual root and Hasse bound | `SEAControllerCollectionEntry`: exact manual root, actual Hasse interval and original prelude cost. |
-| Auxiliary prefix selection | **R8 boundary**: currently supplied typed prefix with explicit ready/wide premises; its source execution/cost is not yet joined. |
+| Auxiliary prefix selection | `SEAControllerGeneratedEntry` now computes the raw/typed prefix and derives ready/wide at original entry, adding the actual selector cost to this R7 controller. See the R8.4 component receipt. |
 | Normalized curve and bounded point scan | R5 point entry, included once in collection entry, shared by every later call. |
 | Each observation, certification/cache and ordinary witness | R3 collector, R7.1 interleaved schedule and R7.4 original-state envelopes. |
 | Resolve → counter → optional finish at each reached prefix | R7 resolve and collection/refinement call-price packages, including every abandoned matching attempt. |
@@ -50,7 +53,7 @@ The read-only source audit follows
 | --- | --- |
 | `Fact (Nat.Prime p)` | Mathematical prime-field domain. No Boolean field predicate is used as a proof of actual primality. Probabilistic validation remains delegated. |
 | `Configuration.accepted` | Original nonsingular-curve domain; the original guard is still executed and paid. R3 independently prices arbitrary invalid raw curves. |
-| Typed selected auxiliaries, original skeleton `PrimeReady` and sufficient product | Explicit current selector boundary. R8 must generate the list, discharge readiness/width and price every tested/skipped candidate and stop. |
+| Typed selected auxiliaries, original skeleton `PrimeReady` and sufficient product | Explicit premises of the R7 selected-prefix interface; the R8.4 generated-entry component now derives them and pays selection at original SEA entry. Whole R8/source-domain acceptance remains open. |
 | Entry acceptance in `SEAControllerOriginalEntry.accepted_completes` | Explicit actual sampler/field/matching-entry result. Cost covers all rejection/abort outcomes; completion is conditional on acceptance. Sampler false rejection/exhaustion is not assigned zero risk. |
 | Raw sampler word width for original-entry cost | An input-shape premise only, not a favorable byte table or accepted witness. |
 | Original selected list, raw coefficients and public settings in finite prices | R9 must substitute all generated counts/degrees/heights/storage/modulus sizes by original field/signed coefficient sizes. |
