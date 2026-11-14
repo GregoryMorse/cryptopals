@@ -1,0 +1,14 @@
+{
+  "module": "Timing32PairBridge",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 17.795,
+  "sourceSha256": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

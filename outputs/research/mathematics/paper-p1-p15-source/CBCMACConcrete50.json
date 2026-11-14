@@ -1,0 +1,14 @@
+{
+  "module": "CBCMACConcrete50",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 28.216,
+  "sourceSha256": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

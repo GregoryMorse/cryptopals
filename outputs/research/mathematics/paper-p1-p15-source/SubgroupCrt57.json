@@ -1,0 +1,14 @@
+{
+  "module": "SubgroupCrt57",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 10.083,
+  "sourceSha256": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

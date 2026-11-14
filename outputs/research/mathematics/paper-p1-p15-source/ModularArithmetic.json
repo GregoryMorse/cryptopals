@@ -1,0 +1,14 @@
+{
+  "module": "ModularArithmetic",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.116,
+  "sourceSha256": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

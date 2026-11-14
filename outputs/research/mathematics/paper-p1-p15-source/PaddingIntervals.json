@@ -1,0 +1,14 @@
+{
+  "module": "PaddingIntervals",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.338,
+  "sourceSha256": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

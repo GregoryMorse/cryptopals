@@ -1,0 +1,1857 @@
+{
+  "passed": true,
+  "roots": [
+    "Solution3_17",
+    "Solution3_19",
+    "Solution3_20",
+    "Solution3_21",
+    "Solution3_22",
+    "Solution3_23",
+    "Solution3_24",
+    "MerkleDamgard",
+    "Solution4_29",
+    "Solution4_30",
+    "Solution4_31",
+    "Solution4_32",
+    "Timing32SourceHost",
+    "Timing32SourceWideBudget",
+    "Solution5_33",
+    "Solution5_34",
+    "Solution5_35",
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "Solution5_36",
+    "Solution5_37",
+    "Solution5_38",
+    "RSAProductPrime",
+    "Solution5_40",
+    "SignatureForgeryConcrete",
+    "DSAConcrete45",
+    "PaddingOracleSourceTrace",
+    "PaddingOracleRsa47",
+    "PaddingOracleRsa48",
+    "CBCMACFull",
+    "CBCMACConcrete50",
+    "LZSSLength",
+    "Solution8_57",
+    "SubgroupSource57",
+    "SubgroupPlan57",
+    "PaddingOracleQueryBound"
+  ],
+  "modules": [
+    "Hex",
+    "Solution1_2",
+    "AESLinear",
+    "AES",
+    "Solution1_7",
+    "Solution2_10",
+    "Search",
+    "Solution1_3",
+    "Solution2_16",
+    "Solution2_12",
+    "Solution3_17",
+    "Solution3_18",
+    "Solution3_19",
+    "Solution3_20",
+    "Solution3_21",
+    "FiniteSearch",
+    "Solution3_22",
+    "Solution3_23",
+    "Solution3_24",
+    "MerkleDamgard",
+    "Solution4_28",
+    "Solution4_29",
+    "Solution4_30",
+    "Solution4_31",
+    "Solution4_32",
+    "Timing32JitterCount",
+    "Timing32FiniteTail",
+    "Timing32NoiseBudget",
+    "Timing32UniformWord",
+    "Timing32WideWord",
+    "Timing32FullSchedule",
+    "Timing32SourceCursors",
+    "Timing32WideProduct",
+    "Timing32SourceDistribution",
+    "Timing32SourcePair",
+    "Timing32PairBridge",
+    "Timing32SourceProduct",
+    "Timing32SourceStreams",
+    "Timing32SourceAtomLaw",
+    "Timing32SourceRoundAtoms",
+    "Timing32BinomialTail",
+    "Timing32BinomialBridge",
+    "Timing32BinomialLaw",
+    "Timing32AtomBernoulli",
+    "Timing32SourceBadRounds",
+    "Timing32ShuffleNoiseLaw",
+    "Timing32ShuffleUniform",
+    "SHA256",
+    "Timing32FixtureEntropy",
+    "Timing32ShuffleInvariant",
+    "Timing32SourceShuffleNoise",
+    "Timing32SourceOrder",
+    "Timing32SourceStreamSplit",
+    "Timing32SourceShuffleMix",
+    "Timing32SourceCandidateUnion",
+    "Timing32SourceWideBudget",
+    "Timing32MedianBridge",
+    "Timing32SourceMedian",
+    "Timing32SourceSignal",
+    "Timing32SourceDecision",
+    "Timing32SourcePrefix",
+    "Timing32SourceHost",
+    "ModularArithmetic",
+    "Solution5_33",
+    "Solution5_34",
+    "Solution5_35",
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "Solution5_36",
+    "Solution5_37",
+    "Solution5_38",
+    "Solution5_39",
+    "RSAProductPrime",
+    "IntegerRoots",
+    "Solution5_40",
+    "Solution6_42",
+    "SignatureForgeryConcrete",
+    "DSAAlgebra",
+    "Solution6_45",
+    "Solution6_43",
+    "DSAConcrete43",
+    "DSAConcrete45",
+    "PaddingIntervals",
+    "Solution6_47",
+    "PaddingOracleHistory",
+    "PaddingOracleHostRefine",
+    "Solution6_41",
+    "Solution6_48",
+    "PaddingOracleHostMerge",
+    "PaddingOracleSearchGap",
+    "PaddingOracleSourceTrace",
+    "PaddingOracleConcrete47",
+    "PaddingOracleTrace47",
+    "PrattField",
+    "PrattPadding47",
+    "RSACrtManual",
+    "PaddingOracleRsa47",
+    "PaddingOracleConcrete48",
+    "PaddingOracleTrace48",
+    "PrattPadding48Q",
+    "PrattPadding48P",
+    "PaddingOracleRsa48",
+    "Solution7_49",
+    "CBCMACFull",
+    "CBCMACConcrete50",
+    "Solution7_51",
+    "Solution2_9",
+    "LZSSLength",
+    "Reliability",
+    "Solution8_57",
+    "SubgroupSource57",
+    "SubgroupPlan57",
+    "PaddingOracleQueryBound"
+  ],
+  "sourceSha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "Solution2_16": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+    "Solution2_12": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "Solution3_17": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+    "Solution3_18": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "Solution3_19": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+    "Solution3_20": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+    "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "FiniteSearch": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "Solution3_22": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "Solution3_24": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Solution4_28": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "Solution4_29": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "Solution4_31": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+    "Solution4_32": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+    "Timing32JitterCount": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "Timing32FiniteTail": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "Timing32NoiseBudget": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "Timing32UniformWord": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "Timing32WideWord": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "Timing32FullSchedule": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+    "Timing32SourceCursors": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+    "Timing32WideProduct": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+    "Timing32SourceDistribution": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+    "Timing32SourcePair": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+    "Timing32PairBridge": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+    "Timing32SourceProduct": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+    "Timing32SourceStreams": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+    "Timing32SourceAtomLaw": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+    "Timing32SourceRoundAtoms": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+    "Timing32BinomialTail": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+    "Timing32BinomialBridge": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+    "Timing32BinomialLaw": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+    "Timing32AtomBernoulli": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+    "Timing32SourceBadRounds": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+    "Timing32ShuffleNoiseLaw": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+    "Timing32ShuffleUniform": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+    "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "Timing32FixtureEntropy": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "Timing32ShuffleInvariant": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+    "Timing32SourceShuffleNoise": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+    "Timing32SourceOrder": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+    "Timing32SourceStreamSplit": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+    "Timing32SourceShuffleMix": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+    "Timing32SourceCandidateUnion": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+    "Timing32SourceWideBudget": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+    "Timing32MedianBridge": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+    "Timing32SourceMedian": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+    "Timing32SourceSignal": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+    "Timing32SourceDecision": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+    "Timing32SourcePrefix": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+    "Timing32SourceHost": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Solution5_33": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "Solution5_34": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "Solution5_35": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "SubgroupArithmetic57": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "SubgroupCrt57": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "Solution5_37": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+    "Solution5_38": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+    "Solution5_39": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "RSAProductPrime": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "IntegerRoots": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "Solution5_40": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "Solution6_42": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+    "SignatureForgeryConcrete": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "DSAAlgebra": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+    "Solution6_45": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+    "Solution6_43": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "DSAConcrete43": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+    "DSAConcrete45": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+    "PaddingIntervals": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "Solution6_47": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "PaddingOracleHistory": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "PaddingOracleHostRefine": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "Solution6_41": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+    "Solution6_48": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "PaddingOracleHostMerge": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "PaddingOracleSearchGap": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+    "PaddingOracleSourceTrace": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "PaddingOracleConcrete47": "a330e0d56adf4946c73b8bb06bf9280b029a27a472f04ec86af8a5c2b09e4729",
+    "PaddingOracleTrace47": "92be088619e280ae844d933629601f7a1daccb7b2317d78c48f7bbcc7a16342c",
+    "PrattField": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "PrattPadding47": "dc58f119582ca53ce6b0e7b97114250b006cef99d00a9f4b954a595ff32504d1",
+    "RSACrtManual": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+    "PaddingOracleRsa47": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
+    "PaddingOracleConcrete48": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+    "PaddingOracleTrace48": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+    "PrattPadding48Q": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+    "PrattPadding48P": "af28fdd3a4a1863aa37c9acb498273252deef4f403473e3427ee089220540428",
+    "PaddingOracleRsa48": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+    "Solution7_49": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+    "CBCMACFull": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+    "CBCMACConcrete50": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+    "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+    "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+    "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "Solution8_57": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "SubgroupSource57": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "SubgroupPlan57": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "PaddingOracleQueryBound": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c"
+  },
+  "sourceCompilation": {
+    "Hex": {
+      "module": "Hex",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 5.019,
+      "sourceSha256": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_2": {
+      "module": "Solution1_2",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.601,
+      "sourceSha256": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "AESLinear": {
+      "module": "AESLinear",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.569,
+      "sourceSha256": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "AES": {
+      "module": "AES",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 31.623,
+      "sourceSha256": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_7": {
+      "module": "Solution1_7",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.069,
+      "sourceSha256": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_10": {
+      "module": "Solution2_10",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.237,
+      "sourceSha256": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Search": {
+      "module": "Search",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.059,
+      "sourceSha256": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_3": {
+      "module": "Solution1_3",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.747,
+      "sourceSha256": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_16": {
+      "module": "Solution2_16",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.318,
+      "sourceSha256": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_12": {
+      "module": "Solution2_12",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.43,
+      "sourceSha256": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_17": {
+      "module": "Solution3_17",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.659,
+      "sourceSha256": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_18": {
+      "module": "Solution3_18",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.187,
+      "sourceSha256": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_19": {
+      "module": "Solution3_19",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.035,
+      "sourceSha256": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_20": {
+      "module": "Solution3_20",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.081,
+      "sourceSha256": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_21": {
+      "module": "Solution3_21",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.869,
+      "sourceSha256": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "FiniteSearch": {
+      "module": "FiniteSearch",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.053,
+      "sourceSha256": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_22": {
+      "module": "Solution3_22",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.125,
+      "sourceSha256": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_23": {
+      "module": "Solution3_23",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_24": {
+      "module": "Solution3_24",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.073,
+      "sourceSha256": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "MerkleDamgard": {
+      "module": "MerkleDamgard",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.185,
+      "sourceSha256": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_28": {
+      "module": "Solution4_28",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 4.677,
+      "sourceSha256": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_29": {
+      "module": "Solution4_29",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.071,
+      "sourceSha256": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_30": {
+      "module": "Solution4_30",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.826,
+      "sourceSha256": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_31": {
+      "module": "Solution4_31",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 7.473,
+      "sourceSha256": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_32": {
+      "module": "Solution4_32",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 91.102,
+      "sourceSha256": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32JitterCount": {
+      "module": "Timing32JitterCount",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 48.188,
+      "sourceSha256": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FiniteTail": {
+      "module": "Timing32FiniteTail",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.013,
+      "sourceSha256": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32NoiseBudget": {
+      "module": "Timing32NoiseBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 125.416,
+      "sourceSha256": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32UniformWord": {
+      "module": "Timing32UniformWord",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 30.101,
+      "sourceSha256": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32WideWord": {
+      "module": "Timing32WideWord",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.197,
+      "sourceSha256": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FullSchedule": {
+      "module": "Timing32FullSchedule",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 15.112,
+      "sourceSha256": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceCursors": {
+      "module": "Timing32SourceCursors",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.821,
+      "sourceSha256": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32WideProduct": {
+      "module": "Timing32WideProduct",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 66.642,
+      "sourceSha256": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceDistribution": {
+      "module": "Timing32SourceDistribution",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.08,
+      "sourceSha256": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourcePair": {
+      "module": "Timing32SourcePair",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.478,
+      "sourceSha256": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32PairBridge": {
+      "module": "Timing32PairBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.795,
+      "sourceSha256": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceProduct": {
+      "module": "Timing32SourceProduct",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.084,
+      "sourceSha256": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceStreams": {
+      "module": "Timing32SourceStreams",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.62,
+      "sourceSha256": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceAtomLaw": {
+      "module": "Timing32SourceAtomLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.38,
+      "sourceSha256": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceRoundAtoms": {
+      "module": "Timing32SourceRoundAtoms",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.724,
+      "sourceSha256": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialTail": {
+      "module": "Timing32BinomialTail",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.135,
+      "sourceSha256": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialBridge": {
+      "module": "Timing32BinomialBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.742,
+      "sourceSha256": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialLaw": {
+      "module": "Timing32BinomialLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 24.249,
+      "sourceSha256": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32AtomBernoulli": {
+      "module": "Timing32AtomBernoulli",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 22.348,
+      "sourceSha256": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceBadRounds": {
+      "module": "Timing32SourceBadRounds",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.166,
+      "sourceSha256": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleNoiseLaw": {
+      "module": "Timing32ShuffleNoiseLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.814,
+      "sourceSha256": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleUniform": {
+      "module": "Timing32ShuffleUniform",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.178,
+      "sourceSha256": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SHA256": {
+      "module": "SHA256",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.402,
+      "sourceSha256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FixtureEntropy": {
+      "module": "Timing32FixtureEntropy",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.973,
+      "sourceSha256": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleInvariant": {
+      "module": "Timing32ShuffleInvariant",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.39,
+      "sourceSha256": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceShuffleNoise": {
+      "module": "Timing32SourceShuffleNoise",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.956,
+      "sourceSha256": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceOrder": {
+      "module": "Timing32SourceOrder",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.699,
+      "sourceSha256": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceStreamSplit": {
+      "module": "Timing32SourceStreamSplit",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 18.044,
+      "sourceSha256": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceShuffleMix": {
+      "module": "Timing32SourceShuffleMix",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.149,
+      "sourceSha256": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceCandidateUnion": {
+      "module": "Timing32SourceCandidateUnion",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.721,
+      "sourceSha256": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceWideBudget": {
+      "module": "Timing32SourceWideBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.478,
+      "sourceSha256": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32MedianBridge": {
+      "module": "Timing32MedianBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.06,
+      "sourceSha256": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceMedian": {
+      "module": "Timing32SourceMedian",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 23.096,
+      "sourceSha256": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceSignal": {
+      "module": "Timing32SourceSignal",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.074,
+      "sourceSha256": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceDecision": {
+      "module": "Timing32SourceDecision",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.832,
+      "sourceSha256": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourcePrefix": {
+      "module": "Timing32SourcePrefix",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 18.196,
+      "sourceSha256": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceHost": {
+      "module": "Timing32SourceHost",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.154,
+      "sourceSha256": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "ModularArithmetic": {
+      "module": "ModularArithmetic",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_33": {
+      "module": "Solution5_33",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.043,
+      "sourceSha256": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_34": {
+      "module": "Solution5_34",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.071,
+      "sourceSha256": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_35": {
+      "module": "Solution5_35",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.143,
+      "sourceSha256": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupArithmetic57": {
+      "module": "SubgroupArithmetic57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.576,
+      "sourceSha256": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupCrt57": {
+      "module": "SubgroupCrt57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.083,
+      "sourceSha256": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_36": {
+      "module": "Solution5_36",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.151,
+      "sourceSha256": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_37": {
+      "module": "Solution5_37",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.049,
+      "sourceSha256": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_38": {
+      "module": "Solution5_38",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.079,
+      "sourceSha256": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_39": {
+      "module": "Solution5_39",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.25,
+      "sourceSha256": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "RSAProductPrime": {
+      "module": "RSAProductPrime",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.872,
+      "sourceSha256": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "IntegerRoots": {
+      "module": "IntegerRoots",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.268,
+      "sourceSha256": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_40": {
+      "module": "Solution5_40",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.134,
+      "sourceSha256": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_42": {
+      "module": "Solution6_42",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.103,
+      "sourceSha256": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SignatureForgeryConcrete": {
+      "module": "SignatureForgeryConcrete",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.919,
+      "sourceSha256": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAAlgebra": {
+      "module": "DSAAlgebra",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.052,
+      "sourceSha256": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_45": {
+      "module": "Solution6_45",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.067,
+      "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_43": {
+      "module": "Solution6_43",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.06,
+      "sourceSha256": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAConcrete43": {
+      "module": "DSAConcrete43",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.175,
+      "sourceSha256": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAConcrete45": {
+      "module": "DSAConcrete45",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 2.733,
+      "sourceSha256": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingIntervals": {
+      "module": "PaddingIntervals",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.338,
+      "sourceSha256": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_47": {
+      "module": "Solution6_47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHistory": {
+      "module": "PaddingOracleHistory",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.123,
+      "sourceSha256": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHostRefine": {
+      "module": "PaddingOracleHostRefine",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.124,
+      "sourceSha256": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_41": {
+      "module": "Solution6_41",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.078,
+      "sourceSha256": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_48": {
+      "module": "Solution6_48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.102,
+      "sourceSha256": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHostMerge": {
+      "module": "PaddingOracleHostMerge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.1,
+      "sourceSha256": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleSearchGap": {
+      "module": "PaddingOracleSearchGap",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.119,
+      "sourceSha256": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleSourceTrace": {
+      "module": "PaddingOracleSourceTrace",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.351,
+      "sourceSha256": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleConcrete47": {
+      "module": "PaddingOracleConcrete47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.111,
+      "sourceSha256": "a330e0d56adf4946c73b8bb06bf9280b029a27a472f04ec86af8a5c2b09e4729",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleTrace47": {
+      "module": "PaddingOracleTrace47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 4.952,
+      "sourceSha256": "92be088619e280ae844d933629601f7a1daccb7b2317d78c48f7bbcc7a16342c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattField": {
+      "module": "PrattField",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.145,
+      "sourceSha256": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding47": {
+      "module": "PrattPadding47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.431,
+      "sourceSha256": "dc58f119582ca53ce6b0e7b97114250b006cef99d00a9f4b954a595ff32504d1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "RSACrtManual": {
+      "module": "RSACrtManual",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 15.921,
+      "sourceSha256": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleRsa47": {
+      "module": "PaddingOracleRsa47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.676,
+      "sourceSha256": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleConcrete48": {
+      "module": "PaddingOracleConcrete48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.341,
+      "sourceSha256": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleTrace48": {
+      "module": "PaddingOracleTrace48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 33.802,
+      "sourceSha256": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding48Q": {
+      "module": "PrattPadding48Q",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.133,
+      "sourceSha256": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding48P": {
+      "module": "PrattPadding48P",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.388,
+      "sourceSha256": "af28fdd3a4a1863aa37c9acb498273252deef4f403473e3427ee089220540428",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleRsa48": {
+      "module": "PaddingOracleRsa48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.646,
+      "sourceSha256": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution7_49": {
+      "module": "Solution7_49",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.122,
+      "sourceSha256": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "CBCMACFull": {
+      "module": "CBCMACFull",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.074,
+      "sourceSha256": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "CBCMACConcrete50": {
+      "module": "CBCMACConcrete50",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 28.216,
+      "sourceSha256": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution7_51": {
+      "module": "Solution7_51",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.14,
+      "sourceSha256": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_9": {
+      "module": "Solution2_9",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.144,
+      "sourceSha256": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "LZSSLength": {
+      "module": "LZSSLength",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.215,
+      "sourceSha256": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Reliability": {
+      "module": "Reliability",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.151,
+      "sourceSha256": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution8_57": {
+      "module": "Solution8_57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.6,
+      "sourceSha256": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupSource57": {
+      "module": "SubgroupSource57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.921,
+      "sourceSha256": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupPlan57": {
+      "module": "SubgroupPlan57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 22.284,
+      "sourceSha256": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleQueryBound": {
+      "module": "PaddingOracleQueryBound",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 7.783,
+      "sourceSha256": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    }
+  },
+  "protectedExcluded": true,
+  "freshSourceBuild": true
+}

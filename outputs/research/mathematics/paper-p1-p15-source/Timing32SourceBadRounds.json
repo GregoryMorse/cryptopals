@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceBadRounds",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 16.166,
+  "sourceSha256": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Search",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.059,
+  "sourceSha256": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

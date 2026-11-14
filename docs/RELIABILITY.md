@@ -1,6 +1,31 @@
 # Reliability target: at most 2^-128 total failure
 
-## Current SEA-complexity exit and mathematics plan - 2026-11-14
+## Current foundational-paper checkpoint and remaining plan - 2026-11-14
+
+The [fresh foundational checkpoint](FOUNDATIONAL_PAPER_WORK.md) passes 113
+project sources across 36 roots at 2048 MiB with zero source diagnostics.
+Eleven new exact padding-oracle endpoints pass a fresh standard-axiom query:
+complete collected-match uniqueness, complete CBC recovery and a conservative
+4352 queries per AES block. External library artifacts are reused; this is
+a component build, not the final combined publication or all-paper audit.
+
+**13 acceptance rounds remain: eight R10 and five R11. Next: R10.4a1.**
+The [complete plan](PURE_MATH_ROUNDS.md) now gives two evidenced P15 omissions
+their own ordered cards: actual manual LZSS/cache/overlapping decode, then
+exact first-eight beam selection and a checked recovery certificate domain.
+Existing token-length lemmas do not establish these claims. Required pure
+mathematics remains here; host/oracle interpretation stays delegated.
+The other eleven card allowances are retained, adding 3.5-7 provisional
+focused hours: **10.75-23 hours plus build waits** remain. Review after
+R10.4a2 and R10.5; this is not measured historical time or a deadline.
+
+R0-R9 / A6e.1 and R10.1-R10.3 remain source-closed on their stated domains.
+Published combined baseline remains 8,691. R10.4a, A6e.2, R11 publication
+and the full goal remain open. No protected native source changed or ran;
+all six delegated hashes match and no owned compiler remains live. C2
+is inactive. Older dated notices below are historical.
+
+## Historical SEA-complexity exit and plan - 2026-11-14
 
 **R0-R9 / A6e.1 and R10.1-R10.3 are source-closed on their stated domains.**
 The [SEA package](SEA_COMPLEXITY_WORK.md) passes **24 exact names in three

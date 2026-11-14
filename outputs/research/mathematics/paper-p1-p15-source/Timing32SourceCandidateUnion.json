@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceCandidateUnion",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 19.721,
+  "sourceSha256": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

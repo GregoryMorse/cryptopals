@@ -1,0 +1,14 @@
+{
+  "module": "Timing32WideWord",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 17.197,
+  "sourceSha256": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

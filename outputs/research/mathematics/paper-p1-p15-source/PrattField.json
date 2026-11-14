@@ -1,0 +1,14 @@
+{
+  "module": "PrattField",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 14.145,
+  "sourceSha256": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

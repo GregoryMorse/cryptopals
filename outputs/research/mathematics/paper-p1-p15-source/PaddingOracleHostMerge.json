@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleHostMerge",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.1,
+  "sourceSha256": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

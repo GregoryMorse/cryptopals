@@ -1,0 +1,14 @@
+{
+  "module": "CBCMACFull",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.074,
+  "sourceSha256": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

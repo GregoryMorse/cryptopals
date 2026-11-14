@@ -1,0 +1,14 @@
+{
+  "module": "Solution5_38",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.079,
+  "sourceSha256": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

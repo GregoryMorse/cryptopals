@@ -1,0 +1,14 @@
+{
+  "module": "Timing32BinomialTail",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 12.135,
+  "sourceSha256": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

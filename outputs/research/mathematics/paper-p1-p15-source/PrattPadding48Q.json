@@ -1,0 +1,14 @@
+{
+  "module": "PrattPadding48Q",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 12.133,
+  "sourceSha256": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

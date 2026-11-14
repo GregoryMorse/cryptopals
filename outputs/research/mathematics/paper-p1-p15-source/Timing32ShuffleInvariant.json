@@ -1,0 +1,14 @@
+{
+  "module": "Timing32ShuffleInvariant",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 8.39,
+  "sourceSha256": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Timing32FullSchedule",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 15.112,
+  "sourceSha256": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

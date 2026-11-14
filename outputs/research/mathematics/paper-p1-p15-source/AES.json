@@ -1,0 +1,14 @@
+{
+  "module": "AES",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 31.623,
+  "sourceSha256": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

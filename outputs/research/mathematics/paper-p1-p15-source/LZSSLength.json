@@ -1,0 +1,14 @@
+{
+  "module": "LZSSLength",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.215,
+  "sourceSha256": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:37:20: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:39:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:39:2: error: unsolved goals
+case neg
+intermediate known : Block
+position : Fin 16
+bound : (rawMatches intermediate known position).length ≤ 256
+last : ¬↑position = 15
+⊢ 256 + 0 ≤ 256 + 0
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:64:39: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:63:19: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show ¬15 < remaining from by omega, show ¬15 < remaining + 1 from by omega,
+    show ¬remaining = 15 from last, if_false] at previous next ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

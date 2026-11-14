@@ -1,0 +1,14 @@
+{
+  "module": "Hex",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 5.019,
+  "sourceSha256": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

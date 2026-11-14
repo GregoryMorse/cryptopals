@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceCursors",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 13.821,
+  "sourceSha256": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "SHA256",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 14.402,
+  "sourceSha256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

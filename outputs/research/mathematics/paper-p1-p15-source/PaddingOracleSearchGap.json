@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleSearchGap",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.119,
+  "sourceSha256": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

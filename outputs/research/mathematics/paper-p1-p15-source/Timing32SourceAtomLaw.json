@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceAtomLaw",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 19.38,
+  "sourceSha256": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

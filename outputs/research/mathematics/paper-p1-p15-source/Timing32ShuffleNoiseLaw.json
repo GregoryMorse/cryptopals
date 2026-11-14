@@ -1,0 +1,14 @@
+{
+  "module": "Timing32ShuffleNoiseLaw",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 8.814,
+  "sourceSha256": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

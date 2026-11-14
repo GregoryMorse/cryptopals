@@ -1,0 +1,14 @@
+{
+  "module": "RSACrtManual",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 15.921,
+  "sourceSha256": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

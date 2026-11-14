@@ -1,0 +1,14 @@
+{
+  "module": "IntegerRoots",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.268,
+  "sourceSha256": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

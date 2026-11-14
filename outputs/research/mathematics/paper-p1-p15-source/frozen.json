@@ -1,0 +1,646 @@
+{
+  "roots": [
+    "Solution3_17",
+    "Solution3_19",
+    "Solution3_20",
+    "Solution3_21",
+    "Solution3_22",
+    "Solution3_23",
+    "Solution3_24",
+    "MerkleDamgard",
+    "Solution4_29",
+    "Solution4_30",
+    "Solution4_31",
+    "Solution4_32",
+    "Timing32SourceHost",
+    "Timing32SourceWideBudget",
+    "Solution5_33",
+    "Solution5_34",
+    "Solution5_35",
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "Solution5_36",
+    "Solution5_37",
+    "Solution5_38",
+    "RSAProductPrime",
+    "Solution5_40",
+    "SignatureForgeryConcrete",
+    "DSAConcrete45",
+    "PaddingOracleSourceTrace",
+    "PaddingOracleRsa47",
+    "PaddingOracleRsa48",
+    "CBCMACFull",
+    "CBCMACConcrete50",
+    "LZSSLength",
+    "Solution8_57",
+    "SubgroupSource57",
+    "SubgroupPlan57",
+    "PaddingOracleQueryBound"
+  ],
+  "order": [
+    "Hex",
+    "Solution1_2",
+    "AESLinear",
+    "AES",
+    "Solution1_7",
+    "Solution2_10",
+    "Search",
+    "Solution1_3",
+    "Solution2_16",
+    "Solution2_12",
+    "Solution3_17",
+    "Solution3_18",
+    "Solution3_19",
+    "Solution3_20",
+    "Solution3_21",
+    "FiniteSearch",
+    "Solution3_22",
+    "Solution3_23",
+    "Solution3_24",
+    "MerkleDamgard",
+    "Solution4_28",
+    "Solution4_29",
+    "Solution4_30",
+    "Solution4_31",
+    "Solution4_32",
+    "Timing32JitterCount",
+    "Timing32FiniteTail",
+    "Timing32NoiseBudget",
+    "Timing32UniformWord",
+    "Timing32WideWord",
+    "Timing32FullSchedule",
+    "Timing32SourceCursors",
+    "Timing32WideProduct",
+    "Timing32SourceDistribution",
+    "Timing32SourcePair",
+    "Timing32PairBridge",
+    "Timing32SourceProduct",
+    "Timing32SourceStreams",
+    "Timing32SourceAtomLaw",
+    "Timing32SourceRoundAtoms",
+    "Timing32BinomialTail",
+    "Timing32BinomialBridge",
+    "Timing32BinomialLaw",
+    "Timing32AtomBernoulli",
+    "Timing32SourceBadRounds",
+    "Timing32ShuffleNoiseLaw",
+    "Timing32ShuffleUniform",
+    "SHA256",
+    "Timing32FixtureEntropy",
+    "Timing32ShuffleInvariant",
+    "Timing32SourceShuffleNoise",
+    "Timing32SourceOrder",
+    "Timing32SourceStreamSplit",
+    "Timing32SourceShuffleMix",
+    "Timing32SourceCandidateUnion",
+    "Timing32SourceWideBudget",
+    "Timing32MedianBridge",
+    "Timing32SourceMedian",
+    "Timing32SourceSignal",
+    "Timing32SourceDecision",
+    "Timing32SourcePrefix",
+    "Timing32SourceHost",
+    "ModularArithmetic",
+    "Solution5_33",
+    "Solution5_34",
+    "Solution5_35",
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "Solution5_36",
+    "Solution5_37",
+    "Solution5_38",
+    "Solution5_39",
+    "RSAProductPrime",
+    "IntegerRoots",
+    "Solution5_40",
+    "Solution6_42",
+    "SignatureForgeryConcrete",
+    "DSAAlgebra",
+    "Solution6_45",
+    "Solution6_43",
+    "DSAConcrete43",
+    "DSAConcrete45",
+    "PaddingIntervals",
+    "Solution6_47",
+    "PaddingOracleHistory",
+    "PaddingOracleHostRefine",
+    "Solution6_41",
+    "Solution6_48",
+    "PaddingOracleHostMerge",
+    "PaddingOracleSearchGap",
+    "PaddingOracleSourceTrace",
+    "PaddingOracleConcrete47",
+    "PaddingOracleTrace47",
+    "PrattField",
+    "PrattPadding47",
+    "RSACrtManual",
+    "PaddingOracleRsa47",
+    "PaddingOracleConcrete48",
+    "PaddingOracleTrace48",
+    "PrattPadding48Q",
+    "PrattPadding48P",
+    "PaddingOracleRsa48",
+    "Solution7_49",
+    "CBCMACFull",
+    "CBCMACConcrete50",
+    "Solution7_51",
+    "Solution2_9",
+    "LZSSLength",
+    "Reliability",
+    "Solution8_57",
+    "SubgroupSource57",
+    "SubgroupPlan57",
+    "PaddingOracleQueryBound"
+  ],
+  "dependencies": {
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "AESLinear": [
+      "Solution1_2"
+    ],
+    "AES": [
+      "AESLinear"
+    ],
+    "Solution1_7": [
+      "AES"
+    ],
+    "Solution2_10": [
+      "Solution1_7"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution2_16": [
+      "Solution2_10",
+      "Solution1_3"
+    ],
+    "Solution2_12": [
+      "Solution1_3",
+      "Solution1_7"
+    ],
+    "Solution3_17": [
+      "Solution2_16",
+      "Solution2_12"
+    ],
+    "Solution3_18": [
+      "Solution1_7"
+    ],
+    "Solution3_19": [
+      "Solution3_18",
+      "Solution1_3"
+    ],
+    "Solution3_20": [
+      "Solution3_19"
+    ],
+    "Solution3_21": [
+      "Solution1_2"
+    ],
+    "FiniteSearch": [],
+    "Solution3_22": [
+      "Solution3_21",
+      "FiniteSearch"
+    ],
+    "Solution3_23": [
+      "Solution3_21"
+    ],
+    "Solution3_24": [
+      "Solution3_22",
+      "Solution3_18"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Solution4_28": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Solution4_29": [
+      "Solution4_28",
+      "FiniteSearch"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Solution4_31": [
+      "Solution4_28",
+      "Solution1_3"
+    ],
+    "Solution4_32": [
+      "Solution4_31"
+    ],
+    "Timing32JitterCount": [],
+    "Timing32FiniteTail": [
+      "Timing32JitterCount"
+    ],
+    "Timing32NoiseBudget": [
+      "Timing32FiniteTail"
+    ],
+    "Timing32UniformWord": [
+      "Timing32NoiseBudget"
+    ],
+    "Timing32WideWord": [
+      "Timing32UniformWord"
+    ],
+    "Timing32FullSchedule": [
+      "Timing32WideWord"
+    ],
+    "Timing32SourceCursors": [
+      "Timing32FullSchedule"
+    ],
+    "Timing32WideProduct": [
+      "Timing32WideWord"
+    ],
+    "Timing32SourceDistribution": [
+      "Timing32SourceCursors",
+      "Timing32WideProduct"
+    ],
+    "Timing32SourcePair": [
+      "Timing32SourceDistribution",
+      "Timing32FiniteTail"
+    ],
+    "Timing32PairBridge": [
+      "Timing32FiniteTail",
+      "Timing32SourcePair"
+    ],
+    "Timing32SourceProduct": [
+      "Timing32SourcePair"
+    ],
+    "Timing32SourceStreams": [
+      "Timing32SourceProduct"
+    ],
+    "Timing32SourceAtomLaw": [
+      "Timing32PairBridge",
+      "Timing32SourceStreams"
+    ],
+    "Timing32SourceRoundAtoms": [
+      "Timing32SourceAtomLaw"
+    ],
+    "Timing32BinomialTail": [],
+    "Timing32BinomialBridge": [
+      "Timing32BinomialTail",
+      "Timing32FiniteTail"
+    ],
+    "Timing32BinomialLaw": [
+      "Timing32BinomialBridge"
+    ],
+    "Timing32AtomBernoulli": [
+      "Timing32SourceRoundAtoms",
+      "Timing32BinomialLaw"
+    ],
+    "Timing32SourceBadRounds": [
+      "Timing32AtomBernoulli"
+    ],
+    "Timing32ShuffleNoiseLaw": [],
+    "Timing32ShuffleUniform": [
+      "Timing32ShuffleNoiseLaw"
+    ],
+    "SHA256": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Timing32FixtureEntropy": [
+      "SHA256"
+    ],
+    "Timing32ShuffleInvariant": [
+      "Timing32FixtureEntropy",
+      "Solution4_32"
+    ],
+    "Timing32SourceShuffleNoise": [
+      "Timing32ShuffleInvariant",
+      "Timing32ShuffleNoiseLaw"
+    ],
+    "Timing32SourceOrder": [
+      "Timing32ShuffleUniform",
+      "Timing32SourceShuffleNoise",
+      "Timing32SourceProduct"
+    ],
+    "Timing32SourceStreamSplit": [
+      "Timing32SourceBadRounds",
+      "Timing32SourceOrder"
+    ],
+    "Timing32SourceShuffleMix": [
+      "Timing32SourceStreamSplit"
+    ],
+    "Timing32SourceCandidateUnion": [
+      "Timing32SourceShuffleMix"
+    ],
+    "Timing32SourceWideBudget": [
+      "Timing32SourceCandidateUnion",
+      "Timing32SourceDistribution"
+    ],
+    "Timing32MedianBridge": [
+      "Solution4_32"
+    ],
+    "Timing32SourceMedian": [
+      "Timing32SourceWideBudget",
+      "Timing32MedianBridge"
+    ],
+    "Timing32SourceSignal": [
+      "Solution4_31"
+    ],
+    "Timing32SourceDecision": [
+      "Timing32SourceMedian",
+      "Timing32SourceSignal"
+    ],
+    "Timing32SourcePrefix": [
+      "Timing32SourceDistribution",
+      "Timing32SourceCursors"
+    ],
+    "Timing32SourceHost": [
+      "Timing32SourceDecision",
+      "Timing32SourcePrefix"
+    ],
+    "ModularArithmetic": [],
+    "Solution5_33": [
+      "ModularArithmetic"
+    ],
+    "Solution5_34": [
+      "Solution5_33"
+    ],
+    "Solution5_35": [
+      "Solution5_34"
+    ],
+    "SubgroupArithmetic57": [],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57"
+    ],
+    "Solution5_36": [
+      "ModularArithmetic",
+      "SHA256"
+    ],
+    "Solution5_37": [
+      "Solution5_36"
+    ],
+    "Solution5_38": [
+      "Solution5_36",
+      "FiniteSearch"
+    ],
+    "Solution5_39": [
+      "ModularArithmetic"
+    ],
+    "RSAProductPrime": [
+      "Solution5_39",
+      "Solution5_36"
+    ],
+    "IntegerRoots": [],
+    "Solution5_40": [
+      "Solution5_39",
+      "IntegerRoots"
+    ],
+    "Solution6_42": [
+      "IntegerRoots"
+    ],
+    "SignatureForgeryConcrete": [
+      "Solution6_42",
+      "Solution4_28",
+      "Solution5_36"
+    ],
+    "DSAAlgebra": [],
+    "Solution6_45": [
+      "ModularArithmetic",
+      "DSAAlgebra"
+    ],
+    "Solution6_43": [
+      "DSAAlgebra"
+    ],
+    "DSAConcrete43": [
+      "Solution6_43",
+      "Solution4_28",
+      "ModularArithmetic"
+    ],
+    "DSAConcrete45": [
+      "Solution6_45",
+      "DSAConcrete43"
+    ],
+    "PaddingIntervals": [],
+    "Solution6_47": [
+      "PaddingIntervals"
+    ],
+    "PaddingOracleHistory": [
+      "Solution6_47"
+    ],
+    "PaddingOracleHostRefine": [
+      "PaddingOracleHistory"
+    ],
+    "Solution6_41": [
+      "Solution5_40"
+    ],
+    "Solution6_48": [
+      "Solution6_47",
+      "Solution6_41"
+    ],
+    "PaddingOracleHostMerge": [
+      "PaddingOracleHostRefine",
+      "Solution6_48"
+    ],
+    "PaddingOracleSearchGap": [
+      "PaddingOracleHostRefine"
+    ],
+    "PaddingOracleSourceTrace": [
+      "PaddingOracleHostMerge",
+      "PaddingOracleSearchGap"
+    ],
+    "PaddingOracleConcrete47": [
+      "Solution6_47",
+      "Solution5_36"
+    ],
+    "PaddingOracleTrace47": [
+      "PaddingOracleConcrete47",
+      "PaddingOracleSourceTrace"
+    ],
+    "PrattField": [],
+    "PrattPadding47": [
+      "PrattField"
+    ],
+    "RSACrtManual": [
+      "RSAProductPrime",
+      "Solution5_40"
+    ],
+    "PaddingOracleRsa47": [
+      "PaddingOracleTrace47",
+      "PrattPadding47",
+      "RSAProductPrime",
+      "RSACrtManual"
+    ],
+    "PaddingOracleConcrete48": [
+      "Solution6_48",
+      "PaddingOracleHistory",
+      "Solution5_36"
+    ],
+    "PaddingOracleTrace48": [
+      "PaddingOracleConcrete48",
+      "PaddingOracleSourceTrace"
+    ],
+    "PrattPadding48Q": [
+      "PrattField"
+    ],
+    "PrattPadding48P": [
+      "PrattPadding48Q"
+    ],
+    "PaddingOracleRsa48": [
+      "PaddingOracleTrace48",
+      "RSACrtManual",
+      "PrattPadding48Q",
+      "PrattPadding48P"
+    ],
+    "Solution7_49": [
+      "Solution2_10"
+    ],
+    "CBCMACFull": [
+      "Solution7_49"
+    ],
+    "CBCMACConcrete50": [
+      "CBCMACFull",
+      "Solution1_3"
+    ],
+    "Solution7_51": [],
+    "Solution2_9": [
+      "Solution1_3"
+    ],
+    "LZSSLength": [
+      "Solution7_51",
+      "Solution2_10",
+      "Solution2_9"
+    ],
+    "Reliability": [],
+    "Solution8_57": [
+      "ModularArithmetic",
+      "Reliability"
+    ],
+    "SubgroupSource57": [
+      "Solution8_57",
+      "Solution5_36"
+    ],
+    "SubgroupPlan57": [
+      "Solution8_57"
+    ],
+    "PaddingOracleQueryBound": [
+      "Solution3_17"
+    ]
+  },
+  "sourceSha256": {
+    "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "Solution2_16": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+    "Solution2_12": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "Solution3_17": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+    "Solution3_18": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "Solution3_19": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+    "Solution3_20": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+    "Solution3_21": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "FiniteSearch": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "Solution3_22": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "Solution3_23": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "Solution3_24": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "Solution4_28": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "Solution4_29": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "Solution4_31": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+    "Solution4_32": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+    "Timing32JitterCount": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "Timing32FiniteTail": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "Timing32NoiseBudget": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "Timing32UniformWord": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "Timing32WideWord": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "Timing32FullSchedule": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+    "Timing32SourceCursors": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+    "Timing32WideProduct": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+    "Timing32SourceDistribution": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+    "Timing32SourcePair": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+    "Timing32PairBridge": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+    "Timing32SourceProduct": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+    "Timing32SourceStreams": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+    "Timing32SourceAtomLaw": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+    "Timing32SourceRoundAtoms": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+    "Timing32BinomialTail": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+    "Timing32BinomialBridge": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+    "Timing32BinomialLaw": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+    "Timing32AtomBernoulli": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+    "Timing32SourceBadRounds": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+    "Timing32ShuffleNoiseLaw": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+    "Timing32ShuffleUniform": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+    "SHA256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "Timing32FixtureEntropy": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "Timing32ShuffleInvariant": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+    "Timing32SourceShuffleNoise": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+    "Timing32SourceOrder": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+    "Timing32SourceStreamSplit": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+    "Timing32SourceShuffleMix": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+    "Timing32SourceCandidateUnion": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+    "Timing32SourceWideBudget": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+    "Timing32MedianBridge": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+    "Timing32SourceMedian": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+    "Timing32SourceSignal": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+    "Timing32SourceDecision": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+    "Timing32SourcePrefix": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+    "Timing32SourceHost": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Solution5_33": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "Solution5_34": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "Solution5_35": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "SubgroupArithmetic57": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "SubgroupCrt57": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "Solution5_36": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "Solution5_37": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+    "Solution5_38": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+    "Solution5_39": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "RSAProductPrime": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "IntegerRoots": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "Solution5_40": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "Solution6_42": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+    "SignatureForgeryConcrete": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "DSAAlgebra": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+    "Solution6_45": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+    "Solution6_43": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "DSAConcrete43": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+    "DSAConcrete45": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+    "PaddingIntervals": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "Solution6_47": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "PaddingOracleHistory": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "PaddingOracleHostRefine": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "Solution6_41": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+    "Solution6_48": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "PaddingOracleHostMerge": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "PaddingOracleSearchGap": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+    "PaddingOracleSourceTrace": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "PaddingOracleConcrete47": "a330e0d56adf4946c73b8bb06bf9280b029a27a472f04ec86af8a5c2b09e4729",
+    "PaddingOracleTrace47": "92be088619e280ae844d933629601f7a1daccb7b2317d78c48f7bbcc7a16342c",
+    "PrattField": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "PrattPadding47": "dc58f119582ca53ce6b0e7b97114250b006cef99d00a9f4b954a595ff32504d1",
+    "RSACrtManual": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+    "PaddingOracleRsa47": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
+    "PaddingOracleConcrete48": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+    "PaddingOracleTrace48": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+    "PrattPadding48Q": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+    "PrattPadding48P": "af28fdd3a4a1863aa37c9acb498273252deef4f403473e3427ee089220540428",
+    "PaddingOracleRsa48": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+    "Solution7_49": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+    "CBCMACFull": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+    "CBCMACConcrete50": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+    "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+    "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+    "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "Solution8_57": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "SubgroupSource57": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "SubgroupPlan57": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "PaddingOracleQueryBound": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c"
+  },
+  "toolchain": "C:/Users/Gregory/.elan/toolchains/leanprover--lean4---v4.35.0-rc3/bin/lean.exe",
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ]
+}

@@ -1,0 +1,37 @@
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:22:55: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (validSuffix (CBC.xorBlock intermediate (queryProbe known position guess)))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:35:3: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:31:94: error: unsolved goals
+intermediate known : Block
+position : Fin 16
+bound : (rawMatches intermediate known position).length ≤ 256
+⊢ (256 + if ↑position = 15 then (rawMatches intermediate known position).length else 0) ≤
+    256 + if ↑position = 15 then 256 else 0
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:56:9: error: unknown tactic
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:55:6: error: unsolved goals
+case pos
+intermediate : Block
+known : Nat → Block
+ih : 15 ≤ 16 → blockQueries intermediate known 15 ≤ 256 * 15 + if 15 < 15 then 256 else 0
+within : 15 + 1 ≤ 16
+valid : 15 < 16
+previous : blockQueries intermediate known 15 ≤ 256 * 15 + if 15 < 15 then 256 else 0
+next : positionQueries intermediate (known 15) ⟨15, valid⟩ ≤ 256 + if ↑⟨15, valid⟩ = 15 then 256 else 0
+⊢ blockQueries intermediate known 15 + positionQueries intermediate (known 15) ⟨15, valid⟩ ≤
+    256 * (15 + 1) + if 15 < 15 + 1 then 256 else 0
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:47:22: error: unsolved goals
+case neg
+intermediate : Block
+known : Nat → Block
+remaining : Nat
+ih : remaining ≤ 16 → blockQueries intermediate known remaining ≤ 256 * remaining + if 15 < remaining then 256 else 0
+within : remaining + 1 ≤ 16
+valid : remaining < 16
+previous : blockQueries intermediate known remaining ≤ 256 * remaining + if 15 < remaining then 256 else 0
+next :
+  positionQueries intermediate (known remaining) ⟨remaining, valid⟩ ≤ 256 + if ↑⟨remaining, valid⟩ = 15 then 256 else 0
+last : ¬remaining = 15
+⊢ blockQueries intermediate known remaining + positionQueries intermediate (known remaining) ⟨remaining, valid⟩ ≤
+    256 * (remaining + 1) + if 15 < remaining + 1 then 256 else 0

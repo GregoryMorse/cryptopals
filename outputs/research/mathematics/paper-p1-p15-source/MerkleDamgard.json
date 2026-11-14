@@ -1,0 +1,14 @@
+{
+  "module": "MerkleDamgard",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.185,
+  "sourceSha256": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

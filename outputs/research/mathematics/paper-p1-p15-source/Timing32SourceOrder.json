@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceOrder",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 19.699,
+  "sourceSha256": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

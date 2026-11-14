@@ -1,21 +1,25 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 11,
-  "detailedWorkCards": 11,
+  "remainingExecutionRounds": 13,
+  "detailedWorkCards": 13,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    7.25,
-    16.0
+    10.75,
+    23.0
   ],
-  "inputAnchorFiles": 21,
-  "explicitExitChecks": 11,
+  "inputAnchorFiles": 27,
+  "explicitExitChecks": 13,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
   "remainingArithmeticOrderedTasks": [],
   "closedR101": true,
   "closedR102": true,
   "closedR103": true,
+  "requiredP15RepairRounds": [
+    "R10.4a1",
+    "R10.4a2"
+  ],
   "exactPaperPartition": {
     "R10.4a": [
       "P1",
@@ -139,6 +143,29 @@
     66
   ],
   "roundContracts": [
+    {
+      "round": "R10.4a1",
+      "inputAnchors": [
+        "lean/LZSSLength.lean",
+        "lean/Solution7_51.lean",
+        "Python/Set7/lzss_manual.py",
+        "CSharp/Set7/LzssManual.cs"
+      ],
+      "exitCheck": "The actual greedy program has a proved cache invariant, complete ordered match scan, valid progress, lossless decode and exact two-byte token accounting. The existing free-token theorem is composed with the program rather than substituted for it.",
+      "paperIds": []
+    },
+    {
+      "round": "R10.4a2",
+      "inputAnchors": [
+        "Python/Set7/Solution7_51.py",
+        "CSharp/Set7/Solution7_51.cs",
+        "lean/LZSSLength.lean",
+        "lean/Solution7_51.lean",
+        "docs/RELIABILITY.md"
+      ],
+      "exitCheck": "Every algorithmic selection and failure case is proved. Recovery is derived from a finite checked score/rank certificate on the advertised mathematical input domain; a hypothesized surviving prefix or one successful host fixture does not close the required composition.",
+      "paperIds": []
+    },
     {
       "round": "R10.4a",
       "inputAnchors": [
@@ -317,14 +344,16 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T17:16:04.944448+00:00",
+  "recordedAtUtc": "2026-11-14T18:10:20.239019+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R10.4a",
+  "nextExecutionRound": "R10.4a1",
   "statePlanningProjection": {
-    "planSha256": "3667741e48da56cc2c1d2d1baeebddb3ba22d96178b125b1c51a5ce79446cbf8",
-    "nextExecutionRound": "R10.4a",
-    "remainingExecutionRounds": 11,
+    "planSha256": "b7fa8c57acf3f7488cb2082fb79b7c635919ae1d001906159bd5ef0bd54c4ced",
+    "nextExecutionRound": "R10.4a1",
+    "remainingExecutionRounds": 13,
     "executionRoundIds": [
+      "R10.4a1",
+      "R10.4a2",
       "R10.4a",
       "R10.4b",
       "R10.4c",
@@ -338,8 +367,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      7.25,
-      16
+      10.75,
+      23
     ],
     "paperInventoryIds": [
       "P1",
@@ -404,29 +433,29 @@
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "3667741e48da56cc2c1d2d1baeebddb3ba22d96178b125b1c51a5ce79446cbf8",
-    "docs/PURE_MATH_NEXT.md": "c6021d81d83634c353d50e55a23c423bfb2e11fd61e57e40c060b0801ebd35ac",
-    "docs/PURE_MATH_ROUNDS_HISTORY.md": "03fcd8b6cf6b8141a92cdbdb203604eef6748a4b701aa0ab324f03270d651baa",
-    "docs/MATHEMATICAL_GAPS.md": "e99ffead37edc61d1fb325e486b13d04cdddddb5f87454b5ba34c0ffe850fd46",
-    "docs/REMAINING_GAPS.md": "a24f8aceb6b304ed94995001c9dceda932678a3eb8c711a93c017ec16fc21ce2",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "228eec59294fc2bced584c3e8b18813c7f57733936ab7706219a2fbdaa707e59",
-    "docs/RESEARCH_PAPERS.md": "ed1ee8916875dd625861b4d969db901e49cf088c17fdb9a884ec3e997534e3a7",
-    "docs/SEA_CONTROLLER_WORK.md": "68f52f53155bd7a091ae79a4c5f0676348e11559096cb2c4dee471c304c4af17",
-    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "7c15520889d0add661cc2a01fc8345414e8fe96b6c83bc02a3d5c65a1987b367",
+    "docs/PURE_MATH_ROUNDS.md": "b7fa8c57acf3f7488cb2082fb79b7c635919ae1d001906159bd5ef0bd54c4ced",
+    "docs/PURE_MATH_NEXT.md": "4e0797e201876d9f6f4b446394bc1cbf391630919cd9d1d66118f4558c101e7d",
+    "docs/PURE_MATH_ROUNDS_HISTORY.md": "5ada984e7ec2647ca6f534459da33938ce4a1e9f63c8193d1b09fe17a825d227",
+    "docs/MATHEMATICAL_GAPS.md": "d45165372c5bd3d0310727bd0035977a1e72155f606021dcdb3708cabdb352fe",
+    "docs/REMAINING_GAPS.md": "e6f79ba45cf2c4a0734d25ae654cf0484315dcd418725cd100846af556d075d6",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "40bfb312ef95ebce25f1114bfc9a4e3a8df0ad23512ddab869eac24612dcafd9",
+    "docs/RESEARCH_PAPERS.md": "e722c46bc27e12776a026f5cb2361dfdfdc7302ef6b1a472bead351b9a78cb18",
+    "docs/SEA_CONTROLLER_WORK.md": "ab5b73dc2aa8def4f69fd82b2c11400b6b9255eb6e35a71d417fa13efd2db35f",
+    "docs/CURVE_AUXILIARY_SHARP_WORK.md": "6c928791e36958eecc4235b62c7873b2ef1f62faa8e0b938ff1b36218d750594",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "b6a830f8c384e619505e70727310af4cf059d1181aeb7ea45c7d7c532869f311",
+    "scripts/check_pure_math_round_plan.py": "c31b88a5a248eebc53ccb448d91c62b62215989e5ead0ccb25e88b71917a6f97",
     "outputs/research/mathematics/snapshot_round_plan.py": "986114f864890d2cf3009d2de119c92a4b2b3f7dab297746af6babe8398a86f1",
-    "docs/benchmarks/sea-complexity-source-checkpoint.json": "57450617fd5fd467ec85be33dcf756e1fd804b1de2cf5b50747701158fbe4fed",
-    "docs/SEA_COMPLEXITY_WORK.md": "645e019d843b84939deb72c9c0a10db07940667858e5cbfbd2f5affeeeb976ed"
+    "docs/benchmarks/foundational-paper-source-checkpoint.json": "a1c42c02f791dc593e884bb01214c4cdae799c2506ee150a7cb29ba85178de16",
+    "docs/FOUNDATIONAL_PAPER_WORK.md": "78b477ca1cb7196856b26d9cad34cc921f2b3370e9570418b95b70d803ea08fd"
   },
-  "sourceCheckpointCommit": "d75a5c51e2366a6d6df55a51f93656a4d8a91c5e",
+  "sourceCheckpointCommit": "35511e216c0752415ec30b457fea41dac8bb7326",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
-    "R10": 6,
+    "R10": 8,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/sea-complexity-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/SEA_COMPLEXITY_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/foundational-paper-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/FOUNDATIONAL_PAPER_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

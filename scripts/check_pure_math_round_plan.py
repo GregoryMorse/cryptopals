@@ -102,10 +102,18 @@ def check() -> dict:
             classical = json.loads((ROOT / 'docs/benchmarks/schoof-complexity-source-checkpoint.json').read_text(encoding='utf8'))
             assert classical['passed'] and classical['completeR102'] and not classical['completeGoal']
             if ids[0] != 'R10.3':
-                assert ids[0] == 'R10.4a' and '## Closed R10.3' in plan
+                assert ids[0] in ('R10.4a1', 'R10.4a2', 'R10.4a') and '## Closed R10.3' in plan
                 sea = json.loads((ROOT / 'docs/benchmarks/sea-complexity-source-checkpoint.json').read_text(encoding='utf8'))
                 assert sea['passed'] and sea['completeR103'] and not sea['completeGoal']
     assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
+    repairs = ['R10.4a1', 'R10.4a2']
+    assert ids[:2] == repairs and ids[2] == 'R10.4a', 'P15 repair dependency order'
+    for round_id, required_terms in [
+        ('R10.4a1', ['cache invariant', 'overlapping', 'lossless', 'oldest tie']),
+        ('R10.4a2', ['ninth-tied-candidate', 'certificate', 'final uniqueness', 'first-eight']),
+    ]:
+        card = re.search(r'^### ' + round_id + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S).group(1)
+        assert all(term in card for term in required_terms), (round_id, 'Missing repair contract')
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
@@ -136,6 +144,7 @@ def check() -> dict:
                 closedR101=not arithmetic_open,
                 closedR102='R10.2' not in ids,
                 closedR103='R10.3' not in ids,
+                requiredP15RepairRounds=repairs,
                 exactPaperPartition=paper_partition, paperResultWorklistRows=len(result_rows),
                 requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,

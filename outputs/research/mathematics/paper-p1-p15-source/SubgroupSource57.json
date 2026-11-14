@@ -1,0 +1,14 @@
+{
+  "module": "SubgroupSource57",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 9.921,
+  "sourceSha256": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

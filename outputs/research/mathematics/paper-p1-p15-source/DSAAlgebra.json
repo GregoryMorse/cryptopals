@@ -1,0 +1,14 @@
+{
+  "module": "DSAAlgebra",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.052,
+  "sourceSha256": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

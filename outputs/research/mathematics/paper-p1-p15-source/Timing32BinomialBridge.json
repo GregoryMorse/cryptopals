@@ -1,0 +1,14 @@
+{
+  "module": "Timing32BinomialBridge",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 8.742,
+  "sourceSha256": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

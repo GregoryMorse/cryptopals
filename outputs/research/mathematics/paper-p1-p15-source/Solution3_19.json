@@ -1,0 +1,14 @@
+{
+  "module": "Solution3_19",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.035,
+  "sourceSha256": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

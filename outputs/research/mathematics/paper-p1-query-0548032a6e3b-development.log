@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:115:14: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [(unique correct).mpr rfl, empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\PaddingOracleQueryBound.lean:121:14: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rejected, ih distinct.2 later]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

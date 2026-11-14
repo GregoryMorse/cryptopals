@@ -1,0 +1,14 @@
+{
+  "module": "Timing32FiniteTail",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 9.013,
+  "sourceSha256": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

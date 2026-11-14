@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceWideBudget",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 19.478,
+  "sourceSha256": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

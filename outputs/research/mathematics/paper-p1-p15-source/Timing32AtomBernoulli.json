@@ -1,0 +1,14 @@
+{
+  "module": "Timing32AtomBernoulli",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 22.348,
+  "sourceSha256": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

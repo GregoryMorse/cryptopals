@@ -1,0 +1,14 @@
+{
+  "module": "AuditPaddingOracleQueryBound",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.062,
+  "sourceSha256": "4e7bbba10bb246478af24998e22c972754777a2b7a14f9f61c705de085354eb7",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 21,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "SubgroupArithmetic57",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 11.576,
+  "sourceSha256": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

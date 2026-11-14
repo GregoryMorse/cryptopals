@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleTrace48",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 33.802,
+  "sourceSha256": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "SubgroupPlan57",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 22.284,
+  "sourceSha256": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

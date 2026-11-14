@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceDecision",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 16.832,
+  "sourceSha256": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "RSAProductPrime",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 14.872,
+  "sourceSha256": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "FiniteSearch",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.053,
+  "sourceSha256": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

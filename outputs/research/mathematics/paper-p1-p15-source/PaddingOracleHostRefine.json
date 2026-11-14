@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleHostRefine",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.124,
+  "sourceSha256": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

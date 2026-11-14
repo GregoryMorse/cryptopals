@@ -1,0 +1,14 @@
+{
+  "module": "Timing32MedianBridge",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 9.06,
+  "sourceSha256": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

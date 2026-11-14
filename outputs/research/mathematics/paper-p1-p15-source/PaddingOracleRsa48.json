@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleRsa48",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 11.646,
+  "sourceSha256": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

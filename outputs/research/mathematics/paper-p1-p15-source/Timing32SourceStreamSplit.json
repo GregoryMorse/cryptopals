@@ -1,0 +1,14 @@
+{
+  "module": "Timing32SourceStreamSplit",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 18.044,
+  "sourceSha256": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "PaddingOracleConcrete48",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.341,
+  "sourceSha256": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

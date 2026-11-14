@@ -4,7 +4,7 @@ Archived through R10.3 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 11-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 13-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -1056,3 +1056,20 @@ the exact settings restrictions and coefficient in Lean before publishing
 it. A supplied limit retains both its numeric effective value and raw
 signed width, including rejected negative inputs. Do not hide either in
 a field-bit-only claim or assume a fast path succeeds.
+
+
+## P15 scope correction and foundational checkpoint - 2026-11-14
+
+The 113-project-source/36-root isolated foundational build passes at
+2048 MiB, with zero source diagnostics; eleven new P1 names pass a fresh
+standard-axiom query. This is partial R10.4a progress, not its gate.
+Source compiler time is 1278.302 seconds; the query takes 1.062 seconds.
+
+Inspection finds two required mathematical omissions in P15: the actual
+greedy LZSS/cache/overlap program, and exact bounded beam/tie-cap survival.
+Add R10.4a1 and R10.4a2 before the still-open R10.4a result audit. The
+eleven base exits and their allowances remain; these two cards add
+3.5-7 hours. Total: 13 exits / 10.75-23 provisional focused hours plus
+build waits. Review after R10.4a2 and R10.5. Historical active time unknown.
+See FOUNDATIONAL_PAPER_WORK.md and the current detailed cards for exact
+contracts. No new scope closure or unconditional identifiability is claimed.

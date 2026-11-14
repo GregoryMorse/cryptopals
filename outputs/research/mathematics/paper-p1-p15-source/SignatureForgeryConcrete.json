@@ -1,0 +1,14 @@
+{
+  "module": "SignatureForgeryConcrete",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.919,
+  "sourceSha256": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

@@ -1,0 +1,14 @@
+{
+  "module": "Reliability",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 1.151,
+  "sourceSha256": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

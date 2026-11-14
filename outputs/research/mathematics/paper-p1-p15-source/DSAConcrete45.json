@@ -1,0 +1,14 @@
+{
+  "module": "DSAConcrete45",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 2.733,
+  "sourceSha256": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

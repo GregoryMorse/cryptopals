@@ -1,0 +1,2077 @@
+{
+  "recordedAtUtc": "2026-11-14T18:09:28.197981+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "projectSources": 113,
+  "projectRoots": 36,
+  "sourceSha256": {
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/AESLinear.lean": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+    "lean/AES.lean": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+    "lean/Solution1_7.lean": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+    "lean/Solution2_10.lean": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution2_16.lean": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+    "lean/Solution2_12.lean": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+    "lean/Solution3_17.lean": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+    "lean/Solution3_18.lean": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+    "lean/Solution3_19.lean": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+    "lean/Solution3_20.lean": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+    "lean/Solution3_21.lean": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+    "lean/FiniteSearch.lean": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+    "lean/Solution3_22.lean": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+    "lean/Solution3_23.lean": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+    "lean/Solution3_24.lean": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Solution4_28.lean": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+    "lean/Solution4_29.lean": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Solution4_31.lean": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+    "lean/Solution4_32.lean": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+    "lean/Timing32JitterCount.lean": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+    "lean/Timing32FiniteTail.lean": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+    "lean/Timing32NoiseBudget.lean": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+    "lean/Timing32UniformWord.lean": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+    "lean/Timing32WideWord.lean": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+    "lean/Timing32FullSchedule.lean": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+    "lean/Timing32SourceCursors.lean": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+    "lean/Timing32WideProduct.lean": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+    "lean/Timing32SourceDistribution.lean": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+    "lean/Timing32SourcePair.lean": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+    "lean/Timing32PairBridge.lean": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+    "lean/Timing32SourceProduct.lean": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+    "lean/Timing32SourceStreams.lean": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+    "lean/Timing32SourceAtomLaw.lean": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+    "lean/Timing32SourceRoundAtoms.lean": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+    "lean/Timing32BinomialTail.lean": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+    "lean/Timing32BinomialBridge.lean": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+    "lean/Timing32BinomialLaw.lean": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+    "lean/Timing32AtomBernoulli.lean": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+    "lean/Timing32SourceBadRounds.lean": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+    "lean/Timing32ShuffleNoiseLaw.lean": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+    "lean/Timing32ShuffleUniform.lean": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+    "lean/SHA256.lean": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+    "lean/Timing32FixtureEntropy.lean": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+    "lean/Timing32ShuffleInvariant.lean": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+    "lean/Timing32SourceShuffleNoise.lean": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+    "lean/Timing32SourceOrder.lean": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+    "lean/Timing32SourceStreamSplit.lean": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+    "lean/Timing32SourceShuffleMix.lean": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+    "lean/Timing32SourceCandidateUnion.lean": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+    "lean/Timing32SourceWideBudget.lean": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+    "lean/Timing32MedianBridge.lean": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+    "lean/Timing32SourceMedian.lean": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+    "lean/Timing32SourceSignal.lean": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+    "lean/Timing32SourceDecision.lean": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+    "lean/Timing32SourcePrefix.lean": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+    "lean/Timing32SourceHost.lean": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/Solution5_33.lean": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+    "lean/Solution5_34.lean": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+    "lean/Solution5_35.lean": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/Solution5_36.lean": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+    "lean/Solution5_37.lean": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+    "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+    "lean/Solution5_39.lean": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+    "lean/IntegerRoots.lean": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "lean/Solution5_40.lean": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "lean/Solution6_42.lean": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+    "lean/SignatureForgeryConcrete.lean": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "lean/DSAAlgebra.lean": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+    "lean/Solution6_45.lean": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+    "lean/Solution6_43.lean": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+    "lean/DSAConcrete43.lean": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+    "lean/DSAConcrete45.lean": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/PaddingOracleHistory.lean": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/Solution6_41.lean": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+    "lean/Solution6_48.lean": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+    "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "lean/PaddingOracleConcrete47.lean": "a330e0d56adf4946c73b8bb06bf9280b029a27a472f04ec86af8a5c2b09e4729",
+    "lean/PaddingOracleTrace47.lean": "92be088619e280ae844d933629601f7a1daccb7b2317d78c48f7bbcc7a16342c",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/PrattPadding47.lean": "dc58f119582ca53ce6b0e7b97114250b006cef99d00a9f4b954a595ff32504d1",
+    "lean/RSACrtManual.lean": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+    "lean/PaddingOracleRsa47.lean": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
+    "lean/PaddingOracleConcrete48.lean": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+    "lean/PaddingOracleTrace48.lean": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+    "lean/PrattPadding48Q.lean": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+    "lean/PrattPadding48P.lean": "af28fdd3a4a1863aa37c9acb498273252deef4f403473e3427ee089220540428",
+    "lean/PaddingOracleRsa48.lean": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+    "lean/Solution7_49.lean": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+    "lean/CBCMACFull.lean": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+    "lean/CBCMACConcrete50.lean": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+    "lean/Solution7_51.lean": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+    "lean/Solution2_9.lean": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+    "lean/LZSSLength.lean": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution8_57.lean": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+    "lean/SubgroupSource57.lean": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+    "lean/SubgroupPlan57.lean": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+    "lean/PaddingOracleQueryBound.lean": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/Hex.json": "be79e4e49a4439dade3c959e943ea378cb3070b99b9f776f02096dbe6e1aad6a",
+    "outputs/research/mathematics/paper-p1-p15-source/Hex.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_2.json": "c13be1479e5fee553597dcbf16872afb83333721d498af8d0b30855f20ee85f5",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/AESLinear.json": "f1baf4089793db01e06b6ef9e70325f6de9305f73410f9ce140ada424f607f99",
+    "outputs/research/mathematics/paper-p1-p15-source/AESLinear.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/AES.json": "e0f1ca897e1753d5ad852704e2e3f9b2666d134a61de52afda846cbb48d0e760",
+    "outputs/research/mathematics/paper-p1-p15-source/AES.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_7.json": "159effed33a21c42e32c4d527f6cac5398e360f9fea07341e23f0a5c611eed88",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_7.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_10.json": "62bbfb900a2023bda2e87d94a34d028cc9937df38cbcb66043dfc99dd563d248",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_10.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Search.json": "85af8c08b60f1a530c7017b41c5cc887189e1097deb5051e414dcdc8dfce3698",
+    "outputs/research/mathematics/paper-p1-p15-source/Search.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_3.json": "cd3dad4d468e20f907e29536315ed040ef385c3ff4f0c78aaf8a5f0ba7ef82d1",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution1_3.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_16.json": "02672abc6aac02ad38685d3bec1b33ef33758917209c81fe4bdf27910f7fd757",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_16.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_12.json": "696db4fa00f433b95b1df4c1da98725ebe13af18a3d6a84afb78357b898d9f64",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_12.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_17.json": "54859e8d87ad61b1880c49c7fab0bb86a15a07015ad8479dadd7a641ed8180e1",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_17.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_18.json": "993aca2ca69ae0023d2a8a7e1fecaff8081d18cec36dd4c0ad0de89f8b7c21d6",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_18.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_19.json": "bc5a235b98e21302dc895ddba2079d418d330fd3038d4fa9f6a4b0fd7df37fff",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_20.json": "a141309cad080df850b305ff3779a8f8eb2eacaf2e4523bab0210ba8aa33fbf3",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_20.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_21.json": "5328812b3e388ff35b207161ca251f914b0a6be4880adf303912b997d3d2793d",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_21.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/FiniteSearch.json": "9fb9d021d02d5cf04fd26adcc0f2515c13f67624553cab641bf1ab5da42c0833",
+    "outputs/research/mathematics/paper-p1-p15-source/FiniteSearch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_22.json": "9ac0f28f07137de735e5b30bd98933ef0e26c4b2781e7abd89525ae1ee03bba9",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_22.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_23.json": "333e32afb284a98ea0104b5cfc622d53ac98dd81f322a9ae9217c03d0115dac2",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_23.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_24.json": "6a2bf3a0c9c452d8da1fb105528cd589ac320366a7b67f240cb461ff65e84f30",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution3_24.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MerkleDamgard.json": "a53111c3443f73483aa5c8a71623609955d17728465c695cea840413c3ebe591",
+    "outputs/research/mathematics/paper-p1-p15-source/MerkleDamgard.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_28.json": "6ebc0ea591f291665f2cf6a8b23c86432ff7b87844c7f0cc47c3afa10cbf6e7e",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_28.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_29.json": "110012956eed75ab35cb043f5b6ca98d23aa4fbd748d667b6d9fc9740e8298c3",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_29.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_30.json": "417b7c23775e41538b086d00ab31a3f33b1b5189d6a6994e43531a815961a64c",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_30.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_31.json": "609f3494ee7b702b2e21b86be4d070bf8e9b3dd3bcf1a48ddd3b4b9272cf1a09",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_31.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_32.json": "52de31fb7e4eecb7ce114f548889a21590942191710a1c5ca9d623e7337a6e47",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution4_32.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32JitterCount.json": "b358289adaf0a52b7362578b0bacca99da07a7c0034f925c59d274ed6a61cfda",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32JitterCount.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FiniteTail.json": "62e36bdfd73e86630e80a8212e6132f9fd2031f75accf874296233e90613ae51",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FiniteTail.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32NoiseBudget.json": "87c5820b62d182622773e7286fce674deba231dc04f811234f011e3ee88cfc86",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32NoiseBudget.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32UniformWord.json": "6773c0fcf91f22a36f71dbdc0811ef63e2480476a8dcc52a3d0615ed5fb487f7",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32UniformWord.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32WideWord.json": "c65d9c2b1b25ec3a37529e297539ab746aaa2f610c84d5a41a22b4a009c35d3a",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32WideWord.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FullSchedule.json": "835ddec332916207818b2cc0d2ace469935a9e445b51b7805d2bf51ea2bdd664",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FullSchedule.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceCursors.json": "d4dd1282fd457213088a26e4a1d9d589a4fd3a50c72b870af875e1d057cf002e",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceCursors.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32WideProduct.json": "6ca70453679b2c11a0b7f099a12be56322e55ff2d72fc957320f7955de162ec3",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32WideProduct.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceDistribution.json": "1b742f5955435f2eba64ea96f3af7adb731e2be5429b3c9b9eee1e384d6ca10d",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceDistribution.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourcePair.json": "41aad3648d366b80a9f93722f8ef423c376ba1f2ecdb67f6a8a2762451d25124",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourcePair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32PairBridge.json": "5efd391d5eaddeb8430d6bb32047110b3e93b612b297ff47c60ccbbdf49ce26d",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32PairBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceProduct.json": "95648513b9f4fa979657c500afc7090d6e11c0ea2587fe154893c0c018e46fff",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceProduct.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceStreams.json": "ae960f621e4aece9701f3dddc406b7f57f65f5fc4086091e36f2763dbd3c72a4",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceStreams.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceAtomLaw.json": "d1241654bb0ca1a21c5ed92ca11e2c4249030e9fe393ff69435eba820dd85878",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceAtomLaw.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceRoundAtoms.json": "80f984b15327a37b89d939106fffd1cb7dcd67f5ffffbb374666fb9fd3ea021d",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceRoundAtoms.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialTail.json": "a864ba00abebec5d11b65fde2f570595e98a475cff54f2374308ed26c016e6a3",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialTail.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialBridge.json": "f72c209e7e7e1a77a565d04052ac41723ebfb219733b64a95f8f394e4a1bd23b",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialLaw.json": "548a1fb1c7ab266607392f4d5e129a278de7e9a7d0c570be29db86bf7fd1de9f",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32BinomialLaw.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32AtomBernoulli.json": "861073cff72f61876a0a79d889e00ec1d380ed7058488cae23ba84349f31e0b1",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32AtomBernoulli.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceBadRounds.json": "a97bc8db838de23f1f9403743dbf75325480916f5cb37efd95770f8562930192",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceBadRounds.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleNoiseLaw.json": "c6e711b2df70b6a489772ecc83499677ca3b49a21f216c75fd84021e425596d9",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleNoiseLaw.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleUniform.json": "cda4839ef41b3ad5ac761794460c880a28a3714b6e241b2c257a5d64fe97d18c",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleUniform.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SHA256.json": "1555af19f9b6623c79cd86da28ab71c18514e9cdda7fccd85080e64888f27356",
+    "outputs/research/mathematics/paper-p1-p15-source/SHA256.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FixtureEntropy.json": "d70a808a69a7dcbe9add1a29984ca8476ecd890f39074c3d1463586dcbc8da69",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32FixtureEntropy.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleInvariant.json": "7a510017d36019c13f34844189136e342854cb681d3e8218dae7f1ff4d704245",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32ShuffleInvariant.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceShuffleNoise.json": "bb4d75a05b52f6e88f765a927436050db4dd760ed467ba78767057433c05e52b",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceShuffleNoise.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceOrder.json": "e0bf3f84949a9983d8dcd011eaaa7e4b7457732f940ec010683a653dab86e8ec",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceOrder.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceStreamSplit.json": "9d19ba5fbf2b1ee060dd5e3ce8d83fcb740f254f92fd587e5fb5800be2b7000a",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceStreamSplit.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceShuffleMix.json": "6c1e4be9fed6b33413d9e62340638081aa6aee5ef607c36be4290a1fc8ff5e24",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceShuffleMix.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceCandidateUnion.json": "f724311247b974a286ee65e83b27cd9026f48fa35ee6c23d7ba885c4db445ed7",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceCandidateUnion.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceWideBudget.json": "64a7b9816b51c7c52799d280d8ce80cc995862821abdcd7d94678638f2f2062c",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceWideBudget.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32MedianBridge.json": "4ab9bfd8a4796ba998c5edc50fb9716633692c08e52e8d22960a0072bfc786a3",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32MedianBridge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceMedian.json": "a3e6737f99a1d9e86f6a0e2ae158cad7b9ce7673a8654dd6c3918b194a736653",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceMedian.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceSignal.json": "86ead87768484392c756878904683d451876cc2821ad89caacb8190efeb8c6f6",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceSignal.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceDecision.json": "ec1ca410825efce4315ace346397d63773821e9afdb9613fe401665682711990",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceDecision.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourcePrefix.json": "0f7b70630498402a57d98e4deec2f52a797c43f5a013e56aa717b6a61d4d0fe4",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourcePrefix.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceHost.json": "10a4e2ea42841bfd0b0d7c60e17bdef426fce45d3d4e6e9ac069571fa4aa8b48",
+    "outputs/research/mathematics/paper-p1-p15-source/Timing32SourceHost.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/ModularArithmetic.json": "340f1f506dcc45046c94aa352bb7fd1580fce7b506aa90725714a91e4bd29019",
+    "outputs/research/mathematics/paper-p1-p15-source/ModularArithmetic.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_33.json": "aa6532867179eeb2913d800309308113f1a94567f2836257f2cb5e94e4aca161",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_33.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_34.json": "144d15c3f802a840b86032f5c333b433e6f9d76b9ba2bde53c20d99740879f2d",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_34.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_35.json": "5373d9cbb2747533bcfc4c3062c82f9eb19a05069a1c43fdbfccf4cb606efe67",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_35.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupArithmetic57.json": "3892486e17adbfab972b42e6fda5a0f38df8a887e4655c37b0c73b26187c9173",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupArithmetic57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupCrt57.json": "2d3c4b7b45d614595e91677e78ba00e8ed846621fd0036e44fcf64ce678b8c51",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupCrt57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_36.json": "2dc70cace337e6692f08cfc9ed15efd2e6c1b060b091d42247823b586391f673",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_36.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_37.json": "1f12f455b3e6d9261d8e07a9aefe1eb5d124948b338a744d1103660ba10b08ba",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_37.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_38.json": "413fcbe72ea2d2d59637d948ba3e97eb0ad362b19cd1a8253c6bdb1b9202d39c",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_38.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_39.json": "d4a1ca72f5ca3dff2e22aced06441564a07cfcbab8d2c6d565f2353301a7b387",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_39.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/RSAProductPrime.json": "81a030e0cbfd1e34294b99fe3afa9342c8405aeb0b5f27f8bb9f1b05e746170a",
+    "outputs/research/mathematics/paper-p1-p15-source/RSAProductPrime.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/IntegerRoots.json": "dd3724cd5292d31e95d401923704e99c3a2c629b0a280585a5c48473439e7f16",
+    "outputs/research/mathematics/paper-p1-p15-source/IntegerRoots.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_40.json": "c70085b74dbdda6e3867377b4d10a5b28afe28c228d8d2ff0bdff4620d23f8fd",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution5_40.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_42.json": "286379bf6dcf54a4beec94dc8963344449938c94dd697caf372a1e426da378fa",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_42.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SignatureForgeryConcrete.json": "8967f4e39f3671d80553657b159867246dadbc46a47273a2d4d5ce208f247dd5",
+    "outputs/research/mathematics/paper-p1-p15-source/SignatureForgeryConcrete.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAAlgebra.json": "b4422b7de902ea35f4d2c15f58a2debb9f460dcdd933b9d71d3ce2bdaca5eed3",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAAlgebra.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_45.json": "abd6eab8c42b6d924c56fbce4e67b872e425682ad83df6f9ad1487a97342f465",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_45.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_43.json": "166a7e1c5a07f24505e68892b730869a5d616499e7d11c3da44dbe1b2c72c9e0",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_43.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAConcrete43.json": "d05c3b15efc8cd09ede1f4d802f0babbbd4c41ffda54fe95e4a30df97d2f700d",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAConcrete43.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAConcrete45.json": "539f128d8dc39a2ba70b114cbb241a5adae55528c3ad1d4a673597c96b120f10",
+    "outputs/research/mathematics/paper-p1-p15-source/DSAConcrete45.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingIntervals.json": "07a2f5d0c5e1c6f7d9dcaad9fa81a7a48ff7652dd91b45384cf6345639a12315",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingIntervals.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_47.json": "d3824eceee83fef1913dd70e0b50ce8b8ee493d43311b0d9e9c9fd315c94cce4",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_47.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHistory.json": "757676143f06920c86210e1adf9476aa676bbc169f82f92e483ef55911ba96e0",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHistory.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHostRefine.json": "0555a1c522d8cea9c3c9dc2bbd6eaa64390896be4b010b4ca2b98895fcda8cd0",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHostRefine.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_41.json": "89c312aa41cf263f0661d86a12c8441b415b3b8843ec2b8a20aa79fb56d29c20",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_41.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_48.json": "2e15b5c9d242638ded7b3163ccf0cf8bf3b76f7f72927a0ecfa8e73fc5653c80",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution6_48.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHostMerge.json": "8255047b79d2dae4c3d59fc04581d020071e2e8ddc2240799954795784726476",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleHostMerge.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleSearchGap.json": "26d83e0c1881028cb7b1b35e6a8255359387ebcef667f1befe0c6309a641f72c",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleSearchGap.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleSourceTrace.json": "78de9eee249aad540fea20f010ccaf14e6a2ae82fe1b5c960b37a65a443e1e6e",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleSourceTrace.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleConcrete47.json": "002fc9f569a98023ceba4e2524c8e711cc1d32d02542337dd0f56cf7ada6d044",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleConcrete47.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleTrace47.json": "ed36c86933994e43a0576d1561b1be128b73a1c5859f2596dbf1a2771b387ac9",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleTrace47.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattField.json": "a3d81ca9685885fcc303db3eb9829ad48685c0896fd53fc1ac95e8476c4de832",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattField.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding47.json": "d973f0d15194ac6792935bdfd29144eb9f5a2049715c5905e9b53838f59460a0",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding47.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/RSACrtManual.json": "dcce23f6c7ced1c51a4c115c860286b39dc15bf6c511325cd6ad9679f5ccf8ba",
+    "outputs/research/mathematics/paper-p1-p15-source/RSACrtManual.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleRsa47.json": "00621edb8a32c8e0329d63949201ccb16c3798b0f6eedbb8cced87b64bedee12",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleRsa47.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleConcrete48.json": "5521b08d2504b4383f8023a8bf1acf284887861992126c3614705cd9ee35b274",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleConcrete48.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleTrace48.json": "9c2b96ffc29aab67d29e95ab5d124a910e25722e926c9a4a8526f0e0b83cb1ea",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleTrace48.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding48Q.json": "b57fb119ead79f5b5aca03687a3218988feb95787c66003726a56ea30631ff4b",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding48Q.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding48P.json": "ffc093f79ff193c7ade13faa354b7843a1c75d42fbb75846560de3d656887ca8",
+    "outputs/research/mathematics/paper-p1-p15-source/PrattPadding48P.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleRsa48.json": "2d7df81ab92f8a654924d8565219061657070627c115e4a1a460efc6ca3389b5",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleRsa48.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_49.json": "2b056e0c2b225ecb195e545a0b80d7acafad1ec6392dddb1ab37f026acab20e9",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_49.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CBCMACFull.json": "a143567d1853a0351bc4e4175477b0391e607b03f1b1b684e2e71095a1cf30d1",
+    "outputs/research/mathematics/paper-p1-p15-source/CBCMACFull.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CBCMACConcrete50.json": "e7c073dc08ceccd1fe615efb6c4fe7d90396607b84f18fd105eada04fd2bd670",
+    "outputs/research/mathematics/paper-p1-p15-source/CBCMACConcrete50.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_51.json": "e68026000ed5ac9a5102fef92603bd3e72d5d230d2b2e549f7bcca33ff7431d4",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution7_51.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_9.json": "41360472d4e74b2417d6d5906d130281e52182c206d3995bc5c6e239e723b60f",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution2_9.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSLength.json": "9b6b1f42ef7ff26989d71699e80b63b934d58dc65751f9c23288d65a9a950bda",
+    "outputs/research/mathematics/paper-p1-p15-source/LZSSLength.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Reliability.json": "81d605228f8e42c0e2230089b38f667a042a23c89b3fdf6072c5d9a55ddfc0e4",
+    "outputs/research/mathematics/paper-p1-p15-source/Reliability.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution8_57.json": "73ce5974094eb670f7264ce49c640bc103c8b797190c554892f8aa9186862cc4",
+    "outputs/research/mathematics/paper-p1-p15-source/Solution8_57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupSource57.json": "483a8e273af45471d633839281e107670ede2e71180bcaf5136a1d49c44caf9e",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupSource57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupPlan57.json": "7a4347ad8d4dc732114c538352905c736e5408f38665352189c013bf82848cd9",
+    "outputs/research/mathematics/paper-p1-p15-source/SubgroupPlan57.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleQueryBound.json": "92a3d40669c683db2f969b3924c18a3855717f074b645db26d395b060260da47",
+    "outputs/research/mathematics/paper-p1-p15-source/PaddingOracleQueryBound.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "sourceCompilation": {
+    "Hex": {
+      "module": "Hex",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 5.019,
+      "sourceSha256": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_2": {
+      "module": "Solution1_2",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.601,
+      "sourceSha256": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "AESLinear": {
+      "module": "AESLinear",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.569,
+      "sourceSha256": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "AES": {
+      "module": "AES",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 31.623,
+      "sourceSha256": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_7": {
+      "module": "Solution1_7",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.069,
+      "sourceSha256": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_10": {
+      "module": "Solution2_10",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.237,
+      "sourceSha256": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Search": {
+      "module": "Search",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.059,
+      "sourceSha256": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution1_3": {
+      "module": "Solution1_3",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.747,
+      "sourceSha256": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_16": {
+      "module": "Solution2_16",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.318,
+      "sourceSha256": "66e65441f983b0115f9367c98b9e00948d3c9f520bac2419aaf6d210bdc457f3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_12": {
+      "module": "Solution2_12",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.43,
+      "sourceSha256": "86840944505a69288c8549c5857fa2898ab24d245052332333eb4769b237bbb4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_17": {
+      "module": "Solution3_17",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.659,
+      "sourceSha256": "5464c57f02db564f278d91a6bbf4805abbf18cd6f999d8c1a3075d1d284b2cbc",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_18": {
+      "module": "Solution3_18",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.187,
+      "sourceSha256": "8a43778dd55e9d849c0c5d5c104ec16b22e3b984e91da6de2475cb5529f9fa1c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_19": {
+      "module": "Solution3_19",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.035,
+      "sourceSha256": "584c537ba2f4fe6cdd1c11fc262517ba71cc929376cd3d7954f02cec057ee692",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_20": {
+      "module": "Solution3_20",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.081,
+      "sourceSha256": "f0111509a1a6a7f94d3fafe05fa3b2ff5243a97dbe17293fc984545b184ccf92",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_21": {
+      "module": "Solution3_21",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.869,
+      "sourceSha256": "a9cfde28d6e3ada7552fd719339b96da7e982a5ad429cd3a8b863aa0c33361c4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "FiniteSearch": {
+      "module": "FiniteSearch",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.053,
+      "sourceSha256": "d0d29ce596b00f3fba52d8fa6b38103cd5ef8291d9f4cc608a033acf21cf332b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_22": {
+      "module": "Solution3_22",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.125,
+      "sourceSha256": "877825fa1f8b7f240314fdba476b96230f77468c35ba2089f9b5dd4f01854c7c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_23": {
+      "module": "Solution3_23",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "197f210abc59a176171f9127e4f17cdfbcd278af0a9e3c944bc45cf006363e7a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution3_24": {
+      "module": "Solution3_24",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.073,
+      "sourceSha256": "575fc14d11042556935e8a1668d8189bc34279d681045a7d7612b532776c68d2",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "MerkleDamgard": {
+      "module": "MerkleDamgard",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.185,
+      "sourceSha256": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_28": {
+      "module": "Solution4_28",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 4.677,
+      "sourceSha256": "8d719ebaf197886f41399570f8fe18440593edb40b1ae596efbc14d805c27a97",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_29": {
+      "module": "Solution4_29",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.071,
+      "sourceSha256": "3a0bb01308f6c2adaa8583a8ca744091c12f12a0d6392070fa818b0aa532a092",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_30": {
+      "module": "Solution4_30",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.826,
+      "sourceSha256": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_31": {
+      "module": "Solution4_31",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 7.473,
+      "sourceSha256": "467d120224b2cede8a9e3eae7642d0dd5493c7ddf3f1d07d3058c3838a5eca18",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution4_32": {
+      "module": "Solution4_32",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 91.102,
+      "sourceSha256": "5117b2b091dd2ec032e9619e6f35679eaa70d3f1d7c2217fa8e265178b337247",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32JitterCount": {
+      "module": "Timing32JitterCount",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 48.188,
+      "sourceSha256": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FiniteTail": {
+      "module": "Timing32FiniteTail",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.013,
+      "sourceSha256": "d5a6cf5413ad7fd7c53563fee00b4c91c0824afbe2ebff8fa433a821ef3e536d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32NoiseBudget": {
+      "module": "Timing32NoiseBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 125.416,
+      "sourceSha256": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32UniformWord": {
+      "module": "Timing32UniformWord",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 30.101,
+      "sourceSha256": "b48044bf1860a5eb3d4c5d4f02321afce11a287441700e84194d8611d4b62350",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32WideWord": {
+      "module": "Timing32WideWord",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.197,
+      "sourceSha256": "8a1797ce117d3c7e5d31363785682c2637e42efdc4947c68ef0e17be029dcfb5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FullSchedule": {
+      "module": "Timing32FullSchedule",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 15.112,
+      "sourceSha256": "7728682852820d256f6911e4ac0cdec8566a0c0e2daac4806e51fd851411c991",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceCursors": {
+      "module": "Timing32SourceCursors",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.821,
+      "sourceSha256": "1a2398667f8f5590774209fee57359d03e5c5269c13ab5ff22db2813ff448200",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32WideProduct": {
+      "module": "Timing32WideProduct",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 66.642,
+      "sourceSha256": "2ae2d03c84642d105109e6641ab8c6634d61907d35a11b74be9df40d13066867",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceDistribution": {
+      "module": "Timing32SourceDistribution",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.08,
+      "sourceSha256": "b760a39942102a7c3ec3fde4cd3dbf388a8d9464909a02c18486ea48bf3dcaea",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourcePair": {
+      "module": "Timing32SourcePair",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.478,
+      "sourceSha256": "95dac264d112294937c3dd514d8a14ad7aae03e7929258c16f34adb9f5415942",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32PairBridge": {
+      "module": "Timing32PairBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.795,
+      "sourceSha256": "16e3f43455262cd9341d3ca398a586ceb70ebe14b973dc665df9fb367f91aeaf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceProduct": {
+      "module": "Timing32SourceProduct",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.084,
+      "sourceSha256": "f0319af8b03d5f2cee33d6cb15057ba10a165cf5139efe78a4b49b437a6a41c6",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceStreams": {
+      "module": "Timing32SourceStreams",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.62,
+      "sourceSha256": "454fa0fd510c9e927018ebc2900261c8f0e224ad2ee8b66c30b8606175eee7ec",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceAtomLaw": {
+      "module": "Timing32SourceAtomLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.38,
+      "sourceSha256": "5aaf677d040000a28685d54ede134b6384c1d3e647eb5b4541b9bd52c0fd316a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceRoundAtoms": {
+      "module": "Timing32SourceRoundAtoms",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.724,
+      "sourceSha256": "ba45de81cfdd80b92c3d150e168b17905a6f5260771dc24ae75d2d01fa659a24",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialTail": {
+      "module": "Timing32BinomialTail",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.135,
+      "sourceSha256": "ef5b44acb9f67c86929714b8c14a5b5dde6d2a3f38ce356e53cf3ec2c251a563",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialBridge": {
+      "module": "Timing32BinomialBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.742,
+      "sourceSha256": "691e56ac0c04aedbb3b6c6989b0389a3f19cc147c043bdf0504fb2c8d7b1a47d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32BinomialLaw": {
+      "module": "Timing32BinomialLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 24.249,
+      "sourceSha256": "9af99330aa20f7d8b5b75a5e70683fa792c62d3eb5cc83ef46e85d1ef6c20348",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32AtomBernoulli": {
+      "module": "Timing32AtomBernoulli",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 22.348,
+      "sourceSha256": "6e319d688626e20f0024e9a6ba59ee43fdc27b9e5f6b3aecff12290ad05e4a98",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceBadRounds": {
+      "module": "Timing32SourceBadRounds",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.166,
+      "sourceSha256": "7c7a5679ec4bd08ca41c214623f9d64905d8ba36bc1495a29a8b7addbaf64bc7",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleNoiseLaw": {
+      "module": "Timing32ShuffleNoiseLaw",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.814,
+      "sourceSha256": "9f7b2474d845f599b86dff879735154711027754c1715cb0d97c024923015a0b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleUniform": {
+      "module": "Timing32ShuffleUniform",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.178,
+      "sourceSha256": "039944cb20c7c782fb1ded5a07df02b46e88ef2d1554a37f6f55b262f5d40274",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SHA256": {
+      "module": "SHA256",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.402,
+      "sourceSha256": "b92d29c603a96c78717224cfd50cc684ab14144df3fd096f3459d8cc916d3643",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32FixtureEntropy": {
+      "module": "Timing32FixtureEntropy",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.973,
+      "sourceSha256": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32ShuffleInvariant": {
+      "module": "Timing32ShuffleInvariant",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.39,
+      "sourceSha256": "464f044c4a6f01690756684841cd36ed4ee8e5fd760d8f83f754047a2ea00d25",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceShuffleNoise": {
+      "module": "Timing32SourceShuffleNoise",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.956,
+      "sourceSha256": "28d8dccc7d1ab1c00049442b671a43092f7464a2e2195a005ba9583bac9aa5cf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceOrder": {
+      "module": "Timing32SourceOrder",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.699,
+      "sourceSha256": "6a5bee8c0797df72321466753bf5f35d85579800f216021a543c8ef51d164295",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceStreamSplit": {
+      "module": "Timing32SourceStreamSplit",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 18.044,
+      "sourceSha256": "44cbdc09795f6b0573fa14c4788473b5fd42f6c7e906a0b94bd6f330b3602f36",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceShuffleMix": {
+      "module": "Timing32SourceShuffleMix",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.149,
+      "sourceSha256": "abd9e54af0a76ac5b1265ad98aa6185b36df3acb60c872ea2a97ac40dd471c04",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceCandidateUnion": {
+      "module": "Timing32SourceCandidateUnion",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.721,
+      "sourceSha256": "edce12e9a434621702104933f04c633dada74c5ae5c49571c59e8085f1a02955",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceWideBudget": {
+      "module": "Timing32SourceWideBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.478,
+      "sourceSha256": "bf09750037e7b9ec07a33216ecff2183b51f41682a692f8eef864a1cc011e0ff",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32MedianBridge": {
+      "module": "Timing32MedianBridge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.06,
+      "sourceSha256": "f24499f31a062f1d996c11f527aa57c15c74db0476eff16f4061844161185ed9",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceMedian": {
+      "module": "Timing32SourceMedian",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 23.096,
+      "sourceSha256": "cc739e9d88822c2ca1f58ff0e2f67091e7642fd6c89ccd123e90d7e8f2a0eef9",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceSignal": {
+      "module": "Timing32SourceSignal",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.074,
+      "sourceSha256": "7e0b3d39b47d186a697620dcb5dd210daaf417bacef00705d09749f5e3405b25",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceDecision": {
+      "module": "Timing32SourceDecision",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.832,
+      "sourceSha256": "76b96dc8fb6764ff98489249eb74a603499507b66feb21401fa9db30798d5669",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourcePrefix": {
+      "module": "Timing32SourcePrefix",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 18.196,
+      "sourceSha256": "e4a37c3cac65ac4a58e28a1520e213ef12f858379d6f512a365ae2e39a806543",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Timing32SourceHost": {
+      "module": "Timing32SourceHost",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 19.154,
+      "sourceSha256": "05ed440d8b1145880a5be2aa0de30a296de28e9f6e692fed346aafe7658219b4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "ModularArithmetic": {
+      "module": "ModularArithmetic",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_33": {
+      "module": "Solution5_33",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.043,
+      "sourceSha256": "b5f5f4cec8e4f6421351ab34eb5305dde08b61fb07b3827efbd5cc5c6dfae1e1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_34": {
+      "module": "Solution5_34",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.071,
+      "sourceSha256": "af39bcbd0c95856adb06b57c74054497a27203ff076663879ce2afc52c7d17ee",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_35": {
+      "module": "Solution5_35",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.143,
+      "sourceSha256": "3831ae80d2f70638c4fae0173b750074ee976603b59a6650266d77e13fad8aa5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupArithmetic57": {
+      "module": "SubgroupArithmetic57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.576,
+      "sourceSha256": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupCrt57": {
+      "module": "SubgroupCrt57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.083,
+      "sourceSha256": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_36": {
+      "module": "Solution5_36",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.151,
+      "sourceSha256": "66b7b1e6a46f6e6d54e0572faa48affd95c4169aa3735f33ff4240e07f93afc1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_37": {
+      "module": "Solution5_37",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.049,
+      "sourceSha256": "f0b4e244e16c1b0608ec4ac1226c2010bc05fb36580da22061aa80780a7336f6",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_38": {
+      "module": "Solution5_38",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.079,
+      "sourceSha256": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_39": {
+      "module": "Solution5_39",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.25,
+      "sourceSha256": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "RSAProductPrime": {
+      "module": "RSAProductPrime",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.872,
+      "sourceSha256": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "IntegerRoots": {
+      "module": "IntegerRoots",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.268,
+      "sourceSha256": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution5_40": {
+      "module": "Solution5_40",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.134,
+      "sourceSha256": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_42": {
+      "module": "Solution6_42",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.103,
+      "sourceSha256": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SignatureForgeryConcrete": {
+      "module": "SignatureForgeryConcrete",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.919,
+      "sourceSha256": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAAlgebra": {
+      "module": "DSAAlgebra",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.052,
+      "sourceSha256": "deeffa037481868c6f55c85ff9a7826732e923c6ba4db710de14c6338752a5e1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_45": {
+      "module": "Solution6_45",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.067,
+      "sourceSha256": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_43": {
+      "module": "Solution6_43",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.06,
+      "sourceSha256": "c12d6f23117730f7f3e71f805e43a7ee3e63a2c58ff049bc5769679fc192af3d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAConcrete43": {
+      "module": "DSAConcrete43",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.175,
+      "sourceSha256": "5580d5c8bf18a7c4dbbf8f6bb7656263de986ba1de5213cf63bd9a5c62163f4b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "DSAConcrete45": {
+      "module": "DSAConcrete45",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 2.733,
+      "sourceSha256": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingIntervals": {
+      "module": "PaddingIntervals",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.338,
+      "sourceSha256": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_47": {
+      "module": "Solution6_47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.116,
+      "sourceSha256": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHistory": {
+      "module": "PaddingOracleHistory",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.123,
+      "sourceSha256": "20c72a41df2a767167d0ccfc650a6038d5f1b64df061543b1cb8567208138531",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHostRefine": {
+      "module": "PaddingOracleHostRefine",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.124,
+      "sourceSha256": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_41": {
+      "module": "Solution6_41",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.078,
+      "sourceSha256": "c90ce54411a4b248f68f83e77014f4086c30be8d068c24e03ed1daf4f3829e20",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution6_48": {
+      "module": "Solution6_48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.102,
+      "sourceSha256": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleHostMerge": {
+      "module": "PaddingOracleHostMerge",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.1,
+      "sourceSha256": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleSearchGap": {
+      "module": "PaddingOracleSearchGap",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.119,
+      "sourceSha256": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleSourceTrace": {
+      "module": "PaddingOracleSourceTrace",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.351,
+      "sourceSha256": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleConcrete47": {
+      "module": "PaddingOracleConcrete47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.111,
+      "sourceSha256": "a330e0d56adf4946c73b8bb06bf9280b029a27a472f04ec86af8a5c2b09e4729",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleTrace47": {
+      "module": "PaddingOracleTrace47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 4.952,
+      "sourceSha256": "92be088619e280ae844d933629601f7a1daccb7b2317d78c48f7bbcc7a16342c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattField": {
+      "module": "PrattField",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.145,
+      "sourceSha256": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding47": {
+      "module": "PrattPadding47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 13.431,
+      "sourceSha256": "dc58f119582ca53ce6b0e7b97114250b006cef99d00a9f4b954a595ff32504d1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "RSACrtManual": {
+      "module": "RSACrtManual",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 15.921,
+      "sourceSha256": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleRsa47": {
+      "module": "PaddingOracleRsa47",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 14.676,
+      "sourceSha256": "1d20acf1d50eeb5b109a4afc5120c9193cfb38dac87a01c510022835f306d6c3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleConcrete48": {
+      "module": "PaddingOracleConcrete48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.341,
+      "sourceSha256": "b4823265eed02ba279cfc91632b062839c1da6983923152e87cd918c5c9c5137",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleTrace48": {
+      "module": "PaddingOracleTrace48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 33.802,
+      "sourceSha256": "0eb74c42aa4ac638db83677c02ff2b56a91c881df391b2334ba7ab6f3e847403",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding48Q": {
+      "module": "PrattPadding48Q",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 12.133,
+      "sourceSha256": "052659265a13966c599b912f217118d72082f746f26174ca3e023461ec668747",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PrattPadding48P": {
+      "module": "PrattPadding48P",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 10.388,
+      "sourceSha256": "af28fdd3a4a1863aa37c9acb498273252deef4f403473e3427ee089220540428",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleRsa48": {
+      "module": "PaddingOracleRsa48",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.646,
+      "sourceSha256": "97e78fcba521d498149b1c7af90046bf354ba943e4167742e40ab7c06c7ab889",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution7_49": {
+      "module": "Solution7_49",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.122,
+      "sourceSha256": "bd790d84876e5c671e86dad47257df38827029f4729769f3b22856ac75312f18",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "CBCMACFull": {
+      "module": "CBCMACFull",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.074,
+      "sourceSha256": "32d9e0323bf2132de3bcc13a80b03dbb56666a6b1856b786cac99325bdef0e79",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "CBCMACConcrete50": {
+      "module": "CBCMACConcrete50",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 28.216,
+      "sourceSha256": "e8ff6c55671e9838191e6b1fa7ec3e3f63bca16df696ae3ce726ccd9c7aae304",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution7_51": {
+      "module": "Solution7_51",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.14,
+      "sourceSha256": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution2_9": {
+      "module": "Solution2_9",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.144,
+      "sourceSha256": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "LZSSLength": {
+      "module": "LZSSLength",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.215,
+      "sourceSha256": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Reliability": {
+      "module": "Reliability",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.151,
+      "sourceSha256": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "Solution8_57": {
+      "module": "Solution8_57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.6,
+      "sourceSha256": "36cde6422f1e851aed67f0eb3743b0545da0d5f29c0ab7dab6a22a7c2504e417",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupSource57": {
+      "module": "SubgroupSource57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.921,
+      "sourceSha256": "8015d6d02ab719049ae8a1a3c5d06190ca3f0af581c404f80f2e9d6348f687e3",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "SubgroupPlan57": {
+      "module": "SubgroupPlan57",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 22.284,
+      "sourceSha256": "df73c966440c641dea28d70f8d8975abe9fe6178e371aa6eeab75a13badce9cf",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    },
+    "PaddingOracleQueryBound": {
+      "module": "PaddingOracleQueryBound",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 7.783,
+      "sourceSha256": "9650647076b5b79c4253248abddcafa15ddef2d59fb5ce5135c59fa7c635660c",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true
+    }
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/complete.json": "65ac0f5d0abdc4fcfa5db2e2a7ea6d51fdf9f23963d55a976a711b5528a93387",
+    "outputs/research/mathematics/paper-p1-p15-source/frozen.json": "7de72afd0bd028828dd27148a7198be4ec1f2f4e985c3f507a0dbdfb32d4fded",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditPaddingOracleQueryBound.json": "9bc91abff95d1545470b5dc58118f7800e0ca2647b93d1746e9992d7f6667578",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditPaddingOracleQueryBound.log": "b34c5cc6e011d6eb90f5961b4b64c7e070ef8b775bf8096976043856e07551d3",
+    "outputs/research/mathematics/paper-p1-p15-root-plan.json": "2d507a33dd3450838f962b570c1d3e1205a51b3bfc0a52a780c6bf1b806d4e0f",
+    "outputs/research/mathematics/run_foundational_paper_sources.py": "88c6536df5e5200852424d5dc4ab4a6a5931a05d5bf50191e9ab77e36ef328b5",
+    "outputs/research/mathematics/checkpoint_foundational_papers.py": "8b02e628a539b7d5ea5c75b55b75043be7990f5c22e337025742c47bda4195b2",
+    "outputs/research/mathematics/paper-p1-p15-freshness.json": "71e17c2b4422c1c53b2c68b0e17c2b95f30cd5ea46f1a4b90a9132c4faedf376",
+    "outputs/research/mathematics/paper-p1-p15-freshness.log": "729726ea9193b2b9eb75f1bd2227cf6804ea90ad42f981d5520bb7ee3865ec9f",
+    "scripts/build_lean_serial.py": "986b28369471ab3fe43eebe7bb2a21c49d3ae4843087d2926cdb73b05ccc0f3e",
+    "scripts/check_proof_coverage.py": "b5f1bf54a35fab9c7d715a3dc596edd4ba0322f8f13733a745038574ee20ee72",
+    "lean/AuditPaddingOracleQueryBound.lean": "4e7bbba10bb246478af24998e22c972754777a2b7a14f9f61c705de085354eb7"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-query-03855882fb39-development.json": "1b12df525ac2df2d191d51277e3afef86590350f77f15e2a31fedb66a2f7aae1",
+    "outputs/research/mathematics/paper-p1-query-03855882fb39-development.log": "65745e901f9d3cc9d6be821904d4b619fef61035d25726fb34cb3a9d5647634f",
+    "outputs/research/mathematics/paper-p1-query-0548032a6e3b-development.json": "b8f4bc86d50f1a574364fc8d7a26cbbff77b3fd32304c2e74e3ad1e7527cb933",
+    "outputs/research/mathematics/paper-p1-query-0548032a6e3b-development.log": "4978fe4c6ff240d06a64a4e4653c4a53c1426b81ab76eaad69565bfa62a94693",
+    "outputs/research/mathematics/paper-p1-query-dd6a3426472e-development.json": "5d28d28df28d6fe86d0e7d81789e26232f322dcfb4380e33bb57fe585c35a1c2",
+    "outputs/research/mathematics/paper-p1-query-dd6a3426472e-development.log": "5c584ebcb9c3bde170527b3eb68a435d5c0a969b63f033ba5f2e00be82b511a0"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "freshProjectSourceBuild": true,
+  "freshCombinedSourceBuild": false,
+  "externalLibraryArtifactsReused": true,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "sourceCompilerSeconds": 1278.302,
+  "sourceMemoryCapMiB": 2048,
+  "theorems": 11,
+  "theoremNames": [
+    "Cryptopals.PaddingOracleQueryBound.raw_matches_length",
+    "Cryptopals.PaddingOracleQueryBound.position_queries_bound",
+    "Cryptopals.PaddingOracleQueryBound.partial_block_queries_bound",
+    "Cryptopals.PaddingOracleQueryBound.complete_block_queries_bound",
+    "Cryptopals.PaddingOracleQueryBound.block_recovery_with_queries",
+    "Cryptopals.PaddingOracleQueryBound.cbc_queries_bound",
+    "Cryptopals.PaddingOracleQueryBound.cbc_recovery_with_queries",
+    "Cryptopals.PaddingOracleQueryBound.keys_nodup",
+    "Cryptopals.PaddingOracleQueryBound.filter_singleton",
+    "Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact",
+    "Cryptopals.PaddingOracleQueryBound.collected_intermediate_exact"
+  ],
+  "exactNameAxiomQuery": {
+    "module": "AuditPaddingOracleQueryBound",
+    "exitCode": 0,
+    "memoryCapMiB": 2048,
+    "seconds": 1.062,
+    "sourceSha256": "4e7bbba10bb246478af24998e22c972754777a2b7a14f9f61c705de085354eb7",
+    "sourceStableDuringCompilation": true,
+    "diagnosticLines": 21,
+    "extraCompilerArguments": [
+      "-D",
+      "exponentiation.threshold=2048"
+    ],
+    "isolatedArtifacts": true
+  },
+  "axiomDependencies": {
+    "Cryptopals.PaddingOracleQueryBound.raw_matches_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.position_queries_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.partial_block_queries_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.complete_block_queries_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.block_recovery_with_queries": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.cbc_queries_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.cbc_recovery_with_queries": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.keys_nodup": [],
+    "Cryptopals.PaddingOracleQueryBound.filter_singleton": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.confirmed_matches_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingOracleQueryBound.collected_intermediate_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "newProofModule": "PaddingOracleQueryBound",
+  "newProofClaim": "Exact collected-match uniqueness and at most 4352 oracle queries per AES block, with full CBC recovery under the modeled stable oracle.",
+  "sourceCheckpointCommit": "35511e216c0752415ec30b457fea41dac8bb7326",
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "completeR104a": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "outstanding": "P1-P15 result manifest; actual LZSS and bounded beam mathematics; no all-paper coverage claim.",
+  "notes": [
+    "The no-build Lake probe was stale at five frontiers, not a mathematical failure.",
+    "Fresh isolated project sources replace those stale artifacts; the canonical Lake cache was not changed.",
+    "The threshold flag suppresses two default-threshold exponent warnings without editing existing proof sources.",
+    "Only the eleven new P1 endpoints have a fresh exact-name query in this component.",
+    "The final combined source/axiom publication remains R11."
+  ]
+}

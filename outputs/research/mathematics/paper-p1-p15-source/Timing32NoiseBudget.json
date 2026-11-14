@@ -1,0 +1,14 @@
+{
+  "module": "Timing32NoiseBudget",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 125.416,
+  "sourceSha256": "0c8e6eabb20b3b589746f19a4ca155f72d0e5e5b13dbcdbf88a056afb8a8c420",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

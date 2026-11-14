@@ -1,0 +1,14 @@
+{
+  "module": "Timing32JitterCount",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 48.188,
+  "sourceSha256": "0c14054bf245d7c20eb77c160c875dffd00b7e0fcf21ef6c3052fe6701f4762a",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}

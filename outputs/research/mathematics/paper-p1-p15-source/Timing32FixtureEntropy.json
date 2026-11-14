@@ -1,0 +1,14 @@
+{
+  "module": "Timing32FixtureEntropy",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 11.973,
+  "sourceSha256": "2fee71a63fd726884aa0e04a5717fab2775becd36cb532225624e8886713db56",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true
+}
