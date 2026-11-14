@@ -1,0 +1,45 @@
+'Cryptopals.CurveSpecializationInputPrices.reduction_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.index_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.append_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.operand_mono' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.row_cell_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.rows_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.specialization_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.relation_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.relation_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveSpecializationInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.per_row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.gcd_division_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.division_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.multiplication_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.trim_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.reference_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.binary_control_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.reference_power_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.fixed_add_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.fixed_gcd_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveResiduePolynomialPrices.extraction_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.header_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.boundary_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.prelude_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.relation_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.fixed_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.fixed_difference_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.fixed_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.fixed_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveRootPrefixInputPrices.returned_fixed_operands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

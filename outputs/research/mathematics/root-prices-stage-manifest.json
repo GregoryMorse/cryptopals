@@ -1,0 +1,34 @@
+{
+  "paths": [
+    "docs/CURVE_ROOT_INPUT_PRICES_WORK.md",
+    "docs/benchmarks/curve-root-input-prices-source-checkpoint.json",
+    "lean/AuditCurveRootInputPricesCheckpoint.lean",
+    "lean/CurveResiduePolynomialPrices.lean",
+    "lean/CurveRootPrefixInputPrices.lean",
+    "lean/CurveSpecializationInputPrices.lean",
+    "outputs/research/mathematics/checkpoint_root_inputs.py",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/observation-CurveRootPrefixInputPrices-7ff0d01ace9c-2048-attempt.json",
+    "outputs/research/mathematics/observation-CurveRootPrefixInputPrices-7ff0d01ace9c-2048-attempt.log",
+    "outputs/research/mathematics/residue-specialization-47f1418036fe-development.json",
+    "outputs/research/mathematics/residue-specialization-47f1418036fe-development.log",
+    "outputs/research/mathematics/root-input-prices-seed.json",
+    "outputs/research/subgroup57/AuditCurveRootInputPricesCheckpoint.json",
+    "outputs/research/subgroup57/AuditCurveRootInputPricesCheckpoint.log",
+    "outputs/research/subgroup57/CurveResiduePolynomialPrices.json",
+    "outputs/research/subgroup57/CurveResiduePolynomialPrices.log",
+    "outputs/research/subgroup57/CurveRootPrefixInputPrices.json",
+    "outputs/research/subgroup57/CurveRootPrefixInputPrices.log",
+    "outputs/research/subgroup57/CurveSpecializationInputPrices.json",
+    "outputs/research/subgroup57/CurveSpecializationInputPrices.log"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "scope": "Complete root-prefix component only, R9.2b remains open."
+}

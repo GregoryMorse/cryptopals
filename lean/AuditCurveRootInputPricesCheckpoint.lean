@@ -1,0 +1,39 @@
+import CurveSpecializationInputPrices
+import CurveResiduePolynomialPrices
+import CurveRootPrefixInputPrices
+
+#print axioms Cryptopals.CurveSpecializationInputPrices.reduction_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.index_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.append_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.operand_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.row_cell_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.row_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.rows_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.specialization_mono
+#print axioms Cryptopals.CurveSpecializationInputPrices.relation_width
+#print axioms Cryptopals.CurveSpecializationInputPrices.relation_bits
+#print axioms Cryptopals.CurveSpecializationInputPrices.budget_bound
+#print axioms Cryptopals.CurveSpecializationInputPrices.complete_cost
+#print axioms Cryptopals.CurveResiduePolynomialPrices.inverse_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.per_row_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.gcd_division_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.division_bound
+#print axioms Cryptopals.CurveResiduePolynomialPrices.multiplication_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.trim_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.reference_product_bound
+#print axioms Cryptopals.CurveResiduePolynomialPrices.binary_control_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.reference_power_bound
+#print axioms Cryptopals.CurveResiduePolynomialPrices.fixed_add_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.fixed_gcd_mono
+#print axioms Cryptopals.CurveResiduePolynomialPrices.extraction_mono
+#print axioms Cryptopals.CurveRootPrefixInputPrices.header_mono
+#print axioms Cryptopals.CurveRootPrefixInputPrices.boundary_mono
+#print axioms Cryptopals.CurveRootPrefixInputPrices.prelude_mono
+#print axioms Cryptopals.CurveRootPrefixInputPrices.relation_prefix_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.fixed_power_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.fixed_difference_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.fixed_root_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.fixed_prefix_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.budget_bound
+#print axioms Cryptopals.CurveRootPrefixInputPrices.complete_cost
+#print axioms Cryptopals.CurveRootPrefixInputPrices.returned_fixed_operands

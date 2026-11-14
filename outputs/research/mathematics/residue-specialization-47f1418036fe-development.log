@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\CurveSpecializationInputPrices.lean:18:9: error: unsolved goals
+case none
+context : Context
+input bound : ℕ
+within : input ≤ bound
+mode : context.modulus = none
+⊢ 1 ≤ 1
