@@ -29,7 +29,7 @@ def check() -> dict:
         matches = list(re.finditer(r'^### ' + re.escape(round_id) + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S))
         assert len(matches) == 1, (round_id, 'Missing or duplicate work card')
         card = matches[0].group(1)
-        for field in ['Dependency', 'Deliverable', 'Validation', 'Next']:
+        for field in ['Dependency', 'Deliverable', 'Validation', 'Evidence', 'Next']:
             assert len(re.findall(r'^\*\*' + field + r':\*\* .+', card, re.M)) == 1, (round_id, field)
         for step in range(1, 5):
             assert re.search(r'^' + str(step) + r'\. ', card, re.M), (round_id, step)

@@ -1,0 +1,53 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:32:2: error: unsolved goals
+case neg
+p height : ℕ
+inst✝ : Fact (Nat.Prime p)
+input : SchoofCheckedCounterWork.Input p height
+supported : SchoofOriginalGeneratedEntry.Supported input
+rounds cap : ℕ
+valid : ¬SchoofCurveGuardWork.accepts p input.a input.b = true
+⊢ (SchoofClassicalAdmissionWork.budget height p rounds cap +
+      if h : false = true then SchoofCounterGeneratedCore.budget (SchoofCheckedCounterWork.configuration input ⋯) ⋯ + 3
+      else 1) ≤
+    SchoofClassicalAdmissionWork.budget height p rounds cap +
+      if h : false = true then
+        CurveAuxiliaryClassicalPrice.budget (SchoofCheckedCounterWork.configuration input ⋯) ⋯ + 3
+      else 1
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:32:73: warning: This simp argument is unused:
+  ↓reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SchoofOriginalGeneratedEntry.budget, classicalBudget, valid, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:32:85: warning: This simp argument is unused:
+  le_refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SchoofOriginalGeneratedEntry.budget, classicalBudget, valid, ↓reduceDIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:75:45: error: Application type mismatch: The argument
+  CurveCounterEntryDomains.selector_room input.csharp p raw supported
+has type
+  input.csharp = true → 4 * SchoofOddSelectorPublic.curveCutoff p ≤ 2147483647
+but is expected to have type
+  SEAObservationStepContext.Configuration.csharp ?m.18 = true →
+    4 * SchoofOddSelectorPublic.curveCutoff ?m.16 ≤ 2147483647
+in the application
+  sea_generated_budget_bound ?m.18 ?m.19 ?m.20 ?m.21
+    (CurveCounterEntryDomains.selector_room input.csharp p raw supported)
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:74:58: warning: This simp argument is unused:
+  valid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAOriginalGeneratedEntry.budget, seaBudget, ↓reduceDIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryOriginalPrices.lean:74:64: warning: This simp argument is unused:
+  ↓reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SEAOriginalGeneratedEntry.budget, seaBudget, valid]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

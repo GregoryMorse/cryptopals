@@ -1,0 +1,137 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryResolvePrices.lean:38:2: error: `gcongr` did not make progress.
+
+n m b N M B bound : ℕ
+hn : n ≤ N
+hm : m ≤ M
+hb : b ≤ B
+restriction :
+  SEAUniformFinishPrices.restrictionPrice n m bound.size ≤ SEAUniformFinishPrices.restrictionPrice N M bound.size
+⊢ (have bits := 6 * b + bound.size + 1;
+    5 * (2 * (3 * bits + 2) + 1) ^ 2 + 6 + (3 * (2 * (3 * bits + 2) + 1) ^ 2 + 5) +
+        SEAUniformFinishPrices.restrictionPrice n m bound.size +
+      6) ≤
+    have bits := 6 * B + bound.size + 1;
+    5 * (2 * (3 * bits + 2) + 1) ^ 2 + 6 + (3 * (2 * (3 * bits + 2) + 1) ^ 2 + 5) +
+        SEAUniformFinishPrices.restrictionPrice N M bound.size +
+      6
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryResolvePrices.lean:59:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 1
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑N
+ b := ↑n
+ c := ↑M
+ d := ↑m
+ e := ↑(SEAUniformCrtPreparation.width N M)
+ f := ↑(SEAUniformCrtPreparation.width n m)
+ g := ↑(SEAUniformMatchingPreparation.price p N M (SEAUniformCrtPreparation.width N M)
+    (SEAUniformCrtPreparation.width N M) limit)
+ h := ↑(SEAUniformMatchingPreparation.price p n m (SEAUniformCrtPreparation.width n m)
+    (SEAUniformCrtPreparation.width n m) limit)
+ i := ↑(SEAUniformMatchingScan.suffixPrice p N M (SEAUniformCrtPreparation.width N M) bound limit)
+ j := ↑(SEAUniformMatchingScan.suffixPrice p n m (SEAUniformCrtPreparation.width n m) bound limit)
+ k := ↑(have room := SEAUniformCrtPreparation.width n m;
+  SEAUniformMatchingPreparation.price p n m room room limit +
+      SEAUniformMatchingScan.suffixPrice p n m room bound limit +
+    5)
+ l := ↑(have room := SEAUniformCrtPreparation.width N M;
+  SEAUniformMatchingPreparation.price p N M room room limit +
+      SEAUniformMatchingScan.suffixPrice p N M room bound limit +
+    5)
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryResolvePrices.lean:87:2: error: `gcongr` did not make progress.
+
+a b A B bound points : ℕ
+ha : a ≤ A
+hb : b ≤ B
+⊢ (have width := a + b + (2 * bound).size + points.size + 1;
+    2 * SchoofCrtStepWork.charge 2 ↑bound + 3 * (2 * width + 1) ^ 2 + 11) ≤
+    have width := A + B + (2 * bound).size + points.size + 1;
+    2 * SchoofCrtStepWork.charge 2 ↑bound + 3 * (2 * width + 1) ^ 2 + 11
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryResolvePrices.lean:92:2: error: `gcongr` did not make progress.
+
+a b A B bound : ℕ
+ha : a ≤ A
+hb : b ≤ B
+⊢ (have width := a + b + bound.size + 3;
+    2 * (2 * width + 1) ^ 2 + width + 6) ≤
+    have width := A + B + bound.size + 3;
+    2 * (2 * width + 1) ^ 2 + width + 6
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryResolvePrices.lean:103:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  u ≥ 0
+  t ≥ 0
+  t - u ≥ 1
+  s ≥ 0
+  r ≥ 0
+  r - s ≥ 0
+  q ≥ 0
+  o ≥ 0
+  o - q ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑N
+ b := ↑n
+ c := ↑M
+ d := ↑m
+ e := ↑(SEAUniformCrtPreparation.width N M)
+ f := ↑(SEAUniformCrtPreparation.width n m)
+ g := ↑(SEAUniformSingletonPrices.singletonPrice N M)
+ h := ↑(SEAUniformSingletonPrices.singletonPrice n m)
+ i := ↑(SEAUniformFinishPrices.productPrice N M (SEAUniformCrtPreparation.width N M))
+ j := ↑(SEAUniformFinishPrices.productPrice n m (SEAUniformCrtPreparation.width n m))
+ k := ↑(SEAUniformSingletonPrices.guardsPrice (SEAUniformCrtPreparation.width N M) (SEAUniformCrtPreparation.width N M)
+    bound points)
+ l := ↑(SEAUniformSingletonPrices.guardsPrice (SEAUniformCrtPreparation.width n m) (SEAUniformCrtPreparation.width n m)
+    bound points)
+ o := ↑(SEAUniformSingletonPrices.centerPrice (SEAUniformCrtPreparation.width N M) (SEAUniformCrtPreparation.width N M)
+    bound)
+ q := ↑(SEAUniformSingletonPrices.centerPrice (SEAUniformCrtPreparation.width n m) (SEAUniformCrtPreparation.width n m)
+    bound)
+ r := ↑(SEAUniformResolvedMatching.price p N M bound limit points)
+ s := ↑(SEAUniformResolvedMatching.price p n m bound limit points)
+ t := ↑(have room := SEAUniformCrtPreparation.width n m;
+  SEAUniformSingletonPrices.singletonPrice n m + SEAUniformFinishPrices.productPrice n m room +
+          SEAUniformSingletonPrices.guardsPrice room room bound points +
+        SEAUniformSingletonPrices.centerPrice room room bound +
+      SEAUniformResolvedMatching.price p n m bound limit points +
+    7)
+ u := ↑(have room := SEAUniformCrtPreparation.width N M;
+  SEAUniformSingletonPrices.singletonPrice N M + SEAUniformFinishPrices.productPrice N M room +
+          SEAUniformSingletonPrices.guardsPrice room room bound points +
+        SEAUniformSingletonPrices.centerPrice room room bound +
+      SEAUniformResolvedMatching.price p N M bound limit points +
+    7)

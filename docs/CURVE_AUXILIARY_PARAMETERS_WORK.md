@@ -4,7 +4,7 @@ Checkpoint: 2026-11-14. **R8 is source-closed: 236 distinct endpoints in
 46 modules**, with a fresh full exact-name standard-axiom query. The audit
 and refreshed native evidence are committed in `8a71be4d`. See the
 [milestone receipt](benchmarks/curve-auxiliary-parameters-source-checkpoint.json)
-and [remaining execution plan](PURE_MATH_ROUNDS.md). Continue R9.1.
+and [remaining execution plan](PURE_MATH_ROUNDS.md). R9.1 is also closed in the [complete substitution map](CURVE_AUXILIARY_SUBSTITUTION_WORK.md). Continue R9.2a.
 
 ## Complete proof chain
 

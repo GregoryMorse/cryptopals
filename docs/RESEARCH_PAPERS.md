@@ -1,6 +1,35 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Complete auxiliary-prime/original-entry milestone — 2026-11-14
+## Complete auxiliary-price substitution exit - 2026-11-14
+
+**R0-R8 and R9.1 are source-closed. Next: R9.2a.** The
+[complete substitution map](CURVE_AUXILIARY_SUBSTITUTION_WORK.md) has
+90 endpoints across nine modules, both actual generated complete prices
+and both original-input entry joins. A fresh full exact-name standard-axiom
+query passes. See the [receipt](benchmarks/curve-auxiliary-substitution-source-checkpoint.json).
+Source caps: 15 endpoints at 2048 MiB; 75 at 3072 MiB, each with its
+retained exact-source 2048 MiB memory failure. The closed R8 milestone
+and unchanged native receipts remain pinned; no protected source changed.
+
+The [detailed remaining plan](PURE_MATH_ROUNDS.md) has **19 execution
+rounds in three milestones**: five R9, nine R10 and five R11. Each card
+has dependencies, four ordered steps, deliverables, validation, retained
+evidence paths and a next round. Provisional focused work is **16.75-36
+hours plus build waits**; reforecast at R9.5 or a precisely evidenced new
+obligation. A helper or short agent turn does not close a round.
+
+R9.2a-b must replace the actual generated relation/residue leaf prices
+with original-input degree, precision and unreduced-height bounds. R9.3
+handles retained global state; R9.4-5 finish both explicit finite budgets
+and A6e.1. R10 covers complexity and all 43 paper scopes, including exact
+probability laws/event splits and errata. R11 is the fresh combined build.
+The published baseline stays 8,691; A6e.1/A6e.2, whole SEA/1-66 acceptance
+and separately delegated host/protocol/distribution obligations remain open.
+Pure mathematics only; no new exhaustive RC4 or global challenge run.
+
+Older dated checkpoint notices below are historical.
+
+## Historical auxiliary-prime/original-entry milestone — 2026-11-14
 
 **R0–R8 are source-closed. Next: R9.1.** The
 [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) has 236

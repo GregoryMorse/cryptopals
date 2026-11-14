@@ -1,0 +1,31 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryCrtPrice.lean:56:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  k ≥ 0
+  j ≥ 0
+  j - k ≥ -1
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g + h + i - j + k - l ≥ -9
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d + e + f - g - h - i ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 0
+where
+ a := ↑cap
+ b := ↑bits
+ c := ↑(List.map Nat.size (q :: rest)).sum
+ d := ↑((2 * width + 1) ^ 2)
+ e := ↑(SchoofCrtInverseWork.budget cap width)
+ f := ↑(SchoofCrtStepWork.budget cap width)
+ g := ↑((2 * q.size + 1) ^ 2)
+ h := ↑(SchoofCrtInverseWork.budget bits q.size)
+ i := ↑(SchoofCrtStepWork.budget bits q.size)
+ j := ↑rest.length * ↑(rowBudget cap width)
+ k := ↑(SchoofCrtLoopWork.moduliBudget rest (bits + q.size))
+ l := ↑(rowBudget cap width)

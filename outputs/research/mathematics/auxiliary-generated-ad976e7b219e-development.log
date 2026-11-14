@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryGeneratedBounds.lean:35:4: error: Application type mismatch: The argument
+  (SchoofCounterSelectionWork.select field target odd inputs 1 0).chosen.length
+has type
+  ℕ
+of sort `Type` but is expected to have type
+  Type ?u.8
+of sort `Type (?u.8 + 1)` in the application
+  @InitialSeg (SchoofCounterSelectionWork.select field target odd inputs 1 0).chosen.length
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryGeneratedBounds.lean:35:83: error(lean.unknownIdentifier): Unknown identifier `nputs.length`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryGeneratedBounds.lean:43:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b ≤ 0
+  a - b + c ≤ 0
+where
+ a := ↑(SchoofCounterSelectionWork.select field target odd inputs 1 0).remaining.length
+ b := ↑inputs.length
+ c := ↑(SchoofCounterSelectionWork.select field target odd inputs 1 0).chosen.length
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryGeneratedBounds.lean:70:17: error(lean.unknownIdentifier): Unknown identifier `chosen_length`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryGeneratedBounds.lean:69:51: error: unsolved goals
+p height : ℕ
+inst✝ : Fact (Nat.Prime p)
+config : SchoofCounterSelectedWork.Configuration p height
+room : Room config
+⊢ (classicalSteps config room).length ≤ count p

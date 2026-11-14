@@ -1,0 +1,1305 @@
+{
+  "recordedAtUtc": "2026-11-14T03:24:08.476508+00:00",
+  "currentRound": "R9",
+  "nextPacket": "R9.2a",
+  "nextExecutionRound": "R9.2a",
+  "remainingRounds": 3,
+  "remainingMilestones": 3,
+  "unfinishedPackets": 14,
+  "remainingExecutionRounds": 19,
+  "executionRoundIds": [
+    "R9.2a",
+    "R9.2b",
+    "R9.3",
+    "R9.4",
+    "R9.5",
+    "R10.1",
+    "R10.2",
+    "R10.3",
+    "R10.4a",
+    "R10.4b",
+    "R10.4c",
+    "R10.4d",
+    "R10.4e",
+    "R10.5",
+    "R11.1",
+    "R11.2",
+    "R11.3",
+    "R11.4",
+    "R11.5"
+  ],
+  "paperInventoryIds": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P28",
+    "P29",
+    "P30",
+    "P30a",
+    "P31",
+    "P32",
+    "P33",
+    "P34",
+    "P35",
+    "P36",
+    "P37",
+    "P38",
+    "P39",
+    "P40",
+    "P40a",
+    "P41"
+  ],
+  "previousGoalTurnClassification": "progress",
+  "currentGoalTurnClassification": "progress",
+  "planSha256": "6784c6f2e81ca46f7d79b2761f53cd23ef81633cbdeccb377acfc6e848b60b8f",
+  "completedRounds": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "completedR7Packets": [
+    "R7.1",
+    "R7.2",
+    "R7.3",
+    "R7.4",
+    "R7.5"
+  ],
+  "completedR7ExecutionRounds": [
+    "R7.4a",
+    "R7.4b",
+    "R7.4c",
+    "R7.5"
+  ],
+  "liveOwnedProcess": null,
+  "currentReceipt": "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
+  "sourceCheckpointCommit": "e986998d11e455a56c9330000316de8a2a94dc65",
+  "currentPlan": "docs/PURE_MATH_ROUNDS.md",
+  "currentProofMap": "docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md",
+  "checkedModules": [
+    "CurveAuxiliaryCrtPrice",
+    "CurveAuxiliaryGeneratedBounds",
+    "CurveAuxiliaryScalarPrices",
+    "CurveAuxiliaryResolvePrices",
+    "CurveAuxiliaryAdministrationPrice",
+    "CurveAuxiliarySelectionPrice",
+    "CurveAuxiliaryClassicalPrice",
+    "CurveAuxiliarySeaPrice",
+    "CurveAuxiliaryOriginalPrices"
+  ],
+  "newlyCheckedEndpoints": 90,
+  "accumulatedR7CheckedEndpoints": 358,
+  "accumulatedR7CheckedModules": 68,
+  "sourceSha256": {
+    "lean/CurveAuxiliaryCrtPrice.lean": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
+    "lean/CurveAuxiliaryGeneratedBounds.lean": "cfc91063eb7cb102bad83de507b950ded8a5c50cbd9393ef434ee5423a423732",
+    "lean/CurveAuxiliaryScalarPrices.lean": "4ae8b04ce9b18f9419277887323227fa663dd4274bb40448c710111d63442d4e",
+    "lean/CurveAuxiliaryResolvePrices.lean": "a4c08b34fadd10739d950eb0ad94e1de4326719d77cd2c4dd527563cc9af0c3d",
+    "lean/CurveAuxiliaryAdministrationPrice.lean": "403e307095a2470cc8daf19361627b2c3eca7c0b3a50867b5a7c476ba2b06d28",
+    "lean/CurveAuxiliarySelectionPrice.lean": "1201291d063c8b28848222648c81f593b29cebfbdc0b04c8577905491df94f44",
+    "lean/CurveAuxiliaryClassicalPrice.lean": "597ad2401a06c6b0d4332093df50fcc820a4ee98430ffac2280b0868107b0f6a",
+    "lean/CurveAuxiliarySeaPrice.lean": "7d411cadd52ebe06163a363103ea28c5f143cf984fa5405df3a07cedea80b2ab",
+    "lean/CurveAuxiliaryOriginalPrices.lean": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
+    "lean/AuditCurveAuxiliarySubstitutionCheckpoint.lean": "032011536386381f0ab8921e10d69526ccafcfeeb0d96b51154e4966086ca40b"
+  },
+  "protectedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "prerequisitePins": 2630,
+  "standardAxiomAuditPassed": true,
+  "sourceEndpointsByMemoryCapMiB": {
+    "2048": 15,
+    "3072": 75
+  },
+  "finalRetainedSourceCompilerSeconds": 201.736,
+  "freshAxiomQuerySeconds": 21.524,
+  "capturedDevelopmentCompilerSeconds": 364.687,
+  "retainedMemoryFailureCompilerSeconds": 673.995,
+  "activeDevelopmentSeconds": null,
+  "timingScope": "R9.1 retained source/query records. Historical active development is unknown; no compiler-time-to-development conversion.",
+  "sourceMemoryRetryEvidence": {
+    "SchoofCounterGeneratedCandidates": {
+      "record": {
+        "module": "SchoofCounterGeneratedCandidates",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 42.283,
+        "sourceSha256": "7e69f6ac1da00b234e875d4dd68393fdae3c70b74400ebbb448ab73f2da2a55d",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedCandidates-7e69f6ac1da0-2048-attempt.json",
+      "recordSha256": "f915cb45855de822a3c3d7bf4fb652034b3624d541520913a31461384f274f14",
+      "logPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedCandidates-7e69f6ac1da0-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "SchoofCounterGeneratedOddInputs": {
+      "record": {
+        "module": "SchoofCounterGeneratedOddInputs",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 26.858,
+        "sourceSha256": "3422531a77e258691f47a28ec9fb25a362a69272daa53db96d13cb6a85a37522",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedOddInputs-3422531a77e2-2048-attempt.json",
+      "recordSha256": "10514ab396533f7f15e0bb938f3060536fc30c9ff89f96df0187c611096a01a7",
+      "logPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedOddInputs-3422531a77e2-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "SchoofCounterGeneratedCore": {
+      "record": {
+        "module": "SchoofCounterGeneratedCore",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 18.049,
+        "sourceSha256": "29b65fe0253338c631cbb8f1fb5ab721ce96392beb9fad8f748e898f99c51b6c",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedCore-29b65fe02533-2048-attempt.json",
+      "recordSha256": "0952f12f69e23e4ff7fa4e86c74ef2860124adf2b59003b1cb9402456b4e429a",
+      "logPath": "outputs/research/mathematics/observation-SchoofCounterGeneratedCore-29b65fe02533-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "SEAControllerGeneratedEntry": {
+      "record": {
+        "module": "SEAControllerGeneratedEntry",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 26.599,
+        "sourceSha256": "c245868db23279ab572aab3c7a02ca22ad82121b775a3bafd4d5995e66e1edd2",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SEAControllerGeneratedEntry-c245868db232-2048-attempt.json",
+      "recordSha256": "8e1c8b41d4fc4aa1d25c77685365cf271914591d538e0937a9f9a94d94091518",
+      "logPath": "outputs/research/mathematics/observation-SEAControllerGeneratedEntry-c245868db232-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "CurveCounterEntryDomains": {
+      "record": {
+        "module": "CurveCounterEntryDomains",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 12.643,
+        "sourceSha256": "0fe71567436a34a49c7760301026df4c4a97425184ec01d2ab10ab735050eaa8",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-CurveCounterEntryDomains-0fe71567436a-2048-attempt.json",
+      "recordSha256": "98ef2c0cc0568a84087426b97666317580bf3f5389a2127a701d88f6d7e88cab",
+      "logPath": "outputs/research/mathematics/observation-CurveCounterEntryDomains-0fe71567436a-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "AuditCurveGeneratedEntryCheckpoint": {
+      "record": {
+        "module": "AuditCurveGeneratedEntryCheckpoint",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 289.055,
+        "sourceSha256": "3bec4cce4e82c330f70e3f378c0d5cc695b601a8f116db7ee40142c55c15c991",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-AuditCurveGeneratedEntryCheckpoint-3bec4cce4e82-2048-attempt.json",
+      "recordSha256": "bc009f77e21a3f84635a263cede2573ad0d6259cd4968f7ac21927f3064ed4e2",
+      "logPath": "outputs/research/mathematics/observation-AuditCurveGeneratedEntryCheckpoint-3bec4cce4e82-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "SchoofOriginalGeneratedEntry": {
+      "record": {
+        "module": "SchoofOriginalGeneratedEntry",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 10.537,
+        "sourceSha256": "7c7b5de6cf536ca7228bb4a7bb385cb87b8e539ee28ef4f35010ff1ea9350dba",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SchoofOriginalGeneratedEntry-7c7b5de6cf53-2048-attempt.json",
+      "recordSha256": "a9c2295c5f7ca24b9a5e5ebfe5a5326e97176c1b9282c047e70ccfb971212cc7",
+      "logPath": "outputs/research/mathematics/observation-SchoofOriginalGeneratedEntry-7c7b5de6cf53-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "SEAOriginalGeneratedEntry": {
+      "record": {
+        "module": "SEAOriginalGeneratedEntry",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 10.66,
+        "sourceSha256": "96cc1894562199161c19b1eb641fce6a4a0123b750a698969e3bedf2f6134207",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-SEAOriginalGeneratedEntry-96cc18945621-2048-attempt.json",
+      "recordSha256": "66a0b319dfdc88eb4029605ab87a87139aca64ef77d7911e6cd74816439ca5da",
+      "logPath": "outputs/research/mathematics/observation-SEAOriginalGeneratedEntry-96cc18945621-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "CurveCounterBoundaryCases": {
+      "record": {
+        "module": "CurveCounterBoundaryCases",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 220.358,
+        "sourceSha256": "9a8cffde24e2d097f61f14ffbccc66ecb1821065d27160a57bc174866041afaa",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-CurveCounterBoundaryCases-9a8cffde24e2-2048-attempt.json",
+      "recordSha256": "ba33958823d3282ab081675a086b227108078ef87356d7800bb5e0bff67e1c4d",
+      "logPath": "outputs/research/mathematics/observation-CurveCounterBoundaryCases-9a8cffde24e2-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    },
+    "AuditCurveOriginalEntriesCheckpoint": {
+      "record": {
+        "module": "AuditCurveOriginalEntriesCheckpoint",
+        "exitCode": 3221226505,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 16.953,
+        "sourceSha256": "a0e0f9f630645464a5d84b3f934ef1030eca6a6f50a2d9c49c4ccc516a133e51",
+        "diagnosticLines": 1
+      },
+      "recordPath": "outputs/research/mathematics/observation-AuditCurveOriginalEntriesCheckpoint-a0e0f9f63064-2048-attempt.json",
+      "recordSha256": "53cf8f134e7873fc2159c81850ea997934e4df1dc600d87f5e51c95d0a72de0b",
+      "logPath": "outputs/research/mathematics/observation-AuditCurveOriginalEntriesCheckpoint-a0e0f9f63064-2048-attempt.log",
+      "logSha256": "ee681c06673084478c8982655be624508d5812f59b8d3051f846f494c8478113"
+    }
+  },
+  "developmentCompilerSummaries": [
+    {
+      "module": "SchoofTrialPrimeProgram",
+      "sourceSha256": "665225958976d35d4300ca39b44226e7cb355c81ceb294411c6b9862783f2cdb",
+      "memoryCapMiB": 2048,
+      "seconds": 68.895,
+      "exitCode": 1,
+      "diagnosticLines": 1
+    },
+    {
+      "module": "SchoofTrialPrimeMeaning",
+      "sourceSha256": "46df3857ae49c086adbf81e4addae675661689a9ab97a143474fcb705d90846c",
+      "memoryCapMiB": 2048,
+      "seconds": 15.36,
+      "exitCode": 1,
+      "diagnosticLines": 177
+    },
+    {
+      "module": "SchoofTrialPrimeWork",
+      "sourceSha256": "fb3ff8c3099e5b58423b2b3ace8ac5586551549521b00683e81cc0f8823764b6",
+      "memoryCapMiB": 2048,
+      "seconds": 21.027,
+      "exitCode": 1,
+      "diagnosticLines": 41
+    },
+    {
+      "module": "SchoofTrialPrimeHost",
+      "sourceSha256": "674257c68e4f0ba6862c2621b6ad015b18983b485a604b99ef545c597046c60c",
+      "memoryCapMiB": 2048,
+      "seconds": 26.732,
+      "exitCode": 1,
+      "diagnosticLines": 10
+    }
+  ],
+  "nativeEvidence": {
+    "docs/benchmarks/schoof-trial-prime-routes.json": {
+      "receiptSha256": "af2f19e440cfd8faefbfa6e0201ed0cb9e843f475e5833581fec8da1b4ca4e29",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": false
+    },
+    "docs/benchmarks/schoof-next-prime-routes.json": {
+      "receiptSha256": "5b4f0d5215db1c1783d3179b6a4aa079148a11a33065f5e66414aaa2c2d11515",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": false
+    },
+    "docs/benchmarks/schoof-counter-boundary-work-checks.json": {
+      "receiptSha256": "06bae2bf164230c49d2ba9f9e9981362c0e33fbfaf051b3d09b2a073997e172e",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": false
+    },
+    "docs/benchmarks/schoof-manual-counter-routes.json": {
+      "receiptSha256": "218c51c66d9b83b8e8ad7c9724c1b123b6564075117c3406b95f0fee3ab24535",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": false
+    },
+    "docs/benchmarks/curve-entry-domain-routes.json": {
+      "receiptSha256": "f7f60f7b921981707ad722ba86e08d1ee4717aca3b7abec611a7cf7e37a737ab",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": false
+    },
+    "docs/benchmarks/sea-refinement-r8-exit.json": {
+      "receiptSha256": "e2f95e032ffdea4e97a243a4d8f55b5d4dd822062b6e1fba943f3bd883315f2f",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": true
+    },
+    "docs/benchmarks/sea-validated-residue-r8-exit.json": {
+      "receiptSha256": "f5ea2ecd1917317db59b69a83834cf439a5413cf501d8bbcf141e2db5a9eea0f",
+      "sourceAndCheckerClosureVerified": true,
+      "freshlyRunThisExit": true
+    }
+  },
+  "nextConcreteAction": "R9.2a: derive actual generated relation layout, precision, degree and every unreduced integer/prefix height from original auxiliary/field inputs; substitute in StepWork generation leaves, preserving both contexts and schedules.",
+  "plannedProofOrder": [
+    "R9.2a eta/Newton raw heights and generator prices.",
+    "R9.2b kernel/quotient/torsion/retry leaves.",
+    "Follow all remaining R9-R11 work cards in order."
+  ],
+  "proofPerformanceDiscipline": "Keep huge already proved affine budgets locally opaque while transporting monotonicity. Normalize report projections/parameter wrappers explicitly on both goal and evidence before omega. A quiet process is live until its handle is terminal; do not restart on observation timeout.",
+  "exactOpenObligations": [
+    "R9 / A6e.1 all original-input substitutions and both full finite budgets.",
+    "R10 / A6e.2 supported asymptotics, required paper scopes, probability and errata.",
+    "R11 fresh combined mathematical publication.",
+    "Delegated host/protocol/distribution and whole 1\u201366 probability composition."
+  ],
+  "finishingHelperDiscipline": "checkpoint_auxiliary_substitution.py verify is current. Do not rerun publish helpers after advancing.",
+  "noReopeningClosedMathematicsWithoutEvidence": true,
+  "pureMathematicsOnly": true,
+  "registeredCombinedEndpoints": 8691,
+  "completeR7": true,
+  "completeGoal": false,
+  "provisionalFocusedHours": [
+    16.75,
+    36
+  ],
+  "forecastScope": "R9.1 retired at its full exit; 19 rounds / 16.75-36 provisional focused hours plus build waits. Five R9, nine R10, five R11. Reforecast at R9.5 or a precisely evidenced required omission.",
+  "priorComponentAxiomQuerySeconds": 418.245,
+  "sourceCheckScope": "Nine exact-hash source checks and a fresh full 90-name standard-axiom query. Prerequisites and unchanged native evidence reused by hash; not the R11 fresh combined source build.",
+  "r8NativeReceipt": "docs/benchmarks/schoof-next-prime-routes.json",
+  "currentR8CheckedEndpoints": 236,
+  "currentR8CheckedModules": 46,
+  "completeR8": true,
+  "completedR8ExecutionRounds": [
+    "R8.1",
+    "R8.2",
+    "R8.3a",
+    "R8.3b",
+    "R8.4",
+    "R8.5"
+  ],
+  "developmentChecks": [
+    {
+      "record": {
+        "module": "CurveAuxiliaryCrtPrice",
+        "exitCode": 1,
+        "sourceStableDuringCompilation": true,
+        "memoryCapMiB": 2048,
+        "seconds": 364.687,
+        "sourceSha256": "2660d1bfe74594fa7f030387add25a0d7a11c3524b63bf02f70fc7ad7ad45ced",
+        "diagnosticLines": 31
+      },
+      "recordPath": "outputs/research/mathematics/auxiliary-crt-price-2660d1bfe745-development.json",
+      "recordSha256": "d97a1f53bae883578cb2b650e483edc9a8520d508bd447ed4014111c743606fd",
+      "logPath": "outputs/research/mathematics/auxiliary-crt-price-2660d1bfe745-development.log",
+      "logSha256": "ce4b28eccd75cf4844ac3837b239f7afc2d674c69aac06d07da387c570860d6e"
+    }
+  ],
+  "currentR8Drafts": [],
+  "externalKeySourceSha256": {
+    "lean/.lake/packages/mathlib/Mathlib/NumberTheory/Chebyshev.lean": "cd49495ce6112375930086b343d33c2bfbc0faa94ee25b9d64adc077cf1b2fe4",
+    "lean/.lake/packages/mathlib/Mathlib/NumberTheory/Primorial.lean": "6c9a50cc14e51354fa65e4384f1bdf6bde2eabafcb8349667db5cc1794138ba2",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean": "aa0d69834ab806e1e35cade2672c983ff35320a7ed8811562fb5fe1c2b892a41",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean": "5c3ecb5112d5d46df46d3dff3efa1548095356259633b34885db8ab4275340a2",
+    "lean/.lake/packages/mathlib/Mathlib/Analysis/Real/Sqrt.lean": "f4e96c735ead60a8983bcf8eb6e38dfd05d8102c3f741094f73639858605bb6a"
+  },
+  "contingencyC1Status": "retired without activation: unconditional quantitative product proved in R8.3a",
+  "r83bSourceFinding": {
+    "Python/Set8/schoof.py": "_next_prime remains the unbounded probable-prime reference; add explicit bounded manual-search/manual-root proof route at original source join, preserving reference.",
+    "CSharp/Set8/Schoof.cs": "private NextPrime remains unbounded IsProbablePrime reference; add explicit bounded manual route at source join, preserving reference."
+  },
+  "r83bCheckedIntermediateModules": {
+    "SchoofSelectorPrimeProducts": {
+      "module": "SchoofSelectorPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 107.993,
+      "sourceSha256": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorProgram": {
+      "module": "SchoofOddSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 113.863,
+      "sourceSha256": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorDomain": {
+      "module": "SchoofOddSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 70.827,
+      "sourceSha256": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorMeaning": {
+      "module": "SchoofOddSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 25.823,
+      "sourceSha256": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorUniformPrices": {
+      "module": "SchoofSelectorUniformPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 201.237,
+      "sourceSha256": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorWork": {
+      "module": "SchoofOddSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 33.214,
+      "sourceSha256": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorPublic": {
+      "module": "SchoofOddSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.643,
+      "sourceSha256": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchPotential": {
+      "module": "SchoofSelectorSearchPotential",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.221,
+      "sourceSha256": "83bbb302db78a18034b637742bcbca5234d8e7d348ad85767c2962496a0a4500",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorCounters": {
+      "module": "SchoofOddSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.678,
+      "sourceSha256": "2c2d9cc137d7cba3fec634766df59ba3a68602aaa16d6774619906464c60cc2c",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorPrefixFacts": {
+      "module": "SchoofSelectorPrefixFacts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.287,
+      "sourceSha256": "5cfac95a10d69d185c7537db0b3086cffb6a35198e0633e5488df35d9126fc85",
+      "diagnosticLines": 0
+    }
+  },
+  "completeR83b": true,
+  "r83bCheckedComponentReceipt": "docs/benchmarks/schoof-odd-selector-source-checkpoint.json",
+  "r83bFinalSourceCompilation": {
+    "SchoofSelectorPrimeProducts": {
+      "module": "SchoofSelectorPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 107.993,
+      "sourceSha256": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorProgram": {
+      "module": "SchoofOddSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 113.863,
+      "sourceSha256": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorDomain": {
+      "module": "SchoofOddSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 70.827,
+      "sourceSha256": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorMeaning": {
+      "module": "SchoofOddSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 25.823,
+      "sourceSha256": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorUniformPrices": {
+      "module": "SchoofSelectorUniformPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 201.237,
+      "sourceSha256": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorWork": {
+      "module": "SchoofOddSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 33.214,
+      "sourceSha256": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorPublic": {
+      "module": "SchoofOddSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.643,
+      "sourceSha256": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchPotential": {
+      "module": "SchoofSelectorSearchPotential",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.221,
+      "sourceSha256": "83bbb302db78a18034b637742bcbca5234d8e7d348ad85767c2962496a0a4500",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorCounters": {
+      "module": "SchoofOddSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.678,
+      "sourceSha256": "2c2d9cc137d7cba3fec634766df59ba3a68602aaa16d6774619906464c60cc2c",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorPrefixFacts": {
+      "module": "SchoofSelectorPrefixFacts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.287,
+      "sourceSha256": "5cfac95a10d69d185c7537db0b3086cffb6a35198e0633e5488df35d9126fc85",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalPrimeProducts": {
+      "module": "SchoofClassicalPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 267.647,
+      "sourceSha256": "e9d0c9ff88eb2862f87ea17005d60cd3b41effb06775edc0a774850010beb217",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorProgram": {
+      "module": "SchoofClassicalSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 44.596,
+      "sourceSha256": "4ce335b20bf31e5d8797f11e8b23427d7a4ef75016a3f87e090addcca7a6ab23",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorDomain": {
+      "module": "SchoofClassicalSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 12.048,
+      "sourceSha256": "8c28f24b085ea485e67d92042ed1588760d5648eb1450349fb7650f068c21123",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorMeaning": {
+      "module": "SchoofClassicalSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 68.687,
+      "sourceSha256": "c53748988128334710e77e53b7fd446766b15b6016946f250982fd276b0a833c",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorWork": {
+      "module": "SchoofClassicalSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.233,
+      "sourceSha256": "fa22497ecccdf6f0f18755b62cdf04551e2ee2483287913fc162bc8e2acd6e94",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchBounds": {
+      "module": "SchoofSelectorSearchBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.868,
+      "sourceSha256": "5a66be4ca3c99cb0eff34cc060c1a4f8a3239863b37c5fd0fff6fc492c3ebab5",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorCounters": {
+      "module": "SchoofClassicalSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.641,
+      "sourceSha256": "0dc7473225bbfa6f7cb7519e0faff26a28930b9f9bcec256000d9b59dede4b99",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorPublic": {
+      "module": "SchoofClassicalSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.11,
+      "sourceSha256": "7b8661f7d391939c8d63c0b87545b22bbb1ad26f122226560c15c9a6dab0c44c",
+      "diagnosticLines": 0
+    },
+    "SchoofGeneratedAuxiliaryPrefix": {
+      "module": "SchoofGeneratedAuxiliaryPrefix",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 12.134,
+      "sourceSha256": "ccf6e62509982f71f0ce5344900655823ec7da5111ab5d071ff39f0c16a2d4e1",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectionBridge": {
+      "module": "SchoofClassicalSelectionBridge",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.666,
+      "sourceSha256": "0cbbb12cee818a5a179428faa2beb21956afd03afe2700c4007d5549dc54e6ab",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorSearchBounds": {
+      "module": "SchoofOddSelectorSearchBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.837,
+      "sourceSha256": "3c0c7d7153c4b79686e055e2a44785b783c3ac64f8338ebfbeca21dbc601d5ba",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorCurveTargets": {
+      "module": "SchoofSelectorCurveTargets",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 13.929,
+      "sourceSha256": "76e941c55eb17d353bee778563da38937ea00c146ed847a9190d5cbdd45b4842",
+      "diagnosticLines": 0
+    }
+  },
+  "r84NativeReceipt": "docs/benchmarks/schoof-manual-counter-routes.json",
+  "r84NativeSourceCommit": "cd78ae8a",
+  "r84PendingObligations": [],
+  "sourceCompilation": {
+    "CurveAuxiliaryCrtPrice": {
+      "module": "CurveAuxiliaryCrtPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.024,
+      "sourceSha256": "1fa84ed61628935cd4b607c6d06fe9231dec6f313d7e62968614b04d5ad3c353",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryGeneratedBounds": {
+      "module": "CurveAuxiliaryGeneratedBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 21.206,
+      "sourceSha256": "cfc91063eb7cb102bad83de507b950ded8a5c50cbd9393ef434ee5423a423732",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryScalarPrices": {
+      "module": "CurveAuxiliaryScalarPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 27.605,
+      "sourceSha256": "4ae8b04ce9b18f9419277887323227fa663dd4274bb40448c710111d63442d4e",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryResolvePrices": {
+      "module": "CurveAuxiliaryResolvePrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 27.807,
+      "sourceSha256": "a4c08b34fadd10739d950eb0ad94e1de4326719d77cd2c4dd527563cc9af0c3d",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryAdministrationPrice": {
+      "module": "CurveAuxiliaryAdministrationPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 25.564,
+      "sourceSha256": "403e307095a2470cc8daf19361627b2c3eca7c0b3a50867b5a7c476ba2b06d28",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliarySelectionPrice": {
+      "module": "CurveAuxiliarySelectionPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.742,
+      "sourceSha256": "1201291d063c8b28848222648c81f593b29cebfbdc0b04c8577905491df94f44",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryClassicalPrice": {
+      "module": "CurveAuxiliaryClassicalPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 23.263,
+      "sourceSha256": "597ad2401a06c6b0d4332093df50fcc820a4ee98430ffac2280b0868107b0f6a",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliarySeaPrice": {
+      "module": "CurveAuxiliarySeaPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 23.936,
+      "sourceSha256": "7d411cadd52ebe06163a363103ea28c5f143cf984fa5405df3a07cedea80b2ab",
+      "diagnosticLines": 0
+    },
+    "CurveAuxiliaryOriginalPrices": {
+      "module": "CurveAuxiliaryOriginalPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 14.589,
+      "sourceSha256": "7bf6427c90b241222a4de3c2478b8149dca2ec595b7567cdf6e5e2b9c387a029",
+      "diagnosticLines": 0
+    }
+  },
+  "completeR84": true,
+  "r84NativeSourceCommits": [
+    "cbc39ab1",
+    "cd78ae8a"
+  ],
+  "pendingSerialSources": [],
+  "r84SourceDomainAudit": "outputs/research/mathematics/r84-source-domain-audit.json",
+  "r84NativeAdmissionReceipt": "docs/benchmarks/curve-entry-domain-routes.json",
+  "r84AdmissionSourceCommit": "43cd6fda",
+  "r84CurrentCheckedOriginalEntry": "SchoofOriginalGeneratedEntry",
+  "r84ClassicalBudgetIndependentOfSamplerTranscript": true,
+  "r84CheckedOriginalEntrySourceCommit": "b43770a0",
+  "r84CurrentCheckedOriginalEntries": [
+    "SchoofClassicalAdmissionWork",
+    "SchoofOriginalGeneratedEntry",
+    "SEAOriginalGeneratedEntry"
+  ],
+  "r84PendingFullExitAudit": null,
+  "supersededPassingCompilerSeconds": 425.886,
+  "r85Inventory": {
+    "theorems": 236,
+    "modules": 46,
+    "prerequisites": 2587,
+    "deduplicated": true
+  },
+  "r85HistoricalNativeReceiptsPreserved": [
+    "docs/benchmarks/sea-refinement-routes.json",
+    "docs/benchmarks/sea-validated-residue-routes.json"
+  ],
+  "r85FreshNativeReceipts": [
+    "docs/benchmarks/sea-refinement-r8-exit.json",
+    "docs/benchmarks/sea-validated-residue-r8-exit.json"
+  ],
+  "r85FullAxiomQueryPassed": true,
+  "r85FullAxiomQueryEndpoints": 236,
+  "r85LiveNativeProcess": null,
+  "freshMilestoneAxiomEndpoints": 236,
+  "currentQueryMemoryRetry": null,
+  "sourceMemoryRetryEvidenceByComponentReceipt": [
+    "docs/benchmarks/schoof-trial-prime-source-checkpoint.json",
+    "docs/benchmarks/schoof-next-prime-source-checkpoint.json",
+    "docs/benchmarks/schoof-prime-product-source-checkpoint.json",
+    "docs/benchmarks/schoof-selectors-source-checkpoint.json",
+    "docs/benchmarks/curve-original-entries-source-checkpoint.json"
+  ],
+  "historicalDevelopmentTimingScope": "See individual component receipts. R8.5 reuses source records; fresh audit timing is separate. Historical active development is unknown.",
+  "r85FullMilestoneSourceClosed": true,
+  "currentR9Drafts": [],
+  "r91PendingObligations": [],
+  "r91ProducerMap": "outputs/research/mathematics/r91-producer-map.json",
+  "currentR9CheckedEndpoints": 90,
+  "currentR9CheckedModules": 9,
+  "completeR91": true,
+  "completeR9": false,
+  "priorR8ComponentSourceCompilation": {
+    "SchoofTrialPrimeProgram": {
+      "module": "SchoofTrialPrimeProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 14.51,
+      "sourceSha256": "10a87bf22e87b6c01620b776be0cf7b87c0d557d04a2915d7c701c051b105cb2",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeMeaning": {
+      "module": "SchoofTrialPrimeMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 19.43,
+      "sourceSha256": "d7cf649a9efcbf5c7ad64d87b392a07d9f4f49b18d2ca6b97397f3ad897d9223",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeWork": {
+      "module": "SchoofTrialPrimeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 26.758,
+      "sourceSha256": "14d0ec82da4ae1580bdcf1765e64a1b4533d71654863c4e2da7444ce2c0c2356",
+      "diagnosticLines": 0
+    },
+    "SchoofTrialPrimeHost": {
+      "module": "SchoofTrialPrimeHost",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 16.799,
+      "sourceSha256": "f3b4b3a4b1aa6d3add9312c47bd193da7138619741deef3cf96815cd0f8ed472",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeProgram": {
+      "module": "SchoofNextPrimeProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 97.651,
+      "sourceSha256": "8e1cdd3168c19ff9aad93809f71daa7e74f122c34abaa0ea81defd662a57d3ba",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeMeaning": {
+      "module": "SchoofNextPrimeMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.745,
+      "sourceSha256": "7a24b35a7f15d6eb81884c8014bb3507acb4d02eeaef27ff73dc41db0e135678",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeWork": {
+      "module": "SchoofNextPrimeWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 22.877,
+      "sourceSha256": "0f005e41fbf5783c2eb4959e98890764d4ad32c51a89c6b43cf9052ff78e2189",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryProgram": {
+      "module": "SchoofNextAuxiliaryProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.147,
+      "sourceSha256": "ea636933ece0aae86aab2a5a2ecb360eab6a32fbc9860ae5e92b68a30afc2c28",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryMeaning": {
+      "module": "SchoofNextAuxiliaryMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.281,
+      "sourceSha256": "711d0828a7ed3a2f3116ab516feb84a3ef4d388f0714cca2a5bbae8fce09c99d",
+      "diagnosticLines": 0
+    },
+    "SchoofNextAuxiliaryWork": {
+      "module": "SchoofNextAuxiliaryWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 18.151,
+      "sourceSha256": "21c1e2084fb346c4fb0d23e0cd40b97c523fbebc9aa723c9b3c84dc13dad6156",
+      "diagnosticLines": 0
+    },
+    "SchoofNextPrimeHost": {
+      "module": "SchoofNextPrimeHost",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.664,
+      "sourceSha256": "e96e557b45a5e8a4649db6da0abf510c4770494214632a549eecd3484a1e0954",
+      "diagnosticLines": 0
+    },
+    "SchoofPrimeProductAnalytic": {
+      "module": "SchoofPrimeProductAnalytic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 20.672,
+      "sourceSha256": "6b7cc260dfe4608fcdfc7bb3b117b1b91ba2c07ba988093bcb1714b6b13cbc7d",
+      "diagnosticLines": 0
+    },
+    "SchoofPrimeProductFinite": {
+      "module": "SchoofPrimeProductFinite",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 162.243,
+      "sourceSha256": "71c5216dd1d577693728f2b427e1ffbf0bbea959b1bb3c8941ba38edf8b7838d",
+      "diagnosticLines": 0
+    },
+    "SchoofPrimeProductBound": {
+      "module": "SchoofPrimeProductBound",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 87.128,
+      "sourceSha256": "ac5c58313289ff7b6efec9a115dc8e5144dcbf91ddf9183a6a3a810f4bb083a4",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorPrimeProducts": {
+      "module": "SchoofSelectorPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 107.993,
+      "sourceSha256": "adb061f8def70dfc85336e60a6c692a62b728acf47328c2e4c71c88ca4a8959f",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorProgram": {
+      "module": "SchoofOddSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 113.863,
+      "sourceSha256": "77bd11da00467440b4dbe4b9ee067449b87afb87428a77211825bd86f86f5ead",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorDomain": {
+      "module": "SchoofOddSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 70.827,
+      "sourceSha256": "2b2ac755ad663bf9f2c9d222c0f6f9c004362660cc3d8e53a033789d3e3de4ed",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorMeaning": {
+      "module": "SchoofOddSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 25.823,
+      "sourceSha256": "4c15763af220362c2a276c55ef64e1765b5a1b2899f2e68e1f767e5fa8ba7fbb",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorUniformPrices": {
+      "module": "SchoofSelectorUniformPrices",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 201.237,
+      "sourceSha256": "b5e98bb32540e748259a35813282aef114b7dfba7b1bfbbab7b65ac42bef1d30",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorWork": {
+      "module": "SchoofOddSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 33.214,
+      "sourceSha256": "010284741fd6f58637d9c9604895e66b33ac09b89af194f47b1518025be67fc5",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorPublic": {
+      "module": "SchoofOddSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.643,
+      "sourceSha256": "defb4324472967780c5edab306bd932aa5da02bd8448ed7fcf981ca95522092e",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchPotential": {
+      "module": "SchoofSelectorSearchPotential",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.221,
+      "sourceSha256": "83bbb302db78a18034b637742bcbca5234d8e7d348ad85767c2962496a0a4500",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorCounters": {
+      "module": "SchoofOddSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.678,
+      "sourceSha256": "2c2d9cc137d7cba3fec634766df59ba3a68602aaa16d6774619906464c60cc2c",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorPrefixFacts": {
+      "module": "SchoofSelectorPrefixFacts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.287,
+      "sourceSha256": "5cfac95a10d69d185c7537db0b3086cffb6a35198e0633e5488df35d9126fc85",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalPrimeProducts": {
+      "module": "SchoofClassicalPrimeProducts",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 267.647,
+      "sourceSha256": "e9d0c9ff88eb2862f87ea17005d60cd3b41effb06775edc0a774850010beb217",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorProgram": {
+      "module": "SchoofClassicalSelectorProgram",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 44.596,
+      "sourceSha256": "4ce335b20bf31e5d8797f11e8b23427d7a4ef75016a3f87e090addcca7a6ab23",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorDomain": {
+      "module": "SchoofClassicalSelectorDomain",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 12.048,
+      "sourceSha256": "8c28f24b085ea485e67d92042ed1588760d5648eb1450349fb7650f068c21123",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorMeaning": {
+      "module": "SchoofClassicalSelectorMeaning",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 68.687,
+      "sourceSha256": "c53748988128334710e77e53b7fd446766b15b6016946f250982fd276b0a833c",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorWork": {
+      "module": "SchoofClassicalSelectorWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.233,
+      "sourceSha256": "fa22497ecccdf6f0f18755b62cdf04551e2ee2483287913fc162bc8e2acd6e94",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorSearchBounds": {
+      "module": "SchoofSelectorSearchBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.868,
+      "sourceSha256": "5a66be4ca3c99cb0eff34cc060c1a4f8a3239863b37c5fd0fff6fc492c3ebab5",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorCounters": {
+      "module": "SchoofClassicalSelectorCounters",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.641,
+      "sourceSha256": "0dc7473225bbfa6f7cb7519e0faff26a28930b9f9bcec256000d9b59dede4b99",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectorPublic": {
+      "module": "SchoofClassicalSelectorPublic",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 11.11,
+      "sourceSha256": "7b8661f7d391939c8d63c0b87545b22bbb1ad26f122226560c15c9a6dab0c44c",
+      "diagnosticLines": 0
+    },
+    "SchoofGeneratedAuxiliaryPrefix": {
+      "module": "SchoofGeneratedAuxiliaryPrefix",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 12.134,
+      "sourceSha256": "ccf6e62509982f71f0ce5344900655823ec7da5111ab5d071ff39f0c16a2d4e1",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalSelectionBridge": {
+      "module": "SchoofClassicalSelectionBridge",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 10.666,
+      "sourceSha256": "0cbbb12cee818a5a179428faa2beb21956afd03afe2700c4007d5549dc54e6ab",
+      "diagnosticLines": 0
+    },
+    "SchoofOddSelectorSearchBounds": {
+      "module": "SchoofOddSelectorSearchBounds",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 9.837,
+      "sourceSha256": "3c0c7d7153c4b79686e055e2a44785b783c3ac64f8338ebfbeca21dbc601d5ba",
+      "diagnosticLines": 0
+    },
+    "SchoofSelectorCurveTargets": {
+      "module": "SchoofSelectorCurveTargets",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 13.929,
+      "sourceSha256": "76e941c55eb17d353bee778563da38937ea00c146ed847a9190d5cbdd45b4842",
+      "diagnosticLines": 0
+    },
+    "SchoofCounterGeneratedCandidates": {
+      "module": "SchoofCounterGeneratedCandidates",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 26.849,
+      "sourceSha256": "7e69f6ac1da00b234e875d4dd68393fdae3c70b74400ebbb448ab73f2da2a55d",
+      "diagnosticLines": 0
+    },
+    "SchoofGeneratedSearchPrice": {
+      "module": "SchoofGeneratedSearchPrice",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 49.737,
+      "sourceSha256": "5aa89e60b81d78116e49e21f757a035dcf6f4755c92ca5f20b9359934f70c599",
+      "diagnosticLines": 0
+    },
+    "SchoofCounterGeneratedOddInputs": {
+      "module": "SchoofCounterGeneratedOddInputs",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 19.833,
+      "sourceSha256": "3422531a77e258691f47a28ec9fb25a362a69272daa53db96d13cb6a85a37522",
+      "diagnosticLines": 0
+    },
+    "SchoofCounterGeneratedCore": {
+      "module": "SchoofCounterGeneratedCore",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 10.511,
+      "sourceSha256": "29b65fe0253338c631cbb8f1fb5ab721ce96392beb9fad8f748e898f99c51b6c",
+      "diagnosticLines": 0
+    },
+    "SEAControllerGeneratedEntry": {
+      "module": "SEAControllerGeneratedEntry",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 76.187,
+      "sourceSha256": "c245868db23279ab572aab3c7a02ca22ad82121b775a3bafd4d5995e66e1edd2",
+      "diagnosticLines": 0
+    },
+    "CurveCounterEntryDomains": {
+      "module": "CurveCounterEntryDomains",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 23.419,
+      "sourceSha256": "0fe71567436a34a49c7760301026df4c4a97425184ec01d2ab10ab735050eaa8",
+      "diagnosticLines": 0
+    },
+    "SchoofClassicalAdmissionWork": {
+      "module": "SchoofClassicalAdmissionWork",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 2048,
+      "seconds": 29.83,
+      "sourceSha256": "abcf04ee62863d68f3c355c2ea9c10d7843fcdc7e24efa4a24a97ca37ca465db",
+      "diagnosticLines": 0
+    },
+    "SchoofOriginalGeneratedEntry": {
+      "module": "SchoofOriginalGeneratedEntry",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 19.66,
+      "sourceSha256": "7c7b5de6cf536ca7228bb4a7bb385cb87b8e539ee28ef4f35010ff1ea9350dba",
+      "diagnosticLines": 0
+    },
+    "SEAOriginalGeneratedEntry": {
+      "module": "SEAOriginalGeneratedEntry",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 37.127,
+      "sourceSha256": "96cc1894562199161c19b1eb641fce6a4a0123b750a698969e3bedf2f6134207",
+      "diagnosticLines": 0
+    },
+    "CurveCounterBoundaryCases": {
+      "module": "CurveCounterBoundaryCases",
+      "exitCode": 0,
+      "sourceStableDuringCompilation": true,
+      "memoryCapMiB": 3072,
+      "seconds": 25.703,
+      "sourceSha256": "9a8cffde24e2d097f61f14ffbccc66ecb1821065d27160a57bc174866041afaa",
+      "diagnosticLines": 0
+    }
+  },
+  "r91AdditionalSourceCheckedPendingNameAudit": {},
+  "r9RemainingComputedLeaves": [
+    "Classical: actual generated residueSum, with degree/height/complete residue substitution assigned to R9.2b.",
+    "SEA: actual generated StepWork.budget plus unverified exact refinement leaf sum; relation/kernel/height substitutions assigned to R9.2a-b.",
+    "Raw signed coefficient, cache/storage and final all-input price substitutions remain R9.3-5."
+  ],
+  "completedR9ExecutionRounds": [
+    "R9.1"
+  ],
+  "planHistory": "docs/PURE_MATH_ROUNDS_HISTORY.md"
+}

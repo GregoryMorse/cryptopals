@@ -1,73 +1,109 @@
-# R9.1: auxiliary parameters in the complete prices
+# R9.1: auxiliary parameters in both complete prices
 
-Checkpoint: 2026-11-14. **R9.1 remains open.** Its first component has
-eight source-checked endpoints in `CurveAuxiliaryCrtPrice`, committed in
-`1d331882`, with a fresh eight-name standard-axiom query. Both source and
-query passed at a 2048 MiB compiler limit. See the
-[component receipt](benchmarks/curve-auxiliary-crt-source-checkpoint.json).
-The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) stays closed.
+Checkpoint: 2026-11-14. **R9.1 is source-closed in 90 endpoints across
+nine modules**, with a fresh full exact-name standard-axiom query. See the
+[receipt](benchmarks/curve-auxiliary-substitution-source-checkpoint.json).
+The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) remains
+closed. **Next: R9.2a**, in the [remaining plan](PURE_MATH_ROUNDS.md).
 
-## Checked cumulative CRT price
+## Checked producer-to-consumer chain
+
+Write `n=p.size`, `L=65536+16*n`, `k=n+6`, `w=L.size`.
+These are derived from the actual generated selectors and both original
+stopping targets `B<=4*p`; the caller supplies no selected array or
+favorable count. Classical and SEA selected lengths are at most `k`,
+emitted indices at most `L`, and total auxiliary bit width at most `k*w`.
+The complete classical input also retains its final unused prime, bounded
+by `2*L`. Selection pays for that input; residue and CRT prices do not
+charge it as an emitted call.
+
+| Checked module | Endpoints | Consumer contract |
+| --- | ---: | --- |
+| `CurveAuxiliaryCrtPrice` | 8 | Actual manual inverse/arithmetic/guard row price; cumulative width, arbitrary-list and bounded-count CRT allowances. |
+| `CurveAuxiliaryGeneratedBounds` | 18 | Actual classical/SEA generated counts, emitted maximum, widths, sums, CRT and matching-counter cap. |
+| `CurveAuxiliaryScalarPrices` | 16 | Normalization, inverse, CRT, signed lifting, ordering/partition/combination, restriction/product and finish monotonicity. |
+| `CurveAuxiliaryResolvePrices` | 12 | Group setup, matching preparation/scan, singleton/guard/centering and whole resolver monotonicity. |
+| `CurveAuxiliaryAdministrationPrice` | 8 | Pending, cache, read, slot, refinement/matching counters and collection administration; both verification policies. |
+| `CurveAuxiliarySelectionPrice` | 7 | Actual skip/append/terminal selection price at uniform count/width envelopes. |
+| `CurveAuxiliaryClassicalPrice` | 6 | Final-unused-input bound, selection/final recovery substitution and complete classical cost/cardinality join. |
+| `CurveAuxiliarySeaPrice` | 8 | Actual complete collection/refinement/tail prices at original-field envelopes, preserving cardinality completion. |
+| `CurveAuxiliaryOriginalPrices` | 7 | Both raw-input entries, admission/rejection/sampling/selector fees and accepted cardinality results paired with the new budgets. |
+| **Total** | **90** | Full R9.1 exit, with the residual R9.2 mathematical leaves below explicit. |
+
+## Cumulative and complete prices
 
 Let `I(b,w)` and `A(b,w)` be the existing manual inverse and arithmetic
 budgets. The actual range-checked CRT row allowance is
 
-`R(b,w) = (2*w+1)^2 + 3 + I(b,w) + A(b,w) + 8`.
+`R(b,w)=(2*w+1)^2+3+I(b,w)+A(b,w)+8`.
 
-For an arbitrary auxiliary list `qs`, initial width `b`, per-auxiliary
-width at most `w`, and `m=qs.length`, the checked result is
+For every list `qs` with length at most `k` and each auxiliary width at
+most `w`, the checked transport is
 
-`moduliBudget(qs,b) <= m*R(b+m*w,w)+1`.
+`moduliBudget(qs,b) <= k*R(b+k*w,w)+1`.
 
-If `m<=k`, monotonicity gives `moduliBudget(qs,b) <= k*R(b+k*w,w)+1`.
-The accumulator grows at every source step; the bound does not incorrectly
-reuse the original width. The terminal unit fee, guards, actual manual
-inverses, arithmetic and loop administration are retained. No primality,
-successful inverse, trace or probability hypothesis is required for these
-budget inequalities. The existing source-cost theorem supplies range checks
-when the bound is applied to executed residues.
+The accumulator grows at every source step. The terminal fee, guards,
+manual inverse, arithmetic and loop administration are retained.
 
-The eight endpoints prove inverse and arithmetic monotonicity, row monotonicity,
-the auxiliary width sum, cumulative cap transport, uniform-price monotonicity
-and both exact-count/bounded-count CRT allowances. The initial failed
-development check and its normalization repair are retained separately from
-the passing source/query records.
+The classical complete price keeps its actual generated residue sum,
+uses the count/input-width selection allowance, the uniform cumulative
+CRT allowance and `1+k*w` for final modulus recovery. It retains both
+root policies, final trace/order arithmetic and exactly one actual raw
+search or odd-preselector price. `actual_order_with_budget` preserves the
+existing curve-cardinality theorem.
 
-## Actual consumer graph
+For SEA, put `F=finishPrice`, `R=resolvePrice` at `(k,L)` and let `T` and
+`U` be the source-defined transition/refinement administrative allowances.
+The complete price is
 
-| Consumer | Parameters still to replace | Existing generated producer / next transport |
-| --- | --- | --- |
-| `SchoofCounterBoundaryWork.budget` | Selection-input count; selected step list; cumulative CRT/final-recovery widths | Actual generated classical/odd inputs; `SchoofCounterSelectedWork.selected_indices` and `selected_length`; R8 classical agreement. |
-| `SchoofCounterInterleavedWork.budget` | Per-step residue sum and `moduliBudget` on selected indices | The checked CRT transport above; generated count/width producers next. Per-step degree/raw-height bounds remain R9.2. |
-| `SchoofCounterGeneratedCore.extraBudget` | Original target/cutoff | Already computed from the actual root policy and `L(p)`; preserve once-only selection/search pricing. |
-| `SEAControllerGeneratedEntry.budget` | Actual typed selected list and controller limit | `generated` yields `ReadyPrefix`; its length/bounded/indices facts supply the list envelope. |
-| `SEAUniformControllerCalls` | Selected count/maximum/bit widths inside resolve, finish, transition, refinement and tail prices | Derive original-field envelopes, then prove the required scalar-price monotonicity. |
-| `SEAUniformAdministration` | Pending/cache/read/slot/refinement/matching counter prices | Transport the generated selected length/maximum to each complete price; preserve both verification policies and all rejected/deferred work. |
+`prelude + pointPreparation + leafSum + k*(T+U) + pending(k,L) + 2*F + R + 17`.
 
-With `n=p.size` and `L=65536+16*n`, the next proposed conservative common
-count is `n+6`, width `L.size`, and cumulative CRT width
-`1+(n+6)*L.size`. **These generated-list substitutions are not yet checked.**
-They must follow from both original stopping targets `B<=4*p`, the actual
-fuel/allowance reports and the classical agreement, rather than premises
-supplied by a caller.
+`U` includes all 25 fixed per-refinement administrative units, including
+the three-unit residue wrapper. The outer 17 units are collection 4,
+refinement 4, final tail 3 and controller 6. A checked sum transport bounds
+the two actual row sums together; no positive match budget, successful
+fast path or useful sampled point is assumed. Both verification modes
+retain their actual generation and optional exact-refinement work.
 
-The classical input list includes the final unused candidate, bounded by
-`2*L`; the emitted residue indices are bounded by `L`. Keep them distinct:
-the unused search is paid, but it is not an extra CRT/residue call. The odd
-mode and SEA use their actual typed preselected return.
+Both original-entry theorems retain raw admission costs, sampled-word
+shape, supported representability domains and all rejection paths. Their
+accepted completion results have the same actual curve cardinality.
+Actual primality remains the mathematical domain; this does not turn a
+probable-prime Boolean into a primality proof or settle its delegated law.
 
-## Remaining exit
+## Explicit remaining mathematical leaves
 
-1. Prove the actual classical/SEA list count, emitted maximum, width sums,
-   tested/skip and product envelopes from original field bits.
-2. Wire them into the actual complete prices, including cumulative CRT and
-   the pending/cache/read/slot/resolve/finish/counter monotonicity. Do not
-   leave favorable counts or unpriced search/residue bodies as premises.
-3. Audit the complete R9.1 producer graph, explicitly identify the residual
-   R9.2–5 degree/raw-height/state parameters, publish the full receipt and
-   commit before continuing R9.2a.
+| Remaining source-defined value | Assigned round and required substitution |
+| --- | --- |
+| `CurveAuxiliarySeaPrice.leafSum`: actual generated `SEAObservationStepWork.budget` | R9.2a relation precision, degrees, eta/Newton unreduced integer and modular temporaries; R9.2b root/kernel/quotient/Frobenius/sign/rejection/fallback prices. |
+| `CurveAuxiliaryAdministrationPrice.refinementLeaf` | R9.2b the actual exact-residue budget when observations are unverified; zero only in the verified policy. |
+| `CurveAuxiliaryClassicalPrice.residueSum` | R9.2b actual two/odd torsion, recursive retry, raw operands and complete residue prices. |
+| Raw signed coefficients and retained caches/table/modulus/state quantities | R9.3 original `p,a,b` and public-limit envelopes, with every price argument mapped to a producer. |
+| All leaf prices in one explicit original-input finite allowance | R9.4 composition and R9.5 complete graph audit. These close A6e.1 only after both complete budgets are wired. |
 
-This is one checked component, not another acceptance-round exit. The
-[plan](PURE_MATH_ROUNDS.md) retains 20 rounds. R9/R10/R11 and delegated
-whole-parent probability obligations remain open; the published combined
-baseline stays 8,691 pending R11.
+These are computed source functions on actual generated auxiliaries,
+not arbitrary caller-supplied favorable fees. Keeping them explicit closes
+the auxiliary-parameter round without claiming that degree/raw-height or
+whole SEA complexity is complete. R10 still covers supported asymptotics,
+all 43 required paper scopes, probability-event composition and errata.
+R11 is the fresh combined source build/publication.
+
+## Verification and handoff
+
+Source checks cover 15 endpoints at 2048 MiB and 75 at 3072 MiB. Every
+larger-cap source check retains its exact-source 2048 MiB memory failure.
+The fresh full 90-name query checks standard axioms only; its actual cap,
+timing and any exact-source memory retry are retained in the receipt.
+Prerequisites and unchanged R8 native receipts are reused by hash, not
+claimed as a fresh combined rebuild. Development failures are separate
+from passing checks. Historical active development remains unknown.
+
+No native algorithm changed. All six delegated source hashes match;
+no protected code or global challenge runner was compiled/imported.
+The published combined baseline stays 8,691 pending R11. No whole 1-66
+completion or unconditional recovery claim is added by this round.
+
+Verify with `python -X utf8 outputs/research/mathematics/checkpoint_auxiliary_substitution.py verify`.
+Do not rerun older publication helpers after advancing. Continue R9.2a
+from the actual generated relation leaf; retain the exact missing height
+statement if a contingency is needed.

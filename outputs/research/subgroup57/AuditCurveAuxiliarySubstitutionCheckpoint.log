@@ -1,0 +1,114 @@
+'Cryptopals.CurveAuxiliaryCrtPrice.inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.arithmetic_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.size_sum_le' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.moduli_at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.uniform_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.uniform_moduli_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryCrtPrice.bounded_count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.target_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.fuel_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.allowance_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.chosen_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.inputs_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.classical_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.chosen_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.classical_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.classical_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.classical_width_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.classical_crt_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.maximum_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_width_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryGeneratedBounds.sea_counter_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.normalize_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.inverse_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.step_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.signed_single_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.signed_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.width_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.ordering_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.partition_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.combination_unit_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.combination_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.core_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.preparation_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.restriction_row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.restriction_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.product_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryScalarPrices.finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.setup_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.matching_preparation_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.candidate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.bucket_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.suffix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.matching_scan_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.resolved_matching_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.singleton_unit_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.singleton_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.guards_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.center_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryResolvePrices.resolve_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.bits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.pending_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.refinement_counter_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.counter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryAdministrationPrice.advance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.test_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.candidate_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.increment_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.row_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.budget_at_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.uniform_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySelectionPrice.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.inputs_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.selection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.finish_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.generated_budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryClassicalPrice.actual_order_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.resolve_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.finish_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.transition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.refinement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.summed_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.controller_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliarySeaPrice.actual_order_with_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.classical_budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.classical_complete_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.classical_accepted_order_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.sea_generated_budget_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.sea_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.sea_complete_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CurveAuxiliaryOriginalPrices.sea_accepted_order_with_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

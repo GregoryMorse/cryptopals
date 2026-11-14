@@ -1,0 +1,95 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliarySelectionPrice.lean:65:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  r ≥ 0
+  p ≥ 0
+  o ≥ 0
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  g + m - n ≥ -1
+  g + m - o ≥ -1
+  2*g - h + i + k + m - n - r ≤ -4
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - f ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 0
+where
+ a := ↑cap
+ b := ↑bits
+ c := ↑(List.map Nat.size (q :: rest)).sum
+ d := ↑capacity
+ e := ↑count
+ f := ↑(q :: rest).length
+ g := ↑(testBudget cap bound.size)
+ h := ↑(testBudget bits bound.size)
+ i := ↑(candidateBudget field.size width odd capacity capacity)
+ j := ↑(candidateBudget field.size q.size odd count (count + (q :: rest).length))
+ k := ↑(incrementBudget capacity)
+ l := ↑(incrementBudget count)
+ m := ↑rest.length *
+  ↑(testBudget cap bound.size + candidateBudget field.size width odd capacity capacity + incrementBudget capacity + 6)
+ n := ↑(budget field bound odd rest bits count)
+ o := ↑(budget field bound odd rest (bits + q.size) (count + 1))
+ p := ↑field
+ r := ↑(candidateBudget field.size q.size odd count (count + (rest.length + 1)))
+D:\Source\Repos\cryptopals\lean\CurveAuxiliarySelectionPrice.lean:65:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  s ≥ 0
+  r ≥ 0
+  r - s ≥ 1
+  p ≥ 0
+  o ≥ 0
+  n ≥ 0
+  m ≥ 0
+  l ≥ 0
+  k ≥ 0
+  k - l ≥ 0
+  j ≥ 0
+  i ≥ 0
+  i - j ≥ 0
+  h ≥ 0
+  g ≥ 0
+  g - h ≥ 0
+  g + m - n ≥ -1
+  g + m - o ≥ -1
+  2*g - h + i + k - l + m - o - p ≤ -2
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  d - e - f ≥ 0
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 0
+where
+ a := ↑cap
+ b := ↑bits
+ c := ↑(List.map Nat.size (q :: rest)).sum
+ d := ↑capacity
+ e := ↑count
+ f := ↑(q :: rest).length
+ g := ↑(testBudget cap bound.size)
+ h := ↑(testBudget bits bound.size)
+ i := ↑(candidateBudget field.size width odd capacity capacity)
+ j := ↑(candidateBudget field.size q.size odd count (count + (q :: rest).length))
+ k := ↑(incrementBudget capacity)
+ l := ↑(incrementBudget count)
+ m := ↑rest.length *
+  ↑(testBudget cap bound.size + candidateBudget field.size width odd capacity capacity + incrementBudget capacity + 6)
+ n := ↑(budget field bound odd rest bits count)
+ o := ↑(budget field bound odd rest (bits + q.size) (count + 1))
+ p := ↑(candidateBudget field.size q.size odd count (count + (rest.length + 1)))
+ r := ↑field
+ s := ↑q

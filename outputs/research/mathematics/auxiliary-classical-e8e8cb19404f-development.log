@@ -1,0 +1,40 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryClassicalPrice.lean:81:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  k ≥ 0
+  j ≥ 0
+  i ≥ 0
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - f ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  b - c + d - e + f - l ≥ 1
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(CurveAuxiliarySelectionPrice.uniformBudget p (SchoofCounterRootPolicyWork.begin (policy config) p).bound
+    config.oddOnly (count p) 1 0 (inputWidth p))
+ b := ↑(SchoofCounterSelectionWork.budget p (SchoofCounterRootPolicyWork.begin (policy config) p).bound config.oddOnly
+    (SchoofCounterGeneratedCore.inputs config) 1 0)
+ c := ↑(CurveAuxiliaryCrtPrice.uniformBudget (count p) 1 (width p))
+ d := ↑(SchoofCrtLoopWork.moduliBudget
+    (List.map SchoofCounterResidueWork.ell (steps config (SchoofCounterGeneratedCore.inputs config) ⋯)) 1)
+ e := ↑(SchoofCrtRecoveryWork.finishBudget (1 + count p * width p) (height + 3) (height + 3))
+ f := ↑(SchoofCrtRecoveryWork.finishBudget
+    (1 +
+      (List.map (fun step => (SchoofCounterResidueWork.ell step).size)
+          (steps config (SchoofCounterGeneratedCore.inputs config) ⋯)).sum)
+    (height + 3) (height + 3))
+ g := ↑(SchoofCounterRootPolicyWork.beginBudget (policy config) height)
+ h := ↑(List.map (fun step => SchoofCounterResidueWork.budget config.curve step + 3)
+      (steps config (SchoofCounterGeneratedCore.inputs config) ⋯)).sum
+ i := ↑(SchoofCounterRootPolicyWork.finishBudget (policy config) height)
+ j := ↑(SchoofCounterBoundaryWork.orderBudget height)
+ k := ↑(SchoofCounterGeneratedCore.extraBudget config)
+ l := ↑(CurveAuxiliarySelectionPrice.uniformBudget p (SchoofCounterGeneratedCandidates.bound config) config.oddOnly
+    (count p) 1 0 (inputWidth p))

@@ -1,0 +1,31 @@
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:18:61: error: Application type mismatch: The argument
+  inversePrice a b
+has type
+  ℕ
+of sort `Type` but is expected to have type
+  Type ?u.11
+of sort `Type (?u.11 + 1)` in the application
+  @InitialSeg (inversePrice a b)
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:18:79: error(lean.unknownIdentifier): Unknown identifier `nversePrice`
+
+Note: It is not possible to treat `nversePrice` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:23:18: error(lean.unknownIdentifier): Unknown identifier `inverse_mono`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:22:95: error: unsolved goals
+a b A B : ℕ
+ha : a ≤ A
+hb : b ≤ B
+⊢ crtStepPrice a b ≤ crtStepPrice A B
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:28:18: error(lean.unknownIdentifier): Unknown identifier `inverse_mono`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:27:114: error: unsolved goals
+a b A B : ℕ
+ha : a ≤ A
+hb : b ≤ B
+⊢ signedSinglePrice a b ≤ signedSinglePrice A B
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:62:18: error(lean.unknownIdentifier): Unknown identifier `inverse_mono`
+D:\Source\Repos\cryptopals\lean\CurveAuxiliaryScalarPrices.lean:59:109: error: unsolved goals
+m b M B limit : ℕ
+hm : m ≤ M
+hb : b ≤ B
+maximumBits : m.size ≤ M.size
+bits : b + 2 * m.size + 2 ≤ B + 2 * M.size + 2
+⊢ SEAUniformCrtPreparation.combinationUnit m b limit ≤ SEAUniformCrtPreparation.combinationUnit M B limit

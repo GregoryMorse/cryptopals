@@ -1,0 +1,100 @@
+import CurveAuxiliaryCrtPrice
+import CurveAuxiliaryGeneratedBounds
+import CurveAuxiliaryScalarPrices
+import CurveAuxiliaryResolvePrices
+import CurveAuxiliaryAdministrationPrice
+import CurveAuxiliarySelectionPrice
+import CurveAuxiliaryClassicalPrice
+import CurveAuxiliarySeaPrice
+import CurveAuxiliaryOriginalPrices
+
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.inverse_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.arithmetic_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.row_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.size_sum_le
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.moduli_at_cap
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.uniform_mono
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.uniform_moduli_budget
+#print axioms Cryptopals.CurveAuxiliaryCrtPrice.bounded_count_budget
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.target_width
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.fuel_count
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.allowance_count
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.chosen_length
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.inputs_count
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.classical_count
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.chosen_bounded
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.classical_bounded
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.classical_widths
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.classical_width_sum
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.classical_crt_price
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.maximum_bounded
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_count
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_bounded
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_maximum
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_bits
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_width_sum
+#print axioms Cryptopals.CurveAuxiliaryGeneratedBounds.sea_counter_cap
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.normalize_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.inverse_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.step_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.signed_single_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.signed_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.width_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.ordering_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.partition_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.combination_unit_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.combination_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.core_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.preparation_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.restriction_row_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.restriction_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.product_mono
+#print axioms Cryptopals.CurveAuxiliaryScalarPrices.finish_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.setup_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.matching_preparation_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.candidate_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.bucket_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.suffix_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.matching_scan_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.resolved_matching_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.singleton_unit_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.singleton_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.guards_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.center_mono
+#print axioms Cryptopals.CurveAuxiliaryResolvePrices.resolve_mono
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.bits_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.pending_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.read_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.slot_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.refinement_counter_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.counter_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.residue_bound
+#print axioms Cryptopals.CurveAuxiliaryAdministrationPrice.advance_bound
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.test_mono
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.candidate_mono
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.increment_mono
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.row_mono
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.budget_at_cap
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.uniform_mono
+#print axioms Cryptopals.CurveAuxiliarySelectionPrice.uniform_bound
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.inputs_bounded
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.selection_bound
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.finish_mono
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.generated_budget_bound
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.complete_cost
+#print axioms Cryptopals.CurveAuxiliaryClassicalPrice.actual_order_with_budget
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.resolve_bound
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.finish_bound
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.transition_bound
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.refinement_bound
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.summed_prices
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.controller_budget_bound
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.complete_cost
+#print axioms Cryptopals.CurveAuxiliarySeaPrice.actual_order_with_budget
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.classical_budget_bound
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.classical_complete_cost
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.classical_accepted_order_with_budget
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.sea_generated_budget_bound
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.sea_budget_bound
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.sea_complete_cost
+#print axioms Cryptopals.CurveAuxiliaryOriginalPrices.sea_accepted_order_with_budget
