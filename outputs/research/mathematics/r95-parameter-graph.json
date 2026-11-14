@@ -1,0 +1,357 @@
+{
+  "round": "R9.5",
+  "stageContracts": [
+    {
+      "parameter": "actual auxiliary selection",
+      "producer": "Cryptopals.CurveAuxiliarySharpGenerated.sea_bound",
+      "formula": "N=p.size+6, B=16384+16*p.size, M=65536+16*p.size; the actual classical and SEA prefixes have proved counts/levels",
+      "consumers": [
+        "Cryptopals.CurveGlobalLeafInputPrices.sea_sum_bound",
+        "Cryptopals.CurveGlobalLeafInputPrices.classical_sum_bound"
+      ]
+    },
+    {
+      "parameter": "generator layout/degree/precision/raw height",
+      "producer": "Cryptopals.CurveGeneratorOriginalBounds.complete_cost",
+      "formula": "Original p, actual selected level bounded by B, original verification/route/host settings. Eta scale s<=12 retains true 12/s layouts.",
+      "consumers": [
+        "Cryptopals.CurveObservationInputPrices.selected_step_bound"
+      ]
+    },
+    {
+      "parameter": "full fast parents and all discarded prefixes",
+      "producer": "Cryptopals.CurveAtkinParentInputPrices.selected_fast_bound",
+      "formula": "Complete root/kernel/regular/quotient/Frobenius/retry/sign/Atkin-degree/candidate prices at original p,a,b,B,verification",
+      "consumers": [
+        "Cryptopals.CurveObservationInputPrices.selected_step_bound"
+      ]
+    },
+    {
+      "parameter": "fresh classical residues and independent certification",
+      "producer": "Cryptopals.CurveClassicalRetryInputPrices.original_fresh_bound",
+      "formula": "H=max(p.size,max(abs(a).size,abs(b).size))+4, width<=B^2+1, both signs, once-only first checks and paid later parents",
+      "consumers": [
+        "Cryptopals.CurveObservationInputPrices.selected_step_bound",
+        "Cryptopals.CurveGlobalLeafInputPrices.sea_sum_bound",
+        "Cryptopals.CurveGlobalLeafInputPrices.classical_sum_bound"
+      ]
+    },
+    {
+      "parameter": "global state/cache/pending/CRT/table/scalar lifetimes",
+      "producer": "Cryptopals.CurveGlobalStateInputBounds.completed_state_bounds",
+      "formula": "Original N,B bit/cell bounds; actual precheck precedes returned-list length<=public matching limit. Independent M-based full fees stay original-input functions.",
+      "consumers": [
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_controller_cost",
+        "Cryptopals.CurveGlobalControllerInputPrices.complete_classical_cost"
+      ]
+    },
+    {
+      "parameter": "whole original admission/selector/core composition",
+      "producer": "Cryptopals.CurveOriginalFinitePrices.sea_bound",
+      "formula": "Once-only original entry plus original selector plus complete controller/core price, including rejection and sampler abort. No tables, results or reached arrays are price arguments.",
+      "consumers": [
+        "Cryptopals.CurveOriginalFinitePrices.sea_complete_cost",
+        "Cryptopals.CurveOriginalFinitePrices.classical_complete_cost"
+      ]
+    },
+    {
+      "parameter": "general signed and canonical original-entry specializations",
+      "producer": "Cryptopals.CurveCanonicalSeaPrices.original_bound",
+      "formula": "General signed H retained; canonical a,b give H=n+4 and proved p-valued static size-shape fee. Shape values never replace the executed curve.",
+      "consumers": [
+        "Cryptopals.CurveOriginalSignedInputs.order_with_price",
+        "Cryptopals.CurveOriginalFinitePrices.sea_order_with_price",
+        "Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price",
+        "Cryptopals.CurveCanonicalSeaPrices.order_with_price"
+      ]
+    }
+  ],
+  "completedSubstitutions": [
+    {
+      "round": "R9.1",
+      "receipt": "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
+      "receiptSha256": "0805be5555b0ade0d4894c92703197923d453434c4a55107f82d289a64dd6833",
+      "endpoints": 90,
+      "modules": 9,
+      "completeDomain": "Actual generated count/maximum/width and cumulative CRT bounds; scalar/resolver/administration/selection monotonicity; both complete prices and original-entry joins, preserving cardinality semantics and all admission/rejection/search fees.",
+      "producerMap": null
+    },
+    {
+      "round": "R9.2a",
+      "receipt": "docs/benchmarks/curve-generator-input-bounds-source-checkpoint.json",
+      "receiptSha256": "7a8129f9632a2044a3984a4b9cdcf91353d0c9afd31ac6abce7af340d5631ca1",
+      "endpoints": 136,
+      "modules": 15,
+      "completeDomain": "Original-field/level/verification precision, degrees, binary/sequential seeds, all weighted/raw Newton/extraction heights and every complete generator phase price; original public entry and actual selected-controller joins for both hosts, coefficient contexts and Newton orders.",
+      "producerMap": null
+    },
+    {
+      "round": "R9.2b",
+      "receipt": "docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json",
+      "receiptSha256": "375f586709062b0829275da4c9e8f6714291bca727864a5a0fcca53cd0b70d6d",
+      "endpoints": 407,
+      "modules": 38,
+      "completeDomain": "Full R9.2b: selected auxiliary envelopes, complete original generator/root/kernel/regular/quotient/Frobenius/split/initialized retry prices, outer checked wrapper and full Elkies/Atkin parents; fresh classical point/trace/signed-Frobenius/first-and-recursive retry/counter prices; fresh exact certification and actual complete all-outcome per-auxiliary observation step. Original signed-input heights and both host policies remain covered. Every local computed leaf is consumed; global state/cache/table/CRT lifetimes remain R9.3",
+      "producerMap": "outputs/research/mathematics/r92b-producer-map.json"
+    },
+    {
+      "round": "R9.3",
+      "receipt": "docs/benchmarks/curve-state-input-bounds-source-checkpoint.json",
+      "receiptSha256": "20d890080ff5d3db2e7c24c01046aefe392d9449a7e6c95c395060da11dc478e",
+      "endpoints": 41,
+      "modules": 4,
+      "completeDomain": "Complete R9.3: original-field retained state/cache/ordinary/pending bounds, actual guarded CRT and signed-list widths, complete matching preparation, per-auxiliary leaf sums and complete controller/classical core prices. Both host policies, raw signed coefficient heights, abandoned fast work and conditional exact refinement remain paid; no successful transcript or caller price is a premise.",
+      "producerMap": "outputs/research/mathematics/r93-producer-map.json"
+    },
+    {
+      "round": "R9.4",
+      "receipt": "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
+      "receiptSha256": "b1d5de29936f0cb55dfd48bee23d0ae1786eb2fe64708ebda3fe3214a011494c",
+      "endpoints": 37,
+      "modules": 4,
+      "completeDomain": "Complete R9.4: actual original classical and SEA entry prices, including original admission/rejection/sampler abort and selector costs; all core fees consumed. Raw signed height is derived from original p,a,b; both canonical specializations retain the same executed curve/report. Explicit entry/selector and selected-generator arithmetic domains; no observed transcript, successful output or free callback determines a price.",
+      "producerMap": "outputs/research/mathematics/r94-producer-map.json"
+    }
+  ],
+  "obligationFamilies": {
+    "admission": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_bound",
+        "Cryptopals.CurveOriginalFinitePrices.sea_bound"
+      ],
+      "reusedSources": [
+        "lean/SchoofClassicalAdmissionWork.lean",
+        "lean/SEAObservationEntryWork.lean",
+        "lean/SEAEntryPrimalityWork.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_complete_cost",
+        "Cryptopals.CurveOriginalFinitePrices.sea_complete_cost"
+      ],
+      "statement": "Once-only original signed curve/manual predicate/default matching checks, finite byte sampler abort and rejection branches are paid. The price has no admission-success argument."
+    },
+    "selector": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalFinitePrices.sea_generated_bound",
+        "Cryptopals.CurveOriginalFinitePrices.classical_bound"
+      ],
+      "reusedSources": [
+        "lean/SchoofOriginalGeneratedEntry.lean",
+        "lean/SEAControllerGeneratedEntry.lean",
+        "lean/CurveAuxiliaryOriginalPrices.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_order_with_price",
+        "Cryptopals.CurveOriginalFinitePrices.sea_order_with_price"
+      ],
+      "statement": "Original selector cost, manual root and actual typed prefix generation are consumed. The SEA target is exactly 2*sqrt(p)+2; no supplied ready list or free selector is a premise."
+    },
+    "complete-core": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_bound",
+        "Cryptopals.CurveOriginalFinitePrices.sea_generated_bound"
+      ],
+      "reusedSources": [
+        "lean/CurveGlobalControllerInputPrices.lean",
+        "lean/CurveGlobalLeafInputPrices.lean",
+        "lean/CurveAuxiliarySeaPrice.lean",
+        "lean/CurveAuxiliaryClassicalPrice.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_complete_cost",
+        "Cryptopals.CurveOriginalFinitePrices.sea_complete_cost"
+      ],
+      "statement": "Complete R9.3 core prices, actual early-return/refinement/exact-tail schedules and retained work. Rejected fast parents, exact fallback, full signs and guarded matching storage remain paid."
+    },
+    "signed-height": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalSignedInputs.complete_cost",
+        "Cryptopals.CurveOriginalSignedInputs.order_with_price"
+      ],
+      "reusedSources": [
+        "lean/SEAObservationCurveEntry.lean",
+        "lean/SchoofCheckedCounterWork.lean",
+        "lean/SchoofCurveGuardWork.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalSignedInputs.complete_cost",
+        "Cryptopals.CurveOriginalSignedInputs.order_with_price"
+      ],
+      "statement": "Raw signed classical input derives H=max(p.size,max(abs(a).size,abs(b).size))+4. No observed height or supplied successful guard/state is required. The source discriminant is formed before reduction."
+    },
+    "canonical": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalSignedInputs.canonical_bits",
+        "Cryptopals.CurveOriginalSignedInputs.canonical_height",
+        "Cryptopals.CurveOriginalSignedInputs.canonical_price",
+        "Cryptopals.CurveCanonicalSeaPrices.kernel_height",
+        "Cryptopals.CurveCanonicalSeaPrices.entry_height",
+        "Cryptopals.CurveCanonicalSeaPrices.prelude_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.proposal_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.regular_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.root_prefix_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.fast_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.step_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.leaves_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.rhs_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.point_preparation_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.controller_bound",
+        "Cryptopals.CurveCanonicalSeaPrices.original_bound"
+      ],
+      "reusedSources": [
+        "lean/SEAElkiesKernelPriceInputs.lean",
+        "lean/SEAGroupEntryWork.lean",
+        "lean/SEAPointRhsWork.lean",
+        "lean/SEAPointPreparationEntry.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price",
+        "Cryptopals.CurveCanonicalSeaPrices.order_with_price"
+      ],
+      "statement": "Canonical coefficients imply abs-size <= p.size. Classical H becomes p.size+4 exactly. SEA static price uses p-valued size shapes only after proving all coefficient-dependent fees bounded; this changes no executed curve and enumerates no executions."
+    },
+    "domains": {
+      "producerTheorems": [
+        "Cryptopals.CurveOriginalFiniteDomains.classical_supported",
+        "Cryptopals.CurveOriginalFiniteDomains.sea_supported",
+        "Cryptopals.CurveOriginalFiniteDomains.default_supported",
+        "Cryptopals.CurveOriginalFiniteDomains.entry_bounds",
+        "Cryptopals.CurveOriginalFiniteDomains.accepted_matching_bounds",
+        "Cryptopals.CurveOriginalFiniteDomains.selected_generator_domain",
+        "Cryptopals.CurveOriginalFiniteDomains.selected_generator_temporaries"
+      ],
+      "reusedSources": [
+        "lean/CurveCounterEntryDomains.lean",
+        "lean/CurveAuxiliarySharpGenerated.lean",
+        "lean/CurveAuxiliarySharpProduct.lean",
+        "lean/CurveGeneratorNativeInputs.lean"
+      ],
+      "actualConsumers": [
+        "Cryptopals.CurveOriginalFinitePrices.classical_order_with_price",
+        "Cryptopals.CurveOriginalFinitePrices.sea_order_with_price",
+        "Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price",
+        "Cryptopals.CurveCanonicalSeaPrices.order_with_price"
+      ],
+      "statement": "Both host arithmetic schedules over unbounded integers/list cells. C# entry/selector word domains explicit; p.size<=384 and verification<=512 derive the listed selected generator parameters/temporaries. Physical allocation/runtime correctness and arbitrary progress callback work are outside this arithmetic theorem, not silently certified."
+    }
+  },
+  "publicConsumers": [
+    {
+      "theorem": "Cryptopals.CurveOriginalSignedInputs.order_with_price",
+      "price": "CurveOriginalSignedInputs.price(host,elementary,oddOnly,p,a,b,rounds,cap)"
+    },
+    {
+      "theorem": "Cryptopals.CurveOriginalFinitePrices.sea_order_with_price",
+      "price": "CurveOriginalFinitePrices.seaPrice(host,verified,p,a,b,raw,verification,rounds,cap)"
+    },
+    {
+      "theorem": "Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price",
+      "price": "CurveOriginalFinitePrices.classicalPrice(host,elementary,oddOnly,p,p.size+4,rounds,cap)"
+    },
+    {
+      "theorem": "Cryptopals.CurveCanonicalSeaPrices.order_with_price",
+      "price": "CurveCanonicalSeaPrices.price(p,host,verified,raw,verification,rounds,cap)"
+    }
+  ],
+  "originalEntryEndpointNames": [
+    "Cryptopals.CurveOriginalSignedInputs.order_with_price",
+    "Cryptopals.CurveOriginalFinitePrices.sea_order_with_price",
+    "Cryptopals.CurveOriginalSignedInputs.canonical_order_with_price",
+    "Cryptopals.CurveCanonicalSeaPrices.order_with_price"
+  ],
+  "originalPriceArguments": {
+    "classical": [
+      "host",
+      "elementary",
+      "oddOnly",
+      "p",
+      "H derived from signed a,b",
+      "admission rounds",
+      "sampler cap"
+    ],
+    "sea": [
+      "host",
+      "verifyObservations",
+      "p",
+      "signed a,b",
+      "optional signed matching budget or default p.size^2",
+      "verification terms",
+      "admission rounds",
+      "sampler cap"
+    ],
+    "canonicalClassical": [
+      "host",
+      "elementary",
+      "oddOnly",
+      "p",
+      "p.size+4",
+      "admission rounds",
+      "sampler cap"
+    ],
+    "canonicalSea": [
+      "host",
+      "verifyObservations",
+      "p",
+      "optional signed matching budget or default p.size^2",
+      "verification terms",
+      "admission rounds",
+      "sampler cap"
+    ]
+  },
+  "publicPremises": {
+    "cost": [
+      "Prime-field mathematical domain, independent of the predicate Boolean.",
+      "Original entry/selector representability domain for the chosen host policy.",
+      "Every supplied sampler word has the declared original bit width; word contents are arbitrary and never enter a price."
+    ],
+    "cardinality": [
+      "Actual admission acceptance; both original result/cardinality theorems state this domain explicitly."
+    ],
+    "canonical": [
+      "0<=a<p and 0<=b<p."
+    ],
+    "notClaimed": [
+      "Primality or admission acceptance probability, OS independent uniformity, mixed challenge reliability.",
+      "A physical RAM allocator, Python/.NET ABI/runtime theorem or arbitrary user callback price."
+    ]
+  },
+  "interpretation": "The A6e.1 arithmetic parameter graph is complete on the explicitly stated mathematical and representability domains. No physical allocator/runtime/ABI, cryptographic law or whole parent challenge is certified by this graph.",
+  "unconsumedMathematicalParameterLeaves": [],
+  "completeA6e1": true,
+  "completeA6e2": false,
+  "remaining": [
+    "R10 supported implemented asymptotics, all 43 required paper scopes, probability event composition and errata.",
+    "R11 fresh combined mathematical source build/publication and exact delegated handoff."
+  ],
+  "status": "checked: full R9 parameter graph/source/name/axiom gate passed",
+  "publicPriceDefinitions": [
+    {
+      "source": "lean/CurveOriginalFinitePrices.lean",
+      "definition": "classicalPrice",
+      "header": "def classicalPrice (host elementary oddOnly : Bool) (p height rounds cap : Nat) : Nat",
+      "observedRunArgumentAbsent": true,
+      "bodyUsesOnlyStaticPrices": true
+    },
+    {
+      "source": "lean/CurveOriginalFinitePrices.lean",
+      "definition": "seaPrice",
+      "header": "noncomputable def seaPrice (host verified : Bool) (p : Nat) [Fact (Nat.Prime p)]\n    (a b : Int) (raw : Option Int) (verification rounds cap : Nat) : Nat",
+      "observedRunArgumentAbsent": true,
+      "bodyUsesOnlyStaticPrices": true
+    },
+    {
+      "source": "lean/CurveOriginalSignedInputs.lean",
+      "definition": "price",
+      "header": "def price (host elementary oddOnly : Bool) (p : Nat) (a b : Int) (rounds cap : Nat) : Nat",
+      "observedRunArgumentAbsent": true,
+      "bodyUsesOnlyStaticPrices": true
+    },
+    {
+      "source": "lean/CurveCanonicalSeaPrices.lean",
+      "definition": "price",
+      "header": "noncomputable def price (host verified : Bool) (raw : Option Int) (verification rounds cap : Nat) : Nat",
+      "observedRunArgumentAbsent": true,
+      "bodyUsesOnlyStaticPrices": true
+    }
+  ]
+}

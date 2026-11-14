@@ -10,6 +10,15 @@ total-failure theorem is conditional on the explicit, empirically supported
 `H_RC4` population-moment hypothesis. The exact RC4 output-law inequalities
 are not claimed as proved.
 
+The curve-order mathematical parameter gate A6e.1 is now
+[source-closed](CURVE_COUNTER_PARAMETERS_WORK.md). Both actual original
+entries have finite work bounds, including rejection/sampler abort, and
+correct cardinality after admission on the explicit prime-field domain.
+This does not bound admission rejection/exhaustion or infer primality from
+the predicate Boolean. R10 still owns supported complexity and the scoped
+mathematical probability/paper audit; mixed host/distribution/whole-challenge
+reliability remains delegated. The full 2^-128 objective stays open.
+
 Challenge 56's actual manual host release now has its complete algorithmic
 bridge in `RC4HostResult56.conditional_finish_failure_128`. It includes
 operational calibration rejection and every missing-margin/no-cookie path.

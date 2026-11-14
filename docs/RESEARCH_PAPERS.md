@@ -1,34 +1,38 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Detailed remaining plan and sharper-bound checkpoint - 2026-11-14
+## Complete R9 parameter graph and remaining plan - 2026-11-14
 
-**18 acceptance rounds remain, in fixed order: four R9, nine R10 and
-five R11.** The [authoritative plan](PURE_MATH_ROUNDS.md) now gives every
-round existing input anchors, ordered tasks, explicit rejection cases,
-public deliverables, an exit check, evidence paths and the next round.
-The provisional allowance remains **14.75-32 focused hours plus build
-waits**; reforecast at the R9.2b and R9.5 exits. A short turn or helper
-file does not close a round. Continue consecutive work without waiting
-for another instruction.
+**R0-R9 / A6e.1 are source-closed on their stated mathematical domains.**
+The [complete parameter graph](CURVE_COUNTER_PARAMETERS_WORK.md) passes
+**711 exact-name endpoints across 70 modules**, with a fresh full
+standard-axiom query and 2,630 unchanged prerequisites. Both actual
+original-entry reports have complete finite prices and general signed/
+canonical cardinality results. No observed array, successful transcript,
+free predicate/callback or unpaid selector supplies a price.
 
-R0-R8, R9.1 and R9.2a remain source-closed. The new
-[sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md) passes **24
-endpoints in four modules**, including a fresh exact-name standard-axiom
-query. It proves `B=16384+16*p.size` for the same actual selectors and a
-sufficient selected-generator native allocation domain at `p.size<=384`,
-`verification<=512`. See its [receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json)
-and commit `2f45a797`. This is checked progress within **R9.2b, which
-remains open**; it is not whole-controller allocation or cost closure.
+The fresh query passed at 3072 MiB in 30.474 seconds after a retained
+358.999-second 2048 MiB memory failure. Component source checks are reused
+by exact hash: 270 endpoints at 2048 MiB, 434 at 3072 MiB and seven at
+4096 MiB, with lower-cap evidence retained. Seven native receipt/source/
+checker closures were freshly hash-verified and reused, not rerun. No
+native code changed, no compiler is live and the six delegated files
+remain untouched. This is not R11's fresh combined source build;
+published combined baseline remains 8,691.
 
-Next, finish the kernel/root/ODE/quotient/Frobenius/sign/retry per-auxiliary
-prices in R9.2b. R9.3 owns retained global state; R9.4-5 finish both full
-original-input budgets and A6e.1. R10 covers supported complexity, all
-43 paper scopes, complete probability event splits and paper/challenge
-errata. R11 is the fresh combined mathematical build/publication.
-Published baseline stays 8,691. Whole SEA/1-66 and delegated
-host/protocol/distribution obligations remain open. Pure mathematics only;
-no new exhaustive RC4 or global challenge run. Older dated notices below
-are historical.
+**14 acceptance rounds remain: nine R10 and five R11. Next: R10.1.**
+The [detailed plan](PURE_MATH_ROUNDS.md) gives every round existing source
+anchors, four steps, deliverables, exact checks, evidence and its next ID.
+R10 must prove the supported cost model/asymptotics, every required subset
+of all 43 papers, probability composition and errata. R11 registers and
+freshly builds the combined mathematics, then publishes an exact handoff.
+
+Retire only R9.5's completed 0.5-1-hour allowance: **10.25-22 provisional
+focused hours plus build waits** remain. The explicit formulas remove the
+parameter uncertainty; retain per-card allowances and review after R10.3
+and R10.5. C2 is inactive. A6e.2, mixed host/protocol/distribution and
+whole 1-66 acceptance remain open. Mathematical entry/selector and listed
+generator domains do not certify a physical allocator/runtime. Older
+dated notices below are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 

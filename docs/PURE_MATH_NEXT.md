@@ -1,57 +1,62 @@
 # Remaining pure mathematics
 
-**Current round: R9.5. 15 acceptance rounds remain.** R0-R8 and R9.1-R9.4
-are source-closed. Follow the [detailed cards](PURE_MATH_ROUNDS.md)
-consecutively. The whole 1-66 goal and delegated obligations remain active.
+**Current round: R10.1. 14 acceptance rounds remain.** R0-R9 / A6e.1 are
+source-closed on the stated mathematical domains. Follow the
+[detailed cards](PURE_MATH_ROUNDS.md) consecutively; the full 1-66 goal
+and delegated obligations remain active.
 
-## Latest exit - 2026-11-14
+## Latest complete milestone - 2026-11-14
 
-[R9.4](CURVE_COUNTER_FINITE_BUDGETS_WORK.md) closes 37 endpoints/four
-modules, a fresh full standard-axiom query and 2,695 prerequisite pins.
-Actual original admission/selector/core reports have complete finite
-prices on general signed and canonical domains. Rejection and sampler
-abort are paid. Thirty source endpoints passed at 3072 MiB and seven at
-4096 MiB after exact-source lower-cap failures. Query: 20.506 seconds at
-3072 MiB. No compiler is live. Active development time was not measured.
+[Full R9 parameter acceptance](CURVE_COUNTER_PARAMETERS_WORK.md) passes
+711 exact names in 70 modules, standard axioms only, with 2,630 unchanged
+prerequisites. Both actual original entries have complete finite prices
+and general signed/canonical cardinality results. Every parameter leaf
+has a producer and consumer in the [checked graph](../outputs/research/mathematics/r95-parameter-graph.json).
 
-The five disjoint R9 audit sets total 711 endpoints in 70 modules; no
-fresh combined 711-name query is claimed. Published baseline stays 8,691.
-R11 owns the fresh combined mathematical source build.
+Fresh full query: 30.474 seconds at 3072 MiB after a retained 358.999-second
+2048 MiB memory failure. Component source checks are exact-hash reuse:
+270 endpoints at 2048 MiB, 434 at 3072 MiB, seven at 4096 MiB. Seven native
+receipt/source/checker closures match and are reused, not rerun. No compiler
+is live. Published combined baseline stays 8,691; R11 owns the fresh
+combined mathematical source build.
 
-## Exact next work: R9.5
+## Exact next work: R10.1
 
-1. Read all five full R9 receipts and the [original-entry map](../outputs/research/mathematics/r94-producer-map.json).
-   Trace every price parameter and premise back through selection,
-   generated layouts, complete auxiliary work and global lifetimes.
-2. Check both general signed and canonical original-entry signatures.
-   Keep field validity, admission acceptance, word-shape and arithmetic/
-   representability domains explicit. No price can depend on a successful
-   transcript, reached array size, supplied fee or unpaid selector.
-3. Run a fresh literal-name standard-axiom audit of the entire disjoint
-   R9 set. Reuse unchanged component source checks by exact hash; this
-   is not R11's fresh combined source build. Preserve all protected hashes.
-4. Save CURVE_COUNTER_PARAMETERS_WORK.md and its receipt, close A6e.1
-   only if the whole graph passes, commit and reforecast the remaining
-   complexity/paper/publication cards from the actual formulas. Continue R10.1.
+1. Start at CurveOriginalFinitePrices, CurveOriginalSignedInputs and
+   CurveCanonicalSeaPrices. Enumerate the integer/polynomial/retained-work
+   schedules occurring in both complete finite formulas. Reuse the closed
+   producer graph rather than rederiving curve geometry or input bounds.
+2. Fix n=field bits, raw signed height H, verification terms, effective
+   matching limit, raw matching-input width, admission rounds and sampler
+   cap. Prove all primitive conversions in one declared cost model.
+3. Supply explicit constants/thresholds or formal eventual witnesses.
+   Keep multivariate settings before canonical/default matching n^2 and
+   bounded-verification specializations. Arbitrary public limits cannot
+   disappear in a field-bit-only complexity claim.
+4. Preserve the actual schoolbook/manual schedules and separate faster
+   literature models. Save CURVE_ARITHMETIC_MODEL_WORK.md and its receipt,
+   pass the entire R10.1 gate, commit and continue R10.2 classical complexity.
 
 | Milestone | Rounds | Remaining acceptance |
 | --- | ---: | --- |
-| R9 | 1 | Complete producer graph and A6e.1 exit |
-| R10 | 9 | Cost model, both supported asymptotics, all 43 paper scopes, probability and errata |
+| R10 | 9 | Implemented cost model, both supported asymptotics, all 43 paper scopes, probability and errata |
 | R11 | 5 | Registration, preflight, fresh combined source build, release and handoff |
 
-Provisional remaining allowance: **10.75-23 focused hours plus build
-waits**, retiring only R9.4's completed 1-2-hour allowance. Reforecast at
-R9.5. C2 is inactive. These are allowances, not measured elapsed time.
+Provisional remaining allowance: **10.25-22 focused hours plus build
+waits**, retiring only completed R9.5's 0.5-1-hour allowance. The formulas
+now expose all parameters; retain the per-card allowances and review after
+R10.3 and R10.5. Active historical development time is unknown. C2 is inactive.
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_finite_budgets.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_counter_parameters.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
 
 Pure mathematics only. No protected imports/execution, global challenge
-runner, exhaustive RC4 or remote export. One owned compiler at a time,
-initially 2048 MiB; preserve exact-source failures before larger retries.
-Recover any subsequently recorded live handle instead of restarting a
-quiet process. A6e.1/A6e.2 and the full goal remain open.
+runner, exhaustive RC4 or remote export. One owned compiler, initially
+2048 MiB; retain exact-source failures before larger retries. Recover any
+subsequently recorded live handle instead of restarting a quiet process.
+A6e.2, combined publication and the full goal remain open. Mathematical
+arithmetic/entry/generator bounds do not certify physical allocator/runtime
+or any undeclared cryptographic sampling law.

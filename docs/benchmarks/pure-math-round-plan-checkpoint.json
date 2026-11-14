@@ -1,35 +1,23 @@
 {
   "passed": true,
-  "remainingExecutionRounds": 15,
-  "detailedWorkCards": 15,
+  "remainingExecutionRounds": 14,
+  "detailedWorkCards": 14,
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    10.75,
-    23.0
+    10.25,
+    22.0
   ],
-  "inputAnchorFiles": 40,
-  "explicitExitChecks": 15,
+  "inputAnchorFiles": 37,
+  "explicitExitChecks": 14,
   "roundContracts": [
-    {
-      "round": "R9.5",
-      "inputAnchors": [
-        "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md",
-        "lean/CurveOriginalFinitePrices.lean",
-        "lean/CurveOriginalSignedInputs.lean",
-        "lean/CurveCanonicalSeaPrices.lean",
-        "outputs/research/mathematics/r94-producer-map.json",
-        "docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md",
-        "docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md",
-        "docs/CURVE_AUXILIARY_SHARP_WORK.md",
-        "docs/SCHOOF_COUNTER_COST_GAPS.md",
-        "docs/MATHEMATICAL_GAPS.md"
-      ],
-      "exitCheck": "The complete graph and both finite-budget theorem signatures pass a fresh exact-name audit. A6e.1 closes only in the resulting receipt; the next work is R10.1."
-    },
     {
       "round": "R10.1",
       "inputAnchors": [
+        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
+        "lean/CurveOriginalFinitePrices.lean",
+        "lean/CurveCanonicalSeaPrices.lean",
+        "lean/CurveGlobalControllerInputPrices.lean",
         "lean/SchoofSignedProductWork.lean",
         "lean/CurveGeneratorSeriesPrices.lean",
         "lean/SchoofFreshOddResidueWork.lean",
@@ -41,6 +29,8 @@
     {
       "round": "R10.2",
       "inputAnchors": [
+        "lean/CurveOriginalFinitePrices.lean",
+        "lean/CurveOriginalSignedInputs.lean",
         "lean/SchoofOriginalGeneratedEntry.lean",
         "lean/CurveAuxiliaryClassicalPrice.lean",
         "lean/CurveAuxiliarySelectionPrice.lean",
@@ -52,6 +42,8 @@
     {
       "round": "R10.3",
       "inputAnchors": [
+        "lean/CurveOriginalFinitePrices.lean",
+        "lean/CurveCanonicalSeaPrices.lean",
         "lean/SEAOriginalGeneratedEntry.lean",
         "lean/CurveAuxiliarySeaPrice.lean",
         "lean/SEAResolveCompleteWork.lean",
@@ -180,15 +172,14 @@
   ],
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-14T09:54:14.033117+00:00",
+  "recordedAtUtc": "2026-11-14T10:07:07.305271+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextExecutionRound": "R9.5",
+  "nextExecutionRound": "R10.1",
   "statePlanningProjection": {
-    "planSha256": "746ec5c902063a441a925333084b0f39cd3420aa10a47284c7ac18e04db6cabf",
-    "nextExecutionRound": "R9.5",
-    "remainingExecutionRounds": 15,
+    "planSha256": "c52fcba9f5558a4790c2a5a6bee27dd4a286f19e9cca99b5f7a0dfb931564418",
+    "nextExecutionRound": "R10.1",
+    "remainingExecutionRounds": 14,
     "executionRoundIds": [
-      "R9.5",
       "R10.1",
       "R10.2",
       "R10.3",
@@ -205,8 +196,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      10.75,
-      23
+      10.25,
+      22
     ],
     "paperInventoryIds": [
       "P1",
@@ -258,32 +249,33 @@
       "R9.2a",
       "R9.2b",
       "R9.3",
-      "R9.4"
+      "R9.4",
+      "R9.5"
     ]
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "746ec5c902063a441a925333084b0f39cd3420aa10a47284c7ac18e04db6cabf",
-    "docs/PURE_MATH_NEXT.md": "54ce40784a4438a9b554a428f474078c0122213859109b5ceb96faa7f9b2a3da",
-    "docs/MATHEMATICAL_GAPS.md": "c6ee510275d2ae006b03169c51a5cfa804ed94b90bca2107c38961e42f72d6f9",
-    "docs/REMAINING_GAPS.md": "1083bd46a32597402d82c8adfc53de50cca3b8287c82f00fca336096a6364a80",
-    "docs/SCHOOF_COUNTER_COST_GAPS.md": "c9fe1a5c750133f156f2a6bc09bb7518abbaa52b25b9804faf52bf12433b73e9",
-    "docs/RESEARCH_PAPERS.md": "ea838d1d7a67cb2e5fe13e7d9f98f3177ce170b76c005c8298a152f03d8d7e7d",
-    "docs/SEA_CONTROLLER_WORK.md": "651ac7a316ff035ec303e9df50e5f3eb214b21fb56d075aa29435f49858380d5",
+    "docs/PURE_MATH_ROUNDS.md": "c52fcba9f5558a4790c2a5a6bee27dd4a286f19e9cca99b5f7a0dfb931564418",
+    "docs/PURE_MATH_NEXT.md": "04639254227f9a2b455e0f8b7d8284859a8d13b65a724595b1520e6c4bcefff8",
+    "docs/MATHEMATICAL_GAPS.md": "91077c3d96f468f24cd3ef8f57bf8bb18d1e5ed60f8f3923fb3b63266e887e6a",
+    "docs/REMAINING_GAPS.md": "80ed4199ede1a39a5f4d62d79edbaba0218123ec681a598acbab8aa38bce8125",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "613c96f98760d5de1c0e514563cfeb3def71512fd7a09b2ef841f1ccccf5be55",
+    "docs/RESEARCH_PAPERS.md": "043a5998417e8f2a5eff1b621f560c21c70b2ff33f70b7a2179e5dffca52ed61",
+    "docs/SEA_CONTROLLER_WORK.md": "6127035e9b164e41bef8cd3279d28bbe2366176fa3fa4e765c68c5ddef30991f",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "ed1a04c664747ee0f2e8a4045990bc5e9304ee4cb1365acda77f0befd0d4c595",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "1fee198ddb303444760c0d0c06164284765ccb3aa40ab2f131ce4fe2348831b0",
+    "scripts/check_pure_math_round_plan.py": "71427ff90a47e2688527119c6af45c18a88644645c47add0db3e4a87e9cd0ea8",
     "outputs/research/mathematics/snapshot_round_plan.py": "25abb8c84c0706548131f27aaa0964610996806bca692f1dbbdf943f793ecfcf",
-    "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json": "b1d5de29936f0cb55dfd48bee23d0ae1786eb2fe64708ebda3fe3214a011494c",
-    "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md": "9c0d11cae47e0744a422f257bf74e0aa6310ee599e1f6d20dcea0f669ee43f4b"
+    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "b5b07078cbead35618680ee4a0e9ed93b8e665b4b5b39d85d2f2cd07d81032a5",
+    "docs/CURVE_COUNTER_PARAMETERS_WORK.md": "4c7f72704a7a614cf74677943616bb6f844553ba898ed38866c04d81f5012e91"
   },
-  "sourceCheckpointCommit": "c75b35936cd3f9065691164fa62dd6a7ea8b3591",
+  "sourceCheckpointCommit": "4bcfaa07226736b81d85bbaec48da3fcbad97d9f",
   "milestoneRemainingExecutionRounds": {
-    "R9": 1,
+    "R9": 0,
     "R10": 9,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
-  "currentMathematicalProofMap": "docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/curve-counter-parameters-source-checkpoint.json",
+  "currentMathematicalProofMap": "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
@@ -298,8 +290,8 @@
   "completeR92b": true,
   "completeR93": true,
   "completeR94": true,
-  "completeR95": false,
-  "completeR9": false,
+  "completeR95": true,
+  "completeR9": true,
   "completeMathematics": false,
   "completeGoal": false
 }

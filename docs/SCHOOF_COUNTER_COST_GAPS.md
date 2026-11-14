@@ -1,34 +1,38 @@
 # Remaining curve-counter cost mathematics
 
-## Original-entry finite-budget exit and remaining plan - 2026-11-14
+## Complete R9 parameter graph and remaining plan - 2026-11-14
 
-**15 acceptance rounds remain: one R9, nine R10 and five R11.**
-The [authoritative plan](PURE_MATH_ROUNDS.md) has existing input anchors,
-four ordered steps, exact deliverables/checks and retained evidence for
-each round. R0-R8 and R9.1-R9.4 are source-closed.
+**R0-R9 / A6e.1 are source-closed on their stated mathematical domains.**
+The [complete parameter graph](CURVE_COUNTER_PARAMETERS_WORK.md) passes
+**711 exact-name endpoints across 70 modules**, with a fresh full
+standard-axiom query and 2,630 unchanged prerequisites. Both actual
+original-entry reports have complete finite prices and general signed/
+canonical cardinality results. No observed array, successful transcript,
+free predicate/callback or unpaid selector supplies a price.
 
-[R9.4](CURVE_COUNTER_FINITE_BUDGETS_WORK.md) passes **37 endpoints in four
-modules**, with a fresh full literal-name standard-axiom query and 2,695
-unchanged prerequisites. Both actual original entries now have complete
-finite prices with general signed and canonical corollaries. Admission,
-rejection, finite sampler abort and selector work are paid; original
-field validity and representability domains remain explicit. Thirty source
-endpoints passed at 3072 MiB and seven at 4096 MiB after retained lower-cap
-failures. The full query passed at 3072 MiB in 20.506 seconds.
+The fresh query passed at 3072 MiB in 30.474 seconds after a retained
+358.999-second 2048 MiB memory failure. Component source checks are reused
+by exact hash: 270 endpoints at 2048 MiB, 434 at 3072 MiB and seven at
+4096 MiB, with lower-cap evidence retained. Seven native receipt/source/
+checker closures were freshly hash-verified and reused, not rerun. No
+native code changed, no compiler is live and the six delegated files
+remain untouched. This is not R11's fresh combined source build;
+published combined baseline remains 8,691.
 
-The five disjoint R9 audit sets total 711 endpoints in 70 modules; no
-fresh combined 711-name query is claimed yet. Published baseline stays
-8,691. No compiler is live. **Next: R9.5**, the complete producer-graph
-acceptance and full-round audit before A6e.1 closes. R10 covers supported
-complexity, all 43 paper scopes, probability composition and errata;
-R11 covers the fresh combined source build/publication and delegated handoff.
+**14 acceptance rounds remain: nine R10 and five R11. Next: R10.1.**
+The [detailed plan](PURE_MATH_ROUNDS.md) gives every round existing source
+anchors, four steps, deliverables, exact checks, evidence and its next ID.
+R10 must prove the supported cost model/asymptotics, every required subset
+of all 43 papers, probability composition and errata. R11 registers and
+freshly builds the combined mathematics, then publishes an exact handoff.
 
-Retire only R9.4's completed 1-2-hour allowance: **10.75-23 provisional
-focused hours plus build waits** remain; reforecast at R9.5. Native
-counter/selected-generator arithmetic domains are explicit; a physical
-allocator/runtime theorem is not inferred. A6e.1/A6e.2, whole SEA/1-66
-and the goal remain open. C2 is inactive. All six delegated files remain
-unchanged and unexecuted. Older notices below are historical.
+Retire only R9.5's completed 0.5-1-hour allowance: **10.25-22 provisional
+focused hours plus build waits** remain. The explicit formulas remove the
+parameter uncertainty; retain per-card allowances and review after R10.3
+and R10.5. C2 is inactive. A6e.2, mixed host/protocol/distribution and
+whole 1-66 acceptance remain open. Mathematical entry/selector and listed
+generator domains do not certify a physical allocator/runtime. Older
+dated notices below are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 
@@ -170,7 +174,7 @@ validation call.
 | Closed | A6d.2c: complete factor/sign retry | [Split complexity](../lean/SchoofSplitComplexity.lean), [retry query budget](../lean/SchoofRetryQueryBudget.lean), [integer split request](../lean/SchoofIntegerSplitRequest.lean) | [A6d.2c.1 is closed in 50 endpoints](SCHOOF_ODD_TORSION_CHECKS_WORK.md): reached error bounds, once-only squarefree/cubic-unit checks and initial-trace composition. [A6d.2c.2a is closed in 92 endpoints](SCHOOF_PROPER_SPLIT_WORK.md): quotient norm meaning, signed-coordinate invariants, generated norm/gcd prefix, complete proper-factor checks and both child constructors. [A6d.2c.2b is closed in 80 endpoints](SCHOOF_WHOLE_NORM_WORK.md): complete second-gcd/sign construction, derived root equations/guards and both child contracts/costs. A6d.2c.2 is closed. A6d.2c.3a and [A6d.2c.3b](SCHOOF_GENERATED_RETRY_WORK.md) now close retained transport and actual recursive local-law/trace composition. A6d.2c.3c.1–2 now close the common descendant envelope and once-only raw first-entry cost/correctness in [58 endpoints](SCHOOF_UNIFORM_RETRY_WORK.md). [The complete native validation](SCHOOF_RETRY_VALIDATION.md) closes A6d.2c.3c.3 and the complete A6d.2c gate. |
 | Closed | A6d.2d: complete classical counter | [CRT algorithm](../lean/SchoofTraceCRT.lean), [prime selection](../lean/SchoofPrimeSearch.lean), [count report](../lean/SchoofCountReport59.lean) | [A6d.2d.1 closes CRT/inverse/centering/root work in 43 endpoints](SCHOOF_CRT_INTEGER_WORK.md). [A6d.2d.2 closes two-torsion/post-primality guard composition in 48 endpoints](SCHOOF_TWO_TORSION_WORK.md), including zero differences and derived ellipticity. [A6d.2d.3a closes fresh supplied-list preparation, complete odd-prime recovery and manual CRT in 41 endpoints](SCHOOF_FRESH_RESIDUE_WORK.md). [A6d.2d.3b closes 94 endpoints](SCHOOF_COUNTER_BOUNDARY_WORK.md) composing actual stopping controls, optional two-torsion, interleaved fresh residues/manual CRT, callback observations, both CSharp non-elementary roots, final order arithmetic and once-only signed guard composition. Keep prime-search cost as an explicit later component until A6e. |
 | Next | A6d.2e: complete SEA controller/fallback | [Source controller](../lean/SEAControllerSourceBudget.lean), [fallback](../lean/SEAControllerFallback.lean), [checked retry budget](../lean/SEACheckedRetryBudget59.lean), existing observation refinements | Charge exact integer/direct-field eta-series generation and Newton extraction, modular derivatives, Elkies kernel and Atkin factor-degree arithmetic, exceptional checks, derived coefficient-height/precision envelopes for both generation routes, observation refinement, balanced grouping, all CRT combinations, signed representatives, actual table/bucket work, candidate point operations and arithmetic point-validation/search work, rejected budget scans and subsequent deterministic Schoof completion. Existing correctness and finite operation-count proofs remain in force; they are not yet a complete coefficient bit-work composition. |
-| 2 | A6e.1: actual search and degree parameters | [Complete generated selectors](SCHOOF_SELECTORS_WORK.md), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | R8/R9.1 close actual selectors, original entries and auxiliary complete-price substitution. R9.2a closes generator/raw-height prices in 136 endpoints; R9.2b closes all original-input per-auxiliary prices in [407 endpoints across 38 modules](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md), including both full fast parents and fresh classical residues. R9.3 closes global state/lifetime and complete core prices in [41 endpoints/four modules](CURVE_STATE_INPUT_BOUNDS_WORK.md). R9.4 closes both actual original-entry finite budgets, canonical specializations and explicit domains in [37 endpoints/four modules](CURVE_COUNTER_FINITE_BUDGETS_WORK.md). Remaining R9.5: complete graph acceptance and full-round audit before A6e.1 closes. |
+| 2 | A6e.1: actual search and degree parameters | [Complete generated selectors](SCHOOF_SELECTORS_WORK.md), [division-polynomial degree bounds](../lean/SchoofDivisionMemoBounds.lean) | R8/R9.1 close actual selectors, original entries and auxiliary complete-price substitution. R9.2a closes generator/raw-height prices in 136 endpoints; R9.2b closes all original-input per-auxiliary prices in [407 endpoints across 38 modules](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md), including both full fast parents and fresh classical residues. R9.3 closes global state/lifetime and complete core prices in [41 endpoints/four modules](CURVE_STATE_INPUT_BOUNDS_WORK.md). R9.4 closes both actual original-entry finite budgets, canonical specializations and explicit domains in [37 endpoints/four modules](CURVE_COUNTER_FINITE_BUDGETS_WORK.md). **Closed by R9.5:** the [full 711-endpoint graph/query](CURVE_COUNTER_PARAMETERS_WORK.md) consumes all original-input parameter producers and both general/canonical finite budgets on their stated domains. |
 | 3 | A6e.2: stated end-to-end asymptotic | The preceding exits and the documented literature audit | Substitute the actual prime/degree bounds into the complete counter budget. State precisely the proved classical bound and the SEA guarantee supported by its deterministic fallback. Keep any faster SEA expectation or prime-type heuristic explicit; do not turn it into an unconditional worst-case theorem. |
 
 The closed primitive exit feeds the projective attempt and retry exits;
@@ -353,7 +357,7 @@ candidate in [the complete selector package](SCHOOF_SELECTORS_WORK.md).
 No prime-number-theorem heuristic is used. Bertrand's finite-search bound
 alone would not supply this quantitative estimate. R8.4-5 and R9.1 now
 join original native entries and complete auxiliary prices. Remaining
-R9.2a closes generator prices, R9.2b closes complete per-auxiliary prices and R9.3 closes global state/core prices; R9.4 closes both original-entry finite budgets; R9.5 still owes complete graph acceptance;
+R9.2a closes generator prices, R9.2b closes complete per-auxiliary prices and R9.3 closes global state/core prices; R9.4 closes both original-entry finite budgets and R9.5 closes complete graph acceptance / A6e.1;
 the prime-product mathematics itself is closed.
 
 ## Source details of the closed projective attempt

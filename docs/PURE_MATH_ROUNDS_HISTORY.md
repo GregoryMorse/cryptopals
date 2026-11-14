@@ -1,10 +1,10 @@
 # Completed mathematics rounds: planning history
 
-Archived through R9.4 on 2026-11-14. These are completed work cards and
+Archived through R9.5 on 2026-11-14. These are completed work cards and
 prior forecasts, not the current queue. Their old Next fields and round
 counts retain their original checkpoint meaning. Use
 [PURE_MATH_ROUNDS.md](PURE_MATH_ROUNDS.md) and
-[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 15-round plan.
+[PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) for the current 14-round plan.
 
 An earlier 2026-11-14 component-stage reforecast raised only the immediate
 R8.3b/R8.4 allowances: the odd-selector component was checked, while the
@@ -773,3 +773,47 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 4. State the arithmetic and host representability domains. Native ABI,
    CPU time, arbitrary progress callbacks and probabilistic field validation
    are separate from this mathematical arithmetic-core price.
+
+## R9.5 / full R9 completed exit - 2026-11-14
+
+A6e.1 closes on the stated mathematical domains. The fresh full-round
+standard-axiom query passes all 711 disjoint R9 names/70 modules at
+3072 MiB in 30.474 seconds after a retained 358.999-second 2048 MiB
+memory failure. All component sources and 2,630 prerequisite sources
+are hash-pinned; component source checks are reused, not freshly rebuilt.
+Seven native receipt/source/checker closures match and are reused.
+See [the complete graph](CURVE_COUNTER_PARAMETERS_WORK.md). Retire only
+the completed 0.5-1-hour allowance: 14 acceptance rounds / 10.25-22
+provisional focused hours plus build waits remain. Keep per-card
+allowances and review after R10.3 and R10.5. The original work card follows.
+
+### R9.5 — complete parameter exit
+
+**Dependency:** R9.4 and all producer contracts used by its two budgets.
+
+**Input anchors:** `docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md`, `lean/CurveOriginalFinitePrices.lean`, `lean/CurveOriginalSignedInputs.lean`, `lean/CurveCanonicalSeaPrices.lean`, `outputs/research/mathematics/r94-producer-map.json`, `docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md`, `docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md`, `docs/CURVE_AUXILIARY_SHARP_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/MATHEMATICAL_GAPS.md`.
+
+**Deliverable:** `CURVE_COUNTER_PARAMETERS_WORK.md`, its source receipt, closed A6e.1 and a complexity/publication reforecast.
+
+**Validation:** Check the entire producer-to-consumer graph, not isolated size lemmas; pass the common evidence gate and reconcile current ledgers.
+
+**Exit check:** The complete graph and both finite-budget theorem signatures pass a fresh exact-name audit. A6e.1 closes only in the resulting receipt; the next work is R10.1.
+
+**Evidence:** Retain `docs/CURVE_COUNTER_PARAMETERS_WORK.md` and
+`docs/benchmarks/curve-counter-parameters-source-checkpoint.json`. These are planned outputs,
+created only when the full work card passes; use exact theorem names and source hashes
+for proof rounds, checked manifests for reconciliation-only rounds.
+
+**Next:** R10.1.
+
+1. Trace every public price parameter backwards to original input and
+   its checked producer. Check both general signed-input and justified
+   canonical-input specializations.
+2. Run the common evidence gate on the complete substitution graph and
+   targeted changed arithmetic. Isolated height/degree lemmas are insufficient
+   unless wired into the actual complete budgets.
+3. Save `CURVE_COUNTER_PARAMETERS_WORK.md` and
+   `benchmarks/curve-counter-parameters-source-checkpoint.json`; close
+   A6e.1 only after that graph and both algorithms' prices pass.
+4. Commit, reconcile current ledgers and reforecast the complexity/paper
+   rounds from the actual formulas. Continue R10.1.

@@ -4,18 +4,13 @@ Checkpoint: 2026-11-13. **R7 / A6d.2e.5 is source-closed.** The full
 milestone has **358 distinct endpoints in 68 modules**, a fresh exact-name
 standard-axiom query, 2,511 prerequisite source pins and pinned artifacts.
 See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
-R8 is also source-closed: the [complete 236-endpoint auxiliary/entry
-milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
-selection and original admission. R9.1 is [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md), as are
-[R9.2a generator prices](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) and
-[R9.2b complete per-auxiliary prices](CURVE_RESIDUE_INPUT_BOUNDS_WORK.md).
-The latter has 407 endpoints in 38 modules. [R9.3 global state/core prices](CURVE_STATE_INPUT_BOUNDS_WORK.md)
-closes 41 endpoints in four modules. [R9.4 original-entry budgets](CURVE_COUNTER_FINITE_BUDGETS_WORK.md)
-closes 37 more endpoints in four modules, both signed/canonical finite
-prices and explicit domains. Continue **R9.5** in the
-[detailed remaining plan](PURE_MATH_ROUNDS.md): 15 acceptance rounds remain.
-The full producer-graph acceptance still belongs to R9; A6e.1/A6e.2 and
-whole SEA/1-66 acceptance remain open.
+R8 and R9 are also source-closed. The
+[complete R9 parameter graph](CURVE_COUNTER_PARAMETERS_WORK.md) passes a
+fresh full 711-name standard-axiom query across 70 modules. Both original
+entries have complete finite arithmetic prices and general signed/canonical
+cardinality results. **A6e.1 is closed** on the stated mathematical domains.
+Continue **R10.1** in the [detailed plan](PURE_MATH_ROUNDS.md): 14 acceptance
+rounds remain. A6e.2 and whole SEA/1-66 acceptance remain open.
 
 This closes the actual selected-prefix controller's value and complete
 arithmetic cost. It does not close selection/parameter/asymptotic gates,

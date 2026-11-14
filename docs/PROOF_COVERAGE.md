@@ -1,5 +1,19 @@
 # Lean proof coverage
 
+## Current mathematical checkpoint - 2026-11-14
+
+**R0-R9 / A6e.1 are source-closed on their stated domains.** The
+[full R9 parameter receipt](CURVE_COUNTER_PARAMETERS_WORK.md) passes a
+fresh literal-name standard-axiom query of 711 endpoints in 70 modules.
+Both original entries have complete general signed/canonical finite
+prices. Component source checks are reused by exact hash; this is not
+the fresh combined source build. Published combined baseline stays 8,691.
+The [remaining plan](PURE_MATH_ROUNDS.md) has 14 acceptance rounds: nine
+complexity/paper rounds and five registration/build/publication rounds.
+A6e.2 and whole 1-66 acceptance remain open. Older checkpoint counts and
+notices below retain their historical scope.
+
+
 The Lean toolchain is pinned to `v4.35.0-rc3`. The last successful inventory on
 2026-10-24 found **32,664 explicit public theorem and lemma declarations**
 in root `lean/*.lean` modules. The scanner now includes same-line
