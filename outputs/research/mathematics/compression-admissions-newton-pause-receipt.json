@@ -1,0 +1,25 @@
+{
+  "recordedAtUtc": "2026-11-14T22:13:48.601329+00:00",
+  "request": {
+    "requestedBy": "mathematical proof controller",
+    "reason": "Check the independent shared integer-Newton recurrence and its cube constructions with the sole local compiler, then resume the fixed suffix sweep.",
+    "stopAt": "next completed suffix-stage boundary",
+    "resumeRequired": true
+  },
+  "pausedController": {
+    "state": "paused",
+    "controllerPid": 30292,
+    "checkedStages": 35,
+    "nextModule": "CompressionSuffixAdmission36"
+  },
+  "terminalToolSessionId": 70124,
+  "sourceChecks": [
+    "IntegerNewtonRoot",
+    "IntegerNewtonBroadcast",
+    "SignatureCubeConstruction"
+  ],
+  "axiomQuery": "AuditIntegerNewtonRoot",
+  "checkedNewNames": 19,
+  "resumeAt": "CompressionSuffixAdmission36",
+  "resumeRequired": true
+}

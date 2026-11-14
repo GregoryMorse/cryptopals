@@ -1,0 +1,25 @@
+'Cryptopals.IntegerNewtonRoot.step_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.stopped_lower' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.iterate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.iterate_rounds' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.initial_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.bit_exit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.compute_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.compute_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.cube_route_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.checked_rejects' depends on axioms: [propext, Quot.sound]
+'Cryptopals.IntegerNewtonRoot.checked_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.IntegerNewtonBroadcast.recover_broadcast_newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureCubeConstruction.computed_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignatureCubeConstruction.computed_candidate_in_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.SignatureCubeConstruction.constructed_strict_rejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

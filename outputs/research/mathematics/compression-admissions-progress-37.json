@@ -1,0 +1,535 @@
+{
+  "recordedAtUtc": "2026-11-14T22:20:11.352219+00:00",
+  "sourceChecksPassed": true,
+  "suffixStagesCheckedAtLeast": 37,
+  "newStages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "records": {
+    "CompressionSuffixAdmission28": {
+      "source": {
+        "module": "CompressionSuffixAdmission28",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 129.888,
+        "sourceSha256": "3da70091abfee8ebadbf69b1eaf87fa41e92fc7a0b0f6491c563374cbb1d17d9",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission28",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1121.074,
+        "peakProcessMemoryMiB": 1067.473
+      }
+    },
+    "CompressionSuffixAdmission29": {
+      "source": {
+        "module": "CompressionSuffixAdmission29",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 133.345,
+        "sourceSha256": "49360daf4ba226ec78f65f59ca38ae7f8695c923cf483e562b8068e35865d913",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission29",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1123.352,
+        "peakProcessMemoryMiB": 1069.613
+      }
+    },
+    "CompressionSuffixAdmission30": {
+      "source": {
+        "module": "CompressionSuffixAdmission30",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 132.014,
+        "sourceSha256": "1937063b3dac1adcf09761bd1506c40555fa8c285ba272514ee2b21bcd16a531",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission30",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1125.418,
+        "peakProcessMemoryMiB": 1072.457
+      }
+    },
+    "CompressionSuffixAdmission31": {
+      "source": {
+        "module": "CompressionSuffixAdmission31",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 134.207,
+        "sourceSha256": "8fa724d7c12766955c581f83bafca3ef85d76647c8b40088c974d9151d4eca40",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission31",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1126.867,
+        "peakProcessMemoryMiB": 1073.91
+      }
+    },
+    "CompressionSuffixAdmission32": {
+      "source": {
+        "module": "CompressionSuffixAdmission32",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 133.405,
+        "sourceSha256": "fe655c1f399b447bfae1eadce9010c7c155bad45a6578272693290dceff56c65",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission32",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1129.488,
+        "peakProcessMemoryMiB": 1075.684
+      }
+    },
+    "CompressionSuffixAdmission33": {
+      "source": {
+        "module": "CompressionSuffixAdmission33",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 135.507,
+        "sourceSha256": "8e5eb130d10e7465c48fdb2893bc64b1db5855bcc2a13b7433d4a0bcc1db9dbb",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission33",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1133.332,
+        "peakProcessMemoryMiB": 1079.012
+      }
+    },
+    "CompressionSuffixAdmission34": {
+      "source": {
+        "module": "CompressionSuffixAdmission34",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 133.352,
+        "sourceSha256": "b177a944bd878f90dbd4bfa7e03d21ad71934dfb79a2c95f6d4fb1d2eb927286",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission34",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1134.793,
+        "peakProcessMemoryMiB": 1081.402
+      }
+    },
+    "CompressionSuffixAdmission35": {
+      "source": {
+        "module": "CompressionSuffixAdmission35",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 137.292,
+        "sourceSha256": "de4609448cdc9e7ff9764a0d9ae8d2323edc6ced3d9c59f4ef3bdf856fa6a4da",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission35",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1135.867,
+        "peakProcessMemoryMiB": 1082.535
+      }
+    },
+    "CompressionSuffixAdmission36": {
+      "source": {
+        "module": "CompressionSuffixAdmission36",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 142.517,
+        "sourceSha256": "a03d7d96283e690a713f6df9c8a2fc56f72c7854b433f164b0a257aa5960fb02",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission36",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1149.195,
+        "peakProcessMemoryMiB": 1094.957
+      }
+    },
+    "CompressionSuffixAdmission37": {
+      "source": {
+        "module": "CompressionSuffixAdmission37",
+        "exitCode": 0,
+        "memoryCapMiB": 2048,
+        "seconds": 137.055,
+        "sourceSha256": "3baae426ff652775b15f75d076af1dd86548b0661aecfa5d80d0e66a91632996",
+        "sourceStableDuringCompilation": true,
+        "diagnosticLines": 0,
+        "extraCompilerArguments": [
+          "-D",
+          "exponentiation.threshold=2048"
+        ],
+        "isolatedArtifacts": true,
+        "projectDependencySha256": {
+          "LZSSCache": "3960dfaa839dcc054df7347dad8ff7295a9f13e8d5da4f9fe6239d5bd5593a2c",
+          "LZSSMatch": "123d09c88d6c6dd7d195e920f020c35e4934652efd130dfcc120e36fa6c54ea3",
+          "LZSSSelection": "08c3d9435b95bc2c76ab3c7f86ffa1ae1b72d6c4eb9fc91b0fbed3692db5a842",
+          "Solution7_51": "0764c16c7993b72e4b094c9b1f1b3ee6ca385fb2bc4b7705ba116438fee799be",
+          "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+          "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+          "AESLinear": "ae60985eb7723c89e834ed20f8d24fd9b1580510c3ef6481487c6aef9bc0cf46",
+          "AES": "af6ad647aa1ded97e5a046bbab2c6f466cd70140698367ce6dbaafc306aee58a",
+          "Solution1_7": "c90db7c69749b8553a459aca7755a509607fbbe9b62b0182b5c94fa89df567d4",
+          "Solution2_10": "349643d71c210a21a2cd646cc7e884d108158d2f71fe9abe0e903416a66d02c3",
+          "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+          "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+          "Solution2_9": "6e3ff31067de3cf77a12113b341526ae7f5b37cb2a326eb48787dc5db11e4a3a",
+          "LZSSLength": "198b53984e3538537e976c4e77aee7bcb8cab83b1857b1730959bd2d4897d782",
+          "LZSSProgram": "106261268b3e59d83f6d70861794f5e8d1fd022a0a07a21aa6a1f5eda47c6ddc",
+          "CompressionPrefixBarrier": "3ef0f038b060c202531949019686c03f05ab5321ca2414a117f4e2c42d91b964",
+          "CompressionPrefixTransport": "21e2c464ec451e58889b04c2b3aabe93fc55325c0249c54d28789839da3cd66e",
+          "CompressionTerminalSuffix": "bdbe1eafb000310cbca69f29630230dac3e8b15c344704b0a234d7a9a9efcf42",
+          "CompressionSuffixGap": "0a84e146c46ae7697d0c52a1eafae9d50a678fb1609b1c8d550572449c401fc7",
+          "CompressionSuffixReplacement": "98db31ca25e4c943224df7ccac9cc74652da7abcbb8e7ef08b5c31d84a2292d1",
+          "CompressionSuffixLayout": "1e428fcfc546f80ed8ed27627d34f3cc83afe49c5c367779068511a832fd4b76",
+          "CompressionConcreteSuffix": "f094cb159c6a79443d115f2e2e222696d28837d2067c0757310ab549cfdbb923"
+        }
+      },
+      "memory": {
+        "module": "CompressionSuffixAdmission37",
+        "exitCode": 0,
+        "windowsJobMemoryCapMiB": 2048,
+        "peakJobMemoryMiB": 1141.266,
+        "peakProcessMemoryMiB": 1088.18
+      }
+    }
+  },
+  "evidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission28.json": "56bff42d1ee6f2cf668ef0051d08fe3059f0bd05c9c6674dead8a97aa9bb7afc",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission28.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission28-windows-memory.json": "413f4e0c87b742c604ba07d7a72fa087b1cb0f8219d158a6b67515244da68a31",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission29.json": "78c7076f4cb3962fad62ddfaf129c9a0dba5badfc3b05b6f335fb95b0bf1f843",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission29.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission29-windows-memory.json": "d6976e7c98af9a1f977557037040b43b5bcff1465d1cb6a6245b504b46989794",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission30.json": "f1f20306ae148b12955a9847ac8e563d29c1e67553fa26f187824792e9ccba90",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission30.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission30-windows-memory.json": "4d1083a156daee69e0b07665e0eaa0088ee0a976dce277d2762f46e29e0d002f",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission31.json": "a5d807ca159636e14ea261e9bd8b923fec7225ea328d8b028ae342c47ae66008",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission31.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission31-windows-memory.json": "5e72c9ed91e479a4541c2ba179e2a711f7dc86efc96e4c43683169512f1046c2",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission32.json": "3ddad8b6208536838fd3b5c9ec34e8df2ee65686a3e1535a58eea5ab89dd0e40",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission32.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission32-windows-memory.json": "0983d6b0453653b9792b98aa8122378f3815aaef0b6d9d01c7b8860e293f4389",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission33.json": "d2fd8e96ffb3e96ffb34fe14da48649a0c5a0d43f8915c834198838b939732da",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission33.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission33-windows-memory.json": "473c824603e182a31fbbd6a078830dd27ec909447a2292214510933a15226152",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission34.json": "10a88f4c1fc271917d5787789008397eac5f7805dabb25df8676ff23f5c10712",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission34.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission34-windows-memory.json": "06c01e7732ede33b677d49c136336d324921391cb6e3bbae8894f34d24ac672c",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission35.json": "f9a3e0e1cf9e2cc7623f73d784cc7b714b86db556c0d26dd6b1cdfe895fb80f5",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission35.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission35-windows-memory.json": "8f6c96a669d99fa557e3000e229e2648d47d407b51ed5170b07e2bac49acd99d",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission36.json": "1f4d638e840f7e8b9badd1eb71e9307ca05a49b8718a6988f1ab0f83c7849d44",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission36.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission36-windows-memory.json": "2a399d92f0e4b76aad2e583f77e4afc634ac94303efb69520288918aaaa9e9d1",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission37.json": "0cdbf35719fc0d7ae696f5f25c7248100c56a13f1f4f043da45ecb171f22a5ed",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission37.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/CompressionSuffixAdmission37-windows-memory.json": "fa262c95b2a3e50a4ddf4f1e07ede5b11a0ed9f1df747a24febc996f950c72e0"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "completeR104a2": false,
+  "fullNameAuditPending": true,
+  "resumedToolSessionId": 7832,
+  "resumedControllerPid": 20200,
+  "journal": "outputs/research/mathematics/compression-admissions-local-live.json",
+  "completeGoal": false
+}

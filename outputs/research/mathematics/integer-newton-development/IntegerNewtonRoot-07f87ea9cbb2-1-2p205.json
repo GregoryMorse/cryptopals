@@ -1,0 +1,17 @@
+{
+  "module": "IntegerNewtonRoot",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 2.205,
+  "sourceSha256": "07f87ea9cbb24da302d1728406becc52c5c4dd03f33fe40ea81f158a6e504413",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 1,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "IntegerRoots": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb"
+  }
+}

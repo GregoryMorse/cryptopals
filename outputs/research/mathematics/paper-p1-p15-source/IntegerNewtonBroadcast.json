@@ -1,0 +1,21 @@
+{
+  "module": "IntegerNewtonBroadcast",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 8.951,
+  "sourceSha256": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
+  "sourceStableDuringCompilation": true,
+  "diagnosticLines": 0,
+  "extraCompilerArguments": [
+    "-D",
+    "exponentiation.threshold=2048"
+  ],
+  "isolatedArtifacts": true,
+  "projectDependencySha256": {
+    "IntegerRoots": "1ab6647a868b802e3927dc50b7b40ed6927b123d140823e89434914a0428ebeb",
+    "IntegerNewtonRoot": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+    "ModularArithmetic": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "Solution5_39": "ffec74d97ad9f85cb4bd574203b0aff64a6d4932c9b788756ae1400a883d9e16",
+    "Solution5_40": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a"
+  }
+}

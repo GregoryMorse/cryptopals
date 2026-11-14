@@ -1,0 +1,7 @@
+{
+  "module": "CompressionSuffixAdmission32",
+  "exitCode": 0,
+  "windowsJobMemoryCapMiB": 2048,
+  "peakJobMemoryMiB": 1129.488,
+  "peakProcessMemoryMiB": 1075.684
+}

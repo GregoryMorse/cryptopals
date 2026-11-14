@@ -11,7 +11,8 @@ PAPERS = ROOT / 'docs/RESEARCH_PAPERS.md'
 known = {}
 receipts = ['foundational-paper-source-checkpoint', 'lzss-program-source-checkpoint',
             'compression-beam-component-source-checkpoint', 'compression-suffix-source-checkpoint',
-            'compression-recovery-component-source-checkpoint', 'mt-clone-observation-source-checkpoint']
+            'compression-recovery-component-source-checkpoint', 'mt-clone-observation-source-checkpoint',
+            'integer-newton-source-checkpoint']
 for name in receipts:
     record = json.loads((ROOT / 'docs/benchmarks' / (name + '.json')).read_text(encoding='utf8'))
     assert record['passed'] and not record['completeGoal']
@@ -64,11 +65,15 @@ ROWS = [
      {'RSAProductPrime': ['rsa_all_residues', 'computed_inverse_relation', 'computed_rsa_roundtrip', 'encode_fixed_value', 'encode_fixed_length']}),
     ('P10', 'Pairwise CRT residues/uniqueness, bounded exact cube and exponent-three broadcast recovery.',
      'Pairwise coprimality, message bound and reduction modulo the product precede the integer root. Broader Coppersmith/related-message algorithms are not credited.',
-     {'Solution5_40': ['crt_residues', 'crt_bounded', 'reconstruct', 'message_cube_bounded', 'recover_broadcast', 'official_reduction_erratum']}),
+     {'Solution5_40': ['crt_residues', 'crt_bounded', 'reconstruct', 'message_cube_bounded', 'recover_broadcast', 'official_reduction_erratum'],
+      'IntegerNewtonRoot': ['compute_bounds', 'cube_route_agrees'],
+      'IntegerNewtonBroadcast': ['recover_broadcast_newton']}),
     ('P11', 'General rounded-cube window and concrete digest/encoded-block geometry, lax acceptance and strict rejection.',
      'The concrete published message/digest and exact lax/strict predicates are used. This is not a statement about every ASN.1 parser or a replacement for the general cube-window result.',
      {'Solution6_42': ['strict_rejects_garbage', 'ceiling_cube_above', 'cube_forgery_window'],
-      'SignatureForgeryConcrete': ['hi_mom_sha1', 'header_from_sha1', 'strict_from_sha1', 'candidate_geometry', 'concrete_prefix_accepted', 'concrete_strict_rejected']}),
+      'SignatureForgeryConcrete': ['hi_mom_sha1', 'header_from_sha1', 'strict_from_sha1', 'candidate_geometry', 'concrete_prefix_accepted', 'concrete_strict_rejected'],
+      'IntegerNewtonRoot': ['ceiling_bounds', 'ceiling_le_iff', 'ceiling_eq_of_bounds'],
+      'SignatureCubeConstruction': ['computed_candidate', 'computed_candidate_in_range', 'constructed_prefix_accepted', 'constructed_strict_rejected']}),
     ('P12', 'Bad-generator and magic-signature identities, inverse/exponent conditions and the zero-exponent exception.',
      'Include g=0, g=p+1, valid exponent ranges and modular inverse conditions. The zero-generator signature is not universal when its first exponent is zero.',
      {'Solution6_45': ['zero_generator_verifier', 'magic_signature_equation', 'magic_verification_exponent', 'zero_exponent_exception'],

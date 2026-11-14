@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T21:36:08.569839+00:00",
+  "recordedAtUtc": "2026-11-14T22:18:47.141269+00:00",
   "draftOnly": true,
   "sourceDeclarationsMatchedToFreshComponentPins": true,
   "paperCoverageAccepted": false,
@@ -775,6 +775,27 @@
           "sourceSha256": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
           "exactDeclaration": "theorem official_reduction_erratum :\n    rawCRT 5 7 11 3 1 8 = 2703 \u2227 crt 5 7 11 3 1 8 = 8 \u2227\n    cubeRoot (rawCRT 5 7 11 3 1 8) = 13 \u2227 cubeRoot (crt 5 7 11 3 1 8) = 2",
           "declarationSha256": "c7fe6e134ac0f5b9788e0f2367cd2faa8ae147de2f1c384425986eda509f304b"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonRoot.compute_bounds",
+          "source": "lean/IntegerNewtonRoot.lean",
+          "sourceSha256": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+          "exactDeclaration": "theorem compute_bounds (value degree : Nat) (positive : 0 < degree) :\n    (compute value degree).value ^ degree \u2264 value \u2227\n      value < ((compute value degree).value + 1) ^ degree",
+          "declarationSha256": "d7bbfe57af6308cd69d1148895bf7ffb744afb86bd8dad1f6c8b2f6e17f365f9"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonRoot.cube_route_agrees",
+          "source": "lean/IntegerNewtonRoot.lean",
+          "sourceSha256": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+          "exactDeclaration": "theorem cube_route_agrees (value : Nat) : (compute value 3).value = IntegerRoots.cubeRoot value",
+          "declarationSha256": "1b8e5e3d028d4c21b8c78e9629cf902120942cb3e9340d5af58753a967db24e0"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonBroadcast.recover_broadcast_newton",
+          "source": "lean/IntegerNewtonBroadcast.lean",
+          "sourceSha256": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
+          "exactDeclaration": "theorem recover_broadcast_newton (n0 n1 n2 message : Nat)\n    (large0 : 1 < n0) (large1 : 1 < n1) (large2 : 1 < n2)\n    (cop01 : Nat.Coprime n0 n1) (cop02 : Nat.Coprime n0 n2) (cop12 : Nat.Coprime n1 n2)\n    (bound0 : message < n0) (bound1 : message < n1) (bound2 : message < n2) :\n    (IntegerNewtonRoot.compute\n      (crt n0 n1 n2 (powMod message 3 n0) (powMod message 3 n1) (powMod message 3 n2)) 3).value = message",
+          "declarationSha256": "cc3a95d7c5bee3ff910394ea9ac8859c6676719f6395b2d89f547a229afc259b"
         }
       ],
       "paperCoverageAccepted": false,
@@ -851,6 +872,55 @@
           "sourceSha256": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
           "exactDeclaration": "theorem concrete_strict_rejected : candidate^3 % modulus \u2260 strictBlock",
           "declarationSha256": "1d121107b11cb7449218360cc3fbf9471c135c68e98da6d0d5c98209b9048b79"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonRoot.ceiling_bounds",
+          "source": "lean/IntegerNewtonRoot.lean",
+          "sourceSha256": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+          "exactDeclaration": "theorem ceiling_bounds (value degree : Nat) (positive : 0 < degree) :\n    value \u2264 (ceiling value degree) ^ degree \u2227\n      (ceiling value degree = 0 \u2228 (ceiling value degree - 1) ^ degree < value)",
+          "declarationSha256": "66f51f1cc635329b71e05760d6ad0d39878502385300cd6442acf8c531083e35"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonRoot.ceiling_le_iff",
+          "source": "lean/IntegerNewtonRoot.lean",
+          "sourceSha256": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+          "exactDeclaration": "theorem ceiling_le_iff (value degree bound : Nat) (positive : 0 < degree) :\n    ceiling value degree \u2264 bound \u2194 value \u2264 bound ^ degree",
+          "declarationSha256": "b8348fa2fb3f240930daaa40341c3d7e80a960d40fe11ccd30b8a79c2f2edcdf"
+        },
+        {
+          "name": "Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds",
+          "source": "lean/IntegerNewtonRoot.lean",
+          "sourceSha256": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+          "exactDeclaration": "theorem ceiling_eq_of_bounds (value degree bound : Nat) (positive : 0 < degree)\n    (lower : (bound - 1) ^ degree < value) (upper : value \u2264 bound ^ degree) :\n    ceiling value degree = bound",
+          "declarationSha256": "53153d839102a61f3020eecfc8dfe1ab4e43d93cdacd06ca56c534630c7b4252"
+        },
+        {
+          "name": "Cryptopals.SignatureCubeConstruction.computed_candidate",
+          "source": "lean/SignatureCubeConstruction.lean",
+          "sourceSha256": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+          "exactDeclaration": "theorem computed_candidate : ceiling (header * scale) 3 = candidate",
+          "declarationSha256": "de70d178f4e27f64a7e6a2295f9c690e84b91877af5a8284c6762892fcec773c"
+        },
+        {
+          "name": "Cryptopals.SignatureCubeConstruction.computed_candidate_in_range",
+          "source": "lean/SignatureCubeConstruction.lean",
+          "sourceSha256": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+          "exactDeclaration": "theorem computed_candidate_in_range : ceiling (header * scale) 3 < modulus",
+          "declarationSha256": "0d9fb1afbdcfd1be058a23c469794c89901663b852876c45c91071f57463def7"
+        },
+        {
+          "name": "Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted",
+          "source": "lean/SignatureCubeConstruction.lean",
+          "sourceSha256": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+          "exactDeclaration": "theorem constructed_prefix_accepted : PrefixWindow header scale ((ceiling (header * scale) 3) ^ 3 % modulus)",
+          "declarationSha256": "4d1a4a11fd1f7eaa3931826c31227847a0bc91ada068fc1823dd656aeee3821f"
+        },
+        {
+          "name": "Cryptopals.SignatureCubeConstruction.constructed_strict_rejected",
+          "source": "lean/SignatureCubeConstruction.lean",
+          "sourceSha256": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
+          "exactDeclaration": "theorem constructed_strict_rejected : (ceiling (header * scale) 3) ^ 3 % modulus \u2260 strictBlock",
+          "declarationSha256": "b20965f0f2a781f9c3c76d5246749d72f080e212a4c0c538e1e5268f148cd85e"
         }
       ],
       "paperCoverageAccepted": false,
@@ -1211,6 +1281,9 @@
     "Cryptopals.RSABroadcast.message_cube_bounded",
     "Cryptopals.RSABroadcast.recover_broadcast",
     "Cryptopals.RSABroadcast.official_reduction_erratum",
+    "Cryptopals.IntegerNewtonRoot.compute_bounds",
+    "Cryptopals.IntegerNewtonRoot.cube_route_agrees",
+    "Cryptopals.IntegerNewtonBroadcast.recover_broadcast_newton",
     "Cryptopals.SignatureForgery.strict_rejects_garbage",
     "Cryptopals.SignatureForgery.ceiling_cube_above",
     "Cryptopals.SignatureForgery.cube_forgery_window",
@@ -1220,6 +1293,13 @@
     "Cryptopals.SignatureForgery.candidate_geometry",
     "Cryptopals.SignatureForgery.concrete_prefix_accepted",
     "Cryptopals.SignatureForgery.concrete_strict_rejected",
+    "Cryptopals.IntegerNewtonRoot.ceiling_bounds",
+    "Cryptopals.IntegerNewtonRoot.ceiling_le_iff",
+    "Cryptopals.IntegerNewtonRoot.ceiling_eq_of_bounds",
+    "Cryptopals.SignatureCubeConstruction.computed_candidate",
+    "Cryptopals.SignatureCubeConstruction.computed_candidate_in_range",
+    "Cryptopals.SignatureCubeConstruction.constructed_prefix_accepted",
+    "Cryptopals.SignatureCubeConstruction.constructed_strict_rejected",
     "Cryptopals.DSAParameterTampering.zero_generator_verifier",
     "Cryptopals.DSAParameterTampering.magic_signature_equation",
     "Cryptopals.DSAParameterTampering.magic_verification_exponent",
@@ -1280,8 +1360,11 @@
     "lean/Solution5_38.lean": "10d3b3a844409f795aba2141ed79ada76dd9f503a3030128cbd1861afd076262",
     "lean/RSAProductPrime.lean": "622d23b6ca97045078d5180a431fe2e53c48bbf87d9cf0422a71a2ef6d38dc17",
     "lean/Solution5_40.lean": "997700a8d513cec8a6a6a0447a833a2e080a7932b6c85f2a93b8cba42c81830a",
+    "lean/IntegerNewtonRoot.lean": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+    "lean/IntegerNewtonBroadcast.lean": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
     "lean/Solution6_42.lean": "cdcc27b502487a284ff05132d443fa0e6d70f4e8dc61b0e7a5ca42db21959861",
     "lean/SignatureForgeryConcrete.lean": "a3b0f056cc221732d7cb89e3a4cb0da90aaf43096b8bdba9d1e674b4cc0f9f47",
+    "lean/SignatureCubeConstruction.lean": "6e4047e29b176ee61c3fbed6521cdecea7fce7982e1c383fd59b50e3ecd86a00",
     "lean/Solution6_45.lean": "0f4f010cbc9dd5bfa02aeafef9b298d7aacf56fc6bf2f12f397a9b1160f25a24",
     "lean/DSAConcrete45.lean": "fad9a8898e88e3ad74bf889f9cd348bdb4b3d49459d59de5330fa46edcbe9471",
     "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",

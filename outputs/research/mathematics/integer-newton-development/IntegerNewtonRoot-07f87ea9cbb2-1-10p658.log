@@ -1,0 +1,45 @@
+D:\Source\Repos\cryptopals\lean\IntegerNewtonRoot.lean:73:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ -1
+  a ≥ 0
+  a - b ≥ 1
+  a - d ≤ -2
+where
+ a := ↑estimate
+ b := ↑(step value degree estimate)
+ c := ↑(iterate value degree (step value degree estimate)).rounds
+ d := ↑{ value := (iterate value degree (step value degree estimate)).value,
+      rounds := (iterate value degree (step value degree estimate)).rounds + 1 }.rounds
+D:\Source\Repos\cryptopals\lean\IntegerNewtonRoot.lean:74:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≤ -2
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑(step value degree estimate)
+ b := ↑estimate
+ c := ↑{ value := estimate, rounds := 1 }.rounds
+D:\Source\Repos\cryptopals\lean\IntegerNewtonRoot.lean:136:2: error: Tactic `split` failed: Could not split an `if` or `match` expression in the goal
+
+Hint: Use `set_option trace.split.failure true` to display additional diagnostic information
+
+value degree : ℕ
+positive : 0 < degree
+bounds : (compute value degree).value ^ degree ≤ value ∧ value < ((compute value degree).value + 1) ^ degree
+⊢ value ≤
+      (have root := (compute value degree).value;
+        if root ^ degree < value then root + 1 else root) ^
+        degree ∧
+    ((have root := (compute value degree).value;
+        if root ^ degree < value then root + 1 else root) =
+        0 ∨
+      ((have root := (compute value degree).value;
+            if root ^ degree < value then root + 1 else root) -
+            1) ^
+          degree <
+        value)
