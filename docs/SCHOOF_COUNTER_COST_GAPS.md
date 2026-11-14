@@ -37,6 +37,14 @@ whole 1-66 acceptance remain open. Mathematical entry/selector and listed
 generator domains do not certify a physical allocator/runtime. Older
 dated notices below are historical.
 
+R10.1 E1 now has a [44-name checked size-profile component](CURVE_ARITHMETIC_PROFILE_WORK.md).
+The [detailed remaining tasks](PURE_MATH_ROUNDS.md#r101-e-f-ordered-remaining-proof-tasks)
+are E2 complete classical price, E3 complete SEA price, E4 semantic
+coverage, then F full model acceptance. The classical envelope is still
+an excluded draft after a recursion-limit failure; it is not a closed
+asymptotic result. The schedule still has 14 acceptance rounds, with
+explicit paper-ID partitions and a required 66-challenge crosswalk.
+
 ## Historical auxiliary-price substitution exit - 2026-11-14
 
 **R0-R8 and R9.1 are source-closed. Next: R9.2a.** The

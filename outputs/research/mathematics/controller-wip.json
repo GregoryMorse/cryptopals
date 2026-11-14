@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-14T12:28:33.658529+00:00",
+  "recordedAtUtc": "2026-11-14T14:10:39.887032+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.1",
   "nextExecutionRound": "R10.1",
@@ -70,7 +70,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "10750992f17fb9dc5d41184012ce621d0ce8b4689ed9630cfd736f80e8985efa",
+  "planSha256": "9263832c8f4f01613e402175de3bf70f9c9c131d001f382babee3f2cc58564c8",
   "completedRounds": [
     "R0",
     "R1",
@@ -97,10 +97,10 @@
     "R7.5"
   ],
   "liveOwnedProcess": null,
-  "currentReceipt": "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
+  "currentReceipt": "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
   "sourceCheckpointCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
   "currentPlan": "docs/PURE_MATH_ROUNDS.md",
-  "currentProofMap": "docs/CURVE_ARITHMETIC_CONTROLS_WORK.md",
+  "currentProofMap": "docs/CURVE_ARITHMETIC_PROFILE_WORK.md",
   "checkedModules": [
     "CurveArithmeticClassicalControls",
     "CurveArithmeticEntryControls",
@@ -1456,12 +1456,12 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-14: R10.1 A and the B/C control + six special-producer component source-closed on their explicit premises. New component 161 names/eight modules; two component inventories sum to 249 names/16 modules, not a combined source build. Next E original-input size profile/complete primitive coverage, then F full-model acceptance. 14 acceptance rounds and 12.25-26 provisional focused hours plus build waits retained until the R10.1 reforecast.",
+  "planRevision": "2026-11-14: E1 original-input/width checkpoint passes 44 exact names in four modules plus definition-only engine. E2 classical draft failed recursion limit and stays excluded. All 14 remaining acceptance rounds have exact contracts; E2-E4/F have ordered tasks and sub-budgets; paper partition is exact and the 66-challenge crosswalk is mandatory. 12.25-26 provisional focused hours plus build waits; reforecast at R10.1/R10.3/R10.5.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
-  "thisGoalTurnNewEndpoints": 161,
-  "thisGoalTurnNewModules": 8,
+  "thisGoalTurnNewEndpoints": 44,
+  "thisGoalTurnNewModules": 4,
   "freshRoundAxiomEndpoints": 711,
   "r9CountingAuditReceipts": [
     "docs/benchmarks/curve-auxiliary-substitution-source-checkpoint.json",
@@ -1521,7 +1521,7 @@
   ],
   "currentR10Drafts": [],
   "currentR10CheckedPendingCheckpoint": [],
-  "currentR10ImplementationBatch": "E: original-input size profile and complete primitive coverage. B/C sources and all six special candidate dispositions pass the 161-name component gate.",
+  "currentR10ImplementationBatch": "E2: complete classical price bound; E1 size-profile checkpoint passed. Then E3 complete SEA price, E4 semantic mapping, F whole-model acceptance.",
   "pendingR101PrimitiveAudit": null,
   "completeR101": false,
   "currentR10PrimitiveComponent": {
@@ -1556,8 +1556,32 @@
   },
   "currentR10ComponentReceipts": [
     "docs/benchmarks/curve-arithmetic-primitives-source-checkpoint.json",
-    "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json"
+    "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json",
+    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json"
   ],
-  "freshComponentAxiomEndpoints": 161,
-  "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25"
+  "freshComponentAxiomEndpoints": 44,
+  "arithmeticControlsSourceCommit": "3e15a3f92b3b8885e578f2d269066257baf28c25",
+  "currentR10ProfileDrafts": [
+    "CurveArithmeticClassicalEnvelope"
+  ],
+  "currentR10InitialMemoryPolicy": "Unchanged full-curve import baseline exhausted 2048 MiB; new import closure is a superset. RAM preference is soft. This is baseline reuse, not an exact-target 2048 MiB attempt.",
+  "currentR10ProfileSourceCheckedPendingCheckpoint": [],
+  "currentR10DefinitionOnlyCheckedPendingCheckpoint": [],
+  "currentR10EnvelopeFailure": "Maximum recursion depth reached, including with maxRecDepth 20000. No complete classical or signed public price bound is accepted.",
+  "currentR10ProfileComponent": {
+    "receipt": "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json",
+    "endpoints": 44,
+    "modules": 4,
+    "definitionOnlyModules": 1,
+    "completeOriginalSizeProfile": true,
+    "completePrimitiveCoverage": false,
+    "completeR101": false
+  },
+  "currentR10OrderedTasks": [
+    "E2",
+    "E3",
+    "E4",
+    "F"
+  ],
+  "currentR10DraftEvidence": "outputs/research/mathematics/arithmetic-classical-envelope-development-checkpoint.json"
 }

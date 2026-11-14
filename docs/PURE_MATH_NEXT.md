@@ -36,27 +36,35 @@ failures retained. The [exact producer map](../outputs/research/mathematics/arit
 explains why the two report/step getters are below an unused execution
 field in the static-price inventory. No arbitrary callback fee is assumed.
 
-No compiler is live. **Next: E**, original-input size profile and complete
-primitive coverage, then F full model acceptance. R10.1 remains open.
+The [original size-profile component](CURVE_ARITHMETIC_PROFILE_WORK.md)
+now passes **44 further exact names in four modules**, plus the
+definition-only expression engine. The fresh standard-axiom query passes
+at 3072 MiB in 95.284 seconds. Source checks have zero diagnostics; the
+larger query cap reuses a pinned unchanged import baseline, not an
+exact-target 2048 MiB attempt. E1's partial checkpoint is closed.
+
+No compiler is live. **Next: R10.1 E2**, complete classical-price bound;
+then E3 complete SEA-price bound, E4 semantic coverage and F full model
+acceptance. R10.1 remains open. The classical envelope is an excluded
+draft: its latest compile failed on the recursion limit, including at
+`maxRecDepth 20000`. Diagnose the specific constructor operation before
+raising limits again; use direct intermediate bounds if cheaper.
 The initial 143-name lexical frontier is fully disposed on its explicit
 premises; it is not proof of coverage of every primitive in all four prices.
 The two checked components have 249 names in 16 distinct modules; this is
 an inventory sum, not a new combined source build or full R10.1 exit.
 
-1. Start at CurveOriginalFinitePrices, CurveOriginalSignedInputs and
-   CurveCanonicalSeaPrices. Enumerate the integer/polynomial/retained-work
-   schedules occurring in both complete finite formulas. Reuse the closed
-   producer graph rather than rederiving curve geometry or input bounds.
-2. Fix n=field bits, raw signed height H, verification terms, effective
-   matching limit, raw matching-input width, admission rounds and sampler
-   cap. Prove all primitive conversions in one declared cost model.
-3. Supply explicit constants/thresholds or formal eventual witnesses.
-   Keep multivariate settings before canonical/default matching n^2 and
-   bounded-verification specializations. Arbitrary public limits cannot
-   disappear in a field-bit-only complexity claim.
-4. Preserve the actual schoolbook/manual schedules and separate faster
-   literature models. Save CURVE_ARITHMETIC_MODEL_WORK.md and its receipt,
-   pass the entire R10.1 gate, commit and continue R10.2 classical complexity.
+1. E2: uniform classical and signed-entry bounds with closed C,D chosen
+   before all input quantifiers; preserve every selector policy and actual
+   price. Keep field-bit and signed-height assumptions separate.
+2. E3: uniform general/canonical SEA bounds, both raw matching cases,
+   signed raw widths, verification settings, rejected work and fallback.
+   Join the two cases by proved weakening; retain prime-field premises.
+3. E4: map every primitive and producer in all four public prices to the
+   checked model. Traces/definition counts alone cannot establish coverage.
+4. F: full exact-name standard-axiom audit, domain/configuration/constant
+   review, complete model receipt, commit and R10.2. Reuse the detailed
+   E2-E4/F sub-budgets (1-2, 1.25-2.5, 0.25-0.5, 0.5-1 focused hours).
 
 | Milestone | Rounds | Remaining acceptance |
 | --- | ---: | --- |
@@ -81,13 +89,16 @@ and explicit forecast/count changes. C2 is inactive.
 python -X utf8 outputs/research/mathematics/checkpoint_counter_parameters.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_primitives.py verify
 python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_controls.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_arithmetic_profile.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```
 
 Pure mathematics only. No protected imports/execution, global challenge
-runner, exhaustive RC4 or remote export. One owned compiler, initially
-2048 MiB; retain exact-source failures before larger retries. Recover any
+runner, exhaustive RC4 or remote export. One owned compiler, normally
+initially 2048 MiB; retain exact-source failures before larger retries.
+A pinned unchanged failed import baseline can justify a larger initial
+cap under the detailed plan's explicit baseline-reuse policy. Recover any
 subsequently recorded live handle instead of restarting a quiet process.
 A6e.2, combined publication and the full goal remain open. Mathematical
 arithmetic/entry/generator bounds do not certify physical allocator/runtime

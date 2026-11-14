@@ -27,6 +27,7 @@ def check() -> dict:
 
     input_anchors = set()
     cards = []
+    paper_partition = {}
     for index, round_id in enumerate(ids):
         matches = list(re.finditer(r'^### ' + re.escape(round_id) + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S))
         assert len(matches) == 1, (round_id, 'Missing or duplicate work card')
@@ -40,8 +41,15 @@ def check() -> dict:
             path = (ROOT / file).resolve()
             assert path.is_relative_to(ROOT.resolve()) and path.is_file(), (round_id, file)
             input_anchors.add(file)
+        coverage = re.findall(r'^\*\*Coverage IDs:\*\* (.+)', card, re.M)
+        if round_id in ('R10.4a', 'R10.4b', 'R10.4c', 'R10.4d'):
+            assert len(coverage) == 1, (round_id, 'Missing exact paper partition')
+            paper_partition[round_id] = coverage[0].split()
+        else:
+            assert not coverage, (round_id, 'Unexpected paper partition')
         cards.append(dict(round=round_id, inputAnchors=anchors,
-                          exitCheck=re.search(r'^\*\*Exit check:\*\* (.+)', card, re.M).group(1)))
+                          exitCheck=re.search(r'^\*\*Exit check:\*\* (.+)', card, re.M).group(1),
+                          paperIds=paper_partition.get(round_id, [])))
         for step in range(1, 5):
             assert re.search(r'^' + str(step) + r'\. ', card, re.M), (round_id, step)
         if index + 1 < remaining:
@@ -49,10 +57,30 @@ def check() -> dict:
 
     paper_ids = re.findall(r'^### (P\d+a?) ', papers, re.M)
     batches = plan.split('#### R10.1 implementation batches and exact stopping points', 1)[1].split('### R10.2', 1)[0]
-    assert re.findall(r'^\| ([A-F]) \|', batches, re.M) == list('ABCDEF'), 'R10.1 ordered batches'
+    batch_table = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[0]
+    assert re.findall(r'^\| ([A-F]) \|', batch_table, re.M) == list('ABCDEF'), 'R10.1 ordered batches'
     required = {'P' + str(index) for index in range(1, 42)} | {'P30a', 'P40a'}
     assert len(paper_ids) == len(set(paper_ids)) == 43 and set(paper_ids) == required, 'Paper inventory'
     assert '**15 + 9 + 13 + 6 = 43**' in plan, 'Paper partition'
+    partition_ids = [item for group in paper_partition.values() for item in group]
+    assert len(partition_ids) == len(set(partition_ids)) == 43
+    assert set(partition_ids) == required, 'Paper partition coverage'
+    assert list(map(len, paper_partition.values())) == [15, 9, 13, 6]
+    expected_partition = {
+        'R10.4a': {'P' + str(i) for i in range(1, 16)},
+        'R10.4b': {'P' + str(i) for i in range(16, 25)},
+        'R10.4c': {'P' + str(i) for i in range(25, 37)} | {'P30a'},
+        'R10.4d': {'P' + str(i) for i in range(37, 42)} | {'P40a'},
+    }
+    assert {key: set(value) for key, value in paper_partition.items()} == expected_partition
+    tasks = batches.split('#### R10.1 E-F: ordered remaining proof tasks', 1)[1]
+    task_ids = re.findall(r'^\| (E[1-4]|F) \|', tasks, re.M)
+    assert task_ids == ['E1', 'E2', 'E3', 'E4', 'F'], 'Current bottleneck work order'
+    task_allowances = re.findall(r'^\| (?:E[2-4]|F) \|.*?\| ([0-9.]+)–([0-9.]+) \|$', tasks, re.M)
+    assert len(task_allowances) == 4
+    task_totals = [sum(Decimal(row[column]) for row in task_allowances) for column in range(2)]
+    assert task_totals == [Decimal(value) for value in allowances[ids.index('R10.1')]]
+    assert '**exactly 66 unique rows, numbered 1-66**' in plan, 'Challenge crosswalk'
     for name in ['PURE_MATH_ROUNDS', 'PURE_MATH_NEXT', 'SCHOOF_ODD_SELECTOR_WORK',
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
@@ -78,6 +106,9 @@ def check() -> dict:
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
                 inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),
                 currentArithmeticImplementationBatches=6,
+                currentArithmeticOrderedTasks=task_ids,
+                exactPaperPartition=paper_partition,
+                requiredChallengeCrosswalk=list(range(1, 67)),
                 roundContracts=cards,
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')

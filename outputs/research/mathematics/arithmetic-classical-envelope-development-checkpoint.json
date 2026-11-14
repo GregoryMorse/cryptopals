@@ -1,0 +1,28 @@
+{
+  "accepted": false,
+  "sourceStable": true,
+  "module": "CurveArithmeticClassicalEnvelope",
+  "record": {
+    "module": "CurveArithmeticClassicalEnvelope",
+    "exitCode": 1,
+    "sourceStableDuringCompilation": true,
+    "memoryCapMiB": 3072,
+    "seconds": 34.735,
+    "sourceSha256": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
+    "diagnosticLines": 9
+  },
+  "sourceAndEvidenceSha256": {
+    "lean/CurveArithmeticClassicalEnvelope.lean": "0359d012316e71215cbf51e4e513bdf1f881b740984908f2fff5f5412a6ed87a",
+    "lean/CurveArithmeticExpressionEngine.lean": "e027f9f4eb6549db572b40cc618907b919d069e0c7607d2c0a330d304b8fec81",
+    "docs/benchmarks/curve-arithmetic-profile-source-checkpoint.json": "9d6a9e12ec790eee2662b7bbc603c7cfcbbf23dbd18fe3235ca5855181f858c4",
+    "docs/benchmarks/curve-arithmetic-controls-source-checkpoint.json": "01bd769f392096c3ca132178518c1465daab5b80e94be60859af416bdf31778e",
+    "docs/benchmarks/curve-counter-parameters-source-checkpoint.json": "9e4eb3557273172542388532d9a8e8efecefa28e48c3bce706c713b728ea9cd1",
+    "outputs/research/mathematics/arithmetic-profile-CurveArithmeticClassicalEnvelope-0359d012316e-e027f9f4eb65-development.json": "0a29c4931bc0c0d93ae5a4f5ae208fe4adc592323dc43a4b287a2e98fcd3811a",
+    "outputs/research/mathematics/arithmetic-profile-CurveArithmeticClassicalEnvelope-0359d012316e-e027f9f4eb65-development.log": "2eb0c6713c6c3e7590af8854d2527c132e598588eb5d6adbdeca1a865af9a833"
+  },
+  "reason": "Maximum recursion depth reached, including with maxRecDepth 20000. No complete classical or signed public price bound is accepted.",
+  "next": "Instrument the specific failing operation; use direct intermediate bounds if cheaper. Do not increase limits blindly.",
+  "registeredOrQueried": false,
+  "completeR101": false,
+  "completeGoal": false
+}

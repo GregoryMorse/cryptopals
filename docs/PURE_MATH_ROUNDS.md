@@ -14,7 +14,8 @@ The complete 1-66 goal remains active, including separate delegated work.
 **A6e.1 on the stated mathematical domains**, with a fresh full literal-name
 standard-axiom query of **711 endpoints in 70 modules** and 2,630 unchanged
 prerequisites. Both original entries have fully substituted finite prices
-and general signed/canonical cardinality results. No compiler is live.
+and general signed/canonical cardinality results. Check the current
+dispatch/state for a live compiler before starting work.
 
 The full R9 query joins five disjoint source packages (90+136+407+41+37).
 Their exact-hash source checks are reused; this is not R11's fresh combined
@@ -44,6 +45,14 @@ Other allowances are unchanged. This is an estimate of remaining work,
 not measured historical work or a completion-date promise. Review after
 the R10.1 coverage gate, R10.3 and R10.5.
 Theorem counts and unequal round counts are not percentages complete.
+
+The current arithmetic checkpoint is deliberately narrower than the round:
+A-D are checked components; E's original size profile and width laws pass
+a fresh 44-name standard-axiom query in their [partial checkpoint](CURVE_ARITHMETIC_PROFILE_WORK.md).
+The complete classical-price application is
+still a draft after a recursion-limit failure, and the complete SEA-price
+application is not accepted. The next task is that exact classical bound,
+not another repository-wide audit. See the E1-E4 work sequence below.
 
 ## Exact remaining execution rounds
 
@@ -119,6 +128,16 @@ These are **14 acceptance rounds, not 14 short agent turns**. Each must
 complete its ordered work card below and the common evidence gate. Several
 rounds may finish in one sustained work session; a difficult round retains
 its ID and unfinished exit across sessions. A helper lemma alone is progress.
+
+**Execution priority:** spend the next sustained session on E2's complete
+classical bound, then E3's complete SEA bound; finish the gate rather than
+stopping after each helper or compiler invocation. Once those pass, proceed
+in the register's order without asking for routine confirmation. Keep one
+active mathematical frontier and commit each coherent verified package.
+During compiler waits, prepare the next local proof contract or receipt;
+never change a compiling source or any of its imported dependencies.
+Record proof/edit time separately from compiler waits when measured; leave
+unmeasured time unknown. No completed-turn count is a progress metric.
 
 The current allowances cover hands-on proof/edit/audit work. They exclude
 unattended compiler/build waits, inactive C2 and newly
@@ -317,6 +336,41 @@ evidence. Next E must derive the original-input size profile and complete
 semantic primitive mapping; F must then accept the whole model. A disposal
 of the initial lexical frontier alone cannot close either gate.
 
+#### R10.1 E-F: ordered remaining proof tasks
+
+These are work packages within R10.1, **not extra acceptance rounds**.
+Complete E2 through F consecutively; a short compiler run is not a package.
+E1's receipt is a partial checkpoint and cannot stand in for E2-E4.
+
+| Task | Exact input and required result | Exit and next task | Remaining focused hours |
+| --- | --- | --- | ---: |
+| E1 | `CurveArithmeticSizeProfile`, `CurveArithmeticOriginalSizeProfile`, expression/bit rules and the definition-only engine. Retain all seven original size coordinates and the actual source-height/effective-limit identities. | Passed source checks plus the literal 44-name standard-axiom query; retained `CURVE_ARITHMETIC_PROFILE_WORK.md` and its partial receipt. The unfinished classical envelope is excluded. Then E2. | Checked; excluded from remaining allowance |
+| E2 | `CurveOriginalFinitePrices.classicalPrice` and `CurveOriginalSignedInputs.price`. Prove one uniform bound `C*(S+1)^D` for all host/elementary/odd policies, with `p.size,H,rounds,cap <= S`. Obtain the signed-entry bound by substitution. | Closed, input-independent natural C,D; kernel/source check, both exact public wrapper names and a recorded producer/conversion map. No assumption about an observed report fee. Then E3. | 1–2 |
+| E3 | `CurveOriginalFinitePrices.seaPrice` and `CurveCanonicalSeaPrices.price`. Cover both raw-limit cases (`none`, `some z`), raw signed widths, verification terms, both policies, rejected work and exact fallback. | Uniform constants for both cases, joined by proved weakening; original signed and canonical wrappers. Keep prime-field assumptions explicit and public limits in the multivariate radius. Then E4. | 1.25–2.5 |
+| E4 | The four public root definitions, E2-E3 proof terms/traces, A-D conversions and the retained candidate inventory. | Every consumed primitive has an exact checked conversion and original-input producer; every alias/structural node has a disposition. Reconcile all 143 initial candidates without treating lexical reachability as proof. Then F. | 0.25–0.5 |
+| F | Union of all R10.1 checked components, source/configuration/dependency pins, native representability and branch-domain review. | Fresh complete exact-name standard-axiom query and full model receipt; close R10.1, commit, reforecast and start R10.2. Source checks reused by hash must be labelled as reused. | 0.5–1 |
+| **Remaining R10.1** | **E2-E4 and F** | **All four public prices covered before acceptance** | **3–6** |
+
+**Current E2 failure and first actions.** The source
+`CurveArithmeticClassicalEnvelope.lean` is an excluded draft. Its latest
+3072 MiB compile reached Lean's recursion limit with `maxRecDepth 20000`;
+it did not prove either public bound. Retain the exact failed source/import
+hashes and log. Instrument the failing constructor operation with a small
+head/rule/depth breadcrumb, identify the specific failure, and repair it.
+Do not keep raising global limits without that diagnosis. If direct
+composition of admission, selection, residue and CRT bounds is cheaper,
+use those named intermediate bounds instead of extending a general engine.
+The implementation method can change; the E2 contract cannot.
+
+For E2-E3, create coefficient/degree witnesses **before** quantifying over
+inputs, and require closed numeral assignments. A coefficient equal to a
+particular observed run cost is not a uniform complexity theorem. Preserve
+large field values through width laws, bound `min` from its genuinely small
+side, and distinguish raw integer powering from modular exponent-bit work.
+Do not silently drop the signed `some z < 0` validation branch or replace
+an arbitrary public limit by its default. A successful proof-construction
+trace alone is not acceptance; audit the exported kernel theorems.
+
 ### R10.2 — classical Schoof complexity
 
 **Dependency:** R9 classical completion/budget and R10.1 conversions.
@@ -344,6 +398,15 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    distinguish general signed input from canonical-coefficient specialization.
 4. Compare with the precise Schoof paper claim supported by this arithmetic.
    A finite termination formula alone does not close this asymptotic exit.
+
+The exported pair must bind the **same actual entry**: its report has the
+correct cardinality on the stated valid domain, and its complete paid work
+is bounded by the derived majorant. Give the general signed-height theorem
+first. Specialize to a field-bit-only bound only after proving the
+coefficient/configuration restrictions. Export the resulting `IsBigO`
+witness and its concrete C,D (or explicit eventual threshold), not merely
+an existential fee assumption on a primitive. If the supported exponent is
+looser than the paper's, state that difference and its arithmetic cause.
 
 ### R10.3 — controller and faster SEA claims
 
@@ -374,6 +437,15 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 4. Explain implementation-versus-literature exponents in the complexity map.
    Empirical speed or a successful fast return is not a worst-case theorem.
 
+The deterministic theorem must cover all failed fast paths before exact
+completion. Its multivariate bound retains verification, matching and
+admission/sampler settings; the canonical/default specialization supplies
+their explicit growth restrictions. The separate faster-claim table needs
+one row per claimed bound: source/version/result, arithmetic model,
+additional premise, exact endpoint or unproved-hypothesis status, and
+whether that premise holds for each implemented policy. Listing a
+literature exponent without this chain does not close R10.3.
+
 ### R10.4a — papers P1–P15
 
 **Dependency:** R10.1–R10.3 and closed arithmetic/probability receipts.
@@ -392,6 +464,8 @@ created only when the full work card passes; use exact theorem names and source 
 for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Next:** R10.4b.
+
+**Coverage IDs:** P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 P13 P14 P15
 
 1. Inspect the exact required subsets in [RESEARCH_PAPERS.md](RESEARCH_PAPERS.md),
    then the pinned primary papers/results where verification is needed.
@@ -422,6 +496,8 @@ created only when the full work card passes; use exact theorem names and source 
 for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Next:** R10.4c.
+
+**Coverage IDs:** P16 P17 P18 P19 P20 P21 P22 P23 P24
 
 1. Map all nine IDs, including multicollision/expandable/herding mathematics
    and the exact MD4 conditions/modification paths required by Wang/Naito.
@@ -454,6 +530,8 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Next:** R10.4d.
 
+**Coverage IDs:** P25 P26 P27 P28 P29 P30 P30a P31 P32 P33 P34 P35 P36
+
 1. Map all thirteen IDs against closed M01–M16/A1–A5 and the complete
    Schoof/SEA receipts: finite search, both order algorithms, eta modularity,
    ladders/twists/signs, lattices and required readout theory.
@@ -483,6 +561,8 @@ created only when the full work card passes; use exact theorem names and source 
 for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Next:** R10.4e.
+
+**Coverage IDs:** P37 P38 P39 P40 P40a P41
 
 1. Map the six IDs covering the required GCM/finite-field, polynomial
    factorization/irreducibility and fault-arithmetic subsets.
@@ -530,6 +610,20 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    needs an exact statement, dependency, affected gate and bounded repair
    round/count revision before this row can pass; do not hide new research
    inside an indefinitely open audit task.
+
+The challenge crosswalk has **exactly 66 unique rows, numbered 1-66**.
+Each row identifies its manual route, mathematical claim/domain, exact
+checked theorem/receipt, any reference-library route, paper subset IDs
+(possibly empty), and unconditional/conditional/delegated status. Every
+randomized claim links a probability row containing the whole bad event
+and a numerical allocation within the challenge's total `2^-128` budget.
+Count true-candidate rejection, calibration rejection, exhaustion and
+fallback failure wherever applicable. A named empirical law stays a
+theorem premise; finite samples do not prove a population fact. Pure
+algebra may close under that premise while the mixed parent remains
+delegated. Deterministic rows state the domain on which the bad event is
+empty. This prevents the paper inventory from hiding challenges without
+external papers or gaps in challenge-level composition.
 
 ### R10.5 — complete complexity/paper exit
 
@@ -725,9 +819,14 @@ for proof rounds, checked manifests for reconciliation-only rounds.
   [checked plan snapshot](benchmarks/pure-math-round-plan-checkpoint.json)
   after a schedule change and verify its pins with
   `python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify`.
-- Use Lean **4.35.0-rc3**, one owned compiler at a time, initially 2048 MiB.
-  Memory is a soft preference. Retain exact-hash failure evidence and the
-  reason before a larger-cap retry; report the cap actually used.
+- Use Lean **4.35.0-rc3**, one owned compiler at a time, normally initially
+  2048 MiB. Memory is a soft preference. Retain exact-hash failure evidence
+  and the reason before a larger-cap retry; report the cap actually used.
+  A new target may start at a larger cap when a pinned, unchanged import
+  baseline has already exhausted 2048 MiB and its closure is contained in
+  the new target's closure. Pin the baseline failure, relevant source/import
+  hashes and containment evidence. Label this **baseline reuse**, never an
+  exact-target 2048 MiB attempt. Thin new closures still start at 2048 MiB.
 - Never edit a compiling source. A quiet process remains live: poll the
   same confirmed handle rather than launching duplicate builds. Independent
   documentation/next-packet inspection may proceed while it compiles.
