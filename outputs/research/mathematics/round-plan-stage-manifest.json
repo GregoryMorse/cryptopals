@@ -1,0 +1,37 @@
+{
+  "paths": [
+    "docs/MATHEMATICAL_GAPS.md",
+    "docs/PURE_MATH_NEXT.md",
+    "docs/PURE_MATH_ROUNDS.md",
+    "docs/REMAINING_GAPS.md",
+    "docs/RESEARCH_PAPERS.md",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md",
+    "docs/SEA_CONTROLLER_WORK.md",
+    "docs/benchmarks/pure-math-round-plan-checkpoint.json",
+    "outputs/research/mathematics/controller-wip.json",
+    "outputs/research/mathematics/snapshot_round_plan.py",
+    "scripts/check_pure_math_round_plan.py"
+  ],
+  "protectedPaths": [
+    "CSharp/Set8/Solution8_57.cs",
+    "Python/Set8/Solution8_57.py",
+    "docs/benchmarks/subgroup57-host-routes.json",
+    "scripts/check_subgroup57_routes.py",
+    "tests/test_set8.py",
+    "lean/SubgroupHost57.lean"
+  ],
+  "sha256": {
+    "docs/MATHEMATICAL_GAPS.md": "bff5650b48bdfc9d2738ae95ae74c2c2aef76be7281d5bb20d748407390983ba",
+    "docs/PURE_MATH_NEXT.md": "dd5459f4f7928f8e9c29f02a4bb2c3d956c521bf9ac29eaf96af3e65b4acdc38",
+    "docs/PURE_MATH_ROUNDS.md": "5c552550a8691b2fb420fb96a484123262c6b780582dfa4ab1cd335c02515774",
+    "docs/REMAINING_GAPS.md": "3d52b21288a48cb147887fc446e8cee032422206554aa1672f6087cdd5d40250",
+    "docs/RESEARCH_PAPERS.md": "ea838d1d7a67cb2e5fe13e7d9f98f3177ce170b76c005c8298a152f03d8d7e7d",
+    "docs/SCHOOF_COUNTER_COST_GAPS.md": "175103d21fe90f1d069cfb2520f1fcfd9db15b649ced8735339dca07fd3a9018",
+    "docs/SEA_CONTROLLER_WORK.md": "e64b59a391380656f3afd27075db0d35180c04ca04127f80ad151e9a6c69beff",
+    "docs/benchmarks/pure-math-round-plan-checkpoint.json": "679c7eb110576b656c60a9f57b4ca0fece187ede2fff16eb8327c8e4ecdab2a3",
+    "outputs/research/mathematics/controller-wip.json": "5d0d38e61ae945d940d714f294e2cd412a62cb784d2d490e10960ca669bc76f8",
+    "outputs/research/mathematics/snapshot_round_plan.py": "cd72fe802a6c7769342e4538e5cd8d821a9819558ac071936f5f527deb4a7a52",
+    "scripts/check_pure_math_round_plan.py": "a2ebe2651b26c1a7ed045e9e8b8b3fddda60335cfd502d7f09094e82f25874a2"
+  },
+  "scope": "Detailed 18-round pure mathematics execution plan and checked current dispatch; no additional round or mathematical gate closed."
+}

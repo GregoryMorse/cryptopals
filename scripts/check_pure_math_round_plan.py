@@ -25,12 +25,23 @@ def check() -> dict:
     stated = re.search(r'^\| \*\*Total\*\* \| \*\*([0-9.]+)–([0-9.]+) plus build waits\*\*', plan, re.M)
     assert totals == [Decimal(value) for value in stated.groups()], 'Allowance sum'
 
+    input_anchors = set()
+    cards = []
     for index, round_id in enumerate(ids):
         matches = list(re.finditer(r'^### ' + re.escape(round_id) + r' [^\n]*\n(.*?)(?=^### |^## |\Z)', plan, re.M | re.S))
         assert len(matches) == 1, (round_id, 'Missing or duplicate work card')
         card = matches[0].group(1)
-        for field in ['Dependency', 'Deliverable', 'Validation', 'Evidence', 'Next']:
+        for field in ['Dependency', 'Input anchors', 'Deliverable', 'Validation', 'Exit check', 'Evidence', 'Next']:
             assert len(re.findall(r'^\*\*' + field + r':\*\* .+', card, re.M)) == 1, (round_id, field)
+        anchor_line = re.search(r'^\*\*Input anchors:\*\* (.+)', card, re.M).group(1)
+        anchors = re.findall(r'`([^`]+)`', anchor_line)
+        assert anchors, (round_id, 'No existing input files')
+        for file in anchors:
+            path = (ROOT / file).resolve()
+            assert path.is_relative_to(ROOT.resolve()) and path.is_file(), (round_id, file)
+            input_anchors.add(file)
+        cards.append(dict(round=round_id, inputAnchors=anchors,
+                          exitCheck=re.search(r'^\*\*Exit check:\*\* (.+)', card, re.M).group(1)))
         for step in range(1, 5):
             assert re.search(r'^' + str(step) + r'\. ', card, re.M), (round_id, step)
         if index + 1 < remaining:
@@ -44,6 +55,7 @@ def check() -> dict:
                  'SCHOOF_SELECTORS_WORK', 'CURVE_GENERATED_ENTRY_WORK',
                  'CURVE_ORIGINAL_ENTRIES_WORK', 'CURVE_AUXILIARY_PARAMETERS_WORK',
                  'CURVE_AUXILIARY_SUBSTITUTION_WORK', 'CURVE_GENERATOR_INPUT_BOUNDS_WORK',
+                 'CURVE_AUXILIARY_SHARP_WORK',
                  'PURE_MATH_ROUNDS_HISTORY']:
         path = ROOT / 'docs' / (name + '.md')
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf8')):
@@ -53,6 +65,8 @@ def check() -> dict:
     return dict(passed=True, remainingExecutionRounds=remaining,
                 detailedWorkCards=len(ids), orderedStepsAndNextMatch=True,
                 paperInventoryIds=len(paper_ids), focusedHours=list(map(float, totals)),
+                inputAnchorFiles=len(input_anchors), explicitExitChecks=len(cards),
+                roundContracts=cards,
                 localLinksValid=True,
                 scope='Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.')
 

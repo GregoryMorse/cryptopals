@@ -1,6 +1,7 @@
 # Remaining mathematics: execution rounds
 
-Updated 2026-11-14 after the complete R9.2a generator input/price exit. This is the
+Updated 2026-11-14 after the complete R9.2a exit and the checked sharper-bound
+component of R9.2b. This is the
 authoritative execution plan for the **pure mathematics** workstream.
 [PURE_MATH_NEXT.md](PURE_MATH_NEXT.md) is its short dispatch page;
 [MATHEMATICAL_GAPS.md](MATHEMATICAL_GAPS.md) retains the original gap IDs.
@@ -10,6 +11,12 @@ The complete 1–66 goal remains active and has separate delegated obligations.
 
 **18 execution rounds remain, in three milestones: R9 → R10 → R11.**
 **R0–R8, R9.1 and R9.2a are source-closed**; next is **R9.2b**.
+The current [24-endpoint sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
+is committed as `2f45a797`. It proves the smaller actual-selector envelope
+`B=16384+16*p.size` and a sufficient generator allocation domain
+`p.size<=384`, `verification<=512`. It closes a component, not R9.2b.
+No compiler is left running at this checkpoint. The next proof work is
+the kernel/quotient/torsion/retry substitution table in R9.2b below.
 The [complete R8 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) has
 236 distinct endpoints in 46 modules, a fresh full standard-axiom query,
 2,587 unchanged prerequisites and reconciled current native evidence.
@@ -58,6 +65,10 @@ remain mandatory. New module names are chosen at implementation time;
 the mathematical contracts below, rather than guessed filenames, define
 the deliverables. Each row gets an exact-name receipt or, for a pure
 publication/reconciliation row, a checked manifest with no invented theorems.
+Every detailed card now also identifies existing input files and its exact
+exit check. Follow those files and the ordered steps instead of rediscovering
+the repository or reopening closed component theory. Planned output paths
+are distinguished from existing input anchors.
 
 ### Coverage of the entire remaining mathematical ledger
 
@@ -153,9 +164,14 @@ large literal-fixture certificate is scheduled.
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
 | **Total** | **14.75–32 plus build waits** | R9.2a reforecast; review at R9.2b/R9.5 |
 
-R9.2a is checked. Revisit R9.2b's allowance after its initial sharper-auxiliary/native-allocation analysis, then reforecast the complete parameter milestone at R9.5.
+R9.2a is checked. R9.2b's sharper-auxiliary/native-allocation component is
+also checked without activating C2. Its 2–4-hour allowance now covers the
+remaining contracts in the table below; it is still provisional. The
+estimate is not a reset or a measurement of time already spent. Reforecast
+from the actual remaining formulas at R9.2b and again at R9.5.
 R8.3a has discharged the quantitative inequality. The next risks are
-R9.2b raw kernel/residue heights, its sharper auxiliary allocation bound and complete-price substitution. Paper rounds
+R9.2b raw kernel/residue heights, carrying the checked allocation domain
+through the remaining prices, and complete-price substitution. Paper rounds
 are bounded coverage checks and short compositions of existing mathematics
 unless an exact omission is demonstrated. Record any such omission before
 revising the round count or forecast; do not silently turn an audit into
@@ -174,19 +190,21 @@ invented measurement of historical active development. Source caps are
 
 Retire R9.2a's 2-4 focused-hour allowance. **18 rounds / 14.75-32 focused
 hours plus build waits** remain: four R9, nine R10 and five R11. The other
-allowances remain provisional. R9.2b's first inspection must revisit its
-2-4-hour allowance against the allocation issue below; update the forecast
-if the required sharper inequality exceeds the current card.
+allowances remain provisional. The sharper inequality requested at the
+R9.2a exit is now checked. R9.2b's remaining 2-4-hour allowance must be
+reviewed against the actual kernel/residue/retry composition rather than
+treating that completed inequality as future work.
 
-The checked padded-cutoff theorem proves that the global arithmetic
+The checked padded-cutoff theorem proves that the earlier global arithmetic
 allowance `L*(L+verification+2)` cannot fit a 32-bit allocation, for any
 nonnegative verification. The original generator has a separate meaningful
-native-domain theorem in its original level/verification. R9.2b-4 must
-reconcile the controller's actual selected levels and allocation domain;
-do not use the padded arithmetic allowance as a host-fit proof or exclude
-valid small-field/fallback cases to hide the issue. This is a precise
-scheduled parameter obligation, not a reported native crash. C2 stays
-inactive unless its stated new-inequality trigger is actually needed.
+native-domain theorem in its original level/verification. The new
+`CurveAuxiliarySharpGenerated.generator_native` supplies that domain at
+actual selected levels from `4*B*(B+verification+2)<=2147483647`; the
+sufficient 384/512 range is proved, not sampled. R9.2b-4 must still carry
+this domain through the complete controller and bound its other arrays.
+Do not claim that one generator-domain theorem certifies every allocation,
+or discard valid small-field/fallback cases. C2 remains inactive.
 
 Start R9.2b from `SEAElkiesGeneratedSpecializationWork.budget`,
 `SEAElkiesRegularAttemptWork.budget`, `SEAAtkinParentProgram.budget` and
@@ -272,9 +290,13 @@ Their completed work cards and older R7/R8 cards are retained in the
 
 **Dependency:** R9.2a and closed Elkies/Atkin/classical component contracts.
 
+**Input anchors:** `lean/CurveAuxiliarySharpGenerated.lean`, `lean/CurveGeneratorOriginalBounds.lean`, `lean/SEAElkiesGeneratedSpecializationWork.lean`, `lean/SEAElkiesRegularAttemptWork.lean`, `lean/SEAAtkinParentProgram.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/SchoofDivisionMemoBounds.lean`, `lean/SchoofRetryUniformBudget.lean`.
+
 **Deliverable:** Original-input degree/height and complete attempt/residue budgets for root, ODE/kernel, quotient/Frobenius, signs and recursive retries.
 
 **Validation:** Cover rejected roots/kernels, all retry children and exact fallback. Inspect characteristic guards and retained/rebuilt objects; no successful fast-path premise supplies the bound.
+
+**Exit check:** The actual `SEAObservationStepWork.budget` and `SchoofCounterResidueWork.budget` have proved original-input per-auxiliary envelopes, with every non-global leaf consumed. The table below is complete; no bound is supplied by an observed output.
 
 **Evidence:** Retain `docs/CURVE_RESIDUE_INPUT_BOUNDS_WORK.md` and
 `docs/benchmarks/curve-residue-input-bounds-source-checkpoint.json`. These are planned outputs,
@@ -285,9 +307,9 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 1. Enumerate remaining size premises in the closed Elkies parent,
    Atkin parent, quotient/Frobenius and classical torsion/retry receipts.
-   First resolve the sharper actual-level/allocation inequality: the padded
-   cutoff is proved too loose for 32-bit allocation. Consume R9.2a's
-   meaningful original-generator domain and preserve valid fallback cases.
+   Reuse the now-checked sharper actual-level/allocation component; do not
+   redo the analytic estimate. Carry its exact domain and R9.2a's original
+   generator price forward, preserving valid fallback cases.
 2. Instantiate them with R9.2a's generated relation bounds. Derive root,
    ODE/kernel, quotient, sign-test and rejected-kernel operand widths
    at the actual guards; preserve the accepted characteristic domain.
@@ -298,13 +320,30 @@ for proof rounds, checked manifests for reconciliation-only rounds.
    remaining global cache/CRT/table parameters for R9.3. Do not infer a
    raw height merely from the final reduced coefficient size.
 
+Work through these contracts consecutively within this round. They are
+proof checkpoints, not six additional acceptance rounds or six reasons
+to stop after a helper file.
+
+| Contract, in execution order | Required substitution and consumer | Boundary that must remain covered |
+| --- | --- | --- |
+| Sharper auxiliaries and generator allocation — checked | Reuse `B=16384+16*n`, actual selected `ell<=B`, last unused classical search `<=2*B`, `generatorPrice` and actual native-domain joins. | Mathematical and native domains remain separate; the sufficient 384/512 range does not exclude valid arithmetic fallback cases. |
+| Generated specialization and root extraction | Replace relation coefficient bits, X/Y widths, specialization/derivative/Horner operands and root-prefix degrees with R9.2a producers at `B`. | Empty/no-root/nonunit returns, both relation contexts, repeated actual generation calls and `ell>=p` rejection/fallback. |
+| Regular target, ODE/kernel and Vélu | Bound raw target parameters, series counters, `(ell-1)/2` coefficients, kernel Newton/power/extraction buffers and target-check operands. | Raw signed `a,b`, characteristic/denominator guards, saved pre-reduction values and rejected kernels. |
+| Quotient/Frobenius and both signs | Instantiate closed modular multiplication/division, reduction, exponent, coordinate and sign-test prices using the actual produced degrees and heights. | Zero/nonunit divisors, both sign tests, all rejected fast attempts and exact certification. Global cache lifetime is exported to R9.3. |
+| Classical division polynomials and retries | Use the proved `degree(psi_ell)<=ell^2`, canonical-length/height suppliers, actual modulus degree and retry-tree potential to bound the complete fresh residue price. | Prime-to-characteristic guards, reducer switch, every proper-factor child and abandoned parent work. Derive bounds on the existing shape-based `SchoofFiniteBudgetCap`; do not replace execution by a new maximum over whole runs. |
+| Complete per-auxiliary composition | Substitute the preceding results into actual regular/Elkies/Atkin/exact-certification and classical-residue sums. Export only named global state leaves to R9.3. | All fallback branches and actual call multiplicities paid; no free successful root, kernel, trace, callback or uncharged reconstruction. |
+
 ### R9.3 — retained state, tables and unreduced integers
 
 **Dependency:** R9.1–R9.2b and retained-state potentials from component receipts.
 
+**Input anchors:** `lean/SEAObservationCacheWork.lean`, `lean/SEAAtkinDegreeCacheWork.lean`, `lean/SEACrtCombinationWork.lean`, `lean/SEAMatchingTableWork.lean`, `lean/CurveAuxiliaryCrtPrice.lean`, `lean/CurveAuxiliaryResolvePrices.lean`, `lean/CurveAuxiliaryScalarPrices.lean`.
+
 **Deliverable:** Global cache-extension/storage, table/combination, CRT, signed-lift and scalar-operand envelopes in original `p,a,b` and public limits.
 
 **Validation:** Charge caches across their actual lifetime, fresh local objects and discarded attempts. Retain raw signed height and the matching precheck before constructed-list bounds.
+
+**Exit check:** Every global state leaf exported by R9.2b has a producer theorem in original inputs and a named consumer in the complete controller/classical prices. No retained extension is charged twice or omitted.
 
 **Evidence:** Retain `docs/CURVE_STATE_INPUT_BOUNDS_WORK.md` and
 `docs/benchmarks/curve-state-input-bounds-source-checkpoint.json`. These are planned outputs,
@@ -329,9 +368,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** Complete R9.1–R9.3 substitution graph and actual counter reports.
 
+**Input anchors:** `lean/CurveAuxiliaryOriginalPrices.lean`, `lean/SchoofOriginalGeneratedEntry.lean`, `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/CurveAuxiliarySeaPrice.lean`.
+
 **Deliverable:** Both actual-cardinality/completion theorems paired with explicit finite arithmetic budgets in original `p,a,b` and public settings; general-signed and justified canonical corollaries.
 
 **Validation:** Audit every public premise and price argument: no transcript, observed size, successful match, free callback or unpaid selector. State the arithmetic/representability domain.
+
+**Exit check:** Two actual-entry theorems pair cardinality/completion with fully substituted finite prices. Every argument of each price is an original input or a declared public setting; no computed leaf remains.
 
 **Evidence:** Retain `docs/CURVE_COUNTER_FINITE_BUDGETS_WORK.md` and
 `docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json`. These are planned outputs,
@@ -356,9 +399,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R9.4 and all producer contracts used by its two budgets.
 
+**Input anchors:** `docs/CURVE_AUXILIARY_SUBSTITUTION_WORK.md`, `docs/CURVE_GENERATOR_INPUT_BOUNDS_WORK.md`, `docs/CURVE_AUXILIARY_SHARP_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/MATHEMATICAL_GAPS.md`.
+
 **Deliverable:** `CURVE_COUNTER_PARAMETERS_WORK.md`, its source receipt, closed A6e.1 and a complexity/publication reforecast.
 
 **Validation:** Check the entire producer-to-consumer graph, not isolated size lemmas; pass the common evidence gate and reconcile current ledgers.
+
+**Exit check:** The complete graph and both finite-budget theorem signatures pass a fresh exact-name audit. A6e.1 closes only in the resulting receipt; the next work is R10.1.
 
 **Evidence:** Retain `docs/CURVE_COUNTER_PARAMETERS_WORK.md` and
 `docs/benchmarks/curve-counter-parameters-source-checkpoint.json`. These are planned outputs,
@@ -385,9 +432,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** Complete R9 finite formulas and actual primitive schedules.
 
+**Input anchors:** `lean/SchoofSignedProductWork.lean`, `lean/CurveGeneratorSeriesPrices.lean`, `lean/SchoofFreshOddResidueWork.lean`, `lean/CurveAuxiliaryOriginalPrices.lean`, `docs/RESEARCH_PAPERS.md`.
+
 **Deliverable:** Declared bit-operation model, size variables, comparison/monotonicity lemmas and asymptotic conversions for every primitive family.
 
 **Validation:** Each conversion has a domain and explicit threshold/constants or a formal eventual witness. Separate schoolbook and faster reference models; no unsupported exponent.
+
+**Exit check:** Each primitive family occurring in either R9 formula has a proved conversion in the same declared model. Record unbounded mathematical/Python arithmetic separately from the finite native representability domain.
 
 **Evidence:** Retain `docs/CURVE_ARITHMETIC_MODEL_WORK.md` and
 `docs/benchmarks/curve-arithmetic-model-source-checkpoint.json`. These are planned outputs,
@@ -409,9 +460,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R9 classical completion/budget and R10.1 conversions.
 
+**Input anchors:** `lean/SchoofOriginalGeneratedEntry.lean`, `lean/CurveAuxiliaryClassicalPrice.lean`, `lean/CurveAuxiliarySelectionPrice.lean`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RESEARCH_PAPERS.md`.
+
 **Deliverable:** Complete classical asymptotic theorem paired with actual cardinality, signed-height dependence and a canonical-input specialization.
 
 **Validation:** Sum selection, torsion, signs, discarded recursive work and CRT in the same model; match the precise supported paper claim. A finite formula alone is insufficient.
+
+**Exit check:** A general signed-input asymptotic and a justified canonical-input specialization follow from the complete actual-entry price, with explicit size variables and constants/eventual witnesses.
 
 **Evidence:** Retain `docs/SCHOOF_COMPLEXITY_WORK.md` and
 `docs/benchmarks/schoof-complexity-source-checkpoint.json`. These are planned outputs,
@@ -433,9 +488,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R9 controller completion/budget and R10.1 conversions.
 
+**Input anchors:** `lean/SEAOriginalGeneratedEntry.lean`, `lean/CurveAuxiliarySeaPrice.lean`, `lean/SEAResolveCompleteWork.lean`, `docs/SEA_CONTROLLER_WORK.md`, `docs/RESEARCH_PAPERS.md`.
+
 **Deliverable:** Unconditional deterministic bound on the stated valid mathematical domain, plus a separate premise-by-premise table for faster SEA claims.
 
 **Validation:** Price all rejected fast work and exact fallback. Availability/density/root/point-search assumptions belong only to explicitly conditional faster claims.
+
+**Exit check:** The actual deterministic controller has a supported worst-case bound, including its point-search/table limits and fallback. Each stronger literature claim has its own exact additional premises and proved/conditional status.
 
 **Evidence:** Retain `docs/SEA_COMPLEXITY_WORK.md` and
 `docs/benchmarks/sea-complexity-source-checkpoint.json`. These are planned outputs,
@@ -458,9 +517,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R10.1–R10.3 and closed arithmetic/probability receipts.
 
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CRYPTOPALS_ERRATA.md`.
+
 **Deliverable:** Fifteen result-level mappings with paper version/section, manual routes, exact theorem/receipt, domain, assumptions and errata status.
 
 **Validation:** Exactly P1–P15. Inspect each required subset and probability event; repair pure-math omissions and label delegated interpretations. Titles or unsupported coverage flags do not close entries.
+
+**Exit check:** A fifteen-ID manifest maps every required result to exact checked endpoints or an explicitly delegated non-mathematical interpretation. Required missing mathematics keeps its paper row and this round open.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-p1-p15.json`. These are planned outputs,
@@ -484,9 +547,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R10.4a and existing MD4/collision/RC4 proof and evidence receipts.
 
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MD4_ERRATA.md`, `docs/RC4_BIAS_AUDIT.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
+
 **Deliverable:** Nine result-level mappings including MD4 condition/modification paths and complete amplification/error-event contracts under named trial laws.
 
 **Validation:** Exactly P16–P24. Check true-candidate rejection, wrong/no output and exhaustion against the total allocation. Preserve accepted RC4 hypotheses/cached evidence without new exhaustive runs.
+
+**Exit check:** Nine exact-ID mappings and checked probability compositions retain the actual trial laws, MD4 modification conditions and all allocated bad events. RC4 population assumptions remain theorem premises; cached data never becomes an unconditional population proof.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-p16-p24.json`. These are planned outputs,
@@ -511,9 +578,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R10.4b, closed M01–M16/A1–A5 and complete curve-order receipts.
 
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_AUXILIARY_PARAMETERS_WORK.md`, `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/RELIABILITY.md`.
+
 **Deliverable:** Thirteen result-level mappings for orders, eta modularity, finite search, ladders/twists/signs and lattice quality/readout.
 
 **Validation:** Exactly P25–P36 plus P30a. Inspect signs, rank/separation, finite search and prime-type domains. Repair required mathematical omissions; do not relabel them as host work.
+
+**Exit check:** Thirteen exact-ID mappings cover each required result, including both curve-order algorithms, eta modularity, both coordinate signs and lattice rank/quality/readout hypotheses. Required mathematics is proved rather than deferred as host interpretation.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-p25-p36.json`. These are planned outputs,
@@ -537,9 +608,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R10.4c and closed finite-field/factorization/packed/fault mathematics.
 
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`.
+
 **Deliverable:** Six result-level mappings covering multiplicity/irreducibility, rank, zero/inseparable cases and finite/probabilistic completion laws.
 
 **Validation:** Exactly P37–P41 plus P40a. Check fallback and every bad-result event. Separate proved arithmetic from delegated oracle/fault interpretation and classify corrections by evidence.
+
+**Exit check:** Six exact-ID mappings include finite-field/rank and complete factorization/irreducibility domains, with multiplicity, zero and inseparability cases and every relevant failure event covered.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-p37-p41.json`. These are planned outputs,
@@ -563,9 +638,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** All four checked subset manifests and challenge/paper errata ledgers.
 
+**Input anchors:** `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/CRYPTOPALS_ERRATA.md`, `docs/MD4_ERRATA.md`, `scripts/check_pure_math_round_plan.py`.
+
 **Deliverable:** Exact 43-ID result matrix and probability ledger: event, law, constants, trial cap, union split and conditional/delegated status.
 
 **Validation:** Mechanically reject missing/duplicate IDs or required-result mappings. Derive each closed mathematical probability claim’s allocated bound, counting no-result/rejection/exhaustion where applicable.
+
+**Exit check:** The union is exactly the 43 required IDs with complete result mappings, plus a separate shared-specification/dependency check. Each probability row has event, law, constants, trial cap, union allocation and theorem status; each erratum has evidence and effect.
 
 **Evidence:** Retain `docs/RESEARCH_PAPERS.md` and
 `docs/benchmarks/paper-scope-all-43.json`. These are planned outputs,
@@ -592,9 +671,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R10.1–R10.4e and all identified required mathematical repairs.
 
-**Deliverable:** `CURVE_COUNTER_ASYMPTOTICS_WORK.md`, its receipt, closed A6e.2, consistent research/errata/reliability maps and final-build forecast.
+**Input anchors:** `docs/SCHOOF_COUNTER_COST_GAPS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`.
+
+**Deliverable:** `CURVE_COUNTER_COMPLEXITY_WORK.md`, its receipt, closed A6e.2, consistent research/errata/reliability maps and final-build forecast.
 
 **Validation:** Both complexity witnesses and all 43 required paper scopes are evidenced. Recorded missing proofs stay open until checked; reconciliation cannot replace them.
+
+**Exit check:** A6e.2 closes only after both complete asymptotics, every required paper result and the reliability/errata reconciliation pass. The release inventory is then finite and ready for R11.1.
 
 **Evidence:** Retain `docs/CURVE_COUNTER_COMPLEXITY_WORK.md` and
 `docs/benchmarks/curve-counter-complexity-source-checkpoint.json`. These are planned outputs,
@@ -605,8 +688,8 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 1. Audit every complexity witness, public premise and required paper
    subset against the complete finite-budget theorem and 43-ID manifests.
-2. Run the common evidence gate; save `CURVE_COUNTER_ASYMPTOTICS_WORK.md`
-   and `benchmarks/curve-counter-asymptotics-source-checkpoint.json`.
+2. Run the common evidence gate; save `CURVE_COUNTER_COMPLEXITY_WORK.md`
+   and `benchmarks/curve-counter-complexity-source-checkpoint.json`.
 3. Reconcile paper/errata/cost ledgers and close A6e.2 only if the actual
    required mathematics passes; a list of missing proofs does not close it.
 4. Commit, count the exact unpublished mathematical inventory and forecast
@@ -618,9 +701,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** All mathematical exits through R10.5 and unpublished component receipts.
 
+**Input anchors:** `scripts/check_mathematical_proofs.py`, `scripts/check_proof_coverage.py`, `scripts/build_lean_serial.py`, `docs/PROOF_COVERAGE.md`, `docs/FORMALIZATION_STATUS.md`.
+
 **Deliverable:** Exact root/name/dependency manifest, including definition-only sources and all checked additions since baseline 8,691.
 
 **Validation:** Deduplicate names, retain every required closed component and exclude protected drafts. Proposed counts are inventory, not fresh-build results.
+
+**Exit check:** The manifest includes all receipt roots since the baseline, all exact names once, definition-only files and their dependency closure; none of the six delegated drafts is imported.
 
 **Evidence:** Retain `docs/MATHEMATICS_RELEASE_REGISTRATION.md` and
 `docs/benchmarks/mathematics-release-registration.json`. These are planned outputs,
@@ -643,9 +730,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R11.1 fixed registration and premise/axiom registries.
 
+**Input anchors:** `scripts/check_mathematical_proofs.py`, `scripts/check_proof_coverage.py`, `scripts/build_lean_serial.py`, `lean/lean-toolchain`, `lean/lakefile.toml`.
+
 **Deliverable:** Pinned source/configuration/import graph, explicit assumption manifest and serial build/audit schedule with expected roots/names.
 
 **Validation:** No duplicate/missing names, placeholders or custom axioms. Hashes and allowed hypotheses agree before launching the expensive build.
+
+**Exit check:** Every source/configuration/name pin and explicit assumption is consistent with the exact frozen dependency graph. The expensive build starts only after this preflight passes.
 
 **Evidence:** Retain `docs/MATHEMATICS_RELEASE_PREFLIGHT.md` and
 `docs/benchmarks/mathematics-release-preflight.json`. These are planned outputs,
@@ -668,9 +759,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** Exact preflighted R11.2 source state; no concurrent source edits.
 
+**Input anchors:** `scripts/build_lean_serial.py`, `scripts/check_mathematical_proofs.py`, `scripts/check_proof_coverage.py`, `outputs/research/mathematics/run_observation_sources.py`.
+
 **Deliverable:** Fresh complete mathematical compilation and literal combined exact-name standard-axiom receipt, retaining timings/caps/retries.
 
 **Validation:** Every scheduled source/name passes against the pinned state. Match before/after hashes; prior component checks do not replace this fresh combined build.
+
+**Exit check:** Every pinned scheduled source compiles fresh and every literal expected theorem name passes the standard-axiom query, with no unexpected diagnostics and retained timing/cap/failure records.
 
 **Evidence:** Retain `docs/MATHEMATICS_RELEASE_BUILD.md` and
 `docs/benchmarks/mathematics-release-source-checkpoint.json`. These are planned outputs,
@@ -694,9 +789,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** Successful R11.3 and current native arithmetic/checker source closure.
 
+**Input anchors:** `scripts/check_mathematical_proofs.py`, `scripts/check_pure_math_round_plan.py`, `docs/benchmarks/curve-auxiliary-parameters-source-checkpoint.json`, `outputs/research/mathematics/controller-wip.json`.
+
 **Deliverable:** Reproducible release manifest, changed-route checks or explicitly hash-matched reused native receipts, protected hashes and commit.
 
 **Validation:** Configuration/completeness checks agree with the built manifest. No protected draft is imported/staged or global challenge runner used. Label fresh and reused evidence separately.
+
+**Exit check:** A single reproducible release manifest pins the fresh build, targeted fresh or hash-matched reused native evidence and all protected hashes, and is committed without delegated changes.
 
 **Evidence:** Retain `docs/MATHEMATICS_RELEASE_MANIFEST.md` and
 `docs/benchmarks/mathematics-release-manifest.json`. These are planned outputs,
@@ -719,9 +818,13 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 **Dependency:** R11.4 release receipt and all current status/paper/reliability ledgers.
 
+**Input anchors:** `docs/PURE_MATH_NEXT.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/REMAINING_GAPS.md`, `docs/RESEARCH_PAPERS.md`, `docs/RELIABILITY.md`, `docs/FORMALIZATION_STATUS.md`.
+
 **Deliverable:** One consistent mathematical publication and exact delegated-parent table of missing premises, reusable results, routes and evidence.
 
 **Validation:** Current notices cite the same receipt/count and separate unconditional, conditional and delegated claims. Finish this mathematical workstream; keep the full goal active if parent obligations remain.
+
+**Exit check:** No hidden pure-mathematics queue remains. Every current ledger agrees with the checked release, and each remaining delegated parent has an exact missing premise/event and reusable theorem handoff.
 
 **Evidence:** Retain `docs/MATHEMATICS_RELEASE_HANDOFF.md` and
 `docs/benchmarks/mathematics-release-handoff.json`. These are planned outputs,
@@ -742,10 +845,22 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 
 ## Common evidence gate and economical execution
 
+- At the start of a work session read `PURE_MATH_NEXT.md`, the current
+  card and its receipt. Verify hashes and recover any recorded live
+  compiler. Then execute the next unfinished mathematical contract;
+  do not restart the whole repository audit or rewrite the plan each turn.
+- Work consecutively through the current card to its acceptance exit.
+  Compile coherent dependency batches serially, inspect every result,
+  repair actual failures and continue with the next contract or round.
+  A conversation/context boundary does not reset the card or its evidence.
 - Run the [standalone plan checker](../scripts/check_pure_math_round_plan.py)
   after changing this schedule: `python -X utf8 scripts/check_pure_math_round_plan.py`.
   It checks round order, detailed cards, 43 paper IDs, allowance sums and
-  local links; it does not certify mathematical proofs or close a round.
+  local links plus existing input anchors and explicit exit checks; it
+  does not certify mathematical proofs or close a round. Refresh the
+  [checked plan snapshot](benchmarks/pure-math-round-plan-checkpoint.json)
+  after a schedule change and verify its pins with
+  `python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify`.
 - Use Lean **4.35.0-rc3**, one owned compiler at a time, initially 2048 MiB.
   Memory is a soft preference. Retain exact-hash failure evidence and the
   reason before a larger-cap retry; report the cap actually used.
@@ -766,10 +881,26 @@ for proof rounds, checked manifests for reconciliation-only rounds.
 - After substantial verified work, commit it and save a short handoff:
   current packet, missing theorem/premise, next proof step, checked receipt,
   protected hashes and any live compiler handle. Continue the same round.
+  During a component, update its receipt and the short dispatch/state;
+  reconcile the full collection of status ledgers when a round exits or
+  its scope changes. Repeatedly copying notices is not proof progress.
 - An execution round closes only after its complete table contract and
   common gate pass. A milestone closes only after all its execution rounds
   and coarse packet exits pass. Report what closed, commit, evidence, next
   ID and revised work estimates; continue without routine permission requests.
+
+For the paper rounds, use one result row per required paper subset and one
+probability row per actual guarantee. Required fields are version/result,
+manual route, exact theorem/receipt, domain, explicit premises and
+confirmed/suspected errata. The probability row additionally records the
+bad event, sampling law, constants, finite cap, union allocation and whether
+the law is proved or assumed. Algebraic amplification can close under a
+named law; protocol/oracle interpretation and an unproved population law
+remain in the delegated handoff. For deterministic curve counting, prove
+completion and the correct cardinality on its mathematical input domain,
+so the wrong-or-no-result event there is empty. Do not spend days checking
+literal fixtures when a general algorithmic theorem and probability model
+are the accepted route.
 
 ## Bounded contingencies and scope changes
 

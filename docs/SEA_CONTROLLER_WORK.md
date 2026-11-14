@@ -7,7 +7,10 @@ See [the milestone receipt](benchmarks/sea-controller-source-checkpoint.json).
 R8 is also source-closed: the [complete 236-endpoint auxiliary/entry
 milestone](CURVE_AUXILIARY_PARAMETERS_WORK.md) joins actual generated
 selection and original admission. R9.1 is also [source-closed](CURVE_AUXILIARY_SUBSTITUTION_WORK.md). R9.2a is also [source-closed](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md). Continue **R9.2b** in
-[the detailed remaining plan](PURE_MATH_ROUNDS.md). Full original-input
+[the detailed remaining plan](PURE_MATH_ROUNDS.md). Its checked
+[24-endpoint sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md)
+leaves R9.2b open. All 18 remaining cards identify existing input files,
+ordered tasks and explicit acceptance checks. Full original-input
 degree/raw-height/state substitution and both finite budgets remain R9.
 
 This closes the actual selected-prefix controller's value and complete

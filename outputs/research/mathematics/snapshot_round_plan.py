@@ -1,0 +1,98 @@
+"""Retain/verify the current detailed pure-mathematics plan; no challenge imports."""
+from __future__ import annotations
+
+from datetime import UTC, datetime
+from hashlib import sha256
+import json
+from pathlib import Path
+import runpy
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[3]
+TARGET = ROOT / 'docs/benchmarks/pure-math-round-plan-checkpoint.json'
+STATE_PATH = ROOT / 'outputs/research/mathematics/controller-wip.json'
+PROJECTION = [
+    'planSha256', 'nextExecutionRound', 'remainingExecutionRounds',
+    'executionRoundIds', 'provisionalFocusedHours', 'paperInventoryIds',
+    'completedR9ExecutionRounds',
+]
+PIN_PATHS = [
+    'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md',
+    'docs/MATHEMATICAL_GAPS.md', 'docs/REMAINING_GAPS.md',
+    'docs/SCHOOF_COUNTER_COST_GAPS.md', 'docs/RESEARCH_PAPERS.md',
+    'docs/SEA_CONTROLLER_WORK.md', 'docs/CURVE_AUXILIARY_SHARP_WORK.md',
+    'docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json',
+    'scripts/check_pure_math_round_plan.py',
+    'outputs/research/mathematics/snapshot_round_plan.py',
+]
+
+
+def digest(path: str) -> str:
+    return sha256((ROOT / path).read_bytes()).hexdigest()
+
+
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding='utf8'))
+
+
+def main() -> None:
+    assert len(sys.argv) == 2 and sys.argv[1] in ('write', 'verify')
+    mode = sys.argv[1]
+    check = runpy.run_path(str(ROOT / 'scripts/check_pure_math_round_plan.py'))['check']
+    report = check()
+    state = load(STATE_PATH)
+    assert state['planSha256'] == digest('docs/PURE_MATH_ROUNDS.md')
+    assert state['remainingExecutionRounds'] == report['remainingExecutionRounds']
+    assert state['executionRoundIds'] == [row['round'] for row in report['roundContracts']]
+    assert state['provisionalFocusedHours'] == report['focusedHours']
+    projection = {key: state[key] for key in PROJECTION}
+    pins = {path: digest(path) for path in PIN_PATHS}
+    component_path = 'docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json'
+    component = load(ROOT / component_path)
+    assert component['passed'] and component['completeSharpAuxiliary']
+    assert not component['completeR92b'] and not component['completeGoal']
+    for path, expected in component['reservedSourceSha256'].items():
+        assert digest(path) == expected, path
+    if mode == 'write':
+        assert state['liveOwnedProcess'] is None, 'Record/finish the live compiler first'
+        snapshot = dict(
+            **report, recordedAtUtc=datetime.now(UTC).isoformat(),
+            plan='docs/PURE_MATH_ROUNDS.md', nextExecutionRound=state['nextExecutionRound'],
+            statePlanningProjection=projection, sourceSha256=pins,
+            sourceCheckpointCommit=subprocess.check_output(
+                ['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
+            milestoneRemainingExecutionRounds={
+                milestone: sum(round_id.startswith(milestone + '.') for round_id in state['executionRoundIds'])
+                for milestone in ['R9', 'R10', 'R11']
+            },
+            currentMathematicalComponentReceipt=component_path,
+            reservedSourceSha256=component['reservedSourceSha256'],
+            completeR8=True, completeR91=True, completeR92a=True, completeR92b=False,
+            completeMathematics=False, completeGoal=False,
+        )
+        TARGET.write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf8')
+    else:
+        snapshot = load(TARGET)
+        for key, value in report.items():
+            assert snapshot[key] == value, ('plan report', key)
+        assert snapshot['statePlanningProjection'] == projection
+        assert snapshot['sourceSha256'] == pins
+        assert snapshot['reservedSourceSha256'] == component['reservedSourceSha256']
+        assert snapshot['milestoneRemainingExecutionRounds'] == {
+            milestone: sum(round_id.startswith(milestone + '.') for round_id in state['executionRoundIds'])
+            for milestone in ['R9', 'R10', 'R11']
+        }
+        assert snapshot['nextExecutionRound'] == state['nextExecutionRound']
+        assert not snapshot['completeR92b'] and not snapshot['completeMathematics'] and not snapshot['completeGoal']
+    print(json.dumps(dict(
+        verified=mode == 'verify', written=mode == 'write',
+        rounds=report['remainingExecutionRounds'], inputAnchorFiles=report['inputAnchorFiles'],
+        explicitExitChecks=report['explicitExitChecks'], paperIds=report['paperInventoryIds'],
+        focusedHours=report['focusedHours'], nextExecutionRound=state['nextExecutionRound'],
+        completeMathematics=False,
+    )))
+
+
+if __name__ == '__main__':
+    main()

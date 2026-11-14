@@ -1,36 +1,34 @@
 # Remaining work, in challenge order
 
-## Complete generator input/price exit - 2026-11-14
+## Detailed remaining plan and sharper-bound checkpoint - 2026-11-14
 
-**R0-R8, R9.1 and R9.2a are source-closed. Next: R9.2b.** The
-[generator proof map](CURVE_GENERATOR_INPUT_BOUNDS_WORK.md) has **136
-endpoints across fifteen modules**, both complete eta-core prices, the
-original generator entry and actual selected-auxiliary joins. Its fresh
-full exact-name standard-axiom query passes. See the
-[receipt](benchmarks/curve-generator-input-bounds-source-checkpoint.json).
-126 endpoints pass at 2048 MiB; ten at 3072 MiB after a retained exact-source
-2048 MiB memory failure. The full query used 3072 MiB after its own
-retained 2048 MiB failure. Earlier prerequisites/native evidence are reused
-by hash; no native algorithm or delegated source changed.
+**18 acceptance rounds remain, in fixed order: four R9, nine R10 and
+five R11.** The [authoritative plan](PURE_MATH_ROUNDS.md) now gives every
+round existing input anchors, ordered tasks, explicit rejection cases,
+public deliverables, an exit check, evidence paths and the next round.
+The provisional allowance remains **14.75-32 focused hours plus build
+waits**; reforecast at the R9.2b and R9.5 exits. A short turn or helper
+file does not close a round. Continue consecutive work without waiting
+for another instruction.
 
-The [detailed remaining plan](PURE_MATH_ROUNDS.md) has **18 execution
-rounds**: four R9, nine R10 and five R11, provisionally **14.75-32 focused
-hours plus build waits**. Every card has dependencies, ordered tasks,
-validation, evidence outputs and a next ID. R9.2b must consume the checked
-generator price and bound the remaining root/kernel/ODE/quotient/Frobenius/
-sign/retry/residue work. It must also resolve the sharper actual-level
-allocation inequality: the padded arithmetic cutoff is proved too loose
-for a C# 32-bit allocation. The original generator's separate native
-input-domain theorem remains meaningful. Preserve valid fallback cases.
+R0-R8, R9.1 and R9.2a remain source-closed. The new
+[sharper-bound component](CURVE_AUXILIARY_SHARP_WORK.md) passes **24
+endpoints in four modules**, including a fresh exact-name standard-axiom
+query. It proves `B=16384+16*p.size` for the same actual selectors and a
+sufficient selected-generator native allocation domain at `p.size<=384`,
+`verification<=512`. See its [receipt](benchmarks/curve-auxiliary-sharp-source-checkpoint.json)
+and commit `2f45a797`. This is checked progress within **R9.2b, which
+remains open**; it is not whole-controller allocation or cost closure.
 
-R9.3 handles global state/cache lifetimes; R9.4-5 finish both fully
-substituted finite budgets and A6e.1. R10 covers supported complexity,
-all 43 paper scopes, probability laws/event splits and errata. R11 is
-the fresh combined source build. Published baseline stays 8,691. Whole
-SEA/1-66 acceptance and delegated host/protocol/distribution obligations
-remain open. Pure mathematics only; no new exhaustive RC4 or global run.
-
-Older dated checkpoint notices below are historical.
+Next, finish the kernel/root/ODE/quotient/Frobenius/sign/retry per-auxiliary
+prices in R9.2b. R9.3 owns retained global state; R9.4-5 finish both full
+original-input budgets and A6e.1. R10 covers supported complexity, all
+43 paper scopes, complete probability event splits and paper/challenge
+errata. R11 is the fresh combined mathematical build/publication.
+Published baseline stays 8,691. Whole SEA/1-66 and delegated
+host/protocol/distribution obligations remain open. Pure mathematics only;
+no new exhaustive RC4 or global challenge run. Older dated notices below
+are historical.
 
 ## Historical auxiliary-price substitution exit - 2026-11-14
 
