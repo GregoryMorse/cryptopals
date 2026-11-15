@@ -1,0 +1,38 @@
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerDigits.lean:17:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑(radix ^ index) * ↑(exponent / radix ^ index % radix)
+ b := ↑(exponent / radix ^ index % radix) * ↑(radix ^ index)
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerDigits.lean:48:55: error: unsolved goals
+G : Type u_1
+inst✝ : CommGroup G
+base : G
+exponent radix index : ℕ
+split : base ^ exponent = base ^ (exponent % radix ^ index) * base ^ (radix ^ index * (exponent / radix ^ index))
+⊢ base ^ (exponent % radix ^ index) *
+      (base ^ (radix ^ index * (exponent / radix ^ index)) * (base ^ (exponent % radix ^ index))⁻¹) =
+    base ^ (radix ^ index * (exponent / radix ^ index))
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerDigits.lean:53:40: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, mul_assoc, mul_inv_cancel, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerDigits.lean:53:55: warning: This simp argument is unused:
+  mul_inv_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, mul_assoc, mul_left_comm, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerDigits.lean:53:71: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, mul_assoc, mul_left_comm, mul_inv_cancel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

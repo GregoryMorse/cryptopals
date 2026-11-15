@@ -197,7 +197,9 @@ internal static class NumberTheory
     {
         Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
             manual ? PowModManual : BigInteger.ModPow;
-        if (order < 1) throw new ArgumentException("Order must be positive.");
+        if (order < 1 || prime <= 1) throw new ArgumentException("Invalid finite-group search domain.");
+        @base = Mod(@base, prime);
+        target = Mod(target, prime);
         BigInteger root = manual ? OrderCertificates.IntegerSqrtManual(order) : 0;
         int width = manual ? checked((int)(root + (root * root < order ? 1 : 0))) :
             (int)Math.Ceiling(Math.Sqrt(order));
@@ -214,7 +216,7 @@ internal static class NumberTheory
         {
             if (table.TryGetValue(value, out int baby))
             {
-                int result = giant * width + baby;
+                BigInteger result = (BigInteger)giant * width + baby;
                 if (result < order && power(@base, result, prime) == target) return result;
             }
             value = value * factor % prime;
@@ -241,8 +243,87 @@ internal static class NumberTheory
                 power(target, exponent, prime), factor, prime, manual);
             moduli[index] = factor;
         }
-        (BigInteger result, BigInteger period) = Crt(residues, moduli);
+        (BigInteger result, BigInteger period) = Crt(residues, moduli, manual);
         if (period != prime - 1 || power(@base, result, prime) != Mod(target, prime))
+            throw new InvalidOperationException("Pohlig-Hellman reconstruction failed.");
+        return result;
+    }
+
+    public static BigInteger PrimePowerLog(
+        BigInteger @base, BigInteger target, BigInteger modulus, BigInteger order,
+        int radix, int exponent, bool manual = false)
+    {
+        if (modulus <= 1 || order <= 0 || radix < 2 || exponent < 0)
+            throw new ArgumentException("Invalid prime-power logarithm domain.");
+        @base = Mod(@base, modulus);
+        target = Mod(target, modulus);
+        Func<BigInteger, BigInteger, BigInteger> gcd = manual ? GcdManual :
+            BigInteger.GreatestCommonDivisor;
+        if (gcd(@base, modulus) != 1 || gcd(target, modulus) != 1)
+            throw new ArgumentException("Logarithm requires group units.");
+        BigInteger primePower = 1;
+        for (int index = 0; index < exponent; index++) primePower *= radix;
+        if (order % primePower != 0)
+            throw new ArgumentException("Prime power must divide the group order.");
+        Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
+            manual ? PowModManual : BigInteger.ModPow;
+        BigInteger gamma = power(@base, order / radix, modulus);
+        BigInteger residue = 0, place = 1;
+        for (int index = 0; index < exponent; index++)
+        {
+            BigInteger nextPlace = place * radix;
+            BigInteger corrected = target * Inverse(power(@base, residue, modulus), modulus) % modulus;
+            BigInteger projected = power(corrected, order / nextPlace, modulus);
+            BigInteger digit = BabyStepGiantStep(gamma, projected, radix, modulus, manual);
+            residue += digit * place;
+            place = nextPlace;
+        }
+        BigInteger cofactor = order / primePower;
+        if (residue < 0 || residue >= primePower ||
+            power(power(@base, cofactor, modulus), residue, modulus) != power(target, cofactor, modulus))
+            throw new InvalidOperationException("Prime-power reconstruction failed.");
+        return residue;
+    }
+
+    public static BigInteger PohligHellman(
+        BigInteger @base, BigInteger target, BigInteger modulus, BigInteger order,
+        IReadOnlyList<(int Radix, int Exponent)> factors, bool manual = false)
+    {
+        if (modulus <= 1 || order <= 0)
+            throw new ArgumentException("Invalid finite-group logarithm domain.");
+        @base = Mod(@base, modulus);
+        target = Mod(target, modulus);
+        Func<BigInteger, BigInteger, BigInteger> gcd = manual ? GcdManual :
+            BigInteger.GreatestCommonDivisor;
+        if (gcd(@base, modulus) != 1 || gcd(target, modulus) != 1)
+            throw new ArgumentException("Logarithm requires group units.");
+        if (order == 1)
+        {
+            if (target != 1) throw new ArgumentException("Target is outside the trivial subgroup.");
+            return 0;
+        }
+        BigInteger[] moduli = new BigInteger[factors.Count];
+        BigInteger period = 1;
+        for (int index = 0; index < factors.Count; index++)
+        {
+            (int radix, int exponent) = factors[index];
+            if (radix < 2 || exponent < 0) throw new ArgumentException("Invalid radix power.");
+            BigInteger primePower = 1;
+            for (int digit = 0; digit < exponent; digit++) primePower *= radix;
+            moduli[index] = primePower;
+            period = period / gcd(period, primePower) * primePower;
+        }
+        if (period != order) throw new ArgumentException("Radix powers must cover the complete group order.");
+        BigInteger[] residues = new BigInteger[factors.Count];
+        for (int index = 0; index < factors.Count; index++)
+        {
+            (int radix, int exponent) = factors[index];
+            residues[index] = PrimePowerLog(@base, target, modulus, order, radix, exponent, manual);
+        }
+        (BigInteger result, BigInteger recoveredPeriod) = Crt(residues, moduli, manual);
+        Func<BigInteger, BigInteger, BigInteger, BigInteger> power =
+            manual ? PowModManual : BigInteger.ModPow;
+        if (recoveredPeriod != order || power(@base, result, modulus) != target)
             throw new InvalidOperationException("Pohlig-Hellman reconstruction failed.");
         return result;
     }

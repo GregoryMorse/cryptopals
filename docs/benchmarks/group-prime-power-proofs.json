@@ -1,0 +1,508 @@
+{
+  "recordedAtUtc": "2026-11-15T17:41:32.577485+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "repairId": "P26-prime-power-lifting",
+  "completeDigitInvariant": true,
+  "completeLiftingLoop": true,
+  "completeCRTReconstruction": true,
+  "matchingArithmeticRoutesChecked": true,
+  "checkedExactNames": 21,
+  "theoremNames": [
+    "Cryptopals.GroupPrimePowerDigits.digit_update",
+    "Cryptopals.GroupPrimePowerDigits.digit_lt",
+    "Cryptopals.GroupPrimePowerDigits.prefix_lt",
+    "Cryptopals.GroupPrimePowerDigits.quotient_block",
+    "Cryptopals.GroupPrimePowerDigits.lower_power_divides",
+    "Cryptopals.GroupPrimePowerDigits.remainder_cancel",
+    "Cryptopals.GroupPrimePowerDigits.projected_digit",
+    "Cryptopals.GroupPrimePowerLifting.lift_cost_le",
+    "Cryptopals.GroupPrimePowerLifting.lift_recovers",
+    "Cryptopals.GroupPrimePowerLifting.local_log_sound",
+    "Cryptopals.GroupPrimePowerLifting.local_log_recovers",
+    "Cryptopals.GroupPrimePowerLifting.local_log_cost_le",
+    "Cryptopals.GroupPrimePowerReconstruction.collection_cost_le",
+    "Cryptopals.GroupPrimePowerReconstruction.complete_collection",
+    "Cryptopals.GroupPrimePowerReconstruction.valid_moduli",
+    "Cryptopals.GroupPrimePowerReconstruction.assembled_result",
+    "Cryptopals.GroupPrimePowerReconstruction.release_sound",
+    "Cryptopals.GroupPrimePowerReconstruction.release_exact",
+    "Cryptopals.GroupPrimePowerReconstruction.solve_sound",
+    "Cryptopals.GroupPrimePowerReconstruction.complete_reconstruction",
+    "Cryptopals.GroupPrimePowerReconstruction.solve_cost_le"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.GroupPrimePowerDigits.digit_update": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.digit_lt": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.prefix_lt": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.quotient_block": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.lower_power_divides": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.remainder_cancel": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerDigits.projected_digit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerLifting.lift_cost_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerLifting.lift_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerLifting.local_log_sound": [
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerLifting.local_log_recovers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerLifting.local_log_cost_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.collection_cost_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.complete_collection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.valid_moduli": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.assembled_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.release_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.release_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.solve_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.complete_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.GroupPrimePowerReconstruction.solve_cost_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "freshLiteralNameQuery": true,
+  "freshCombinedSourceBuild": false,
+  "sourceModules": [
+    "GroupPrimePowerDigits",
+    "GroupPrimePowerLifting",
+    "GroupPrimePowerReconstruction"
+  ],
+  "sourceSha256": {
+    "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/GroupPrimePowerLifting.lean": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+    "lean/GroupPrimePowerReconstruction.lean": "5bf9e484e1567073fb56b5216d331c97ad4194c2158f68a27f8135848f1762be",
+    "lean/AuditGroupPrimePowerScope.lean": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523"
+  },
+  "importGraph": {
+    "AuditGroupPrimePowerScope": [
+      "GroupPrimePowerDigits",
+      "GroupPrimePowerLifting",
+      "GroupPrimePowerReconstruction"
+    ],
+    "GroupPrimePowerDigits": [],
+    "GroupPrimePowerLifting": [
+      "GroupPrimePowerDigits",
+      "SquarefreeSourceGroupSearch",
+      "FactoredGroupOrder"
+    ],
+    "SquarefreeSourceGroupSearch": [
+      "BoundedSearchBudget"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog"
+    ],
+    "BoundedDiscreteLog": [],
+    "FactoredGroupOrder": [
+      "BoundedSearchBudget"
+    ],
+    "GroupPrimePowerReconstruction": [
+      "GroupPrimePowerLifting",
+      "FactoredPowerReconstruction"
+    ],
+    "FactoredPowerReconstruction": [
+      "FactoredGroupOrder",
+      "SubgroupCrt57"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57"
+    ],
+    "SubgroupArithmetic57": []
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerDigits.json": "5b8388e52df77e25fdda5f1d678479f557bd450dd369cf8fa29ecc59970f8147",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerDigits.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerDigits-windows-memory-3072.json": "c4d36454677ad5cf137d902a9f39e944f19b9257aa4ccc07d6ed82da929a2c97",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerLifting.json": "d4f0b843c36cda31893cf1f2d73fd3d7572bef764f05289d285f31fd25169d12",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerLifting.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerLifting-windows-memory-4096.json": "17e2a5418d3baa05b678a72d6b53e81af7536b14e290404fa178cd15f75d610d",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerReconstruction.json": "2bafef48105a53d4ad1fd1e2e0d127aebb832e01414e4d908aad64227fd27da1",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerReconstruction.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerReconstruction-windows-memory-4096.json": "2f3b143de504b88f1c07e401f140b05192c5d19b436566171a3a4bd963c2156c",
+    "outputs/research/mathematics/group-prime-power-source/AuditGroupPrimePowerScope.json": "f3736141c6fd59214e41ae6527941ccc73cecf2a90c880e75ea2493277f42921",
+    "outputs/research/mathematics/group-prime-power-source/AuditGroupPrimePowerScope.log": "71e32bee39f5b27776aad4c01d359b7aa563c1d2ebc2195d4b0c0be36c8cf6d2",
+    "outputs/research/mathematics/group-prime-power-source/AuditGroupPrimePowerScope-windows-memory-4096.json": "e1821e61621744ba8f1d17b365616eb5c8a254893e8ea11a77024f88890e03f5",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerDigits-windows-memory-2048.json": "6333782f2e49eec5c7f20dd6b1a6cef84b7729a045735e6fdff263558f7b7c65",
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerLifting-windows-memory-3072.json": "9d7754857b9ba4b3543acf345d2ff4417c3bb824e1e36478047aff397e0b8a83"
+  },
+  "sourceChecks": {
+    "GroupPrimePowerDigits": {
+      "module": "GroupPrimePowerDigits",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.55,
+      "sourceSha256": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+      "compilerSeconds": 9.55,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+        "lean/AuditGroupPrimePowerScope.lean": "35a9714687687b4c7f4c7d5869da7f4e2ecdf5430883b1448c97a669cfc773e8"
+      },
+      "importedArtifactSha256": {},
+      "setupSha256": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "GroupPrimePowerLifting": {
+      "module": "GroupPrimePowerLifting",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 18.055,
+      "sourceSha256": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+      "compilerSeconds": 18.047,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+        "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+        "lean/GroupPrimePowerLifting.lean": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+        "lean/GroupPrimePowerReconstruction.lean": "62f39f4b7786c436b87f6584138296496b1ee9afa21a70fac9616ca8a832e777",
+        "lean/AuditGroupPrimePowerScope.lean": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523"
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerDigits.olean": "ea6f4ed387a7e3971e303934827dfd571461f8a994dd04b1fadd081c28cae5ad",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "lean/.lake/build/lib/lean/SquarefreeSourceGroupSearch.olean": "fc053ef9ad63c6fa31a5186fc6f6959a458f1de36338779581fe9da4f3fe5334",
+        "lean/.lake/build/lib/lean/FactoredGroupOrder.olean": "9df0987eaafe5b3f6ffa376a9813aac4f4c955bb5a5897e4cbc87473f4270a54"
+      },
+      "setupSha256": "ff2b3e005bac585610bd8298b501291cc714551106da06d04351c1943a323950",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "GroupPrimePowerReconstruction": {
+      "module": "GroupPrimePowerReconstruction",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.755,
+      "sourceSha256": "5bf9e484e1567073fb56b5216d331c97ad4194c2158f68a27f8135848f1762be",
+      "compilerSeconds": 16.751,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+        "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+        "lean/GroupPrimePowerLifting.lean": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+        "lean/GroupPrimePowerReconstruction.lean": "5bf9e484e1567073fb56b5216d331c97ad4194c2158f68a27f8135848f1762be",
+        "lean/AuditGroupPrimePowerScope.lean": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523"
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerDigits.olean": "ea6f4ed387a7e3971e303934827dfd571461f8a994dd04b1fadd081c28cae5ad",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "lean/.lake/build/lib/lean/SquarefreeSourceGroupSearch.olean": "fc053ef9ad63c6fa31a5186fc6f6959a458f1de36338779581fe9da4f3fe5334",
+        "lean/.lake/build/lib/lean/FactoredGroupOrder.olean": "9df0987eaafe5b3f6ffa376a9813aac4f4c955bb5a5897e4cbc87473f4270a54",
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerLifting.olean": "f61844a41660d29bf2ce3758c49711fd219701731f0a6e6b4ce851176ea23d96",
+        "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "lean/.lake/build/lib/lean/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/FactoredPowerReconstruction.olean": "cd2e8156d3b81eafc9b35569cbd00387173ff5f1c9d590055d888d8073299131"
+      },
+      "setupSha256": "c01b40499fe553c406ca7474255e46104c56332b8285b9795a28239a8a2e2dc8",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "AuditGroupPrimePowerScope": {
+      "module": "AuditGroupPrimePowerScope",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 16.528,
+      "sourceSha256": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523",
+      "compilerSeconds": 16.517,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+        "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+        "lean/GroupPrimePowerLifting.lean": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+        "lean/GroupPrimePowerReconstruction.lean": "5bf9e484e1567073fb56b5216d331c97ad4194c2158f68a27f8135848f1762be",
+        "lean/AuditGroupPrimePowerScope.lean": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523"
+      },
+      "importedArtifactSha256": {
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerDigits.olean": "ea6f4ed387a7e3971e303934827dfd571461f8a994dd04b1fadd081c28cae5ad",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "lean/.lake/build/lib/lean/SquarefreeSourceGroupSearch.olean": "fc053ef9ad63c6fa31a5186fc6f6959a458f1de36338779581fe9da4f3fe5334",
+        "lean/.lake/build/lib/lean/FactoredGroupOrder.olean": "9df0987eaafe5b3f6ffa376a9813aac4f4c955bb5a5897e4cbc87473f4270a54",
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerLifting.olean": "f61844a41660d29bf2ce3758c49711fd219701731f0a6e6b4ce851176ea23d96",
+        "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "lean/.lake/build/lib/lean/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/FactoredPowerReconstruction.olean": "cd2e8156d3b81eafc9b35569cbd00387173ff5f1c9d590055d888d8073299131",
+        "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerReconstruction.olean": "42c1444f2da840f8bd61a0c5a2fe9b1107fbec381336998097d650dd68563761"
+      },
+      "setupSha256": "7a459bd926ed188a6c9699426400dd8b9208bbdd7b300fe383e957a782d43497",
+      "diagnosticLines": 25,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    }
+  },
+  "windowsMemoryChecks": {
+    "GroupPrimePowerDigits": {
+      "module": "GroupPrimePowerDigits",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2328.043,
+      "peakProcessMemoryMiB": 2289.32
+    },
+    "GroupPrimePowerLifting": {
+      "module": "GroupPrimePowerLifting",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4047.633,
+      "peakProcessMemoryMiB": 4001.746
+    },
+    "GroupPrimePowerReconstruction": {
+      "module": "GroupPrimePowerReconstruction",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4055.055,
+      "peakProcessMemoryMiB": 4009.102
+    },
+    "AuditGroupPrimePowerScope": {
+      "module": "AuditGroupPrimePowerScope",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4033.223,
+      "peakProcessMemoryMiB": 3987.547
+    }
+  },
+  "lowerCapFailureEvidence": {
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerDigits-windows-memory-2048.json": {
+      "module": "GroupPrimePowerDigits",
+      "exitCode": 1,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 2048.176,
+      "peakProcessMemoryMiB": 2009.398
+    },
+    "outputs/research/mathematics/group-prime-power-source/GroupPrimePowerLifting-windows-memory-3072.json": {
+      "module": "GroupPrimePowerLifting",
+      "exitCode": 1,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 3072.266,
+      "peakProcessMemoryMiB": 3024.953
+    }
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.json": "cf22ae1d5ae6ecaaf48650e5e2247f655130e428cfa12d9ddb4f1530998c751a",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.lean.txt": "6e63b262b7e707be81afc988483982f961fd9437302e809aa69fa6e9bf322715",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.log": "e478e9c7e052bd753f156ea6690da5eeb91050d78c9018fabf60873e5a026813",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-54p258.json": "f98ba0bbef9f7078669c1466fee1c841325360cd5387fe37a9ba0dbd4c639e8c",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-54p258.lean.txt": "6e63b262b7e707be81afc988483982f961fd9437302e809aa69fa6e9bf322715",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-54p258.log": "3d945110d0d599052d19b1429f0e7d21be2f383029090ff20d63665cf5e96839",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-windows-memory-2048.json": "6333782f2e49eec5c7f20dd6b1a6cef84b7729a045735e6fdff263558f7b7c65",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-windows-memory-3072.json": "bfd1809fa6f9828f1bf41440c58471c00149226f12b95fed485bfbc782a588e4",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.json": "07a9de110aa6cfe60574dc70039128a3234125642bc631e1d4abdba39989eae4",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.lean.txt": "9c21eb36982909c7a4902c4906ae2686590beb58d0437edc6f6808668f9dfd0c",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.log": "adbc24ed685ff2cf1554c533f234f2df57b4cab0a7bed09a4dcc368ccc4fccfe",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-windows-memory-3072.json": "1e8ecebdda0ac572a983f54c570fb0ec0c7e3d1dd61337ead07a0f8c2df462ca",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-08bf69d96c6f-19p0.json": "1350423e746c3f6b701bedcf80436c3f5a001b761aa241562e4ffbd02bce2537",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-08bf69d96c6f-19p0.lean.txt": "08bf69d96c6ff3b58474b5008b9a8bdad5e356eedb6bf5f54e0cd99386358d2c",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-08bf69d96c6f-19p0.log": "4cee12c5815759ca532f404f74abc3e7b4dc5aa64bb80f168b4b3fd82d4fb5ec",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-56319332ec59-18p468.json": "6949c89a3f6f7665f15cbb0ee23e01d3316fdb5455ecbf12c0d904f31f4c619b",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-56319332ec59-18p468.lean.txt": "56319332ec5961ba266886c5b6a020e275b91bc8204a9a61c9d9788a06c80e0f",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-56319332ec59-18p468.log": "69383c01702c3b7f1c50ba2e8574bcb0edf00247c3efe98e02489d6204a63679",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-56319332ec59-windows-memory-4096.json": "976a5f5d3592e3d1390c94cf11f08e92e2a9d22d5ec4bda0db5276495e80bada",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-28p079.json": "76c0f08e6ff34778517129528447bc6c2320060fc07a90675dce9c5763057c64",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-28p079.lean.txt": "d4ad3bf66e26cf4b291e9153c8bc247abb1c3de7b77e5867773340b3f444a7d6",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-28p079.log": "2d67ca119c72b068ad03017d79fa377f1fa1bb7f2114d94a45bb028bcdaa81b4",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-51p045.json": "3bc19a32c99dc39b22954b3569f8267873f6c4257b89a6707aa7203cf500f542",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-51p045.lean.txt": "d4ad3bf66e26cf4b291e9153c8bc247abb1c3de7b77e5867773340b3f444a7d6",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-51p045.log": "f1113d2535a288124b2f573dbd4b9e28a2acddc91986bccb9f50b0da73b3c08e",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-windows-memory-3072.json": "9d7754857b9ba4b3543acf345d2ff4417c3bb824e1e36478047aff397e0b8a83",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerLifting-d4ad3bf66e26-windows-memory-4096.json": "d6f4110290977b82866abd4399bc6c133122edae4a4e6636b295f743dbfd3441",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-62f39f4b7786-16p764.json": "7e7b5ab6a644d324a3206fdd623758250dcbc20a77fdbd979882e0566f8f1d63",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-62f39f4b7786-16p764.lean.txt": "62f39f4b7786c436b87f6584138296496b1ee9afa21a70fac9616ca8a832e777",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-62f39f4b7786-16p764.log": "962060209f9c785316fcf26a9983737c5bd4348cd3a571b12779cd5fbfb47e14",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-62f39f4b7786-windows-memory-4096.json": "a1169c7d2dc1889f72db341bbc62d7de005e9fca50c205be568664f003dde99e",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-79e0c8b28364-17p372.json": "c14b599ab3d2e55140802c9165a830f5872821ef36dde9f0cac27f647607d6e6",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-79e0c8b28364-17p372.lean.txt": "79e0c8b28364bcbfea6a9c9466884ae19381038e320c2ac9fa902fca5a4e90ae",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-79e0c8b28364-17p372.log": "6b3c26e0e4caaadde3a6e9c5be4f2ab9b6c5559e8254497a7456674c3425d434",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerReconstruction-79e0c8b28364-windows-memory-4096.json": "dd91dd917ded00d98eeff8442bac98b9e55fcc934fe80cc962a99debd0da74f9"
+  },
+  "removedRedundantArtifactMaps": {
+    "removed": true,
+    "sha256": {
+      "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+      "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-54p258.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+      "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a"
+    },
+    "evidence": "Redundant development import-artifact maps removed; source snapshots, compiler records, logs and memory failures retained."
+  },
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/group-prime-power-audit-plan.json": "43cb640639094fd4ae5b4efa39f5903dad64df4161d461613f273fef18a190bb",
+    "outputs/research/mathematics/group-prime-power-draft-provenance.json": "bacfde6d27f1cefc562375c83b6bba54fc93841cb855f72608b1b722380ad79b",
+    "outputs/research/mathematics/group-prime-power-removed-map-hashes.json": "e8b547a74e582ccef5617c60b87eea3583e9f8c14c6fc7752ffad60aacef1d5e",
+    "outputs/research/mathematics/run_group_prime_power_source.py": "ca5223fe288c15ad7f3398bb477dc999934d6894f0e1c30211c5875a2236fcda",
+    "outputs/research/mathematics/run_group_prime_power_with_os_cap.py": "be1d0cc5dc15b275c371b9e34b89bc9fcb3475b522f37edfe42e7f98e97a24a5",
+    "outputs/research/mathematics/checkpoint_group_prime_power.py": "d5ce061e4b079e8c8b193f3839234cb9fcce3e75cbcf6ebe42369ff7f8e73cf7",
+    "docs/GROUP_PRIME_POWER_WORK.md": "f7b5cd293cfca51345af0c2e4e638ad1b13ca77f5801dc8770de17859cd95046",
+    "docs/benchmarks/group-prime-power-routes.json": "673920aa8cf9ab8e16139cf7d16589ceb512e3e22e2f971f4682062210567120"
+  },
+  "paper26ScopeSha256": "6b82c73d309bc94ae807f6b8472017d7935834e394e36a068ef388ddf495de9b",
+  "algorithmInput": "base, target, positive exact period, radix/exponent factors; no secret exponent input",
+  "completenessDomain": "Commutative group, base has exact positive order N, each radix >= 2 and radix^e divides N, factor LCM=N, target=g^x and 0<=x<N.",
+  "acceptedResultSoundnessDomain": "All inputs for which the guarded result returns some candidate.",
+  "failure": "Deterministic empty wrong-or-no-result event on the completeness domain; not an unconditional claim about arbitrary invalid inputs.",
+  "costUnit": "BSGS baby-table insertions and giant probes only; exponentiation/inversion/CRT and physical time are separate.",
+  "completeBSGSWork": "sum(e * 2 * ceilingWidth(radix))",
+  "allInputAttemptWork": "sum(e * (2 * ceilingWidth(radix) + 1))",
+  "exceptionalCases": [
+    "exponent zero",
+    "period one",
+    "empty factors for period one",
+    "overlapping factors with full LCM coverage",
+    "composite radices",
+    "invalid guards"
+  ],
+  "nativeProtocolCodeChanged": false,
+  "globalChallengeProjectBuilt": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "completeD1": true,
+  "completeD2": true,
+  "completeD3": true,
+  "completeD4": false,
+  "completeR104c1": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nextExecutionTask": "R10.4c.1/C1.D4"
+}

@@ -1,0 +1,9 @@
+{
+  "removed": true,
+  "sha256": {
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-54p258.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+    "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.setup.json": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a"
+  },
+  "evidence": "Redundant development import-artifact maps removed; source snapshots, compiler records, logs and memory failures retained."
+}

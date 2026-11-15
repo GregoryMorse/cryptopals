@@ -1,0 +1,35 @@
+{
+  "module": "GroupPrimePowerLifting",
+  "exitCode": 1,
+  "memoryCapMiB": 2048,
+  "seconds": 51.045,
+  "sourceSha256": "d4ad3bf66e26cf4b291e9153c8bc247abb1c3de7b77e5867773340b3f444a7d6",
+  "compilerSeconds": 51.037,
+  "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/GroupPrimePowerLifting.lean": "d4ad3bf66e26cf4b291e9153c8bc247abb1c3de7b77e5867773340b3f444a7d6",
+    "lean/AuditGroupPrimePowerScope.lean": "55d559eb787333da175f714a7cf341598cb34f8610a4d14abd6def333b1050df"
+  },
+  "importedArtifactSha256": {
+    "outputs/research/mathematics/group-prime-power-source/artifacts/GroupPrimePowerDigits.olean": "ea6f4ed387a7e3971e303934827dfd571461f8a994dd04b1fadd081c28cae5ad",
+    "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+    "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+    "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+    "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+    "lean/.lake/build/lib/lean/SquarefreeSourceGroupSearch.olean": "fc053ef9ad63c6fa31a5186fc6f6959a458f1de36338779581fe9da4f3fe5334",
+    "lean/.lake/build/lib/lean/FactoredGroupOrder.olean": "9df0987eaafe5b3f6ffa376a9813aac4f4c955bb5a5897e4cbc87473f4270a54"
+  },
+  "setupSha256": "ff2b3e005bac585610bd8298b501291cc714551106da06d04351c1943a323950",
+  "diagnosticLines": 111,
+  "explicitImportClosure": true,
+  "reusedPinnedDependencies": true,
+  "freshDependencyBuild": false
+}

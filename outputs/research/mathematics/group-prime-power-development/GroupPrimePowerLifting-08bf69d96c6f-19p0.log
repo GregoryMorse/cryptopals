@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:106:32: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localLog, valid] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:113:31: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [accepted] at returned
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

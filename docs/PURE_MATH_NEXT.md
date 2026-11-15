@@ -1,5 +1,13 @@
 # Remaining pure mathematics
 
+P26 digit-lifting repair packages **D1-D3 pass**: 21 universal Lean endpoints
+and matching isolated Python/C# arithmetic checks. The
+[component worksheet](GROUP_PRIME_POWER_WORK.md) leaves **C1.D4**, the complete
+four-paper result/domain map, open inside R10.4c.1. No parent unit closes here.
+The conservative open-gate allowance remains **6.5-14 focused hours plus
+build waits**, including the repair reserve; no new round or unit.
+
+
 **Current: R10.4c.1/C1, finite groups, coordinates and both signs.**
 **9 acceptance rounds / 28 pending units / 84 ordered actions**, out of
 34 registered units; the six R10.4b units are checked history. The
@@ -19,7 +27,7 @@ Execute the pending queue consecutively:
 
 | Round | Ordered work | Exit | Reuse-only focused hours |
 | --- | --- | --- | ---: |
-| R10.4c | .1 finite group search, coordinates and signs; .2 Schoof/SEA/eta; .3 changed domains, HNP/LLL/readout; .4 join | Thirteen-paper manifest | 1-3 |
+| R10.4c | .1 finite groups/digit lifting/coordinates/signs; .2 Schoof/SEA/eta; .3 lattices/readout; .4 join | Thirteen-paper manifest | 2-5 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge failure/domain rows; .3 errata | All-scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity/paper composition; .2 A6e.2 acceptance; .3 commit/build forecast | Complete complexity acceptance | 0.5-1 |
@@ -29,13 +37,13 @@ Execute the pending queue consecutively:
 | R11.4 | .1 release completeness; .2 isolated arithmetic/reference receipts; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 consistent ledgers; .2 exact delegated handoffs; .3 final math publication | Mathematical handoff | 0.5-1 |
 
-The allowance is **5.5-12 focused hours plus build waits**, low confidence
+The allowance is **6.5-14 focused hours plus build waits**, low confidence
 and conditional on reuse. Accepting R10.4b retires the final RC4/join reserve and the checked P22-E1 repair allowance. This is not measured effort or a deadline.
 An evidenced required omission gets an exact theorem/domain, dependencies,
 bounded repair and revised estimate. Final build waits are forecast from
 the deduplicated graph at R10.5/R11.1.
 
-Immediate order: C1 map P25-P27/P31 finite search and coordinate claims
+Immediate order: finish C1.D4, mapping P25-P27/P31 finite search and coordinate claims
 to exact declarations; C2 trace twists, ladders, both signs and complete
 finite/CRT domains; C3 validate the four-paper subset and repair an evidenced
 required omission before acceptance. Then R10.4c.2 reuses the closed

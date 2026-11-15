@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T16:55:15.324938+00:00",
+  "recordedAtUtc": "2026-11-15T17:06:17.422289+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 9,
   "remainingWorkUnits": 28,
   "provisionalFocusedHours": [
-    5.5,
-    12
+    6.5,
+    14
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -94,13 +94,14 @@
         "docs/benchmarks/paper-scope-p16-p24.json"
       ],
       "focusedHours": [
-        0.25,
-        0.75
+        1.25,
+        2.75
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/MATHEMATICAL_GAPS.md",
-        "docs/CURVE_COUNTER_PARAMETERS_WORK.md"
+        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
+        "docs/GROUP_PRIME_POWER_WORK.md"
       ],
       "requiredStatements": [
         "Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.",
@@ -129,7 +130,17 @@
           "action": "Check deterministic completion or the named walk law and finite exhaustion bound; repair a missing pure-math implication before publishing the four-ID manifest."
         }
       ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor."
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "requiredMathematicalRepair": {
+        "id": "P26-prime-power-digits",
+        "worksheet": "docs/GROUP_PRIME_POWER_WORK.md",
+        "additionalFocusedHours": [
+          1,
+          2
+        ],
+        "status": "pending",
+        "reason": "Existing square-free/complete-projection routes do not implement general prime-power digit lifting."
+      }
     },
     {
       "task": "R10.4c.2",
@@ -1358,7 +1369,29 @@
     {
       "id": "C1",
       "status": "pending",
-      "action": "Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises."
+      "action": "Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises.",
+      "repairSteps": [
+        "Prove the general base-q prefix and digit projection invariants.",
+        "Prove the bounded source-shaped digit-lifting loop and its complete finite cost.",
+        "Compose computed prime-power residues with manual CRT and matching isolated arithmetic routes.",
+        "Validate complete P25-P27/P31 scope, including the new general variant, before acceptance."
+      ],
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/group-prime-power-proofs.json",
+        "sha256": "aa58887682b7816163cb3716dfa2418f378675bcfa668625472e583fda503ae3",
+        "acceptanceField": "completeD3"
+      },
+      "repairProgress": {
+        "checked": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "pending": [
+          "D4"
+        ],
+        "nextAction": "C1.D4: extract the P25/P26/P27/P31 required result/domain rows and exact checked declarations, including the new lifting component, before accepting C1 and proceeding to C2/C3."
+      }
     },
     {
       "id": "C2",

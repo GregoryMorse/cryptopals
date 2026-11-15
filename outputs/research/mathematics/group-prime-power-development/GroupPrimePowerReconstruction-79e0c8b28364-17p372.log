@@ -1,0 +1,46 @@
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:117:2: error: unsolved goals
+case neg
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period candidate : ℕ
+state : SubgroupCrt57.State
+same : ¬state.2 = period
+returned : none = some candidate
+⊢ candidate < period ∧ base ^ candidate = target
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:142:4: error: unsolved goals
+case neg
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period candidate : ℕ
+factors : List Factor
+trivial : period = 1
+targetOne : ¬target = 1
+returned : none = some candidate
+⊢ candidate < period ∧ base ^ candidate = target
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:146:8: error: Type mismatch: After simplification, term
+  returned
+ has type
+  @Eq (Option ℕ)
+    (if True ∧ True then
+        ((assemble base target period factors).1.bind (release base target period),
+          (assemble base target period factors).2)
+      else (none, 0)).1
+    (some candidate)
+but is expected to have type
+  @Eq (Option ℕ) ((assemble base target period factors).1.bind (release base target period)) (some candidate)
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:149:4: error: unsolved goals
+case neg
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period candidate : ℕ
+factors : List Factor
+trivial : ¬period = 1
+admitted : ¬(0 < period ∧ List.foldl Nat.lcm 1 (moduli factors) = period)
+returned : none = some candidate
+⊢ candidate < period ∧ base ^ candidate = target

@@ -10,6 +10,18 @@ includes calibration rejection and wrong/no release. All cached arithmetic
 passes with zero new queries. The visually confirmed SAC 2011 algebra
 error P22-E1 is corrected and Lean proved. Published baseline stays 8,691.
 
+The P26 audit found a required general prime-power digit-lifting omission.
+The [bounded repair](GROUP_PRIME_POWER_WORK.md) proves the digit invariant,
+complete loop/work and manual CRT composition, with matching arithmetic
+routes. It adds a 1-2-hour reserve inside .1; no new round or unit. The
+old square-free and projected-search routes remain accepted.
+
+**D1-D3 now pass:** 21 new universal Lean endpoints and matching isolated
+Python/C# arithmetic checks are pinned in the
+[component receipt](benchmarks/group-prime-power-proofs.json).
+The current bounded action is **C1.D4**, the four-paper result/domain map;
+then C2 and C3 finish .1. No parent gate or pending unit closes at a component.
+
 **Next: R10.4c.1/C1**, finite group search, coordinates and both signs,
 then the accepted Schoof/SEA/eta scope and lattice-domain review in order.
 
@@ -115,7 +127,7 @@ additional P15 repairs and the P16-P24 round now pass. The former RC4/join
 1-1.5-hour reserve is retired. The newly evidenced P22-E1 repair registered
 an additional 0.25-0.5-hour allowance; its seven checked lemmas and exact
 scope acceptance also retire that repair reserve. The remaining reuse-only
-allowance is **5.5-12 focused hours plus build waits**, low confidence.
+allowance is **6.5-14 focused hours plus build waits**, low confidence.
 It is not measured elapsed work or a completion deadline. Required new
 mathematics must get its own quantified repair and explicit reforecast.
 
@@ -218,7 +230,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 
 | Round | Focused hours allowed | Dominant uncertainty |
 | --- | ---: | --- |
-| R10.4c | 1–3 | Thirteen mappings, signs, orders and lattice domains |
+| R10.4c | 2–5 | Thirteen mappings, signs, orders and lattice domains |
 | R10.4d | 0.75–1.5 | Six mappings, factorization/rank/fault mathematics |
 | R10.4e | 0.75–1.5 | Exact 43-ID coverage, errata and reliability split |
 | R10.5 | 0.5–1 | Complete complexity/paper acceptance audit |
@@ -227,7 +239,7 @@ No exhaustive RC4 or expensive literal replay is scheduled.
 | R11.3 | 0.5–1 plus build | Fresh combined compile/audit; build duration not yet forecast |
 | R11.4 | 0.5–1 | Release pins and targeted native arithmetic |
 | R11.5 | 0.5–1 | All ledgers and exact delegated handoff |
-| **Total** | **5.5–12 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
+| **Total** | **6.5–14 plus build waits** | Low confidence; assumes reuse of checked mathematics; build waits forecast after deduplication |
 
 ### Build waits, aggressive execution and forecast limits
 
@@ -253,8 +265,8 @@ rounds. Complete consecutive accepted rounds in sustained sessions.
 Execute each row through its complete acceptance gate, then immediately
 continue to the next. Save component receipts and commits while a larger
 gate is open. Do not end an execution round at a helper lemma or a short
-compiler run. The current 5.5-12-hour allowance follows
-complete P16-P24 acceptance. Update it at each subsequent round exit; unexpected
+compiler run. The current 6.5-14-hour allowance includes the explicit
+P26 repair reserve. Update it at each subsequent round exit; unexpected
 required proofs get a separate bounded repair. Continue independent
 inspection during owned build waits and retain checked progress across
 context boundaries.

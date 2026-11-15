@@ -1,0 +1,116 @@
+{
+  "modules": [
+    "GroupPrimePowerDigits",
+    "GroupPrimePowerLifting",
+    "GroupPrimePowerReconstruction"
+  ],
+  "auditModule": "AuditGroupPrimePowerScope",
+  "theoremNames": [
+    "Cryptopals.GroupPrimePowerDigits.digit_update",
+    "Cryptopals.GroupPrimePowerDigits.digit_lt",
+    "Cryptopals.GroupPrimePowerDigits.prefix_lt",
+    "Cryptopals.GroupPrimePowerDigits.quotient_block",
+    "Cryptopals.GroupPrimePowerDigits.lower_power_divides",
+    "Cryptopals.GroupPrimePowerDigits.remainder_cancel",
+    "Cryptopals.GroupPrimePowerDigits.projected_digit",
+    "Cryptopals.GroupPrimePowerLifting.lift_cost_le",
+    "Cryptopals.GroupPrimePowerLifting.lift_recovers",
+    "Cryptopals.GroupPrimePowerLifting.local_log_sound",
+    "Cryptopals.GroupPrimePowerLifting.local_log_recovers",
+    "Cryptopals.GroupPrimePowerLifting.local_log_cost_le",
+    "Cryptopals.GroupPrimePowerReconstruction.collection_cost_le",
+    "Cryptopals.GroupPrimePowerReconstruction.complete_collection",
+    "Cryptopals.GroupPrimePowerReconstruction.valid_moduli",
+    "Cryptopals.GroupPrimePowerReconstruction.assembled_result",
+    "Cryptopals.GroupPrimePowerReconstruction.release_sound",
+    "Cryptopals.GroupPrimePowerReconstruction.release_exact",
+    "Cryptopals.GroupPrimePowerReconstruction.solve_sound",
+    "Cryptopals.GroupPrimePowerReconstruction.complete_reconstruction",
+    "Cryptopals.GroupPrimePowerReconstruction.solve_cost_le"
+  ],
+  "order": [
+    "GroupPrimePowerDigits",
+    "BoundedDiscreteLog",
+    "ExecutableBoundedLog",
+    "IncrementalBabyTable",
+    "BoundedSearchBudget",
+    "SquarefreeSourceGroupSearch",
+    "FactoredGroupOrder",
+    "GroupPrimePowerLifting",
+    "SubgroupArithmetic57",
+    "SubgroupCrt57",
+    "FactoredPowerReconstruction",
+    "GroupPrimePowerReconstruction",
+    "AuditGroupPrimePowerScope"
+  ],
+  "graph": {
+    "AuditGroupPrimePowerScope": [
+      "GroupPrimePowerDigits",
+      "GroupPrimePowerLifting",
+      "GroupPrimePowerReconstruction"
+    ],
+    "GroupPrimePowerDigits": [],
+    "GroupPrimePowerLifting": [
+      "GroupPrimePowerDigits",
+      "SquarefreeSourceGroupSearch",
+      "FactoredGroupOrder"
+    ],
+    "SquarefreeSourceGroupSearch": [
+      "BoundedSearchBudget"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog"
+    ],
+    "BoundedDiscreteLog": [],
+    "FactoredGroupOrder": [
+      "BoundedSearchBudget"
+    ],
+    "GroupPrimePowerReconstruction": [
+      "GroupPrimePowerLifting",
+      "FactoredPowerReconstruction"
+    ],
+    "FactoredPowerReconstruction": [
+      "FactoredGroupOrder",
+      "SubgroupCrt57"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57"
+    ],
+    "SubgroupArithmetic57": []
+  },
+  "sourceSha256": {
+    "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/GroupPrimePowerLifting.lean": "f4a9f59cc7573359664531db5d125f754a0440e35fea5fbcae88f29f8c0f6ba7",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb",
+    "lean/GroupPrimePowerReconstruction.lean": "5bf9e484e1567073fb56b5216d331c97ad4194c2158f68a27f8135848f1762be",
+    "lean/AuditGroupPrimePowerScope.lean": "afd394e0f24782f084fab10649bbd567afea5f54a4af326ecb292b9771893523"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/SquarefreeSourceGroupSearch.lean": "0362809df76ae89c28673f2e93f20d4a4bedccd209d9f41c31588712017049db",
+    "lean/FactoredGroupOrder.lean": "f1d9df65ccb18909c77d2d16774bef568d4c1e76706dd74fc984159d63f5b4af",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/FactoredPowerReconstruction.lean": "612b229290db0cec13e36ea047dde31a1ad538a6d19e16225a76166ba3778ebb"
+  }
+}

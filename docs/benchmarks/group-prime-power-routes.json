@@ -1,0 +1,50 @@
+{
+  "recordedAtUtc": "2026-11-15T17:30:30.308587+00:00",
+  "passed": true,
+  "pureArithmeticOnly": true,
+  "sourceSha256": {
+    "Python/Set8/number_theory.py": "b6a3e8d60f6ae836b370b371d2de9a0fdf289cfcdee828c95667e5821dda62ef",
+    "CSharp/Set8/NumberTheory.cs": "6655007d280c5d2ec5aee66e17b73d0d8c70d42111e98a4273234edb2089c105",
+    "CSharp/Set8/OrderCertificate.cs": "9eec9cf7cc0a1491c3f79fbc440c822403332ea4e84c2248bd5481376eef4124",
+    "CSharp/NuGet.Config": "15ba1d1915b1944909ebb32a70c2c3a004e33686dedb07252f2fe52168ec5109",
+    "scripts/check_prime_power_group_routes.py": "a3597c18792e45e59665d2c7d28fbbc618fec6fb5e5fe656812c8848559f3dc8"
+  },
+  "caseCount": 6280,
+  "pythonReconstructions": 12560,
+  "pythonLocalResidues": 24912,
+  "csharp": {
+    "passed": true,
+    "cases": 12560,
+    "localCases": 24912,
+    "invalid": 16,
+    "wideLastProbeRejections": 2,
+    "sourceFiles": 2,
+    "globalChallengeProjectBuilt": false
+  },
+  "manualPythonNativeHelpersDenied": true,
+  "extractedRootMethodSha256": {
+    "IntegerSqrt": "0bb236b5f8aa65b56533a536f02af3aacb358a0ebb8767d8ee7f3945c9a6d7bd",
+    "IntegerSqrtManual": "325a01f15a94265db988cfadccda9073372769f7fbbb68bf7e94b0d9ebedf6ab",
+    "IntegerSqrtFrom": "fb0b736c51ce2c9d0ac861acefc86f0c9705d3bbd22e400a55de59f92c45c815"
+  },
+  "rootExtractionScope": "Literal method blocks after text newline normalization; no curve, primality, protocol or protected source is compiled.",
+  "inputSha256": "6ebeb4102e4bca1634bc265b4a547180eb865a7487249f4a1d8e8a698c4ef2ba",
+  "harnessSha256": "e359bfedf4e8416461acbd579cc1f91ce8754640837bfb3afdd4eafe4c356d7c",
+  "compilerLogSha256": {
+    "restore": "e451b86e6d8bf844053025ce72e263313e1c9a5053bc9e015f2ca42019d1b09d",
+    "build": "903c081e6418e8335c100ed7951ecc74de35e2ab931587c5120919273423c8fa",
+    "run": "b05ea1cb6bf2992fd563fd35eaf5cc60f7fc24e327175d3a3a777df344edb2a5"
+  },
+  "compilerSummary": "Isolated two-source arithmetic build; warnings treated as errors.",
+  "wideProbe": {
+    "base": "37",
+    "target": "1803725961598854702",
+    "modulus": "2305843009213693951",
+    "exactOrder": "2305843009213693950",
+    "firstExcludedExponent": 2147488281
+  },
+  "globalChallengeProjectBuilt": false,
+  "protectedSourceCompiled": false,
+  "temporaryHarnessAndInputsRemoved": true,
+  "completeGoal": false
+}

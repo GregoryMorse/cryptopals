@@ -1,8 +1,8 @@
 """Small, explicit number-theory tools used by the Set 8 attacks.
 
-The implementations here are intentionally visible.  Python's three-argument
-``pow`` supplies modular exponentiation, but CRT, exact-order generation,
-Pohlig--Hellman's small subgroup step, and Pollard's kangaroo are ours.
+The manual routes use visible integer arithmetic, Newton roots and modular
+square-and-multiply. Efficient ``pow``, gcd and integer-root alternatives
+remain available beside the manual CRT, finite-group and digit-lifting routes.
 """
 
 from collections.abc import Callable, Iterable
@@ -259,8 +259,102 @@ def pohlig_hellman_squarefree(
                 manual=manual,
             )
         )
-    result, period = crt(residues, factor_tuple)
+    result, period = crt(residues, factor_tuple, manual=manual)
     if period != prime - 1 or power(base, result, prime) != target % prime:
+        raise ArithmeticError("Pohlig-Hellman reconstruction failed")
+    return result
+
+
+def prime_power_log(
+    base: int,
+    target: int,
+    modulus: int,
+    order: int,
+    radix: int,
+    exponent: int,
+    *,
+    manual: bool = False,
+) -> int:
+    """Lift an exponent modulo ``radix**exponent`` in a known-order group.
+
+    The radix may be composite; prime radices give Pohlig--Hellman. The
+    supplied order must be exact for completeness. Every return verifies
+    the projected group equation even when that input promise is wrong.
+    """
+    if modulus <= 1 or order <= 0 or radix < 2 or exponent < 0:
+        raise ValueError("invalid prime-power logarithm domain")
+    base, target = base % modulus, target % modulus
+    divisor = gcd_manual if manual else gcd
+    if divisor(base, modulus) != 1 or divisor(target, modulus) != 1:
+        raise ValueError("logarithm requires group units")
+    prime_power = 1
+    for _ in range(exponent):
+        prime_power *= radix
+    if order % prime_power:
+        raise ValueError("prime power must divide the group order")
+    power = pow_mod_manual if manual else pow
+    gamma = power(base, order // radix, modulus)
+    residue, place = 0, 1
+    for _ in range(exponent):
+        next_place = place * radix
+        corrected = target * inverse(power(base, residue, modulus), modulus) % modulus
+        projected = power(corrected, order // next_place, modulus)
+        digit = baby_step_giant_step(gamma, projected, radix, modulus, manual=manual)
+        residue += digit * place
+        place = next_place
+    cofactor = order // prime_power
+    if not 0 <= residue < prime_power or power(
+        power(base, cofactor, modulus), residue, modulus
+    ) != power(target, cofactor, modulus):
+        raise ArithmeticError("prime-power reconstruction failed")
+    return residue
+
+
+def pohlig_hellman(
+    base: int,
+    target: int,
+    modulus: int,
+    order: int,
+    factors: Iterable[tuple[int, int]],
+    *,
+    manual: bool = False,
+) -> int:
+    """General digit lifting plus manual CRT, with an explicit exact order.
+
+    Positive prime powers normally form the factorization. Redundant or
+    overlapping radix powers are supported when their LCM is ``order``.
+    The efficient power/gcd routes remain beside the manual proof route.
+    """
+    if modulus <= 1 or order <= 0:
+        raise ValueError("invalid finite-group logarithm domain")
+    base, target = base % modulus, target % modulus
+    divisor = gcd_manual if manual else gcd
+    if divisor(base, modulus) != 1 or divisor(target, modulus) != 1:
+        raise ValueError("logarithm requires group units")
+    if order == 1:
+        if target != 1:
+            raise ValueError("target is outside the trivial subgroup")
+        return 0
+    factor_tuple = tuple(factors)
+    moduli: list[int] = []
+    period = 1
+    for radix, exponent in factor_tuple:
+        if radix < 2 or exponent < 0:
+            raise ValueError("invalid radix power")
+        prime_power = 1
+        for _ in range(exponent):
+            prime_power *= radix
+        moduli.append(prime_power)
+        period = period // divisor(period, prime_power) * prime_power
+    if period != order:
+        raise ValueError("radix powers must cover the complete group order")
+    residues = [
+        prime_power_log(base, target, modulus, order, radix, exponent, manual=manual)
+        for radix, exponent in factor_tuple
+    ]
+    result, recovered_period = crt(residues, moduli, manual=manual)
+    power = pow_mod_manual if manual else pow
+    if recovered_period != order or power(base, result, modulus) != target:
         raise ArithmeticError("Pohlig-Hellman reconstruction failed")
     return result
 

@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:116:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:139:4: error: Dependent elimination failed: Failed to solve equation
+  some candidate =
+    match (assemble base target period factors).1, release base target period with
+    | none, x => none
+    | some a, f => f a
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:140:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:156:11: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.95 = ?m.95
+but is expected to have type
+  True
+in the application
+  And.intro rfl
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerReconstruction.lean:162:11: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.113 = ?m.113
+but is expected to have type
+  True
+in the application
+  And.intro rfl

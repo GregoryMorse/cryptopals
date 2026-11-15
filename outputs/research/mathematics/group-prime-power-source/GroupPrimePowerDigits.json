@@ -1,0 +1,20 @@
+{
+  "module": "GroupPrimePowerDigits",
+  "exitCode": 0,
+  "memoryCapMiB": 2048,
+  "seconds": 9.55,
+  "sourceSha256": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+  "compilerSeconds": 9.55,
+  "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+  "sourceStableDuringCompilation": true,
+  "projectDependencySha256": {
+    "lean/GroupPrimePowerDigits.lean": "f1e522b0a2fd206ff7c7e237ca6b626eed4e7f2343187818d43a17a5564fc04f",
+    "lean/AuditGroupPrimePowerScope.lean": "35a9714687687b4c7f4c7d5869da7f4e2ecdf5430883b1448c97a669cfc773e8"
+  },
+  "importedArtifactSha256": {},
+  "setupSha256": "37851913bbc2e2470c14f5a07b33ce6ca027e5cf78b8a33cfb9691edaea7bc4a",
+  "diagnosticLines": 0,
+  "explicitImportClosure": true,
+  "reusedPinnedDependencies": true,
+  "freshDependencyBuild": false
+}

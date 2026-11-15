@@ -1,0 +1,15 @@
+{
+  "correctedDraftCopies": [
+    {
+      "path": "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-6e63b262b7e7-4p79.lean.txt",
+      "exactSourceSha256": "6e63b262b7e707be81afc988483982f961fd9437302e809aa69fa6e9bf322715",
+      "method": "Reconstructed from retained edits and checked against the original source fingerprint; not an original pre-edit capture."
+    },
+    {
+      "path": "outputs/research/mathematics/group-prime-power-development/GroupPrimePowerDigits-9c21eb369829-17p753.lean.txt",
+      "exactSourceSha256": "9c21eb36982909c7a4902c4906ae2686590beb58d0437edc6f6808668f9dfd0c",
+      "method": "Reconstructed from retained edits and checked against the original source fingerprint; not an original pre-edit capture."
+    }
+  ],
+  "archiveNowCapturesSourceBeforeEdits": true
+}

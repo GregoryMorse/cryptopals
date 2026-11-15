@@ -1,0 +1,111 @@
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:15:53: error: unexpected token 'prefix'; expected ')'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:15:62: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:16:23: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:20:9: error: unexpected token 'prefix'; expected term
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:20:16: error: unexpected token '=>'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:20:32: error: unexpected token ','; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:21:30: error: unexpected token '=>'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:23:58: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:28:29: error: unexpected token '+'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:31:74: error: unexpected token 'prefix'; expected ')'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:31:83: error: unexpected identifier; expected prec
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:32:67: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:34:47: error: unexpected token 'with'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:38:58: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:40:60: error: unexpected token ')'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:45:43: error: unexpected token '+'; expected ':'
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:60:9: error: unsolved goals
+case zero
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period radix exponent : ℕ
+periodPositive : 0 < period
+radixValid : 2 ≤ radix
+exactOrder : orderOf base = period
+targetValue : target = base ^ exponent
+index : ℕ
+divides : radix ^ (index + 0) ∣ period
+⊢ sorry.1 = some (exponent % radix ^ index) ∧ sorry.2 ≤ 0
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:76:9: error(lean.unknownIdentifier): Unknown identifier `digitTarget`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:87:8: error: linarith failed to find a contradiction
+case succ.right
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period radix exponent : ℕ
+periodPositive : 0 < period
+radixValid : 2 ≤ radix
+exactOrder : orderOf base = period
+targetValue : target = base ^ exponent
+remaining : ℕ
+ih :
+  ∀ (index : ℕ),
+    radix ^ (index + remaining) ∣ period →
+      (liftFrom base target (base ^ (period / radix)) period radix remaining index (exponent % radix ^ index)).1 =
+          some (exponent % radix ^ (index + remaining)) ∧
+        (liftFrom base target (base ^ (period / radix)) period radix remaining index (exponent % radix ^ index)).2 ≤
+          remaining * (2 * SquarefreeSourceGroupSearch.ceilingWidth radix)
+index : ℕ
+divides : radix ^ (index + (remaining + 1)) ∣ period
+positive : 0 < radix
+powerDivides : radix ^ (index + 1) ∣ period
+radixDivides : radix ∣ period
+gammaOrder : orderOf (base ^ (period / radix)) = radix
+projection :
+  (target / base ^ (exponent % radix ^ index)) ^ (period / radix ^ (index + 1)) =
+    (base ^ (period / radix)) ^ (exponent / radix ^ index % radix)
+first :
+  (SquarefreeSourceGroupSearch.search (base ^ (period / radix)) sorry radix).1 =
+      some (exponent / radix ^ index % radix) ∧
+    (SquarefreeSourceGroupSearch.search (base ^ (period / radix)) sorry radix).2 ≤
+      2 * SquarefreeSourceGroupSearch.ceilingWidth radix
+tail :
+  (liftFrom base target (base ^ (period / radix)) period radix remaining (index + 1)
+          (exponent % radix ^ (index + 1))).1 =
+      some (exponent % radix ^ (index + 1 + remaining)) ∧
+    (liftFrom base target (base ^ (period / radix)) period radix remaining (index + 1)
+          (exponent % radix ^ (index + 1))).2 ≤
+      remaining * (2 * SquarefreeSourceGroupSearch.ceilingWidth radix)
+nextIndex : index + 1 + remaining = index + (remaining + 1)
+tailCost :
+  (liftFrom base target (base ^ (period / radix)) period radix remaining (index + 1)
+        (exponent % radix ^ (index + 1))).2 ≤
+    remaining * (2 * SquarefreeSourceGroupSearch.ceilingWidth radix)
+a✝ : (remaining + 1) * (2 * SquarefreeSourceGroupSearch.ceilingWidth radix) < sorry.2
+⊢ False
+failed
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:60:23: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:60:61: warning: This simp argument is unused:
+  le_refl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [liftFrom, Nat.add_zero, Nat.zero_mul, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:60:70: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [liftFrom, Nat.add_zero, Nat.zero_mul, le_refl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:85:38: warning: This simp argument is unused:
+  GroupPrimePowerDigits.digit_update
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [liftFrom, first.1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:114:8: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:115:2: error: No goals to be solved
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:142:16: error(lean.unknownIdentifier): Unknown identifier `lift_cost_le`
+D:\Source\Repos\cryptopals\lean\GroupPrimePowerLifting.lean:141:71: error: unsolved goals
+G : Type u_1
+inst✝¹ : CommGroup G
+inst✝ : DecidableEq G
+base target : G
+period radix exponent : ℕ
+⊢ (localLog base target period radix exponent).2 ≤ exponent * (2 * SquarefreeSourceGroupSearch.ceilingWidth radix + 1)

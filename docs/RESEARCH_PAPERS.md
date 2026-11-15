@@ -2833,6 +2833,23 @@ Integer Newton roots have a separate manual implementation, exact-floor
 theorem and logarithmic iteration bound. These are mathematical results;
 the remaining protocol and host adapters stay open in parent rows 23–24.
 
+**2026-11-15 general digit-lifting supplement:** the missing prime-power
+variant is now implemented in both shared arithmetic helpers, beside the
+square-free and efficient reference routes. Three new Lean modules prove
+the computed prefix invariant, every order-`q` digit, the complete bounded
+loop and manual CRT reconstruction. The secret exponent is a correctness
+witness, never a program input. The theorem permits any radix at least
+two and overlapping factors whose LCM covers the exact base order;
+prime-power factorization gives the paper's specialization. Trivial
+order, exponent zero, rejection and final verification are included.
+The complete source uses at most `sum(e * 2 * ceilingWidth(q))` BSGS
+table/probe iterations; modular powers, inverses, CRT and physical time
+are separate cost units. All 21 exact names pass the standard-axiom audit,
+and both language routes pass isolated arithmetic parity checks. See the
+[component worksheet](GROUP_PRIME_POWER_WORK.md) and
+[proof receipt](benchmarks/group-prime-power-proofs.json). This supplements
+the historical scope above; the complete four-paper scope unit remains open.
+
 ### P27 — Antipa et al.: invalid-curve validation
 
 Adrian Antipa, Daniel Brown, Alfred Menezes, René Struik and Scott

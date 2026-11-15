@@ -103,6 +103,14 @@ def check_execution_contracts(ids, pending, allowances):
                 assert sha256(file.read_bytes()).hexdigest() == component['sha256']
                 evidence = json.loads(file.read_text(encoding='utf8'))
                 assert evidence['passed'] and evidence[component['acceptanceField']] and not evidence['completeGoal']
+            if step.get('repairProgress'):
+                progress = step['repairProgress']
+                assert len(progress['nextAction']) >= 100
+                assert progress['pending'] and not set(progress['checked']).intersection(progress['pending'])
+                assert step.get('checkedComponent')
+                component_evidence = json.loads((ROOT / step['checkedComponent']['receipt']).read_text(encoding='utf8'))
+                assert all(component_evidence['complete' + package] for package in progress['checked'])
+                assert all(not component_evidence['complete' + package] for package in progress['pending'])
             if step['status'] == 'checked':
                 assert not pending_internal, 'Skipped unfinished internal substep'
                 from hashlib import sha256

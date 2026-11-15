@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Reuse-only focused hours |
 | --- | ---: | ---: |
-| R10.4c | 4 | 1.00–3.00 |
+| R10.4c | 4 | 2.00–5.00 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **28** | **5.5–12 plus build waits** |
+| **Total** | **28** | **6.5–14 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -70,6 +70,23 @@ the user-approved population hypothesis and cached evidence; no exhaustive
 experiment is scheduled. Closed Schoof/SEA constructions are reused unless
 exact contrary evidence identifies a required omission.
 
+## Current component and next action
+
+The current work unit is **R10.4c.1**. Its internal
+steps below do not replace or close the registered acceptance unit.
+
+**C1 (pending):** Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises.
+
+Checked component: [docs/benchmarks/group-prime-power-proofs.json](benchmarks/group-prime-power-proofs.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
+
+Repair packages already checked: D1, D2, D3.
+**Next bounded action:** C1.D4: extract the P25/P26/P27/P31 required result/domain rows and exact checked declarations, including the new lifting component, before accepting C1 and proceeding to C2/C3.
+
+**C2 (pending):** Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly.
+
+**C3 (pending):** Validate all four paper scopes, exact source/name/evidence pins and complete exhaustion domains, repairing an evidenced required mathematical omission before acceptance.
+
 ## Ordered round instructions
 
 ### R10.4c — papers P25–P36 plus P30a
@@ -78,9 +95,9 @@ exact contrary evidence identifies a required omission.
 
 **Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`.
 
-**Reuse-only allowance:** 0.25–0.75 focused hours.
+**Reuse-only allowance:** 1.25–2.75 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/GROUP_PRIME_POWER_WORK.md`.
 
 **Required mathematical or publication obligations:**
 

@@ -77,8 +77,25 @@ def render() -> str:
         'the user-approved population hypothesis and cached evidence; no exhaustive',
         'experiment is scheduled. Closed Schoof/SEA constructions are reused unless',
         'exact contrary evidence identifies a required omission.', '',
-        '## Ordered round instructions', '',
+        '## Current component and next action', '',
+        f'The current work unit is **{contracts["currentUnitTask"]}**. Its internal',
+        'steps below do not replace or close the registered acceptance unit.', '',
     ])
+    for step in contracts['currentUnitSubsteps']:
+        lines.extend([f'**{step["id"]} ({step["status"]}):** {step["action"]}', ''])
+        component = step.get('checkedComponent')
+        if component:
+            lines.extend([
+                f'Checked component: [{component["receipt"]}]({component["receipt"].removeprefix("docs/")}).',
+                'Its exact acceptance field and fingerprint are pinned in the contracts.', '',
+            ])
+        if step.get('repairProgress'):
+            progress = step['repairProgress']
+            lines.extend([
+                'Repair packages already checked: ' + ', '.join(progress['checked']) + '.',
+                '**Next bounded action:** ' + progress['nextAction'], '',
+            ])
+    lines.extend(['## Ordered round instructions', ''])
     for round_id in contracts['roundOrder']:
         lines.extend([f'### {round_id} — {titles[round_id]}', ''])
         for row in rows:

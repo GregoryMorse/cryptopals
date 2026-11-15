@@ -1,0 +1,25 @@
+'Cryptopals.GroupPrimePowerDigits.digit_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerDigits.digit_lt' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.prefix_lt' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.quotient_block' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.lower_power_divides' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.remainder_cancel' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerDigits.projected_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerLifting.lift_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerLifting.lift_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerLifting.local_log_sound' depends on axioms: [propext]
+'Cryptopals.GroupPrimePowerLifting.local_log_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerLifting.local_log_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.collection_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.complete_collection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.valid_moduli' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.assembled_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.release_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.release_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.solve_sound' depends on axioms: [propext, Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.complete_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.GroupPrimePowerReconstruction.solve_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
