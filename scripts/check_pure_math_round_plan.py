@@ -164,6 +164,27 @@ def check_execution_contracts(ids, pending, allowances):
     assert pending_internal
     assert contracts['currentUnitTask'] == pending[0]
     assert contracts['currentInternalTask'] == pending[0] + '/' + pending_internal[0]
+    if pending[0] == 'R10.4d.1' and rows[0].get('requiredMathematicalRepairs'):
+        repair, = rows[0]['requiredMathematicalRepairs']
+        assert repair['id'] == 'R39-R1' and (ROOT/repair['worksheet']).is_file()
+        assert [packet['id'] for packet in repair['rounds']] == ['R39-R1.1','R39-R1.2','R39-R1.3']
+        assert [sum(Decimal(str(packet['focusedHours'][i])) for packet in repair['rounds']) for i in range(2)] == list(map(lambda v:Decimal(str(v)),repair['initialFocusedHours']))
+        pending_repairs = []
+        for packet in repair['rounds']:
+            assert len(packet['statement']) >= 100
+            if packet['status'] == 'checked':
+                assert not pending_repairs, 'Skipped an unfinished computed-controller repair'
+                file = ROOT/packet['receipt']
+                assert sha256(file.read_bytes()).hexdigest() == packet['receiptSha256']
+                proof = json.loads(file.read_text(encoding='utf8'))
+                assert proof['passed'] and proof[packet['acceptanceField']] and not proof['completeGoal']
+            else:
+                assert packet['status'] == 'pending'
+                pending_repairs.append(packet)
+        remaining = [sum(Decimal(str(packet['focusedHours'][i])) for packet in pending_repairs) for i in range(2)]
+        assert remaining == list(map(lambda v:Decimal(str(v)),repair['focusedHours']))
+        assert repair['status'] == ('pending' if pending_repairs else 'checked')
+        assert [Decimal(str(rows[0]['baseFocusedHours'][i]))+remaining[i] for i in range(2)] == list(map(lambda v:Decimal(str(v)),rows[0]['focusedHours']))
     if pending[0] == 'R10.4c.2':
         repairs = rows[0]['requiredMathematicalRepairs']
         assert len(repairs) == 1 and repairs[0]['id'] == 'P29-R1'

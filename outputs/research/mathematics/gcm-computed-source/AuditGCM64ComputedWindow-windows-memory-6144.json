@@ -1,0 +1,8 @@
+{
+  "module": "AuditGCM64ComputedWindow",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4174.539,
+  "peakProcessMemoryMiB": 4124.066
+}

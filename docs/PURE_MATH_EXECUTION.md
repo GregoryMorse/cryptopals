@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4d | 3 | 0.75–1.50 |
+| R10.4d | 3 | 1.75–3.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
 | R11.1 | 3 | 0.5–1.0 |
@@ -59,7 +59,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **24** | **4.5–9 plus build waits** |
+| **Total** | **24** | **5.5–11 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -112,7 +112,13 @@ a named, quantified repair at its current gate; accepted work stays accepted.
 The current work unit is **R10.4d.1**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key.
+**F1 (pending):** Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key. Required repair R39-R1 first connects the computed kernel to the actual window/scan, then derives first-accepted rank progress and the complete finite controller; no successful rank trace replaces those proofs.
+
+Checked component: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/gcm-computed-window-proofs.json).
+Its exact acceptance field and fingerprint are pinned in the contracts.
+
+Repair packages already checked: R39R1_1.
+**Next bounded action:** R39-R1.2: prove the actual counted first-accepted bounded scan returns an informative nonzero public effect, preserves the true candidate vector and yields a new independent equation; the complete finite rank controller and terminal readout remain required in R39-R1.3.
 
 **F2 (pending):** Inspect actual packed binary row provenance, forced-row effects, elimination/nullspace and complete rank acquisition or its explicit finite probability law; retain zero/inseparable and truncated-tag conventions before claiming recovery.
 
@@ -133,9 +139,9 @@ steps below do not replace or close the registered acceptance unit.
 
 **Dependency:** `docs/benchmarks/paper-scope-p25-p36.json`.
 
-**Allowance conditional on reuse:** 0.25–0.5 focused hours.
+**Allowance including named repair:** 1.25–2.5 focused hours.
 
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`.
+**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/AFFINE_ARITHMETIC_WORK.md`, `docs/AFFINE_SIGNED_INPUTS.md`, `docs/GCM_COMPUTED_CONTROLLER_WORK.md`.
 
 **Precise finish target:** For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation.
 
@@ -144,6 +150,17 @@ steps below do not replace or close the registered acceptance unit.
 - Map P37-P39 manual field/AES/GHASH polynomial encoding, mask cancellation and complete polynomial candidates.
 - Map linearized differences, packed binary maps, forced rows, accumulated rank/nullspaces and challenge-65 affine extension.
 - Account for rank-acquisition failure under its explicit law and finite cap, with conventions and exceptional inputs retained.
+
+**Remaining repair R39-R1 (pending):** 1–2 hours are included above; checked rounds are retired.
+Exact domains, proof route and exit evidence: [docs/GCM_COMPUTED_CONTROLLER_WORK.md](GCM_COMPUTED_CONTROLLER_WORK.md).
+
+| Internal round | State | Required statement | Initial hours |
+| --- | --- | --- | ---: |
+| R39-R1.1 | checked | Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate. | 0.25–0.5 |
+| R39-R1.2 | pending | Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace. | 0.5–1 |
+| R39-R1.3 | pending | Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints. | 0.5–1 |
+
+Checked R39-R1.1: [docs/benchmarks/gcm-computed-window-proofs.json](benchmarks/gcm-computed-window-proofs.json).
 
 **Execute in order:**
 

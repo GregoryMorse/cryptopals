@@ -1,0 +1,8 @@
+{
+  "module": "GCM64ComputedWindow",
+  "exitCode": 0,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4195.625,
+  "peakProcessMemoryMiB": 4145.078
+}

@@ -20,7 +20,7 @@ separate affine-length extension, then factorization/irreducibility/fault
 arithmetic. The [round plan](PURE_MATH_ROUNDS.md) and
 [execution instructions](PURE_MATH_EXECUTION.md) now cover **8 acceptance
 rounds / 24 pending units / 72 ordered actions**, from 34 registered units
-and ten checked. **4.5-9 focused hours plus build waits** remain, low
+and ten checked. **5.5-11 focused hours plus build waits** remain, low
 confidence and conditional on reuse. R10.4c allowances are retired;
 required new mathematics receives bounded repairs and a reforecast.
 
@@ -28,6 +28,11 @@ All final source/query checks here use Lean -M2048. Larger OS envelopes
 have retained lower-cap evidence; the measured peak is about 4.51 GiB.
 Protected drafts are unchanged and no native protocol runner was executed.
 A6e.2, final combined publication and the whole goal remain open.
+A required [computed-controller repair](GCM_COMPUTED_CONTROLLER_WORK.md)
+initially added 1.25-2.5 hours. Its seven-name computed kernel/window
+packet now passes; the remaining first-accepted rank and full-controller
+packets retain 1-2 hours. The parent scope remains open;
+no supplied successful rank trace or certificate substitutes for this proof.
 Earlier notices below are historical.
 
 ## Historical mathematics schedule and MD4 checkpoint - 2026-11-15

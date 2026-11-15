@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T22:54:44.366082+00:00",
+  "recordedAtUtc": "2026-11-15T23:21:13.674544+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -8,8 +8,8 @@
   "remainingAcceptanceRounds": 8,
   "remainingWorkUnits": 24,
   "provisionalFocusedHours": [
-    4.5,
-    9
+    5.5,
+    11
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -93,13 +93,14 @@
         "docs/benchmarks/paper-scope-p25-p36.json"
       ],
       "focusedHours": [
-        0.25,
-        0.5
+        1.25,
+        2.5
       ],
       "inputAnchors": [
         "docs/RESEARCH_PAPERS.md",
         "docs/AFFINE_ARITHMETIC_WORK.md",
-        "docs/AFFINE_SIGNED_INPUTS.md"
+        "docs/AFFINE_SIGNED_INPUTS.md",
+        "docs/GCM_COMPUTED_CONTROLLER_WORK.md"
       ],
       "requiredStatements": [
         "Map P37-P39 manual field/AES/GHASH polynomial encoding, mask cancellation and complete polynomial candidates.",
@@ -130,7 +131,58 @@
         }
       ],
       "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "finishTarget": "For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation."
+      "finishTarget": "For P37-P39 connect the manual field/byte encoding, nonce-mask cancellation, full root candidates, packed binary row provenance, nullspace, rank and affine-length readout to their actual source algorithms. Prove completion on the stated domain, or retain an explicit finite rank-acquisition law and whole failure allocation.",
+      "baseFocusedHours": [
+        0.25,
+        0.5
+      ],
+      "requiredMathematicalRepairs": [
+        {
+          "id": "R39-R1",
+          "status": "pending",
+          "worksheet": "docs/GCM_COMPUTED_CONTROLLER_WORK.md",
+          "focusedHours": [
+            1,
+            2
+          ],
+          "initialFocusedHours": [
+            1.25,
+            2.5
+          ],
+          "rounds": [
+            {
+              "id": "R39-R1.1",
+              "status": "checked",
+              "focusedHours": [
+                0.25,
+                0.5
+              ],
+              "statement": "Compose the actual computed forced-row kernel, all derived bounds/annihilation/free-coordinate identities/rank-nullity, the exact returned paired seventeen-vector list and its running integer Gray coverage without a supplied kernel/window certificate.",
+              "receipt": "docs/benchmarks/gcm-computed-window-proofs.json",
+              "receiptSha256": "865a383f8dd288a160ab05f639f545d2979087b63adb5f0490809e38ab6a704f",
+              "acceptanceField": "completeR39R1_1"
+            },
+            {
+              "id": "R39-R1.2",
+              "status": "pending",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Prove the actual first-accepted bounded scan returns a nonzero public effect and a new independent equation, preserves the true vector, and forces strict accumulated-rank progress rather than assuming that progress in a trace."
+            },
+            {
+              "id": "R39-R1.3",
+              "status": "pending",
+              "focusedHours": [
+                0.5,
+                1
+              ],
+              "statement": "Compose the complete finite rank controller and its terminal one-dimensional/zero-vector readout; derive the whole admitted-domain bad event and total query cap from the actual mathematical computation, then source/name-check all required endpoints."
+            }
+          ]
+        }
+      ]
     },
     {
       "task": "R10.4d.2",
@@ -1212,7 +1264,22 @@
     {
       "id": "F1",
       "status": "pending",
-      "action": "Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key."
+      "action": "Map P37-P39 field/byte encoding, actual AES/GHASH correctness, nonce-mask cancellation and complete polynomial key-candidate extraction to exact source/name evidence. Reuse accepted factorization and field proofs; do not infer AES-key recovery from recovery of the authentication key. Required repair R39-R1 first connects the computed kernel to the actual window/scan, then derives first-accepted rank progress and the complete finite controller; no successful rank trace replaces those proofs.",
+      "checkedComponent": {
+        "receipt": "docs/benchmarks/gcm-computed-window-proofs.json",
+        "sha256": "865a383f8dd288a160ab05f639f545d2979087b63adb5f0490809e38ab6a704f",
+        "acceptanceField": "completeR39R1_1"
+      },
+      "repairProgress": {
+        "checked": [
+          "R39R1_1"
+        ],
+        "pending": [
+          "R39R1_2",
+          "R39R1_3"
+        ],
+        "nextAction": "R39-R1.2: prove the actual counted first-accepted bounded scan returns an informative nonzero public effect, preserves the true candidate vector and yields a new independent equation; the complete finite rank controller and terminal readout remain required in R39-R1.3."
+      }
     },
     {
       "id": "F2",
