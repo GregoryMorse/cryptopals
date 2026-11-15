@@ -22,9 +22,12 @@ The initial/A5 and D5 schedules now add 150 checked results, committed in
 1632-forward/60-inverse bound. The [91-name C5 component](MD4_C5_WORK_COMPONENT.md)
 also passes: all six branches, source equality and complete initial
 preparation through C5 at 3282 forward/70 inverse steps. The next unproved
-package is B5's three branches; all five registered W3 packages have detailed
+package is the late A6/D6/C6 sequence. The [65-name B5 component](MD4_B5_WORK_COMPONENT.md)
+also passes, with full initial preparation through B5 bounded by 3822
+forward/70 inverse steps and all three B5 targets for every initial block.
+All five registered W3 packages have detailed
 [contracts and acceptance evidence plans](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages).
-C5 is checked and four packages remain pending. Neither the full
+C5 and B5 are checked and three packages remain pending. Neither the full
 preparation/verifier price nor W3 acceptance is claimed.
 
 The low-confidence open-gate allowance remains **8.5-18.5 focused hours

@@ -60,7 +60,10 @@ at most 1632 forward/60 inverse steps for every initial block. The
 [91-name C5 component](MD4_C5_WORK_COMPONENT.md) now proves the six C5
 branches and their full 1650/10 chain bound. Composed initial preparation
 through C5 costs at most 3282/70, and returns a B5-ready block for every
-input. B5 and the late A6/D6/C6 stages still need their prices.
+input. The [65-name B5 component](MD4_B5_WORK_COMPONENT.md) now proves
+all three B5 branches and their 540/0 chain bound. Initial preparation
+through B5 costs at most 3822/70 and returns all three B5 targets for
+every initial block. The late A6/D6/C6 stages still need their prices.
 
 The next ordered tasks inside W3 are:
 
@@ -69,8 +72,8 @@ The next ordered tasks inside W3 are:
    `MD4ExecutableSource55`. Prove result equality and a complete finite
    forward/inverse-step bound from the actual stage/bit lists. Include
    skip branches, signed repairs and every protected-state replay/guard.
-   Initial writes, A5, D5 and all six C5 branches are checked; next price
-   the three B5 branches and late A6/D6/C6 stages. Reuse
+   Initial writes, A5, D5, all six C5 branches and all three B5 branches
+   are checked; next price the late A6/D6/C6 stages. Reuse
    generic truth/guard/loop/optional-result interfaces and source-aligned
    word-read lemmas; do not expand whole decidability circuits or assume
    the desired final price.
@@ -100,14 +103,14 @@ its stated domain, explicit finite forward/inverse bounds, checked source
 and exact-name/standard-axiom evidence. Count every executed guard,
 correction, replay and failed optional-result branch. Commit a coherent
 checked package before proceeding, while retaining W3's open status until
-the final composition passes. C5 evidence is accepted; the other four
+the final composition passes. C5 and B5 evidence is accepted; the other three
 packages below remain planned. The machine-readable contracts contain
-the matching five package IDs and the exact accepted C5 receipt hash.
+the matching five package IDs and exact accepted C5/B5 receipt hashes.
 
 | Package, in order | Exact claim and existing input | Planned checked package |
 | --- | --- | --- |
 | W3.b-C5-six-branches | Checked: `MD4HostEarlyProgram55.c5` refinement on every block, host order 25, 26, 28, 29, 30, 31, all guard/edit/replay paths and a complete 1650/10 chain bound; initial pipeline through C5 at most 3282/70. | [91-name proof map](MD4_C5_WORK_COMPONENT.md) and `benchmarks/md4-c5-work-source-checkpoint.json` |
-| W3.b-B5-three-branches | Refine `MD4HostEarlyProgram55.b5` on every block, in host order 28, 29, 31. Include all prefix reads, signed repairs, inverse restores, postchecks and early rejection in `MD4HostB5Replay55`. | `MD4_B5_WORK_COMPONENT.md` and `benchmarks/md4-b5-work-source-checkpoint.json` |
+| W3.b-B5-three-branches | Checked: `MD4HostEarlyProgram55.b5` refinement on every block, host order 28, 29, 31, all guard/edit/replay paths and a complete 540/0 chain bound; initial preparation through B5 at most 3822/70. The actual edits use no inverse step. | [65-name proof map](MD4_B5_WORK_COMPONENT.md) and `benchmarks/md4-b5-work-source-checkpoint.json` |
 | W3.b-late-A6-D6-C6 | Refine `MD4ExecutableSource55.hostLate` and compose with C5/B5 and the checked C5-entry report to obtain `MD4HostProgram55.program`. Price all three A6 branches, D6, both low-C6 branches and high C6; retain the source's guard-free late route and its proved shield domain. | `MD4_LATE_WORK_COMPONENT.md` and `benchmarks/md4-late-work-source-checkpoint.json` |
 | W3.c-verifier-schedule | Refine the actual path/condition and independent digest checks. Derive complete finite bounds from actual indices and both padded digests, including short-circuit cases; keep bit/byte/control units distinct from MD4 steps. | `MD4_VERIFIER_WORK_COMPONENT.md` and `benchmarks/md4-verifier-work-source-checkpoint.json` |
 | W3.d-full-cost-composition | Substitute the proved preparation/verifier prices into `MD4CompleteWork55.complete_selection_schedule_bound`, after checking the units of every selector term. Join collision correctness, all failed attempts and zero-input fallback for every finite input list. | `MD4_COMPLETE_SCHEDULE_WORK.md` and `benchmarks/md4-complete-schedule-source-checkpoint.json` |
@@ -115,8 +118,8 @@ the matching five package IDs and the exact accepted C5 receipt hash.
 Do not replace universal source correspondence with successful fixtures,
 assign the missing prices as premises, or erase rejection paths because a
 later prepared-state theorem proves they are unreachable. Reuse the
-accepted generic and initial/A5/D5/C5 packages. The six C5 stage values
-carry checked source/cap proofs in opaque subtype definitions, avoiding
+accepted generic and initial/A5/D5/C5/B5 packages. The stage values and
+incoming prefix carry checked source/cap proofs in opaque subtype definitions, avoiding
 repeated kernel unfolding without adding axioms. Reuse that pattern for
 the next composition. A source edit invalidates only
 its exact affected dependency closure, not every earlier component.

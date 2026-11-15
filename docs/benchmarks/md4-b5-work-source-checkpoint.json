@@ -1,0 +1,1501 @@
+{
+  "recordedAtUtc": "2026-11-15T13:10:28.662949+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "componentOnly": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "modules": [
+    "MD4OptionTripleWork55",
+    "MD4B5LocalWork55",
+    "MD4B5ReplayWork55",
+    "MD4B5BranchWork55",
+    "MD4B5Work55"
+  ],
+  "theorems": 65,
+  "theoremNames": [
+    "Cryptopals.MD4OptionTripleWork55.bind_model_result",
+    "Cryptopals.MD4OptionTripleWork55.bind_accept",
+    "Cryptopals.MD4OptionTripleWork55.result",
+    "Cryptopals.MD4OptionTripleWork55.model_result",
+    "Cryptopals.MD4OptionTripleWork55.forward",
+    "Cryptopals.MD4OptionTripleWork55.inverse",
+    "Cryptopals.MD4B5LocalWork55.c3_result",
+    "Cryptopals.MD4B5LocalWork55.c3_forward",
+    "Cryptopals.MD4B5LocalWork55.c3_inverse",
+    "Cryptopals.MD4B5LocalWork55.b3_result",
+    "Cryptopals.MD4B5LocalWork55.b3_forward",
+    "Cryptopals.MD4B5LocalWork55.b3_inverse",
+    "Cryptopals.MD4B5LocalWork55.a4_result",
+    "Cryptopals.MD4B5LocalWork55.a4_forward",
+    "Cryptopals.MD4B5LocalWork55.a4_inverse",
+    "Cryptopals.MD4B5LocalWork55.d4_result",
+    "Cryptopals.MD4B5LocalWork55.d4_forward",
+    "Cryptopals.MD4B5LocalWork55.d4_inverse",
+    "Cryptopals.MD4B5LocalWork55.ready28_spec",
+    "Cryptopals.MD4B5LocalWork55.ready31_spec",
+    "Cryptopals.MD4B5LocalWork55.ready_m10_forward",
+    "Cryptopals.MD4B5LocalWork55.ready_m10_inverse",
+    "Cryptopals.MD4B5LocalWork55.ready29_spec",
+    "Cryptopals.MD4B5LocalWork55.ready_m11_forward",
+    "Cryptopals.MD4B5LocalWork55.ready_m11_inverse",
+    "Cryptopals.MD4B5LocalWork55.edit28_result",
+    "Cryptopals.MD4B5LocalWork55.edit31_result",
+    "Cryptopals.MD4B5LocalWork55.edit29_result",
+    "Cryptopals.MD4B5LocalWork55.edit_m10_forward",
+    "Cryptopals.MD4B5LocalWork55.edit_m10_inverse",
+    "Cryptopals.MD4B5LocalWork55.edit_m11_forward",
+    "Cryptopals.MD4B5LocalWork55.edit_m11_inverse",
+    "Cryptopals.MD4B5ReplayWork55.met28_result",
+    "Cryptopals.MD4B5ReplayWork55.met29_result",
+    "Cryptopals.MD4B5ReplayWork55.met31_result",
+    "Cryptopals.MD4B5ReplayWork55.met28_forward",
+    "Cryptopals.MD4B5ReplayWork55.met29_forward",
+    "Cryptopals.MD4B5ReplayWork55.met31_forward",
+    "Cryptopals.MD4B5ReplayWork55.met28_inverse",
+    "Cryptopals.MD4B5ReplayWork55.met29_inverse",
+    "Cryptopals.MD4B5ReplayWork55.met31_inverse",
+    "Cryptopals.MD4B5ReplayWork55.tail_spec",
+    "Cryptopals.MD4B5ReplayWork55.tail_forward",
+    "Cryptopals.MD4B5ReplayWork55.tail_inverse",
+    "Cryptopals.MD4B5ReplayWork55.post_spec",
+    "Cryptopals.MD4B5ReplayWork55.post_forward",
+    "Cryptopals.MD4B5ReplayWork55.post_inverse",
+    "Cryptopals.MD4B5BranchWork55.result28",
+    "Cryptopals.MD4B5BranchWork55.result29",
+    "Cryptopals.MD4B5BranchWork55.result31",
+    "Cryptopals.MD4B5BranchWork55.forward28",
+    "Cryptopals.MD4B5BranchWork55.forward29",
+    "Cryptopals.MD4B5BranchWork55.forward31",
+    "Cryptopals.MD4B5BranchWork55.inverse28",
+    "Cryptopals.MD4B5BranchWork55.inverse29",
+    "Cryptopals.MD4B5BranchWork55.inverse31",
+    "Cryptopals.MD4B5Work55.result",
+    "Cryptopals.MD4B5Work55.forward_bound",
+    "Cryptopals.MD4B5Work55.inverse_bound",
+    "Cryptopals.MD4B5Work55.unit_steps",
+    "Cryptopals.MD4B5Work55.through_result",
+    "Cryptopals.MD4B5Work55.through_forward",
+    "Cryptopals.MD4B5Work55.through_inverse",
+    "Cryptopals.MD4B5Work55.through_unit_steps",
+    "Cryptopals.MD4B5Work55.through_result_and_prices"
+  ],
+  "sourceSha256": {
+    "lean/MD4OptionTripleWork55.lean": "a1530ac52ad0a21ab2c111677bc38f7f75f4edd02a9674d3a4a6c37aa09f1279",
+    "lean/MD4B5LocalWork55.lean": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5",
+    "lean/MD4B5ReplayWork55.lean": "4e6094375f136e8f27f350644b93e9adca1f156659e22969eec4f36c97ab0a1a",
+    "lean/MD4B5BranchWork55.lean": "a3f05d64f6b1576f9745ea94c4a77cb8952e1c496bf4b09a83eed8a67afb94e0",
+    "lean/MD4B5Work55.lean": "891de733fbc9d6eb12bbb3ce43b97364ceab393f8633d63165c199aa9180dec1",
+    "lean/AuditMD4B5Work55.lean": "f8fb49bb0d99db34520621755c52f22d0ee86099d178ef9d98b7a176bf03e2f1"
+  },
+  "prerequisiteSourceSha256": {
+    "lean/MD4StepWork55.lean": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+    "lean/MD4OptionWork55.lean": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+    "lean/MD4OptionChainWork55.lean": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+    "lean/MD4StepLoops55.lean": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+    "lean/MD4BooleanWork55.lean": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+    "lean/Hex.lean": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+    "lean/Solution1_2.lean": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+    "lean/MerkleDamgard.lean": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+    "lean/Search.lean": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+    "lean/Solution1_3.lean": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+    "lean/Solution4_30.lean": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+    "lean/Reliability.lean": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+    "lean/Solution7_55.lean": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+    "lean/MD4ModificationCore.lean": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "lean/MD4StateShift55.lean": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+    "lean/MD4GeneralRepair55.lean": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+    "lean/MD4SecondRound55.lean": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+    "lean/MD4Generated55.lean": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+    "lean/MD4Path55Core.lean": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+    "lean/MD4NaitoThird55.lean": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+    "lean/MD4A6Correction55.lean": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+    "lean/MD4SkippedRepair55.lean": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+    "lean/MD4C6Correction55.lean": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+    "lean/MD4C6Bit32Correction55.lean": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+    "lean/MD4B5BitCorrection55.lean": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+    "lean/MD4C5M8Correction55.lean": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+    "lean/MD4C5M5Correction55.lean": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+    "lean/MD4C5M6Fallback55.lean": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+    "lean/MD4C5LowLoop55.lean": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+    "lean/MD4C5Bit32Correction55.lean": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+    "lean/MD4C5Bit29Correction55.lean": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+    "lean/MD4D5M1Correction55.lean": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+    "lean/MD4NaitoPrefix55.lean": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+    "lean/MD4PrefixRepair55.lean": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+    "lean/MD4A5Selector55.lean": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+    "lean/MD4D5HighLoop55.lean": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+    "lean/MD4C5M8Loop55.lean": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+    "lean/MD4C5M14Tail55.lean": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+    "lean/MD4C5LowTo28.lean": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+    "lean/MD4TargetBits55.lean": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+    "lean/MD4FirstLowGuards55.lean": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+    "lean/MD4FirstM14Guards55.lean": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+    "lean/MD4A5FullLoop55.lean": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+    "lean/MD4FirstMiddle55.lean": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+    "lean/MD4FirstMiddleTail55.lean": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+    "lean/MD4FirstRoundWork55.lean": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+    "lean/MD4SecondPrefixWork55.lean": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+    "lean/MD4B5M10Correction55.lean": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+    "lean/MD4B5M10Bit28Correction55.lean": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+    "lean/MD4B5M11Production55.lean": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+    "lean/MD4B5FirstRoundBridge55.lean": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+    "lean/MD4HostC5Replay55.lean": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+    "lean/MD4HostD5Replay55.lean": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+    "lean/MD4D5Bit18Work55.lean": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+    "lean/MD4B5GuardTransport55.lean": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+    "lean/MD4B5Ordered55.lean": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+    "lean/MD4HostB5Replay55.lean": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+    "lean/MD4BooleanChainWork55.lean": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+    "lean/MD4C5LowWork55.lean": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+    "lean/MD4A5Work55.lean": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+    "lean/MD4C5M8Work55.lean": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+    "lean/MD4C5M14Work55.lean": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+    "lean/MD4D5HighWork55.lean": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+    "lean/MD4A6SignedBit55.lean": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+    "lean/MD4B5OrderedCompletion55.lean": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+    "lean/MD4A6Ordered55.lean": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+    "lean/MD4A6SourceShield55.lean": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+    "lean/MD4A6ShieldTransport55.lean": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+    "lean/MD4A6C5Shield55.lean": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+    "lean/MD4A6B5Shield55.lean": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+    "lean/MD4A6SourceCompletion55.lean": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+    "lean/MD4D6Correction55.lean": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+    "lean/MD4D6SignedBit55.lean": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+    "lean/MD4D6Ordered55.lean": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+    "lean/MD4D6SourceShield55.lean": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+    "lean/MD4D6ShieldTransport55.lean": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+    "lean/MD4D6C5Shield55.lean": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+    "lean/MD4D6B5Shield55.lean": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+    "lean/MD4D6A6Shield55.lean": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+    "lean/MD4D6SourceCompletion55.lean": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+    "lean/MD4C6SignedBit55.lean": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+    "lean/MD4C6LowerBit55.lean": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+    "lean/MD4C6Ordered55.lean": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+    "lean/MD4C6OrderedCompletion55.lean": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+    "lean/MD4C6SourceShield55.lean": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+    "lean/MD4C6HighOrdered55.lean": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+    "lean/MD4C6ShieldA5D555.lean": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+    "lean/MD4C6ShieldC555.lean": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+    "lean/MD4C6ShieldB555.lean": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+    "lean/MD4C6ShieldA6D655.lean": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+    "lean/MD4C6HighSource55.lean": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+    "lean/MD4C6HighC555.lean": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+    "lean/MD4C6HighB555.lean": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+    "lean/MD4C6HighA655.lean": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+    "lean/MD4C6HighD655.lean": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+    "lean/MD4C6ShieldSource55.lean": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+    "lean/MD4HostEarlyProgram55.lean": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+    "lean/MD4BeforeC5Work55.lean": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b",
+    "lean/MD4C5Work55.lean": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8"
+  },
+  "projectImportGraph": {
+    "MD4StepWork55": [],
+    "MD4OptionWork55": [
+      "MD4StepWork55"
+    ],
+    "MD4OptionChainWork55": [
+      "MD4OptionWork55"
+    ],
+    "MD4OptionTripleWork55": [
+      "MD4OptionChainWork55"
+    ],
+    "MD4StepLoops55": [
+      "MD4StepWork55"
+    ],
+    "MD4BooleanWork55": [
+      "MD4StepWork55",
+      "MD4StepLoops55"
+    ],
+    "Hex": [],
+    "Solution1_2": [
+      "Hex"
+    ],
+    "MerkleDamgard": [
+      "Solution1_2"
+    ],
+    "Search": [],
+    "Solution1_3": [
+      "Solution1_2",
+      "Search"
+    ],
+    "Solution4_30": [
+      "MerkleDamgard",
+      "Solution1_3"
+    ],
+    "Reliability": [],
+    "Solution7_55": [
+      "Solution4_30",
+      "Reliability"
+    ],
+    "MD4ModificationCore": [
+      "Solution7_55"
+    ],
+    "MD4StateShift55": [
+      "MD4ModificationCore"
+    ],
+    "MD4GeneralRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4SecondRound55": [
+      "MD4GeneralRepair55"
+    ],
+    "MD4Generated55": [
+      "Solution7_55"
+    ],
+    "MD4Path55Core": [
+      "MD4Generated55"
+    ],
+    "MD4NaitoThird55": [
+      "MD4ModificationCore",
+      "MD4Path55Core",
+      "MD4SecondRound55"
+    ],
+    "MD4A6Correction55": [
+      "MD4NaitoThird55"
+    ],
+    "MD4SkippedRepair55": [
+      "MD4A6Correction55"
+    ],
+    "MD4C6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4C6Bit32Correction55": [
+      "MD4C6Correction55",
+      "MD4Generated55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4B5BitCorrection55": [
+      "MD4SecondRound55",
+      "MD4Path55Core",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M8Correction55": [
+      "MD4B5BitCorrection55",
+      "MD4GeneralRepair55"
+    ],
+    "MD4C5M5Correction55": [
+      "MD4C5M8Correction55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5M6Fallback55": [
+      "MD4C5M5Correction55"
+    ],
+    "MD4C5LowLoop55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4C5Bit32Correction55": [
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C5Bit29Correction55": [
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4D5M1Correction55": [
+      "MD4C5M6Fallback55"
+    ],
+    "MD4NaitoPrefix55": [
+      "MD4D5M1Correction55"
+    ],
+    "MD4PrefixRepair55": [
+      "MD4StateShift55"
+    ],
+    "MD4A5Selector55": [
+      "MD4NaitoPrefix55",
+      "MD4PrefixRepair55"
+    ],
+    "MD4D5HighLoop55": [
+      "MD4A5Selector55",
+      "MD4SecondRound55"
+    ],
+    "MD4C5M8Loop55": [
+      "MD4C5M8Correction55",
+      "MD4D5HighLoop55"
+    ],
+    "MD4C5M14Tail55": [
+      "MD4C5M8Loop55",
+      "MD4C5Bit32Correction55"
+    ],
+    "MD4C5LowTo28": [
+      "MD4C5LowLoop55",
+      "MD4C5Bit29Correction55",
+      "MD4C5M14Tail55"
+    ],
+    "MD4TargetBits55": [
+      "MD4ModificationCore"
+    ],
+    "MD4FirstLowGuards55": [
+      "MD4C5LowTo28",
+      "MD4TargetBits55"
+    ],
+    "MD4FirstM14Guards55": [
+      "MD4FirstLowGuards55"
+    ],
+    "MD4A5FullLoop55": [
+      "MD4FirstM14Guards55"
+    ],
+    "MD4FirstMiddle55": [
+      "MD4A5FullLoop55"
+    ],
+    "MD4FirstMiddleTail55": [
+      "MD4FirstMiddle55"
+    ],
+    "MD4FirstRoundWork55": [
+      "MD4StepWork55",
+      "MD4FirstMiddleTail55"
+    ],
+    "MD4SecondPrefixWork55": [
+      "MD4FirstRoundWork55",
+      "MD4SecondRound55"
+    ],
+    "MD4B5M10Correction55": [
+      "MD4B5BitCorrection55"
+    ],
+    "MD4B5M10Bit28Correction55": [
+      "MD4B5M10Correction55"
+    ],
+    "MD4B5M11Production55": [
+      "MD4B5M10Correction55"
+    ],
+    "MD4B5FirstRoundBridge55": [
+      "MD4FirstMiddleTail55",
+      "MD4B5M10Bit28Correction55",
+      "MD4B5M11Production55"
+    ],
+    "MD4HostC5Replay55": [
+      "MD4C5LowTo28",
+      "MD4C5M14Tail55",
+      "MD4B5FirstRoundBridge55"
+    ],
+    "MD4HostD5Replay55": [
+      "MD4HostC5Replay55"
+    ],
+    "MD4D5Bit18Work55": [
+      "MD4BooleanWork55",
+      "MD4SecondPrefixWork55",
+      "MD4HostD5Replay55"
+    ],
+    "MD4B5GuardTransport55": [
+      "MD4B5FirstRoundBridge55"
+    ],
+    "MD4B5Ordered55": [
+      "MD4B5GuardTransport55"
+    ],
+    "MD4HostB5Replay55": [
+      "MD4HostC5Replay55",
+      "MD4B5Ordered55"
+    ],
+    "MD4B5LocalWork55": [
+      "MD4D5Bit18Work55",
+      "MD4HostB5Replay55"
+    ],
+    "MD4BooleanChainWork55": [
+      "MD4BooleanWork55"
+    ],
+    "MD4B5ReplayWork55": [
+      "MD4BooleanChainWork55",
+      "MD4B5LocalWork55"
+    ],
+    "MD4B5BranchWork55": [
+      "MD4B5ReplayWork55"
+    ],
+    "MD4C5LowWork55": [
+      "MD4BooleanChainWork55",
+      "MD4D5Bit18Work55"
+    ],
+    "MD4A5Work55": [
+      "MD4FirstRoundWork55",
+      "MD4StepLoops55",
+      "MD4A5FullLoop55"
+    ],
+    "MD4C5M8Work55": [
+      "MD4C5LowWork55",
+      "MD4A5Work55"
+    ],
+    "MD4C5M14Work55": [
+      "MD4C5LowWork55",
+      "MD4A5Work55"
+    ],
+    "MD4D5HighWork55": [
+      "MD4A5Work55",
+      "MD4D5Bit18Work55"
+    ],
+    "MD4A6SignedBit55": [
+      "MD4A6Correction55",
+      "MD4B5BitCorrection55"
+    ],
+    "MD4B5OrderedCompletion55": [
+      "MD4B5Ordered55"
+    ],
+    "MD4A6Ordered55": [
+      "MD4A6SignedBit55",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4A6SourceShield55": [
+      "MD4A6Ordered55"
+    ],
+    "MD4A6ShieldTransport55": [
+      "MD4A6SourceShield55"
+    ],
+    "MD4A6C5Shield55": [
+      "MD4A6ShieldTransport55"
+    ],
+    "MD4A6B5Shield55": [
+      "MD4A6C5Shield55"
+    ],
+    "MD4A6SourceCompletion55": [
+      "MD4A6B5Shield55"
+    ],
+    "MD4D6Correction55": [
+      "MD4SkippedRepair55"
+    ],
+    "MD4D6SignedBit55": [
+      "MD4A6SourceCompletion55",
+      "MD4D6Correction55"
+    ],
+    "MD4D6Ordered55": [
+      "MD4D6SignedBit55"
+    ],
+    "MD4D6SourceShield55": [
+      "MD4D6Ordered55"
+    ],
+    "MD4D6ShieldTransport55": [
+      "MD4D6SourceShield55"
+    ],
+    "MD4D6C5Shield55": [
+      "MD4D6ShieldTransport55"
+    ],
+    "MD4D6B5Shield55": [
+      "MD4D6C5Shield55"
+    ],
+    "MD4D6A6Shield55": [
+      "MD4D6B5Shield55"
+    ],
+    "MD4D6SourceCompletion55": [
+      "MD4D6A6Shield55"
+    ],
+    "MD4C6SignedBit55": [
+      "MD4D6SourceCompletion55",
+      "MD4C6Correction55"
+    ],
+    "MD4C6LowerBit55": [
+      "MD4C6SignedBit55",
+      "MD4C6Bit32Correction55"
+    ],
+    "MD4C6Ordered55": [
+      "MD4C6LowerBit55",
+      "MD4D6Ordered55"
+    ],
+    "MD4C6OrderedCompletion55": [
+      "MD4C6Ordered55"
+    ],
+    "MD4C6SourceShield55": [
+      "MD4C6OrderedCompletion55",
+      "MD4D6SourceShield55"
+    ],
+    "MD4C6HighOrdered55": [
+      "MD4C6SourceShield55"
+    ],
+    "MD4C6ShieldA5D555": [
+      "MD4C6HighOrdered55"
+    ],
+    "MD4C6ShieldC555": [
+      "MD4C6ShieldA5D555",
+      "MD4D6C5Shield55"
+    ],
+    "MD4C6ShieldB555": [
+      "MD4C6ShieldC555",
+      "MD4B5Ordered55"
+    ],
+    "MD4C6ShieldA6D655": [
+      "MD4C6ShieldB555",
+      "MD4D6A6Shield55"
+    ],
+    "MD4C6HighSource55": [
+      "MD4C6HighOrdered55"
+    ],
+    "MD4C6HighC555": [
+      "MD4C6HighSource55",
+      "MD4C5LowTo28"
+    ],
+    "MD4C6HighB555": [
+      "MD4C6HighC555",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4C6HighA655": [
+      "MD4C6HighB555",
+      "MD4A6Ordered55"
+    ],
+    "MD4C6HighD655": [
+      "MD4C6HighA655",
+      "MD4D6Ordered55"
+    ],
+    "MD4C6ShieldSource55": [
+      "MD4C6ShieldA6D655",
+      "MD4D6C5Shield55",
+      "MD4D6B5Shield55",
+      "MD4C6HighD655"
+    ],
+    "MD4HostEarlyProgram55": [
+      "MD4HostD5Replay55",
+      "MD4HostB5Replay55",
+      "MD4C6ShieldSource55",
+      "MD4B5OrderedCompletion55"
+    ],
+    "MD4BeforeC5Work55": [
+      "MD4D5HighWork55",
+      "MD4OptionWork55",
+      "MD4HostEarlyProgram55"
+    ],
+    "MD4C5Work55": [
+      "MD4C5LowWork55",
+      "MD4C5M8Work55",
+      "MD4C5M14Work55",
+      "MD4OptionChainWork55",
+      "MD4BeforeC5Work55"
+    ],
+    "MD4B5Work55": [
+      "MD4B5BranchWork55",
+      "MD4OptionTripleWork55",
+      "MD4C5Work55"
+    ],
+    "AuditMD4B5Work55": [
+      "MD4OptionTripleWork55",
+      "MD4B5LocalWork55",
+      "MD4B5ReplayWork55",
+      "MD4B5BranchWork55",
+      "MD4B5Work55"
+    ]
+  },
+  "sourceCompilation": {
+    "MD4OptionTripleWork55": {
+      "module": "MD4OptionTripleWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 1.076,
+      "sourceSha256": "a1530ac52ad0a21ab2c111677bc38f7f75f4edd02a9674d3a4a6c37aa09f1279",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+        "MD4OptionChainWork55": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511"
+      }
+    },
+    "MD4B5LocalWork55": {
+      "module": "MD4B5LocalWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 11.351,
+      "sourceSha256": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6"
+      }
+    },
+    "MD4B5ReplayWork55": {
+      "module": "MD4B5ReplayWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 9.667,
+      "sourceSha256": "4e6094375f136e8f27f350644b93e9adca1f156659e22969eec4f36c97ab0a1a",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4B5LocalWork55": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5"
+      }
+    },
+    "MD4B5BranchWork55": {
+      "module": "MD4B5BranchWork55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.569,
+      "sourceSha256": "a3f05d64f6b1576f9745ea94c4a77cb8952e1c496bf4b09a83eed8a67afb94e0",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4B5LocalWork55": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5",
+        "MD4B5ReplayWork55": "4e6094375f136e8f27f350644b93e9adca1f156659e22969eec4f36c97ab0a1a"
+      }
+    },
+    "MD4B5Work55": {
+      "module": "MD4B5Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.883,
+      "sourceSha256": "891de733fbc9d6eb12bbb3ce43b97364ceab393f8633d63165c199aa9180dec1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 0,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4B5LocalWork55": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5",
+        "MD4B5ReplayWork55": "4e6094375f136e8f27f350644b93e9adca1f156659e22969eec4f36c97ab0a1a",
+        "MD4B5BranchWork55": "a3f05d64f6b1576f9745ea94c4a77cb8952e1c496bf4b09a83eed8a67afb94e0",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+        "MD4OptionChainWork55": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+        "MD4OptionTripleWork55": "a1530ac52ad0a21ab2c111677bc38f7f75f4edd02a9674d3a4a6c37aa09f1279",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+        "MD4C5M8Work55": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+        "MD4C5M14Work55": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+        "MD4D5HighWork55": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+        "MD4A6SignedBit55": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+        "MD4B5OrderedCompletion55": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+        "MD4A6Ordered55": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+        "MD4A6SourceShield55": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+        "MD4A6ShieldTransport55": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+        "MD4A6C5Shield55": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+        "MD4A6B5Shield55": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+        "MD4A6SourceCompletion55": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+        "MD4D6Correction55": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+        "MD4D6SignedBit55": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+        "MD4D6Ordered55": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+        "MD4D6SourceShield55": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+        "MD4D6ShieldTransport55": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+        "MD4D6C5Shield55": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+        "MD4D6B5Shield55": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+        "MD4D6A6Shield55": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+        "MD4D6SourceCompletion55": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+        "MD4C6SignedBit55": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+        "MD4C6LowerBit55": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+        "MD4C6Ordered55": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+        "MD4C6OrderedCompletion55": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+        "MD4C6SourceShield55": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+        "MD4C6HighOrdered55": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+        "MD4C6ShieldA5D555": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+        "MD4C6ShieldC555": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+        "MD4C6ShieldB555": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+        "MD4C6ShieldA6D655": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+        "MD4C6HighSource55": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+        "MD4C6HighC555": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+        "MD4C6HighB555": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+        "MD4C6HighA655": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+        "MD4C6HighD655": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+        "MD4C6ShieldSource55": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+        "MD4HostEarlyProgram55": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+        "MD4BeforeC5Work55": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b",
+        "MD4C5Work55": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8"
+      }
+    },
+    "AuditMD4B5Work55": {
+      "module": "AuditMD4B5Work55",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 8.667,
+      "sourceSha256": "f8fb49bb0d99db34520621755c52f22d0ee86099d178ef9d98b7a176bf03e2f1",
+      "sourceStableDuringCompilation": true,
+      "diagnosticLines": 65,
+      "extraCompilerArguments": [
+        "-D",
+        "exponentiation.threshold=2048"
+      ],
+      "isolatedArtifacts": true,
+      "projectDependencySha256": {
+        "MD4StepWork55": "f80860a850ed57f0f2d52d267f432eaa26912f8d0bdfb81aedc899144e1ca4d8",
+        "MD4OptionWork55": "afff25b05e6091d0b62ab181430c70ab86b03f3531d31d421014c750049aac1c",
+        "MD4OptionChainWork55": "cf51f75416dcb59d41730025d898f03b1faafe0c1440ad25fe0ef352b7656511",
+        "MD4OptionTripleWork55": "a1530ac52ad0a21ab2c111677bc38f7f75f4edd02a9674d3a4a6c37aa09f1279",
+        "MD4StepLoops55": "93b6c9df04ecaa8e38c27f0daedb80b6907df75feae25d672a1bd223516d8791",
+        "MD4BooleanWork55": "3a306a51cc3e0bfb6a89bdf9488746bd07bdfde9a34630ab299785bdc97f90f0",
+        "Hex": "b5b1a09dd73887bea418eeb86b25af10772c6ed17ade8874e3ca0d7c48edfe02",
+        "Solution1_2": "a06cfdb797bb1566fb529afaaaeb144dc7174c889e9468537a822d8f909b1f5c",
+        "MerkleDamgard": "d1059cb0ed23b22995c784cb51e893e964ceffaa9839488264362ab319b41358",
+        "Search": "104e1c8c34f6415f171c76c9de9797886aa88c33fc5d42d8d26e3da470561fab",
+        "Solution1_3": "a4cef98656cda1546866ebb68572fd95ac76efa9ef3c4527a7ee19fe9f3d9310",
+        "Solution4_30": "022838380be5b6651abc57c5af9a8e83be2e1e95d127dd62311227e734c593b2",
+        "Reliability": "ec31cbffad8fd7c6fdf8b613f71d0566d6ce0fefa5b7b90d3d33e6583bca9923",
+        "Solution7_55": "7d70026028f688f4815bfa4b9c8bccbc60b8ffa0e5f722eea9bced17321231c0",
+        "MD4ModificationCore": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+        "MD4StateShift55": "259ace1944e0498365e6d9427cb504a183323688b3062ebcbab5b40ccedcd22a",
+        "MD4GeneralRepair55": "f9e3cf9eb2c18fd1171ca7e1810549f2ca988a9bb5fef013f827317f1f8d0ed6",
+        "MD4SecondRound55": "0e15f9068528b61c3c8414e5cc05ea9ea50135614d9606aa720d49149138e415",
+        "MD4Generated55": "41d581b2dead064b19109145362daa99cd465a4fe7d36e084353cd9814be0825",
+        "MD4Path55Core": "10de043b313b2911a420959ad0b27e99ed6c2edf5e484462233657e3e0c96aff",
+        "MD4NaitoThird55": "59e0c2e37357d5444eac40668e1f0797b357102dcae537ca9ec6f1a1cc14c3d9",
+        "MD4A6Correction55": "492dfe565a55866a89551a06d161c0e1b67aa8c549a461ae58e7d90fe63f291b",
+        "MD4SkippedRepair55": "15896893f398140e0b9a013878a89b208bbbd5d62ff29a7fbeb8ae4328b2702e",
+        "MD4C6Correction55": "f48b4db80cb2d98acbc04cd18dc50998d6fbb9dfdf67befd7e1ca84200931cfb",
+        "MD4C6Bit32Correction55": "5e97f31781a7cae93a3f6aade715b863514e0321030337623f59d6aa66bac8ac",
+        "MD4B5BitCorrection55": "6f705a9e05426deb6ff2a495ddca7fb2f37db969e749afaba9b43e5c2d1ae364",
+        "MD4C5M8Correction55": "43e7536d75bed76c9ef259556c9b332eb873a8541c016d1c55b6a72d915197e9",
+        "MD4C5M5Correction55": "645158c56572bd17c89dfb1e68c2df8207b99aafd83bddd893281217f4e8859f",
+        "MD4C5M6Fallback55": "a3c22a78f2b941a923ae9462ed7946a1752fcf84d9934e46172a18f1af3d17a7",
+        "MD4C5LowLoop55": "cc6f4a52639e43bbecb43617bdf27edaf951bcc6c1c96855e8ca0ba06bf55d00",
+        "MD4C5Bit32Correction55": "a2e0eab8221a96cba3dd79c512cefce84a2cb3964b9c0cc2643f83290514962f",
+        "MD4C5Bit29Correction55": "ca24f16d63f97aa3ac072a20e6988ed3cc97d8379494c2e1ac99578e1b164c50",
+        "MD4D5M1Correction55": "9989fb9117829802a88d1503148cb62738fb14813b1d81421d8aa590fdd21a75",
+        "MD4NaitoPrefix55": "18d58de4f79dfc5ea6b8bd51277f75c5e4f43c1dfec52be18ffcc9b0624a4c9c",
+        "MD4PrefixRepair55": "9432cbf8eeaebd6be57bc619ccdc86854c5f6b641571fef7d67b3bb8e3c95fec",
+        "MD4A5Selector55": "348270660f5970cd9a1cb05129148e199adccf01cbdf61c14052c357a682acd9",
+        "MD4D5HighLoop55": "6414b911f2ac9bef2d4c03775dc5ce3968ad291fe9bd5f1863745b47c9d3c57c",
+        "MD4C5M8Loop55": "7dc4b1c2a1570c00ea5d4d123ab3bad05e22ba64b02e18c8b8114f463b0eff24",
+        "MD4C5M14Tail55": "e782741e8da50f2e97cb52227cf970ad84e8c1ed48787c6eb5385aae3ddd7a55",
+        "MD4C5LowTo28": "ce27a557f30b9e3b228e52cb5d1fc54d16497e530006106dcce4eae8516bedf4",
+        "MD4TargetBits55": "511f99af6e43789de3557c78ebe329b046500b77196cce92e547e833af6d306e",
+        "MD4FirstLowGuards55": "298d0812b4c46712352f4ae401762124ae183fc89b04fde5ac28c12011a03ab9",
+        "MD4FirstM14Guards55": "43076f89cd9217702768942fc902683cee6cb7534ee1a66a437f8ecebfb30903",
+        "MD4A5FullLoop55": "1dc6f0308ae1af39c62c3af838d8bbbd351cb2f6b5fe6dd04ae8a6f9c26bdc05",
+        "MD4FirstMiddle55": "4c4a962fa19148fe7126c8c9954ba40ef620b3c61abeec60b5039d3b28b8778b",
+        "MD4FirstMiddleTail55": "6cd83c6d231b0edd6fa134aa8ee83f11971756b99b3af46a67a596d65a07af87",
+        "MD4FirstRoundWork55": "721cd086f435bf5e9bcc9719a2d7a5b6b81a2dad9ec1e462a7b1f4a26017b9e7",
+        "MD4SecondPrefixWork55": "72f76126829abd5de0c1e6daede5f515774c4d766ec51d00da2d4f76752e02e3",
+        "MD4B5M10Correction55": "cca2bcb08d0a844c7e59933ea6e56cf69d9257a1b0b16925e011de02fe7b1f67",
+        "MD4B5M10Bit28Correction55": "066678ade8ddfdcf4e8ce237136ae2ce9a2eac2961896b288e88db7bba6e503a",
+        "MD4B5M11Production55": "e4c38de7c788a3dff56ac20983c658082d79bb2f4afdd36ba6b37c8e322c9613",
+        "MD4B5FirstRoundBridge55": "5ac4d0b295ecbb369aec9a8e764bb3db62336a4fcbd77c1be44229f3a8224cb9",
+        "MD4HostC5Replay55": "3a149dbfb498456009815a7c1233f2fcf8b1dea872b53a63ab184296b78999aa",
+        "MD4HostD5Replay55": "f2457ffa6b4c36f440f305d75ec75125163be33b2061cd44e1a687d22d597715",
+        "MD4D5Bit18Work55": "c7dbae9be1328aa20aa90f346e6cca8a644af0102746ccedef0259ffbbafed70",
+        "MD4B5GuardTransport55": "39aa949c94ffefabb423af9d9a2b90204a5a1424f9d8c1359865287a8cf2c4af",
+        "MD4B5Ordered55": "bd605f78d25ba02696a1b4ac11d9fdc72a1faf3013d8da7a41162a296c12a4e2",
+        "MD4HostB5Replay55": "b4da34a109e127cf1adc53fdc33a47f6c38ddc36572c8879206d9c562ea344a6",
+        "MD4B5LocalWork55": "2496b930051af51f6e222d9d2723145216ab6e13ceec03a2c85637e73cd771b5",
+        "MD4BooleanChainWork55": "79fee35d8b80acb0a4fe66cfcf2eb5ba5759e166c34de37bbdd801e53f7306d0",
+        "MD4B5ReplayWork55": "4e6094375f136e8f27f350644b93e9adca1f156659e22969eec4f36c97ab0a1a",
+        "MD4B5BranchWork55": "a3f05d64f6b1576f9745ea94c4a77cb8952e1c496bf4b09a83eed8a67afb94e0",
+        "MD4C5LowWork55": "1b7474b0ce5a4759a4ed2b7b366b30f954f44f1ae0e969095293b56715f7238c",
+        "MD4A5Work55": "e08a6fb31094a914dd2a7044403e3d5df3850975234696c12ad27d9af0ef586c",
+        "MD4C5M8Work55": "4ad7e583a58fab40fb2cc294cd6c2fca3f91f2e969e5445af67da87b882cd850",
+        "MD4C5M14Work55": "b13e9f5fda4fd2430f28971e596e5a46cb7fe8618b64f48fa7289e308278b1c7",
+        "MD4D5HighWork55": "059767bf90a1015f38d0cdac1b573d54cf0f30483e4cf6845016201ad21daf4e",
+        "MD4A6SignedBit55": "b268438e9cceed68fd7b051191153ee246ece299a5fa72e0be2f9123123edbcb",
+        "MD4B5OrderedCompletion55": "198565a130e00172a15179c8d63ba38c9ae4844c9b3014742c74c3ee4ab2a2c3",
+        "MD4A6Ordered55": "2a135404a9d21e0431a5a7b2077e4525e8dcadeeee0220c1e5e55664b5ea494a",
+        "MD4A6SourceShield55": "312e28739d0b552fdf1365902c1966d5bea4dce26363aeba0579fbea059b109e",
+        "MD4A6ShieldTransport55": "ecb739f1c824a9077f10dc6861acf5b5b6bc9a4653ca472acc3af6db54e730ec",
+        "MD4A6C5Shield55": "09ead00c446154faf51d6794f0fd3774e25954240288c623993f4f8885b31faa",
+        "MD4A6B5Shield55": "fe520ab8770b6b7539f279cf3cb12fb6378eb49d568407138eef537f9b062497",
+        "MD4A6SourceCompletion55": "2dbedaffa55335c4b61f436e8850952ce5fcbf61df1227c1c77747b0e172131e",
+        "MD4D6Correction55": "38e8f4582c68be52486f2995c1f035b79d6169de760da581c07b57655b3de9ad",
+        "MD4D6SignedBit55": "ef19cfda857629d0e424d074b3daf3845d4b739c6ab770493ef5662a76de01ec",
+        "MD4D6Ordered55": "293aa20da4f8fb2877903d250e5de243339721d9901e04ccfbf1b7f04e8bf2a4",
+        "MD4D6SourceShield55": "24ba9f3fd886871efbc4c5eeb13fac54ed05b148c99a9fb46768f38367f4568b",
+        "MD4D6ShieldTransport55": "601417a168e2a9e98faf636d171a8534eda0133e3eae4d9b8452142fde0a3c5b",
+        "MD4D6C5Shield55": "9b4f969bfb8e344a684ea502efa89a44b3ba73f05565fbd7c9f5075cea5533b7",
+        "MD4D6B5Shield55": "06a054ae92d19c0d3862941d6c46af281b66e5037672d696a2e521fe5b5f1f42",
+        "MD4D6A6Shield55": "afaf9b6d19f8289b67b52d46a01bc6b18ec36ea73227f449060bd48b5dd57f7d",
+        "MD4D6SourceCompletion55": "d1b5844a40cb27cc06fdb3968f91994160f6d384a62e27676798a3f44da90b4e",
+        "MD4C6SignedBit55": "8934052b9e51df0941dbece46447e0ddb5ddfc0584016317400edd2f40030660",
+        "MD4C6LowerBit55": "8b8664c2ef80c3f4e1128f00b976970a53fc1c985b69bb360733aab1e63ad98e",
+        "MD4C6Ordered55": "8fc6e0ff443db1b013056ac27517856a1225b09853a28df5bf31036fba1669eb",
+        "MD4C6OrderedCompletion55": "b70f526234f7b4cc392593dc709077b34c1701b907a8880e0244d67eabb337c0",
+        "MD4C6SourceShield55": "cd153321bf03fa39bcfc317071cfc18bd592ab7b1a302886af633b7f983f7603",
+        "MD4C6HighOrdered55": "58fb4853f931df08d34317611d922e1d14466fef1a1c7addaa1fdb05b83b852f",
+        "MD4C6ShieldA5D555": "9efc7d6ba4a830899de6e2bb8fc552be4e7f0ad31d36e9551851c76bd8f69fe9",
+        "MD4C6ShieldC555": "efa08bc56dad9c43b042bd4133c7a6d9feffc1ca2fe510f0c913e8f9fb59386c",
+        "MD4C6ShieldB555": "51e605aedc4870166b66a48394e93e3bd1da851e0b5d1e692d49ab99142dd456",
+        "MD4C6ShieldA6D655": "2373cfe7651092c3e42e053de6dbafe72084e7c742bd2e6c88bb2a955bef339f",
+        "MD4C6HighSource55": "4c8f5dc04375e3fa94fdc2d6174c8dee6a155ec6dddd869e745aa813903731b6",
+        "MD4C6HighC555": "b965f699e3e55751a8aabd1b3f03bf9bd5485133557c8691c3751f51fe5cf272",
+        "MD4C6HighB555": "ca3681ab3aa1e20a7ae11779a3ea8298844cd75763fbae67877f68419a0fb73f",
+        "MD4C6HighA655": "110f277fd0858374aa81ab878d9aca3f5abc1c20841dceecc105fb9ffd064a55",
+        "MD4C6HighD655": "14f1ab6645e408a5f6ac148f4298960366e2352ee7e1a0166264409d8d2a8ac0",
+        "MD4C6ShieldSource55": "c5ad424d89f8c7dfe5fef0ccc5a6e578b36aeb28342f4394ce487ade480db8ac",
+        "MD4HostEarlyProgram55": "d1ccba8b840054aa19e437eb84ec871e3b65cb190734e7cd9a28815336d59bf2",
+        "MD4BeforeC5Work55": "5a860f45025ed2e2ca59a8d22ad9c9abfc2af821f8f8418fb84986c71657038b",
+        "MD4C5Work55": "729f7e462617d10e98ec827ce99a5244270669976f4154aae5f34999953d55f8",
+        "MD4B5Work55": "891de733fbc9d6eb12bbb3ce43b97364ceab393f8633d63165c199aa9180dec1"
+      }
+    }
+  },
+  "windowsMemoryEvidence": {
+    "MD4OptionTripleWork55": {
+      "module": "MD4OptionTripleWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 852.359,
+      "peakProcessMemoryMiB": 799.102
+    },
+    "MD4B5LocalWork55": {
+      "module": "MD4B5LocalWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2263.219,
+      "peakProcessMemoryMiB": 2209.34
+    },
+    "MD4B5ReplayWork55": {
+      "module": "MD4B5ReplayWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2236.734,
+      "peakProcessMemoryMiB": 2184.023
+    },
+    "MD4B5BranchWork55": {
+      "module": "MD4B5BranchWork55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2230.844,
+      "peakProcessMemoryMiB": 2178.02
+    },
+    "MD4B5Work55": {
+      "module": "MD4B5Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2240.367,
+      "peakProcessMemoryMiB": 2188.121
+    },
+    "AuditMD4B5Work55": {
+      "module": "AuditMD4B5Work55",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 3072,
+      "peakJobMemoryMiB": 2274.598,
+      "peakProcessMemoryMiB": 2219.047
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionTripleWork55.json": "da92987a2ed2257846d3baa56e131b981a0ea1d318d3cb5aff9e698211ebf7ec",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionTripleWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4OptionTripleWork55-windows-memory-2048.json": "1ad8a5cca8598b366d846a2369a4cc6e85160091a132f45192a54a12acc906d2",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5LocalWork55.json": "2ed72b93c0fc56bae084209473de65e310875e4d9dbf40b8a808e623f1b20c26",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5LocalWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5LocalWork55-windows-memory-3072.json": "cacc2854fd56709f925d13a73d6b99619af8a93efdbabf3bb9f9cd3202509828",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5ReplayWork55.json": "a7106e9227387f198d4f9e518b817f828a4a5aa18408ccce75fee01bd7247a2b",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5ReplayWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5ReplayWork55-windows-memory-3072.json": "efd3846c75398140694584572f024a87718be65719d7d7240e1a2a08acecf7f9",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5BranchWork55.json": "e1cea96a79211c712955dbb24012a679c1146a089f17897608e13eca5248d3eb",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5BranchWork55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5BranchWork55-windows-memory-3072.json": "f681d45825d61e69cfca6923e19a3dcf080e429476a118295f1223610fa3f9c2",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5Work55.json": "1a647717244a72298d9c12671d97235330544eab123188eca30379a63471a8c2",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5Work55.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/paper-p1-p15-source/MD4B5Work55-windows-memory-3072.json": "91d3d11b32c4b49283a7dea51a7a94e51f18a220398000d1383575525f08fce1",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4B5Work55.json": "9dcb70521635527f06c254c56f4774c2cd187492a955e9f879e1fa66e9dc8c98",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4B5Work55.log": "3d5f845d89dd0e9a1382ba5b29dfbcebeb8eb49e57ec074560cb61ed73a596eb",
+    "outputs/research/mathematics/paper-p1-p15-source/AuditMD4B5Work55-windows-memory-3072.json": "45236a4ddb21c031002704f765cc006e078606c9599498c025299c29fbccb7e1"
+  },
+  "axiomDependencies": {
+    "Cryptopals.MD4OptionTripleWork55.bind_model_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4OptionTripleWork55.bind_accept": [
+      "propext"
+    ],
+    "Cryptopals.MD4OptionTripleWork55.result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4OptionTripleWork55.model_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4OptionTripleWork55.forward": [],
+    "Cryptopals.MD4OptionTripleWork55.inverse": [],
+    "Cryptopals.MD4B5LocalWork55.c3_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.c3_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.c3_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.b3_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.b3_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.b3_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.a4_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.a4_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.a4_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.d4_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.d4_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.d4_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready28_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready31_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready_m10_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready_m10_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready29_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready_m11_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.ready_m11_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit28_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit31_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit29_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit_m10_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit_m10_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit_m11_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5LocalWork55.edit_m11_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met28_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met29_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met31_result": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met28_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met29_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met31_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met28_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met29_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.met31_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.tail_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.tail_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.tail_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.post_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.post_forward": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5ReplayWork55.post_inverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.result28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.result29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.result31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.forward28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.forward29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.forward31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.inverse28": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.inverse29": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5BranchWork55.inverse31": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.forward_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.inverse_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.through_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.through_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.through_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.through_unit_steps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MD4B5Work55.through_result_and_prices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5BranchWork55-03d201192a93-1-9p136.json": "f73e28144c723aec6ec252e00ff52035ea79127f266fa14d83a257f87c1b6a46",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5BranchWork55-03d201192a93-1-9p136.log": "87266d7ae0f809b9f1c789516c094f8403c989ae489e9222d2e03e978d5eccdc",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5BranchWork55-03d201192a93-source.txt": "03d201192a9310e233e91c3a9be8fcc19cb9adc6dd55e272fdc895468896acbc",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5BranchWork55-03d201192a93-windows-memory-3072.json": "5fdb95c9522696aef29f467a4cc6a1b767fc0582c229524d893c7b5525a79519",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5LocalWork55-47cb4371d714-1-45p902.json": "cbb72d6b6d0a3815a35acfa4cd2bb98367e0d5cb360151866122568c3e3e574e",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5LocalWork55-47cb4371d714-1-45p902.log": "f63e0e7a318f0cee8ea3ea7562c970e930b654351a8b64fd03e053076f65c037",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5LocalWork55-47cb4371d714-source.txt": "47cb4371d7142ed6df5fbba3df7b75dabcdaa4139b3d26ac6e6bb7b2d2347bd2",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5LocalWork55-47cb4371d714-windows-memory-3072.json": "534f2461bee378e481b0d76c2fd9243db8f55d39f1cdaf86e73aaf7c22fa60ad",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-658ecdb3b686-3221226505-18p9.json": "7621658e2d80d6926f1f79491eb9c8267dfe9176bd66e53bb28e20e77ea8c034",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-658ecdb3b686-3221226505-18p9.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-658ecdb3b686-source.txt": "658ecdb3b6868617ebf8641641a08c476164ebaf02c86bc5454fa6a062c4478e",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-658ecdb3b686-windows-memory-3072.json": "488fab458a28ea2fbb0152914224bb5f98875dabfdf14503e7efd4666c18b77c",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-7d3997c82783-1-8p981.json": "dc4dea0faf21980e6f2bbe33fbf0d29bb0ba5f1c575b0b7624f39f34d486d15c",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-7d3997c82783-1-8p981.log": "237459d2a4f9f835d54283179f54f4d0f7f51b4af546f3498026d429f7eefa0a",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-7d3997c82783-source.txt": "7d3997c8278345391e26064bee9b02a3dcd3778518df051339511a1921703f2e",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-7d3997c82783-windows-memory-3072.json": "96fb38ef14c705daaa75862e558a1b8911d662a7381d65211910d218b982198c",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-91b2322fa15d-3221226505-19p85.json": "e174cd2ef90f4d06a2805cd716ad7f0c3b0d81c42f2babd86605868434b74a58",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-91b2322fa15d-3221226505-19p85.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-91b2322fa15d-source.txt": "91b2322fa15d2dea05d54e44d8d63738852458e3ec639dc75dfad3d42dbd2300",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-91b2322fa15d-windows-memory-3072.json": "d5c82f90d2c6faf056ead432b745658100ce27222cf05a82e9bbbbf46208369c",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-f7049a7c70fa-3221226505-18p977.json": "11cc832298145937c626bd092780c8475da230cc43465ede39b86a458846a825",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-f7049a7c70fa-3221226505-18p977.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-f7049a7c70fa-source.txt": "f7049a7c70fabcf5ad7a90576c840cbfe329ccd660b40b56eea6617d26e3ae11",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-f7049a7c70fa-windows-memory-3072.json": "b046e32c89ffcc2f995c57e554615ae45a906b3f1927d6b4d2aad593c7614069",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-full-draft.txt": "658ecdb3b6868617ebf8641641a08c476164ebaf02c86bc5454fa6a062c4478e",
+    "outputs/research/mathematics/md4-b5-work-development/MD4B5Work55-prefix-shared-draft.txt": "f7049a7c70fabcf5ad7a90576c840cbfe329ccd660b40b56eea6617d26e3ae11",
+    "outputs/research/mathematics/md4-b5-work-development/MD4OptionTripleWork55-7120ab9c7de6-before-bind-interface-windows-memory-2048.json": "b4b223d5ee3641e686e2d60772c38bbd55c57414cc0f039c6b9c60ab3d60bdf6",
+    "outputs/research/mathematics/md4-b5-work-development/MD4OptionTripleWork55-7120ab9c7de6-before-bind-interface.json": "1529fd53e95b84e1d7c8f928ac0cf949ea8108283e38006196f6194a281ce60a",
+    "outputs/research/mathematics/md4-b5-work-development/MD4OptionTripleWork55-7120ab9c7de6-before-bind-interface.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/md4-b5-work-development/MD4OptionTripleWork55-7120ab9c7de6-source.txt": "7120ab9c7de68bee836aa649612aef99af81611caed0c368f65e5decfda0f551"
+  },
+  "retainedEvidenceSha256": {
+    "docs/MD4_B5_WORK_COMPONENT.md": "24f0435faf043deb74f418a552794636fdbd267db52e0ad35b0fd5a8a817d207",
+    "outputs/research/mathematics/md4-b5-work-audit-plan.json": "7baccb72154b7c813aebaace63e8c8fdebaa7601470dbc53811211e4f25da880",
+    "outputs/research/mathematics/checkpoint_md4_b5_work.py": "7ed748e60eb9c238a6c18eb6778e398535e266f276ceb8604881b51ed729e090",
+    "outputs/research/mathematics/run_md4_b5_work_source.py": "4d83d1e908ed482bd8535a426927413b55e10d23f6dc8bfe30c2429219b4487a",
+    "outputs/research/mathematics/run_md4_b5_work_with_os_cap.py": "b4dda4e5c1a6213a8d73a0d450ad9f12ab0a4d7e427fd615f4402aec33d8c99c"
+  },
+  "sourceCompilerSeconds": 39.546,
+  "exactNameQuerySeconds": 8.667,
+  "parentReceiptSha256": {
+    "docs/benchmarks/md4-c5-work-source-checkpoint.json": "f15f2528da9a782f3db64c6e36bd3e3c97bf982a8dcddd4020fd4ad31b541971",
+    "docs/benchmarks/md4-full-work-source-checkpoint.json": "2bdd21295cef2799945800c9736ab5e0169bd1ba1b5afcd18dcee8e09d81d8b2"
+  },
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "initialLargerCapBaselineReuse": {
+    "failure": "outputs/research/mathematics/md4-paper-development/MD4ModificationCore-e86c9c6ff38d-2048.json",
+    "containedImport": "MD4ModificationCore",
+    "sourceSha256": "e86c9c6ff38d51bda4c555bab661f6e94a86fc51d1ce933868fa260a6e44c11a",
+    "exactTarget2048AttemptClaimed": false
+  },
+  "priorReceiptUnionNames": 2578,
+  "disjointNewNames": 65,
+  "checkedReceiptUnionNames": 2643,
+  "freshJoined2643Query": false,
+  "freshCombinedSourceBuild": false,
+  "correctedPaper124CollisionProved": true,
+  "completeWeightedOuterWorkProved": true,
+  "completeInitialWritesAndA5ScheduleProved": true,
+  "completeThroughD5ScheduleProved": true,
+  "completeThroughC5ScheduleProved": true,
+  "b5BranchForwardCaps": {
+    "28": 190,
+    "29": 179,
+    "31": 171
+  },
+  "b5BranchInverseCaps": {
+    "28": 0,
+    "29": 0,
+    "31": 0
+  },
+  "b5SourceOrder": [
+    28,
+    29,
+    31
+  ],
+  "b5ForwardCap": 540,
+  "b5InverseCap": 0,
+  "throughB5ForwardCap": 3822,
+  "throughB5InverseCap": 70,
+  "throughB5UnitStepCap": 3892,
+  "throughB5SourceResultAndSuccessfulReturnProved": true,
+  "allThreeB5BranchesAndGuardReplayRejectionPathsCovered": true,
+  "completeThroughB5ScheduleProved": true,
+  "completePreparation": false,
+  "fullPrimitiveStepScheduleProved": false,
+  "completeW2": true,
+  "completeW3": false,
+  "completeW4": false,
+  "completeR104b4": false,
+  "completeR104b": false,
+  "completeA6e2": false,
+  "completeMathematics": false,
+  "completeGoal": false,
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nextExecutionTask": "R10.4b.4",
+  "nextMathematicalObligation": "W3.b: late A6/D6/C6 preparation prices; W3.c verifier; W3.d complete cost composition; then W4-W5"
+}

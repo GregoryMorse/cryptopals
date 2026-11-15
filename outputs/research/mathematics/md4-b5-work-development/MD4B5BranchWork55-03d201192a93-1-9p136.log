@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\MD4B5BranchWork55.lean:47:21: error: Type mismatch: After simplification, term
+  MD4B5ReplayWork55.post_spec block after 28 0
+ has type
+  (MD4B5ReplayWork55.post block after 28 0).value = true ↔
+    MD4HostB5Replay55.tailReplay block after ∧
+      MD4HostC5Replay55.first after 11 = MD4HostC5Replay55.first block 11 + 0 ∧
+        (MD4HostC5Replay55.second block 3 ^^^ MD4HostC5Replay55.second after 3) &&& 1 <<< 28 ≠ 0
+but is expected to have type
+  (MD4B5ReplayWork55.post block after 28 0).value = true ↔
+    MD4HostB5Replay55.tailReplay block after ∧
+      MD4HostC5Replay55.first after 11 = MD4HostC5Replay55.first block 11 ∧
+        (MD4HostC5Replay55.second block 3 ^^^ MD4HostC5Replay55.second after 3) &&& 1 <<< 28 ≠ 0
+D:\Source\Repos\cryptopals\lean\MD4B5BranchWork55.lean:66:21: error: Type mismatch: After simplification, term
+  MD4B5ReplayWork55.post_spec block after 31 0
+ has type
+  (MD4B5ReplayWork55.post block after 31 0).value = true ↔
+    MD4HostB5Replay55.tailReplay block after ∧
+      MD4HostC5Replay55.first after 11 = MD4HostC5Replay55.first block 11 + 0 ∧
+        (MD4HostC5Replay55.second block 3 ^^^ MD4HostC5Replay55.second after 3) &&& 1 <<< 31 ≠ 0
+but is expected to have type
+  (MD4B5ReplayWork55.post block after 31 0).value = true ↔
+    MD4HostB5Replay55.tailReplay block after ∧
+      MD4HostC5Replay55.first after 11 = MD4HostC5Replay55.first block 11 ∧
+        (MD4HostC5Replay55.second block 3 ^^^ MD4HostC5Replay55.second after 3) &&& 1 <<< 31 ≠ 0

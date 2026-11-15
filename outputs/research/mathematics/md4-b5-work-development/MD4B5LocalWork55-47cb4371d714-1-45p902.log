@@ -1,0 +1,49 @@
+D:\Source\Repos\cryptopals\lean\MD4B5LocalWork55.lean:107:20: error(lean.unknownIdentifier): Unknown identifier `MD4B5M10Correction55.mask18`
+D:\Source\Repos\cryptopals\lean\MD4B5LocalWork55.lean:108:46: error: unsolved goals
+block : Block
+⊢ MD4B5M10Correction55.localC3 (firstRoundPrefix MD4.initial block 10)[0] (firstRoundPrefix MD4.initial block 10)[1]
+            (firstRoundPrefix MD4.initial block 10)[2] (firstRoundPrefix MD4.initial block 10)[3] block[10] &&&
+          sorry =
+        0 ∧
+      (firstRoundPrefix MD4.initial block 10)[1] &&& sorry = (firstRoundPrefix MD4.initial block 10)[2] &&& sorry ∧
+        MD4B5M10Correction55.localB3 (firstRoundPrefix MD4.initial block 10)[0]
+                (firstRoundPrefix MD4.initial block 10)[1] (firstRoundPrefix MD4.initial block 10)[2]
+                (firstRoundPrefix MD4.initial block 10)[3] block[10] block[11] &&&
+              sorry =
+            sorry ∧
+          MD4B5M10Correction55.localA4 (firstRoundPrefix MD4.initial block 10)[0]
+                (firstRoundPrefix MD4.initial block 10)[1] (firstRoundPrefix MD4.initial block 10)[2]
+                (firstRoundPrefix MD4.initial block 10)[3] block[10] block[11] block[12] &&&
+              sorry =
+            sorry ↔
+    MD4B5M10Correction55.localC3 (firstRoundPrefix MD4.initial block 10)[0] (firstRoundPrefix MD4.initial block 10)[1]
+            (firstRoundPrefix MD4.initial block 10)[2] (firstRoundPrefix MD4.initial block 10)[3] block[10] &&&
+          MD4B5BitCorrection55.mask18 =
+        0 ∧
+      (firstRoundPrefix MD4.initial block 10)[1] &&& MD4B5BitCorrection55.mask18 =
+          (firstRoundPrefix MD4.initial block 10)[2] &&& MD4B5BitCorrection55.mask18 ∧
+        MD4B5M10Correction55.localB3 (firstRoundPrefix MD4.initial block 10)[0]
+                (firstRoundPrefix MD4.initial block 10)[1] (firstRoundPrefix MD4.initial block 10)[2]
+                (firstRoundPrefix MD4.initial block 10)[3] block[10] block[11] &&&
+              MD4B5BitCorrection55.mask18 =
+            MD4B5BitCorrection55.mask18 ∧
+          MD4B5M10Correction55.localA4 (firstRoundPrefix MD4.initial block 10)[0]
+                (firstRoundPrefix MD4.initial block 10)[1] (firstRoundPrefix MD4.initial block 10)[2]
+                (firstRoundPrefix MD4.initial block 10)[3] block[10] block[11] block[12] &&&
+              MD4B5BitCorrection55.mask18 =
+            MD4B5BitCorrection55.mask18
+D:\Source\Repos\cryptopals\lean\MD4B5LocalWork55.lean:161:38: error(lean.unknownIdentifier): Unknown identifier `MD4B5M10Correction55.mask18`
+D:\Source\Repos\cryptopals\lean\MD4B5LocalWork55.lean:162:50: error: unsolved goals
+block : Block
+⊢ rewriteWord
+      (rewriteWord (rewriteWord block ⟨0, editM10._proof_2⟩ ⟨10, readyM10._proof_4⟩ (block[10] + 1 <<< 7))
+        ⟨0, editM10._proof_2⟩ ⟨12, readyM10._proof_6⟩ (block[12] - sorry))
+      ⟨0, editM10._proof_2⟩ ⟨14, editM10._proof_3⟩ (block[14] - sorry) =
+    rewriteWord
+      (rewriteWord
+        (rewriteWord block ⟨0, MD4B5M10Correction55.m10Correction._proof_1⟩
+          ⟨10, MD4B5M10Correction55.m10Correction._proof_2⟩ (block[10] + 1 <<< 7))
+        ⟨0, MD4B5M10Correction55.m10Correction._proof_1⟩ ⟨12, MD4B5M10Correction55.m10Correction._proof_3⟩
+        (block[12] - MD4B5BitCorrection55.mask18))
+      ⟨0, MD4B5M10Correction55.m10Correction._proof_1⟩ ⟨14, MD4B5M10Correction55.m10Correction._proof_4⟩
+      (block[14] - MD4B5BitCorrection55.mask18)

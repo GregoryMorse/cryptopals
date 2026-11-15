@@ -1,0 +1,23 @@
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:74:14: error: unexpected token 'prefix'; expected identifier
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:84:71: error: unexpected token 'prefix'; expected ')', '↑', '↥', '⇑' or term
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:84:77: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:91:59: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:91:58: error: (↥) must have a function type, not
+  ?m.8
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:90:34: error: unsolved goals
+initial : Block
+⊢ sorry.value = ((MD4HostEarlyProgram55.beforeC5 initial).bind MD4HostEarlyProgram55.c5).bind MD4HostEarlyProgram55.b5
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:91:13: warning: declaration uses `sorry`
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:91:65: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:95:56: error: unexpected token 'prefix'; expected ')', '↑', '↥', '⇑' or term
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:95:55: error: (↥) must have a function type, not
+  MD4StepWork55.Report.forward ?m.10 ≤ 3282
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:95:62: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:99:52: error: unexpected token 'prefix'; expected ')', '↑', '↥', '⇑' or term
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:99:51: error: (↥) must have a function type, not
+  MD4StepWork55.Report.inverse ?m.10 ≤ 70
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:99:58: error: unexpected identifier; expected ':'
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:110:43: error: unexpected token 'prefix'; expected ')', '_', '↑', '↥', '⇑', identifier or term
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:110:42: error: (↥) must have a function type, not
+  ?m.17
+D:\Source\Repos\cryptopals\lean\MD4B5Work55.lean:110:49: error: unexpected identifier; expected ':'
