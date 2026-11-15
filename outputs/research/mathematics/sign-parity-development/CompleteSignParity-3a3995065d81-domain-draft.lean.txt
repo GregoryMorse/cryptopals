@@ -1,0 +1,86 @@
+import CrossOrderSignSeparation
+import UnitCoordinateLadderParity
+import CanonicalResidueCompletion
+
+set_option autoImplicit false
+
+/-! Complete candidate computation followed by the extra parity observation.
+The secret is a correctness witness; all program inputs are observations,
+public group/curve parameters, residue candidates and optional proposals. -/
+namespace Cryptopals.CompleteSignParity
+
+open Cryptopals.AffinePointArithmetic
+open Cryptopals.AffineCanonicalCoordinates
+open Cryptopals.CanonicalPointSigns
+
+variable (p : Nat) [Fact (Nat.Prime p)] (a b : Int)
+variable [(curve (a : ZMod p) (b : ZMod p)).IsElliptic]
+
+noncomputable def finish (base : Point p a b) (limit modulus : Nat) (input : Int)
+    (residues : List Nat) (proposals : Point p a b → Nat → Option Nat) (observedParity : Nat) :
+    Option Nat × Nat :=
+  let report := CanonicalResidueCompletion.complete p a b base limit modulus input residues proposals
+  (report.1.bind (fun candidate => CrossOrderSignSeparation.select limit candidate observedParity), report.2)
+
+theorem complete_recovery (large : 2 < p) (base : Point p a b)
+    (limit modulus : Nat) (input : Int) (residues : List Nat)
+    (proposals : Point p a b → Nat → Option Nat) (value : Nat)
+    (odd : limit % 2 = 1) (exactOrder : addOrderOf base = limit)
+    (positive : 0 < modulus) (within : value < limit)
+    (canonical : ∀ residue ∈ residues, residue < modulus) (safeStride : 2*modulus ≤ limit)
+    (represented : value % modulus ∈ residues)
+    (observed : coordinate p a b (value • base) = some (normalize p input)) :
+    (finish p a b base limit modulus input residues proposals (value % 2)).1 = some value := by
+  obtain ⟨candidate,returned,candidateWithin,signClass⟩ :=
+    CanonicalResidueCompletion.complete_scalar_class p a b large base limit modulus input
+      residues proposals value exactOrder positive within canonical safeStride represented observed
+  have signed : Cryptopals.MontgomeryTwist.sameSignClass limit value candidate := by
+    rcases signClass with same | opposite
+    · exact Or.inl same
+    · exact Or.inr opposite.2
+  have selected := CrossOrderSignSeparation.select_recovers limit value candidate odd within candidateWithin signed
+  simp only [finish,returned,Option.bind_some,selected]
+
+theorem complete_from_integer_observation (large : 2 < p) (base : Point p a b)
+    (limit modulus : Nat) (input : Int) (residues : List Nat)
+    (proposals : Point p a b → Nat → Option Nat) (value width : Nat) (coefficient : Int)
+    (regular : (coefficient : ZMod p)+2 ≠ 0) (widthValid : value < 2^width)
+    (odd : limit % 2 = 1) (exactOrder : addOrderOf base = limit)
+    (positive : 0 < modulus) (within : value < limit)
+    (canonical : ∀ residue ∈ residues, residue < modulus) (safeStride : 2*modulus ≤ limit)
+    (represented : value % modulus ∈ residues)
+    (observed : coordinate p a b (value • base) = some (normalize p input)) :
+    (finish p a b base limit modulus input residues proposals
+      (Cryptopals.ProjectiveIntegerLadder.ladder p coefficient 1 value width)).1 = some value := by
+  rw [UnitCoordinateLadderParity.integer_ladder_parity p large coefficient regular value width widthValid]
+  exact complete_recovery p a b large base limit modulus input residues proposals value
+    odd exactOrder positive within canonical safeStride represented observed
+
+theorem pair_attempt_count (base : Point p a b) (limit modulus : Nat) (input : Int)
+    (residues : List Nat) (proposals : Point p a b → Nat → Option Nat) (observedParity : Nat) :
+    (finish p a b base limit modulus input residues proposals observedParity).2 ≤ 2*residues.length :=
+  CanonicalResidueCompletion.complete_count p a b base limit modulus input residues proposals
+
+theorem whole_failure_event_empty (large : 2 < p) (base : Point p a b) (limit modulus width : Nat)
+    (inputs : Nat → Int) (residues : Nat → List Nat)
+    (proposals : Nat → Point p a b → Nat → Option Nat) (coefficient : Int)
+    (regular : (coefficient : ZMod p)+2 ≠ 0) (widthValid : limit ≤ 2^width)
+    (odd : limit % 2 = 1) (exactOrder : addOrderOf base = limit) (positive : 0 < modulus)
+    (canonical : ∀ value < limit, ∀ residue ∈ residues value, residue < modulus)
+    (safeStride : 2*modulus ≤ limit) (represented : ∀ value < limit, value % modulus ∈ residues value)
+    (observed : ∀ value < limit, coordinate p a b (value • base) = some (normalize p (inputs value))) :
+    {value | value < limit ∧
+      (finish p a b base limit modulus (inputs value) (residues value) (proposals value)
+        (Cryptopals.ProjectiveIntegerLadder.ladder p coefficient 1 value width)).1 ≠ some value} = ∅ := by
+  ext value
+  constructor
+  · intro bad
+    have recovered := complete_from_integer_observation p a b large base limit modulus (inputs value)
+      (residues value) (proposals value) value width coefficient regular
+      (bad.1.trans_le widthValid) odd exactOrder positive bad.1 (canonical value bad.1)
+      safeStride (represented value bad.1) (observed value bad.1)
+    exact False.elim (bad.2 recovered)
+  · intro impossible
+    cases impossible
+
+end Cryptopals.CompleteSignParity

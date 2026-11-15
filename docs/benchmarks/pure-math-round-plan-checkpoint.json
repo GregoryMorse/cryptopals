@@ -5,8 +5,8 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    7.0,
-    15.0
+    5.25,
+    11.25
   ],
   "inputAnchorFiles": 20,
   "explicitExitChecks": 9,
@@ -378,9 +378,11 @@
     {
       "task": "R10.4c.1",
       "round": "R10.4c",
-      "action": "Audit P25-P27 and P31 finite search and curve coordinates.",
+      "action": "Checked: P25-P27/P31 mathematics and all three repairs.",
       "requiredEvidence": "Map walk/collision laws, complete BSGS/prime-power/CRT, exact group orders, ladder/twist conversions and both signs; retain infinity, denominator and finite search boundaries.",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p25-p27-p31.json",
+      "acceptanceField": "completeR104c1"
     },
     {
       "task": "R10.4c.2",
@@ -579,11 +581,11 @@
     "R10.4b.3",
     "R10.4b.4",
     "R10.4b.5",
-    "R10.4b.6"
+    "R10.4b.6",
+    "R10.4c.1"
   ],
-  "remainingExecutionWorkUnits": 28,
+  "remainingExecutionWorkUnits": 27,
   "pendingWorkUnitIds": [
-    "R10.4c.1",
     "R10.4c.2",
     "R10.4c.3",
     "R10.4c.4",
@@ -612,8 +614,8 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4c.1",
-  "executionContractWorkUnits": 28,
+  "nextExecutionTask": "R10.4c.2",
+  "executionContractWorkUnits": 27,
   "currentProbabilitySubsteps": 5,
   "checkedProbabilitySubsteps": [
     "E4b-online.1",
@@ -625,11 +627,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T18:04:37.561249+00:00",
+  "recordedAtUtc": "2026-11-15T19:09:09.086003+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4c",
   "statePlanningProjection": {
-    "planSha256": "1c49f6d62b279c86bfffa088b795525e3d050eeee83b08e490917d74f737d2a8",
+    "planSha256": "0802dc988f1aa26ade3cbe2e535dc982989dbbc3e676e1a727febeca04371793",
     "nextExecutionRound": "R10.4c",
     "remainingExecutionRounds": 9,
     "executionRoundIds": [
@@ -644,8 +646,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      7.0,
-      15.0
+      5.25,
+      11.25
     ],
     "paperInventoryIds": [
       "P1",
@@ -715,7 +717,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 28,
+    "remainingExecutionWorkUnits": 27,
     "executionWorkUnitsByRound": {
       "R10.4c": 4,
       "R10.4d": 3,
@@ -727,7 +729,7 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4c.1",
+    "nextExecutionTask": "R10.4c.2",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
       "R10.4b.1",
@@ -735,7 +737,8 @@
       "R10.4b.3",
       "R10.4b.4",
       "R10.4b.5",
-      "R10.4b.6"
+      "R10.4b.6",
+      "R10.4c.1"
     ],
     "completeR104b2": true,
     "completeR104b3": true,
@@ -743,31 +746,31 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "170947d76249f411c6f28ec360f27071ee91c8b5f5865e1dcc26de34a7b47aec",
-    "currentMathematicalSubstep": "R10.4c.1/C1",
+    "executionContractsSha256": "40fe8aaebd09285555dcaf5ea1cd1ca3bb1d4d87ec73bee615ae794471e27f06",
+    "currentMathematicalSubstep": "R10.4c.2/O1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4c.1/C1.D4.K3: finish the four-paper result/domain map using the 20-name walk and 21-name lifting components, then C2/C3 and acceptance.",
-    "planRevision": "R10.4c.1: finite interval-walk and general prime-power lifting repairs now source/name checked; complete the four-paper map next.",
+    "nextConcreteAction": "R10.4c.2/O1: map P28-P30/P30a complete Schoof/SEA/eta results using the closed source, original-input parameter and complexity receipts; do not rebuild unchanged constructions.",
+    "planRevision": "R10.4c.1 accepted: 24 bundles, 154 mapped declarations and all three required repairs. Continue R10.4c.2/O1; nine rounds and 27 pending work units remain.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
-    "nextInternalMathematicalTask": "R10.4c.1/C1.D4.K3",
-    "nextInternalTask": "R10.4c.1/C1.D4.K3"
+    "nextInternalMathematicalTask": "R10.4c.2/O1",
+    "nextInternalTask": "R10.4c.2/O1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "1c49f6d62b279c86bfffa088b795525e3d050eeee83b08e490917d74f737d2a8",
-    "docs/PURE_MATH_NEXT.md": "7b149fd7702a21e05bb0f6a55026fea6a845c66af4d7918761159dbda4b2b61f",
+    "docs/PURE_MATH_ROUNDS.md": "0802dc988f1aa26ade3cbe2e535dc982989dbbc3e676e1a727febeca04371793",
+    "docs/PURE_MATH_NEXT.md": "483b2075b81669601088efae3c2a040d58e3dc77f039a3969a10e0a3fd1574a4",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "ee3fa7df98b021b02610ee7b9ca351d79585089ec31f290a3170c527806adafc",
+    "docs/PURE_MATH_EXECUTION.md": "624c86fb98e7f6a5d17877b54920b4ba8ba10ea5dcd2e67a7e7a798877a8af13",
     "scripts/render_pure_math_execution_plan.py": "34091bd28f9630573d947bb8911086586acdd3b645ad9b0f7293a7824faaa940",
-    "docs/MATHEMATICAL_GAPS.md": "5b7c1fc8816d5e88dac4267107023e4381fbe115e8358b9db434af90376f2de9",
-    "docs/REMAINING_GAPS.md": "39e3cc313b05d66ceca8fb05d6d50c8d8f35063127200b1492a1984259b6e398",
+    "docs/MATHEMATICAL_GAPS.md": "cbbcdc1aa170f406e5f0545bf032214726104291915dba5ff9eef1e497b9e01b",
+    "docs/REMAINING_GAPS.md": "139081ed25aa9cf8f0ae966509187a43e9088edc780d5f951b36caadc6719a66",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "a716c5d4991715c2eb37fa4b50becbf3e830d3dfccc6b9f9d539e7d91974c269",
+    "docs/RESEARCH_PAPERS.md": "9d97069a529f597672432d8c3f4c8c2e8d64944f492d90629ac85cc24de9e90b",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "46063061512b60d9ca35d26b916846c094f8297249b13bcda8a09e10fa98e152",
-    "docs/benchmarks/pure-math-work-unit-status.json": "21549502c7cc02af77a8bc764e10b04c2689040eb5d28d71e364f6e00cad69a0",
-    "docs/benchmarks/pure-math-execution-contracts.json": "170947d76249f411c6f28ec360f27071ee91c8b5f5865e1dcc26de34a7b47aec",
+    "scripts/check_pure_math_round_plan.py": "0d6745c467e21baf7ba984a9c566fb0db787b486592c27f23ccb02b2120b3a07",
+    "docs/benchmarks/pure-math-work-unit-status.json": "28fdd4c45a7db4f3bdbf8298fe0b33f804acf573e4b3415d2617567fb88941cd",
+    "docs/benchmarks/pure-math-execution-contracts.json": "40fe8aaebd09285555dcaf5ea1cd1ca3bb1d4d87ec73bee615ae794471e27f06",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -775,17 +778,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/interval-walk-proofs.json": "58bef86ab1f93eb9f15385d16cfc0a40ff8bcaddfbedf8a51c646f74475f4626",
-    "docs/GROUP_INTERVAL_WALK_WORK.md": "3c8117998512154a86b8045190fe66f68fb3312122c1a998014f461be1fe6077"
+    "docs/benchmarks/paper-scope-p25-p27-p31.json": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25",
+    "docs/GROUP_CURVE_PAPER_SCOPE_WORK.md": "088b3cb437e487fa35e840c732f53c558a59c69c9476b4c254e4e935b5370e8e"
   },
-  "sourceCheckpointCommit": "9bbef62c053d1a45eaea2e29616be19275cc1172",
+  "sourceCheckpointCommit": "a1c7f1a48abac60d34f28ea06d3859841642eeed",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 4,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/interval-walk-proofs.json",
-  "currentMathematicalProofMap": "docs/GROUP_INTERVAL_WALK_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p25-p27-p31.json",
+  "currentMathematicalProofMap": "docs/GROUP_CURVE_PAPER_SCOPE_WORK.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

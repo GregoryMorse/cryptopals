@@ -1,0 +1,176 @@
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:26:2: error: unsolved goals
+case inl
+K : Type u_1
+inst✝ : Field K
+coefficient x z : K
+zero : (x, z).1 = 0
+nonzero : (x, z).2 ≠ 0
+⊢ ¬x * x - z * z = 0 ∧ ((4 = 0 ∨ x = 0) ∨ x * x + coefficient * x * z + z * z = 0)
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:28:2: error: unsolved goals
+case inr
+K : Type u_1
+inst✝ : Field K
+coefficient x z : K
+nonzero : (x, z).1 ≠ 0
+zero : (x, z).2 = 0
+⊢ ¬x * x - z * z = 0 ∧ ((4 = 0 ∨ z = 0) ∨ x * x + coefficient * x * z + z * z = 0)
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:27:10: warning: This simp argument is unused:
+  Axis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [doubleXZ, zero, nonzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:27:26: warning: This simp argument is unused:
+  zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Axis, doubleXZ, nonzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:29:10: warning: This simp argument is unused:
+  Axis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [doubleXZ, zero, nonzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:29:26: warning: This simp argument is unused:
+  zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Axis, doubleXZ, nonzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:35:10: error: Tactic `subst` failed: 'z' occurs at
+  (x, z).1
+
+K : Type u_1
+inst✝ : Field K
+coefficient : K
+fourNonzero : 4 ≠ 0
+regular : coefficient + 2 ≠ 0
+x z : K
+nonzero : (x, z).1 ≠ 0
+left✝ : (x, z).1 = z
+⊢ Axis (doubleXZ coefficient (x, z))
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:49:10: error: Tactic `subst` failed: 't' occurs at
+  (s, t).1
+
+K : Type u_1
+inst✝ : Field K
+x z : K
+axis : Axis (x, z)
+s t : K
+diagonalNonzero : (s, t).1 ≠ 0
+left✝ : (s, t).1 = t
+⊢ Diagonal (differentialAddXZ 1 (x, z) (s, t))
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:67:41: warning: This simp argument is unused:
+  ladderStepHost_branches
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, Bool.false_eq_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:67:65: warning: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, ladderStepHost_branches, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:67:84: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, ladderStepHost_branches, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:69:31: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ladderStepHost_branches, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:69:41: warning: This simp argument is unused:
+  ladderStepHost_branches
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ite_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:69:65: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ite_false, ladderStepHost_branches]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:74:41: warning: This simp argument is unused:
+  ladderStepHost_branches
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, Bool.false_eq_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:74:65: warning: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, ladderStepHost_branches, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:74:84: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, evenStep, ite_true, ladderStepHost_branches, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:77:31: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ladderStepHost_branches, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:77:41: warning: This simp argument is unused:
+  ladderStepHost_branches
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ite_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:77:65: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Shape, oddStep, ite_false, ladderStepHost_branches]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:117:7: error: invalid 'by' tactic, expected type has not been provided
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:121:7: error: invalid 'by' tactic, expected type has not been provided
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:132:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (↑?a).val
+in the target expression
+  ZMod.val 2 = ZMod.val 0
+
+p : ℕ
+inst✝ : Fact (Nat.Prime p)
+large : 2 < p
+coefficient : ℤ
+regular : ↑coefficient + 2 ≠ 0
+scalar width : ℕ
+bounded : scalar < 2 ^ width
+zero : 2 = 0
+values : ZMod.val 2 = ZMod.val 0
+⊢ False
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:139:93: error: Application type mismatch: The argument
+  value
+has type
+  (hostLadderX (↑coefficient) 1 scalar width).val = scalar % 2
+but is expected to have type
+  (hostLadderX (↑coefficient) (↑1) scalar width).val = scalar % 2
+in the application
+  Eq.trans (ProjectiveIntegerLadder.ladder_value p coefficient 1 scalar width) value

@@ -1,0 +1,36 @@
+import CrossOrderSignSeparation
+import UnitCoordinateLadderParity
+import CompleteSignParity
+import SignParityBudget
+
+#print axioms Cryptopals.CrossOrderSignSeparation.opposite_parities
+#print axioms Cryptopals.CrossOrderSignSeparation.parity_identifies
+#print axioms Cryptopals.CrossOrderSignSeparation.select_recovers
+#print axioms Cryptopals.CrossOrderSignSeparation.odd_residue_ambiguity
+#print axioms Cryptopals.CrossOrderSignSeparation.published_ambiguous_pair
+#print axioms Cryptopals.UnitCoordinateLadderParity.double_axis
+#print axioms Cryptopals.UnitCoordinateLadderParity.double_diagonal
+#print axioms Cryptopals.UnitCoordinateLadderParity.add_axis_diagonal
+#print axioms Cryptopals.UnitCoordinateLadderParity.add_diagonal_axis
+#print axioms Cryptopals.UnitCoordinateLadderParity.step_shape
+#print axioms Cryptopals.UnitCoordinateLadderParity.fold_shape
+#print axioms Cryptopals.UnitCoordinateLadderParity.run_shape
+#print axioms Cryptopals.UnitCoordinateLadderParity.axis_decoder
+#print axioms Cryptopals.UnitCoordinateLadderParity.diagonal_decoder
+#print axioms Cryptopals.UnitCoordinateLadderParity.field_ladder_parity
+#print axioms Cryptopals.UnitCoordinateLadderParity.integer_ladder_parity
+#print axioms Cryptopals.CompleteSignParity.complete_recovery
+#print axioms Cryptopals.CompleteSignParity.complete_from_integer_observation
+#print axioms Cryptopals.CompleteSignParity.pair_attempt_count
+#print axioms Cryptopals.CompleteSignParity.coordinate_none_iff
+#print axioms Cryptopals.CompleteSignParity.encoded_coordinate_exists
+#print axioms Cryptopals.CompleteSignParity.published_integer_observation
+#print axioms Cryptopals.CompleteSignParity.public_complete_recovery
+#print axioms Cryptopals.CompleteSignParity.public_complete_from_integer_observation
+#print axioms Cryptopals.CompleteSignParity.public_pair_attempt_count
+#print axioms Cryptopals.CompleteSignParity.whole_failure_event_empty
+#print axioms Cryptopals.SignParityBudget.classify_sound
+#print axioms Cryptopals.SignParityBudget.classify_correct
+#print axioms Cryptopals.SignParityBudget.classify_ne_none
+#print axioms Cryptopals.SignParityBudget.bad_event_subset_collision
+#print axioms Cryptopals.SignParityBudget.conditional_total_tag_budget

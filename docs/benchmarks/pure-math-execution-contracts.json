@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T17:06:17.422289+00:00",
+  "recordedAtUtc": "2026-11-15T19:02:21.753743+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
-  "nextTask": "R10.4c.1",
+  "nextTask": "R10.4c.2",
   "remainingAcceptanceRounds": 9,
-  "remainingWorkUnits": 28,
+  "remainingWorkUnits": 27,
   "provisionalFocusedHours": [
-    7.0,
-    15.0
+    5.25,
+    11.25
   ],
   "buildWaitHours": null,
   "forecastConfidence": "Low: reuse-only audit allowances, excluding newly evidenced required proofs and unmeasured build waits; not a completion-time promise.",
@@ -88,66 +88,11 @@
   ],
   "workUnits": [
     {
-      "task": "R10.4c.1",
-      "round": "R10.4c",
-      "dependsOn": [
-        "docs/benchmarks/paper-scope-p16-p24.json"
-      ],
-      "focusedHours": [
-        1.75,
-        3.75
-      ],
-      "inputAnchors": [
-        "docs/RESEARCH_PAPERS.md",
-        "docs/MATHEMATICAL_GAPS.md",
-        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
-        "docs/GROUP_PRIME_POWER_WORK.md",
-        "docs/GROUP_INTERVAL_WALK_WORK.md"
-      ],
-      "requiredStatements": [
-        "Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.",
-        "Map ladder/differential/twist conversions and both signs, retaining identity, denominator and bit-width boundaries.",
-        "Use finite completion or the exact walk law plus its bounded exhaustion allocation; pin the actual parent theorem premises."
-      ],
-      "plannedEvidence": [
-        "docs/benchmarks/paper-scope-p25-p27-p31.json"
-      ],
-      "validation": "Exact result-to-theorem/source mapping and primary-section comparison; targeted proof repair only for a witnessed required omission.",
-      "rejectClosureIf": [
-        "A sign, point-order, exceptional-coordinate or finite-search premise disappears in composition."
-      ],
-      "status": "pending",
-      "executionSteps": [
-        {
-          "step": 1,
-          "action": "Extract exact finite interval, BSGS, prime-power and CRT contracts for P25-P27/P31 from accepted group/curve receipts."
-        },
-        {
-          "step": 2,
-          "action": "Trace ladder, differential-coordinate and twist conversions through identity, denominator, width and both-sign branches at the actual parent endpoints."
-        },
-        {
-          "step": 3,
-          "action": "Check deterministic completion or the named walk law and finite exhaustion bound; repair a missing pure-math implication before publishing the four-ID manifest."
-        }
-      ],
-      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
-      "requiredMathematicalRepair": {
-        "id": "P26-prime-power-digits",
-        "worksheet": "docs/GROUP_PRIME_POWER_WORK.md",
-        "additionalFocusedHours": [
-          1,
-          2
-        ],
-        "status": "pending",
-        "reason": "Existing square-free/complete-projection routes do not implement general prime-power digit lifting."
-      }
-    },
-    {
       "task": "R10.4c.2",
       "round": "R10.4c",
       "dependsOn": [
-        "R10.4c.1"
+        "docs/benchmarks/paper-scope-p16-p24.json",
+        "docs/benchmarks/paper-scope-p25-p27-p31.json"
       ],
       "focusedHours": [
         0.25,
@@ -1338,10 +1283,11 @@
   "scopeChangeRule": "A new required omission needs an exact mathematical statement, primary evidence, dependency, affected acceptance gate and explicit bounded repair/count/forecast update. Never mark an unmet gate complete.",
   "continuationRule": "Continue consecutively to complete acceptance gates. Commit coherent checked components promptly. A helper, compiler invocation, context boundary or agent turn is not a round exit.",
   "acceptedPrerequisites": {
-    "docs/benchmarks/paper-scope-p16-p24.json": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1"
+    "docs/benchmarks/paper-scope-p16-p24.json": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1",
+    "docs/benchmarks/paper-scope-p25-p27-p31.json": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25"
   },
   "firstUncheckedProbabilitySubstep": null,
-  "currentInternalTask": "R10.4c.1/C1",
+  "currentInternalTask": "R10.4c.2/O1",
   "currentInternalTaskContract": "docs/PURE_MATH_EXECUTION.md",
   "resultWorksheet": "docs/PURE_MATH_EXECUTION.md",
   "currentComponentReceipts": [
@@ -1359,7 +1305,11 @@
     "docs/benchmarks/md4-d5-work-source-checkpoint.json",
     "docs/benchmarks/paper-scope-p19-p20.json",
     "docs/benchmarks/paper-scope-p21-p24.json",
-    "docs/benchmarks/paper-scope-p16-p24.json"
+    "docs/benchmarks/paper-scope-p16-p24.json",
+    "docs/benchmarks/paper-scope-p25-p27-p31.json",
+    "docs/benchmarks/sign-parity-proofs.json",
+    "docs/benchmarks/interval-walk-proofs.json",
+    "docs/benchmarks/group-curve-legacy-name-checkpoint.json"
   ],
   "probabilityCompletionTask": "R10.4b.3",
   "probabilityCompletionAllowance": [
@@ -1368,72 +1318,19 @@
   ],
   "currentUnitSubsteps": [
     {
-      "id": "C1",
+      "id": "O1",
       "status": "pending",
-      "action": "Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises.",
-      "repairSteps": [
-        "Prove the general base-q prefix and digit projection invariants.",
-        "Prove the bounded source-shaped digit-lifting loop and its complete finite cost.",
-        "Compose computed prime-power residues with manual CRT and matching isolated arithmetic routes.",
-        "Validate complete P25-P27/P31 scope, including the new general variant, before acceptance."
-      ],
-      "checkedComponent": {
-        "receipt": "docs/benchmarks/group-prime-power-proofs.json",
-        "sha256": "aa58887682b7816163cb3716dfa2418f378675bcfa668625472e583fda503ae3",
-        "acceptanceField": "completeD3"
-      },
-      "repairProgress": {
-        "checked": [
-          "D1",
-          "D2",
-          "D3"
-        ],
-        "pending": [
-          "D4"
-        ],
-        "nextAction": "C1.D4/K3: join the 20 checked walk/completion endpoints and 21 checked digit-lifting endpoints into the exact P25/P26/P27/P31 result/domain matrix, then finish C2 and C3 before accepting the unit."
-      },
-      "additionalRequiredRepairs": [
-        {
-          "id": "P25-finite-walk",
-          "status": "component-checked",
-          "worksheet": "docs/GROUP_INTERVAL_WALK_WORK.md",
-          "packages": [
-            "K1",
-            "K2",
-            "K3"
-          ],
-          "focusedHours": [
-            0.5,
-            1.0
-          ],
-          "checkedPackages": [
-            "K1",
-            "K2"
-          ],
-          "pendingPackages": [
-            "K3"
-          ],
-          "receipt": "docs/benchmarks/interval-walk-proofs.json"
-        }
-      ],
-      "checkedPriceComponents": [
-        {
-          "receipt": "docs/benchmarks/interval-walk-proofs.json",
-          "sha256": "58bef86ab1f93eb9f15385d16cfc0a40ff8bcaddfbedf8a51c646f74475f4626",
-          "acceptanceField": "completeK2"
-        }
-      ]
+      "action": "Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain."
     },
     {
-      "id": "C2",
+      "id": "O2",
       "status": "pending",
-      "action": "Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly."
+      "action": "Trace the existing eta multiplier, both congruences, character, chosen exponent, precision and kernel/isogeny identities to exact checked declarations, including exceptional and denominator branches."
     },
     {
-      "id": "C3",
+      "id": "O3",
       "status": "pending",
-      "action": "Validate all four paper scopes, exact source/name/evidence pins and complete exhaustion domains, repairing an evidenced required mathematical omission before acceptance."
+      "action": "Reconcile complete deterministic fallback, actual original-input finite prices and supported asymptotic schedules with the stronger conditional paper costs before accepting the four-ID order-algorithm scope."
     }
   ],
   "executionPolicy": {
@@ -1627,6 +1524,63 @@
       "receipt": "docs/benchmarks/paper-scope-p16-p24.json",
       "receiptSha256": "b85f34f374a43e6452d2395724d09df86378a1c81a1c86af02cad2b88c26ffd1",
       "acceptanceField": "completeR104b6"
+    },
+    "R10.4c.1": {
+      "task": "R10.4c.1",
+      "round": "R10.4c",
+      "dependsOn": [
+        "docs/benchmarks/paper-scope-p16-p24.json"
+      ],
+      "focusedHours": [
+        2.25,
+        5.25
+      ],
+      "inputAnchors": [
+        "docs/RESEARCH_PAPERS.md",
+        "docs/MATHEMATICAL_GAPS.md",
+        "docs/CURVE_COUNTER_PARAMETERS_WORK.md",
+        "docs/GROUP_PRIME_POWER_WORK.md",
+        "docs/GROUP_INTERVAL_WALK_WORK.md",
+        "docs/GROUP_SIGN_PARITY_WORK.md"
+      ],
+      "requiredStatements": [
+        "Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.",
+        "Map ladder/differential/twist conversions and both signs, retaining identity, denominator and bit-width boundaries.",
+        "Use finite completion or the exact walk law plus its bounded exhaustion allocation; pin the actual parent theorem premises."
+      ],
+      "plannedEvidence": [
+        "docs/benchmarks/paper-scope-p25-p27-p31.json"
+      ],
+      "validation": "Exact result-to-theorem/source mapping and primary-section comparison; targeted proof repair only for a witnessed required omission.",
+      "rejectClosureIf": [
+        "A sign, point-order, exceptional-coordinate or finite-search premise disappears in composition."
+      ],
+      "status": "pending",
+      "executionSteps": [
+        {
+          "step": 1,
+          "action": "Extract exact finite interval, BSGS, prime-power and CRT contracts for P25-P27/P31 from accepted group/curve receipts."
+        },
+        {
+          "step": 2,
+          "action": "Trace ladder, differential-coordinate and twist conversions through identity, denominator, width and both-sign branches at the actual parent endpoints."
+        },
+        {
+          "step": 3,
+          "action": "Check deterministic completion or the named walk law and finite exhaustion bound; repair a missing pure-math implication before publishing the four-ID manifest."
+        }
+      ],
+      "commitBoundary": "Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.",
+      "requiredMathematicalRepair": {
+        "id": "P26-prime-power-digits",
+        "worksheet": "docs/GROUP_PRIME_POWER_WORK.md",
+        "additionalFocusedHours": [
+          1,
+          2
+        ],
+        "status": "pending",
+        "reason": "Existing square-free/complete-projection routes do not implement general prime-power digit lifting."
+      }
     }
   },
   "completedUnitWorksheets": {
@@ -1913,7 +1867,91 @@
         "receiptSha256": "7c42b9bfe1c73d230e481e5f32ebfa302b18d76f16c7eb07156dc99fcd8b2f34",
         "acceptanceField": "completeR3"
       }
+    ],
+    "R10.4c.1": [
+      {
+        "id": "C1",
+        "status": "checked",
+        "action": "Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises.",
+        "repairSteps": [
+          "Prove the general base-q prefix and digit projection invariants.",
+          "Prove the bounded source-shaped digit-lifting loop and its complete finite cost.",
+          "Compose computed prime-power residues with manual CRT and matching isolated arithmetic routes.",
+          "Validate complete P25-P27/P31 scope, including the new general variant, before acceptance."
+        ],
+        "checkedComponent": {
+          "receipt": "docs/benchmarks/group-prime-power-proofs.json",
+          "sha256": "aa58887682b7816163cb3716dfa2418f378675bcfa668625472e583fda503ae3",
+          "acceptanceField": "completeD3"
+        },
+        "additionalRequiredRepairs": [
+          {
+            "id": "P25-finite-walk",
+            "status": "checked",
+            "worksheet": "docs/GROUP_INTERVAL_WALK_WORK.md",
+            "packages": [
+              "K1",
+              "K2",
+              "K3"
+            ],
+            "focusedHours": [
+              0.5,
+              1.0
+            ],
+            "checkedPackages": [
+              "K1",
+              "K2"
+            ],
+            "pendingPackages": [
+              "K3"
+            ],
+            "receipt": "docs/benchmarks/interval-walk-proofs.json",
+            "acceptedBy": "docs/benchmarks/paper-scope-p25-p27-p31.json"
+          },
+          {
+            "id": "P31-universal-sign-separation",
+            "status": "checked",
+            "worksheet": "docs/GROUP_SIGN_PARITY_WORK.md",
+            "packages": [
+              "S1",
+              "S2",
+              "S3"
+            ],
+            "focusedHours": [
+              0.5,
+              1.5
+            ],
+            "acceptedBy": "docs/benchmarks/paper-scope-p25-p27-p31.json"
+          }
+        ],
+        "checkedPriceComponents": [
+          {
+            "receipt": "docs/benchmarks/interval-walk-proofs.json",
+            "sha256": "58bef86ab1f93eb9f15385d16cfc0a40ff8bcaddfbedf8a51c646f74475f4626",
+            "acceptanceField": "completeK2"
+          }
+        ],
+        "receipt": "docs/benchmarks/paper-scope-p25-p27-p31.json",
+        "receiptSha256": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25",
+        "acceptanceField": "completeC1"
+      },
+      {
+        "id": "C2",
+        "status": "checked",
+        "action": "Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly.",
+        "receipt": "docs/benchmarks/paper-scope-p25-p27-p31.json",
+        "receiptSha256": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25",
+        "acceptanceField": "completeC2"
+      },
+      {
+        "id": "C3",
+        "status": "checked",
+        "action": "Validate all four paper scopes, exact source/name/evidence pins and complete exhaustion domains, repairing an evidenced required mathematical omission before acceptance.",
+        "receipt": "docs/benchmarks/paper-scope-p25-p27-p31.json",
+        "receiptSha256": "b1b2b76884220cc04bc7c6971b2c4acd878ede5404e409658e12574303ba4e25",
+        "acceptanceField": "completeC3"
+      }
     ]
   },
-  "currentUnitTask": "R10.4c.1"
+  "currentUnitTask": "R10.4c.2"
 }

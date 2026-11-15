@@ -1,0 +1,7 @@
+{
+  "module": "AuditGroupCurveLegacyScope",
+  "exitCode": 3221226505,
+  "windowsJobMemoryCapMiB": 4096,
+  "peakJobMemoryMiB": 4100.723,
+  "peakProcessMemoryMiB": 4053.633
+}

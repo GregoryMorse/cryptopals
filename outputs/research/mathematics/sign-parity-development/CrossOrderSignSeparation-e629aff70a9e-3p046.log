@@ -1,0 +1,24 @@
+D:\Source\Repos\cryptopals\lean\CrossOrderSignSeparation.lean:13:5: warning: Variable name `positive` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positive
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\CrossOrderSignSeparation.lean:48:5: warning: Variable name `positive` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _positive
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\Source\Repos\cryptopals\lean\CrossOrderSignSeparation.lean:66:2: error: failed to synthesize
+  Decidable
+    (let order := 29246302889428143187362802287225875743;
+    let period := 37220200115549684379403037;
+    let left := 14623151444695461493623626301423236353;
+    let right := 14623151444732681693739175985802639390;
+    0 < left ∧
+      left < order ∧
+        right < order ∧
+          left ≠ right ∧ sameSignClass order left right ∧ left % period = right % period ∧ left % 2 ≠ right % 2)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

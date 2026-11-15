@@ -7,8 +7,8 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**9 acceptance rounds / 28 pending units / 84 ordered actions.**
-**Start at R10.4c.1/C1.** Finish each unit before its successor.
+**9 acceptance rounds / 27 pending units / 81 ordered actions.**
+**Start at R10.4c.2/O1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Reuse-only focused hours |
 | --- | ---: | ---: |
-| R10.4c | 4 | 2.50–6.00 |
+| R10.4c | 3 | 0.75–2.25 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **28** | **7.0–15.0 plus build waits** |
+| **Total** | **27** | **5.25–11.25 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,58 +72,22 @@ exact contrary evidence identifies a required omission.
 
 ## Current component and next action
 
-The current work unit is **R10.4c.1**. Its internal
+The current work unit is **R10.4c.2**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**C1 (pending):** Map P25-P27 and P31 finite interval/group-search and coordinate results to exact checked declarations, retaining group order, identity, denominator and bit-width premises.
+**O1 (pending):** Map P28-P30 and P30a primary sections to the already accepted complete Schoof/SEA original-input, torsion/Frobenius/exceptional, residue and CRT declarations, retaining every admitted parameter domain.
 
-Checked component: [docs/benchmarks/group-prime-power-proofs.json](benchmarks/group-prime-power-proofs.json).
-Its exact acceptance field and fingerprint are pinned in the contracts.
+**O2 (pending):** Trace the existing eta multiplier, both congruences, character, chosen exponent, precision and kernel/isogeny identities to exact checked declarations, including exceptional and denominator branches.
 
-Repair packages already checked: D1, D2, D3.
-**Next bounded action:** C1.D4/K3: join the 20 checked walk/completion endpoints and 21 checked digit-lifting endpoints into the exact P25/P26/P27/P31 result/domain matrix, then finish C2 and C3 before accepting the unit.
-
-**C2 (pending):** Trace every ladder/twist conversion and both coordinate signs through the actual finite search and CRT completion; retain any random-walk or rank/separation law explicitly.
-
-**C3 (pending):** Validate all four paper scopes, exact source/name/evidence pins and complete exhaustion domains, repairing an evidenced required mathematical omission before acceptance.
+**O3 (pending):** Reconcile complete deterministic fallback, actual original-input finite prices and supported asymptotic schedules with the stronger conditional paper costs before accepting the four-ID order-algorithm scope.
 
 ## Ordered round instructions
 
 ### R10.4c — papers P25–P36 plus P30a
 
-#### R10.4c.1
-
-**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`.
-
-**Reuse-only allowance:** 1.75–3.75 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/MATHEMATICAL_GAPS.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/GROUP_PRIME_POWER_WORK.md`, `docs/GROUP_INTERVAL_WALK_WORK.md`.
-
-**Required mathematical or publication obligations:**
-
-- Map P25-P27 and P31 finite interval search, complete BSGS/prime-power/CRT and group-order premises.
-- Map ladder/differential/twist conversions and both signs, retaining identity, denominator and bit-width boundaries.
-- Use finite completion or the exact walk law plus its bounded exhaustion allocation; pin the actual parent theorem premises.
-
-**Execute in order:**
-
-1. Extract exact finite interval, BSGS, prime-power and CRT contracts for P25-P27/P31 from accepted group/curve receipts.
-2. Trace ladder, differential-coordinate and twist conversions through identity, denominator, width and both-sign branches at the actual parent endpoints.
-3. Check deterministic completion or the named walk law and finite exhaustion bound; repair a missing pure-math implication before publishing the four-ID manifest.
-
-**Validation:** Exact result-to-theorem/source mapping and primary-section comparison; targeted proof repair only for a witnessed required omission.
-
-**Reject closure if:**
-
-- A sign, point-order, exceptional-coordinate or finite-search premise disappears in composition.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p25-p27-p31.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
 #### R10.4c.2
 
-**Dependency:** `R10.4c.1`.
+**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`.
 
 **Reuse-only allowance:** 0.25–0.75 focused hours.
 

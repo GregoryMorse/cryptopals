@@ -1,0 +1,6 @@
+D:\Source\Repos\cryptopals\lean\CompleteSignParity.lean:64:0: warning: automatically included section variable(s) unused in theorem `Cryptopals.CompleteSignParity.coordinate_none_iff`:
+  [WeierstrassCurve.IsElliptic (curve ↑a ↑b)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic (curve ↑a ↑b)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

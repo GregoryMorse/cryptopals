@@ -129,6 +129,12 @@ def check_execution_contracts(ids, pending, allowances):
     assert pending_internal
     assert contracts['currentUnitTask'] == pending[0]
     assert contracts['currentInternalTask'] == pending[0] + '/' + pending_internal[0]
+    if 'R10.4c.1' in contracts['completedUnitWorksheets']:
+        group_scope = contracts['completedUnitWorksheets']['R10.4c.1']
+        assert [step['id'] for step in group_scope] == ['C1','C2','C3']
+        assert not validate_internal_steps(group_scope)
+        accepted = json.loads((ROOT/'docs/benchmarks/paper-scope-p25-p27-p31.json').read_text(encoding='utf8'))
+        assert accepted['passed'] and accepted['completeR104c1'] and not accepted['completeGoal']
     # Preserve the completed MD4 worksheet independently of the current
     # unit, just as the completed probability worksheet is retained above.
     md4 = contracts['completedUnitWorksheets']['R10.4b.4']

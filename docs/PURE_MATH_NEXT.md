@@ -1,36 +1,32 @@
 # Remaining pure mathematics
 
-P26 digit-lifting repair packages **D1-D3 pass**: 21 universal Lean endpoints
-and matching isolated Python/C# arithmetic checks. The
-[component worksheet](GROUP_PRIME_POWER_WORK.md) leaves **C1.D4**, the complete
-four-paper result/domain map, open inside R10.4c.1. No parent unit closes here.
-The conservative open-gate allowance remains **7-15 focused hours plus
-build waits**, including the repair reserve; no new round or unit.
-The [P25 walk repair](GROUP_INTERVAL_WALK_WORK.md) now adds explicit
-finite distance/collision/chase mathematics and complete shifted search;
-its 0.5-1-hour reserve is included in that total.
+**Current: R10.4c.2/O1, Schoof/SEA/eta paper mapping.**
+**9 acceptance rounds / 27 pending units / 81 ordered actions**, out of
+34 registered units; seven units are checked. The [full round plan](PURE_MATH_ROUNDS.md),
+[agent instructions](PURE_MATH_EXECUTION.md), [contracts](benchmarks/pure-math-execution-contracts.json)
+and [status register](benchmarks/pure-math-work-unit-status.json) agree.
 
+The [P25/P26/P27/P31 acceptance](GROUP_CURVE_PAPER_SCOPE_WORK.md) maps
+24 bundles to 154 exact declarations. All required repairs pass: general
+digit lifting (21 names), actual finite interval walks (20), and universal
+sign/parity completion (31). Forty-seven older names were freshly queried;
+two original interval/primality sources were refreshed. This is a scoped
+receipt union, not a fresh global publication. Baseline stays 8,691.
 
-**Current: R10.4c.1/C1, finite groups, coordinates and both signs.**
-**9 acceptance rounds / 28 pending units / 84 ordered actions**, out of
-34 registered units; the six R10.4b units are checked history. The
-[full round plan](PURE_MATH_ROUNDS.md), [agent instructions](PURE_MATH_EXECUTION.md),
-[contracts](benchmarks/pure-math-execution-contracts.json) and
-[status register](benchmarks/pure-math-work-unit-status.json) agree.
-
-The [P16-P24 nine-paper manifest](PAPER_SCOPE_P16_P24_WORK.md) accepts
-68 result bundles with 3,679 unique checked names across the subscopes.
-RC4's refreshed 265-name audit retains explicit H_RC4 and the full
-`3*2^-130 < 2^-128` wrong-or-no-release bound, including calibration
-rejection. Seven new rational/event lemmas prove P22-E1's visually confirmed
-missing-factor correction. Cached guards and thirty margins pass with
-zero new queries. This is not a fresh combined source build or global count.
+The sign repair proves a real ambiguous pair for the old odd-order
+observation set, then proves that the actual full-width `u=1` ladder returns
+parity. Computed completion now identifies every canonical scalar on its
+observation/domain premises, including zero/infinity. The classifier cannot
+reject a valid observation; its error is contained in candidate-observation
+collision. Revised union arithmetic allows 1,418,038 comparisons under the
+explicit 256-bit wrong-tag law. The [native handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
+requires supplying that extra observation and preserving its meaning.
 
 Execute the pending queue consecutively:
 
 | Round | Ordered work | Exit | Reuse-only focused hours |
 | --- | --- | --- | ---: |
-| R10.4c | .1 finite groups/digit lifting/coordinates/signs; .2 Schoof/SEA/eta; .3 lattices/readout; .4 join | Thirteen-paper manifest | 2.5-6 |
+| R10.4c | .2 Schoof/SEA/eta; .3 lattices/readout; .4 join | Thirteen-paper manifest | 0.75-2.25 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge failure/domain rows; .3 errata | All-scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity/paper composition; .2 A6e.2 acceptance; .3 commit/build forecast | Complete complexity acceptance | 0.5-1 |
@@ -40,28 +36,26 @@ Execute the pending queue consecutively:
 | R11.4 | .1 release completeness; .2 isolated arithmetic/reference receipts; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 consistent ledgers; .2 exact delegated handoffs; .3 final math publication | Mathematical handoff | 0.5-1 |
 
-The allowance is **7-15 focused hours plus build waits**, low confidence
-and conditional on reuse. Accepting R10.4b retires the final RC4/join reserve and the checked P22-E1 repair allowance. This is not measured effort or a deadline.
-An evidenced required omission gets an exact theorem/domain, dependencies,
-bounded repair and revised estimate. Final build waits are forecast from
-the deduplicated graph at R10.5/R11.1.
+The allowance is **5.25-11.25 focused hours plus build waits**, low confidence
+and conditional on reuse. The completed .1 allowance and all its repair
+reserves are retired. An evidenced new omission gets an exact statement,
+domain, bounded repair and revised estimate. Forecast final build waits
+from the deduplicated graph at R10.5/R11.1.
 
-Immediate order: finish C1.D4, mapping P25-P27/P31 finite search and coordinate claims
-to exact declarations; C2 trace twists, ladders, both signs and complete
-finite/CRT domains; C3 validate the four-paper subset and repair an evidenced
-required omission before acceptance. Then R10.4c.2 reuses the closed
-Schoof/SEA/eta constructions. Do not restart RC4 or closed curve builds.
+Immediate order: O1 map P28-P30/P30a torsion/Frobenius/exceptional/residue/CRT
+and full original-input entries; O2 trace eta multiplier, both congruences,
+character, exponent, precision and kernel identities; O3 compare actual full
+finite/asymptotic costs and deterministic fallback with conditional paper
+claims. Reuse the closed constructions; rebuild only a changed affected closure.
 
-Finish whole acceptance gates in sustained sessions; a helper, compiler
-call or context boundary is not a round exit. Commit checked packages
-promptly. Keep one owned compiler, Lean 4.35.0-rc3 and unchanged live
-source/imports. Prefer 2048 MiB with documented larger-cap exceptions.
-Native/oracle interpretation remains delegated; no protected drafts or
-global runners are imported or executed. Published baseline stays 8,691
-until R11's fresh combined audit. The broader goal remains active.
+Finish whole acceptance gates in sustained sessions and commit checked
+packages promptly. Keep one owned compiler, Lean 4.35.0-rc3 and unchanged
+live sources/imports. Prefer 2048 MiB; larger caps require retained exact
+failure or contained-import evidence. No protected drafts or global native
+runners are imported/executed. The broader goal and A6e.2 remain active.
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_paper_scope_p16_p24.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_group_curve_scope.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

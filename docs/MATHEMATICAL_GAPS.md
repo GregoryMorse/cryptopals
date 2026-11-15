@@ -1,39 +1,24 @@
 # Mathematics-first work queue
 
-P26 digit-lifting repair packages **D1-D3 pass**: 21 universal Lean endpoints
-and matching isolated Python/C# arithmetic checks. The
-[component worksheet](GROUP_PRIME_POWER_WORK.md) leaves **C1.D4**, the complete
-four-paper result/domain map, open inside R10.4c.1. No parent unit closes here.
-The conservative open-gate allowance remains **7-15 focused hours plus
-build waits**, including the repair reserve; no new round or unit.
-The [P25 walk repair](GROUP_INTERVAL_WALK_WORK.md) now adds explicit
-finite distance/collision/chase mathematics and complete shifted search;
-its 0.5-1-hour reserve is included in that total.
+## Current mathematics scope and remaining plan - 2026-11-15
 
+**R10.4c.1 passes:** the [four-paper scope](GROUP_CURVE_PAPER_SCOPE_WORK.md)
+accepts 24 result bundles / 154 mapped declarations. General digit lifting,
+computed finite walks and universal sign/parity completion are checked.
+The sign audit proves an ambiguous odd-order residue pair and supplies the
+actual full-width parity observation, zero/infinity branch, complete exact
+release and revised conditional tag-budget arithmetic. The separate
+[native/oracle handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
+remains explicit; no unedited native recovery guarantee is claimed.
 
-## Current complete mathematics schedule - 2026-11-15
-
-The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
-cover **9 acceptance rounds / 28 pending units / 84 ordered actions**.
-Each unit names statements, inputs, dependencies, validation, rejection
-checks, outputs, commit boundaries and a reuse-only allowance.
-
-**Next: R10.4c.1/C1**, finite groups, coordinates and both signs. The
-[nine-paper P16-P24 manifest](PAPER_SCOPE_P16_P24_WORK.md) accepts 68
-result bundles and a 3,679-name checked receipt union. RC4 retains the
-explicit H_RC4 population premise and full operational rejection/wrong/no
-release bound. Its 265-name refreshed audit includes seven new mixture/
-erratum lemmas correcting the visually confirmed P22-E1 missing factor.
-Cached arithmetic passes without a new query. No required pure mathematics
-from those accepted scoped rows is hidden in a native handoff.
-
-Continue curve/sign/lattice and field/linear-map scopes, all 43 paper and
-66 challenge failure/errata rows, complexity acceptance and five publication
-rounds. The **7-15-hour** reuse-only allowance is low confidence, excludes
-build waits and newly evidenced proofs, and is not measured effort or a
-deadline. New required mathematics gets an exact bounded repair and estimate
-revision. Native/oracle interpretation remains delegated. The baseline is
-8,691 until R11; A6e.2 and the full goal stay open. Earlier notices are history.
+**Next: R10.4c.2/O1**, Schoof/SEA/eta paper mapping, then lattices and the
+remaining field/probability/complexity/publication queue. The
+[round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
+cover **9 acceptance rounds / 27 pending units / 81 ordered actions**.
+Their provisional allowance is **5.25-11.25 focused hours plus build waits**,
+conditional on reuse and revised for any evidenced new required mathematics.
+Published baseline stays 8,691 until R11. The whole goal remains active.
+Earlier notices below are historical.
 
 ## Historical construction/work mathematics checkpoint - 2026-11-15
 

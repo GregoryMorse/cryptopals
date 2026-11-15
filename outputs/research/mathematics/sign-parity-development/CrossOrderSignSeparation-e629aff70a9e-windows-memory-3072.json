@@ -1,0 +1,7 @@
+{
+  "module": "CrossOrderSignSeparation",
+  "exitCode": 1,
+  "windowsJobMemoryCapMiB": 3072,
+  "peakJobMemoryMiB": 1559.316,
+  "peakProcessMemoryMiB": 1512.527
+}

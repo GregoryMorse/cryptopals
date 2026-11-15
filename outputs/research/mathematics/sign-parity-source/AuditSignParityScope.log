@@ -1,0 +1,35 @@
+'Cryptopals.CrossOrderSignSeparation.opposite_parities' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CrossOrderSignSeparation.parity_identifies' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CrossOrderSignSeparation.select_recovers' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CrossOrderSignSeparation.odd_residue_ambiguity' depends on axioms: [propext, Quot.sound]
+'Cryptopals.CrossOrderSignSeparation.published_ambiguous_pair' does not depend on any axioms
+'Cryptopals.UnitCoordinateLadderParity.double_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.double_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.add_axis_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.add_diagonal_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.step_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.fold_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.run_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.axis_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.diagonal_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.field_ladder_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.UnitCoordinateLadderParity.integer_ladder_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.complete_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.complete_from_integer_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompleteSignParity.pair_attempt_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.coordinate_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.encoded_coordinate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.published_integer_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.public_complete_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.public_complete_from_integer_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cryptopals.CompleteSignParity.public_pair_attempt_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.CompleteSignParity.whole_failure_event_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignParityBudget.classify_sound' depends on axioms: [propext]
+'Cryptopals.SignParityBudget.classify_correct' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SignParityBudget.classify_ne_none' depends on axioms: [propext, Quot.sound]
+'Cryptopals.SignParityBudget.bad_event_subset_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cryptopals.SignParityBudget.conditional_total_tag_budget' does not depend on any axioms

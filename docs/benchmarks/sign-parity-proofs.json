@@ -1,0 +1,1084 @@
+{
+  "recordedAtUtc": "2026-11-15T18:55:12.718423+00:00",
+  "passed": true,
+  "pureMathematicsOnly": true,
+  "repairId": "P31-universal-sign-separation",
+  "checkedExactNames": 31,
+  "theoremNames": [
+    "Cryptopals.CrossOrderSignSeparation.opposite_parities",
+    "Cryptopals.CrossOrderSignSeparation.parity_identifies",
+    "Cryptopals.CrossOrderSignSeparation.select_recovers",
+    "Cryptopals.CrossOrderSignSeparation.odd_residue_ambiguity",
+    "Cryptopals.CrossOrderSignSeparation.published_ambiguous_pair",
+    "Cryptopals.UnitCoordinateLadderParity.double_axis",
+    "Cryptopals.UnitCoordinateLadderParity.double_diagonal",
+    "Cryptopals.UnitCoordinateLadderParity.add_axis_diagonal",
+    "Cryptopals.UnitCoordinateLadderParity.add_diagonal_axis",
+    "Cryptopals.UnitCoordinateLadderParity.step_shape",
+    "Cryptopals.UnitCoordinateLadderParity.fold_shape",
+    "Cryptopals.UnitCoordinateLadderParity.run_shape",
+    "Cryptopals.UnitCoordinateLadderParity.axis_decoder",
+    "Cryptopals.UnitCoordinateLadderParity.diagonal_decoder",
+    "Cryptopals.UnitCoordinateLadderParity.field_ladder_parity",
+    "Cryptopals.UnitCoordinateLadderParity.integer_ladder_parity",
+    "Cryptopals.CompleteSignParity.complete_recovery",
+    "Cryptopals.CompleteSignParity.complete_from_integer_observation",
+    "Cryptopals.CompleteSignParity.pair_attempt_count",
+    "Cryptopals.CompleteSignParity.coordinate_none_iff",
+    "Cryptopals.CompleteSignParity.encoded_coordinate_exists",
+    "Cryptopals.CompleteSignParity.published_integer_observation",
+    "Cryptopals.CompleteSignParity.public_complete_recovery",
+    "Cryptopals.CompleteSignParity.public_complete_from_integer_observation",
+    "Cryptopals.CompleteSignParity.public_pair_attempt_count",
+    "Cryptopals.CompleteSignParity.whole_failure_event_empty",
+    "Cryptopals.SignParityBudget.classify_sound",
+    "Cryptopals.SignParityBudget.classify_correct",
+    "Cryptopals.SignParityBudget.classify_ne_none",
+    "Cryptopals.SignParityBudget.bad_event_subset_collision",
+    "Cryptopals.SignParityBudget.conditional_total_tag_budget"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CrossOrderSignSeparation.opposite_parities": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CrossOrderSignSeparation.parity_identifies": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CrossOrderSignSeparation.select_recovers": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CrossOrderSignSeparation.odd_residue_ambiguity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CrossOrderSignSeparation.published_ambiguous_pair": [],
+    "Cryptopals.UnitCoordinateLadderParity.double_axis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.double_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.add_axis_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.add_diagonal_axis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.step_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.fold_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.run_shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.axis_decoder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.diagonal_decoder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.field_ladder_parity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.UnitCoordinateLadderParity.integer_ladder_parity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.complete_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.complete_from_integer_observation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.pair_attempt_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.coordinate_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.encoded_coordinate_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.published_integer_observation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.public_complete_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.public_complete_from_integer_observation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.public_pair_attempt_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CompleteSignParity.whole_failure_event_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignParityBudget.classify_sound": [
+      "propext"
+    ],
+    "Cryptopals.SignParityBudget.classify_correct": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignParityBudget.classify_ne_none": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignParityBudget.bad_event_subset_collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SignParityBudget.conditional_total_tag_budget": []
+  },
+  "sourceModules": [
+    "CrossOrderSignSeparation",
+    "UnitCoordinateLadderParity",
+    "CompleteSignParity",
+    "SignParityBudget"
+  ],
+  "sourceSha256": {
+    "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+    "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+    "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+    "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+    "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+    "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+    "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+    "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+    "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+    "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+    "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+    "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+    "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+    "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+    "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+    "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+    "lean/UnitCoordinateLadderParity.lean": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+    "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+    "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+    "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+    "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+    "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+    "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+    "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+    "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+    "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+    "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+    "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+    "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+    "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+    "lean/CompleteSignParity.lean": "413afb11e60b3793fa473f09d60e6ebb8fd3e766291b08b222316b6ffa23b52b",
+    "lean/SignParityBudget.lean": "64cddd560fa71a74bd8e229556ffaa8f73529f0ad8920f4a1fd0060b556d9f6b",
+    "lean/AuditSignParityScope.lean": "16ab09191d6afe87df3bfa1376bb838007478162b974eed623d5bfa12c046d34"
+  },
+  "importGraph": {
+    "AuditSignParityScope": [
+      "CrossOrderSignSeparation",
+      "UnitCoordinateLadderParity",
+      "CompleteSignParity",
+      "SignParityBudget"
+    ],
+    "CrossOrderSignSeparation": [
+      "Solution8_60"
+    ],
+    "Solution8_60": [],
+    "UnitCoordinateLadderParity": [
+      "ProjectiveIntegerLadder"
+    ],
+    "ProjectiveIntegerLadder": [
+      "ManualModularPower",
+      "MontgomeryLadder"
+    ],
+    "ManualModularPower": [
+      "AffineCanonicalCoordinates",
+      "BinaryScalarLoop",
+      "ModularArithmetic"
+    ],
+    "AffineCanonicalCoordinates": [
+      "AffineScalarArithmetic",
+      "CanonicalPointKey",
+      "SubgroupCrt57"
+    ],
+    "AffineScalarArithmetic": [
+      "BinaryScalarLoop"
+    ],
+    "BinaryScalarLoop": [
+      "AffineManualAddition"
+    ],
+    "AffineManualAddition": [
+      "AffineManualInverse"
+    ],
+    "AffineManualInverse": [
+      "AffinePointArithmetic",
+      "SubgroupArithmetic57"
+    ],
+    "AffinePointArithmetic": [
+      "ConcreteCurve"
+    ],
+    "ConcreteCurve": [
+      "PrattField"
+    ],
+    "PrattField": [],
+    "SubgroupArithmetic57": [],
+    "CanonicalPointKey": [
+      "CanonicalRootSource"
+    ],
+    "CanonicalRootSource": [
+      "CanonicalRootCompletion",
+      "Fault66CanonicalPoint"
+    ],
+    "CanonicalRootCompletion": [
+      "SEAManualSquareRoot59",
+      "Fault66CanonicalRoot"
+    ],
+    "SEAManualSquareRoot59": [
+      "SEATonelliParameters59"
+    ],
+    "SEATonelliParameters59": [
+      "SEATonelliSource59"
+    ],
+    "SEATonelliSource59": [
+      "SEATonelliLoop59"
+    ],
+    "SEATonelliLoop59": [
+      "SEATonelliStep59"
+    ],
+    "SEATonelliStep59": [],
+    "Fault66CanonicalRoot": [
+      "ConcreteCurveBase"
+    ],
+    "ConcreteCurveBase": [
+      "ConcreteCurve"
+    ],
+    "Fault66CanonicalPoint": [
+      "Fault66CanonicalRoot"
+    ],
+    "SubgroupCrt57": [
+      "SubgroupArithmetic57"
+    ],
+    "ModularArithmetic": [],
+    "MontgomeryLadder": [],
+    "CompleteSignParity": [
+      "CrossOrderSignSeparation",
+      "UnitCoordinateLadderParity",
+      "CanonicalResidueCompletion",
+      "PrattField"
+    ],
+    "CanonicalResidueCompletion": [
+      "CanonicalPointSigns",
+      "FiniteResidueGroupCompletion",
+      "SignedCrtRepresentatives"
+    ],
+    "CanonicalPointSigns": [
+      "CanonicalRootSigns",
+      "AffineCoordinateValidation"
+    ],
+    "CanonicalRootSigns": [
+      "IntegerCurveCoordinates"
+    ],
+    "IntegerCurveCoordinates": [
+      "IntegerQuadraticCharacter",
+      "CoordinateSourceScan"
+    ],
+    "IntegerQuadraticCharacter": [
+      "ManualModularPower"
+    ],
+    "CoordinateSourceScan": [
+      "CyclicCoordinateEnumeration",
+      "CanonicalRootSource"
+    ],
+    "CyclicCoordinateEnumeration": [
+      "BoundedSearchBudget",
+      "TwistFiniteCoordinateSearch"
+    ],
+    "BoundedSearchBudget": [
+      "IncrementalBabyTable"
+    ],
+    "IncrementalBabyTable": [
+      "ExecutableBoundedLog"
+    ],
+    "ExecutableBoundedLog": [
+      "BoundedDiscreteLog"
+    ],
+    "BoundedDiscreteLog": [],
+    "TwistFiniteCoordinateSearch": [],
+    "AffineCoordinateValidation": [
+      "CanonicalScalarArithmetic"
+    ],
+    "CanonicalScalarArithmetic": [
+      "AffineCanonicalCoordinates",
+      "BinaryScalarCounts"
+    ],
+    "BinaryScalarCounts": [
+      "BinaryScalarLoop"
+    ],
+    "FiniteResidueGroupCompletion": [
+      "BoundedResidueCompletion"
+    ],
+    "BoundedResidueCompletion": [
+      "ExecutableBoundedLog",
+      "BoundedSearchBudget"
+    ],
+    "SignedCrtRepresentatives": [
+      "SignedCongruenceEnumeration"
+    ],
+    "SignedCongruenceEnumeration": [
+      "GeneralizedCrtCorrectness"
+    ],
+    "GeneralizedCrtCorrectness": [
+      "SubgroupCrt57"
+    ],
+    "SignParityBudget": [
+      "Solution8_60"
+    ]
+  },
+  "selectedPrerequisiteSourceSha256": {
+    "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+    "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+    "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+    "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+    "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+    "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+    "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+    "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+    "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+    "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+    "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+    "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+    "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+    "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+    "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+    "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+    "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+    "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+    "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+    "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+    "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+    "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+    "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+    "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+    "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+    "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+    "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+    "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+    "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+    "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+    "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+    "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+    "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+    "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+    "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+    "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+    "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+    "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+    "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+    "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+    "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+    "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c"
+  },
+  "baselineReceiptSha256": {
+    "docs/benchmarks/mathematics-first-proofs.json": "743c023a45488e113d3e928a7fe758b30482317dc03a39c8e5c2f44ff330f217"
+  },
+  "sourceChecks": {
+    "CrossOrderSignSeparation": {
+      "module": "CrossOrderSignSeparation",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 2.923,
+      "sourceSha256": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+      "compilerSeconds": 2.92,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+        "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+        "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+        "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+        "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+        "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+        "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+        "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+        "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+        "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+        "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+        "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+        "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+        "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+        "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+        "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+        "lean/UnitCoordinateLadderParity.lean": "64625e0a9949f67373364111753b5dbb69d7012a162c9dc9b71934c089ea636c",
+        "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+        "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+        "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+        "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+        "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+        "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+        "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+        "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+        "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+        "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+        "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+        "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+        "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+        "lean/CompleteSignParity.lean": "fa34a4e2876b8099b250b860a488b4fe80669d240aac718222f5bc687fb6e512",
+        "lean/AuditSignParityScope.lean": "15286e9656f42ff103b1c7121ec831e7216ea2a25b9a0dd0f1b08d09c565f194"
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Solution8_60.olean": "7852c6180c8355cfda67026cf5097dff19b9f36d3423601f01d7b355257cb17f"
+      },
+      "setupSha256": "9879740ff8b1c2230af44c5fa06006e8f56fc7806f07925090d80a152590386d",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "UnitCoordinateLadderParity": {
+      "module": "UnitCoordinateLadderParity",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.651,
+      "sourceSha256": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+      "compilerSeconds": 17.629,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+        "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+        "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+        "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+        "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+        "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+        "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+        "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+        "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+        "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+        "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+        "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+        "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+        "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+        "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+        "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+        "lean/UnitCoordinateLadderParity.lean": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+        "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+        "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+        "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+        "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+        "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+        "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+        "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+        "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+        "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+        "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+        "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+        "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+        "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+        "lean/CompleteSignParity.lean": "fa34a4e2876b8099b250b860a488b4fe80669d240aac718222f5bc687fb6e512",
+        "lean/AuditSignParityScope.lean": "15286e9656f42ff103b1c7121ec831e7216ea2a25b9a0dd0f1b08d09c565f194"
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/AffinePointArithmetic.olean": "d85b182b75d9ca5fd271364b4aec7a7aff717fec78108823ac61f9ba260e456c",
+        "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "lean/.lake/build/lib/lean/AffineManualInverse.olean": "693b0e6add09d387d891fe5261cbd909923c58d62eaab9410234252f7023fd0d",
+        "lean/.lake/build/lib/lean/AffineManualAddition.olean": "1d54563b76f8ac8c79aa807d2c43912732115492f9a7087cacabfc55257f312d",
+        "lean/.lake/build/lib/lean/BinaryScalarLoop.olean": "d32841d6a9c6cb7d3276c9915f3a4e1168c18088ac4df5ad0ebe41f7b6cff7e4",
+        "lean/.lake/build/lib/lean/AffineScalarArithmetic.olean": "155cec2ffde1fba3c2dc9fa6097fd0be2f28eef8c4ad8f3b7a392b3566ed0edc",
+        "lean/.lake/build/lib/lean/SEATonelliStep59.olean": "8e3948fe8afcf2b32d4068b066a845ef30dce8d9e78c5425426d8bb46b0a8923",
+        "lean/.lake/build/lib/lean/SEATonelliLoop59.olean": "e1874d46e69bcd169a8b1cefe82d564fce886e4eb95ea199aa1f1417f627b788",
+        "lean/.lake/build/lib/lean/SEATonelliSource59.olean": "20e9db03fc0b932f1197af928cd48b15bd0bee4b1610dfdcb6dd464aecd68fd7",
+        "lean/.lake/build/lib/lean/SEATonelliParameters59.olean": "80ae3daae2b17f30d41bbd294f824d86beb29e1583c881b7734778a17572f445",
+        "lean/.lake/build/lib/lean/SEAManualSquareRoot59.olean": "6a2603fb5d46c0b757a61f45c7790ecdeabb42917917868913465ac847617531",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/Fault66CanonicalRoot.olean": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+        "lean/.lake/build/lib/lean/CanonicalRootCompletion.olean": "1b8241ad06db2f00aae86178ee00dff78244fe0c0ebd3662dfe49435780d80f4",
+        "lean/.lake/build/lib/lean/Fault66CanonicalPoint.olean": "10a3c6bdf5163afa047af31bdf533e06273d2ed3cfe54bc63eb9d30e9efdb6a9",
+        "lean/.lake/build/lib/lean/CanonicalRootSource.olean": "692270d16405fe32ac7a2d28b5a99cf2020e5cb3bfd3d96a8816d6950573ad2c",
+        "lean/.lake/build/lib/lean/CanonicalPointKey.olean": "0edb915474264c36b4b30e136565f63d3f87a94b81e6edbf929beb449b8a8296",
+        "lean/.lake/build/lib/lean/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/AffineCanonicalCoordinates.olean": "aa7a04a09426b8d1b745107d26eb660f411a0d8bbb85fd150ba171cf9764afe4",
+        "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "lean/.lake/build/lib/lean/ManualModularPower.olean": "d12638ebe77b0b71e51dc241014fc385dbc3127507aa85bd520a9bd7330b61b2",
+        "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+        "lean/.lake/build/lib/lean/ProjectiveIntegerLadder.olean": "49c15314c41def77b1488c3ba1b451dd16d00a83f9ea4513ba70b44f978b55bc"
+      },
+      "setupSha256": "195f71ace7fdfefd6be95d0c73e7a157d9fcb2c5c835ec75921c16493d736c0e",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "CompleteSignParity": {
+      "module": "CompleteSignParity",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.525,
+      "sourceSha256": "413afb11e60b3793fa473f09d60e6ebb8fd3e766291b08b222316b6ffa23b52b",
+      "compilerSeconds": 17.489,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+        "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+        "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+        "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+        "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+        "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+        "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+        "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+        "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+        "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+        "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+        "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+        "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+        "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+        "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+        "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+        "lean/UnitCoordinateLadderParity.lean": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+        "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+        "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+        "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+        "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+        "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+        "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+        "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+        "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+        "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+        "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+        "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+        "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+        "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+        "lean/CompleteSignParity.lean": "413afb11e60b3793fa473f09d60e6ebb8fd3e766291b08b222316b6ffa23b52b",
+        "lean/AuditSignParityScope.lean": "4cbff063934b1c92e5ac76379d70abb8a8fd2926269d1f4f8b36b9bc120e9349"
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Solution8_60.olean": "7852c6180c8355cfda67026cf5097dff19b9f36d3423601f01d7b355257cb17f",
+        "outputs/research/mathematics/sign-parity-source/artifacts/CrossOrderSignSeparation.olean": "36a116e31597b10dac9f7efead36c36fd500538f4171a974cb42ef5ebb403f72",
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/AffinePointArithmetic.olean": "d85b182b75d9ca5fd271364b4aec7a7aff717fec78108823ac61f9ba260e456c",
+        "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "lean/.lake/build/lib/lean/AffineManualInverse.olean": "693b0e6add09d387d891fe5261cbd909923c58d62eaab9410234252f7023fd0d",
+        "lean/.lake/build/lib/lean/AffineManualAddition.olean": "1d54563b76f8ac8c79aa807d2c43912732115492f9a7087cacabfc55257f312d",
+        "lean/.lake/build/lib/lean/BinaryScalarLoop.olean": "d32841d6a9c6cb7d3276c9915f3a4e1168c18088ac4df5ad0ebe41f7b6cff7e4",
+        "lean/.lake/build/lib/lean/AffineScalarArithmetic.olean": "155cec2ffde1fba3c2dc9fa6097fd0be2f28eef8c4ad8f3b7a392b3566ed0edc",
+        "lean/.lake/build/lib/lean/SEATonelliStep59.olean": "8e3948fe8afcf2b32d4068b066a845ef30dce8d9e78c5425426d8bb46b0a8923",
+        "lean/.lake/build/lib/lean/SEATonelliLoop59.olean": "e1874d46e69bcd169a8b1cefe82d564fce886e4eb95ea199aa1f1417f627b788",
+        "lean/.lake/build/lib/lean/SEATonelliSource59.olean": "20e9db03fc0b932f1197af928cd48b15bd0bee4b1610dfdcb6dd464aecd68fd7",
+        "lean/.lake/build/lib/lean/SEATonelliParameters59.olean": "80ae3daae2b17f30d41bbd294f824d86beb29e1583c881b7734778a17572f445",
+        "lean/.lake/build/lib/lean/SEAManualSquareRoot59.olean": "6a2603fb5d46c0b757a61f45c7790ecdeabb42917917868913465ac847617531",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/Fault66CanonicalRoot.olean": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+        "lean/.lake/build/lib/lean/CanonicalRootCompletion.olean": "1b8241ad06db2f00aae86178ee00dff78244fe0c0ebd3662dfe49435780d80f4",
+        "lean/.lake/build/lib/lean/Fault66CanonicalPoint.olean": "10a3c6bdf5163afa047af31bdf533e06273d2ed3cfe54bc63eb9d30e9efdb6a9",
+        "lean/.lake/build/lib/lean/CanonicalRootSource.olean": "692270d16405fe32ac7a2d28b5a99cf2020e5cb3bfd3d96a8816d6950573ad2c",
+        "lean/.lake/build/lib/lean/CanonicalPointKey.olean": "0edb915474264c36b4b30e136565f63d3f87a94b81e6edbf929beb449b8a8296",
+        "lean/.lake/build/lib/lean/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/AffineCanonicalCoordinates.olean": "aa7a04a09426b8d1b745107d26eb660f411a0d8bbb85fd150ba171cf9764afe4",
+        "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "lean/.lake/build/lib/lean/ManualModularPower.olean": "d12638ebe77b0b71e51dc241014fc385dbc3127507aa85bd520a9bd7330b61b2",
+        "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+        "lean/.lake/build/lib/lean/ProjectiveIntegerLadder.olean": "49c15314c41def77b1488c3ba1b451dd16d00a83f9ea4513ba70b44f978b55bc",
+        "outputs/research/mathematics/sign-parity-source/artifacts/UnitCoordinateLadderParity.olean": "9270863588ea95485c00ddf7adbee2c31c439725f69ea8278b8100bafcc30be3",
+        "lean/.lake/build/lib/lean/IntegerQuadraticCharacter.olean": "88d2d2303ff2174d44675b4294fd06b321e15511aacd3cb8203dce3b6329d6c6",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "lean/.lake/build/lib/lean/TwistFiniteCoordinateSearch.olean": "d04b4067c3fa702b21d91c4e16fda9a00d88173c5477402d0a0aa74b7a9e2332",
+        "lean/.lake/build/lib/lean/CyclicCoordinateEnumeration.olean": "fb48550f057c99cf373329601eb8cf888a085611393ea91aedb052365361b731",
+        "lean/.lake/build/lib/lean/CoordinateSourceScan.olean": "d1bde74365ae278af8fc33dce01a9ab0b4d3ea3123ff44d083277b4d37537119",
+        "lean/.lake/build/lib/lean/IntegerCurveCoordinates.olean": "75d625be41795e1f11ab4374b2c69ddcb313d6d90e3c72c997628a207e6bdf5e",
+        "lean/.lake/build/lib/lean/CanonicalRootSigns.olean": "a6a5ef1d773dcb453c5a4c031f402042d7ef8327cad039d36d2da42239cfe1fc",
+        "lean/.lake/build/lib/lean/BinaryScalarCounts.olean": "0bf943d4c855e51f0b331758d6215d775e13232b4ae439b579d17d4dfadbbe62",
+        "lean/.lake/build/lib/lean/CanonicalScalarArithmetic.olean": "ad056196379fc0d628d2f9b3b86b06e1a0890955e8f9d3c1de398eedbf0ed4ed",
+        "lean/.lake/build/lib/lean/AffineCoordinateValidation.olean": "3d817b54b4832399629a3b93a0ef0e756e777363d7983251dc4ea26ac23ee520",
+        "lean/.lake/build/lib/lean/CanonicalPointSigns.olean": "4feb6c1bcbd8e9ffaf7370e24380c816ace42a2e79064eab5e148f33f3316aeb",
+        "lean/.lake/build/lib/lean/BoundedResidueCompletion.olean": "421c9af6f0bb7f083315093153d8a119239b218bd17887e66f4cf63070ebb1e3",
+        "lean/.lake/build/lib/lean/FiniteResidueGroupCompletion.olean": "83ade30923b6f2765bc806f176adca065715b5dd9e6546c50e54e88b1305f214",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "lean/.lake/build/lib/lean/SignedCongruenceEnumeration.olean": "168d0228489180a5831f5e20067b6829fb4c6aee0342300ac608c1ab980b3e9d",
+        "lean/.lake/build/lib/lean/SignedCrtRepresentatives.olean": "93b7521e0536f1bc16e3f61e681289f6656cb98161f1ba5bfa06522872a2392c",
+        "lean/.lake/build/lib/lean/CanonicalResidueCompletion.olean": "2fd61e9cc8ee727e18e02694fc570078e02c22413808b9c063591e2c819e265e"
+      },
+      "setupSha256": "225d370392559f63f394b114d6a433e646b855872978e084e831fda150a18c95",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "SignParityBudget": {
+      "module": "SignParityBudget",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 2.824,
+      "sourceSha256": "64cddd560fa71a74bd8e229556ffaa8f73529f0ad8920f4a1fd0060b556d9f6b",
+      "compilerSeconds": 2.818,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+        "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+        "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+        "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+        "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+        "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+        "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+        "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+        "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+        "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+        "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+        "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+        "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+        "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+        "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+        "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+        "lean/UnitCoordinateLadderParity.lean": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+        "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+        "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+        "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+        "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+        "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+        "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+        "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+        "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+        "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+        "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+        "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+        "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+        "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+        "lean/CompleteSignParity.lean": "413afb11e60b3793fa473f09d60e6ebb8fd3e766291b08b222316b6ffa23b52b",
+        "lean/SignParityBudget.lean": "64cddd560fa71a74bd8e229556ffaa8f73529f0ad8920f4a1fd0060b556d9f6b",
+        "lean/AuditSignParityScope.lean": "16ab09191d6afe87df3bfa1376bb838007478162b974eed623d5bfa12c046d34"
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Solution8_60.olean": "7852c6180c8355cfda67026cf5097dff19b9f36d3423601f01d7b355257cb17f"
+      },
+      "setupSha256": "ee556a70051a97b4c87fd56a73e7a20c54db39188e6ae6dcba52d6b668523c5b",
+      "diagnosticLines": 0,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    },
+    "AuditSignParityScope": {
+      "module": "AuditSignParityScope",
+      "exitCode": 0,
+      "memoryCapMiB": 2048,
+      "seconds": 17.104,
+      "sourceSha256": "16ab09191d6afe87df3bfa1376bb838007478162b974eed623d5bfa12c046d34",
+      "compilerSeconds": 17.086,
+      "timingScope": "seconds includes compiler and postcheck; compilerSeconds isolates the child compiler",
+      "sourceStableDuringCompilation": true,
+      "projectDependencySha256": {
+        "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0",
+        "lean/CrossOrderSignSeparation.lean": "58434a3afee91f8a34a677a9c3cf6e2a1032a61176101cf5fd0d11c4d35b2fdd",
+        "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+        "lean/ConcreteCurve.lean": "70080b2fb0bd552590029687a16187f27d67b8db5ea43443aa6dc9235cf34279",
+        "lean/AffinePointArithmetic.lean": "c4e85a73059953d83abd2daf8144f30e6c228588cb20db13bfef8329336c9c40",
+        "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+        "lean/AffineManualInverse.lean": "0eb60fc5e9f92e6d85250c43a5d4078c4d4e9a1ffb44f58a81beed5ac071eddd",
+        "lean/AffineManualAddition.lean": "214b2be0414cd9079f4a278dc28d10f2c241df40d53e68545013ffb151c62efa",
+        "lean/BinaryScalarLoop.lean": "b3b2828f671ed97f47264a98f9be2ccfa7ebf96e48c164d58d63ed29d0cbb55e",
+        "lean/AffineScalarArithmetic.lean": "e12873f347a0d8bd9c8f9e53ab309d328cafbaa2781afb027bc9a4d4705bd9fe",
+        "lean/SEATonelliStep59.lean": "4c94bbf2eed429bfa8238fa6fa7f56e13fb0274ad713209ad15adb11ee17542b",
+        "lean/SEATonelliLoop59.lean": "f5adf961f76d572ed413fab3579aba97409fa81b957032c0ccd45f1fd2353ece",
+        "lean/SEATonelliSource59.lean": "47cd5c353d28f8b50f53bbe916348e7aa687a006ef3da68a9cdb70c043d24de2",
+        "lean/SEATonelliParameters59.lean": "9cb3e81fd46f7f9ce6be449170c3d0314ae86385355bb20b8e9810e19926f81d",
+        "lean/SEAManualSquareRoot59.lean": "cf1b2825891ea87ff51c873ecac844b3351d1ff84dcc803f38e8097839bd10b6",
+        "lean/ConcreteCurveBase.lean": "e6933378123e4b09b2ca92742dbad267d92da74752be750c206c393efc28395f",
+        "lean/Fault66CanonicalRoot.lean": "e777ba5937c1eb1021f594e6edb6288cc0ec3d8c1a26316a26ed9e361ac8223f",
+        "lean/CanonicalRootCompletion.lean": "8a9252fcc8e643642670f4afa81aab5479e04e5dd48b979a801ec9533c3422c7",
+        "lean/Fault66CanonicalPoint.lean": "6fae237fd5ddc94a7d8cf1010fd7f3e10c7e81db1b63b3e80c707bf82be45556",
+        "lean/CanonicalRootSource.lean": "35d7d0ee7a9a524a2f8d6e5272f7f6338a088b3b96ae93d4026d75ef4d4306b9",
+        "lean/CanonicalPointKey.lean": "822515b4bca61202ec3eae2865c233617a86c88ef192feb0cd0c0ebf24dd9fe5",
+        "lean/SubgroupCrt57.lean": "e6d50c85f1b859c22d38d7fa28e335f7c0e1988e1646ffdf34427112935a11ab",
+        "lean/AffineCanonicalCoordinates.lean": "229236f91323813b487128e9136b52009e75d9b873228efb940575b3a7ad7285",
+        "lean/ModularArithmetic.lean": "877a3e3abb84b0f5bc0035bd6ff44eea9abe3cec93a624f321e2a4d986b4dcc4",
+        "lean/ManualModularPower.lean": "bfd5b01ef9c7234d6bb080f3852075bc7394ecfd3a8bb8853744c60b58b56577",
+        "lean/MontgomeryLadder.lean": "678fee2a3f674ab2492a1939a1b9f6451c208360a950ab5f9e1521ca0c3a5731",
+        "lean/ProjectiveIntegerLadder.lean": "1cfe7c45f01a66edfe6b9e0fe66a54506ad1661e9ef2e1e5f75eba5b05c2ee1e",
+        "lean/UnitCoordinateLadderParity.lean": "6ae452d1e6ed7d8fe486611490c9b7bc9bbcfb52056cebf398117dbf0a425365",
+        "lean/IntegerQuadraticCharacter.lean": "ae6817e7d8825be30835735fa47db6f203a88c825ff1a1c3bbf6be132998a1a5",
+        "lean/BoundedDiscreteLog.lean": "27afe7bc0b92b3b05fb3f32b197c0591e1e7cebc3f2a5762226f9054fd3ee689",
+        "lean/ExecutableBoundedLog.lean": "cb5fd5913a09ae2a2b839584b3bf9529b5d7a4280a4051e69c24e6ab12f08a6a",
+        "lean/IncrementalBabyTable.lean": "5bf43a2c4f041bf73bb7261dc384f5fe6c714e40c10b990a56b2b3d0647ea0b6",
+        "lean/BoundedSearchBudget.lean": "6dbc0a16b1c1a6ddc5d1b890af31eed2323064f60a25f7cd97871f78309ae54e",
+        "lean/TwistFiniteCoordinateSearch.lean": "ccf90db5c03700c015dd22615459b49b820aabf4e5e931772974426c4d4e5c49",
+        "lean/CyclicCoordinateEnumeration.lean": "105c3d7b537c10b1036b06a7bd950a495345b057264c2c91d75c3031cd18553e",
+        "lean/CoordinateSourceScan.lean": "6bd85045be4f5c9439d7b502483bb581dbbe0a1f5a54a05b188db1b9597612a7",
+        "lean/IntegerCurveCoordinates.lean": "48b70e4f3927d3e5ba565935509d133dccf1be986fd115b6550627d6feb31239",
+        "lean/CanonicalRootSigns.lean": "78f4304382ab5dc6026fa85985c4ad1561096a090756cd2ec6ff328724e99b77",
+        "lean/BinaryScalarCounts.lean": "78bf02566026732a2677c51c60f83a0cef8197c414bdfcac5deab2cfbb42175f",
+        "lean/CanonicalScalarArithmetic.lean": "0206e2677ad3f737524d4d1bf92d59ecd2cfdad9819bfc2c7412ac8939579b5c",
+        "lean/AffineCoordinateValidation.lean": "c1737b0231cd86f4723d9322292cd1defb8f69d8050b2d8af14b49d891c27e97",
+        "lean/CanonicalPointSigns.lean": "0b3667e5cd907746328541167f48641dbc83c872ac34ace14dfdedf59a76e15a",
+        "lean/BoundedResidueCompletion.lean": "b33fdba60a9381468393efd35133e36322024186ea1462d3b0117cd59ac2f1b0",
+        "lean/FiniteResidueGroupCompletion.lean": "66ad8d276680f5f23d6aaadd0a42539b6fc45155ac22a164c9ffc20a56961077",
+        "lean/GeneralizedCrtCorrectness.lean": "eeb0dc2960d3599516c2be7caf0dea6ccb80247012aa85fd59281357a875e4ea",
+        "lean/SignedCongruenceEnumeration.lean": "6f10fbc6bddac9f14502a4fabfae0242ed76780e9fbc28953c4b2bf7c6ff97c7",
+        "lean/SignedCrtRepresentatives.lean": "8e64034e5bca8f004b7691f36e685e18a3e6f4ecafc12fd5577bef0266746d6c",
+        "lean/CanonicalResidueCompletion.lean": "ee5685223bb2b0d8b6cbca7a446ec5074344723f68cecc1464d2e1292756ad5c",
+        "lean/CompleteSignParity.lean": "413afb11e60b3793fa473f09d60e6ebb8fd3e766291b08b222316b6ffa23b52b",
+        "lean/SignParityBudget.lean": "64cddd560fa71a74bd8e229556ffaa8f73529f0ad8920f4a1fd0060b556d9f6b",
+        "lean/AuditSignParityScope.lean": "16ab09191d6afe87df3bfa1376bb838007478162b974eed623d5bfa12c046d34"
+      },
+      "importedArtifactSha256": {
+        "lean/.lake/build/lib/lean/Solution8_60.olean": "7852c6180c8355cfda67026cf5097dff19b9f36d3423601f01d7b355257cb17f",
+        "outputs/research/mathematics/sign-parity-source/artifacts/CrossOrderSignSeparation.olean": "36a116e31597b10dac9f7efead36c36fd500538f4171a974cb42ef5ebb403f72",
+        "lean/.lake/build/lib/lean/PrattField.olean": "dfa836cfee0b8402bef2a2123e4e2ac224fe3077893d99bda05972fb60bc529c",
+        "lean/.lake/build/lib/lean/ConcreteCurve.olean": "c85bd6453f6cff20d6e26f648dda1ccdaff4df2bd8e9fe4bf9facf104d71697d",
+        "lean/.lake/build/lib/lean/AffinePointArithmetic.olean": "d85b182b75d9ca5fd271364b4aec7a7aff717fec78108823ac61f9ba260e456c",
+        "lean/.lake/build/lib/lean/SubgroupArithmetic57.olean": "750dfdeec1d2bc60092dffc199f6e7aadf2b70a6aea6dd50288f4fe4e882c79f",
+        "lean/.lake/build/lib/lean/AffineManualInverse.olean": "693b0e6add09d387d891fe5261cbd909923c58d62eaab9410234252f7023fd0d",
+        "lean/.lake/build/lib/lean/AffineManualAddition.olean": "1d54563b76f8ac8c79aa807d2c43912732115492f9a7087cacabfc55257f312d",
+        "lean/.lake/build/lib/lean/BinaryScalarLoop.olean": "d32841d6a9c6cb7d3276c9915f3a4e1168c18088ac4df5ad0ebe41f7b6cff7e4",
+        "lean/.lake/build/lib/lean/AffineScalarArithmetic.olean": "155cec2ffde1fba3c2dc9fa6097fd0be2f28eef8c4ad8f3b7a392b3566ed0edc",
+        "lean/.lake/build/lib/lean/SEATonelliStep59.olean": "8e3948fe8afcf2b32d4068b066a845ef30dce8d9e78c5425426d8bb46b0a8923",
+        "lean/.lake/build/lib/lean/SEATonelliLoop59.olean": "e1874d46e69bcd169a8b1cefe82d564fce886e4eb95ea199aa1f1417f627b788",
+        "lean/.lake/build/lib/lean/SEATonelliSource59.olean": "20e9db03fc0b932f1197af928cd48b15bd0bee4b1610dfdcb6dd464aecd68fd7",
+        "lean/.lake/build/lib/lean/SEATonelliParameters59.olean": "80ae3daae2b17f30d41bbd294f824d86beb29e1583c881b7734778a17572f445",
+        "lean/.lake/build/lib/lean/SEAManualSquareRoot59.olean": "6a2603fb5d46c0b757a61f45c7790ecdeabb42917917868913465ac847617531",
+        "lean/.lake/build/lib/lean/ConcreteCurveBase.olean": "c1e93efb9fb8884a23fdec89d720354e24b5a769f76e88adc91deb09ef018252",
+        "lean/.lake/build/lib/lean/Fault66CanonicalRoot.olean": "c12ffb1ab205ca2717a1c0138c4cbe5fe6e792a7be07fb28e669c50e4763357b",
+        "lean/.lake/build/lib/lean/CanonicalRootCompletion.olean": "1b8241ad06db2f00aae86178ee00dff78244fe0c0ebd3662dfe49435780d80f4",
+        "lean/.lake/build/lib/lean/Fault66CanonicalPoint.olean": "10a3c6bdf5163afa047af31bdf533e06273d2ed3cfe54bc63eb9d30e9efdb6a9",
+        "lean/.lake/build/lib/lean/CanonicalRootSource.olean": "692270d16405fe32ac7a2d28b5a99cf2020e5cb3bfd3d96a8816d6950573ad2c",
+        "lean/.lake/build/lib/lean/CanonicalPointKey.olean": "0edb915474264c36b4b30e136565f63d3f87a94b81e6edbf929beb449b8a8296",
+        "lean/.lake/build/lib/lean/SubgroupCrt57.olean": "2a2aa6c0f028a2de067417bc6a150a3099c742ee58a8cbe77f4d4e6d44777c91",
+        "lean/.lake/build/lib/lean/AffineCanonicalCoordinates.olean": "aa7a04a09426b8d1b745107d26eb660f411a0d8bbb85fd150ba171cf9764afe4",
+        "lean/.lake/build/lib/lean/ModularArithmetic.olean": "2b0738954c36a80761ddb92bf37e93f5b4aa9bc09f67b4104c9485ed264412bf",
+        "lean/.lake/build/lib/lean/ManualModularPower.olean": "d12638ebe77b0b71e51dc241014fc385dbc3127507aa85bd520a9bd7330b61b2",
+        "lean/.lake/build/lib/lean/MontgomeryLadder.olean": "90c754e9d95429adc7e0ad3861a7210080166f38f075823c9a426fb5f81df593",
+        "lean/.lake/build/lib/lean/ProjectiveIntegerLadder.olean": "49c15314c41def77b1488c3ba1b451dd16d00a83f9ea4513ba70b44f978b55bc",
+        "outputs/research/mathematics/sign-parity-source/artifacts/UnitCoordinateLadderParity.olean": "9270863588ea95485c00ddf7adbee2c31c439725f69ea8278b8100bafcc30be3",
+        "lean/.lake/build/lib/lean/IntegerQuadraticCharacter.olean": "88d2d2303ff2174d44675b4294fd06b321e15511aacd3cb8203dce3b6329d6c6",
+        "lean/.lake/build/lib/lean/BoundedDiscreteLog.olean": "0aab36bcdc3cb8e8059e96c83b653c6ebae0898800660d9e2e8ae0a8c87feb73",
+        "lean/.lake/build/lib/lean/ExecutableBoundedLog.olean": "85f06c8419e324b2aa78242aa1c92352c8c38208676ef259cfba58fa57411646",
+        "lean/.lake/build/lib/lean/IncrementalBabyTable.olean": "b5e0953a78db70559f07a01dc8f475beb7a2747730d41bdc002a109c5e9fb03f",
+        "lean/.lake/build/lib/lean/BoundedSearchBudget.olean": "25c0fa1acb59506972b14f1016e9ce1bd8f6392f75c5211baa5065c4473ec365",
+        "lean/.lake/build/lib/lean/TwistFiniteCoordinateSearch.olean": "d04b4067c3fa702b21d91c4e16fda9a00d88173c5477402d0a0aa74b7a9e2332",
+        "lean/.lake/build/lib/lean/CyclicCoordinateEnumeration.olean": "fb48550f057c99cf373329601eb8cf888a085611393ea91aedb052365361b731",
+        "lean/.lake/build/lib/lean/CoordinateSourceScan.olean": "d1bde74365ae278af8fc33dce01a9ab0b4d3ea3123ff44d083277b4d37537119",
+        "lean/.lake/build/lib/lean/IntegerCurveCoordinates.olean": "75d625be41795e1f11ab4374b2c69ddcb313d6d90e3c72c997628a207e6bdf5e",
+        "lean/.lake/build/lib/lean/CanonicalRootSigns.olean": "a6a5ef1d773dcb453c5a4c031f402042d7ef8327cad039d36d2da42239cfe1fc",
+        "lean/.lake/build/lib/lean/BinaryScalarCounts.olean": "0bf943d4c855e51f0b331758d6215d775e13232b4ae439b579d17d4dfadbbe62",
+        "lean/.lake/build/lib/lean/CanonicalScalarArithmetic.olean": "ad056196379fc0d628d2f9b3b86b06e1a0890955e8f9d3c1de398eedbf0ed4ed",
+        "lean/.lake/build/lib/lean/AffineCoordinateValidation.olean": "3d817b54b4832399629a3b93a0ef0e756e777363d7983251dc4ea26ac23ee520",
+        "lean/.lake/build/lib/lean/CanonicalPointSigns.olean": "4feb6c1bcbd8e9ffaf7370e24380c816ace42a2e79064eab5e148f33f3316aeb",
+        "lean/.lake/build/lib/lean/BoundedResidueCompletion.olean": "421c9af6f0bb7f083315093153d8a119239b218bd17887e66f4cf63070ebb1e3",
+        "lean/.lake/build/lib/lean/FiniteResidueGroupCompletion.olean": "83ade30923b6f2765bc806f176adca065715b5dd9e6546c50e54e88b1305f214",
+        "lean/.lake/build/lib/lean/GeneralizedCrtCorrectness.olean": "0dd14fcbf39690ab05e2fb4a2571397bedb8dcd67baf53a724e4c1935ddc0ffa",
+        "lean/.lake/build/lib/lean/SignedCongruenceEnumeration.olean": "168d0228489180a5831f5e20067b6829fb4c6aee0342300ac608c1ab980b3e9d",
+        "lean/.lake/build/lib/lean/SignedCrtRepresentatives.olean": "93b7521e0536f1bc16e3f61e681289f6656cb98161f1ba5bfa06522872a2392c",
+        "lean/.lake/build/lib/lean/CanonicalResidueCompletion.olean": "2fd61e9cc8ee727e18e02694fc570078e02c22413808b9c063591e2c819e265e",
+        "outputs/research/mathematics/sign-parity-source/artifacts/CompleteSignParity.olean": "2dd9a7f92bb0d06a9e6485f49440a3f7222631d7b3cb232095df46ff198f4dd3",
+        "outputs/research/mathematics/sign-parity-source/artifacts/SignParityBudget.olean": "c43bab08dd20d313e7b2f7e230c367bfc473919783dc97e7038b54516dc39512"
+      },
+      "setupSha256": "64aac77b963b28bd5990f61ad9ffbf2a1aa8dd41fdab5061c3ef24f3ec8885c4",
+      "diagnosticLines": 35,
+      "explicitImportClosure": true,
+      "reusedPinnedDependencies": true,
+      "freshDependencyBuild": false
+    }
+  },
+  "windowsMemoryChecks": {
+    "CrossOrderSignSeparation": {
+      "module": "CrossOrderSignSeparation",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 1568.707,
+      "peakProcessMemoryMiB": 1521.688
+    },
+    "UnitCoordinateLadderParity": {
+      "module": "UnitCoordinateLadderParity",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4229.633,
+      "peakProcessMemoryMiB": 4182.816
+    },
+    "CompleteSignParity": {
+      "module": "CompleteSignParity",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4235.387,
+      "peakProcessMemoryMiB": 4188.785
+    },
+    "SignParityBudget": {
+      "module": "SignParityBudget",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 2048,
+      "peakJobMemoryMiB": 1499.043,
+      "peakProcessMemoryMiB": 1451.805
+    },
+    "AuditSignParityScope": {
+      "module": "AuditSignParityScope",
+      "exitCode": 0,
+      "windowsJobMemoryCapMiB": 6144,
+      "peakJobMemoryMiB": 4229.961,
+      "peakProcessMemoryMiB": 4182.727
+    }
+  },
+  "sourceCheckEvidenceSha256": {
+    "outputs/research/mathematics/sign-parity-source/CrossOrderSignSeparation.json": "2f44df5b8a93bfec0ede95fe22d92b3c81855853f497644992bd8e583020b95b",
+    "outputs/research/mathematics/sign-parity-source/CrossOrderSignSeparation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/sign-parity-source/CrossOrderSignSeparation-windows-memory-2048.json": "49ae50420a4572b825d39563d731a5c5434a6654a1ea23b370c11315af6e8053",
+    "outputs/research/mathematics/sign-parity-source/UnitCoordinateLadderParity.json": "0ea8285f4544d260331c5b36d3486578a88b98976bd8fc6e03ecae40ab58beb0",
+    "outputs/research/mathematics/sign-parity-source/UnitCoordinateLadderParity.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/sign-parity-source/UnitCoordinateLadderParity-windows-memory-6144.json": "a7f1ed9b2e8b3aa77cd27a6abaf9a28ec4f3d3bff7cb05577ed13571aff83fbb",
+    "outputs/research/mathematics/sign-parity-source/CompleteSignParity.json": "b55e2b4b9b5ef47691d6e2e22a6700516874b3da666b8f2e0f4bb5f8ceb7caa9",
+    "outputs/research/mathematics/sign-parity-source/CompleteSignParity.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/sign-parity-source/CompleteSignParity-windows-memory-6144.json": "9c598be75385fd23b9afe25c3eda68472143c2ee2d35f1cd47f10235c1053257",
+    "outputs/research/mathematics/sign-parity-source/SignParityBudget.json": "660bf75664cbff46c46267808f3052083a06b591ce92598359430084833f42c9",
+    "outputs/research/mathematics/sign-parity-source/SignParityBudget.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/sign-parity-source/SignParityBudget-windows-memory-2048.json": "d05bcba4aba49c35405d7c8bc1a5e3e5852013adebfa90084632d778b2302c3b",
+    "outputs/research/mathematics/sign-parity-source/AuditSignParityScope.json": "c8b537894beb104465de0e604112154f6f99ab52cbca9b20a3cf58a9b7bc7ea3",
+    "outputs/research/mathematics/sign-parity-source/AuditSignParityScope.log": "31df6b0b8bb15add98cbc7405f3550b58939744ff3b3b3a69093a914415881df",
+    "outputs/research/mathematics/sign-parity-source/AuditSignParityScope-windows-memory-6144.json": "a64685aa916107bb2359f2e5916feaf0c87d288e19c009290ff78e2b46348333",
+    "outputs/research/mathematics/sign-parity-source/UnitCoordinateLadderParity-windows-memory-4096.json": "b7cf6e8bca5d0c8400969ae934e6d721fd83107ba59774c232dcfc156de5bc49"
+  },
+  "developmentEvidenceSha256": {
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-0410319534ed-17p411.json": "47e4699172cdddb9bdbd60ec800fe8f09e8960087992d31879bc729f80be3b5f",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-0410319534ed-17p411.lean.txt": "0410319534ed2745f474e511eb5d49d9ba13d20bdce601500a1b073d543daa26",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-0410319534ed-17p411.log": "ab9b1d940110a58e01ed5d1154fe7a549b4bed49d58a565f8abb8266ebebc7e1",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-3a3995065d81-domain-draft.json": "d89e58386d5959dcd61585acdabd3a1aed4e8b715e40f916be3a18255a503f33",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-3a3995065d81-domain-draft.lean.txt": "3a3995065d81ccf642b5bc334403f134b3f9160bf9120d5fa4757e9eae99cd9b",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-3a3995065d81-domain-draft.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-5e13009ac47b-17p811.json": "17b1ffb6a6127a6842fd4a81ff8a529ce3773972ca959854578aa2c84f6f382a",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-5e13009ac47b-17p811.lean.txt": "5e13009ac47bc7c15de97a3a6e291acf89bf4414631d3d3d74c1a39c4170711a",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-5e13009ac47b-17p811.log": "e263c33fca8c380bf312baca65d4b0930bdcf2f81869b7a7f345defa35fc6cca",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-e210919b7468-17p338.json": "6f82de42ce3ee8cb8d51aa2ba8e32df9b4f86a4b23d7387774a3beaff66073d5",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-e210919b7468-17p338.lean.txt": "e210919b74687acc36122495c2591ae6a396ba47cc7584f584d4956da631d593",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-e210919b7468-17p338.log": "831bd3839882ad79bb5cbb334ec156d3f40112c2786fe6174d83775952e81137",
+    "outputs/research/mathematics/sign-parity-development/CompleteSignParity-e210919b7468-windows-memory-6144.json": "9cd4d36cbc848cc0082195c7274e725a638e6e97c88d7fa8b0bede70af93198e",
+    "outputs/research/mathematics/sign-parity-development/CrossOrderSignSeparation-e629aff70a9e-3p046.json": "c5d43c1a02178710f16dcd7a891eb743e957c7999de493297b55177c37bf45df",
+    "outputs/research/mathematics/sign-parity-development/CrossOrderSignSeparation-e629aff70a9e-3p046.lean.txt": "e629aff70a9e4f703faea8cc11eef03ece6fcf67b988caa9e287796d7dacfdf4",
+    "outputs/research/mathematics/sign-parity-development/CrossOrderSignSeparation-e629aff70a9e-3p046.log": "853c245ee221e35b5d0138b68ffd2e6bfc371e41d81abc540fbe2bf0466b8cac",
+    "outputs/research/mathematics/sign-parity-development/CrossOrderSignSeparation-e629aff70a9e-windows-memory-3072.json": "d5411c2f3a105b376db1f37256f4558848497aed61e55c8690c78c0b0806f4ee",
+    "outputs/research/mathematics/sign-parity-development/SignParityBudget-f3c13416b20a-2p952.json": "d181f52f7ad6974a3c7fd398c7b3815907a23aa47a44896b43620a09b0f846e0",
+    "outputs/research/mathematics/sign-parity-development/SignParityBudget-f3c13416b20a-2p952.lean.txt": "f3c13416b20a87e6952504c55335b536c037413deb6c51baf82d1a0209e74549",
+    "outputs/research/mathematics/sign-parity-development/SignParityBudget-f3c13416b20a-2p952.log": "5ffe4dea3b289acee0dc3f89ae295b28f771383417288bd958667011b41976a9",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-1276359951a3-18p019.json": "0f34dc6cd379d286b743ed357f55c5c7c9a8e5d1e043c381d03b97e5543edb2b",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-1276359951a3-18p019.lean.txt": "1276359951a3482dcc744baab2f02c843f60cde94318239b94729234cbca6909",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-1276359951a3-18p019.log": "a3a1b9711971fba0567e5f732c11a2d53107371d4620fa8ddee9fb2038f9848a",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-1276359951a3-windows-memory-6144.json": "7a772be3d0365d7b13aff9c15a5a4fb7993924f4b2b913c357d9d45434eb701f",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-17p957.json": "655fbff965d1d3032b9a69ac1d81205f18c554326e5253a30e77614ad5c16dba",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-17p957.lean.txt": "64625e0a9949f67373364111753b5dbb69d7012a162c9dc9b71934c089ea636c",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-17p957.log": "a094ce71a1662122c8b482772b19669a868d4706ba95a9b0c37bac1e601d0f1c",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-2p41.json": "e959e2eb9dcbcba2a047c16bf424dd4ac1bb78e65e9d2e60c8d9075fc80a1c20",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-2p41.lean.txt": "64625e0a9949f67373364111753b5dbb69d7012a162c9dc9b71934c089ea636c",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-2p41.log": "ab32e005d443de1ae16ec2c40b5a9c21f7c6ae08e8a41a0fe4b2e45ec187b89a",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-windows-memory-4096.json": "b7cf6e8bca5d0c8400969ae934e6d721fd83107ba59774c232dcfc156de5bc49",
+    "outputs/research/mathematics/sign-parity-development/UnitCoordinateLadderParity-64625e0a9949-windows-memory-6144.json": "b672e092d436652810ebc75fb84a61433e76a8ee1a890676a6d7696c19ebeb47"
+  },
+  "lowerCapFailureEvidence": {
+    "outputs/research/mathematics/sign-parity-source/UnitCoordinateLadderParity-windows-memory-4096.json": {
+      "module": "UnitCoordinateLadderParity",
+      "exitCode": 3221226505,
+      "windowsJobMemoryCapMiB": 4096,
+      "peakJobMemoryMiB": 4112.977,
+      "peakProcessMemoryMiB": 4066.188
+    }
+  },
+  "lowerCapImportSetUnchanged": true,
+  "retainedEvidenceSha256": {
+    "outputs/research/mathematics/sign-parity-audit-plan.json": "6e0e4f4aa3ca4e8319a991693eaed221506a71254bb7d0652f35db37b18b7287",
+    "outputs/research/mathematics/run_sign_parity_source.py": "f9c87aa132ffef912b44df785d891a499b76c7b0813521c31375a9827a71dd7f",
+    "outputs/research/mathematics/run_sign_parity_with_os_cap.py": "f9a838e4fce98c3a80d7e4f94918ba85eb241a1596c957dd4bbbe7780c12b26a",
+    "outputs/research/mathematics/checkpoint_sign_parity.py": "b4248fec5dab2ace621ca8b15ec19072ea68cca031c57b96dcfc4861a4e6427b",
+    "outputs/research/mathematics/sign-parity-domain-review.json": "6b83748da621e5295539467555fd3558c70542cb093ef8636dcc73d47f17c956",
+    "docs/GROUP_SIGN_PARITY_WORK.md": "26ae4fbcf550b7e283331a895e96515df9a71b59fda6ca29b12e4a1d21d3dd91"
+  },
+  "oldObservationCounterexampleProved": true,
+  "generalParitySeparationProved": true,
+  "fullBitFoldParityProved": true,
+  "manualIntegerParityProved": true,
+  "publishedParametersDischarged": true,
+  "taggedZeroBranchProved": true,
+  "coordinateEncodingExistsProved": true,
+  "nonvacuousWholeCanonicalDomain": true,
+  "completeWrongOrNoResultEventEmpty": true,
+  "classificationCannotRejectValidObservation": true,
+  "classificationBadEventContainedInTagCollision": true,
+  "tagBudget": {
+    "previousComparisons": 1418036,
+    "additionalComparisons": 2,
+    "totalComparisons": 1418038,
+    "perRivalHypothesis": "At most 2^-256 per wrong comparison, conditional on any allowed past.",
+    "engineeringBits": 128,
+    "arithmeticProved": true,
+    "populationLawProved": false
+  },
+  "completenessDomain": "Odd exact base order, canonical scalar, complete signed residues and safe stride, actual tagged public coordinate and actual full-width u=1 coordinate observation; p>2 and A+2!=0.",
+  "failure": "Wrong-or-no-result event empty for direct correct coordinate observations; any additional two-value observation classification error is contained in a candidate-observation collision.",
+  "nativeHandoff": [
+    "Supply the additional u=1 observation or its two-value classification.",
+    "Preserve tagged public-coordinate/infinity meaning.",
+    "Count actual comparisons and keep the wrong-tag law explicit."
+  ],
+  "nativeCodeChanged": false,
+  "nativeCodeExecuted": false,
+  "nativeRecoveryGuaranteeProved": false,
+  "freshLiteralNameQuery": true,
+  "freshCombinedSourceBuild": false,
+  "reservedSourceSha256": {
+    "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
+    "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",
+    "docs/benchmarks/subgroup57-host-routes.json": "ff8878e11561c840445fe07d87afd22f8374e9ee57dc5149aea41fce51c0111f",
+    "scripts/check_subgroup57_routes.py": "b8674981da4def41b2a47cec0435e4139f90988b686e9d50a6439b472b22a318",
+    "tests/test_set8.py": "f123d90e4bffcc3e7cfc572f8f3a2532037cd9c99b50076c317ff19dea3a6da9",
+    "lean/SubgroupHost57.lean": "1d0ad1bbf49cff97900e398c7aa7a27702df4b73a7b31e90ddf884944e5173f1"
+  },
+  "toolchainConfigurationSha256": {
+    "lean/lean-toolchain": "ceb521c34ccf509ffab8850a94e147aefbc9b406506832eb83caae98c64e0116",
+    "lean/lakefile.toml": "ef4fbc4ada23abdb91ca869925924ffd9d62c4989dd01fb52c4896451a8a4415",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "completeS1": true,
+  "completeS2": true,
+  "completeS3": true,
+  "completeR104c1": false,
+  "completeMathematics": false,
+  "completeGoal": false
+}

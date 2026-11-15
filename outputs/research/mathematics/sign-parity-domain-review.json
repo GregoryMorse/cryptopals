@@ -1,0 +1,7 @@
+{
+  "priorSourceSha256": "3a3995065d81ccf642b5bc334403f134b3f9160bf9120d5fa4757e9eae99cd9b",
+  "priorKernelCheckPassed": true,
+  "domainIssue": "The finite-coordinate all-secret observation premise was impossible at scalar zero; such a global premise would make the whole-event theorem vacuous.",
+  "correction": "Use a tagged optional public coordinate. The infinity branch recovers zero and the finite branch uses complete candidate generation plus parity. Prove the whole event empty on every canonical scalar with actual optional coordinate observations.",
+  "retainedDraft": "CompleteSignParity-3a3995065d81-domain-draft"
+}

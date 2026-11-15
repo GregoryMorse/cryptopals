@@ -1,6 +1,26 @@
 # Cryptopals research papers: scope, proof obligations, and reliability
 
-## Current mathematics schedule and MD4 checkpoint - 2026-11-15
+## Current mathematics scope and remaining plan - 2026-11-15
+
+**R10.4c.1 passes:** the [four-paper scope](GROUP_CURVE_PAPER_SCOPE_WORK.md)
+accepts 24 result bundles / 154 mapped declarations. General digit lifting,
+computed finite walks and universal sign/parity completion are checked.
+The sign audit proves an ambiguous odd-order residue pair and supplies the
+actual full-width parity observation, zero/infinity branch, complete exact
+release and revised conditional tag-budget arithmetic. The separate
+[native/oracle handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
+remains explicit; no unedited native recovery guarantee is claimed.
+
+**Next: R10.4c.2/O1**, Schoof/SEA/eta paper mapping, then lattices and the
+remaining field/probability/complexity/publication queue. The
+[round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
+cover **9 acceptance rounds / 27 pending units / 81 ordered actions**.
+Their provisional allowance is **5.25-11.25 focused hours plus build waits**,
+conditional on reuse and revised for any evidenced new required mathematics.
+Published baseline stays 8,691 until R11. The whole goal remains active.
+Earlier notices below are historical.
+
+## Historical mathematics schedule and MD4 checkpoint - 2026-11-15
 
 The [complete ordered plan](PURE_MATH_ROUNDS.md) covers **10 acceptance
 rounds / 31 pending units**, with 95 ordered execution actions, exact input

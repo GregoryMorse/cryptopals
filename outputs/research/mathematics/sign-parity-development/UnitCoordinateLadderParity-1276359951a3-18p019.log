@@ -1,0 +1,3 @@
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:41:40: error(lean.unknownIdentifier): Unknown identifier `z`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:41:42: error(lean.unknownIdentifier): Unknown identifier `z`
+D:\Source\Repos\cryptopals\lean\UnitCoordinateLadderParity.lean:41:68: error(lean.unknownIdentifier): Unknown identifier `z`

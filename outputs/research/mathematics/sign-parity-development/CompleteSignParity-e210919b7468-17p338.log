@@ -1,0 +1,27 @@
+D:\Source\Repos\cryptopals\lean\CompleteSignParity.lean:64:97: error: unsolved goals
+case zero
+p : ℕ
+inst✝¹ : Fact (Nat.Prime p)
+a b : ℤ
+inst✝ : WeierstrassCurve.IsElliptic (curve ↑a ↑b)
+⊢ WeierstrassCurve.Affine.Point.zero = 0
+D:\Source\Repos\cryptopals\lean\CompleteSignParity.lean:89:12: error: Type mismatch: After simplification, term
+  within
+ has type
+  value < limit
+but is expected to have type
+  value ∈ Set.Iio limit
+D:\Source\Repos\cryptopals\lean\CompleteSignParity.lean:90:29: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 1
+  d ≥ 0
+  d ≥ 0
+  d - e ≥ 0
+  2*d - f ≥ 0
+  c ≥ 3
+where
+ c := ↑p
+ d := ↑limit / 2
+ e := ↑modulus
+ f := ↑value

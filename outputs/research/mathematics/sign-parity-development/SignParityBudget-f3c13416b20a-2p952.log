@@ -1,0 +1,7 @@
+D:\Source\Repos\cryptopals\lean\SignParityBudget.lean:21:49: warning: This simp argument is unused:
+  distinct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [classify, Ne.symm distinct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
