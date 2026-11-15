@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-11-15T11:30:19.315384+00:00",
+  "recordedAtUtc": "2026-11-15T11:40:24.779582+00:00",
   "scope": "pure-mathematics",
   "status": "planned-not-accepted",
   "plan": "docs/PURE_MATH_ROUNDS.md",
@@ -1564,6 +1564,114 @@
           "sha256": "8ee7c6378c034842e44ee72348ed5c7936bd45d2cc99845a9d402cd63cd6e52f",
           "acceptanceField": "completeThroughD5ScheduleProved"
         }
+      ],
+      "schedulePackets": [
+        {
+          "id": "W3.b-C5-six-branches",
+          "status": "pending",
+          "dependsOn": [
+            "checked-through-D5"
+          ],
+          "inputAnchors": [
+            "lean/MD4HostC5Replay55.lean",
+            "lean/MD4HostEarlyProgram55.lean",
+            "lean/MD4D5Bit18Work55.lean",
+            "lean/MD4BooleanWork55.lean",
+            "lean/MD4OptionWork55.lean"
+          ],
+          "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.c5 on that same block. Follow host branches 25, 26, 28, 29, 30, 31 in exactly that order. Derive finite forward/inverse caps from all actual guard reads, signed edits, repairs and post-replays; bound skip, ready-rejection and post-rejection paths and the optional-result chain, without assuming the requested price.",
+          "plannedEvidence": [
+            "docs/MD4_C5_WORK_COMPONENT.md",
+            "docs/benchmarks/md4-c5-work-source-checkpoint.json"
+          ],
+          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+        },
+        {
+          "id": "W3.b-B5-three-branches",
+          "status": "pending",
+          "dependsOn": [
+            "W3.b-C5-six-branches"
+          ],
+          "inputAnchors": [
+            "lean/MD4HostB5Replay55.lean",
+            "lean/MD4HostEarlyProgram55.lean",
+            "lean/MD4A5Work55.lean",
+            "lean/MD4BooleanWork55.lean"
+          ],
+          "requiredStatement": "For every sixteen-word block, construct a counted report whose value is MD4HostEarlyProgram55.b5 on that same block. Preserve the host branch order 28, 29, 31, every prefix read and signed repair, each inverse restoration, and all replay/postcheck decisions. Prove explicit finite forward/inverse bounds for each branch and their complete short-circuit composition, including rejected results.",
+          "plannedEvidence": [
+            "docs/MD4_B5_WORK_COMPONENT.md",
+            "docs/benchmarks/md4-b5-work-source-checkpoint.json"
+          ],
+          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+        },
+        {
+          "id": "W3.b-late-A6-D6-C6",
+          "status": "pending",
+          "dependsOn": [
+            "W3.b-B5-three-branches"
+          ],
+          "inputAnchors": [
+            "lean/MD4ExecutableSource55.lean",
+            "lean/MD4HostProgram55.lean",
+            "lean/MD4A6Ordered55.lean",
+            "lean/MD4D6Ordered55.lean",
+            "lean/MD4C6Ordered55.lean",
+            "lean/MD4C6HighOrdered55.lean",
+            "lean/MD4BeforeC5Work55.lean"
+          ],
+          "requiredStatement": "For every block, prove a source-equivalent finite-price report for MD4ExecutableSource55.hostLate: three A6 steps, D6, two low-C6 steps and high C6. Follow the actual guard-free late host route, retaining the proved shield domain when relating it to checked alternatives. Compose with the complete C5-entry/C5/B5 reports to obtain MD4HostProgram55.program and explicit full preparation caps for every initial block.",
+          "plannedEvidence": [
+            "docs/MD4_LATE_WORK_COMPONENT.md",
+            "docs/benchmarks/md4-late-work-source-checkpoint.json"
+          ],
+          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+        },
+        {
+          "id": "W3.c-verifier-schedule",
+          "status": "pending",
+          "dependsOn": [
+            "W3.b-late-A6-D6-C6"
+          ],
+          "inputAnchors": [
+            "lean/MD4Path55Core.lean",
+            "lean/MD4HostProgram55.lean",
+            "lean/MD4CompleteWork55.lean",
+            "lean/Solution4_30.lean"
+          ],
+          "requiredStatement": "For every input in the declared mathematical representation domain, prove counted result equality for the actual stepWord/holds/condition-list checks and the independent padded-digest verifier. Derive explicit finite bounds from the reached indices, exceptional cases and short-circuit paths, including both complete padded digests of 64-byte messages. Separate forward/inverse steps from byte, bit, array and control work; do not assign the missing verifier price as a premise.",
+          "plannedEvidence": [
+            "docs/MD4_VERIFIER_WORK_COMPONENT.md",
+            "docs/benchmarks/md4-verifier-work-source-checkpoint.json"
+          ],
+          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+        },
+        {
+          "id": "W3.d-full-cost-composition",
+          "status": "pending",
+          "dependsOn": [
+            "W3.c-verifier-schedule"
+          ],
+          "inputAnchors": [
+            "lean/MD4CompleteWork55.lean",
+            "lean/MD4FiniteWork55.lean",
+            "lean/MD4SearchWork55.lean",
+            "docs/MD4_FULL_WORK_COMPONENT.md",
+            "docs/MD4_STEP_WORK_COMPONENT.md",
+            "docs/MD4_D5_WORK_COMPONENT.md"
+          ],
+          "requiredStatement": "For every finite outer input list, instantiate MD4CompleteWork55.complete_selection_schedule_bound with independently proved complete preparation and verification prices. Check that every selector term uses compatible units, retaining separate non-step costs. Join the same report with distinct ordinary padded collision correctness, all failed outer attempts and the zero-input fallback; no cached collision, average-case success assumption or unpriced whole-call parameter may replace these producers.",
+          "plannedEvidence": [
+            "docs/MD4_COMPLETE_SCHEDULE_WORK.md",
+            "docs/benchmarks/md4-complete-schedule-source-checkpoint.json"
+          ],
+          "validation": "Compile every changed mathematical source against pinned unchanged dependencies; prove source result equality and every claimed finite cap, then query all new literal names with standard axioms only. Retain exact hashes, terminal compiler records, actual OS/internal memory caps and failures separately.",
+          "commitBoundary": "Commit this complete checked package with its exact evidence whitelist and unchanged protected hashes. It is component progress inside W3; close W3 only after the final preparation/verifier cost composition has passed, and keep the parent paper gate open until W4/W5 pass."
+        }
       ]
     },
     {
@@ -1572,7 +1680,7 @@
       "action": "Finish version-specific primary review, algebraic errata, worked examples and exact trial-law/amplification status; distinguish actual papers from cached website printouts.",
       "repairSteps": [
         "Reuse the hash-pinned eight-page Japanese visual review and cached-file classifications; finish the independent short-English/published-ICISC version/result comparison.",
-        "Compare condition/modifier/free-bit tables and examples across primary versions; check the suspected printed third-round constant against the manual MD4 definition before classifying it.",
+        "Compare condition/modifier/free-bit tables and worked examples across required primary versions; reuse the already checked Japanese third-round-constant counterexamples and reconcile which versions contain that confirmed erratum.",
         "Connect confirmed errors to exact algebraic counterexamples and every success/average claim to an explicit proved or hypothesized law, including dependence and unpriced overhead."
       ]
     },

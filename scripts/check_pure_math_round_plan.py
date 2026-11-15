@@ -112,6 +112,35 @@ def check_execution_contracts(ids, pending, allowances):
     for step in internal[2:4]:
         assert len(step['repairSteps']) >= 3
         assert all(len(action) >= 60 for action in step['repairSteps'])
+    schedule = internal[2]['schedulePackets']
+    assert [packet['id'] for packet in schedule] == plan_schedule_ids()
+    assert len(schedule) == 5
+    worksheet = (ROOT / 'docs/MD4_PAPER_SCOPE_WORK.md').read_text(encoding='utf8')
+    pending_schedule = []
+    for index, packet in enumerate(schedule):
+        if packet['status'] == 'checked':
+            assert not pending_schedule, 'Skipped an unfinished MD4 schedule package'
+            from hashlib import sha256
+            evidence_path = ROOT / packet['receipt']
+            assert evidence_path.is_file() and packet['receipt'] in packet['plannedEvidence']
+            assert sha256(evidence_path.read_bytes()).hexdigest() == packet['receiptSha256']
+            evidence = json.loads(evidence_path.read_text(encoding='utf8'))
+            assert evidence['passed'] and evidence[packet['acceptanceField']] and not evidence['completeGoal']
+        else:
+            assert packet['status'] == 'pending' and not packet.get('receipt')
+            pending_schedule.append(packet['id'])
+        assert packet['dependsOn'] == ([schedule[index - 1]['id']] if index else ['checked-through-D5'])
+        assert packet['id'] in worksheet
+        assert len(packet['requiredStatement']) >= 180
+        assert len(packet['validation']) >= 100 and len(packet['commitBoundary']) >= 100
+        assert packet['inputAnchors'] and len(packet['plannedEvidence']) == 2
+        assert not protected.intersection(packet['inputAnchors'] + packet['plannedEvidence'])
+        for file in packet['inputAnchors']:
+            resolved = (ROOT / file).resolve()
+            assert resolved.is_relative_to(ROOT.resolve()) and resolved.is_file()
+        for file in packet['plannedEvidence']:
+            assert (ROOT / file).resolve().is_relative_to(ROOT.resolve())
+    assert pending_schedule == internal[2]['remainingSubtasks']
     assert all(len(contracts['executionPolicy'][key]) >= 60 for key in [
         'scope', 'continuation', 'forecast', 'unknownProofRule', 'finalExit'])
     if next_probability is None:
@@ -119,6 +148,13 @@ def check_execution_contracts(ids, pending, allowances):
         assert completed['passed'] and completed['completeR104b3']
         assert 'R10.4b.3' not in pending
     return len(rows), len(steps), checked_steps, next_probability
+
+
+def plan_schedule_ids():
+    """Read only the documented pending MD4 schedule, not challenge inventory."""
+    worksheet = (ROOT / 'docs/MD4_PAPER_SCOPE_WORK.md').read_text(encoding='utf8')
+    section = worksheet.split('### Ordered W3 packages', 1)[1].split('## W4:', 1)[0]
+    return re.findall(r'^\| (W3\.[^ |]+) \|', section, re.M)
 
 
 def check() -> dict:

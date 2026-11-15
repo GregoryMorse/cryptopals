@@ -1,5 +1,5 @@
 {
-  "recordedAtUtc": "2026-11-15T11:30:19.338048+00:00",
+  "recordedAtUtc": "2026-11-15T11:40:24.781255+00:00",
   "currentRound": "R10",
   "nextPacket": "R10.4b",
   "nextExecutionRound": "R10.4b",
@@ -66,7 +66,7 @@
   ],
   "previousGoalTurnClassification": "progress",
   "currentGoalTurnClassification": "progress",
-  "planSha256": "3c9be086e126b6d50267db29d9cf1dfe581a9e2504565a05f8091f5753312ca0",
+  "planSha256": "3fa017ab1d75ff74f795fbb99a610b54526630746f68143357d87ca99a958315",
   "completedRounds": [
     "R0",
     "R1",
@@ -468,7 +468,7 @@
       "freshlyRunThisExit": false
     }
   },
-  "nextConcreteAction": "Finish R10.4a2: instantiate exact target/alphabet/row layout and full trace certificate; prove certificate/score-table transport and actual computed-profile admission. Reuse all 80 checked endpoints and numeric kernel chunks. No round closes on numeric-table origin evidence alone.",
+  "nextConcreteAction": "R10.4b.4/W3.b-C5-six-branches: prove all six source-ordered C5 branch/chain results and finite prices, including every guard/replay rejection; reuse checked initial/A5/D5 evidence, then proceed to B5, late stages, verifier and full cost composition.",
   "plannedProofOrder": [
     "R10.4a2",
     "R10.4a",
@@ -1460,7 +1460,7 @@
     "docs/benchmarks/curve-counter-finite-budgets-source-checkpoint.json",
     "docs/benchmarks/curve-counter-parameters-source-checkpoint.json"
   ],
-  "planRevision": "2026-11-15: R10.4b.2 passes generated controllers/work/storage with 267 joined names. Ten rounds / 32 unchecked of 34 registered units; next R10.4b.3 complete P16-P18 event/law acceptance. Unreduced 8.5-18.5 focused hours plus builds.",
+  "planRevision": "2026-11-15: initial/A5 and D5 schedule components committed in 09c1f47e and 8793770e. R10.4b.4 remains open; next R10.4b.4/W3.b-C5-six-branches. Entire remaining queue: 10 acceptance rounds, 31 pending units, 95 ordered unit actions plus five detailed W3 packages. Retain 8.5-18.5 low-confidence focused-hour allowance plus build waits; no parent allowance retired.",
   "currentPlanCheckpoint": "docs/benchmarks/pure-math-round-plan-checkpoint.json",
   "r9CohortCountingNote": "711 distinct endpoints/70 modules across five disjoint component sets (90+136+407+41+37), now all covered by one fresh full R9 literal-name standard-axiom query. No new R9.5 endpoints and no fresh combined source build. Published baseline stays 8691.",
   "pendingFullR92bExitAudit": null,
@@ -2851,7 +2851,7 @@
   "currentCollisionRequestReceipt": "docs/benchmarks/collision-request-source-checkpoint.json",
   "currentCollisionRequestTheorems": 43,
   "actualGeneratedOfflineRequestRefinementProved": true,
-  "executionContractsSha256": "a6e1000fa86922d366130020bf7f9dbe30184cc31dbdc35ca21e150e98f2ea65",
+  "executionContractsSha256": "032968fb6cde7dcd583a9d6de332eec7d530f5b9f2591a2d511d2d3fe43c9221",
   "currentMathematicalSubstep": "R10.4b.4/W3",
   "currentCollisionProbabilityReceipt": "docs/benchmarks/collision-probability-source-checkpoint.json",
   "currentCollisionProbabilityTheorems": 32,
@@ -2870,7 +2870,7 @@
     "paper-errata": 11,
     "shared-tree": 22
   },
-  "nextInternalMathematicalTask": "F-D3",
+  "nextInternalMathematicalTask": "R10.4b.4/W3.b-C5-six-branches",
   "dynamicDiamondCompletionContract": "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md",
   "currentDynamicCoreReceipt": "docs/benchmarks/collision-dynamic-core-source-checkpoint.json",
   "currentDynamicCoreTheorems": 34,
@@ -2886,7 +2886,7 @@
   "currentP16P18ResultBundles": 19,
   "currentP16P18ExactNames": 597,
   "currentP16P18RootModules": 50,
-  "nextInternalTask": "R10.4b.4",
+  "nextInternalTask": "R10.4b.4/W3.b-C5-six-branches",
   "currentMathematicalNextContract": "Reuse 90 checked D5 endpoints and the prior 60-name initial/A5 component. Price the six C5 guard/replay/correction branches in source order, then finish remaining preparation, verifier and W4-W5.",
   "currentMD4PaperLastSourceCheck": {
     "module": "AuditMD4PaperComplete",
@@ -3067,7 +3067,7 @@
   "currentMD4PaperExtensionsReceipt": "docs/benchmarks/md4-paper-extensions-source-checkpoint.json",
   "currentMD4JoinedNames": 2064,
   "currentMD4NewCheckedNames": 23,
-  "currentMD4ImmediateNextStep": "W3.b: all six ordered C5 branches, then three B5 and late A6/D6/C6; W3.c verifier and W3.d full cost composition follow.",
+  "currentMD4ImmediateNextStep": "R10.4b.4/W3.b-C5-six-branches, then W3.b B5 and late A6/D6/C6, W3.c verifier and W3.d full cost composition; W4/W5 follow.",
   "currentMD4WorkWrapperStatus": "Checked source-equivalent full weighted accounting. Complete primitive preparation/verifier prices remain open.",
   "currentMD4PaperFrontier": "R10.4b.4/W3.b: complete initial/A5/D5 source schedules checked through C5 entry; C5/B5/late prices remain open.",
   "currentMD4Paper124LastSourceCheck": {

@@ -17,6 +17,13 @@ RC4, the remaining curve/lattice and field paper scopes, the 43-paper and
 66-challenge probability/errata crosswalks, complexity acceptance and five
 release rounds. All required pure mathematics remains in this queue.
 
+The initial/A5 and D5 schedules now add 150 checked results, committed in
+`09c1f47e` and `8793770e`. Complete preparation through D5 has a proved
+1632-forward/60-inverse bound. The next unproved package is C5's six
+ordered branches; all five remaining W3 packages have separate detailed
+[contracts and acceptance evidence plans](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages).
+Neither the full preparation/verifier price nor W3 acceptance is claimed.
+
 The low-confidence open-gate allowance remains **8.5-18.5 focused hours
 plus build waits**, with no retirement for a partial parent gate. New
 required proof work gets a quantified statement and explicit bounded

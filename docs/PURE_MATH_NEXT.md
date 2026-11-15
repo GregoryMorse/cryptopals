@@ -38,6 +38,8 @@ three B5 branches and late A6/D6/C6 prices; then the independent verifier
 and full cost composition. Reuse the checked initial/A5/D5 counters and
 generic predicate/guard/loop/optional-result interfaces. W3 stays open
 until both complete preparation and verification price producers pass.
+The [five ordered W3 packages](MD4_PAPER_SCOPE_WORK.md#ordered-w3-packages)
+now each have a quantified contract, exact inputs and planned receipt.
 Finish W4/W5 next. No parent unit or round allowance is retired here.
 
 ## Latest acceptance

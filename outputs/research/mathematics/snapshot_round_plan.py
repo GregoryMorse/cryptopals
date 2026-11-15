@@ -23,6 +23,8 @@ PROJECTION = [
     'completeR104b3',
     'executionContractsSha256',
     'currentMathematicalSubstep', 'currentUnitCheckedSubsteps',
+    'nextConcreteAction', 'planRevision', 'currentMD4ImmediateNextStep',
+    'nextInternalMathematicalTask', 'nextInternalTask',
 ]
 PIN_PATHS = [
     'docs/PURE_MATH_ROUNDS.md', 'docs/PURE_MATH_NEXT.md', 'docs/PURE_MATH_ROUNDS_HISTORY.md',
@@ -64,6 +66,11 @@ def main() -> None:
     assert state['completedWithinCurrentRoundTasks'] == report['checkedWithinOpenRounds']
     assert state['executionWorkUnitsByRound'] == {row['round']: len(row['workUnitIds']) for row in report['roundContracts']}
     assert state['nextExecutionTask'] == report['nextExecutionTask']
+    assert state['nextExecutionTask'] in state['nextConcreteAction']
+    assert state['nextExecutionTask'] in state['planRevision']
+    assert state['nextInternalMathematicalTask'] == state['nextInternalTask']
+    assert (state['nextInternalTask'] == state['currentMathematicalSubstep'] or
+            state['nextInternalTask'].startswith(state['currentMathematicalSubstep'] + '.'))
     contracts = load(ROOT / 'docs/benchmarks/pure-math-execution-contracts.json')
     assert state['currentMathematicalSubstep'] == contracts['currentInternalTask']
     assert state['currentUnitCheckedSubsteps'] == [

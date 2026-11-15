@@ -90,6 +90,30 @@ bound until the next two price producers pass. No average three-hash or
 concrete population claim follows from the formula. Actual source
 completion retains its zero wrong/no-answer probability independently.
 
+### Ordered W3 packages
+
+Each package must produce a source-equivalent report for every input in
+its stated domain, explicit finite forward/inverse bounds, checked source
+and exact-name/standard-axiom evidence. Count every executed guard,
+correction, replay and failed optional-result branch. Commit a coherent
+checked package before proceeding, while retaining W3's open status until
+the final composition passes. Proposed evidence below is not yet accepted.
+The machine-readable contracts contain the matching five package IDs.
+
+| Package, in order | Exact claim and existing input | Planned checked package |
+| --- | --- | --- |
+| W3.b-C5-six-branches | Refine `MD4HostEarlyProgram55.c5` on every block, in host order 25, 26, 28, 29, 30, 31. Derive each branch's guard/edit/replay prices and a complete short-circuit chain bound from `MD4HostC5Replay55`. | `MD4_C5_WORK_COMPONENT.md` and `benchmarks/md4-c5-work-source-checkpoint.json` |
+| W3.b-B5-three-branches | Refine `MD4HostEarlyProgram55.b5` on every block, in host order 28, 29, 31. Include all prefix reads, signed repairs, inverse restores, postchecks and early rejection in `MD4HostB5Replay55`. | `MD4_B5_WORK_COMPONENT.md` and `benchmarks/md4-b5-work-source-checkpoint.json` |
+| W3.b-late-A6-D6-C6 | Refine `MD4ExecutableSource55.hostLate` and compose with C5/B5 and the checked C5-entry report to obtain `MD4HostProgram55.program`. Price all three A6 branches, D6, both low-C6 branches and high C6; retain the source's guard-free late route and its proved shield domain. | `MD4_LATE_WORK_COMPONENT.md` and `benchmarks/md4-late-work-source-checkpoint.json` |
+| W3.c-verifier-schedule | Refine the actual path/condition and independent digest checks. Derive complete finite bounds from actual indices and both padded digests, including short-circuit cases; keep bit/byte/control units distinct from MD4 steps. | `MD4_VERIFIER_WORK_COMPONENT.md` and `benchmarks/md4-verifier-work-source-checkpoint.json` |
+| W3.d-full-cost-composition | Substitute the proved preparation/verifier prices into `MD4CompleteWork55.complete_selection_schedule_bound`, after checking the units of every selector term. Join collision correctness, all failed attempts and zero-input fallback for every finite input list. | `MD4_COMPLETE_SCHEDULE_WORK.md` and `benchmarks/md4-complete-schedule-source-checkpoint.json` |
+
+Do not replace universal source correspondence with successful fixtures,
+assign the missing prices as premises, or erase rejection paths because a
+later prepared-state theorem proves they are unreachable. Reuse the
+accepted generic and initial/A5/D5 packages. A source edit invalidates only
+its exact affected dependency closure, not every earlier component.
+
 Allow 1-2 focused hours for these named price/composition tasks within the
 retained .4 audit allowance, with low confidence; this is not measured
 elapsed effort. An evidenced additional missing schedule gets an explicit
@@ -111,6 +135,9 @@ evidence identifies modification/free-bit tables, corrections, examples
 and work/probability claims. Four new checked erratum endpoints confirm
 that page 3 prints the fourth IV word as the third-round constant. The
 full cross-version/result mapping and trial-law acceptance remain open.
+Reuse this confirmed constant erratum and its checked counterexamples;
+the remaining review must reconcile its occurrence across versions,
+rather than repeat the completed Japanese-page inspection.
 
 The cached 18-page Wang PDF has SHA-256
 `0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4`;
