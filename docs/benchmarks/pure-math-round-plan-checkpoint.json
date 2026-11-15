@@ -5,10 +5,10 @@
   "orderedStepsAndNextMatch": true,
   "paperInventoryIds": 43,
   "focusedHours": [
-    5.75,
-    12.25
+    5.0,
+    10.5
   ],
-  "inputAnchorFiles": 23,
+  "inputAnchorFiles": 25,
   "explicitExitChecks": 9,
   "currentArithmeticImplementationBatches": 0,
   "currentArithmeticOrderedTasks": [],
@@ -157,7 +157,9 @@
         "docs/RELIABILITY.md",
         "docs/CURVE_PAPER_SCOPE_WORK.md",
         "docs/PROJECTIVE_PARITY_WORK.md",
-        "docs/FROBENIUS_FACTOR_COUNT_WORK.md"
+        "docs/FROBENIUS_FACTOR_COUNT_WORK.md",
+        "docs/GUARDED_FIBER_PARITY_WORK.md",
+        "docs/CURVE_PAPER_ACCEPTANCE.md"
       ],
       "exitCheck": "Thirteen exact-ID mappings cover each required result, including both curve-order algorithms, eta modularity, both coordinate signs and lattice rank/quality/readout hypotheses. Required mathematics is proved rather than deferred as host interpretation.",
       "paperIds": [
@@ -390,9 +392,11 @@
     {
       "task": "R10.4c.2",
       "round": "R10.4c",
-      "action": "Audit P28-P30 plus P30a order algorithms and eta.",
+      "action": "Checked: P28-P30/P30a and every P29-R1 repair.",
       "requiredEvidence": "Reuse closed Schoof/SEA/eta receipts, actual original-input budgets and R10.2-R10.3 complexity comparisons. Check required paper sections, congruences, character, precision and deterministic fallback.",
-      "status": "pending"
+      "status": "checked",
+      "receipt": "docs/benchmarks/paper-scope-p28-p30a.json",
+      "acceptanceField": "completeR104c2"
     },
     {
       "task": "R10.4c.3",
@@ -585,11 +589,11 @@
     "R10.4b.4",
     "R10.4b.5",
     "R10.4b.6",
-    "R10.4c.1"
+    "R10.4c.1",
+    "R10.4c.2"
   ],
-  "remainingExecutionWorkUnits": 27,
+  "remainingExecutionWorkUnits": 26,
   "pendingWorkUnitIds": [
-    "R10.4c.2",
     "R10.4c.3",
     "R10.4c.4",
     "R10.4d.1",
@@ -617,9 +621,9 @@
     "R11.5.2",
     "R11.5.3"
   ],
-  "nextExecutionTask": "R10.4c.2",
-  "executionContractWorkUnits": 27,
-  "currentProbabilitySubsteps": 4,
+  "nextExecutionTask": "R10.4c.3",
+  "executionContractWorkUnits": 26,
+  "currentProbabilitySubsteps": 3,
   "checkedProbabilitySubsteps": [
     "E4b-online.1",
     "E4b-online.2",
@@ -630,11 +634,11 @@
   "firstUncheckedProbabilitySubstep": null,
   "localLinksValid": true,
   "scope": "Plan structure, inventory and arithmetic; no mathematical round or paper proof is certified by this check.",
-  "recordedAtUtc": "2026-11-15T20:59:57.480742+00:00",
+  "recordedAtUtc": "2026-11-15T21:22:55.446474+00:00",
   "plan": "docs/PURE_MATH_ROUNDS.md",
   "nextExecutionRound": "R10.4c",
   "statePlanningProjection": {
-    "planSha256": "c81509f9b2cfb7be09a9910349cc7ecf8257d67baa0506ace30fc6023b92107d",
+    "planSha256": "9e3c068b14aa9cca19d97e632f42852bdef9eaaa26bc376b69e0607b6dece944",
     "nextExecutionRound": "R10.4c",
     "remainingExecutionRounds": 9,
     "executionRoundIds": [
@@ -649,8 +653,8 @@
       "R11.5"
     ],
     "provisionalFocusedHours": [
-      5.75,
-      12.25
+      5,
+      10.5
     ],
     "paperInventoryIds": [
       "P1",
@@ -720,7 +724,7 @@
     "completeR104a1": true,
     "completeR104a2": true,
     "completeR104a": true,
-    "remainingExecutionWorkUnits": 27,
+    "remainingExecutionWorkUnits": 26,
     "executionWorkUnitsByRound": {
       "R10.4c": 4,
       "R10.4d": 3,
@@ -732,7 +736,7 @@
       "R11.4": 3,
       "R11.5": 3
     },
-    "nextExecutionTask": "R10.4c.2",
+    "nextExecutionTask": "R10.4c.3",
     "registeredExecutionWorkUnits": 34,
     "completedWithinCurrentRoundTasks": [
       "R10.4b.1",
@@ -741,7 +745,8 @@
       "R10.4b.4",
       "R10.4b.5",
       "R10.4b.6",
-      "R10.4c.1"
+      "R10.4c.1",
+      "R10.4c.2"
     ],
     "completeR104b2": true,
     "completeR104b3": true,
@@ -749,31 +754,31 @@
     "completeR104b5": true,
     "completeR104b6": true,
     "completeR104b": true,
-    "executionContractsSha256": "999fc46e54f9001c174a18a759a1d0070d8b545a1a559a92945ae204fa6352e7",
-    "currentMathematicalSubstep": "R10.4c.2/O1",
+    "executionContractsSha256": "2de493c0ab6e38572de55e2cdd85375142440386a354d8744ff80f18d214c785",
+    "currentMathematicalSubstep": "R10.4c.3/L1",
     "currentUnitCheckedSubsteps": [],
-    "nextConcreteAction": "R10.4c.2/O1/P29-R1.3: execute the four pinned repair steps: construct the actual guarded eta/kernel/torsion-line/projective equivalence, prove actual Frobenius equivariance, substitute determinant p mod ell and complete factorization premises, then compose the parent factor-parity result and check exact source/names. R1.1 and R1.2 are accepted; do not rebuild them or replace the consumer with assumed count/equivariance. Finish O2/O3 before paper acceptance.",
-    "planRevision": "R10.4c.2/O1: R1.1 (45 names) and R1.2 (11 new names) are accepted. Retire R1.2 reserve and execute four concrete R1.3 steps, then O2/O3 and the remaining complete 9-round/27-unit/81-action queue. Remaining reuse-based allowance 5.75-12.25 hours plus build waits, low confidence.",
+    "nextConcreteAction": "R10.4c.3/L1: reuse accepted four-paper Schoof/SEA/eta scope (26 bundles, 423 names). Audit P32-P36 actual group orders, inverses, generalized CRT and hidden-number embedding signs; then exact LLL operations/termination/quality and actual readout completeness under separation or finite fallback. Do not infer readout solely from lattice quality.",
+    "planRevision": "R10.4c.2/O1/O2/O3 and all P29-R1 repairs are accepted. Continue at R10.4c.3/L1. Nine acceptance rounds, 26 pending units and 78 ordered actions remain; retire the complete current unit allowance, leaving 5-10.5 reuse-based focused hours plus builds, low confidence.",
     "currentMD4ImmediateNextStep": "accepted in complete P16-P24 scope; next R10.4c.1/C1",
-    "nextInternalMathematicalTask": "R10.4c.2/O1",
-    "nextInternalTask": "R10.4c.2/O1"
+    "nextInternalMathematicalTask": "R10.4c.3/L1",
+    "nextInternalTask": "R10.4c.3/L1"
   },
   "sourceSha256": {
-    "docs/PURE_MATH_ROUNDS.md": "c81509f9b2cfb7be09a9910349cc7ecf8257d67baa0506ace30fc6023b92107d",
-    "docs/PURE_MATH_NEXT.md": "b817c4cb17734ae07924fd55c449195620d336d6f1d8d0e2ed018465caa2ff46",
+    "docs/PURE_MATH_ROUNDS.md": "9e3c068b14aa9cca19d97e632f42852bdef9eaaa26bc376b69e0607b6dece944",
+    "docs/PURE_MATH_NEXT.md": "d9e0647da046bc862c73ad30cd7dc536c058b04fa3ba8f2731520008842fe57f",
     "docs/PURE_MATH_ROUNDS_HISTORY.md": "a9d1e1abe8eba4fee3821755837cedbac4e0a0598f26ac8849a98525b20f4866",
-    "docs/PURE_MATH_EXECUTION.md": "47ca28fa6546098565acc82cb02946fd0028133ba02a550fede5ecd20268c92d",
+    "docs/PURE_MATH_EXECUTION.md": "3d0b91a488075b5a11666337fe2a7dbc662bd59aea73353117880988c0a3bb09",
     "scripts/render_pure_math_execution_plan.py": "3dbc333d79f8991785216af678c7c5c54ae9999a1a1344f9d03b24557ab002b1",
-    "docs/MATHEMATICAL_GAPS.md": "5f16025d0ac7058221dbd919317e1a00604f61789653c126a36f4ade79ebc911",
-    "docs/REMAINING_GAPS.md": "f5a75d6f2adfea44b30aa9cd340b3dbde5fbc905c74444244d9a0df582fc07e5",
+    "docs/MATHEMATICAL_GAPS.md": "0001f8d3f50268c1fc219fd45dc1146c0bd5c3a86340155dd9ae3ea2e14756bf",
+    "docs/REMAINING_GAPS.md": "e95de85bfa6729d9aaa37118d75fa50d434cba0047d300df4420088c26fa251f",
     "docs/SCHOOF_COUNTER_COST_GAPS.md": "735121137d3957d3c74c5e8f05117f872bbac1e134d87c51ed92b16437645445",
-    "docs/RESEARCH_PAPERS.md": "4eae7bb9a2837a0c2061fc36ab93b17aad47c2ecf1dee993c1e123a92a64f74b",
+    "docs/RESEARCH_PAPERS.md": "c816d3fd4ea3edfee9432b1c410314605945f14cae6cce0569ef8098e520a389",
     "docs/SEA_CONTROLLER_WORK.md": "ea13a53b26b5ad3b629cface8577149a5e8c48ed35feb53727bcc41e6366c8f8",
     "docs/CURVE_AUXILIARY_SHARP_WORK.md": "a4bf1439f120009ed2b9876900df57d0bb8e9bbf2725a5e4ce445ecfa2ad66c0",
     "docs/benchmarks/curve-auxiliary-sharp-source-checkpoint.json": "3fb3d1f3e444fb42a7aa4cc124f6f68766a16d017ce57e2791f2afc13d8c0db1",
-    "scripts/check_pure_math_round_plan.py": "8d835db50a870762c5a30e60ccd42a0e8cff96f260f73dfa487316ca92e2fa0a",
-    "docs/benchmarks/pure-math-work-unit-status.json": "a97a024e6e4028aa5fecfbd02672062c3eea56b7701511dc4d164f6668eeba12",
-    "docs/benchmarks/pure-math-execution-contracts.json": "999fc46e54f9001c174a18a759a1d0070d8b545a1a559a92945ae204fa6352e7",
+    "scripts/check_pure_math_round_plan.py": "0e0d8aa685f2273d5734d1e9c891e73036a110fc61a72369e18ce944f03a8db7",
+    "docs/benchmarks/pure-math-work-unit-status.json": "3c005f3a07811e29b0bf3862734e37c602d8cbb5cc899a347998e486161f35f4",
+    "docs/benchmarks/pure-math-execution-contracts.json": "2de493c0ab6e38572de55e2cdd85375142440386a354d8744ff80f18d214c785",
     "docs/COLLISION_DYNAMIC_DIAMOND_PLAN.md": "055a012f346d811d152265ab17065249206d66059a3da44fded950e36f9b0d87",
     "docs/PAPER_SCOPE_P16_P18_WORK.md": "2098a3af6cc8a6284b883296af1d3d3749356e01b38823283892fdf2996c5d6c",
     "docs/COLLISION_PROBABILITY_NATIVE_HANDOFF.md": "84e4cc95906e6aba4141a035e4bb1be36f8db01461cd83dc90c6e92c44ba4110",
@@ -781,17 +786,17 @@
     "docs/MD4_PRIMARY_VERSION_REVIEW.md": "40b5d6da0482d1e5482f737deaee97b18588456d953edc03117fbd2430ca08c3",
     "outputs/research/mathematics/md4-version-comparison-wip.json": "91aaf61d5bbfb0c11df811544882d175448060f17b4843ad1ff84fb20dfdcf63",
     "outputs/research/mathematics/snapshot_round_plan.py": "01c8cfb9df08e1ca72f66dea22d0ca79f9dec0a503fea76aeea4c830695b3eda",
-    "docs/benchmarks/frobenius-factor-count-proofs.json": "1eb935f66cfaab624e55d80f439699cd024b88a6a5bff25d8b80e0ad3b595eba",
-    "docs/FROBENIUS_FACTOR_COUNT_WORK.md": "0bb48fda4ba347ee2e9dfb0d9d74461025fb388db3ccfdd55fb025fce419b4f2"
+    "docs/benchmarks/paper-scope-p28-p30a.json": "d155d34636e051f323e43ff04e3313e858e8d2a337a0285d57017307c63fe1aa",
+    "docs/CURVE_PAPER_ACCEPTANCE.md": "973fd8c81f5acfc007401e569cca0c91ef84c5fcca2f0be94dd567be93b28087"
   },
-  "sourceCheckpointCommit": "756e378577adacafe7ced341174b91a62bf255bf",
+  "sourceCheckpointCommit": "1dfa991c7f30fe613034e70a1766b54a466fd71d",
   "milestoneRemainingExecutionRounds": {
     "R9": 0,
     "R10": 4,
     "R11": 5
   },
-  "currentMathematicalComponentReceipt": "docs/benchmarks/frobenius-factor-count-proofs.json",
-  "currentMathematicalProofMap": "docs/FROBENIUS_FACTOR_COUNT_WORK.md",
+  "currentMathematicalComponentReceipt": "docs/benchmarks/paper-scope-p28-p30a.json",
+  "currentMathematicalProofMap": "docs/CURVE_PAPER_ACCEPTANCE.md",
   "reservedSourceSha256": {
     "CSharp/Set8/Solution8_57.cs": "d19da32769d71ceb9f86cca32d5829b91fd22cfc766325740e10ca36da770c08",
     "Python/Set8/Solution8_57.py": "c35d1b2ca9fa032cd49ac6ae08e3af49fae0a92f4f75d3b0f6d745fc3fe2a664",

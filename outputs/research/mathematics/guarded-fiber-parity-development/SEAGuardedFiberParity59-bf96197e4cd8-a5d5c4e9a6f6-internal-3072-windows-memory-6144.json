@@ -1,0 +1,8 @@
+{
+  "module": "SEAGuardedFiberParity59",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 3072,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 5565.328,
+  "peakProcessMemoryMiB": 5507.324
+}

@@ -1,8 +1,8 @@
 # Remaining pure mathematics
 
-**Current: R10.4c.2/O1/P29-R1.3, the actual guarded fiber consumer.**
-**9 acceptance rounds / 27 pending units / 81 ordered actions**, out of
-34 registered units; seven units are checked. The [full round plan](PURE_MATH_ROUNDS.md),
+**Current: R10.4c.3/L1, lattice/domain/readout mathematics.**
+**9 acceptance rounds / 26 pending units / 78 ordered actions**, out of
+34 registered units; eight units are checked. The [full round plan](PURE_MATH_ROUNDS.md),
 [agent instructions](PURE_MATH_EXECUTION.md), [contracts](benchmarks/pure-math-execution-contracts.json)
 and [status register](benchmarks/pure-math-work-unit-status.json) agree.
 
@@ -26,7 +26,7 @@ Execute the pending queue consecutively:
 
 | Round | Ordered work | Exit | Reuse-only focused hours |
 | --- | --- | --- | ---: |
-| R10.4c | .2 Schoof/SEA/eta and P29-R1; .3 lattices/readout; .4 join | Thirteen-paper manifest | 1.25-3.25 |
+| R10.4c | .3 lattices/readout; .4 join | Thirteen-paper manifest | 0.5-1.5 |
 | R10.4d | .1 fields/packed binary/affine/rank; .2 factorization/irreducibility/fault math; .3 join | Six-paper manifest | 0.75-1.5 |
 | R10.4e | .1 exact 43-paper union; .2 exactly 66 challenge failure/domain rows; .3 errata | All-scope ledger | 0.75-1.5 |
 | R10.5 | .1 complexity/paper composition; .2 A6e.2 acceptance; .3 commit/build forecast | Complete complexity acceptance | 0.5-1 |
@@ -36,27 +36,26 @@ Execute the pending queue consecutively:
 | R11.4 | .1 release completeness; .2 isolated arithmetic/reference receipts; .3 manifest | Reproducible release | 0.5-1 |
 | R11.5 | .1 consistent ledgers; .2 exact delegated handoffs; .3 final math publication | Mathematical handoff | 0.5-1 |
 
-The allowance is **5.75-12.25 focused hours plus build waits**, low confidence
-and conditional on reuse. The completed .1 allowance and all its repair
-reserves are retired. An evidenced new omission gets an exact statement,
-domain, bounded repair and revised estimate. Forecast final build waits
-from the deduplicated graph at R10.5/R11.1.
+The allowance is **5-10.5 focused hours plus build waits**, low confidence
+and conditional on reuse. All R10.4c.2/P29-R1 repair and mapping reserves
+are retired. An evidenced new omission gets an exact statement, domain,
+bounded repair and revised estimate. Forecast the final build from the
+deduplicated graph at R10.5/R11.1.
 
-Immediate order: reuse the [45-name general projective parity proof](PROJECTIVE_PARITY_WORK.md)
-and the [11-name complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md).
-R1.1 and R1.2 are checked: one factor is one whole orbit, and the complete
-coprime factor count equals the literal root permutation's full cycle count,
-including fixed points. Follow R1.3's four concrete steps in the generated
-instructions: actual correspondence, Frobenius equivariance, determinant
-and factorization domain, then parent composition and exact source/name
-checks. Finish O2/O3 before accepting the four-paper scope.
+The [four-paper scope](CURVE_PAPER_ACCEPTANCE.md) now accepts all 26 bundles
+and 423 distinct mapped declarations. The actual whole-fiber unit-check
+consumer proves complete irreducible factor parity, including linear
+factors, and derives its correspondence, Frobenius law and determinant.
+Its four new exact names pass the fresh standard-axiom query. The actual
+consumer needs -M3072 after an evidenced -M2048 import-memory failure;
+its measured OS commitment is about 5.5 GiB with a 6144 MiB cap.
 
-Retire R1.2's 1-2-hour reserve. Only R1.3's 0.5-1-hour reserve plus builds
-remains inside the allowance above, low confidence and conditional on reuse.
-The [26-bundle/412-name primary audit](CURVE_PAPER_SCOPE_WORK.md) is retained
-unchanged as history. Reuse unchanged counter constructions and rebuild
-only affected sources. Reforecast precisely if R1.3 exposes a new required
-mathematical obligation; do not weaken its parent contract.
+Immediate order: map P32-P36 actual group orders/inverses/generalized CRT
+and hidden-number embedding signs; inspect exact Gram-Schmidt, rounding,
+unimodular updates, Lovasz swaps, termination and quality; then require
+actual readout completeness under separation or finite fallback. Quality
+alone is not recovery. Publish the five-paper scope, then the full
+thirteen-paper join. Reuse unchanged curve/eta sources by exact hash.
 
 Finish whole acceptance gates in sustained sessions and commit checked
 packages promptly. Keep one owned compiler, Lean 4.35.0-rc3 and unchanged
@@ -65,7 +64,7 @@ failure or contained-import evidence. No protected drafts or global native
 runners are imported/executed. The broader goal and A6e.2 remain active.
 
 ```text
-python -X utf8 outputs/research/mathematics/checkpoint_projective_parity.py verify
+python -X utf8 outputs/research/mathematics/checkpoint_curve_paper_acceptance.py verify
 python -X utf8 outputs/research/mathematics/snapshot_round_plan.py verify
 python -X utf8 outputs/research/mathematics/validate_round_plan.py
 ```

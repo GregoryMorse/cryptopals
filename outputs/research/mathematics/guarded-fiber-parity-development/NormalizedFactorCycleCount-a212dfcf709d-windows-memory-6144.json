@@ -1,0 +1,8 @@
+{
+  "module": "NormalizedFactorCycleCount",
+  "exitCode": 1,
+  "internalMemoryCapMiB": 2048,
+  "windowsJobMemoryCapMiB": 6144,
+  "peakJobMemoryMiB": 4014.496,
+  "peakProcessMemoryMiB": 3965.613
+}

@@ -13,9 +13,9 @@
     "R11.5"
   ],
   "registeredWorkUnits": 34,
-  "checkedWorkUnits": 7,
-  "remainingWorkUnits": 27,
-  "nextTask": "R10.4c.2",
+  "checkedWorkUnits": 8,
+  "remainingWorkUnits": 26,
+  "nextTask": "R10.4c.3",
   "workUnits": [
     {
       "task": "R10.4b.1",
@@ -62,9 +62,11 @@
     },
     {
       "task": "R10.4c.2",
-      "status": "pending",
+      "status": "checked",
       "sourceAuditReceipt": "docs/benchmarks/curve-paper-scope-audit-checkpoint.json",
-      "requiredMathematicalRepair": "P29-R1"
+      "receipt": "docs/benchmarks/paper-scope-p28-p30a.json",
+      "acceptanceField": "completeR104c2",
+      "completedMathematicalRepair": "P29-R1"
     },
     {
       "task": "R10.4c.3",

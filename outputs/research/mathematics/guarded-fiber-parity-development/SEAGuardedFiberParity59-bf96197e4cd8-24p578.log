@@ -1,0 +1,14 @@
+D:\Source\Repos\cryptopals\lean\SEAGuardedFiberParity59.lean:53:4: error: Type mismatch: After simplification, term
+  source_power_image g 1 s
+ has type
+  @Eq (Option (ZMod ell)) ((permutationHom g) s)
+    (SEAAtkinProjectiveCoordinate.powerImage (↑g 0 0) (↑g 0 1) (↑g 1 0) (↑g 1 1) 1 s)
+but is expected to have type
+  @Eq (Option (ZMod ell)) ((permutationHom g) s) (matrixProjectiveStep ell M s)
+D:\Source\Repos\cryptopals\lean\SEAGuardedFiberParity59.lean:72:4: error: Type mismatch: After simplification, term
+  determinant
+ has type
+  @Eq (ZMod ell) (actualMatrix (canonicalCurve p j) ell coordinates).det ↑p
+but is expected to have type
+  @Eq (ZMod ell) (↑g).det ↑p
+D:\Source\Repos\cryptopals\lean\SEAGuardedFiberParity59.lean:81:7: error(lean.unknownIdentifier): Unknown identifier `SEACompiledRecoveryAcceptance59.branchWitness`

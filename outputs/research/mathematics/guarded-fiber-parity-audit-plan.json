@@ -1,0 +1,13 @@
+{
+  "modules": [
+    "NormalizedFactorCycleCount",
+    "SEAGuardedFiberParity59"
+  ],
+  "auditModule": "AuditGuardedFiberParity",
+  "theoremNames": [
+    "Cryptopals.NormalizedFactorCycleCount.normalized_factor_count",
+    "Cryptopals.NormalizedFactorCycleCount.norm_root_equivalence",
+    "Cryptopals.SEAGuardedFiberParity59.actual_fiber_factor_parity",
+    "Cryptopals.SEAGuardedFiberParity59.unit_checked_fiber_factor_parity"
+  ]
+}

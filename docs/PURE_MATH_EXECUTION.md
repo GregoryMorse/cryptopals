@@ -7,8 +7,8 @@ This schedule covers the entire pending pure-mathematics and publication lane,
 including required repairs discovered while checking a paper subset. It does
 not authorize native protocol/oracle work or new population-law research.
 
-**9 acceptance rounds / 27 pending units / 81 ordered actions.**
-**Start at R10.4c.2/O1.** Finish each unit before its successor.
+**9 acceptance rounds / 26 pending units / 78 ordered actions.**
+**Start at R10.4c.3/L1.** Finish each unit before its successor.
 A round ends at its accepted artifact and commit, not at a helper lemma,
 compiler call, short turn or context boundary. Continue consecutive rounds.
 
@@ -51,7 +51,7 @@ Record compiler seconds, retries and waiting separately.
 
 | Round | Pending units | Focused hours including named repairs |
 | --- | ---: | ---: |
-| R10.4c | 3 | 1.25–3.25 |
+| R10.4c | 2 | 0.50–1.5 |
 | R10.4d | 3 | 0.75–1.50 |
 | R10.4e | 3 | 0.75–1.50 |
 | R10.5 | 3 | 0.5–1.0 |
@@ -60,7 +60,7 @@ Record compiler seconds, retries and waiting separately.
 | R11.3 | 3 | 0.5–1.0 |
 | R11.4 | 3 | 0.5–1.0 |
 | R11.5 | 3 | 0.5–1.0 |
-| **Total** | **27** | **5.75–12.25 plus build waits** |
+| **Total** | **26** | **5–10.5 plus build waits** |
 
 The highest review risks are a missing RC4 failure event; hidden sign, order
 or lattice separation premises; finite-field rank/factorization exceptional
@@ -72,82 +72,22 @@ exact contrary evidence identifies a required omission.
 
 ## Current component and next action
 
-The current work unit is **R10.4c.2**. Its internal
+The current work unit is **R10.4c.3**. Its internal
 steps below do not replace or close the registered acceptance unit.
 
-**O1 (pending):** Reuse R1.1 (45 exact names) and R1.2 (11 new exact names). Complete irreducible factors are now proved to be exactly all actual root-Frobenius cycles, including fixed points, with no supplied count or transitivity hypothesis. Execute the four R1.3 steps below to construct the actual guarded eta/kernel/projective equivalence and Frobenius law, substitute determinant p mod ell, and discharge the factorization domain before the paper gate can close.
+**L1 (pending):** Map P32-P36 changed-domain equations to the actual group orders, modular inverses and generalized CRT, then check the hidden-number scaled embedding and every secret-vector sign against the existing source declarations.
 
-Checked component: [docs/benchmarks/frobenius-factor-count-proofs.json](benchmarks/frobenius-factor-count-proofs.json).
-Its exact acceptance field and fingerprint are pinned in the contracts.
+**L2 (pending):** Audit exact Gram-Schmidt, unimodular updates, nearest-integer rounding, Lovasz swaps, finite termination and the stated quality theorem for every delta in the declared interval; retain rank and arithmetic-domain premises.
 
-**O2 (pending):** Trace the existing eta multiplier, both congruences, character, chosen exponent, precision and kernel/isogeny identities to exact checked declarations, including exceptional and denominator branches.
-
-**O3 (pending):** Reconcile complete deterministic fallback, actual original-input finite prices and supported asymptotic schedules with the stronger conditional paper costs before accepting the four-ID order-algorithm scope.
+**L3 (pending):** Trace the actual post-reduction readout candidates and prove completeness under the exact separation or finite-fallback domain. Lattice quality alone is insufficient; publish exact primary-result/declaration mappings before the five-paper scope can close.
 
 ## Ordered round instructions
 
 ### R10.4c — papers P25–P36 plus P30a
 
-#### R10.4c.2
-
-**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`.
-
-**Allowance including named repair:** 0.75–1.75 focused hours.
-
-**Existing inputs:** `docs/RESEARCH_PAPERS.md`, `docs/SCHOOF_COMPLEXITY_WORK.md`, `docs/SEA_COMPLEXITY_WORK.md`, `docs/CURVE_COUNTER_PARAMETERS_WORK.md`, `docs/SEA_ETA_GENERATOR_WORK.md`, `docs/CURVE_PAPER_SCOPE_WORK.md`, `docs/PROJECTIVE_PARITY_WORK.md`, `docs/FROBENIUS_FACTOR_COUNT_WORK.md`.
-
-**Required mathematical or publication obligations:**
-
-- Map P28-P30 and P30a classical torsion/Frobenius/exceptional/residue/CRT and full Schoof/SEA completion routes.
-- Match eta multiplier, both congruences, character, selected exponent, precision and kernel/isogeny identities to checked source results.
-- Retain original-input selector/budget domains, deterministic fallback and the supported implementation cost versus stronger conditional paper costs.
-- Prove the required Proposition 6.3 projective sign/determinant-character and complete factor-count parity consequence on its actual checked fiber domain; order-candidate retention alone is insufficient.
-
-**Remaining repair P29-R1 (pending):** 0.5–1 hours are included above; checked rounds are retired.
-Exact domains, proof route and exit evidence: [docs/FROBENIUS_FACTOR_COUNT_WORK.md](FROBENIUS_FACTOR_COUNT_WORK.md).
-
-| Internal round | State | Required statement | Initial hours |
-| --- | --- | --- | ---: |
-| R1.1 | checked | Every invertible matrix over every odd prime field acts on the full projective line by a permutation whose sign is the quadratic character of its determinant. | 1.5–3 |
-| R1.2 | checked | Include fixed points in the full cycle count, prove sign=(-1)^s on the even-size projective line, and identify actual root-Frobenius cycles with complete irreducible factor count. | 1–2 |
-| R1.3 | pending | Substitute the actual determinant p mod ell, torsion action and checked finite-field fiber correspondence, retain all unit/multiplicity domains, and rerun affected source/name checks before accepting the four-paper scope. | 0.5–1 |
-
-Checked R1.1: [docs/benchmarks/projective-parity-proofs.json](benchmarks/projective-parity-proofs.json).
-
-Checked R1.2: [docs/benchmarks/frobenius-factor-count-proofs.json](benchmarks/frobenius-factor-count-proofs.json).
-
-**R1.3: concrete remaining repair steps**
-
-1. Construct the actual equivalence from all accepted eta roots through their computed cyclic kernels and actual order-ell torsion lines to Option (ZMod ell). Reuse all_accepted_kernel_bijection and its actual basis, preserving every all-root unit, separability and characteristic guard.
-2. Prove that this constructed equivalence intertwines the literal root map x -> x^p with the actual torsion Frobenius matrix action. Reuse computed-kernel naturality and subgroup uniqueness; a supplied equivariance hypothesis is not the exit.
-3. Apply actual_atkin_entries_trace_and_determinant to that same action, substitute determinant p mod ell, and supply the complete coprime irreducible factor product and root-existence premises of FrobeniusFactorCount.factor_count. Retain exceptional and repeated-root exclusions explicitly.
-4. Compose the actual factor count with equivariant_cycle_legendre to prove Proposition 6.3 on the guarded fiber domain. Source-check only the affected closure and query its literal endpoint names with standard axioms; then finish O2 eta identities and O3 supported-cost mapping before four-paper acceptance.
-
-**Repair validation:** The parent endpoint constructs the correspondence and supplies its Frobenius law, determinant and complete factorization. Only the admitted all-root guarded domain and necessary field/prime hypotheses remain; zero-diagnostic source builds and a fresh exact-name standard-axiom query are required.
-
-**Planned repair evidence:** `docs/benchmarks/guarded-fiber-factor-parity-proofs.json`.
-
-**Execute in order:**
-
-1. Reuse the checked general projective sign and complete factor/Frobenius-cycle identification. Execute P29-R1.3 in its four concrete steps: actual guarded eta/kernel/torsion-line/projective equivalence, Frobenius equivariance, determinant p mod ell and complete factor-count substitution; accept no supplied correspondence or count premise in place of those consumers.
-2. Check torsion/Frobenius/exceptional residues and CRT, eta multiplier/congruences/character, chosen exponent, precision and kernel identities by exact endpoint.
-3. Compare deterministic completion and supported full-entry costs with each stronger conditional paper claim; retain prime-type, admission and availability premises and publish the manifest.
-
-**Validation:** Reuse closed curve/eta/complexity receipts by exact hash and compare required primary sections; no unchanged curve rebuild.
-
-**Reject closure if:**
-
-- An optimized paper complexity is assigned to a different implemented schedule.
-- A prime-type, precision or fallback-completeness premise is suppressed.
-- P29 Proposition 6.3 is only named or replaced by the different discriminant/order-candidate theorem.
-
-**Planned output, not yet accepted:** `docs/benchmarks/paper-scope-p28-p30a.json`.
-
-**Commit/continuation:** Commit coherent source/name-checked components promptly; accept this unit only after every required statement and validation gate passes, then continue to its successor.
-
 #### R10.4c.3
 
-**Dependency:** `R10.4c.2`.
+**Dependency:** `docs/benchmarks/paper-scope-p16-p24.json`, `docs/benchmarks/paper-scope-p25-p27-p31.json`, `docs/benchmarks/paper-scope-p28-p30a.json`.
 
 **Allowance conditional on reuse:** 0.25–1 focused hours.
 

@@ -1,0 +1,12 @@
+D:\Source\Repos\cryptopals\lean\NormalizedFactorCycleCount.lean:24:4: error: 'change' tactic failed, pattern
+  fiber = (normalizedFactors fiber).dedup.prod
+is not definitionally equal to target
+  fiber = ∏ f ∈ factors, f
+D:\Source\Repos\cryptopals\lean\NormalizedFactorCycleCount.lean:39:43: error: Application type mismatch: The argument
+  f
+has type
+  F[X]
+of sort `Type u_1` but is expected to have type
+  Type ?u.92
+of sort `Type (?u.92 + 1)` in the application
+  @IsAlgClosed.exists_aeval_eq_zero f

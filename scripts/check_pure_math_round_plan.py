@@ -169,6 +169,26 @@ def check_execution_contracts(ids, pending, allowances):
         assert not validate_internal_steps(group_scope)
         accepted = json.loads((ROOT/'docs/benchmarks/paper-scope-p25-p27-p31.json').read_text(encoding='utf8'))
         assert accepted['passed'] and accepted['completeR104c1'] and not accepted['completeGoal']
+    if 'R10.4c.2' in contracts['completedWorkUnitContracts']:
+        curve = contracts['completedWorkUnitContracts']['R10.4c.2']
+        assert curve['status'] == 'checked' and curve['acceptanceField'] == 'completeR104c2'
+        accepted = json.loads((ROOT/curve['receipt']).read_text(encoding='utf8'))
+        assert accepted['passed'] and accepted['completeR104c2'] and not accepted['completeGoal']
+        assert accepted['resultBundleCount'] == 26 and accepted['mappedExactEndpointCount'] == 423
+        assert not accepted['requiredMathematicalRepairs']
+        steps = contracts['completedUnitWorksheets']['R10.4c.2']
+        assert [step['id'] for step in steps] == ['O1', 'O2', 'O3']
+        assert not validate_internal_steps(steps)
+        repair, = curve['requiredMathematicalRepairs']
+        assert repair['status'] == 'checked' and repair['focusedHours'] == [0, 0]
+        assert [packet['id'] for packet in repair['rounds']] == ['R1.1', 'R1.2', 'R1.3']
+        from hashlib import sha256
+        for packet in repair['rounds']:
+            assert packet['status'] == 'checked'
+            file = ROOT/packet['receipt']
+            assert sha256(file.read_bytes()).hexdigest() == packet['receiptSha256']
+            proof = json.loads(file.read_text(encoding='utf8'))
+            assert proof['passed'] and proof[packet['acceptanceField']] and not proof['completeGoal']
     # Preserve the completed MD4 worksheet independently of the current
     # unit, just as the completed probability worksheet is retained above.
     md4 = contracts['completedUnitWorksheets']['R10.4b.4']

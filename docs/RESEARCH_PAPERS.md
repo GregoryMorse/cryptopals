@@ -2,30 +2,30 @@
 
 ## Current mathematics scope and remaining plan - 2026-11-15
 
-**P29-R1.1 and R1.2 pass:** the [general projective-parity package](PROJECTIVE_PARITY_WORK.md)
-checks 45 names; the [complete factor/cycle bridge](FROBENIUS_FACTOR_COUNT_WORK.md)
-checks 11 new names. One irreducible factor is proved to be one full
-Frobenius orbit. The complete coprime factor count equals the actual root
-permutation's full cycle count, including all fixed points. No table,
-sampled law, supplied transitivity or supplied count is a premise.
+**R10.4c.2 passes:** the [Schoof/SEA/eta acceptance](CURVE_PAPER_ACCEPTANCE.md)
+checks 26 result bundles and 423 distinct mapped declarations for
+P28/P29/P30/P30a. All three P29-R1 repairs pass. The actual guarded fiber
+now has complete factor-count parity, including linear factors, with
+its correspondence, Frobenius law, separability and determinant derived.
+The four newest exact names pass the fresh standard-axiom audit.
 
-**Next: R10.4c.2/O1/P29-R1.3.** Construct the actual guarded
-eta/kernel/torsion-line/projective equivalence, prove Frobenius equivariance,
-substitute determinant `p mod ell`, and supply the factorization domain.
-The four-paper scope, A6e.2 and whole goal remain open. The [primary audit](CURVE_PAPER_SCOPE_WORK.md)
-and first parity worksheet remain unchanged historical evidence.
-The earlier [P25/P26/P27/P31 scope](GROUP_CURVE_PAPER_SCOPE_WORK.md) remains
-accepted at 24 bundles / 154 declarations. Its separate [native sign-observation handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff)
-remains explicit.
+**Next: R10.4c.3/L1.** Audit the P32-P36 changed-domain, lattice, sign and
+actual readout mathematics, then join all thirteen curve/group/lattice
+paper scopes. The earlier [P25/P26/P27/P31 scope](GROUP_CURVE_PAPER_SCOPE_WORK.md)
+remains accepted at 24 bundles / 154 declarations, with its separate
+[native observation handoff](GROUP_SIGN_PARITY_WORK.md#separate-nativeoracle-handoff).
+The original [curve scope worksheet](CURVE_PAPER_SCOPE_WORK.md) remains
+unchanged historical evidence. R10.4c, A6e.2 and the whole goal stay open.
 
 The [round plan](PURE_MATH_ROUNDS.md) and [agent instructions](PURE_MATH_EXECUTION.md)
-cover **9 acceptance rounds / 27 pending units / 81 ordered actions**,
-plus four concrete steps for the current R1.3 repair. Retire R1.2's
-1-2-hour reserve: **5.75-12.25 focused hours plus build waits** remain,
-low confidence, including R1.3's 0.5-1-hour reserve. This is conditional
-on reuse, not a deadline; reforecast any evidenced new proof obligation.
-All new checks use Lean -M2048 with measured larger OS headroom where
-needed. Published baseline stays 8,691 until R11.
+cover **9 acceptance rounds / 26 pending units / 78 ordered actions**.
+The complete R10.4c.2 allowance is retired. **5-10.5 focused hours plus
+build waits** remain, low confidence and conditional on reuse, not a
+deadline. Any evidenced new required proof receives a bounded repair
+and an explicit reforecast. The actual consumer/query needed Lean
+-M3072 after the retained -M2048 import-memory failure; the small factor
+source passes at -M2048. Measured OS commitment is about 5.5 GiB with
+a 6144 MiB ceiling. Published baseline remains 8,691 until R11.
 Earlier notices below are historical.
 
 ## Historical mathematics schedule and MD4 checkpoint - 2026-11-15
@@ -2926,6 +2926,13 @@ used. §4 counting
 from a known endomorphism ring/Cornacchia is a separate route and is
 not required. Neither are all small-characteristic generalizations.
 
+The [four-paper acceptance](CURVE_PAPER_ACCEPTANCE.md) now includes the
+actual Proposition 6.3 consumer. It proves complete irreducible factor
+count parity from the literal whole-fiber quotient unit check, deriving
+the root/projective equivalence, Frobenius law, separability and determinant.
+Linear factors count as cycles; repeated or unsupported fast fibers are
+not silently admitted. See [the proof boundary](GUARDED_FIBER_PARITY_WORK.md).
+
 The implementation must respect ordinary/supersingular, special-j,
 repeated-specialization and denominator hypotheses. Deterministic
 fallback may cover unsupported fast cases. An expected supply of
@@ -2972,16 +2979,21 @@ identity `D(veluX) = 2*veluY` in the source function field; see
 [`SEAElkiesActualVeluTargetCurve`](../lean/SEAElkiesActualVeluTargetCurve.lean)
 also proves the genuine quotient is the classical short curve whose
 coefficients are Vélu's complete cyclic-kernel root sums (for its stated
-prime-field and kernel-size hypotheses). Its retained coefficient stream
-matches the mathematical host recurrence. Equality of that genuine
-quotient with the **eta-selected extension-field target**, and literal
-Python/C# execution refinement, remain unfinished.
+prime-field and kernel-size hypotheses). The arbitrary-field
+[`generic quotient proof`](../lean/SEAVeluGenericActualTargetCurve.lean)
+now supplies the actual cyclic root-sum target under its precise size
+and small-integer hypotheses. The regular analytic fourth and signed
+sixth targets and the accepted finite-field cyclic-kernel transfer are
+covered in [the current result-level acceptance](CURVE_PAPER_ACCEPTANCE.md).
+That route proves the returned kernel is genuinely cyclic; it does not
+assume an arbitrary proposed target equals the quotient. Literal
+Python/C# execution refinement remains a separate native obligation.
 The actual y-coordinate is now also transported to the invariant-parameter
 Laurent completion; its first four cells are `-1,0,0,0` at exponents
 `-3,-2,-1,0` ([proof](../lean/SEAElkiesActualVeluYLeading.lean)).
-This supplies the y-side local normalization needed for the remaining
-coefficient comparison, without presuming the eta-selected curve is the
-quotient.
+This supplies the y-side local normalization used by the checked
+coefficient comparison, without presuming an arbitrary proposed curve
+is the quotient.
 The x-side Laurent cells are likewise `1,0,0,0` at exponents `-2,-1,0,1`
 ([proof](../lean/SEAElkiesActualVeluXLeading.lean)). The subsequent
 [`target-curve proof`](../lean/SEAElkiesActualVeluTargetCurve.lean) compares
